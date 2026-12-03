@@ -45,7 +45,7 @@
    "examples": [
     "Fresh chuna, which is quicklime, gets very hot when water is poured on it. Whitewash workers know this well. It can burn skin and eyes, so this is one to read about and never to try.",
     "A compost heap gets hot in the middle. Microbes in the heap are breaking down leaves and peels, and their reactions give out heat.",
-    "Idli batter left to ferment overnight is slightly hotter than the room, because the yeasts and bacteria in the batter give out heat as they feed.",
+    "Idli batter left to ferment overnight may be a little warmer than the room. The yeasts and bacteria in the batter give out some heat as they feed.",
     "A bombardier beetle mixes two liquids inside their body. The reaction is so exothermic that the spray comes out close to the boiling point of water."
    ],
    "perspectives": [],
@@ -399,11 +399,11 @@
    "perspectives": [
     {
      "who": "The Vaisheshika school of philosophy",
-     "explanation": "Heat breaks the pot down to its smallest parts, called paramanu. Each of these changes colour, and they join again into a red pot. It happens too fast to see. This teaching is called pilupaka, the baking of atoms."
+     "explanation": "By the usual account of this school, heat breaks the pot down to its smallest parts, called paramanu. Each of these changes colour, and they join again into a red pot. It happens too fast to see. This teaching is called pilupaka, the baking of atoms."
     },
     {
      "who": "The Nyaya school of philosophy",
-     "explanation": "The pot never falls apart, for we watch the same pot go in and come out. Heat enters through the fine pores of the pot and changes the whole pot at once. This teaching is called pitharapaka, the baking of the pot."
+     "explanation": "By the usual account of this school, the pot never falls apart, for we watch the same pot go in and come out. Heat enters through the fine pores of the pot and changes the whole pot at once. This teaching is called pitharapaka, the baking of the pot."
     },
     {
      "who": "Chemists today",
@@ -643,31 +643,8 @@
   "note": "Deep fields only. Nothing here has been tried by hand: the main investigation is described on paper and the later writer must hedge results ('should feel colder'). Safety for whoever writes the hands-on parts: kitchen materials only (baking soda, vinegar, citric acid or lemon, salt, water, ice), no flame, no chuna, no cleaners, no tasting, keep faces back from fizzing liquid and wear spectacles or other eye cover, a grown-up for any hot tap water and never boiling water. Matchsticks, chuna, rail welding and cold-pack contents are described only. If anyone is hurt, call 112. The heat-taking effect is small, so use steel tumblers, a control tumbler and bare fingers or a room thermometer.",
   "main_investigation": "The Tumbler That Turns Cold: two steel tumblers of room-temperature vinegar, baking soda stirred into one and nothing into the other, compared by touch and with a room thermometer if the home has one. Backup if no difference is felt: use more baking soda with citric acid crystals in a little water.",
   "verify": [
-   "Baking soda with vinegar, and baking soda with citric acid in water, are endothermic and the liquid gets noticeably colder.",
-   "Heating baking soda breaks it down in an endothermic reaction to washing soda, water vapour and carbon dioxide.",
-   "Bond energies: hydrogen pair about 436 kJ per 2 g, oxygen pair about 498 kJ per 32 g, O-H bond about 463 kJ. Sums 1,370 in and 1,850 out, about 480 kJ net for 36 g of water.",
-   "About 480 kJ can bring more than a litre of tap water to the boil.",
-   "Melting ice takes about 334 joules per gram.",
-   "Glucose with oxygen gives about 2,800 kJ per 180 g.",
-   "Cells capture roughly a third of the energy of glucose in ATP, in more than twenty enzyme steps.",
-   "A resting adult gives out heat at about 100 watts.",
-   "Sacred lotus flowers hold about 30 to 35 degrees Celsius using respiration heat (Seymour and Schultze-Motel).",
-   "Bombardier beetle spray is close to 100 degrees Celsius.",
-   "Hand warmers hold iron powder, salt, water and charcoal. Instant cold packs use urea or ammonium nitrate dissolving in water.",
-   "Indian Railways uses alumino-thermic (thermite) welding to join rails.",
-   "Limestone breaks down to quicklime above about 850 degrees Celsius.",
-   "Arrhenius named activation energy in 1889. Gibbs published in the 1870s. Clausius named entropy in 1865. Boltzmann's counting explanation dates from the 1870s. Hess's law dates from 1840.",
-   "Thomsen and Berthelot held that only heat-giving reactions go by themselves.",
-   "Lavoisier and Laplace's ice calorimeter with a guinea pig, 1780s. Marie-Anne Paulze Lavoisier translated, recorded and drew.",
-   "Meghnad Saha's ionisation equation, 1920.",
-   "Emmy Noether's theorem, 1918. Feynman's statement about energy.",
-   "Fritz Lipmann introduced the 'energy-rich bond' squiggle for ATP in 1941.",
-   "Whole-room calorimeter studies from the 1890s matched energy in and out to about one percent.",
-   "Jeremy England's proposal from about 2013 and Prigogine's earlier work. Fleischmann and Pons, 1989.",
-   "Vaisheshika pilupaka and Nyaya pitharapaka, with the clay pot and the ripening mango as examples.",
-   "Red fired clay is coloured by iron oxide, and low-air firing gives black.",
-   "Katha Upanishad teaching of the one fire taking many forms. Bhagavad Gita verse on the fire of digestion. Heraclitus's fragments on ever-living fire and exchange.",
-   "Fermenting idli batter is slightly hotter than the room. Compost heaps heat up. Cement gives out heat as it sets."
+   "Checked 2026-12-03: unverified after two searches, the Vaisheshika term pilupaka and the Nyaya term pitharapaka with the clay pot and ripening mango examples (text now says 'by the usual account').",
+   "Checked 2026-12-03: unverified after two searches, that fermenting idli batter is warmer than the room (text now says 'may be a little warmer')."
   ],
   "flashcard_words": [
    "chemical reaction",

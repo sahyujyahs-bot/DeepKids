@@ -1,0 +1,30 @@
+{
+ "unit": "sci.mind.brain-and-nerves.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.why",
+   "value": "Each learned a fact about the brain by measuring and comparing carefully."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.why_maths",
+   "value": "Scientists compare a gap with the spread of the results. A gap smaller than the spread may be only a fluke, so more tries are needed."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We say 'my reaction time' and 'I am quick', as if speed were one trait kept inside a person. That way of speaking hides the chain and makes people feel ranked. The test shows that the time belongs to the whole chain. It also depends on the way the news came in. That is why we never compare times between people."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Strengthened synapses are clearly involved. But nobody knows how a particular memory is written. Nobody knows how the memory lasts for decades while the molecules in each synapse are replaced. Nobody knows how the memory is found again in a fraction of a second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "When salt dissolves in water, the salt splits into tiny particles that carry an electric charge. These are called ions. Your body fluids are salty, and a resting neuron keeps one kind of ion mostly outside its skin and another kind mostly inside. When the neuron is triggered, tiny gates in the skin open at one spot. Ions rush through, and the charge at that spot flips for about a thousandth of a second. This opens the gates next door, then the gates after that, all the way down the fibre, like a row of dominoes that set themselves up again. Each pulse is about one-tenth of a volt. A pencil cell gives 1.5 volts."
+  }
+ ]
+}

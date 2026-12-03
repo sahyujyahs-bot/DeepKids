@@ -1,0 +1,10 @@
+{
+ "unit": "sci.mind.brain-and-nerves.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "When salt dissolves in water, the salt splits into tiny particles that carry an electric charge. These are called ions. Your body fluids are salty, and a resting neuron keeps one kind of ion mostly outside its skin and another kind mostly inside. When the neuron is triggered, tiny gates in the skin open at one spot. Ions rush through, and the charge at that spot flips for about a thousandth of a second. This opens the gates next door, then the gates after that. The opening runs all down the fibre, like a row of dominoes that set themselves up again. Each pulse is about one-tenth of a volt. A pencil cell gives 1.5 volts."
+  }
+ ]
+}

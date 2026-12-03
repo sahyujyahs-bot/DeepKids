@@ -73,7 +73,7 @@ Vinegar and baking soda are two substances. Mix them and you get a gas, water an
 Burning is the exothermic reaction everyone knows. Wood, cooking gas, kerosene and candle wax all join with oxygen and give out heat and light. Many exothermic reactions have no flame at all. Iron rusting gives out heat, so slowly that the gate never feels hot. The heat leaves as fast as it is made. Put the same reaction in a small packet with iron powder, and it becomes a hand warmer that stays hot for hours. The reaction in your own cells that joins food with oxygen is exothermic too. It keeps your body near 37 degrees Celsius on a cold morning in Ooty.
 - e.g. Fresh chuna, which is quicklime, gets very hot when water is poured on it. Whitewash workers know this well. It can burn skin and eyes, so this is one to read about and never to try.
 - e.g. A compost heap gets hot in the middle. Microbes in the heap are breaking down leaves and peels, and their reactions give out heat.
-- e.g. Idli batter left to ferment overnight is slightly hotter than the room, because the yeasts and bacteria in the batter give out heat as they feed.
+- e.g. Idli batter left to ferment overnight may be a little warmer than the room. The yeasts and bacteria in the batter give out some heat as they feed.
 - e.g. A bombardier beetle mixes two liquids inside their body. The reaction is so exothermic that the spray comes out close to the boiling point of water.
 ### Endothermic reactions take heat in · *defined*
 **Definition:** An endothermic reaction is a reaction that takes heat from the things around it, so they get colder. 'Endo' means in.
@@ -219,8 +219,8 @@ Once you know which way the heat goes and how high the hump is, you can put a re
 A potter in Tamil Nadu shapes a pot from grey clay and fires the pot in a kiln. The pot comes out red and hard, and stays so for ever. More than a thousand years ago, Indian thinkers used this very pot to argue about what heat does. They agreed that heat was the cause of the change. They disagreed about where the change takes place. Today a chemist says that heat supplies the activation energy, and iron in the clay then joins with oxygen. Both old schools were asking the right question: does a new property of a whole thing begin in its smallest parts?
 - e.g. A raw mango turning yellow and sweet in a basket of straw was another favourite example in these debates.
 - e.g. Pots fired with very little air come out black, because the iron joins with less oxygen.
-- **The Vaisheshika school of philosophy:** Heat breaks the pot down to its smallest parts, called paramanu. Each of these changes colour, and they join again into a red pot. It happens too fast to see. This teaching is called pilupaka, the baking of atoms.
-- **The Nyaya school of philosophy:** The pot never falls apart, for we watch the same pot go in and come out. Heat enters through the fine pores of the pot and changes the whole pot at once. This teaching is called pitharapaka, the baking of the pot.
+- **The Vaisheshika school of philosophy:** By the usual account of this school, heat breaks the pot down to its smallest parts, called paramanu. Each of these changes colour, and they join again into a red pot. It happens too fast to see. This teaching is called pilupaka, the baking of atoms.
+- **The Nyaya school of philosophy:** By the usual account of this school, the pot never falls apart, for we watch the same pot go in and come out. Heat enters through the fine pores of the pot and changes the whole pot at once. This teaching is called pitharapaka, the baking of the pot.
 - **Chemists today:** The pot stays in one piece, as Nyaya said. But the change does happen atom by atom, as Vaisheshika said: iron atoms take new partners. Neither school did experiments of the kind chemists do now, and neither knew of oxygen.
 
 ## Mostly agreed

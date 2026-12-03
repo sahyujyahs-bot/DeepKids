@@ -121,13 +121,13 @@ The Earth spins towards the east. Ground at the Equator goes round the biggest c
 
 The Western Ghats stand like a wall along India's west coast. The wind from the sea cannot go through them, so the air climbs. Higher up there is less pressure, so the air spreads out, and air that spreads out gets colder. It cools by about 6 degrees Celsius for each kilometre it climbs. Cold air cannot hold as much water vapour, so the vapour turns into drops and falls as rain. By the time the air comes down the far side, it has lost much of its water. Places there get far less rain, though they are only a short drive from the wet side.
 - e.g. Mahabaleshwar, on top of the Ghats in Maharashtra, gets more than 5,000 millimetres of rain in a year. Pune, about 100 kilometres away on the far side, gets about 700 millimetres.
-- e.g. Agumbe, in the Ghats of Karnataka, gets about 7,000 millimetres. Ballari, farther east in the same state, gets only about 500 millimetres.
+- e.g. Agumbe, in the Ghats of Karnataka, gets more than 7,000 millimetres. Ballari, farther east in the same state, gets only about 550 millimetres.
 - e.g. Breathe out onto a cold steel plate and tiny drops appear. The water vapour in your breath cooled and turned back into water.
 ### The summer monsoon reaches India in two branches and takes about five weeks to cover the country · *defined*
 **Definition:** The southwest monsoon splits at the tip of India into an Arabian Sea branch and a Bay of Bengal branch.
 
 The southern tip of India divides the wind into two. The Arabian Sea branch hits Kerala first, on about 1 June, and moves up the west coast. It reaches Mumbai on about 10 June. The Bay of Bengal branch crosses the bay to the northeast of India. There the Himalayas block the way, so the wind turns west and moves up the plain of the Ganga. It reaches Delhi at about the end of June. The two branches cover the whole country by about 8 July. These dates are averages over many years. In some years the rains have reached Kerala in the middle of May, and in others in the middle of June.
-- e.g. Mawsynram and Cherrapunji, in the Khasi hills of Meghalaya, get about 11,000 millimetres of rain a year. The hills there form a funnel that faces the wind from the Bay of Bengal.
+- e.g. Mawsynram and Cherrapunji, in the Khasi hills of Meghalaya, get more than 11,000 millimetres of rain a year. The hills there form a funnel that faces the wind from the Bay of Bengal.
 - e.g. Western Rajasthan is the last to get the monsoon and the first to lose it, so it gets the least rain.
 - e.g. The monsoon starts to leave northwest India in September and moves back southwards over about six weeks.
 ### Monsoon rain comes in wet spells and dry breaks · *defined*
