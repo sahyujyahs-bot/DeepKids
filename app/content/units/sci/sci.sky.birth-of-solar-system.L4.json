@@ -3,7 +3,7 @@
  "title": "How the solar system was born: one spinning cloud that became the Sun, the planets and the ground under you",
  "level": 4,
  "summary": {
-  "text": "Pick up a stone. How old is it, and where was its material before there was an Earth? In this lesson you roll sticky balls through puffed rice and find out why a big clump grows faster than a small one. Then you follow a cloud of gas and dust as its own gravity pulls it into a spinning disc, a Sun, eight planets, the asteroids and the comets, about 4.6 billion years ago. You also meet the evidence, which is rocks that fell from the sky, and the parts scientists still argue about, such as how the Moon was made.",
+  "text": "Pick up a stone: how old is it, and where was its material before there was an Earth? You roll sticky balls through puffed rice to see why a big clump grows faster than a small one. Then you follow a cloud of gas and dust from about 4.6 billion years ago. Its own gravity pulls it into a spinning disc, a Sun, eight planets, asteroids and comets. You also meet the evidence, which is rocks that fell from the sky, and what scientists still argue about, such as the Moon.",
   "art": "A wide flat disc of dust and gas seen at a slant, with a bright young Sun at the centre and small clumps growing in rings around it."
  },
  "intro": {
@@ -26,7 +26,7 @@
    "concept": "The Sun, the planets and the moons were all made together, about 4.6 billion years ago",
    "status": "defined",
    "definition": "The solar system is the Sun and everything that goes round it. Its parts formed together from one cloud about 4.6 billion years ago.",
-   "description": "The Sun looks nothing like the Earth, and the Earth looks nothing like the Moon. Yet they are the same age. Rocks from the Moon, rocks that fell from space and the oldest grains on the Earth all give ages close to 4.5 or 4.6 billion years. Nothing in the solar system has been found that is older than about 4.6 billion years, except tiny grains of dust that were made before the Sun. So the solar system has a birthday, and everything in it shares that birthday.",
+   "description": "The Sun looks nothing like the Earth, and the Earth looks nothing like the Moon. Yet they are the same age. Rocks from the Moon, rocks that fell from space and the oldest grains on the Earth all give ages close to 4.5 or 4.6 billion years. Nothing found in the solar system is older than about 4.6 billion years. The one exception is tiny grains of dust that were made before the Sun. So the solar system has a birthday, and everything in it shares that birthday.",
    "examples": [
     "A billion is a thousand million, or one hundred crore. So 4.6 billion years is 460 crore years.",
     "The planets are not small suns. They give off no light of their own. We see them because sunlight falls on them and bounces to our eyes.",
@@ -35,7 +35,7 @@
    "perspectives": [
     {
      "who": "Aryabhata, in the Aryabhatiya, written in 499 CE",
-     "explanation": "Aryabhata taught that the Moon and the planets have no light of their own and shine because the Sun lights them. That made them worlds, like the Earth, and not lamps. He did not write about how they were made."
+     "explanation": "Aryabhata taught, as translators read his verses, that the Moon and the planets have no light of their own and shine because the Sun lights them. So he saw them as lit worlds and not as lamps. He did not write about how they were made."
     },
     {
      "who": "Astronomers and rock scientists today",
@@ -49,19 +49,19 @@
    "concept": "How long 4.6 billion years is",
    "status": "defined",
    "definition": "4.6 billion years is 4,600,000,000 years, far longer than people, animals with bones, or even the continents in their present shapes have existed.",
-   "description": "Big numbers are easy to say and hard to feel. Try this. If you counted one number each second, without sleeping, you would need about 146 years to count to 4.6 billion. Now shrink the whole age of the solar system into one year. The Sun and planets form on 1 January. On that scale, the first humans like us appear in the last half hour of 31 December. Everything in written history fits in the last minute.",
+   "description": "Big numbers are easy to say and hard to feel. Try this. If you counted one number each second, without sleeping, you would need about 146 years to count to 4.6 billion. Now shrink the whole age of the solar system into one year. The Sun and planets form on 1 January. On that scale, the first humans like us appear in the last hour of 31 December. Everything in written history fits in the last minute. One word of care: science has no final definition of time. We use the word for what clocks and calendars count, and this lesson reads a clock that rocks carry inside them.",
    "examples": [
-    "One year has about 3 crore 15 lakh seconds. 4.6 billion divided by that number is about 146.",
+    "One year has about 3 crore 15 lakh seconds. 4.6 billion divided by that number is about 146 years.",
     "The dinosaurs that were not birds died out about 66 million years ago. On the one-year scale, that is around 26 December."
    ],
    "perspectives": [
     {
      "who": "The Puranas, old Indian texts that count time in very long ages",
-     "explanation": "The Puranas describe a kalpa, called a day of Brahma, that lasts 4.32 billion years. This number comes from a way of counting ages, and not from measuring rocks. It shows that people in India were at ease with spans of billions of years long before modern science reached them."
+     "explanation": "The Puranas describe a kalpa, called a day of Brahma, that lasts 4.32 billion years. This number comes from a way of counting ages, and not from measuring rocks. It shows that people in India were at ease with spans of billions of years long before modern science measured such spans."
     },
     {
      "who": "Geologists, who measure ages from rocks",
-     "explanation": "Their 4.6 billion years comes from counting atoms in rocks, as a later card explains. Two very different roads reached numbers of nearly the same size. Most scholars treat that as a coincidence."
+     "explanation": "Their 4.6 billion years comes from counting atoms in rocks, as a later card explains. Two very different roads reached numbers of nearly the same size. Most scholars see the match as chance, because the Puranic number was never measured from rocks."
     }
    ],
    "art": "A calendar of one year with the Sun forming on 1 January and a tiny human figure at the last half hour of 31 December.",
@@ -121,11 +121,11 @@
   {
    "concept": "The middle of the disc became the Sun",
    "status": "defined",
-   "definition": "A star is a huge ball of gas so hot and squeezed in its centre that hydrogen atoms join to make helium, which gives out light and heat.",
+   "definition": "A star is a huge ball of gas. Its centre is so hot and squeezed that hydrogen atoms join to make helium, and that gives out light and heat.",
    "description": "Nearly all of the cloud ended up in the middle. As gas piled on, the centre was squeezed harder and harder, and squeezing a gas heats it. When the centre reached about one crore degrees Celsius, hydrogen atoms began to join into helium. That joining gives out energy, and the ball began to shine. A star was born. The Sun holds about 99.8 parts in every 100 of all the matter in the solar system. All the planets, moons and other bodies together are the remaining crumbs.",
    "examples": [
     "Pump a cycle tyre quickly and feel the bottom of the pump. It gets hot, because squeezed air heats up.",
-    "If the whole solar system weighed 1,000 grams, the Sun would be about 998 grams and Jupiter most of the last 2 grams.",
+    "If the whole solar system weighed 1,000 kilograms, the Sun would be about 998 kilograms and Jupiter about 1 kilogram of the rest.",
     "Never look straight at the Sun, with eyes or through anything. Its light can damage the eye in moments."
    ],
    "perspectives": [],
@@ -145,7 +145,7 @@
    "perspectives": [
     {
      "who": "Scientists who test dust in laboratories and in space stations",
-     "explanation": "Tiny grains do stick well. But lumps the size of a cricket ball tend to bounce or break when they hit. How growth gets past that size is still argued about."
+     "explanation": "Tiny grains do stick well. In lab tests, lumps the size of a cricket ball bounce off each other or break apart. How growth gets past that size is still argued about."
     },
     {
      "who": "Anders Johansen, Andrew Youdin and others, since about 2005",
@@ -241,12 +241,12 @@
    "description": "The Moon is odd. It is very large for a planet as small as the Earth, and it has only a small iron core. The leading idea is that a body about as big as Mars struck the Earth about 4.5 billion years ago. Scientists have named that body Theia. The crash threw melted and vaporised rock into a ring round the Earth, and the ring gathered into the Moon. The crash has not been proved, and the details are argued about.",
    "examples": [
     "Astronauts of the Apollo missions brought back 382 kilograms of Moon rock between 1969 and 1972. In one important measure, the kinds of oxygen atoms they hold, Moon rocks and Earth rocks are almost the same.",
-    "In 2024, scientists from the Physical Research Laboratory in Ahmedabad reported on soil measured by the rover of India's Chandrayaan-3 near the Moon's south pole. They found that it fits the idea that the young Moon was once covered by an ocean of melted rock."
+    "The rover of India's Chandrayaan-3 measured the soil near the Moon's south pole. Scientists at the Physical Research Laboratory in Ahmedabad read the results as a fit with an old idea. The idea is that the young Moon was once covered by an ocean of melted rock."
    ],
    "perspectives": [
     {
      "who": "William Hartmann and Donald Davis in 1975, and Alastair Cameron and William Ward in 1976",
-     "explanation": "A giant crash explains the Moon's small iron core, because mostly rock from the outer layers was thrown out. It also explains why the Moon was once melted. Robin Canup's computer models from 2001 onward showed that such a crash can make a Moon of the right size."
+     "explanation": "A giant crash explains the Moon's small iron core, because mostly rock from the outer layers was thrown out. It also explains why the Moon was once melted. From 2001 onward, Robin Canup's computer models showed that such a crash can make a Moon of the right size."
     },
     {
      "who": "George Darwin, in the late 1800s",
@@ -258,7 +258,7 @@
     },
     {
      "who": "Sarah Stewart and Simon Lock, in 2018",
-     "explanation": "A plain crash should leave a Moon made mostly of Theia, which ought to differ from the Earth. They proposed a harder crash that turned the Earth into a spinning cloud of rock vapour, in which the Moon formed. That would mix everything and explain the close match."
+     "explanation": "A plain crash should make a Moon mostly from Theia, and Theia should differ from the Earth. So they proposed a harder crash. It turned the Earth into a spinning cloud of rock vapour, and the Moon formed in that cloud. The vapour mixed everything, which would explain the close match."
     }
    ],
    "art": "A Mars-sized body striking the young glowing Earth at a slant, with a ring of bright debris and a small Moon gathering in it.",
@@ -270,7 +270,7 @@
    "definition": "A meteorite is a piece of rock or metal from space that has fallen to the ground. Most are broken bits of asteroids.",
    "description": "The Earth has melted, stirred and worn down its first rocks, so they are gone. Many asteroids never melted. When a piece of one falls to the ground as a meteorite, we hold rock that has hardly changed since the planets were forming. Inside some meteorites are small pale lumps that were among the first solids to form in the hot disc. They have been dated to about 4.567 billion years. That number is where the age of the solar system comes from.",
    "examples": [
-    "In 1969 a meteorite fell near the village of Allende in Mexico, and more than two tonnes of pieces were collected. Much of what we know about the first solids comes from this meteorite.",
+    "In 1969 a meteorite fell near the village of Allende in Mexico, and pieces weighing over two tonnes were collected. Much of what we know about the first solids comes from this meteorite.",
     "The Murchison meteorite fell in Australia in 1969. In 2020 scientists reported that some dust grains inside it are older than the Sun, perhaps by a billion years or more. They are grains from earlier stars.",
     "Lonar lake in Maharashtra lies in a round crater about 1.8 kilometres wide, made when a meteorite struck long ago. Scientists do not agree on how long ago."
    ],
@@ -285,7 +285,7 @@
    "definition": "Some kinds of atom are radioactive: they change into another kind of atom at a fixed, steady rate. Counting both kinds in a rock gives the rock's age.",
    "description": "Uranium atoms slowly change into lead atoms. The rate is steady and has been measured. Half of any amount of the common kind of uranium turns into lead in about 4.5 billion years. Heat, cold and squeezing do not change this rate. So a grain that formed with uranium and no lead is a clock. Count the uranium left and the lead made, and you can work out how long the clock has run. Scientists check one such clock against others that use different atoms.",
    "examples": [
-    "In 1956 the American scientist Clair Patterson measured the lead in a meteorite and found the age of the Earth and the meteorites to be about 4.55 billion years. Later work has changed that number very little.",
+    "In 1956 the American scientist Clair Patterson measured the lead in a meteorite. He found that the Earth and the meteorites are about 4.55 billion years old. Later work has changed that number very little.",
     "To do this, Patterson had to build one of the first ultra-clean laboratories, because lead from petrol fumes was getting into every sample. He then spent years warning the world about lead in petrol.",
     "Radioactive materials are handled only in special laboratories. We never try this at home."
    ],
@@ -308,7 +308,7 @@
    "definition": "The Earth's surface is always being melted, pushed down, worn away and made again, so rocks from its first days have not lasted.",
    "description": "If the Earth is 4.5 billion years old, why not date an Earth rock? Because the Earth is an active planet. Its outer shell moves, sinks, melts and comes up again, and rain and rivers wear down what is on top. The first crust has been remade many times. The oldest bits of the Earth found so far are tiny, tough crystals called zircons from Western Australia, about 4.4 billion years old. The Moon and the asteroids are quiet, so their old rocks have survived.",
    "examples": [
-    "The grey banded rock in Lalbagh garden in Bengaluru is about three billion years old. It is among the oldest rock you can walk on in India, and it is still much younger than the Earth.",
+    "The grey banded rock in Lalbagh garden in Bengaluru is about three billion years old. It is very old rock that you can touch in a city garden, and it is still much younger than the Earth.",
     "In 2018 scientists reported zircon crystals about 4.2 billion years old in rock from the Singhbhum region of Odisha."
    ],
    "perspectives": [],
@@ -320,7 +320,7 @@
    "concept": "We can watch other solar systems being born",
    "status": "defined",
    "definition": "A protoplanetary disc is the flat disc of gas and dust around a newly formed star, in which planets grow.",
-   "description": "For about 200 years the spinning cloud was a clever idea that nobody could check. Now it can be checked. Telescopes have photographed flat discs of gas and dust around many young stars. In 2014 a group of radio dishes in the desert of Chile, called ALMA, made a sharp picture of the disc round a very young star named HL Tauri, about 450 light years away. The disc has bright rings with dark gaps between them. Many astronomers think young planets are sweeping those gaps clear.",
+   "description": "For about 200 years the spinning cloud was a clever idea that nobody could check. Now it can be checked. Telescopes have photographed flat discs of gas and dust around many young stars. In 2014 a group of radio dishes in the desert of Chile, called ALMA, made a sharp picture of a disc. It circles a very young star named HL Tauri, roughly 450 light years away. The disc has bright rings with dark gaps between them. Many astronomers think young planets are sweeping those gaps clear.",
    "examples": [
     "In the 1990s the Hubble Space Telescope showed dark, flat discs round young stars in the Orion Nebula.",
     "More than 5,000 planets have now been found going round other stars. Planet-making is common."
@@ -342,7 +342,7 @@
    "concept": "Other planet families look different from ours, so did our planets move?",
    "status": "debated",
    "definition": "Migration means a planet changing its distance from its star after it has formed.",
-   "description": "The neat story, rock near the Sun and giants far away, was written with only one example. In 1995 Michel Mayor and Didier Queloz found a planet about as heavy as half a Jupiter going round another star in about four days, far closer than Mercury is to the Sun. A giant cannot form there, because it is much too hot for ice. It must have formed far out and moved inward. If planets can move, did ours move too?",
+   "description": "The neat story, rock near the Sun and giants far away, was written with only one example. In 1995 Michel Mayor and Didier Queloz found a planet going round another star. It is about half as heavy as Jupiter. It goes round in about four days, far closer to its star than Mercury is to the Sun. A giant cannot form there, because it is much too hot for ice. It must have formed far out and moved inward. If planets can move, did ours move too?",
    "examples": [
     "Venus spins backwards compared with the other planets, and Uranus lies almost on its side. Giant crashes or strong pulls in the early days may be the cause. Nobody is sure.",
     "The Moon has huge old craters. Some scientists read them as a late burst of crashes, set off when the giant planets shifted. Others think the crashes simply tailed off slowly."
@@ -367,7 +367,7 @@
    "description": "The Earth grew in the hot inner disc, where water could not freeze into grains. Yet about seven-tenths of its surface is ocean. So where did the water come from? Scientists compare water from different places using a heavy kind of hydrogen atom. The share of this heavy hydrogen works like a fingerprint. Earth's sea water matches the water in many asteroids quite well. It does not match some comets.",
    "examples": [
     "In 2014 the European craft Rosetta measured the water of a comet called 67P. Kathrin Altwegg's team found about three times as much heavy hydrogen as in Earth's oceans.",
-    "Chandrayaan-1, India's first Moon mission, carried an instrument that helped to show in 2009 that even the Moon's dry-looking surface holds a little water."
+    "Chandrayaan-1, India's first Moon mission, carried a NASA instrument called the Moon Mineralogy Mapper. It helped to show in 2009 that even the Moon's dry-looking surface holds a little water."
    ],
    "perspectives": [
     {
@@ -393,7 +393,7 @@
    "description": "People everywhere have told how the world began. These stories are much older than telescopes, and they were not made by measuring rocks. They ask who or what is behind the world, and what our place in it is. The science in this lesson starts with a cloud that was already there. It cannot say why there was a cloud, or why there is anything. So the two do not have to fight. A family can hold a story dear and still ask what the meteorites show.",
    "examples": [
     "A meteorite's age can be measured again by anyone with the right laboratory. That is what makes it science.",
-    "No measurement can test the question 'why is there a world at all?' That is why it stays a question for thinkers, storytellers and each of us."
+    "Try asking, 'Why is there a world at all?' No measurement can test that. It stays a question for thinkers, storytellers and each of us."
    ],
    "perspectives": [
     {
@@ -406,7 +406,7 @@
     },
     {
      "who": "The Chinese story of Pangu, and the Maori story of Rangi and Papa",
-     "explanation": "In the Chinese story, the world begins as an egg from which Pangu grows and pushes the sky and the earth apart. In the Maori story of Aotearoa New Zealand, Sky Father and Earth Mother lie pressed together until their children push them apart to let in light."
+     "explanation": "In the Chinese story, the world begins as an egg. Pangu grows inside it and pushes the sky and the earth apart. In the Maori story of Aotearoa New Zealand, Sky Father and Earth Mother lie pressed together. Their children push them apart to let in light."
     },
     {
      "who": "The Book of Genesis in the Bible, and the Quran",
@@ -433,20 +433,20 @@
  ],
  "agreed": [
   {
-   "text": "The Sun, the Earth and the meteorites are built from the same kinds of atoms, in much the same shares once the light gases are set aside.",
-   "evidence": "Each kind of atom leaves its own dark lines in sunlight split into colours. When astronomers compare the amounts of elements such as iron, magnesium and silicon in the Sun with the amounts in the most unchanged meteorites, the two lists match closely."
+   "text": "The Sun, the Earth and the meteorites are made of the same kinds of atoms. The shares match, once the light gases are set aside.",
+   "evidence": "Sunlight split into colours shows dark lines, and each kind of atom makes its own lines. From the lines, astronomers measure how much iron, magnesium and silicon the Sun holds. The most unchanged meteorites hold nearly the same shares."
   },
   {
-   "text": "The Moon was once melted, at least in its outer part.",
-   "evidence": "The pale highlands of the Moon are made of a light mineral that floats to the top of melted rock. Samples from Apollo, from robot craft, and measurements near the south pole by Chandrayaan-3's rover all fit this."
+   "text": "Crashes of leftover lumps have marked almost every solid world that craft have photographed up close.",
+   "evidence": "Craft have photographed craters on the Moon, Mercury, Mars, asteroids and moons of the giant planets. On the Earth, rain, rivers and moving ground have hidden most of them. Even so, about two hundred are known, from Lonar lake to rings more than a hundred kilometres wide."
   },
   {
    "text": "Jupiter still steers the small bodies of the solar system.",
-   "evidence": "The asteroid belt has empty lanes at exactly the distances where an asteroid would go round the Sun twice or three times for each round of Jupiter. Jupiter's repeated pull cleared those lanes. Daniel Kirkwood pointed them out in 1866."
+   "evidence": "The asteroid belt has empty lanes. They lie at the distances where an asteroid would go round the Sun two or three times for each round of Jupiter. Jupiter's repeated pull cleared those lanes. Daniel Kirkwood pointed them out in 1866."
   },
   {
-   "text": "Planets form in the first few million years of a star's life.",
-   "evidence": "Surveys of groups of young stars show that most stars about a million years old have gas discs, and very few stars ten million years old still do."
+   "text": "Stars are born in groups, not one at a time.",
+   "evidence": "In the Orion Nebula, telescopes show hundreds of very young stars packed within a few light years of each other. Many are still wrapped in their own discs. The Sun probably began in a crowd like that, which has long since drifted apart."
   }
  ],
  "challenging": [
@@ -460,7 +460,7 @@
   },
   {
    "claim": "The Moon formed from a ring of rock thrown out when a Mars-sized body struck the Earth.",
-   "who": "William Hartmann, Donald Davis, Alastair Cameron, William Ward and Robin Canup",
+   "who": "Robin Canup's computer models, and the 1970s papers of Hartmann, Davis, Cameron and Ward",
    "for": "It explains the Moon's large size, its small iron core, its once-melted surface and the tilt and spin of the Earth and Moon.",
    "against": "A simple crash should build the Moon mostly from the body that struck, yet Moon rock and Earth rock match almost exactly. Supporters answer with harder crashes that mix everything, or with a striker that formed close to the Earth.",
    "status": "accepted",
@@ -515,7 +515,7 @@
    "hint": "Think about which of them can be checked with a measurement, and which answers a question no measurement reaches."
   },
   {
-   "q": "The calcium in your bones and the iron in your blood were once dust in the cloud. Is it right to say that you are 4.6 billion years old, or nine?",
+   "q": "Almost every atom in your body is older than the Sun. Is it right to say that you are 4.6 billion years old, or nine?",
    "kind": "big",
    "hint": "Think about what 'you' names: the atoms, or the pattern they are in just now."
   },
@@ -591,24 +591,24 @@
   },
   "three": {
    "who_am_i": "The calcium in your bones and the iron in your blood were dust in that cloud. They were gathered into the Earth, then into soil, food and you. You were not placed on the Earth from somewhere else. You are a part of the cloud that has gathered for a while into the shape of a child.",
-   "what_is_life": "Life on Earth began on a planet that had the right distance from the Sun, water from a source still argued about, and a Moon from a crash. Living beings are what this gathered dust went on to do. Life did not arrive on a finished stage. Life is a later chapter of the same gathering.",
+   "what_is_life": "Life on Earth began on a planet at the right distance from the Sun for liquid water. Where that water came from is still argued about. Living beings are what this gathered dust went on to do. Life did not arrive on a finished stage. Life is a later chapter of the same gathering.",
    "what_is_this_world": "The world looks like many separate things: a Sun, eight planets, a Moon, stones, seas. Their birth shows one cloud that fell together and sorted itself by heat and gravity. The separateness came later, and it came from within."
   },
-  "thread": "Follow any thing back far enough and you reach the same cloud. The stone, the sea, the crow on the wire and you share one beginning and one material. That is a finding of rock science, and it also points somewhere. If everything here was gathered from one cloud, then 'my body' and 'the world' are two names for parts of one gathering. Consciousness is the ground from which the cloud, the gathering and the one who asks about it all arise. Many scientists do not take that last step, and their view is given below.",
+  "thread": "Follow any thing back far enough and you reach the same cloud. The stone, the sea, the crow on the wire and you share one beginning and one material. That is a finding of rock science, and it also points somewhere. If everything here was gathered from one cloud, then 'my body' and 'the world' are two names for parts of one gathering. Some traditions go one step further. They say that consciousness is the ground from which the cloud, the gathering and the one who asks about it all arise. Science has no test for that step, and many scientists do not take it. Their view is given below.",
   "teachings": [
    {
     "source": "Chandogya Upanishad, the teaching of Uddalaka to his son Shvetaketu about clay",
-    "teaching": "By knowing one lump of clay, the father says, everything made of clay is known. The pot and the lamp are names and shapes. The clay is what is really there.",
-    "link": "The sage is speaking of the one reality behind all things, and not of planets. The lesson gives a small, checkable picture of the same thought: the Sun, the Earth and the Moon are shapes, and one cloud is the clay."
+    "teaching": "By knowing one lump of clay, the father says, everything made of clay is known. Every pot, plate or lamp is only a name and a shape. The clay is what is really there.",
+    "link": "The sage is speaking of the one reality behind all things, and not of planets. The lesson gives a small, checkable picture of the same thought. The Sun, the Earth and the Moon are shapes, and one cloud is the clay."
    },
    {
     "source": "Rig Veda, the Nasadiya hymn",
     "teaching": "The hymn asks what there was before there was anything, and who could know. It ends by saying that perhaps the one who watches from the highest place knows, or perhaps does not know.",
-    "link": "The lesson's science begins with a cloud that was already there. It stops, honestly, at the same edge where the hymn stops and asks."
+    "link": "On where the cloud itself came from, the lesson's science stops at the same edge as the hymn, and it asks too."
    },
    {
     "source": "Thich Nhat Hanh, a Buddhist teacher from Vietnam, in his teaching on 'interbeing'",
-    "teaching": "Look deeply at a sheet of paper, he taught, and you find the cloud that rained on the tree, the sunshine and the person who cut the tree. Nothing exists by itself alone.",
+    "teaching": "He taught that if you look deeply at a sheet of paper, you find the cloud that rained on the tree. You also find the sunshine and the person who cut the tree. Nothing exists by itself alone.",
     "link": "Look deeply at a stone and you find a planet, a disc, a cloud and older stars. The lesson's history of the stone is one long chain of this kind."
    }
   ],
@@ -649,7 +649,7 @@
    "why_open": "A giant crash fits most of the evidence. It does not easily explain why Moon rock and Earth rock match so closely. Several versions of the crash are being tested against Moon samples."
   },
   {
-   "q": "Where did the Earth's water come from?",
+   "q": "Which sources brought the Earth's water, and how much came from each?",
    "why_open": "The fingerprint of Earth's water matches many asteroids, some meteorites of the Earth's own building material, and a few comets. The shares from each source are not known."
   },
   {
@@ -675,7 +675,7 @@
    "Kathrin Altwegg and others, water of comet 67P measured by Rosetta, Science, 2015",
    "Laurette Piani and others, 'Earth's water may have been inherited from material similar to enstatite chondrite meteorites', Science, 2020",
    "Philipp Heck and others, ages of presolar grains in the Murchison meteorite, Proceedings of the National Academy of Sciences, 2020",
-   "Santosh Vadawale and others, Chandrayaan-3 rover measurements of lunar soil, Nature, 2024",
+   "Santosh Vadawale and others, Chandrayaan-3 rover measurements of lunar soil, Nature (year to be checked)",
    "ISRO mission pages for Chandrayaan-1, Chandrayaan-3 and the Mars Orbiter Mission",
    "Aryabhata, Aryabhatiya, 499 CE, in the translation by Walter Eugene Clark"
   ]
@@ -714,7 +714,8 @@
    "Moon formed about 4.5 billion years ago; Lalbagh rock about 3 billion years; people like us about 300,000 years; the positions on the 4.6 metre string (10 cm, 160 cm, 6.6 cm from the end)",
    "DART hit the asteroid Dimorphos in 2022; the Hayabusa2 capsule used a parachute",
    "Planets and a Moon shine by reflected sunlight; Moon edge craters are easiest to see near the line between light and dark; the Moon moves a little more than a fist's width east each evening at the same time",
-   "A hand pump's lower barrel warms after 30 fast strokes (an untested home effect)"
+   "A hand pump's lower barrel warms after 30 fast strokes (an untested home effect)",
+   "Added in review: hundreds of young stars in the Orion Nebula within a few light years; about 200 known impact craters on Earth, some over 100 km wide; the Moon Mineralogy Mapper was a NASA instrument on Chandrayaan-1; the year of the Chandrayaan-3 soil paper (Vadawale and others) is unchecked; Singhbhum zircons about 4.2 billion years, 2018 (unchecked)"
   ],
   "flashcard_words": [
    "solar system",
@@ -769,7 +770,7 @@
   {
    "term": "billion",
    "meaning": "A thousand million, written 1,000,000,000. In the Indian way of counting it is one hundred crore.",
-   "example": "The solar system is about 4.6 billion years old, which is about 460 crore years.",
+   "example": "The solar system is about 4.6 billion years old, which is roughly 460 crore years.",
    "art": "A row of ten crore-sized blocks stacked ten high to make a billion."
   },
   {
@@ -1024,7 +1025,7 @@
    ],
    "materials": [
     {
-     "item": "about 100 grams of atta (a full cup), made into a soft dough that is a little sticky",
+     "item": "roughly 100 grams of atta (a full cup), made into a soft dough that is a little sticky",
      "qty": 1
     },
     {
@@ -1054,7 +1055,7 @@
    ],
    "record": "Fill in the table for each of the three sets. After each roll, count all the pieces stuck on the ball. The new ones are the total now minus the total before. Then write three sentences: what I think, what I saw, and why.",
    "context": "In this experiment you roll a small and a big sticky ball over puffed rice. You find out whether the big ball gathers faster. This is the way the small lumps in the young solar system grew into planets.",
-   "safety": "Puffed rice pieces and dough balls can choke a child under five, so keep them away from small children. Wash hands after handling the dough and put it in the bin afterwards.",
+   "safety": "Puffed rice pieces and dough balls can choke a child under five, so keep them away from small children. Wash hands after handling the dough and put it in the bin afterwards. Atta is wheat flour: if anyone at home is allergic to wheat, use dry rava or let someone else handle the dough.",
    "setup": [
     {
      "art": "Two dough balls on a steel plate, one the size of a marble and one the size of a lemon, with a bowl of water beside them.",
@@ -1077,11 +1078,11 @@
     {
      "id": "s1",
      "mins": 5,
-     "do": "Knead about 100 grams of atta with a little water into a soft dough that sticks lightly to a finger. Pinch off a marble-sized ball and a lemon-sized ball and roll both smooth. Spread a thin layer of puffed rice, one piece deep, along a 25 centimetre path on the plate.",
+     "do": "Knead roughly 100 grams of atta with a little water into a soft dough that sticks lightly to a finger. Pinch off a marble-sized ball and a lemon-sized ball and roll both smooth. Spread a thin layer of puffed rice, one piece deep, along a 25 centimetre path on the plate.",
      "say": "We are going to make two small worlds in a cloud of puffed rice. One is small and one is big. What do you think will happen when they roll?",
      "kid": "Make two balls of dough. One is as small as a marble. One is as big as a lemon. Spread puffed rice along the plate.",
      "adult": false,
-     "parent": "If the dough leaves crumbs on the plate, it is too dry. Add a few drops of water. If it leaves dough on your hand, work in a little more atta. Keep both balls from the same dough."
+     "parent": "If the dough leaves crumbs on the plate, it is too dry. Add a few drops of water. If it leaves dough on your hand, work in a little more atta. Keep both balls from the same dough. No puffed rice? Dry rava (sooji) also sticks to the dough. For sets 2 and 3, pull every piece of rice off the dough and knead it again before you make clean balls."
     },
     {
      "id": "s2",
@@ -1118,7 +1119,7 @@
        ]
       }
      ],
-     "parent": "Press the same way for both balls. Use a fresh layer each time. If you lose count, start that roll again with a fresh layer."
+     "parent": "Press the same way for both balls. Use a fresh layer each time. If you lose count, start that roll again with a fresh layer. A marble-sized ball may be fully covered after one or two rolls. Then it picks up 0 new pieces. Write 0: that is a real result."
     },
     {
      "id": "s4",
@@ -1209,7 +1210,7 @@
      "say": "Touch the pump here. Is it warm, cool or the same as the room? We will touch it again.",
      "kid": "Fit the pump to the tyre. Touch the lower end of the pump. Write how it feels.",
      "adult": false,
-     "parent": "Use a tyre or ball that is not already hard, so that the strokes get easier to push but can still be done. If it is already full, let some air out first."
+     "parent": "Use a tyre or ball that is not already hard, so that the strokes get easier to push but can still be done. If it is already full, let some air out first. After each try, let a little air out of the tyre so the strokes stay easy."
     },
     {
      "id": "s2",
@@ -1431,10 +1432,10 @@
     },
     {
      "id": "g1s2",
-     "mins": 10,
-     "do": "Play rounds 1 to 4. In each round, find who has the most mass, draw cards, keep what the rules allow and update the score sheet.",
+     "mins": 12,
+     "do": "Play rounds 1 to 5. In each round, find who has the most mass, draw cards, keep what the rules allow and update the score sheet.",
      "say": "Who has the most mass? That player draws 3 and keeps 2. Why does the biggest lump get extra?",
-     "kid": "Play 4 rounds. Draw 2, keep 1. Write your mass.",
+     "kid": "Play 5 rounds. Draw 2, keep 1. Write your mass.",
      "adult": false,
      "ask": [
       {
@@ -1449,10 +1450,10 @@
     },
     {
      "id": "g1s3",
-     "mins": 8,
-     "do": "Play rounds 5 to 8. The big cloud cards cannot be kept now. Handle any giant impact cards as the rules say.",
+     "mins": 6,
+     "do": "Play rounds 6 to 8. The big cloud cards cannot be kept now. Handle any giant impact cards as the rules say.",
      "say": "The big cloud cards cannot be kept now. What happened to the hydrogen and helium in the real disc?",
-     "kid": "Play rounds 5 to 8. The big cloud cards are out.",
+     "kid": "Play rounds 6 to 8. The big cloud cards are out.",
      "adult": false,
      "ask": [
       {
@@ -1565,7 +1566,7 @@
     {
      "id": "a1s3",
      "mins": 6,
-     "do": "Mark the end of the non-bird dinosaurs about 66 million years ago. That is 6.6 centimetres from the right end. Then try to place people like us, who are only about 300,000 years old.",
+     "do": "Mark the end of the non-bird dinosaurs about 66 million years ago. That is 6.6 centimetres from the right end. Then try to place people like us, who are only some 300,000 years old.",
      "say": "The dinosaurs ended 66 million years ago. How many centimetres from today is that? And where would we put people like us?",
      "kid": "Put a flag 6.6 centimetres from the right end for the dinosaurs. Find where people like us would go.",
      "adult": false,
@@ -1578,7 +1579,7 @@
        ]
       }
      ],
-     "parent": "300,000 years is 0.03 centimetres, which is about 0.3 of a millimetre. The width of a pencil line is bigger. A child's whole life is about 0.001 centimetre. Say 'about' for both numbers."
+     "parent": "300,000 years is 0.03 centimetres, which is about 0.3 of a millimetre. The width of a pencil line is bigger. A child's whole life is far thinner still, about a millionth of a centimetre. Say 'about' for both numbers."
     },
     {
      "id": "a1s4",
@@ -1781,7 +1782,7 @@
      "say": "The Moon is covered with craters. Do you think a faster crash makes a bigger hole? Why?",
      "kid": "Make a flat bed of flour. Dust the top with cocoa.",
      "adult": false,
-     "parent": "Do not press the flour down. A loose, flat bed shows craters best. If cocoa is not at home, use a pinch of turmeric or ground pepper."
+     "parent": "Do not press the flour down. A loose, flat bed shows craters best. If cocoa is not at home, use a pinch of turmeric or ground pepper. Use a layer about 2 centimetres deep, which is roughly 700 grams of flour in a tray 30 by 20 centimetres."
     },
     {
      "id": "a3s2",
@@ -1808,7 +1809,7 @@
        ]
       }
      ],
-     "parent": "The higher drop should give wider craters in most homes. If the craters look the same, check that the marble is dropped without a push and the flour bed is smooth. Real impacts are far faster than a dropped marble."
+     "parent": "The higher drop should give wider craters in most homes. If the craters look the same, check that the marble is dropped without a push and the flour bed is smooth."
     },
     {
      "id": "a3s4",
@@ -1948,7 +1949,7 @@
     {
      "day": 1,
      "mins": 17,
-     "what": "Find a day just after the new Moon (the day after amavasya). Choose a landmark. Draw the first Moon about an hour after sunset."
+     "what": "Find a day just after the new Moon (one or two days after amavasya). Choose a landmark. Draw the first Moon about half an hour after sunset."
     },
     {
      "day": 2,
@@ -2010,7 +2011,7 @@
     {
      "id": "p1s2",
      "mins": 7,
-     "do": "Go out about an hour after sunset. Draw the lit part of the Moon as you see it, and mark the Moon's place against your landmark. Write the date and the time.",
+     "do": "Go out about half an hour after sunset. Draw the lit part of the Moon as you see it, and mark the Moon's place against your landmark. Write the date and the time.",
      "say": "What shape is the lit part? Where is it, compared with your landmark?",
      "kid": "Draw the lit part of the Moon. Write the time.",
      "adult": false,
@@ -2347,14 +2348,14 @@
     },
     {
      "t": "mcq",
-     "p": "Mud flies off a spinning potter's wheel. Where does it land?",
+     "p": "A salad spinner whirls wet leaves very fast. Where does the water go?",
      "opts": [
       "Straight up",
       "Straight down",
-      "In a flat ring round the wheel"
+      "Sideways, out to the wall of the bowl"
      ],
      "a": 2,
-     "why": "Things leaving a spinning wheel go out sideways. The same spin helped to make the cloud into a flat disc. Mud does not go up or down.",
+     "why": "Water leaving a spinning thing goes out sideways. The same spin helped to flatten the cloud into a disc. Water does not go up or down.",
      "outcome": 1
     },
     {
@@ -2379,8 +2380,8 @@
      "t": "write",
      "p": "Write one thing about the birth of the solar system that nobody knows. How might someone find out?",
      "lines": 3,
-     "a": "Any open question with a way to test it. Examples are how pebbles grow into big lumps, how the Moon was made, where the Earth's water came from, whether the giant planets moved, or whether planet families like ours are common.",
-     "why": "The strongest answers point to evidence that could be found, such as a sample from a comet or a picture of a disc with a planet in a gap.",
+     "a": "Any open question with a way to test it. Examples are how pebbles grow into big lumps and how the Moon was made. Others are where the Earth's water came from, whether the giant planets moved, and whether planet families like ours are common.",
+     "why": "The strongest answers point to evidence that could be found. One example is a sample from a comet. Another is a picture of a disc with a planet in a gap.",
      "outcome": 7
     },
     {
@@ -2511,8 +2512,8 @@
     },
     {
      "t": "draw",
-     "p": "Draw a graph of atoms left against time for a clock that starts with 800 atoms. Show four points.",
-     "a": "Points at 800, 400, 200 and 100 at equal steps of time, joined by a curve that falls steeply at first and then flattens.",
+     "p": "Draw a graph of atoms left against time for a clock that starts with 640 atoms. Show four points.",
+     "a": "Points at 640, 320, 160 and 80 at equal steps of time, joined by a curve that falls steeply at first and then flattens.",
      "why": "Halving each time gives a curve that falls fast at first and then slowly.",
      "outcome": 4
     },
@@ -2637,7 +2638,7 @@
      "t": "write",
      "p": "What would count as evidence for the giant-impact idea? What would count against it?",
      "lines": 3,
-     "a": "For: Moon rock that matches Earth rock in some measures, a small iron core, a once-melted Moon, and computer models of crashes that make a Moon of the right size. Against: a Moon that differs sharply from Earth rock. A strong answer says what each would show.",
+     "a": "For: Moon rock that matches Earth rock in some measures, a small iron core and a once-melted Moon. Computer models of crashes also make a Moon of the right size. Against: a Moon that differs sharply from Earth rock. A strong answer says what each would show.",
      "why": "Naming evidence on both sides shows that you can test an idea and not only believe it.",
      "outcome": 5
     },
@@ -2832,7 +2833,7 @@
    "t": "mcq",
    "p": "Why is a meteorite a better time capsule than a mountain rock?",
    "opts": [
-    "Its asteroid hardly changed since the start",
+    "It comes from an asteroid that has hardly changed since the start",
     "It is made of atoms not found on Earth",
     "Mountain rocks cannot be measured"
    ],
@@ -2930,7 +2931,7 @@
   "Sample-return craft bring home pieces of asteroids. Japan's Hayabusa2 returned grains from the asteroid Ryugu in 2020. They were studied in laboratories to learn about the early solar system, and they needed a capsule that landed unbroken.",
   "In 2022 a United States craft named DART hit a small asteroid on purpose to see whether a crash could change its path. The idea is that, if a dangerous asteroid is ever found, we may learn to turn it aside.",
   "Astronomers hunting for new planets look for flat discs of gas and dust round young stars. The picture of a disc with gaps tells them where to look for planets that are still being made.",
-  "India's Chandrayaan-3 rover measured the soil near the Moon's south pole. Scientists at the Physical Research Laboratory in Ahmedabad used the results to test an idea. The idea is that the young Moon was once covered by an ocean of melted rock.",
+  "Indian scientists used the Chandrayaan-3 rover's soil measurements near the Moon's south pole as a new test of how the young Moon cooled. Every new reading from the Moon can support an old idea or push against it.",
   "Space agencies count craters on the Moon and on Mars to estimate how old a surface is. A surface with few craters is younger than one packed with them, and this helps to choose safe landing places."
  ],
  "spotted": [
@@ -2987,8 +2988,8 @@
    "a": "It was already full."
   },
   {
-   "j": "What did gravity say to the apple?",
-   "a": "'I am falling for you.'"
+   "j": "Why was the sticky dough ball so popular in the puffed-rice test?",
+   "a": "Everybody stuck to it."
   },
   {
    "j": "Why was the comet so good at telling stories?",
@@ -3009,7 +3010,7 @@
  ],
  "maths": [
   {
-   "problem": "The 4.6 metre string stands for 4.6 billion years, with 1 centimetre for 10 million years. The dinosaurs that were not birds died out about 66 million years ago. How far from the right-hand end of the string is that? And people like us have lived for about 300,000 years. How far is that, in millimetres?",
+   "problem": "The 4.6 metre string stands for 4.6 billion years, with 1 centimetre for 10 million years. The last dinosaurs that were not birds lived about 66 million years ago. How far from the right-hand end of the string is that? And people like us have lived for some 300,000 years. How far is that, in millimetres?",
    "answer": "6.6 centimetres from the end. About 0.3 of a millimetre.",
    "explain": "66 million ÷ 10 million = 6.6 centimetres. 300,000 ÷ 10 million = 0.03 centimetres, which is 0.3 of a millimetre. A pencil line is wider than that.",
    "math_unit": "math.measurement-basics.scale-models.L4",
@@ -3020,7 +3021,7 @@
   {
    "problem": "A grain starts with 640 radioactive atoms. After each equal stretch of time, half of those left change. Write how many are left after 1, 2, 3, 4, 5 and 6 stretches. After how many stretches are fewer than 10 left?",
    "answer": "320, 160, 80, 40, 20, 10. After 7 stretches, with 5 left, there are fewer than 10.",
-   "explain": "Halve each number. 640 ÷ 2 = 320, 320 ÷ 2 = 160, 160 ÷ 2 = 80, 80 ÷ 2 = 40, 40 ÷ 2 = 20, and 20 ÷ 2 = 10. After 6 stretches there are exactly 10, which is not fewer than 10. After 7, there are 5.",
+   "explain": "Halve each number. 640 ÷ 2 = 320. Then 320 ÷ 2 = 160, and 160 ÷ 2 = 80. Next 80 ÷ 2 = 40, and 40 ÷ 2 = 20. Last, 20 ÷ 2 = 10. After 6 stretches there are exactly 10, which is not fewer than 10. After 7, there are 5.",
    "math_unit": "math.patterns.number-patterns.L4",
    "how": "a2",
    "context": "This problem uses the same halving pattern as the paper-square clock.",
@@ -3028,8 +3029,8 @@
   },
   {
    "problem": "Suppose the Sun is 998 of every 1,000 parts of the solar system's matter. What fraction is left for everything else? What percentage of the whole is that?",
-   "answer": "2 in 1,000, which is 1 in 500, which is 0.2 in every 100, or 0.2 per cent.",
-   "explain": "1,000 - 998 = 2. 2 ÷ 1,000 = 0.002, which is 0.2 per cent. 2 in 1,000 is the same as 1 in 500.",
+   "answer": "2 in 1,000, which is 1 for every 500, which is 0.2 in every 100, or 0.2 per cent.",
+   "explain": "1,000 - 998 = 2. 2 ÷ 1,000 = 0.002, which is 0.2 per cent. 2 in 1,000 is the same as 1 for every 500.",
    "math_unit": "math.fractions.decimals-and-percentages.L4",
    "context": "This problem shares out the matter of the solar system between the Sun and everything else.",
    "why_maths": "Writing the same share as a fraction, a decimal and a percentage shows how small the planets are beside the Sun."
@@ -3129,7 +3130,7 @@
    "used_in": [
     "a3"
    ],
-   "plan": "Use round dry chana or round pebbles of the same size."
+   "plan": "Round pebbles or dry chana of one size will do."
   },
   {
    "id": "b-cocoa",
@@ -3212,6 +3213,18 @@
     "ws-challenge"
    ],
    "plan": "Copy the cards by hand on card or old paper, and answer the worksheets in a notebook."
+  },
+  {
+   "id": "b-flour",
+   "item": "Wheat flour (atta or maida), 1 kilogram",
+   "kind": "material",
+   "why": "The soft dough for the sticky-ball test needs roughly 100 grams, and the crater tray needs roughly 700 grams. About ₹40 to ₹60 at any grocery.",
+   "url": "https://www.amazon.in/s?k=wheat+flour+1+kg",
+   "used_in": [
+    "e1",
+    "a3"
+   ],
+   "plan": "Use dry rava (sooji) for the crater tray. The dough needs atta, which most kitchens already have."
   }
  ],
  "warmup": [

@@ -739,5 +739,2451 @@
    "embolism",
    "starch"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Cell",
+   "meaning": "A tiny living room. Every plant is built from cells, and each cell is alive.",
+   "example": "The skin of an onion is a sheet of cells laid side by side, like faint bricks.",
+   "art": "A sheet of onion skin with a magnified circle showing rows of small cells."
+  },
+  {
+   "term": "Microscope",
+   "meaning": "A tool with lenses that makes tiny things look much bigger.",
+   "example": "Under a school microscope, the cells of a leaf's skin look like the pieces of a jigsaw.",
+   "art": "A child looking into a school microscope with a leaf skin picture beside her."
+  },
+  {
+   "term": "Cell membrane",
+   "meaning": "A very thin skin round the living part of a cell. The membrane chooses what may go in and out.",
+   "example": "A cell lets water in and keeps many other things out, because of the membrane.",
+   "art": "A cell cut open to show a thin line just inside the wall."
+  },
+  {
+   "term": "Cytoplasm",
+   "meaning": "The clear living jelly inside a cell, where the cell's work is done.",
+   "example": "In the leaf cells of a water plant, the cytoplasm streams slowly round the edge.",
+   "art": "A cell with swirling arrows inside the jelly."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "A rounded body in a cell that holds the cell's instructions.",
+   "example": "Every cell of an orchid leaf has a nucleus.",
+   "art": "A cell with a round body near the middle labelled nucleus."
+  },
+  {
+   "term": "DNA",
+   "meaning": "A long molecule that carries the instructions for building and running a living cell.",
+   "example": "DNA in the nucleus of a root cell tells the cell how to grow.",
+   "art": "A twisted ladder drawn inside a cell nucleus."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A tiny piece of matter made of atoms joined together, far too small to see.",
+   "example": "A molecule of water is made of three atoms joined together.",
+   "art": "A water molecule drawn as three joined balls."
+  },
+  {
+   "term": "Cell wall",
+   "meaning": "A stiff layer that a plant cell builds round the outside of the cell membrane.",
+   "example": "A raw carrot snaps because its cell walls break.",
+   "art": "A cell like a balloon inside a cardboard box, with the box labelled wall."
+  },
+  {
+   "term": "Cellulose",
+   "meaning": "A tough material that plants build from sugar into long threads. Most plant cell walls are made of it.",
+   "example": "Cotton is almost pure cellulose.",
+   "art": "A cotton boll with a magnified circle showing long threads."
+  },
+  {
+   "term": "Lignin",
+   "meaning": "A hard material that fills the walls of wood cells and makes them stiff and waterproof.",
+   "example": "Lignin makes the trunk of a tree hard.",
+   "art": "A tree trunk cut across with the wood cells shaded dark."
+  },
+  {
+   "term": "Fibre",
+   "meaning": "A long, thick-walled plant cell, or a bundle of them, used for making rope, cloth or paper.",
+   "example": "Jute and coir are plant fibres.",
+   "art": "A coil of jute rope beside a coir mat."
+  },
+  {
+   "term": "Vacuole",
+   "meaning": "A large sac of watery sap inside a grown plant cell.",
+   "example": "When a plant has enough water, each vacuole is full and presses on the wall.",
+   "art": "A plant cell with a big blue sac filling most of the space."
+  },
+  {
+   "term": "Turgor",
+   "meaning": "The pressing of the full vacuole against the cell wall, which makes the cell tight and firm.",
+   "example": "Turgor keeps a fresh coriander stalk standing up.",
+   "art": "A tight cell pressing outwards on its wall, with small arrows."
+  },
+  {
+   "term": "Wilting",
+   "meaning": "Drooping of a plant when its cells lose water and go slack.",
+   "example": "A coriander bunch left on the counter wilts by evening.",
+   "art": "Two coriander bunches, one standing and one drooping."
+  },
+  {
+   "term": "Chloroplast",
+   "meaning": "A small green body inside a leaf cell where sunlight is used to make sugar.",
+   "example": "Chloroplasts make a leaf green.",
+   "art": "A leaf cell with small green ovals in it."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "A gas in the air that plants use, with water and sunlight, to make sugar. People and other animals breathe it out.",
+   "example": "A leaf takes in carbon dioxide through its pores.",
+   "art": "Arrows carrying gas into a leaf, labelled carbon dioxide."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living beings, each a single cell, found almost everywhere.",
+   "example": "Bacteria in curd turn milk into curd.",
+   "art": "A bowl of curd with a magnified circle of small cells."
+  },
+  {
+   "term": "Tissue",
+   "meaning": "A group of similar cells that do one job together.",
+   "example": "The strings in a drumstick are tissue that carries water and sugar.",
+   "art": "A group of matching cells outlined together in a leaf drawing."
+  },
+  {
+   "term": "Epidermis",
+   "meaning": "The skin of a plant, usually one layer of cells thick.",
+   "example": "The epidermis of a leaf covers the whole surface.",
+   "art": "A leaf cut across with a thin outer layer coloured."
+  },
+  {
+   "term": "Cuticle",
+   "meaning": "A thin waxy layer over the skin of a leaf that water cannot pass through.",
+   "example": "Water rolls off a lotus leaf in drops because of the cuticle.",
+   "art": "Drops of water rolling off a lotus leaf."
+  },
+  {
+   "term": "Stoma",
+   "meaning": "A tiny pore in the skin of a leaf, with two guard cells beside it. More than one are called stomata.",
+   "example": "The underside of a leaf can have hundreds of stomata in each square millimetre.",
+   "art": "A leaf skin picture with a pore between two bean-shaped cells."
+  },
+  {
+   "term": "Guard cell",
+   "meaning": "One of a pair of bean-shaped cells that open and close a stoma.",
+   "example": "In light, the guard cells swell and the pore opens.",
+   "art": "Two bean-shaped cells with a gap between them."
+  },
+  {
+   "term": "Potassium",
+   "meaning": "A mineral that moves into guard cells to open a stoma.",
+   "example": "Potassium flows into the guard cells and water follows.",
+   "art": "Small dots moving into a guard cell with an arrow."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid natural material found in rock and soil, such as salt or potassium compounds. Plants take up minerals in water.",
+   "example": "Salt is a mineral, and plants take up other minerals through their roots.",
+   "art": "A grain of salt beside a rock with a root reaching into soil."
+  },
+  {
+   "term": "Vapour",
+   "meaning": "A substance in the form of a gas, such as water vapour.",
+   "example": "Steam above a pot is water vapour that has cooled into tiny drops.",
+   "art": "A pot with a cloud above it."
+  },
+  {
+   "term": "Evaporate",
+   "meaning": "To change from a liquid into a gas.",
+   "example": "Wet clothes dry on a line because the water evaporates.",
+   "art": "A wet cloth on a line with small arrows leaving it."
+  },
+  {
+   "term": "Transpiration",
+   "meaning": "The loss of water as vapour from a plant, mostly through open stomata.",
+   "example": "A large tree gives off many litres of water through its leaves on a hot day.",
+   "art": "A tree with small arrows rising from every leaf."
+  },
+  {
+   "term": "Xylem",
+   "meaning": "The tissue that carries water and minerals up from the roots. Its pipes are the empty walls of dead cells.",
+   "example": "The wood of a tree is xylem.",
+   "art": "A tree with blue lines running from the roots to the leaves."
+  },
+  {
+   "term": "Phloem",
+   "meaning": "The tissue that carries sugar from the leaves to the parts that need it. Its pipe cells stay alive.",
+   "example": "Phloem carries sugar to a ripening mango.",
+   "art": "A tree with orange lines running from the leaves to the roots and fruit."
+  },
+  {
+   "term": "Sap",
+   "meaning": "The watery liquid inside a plant.",
+   "example": "Clear sap wells up from a cut banana stump.",
+   "art": "A cut stem with a drop of clear liquid at its end."
+  },
+  {
+   "term": "Cohesion",
+   "meaning": "The way water molecules cling to each other.",
+   "example": "Cohesion holds the water in a xylem pipe together like a thread.",
+   "art": "A thin thread of water with the molecules shown as linked dots."
+  },
+  {
+   "term": "Tension",
+   "meaning": "A pull that stretches something.",
+   "example": "The pull of the leaves puts the water in the xylem under tension.",
+   "art": "A rope pulled tight between two hands."
+  },
+  {
+   "term": "Root pressure",
+   "meaning": "A gentle push from the roots on the water in the xylem.",
+   "example": "Root pressure pushes sap up a short plant at night.",
+   "art": "Roots with small arrows pushing water upwards."
+  },
+  {
+   "term": "Guttation",
+   "meaning": "Drops of water pushed out through special pores at the edge of a leaf, usually at night or very early morning.",
+   "example": "Drops stand along the edges of a colocasia leaf at sunrise.",
+   "art": "A leaf edge with a row of small drops."
+  },
+  {
+   "term": "Meristem",
+   "meaning": "A place in a plant where cells keep dividing to make new cells.",
+   "example": "The tip of every root has a meristem.",
+   "art": "A root tip with a few small young cells shaded."
+  },
+  {
+   "term": "Root hair",
+   "meaning": "A very thin outgrowth from a root skin cell that reaches into the soil.",
+   "example": "Root hairs take up water from the soil.",
+   "art": "A root with fine hairs spreading into soil."
+  },
+  {
+   "term": "Cambium",
+   "meaning": "A thin layer of dividing cells under the bark that makes a trunk thicker each year.",
+   "example": "The cambium adds new xylem inside and new phloem outside.",
+   "art": "A tree trunk cut across with a thin ring coloured."
+  },
+  {
+   "term": "Plasmodesmata",
+   "meaning": "Very fine channels through the walls between plant cells that join their living jelly.",
+   "example": "Sugar and signals can pass from one cell to the next through plasmodesmata.",
+   "art": "Two cells with thin threads running through the wall between them."
+  },
+  {
+   "term": "Embolism",
+   "meaning": "A bubble of air or vapour that blocks a xylem pipe.",
+   "example": "In a drought, a bubble can block a xylem pipe so that no water flows through.",
+   "art": "A xylem pipe with an air bubble in it."
+  },
+  {
+   "term": "Starch",
+   "meaning": "A store of sugar that plants keep in their cells, in a form that does not dissolve in water.",
+   "example": "A potato is full of starch.",
+   "art": "A cut potato with a magnified circle of small grains."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "A trace of old life kept in rock, such as a leaf, a shell or a bone.",
+   "example": "A leaf pressed into stone shows a plant who lived long ago.",
+   "art": "A grey rock with the print of a leaf in it."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word for what lets anything move, grow or change. Science uses it all the time, but has no final definition of what energy is.",
+   "example": "A leaf uses the energy of sunlight to make sugar.",
+   "art": "Sunlight falling on a green leaf with an arrow into a small sugar drawing."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "A push on a surface or on the inside of something, spread over its area.",
+   "example": "Air pressure keeps a balloon firm, and water pressure keeps a plant cell firm.",
+   "art": "A balloon with small arrows pushing outwards."
+  },
+  {
+   "term": "Sugar",
+   "meaning": "A sweet substance that plants make in their leaves from carbon dioxide and water, using sunlight.",
+   "example": "Cane juice is rich in sugar, which the plant made in its leaves.",
+   "art": "A leaf with an arrow to a sugarcane stalk."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Cell Parts Rummy: match each part to its job and its place",
+   "mins": 20,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a card game in which you collect sets of three cards. Each set names one part of a plant, says what it does, and says where it is found. The back of each card shows which set it belongs to.",
+   "setup": [
+    {
+     "art": "Twenty-four cards cut out and spread face down in three piles of part, job and place.",
+     "caption": "1. Cut out the 24 cards. Shuffle them all together."
+    },
+    {
+     "art": "Each player holding four cards fanned out, with a draw pile and a discard pile between them.",
+     "caption": "2. Deal 4 cards to each player. Put the rest face down as the draw pile."
+    },
+    {
+     "art": "A player laying three cards in a row for one set on the table and reading them aloud.",
+     "caption": "3. When you hold the part, the job and the place of one set, lay them down and read them aloud."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 cards: 8 sets of three, each with the set number on the back",
+     "items": [
+      {
+       "f": "Part: Cell wall.",
+       "b": "Set 1: Cell wall. This card names the part."
+      },
+      {
+       "f": "Job: Holds the cell firm. It is built from cellulose.",
+       "b": "Set 1: Cell wall. This card gives the job."
+      },
+      {
+       "f": "Place: Outside the membrane of every plant cell.",
+       "b": "Set 1: Cell wall. This card gives the place."
+      },
+      {
+       "f": "Part: Vacuole.",
+       "b": "Set 2: Vacuole. This card names the part."
+      },
+      {
+       "f": "Job: Holds watery sap. When it is full, it presses the cell tight.",
+       "b": "Set 2: Vacuole. This card gives the job."
+      },
+      {
+       "f": "Place: A large sac inside a grown plant cell.",
+       "b": "Set 2: Vacuole. This card gives the place."
+      },
+      {
+       "f": "Part: Chloroplast.",
+       "b": "Set 3: Chloroplast. This card names the part."
+      },
+      {
+       "f": "Job: Uses sunlight to make sugar.",
+       "b": "Set 3: Chloroplast. This card gives the job."
+      },
+      {
+       "f": "Place: Small green bodies inside leaf cells.",
+       "b": "Set 3: Chloroplast. This card gives the place."
+      },
+      {
+       "f": "Part: Nucleus.",
+       "b": "Set 4: Nucleus. This card names the part."
+      },
+      {
+       "f": "Job: Holds the cell's instructions in DNA.",
+       "b": "Set 4: Nucleus. This card gives the job."
+      },
+      {
+       "f": "Place: A rounded body in the cytoplasm.",
+       "b": "Set 4: Nucleus. This card gives the place."
+      },
+      {
+       "f": "Part: Guard cells.",
+       "b": "Set 5: Guard cells. This card names the part."
+      },
+      {
+       "f": "Job: Open and close a pore by swelling and going slack.",
+       "b": "Set 5: Guard cells. This card gives the job."
+      },
+      {
+       "f": "Place: In pairs in the skin of a leaf.",
+       "b": "Set 5: Guard cells. This card gives the place."
+      },
+      {
+       "f": "Part: Xylem.",
+       "b": "Set 6: Xylem. This card names the part."
+      },
+      {
+       "f": "Job: Carries water and minerals up from the roots.",
+       "b": "Set 6: Xylem. This card gives the job."
+      },
+      {
+       "f": "Place: Hollow tubes made from the walls of dead cells, in the wood.",
+       "b": "Set 6: Xylem. This card gives the place."
+      },
+      {
+       "f": "Part: Phloem.",
+       "b": "Set 7: Phloem. This card names the part."
+      },
+      {
+       "f": "Job: Carries sugar to where the plant needs it.",
+       "b": "Set 7: Phloem. This card gives the job."
+      },
+      {
+       "f": "Place: Living tubes with sieve plates, in the inner bark.",
+       "b": "Set 7: Phloem. This card gives the place."
+      },
+      {
+       "f": "Part: Cuticle.",
+       "b": "Set 8: Cuticle. This card names the part."
+      },
+      {
+       "f": "Job: A waxy coat that slows the loss of water.",
+       "b": "Set 8: Cuticle. This card gives the job."
+      },
+      {
+       "f": "Place: Spread over the outside of the leaf's skin.",
+       "b": "Set 8: Cuticle. This card gives the place."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player",
+     "items": [
+      "Player name, then one mark for each set laid down",
+      "Player name, then one mark for each set laid down",
+      "Total sets laid down, out of 8"
+     ]
+    }
+   ],
+   "rules": [
+    "Cut out the 24 cards and shuffle them. Deal 4 cards to each player. Put the rest face down as the draw pile. Leave room for a discard pile.",
+    "A set is three cards for the same plant part: the part card, the job card and the place card. For example, the part card Xylem goes with a job card about carrying water upwards, and with a place card about hollow tubes in the wood. The back of each card shows its set number, and you check it when you lay a set down.",
+    "On your turn, take the top card of the draw pile or the top card of the discard pile. Then put one card from your hand face up on the discard pile. You keep 4 cards in your hand.",
+    "Once on your turn, before you take a card, you may offer to swap one card with another player. Both players must agree. This keeps the game moving when someone is stuck.",
+    "When you hold all three cards of one set, lay them down face up and read them aloud. Turn them over to check that the set numbers match. If they do not, take them back, and you miss your next draw.",
+    "After laying a set down, draw cards from the draw pile until you hold 4 cards again, if there are enough.",
+    "When the draw pile is empty, shuffle the discard pile and use it as the new draw pile, once only.",
+    "The game ends when all 8 sets are laid down, or when the draw pile has run out for the second time. The player with the most sets wins. If players tie, they share the win.",
+    "Two players start with 8 cards in hand and 16 in the pile. Three players start with 12 in hand and 12 in the pile. Four players start with 16 in hand and 8 in the pile. Every player has the same number of cards to begin with, and the game ends in every case.",
+    "Playing alone: deal yourself 4 cards, then draw and discard. Try to lay all 8 sets before the pile has run out twice. Play again and try to beat your score."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards and shuffle them. Read three cards that make a set together, such as Chloroplast, its job and its place. Then deal 4 cards to each player.",
+     "say": "Each plant part has a name, a job and a place. We need all three to make a set. Which of the three do you think is hardest to remember?",
+     "kid": "Cut out the cards and shuffle them. Read one complete set. Then deal 4 cards each.",
+     "adult": false,
+     "parent": "A child under 8 will need a grown-up to cut out the cards. The cards use the same words as the lesson, so the game works as a quick recap. Keep the cards in an envelope for the next game."
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play by the rules. Each time someone lays down a set, ask them to say in their own words what the part does. Keep the score.",
+     "say": "Which parts have you got in your hand? Which job or place goes with each one?",
+     "kid": "Take turns to draw and discard. Lay down a set when you have a part, its job and its place.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Xylem and phloem are both pipes. What is different about them?",
+       "good": [
+        "Xylem carries water and minerals up, and is made of the walls of dead cells.",
+        "Phloem carries sugar, and its cells stay alive."
+       ]
+      },
+      {
+       "q": "Why do the guard cells and the cuticle both belong to the leaf's skin, but do different jobs?",
+       "good": [
+        "The cuticle slows water loss. The guard cells open and close the pores that let air in.",
+        "One is a coat and the other is a pair of cells with a gate."
+       ]
+      }
+     ],
+     "think": "Which set was the hardest to complete? What would help you remember it?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 3,
+     "do": "Count the sets and write them on the score sheet. Ask which part of a plant you would most like to see under a microscope.",
+     "say": "How many sets did you lay down? Which part would you look at under a microscope first?",
+     "kid": "Count the sets you laid down. Which part would you like to see?",
+     "adult": false
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Four Leaves Test: where are a leaf's pores?",
+   "mins": 55,
+   "days": 4,
+   "question": "A leaf has no mouth, but water leaves it. Which side of a leaf lets the water out, the top or the underside?",
+   "predict": "Look at the four leaves before you start. Guess which will stay fresh the longest and which will go limp first. Say why you think so.",
+   "fair_test": "The four leaves come from the same plant, are about the same size and age, and hang in the same place indoors, away from direct sun. Only one thing changes: which side is greased. Every cut stalk end is greased too, because water could leave there as well. Each look is at the same time of day. If you have enough leaves, do the test twice with 8 leaves, because one leaf can be odd.",
+   "results_table": [
+    "Day",
+    "Bare leaf",
+    "Top greased",
+    "Underside greased",
+    "Both sides greased"
+   ],
+   "materials": [
+    {
+     "item": "4 leaves of about the same size from one broad-leaved plant, such as hibiscus, money plant, brinjal, okra or betel (paan) leaves",
+     "qty": 4
+    },
+    {
+     "item": "petroleum jelly, a small tub",
+     "qty": 1
+    },
+    {
+     "item": "thread about 1 metre long",
+     "qty": 1
+    },
+    {
+     "item": "sticky tape",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and 4 small paper labels",
+     "qty": 1
+    },
+    {
+     "item": "a place indoors with some moving air and no direct sun, for the thread",
+     "qty": 1
+    },
+    {
+     "item": "paper for the results table",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Pick the leaves, grease them in four ways, label them, hang them up and draw each one."
+    },
+    {
+     "day": 2,
+     "mins": 8,
+     "what": "Look at the same time as yesterday. Record how limp and how curled each leaf is."
+    },
+    {
+     "day": 3,
+     "mins": 8,
+     "what": "Look again at the same time and record."
+    },
+    {
+     "day": 4,
+     "mins": 14,
+     "what": "Compare all four leaves with the drawings. Decide which side lets the water out. If there is no clear difference, carry on to Day 6."
+    }
+   ],
+   "record": "Fill in the table each day with a score for each leaf. Use 0 for fresh and flat, 1 for slightly soft, 2 for limp, and 3 for curled and dry. Draw each leaf on Day 1 and on the last day. Then write three sentences: what I thought, what I saw, and why.",
+   "context": "In this investigation you grease four leaves in four ways and hang them up to see which one stays fresh. The result tells you which side of a leaf lets water out, which is where the pores are, even without a microscope.",
+   "setup": [
+    {
+     "art": "Four leaves lying on a table, each labelled with a paper tag: bare, top, underside and both.",
+     "caption": "1. Pick four leaves of the same size and label them."
+    },
+    {
+     "art": "A child smearing a thin layer of petroleum jelly on the underside of a leaf with a clean finger.",
+     "caption": "2. Grease the leaves: none, top only, underside only, and both sides. Grease each cut stalk end too."
+    },
+    {
+     "art": "Four leaves hanging in a row on a thread tied between two chairs, with paper tags.",
+     "caption": "3. Hang the leaves in a row on a thread, away from direct sun."
+    },
+    {
+     "art": "A results table with four columns and four days, and scores written in each box.",
+     "caption": "4. Look at the same time each day and write a score for each leaf."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Show the child the plant. Ask for a guess about which leaf will stay fresh longest and which will go limp first, and the reason. Write the guess and the reason at the top of the results sheet. Do not say who is right.",
+     "say": "I will grease four leaves in four different ways. Which one do you think will stay fresh the longest? Why do you think so?",
+     "kid": "Guess which leaf will stay fresh the longest and which will go limp first. Write your guess and your reason.",
+     "adult": false,
+     "parent": "Any guess is fine. Many children guess that the top will matter most, since it faces the sun. The leaves will answer."
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Help your child pick four leaves of about the same size and age from one plant. A grown-up snaps each leaf off at its stalk, or pinches it off, and no cutting tool is used. Keep each stalk about 2 centimetres long. Write the four labels: bare, top, underside, both. Lay each leaf on the table with the label beside it.",
+     "say": "These four leaves are from the same plant, about the same size. Why does it matter that they match?",
+     "kid": "Pick four leaves of about the same size with a grown-up. Write the four labels.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why must the four leaves be about the same size and age?",
+       "good": [
+        "So that any difference comes from the grease and not from the leaves.",
+        "A bigger or older leaf might dry faster all by itself."
+       ]
+      }
+     ],
+     "parent": "Use a broad leaf with a thin, flat blade, such as hibiscus, money plant, brinjal, okra or a betel leaf. Do not use grass, lotus or thick fleshy leaves such as aloe, because their pores are different and the result can mislead. Pick leaves in the morning, when they are fresh."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Smear a thin layer of petroleum jelly on each leaf with a clean finger, as follows. Leaf 1, bare: no grease. Leaf 2: the top only. Leaf 3: the underside only. Leaf 4: both sides. Then put a small dab of jelly on every stalk end. Use the same thin layer each time, about as thick as a coat of paint, and cover the whole surface. Wash hands afterwards.",
+     "say": "The jelly is like a coat of wax that stops water. Which side do you think water leaves through? What does the jelly stop?",
+     "kid": "Smear jelly on the leaves in four ways. Put a dab on each stalk end. Wash your hands.",
+     "adult": false,
+     "parent": "Use petroleum jelly. If you have none, use a thin smear of thick ghee or butter. It may work less well. Keep the jelly away from eyes and mouth. A thin layer is enough, and a thick glob can stop the test by sticking leaves together.",
+     "check": {
+      "t": "mcq",
+      "q": "Why is jelly put on the cut stalk ends too?",
+      "options": [
+       "Water could leave through the cut end as well",
+       "The stalk needs to be pretty",
+       "It helps the leaf stick to the thread"
+      ],
+      "a": 0,
+      "why": "A cut stalk is an open door for water. If we left some ends open and others sealed, the difference between leaves might come from the stalks and not from the sides of the leaf. If you chose another answer, check what we are trying to keep the same."
+     }
+    },
+    {
+     "id": "s4",
+     "mins": 4,
+     "do": "Tie the thread between two chairs, or between a window grille and a hook. Choose a place away from direct sun, with some moving air. Tape or tie each leaf by its stalk, in the order: bare, top, underside, both, with a label beside each one. Leave a gap between leaves so they do not touch. Draw each leaf on the Day 1 sheet.",
+     "say": "Hang the leaves in a row where they get the same light and air. Then draw each one, so we can see how it changes.",
+     "kid": "Hang the four leaves on the thread in a row. Draw each leaf as it looks today.",
+     "adult": false,
+     "parent": "Choose a bright place, not in direct sun. In the monsoon or in a very humid city, leaves dry slowly. In a dry season, they may go limp in a day. If your room is very damp, hang them near a window where air moves.",
+     "wait": "Leave the leaves until the same time tomorrow"
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "At the same time as yesterday, look at each leaf. Gently feel whether it is firm or soft. Write a score for each leaf in the table: 0 fresh and flat, 1 slightly soft, 2 limp, 3 curled and dry. Do not move the leaves.",
+     "say": "Look at each leaf. Which one has changed most? Which has changed least?",
+     "kid": "Look at each leaf and write its score. Which has changed the most?",
+     "adult": false,
+     "parent": "On Day 2 the leaves may look much alike. That is normal. If a leaf has fallen off the thread, re-hang it and write a note. If you miss a day, look the next day and write 'missed' in that box. The test still works."
+    },
+    {
+     "id": "s6",
+     "mins": 8,
+     "do": "Look again at the same time. Write the scores. If all four still look alike, do not worry. Carry on to Day 4 and beyond.",
+     "say": "Which leaf is going limp first? Which is still fresh?",
+     "kid": "Look again. Write the scores for the four leaves.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which leaves are going limp, and which are not?",
+       "good": [
+        "The bare leaf and the one greased on top are going soft first.",
+        "The leaves greased underneath are staying fresher, as far as we can see."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "mins": 14,
+     "do": "Compare the four leaves with the Day 1 drawings. Draw them again. Fill in the last row of the table. Decide which side lets water out. Then write three sentences: what I thought, what I saw, and why. If there is still no clear difference, leave the leaves until Day 6 and look again, or repeat with thinner leaves.",
+     "say": "Which leaf stayed fresh longest? Which side must the water leave through? What do the leaves tell you about where a leaf's pores are?",
+     "kid": "Compare the leaves. Which stayed fresh longest? Write what I thought, what I saw, and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does it tell us that the leaf greased underneath stayed fresher?",
+       "good": [
+        "Most of the water leaves through the underside, so most pores are there.",
+        "The grease blocked the pores, and the water could not get out."
+       ]
+      }
+     ],
+     "parent": "Usually the leaves greased on the underside stay fresh longest, and the bare and top-greased leaves go limp first. This test cannot show the pores themselves, and some plants have pores on both sides, so the result may differ. It cannot show how much each side matters either. A microscope or a picture shows the pores. If the leaves are still much alike on Day 4, wait to Day 6 or try again with thinner leaves in a drier place.",
+     "think": "A leaf that cannot lose water also cannot take in air. What does that mean for the plant?",
+     "check": {
+      "t": "mcq",
+      "q": "The leaf greased on top went limp as fast as the bare leaf. What does this suggest?",
+      "options": [
+       "Few pores on the top side, so greasing it did little",
+       "The top side is thicker",
+       "Jelly makes leaves dry faster"
+      ],
+      "a": 0,
+      "why": "If sealing the top did not help, little water leaves through the top. So most of the pores are on the underside. If you chose another option, think about what the jelly does. It seals whatever side it covers."
+     }
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Firm or floppy: potato strips in plain and salty water",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you put potato strips in plain water and in very salty water, and feel which strips go limp. The strips show what happens to a plant when water leaves its cells.",
+   "materials": [
+    {
+     "item": "a raw potato or a raw carrot, cut by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "2 steel tumblers or plastic cups",
+     "qty": 2
+    },
+    {
+     "item": "salt, about 3 heaped tablespoons",
+     "qty": 1
+    },
+    {
+     "item": "a spoon",
+     "qty": 1
+    },
+    {
+     "item": "water",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and 2 paper labels",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Cut strips, set them in plain and salty water, wait for 30 minutes, then bend each strip and compare."
+    }
+   ],
+   "record": "Draw each strip as it looked before and after. Write whether it bent easily or stayed stiff, and which tumbler it was in.",
+   "setup": [
+    {
+     "art": "A grown-up cutting four equal strips from a potato on a board while a child watches.",
+     "caption": "1. A grown-up cuts four strips from one potato, all the same size."
+    },
+    {
+     "art": "Two tumblers labelled plain and salty, each holding two strips under water.",
+     "caption": "2. Put two strips in plain water and two in very salty water."
+    },
+    {
+     "art": "A hand bending a strip from each tumbler, one stiff and one floppy.",
+     "caption": "3. After half an hour, take the strips out and bend them."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "A grown-up cuts four strips from one raw potato, each about 5 centimetres long and 1 centimetre wide and thick. Ask your child to bend each strip gently and notice how stiff it is. Label two tumblers 'plain' and 'salty'.",
+     "say": "Bend one strip. Does it snap, bend or spring back? Why do you think a potato is stiff?",
+     "kid": "Bend a strip. Is it stiff or floppy? Label two tumblers.",
+     "adult": true,
+     "parent": "The grown-up does all the cutting, and the child does not use a knife. Fresh potatoes work best. If the potato is old and soft, use a raw carrot instead."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Pour about one cup of water, about 150 millilitres, into each tumbler. Stir 3 heaped tablespoons of salt into the 'salty' tumbler until most of it has dissolved. Put 2 strips into each tumbler, so that they are covered. Leave them for 30 minutes.",
+     "say": "One tumbler has plain water and the other has very salty water. Which strips do you think will go limp? Why?",
+     "kid": "Make plain and salty water. Put 2 strips in each. Guess which will go limp.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which tumbler do you think will make the strips go limp?",
+       "good": [
+        "The salty one. Water may leave the cells.",
+        "Whichever they say first, as long as they say why."
+       ]
+      }
+     ],
+     "parent": "Use plenty of salt, since a pinch is not enough. Thin strips respond faster.",
+     "wait": "Leave the tumblers for 30 minutes"
+    },
+    {
+     "id": "a1s3",
+     "mins": 10,
+     "do": "Take the strips out after 30 minutes. Ask your child to bend each one and compare. Draw what you see and write which tumbler each strip was in. Discard the strips and wash hands.",
+     "say": "Bend a strip from each tumbler. Which is stiffer? Which is floppier? What do you think happened inside the cells?",
+     "kid": "Bend a strip from each tumbler. Which is floppier? Write what you think happened inside.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the floppy strips tell you about plants in very salty soil or in dry soil?",
+       "good": [
+        "The plant's cells may lose water and go slack, so the plant wilts.",
+        "Water leaves the cells, and the vacuoles shrink."
+       ]
+      }
+     ],
+     "parent": "Usually the strips in salty water bend easily, and those in plain water stay stiff, or a little stiffer. If both look alike, leave them for 30 minutes more, or use more salt. This test cannot show how a living plant takes up water. It only shows that cells go slack when water leaves them.",
+     "think": "A plant in the sea-side sand or in dry soil faces the same problem. What might it need?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A guard cell from a balloon: why does a swelling cell bend?",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you tape one side of a long balloon and blow it up. The balloon bends, and shows how a guard cell with a stiff inner wall bends apart to open a pore.",
+   "materials": [
+    {
+     "item": "a long thin balloon, the kind used for twisting balloon animals",
+     "qty": 2
+    },
+    {
+     "item": "a strip of sticky tape about 15 centimetres long",
+     "qty": 2
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Tape one side of a long balloon, blow it up, watch it curve and draw a guard cell."
+    }
+   ],
+   "record": "Draw the balloon before and after blowing up. Then draw a pair of guard cells, with a gap between them, showing which side is thick.",
+   "setup": [
+    {
+     "art": "A long balloon lying flat with a strip of tape running along one side.",
+     "caption": "1. Stick a strip of tape along one side of a long balloon, from end to end."
+    },
+    {
+     "art": "A grown-up blowing up the balloon while a child watches, and the balloon curving towards the taped side.",
+     "caption": "2. Blow up the balloon. Watch which way it curves."
+    },
+    {
+     "art": "A drawing of two bean-shaped cells with a gap between them and the thick wall on the inner side.",
+     "caption": "3. Draw two guard cells with a gap, the thick wall facing the gap."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Lay a long balloon flat and stick a strip of tape along one side, from the neck to the end. Press it down so that it does not peel. Do this on both balloons, if you have two.",
+     "say": "A guard cell has a thick wall on the side that faces the pore. The tape is the thick wall. Where is it?",
+     "kid": "Stick a strip of tape along one side of the balloon.",
+     "adult": false,
+     "parent": "Long thin balloons are sold at toy and party shops. A grown-up should blow up the balloon for a child under 8. Pick up any burst piece at once, since children can choke on them. If you have no long balloon, skip the model and draw the pictured pair of cells."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Blow up the balloon until it is fairly firm. Do not blow it to bursting. Look at its shape. Ask which way it curves.",
+     "say": "Look! It does not just get fatter. Which way does it curve? Towards the tape or away from it?",
+     "kid": "Blow up the balloon. Which way does it curve?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the balloon curve instead of just getting fatter?",
+       "good": [
+        "The taped side cannot stretch, so the other side stretches more and the balloon bends.",
+        "The tape holds one side short."
+       ]
+      }
+     ],
+     "parent": "A long balloon usually curves with the taped side on the inside of the curve. A round balloon will bulge unevenly instead of curving. The balloon model shows the idea only. A real guard cell is swollen by water and held by hoops of cellulose."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Draw two bean-shaped cells with a gap between them. Colour the wall facing the gap thick. Write 'guard cell' and 'pore'. Ask how the two cells would look when they swell, and how when they lose water.",
+     "say": "Two guard cells with thick walls facing each other make a pore. What happens to the gap when they swell? What happens when they go slack?",
+     "kid": "Draw two guard cells with a gap. Colour the thick wall. Which way do they bend when they swell?",
+     "adult": false,
+     "think": "Why might a plant want to close its pores on a hot dry afternoon?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Colour in the pipes: a stalk in coloured water",
+   "mins": 20,
+   "days": 2,
+   "context": "In this activity you stand a leafy stalk in coloured water overnight and look for the colour in its leaves. The colour travels in the xylem, the water pipes of the plant.",
+   "materials": [
+    {
+     "item": "a fresh stalk of celery with leaves, or a leafy coriander stalk, or a white flower with a long stalk",
+     "qty": 2
+    },
+    {
+     "item": "food colour, red or blue, about 10 to 15 drops",
+     "qty": 1
+    },
+    {
+     "item": "2 clear plastic cups",
+     "qty": 2
+    },
+    {
+     "item": "water",
+     "qty": 1
+    },
+    {
+     "item": "a magnifying glass (optional)",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "A grown-up trims the stalk. Put it in coloured water and leave it overnight."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Look for colour in the leaves. A grown-up cuts a thin slice across the stalk. Look for coloured dots."
+    }
+   ],
+   "record": "Draw the stalk on Day 1 and Day 2, and colour in where the colour has reached. Draw the coloured dots on the cut slice.",
+   "setup": [
+    {
+     "art": "A clear cup of dark red water with a celery stalk standing in it.",
+     "caption": "1. Make dark coloured water. Stand a freshly trimmed stalk in it."
+    },
+    {
+     "art": "The same stalk the next morning with red lines running up its leaves.",
+     "caption": "2. Next day, look for the colour in the leaves and the stalk."
+    },
+    {
+     "art": "A thin slice of celery on a plate with small red dots in a ring, and a magnifying glass above it.",
+     "caption": "3. A grown-up cuts a thin slice across the stalk. Look for coloured dots."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 10,
+     "do": "A grown-up cuts about 1 centimetre off the bottom of each stalk with a knife. Put about 10 to 15 drops of food colour in a cup with half a cup of water, so that the water looks dark. Stand one stalk in the coloured water. Stand the other in plain water as a comparison. Leave both in a bright place out of direct sun.",
+     "say": "A plant has pipes inside. If we colour the water, can we see where the pipes are? Where do you think the colour will go?",
+     "kid": "Put one stalk in coloured water and one in plain water. Guess where the colour will go.",
+     "adult": true,
+     "parent": "The grown-up does the cutting. Use dark colour, because a pale colour is hard to see. Food colour stains clothes, so cover the table. Keep the cups away from small children who might drink the water. If you have no celery, use a leafy coriander stalk or a white flower.",
+     "wait": "Leave the cups overnight"
+    },
+    {
+     "id": "a3s2",
+     "mins": 5,
+     "do": "Next day, look at both stalks. Look at the leaves, especially the veins, and the cut end. Draw where the colour has reached.",
+     "say": "Where has the colour gone? Is it all over the leaf, or only in lines?",
+     "kid": "Look at the leaves of both stalks. Draw where the colour has gone.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The colour is in lines in the leaf. What are the lines?",
+       "good": [
+        "The veins, which hold the pipes that carry water.",
+        "The xylem pipes, which carried the coloured water up."
+       ]
+      }
+     ],
+     "parent": "Usually the colour shows in the veins within some hours and more clearly after a night. If there is no colour, the cut end may have sealed over. Trim another centimetre off the end, use fresh coloured water, and wait a few more hours. Leafy coriander tops often show colour in a few hours."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "A grown-up cuts a thin slice straight across the stalk. Lay it on a plate. Look with a magnifying glass for coloured dots, usually in a ring.",
+     "say": "Look at the slice. Are there coloured dots? Where are they?",
+     "kid": "A grown-up cuts a slice. Look for coloured dots and draw them.",
+     "adult": true,
+     "parent": "The coloured dots are bundles of pipes. This test shows that water travels up through special pipes. It cannot show how the water is pulled up, which is still a topic of argument.",
+     "think": "Why do the dots form a ring, and not one single tube in the middle?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Cell walls you can see: onion skin, torn paper and cotton",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you look closely at three things made of plant cell walls. They are a thin skin from an onion, a torn edge of paper and a puff of cotton wool. You draw what you see.",
+   "materials": [
+    {
+     "item": "an onion, a thin layer peeled by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of plain paper",
+     "qty": 1
+    },
+    {
+     "item": "cotton wool",
+     "qty": 1
+    },
+    {
+     "item": "a magnifying glass, or a phone camera with zoom",
+     "qty": 1
+    },
+    {
+     "item": "a small plate and a drop of water",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Look at torn paper and cotton, then onion skin, and draw what you see."
+    }
+   ],
+   "record": "Draw three pictures: the torn paper edge, a cotton fibre and the onion skin. Write under each what the walls are made of.",
+   "setup": [
+    {
+     "art": "A sheet of paper being torn slowly, with the ragged edge held up to a window.",
+     "caption": "1. Tear a sheet of paper slowly. Look at the torn edge in bright light."
+    },
+    {
+     "art": "A teased-out puff of cotton wool held up to a magnifying glass.",
+     "caption": "2. Pull a puff of cotton wool apart. Look at the fibres."
+    },
+    {
+     "art": "A transparent onion skin laid flat in a drop of water, with a magnifying glass above it showing small bricks.",
+     "caption": "3. A grown-up peels the thin skin from an onion layer. Look for the pattern of cells."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 6,
+     "do": "Tear a sheet of paper slowly, and hold the torn edge up to a window or a bright lamp. Look with the magnifying glass. Then pull a puff of cotton wool apart and look at the thin fibres in the same light.",
+     "say": "Paper is made from wood and cotton comes from a plant. What do you see at the torn edge and in the cotton fibres?",
+     "kid": "Tear paper slowly. Look at the torn edge. Then pull cotton wool apart and look at the fibres.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What are the fine hairs at the torn edge of the paper?",
+       "good": [
+        "Fibres of cellulose, which were the walls of plant cells.",
+        "Bits of the plant's cell walls."
+       ]
+      }
+     ],
+     "parent": "Tear the paper slowly, so that the fibres stay long. Wash hands after handling the onion in the next step, and do not rub the eyes."
+    },
+    {
+     "id": "a4s2",
+     "mins": 8,
+     "do": "A grown-up peels a thin, clear skin from the inner side of one onion layer. Lay it flat on a small plate with a drop of water. Look at it with the magnifying glass, or with a phone camera held close and zoomed in. Look for rows of faint, brick-like cells.",
+     "say": "This skin is only one cell thick. Can you see tiny bricks? Each one is a cell, with a wall round it.",
+     "kid": "Look at the onion skin with the magnifying glass. Can you see rows of tiny bricks?",
+     "adult": true,
+     "parent": "The cells are about a quarter of a millimetre long, so they look like a faint grid under a strong lens. A phone with a close-up lens often shows them better. If you cannot see them, use a picture from a book or a screen. Wash the hands and do not rub the eyes after touching onion."
+    },
+    {
+     "id": "a4s3",
+     "mins": 6,
+     "do": "Draw the three things you looked at: the torn paper edge, the cotton fibre and the onion cells. Under each, write what the walls are made of, and ask which one was still alive when it was made.",
+     "say": "Paper, cotton and onion skin all come from plants. What is the same about the three? Which cell walls are still part of a living plant?",
+     "kid": "Draw the paper edge, the cotton and the onion skin. Write under each what it is made of.",
+     "adult": false,
+     "think": "Is a sheet of paper part of a plant, or something the plant made? What do you think?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A bag on a branch: does a leafy twig give off water?",
+   "days": 4,
+   "mins": 60,
+   "context": "In this project you tie a clear plastic bag over a leafy branch of a potted plant. You hang an empty bag beside it. You see whether water comes out of the leaves, and then you try a different place.",
+   "materials": [
+    {
+     "item": "a potted plant with a leafy branch, such as hibiscus, money plant or a vegetable plant",
+     "qty": 1
+    },
+    {
+     "item": "2 clear plastic bags, dry and without holes",
+     "qty": 2
+    },
+    {
+     "item": "string or soft tape",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    },
+    {
+     "item": "a stick or a hook to hang the empty bag on",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Water the plant the evening before. In the morning, tie one bag loosely over a leafy branch and hang an empty bag beside it. Look after 3 hours and in the evening."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Look at the bags at the same time. Write what you see inside each one. Take the bag off the branch and let the plant breathe."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Tie a bag over another branch in a shadier or sunnier place for 3 hours. Look and compare."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Compare all the results. Write your conclusion."
+    }
+   ],
+   "record": "Write a table with the time, the plant bag and the empty bag. Describe the inside: dry, misty or drops. Write three sentences at the end: what I thought, what I saw, why. If you miss a day, do not do two days' work in one. Carry on with the next day's step.",
+   "setup": [
+    {
+     "art": "A potted plant with a clear bag tied loosely round a leafy branch and an empty bag hanging beside it.",
+     "caption": "1. Tie one bag round a leafy branch. Hang an empty bag beside it as a comparison."
+    },
+    {
+     "art": "A child looking at the inside of the bag, which is misted, with a few drops running down.",
+     "caption": "2. After a few hours, look at the inside of each bag."
+    },
+    {
+     "art": "Two bags on two branches, one in sun and one in shade, with a timer beside them.",
+     "caption": "3. On Day 3, try a branch in a different place."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "The evening before, water the plant well. In the morning, choose a leafy branch and put a clear, dry bag over it. Tie the neck of the bag loosely round the branch with string, so that it does not squeeze the stem. Hang a second, empty bag beside it, tied closed, as a comparison. Note the time. Look after 3 hours and again in the evening.",
+     "say": "We put a bag round some leaves. What do you think will be inside the bag later? Why is the second, empty bag there?",
+     "kid": "Tie one bag over a leafy branch. Hang an empty bag beside it. Look after 3 hours.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we hang an empty bag beside the plant bag?",
+       "good": [
+        "To check that any water comes from the plant and not from the air.",
+        "It is the comparison, so we can tell the difference."
+       ]
+      }
+     ],
+     "parent": "Do not put the bag where hot direct sun falls for hours, since the plant can overheat. Keep plastic bags away from small children, as they are a danger. Many leafy branches mist up inside within a few hours in warm weather. In cool or damp weather it may take until the next day. If the bag stays dry by evening, move the plant to a brighter window and wait another few hours. A bigger leafy branch also helps."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "At the same time as yesterday, look at both bags. Write what you see inside each one. Then take the bag off the plant, so that the leaves can breathe again.",
+     "say": "Is the plant bag misty or dry? Is the empty bag misty? What does this tell you?",
+     "kid": "Look at both bags. Write what you see. Take the bag off the plant.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does the water in the bag come from?",
+       "good": [
+        "From the leaves, as water vapour that turned into drops on the cool plastic.",
+        "It came out of the plant through the pores."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Tie a clean bag over a different leafy branch, in a place that gets more or less light than before. Look after 3 hours. Write what you see.",
+     "say": "Is the water more or less than before? What is different about this spot?",
+     "kid": "Tie a bag on a new branch in a different place. Look after 3 hours and write what you see.",
+     "adult": false,
+     "parent": "Use the same kind of branch and the same size of bag as on Day 1. Change only the place. A brighter, warmer place usually gives more drops, though this depends on the plant and the day."
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Put your results together. Compare the plant bag with the empty bag, and the first place with the second. Write three sentences: what I thought, what I saw, why.",
+     "say": "What did the bags show? Where did the water come from? What do you think happened inside the leaf?",
+     "kid": "Compare all your bags. Write what I thought, what I saw, why.",
+     "adult": false,
+     "parent": "This test shows that water leaves the plant as vapour, but not exactly where. The Four Leaves Test shows the side. It cannot say how much water a whole plant loses.",
+     "think": "A leaf loses water every time it opens to take in air. What would happen to a plant in a hot dry place if it kept its pores open all day?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A leaf that lets air in but keeps water: design a paper-towel leaf",
+   "mins": 30,
+   "context": "This is a design problem. A leaf must let air in through its pores, but every open pore lets water out. You design a model leaf from damp paper towel that loses as little water as possible and still lets air in.",
+   "problem": "Design a covering for a damp paper-towel 'leaf' so that it keeps damp for two hours but still has some openings that let air in. A covering with no openings does not count. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home, such as plastic from a clean bag, tape, paper and cotton wool.",
+    "The paper towel must be equally damp at the start in every model.",
+    "Each covering must have at least one opening, which stands for a pore.",
+    "Test each model in the same place for the same time, and write down what you find."
+   ],
+   "materials": [
+    "4 squares of paper towel or thick tissue, each about 8 centimetres square",
+    "a clean plastic bag, cut into 4 squares by a grown-up",
+    "sticky tape",
+    "a pencil to make small holes, used by a grown-up",
+    "a few dry tissues",
+    "a bowl of water",
+    "a kitchen scale (optional)"
+   ],
+   "setup": [
+    {
+     "art": "Four squares of damp paper towel on a tray, one left bare and three wrapped in plastic.",
+     "caption": "1. Make four equally damp paper-towel 'leaves'. Leave one bare, and wrap the others with different coverings."
+    },
+    {
+     "art": "A grown-up making small holes in a plastic cover with a pencil point, one with many holes and one with a few.",
+     "caption": "2. A grown-up makes holes of different numbers and sizes in the plastic."
+    },
+    {
+     "art": "A dry tissue being pressed on each model to see how damp it still is.",
+     "caption": "3. After two hours, press a dry tissue on each model and compare how wet the tissue becomes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Dip four squares of paper towel in water and squeeze each one with your hand in the same way, so that they are equally damp. Leave one bare. Put the others aside. Write what each stands for.",
+     "say": "A leaf is damp inside and the air is drier. What do you think will happen to the bare square? Why?",
+     "kid": "Make four equally damp squares. Leave one bare. Guess what will happen to it.",
+     "adult": false,
+     "parent": "Squeeze all squares the same amount, since a wetter square will take longer to dry. Use a clean plastic bag only, and keep bags away from small children."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 8,
+     "do": "A grown-up makes tiny holes in the plastic squares with a pencil point: one square with 1 hole, one square with 8 small holes. Wrap each damp square in its plastic, and tape the edges so that the only openings are the holes. Then wrap a third square in plastic with no holes. Write which has the most openings and which has none.",
+     "say": "The plastic is like the wax coat. The holes are like pores. Which model do you think will stay damp longest, and which will let in the most air?",
+     "kid": "Wrap three damp squares in plastic: no holes, 1 hole and 8 small holes. Guess which stays damp longest.",
+     "adult": true,
+     "parent": "This step uses a pencil point to make holes, so a grown-up does it. The model with no holes is the 'no pores' case: it keeps water, but a real leaf with no pores would starve."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try a creative fix of your own. For example, put a flap of tape over the holes to open and close them. Or cover the holes with a wisp of cotton wool to trap damp air. Or make the holes only on one side. Lay all the models on a tray in the same place and leave them for two hours.",
+     "say": "A cactus opens its pores at night. A leaf with hairs traps damp air near the pores. Which idea do you want to test?",
+     "kid": "Try your own idea for the covering. Put all the models on a tray and leave them for two hours.",
+     "adult": false,
+     "parent": "If you have a kitchen scale, weigh each model before and after. Otherwise use the tissue test in the next step.",
+     "wait": "Leave the models for 2 hours"
+    },
+    {
+     "id": "ch1s4",
+     "mins": 4,
+     "do": "After two hours, unwrap each model. Press a dry tissue on each paper-towel square for a moment. The more water the tissue takes up, the more water the model still held. Write down which model kept the most water, and which let in the most air.",
+     "say": "Which model stayed damp the longest? Which has the most openings? Is the best model also the one with most air?",
+     "kid": "Press a dry tissue on each square. Which kept the most water? Which has the most openings?",
+     "adult": false,
+     "parent": "Usually the square with no coating dries fastest, and the squares with fewer, smaller holes keep more water. If all models dry alike, repeat for 3 hours or use a drier place. The model leaf stands for the trade-off. A real leaf is far more complex, so the result is only a picture of the idea.",
+     "think": "Is there a perfect design that keeps all the water and lets in all the air? What does a real plant do?"
+    }
+   ],
+   "general": [
+    "Cover the leaf with plastic, like a waxy coat, with only a few small holes for pores.",
+    "Put the holes only on one side, like a leaf with pores only on its underside.",
+    "Make fewer, smaller holes, so that only a little air gets in but little water escapes."
+   ],
+   "creative": [
+    "Make a tape flap over the holes that opens in the 'cool night' and closes in the 'hot day', as a cactus does.",
+    "Cover the holes with a tiny wisp of cotton, like leaf hairs that trap damp air by the pores.",
+    "Roll the paper-towel leaf into a tube, with the holes inside the roll, like a leaf that curls in dry weather.",
+    "Put the 'pores' in small pits below the surface, like pores sunk below the leaf skin."
+   ],
+   "your_turn": "Invent your own covering and test it. What did you give up to keep the water in? Could a plant ever have a leaf that keeps all its water and still takes in air?"
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-jelly",
+   "item": "Petroleum jelly, a small tub",
+   "kind": "material",
+   "why": "To grease the leaves in the Four Leaves Test. A small tub costs about Rs 20 to 50 at any chemist or general store.",
+   "url": "https://www.amazon.in/s?k=petroleum+jelly+small",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, use a thin smear of thick ghee or butter. It may work less well."
+  },
+  {
+   "id": "b-balloon",
+   "item": "Long thin balloons, one small pack",
+   "kind": "material",
+   "why": "For the guard cell model. A pack costs about Rs 20 to 50 at a toy or party shop.",
+   "url": "https://www.amazon.in/s?k=long+balloons+modelling",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Instead, skip the model and draw the pair of cells, or use two round balloons and see how each bulges on the side without tape."
+  },
+  {
+   "id": "b-colour",
+   "item": "Food colour, red or blue, one small bottle",
+   "kind": "material",
+   "why": "To colour the water for the pipes activity. A small bottle costs about Rs 20 to 40 at a grocery or baking shop.",
+   "url": "https://www.amazon.in/s?k=food+colour+liquid",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Instead, use a few drops of washable blue or red ink from a school pen, and keep it away from mouths."
+  },
+  {
+   "id": "b-glass",
+   "item": "A magnifying glass",
+   "kind": "tool",
+   "why": "To look at onion skin, paper fibres and a celery slice. A small hand lens costs about Rs 50 to 150 at a stationery shop.",
+   "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
+   "used_in": [
+    "a3",
+    "a4"
+   ],
+   "plan": "Instead, use a phone camera zoomed in, with a grown-up holding it."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the 24 game cards and the three worksheets",
+   "kind": "printing",
+   "why": "A print shop charges about Rs 2 to 10 for each page. The game needs 2 pages for the cards.",
+   "url": "any print or photocopy shop",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, copy the cards onto 24 small paper squares by hand, and write the worksheet answers in a notebook."
+  },
+  {
+   "id": "b-plant",
+   "item": "Leaves and stalks: betel (paan) leaves, celery or coriander",
+   "kind": "food",
+   "why": "For the Four Leaves Test and the colour activity if you have no plant at home. Betel leaves cost about Rs 5 to 20 at a paan shop, and celery or coriander about Rs 10 to 40 at a vegetable stall.",
+   "url": "any vegetable stall or paan shop",
+   "used_in": [
+    "e1",
+    "a3"
+   ],
+   "plan": "Instead, use leaves of a plant on a neighbour's balcony, with permission, or a leafy bunch of coriander."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a4",
+   "g1",
+   "how_we_found_out",
+   "a1",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a4",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A scientist removes the nucleus from a plant cell. What does the cell lose?",
+   "opts": [
+    "The stiff outer wall",
+    "The instructions held in its DNA",
+    "The water-filled sac"
+   ],
+   "a": 1,
+   "why": "The nucleus holds the DNA, which carries the instructions for building and running the cell. The wall and the sac are separate parts that stay. If you chose another part, check which part holds the instructions.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A cell lets water in but keeps out many dissolved substances. Which part makes this choice?",
+   "opts": [
+    "The cell membrane",
+    "The cell wall",
+    "The chloroplast"
+   ],
+   "a": 0,
+   "why": "The membrane is the thin skin that chooses what goes in and out. The wall is stiff and lets most things through. The chloroplast makes sugar and does not guard the cell.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A raw carrot snaps, but a boiled carrot bends. What has changed?",
+   "opts": [
+    "The carrot has grown new walls",
+    "The carrot has lost all its cells",
+    "Boiling softens the glue between the cell walls"
+   ],
+   "a": 2,
+   "why": "A raw carrot snaps as its stiff cell walls break. Boiling loosens the glue that holds the walls together, so the carrot bends and mashes. The cells and walls are still there.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "What do a cotton shirt and a sheet of paper have in common?",
+   "opts": [
+    "Both are made of living cells",
+    "Both are made mostly of plant cell walls",
+    "Both are made of wax"
+   ],
+   "a": 1,
+   "why": "Cotton and paper are both mostly cellulose, the material of plant cell walls. The cells that made the walls have died or been removed. Neither is wax.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A bunch of coriander hangs limp. After an hour standing in water, it stands up again. What explains this?",
+   "opts": [
+    "The vacuoles refill and press on the cell walls",
+    "New leaves grow in an hour",
+    "The walls stretch like rubber"
+   ],
+   "a": 0,
+   "why": "A limp stalk has slack cells with shrunken vacuoles. When the stalk drinks, the vacuoles refill and press on the walls, which makes the cells firm. Growing new leaves takes far longer than an hour.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a soft stem droop when dry, but a thick woody trunk does not?",
+   "opts": [
+    "A trunk has no cells",
+    "A trunk never loses water",
+    "Lignin stiffens the trunk, but a soft stem relies on water pressure"
+   ],
+   "a": 2,
+   "why": "Wood cells have walls filled with lignin, which holds the trunk stiff without help from water pressure. Soft stems and leaves rely on turgor. A trunk does have cells, and it can lose water.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Under a microscope, a leaf's skin shows pairs of bean-shaped cells with a gap between each pair. What is the gap, and what do the cells do?",
+   "opts": [
+    "A pore, which the cells open and close",
+    "A tear, which the cells repair",
+    "A nucleus, which the cells share"
+   ],
+   "a": 0,
+   "why": "The gap is a stoma, and the two cells are guard cells that open and close it. A nucleus is inside a cell, not between two cells, and a leaf's skin is not torn.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a swelling guard cell bend, and not just get fatter?",
+   "opts": [
+    "Water pushes the cell towards the sun",
+    "Its inner wall is thick and hooped, so the cell lengthens and curves",
+    "Its wall breaks open on one side"
+   ],
+   "a": 1,
+   "why": "A guard cell has a thicker inner wall and hoops of cellulose, so it cannot swell sideways much. It lengthens and bends instead, like a taped balloon, and the pore opens. The other options are not what happens.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A plant in hot dry air keeps all its pores wide open all day. What is the likeliest result?",
+   "opts": [
+    "The plant makes no sugar",
+    "The plant stops taking in air",
+    "The plant loses water fast and may wilt"
+   ],
+   "a": 2,
+   "why": "Open pores let carbon dioxide in, which the plant needs, but they also let water out. In hot dry air the plant loses water fast and may wilt. It still makes sugar, and it does not stop taking in air.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A student greases the top of one leaf and the bottom of another leaf of the same size. After two days, the leaf greased on the bottom is fresher. What does she conclude?",
+   "opts": [
+    "The top has more pores",
+    "The bottom has more pores, so more water leaves that side",
+    "Grease feeds the leaf"
+   ],
+   "a": 1,
+   "why": "Grease blocks whatever pores it covers. The bottom-greased leaf lost less water, so more water was leaving through the bottom. If you chose the top, you read the result the wrong way round.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A white flower stands in blue water and the petals turn blue. Which tissue carried the blue?",
+   "opts": [
+    "Xylem",
+    "Phloem",
+    "Epidermis"
+   ],
+   "a": 0,
+   "why": "Xylem carries water up from the cut end, and the blue dissolved in it. Phloem carries sugar from the leaves. The epidermis is the skin, and water does not travel along it.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A ring of bark is stripped from a young tree trunk. The leaves stay fresh for weeks, but the roots slowly starve. What does this show?",
+   "opts": [
+    "Water travels in the bark and sugar in the wood",
+    "Roots make their own sugar from soil",
+    "Sugar travels down in the bark and water goes up through the wood"
+   ],
+   "a": 2,
+   "why": "The wood is xylem, which still carries water up, so the leaves stay fresh. The bark holds the phloem, which carries sugar down. With the ring gone, sugar cannot reach the roots. Roots cannot make sugar alone.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "If leaves pull water up the xylem, what should happen to the flow at night when most stomata are shut?",
+   "opts": [
+    "The flow gets faster",
+    "The pull weakens, so the flow slows",
+    "Nothing changes"
+   ],
+   "a": 1,
+   "why": "The pull comes from water leaving the leaves. With most pores shut, less water leaves, so the pull is weaker and the flow slows. A small push from the roots can still move some water.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about water in plants is still open?",
+   "opts": [
+    "Whether water enters through the roots",
+    "Whether leaves give off water",
+    "Whether and how plants refill xylem pipes blocked by air"
+   ],
+   "a": 2,
+   "why": "Scientists disagree about whether plants refill pipes blocked by air and how. Water taken in through the roots and given off by leaves is measured and agreed.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which fact best fits the view that a plant is one body divided into rooms?",
+   "opts": [
+    "Fine channels join the living contents of neighbouring cells",
+    "Every cell has its own wall",
+    "Every cell has a nucleus"
+   ],
+   "a": 0,
+   "why": "If the living jelly of one cell runs through the wall into the next, the plant is joined up, as the 'one body' view says. Walls and nuclei per cell fit the 'crowd of cells' view better.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Which fact best fits the view that a plant is a crowd of cells?",
+   "opts": [
+    "Fine channels join all the cells into one body",
+    "Each cell has its own nucleus, membrane and wall",
+    "A plant can form with no cells at all"
+   ],
+   "a": 1,
+   "why": "Each cell has its own parts and does its own work, and that fits the idea that cells are the units. Fine channels fit the other view. Some seaweeds have no cross-walls, but that is a different case.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Cells, pores and pipes (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know the parts of a plant cell, what a stoma does, and the difference between xylem and phloem.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which part lies just inside the cell wall and controls what goes in and out?",
+     "opts": [
+      "The nucleus",
+      "The cell membrane",
+      "The cuticle"
+     ],
+     "a": 1,
+     "why": "The membrane is the thin skin inside the wall. The nucleus holds the instructions, and the cuticle is a waxy coat on a leaf's outside.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A plant cell's instructions are held in a rounded body called the ____.",
+     "a": [
+      "nucleus"
+     ],
+     "why": "The nucleus holds DNA, which carries the instructions for building and running the cell.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Animal cells have a stiff wall just like plant cells.",
+     "a": false,
+     "why": "False. Animal cells have a membrane only. That is why a cheek is soft, and why animals need bones to stand up.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each cell part to its job.",
+     "pairs": [
+      [
+       "cell wall",
+       "holds the cell firm"
+      ],
+      [
+       "vacuole",
+       "holds watery sap that presses the cell tight"
+      ],
+      [
+       "chloroplast",
+       "uses sunlight to make sugar"
+      ],
+      [
+       "nucleus",
+       "holds the cell's instructions"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each part has its own job. The wall gives strength, the vacuole gives pressure, the chloroplast makes food and the nucleus holds the plan.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each description by the pipes it fits.",
+     "cats": [
+      "Xylem",
+      "Phloem"
+     ],
+     "items": [
+      [
+       "carries water up from the roots",
+       "Xylem"
+      ],
+      [
+       "carries sugar from the leaves",
+       "Phloem"
+      ],
+      [
+       "is made of the walls of dead cells",
+       "Xylem"
+      ],
+      [
+       "has pipe cells that stay alive",
+       "Phloem"
+      ],
+      [
+       "forms the wood of a tree",
+       "Xylem"
+      ],
+      [
+       "lies in the soft inner bark",
+       "Phloem"
+      ]
+     ],
+     "a": "as given",
+     "why": "Xylem carries water and minerals up, and is made of dead cell walls. Phloem carries sugar, and its cells stay alive.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put the journey of water in order, from the soil to the air.",
+     "a": [
+      "Root hair",
+      "Xylem in the stem",
+      "Leaf vein",
+      "Stoma",
+      "Air"
+     ],
+     "why": "Water enters at the root hairs, climbs the xylem and reaches the leaf veins. It leaves as vapour through the stomata into the air.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain why a plant droops when it is short of water. Use the word vacuole.",
+     "lines": 3,
+     "a": "A good answer says that the vacuoles shrink when there is little water, so the cells press less on their walls and go slack. Many slack cells make the leaves and stem droop.",
+     "why": "A strong answer links water in the vacuole to pressure on the wall, and the pressure to firmness.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a stoma: two bean-shaped cells with a gap between them. Label a guard cell and the pore.",
+     "a": "Two bean-shaped cells facing each other, with a gap in the middle labelled pore. One cell is labelled guard cell.",
+     "why": "The two guard cells curve away from each other, so that the gap between them is open.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which gas enters a leaf through the stomata, to be used for making sugar?",
+     "opts": [
+      "Carbon dioxide",
+      "Water vapour",
+      "Oxygen only"
+     ],
+     "a": 0,
+     "why": "Carbon dioxide is the gas plants use, with water and sunlight, to make sugar. Water vapour leaves through the same pores. A leaf takes in more than oxygen.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A leaf can take in air through open pores without losing any water.",
+     "a": false,
+     "why": "False. The inside of a leaf is wet, so whenever the pores are open, water vapour escapes. A leaf cannot have one without the other.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Suppose a leaf has 200 stomata in each square millimetre. How many stomata are in 5 square millimetres?",
+     "a": "1000",
+     "why": "200 × 5 = 1,000. Each square millimetre holds the same number.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is a plant a crowd of cells, or one body divided into rooms?",
+     "views": [
+      {
+       "who": "Matthias Schleiden and Theodor Schwann",
+       "says": "Every plant is made of cells, and each cell lives a life of its own while serving the whole. To understand a plant, study the cell."
+      },
+      {
+       "who": "Anton de Bary",
+       "says": "The plant makes the cells, and the cells do not make the plant. A shoot takes its shape first and is then divided into cells."
+      }
+     ],
+     "ask": "Which view helps more when you study a leaf, and which when you study a whole tree?",
+     "a": "Answers vary. A strong answer notices that each view helps with a different question, and that fine channels join plant cells.",
+     "why": "Plant cells are real units, and they are also joined through fine channels, so scientists use both views, and some say each is partly right.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is made mostly of plant cell walls?",
+     "opts": [
+      "A clay pot",
+      "A cow's horn",
+      "A cotton shirt"
+     ],
+     "a": 2,
+     "why": "A cotton shirt is made of cotton fibres, which are plant cell walls. A cow's horn is made of a different material, and a clay pot is made of baked earth.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Name one thing about how water climbs a tall tree that scientists are still not sure of. Say what you would want to measure.",
+     "lines": 3,
+     "a": "Any real open question, such as how strong the pull on the water is, how plants refill pipes blocked by air, or how roots and leaves share the work. A good answer names something that could be measured.",
+     "why": "A strong answer picks a question that is truly open and names something measurable.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: wilted coriander, tight vacuoles, floppy cells, drooping leaves?",
+     "a": "Tight vacuoles, because it describes a plant with enough water, and the others describe a wilting plant",
+     "why": "Wilted coriander, floppy cells and drooping leaves all describe a plant that has lost water. Tight, full vacuoles describe a firm plant.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Water, walls and arguments (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to reason about water pressure, design fair tests, and weigh two views of how a plant works.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A watered plant stops drooping within a couple of hours. Which is the best explanation?",
+     "opts": [
+      "The cell walls grow longer overnight",
+      "New cells form in the leaf in an hour",
+      "Water rises in the xylem and refills the vacuoles"
+     ],
+     "a": 2,
+     "why": "Water climbs the xylem and refills the vacuoles, so the cells press on their walls and become firm again. Growing longer walls or making new cells takes much longer than an hour or two.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A woody trunk stands up because its vacuoles are full of water.",
+     "a": false,
+     "why": "False. Wood cells have walls filled with lignin, which holds the trunk stiff. Water pressure holds up soft stems and leaves.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Design a fair test to find out whether leaves from a shady place lose water faster than leaves from a sunny place. Say what you keep the same.",
+     "lines": 3,
+     "a": "Two sets of leaves from the same kind of plant, one from sun and one from shade, picked at the same time and of the same size. Hang them in the same room and score how limp they are at set times. Keep the plant, the size, the room and the time the same. Repeat with several leaves.",
+     "why": "A strong answer changes only the place the leaves came from, keeps the rest the same, and repeats the test.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each plant to the way its stomata are placed or timed.",
+     "pairs": [
+      [
+       "lotus leaf floating on water",
+       "stomata on the upper side"
+      ],
+      [
+       "rice leaf held upright",
+       "stomata on both sides"
+      ],
+      [
+       "cactus",
+       "stomata open in the cool night"
+      ],
+      [
+       "most broad land leaves",
+       "more stomata underneath"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each arrangement suits where the plant lives. Pores on the shaded underside, or open at night, lose less water. A floating leaf has its underside on water, so its pores are on top.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order, from light falling on a leaf to the pore being open.",
+     "a": [
+      "Guard cells take in potassium",
+      "Water follows into the guard cells",
+      "The guard cells swell and bend apart",
+      "The pore opens"
+     ],
+     "why": "Potassium moves in first. Water follows it into the guard cells, which swell and bend apart, and so the pore opens.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each observation by which explanation of rising water it fits best.",
+     "cats": [
+      "Pull from the leaves",
+      "Living pumps in the stem"
+     ],
+     "items": [
+      [
+       "Stems killed by poison still lift water",
+       "Pull from the leaves"
+      ],
+      [
+       "Water use drops when the stomata close",
+       "Pull from the leaves"
+      ],
+      [
+       "Rhythmic pulses were recorded in living stem cells",
+       "Living pumps in the stem"
+      ],
+      [
+       "Drugs that change an animal's heartbeat seemed to change sap flow in some tests",
+       "Living pumps in the stem"
+      ],
+      [
+       "A trunk gets slightly thinner on a hot afternoon",
+       "Pull from the leaves"
+      ]
+     ],
+     "a": "as given",
+     "why": "A dead stem cannot pump, so lifting without living cells fits the pull. Pulses and drug tests in living cells fit a pump. Other scientists could not repeat the pump results.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Explain why a plant must choose between making food and saving water.",
+     "lines": 3,
+     "a": "A leaf needs carbon dioxide to make sugar, and the gas enters only when the stomata are open. The inside of a leaf is wet, so water escapes whenever the pores are open. So opening for food costs water, and closing to save water stops food-making.",
+     "why": "A strong answer links open pores to both the gain of carbon dioxide and the loss of water.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a plant with arrows for two kinds of travel. Show water going up in the xylem, and sugar going to the roots and fruit in the phloem. Label both.",
+     "a": "A plant with roots, stem, leaves and a fruit. Arrows go up the stem from the roots to the leaves, labelled xylem. Arrows go from the leaves to the roots and the fruit, labelled phloem.",
+     "why": "Water goes up in one set of pipes, and sugar goes to where it is needed in another set.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "When a stoma opens or closes, is the plant deciding?",
+     "views": [
+      {
+       "who": "Plant scientists who study plant intelligence, such as Stefano Mancuso",
+       "says": "Plants gather information, weigh it, remember and choose among actions. That is what deciding means, and a missing brain is beside the point."
+      },
+      {
+       "who": "Lincoln Taiz and other plant physiologists",
+       "says": "Everything a stoma does can be explained by chemistry and water movement. The word decide suggests an inner experience for which there is no evidence."
+      }
+     ],
+     "ask": "What would count as evidence for deciding, and what would count against it?",
+     "a": "Answers vary. A strong answer says what each side would test, such as whether the response changes with past experience. It also admits science has no agreed test for inner experience.",
+     "why": "Both views are held by plant scientists. They disagree about words and about what the evidence means. Both agree that guard cells combine many signals.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why do many plants in hot dry places have a thick, shiny cuticle?",
+     "opts": [
+      "It makes more pores",
+      "It slows water loss through the skin",
+      "It lets in more carbon dioxide"
+     ],
+     "a": 1,
+     "why": "The cuticle is a waxy coat that water cannot pass through, so a thick one slows water loss. It does not make pores, and carbon dioxide comes in through the stomata.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "The tough material that makes up most plant cell walls is called ____.",
+     "a": [
+      "cellulose"
+     ],
+     "why": "Cellulose is made of long chains of sugar units laid side by side into strong threads.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "If a tree's leaves are all removed in summer, the xylem water still rises as fast as before.",
+     "a": false,
+     "why": "False. The main pull comes from water leaving the leaves. Without leaves, the pull falls, and the roots' small push cannot lift water to the top of a tall tree.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why can cows live on grass, but people cannot get energy from cellulose?",
+     "opts": [
+      "Microbes in a cow's gut break cellulose down",
+      "Cows have stronger teeth",
+      "Grass has no cellulose"
+     ],
+     "a": 0,
+     "why": "People cannot digest cellulose, so it passes through as fibre. Cows have microbes in their guts that break it down. Grass is mostly cellulose in its cell walls.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Give one fact that supports 'a plant is a crowd of cells' and one that supports 'a plant is one body divided into rooms'.",
+     "lines": 3,
+     "a": "For the crowd of cells: every cell has its own membrane and nucleus and does its own work. For one body: fine channels join the living contents of neighbouring cells, and sugar and signals pass along them.",
+     "why": "A strong answer gives one fact for each view and does not claim that either settles the matter.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "Suppose a plant takes up 200 litres of water in a season, and 195 litres leave through its leaves. How many litres stay in the plant?",
+     "a": "5",
+     "why": "200 − 195 = 5. Almost all the water passes straight through the plant, and only a little stays.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Evidence and open questions about plants (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet gives you questions on what would count as evidence, on the arguments about water in tall trees, and on what is not yet known.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which finding would count against the idea that leaves pull water up the xylem?",
+     "opts": [
+      "A leafless tree lifts water to its top as fast as a leafy one",
+      "Water rises faster when leaves are in full sun",
+      "A trunk is slightly thinner when the pull is strong"
+     ],
+     "a": 0,
+     "why": "An idea is tested by a finding that would contradict it. If water rose just as fast without leaves, the leaves could not be the main pull. The other two findings agree with the idea.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "If scientists disagree about how to measure the pull in xylem, the leaf-pull explanation must be wrong.",
+     "a": false,
+     "why": "False. A disagreement about a measurement is not a disagreement about the whole idea. Tests have found that the probe let in air, and most scientists still accept the explanation.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which comparison is the fairest test of whether leaf thickness changes water loss?",
+     "opts": [
+      "A thick leaf in the sun and a thin leaf in the shade",
+      "A thick and a thin leaf in different rooms",
+      "Leaves of one plant, same size, one room, same time"
+     ],
+     "a": 2,
+     "why": "A fair test changes one thing and keeps the rest the same. The last option does this. The first changes the room as well, and the second changes the light as well.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A child ties a bag over a leafy twig and finds drops inside after three hours. She says the plant 'sweated'. What would you add to show the water came from the plant and not the air?",
+     "lines": 3,
+     "a": "An empty bag hung beside the plant as a comparison. If the empty bag stays dry and the plant bag has drops, the water came from the plant. A good answer says the comparison keeps everything the same except the plant.",
+     "why": "A strong answer names a comparison bag and explains what it shows.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement by how settled it is.",
+     "cats": [
+      "Agreed by scientists",
+      "Still argued"
+     ],
+     "items": [
+      [
+       "Plant cells are built with stiff walls",
+       "Agreed by scientists"
+      ],
+      [
+       "Guard cells open and close the stomata",
+       "Agreed by scientists"
+      ],
+      [
+       "Plants refill air-blocked xylem pipes in the daytime",
+       "Still argued"
+      ],
+      [
+       "A plant is better called one body than a crowd of cells",
+       "Still argued"
+      ],
+      [
+       "A stoma 'decides' when to open",
+       "Still argued"
+      ]
+     ],
+     "a": "as given",
+     "why": "Walls and guard cells are seen and tested again and again. Refilling, the one-body picture and whether a stoma decides are open to argument.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "Water leaving a leaf as vapour through open stomata is called ____.",
+     "a": [
+      "transpiration"
+     ],
+     "why": "Transpiration is the loss of water as vapour from a plant, mostly through open stomata.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A cactus opens its stomata at night. What does this change about water loss, and what might it cost the plant?",
+     "lines": 3,
+     "a": "The night air is cooler, so less water is lost for each bit of carbon dioxide taken in. The plant stores the gas and makes sugar by day with the pores shut. A likely cost is slower growth.",
+     "why": "A strong answer says why night helps and names a cost, even if only a likely one.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph for a plant in hot dry weather that shuts its pores at noon. Put the time of day across, from 6 am to 6 pm, and how open the stomata are up.",
+     "a": "A line that rises in the morning, dips around noon and rises again in the late afternoon, before falling towards evening.",
+     "why": "In hot dry weather, many plants close their pores for a while around noon to save water.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Does a living pump in the stem lift sap, or do the leaves pull it?",
+     "views": [
+      {
+       "who": "Jagadish Chandra Bose, 1923",
+       "says": "Living cells of the stem pulse and pump sap upward, somewhat as a heart pumps blood."
+      },
+      {
+       "who": "Henry Dixon, John Joly and most plant scientists today",
+       "says": "Water evaporating from the leaves pulls the sap up, held together by cohesion, with no pump needed."
+      }
+     ],
+     "ask": "What test could tell the two views apart?",
+     "a": "No single answer. A strong answer suggests a test such as killing the stem cells and seeing whether water still rises, and notes that dead stems still lift water.",
+     "why": "Most scientists judged the pump idea wrong, since dead stems lift water. Bose's instruments and his claim that plants signal electrically were later supported.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is made of dead cells, yet still does a job for the living plant?",
+     "opts": [
+      "A guard cell",
+      "A xylem pipe",
+      "A root hair"
+     ],
+     "a": 1,
+     "why": "A xylem pipe is made of the walls of dead cells, and it carries water for the whole plant. Guard cells and root hairs are alive.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "Suppose a leaf's underside is 20 square centimetres, which is 2,000 square millimetres, and has 250 stomata in each square millimetre. How many stomata is that?",
+     "a": "5,00,000",
+     "why": "250 × 2,000 = 5,00,000, which is 5 lakh. A single leaf has a very large number of pores.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "The pressing of the water-filled vacuole against the cell wall is called ____.",
+     "a": [
+      "turgor"
+     ],
+     "why": "Turgor makes plant cells tight and firm, and keeps soft stems and leaves standing.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Both xylem and phloem are made of dead cells.",
+     "a": false,
+     "why": "False. Xylem pipes are made of the walls of dead cells. Phloem pipe cells stay alive, joined by plates full of holes.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write one question about plants that nobody can answer yet. How could someone test it?",
+     "lines": 3,
+     "a": "Any real open question, such as whether plants refill air-blocked pipes, or whether a stoma decides. A good answer says what to measure and how, such as watching uncut living stems with a scanner.",
+     "why": "A strong answer asks something science cannot yet answer and names a test.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Scientists find that old leaves, grown in air with less carbon dioxide, had more stomata than younger leaves. Why might that make sense?",
+     "opts": [
+      "With plenty of the gas outside, fewer open pores are needed",
+      "Leaves grow more pores as they age",
+      "The leaf's own wax cuts new pores"
+     ],
+     "a": 0,
+     "why": "A plant can take in enough gas through fewer pores when the air holds more of it, and fewer pores save water. The other options do not explain the link with the gas.",
+     "outcome": 3
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "An onion skin cell is about a quarter of a millimetre long. How many cells laid end to end make 1 centimetre?",
+   "answer": "40 cells.",
+   "explain": "1 centimetre is 10 millimetres. 10 ÷ 0.25 = 40, because four quarters make a millimetre, and 4 × 10 = 40. The size is about, so the count is about 40.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the size of one cell to find how many cells make a short line.",
+   "why_maths": "Dividing a length by the size of one cell shows how very small cells are, and how many a plant must hold."
+  },
+  {
+   "problem": "A leaf's underside has about 200 stomata in each square millimetre. Its top has about 20 in each square millimetre. The leaf is 20 square centimetres on each side, which is 2,000 square millimetres. How many stomata are on each side? How many times more is the underside?",
+   "answer": "Underside 4,00,000 stomata. Top 40,000 stomata. The underside has 10 times as many.",
+   "explain": "Underside: 200 × 2,000 = 4,00,000. Top: 20 × 2,000 = 40,000. 4,00,000 ÷ 40,000 = 10. These numbers are examples, and real leaves differ.",
+   "math_unit": "math.number-sense.big-numbers.L4",
+   "context": "This problem counts the pores on the two sides of a leaf.",
+   "why_maths": "Multiplying density by area is how scientists count pores on a whole leaf, and it shows why the underside matters most for water loss."
+  },
+  {
+   "problem": "A plant takes up 200 litres of water in a season, and about 95 in every 100 litres pass out through the leaves. How many litres leave through the leaves? How many stay in the plant?",
+   "answer": "190 litres leave. 10 litres stay.",
+   "explain": "95 in every 100 is 95 hundredths. 200 × 95 ÷ 100 = 190. 200 − 190 = 10. So the plant keeps only a small part of the water it drinks.",
+   "math_unit": "math.fractions.decimals-and-percentages.L4",
+   "context": "This problem works out how much of the water a plant takes up is lost through its leaves.",
+   "why_maths": "A share of 95 in every 100 shows how far a plant is a pipe for water. Percentages let us compare plants of very different sizes."
+  },
+  {
+   "problem": "In a made-up Four Leaves Test, the freshness scores out of 10 on days 1 to 4 were: bare leaf 10, 7, 4, 2. Top greased 10, 7, 5, 3. Underside greased 10, 9, 8, 7. Both sides greased 10, 10, 9, 9. By how much did each leaf's score fall from day 1 to day 4? Which leaf stayed freshest? What does the underside result suggest?",
+   "answer": "Bare fell by 8, top greased by 7, underside greased by 3, both sides greased by 1. The both-sides leaf stayed freshest. The underside result suggests most pores are on the underside.",
+   "explain": "Bare: 10 − 2 = 8. Top: 10 − 3 = 7. Underside: 10 − 7 = 3. Both: 10 − 9 = 1. Greasing the underside saved much more than greasing the top, so most of the water leaves from below. These numbers are made up to show how to read a table.",
+   "math_unit": "math.data.line-graphs.L4",
+   "how": "e1",
+   "context": "This problem reads the falls in freshness of four leaves from a table like the one in the Four Leaves Test.",
+   "why_maths": "Subtracting scores shows which leaf changed most. Comparing the falls turns a table into an answer about where the pores are."
+  },
+  {
+   "problem": "A cell in a root tip divides into two once each day. Starting with one cell, how many cells are there after 6 days? After 10 days?",
+   "answer": "64 cells after 6 days. 1,024 cells after 10 days.",
+   "explain": "Each day doubles the number. After 6 days it is 2 × 2 × 2 × 2 × 2 × 2 = 64. After 10 days it is 64 × 2 × 2 × 2 × 2 = 1,024. This is a made-up rate to show the pattern, and real cells divide at different speeds.",
+   "math_unit": "math.number-sense.powers-and-roots.L4",
+   "context": "This problem shows how fast new cells grow in number at a growing tip.",
+   "why_maths": "Doubling grows very fast. It shows how a single seed cell can become the crores of cells of a banyan."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "What did the xylem say to the water?",
+   "a": "'Going up?'"
+  },
+  {
+   "j": "What did the leaf say to the thirsty root?",
+   "a": "'Send me water, and I will send you some sweets.'"
+  },
+  {
+   "j": "Why was the coriander so floppy on the counter?",
+   "a": "It said it was under no pressure at all, and it showed."
+  },
+  {
+   "j": "What did the cell wall say to the membrane?",
+   "a": "'Do not worry. I have got your back.'"
+  },
+  {
+   "j": "Why did the guard cell take the night off?",
+   "a": "The pore was closed, so there was nothing to guard."
+  },
+  {
+   "j": "Why does a cactus open its pores only at night?",
+   "a": "It likes to do its shopping when it is cool."
+  },
+  {
+   "j": "Why did the plant cell never feel lonely?",
+   "a": "It had plasmodesmata, so it was always in touch with the neighbours."
+  },
+  {
+   "j": "What is the bean-shaped cell's favourite job?",
+   "a": "Gate keeping, because it never lets the water out without a fight."
+  },
+  {
+   "j": "Why did the tree refuse to buy a pump?",
+   "a": "'My leaves do all the pulling around here.'"
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a cell?",
+   "a": "A tiny living room. Every plant is built from cells."
+  },
+  {
+   "q": "Which part of a plant cell is stiff and made of cellulose?",
+   "a": "The cell wall."
+  },
+  {
+   "q": "What are the two bean-shaped cells around a pore called?",
+   "a": "Guard cells."
+  },
+  {
+   "q": "Which pipes carry water up from the roots, xylem or phloem?",
+   "a": "Xylem."
+  },
+  {
+   "q": "Why does a plant droop when it is short of water?",
+   "a": "The vacuoles shrink and the cells go slack."
+  },
+  {
+   "q": "Which gas does a leaf take in through open stomata?",
+   "a": "Carbon dioxide."
+  }
+ ],
+ "ask_kids": [
+  "Look at a plant near you. Which parts of it do you think are held up by water, and which by wood?",
+  "If you were a leaf, would you open your pores more on a cool, damp morning or on a hot, dry afternoon? Why?",
+  "A cotton shirt is made of plant cell walls. Is the shirt part of the plant, or something the plant made?",
+  "A friend says plants 'just stand there'. What would you tell her about what is happening inside a leaf?",
+  "If you could see inside a stem with a very strong magnifying glass, what would you look for first?",
+  "Is a banyan tree one living being or crores of them? What do you think, and why?",
+  "How could you find out whether a plant that has been dry once keeps its pores more closed next time?"
+ ],
+ "spotted": [
+  {
+   "text": "Look at a bunch of coriander or spinach that has been out for a day, and at one that has been standing in water. Notice which is limp and which stands up. The limp one has slack cells.",
+   "art": "Two coriander bunches side by side, one drooping and one standing in a glass of water."
+  },
+  {
+   "text": "Tear a sheet of paper slowly and hold the torn edge to a window. Notice the fine fibres. Each one was part of the wall of a plant cell.",
+   "art": "A torn paper edge held up to window light with fine fibres showing."
+  },
+  {
+   "text": "Listen to a raw carrot snap, and then feel a boiled carrot bend. Notice how the sound and the feel differ. The snap is the sound of stiff cell walls breaking.",
+   "art": "A raw carrot snapping in two beside a bent boiled carrot on a plate."
+  },
+  {
+   "text": "Look at the edges of a colocasia leaf or a blade of grass early in the morning, after a cool damp night. Notice a row of small drops. Look, but do not touch the plant. The drops are not dew.",
+   "art": "A leaf edge with a row of small drops in morning light."
+  },
+  {
+   "text": "Pour a little water on a lotus or colocasia leaf, or a clean leaf of a banana plant. Notice how the water rolls off in beads. A waxy coat on the leaf's skin makes this happen.",
+   "art": "Water beads rolling off a large green leaf."
+  },
+  {
+   "text": "At the kitchen, look at the long strings that a grown-up pulls from a drumstick or a French bean. Notice how tough they are. They are bundles of pipes with stiff fibres beside them.",
+   "art": "A drumstick with a long string pulled from its edge."
+  }
+ ],
+ "applications": [
+  "Paper, cotton cloth, jute bags and coir mats are all made of plant cell walls. The cells that built the walls are no longer alive. Look at the label on a cloth or a rope in your home, and see which plant fibre it is made from.",
+  "A cook who soaks limp spinach or coriander in cold water for a while is putting turgor to work. The cells take up water, the vacuoles fill, and the leaves firm up again.",
+  "Farmers who use drip irrigation give water in small amounts straight at the roots of the plant. This helps the plant to keep its leaves firm and wastes less water that would otherwise evaporate from the soil surface.",
+  "Scientists count the stomata on old leaves kept in museum collections, and on fossil leaves, to estimate how much carbon dioxide was in the air long ago. Plants made fewer pores when the air held more of the gas.",
+  "Gardeners water a wilting plant in the early morning or evening, when the air is cooler. The plant loses less water in cool air, so the cells can refill and the leaves rise.",
+  "Engineers have built a small model tree from a soft gel that pulls water up under tension, as a leaf does. They hope to use ideas from plants to design new ways to move liquids without a pump."
+ ],
+ "links": [],
+ "videos": [
+  {
+   "title": "Plant cells under the microscope",
+   "channel": "a science museum or university channel, to be found",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 5,
+   "why": "To see a plant cell with its wall, nucleus and chloroplasts under a microscope, and to compare it with the drawings.",
+   "check": "No address is known. A person should find a short film that shows real plant cells under a microscope, and preview it."
+  },
+  {
+   "title": "Stomata opening and closing",
+   "channel": "a science museum or university channel, to be found",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 4,
+   "why": "To watch guard cells swell and shrink and a pore open and close, in a time-lapse or a microscope film.",
+   "check": "No address is known. A person should find a film that shows real guard cells moving, and preview it."
+  },
+  {
+   "title": "How does water get to the top of a tree?",
+   "channel": "a science museum or university channel, to be found",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 6,
+   "why": "To hear the leaf-pull explanation, and to see why scientists still test it.",
+   "check": "No address is known. A person should find a clear film on the cohesion-tension idea, and preview it for accuracy."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.plants.L4",
+  "title": "Plants of India",
+  "note": "Topic-level song"
+ },
+ "warm": {
+  "words": [
+   "CELLS",
+   "STOMA",
+   "WOODY",
+   "PIPES",
+   "WALLS"
+  ],
+  "quiz": [
+   [
+    "Plants are built from tiny rooms that are alive, called cells.",
+    true,
+    "Cells are the smallest living parts, and some plants are only one cell."
+   ],
+   [
+    "Animal cells have a stiff wall just like plant cells.",
+    false,
+    "Animal cells have a membrane only, and animals need bones to stand up."
+   ],
+   [
+    "A leaf is firm when its cells are full of water.",
+    true,
+    "Full vacuoles press on the walls and make the cells tight."
+   ],
+   [
+    "Cellulose is the main material of plant cell walls.",
+    true,
+    "Cotton and paper are mostly cellulose."
+   ],
+   [
+    "A stoma is a pore that two guard cells open and close.",
+    true,
+    "The guard cells swell to open the pore and go slack to close it."
+   ],
+   [
+    "A leaf can take in air without losing any water.",
+    false,
+    "Open pores let carbon dioxide in and water vapour out."
+   ],
+   [
+    "Phloem pipes are made of dead cells.",
+    false,
+    "Xylem pipes are dead cell walls. Phloem cells stay alive."
+   ],
+   [
+    "Xylem pipes bring water from the roots to the leaves.",
+    true,
+    "They run from the roots to every part of the plant."
+   ],
+   [
+    "Scientists have no questions left about how water rises in a tall tree.",
+    false,
+    "How plants mend blocked pipes is still argued."
+   ],
+   [
+    "Most of a leaf's pores are usually on its top side.",
+    false,
+    "On most broad leaves, more pores are on the underside, where less water is lost."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "wall",
+     "membrane",
+     "nucleus",
+     "pore"
+    ],
+    "pore",
+    "The others are parts of a cell."
+   ],
+   [
+    [
+     "xylem",
+     "phloem",
+     "cuticle",
+     "wood"
+    ],
+    "cuticle",
+    "The others are tissues made of pipe cells or wood."
+   ],
+   [
+    [
+     "cotton",
+     "paper",
+     "jute",
+     "iron"
+    ],
+    "iron",
+    "The others are made of plant cell walls."
+   ],
+   [
+    [
+     "guard cell",
+     "stoma",
+     "vacuole",
+     "sap"
+    ],
+    "guard cell",
+    "The others are not cells."
+   ],
+   [
+    [
+     "wilting",
+     "turgor",
+     "firm",
+     "full"
+    ],
+    "wilting",
+    "The others describe cells with enough water."
+   ]
+  ]
+ },
+ "cards_mins": 20
 }

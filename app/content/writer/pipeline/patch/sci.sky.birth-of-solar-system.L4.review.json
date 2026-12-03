@@ -1,0 +1,346 @@
+{
+ "unit": "sci.sky.birth-of-solar-system.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Pick up a stone: how old is it, and where was its material before there was an Earth? You roll sticky balls through puffed rice to see why a big clump grows faster than a small one. Then you follow a cloud of gas and dust from about 4.6 billion years ago. Its own gravity pulls it into a spinning disc, a Sun, eight planets, asteroids and comets. You also meet the evidence, which is rocks that fell from the sky, and the parts scientists still argue about, such as how the Moon was made."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "The Sun looks nothing like the Earth, and the Earth looks nothing like the Moon. Yet they are the same age. Rocks from the Moon, rocks that fell from space and the oldest grains on the Earth all give ages close to 4.5 or 4.6 billion years. Nothing found in the solar system is older than about 4.6 billion years. The one exception is tiny grains of dust that were made before the Sun. So the solar system has a birthday, and everything in it shares that birthday."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.explanation",
+   "value": "Aryabhata taught that the Moon and the planets have no light of their own and shine because the Sun lights them. So he saw them as lit worlds and not as lamps. He did not write about how they were made."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.who",
+   "value": "Aryabhata, in the Aryabhatiya, written in 499 CE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.explanation",
+   "value": "Aryabhata taught, as translators read his verses, that the Moon and the planets have no light of their own and shine because the Sun lights them. So he saw them as lit worlds and not as lamps. He did not write about how they were made."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Big numbers are easy to say and hard to feel. Try this. If you counted one number each second, without sleeping, you would need about 146 years to count to 4.6 billion. Now shrink the whole age of the solar system into one year. The Sun and planets form on 1 January. On that scale, the first humans like us appear in the last hour of 31 December. Everything in written history fits in the last minute."
+  },
+  {
+   "op": "append_text",
+   "path": "explanations.1.description",
+   "text": " One word of care: science has no final definition of time. We use the word for what clocks and calendars count, and this lesson reads a clock that rocks carry inside them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "One year has about 3 crore 15 lakh seconds. 4.6 billion divided by that number is about 146 years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.explanation",
+   "value": "The Puranas describe a kalpa, called a day of Brahma, that lasts 4.32 billion years. This number comes from a way of counting ages, and not from measuring rocks. It shows that people in India were at ease with spans of billions of years long before modern science measured such spans."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.1.explanation",
+   "value": "Their 4.6 billion years comes from counting atoms in rocks, as a later card explains. Two very different roads reached numbers of nearly the same size. Most scholars see the match as chance, because the Puranic number was never measured from rocks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.definition",
+   "value": "A star is a huge ball of gas. Its centre is so hot and squeezed that hydrogen atoms join to make helium, and that gives out light and heat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "If the whole solar system weighed 1,000 kilograms, the Sun would be about 998 kilograms and Jupiter about 1 kilogram of the rest."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "The rover of India's Chandrayaan-3 measured the soil near the Moon's south pole. Scientists at the Physical Research Laboratory in Ahmedabad read the results as a fit with an old idea. The idea is that the young Moon was once covered by an ocean of melted rock."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "A giant crash explains the Moon's small iron core, because mostly rock from the outer layers was thrown out. It also explains why the Moon was once melted. From 2001 onward, Robin Canup's computer models showed that such a crash can make a Moon of the right size."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.3.explanation",
+   "value": "A plain crash should make a Moon mostly from Theia, and Theia should differ from the Earth. So they proposed a harder crash. It turned the Earth into a spinning cloud of rock vapour, and the Moon formed in that cloud. The vapour mixed everything, which would explain the close match."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "In 1956 the American scientist Clair Patterson measured the lead in a meteorite. He found that the Earth and the meteorites are about 4.55 billion years old. Later work has changed that number very little."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "The grey banded rock in Lalbagh garden in Bengaluru is about three billion years old. It is very old rock that you can touch in a city garden, and it is still much younger than the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "For about 200 years the spinning cloud was a clever idea that nobody could check. Now it can be checked. Telescopes have photographed flat discs of gas and dust around many young stars. In 2014 a group of radio dishes in the desert of Chile, called ALMA, made a sharp picture of a disc. It circles a very young star named HL Tauri, roughly 450 light years away. The disc has bright rings with dark gaps between them. Many astronomers think young planets are sweeping those gaps clear."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "The neat story, rock near the Sun and giants far away, was written with only one example. In 1995 Michel Mayor and Didier Queloz found a planet going round another star. It is about half as heavy as Jupiter. It goes round in about four days, far closer to its star than Mercury is to the Sun. A giant cannot form there, because it is much too hot for ice. It must have formed far out and moved inward. If planets can move, did ours move too?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Chandrayaan-1, India's first Moon mission, carried a NASA instrument called the Moon Mineralogy Mapper. It helped to show in 2009 that even the Moon's dry-looking surface holds a little water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "Try asking, 'Why is there a world at all?' No measurement can test that. It stays a question for thinkers, storytellers and each of us."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.text",
+   "value": "The Sun, the Earth and the meteorites are made of the same kinds of atoms. The shares match, once the light gases are set aside."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Sunlight split into colours shows dark lines, and each kind of atom makes its own lines. From the lines, astronomers measure how much iron, magnesium and silicon the Sun holds. The most unchanged meteorites hold nearly the same shares."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "Crashes of leftover lumps have marked almost every solid world that craft have photographed up close."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Craft have photographed craters on the Moon, Mercury, Mars, asteroids and moons of the giant planets. On the Earth, rain, rivers and moving ground have hidden most of them. Even so, about two hundred are known, from Lonar lake to rings more than a hundred kilometres wide."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "The asteroid belt has empty lanes. They lie at the distances where an asteroid would go round the Sun two or three times for each round of Jupiter. Jupiter's repeated pull cleared those lanes. Daniel Kirkwood pointed them out in 1866."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.text",
+   "value": "Stars are born in groups, not one at a time."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "In the Orion Nebula, telescopes show hundreds of very young stars packed within a few light years of each other. Many are still wrapped in their own discs. The Sun probably began in a crowd like that, which has long since drifted apart."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.who",
+   "value": "Robin Canup's computer models, and the 1970s papers of Hartmann, Davis, Cameron and Ward"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "Almost every atom in your body is older than the Sun. Is it right to say that you are 4.6 billion years old, or nine?"
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Life on Earth began on a planet at the right distance from the Sun for liquid water. Where that water came from is still argued about. Living beings are what this gathered dust went on to do. Life did not arrive on a finished stage. Life is a later chapter of the same gathering."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Follow any thing back far enough and you reach the same cloud. The stone, the sea, the crow on the wire and you share one beginning and one material. That is a finding of rock science, and it also points somewhere. If everything here was gathered from one cloud, then 'my body' and 'the world' are two names for parts of one gathering. Some traditions go one step further and say that consciousness is the ground from which the cloud, the gathering and the one who asks about it all arise. Science has no test for that step, and many scientists do not take it. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "By knowing one lump of clay, the father says, everything made of clay is known. Every pot, plate or lamp is only a name and a shape. The clay is what is really there."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The sage is speaking of the one reality behind all things, and not of planets. The lesson gives a small, checkable picture of the same thought. The Sun, the Earth and the Moon are shapes, and one cloud is the clay."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "Where did the cloud itself come from? Here the lesson's science stops, at the same edge where the hymn stops, and it asks the same question."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "He taught that if you look deeply at a sheet of paper, you find the cloud that rained on the tree. You also find the sunshine and the person who cut the tree. Nothing exists by itself alone."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.do",
+   "value": "Play rounds 1 to 5. In each round, find who has the most mass, draw cards, keep what the rules allow and update the score sheet."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.kid",
+   "value": "Play 5 rounds. Draw 2, keep 1. Write your mass."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.mins",
+   "value": 12
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.do",
+   "value": "Play rounds 6 to 8. Gas cards cannot be kept now. Handle any giant impact cards as the rules say."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.say",
+   "value": "Gas cards cannot be kept now. What happened to the hydrogen and helium in the real disc?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.kid",
+   "value": "Play rounds 6 to 8. The gas cards are out."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.mins",
+   "value": 6
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.0.safety",
+   "text": " Atta is wheat flour: if anyone at home is allergic to wheat, use dry rava or let someone else handle the dough."
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.0.flow.0.parent",
+   "text": " No puffed rice? Use dry rava (sooji) and compare the size of the coated patch. For sets 2 and 3, pull every piece of rice off the dough and knead it again before you make clean balls."
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.0.flow.2.parent",
+   "text": " A marble-sized ball may be fully covered after one or two rolls. Then it picks up 0 new pieces. Write 0: that is a real result."
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.1.flow.0.parent",
+   "text": " After each try, let a little air out of the tyre so the strokes stay easy."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Mark the end of the non-bird dinosaurs about 66 million years ago. That is 6.6 centimetres from the right end. Then try to place people like us, who are only some 300,000 years old."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "300,000 years is 0.03 centimetres, which is about 0.3 of a millimetre. The width of a pencil line is bigger. A child's whole life is far thinner still, about a millionth of a centimetre. Say 'about' for both numbers."
+  },
+  {
+   "op": "append_text",
+   "path": "activities.2.flow.0.parent",
+   "text": " Use a layer about 2 centimetres deep, which is about 700 grams of flour in a tray 30 by 20 centimetres."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "The 4.6 metre string stands for 4.6 billion years, with 1 centimetre for 10 million years. The dinosaurs that were not birds died out about 66 million years ago. How far from the right-hand end of the string is that? And people like us have lived for some 300,000 years. How far is that, in millimetres?"
+  },
+  {
+   "op": "set",
+   "path": "maths.2.answer",
+   "value": "2 in 1,000, which is 1 for every 500, which is 0.2 in every 100, or 0.2 per cent."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.explain",
+   "value": "1,000 - 998 = 2. 2 ÷ 1,000 = 0.002, which is 0.2 per cent. 2 in 1,000 is the same as 1 for every 500."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.0.what",
+   "value": "Find a day just after the new Moon (one or two days after amavasya). Choose a landmark. Draw the first Moon about an hour after sunset."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.0.what",
+   "value": "Find a day just after the new Moon (one or two days after amavasya). Choose a landmark. Draw the first Moon about half an hour after sunset."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Go out about half an hour after sunset. Draw the lit part of the Moon as you see it, and mark the Moon's place against your landmark. Write the date and the time."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.0",
+   "value": "It comes from an asteroid that has hardly changed since the start"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10",
+   "value": {
+    "t": "mcq",
+    "p": "A salad spinner whirls wet leaves very fast. Where does the water go?",
+    "opts": [
+     "Straight up",
+     "Straight down",
+     "Sideways, out to the wall of the bowl"
+    ],
+    "a": 2,
+    "why": "Water leaving a spinning thing goes out sideways. The same spin helped to flatten the cloud into a disc. Water does not go up or down.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.p",
+   "value": "Draw a graph of atoms left against time for a clock that starts with 640 atoms. Show four points."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.a",
+   "value": "Points at 640, 320, 160 and 80 at equal steps of time, joined by a curve that falls steeply at first and then flattens."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4",
+   "value": {
+    "j": "Why was the sticky dough ball so popular in the puffed-rice test?",
+    "a": "Everybody stuck to it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "sources.science.9",
+   "value": "Santosh Vadawale and others, Chandrayaan-3 rover measurements of lunar soil, Nature (year to be checked)"
+  },
+  {
+   "op": "insert",
+   "list": "buy",
+   "after": "end",
+   "item": {
+    "id": "b-flour",
+    "item": "Wheat flour (atta or maida), 1 kilogram",
+    "kind": "material",
+    "why": "The soft dough for the sticky-ball test needs about 100 grams, and the crater tray needs about 700 grams. About ₹40 to ₹60 at any grocery.",
+    "url": "https://www.amazon.in/s?k=wheat+flour+1+kg",
+    "used_in": [
+     "e1",
+     "a3"
+    ],
+    "plan": "Use dry rava (sooji) for the crater tray. The dough needs atta, which most kitchens already have."
+   }
+  }
+ ]
+}

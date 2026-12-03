@@ -1,0 +1,10 @@
+{
+ "unit": "sci.sky.birth-of-solar-system.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Indian scientists used the Chandrayaan-3 rover's soil measurements near the Moon's south pole as a new test of how the young Moon cooled. Every new reading from the Moon can support an old idea or push against it."
+  }
+ ]
+}
