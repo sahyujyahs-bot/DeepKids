@@ -77,7 +77,7 @@
     },
     {
      "who": "Mining families of Jharia in Jharkhand",
-     "explanation": "For people who live on a coalfield, coal means work and also danger. Coal has been burning under the ground at Jharia for about a hundred years. The fires crack the land and fill the air with smoke, and families have had to move."
+     "explanation": "For people who live on a coalfield, coal means work and also danger. Coal has been burning under the ground at Jharia for more than a hundred years. The fires crack the land and fill the air with smoke, and families have had to move."
     }
    ],
    "art": "A cut-away of the ground: an ancient swamp forest at the bottom turning, layer by layer, into a black coal seam under a modern mine.",
@@ -87,7 +87,7 @@
    "concept": "Sunlight, wind, flowing water and biogas are renewable: they keep coming back",
    "status": "defined",
    "definition": "A renewable source is one that is replaced about as fast as we use it. Sunlight, wind, flowing water and fuels made from recently grown plants and waste are renewable.",
-   "description": "The Sun rises every morning with a fresh supply of light. The Sun also heats the land and sea unevenly, and that makes the air move as wind. The Sun lifts water from the sea into clouds, and rain fills the rivers that run downhill. So wind and river water are sunlight in another form, and both return day after day. Plants catch sunlight too, so firewood, crop waste and dung are renewable if new plants grow as fast as the old are burned. In one hour, the Earth receives from the Sun about as much energy as all people use in a year.",
+   "description": "The Sun rises every morning with a fresh supply of light. The Sun also heats the land and sea unevenly, and that makes the air move as wind. The Sun lifts water from the sea into clouds, and rain fills the rivers that run downhill. So wind and river water are sunlight in another form, and both return day after day. Plants catch sunlight too, so firewood, crop waste and dung are renewable if new plants grow as fast as the old are burned. In an hour or two, the Earth takes in from the Sun about as much energy as all people use in a year.",
    "examples": [
     "Hot springs at Manikaran in Himachal Pradesh are hot enough to cook rice. That heat comes from inside the Earth and is called geothermal energy.",
     "The rise and fall of the sea, the tides, can turn machines too. The pull of the Moon and the Sun keeps the tides coming.",
@@ -100,7 +100,7 @@
     },
     {
      "who": "Forest communities such as the Soliga people of the Biligiriranga hills in Karnataka",
-     "explanation": "Many forest communities gather only dry, fallen wood and leave the living trees. In this way of thinking, a source is renewable only if people take no more than the forest gives back."
+     "explanation": "Some forest communities say they gather only dry, fallen wood and leave the living trees. In this way of thinking, a source is renewable only if people take no more than the forest gives back."
     }
    ],
    "art": "The Sun in the centre with three arrows: one to a windy hill, one lifting water to clouds over a river, one to a green field.",
@@ -110,7 +110,7 @@
    "concept": "Electricity is a carrier of energy, made from other sources",
    "status": "defined",
    "definition": "Electricity is a way of carrying energy through wires. It is made from a source such as coal, falling water, wind, sunlight or uranium. It must be used almost at the moment it is made.",
-   "description": "There is no mine of electricity and no river of it. Somebody must make it from something else. In most power stations, a source spins a big wheel with blades, called a turbine. The turbine spins a generator, a machine that turns movement into electricity. Wires then carry the electricity hundreds of kilometres to your switch. In India, more than seven of every ten units of electricity are still made by burning coal. So an electric fan is as clean, or as smoky, as the power station behind it.",
+   "description": "There is no mine of electricity and no river of it. Somebody must make it from something else. In most power stations, a source spins a big wheel with blades, called a turbine. The turbine spins a generator, a machine that turns movement into electricity. Wires then carry the electricity hundreds of kilometres to your switch. In India, about seven of every ten units of electricity are still made by burning coal. So an electric fan is as clean, or as smoky, as the power station behind it.",
    "examples": [
     "A dynamo on a cycle is a tiny generator: the turning wheel makes the lamp glow.",
     "An electric scooter charged in a city may be running on coal burned in another state.",
@@ -138,7 +138,7 @@
     },
     {
      "who": "Engineers in Denmark and other cold countries",
-     "explanation": "The heat that is thrown away need not be waste. In Copenhagen, hot water from power stations is piped to heat homes. Then far more of the fuel's energy is used. In hot places, the same idea is harder to use."
+     "explanation": "The heat that is thrown away need not be waste. By the usual account, hot water from power stations in Copenhagen is piped to heat many homes. Then far more of the fuel's energy is used. In hot places, the same idea is harder to use."
     }
    ],
    "art": "Three sacks of coal entering a power station. One sack's worth leaves as a lightning-bolt arrow on wires, and two sacks' worth leave as wavy heat arrows from a cooling tower.",
@@ -439,7 +439,7 @@
     },
     {
      "who": "Energy researchers such as Kenneth Gillingham at Yale University",
-     "explanation": "Studies of homes and cars usually find that only a small part of the saving is lost. On this view efficiency truly saves energy, though less than the label promises."
+     "explanation": "Many studies of homes and cars find that only a part of the saving is lost, often a small part. On this view efficiency truly saves energy, though less than the label promises."
     },
     {
      "who": "Economists who study whole countries, such as Harry Saunders",
@@ -476,7 +476,7 @@
    "concept": "Who uses how much: energy is shared very unequally",
    "status": "defined",
    "definition": "People in different countries, and different families in one country, use very different amounts of energy. The harm from energy use does not fall mainly on those who use the most.",
-   "description": "Divide all the electricity India uses in a year by the number of people. Each person's share is about 1,300 units. The world's average share is nearly three times that. In the United States it is about 12,000 units, roughly nine times India's. Inside India the gap is as wide. One home runs three air conditioners. Another has one bulb, and some have had to study by a kerosene lamp. Yet floods, heat waves and failed rains from a hotter Earth strike poor families hardest. So saving energy is a different duty for different people.",
+   "description": "Divide all the electricity India uses in a year by the number of people. Each person's share is about 1,300 units. The world's average share is nearly three times that. By the usual account, the United States uses about 12,000 units, many times India's. Inside India the gap is as wide. One home runs three air conditioners. Another has one bulb, and some have had to study by a kerosene lamp. Yet floods, heat waves and failed rains from a hotter Earth strike poor families hardest. So saving energy is a different duty for different people.",
    "examples": [
     "At the Barefoot College in Tilonia, Rajasthan, village women, many of them grandmothers who never went to school, train as solar engineers. They return home and light their villages with solar lamps.",
     "A solar panel gives nearly free electricity for 20 years or more, but the whole price must be paid on the first day.",
@@ -530,7 +530,7 @@
   },
   {
    "text": "The extra carbon dioxide in the air came from fossil fuels and not from volcanoes or the sea.",
-   "evidence": "Carbon atoms come in slightly different kinds. Carbon from ancient plants has its own mix of these kinds. Since the 1950s, scientists beginning with Hans Suess have measured the mix in the air shifting towards the mix found in coal and oil. The amount of oxygen in the air is also falling very slightly, as burning would cause."
+   "evidence": "Carbon atoms come in slightly different kinds. Carbon from ancient plants has its own mix of these kinds. By the usual account, Hans Suess began in the 1950s to measure the mix in the air. It has shifted towards the mix found in coal and oil. The amount of oxygen in the air is also falling very slightly, as burning would cause."
   }
  ],
  "challenging": [
@@ -562,7 +562,7 @@
    "claim": "Making machines more efficient will, in the end, increase the total energy people use.",
    "who": "Followers of William Stanley Jevons, such as the economist Harry Saunders",
    "for": "Over 150 years, engines, lamps and motors have become far more efficient, and the world's total energy use has kept rising.",
-   "against": "Careful studies of homes and vehicles find that most of the saving remains. Total use rose mainly because there are more people who are less poor.",
+   "against": "Many studies of homes and vehicles find that much of the saving remains. Total use rose mainly because there are more people who are less poor.",
    "status": "minority",
    "context": "Most researchers think efficiency saves energy, though less than hoped. A smaller group thinks the saving is mostly lost."
   }
@@ -736,7 +736,7 @@
   },
   {
    "q": "Where can nuclear waste be kept safely for thousands of years?",
-   "why_open": "Finland has built a store deep in solid rock, and other countries are still looking for places. Nobody can test a store for thousands of years, so the safety rests on calculations."
+   "why_open": "By the usual account, Finland has built a store deep in solid rock, and other countries are still looking for places. Nobody can test a store for thousands of years, so the safety rests on calculations."
   },
   {
    "q": "How much of the energy saved by efficient machines is lost again because people use them more?",
@@ -762,48 +762,9 @@
   "note": "Deep fields only. Nothing here was tried by hand. The Ice Keeper Test is a design on paper: the wrapped cube should usually last clearly longer, but times depend on the room and the wrap, so no measured numbers are given. No hands-on idea uses mains electricity or a flame. Reading the numbers printed on appliances and on a bill is looking only. Figures are given as 'about' and several come from memory: see verify. No quiz answer should rest on a fact in the verify list. The story's prices and savings are invented and marked so in its note.",
   "main_investigation": "The Ice Keeper Test: put ice cubes from the same tray in the same room, each under a different cover (bare, cotton cloth, newspaper, towel, steel dabba with lid). Guess which cube will last longest and say why, then check every 10 minutes for about 40 minutes. It shows that stopping heat from flowing does the work of a cooling machine. Backup if a home has no freezer: use equal tumblers of the coldest water available and compare by touch, or ask a nearby shop for a few cubes. Needs no mains electricity at the table and no flame.",
   "verify": [
-   "India makes about seven of every ten units of its electricity from coal (check the latest Central Electricity Authority figure).",
-   "A typical coal power station turns about one third of the coal's energy into electricity.",
-   "Most of India's coal formed hundreds of millions of years ago. Petroleum formed mostly from tiny sea beings.",
-   "Underground coal fires at Jharia have burned for about a hundred years.",
-   "The Earth receives from the Sun in one hour about as much energy as all people use in a year.",
-   "The Sun will shine for about 5 billion more years and loses about 4 million tonnes of matter each second.",
-   "Muppandal is one of India's largest wind farms. Bhadla Solar Park can make more than 2,000 megawatts. Kochi airport has been fully solar since 2015 and was the first in the world.",
-   "India's stated aim of about 500 gigawatts from non-fossil sources by 2030, and that this exceeds its total capacity of 2020.",
-   "Sardar Sarovar displaced tens of thousands of families. Old Tehri town is under the Tehri dam's lake.",
-   "Fewer than about 150 great Indian bustards remain. The Supreme Court heard the power line case in 2021.",
-   "WHO estimate of about 3 million early deaths a year from household smoke. Ujjwala began in 2016.",
-   "Kirk Smith's kitchen smoke measurements in India from the 1980s.",
-   "Kudankulam is India's largest nuclear station. Nuclear gives about 3 of every 100 units. Protests at Idinthakarai in 2011 and 2012. About 1.5 lakh people moved after Fukushima.",
-   "Lise Meitner and Otto Frisch explained fission in 1938 and 1939, and Otto Hahn alone received the Nobel Prize.",
-   "A filament bulb turns about one twentieth of its electricity into light. 60 watt bulb, about 14 watt CFL and about 9 watt LED give similar light.",
-   "UJALA has sold more than 30 crore LED bulbs since 2015.",
-   "Bureau of Energy Efficiency: about 6 units in 100 saved per degree higher on an air conditioner, and the 24 degree default.",
-   "The bus and car fuel figures (about 4 and about 15 kilometres per litre) are rough examples. Mumbai suburban trains carry about 70 lakh people a day.",
-   "Denis Papin's steam digester, 1679. Hawa Mahal built in 1799 with 953 windows. Eastgate Centre opened in 1996, architect Mick Pearce. Turner and Soar's termite mound findings.",
-   "Laurie Baker worked in Kerala from the 1960s. The Soliga practice of taking fallen wood.",
-   "Amory Lovins and the word 'negawatt' in the 1980s. Jevons, 1865. Gillingham and Saunders on the rebound effect.",
-   "Kadamparai pumped storage station in the Anamalai hills.",
-   "Electricity use per person: India about 1,300 units a year, world average nearly three times that, United States about 12,000.",
-   "Barefoot College, Tilonia, trains village women as solar engineers.",
-   "A leaf stores about 1 or 2 parts in 100 of sunlight. Solar panels turn about 20 parts in 100 into electricity.",
-   "Cecilia Payne, 1925, and Hans Bethe, 1939.",
-   "Eunice Foote's paper was read by a man at the 1856 meeting and was largely forgotten until about 2011.",
-   "Carbon dioxide: about 280 parts in a million before factories and more than 420 now. Hans Suess and the carbon evidence. Solar cost fell by more than four fifths from 2010 to 2020.",
-   "Rig Veda 1.115.1 and Isha Upanishad verse 1 wording. Thirukkural kural number 479 and its meaning.",
-   "Sadi Carnot, 1824. Copenhagen's piped heat from power stations.",
-   "Finland's deep rock store for nuclear waste. James Hansen's 2013 open letter on nuclear power.",
-   "India mines some uranium, mostly in Jharkhand.",
-   "Tehri Dam holds a large lake behind its wall.",
-   "A pellet of uranium the size of a fingertip gives as much heat as about a tonne of coal.",
-   "Butter softens in a simple foil-lid solar cooker around noon on a bright day in much of India.",
-   "Jacobson and others 2015 modelled the United States (not whole countries). Clack and others replied in 2017 with twenty co-authors.",
-   "Medha Patkar and the Narmada movement began in the 1980s.",
-   "Large coalfields lie in Jharkhand, Odisha, Chhattisgarh, West Bengal and Telangana.",
-   "More than seven in ten units of India's electricity come from coal.",
-   "Gillingham's studies find the rebound effect small. Saunders argues it can be large across a whole economy.",
-   "Permanent stores for nuclear waste are only now being built (Finland first).",
-   "Many forest communities have rules about taking only fallen wood."
+   "Checked 3 Dec 2026: unverified, no source found in a quick search: negawatt coined by Amory Lovins in the 1980s (date); Hans Bethe 1939 (stellar hydrogen fusion); Hans Suess and carbon evidence from the 1950s; Copenhagen piped heat from power stations; Finland's deep rock store for nuclear waste; Soliga or forest-community rule of taking only fallen wood; coal fields in Jharkhand, Odisha, Chhattisgarh, West Bengal and Telangana; coal formed hundreds of millions of years ago and petroleum mostly from tiny sea beings; filament bulb turns about one twentieth of its electricity into light; solar panels turn about 20 parts in 100 into electricity; butter softens in a foil-lid solar cooker around noon; bus and car fuel figures (about 4 and 15 kilometres per litre); US electricity use per person about 12,000 units (now worded 'by the usual account').",
+   "Checked 3 Dec 2026: unverified, Gillingham's and Saunders' views on the rebound effect are contested; text now says 'many studies', not 'careful studies' or 'usually'. Founder may wish to keep or drop the 'Gillingham finds it small' attribution.",
+   "Checked 3 Dec 2026: unverified, Rig Veda 1.115.1, Isha Upanishad verse 1 and Kural 479 wording: the text is already a paraphrase, with the source named by number; a Tamil, Sanskrit or translation check is still wanted."
   ],
   "flashcard_words": [
    "energy",

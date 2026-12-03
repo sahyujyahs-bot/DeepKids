@@ -1,0 +1,66 @@
+{
+ "unit": "sci.energy.sources-and-saving.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "There is no mine of electricity and no river of it. Somebody must make it from something else. In most power stations, a source spins a big wheel with blades, called a turbine. The turbine spins a generator, a machine that turns movement into electricity. Wires then carry the electricity hundreds of kilometres to your switch. In India, about seven of every ten units of electricity are still made by burning coal. So an electric fan is as clean, or as smoky, as the power station behind it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.explanation",
+   "value": "For people who live on a coalfield, coal means work and also danger. Coal has been burning under the ground at Jharia for more than a hundred years. The fires crack the land and fill the air with smoke, and families have had to move."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "The Sun rises every morning with a fresh supply of light. The Sun also heats the land and sea unevenly, and that makes the air move as wind. The Sun lifts water from the sea into clouds, and rain fills the rivers that run downhill. So wind and river water are sunlight in another form, and both return day after day. Plants catch sunlight too, so firewood, crop waste and dung are renewable if new plants grow as fast as the old are burned. In an hour or two, the Earth takes in from the Sun about as much energy as all people use in a year."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Divide all the electricity India uses in a year by the number of people. Each person's share is about 1,300 units. The world's average share is nearly three times that. By the usual account, the United States uses about 12,000 units, many times India's. Inside India the gap is as wide. One home runs three air conditioners. Another has one bulb, and some have had to study by a kerosene lamp. Yet floods, heat waves and failed rains from a hotter Earth strike poor families hardest. So saving energy is a different duty for different people."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "Some forest communities say they gather only dry, fallen wood and leave the living trees. In this way of thinking, a source is renewable only if people take no more than the forest gives back."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.1.explanation",
+   "value": "The heat that is thrown away need not be waste. By the usual account, hot water from power stations in Copenhagen is piped to heat many homes. Then far more of the fuel's energy is used. In hot places, the same idea is harder to use."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Carbon atoms come in slightly different kinds. Carbon from ancient plants has its own mix of these kinds. By the usual account, since the 1950s, scientists beginning with Hans Suess have measured the mix in the air shifting towards the mix found in coal and oil. The amount of oxygen in the air is also falling very slightly, as burning would cause."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "By the usual account, Finland has built a store deep in solid rock, and other countries are still looking for places. Nobody can test a store for thousands of years, so the safety rests on calculations."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "Many studies of homes and cars find that only a part of the saving is lost, often a small part. On this view efficiency truly saves energy, though less than the label promises."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Many studies of homes and vehicles find that much of the saving remains. Total use rose mainly because there are more people who are less poor."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 3 Dec 2026: unverified, no source found in a quick search: negawatt coined by Amory Lovins in the 1980s (date); Hans Bethe 1939 (stellar hydrogen fusion); Hans Suess and carbon evidence from the 1950s; Copenhagen piped heat from power stations; Finland's deep rock store for nuclear waste; Soliga or forest-community rule of taking only fallen wood; coal fields in Jharkhand, Odisha, Chhattisgarh, West Bengal and Telangana; coal formed hundreds of millions of years ago and petroleum mostly from tiny sea beings; filament bulb turns about one twentieth of its electricity into light; solar panels turn about 20 parts in 100 into electricity; butter softens in a foil-lid solar cooker around noon; bus and car fuel figures (about 4 and 15 kilometres per litre); US electricity use per person about 12,000 units (now worded 'by the usual account').",
+    "Checked 3 Dec 2026: unverified, Gillingham's and Saunders' views on the rebound effect are contested; text now says 'many studies', not 'careful studies' or 'usually'. Founder may wish to keep or drop the 'Gillingham finds it small' attribution.",
+    "Checked 3 Dec 2026: unverified, Rig Veda 1.115.1, Isha Upanishad verse 1 and Kural 479 wording: the text is already a paraphrase, with the source named by number; a Tamil, Sanskrit or translation check is still wanted."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

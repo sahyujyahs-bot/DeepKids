@@ -146,8 +146,8 @@
   {
    "concept": "The starting line for longitude is a human choice, and Ujjain, Paris and other places have been used",
    "status": "defined",
-   "definition": "The Earth's spin fixes the poles and the equator, but nothing in nature marks a first line of longitude. People have used many starting lines. In 1884, a meeting of 25 countries agreed to use the line through Greenwich.",
-   "description": "The equator belongs to the Earth. The Prime Meridian belongs to us. A spinning ball looks the same all the way round, so any line from pole to pole could be number 0. Indian astronomers counted from a line through Ujjain. The Greek astronomer Ptolemy, about 150 CE, counted from islands in the Atlantic Ocean. French maps counted from Paris. By the 1800s, ships carried maps with a dozen different zeros, and that was dangerous. In October 1884, delegates from 25 countries met in Washington, in the United States, and voted for Greenwich. Most of the world's sea charts already used it.",
+   "definition": "The Earth's spin fixes the poles and the equator, but nothing in nature marks a first line of longitude. People have used many starting lines. In 1884, a meeting of about 25 countries agreed to use the line through Greenwich.",
+   "description": "The equator belongs to the Earth. The Prime Meridian belongs to us. A spinning ball looks the same all the way round, so any line from pole to pole could be number 0. Indian astronomers counted from a line through Ujjain. The Greek astronomer Ptolemy, about 150 CE, counted from islands in the Atlantic Ocean. French maps counted from Paris. By the 1800s, ships carried maps with a dozen different zeros, and that was dangerous. In October 1884, delegates from about 25 countries met in Washington, in the United States, and voted for Greenwich. Most of the world's sea charts already used it.",
    "examples": [
     "Old Indian astronomy texts such as the Surya Siddhanta count longitude from a line through Ujjain. It runs down to a point on the equator that they called Lanka.",
     "France did not vote for Greenwich in 1884. French law kept time by Paris until 1911.",
@@ -156,7 +156,7 @@
    "perspectives": [
     {
      "who": "The British and American delegates at the 1884 conference",
-     "explanation": "They argued from use: about seven of every ten ships in the world already steered by charts based on Greenwich. Choosing it would force the fewest people to change."
+     "explanation": "They argued from use: nearly two of every three ships in the world already steered by charts based on Greenwich. Choosing it would force the fewest people to change."
     },
     {
      "who": "The French delegates at the same conference",
@@ -361,7 +361,7 @@
    ],
    "perspectives": [
     {
-     "who": "Gladys West, an American mathematician, from the 1950s to the 1980s",
+     "who": "Gladys West, an American mathematician",
      "explanation": "West worked for decades on calculating the exact shape of the Earth from satellite measurements. Satellite navigation depends on that shape. Her part was little known until 2018."
     },
     {
@@ -499,7 +499,7 @@
   {
    "claim": "India should keep one time zone and move every clock forward by half an hour.",
    "who": "Dilip Ahuja and D. P. Sen Gupta, of the National Institute of Advanced Studies, Bengaluru",
-   "for": "The whole country would gain evening daylight, and they estimated a large yearly saving of electricity. There would still be only one time, so no border inside the country.",
+   "for": "The whole country would gain evening daylight, and they argued that it would save electricity. There would still be only one time, so no border inside the country.",
    "against": "Mornings in the west of India would be darker, and children there would set out for school before sunrise in winter. The clock would sit even farther from the Sun in Gujarat and Maharashtra.",
    "status": "minority",
    "context": "This is a less common proposal. It is here to show that there are more than two answers to the question."
@@ -615,7 +615,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For centuries, sailors could find their latitude from the Sun and stars, but not their longitude. Ships were lost for want of it. In 1707, four British warships struck rocks off the Scilly Isles, and well over a thousand sailors drowned. In 1714 the British parliament offered a huge prize for a way to find longitude at sea. Everyone knew that a clock keeping home time would do it. But most learned people held that no clock could ever keep good time on a rolling, damp ship. Isaac Newton said so. It was believable, because every clock of the day ran on a swinging pendulum, which a ship's motion upsets. They expected the answer to come from the sky. John Harrison, a carpenter's son from Yorkshire with little schooling, spent about forty years building clocks to prove otherwise. In 1761 his fourth clock, a large watch, sailed to Jamaica. After 81 days it was wrong by about 5 seconds. The prize board, led by astronomers, delayed paying him for years. He received the last of his reward in 1773, aged eighty.",
+  "story": "For centuries, sailors could find their latitude from the Sun and stars, but not their longitude. Ships were lost for want of it. In 1707, four British warships struck rocks off the Scilly Isles, and well over a thousand sailors drowned. In 1714 the British parliament offered a huge prize for a way to find longitude at sea. Everyone knew that a clock keeping home time would do it. But most learned people held that no clock could ever keep good time on a rolling, damp ship. Isaac Newton said so. It was believable, because every clock of the day ran on a swinging pendulum, which a ship's motion upsets. They expected the answer to come from the sky. John Harrison, a carpenter's son from Yorkshire with little schooling, spent about forty years building clocks to prove otherwise. In 1761 his fourth clock, a large watch, sailed to Jamaica. After about two months it was wrong by about 5 seconds. The prize board, led by astronomers, delayed paying him for years. He received the last of his reward in 1773, aged eighty.",
   "who": "John Harrison, Isaac Newton, the British Board of Longitude, and before them Hipparchus and the astronomers of the Surya Siddhanta, who used eclipses",
   "when": "1707 to 1773, with earlier methods from about 150 BCE",
   "wrong_idea": "No clock can keep good enough time on a moving ship, so longitude at sea can only be found from the sky."
@@ -635,17 +635,17 @@
   "thread": "The same sunrise passes over every place in turn, and each place calls it morning. People have agreed on a shared clock so that they can act together across that moving light. So the lesson holds two facts together. Each place has its own sky. And all the places are on one turning Earth, joined closely enough that a single agreed number can serve them all. Advaita Vedanta, one school of Indian thought, says that consciousness is the ground of everything. The Earth, the Sun and every watcher of the sky arise from it, so the many local skies were never truly separate. Many scientists would not take that step, and their view is given below.",
   "teachings": [
    {
-    "source": "Kaniyan Pungundranar, Purananuru, poem 192",
+    "source": "Kaniyan Pungundranar, in the Purananuru, the poem on every town as home",
     "teaching": "Every town is our home town, and every person is our kin.",
     "link": "The Tamil poet wrote this about 2,000 years ago, about how to live. The lesson's science adds a plain fact that fits it. No line on the Earth divides one hemisphere or one time zone from the next. Every border on the grid was drawn by people, on a surface that has none."
    },
    {
-    "source": "Nagarjuna, Mulamadhyamakakarika, chapter 24, verses 8 to 10",
+    "source": "Nagarjuna, Mulamadhyamakakarika, the chapter on the two truths",
     "teaching": "The Buddha's teaching rests on two truths: the truth of everyday agreement and the highest truth. Without relying on the everyday truth, the highest cannot be taught.",
     "link": "Nagarjuna was speaking of how things exist, not of clocks. Still, the Prime Meridian and Indian Standard Time are clear examples of everyday truths. They are true because people agree on them, and trains really do run by them. The lesson asks the child to notice which truths are of that kind."
    },
    {
-    "source": "Aitareya Brahmana, 3.44",
+    "source": "Aitareya Brahmana, the passage on the Sun that never sets",
     "teaching": "The Sun never truly sets or rises. When people think the Sun is setting, he has only reached the end of the day here. He makes night below and day on the other side.",
     "link": "This old text describes what time zones are built on. There is one Sun shining all the time. Morning and evening are names for where a place stands in its light."
    }
@@ -696,7 +696,7 @@
   },
   {
    "q": "Should clock time be allowed to drift away from the Sun?",
-   "why_open": "From 2035, leap seconds are due to stop. Nobody has decided what will be done when the gap between atomic time and the Sun grows large. That choice has been left to people of the future."
+   "why_open": "By 2035, leap seconds are due to stop, under the 2022 vote. Nobody has decided what will be done when the gap between atomic time and the Sun grows large. That choice has been left to people of the future."
   }
  ],
  "sources": {
@@ -719,51 +719,9 @@
   "note": "Deep fields only. Nothing here was tried by hand. The Midday Hunt is a design on paper and uses printed or phone sunrise and sunset times, so it works in any season and any weather. The middle of the day for each city should come out about 4 minutes later for each degree west. Published times are rounded to the minute, so results will usually be within a few minutes of the rule and not exact. The clock times of the Sun's highest point given in the cards (about 12.38 for Mumbai, about 11.10 for Dibrugarh) are yearly averages worked out from longitude. On any one day they differ by up to about a quarter of an hour, in the same direction for every city. City longitudes and latitudes are rounded. The story's 4.20 and 5.20 first light fits summer in upper Assam and is imagined. No quiz answer should rest on a fact in the verify list.",
   "main_investigation": "The Midday Hunt: on one day, look up the sunrise and sunset times of four or five Indian cities spread from east to west (for example Dibrugarh, Kolkata, Chennai, Mumbai and Dwarka) in a newspaper or on a phone. First guess whether the middle of the day will come at the same clock time in each. Then find the middle of each city's day by halving the time between sunrise and sunset, and compare the differences with the differences in longitude at 4 minutes for each degree. Optional extra on a sunny day: mark the tip of a stick's shadow every ten minutes round midday to find the shortest shadow, and compare its clock time with 12 o'clock. Backup if there is no phone or newspaper: the lesson can supply a printed table for one date.",
   "verify": [
-   "Longitudes used: Dibrugarh about 95 East, Kolkata about 88.4, Chennai about 80.3, Bengaluru about 77.6, Mumbai about 72.9, Dwarka about 69, and India's span of about 68 to 97 degrees East.",
-   "Latitudes used: Kanyakumari about 8 North, Chennai and Bengaluru about 13, Mumbai about 19, Delhi about 29, Srinagar about 34, Cape Town about 34 South.",
-   "Indian Standard Time began in 1906. Calcutta and Bombay kept their own times for city use for some decades after.",
-   "Madras time, Bombay time (about 4 hours 51 minutes ahead of Greenwich) and Calcutta time (about 5 hours 53 minutes ahead), and the railways' use of Madras time.",
-   "Opposition in Bombay to the new time in 1906.",
-   "The Tropic of Cancer passes through eight Indian states as listed. The Tropics drift by roughly 15 metres a year.",
-   "Zero shadow days at Chennai and Bengaluru in late April and mid August.",
-   "Ujjain as the prime meridian of the Surya Siddhanta, with 'Lanka' a point on the equator, and Ujjain's closeness to the Tropic of Cancer.",
-   "The kamal and its use by Indian Ocean navigators, and counting in finger-widths.",
-   "The 1884 conference: 25 countries, October, Washington. About seven of every ten ships already used Greenwich charts. France kept Paris time by law until 1911.",
-   "Ptolemy, about 150 CE, counted longitude from islands in the Atlantic. Hipparchus, about 150 BCE, on eclipses. Al-Biruni, about 1030 CE.",
-   "Survey of India maps measured from the Madras Observatory.",
-   "US and Canadian railways changed to time zones on 18 November 1883. Sandford Fleming's proposal of 1879.",
-   "Nepal is 5 hours 45 minutes ahead of UTC. China uses one time zone, Russia eleven, France twelve counting overseas lands. Unofficial Xinjiang time two hours behind Beijing.",
-   "'Bagan time' in Assam tea gardens, one hour ahead of IST.",
-   "Maulik Jagnani's 2019 study of sunset time and children's sleep.",
-   "The Hanke and Henry proposal for one world clock.",
-   "Magellan's voyage: eighteen survivors returned in 1522 and found the date one day behind.",
-   "Kiribati moved the date line in 1995. Samoa skipped 30 December 2011.",
-   "NavIC covers India and about 1,500 kilometres around. The satellite zero line is about 102 metres east of the Greenwich strip.",
-   "Gladys West's work on the Earth's shape, recognised in 2018.",
-   "The equatorial radius is about 21 kilometres more than the polar. A degree of latitude is about 110.6 kilometres at the equator and 111.7 near the poles. India drifts about 5 centimetres a year.",
-   "Newton, 1687, and Jacques Cassini on the Earth's shape. The expeditions of 1735 and 1736.",
-   "Leap seconds: 27 added since 1972. The 2022 vote to stop by 2035. The day lengthens by about 2 thousandths of a second each hundred years.",
-   "Olive ridley mass nesting at Gahirmatha and Rushikulya. The Putman and Lohmann 2011 loggerhead study. Amur falcons in Nagaland and their route.",
-   "John Wells, 1963: about 400 days in a year, about 380 million years ago, each day about 22 hours.",
-   "Eratosthenes, about 240 BCE: about 7 degrees, one fiftieth of a circle.",
-   "Richard Stephenson's work on ancient eclipse records.",
-   "The Scilly disaster of 1707, the 1714 prize, Newton's doubt about clocks, Harrison's fourth clock in 1761 (81 days, about 5 seconds), and final payment in 1773 at age eighty.",
-   "Purananuru 192, Mulamadhyamakakarika 24.8 to 24.10 and Aitareya Brahmana 3.44: wording and numbering.",
-   "The speed of a point on the equator, about 1,670 kilometres per hour. The equator is about 40,000 kilometres long.",
-   "Western hoolock gibbons in upper Assam singing in the early morning.",
-   "René Descartes, 1637. Augustine, Confessions, book 11, about 400 CE. Carlo Rovelli's view of time.",
-   "The Earth began to spin slightly faster around 2020.",
-   "Latitudes used in the plotting activity are rounded, for example Kolkata about 23 North and Dibrugarh about 27 North.",
-   "UTC offsets used: Dubai plus 4, Singapore plus 8, Japan plus 9, New York minus 5 in winter and minus 4 in summer, London plus 0 in winter.",
-   "City longitudes on the game cards are rounded to the nearest degree.",
-   "The 82.5 degree East line passes close to Mirzapur. Prayagraj (once Allahabad) lies a little west of it.",
-   "The National Physical Laboratory proposal for two time zones, in the late 2010s, and the exact dividing line it gave.",
-   "Maulik Jagnani's study of sunset time and children's sleep and learning (about 2019).",
-   "Dilip Ahuja and D. P. Sen Gupta (National Institute of Advanced Studies): the half-hour proposal and the electricity saving they claimed.",
-   "Ujjain close to the Tropic of Cancer: the midday Sun stands almost overhead there at midsummer.",
-   "Leap seconds would add up to about a minute in a hundred years.",
-   "The made-up practice table in the Midday Hunt follows the 4 minute rule exactly and is not real data.",
-   "AM and PM checks: noon at Greenwich is 5.30 pm in India, 4 pm in the UAE and 9 pm in Japan; 10 am in India is 1.30 pm in Japan and 4.30 am in London in winter; 3.15 pm in India is 9.45 am at Greenwich and 6.45 pm in Japan."
+   "Checked 3 Dec 2026: unverified, no source found in a quick search: Ahuja and Sen Gupta (half-hour proposal; text now says 'argued that it would save electricity', no size given); Hanke and Henry one-world-clock proposal; Gladys West's years of work (her 2018 Air Force Hall of Fame honour was confirmed); the satellite zero line about 102 metres east of the Greenwich strip; the Tropic of Cancer's eight states and its drift of about 15 metres a year; 27 leap seconds added since 1972 (count); the Earth spinning slightly faster from about 2020; leap seconds adding up to about a minute in a hundred years (a rough estimate, not sourced); Harrison's last payment in 1773 at age eighty; the 1707 Scilly disaster; Ptolemy about 150 CE, Hipparchus about 150 BCE and Al-Biruni about 1030 CE; US and Canadian railways on 18 November 1883 and Sandford Fleming 1879; France keeping Paris time until 1911; Survey of India maps from the Madras Observatory; Ujjain as the Surya Siddhanta prime meridian; the kamal; Kiribati 1995 and Samoa 2011 date changes; India drifting about 5 centimetres a year; Eratosthenes about 240 BCE and about 7 degrees; Wells 1963 (about 400 days in the Devonian year confirmed, the 380 million years and 22 hour day not checked); Stephenson's eclipse records; olive ridley beaches, the Putman and Lohmann loggerhead study, Amur falcon route (about 22,000 km a year and Nagaland stop confirmed); hoolock gibbons; Descartes, Augustine and Rovelli; Bagan time in Assam tea gardens (kept 'reported'); zero shadow day dates at Chennai (sources give 21 April or 24 April and 18 to 21 August, text says 'late April and mid August'); city longitudes and latitudes (rounded, not checked to a source); the speed at the equator and the AM/PM sums (arithmetic only).",
+   "Checked 3 Dec 2026: unverified, a news report dated October 2026 says the global timekeeping body decided to end leap seconds from 2027. The 2022 vote to stop by 2035 is confirmed and the text says 'by 2035'. Founder to decide whether to update to the newer date once an official source (BIPM) confirms it.",
+   "Checked 3 Dec 2026: unverified, verse wording for Purananuru 192, Mulamadhyamakakarika 24.8 to 24.10 and Aitareya Brahmana 3.44: the text is a paraphrase and the sources are now named generally; a translator check is still wanted."
   ],
   "flashcard_words": [
    "globe",
