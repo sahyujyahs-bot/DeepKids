@@ -137,7 +137,7 @@
    "concept": "Bee and flower want different things from the same pollen",
    "status": "defined",
    "definition": "A mutualism is a relationship between two species in which each gains. The two do not have to want the same thing.",
-   "description": "It is often said that bees and flowers help each other. Look closer. The plant needs pollen to reach another flower. The bee wants to take pollen home and feed it to her young. A bee is very good at this. Every few flowers she combs her body with her legs and packs the pollen into baskets on her back legs. Packed pollen is lost to the plant. Only the grains she misses, in places her legs cannot reach, can pollinate. Where it has been measured, often fewer than 2 grains in every 100 that leave a flower ever land on a stigma. So flowers have ways to protect pollen. Nectar is cheaper to make, and many flowers pay in nectar and hide the pollen.",
+   "description": "It is often said that bees and flowers help each other. Look closer. The plant needs pollen to reach another flower. The bee wants to take pollen home and feed it to her young. A bee is very good at this. Every few flowers she combs her body with her legs and packs the pollen into baskets on her back legs. Packed pollen is lost to the plant. Only the grains she misses, in places her legs cannot reach, can pollinate. Where it has been measured, often only a few grains in every 100 that leave a flower ever land on a stigma. So flowers have ways to protect pollen. Nectar is cheaper to make, and many flowers pay in nectar and hide the pollen.",
    "examples": [
     "The locked anthers of brinjal let out pollen a little at a time, so that no one bee can take it all.",
     "Many flowers place pollen on the bee's back, or between her wings, where she cannot comb."
@@ -238,7 +238,7 @@
    "description": "At dusk a second set of flowers opens. Night jasmine, parijat and tuberose are white, which shows in dim light, and their scent carries far. Hawkmoths hover in front of them and drink through a tongue longer than their body. Fruit bats visit bigger flowers that smell musty or sour and hold a lot of nectar. Kapok, mahua, wild banana and several mangrove trees are among them. In 1862 someone sent Charles Darwin an orchid from Madagascar with a nectar tube about 30 centimetres long. He predicted that a moth with a tongue that long must live there. Many people laughed. In 1903 such a moth was found.",
    "examples": [
     "Researchers at Madurai Kamaraj University watched kapok trees at night and found that short-nosed fruit bats and flying foxes were the main pollinators.",
-    "Alfred Russel Wallace backed Darwin's prediction in 1867 and said the moth would be a hawkmoth. The moth was first seen drinking from the orchid only in 1992."
+    "Alfred Russel Wallace backed Darwin's prediction in 1867 and said the moth would be a hawkmoth. The moth was first seen drinking from the orchid only in the 1990s."
    ],
    "perspectives": [],
    "one_view": "Night pollination and the Madagascar moth are documented. The prediction is a famous case of an idea tested by a later discovery.",
@@ -551,7 +551,7 @@
   "deep_truth": {
    "truth": "In the Tidy Bee Test, the cotton bee was tapped and brushed clean, and usually still left yellow marks on flower after flower. A real bee combs herself to take the pollen home for her young. The flower's seeds begin only from the grains her legs could not reach. Each wants the same grains for a different job. Every fruit you eat began in what was left over between them.",
    "habit": "We call bees and flowers 'friends' or 'partners', as if a partnership needs two sides who want the same thing. That word hides the pull between them. The test shows that pollination went on even when the bee did her best to keep everything.",
-   "evidence": "In the Tidy Bee Test the cleaned cotton bee still marked several sticky stigmas in the row, fewer and fainter than the uncleaned bee. Field counts find that often fewer than 2 pollen grains in 100 reach a stigma."
+   "evidence": "In the Tidy Bee Test the cleaned cotton bee still marked several sticky stigmas in the row, fewer and fainter than the uncleaned bee. Field counts find that often only a few pollen grains in 100 reach a stigma."
   },
   "three": {
    "who_am_i": "You live among people who want different things from you and from each other. The bee and the flower show that two beings need not want the same thing to depend on each other. Much of what holds your own life together may be of this kind. Each side keeps their own aim, and something good still grows between them.",
@@ -657,17 +657,17 @@
   "main_investigation": "The Tidy Bee Test: how many flowers can one load of pollen reach, and does a bee who cleans herself still pollinate? Needs two cotton buds (or two small balls of cotton wool tied to sticks) as bees, a spoon of haldi powder in a bottle cap as the anther, and clear sticky tape. Stick 16 short pieces of tape, sticky side up, in two rows of 8 on a sheet of white paper, held down at the ends with more tape. These are the stigmas. Bee A: dip in haldi once, then touch stigma 1, 2, 3 and so on along the first row, one gentle dab each. Bee B: dip in haldi once in the same way, then 'clean' her by tapping the stick ten times on the plate edge and brushing the cotton ten times with a dry finger or old toothbrush. Then dab along the second row. Guess beforehand, with a reason, how many stigmas each bee will mark. Count the stigmas with any yellow that you can see, and note where the yellow becomes faint. Expected result: bee A marks all 8, fading along the row. Bee B marks fewer and fainter, but still several (about 3 to 6), because haldi stays deep in the cotton. Repeat three times with fresh cotton, because one try can be a fluke. Optional comparison: a smooth 'bee' such as the back of a steel spoon carries far less. Backup: if bee B marks all 8 strongly, brush more firmly or use a longer row of 12. If haldi does not show on the tape, use white paper dabbed with a little water or oil. Haldi stains cloth, so cover the table with newspaper. After the result, say what the test leaves out: real bees move, comb in flight and visit thousands of flowers.",
   "verify": [
    "Camerarius 1694",
-   "About 9 in 10 flowering plant species pollinated by animals (Ollerton and others 2011). Water pollination in fewer than 2 in 100",
+   "Water pollination in fewer than 2 in 100 flowering plant kinds",
    "Rice, wheat and groundnut mostly self-pollinating. Papaya with separate pollen and fruit trees",
    "A maize tassel shedding a few million grains, one silk per kernel",
    "Vallisneria's floating pollen flowers and coiling stalk. Hydrilla. Sea grass pollen",
    "Bees' branched hairs and electric charge. Clarke and colleagues 2013 on flowers' electric fields",
    "About 40 lakh flower visits per kilogram of honey",
    "Aristotle on bees keeping to one kind of flower, about 350 BCE",
-   "India's honeybee kinds, the European honeybee settled in the 1960s, more than 700 bee species in India",
+   "India's honeybee kinds, the European honeybee settled in the 1960s",
    "Kurumba and Jenu Kuruba honey-gathering customs",
    "Buzz pollination: tube anthers with pores in brinjal and tomato, a few hundred vibrations a second, honeybees not doing it, about 1 in 15 plant species, bumblebees and wands in greenhouses",
-   "Fewer than 2 pollen grains in 100 reaching a stigma where measured. Bees packing pollen into leg baskets",
+   "Share of pollen reaching a stigma (now worded as 'a few in 100'; the 1 to 2 in 100 figure was not found). Bees packing pollen into leg baskets",
    "Sprengel, Bronstein and Kimmerer views as summarised",
    "Carpenter bees as nectar robbers. Darwin 1876. Maloof and Inouye 2000",
    "About a third of orchids giving no reward. Ceropegia in the Western Ghats trapping flies for about a day. Elephant foot yam's smell and heat",
@@ -675,15 +675,15 @@
    "Von Frisch in the 1940s and Nobel Prize 1973. Wenner and Wells from 1967. The 2005 radar study. Dwarf bee dancing on the top of the comb. Brockmann's group at NCBS",
    "Bees seeing ultraviolet and not red. Bird flowers having little scent",
    "Priya Davidar on mistletoes and flowerpeckers in the Nilgiris. Tandon and colleagues 2003 on flame of the forest, the purple sunbird and the palm squirrel",
-   "Madurai Kamaraj University study of bats and kapok. Bats and mahua, wild banana, mangroves",
-   "Darwin 1862 and the Madagascar orchid with a tube of about 30 cm, Wallace 1867, moth found 1903, seen feeding 1992",
+   "Bats and mahua, wild banana, mangroves",
+   "Darwin 1862 and the Madagascar orchid tube of about 30 cm, Wallace 1867; the exact year the moth was first seen feeding (worded as the 1990s; 1992 not confirmed)",
    "Mango pollinated largely by flies, a thousand or more flowers per spray, fewer than 1 in 100 becoming fruit. Cocoa midges of about 2 mm. Rader and others 2016: a quarter to a half of crop flower visits by non-bees",
    "Fig wasps: under 2 mm, wings torn, males dying inside, each fig kind with their own wasp, about 75 million years, 160 km in Namibia, a life of a day or two. Renee Borges's findings on fig scent. Herre on conflict",
    "Oldest flower fossils about 130 million years, Darwin's 1879 letter, scorpionflies about 165 million years, beetle with cycad pollen in amber about 99 million years, oldest fossil bees about 100 million years, DNA estimates of 200 million years or more",
    "Theophrastus on date palms about 300 BCE. 'At least 2,500 years'",
    "Edmond Albius: 1841, Réunion, aged twelve, enslaved, freed 1848, died 1880, his method",
-   "Hand pollination of hybrid cotton by girls and women in India and campaigns against child labour. Custard apple and pumpkin",
-   "Klein and others 2007: about three-quarters of crop kinds, about one-third of food by weight. The 2015 estimate of about 14 lakh extra deaths a year",
+   "Custard apple and pumpkin hand pollination",
+   "Klein and others 2007: about three-quarters of crop kinds, about one-third of food by weight",
    "Basu and colleagues 2011. Hive numbers up by nearly half since 1961. European Union ban of 2018. IPBES 2016. Manu Saunders's caution",
    "Garibaldi and others 2013: 600 fields, 41 crop systems, honeybees raising fruit set in about one in seven. Geldmann and González-Varo 2018. Uma Partap's work. Himachal apple growers hiring bee boxes",
    "Sichuan hand pollination with feather brushes. Miyako's soap bubbles 2020. Oil palm weevil introduced to Southeast Asia in 1981. Dave Goulson's view",
@@ -2347,7 +2347,7 @@
       "Madagascar has no moths"
      ],
      "a": 0,
-     "why": "The moth was found in 1903, and seen drinking from the orchid in 1992. The prediction was tested by a later discovery.",
+     "why": "The moth was found in 1903, and seen drinking from the orchid in the 1990s. The prediction was tested by a later discovery.",
      "outcome": 2
     }
    ]

@@ -108,7 +108,7 @@ The anthers of a brinjal or tomato flower are closed tubes with a tiny hole at t
 ### Bee and flower want different things from the same pollen · *defined*
 **Definition:** A mutualism is a relationship between two species in which each gains. The two do not have to want the same thing.
 
-It is often said that bees and flowers help each other. Look closer. The plant needs pollen to reach another flower. The bee wants to take pollen home and feed it to her young. A bee is very good at this. Every few flowers she combs her body with her legs and packs the pollen into baskets on her back legs. Packed pollen is lost to the plant. Only the grains she misses, in places her legs cannot reach, can pollinate. Where it has been measured, often fewer than 2 grains in every 100 that leave a flower ever land on a stigma. So flowers have ways to protect pollen. Nectar is cheaper to make, and many flowers pay in nectar and hide the pollen.
+It is often said that bees and flowers help each other. Look closer. The plant needs pollen to reach another flower. The bee wants to take pollen home and feed it to her young. A bee is very good at this. Every few flowers she combs her body with her legs and packs the pollen into baskets on her back legs. Packed pollen is lost to the plant. Only the grains she misses, in places her legs cannot reach, can pollinate. Where it has been measured, often only a few grains in every 100 that leave a flower ever land on a stigma. So flowers have ways to protect pollen. Nectar is cheaper to make, and many flowers pay in nectar and hide the pollen.
 - e.g. The locked anthers of brinjal let out pollen a little at a time, so that no one bee can take it all.
 - e.g. Many flowers place pollen on the bee's back, or between her wings, where she cannot comb.
 - **School books for many years, and Christian Sprengel in 1793:** Flower and insect are fitted to serve each other. The flower feeds the bee, and the bee carries the pollen.
@@ -147,7 +147,7 @@ Sunbirds and flowerpeckers are India's main flower birds. A sunbird's thin curve
 
 At dusk a second set of flowers opens. Night jasmine, parijat and tuberose are white, which shows in dim light, and their scent carries far. Hawkmoths hover in front of them and drink through a tongue longer than their body. Fruit bats visit bigger flowers that smell musty or sour and hold a lot of nectar. Kapok, mahua, wild banana and several mangrove trees are among them. In 1862 someone sent Charles Darwin an orchid from Madagascar with a nectar tube about 30 centimetres long. He predicted that a moth with a tongue that long must live there. Many people laughed. In 1903 such a moth was found.
 - e.g. Researchers at Madurai Kamaraj University watched kapok trees at night and found that short-nosed fruit bats and flying foxes were the main pollinators.
-- e.g. Alfred Russel Wallace backed Darwin's prediction in 1867 and said the moth would be a hawkmoth. The moth was first seen drinking from the orchid only in 1992.
+- e.g. Alfred Russel Wallace backed Darwin's prediction in 1867 and said the moth would be a hawkmoth. The moth was first seen drinking from the orchid only in the 1990s.
 ### Flies and beetles: mango flowers are visited mostly by flies, and chocolate needs a midge · *defined*
 **Definition:** Flies are the second most important group of pollinating insects after bees, and for some crops they are the main one.
 
@@ -238,7 +238,7 @@ We have been learning how pollen is carried, and what the flower and the carrier
 
 **Deep truth.** In the Tidy Bee Test, the cotton bee was tapped and brushed clean, and usually still left yellow marks on flower after flower. A real bee combs herself to take the pollen home for her young. The flower's seeds begin only from the grains her legs could not reach. Each wants the same grains for a different job. Every fruit you eat began in what was left over between them.  
 *Habit it breaks:* We call bees and flowers 'friends' or 'partners', as if a partnership needs two sides who want the same thing. That word hides the pull between them. The test shows that pollination went on even when the bee did her best to keep everything.  
-*Evidence:* In the Tidy Bee Test the cleaned cotton bee still marked several sticky stigmas in the row, fewer and fainter than the uncleaned bee. Field counts find that often fewer than 2 pollen grains in 100 reach a stigma.
+*Evidence:* In the Tidy Bee Test the cleaned cotton bee still marked several sticky stigmas in the row, fewer and fainter than the uncleaned bee. Field counts find that often only a few pollen grains in 100 reach a stigma.
 
 - *who am i:* You live among people who want different things from you and from each other. The bee and the flower show that two beings need not want the same thing to depend on each other. Much of what holds your own life together may be of this kind. Each side keeps their own aim, and something good still grows between them.
 - *what is life:* A flowering plant cannot complete their own life. The making of seeds passes through the body of a bee, a bat or a wasp. So one life is finished inside another. Living beings are joined at the very point where new life starts.
@@ -616,7 +616,7 @@ In the morning she said, 'Aunty, our coffee is not only on our farm.'
    **Answer:** A good answer predicts a sunbird or another bird. It says to watch the flower at different times and write down who comes and whether pollen sticks to them.. *Why:* Flower features give a first guess, and watching tests it.
 15. (mcq) Darwin predicted a moth with a tongue about 30 centimetres long for a Madagascar orchid. What does this show?  
    Options: A flower's shape can predict its visitor / Moths grow tongues within a year / Madagascar has no moths  
-   **Answer:** A flower's shape can predict its visitor. *Why:* The moth was found in 1903, and seen drinking from the orchid in 1992. The prediction was tested by a later discovery.
+   **Answer:** A flower's shape can predict its visitor. *Why:* The moth was found in 1903, and seen drinking from the orchid in the 1990s. The prediction was tested by a later discovery.
 
 ## Videos
 - **This Vibrating Bumblebee Unlocks a Flower's Hidden Treasure** (Deep Look, 4 min) id `SZrTndD1H10`: To see a bumblebee buzz a flower so that pollen shakes loose, the way some flowers need. *Check:* 

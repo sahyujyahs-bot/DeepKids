@@ -144,7 +144,7 @@
    "concept": "How strong was the selection? J. B. S. Haldane did the sum",
    "status": "defined",
    "definition": "The strength of selection can be worked out from how fast a feature spreads through a group.",
-   "description": "In 1924 the biologist J. B. S. Haldane asked a new kind of question. How much better must a dark moth survive, for dark to go from very rare to nearly all in about fifty years? He worked it out with algebra. His answer was large. For every three dark moths that lived to lay eggs, only about two pale moths did. Before this, many biologists thought selection was always too weak to notice. Haldane later moved to India in 1957, became an Indian citizen, and worked in Kolkata and Bhubaneswar.",
+   "description": "In 1924 the biologist J. B. S. Haldane asked a new kind of question. How much better must a dark moth survive, for dark to go from very rare to nearly all in about fifty years? He worked it out with algebra. His answer was large. By one of his sums, for every three dark moths that lived to lay eggs, only about two pale moths did. Before this, many biologists thought selection was always too weak to notice. Haldane later moved to India in 1957, became an Indian citizen, and worked in Kolkata and Bhubaneswar.",
    "examples": [
     "A small edge adds up. If one colour leaves just 1 extra young in every 100, that colour can still take over a group in about a thousand generations or more.",
     "The moths' edge was about 50 extra in every 100, so it took only about fifty generations."
@@ -172,7 +172,7 @@
    "concept": "The doubts about the moth test, and how they were checked",
    "status": "defined",
    "definition": "A result is trusted more when other people repeat the test in a better way and get the same answer.",
-   "description": "From the 1980s, some scientists pointed out weak spots. Kettlewell released moths by day, in large numbers, and they often settled low on trunks. Wild peppered moths mostly rest higher up, under branches. In 2002 a writer, Judith Hooper, suggested he might have faked results. No evidence of faking was found. The scientist Michael Majerus decided to redo the test properly. For seven years, from 2001, he released 4,864 moths in his garden near Cambridge, a few each night, letting them choose their own resting places. Then he watched birds through binoculars. Birds ate noticeably more of the dark moths there, where the trees are now clean.",
+   "description": "From the 1980s, some scientists pointed out weak spots. Kettlewell released moths by day, in large numbers, and they often settled low on trunks. Wild peppered moths mostly rest higher up, under branches. In 2002 a writer, Judith Hooper, suggested he might have faked results. No evidence of faking was found. The scientist Michael Majerus decided to redo the test properly. From 2001 to 2007 he released 4,864 moths on a rural site near Cambridge, a few each night, letting them choose their own resting places. Then he watched birds through binoculars. Birds ate noticeably more of the dark moths there, where the trees are now clean.",
    "examples": [
     "Majerus died in 2009. Four colleagues finished the sums and published them in 2012.",
     "It remains one of the largest experiments ever done on birds hunting moths."
@@ -673,42 +673,29 @@
   "note": "Only the deep fields are written here. The hands-on parts are still to be written from these cards. The deep truth and roots refer to the main investigation by name, so that investigation must be written to match. Nothing here has been tried at home yet. The story is made up and its note says what is real.",
   "main_investigation": "The Two Barks Test: does the same hunter change a group of paper moths in opposite ways on two backgrounds? Cut 20 small moth shapes from newspaper text and 20 from dark paper (brown or black, or newsprint coloured in with a dark sketch pen). Round 1 to 3 on an open newspaper sheet: scatter 10 of each, the hunter looks away, turns, and has 10 seconds to pick moths one at a time with one hand. Each survivor 'has one young' of the same colour from the spare pile, then count and record. Rounds 4 to 6: move the survivors on to a dark cloth or dark bedsheet and repeat. Expected result: the group shifts towards newsprint moths on the newspaper, then back towards dark moths on the dark cloth. This is different from the Level 5 Bean Generations Test because one group is followed through a reversal. Backup: if the hunter catches too few to see a change, give 15 seconds, or dim the room a little. If both colours are equally easy to see on the newspaper, use smaller moths (2 cm) and a page of small print with no pictures. Three hunts on each background, because one hunt can be a fluke.",
   "verify": [
-   "First dark peppered moth recorded in Manchester in 1848, and about 98 in 100 dark there by about 1895",
-   "More than 70 British moth species showed darkening in industrial regions",
-   "J. W. Tutt proposed bird predation in 1896",
-   "A female peppered moth lays about 2,000 eggs",
-   "Darwin's elephant sum: about fifteen million after five hundred years in the first edition, later corrected",
-   "Haldane 1924: roughly two pale survivors for every three dark, and his move to India in 1957, citizenship and work in Kolkata and Bhubaneswar",
-   "Kettlewell's recapture figures: Birmingham 1953 about 27 in 100 dark and 13 in 100 pale, Dorset 1955 reversed",
-   "Niko Tinbergen filmed the birds",
-   "Majerus: 4,864 moths, 2001 to 2007, near Cambridge, published 2012 by four colleagues after his death in 2009",
+   "Haldane 1924: the three-dark-to-two-pale figure is one reading of his sums (a later review quotes up to 30 per cent); wording now hedged",
    "Sargent and Coyne as critics, and Coyne's later acceptance",
    "Judith Hooper's 2002 book and that no evidence of fraud was found",
-   "Near Liverpool: more than 90 in 100 dark in 1959, fewer than 10 in 100 by the early 2000s. Same reversal near Detroit",
    "Clean Air Act 1956",
-   "Cortex gene finding, 2016, Saccheri's team: inserted stretch of about 22,000 letters, dated to about 1819",
    "Heliconius cortex paper in the same issue of Nature, and 'more than a hundred million years' for the moth and butterfly split",
    "Lederbergs' replica plating, 1952. Cairns 1988 and the later account of stress-raised mutation rates",
    "Heslop Harrison's claim and that it could not be repeated",
-   "Debal Deb growing more than a thousand rice varieties in Odisha",
    "Cabbage, cauliflower and knol khol from one wild species. Wild bananas having hard seeds",
    "Darwin: Beagle 1831 to 1836, Malthus in 1838, eight years on barnacles, 1842 and 1844 drafts, 1857 letter to Asa Gray, John Gould and the finches, Emma Darwin's help",
    "Wallace: born in Wales, eight years from 1854, more than 125,000 specimens, Ali from Sarawak and the bird of paradise, the fever of February 1858, the 1 July 1858 reading, the president's remark, the book 'Darwinism' of 1889",
    "Empedocles (about 450 BCE), Al-Jahiz (9th century CE, Basra), Wells 1813, Matthew 1831, Paley 1802",
    "Haldane's remark on the avatars of Vishnu",
-   "Darwin 1871 on mate choice. Petrie 1991. The seven-year Japanese study published 2008. Zahavi 1975",
+   "Darwin 1871 on mate choice. Zahavi 1975",
    "Hamilton 1964, Dawkins 1976, Wilson and Wilson 2007, Kropotkin 1902. The reported Haldane joke",
-   "Gorongosa: war 1977 to 1992, about nine in ten elephants killed, tuskless females about 18 in 100 before and about half among survivors",
-   "Sri Lanka: fewer than one male elephant in ten has tusks",
    "Lenski's experiment: twelve flasks since 1988, more than 75,000 generations, citrate use after about 31,000 generations",
    "Giraffe's looping nerve, whale hip bones, the great Indian bustard laying about one egg a year",
    "NASA ST5 antenna, 2006. Frances Arnold's Nobel Prize, 2018",
-   "Moths choosing matching resting places. Eacock and colleagues 2019 on caterpillars sensing colour through skin",
+   "Moths choosing matching resting places",
    "Spencer coined 'survival of the fittest' in 1864. Darwin on sympathy",
    "Roy Davies 2008 and John van Wyhe 2012",
    "McShea and Gould (1996) on complexity",
    "Siddhasena Divakara and anekantavada, about the 5th century CE",
-   "Story facts: pokkali's height, salt tolerance, June sowing, prawn rotation, the Saltol region, and that salt tolerance has a cost where there is no salt",
+   "Story fact: that salt tolerance has a cost where there is no salt",
    "Epigenetic marks passing for a generation or two, well shown in plants"
   ],
   "flashcard_words": [
@@ -2175,7 +2162,7 @@
     },
     {
      "t": "mcq",
-     "p": "A study released 4,864 moths in a garden where trees are clean, and watched birds. Which claim does it support most?",
+     "p": "A study released 4,864 moths near Cambridge where trees are clean, and watched birds. Which claim does it support most?",
      "opts": [
       "Moths turn pale when trees are clean",
       "Dark moths are always worse",
@@ -2198,7 +2185,7 @@
      "pairs": [
       [
        "Kettlewell released moths by day, in large numbers",
-       "Majerus let moths choose their own resting places for seven years"
+       "Majerus let moths choose their own resting places over several years"
       ],
       [
        "Textbook photos showed dead moths pinned to trunks",

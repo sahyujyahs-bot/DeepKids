@@ -100,7 +100,7 @@ Peppered moths fly at night and rest on trees by day. Clean bark is often covere
 ### How strong was the selection? J. B. S. Haldane did the sum · *defined*
 **Definition:** The strength of selection can be worked out from how fast a feature spreads through a group.
 
-In 1924 the biologist J. B. S. Haldane asked a new kind of question. How much better must a dark moth survive, for dark to go from very rare to nearly all in about fifty years? He worked it out with algebra. His answer was large. For every three dark moths that lived to lay eggs, only about two pale moths did. Before this, many biologists thought selection was always too weak to notice. Haldane later moved to India in 1957, became an Indian citizen, and worked in Kolkata and Bhubaneswar.
+In 1924 the biologist J. B. S. Haldane asked a new kind of question. How much better must a dark moth survive, for dark to go from very rare to nearly all in about fifty years? He worked it out with algebra. His answer was large. By one of his sums, for every three dark moths that lived to lay eggs, only about two pale moths did. Before this, many biologists thought selection was always too weak to notice. Haldane later moved to India in 1957, became an Indian citizen, and worked in Kolkata and Bhubaneswar.
 - e.g. A small edge adds up. If one colour leaves just 1 extra young in every 100, that colour can still take over a group in about a thousand generations or more.
 - e.g. The moths' edge was about 50 extra in every 100, so it took only about fifty generations.
 ### Testing the idea: Bernard Kettlewell's two woods · *defined*
@@ -112,7 +112,7 @@ Tutt's idea made a prediction. In a sooty wood, pale moths should be eaten more.
 ### The doubts about the moth test, and how they were checked · *defined*
 **Definition:** A result is trusted more when other people repeat the test in a better way and get the same answer.
 
-From the 1980s, some scientists pointed out weak spots. Kettlewell released moths by day, in large numbers, and they often settled low on trunks. Wild peppered moths mostly rest higher up, under branches. In 2002 a writer, Judith Hooper, suggested he might have faked results. No evidence of faking was found. The scientist Michael Majerus decided to redo the test properly. For seven years, from 2001, he released 4,864 moths in his garden near Cambridge, a few each night, letting them choose their own resting places. Then he watched birds through binoculars. Birds ate noticeably more of the dark moths there, where the trees are now clean.
+From the 1980s, some scientists pointed out weak spots. Kettlewell released moths by day, in large numbers, and they often settled low on trunks. Wild peppered moths mostly rest higher up, under branches. In 2002 a writer, Judith Hooper, suggested he might have faked results. No evidence of faking was found. The scientist Michael Majerus decided to redo the test properly. From 2001 to 2007 he released 4,864 moths on a rural site near Cambridge, a few each night, letting them choose their own resting places. Then he watched birds through binoculars. Birds ate noticeably more of the dark moths there, where the trees are now clean.
 - e.g. Majerus died in 2009. Four colleagues finished the sums and published them in 2012.
 - e.g. It remains one of the largest experiments ever done on birds hunting moths.
 - **Critics such as the biologists Theodore Sargent and Jerry Coyne, in the 1990s:** The textbook photographs showed dead moths pinned to trunks, and the test did not copy how moths really rest. Coyne wrote that the famous example needed doing again. After Majerus's results, he accepted it.
@@ -584,13 +584,13 @@ Ammini turned the grain over. A new thought had come, and it made her feel stran
    **Answer:** A good answer says stressed cells raise the rate of all mutations, so the useful ones appear by chance among many harmful ones. The cell does not pick the useful change.. *Why:* The raised rate is not aimed at a need. Selection then keeps the useful ones.
 4. (perspective) Does natural selection act on genes, on single animals, or on whole groups?  
    **Answer:** Answers vary. A strong answer says the gene view counts the relatives' copies and the group view counts the hive. A test is hard because the sums can match.. *Why:* Scientists disagree about which description is the real cause, and some sums work either way.
-5. (mcq) A study released 4,864 moths in a garden where trees are clean, and watched birds. Which claim does it support most?  
+5. (mcq) A study released 4,864 moths near Cambridge where trees are clean, and watched birds. Which claim does it support most?  
    Options: Moths turn pale when trees are clean / Dark moths are always worse / Birds took more dark moths on clean trees  
    **Answer:** Birds took more dark moths on clean trees. *Why:* The study measured who birds took. It did not show that moths change their own colour. Dark moths were worse on clean trees and better on sooty ones.
 6. (truefalse) Antibiotics make bacteria become resistant on purpose.  
    **Answer:** False. *Why:* The medicine does not make bacteria change. Bacteria who can already survive the medicine are left to multiply, and the group changes.
 7. (match) Match each doubt about the moth story to the check that answered it.  
-   **Answer:** Kettlewell released moths by day, in large numbers → Majerus let moths choose their own resting places for seven years; Textbook photos showed dead moths pinned to trunks → Collectors' records and the reversal after clean-air laws do not use those photos; Someone suggested the results were faked → No sign of faking was found, and later tests went the same way. *Why:* Each doubt was handled by a new check. The idea was kept because other kinds of evidence also pointed the same way.
+   **Answer:** Kettlewell released moths by day, in large numbers → Majerus let moths choose their own resting places over several years; Textbook photos showed dead moths pinned to trunks → Collectors' records and the reversal after clean-air laws do not use those photos; Someone suggested the results were faked → No sign of faking was found, and later tests went the same way. *Why:* Each doubt was handled by a new check. The idea was kept because other kinds of evidence also pointed the same way.
 8. (mcq) 'Survival of the fittest' is sometimes read as 'the strongest win'. Which is a better reading?  
    Options: Those who fit their place leave more young / Bigger animals always win / Fighting is the only way to live  
    **Answer:** Those who fit their place leave more young. *Why:* Fit means matching a place, as dark wings matched sooty bark. Strength is only one way to fit, and helping is as common as fighting.

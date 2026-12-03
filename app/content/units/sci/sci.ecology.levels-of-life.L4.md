@@ -140,7 +140,7 @@ Long before the word 'ecosystem', Tamil poets of the Sangam age sorted the land 
 ### A city is an ecosystem too · *defined*
 **Definition:** An urban ecosystem is a town or city studied as an ecosystem, with people as one of its species.
 
-It is easy to think ecosystems are far away, in forests and seas. The ecologist Harini Nagendra has spent years studying Bengaluru as one. The old city was built around hundreds of tanks, joined in chains so that one overflowed into the next. The tanks held rain, fed wells, cooled the air, and gave homes to fish, birds and water plants. As tanks were filled in and built over, floods and summer heat both grew worse. Where neighbours joined to bring a lake back, as at Kaikondrahalli lake, the birds, fish and groundwater returned within a few years.
+It is easy to think ecosystems are far away, in forests and seas. The ecologist Harini Nagendra has spent years studying Bengaluru as one. The old city was built around hundreds of tanks, joined in chains so that one overflowed into the next. The tanks held rain, fed wells, cooled the air, and gave homes to fish, birds and water plants. As tanks were filled in and built over, floods and summer heat both grew worse. Where neighbours joined to bring a lake back, as at Kaikondrahalli lake, the birds and fish returned within a few years.
 - e.g. A city's crows, rats, dogs, pigeons, peepal trees and people form a community that is found in almost no forest.
 - e.g. A street with large trees can be several degrees cooler on a hot afternoon than a street with none.
 ### The biosphere: every place on Earth where life is found · *defined*
@@ -175,10 +175,10 @@ The levels are a scientist's list. Many peoples have long treated a river, a mou
 ### People tried to build a second biosphere, and learned how hard it is · *defined*
 **Definition:** A closed ecosystem is one that is sealed so that no air, water or food goes in or out. Only light and heat cross its walls.
 
-In 1991 eight people, four women and four men, were sealed inside a huge glass building in the Arizona desert, named Biosphere 2. Biosphere 1 is the Earth. Inside were a small rainforest, a sea with a coral reef, a desert, a farm and about 3,000 species. The plan was to live for two years on what the building recycled. Within sixteen months the oxygen in the air had fallen from 21 parts in 100 to about 14, like the air on a high mountain. Microbes in the rich soil were using it up. Oxygen had to be pumped in. All the pollinating insects died. Ants and cockroaches multiplied.
+In 1991 eight people, four women and four men, were sealed inside a huge glass building in the Arizona desert, named Biosphere 2. Biosphere 1 is the Earth. Inside were a small rainforest, a sea with a coral reef, a desert, a farm and about 3,800 species. The plan was to live for two years on what the building recycled. Within sixteen months the oxygen in the air had fallen from 21 parts in 100 to about 14, like the air on a high mountain. Microbes in the rich soil were using it up. Oxygen had to be pumped in. All the pollinating insects died. Ants and cockroaches multiplied.
 - e.g. In 1960 an Englishman, David Latimer, planted a spiderwort in a large glass bottle. He is reported to have last watered the bottle in 1972 and then sealed it, and the plant has gone on growing.
 - e.g. The International Space Station recycles most of its water, but food is still sent up from Earth.
-- e.g. In 2017 and 2018, student volunteers in Beijing lived for 370 days in a sealed cabin called Lunar Palace 1, growing most of their own food.
+- e.g. In 2017 and 2018, student volunteers in Beijing lived for 370 days in a sealed cabin called Lunar Palace 1, growing much of their own food.
 - **Journalists and scientists who judged Biosphere 2 in the early 1990s:** Biosphere 2 was showmanship, and pumping in oxygen meant it had failed.
 - **Scientists who later studied its records, and crew members such as Jane Poynter:** The surprises were the result. Nobody had predicted the oxygen loss. It showed how much the real biosphere does that we have not yet understood.
 ### The list of levels is a tool that people made · *debated*

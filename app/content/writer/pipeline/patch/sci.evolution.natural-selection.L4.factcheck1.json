@@ -1,0 +1,40 @@
+{
+ "unit": "sci.evolution.natural-selection.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.p",
+   "value": "A study released 4,864 moths near Cambridge where trees are clean, and watched birds. Which claim does it support most?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Haldane 1924: the three-dark-to-two-pale figure is one reading of his sums (a later review quotes up to 30 per cent); wording now hedged",
+    "Sargent and Coyne as critics, and Coyne's later acceptance",
+    "Judith Hooper's 2002 book and that no evidence of fraud was found",
+    "Clean Air Act 1956",
+    "Heliconius cortex paper in the same issue of Nature, and 'more than a hundred million years' for the moth and butterfly split",
+    "Lederbergs' replica plating, 1952. Cairns 1988 and the later account of stress-raised mutation rates",
+    "Heslop Harrison's claim and that it could not be repeated",
+    "Cabbage, cauliflower and knol khol from one wild species. Wild bananas having hard seeds",
+    "Darwin: Beagle 1831 to 1836, Malthus in 1838, eight years on barnacles, 1842 and 1844 drafts, 1857 letter to Asa Gray, John Gould and the finches, Emma Darwin's help",
+    "Wallace: born in Wales, eight years from 1854, more than 125,000 specimens, Ali from Sarawak and the bird of paradise, the fever of February 1858, the 1 July 1858 reading, the president's remark, the book 'Darwinism' of 1889",
+    "Empedocles (about 450 BCE), Al-Jahiz (9th century CE, Basra), Wells 1813, Matthew 1831, Paley 1802",
+    "Haldane's remark on the avatars of Vishnu",
+    "Darwin 1871 on mate choice. Zahavi 1975",
+    "Hamilton 1964, Dawkins 1976, Wilson and Wilson 2007, Kropotkin 1902. The reported Haldane joke",
+    "Lenski's experiment: twelve flasks since 1988, more than 75,000 generations, citrate use after about 31,000 generations",
+    "Giraffe's looping nerve, whale hip bones, the great Indian bustard laying about one egg a year",
+    "NASA ST5 antenna, 2006. Frances Arnold's Nobel Prize, 2018",
+    "Moths choosing matching resting places",
+    "Spencer coined 'survival of the fittest' in 1864. Darwin on sympathy",
+    "Roy Davies 2008 and John van Wyhe 2012",
+    "McShea and Gould (1996) on complexity",
+    "Siddhasena Divakara and anekantavada, about the 5th century CE",
+    "Story fact: that salt tolerance has a cost where there is no salt",
+    "Epigenetic marks passing for a generation or two, well shown in plants"
+   ]
+  }
+ ]
+}

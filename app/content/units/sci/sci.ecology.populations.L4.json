@@ -92,7 +92,7 @@
    "concept": "Christmas Day, 1859: how the rabbits arrived",
    "status": "defined",
    "definition": "An introduced species is one that people have carried to a place where that species did not live before.",
-   "description": "The European rabbit comes from Spain, Portugal and nearby lands. British settlers carried tame rabbits to Australia from 1788 onwards, for meat. Those rabbits stayed near the farms. Then a wealthy settler named Thomas Austin, who missed hunting, sent to England for wild ones. About two dozen reached his estate in Victoria on Christmas Day in 1859, and he set them free. In 2022 a team led by Joel Alves read the DNA of rabbits from across Australia. Most of them trace back to that one batch. The wild-caught rabbits knew how to live in the open. The tame ones had not.",
+   "description": "The European rabbit comes from Spain, Portugal and nearby lands. British settlers carried tame rabbits to Australia from 1788 onwards, for meat. Those rabbits stayed near the farms. Then a wealthy settler named Thomas Austin, who missed hunting, sent to England for wild ones. A batch of 24 rabbits, mostly wild-caught, reached his estate in Victoria on Christmas Day in 1859, and he set them free. In 2022 a team led by Joel Alves read the DNA of rabbits from across Australia. Most of them trace back to that one batch. The wild-caught rabbits knew how to live in the open. The tame ones had not.",
    "examples": [
     "Austin wanted the rabbits for hunting and, like most people of his time, had no way to know what they would do in a land without winter.",
     "People carried rabbits to more than 800 islands around the world, often so that shipwrecked sailors would have food."
@@ -178,7 +178,7 @@
    "concept": "The myxoma virus, and the woman who pushed to try the virus",
    "status": "defined",
    "definition": "Biological control means using one living being, or a virus, to bring down the number of another.",
-   "description": "A virus is a tiny packet of genes in a coat, who can make copies only inside a living cell. Science has no final definition of life, and viruses sit right at the edge of every definition. The myxoma virus lives in wild rabbits of South America and gives them only a small lump. In European rabbits the same virus is deadly. In the 1930s the Australian doctor Jean Macnamara saw this in a laboratory in the United States. She urged her government for years to try it. In 1950 scientists released the virus in the Murray valley. Mosquitoes carried the virus from rabbit to rabbit. Within about two years the rabbits fell from roughly 60 crore to roughly 10 crore.",
+   "description": "A virus is a tiny packet of genes in a coat, who can make copies only inside a living cell. Science has no final definition of life, and viruses sit right at the edge of every definition. The myxoma virus lives in wild rabbits of South America and gives them only a small lump. In European rabbits the same virus is deadly. In the 1930s the Australian doctor Jean Macnamara saw this in a laboratory in the United States. She urged her government for years to try it. In 1950 scientists released the virus in the Murray valley. Mosquitoes carried the virus from rabbit to rabbit. Within a few years the rabbits fell from roughly 60 crore to roughly 10 crore, by the usual estimates.",
    "examples": [
     "In 1951 people feared the virus was making humans ill. Three scientists, Frank Fenner, Macfarlane Burnet and Ian Clunies Ross, injected themselves with it to show that it was not.",
     "At first the virus killed more than 99 of every 100 rabbits who caught it."
@@ -385,7 +385,7 @@
    "concept": "India's vultures: a crash that raised another number",
    "status": "defined",
    "definition": "When one population falls, a population that was sharing its food can rise.",
-   "description": "In the 1980s India had perhaps 4 crore vultures. In the 1990s Vibhu Prakash, counting birds at Keoladeo in Rajasthan, saw them vanishing. By 2007 the commonest kind had fallen by more than 99 in every 100. In 2004 a team working in Pakistan, led by Lindsay Oaks, found the cause. A pain medicine given to cattle, called diclofenac, stayed in the dead animals and destroyed the kidneys of vultures who fed on them. India banned its use on animals in 2006. Meanwhile dead cattle lay uneaten, and street dogs fed on them. Dogs increased by about 50 lakh, and so did dog bites and the disease called rabies.",
+   "description": "In the 1980s India had perhaps 4 to 5 crore vultures. In the 1990s Vibhu Prakash, counting birds at Keoladeo in Rajasthan, saw them vanishing. By 2007 the commonest kind had fallen by more than 99 in every 100. In 2004 a team working in Pakistan, led by Lindsay Oaks, found the cause. A pain medicine given to cattle, called diclofenac, stayed in the dead animals and destroyed the kidneys of vultures who fed on them. India banned its use on animals in 2006. Meanwhile dead cattle lay uneaten, and street dogs fed on them. Dogs increased by an estimated 50 lakh, and so did dog bites and the disease called rabies.",
    "examples": [
     "A study in 2024 estimated that the loss of vultures led to about 5 lakh extra human deaths in India in five years.",
     "Breeding centres at Pinjore in Haryana and elsewhere now raise vultures for release."
@@ -666,9 +666,6 @@
   "note": "Only the deep fields are written here. The hands-on parts are still to be written from these cards. The deep truth and roots refer to the main investigation by name, so that investigation must be written to match and should be run many times on a computer before the numbers below are trusted. Nothing here has been tried at home yet. The story is made up and its note says what is real.",
   "main_investigation": "The Fierce and Mild Test: which virus reaches more rabbits, the one who kills in one round or the one who kills in three? Needs one die, about 40 pale beans or buttons as healthy rabbits on a plate, and two colours of small paper markers (red for fierce, blue for mild). Start with 2 rabbits carrying a red marker and 2 carrying a blue marker. Each round, roll the die once for every sick rabbit. On 4, 5 or 6 a mosquito carries that rabbit's virus to one healthy rabbit, who gets a marker of the same colour. At the end of the round, every red rabbit who has been sick for one round is removed. A blue rabbit is removed after being sick for three rounds (track with tally dots on the marker). Record the number of red and blue sick rabbits each round for 8 rounds or until no healthy rabbits remain. Expected result: red dies out within about 2 to 4 rounds, blue spreads. With a half chance per roll, a red rabbit passes the virus on to half a rabbit on average and a blue rabbit to one and a half. Play three times, because dice can give a fluke. What the test leaves out, to be said after the result: in real rabbits the fierce virus spreads better per bite, the very mildest forms also lost, and the rabbits changed too. Backup: if red happens to last, play again and add up the three games.",
   "verify": [
-   "Thomas Austin, Barwon Park, Victoria, about two dozen wild rabbits, Christmas Day 1859. Tame rabbits in Australia from 1788",
-   "Alves and others 2022: most Australian rabbits trace to Austin's batch",
-   "Rabbits carried to more than 800 islands",
    "Spread at up to about 100 km a year, across about 4,000 km by the early 1900s. Estimate of up to about 1,000 crore in the 1920s",
    "Rabbit breeding figures: 30-day pregnancy, pregnant again within a day, litters of about five, breeding at about four months, 20 to 30 young in a good year",
    "Elephant pregnancy of about 22 months and one calf every four or five years. Olive ridley eggs per nest and the survival figure",
@@ -678,15 +675,10 @@
    "About thirty hunters of rabbits in Spain. Colautti 2004 on enemy release",
    "One rabbit per two football fields stopping tree regrowth. Bilby and burrowing bettong declines",
    "Bruce Rose 1995 on Aboriginal views of rabbits",
-   "Rabbit-proof fence: 1901 to 1907, 1,833 km",
-   "New South Wales prize of 25,000 pounds in 1887 and Pasteur's nephew",
-   "Jean Macnamara's role in the 1930s. Release in 1950 in the Murray valley. Fall from roughly 60 crore to roughly 10 crore in about two years",
-   "Fenner, Burnet and Clunies Ross injecting themselves in 1951",
-   "Fenner's figures: more than 99 in 100 killed at first, 70 to 95 in 100 within three or four years, five grades with grade 3 commonest, and 90 in 100 falling to about 25 in 100 over seven years at one lake",
    "Survival times: under two weeks for the fierce virus, three to four weeks for middle forms",
    "Anderson and May 1982. Theobald Smith 1904. Kerr, Read and colleagues 2017",
    "Calicivirus escape in 1995 from an island off South Australia, kill rates above nine in ten in dry regions, illegal release in New Zealand in 1997, about 20 crore rabbits today",
-   "France 1952 release. Iberian lynx fewer than 100 in 2002 and about 2,000 in 2023. European rabbit listed as endangered in 2019",
+   "France 1952 release",
    "House crow trapped in East Africa. Blackbuck on ranches in Argentina and the United States",
    "Brian Cooke, Peter Singer and Emma Marris (2011) views as summarised. Bishnoi and about five hundred years",
    "Lantana brought about 1807, and the 2020 study's four-tenths of tiger forests. Water hyacinth in Bengal in the 1890s. Parthenium with wheat in the 1950s",
@@ -694,15 +686,15 @@
    "Soliga people, the fire ban and lantana craft, including lantana elephants",
    "Davis and 18 others 2011, and the reply signed by 141 scientists. Crops that came from the Americas after 1500 CE",
    "Cane toads: about a hundred from Hawaii in 1935, more than 20 crore now. Parthenium beetle released in Bengaluru in 1984 and the later sunflower reports. Prickly pear moth in the 1920s and the area cleared",
-   "Mautam years (about 1911, 1959, 2006 to 2008), the 48-year gap, the elders' warning of 1958, ginger and turmeric and rat-tail payments in 2006. Janzen 1976",
+   "Mautam: the elders' warning of 1958, ginger and turmeric and rat-tail payments in 2006. Janzen 1976",
    "Story figures: rat litter size and breeding age, and the trap counts are imagined",
    "Locusts: Simpson's back-leg finding, 4 crore locusts per square kilometre eating as much as 35,000 people, the 2019 to 2020 swarms, the Locust Warning Organisation since 1939",
-   "Vultures: about 4 crore in the 1980s, Vibhu Prakash at Keoladeo, more than 99 in 100 lost by 2007, Oaks 2004, ban in 2006, the 2024 estimate of about 5 lakh deaths, Pinjore breeding centre",
+   "Vultures: the Pinjore breeding centre",
    "May 1976. Rogers, Johnson and Munch 2022: 172 records and about a third. The worked example with 3.9",
    "India's 2022 tiger count of about 3,700",
    "Agreed cards: rabbits re-eating soft droppings, does absorbing unborn litters, mosquitoes carrying the virus on mouthparts",
    "Williamson's tens rule 1996. Kevin Esvelt's statements on gene drives",
-   "Elton: the Norwegian bookshop in 1923, lemming years, Hudson's Bay Company records, and the 1930 sentence on the balance of nature",
+   "Elton: the 1930 sentence on the balance of nature and the exact 1923 year of the bookshop visit (it was in Tromso, Norway)",
    "Tattvartha Sutra line and its date range. The Tirukkural chapter on rain as paraphrased. The Pali Canon formula"
   ],
   "flashcard_words": [
