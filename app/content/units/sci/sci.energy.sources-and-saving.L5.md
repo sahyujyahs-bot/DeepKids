@@ -245,8 +245,8 @@ In 1865 the English thinker William Stanley Jevons noticed something odd. Steam 
 - e.g. Lighting has become thousands of times cheaper since the oil lamp, and cities are now lit all night.
 - e.g. A person who saves money on electricity may spend it on a flight, which burns fuel elsewhere.
 - **William Stanley Jevons, in his book 'The Coal Question', 1865:** Jevons argued that using a fuel more efficiently leads to more of it being used in total. The saving makes new uses worth paying for.
-- **Energy researchers such as Kenneth Gillingham at Yale University:** Many studies of homes and cars find that only a part of the saving is lost, often a small part. On this view efficiency truly saves energy, though less than the label promises.
-- **Economists who study whole countries, such as Harry Saunders:** Across a whole economy, cheaper energy helps everything grow, and the lost share may be much larger. On this view efficiency must be joined with a limit or a price on dirty fuels, or the saving leaks away.
+- **Energy researchers such as Kenneth Gillingham at Yale University:** Many studies of homes and cars find that only a part of the saving is lost, often a small part. On this view efficiency truly saves energy, though less than the label promises. Researchers disagree on how big this loss is, so this is a contested question.
+- **Economists who study whole countries, such as Harry Saunders:** Across a whole economy, cheaper energy helps everything grow, and the lost share may be much larger. On this view efficiency must be joined with a limit or a price on dirty fuels, or the saving leaks away. This view is contested by those who find the loss small.
 ### The Sun sets and the wind drops, so clean electricity must be stored · *defined*
 **Definition:** Electricity must be used almost as it is made. To use solar and wind power at night or in still air, the energy must first be stored in another form. Later it is turned back into electricity.
 

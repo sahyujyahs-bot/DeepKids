@@ -647,7 +647,7 @@ Above them the Moon was round and bright. Ravi wondered who had first told the s
 - A drum code has 1 tap for 'come', 2 taps for 'stop' and 3 taps for 'thank you'. How many taps send 'stop', then 'stop', then 'come'? **5 taps, because 2 and 2 and 1 make 5.**. 'Stop' is 2 taps, twice, so 2 + 2 = 4. Then 'come' is 1 more tap, so 4 + 1 = 5. (queues `math.addition-subtraction.word-problems.L1`)
 
 ## Song
-Look Right, Look Left, Look Right (sci.community.L1): Topic-level song
+Look Left, Look Right, Look Left (sci.community.L1): Topic-level song
 
 ## Links
 

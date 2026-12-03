@@ -230,7 +230,7 @@ We have treated the Earth as a perfect ball that stands still under its grid. Ne
 For thousands of years, the turning Earth was the master clock. One turn was one day, and every other clock was set by it. Then people built clocks that count the vibrations of atoms of a metal called caesium. Such a clock would not gain or lose a second in millions of years. With clocks this good, scientists could see that the Earth itself is a slightly unsteady clock. Tides, winds and movements deep inside the Earth speed up and slow down its spin by thousandths of a second. Over a long time, the pull of the Moon is making the day longer.
 - e.g. The day grows longer by about 2 thousandths of a second every hundred years.
 - e.g. Since 1972, an extra 'leap second' has been added to UTC 27 times, to keep the atomic clocks in step with the turning Earth.
-- e.g. In 2022, the world's measurement scientists voted to stop adding leap seconds by 2035.
+- e.g. In 2022, the world's measurement scientists voted to stop adding leap seconds by 2035 (a later news report says 2027).
 - **Engineers who run computer networks and satellite systems:** An extra second inserted now and then has caused computers to fail. They want a time that flows evenly and never jumps, and they pressed for the end of leap seconds.
 - **Astronomers, and those who hold that time should follow the sky:** If leap seconds stop, clock time will slowly drift away from the Sun. After some thousands of years, noon by the clock would come visibly before or after the Sun's noon. They ask if a civilisation should cut its clock loose from the Earth's turning.
 ### Other beings find their place on the Earth without numbers, and how they do it is partly unknown · *debated*
@@ -275,7 +275,7 @@ This lesson has used the word time in three ways. Sun time changes with every st
   Against: The number on the clock would lose its everyday meaning, and each place would still have to say when its own morning is. Most people prefer the clock to follow their Sun at least roughly.
 - **Clock time should stay tied to the turning of the Earth, with leap seconds kept for ever.** (Some astronomers and some national time laboratories; *minority*)  
   For: For all of history, time has meant the Sun in the sky. A clock that drifts from the Sun breaks the oldest link between people and the Earth's turning.  
-  Against: Leap seconds have caused computer failures, and the drift without them would build up to only about a minute in a hundred years. In 2022 the world's measurement scientists voted to stop adding them by 2035.
+  Against: Leap seconds have caused computer failures, and the drift without them would build up to only about a minute in a hundred years. In 2022 the world's measurement scientists voted to stop adding them by 2035. A news report from October 2026 says the date has since moved to 2027; the official body has not yet been seen to confirm it.
 
 ## Roots
 You have laid a net of lines over the Earth and seen how one country shares a single time. Now we ask what these lines and clocks tell us about ourselves and the world.
@@ -824,7 +824,7 @@ He thought of his school friends, still asleep in the dark, whose phones were sh
 - **How do sea turtles and migrating birds sense the Earth's magnetic field?** Tests show that they respond to it. But the sense organ has not been found for certain. Some scientists point to tiny magnetic grains in the body, and others to a light-sensitive chemical in the eye. The evidence does not yet settle it.
 - **Should India have more than one time zone?** The Sun's times are known exactly. What is not agreed is how to weigh the gains in daylight for the Northeast against the risks of a time border. This is a question of values and safety as well as of science, and it has been argued for decades.
 - **Why does the Earth's spin speed up and slow down by tiny amounts from year to year?** Tides, winds, melting ice and the slow movement of liquid metal deep inside the Earth all play a part. Scientists can measure the changes very exactly and cannot yet predict them well. Around 2020, the Earth unexpectedly began to spin slightly faster.
-- **Should clock time be allowed to drift away from the Sun?** By 2035, leap seconds are due to stop, under the 2022 vote. Nobody has decided what will be done when the gap between atomic time and the Sun grows large. That choice has been left to people of the future.
+- **Should clock time be allowed to drift away from the Sun?** Leap seconds are due to stop: by 2035 under the 2022 vote, and a news report from October 2026 says from 2027. Nobody has decided what will be done when the gap between atomic time and the Sun grows large. That choice has been left to people of the future.
 
 ## Questions to ask kids
 - If you could ring a friend on the other side of the world, what time would you choose, and why?

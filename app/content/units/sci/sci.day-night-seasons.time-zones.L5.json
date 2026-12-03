@@ -403,7 +403,7 @@
    "examples": [
     "The day grows longer by about 2 thousandths of a second every hundred years.",
     "Since 1972, an extra 'leap second' has been added to UTC 27 times, to keep the atomic clocks in step with the turning Earth.",
-    "In 2022, the world's measurement scientists voted to stop adding leap seconds by 2035."
+    "In 2022, the world's measurement scientists voted to stop adding leap seconds by 2035 (a later news report says 2027)."
    ],
    "perspectives": [
     {
@@ -516,7 +516,7 @@
    "claim": "Clock time should stay tied to the turning of the Earth, with leap seconds kept for ever.",
    "who": "Some astronomers and some national time laboratories",
    "for": "For all of history, time has meant the Sun in the sky. A clock that drifts from the Sun breaks the oldest link between people and the Earth's turning.",
-   "against": "Leap seconds have caused computer failures, and the drift without them would build up to only about a minute in a hundred years. In 2022 the world's measurement scientists voted to stop adding them by 2035.",
+   "against": "Leap seconds have caused computer failures, and the drift without them would build up to only about a minute in a hundred years. In 2022 the world's measurement scientists voted to stop adding them by 2035. A news report from October 2026 says the date has since moved to 2027; the official body has not yet been seen to confirm it.",
    "status": "minority",
    "context": "This debate was settled by a vote in 2022, though some scientists still disagree with the result."
   }
@@ -696,7 +696,7 @@
   },
   {
    "q": "Should clock time be allowed to drift away from the Sun?",
-   "why_open": "By 2035, leap seconds are due to stop, under the 2022 vote. Nobody has decided what will be done when the gap between atomic time and the Sun grows large. That choice has been left to people of the future."
+   "why_open": "Leap seconds are due to stop: by 2035 under the 2022 vote, and a news report from October 2026 says from 2027. Nobody has decided what will be done when the gap between atomic time and the Sun grows large. That choice has been left to people of the future."
   }
  ],
  "sources": {
