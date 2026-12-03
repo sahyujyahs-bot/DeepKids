@@ -16941,32 +16941,31 @@ function fxBuildsOn(u) {
     ? `<p class="fxsm fxbuilds">This builds on Class ${id.split(".L")[1]}: <button class="link" data-fx="goto" data-u="${esc(id)}">${esc(e.title)}</button>. If ${esc(S.child || "your child")} has not met those ideas yet, start there, then come back. If they have, carry on.</p>`
     : "";
 }
-// under every unit: what it builds on in earlier classes, where it goes further in later ones, and its neighbours in the topic
+// under every unit: what it builds on, where it goes further, and what it connects to. The curriculum's own links come
+// first (DATA.units[id].links), then the same subtopic in earlier and later classes and the neighbours in the topic; a
+// unit shows once, in the first group that has it.
 function fxUnitLinks(u) {
   const line = (id) => id.replace(/\.L\d+$/, ""),
     lv = (id) => +id.split(".L")[1],
     topic = u.id.split(".")[1],
+    L = DATA.units[u.id]?.links || {},
     all = Object.keys(DATA.units || {}),
     same = all.filter((id) => line(id) === line(u.id) && id !== u.id).sort((a, b) => lv(a) - lv(b)),
     near = all.filter((id) => id.split(".")[1] === topic && line(id) !== line(u.id) && lv(id) === lv(u.id)).slice(0, 6),
+    seen = new Set([u.id]),
     row = (id, tag) =>
-      `<button class="menurow" data-fx="goto" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">${tag} · Class ${lv(id)}${rank[fxUnitSt("unit|" + id)] >= 2 ? " · ✓ done" : ""}</span></span>${icon("next")}</button>`,
-    sec = (h, ids, tag) =>
-      ids.length
-        ? `<section class="fxgroup"><h2>${h}</h2><div class="col">${ids.map((id) => row(id, tag)).join("")}</div></section>`
+      `<button class="menurow" data-fx="goto" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">${tag} · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${lv(id)}${rank[fxUnitSt("unit|" + id)] >= 2 ? " · ✓ done" : ""}</span></span></button>`,
+    sec = (h, ids, tag) => {
+      const D = [...new Set(ids)].filter((id) => !seen.has(id));
+      D.forEach((id) => seen.add(id));
+      return D.length
+        ? `<section class="fxgroup"><h2>${h}</h2><div class="col">${D.map((id) => row(id, tag)).join("")}</div></section>`
         : "";
+    };
   return (
-    sec(
-      "Before this",
-      same.filter((id) => lv(id) < lv(u.id)),
-      "Builds on",
-    ) +
-    sec(
-      "Going further",
-      same.filter((id) => lv(id) > lv(u.id)),
-      "Later class",
-    ) +
-    sec("Related units", near, "Same topic")
+    sec("Before this", [...(L.pre || []), ...same.filter((id) => lv(id) < lv(u.id))], "Builds on") +
+    sec("Going further", [...(L.deep || []), ...same.filter((id) => lv(id) > lv(u.id))], "Goes deeper") +
+    sec("Connects to", [...(L.wide || []), ...near], "Connected")
   );
 }
 // the same unit in an earlier class: what this one builds on
