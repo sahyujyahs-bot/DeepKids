@@ -1,0 +1,50 @@
+"""Code-drawn diagrams for sci.electricity.switches.L3: python3 app/build/drawings_py/switches_l3.py <out dir>"""
+import math, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from insects_l3 import wrap, el, circ, dot, line, poly, text, g, arrow, INK
+from circuits_l4 import cell, bulb, basic, CU
+from fairtests_l4 import box
+RED, YEL, GRN, BLU = '#d7372b', '#f2b01e', '#4fa84a', '#2f6fb5'
+def gaploop(closed=True, bridge=None, glow=True):
+    b = line([(140, 140), (140, 440), (660, 440), (660, 140), (140, 140)], 6, f'stroke="{CU}"') + '<rect x="340" y="110" width="120" height="60" fill="#fff6e0"/>' + cell(400, 140, .62)
+    b += '<rect x="320" y="410" width="160" height="60" fill="#fff6e0"/>' + bulb(400, 468, glow, .7)
+    b += '<rect x="640" y="240" width="40" height="100" fill="#fff6e0"/>' + circ(660, 240, 10, '#c9ced8') + circ(660, 340, 10, '#c9ced8')
+    if bridge: b += bridge
+    elif closed: b += line([(660, 250), (660, 330)], 8, 'stroke="#c9ced8"')
+    else: b += line([(660, 250), (720, 310)], 8, 'stroke="#c9ced8"')
+    return b
+def clip(x1, y1, x2, y2, c='#c9ced8'): return line([(x1, y1), (x2, y2)], 10, f'stroke="{c}"')
+o = {}
+o['term.1'] = wrap(basic() + ''.join(g(poly([(-14, -10), (14, 0), (-14, 10)], RED), x, y, 1, a) for x, y, a in ((560, 140, 0), (660, 300, 90), (260, 440, 180), (140, 300, 270))) + text(400, 60, 'A loop: the push goes all the way round', 't'))
+o['term.3'] = wrap(cell(400, 300, 2) + text(400, 100, 'A cell: plus at one end, minus at the other', 't'))
+o['term.4'] = wrap('<rect class="o" x="100" y="250" width="600" height="100" rx="40" fill="#8f8f98"/>' + ''.join(cell(260 + k * 140, 300, .9) for k in range(3)) + text(400, 100, 'Three cells end to end in a torch', 't'))
+o['term.5'] = wrap(bulb(400, 300, True, 2.6) + text(400, 80, 'A thin wire glows inside', 't'))
+o['term.6'] = wrap(line([(140, 140), (140, 440), (660, 440), (660, 140), (140, 140)], 6, f'stroke="{CU}"') + ''.join(circ(x, 140, 9, BLU) for x in range(180, 640, 60)) + ''.join(circ(660, y, 9, BLU) for y in range(180, 420, 60)) + ''.join(circ(x, 440, 9, BLU) for x in range(200, 640, 60)) + ''.join(circ(140, y, 9, BLU) for y in range(200, 420, 60)) + ''.join(g(poly([(-10, -8), (10, 0), (-10, 8)], RED), x, y, 1, a) for x, y, a in ((400, 110, 0), (690, 300, 90), (400, 470, 180), (110, 300, 270))) + text(400, 300, 'All the dots move together', 't'))
+o['term.7'] = wrap(gaploop(True) + text(400, 60, 'Clip across both pins: bulb lit', 't'))
+o['term.8'] = wrap(gaploop(False, None, False) + text(400, 60, 'Clip lifted: a gap, bulb dark', 't'))
+o['term.10'] = wrap(gaploop(False, g('<ellipse class="o" cx="0" cy="-70" rx="22" ry="30" fill="#c9ced8"/><rect class="o" x="-7" y="-40" width="14" height="110" rx="7" fill="#c9ced8"/>', 660, 290)) + text(400, 60, 'A steel spoon across the gap: bulb lit', 't'))
+o['term.11'] = wrap(gaploop(False, '<rect class="o" x="645" y="230" width="30" height="120" rx="4" fill="#f2d23c"/>', False) + text(400, 60, 'A plastic ruler across the gap: bulb dark', 't'))
+o['term.12'] = wrap(g('<rect class="o" x="-200" y="-18" width="340" height="36" fill="#f2c94c"/><polygon class="o" points="140,-18 200,0 140,18" fill="#fff6c0"/><polygon class="o" points="190,-6 210,0 190,6" fill="#2a2f45"/>', 380, 260) + line([(300, 400), (500, 400)], 14, 'stroke="#2a2f45"') + text(400, 460, 'The dark core: graphite, which conducts', 's') + text(400, 100, 'A pencil and its core', 't'))
+o['term.13'] = wrap('<rect class="o" x="200" y="200" width="400" height="240" fill="#f4e8d0"/>' + circ(300, 320, 16, '#c9ced8') + circ(500, 320, 16, '#c9ced8') + text(300, 500, 'contact', 's') + text(500, 500, 'contact', 's') + text(400, 100, 'Two metal pins in card', 't'))
+o['term.15'] = wrap(g('<path class="o" d="M-50,0 A50,50 0 0 1 50,0 L50,60 L-50,60 Z" fill="#d7372b" opacity=".9"/><rect class="o" x="-60" y="60" width="120" height="16" fill="#c9ced8"/><line class="o" x1="-25" y1="76" x2="-25" y2="200" style="stroke-width:6"/><line class="o" x1="25" y1="76" x2="25" y2="170" style="stroke-width:6"/>', 400, 180) + text(375, 420, '+', 't') + text(400, 80, 'An LED: the longer leg is plus', 't'))
+o['term.17'] = wrap(cell(400, 300, 2.2) + text(400, 440, '1.5 V', 't'))
+o['term.20'] = wrap(line([(80, 300), (720, 300)], 14, f'stroke="{CU}"') + '<rect x="200" y="280" width="120" height="40" fill="#d7372b"/>' + text(260, 360, 'live', 't') + box(500, 250, 140, 100, 'switch', '#fffdf5', 's') + text(400, 100, 'The live wire goes to the switch', 't'))
+o['term.21'] = wrap(line([(80, 300), (720, 300)], 14, f'stroke="{CU}"') + '<rect x="440" y="280" width="120" height="40" fill="#2f6fb5"/>' + text(500, 360, 'neutral', 't') + bulb(180, 300, True, 1) + text(400, 100, 'The neutral wire goes back from the lamp', 't'))
+o['term.22'] = wrap('<rect class="o" x="250" y="100" width="220" height="360" rx="14" fill="#e8ecf2"/><line class="o" x1="250" y1="240" x2="470" y2="240"/>' + ''.join(f'<rect x="{470 + k}" y="300" width="0" height="0"/>' for k in range(0)) + f'<path d="M470,380 L560,380 L560,540" fill="none" stroke="{GRN}" stroke-width="12"/><path d="M470,380 L560,380 L560,540" fill="none" stroke="{YEL}" stroke-width="12" stroke-dasharray="20 20"/>' + '<rect y="540" width="800" height="60" fill="#7a4f2c"/>' + text(400, 60, 'A fridge with an earth wire into the ground', 't'))
+o['term.23'] = wrap('<rect class="o" x="200" y="250" width="400" height="100" rx="40" fill="#e8f6ff"/><rect class="o" x="160" y="260" width="50" height="80" fill="#c9ced8"/><rect class="o" x="590" y="260" width="50" height="80" fill="#c9ced8"/>' + line([(210, 300), (370, 300)], 5) + line([(430, 300), (590, 300)], 5) + text(400, 420, 'The thin wire inside has broken', 's') + text(400, 100, 'A blown fuse', 't'))
+o['term.24'] = wrap('<rect class="o" x="150" y="200" width="500" height="200" rx="12" fill="#e8ecf2"/>' + ''.join(f'<rect class="o" x="{190 + k * 80}" y="{230 if k != 3 else 300}" width="40" height="70" rx="8" fill="{"#d7372b" if k == 3 else "#2a2f45"}"/>' for k in range(6)) + text(400, 100, 'A row of levers, one down', 't'))
+o['term.27'] = wrap(line([(150, 300), (340, 300)], 14, 'stroke="#c9ced8"') + line([(460, 300), (650, 300)], 14, 'stroke="#c9ced8"') + g(poly([(10, -40), (-14, 4), (0, 4), (-10, 40), (16, -8), (2, -8)], YEL), 400, 300, 1.4) + text(400, 100, 'A flash jumps the gap', 't'))
+o['term.28'] = wrap(line([(80, 300), (300, 300)], 10, f'stroke="{CU}"') + '<polygon class="o" points="400,320 380,360 420,360" fill="#8f8f98"/>' + g(line([(-90, 0), (90, 0)], 10, 'stroke="#c9ced8"'), 400, 320, 1, -14) + line([(500, 250), (720, 250)], 10, f'stroke="{RED}"') + line([(500, 350), (720, 350)], 10, f'stroke="{BLU}"') + text(400, 100, 'A see-saw switch touches one wire', 't'))
+o['term.29'] = wrap('<rect class="o" x="150" y="150" width="500" height="340" fill="#fffdf5"/><rect x="154" y="320" width="492" height="166" fill="#6cc0f0"/>' + circ(400, 320, 30, '#e8c15a') + line([(400, 290), (400, 200)], 8) + '<rect class="o" x="360" y="160" width="80" height="30" rx="6" fill="#8f8f98"/>' + text(400, 100, 'A float rises to touch the switch', 't'))
+o['term.32'] = wrap('<rect class="o" x="300" y="180" width="200" height="240" rx="20" fill="#e8ecf2"/><rect class="o" x="320" y="200" width="160" height="200" rx="12" fill="#fffdf5"/>' + text(400, 270, '1', 't') + text(400, 370, '0', 't') + text(400, 100, 'A rocker switch: 1 is on, 0 is off', 't'))
+def sw(x, y, on=True): return circ(x - 40, y, 8, '#c9ced8') + circ(x + 40, y, 8, '#c9ced8') + (line([(x - 40, y), (x + 40, y)], 7, 'stroke="#c9ced8"') if on else line([(x - 40, y), (x + 30, y - 40)], 7, 'stroke="#c9ced8"'))
+o['term.33'] = wrap(line([(140, 160), (140, 440), (660, 440), (660, 160), (140, 160)], 6, f'stroke="{CU}"') + '<rect x="200" y="130" width="400" height="60" fill="#fff6e0"/>' + sw(300, 160) + sw(500, 160) + '<rect x="320" y="410" width="160" height="60" fill="#fff6e0"/>' + bulb(400, 468, True, .7) + text(400, 70, 'Two switches in a row: both needed', 't'))
+o['term.34'] = wrap(line([(140, 160), (140, 440), (660, 440), (660, 160), (140, 160)], 6, f'stroke="{CU}"') + line([(300, 160), (300, 300), (500, 300), (500, 160)], 6, f'stroke="{CU}"') + '<rect x="340" y="130" width="120" height="60" fill="#fff6e0"/><rect x="340" y="270" width="120" height="60" fill="#fff6e0"/>' + sw(400, 160) + sw(400, 300, False) + '<rect x="320" y="410" width="160" height="60" fill="#fff6e0"/>' + bulb(400, 468, True, .7) + text(400, 70, 'Two switches side by side: either one will do', 't'))
+o['term.36'] = wrap(g('<rect class="o" x="-140" y="-14" width="280" height="28" fill="#8f8f98"/><polygon class="o" points="140,-14 180,0 140,14" fill="#8f8f98"/>', 400, 300) + ''.join(f'<ellipse cx="{300 + k * 24}" cy="300" rx="10" ry="34" fill="none" stroke="{CU}" stroke-width="5"/>' for k in range(9)) + cell(400, 460, .8) + line([(290, 320), (290, 400), (340, 460)], 4, f'stroke="{CU}"') + line([(500, 320), (500, 400), (460, 460)], 4, f'stroke="{CU}"') + text(400, 100, 'Wire wound round a nail: an electromagnet', 't'))
+o['term.40'] = wrap(box(60, 250, 200, 100, 'It is dark', '#fffdf5', 's') + box(300, 250, 110, 100, 'AND', '#fff3c2', 't') + box(450, 250, 200, 100, 'Someone is near', '#fffdf5', 's') + arrow(400, 352, 400, 420) + box(300, 420, 200, 90, 'Light on', '#d8f0c8', 's') + text(400, 100, 'Both must be true', 't'))
+o['term.46'] = wrap(''.join(f'<rect class="o" x="{100 + k * 50}" y="{440 - k * 50}" width="50" height="{50 + k * 50}" fill="#cfd5e0"/>' for k in range(5)) + poly([(450, 440), (750, 440), (750, 190)], '#cfd5e0') + text(225, 520, 'Digital: steps', 't') + text(600, 520, 'Analogue: a ramp', 't'))
+o['term.47'] = wrap(poly([(150, 440), (650, 440), (650, 200)], '#cfd5e0') + circ(430, 324, 26, RED) + text(400, 520, 'The ball can rest at any point', 's') + text(400, 100, 'A ramp', 't'))
+if __name__ == '__main__':
+    os.makedirs(sys.argv[1], exist_ok=True)
+    for k, v in o.items(): open(os.path.join(sys.argv[1], k + '.svg'), 'w').write(v)
+    print(len(o), 'drawn')
