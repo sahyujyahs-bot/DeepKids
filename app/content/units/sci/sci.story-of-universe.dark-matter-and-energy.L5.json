@@ -69,10 +69,10 @@
    "concept": "Vera Rubin and Kent Ford found that the outer stars do not slow down",
    "status": "defined",
    "definition": "A rotation curve is a graph of how fast the stars and gas of a galaxy go round, at each distance from its centre.",
-   "description": "In the late 1960s the American astronomer Vera Rubin began measuring speeds across the Andromeda galaxy, our nearest large neighbour. She worked with Kent Ford, who had built a very sensitive instrument for splitting faint light into colours. They expected the speeds to drop towards the edge. The speeds stayed almost the same, right out to the faintest parts they could measure. Through the 1970s they measured dozens of galaxies. All showed the same thing. On a graph, the line did not slope down. It ran flat.",
+   "description": "In the late 1960s the American astronomer Vera Rubin began measuring speeds across the Andromeda galaxy, our nearest large neighbour. She worked with Kent Ford, who had built a very sensitive instrument for splitting faint light into colours. They expected the speeds to drop towards the edge. The speeds stayed almost the same, right out to the faintest parts they could measure. By 1980 they had measured more than twenty galaxies. None of them fell away. On a graph, the line did not slope down. It ran flat, or even rose a little.",
    "examples": [
     "Our Sun goes round the centre of the Milky Way at roughly 220 kilometres each second. Stars and gas much farther out move at about the same speed.",
-    "When Rubin applied to study astronomy at Princeton University in the 1940s, she was told that the programme did not take women. She studied elsewhere and did much of her work while raising four children.",
+    "In 1948 Rubin asked about studying astronomy at Princeton University. Its graduate programme did not take women, and kept that rule until 1975. She studied elsewhere and did much of her work while raising four children.",
     "Radio astronomers such as Morton Roberts and Albert Bosma traced gas far beyond the stars, and found the speeds still flat."
    ],
    "perspectives": [],
@@ -86,7 +86,7 @@
    "definition": "Dark matter is the name for matter that would explain the extra gravity in galaxies, and that gives off no light of any kind.",
    "description": "A star that moves fast at the edge of a galaxy should fly off, unless strong gravity holds it. The stars and gas we can see do not have enough gravity. Thinking carefully, there are two ways out. Either there is much more matter in each galaxy than we can see, spread in a huge round haze that reaches far beyond the stars. Or the law of gravity that works so well in the solar system does not work in the same way across a whole galaxy. Both are honest possibilities. The next cards give the evidence.",
    "examples": [
-    "For a galaxy like ours, the unseen matter would need to be roughly five to ten times the mass of all the stars and gas.",
+    "For a galaxy like ours, the unseen matter would need to be roughly ten times the mass of all the stars and gas, or more.",
     "In the Hidden Coins test, a see-saw that tips more than the visible coins can explain means hidden coins. It could also mean that the ruler does not balance where you thought."
    ],
    "perspectives": [
@@ -566,7 +566,7 @@
  "roots": {
   "context": "We have been learning that most of the universe is something nobody has seen. Now we ask what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Hidden Coins test, you counted coins you never saw, from what they did to the see-saw. Astronomers weigh a galaxy in the same way, from how fast its stars go round. The weighing gives about five times more matter than everything that shines or blocks light. So 'everything there is' and 'everything that can be seen' are two different lists. The list of what can be seen is the short one.",
+   "truth": "In the Hidden Coins test, you counted coins you never saw, from what they did to the see-saw. Astronomers weigh a galaxy in the same way, from how fast its stars go round. The weighing gives at least five times more matter than everything that shines or blocks light. So 'everything there is' and 'everything that can be seen' are two different lists. The list of what can be seen is the short one.",
    "habit": "We treat 'the universe' as meaning the stars and galaxies in a photograph, as if what gives light were all that is there. Seeing feels complete, so we take the seen part for the whole. The measurements of speed and bent light show that the lit part is a thin slice.",
    "evidence": "On the see-saw, the hidden coins tipped the ruler though nobody saw them. In galaxies, the outer stars keep speeds that the visible matter cannot hold, and clusters bend light more than their visible matter can."
   },
@@ -667,44 +667,7 @@
   "note": "Deep fields only. No experiment was tried: every hands-on result is written from reasoning and hedged. No flame and no mains electricity. The Sun warning is given once, on the bending-of-light card. Nothing in the unit calls dark matter or dark energy proven. The facts below were written from memory and each must be checked on the web before publishing. The routine parts were also not tried: the see-saw balance, the bottle lens and the magnet maps are written with 'should'.",
   "main_investigation": "The Hidden Coins See-saw: how many coins are under the cup? Balance a 30 centimetre ruler across a pencil at its 15 centimetre mark. Use coins of one kind only, for example ten 2-rupee coins of the same design. One person secretly puts between one and five coins in a stack at the 5 centimetre mark and covers them with a small upturned paper cup, and puts an identical empty cup on the other side so that the cups cancel. The child first guesses the number, with a reason. Then the child adds coins one at a time in a stack at the 25 centimetre mark until the ruler balances, and writes down the count. Next the child tests a harder case: with the hidden coins left alone, where must a stack of only two coins sit to balance them? The child predicts first, then tries, then works out the hidden number from the distances. Do three rounds with different hidden numbers, because one round can be a fluke. With stacks at equal distances, the number of visible coins that balances should equal the hidden number. With two coins, the balance point should be farther out when more coins are hidden. Backup if the ruler will not settle: use a flat-sided pencil or tape the pencil down, and accept 'nearly level'. What the test cannot show: it tells how much is hidden and not what it is, and a wrong idea of where the ruler balances would give a wrong count, which is the changed-gravity worry in small. Coins are a choking risk for children under five.",
   "verify": [
-   "Orbital speeds: Mercury about 47 km/s, Earth about 30, Jupiter about 13, Neptune about 5.4; Neptune about 30 times the Earth's distance from the Sun",
-   "Kepler's laws in the early 1600s and Newton's explanation later in that century",
-   "The Sun's speed round the Milky Way about 220 km/s",
-   "Vera Rubin and Kent Ford: Andromeda work in the late 1960s (paper 1970), dozens of galaxies through the 1970s; Ford's image-tube spectrograph; Princeton's astronomy graduate programme not admitting women when she applied; her four children",
-   "Morton Roberts and Albert Bosma's radio measurements of hydrogen in the 1970s",
-   "Dark matter in a galaxy like ours being roughly five to ten times the visible mass",
-   "Fritz Zwicky 1933, Coma cluster, the phrase 'dunkle Materie'; Jan Oort 1932",
-   "Einstein 1915 on light bending; the 1919 eclipse test",
-   "Bullet Cluster study led by Douglas Clowe, 2006",
-   "Planck satellite main results 2013; about five times as much dark matter as ordinary matter",
-   "Microlensing searches of the 1990s for dim heavy bodies finding too few",
-   "Solar neutrinos: tens of billions through a thumbnail-sized area each second; Pauli 1930; detected 1956",
-   "Axions proposed in the 1970s; limits on black holes from the young universe as dark matter",
-   "Liquid xenon detectors in Italy, the United States and China with no clear signal; no dark matter made at the Large Hadron Collider",
-   "Kolar Gold Fields underground experiments; the underground laboratory at Jaduguda, Jharkhand",
-   "Milgrom 1983; Stacy McGaugh's work on the link between visible matter and spin; Erik Verlinde 2016; Jacob Bekenstein's part",
-   "Le Verrier and Adams; Neptune found in 1846; Vulcan never found; Einstein's 1915 explanation of Mercury's path",
-   "1998 discovery of speeding-up expansion; teams led by Perlmutter and by Schmidt with Riess; Nobel Prize 2011",
-   "Raychaudhuri's equation of 1955, worked out in Calcutta",
-   "Michael Turner coining 'dark energy' in 1998",
-   "Einstein's cosmological constant of 1917 and his dropping it; the huge mismatch between calculated and measured energy of empty space",
-   "Thanu Padmanabhan's work in Pune on the cosmological constant",
-   "DESI reports of 2024 and 2025 hinting at changing dark energy",
-   "Budget of about 5, 27 and 68 parts in 100; most ordinary matter being gas between galaxies",
-   "Jayant Narlikar founding IUCAA in Pune and his work with Fred Hoyle; steady-state theory by Hoyle, Bondi and Gold in 1948; the oldest light found in 1965",
-   "Two expansion-rate measurements differing by about 8 to 9 in 100; Adam Riess's and Wendy Freedman's positions; James Webb Space Telescope checks",
-   "Andromeda approaching at about 110 km/s",
-   "Vesto Slipher from 1912, Henrietta Leavitt, Georges Lemaitre 1927, Edwin Hubble 1929",
-   "Giant Metrewave Radio Telescope near Pune mapping hydrogen in distant galaxies",
-   "Ostriker and Peebles 1973; Ostriker's group and Jaan Einasto's group in 1974",
-   "Dwarf galaxies needing hundreds of times their stars' mass",
-   "Vainu Bappu Observatory at Kavalur in the Javadi Hills; leopards in forested hills of Tamil Nadu",
-   "Paraphrases of Gargi's questions in the Brihadaranyaka Upanishad, the Tao Te Ching passage on the wheel and pot, Socrates in Plato's Apology, the Charvaka view of knowledge, and the Puranic cycles",
-   "A plastic ruler balanced at 15 cm with identical cups and coin stacks balances within one coin (an untested home effect); a water bottle on its side stretches print sideways, and flips it when held away from the page",
-   "A fridge magnet pulls a paper clip through many sheets of paper and lifts it across a gap of about a centimetre or two; a compass needle swings most near a hidden magnet",
-   "The black hole at the Milky Way's centre is weighed from the speeds of stars that orbit it; galaxy clusters are used as natural telescopes; the Giant Metrewave Radio Telescope maps hydrogen gas in distant galaxies",
-   "Speeds used in the graph activity (Mercury 47, Earth 30, Jupiter 13, Neptune 5 kilometres each second) and distances in Earth distances (0.4, 1, 5, 30)",
-   "Added in review: a cylinder bottle lens flips words left to right and not upside down; the stack positions for the see-saw (2 coins at 5 and 10 cm for 1 and 2 hidden; 4 coins at 7.5, 10, 12.5 cm for 3, 4, 5 hidden) were worked by hand; Vera Rubin could not apply to Princeton's astronomy graduate programme (verify the wording); Gargi's questions in the Brihadaranyaka Upanishad are paraphrased"
+   "Checked 2026-12-03: untested home effects, not web facts: the plastic-ruler balance within one coin, the bottle lens flipping words left to right, the fridge magnet and compass results, and the hand-worked see-saw stack positions (written with 'should' or worked by hand)"
   ],
   "flashcard_words": [
    "orbit",
@@ -813,7 +776,7 @@
   {
    "term": "dark matter",
    "meaning": "The name for matter that would explain the extra pull in galaxies and gives off no light of any kind. Nobody has found out what it is.",
-   "example": "In a galaxy like ours, the unseen matter would need to be roughly five to ten times the mass of the stars and gas. Nobody has caught a single piece of it.",
+   "example": "In a galaxy like ours, the unseen matter would need to be roughly ten times the mass of the stars and gas, or more. Nobody has caught a single piece of it.",
    "art": "A faint round haze round a bright spiral galaxy."
   },
   {
@@ -2651,7 +2614,7 @@
     },
     {
      "t": "write",
-     "p": "A surprising result such as flat galaxy speeds was checked in dozens of galaxies before it was accepted. Why?",
+     "p": "A surprising result such as flat galaxy speeds was checked in many galaxies before it was accepted. Why?",
      "lines": 3,
      "a": "One galaxy could be an odd case or a measuring mistake. Many galaxies, by different teams and methods, show that the result is real and general. A surprising result needs strong evidence.",
      "why": "A strong answer says that a surprising result must be repeated before it is trusted.",

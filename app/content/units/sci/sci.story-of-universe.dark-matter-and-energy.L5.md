@@ -26,7 +26,7 @@
 - **blue shift**: A small change in the colour of light towards blue when its source is moving towards us. *e.g.* One side of a spinning galaxy turns towards us, so its light is shifted a little towards blue.
 - **red shift**: A small change in the colour of light towards red when its source is moving away from us. *e.g.* The side of a spinning galaxy that turns away from us has its light shifted towards red. The size of the shift gives the speed.
 - **rotation curve**: A graph of how fast the stars and gas of a galaxy go round, at each distance from its centre. *e.g.* In the solar system the line of speeds slopes down with distance. In galaxies the line runs flat.
-- **dark matter**: The name for matter that would explain the extra pull in galaxies and gives off no light of any kind. Nobody has found out what it is. *e.g.* In a galaxy like ours, the unseen matter would need to be roughly five to ten times the mass of the stars and gas. Nobody has caught a single piece of it.
+- **dark matter**: The name for matter that would explain the extra pull in galaxies and gives off no light of any kind. Nobody has found out what it is. *e.g.* In a galaxy like ours, the unseen matter would need to be roughly ten times the mass of the stars and gas, or more. Nobody has caught a single piece of it.
 - **halo**: A huge round cloud that reaches far beyond the stars of a galaxy. Dark matter is thought to form one. *e.g.* The halo of a galaxy is like a haze round a street lamp, but far wider and made of something unseen.
 - **galaxy cluster**: A group of hundreds or thousands of galaxies held together by gravity. *e.g.* The Coma cluster holds thousands of galaxies. Fritz Zwicky found in 1933 that they move too fast for the visible matter.
 - **gravitational lensing**: The bending of light as it passes a large mass. The more mass, the more the light is bent. *e.g.* A cluster of galaxies stretches the galaxies behind it into thin arcs. The arcs are used to weigh the cluster.
@@ -82,15 +82,15 @@ A spiral galaxy is brightest in the middle and fades towards the edge. If the li
 ### Vera Rubin and Kent Ford found that the outer stars do not slow down · *defined*
 **Definition:** A rotation curve is a graph of how fast the stars and gas of a galaxy go round, at each distance from its centre.
 
-In the late 1960s the American astronomer Vera Rubin began measuring speeds across the Andromeda galaxy, our nearest large neighbour. She worked with Kent Ford, who had built a very sensitive instrument for splitting faint light into colours. They expected the speeds to drop towards the edge. The speeds stayed almost the same, right out to the faintest parts they could measure. Through the 1970s they measured dozens of galaxies. All showed the same thing. On a graph, the line did not slope down. It ran flat.
+In the late 1960s the American astronomer Vera Rubin began measuring speeds across the Andromeda galaxy, our nearest large neighbour. She worked with Kent Ford, who had built a very sensitive instrument for splitting faint light into colours. They expected the speeds to drop towards the edge. The speeds stayed almost the same, right out to the faintest parts they could measure. By 1980 they had measured more than twenty galaxies. None of them fell away. On a graph, the line did not slope down. It ran flat, or even rose a little.
 - e.g. Our Sun goes round the centre of the Milky Way at roughly 220 kilometres each second. Stars and gas much farther out move at about the same speed.
-- e.g. When Rubin applied to study astronomy at Princeton University in the 1940s, she was told that the programme did not take women. She studied elsewhere and did much of her work while raising four children.
+- e.g. In 1948 Rubin asked about studying astronomy at Princeton University. Its graduate programme did not take women, and kept that rule until 1975. She studied elsewhere and did much of her work while raising four children.
 - e.g. Radio astronomers such as Morton Roberts and Albert Bosma traced gas far beyond the stars, and found the speeds still flat.
 ### The flat speeds mean one of two things: unseen matter, or a different law of gravity · *debated*
 **Definition:** Dark matter is the name for matter that would explain the extra gravity in galaxies, and that gives off no light of any kind.
 
 A star that moves fast at the edge of a galaxy should fly off, unless strong gravity holds it. The stars and gas we can see do not have enough gravity. Thinking carefully, there are two ways out. Either there is much more matter in each galaxy than we can see, spread in a huge round haze that reaches far beyond the stars. Or the law of gravity that works so well in the solar system does not work in the same way across a whole galaxy. Both are honest possibilities. The next cards give the evidence.
-- e.g. For a galaxy like ours, the unseen matter would need to be roughly five to ten times the mass of all the stars and gas.
+- e.g. For a galaxy like ours, the unseen matter would need to be roughly ten times the mass of all the stars and gas, or more.
 - e.g. In the Hidden Coins test, a see-saw that tips more than the visible coins can explain means hidden coins. It could also mean that the ruler does not balance where you thought.
 - **Most astronomers and physicists:** There is extra matter of a kind we have not met before. It does not shine, and light passes through it. Several different kinds of evidence, described in the next cards, all point to about the same amount.
 - **Mordehai Milgrom of Israel, since 1983, and a smaller group of astronomers:** There is no extra matter. Gravity weakens more slowly than Newton's law says, wherever the pull is extremely gentle, as at the edges of galaxies. With one small change to the law, he could predict the speeds in a galaxy from its visible matter alone.
@@ -240,7 +240,7 @@ It is easy to come away thinking that scientists have discovered two mysterious 
 ## Roots
 We have been learning that most of the universe is something nobody has seen. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In the Hidden Coins test, you counted coins you never saw, from what they did to the see-saw. Astronomers weigh a galaxy in the same way, from how fast its stars go round. The weighing gives about five times more matter than everything that shines or blocks light. So 'everything there is' and 'everything that can be seen' are two different lists. The list of what can be seen is the short one.  
+**Deep truth.** In the Hidden Coins test, you counted coins you never saw, from what they did to the see-saw. Astronomers weigh a galaxy in the same way, from how fast its stars go round. The weighing gives at least five times more matter than everything that shines or blocks light. So 'everything there is' and 'everything that can be seen' are two different lists. The list of what can be seen is the short one.  
 *Habit it breaks:* We treat 'the universe' as meaning the stars and galaxies in a photograph, as if what gives light were all that is there. Seeing feels complete, so we take the seen part for the whole. The measurements of speed and bent light show that the lit part is a thin slice.  
 *Evidence:* On the see-saw, the hidden coins tipped the ruler though nobody saw them. In galaxies, the outer stars keep speeds that the visible matter cannot hold, and clusters bend light more than their visible matter can.
 
@@ -681,7 +681,7 @@ Walking home in the dark, Ilakkiya looked up. The band of the Milky Way lay over
    **Answer:** A measurement has a hidden error, or something is missing. *Why:* A gap means that one of the two is off, or that the standard picture lacks something. It does not prove the theory wrong, and the two cannot both be perfect.
 12. (match) Match each view to its main strength.  
    **Answer:** Dark matter → fits many separate kinds of evidence with one number; Changed gravity → predicted a tidy pattern in galaxies before it was measured; Cosmological constant → the simplest idea, with one number. *Why:* Each view has something real going for it, and each has a weak point. That is why the debates stay open.
-13. (write) A surprising result such as flat galaxy speeds was checked in dozens of galaxies before it was accepted. Why?  
+13. (write) A surprising result such as flat galaxy speeds was checked in many galaxies before it was accepted. Why?  
    **Answer:** One galaxy could be an odd case or a measuring mistake. Many galaxies, by different teams and methods, show that the result is real and general. A surprising result needs strong evidence.. *Why:* A strong answer says that a surprising result must be repeated before it is trusted.
 14. (mcq) A friend says 'dark energy is a force we have found'. What is the best reply?  
    Options: It is the name for an unknown cause of the speeding up / Yes, a new force was caught / No, it is the same as dark matter  

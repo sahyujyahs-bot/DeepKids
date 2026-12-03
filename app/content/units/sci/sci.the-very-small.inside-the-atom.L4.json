@@ -69,7 +69,7 @@
    "description": "In 1897, in Cambridge in England, J. J. Thomson studied a glowing beam inside a glass tube with nearly all the air pumped out. He bent the beam with magnets and with charged plates. From the bending he worked out that the beam was made of particles with negative charge. Each was far lighter than a hydrogen atom, the lightest atom there is. He got the same particles whatever metal he used in the tube. So these particles were inside every kind of atom. The atom had a part, and the 'uncuttable' was cut.",
    "examples": [
     "It takes about 1,836 electrons to weigh as much as one hydrogen atom.",
-    "The charge on one electron was measured in about 1909 in Robert Millikan's laboratory in Chicago. His student Harvey Fletcher did much of the work and got little of the credit.",
+    "Robert Millikan's laboratory in Chicago measured the charge on one electron, from about 1909. His student Harvey Fletcher worked on it too. He was left off the first paper and got little credit.",
     "The charge you move to a comb by rubbing it is made of electrons."
    ],
    "perspectives": [],
@@ -103,7 +103,7 @@
    "concept": "The test: fire tiny fast particles at a very thin sheet of gold",
    "status": "defined",
    "definition": "To find out what you cannot see, send something at it and study how that something comes back.",
-   "description": "In 1909 in Manchester, Hans Geiger and a twenty-year-old student, Ernest Marsden, ran a test set by Ernest Rutherford. They aimed a narrow stream of tiny, fast, positive particles at gold foil far thinner than a hair. These particles came from a radioactive material kept in a lead box. A screen around the foil gave a tiny flash wherever a particle struck. If atoms were soft all through, as Thomson pictured, every particle should pass nearly straight through. Geiger and Marsden sat in the dark for hours and counted flashes.",
+   "description": "In 1909 in Manchester, Hans Geiger and a very young student, Ernest Marsden, ran a test set by Ernest Rutherford. They aimed a narrow stream of tiny, fast, positive particles at gold foil far thinner than a hair. These particles came from a radioactive material kept in a lead box. A screen around the foil gave a tiny flash wherever a particle struck. If atoms were soft all through, as Thomson pictured, every particle should pass nearly straight through. Geiger and Marsden sat in the dark for hours and counted flashes.",
    "examples": [
     "Throw a tennis ball at a hanging bedsheet and the ball pushes through with hardly a turn. That is what the plum pudding model predicted.",
     "In the Hidden Shape test you roll marbles under a board and watch where they come out. You are doing what Geiger and Marsden did.",
@@ -118,7 +118,7 @@
    "concept": "A few particles bounced straight back, so the atom has a tiny, heavy centre",
    "status": "defined",
    "definition": "The nucleus is the tiny, heavy, positively charged centre of an atom.",
-   "description": "Nearly all the particles went straight through the gold, as expected. But about one in every 8,000 came back towards the side it had come from. Rutherford said later that it was as surprising as firing a big gun at tissue paper and having the shell bounce back. A soft bun cannot turn a fast particle round. Only something very small, very heavy and positive could do it. In 1911 Rutherford gave the answer. Almost all of an atom's matter, and all its positive charge, is packed into a tiny centre. He called it the nucleus.",
+   "description": "Nearly all the particles went straight through the gold, as expected. But a very few came back towards the side they had come from. In their first careful count, about one in every 8,000 did. Rutherford said later that it was almost as surprising as firing a huge shell at tissue paper and having it come back at you. A soft bun cannot turn a fast particle round. Only something very small, very heavy and positive could do it. In 1911 Rutherford gave the answer. Almost all of an atom's matter, and all its positive charge, is packed into a tiny centre. He called it the nucleus.",
    "examples": [
     "Most particles missed the nucleus and sailed through. That showed the nucleus is a very small target.",
     "The few that came back had run almost head-on into a nucleus. That showed it is heavy and repels positive particles strongly."
@@ -276,7 +276,7 @@
    "description": "The nucleus is buried deep in the middle. When two atoms meet, only their outer electrons come near each other. So almost everything we notice about matter is the work of outer electrons: touch, colour, how things join, and electric current in a wire. Outer electrons can also be knocked off. An atom that has lost or gained electrons is called an ion. It is still the same element, because its protons have not changed.",
    "examples": [
     "When you rub a comb on hair, outer electrons move from one to the other. No nucleus is disturbed.",
-    "In 1920 Meghnad Saha, working in Calcutta, wrote an equation for how heat knocks electrons off atoms. It lets astronomers read a star's temperature from its light. In 1925 Cecilia Payne used it to show that stars are made mostly of hydrogen."
+    "In 1920 the Bengali physicist Meghnad Saha wrote an equation for how heat knocks electrons off atoms. It lets astronomers read a star's temperature from its light. In 1925 Cecilia Payne used it to show that stars are made mostly of hydrogen."
    ],
    "perspectives": [],
    "one_view": "That the outer electrons decide how atoms behave with each other is the measured base of chemistry.",
@@ -304,7 +304,7 @@
    "definition": "A half-life is the time in which half of the atoms of a radioactive kind have changed. Each kind has its own fixed half-life.",
    "description": "A radioactive kind of atom changes at a steady rate that nothing ordinary can hurry or slow. Half of any amount changes in a fixed time, called the half-life. That makes a clock. A radioactive isotope of carbon has a half-life of about 5,730 years, and it is used to date things that were once alive. Doctors use other radioactive atoms to take pictures inside the body and to treat cancer. Power stations use the heat from splitting uranium nuclei to boil water and make electricity.",
    "examples": [
-    "Charcoal from the old town dug up at Keeladi, near Madurai, was dated with carbon. In 2019 the Tamil Nadu archaeology department reported an age of about 2,600 years.",
+    "Charcoal from the old town dug up at Keeladi, near Madurai, was dated with carbon. In 2019 the Tamil Nadu archaeology department reported an age of about 2,600 years. Some archaeologists ask how far that one date can be applied to the whole site.",
     "India has nuclear power stations at Kudankulam and Kalpakkam in Tamil Nadu and at Tarapur in Maharashtra, among other places.",
     "The safety rule: a sign with three black blades on yellow means radioactive material. Never touch or go near anything that carries it, and tell a grown-up."
    ],
@@ -425,7 +425,7 @@
    "claim": "The positive charge of an atom is spread evenly through the whole atom, with electrons dotted in it.",
    "who": "J. J. Thomson, in 1904",
    "for": "It explained why an atom has no overall charge, and it used only things that had been found.",
-   "against": "In the gold foil test about one particle in 8,000 bounced back. A spread-out soft charge could never do that.",
+   "against": "In the early counts about one particle in 8,000 bounced back. A spread-out soft charge could never do that.",
    "status": "rejected",
    "context": "This was the leading model for several years. It is here because it was a reasonable idea that one clear test overturned."
   },
@@ -646,36 +646,7 @@
   "note": "Deep fields only. No experiment was tried: every hands-on result is written from reasoning and hedged with 'should'. No flame, no mains electricity and no radioactive material anywhere. The comb test depends on dry air and dry hair, so it is given as an example and not as the main investigation. The facts below were written from memory and each must be checked on the web before publishing. The routine parts were also not tried: the marble results, the tape and comb results and the torch shield results are written with 'should'.",
   "main_investigation": "The Hidden Shape: what is under the board? A grown-up or a second child hides one flat-sided object (a round steel lid, a matchbox, a triangular block or an eraser) under the middle of a large stiff board or tray raised on four books, so that marbles can roll under it but nobody can see in. First guess the shape with a reason before rolling anything. Then roll a marble under the board from a marked spot on one side, and mark on paper where it comes out. Do this from at least ten spots on each of the four sides, one roll from each spot, and two more from any spot where the marble comes back or turns, because one roll can be a fluke. Marbles that pass straight through show where the object is not. Marbles that come back or turn show where an edge is and which way it faces. Draw the shape, then roll twenty more times and improve the drawing, and only then look. A round object should send marbles off at many angles, and a flat side should send them back the same way each time. Backup if there are no marbles: use whole dry chickpeas or small rubber balls. What the test cannot show: real atoms repel the particles without touching them, and the nucleus is far smaller for its atom than any object under a board. Marbles are a choking risk for children under five.",
   "verify": [
-   "Kanada and the Vaisheshika paramanu teaching, with dates uncertain; Democritus about 400 BCE; Jain paramanu; Dalton in the early 1800s",
-   "About ten million atoms in a row make one millimetre; a hydrogen atom about one ten-millionth of a millimetre wide",
-   "Thomson 1897 at Cambridge; an electron is about 1/1836 of a hydrogen atom's mass; Millikan's oil-drop work about 1909 and Harvey Fletcher's part",
-   "Thomson's plum pudding model 1904; Nagaoka's Saturnian model 1904 and his later giving it up",
-   "Geiger and Marsden 1909 in Manchester, Marsden aged about 20, about 1 in 8,000 particles reflected; Rutherford's 1911 paper; his remark about a shell and tissue paper (paraphrased)",
-   "Nucleus 10,000 to 100,000 times narrower than the atom; hydrogen about 60,000 times; more than 99.9% of the mass; a teaspoon of nuclear matter roughly a billion tonnes; electrons less than half a gram per kilogram of body",
-   "Rutherford named the proton in 1920; Moseley 1913, killed 1915 aged 27; proton counts of hydrogen 1, carbon 6, oxygen 8, gold 79, lead 82; lead-to-gold done for a few atoms in accelerators",
-   "Chadwick 1932; Margaret Todd suggesting 'isotope' to Soddy in 1913; a free neutron lasts about 15 minutes on average",
-   "Yukawa 1935; Bibha Chowdhuri and D. M. Bose's plates near Darjeeling in the early 1940s; Powell's team 1947",
-   "Bohr 1913; sodium's yellow light and street lamps; Schrodinger 1926; views of Bohr, Heisenberg, Einstein, de Broglie and Bohm; John Bell's tests",
-   "Pauli 1925; S. N. Bose at Dhaka 1924 and the name 'boson'",
-   "Saha's 1920 equation, worked on in Calcutta; Cecilia Payne 1925",
-   "Becquerel 1896; Marie and Pierre Curie, polonium and radium; Nobel Prizes 1903 and 1911; her notebooks kept in protective boxes",
-   "Carbon-14 half-life about 5,730 years; Keeladi dates of about 2,600 years reported in 2019; nuclear stations at Kudankulam, Kalpakkam and Tarapur",
-   "Gell-Mann and Zweig 1964; the 1968 electron-scattering tests in California; quark charges; quarks' own mass about one hundredth of the proton's",
-   "Dirac 1928; Anderson's positron 1932; Bhabha scattering in the 1930s and his founding of TIFR; PET scans use positrons",
-   "Large Hadron Collider near Geneva and Indian institutes taking part; Pati and Salam's ideas of the 1970s",
-   "Binnig and Rohrer's microscope 1981; IBM written with 35 xenon atoms in 1989",
-   "Hahn and Strassmann 1938; Lise Meitner and Otto Frisch's explanation; Meitner left out of the Nobel Prize",
-   "Cosmic-ray detectors in the Kolar Gold Fields",
-   "Bothe and Becker 1930; the Joliot-Curies' early 1932 result",
-   "The human body has about 7 followed by 27 zeros atoms",
-   "Paraphrases of the Kena Upanishad's opening, the Jain anekantavada teaching and elephant story, Nagarjuna's view, Heisenberg's remark, Feynman's remark on energy, and Ian Hacking's argument",
-   "Human echolocation by some blind people; insect-eating bats hunting by echoes",
-   "Proton numbers used in the project: sodium 11, aluminium 13, chlorine 17, calcium 20, iron 26, copper 29; steel is mostly iron; pencil lead is graphite, a form of carbon",
-   "A hair is about 0.05 to 0.1 millimetre wide; the electron cloud of hydrogen in its lowest level is thickest near the nucleus",
-   "Photocopiers use electric charge to pull powder on to paper; many ionisation smoke alarms hold a tiny sealed radioactive source; PET scans use short-lived positron-emitting atoms",
-   "Pulled off a table side by side, two tape strips push apart; pulled apart after being stuck together, they attract; a comb rubbed on hair gains electrons from the hair",
-   "Neutron numbers used in the game: hydrogen 0, helium 2, lithium 4, beryllium 5 (the most common kinds)",
-   "Added in review: Davisson and Germer 1927 and G. P. Thomson's electron diffraction (Nobel 1937 shared); Keeladi dates are discussed by archaeologists; the Chowdhuri and Meitner credit statements are kept cautious and should be checked against a history of science"
+   "Checked 2026-12-03: untested home effects, not web facts: the marble, comb, tape and torch-shield results are written with 'should' and have not been tried"
   ],
   "flashcard_words": [
    "atom",
@@ -2800,7 +2771,7 @@
  ],
  "applications": [
   "Hospitals use PET scans to see inside the body. The patient is given a tiny safe amount of a substance that gives off positrons. Each time a positron meets an electron, light flies out and a machine records where it came from.",
-  "Archaeologists date old charcoal and wood with radioactive carbon. It changes at a steady rate, so it works as a clock. In 2019 the Tamil Nadu archaeology department reported that charcoal at Keeladi, near Madurai, is about 2,600 years old.",
+  "Archaeologists date old charcoal and wood with radioactive carbon. It changes at a steady rate, so it works as a clock. In 2019 the Tamil Nadu archaeology department reported that charcoal at Keeladi, near Madurai, is about 2,600 years old. Some archaeologists ask how far that date reaches across the whole site.",
   "Some of the electricity in Indian homes comes from nuclear power stations. They split heavy nuclei to make heat. Their waste stays harmful for a very long time, so it must be kept safe.",
   "Astronomers read what stars are made of from their colours. Each element gives out and takes in its own exact colours, so a star's light carries a signature that shows its elements.",
   "A photocopier uses electric charge. It puts a pattern of charge on a drum. Black powder sticks to the charged parts. The powder is then pressed on to the paper. It is the same effect as the comb and the paper.",

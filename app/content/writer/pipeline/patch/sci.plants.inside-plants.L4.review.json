@@ -1,0 +1,309 @@
+{
+ "unit": "sci.plants.inside-plants.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.rules.8",
+   "value": "With two players, 8 cards are dealt and 16 stay in the pile. With three, 12 are dealt and 12 stay. With four, 16 are dealt and 8 stay. Every player has the same number of cards to begin with, and the game ends in every case."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.parent",
+   "value": "Use a broad leaf with a thin, flat blade, such as hibiscus, brinjal, okra or a betel leaf. Use a plant you know. Wash hands after touching leaves, and taste none. Do not use grass, lotus or thick fleshy leaves such as aloe, because their pores are different and the result can mislead. Pick leaves in the morning, when they are fresh."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.schedule.3.what",
+   "value": "Compare all four leaves with the drawings. Decide which side lets the water out. If there is no clear difference, wait two more days and look again."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.do",
+   "value": "Compare the four leaves with the Day 1 drawings. Draw them again. Fill in the last row of the table. Decide which side lets water out. Then write three sentences: what I thought, what I saw, and why. If there is still no clear difference, leave the leaves two more days and look again, or repeat with thinner leaves."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.parent",
+   "value": "Usually the leaves greased on the underside stay fresh longest, and the bare and top-greased leaves go limp first. This test cannot show the pores themselves, and some plants have pores on both sides, so the result may differ. It cannot show how much each side matters either. A microscope or a picture shows the pores. If the leaves are still much alike on Day 4, wait two more days or try again with thinner leaves in a drier place."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "The Four Leaves Test: a grown-up helps the child pick four leaves of the same size from one broad-leaved plant such as hibiscus or money plant. The child guesses which will stay fresh longest. One leaf is left bare, one is smeared with petroleum jelly on the top only, one on the underside only, and one on both sides. Each cut stalk end is also sealed with jelly. The four are labelled and hung on a thread indoors, away from direct sun. Day 1: set up and draw each leaf. Day 2 and Day 3: look at the same time each day, and record limpness and curling. Day 4: compare and decide. The bare leaf and the top-greased leaf usually go limp first. If no difference shows by Day 4, which can happen with thick leaves or in very damp weather, wait two more days, or repeat with thinner leaves. Do not use grass, lotus or succulent leaves."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "Use plenty of salt, since a pinch is not enough. A grown-up measures the salt, and nobody tastes either tumbler. Thin strips respond faster."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "The grown-up does the cutting. Use dark colour, because a pale colour is hard to see. Food colour stains clothes, so cover the table. Keep the cups away from small children who might drink the water. Nobody drinks or tastes the coloured water. If you have no celery, use a leafy coriander stalk or a white flower."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Most broad-leaved land plants keep most of their stomata on the underside of the leaf, which is shaded and cooler, so less water is lost. A lotus leaf floats with its underside on water, so the stomata are on top. Grasses such as rice hold their leaves upright and have stomata on both sides. A cactus does something stranger. A cactus opens her stomata in the cool of the night and stores the carbon dioxide as an acid. By day, with her pores shut, she makes sugar from it. In 1987 the British scientist Ian Woodward counted stomata on tree leaves pressed and stored in a collection over two hundred years. The older leaves had more stomata. As carbon dioxide in the air rose, many trees made fewer pores."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "A leaf's underside has roughly 200 stomata in each square millimetre. Its top has about 20 in each square millimetre. The leaf is 20 square centimetres on each side, which is 2,000 square millimetres. How many stomata are on each side? How many times more is the underside?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "Some of the oldest known pieces of cotton thread and cloth come from the Indus valley cities, more than 4,000 years ago."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "Leaves of plants from dry places, such as aloe and agave, have a thick shiny cuticle. Leaves of plants from wet shade often have a thin one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.who",
+   "value": "The Japanese scientists S. Imamura in 1943 and M. Fujino around 1960, and R. A. Fischer in 1968"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "Some engineers have built small pumps with no moving parts, based on how phloem moves sugar."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Sucking on a straw can lift water about 10 metres and no more, because it is really the air outside that pushes the water up. The tallest trees are over 100 metres. In 1894 Henry Dixon and John Joly in Ireland gave an answer. As water evaporates from the wet walls of leaf cells, more is drawn from the xylem behind. Water molecules cling to each other strongly, which is called cohesion. So the whole thread of water, from leaf to root, is pulled up like a rope. Earlier, the German botanist Eduard Strasburger had stood tall cut trees in poison that killed every living cell. They still drew liquid to the top. So living pumps in the stem are not needed. We think this is how tall trees lift water, and the evidence is strong, but not everyone has agreed."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "In 2007 Amedeo Alpi and 35 other plant scientists wrote that plants sense and respond in rich ways, but with no nerve cells and no brain-like centre, so the name misleads. The society later changed its name to speak of plant 'signalling and behaviour'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Plants sense and remember. Whether they decide is the question. Each pair of guard cells senses blue light and the carbon dioxide inside the leaf. They also sense the dryness of the air and chemical signals from the roots. Each pair weighs these and sets the pore wide, narrow or shut. A plant who has been through a dry spell often keeps the stomata more closed in the next one, even after watering. Many plant scientists describe all this as automatic chemistry and avoid the word 'decide'. Old Indian thinkers held that plants are living beings who feel. In the Shanti Parva of the Mahabharata, the sage Bhrigu argues that trees feel heat and touch, since they droop, turn and respond."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.context",
+   "value": "This card looks at the stoma as a place where a plant takes in information and acts. It gives the old Indian view and the cautious scientific one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "Guard cells take in several kinds of information at once, such as light, dryness and carbon dioxide. The stoma opens more or less as a result. Whether to call this deciding is a matter on which scientists differ."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "Look at a leaf of the water plant hydrilla under a school microscope. The green parts can be seen moving round the edge of each cell, carried by the streaming cytoplasm."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "Sort tissues by the job they do instead. Thin-walled cells stay alive and work. Thick-walled living cells support growing parts. Cells with hard walls give strength after they die."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.one_view",
+   "value": "Open stomata let water out. This is measured with instruments clipped to leaves, and it is agreed. Whether transpiration is only a cost to the plant, or also useful, is discussed. It cools the leaf and helps carry minerals up."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.one_view",
+   "value": "These patterns are observed and agreed. How a growing leaf 'knows' how many stomata to make is partly understood. Older leaves on the same plant sense the air and send a signal to the young ones."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "The cohesion-tension theory says that water evaporating from the leaves pulls on the water in the xylem. Water holds together strongly, so it is pulled up as an unbroken thread."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A grown-up can peel a strip of clear skin from the underside of a leaf of rhoeo, lily or betel. Lay it in a drop of water on a glass slide. Under a microscope, at about 100 times, you see a sheet of flat cells fitted edge to edge with no gaps. In many plants the edges are wavy, so the cells lock together like the pieces of a jigsaw puzzle. These skin cells are clear, with no green chloroplasts, so that light passes through to the food-making cells below. Over the whole skin lies a film of wax called the cuticle. Scattered among the jigsaw cells are small pairs of bean-shaped green cells."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "A grown-up can stand a stalk of celery or a white flower in water coloured with food colour. Within some hours the colour usually shows in the leaf veins or petals. It has travelled in the xylem."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "Bose, working in Kolkata, reported rhythmic pulsing in living cells of the stem. He argued that these cells pump sap upward, somewhat as a heart pumps blood. Most scientists did not accept this, since killed stems still lift water. His instruments for recording tiny movements in plants were admired even by his critics."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "A thin layer of dividing cells lies just under the bark. It is called the cambium. It adds new xylem inside and new phloem outside, and so makes the trunk thicker each year."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "In 2013 a team led by James Wheeler tested this. Cutting a stem while its water is under a pull lets in air. That makes it look as if many pipes were blocked."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "Living cells beside a blocked pipe may release sugar into it and draw water in. This could push the bubble out, even while neighbouring pipes are under a pull."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 1727 the English clergyman Stephen Hales measured the water that plants took up and the water that their leaves gave off. He found them nearly equal. He showed that most water goes in at the roots and out at the leaves in one direction. Sugar does move both ways, but in a separate tissue."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Fossils from Rhynie in Scotland are kept in fine detail in a rock called chert. They show early land plants with stomata and guard cells much like those of today. So the bargain between air and water is as old as plants on land."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Before microscopes, people took a plant to be solid through and through, like clay shaped into a leaf. It was believable, because nothing smaller could be seen. In 1665 the English scientist Robert Hooke cut a thin slice of cork and looked at it through a microscope he had built. He saw rows of tiny empty boxes and called them 'cells', a word then used for small rooms. He was looking at dead walls. In the 1670s Nehemiah Grew in England and Marcello Malpighi in Italy, working apart, mapped the inside of roots, stems and leaves. They saw the pipes and the pores. Many then guessed that sap goes round a plant as blood goes round a body. In 1727 Stephen Hales measured the water entering and leaving plants and showed that it travels one way. In 1838 Matthias Schleiden argued that every part of every plant is made of cells. In 1894 Henry Dixon and John Joly explained how water could be pulled to the top of a tree."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "Uddalaka asks his son to break open a banyan fruit, and then one of the tiny seeds inside. The son sees nothing in the seed. The father says that the great banyan grows from this fine essence, which the eye cannot see. He adds that the same fine essence is the self of all."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "A stoma is a valve worked by water pressure and chemistry. It opens and closes by rules that can be written down, and no choosing self is needed to explain it. Speaking of a plant deciding between hunger and thirst is a human picture laid over a mechanism. It may lead us to imagine feelings that are not there."
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.1",
+   "value": "Where is the edge of a tree? Is it at the bark, at the wax on the leaf, or out in the air where the water vapour drifts?"
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "Scientists count the stomata on old leaves kept in museum collections, and on fossil leaves, to estimate how much carbon dioxide was in the air long ago. Many plants made fewer pores when the air held more of the gas."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.6",
+   "value": "I can give the main explanation of how water rises in a tall tree and the evidence for it. I can name one question that is still open."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A leaf has no mouth and no nose, so how does air get in, and where does a plant's water go? In this lesson you grease four leaves in four ways and watch which one stays fresh, to find where a leaf's pores are. You learn that a plant is built of tiny living rooms called cells, each inside a stiff wall. The skin of a leaf is full of pores that open and close. Then you follow the water and sugar pipes, and meet a question that is still argued: how water reaches the top of a tall tree."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "She said she was under no pressure at all, and it showed."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "She likes to do her shopping when it is cool."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "She had plasmodesmata, so she was always in touch with the neighbours."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.p",
+   "value": "Name one thing about how water climbs a tall tree that scientists are still unsure of. What would you measure?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.a",
+   "value": "Any real open question. Examples are how strong the pull on the water is, how plants refill pipes blocked by air, or how roots and leaves share the work. A good answer names something that could be measured."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.p",
+   "value": "Design a fair test of whether shade leaves lose water faster than sun leaves. What do you keep the same?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.a",
+   "value": "Two sets of leaves from the same kind of plant: one set from sun and one from shade. Pick them at the same time, and of the same size. Hang them in the same room and score how limp they are at set times. Keep the plant, the size, the room and the time the same. Repeat with several leaves."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "Draw a plant with arrows for xylem, taking water up, and phloem, taking sugar to roots and fruit. Label both."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "A plant takes up 200 litres of water in a season. 195 litres leave through its leaves. How many litres stay?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.p",
+   "value": "A mint cutting grows roots and becomes a new plant. Does this fit 'crowd of cells', 'one body', or both? Why?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.a",
+   "value": "It fits both. For the crowd of cells: ordinary cells in the cutting each hold the full instructions and can start new growth. For one body: the new roots and shoots grow as one working whole, with signals passing between the cells."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.why",
+   "value": "A strong answer uses a fact for each view and does not claim that the cutting settles the matter."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "Drops form inside a bag tied over a leafy twig. What would show the water came from the plant, not the air?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "Graph stomata openness from 6 am to 6 pm for a plant that shuts its pores at hot noon."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.p",
+   "value": "A leaf's underside is 2,000 square millimetres, with 250 stomata in each square millimetre. How many stomata is that?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.p",
+   "value": "Leaves picked 200 years ago, in air with less carbon dioxide, had more stomata than leaves today. Why might that be?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts.0",
+   "value": "A leafless tree lifts water as fast as a leafy one"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.opts",
+   "value": [
+    "A thick leaf in sun, a thin leaf in shade",
+    "A thick and a thin leaf in different rooms",
+    "Thick and thin leaves of one size, in one room, together"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.why",
+   "value": "A fair test changes one thing and keeps the rest the same. The last option does this. The first changes the light as well, and the second changes the room as well."
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts.1",
+   "value": "Its thick, hooped inner wall makes the cell lengthen and curve"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts.2",
+   "value": "Sugar goes down in the bark, and water goes up in the wood"
+  }
+ ]
+}

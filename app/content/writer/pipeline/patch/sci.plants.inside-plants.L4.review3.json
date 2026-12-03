@@ -1,0 +1,40 @@
+{
+ "unit": "sci.plants.inside-plants.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Sucking on a straw can lift water about 10 metres and no more, because it is really the air outside that pushes the water up. The tallest trees are over 100 metres. In 1894 Henry Dixon and John Joly in Ireland gave an answer. As water evaporates from the wet walls of leaf cells, more is drawn from the xylem behind. Water molecules cling to each other strongly, which is called cohesion. So the whole thread of water, from leaf to root, is pulled up like a rope. Earlier, the German botanist Eduard Strasburger had stood tall cut trees in poison that killed every living cell. They still drew liquid to the top. So living pumps in the stem are not needed. We think this is how tall trees lift water, but not everyone has agreed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A grown-up can peel a strip of clear skin from the underside of a leaf of rhoeo, lily or betel. Lay it in a drop of water on a glass slide. Under a microscope, at roughly 100 times, you see a sheet of flat cells fitted edge to edge with no gaps. In many plants the edges are wavy, so the cells lock together like the pieces of a jigsaw puzzle. These skin cells are clear, with no green chloroplasts, so that light passes through to the food-making cells below. Over the whole skin lies a film of wax called the cuticle. Scattered among the jigsaw cells are small pairs of bean-shaped green cells."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "One maize plant is reported to give off roughly 200 litres of water in a growing season."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In 1965 Per Scholander sealed leafy twigs in a strong chamber and measured how hard the water in them was being pulled. He found pulls of ten to twenty times the pressure of the air, or more, as the theory needs."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "Usually the colour shows in the veins within some hours, and it is clearer after a night. If there is no colour, the cut end may have sealed over. Trim another centimetre off the end, use fresh coloured water, and wait a few more hours. Leafy coriander tops often show colour in a few hours."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "Plants gather information, weigh it, remember and choose among actions. That is what deciding means. A plant senses and responds through chemical signals and changes in water pressure, with no brain."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.views.0.says",
+   "value": "Plants gather information, weigh it, remember and choose among actions. That is what deciding means. A plant does it through chemical signals and water pressure, with no brain."
+  }
+ ]
+}

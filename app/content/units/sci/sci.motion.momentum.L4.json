@@ -393,8 +393,8 @@
  ],
  "agreed": [
   {
-   "text": "The modern seat belt with one strap across the chest and one across the hips was designed in 1959 and given away freely.",
-   "evidence": "Nils Bohlin, an engineer at the Swedish car maker Volvo, designed the three-point belt in 1959. Volvo let every other car maker use the design without payment. Crash records from many countries since then show that it greatly lowers the chance of death in a crash."
+   "text": "The modern seat belt with one strap across the chest and one across the hips came into Volvo cars in 1959 and given away freely.",
+   "evidence": "Nils Bohlin, an engineer at the Swedish car maker Volvo, designed the three-point belt, which Volvo put in its cars in 1959. Volvo let every other car maker use the design without payment. Crash records from many countries since then show that it greatly lowers the chance of death in a crash."
   },
   {
    "text": "Cars are built to crumple at the front and back on purpose.",
@@ -626,32 +626,9 @@
   "note": "Only the deep fields are written here. The experiments are described on paper and have not been tried, so results are hedged. The coin test needs a smooth, level surface such as a laminated table or a carrom board, and coins of one kind. On a rough surface friction will hide the pattern, so the backup is marbles in the groove between two rulers taped side by side. Coins and marbles are small parts and must be kept away from children under five. The numbers for stopping forces in the catching and seat-belt cards use supposed stopping times to show the idea and are not measurements. Every person in a car wears a seat belt and every rider wears a helmet. In an emergency call 112.",
   "main_investigation": "The Coin Train Test. Line up five coins of the same kind, touching, on a smooth table. Flick one more coin straight into the end of the row and see how many leave the far end. Then try two coins together, then three, then a heavier coin into a row of lighter ones, guessing each time before the flick.",
   "verify": [
-   "A cricket ball has a mass of about 160 grams, and a fast ball travels at about 40 metres per second.",
-   "A carrom striker is heavier than a carrom coin.",
-   "The Vaisheshika school, and Prashastapada in particular, wrote of vega as a quality that keeps a body moving.",
-   "Ibn Sina wrote of mayl in about 1020 CE, and Jean Buridan of impetus in Paris in the 1300s CE.",
-   "Descartes proposed conservation of the quantity of motion in 1644 without direction, and Leibniz proposed living force in 1686.",
-   "Émilie du Châtelet's Institutions de Physique was published in 1740 and used Willem 's Gravesande's experiment with brass balls dropped into clay.",
-   "John Wallis, Christopher Wren and Christiaan Huygens sent collision rules to the Royal Society in 1668.",
-   "Edme Mariotte studied rows of hanging balls in the 1670s, and the toy called Newton's cradle went on sale in the 1960s.",
-   "Chandrayaan-3 launched from Sriharikota in July 2023 on a rocket of about 640 tonnes.",
-   "An American newspaper wrote in 1920 that Goddard's rocket could not work in space and printed a correction in 1969.",
-   "The first rocket launch from Thumba, Kerala, was in 1963.",
-   "Wolfgang Pauli proposed the neutrino in 1930, and Clyde Cowan and Frederick Reines detected neutrinos in 1956.",
-   "Neutrinos made by cosmic rays were detected in the Kolar gold mines in 1965, and proton decay was searched for there in the 1980s.",
-   "The Japanese spacecraft IKAROS flew a solar sail in 2010.",
-   "Emmy Noether proved her theorem in about 1915, published it in 1918, and lectured at Göttingen without pay under a colleague's name.",
-   "Chien-Shiung Wu's cobalt experiment in 1956 to 1957 showed parity is not conserved, and Lee and Yang received the 1957 Nobel Prize without her.",
-   "Nils Bohlin designed the three-point seat belt at Volvo in 1959, and Volvo let others use it freely.",
-   "Béla Barényi developed the crumple zone at Mercedes-Benz in the 1950s.",
-   "The Voyager spacecraft, launched in 1977, gained speed passing Jupiter and Saturn.",
-   "Roger Shawyer proposed the EmDrive in about 2001, and Martin Tajmar's team in Dresden found no thrust in 2021.",
-   "The Bohr, Kramers and Slater proposal of 1924 was refuted in 1925 by Bothe and Geiger and by Compton and Simon.",
-   "De Broglie in 1927 and Bohm in 1952 proposed the guiding-wave theory.",
-   "The lamp simile in the Milindapanha, and Indra's net in the Avatamsaka and Huayan tradition.",
-   "The Earth's mass is about 6 followed by 24 zeros in kilograms.",
    "The typical masses and speeds on the game cards, such as the cheetah and the autorickshaw, are rounded examples, not measurements.",
-   "With coins on a smooth surface, one coin sent in usually sends about one coin out, and two or three sent together send about as many out, but this has not been tried on the bench, so the lesson hedges each count."
+   "With coins on a smooth surface, one coin sent in usually sends about one coin out, and two or three sent together send about as many out, but this has not been tried on the bench, so the lesson hedges each count.",
+   "Checked 2026-12-03: unverified after repeated searches, the weight of a carrom coin (a striker is about 15 grams by standard sources, so the striker is heavier, but no source for the coin weight was found)."
   ],
   "flashcard_words": [
    "mass",

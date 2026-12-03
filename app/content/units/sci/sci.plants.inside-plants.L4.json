@@ -3,7 +3,7 @@
  "title": "Inside a plant: living cells with stiff walls, the pores in a leaf's skin, and the pipes that join them",
  "level": 4,
  "summary": {
-  "text": "A leaf has no mouth and no nose. So how does air get in, and where does a plant's water go? In this lesson you grease four leaves in four ways and watch which one stays fresh, to find where a leaf's pores are. You learn that a plant is built of tiny living rooms called cells, each inside a stiff wall, and that the skin of a leaf is full of pores that open and close. Then you follow the water and sugar pipes, and meet a question that is still argued: how water reaches the top of a tall tree.",
+  "text": "A leaf has no mouth and no nose, so how does air get in, and where does a plant's water go? In this lesson you grease four leaves in four ways and watch which one stays fresh, to find where a leaf's pores are. You learn that a plant is built of tiny living rooms called cells, each inside a stiff wall. The skin of a leaf is full of pores that open and close. Then you follow the water and sugar pipes, and meet a question that is still argued: how water reaches the top of a tall tree.",
   "art": "Four leaves hanging from a thread, with a magnified circle on one showing a pore between two bean-shaped cells."
  },
  "intro": {
@@ -18,7 +18,7 @@
   "I can describe what leaf skin looks like under a microscope, and explain how a stoma opens and closes.",
   "I can explain why a leaf loses water whenever the leaf takes in air, and how I tested where the pores are.",
   "I can tell xylem from phloem: what each carries, in which direction, and whether the cells are alive.",
-  "I can give the main explanation of how water rises in a tall tree, the evidence for it, and one question about it that is still open.",
+  "I can give the main explanation of how water rises in a tall tree and the evidence for it. I can name one question that is still open.",
   "I can give two views on whether a plant is a crowd of cells or one body divided into rooms."
  ],
  "explanations": [
@@ -43,7 +43,7 @@
    "definition": "A plant cell has a cell membrane, which is a thin skin that controls what goes in and out. Inside it lie the cytoplasm, a jelly where the cell's work is done, and the nucleus, which holds the cell's instructions.",
    "description": "Look inside one plant cell. Just within the wall lies a skin thinner than a soap bubble, called the cell membrane. The membrane chooses what may enter and leave. Inside the membrane is a clear jelly called cytoplasm. In a living cell the cytoplasm streams slowly round and round, carrying small parts with it. One of those parts is the nucleus, a rounded body that holds DNA. DNA is the long molecule that carries the instructions for building and running the cell. Other parts burn sugar to release energy the cell can use. So a cell is a busy living being. In no sense is a cell a still box.",
    "examples": [
-    "In the leaf cells of a water plant such as hydrilla, the green parts can be seen under a school microscope moving round the edge of the cell, carried by the streaming cytoplasm.",
+    "Look at a leaf of the water plant hydrilla under a school microscope. The green parts can be seen moving round the edge of each cell, carried by the streaming cytoplasm.",
     "The Scottish botanist Robert Brown named the nucleus in 1831, after seeing one in each cell of orchid leaves.",
     "A cell in the tip of a root can divide into two cells in less than a day."
    ],
@@ -75,7 +75,7 @@
    "examples": [
     "People cannot digest cellulose. It passes through us as fibre, or roughage. Cows and termites can live on it, because microbes in their guts break it down for them.",
     "A cotton shirt, a jute bag, a coir doormat, a bamboo ladder and this page, if printed, are all made of plant cell walls.",
-    "The oldest known pieces of cotton cloth come from the Indus valley cities, more than 4,000 years ago."
+    "Some of the oldest known pieces of cotton thread and cloth come from the Indus valley cities, more than 4,000 years ago."
    ],
    "perspectives": [],
    "one_view": "What cellulose is and how its chains are built is settled chemistry. How the cell lays the threads in exactly the right directions is still being worked out.",
@@ -137,7 +137,7 @@
     },
     {
      "who": "Botanists who sort by the kind of wall, following Gottlieb Haberlandt in the 1880s",
-     "explanation": "It is more useful to sort tissues by the job they do: thin-walled cells that stay alive and work, thick-walled living cells that support growing parts, and cells with hard walls that give strength after they die."
+     "explanation": "Sort tissues by the job they do instead. Thin-walled cells stay alive and work. Thick-walled living cells support growing parts. Cells with hard walls give strength after they die."
     }
    ],
    "art": "A slice across a young stem, with the outer skin layer, the pale packing inside and a ring of darker pipe bundles each labelled.",
@@ -147,10 +147,10 @@
    "concept": "Leaf skin under a microscope: cells that lock together like a jigsaw, under a coat of wax",
    "status": "defined",
    "definition": "The epidermis is the skin of a plant, usually one cell thick. Its outer surface is covered by the cuticle, a thin layer of wax that water cannot pass through.",
-   "description": "A grown-up can peel a strip of clear skin from the underside of a leaf of rhoeo, lily or betel, and lay it in a drop of water on a glass slide. Under a microscope, at about 100 times, you see a sheet of flat cells fitted edge to edge with no gaps. In many plants the edges are wavy, so the cells lock together like the pieces of a jigsaw puzzle. These skin cells are clear, with no green chloroplasts, so that light passes through to the food-making cells below. Over the whole skin lies a film of wax called the cuticle. Scattered among the jigsaw cells are small pairs of bean-shaped green cells.",
+   "description": "A grown-up can peel a strip of clear skin from the underside of a leaf of rhoeo, lily or betel. Lay it in a drop of water on a glass slide. Under a microscope, at roughly 100 times, you see a sheet of flat cells fitted edge to edge with no gaps. In many plants the edges are wavy, so the cells lock together like the pieces of a jigsaw puzzle. These skin cells are clear, with no green chloroplasts, so that light passes through to the food-making cells below. Over the whole skin lies a film of wax called the cuticle. Scattered among the jigsaw cells are small pairs of bean-shaped green cells.",
    "examples": [
     "Sprinkle water on a lotus or colocasia leaf and the drops roll off like beads. The wax on these leaves is built into tiny bumps that water cannot wet.",
-    "Leaves of plants from dry places, such as the banyan, have a thick shiny cuticle. Leaves of plants from wet shade often have a thin one.",
+    "Leaves of plants from dry places, such as aloe and agave, have a thick shiny cuticle. Leaves of plants from wet shade often have a thin one.",
     "If you have no microscope, look at the photograph or drawing with this card. A phone camera held to the eyepiece of a school or toy microscope can also show the cells."
    ],
    "perspectives": [],
@@ -174,7 +174,7 @@
      "explanation": "Guard cells hold starch. In light the starch turns to sugar, the sugar draws water in, and the cells swell. Starch could be seen to fade in open guard cells, so the idea was reasonable."
     },
     {
-     "who": "The Japanese scientists S. Imamura in 1943 and M. Fujino in the 1960s, and R. A. Fischer in 1968",
+     "who": "The Japanese scientists S. Imamura in 1943 and M. Fujino around 1960, and R. A. Fischer in 1968",
      "explanation": "The starch change is too slow and too small. Tests showed potassium flooding into guard cells as they opened and out as they closed. Imamura's work, published in wartime Japan, went largely unread abroad for about twenty years."
     }
    ],
@@ -187,13 +187,13 @@
    "definition": "Transpiration is the loss of water as vapour from a plant, mostly through open stomata.",
    "description": "A leaf needs carbon dioxide from the air to make sugar. The wax coat keeps air out, so the gas enters through open stomata. But the inside of a leaf is wet, and the air outside is usually drier. So whenever the pores are open, water escapes as vapour, which is water in the form of a gas. This loss is called transpiration. A leaf cannot have one without the other. For every bit of carbon dioxide a plant takes in, the plant loses several hundred times as much water by weight. More than 95 parts in every 100 of the water a plant takes from the soil passes out through the leaves. So a plant must keep choosing between making food and saving water.",
    "examples": [
-    "One maize plant is reported to give off about 200 litres of water in a growing season.",
+    "One maize plant is reported to give off roughly 200 litres of water in a growing season.",
     "A large tree on a hot day can give off several hundred litres.",
     "Tie a clear, dry plastic bag over a leafy twig of a potted plant in the morning. By afternoon the inside of the bag is usually misted with drops.",
     "The water a forest gives off cools the air and feeds clouds. A large share of the rain over a great forest fell on the forest before and was breathed out by trees."
    ],
    "perspectives": [],
-   "one_view": "That open stomata let water out is measured with instruments clipped to leaves, and is agreed. Whether transpiration is only a cost to the plant, or also useful, is discussed: it cools the leaf and helps carry minerals up.",
+   "one_view": "Open stomata let water out. This is measured with instruments clipped to leaves, and it is agreed. Whether transpiration is only a cost to the plant, or also useful, is discussed. It cools the leaf and helps carry minerals up.",
    "art": "A cut-away leaf with an open pore, a red arrow of carbon dioxide going in and many blue arrows of water vapour going out.",
    "context": "This card gives the central trade of a leaf: opening for air means losing water."
   },
@@ -201,14 +201,14 @@
    "concept": "Different plants place and time their stomata differently, and old leaves record old air",
    "status": "defined",
    "definition": "The number, position and opening hours of stomata differ between plants and suit the place each plant lives.",
-   "description": "Most broad-leaved land plants keep most of their stomata on the underside of the leaf, which is shaded and cooler, so less water is lost. A lotus leaf floats with its underside on water, so the stomata are on top. Grasses such as rice hold their leaves upright and have stomata on both sides. A cactus does something stranger. A cactus opens the stomata in the cool of the night, stores the carbon dioxide as an acid, and makes sugar from it by day with the pores shut. In 1987 the British scientist Ian Woodward counted stomata on tree leaves pressed and stored in a collection over about 200 years. The older leaves had more stomata. As carbon dioxide in the air rose, trees made fewer pores.",
+   "description": "Most broad-leaved land plants keep most of their stomata on the underside of the leaf, which is shaded and cooler, so less water is lost. A lotus leaf floats with its underside on water, so the stomata are on top. Grasses such as rice hold their leaves upright and have stomata on both sides. A cactus does something stranger. A cactus opens her stomata in the cool of the night and stores the carbon dioxide as an acid. By day, with her pores shut, she makes sugar from it. In 1987 the British scientist Ian Woodward counted stomata on tree leaves pressed and stored in a collection over two hundred years. The older leaves had more stomata. As carbon dioxide in the air rose, many trees made fewer pores.",
    "examples": [
     "Pineapple and aloe vera also open their stomata at night.",
     "Scientists count stomata on fossil leaves to estimate how much carbon dioxide was in the air crores of years ago.",
     "In many plants in hot dry weather, the stomata close for a while around noon and open again in the late afternoon."
    ],
    "perspectives": [],
-   "one_view": "These patterns are observed and agreed. How a growing leaf 'knows' how many stomata to make is partly understood: older leaves on the same plant sense the air and send a signal to the young ones.",
+   "one_view": "These patterns are observed and agreed. How a growing leaf 'knows' how many stomata to make is partly understood. Older leaves on the same plant sense the air and send a signal to the young ones.",
    "art": "Four leaves in a row, a hibiscus with dots underneath, a lotus with dots on top, a rice leaf with dots on both sides and a cactus with a moon above it.",
    "context": "This card shows that stomata differ from plant to plant, and that old leaves keep a record of the air they grew in."
   },
@@ -218,7 +218,7 @@
    "definition": "Xylem is the tissue that carries water and dissolved minerals from the roots to every other part of the plant. Its pipes are made of the empty walls of dead cells.",
    "description": "Water enters at the roots and leaves at the leaves. Between them it travels in xylem. To make a xylem pipe, a line of long cells thickens their walls with lignin. Then the cells die, and their contents and end walls clear away. What is left is a hollow tube, open from end to end. The widest xylem pipes are about as wide as a thick hair, and many are far thinner. A tree trunk holds lakhs of them. In a tree, the wood is xylem. Only the outer rings carry water. The inner wood is blocked and serves to hold the tree up.",
    "examples": [
-    "If a grown-up stands a stalk of celery or a white flower in water coloured with food colour, the colour usually shows in the leaf veins or petals within some hours. It has travelled in the xylem.",
+    "A grown-up can stand a stalk of celery or a white flower in water coloured with food colour. Within some hours the colour usually shows in the leaf veins or petals. It has travelled in the xylem.",
     "Water can move up the xylem of a tree at anything from less than a metre to many metres in an hour.",
     "The rings you count on a tree stump are layers of xylem, one added each growing season."
    ],
@@ -257,10 +257,10 @@
   {
    "concept": "How does water reach the top of a tall tree? We think the leaves pull it up, and not everyone has agreed",
    "status": "debated",
-   "definition": "The cohesion-tension theory says that water evaporating from the leaves pulls on the water in the xylem, and that water holds together strongly enough to be pulled up as an unbroken thread.",
-   "description": "Sucking on a straw can lift water about 10 metres and no more, because it is really the air outside that pushes the water up. The tallest trees are over 100 metres. In 1894 Henry Dixon and John Joly in Ireland gave an answer. As water evaporates from the wet walls of leaf cells, more is drawn from the xylem behind. Water molecules cling to each other strongly, which is called cohesion. So the whole thread of water, from leaf to root, is pulled up like a rope. Earlier, the German botanist Eduard Strasburger had stood tall cut trees in poison that killed every living cell. They still drew liquid to the top. So living pumps in the stem are not needed.",
+   "definition": "The cohesion-tension theory says that water evaporating from the leaves pulls on the water in the xylem. Water holds together strongly, so it is pulled up as an unbroken thread.",
+   "description": "Sucking on a straw can lift water about 10 metres and no more, because it is really the air outside that pushes the water up. The tallest trees are over 100 metres. In 1894 Henry Dixon and John Joly in Ireland gave an answer. As water evaporates from the wet walls of leaf cells, more is drawn from the xylem behind. Water molecules cling to each other strongly, which is called cohesion. So the whole thread of water, from leaf to root, is pulled up like a rope. Earlier, the German botanist Eduard Strasburger had stood tall cut trees in poison that killed every living cell. They still drew liquid to the top. So living pumps in the stem are not needed. We think this is how tall trees lift water, but not everyone has agreed.",
    "examples": [
-    "In 1965 Per Scholander sealed leafy twigs in a strong chamber and measured how hard the water in them was being pulled. He found pulls of ten to twenty and more times the pressure of the air, as the theory needs.",
+    "In 1965 Per Scholander sealed leafy twigs in a strong chamber and measured how hard the water in them was being pulled. He found pulls of ten to twenty times the pressure of the air, or more, as the theory needs.",
     "A tree trunk gets very slightly thinner on a hot afternoon, when the pull is strongest, and swells back at night. Sensitive bands round trunks record this.",
     "A water thread under such a pull can snap, leaving a bubble. Microphones pressed to drying stems pick up tiny clicks as threads break."
    ],
@@ -271,7 +271,7 @@
     },
     {
      "who": "Jagadish Chandra Bose, in his book of 1923 on the rise of sap",
-     "explanation": "Bose, working in Kolkata, reported rhythmic pulsing in living cells of the stem and argued that these cells pump sap upward, somewhat as a heart pumps blood. Most scientists did not accept this, since killed stems still lift water. His instruments for recording tiny movements in plants were admired even by his critics."
+     "explanation": "Bose, working in Kolkata, reported rhythmic pulsing in living cells of the stem. He argued that these cells pump sap upward, somewhat as a heart pumps blood. Most scientists did not accept this, since killed stems still lift water. His instruments for recording tiny movements in plants were admired even by his critics."
     },
     {
      "who": "Ulrich Zimmermann and his colleagues, in papers up to 2004",
@@ -304,7 +304,7 @@
    "examples": [
     "Many of the banana plants in Indian farms began as a few cells from one chosen plant, grown in jars in a laboratory. This is called tissue culture.",
     "A nail hammered into a tree trunk stays at the same height for ever, because the trunk grows taller only at the tips.",
-    "A thin layer of dividing cells just under the bark, called the cambium, adds new xylem inside and new phloem outside, and makes the trunk thicker each year."
+    "A thin layer of dividing cells lies just under the bark. It is called the cambium. It adds new xylem inside and new phloem outside, and so makes the trunk thicker each year."
    ],
    "perspectives": [],
    "one_view": "Where plants make new cells is seen directly and is agreed. What decides the job each new cell takes is partly known and is an active field of study.",
@@ -341,17 +341,17 @@
   {
    "concept": "A plant senses and decides, pore by pore",
    "status": "idea",
-   "definition": "Guard cells take in several kinds of information at once, such as light, dryness and carbon dioxide, and the stoma opens more or less as a result. Whether to call this deciding is a matter on which scientists differ.",
-   "description": "Plants sense, remember and decide. Each pair of guard cells senses blue light, the amount of carbon dioxide inside the leaf, the dryness of the air, and chemical signals from the roots. Each pair weighs these and sets the pore wide, narrow or shut. A plant who has been through a dry spell often keeps the stomata more closed in the next one, even after watering. Many plant scientists describe all this as automatic chemistry and avoid the word 'decide'. Old Indian thinkers held that plants are living beings who feel. In the Shanti Parva of the Mahabharata, the sage Bhrigu argues that trees feel heat and touch, since they droop, turn and respond.",
+   "definition": "Guard cells take in several kinds of information at once, such as light, dryness and carbon dioxide. The stoma opens more or less as a result. Whether to call this deciding is a matter on which scientists differ.",
+   "description": "Plants sense and remember. Whether they decide is the question. Each pair of guard cells senses blue light and the carbon dioxide inside the leaf. They also sense the dryness of the air and chemical signals from the roots. Each pair weighs these and sets the pore wide, narrow or shut. A plant who has been through a dry spell often keeps the stomata more closed in the next one, even after watering. Many plant scientists describe all this as automatic chemistry and avoid the word 'decide'. Old Indian thinkers held that plants are living beings who feel. In the Shanti Parva of the Mahabharata, the sage Bhrigu argues that trees feel heat and touch, since they droop, turn and respond.",
    "examples": [
     "Jain texts count plants as living beings with one sense, touch, and ask that they be harmed as little as possible.",
-    "J. C. Bose built an instrument called the crescograph in the early 1900s, which magnified plant growth many thousand times, and argued that plants respond to their surroundings as animals do.",
+    "J. C. Bose built an instrument called the crescograph in the early 1900s. It magnified plant growth many thousand times. He argued that plants respond to their surroundings as animals do.",
     "In 2023 a team led by Lilach Hadany recorded tomato and tobacco plants giving off clicks too high for human ears when dry or cut. The clicks probably come from bubbles forming in the xylem. Whether any other being listens is not known."
    ],
    "perspectives": [
     {
      "who": "František Baluška, Stefano Mancuso, Monica Gagliano and others who study what they call plant intelligence, from about 2006",
-     "explanation": "Plants gather information, weigh it, remember and choose among actions. That is what deciding means, and the lack of a brain is beside the point."
+     "explanation": "Plants gather information, weigh it, remember and choose among actions. That is what deciding means. A plant senses and responds through chemical signals and changes in water pressure, with no brain."
     },
     {
      "who": "Lincoln Taiz and seven other plant scientists, in a paper of 2019",
@@ -359,7 +359,7 @@
     }
    ],
    "art": "A pair of guard cells drawn large, with four small arrows arriving from a sun, a root, a dry wind and a cloud of carbon dioxide, and the pore half open.",
-   "context": "This card looks at the stoma as a place where a plant takes in information and acts, and gives both the old Indian view and the cautious scientific one."
+   "context": "This card looks at the stoma as a place where a plant takes in information and acts. It gives the old Indian view and the cautious scientific one."
   },
   {
    "concept": "When a water thread snaps, a pipe fills with air, and nobody is sure how plants mend it",
@@ -367,14 +367,14 @@
    "definition": "An embolism is a bubble of air or vapour that blocks a xylem pipe. How, and how often, plants refill blocked pipes is not settled.",
    "description": "The water in xylem is under a strong pull. In a drought the pull grows, and sometimes a thread of water snaps. A bubble spreads to fill the pipe, and that pipe carries no more water. If too many pipes block, the branch dies of thirst. Plants limit the harm. The pipes are joined through small pits with a fine mesh that stops a bubble from passing to the next pipe. Can a plant refill a blocked pipe? At night, perhaps, when root pressure pushes from below. Some scientists reported that pipes refill even in the daytime, while the pull is on. Others found that the reports came from the way the stems had been cut for study.",
    "examples": [
-    "In 2013 a team led by James Wheeler showed that cutting a stem while the water inside is under a pull lets in air, and so makes it look as if many pipes had been blocked.",
+    "In 2013 a team led by James Wheeler tested this. Cutting a stem while its water is under a pull lets in air. That makes it look as if many pipes were blocked.",
     "Scientists now look inside living stems with scanners like those in hospitals, without cutting, and see far less daytime refilling.",
     "Many trees grow a new ring of xylem each year and simply leave the blocked pipes behind."
    ],
    "perspectives": [
     {
      "who": "N. Michele Holbrook and Maciej Zwieniecki, in papers from 1999",
-     "explanation": "Living cells beside a blocked pipe may release sugar into it, draw water in and push the bubble out, even while neighbouring pipes are under a pull."
+     "explanation": "Living cells beside a blocked pipe may release sugar into it and draw water in. This could push the bubble out, even while neighbouring pipes are under a pull."
     },
     {
      "who": "James Wheeler, John Sperry, Brendan Choat and others, from 2013",
@@ -392,7 +392,7 @@
    "examples": [
     "Coir fibre cells are hollow and rich in lignin, so a coir rope floats and resists sea water. Kerala's boats were long tied together with it.",
     "Plywood is thin sheets of wood glued with the grain crossed, copying on a large scale the crosswise cellulose threads in a single wall.",
-    "In 2017 a team at the Massachusetts Institute of Technology made a small pump with no moving parts, based on how phloem moves sugar."
+    "Some engineers have built small pumps with no moving parts, based on how phloem moves sugar."
    ],
    "perspectives": [],
    "one_view": "These uses are facts of craft and industry. People do argue about how much wood and paper can be used while leaving enough forest standing.",
@@ -407,11 +407,11 @@
   },
   {
    "text": "Plants were once thought to move sap round and round like blood. They do not.",
-   "evidence": "In 1727 the English clergyman Stephen Hales measured the water taken up by plants and the water given off by their leaves, and found them nearly equal. He showed that most water goes in at the roots and out at the leaves in one direction. Sugar does move both ways, but in a separate tissue."
+   "evidence": "In 1727 the English clergyman Stephen Hales measured the water that plants took up and the water that their leaves gave off. He found them nearly equal. He showed that most water goes in at the roots and out at the leaves in one direction. Sugar does move both ways, but in a separate tissue."
   },
   {
    "text": "Stomata are found on fossil plants more than 40 crore years old.",
-   "evidence": "Fossils from Rhynie in Scotland, kept in fine detail in a rock called chert, show early land plants with stomata and guard cells much like those of today. So the bargain between air and water is as old as plants on land."
+   "evidence": "Fossils from Rhynie in Scotland are kept in fine detail in a rock called chert. They show early land plants with stomata and guard cells much like those of today. So the bargain between air and water is as old as plants on land."
   }
  ],
  "challenging": [
@@ -435,7 +435,7 @@
    "claim": "Plants have something like a nervous system, and plant science should say so.",
    "who": "František Baluška, Stefano Mancuso and others, who founded a society for 'plant neurobiology' in 2005",
    "for": "Plants carry electrical signals along the phloem, use some of the same signalling chemicals as animal nerves, and show memory and choice.",
-   "against": "In 2007 Amedeo Alpi and 35 other plant scientists wrote that plants have no nerve cells and no brain-like centre, and that the name misleads. The society later changed its name to speak of plant 'signalling and behaviour'.",
+   "against": "In 2007 Amedeo Alpi and 35 other plant scientists wrote that the name misleads. Plants sense and respond in rich ways, they said, but not with nerve cells or a brain-like centre. The society later changed its name to speak of plant 'signalling and behaviour'.",
    "status": "debated",
    "context": "This is a dispute about words as much as facts. Both sides accept that plants signal electrically."
   }
@@ -527,7 +527,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Before microscopes, people took a plant to be solid through and through, like clay shaped into a leaf. It was believable, because nothing smaller could be seen. In 1665 the English scientist Robert Hooke cut a thin slice of cork and looked at it through a microscope he had built. He saw rows of tiny empty boxes and called them 'cells', a word then used for small rooms. He was looking at dead walls. In the 1670s Nehemiah Grew in England and Marcello Malpighi in Italy, working apart, mapped the inside of roots, stems and leaves, and saw the pipes and the pores. Many then guessed that sap goes round a plant as blood goes round a body. In 1727 Stephen Hales measured the water entering and leaving plants and showed that it travels one way. In 1838 Matthias Schleiden argued that every part of every plant is made of cells. In 1894 Henry Dixon and John Joly explained how water could be pulled to the top of a tree.",
+  "story": "Before microscopes, people took a plant to be solid through and through, like clay shaped into a leaf. It was believable, because nothing smaller could be seen. In 1665 the English scientist Robert Hooke cut a thin slice of cork and looked at it through a microscope he had built. He saw rows of tiny empty boxes and called them 'cells', a word then used for small rooms. He was looking at dead walls. In the 1670s Nehemiah Grew in England and Marcello Malpighi in Italy, working apart, mapped the inside of roots, stems and leaves. They saw the pipes and the pores. Many then guessed that sap goes round a plant as blood goes round a body. In 1727 Stephen Hales measured the water entering and leaving plants and showed that it travels one way. In 1838 Matthias Schleiden argued that every part of every plant is made of cells. In 1894 Henry Dixon and John Joly explained how water could be pulled to the top of a tree.",
   "who": "Robert Hooke, Nehemiah Grew, Marcello Malpighi, Stephen Hales, Matthias Schleiden, Henry Dixon, John Joly",
   "when": "1665 to 1894",
   "wrong_idea": "A plant is solid material all the way through, and sap goes round and round inside like blood. Both ideas fitted what the eye could see, and the second copied what had just been learnt about animals."
@@ -548,7 +548,7 @@
   "teachings": [
    {
     "source": "The Chandogya Upanishad, in the teaching of Uddalaka to his son Shvetaketu",
-    "teaching": "Uddalaka asks his son to break open a banyan fruit, and then one of the tiny seeds inside. The son sees nothing in the seed. The father says that from this fine essence, which the eye cannot see, the great banyan grows, and that the same fine essence is the self of all.",
+    "teaching": "Uddalaka asks his son to break open a banyan fruit, and then one of the tiny seeds inside. The son sees nothing in the seed. The father says that the great banyan grows from this fine essence, which the eye cannot see. He adds that the same fine essence is the self of all.",
     "link": "The teaching is about the unseen ground of things, and is not a statement about cells. The microscope gives a parallel that a child can check: the banyan does grow from parts too small to see, each of them alive."
    },
    {
@@ -574,7 +574,7 @@
   ],
   "other_view": {
    "who": "Lincoln Taiz and many plant physiologists",
-   "view": "A stoma is a valve worked by water pressure and chemistry. It opens and closes by rules that can be written down, and no choosing self is needed to explain it. Speaking of a plant deciding between hunger and thirst is a human picture laid over a mechanism, and it may lead us to imagine feelings that are not there."
+   "view": "A stoma is a valve worked by water pressure and chemistry. It opens and closes by rules that can be written down, and no choosing self is needed to explain it. Speaking of a plant deciding between hunger and thirst is a human picture laid over a mechanism. It may lead us to imagine feelings that are not there."
   },
   "practice": {
    "title": "Breathing with a leaf",
@@ -584,7 +584,7 @@
   },
   "ask": [
    "If a plant must open to live, and loses something every time, is there anything alive that does not?",
-   "Where is the edge of a tree: at the bark, at the wax on the leaf, or somewhere out in the air where the water vapour drifts?",
+   "Where is the edge of a tree? Is it at the bark, at the wax on the leaf, or out in the air where the water vapour drifts?",
    "When you call something a 'thing' and something else a 'someone', what are you looking for?"
   ],
   "art": "A child and a potted hibiscus facing each other, with faint curling lines of breath going from the child's mouth to the underside of a leaf and back."
@@ -637,7 +637,7 @@
  },
  "playtest": {
   "note": "The deep fields are written on paper only and nothing was tried at home. The main investigation uses four leaves picked by hand from one plant, petroleum jelly, thread and tape. No sharp tools are used by the child. Where a card mentions peeling leaf skin, cutting celery or stripping bark, a grown-up does it, or it is described only. The result of the Four Leaves Test is hedged with 'usually', because thick waxy leaves dry slowly and grass-like leaves have pores on both sides. The lesson never calls a plant or a cell 'it'. A family without a microscope uses the picture of leaf skin with the card. No quiz answer should rest on a fact in the verify list.",
-  "main_investigation": "The Four Leaves Test: a grown-up helps the child pick four leaves of the same size from one broad-leaved plant such as hibiscus or money plant. The child guesses which will stay fresh longest. One leaf is left bare, one is smeared with petroleum jelly on the top only, one on the underside only, and one on both sides. Each cut stalk end is also sealed with jelly. The four are labelled and hung on a thread indoors, away from direct sun. Day 1: set up and draw each leaf. Day 2 and Day 3: look at the same time each day, and record limpness and curling. Day 4: compare and decide. The bare leaf and the top-greased leaf usually go limp first. If no difference shows by Day 4, which can happen with thick leaves or in very damp weather, keep going to Day 6, or repeat with thinner leaves. Do not use grass, lotus or succulent leaves.",
+  "main_investigation": "The Four Leaves Test: a grown-up helps the child pick four leaves of the same size from one broad-leaved plant such as hibiscus or money plant. The child guesses which will stay fresh longest. One leaf is left bare, one is smeared with petroleum jelly on the top only, one on the underside only, and one on both sides. Each cut stalk end is also sealed with jelly. The four are labelled and hung on a thread indoors, away from direct sun. Day 1: set up and draw each leaf. Day 2 and Day 3: look at the same time each day, and record limpness and curling. Day 4: compare and decide. The bare leaf and the top-greased leaf usually go limp first. If no difference shows by Day 4, which can happen with thick leaves or in very damp weather, wait two more days, or repeat with thinner leaves. Do not use grass, lotus or succulent leaves.",
   "verify": [
    "Plant cell sizes of about 10 to 100 to a millimetre, and onion skin cells about a quarter of a millimetre long",
    "A cotton fibre being a single cell 2 to 3 centimetres long",
@@ -1153,7 +1153,7 @@
     "After laying a set down, draw cards from the draw pile until you hold 4 cards again, if there are enough.",
     "When the draw pile is empty, shuffle the discard pile and use it as the new draw pile, once only.",
     "The game ends when all 8 sets are laid down, or when the draw pile has run out for the second time. The player with the most sets wins. If players tie, they share the win.",
-    "Two players start with 8 cards in hand and 16 in the pile. Three players start with 12 in hand and 12 in the pile. Four players start with 16 in hand and 8 in the pile. Every player has the same number of cards to begin with, and the game ends in every case.",
+    "With two players, 8 cards are dealt and 16 stay in the pile. With three, 12 are dealt and 12 stay. With four, 16 are dealt and 8 stay. Every player has the same number of cards to begin with, and the game ends in every case.",
     "Playing alone: deal yourself 4 cards, then draw and discard. Try to lay all 8 sets before the pile has run out twice. Play again and try to beat your score."
    ],
    "flow": [
@@ -1267,7 +1267,7 @@
     {
      "day": 4,
      "mins": 14,
-     "what": "Compare all four leaves with the drawings. Decide which side lets the water out. If there is no clear difference, carry on to Day 6."
+     "what": "Compare all four leaves with the drawings. Decide which side lets the water out. If there is no clear difference, wait two more days and look again."
     }
    ],
    "record": "Fill in the table each day with a score for each leaf. Use 0 for fresh and flat, 1 for slightly soft, 2 for limp, and 3 for curled and dry. Draw each leaf on Day 1 and on the last day. Then write three sentences: what I thought, what I saw, and why.",
@@ -1316,7 +1316,7 @@
        ]
       }
      ],
-     "parent": "Use a broad leaf with a thin, flat blade, such as hibiscus, money plant, brinjal, okra or a betel leaf. Do not use grass, lotus or thick fleshy leaves such as aloe, because their pores are different and the result can mislead. Pick leaves in the morning, when they are fresh."
+     "parent": "Use a broad leaf with a thin, flat blade, such as hibiscus, brinjal, okra or a betel leaf. Use a plant you know. Wash hands after touching leaves, and taste none. Do not use grass, lotus or thick fleshy leaves such as aloe, because their pores are different and the result can mislead. Pick leaves in the morning, when they are fresh."
     },
     {
      "id": "s3",
@@ -1377,7 +1377,7 @@
     {
      "id": "s7",
      "mins": 14,
-     "do": "Compare the four leaves with the Day 1 drawings. Draw them again. Fill in the last row of the table. Decide which side lets water out. Then write three sentences: what I thought, what I saw, and why. If there is still no clear difference, leave the leaves until Day 6 and look again, or repeat with thinner leaves.",
+     "do": "Compare the four leaves with the Day 1 drawings. Draw them again. Fill in the last row of the table. Decide which side lets water out. Then write three sentences: what I thought, what I saw, and why. If there is still no clear difference, leave the leaves two more days and look again, or repeat with thinner leaves.",
      "say": "Which leaf stayed fresh longest? Which side must the water leave through? What do the leaves tell you about where a leaf's pores are?",
      "kid": "Compare the leaves. Which stayed fresh longest? Write what I thought, what I saw, and why.",
      "adult": false,
@@ -1390,7 +1390,7 @@
        ]
       }
      ],
-     "parent": "Usually the leaves greased on the underside stay fresh longest, and the bare and top-greased leaves go limp first. This test cannot show the pores themselves, and some plants have pores on both sides, so the result may differ. It cannot show how much each side matters either. A microscope or a picture shows the pores. If the leaves are still much alike on Day 4, wait to Day 6 or try again with thinner leaves in a drier place.",
+     "parent": "Usually the leaves greased on the underside stay fresh longest, and the bare and top-greased leaves go limp first. This test cannot show the pores themselves, and some plants have pores on both sides, so the result may differ. It cannot show how much each side matters either. A microscope or a picture shows the pores. If the leaves are still much alike on Day 4, wait two more days or try again with thinner leaves in a drier place.",
      "think": "A leaf that cannot lose water also cannot take in air. What does that mean for the plant?",
      "check": {
       "t": "mcq",
@@ -1488,7 +1488,7 @@
        ]
       }
      ],
-     "parent": "Use plenty of salt, since a pinch is not enough. Thin strips respond faster.",
+     "parent": "Use plenty of salt, since a pinch is not enough. A grown-up measures the salt, and nobody tastes either tumbler. Thin strips respond faster.",
      "wait": "Leave the tumblers for 30 minutes"
     },
     {
@@ -1656,11 +1656,11 @@
     {
      "id": "a3s1",
      "mins": 10,
-     "do": "A grown-up cuts about 1 centimetre off the bottom of each stalk with a knife. Put about 10 to 15 drops of food colour in a cup with half a cup of water, so that the water looks dark. Stand one stalk in the coloured water. Stand the other in plain water as a comparison. Leave both in a bright place out of direct sun.",
+     "do": "A grown-up cuts about 1 centimetre off the bottom of each stalk with a knife. Put about 10 to 15 drops of food colour in a cup with half a cup of water. The water should look dark. Stand one stalk in the coloured water. Stand the other in plain water as a comparison. Leave both in a bright place out of direct sun.",
      "say": "A plant has pipes inside. If we colour the water, can we see where the pipes are? Where do you think the colour will go?",
      "kid": "Put one stalk in coloured water and one in plain water. Guess where the colour will go.",
      "adult": true,
-     "parent": "The grown-up does the cutting. Use dark colour, because a pale colour is hard to see. Food colour stains clothes, so cover the table. Keep the cups away from small children who might drink the water. If you have no celery, use a leafy coriander stalk or a white flower.",
+     "parent": "The grown-up does the cutting. Use dark colour, because a pale colour is hard to see. Food colour stains clothes, so cover the table. Keep the cups away from small children who might drink the water. Nobody drinks or tastes the coloured water. If you have no celery, use a leafy coriander stalk or a white flower.",
      "wait": "Leave the cups overnight"
     },
     {
@@ -1679,7 +1679,7 @@
        ]
       }
      ],
-     "parent": "Usually the colour shows in the veins within some hours and more clearly after a night. If there is no colour, the cut end may have sealed over. Trim another centimetre off the end, use fresh coloured water, and wait a few more hours. Leafy coriander tops often show colour in a few hours."
+     "parent": "Usually the colour shows in the veins within some hours, and it is clearer after a night. If there is no colour, the cut end may have sealed over. Trim another centimetre off the end, use fresh coloured water, and wait a few more hours. Leafy coriander tops often show colour in a few hours."
     },
     {
      "id": "a3s3",
@@ -1951,7 +1951,7 @@
     {
      "id": "ch1s1",
      "mins": 6,
-     "do": "Dip four squares of paper towel in water and squeeze each one with your hand in the same way, so that they are equally damp. Leave one bare. Put the others aside. Write what each stands for.",
+     "do": "Dip four squares of paper towel in water. Squeeze each one with your hand in the same way, so that they are equally damp. Leave one bare. Put the others aside. Write what each stands for.",
      "say": "A leaf is damp inside and the air is drier. What do you think will happen to the bare square? Why?",
      "kid": "Make four equally damp squares. Leave one bare. Guess what will happen to it.",
      "adult": false,
@@ -2211,7 +2211,7 @@
    "p": "Why does a swelling guard cell bend, and not just get fatter?",
    "opts": [
     "Water pushes the cell towards the sun",
-    "Its inner wall is thick and hooped, so the cell lengthens and curves",
+    "Its thick, hooped inner wall makes the cell lengthen and curve",
     "Its wall breaks open on one side"
    ],
    "a": 1,
@@ -2260,7 +2260,7 @@
    "opts": [
     "Water travels in the bark and sugar in the wood",
     "Roots make their own sugar from soil",
-    "Sugar travels down in the bark and water goes up through the wood"
+    "Sugar goes down in the bark, and water goes up in the wood"
    ],
    "a": 2,
    "why": "The wood is xylem, which still carries water up, so the leaves stay fresh. The bark holds the phloem, which carries sugar down. With the ring gone, sugar cannot reach the roots. Roots cannot make sugar alone.",
@@ -2499,9 +2499,9 @@
     },
     {
      "t": "write",
-     "p": "Name one thing about how water climbs a tall tree that scientists are still not sure of. Say what you would want to measure.",
+     "p": "Name one thing about how water climbs a tall tree that scientists are still unsure of. What would you measure?",
      "lines": 3,
-     "a": "Any real open question, such as how strong the pull on the water is, how plants refill pipes blocked by air, or how roots and leaves share the work. A good answer names something that could be measured.",
+     "a": "Any real open question. Examples are how strong the pull on the water is, how plants refill pipes blocked by air, or how roots and leaves share the work. A good answer names something that could be measured.",
      "why": "A strong answer picks a question that is truly open and names something measurable.",
      "outcome": 6
     },
@@ -2542,9 +2542,9 @@
     },
     {
      "t": "write",
-     "p": "Design a fair test to find out whether leaves from a shady place lose water faster than leaves from a sunny place. Say what you keep the same.",
+     "p": "Design a fair test of whether shade leaves lose water faster than sun leaves. What do you keep the same?",
      "lines": 3,
-     "a": "Two sets of leaves from the same kind of plant, one from sun and one from shade, picked at the same time and of the same size. Hang them in the same room and score how limp they are at set times. Keep the plant, the size, the room and the time the same. Repeat with several leaves.",
+     "a": "Two sets of leaves from the same kind of plant: one set from sun and one from shade. Pick them at the same time, and of the same size. Hang them in the same room and score how limp they are at set times. Keep the plant, the size, the room and the time the same. Repeat with several leaves.",
      "why": "A strong answer changes only the place the leaves came from, keeps the rest the same, and repeats the test.",
      "outcome": 4
     },
@@ -2628,7 +2628,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a plant with arrows for two kinds of travel. Show water going up in the xylem, and sugar going to the roots and fruit in the phloem. Label both.",
+     "p": "Draw a plant with arrows for xylem, taking water up, and phloem, taking sugar to roots and fruit. Label both.",
      "a": "A plant with roots, stem, leaves and a fruit. Arrows go up the stem from the roots to the leaves, labelled xylem. Arrows go from the leaves to the roots and the fruit, labelled phloem.",
      "why": "Water goes up in one set of pipes, and sugar goes to where it is needed in another set.",
      "outcome": 5
@@ -2639,7 +2639,7 @@
      "views": [
       {
        "who": "Plant scientists who study plant intelligence, such as Stefano Mancuso",
-       "says": "Plants gather information, weigh it, remember and choose among actions. That is what deciding means, and a missing brain is beside the point."
+       "says": "Plants gather information, weigh it, remember and choose among actions. That is what deciding means. A plant does it through chemical signals and water pressure, with no brain."
       },
       {
        "who": "Lincoln Taiz and other plant physiologists",
@@ -2693,15 +2693,15 @@
     },
     {
      "t": "write",
-     "p": "Give one fact that supports 'a plant is a crowd of cells' and one that supports 'a plant is one body divided into rooms'.",
+     "p": "A mint cutting grows roots and becomes a new plant. Does this fit 'crowd of cells', 'one body', or both? Why?",
      "lines": 3,
-     "a": "For the crowd of cells: every cell has its own membrane and nucleus and does its own work. For one body: fine channels join the living contents of neighbouring cells, and sugar and signals pass along them.",
-     "why": "A strong answer gives one fact for each view and does not claim that either settles the matter.",
+     "a": "It fits both. For the crowd of cells: ordinary cells in the cutting each hold the full instructions and can start new growth. For one body: the new roots and shoots grow as one working whole, with signals passing between the cells.",
+     "why": "A strong answer uses a fact for each view and does not claim that the cutting settles the matter.",
      "outcome": 7
     },
     {
      "t": "count",
-     "p": "Suppose a plant takes up 200 litres of water in a season, and 195 litres leave through its leaves. How many litres stay in the plant?",
+     "p": "A plant takes up 200 litres of water in a season. 195 litres leave through its leaves. How many litres stay?",
      "a": "5",
      "why": "200 − 195 = 5. Almost all the water passes straight through the plant, and only a little stays.",
      "outcome": 4
@@ -2719,7 +2719,7 @@
      "t": "mcq",
      "p": "Which finding would count against the idea that leaves pull water up the xylem?",
      "opts": [
-      "A leafless tree lifts water to its top as fast as a leafy one",
+      "A leafless tree lifts water as fast as a leafy one",
       "Water rises faster when leaves are in full sun",
       "A trunk is slightly thinner when the pull is strong"
      ],
@@ -2738,17 +2738,17 @@
      "t": "mcq",
      "p": "Which comparison is the fairest test of whether leaf thickness changes water loss?",
      "opts": [
-      "A thick leaf in the sun and a thin leaf in the shade",
+      "A thick leaf in sun, a thin leaf in shade",
       "A thick and a thin leaf in different rooms",
-      "Leaves of one plant, same size, one room, same time"
+      "Thick and thin leaves of one size, in one room, together"
      ],
      "a": 2,
-     "why": "A fair test changes one thing and keeps the rest the same. The last option does this. The first changes the room as well, and the second changes the light as well.",
+     "why": "A fair test changes one thing and keeps the rest the same. The last option does this. The first changes the light as well, and the second changes the room as well.",
      "outcome": 4
     },
     {
      "t": "write",
-     "p": "A child ties a bag over a leafy twig and finds drops inside after three hours. She says the plant 'sweated'. What would you add to show the water came from the plant and not the air?",
+     "p": "Drops form inside a bag tied over a leafy twig. What would show the water came from the plant, not the air?",
      "lines": 3,
      "a": "An empty bag hung beside the plant as a comparison. If the empty bag stays dry and the plant bag has drops, the water came from the plant. A good answer says the comparison keeps everything the same except the plant.",
      "why": "A strong answer names a comparison bag and explains what it shows.",
@@ -2806,7 +2806,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a graph for a plant in hot dry weather that shuts its pores at noon. Put the time of day across, from 6 am to 6 pm, and how open the stomata are up.",
+     "p": "Graph stomata openness from 6 am to 6 pm for a plant that shuts its pores at hot noon.",
      "a": "A line that rises in the morning, dips around noon and rises again in the late afternoon, before falling towards evening.",
      "why": "In hot dry weather, many plants close their pores for a while around noon to save water.",
      "outcome": 4
@@ -2843,7 +2843,7 @@
     },
     {
      "t": "count",
-     "p": "Suppose a leaf's underside is 20 square centimetres, which is 2,000 square millimetres, and has 250 stomata in each square millimetre. How many stomata is that?",
+     "p": "A leaf's underside is 2,000 square millimetres, with 250 stomata in each square millimetre. How many stomata is that?",
      "a": "5,00,000",
      "why": "250 × 2,000 = 5,00,000, which is 5 lakh. A single leaf has a very large number of pores.",
      "outcome": 3
@@ -2874,7 +2874,7 @@
     },
     {
      "t": "mcq",
-     "p": "Scientists find that old leaves, grown in air with less carbon dioxide, had more stomata than younger leaves. Why might that make sense?",
+     "p": "Leaves picked 200 years ago, in air with less carbon dioxide, had more stomata than leaves today. Why might that be?",
      "opts": [
       "With plenty of the gas outside, fewer open pores are needed",
       "Leaves grow more pores as they age",
@@ -2897,7 +2897,7 @@
    "why_maths": "Dividing a length by the size of one cell shows how very small cells are, and how many a plant must hold."
   },
   {
-   "problem": "A leaf's underside has about 200 stomata in each square millimetre. Its top has about 20 in each square millimetre. The leaf is 20 square centimetres on each side, which is 2,000 square millimetres. How many stomata are on each side? How many times more is the underside?",
+   "problem": "A leaf's underside has roughly 200 stomata in each square millimetre. Its top has about 20 in each square millimetre. The leaf is 20 square centimetres on each side, which is 2,000 square millimetres. How many stomata are on each side? How many times more is the underside?",
    "answer": "Underside 4,00,000 stomata. Top 40,000 stomata. The underside has 10 times as many.",
    "explain": "Underside: 200 × 2,000 = 4,00,000. Top: 20 × 2,000 = 40,000. 4,00,000 ÷ 40,000 = 10. These numbers are examples, and real leaves differ.",
    "math_unit": "math.number-sense.big-numbers.L4",
@@ -2941,7 +2941,7 @@
   },
   {
    "j": "Why was the coriander so floppy on the counter?",
-   "a": "It said it was under no pressure at all, and it showed."
+   "a": "She said she was under no pressure at all, and it showed."
   },
   {
    "j": "What did the cell wall say to the membrane?",
@@ -2953,11 +2953,11 @@
   },
   {
    "j": "Why does a cactus open its pores only at night?",
-   "a": "It likes to do its shopping when it is cool."
+   "a": "She likes to do her shopping when it is cool."
   },
   {
    "j": "Why did the plant cell never feel lonely?",
-   "a": "It had plasmodesmata, so it was always in touch with the neighbours."
+   "a": "She had plasmodesmata, so she was always in touch with the neighbours."
   },
   {
    "j": "What is the bean-shaped cell's favourite job?",
@@ -3033,7 +3033,7 @@
   "Paper, cotton cloth, jute bags and coir mats are all made of plant cell walls. The cells that built the walls are no longer alive. Look at the label on a cloth or a rope in your home, and see which plant fibre it is made from.",
   "A cook who soaks limp spinach or coriander in cold water for a while is putting turgor to work. The cells take up water, the vacuoles fill, and the leaves firm up again.",
   "Farmers who use drip irrigation give water in small amounts straight at the roots of the plant. This helps the plant to keep its leaves firm and wastes less water that would otherwise evaporate from the soil surface.",
-  "Scientists count the stomata on old leaves kept in museum collections, and on fossil leaves, to estimate how much carbon dioxide was in the air long ago. Plants made fewer pores when the air held more of the gas.",
+  "Scientists count the stomata on old leaves kept in museum collections, and on fossil leaves. This helps them estimate how much carbon dioxide was in the air long ago. Many plants made fewer pores when the air held more of the gas.",
   "Gardeners water a wilting plant in the early morning or evening, when the air is cooler. The plant loses less water in cool air, so the cells can refill and the leaves rise.",
   "Engineers have built a small model tree from a soft gel that pulls water up under tension, as a leaf does. They hope to use ideas from plants to design new ways to move liquids without a pump."
  ],

@@ -3,8 +3,8 @@
  "title": "Biodiversity: the variety of life, India's endangered animals, and the arguments about how to protect them",
  "level": 4,
  "summary": {
-  "text": "How many kinds of living beings did you eat today? Most children guess five or ten, and the true count is usually much higher. In this lesson you count the kinds of living beings who feed your home, and learn what biodiversity means and why India holds so much of it. You meet the tiger, the great Indian bustard and other endangered animals, and the reasons they are in trouble. Then you weigh the hardest arguments: fences or neighbours, which species to save first, and whom the saving is for.",
-  "art": "A banana leaf with a South Indian meal, each item joined by a thin line to a small drawing of the plant, animal or microbe it came from."
+  "text": "How many kinds of living beings did you eat today? Many children guess five or ten, and the true count is often much higher. In this lesson you count the kinds of living beings who feed you, and learn what biodiversity is and why India holds so much of it. You meet the tiger, the great Indian bustard and other endangered animals, and the reasons they are in trouble. Then you weigh the hardest arguments: fences or neighbours, which species to save first, and whom the saving is for.",
+  "art": "A banana leaf with a South Indian meal, each item joined by a thin line to a small drawing of the plant, animal or microbe who gave it."
  },
  "intro": {
   "hook": "Look at one plate of sambar and rice. How many different kinds of living beings are on it? Count before you read on.",
@@ -26,11 +26,11 @@
    "concept": "Biodiversity is the variety of living beings in a place",
    "status": "defined",
    "definition": "Biodiversity is the variety of life in a place: how many different kinds of living beings there are, and how different they are from each other.",
-   "description": "Stand under one big banyan tree. You will find the tree, and also ants, a squirrel, mynas, a spider, moss on the bark and fig wasps too small to notice. Each is a different kind of living being. A kind of living being is called a species. The banyan is one species and the myna is another. Biodiversity is the word for this variety. A place with many species has high biodiversity. A wheat field sprayed to remove everything but wheat has low biodiversity, even though the field holds lakhs of wheat plants. So biodiversity is about how many kinds there are. It is a different count from how many living beings there are.",
+   "description": "Stand under one big banyan tree. You will find the tree, and also ants, a squirrel, mynas, a spider, moss on the bark and fig wasps too small to notice. Each is a different kind of living being. A kind of living being is called a species. The banyan is one species and the myna is another. Biodiversity is the word for this variety. A place with many species has high biodiversity. A wheat field sprayed to remove everything but wheat has low biodiversity, even though the field holds lakhs of wheat plants. So biodiversity is about how many kinds there are. It is a different count from how many living beings there are. Science has no single agreed definition of life, so at the edges, such as viruses, people argue about what to count.",
    "examples": [
-    "A pond with 3 kinds of fish, 2 kinds of frogs, dragonflies, water snails, lotus and algae has more biodiversity than a fish-farm tank with 5,000 rohu.",
-    "The word is short for 'biological diversity'. By the usual account it was coined by Walter Rosen in 1985, for a meeting held in 1986, and made well known by a book that the biologist Edward O. Wilson edited in 1988.",
-    "A handful of forest soil can hold thousands of species of bacteria and fungi, far more kinds than the animals you can see in the whole forest."
+    "A pond with 3 kinds of fish, 2 kinds of frogs, dragonflies, water snails, lotus and algae has more biodiversity. A fish-farm tank with 5,000 rohu has less.",
+    "The word is short for 'biological diversity'. By the usual account, Walter Rosen coined it in 1985 for a meeting held in 1986. A book edited by the biologist Edward O. Wilson in 1988 made it well known.",
+    "A handful of forest soil can hold thousands of species of bacteria and fungi. That is far more kinds than the animals you can see in the whole forest."
    ],
    "perspectives": [],
    "one_view": "This is how the word is defined and used. What should be counted, and how, is where people differ, and the next cards show it.",
@@ -45,7 +45,7 @@
    "examples": [
     "India is reported to grow more than a thousand named varieties of mango.",
     "All dogs, from a street dog in Chennai to a Mudhol hound in Karnataka, are one species with great variety inside it.",
-    "Two forests with the same list of species can still differ: one may be a mix of old and young patches, and the other all one age."
+    "Two forests with the same list of species can still differ. One may be a mix of old and young patches, and the other all one age."
    ],
    "perspectives": [],
    "one_view": "The three levels are the standard way to describe biodiversity, used in the international agreement on it made in 1992. Some scientists add a fourth, the variety of jobs that species do.",
@@ -99,7 +99,7 @@
    "concept": "India is a megadiverse country",
    "status": "defined",
    "definition": "A megadiverse country is one of the 17 countries that together hold most of the world's species. India is one of them.",
-   "description": "In the late 1990s, a group of scientists led by Russell Mittermeier listed the 17 countries that hold the largest share of the world's species. They called them megadiverse, which means very rich in variety. India is on the list. India covers about 2.4 of every 100 parts of the world's land. Yet India holds about 7 or 8 of every 100 species recorded so far. India is also home to about 140 crore people. So in India, more than almost anywhere, a great many people and a great many other species live side by side.",
+   "description": "In the late 1990s, a group of scientists led by Russell Mittermeier listed the 17 countries that hold the largest share of the world's species. They called them megadiverse, which means very rich in variety. India is on the list. India covers about 2.4 of every 100 parts of the world's land. Yet India holds about 7 or 8 of every 100 species recorded so far. India is also home to about 1 in 6 of all the people in the world. So in India, more than almost anywhere, a great many people and a great many other species live side by side.",
    "examples": [
     "India is the only country where lions and tigers both live in the wild.",
     "India has about 1,300 recorded species of birds, more than one in ten of the world's bird species.",
@@ -114,7 +114,7 @@
    "concept": "Why do warm lands hold more kinds? India has many kinds of place, and scientists argue about the rest",
    "status": "debated",
    "definition": "Across the Earth, there are more species near the Equator and fewer towards the poles. Scientists have several rival explanations for this pattern.",
-   "description": "Part of India's richness is easy to explain. India has many different kinds of place: Himalayan snow, the Thar desert, wet forests in the Western Ghats and the North-east, long coasts, mangroves and coral islands. Each suits different species. But there is a wider pattern that is harder. All over the world, warm wet lands near the Equator hold many more species than cold lands. A patch of rainforest the size of two football fields can hold more kinds of trees than grow wild in a whole cold country. Scientists have noticed this for over two hundred years. They still do not agree on the cause.",
+   "description": "Part of India's richness is easy to explain. India has many different kinds of place. There are Himalayan snow, the Thar desert, wet forests in the Western Ghats and the North-east, long coasts, mangroves and coral islands. Each suits different species. But there is a wider pattern that is harder. All over the world, warm wet lands near the Equator hold many more species than cold lands. A patch of rainforest the size of two football fields can hold more kinds of trees than grow wild in a whole cold country. Scientists have noticed this for over two hundred years. They still do not agree on the cause.",
    "examples": [
     "India joined Asia after drifting north as an island for crores of years. So India has species from old southern lands, species that arrived from Asia and Africa, and species that arose here.",
     "The sea shows the same pattern: coral reefs in warm water hold far more species than cold seas.",
@@ -140,10 +140,10 @@
   {
    "concept": "Four biodiversity hotspots touch India",
    "status": "defined",
-   "definition": "A biodiversity hotspot is a region that has at least 1,500 kinds of plants found nowhere else, and has already lost at least 70 of every 100 parts of its natural cover.",
+   "definition": "A biodiversity hotspot is a region with two things. It has at least 1,500 kinds of plants found nowhere else. It has also lost at least 70 of every 100 parts of its natural cover.",
    "description": "In 1988 the British scientist Norman Myers asked where protection would save the most species. He marked regions that are very rich in species found nowhere else, and that have lost most of their forest. He called them hotspots. Today 36 are listed in the world. Four touch India. The Himalaya is one. The Western Ghats, together with Sri Lanka, is another. The North-east is part of the Indo-Burma hotspot. The Nicobar Islands are part of the Sundaland hotspot. A species found in one region and nowhere else is called endemic to that region. Notice that the word 'hotspot' carries bad news too: it means much has already been lost.",
    "examples": [
-    "The lion-tailed macaque and the Nilgiri tahr live only in the Western Ghats.",
+    "Many of the frogs, fishes and plants of the Western Ghats live nowhere else on Earth.",
     "The hoolock gibbon, India's only ape other than humans, lives in the forests of the North-east.",
     "The Nicobar megapode, a bird who buries eggs in a mound of warm soil and rotting leaves, lives only on the Nicobar Islands."
    ],
@@ -161,16 +161,16 @@
      "explanation": "India's open grasslands and scrub have long been marked on official maps as 'wasteland'. They are old natural places with their own species, such as the great Indian bustard and the Indian wolf, and no hotspot covers them."
     }
    ],
-   "art": "A map of India with four regions shaded: the Himalaya, the Western Ghats, the North-east and the Nicobar Islands, each with one animal drawn beside it.",
+   "art": "A map of India with four regions shaded: the Himalaya, the Western Ghats, the North-east and the Nicobar Islands, each region with one animal drawn beside it.",
    "context": "This card names the four hotspots that touch India and gives the criticism that hotspots leave out grasslands and deserts."
   },
   {
    "concept": "Each species does work that others depend on: what happened when India's vultures died",
    "status": "defined",
-   "definition": "The useful work that living beings do for each other and for a place, such as cleaning, pollinating and spreading seeds, is often called an ecosystem service.",
+   "definition": "Ecosystem service is a name for the useful work that living beings do for each other and for a place. Cleaning, pollinating and spreading seeds are examples.",
    "description": "Until the 1990s India had crores of vultures. They ate dead cattle within hours and left clean bones. Then vultures began to die very fast. Vibhu Prakash of the Bombay Natural History Society recorded the collapse at Keoladeo National Park in Rajasthan. In about fifteen years, more than 95 of every 100 vultures of three species were gone. In 2004 a team led by Lindsay Oaks found the cause in Pakistan. It was diclofenac, a pain medicine given to cattle. A vulture who ate from a treated carcass died of kidney failure. India banned the medicine for animals in 2006. By then carcasses lay rotting, and by many reports feral dogs had increased.",
    "examples": [
-    "A study published in 2024 by Eyal Frank and Anant Sudarshan estimated that the loss of vultures was followed by a large rise in human deaths in the affected districts, through dirtier water and more dogs carrying rabies. Other scientists are still checking how firm the figure is.",
+    "A study published in 2024 by Eyal Frank and Anant Sudarshan estimated that human deaths rose in the districts where vultures were lost. The authors point to dirtier water and a larger number of dogs carrying rabies. Other scientists are still checking how firm the figure is.",
     "The Parsi community, who by custom leave their dead for vultures, had to change an old practice in Mumbai.",
     "Vultures are now bred in centres such as Pinjore in Haryana and released. Their numbers remain a small part of what they were."
    ],
@@ -223,7 +223,7 @@
     },
     {
      "who": "Swaminathan himself, in his later writing",
-     "explanation": "He warned from the late 1960s that farming with only a few varieties and heavy use of chemicals could harm soil and water, and he called for an 'evergreen revolution' that keeps variety."
+     "explanation": "From the late 1960s he warned that farming with only a few varieties and heavy use of chemicals could harm soil and water. He called for an 'evergreen revolution' that keeps variety."
     }
    ],
    "art": "A field divided into strips of rice of different heights and colours, with flood water covering the short strips and the tall strip standing above it.",
@@ -233,7 +233,7 @@
    "concept": "Does more variety always make a place steadier? Scientists have argued about this for sixty years",
    "status": "debated",
    "definition": "The diversity-stability question asks whether a community with more species changes less from year to year and recovers faster from harm.",
-   "description": "It seems obvious that a forest with many species is steadier than a field of one crop. In 1958 the British scientist Charles Elton said so. Then in 1972 the physicist Robert May tested the idea with mathematics. In his sums, a community with more species and more links between them was more likely to fall apart. Scientists were startled. In the 1980s David Tilman set out hundreds of grass plots in Minnesota in the United States, with different numbers of species. A severe drought came in 1988. The plots with more species lost less growth. Yet inside those plots, single species swung up and down more. So the answer depends on what you measure.",
+   "description": "It seems obvious that a forest with many species is steadier than a field of one crop. In 1958 the British scientist Charles Elton said so. Then in 1972 the physicist Robert May tested the idea with mathematics. In his sums, a community with more species, joined by more links between them, was more likely to fall apart. Scientists were startled. In the 1980s David Tilman set out hundreds of grass plots in Minnesota in the United States, with different numbers of species. A severe drought came in 1988. The plots with more species lost less growth. Yet inside those plots, single species swung up and down more. So the answer depends on what you measure.",
    "examples": [
     "In Tilman's plots, the total green growth was steadier with more species, while the amount of any one species was less steady.",
     "A tea estate of one kind of bush can be steady for decades, as long as people weed, spray and prune. The steadiness comes from human work.",
@@ -250,7 +250,7 @@
     },
     {
      "who": "Robert May, 1972",
-     "explanation": "Nothing in mathematics makes a complex system steady simply because it is complex. If real forests are steady, it is because of the special way their links are arranged, and that arrangement is what should be studied."
+     "explanation": "Nothing in mathematics makes a complex system steady simply because it is complex. If real forests are steady, the cause is the special way their links are arranged. That arrangement is what should be studied."
     }
    ],
    "art": "Two see-saws: one balanced on a single block, one resting on many small blocks of different sizes, with a question mark over each.",
@@ -275,10 +275,10 @@
    "concept": "Endangered animals of India, and where each one lives",
    "status": "defined",
    "definition": "India has several hundred animal species listed as threatened. A few of the best known are given here with their homes.",
-   "description": "The tiger lives in forests from the Western Ghats to the Sundarbans. India holds more than 3,000, which is most of the wild tigers in the world. The Asiatic lion lives only in and around Gir in Gujarat, and numbers under a thousand. The great Indian bustard, a tall bird of open grassland, is down to about 150 or fewer, mostly in Rajasthan. The gharial, a fish-eating crocodile with a long thin snout, lives mainly in the Chambal river. The lion-tailed macaque and the Nilgiri tahr live only in the Western Ghats. The snow leopard and the red panda live in the Himalaya. The Ganges river dolphin, who is nearly blind and finds fish by sound, is India's national aquatic animal.",
+   "description": "The tiger lives in forests from the Western Ghats to the Sundarbans. India holds more than 3,000, which is most of the wild tigers in the world. The Asiatic lion lives only in and around Gir in Gujarat, and numbers under a thousand. The great Indian bustard, a tall bird of open grassland, is down to roughly 150 birds or fewer, mostly in Rajasthan. The gharial, a fish-eating crocodile with a long thin snout, lives mainly in the Chambal river. The lion-tailed macaque and the Nilgiri tahr live only in the Western Ghats. The snow leopard and the red panda live in the Himalaya. The Ganges river dolphin, who is nearly blind and finds fish by sound, is India's national aquatic animal.",
    "examples": [
     "Olive ridley turtles come ashore in lakhs on a few beaches in Odisha to lay eggs. They are listed as vulnerable.",
-    "Many threatened species are small and seldom noticed: the purple frog of Kerala, many freshwater fish of the Western Ghats, and trees such as red sanders in Andhra Pradesh.",
+    "Many threatened species are small and seldom noticed. They include the purple frog of Kerala, many freshwater fish of the Western Ghats, and trees such as red sanders in Andhra Pradesh.",
     "The great Indian bustard flies low and heavy and often does not see overhead power wires in time. This is now a main cause of death."
    ],
    "perspectives": [],
@@ -292,7 +292,7 @@
    "definition": "Habitat loss is the shrinking, breaking up or spoiling of the place a species needs to live. It is the leading cause of decline for most threatened species.",
    "description": "A habitat is the kind of place a species needs. When forest is cleared, grassland ploughed or a wetland filled, the species there have nowhere to go. A home can also be cut into pieces by roads and canals. Then animals cannot reach mates, food or water. Four other causes add to this. One is taking too many, by hunting or fishing. One is pollution, such as poison in water. One is an invasive species, which means a species brought from elsewhere who spreads and crowds out others. The last is the changing climate. Most of these come from many people needing land, food and energy. Often the people who clear a forest do not live anywhere near it.",
    "examples": [
-    "Lantana, a garden shrub brought to India from the Americas in the 1800s, now covers the floor of many forests, and deer and elephants find less to eat.",
+    "Lantana is a garden shrub brought to India from the Americas in the 1800s. It now covers the floor of many forests, and deer and elephants find less to eat.",
     "A tiger needs a large area with enough deer. A forest cut by a busy highway may hold fewer tigers than its size suggests.",
     "The diclofenac that killed vultures was pollution of an unusual kind: a medicine, used for a good reason, that reached a species nobody had thought of."
    ],
@@ -365,8 +365,8 @@
    "definition": "Community conservation is the care of forests, animals and waters by the people who live among them, through custom, belief and shared rules.",
    "description": "All over India there are patches of forest that villages have left uncut for generations, in the name of a deity or an ancestor. They are called sacred groves. In Kerala they are kavu, in Tamil Nadu kovil kaadu, in Karnataka devarakadu, in Maharashtra devrai, in Meghalaya law kyntang. There are many thousands. Some hold trees and frogs found nowhere nearby. The Bishnoi of Rajasthan have followed rules against cutting green trees and killing animals since about 1485 CE, when Guru Jambheshwar taught them. Bishnoi history tells that in 1730, Amrita Devi and 362 others died holding khejri trees to stop a king's men from felling them. The Apatani of Arunachal Pradesh grow rice and fish together in one flooded field and tend the forests above.",
    "examples": [
-    "In the Chipko movement of the 1970s in Uttarakhand, village women led by Gaura Devi stood between the trees and the axes. Chandi Prasad Bhatt and Sunderlal Bahuguna carried the movement's message across India.",
-    "In the 1970s and 1980s, teachers, scientists, poets such as Sugathakumari and a people's science group in Kerala stopped a dam that would have drowned the rainforest of Silent Valley. The valley became a national park.",
+    "In the 1970s, village women in Uttarakhand, led by Gaura Devi, stood between the trees and the axes. This was the Chipko movement. Chandi Prasad Bhatt and Sunderlal Bahuguna took its message across India.",
+    "In the 1970s and 1980s, a people's science group, teachers, scientists and poets such as Sugathakumari campaigned in Kerala. They stopped a dam that would have drowned the rainforest of Silent Valley. The valley became a national park.",
     "The scientists Madhav Gadgil and V. D. Vartak studied the sacred groves of the Western Ghats in the 1970s and showed how many rare species they held."
    ],
    "perspectives": [
@@ -497,15 +497,15 @@
  "agreed": [
   {
    "text": "Small, cut-off patches of forest lose species over time, even when nobody touches them.",
-   "evidence": "In a study begun in 1979 near Manaus in Brazil, led by Thomas Lovejoy, forest patches of different sizes were left standing while the land around was cleared. For decades scientists counted what remained. The small patches lost many birds, monkeys and insects, and their edges dried out. Studies of forest patches in the Anamalai hills of the Western Ghats report similar losses."
+   "evidence": "A study led by Thomas Lovejoy began in 1979 near Manaus in Brazil. Forest patches of different sizes were left standing while the land around was cleared. For decades scientists counted what remained. The small patches lost many birds, monkeys and insects, and their edges dried out. Studies of forest patches in the Anamalai hills of the Western Ghats report similar losses."
   },
   {
    "text": "Most food crops that make fruit or seed give more when wild insects visit their flowers.",
-   "evidence": "A study led by Alexandra-Maria Klein in 2007 reviewed the world's main crops and found that about three-quarters of them benefit from animal pollinators to some degree. Grains such as rice and wheat are pollinated by wind and do not."
+   "evidence": "In 2007 a study led by Alexandra-Maria Klein looked at the world's main crops. About three-quarters of them gain something from animal pollinators. Grains such as rice and wheat are pollinated by wind and do not."
   },
   {
    "text": "A species brought to a new land can spread out of control, because the beings who kept the numbers down were left behind.",
-   "evidence": "Water hyacinth from South America, lantana from tropical America and the African catfish have all spread widely in India. In each case the insects, diseases or hunters of the species' home region are missing here."
+   "evidence": "Water hyacinth from South America, lantana from tropical America and the African catfish have all spread widely in India. At home, insects, diseases and hunters kept them in check. Those are missing here."
   }
  ],
  "challenging": [
@@ -513,7 +513,7 @@
    "claim": "African cheetahs should be settled in India to replace the cheetahs India lost.",
    "who": "M. K. Ranjitsinh and Yadvendradev Jhala, who planned the project that began at Kuno in 2022",
    "for": "India's grasslands lost their fast hunter. Bringing cheetahs back draws attention and money to grasslands, which have been neglected. The African and the Asiatic cheetah are close relatives.",
-   "against": "Ullas Karanth, Ravi Chellam and others say that Kuno is too small and has too few open plains. The last Asiatic cheetahs, a few dozen in Iran, are a different population. Kuno had been prepared for Gir's lions, which the Supreme Court in 2013 ordered to be moved there, and they still wait. Several of the cheetahs brought in died in the first two years, while some cubs were born.",
+   "against": "Ullas Karanth, Ravi Chellam and others say that Kuno is too small and has too few open plains. The last Asiatic cheetahs, a small number in Iran, are a different population. Kuno had been prepared for Gir's lions, which the Supreme Court in 2013 ordered to be moved there, and they still wait. Several of the cheetahs brought in died in the first two years, while some cubs were born.",
    "status": "debated",
    "context": "This is a live argument among Indian wildlife scientists. It asks what 'bringing back' a species means."
   },
@@ -529,7 +529,7 @@
    "claim": "Invasive species should be removed, even when this means killing large numbers of animals.",
    "who": "Most conservation scientists, for example those who removed rats from islands to save nesting seabirds",
    "for": "Rats, cats and other arrivals have wiped out many island birds. Removing them has brought species back from the edge.",
-   "against": "A group of scientists who call their view 'compassionate conservation', among them Marc Bekoff and Arian Wallach, say that each animal's life counts and that killing one being to save another needs much stronger reasons than are usually given. A further group, including Mark Davis in 2011, argue that a species should be judged by what they do and not by where they came from.",
+   "against": "Marc Bekoff, Arian Wallach and others call their view 'compassionate conservation'. They say each animal's life counts. Killing one being to save another needs much stronger reasons than are usually given. Mark Davis and others, in 2011, argued that a species should be judged by what they do, not by where they came from.",
    "status": "debated",
    "context": "This asks whether a species or a single living being matters more, when the two cannot both be protected."
   },
@@ -554,7 +554,7 @@
    "hint": "List everyone who has something to lose: the family, the tigress, the deer, the city children who may never see a tiger. Then ask who is in the room when the decision is made."
   },
   {
-   "q": "If you could save either one kind of beautiful large animal or a hundred kinds of small insects, which would you choose, and what does your choice tell you about how you value life?",
+   "q": "You can save one kind of large, beautiful animal, or a hundred kinds of small insects. Which would you choose? What does your choice say about how you value life?",
    "kind": "big",
    "hint": "Try the question again after imagining you are a bird who eats those insects."
   },
@@ -566,7 +566,7 @@
   {
    "q": "Nobody knows how many species there are. How can people say that species are disappearing fast, if most were never counted?",
    "kind": "deep",
-   "hint": "Think about how you could estimate the number of sweets missing from a jar that you never counted, if you knew how much of the jar had been emptied."
+   "hint": "Think of a jar of sweets that you never counted. How could you estimate the number missing, if you knew how much of the jar had been emptied?"
   },
   {
    "q": "Clean energy from the Sun and wind slows the changing of the climate, which helps millions of species. The same wires kill the last great Indian bustards. How should people choose between two good things?",
@@ -632,7 +632,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For most of history, people in many lands held that no kind of living being could ever die out. It was believable. The world seemed too large, and old bones dug from the ground were thought to belong to animals still living somewhere far away. In 1796 the French scientist Georges Cuvier compared the bones of living elephants with huge bones found in Europe and America. They were different species, and such large animals could not be hiding unnoticed. He argued that whole species had vanished. Slowly his view won. In the 1800s Alfred Russel Wallace warned that people were destroying species faster than they could be studied. In 1982 Terry Erwin's count of tree-top beetles showed how many species might be unknown. In 1988 Norman Myers mapped the hotspots, and the word 'biodiversity' came into use. In India in the 1990s, Vibhu Prakash recorded the sudden loss of vultures, and people learnt that even a very common species can be lost within a few years.",
+  "story": "For most of history, people in many lands held that no kind of living being could ever die out. It was believable. The world seemed too large, and old bones dug from the ground were thought to belong to animals still living somewhere far away. In 1796 the French scientist Georges Cuvier compared the bones of living elephants with huge bones found in Europe and America. They were different species, and such large animals could not be hiding unnoticed. He argued that whole species had vanished. Slowly his view won. In the 1800s Alfred Russel Wallace warned that people were destroying species faster than they could be studied. In 1982 Terry Erwin's count of tree-top beetles showed how many species might be unknown. In 1988 Norman Myers mapped the hotspots, and the word 'biodiversity' came into use. In India in the 1990s, Vibhu Prakash recorded the sudden loss of vultures. People learnt that even a very common species can be lost within a few years.",
   "who": "Georges Cuvier, Alfred Russel Wallace, Terry Erwin, Norman Myers, Walter Rosen, Edward O. Wilson, Vibhu Prakash",
   "when": "1796 to the 1990s",
   "wrong_idea": "A kind of living being can never die out, and nature is too large for people to harm. It fitted what people saw, because in one lifetime most common animals stayed common."
@@ -640,9 +640,9 @@
  "roots": {
   "context": "You have counted the kinds of living beings who feed your home, and learnt how India's variety is protected. Now we ask where that variety is, and where you stand in it.",
   "deep_truth": {
-   "truth": "In the Kitchen Count you guessed how many kinds of living beings fed you today, and then you counted. Most families find more than twenty-five, and the count is always above the guess. Each kind grew in soil kept alive by many others, and many were pollinated by wild insects. Your body is built again every day from these many species. So the variety of life is the stuff you are made of, and you met it at lunch.",
+   "truth": "In the Kitchen Count you guessed how many kinds of living beings fed you today, and then you counted. Many families find more kinds than they guessed, often twenty or more in one day. Each kind grew in soil kept alive by many others, and many were pollinated by wild insects. Your body is built again every day from these many species. So the variety of life is the stuff you are made of, and you met it at lunch.",
    "habit": "We speak of 'nature' and 'wildlife' as things that are far away, in forests, and of ourselves as visitors or protectors standing outside. That habit hides how many species each of us lives on every day. The count shows them on the plate.",
-   "evidence": "The child's own count of species in one day's food, set beside the much lower guess made before counting. Curd alone adds bacteria, and idli or bread adds yeast."
+   "evidence": "The child's own count of species in one day's food, set beside the guess made before counting. Curd alone adds bacteria, and idli or bread adds yeast."
   },
   "three": {
    "who_am_i": "Your skin, bones and blood were built from rice, dal, greens, milk and many other species. The bacteria in your gut, who came with your food, help you digest it. So 'I' is a meeting place of many kinds of living beings, kept going by them every day.",
@@ -669,7 +669,7 @@
   ],
   "science": [
    {
-    "text": "Every animal, including every person, depends on other species for food, and most food crops depend on still other species for soil, pollination and protection from disease.",
+    "text": "Every animal, including every person, depends on other species for food. Most food crops depend on still other species for soil, pollination and protection from disease.",
     "status": "settled"
    },
    {
@@ -679,7 +679,7 @@
   ],
   "other_view": {
    "who": "Many economists and some conservation scientists, such as Peter Kareiva",
-   "view": "People are part of nature, but they are also able to replace much of what wild species do, with farms, machines and medicines. On this view nature is tougher than we fear, human well-being is the fair measure, and talk of oneness with all species does not help a poor family decide what to do with a field."
+   "view": "People are part of nature, but they can also replace much of what wild species do, with farms, machines and medicines. On this view nature is tougher than we fear. Human well-being is the fair measure. Talk of oneness with all species does not help a poor family decide what to do with a field."
   },
   "practice": {
    "title": "Thanking the plate",
@@ -929,7 +929,7 @@
    "term": "Hotspot",
    "meaning": "A region that has many species found nowhere else, and that has already lost most of its natural cover.",
    "example": "The Western Ghats are a biodiversity hotspot.",
-   "art": "A map of a hill range shaded red with a small animal drawn on it."
+   "art": "A map of a hill range shaded red with a small animal drawn on the hills."
   },
   {
    "term": "Endemic",
@@ -1043,7 +1043,7 @@
    "term": "Camera trap",
    "meaning": "A camera hidden on a tree that takes a picture when an animal walks past.",
    "example": "A camera trap catches the stripes of a tiger, and every tiger has a different pattern.",
-   "art": "A camera strapped to a tree with a tiger in front of it."
+   "art": "A camera strapped to a tree with a tiger in front."
   },
   {
    "term": "Sacred grove",
@@ -1212,8 +1212,8 @@
       "Plant seeds. Bring back one lost fruit tree, if that species is still alive in a nearby forest. Use this once for each species.",
       "Wildlife corridor. A seed-carrier from a nearby forest returns. Bring back one lost seed-carrier. Use this once for each species.",
       "Wildlife corridor. A seed-carrier from a nearby forest returns. Bring back one lost seed-carrier. Use this once for each species.",
-      "Community guard. Cancel the trouble card you have just drawn.",
-      "Community guard. Cancel the trouble card you have just drawn.",
+      "Community guard. Play it as soon as you draw a trouble card, and cancel that trouble card.",
+      "Community guard. Play it as soon as you draw a trouble card, and cancel that trouble card.",
       "Survey. Look at the next three trouble cards. Put them back in any order.",
       "Survey. Look at the next three trouble cards. Put them back in any order."
      ]
@@ -1241,11 +1241,11 @@
    "rules": [
     "This is a made-up forest with 6 species, and it is simpler than a real forest. Everyone plays on one team, and the aim is to keep as many species as possible through 12 troubles.",
     "Lay the 6 species cards in a ring. Shuffle the 12 trouble cards face down. Shuffle the 8 help cards, and deal 2 to each player. The rest stay face down in the middle. A game alone uses one player's hand of 2.",
-    "On your turn, first draw a trouble card and read it aloud. Do what it says. A lost species card is turned face down and put aside.",
+    "On your turn, first draw a trouble card and read it aloud. If you hold a Community guard, you may play it now to cancel the trouble. If not, do what the card says. A lost species card is turned face down and put aside.",
     "After every loss, check the ring. A species whose needs are no longer met is lost as well. Keep checking until no more are lost. A fig tree with no fig wasp is lost. A seed-carrier with no fruit tree is lost.",
-    "Then you may play one help card from your hand. If your hand has fewer than 2 cards, draw one from the middle if any are left.",
+    "Then you may play one help card from your hand, other than a Community guard. If your hand has fewer than 2 cards, draw one from the middle if any are left.",
     "A help card that brings back a species stands for plants or animals of that species that still live in a nearby forest. Each species can be brought back only once. If she is lost a second time, she is gone for ever, like an extinct species. Turn her card face down and slide it under the board.",
-    "If a trouble card or a help card names a species already lost, nothing happens. If a card makes the group choose, talk together and agree.",
+    "If a trouble card or a help card names a species already lost, nothing happens. A card that cancels the next trouble card does nothing if it is the last one. If a card makes the group choose, talk together and agree.",
     "Play in turns round the table until all 12 trouble cards are drawn. 12 turns share out evenly among 2, 3 or 4 players. If the help pile runs out, play on with the cards in hand.",
     "At the end, count the species still in the ring. 5 or 6 means the forest is rich and the web held. 3 or 4 means a forest with scars. 2 or fewer means the web has fallen. Play again and try to beat the score.",
     "If the group wins easily, play without the Survey cards. If the forest falls every time, start with 3 help cards each."
@@ -1405,7 +1405,7 @@
      "id": "s3",
      "mins": 7,
      "do": "Look at the kitchen shelf, the fridge and the tins for anything missed. Think of curd, idli batter, bread, pickle, jaggery, mushrooms, tamarind, coconut and tea. Add the kinds that were not on the list. Then sort the list into plants, animals, fungi and bacteria.",
-     "say": "Curd is made by bacteria. Idli batter and bread use yeast, which is a fungus. Where do they go on the list?",
+     "say": "Curd is made by bacteria. Idli batter has bacteria and some yeast, and bread has yeast. Yeast is a fungus. Where do they go on the list?",
      "kid": "Look at the shelf for anything missed. Then sort your list into plants, animals, fungi and bacteria.",
      "adult": false,
      "ask": [
@@ -1468,7 +1468,7 @@
    "context": "In this activity you make two balconies out of dry pulses and pick two plants from each without looking. You find that two places with the same number of kinds can be very different, depending on how evenly the kinds are spread.",
    "materials": [
     {
-     "item": "about 40 dry pulses or beans in 4 kinds, such as moong, chana, rajma and toor, or small coloured paper squares",
+     "item": "40 dry pulses in 4 kinds, such as moong, chana, rajma and toor: 22 of one kind, 6 of each other (or paper squares)",
      "qty": 1
     },
     {
@@ -1519,7 +1519,7 @@
     {
      "id": "a1s2",
      "mins": 9,
-     "do": "Ask the child to guess which balcony will give more pairs of different kinds. Then close the eyes, pick two pulses at once from Balcony A, open the eyes and tally the pair as same or different. Put them back, mix, and pick again. Do ten picks for A and ten for B.",
+     "do": "Ask the child to guess which balcony will give more pairs of different kinds. Then close the eyes and pick two pulses at once from Balcony A. Open the eyes and tally the pair as same or different. Put them back, mix, and pick again. Do ten picks for A and ten for B.",
      "say": "Close your eyes and pick two at once. Are they the same kind, or different? Do this ten times for each balcony.",
      "kid": "Guess which balcony will give more different pairs. Then pick ten pairs from each and tally.",
      "adult": false,
@@ -1554,7 +1554,7 @@
    "context": "In this activity you colour three paper strips to show when three fig trees are ripe. Having several trees gives fruit in every month. Then you remove one tree and find the gap.",
    "materials": [
     {
-     "item": "a long paper strip about 36 centimetres by 10 centimetres, or 3 strips of 36 centimetres by 3 centimetres",
+     "item": "3 paper strips, each about 24 centimetres by 3 centimetres, cut along the long side of a sheet",
      "qty": 3
     },
     {
@@ -1592,7 +1592,7 @@
     {
      "id": "a2s1",
      "mins": 6,
-     "do": "Cut three strips and divide each into 12 equal boxes with a ruler, 3 centimetres each. Write the months across the top of the first strip, starting with January. Line up the three strips one above another.",
+     "do": "Cut three strips and divide each into 12 equal boxes with a ruler, 2 centimetres each. Write the months across the top of the first strip, starting with January. Line up the three strips one above another.",
      "say": "A fig tree gives ripe fruit only for a few months. In a real forest, different fig trees fruit at different times. Let us make a model.",
      "kid": "Mark 12 boxes on each strip. Write the months on the top one.",
      "adult": false,
@@ -1691,18 +1691,18 @@
     {
      "id": "a3s2",
      "mins": 8,
-     "do": "Ask a neighbour, a shopkeeper or another grown-up who knows the area: what do you call this? Is it used for anything? Is there a story or a festival about it? Write what they say, and their name if they agree.",
+     "do": "Ask a neighbour, a shopkeeper or another grown-up who knows the area: what do you call this? Does she have a use? Is there a story or a festival about her? Write what they say, and their name if they agree.",
      "say": "Who near us knows the names of these plants and birds? What do they say they are used for?",
-     "kid": "Ask someone who knows. What is the name, and what do they use it for? Write their name down.",
+     "kid": "Ask someone who knows. What is the name, and what is she used for? Write their name down.",
      "adult": false,
      "parent": "Credit the person who tells you. Local knowledge is real knowledge, and the registers that villages keep are made this way. If nobody is near, use a book or a school teacher, and write down the book."
     },
     {
      "id": "a3s3",
      "mins": 6,
-     "do": "Make one register page for each being. Draw it, write the local name, the place, the use or story, and who told you. Keep the pages together as your register.",
+     "do": "Make one register page for each being. Draw her, write the local name, the place, the use or story, and who told you. Keep the pages together as your register.",
      "say": "Which of these names is new to you? Which being has more than one name?",
-     "kid": "Make a page for each being. Draw it and write its name, place and helper.",
+     "kid": "Make a page for each being. Draw her and write her name, place and helper.",
      "adult": false,
      "think": "If a forest lost one species, how would anyone remember what was there without a register?"
     }
@@ -1784,7 +1784,7 @@
      "say": "Which way leaves more for wild living beings? Which way is kinder to the farmer? Who decides?",
      "kid": "Which way is better for wild plants and animals? For farmers? Who should decide?",
      "adult": false,
-     "parent": "This is a live debate. Some scientists found that most species did better when farms were high-yield and land was left wild. Others say gentle farms let animals move between forests, and that high yields can lead people to clear more land. Both sides agree that the poor are not the main cause of loss.",
+     "parent": "This is a live debate. Some scientists found that most species did better when farms were high-yield and land was left wild. Others say gentle farms let animals move between forests, and that high yields can lead people to clear more land. This lesson does not blame poor farming families, who often have the least choice about how to farm.",
      "think": "Could there be a way between the two? What would it look like?"
     }
    ]
@@ -1793,7 +1793,7 @@
  "projects": [
   {
    "id": "p1",
-   "title": "Seven mornings at one spot: count the kinds and how many of each",
+   "title": "Five mornings at one spot, then two days to add up: count the kinds and how many of each",
    "days": 7,
    "mins": 90,
    "context": "In this project you watch one spot near your home for ten minutes on five mornings. You count the kinds of living beings and how many of each kind you see. On the last two days you work out how many kinds and how even they are.",
@@ -1875,7 +1875,7 @@
     {
      "id": "p1s1",
      "mins": 15,
-     "do": "Choose a spot that you can watch in any weather, such as a window, a balcony, a doorstep, a school ground or a lane. Sit still for ten minutes. Write each kind of living being you see or hear, and put a tally mark each time you see another one. Plants, ants, crows and pigeons all count. Use any name, such as 'small brown bird', if you do not know the real one. Do not pick or touch plants.",
+     "do": "Choose a spot you can watch in any weather. A window, a balcony, a doorstep, a school ground or a lane will do. Sit still for ten minutes. Write each kind of living being you see or hear, and put a tally mark each time you see another one. Plants, ants, crows and pigeons all count. Use any name, such as 'small brown bird', if you do not know the real one. Do not pick or touch plants.",
      "say": "Sit and watch for ten minutes. What kinds of living beings are here? How many of each?",
      "kid": "Pick a spot. Sit for ten minutes. Write each kind and put a mark for each one you see.",
      "adult": false,
@@ -1954,7 +1954,7 @@
    "problem": "Design a crossing for two animals, a walking deer and a tree-living macaque. Each must get across the road without meeting a vehicle. Stay within the budget. There is more than one good answer.",
    "constraints": [
     "Use only things you can find at home, such as card, paper, tape, string and a toy car.",
-    "The budget is 20 coins. An underpass costs 8 coins, a green bridge costs 12 coins, a rope bridge costs 4 coins, and a guide wall costs 2 coins each.",
+    "The budget is 20 coins. Use paper tokens or just write the numbers. An underpass costs 8 coins, a green bridge costs 12 coins, a rope bridge costs 4 coins, and a guide wall costs 2 coins each.",
     "The road must stay open to vehicles.",
     "Test the crossing with paper animals and a toy car. Write down what happened."
    ],
@@ -2041,7 +2041,7 @@
    ],
    "creative": [
     "Slope the road down into a shallow dip, so that animals can pass over the top of a covered road.",
-    "Put a row of shiny markers along the road edge so that birds and bats see where the road is.",
+    "Put reflectors and warning signs along the road edge so that drivers see where animals cross.",
     "Slow the vehicles with a speed bump and a painted sign at the crossing, and add a tunnel as well.",
     "Raise a stretch of the road on pillars so the forest floor continues underneath."
    ],
@@ -2079,7 +2079,7 @@
   },
   {
    "id": "b-pulses",
-   "item": "Four kinds of dry pulses or beans, about 10 of each",
+   "item": "Four kinds of dry pulses or beans, 22 of one kind and 6 of each of the others",
    "kind": "food",
    "why": "Used as counters for the two balconies. A small packet of each costs about Rs 20 to 50 if you do not have them.",
    "url": "any grocery shop",
@@ -2232,7 +2232,7 @@
     "A megadiverse country"
    ],
    "a": 0,
-   "why": "A hotspot is defined by both things together: many species found nowhere else, and a large loss of natural cover. A sanctuary is a protected area, and megadiverse is a word for whole countries.",
+   "why": "A hotspot needs both things together. It has many species found nowhere else, and it has lost most of its natural cover. A sanctuary is a protected area, and megadiverse is a word for whole countries.",
    "outcome": 2
   },
   {
@@ -2280,7 +2280,7 @@
     "The disease then spreads to every crop"
    ],
    "a": 0,
-   "why": "Different varieties have different genes, so a disease often harms some more than others. That is how variety protects a harvest. A district with only one variety would lose everything, as Irish potato farmers did.",
+   "why": "Different varieties have different genes, so a disease often harms some more than others. That is how variety protects a harvest. A district with only one variety would lose everything, as happened to Irish potato farmers in the 1840s.",
    "outcome": 4
   },
   {
@@ -2515,7 +2515,7 @@
     },
     {
      "t": "count",
-     "p": "A day's food had rice, toor dal, onion, tomato, coriander, curry leaf, mustard, turmeric and salt. How many kinds of living beings is that?",
+     "p": "A day's food had rice, toor dal, onion, tomato, coriander, curry leaf, mustard, turmeric and salt. How many kinds of living beings?",
      "a": "8",
      "why": "Salt is a mineral and not a living being. The other eight are all plants, so the count is 8.",
      "outcome": 1
@@ -2593,7 +2593,7 @@
     },
     {
      "t": "write",
-     "p": "One child counts birds for ten minutes once and sees 7 kinds. Another counts for ten minutes on five mornings and sees 12 kinds. Why might the numbers differ, and whose is closer to the truth?",
+     "p": "One child counts birds once: 7 kinds. Another counts on five mornings: 12 kinds. Whose number is nearer the truth, and why?",
      "lines": 3,
      "a": "The second child saw more because more counts find more kinds, since birds come and go. Her number is closer, though it may still be lower than the true number.",
      "why": "A strong answer says that one short count misses kinds, that more counts find more, and that no count is complete.",
@@ -2704,7 +2704,7 @@
     },
     {
      "t": "mcq",
-     "p": "A road cuts a forest. After some decades, scientists compare a small cut-off patch with a large patch of equal quality. What do they expect?",
+     "p": "Years after a road cuts a forest, scientists compare a small patch with an equally good large one. What do they expect?",
      "opts": [
       "Both patches have all their species",
       "The small patch has gained species",
@@ -2742,7 +2742,7 @@
     },
     {
      "t": "write",
-     "p": "A village leaves a grove uncut in the name of a deity. A scientist says the belief is not a scientific one. Is the grove protected? What should and should not the scientist conclude?",
+     "p": "Grove uncut in a deity's name: a scientist calls the belief unscientific. Is the grove protected? What may she conclude?",
      "lines": 3,
      "a": "The grove is protected whatever the reason. The scientist can check what species live there and whether the custom is holding. She should not conclude that the grove is worthless or that the custom does not work because it has a religious reason.",
      "why": "A strong answer separates the reason for the rule from its effect, which can be tested.",
@@ -2766,14 +2766,14 @@
    "items": [
     {
      "t": "mcq",
-     "p": "On 5 trees of one species, a scientist finds 40 beetle kinds on each. 10 of them live only on that tree species. The forest has 200 tree species. Which working guesses the beetle kinds that live on only one tree species?",
+     "p": "Each tree species hosts 40 beetle kinds, 10 found only on her. With 200 tree species, which sum estimates all one-tree kinds?",
      "opts": [
       "10 × 200 = 2,000",
       "40 × 200 = 8,000",
-      "40 ÷ 5 × 200 = 1,600"
+      "30 × 200 = 6,000"
      ],
      "a": 0,
-     "why": "The guess uses the 10 kinds found only on one tree species, times the number of tree species. Using all 40 kinds counts beetles who live on many trees, so they would be counted again and again.",
+     "why": "The guess uses the 10 kinds found only on one tree species, times the number of tree species. Using all 40 kinds, or the 30 shared ones, counts beetles who live on many trees again and again.",
      "outcome": 7
     },
     {
@@ -2789,15 +2789,15 @@
      "opts": [
       "A plot with more species lost less growth in a drought",
       "A one-crop field needs more weeding than a forest",
-      "A forest with many species fell apart when one link was cut, while a simple one stayed steady"
+      "A many-species forest collapsed when one link broke; a simple one held"
      ],
      "a": 2,
-     "why": "A finding against an idea must show the opposite of what the idea says. The first option does that. The second finding supports the idea. The third is about work by people, and says nothing about steadiness.",
+     "why": "A finding against an idea must show the opposite of what the idea says. The third option does that. The first supports the idea. The second is about work by people, and says nothing about steadiness.",
      "outcome": 6
     },
     {
      "t": "write",
-     "p": "Choose one argument: fences or neighbours, or sparing or sharing. Say what each side would need to count to prove its case, and one case where the other side might be right.",
+     "p": "Pick fences or neighbours, or sparing or sharing. What would each side count? Where might the other side be right?",
      "lines": 3,
      "a": "A good answer names the two sides and says what each would count, such as tigers and families, or birds and grain. It gives one place where the other side could be right. It admits the answer may differ from place to place.",
      "why": "A strong answer is fair to both sides and says what would settle it.",
@@ -2824,7 +2824,7 @@
        "Gone from one place only"
       ],
       [
-       "A frog found only on one hill, and not found anywhere after years of search",
+       "The dodo, a bird who lived only on one island, has no member left anywhere",
        "Extinct for ever"
       ]
      ],
@@ -2843,7 +2843,7 @@
     },
     {
      "t": "write",
-     "p": "What would count as evidence that the loss of vultures harmed people? Name two things you would measure and one thing that might fool you.",
+     "p": "What would show that losing vultures harmed people? Name two things to measure and one thing that might fool you.",
      "lines": 3,
      "a": "Two measurable things, such as the number of rotting carcasses and the number of rabies cases. Compare places with and without vultures. Something that might fool you is another change in the same years, such as a change in weather.",
      "why": "A strong answer chooses things that can be counted, compares places with and without vultures, and names a confusing cause.",
@@ -2851,7 +2851,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a graph with years across and number of birds up, for a population that loses a tenth each year from 1,000. Plot the first four years.",
+     "p": "Graph a bird population that loses a tenth each year from 1,000, with years across and birds up. Plot four years.",
      "a": "Four points at about 1,000, 900, 810 and 729, joined by a line that slopes down. The line should fall less steeply each year.",
      "why": "Each year loses a tenth of a smaller number, so the drop gets smaller.",
      "outcome": 3
@@ -2993,7 +2993,7 @@
   },
   {
    "j": "Why did the money plant win the balcony election?",
-   "a": "It got 17 votes out of 20, but the other plants said it was not an even contest."
+   "a": "She got 17 votes out of 20, but the other plants said it was not an even contest."
   },
   {
    "j": "What did the keystone say to the arch?",
@@ -3058,7 +3058,7 @@
   },
   {
    "text": "At a tea stall, ask what is in the tea: tea leaves, milk, sugar, maybe ginger or cardamom. Count the kinds of living beings that go into one cup.",
-   "art": "A glass of tea with small labels pointing to the plants and the animal it came from."
+   "art": "A glass of tea with small labels pointing to the plants and the animal who gave the milk."
   },
   {
    "text": "Look at the roadside for a shrub called lantana, with small clusters of orange and pink flowers. Notice how thickly it grows. Look, but do not touch or taste it. It came from the Americas and spreads over many Indian forests.",
@@ -3078,7 +3078,7 @@
   "Before a road, dam or mine is built in India, officials may ask for a study of the species in the area. Such a study lists the kinds of living beings and helps decide where the road should go.",
   "Wildlife scientists count tigers using camera traps, because every tiger has a different stripe pattern. The counts are used to judge whether protection is working.",
   "Engineers design raised roads and underpasses so that animals can cross under or over a highway. Cameras on these crossings record the animals that use them.",
-  "A village or town can write a People's Biodiversity Register of local species and knowledge. The register can help the community to share fairly in any benefit if a medicine is made from a local plant.",
+  "A village or town can keep a People's Biodiversity Register. It lists the local species and what people know of them. If a medicine is later made from a local plant, the register helps the community share the gain fairly.",
   "Some farmers and seed savers keep old rice varieties alive by growing each one every year, and they share seeds with other farmers. This keeps the old varieties adjusting to changing weather."
  ],
  "links": [],

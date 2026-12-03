@@ -75,7 +75,7 @@ Run a dry plastic comb through dry hair a few times, then hold it near tiny bits
 
 In 1897, in Cambridge in England, J. J. Thomson studied a glowing beam inside a glass tube with nearly all the air pumped out. He bent the beam with magnets and with charged plates. From the bending he worked out that the beam was made of particles with negative charge. Each was far lighter than a hydrogen atom, the lightest atom there is. He got the same particles whatever metal he used in the tube. So these particles were inside every kind of atom. The atom had a part, and the 'uncuttable' was cut.
 - e.g. It takes about 1,836 electrons to weigh as much as one hydrogen atom.
-- e.g. The charge on one electron was measured in about 1909 in Robert Millikan's laboratory in Chicago. His student Harvey Fletcher did much of the work and got little of the credit.
+- e.g. Robert Millikan's laboratory in Chicago measured the charge on one electron, from about 1909. His student Harvey Fletcher worked on it too. He was left off the first paper and got little credit.
 - e.g. The charge you move to a comb by rubbing it is made of electrons.
 ### Thomson's guess: the electrons sit in a soft ball of positive charge · *defined*
 **Definition:** A model is a picture or description that scientists build to explain what they have measured. It is kept while it fits the evidence and changed when it does not.
@@ -88,14 +88,14 @@ An atom as a whole has no charge. If there are negative electrons in it, there m
 ### The test: fire tiny fast particles at a very thin sheet of gold · *defined*
 **Definition:** To find out what you cannot see, send something at it and study how that something comes back.
 
-In 1909 in Manchester, Hans Geiger and a twenty-year-old student, Ernest Marsden, ran a test set by Ernest Rutherford. They aimed a narrow stream of tiny, fast, positive particles at gold foil far thinner than a hair. These particles came from a radioactive material kept in a lead box. A screen around the foil gave a tiny flash wherever a particle struck. If atoms were soft all through, as Thomson pictured, every particle should pass nearly straight through. Geiger and Marsden sat in the dark for hours and counted flashes.
+In 1909 in Manchester, Hans Geiger and a very young student, Ernest Marsden, ran a test set by Ernest Rutherford. They aimed a narrow stream of tiny, fast, positive particles at gold foil far thinner than a hair. These particles came from a radioactive material kept in a lead box. A screen around the foil gave a tiny flash wherever a particle struck. If atoms were soft all through, as Thomson pictured, every particle should pass nearly straight through. Geiger and Marsden sat in the dark for hours and counted flashes.
 - e.g. Throw a tennis ball at a hanging bedsheet and the ball pushes through with hardly a turn. That is what the plum pudding model predicted.
 - e.g. In the Hidden Shape test you roll marbles under a board and watch where they come out. You are doing what Geiger and Marsden did.
 - e.g. Radioactive materials are handled only in special laboratories, never at home.
 ### A few particles bounced straight back, so the atom has a tiny, heavy centre · *defined*
 **Definition:** The nucleus is the tiny, heavy, positively charged centre of an atom.
 
-Nearly all the particles went straight through the gold, as expected. But about one in every 8,000 came back towards the side it had come from. Rutherford said later that it was as surprising as firing a big gun at tissue paper and having the shell bounce back. A soft bun cannot turn a fast particle round. Only something very small, very heavy and positive could do it. In 1911 Rutherford gave the answer. Almost all of an atom's matter, and all its positive charge, is packed into a tiny centre. He called it the nucleus.
+Nearly all the particles went straight through the gold, as expected. But a very few came back towards the side they had come from. In their first careful count, about one in every 8,000 did. Rutherford said later that it was almost as surprising as firing a huge shell at tissue paper and having it come back at you. A soft bun cannot turn a fast particle round. Only something very small, very heavy and positive could do it. In 1911 Rutherford gave the answer. Almost all of an atom's matter, and all its positive charge, is packed into a tiny centre. He called it the nucleus.
 - e.g. Most particles missed the nucleus and sailed through. That showed the nucleus is a very small target.
 - e.g. The few that came back had run almost head-on into a nucleus. That showed it is heavy and repels positive particles strongly.
 ### How small the nucleus is, and how heavy · *defined*
@@ -159,7 +159,7 @@ If attraction pulls electrons towards the nucleus, why do they not all crowd int
 
 The nucleus is buried deep in the middle. When two atoms meet, only their outer electrons come near each other. So almost everything we notice about matter is the work of outer electrons: touch, colour, how things join, and electric current in a wire. Outer electrons can also be knocked off. An atom that has lost or gained electrons is called an ion. It is still the same element, because its protons have not changed.
 - e.g. When you rub a comb on hair, outer electrons move from one to the other. No nucleus is disturbed.
-- e.g. In 1920 Meghnad Saha, working in Calcutta, wrote an equation for how heat knocks electrons off atoms. It lets astronomers read a star's temperature from its light. In 1925 Cecilia Payne used it to show that stars are made mostly of hydrogen.
+- e.g. In 1920 the Bengali physicist Meghnad Saha wrote an equation for how heat knocks electrons off atoms. It lets astronomers read a star's temperature from its light. In 1925 Cecilia Payne used it to show that stars are made mostly of hydrogen.
 ### Some nuclei are unstable and change on their own: radioactivity · *defined*
 **Definition:** Radioactivity is the change of an unstable nucleus into a different nucleus, in which it throws out particles or rays.
 
@@ -171,7 +171,7 @@ Most nuclei last for ever, as far as anyone can tell. Some do not. A nucleus wit
 **Definition:** A half-life is the time in which half of the atoms of a radioactive kind have changed. Each kind has its own fixed half-life.
 
 A radioactive kind of atom changes at a steady rate that nothing ordinary can hurry or slow. Half of any amount changes in a fixed time, called the half-life. That makes a clock. A radioactive isotope of carbon has a half-life of about 5,730 years, and it is used to date things that were once alive. Doctors use other radioactive atoms to take pictures inside the body and to treat cancer. Power stations use the heat from splitting uranium nuclei to boil water and make electricity.
-- e.g. Charcoal from the old town dug up at Keeladi, near Madurai, was dated with carbon. In 2019 the Tamil Nadu archaeology department reported an age of about 2,600 years.
+- e.g. Charcoal from the old town dug up at Keeladi, near Madurai, was dated with carbon. In 2019 the Tamil Nadu archaeology department reported an age of about 2,600 years. Some archaeologists ask how far that one date can be applied to the whole site.
 - e.g. India has nuclear power stations at Kudankulam and Kalpakkam in Tamil Nadu and at Tarapur in Maharashtra, among other places.
 - e.g. The safety rule: a sign with three black blades on yellow means radioactive material. Never touch or go near anything that carries it, and tell a grown-up.
 - **Doctors, archaeologists and engineers who use radioactive atoms:** Used behind shielding, in measured amounts, by trained people, these atoms find illness early, date the past and make electricity without smoke.
@@ -220,7 +220,7 @@ Three times, people thought they had reached the smallest piece. The atom had pa
 ## Challenging perspectives
 - **The positive charge of an atom is spread evenly through the whole atom, with electrons dotted in it.** (J. J. Thomson, in 1904; *rejected*)  
   For: It explained why an atom has no overall charge, and it used only things that had been found.  
-  Against: In the gold foil test about one particle in 8,000 bounced back. A spread-out soft charge could never do that.
+  Against: In the early counts about one particle in 8,000 bounced back. A spread-out soft charge could never do that.
 - **Before it is measured, an electron in an atom has no definite place at all.** (Niels Bohr, Werner Heisenberg and most physicists who followed them; *debated*)  
   For: The equations that treat the electron as a spread-out cloud predict every measurement made so far. In the 1960s John Bell designed tests, and they have since been carried out. The results rule out many simple pictures in which the electron has a hidden exact place.  
   Against: Einstein thought this could not be the whole story. De Broglie and Bohm built a picture with real places and a guiding wave that gives the same predictions. The tests have not ruled that picture out.
@@ -740,7 +740,7 @@ Biju stopped walking. He looked at the wall of the lane, lit orange by the stree
 
 ## Applications
 - Hospitals use PET scans to see inside the body. The patient is given a tiny safe amount of a substance that gives off positrons. Each time a positron meets an electron, light flies out and a machine records where it came from.
-- Archaeologists date old charcoal and wood with radioactive carbon. It changes at a steady rate, so it works as a clock. In 2019 the Tamil Nadu archaeology department reported that charcoal at Keeladi, near Madurai, is about 2,600 years old.
+- Archaeologists date old charcoal and wood with radioactive carbon. It changes at a steady rate, so it works as a clock. In 2019 the Tamil Nadu archaeology department reported that charcoal at Keeladi, near Madurai, is about 2,600 years old. Some archaeologists ask how far that date reaches across the whole site.
 - Some of the electricity in Indian homes comes from nuclear power stations. They split heavy nuclei to make heat. Their waste stays harmful for a very long time, so it must be kept safe.
 - Astronomers read what stars are made of from their colours. Each element gives out and takes in its own exact colours, so a star's light carries a signature that shows its elements.
 - A photocopier uses electric charge. It puts a pattern of charge on a drum. Black powder sticks to the charged parts. The powder is then pressed on to the paper. It is the same effect as the comb and the paper.

@@ -230,7 +230,7 @@ It is tempting to think the solar system was made and then finished. It is quiet
 *What people believed before:* That the Earth is only some tens of millions of years old. It was believable because it came from a sound calculation of cooling. The calculation left out a source of heat that nobody then knew about.
 
 ## Challenging perspectives
-- **The planets were torn out of the Sun by a passing star.** (Thomas Chamberlin and Forest Moulton in 1905, and James Jeans in 1917; *rejected*)  
+- **The planets were torn out of the Sun by a passing star.** (Thomas Chamberlin and Forest Moulton in 1905, and James Jeans in the late 1910s; *rejected*)  
   For: In the early 1900s the spinning-cloud idea had a real problem. The Sun holds nearly all the matter but turns slowly, while the planets carry most of the turning motion. A passing star pulling out a streamer of gas seemed to explain that.  
   Against: Stars pass that close far too rarely. Hot gas pulled from the Sun would spread out and not gather into planets. Later work showed how a young star loses its spin to its disc and its outflow, which solved the old problem.
 - **The Moon formed from a ring of rock thrown out when a Mars-sized body struck the Earth.** (Robin Canup's computer models, and the 1970s papers of Hartmann, Davis, Cameron and Ward; *accepted*)  

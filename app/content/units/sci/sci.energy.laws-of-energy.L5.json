@@ -376,7 +376,7 @@
    "perspectives": [
     {
      "who": "James Clerk Maxwell, in 1867",
-     "explanation": "Maxwell wanted to show that the second law is a law of chance for crowds of molecules, and not an absolute rule. He did not think such a being could be built, and Lord Kelvin later gave it the name 'demon'."
+     "explanation": "Maxwell wanted to show that the second law is a law of chance for crowds of molecules, and not an absolute rule. He did not think such a being could be built, and Lord Kelvin was the first to print the name 'demon' for it."
     },
     {
      "who": "Leo Szilard in 1929, Rolf Landauer in 1961 and Charles Bennett in 1982",
@@ -488,7 +488,7 @@
   },
   {
    "text": "The faint glow that fills space is the most perfect heat glow ever measured, at 2.7 kelvin.",
-   "evidence": "In 1990 the COBE satellite measured the colours of the glow across the sky with great care. They matched a body at 2.725 kelvin almost exactly. It is heat left from the hot young universe, cooled as space expanded. Its temperature varies across the sky by only about one part in a hundred thousand."
+   "evidence": "In 1990 the COBE satellite measured the colours of the glow across the sky with great care. They matched a body at about 2.73 kelvin almost exactly, and later work gave 2.725 kelvin. It is heat left from the hot young universe, cooled as space expanded. Its temperature varies across the sky by only about one part in a hundred thousand."
   }
  ],
  "challenging": [
@@ -708,46 +708,10 @@
   "note": "Only the deep fields are written here. The experiments are described on paper and have not been tried, so results are hedged. The main investigation uses only coins and a tray with a lid or a covering plate, and its result depends on chance, so the child must shake many times and count. With 20 coins a family should not expect to see all heads at all, and that absence is the finding. Coins are small parts and must be kept away from children under five. No hands-on idea in this lesson uses a flame. Any idea that uses hot water uses bath-hot tap water with an adult, never boiling water. The story mentions a potter's kiln as part of her work and it is not an activity. The figures for engine efficiency and the count of light packets leaving the Earth are rounded and marked 'about'.",
   "main_investigation": "The Coin Shake Test. Put 2 coins heads up in a lidded tray, shake, and record if both are still heads. Repeat 20 times. Then do the same with 4 coins, 10 coins and 20 coins, guessing first how often all heads will come back. Compare the counts and work out why the neat arrangement returns less and less often.",
   "verify": [
-   "One joule is about the energy to lift 100 grams by one metre, and 100 kilocalories is about 4.2 lakh joules.",
-   "A petrol engine turns about 25 to 30 percent of its fuel energy into motion.",
-   "James Joule did the paddle-wheel experiments in Manchester in the 1840s.",
-   "Count Rumford's cannon-boring observations were in Munich in 1798.",
-   "Julius Robert Mayer was a ship's doctor who published on heat and work in 1842 after observations in the tropics.",
-   "Antoine Lavoisier supported the caloric theory.",
-   "The zeroth law was named in the 1930s.",
-   "Rudolf Clausius stated the second law in 1850 and introduced the word entropy in 1865.",
-   "Boltzmann's work on entropy and arrangements was in the 1870s, his formula is on his gravestone in Vienna, he died in 1906, and Mach and Ostwald doubted atoms.",
-   "Jean Perrin's experiments in about 1908 convinced scientists that atoms are real.",
-   "The counts: 10 coins have 1,024 arrangements of which 252 are five heads and five tails, 20 coins have about 10 lakh, and 100 coins have about a 1 followed by 30 zeros.",
-   "Frank Lambert argued in the early 2000s against describing entropy as disorder.",
-   "Sadi Carnot published in 1824. The ideal limit for 550 and 30 degrees Celsius is about 63 percent, and real coal stations reach about 35 to 40 percent.",
-   "The Nilgiri Mountain Railway still uses steam locomotives on part of its route.",
-   "Mohammed Bah Abba developed the pot-in-pot cooler in northern Nigeria in the 1990s.",
-   "Bhaskara II described a mercury wheel in about 1150 CE.",
-   "The Paris Royal Academy of Sciences stopped examining perpetual motion machines in 1775.",
-   "Schrödinger's 'What is Life?' was published in 1944. Ilya Prigogine won the Nobel Prize in Chemistry in 1977. Jeremy England's proposal dates from about 2013.",
-   "The Earth sends out about twenty infrared packets for each packet of sunlight it takes in.",
-   "Absolute zero is minus 273.15 degrees Celsius. Guillaume Amontons reasoned towards a lowest temperature in about 1700, and Kelvin proposed his scale in 1848.",
-   "The lowest recorded air temperature on Earth is about minus 89 degrees Celsius, in Antarctica.",
-   "Space between galaxies is at about 2.7 kelvin, and helium was first liquefied by Kamerlingh Onnes in 1908 at about 4 kelvin.",
-   "Walther Nernst stated the third law in the early 1900s.",
-   "Satyendra Nath Bose wrote to Einstein from Dhaka in 1924, and the Bose-Einstein condensate was made in 1995.",
-   "Liquid helium does not freeze at ordinary pressure.",
-   "Maxwell's demon dates from 1867 and was named by Kelvin. Szilard wrote in 1929, Landauer in 1961 and Bennett in 1982.",
-   "Loschmidt's objection was in 1876. Roger Penrose and Carlo Rovelli hold the views described.",
-   "Kelvin and Helmholtz wrote on the running down of the universe in the 1850s. Freeman Dyson's paper was in 1979. The speeding-up of the expansion was found in 1998.",
-   "The Sun has about five thousand million years of steady shining left.",
-   "Meghnad Saha's equation dates from 1920, and Cecilia Payne's thesis from 1925.",
-   "Jacob Bekenstein proposed black hole entropy in the early 1970s, and Hawking's result was in 1974.",
-   "Reports from about 250 years ago of ice made in shallow pans on clear nights in India.",
-   "The 2002 Canberra experiment that saw brief decreases of entropy for a tiny bead.",
-   "Max Rubner's dog calorimeter experiments in the 1890s, and Hans Driesch as a vitalist.",
-   "Sean Carroll has written that energy is not conserved in an expanding universe.",
-   "The teachings named in roots: the Bhagavad Gita on the real never ceasing to be, the Tattvartha Sutra on arising, passing away and staying, the Buddha's last words in the Pali account, and the Charvaka view.",
    "The shake-box coin counts: 2 coins give all heads about 1 time in 4, 4 coins 1 in 16, 10 coins 1 in 1,024 and 20 coins about 1 in 10 lakh. Shaking by hand may not be perfectly random, so the lesson hedges every count.",
    "Warm tap water for the mixing and cooling tests must be no hotter than about 45 degrees Celsius. A geyser can deliver hotter water, so a grown-up must check it with a thermometer first.",
    "The wet-cloth cooler and the clay-pot tests depend on dry air, and give small or no differences in the damp monsoon months.",
-   "In 2019 the kelvin was redefined by fixing the Boltzmann constant, and the COBE satellite measured the cosmic microwave glow at 2.725 kelvin in 1990, with differences across the sky of about one part in 100,000."
+   "Checked 2026-12-03: unverified after repeated searches, the Sun having about five thousand million years of steady shining left (the lesson says 'about' and 'expected'); the Earth sending out 'about twenty' infrared packets per sunlight packet (sources give about 20 to 22)."
   ],
   "flashcard_words": [
    "energy",

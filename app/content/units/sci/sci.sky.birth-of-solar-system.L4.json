@@ -452,7 +452,7 @@
  "challenging": [
   {
    "claim": "The planets were torn out of the Sun by a passing star.",
-   "who": "Thomas Chamberlin and Forest Moulton in 1905, and James Jeans in 1917",
+   "who": "Thomas Chamberlin and Forest Moulton in 1905, and James Jeans in the late 1910s",
    "for": "In the early 1900s the spinning-cloud idea had a real problem. The Sun holds nearly all the matter but turns slowly, while the planets carry most of the turning motion. A passing star pulling out a streamer of gas seemed to explain that.",
    "against": "Stars pass that close far too rarely. Hot gas pulled from the Sun would spread out and not gather into planets. Later work showed how a young star loses its spin to its disc and its outflow, which solved the old problem.",
    "status": "rejected",
@@ -684,6 +684,7 @@
   "note": "Deep fields only. No experiment was tried: every hands-on result is written from reasoning and hedged with 'should'. No flame, no Sun-gazing, no radioactive material. The Sun warning is given once where the Sun's birth is taught. The facts below were written from memory and each must be checked on the web before publishing. Routine parts were also not tried: the pump warmth, the crater widths and the rolling counts are written with 'should'.",
   "main_investigation": "The Greedy Clump: does a big sticky ball gather puffed rice faster than a small one? Make two balls of damp atta dough, one about the size of a marble and one about the size of a lemon. Spread a thin, even layer of puffed rice (pori) on a steel plate. First guess, with a reason, which ball will pick up more pieces in one roll across the plate, and whether the gap will grow or shrink over five rolls. Roll each ball once across a fresh layer, count the pieces stuck, and repeat five times, three sets, because one set can be a fluke. The big ball should pick up more on each roll and pull further ahead. Backup if pori does not stick: wet the dough a little more, or use rava and compare the size of the coated patch. What the test cannot show: real planetesimals gather by gravity as well as by touching, which makes the big ones win even faster. Small pieces are a choking risk for children under five. Throw the dough away afterwards.",
   "verify": [
+   "Checked 2026-12-03: unverified after repeated searches, George Darwin's fission idea in the late 1800s (text says only 'late 1800s'; no source found in two differently worded searches)",
    "Checked 2026-12-03: untested home effect, not a web fact: a hand pump's lower barrel warms after 30 fast strokes (written with 'should'; part of the warmth may be friction)"
   ],
   "flashcard_words": [

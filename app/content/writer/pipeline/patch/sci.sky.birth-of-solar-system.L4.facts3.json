@@ -1,0 +1,13 @@
+{
+ "unit": "sci.sky.birth-of-solar-system.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after repeated searches, George Darwin's fission idea in the late 1800s (text says only 'late 1800s'; no source found in two differently worded searches)",
+    "Checked 2026-12-03: untested home effect, not a web fact: a hand pump's lower barrel warms after 30 fast strokes (written with 'should'; part of the warmth may be friction)"
+   ]
+  }
+ ]
+}
