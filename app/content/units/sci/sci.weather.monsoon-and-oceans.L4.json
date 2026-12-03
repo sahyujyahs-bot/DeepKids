@@ -1,0 +1,744 @@
+{
+ "id": "sci.weather.monsoon-and-oceans.L4",
+ "title": "The monsoon and the oceans: how winds from the sea bring India's rain, and how much the oceans decide",
+ "level": 4,
+ "summary": {
+  "text": "In May the ground of India is dry and hot. A few weeks later the same sky pours rain for days. Where was all that water in May? In this lesson you test how land and water take in heat, and you follow a wind that crosses the Equator and brings about three-quarters of India's yearly rain. Then you ask how much the far oceans decide a good or a poor monsoon, and how well anyone can forecast one.",
+  "art": "A map of India and the Indian Ocean with a curved arrow of wind rising from south of the Equator, crossing the sea and reaching the Kerala coast under dark clouds."
+ },
+ "intro": {
+  "hook": "Wet one finger and hold it up near an open window. One side feels cooler. That is the side the wind comes from. Now think: in June, which side does the wind come from where you live? And in December?",
+  "text": "Over India the wind does something that winds in most countries do not do. It blows from the sea for about four months and then turns round and blows from the land. The wind from the sea carries water that it picked up far away, over an ocean. In this lesson you find out why the wind turns, where its water comes from, and why the rain is heavy in one town and light in the next. You also meet the fishers, farmers, sailors, poets and scientists who have watched this wind for more than two thousand years, and you see where their knowledge still runs out.",
+  "art": "A child at a window with one wet finger held up, and washing on a line outside blowing to one side."
+ },
+ "outcomes": [
+  "I can say what a monsoon is: a wind that reverses its direction with the seasons.",
+  "I can explain why land heats up and cools down faster than the sea, and how that difference moves air.",
+  "I can trace the summer wind from south of the Equator to India and say where its water comes from.",
+  "I can explain why the windward side of the Western Ghats is wet and the far side is dry.",
+  "I can tell the southwest monsoon from the northeast monsoon and say which parts of India each one waters.",
+  "I can say how El Niño and the Indian Ocean Dipole can change India's rain, and why they do not decide it fully.",
+  "I can explain what a monsoon forecast can and cannot tell a farmer or a fisher.",
+  "I can give more than one view on a question about the monsoon that scientists still argue about."
+ ],
+ "explanations": [
+  {
+   "concept": "A monsoon is a wind that blows one way for part of the year and the opposite way for the rest",
+   "status": "defined",
+   "definition": "A monsoon is a large wind system that reverses its direction with the seasons. Over India the wind blows from the southwest in summer and from the northeast in winter.",
+   "description": "In most places the wind changes from day to day. Over India and the seas around India, the wind also keeps a yearly timetable. From about June to September it blows from the sea towards the land, coming from the southwest. From about October to February it blows from the land towards the sea, coming from the northeast. The word monsoon comes from the Arabic word mausim, which means season. Sailors used the word for the wind. Today most people use it for the rain that the summer wind brings. So the word names a wind first and a rainy season second.",
+   "examples": [
+    "In Kerala the summer monsoon is called edavappathi, which means the middle of the Malayalam month of Edavam. The rains of October and November are called thulavarsham, the rain of the month of Thulam.",
+    "For centuries, sailing ships left Arabia and East Africa for India with the summer wind behind them. They sailed home when the wind turned in winter.",
+    "India is not the only place with a monsoon. West Africa, East Asia and northern Australia have monsoons too."
+   ],
+   "perspectives": [
+    {
+     "who": "Sailors of the Arabian Sea, for two thousand years or more",
+     "explanation": "To a sailor the monsoon is a wind and a timetable. A Greek guide for sailors, written in about the 1st century CE, credits a pilot named Hippalus with finding the open-sea route to India on this wind. Historians think Arab and Indian sailors knew the wind long before him."
+    },
+    {
+     "who": "The India Meteorological Department, the government's weather office",
+     "explanation": "For its records, the weather office counts the monsoon season as the four months from June to September. It measures the season by how much rain falls over the whole country in those months."
+    },
+    {
+     "who": "A farmer who grows ragi without a canal or a well",
+     "explanation": "To this farmer the monsoon is neither a wind nor a set of months. It is the first rain heavy enough to sow in, and the rain that follows it. If the wind blows and no rain falls on the field, the monsoon has not come."
+    }
+   ],
+   "art": "A map of India with a blue arrow from the southwest marked June to September and an orange arrow from the northeast marked October to February.",
+   "context": "This card says what the word monsoon means, so that the rest of the lesson can explain why the wind turns."
+  },
+  {
+   "concept": "Land heats up much faster than water, and cools down faster too",
+   "status": "defined",
+   "definition": "The same amount of heat raises the temperature of dry ground far more than the temperature of the same mass of water.",
+   "description": "Give one kilogram of dry sand and one kilogram of water the same heat. The temperature of the sand rises about five times as much. The sea has two more ways to stay cool. Sunlight goes many metres down into clear water, so the heat is spread through a deep layer. Waves stir that layer and carry the heat lower still. On land the Sun heats only the top of the soil. So by May the ground in central India can be hotter than 45 degrees Celsius, while the sea off Kochi stays at about 30. At night and in winter the land also loses its heat faster than the sea.",
+   "examples": [
+    "At noon on a beach, dry sand can be too hot for bare feet while the sea beside it feels cool. Both had the same sunshine since morning.",
+    "A steel tumbler of water and an empty steel tumbler stand in the same sunny window. The empty one gets hot to the touch much sooner.",
+    "After sunset the sand cools quickly, and by midnight the sea is the warmer of the two."
+   ],
+   "perspectives": [],
+   "one_view": "How much heat sand and water need has been measured many times, and scientists agree on it.",
+   "art": "Two bowls in sunshine, one of dry sand and one of water, each with a thermometer, the sand's reading much higher.",
+   "context": "This card gives the one fact that starts the monsoon: land and sea do not heat at the same rate."
+  },
+  {
+   "concept": "Hot land makes the air above it lighter, and heavier air flows in from the cooler sea",
+   "status": "defined",
+   "definition": "Air pressure is the push of the weight of the air above a place. Air flows from where the pressure is higher to where it is lower.",
+   "description": "The air above us has weight, and it presses on everything below. This push is called air pressure. When the ground gets very hot, it heats the air above it. Hot air spreads out, so the same space holds less air and the pressure falls. In May and June a wide region of low pressure forms over northwest India and Pakistan. Far to the south, over the cooler Indian Ocean near Mauritius, the pressure stays high. The difference between the two is small, only about 2 or 3 parts in 100. It is still enough to set air moving across a whole ocean, from the high pressure towards the low.",
+   "examples": [
+    "Open a full bag of puffed rice in a hill town and the bag seems tighter than at the coast. There is less air pressing on the bag from outside in the hills.",
+    "A weather map on the news in June shows a large letter L over Rajasthan. The L stands for low pressure.",
+    "Let go of a blown-up balloon and the air rushes out. Inside, the pressure was higher than outside."
+   ],
+   "perspectives": [],
+   "one_view": "Air pressure is measured every day at thousands of weather stations, and the flow from high to low pressure is agreed physics.",
+   "art": "A side view from the sea to the land: sinking air over a cool sea marked HIGH, rising air over hot land marked LOW, and an arrow of wind between them near the ground.",
+   "context": "This card explains why a difference in heat between land and sea turns into a wind."
+  },
+  {
+   "concept": "The summer wind starts south of the Equator and gathers water all the way to India",
+   "status": "defined",
+   "definition": "Evaporation is water turning into an invisible gas called water vapour. A wind that crosses a warm sea takes in water vapour for the whole journey.",
+   "description": "The air that reaches Kerala in June began its journey south of the Equator, in the Indian Ocean near Mauritius and Madagascar. It blows towards East Africa, crosses the Equator near the coast of Somalia, and then turns towards India. The trip is several thousand kilometres long and takes about a week. All the way, water evaporates from the warm sea into the moving air. You cannot see this water, because water vapour is a gas. Off Somalia the wind squeezes into a fast stream about one kilometre above the sea, called the Somali jet. The jet can blow at 50 kilometres per hour or more.",
+   "examples": [
+    "In Kochi in June, washing on a line can stay damp all day. The air arriving from the sea already holds so much water vapour that little more can evaporate into it.",
+    "A wet floor dries faster under a fan. Moving air carries the water vapour away, and a wind does the same over the sea.",
+    "J. Findlater, a weather scientist working in East Africa, described the Somali jet in 1969 from balloon and aircraft measurements."
+   ],
+   "perspectives": [],
+   "one_view": "The path of the wind has been tracked by ships, balloons, aircraft and satellites, and scientists agree on it.",
+   "art": "A map of the Indian Ocean with a long arrow from near Mauritius, curving past Somalia and across the Arabian Sea to Kerala, with small upward wisps of vapour joining it.",
+   "context": "This card answers the question from the summary: in May, India's rain was still water in an ocean thousands of kilometres away."
+  },
+  {
+   "concept": "The wind arrives from the southwest because the Earth is turning under it",
+   "status": "defined",
+   "definition": "The Earth's spin turns moving air to the right in the northern half of the world and to the left in the southern half. This is called the Coriolis effect.",
+   "description": "The Earth spins towards the east. Ground at the Equator goes round the biggest circle, at about 1,670 kilometres per hour. Ground at Mumbai goes round a smaller circle, at about 1,580 kilometres per hour. Air that crosses the Equator going north keeps much of its fast eastward speed. It moves over ground that is going east more slowly, so the air gets ahead of the ground. A wind that was heading north now heads northeast. We name a wind by where it comes from, so we call it a southwest wind. This picture is a simplified one. The full reason needs the maths of spinning things.",
+   "examples": [
+    "South of the Equator the same wind blows from the southeast. Once it has crossed the Equator, it swings round and comes from the southwest.",
+    "At Kochi the ground moves east at about 1,645 kilometres per hour, and at Delhi at about 1,465. The farther north the air goes, the more it gets ahead.",
+    "Draw a straight line on a paper plate while a friend slowly turns the plate. The line on the plate comes out curved, though your hand moved straight."
+   ],
+   "perspectives": [
+    {
+     "who": "George Hadley, an English lawyer who studied the winds, in 1735",
+     "explanation": "Hadley explained the steady winds of the tropics with this picture. Air moving towards or away from the Equator keeps its eastward speed while the ground below goes faster or slower."
+    },
+    {
+     "who": "Physicists since Gaspard-Gustave de Coriolis, who wrote the maths of spinning systems in 1835",
+     "explanation": "Hadley's picture gives the right direction, but it leaves something out. Air that moves due east or due west is turned too, and the simple picture cannot explain that. The full maths can."
+    }
+   ],
+   "art": "A globe seen from the side with three dots at the Equator, Mumbai and Delhi, each with an eastward arrow of a different length, and a wind arrow bending to the right as it goes north.",
+   "context": "This card explains why a wind pulled towards northwest India comes in from the southwest and does not blow straight north."
+  },
+  {
+   "concept": "When the wet wind climbs the Western Ghats, the air cools and drops its rain on one side",
+   "status": "defined",
+   "definition": "The windward side of a mountain faces the wind and gets the rain. The dry area on the far side is called a rain shadow.",
+   "description": "The Western Ghats stand like a wall along India's west coast. The wind from the sea cannot go through them, so the air climbs. Higher up there is less pressure, so the air spreads out, and air that spreads out gets colder. It cools by about 6 degrees Celsius for each kilometre it climbs. Cold air cannot hold as much water vapour, so the vapour turns into drops and falls as rain. By the time the air comes down the far side, it has lost much of its water. Places there get far less rain, though they are only a short drive from the wet side.",
+   "examples": [
+    "Mahabaleshwar, on top of the Ghats in Maharashtra, gets more than 5,000 millimetres of rain in a year. Pune, about 100 kilometres away on the far side, gets about 700.",
+    "Agumbe, in the Ghats of Karnataka, gets about 7,000 millimetres. Ballari, farther east in the same state, gets only about 500.",
+    "Breathe out onto a cold steel plate and tiny drops appear. The water vapour in your breath cooled and turned back into water."
+   ],
+   "perspectives": [],
+   "one_view": "Rain gauges on both sides of the Ghats have recorded this pattern for more than a hundred years.",
+   "art": "A side view of a mountain range with wet wind climbing the sea side under heavy rain, and thin dry air coming down over brown fields on the far side.",
+   "context": "This card shows why two towns close together can get very different amounts of rain from the same wind."
+  },
+  {
+   "concept": "The summer monsoon reaches India in two branches and takes about five weeks to cover the country",
+   "status": "defined",
+   "definition": "The southwest monsoon splits at the tip of India into an Arabian Sea branch and a Bay of Bengal branch.",
+   "description": "The southern tip of India divides the wind into two. The Arabian Sea branch hits Kerala first, on about 1 June, and moves up the west coast. It reaches Mumbai on about 10 June. The Bay of Bengal branch crosses the bay to the northeast of India. There the Himalayas block the way, so the wind turns west and moves up the plain of the Ganga. It reaches Delhi at about the end of June. The two branches cover the whole country by about 8 July. These dates are averages over many years. In some years the rains have reached Kerala in the middle of May, and in others in the middle of June.",
+   "examples": [
+    "Mawsynram and Cherrapunji, in the Khasi hills of Meghalaya, get about 11,000 millimetres of rain a year. The hills there form a funnel that faces the wind from the Bay of Bengal.",
+    "Western Rajasthan is the last to get the monsoon and the first to lose it, so it gets the least rain.",
+    "The monsoon starts to leave northwest India in September and moves back southwards over about six weeks."
+   ],
+   "perspectives": [],
+   "one_view": "The average dates come from more than a hundred years of rain records kept by the weather office.",
+   "art": "A map of India with curved lines showing the average date the monsoon reaches each place, from 1 June at Kerala to 8 July at western Rajasthan, and two arrows for the two branches.",
+   "context": "This card follows the summer wind across India and gives the dates on which it usually arrives."
+  },
+  {
+   "concept": "Monsoon rain comes in wet spells and dry breaks",
+   "status": "defined",
+   "definition": "An active spell is a run of days with widespread rain. A break is a run of days in the monsoon season when the rain stops over most of the country.",
+   "description": "The monsoon does not rain every day for four months. It rains heavily for a week or two, and then it may pause for some days. Much of the rain over central India comes from large spinning storms called lows. They form over the Bay of Bengal and move inland towards the northwest. During a break, the belt of rain shifts north to the foot of the Himalayas, and the centre of the country dries. A break of two or three weeks in July can wilt a crop, even in a year whose total rain turns out normal. So for a farmer, the timing of the rain can matter as much as the amount.",
+   "examples": [
+    "In an active spell, rivers in Odisha and Chhattisgarh can rise within days. In a break, the same sky is blue and hot.",
+    "A season usually has a few lows that grow into stronger storms called depressions. Each can water a path hundreds of kilometres wide."
+   ],
+   "perspectives": [
+    {
+     "who": "D. R. Sikka and Sulochana Gadgil, Indian weather scientists, in 1980",
+     "explanation": "They studied satellite pictures of clouds over India. They reported that belts of cloud form over the warm ocean near the Equator and move north over India every few weeks. A break comes between one belt and the next."
+    },
+    {
+     "who": "Forecasters at the India Meteorological Department today",
+     "explanation": "Forecasters can now often see a break coming one or two weeks ahead. Saying three or four weeks ahead when a break will start, and how long it will last, is still hard."
+    }
+   ],
+   "art": "A strip calendar of July with rainy days in blue and dry days in yellow, showing two wet spells with a long yellow gap between them.",
+   "context": "This card shows that the monsoon comes in bursts, and that the gaps between bursts matter to crops."
+  },
+  {
+   "concept": "In autumn the wind reverses, and the northeast monsoon waters Tamil Nadu",
+   "status": "defined",
+   "definition": "The northeast monsoon is the wind that blows from the land of Asia towards the sea from about October to December. It brings rain to the southeast coast of India.",
+   "description": "After September the Sun's rays fall more slanted on northern India, and the land cools quickly. The sea cools slowly and is now the warmer of the two. So the pressure pattern flips, and the wind blows from the northeast, from land to sea. This wind comes off dry land, so most of India gets clear skies. One part of the wind crosses the Bay of Bengal on its way. It picks up water vapour there and rains on the coast of Tamil Nadu, southern Andhra Pradesh and Sri Lanka. Tamil Nadu gets about half of its yearly rain in these three months. So the wettest months in Chennai are among the driest in Mumbai.",
+   "examples": [
+    "Chennai gets more than half of its yearly rain from October to December. Mumbai gets nearly all of its rain from June to September.",
+    "The big paddy season in the Kaveri delta of Tamil Nadu, called samba, grows through the northeast monsoon.",
+    "Delhi in November has dry air and clear skies under the same wind that is raining on Nagapattinam."
+   ],
+   "perspectives": [],
+   "one_view": "The reversal of the wind and the rain records of Tamil Nadu are measured facts that scientists agree on.",
+   "art": "A map of India in November with arrows from the northeast, dry and pale over the land, turning blue as they cross the Bay of Bengal and reach the Tamil Nadu coast.",
+   "context": "This card explains the second monsoon, which matters most to the southeast coast."
+  },
+  {
+   "concept": "Is the monsoon a giant sea breeze? Scientists give different answers",
+   "status": "debated",
+   "definition": "The oldest explanation says the monsoon is driven by land heating more than sea. Newer explanations add a belt of rain that follows the Sun, and the mountains of the Himalayas.",
+   "description": "The cards so far told the oldest explanation, in which hot land draws in sea air. It explains a lot, but it leaves puzzles. The land is hottest in May, yet the rain is heaviest in July and August, when clouds and wet soil have cooled the land. So some scientists start from a different place. Around the Equator there is a belt where winds from north and south meet, the air rises, and rain falls. This belt follows the Sun north in summer and south in winter. In their view the monsoon is this rain belt moving over India. Other scientists stress the part played by the high land of Tibet and the Himalayas.",
+   "examples": [
+    "In years when the monsoon is good, the land of India is cooler than in drought years, because of the cloud and rain. A plain sea breeze would be weaker over cooler land.",
+    "The rain belt near the Equator is seen from space as a line of tall clouds that circles the Earth."
+   ],
+   "perspectives": [
+    {
+     "who": "Edmond Halley, an English astronomer, in 1686",
+     "explanation": "Halley drew one of the first maps of the world's winds. He proposed that the Sun heats the land of Asia more than the ocean, so that air flows in from the sea in summer and out again in winter."
+    },
+    {
+     "who": "Sulochana Gadgil, of the Indian Institute of Science in Bengaluru, and scientists who agree with her",
+     "explanation": "She has argued that the monsoon is best understood as the rain belt of the tropics moving north over India with the seasons. In this view the heat of the land helps to pull the belt north, but it is not the engine."
+    },
+    {
+     "who": "Scientists who study the Tibetan Plateau, from the 1950s onwards",
+     "explanation": "The plateau stands about 4 to 5 kilometres high. In summer the Sun heats the plateau, and the plateau heats the air at a great height. For decades many scientists held that this high source of heat was what made the Asian monsoon so strong."
+    },
+    {
+     "who": "William Boos and Zhiming Kuang, of Harvard University, in 2010",
+     "explanation": "They ran computer experiments that removed the plateau and kept only the narrow wall of the Himalayas. The monsoon stayed nearly as strong. They proposed that the mountains matter mainly as a wall that keeps cold, dry air from the north out of India."
+    }
+   ],
+   "art": "Three small panels of the same map: one with hot land pulling sea air, one with a belt of clouds sliding north over India, and one with the Himalayas as a wall holding back cold air.",
+   "context": "This card shows that scientists still argue about what drives the monsoon, and gives each view."
+  },
+  {
+   "concept": "The ocean is the Earth's great store of heat",
+   "status": "defined",
+   "definition": "Because water needs so much heat to change its temperature, the top few metres of the ocean hold about as much heat as all the air above them.",
+   "description": "The air over the sea takes its heat and its water vapour from the water below. So the temperature of the sea surface decides a great deal about the rain. Tall rain clouds form easily over the tropical ocean only where the sea surface is warmer than about 28 degrees Celsius. The Bay of Bengal stays above this for most of the year. One reason is the fresh water poured in by rain and by rivers such as the Ganga, the Brahmaputra and the Godavari. Fresh water is lighter than salty water, so it floats on top as a thin layer. A thin layer heats quickly in the Sun, and that helps the bay to breed rain storms.",
+   "examples": [
+    "A bucket of water left in the sun stays cool for hours, while an iron gate nearby gets too hot to hold. Water takes in a lot of heat for a small rise in temperature.",
+    "Sulochana Gadgil, P. V. Joseph and N. V. Joshi reported the link between rain clouds and a sea surface warmer than about 28 degrees in 1984.",
+    "The Arabian Sea is saltier and, in summer, cooler along its western side. It breeds fewer storms than the Bay of Bengal."
+   ],
+   "perspectives": [],
+   "one_view": "The heat held by sea water and the temperatures of the two seas are measured by ships, buoys and satellites.",
+   "art": "A cut-away view of the Bay of Bengal with a thin, pale layer of fresh river water on top of darker salty water, the Sun heating the top layer and clouds growing above.",
+   "context": "This card explains why the temperature of the sea surface matters so much to the rain."
+  },
+  {
+   "concept": "The currents of the northern Indian Ocean turn round with the monsoon",
+   "status": "defined",
+   "definition": "An ocean current is a steady flow of sea water in one direction, like a river in the sea that has no banks.",
+   "description": "Wind drags on the sea surface and sets the water moving. In the Atlantic and Pacific Oceans the big currents flow the same way all year. The northern Indian Ocean is different. It is closed by the land of Asia on its north side, and its wind reverses twice a year. So its currents reverse too. In summer the Somali Current races north along the coast of Africa. It is among the fastest currents in any open ocean. In winter the same current flows south. The currents along both coasts of India also change direction with the seasons.",
+   "examples": [
+    "Sailors going from Arabia to India in summer had both the wind and the current behind them.",
+    "Scientists at the National Institute of Oceanography in Goa have mapped how the coastal currents of India reverse through the year.",
+    "A plastic bottle dropped in the sea off Kerala would drift one way in July and the other way in January."
+   ],
+   "perspectives": [],
+   "one_view": "The reversing currents have been measured by ships, drifting buoys and satellites, and no other view is held by scientists.",
+   "art": "Two small maps of the Arabian Sea and the Bay of Bengal, one for July and one for January, with current arrows pointing in opposite directions.",
+   "context": "This card shows that the monsoon wind moves the sea as well as the air."
+  },
+  {
+   "concept": "Monsoon winds bring cold, rich water to the surface, and the fish follow",
+   "status": "defined",
+   "definition": "Upwelling is the rising of cold, deep sea water to the surface when wind pushes the surface water away from a coast.",
+   "description": "In summer the wind pushes the surface water away from the coasts of Somalia and southwest India. Cold water rises from below to take its place. This deep water is rich in nutrients, which are the substances living beings need in order to grow. In the sunlit surface water, tiny drifting plants called phytoplankton use the nutrients and multiply. Small animals eat them, and fish such as the oil sardine and the mackerel come to feed. So the monsoon decides the catch as well as the crop. For about two months of the monsoon, large motor boats in India are not allowed to fish. The sea is rough then, and many fish are breeding.",
+   "examples": [
+    "After the first monsoon storms, calm muddy patches of sea appear near the shore around Alappuzha in Kerala. Fish and prawns gather there, and fishers call the event chakara.",
+    "From space, the sea off Kerala and Somalia looks greener in the monsoon months. The colour comes from the phytoplankton.",
+    "Kerala's catch of oil sardines has swung from very large to very small within a few years. Scientists at the Central Marine Fisheries Research Institute in Kochi link the swings to changes in the sea and also to how much is fished."
+   ],
+   "perspectives": [
+    {
+     "who": "Fishers of the Kerala coast",
+     "explanation": "Fishers read the colour and smell of the water, the direction of the current and the birds overhead. Many can tell from these signs where the sardines will be, and have names for each kind of sea."
+    },
+    {
+     "who": "Scientists at the Central Marine Fisheries Research Institute in Kochi",
+     "explanation": "They measure the temperature, the oxygen and the phytoplankton in the water, and count the landed fish. Their records show that the sardines do badly in years when upwelling is weak or the water is unusually warm."
+    }
+   ],
+   "art": "A cut-away view of the sea beside a coast: wind pushing surface water away, cold deep water rising, green specks of phytoplankton near the top and a shoal of sardines feeding among them.",
+   "context": "This card connects the monsoon wind to the living beings of the sea and to the people who fish."
+  },
+  {
+   "concept": "El Niño: when the Pacific Ocean heats up, India's monsoon is often weaker",
+   "status": "defined",
+   "definition": "El Niño is an unusual heating of the surface of the Pacific Ocean near the Equator, which comes every 2 to 7 years and changes the weather in many countries.",
+   "description": "In most years, steady winds push the warm surface water of the Pacific westwards, towards Indonesia. Air rises over that warm water and rain falls there. In an El Niño year those winds weaken. The warm water spreads back east, towards Peru, and the rising air and the rain move with it. Air must come down somewhere else, and more of it sinks over Indonesia and India. Sinking air gives little rain. Most of India's worst droughts of the last hundred years came in El Niño years. But not every El Niño brings a drought. In 1997 the Pacific had one of its strongest El Niños on record, and India's rain was close to normal.",
+   "examples": [
+    "In 2002 and 2009 there was an El Niño, and India's monsoon rain was about one-fifth below average.",
+    "The opposite of El Niño is La Niña, when the eastern Pacific is cooler than usual. La Niña years usually bring India good rain.",
+    "The same El Niño that dries India can bring floods to Peru."
+   ],
+   "perspectives": [
+    {
+     "who": "Fishers of Peru, who gave El Niño its name",
+     "explanation": "They noticed that in some years a warm current arrived around Christmas and the fish left. They called it El Niño, the Child, after the Christ child. For them it was a matter of the sea and the catch."
+    },
+    {
+     "who": "Gilbert Walker, head of India's weather observatories from 1904",
+     "explanation": "Walker searched the world's weather records for something that could forecast the monsoon. He found that air pressure over the Pacific and over the Indian Ocean rise and fall like a see-saw. He did not know about the ocean's part in it."
+    },
+    {
+     "who": "K. Krishna Kumar, Balaji Rajagopalan and colleagues, in 2006",
+     "explanation": "They asked why some El Niños dry India and others do not. They reported that the monsoon fails mostly when the heating is strongest in the middle of the Pacific, and less often when it is strongest near Peru."
+    }
+   ],
+   "art": "Two side views of the Pacific Ocean: a normal year with warm water and rain clouds near Indonesia, and an El Niño year with the warm water and clouds moved east and dry sinking air over India.",
+   "context": "This card shows how an ocean on the far side of the world can change the rain over India."
+  },
+  {
+   "concept": "The Indian Ocean has its own see-saw, called the Indian Ocean Dipole",
+   "status": "defined",
+   "definition": "The Indian Ocean Dipole is a pattern in which the western Indian Ocean becomes warmer than usual while the eastern part becomes cooler, or the other way round.",
+   "description": "In some years the sea near East Africa is warmer than usual, and the sea near Sumatra in Indonesia is cooler. Scientists call this a positive dipole. More air rises over the warm western water, and more wet wind tends to flow towards India. So a positive dipole often helps India's monsoon. In a negative dipole the pattern is the other way round, and it tends to hurt. The dipole may explain why 1997 did not bring a drought. That year the Indian Ocean had a strong positive dipole at the same time as the Pacific had its El Niño. In 2019 another strong positive dipole came with very heavy rain late in the season.",
+   "examples": [
+    "The word dipole means two poles, or two ends. Here the two ends are the two sides of the ocean.",
+    "A dipole usually grows from about June and fades by the end of the year."
+   ],
+   "perspectives": [
+    {
+     "who": "N. H. Saji, B. N. Goswami, P. N. Vinayachandran and Toshio Yamagata, in 1999",
+     "explanation": "This team, three of them from India, reported the dipole in the science journal Nature. A team led by Peter Webster in the United States reported the same pattern in the same year. Both held that the Indian Ocean makes this pattern by itself."
+    },
+    {
+     "who": "Karumuri Ashok and colleagues, in 2001",
+     "explanation": "They reported that a positive dipole can cancel much of the harm an El Niño does to India's rain. This would explain why the two are best watched together."
+    },
+    {
+     "who": "Scientists who doubt that the dipole stands alone",
+     "explanation": "Dipoles often come in the same years as El Niño. So some scientists, among them Dietmar Dommenget and Mojib Latif in 2002, have asked if the dipole is partly an effect of the Pacific and not a separate pattern."
+    }
+   ],
+   "art": "A map of the Indian Ocean with the water near Africa shaded red, the water near Sumatra shaded blue, and an arrow of moist wind bending towards India.",
+   "context": "This card shows that the ocean right beside India has a pattern of its own that can help or hurt the monsoon."
+  },
+  {
+   "concept": "Forecasting the monsoon months ahead is hard, and scientists argue about how to do it",
+   "status": "debated",
+   "definition": "A long-range forecast is a statement, made weeks or months ahead, of how likely the season's rain is to be below, near or above average.",
+   "description": "Each April the weather office forecasts the rain for June to September. The forecast is given as a part of the long-term average, which is about 87 centimetres. Rain between 96 and 104 parts in 100 of that average is called normal. The forecast also states its likely error, about 4 or 5 parts in 100 either way. It is a statement of chances and makes no promise. In 2002 and 2009 the rains fell about one-fifth short, and the forecasts had not warned of it. There are two ways to forecast. One looks for patterns in past years. The other uses a computer model, which works out the air and the oceans from the laws of physics.",
+   "examples": [
+    "A forecast of normal rain for all of India cannot tell a farmer in Latur what week to sow.",
+    "The weather office now also gives forecasts for the next four weeks, which farmers can use more directly.",
+    "Skymet, a private weather company in Noida, issues its own monsoon forecast, and in some years the two forecasts differ."
+   ],
+   "perspectives": [
+    {
+     "who": "Forecasters who use patterns from past years, from Henry Blanford in the 1880s to Vasant Gowariker's team in 1988",
+     "explanation": "Blanford used the snow on the Himalayas. Gowariker's team used 16 signs, such as the temperature of the Pacific. This way is quick and worked in many years. Its weakness is that a link which held for fifty years can fade."
+    },
+    {
+     "who": "Scientists of India's Monsoon Mission, which began in 2012",
+     "explanation": "They hold that only a computer model built on physics can cope with a changing climate, because old patterns may no longer hold. The mission was set up to build and improve such models for India."
+    },
+    {
+     "who": "Sulochana Gadgil and colleagues, who studied the failed forecasts",
+     "explanation": "They pointed out that in 2002 neither kind of forecast, in India or abroad, saw the drought coming. They argued that the models still could not copy the monsoon's clouds well, and that forecasters should say so plainly."
+    }
+   ],
+   "art": "A bar showing 87 centimetres as the average, with a green band marked normal from 96 to 104 parts in 100 and two red marks below it for 2002 and 2009.",
+   "context": "This card says what a monsoon forecast is, how it has gone wrong, and why scientists disagree about the best method."
+  },
+  {
+   "concept": "A normal monsoon for all of India can hide a flood in one place and a drought in another",
+   "status": "defined",
+   "definition": "An average is one number that stands for many. It can stay the same while the separate numbers behind it are far apart.",
+   "description": "The all-India rain figure is an average over a very large country and four months. Suppose one district gets double its usual rain and another gets none. The average of the two is exactly normal, and yet neither place had a normal year. The same is true in time. Half a season's rain can fall in one week and run off to the sea. In 2018 India as a whole had less rain than average. In the same year, in August, Kerala had its worst floods in about a hundred years. So a flood and a drought can both happen in one monsoon, and nobody caused either. During a flood, follow the local warnings, and call 112 if someone is in danger.",
+   "examples": [
+    "Two children have 10 laddus and 0 laddus. The average is 5 each, but one child is hungry.",
+    "A city can get a month's rain in one afternoon and still end the season short of water, because most of it ran off down the drains.",
+    "The weather office gives district warnings in colours. Red is the most serious and means take action."
+   ],
+   "perspectives": [],
+   "one_view": "This is a fact about averages, and the rain records of 2018 are measured.",
+   "art": "A map of India coloured normal overall, with a magnifying glass showing one district deep blue with flood and a neighbouring one brown and cracked.",
+   "context": "This card shows why one number for the whole country cannot tell the story of a monsoon."
+  },
+  {
+   "concept": "Farmers plan the year around a rain they cannot be sure of",
+   "status": "defined",
+   "definition": "Kharif crops are the crops sown with the summer rains, such as rice, ragi, jowar, bajra, cotton and groundnut. Rain-fed land is farmland with no canal or well, which depends on the rain alone.",
+   "description": "About half of India's farmland is rain-fed. A farmer there must decide when to sow. If the seed goes in at the first shower and a break follows, the seedlings die and the seed is lost. If the farmer waits too long, the growing season is cut short. People have long eased this risk by storing the rain. In Tamil Nadu, chains of tanks called eris catch the run-off, and each tank spills into the next. Many are more than a thousand years old. Farmers also spread the risk by choosing crops. Millets such as ragi and bajra can ripen on much less water than rice or sugarcane.",
+   "examples": [
+    "A paddy farmer in the Kaveri delta of Tamil Nadu depends on summer rain that falls far away, in the hills of Kodagu in Karnataka, where the river begins.",
+    "In Rajasthan, small earth dams called johads hold the monsoon run-off so that it soaks down and refills the wells.",
+    "The weather office sends many farmers a message twice a week, with the forecast for the next five days for their own district."
+   ],
+   "perspectives": [
+    {
+     "who": "A farmer with rain-fed land in Marathwada, Maharashtra",
+     "explanation": "This farmer needs to know the date of the first lasting rain and the length of the first break. A forecast of the season's total is of little use, because the seed is sown only once or twice."
+    },
+    {
+     "who": "A farmer with a canal in the Krishna delta of Andhra Pradesh",
+     "explanation": "This farmer worries less about the rain overhead and more about the level of the dams upstream. What matters is the rain that fell hundreds of kilometres away, weeks before."
+    }
+   ],
+   "art": "A chain of three tanks on a gentle slope in Tamil Nadu, each spilling into the next, with green paddy below the lowest tank.",
+   "context": "This card shows what the monsoon's uncertainty means for people who grow food, and what they have built to live with it."
+  },
+  {
+   "concept": "People in India have recorded and forecast the rains for more than two thousand years",
+   "status": "debated",
+   "definition": "Traditional knowledge is what a community has learned by watching for many generations and handed down in sayings, poems and practice.",
+   "description": "Long before weather offices, people in India measured the rain and looked for signs of its coming. The Arthashastra, a book on running a kingdom that is roughly two thousand years old, describes a rain gauge. It says how much rain different regions get, and that sowing should follow the rain. In the 6th century CE, Varahamihira of Ujjain wrote chapters on clouds and rain in his Brihat Samhita. He listed signs in the winter sky that were said to foretell rain months later. Farmers still pass on sayings about winds, clouds, birds and ants. How well these signs work is argued about. Some have been tested against rain records, and the results are mixed.",
+   "examples": [
+    "Some old Tamil poems of the Sangam age, about two thousand years ago, describe clouds that drink from the sea and climb to pour their rain on the hills.",
+    "In Kalidasa's Sanskrit poem Meghaduta, of about the 4th or 5th century CE, a lonely man asks a rain cloud to carry a message north across India at the start of the rains.",
+    "Sayings credited to Ghagh in north India and to Bhadli in Gujarat and Rajasthan tell farmers which winds and clouds mean rain."
+   ],
+   "perspectives": [
+    {
+     "who": "Farmers who follow the traditional almanac and local signs",
+     "explanation": "Many farmers time their sowing by the star calendar and by signs they trust, such as the first call of a certain bird. They point out that these signs are local and free, and have been checked by many generations of their own community."
+    },
+    {
+     "who": "Researchers at the agricultural university in Junagadh, Gujarat, from the 1990s",
+     "explanation": "They collected forecasts made by farmers from traditional signs and compared them with the rain that came. Some signs did better than chance and others did not. They proposed that the useful ones be studied further."
+    },
+    {
+     "who": "Weather scientists who study the oceans",
+     "explanation": "They hold that a sign in the local sky may tell something about the next few days. The season's total depends on oceans thousands of kilometres away, which no local sign can show."
+    }
+   ],
+   "art": "An old stone bowl used as a rain gauge beside a palm-leaf manuscript, and a farmer looking up at a line of clouds.",
+   "context": "This card shows that watching and measuring the monsoon is very old in India, and asks fairly how well the old signs work."
+  },
+  {
+   "concept": "Many living beings time their lives by the monsoon",
+   "status": "defined",
+   "definition": "Many animals and plants sense the first rains and the monsoon winds, and they start to breed, travel or grow at that time.",
+   "description": "People are not the only ones waiting for the rain. Male Indian bullfrogs turn bright yellow and start calling when the first heavy showers fill the pools. The purple frog of the Western Ghats lives underground for nearly the whole year. These frogs come up for only a few days at the start of the monsoon to breed. Scientists described them only in 2003. A dragonfly called the globe skimmer appears in great numbers with the monsoon. These dragonflies lay their eggs in rain pools, and their young grow up in a few weeks, before the pools dry. In the dry forests, teak and many other trees open new leaves when the rain arrives.",
+   "examples": [
+    "After the first rains, winged termites leave their nests in clouds to start new colonies. Birds, lizards and frogs gather to eat them.",
+    "S. D. Biju of India and Franky Bossuyt of Belgium described the purple frog in 2003. People living in the Ghats had known these frogs long before.",
+    "Phytoplankton in the Arabian Sea multiply when the monsoon wind brings up nutrients."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Anderson, a biologist in the Maldives, in 2009",
+     "explanation": "He recorded globe skimmers arriving in the Maldives each year, where there is almost no fresh water for them to breed in. He proposed that they cross the ocean between India and East Africa on high winds, following the rains. Later chemical studies of their wings support long journeys."
+    },
+    {
+     "who": "Many farmers in north and central India",
+     "explanation": "They take the arrival of the pied cuckoo as a sign that the rains are near. Bird scientists agree that many of these cuckoos fly in from Africa at about the time the monsoon starts. How well their arrival forecasts the rain has not been tested enough to say."
+    }
+   ],
+   "art": "A rain pool at the edge of a forest with a bright yellow bullfrog calling, globe skimmer dragonflies above the water and a teak tree in new leaf.",
+   "context": "This card shows that the monsoon sets the calendar for frogs, dragonflies and trees as well as for people."
+  },
+  {
+   "concept": "The monsoon is changing, and scientists are not sure how it will go on",
+   "status": "debated",
+   "definition": "As the air and the oceans get hotter, the amount and the pattern of monsoon rain are changing. Scientists agree on some of the changes and argue about others.",
+   "description": "The Indian Ocean has become about 1 degree Celsius hotter over the last hundred years. Hotter air can hold more water vapour, about 7 parts in 100 more for each degree. So when it does rain, it can rain harder. Records for central India show that days of very heavy rain have become more common since 1950. The season's total is less clear. It fell a little in the second half of the last century and has picked up somewhat since. Most computer models suggest more rain in a hotter world, with bigger swings between wet and dry spells. The models do not agree well on which regions will gain and which will lose.",
+   "examples": [
+    "A sponge that holds more water can also drop more water when it is squeezed. Hotter air behaves in a similar way.",
+    "A day with more than 150 millimetres of rain can flood a city whose drains were built for less."
+   ],
+   "perspectives": [
+    {
+     "who": "Roxy Mathew Koll and colleagues at the Indian Institute of Tropical Meteorology in Pune, in 2017",
+     "explanation": "They reported that widespread very heavy rain events over central India had become about three times as common between 1950 and 2015. They linked this to more moisture arriving from a hotter Arabian Sea."
+    },
+    {
+     "who": "Veerabhadran Ramanathan, a climate scientist born in Tamil Nadu, and colleagues, in 2005",
+     "explanation": "They proposed that haze from smoke and dust over South Asia dims the sunlight that reaches the ground and the sea. Less sunlight means less evaporation and a smaller difference in heat, and this may have weakened the monsoon for some decades."
+    },
+    {
+     "who": "Climate modellers who contribute to the reports of the Intergovernmental Panel on Climate Change",
+     "explanation": "Most of their models show the monsoon bringing more rain as the world heats, because the air carries more water. They also say that the models copy the monsoon less well than they copy temperature, so this result is less certain."
+    }
+   ],
+   "art": "A graph with two lines from 1950 to today, one for heavy rain days rising and one for total seasonal rain wobbling, with a question mark at the right-hand end.",
+   "context": "This card says what has been measured about the changing monsoon and where scientists are still unsure."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The Indian Ocean is the only one of the three great oceans that is closed by land on its northern side within the tropics.",
+   "evidence": "The Atlantic and Pacific reach up to the Arctic. The Indian Ocean stops at Asia, at about the latitude of Karachi and Kolkata. Oceanographers agree that this is why it alone has currents that reverse with the seasons."
+  },
+  {
+   "text": "Cyclones in the seas around India form mostly just before and just after the summer monsoon, and rarely in July and August.",
+   "evidence": "Storm records kept by the weather office for more than a hundred years show two peaks, one around May and a larger one in October and November. In the middle of the monsoon the winds at different heights blow in very different directions, which tears a growing cyclone apart."
+  },
+  {
+   "text": "The monsoon winds carried a large sea trade between India and the lands to the west about two thousand years ago.",
+   "evidence": "Roman wine jars and other goods have been dug up at Arikamedu, near Puducherry, and hoards of Roman coins have been found in Tamil Nadu and Kerala. The finds match the old sailors' guide that describes the voyage on the summer wind."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The amount of snow on the Himalayas in winter and spring tells us how good the monsoon will be.",
+   "who": "Henry Blanford, the first head of the India Meteorological Department, in the 1880s",
+   "for": "Much snow takes a long time to melt and keeps the land cool, so the difference in heat between land and sea is smaller. Blanford's first forecasts on this basis did well, and some later studies found the link in snow records for Europe and Asia.",
+   "against": "In many decades the link has been weak or missing. Scientists also find it hard to separate the effect of snow from the effect of El Niño, which often comes in the same years.",
+   "status": "debated",
+   "context": "The oldest idea for forecasting the monsoon is still being tested. It is here to show that a good idea can work for a while and then fade."
+  },
+  {
+   "claim": "The link between El Niño and a weak Indian monsoon has broken down.",
+   "who": "K. Krishna Kumar, Balaji Rajagopalan and Mark Cane, in 1999",
+   "for": "In the 1980s and 1990s several El Niños passed without a drought in India, including the very strong one of 1997. The team proposed that the heating of Europe and Asia was making the land hotter and helping the monsoon to hold up.",
+   "against": "After 1999 the droughts of 2002 and 2009 both came with El Niño. Other scientists argue that the link only looked weaker by chance, because a few decades are too short a record.",
+   "status": "debated",
+   "context": "Scientists are still arguing about how firmly the Pacific Ocean controls India's rain."
+  },
+  {
+   "claim": "Spraying salt or other particles into clouds from an aircraft can make them rain more where rain is needed.",
+   "who": "State governments such as Karnataka and Maharashtra, and scientists of the cloud seeding experiment run from Solapur by the Indian Institute of Tropical Meteorology",
+   "for": "Drops in a cloud grow around tiny particles, so adding the right particles should help drops to form and join. The Solapur team reported more rain from seeded clouds than from similar clouds left alone.",
+   "against": "Seeding can work only on a cloud that already holds water, so it cannot end a break in the monsoon. No two clouds are the same, which makes a fair test very hard, and many scientists think the gain is small or unproven.",
+   "status": "debated",
+   "context": "People have tried to make rain for about 80 years. This is here to show how hard it is to test an idea when you cannot run the same cloud twice."
+  },
+  {
+   "claim": "The Indian monsoon began about 8 million years ago, when the Himalayas and Tibet became high enough.",
+   "who": "Jay Quade and colleagues, who studied old soils in Pakistan, in 1989",
+   "for": "The chemistry of soils and of fossil teeth shows that grasses of a kind that suit a strongly seasonal climate spread across the region at about that time.",
+   "against": "Later studies of dust, sea mud and fossil leaves suggest that some kind of monsoon existed 20 million years ago or much earlier. The spread of the grasses may have had another cause, such as a fall in carbon dioxide in the air.",
+   "status": "debated",
+   "context": "Nobody watched the first monsoon. Scientists read its age from rocks and fossils, and they do not yet agree."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The rain falling on a field in Maharashtra was sea water south of the Equator a week or two before. At what point did it become India's rain?",
+   "kind": "deep",
+   "hint": "Follow one drop along its journey and try to mark the exact place where its owner changes."
+  },
+  {
+   "q": "A forecast said the monsoon would be normal, and it was normal for all of India, but your district had a drought. Was the forecast right?",
+   "kind": "deep",
+   "hint": "Ask what exactly the forecast claimed, and who it was made for."
+  },
+  {
+   "q": "Farmers' signs have been checked by many generations, and scientists' models by a few decades of records. What makes a way of knowing trustworthy?",
+   "kind": "big",
+   "hint": "Think about how each kind of knowledge is tested, and what happens to it when it turns out wrong."
+  },
+  {
+   "q": "The same wind keeps the fisher's boat on the sand and saves the farmer's crop. Can a wind be good or bad?",
+   "kind": "big",
+   "hint": "Notice where the words good and bad come from: the wind, or the place where someone stands."
+  },
+  {
+   "q": "If the Pacific Ocean can change the rain over India, where does India's weather end?",
+   "kind": "deep",
+   "hint": "Try to draw a line on a globe around everything that affects one monsoon, and see how big the shape gets."
+  },
+  {
+   "q": "Is it better to be told a forecast that is often wrong, or to be told nothing?",
+   "kind": "big",
+   "hint": "Imagine you must decide today whether to sow costly seed. Think about what you would want to know, and how sure it would have to be."
+  },
+  {
+   "q": "A purple frog comes above ground only when the monsoon begins. How does a frog who lives under the soil know that the season has turned?",
+   "kind": "deep",
+   "hint": "List what changes underground when heavy rain starts: water, sound, temperature, air. Then ask how you would test each one."
+  },
+  {
+   "q": "A city gets too much rain in one week and runs short of water six months later. Is that a problem of the rain, or of what the city does with the rain?",
+   "kind": "big",
+   "hint": "Compare a town with tanks and open ground with a town that is covered in concrete, under the same sky."
+  },
+  {
+   "q": "The land is hottest in May, but the rain is heaviest in July, when the land has cooled. What does that tell you about the oldest explanation of the monsoon?",
+   "kind": "deep",
+   "hint": "Ask what the explanation predicts for July, and look for what else changes between May and July."
+  }
+ ],
+ "story": {
+  "title": "One Wind, Three Names",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at Punnapra, a fishing village near Alappuzha in Kerala. The people are imagined. What is real: edavappathi is a Malayalam name for the summer monsoon, and Mrug is the name many farmers in Maharashtra give to its start. The calm, fish-rich patches of sea called chakara do appear on this coast in the monsoon. Globe skimmer dragonflies do arrive with the monsoon winds, and the idea that they cross the ocean comes from the biologist Charles Anderson. Nobody knows what the monsoon is like for a dragonfly.",
+  "text": [
+   "On the last day of May, the sea at Punnapra turned the colour of slate. Ammini, who was nine, sat on the hull of an upturned boat. Beside her sat Vitthal, who was ten. He had come by train from a village near Latur in Maharashtra, because the grown-up who looked after him had a month's work at the harbour.",
+   "'Edavappathi is coming,' said Ammini. 'When it comes, the big boats stay on the sand. The sea gets too rough. We will be mending nets for weeks.' She said it the way you speak of a strict visitor.",
+   "Vitthal stared at her. 'At home we call it Mrug, and everybody waits for it. Last year it came late. The tur seeds sat in dust, and our neighbour Sunanda tai had to sow twice.' He said it the way you speak of a guest who is long overdue.",
+   "'Then they cannot be the same thing,' said Ammini. 'Yours is rain on a field. Mine is wind on the sea.'",
+   "Shaila, who owned the boat they were sitting on, had been listening. She picked up a stick and drew a long curved line in the wet sand. 'Here, far to the south, past the Equator. The wind starts here. It crosses so much sea that it takes many days, and all that way it takes up water. We are the first land it meets, so we get it when it is full and wild. Then it climbs the hills behind us and pours.' She drew the line on over a row of bumps. 'What is left goes on. Vitthal's village gets the far end.'",
+   "Vitthal looked at the bumps. 'So by the time it reaches Latur, the hills have taken most of the water.'",
+   "'Yes,' said Shaila. 'We only get wet as it goes past.'",
+   "Just then the air above the beach filled with dragonflies. There were hundreds of them, gold-brown, with wings that flashed. Every one faced into the wind. 'Thumbi!' shouted Ammini. 'They always come now.'",
+   "'A scientist in the Maldives counted these dragonflies for years,' said Shaila. 'He thinks they ride the high winds across the sea, between Africa and here, and lay their eggs in the rain pools. For them this wind may be a road, and the puddles a nursery.'",
+   "'So what do they call it?' asked Vitthal.",
+   "'If they have a name for it, we have not learned to hear it,' said Shaila.",
+   "Hamza, the old man who sold tea by the boats, brought three glasses and sat down. 'My people came on that wind, long ago,' he said. 'The sailors called it mausim. It only means season. They sailed here on one wind and went home on the other. To them it was no trouble and no gift. It was the timetable.'",
+   "Ammini counted on her fingers. A strict visitor, a late guest, a road, a timetable. 'And the chakara,' said Shaila. 'After the first storms, a patch of sea near the shore goes calm and muddy, and the fish crowd into it. The same wind that keeps my boat on the sand stirs up their food.'",
+   "Vitthal was quiet for a while. 'When Mrug came late to Latur,' he said slowly, 'perhaps this wind had been held up a week before, somewhere over the sea. Nobody at home could have seen that.'",
+   "'People do watch for it,' said Shaila. 'They measure the sea far away, even the water near Peru. And still they are sometimes wrong.'",
+   "'Then it is not a trouble or a gift,' said Ammini. 'Those are only what it does where each of us stands. I get the front of it. He gets the end of it.'",
+   "'And the dragonflies get the middle,' said Vitthal.",
+   "That evening the first heavy drops fell. Vitthal held out his palm and caught one. 'Was this drop in the sea beyond the Equator last week?'",
+   "'Perhaps,' said Shaila. 'Or perhaps it rose this morning from the backwater behind your lodging. Nobody can tell one drop's story.'",
+   "Ammini looked at the drop in his hand, and then at the hills, already hidden in grey. 'If it gets to Latur,' she told the rain, 'look for the tur.'"
+  ],
+  "epiphany": "The monsoon is one moving thing that reaches from south of the Equator to the far side of the hills. 'Wind', 'rain', 'trouble' and 'gift' are names for the part of it that each watcher meets.",
+  "ask": [
+   "Ammini, Vitthal, Hamza's sailors and the dragonflies each met the same wind. Whose description was the most complete, and what did each one leave out?",
+   "If the monsoon could have only one name, who should choose it?",
+   "Shaila said nobody can tell one drop's story. What would you need to measure to try?"
+  ],
+  "art": [
+   "A slate-grey sea and a beach of upturned boats, with a girl and a boy sitting on a hull and a woman drawing a curved line in the wet sand.",
+   "A cloud of golden-brown dragonflies over the beach, all facing into the wind.",
+   "A boy's open palm catching the first heavy raindrop, with rain-hidden hills behind."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, many people held that each year's rain was decided close by, by signs in the local sky or by the land of India alone. It fitted what they saw, because the clouds gathered overhead. In 1686 the English astronomer Edmond Halley drew a map of the winds. He proposed that the Sun heats the land of Asia more than the sea, and that this drives the monsoon. In 1876 and 1877 the rains failed over much of India and a terrible famine followed. The India Meteorological Department had been set up in 1875, and the government now asked for forecasts. Henry Blanford tried in the 1880s, using the snow on the Himalayas. From 1904 Gilbert Walker, with Indian office staff who did the sums by hand, compared weather records from across the world. He found that air pressure over the Pacific and over the Indian Ocean rise and fall like a see-saw. In 1969 Jacob Bjerknes tied that see-saw to El Niño, the heating of the Pacific. In 1999 N. H. Saji, B. N. Goswami, P. N. Vinayachandran and Toshio Yamagata reported a second see-saw, inside the Indian Ocean. So the cause of a poor monsoon can lie an ocean away.",
+  "who": "Edmond Halley, Henry Blanford, Gilbert Walker and his Indian staff, Jacob Bjerknes, N. H. Saji, B. N. Goswami, P. N. Vinayachandran, Toshio Yamagata",
+  "when": "1686 to 1999",
+  "wrong_idea": "People thought the monsoon's rain was decided locally, over India alone. It was believable because the clouds form overhead and nobody could see the far oceans. World-wide records showed that the Pacific and Indian Oceans change the rain from thousands of kilometres away."
+ },
+ "roots": {
+  "context": "You have followed the monsoon from the sea to the field. Now we ask what that journey tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Land and Sea Bowls test, the dry sand should heat up much faster than the water. Neither bowl could make a wind alone. Air moves only because the two are different. The monsoon needs India's hot land, the cooler ocean and the Sun, all together. So the rain on a ragi field is made by all three, and by no one of them.",
+   "habit": "We say 'India's monsoon' and colour the land and the sea differently on a map, as if the rain belonged to the land it falls on. That habit hides where the rain comes from. The rain was sea water days before, and a change in the Pacific Ocean can decide how much of it arrives.",
+   "evidence": "The two bowls had the same sunshine and ended at different temperatures. The lesson then showed the wind starting south of the Equator, and El Niño in the Pacific changing India's rain."
+  },
+  "three": {
+   "who_am_i": "More than half of your body is water. You drank that water, or ate it in rice, dal and fruit that the rain grew. So much of the water in you has been ocean, cloud and monsoon rain, and will be again. When you ask where you begin, the monsoon is part of the answer.",
+   "what_is_life": "The bullfrog, the purple frog, the sardine and the ragi plant all wait for the same wind. Each senses the season turning and begins. Life in India is a great many beings keeping time with one movement of air and water.",
+   "what_is_this_world": "A change in the sea near Peru can dry a field in Telangana. No wall stands between the oceans, the air and the land. The world works as one system, and the lines on our maps are our own drawing."
+  },
+  "thread": "To explain one shower you need hot land, a cool ocean, a turning Earth, a wall of mountains and a Sun. Take any one away and the rain does not fall as it does. The same is true of the child who drinks that rain. The monsoon shows, on a scale we can measure, that a thing is made by its connections. Consciousness is the ground from which the land, the sea and the watcher all arise, and the monsoon is one of its movements. Many scientists do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Tirukkural, by Tiruvalluvar, the early chapter in praise of rain",
+    "teaching": "Tiruvalluvar, the Tamil poet, teaches that rain makes food for all who eat, and is also itself a food, because we drink it. He says that when the rain fails, the order of life fails with it, for the great and the small alike.",
+    "link": "The lesson found the same fact with rain gauges. About half of India's farmland has no other water, and the fish of the sea follow the monsoon wind too."
+   },
+   {
+    "source": "Chandogya Upanishad, the teaching of the five fires",
+    "teaching": "The teaching describes one flow passing through stages: the sky, the rain cloud, the earth, food and the living body. Each stage is pictured as a fire that receives what the stage before gave. What becomes rain later becomes food, and what becomes food later becomes a person.",
+    "link": "This is an old picture and not a measurement. The lesson gives the measured form of part of it: the sea becomes vapour, the vapour becomes rain, the rain becomes the crop."
+   },
+   {
+    "source": "Tao Te Ching, attributed to Laozi, the passage on water",
+    "teaching": "The passage says that the highest good is like water. Water helps all beings and does not strive against them. It settles in the low places that people avoid.",
+    "link": "Rain falls on the wet coast and the dry plateau without choosing, and collects in the lowest ground. The tank builders of Tamil Nadu used exactly that habit of water to store the monsoon."
+   }
+  ],
+  "science": [
+   {
+    "text": "The water of the oceans, the air, the rivers and living bodies is one stock that keeps moving round. Water that falls as rain has been evaporated and rained out many times before.",
+    "status": "settled"
+   },
+   {
+    "text": "James Lovelock and Lynn Margulis proposed in the 1970s that living beings and the air, sea and rocks act together as one system that keeps the Earth fit for life. Scientists still argue about how far this is true.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of many scientists, and the old Indian school of Charvaka",
+   "view": "The monsoon is air and water moved by heat, and nothing more is needed to explain it. Its parts are connected the way the parts of any machine are connected. That fact says nothing about consciousness, and it does not make the watcher and the rain one thing."
+  },
+  "practice": {
+   "title": "One sip, traced back",
+   "mins": 3,
+   "say": "Pour a small tumbler of drinking water and sit down together. Say: 'Hold the water in your mouth for a moment before you swallow. Now let us trace it back. Before the tap, where was it? In a tank, a river or a well. Before that, it fell as rain. Before that, it was a cloud. Before that, it was the sea.' Take three slow breaths together. Say: 'The air you are breathing has crossed a sea too. Sit quietly and feel the water and the air going in.'",
+   "kid": "Take one sip of water and hold it in your mouth. Think back: tap, river, rain, cloud, sea. Swallow. Now take three slow breaths and feel the air that has crossed the sea."
+  },
+  "ask": [
+   "The water in your body was once sea water. When did it become you?",
+   "If no part of the monsoon can make rain alone, what should we say causes the rain?",
+   "A frog, a farmer and a fisher all wait for the same wind. Are they waiting for the same thing?"
+  ],
+  "art": "A child drinking from a steel tumbler, with a faint line running from the tumbler back through a tap, a river, a rain cloud and the sea."
+ },
+ "open_questions": [
+  {
+   "q": "Why does the monsoon fail in some years when there is no El Niño?",
+   "why_open": "Several droughts came in years when the Pacific looked normal. Scientists suspect the Indian Ocean, the Atlantic and chance events inside the monsoon itself, but no one cause explains them all."
+  },
+  {
+   "q": "Will India's monsoon bring more rain or less as the world gets hotter?",
+   "why_open": "Hotter air carries more water, which should mean more rain. Haze, changes in the winds and uneven heating of the oceans can work the other way. The computer models do not agree on the result for each region."
+  },
+  {
+   "q": "Can a break in the monsoon be forecast three or four weeks ahead?",
+   "why_open": "Belts of cloud move north from the Equator every few weeks, which gives some warning. The models still lose track of them after about two weeks, and nobody is sure if a longer forecast is possible at all."
+  },
+  {
+   "q": "How does the thin layer of fresh river water on the Bay of Bengal steer the monsoon's storms?",
+   "why_open": "The layer is only a few metres to a few tens of metres thick and changes from week to week. Ships and buoys have measured it in only a few places, so its effect on the storms is not yet worked out."
+  },
+  {
+   "q": "What really drives the monsoon: the heat of the land, the moving rain belt, or the wall of the Himalayas?",
+   "why_open": "Each explanation fits some of the evidence. Nobody can remove the mountains or the land to test them, so scientists rely on computer experiments, and those give different answers."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids writer rules and philosophy: oneness, many views, India first, no age-gating, say where science runs out."
+  ],
+  "science": [
+   "India Meteorological Department: monsoon onset and withdrawal dates, long period average, forecast categories and season reports.",
+   "Sulochana Gadgil, 'The Indian monsoon and its variability', Annual Review of Earth and Planetary Sciences, 2003.",
+   "D. R. Sikka and Sulochana Gadgil, paper on the cloud zone over Indian longitudes during the southwest monsoon, Monthly Weather Review, 1980.",
+   "N. H. Saji, B. N. Goswami, P. N. Vinayachandran and T. Yamagata, 'A dipole mode in the tropical Indian Ocean', Nature, 1999.",
+   "K. Krishna Kumar and colleagues, papers on El Niño and the Indian monsoon, Science, 1999 and 2006.",
+   "William Boos and Zhiming Kuang, paper on the Himalayas and the South Asian monsoon, Nature, 2010.",
+   "M. K. Roxy and colleagues, paper on widespread extreme rain events over central India, Nature Communications, 2017.",
+   "Charles Anderson, paper on dragonflies migrating across the western Indian Ocean, Journal of Tropical Ecology, 2009.",
+   "Central Marine Fisheries Research Institute, Kochi: reports on the oil sardine fishery.",
+   "Indian Institute of Tropical Meteorology, Pune: Monsoon Mission and the cloud seeding experiment at Solapur."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation is written on paper and has not been tried, so the deep truth says 'should'. The helper who writes the experiment must give a backup for a day with no sunshine: put both bowls in the fridge for 20 to 30 minutes and compare which cooled more. If a home has no dry sand, dry soil from a pot, rava or salt can stand in for land. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list.",
+  "main_investigation": "The Land and Sea Bowls test: two identical steel bowls, one with a cup of dry sand and one with a cup of water, start at room temperature, stand in the same sunshine for 30 minutes and then in the shade for 30 minutes. The child guesses first, then compares them by touch or with a thermometer at the start, after the sun and after the shade.",
+  "verify": [
+   "Monsoon comes from the Arabic mausim, season.",
+   "Edavappathi and thulavarsham as Malayalam names for the two monsoons.",
+   "The Periplus of the Erythraean Sea, about the 1st century CE, credits Hippalus with the open-sea route.",
+   "The southwest monsoon brings about three-quarters of India's yearly rain. Long period average about 87 cm. Normal is 96 to 104 parts in 100.",
+   "Water needs about five times as much heat as the same mass of dry sand for the same rise in temperature.",
+   "May ground or air temperatures above 45 degrees Celsius in central India. Sea surface off Kochi about 30 degrees in May.",
+   "Pressure difference of about 2 to 3 parts in 100 between the heat low and the high near Mauritius.",
+   "The wind's journey takes about a week. Somali jet about one kilometre up, 50 kilometres per hour or more. J. Findlater, 1969.",
+   "Rotation speeds: Equator about 1,670 km per hour, Kochi about 1,645, Mumbai about 1,580, Delhi about 1,465.",
+   "George Hadley 1735. Coriolis 1835.",
+   "Air cools by about 6 degrees Celsius per kilometre of climb when moist.",
+   "Yearly rain: Mahabaleshwar more than 5,000 mm, Pune about 700 mm, Agumbe about 7,000 mm, Ballari about 500 mm, Mawsynram and Cherrapunji about 11,000 mm.",
+   "Normal onset dates: Kerala 1 June, Mumbai about 10 June, Delhi about end of June, all India about 8 July. Earliest and latest Kerala onsets in mid May and mid June.",
+   "Sikka and Gadgil 1980 on northward-moving cloud belts.",
+   "Tamil Nadu gets about half its yearly rain, and Chennai more than half, from October to December. Samba season.",
+   "Halley 1686. Gadgil's view of the monsoon as the moving rain belt. Tibetan Plateau height 4 to 5 km. Boos and Kuang 2010.",
+   "The top few metres of ocean hold about as much heat as the whole atmosphere. The 28 degree threshold: Gadgil, Joseph and Joshi 1984.",
+   "The Somali Current reverses and is among the fastest open-ocean currents.",
+   "Chakara near Alappuzha. The monsoon fishing ban of about two months. Oil sardine catch swings and the CMFRI explanation.",
+   "El Niño every 2 to 7 years. 1997 strong El Niño with near-normal Indian rain. 2002 and 2009 about one-fifth below average.",
+   "Gilbert Walker in India from 1904 and the Southern Oscillation. His use of Indian office staff for the sums. Bjerknes 1969.",
+   "Krishna Kumar, Rajagopalan and colleagues 2006 on central Pacific El Niños. Krishna Kumar, Rajagopalan and Cane 1999.",
+   "Saji, Goswami, Vinayachandran and Yamagata 1999. Webster's team 1999. Ashok and colleagues 2001. Dommenget and Latif 2002. The 2019 positive dipole and late heavy rain.",
+   "IMD founded 1875. Blanford's forecasts in the 1880s. Gowariker's 16-sign model 1988. Monsoon Mission began 2012. Gadgil and colleagues on the failed forecasts. Skymet in Noida.",
+   "2018: all-India rain below average and the Kerala floods in August, the worst in about a hundred years.",
+   "About half of India's farmland is rain-fed. Eris more than a thousand years old. Johads. Twice-weekly farm weather messages with a five-day forecast.",
+   "The Arthashastra describes a rain gauge and regional rainfall. Varahamihira's Brihat Samhita, 6th century CE, on clouds and rain signs.",
+   "Sangam poems that describe clouds drinking from the sea. Kalidasa's Meghaduta, about the 4th or 5th century CE. Sayings of Ghagh and Bhadli.",
+   "Junagadh agricultural university studies of traditional rain forecasts from the 1990s.",
+   "Male Indian bullfrogs turn yellow when breeding. The purple frog was described in 2003 by S. D. Biju and Franky Bossuyt. Globe skimmers and Charles Anderson 2009. Pied cuckoo arrival from Africa.",
+   "Indian Ocean about 1 degree hotter over a hundred years. About 7 parts in 100 more vapour per degree. Roxy and colleagues 2017, threefold rise 1950 to 2015. Ramanathan and colleagues 2005.",
+   "Cyclone seasons with two peaks. Arikamedu finds and Roman coin hoards. Cloud seeding experiment at Solapur. Quade and colleagues 1989.",
+   "The famine of 1876 to 1878.",
+   "Tirukkural's chapter in praise of rain. The five fires teaching in the Chandogya Upanishad. The Tao Te Ching passage on water. Lovelock and Margulis in the 1970s."
+  ],
+  "flashcard_words": [
+   "monsoon", "season", "southwest", "northeast", "heat", "temperature", "air pressure", "low pressure", "high pressure", "Equator", "evaporation", "water vapour", "Somali jet", "Coriolis effect", "windward side", "rain shadow", "Western Ghats", "Arabian Sea branch", "Bay of Bengal branch", "onset", "active spell", "break", "low", "depression", "northeast monsoon", "rain belt", "Tibetan Plateau", "sea surface temperature", "fresh water", "ocean current", "Somali Current", "upwelling", "nutrient", "phytoplankton", "chakara", "El Niño", "La Niña", "drought", "flood", "Indian Ocean Dipole", "forecast", "long-range forecast", "average", "computer model", "kharif crop", "rain-fed land", "eri", "johad", "millet", "rain gauge", "traditional knowledge", "almanac", "migration", "haze", "cloud seeding", "cyclone"
+  ]
+ }
+}

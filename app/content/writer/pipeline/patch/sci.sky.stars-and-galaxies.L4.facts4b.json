@@ -1,0 +1,12 @@
+{
+ "unit": "sci.sky.stars-and-galaxies.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "From a dark place with no Moon, a person can see a few thousand stars at one time, and the Milky Way from horizon to horizon. From the middle of a big city, you may count only twenty or thirty. The stars have not changed. Light from street lamps, signs and buildings scatters in the air and makes the sky glow, and the faint stars are lost in the glow. Most city children have never seen the Milky Way. The glow also confuses other beings. Baby sea turtles on the coast of Odisha head for the brightest horizon, which should be the sea. Many birds that migrate at night steer partly by the stars. In 2022 the land around Hanle, in Ladakh, was declared India's first Dark Sky Reserve. Villages there shield their lamps to keep the sky dark."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

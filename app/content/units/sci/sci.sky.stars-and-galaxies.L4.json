@@ -97,7 +97,7 @@
    "definition": "The colour of a star shows the temperature of its surface. Red stars are the coolest, yellow-white stars are in between, and blue-white stars are the hottest.",
    "description": "Look carefully and the stars are not all white. Some are reddish, some yellowish and some bluish. A piece of iron in a blacksmith's fire does the same thing. It glows dull red first, then orange, then yellow-white as it gets hotter. Stars follow the same rule. A red star has a surface at about 3,000 degrees Celsius. The Sun, a yellow-white star, is at about 5,500 degrees. A blue-white star can be above 10,000 degrees. So with only your eyes, you can read the temperature of something that is hundreds of light-years away. The winter evening sky shows this well. In the pattern called Orion, one shoulder star, Betelgeuse, is clearly orange-red. The star at the opposite corner, Rigel, is blue-white.",
    "examples": [
-    "Betelgeuse is known in India as Ardra, and in Tamil as Thiruvathirai.",
+    "Betelgeuse is usually matched with Ardra in India, and with Thiruvathirai in Tamil.",
     "Aldebaran, known in India as Rohini, is an orange star near Orion.",
     "A gas stove's blue flame is hotter than a candle's yellow flame, though the reasons for flame colours are partly different from those for stars."
    ],
@@ -263,7 +263,7 @@
    "concept": "People used the stars as a calendar and a compass",
    "status": "defined",
    "definition": "The stars visible in the evening change steadily through the year and return on the same dates each year. People have used this to tell seasons and directions.",
-   "description": "Sky stories were also working tools. Because the Earth goes round the Sun, the stars you see after sunset change through the year. The same stars come back at the same season every year. So a star group's first appearance at dawn or dusk works as a date. Farmers in many lands timed sowing by the Pleiades. In ancient Egypt, the first dawn rising of Sirius came just before the Nile's yearly flood. Stars also give direction. Sailors of the Pacific islands learnt by heart the points on the horizon where dozens of stars rise and set. They steered canoes across thousands of kilometres of open sea with no instruments. A story made the pattern easy to remember and to teach.",
+   "description": "Sky stories were also working tools. Because the Earth goes round the Sun, the stars you see after sunset change through the year. The same stars come back at the same season every year. So a star group's first appearance at dawn or dusk works as a date. Farmers in many lands timed sowing by the Pleiades. In ancient Egypt, the first dawn rising of Sirius came at about the time of the Nile's yearly flood. Stars also give direction. Sailors of the Pacific islands learnt by heart the points on the horizon where dozens of stars rise and set. They steered canoes across thousands of kilometres of open sea with no instruments. A story made the pattern easy to remember and to teach.",
    "examples": [
     "In Tamil Nadu and Kerala the festival of Karthigai falls when the full Moon is near the Karthigai stars.",
     "The names of the months in many Indian calendars come from the nakshatra near which the Moon is full in that month."
@@ -409,7 +409,7 @@
    "concept": "We are losing the night sky to light, and India has set aside a place to keep it",
    "status": "defined",
    "definition": "Light pollution is the brightening of the night sky by lamps on the ground. It hides faint stars.",
-   "description": "From a dark place with no Moon, a person can see about 2,500 stars at one time, and the Milky Way from horizon to horizon. From the middle of a big city, you may count only twenty or thirty. The stars have not changed. Light from street lamps, signs and buildings scatters in the air and makes the sky glow, and the faint stars are lost in the glow. Most children in cities today have never seen the Milky Way. The glow also confuses other beings. Baby sea turtles on the coast of Odisha head for the brightest horizon, which should be the sea. Many birds that migrate at night steer partly by the stars. In 2022 the land around Hanle, in Ladakh, was declared India's first Dark Sky Reserve. Villages there shield their lamps to keep the sky dark.",
+   "description": "From a dark place with no Moon, a person can see a few thousand stars at one time, and the Milky Way from horizon to horizon. From the middle of a big city, you may count only twenty or thirty. The stars have not changed. Light from street lamps, signs and buildings scatters in the air and makes the sky glow, and the faint stars are lost in the glow. Most city children have never seen the Milky Way. The glow also confuses other beings. Baby sea turtles on the coast of Odisha head for the brightest horizon, which should be the sea. Many birds that migrate at night steer partly by the stars. In 2022 the land around Hanle, in Ladakh, was declared India's first Dark Sky Reserve. Villages there shield their lamps to keep the sky dark.",
    "examples": [
     "A lamp with a shade that sends light only downward lights the road just as well and spills far less into the sky.",
     "India's AstroSat observatory, launched in 2015, and the Aditya-L1 spacecraft, launched in 2023 to study the Sun, work from space, above the air and the glow."
@@ -423,11 +423,11 @@
  "agreed": [
   {
    "text": "Most stars you see as single points are really two or more stars going round each other.",
-   "evidence": "Telescopes split many bright stars into pairs. Sirius has a faint white dwarf companion, first seen in 1862. Surveys find that about half of Sun-like stars have at least one companion star. The Sun is single."
+   "evidence": "Telescopes split many bright stars into pairs. Sirius has a faint white dwarf companion, first seen in 1862. Surveys find that more than four in every ten Sun-like stars have at least one companion star. The Sun is single."
   },
   {
    "text": "The most common kind of star cannot be seen with the eye at all.",
-   "evidence": "About three-quarters of the stars near the Sun are small, cool, dim stars called red dwarfs. The nearest star, Proxima Centauri, is one. Not a single red dwarf is bright enough to see without a telescope, so the stars we see by eye are an unusual, extra-bright few."
+   "evidence": "About seven in every ten of the stars near the Sun are small, cool, dim stars called red dwarfs. The nearest star, Proxima Centauri, is one. Not a single red dwarf is bright enough to see without a telescope, so the stars we see by eye are an unusual, extra-bright few."
   },
   {
    "text": "Planets go round other stars.",
@@ -676,25 +676,7 @@
   "note": "Deep fields only. The investigation was planned on paper and has not been tried. A phone torch does not make a sharp-edged circle, so the steps should have the child mark the edge where the bright patch fades and measure the same way each time. The widths should come out roughly doubling, not exactly. The lesson never asks the child to look at the Sun. Star viewing is offered only as an extra, because city skies and monsoon cloud often hide the stars. The astrology card states what tests have found and treats family customs with respect. No sky story is ranked above another.",
   "main_investigation": "The Spreading Torch: in a darkened room the child shines a phone torch or small torch straight at a wall from 1 step, 2 steps and 3 steps away, first guessing how the bright patch will change. The child marks and measures the width of the patch each time, three times at each distance, and should find it roughly doubles and triples while it gets dimmer. Then, with a second light if the home has one, such as a small LED lamp or another phone, the child finds how far back the brighter light must go to look the same as the dimmer one held near. Backup with one light only: compare the patch at 1 step on one sheet of paper with the patch at 2 steps on another.",
   "verify": [
-   "Checked 2026-12-03: unverified, Henrietta Leavitt's deafness and low pay (hedged to 'by the usual account'; no source returned for either).",
-   "Checked 2026-12-03: unverified, Star surface temperatures: red about 3,000, Sun about 5,500, blue-white above 10,000 degrees Celsius (not searched).",
-   "Checked 2026-12-03: unverified, Nakshatra names: Ardra and Thiruvathirai, Rohini, Krittika and Karthigai, Mriga and the hunter Sirius (not searched).",
-   "Checked 2026-12-03: unverified, Pleiades about 440 light-years away, more than a thousand stars, about ten crore years old (distance and age not returned).",
-   "Checked 2026-12-03: unverified, Anaxagoras's trial (the unit says 'is said to have been put on trial').",
-   "Checked 2026-12-03: unverified, 88 constellations agreed in the 1920s (not searched).",
-   "Checked 2026-12-03: unverified, Egyptian Sirius rising and the Nile flood; Pacific navigators; Karthigai festival and month names (not searched).",
-   "Checked 2026-12-03: unverified, Aryabhata 499 CE and Varahamihira in the 500s CE (not searched).",
-   "Checked 2026-12-03: unverified, Akash Ganga, Silver River in China, San girl-with-ashes story; Galileo 1610; William and Caroline Herschel's 1780s star counts; Shapley about 1918 (not returned).",
-   "Checked 2026-12-03: unverified, Shapley and Curtis debate in Washington in 1920 (debate not returned).",
-   "Checked 2026-12-03: unverified, Slipher from about 1912, Lemaitre 1927, Hubble 1929 (not returned).",
-   "Checked 2026-12-03: unverified, Hubble-constant disagreement and the Riess, Freedman and Planck teams (not searched).",
-   "Checked 2026-12-03: unverified, Sirius's companion first seen in 1862; about half of Sun-like stars have a companion; about three-quarters of nearby stars are red dwarfs (not returned).",
-   "Checked 2026-12-03: unverified, About 2,500 stars visible at once from a dark site; sea turtle hatchlings in Odisha and lights; Aditya-L1 launched 2023 (not returned).",
-   "Checked 2026-12-03: unverified, The emu in the sky of the Kamilaroi and the egg season link; Ray Norris's seventh-sister paper (published 2021, first posted December 2020; the emu detail was not returned).",
-   "Checked 2026-12-03: unverified, Nasadiya hymn, Purananuru poem by Kaniyan Pungundranar, Carl Sagan's 'Cosmos', Steven Weinberg's remark: paraphrases, not checked against texts.",
-   "Checked 2026-12-03: unverified, Narlikar and colleagues' 2008 astrology test: reports say astrologers did no better than chance (confirmed in outline); exact figures differ between accounts, so the unit gives none.",
-   "Checked 2026-12-03: unverified, Eclipse predictions to within a minute or two, years ahead (not searched).",
-   "Checked 2026-12-03: unverified, Mars's gravity on a newborn compared with a nearby person (not searched)."
+   "Checked 2026-12-03: unverified after two searches, Henrietta Leavitt 'paid very little': hearing loss is well sourced; sources give 30 cents an hour, a little above the usual 25 cents for the women computers, so 'very little' is a judgement. Kept as it now reads, hedged 'by the usual account', by founder decision."
   ],
   "flashcard_words": [
    "star",

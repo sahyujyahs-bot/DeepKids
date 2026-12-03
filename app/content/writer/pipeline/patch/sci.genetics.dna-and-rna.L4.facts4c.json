@@ -1,0 +1,12 @@
+{
+ "unit": "sci.genetics.dna-and-rna.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "big_questions.9.q",
+   "value": "Any two people share nearly all of their DNA. Why do you think humans have so often chosen to notice the small part that differs?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
