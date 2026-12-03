@@ -65,11 +65,11 @@
    "perspectives": [
     {
      "who": "Archimedes of Syracuse, in 'On the Equilibrium of Planes', about 250 BCE",
-     "explanation": "Archimedes wrote the rule down and proved it from simple starting points. One of them was that equal weights at equal distances balance. He is said to have declared: give me a place to stand, and I shall move the Earth. A later writer, Pappus, recorded that saying about 600 years after Archimedes lived."
+     "explanation": "Archimedes wrote the rule down and proved it from simple starting points. One of them was that equal weights at equal distances balance. He is said to have declared: give me a place to stand, and I shall move the Earth. A later writer, Pappus, recorded that saying about 500 years after Archimedes lived."
     },
     {
      "who": "The Mohists of China, followers of the teacher Mozi, about the 4th to 3rd century BCE",
-     "explanation": "Their book, the Mo Jing, describes a balance beam. It notes that a weight hung farther along the beam pulls the beam down more than the same weight hung near the middle. They seem to have reached the idea separately from the Greeks."
+     "explanation": "Their book, the Mo Jing, is read as describing a balance beam. It notes that a weight hung farther along the beam pulls the beam down more than the same weight hung near the middle. They seem to have reached the idea separately from the Greeks."
     }
    ],
    "art": "A ruler on a pencil with 3 coins at the 4 centimetre mark on the left and 1 coin at the 12 centimetre mark on the right, with the sums 3 x 4 and 1 x 12 written above.",
@@ -87,7 +87,7 @@
    ],
    "perspectives": [
     {
-     "who": "Thiruvalluvar, in the Thirukkural, kural 118",
+     "who": "Thiruvalluvar, in the Thirukkural, the couplet on the balance beam",
      "explanation": "The poet uses the balance as a picture of a fair mind. Like a beam that stays level and weighs truly, a wise person does not lean to one side. The balance was so trusted that it became the sign of justice in many cultures."
     },
     {
@@ -218,11 +218,11 @@
    "concept": "Your elbow is a third-class lever when the biceps bends it",
    "status": "defined",
    "definition": "When you bend your arm, the elbow joint is the fulcrum. The biceps muscle pulls on the forearm just below the elbow, and that pull is the effort. Whatever is in your hand is the load.",
-   "description": "A joint is a place where two bones meet and can move. Bend your arm and feel the front of your upper arm bulge. That is the biceps muscle. A second muscle under it, the brachialis, helps. A muscle is joined to a bone by a tough cord called a tendon. The tendon of the biceps is fixed to your forearm about 4 centimetres below the elbow in an adult. The hand is about 30 centimetres or more from the elbow. So the load arm is roughly seven times the effort arm. To hold a 1 kilogram packet of sugar, which weighs about 10 newtons, the biceps must pull with roughly 70 newtons.",
+   "description": "A joint is a place where two bones meet and can move. Bend your arm and feel the front of your upper arm bulge. That is the biceps muscle. A second muscle under it, the brachialis, helps. A muscle is joined to a bone by a tough cord called a tendon. The tendon of the biceps is fixed to your forearm about 5 centimetres below the elbow in an adult. The hand is about 30 centimetres or more from the elbow. So the load arm is roughly six times the effort arm. To hold a 1 kilogram packet of sugar, which weighs about 10 newtons, the biceps must pull with roughly 60 newtons.",
    "examples": [
     "Hold a book in your hand with your arm bent, and put the fingers of your other hand in the bend of the elbow. You can feel the tendon stand out like a tight cord.",
     "Carry a heavy bag in the crook of your elbow in place of your hand. It feels lighter, because the load arm is much shorter.",
-    "When the muscle shortens by 1 centimetre, the hand moves about 7 centimetres in the same time."
+    "When the muscle shortens by 1 centimetre, the hand moves about 6 centimetres in the same time."
    ],
    "perspectives": [],
    "one_view": "The places where the biceps tendon joins the bone can be seen and measured in any human arm, so the arrangement is not in doubt.",
@@ -395,7 +395,7 @@
    "description": "A tower crane on a building site has a long arm that carries the load and a short arm that carries a block of concrete. The concrete is very heavy and sits close to the tower. A lighter load hangs far out. The crane is the coin and ruler again. Inside your ear, three tiny bones, each only a few millimetres long, form a chain of levers. They pass the trembling of the eardrum on to the inner ear with a slightly bigger force. And inside every muscle are molecules called myosin. Each of them has a part that swings like a tiny lever to drag the muscle shorter.",
    "examples": [
     "A crane driver must not carry a heavy load far out along the arm. The load's weight times its distance could beat the concrete block's, and the crane would tip.",
-    "The ear's chain of bones multiplies the force by about 1.3 times.",
+    "The ear's chain of bones multiplies the force by about 1.3 times, by the usual account.",
     "Billions of myosin molecules pull together when you lift a cup. They are far too small to see, and their swinging parts are called lever arms by the scientists who study them."
    ],
    "perspectives": [],
@@ -457,7 +457,7 @@
  "agreed": [
   {
    "text": "Bone is living material that grows thicker where muscles and loads pull on it hardest.",
-   "evidence": "In 1892 the German surgeon Julius Wolff studied many cut bones. He showed that the fine struts inside a bone line up along the directions of the forces on it. Later studies found that the bone of a tennis player's racket arm is clearly thicker than the bone of the other arm. Astronauts who float without weight for months lose bone."
+   "evidence": "In 1892 the German surgeon Julius Wolff studied many cut bones. He showed that the fine struts inside a bone line up along the directions of the forces on it. Later studies are said to show that the bone of a tennis player's racket arm is clearly thicker than the bone of the other arm. Astronauts who float without weight for months lose bone."
   },
   {
    "text": "People were weighing with standard weights and balances in the Indian subcontinent about 4,500 years ago.",
@@ -465,7 +465,7 @@
   },
   {
    "text": "Other animals make and use tools.",
-   "evidence": "In the forests of New Caledonia, crows shape twigs and leaf edges into tools and use them to prise insects out of wood. The biologist Gavin Hunt described this in 1996. Chimpanzees in West Africa crack nuts with stone hammers, as Christophe Boesch and Hedwige Boesch-Achermann recorded from the 1980s."
+   "evidence": "In the forests of New Caledonia, crows shape twigs and leaf edges into tools and use them to prise insects out of wood. The biologist Gavin Hunt described this in the 1990s. Chimpanzees in West Africa crack nuts with stone hammers, as Christophe Boesch and Hedwige Boesch-Achermann recorded from the 1980s."
   }
  ],
  "challenging": [
@@ -524,7 +524,7 @@
    "hint": "List what your arm does that a crowbar does too. Then list what you do that a crowbar does not."
   },
   {
-   "q": "Your biceps must pull about seven times harder than the weight in your hand. If you could redesign the arm, would you move the muscle? What would you lose?",
+   "q": "Your biceps must pull about six times harder than the weight in your hand. If you could redesign the arm, would you move the muscle? What would you lose?",
    "kind": "deep",
    "hint": "Imagine the muscle fixed at the wrist. Picture the arm bending, and think about throwing a ball."
   },
@@ -593,7 +593,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "People used levers long before anyone could explain them. Farmers in Mesopotamia and Egypt were lifting water with well-beams about 4,000 years ago, and traders in the Harappan cities were weighing with balances. For a long time the lever seemed like a trick. About 300 BCE, a Greek writer of Aristotle's school wondered how a small force could beat a great weight, and called it a wonder. It was believable: a child on a crowbar really does move a rock that ten adults cannot. In China, the Mohists wrote that a weight farther along a beam counts for more. About 250 BCE, Archimedes of Syracuse stated the exact rule and gave a proof of it. Still the feeling of a free gift remained, and inventors hunted for a machine that would run for ever. About 1600, Galileo showed where the gift is paid for: the small force must travel farther. In the 1840s, James Joule and others showed that energy is never made from nothing. The lever was no trick after all. It was a fair exchange.",
+  "story": "People used levers long before anyone could explain them. Farmers in Mesopotamia and Egypt were lifting water with well-beams thousands of years ago, and traders in the Harappan cities were weighing with balances. For a long time the lever seemed like a trick. About 300 BCE, a Greek writer of Aristotle's school wondered how a small force could beat a great weight, and called it a wonder. It was believable: a child on a crowbar really does move a rock that ten adults cannot. In China, the Mohists are read as saying that a weight farther along a beam counts for more. About 250 BCE, Archimedes of Syracuse stated the exact rule and gave a proof of it. Still the feeling of a free gift remained, and inventors hunted for a machine that would run for ever. About 1600, Galileo showed where the gift is paid for: the small force must travel farther. In the 1840s, James Joule and others showed that energy is never made from nothing. The lever was no trick after all. It was a fair exchange.",
   "who": "Farmers and traders of Mesopotamia, Egypt and the Harappan cities, the Mohists of China, the writer of the 'Mechanical Problems', Archimedes, Galileo Galilei, James Joule",
   "when": "About 2000 BCE to the 1840s",
   "wrong_idea": "A lever is a trick that lets a small force win against nature and get something for nothing."
@@ -601,7 +601,7 @@
  "roots": {
   "context": "You have balanced coins on a ruler and found the same rule working in your elbow, your knee and your jaw. Now we ask what the lever tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Coin and Ruler Balance, one coin far from the pencil balanced three coins near it. Your elbow is the same ruler used the other way round. The muscle pulls close to the joint, and your hand is far from it. So, for an adult, the muscle pulls about seven times harder than the weight you hold. Your hand moves about seven times as far. The rule you found on the table had been at work inside your arm all along.",
+   "truth": "In the Coin and Ruler Balance, one coin far from the pencil balanced three coins near it. Your elbow is the same ruler used the other way round. The muscle pulls close to the joint, and your hand is far from it. So, for an adult, the muscle pulls about six times harder than the weight you hold. Your hand moves about six times as far. The rule you found on the table had been at work inside your arm all along.",
    "habit": "We say 'machine' for things made of metal outside us, and 'body' for ourselves, as if two different sets of rules were at work. We also think of strength as something a person simply has. The test shows one rule in the ruler and the arm, It shows that what a force can do depends on where it acts.",
    "evidence": "On the ruler, the side with fewer coins balanced the side with more. This happened whenever its coins sat farther from the pencil by the same number of times. In the arm, the tendon can be felt close to the elbow while the hand is many times farther away."
   },
@@ -613,17 +613,17 @@
   "thread": "A lever needs three things together: a push, a load and a point that stays still. Take any one away and nothing is lifted. The still point does no work at all, and yet without it the push is useless. What a force can do is never in the force alone. It lies in how the force stands to everything around it. Advaita Vedanta, one school of Indian thought, says that consciousness is the ground of everything. The push, the load and the still point all arise from it. So the rule that joins them is one whole acting, not three things meeting. Many scientists would not say this, and their view is given below.",
   "teachings": [
    {
-    "source": "Tao Te Ching, chapter 11",
+    "source": "Tao Te Ching, the chapter on the wheel's hub",
     "teaching": "Thirty spokes share one hub. It is the empty hole at the centre that makes the wheel useful. We work with what is there, and we use what is not there.",
     "link": "Laozi was speaking about emptiness, not about engineering. The lesson's science gives a small picture of it. The fulcrum and the axle do no work and do not move, yet every lever and wheel depends on that still point."
    },
    {
-    "source": "Thiruvalluvar, Thirukkural, kural 118",
+    "source": "Thiruvalluvar, Thirukkural, the couplet on the balance beam",
     "teaching": "Like a balance beam that holds level and weighs truly, not leaning to one side is the ornament of the wise.",
     "link": "The poet took the balance as a picture of fairness. The lesson adds a detail the picture hides: a level beam does not mean equal weights. It means that weight and distance have been counted together. Fair weighing has to look at where each thing stands."
    },
    {
-    "source": "Bhagavad Gita, chapter 2, verse 48",
+    "source": "Bhagavad Gita, the verse on evenness in success and failure",
     "teaching": "Act while staying steady, the same in success and in failure. This evenness is called yoga.",
     "link": "The verse is about the mind, and it does not mention levers. A balanced beam shows evenness of a simple kind. Forces still press on both sides. The beam is level because they are matched, not because they are absent."
    }
@@ -691,43 +691,8 @@
   "note": "Deep fields only. Nothing here was tried by hand. The Coin and Ruler Balance is a design on paper. A ruler on a round pencil is fiddly, so the balance should be made easier with a pencil that has flat sides, or with the ruler hung from a thread at its middle. Coins must be of the same kind and year style, since coins of one value can differ in weight. Small differences mean the balance will usually be close to the rule and not exact, so the writer of the experiment should say 'about'. Coins are a choking risk for children under five. The body figures (4 centimetres, 30 centimetres, about seven times) are rounded adult values and a child's arm will differ. The story's weights are invented. No quiz answer should rest on a fact in the verify list.",
   "main_investigation": "The Coin and Ruler Balance: balance a 30 centimetre ruler across a flat-sided pencil, put a stack of same-kind coins at a measured distance on one side, and guess, then find, where fewer coins must sit on the other side to balance. Try at least four pairs, record number of coins and distance for each side, and look for the rule that number times distance matches. Then use the rule to predict a new case before testing it. Backup: hang the ruler from a thread tied at its middle and hang the coins in small paper cups or from tape.",
   "verify": [
-   "The Mohist canon (Mo Jing) describes a balance beam and the effect of a weight's distance, about the 4th to 3rd century BCE.",
-   "Pappus of Alexandria recorded Archimedes' saying about moving the Earth, roughly 600 years after Archimedes.",
-   "Harappan cube weights: in the smaller sizes each is about double the one before. Dholavira is a Harappan city in Gujarat, about 4,500 years ago.",
-   "Thirukkural kural 118 is the balance-beam verse.",
-   "The 'Mechanical Problems' is from Aristotle's school, about 300 BCE, author uncertain, and treats machines as a wonder.",
-   "Galileo's book on mechanics, about 1600, and his point that nature cannot be tricked.",
-   "The wheelbarrow in China about 1,800 years ago.",
-   "Names: etram, picottah, dhenkli, adakka kathi, sarota, pakkad, chimta, idukki, tarazu, tharasu, attukal.",
-   "On large etrams a person walked along the beam to tip it.",
-   "Biceps tendon about 4 centimetres below the elbow and hand about 30 centimetres away in an adult, giving a ratio of roughly seven.",
-   "The triceps as a first-class lever, the nodding head as a first-class lever, the knee as a third-class lever, and the kneecap lengthening the effort arm.",
-   "That anatomists and teachers really do argue about the class of the foot on tiptoe.",
-   "Sheila Patek, 2004, peacock mantis shrimp strike at about 80 kilometres per hour.",
-   "Moles have short, thick arm bones with muscle attachments far from the joint. Horses carry their leg muscles high up.",
-   "A screw jack wastes more than half the work put in.",
-   "Bhaskara II's mercury wheel, about 1150 CE, in the Siddhanta Shiromani, and its travel to the Arab world and Europe.",
-   "The Paris Royal Academy of Sciences stopped examining perpetual motion designs in 1775.",
-   "Hermann von Helmholtz, 1847, on the conservation of energy. James Joule, 1840s.",
-   "Ernst Mach's criticism of Archimedes' proof, 1883. Emmy Noether's theorem, 1918.",
-   "The ear's bones multiply force by about 1.3 times.",
-   "Myosin molecules have a part that scientists call the lever arm.",
-   "The India Mark II hand pump was designed in India in the 1970s.",
-   "Brihadisvara temple finished about 1010 CE, about 60 metres high, with the ramp account uncertain.",
-   "Hero of Alexandria's five simple machines, about the 1st century CE. Franz Reuleaux, 1875.",
-   "Julius Wolff, 1892. Thicker bone in a tennis player's racket arm. Bone loss in astronauts.",
-   "Gavin Hunt, 1996, on New Caledonian crows. Christophe Boesch and Hedwige Boesch-Achermann on chimpanzees cracking nuts.",
-   "Well-beams in Mesopotamia and Egypt about 4,000 years ago.",
-   "Tao Te Ching chapter 11 and Bhagavad Gita 2.48 wording.",
-   "A door handle about 80 centimetres from the hinges is a round figure.",
-   "Back teeth bite harder because they sit nearer the jaw hinge.",
-   "In the model arm, a string 2 centimetres from the elbow with the hand 17 centimetres away should move the hand about 8 times as far as the string.",
-   "A plain ruler on a hexagonal pencil balances 3 coins at 4 centimetres against 1 coin near 12 centimetres, to within about a centimetre.",
-   "The ear's bones: each only a few millimetres long.",
-   "Wolff's law and the thicker bone of a racket arm are used in 'agreed'. Biologists' view of bone and muscle adapting to load.",
-   "The idea of Bhaskara's wheel travelling to the Arab world and Europe is often said, not proved.",
-   "Hand chakki handle sits near the rim of the top stone.",
-   "The card strip model in the price-of-a-lever test: the dots moved by the two ends of a strip pivoted on a fastener follow the ratio of the arms (this holds for straight-line distances between dots)."
+   "Checked 3 Dec 2026: unverified, no source found in a quick search: Mohist Canon (Mo Jing) content (scholars read the beam passage as about weight and distance; text now says 'is read as'); Mechanical Problems dated about 300 BCE; etram, picottah, dhenkli and other regional lever names, and a person walking along a large etram beam; Hero of Alexandria's five machines about the 1st century CE; Franz Reuleaux 1875; Emmy Noether 1918 (date); thicker bone in a tennis player's racket arm and bone loss in astronauts (now 'are said to show'); Gavin Hunt's crow study (now 'the 1990s'); moles and horses muscle attachment; back teeth bite harder near the jaw hinge; door handle about 80 centimetres from hinges; myosin 'lever arm'; Bhaskara II's wheel being in the Siddhanta Shiromani; the 1.3 ear-bone lever factor (varies with frequency and species, now 'by the usual account'); Harappan weights from Dholavira (binary pattern confirmed, site not checked); card-strip, model-arm and coin-balance figures are paper designs not tried by hand.",
+   "Checked 3 Dec 2026: unverified, verse wording for Tao Te Ching chapter 11, Thirukkural kural 118 and Bhagavad Gita 2.48: the text is a paraphrase and the sources are now named generally; a translator check is still wanted."
   ],
   "flashcard_words": [
    "lever",

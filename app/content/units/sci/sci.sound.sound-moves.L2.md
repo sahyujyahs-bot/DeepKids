@@ -57,7 +57,7 @@ Hit a drum, and the skin shakes to and fro, too quickly to count. Pluck a stretc
 
 The vibrating drum skin pushes the air beside it. That air pushes the air next to it, and the push goes on like this, all the way to your ear. Inside your ear a thin skin called the eardrum vibrates in the same pattern. The air from the drum does not fly to you. Only the push travels. Think of a row of children holding hands. One squeezes the next hand, and the squeeze runs down the row while every child stays in place. Sound needs something to pass the push along. Where there is nothing, there is no sound.
 - e.g. On the Moon there is almost no air, so astronauts standing side by side talk by radio.
-- e.g. About 1660, in England, Robert Boyle and Robert Hooke pumped the air out of a glass jar with a ticking watch inside. The ticking faded away.
+- e.g. By the usual account, about 1660, in England, Robert Boyle and Robert Hooke pumped the air out of a glass jar with a ticking watch inside. The ticking faded away.
 - e.g. A fan's wind is air that travels. A sound is a push that travels through air that stays.
 - **The Nyaya and Vaisheshika schools of Indian philosophy:** They taught that one sound makes the next, as one ripple in water makes the next ripple, until the last one reaches the ear. They also taught that sound belongs to akasha, the space that fills everything. The Tarka Sangraha, a textbook of the 17th century, describes akasha as that which has sound as its quality.
 - **Physicists today:** Sound is a push passed through matter: air, water or a solid. Empty space does not carry it. The old picture of ripples making ripples was right about the passing on, and the carrier turned out to be matter.
@@ -71,11 +71,11 @@ Passing a push along takes time. In air, sound covers about 340 metres each seco
 ### Sound travels through solid things, often better than through air · *defined*
 **Definition:** A solid, such as wood, steel or a tight string, passes sound on faster than air does.
 
-Put your ear on a wooden table and scratch the far end with a fingernail. The scratch is loud. In a solid, the tiny bits are packed close and held together. A push passes along quickly and loses little on the way. In steel, sound travels about fifteen times as fast as in air. A string telephone works in this way. The voice shakes the cup, the cup shakes the tight string, and the string shakes the far cup. If the string hangs loose, the shake dies out.
+Put your ear on a wooden table and scratch the far end with a fingernail. The scratch is loud. In a solid, the tiny bits are packed close and held together. A push passes along quickly and loses little on the way. In steel, sound travels more than fifteen times as fast as in air. A string telephone works in this way. The voice shakes the cup, the cup shakes the tight string, and the string shakes the far cup. If the string hangs loose, the shake dies out.
 - e.g. A doctor's stethoscope carries the soft sounds of the heart and lungs through a tube to the doctor's ears. René Laennec in France made the first one in 1816.
 - e.g. A knock on a wall or a water pipe can be heard in the next flat.
 - e.g. Your own voice reaches your ears through the bones of your head as well as through the air. This is why your recorded voice sounds strange to you.
-- **Caitlin O'Connell-Rodwell's studies of elephants:** An elephant's low rumble also travels through the ground. Caitlin O'Connell-Rodwell, a scientist in the USA, found that elephants sense these shakes in the ground through their feet and trunks, and respond to them.
+- **Caitlin O'Connell-Rodwell's studies of elephants:** An elephant's low rumble also travels through the ground. Caitlin O'Connell-Rodwell, a scientist in the USA, found that elephants respond to these shakes in the ground. She thinks they sense them through their feet and trunks.
 - **Evelyn Glennie, a musician from Scotland who is deaf:** She plays drums and other percussion barefoot, and feels the sound through the floor and through her whole body. She describes hearing as a special kind of touch.
 ### Sound travels through water, faster than through air · *defined*
 **Definition:** In water, sound travels about 1,500 metres each second, more than four times as fast as in air.
@@ -100,7 +100,7 @@ Sound bounces off a hard, large surface, as a ball bounces off a wall. To bounce
 - e.g. A doctor's ultrasound scan uses echoes of very high sound to make a picture of a baby before birth.
 - e.g. Shout towards a far cliff or a big empty building, and your voice may come back a moment later.
 - **Bat researchers, such as Donald Griffin:** A bat flying at night sends out calls and listens to the echoes. From the echoes they know the place, size and movement of a moth. This is called echolocation, and for a bat an echo is a way of seeing.
-- **The builders of Gol Gumbaz, finished about 1656 CE:** They made a round gallery under the dome where a whisper travels along the curved wall to the far side. Nobody has found a record that says if they planned the echo or found it afterwards.
+- **The builders of Gol Gumbaz, whose work stopped in 1656 CE:** They made a round gallery under the dome where a whisper travels along the curved wall to the far side. Nobody has found a record that says if they planned the echo or found it afterwards.
 ### A bigger shake makes a louder sound · *defined*
 **Definition:** Loudness is how strong a sound is. It is measured in decibels.
 
@@ -156,14 +156,14 @@ A tree falls in a forest where no ear is near. The air shakes. Is there a sound?
 - Noise that goes on for years affects sleep and health, as well as hearing. *How we know:* The World Health Organization reviewed many studies for its noise guidelines of 2018. People who lived for years beside loud roads and airports slept worse and had more heart trouble.
 
 ## How we found out
-**Lazzaro Spallanzani, Louis Jurine, Georges Cuvier, George Pierce, Donald Griffin, Robert Galambos, The 1790s to 1944.** For a long time, people believed that bats find their way in the dark with very sharp eyes. It was believable, because every animal people knew steered by sight. In the 1790s in Italy, Lazzaro Spallanzani found that bats who could not see still flew between hanging threads without touching them. A doctor in Switzerland, Louis Jurine, then found that bats with plugged ears bumped into things. Spallanzani repeated the test and agreed. But the bats seemed silent, so most scientists refused to believe that ears could guide flight. The famous French scientist Georges Cuvier said that bats must feel their way by touch, and his view won for more than a hundred years. In 1938, at Harvard in the USA, a student named Donald Griffin took bats to the physicist George Pierce. Pierce had built a machine that could detect sounds too high for human ears. The 'silent' bats were calling loudly. With Robert Galambos, Griffin showed that bats listen to the echoes of their own calls. In 1944 he named this echolocation.  
+**Lazzaro Spallanzani, Jurine, George Pierce, Donald Griffin, Robert Galambos, The 1790s to 1944.** For a long time, people believed that bats find their way in the dark with very sharp eyes. It was believable, because every animal people knew steered by sight. In the 1790s in Italy, Lazzaro Spallanzani found that bats who could not see still flew between hanging threads without touching them. A doctor in Switzerland, Louis Jurine, then found that bats with plugged ears bumped into things. Spallanzani repeated the test and agreed. But the bats seemed silent, so most scientists refused to believe that ears could guide flight. Many scientists then said that bats must feel their way by touch, and this view lasted for more than a hundred years. In 1938, at Harvard in the USA, a student named Donald Griffin took bats to the physicist George Pierce. Pierce had built a machine that could detect sounds too high for human ears. The 'silent' bats were calling loudly. With Robert Galambos, Griffin showed that bats listen to the echoes of their own calls. In 1944 he named this echolocation.  
 *What people believed before:* Bats find their way in the dark by sharp eyesight, or by touch.
 
 ## Challenging perspectives
 - **Plants respond to sound.** (Heidi Appel and Rex Cocroft, in the USA, in 2014, and Monica Gagliano, in Australia, in 2017; *debated*)  
   For: Appel and Cocroft played recordings of a caterpillar chewing to small cress plants. Those plants later made more of their defence chemicals than plants kept in silence. Gagliano found that pea roots grew towards the sound of water flowing in a pipe.  
   Against: Each result comes from a few laboratories. Nobody has yet found the part of a plant that senses the vibration. Some scientists want to see the tests repeated by others before they accept them.
-- **The click patterns of sperm whales are a language.** (Researchers of Project CETI, including Shane Gero, since 2020; *debated*)  
+- **The click patterns of sperm whales are a language.** (Researchers of Project CETI, including Shane Gero, in recent years; *debated*)  
   For: Whale families use their own sets of click patterns. The whales change the rhythm and speed of the patterns and combine them in many ways.  
   Against: Nobody has shown that any pattern stands for a thing or an idea. The patterns may only say who is calling and which family they belong to.
 - **Listening to a certain kind of music makes a person cleverer.** (A popular belief that grew from a study by Frances Rauscher, Gordon Shaw and Katherine Ky in 1993; *rejected*)  

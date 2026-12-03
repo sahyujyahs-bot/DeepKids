@@ -295,7 +295,8 @@
    ],
    "subtopic_levels": [
     "sci.me-and-others.me-and-others.L1",
-    "sci.me-and-others.playing-fair.L1"
+    "sci.me-and-others.playing-fair.L1",
+    "sci.me-and-others.about-me.L1"
    ],
    "chapters": [
     "C1-3.1",
@@ -1273,7 +1274,8 @@
    ],
    "subtopic_levels": [
     "sci.electricity.simple-circuits.L3",
-    "sci.electricity.static-and-charge.L3"
+    "sci.electricity.static-and-charge.L3",
+    "sci.electricity.switches.L3"
    ],
    "chapters": []
   },
@@ -1882,7 +1884,8 @@
     "sci.states.evaporation-and-condensation.L3",
     "sci.states.dissolving.L3",
     "sci.states.crystals.L3",
-    "sci.states.liquids-up-close.L3"
+    "sci.states.liquids-up-close.L3",
+    "sci.states.expanding-when-hot.L3"
    ],
    "chapters": []
   },
@@ -3928,7 +3931,9 @@
    ],
    "subtopic_levels": [
     "sci.community.getting-around.L1",
-    "sci.community.sending-messages.L1"
+    "sci.community.sending-messages.L1",
+    "sci.community.festivals-around-me.L1",
+    "sci.community.playing-fair.L1"
    ],
    "chapters": [
     "O3-2",
@@ -3937,6 +3942,21 @@
     "O3-3",
     "O3-10"
    ]
+  },
+  {
+   "id": "sci.sky.L2",
+   "subject": "sci",
+   "topic": "sky",
+   "name": "Sun, Moon, stars and planets",
+   "strand": "Earth and space",
+   "level": 2,
+   "classes": [
+    2
+   ],
+   "subtopic_levels": [
+    "sci.sky.sun-moon-stars.L2"
+   ],
+   "chapters": []
   }
  ],
  "subtopic_levels": [
@@ -34875,6 +34895,132 @@
     3
    ],
    "covers": "Water rises as vapour from sea, rivers, puddles and plants; cools and gathers into clouds; falls as rain; kinds of clouds; the monsoon in India and how families and farmers wait for it; rain gauges and measuring rain; the water cycle without false simplifying.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.me-and-others.about-me.L1",
+   "subject": "sci",
+   "topic": "me-and-others",
+   "topic_name": "Me and others",
+   "strand": "Body and health",
+   "topic_level": "sci.me-and-others.L1",
+   "subtopic": "about-me",
+   "name": "About me: my name, my body and what I can do",
+   "level": 1,
+   "classes": [
+    1
+   ],
+   "covers": "Who I am in simple ways: my name and what it means, what I look like, what I like and can do, what I am learning; everyone is different and the same; a body that is mine; no family details are asked of the child; made as a card to draw and share by choice.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.community.festivals-around-me.L1",
+   "subject": "sci",
+   "topic": "community",
+   "topic_name": "Community and neighbourhood",
+   "strand": "People and society",
+   "topic_level": "sci.community.L1",
+   "subtopic": "festivals-around-me",
+   "name": "Festivals around me: lights, colours, food and sharing",
+   "level": 1,
+   "classes": [
+    1
+   ],
+   "covers": "What a festival is: a day or days when many people gather, remember, eat, sing and share; festivals of different seasons, faiths and regions in India (Pongal, Onam, Bihu, Baisakhi, Eid, Diwali, Christmas, Durga Puja, Buddha Purnima, Navroz and local ones); what is shared (lights, colours, food, music, giving); caring for people and the place at a festival (no heaped litter, safe lights, quiet for neighbours); no festival is better than another; never assume what a child's family celebrates.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.community.playing-fair.L1",
+   "subject": "sci",
+   "topic": "community",
+   "topic_name": "Community and neighbourhood",
+   "strand": "People and society",
+   "topic_level": "sci.community.L1",
+   "subtopic": "playing-fair",
+   "name": "Playing fair: games and rules",
+   "level": 1,
+   "classes": [
+    1
+   ],
+   "covers": "Indoor and outdoor games; why games have rules and who makes them; taking turns, being fair, losing kindly, including everyone, including children who play differently; making and changing a rule together; safe play.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.sky.sun-moon-stars.L2",
+   "subject": "sci",
+   "topic": "sky",
+   "topic_name": "Sun, Moon, stars and planets",
+   "strand": "Earth and space",
+   "topic_level": "sci.sky.L2",
+   "subtopic": "sun-moon-stars",
+   "name": "Sun, Moon and stars: what we see and when",
+   "level": 2,
+   "classes": [
+    2
+   ],
+   "covers": "What we see in the day sky and the night sky; the Sun's path and shadows; the Moon's changing shape over about a month; stars and why we see them only at night; how people in India and elsewhere have watched the sky (festivals, calendars, farmers, sailors); never look at the Sun directly.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.states.expanding-when-hot.L3",
+   "subject": "sci",
+   "topic": "states",
+   "topic_name": "Solids, liquids, gases and particles",
+   "strand": "Matter",
+   "topic_level": "sci.states.L3",
+   "subtopic": "expanding-when-hot",
+   "name": "Things grow when warm: expanding with heat",
+   "level": 3,
+   "classes": [
+    3
+   ],
+   "covers": "Materials expand when heated and shrink when cooled; gaps in bridges and railway lines; a tight lid that opens in hot water; a bottle and a balloon; thermometers; why wires sag in summer; why different materials expand differently; heat, not warmth, is the word; safe hot-water handling by a grown-up.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.electricity.switches.L3",
+   "subject": "sci",
+   "topic": "electricity",
+   "topic_name": "Electricity",
+   "strand": "Physics",
+   "topic_level": "sci.electricity.L3",
+   "subtopic": "switches",
+   "name": "Switches: opening and closing a circuit",
+   "level": 3,
+   "classes": [
+    3
+   ],
+   "covers": "A switch opens or closes a circuit; a working circuit with a battery, bulb and wire; making a switch from clips, foil or paper; materials that carry current and ones that stop it; switches in a home and why they are on the live side (said simply); no wall sockets or mains for any activity; hands off sockets; emergency 112.",
    "chapters": [],
    "verify": [],
    "prerequisites": [],

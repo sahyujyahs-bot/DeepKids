@@ -1,0 +1,90 @@
+{
+ "unit": "sci.forces.simple-machines.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "Archimedes wrote the rule down and proved it from simple starting points. One of them was that equal weights at equal distances balance. He is said to have declared: give me a place to stand, and I shall move the Earth. A later writer, Pappus, recorded that saying about 500 years after Archimedes lived."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A joint is a place where two bones meet and can move. Bend your arm and feel the front of your upper arm bulge. That is the biceps muscle. A second muscle under it, the brachialis, helps. A muscle is joined to a bone by a tough cord called a tendon. The tendon of the biceps is fixed to your forearm about 5 centimetres below the elbow in an adult. The hand is about 30 centimetres or more from the elbow. So the load arm is roughly seven times the effort arm. To hold a 1 kilogram packet of sugar, which weighs about 10 newtons, the biceps must pull with roughly 70 newtons."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A joint is a place where two bones meet and can move. Bend your arm and feel the front of your upper arm bulge. That is the biceps muscle. A second muscle under it, the brachialis, helps. A muscle is joined to a bone by a tough cord called a tendon. The tendon of the biceps is fixed to your forearm about 4 centimetres below the elbow in an adult. The hand is about 30 centimetres or more from the elbow. So the load arm is roughly six times the effort arm. To hold a 1 kilogram packet of sugar, which weighs about 10 newtons, the biceps must pull with roughly 70 newtons."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A joint is a place where two bones meet and can move. Bend your arm and feel the front of your upper arm bulge. That is the biceps muscle. A second muscle under it, the brachialis, helps. A muscle is joined to a bone by a tough cord called a tendon. The tendon of the biceps is fixed to your forearm about 4 centimetres below the elbow in an adult. The hand is about 30 centimetres or more from the elbow. So the load arm is roughly seven times the effort arm. To hold a 1 kilogram packet of sugar, which weighs about 10 newtons, the biceps must pull with roughly 60 newtons."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.4.q",
+   "value": "Your biceps must pull about six times harder than the weight in your hand. If you could redesign the arm, would you move the muscle? What would you lose?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.explanation",
+   "value": "Their book, the Mo Jing, is read as describing a balance beam. It notes that a weight hung farther along the beam pulls the beam down more than the same weight hung near the middle. They seem to have reached the idea separately from the Greeks."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "People used levers long before anyone could explain them. Farmers in Mesopotamia and Egypt were lifting water with well-beams about 4,000 years ago, and traders in the Harappan cities were weighing with balances. For a long time the lever seemed like a trick. About 300 BCE, a Greek writer of Aristotle's school wondered how a small force could beat a great weight, and called it a wonder. It was believable: a child on a crowbar really does move a rock that ten adults cannot. In China, the Mohists are read as saying that a weight farther along a beam counts for more. About 250 BCE, Archimedes of Syracuse stated the exact rule and gave a proof of it. Still the feeling of a free gift remained, and inventors hunted for a machine that would run for ever. About 1600, Galileo showed where the gift is paid for: the small force must travel farther. In the 1840s, James Joule and others showed that energy is never made from nothing. The lever was no trick after all. It was a fair exchange."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 1892 the German surgeon Julius Wolff studied many cut bones. He showed that the fine struts inside a bone line up along the directions of the forces on it. Later studies are said to show that the bone of a tennis player's racket arm is clearly thicker than the bone of the other arm. Astronauts who float without weight for months lose bone."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In the forests of New Caledonia, crows shape twigs and leaf edges into tools and use them to prise insects out of wood. The biologist Gavin Hunt described this in the 1990s. Chimpanzees in West Africa crack nuts with stone hammers, as Christophe Boesch and Hedwige Boesch-Achermann recorded from the 1980s."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "People used levers long before anyone could explain them. Farmers in Mesopotamia and Egypt were lifting water with well-beams thousands of years ago, and traders in the Harappan cities were weighing with balances. For a long time the lever seemed like a trick. About 300 BCE, a Greek writer of Aristotle's school wondered how a small force could beat a great weight, and called it a wonder. It was believable: a child on a crowbar really does move a rock that ten adults cannot. In China, the Mohists wrote that a weight farther along a beam counts for more. About 250 BCE, Archimedes of Syracuse stated the exact rule and gave a proof of it. Still the feeling of a free gift remained, and inventors hunted for a machine that would run for ever. About 1600, Galileo showed where the gift is paid for: the small force must travel farther. In the 1840s, James Joule and others showed that energy is never made from nothing. The lever was no trick after all. It was a fair exchange."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "The ear's chain of bones multiplies the force by about 1.3 times, by the usual account."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.who",
+   "value": "Thiruvalluvar, in the Thirukkural, the couplet on the balance beam"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Tao Te Ching, the chapter on the wheel's hub"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Thiruvalluvar, Thirukkural, the couplet on the balance beam"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Bhagavad Gita, the verse on evenness in success and failure"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 3 Dec 2026: unverified, no source found in a quick search: Mohist Canon (Mo Jing) content (scholars read the beam passage as about weight and distance; text now says 'is read as'); Mechanical Problems dated about 300 BCE; etram, picottah, dhenkli and other regional lever names, and a person walking along a large etram beam; Hero of Alexandria's five machines about the 1st century CE; Franz Reuleaux 1875; Emmy Noether 1918 (date); thicker bone in a tennis player's racket arm and bone loss in astronauts (now 'are said to show'); Gavin Hunt's crow study (now 'the 1990s'); moles and horses muscle attachment; back teeth bite harder near the jaw hinge; door handle about 80 centimetres from hinges; myosin 'lever arm'; Bhaskara II's wheel being in the Siddhanta Shiromani; the 1.3 ear-bone lever factor (varies with frequency and species, now 'by the usual account'); Harappan weights from Dholavira (binary pattern confirmed, site not checked); card-strip, model-arm and coin-balance figures are paper designs not tried by hand.",
+    "Checked 3 Dec 2026: unverified, verse wording for Tao Te Ching chapter 11, Thirukkural kural 118 and Bhagavad Gita 2.48: the text is a paraphrase and the sources are now named generally; a translator check is still wanted."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

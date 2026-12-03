@@ -1,0 +1,27 @@
+{
+ "unit": "sci.forces.simple-machines.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A joint is a place where two bones meet and can move. Bend your arm and feel the front of your upper arm bulge. That is the biceps muscle. A second muscle under it, the brachialis, helps. A muscle is joined to a bone by a tough cord called a tendon. The tendon of the biceps is fixed to your forearm about 5 centimetres below the elbow in an adult. The hand is about 30 centimetres or more from the elbow. So the load arm is roughly six times the effort arm. To hold a 1 kilogram packet of sugar, which weighs about 10 newtons, the biceps must pull with roughly 60 newtons."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "People used levers long before anyone could explain them. Farmers in Mesopotamia and Egypt were lifting water with well-beams thousands of years ago, and traders in the Harappan cities were weighing with balances. For a long time the lever seemed like a trick. About 300 BCE, a Greek writer of Aristotle's school wondered how a small force could beat a great weight, and called it a wonder. It was believable: a child on a crowbar really does move a rock that ten adults cannot. In China, the Mohists are read as saying that a weight farther along a beam counts for more. About 250 BCE, Archimedes of Syracuse stated the exact rule and gave a proof of it. Still the feeling of a free gift remained, and inventors hunted for a machine that would run for ever. About 1600, Galileo showed where the gift is paid for: the small force must travel farther. In the 1840s, James Joule and others showed that energy is never made from nothing. The lever was no trick after all. It was a fair exchange."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "When the muscle shortens by 1 centimetre, the hand moves about 6 centimetres in the same time."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Coin and Ruler Balance, one coin far from the pencil balanced three coins near it. Your elbow is the same ruler used the other way round. The muscle pulls close to the joint, and your hand is far from it. So, for an adult, the muscle pulls about six times harder than the weight you hold. Your hand moves about six times as far. The rule you found on the table had been at work inside your arm all along."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -76,7 +76,7 @@ When you speak, your throat shakes the air, and the shaking air reaches a listen
 - e.g. People who are blind can read with their fingertips, using raised dots called Braille.
 - e.g. A nod means 'yes' in many places. In much of South India a sideways wobble of the head can mean 'yes' or 'all right'.
 - **Honeybees, whose dance Karl von Frisch decoded:** A worker bee who has found flowers dances on the comb. The direction and length of her dance tell her sisters where to fly. Karl von Frisch in Austria worked this out over many years, and won a Nobel Prize in 1973.
-- **William Stokoe, a teacher in the USA, in 1960:** Many hearing people then believed that signing was only acting things out. Stokoe showed that American Sign Language has grammar, as every spoken language has. Deaf communities had always known this.
+- **William Stokoe, a teacher in the USA, in 1960:** Many hearing people then believed that signing was only acting things out. Stokoe showed that the signs of American Sign Language are built from small parts, as spoken words are built from sounds. Later work showed its grammar too. Deaf communities had always known this.
 ### A voice fades with distance, so people made louder carriers: drums, bells and flags · *defined*
 **Definition:** A signal is a simple sound, light or movement with an agreed meaning, used to send a message far.
 
@@ -143,7 +143,7 @@ Messages are not only for news and work. A lullaby is a message. A film song on 
 - e.g. Antakshari is a game of sending songs back and forth.
 - e.g. A cricket commentary on the radio lets you follow a match with your ears.
 - e.g. Making a card and posting it gives joy twice: once to the maker and once to the receiver.
-- **Marc Bekoff and other researchers of dog play:** A dog who wants to play drops the front legs low and keeps the back end up. This 'play bow' tells the other dog that the chasing to come is a game. Marc Bekoff in the USA studied these bows for many years.
+- **Marc Bekoff and other researchers of dog play:** A dog who wants to play drops the front legs low and keeps the back end up. This 'play bow' tells the other dog that the chasing to come is a game. Marc Bekoff in the USA studied these bows for many years. Other researchers think the bow may do other jobs too, so this is still discussed.
 - **Villu Paatu singers of Tamil Nadu:** A lead singer tells a story in song while striking a long bow hung with bells, and a second group answers back. The listeners are part of the telling.
 ### A message can change each time it is passed on · *defined*
 **Definition:** A rumour is a message passed from person to person that nobody has checked.
@@ -152,7 +152,7 @@ When you pass a message on, you first take it in. Then you make it again in your
 - e.g. 'The school gate will be painted tomorrow' can turn into 'school is shut tomorrow' after a few tellings.
 - e.g. A drawing copied from a copy of a copy drifts further from the first drawing each time.
 - e.g. A message that is written down and shown changes less than a message retold from memory.
-- **Frederic Bartlett, a psychologist in England, in 1932:** He asked people to retell a story, each one to the next. The story got shorter, odd details vanished, and people changed things to fit what they already knew.
+- **Frederic Bartlett, a psychologist in England, in 1932:** He asked people to retell a story, some again and again, and some passing it on from one person to the next. The story got shorter, odd details vanished, and people changed things to fit what they already knew.
 - **Phone and computer engineers:** A phone sends a few extra check numbers along with each message. If the numbers do not add up on arrival, the phone knows that something changed on the way, and asks for the message again.
 ### Some messages are wrong, and some are made to trick · *defined*
 **Definition:** To check a message is to find out who sent it and whether it is true, before believing it or passing it on.
@@ -166,7 +166,7 @@ A message can be wrong by mistake. A message can also be made to trick people. A
 ### Words can hurt though they touch nothing, so we send messages kindly · *defined*
 **Definition:** An unkind message is one meant to hurt, frighten or leave someone out.
 
-A push hurts the body. An unkind word hurts feelings, and that hurt can last longer. Unkind messages can come as teasing, as a note or on a phone. If one reaches a child, the fault is never the child's. The thing to do is not to answer back, to keep the message, and to show a trusted grown-up. When you are the sender, you choose. Say who you are when you call. Greet, listen and take turns. Ask before you take or send anyone's picture. Before you send, ask: would I say this to their face? If someone is in danger and needs help at once, call 112. It is free. If a message worries you and no trusted grown-up is near, Childline 1098 is a free helpline for children.
+A push hurts the body. An unkind word hurts feelings, and that hurt can last longer. Unkind messages can come as teasing, as a note or on a phone. If one reaches a child, the fault is never the child's. The thing to do is not to answer back, to keep the message, and to show a trusted grown-up. When you are the sender, you choose. Say who you are when you call. Greet, listen and take turns. Ask before you take or send anyone's picture. Before you send, ask: would I say this to their face? If someone is in danger and needs help at once, call 112. It is free. If a message worries you and no trusted grown-up is near, Childline 1098 is, in many places, a free helpline for children.
 - e.g. A written message has no face and no voice, so a joke can read as an insult. Kind words make your meaning clear.
 - e.g. Leaving someone out of a game on purpose sends a message too, without any words.
 - e.g. A thank-you call or a get-well card costs little and can change someone's whole day.
@@ -177,7 +177,7 @@ When a caterpillar chews a leaf, many plants give off a smell into the air. Near
 - e.g. Ants lay a trail of smell that shows other ants the way to food.
 - e.g. Fireflies flash patterns of light to find each other at night.
 - e.g. Bacteria give off chemicals and sense how much is around them, which tells them how many of their kind are near.
-- **Ian Baldwin and Jack Schultz, biologists in the USA, in 1983:** They found that undamaged tree seedlings changed the chemistry of their leaves when damaged seedlings were kept in the same air. They said the plants were communicating.
+- **Ian Baldwin and Jack Schultz, biologists in the USA, in 1983:** They found that undamaged tree seedlings changed the chemistry of their leaves when damaged seedlings were kept in the same air. They said the plants were communicating. Later scientists questioned how the tests were done, and the idea is still debated.
 - **John Maynard Smith and David Harper, in their book 'Animal Signals', in 2003:** They kept two words apart. A signal is made in order to change what another being does. A cue is something that another being simply notices. By this test, the smell of a chewed leaf might be only a cue.
 - **Monica Gagliano, a plant scientist in Australia:** Plants sense, remember, choose and communicate. She argues that the doubt comes from a habit of measuring every being against animals with brains.
 
@@ -647,7 +647,7 @@ Above them the Moon was round and bright. Ravi wondered who had first told the s
 - A drum code has 1 tap for 'come', 2 taps for 'stop' and 3 taps for 'thank you'. How many taps send 'stop', then 'stop', then 'come'? **5 taps, because 2 and 2 and 1 make 5.**. 'Stop' is 2 taps, twice, so 2 + 2 = 4. Then 'come' is 1 more tap, so 4 + 1 = 5. (queues `math.addition-subtraction.word-problems.L1`)
 
 ## Song
-Look Right, Look Left, Look Right (sci.community.L1): Topic-level song
+Look Left, Look Right, Look Left (sci.community.L1): Topic-level song
 
 ## Links
 
