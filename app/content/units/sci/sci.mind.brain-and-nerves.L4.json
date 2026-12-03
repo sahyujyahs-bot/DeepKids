@@ -227,7 +227,7 @@
    "concept": "Different parts of the brain do different work, and no part works alone",
    "status": "defined",
    "definition": "Some regions of the brain are needed for particular tasks, such as seeing or speaking. Every real task uses many regions working together across both halves.",
-   "description": "In 1861 the French doctor Paul Broca examined the brain of a patient who had understood speech but could say only one syllable. A region on the left side, towards the front, was damaged. That region is needed for producing speech in most people. Sight is worked on at the back of the brain. A strip across the top controls movement, and the left half of the brain moves the right side of the body. So the brain does have a map. But pictures of working brains show that even reading one word uses many regions on both sides, linked by a thick bridge of fibres.",
+   "description": "In 1861 the French doctor Paul Broca examined the brain of a patient who seemed to understand speech but could say only one syllable. A region on the left side, towards the front, was damaged. That region is needed for producing speech in most people. Sight is worked on at the back of the brain. A strip across the top controls movement, and the left half of the brain moves the right side of the body. So the brain does have a map. But pictures of working brains show that even reading one word uses many regions on both sides, linked by a thick bridge of fibres.",
    "examples": [
     "A hard knock on the back of the head can make a person 'see stars', because the seeing region is there.",
     "The brain itself has no pain sensors. Surgeons can operate on it while the patient is awake and talking, which helps them avoid the speech regions.",
@@ -278,7 +278,7 @@
     },
     {
      "who": "Alice Lee in 1901, and Gina Rippon, a British neuroscientist writing in 2019",
-     "explanation": "Size tells us about body size, not ability. Rippon adds that the small average differences between men's and women's brains are far smaller than the differences between any two people. Experience also shapes them."
+     "explanation": "Size tells us about body size, not ability. Rippon adds that the average differences between men's and women's brains are small and overlap a great deal, and that lives shape brains. Experience also shapes them."
     }
    ],
    "art": "A sperm whale, an elephant, a human, a crow and a honeybee in a row, each with their brain drawn beside them and a small picture of something that animal does well.",
@@ -305,7 +305,7 @@
    "definition": "Living beings with no neurons carry electrical and chemical signals too, and some change their behaviour with experience. Scientists disagree about whether to call this thinking.",
    "description": "Thinking is a basic process of life: sensing, sending signals, comparing and choosing. Neurons are one kind of equipment for the work. Touch a touch-me-not plant, and an electrical signal runs along the leaf and the leaflets fold. In the early 1900s in Kolkata, Jagadish Chandra Bose built instruments fine enough to record such signals in plants. A Venus flytrap shuts only after two touches within about half a minute, so the plant keeps count. A slime mould, who is a single giant cell, can find the shortest path through a maze to food. Many scientists describe all this as automatic responses and reserve 'thinking' for animals with brains.",
    "examples": [
-    "In 2018 Masatsugu Toyota, Simon Gilroy and their team filmed a signal spreading from a bitten leaf to far leaves. It moved at about one millimetre each second. The chemical that carried it also carries messages at many of our own synapses.",
+    "In 2018 Masatsugu Toyota, Simon Gilroy and their team filmed a signal spreading from a bitten leaf to far leaves. The signal reached distant leaves within about two minutes. The chemical that carried it also carries messages at many of our own synapses.",
     "In 2014 Monica Gagliano reported that touch-me-not plants dropped gently many times stopped folding their leaves, and still held back weeks later. Some researchers question her methods.",
     "In 2000 Toshiyuki Nakagaki showed a slime mould shrinking their body to the shortest route between two food sources in a maze."
    ],
@@ -326,7 +326,7 @@
    "concept": "Heart or head? The old argument about where the mind lives",
    "status": "defined",
    "definition": "Many ancient cultures placed thought and feeling in the heart. Injuries and experiments later showed that the brain is the main organ of sensing, moving and thinking. The heart and gut have nerve networks too.",
-   "description": "When you are frightened, your heart pounds. When you are sad, your chest feels heavy. Nothing seems to happen in your head. So placing the mind in the heart was a reasonable reading of experience. Egyptian embalmers kept the heart with care and threw the brain away. In Greece, Aristotle taught that the heart thinks and the brain cools the blood. The Charaka Samhita, an old Indian book of medicine, describes the heart as the seat of consciousness. Other Greek doctors, the school of Hippocrates among them, argued for the brain. They had seen that head injuries change speech, movement and thought.",
+   "description": "When you are frightened, your heart pounds. When you are sad, your chest feels heavy. Nothing seems to happen in your head. So placing the mind in the heart was a reasonable reading of experience. Egyptian embalmers usually pulled the brain out through the nose and threw it away. They treated the heart with care. In Greece, Aristotle taught that the heart thinks and the brain cools the blood. The Charaka Samhita, an old Indian book of medicine, describes the heart as the seat of consciousness. Other Greek doctors, the school of Hippocrates among them, argued for the brain. They had seen that head injuries change speech, movement and thought.",
    "examples": [
     "About 1,800 years ago the doctor Galen cut a nerve in the neck of a squealing pig. The squeal stopped while the pig went on breathing. The voice was controlled through nerves from the brain.",
     "We still say 'learn it by heart' and 'manasu' with a hand on the chest, long after the science changed.",
@@ -343,7 +343,7 @@
     },
     {
      "who": "Michael Gershon, an American scientist, in 1998, on the gut",
-     "explanation": "The gut wall holds hundreds of millions of neurons that can run digestion without the brain. The heart has a small nerve network of its own. The gut, heart and brain signal to each other all day. So the old view was not foolish: feeling does involve the whole body."
+     "explanation": "The gut wall holds at least a hundred million neurons, by some counts hundreds of millions, that can run digestion without the brain. The heart has a small nerve network of its own. The gut, heart and brain signal to each other all day. So the old view was not foolish: feeling does involve the whole body."
     }
    ],
    "art": "An ancient scroll showing a figure with a glowing heart beside a modern outline with brain, heart and gut all joined by lines running both ways.",
@@ -380,7 +380,7 @@
    "concept": "Engineers now read and send nerve signals",
    "status": "defined",
    "definition": "Because nerve messages are electrical, instruments can detect them from outside the body, and small devices can send signals into nerves.",
-   "description": "In 1924 the German doctor Hans Berger taped metal discs to a person's scalp and recorded faint rhythms of electricity from the brain beneath. His method, called EEG, is used today to study sleep and to find the source of seizures. A cochlear implant helps some people who are deaf. A small microphone picks up sound, and a row of tiny wires placed in the inner ear sends matching pulses straight to the hearing nerve. Some artificial hands read the electrical signals of the muscles left in the arm, and open or close in answer. Since 2004, people who cannot move have steered a computer pointer using signals read from their brains.",
+   "description": "In 1924 the German doctor Hans Berger put metal discs on a person's head and recorded faint rhythms of electricity from the brain beneath. His method, called EEG, is used today to study sleep and to find the source of seizures. A cochlear implant helps some people who are deaf. A small microphone picks up sound, and a row of tiny wires placed in the inner ear sends matching pulses straight to the hearing nerve. Some artificial hands read the electrical signals of the muscles left in the arm, and open or close in answer. Since 2004, people who cannot move have steered a computer pointer using signals read from their brains.",
    "examples": [
     "A heart tracing, called an ECG, uses the same idea as EEG: the heart's muscle also works by electrical pulses.",
     "A pacemaker sends small timed pulses to keep a heart beating steadily.",
@@ -640,31 +640,9 @@
   "note": "Only the deep fields are written here. The Ruler Drop Test is safe, needs only a 30 centimetre ruler and two people, and works in any home in any season. It is written on paper and has not been tried here, so expected results are given as usual ranges. The fall times come from the standard formula for a falling object. No person or group is ranked by reaction time or brain size anywhere in the lesson. The left-brain and right-brain idea and the 'ten per cent' idea are named only to correct them. Another DeepKids lesson on nerves and hormones may already use a ruler drop: a reviewer should check and, if so, keep this one focused on comparing sight, touch and sound. Checked sci.body.messages-in-the-body.L4: it has no ruler drop, so this lesson's Ruler Drop Test compares sight, touch and sound and keeps its own focus on reaction time. The test is optional, and no times are compared between people. Checked sci.body.messages-in-the-body.L4, which has no ruler drop. Another lesson, sci.senses.five-senses.L4, also has a ruler drop and a reaction ruler, so this lesson keeps its own focus: it compares sight, touch and sound and works out how much of the time is the trip along nerves. The test is optional, and no times are compared between people.",
   "main_investigation": "The Ruler Drop Test: catch a falling 30 centimetre ruler when you see the drop, when you feel a tap on the shoulder at the drop, and when you hear the word 'go' with eyes shut, five tries each, then turn the middle distance of each set into seconds with the table.",
   "verify": [
-   "Longest human neuron about one metre in an adult; giraffe's looping nerve of several metres.",
-   "Nerve pulse about one-tenth of a volt and about a thousandth of a second at one spot.",
-   "Galvani in Bologna in the 1780s, publication 1791; Lucia Galeazzi Galvani's part (hedged); Volta's battery 1800; Hodgkin and Huxley's squid work.",
-   "Helmholtz 1850, about 27 metres per second in a frog; fastest human fibres about 100 metres per second; slowest about 1 metre per second; myelin added into the twenties.",
-   "Otto Loewi's two frog hearts, 1921; Golgi's stain 1873; Cajal from 1887; shared Nobel Prize 1906 and opposed lectures; electron microscopes showed the gap in the 1950s; Eccles changed his mind in 1951; electrical synapses exist.",
-   "Blink reflex about a tenth of a second; knee-jerk crosses a single synapse.",
-   "Sherrington's book of 1906; Sechenov 1863; Pavlov around 1900.",
-   "Ruler fall times: 5 cm 0.10 s, 10 cm 0.14 s, 15 cm 0.17 s, 20 cm 0.20 s, 30 cm 0.25 s. Typical sight reaction about one-fifth of a second. False start under one-tenth of a second.",
-   "Sound and touch reactions usually a little faster than sight.",
-   "Fast bowling about 140 kilometres per hour, about 18 metres from release to batter, under half a second; Land and McLeod 2000; Abernethy's findings on experts.",
-   "Scooter at 36 kilometres per hour covers 10 metres a second; about one second for a rider to notice and reach the brake.",
-   "Brain about 1.3 kilograms; 86 billion neurons (Herculano-Houzel 2009); cerebellum about 69 billion; 2 parts in 100 of body weight and about 20 parts in 100 of resting energy.",
-   "Broca 1861; Sperry and Gazzaniga, Nobel Prize 1981; Utah study 2013 of more than a thousand people.",
-   "Maguire 2000 taxi drivers; Marian Diamond's rats in the 1960s; Ramachandran born in Tamil Nadu, mirror work in the 1990s.",
-   "Sperm whale brain about 8 kilograms, elephant about 5; Einstein's brain about 1,230 grams; honeybee about a million neurons; Alice Lee's study about 1901; Gina Rippon 2019.",
-   "Octopus about 500 million neurons, about two-thirds in the arms; box jellyfish learning study 2023 (Denmark and Germany).",
-   "J. C. Bose's plant recordings in Kolkata in the early 1900s; Venus flytrap needs two touches within about half a minute; Toyota and Gilroy 2018, about one millimetre a second; Gagliano 2014; Nakagaki 2000; Taiz and co-authors 2019.",
-   "Egyptian embalmers kept the heart and discarded the brain; Aristotle on heart and brain; Charaka Samhita on the heart as seat of consciousness; Bhela Samhita placing the mind in the head (recalled, hedged); Hippocratic view; Galen's pig; Egyptian papyrus copy of about 1600 BCE; Gershon 1998 and hundreds of millions of gut neurons.",
-   "Chalmers 1995; Tononi and Koch; the 2023 letter by more than a hundred researchers; Anil Seth's view.",
-   "Hans Berger 1924; cochlear implants; brain-read pointer control since 2004; Chile's constitutional change of 2021; Rafael Yuste.",
-   "Nerve regrowth about one millimetre a day; neurons dated by bomb-test traces; Wilson and McNaughton 1994.",
-   "Libet 1983, about half a second; Schurger 2012; Eriksson and Gage 1998; Boldrini 2018; Sorrells 2018; the 2014 statement by about 70 scientists; the 2016 fine.",
-   "Swammerdam's frog muscle test in the 1660s; Johannes Müller's view that nerve speed could not be measured.",
-   "Kena Upanishad opening; Katha Upanishad chariot image; Zhuangzi's Cook Ding (all paraphrased, no verse numbers).",
-   "Galen's pig and the 'about 1,800 years ago' date; Ramachandran's work; Alice Lee's skull study of about 1901; the 2023 box jellyfish study; the Utah left-brain study of 2013."
+   "Checked 2026-12-03: unverified after two searches, the speed of about one millimetre a second for the wound signal in Toyota and Gilroy 2018 (only the two-minute spread to distant leaves was found). The speed has been removed from the text.",
+   "Checked 2026-12-03: unverified after two searches, that Broca's patient Leborgne understood speech (sources confirm only that he could say one syllable and that the left frontal region was damaged). The text now says 'seemed to understand speech'.",
+   "Checked 2026-12-03: unverified after two searches, the exact Sanskrit wording and verse of the Bhela Samhita line on the seat of the mind (the 'between palate and head' passage is reported at Chikitsa 8/12 by secondary sources only). The text stays hedged: 'some Indian medical writers such as the author of the Bhela Samhita'."
   ],
   "flashcard_words": [
    "cell",

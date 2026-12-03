@@ -75,7 +75,7 @@
    "examples": [
     "A handwritten recipe on a shelf makes no food. In a kitchen with a cook, a stove and vegetables, the same recipe becomes a meal.",
     "Laboratories that study viruses must first grow living cells in dishes, or use hens' eggs, and then add the virus.",
-    "Outside a body, a flu virus on a steel surface falls apart within a day or two. No new ones appear."
+    "Outside a body, a flu virus on a steel surface often stops working within a day or two. Some tests found that it lasted longer. No new ones appear."
    ],
    "perspectives": [
     {
@@ -219,7 +219,7 @@
    "examples": [
     "In 1721 Onesimus, an enslaved African man in Boston, described the African method to the man who held him. This helped bring the practice to North America.",
     "In the same years Lady Mary Wortley Montagu saw women in Turkey use the method. She had her own children treated and pressed doctors in England to try it.",
-    "British doctors in Bengal in the 1700s wrote descriptions of Indian inoculators who travelled from village to village."
+    "British doctors in Bengal in the 1700s wrote descriptions of Indian inoculators, who by their accounts travelled from place to place."
    ],
    "perspectives": [
     {
@@ -414,7 +414,7 @@
  "agreed": [
   {
    "text": "Soap breaks apart viruses who have a fat wrapping.",
-   "evidence": "Flu viruses and coronaviruses wear an outer layer of fat taken from the cell they left. Soap molecules push into fat and pull the layer to pieces. A virus without the wrapping cannot enter a cell. Laboratory tests show such viruses losing their power to infect within about 20 seconds of contact with soapy water. Viruses with a bare protein coat, such as rhinoviruses, are tougher, and washing mainly lifts them off the skin."
+   "evidence": "Flu viruses and coronaviruses wear an outer layer of fat taken from the cell they left. Soap molecules push into fat and pull the layer to pieces. A virus without the wrapping cannot enter a cell. In laboratory tests, such viruses lost much of their power to infect within seconds of meeting soapy water. Health guides ask us to wash for 20 seconds to be sure. Viruses with a bare protein coat, such as rhinoviruses, are tougher, and washing mainly lifts them off the skin."
   },
   {
    "text": "Some viruses stay in the body for life after the illness ends.",
@@ -649,31 +649,8 @@
   "note": "Only the deep fields are written here. The Three Filters Test is described on paper and has not been tried, so results are hedged with 'usually' and 'most'. The test uses rava, atta and strong tea in water, poured through a tea strainer, two layers of cotton cloth and a folded paper tissue or coffee filter. Nothing is tasted, and nothing is kept to grow. A grown-up makes the tea. The test is a model of Ivanovsky's filter: no home filter catches or shows a virus, and the lesson says so. Viruses are 'they' and 'who' throughout. Steam inhalation is mentioned with its scald risk. The emergency number given is 112.",
   "main_investigation": "The Three Filters Test: pour water mixed with rava, with atta and with strong tea through a tea strainer, two layers of cotton cloth and a folded paper filter, predict first what each filter will stop, and record what passes through each (three tries for each mixture).",
   "verify": [
-   "Sizes: hair about 70 micrometres, many human cells about 20 micrometres, a gut bacterium about 2 micrometres, flu virus about 100 nanometres, rhinovirus about 30 nanometres; most viruses 20 to 300 nanometres.",
-   "About 500 bacteria across a printed full stop (assumes a dot about 1 millimetre wide and bacteria 2 micrometres long).",
-   "Tobacco mosaic virus: about 2,000 copies of one coat protein (about 2,130). Rhinovirus coat with 20 triangular faces.",
-   "Visible light waves about 400 to 700 nanometres; limit of light microscopes about 200 nanometres; Ruska and Knoll 1931; first virus pictures by the end of the 1930s.",
-   "June Almeida: daughter of a Glasgow bus driver, left school at 16, first clear pictures of a human coronavirus in the 1960s.",
-   "A gut bacterium can divide in about 20 minutes in ideal conditions. Flu viruses on steel last about a day or two.",
-   "One infected cell releases hundreds or thousands of viruses within hours.",
-   "Fraenkel-Conrat and Williams 1955; Rosalind Franklin's work on tobacco mosaic virus in the 1950s.",
-   "More than 200 cold viruses; more than 150 kinds of rhinovirus; children six or more colds a year, adults two or three; a cold lasts about a week to ten days.",
-   "Flu virus RNA in eight pieces; pandemics of 1918 and 2009; many millions of deaths in India in 1918; wild water birds carry flu viruses.",
-   "Interferon, Isaacs and Lindenmann, 1957. Kluger's desert lizards, 1975.",
-   "Gertrude Elion: refused laboratory jobs as a woman, acyclovir in the 1970s, Nobel Prize 1988.",
-   "Smallpox inoculation in India, China, Africa and Turkey before Jenner; Jenner 1796; Onesimus in Boston 1721; Lady Mary Wortley Montagu; British accounts of Bengal inoculators in the 1700s; disputed Sanskrit passages; smallpox declared ended 1980.",
-   "Hankin 1896 on Ganga and Yamuna water; Twort 1915; d'Herelle 1917; Eliava Institute founded 1923; phage bursts a bacterium in about half an hour with about a hundred new phages.",
-   "Millions of viruses in a teaspoon of seawater; phages burst a large share of sea bacteria daily; more viruses than stars in the visible universe; Suttle on viruses falling from the sky; only a few hundred viruses known to make people ill.",
-   "Bhindi yellow vein mosaic carried by whiteflies; papaya ringspot carried by aphids; striped tulips of the 1600s caused by a virus carried by aphids.",
-   "Mimivirus: found 1992 in a cooling tower in Bradford, taken for a bacterium for about ten years, about 400 to 700 nanometres, about a thousand genes; flu virus about a dozen genes; the small virus of 2008 (Sputnik).",
-   "About 8 parts in 100 of human DNA from viruses; syncytin shown to be viral in 2000; koala retrovirus.",
-   "NASA working definition of life. Leprosy bacteria never grown outside living cells.",
-   "Covishield used a chimpanzee cold virus (adenovirus) as carrier. Jesse Gelsinger died in 1999. Gene therapy for an inherited blindness uses a small harmless virus.",
-   "Soap inactivates wrapped viruses in about 20 seconds; chickenpox virus and shingles; HIV traced to primate viruses about a hundred years ago; measles from a cattle virus (rinderpest, now eradicated).",
-   "Linus Pauling's 1970 book on vitamin C; Hemilä's reviews.",
-   "Mayer in the 1880s, Ivanovsky 1892, Beijerinck 1898, Loeffler and Frosch 1898.",
-   "Chandogya Upanishad banyan seed teaching; Jain teaching on nigoda; Lynn Margulis on life joining up (all paraphrased, no verse numbers).",
-   "Ivanovsky, Mayer, Beijerinck dates; Chandogya Upanishad 6.12 (banyan fruit); phage treatment in Georgia for about a hundred years and in Poland for decades; rinderpest declared wiped out in 2011; Hankin's report of 1896; June Almeida and Gertrude Elion details."
+   "Checked 2026-12-03: unverified after two searches, the figure that soap makes wrapped viruses lose their power to infect within about 20 seconds (only one industry-funded preprint and handwashing guidance found). The text now says 'within seconds' and 'wash for 20 seconds to be sure'.",
+   "Checked 2026-12-03: unverified after two searches, that the Bengal inoculators of the 1700s travelled from place to place (Holwell 1767 and Coult are confirmed as sources, the travelling detail is not). The text now says 'by their accounts'."
   ],
   "flashcard_words": [
    "cell",

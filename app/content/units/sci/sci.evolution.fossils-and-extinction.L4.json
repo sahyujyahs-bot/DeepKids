@@ -59,7 +59,7 @@
    "description": "A shell is buried in mud, and the mud hardens. Later, water dissolves the shell and leaves a shell-shaped hollow, the mould. If minerals fill the hollow, they make a stone copy, the cast. Footprints work the same way: a foot presses into wet mud, the mud dries, and the next flood fills the print with sand. Resin oozing from a tree can trap an insect and harden into amber, keeping even the hairs on the legs. In the frozen ground of Siberia, people have found woolly mammoths with skin, hair and stomach contents. Even droppings can turn to stone, and they show what an animal ate.",
    "examples": [
     "Fossil droppings are called coprolites. Mary Anning noticed that certain stones lay inside the skeletons of sea reptiles and held fish bones and scales. The geologist William Buckland explained them in print in 1829.",
-    "In 2016 the Chinese palaeontologist Lida Xing found a piece of amber in a market in Myanmar. It held part of a small dinosaur's tail, covered in feathers.",
+    "In 2015 the Chinese palaeontologist Lida Xing found a piece of amber in a market in Myanmar. It held part of a small dinosaur's tail, covered in feathers. The study came out in 2016.",
     "Dinosaur footprints have been found in the rocks of Jaisalmer district in Rajasthan."
    ],
    "perspectives": [
@@ -197,7 +197,7 @@
    "concept": "India's dinosaurs and fossil sites",
    "status": "defined",
    "definition": "India has fossils from every era, including dinosaur bones, nests and eggs, sea animals from vanished seas, and mammals of the Himalayan foothills.",
-   "description": "William Sleeman, an officer of the East India Company, found some of the first dinosaur bones known from Asia. They came from near Jabalpur, in about 1828. In the years around 1960, a team from the Indian Statistical Institute in Kolkata dug up a long-necked plant-eater in what is now Telangana. They named the dinosaur Barapasaurus tagorei, 'big-legged lizard', in honour of Rabindranath Tagore. At Rahioli near Balasinor in Gujarat, geologists in the 1980s found one of the largest dinosaur nesting grounds known, with thousands of eggs. From the same rocks came Rajasaurus narmadensis, a meat-eater with a horn on the head, named in 2003. The bones had been collected by the geologist Suresh Srivastava.",
+   "description": "William Sleeman, an officer of the East India Company, found some of the first dinosaur bones known from Asia. They came from near Jabalpur, in about 1828. In the years around 1960, a team from the Indian Statistical Institute in Kolkata dug up a long-necked plant-eater in what is now Telangana. They named the dinosaur Barapasaurus tagorei, 'big-legged lizard', in honour of Rabindranath Tagore. At Rahioli near Balasinor in Gujarat, geologists in the 1980s found one of the largest dinosaur nesting grounds known, with thousands of eggs. From the same rocks came Rajasaurus narmadensis, a meat-eater with a horn on the head, named in 2003. Geological Survey of India geologists collected the bones, among them Suresh Srivastava.",
    "examples": [
     "At a site in Gujarat, a fossil snake about 3.5 metres long was found coiled in a nest. Beside her lay a dinosaur hatchling just out of the egg. Dhananjay Mohabey found the fossil, and the snake was named Sanajeh in 2010.",
     "In the 1830s Hugh Falconer and Proby Cautley dug in the Siwalik hills, at the foot of the Himalayas. They found a giant tortoise and Sivatherium, a huge relative of the giraffe.",
@@ -299,10 +299,10 @@
   {
    "concept": "Extinction means every member of a kind has died",
    "status": "defined",
-   "definition": "A species is extinct when no individual of that species is left alive anywhere. By most estimates, more than 99 in every 100 species that ever lived are extinct.",
+   "definition": "A species is extinct when no individual of that species is left alive anywhere. By most estimates, about 99 in every 100 species that ever lived are extinct.",
    "description": "Until about 1800, many scholars in Europe believed that no kind of animal could vanish completely. Strange fossil bones were said to belong to animals still living in unexplored lands. In 1796 Georges Cuvier compared the bones of living Indian and African elephants with fossil bones from Siberia and North America. The fossil animals, the mammoth and the mastodon, were clearly different kinds. Animals so huge could hardly be hiding. Cuvier concluded that whole species had died out. Extinction is an ordinary part of the history of life. Species usually last for a few million years. A few times, very many have died together in a short time. This is called a mass extinction.",
    "examples": [
-    "The dodo was a large flightless pigeon of Mauritius. The last ones were seen in the late 1600s, within about a hundred years of sailors arriving with dogs, pigs and rats.",
+    "The dodo was a large flightless pigeon of Mauritius. The last sure sighting was in 1662, and none were left by about 1690. That was within a hundred years of sailors arriving with dogs, pigs and rats.",
     "The cheetah was declared extinct in India in 1952. In 2022 cheetahs from Africa were brought to Kuno in Madhya Pradesh.",
     "In 1938 Marjorie Courtenay-Latimer, a museum curator in South Africa, noticed a strange blue fish in a fisherman's catch. The fish was a coelacanth, of a group known only from fossils and thought to have died out with the dinosaurs."
    ],
@@ -353,9 +353,9 @@
    "concept": "Asteroid, volcanoes or both? How much each did is debated",
    "status": "debated",
    "definition": "Scientists agree that an asteroid struck and that the Deccan volcanoes erupted near the same time. They disagree about how much of the extinction each one caused.",
-   "description": "The trouble is timing. The extinction, the asteroid and the main eruptions all fall within a few hundred thousand years, 66 million years ago. Atomic clocks at that distance cannot separate events much closer together than some tens of thousands of years. Two teams dated the Deccan lavas in 2019 with different methods. One found that the biggest eruptions came just before the extinction. The other found that they came just after. Sea-floor mud, which records ancient temperatures, has been read both ways. The question is a real one about how the living world breaks. It may break by one sudden blow, by long strain, or by a blow that lands on a world already strained.",
+   "description": "The trouble is timing. The extinction, the asteroid and the main eruptions all fall within a few hundred thousand years, 66 million years ago. Atomic clocks at that distance cannot separate events much closer together than some tens of thousands of years. Two teams dated the Deccan lavas in 2019 with different methods. One found that the eruptions came in pulses, the first well before the extinction. The other found that about three-quarters of the lava came after it. Sea-floor mud, which records ancient temperatures, has been read both ways. The question is a real one about how the living world breaks. It may break by one sudden blow, by long strain, or by a blow that lands on a world already strained.",
    "examples": [
-    "After 252 million years ago, an even greater mass extinction is linked to giant lava flows in Siberia, with no asteroid known. So volcanoes alone can do it.",
+    "About 252 million years ago, an even greater mass extinction is linked to giant lava flows in Siberia, with no asteroid known. So volcanoes alone can do it.",
     "No other mass extinction is firmly linked to an asteroid, though several large craters are known."
    ],
    "perspectives": [
@@ -410,7 +410,7 @@
    "examples": [
     "A brick is fired clay and can last as long as natural rock. The bricks of Harappa are over 4,000 years old and still hard.",
     "A plastic bottle buried in river mud may leave a bottle-shaped mould in the rock long after the plastic has broken down.",
-    "The broiler chicken's bones are so unlike those of the wild junglefowl of India, from whom chickens descend, that a future palaeontologist would notice the change."
+    "The bones of the broiler chicken are very unlike those of the wild red junglefowl of South and South-east Asia. Chickens descend from the junglefowl. A future palaeontologist would notice the change."
    ],
    "perspectives": [
     {
@@ -453,15 +453,15 @@
    "claim": "The griffin of ancient legend, a lion with an eagle's beak, was inspired by dinosaur fossils.",
    "who": "Adrienne Mayor, an American historian of ancient science, in a book of 2000",
    "for": "Skeletons of Protoceratops, a beaked four-legged dinosaur, lie exposed in the deserts of Central Asia, near old gold-trade routes. Ancient writers placed griffins in that region, guarding gold.",
-   "against": "In 2024 Mark Witton and Richard Hing argued against the idea. They said that griffin pictures are older than the trade routes and look like mixtures of known animals. They also said that the fossil sites are hundreds of kilometres from the gold. No ancient text is known that links a griffin to bones.",
+   "against": "In 2024 Mark Witton and Richard Hing argued against the idea. They said that griffins appear in the art of Egypt and the Middle East from about 5,000 years ago. The griffins look like mixtures of big cats and birds. They said that the spread of griffin art does not fit a story that began with fossils in Central Asia. The fossil sites are hundreds of kilometres from the gold. They found no clear mention of the fossils in ancient writings.",
    "status": "minority",
    "context": "This is a popular idea about how people of the past understood fossils. Many palaeontologists now doubt it."
   },
   {
    "claim": "Dinosaurs were already dying out for millions of years before the asteroid struck.",
    "who": "Manabu Sakamoto and co-workers in 2016, and Fabien Condamine and co-workers in 2021",
-   "for": "They counted dinosaur species through time. For some ten million years before the end, they found, new species appeared more slowly than old ones vanished.",
-   "against": "Joseph Bonsor and co-workers in 2020, and others, argued that the apparent decline comes from having fewer rocks of the right age to search. Where the rocks are good, as in western North America, dinosaurs look varied right up to the asteroid layer.",
+   "for": "They counted dinosaur species through time. For ten million years or more before the end, they found, new species appeared more slowly than old ones vanished.",
+   "against": "Joseph Bonsor and co-workers in 2020 found little sign of such a decline in how fast new species arose. Others argued that the apparent decline comes from having fewer rocks of the right age to search. Where the rocks are good, as in western North America, dinosaurs look varied right up to the asteroid layer.",
    "status": "debated",
    "context": "This debate is about whether the fossil record is complete enough to say how dinosaurs were faring before the end."
   }
@@ -669,39 +669,8 @@
   "note": "Only the deep fields are written here. The Salt Sponge Test is written on paper and has not been tried, so results are hedged with 'usually'. Cut three equal pieces from one kitchen sponge. Soak one in plain water, one in weak salt water (about one teaspoon of salt in half a tumbler) and one in strong salt water (stir in salt, spoon by spoon, until no more will dissolve). Set them on a steel plate by a window and press each one gently every day for four or five days. In damp monsoon weather drying is slow: use thinner pieces, put the plate under a fan and allow up to a week. If no sponge is at hand, use three equal folded pieces of thick cotton cloth. Nothing is tasted. The test models only one step, minerals filling spaces, and the lesson says that real fossils take thousands to millions of years. All animals and plants are 'they', 'she', 'he' or 'who' throughout.",
   "main_investigation": "The Salt Sponge Test: soak three equal sponge pieces in plain water, weak salt water and strong salt water, predict which will change most, dry them side by side for four to five days, and compare how stiff and heavy each becomes.",
   "verify": [
-   "Thiruvakkarai fossil wood park near Villupuram: stone tree trunks about 20 million years old.",
-   "Coprolites: Mary Anning's observations and William Buckland's publication of 1829.",
-   "Lida Xing's feathered tail in amber, 2016, Myanmar, about 99 million years old; Society of Vertebrate Paleontology letter of 2020 about amber bought after 2017.",
-   "Dinosaur footprints in Jaisalmer district, Rajasthan.",
-   "Darwin's image of the fossil record as a book with few pages; Eldredge and Gould 1972.",
-   "Steno's rule 1669 and shark head 1666; William Smith's map of 1815.",
-   "Ariyalur limestone as ancient sea floor with ammonites, between about 100 and 66 million years old.",
-   "Potassium to argon half-life about 1.3 billion years; Clair Patterson 1956, Earth about 4.5 billion years.",
-   "Eras: Paleozoic about 540 to 250, Mesozoic about 250 to 66, Cenozoic 66 million years ago to now; first dinosaurs about 230 million years ago. One-day clock: first dinosaurs about 10.45 at night, extinction about 11.39, our species (about 3 lakh years) in the last six seconds.",
-   "A 'day of Brahma' of 4.32 billion years in the Puranas.",
-   "Mary Anning 1799 to 1847; father a carpenter who died when she was eleven; ichthyosaur 1811 to 1812 with Joseph; plesiosaur 1823; pterosaur 1828; Dissenter family; Geological Society admitted women only in the 1900s; landslide of 1833 and her dog Tray; Elizabeth Philpot and fossil ink; statue 2022 and Evie Swire; Cuvier's doubt; Hugh Torrens.",
-   "Richard Owen coined 'dinosaur' in 1842; Patagotitan more than 30 metres; bee hummingbird about 2 grams.",
-   "William Sleeman, Jabalpur, about 1828, among the first dinosaur bones known from Asia; Barapasaurus tagorei, Telangana, Indian Statistical Institute, dug around 1960, named 1975; Rahioli near Balasinor nesting ground found in the 1980s, thousands of eggs; Rajasaurus named 2003, bones collected by Suresh Srivastava; Sanajeh 2010, about 3.5 metres, found by Dhananjay Mohabey.",
-   "Falconer and Cautley in the Siwaliks in the 1830s: giant tortoise and Sivatherium; Birbal Sahni's institute in Lucknow, 1946.",
-   "Glossopteris more than 250 million years old, in eastern Indian coalfields and across the southern continents; Wegener 1912; du Toit; Harold Jeffreys; origin of the name Gondwana; ammonites in Spiti; shaligrams from the Gandaki river.",
-   "Archaeopteryx 1861; Huxley; Ostrom and Deinonychus in the 1960s; Li Yumin and Sinosauropteryx 1996; Xu Xing; feathered relatives of Tyrannosaurus.",
-   "The 'egg thief' dinosaur found brooding; Mei long; about 11,000 bird species and about 6,500 mammal species; Alan Feduccia's view.",
-   "Vinther 2008; Sinosauropteryx tail colour 2010; Marion Brandvold, Jack Horner and Bob Makela, Maiasaura, Montana, 1978; Maria McNamara's cautions.",
-   "Cuvier 1796 on elephants and mammoths; Jefferson and living mastodons; more than 99 in 100 species extinct; dodo last seen in the late 1600s; cheetah declared extinct in India 1952, brought to Kuno 2022; Marjorie Courtenay-Latimer and the coelacanth, 1938.",
-   "Alvarez team 1980 including Helen Michel; asteroid about 10 kilometres; Chicxulub crater about 180 kilometres; Penfield and Camargo 1978, recognised 1991; shocked quartz; about three-quarters of species lost.",
-   "Deccan Traps: more than 2 kilometres thick in the Western Ghats, about 5 lakh square kilometres; 'trap' from a Scandinavian word for stairs; Ajanta and Ellora cut in basalt; black cotton soil.",
-   "Hull 2020; Schulte 2010 (41 scientists); Keller and Courtillot; Richards and Renne 2015; the two 2019 datings; Siberian lava flows and the extinction of 252 million years ago.",
-   "Field 2018; Larson 2016; the fern spike; no land animal much heavier than a large dog survived.",
-   "Zalasiewicz's 'technofossils'; Bennett 2018, more than 20 billion chickens; the 2024 vote against a formal Anthropocene; Philip Gibbard; Harappa bricks over 4,000 years old; chickens descend from the junglefowl of India and South-east Asia.",
-   "Indohyus about 48 million years old, collected in Kashmir by A. Ranga Rao, Thewissen 2007; crocodiles as the nearest living relatives of birds.",
-   "Schweitzer from 2005; Kaye 2008; Adrienne Mayor 2000; Witton and Hing 2024; Sakamoto 2016; Condamine 2021; Bonsor 2020.",
-   "Xenophanes; Shen Kuo in the 1000s CE; Ibn Sina; Gould's 'Wonderful Life', 1989.",
-   "The Buddha's teaching on impermanence; Tirukkural chapter on impermanence; Puranic cycles of time (all paraphrased, no verse numbers).",
-   "Picture book 'Stone Girl, Bone Girl' by Laurence Anholt: title and author only, no price, shown as a library suggestion.",
-   "Deccan Traps erupting mostly within about a million years; the two 2019 datings (one finds the main eruptions before the impact, one after).",
-   "Witton and Hing 2024: griffin pictures older than the trade routes, fossil sites far from the gold, no ancient text linking a griffin to bones.",
-   "Cuvier later accepting the plesiosaur after geologists examined it; Elizabeth Philpot and fossil ink; whether Anning's name was left out of papers (said as 'many').",
-   "Egg-thief dinosaur: named in the 1920s, brooding pose found later; hens and crows share the features named in the card."
+   "Checked 2026-12-03: unverified after two searches, the Thiruvakkarai fossil wood age of about 20 million years: only secondary summaries of Geological Survey of India material (Mio-Pliocene, about 20 million years) were found, no primary GSI paper; text says 'about'.",
+   "Checked 2026-12-03: unverified after two searches, the exact age band of the Ariyalur ammonite limestone 'between about 100 and 66 million years': the Ariyalur Group is dated from about the Coniacian or Santonian to the Maastrichtian, and the best ammonite beds are in older units nearby (Uttatur, Trichinopoly); text says 'about' and is a story note."
   ],
   "flashcard_words": [
    "fossil",
@@ -1181,7 +1150,7 @@
        "b": "Cenozoic. Large cats with long teeth lived among the mammals of this era."
       },
       {
-       "f": "The dodo of Mauritius, last seen in the late 1600s. Which era?",
+       "f": "The dodo of Mauritius, last seen in the 1600s. Which era?",
        "b": "Cenozoic. She lived in the era we are still in."
       },
       {

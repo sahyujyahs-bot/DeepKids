@@ -1,0 +1,13 @@
+{
+ "unit": "sci.evolution.fossils-and-extinction.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after two searches, the Thiruvakkarai fossil wood age of about 20 million years: only secondary summaries of Geological Survey of India material (Mio-Pliocene, about 20 million years) were found, no primary GSI paper; text says 'about'.",
+    "Checked 2026-12-03: unverified after two searches, the exact age band of the Ariyalur ammonite limestone 'between about 100 and 66 million years': the Ariyalur Group is dated from about the Coniacian or Santonian to the Maastrichtian, and the best ammonite beds are in older units nearby (Uttatur, Trichinopoly); text says 'about' and is a story note."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "unit": "sci.mind.brain-and-nerves.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "In 2018 Masatsugu Toyota, Simon Gilroy and their team filmed a signal spreading from a bitten leaf to far leaves. The signal reached distant leaves within about two minutes. The chemical that carried it also carries messages at many of our own synapses."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "Size tells us about body size, not ability. Rippon adds that the average differences between men's and women's brains are small and overlap a great deal, and that lives shape brains. Experience also shapes them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "When you are frightened, your heart pounds. When you are sad, your chest feels heavy. Nothing seems to happen in your head. So placing the mind in the heart was a reasonable reading of experience. Egyptian embalmers usually pulled the brain out through the nose and threw it away. They treated the heart with care. In Greece, Aristotle taught that the heart thinks and the brain cools the blood. The Charaka Samhita, an old Indian book of medicine, describes the heart as the seat of consciousness. Other Greek doctors, the school of Hippocrates among them, argued for the brain. They had seen that head injuries change speech, movement and thought."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.2.explanation",
+   "value": "The gut wall holds at least a hundred million neurons, by some counts hundreds of millions, that can run digestion without the brain. The heart has a small nerve network of its own. The gut, heart and brain signal to each other all day. So the old view was not foolish: feeling does involve the whole body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "In 1924 the German doctor Hans Berger put metal discs on a person's head and recorded faint rhythms of electricity from the brain beneath. His method, called EEG, is used today to study sleep and to find the source of seizures. A cochlear implant helps some people who are deaf. A small microphone picks up sound, and a row of tiny wires placed in the inner ear sends matching pulses straight to the hearing nerve. Some artificial hands read the electrical signals of the muscles left in the arm, and open or close in answer. Since 2004, people who cannot move have steered a computer pointer using signals read from their brains."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "In 1861 the French doctor Paul Broca examined the brain of a patient who seemed to understand speech but could say only one syllable. A region on the left side, towards the front, was damaged. That region is needed for producing speech in most people. Sight is worked on at the back of the brain. A strip across the top controls movement, and the left half of the brain moves the right side of the body. So the brain does have a map. But pictures of working brains show that even reading one word uses many regions on both sides, linked by a thick bridge of fibres."
+  }
+ ]
+}
