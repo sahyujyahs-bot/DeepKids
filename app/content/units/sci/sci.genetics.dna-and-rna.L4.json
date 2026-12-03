@@ -141,7 +141,7 @@
    "perspectives": [
     {
      "who": "Gregor Mendel, a monk who bred pea plants in the 1860s in what is now the Czech Republic",
-     "explanation": "He showed that traits such as flower colour are passed on by separate 'factors' that do not blend. He never saw one and did not know what they were made of. His work was ignored for about 35 years."
+     "explanation": "He showed that traits such as flower colour are passed on by separate 'factors' that do not blend. He never saw one and did not know what they were made of. His work was little noticed for about 35 years."
     },
     {
      "who": "Wilhelm Johannsen, a Danish plant scientist, in 1909",
@@ -287,7 +287,7 @@
    "perspectives": [
     {
      "who": "Francis Galton, in England in the late 1800s",
-     "explanation": "He set 'nature' against 'nurture' as two rival causes and held that nature mattered far more. He founded eugenics, a movement to control who could have children. It led to great cruelty in many countries and is now rejected as both bad science and a moral wrong."
+     "explanation": "He made the pair 'nature' and 'nurture' famous, set them against each other as two rival causes and held that nature mattered far more. He founded eugenics, a movement to control who could have children. It led to great cruelty in many countries and is now rejected as both bad science and a moral wrong."
     },
     {
      "who": "Most geneticists today",
@@ -301,7 +301,7 @@
    "concept": "Copying mistakes happen, and most do nothing",
    "status": "defined",
    "definition": "A mutation is a change in the order of bases in DNA. Mutations happen through copying mistakes and through damage, for example from ultraviolet light.",
-   "description": "The copying machines of the cell are very accurate, and they check their own work. Even so, roughly one wrong base is left for every 100 crore copied. A change in the order of bases is called a mutation. Each of us is born with a few dozen new ones that neither biological parent had. Most do nothing, because they fall where a change makes no difference. A few cause harm. A few help. One example is well known in India. A change of a single base in the haemoglobin gene makes red blood cells that can bend into a curved shape. A person with two copies of the changed gene has sickle cell disease, which causes pain and needs medical care. A person with one copy is usually healthy and is partly protected against malaria.",
+   "description": "The copying machines of the cell are very accurate, and they check their own work. Even so, roughly one wrong base is left for every 10 to 100 crore copied. A change in the order of bases is called a mutation. Each of us is born with about sixty or seventy new ones that neither biological parent had. Most do nothing, because they fall where a change makes no difference. A few cause harm. A few help. One example is well known in India. A change of a single base in the haemoglobin gene makes red blood cells that can bend into a curved shape. A person with two copies of the changed gene has sickle cell disease, which causes pain and needs medical care. A person with one copy is usually healthy and is partly protected against malaria.",
    "examples": [
     "Sickle cell disease is more common among communities whose ancestors lived for long in places with malaria. These include many Adivasi communities in central India and in the Nilgiris.",
     "Mutations are also the source of all the variety that evolution works with. Without copying mistakes, life could not have changed over time."
@@ -314,8 +314,8 @@
   {
    "concept": "All humans share almost all their DNA, and DNA gives no ground for ranking people",
    "status": "defined",
-   "definition": "Any two humans match at roughly 999 bases in every 1,000. Most of the small variation that exists is found within every population, not between populations.",
-   "description": "Any two people on Earth have DNA that matches at roughly 999 bases in every 1,000. In 1972 the geneticist Richard Lewontin showed that about 85 parts in every 100 of all human variation is found between individuals inside any one population. Only a small part separates populations from different regions. Two neighbours can differ more from each other than either does from someone across the world. Skin colour depends on a small number of genes and changed many times as people moved to sunnier or cloudier places. It says nothing about other traits. There is no gene for a race, a caste, a religion or a nation. These are groupings made by people. In the past, false claims about heredity were used to treat some people as lesser. The DNA gives no support to any such ranking.",
+   "definition": "Any two humans match at about 99.6 to 99.9 bases in every 100. Most of the small variation that exists is found within every population, not between populations.",
+   "description": "Any two people on Earth have DNA that matches at about 99.6 to 99.9 bases in every 100. In 1972 the geneticist Richard Lewontin showed that about 85 parts in every 100 of all human variation is found between individuals inside any one population. Only a small part separates populations from different regions. Two neighbours can differ more from each other than either does from someone across the world. Skin colour depends on a small number of genes and changed many times as people moved to sunnier or cloudier places. It says nothing about other traits. There is no gene for a race, a caste, a religion or a nation. These are groupings made by people. In the past, false claims about heredity were used to treat some people as lesser. The DNA gives no support to any such ranking.",
    "examples": [
     "A study in 2009 found that most groups in India descend from a mixture of the same ancient populations. It was done by scientists from Hyderabad and the United States. Kumarasamy Thangaraj and Lalji Singh were among them.",
     "The DNA of living people shows that all humans descend from ancestors who lived in Africa."
@@ -359,7 +359,7 @@
     },
     {
      "who": "James Watson and Francis Crick in later years",
-     "explanation": "Both later said that her data were important to their model. Crick is reported to have said that she was only two steps from the structure herself."
+     "explanation": "Both are reported to have said later that her data were important to their model. Crick is reported to have said that she was only two steps from the structure herself."
     }
    ],
    "art": "A tall metal-and-card model of the double helix on a table, with four portraits around it of equal size: a woman and three men, and a fifth smaller portrait of a young student.",
@@ -417,7 +417,7 @@
    "concept": "People can now read and change DNA, and must decide how far to go",
    "status": "debated",
    "definition": "DNA sequencing is reading the order of bases in DNA. Gene editing is changing chosen bases in the DNA of a living cell. A widely used editing tool is called CRISPR.",
-   "description": "Reading DNA is now quick. The first human genome took over ten years and a huge budget. Today a machine can read one in about a day. Reading DNA helps doctors find the cause of some illnesses. In India, the scientist Lalji Singh brought DNA fingerprinting into use in the late 1980s, in Hyderabad. It can identify a person, or a tiger from a dropping. In 2012 Jennifer Doudna and Emmanuelle Charpentier showed how to change DNA at a chosen place. They used CRISPR, a tool bacteria themselves use to cut the DNA of invading viruses. They won the Nobel Prize in 2020. Treatments made with it are now approved in several countries for sickle cell disease. Changing the DNA of a human embryo is different, because the change would pass to all later generations.",
+   "description": "Reading DNA is now quick. The first human genome took over ten years and a huge budget. Today a machine can read one in a day or less. Reading DNA helps doctors find the cause of some illnesses. In India, the scientist Lalji Singh brought DNA fingerprinting into use in the late 1980s, in Hyderabad. It can identify a person, or a tiger from a dropping. In 2012 Jennifer Doudna and Emmanuelle Charpentier showed how to change DNA at a chosen place. They used CRISPR, a tool bacteria themselves use to cut the DNA of invading viruses. They won the Nobel Prize in 2020. The first treatment made with it for sickle cell disease was approved in the UK in 2023. Changing the DNA of a human embryo is different, because the change would pass to all later generations.",
    "examples": [
     "In 2018 a scientist in China, He Jiankui, announced the birth of babies whose DNA he had edited as embryos. Scientists around the world condemned it as unsafe and wrong, and a court sent him to prison.",
     "Wildlife scientists in India identify individual tigers and elephants from DNA in their droppings, without disturbing the animals."
@@ -547,7 +547,7 @@
    "hint": "Try to write a rule for 'alive' that gives the answers you think are right for a seed, a flame and a virus."
   },
   {
-   "q": "Any two people match at 999 bases in 1,000. Why do you think humans have so often chosen to notice the one that differs?",
+   "q": "Any two people share nearly all of their DNA. Why do you think humans have so often chosen to notice the small part that differs?",
    "kind": "big",
    "hint": "Think about what people gain by dividing into groups, and what they lose."
   }
@@ -706,33 +706,8 @@
   "note": "Deep fields only. The investigation was planned on paper and has not been tried. It is a model made of paper, and the steps must say so: it tests whether the pairing rule alone is enough to rebuild a ladder, and does not show real DNA. It needs two people besides the child, or the child can rebuild the two halves at two different times without looking at the first result. Scissors need an adult nearby. The well-known banana or strawberry DNA extraction can be an optional extra with an adult, because it needs surgical spirit and the white strands seen are DNA mixed with other material. The laser and spring demonstration is described only as something to see at a science centre. The lesson never asks a child about their own family or body, and heredity examples avoid assuming who raises a child.",
   "main_investigation": "Half a Ladder Is Enough: the child builds a paper ladder of 12 rungs using four colours for A, T, G and C and the pairing rule, then records the order. The child predicts what will happen, then cuts the ladder down the middle of every rung. Each half goes to a different person in a different room, with a pile of loose half-rungs and only the pairing rule. Each rebuilds a full ladder. The child compares the two new ladders with each other and with the record, and notes which strips are old and which are new. A second round copies the copies, with one builder asked to work fast, to see if mistakes appear and are passed on. Backup for a home with one adult: the adult rebuilds one half, and the child rebuilds the other without looking.",
   "verify": [
-   "Checked 2026-12-03: unverified, Whether Franklin knew Photo 51 was shown to Watson (sources differ; the unit now says accounts differ). The timing of the Perutz report (December 1952 or February 1953) also differs by source.",
-   "Checked 2026-12-03: unverified, Mature red blood cells have no nucleus is confirmed; 'about 40,000 helices span a human hair' (about 35,000 to 50,000 by arithmetic).",
-   "Checked 2026-12-03: unverified, Bacteria copy hundreds of bases a second; a gut bacterium with about 46 lakh base pairs (not searched).",
-   "Checked 2026-12-03: unverified, Humans 46 chromosomes, rice 24, fruit fly 8, cultivated banana 33; Paris japonica about 50 times the human genome; onion several times; rice has more genes than humans (not searched).",
-   "Checked 2026-12-03: unverified, About 20,000 human protein-coding genes; 1 to 2 percent coding; largest genes over 20 lakh base pairs; water flea about 31,000 genes (not searched).",
-   "Checked 2026-12-03: unverified, Mendel in the 1860s ignored for about 35 years; Johannsen coined 'gene' in 1909; Evelyn Fox Keller's argument (not searched).",
-   "Checked 2026-12-03: unverified, 20 amino acids; amylase in saliva and the sweet taste of long-chewed rice (not searched).",
-   "Checked 2026-12-03: unverified, Messenger RNA shown in 1961; 64 codons, 61 for amino acids and 3 stops; AUG as start (not searched).",
-   "Checked 2026-12-03: unverified, Bacterial ribosome speed of roughly 15 to 20 amino acids a second; ribosome structures about 2000 (not searched).",
-   "Checked 2026-12-03: unverified, Human insulin made in bacteria or yeast since about 1980; human and chimpanzee DNA about 98 to 99 percent alike; mitochondria read a few codons differently (not searched).",
-   "Checked 2026-12-03: unverified, Schrodinger's 1944 'code-script' wording; McClintock's Nobel lecture phrase; Denis Noble's organ-pipes comparison (not checked against texts).",
-   "Checked 2026-12-03: unverified, Jacob and Monod 1961; McClintock's maize work in the 1940s and Nobel Prize 1983; royal jelly and queen bees (not searched).",
-   "Checked 2026-12-03: unverified, Identical twins differ in fingerprints; rise in average height within about a century; hydrangea colour and soil; nest temperature and sex in some turtles and crocodiles (not searched).",
-   "Checked 2026-12-03: unverified, Galton coined 'nature and nurture' and founded eugenics (not searched).",
-   "Checked 2026-12-03: unverified, Roughly one error per 100 crore bases copied; a few dozen new mutations per person (not searched).",
-   "Checked 2026-12-03: unverified, Humans match at about 999 bases in 1,000 (not searched).",
-   "Checked 2026-12-03: unverified, Anne Sayre's 1975 biography; Watson's 1968 book; Crick's later statements (not searched); Cobb and Comfort 2023 is confirmed.",
-   "Checked 2026-12-03: unverified, Cech and Altman Nobel Prize 1989; 'RNA world' named by Walter Gilbert in 1986; Wachtershauser's metabolism-first idea (not searched).",
-   "Checked 2026-12-03: unverified, Coronavirus genome about 30,000 bases; about 8 percent of human DNA from old viruses and a viral gene in the placenta; giant viruses from 2003; Patrick Forterre's view (not searched).",
-   "Checked 2026-12-03: unverified, A genome can be read in about a day; tigers and elephants identified from dung DNA in India (not searched).",
-   "Checked 2026-12-03: unverified, CRISPR treatments approved for sickle cell disease (approval not returned by search; the unit says 'in several countries').",
-   "Checked 2026-12-03: unverified, Mitochondrial DNA about 16,500 base pairs; Lynn Margulis 1967 and the rejections of her paper (not searched).",
-   "Checked 2026-12-03: unverified, Lederberg and Tatum 1946; Blackburn, Greider and Szostak Nobel Prize 2009 (not searched).",
-   "Checked 2026-12-03: unverified, Ohno's 'junk DNA' in 1972; ENCODE 2012 and the 80 percent figure; Dan Graur's criticism (not searched).",
-   "Checked 2026-12-03: unverified, Studies of children of women pregnant during the Dutch famine of 1944 and 1945; Lamarck about 1800 (not searched).",
-   "Checked 2026-12-03: unverified, Chandogya Upanishad fig seed teaching, the Buddha's dependent arising, Darwin's closing lines: paraphrases, not checked against texts.",
-   "Checked 2026-12-03: unverified, Exposure for Photo 51 was long (many hours), per the unit's worksheet line (not searched)."
+   "Checked 2026-12-03: unverified after two searches, Whether Franklin knew Photo 51 was shown to Watson, and when the Perutz report reached Crick and Watson (December 1952 or February 1953): sources conflict; the unit says accounts differ.",
+   "Checked 2026-12-03: unverified after two searches, What Watson and Crick later said about Franklin's data, and Crick's remark that she was two steps from the structure: no source returned; the unit says 'are reported to have said' and 'is reported to have said'."
   ],
   "flashcard_words": [
    "cell",
@@ -1019,13 +994,13 @@
   {
    "term": "DNA sequencing",
    "meaning": "Reading the order of bases in DNA.",
-   "example": "Today a machine can read a human genome in about a day.",
+   "example": "Today a machine can read a human genome in a day or less.",
    "art": "A strip of coloured blocks coming out of a machine."
   },
   {
    "term": "Gene editing",
    "meaning": "Changing chosen bases in the DNA of a living cell. A widely used tool is called CRISPR.",
-   "example": "Gene editing treatments are approved in several countries for sickle cell disease.",
+   "example": "The first gene editing treatment for sickle cell disease was approved in the UK in 2023.",
    "art": "A pair of scissors drawn at a DNA ladder with a tiny cut."
   },
   {
@@ -1736,7 +1711,7 @@
        ]
       }
      ],
-     "think": "A real cell makes about one mistake in every hundred crore bases. How might it do so well?"
+     "think": "A real cell leaves very few mistakes, far fewer than one in every crore bases. How might it do so well?"
     }
    ],
    "general": [
@@ -1912,7 +1887,7 @@
  "applications": [
   "Insulin for people with diabetes is made by bacteria or yeast that carry the human insulin gene. Because nearly all life uses the same genetic code, those cells can read the human gene.",
   "Courts and police use DNA fingerprints to match samples. The method compares short stretches of DNA that vary between people.",
-  "Gene editing treatments made with CRISPR are approved in several countries for sickle cell disease. The editing changes chosen bases in a person's own blood cells.",
+  "CRISPR gene editing was first approved as a treatment for sickle cell disease in the UK, in 2023. The editing changes chosen bases in a person's own blood cells.",
   "Many hospitals in India use DNA tests to find the bacteria that cause tuberculosis and to check whether a common medicine will work.",
   "Doctors read the DNA of some people with rare illnesses to look for the cause, and the answer can guide the treatment.",
   "Banana farmers grow new plants from cuttings of old ones, so each new plant has the same DNA as the plant that gave the cutting.",

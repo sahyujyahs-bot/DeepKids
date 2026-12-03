@@ -284,7 +284,7 @@
    "concept": "The four forces compared: how strong, and how far each reaches",
    "status": "defined",
    "definition": "Gravity and the electromagnetic force reach across any distance, getting weaker as they go. The strong and weak forces act only across distances smaller than an atom's nucleus.",
-   "description": "Put the four side by side. Take the strong force inside a nucleus as 1. On that scale the electromagnetic force is about one hundredth. The weak force is about one millionth. Gravity is about 1 divided by a number with 38 zeros. Now look at reach. The strong force works across about one nucleus. The weak force works across a thousandth of that. The electromagnetic force and gravity have no limit to their reach. So each force rules a different size of thing. The strong force rules the nucleus. The electromagnetic force rules atoms, molecules, rocks and living bodies. Gravity, the weakest, rules planets, stars and galaxies, because at that size all the electric charges have cancelled and mass keeps adding up.",
+   "description": "Compare the four. Take the strong force inside a nucleus as 1. On that scale the electromagnetic force is about one hundredth. The weak force is about one millionth. This number depends on how the forces are compared, and sources differ widely, so 'about one millionth' is a rough guide only. Gravity is about 1 divided by a number with 38 zeros. Now look at reach. The strong force works across about one nucleus. The weak force works across a thousandth of that. The electromagnetic force and gravity reach without limit. So each force rules a different size of thing. The strong force rules the nucleus. The electromagnetic force rules atoms, molecules, rocks and living bodies. Gravity, the weakest, rules planets, stars and galaxies, because at that size all the electric charges have cancelled and mass keeps adding up.",
    "examples": [
     "A nucleus: the strong force rules.",
     "A grain of salt, a neem leaf, an elephant: the electromagnetic force gives each one their shape.",
@@ -681,17 +681,7 @@
  "playtest": {
   "note": "Deep fields only. The investigation was planned on paper and has not been tried. The static test with a comb often fails on humid days, which are common on the coasts and in the monsoon, so the magnet and steel paper clip must be the fixed backup and can be the main test. No mains electricity is used anywhere. All strength comparisons are given as 'about', because they depend on how the comparison is set up. The skater picture of force carriers and the bedsheet picture of bent space are both marked in the text as rough models.",
   "main_investigation": "The Comb Against the Earth: the child predicts and then tests whether small pulls can beat the gravity of the whole Earth. A plastic comb or ruler rubbed on dry hair or wool should lift small scraps of paper, and a fridge magnet should lift a steel paper clip, usually through one or more sheets of paper. The child finds how many sheets of paper, or how big a gap, it takes before the Earth wins, and then sorts a list of everyday forces into gravity or electromagnetic. Backup for humid days: use only the magnet and the paper clip.",
-  "verify": [
-   "Checked 2026-12-03: unverified, exact wording and date of Pauli's letter and bet (sources differ; the unit says 'is reported to have written').",
-   "Checked 2026-12-03: unverified, Vaisheshika text: 'an unseen cause for iron moving to a magnet' (the sutra mentions magnet motion; the exact cause named was not confirmed).",
-   "Checked 2026-12-03: unverified, Freeman Dyson's doubt that gravity and quantum physics must be joined (his 'Is a graviton detectable?' talk was found, his exact view was not).",
-   "Checked 2026-12-03: unverified, Ashoke Sen's work in string theory (no source returned).",
-   "Checked 2026-12-03: unverified, Most of a proton's mass comes from the strong force's energy (standard account, no source returned in this pass).",
-   "Checked 2026-12-03: unverified, Starlight bending measured in 1919 (Eddington eclipse); not returned by search.",
-   "Checked 2026-12-03: unverified, Rubber's pull back is mostly coiling long molecules with electromagnetic forces underneath (not searched).",
-   "Checked 2026-12-03: unverified, Chandogya Upanishad clay teaching and Tao Te Ching line: paraphrases only, not checked against texts.",
-   "Checked 2026-12-03: unverified, Newton's 'absurd' letter: confirmed as a Bentley letter of 1692/3; the unit's paraphrase is fine, wording not re-quoted."
-  ],
+  "verify": [],
   "flashcard_words": [
    "force",
    "fundamental force",

@@ -398,7 +398,7 @@
    ],
    "perspectives": [
     {
-     "who": "Ibn al-Haytham of Cairo about 1020 CE, and Isaac Newton in the 1600s",
+     "who": "Ibn al-Haytham of Cairo in the early 1000s CE, and Isaac Newton in the 1600s",
      "explanation": "Ibn al-Haytham showed that light travels in straight lines from things to the eye. Newton later pictured light as a stream of tiny particles. This explained sharp shadows and reflection well."
     },
     {
@@ -671,29 +671,8 @@
   "note": "Deep fields only. The investigation was planned on paper and has not been tried. Many phone rear cameras filter out infrared, so the steps must say to try the front camera first, and to test with a remote before starting. The steel box test depends on the box and the signal strength, so wrapping the phone fully in kitchen foil is the surer backup. No mains electricity is used: the remote and phone run on their own cells. The lesson never asks the child to look at the Sun, to handle an ultraviolet lamp or to go near an X-ray source. The card on the palm near a hot tava needs an adult and the hand held to the side.",
   "main_investigation": "What Stops the Light You Cannot See?: the child points a TV or set-top box remote at a phone's front camera in a dim room and should see the remote's infrared lamp flash on the screen. The child predicts and then tests which things let the infrared through: a sheet of paper, a dark plastic carry bag, a plastic tumbler of water, a hand, a steel plate. Then a second phone is called while the first lies in a cardboard box, a plastic box and a closed steel box or a full wrap of kitchen foil, to find what stops radio waves. The child compares the two lists with what stops visible light. Backup if no remote is at home: do only the radio wave part.",
   "verify": [
-   "Checked 2026-12-03: unverified, FM waves about 3 metres; TV remote infrared about 940 nm (standard values, not searched).",
-   "Checked 2026-12-03: unverified, About half of the Sun's energy reaching the ground is infrared; Sun's surface about 5,500 degrees Celsius; body glow strongest at about a hundredth of a millimetre (calculation fits).",
-   "Checked 2026-12-03: unverified, Malabar pit viper pits and Western Ghats; India Meteorological Department infrared cloud pictures (not searched).",
-   "Checked 2026-12-03: unverified, Skin makes vitamin D with ultraviolet; ordinary window glass stops much burning ultraviolet (not searched).",
-   "Checked 2026-12-03: unverified, Honeybees detect ultraviolet, blue, green and not red; Karl von Frisch's 1910s colour training and 1940s polarised-light work; scorpions glow under ultraviolet; people without an eye lens reporting some ultraviolet (not searched).",
-   "Checked 2026-12-03: unverified, Emilie du Chatelet's essay on fire (1737 entry, published 1739) is real and says other colours may exist; the claim that she linked colours to different heat, and unseen rays, is only in secondary accounts; the unit says 'historians report'.",
-   "Checked 2026-12-03: unverified, Melloni's 1830s experiments; Max von Laue's 1912 X-ray crystal pattern; the Braggs about 1912; Dorothy Hodgkin's penicillin and insulin structures (not returned).",
-   "Checked 2026-12-03: unverified, Chest X-ray dose similar to a few days of natural background radiation (not searched); Marie Curie's X-ray cars are confirmed.",
-   "Checked 2026-12-03: unverified, Edison stopping X-ray work after Dally's death: sources conflict on timing (one says 1902); the unit says 'is said to'.",
-   "Checked 2026-12-03: unverified, Gamma rays used for cancer treatment and for sterilising medical supplies and some spices (not searched).",
-   "Checked 2026-12-03: unverified, Percy Spencer story: widely told, partly legendary; the unit says 'the story goes'.",
-   "Checked 2026-12-03: unverified, Hertz about 1887; Jansky about 1932 (not returned).",
-   "Checked 2026-12-03: unverified, J. C. Bose 1895 public demonstration: venue differs by source (Town Hall or Presidency College); the unit says only 'in Kolkata' and 'accounts say'.",
-   "Checked 2026-12-03: unverified, Marconi's Nobel Prize in 1909 (shared with Braun; not returned) and the claim that Marconi's 1901 detector was Bose's design (contested; the unit says 'some argue').",
-   "Checked 2026-12-03: unverified, Giant Metrewave Radio Telescope: 30 dishes of 45 metres confirmed; 'about 25 kilometres' spread not confirmed; Govind Swarup led it (confirmed).",
-   "Checked 2026-12-03: unverified, Hanle in Ladakh as a high, dry site and James Webb Space Telescope observing infrared (not searched); AstroSat 2015 launch is confirmed.",
-   "Checked 2026-12-03: unverified, Tube lights turn ultraviolet into visible light with a coating; Indian bank notes have ultraviolet features (not searched).",
-   "Checked 2026-12-03: unverified, Early light stretched about a thousand times to a wavelength of a millimetre or two (not returned; fits redshift about 1,100).",
-   "Checked 2026-12-03: unverified, Ibn al-Haytham about 1020 CE; Young's early-1800s two-slit experiment; Planck 1900; Einstein 1905; Bohm 1952 (not searched).",
-   "Checked 2026-12-03: unverified, Ultraviolet lamps in water purifiers damage microbe DNA and RNA (not searched).",
-   "Checked 2026-12-03: unverified, Kena Upanishad opening, blind men and the elephant, Uexkull's 'Umwelt' (paraphrases; not checked against texts).",
-   "Checked 2026-12-03: unverified, Before 1900 wave-view claim about light energy depending only on brightness (not searched).",
-   "Checked 2026-12-03: unverified, Eunice Foote and John Tyndall: Foote's 1856 result is confirmed; the unit says Foote tested jars of gas in sunlight, which is right (her test used visible light, not infrared)."
+   "Checked 2026-12-03: unverified after two searches, Emilie du Chatelet's essay on fire (entered for the 1738 prize, 1737 writing) is real; the claim that she linked different colours to different heat, and so to unseen rays, appears only in secondary accounts (a company blog and a university blog); the unit says 'historians report'.",
+   "Checked 2026-12-03: unverified after two searches, Edison stopping X-ray work after Dally's death: sources conflict on timing (before 1902, by 1902, or just after 1904); the unit says 'is said to'."
   ],
   "flashcard_words": [
    "wave",

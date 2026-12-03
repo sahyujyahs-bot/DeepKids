@@ -7,7 +7,12 @@ function troop(c, t, k, poses, y = 892) { if (k <= 0) return; const big = window
     monkey(c, 345, y - 4 + j(.6, 26), 1.1, { t: t + .6, pose: calm ? 'sit' : 'point', dir: tx > 345 ? 1 : -1, fur: '#b08a5e' }); // points at the human, jumping
     if (calm) monkey(c, 440, y - 4, 1.1, { t, pose: 'sit', dir: -1 });
     else { const ph = (t * .55) % 1, fall = ph > .55 ? (ph - .55) / .45 : 0; c.save(); c.translate(440 + Math.sin(t * 3) * 14, y - 40 + fall * fall * 60); c.rotate(t * 7); c.translate(-440, -(y - 40)); monkey(c, 440, y - 4, 1.1, { t: t + .9, pose: 'laugh', dir: -1 }); c.restore(); } }); // rolls about laughing and tumbles off the shelf
+  if (big > .5 && !calm) { const g = window.GAG || 0;
+    if (g % 3 === 0) for (let i = 0; i < 5; i++) { const ph = (t * .9 + i / 5) % 1, bx = 345 + (tx - 345) * ph, by = y - 70 + 300 * ph - Math.sin(ph * 3.14) * 150; c.save(); c.translate(bx, by); c.rotate(t * 9 + i); paper(c, 'M-14 0Q0 14 14 0Q0 6 -14 0Z', '#f6d24a', { e: 2 }); c.restore(); } // bananas thrown at the human
+    if (g % 3 === 1) [110, 215, 345].forEach((mx, i) => { const up = Math.abs(Math.sin(t * 5 + i)) * 10; paper(c, RR(mx - 20, y - 150 - up, 40, 46, 5), '#fff6df', { e: 4 }); label0(c, mx, y - 116 - up, '0'); strip(c, `M${mx} ${y - 104 - up}V${y - 84}`, 4, '#8a5a34', { e: 1 }); }); // score cards: 0, 0, 0
+    if (g % 3 === 2) { const sw = Math.sin(t * 3) * .8; c.save(); c.translate(270, y - 330); c.rotate(sw); strip(c, 'M0 0V150', 4, '#58a06a', { e: 2 }); c.translate(0, 150); c.rotate(3.14); monkey(c, 0, 0, .9, { t, pose: 'laugh', dir: 1 }); c.restore(); paper(c, RR(180, y - 190, 90, 44, 6), '#d7372b', { e: 5 }); label0(c, 225, y - 160, 'LOL', '#fff6df'); } } // one swings in upside down, with a LOL sign
   c.restore(); }
+function label0(c, x, y, txt, col) { c.save(); c.font = '30px "Rozha One"'; c.fillStyle = col || '#d7372b'; c.textAlign = 'center'; c.fillText(txt, x, y); c.restore(); }
 function ground(c, col, y = 610) { paper(c, `M14 ${y}Q150 ${y - 26} 290 ${y - 6}T526 ${y - 14}V940H14Z`, col, { e: 5, box: [0, y - 30, W, 940], g: .25 }); }
 SC.cover = (c, t, o = {}) => { const s = o.slide == null ? 1 : o.slide; c.fillStyle = '#1a1230'; c.fillRect(0, 0, W, H);
   paper(c, RR(30, 60, 480, 840, 18), '#27306e', { e: 14, g: .3, box: [30, 60, 510, 900] }); paper(c, RR(30, 60, 46, 840, 12), '#1c2356', { e: 0, g: .2 }); pen(c, RR(96, 96, 384, 768, 12), '#f2c14e', 2.5, .9);

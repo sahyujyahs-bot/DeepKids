@@ -1,0 +1,696 @@
+{
+ "id": "sci.evolution.fossils-and-extinction.L4",
+ "title": "Fossils, dinosaurs and extinction: how bone turns to stone, what Mary Anning found, and why birds are living dinosaurs",
+ "level": 4,
+ "summary": {
+  "text": "A dinosaur bone in a museum is as heavy and hard as rock, because it is rock. So how did a living bone become a stone of the same shape? In this lesson you soak sponges in salt water and watch the holes fill, as the spaces in a buried bone fill with minerals. You learn how fossils form and why so few living beings become one, and you meet Mary Anning, who read the sea cliffs better than the scholars of her day. Then you follow the dinosaurs to their great dying 66 million years ago, and to the ones who came through and are alive today as birds.",
+  "art": "A dark fossil bone lying beside a fresh white bone of the same shape, with a crow perched above them looking down."
+ },
+ "intro": {
+  "hook": "Next time you see a crow or a pigeon up close, look at their feet. The skin is scaly, like a lizard's, and each foot has three long toes forward and one back. Where have you seen a foot like that before?",
+  "text": "Pictures of Tyrannosaurus show the same scaly, three-toed foot. That is no accident. The bird at your window belongs to the dinosaur family. We know about their ancient relatives only because, now and then, a dead body was buried in mud and slowly turned to stone. Today you will copy one step of that change with a sponge and salt. Then you will read the story that the rocks have kept.",
+  "art": "A pigeon's scaly three-toed foot drawn large beside the three-toed footprint of a dinosaur pressed in rock."
+ },
+ "outcomes": [
+  "I can say what a fossil is and name four kinds: stone bones and shells, moulds and casts, traces such as footprints, and bodies kept in amber or ice.",
+  "I can explain, step by step, how a buried bone becomes stone, and why very few living beings become fossils.",
+  "I can explain how layers of rock give the order of events and how scientists put ages on them.",
+  "I can place the dinosaurs in time using the three great eras, and name fossil sites and dinosaurs of India.",
+  "I can tell the story of Mary Anning, what she found and why she was not given credit in her lifetime.",
+  "I can give four features that birds share with other dinosaurs, and explain why scientists call birds living dinosaurs.",
+  "I can give the evidence for the asteroid and for the Deccan volcanoes in the extinction of 66 million years ago, and say what is still debated.",
+  "I can test how salt water of different strengths changes a drying sponge."
+ ],
+ "explanations": [
+  {
+   "concept": "A fossil is any trace of ancient life kept in rock, amber or ice",
+   "status": "defined",
+   "definition": "A fossil is the remains or the trace of a living being from long ago, preserved in the Earth. Most scientists use the word for remains older than about 10,000 years.",
+   "description": "A fossil can be part of a body, such as a bone, a tooth, a shell or a leaf. It can also be a trace that a living being left behind, such as a footprint, a burrow or a dropping. Scientists who study fossils are called palaeontologists. Body fossils tell them what an animal or plant was built like. Trace fossils tell them what a living animal did. A line of footprints shows how fast a dinosaur walked and whether a herd moved together. No skeleton can show that. Fossils are found on every continent, on mountain tops and under the sea floor.",
+   "examples": [
+    "At Thiruvakkarai near Villupuram in Tamil Nadu, whole tree trunks about 20 million years old lie on the ground, turned to stone.",
+    "Coal is made of fossil plants. Pieces of coal sometimes split to show the print of a leaf.",
+    "The word 'fossil' comes from a Latin word meaning 'dug up'."
+   ],
+   "one_view": "What counts as a fossil is a matter of definition that palaeontologists share. The age limit of about 10,000 years is a convention and not a sharp line.",
+   "art": "Four small fossils in a row: a stone bone, a coiled shell, a three-toed footprint in rock and a leaf print on a split piece of coal.",
+   "context": "This card says what a fossil is and separates body fossils from trace fossils."
+  },
+  {
+   "concept": "How a bone turns to stone: burial, water and minerals",
+   "status": "defined",
+   "definition": "Permineralisation is the slow filling of the tiny spaces in a buried bone, shell or piece of wood by minerals carried in water, until the remains are stone.",
+   "description": "An animal dies beside a river. A flood covers the body with mud before scavengers can scatter the bones. The soft parts rot away. More mud piles on top, year after year, and the lower layers are pressed into rock. Bone looks solid but is full of tiny spaces. Water seeps through the ground, carrying dissolved minerals, as tea carries dissolved sugar. In the spaces of the bone the minerals come out of the water as tiny crystals. Over thousands and millions of years the spaces fill. Often the bone material itself is slowly replaced. What remains has the bone's exact shape, down to marks you need a microscope to see.",
+   "examples": [
+    "Fossil wood from Thiruvakkarai shows growth rings and bark, though every part is now stone.",
+    "A fossil bone is much heavier than a fresh bone of the same size, because the spaces are full of mineral.",
+    "The white crust inside a kettle or on a tap in a hard-water area is the same thing on a small scale: minerals left behind by water."
+   ],
+   "one_view": "The steps of permineralisation have been studied in fossils of every age and copied in laboratories, and are agreed.",
+   "art": "Four panels: an animal's body on a riverbank, mud covering the skeleton, layers piling up with water seeping down, and a stone skeleton inside rock.",
+   "context": "This card gives the usual way a bone, shell or tree trunk becomes a fossil."
+  },
+  {
+   "concept": "Moulds, casts, footprints, amber and ice: other ways to become a fossil",
+   "status": "defined",
+   "definition": "A mould is a hollow in rock in the shape of a body that has dissolved away. A cast forms when the hollow fills with new mineral. Whole small bodies can also be preserved in amber, which is hardened tree resin, or frozen in ice.",
+   "description": "A shell is buried in mud, and the mud hardens. Later, water dissolves the shell and leaves a shell-shaped hollow, the mould. If minerals fill the hollow, they make a stone copy, the cast. Footprints work the same way: a foot presses into wet mud, the mud dries, and the next flood fills the print with sand. Resin oozing from a tree can trap an insect and harden into amber, keeping even the hairs on the legs. In the frozen ground of Siberia, people have found woolly mammoths with skin, hair and stomach contents. Even droppings can turn to stone, and they show what an animal ate.",
+   "examples": [
+    "Fossil droppings are called coprolites. Mary Anning noticed that certain stones lay inside the skeletons of sea reptiles and held fish bones and scales. The geologist William Buckland published the explanation in 1829.",
+    "In 2016 the Chinese palaeontologist Lida Xing found a piece of amber in a market in Myanmar holding part of a small dinosaur's tail, covered in feathers.",
+    "Dinosaur footprints have been found in the rocks of Jaisalmer district in Rajasthan."
+   ],
+   "perspectives": [
+    {
+     "who": "Palaeontologists who study amber from Myanmar, such as Lida Xing",
+     "explanation": "This amber, about 99 million years old, has given views of feathers, insects and flowers that no rock fossil can match."
+    },
+    {
+     "who": "The Society of Vertebrate Paleontology, in a letter of 2020",
+     "explanation": "Much of this amber is dug in a region of armed conflict, and its sale may pay for violence. The society asked journals to stop publishing studies of amber bought there after 2017. Scientists still disagree about what is right."
+    }
+   ],
+   "art": "A shell-shaped hollow in grey rock beside its stone cast, a lump of golden amber holding an insect, and a mammoth in frozen ground.",
+   "context": "This card describes the other ways fossils form, and a question of right and wrong about one source."
+  },
+  {
+   "concept": "Almost nobody becomes a fossil, so the rocks hold only a small sample of past life",
+   "status": "defined",
+   "definition": "Fossilisation is rare. It usually needs hard body parts, quick burial and little oxygen. So the fossil record is a small and uneven sample of the life of the past.",
+   "description": "Think of a crow who dies in a park. Within days, ants, beetles, dogs and bacteria have taken the body apart. Within months the bones have crumbled. This is how nature recycles, and it is what happens to nearly every body. To become a fossil, a body must be buried quickly, usually under water, in mud with little oxygen. Hard parts last best. So the record is full of sea shells and has few forest animals. Soft-bodied animals such as jellyfish and worms hardly appear. Scientists think that only a tiny share of all the species that ever lived have left any fossil that people have found.",
+   "examples": [
+    "A whole dinosaur skeleton is a rare prize. Many kinds of dinosaur are known from a single bone or a few teeth.",
+    "At a few special places, such as the Burgess Shale in Canada, fine mud buried soft animals so fast that their outlines and even their guts were kept.",
+    "A missing fossil does not prove that an animal was missing. It may mean only that nobody like that was buried in the right mud."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin, in 'On the Origin of Species', 1859",
+     "explanation": "He compared the fossil record to a history book of which only a few pages remain, with only a few lines on each page. Gaps are what we should expect."
+    },
+    {
+     "who": "Niles Eldredge and Stephen Jay Gould, in 1972",
+     "explanation": "Not every gap is a missing page. In many well-studied rock sequences a species stays the same for a very long time and is then replaced quite suddenly. They argued that this pattern is real and shows how new species arise. How common this pattern is remains debated."
+    }
+   ],
+   "art": "A wide scene of many animals on land and in water, with only two or three near the muddy river bottom outlined to show who might become fossils.",
+   "context": "This card explains why fossils are rare and why the record favours sea animals with shells."
+  },
+  {
+   "concept": "Layers of rock lie in order: the lower layer is the older one",
+   "status": "defined",
+   "definition": "Sedimentary rock forms in layers as mud, sand and shells settle. In layers that have not been overturned, each layer is older than the one above. Fossils found in a layer lived when that layer formed.",
+   "description": "Stack newspapers in a corner day after day. The bottom paper is the oldest. Mud settling on a sea floor works the same way. In 1669 Niels Steno, a Danish doctor working in Italy, set this out as a rule. Around 1800 an English canal surveyor, William Smith, noticed something more. Each layer he cut through had its own kinds of fossil shells, always in the same order, wherever he dug. So a fossil could tell him which layer he was in. He used this to draw the first geological map of a whole country in 1815. Some fossils are so useful for matching layers that they are called index fossils.",
+   "examples": [
+    "Ammonites, coiled sea animals related to squid, changed their shell patterns quickly over time, so each layer has its own kinds. They are classic index fossils.",
+    "Around Ariyalur in Tamil Nadu, limestone quarries cut through layers of an ancient sea floor, rich in ammonites and other shells.",
+    "Road cuttings in hilly country often show layers as stripes, sometimes tilted or folded by the slow movement of the Earth's crust."
+   ],
+   "one_view": "The ordering of layers and the use of index fossils have been tested wherever people have dug and drilled, and are agreed.",
+   "art": "A cliff face of four coloured layers, each holding a different shell shape, with a stack of dated newspapers drawn beside it.",
+   "context": "This card explains how the order of rock layers gives the order of past life."
+  },
+  {
+   "concept": "Putting years on rocks: clocks made of atoms",
+   "status": "defined",
+   "definition": "Radiometric dating finds the age of certain rocks by measuring how much of an unstable kind of atom has changed into another kind. The change happens at a steady, known rate.",
+   "description": "Everything is made of tiny particles called atoms. A few kinds of atom are unstable. Sooner or later each one changes into a different kind. Nobody can say when a single atom will change. In a large crowd of them, half will have changed after a fixed time, called the half-life. One kind of potassium atom changes into argon with a half-life of about 1.3 billion years. Volcanic ash contains potassium. When the ash cools, the clock starts. A scientist measures how much potassium is left and how much argon has formed, and works out the age. Fossils lying between two ash layers must be of an age between the two.",
+   "examples": [
+    "If half of the unstable atoms have changed, one half-life has passed. If three-quarters have changed, two half-lives have passed.",
+    "In 1956 the American scientist Clair Patterson used a uranium clock on meteorites and found the age of the Earth: about 4.5 billion years.",
+    "Different clocks, based on different atoms and run in different laboratories, give matching ages for the same rock. That agreement is why scientists trust them."
+   ],
+   "one_view": "The steady rates of these atomic changes have been measured for over a century, and independent methods agree, so the ages are accepted science.",
+   "art": "A row of 16 dots, with 8 changed colour after one half-life, 12 after two and 14 after three, beside a layer of grey ash between two fossil layers.",
+   "context": "This card explains how scientists know the ages of rocks and fossils in years."
+  },
+  {
+   "concept": "Deep time in plain terms: three great eras of large, visible life",
+   "status": "defined",
+   "definition": "Geologists divide the last 540 million years or so into three eras: the Paleozoic, which means 'old life', the Mesozoic, 'middle life', and the Cenozoic, 'recent life'.",
+   "description": "The Earth is about 4.5 billion years old. For most of that time, living beings were single cells. The Paleozoic era ran from about 540 to 250 million years ago. In it came fish, the first forests, insects and the first four-legged animals on land. The Mesozoic era ran from about 250 to 66 million years ago. This was the time of the great reptiles, among them the dinosaurs, who first appeared about 230 million years ago. The first birds, the first mammals and the first flowers also belong to the Mesozoic. The Cenozoic era runs from 66 million years ago to today. In it, mammals and birds spread into many forms.",
+   "examples": [
+    "Squeeze the Earth's whole history into one day of 24 hours. The first dinosaurs appear at about a quarter to eleven at night.",
+    "On the same clock, the great dying that ended the Mesozoic comes at about 11.39 at night.",
+    "On the same clock, our own species, about 3 lakh years old, arrives in the last six seconds before midnight."
+   ],
+   "perspectives": [
+    {
+     "who": "Geologists of the International Commission on Stratigraphy",
+     "explanation": "The eras are divided at great changes in the fossils, mostly mass extinctions. The dates are fixed by atomic clocks and are revised as measurements improve."
+    },
+    {
+     "who": "The Puranas of India",
+     "explanation": "These texts count time in vast cycles, with a single 'day of Brahma' reckoned at 4.32 billion years. The count comes from a system of thought and not from rocks, yet very few other old traditions imagined time on this scale."
+    }
+   ],
+   "art": "A 24-hour clock face with a long plain band for single cells, then three coloured wedges near midnight labelled Paleozoic, Mesozoic and Cenozoic.",
+   "context": "This card places the dinosaurs in the Earth's history, with the three eras and a one-day model."
+  },
+  {
+   "concept": "Mary Anning read the cliffs of Lyme Regis, and others took the credit",
+   "status": "defined",
+   "definition": "Mary Anning, who lived from 1799 to 1847, was an English fossil collector and palaeontologist. She found and correctly understood some of the first great sea reptile fossils known to science.",
+   "description": "Mary Anning grew up poor in Lyme Regis, a town on the south coast of England where the sea cliffs crumble in winter storms. Her father, a carpenter, taught her to find fossils to sell to visitors. He died when she was eleven and left the family in debt. In 1811 and 1812 her brother Joseph found a huge skull, and Mary found and dug out the rest. This was the first ichthyosaur skeleton to be studied by scientists. In 1823 she found the first complete plesiosaur, and in 1828 the first pterosaur found in Britain. She taught herself anatomy by cutting up fish and cuttlefish. Scientists visited her for her knowledge, then wrote papers that did not name her.",
+   "examples": [
+    "As a woman, she could not join the Geological Society of London or even attend its meetings. The society did not admit women until the 1900s.",
+    "Her work was dangerous. In 1833 a landslide just missed her and killed her dog, Tray.",
+    "Her friend Elizabeth Philpot, also a collector, found that the dried ink in fossil relatives of squid could be ground and used to draw. In 2022 a statue of Mary Anning was put up in Lyme Regis after a campaign begun by a schoolgirl, Evie Swire."
+   ],
+   "perspectives": [
+    {
+     "who": "Georges Cuvier, the leading anatomist of France, in 1823 and 1824",
+     "explanation": "He doubted her plesiosaur. The neck had far more bones than he thought any reptile could have, and he suspected a fake made from two animals. A meeting of geologists examined the fossil and found it real, and Cuvier accepted this."
+    },
+    {
+     "who": "The gentlemen geologists of her time, such as William Buckland and Henry De la Beche",
+     "explanation": "Several respected her and helped raise money for her. Yet they followed the custom of their class, in which the buyer of a fossil, not the finder, was named in print."
+    },
+    {
+     "who": "Historians of science today, such as Hugh Torrens",
+     "explanation": "Her class, her sex and her religion together kept her out. Her family were Dissenters, outside the official church. She was a scientist in everything but title, and the finds that made others famous were hers."
+    }
+   ],
+   "art": "A woman in a long dress and bonnet on a stormy beach below grey cliffs, chipping at a long-snouted skeleton in the rock, with a small dog beside her.",
+   "context": "This card tells who Mary Anning was, what she found, and why her name was left out."
+  },
+  {
+   "concept": "What a dinosaur is: a land reptile with legs held straight under the body",
+   "status": "defined",
+   "definition": "Dinosaurs are a group of reptiles who share a common ancestor and certain features of the skeleton. The best known feature is a hip that lets the legs stand straight under the body.",
+   "description": "A lizard's legs stick out sideways, so a lizard's belly swings close to the ground. A dinosaur's legs go straight down, like the legs of a table. This let dinosaurs walk and run for long distances, and grow very large. The name was made up in 1842 by the English anatomist Richard Owen, from Greek words meaning 'fearfully great lizard'. Not every big ancient reptile was a dinosaur. Mary Anning's ichthyosaurs and plesiosaurs were sea reptiles. Her pterosaur was a flying reptile. All three belong to other branches. Dinosaurs lived on land, and one branch of them took to the air as birds.",
+   "examples": [
+    "The largest dinosaurs, long-necked plant-eaters such as Patagotitan of Argentina, were more than 30 metres long.",
+    "Many dinosaurs were small. Some feathered ones were about the size of a pigeon.",
+    "The smallest dinosaur alive today is the bee hummingbird of Cuba, who weighs about 2 grams."
+   ],
+   "one_view": "The features that define the dinosaur group are agreed among palaeontologists, though the exact branching at the base of the family tree is still being revised.",
+   "art": "A lizard with legs sprawled to the sides beside a small dinosaur with legs straight under the hips, and outlines of a plesiosaur and a pterosaur marked 'not dinosaurs'.",
+   "context": "This card says what makes an animal a dinosaur, and which famous ancient reptiles were not."
+  },
+  {
+   "concept": "India's dinosaurs and fossil sites",
+   "status": "defined",
+   "definition": "India has fossils from every era, including dinosaur bones, nests and eggs, sea animals from vanished seas, and mammals of the Himalayan foothills.",
+   "description": "The first dinosaur bones from Asia were found at Jabalpur in 1828 by William Sleeman, an officer of the East India Company. In the years around 1960, a team from the Indian Statistical Institute in Kolkata dug up a long-necked plant-eater in what is now Telangana. They named the dinosaur Barapasaurus tagorei, 'big-legged lizard', in honour of Rabindranath Tagore. At Rahioli near Balasinor in Gujarat, geologists in the 1980s found one of the largest dinosaur nesting grounds known, with thousands of eggs. From the same rocks came Rajasaurus narmadensis, a meat-eater with a horn on the head, named in 2003. The bones had been collected by the geologist Suresh Srivastava.",
+   "examples": [
+    "At a site in Gujarat, a fossil snake about 3.5 metres long was found coiled in a nest beside a dinosaur hatchling just out of the egg. Dhananjay Mohabey found the fossil, and the snake was named Sanajeh in 2010.",
+    "In the Siwalik hills, at the foot of the Himalayas, Hugh Falconer and Proby Cautley in the 1830s found a giant tortoise and Sivatherium, a huge relative of the giraffe.",
+    "Birbal Sahni, who studied India's fossil plants, founded an institute for that science in Lucknow in 1946."
+   ],
+   "one_view": "These finds are described in published scientific papers and held in Indian museums and institutes.",
+   "art": "A map of India with small drawings at Jabalpur, Telangana, Balasinor, Ariyalur, Thiruvakkarai and the Siwalik hills showing a bone, a long-necked dinosaur, eggs, an ammonite, a stone log and a giant tortoise.",
+   "context": "This card names the main dinosaur and fossil sites of India and the people who found them."
+  },
+  {
+   "concept": "The same fossils on far-apart lands show that the continents were once joined",
+   "status": "defined",
+   "definition": "Fossils of the same land plants and animals are found in India, Africa, South America, Australia and Antarctica. These lands were once joined in a single southern continent, called Gondwana.",
+   "description": "Glossopteris was a tree with tongue-shaped leaves who lived more than 250 million years ago. Leaf fossils of Glossopteris are common in the coalfields of eastern India. The same leaves are found in southern Africa, South America, Australia and Antarctica. The seeds were too heavy to cross oceans. In 1912 the German scientist Alfred Wegener used this and similar evidence to argue that the continents had once been joined and had drifted apart. Most geologists rejected the idea for fifty years, because nobody could say what moved the continents. The sea-floor studies of the 1950s and 1960s proved him right. India broke away and drifted north as an island for tens of millions of years.",
+   "examples": [
+    "The name Gondwana comes from a region of central India, the land of the Gond people, where rocks of this age were first studied.",
+    "High in the Himalayas, in places such as Spiti, the rocks hold ammonites and other sea shells. The rock was once sea floor, pushed up when India met Asia.",
+    "Black, coiled ammonite stones from the Gandaki river in Nepal are called shaligrams, and many Hindu families hold them sacred."
+   ],
+   "perspectives": [
+    {
+     "who": "Geologists before the 1960s, such as Harold Jeffreys in Britain",
+     "explanation": "Rock is far too stiff for continents to plough through. The matching fossils were explained by land bridges that had since sunk. No trace of such bridges was ever found."
+    },
+    {
+     "who": "Alfred Wegener, and the South African geologist Alexander du Toit",
+     "explanation": "The fit of the coastlines, the matching rocks and the matching fossils all point to one joined land. Du Toit gathered much of the southern evidence in the 1920s and 1930s."
+    }
+   ],
+   "art": "A map of the southern continents fitted together like puzzle pieces, with a band of tongue-shaped leaves crossing from South America through Africa, India and Antarctica to Australia.",
+   "context": "This card shows how fossils proved that continents move, with India at the centre of the evidence."
+  },
+  {
+   "concept": "Feathers in stone: the fossils that joined birds to dinosaurs",
+   "status": "defined",
+   "definition": "Fossils found since 1861, and above all since 1996, show small meat-eating dinosaurs with feathers. They are a series of in-between forms linking dinosaurs to birds.",
+   "description": "In 1861 quarry workers in Germany split a slab of limestone and found Archaeopteryx. The animal had the feathers and wings of a bird, with the teeth, clawed fingers and long bony tail of a small dinosaur. The English biologist Thomas Huxley said that birds had descended from dinosaurs. Few agreed. In the 1960s the American John Ostrom studied Deinonychus, a swift, clawed dinosaur whose wrist and hand were built like a bird's, and revived the idea. Then, in 1996, a farmer named Li Yumin found a small dinosaur in Liaoning in north-east China. A fringe of fine fuzz ran down the back. Scientists named the animal Sinosauropteryx. Many more feathered dinosaurs have been found there since.",
+   "examples": [
+    "The Chinese palaeontologist Xu Xing has named dozens of new dinosaurs, many of them feathered.",
+    "Some feathered dinosaurs could not fly at all. Feathers seem to have come first for keeping in heat and for display, and were used for flight only later.",
+    "Even large relatives of Tyrannosaurus have been found with a coat of fine feathers."
+   ],
+   "one_view": "The feathered fossils are real objects held in museums and studied by many teams, and their meaning is accepted by nearly all palaeontologists. The one well-known dissent is given in the next card.",
+   "art": "A slab of pale stone holding a small skeleton with a long tail, clawed hands and clear feather prints fanned out from the arms and tail.",
+   "context": "This card tells how fossil finds linked birds to dinosaurs, and who found them."
+  },
+  {
+   "concept": "A bird is a living dinosaur",
+   "status": "defined",
+   "definition": "Birds descend from small feathered meat-eating dinosaurs. In the way biologists name groups, a descendant belongs to the group of its ancestors, so birds are dinosaurs.",
+   "description": "Look at what a crow shares with a small meat-eating dinosaur such as Velociraptor. Both have feathers. Both have hollow bones. Both have a wishbone, the forked bone you find in a chicken's chest. Both have a hand built on three main fingers, which in the crow are joined inside the wing. Both lay hard-shelled eggs in a nest and sit on them. Both walk on scaly, three-toed feet. Biologists name a group by descent: your grandmother's grandchildren are part of her family whatever they look like. By that rule, birds are a branch of the dinosaurs. The ones who died out are now called non-bird dinosaurs.",
+   "examples": [
+    "A dinosaur fossil from Mongolia, first named 'egg thief' in the 1920s, was later found sitting on a nest of the dinosaur's own eggs, in the pose of a brooding hen.",
+    "A small dinosaur fossil from China, named Mei long, was found curled up asleep with the head tucked under one arm, as ducks sleep.",
+    "There are about 11,000 kinds of bird alive today, and about 6,500 kinds of mammal. Counted that way, we still live in a time of dinosaurs."
+   ],
+   "perspectives": [
+    {
+     "who": "Nearly all palaeontologists, following Huxley, Ostrom and the Chinese finds",
+     "explanation": "More than a hundred features of the skeleton, together with feathers, eggs and sleeping pose, link birds to one group of meat-eating dinosaurs. No other explanation fits so many facts."
+    },
+    {
+     "who": "Alan Feduccia, an American bird scientist",
+     "explanation": "He has argued for decades that birds arose from earlier tree-living reptiles and that the feathered 'dinosaurs' are really early flightless birds. Very few scientists now agree, but his challenges pushed others to test their evidence harder."
+    },
+    {
+     "who": "Everyday speech and most children's books",
+     "explanation": "'Dinosaur' is used for the big extinct animals only. That is a different way of naming, by look and not by descent. Neither use is wrong, as long as we know which one we mean."
+    }
+   ],
+   "art": "A crow and a Velociraptor skeleton drawn in the same pose, with matching colours on the wishbone, the three-fingered hand, the hollow leg bone and the three-toed foot.",
+   "context": "This card gives the shared features that make birds a branch of the dinosaurs, and the other views."
+  },
+  {
+   "concept": "What fossils can and cannot tell us about colour and behaviour",
+   "status": "defined",
+   "definition": "A few very fine fossils keep microscopic colour packets from feathers, and some sites keep nests and tracks. From these, scientists can work out a few colours and behaviours. Most remain unknown.",
+   "description": "For most of the last two centuries, every colour in a dinosaur painting was a guess. In 2008 the Danish scientist Jakob Vinther showed that tiny packets in fossil feathers were colour packets. In living birds, the shape of such a packet goes with the colour: sausage shapes for black, round ones for reddish-brown. In 2010 teams in China, Britain and the USA found that Sinosauropteryx had a reddish-brown tail with pale rings. Behaviour is read from traces. In 1978, in Montana in the USA, a rock-shop owner named Marion Brandvold found the tiny bones of baby dinosaurs. Nearby were nests with worn-toothed young still in them, so the parents must have brought food.",
+   "examples": [
+    "The nesting dinosaur from Montana was named Maiasaura, 'good mother lizard', by Jack Horner and Bob Makela.",
+    "Skin colours without feathers, the sounds dinosaurs made, and most of how they lived are still unknown.",
+    "Pictures in older books show dinosaurs as scaly, grey and dragging their tails. Trackways show no tail marks, so the tails were held up."
+   ],
+   "perspectives": [
+    {
+     "who": "Jakob Vinther and other researchers on fossil colour",
+     "explanation": "The colour packets survive and can be matched to living birds, so a few dinosaurs can now be painted from evidence."
+    },
+    {
+     "who": "Cautious palaeontologists, such as Maria McNamara in Ireland",
+     "explanation": "Heat and pressure during burial change the shape of the packets, and other colours, such as yellows and greens, come from materials that do not survive. So even the best fossil gives only part of the picture."
+    }
+   ],
+   "art": "A magnified fossil feather showing tiny sausage-shaped and round packets, beside a small fuzzy dinosaur with a ringed reddish-brown and pale tail.",
+   "context": "This card shows how much, and how little, fossils reveal about how dinosaurs looked and lived."
+  },
+  {
+   "concept": "Extinction means every member of a kind has died",
+   "status": "defined",
+   "definition": "A species is extinct when no individual of that species is left alive anywhere. By most estimates, more than 99 in every 100 species that ever lived are extinct.",
+   "description": "Until about 1800, most scholars in Europe believed that no kind of animal could vanish completely. Strange fossil bones were said to belong to animals still living in unexplored lands. In 1796 Georges Cuvier compared the bones of living Indian and African elephants with fossil bones from Siberia and North America. The fossil animals, the mammoth and the mastodon, were clearly different kinds. Animals so huge could hardly be hiding. Cuvier concluded that whole species had died out. Extinction is an ordinary part of the history of life. Species usually last for a few million years. A few times, very many have died together in a short time. This is called a mass extinction.",
+   "examples": [
+    "The dodo, a large flightless pigeon of Mauritius, was last seen in the late 1600s, within about a hundred years of sailors arriving with dogs, pigs and rats.",
+    "The cheetah was declared extinct in India in 1952. In 2022 cheetahs from Africa were brought to Kuno in Madhya Pradesh.",
+    "In 1938 Marjorie Courtenay-Latimer, a museum curator in South Africa, noticed a strange blue fish in a fisherman's catch. The fish was a coelacanth, of a group known only from fossils and thought to have died out with the dinosaurs."
+   ],
+   "perspectives": [
+    {
+     "who": "Thomas Jefferson, who became President of the USA, in the 1780s and 1790s",
+     "explanation": "He held that nature would never allow any link in the chain of living beings to be lost, and expected explorers to find living mastodons in the American West. They did not."
+    },
+    {
+     "who": "Georges Cuvier, in 1796 and after",
+     "explanation": "The bones prove that species have vanished. He thought sudden catastrophes were the cause. For a century most geologists preferred slow, steady change, and the evidence of the 1980s brought catastrophes back."
+    }
+   ],
+   "art": "Three elephant-like skulls side by side labelled Indian elephant, African elephant and mammoth, with their differently shaped teeth drawn below.",
+   "context": "This card explains what extinction is and how people first proved that it happens."
+  },
+  {
+   "concept": "Sixty-six million years ago: the evidence for an asteroid",
+   "status": "defined",
+   "definition": "About 66 million years ago an asteroid about 10 kilometres wide struck the Earth where Mexico is today. The crater, a thin worldwide layer of rare metal and other signs are the evidence.",
+   "description": "At the top of the Mesozoic rocks, all round the world, lies a thin layer of clay. Below it are dinosaur fossils. Above it there are none except birds. In 1980 a team in the USA reported that the clay was rich in iridium, a metal rare on the Earth's surface and common in asteroids. The team was Luis Alvarez, his son Walter Alvarez, Frank Asaro and Helen Michel. They proposed that an asteroid had struck. The crater was found later, buried under the coast of Mexico at Chicxulub, about 180 kilometres across. Dust and soot would have darkened the sky for months or years. Plants need sunlight to make food, so plants failed, and then plant-eaters and meat-eaters starved.",
+   "examples": [
+    "The crater had been detected in 1978 by Glen Penfield and Antonio Camargo, geologists searching for oil. Their report was little noticed until 1991.",
+    "The clay layer also holds grains of quartz with a pattern of cracks that only a violent shock can make.",
+    "About three-quarters of all species of animals and plants died out, in the sea and on land."
+   ],
+   "one_view": "That a large asteroid struck at this time is accepted by almost all scientists. How much of the extinction the asteroid caused is debated, and has its own card.",
+   "art": "A cliff section with a thin dark line between lower layers holding dinosaur bones and upper layers without, and a small inset of a crater on the coast of Mexico.",
+   "context": "This card gives the evidence that an asteroid struck the Earth at the end of the age of non-bird dinosaurs."
+  },
+  {
+   "concept": "The Deccan Traps: India's giant lava flows of the same time",
+   "status": "defined",
+   "definition": "The Deccan Traps are a huge pile of hardened lava flows covering much of western and central India. They erupted over hundreds of thousands of years around 66 million years ago.",
+   "description": "Lava is rock so hot that it flows. Most of Maharashtra and parts of Gujarat, Madhya Pradesh and Karnataka stand on layer upon layer of dark lava rock called basalt. In the Western Ghats the pile is more than 2 kilometres thick. Today the flows cover about 5 lakh square kilometres, and they were once wider. The lava did not come from one cone-shaped volcano. It poured from long cracks in the ground, flow after flow. With the lava came enormous amounts of gas. Some of the gases cool the air for a few years, and others heat it for thousands of years. Such swings would have stressed living beings across the world.",
+   "examples": [
+    "'Trap' comes from a Scandinavian word for stairs. The flat-topped, stepped hills round Mahabaleshwar and Lonavala show the separate flows.",
+    "The caves of Ajanta and Ellora were carved into Deccan basalt.",
+    "The black soil of the Deccan, good for cotton, formed from this lava rock as it weathered."
+   ],
+   "one_view": "The size and age of the Deccan Traps are measured and agreed. Their part in the extinction is the debated question of the next card.",
+   "art": "A stepped hillside of the Western Ghats showing dark horizontal bands of lava rock, with a cave temple cut into one band.",
+   "context": "This card describes the Deccan lava flows and why they matter to the story of the extinction."
+  },
+  {
+   "concept": "Asteroid, volcanoes or both? How much each did is debated",
+   "status": "debated",
+   "definition": "Scientists agree that an asteroid struck and that the Deccan volcanoes erupted near the same time. They disagree about how much of the extinction each one caused.",
+   "description": "The trouble is timing. The extinction, the asteroid and the main eruptions all fall within a few hundred thousand years, 66 million years ago. Atomic clocks at that distance cannot separate events much closer together than some tens of thousands of years. Two teams dated the Deccan lavas in 2019 with different methods. One found that the biggest eruptions came just before the extinction. The other found that they came just after. Sea-floor mud, which records ancient temperatures, has been read both ways. The question is a real one about how the living world breaks: by one sudden blow, by long strain, or by a blow that lands on a world already strained.",
+   "examples": [
+    "After 252 million years ago, an even greater mass extinction is linked to giant lava flows in Siberia, with no asteroid known. So volcanoes alone can do it.",
+    "No other mass extinction is firmly linked to an asteroid, though several large craters are known."
+   ],
+   "perspectives": [
+    {
+     "who": "Pincelli Hull and a large team in 2020, and an earlier panel of 41 scientists led by Peter Schulte in 2010",
+     "explanation": "The fossils of tiny sea creatures change suddenly, exactly at the asteroid layer. The climate effects of the eruptions were over or small by then. The asteroid was the main cause."
+    },
+    {
+     "who": "Gerta Keller of Princeton University and Vincent Courtillot of Paris, with co-workers in India",
+     "explanation": "Sea life was already under strain before the impact, and the largest Deccan eruptions fall at the extinction. The volcanoes were the main cause, and the asteroid at most added to the damage."
+    },
+    {
+     "who": "Mark Richards, Paul Renne and co-workers, in 2015",
+     "explanation": "The shock of the impact may have shaken the Deccan volcanoes into much stronger eruptions. If so, the two causes were linked."
+    }
+   ],
+   "art": "A balance scale with an asteroid on one pan and a cracked, lava-pouring landscape on the other, and a faint dotted arrow from the asteroid to the lava.",
+   "context": "This card gives the open debate about what caused the extinction of 66 million years ago, with India's Deccan at its centre."
+  },
+  {
+   "concept": "Who came through, and why? Mostly small animals, and nobody is sure of the reasons",
+   "status": "idea",
+   "definition": "Some groups survived the extinction of 66 million years ago, among them certain birds, mammals, crocodiles, turtles, frogs and insects. Scientists have ideas about why, and none is proved.",
+   "description": "No land animal much heavier than a large dog seems to have survived. Small animals need less food, and many could shelter in burrows or water. Animals who fed on seeds, insects or rotting matter could go on eating when green plants failed. Seeds stay good in the soil for years. Among the many kinds of bird then living, most died out. In 2018 Daniel Field and his team proposed that the world's forests were destroyed, and that only ground-living birds survived. Others stress that the surviving birds had beaks with no teeth and could crack seeds. Luck surely played a part too. Why ammonites vanished while their relative the nautilus survived is not known.",
+   "examples": [
+    "Crocodiles can go for many months without food, and lived in rivers fed by rotting matter.",
+    "The mammals who survived were mostly small, about the size of a rat or a shrew, and many probably burrowed.",
+    "Fossil pollen and spores show a 'fern spike' just above the asteroid layer: ferns, who spread quickly over bare ground, covered the land for a time."
+   ],
+   "perspectives": [
+    {
+     "who": "Daniel Field and co-workers, in 2018",
+     "explanation": "Fossil pollen shows forests collapsing worldwide. The bird lines that survived trace back to ground-dwellers, and tree-dwelling birds evolved again later."
+    },
+    {
+     "who": "Derek Larson and co-workers, in 2016",
+     "explanation": "Small toothed bird-like dinosaurs lasted right up to the end and then vanished, while toothless seed-eaters came through. Diet was what counted."
+    },
+    {
+     "who": "Stephen Jay Gould and others who stress chance",
+     "explanation": "The features that helped were not built for surviving an asteroid. Survivors were lucky to have them. Run the history again and a different set might come through."
+    }
+   ],
+   "art": "A burnt, fern-covered landscape with a few small animals: a ground bird pecking seeds, a shrew-like mammal at a burrow, a crocodile in a stream and a turtle.",
+   "context": "This card looks at who survived the great dying and gives the main ideas about why."
+  },
+  {
+   "concept": "The fossils of our own time: what will remain of us?",
+   "status": "idea",
+   "definition": "Things made by people, such as concrete, plastic and bricks, and the bones of the animals people raise, are being buried now and may become the fossils of the future. Whether this marks a new age of the Earth is debated.",
+   "description": "Fossils are still forming. Every river carries mud to the sea, and whatever lies in that mud may be kept. For our time that includes plastic, glass, concrete and metal. The geologist Jan Zalasiewicz calls such objects technofossils. In 2018 Carys Bennett and her team pointed to another marker. More than 20 billion chickens are alive at any moment, far more than any wild bird, and their bones are buried in rubbish heaps across the world. Some scientists proposed naming a new age, the Anthropocene, for the time in which people have changed the planet. In 2024 a committee of geologists voted against making this an official age.",
+   "examples": [
+    "A brick is fired clay and can last as long as natural rock. The bricks of Harappa are over 4,000 years old and still hard.",
+    "A plastic bottle buried in river mud may keep its shape as a mould long after the plastic itself has broken down.",
+    "The broiler chicken's bones are so unlike those of the wild junglefowl of India, from whom chickens descend, that a future palaeontologist would notice the change."
+   ],
+   "perspectives": [
+    {
+     "who": "Jan Zalasiewicz, Colin Waters and the Anthropocene Working Group",
+     "explanation": "From about 1950 a clear worldwide layer has been forming, with traces of nuclear tests, plastics and concrete. That is enough to mark a new age in the rocks."
+    },
+    {
+     "who": "The geologists who voted against the proposal in 2024, such as Philip Gibbard",
+     "explanation": "People have been changing the Earth for thousands of years through farming and fire. A single start date in 1950 is too recent and too sharp. They suggest calling the Anthropocene an ongoing event, and not a formal age."
+    }
+   ],
+   "art": "A cut-away of future rock layers holding a flattened plastic bottle, a brick, a coin and a chicken's wishbone, with a puzzled future digger above.",
+   "context": "This card turns the idea of fossils towards the present and asks what record our own time is leaving."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Whales descend from four-legged land mammals, and key fossils of that change come from India and Pakistan.",
+   "evidence": "Indohyus, a small deer-like mammal about 48 million years old, was first collected in Kashmir by the Indian geologist A. Ranga Rao. In 2007 Hans Thewissen and his team showed that the ear bone of Indohyus has a thick form found otherwise only in whales, and that the heavy limb bones suited wading in water. Other fossils from the region show the steps from walking to swimming."
+  },
+  {
+   "text": "Fossil sharks' teeth were once believed to be the tongues of serpents turned to stone.",
+   "evidence": "In 1666 fishermen in Italy caught a huge shark, and Niels Steno cut up the head. He saw that the teeth matched the 'tongue stones' that people dug from the hills and sold as charms. He concluded that the stones were the teeth of ancient sharks, buried in mud when the hills were under the sea."
+  },
+  {
+   "text": "The nearest living relatives of birds, apart from other birds, are crocodiles.",
+   "evidence": "Comparisons of skeletons and of DNA both place crocodiles and birds on neighbouring branches. Crocodiles also build nests, guard them and answer the calls of their young, as birds do, and fossils show that at least some dinosaurs did the same."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Stretchy tissue and traces of protein have survived inside dinosaur bones for more than 60 million years.",
+   "who": "Mary Schweitzer and her team in the USA, from 2005",
+   "for": "When they dissolved the mineral from a Tyrannosaurus leg bone, soft, stretchy material was left that looked like blood vessels. Later tests reported pieces of a bone protein whose pattern is closest to that of birds. Other teams have reported similar material in other fossils.",
+   "against": "Critics, such as Thomas Kaye in 2008, argued that the soft material could be slime made by bacteria long after burial, or modern contamination in the laboratory. Chemists doubted that any protein could last so long. The debate has moved towards accepting some survival, but how much is original is still argued.",
+   "status": "debated",
+   "context": "This claim overturned the firm belief that nothing soft could last tens of millions of years, and is still being tested."
+  },
+  {
+   "claim": "The griffin of ancient legend, a lion with an eagle's beak, was inspired by dinosaur fossils.",
+   "who": "Adrienne Mayor, an American historian of ancient science, in a book of 2000",
+   "for": "Skeletons of Protoceratops, a beaked four-legged dinosaur, lie exposed in the deserts of Central Asia, near old gold-trade routes. Ancient writers placed griffins in that region, guarding gold.",
+   "against": "In 2024 Mark Witton and Richard Hing argued that griffin pictures are older than the trade routes and look like mixtures of known animals, and that the fossil sites are hundreds of kilometres from the gold. There is no ancient text that links a griffin to bones.",
+   "status": "minority",
+   "context": "This is a popular idea about how people of the past understood fossils. Many palaeontologists now doubt it."
+  },
+  {
+   "claim": "Dinosaurs were already dying out for millions of years before the asteroid struck.",
+   "who": "Manabu Sakamoto and co-workers in 2016, and Fabien Condamine and co-workers in 2021",
+   "for": "Counting species through time with statistical methods, they found that new dinosaur species were appearing more slowly than old ones were vanishing for some ten million years before the end.",
+   "against": "Joseph Bonsor and co-workers in 2020, and others, argued that the apparent decline comes from having fewer rocks of the right age to search. Where the rocks are good, as in western North America, dinosaurs look varied right up to the asteroid layer.",
+   "status": "debated",
+   "context": "This debate is about whether the fossil record is complete enough to say how dinosaurs were faring before the end."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A fossil bone has the exact shape of the bone and none of the material. Is it the same bone?",
+   "kind": "deep",
+   "hint": "Think about what you mean by 'the same': the stuff, the shape, or the history."
+  },
+  {
+   "q": "If birds are dinosaurs, is it true or false to say that the dinosaurs are extinct?",
+   "kind": "deep",
+   "hint": "Ask what the word 'dinosaur' is naming each time: a look, or a family."
+  },
+  {
+   "q": "The fossil record keeps shells and bones and loses jellyfish and worms. What does that do to our picture of the past?",
+   "kind": "deep",
+   "hint": "Imagine writing the history of your town using only the things that never rot."
+  },
+  {
+   "q": "Mary Anning found the fossils and understood them, and other people's names went on the papers. Who should get credit for a discovery?",
+   "kind": "big",
+   "hint": "List everyone whose work was needed: the finder, the digger, the buyer, the writer."
+  },
+  {
+   "q": "Without the extinction of 66 million years ago, large mammals, and so people, might never have appeared. Was the asteroid a disaster?",
+   "kind": "big",
+   "hint": "Answer once for a Triceratops and once for a small burrowing mammal."
+  },
+  {
+   "q": "Two expert teams dated the same Deccan lavas and reached opposite conclusions. How should a careful person decide what to believe?",
+   "kind": "big",
+   "hint": "Ask what new measurement could show one team to be wrong."
+  },
+  {
+   "q": "Amber from a war zone holds fossils found nowhere else. Should scientists study it?",
+   "kind": "big",
+   "hint": "Weigh what would be learnt against who is paid and who is harmed."
+  },
+  {
+   "q": "If a palaeontologist 50 million years from now found only what our time leaves in the rock, what would they think we were like?",
+   "kind": "big",
+   "hint": "Go through your day and pick out the things hard enough to last."
+  },
+  {
+   "q": "Your own bones are being rebuilt all your life, and may one day be dust or stone. In what sense are they yours?",
+   "kind": "deep",
+   "hint": "Think about where the material in your bones was before you ate it."
+  }
+ ],
+ "story": {
+  "title": "The Stone That Was Once a Sea",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set near Ariyalur in Tamil Nadu. Poonguzhali, Josephine teacher, Nasreen akka and the hen Karuppi are imagined. What is real: the limestone around Ariyalur is the floor of an ancient sea and is rich in ammonites, between about 100 and 66 million years old. Ammonites died out 66 million years ago. Coiled ammonite stones from the Gandaki river in Nepal, called shaligrams, are held sacred by many Hindu families. Hens, like all birds, descend from dinosaurs.",
+  "text": [
+   "Poonguzhali, who was nine, lived in a village near Ariyalur, where the ground is pale and dusty and lorries carry limestone to the cement works all day. One evening after rain she was walking the edge of an old quarry pit, with the black hen Karuppi stepping along behind her. The rain had washed the dust off a lump of rock. In the rock was a coil, as wide as her hand, ribbed like the coils of a murukku.",
+   "She worked the lump loose and carried the stone home against her chest. The stone was far heavier than it looked.",
+   "On the way she passed Josephine teacher, who had retired from the village school and now sat on her verandah every evening. Josephine teacher took the stone in both hands and turned it to the light.",
+   "'A chakra stone,' she said. 'My neighbour in Trichy kept one like this in her prayer room, a black one from a river in Nepal. A shaligram. Her family has kept that stone for five generations. She told me that the wheel was not carved by any hand.'",
+   "'Then who made this one?' asked Poonguzhali.",
+   "'That I cannot tell you. Ask Nasreen. She is home from college.'",
+   "Nasreen akka was studying geology in Tiruchirappalli. She was on her scooter, about to leave for the bus stand, but when she saw the stone she switched off the engine.",
+   "'Oh, well found,' she said. 'This is an ammonite. An animal lived in this shell. They were a relative of the squid and the octopus, with arms and big eyes, and they swam by squirting water.'",
+   "'Swam where? There is no water here. The tank is dry half the year.'",
+   "Nasreen akka pointed at the ground. 'Here. Everything you can see was under a sea. This white rock is the mud and broken shells of the sea floor. Your ammonite died and sank. Mud covered the shell. The shell slowly dissolved, and minerals filled the space. What you are holding is stone in the shape of a shell.'",
+   "'When?'",
+   "'Somewhere between a hundred million and sixty-six million years ago. I cannot tell you closer than that without knowing the exact layer.'",
+   "Poonguzhali tried to think of a hundred million years and could not. 'Are there ammonites in the sea at Nagapattinam?'",
+   "'There are none in any sea. Sixty-six million years ago they all died out, in the same great dying that took the big dinosaurs. Some scientists say a rock from space caused the dying. Some say it was the lava that poured out where Maharashtra is now. Most think that both had a part. They are still arguing over how much each did.'",
+   "Josephine teacher had walked over to listen. 'So my neighbour's sacred stone is a dead sea animal?' She did not sound upset. She sounded as if she was weighing the idea.",
+   "'The same kind of animal,' said Nasreen akka. 'I do not think that makes the stone less. People picked up a stone that no hand had carved, and they felt it was more than a stone. They were right. It is the shape of a life from an ocean nobody saw.'",
+   "'Hm,' said Josephine teacher. 'She will say you have described the same wonder with different words.'",
+   "Karuppi, bored, had begun scratching at the dust. She raked backwards with one scaly foot, then the other, and pecked at what she turned up.",
+   "Nasreen akka laughed. 'And there is the other half of the story. Look at her foot. Three toes forward, scales, claws. When the ammonites died, most dinosaurs died too. But one small feathered branch of the dinosaur family came through. Their descendants are the birds. Karuppi is a dinosaur, Poonguzhali. A real one.'",
+   "Poonguzhali looked from the stone in her hands to the hen at her feet. One had gone into the rock and kept a shape for longer than she could imagine. The other had kept on laying eggs, mother after mother, without one break, all the way to this evening.",
+   "'Akka,' she said. 'The sea is gone. The ammonite is gone. But this stone was under my feet all the time. And the dinosaur is pecking at my toe.'",
+   "'So?'",
+   "'So where did the past go?'",
+   "Nasreen akka started her scooter. 'You are standing on it,' she said. 'And tomorrow morning, it will lay an egg.'",
+   "That night Poonguzhali put the ammonite on the windowsill. She thought about the lorries, the cement works, the plastic pots by the well. Then she wondered what the ground of Ariyalur would hold in another sixty-six million years, and who would dig it up."
+  ],
+  "epiphany": "Poonguzhali understood that the dry ground under her village was a sea floor, and that the stone coil and the living hen were two different ways in which a vanished world was still present: one kept as a shape in rock, the other kept alive from egg to egg.",
+  "ask": [
+   "Poonguzhali asked where the past went. What would you answer?",
+   "Josephine teacher's neighbour holds such a stone sacred, and Nasreen akka calls it a fossil. Can both be true at once?",
+   "The stone kept a shape and the hen kept a living line. Which do you think is the stronger way of lasting, and why?",
+   "What do you think the ground of your own town will hold in 66 million years?"
+  ],
+  "art": [
+   "A girl at the edge of a pale limestone quarry after rain, lifting a rock that shows a ribbed coil, with a black hen behind her.",
+   "A split view: below, an ancient sea with coiled ammonites swimming, and above, the same place as a dusty village with lorries.",
+   "A coiled stone on a windowsill at night, with a black hen roosting just outside."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "People have always found fossils. A few early thinkers read them rightly. Xenophanes in Greece, about 2,500 years ago, saw sea shells in the hills and reasoned that the sea had once covered the land. In China in the 1000s CE, Shen Kuo found stone bamboo in a dry northern region and concluded that the climate had changed. About the same time, the Persian scholar Ibn Sina wrote that a stone-making fluid could turn bodies to rock. In Europe, though, most scholars until the 1600s held that fossils grew inside rocks by themselves, as crystals do. The idea was believable, because many fossils matched no living animal, and the Earth was thought to be only a few thousand years old. In 1666 Niels Steno cut up a shark's head and saw that the teeth were the same as the 'tongue stones' dug from hills. In 1796 Georges Cuvier showed from elephant bones that whole species had vanished. Then Mary Anning's sea reptiles, found from 1811 onward, showed whole lost worlds of animals that nobody could explain away.",
+  "who": "Xenophanes, Shen Kuo, Ibn Sina, Niels Steno, Georges Cuvier, Mary Anning",
+  "when": "About 500 BCE to the 1820s",
+  "wrong_idea": "Fossils are shapes that grow inside rock by themselves, and no kind of animal ever dies out. This was believable because many fossils matched nothing alive, the Earth was thought to be young, and unexplored lands might still hide strange animals."
+ },
+ "roots": {
+  "context": "We have learnt how bone becomes stone, and how one branch of the dinosaurs lives on as birds. Now we ask what this tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Salt Sponge Test, the sponge from the strong salt water dried stiff, because salt had filled the holes. The sponge's shape stayed, and what filled the shape was new. A fossil bone is the same: stone in the exact shape of a bone that is gone. The living dinosaur line went another way, from egg to egg, and is the bird at your window. So the past has not gone anywhere. Part became stone under your feet, and part is still hatching.",
+   "habit": "We say 'the dinosaurs are gone' and 'the past is over', as if the past were a separate place that has closed. That habit cuts the present off from everything that made it. The lesson shows the past still here in two forms, as kept shapes and as unbroken living lines.",
+   "evidence": "The sponge soaked in strong salt water usually dries hard while keeping its shape, as minerals do in bone. A crow or pigeon shows the scaly three-toed foot, the feathers and the wishbone of the small meat-eating dinosaurs."
+  },
+  "three": {
+   "who_am_i": "You are the present end of a line of parents that has never once been broken, back through mammals who survived the great dying and far beyond. Your own bones are made of minerals that have been rock and sea before. So you are very old and very new at once.",
+   "what_is_life": "Individual bodies last a short time and species last a few million years, yet the living line has not stopped for billions of years. Life goes on by changing form. The dinosaur becomes the sparrow, and what dies is recycled into the living.",
+   "what_is_this_world": "The ground is a record. The hill you stand on may be an old sea floor or an old lava flow. The world keeps a memory of what happened to it, layer on layer, and we have learnt to read some of the pages."
+  },
+  "thread": "A fossil seems at first to be about loss: an animal who is gone, a sea that dried. Read more carefully, the lesson is about continuity. Nothing in the story left the Earth. The shell became limestone, the limestone becomes cement and houses, and the dinosaur became the hen. What we call an ending is, each time, a change of form. Consciousness is the ground in which all these forms arise and pass. Many scientists would say only that matter is recycled and lineages continue by chance, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The Buddha's teaching on impermanence, called anicca, found throughout the early Buddhist texts",
+    "teaching": "Everything that is put together comes apart. Nothing that has arisen stays as it is.",
+    "link": "The rock record shows this on the largest scale: seas, mountains and whole families of animals arise and pass. The teaching asks a person to see this calmly in their own life as well. The science supplies the evidence and leaves the calm to us."
+   },
+   {
+    "source": "Thiruvalluvar, in the Tirukkural, the chapter on impermanence",
+    "teaching": "The world has this strange greatness: someone who was here yesterday is not here today.",
+    "link": "Valluvar is speaking of people, and the ammonite is a sharper case of the same thing. He calls this a greatness of the world, not a fault in it, which is close to what the lesson finds: every ending made room."
+   },
+   {
+    "source": "The Puranas, on the great cycles of time",
+    "teaching": "Worlds arise, last for ages too long to picture, dissolve and arise again. A single day of the creator is counted in billions of years.",
+    "link": "This is a religious picture and not a measurement, and its cycles are not what geologists find. But it trained the imagination to hold spans as vast as those the rocks require, and to see the present world as one stage among many."
+   }
+  ],
+  "science": [
+   {
+    "text": "Every living being today descends, by an unbroken chain of parents, from the survivors of every past extinction.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the history of life would turn out anything like the same if it were run again is not known.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Stephen Jay Gould, an American palaeontologist, in his book 'Wonderful Life' of 1989",
+   "view": "The history of life has no direction and no meaning built into it. Who survived each catastrophe was largely luck. Replay the tape and nothing like humans need appear. We are a fortunate accident, and any meaning is ours to make, not something the rocks hand us."
+  },
+  "practice": {
+   "title": "Holding a stone",
+   "mins": 3,
+   "say": "Give your child any stone or pebble to hold in one hand, with eyes closed. Say: 'Feel the weight and the edges. This stone was once part of something bigger: a sea floor, a lava flow, a mountain. Stay with the stone for one minute and imagine where it has been.' Then say: 'Now feel the bones of the hand that is holding it. They are made of minerals too. Where were those minerals before they were you?' Sit quietly for another minute. Ask what came to mind, and accept whatever your child says.",
+   "kid": "Hold a stone with your eyes closed. Feel the weight and the edges. Imagine where this stone has been. Now feel the bones of your hand. They are made of minerals too. Where were those minerals before they were you?"
+  },
+  "ask": [
+   "Is the past somewhere else, or is it here in another form?",
+   "If the minerals in your bones were once rock, and may be rock again, what is it that is 'you'?",
+   "A bird is a dinosaur who changed. How much can something change and still be the same family?"
+  ],
+  "art": "A child's hand holding a pebble, with faint layers of rock drawn behind and a sparrow perched on the child's wrist."
+ },
+ "open_questions": [
+  {
+   "q": "How much of the extinction 66 million years ago was caused by the asteroid, and how much by the Deccan eruptions?",
+   "why_open": "Both happened within a span too short for present dating methods to separate cleanly, and two careful datings of the lavas disagree. Better dates and more complete rock sequences, including in India, are needed."
+  },
+  {
+   "q": "Why did some groups survive the extinction and others not?",
+   "why_open": "Small size, diet, burrowing and living in fresh water all seem to have helped, but there are exceptions to each. With so few fossils from the critical years, chance cannot be separated from advantage."
+  },
+  {
+   "q": "What did most dinosaurs look and sound like?",
+   "why_open": "Colour is known for only a handful of feathered species, and even there only in part. Voices, displays and most behaviour leave no fossil trace."
+  },
+  {
+   "q": "How long can soft tissue and proteins last inside a fossil?",
+   "why_open": "Reports of such material in dinosaur bones are disputed. Chemists and palaeontologists do not yet agree on what is original, what is contamination, or how such survival could work."
+  },
+  {
+   "q": "How much of past life is missing from the fossil record altogether?",
+   "why_open": "Soft-bodied animals and those of forests and mountains were rarely buried. Estimates of what was lost rest on assumptions that cannot be checked directly."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: women and underdogs credited in full, India first, animals and plants are never 'it', debates given with evidence on each side."
+  ],
+  "science": [
+   "Benton M. J., Vertebrate Palaeontology (Wiley), and Brusatte S., The Rise and Fall of the Dinosaurs (2018), for fossil formation, dinosaur features and the origin of birds.",
+   "Torrens H., 'Mary Anning (1799-1847) of Lyme: the greatest fossilist the world ever knew', British Journal for the History of Science, 1995.",
+   "Alvarez L. W., Alvarez W., Asaro F., Michel H. V., 'Extraterrestrial cause for the Cretaceous-Tertiary extinction', Science, 1980.",
+   "Schulte P. and others, Science, 2010; Hull P. M. and others, 'On impact and volcanism across the Cretaceous-Paleogene boundary', Science, 2020.",
+   "Keller G. and others on Deccan volcanism and the mass extinction; Schoene B. and others, Science, 2019; Sprain C. J. and others, Science, 2019; Richards M. A. and others, GSA Bulletin, 2015.",
+   "Wilson J. A., Sereno P. C., Srivastava S., Bhatt D. K., Khosla A., Sahni A., 'A new abelisaurid from the Lameta Formation of India', 2003 (Rajasaurus).",
+   "Jain S. L., Kutty T. S., Roy-Chowdhury T., Chatterjee S., on Barapasaurus tagorei, 1975.",
+   "Wilson J. A., Mohabey D. M. and others, 'Predation upon hatchling dinosaurs by a new snake from the Late Cretaceous of India', PLoS Biology, 2010.",
+   "Thewissen J. G. M. and others, 'Whales originated from aquatic artiodactyls in the Eocene epoch of India', Nature, 2007.",
+   "Vinther J. and others, Biology Letters, 2008; Zhang F. and others, Nature, 2010 (fossil feather colour).",
+   "Field D. J. and others, 'Early evolution of modern birds structured by global forest collapse at the end-Cretaceous mass extinction', Current Biology, 2018; Larson D. W. and others, Current Biology, 2016.",
+   "Xing L. and others, 'A feathered dinosaur tail with primitive plumage trapped in mid-Cretaceous amber', Current Biology, 2016.",
+   "Schweitzer M. H. and others, Science, 2005 and 2007; Kaye T. G. and others, PLoS ONE, 2008.",
+   "Bennett C. E. and others, 'The broiler chicken as a signal of a human reconfigured biosphere', Royal Society Open Science, 2018.",
+   "Geological Survey of India and Tamil Nadu tourism material on the National Fossil Wood Park, Thiruvakkarai, and the fossils of Ariyalur."
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The Salt Sponge Test is written on paper and has not been tried, so results are hedged with 'usually'. Cut three equal pieces from one kitchen sponge. Soak one in plain water, one in weak salt water (about one teaspoon of salt in half a tumbler) and one in strong salt water (stir in salt, spoon by spoon, until no more will dissolve). Set them on a steel plate by a window and press each one gently every day for four or five days. In damp monsoon weather drying is slow: use thinner pieces, put the plate under a fan and allow up to a week. If no sponge is at hand, use three equal folded pieces of thick cotton cloth. Nothing is tasted. The test models only one step, minerals filling spaces, and the lesson says that real fossils take thousands to millions of years. All animals and plants are 'they', 'she', 'he' or 'who' throughout.",
+  "main_investigation": "The Salt Sponge Test: soak three equal sponge pieces in plain water, weak salt water and strong salt water, predict which will change most, dry them side by side for four to five days, and compare how stiff and heavy each becomes.",
+  "verify": [
+   "Thiruvakkarai fossil wood park near Villupuram: stone tree trunks about 20 million years old.",
+   "Coprolites: Mary Anning's observations and William Buckland's publication of 1829.",
+   "Lida Xing's feathered tail in amber, 2016, Myanmar, about 99 million years old; Society of Vertebrate Paleontology letter of 2020 about amber bought after 2017.",
+   "Dinosaur footprints in Jaisalmer district, Rajasthan.",
+   "Darwin's image of the fossil record as a book with few pages; Eldredge and Gould 1972.",
+   "Steno's rule 1669 and shark head 1666; William Smith's map of 1815.",
+   "Ariyalur limestone as ancient sea floor with ammonites, between about 100 and 66 million years old.",
+   "Potassium to argon half-life about 1.3 billion years; Clair Patterson 1956, Earth about 4.5 billion years.",
+   "Eras: Paleozoic about 540 to 250, Mesozoic about 250 to 66, Cenozoic 66 million years ago to now; first dinosaurs about 230 million years ago. One-day clock: first dinosaurs about 10.45 at night, extinction about 11.39, our species (about 3 lakh years) in the last six seconds.",
+   "A 'day of Brahma' of 4.32 billion years in the Puranas.",
+   "Mary Anning 1799 to 1847; father a carpenter who died when she was eleven; ichthyosaur 1811 to 1812 with Joseph; plesiosaur 1823; pterosaur 1828; Dissenter family; Geological Society admitted women only in the 1900s; landslide of 1833 and her dog Tray; Elizabeth Philpot and fossil ink; statue 2022 and Evie Swire; Cuvier's doubt; Hugh Torrens.",
+   "Richard Owen coined 'dinosaur' in 1842; Patagotitan more than 30 metres; bee hummingbird about 2 grams.",
+   "William Sleeman, Jabalpur, 1828, first dinosaur bones from Asia; Barapasaurus tagorei, Telangana, Indian Statistical Institute, dug around 1960, named 1975; Rahioli near Balasinor nesting ground found in the 1980s, thousands of eggs; Rajasaurus named 2003, bones collected by Suresh Srivastava; Sanajeh 2010, about 3.5 metres, found by Dhananjay Mohabey.",
+   "Falconer and Cautley in the Siwaliks in the 1830s: giant tortoise and Sivatherium; Birbal Sahni's institute in Lucknow, 1946.",
+   "Glossopteris more than 250 million years old, in eastern Indian coalfields and across the southern continents; Wegener 1912; du Toit; Harold Jeffreys; origin of the name Gondwana; ammonites in Spiti; shaligrams from the Gandaki river.",
+   "Archaeopteryx 1861; Huxley; Ostrom and Deinonychus in the 1960s; Li Yumin and Sinosauropteryx 1996; Xu Xing; feathered relatives of Tyrannosaurus.",
+   "The 'egg thief' dinosaur found brooding; Mei long; about 11,000 bird species and about 6,500 mammal species; Alan Feduccia's view.",
+   "Vinther 2008; Sinosauropteryx tail colour 2010; Marion Brandvold, Jack Horner and Bob Makela, Maiasaura, Montana, 1978; Maria McNamara's cautions.",
+   "Cuvier 1796 on elephants and mammoths; Jefferson and living mastodons; more than 99 in 100 species extinct; dodo last seen in the late 1600s; cheetah declared extinct in India 1952, brought to Kuno 2022; Marjorie Courtenay-Latimer and the coelacanth, 1938.",
+   "Alvarez team 1980 including Helen Michel; asteroid about 10 kilometres; Chicxulub crater about 180 kilometres; Penfield and Camargo 1978, recognised 1991; shocked quartz; about three-quarters of species lost.",
+   "Deccan Traps: more than 2 kilometres thick in the Western Ghats, about 5 lakh square kilometres; 'trap' from a Scandinavian word for stairs; Ajanta and Ellora cut in basalt; black cotton soil.",
+   "Hull 2020; Schulte 2010 (41 scientists); Keller and Courtillot; Richards and Renne 2015; the two 2019 datings; Siberian lava flows and the extinction of 252 million years ago.",
+   "Field 2018; Larson 2016; the fern spike; no land animal much heavier than a large dog survived.",
+   "Zalasiewicz's 'technofossils'; Bennett 2018, more than 20 billion chickens; the 2024 vote against a formal Anthropocene; Philip Gibbard; Harappa bricks over 4,000 years old; chickens descend from the junglefowl of India and South-east Asia.",
+   "Indohyus about 48 million years old, collected in Kashmir by A. Ranga Rao, Thewissen 2007; crocodiles as the nearest living relatives of birds.",
+   "Schweitzer from 2005; Kaye 2008; Adrienne Mayor 2000; Witton and Hing 2024; Sakamoto 2016; Condamine 2021; Bonsor 2020.",
+   "Xenophanes; Shen Kuo in the 1000s CE; Ibn Sina; Gould's 'Wonderful Life', 1989.",
+   "The Buddha's teaching on impermanence; Tirukkural chapter on impermanence; Puranic cycles of time (all paraphrased, no verse numbers)."
+  ],
+  "flashcard_words": [
+   "fossil", "palaeontologist", "body fossil", "trace fossil", "mineral", "crystal", "dissolve", "permineralisation", "sediment", "mould", "cast", "amber", "resin", "coprolite", "scavenger", "sedimentary rock", "layer", "index fossil", "ammonite", "limestone", "atom", "half-life", "radiometric dating", "era", "Paleozoic", "Mesozoic", "Cenozoic", "reptile", "dinosaur", "ichthyosaur", "plesiosaur", "pterosaur", "Gondwana", "continent", "feather", "wishbone", "descendant", "ancestor", "species", "extinct", "mass extinction", "asteroid", "crater", "iridium", "lava", "basalt", "Deccan Traps", "survivor", "technofossil", "Anthropocene"
+  ]
+ }
+}
