@@ -290,7 +290,7 @@
    "definition": "The watt rating printed on an electrical appliance is the electrical energy the appliance takes in each second while it runs.",
    "description": "Look at the box of an LED bulb, or the label plate on a fan or a mixer. You will find a number followed by W, for watts. A 9-watt LED bulb takes in 9 joules of electrical energy each second. An ordinary ceiling fan takes roughly 75 watts. A mixer takes roughly 500 to 750 watts, an electric iron roughly 1,000, and a water-heating geyser about 2,000. The number tells you the rate, and not the total. A geyser left on for ten minutes can use less energy than a fan left on all night. Read labels with your eyes only, and never touch plugs, sockets or wires.",
    "examples": [
-    "A 9-watt LED bulb gives about as much light as an old 60-watt filament bulb.",
+    "A 9-watt LED bulb gives about as much light as an old 40- to 60-watt filament bulb.",
     "A newer kind of ceiling fan, sold as BLDC, moves the same air on about 30 watts.",
     "A phone charger is marked in watts too, often between 10 and 30.",
     "In India, the Bureau of Energy Efficiency puts a star label on fridges, fans and air conditioners. More stars mean less energy for the same job."
@@ -319,7 +319,7 @@
    "concept": "No machine turns all the energy it takes in into the work we want",
    "status": "defined",
    "definition": "The efficiency of a machine is the share of the energy put in that comes out as the useful job wanted. The share is always less than the whole, because some energy becomes unwanted heat or sound.",
-   "description": "A ceiling fan takes in electrical energy to move air. A fan that has run for hours is warm at the motor. A grown-up can check this once the fan is switched off and still. Some of the energy became that heat, and some became the hum you hear. The share that does the wanted job is called the efficiency. An old filament bulb turned less than a tenth of its energy into light. An LED bulb turns several times more into light, which is why 9 watts can do the job of 60. Your own muscles turn about a quarter of the food energy they use into work.",
+   "description": "A ceiling fan takes in electrical energy to move air. A fan that has run for hours is warm at the motor. A grown-up can check this once the fan is switched off and still. Some of the energy became that heat, and some became the hum you hear. The share that does the wanted job is called the efficiency. An old filament bulb turned less than a tenth of its energy into light. An LED bulb turns several times more into light, which is why 9 watts can do the job of an old 40- to 60-watt bulb. Your own muscles turn about a fifth to a quarter of the food energy they use into work.",
    "examples": [
     "A petrol engine turns only about a quarter to a third of the fuel's energy into movement. The rest leaves as heat.",
     "A good electric motor turns more than eight-tenths of its electrical energy into movement.",
@@ -445,7 +445,7 @@
   },
   {
    "text": "A person's leg power is enough to fly a specially built aircraft.",
-   "evidence": "In 1979 Bryan Allen pedalled the Gossamer Albatross, designed by Paul MacCready's team, across the English Channel. The aircraft weighed less than the pilot, and he had to keep up roughly 250 to 300 watts for nearly three hours."
+   "evidence": "In 1979 Bryan Allen pedalled the Gossamer Albatross, designed by Paul MacCready's team, across the English Channel. The aircraft weighed less than the pilot. He had to keep up roughly 250 watts for nearly three hours."
   },
   {
    "text": "Storing or wiping out information has an energy cost, however small.",
@@ -465,7 +465,7 @@
    "claim": "People who carry head loads from childhood use a special way of walking that saves energy.",
    "who": "Norman Heglund, Giovanni Cavagna and colleagues, in 1995",
    "for": "Their measurements suggested that the trained women swapped energy between the rise and fall of the body and its forward movement, like a swinging pendulum. They did this more fully than other walkers. That would explain the low cost found in 1986.",
-   "against": "Later studies of porters in Nepal and other head-load carriers did not find the same pendulum saving. Some researchers think pacing explains the saving. Others think the first measurements were on too few people.",
+   "against": "Later studies of porters in Nepal found them even more economical than the Kenyan women. Whether the same pendulum saving explains it is still being worked out. Some researchers think pacing explains the saving. Others think the first measurements were on too few people.",
    "status": "debated",
    "context": "Scientists agree that some carriers are very economical. They do not agree on how the body does it."
   },
@@ -671,32 +671,14 @@
   "note": "Deep part only. The main investigation is written on paper and has not been tried, so no measured results are given. It needs a one-litre plastic bottle full of water (about 1 kg), a table or shelf about one metre high measured with a scale or tape, and a phone timer. Lifts should be straight up from floor to table. Twenty lifts are 200 joules by the sum. A slow set and a fast set should give the same work and different watts, probably somewhere between 3 and 20 watts for a child. The holding part (bottle at arm's length for up to one minute) should tire the arm with zero work on the bottle. Stop if the arm hurts. The stair version is an optional extra: walk, never run, hold the rail, and use one floor only. Appliance watts are read from labels and boxes by eye only. No step touches a plug, socket, switchboard or wire, and no hands-on idea uses mains electricity. Do not touch cycle rims or fan motors to feel heat without a grown-up.",
   "main_investigation": "The Bottle Lift Power Test: lift a one-kilogram water bottle from the floor to a table one metre high twenty times slowly and twenty times quickly, time each set, work out the joules and the watts, then hold the bottle still at arm's length and compare.",
   "verify": [
-   "Coriolis introduced the term 'travail' (work) for force times distance in 1829.",
-   "James Watt defined horsepower in the 1780s. One horsepower is about 746 watts.",
-   "Stevenson and Wassersug 1993: peak power of a horse close to fifteen horsepower.",
-   "Sustained human useful power about 75 to 100 watts. Short bursts above 1,000 watts. Trained cyclists a few hundred watts for an hour.",
-   "Gossamer Albatross, 1979, Bryan Allen, Paul MacCready. About 250 to 300 watts for nearly three hours. Aircraft lighter than the pilot.",
-   "Typical appliance ratings: LED bulb 9 W equal in light to a 60 W filament bulb, ceiling fan about 75 W, BLDC fan about 30 W, mixer 500 to 750 W, iron about 1,000 W, geyser about 2,000 W, phone charger 10 to 30 W.",
-   "One kilowatt-hour is 3,600,000 joules and is the billing 'unit' in India.",
-   "Filament bulb turns less than a tenth of its energy into light. Petrol engine about a quarter to a third. Good electric motor above eight-tenths. Coal power station about a third. Muscle about a quarter.",
-   "Bhaskara the Second described a mercury-filled wheel about 1150 CE (in the Siddhanta Shiromani).",
-   "The Paris Academy of Sciences stopped examining perpetual motion machines in 1775.",
-   "Rumford's cannon-boring observations, Munich, 1798. Joule's paddle-wheel work in the 1840s. About 4.2 joules heat one gram of water by one degree Celsius.",
-   "Sadi Carnot, 1824.",
-   "Willem 's Gravesande's clay tests about 1720. Émilie du Châtelet's Institutions de physique, 1740. Leibniz in the 1680s, and Descartes and the Newtonians on quantity of motion.",
-   "Heart: about one joule per beat and about one watt at rest. Brain about 20 watts. Resting body about 80 to 100 watts.",
-   "Ants carry several times their own weight. Bar-headed geese fly over the Himalayas.",
-   "Maloiy and others 1986: Luo and Kikuyu women carry up to about a fifth of body weight with no rise in energy use. Heglund and others 1995 pendulum explanation. Later studies of Nepalese porters did not find the same mechanism.",
-   "Robert Lehrman 1973 article. William Rankine's use of 'energy' as capacity for work.",
-   "Landauer 1961. Bérut, Lutz, Ciliberto and others, 2012 measurement.",
-   "India's Time Use Survey 2019: women spend far more time than men on unpaid domestic and care work.",
-   "Bhagavad Gita teachings: right to action and not its fruits, action in inaction, nature's qualities as the doers. Tao Te Ching on wu wei and water. Tirukkural, chapter on effort, the verse on effort paying even when fortune fails. Samkhya on prakriti as the doer.",
-   "The yetram (picottah) counterpoise water lift of South India.",
-   "Weight of one kilogram on the Moon is under 2 newtons.",
-   "Giovanni Cavagna's work on the rise and fall of the body in walking.",
-   "Feynman's statement about energy, Lectures on Physics volume 1, chapter 4.",
-   "Patent offices refusing perpetual motion claims without a working model.",
-   "Cricket ball sum: energy at 140 km per hour is about 1.96 times that at 100 km per hour."
+   "Checked 2026-12-03: unverified, that short bursts by a strong sprinter or cyclist pass 1,000 watts (text says 'can give more than 1,000').",
+   "Checked 2026-12-03: unverified, phone chargers 'often between 10 and 30' watts (hedged with 'often').",
+   "Checked 2026-12-03: unverified, that a resting heart does about one joule per beat, about one watt (text says 'roughly' and 'about').",
+   "Checked 2026-12-03: unverified, ants carrying 'several times their own weight' (a cautious statement, no source returned).",
+   "Checked 2026-12-03: unverified, that the pendulum saving was not found in Nepalese porters, and the 'pacing' and 'too few people' views (text now says only that the cause is still being worked out).",
+   "Checked 2026-12-03: unverified, Robert Lehrman's 1973 article and William Rankine's use of 'energy' as capacity for work.",
+   "Checked 2026-12-03: unverified, the Bhagavad Gita, Tao Te Ching, Tirukkural (chapter on effort) and Samkhya passages (the text paraphrases them generally).",
+   "Checked 2026-12-03: unverified, the yetram (picottah) counterpoise water lift of South India: no source returned, text describes it plainly."
   ],
   "flashcard_words": [
    "work",
@@ -923,7 +905,7 @@
   {
    "term": "LED",
    "meaning": "A small, long-lasting kind of bulb that makes light from electricity and gives out little heat.",
-   "example": "A 9-watt LED bulb gives about as much light as an old 60-watt filament bulb.",
+   "example": "A 9-watt LED bulb gives about as much light as an old 40- to 60-watt filament bulb.",
    "art": "A small LED bulb with a few light rays."
   },
   {

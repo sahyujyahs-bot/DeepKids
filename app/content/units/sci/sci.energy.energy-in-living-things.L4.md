@@ -68,7 +68,7 @@
 **Definition:** A living being needs a steady supply of energy to stay alive. The energy is used for moving, growing, mending the body and keeping every cell working.
 
 When you sleep, your heart still beats and your chest still rises. Your body is still mending a scraped knee and growing a little taller. All of this needs energy. A person who lies in bed all day still uses more than half the energy they would use on a normal day. Staying alive is the biggest job a body does. This is true of a neem tree, an ant and a mushroom as well. A dry moong seed in a tin is alive too. The seed uses energy very slowly while waiting for water.
-- e.g. A sleeping child's heart beats about 70 to 100 times each minute, all night.
+- e.g. A resting child's heart beats about 60 to 100 times each minute, even when the child is sitting still.
 - e.g. A neem tree with no new leaves is still moving water up the trunk and mending bark.
 - e.g. Dry moong seeds kept for a year will still sprout, because each seed has stayed alive on a tiny trickle of energy.
 - e.g. A crocodile lying still on a river bank is digesting, breathing and keeping a heartbeat.
@@ -152,7 +152,7 @@ The energy in one sugar molecule is too large for most jobs in a cell. It is lik
 ### Mitochondria release most of a cell's energy, and their ancestors were free-living bacteria · *defined*
 **Definition:** Mitochondria are small parts inside the cells of animals, plants and fungi where most of the energy of food is released. They have their own DNA and descend from bacteria that began living inside other cells long ago.
 
-Inside nearly every one of your cells are tiny bean-shaped parts called mitochondria. Most of the oxygen you breathe in is used there, and most of your ATP is loaded there. Plant cells have mitochondria too. Mitochondria carry their own small set of DNA, the molecules that hold a living being's building instructions. They also divide by themselves, as bacteria do. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria. They came to live inside larger cells, well over a thousand million years ago. About fifteen journals turned her paper down. Later studies of DNA showed she was right.
+Inside nearly every one of your cells are tiny bean-shaped parts called mitochondria. Most of the oxygen you breathe in is used there, and most of your ATP is loaded there. Plant cells have mitochondria too. Mitochondria carry their own small set of DNA, the molecules that hold a living being's building instructions. They also divide by themselves, as bacteria do. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria. They came to live inside larger cells, well over a thousand million years ago. She later said that about fifteen journals turned her paper down. Later studies of DNA showed she was right.
 - e.g. A heart muscle cell, which never rests, is packed with thousands of mitochondria.
 - e.g. In people, mitochondria are passed on almost entirely through the egg, so yours came from the egg cell you grew from.
 - e.g. The green parts inside leaf cells, called chloroplasts, also have their own DNA. Their ancestors were light-catching bacteria.
@@ -222,10 +222,10 @@ For a long time, scientists thought every food chain began with sunlight. In 197
 ### Different kinds of bodies spend energy at very different speeds · *defined*
 **Definition:** Birds and mammals make their own body heat. They use several times more energy than snakes, frogs and fish of the same size, who take heat from their surroundings. Small animals use more energy for each gram of body than large ones.
 
-A bird or a mammal keeps the body hot from the inside, and that costs a great deal of food. A snake or a frog takes heat from the Sun and the ground, and needs several times less food for the same body size. Size matters too. A small body loses heat fast, so each gram must respire faster. A shrew the size of your thumb must eat about their own weight in insects every day. An Asian elephant eats about 150 kilograms of plants a day, yet that is only a small part of the elephant's weight.
+A bird or a mammal keeps the body hot from the inside, and that costs a great deal of food. A snake or a frog takes heat from the Sun and the ground, and needs several times less food for the same body size. Size matters too. A small body loses heat fast, so each gram must respire faster. A shrew the size of your thumb must eat at least their own weight in insects every day. An Asian elephant eats up to about 150 kilograms of plants a day, yet that is only a small part of the elephant's weight.
 - e.g. A python who has swallowed a large meal may not eat again for many weeks.
 - e.g. A purple sunbird visits flower after flower through the day, because a tiny warm body runs out of fuel quickly.
-- e.g. The heart of the smallest shrews beats more than a thousand times a minute. An elephant's heart beats about thirty times.
+- e.g. The heart of the smallest shrews beats around eight hundred times a minute at rest and can pass a thousand. An elephant's heart beats about thirty times.
 - e.g. A hibernating Himalayan marmot lets the body cool, and so makes stored fat last through the winter.
 - **The everyday labels 'warm-blooded' and 'cold-blooded':** Birds and mammals are called warm-blooded and reptiles cold-blooded. The labels are easy to remember.
 - **Zoologists who measure the body temperature of reptiles:** A lizard basking on a hot rock can have blood warmer than yours. What differs is where the heat comes from: inside the body, or outside. So zoologists prefer to say which animals make their own heat and which collect it.

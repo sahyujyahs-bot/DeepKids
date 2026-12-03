@@ -46,7 +46,7 @@
 - **Kilowatt-hour**: The energy used by 1,000 watts running for one hour. It is the 'unit' on an Indian electricity bill. *e.g.* A 2,000-watt geyser running for half an hour uses one kilowatt-hour.
 - **Electricity meter**: The box on the wall of a home that counts the units of electricity used. Only the electricity board's staff and grown-ups open or touch it. *e.g.* The numbers on the meter go up as the family uses more electricity.
 - **Efficiency**: The share of the energy put into a machine that comes out as the useful job. It is always less than the whole. *e.g.* An LED bulb turns a bigger share of its energy into light than an old filament bulb.
-- **LED**: A small, long-lasting kind of bulb that makes light from electricity and gives out little heat. *e.g.* A 9-watt LED bulb gives about as much light as an old 60-watt filament bulb.
+- **LED**: A small, long-lasting kind of bulb that makes light from electricity and gives out little heat. *e.g.* A 9-watt LED bulb gives about as much light as an old 40- to 60-watt filament bulb.
 - **Star label**: A label from India's Bureau of Energy Efficiency on fans, fridges and air conditioners. More stars mean less electricity for the same job. *e.g.* A fan with a 5-star label uses less electricity than a similar fan with 2 stars.
 - **Geyser**: A water heater in a bathroom that uses electricity to heat water, with a high power in watts. *e.g.* A geyser of 2,000 watts heats a bucket of water in a short time but uses a lot of energy while it runs.
 - **Perpetual motion machine**: An imagined machine that would keep working for ever with no energy put in. Nobody has ever made one that works. *e.g.* Bhaskara the Second described a wheel half full of mercury that he thought would turn for ever. It does not.
@@ -176,7 +176,7 @@ In the late 1700s, mills and mines used horses walking in circles to turn their 
 **Definition:** The watt rating printed on an electrical appliance is the electrical energy the appliance takes in each second while it runs.
 
 Look at the box of an LED bulb, or the label plate on a fan or a mixer. You will find a number followed by W, for watts. A 9-watt LED bulb takes in 9 joules of electrical energy each second. An ordinary ceiling fan takes roughly 75 watts. A mixer takes roughly 500 to 750 watts, an electric iron roughly 1,000, and a water-heating geyser about 2,000. The number tells you the rate, and not the total. A geyser left on for ten minutes can use less energy than a fan left on all night. Read labels with your eyes only, and never touch plugs, sockets or wires.
-- e.g. A 9-watt LED bulb gives about as much light as an old 60-watt filament bulb.
+- e.g. A 9-watt LED bulb gives about as much light as an old 40- to 60-watt filament bulb.
 - e.g. A newer kind of ceiling fan, sold as BLDC, moves the same air on about 30 watts.
 - e.g. A phone charger is marked in watts too, often between 10 and 30.
 - e.g. In India, the Bureau of Energy Efficiency puts a star label on fridges, fans and air conditioners. More stars mean less energy for the same job.
@@ -190,7 +190,7 @@ The watts say how fast energy is used. To find how much was used, multiply by th
 ### No machine turns all the energy it takes in into the work we want · *defined*
 **Definition:** The efficiency of a machine is the share of the energy put in that comes out as the useful job wanted. The share is always less than the whole, because some energy becomes unwanted heat or sound.
 
-A ceiling fan takes in electrical energy to move air. A fan that has run for hours is warm at the motor. A grown-up can check this once the fan is switched off and still. Some of the energy became that heat, and some became the hum you hear. The share that does the wanted job is called the efficiency. An old filament bulb turned less than a tenth of its energy into light. An LED bulb turns several times more into light, which is why 9 watts can do the job of 60. Your own muscles turn about a quarter of the food energy they use into work.
+A ceiling fan takes in electrical energy to move air. A fan that has run for hours is warm at the motor. A grown-up can check this once the fan is switched off and still. Some of the energy became that heat, and some became the hum you hear. The share that does the wanted job is called the efficiency. An old filament bulb turned less than a tenth of its energy into light. An LED bulb turns several times more into light, which is why 9 watts can do the job of an old 40- to 60-watt bulb. Your own muscles turn about a fifth to a quarter of the food energy they use into work.
 - e.g. A petrol engine turns only about a quarter to a third of the fuel's energy into movement. The rest leaves as heat.
 - e.g. A good electric motor turns more than eight-tenths of its electrical energy into movement.
 - e.g. A cycle with a clean, oiled chain passes nearly all the work of the legs to the wheel.
@@ -240,7 +240,7 @@ Your brain uses about 20 watts while you solve a sum. It moves nothing, so by th
 ## Mostly agreed
 - A fixed amount of work always gives the same amount of heat. *How we know:* In the 1840s James Joule let falling weights turn a paddle wheel inside a closed tub of water, and measured the small rise in temperature. However he did the work, about 4.2 joules were needed to heat one gram of water by one degree Celsius. Others have repeated this many times.
 - Women in parts of East Africa carry loads on their heads more cheaply, in energy, than science had expected. *How we know:* In 1986, Geoffrey Maloiy, Norman Heglund and colleagues measured the oxygen used by women of the Luo and Kikuyu peoples of Kenya. The women walked with loads on their heads. They could carry up to about a fifth of their body weight with no measurable rise in energy use. People who had never carried loads this way used more energy with any load.
-- A person's leg power is enough to fly a specially built aircraft. *How we know:* In 1979 Bryan Allen pedalled the Gossamer Albatross, designed by Paul MacCready's team, across the English Channel. The aircraft weighed less than the pilot, and he had to keep up roughly 250 to 300 watts for nearly three hours.
+- A person's leg power is enough to fly a specially built aircraft. *How we know:* In 1979 Bryan Allen pedalled the Gossamer Albatross, designed by Paul MacCready's team, across the English Channel. The aircraft weighed less than the pilot. He had to keep up roughly 250 watts for nearly three hours.
 - Storing or wiping out information has an energy cost, however small. *How we know:* In 1961 the physicist Rolf Landauer worked out the smallest amount of heat that must be given off when one bit of information is erased. In 2012 a team including Antoine Bérut, Sergio Ciliberto and Eric Lutz measured this tiny amount. They used a single glass bead held in a beam of light.
 
 ## How we found out
@@ -253,7 +253,7 @@ Your brain uses about 20 watts while you solve a sum. It moves nothing, so by th
   Against: Robert Lehrman in 1973, and many physics teachers since, point out a problem. Heat energy spread evenly through a room cannot be made to do work. They say the definition teaches something false. They think it is more honest to say energy is a quantity whose total never changes.
 - **People who carry head loads from childhood use a special way of walking that saves energy.** (Norman Heglund, Giovanni Cavagna and colleagues, in 1995; *debated*)  
   For: Their measurements suggested that the trained women swapped energy between the rise and fall of the body and its forward movement, like a swinging pendulum. They did this more fully than other walkers. That would explain the low cost found in 1986.  
-  Against: Later studies of porters in Nepal and other head-load carriers did not find the same pendulum saving. Some researchers think pacing explains the saving. Others think the first measurements were on too few people.
+  Against: Later studies of porters in Nepal found them even more economical than the Kenyan women. Whether the same pendulum saving explains it is still being worked out. Some researchers think pacing explains the saving. Others think the first measurements were on too few people.
 - **A machine can be built that gives out more energy than it takes in.** (Inventors from about 1150 CE to today, including many sellers of 'free energy' devices; *rejected*)  
   For: The designs often look convincing, and a wheel can spin for a long time on good bearings.  
   Against: Every machine tested has stopped, or has been found to have a hidden supply. The rule that energy keeps the same total has passed every test for more than 150 years. Patent offices in several countries refuse such claims unless a working model is shown.
