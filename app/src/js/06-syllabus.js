@@ -262,7 +262,7 @@ function logSession(u, kind) {
       subj: u.subj,
       title: u.title,
       kind,
-      n: done(u.k),
+      n: done(u.k) + 1,
       at: d.getHours() * 60 + d.getMinutes(),
       t: d.getTime(),
     });

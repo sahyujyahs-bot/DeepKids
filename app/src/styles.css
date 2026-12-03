@@ -5505,6 +5505,23 @@ header.top .iconbtn {
   box-shadow: none !important;
   border: 1.5px solid var(--rule);
 }
+.fxbuy {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 10px 2px;
+  border-bottom: 1px solid var(--rule);
+}
+.fxbuy input {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin: 2px 0 0;
+}
+.fxbuy > span {
+  display: grid;
+  gap: 2px;
+}
 .fxverse {
   margin: 0;
   padding: 4px 0 4px 10px;
