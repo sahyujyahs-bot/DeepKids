@@ -330,7 +330,18 @@ main {
   inset: 0 auto 0 0;
   border-radius: 9px;
   background: var(--forest);
-  transition: width 0.5s;
+  transition: width 0.5s var(--ease-out);
+}
+#main.enter .track span {
+  animation: fillin 1.1s var(--ease-out) 0.3s both;
+}
+@keyframes fillin {
+  0% {
+    clip-path: inset(0 100% 0 0 round 9px);
+  }
+  100% {
+    clip-path: inset(0 0 0 0 round 9px);
+  }
 }
 .track .rider {
   position: absolute;
@@ -1510,21 +1521,34 @@ dialog.sheet::backdrop {
 .skyt .glow {
   fill: var(--c);
   opacity: 0.18;
-  animation: twinkle 3.6s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: twinkle 2.8s ease-in-out infinite;
 }
 .skyt .glow:nth-of-type(3n) {
-  animation-delay: -1.2s;
+  animation-delay: -0.9s;
 }
 .skyt .glow:nth-of-type(3n + 1) {
-  animation-delay: -2.4s;
+  animation-delay: -1.9s;
 }
 @keyframes twinkle {
   50% {
-    opacity: 0.4;
+    opacity: 0.65;
+    transform: scale(1.6);
   }
 }
 .skyt .on {
   fill: var(--c);
+}
+/* the constellation draws itself when the screen opens */
+#main.enter .skyt .ln line {
+  stroke-dasharray: 160;
+  animation: drawline 1.2s var(--ease-out) 0.3s both;
+}
+@keyframes drawline {
+  0% {
+    stroke-dashoffset: 160;
+  }
 }
 .skyt .half {
   fill: var(--c);
@@ -1669,7 +1693,9 @@ dialog.mini::backdrop {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  * {
+  *,
+  *::before,
+  *::after {
     animation: none !important;
     transition: none !important;
   }
@@ -3304,25 +3330,29 @@ a.btn {
     box-shadow: 0 0 0 6px rgba(255, 214, 90, 0.35);
   }
 }
-#main.enter > * {
-  animation: dkin 0.45s cubic-bezier(0.2, 0.8, 0.3, 1) both;
+/* a screen arrives: each block rises and settles, one after another */
+#main.enter > .wrap > * {
+  animation: dkin 0.7s var(--ease-spring) both;
 }
-#main.enter > :nth-child(2) {
-  animation-delay: 0.05s;
+#main.enter > .wrap > :nth-child(2) {
+  animation-delay: 0.08s;
 }
-#main.enter > :nth-child(3) {
-  animation-delay: 0.1s;
+#main.enter > .wrap > :nth-child(3) {
+  animation-delay: 0.16s;
 }
-#main.enter > :nth-child(4) {
-  animation-delay: 0.15s;
+#main.enter > .wrap > :nth-child(4) {
+  animation-delay: 0.24s;
 }
-#main.enter > :nth-child(n + 5) {
-  animation-delay: 0.2s;
+#main.enter > .wrap > :nth-child(5) {
+  animation-delay: 0.32s;
+}
+#main.enter > .wrap > :nth-child(n + 6) {
+  animation-delay: 0.4s;
 }
 @keyframes dkin {
   0% {
     opacity: 0;
-    transform: translateY(12px);
+    transform: translateY(36px) scale(0.96);
   }
 }
 .iopt,
@@ -3341,7 +3371,7 @@ a.btn {
   animation: pop 0.35s ease;
 }
 @media (prefers-reduced-motion: reduce) {
-  #main.enter > *,
+  #main.enter > .wrap > *,
   .nudge-card,
   .nudge-card .nb,
   .tr.done .ck,
@@ -4048,6 +4078,7 @@ a.btn {
   gap: 6px;
   min-height: 170px;
   overflow: hidden;
+  isolation: isolate;
   min-width: 0;
   max-width: 100%;
 }
@@ -6292,14 +6323,26 @@ header.top #backTop {
 .thero {
   position: relative;
   margin-top: 8px;
+  overflow: hidden;
+  border-radius: 24px;
 }
+/* the day's picture breathes: a slow zoom and drift, so the sky feels alive */
 .thero img {
   display: block;
   width: 100%;
   height: 200px;
   object-fit: cover;
   object-position: right center;
-  border-radius: 24px;
+  transform-origin: 70% 50%;
+  animation: skydrift 16s ease-in-out infinite alternate;
+}
+@keyframes skydrift {
+  100% {
+    transform: scale(1.12) translateX(-2%);
+  }
+}
+#main.enter .therotxt {
+  animation: dktitle 0.8s var(--ease-out) 0.25s both;
 }
 /* a settings card that opens: the arrow turns down */
 .planfold {
@@ -7792,22 +7835,51 @@ select.inp {
   color: #fff;
 }
 
-/* motion: titles settle in after the screen, the open tab's icon stands a little taller, and on a mouse
-   the things you can press lift (touch screens skip the lift so nothing stays stuck "hovered") */
+/* motion: titles sweep in after the screen, the tab you open hops, subject headers glow, and on a mouse
+   the things you can press lift and buttons catch the light (touch screens skip hover so nothing sticks) */
 #main.enter :is(h1, h2) {
-  animation: dktitle 0.6s var(--ease-out) 0.12s both;
+  animation: dktitle 0.8s var(--ease-spring) 0.15s both;
 }
 @keyframes dktitle {
   0% {
     opacity: 0;
-    transform: translateX(-10px);
+    transform: translateX(-32px);
+    letter-spacing: 0.08em;
   }
 }
 .nav button svg {
   transition: transform var(--t-med) var(--ease-spring);
 }
 .nav button[aria-current="page"] svg {
-  transform: translateY(-2px) scale(1.12);
+  transform: translateY(-2px) scale(1.15);
+}
+body:has(#main.enter) .nav button[aria-current="page"] svg {
+  animation: navhop 0.6s var(--ease-spring);
+}
+@keyframes navhop {
+  0% {
+    transform: scale(0.6);
+  }
+  45% {
+    transform: translateY(-8px) scale(1.3) rotate(-8deg);
+  }
+}
+.chero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 260px;
+  height: 260px;
+  top: -90px;
+  left: -60px;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--c) 40%, transparent), transparent 70%);
+  animation: glowdrift 9s ease-in-out infinite alternate;
+}
+@keyframes glowdrift {
+  100% {
+    transform: translate(55%, 35%) scale(1.3);
+  }
 }
 @media (hover: hover) and (pointer: fine) {
   button.card:hover,
@@ -7815,13 +7887,24 @@ select.inp {
   button.tile:hover,
   .menurow:hover,
   .skyt:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 16px 28px -18px rgba(30, 30, 60, 0.55) !important;
+    transform: translateY(-6px) scale(1.015);
+    box-shadow: 0 22px 36px -20px color-mix(in srgb, var(--c, var(--peri)) 70%, transparent) !important;
   }
   .btn:hover:not(:disabled) {
     filter: brightness(1.08);
+    background-image: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.35) 50%, transparent 65%);
+    background-size: 250% 100%;
+    animation: shine 0.9s var(--ease-out);
   }
   .nav button:hover svg {
-    transform: translateY(-2px) scale(1.08);
+    transform: translateY(-3px) scale(1.15) rotate(-6deg);
+  }
+}
+@keyframes shine {
+  0% {
+    background-position: 130% 0;
+  }
+  100% {
+    background-position: -30% 0;
   }
 }
