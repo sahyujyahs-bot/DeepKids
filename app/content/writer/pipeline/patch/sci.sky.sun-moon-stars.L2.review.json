@@ -1,0 +1,363 @@
+{
+ "unit": "sci.sky.sun-moon-stars.L2",
+ "ops": [
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 1,
+   "item": {
+    "term": "Eclipse",
+    "meaning": "A time when the Moon moves in front of the Sun and hides some or all of it. The part of the Sun that still shows is just as harmful to look at.",
+    "example": "During an eclipse, people still never look at the Sun. They watch the shadows on the ground.",
+    "art": "A simple drawing of: During an eclipse, people still never look at the Sun. They watch the shadows on the ground."
+   }
+  },
+  {
+   "op": "set",
+   "path": "terms.32.meaning",
+   "value": "Our home galaxy, a huge family of billions of stars. From inside it, we see a pale band of far-away stars across a very dark sky."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.definition",
+   "value": "The sky is everything we see when we look up. Day and night, it is one sky."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "Scientists watch the Sun with special instruments. The observatory at Kodaikanal in Tamil Nadu has taken pictures of the Sun for more than a hundred years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Never look at the Sun. Not for a second. Not through sunglasses, a phone camera, a mirror or a tube. The front of your eye gathers light to one spot at the back. Sunlight gathered like that can burn the spot. It does not hurt when it happens, so you get no warning. The harm can last for life. There is a safe way to follow the Sun. Turn your back to it and look at your shadow. Your shadow always points away from the Sun. If anyone has looked at the Sun and then sees blurry spots or a dark patch, tell a grown-up at once and see an eye doctor. In an emergency, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The Sun looks as if it travels across the sky. But the Earth is a huge ball, and the Earth is turning. We turn with it. The turning carries us towards the Sun in the morning and away from it in the evening. Nothing shakes or pushes us, because the ground, the air and the houses all turn together. For a very long time most people held that the Sun went round a still Earth. That fitted what they saw."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The stars do not go away in the morning. They are above you at lunch time too. Sunlight bounces around in the air and makes the whole sky bright, and each star is only a tiny point of faint light. Watch the sky at dusk, and you can see the idea working. The air slowly stops glowing. The brightest dots show first, and the faint ones show later. A planet such as Venus often shows while the sky is still pale. On the Moon there is no air to glow, so the sky is black even at noon. The bright ground there can make the stars hard for eyes to see."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.7.examples",
+   "after": 0,
+   "item": "In the pinhole test, the wide holes were the last paper stars to vanish. In the real sky, the brightest dots are the first to show at dusk."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.definition",
+   "value": "A calendar is a way of counting days into months and years, made by watching the sky."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A farmer must know when the rains are near. For thousands of years farmers watched which stars rose before dawn, and where the Sun rose. In Kerala, farmers plant by the Sun's place among the star groups, a count called Njattuvela. An old Tamil saying tells farmers to sow in the month of Aadi. A sailor far from land must know which way is north. Sailors of the Indian Ocean are reported to have measured the height of the Pole Star with a small wooden card on a knotted string. It was called a kamal. The reports name sailors from Arabia and from the coasts of India. Sailors of the Pacific Ocean learned the rising places of many stars by heart."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "Sailors of the Indian Ocean are reported to have used a small wooden card on a knotted string, called a kamal. It measured the height of the Pole Star."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Astronomy is the science of the Sun, Moon, stars and planets: what they are and how they move. Astrology is an old tradition that says their places in the sky can tell about a person's nature or future."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Astronomy's answers are tested by measuring. It can say years ahead when the Moon will be full, to the minute. Astrology says that the places of the Sun, Moon and planets at a person's birth tell about that person's nature and future. Long ago the same people did both. Many families in India and other lands use astrology to choose days for weddings and other events. Scientists have tested whether astrology can tell things about people. In careful tests, the answers were right only about as often as guesses. So scientists do not count astrology as a science. People can still value it as a tradition."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "In about 2008, Jayant Narlikar and colleagues in Pune gave birth charts to astrologers and asked them to match each chart to the right kind of student. They did about as well as tossing a coin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "The scholar al-Biruni travelled in India between 1017 CE and 1030 CE and wrote a careful book about Indian astronomy for Arabic readers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Sky watching is among the oldest sciences, and it belongs to every people. In India, Aryabhata wrote in 499 CE that the Moon shines with the Sun's light. In about 1400 CE, Madhava and other scholars in Kerala found very exact sums for the paths of the Sun and Moon. In the early 1700s, King Sawai Jai Singh had huge stone instruments built at Jaipur, called the Jantar Mantar. Its great sundial is about 27 metres tall. Babylonians, Chinese, Maya, Greeks and Arabs kept careful records too. Each learned from others. The work goes on today."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Long ago, people in many lands counted the year as twelve Moons. It fitted what they saw. After twelve new Moons the same season had nearly come round again. But twelve Moons make about 354 days, and the seasons take about 365 days. After three years the count was a whole month out. Festivals of the harvest came before the crop was ripe. Sky watchers found the mistake by keeping records over many years. In Babylon, by about 500 BCE, record keepers had found a rule: add 7 extra months in every 19 years, and the Moon and the Sun come back into step. A Greek named Meton gave the same rule in 432 BCE, and it is often named after him. Calendar makers in India reached their own rules for an extra month, set down in old books on sky reckoning. The usual account says less about the many farmers who first noticed the seasons slipping."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Long ago, people in many lands counted the year as twelve Moons. It fitted what they saw. After twelve new Moons the same season had nearly come round again. But twelve Moons make about 354 days, and the seasons take about 365 days. After three years the count was a whole month out. Festivals of the harvest came before the crop was ripe. Sky watchers found the mistake by keeping records over many years. In Babylon, by about 500 BCE, record keepers had found a rule. Add 7 extra months in every 19 years, and the Moon and the Sun come back into step. A Greek named Meton gave the same rule in 432 BCE, and it is often named after him. Calendar makers in India reached their own rules for an extra month, set down in old books on sky reckoning. The usual account says less about the many farmers who first noticed the seasons slipping."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "Many scientists think turtles sense the Earth's magnetic pull, the same pull that swings a compass needle to the north. They may remember how it felt at their home beach. Others think smell and the sky may help. The tests are hard to do, because turtles take many years to grow up."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Astronomers can only estimate. Our home galaxy, the Milky Way, has perhaps 100 billion to 400 billion stars, and there are a great many other galaxies. Nobody can count them one by one."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth",
+   "value": {
+    "truth": "In your torch test, the same torch made a long shadow when held low and a short shadow when held high, though only its place beside the pencil changed. The real Sun works the same way. On Zero Shadow Day, a pole in Chennai has no shadow at noon, while a pole in Delhi still has one. So the Sun's height is not a fact about the Sun alone. It belongs to the Sun and to the place where you stand.",
+    "habit": "We say 'the Sun is high' or 'the Sun is low', as if height were a fixed fact about the Sun, like its colour. That way of speaking leaves out the one who is looking. The torch test shows that one light gives different shadows from different places.",
+    "evidence": "In the torch test, the pencil's shadow was several times longer with the torch low than with the torch high. On Zero Shadow Day, Chennai and Bengaluru have no noon shadow, while Delhi and Jaipur never have one."
+   }
+  },
+  {
+   "op": "set",
+   "path": "roots.three",
+   "value": {
+    "who_am_i": "Where you stand decides what you see. You and a child in another town look at the same Sun and see different shadows, and both of you are right. So what you see of the world always includes you and the place where you stand.",
+    "what_is_life": "A sailor reads the height of the Pole Star to know how far north the boat is. A turtle hatchling reads the glow low on the horizon. Each living being reads the same sky from their own place, and finds something different there.",
+    "what_is_this_world": "You ride on a turning ball. As it turns, each place faces the Sun at a different slant, so the one Sun makes a different day in every town. The sky is not a roof above the world. It is what you see of the universe from where you stand."
+   }
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Shadows, sunrise and the seasons all depend on where we stand on a turning, circling Earth. People in every land learned to read the sky from their own place: farmers, sailors and calendar makers. Consciousness is the ground from which the sky, the turtle and the watcher all arise. Many scientists do not accept this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "In the lesson, one Sun gave different shadows in different places. The sages turn the question round and ask what light lets us know any light at all. They mean awareness. This is their teaching, and no experiment has shown it."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "These sky watchers read the sky from their own place and season, and they read the dark places as carefully as the bright ones. What you see of the sky depends on where and when you stand."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0",
+   "value": {
+    "text": "The Sun's height in the sky, and so the length of a shadow, depends on the place and the time. This is measured and agreed.",
+    "status": "settled"
+   }
+  },
+  {
+   "op": "set",
+   "path": "roots.ask",
+   "value": [
+    "Two children in two towns see the same Sun and get different shadows. Which child sees the real Sun?",
+    "A turtle and a sailor read the same sky. Do they see the same thing?",
+    "How much of what you see comes from the world, and how much from where you stand?"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "roots.practice",
+   "value": {
+    "title": "Turn round with a lamp",
+    "mins": 3,
+    "say": "In a dim room, stand with your child a few steps from one lamp or torch. Say: 'Look at your shadow on the floor. It points away from the lamp. Now turn slowly round, one step at a time, and watch your shadow swing.' Wait. Then ask: 'The lamp did not move. What changed?' Do not stare into the lamp.",
+    "kid": "In a dim room, stand a few steps from one lamp. Look at your shadow. Turn slowly round and watch it swing. The lamp did not move. What changed?"
+   }
+  },
+  {
+   "op": "set",
+   "path": "roots.art",
+   "value": "A child standing a few steps from a lamp in a dim room, with a long shadow on the floor, and the shadow swinging round as the child turns."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.q",
+   "value": "On Zero Shadow Day, a pole in Chennai has no shadow at noon and a pole in Delhi has one. Is the Sun high or low?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.hint",
+   "value": "Ask: high or low compared with what? Then ask where each pole is standing."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "The poles move so that their shadow on the floor matches the card. A pole may step nearer to the torch or farther from it, but may not move the torch."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.parent",
+   "value": "If the shadow is not right, let the pole try again. It is more important to see what changes than to score. The Sun stands 3 or 4 steps from the pole. A pole who steps close to the torch gets a shorter shadow, and a pole who steps back gets a longer one. A torch held low also makes a longer shadow than the same torch held high."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "This test is a model. It shows that a bright room can hide faint dots of light. It cannot show the real sky, where sunlight glowing in the air plays the part of the room light. At dusk the real sky does what the thin paper did, one step at a time. The air slowly stops glowing, the brightest dots show first and the faint ones show later."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials",
+   "value": [
+    {
+     "item": "a pencil, new or nearly new",
+     "qty": 1
+    },
+    {
+     "item": "a small ball of clay or a lump of dough to hold the pencil upright",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of white paper",
+     "qty": 1
+    },
+    {
+     "item": "a small torch or a phone torch",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a string about 20 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "a few books or a box, to rest the torch on",
+     "qty": 1
+    },
+    {
+     "item": "10 paper clips, to measure the shadow",
+     "qty": 10
+    },
+    {
+     "item": "a room that can be made dim",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Stick the pencil upright into the clay in the middle of the paper, so that the top of the pencil is about 15 centimetres above the table. Check this with the ruler. Lay the string flat from the base of the pencil to a spot 20 centimetres away, and mark the spot. The torch will be held straight above that spot. Dim the room."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Rest the torch above the spot, with its front 25 centimetres above the table and pointing at the pencil. This is the low torch. Lay paper clips end to end along the shadow, and count how many fit. Do this three times. Then raise the torch to 35 centimetres, the middle torch, and measure three times. Then raise it to 50 centimetres, the high torch, and measure three times. Keep the torch above the same spot every time, and write every number."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "The shadow points away from the torch. A paper clip is about 3 centimetres long. With a pencil 15 centimetres tall, expect about 10 paper clips with the torch at 25 centimetres, about 5 at 35 centimetres, and about 3 at 50 centimetres. Your numbers will differ with your pencil and torch. The far end of the shadow is fuzzy, so measure to where the dark begins to fade."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.say",
+   "value": "Measure each shadow with paper clips. Low torch first, then middle, then high. Is the shadow getting shorter?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.kid",
+   "value": "Measure the shadow with the torch low, middle and high. Do each three times."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1",
+   "value": {
+    "t": "count",
+    "p": "The new Moon was last night. About how many nights until the full Moon?",
+    "a": "15",
+    "why": "A Moon month is about 30 nights from one new Moon to the next. The full Moon is about halfway: 30 ÷ 2 = 15 nights.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.why",
+   "value": "True. There is no air to glow, so the sky is black. The stars are still there, but the bright ground can make them hard to see."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3",
+   "value": {
+    "t": "write",
+    "p": "In the evening, Venus shows long before most stars. Use the pinhole test to say why.",
+    "lines": 3,
+    "a": "Venus is very bright, like the wide holes in the test. A bright light still shows against a sky that hides fainter ones. The faint stars need a darker sky.",
+    "why": "The wide holes were the last paper stars to vanish. Bright things show first as the sky darkens.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "At dusk, the sky slowly gets darker. Which stars show first?",
+    "opts": [
+     "The brightest stars",
+     "The faintest stars",
+     "All the stars at the same moment"
+    ],
+    "a": 0,
+    "why": "A bright star still shows against a sky that is a little bright. A faint star needs a darker sky, as the thin-paper stars did in the pinhole test.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "Blue, as ours is",
+    "Black, because there is no air",
+    "White"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.why",
+   "value": "The blue glow of our day sky comes from sunlight in the air. With no air, there is no glow, so the sky is black."
+  },
+  {
+   "op": "set",
+   "path": "warmup.4",
+   "value": {
+    "q": "At dusk, which shows first in the sky, a bright star or a faint one?",
+    "a": "The bright one. A faint star needs a darker sky."
+   }
+  },
+  {
+   "op": "set",
+   "path": "maths.2.problem",
+   "value": "To keep it simple, say the Moon rises 1 hour later each day. If it rises at 6 in the evening today, about when will it rise in 3 days?"
+  },
+  {
+   "op": "set",
+   "path": "maths.2.explain",
+   "value": "Each day adds 1 hour. 6 + 1 + 1 + 1 = 9. The real figure is about 50 minutes a day, so the Moon rises a little earlier than 9, but close."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Torch heights in the pencil shadow test were worked by hand: pencil 15 cm, torch 20 cm to the side at 25, 35 and 50 cm give shadows of about 30, 15 and 9 cm."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Astronauts on the sunlit Moon find the stars hard to see. Stated in the Moon card, in the Moon sky worksheet item and in the quiz as 'black because there is no air'."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Kodaikanal 'more than a hundred years'. Jantar Mantar at Jaipur 'early 1700s'. Kamal sailors from Arabia and the coasts of India, written as 'reported'."
+  }
+ ]
+}

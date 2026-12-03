@@ -1,0 +1,49 @@
+{
+ "unit": "sci.evolution.human-origins.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "A 2020 study at Dhaba, in Madhya Pradesh, found similar tools from about 80,000 years ago to well after the Toba ash."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.q",
+   "value": "Imagine a line of mothers going back 3 lakh years. You are at the front, and the woman who gave birth to you is next. At which person would you say 'the humans begin here'?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Expect 5 or 6 kinds most of the time, and sometimes 4 or 7. All 8 kinds come out together only about 1 time in every 200. If it happens, that is fine. Write it down and carry on."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "Two people picked at random from anywhere in the world differ in about how many of the letters of their DNA?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.opts",
+   "value": [
+    "Half of them",
+    "About 1 in every 1,000",
+    "Nine in every ten"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "maths.2.explain",
+   "value": "3,000,000,000 ÷ 1,000 = 3,000,000. One in 1,000 is the same as 0.1 out of every 100, so it is 0.1 percent."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.p",
+   "value": "A brain is 2 percent of your weight but uses 20 percent of resting energy. Per kilogram, it uses about ____ times the average."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Take 8 seeds from the new bowl with eyes shut and count the kinds. Tip the rest of that bowl into the jar. Build the next bowl in the empty bowl, 5 seeds for each traveller, as before. Do this twice."
+  }
+ ]
+}

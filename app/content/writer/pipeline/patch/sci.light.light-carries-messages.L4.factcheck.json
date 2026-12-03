@@ -1,0 +1,30 @@
+{
+ "unit": "sci.light.light-carries-messages.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Light through the air goes straight. It does not bend round a hill, a wall or the curve of the Earth. So people who signalled with light went up high. Soldiers on the Great Wall of China are said to have used fire on the towers at night, and smoke, flags or gunshots by day, according to the period. Each tower passed the warning to the next. A person standing on a beach sees the sea only out to about 5 kilometres, because the Earth curves away. From the top of a 50-metre tower the same person sees out to about 25 kilometres. Height buys distance. This is why lighthouses are tall and why signal fires were lit on hills."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A ship's signal lamp has a bright bulb and a shutter worked by a handle. The signaller opens the shutter for a short time or a long time, and a watcher on another ship reads the letters. A trained signaller sends words much more slowly than a person talks, perhaps ten in a minute. Navies still use signal lamps, because a narrow beam of light cannot be overheard the way radio can. On land, armies once used the heliograph, a small mirror on a stand that flashed sunlight. Henry Mance, a British telegraph engineer, made a well-known one in about 1869, and the British army used it in India and Afghanistan. Flashes were usually read over about 50 kilometres. In 1894, soldiers in the United States reported a record of about 295 kilometres between two mountain tops."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.2",
+   "value": "Lighthouses, such as the one at Mahabalipuram in Tamil Nadu, flash in a rhythm of their own, so sailors can tell one from another. Each lighthouse's rhythm is printed in sailors' lists."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "When you watch a video kept on a computer in another country, the bits almost never go by satellite. By the usual estimates, more than 95 out of every 100 parts of the data between continents goes through cables on the sea floor. There are more than 500 such cables, about 15 lakh kilometres or more in all. In deep water a cable is about as thick as a garden hose. Inside are a few hair-thin fibres, a copper layer for power, steel wires for strength and a plastic coat. India's cables come ashore at landing stations in Mumbai, Chennai, Kochi, Thoothukudi and Thiruvananthapuram, among other places. A cable laid in 2020 joins Chennai to the Andaman and Nicobar Islands, about 2,300 kilometres away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Somewhere in the world a sea cable is damaged about three or four times every week. By the usual counts, most of the damage, roughly seven or eight cases in ten, comes from fishing nets and ships' anchors. Earthquakes and undersea landslides cause much of the rest. Engineers on shore send a flash into the fibre and time the faint echo from the break. Light in glass travels about 2 lakh kilometres each second, so the echo's delay tells them how far away the break is. Then a cable ship sails out, drags a hook along the sea floor, lifts both ends and joins in a new piece. Each hair-thin fibre is melted to the next under a microscope. A repair often takes one to two weeks."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "unit": "sci.space-time.time.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Essen and Parry, first accurate caesium clock, England, 1955. 27 leap seconds 1972 to 2016. Day length growing by about 2 thousandths of a second per century. India's time kept at the National Physical Laboratory, New Delhi.",
+    "De Mairan's 1729 mimosa test. Cave tests of the 1960s with a rhythm of about 24 to 25 hours. Research on time seeming to slow in a fall.",
+    "Hall, Rosbash and Young, Nobel Prize 2017. Bergson 1889.",
+    "Newton's Principia 1687, Leibniz and Clarke 1715 and 1716, Augustine's Confessions book 11. Nyaya and Vaisheshika, Buddhist and Jain readings of time. Maitri Upanishad, Dogen's 'Being-Time', Nagarjuna's chapter on time, Rig Veda hymn, day of Brahma as 4.32 billion years, Jain wheel of time.",
+    "Michelson and Morley 1887, Lorentz 1904, Poincare 1905, Ives and Stilwell 1938, Langevin 1911, Minkowski 1908, Einstein's 1907 to 1915 work.",
+    "Shubhanshu Shukla (about 18 days) and Rakesh Sharma (nearly eight days) durations; the 'half a thousandth' and 'a fifth of a thousandth' sums rest on speed alone and were checked by arithmetic only. Fastest crewed speed of about 11 km each second.",
+    "Pound and Rebka 1959 (22.5 m tower), 1976 rocket clock, Jun Ye's team 2022, Katori's team at Tokyo Skytree 2020: standard but not searched this round.",
+    "GPS figures (about 20,200 km, minus 7 and plus 45 giving 38 millionths of a second a day) and NavIC (failed imported clocks about 2016 and 2017; Indian-made clock on the 2023 satellite). Crossover height of about 3,200 km.",
+    "Hawking and Hartle 1983, Penrose 2010, Eddington 1927, Boltzmann 1870s, Prigogine Nobel 1977, Godel 1949, Thorne 1988, Hawking 1992 and the 2009 party, Einstein's 1955 letter, Weyl, Price, Prior, Ellis, Novikov, Deutsch, Connes and Rovelli, DeWitt and Wheeler 1967.",
+    "Muon figures: made about 15 km up, about 660 m without slowing, about one a minute through a fingernail-sized patch; Rossi and Hall experiment locations in Colorado; CERN muon ring 1977.",
+    "Railway time in Britain in the 1840s; 1884 Washington meeting of 25 countries.",
+    "King Kakudmi in the Puranas; Urashima Taro.",
+    "Water clocks in ancient Egypt and India: bowls with a hole, wider-at-the-top Egyptian shape. Written as 'reported'.",
+    "Mysuru sundial about 23 minutes behind IST: worked out from longitude only (the Sun's own yearly drift moves it a little either way)."
+   ]
+  }
+ ]
+}
