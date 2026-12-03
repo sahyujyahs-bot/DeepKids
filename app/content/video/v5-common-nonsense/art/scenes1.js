@@ -98,5 +98,5 @@ SC.robe = (c, t, o = {}) => { const k = o.k == null ? 1 : o.k;
   if (o.say) tag(c, 390, 500, ['Black?', "You'll roast!"], { tx: 390, ty: 630 });
   troop(c, t, o.mk || 0, ['point', 'clap', 'laugh', 'laugh']); };
 SC.end = (c, t, o = {}) => { SC.cover(c, t, { slide: 1 }); c.fillStyle = 'rgba(20,12,40,.72)'; c.fillRect(0, 0, W, H); paper(c, RR(50, 250, 440, 330, 18), '#fff6df', { e: 12, g: .08, box: [50, 250, 490, 580] });
-  c.save(); c.textAlign = 'center'; c.fillStyle = '#d7372b'; c.font = '42px "Rozha One"'; c.fillText('Common nonsense.', 270, 330); c.fillStyle = '#1f2440'; c.font = '30px "Rozha One"'; c.fillText('Until somebody checks.', 270, 392); c.fillStyle = '#0f6e6b'; c.font = '38px "Rozha One"'; c.fillText('What will you test?', 270, 480); c.font = '600 20px Mukta'; c.fillStyle = '#1f2440'; c.fillText('DeepKids  ·  app.deepkids.in', 270, 548); c.restore();
-  troop(c, t, 1, ['sit', 'sit', 'point', 'sit'], 800); };
+  c.save(); c.textAlign = 'center'; c.fillStyle = '#d7372b'; c.font = '46px "Rozha One"'; c.fillText('Common sense?', 270, 330); c.fillStyle = '#1f2440'; c.font = '29px "Rozha One"'; c.fillText('Only until someone checks.', 270, 392); c.fillStyle = '#0f6e6b'; c.font = '38px "Rozha One"'; c.fillText('What will you test?', 270, 480); c.font = '600 20px Mukta'; c.fillStyle = '#1f2440'; c.fillText('DeepKids  ·  app.deepkids.in', 270, 548); c.restore();
+  troop(c, t, 1, null, 800); };
