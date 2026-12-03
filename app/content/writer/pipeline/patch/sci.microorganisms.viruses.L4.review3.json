@@ -1,0 +1,5 @@
+{"unit":"sci.microorganisms.viruses.L4","ops":[
+{"op":"set","path":"explanations.0.one_view","value":"Scientists agree on what virus particles are made of, and they have measured this for thousands of viruses. Whether a virus is alive is a separate question, answered on another card."},
+{"op":"set","path":"maths.0.explain","value":"Make everything a million times bigger. Then 1 micrometre becomes 1 metre. And 1 nanometre becomes 1 millimetre. So 2 micrometres is 2 metres. 100 nanometres is 100 millimetres, or 10 centimetres. 70 micrometres is 70 metres."},
+{"op":"insert","list":"playtest.verify","after":"end","item":"Ivanovsky, Mayer, Beijerinck dates; Chandogya Upanishad 6.12 (banyan fruit); phage treatment in Georgia for about a hundred years and in Poland for decades; rinderpest declared wiped out in 2011; Hankin's report of 1896; June Almeida and Gertrude Elion details."}
+]}

@@ -1,0 +1,170 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "The deepest hole people have ever drilled goes down about 12 kilometres. The centre of the Earth is about 6,400 kilometres down. So how can anyone say what the inside of the Earth is made of? In this lesson you see how earthquake waves, the weight of the planet, stones from space and a compass needle each give clues. You also test a mix that is solid one moment and flows the next, and you see what is still unknown."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Miners were the first to notice that deep rock is hot. In the deep levels of the Kolar Gold Fields, the rock was hot enough to burn a hand, and cool air had to be pumped down. At the bottom of the Kola hole the rock was about 180 degrees Celsius, much hotter than the drillers had planned for. Reports say the heat and pressure made the rock there behave like a soft paste, and the hole kept closing. That is one reason the drilling stopped. So there is a great deal of heat inside the Earth. It leaks out slowly through the ground everywhere, and quickly through hot springs and volcanoes."
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.why",
+   "value": "The centre is thousands of kilometres down, and the rock gets hotter with depth until it behaves like a soft paste and squeezes the hole shut. The Earth is not hollow, and drills do cut rock."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "In 1909 an earthquake shook the Kupa valley in Croatia. The scientist Andrija Mohorovičić studied the records and saw two sets of waves from the same earthquake. One set had travelled slowly near the surface. The other had dived deeper, speeded up, and arrived first at far stations. So there had to be a boundary with stiffer, denser rock below. Above that boundary is the crust. It has two kinds. Continental crust is thick, light in weight and often very old. Oceanic crust, under the sea floor, is thin, darker, denser and much younger. Under the Himalayas the crust is about 70 kilometres thick, among the thickest on Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "For a very long time, until the 1700s, India was the world's main source of diamonds. Most came from river gravels in the Krishna valley."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.2",
+   "value": "In 2014 a team led by Graham Pearson found a speck of a deep-mantle mineral called ringwoodite inside a diamond from Brazil. The speck held some water. This hints that mantle rock a few hundred kilometres down may store a lot of water inside its crystals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.explanation",
+   "value": "Holmes proposed that heat from radioactive rock makes the solid mantle turn over slowly. He said this could carry the continents. Few scientists took the idea up for about thirty years, because nobody could show that solid rock flows."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "Shine a torch at a ball and a shadow falls behind it. The core casts a shadow of the same kind, in S waves, over a big part of the far side of the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "Lava records the direction of the field as it cools. Old lavas show that the field has flipped many times, so that a compass would have pointed south. The last flip was roughly three-quarters of a million years ago."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "In 1975 Richard Blakemore, a student in the United States, saw bacteria all swimming towards one side of a drop of water. They were the first magnetic bacteria found."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "India was once joined to Africa, Antarctica and Australia in a great southern continent called Gondwana. It moved north for tens of millions of years and then met Asia."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "Scientists named the bacterium from the South African mine Desulforudis audaxviator. The second word means 'bold traveller'. The name comes from a phrase in Jules Verne's novel about a journey to the centre of the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.explanation",
+   "value": "In this view the regions are made of different material that has lain at the bottom of the mantle for billions of years. In 2023 a team led by Qian Yuan proposed that they are the remains of another young planet. They think it struck the early Earth in the crash that made the Moon."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.2.explanation",
+   "value": "They reported that waves crossing the inner core arrive at slightly different times from decade to decade. It looked as if the inner core turned a little faster than the mantle. Later teams found slowing, a pause, or changes at the surface of the inner core in place of turning. The question is not settled."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "The chemistry of some crystals more than 4 billion years old suggests that they formed where wet crust was pushed down and melted. That happens at plate edges today."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Other geologists, among them Robert Stern, note that some rocks form only at sinking plate edges. Such rocks are not found from before about 1 billion years ago. They argue that the early Earth had a single unbroken shell and that plates began much later."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the 1800s many geologists held that the Earth was a ball of melted rock under a thin crust. It fitted what they saw: lava pours out of volcanoes, and mines get hotter with depth. In the 1860s the physicist Lord Kelvin argued that this could not be right, because a liquid Earth would bulge with the tides. The answer came from earthquakes. R. D. Oldham had studied the great Assam earthquake of 1897 for the Geological Survey of India. In 1906 he showed that waves slow down in a central core. In 1909 Andrija Mohorovičić, in Zagreb, found the lower edge of the crust from a local earthquake. In 1913 Beno Gutenberg placed the top of the core about 2,900 kilometres down. In 1926 Harold Jeffreys showed that the core is liquid, because the side-to-side waves do not cross it. Then in 1936 Inge Lehmann, in Denmark, explained a few faint waves that nobody could account for. They had bounced off a solid inner core. So the old picture was partly right, since there is liquid inside. It lies far deeper than anyone had thought, and most of the Earth above it is solid rock."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Stand barefoot and keep still. Feel how still the floor is. Now think of the hot rock far below, turning slowly. Think of the liquid iron under that. Take five slow breaths. The ground moved a tiny bit while you breathed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.art",
+   "value": "A magnified view of a thin crack in dark rock with water in it and a few rod-shaped bacteria, with a depth marker reading '2.8 km below the surface'."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Mark the edge of the inner core at 2.4 centimetres. Mark the edge of the outer core at 7 centimetres. Mark the edge of the mantle at about 12.7 centimetres. Colour each section a different colour and label it."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.say",
+   "value": "The inner core is about 1,220 kilometres from the centre. How many centimetres is that? What about the outer core, which ends at about 3,500?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "1,220 ÷ 500 is about 2.4. The outer core ends about 3,500 kilometres from the centre, which is 2,900 kilometres below the surface, and 3,500 ÷ 500 = 7. The mantle ends about 6,350 kilometres out, which is about 12.7 centimetres. The crust is only about 0.1 centimetre."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.1",
+   "value": "On a turn, a detective names one test number from 1 to 10. The Earth player reads out only the result for that test from the card. A test can be asked only once in a round. When all 10 tests have been asked, no tests are left and the detectives must guess."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "All four tubs are the same kind, filled to the same level, about three-quarters full, and sealed. We lift each tub with the same hand, shake each one in the same gentle way 3 times, and tilt each one slowly. Only the filling is different. We test each tub three times, in a different order each time, because one try can be a fluke."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "A second person fills the 4 tubs in secret, each to the same level, about three-quarters full. One holds water, one rice, one sand and one crumpled paper. Seal each lid with tape. Label the tubs A to D in a mixed order, and write the secret on a slip of paper."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "A grown-up can be the filler. Fill every tub to the same level, about three-quarters full, so the filling can move when you shake. Seal the lids very well, as the water tub must not leak. If a child is alone, close your eyes while a grown-up mixes the order."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.parent",
+   "value": "Put the rice back in the kitchen and the sand in a pot. Pour the water on a plant."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.say",
+   "value": "We make a mix of about two parts powder to one part water. If you could not touch it, would you call it a solid or a liquid?"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Slow Flow test, the cornflour mix should crack like a solid when you hit it. Left alone, the same mix should run like a liquid. The mix does this for a different reason from rock, but it shows the same thing: the answer depends on how fast you push. Mantle rock is solid to an earthquake wave, which passes in minutes. Over millions of years the same rock flows, and it has carried India across an ocean. So 'solid' and 'liquid' also depend on how long we watch."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your body feels solid, and yet most of its atoms are replaced over the years, the way mantle rock is slowly moved along. The iron in your blood is the same kind of atom as the iron of the core. Seen over a long enough time, you are a slow flow of the Earth's material that has kept a shape."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A mountain seems to be the most lasting thing there is, and the mantle shows that it is a moment in a long, slow movement. What we call a thing is often a movement that is too slow for us to notice. The same is true of a continent, a body and a self. Nobody has seen the core, and still its field turns the needle in a child's hand, so far and near are less separate than they look. Some Indian traditions go one step further and say that consciousness is the ground from which the rock, the bird and the watcher all arise. Many scientists do not accept this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Heraclitus is remembered for saying that everything flows and nothing stays still. He is also remembered for saying that nature likes to hide."
+  },
+  {
+   "op": "set",
+   "path": "story.text.16",
+   "value": "'You did,' said Dr. Farida. 'And when the scientists said the rock gets hotter as you go down, it was miners like you who were among the first to notice. Your hands and her cards are both in the answer.'"
+  }
+ ]
+}

@@ -1,15 +1,15 @@
 # How diseases spread: the routes germs take between people, and how hands, masks and fresh air cut them
 `sci.health.how-diseases-spread.L4`
 
-**Summary.** On Monday one child in a class has a cold, and by the next Monday six children have one. Nobody saw anything pass between them, so what travelled, and by which route? In this lesson you spray coloured water at paper to see how far drops fly and how much a cloth stops. You learn the four main routes that germs take, why one ill person can lead to many, and how soap, masks, clean water and open windows each cut a route. You also meet the people who worked this out, and the questions they still argue about.
+**Summary.** On Monday one child in a class has a cold, and by the next Monday six children have one. Nobody saw anything pass between them, so what travelled, and by which route? In this lesson you spray coloured water at paper to see how far drops fly and how much a cloth stops. You learn the four main routes that germs take and how soap, masks, clean water and open windows each cut one. You also meet the people who worked this out, and the questions they still argue about.
 
 **Intro.** *Hold your palm about one hand-span in front of your mouth and say 'pongal, puttu, papaya' loudly. Did you feel small puffs of air, and perhaps a tiny wet speck? You were only talking. So what leaves your mouth each time you speak?* Every breath, word, cough and sneeze sends out air and tiny drops of water. If germs are living in your nose or throat, some of them ride out on those drops. This is one of four main routes that germs use to get from one body to another. Today you will test how far drops travel and what stops them. Then you will follow each route and see where people have learnt to cut the journey.
 
 ## Learning outcomes
-0. I can name the four main routes by which germs pass from one body to another: air, touch, water and food, and other animals such as mosquitoes.
+0. I can name the four main routes by which germs pass between bodies: air, touch, water and food, and other animals such as mosquitoes.
 1. I can explain the chain a germ needs: a way out of one body, a path across, and a way into the next body.
 2. I can explain why a person can pass germs on before feeling ill.
-3. I can work out how fast an illness grows when each ill person passes the germs to two others, and what happens when each passes them to fewer than one.
+3. I can work out how fast an illness grows when each ill person passes the germs to two others. I can also say what happens when each passes them to fewer than one.
 4. I can say how handwashing with soap, a mask, clean water and fresh air each cut one route, and what evidence supports each.
 5. I can test how distance and a cloth change the number of drops that reach a sheet of paper.
 6. I can give one question about the spread of illness that scientists still argue about, with the evidence on each side.
@@ -72,11 +72,11 @@ Microbes are living beings too small to see with your eyes alone, such as bacter
 - e.g. A cold passes round a class in a week. A child's asthma never passes to the child sitting beside them.
 - e.g. Curd is full of living bacteria who do not make you ill. They are microbes, and they are not germs.
 - e.g. Tooth decay is partly catching: the mouth bacteria who make acid can pass from one mouth to another on a shared spoon.
-- **Robert Koch in Germany and Louis Pasteur in France, in the 1860s to 1880s:** Each infectious disease has a particular microbe as its cause. Koch showed this for anthrax in 1876 and for tuberculosis in 1882, by finding the same bacteria in every ill animal and causing the illness again with them.
+- **Robert Koch in Germany and Louis Pasteur in France, in the 1860s to 1880s:** Each infectious disease is caused by one particular kind of microbe. Koch showed this for anthrax in 1876 and for tuberculosis in 1882. He found the same bacteria in every ill animal and caused the illness again with them.
 - **The Sushruta Samhita, an old Indian book of medicine and surgery:** The text lists some illnesses, among them fevers, skin diseases and eye diseases, as passing from person to person. The paths the text names include touch, breath, eating together and sharing beds and clothes. The authors knew that illness travels long before anyone had seen a microbe.
 - **Doctors of the miasma school, in Europe and Asia until the late 1800s:** Illness comes from bad air that rises from rotting things and dirty water. This fitted what people saw, because illness really was commoner near bad smells. The idea led to cleaner streets and drains, which did reduce illness, though the reason was different.
 ### A germ needs three things: a way out, a path across and a way in · *defined*
-**Definition:** For an illness to spread, germs must leave one body, cross the space between, and enter another body that they are able to live in. Health workers call this the chain of infection.
+**Definition:** For an illness to spread, germs must leave one body, cross the gap between, and enter another body that they are able to live in. Health workers call this the chain of infection.
 
 Think of a cold virus living in the cells of someone's nose. The viruses cannot stay there for ever, because the body's defences clear them in a week or two. To carry on, some must reach a new nose. First they need a way out, such as a sneeze. Next they need a path across, such as a drop in the air or a wet hand. Last they need a way in, such as a nose, a mouth or an eye. Skin with no cut is a very good wall, so germs mostly enter through the openings of the body.
 - e.g. Way out: a sneeze. Path: a drop in the air. Way in: the next person's breath.
@@ -97,15 +97,15 @@ A hand that wipes a runny nose picks up germs. That hand then touches a tap, a p
 - e.g. Scabies mites and head lice pass by direct touch, head to head or skin to skin.
 - e.g. Germs usually last longer on hard steel or plastic than on cloth or paper, and die sooner in strong sunlight.
 - **Health workers who teach handwashing in schools and hospitals:** Hands are the busiest carriers for stomach germs and many skin and eye germs. Washing them at the right moments is the cheapest protection known.
-- **Emanuel Goldman, a microbiologist in the USA, writing in 2020:** For COVID-19 the danger from surfaces was overstated. Early tests had put huge numbers of viruses on surfaces, far more than a real cough leaves. Later studies agreed that this virus spreads mainly through the air. The lesson is that each germ has its own main route.
+- **Emanuel Goldman, a microbiologist in the USA, writing in 2020:** For COVID-19 the danger from surfaces was overstated. Early tests had put huge numbers of viruses on surfaces, far more than a real cough leaves. Later studies agreed that this virus spreads mainly through the air. Germs differ, and each one has a main route that suits them.
 ### Route three is water and food that carry germs from the gut · *defined*
-**Definition:** In water-borne and food-borne spread, germs who live in the gut leave the body in stools, reach water or food, and are swallowed by the next person.
+**Definition:** In water-borne and food-borne spread, germs who live in the gut leave the body in stools. They reach water or food and are swallowed by the next person.
 
-The gut is the long tube that food passes through. Some germs live there, such as the bacteria who cause cholera and typhoid. They leave the body in stools. If stools reach a well, a river or a leaking pipe, the germs can spread through drinking water to a whole neighbourhood at once. Unwashed hands and flies can carry the same germs to food. This route explains why toilets, closed drains and clean piped water have saved more lives than most medicines. Boiling water kills these germs. Cooking food well and eating food while still hot does the same.
+The gut is the long tube that food passes through. Some germs live there, such as the bacteria who cause cholera and typhoid. They leave the body in stools. If stools reach a well, a river or a leaking pipe, the germs can spread through drinking water to a whole neighbourhood at once. Unwashed hands and flies can carry the same germs to food. So the protections for this route are toilets, closed drains, clean piped water and covered food. Boiling water kills these germs. Cooking food well and eating food while still hot does the same.
 - e.g. After a flood, drinking water often mixes with drain water, so health workers ask families to boil water or use chlorine tablets.
 - e.g. A fly who walks on waste and then on uncovered food can carry gut germs on their feet.
 - e.g. Cut fruit sold uncovered can pick up germs from hands, flies and rinse water, while a fruit you peel yourself has a clean inside.
-- **Sambhu Nath De, a doctor in Kolkata, in 1959:** De showed that cholera bacteria do their harm by making a poison, called a toxin, that makes the gut pour out water. So the danger in cholera is the loss of water and salts. His work was little noticed for years and is now seen as a turning point.
+- **Sambhu Nath De, a doctor in Kolkata, in 1959:** In 1959 De reported that cholera bacteria do their harm by making a poison, called a toxin, that makes the gut pour out water. So the danger in cholera is the loss of water and salts. His work was little noticed for some years, and many scientists now count it as a turning point.
 - **Dilip Mahalanabis, a doctor from Kolkata, in the refugee camps of 1971:** With too few drips for thousands of cholera patients, Mahalanabis and his team gave a drink of clean water with measured sugar and salt. Deaths in his camp fell sharply. This oral rehydration solution, called ORS, replaces what the gut loses and has since saved millions of lives.
 ### Route four is another animal who carries the germs: mosquitoes, ticks, fleas and dogs · *defined*
 **Definition:** In vector-borne spread, a living carrier called a vector takes germs from one body and puts them into another, usually by biting.
@@ -114,12 +114,12 @@ Some germs cannot survive in air or water. They travel inside another animal. A 
 - e.g. Aedes mosquitoes lay eggs in clean standing water: a flowerpot tray, an old tyre, an uncovered tank. Emptying these once a week breaks their life cycle.
 - e.g. Plague bacteria travel from rats to people in the bites of fleas.
 - e.g. Rabies viruses pass in the saliva of an infected dog, cat or bat through a bite or a scratch. Wash the wound with soap and running water for 15 minutes and see a doctor the same day.
-- **Ronald Ross, working in Secunderabad in 1897, with Indian assistants:** Ross found malaria parasites in the stomach wall of a mosquito who had fed on a patient. In Kolkata in 1898 he traced the full journey in birds. Assistants including Mohammed Bux and Kishori Mohan Bandyopadhyay caught, reared and dissected the mosquitoes, and patients such as Husein Khan agreed to be bitten. Ross alone received the Nobel Prize in 1902.
-- **Giovanni Battista Grassi and his team in Italy, in 1898:** Grassi showed that only Anopheles mosquitoes carry human malaria, and followed the parasite's full cycle in people. He and Ross quarrelled bitterly over who deserved the credit. Historians now say both pieces were needed.
-### Each germ has its own routes, so the right protection depends on the germ · *defined*
+- **Ronald Ross, working in Secunderabad in 1897, with Indian assistants:** Ross found malaria parasites in the stomach wall of a mosquito who had fed on a patient. In Kolkata in 1898 he traced the full journey in birds. Indian assistants, including Mohammed Bux, helped to catch, rear and dissect the mosquitoes. By some accounts Kishori Mohan Bandyopadhyay also worked with him. Patients such as Husein Khan agreed to be bitten. Ross alone received the Nobel Prize in 1902.
+- **Giovanni Battista Grassi and his team in Italy, in 1898:** Grassi showed that only Anopheles mosquitoes carry human malaria. He also followed the parasite through its whole cycle in people. He and Ross quarrelled bitterly over the credit. Historians now say both of them were needed.
+### Germs differ in the routes they use, so the right protection depends on the germ · *defined*
 **Definition:** A germ can spread only by the routes that suit the way the germ lives. Protection works when it blocks the route that this germ really uses.
 
-Malaria parasites live in blood and in mosquitoes. You cannot catch malaria by sitting beside a patient, hugging them or sharing their plate. Cholera bacteria live in the gut and in water. A mask does nothing against them, and clean water does everything. A cold virus lives in the nose. A mosquito net will not stop a cold. So before choosing a protection, health workers first ask which route the germ takes. Knowing the route also removes needless fear. Many illnesses that people once feared to go near are hard or impossible to catch by ordinary touch.
+Malaria parasites live in blood and in mosquitoes. You cannot catch malaria by sitting beside a patient, hugging them or sharing their plate. Cholera bacteria live in the gut and in water. A mask does nothing against them, and clean water does everything. A cold virus lives in the nose. A mosquito net will not stop a cold. So before choosing a protection, health workers first ask which route the germ takes. Knowing the route also removes needless fear. Many illnesses that people once feared to go near are hard or impossible to catch by ordinary touch. Medicines match the germ too. Antibiotics work on bacteria and do nothing against viruses, so a doctor does not give them for a cold or for flu.
 - e.g. HIV does not pass by touch, hugs, shared food, coughs or mosquito bites.
 - e.g. Leprosy bacteria pass only after long, close contact, most people's bodies stop them, and medicines cure the illness.
 - e.g. Tetanus bacteria enter from soil through a deep cut. Tetanus never passes from person to person at all.
@@ -128,15 +128,15 @@ Malaria parasites live in blood and in mosquitoes. You cannot catch malaria by s
 
 When germs get in, they are few. They need time to multiply before the body notices and reacts. For a cold this takes about one to three days. For flu, about two days. For chickenpox, about two weeks. During this quiet time the person feels well, goes to school and plays. With flu, a person can pass viruses on from about a day before the first shiver. With chickenpox, from a day or two before the first spot. Some people carry germs and pass them on without ever feeling ill. So nobody can know for sure that they are not carrying something.
 - e.g. A child spends Saturday at a birthday party feeling fine and wakes on Sunday with flu. Friends from the party may fall ill on Monday or Tuesday.
-- e.g. During COVID-19, many infections came from people who had no signs yet, which is why masks were asked of everyone and not only of people who felt ill.
-- e.g. Polio viruses spread mostly through people who never feel ill, which is one reason every child was given the drops.
+- e.g. During COVID-19, many infections came from people who had no signs yet. That is why masks were asked of everyone, and not only of people who felt ill.
+- e.g. Polio viruses often spread through people who feel well, which is one reason every child was given the drops.
 ### One ill person can lead to many, because the numbers double · *defined*
 **Definition:** If each ill person passes the germs to more than one new person, the number of ill people grows faster and faster. If each passes them to fewer than one, the illness dies away.
 
 Suppose each person with an illness passes the germs to two others. One becomes 2, then 4, then 8, then 16. After ten such steps there are 1,024 new cases from that single person. Now suppose each person passes the germs to only one other. The number stays level. If two ill people pass them to only one person between them, each step is half the size of the last, and the illness fades out. Health workers call this average the reproduction number. Their whole aim is to push the number below one. Nobody needs to stop every germ to end an outbreak.
-- e.g. An old Indian tale tells of a reward of rice on a chessboard: 1 grain on the first square, 2 on the next, 4 on the next. Long before the last square, the kingdom has no rice left.
+- e.g. An old Indian tale tells of rice on a chessboard: 1 grain on the first square, 2 on the next, 4 on the next. Long before the last square, the kingdom has no rice left.
 - e.g. Measles is among the most catching illnesses known. Where nobody is protected, one person may pass measles to about 12 to 18 others.
-- e.g. For seasonal flu, each person passes the viruses to between one and two others on average, so small changes in habits can tip the number below one.
+- e.g. For seasonal flu, each person passes the viruses to between one and two others on average. So small changes in habits can tip the number below one.
 - **Epidemiologists, the scientists who study how illness moves through a population:** The average is a useful guide for a whole town. Vaccines, masks and open windows are judged by how far they pull the average down.
 - **Researchers on 'superspreading', such as Jamie Lloyd-Smith in 2005:** The average hides a great deal. In many outbreaks most ill people pass the germs to nobody, and a few pass them to very many, often in one crowded, closed room. So the place and the moment can matter more than the person.
 ### Break any one link and that chain stops, and several weak barriers add up · *defined*
@@ -160,28 +160,28 @@ In 1847, in a hospital in Vienna, Ignaz Semmelweis asked doctors to wash their h
 **Definition:** A mask is a layer of fine fibres worn over the nose and mouth. The fibres catch drops going out and coming in, and how well a mask works depends on the material and the fit.
 
 Hold a cotton cloth up to the light and you see threads crossing with tiny gaps. A drop that flies at the cloth usually hits a thread and sticks. A mask catches the most when worn by the person who is coughing, because drops are biggest just as they leave the mouth. In the air they shrink as they dry and become harder to catch. A loose mask lets air slip round the edges. The filter of an N95 mask has very fine plastic fibres with an electric charge that pulls small specks onto them. The name means that the filter stops at least 95 out of 100 test specks.
-- e.g. In the plague outbreak of 1910 and 1911 in north-east China, the Malaysian-born doctor Wu Lien-teh designed a thick mask of cotton and gauze and asked doctors, nurses and workers to wear one.
+- e.g. In the plague outbreak of 1910 and 1911 in north-east China, the doctor Wu Lien-teh, born in Penang, designed a thick mask of cotton and gauze. He asked doctors, nurses and workers to wear one.
 - e.g. The charged filter cloth used in N95 masks was developed in the 1990s by Peter Tsai, a scientist born in Taiwan.
 - e.g. A surgeon's mask was first meant to protect the patient's open wound from the surgeon's breath.
 ### How much do masks help a whole town? Scientists still argue · *debated*
 **Definition:** Laboratory tests show that masks filter drops. Trials in real communities have given smaller and less certain results, and scientists disagree about what those trials mean.
 
 A test on a machine is tidy. A town is not. People wear masks loosely, take them off to eat and talk, and reuse them for days. To find the real effect, researchers compare whole groups who are asked to wear masks with groups who are not. Such trials are hard to run and few have been done. Their results range from a modest benefit to no clear benefit. Some scientists read this as weak evidence for masks. Others say the trials tested the advice to wear a mask, and many people in them did not follow the advice. Both groups agree that better trials are needed.
-- e.g. A person with a cough who wears a mask on a crowded bus is in the situation where laboratory evidence is strongest: the filter sits right at the source.
+- e.g. A person with a cough who wears a mask on a crowded bus is where laboratory evidence is strongest. The filter sits right at the source.
 - e.g. Masks have costs too. They hide faces, which makes lip-reading and reading feelings harder, and thrown-away masks become litter.
-- **Jason Abaluck, Mushfiq Mobarak and their team, in a trial across roughly 600 villages in Bangladesh, published in 2021:** Villages given free masks and reminders had about one-tenth fewer cases of COVID-19 with symptoms. Surgical masks showed a clear benefit, and the result for cloth masks was unclear. The benefit was greater among older people.
-- **Tom Jefferson and co-authors of a Cochrane review of trials, in 2023:** Pooling the trials done so far, they found that promoting mask-wearing in the community made little or no measurable difference to how many people caught flu-like illness. They said the evidence was uncertain.
+- **Jason Abaluck, Mushfiq Mobarak and their team, in a trial across six hundred villages in Bangladesh, reported in 2021 and 2022:** Villages given free masks and reminders had about one-tenth fewer cases of COVID-19 with symptoms. Surgical masks showed a clear benefit, and the result for cloth masks was unclear. The benefit was greater among older people.
+- **Tom Jefferson and co-authors of a Cochrane review of trials, in 2023:** They pooled the trials done so far. They found that promoting mask-wearing in the community made little or no measurable difference to flu-like illness. They said the evidence was uncertain.
 - **Karla Soares-Weiser, chief editor of Cochrane, in a statement in 2023:** The review could not show whether masks themselves work, because many people in the trials did not wear them. She said that reading the review as proof that masks do not work is wrong.
 ### Big drops or floating specks? The argument about how far breath carries germs · *debated*
 **Definition:** For many years most health bodies taught that chest germs travel mainly in big drops that fall within a metre or two. Since 2020 many scientists have shown that small floating specks matter much more than was thought.
 
 The answer decides what protects people. If germs ride only in heavy drops, then keeping a metre apart and washing hands are enough. If germs also ride in specks that float, then a closed room is risky even at a distance, and open windows matter. Early in the COVID-19 pandemic, the first view was the official one. Scientists who study particles in air disagreed, and reports of spread in choirs and restaurants supported them. Within about a year, the official advice changed to include floating specks. How much each path matters for each illness is still being measured.
-- e.g. At a choir practice in the USA in March 2020, one person with mild signs sang with about 60 others for two and a half hours, and most of the choir fell ill.
+- e.g. At a choir practice in the USA in March 2020, one person with mild signs sang with about 60 others for two and a half hours. Most of the choir fell ill.
 - e.g. Smoke from an agarbatti shows the idea: a visible stream rises close by, yet the smell reaches every corner of a closed room.
 - **Hospital infection-control experts advising the World Health Organization in early 2020:** Most spread happens close to an ill person, where drops are thickest. Only a few illnesses, such as measles and tuberculosis, had been proved to travel far through the air. They wanted strong proof before changing the advice for every hospital in the world.
 - **Lidia Morawska and Donald Milton, with 239 scientists who signed their open letter in July 2020:** Small specks from breathing and talking can float across a room and stay in the air. Close-range spread can also be by floating specks, which are thickest near the person. They asked for advice on ventilation and crowding.
 - **Linsey Marr, Katie Randall, Jose-Luis Jimenez and the historian Tom Ewing, in 2021:** They traced the usual dividing line between a 'drop' and a floating speck to old studies that had been misread. Specks many times larger than that line can still stay up in the air.
-### Fresh air thins out germs: windows, fans and open space · *defined*
+### Fresh air thins out germs: windows, fans and the outdoors · *defined*
 **Definition:** Ventilation means replacing the air in a room with outside air. The more outside air comes in, the fewer floating germs each breath contains.
 
 Put one drop of ink in a tumbler of water, and the water turns blue. Put one drop in a full bucket, and you can hardly see the colour. Fresh air does to germs what the bucket does to ink. In a closed, crowded room, floating specks build up with every breath. With windows open on two sides, moving air carries them out and brings clean air in. Outdoors, the supply of clean air is almost without limit. In the 1950s William Wells and Richard Riley piped air from a tuberculosis ward to guinea pigs kept on the roof. Some guinea pigs caught tuberculosis from the air alone.
@@ -198,12 +198,13 @@ A vaccine shows the body a harmless part or a weakened form of a germ. The body'
 - **Public health scientists, such as those at the Indian Council of Medical Research and the WHO:** Vaccines have prevented more deaths than almost any other medical tool. Each vaccine is tested on many thousands of people before use and watched afterwards.
 - **Parents and doctors who ask about side effects:** Side effects are real. Most are mild, such as a sore arm or a day of fever. Serious ones are rare, and they do happen. The oral polio drops, in rare cases, caused polio themselves, which is one reason India now also gives an injected polio vaccine. Honest numbers help families decide.
 - **Historians of medicine, such as those who studied India's smallpox campaign:** In the last push against smallpox, some people were vaccinated by force. The disease ended, and the force left distrust that later campaigns had to repair. How to weigh one person's choice against a town's safety is a question of fairness that science alone cannot settle.
+- **Families who choose to delay or skip some vaccines:** Their reasons differ: fear of side effects, a belief or faith, a bad time at a clinic, or a clinic that is far away. Doctors answer that the diseases are the larger risk, and that babies who cannot be vaccinated depend on the people around them. Both sides ask for open talk in which nobody is shamed.
 ### The germ is only part of the story: food, housing and health decide who falls ill · *defined*
 **Definition:** Meeting a germ does not always lead to illness. Whether a person falls ill depends also on the number of germs, the body's condition, and living conditions such as food, crowding and clean water.
 
 In 1892 the German doctor Max von Pettenkofer swallowed a drink full of cholera bacteria to show that germs alone do not cause disease. He had only a mild upset. He was wrong to think the bacteria were harmless, and right that something else matters too. About a quarter of all people are thought to carry tuberculosis bacteria quietly, and most never fall ill. Those who do are more often underfed or living in crowded rooms. In a trial in Jharkhand published in 2023, Anurag Bhargava, Madhavi Bhargava and their team gave extra food to families of tuberculosis patients. New cases in those families fell by about 40 in every 100.
 - e.g. A well-fed, rested body usually clears a cold in a week. The same cold can last longer in a child who is short of food or sleep.
-- e.g. Tuberculosis became rarer in Europe as housing and food improved, well before medicines for tuberculosis existed.
+- e.g. Tuberculosis deaths in Europe fell for many years as housing and food improved, long before medicines for tuberculosis existed.
 - e.g. A few cholera bacteria are usually destroyed by stomach acid. A large number, from badly polluted water, can get through.
 - **Followers of Koch and Pasteur's germ theory:** Without the germ there is no infection, however poor the conditions. Find the germ and block the route.
 - **Rudolf Virchow, a German doctor of the 1800s, and today's social medicine doctors:** Epidemics follow hunger, crowding and poverty. Germs are the spark and living conditions are the dry grass. Medicine must work on both.
@@ -220,7 +221,7 @@ People did not invent hygiene. Ants live in crowded nests where one infection co
 **Definition:** Germs pass between people who cannot see them, often before anyone feels ill. Blaming or shunning an ill person or group does not stop spread, and makes people hide illness.
 
 For centuries people with leprosy, tuberculosis and later HIV were driven away from their families and villages. The fear was understandable, because nobody knew the routes. Now the routes are known, and all three illnesses can be treated. Blame still does harm. A person who expects to be shamed hides a cough and avoids the clinic, so the chain goes on unseen. In 2015 the World Health Organization asked scientists to stop naming new diseases after places, peoples or animals, because such names had brought insult and harm. An illness begins somewhere by chance and could have begun anywhere.
-- e.g. In the early 1900s Mary Mallon, a cook in New York, carried typhoid bacteria without ever feeling ill. She was kept apart on an island for more than 20 years. Other carriers, mostly men, were not held. People still argue about whether she was treated fairly.
+- e.g. In the early 1900s Mary Mallon, a cook in New York, carried typhoid bacteria and felt well. She was kept apart on an island for more than 20 years. Other carriers were not held for so long. People still argue about whether she was treated fairly.
 - e.g. The word 'quarantine' comes from the forty days that ships had to wait off port cities such as Venice in the 1300s CE.
 - e.g. If someone is struggling to breathe or cannot be woken, call 112. Calling for help early is care, and is never a cause for shame.
 - **Health workers on tuberculosis and HIV in India:** People come for testing and finish their medicines when they are met with respect. Kind treatment is a working tool for stopping spread.
@@ -230,18 +231,18 @@ For centuries people with leprosy, tuberculosis and later HIV were driven away f
 
 In cool countries flu peaks in winter. In much of India flu peaks in the monsoon, and in the north there is often a second rise in winter. The viruses are around all year, so something else must change. One idea is that rain and cold push people indoors, close together, with windows shut. Another is that flu viruses last longer in air of certain dampness. A third is that cold, dry air weakens the defences inside the nose. A fourth points to less sunlight and so less vitamin D in the body. Each idea has some evidence. Probably several act together, and the mix may differ between Chennai and Shimla.
 - e.g. Schools reopening after a long holiday are often followed by a rise in colds, whatever the weather.
-- e.g. In 2022 a team in Boston led by Benjamin Bleier reported that cooling nose tissue by a few degrees weakened one of the nose's defences against viruses.
+- e.g. In 2022 Benjamin Bleier and a team in Boston reported that cooling the nose by a few degrees weakened one of its defences against viruses.
 - **Researchers on crowding and school terms:** Seasons change how people gather. More people in closed rooms means more shared air, and that alone can explain much of the pattern.
-- **Jeffrey Shaman and Melvin Kohn, who studied flu and humidity in 2009:** In dry air, flu viruses survive longer and spread more easily between test animals. This fits the winter peak in cool countries. Explaining the monsoon peak in the tropics is harder.
+- **Jeffrey Shaman and Melvin Kohn, who studied flu and humidity in 2009:** Guinea pig experiments had shown that in dry air flu viruses survive longer and spread more easily between animals. Shaman and Kohn linked this to the winter peak in cool countries. Explaining the monsoon peak in the tropics is harder.
 - **Many grandparents and traditional healers across India:** Getting chilled or wet brings on a cold. Most trials have not supported this, but a few small studies suggest that chilling may help a virus already in the nose to take hold.
 
 ## Mostly agreed
-- Clean drinking water and closed drains prevent more deaths from infection than hospitals can cure. *How we know:* Cities that separated drinking water from waste water in the late 1800s and early 1900s saw deaths from cholera and typhoid fall steeply, years before antibiotics existed. The same fall has been recorded wherever piped, treated water has reached.
-- People who live together come to share many of the same harmless microbes. *How we know:* Studies that read the genes of microbes on skin and in the gut find that members of one household, and their dogs, carry more similar microbe communities than strangers do. So the paths that germs use are busy all the time with harmless traffic.
+- Clean drinking water and closed drains prevent more deaths from infection than hospitals can cure. *How we know:* Cities that separated drinking water from waste water in the late 1800s and early 1900s saw deaths from cholera and typhoid fall steeply. This was years before antibiotics existed. The same fall has been recorded wherever piped, treated water has reached.
+- People who live together come to share many of the same harmless microbes. *How we know:* Studies read the genes of microbes on skin and in the gut. They find that members of one household, and their dogs, carry more similar microbe communities than strangers do. So the paths that germs use are busy all the time with harmless traffic.
 - Sunlight kills many germs on surfaces and in clear water. *How we know:* The ultraviolet part of sunlight damages the DNA and RNA of bacteria and viruses. In 1877 Arthur Downes and Thomas Blunt showed that sunlight stopped bacteria growing in test tubes. Clear plastic bottles of water left in strong sun for a day are used in some places as a low-cost way of making water safer.
 
 ## How we found out
-**Ignaz Semmelweis, John Snow, Henry Whitehead, Filippo Pacini, Robert Koch, 1847 to 1883.** For centuries most doctors in Europe and Asia held that epidemics came from miasma, a poison in bad air. The idea fitted what they saw, because illness was commonest in crowded, foul-smelling places. In 1847 in Vienna, Ignaz Semmelweis noticed that mothers died far more often in the ward run by doctors, who came straight from cutting open dead bodies, than in the ward run by midwives. He made doctors wash their hands, and deaths fell. He could not say what the hands carried, and he was ignored. In 1854 cholera struck Soho in London. The doctor John Snow marked each death on a street map, helped by a local clergyman, Henry Whitehead, who knew the families. The marks crowded round one water pump in Broad Street. Workers at a nearby brewery, who drank beer and not pump water, stayed well. The pump handle was removed. Snow still could not show the cause. In 1883 Robert Koch found the cholera bacteria in the water tanks of Kolkata. An Italian, Filippo Pacini, had seen the same bacteria in 1854 and had gone unnoticed.  
+**Ignaz Semmelweis, John Snow, Henry Whitehead, Filippo Pacini, Robert Koch, 1847 to 1884.** For centuries most doctors in Europe and Asia held that epidemics came from miasma, a poison in bad air. The idea fitted what they saw, because illness was commonest in crowded, foul-smelling places. In 1847 in Vienna, Ignaz Semmelweis saw that mothers died far more often in the ward run by doctors than in the ward run by midwives. The doctors came straight from cutting open dead bodies. He made them wash their hands, and deaths fell. He could not say what the hands carried, and he was ignored. In 1854 cholera struck Soho in London. The doctor John Snow marked each death on a street map, helped by a local clergyman, Henry Whitehead, who knew the families. The marks crowded round one water pump in Broad Street. Workers at a nearby brewery, who drank beer and not pump water, are said to have stayed well. The pump handle was removed. Snow still could not show the cause. That year Filippo Pacini in Italy saw the cholera bacteria, but few took notice. In 1883 and 1884 Robert Koch studied cholera in Egypt and then in Kolkata. He found the same bacteria in patients and in the water of a Kolkata tank.  
 *What people believed before:* Epidemics are caused by bad air rising from filth. The idea was believable because disease and bad smells were found in the same places, and cleaning up the smells often did reduce disease.
 
 ## Challenging perspectives
@@ -258,19 +259,19 @@ In cool countries flu peaks in winter. In much of India flu peaks in the monsoon
 ## Roots
 We have followed germs along four routes from one body to the next. Now we ask what those routes tell us about ourselves and the world.
 
-**Deep truth.** In the Spray and Cloth Test, the same squeeze of the bottle left many spots at one hand-span and few at an arm's length. One layer of cloth cut the spots again. The spray never changed. Only the path between the bottle and the paper changed. So whether an illness arrives depends on the path between two people, and both people share that path.  
-*Habit it breaks:* We say 'she has a cold' and 'he gave me his cold', as if an illness were a thing owned by one person and handed over. That way of speaking puts the whole illness inside one body and leads to blame. The test shows that the spreading happens in the space between bodies, which belongs to both.  
-*Evidence:* With the bottle, the coloured water and the squeeze kept the same, the number of spots on the paper usually falls as the distance grows, and falls again with each layer of cloth held in front.
+**Deep truth.** In the Spray and Cloth Test, the same squeeze usually left many spots up close and few at an arm's length. One layer of cloth cut the spots again. The spray never changed. Only the path between the bottle and the paper changed. So whether an illness arrives depends partly on the path between two people, and both people share that path.  
+*Habit it breaks:* We say 'she has a cold' and 'he gave me his cold', as if an illness were a thing owned by one person and handed over. That way of speaking puts the whole illness inside one body and leads to blame. The test shows that spreading happens along the path between bodies, and that path belongs to both.  
+*Evidence:* The bottle, the coloured water and the squeeze stayed the same. The spots on the paper usually fell as the distance grew, and fell again with each layer of cloth in front.
 
-- *who am i:* You are a place that microbes pass through all day, most of them harmless. The air you breathe out is breathed in by others, and theirs by you. So your body has an edge that is open, and what you do at that edge reaches people you will never meet.
+- *who am i:* Your breath goes out and other people's breath comes in, so what is in your body keeps changing with the people and places around you. Most of what passes through you is harmless. What you do with your hands, your cough and your window reaches people you will never meet.
 - *what is life:* No living being lives sealed off. A cold virus needs noses, a malaria parasite needs both a mosquito and a person, and an ant needs nestmates to groom her. Life is carried on between bodies as well as inside them.
-- *what is this world:* Air, water, hands and insects join every body to every other. The same joins carry illness and carry the harmless microbes that help us. The world is one shared space, and health is a condition of that whole space.
+- *what is this world:* Air, water, hands and insects join every body to every other. The same joins carry illness and carry the harmless microbes that help us. The world is one shared place, and health is a condition of that whole space.
 
 A germ shows us a path that was always there. Before the cold came, you were already sharing air with your class and water with your town. The illness only made the sharing visible. People who learnt to stop epidemics did so by caring for the shared things: the water, the air, the hands. Consciousness is the ground from which all these bodies arise, and what joins them is as real as the bodies. Many doctors would stop at the plain facts of routes and germs, and their view is given below.
 
 - **Thiruvalluvar, in the Tirukkural, the chapter on medicine:** The healer should first study the illness, then find its cause, then find the way to end the cause, and only then act. (This is the method the lesson follows. John Snow and Sambhu Nath De did not fight the illness blindly. They looked for the cause and the route, and the cure followed from that.)
 - **Umasvati, in the Tattvartha Sutra, a Jain text:** Living beings exist by supporting one another. No life stands alone. (The routes of infection are the same routes by which beings give each other air, food, water and care. The science shows the joins. The teaching says the joins are what life is made of.)
-- **Thich Nhat Hanh, a Vietnamese Zen teacher of the 20th century, on 'interbeing':** Look deeply at any one thing and you find everything else in it. A sheet of paper holds the cloud, the rain, the tree and the logger. (Kayal's cold held a wedding, a bus and a creche. The teaching is about all things and the lesson is about one virus, but the shape is the same: one thing traced back leads to everything around it.)
+- **Thich Nhat Hanh, a Vietnamese Zen teacher of the 20th century, on 'interbeing':** Look deeply at any one thing and you find everything else in it. A sheet of paper holds the cloud, the rain, the tree and the logger. (Kayal's cold held a wedding, a bus and a creche. The teaching is about all things and the lesson is about one virus. The shape is the same: one thing traced back leads to everything around it.)
 - Science (settled): People who share a home share many of the same microbes on their skin and in their guts, and exchange them with every touch and breath.
 - Science (settled): When enough members of a community are protected against a germ, the unprotected members are safer too. One person's protection is partly made of other people's.
 - Other view, Many doctors and biologists who follow strict germ theory: An infection is a physical event inside one body: particular germs multiplying in particular cells. The path is only how they got there. Speaking of illness as something shared may comfort people, but the treatment must still be given to one patient at a time.
@@ -337,7 +338,7 @@ Kayal looked for a long time. 'No.'
 
 'No. He only started sneezing on Monday.'
 
-'And yet the viruses could already leave him on Sunday. Everyone in your pattern passed them on before they knew. Nobody gave. Everybody carried.'
+'And yet the viruses could already leave him on Sunday. Many in your pattern passed them on before they knew. Nobody gave. Everybody carried.'
 
 Paatti set a tumbler of hot rasam in front of Kayal. 'So my rain is innocent?'
 
@@ -374,7 +375,7 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
 
 ## Games
 ### g1 · Stop the Spread: a team game against a made-up germ (25 min)
-- **rules:** The town has 30 people. You are all on one team against an imagined germ. This germ can use all four routes. Real germs usually use only one or two.; Write 2 new cases and a total of 2 on the tally sheet. Each player holds 3 Barrier cards.; Each day, turn over one Day card and read it aloud. It names a route and a spread number.; The team may play up to 2 Barrier cards that day. A card that names the route cuts the spread number by 1. The number cannot go below 0.; If you want to play a card that does not name the route, argue why it would still help. If every player agrees, it counts, and the card is used up.; Work out the new cases: yesterday's new cases times today's spread number. Write them down and add them to the total.; Put used Barrier cards in a used pile. Each player draws back up to 3 cards. If the Barrier pile is empty, shuffle the used pile and carry on.; If the new cases are 0, the outbreak has stopped and the team wins at once. If the total reaches 30, the germ has reached the whole town and the germ wins.; If you finish Day 5 with a total under 30, the team wins.; To make the game harder, start with 4 new cases. To make it easier, let the team play 3 Barrier cards a day.
+- **rules:** The town has 30 people. You are all on one team against an imagined germ. This germ can use all four routes. Real germs usually use only one or two.; Write 2 new cases and a total of 2 on the tally sheet. Each player holds 3 Barrier cards.; Each day, turn over one Day card and read it aloud. It names a route and a spread number.; The team may play up to 2 Barrier cards that day. A card that names the route cuts the spread number by 1. The number cannot go below 0. To cut a spread number of 1 down to 0 the team needs two cards that name the route, because no single habit is perfect. With only one fitting card, a spread number of 1 stays at 1.; If you want to play a card that does not name the route, argue why it would still help. If every player agrees, it counts, and the card is used up.; Work out the new cases: yesterday's new cases times today's spread number. Write them down and add them to the total.; Put used Barrier cards in a used pile. Each player draws back up to 3 cards. If the Barrier pile is empty, shuffle the used pile and carry on.; If the new cases are 0, the outbreak has stopped and the team wins at once. If the total reaches 30, the germ has reached the whole town and the germ wins.; If you finish Day 5 with a total under 30, the team wins.; To make the game harder, start with 4 new cases. To make it easier, let the team play 3 Barrier cards a day.
 - **Printable cards: 12 Day cards (the spread number is how many new people each new case would reach):** Day card. A crowded school bus with every window shut. Route: air. Spread number 3.; Day card. A wedding hall with a long meal and one shared water jug. Route: food. Spread number 2.; Day card. A rainy evening with uncovered water pots and many mosquitoes. Route: mosquito. Spread number 2.; Day card. A classroom with windows open on two sides. Route: air. Spread number 1.; Day card. Cut fruit on a market stall, uncovered in the sun. Route: food. Spread number 2.; Day card. A lift button pressed by many hands. Route: touch. Spread number 2.; Day card. A flooded lane where tank water has mixed with drain water. Route: water. Spread number 3.; Day card. A train compartment with closed windows and a long journey. Route: air. Spread number 3.; Day card. A tap handle at a bus stop. Route: touch. Spread number 1.; Day card. An open-air temple festival with a big crowd. Route: air. Spread number 1.; Day card. A village well after a flood. Route: water. Spread number 2.; Day card. Dusk beside a pond near a school. Route: mosquito. Spread number 2.
 - **Printable cards: 24 Barrier cards (each cuts the spread number by 1 on the routes it names):** Barrier card. Everyone wears a mask. Works on: air.; Barrier card. Everyone wears a mask. Works on: air.; Barrier card. Everyone wears a mask. Works on: air.; Barrier card. Open windows on two sides. Works on: air.; Barrier card. Open windows on two sides. Works on: air.; Barrier card. Open windows on two sides. Works on: air.; Barrier card. Cough or sneeze into your elbow. Works on: air.; Barrier card. Cough or sneeze into your elbow. Works on: air.; Barrier card. Wash hands with soap and water. Works on: touch and food.; Barrier card. Wash hands with soap and water. Works on: touch and food.; Barrier card. Wash hands with soap and water. Works on: touch and food.; Barrier card. Wash hands with soap and water. Works on: touch and food.; Barrier card. Cover the food and eat it hot. Works on: food.; Barrier card. Cover the food and eat it hot. Works on: food.; Barrier card. Boil or treat the water, and store it covered. Works on: water.; Barrier card. Boil or treat the water, and store it covered. Works on: water.; Barrier card. Boil or treat the water, and store it covered. Works on: water.; Barrier card. Boil or treat the water, and store it covered. Works on: water.; Barrier card. Net, screen or empty the standing water. Works on: mosquito.; Barrier card. Net, screen or empty the standing water. Works on: mosquito.; Barrier card. Net, screen or empty the standing water. Works on: mosquito.; Barrier card. Stay home and rest while ill. Works on: every route.; Barrier card. Stay home and rest while ill. Works on: every route.; Barrier card. Stay home and rest while ill. Works on: every route.
 - **Printable score sheet: Tally sheet, to copy by hand: one row for the start and five rows for Days 1 to 5:** Start. New cases: 2. Total: 2.; Day 1. Spread number after barriers, new cases (yesterday's new cases times the spread number), total.; Day 2. Spread number after barriers, new cases, total.; Day 3. Spread number after barriers, new cases, total.; Day 4. Spread number after barriers, new cases, total.; Day 5. Spread number after barriers, new cases, total.
@@ -400,11 +401,11 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
 - **question:** If we spray coloured water at paper, do fewer drops land when the paper is farther away? Do fewer land with cloth in front?
 - **predict:** Before you spray, guess. Will the number of spots go down as the paper moves farther away? Will cloth cut the spots? Say why you think so.
 - **fair test:** The same bottle, the same water, the same firm squeeze and the same height and aim stay the same. The paper is the same size each time and a fresh sheet is used for each spray. For the distance test only the distance changes. For the cloth test only the number of layers changes. Each test is done three times, because one spray can be a fluke.
-- **safety:** Spray only coloured water, away from faces, eyes and screens. Wipe up wet floor at once, because it is slippery.
+- **safety:** Spray only coloured water, away from faces, eyes and screens. Use a bottle that has never held a cleaning product, and do not taste the water. Wipe up wet floor at once, because it is slippery.
 - **record:** Fill in the table for the distance test and the cloth test. For each row circle the middle value of the three. Then write one sentence each for what you think, what you saw and why.
 - **results table:** Test | Spray 1 (spots) | Spray 2 (spots) | Spray 3 (spots) | Middle value
 - **e1s1 (5 min)**  
-  *Parent does:* Colour the water. Add a few drops of food colour, or a pinch of kumkum or turmeric, to the water in the bottle. Spray once onto scrap paper to check that coloured spots show up. If the bottle will not spray, use an old toothbrush. Dip it in coloured water and flick the bristles with your thumb towards the paper.  
+  *Parent does:* Colour the water. Add a few drops of food colour, or a pinch of turmeric, to the water in the bottle. Spray once onto scrap paper to check that coloured spots show up. If the bottle will not spray, use an old toothbrush. Dip it in coloured water and flick the bristles with your thumb towards the paper.  
   *Parent says:* We are using coloured water so that we can see where the drops go. Why do you think we need to see them?  
   *Child mode:* Colour the water. Do one test spray on scrap paper. Check that spots show.
   - Note: Coloured water is only a model. It holds no germs. If spots are too faint to see on newspaper, use plain white paper or add more colour.
@@ -440,11 +441,11 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
 - **question:** If one hand carries a harmless coloured paste, how far does it travel by touch? Do water alone and soap take off the same amount?
 - **predict:** Guess how many things will carry colour after one handshake. Then guess whether water alone or soap and water will take off more. Say why.
 - **fair test:** Each hand gets the same small dab of paste. We wash for the set time with the same amount of water. We try water alone and soap on each hand. In the second round we swap hands, so that one hand has no unfair advantage. We look at the paper prints in the same light.
-- **safety:** The paste is made of kitchen things. Keep it away from eyes. Do not taste it.
+- **safety:** The paste is made of kitchen things. Keep it away from eyes and do not taste it. Turmeric stains cloth and skin yellow for a day, so wear old clothes.
 - **record:** Write who carried colour in the touch chain and which things carried colour. Fill in the table with how dark each paper print is: none, faint, clear or strong. Then write what you think, what you saw and why.
 - **results table:** Round | Left hand wash | Right hand wash | Print from left | Print from right
 - **e2s1 (5 min)**  
-  *Parent does:* Mix a pinch of kumkum or turmeric, a pinch of atta and 2 drops of cooking oil into a smooth paste. Make enough for four small dabs, each about the size of a pea.  
+  *Parent does:* Mix a pinch of turmeric, a pinch of atta and 2 drops of cooking oil into a smooth paste. Make enough for four small dabs, each about the size of a pea.  
   *Parent says:* This paste stands in for germs on a hand. The paste is harmless and is not a germ. Why would we want something we can see?  
   *Child mode:* Mix a paste. Make four small dabs.
   - Note: If the paste is too dry it will not stick, so add one more drop of oil. If it is too wet, add a pinch of atta.
@@ -453,18 +454,18 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
   *Parent says:* Where do you think the colour will show up? Who else could the colour reach?  
   *Child mode:* A shakes hands with B. B touches the plate. C lifts the plate. Look for colour.
   - Ask: Which hands and objects carry colour now? (good: A, B, the plate and C, if C touched the coloured spot.; The colour moved along the touch chain, getting fainter at each step.)
-  - Note: The colour is usually fainter on each later link. If nothing shows on C, press harder or use a little more paste. Wash all hands before the next step.
+  - Note: The colour is usually fainter on each later link. If nothing shows on C, press harder or use a little more paste. Wash all hands before the next step. If only two of you are at home, the child is A, the grown-up is B, and the child's other, clean hand is C.
 - **e2s3 (12 min)**  
-  *Parent does:* Round 1. Put a dab on each palm of the child, left and right. Wash the left hand with water alone from the mug for 5 seconds. Wash the right hand with soap for 20 seconds, then rinse. Dry both. Press each palm on its own white paper and label them. Round 2. Dab both hands again and swap: soap on the left and water alone on the right. Make two more prints.  
-  *Parent says:* Soap rubs and lifts the grease that the paste is stuck in. Which print do you think will be lighter? Why?  
+  *Parent does:* Round 1. Put a dab on each palm of the child, left and right. Wash the left hand with water alone for 20 seconds, then wash the right hand with soap for 20 seconds and rinse. Use about half a mug of clean water for each hand. Dry both. Press each palm on its own white paper and label them. Round 2. Dab both hands again and swap: soap on the left and water alone on the right. Make two more prints.  
+  *Parent says:* Which print do you think will be lighter? Why do you think so?  
   *Child mode:* Round 1: water alone on the left, soap on the right. Round 2: swap. Press each palm on paper.
   - Ask: Why do we swap hands in round 2? (good: So that one hand has no unfair advantage.; One hand might be oilier or rougher than the other.)
   - Note: Count 20 seconds together slowly, or hum a short song twice. Usually the soap prints are fainter, but skin, oil and the amount of rubbing change what you see. If every print is very faint, use a bigger dab.
 - **e2s4 (5 min)**  
   *Parent does:* Lay the four prints side by side. Write 'none', 'faint', 'clear' or 'strong' for each in the table. Then write what you think, what you saw and why.  
-  *Parent says:* What did soap do that water alone did not? What does this test not tell us about real germs?  
+  *Parent says:* What did soap do that water alone did not? Soap lifts the oil that the paste is stuck in. What does this test not tell us about real germs?  
   *Child mode:* Compare the four prints. Write what you think, what you saw and why.
-  - Note: The test shows that touch carries things and that rubbing with soap usually takes more off than water alone. It cannot show what happens to real germs, which are far too small to see. Scientists in studies of households found that soap at key moments cuts illness, and nobody has yet tested ash properly.
+  - Note: The test shows that touch carries things and that rubbing with soap usually takes more off than water alone. It cannot show what happens to real germs, which are far too small to see. Scientists in studies of households found that soap at key moments cuts illness, and there is too little good evidence yet on ash.
   - Think: What is the same about this paste and a real germ, and what is different?
 
 ## Activities
@@ -483,7 +484,7 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
   - Ask: Which link does a mask cut? (good: The way out when the ill person wears it, and the way in when the other person does.; It cuts both ends, depending on who wears it.)
   - Think: Can you find a chain where no single protection cuts all three links?
 ### a2 · Fold the paper: doubling, again and again (15 min)
-- **record:** Make a table of folds and layers. Then write what each number stands for if each ill person passes the germ to one other person.
+- **record:** Make a table of folds and layers. Then write what each number stands for if each ill person passes the germs to two other people.
 - **a2s1 (8 min)**  
   *Parent does:* Fold the newspaper in half. Count the layers (2). Fold again (4 layers). Keep folding and writing the number of layers each time, until you cannot fold any more. Write the table.  
   *Parent says:* Before you fold, guess how many times you can fold it. Then try it.  
@@ -544,7 +545,7 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
   *Parent does:* Sit in a place where you can see the eight things. For 15 minutes tally every touch by anyone, with one stroke for each touch. Do not say who touched.  
   *Parent says:* Count touches only. We are mapping the things, not the people. What do you notice so far?  
   *Child mode:* Sit quietly. Make a tally stroke each time any hand touches one of your eight things.
-  - Note: If you miss a day, do that tally the next day and write 'late'. If you miss two, do three tallies in all and say so on your chart.
+  - Note: If you miss a day, do that tally the next day and write 'late'. If you miss two, do three tallies in all and say so on your chart. If few touches happen in 15 minutes, choose a busier place, such as a shared stairwell or a school corridor.
   - Wait: Next day, in the morning
 - **p1s3 (15 min)**  
   *Parent does:* Tally for 15 minutes in the morning. Use the same table.  
@@ -566,6 +567,7 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
 ## Challenges
 ### ch1 · Wash without a tap: design a handwashing station (35 min)
 - **problem:** Design a handwashing station for a place with no running tap. It should give about a mugful of water for each wash, keep the soap clean and catch the dirty water in a bucket. A six-year-old must be able to use it. There is more than one good answer.
+- **safety:** A grown-up makes the hole with a nail or a pin and holds the bottle steady. Wipe up spilt water at once, because a wet floor is slippery.
 - **your turn:** Design your own handwashing station and test it. What did you change to make it better? Who might still find it hard to use, and what could you do?
 - **constraints:** Use things from home: a plastic bottle or can, string, a bucket, a mug and a bar of soap.; Each wash uses no more than about two mugfuls of water. Measure this with a mug you fill from the jug.; The station can be used without touching a tap or a lid with dirty hands.; The dirty water goes into a bucket and not onto the floor.; Test it with three different people, and write what each said.
 - **general:** A helper pours water from a mug into the washer's hands, with soap on a string beside the bucket.; A bottle with a small hole near the cap, held over a bucket, trickles water onto the hands.; A bucket with a tap that is opened by a foot lever.
@@ -601,7 +603,7 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
 3. (truefalse) Skin with no cut is a good wall against germs.  
    **Answer:** True. *Why:* True. Unbroken skin is a very good wall. Germs mostly get in through the openings of the body, such as the nose, mouth and eyes, or through a cut.
 4. (sort) Sort each event by the link of the chain it belongs to.  
-   **Answer:** a sneeze leaves the nose → Way out; a drop floats across a room → Path across; a breath takes germs in through the nose → Way in; a wet hand touches a jug lid → Path across; a finger rubs an eye → Way in; a cough leaves the mouth → Way out. *Why:* A germ must leave one body, cross the space between, and enter another. Each event is one of those three jobs.
+   **Answer:** a sneeze leaves the nose → Way out; a drop floats across a room → Path across; a breath takes germs in through the nose → Way in; a wet hand touches a jug lid → Path across; a finger rubs an eye → Way in; a cough leaves the mouth → Way out. *Why:* A germ must leave one body, cross the gap between, and enter another. Each event is one of those three jobs.
 5. (mcq) Which protection blocks the way in?  
    Options: Coughing into your elbow / Opening a window / Keeping fingers away from your eyes, nose and mouth  
    **Answer:** Keeping fingers away from your eyes, nose and mouth. *Why:* Fingers carry germs to the openings of the body. Coughing into an elbow cuts the way out, and an open window thins germs on the path.
@@ -629,9 +631,9 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
 15. (perspective) Washing hands with soap: two views.  
    **Answer:** Answers vary. A strong answer says that advice helps only where there is water and soap, so both views hold.. *Why:* Both views are fair. Washing is a matter of habit and of pipes and money.
 ### Growth, evidence and fair tests (stretch) (stretch, 15 questions)
-1. (mcq) Each ill person passes the germs to 3 others, starting from one. How many are newly ill in round 3?  
-   Options: 9 / 18 / 27  
-   **Answer:** 27. *Why:* Round 1 is 3, round 2 is 9 and round 3 is 27, because each round is 3 times the one before.
+1. (mcq) Each ill person passes the germs to 4 others, starting from one. How many are newly ill in round 3?  
+   Options: 12 / 16 / 64  
+   **Answer:** 64. *Why:* Round 1 is 4, round 2 is 16 and round 3 is 64, because each round is 4 times the one before.
 2. (count) Each ill person passes the germs to 2 others. Starting from 1 person, how many have been ill by round 4?  
    **Answer:** 31. *Why:* The rounds give 1, 2, 4, 8 and 16 people. 1 + 2 + 4 + 8 + 16 = 31.
 3. (truefalse) Ten ill people pass the germs to 9 new people between them. The illness will fade.  
@@ -691,8 +693,8 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
    **Answer:** You can see the ants brushing spores off a nestmate. You cannot know what the ant senses or wants. A nurse can tell us what she intends.. *Why:* Scientists disagree about words such as caring. Observing what an animal does is different from knowing what they feel.
 12. (draw) Draw the slices-of-cheese picture for dengue. Make three slices, label each with a protection, and show a hole in each.  
    **Answer:** Three slices: empty standing water, a net or screen, long sleeves at dusk and dawn. A hole in each: a missed pot, a torn net, a gap on the wrist. An arrow passes only where holes line up.. *Why:* One protection has gaps. Several together stop most germs, because the holes rarely line up.
-13. (truefalse) Fewer spots behind cloth in the spray test proves that masks stop illness in towns.  
-   **Answer:** False. *Why:* False. The test shows cloth catches drops of coloured water. Whether masks cut illness in towns needs trials with real people.
+13. (truefalse) A town hands out soap, and the next month fewer children have a stomach illness. Does this prove the soap did it?  
+   **Answer:** False. *Why:* False. Other things may have changed at the same time, such as the season or the water supply. A trial that compares households with soap and households without it gives better evidence.
 14. (count) Each ill child passes a cold to 2 others. Round 0 has 1 child. In which round does the total pass 40?  
    **Answer:** 5. *Why:* The totals are 1, 3, 7, 15 and 31, then 63 in round 5. So round 5 is the first to pass 40, if there were enough children.
 15. (mcq) Two children meet the same germ. One falls very ill and the other has no signs. Which could explain it?  
@@ -710,7 +712,7 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
    **Answer:** The food or water served at the feast. *Why:* Many people ill at once after one meal points to something shared, food or water. If you chose air, think about which illnesses are passed through the gut.
 2. (mcq) A person with malaria sits beside you on a bench and shares a bag of snacks. Can you catch malaria this way?  
    Options: Yes, by breathing the same air / Yes, by touching the same bag / No, malaria needs a mosquito to carry the parasite  
-   **Answer:** No, malaria needs a mosquito to carry the parasite. *Why:* The malaria parasite lives in blood and in mosquitoes and does not pass by air or touch. Each germ has its own routes.
+   **Answer:** No, malaria needs a mosquito to carry the parasite. *Why:* The malaria parasite lives in blood and in mosquitoes and does not pass by air or touch. Germs differ in the routes that suit them.
 3. (mcq) Cold viruses land on a door handle. A hand touches it, then rubs an eye. Which is the way in?  
    Options: The eye / A cough / The door handle  
    **Answer:** The eye. *Why:* The handle and the hand are the path across. The eye is where the viruses enter the next body.
@@ -733,7 +735,7 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
    Options: A passenger sitting far away / The passenger who coughs / The driver  
    **Answer:** The passenger who coughs. *Why:* Drops are biggest and thickest just as they leave a mouth, so a mask at the source catches the most.
 10. (mcq) Which idea explains why open windows lower the chance of breathing in germs?  
-   Options: Moving outside air thins the floating germs / Open windows stop germs from leaving the body / Windows make a room warm, and warmth kills all germs  
+   Options: Moving outside air thins the floating germs / Open windows stop germs from leaving the body / Open windows trap germs inside the room  
    **Answer:** Moving outside air thins the floating germs. *Why:* The same amount of germs spread through more air means fewer in each breath, as one drop of colour spreads through a bucket.
 11. (mcq) Which plan fairly tests whether two layers of cloth stop more drops than one?  
    Options: Test one layer close up and two layers far away / Use a different bottle for each layer count / Change only the layers. Keep bottle, squeeze and distance the same  
@@ -747,6 +749,9 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
 14. (mcq) A friend says of Anil, who is away ill: 'He gave us the cold. It is his fault.' Which reply is best?  
    Options: Germs pass before anyone feels ill, so nobody is at fault / He should have stayed home from the start / Colds come only to children who are not careful  
    **Answer:** Germs pass before anyone feels ill, so nobody is at fault. *Why:* Nobody can know they carry germs before signs show. Blame makes people hide illness, and that helps spread.
+15. (mcq) Before lunch, Zara washes her hands with soap. Which link of the chain does this cut?  
+   Options: The way out of the body / The path across, from hands to food / The way in through skin with no cut  
+   **Answer:** The path across, from hands to food. *Why:* Hands carry germs to food and to the mouth, so soap cuts the path across. If you chose the way in, remember that skin with no cut is a good wall.
 
 ## Applications
 - Piped water in a town is treated with chlorine, a chemical that kills many germs, and tested at taps. Ask which department supplies your water and how often it is checked.
@@ -765,8 +770,8 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
 - At the next vaccination poster you see, read where and when the clinic is open. Notice who the poster is meant for.
 
 ## Open questions
-- **Why do a few people pass germs to very many others while most pass them to nobody?** Outbreak records show the pattern clearly. Whether the cause lies mainly in the person's body, the number of germs they carry, their voice and breathing, or simply the room they were in is not settled, and probably differs between illnesses.
-- **How many germs must enter a body to start an illness?** For most germs this number has not been measured in people, because deliberately infecting volunteers is rarely allowed. Estimates come from animals and from a few careful human studies, and they vary widely from one germ to another.
+- **Why do a few people pass germs to very many others while most pass them to nobody?** Outbreak records show the pattern clearly. The cause may lie in the person's body, the number of germs they carry, their voice and breathing, or the room they were in. This is not settled, and it probably differs between illnesses.
+- **How many germs must enter a body to start an illness?** For most germs, nobody has measured this number in people. Infecting volunteers on purpose is rarely allowed. Estimates come from animals and a few careful human studies. They vary a lot from one germ to another.
 - **Why do colds and flu rise and fall with the seasons, and at different seasons in different places?** Crowding indoors, the dampness of the air, sunlight and the nose's own defences all have some evidence. No single explanation fits both the winter peak of cool countries and the monsoon peak of much of India.
 - **How much do masks reduce illness when a whole community is asked to wear them?** Laboratory results are clear and community trials are few, hard to run and mixed in their findings. Scientists disagree about how to weigh the two kinds of evidence.
 - **Where will the next new infectious disease come from?** Many new human infections have come from germs of other animals. Scientists can name risky situations, such as crowded animal markets and cleared forests, but cannot predict which germ will cross, where or when.
@@ -780,14 +785,14 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
 - Why is coughing into your elbow like a good wicketkeeper? *Because it catches everything before it reaches the boundary.*
 - What did the open window say to the stuffy classroom? *'Let me in. I will clear the air between us!'*
 - Why was the handwashing song so popular? *It was twenty seconds of fame.*
-- What did one tap say to the other tap? *'You look a bit run-down.'*
+- What did the germ say when the soap arrived? *'Things are getting out of hand!'*
 - What did the chessboard say to the rice? *'Please stop doubling. I only have 64 squares!'*
 - Why did the door handle feel so popular? *Everyone wanted to shake it.*
 - Why was the old pump handle calm when John Snow took it away? *It was tired of being pushed around.*
 - What did the soap say to the dirty hands? *'Let us rub along together.'*
 
 ## Connected maths
-- A child brings a cold to a class. In each round every ill child passes the cold to 2 others. Starting with 1 ill child, how many are newly ill in round 5? How many have been ill in all by then? **32 newly ill in round 5, and 63 ill in all.**. The new cases in each round are 2, 4, 8, 16, 32. The total is 1 + 2 + 4 + 8 + 16 + 32 = 63. Each total is one less than the next new count doubled: 64 minus 1. (queues `math.patterns.number-patterns.L4`)
+- A child brings a cold to a class. In each round every ill child passes the cold to 2 others. Starting with 1 ill child, how many are newly ill in round 5? How many have been ill in all by then? **32 newly ill in round 5, and 63 ill in all.**. The new cases in each round are 2, 4, 8, 16, 32. The total is 1 + 2 + 4 + 8 + 16 + 32 = 63. The total is always one less than double the latest round: 2 × 32 − 1 = 63. (queues `math.patterns.number-patterns.L4`)
 - In town A each ill person passes the cold to 1.5 others on average. In town B it is 0.8 others. Start with 1 case in each town. About how many new cases are there in round 4 in each? **Town A about 5 new cases. Town B about 0.4, which is less than one, so the illness is fading.**. Town A: 1.5 × 1.5 × 1.5 × 1.5 is about 5. Town B: 0.8 × 0.8 × 0.8 × 0.8 is about 0.41. Below 1 each round shrinks, so the illness dies out. (queues `math.patterns.number-patterns.L4`)
 - A school nurse counts new cases on Monday to Friday: 2, 3, 5, 8, 12. Does the number double each day? Find how many times bigger each day is than the day before, and guess Saturday if nothing changes. **It grows about 1.5 to 1.7 times each day, not exactly double. Saturday is about 18.**. 3 ÷ 2 = 1.5, 5 ÷ 3 is about 1.7, 8 ÷ 5 = 1.6 and 12 ÷ 8 = 1.5. 12 × 1.5 = 18. The guess assumes the same rate, which can change when people act. (queues `math.data.line-graphs.L4`)
 
@@ -798,7 +803,7 @@ Clean, Strong and Happy (sci.health.L4): Topic-level song
 
 ## Things to buy
 - [A small spray bottle of 100 to 200 millilitres, that has never held a cleaning chemical](https://www.amazon.in/s?k=small+spray+bottle+empty) (tool): For the Spray and Cloth Test. A new one costs about Rs 30 to 100 at a stationery or general shop. Used in e1. Instead, dip an old toothbrush in coloured water and flick the bristles with your thumb.
-- [Food colour, one small bottle](https://www.amazon.in/s?k=food+colour+liquid) (material): To colour the water so that spots show. About Rs 20 to 50 at a grocery or baker's supply shop. Used in e1, a3. Use a pinch of kumkum or turmeric in the water, or a few drops of strong tea.
+- [Food colour, one small bottle](https://www.amazon.in/s?k=food+colour+liquid) (material): To colour the water so that spots show. About Rs 20 to 50 at a grocery or baker's supply shop. Used in e1, a3. Use a pinch of turmeric in the water, or a few drops of strong tea.
 - [A measuring jug marked in millilitres](https://www.amazon.in/s?k=measuring+jug+plastic) (tool): To measure the water the handwashing stations use. About Rs 60 to 150. Used in ch1. Mark a clear plastic bottle every 100 millilitres, using a small cup of known size.
 - [Masking tape or a roll of paper tape](https://www.amazon.in/s?k=masking+tape) (material): To mark distances on the floor and hold paper on a board. About Rs 30 to 60. Used in e1. Use chalk or place a chappal at each mark.
 - [Printing: 4 pages for the game cards and tally sheet, and up to 6 pages for the worksheets]() (printing): The game needs its cards cut out. At a print shop this costs about Rs 2 to 5 a page. Used in g1, ws-core, ws-stretch, ws-challenge. Copy the cards by hand onto 36 small pieces of card or paper, and write the worksheets on notebook paper.

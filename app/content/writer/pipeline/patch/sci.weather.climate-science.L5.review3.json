@@ -1,0 +1,10 @@
+{
+ "unit": "sci.weather.climate-science.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.explanation",
+   "value": "They said gas from a poor farmer's paddy is not like gas from a rich person's second car. They called the first survival emissions and the second luxury emissions. They asked that every person have an equal share of the air."
+  }
+ ]
+}

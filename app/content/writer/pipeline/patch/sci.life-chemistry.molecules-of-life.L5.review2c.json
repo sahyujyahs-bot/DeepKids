@@ -1,0 +1,77 @@
+{
+ "unit": "sci.life-chemistry.molecules-of-life.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "In a bacterium such as E. coli, about 7 parts in every 10 are water. More than half of what is left is protein."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "In 1929, Karl Lohmann in Germany found ATP in muscle. At the same time, Cyrus Fiske and Yellapragada Subbarow found it in the United States. Subbarow was born in Bhimavaram, in today's Andhra Pradesh."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "The DNA in one human cell holds about 600 crore pairs of letters, in two copies of the instructions. Stretched out, the chains would be about 2 metres long."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.definition",
+   "value": "The four families of large molecules in all living beings are carbohydrates, lipids, proteins and nucleic acids. Add water and a few minerals, such as salt and calcium, and you have almost all of any living body."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Some brain diseases of sheep, cattle and people spread by material that stayed infectious after treatments that destroy DNA and RNA. Prusiner showed that the cause is a misfolded protein, which he named a prion. A prion makes normal copies of the same protein misfold too."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the 1800s, most chemists believed that the substances of living bodies could be made only by a 'vital force' inside living things. It was a fair belief: nobody had ever made one in a flask. In 1828 Friedrich Wöhler in Germany made urea, a substance found in urine, from a mineral salt. Others followed, and the belief slowly faded. In 1827 William Prout in England sorted foods into three classes: sugary, oily and albuminous. These became carbohydrates, lipids and proteins. In 1869 Friedrich Miescher, working in Germany with pus from hospital bandages, found a new substance rich in phosphorus in the centres of cells. He named the new substance nuclein. This was the fourth family. For decades most scientists thought nuclein too plain to matter and expected proteins to carry inheritance. In 1944 Oswald Avery's team showed that DNA does. In the 1950s, X-rays let people see the shapes of these molecules. Dorothy Hodgkin in Oxford found the shapes of penicillin and vitamin B12. Rosalind Franklin's X-ray pictures in London showed the shape of DNA."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A silkworm eats only mulberry leaves and spins silk, and a calf drinks only milk and grows horns, hooves and muscle. How does one kind of food turn into so many different things? In this lesson you meet the four families of large molecules that every living being is built from: carbohydrates, lipids, proteins and nucleic acids. You learn what each family does. You see how a body takes food apart and builds its own. And you find out why a banyan, a bacterium and you all use the same four."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "This is a design problem. You plan a snack bag for a day-long walk. The bag must be light to carry and give both quick and long-lasting fuel. Use what you know about carbohydrates, fats and proteins."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.5",
+   "value": "Cellulose links differ from starch links by every second glucose being flipped. Humans lack the enzyme that cuts cellulose. Microbes in the guts of cows and termites cut it for them."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.22",
+   "value": "Human cell DNA: about 600 crore letter pairs in two copies, and about 2 metres long per cell."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "You tested foods and found the same families in a seed and in milk. Then you learnt that a body takes those molecules apart and builds its own from the pieces, so that matter flows through every living being. A leaf becomes a caterpillar, and dal becomes a hand. The line between one body and the next is real for a while and crossed all the time. Some traditions, such as the Upanishads, go one step further. They say that consciousness is the ground from which matter and its patterns arise, and that each living being is that ground taking a shape for a time. Science has not shown this, and many scientists do not take that step. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "Vitamins A, D, E and K dissolve in fat, not in water. What may happen if a meal has no fat?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.7",
+   "value": "Then go through the tricky pile together. For each card, the first player who can say why it belongs where the back says takes the card and 1 point. If nobody can, read the back aloud and put the card aside with no point."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "Bowl A should have set into soft curd with some thin liquid on top. Bowl B should still be liquid, although in hot weather it may also begin to turn sour from bacteria that came from the air. That would be a finding too. If A has not set after 24 hours, the starter was too old or the room too cold. Try again with fresh starter, in a warmer place. If you miss day 2, cover bowl A and put it in the fridge as soon as you can. Do the straining the next day. With no fridge, keep bowl A covered in the coolest corner and strain it that same evening."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
