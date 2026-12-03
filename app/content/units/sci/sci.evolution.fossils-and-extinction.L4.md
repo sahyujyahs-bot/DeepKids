@@ -74,7 +74,7 @@
 **Definition:** A fossil is the remains or the trace of a living being from long ago, preserved in the Earth. Most scientists use the word for remains older than about 10,000 years.
 
 A fossil can be part of a body, such as a bone, a tooth, a shell or a leaf. It can also be a trace that a living being left behind, such as a footprint, a burrow or a dropping. Scientists who study fossils are called palaeontologists. Body fossils tell them what an animal or plant was built like. Trace fossils tell them what a living animal did. A line of footprints can show roughly how fast a dinosaur walked and whether a herd moved together. No skeleton can show that. Fossils are found on every continent, on mountain tops and under the sea floor.
-- e.g. At Thiruvakkarai near Villupuram in Tamil Nadu, whole tree trunks about 20 million years old lie on the ground, turned to stone.
+- e.g. At Thiruvakkarai near Villupuram in Tamil Nadu, whole tree trunks many millions of years old lie on the ground, turned to stone.
 - e.g. Coal is made of fossil plants. Pieces of coal sometimes split to show the print of a leaf.
 - e.g. The word 'fossil' comes from a Latin word meaning 'dug up'.
 ### How a bone turns to stone: burial, water and minerals · *defined*
@@ -292,7 +292,7 @@ A fossil seems at first to be about loss: an animal who is gone, a sea that drie
 - *deep:* Your own bones are being rebuilt all your life, and may one day be dust or stone. In what sense are they yours? (hint: Think about where the material in your bones was before you ate it.)
 
 ## Story: The Stone That Was Once a Sea
-*A made-up story set near Ariyalur in Tamil Nadu. Poonguzhali, Josephine teacher, Nasreen akka and the hen Karuppi are imagined. What is real: the limestone around Ariyalur is the floor of an ancient sea and is rich in ammonites, between about 100 and 66 million years old. Ammonites died out 66 million years ago. Coiled ammonite stones from the Gandaki river in Nepal, called shaligrams, are held sacred by many Hindu families. Hens, like all birds, descend from dinosaurs.*
+*A made-up story set near Ariyalur in Tamil Nadu. Poonguzhali, Josephine teacher, Nasreen akka and the hen Karuppi are imagined. What is real: the limestone around Ariyalur is the floor of an ancient sea and is rich in ammonites, from the Late Cretaceous, between about 90 and 66 million years old. Ammonites died out 66 million years ago. Coiled ammonite stones from the Gandaki river in Nepal, called shaligrams, are held sacred by many Hindu families. Hens, like all birds, descend from dinosaurs.*
 
 Poonguzhali, who was nine, lived in a village near Ariyalur, where the ground is pale and dusty and lorries carry limestone to the cement works all day. One evening after rain she was walking the edge of an old quarry pit, with the black hen Karuppi stepping along behind her. The rain had washed the dust off a lump of rock. In the rock was a coil, as wide as her hand, ribbed like the coils of a murukku.
 
@@ -316,7 +316,7 @@ Nasreen akka pointed at the ground. 'Here. Everything you can see was under a se
 
 'When?'
 
-'Somewhere between a hundred million and sixty-six million years ago. I cannot tell you closer than that without knowing the exact layer.'
+'Somewhere between ninety million and sixty-six million years ago. I cannot tell you closer than that without knowing the exact layer.'
 
 Poonguzhali tried to think of a hundred million years and could not. 'Are there ammonites in the sea at Nagapattinam?'
 

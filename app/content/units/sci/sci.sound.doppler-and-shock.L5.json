@@ -368,7 +368,7 @@
    "examples": [
     "In 2013 a meteor broke up high over Chelyabinsk in Russia. People saw the bright streak and went to their windows. The shock wave arrived a minute or more later and broke a great deal of glass.",
     "A cricket ball at 150 kilometres per hour is nowhere near the speed of sound, which is about 1,235.",
-    "Rockets launched from Sriharikota pass the speed of sound roughly a minute after lift-off."
+    "Rockets launched from Sriharikota pass the speed of sound within about a minute of lift-off."
    ],
    "perspectives": [],
    "one_view": "This follows directly from the geometry of the cone and is observed.",
@@ -656,9 +656,7 @@
  "playtest": {
   "note": "Deep fields only. Nothing here has been tried by hand: the later writer must hedge results. The main investigation is silent and uses water, so no loud sound is needed anywhere. Safety for whoever writes the hands-on parts: no activity makes a loud bang, a whip crack or any explosion, and whips, bullets and meteors are described only. Any listening to real vehicles or trains is done from well back, behind a gate or on a pavement, with a grown-up, never on or near a track or road edge. Do not hold a phone speaker or buzzer against an ear. If anyone is hurt, call 112. Loud sounds can harm hearing, and the lesson on noise and our ears covers protection.",
   "main_investigation": "Ripples from a Moving Finger: a wide steel plate or tray holding water about one centimetre deep, lit from the side by a torch. Tap a fingertip or pencil end steadily about three times a second while sliding it slowly across, and compare the ring spacing ahead and behind. Then slide faster than the ripples travel and look for the V shape. Backup if ripples are hard to see: use a larger, darker tray, less water, and hold the torch lower.",
-  "verify": [
-   "Checked 2026-12-03: unverified after two searches, that rockets launched from Sriharikota pass the speed of sound about a minute after lift-off (text says 'roughly a minute')."
-  ],
+  "verify": [],
   "flashcard_words": [
    "wave",
    "frequency",

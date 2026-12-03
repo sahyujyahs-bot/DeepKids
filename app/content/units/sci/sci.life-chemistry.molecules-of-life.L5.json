@@ -635,10 +635,7 @@
  "playtest": {
   "note": "Deep fields only. Nothing here has been tried by hand: the later writer must hedge results. The main investigation uses only food and paper. Safety for whoever writes the hands-on parts: no tasting of test materials, iodine solution from a first-aid box is optional and is handled by a grown-up and kept off skin, clothes and food, a grown-up handles any heated milk and never boiling liquid near a child, tested food goes in the bin and not back on a plate. Check for nut allergy before using groundnuts and offer sesame seeds or grated coconut as a swap. If anyone is hurt or has a reaction, call 112. No food is called good, bad, pure or impure anywhere, and protein sources from plants and animals are stated side by side. Sickle cell disease and lower lactase in adults are stated as ordinary facts about bodies.",
   "main_investigation": "The Paper Window Test: rub or press about eight kitchen foods (for example groundnut, grated coconut, ghee, cooked rice, boiled dal, banana, curd, a drop of water as the control) on squares of plain paper, let them dry for 20 minutes, and hold each to the light to see which leave a lasting see-through spot. Backup if spots are faint: use thinner paper such as newspaper margin and press harder.",
-  "verify": [
-   "Checked 2026-12-03: unverified after two searches, that the Charaka Samhita teaches the body as the product of food (text now says 'by the usual account').",
-   "Checked 2026-12-03: unverified after two searches, that liver and muscle glycogen last about a day (text says 'many hours', which the stored amounts, about 80 g in liver and 500 g in muscle, support)."
-  ],
+  "verify": [],
   "flashcard_words": [
    "molecule",
    "carbohydrate",

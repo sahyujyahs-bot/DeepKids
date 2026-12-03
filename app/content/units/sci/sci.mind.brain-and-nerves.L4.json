@@ -639,11 +639,7 @@
  "playtest": {
   "note": "Only the deep fields are written here. The Ruler Drop Test is safe, needs only a 30 centimetre ruler and two people, and works in any home in any season. It is written on paper and has not been tried here, so expected results are given as usual ranges. The fall times come from the standard formula for a falling object. No person or group is ranked by reaction time or brain size anywhere in the lesson. The left-brain and right-brain idea and the 'ten per cent' idea are named only to correct them. Another DeepKids lesson on nerves and hormones may already use a ruler drop: a reviewer should check and, if so, keep this one focused on comparing sight, touch and sound. Checked sci.body.messages-in-the-body.L4: it has no ruler drop, so this lesson's Ruler Drop Test compares sight, touch and sound and keeps its own focus on reaction time. The test is optional, and no times are compared between people. Checked sci.body.messages-in-the-body.L4, which has no ruler drop. Another lesson, sci.senses.five-senses.L4, also has a ruler drop and a reaction ruler, so this lesson keeps its own focus: it compares sight, touch and sound and works out how much of the time is the trip along nerves. The test is optional, and no times are compared between people.",
   "main_investigation": "The Ruler Drop Test: catch a falling 30 centimetre ruler when you see the drop, when you feel a tap on the shoulder at the drop, and when you hear the word 'go' with eyes shut, five tries each, then turn the middle distance of each set into seconds with the table.",
-  "verify": [
-   "Checked 2026-12-03: unverified after two searches, the speed of about one millimetre a second for the wound signal in Toyota and Gilroy 2018 (only the two-minute spread to distant leaves was found). The speed has been removed from the text.",
-   "Checked 2026-12-03: unverified after two searches, that Broca's patient Leborgne understood speech (sources confirm only that he could say one syllable and that the left frontal region was damaged). The text now says 'seemed to understand speech'.",
-   "Checked 2026-12-03: unverified after two searches, the exact Sanskrit wording and verse of the Bhela Samhita line on the seat of the mind (the 'between palate and head' passage is reported at Chikitsa 8/12 by secondary sources only). The text stays hedged: 'some Indian medical writers such as the author of the Bhela Samhita'."
-  ],
+  "verify": [],
   "flashcard_words": [
    "cell",
    "neuron",

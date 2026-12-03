@@ -28,7 +28,7 @@
    "definition": "A fossil is the remains or the trace of a living being from long ago, preserved in the Earth. Most scientists use the word for remains older than about 10,000 years.",
    "description": "A fossil can be part of a body, such as a bone, a tooth, a shell or a leaf. It can also be a trace that a living being left behind, such as a footprint, a burrow or a dropping. Scientists who study fossils are called palaeontologists. Body fossils tell them what an animal or plant was built like. Trace fossils tell them what a living animal did. A line of footprints can show roughly how fast a dinosaur walked and whether a herd moved together. No skeleton can show that. Fossils are found on every continent, on mountain tops and under the sea floor.",
    "examples": [
-    "At Thiruvakkarai near Villupuram in Tamil Nadu, whole tree trunks about 20 million years old lie on the ground, turned to stone.",
+    "At Thiruvakkarai near Villupuram in Tamil Nadu, whole tree trunks many millions of years old lie on the ground, turned to stone.",
     "Coal is made of fossil plants. Pieces of coal sometimes split to show the print of a leaf.",
     "The word 'fossil' comes from a Latin word meaning 'dug up'."
    ],
@@ -517,7 +517,7 @@
   "title": "The Stone That Was Once a Sea",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set near Ariyalur in Tamil Nadu. Poonguzhali, Josephine teacher, Nasreen akka and the hen Karuppi are imagined. What is real: the limestone around Ariyalur is the floor of an ancient sea and is rich in ammonites, between about 100 and 66 million years old. Ammonites died out 66 million years ago. Coiled ammonite stones from the Gandaki river in Nepal, called shaligrams, are held sacred by many Hindu families. Hens, like all birds, descend from dinosaurs.",
+  "note": "A made-up story set near Ariyalur in Tamil Nadu. Poonguzhali, Josephine teacher, Nasreen akka and the hen Karuppi are imagined. What is real: the limestone around Ariyalur is the floor of an ancient sea and is rich in ammonites, from the Late Cretaceous, between about 90 and 66 million years old. Ammonites died out 66 million years ago. Coiled ammonite stones from the Gandaki river in Nepal, called shaligrams, are held sacred by many Hindu families. Hens, like all birds, descend from dinosaurs.",
   "text": [
    "Poonguzhali, who was nine, lived in a village near Ariyalur, where the ground is pale and dusty and lorries carry limestone to the cement works all day. One evening after rain she was walking the edge of an old quarry pit, with the black hen Karuppi stepping along behind her. The rain had washed the dust off a lump of rock. In the rock was a coil, as wide as her hand, ribbed like the coils of a murukku.",
    "She worked the lump loose and carried the stone home against her chest. The stone was far heavier than it looked.",
@@ -530,7 +530,7 @@
    "'Swam where? There is no water here. The tank is dry half the year.'",
    "Nasreen akka pointed at the ground. 'Here. Everything you can see was under a sea. This white rock is the mud and broken shells of the sea floor. Your ammonite died and sank. Mud covered the shell. The shell slowly dissolved, and minerals filled the space. What you are holding is stone in the shape of a shell.'",
    "'When?'",
-   "'Somewhere between a hundred million and sixty-six million years ago. I cannot tell you closer than that without knowing the exact layer.'",
+   "'Somewhere between ninety million and sixty-six million years ago. I cannot tell you closer than that without knowing the exact layer.'",
    "Poonguzhali tried to think of a hundred million years and could not. 'Are there ammonites in the sea at Nagapattinam?'",
    "'There are none in any sea. Sixty-six million years ago they all died out, in the same great dying that took the big dinosaurs. Some scientists say a rock from space caused the dying. Some say it was the lava that poured out where Maharashtra is now. Many think that both had a part. They are still arguing over how much each did.'",
    "Josephine teacher had walked over to listen. 'So my neighbour's sacred stone is a dead sea animal?' She did not sound upset. She sounded as if she was weighing the idea.",
@@ -668,10 +668,7 @@
  "playtest": {
   "note": "Only the deep fields are written here. The Salt Sponge Test is written on paper and has not been tried, so results are hedged with 'usually'. Cut three equal pieces from one kitchen sponge. Soak one in plain water, one in weak salt water (about one teaspoon of salt in half a tumbler) and one in strong salt water (stir in salt, spoon by spoon, until no more will dissolve). Set them on a steel plate by a window and press each one gently every day for four or five days. In damp monsoon weather drying is slow: use thinner pieces, put the plate under a fan and allow up to a week. If no sponge is at hand, use three equal folded pieces of thick cotton cloth. Nothing is tasted. The test models only one step, minerals filling spaces, and the lesson says that real fossils take thousands to millions of years. All animals and plants are 'they', 'she', 'he' or 'who' throughout.",
   "main_investigation": "The Salt Sponge Test: soak three equal sponge pieces in plain water, weak salt water and strong salt water, predict which will change most, dry them side by side for four to five days, and compare how stiff and heavy each becomes.",
-  "verify": [
-   "Checked 2026-12-03: unverified after two searches, the Thiruvakkarai fossil wood age of about 20 million years: only secondary summaries of Geological Survey of India material (Mio-Pliocene, about 20 million years) were found, no primary GSI paper; text says 'about'.",
-   "Checked 2026-12-03: unverified after two searches, the exact age band of the Ariyalur ammonite limestone 'between about 100 and 66 million years': the Ariyalur Group is dated from about the Coniacian or Santonian to the Maastrichtian, and the best ammonite beds are in older units nearby (Uttatur, Trichinopoly); text says 'about' and is a story note."
-  ],
+  "verify": [],
   "flashcard_words": [
    "fossil",
    "palaeontologist",

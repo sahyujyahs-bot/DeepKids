@@ -217,7 +217,7 @@ Once you know which way the heat goes and how high the hump is, you can put a re
 **Definition:** A grey clay pot turns red in the kiln because the heat lets iron in the clay join with oxygen. The red colour is an iron oxide, close kin to rust.
 
 A potter in Tamil Nadu shapes a pot from grey clay and fires the pot in a kiln. The pot comes out red and hard, and stays so for ever. More than a thousand years ago, Indian thinkers used this very pot to argue about what heat does. They agreed that heat was the cause of the change. They disagreed about where the change takes place. Today a chemist says that heat supplies the activation energy, and iron in the clay then joins with oxygen. Both old schools were asking the right question: does a new property of a whole thing begin in its smallest parts?
-- e.g. A raw mango turning yellow and sweet in a basket of straw was another favourite example in these debates.
+- e.g. A clay pot turning from grey to red in the potter's fire was the favourite example in these debates.
 - e.g. Pots fired with very little air come out black, because the iron joins with less oxygen.
 - **The Vaisheshika school of philosophy:** By the usual account of this school, heat breaks the pot down to its smallest parts, called paramanu. Each of these changes colour, and they join again into a red pot. It happens too fast to see. This teaching is called pilupaka, the baking of atoms.
 - **The Nyaya school of philosophy:** By the usual account of this school, the pot never falls apart, for we watch the same pot go in and come out. Heat enters through the fine pores of the pot and changes the whole pot at once. This teaching is called pitharapaka, the baking of the pot.

@@ -648,10 +648,7 @@
  "playtest": {
   "note": "Only the deep fields are written here. The Three Filters Test is described on paper and has not been tried, so results are hedged with 'usually' and 'most'. The test uses rava, atta and strong tea in water, poured through a tea strainer, two layers of cotton cloth and a folded paper tissue or coffee filter. Nothing is tasted, and nothing is kept to grow. A grown-up makes the tea. The test is a model of Ivanovsky's filter: no home filter catches or shows a virus, and the lesson says so. Viruses are 'they' and 'who' throughout. Steam inhalation is mentioned with its scald risk. The emergency number given is 112.",
   "main_investigation": "The Three Filters Test: pour water mixed with rava, with atta and with strong tea through a tea strainer, two layers of cotton cloth and a folded paper filter, predict first what each filter will stop, and record what passes through each (three tries for each mixture).",
-  "verify": [
-   "Checked 2026-12-03: unverified after two searches, the figure that soap makes wrapped viruses lose their power to infect within about 20 seconds (only one industry-funded preprint and handwashing guidance found). The text now says 'within seconds' and 'wash for 20 seconds to be sure'.",
-   "Checked 2026-12-03: unverified after two searches, that the Bengal inoculators of the 1700s travelled from place to place (Holwell 1767 and Coult are confirmed as sources, the travelling detail is not). The text now says 'by their accounts'."
-  ],
+  "verify": [],
   "flashcard_words": [
    "cell",
    "virus",

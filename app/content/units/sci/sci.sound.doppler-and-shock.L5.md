@@ -201,7 +201,7 @@ Many people think a plane makes one loud bang at the moment of 'breaking the sou
 Stand under the path of a supersonic jet and you would see it pass overhead in complete silence. The sound it made on the way to you is still behind it, inside the cone. Only after the jet has gone by does the edge of the cone reach you. Then the boom comes, followed by the ordinary roar of the engines. The same is true of anything faster than sound. A rifle bullet passes before the crack is heard. The tip of a long whip, in the hands of a skilled performer, can briefly travel faster than sound. The crack of the whip is a small sonic boom. A large meteor entering the air is far faster than sound and can send a strong shock wave to the ground.
 - e.g. In 2013 a meteor broke up high over Chelyabinsk in Russia. People saw the bright streak and went to their windows. The shock wave arrived a minute or more later and broke a great deal of glass.
 - e.g. A cricket ball at 150 kilometres per hour is nowhere near the speed of sound, which is about 1,235.
-- e.g. Rockets launched from Sriharikota pass the speed of sound roughly a minute after lift-off.
+- e.g. Rockets launched from Sriharikota pass the speed of sound within about a minute of lift-off.
 ### The 'sound barrier' was never a wall · *defined*
 **Definition:** The sound barrier is a name from the 1940s. It meant the sharp rise in air resistance, and the loss of control, that aircraft met as they neared the speed of sound.
 

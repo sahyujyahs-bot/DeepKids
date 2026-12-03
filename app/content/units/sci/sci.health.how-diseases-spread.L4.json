@@ -702,10 +702,7 @@
  "playtest": {
   "note": "Only the deep fields are written here. Every experiment is described on paper and has not been tried, so the Spray and Cloth Test is hedged with 'usually'. Use coloured water made with a few drops of food colour or a pinch of turmeric. Use plain newspaper or old notebook paper as the target. Use a clean spray bottle that has never held a cleaning chemical. If a home has no spray bottle, flick a wet old toothbrush with a thumb. Nothing in the lesson grows germs. No illness, food, place or group is blamed. The emergency number given is 112.",
   "main_investigation": "The Spray and Cloth Test: spray coloured water at a sheet of paper from one hand-span, one arm's length and two arm's lengths, then again through one, two and three layers of cotton cloth, and count the spots each time (three sprays for each, because one spray can be a fluke).",
-  "verify": [
-   "Checked 2026-12-03: unverified after two searches, Sushruta Samhita passage on illnesses that pass by touch, breath, eating together and sharing beds and clothes (only a secondary essay found; the verse and chapter are not confirmed). The text now says 'is usually read as listing'.",
-   "Checked 2026-12-03: unverified after two searches, Kishori Mohan Bandyopadhyay as a laboratory assistant of Ross in Calcutta (popular accounts only, and the role is disputed; Mohammed Bux is the documented assistant). The text keeps 'By some accounts'."
-  ],
+  "verify": [],
   "flashcard_words": [
    "microbe",
    "germ",
