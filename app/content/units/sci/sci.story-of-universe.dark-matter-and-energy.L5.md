@@ -690,9 +690,9 @@ Walking home in the dark, Ilakkiya looked up. The band of the Milky Way lay over
    **Answer:** ['The outer stars of galaxies move too fast for the visible matter', 'Unseen matter is the best explanation', 'Dark matter is a heavy slow particle']. *Why:* A measurement is the most sure. The explanation that fits many measurements comes next. A guess at a particular kind of particle is the least sure.
 
 ## Videos
-- **Vera Rubin and the spinning galaxies** (to be chosen, 6 min) id `to find`: To hear the story of Vera Rubin and Kent Ford and the flat curves, told by someone who knew her work. *Check:* No video has been chosen yet. Look for a short account that names Kent Ford and says plainly that the cause is not known. Watch it first.
-- **How gravitational lensing weighs a cluster** (to be chosen, 5 min) id `to find`: To see how a cluster bends the light of galaxies behind it into arcs, and how the arcs give the mass. *Check:* No video has been chosen yet. Look for an explainer with a clear picture of the bent light. Watch it first.
-- **What dark energy is, and what is not known** (to be chosen, 6 min) id `to find`: To see why the universe's growth speeds up and why nobody knows the cause. *Check:* No video has been chosen yet. Look for an explainer that says plainly that dark energy is a name and not a known thing. Watch it first.
+- **How Vera Rubin Found the First Direct Evidence for Dark Matter** (Great Minds | SciShow Space, 5 min) id `ywppy_2M03I`: To hear how Vera Rubin measured spinning galaxies and found that their outer stars move too fast for the visible matter alone. *Check:* 
+- **How are Distant Galaxies Magnified Through Gravitational Lensing?** (James Webb Space Telescope (JWST), 2 min) id `2krcAJobiKk`: To see how the gravity of a heavy cluster of galaxies bends and magnifies the light of galaxies behind it. *Check:* 
+- **Dark Energy Explained | Cosmology 101 Episode 8** (Perimeter Institute for Theoretical Physics, 6 min) id `nnWrUBqiGBc`: To see why the expansion of the universe is speeding up, and why the cause is still an open question. *Check:* 
 
 ## Quiz
 1. (mcq) Two planets orbit two stars at the same distance. One star is heavier. Which planet moves faster?  

@@ -2999,31 +2999,25 @@
  ],
  "videos": [
   {
-   "title": "Vera Rubin and the spinning galaxies",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear the story of Vera Rubin and Kent Ford and the flat curves, told by someone who knew her work.",
-   "check": "No video has been chosen yet. Look for a short account that names Kent Ford and says plainly that the cause is not known. Watch it first."
-  },
-  {
-   "title": "How gravitational lensing weighs a cluster",
-   "channel": "to be chosen",
+   "title": "How Vera Rubin Found the First Direct Evidence for Dark Matter",
+   "channel": "Great Minds | SciShow Space",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a cluster bends the light of galaxies behind it into arcs, and how the arcs give the mass.",
-   "check": "No video has been chosen yet. Look for an explainer with a clear picture of the bent light. Watch it first."
+   "youtube": "ywppy_2M03I",
+   "why": "To hear how Vera Rubin measured spinning galaxies and found that their outer stars move too fast for the visible matter alone."
   },
   {
-   "title": "What dark energy is, and what is not known",
-   "channel": "to be chosen",
+   "title": "How are Distant Galaxies Magnified Through Gravitational Lensing?",
+   "channel": "James Webb Space Telescope (JWST)",
+   "mins": 2,
+   "youtube": "2krcAJobiKk",
+   "why": "To see how the gravity of a heavy cluster of galaxies bends and magnifies the light of galaxies behind it."
+  },
+  {
+   "title": "Dark Energy Explained | Cosmology 101 Episode 8",
+   "channel": "Perimeter Institute for Theoretical Physics",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why the universe's growth speeds up and why nobody knows the cause.",
-   "check": "No video has been chosen yet. Look for an explainer that says plainly that dark energy is a name and not a known thing. Watch it first."
+   "youtube": "nnWrUBqiGBc",
+   "why": "To see why the expansion of the universe is speeding up, and why the cause is still an open question."
   }
  ],
  "buy": [

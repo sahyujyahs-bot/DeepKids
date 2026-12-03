@@ -1,0 +1,27 @@
+{
+ "unit": "sci.energy.laws-of-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "A power station makes steam at about 550 degrees Celsius, and cools it with water at about 30. Even a perfect station could turn at most about 63 parts out of every 100 of its heat into work. Real ones manage 35 to 40."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "Clausius defined entropy from measurements of heat and temperature alone. He did not mention atoms. For him it was a quantity that engines and furnaces obey. What lay beneath it was left open."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.a",
+   "value": "Oil and water shaken together separate into tidy layers by themselves, which looks like more order. But the total entropy still rises. The count of ways for all the water molecules and the heat is larger when the layers form. What counts is the number of arrangements, taken over everything involved."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Evaporative cooling happens when the fastest molecules in a liquid escape as vapour. The liquid left behind has less energy, so it is colder."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

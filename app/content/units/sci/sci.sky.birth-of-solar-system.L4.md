@@ -730,9 +730,9 @@ Joseph picked up the first lamp. It was still wet and cold. He held a thing that
    **Answer:** They met gently, so they could cling. *Why:* Grains moving together at nearly the same speed bump softly and stay stuck. At large speed differences they would break. Dust is not glue, and the Sun does not press grains together.
 
 ## Videos
-- **How the solar system formed from a cloud** (to be chosen, 6 min) id `to find`: To see the cloud, the spinning disc and the growing planets move, with the gathering shown step by step. *Check:* No video has been chosen yet. Look for a short explainer that shows the flat disc and the frost line, and does not call the Moon's origin settled. Watch it first.
-- **Hayabusa2 brings home grains from the asteroid Ryugu** (to be chosen, 5 min) id `to find`: To see a real craft collect and return a sample, which links to the capsule challenge. *Check:* No video has been chosen yet. Look for a clear account from the space agency or a science channel. Watch it first.
-- **A radio picture of a young star's disc** (to be chosen, 4 min) id `to find`: To see the real bright rings and dark gaps that astronomers read as young planets. *Check:* No video has been chosen yet. Look for an explainer that says plainly that gaps may have other causes. Watch it first.
+- **The Solar System's Formation** (NASA Space Place, 3 min) id `RT4OO0TFLHw`: To see how a spinning cloud of gas and dust can flatten and gather into the Sun and the planets, from NASA's children's science site. *Check:* 
+- **Japan's Hayabusa-2 space probe brings rare asteroid samples to Earth** (DW News, 4 min) id `pac5ZZTjIl0`: To see a real spacecraft collect dust from an asteroid and bring it home, a sample of very old material from the early solar system. *Check:* 
+- **Planet Forming Around the Young Star HL Tauri, Planetary Genesis** (cosmos, 4 min) id `WMqvn2SzvHY`: To see the bright rings and dark gaps in the dust around a young star, which astronomers think may be made by forming planets. *Check:* 
 
 ## Quiz
 1. (mcq) Moon rocks, meteorites and Earth's oldest crystals give nearly the same age. What does that best suggest?  

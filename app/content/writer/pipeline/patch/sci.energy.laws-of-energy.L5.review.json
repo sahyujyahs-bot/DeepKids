@@ -1,0 +1,257 @@
+{
+ "unit": "sci.energy.laws-of-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A cup of hot tea left on the table always cools to the temperature of the room. Energy is never lost, so why does the tea never take heat back from the room and get hot again? In this lesson you shake trays of coins and count, and find the reason in the numbers. You meet four laws: energy is conserved, heat spreads from hot to cold, things in contact reach one temperature, and there is a coldest possible cold. Then you see how engines, fridges, clay pots and living beings all work inside these laws."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A cup of hot tea left on the table always cools to the temperature of the room, though energy is never lost. Why does the tea never take heat back from the room and get hot again? In this lesson you shake trays of coins and count, and find the reason in the numbers. You meet four laws: energy is conserved, heat spreads from hot to cold, things in contact reach one temperature, and there is a coldest possible cold. Then you see how engines, fridges, clay pots and living beings all work inside these laws."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.0",
+   "value": "I can state the first law in my own words, and use it to count the joules before and after a change."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.2",
+   "value": "I can state the second law in my own words, and say which way heat goes when a hot and a cold thing meet."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.4",
+   "value": "I can explain why an engine must throw some heat away. I can explain how a fridge and a clay pot each make something colder without breaking any law."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "A banana holds about 100 kilocalories of energy, which is about 4 lakh joules. Your body passes most of it on as movement and heat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.0",
+   "value": "A spark from a sparkler is at a very high temperature. It holds so little energy that it does not burn your skin as a spoonful of hot water would."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "The air in a room at 30 degrees Celsius has molecules moving at about 500 metres each second, faster than a jet plane. They bump into each other all the time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "A messy desk and a tidy desk have almost the same entropy. Entropy is about arrangements of atoms and energy, and not about where the pencils are."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.one_view",
+   "value": "Since Boltzmann's time physicists have agreed that the second law is statistical. Experiments on very small things confirm it, so there is one view to give."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "A power station with steam at about 550 degrees Celsius, cooled by water at about 30, could turn at most about 63 parts out of every 100 of its heat into work, even if it were perfect. Real ones manage 35 to 40."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "The Indian Ocean holds an enormous amount of heat energy, yet a ship cannot run on it. There is no place much colder nearby for the heat to flow to."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "A fridge left running with its door open in a closed room makes the room hotter. All the motor's work ends up as heat in the room."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Evaporative cooling happens when the fastest-moving molecules of a liquid escape as vapour. The rest of the liquid is left with less energy, so it is at a lower temperature."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "In northern Nigeria in the 1990s the teacher Mohammed Bah Abba put one clay pot inside another with wet sand between them. It kept vegetables fresh for days without electricity."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "A perpetual motion machine is a machine meant to keep running for ever with no supply of energy. A second kind is meant to turn evenly spread heat fully into work. The first kind would break the first law, and the second kind the second law."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A seed grows into a tree with millions of ordered cells. A child grows too. Does life break the second law? It does not. The law says total entropy rises when you count everything involved. A living being is never alone in that count. A neem tree takes in sunlight, which is gathered energy. They use part of it to build leaves and wood. They pour the rest out as heat and water vapour. You take in food and give out heat with every breath. The order built inside is always smaller than the spreading-out caused outside. The same is true of the long history of life on Earth. Sunlight has paid for all of it. People sometimes say that the second law makes evolution impossible. It does not, for the same reason: the Earth is an open system, and the Sun's gathered light pays for all the order that life has built."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.2",
+   "value": "A fridge makes ordered ice cubes in a hot kitchen for the same reason that life can build order. Energy flows through, and the heat released is greater than the order gained."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.2.explanation",
+   "value": "England has proposed that matter driven by a strong energy source tends to arrange itself into forms that take in and spread that energy well. An example is oil heated from below in a pan, which forms rolling cells by itself. England suggests that such a drive may have helped life begin. The idea is being tested and is not accepted by all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "The Earth receives energy from the Sun as visible light. It sends nearly the same amount back to space as infrared heat rays, which carry the same energy in a more spread-out form."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Nobody knows of a limit to how hot a thing can be. But there is a limit to cold. Temperature measures how hard particles jiggle. Take energy away and they jiggle less. A point comes where no more energy can be taken out. That temperature is absolute zero. It is minus 273.15 degrees Celsius. In about 1700 the French scientist Guillaume Amontons noticed that trapped air pushes less as it cools, in a steady way. He reasoned that the push would vanish at some lowest temperature. In 1848 William Thomson, later called Lord Kelvin, built a temperature scale that starts at this point. On the kelvin scale, a room at 27 degrees Celsius is at about 300 kelvin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Nobody knows of a limit to how hot a thing can be. But there is a limit to cold. Temperature measures how hard particles jiggle. Take energy away and they jiggle less. A point comes where no more energy can be taken out. That temperature is absolute zero. It is minus 273.15 degrees Celsius. In about 1700 the French scientist Guillaume Amontons noticed that trapped air pushes less as it cools, in a steady way. He reasoned that the push would vanish at some lowest temperature. In 1848 William Thomson, later called Lord Kelvin, built a temperature scale that starts at this point. On the kelvin scale, a room at 27 degrees Celsius is at just over 300 kelvin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "The coldest air temperature recorded on Earth, in Antarctica, is about minus 89 degrees Celsius, which is close to 184 kelvin."
+  },
+  {
+   "op": "set",
+   "path": "terms.32.example",
+   "value": "A room at 27 degrees Celsius is at just over 300 kelvin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Since about 2010, laboratories have built tiny working versions of the demon with single particles. In the results so far, the heat cost of handling the information has matched the gain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.concept",
+   "value": "Why does time seem to run one way? The second law is the main law that tells past from future"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Film two carrom coins bouncing off each other and play the film backward. Nothing looks wrong. The laws for particles work equally well in both directions. Now film an egg breaking and play it backward. Everyone laughs. The main law that marks the difference is the second law. The future is the direction in which entropy is higher. But this leads to a harder question. Entropy can rise today only because it was lower yesterday, and lower still before that. So the universe must have started in a state of extremely low entropy. Why did it? Nobody knows. What do you think 'before' and 'after' would mean if nothing ever got mixed?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.0",
+   "value": "Kinetic energy, heat, light and the energy stored in food are all worked out with different formulas. Yet they can all be added into one total."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.definition",
+   "value": "The 'heat death' is the idea that the universe will, in the very far future, reach one even temperature. All energy would be spread out, with nothing left that can drive change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.perspectives.2.explanation",
+   "value": "Dyson calculated that in a universe that expands slowly enough, life could in principle continue for ever. It would think slower and slower, and use less and less energy. The speeding-up found in 1998 makes this harder."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.claim",
+   "value": "Matter that is driven by a flow of energy tends to organise itself. So the beginning of life was to be expected and not a rare accident."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "Oil heated from below in a pan forms a pattern of rolling cells by itself. Calculations and computer models show that some driven systems settle into forms that are good at taking in energy and spreading it. Living beings are very good at this."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the 1700s most scientists held that heat was an invisible fluid called caloric, which flowed from hot things to cold ones. It was a good idea. It explained why a hot spoon heats water and why heated metal swells. In 1798, at a cannon factory in Munich, Count Rumford watched a blunt drill heat a brass cannon for hours. The heat never ran out, as a stored fluid should. He argued that heat is motion. Few listened. In 1824 the young French engineer Sadi Carnot asked how much work a steam engine could ever give. He found that it depends only on the hot and cold temperatures. In the 1840s Julius Robert Mayer, a ship's doctor, and James Joule, a brewer's son, each showed that work and heat change into each other at a fixed rate. In 1850 Rudolf Clausius put both findings into two laws. In the 1870s Ludwig Boltzmann explained the second law by counting the arrangements of atoms, at a time when leading scientists doubted that atoms existed. He died in 1906. By about 1910 the evidence for atoms was accepted."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the 1700s most scientists held that heat was an invisible fluid called caloric, which flowed from hot things to cold ones. It was a good idea. It explained why a hot spoon heats water and why heated metal swells. In 1798, at a cannon factory in Munich, Count Rumford watched a blunt drill heat a brass cannon for hours. The heat never ran out, as a stored fluid should. He argued that heat is motion. Few listened. In 1824 the young French engineer Sadi Carnot asked how much work a steam engine could ever give. He found that it depends only on the hot and cold temperatures. In the 1840s Julius Robert Mayer, a ship's doctor, and James Joule, a brewer's son, each showed something new. Work and heat change into each other at a fixed rate. In 1850 Rudolf Clausius put both findings into two laws. In the 1870s Ludwig Boltzmann explained the second law by counting the arrangements of atoms, at a time when leading scientists doubted that atoms existed. He died in 1906. By about 1910 the evidence for atoms was accepted."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your body holds its order by taking in food and giving out heat, every moment. You are not like a stone that stays the same. You are like a flame or a river, which keeps a shape while what it is made of flows through. To understand the second law is to see that you are a pattern in a flow."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The first law says that nothing is ever added to the world's energy and nothing is taken away. The second law says that this one unchanging amount is always moving towards more shared-out states. Everything that happens, happens in between. The Sun's gathered light is on one side, the dark sky is on the other, and pots, forests and children are in the flow. None of them owns the energy that passes through. Consciousness is the ground from which this one unchanging amount and all its forms arise. The laws of energy do not prove that, and many scientists see no need for it. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The first law says something of the same shape about energy. Forms such as movement, heat and light come and go, and the total neither appears nor disappears. Krishna was speaking of the self and not of joules, so this is a likeness and not a proof."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Nearly all the basic laws for particles work the same forwards and backwards. Entropy is what tells the two directions apart, and entropy depends on how coarsely the world is described. Physicists and philosophers are divided on what follows."
+  },
+  {
+   "op": "set",
+   "path": "story.text.17",
+   "value": "Saraben pointed across the yard to the old neem. 'Tell that to them. They were as tall as you when I was a girl.' The tree stood enormous against the white sky, every leaf turned to the light. 'They take in the Sun all day. They keep a little of it as leaf and wood. The rest they breathe out as heat and water into the air. They are doing what my pot does and what my kiln does. Taking in something gathered, giving out something spread. The tree is not running down. The tree is what the running-down builds while the heat flows through.'"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Use warm tap water only, never boiling water or water from a kettle. A grown-up runs the warm water and checks it with the thermometer. If the home has a geyser, the grown-up runs the tap until the water is steady, and checks it before any child touches it, because geyser water can be far hotter than it feels. It must be no hotter than you can comfortably hold a finger in for five seconds. Use a digital thermometer, never one that contains mercury."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "The warm tap can be hotter than it feels. Always check the temperature first, and use warm and never hot water. In hot weather the cold tap may be only a little cooler than the warm water. Then chill a bottle of water in the fridge for an hour beforehand, and use that as your cold water. The wait is the lesson's zeroth law in action: things in contact reach one temperature."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "The warm water must come from the tap, never from a kettle. A grown-up runs the tap until the water is steady and checks it with a finger, so that it is only warm. If the home has a geyser, the grown-up checks the water with a thermometer first."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.parent",
+   "value": "In very damp air, such as in the monsoon, the difference can be very small or nothing, because the air cannot take much more vapour. If you see no difference, that is a real result. If you cannot feel a difference, start both bottles with fridge-cold water, and the wet one will warm up more slowly."
+  },
+  {
+   "op": "set",
+   "path": "activities.4.flow.0.do",
+   "value": "To change degrees Celsius to kelvin, add 273. Work out the kelvin number for each of these six temperatures. A freezer is at minus 18 degrees Celsius. Melting ice is at 0. A room is at 27. Your body is at 37. Boiling water at sea level is at 100. The coldest air recorded on Earth is at roughly minus 89. Write each answer."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.p",
+   "value": "An unglazed clay pot cools water because water evaporates from its surface and carries heat away."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.why",
+   "value": "True. Nothing 'makes' cold. The fastest water molecules leave the pot's surface as vapour and carry heat away, so the water inside has less heat."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "What did the hot tea say to the cold spoon?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "'Let us meet in the middle.' In a room, every hot and cold thing ends up doing exactly that."
+  },
+  {
+   "op": "set",
+   "path": "buy.0.why",
+   "value": "It shows the temperature of water in the mixing, cooling and insulating tests. Choose one that reads up to at least 60 degrees Celsius, and not a fever thermometer, which stops at about 42. A basic one costs 150 to 350 rupees. Choose a digital one, never one with mercury."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.a",
+   "value": true
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

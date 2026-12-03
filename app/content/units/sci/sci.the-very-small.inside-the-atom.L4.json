@@ -2941,31 +2941,25 @@
  ],
  "videos": [
   {
-   "title": "How the gold foil test found the nucleus",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the test of Geiger, Marsden and Rutherford drawn step by step, and why a few particles bounced back.",
-   "check": "No video has been chosen yet. Look for an explainer that shows the screen and the foil and gives the credit to Geiger and Marsden as well as Rutherford. Watch it first."
-  },
-  {
-   "title": "How a PET scan works",
-   "channel": "to be chosen",
+   "title": "Rutherford Gold Foil Experiment - Backstage Science",
+   "channel": "BackstageScience",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a real use of antimatter, as positrons meeting electrons inside the body.",
-   "check": "No video has been chosen yet. Look for a short account from a hospital or a science channel. Watch it first."
+   "youtube": "XBqHkraf8iE",
+   "why": "To see the gold foil test drawn step by step, and why a few particles bounced straight back from the centre of the atom."
   },
   {
-   "title": "What the electron cloud means",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why scientists draw electrons as a cloud and not as little planets.",
-   "check": "No video has been chosen yet. Look for an explainer that says plainly that scientists still argue about what the cloud means. Watch it first."
+   "title": "How does a PET scan work?",
+   "channel": "Imperial College London",
+   "mins": 4,
+   "youtube": "yrTy03O0gWw",
+   "why": "To see a real use of antimatter: a positron meets an electron inside the body and both turn into light that the scanner picks up."
+  },
+  {
+   "title": "Orbitals: Crash Course Chemistry #25",
+   "channel": "CrashCourse",
+   "mins": 10,
+   "youtube": "cPDptc0wUYI",
+   "why": "To see why electrons are described by shapes of probability, not as little planets going round a nucleus."
   }
  ],
  "buy": [

@@ -690,9 +690,9 @@ Biju stopped walking. He looked at the wall of the lane, lit orange by the stree
    **Answer:** Reasons: some people had little power, such as women or workers in small laboratories. Others had poor equipment, or a famous team published first. Why it matters: children may think that only some kinds of people do science, and the true story of how we know is lost.. *Why:* A good answer gives a reason and says what is lost when credit goes wrong.
 
 ## Videos
-- **How the gold foil test found the nucleus** (to be chosen, 5 min) id `to find`: To see the test of Geiger, Marsden and Rutherford drawn step by step, and why a few particles bounced back. *Check:* No video has been chosen yet. Look for an explainer that shows the screen and the foil and gives the credit to Geiger and Marsden as well as Rutherford. Watch it first.
-- **How a PET scan works** (to be chosen, 4 min) id `to find`: To see a real use of antimatter, as positrons meeting electrons inside the body. *Check:* No video has been chosen yet. Look for a short account from a hospital or a science channel. Watch it first.
-- **What the electron cloud means** (to be chosen, 6 min) id `to find`: To see why scientists draw electrons as a cloud and not as little planets. *Check:* No video has been chosen yet. Look for an explainer that says plainly that scientists still argue about what the cloud means. Watch it first.
+- **Rutherford Gold Foil Experiment - Backstage Science** (BackstageScience, 4 min) id `XBqHkraf8iE`: To see the gold foil test drawn step by step, and why a few particles bounced straight back from the centre of the atom. *Check:* 
+- **How does a PET scan work?** (Imperial College London, 4 min) id `yrTy03O0gWw`: To see a real use of antimatter: a positron meets an electron inside the body and both turn into light that the scanner picks up. *Check:* 
+- **Orbitals: Crash Course Chemistry #25** (CrashCourse, 10 min) id `cPDptc0wUYI`: To see why electrons are described by shapes of probability, not as little planets going round a nucleus. *Check:* 
 
 ## Quiz
 1. (mcq) An atom has 5 electrons and no overall charge. How many protons does it have?  

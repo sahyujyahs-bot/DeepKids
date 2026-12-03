@@ -3071,31 +3071,25 @@
  ],
  "videos": [
   {
-   "title": "How the solar system formed from a cloud",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the cloud, the spinning disc and the growing planets move, with the gathering shown step by step.",
-   "check": "No video has been chosen yet. Look for a short explainer that shows the flat disc and the frost line, and does not call the Moon's origin settled. Watch it first."
+   "title": "The Solar System's Formation",
+   "channel": "NASA Space Place",
+   "mins": 3,
+   "youtube": "RT4OO0TFLHw",
+   "why": "To see how a spinning cloud of gas and dust can flatten and gather into the Sun and the planets, from NASA's children's science site."
   },
   {
-   "title": "Hayabusa2 brings home grains from the asteroid Ryugu",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a real craft collect and return a sample, which links to the capsule challenge.",
-   "check": "No video has been chosen yet. Look for a clear account from the space agency or a science channel. Watch it first."
-  },
-  {
-   "title": "A radio picture of a young star's disc",
-   "channel": "to be chosen",
+   "title": "Japan's Hayabusa-2 space probe brings rare asteroid samples to Earth",
+   "channel": "DW News",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the real bright rings and dark gaps that astronomers read as young planets.",
-   "check": "No video has been chosen yet. Look for an explainer that says plainly that gaps may have other causes. Watch it first."
+   "youtube": "pac5ZZTjIl0",
+   "why": "To see a real spacecraft collect dust from an asteroid and bring it home, a sample of very old material from the early solar system."
+  },
+  {
+   "title": "Planet Forming Around the Young Star HL Tauri, Planetary Genesis",
+   "channel": "cosmos",
+   "mins": 4,
+   "youtube": "WMqvn2SzvHY",
+   "why": "To see the bright rings and dark gaps in the dust around a young star, which astronomers think may be made by forming planets."
   }
  ],
  "buy": [

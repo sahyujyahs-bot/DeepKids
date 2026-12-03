@@ -62,9 +62,9 @@
 ### Every living being has parents, so every living being has a family line that goes back · *defined*
 **Definition:** An ancestor is a parent, a grandparent or anyone further back in a family line. A descendant is anyone who comes later in that line.
 
-A crow hatched from an egg laid by a mother crow. That mother hatched from an egg too. A mango tree grew from a seed made by a parent tree. No living being that people have studied has started from nothing. So behind every living being there is a line of ancestors: parents, grandparents, great-grandparents, and on back. Count your own line. You have 2 parents, 4 grandparents and 8 great-grandparents. Each step back is called a generation. For people, one generation is about 25 years. For a mouse it is a few months, and for some bacteria it is under an hour.
+A crow hatched from an egg laid by a mother crow. That mother hatched from an egg too. A mango tree grew from a seed made by a parent tree. No living being that people have studied has started from nothing. So behind every living being there is a line of ancestors: parents, grandparents, great-grandparents, and on back. Count your own line. You have 2 parents, 4 grandparents and 8 great-grandparents. Each step back is called a generation. For people, one generation is about 25 years. For a mouse, a generation is a few months, and for some bacteria, under an hour.
 - e.g. A street dog's line goes back through dogs for thousands of years, and before that through wolves.
-- e.g. A grain of rice on your plate comes from a plant, who came from a seed, who came from a plant, back for thousands of harvests.
+- e.g. A grain of rice on your plate came from a rice plant. That plant grew from a seed, and the seed came from another plant, back through thousands of harvests.
 - e.g. A bacterium in curd has no mother and father. They grew from one parent cell who split into two. The line still goes back without a break.
 ### Two beings are cousins when they share an ancestor · *defined*
 **Definition:** A common ancestor is an ancestor that two or more beings share. Beings with a common ancestor are relatives.
@@ -82,7 +82,7 @@ A pet cat and a tiger are different species, which means different kinds of livi
 - e.g. A change from one species into two is too slow to watch in big animals. In bacteria and in some insects, scientists have watched lines change over a few years.
 - **Charles Darwin and Alfred Russel Wallace, who each reached the idea and published it in 1858:** Species are not fixed. Over many generations, groups that live apart change in different ways and become different species. So species that look alike often share a recent ancestor.
 - **Carl Linnaeus, the Swedish naturalist who named thousands of species in the 1700s:** For most of his life Linnaeus held that each species had stayed the same since it was first made. He grouped look-alikes together without saying they were relatives. Later in life he suspected that some new species of plants had arisen from mixing.
-- **Many religious traditions that teach each kind was created separately:** Many people hold that each kind of living being was made as it is. Some believers today keep this view. Many others accept that species share ancestors and see this as the way creation unfolded.
+- **Believers who read creation stories, such as the Book of Genesis, as saying each kind was made separately:** Many people hold that each kind of living being was made as it is. Some believers today keep this view. Many others accept that species share ancestors and see this as the way creation unfolded.
 ### All living beings on Earth belong to one family, and three kinds of evidence point to it · *defined*
 **Definition:** Common descent is the finding that all known living beings on Earth come from shared ancestors.
 
@@ -94,11 +94,11 @@ Scientists have found three things in every living being they have studied. Firs
 - **Carl Woese, the American scientist who studied the oldest branches from the 1970s:** Woese thought the first ancestor was not one cell but a crowd of early cells who swapped genes freely. On this view the root of the tree is a community.
 - **Scientists who search for a second beginning of life, such as the physicist Paul Davies:** Life may have started more than once on Earth. If so, the other lines died out, or they are still here and nobody has recognised them. No such life has been found so far.
 ### A family tree of life is a drawing with tips, branches and forks · *defined*
-**Definition:** In a tree of life, each tip is a group alive today or a group known from fossils, each branch is a family line, and each fork is a common ancestor where one line became two.
+**Definition:** In a tree of life, each tip is a group alive today or known from fossils. Each branch is a family line. Each fork is a common ancestor, where one line became two.
 
 Scientists draw relatedness as a branching picture, like a tree lying on its side. Each tip stands for a group of living beings, such as cats or crows. Each line is a family line going back in time. Where two lines meet, there is a fork. The fork stands for the common ancestor of everyone on the branches that grow from it. To find how two tips are related, put a finger on each and slide both down the lines until they meet. That meeting fork is their most recent common ancestor. A tree drawing is a claim that can be tested. New evidence can move a branch.
 - e.g. On a tree of cats, the lion tip and the tiger tip meet at a fork close to the tips. The pet cat joins them at a fork further down.
-- e.g. The oldest known tree sketch of this kind is in a notebook of Charles Darwin from 1837. Above it he wrote the words 'I think'.
+- e.g. A famous early sketch of such a tree is in a notebook of Charles Darwin from 1837. Above it he wrote the words 'I think'.
 - e.g. A fossil, which is a trace of old life kept in rock, can sit at a tip too. That tip ends below the others, because the group died out.
 ### Closeness is read from the forks, and a branch can swing round its fork without changing anything · *defined*
 **Definition:** Two tips are close relatives if their lines meet at a recent fork. Which tips sit side by side on the page does not matter.
@@ -116,7 +116,7 @@ Take a rohu, a frog, a gecko, a crow, a cat, a bat and yourself. All seven have 
 - e.g. Look at a crow's legs. They are covered in scales, like a gecko's skin. Scales are a clue that birds and lizards share an ancestor.
 - e.g. Features do not make this tidy pattern in things that people design. Try sorting vehicles: wheels, engines and seats cross over in every direction.
 ### The same bones lie inside an arm, a wing and a flipper · *defined*
-**Definition:** Parts of different animals that are built from the same pieces, because they come from the same part in a common ancestor, are called homologous parts.
+**Definition:** Homologous parts are parts of different animals built from the same pieces. They match because they come from one part in a common ancestor.
 
 Your arm has one bone above the elbow, two below it, a cluster of small wrist bones, and then finger bones. A cat's front leg has the same set, and the cat walks on it. A bat's wing has the same set, with finger bones as long as the bat's body and skin stretched between them. A whale's flipper has the same set inside a paddle. The jobs are different: holding, walking, flying and swimming. A designer starting fresh would not use one plan for all four. The shared plan makes sense if all four animals inherited one limb from a common ancestor, and each line reshaped it.
 - e.g. A crow's wing also has one bone, then two bones, but only three finger bones, joined together.
@@ -149,8 +149,8 @@ A mushroom stays in one place and grows from the ground, so for centuries people
 ### The tree has no top: every living species has been changing for the same length of time · *defined*
 **Definition:** All species alive today sit at the tips of the tree. Each has an unbroken line of ancestors of the same age, reaching back to the first cells. No tip is higher than another.
 
-People often picture life as a ladder, with bacteria on the bottom rung and humans on the top. A tree is a different shape. A bacterium alive today is not an ancestor of yours. They are a cousin, at a tip, just as you are. Their line has been changing for as long as yours, more than 350 crore years. Their line took a different way, and it works. Bacteria live in boiling springs, in ice and inside you. If you measure by numbers, by age or by places lived in, bacteria come first. The words 'higher' and 'lower' say what the speaker admires. They do not describe the tree.
-- e.g. There are more bacterial cells in one spoon of garden soil than there are people in India.
+People often picture life as a ladder, with bacteria on the bottom rung and humans on the top. A tree is a different shape. A bacterium alive today is not an ancestor of yours. They are a cousin, at a tip, just as you are. Their line has been changing for as long as yours, more than 350 crore years. Their line took a different way, and that way works. Bacteria live in boiling springs, in ice and inside you. If you measure by numbers, by age or by places lived in, bacteria come first. The words 'higher' and 'lower' say what the speaker admires. They do not describe the tree. Here, time means years counted from rocks and from changes in DNA, and science has no final answer about what time itself is.
+- e.g. A spoon of garden soil can hold as many bacterial cells as there are people in India, or more.
 - e.g. A fern is not an 'early try' at a mango tree. Ferns alive today have had as long to change as mango trees have.
 - e.g. Charles Darwin once wrote himself a reminder never to use the words 'higher' and 'lower' for living beings.
 - **Aristotle, the Greek philosopher of the 300s BCE, and the 'great chain of being' taught in Europe for many centuries after him:** Living beings can be ranked in one line from the least to the most perfect, with humans near the top. This fitted what people saw, since humans build cities and other beings do not.
@@ -167,13 +167,13 @@ You did not come from your cousin. You and your cousin both came from a grandpar
 ### People in many lands have sorted living beings, each by a different feature · *defined*
 **Definition:** Classification means sorting living beings into named groups. The system used in science today began with Carl Linnaeus in the 1700s.
 
-Long before trees were drawn, people sorted living beings. The feature they chose decided the groups. Carl Linnaeus of Sweden sorted by body parts. In books published from 1735, he put each species in a small group, called a genus, inside bigger and bigger groups. He gave each species a name of two words. The tiger is Panthera tigris and the lion is Panthera leo. The shared first word says they sit in one genus. Linnaeus also placed humans in the same group as monkeys and apes, which angered many readers. His groups inside groups were made before anyone spoke of a family tree. Later, the tree explained why his method worked.
+Long before trees were drawn, people sorted living beings. The feature they chose decided the groups. Carl Linnaeus of Sweden sorted by body parts. In books published from 1735, he put each species in a small group, called a genus, inside bigger and bigger groups. He gave each species a name of two words. The tiger is Panthera tigris and the lion is Panthera leo. The shared first word says they sit in one genus. Linnaeus also placed humans in the same group as monkeys and apes, which some readers disliked. His groups inside groups were made before anyone spoke of a family tree. Later, the tree explained why his method worked.
 - e.g. The neem is Azadirachta indica and the mango is Mangifera indica. The second word, 'indica', means 'of India'.
 - e.g. Your full address in the system: animals, animals with backbones, mammals, primates, the great apes, the genus Homo, the species Homo sapiens.
 - e.g. A scientist in Kochi and a scientist in Brazil use the same two-word name, whatever the animal is called at home.
 - **The Chandogya Upanishad, an old Indian text:** It sorts living beings by how they are born: from an egg, from a living mother, or from a sprout. Later Indian texts add a fourth group, beings thought to be born from moisture.
 - **Jain teachers, as set out in Umasvati's Tattvartha Sutra:** Living beings are sorted by how many kinds of sense they use. In this scheme plants have touch alone, and the groups climb to beings who use sight, hearing, smell, taste and touch together. The scheme is a classic count, and it is simpler than what we now know, because the body has many more kinds of sensor. On this view every one of them is a living self that can be harmed.
-- **Tamil poets of the Sangam age and the grammar called the Tolkappiyam:** The old Tamil tradition sorts living beings by their senses too, and sorts the land into five kinds of country, each with its own plants and animals.
+- **Tamil poets of the Sangam age and the grammar called the Tolkappiyam:** The old Tamil tradition sorts living beings by their senses too. It also sorts the land into five kinds of country, each with its own plants and animals.
 - **Fishing and forest communities in every part of India:** People who live among other species sort them by use, by season, by habit and by danger. These groupings often hold detail that science books lack, though they answer a different question from 'who is related to whom?'
 ### Boxes or branches? Scientists disagree about whether 'fish' and 'reptile' are real groups · *debated*
 **Definition:** A clade is a group made of one ancestor and all of that ancestor's descendants. Cladistics is the method that accepts only clades as groups.
@@ -199,7 +199,7 @@ A tree assumes that genes pass only from parent to young. Bacteria break this ru
 **Definition:** The root of the tree is the point where all family lines meet. Its place and nature are not settled.
 
 The deepest part of the tree is the hardest to draw. No rock is known to hold fossils of the first cells. DNA from so long ago has been overwritten many times. In 1977 Carl Woese and George Fox found that some single cells, the archaea, are as different from bacteria as you are. Woese then drew three great branches: bacteria, archaea, and the branch with animals, plants and fungi. Many scientists now think our branch grew out from inside the archaea, which leaves two great branches. Viruses are a second puzzle. A virus can copy themselves only inside a cell. Scientists do not agree whether viruses are alive. So they do not agree whether viruses get a branch.
-- e.g. In 2015 a team led by Thijs Ettema found DNA of archaea in deep-sea mud who seem to be the nearest known cousins of our own kind of cell.
+- e.g. In 2015 a team led by Thijs Ettema found DNA of archaea in deep-sea mud. These archaea seem to be the nearest known cousins of our own kind of cell.
 - e.g. A Japanese team led by Hiroyuki Imachi spent about 12 years growing one such archaeon in the laboratory before they could look at a living cell.
 - e.g. Science has no agreed definition of 'life'. Each working definition leaves viruses just inside or just outside.
 - **Patrick Forterre, the French scientist who studies viruses and early life:** Viruses are living beings in their own right, and they have shaped every branch. A tree without them is missing most of the players.
@@ -224,26 +224,26 @@ Drawing the tree of life is unfinished work. Scientists have named about 20 lakh
 ### People use family trees of life to track diseases, find medicines and choose what to protect · *defined*
 **Definition:** A tree of relatedness is a working tool. It lets people predict what an unstudied species is like from what their relatives are like.
 
-Close cousins tend to share features, including ones nobody has looked for yet. This makes the tree useful. When a new illness spreads, scientists read the DNA of the virus from many patients and draw the family tree of the virus. The tree shows where the virus came from and how fast new forms arise. When a plant yields a useful medicine, chemists search that plant's close relatives for similar ones. And people who protect wildlife use the tree to notice species who sit alone on a long branch, with no close relatives left. Losing such a species loses a whole old branch.
-- e.g. During the COVID-19 illness that began in 2019, family trees of the virus were redrawn every week from samples sent in by laboratories around the world, including in India.
+Close cousins tend to share features, including ones nobody has looked for yet. For example, if the skin of one frog species holds a chemical that fights germs, chemists check her close cousins first, since they may hold a similar one. This makes the tree useful. When a new illness spreads, scientists read the DNA of the virus from many patients and draw the family tree of the virus. The tree shows where the virus came from and how fast new forms arise. When a plant yields a useful medicine, chemists search that plant's close relatives for similar ones. And people who protect wildlife use the tree to notice species who sit alone on a long branch, with no close relatives left. Losing such a species loses a whole old branch.
+- e.g. When COVID-19 began in 2019, laboratories around the world, including in India, sent in samples. Family trees of the virus were redrawn from them again and again.
 - e.g. Each year, trees of influenza viruses help decide which forms the next vaccine should prepare the body for.
-- e.g. The purple frog is on a list kept by the Zoological Society of London of species who are both rare and alone on an old branch.
+- e.g. The Zoological Society of London keeps a list of species who are both rare and alone on an old branch. The purple frog is on it.
 
 ## Mostly agreed
 - Fossils of animals who stand between two living groups turn up in rocks of the predicted age. *How we know:* In 2004, Neil Shubin, Edward Daeschler and Farish Jenkins went looking for an animal between fish and four-limbed animals. They chose rocks in Arctic Canada about 37 crore years old, because the tree said the fork should lie near that time. There they found Tiktaalik, a fish with a flat head, a neck and wrist-like bones in the fins.
 - Trees built from different genes of the same animals mostly agree with each other. *How we know:* If the animals were not related, there would be no reason for a tree built from one gene to match a tree built from another. Across hundreds of genes in mammals, the main branches come out nearly the same, and they match the tree built from bones.
-- Islands hold species whose nearest relatives live on the nearest mainland. *How we know:* The birds and reptiles of the Andaman and Nicobar Islands are most like those of nearby South-east Asia, and each island group has species found nowhere else. This is what a family tree predicts: a few arrivals, and descendants who changed in their new home.
+- Islands hold species whose nearest relatives live on the nearest mainland. *How we know:* The birds and reptiles of the Andaman and Nicobar Islands are most like those of nearby South-east Asia. Each island group also has species found nowhere else. This is what a family tree predicts: a few arrivals, and descendants who changed in their new home.
 
 ## How we found out
 **Carl Linnaeus, Jean-Baptiste Lamarck, Charles Darwin, Alfred Russel Wallace, Willi Hennig, Lynn Margulis, Carl Woese, George Fox, 1735 to 1977.** For most of history, people in many lands held that each kind of living being was separate and unchanging. It fitted what they saw: cats have kittens, never puppies. In Europe, thinkers also ranked the kinds on a ladder, from the least to the most perfect. In 1735 Carl Linnaeus of Sweden began sorting species into groups inside groups. He did not ask why life should sort so neatly. In 1809 Jean-Baptiste Lamarck of France argued that species change over time, though he kept the ladder. In 1837 Charles Darwin sketched a branching tree in a notebook. In 1858 he and Alfred Russel Wallace, who had reached the idea on his own in the islands of South-east Asia, made it public. Groups sit inside groups, they said, because they are branches of one family. In 1950 Willi Hennig gave strict rules for finding branches. In 1967 Lynn Margulis showed that branches can merge. In 1977 Carl Woese and George Fox, reading the chemical letters of microbes, found a great branch nobody had known.  
-*What people believed before:* Each kind of living being is separate and fixed, and the kinds can be ranked on one ladder from lowest to highest. It was believable because nobody sees a species change in one lifetime, and because humans do things no other animal does.
+*What people believed before:* Each kind of living being stays as it is. The kinds can be ranked on one ladder, from lowest to highest. This was easy to believe. Nobody sees a species change in one lifetime, and humans do things no other animal does.
 
 ## Challenging perspectives
 - **Among bacteria there is no tree at all, only a web of swapped genes.** (W. Ford Doolittle and Eric Bapteste, in papers from 1999 onwards; *debated*)  
   For: Different genes of the same bacterium often give different trees. In some groups, a large share of the genes arrived sideways from other species.  
   Against: Genes for the cell's basic machinery are seldom swapped, and trees built from them agree fairly well. Many scientists say this is enough to speak of a tree with a web laid over it.
 - **Life with thinking, tool-using animals was likely to appear, because life keeps arriving at the same answers.** (Simon Conway Morris, in books published in 1998 and 2003; *debated*)  
-  For: Eyes like a camera arose separately in octopuses and in animals with backbones. Flight arose separately in insects, birds, bats and the extinct pterosaurs. Large brains arose in apes, crows, elephants and dolphins.  
+  For: Camera-like eyes arose separately in octopuses and in animals with backbones. Flight arose on its own in insects, birds, bats and the flying reptiles of old. Big brains arose in apes, crows, elephants and dolphins.  
   Against: Stephen Jay Gould argued that chance events, such as the asteroid strike about 6.6 crore years ago, decided which lines survived. With only one Earth to study, nobody can run the test.
 - **The Dashavatara, the ten avatars of Vishnu, describes evolution: first a fish, then a tortoise, then a boar, then a lion-man, then humans.** (Writers and teachers in India since the late 1800s who compare the Dashavatara with Darwin's theory; *minority*)  
   For: The order from a water animal to a land animal to humans is similar to the order in which these groups appear among fossils. It shows that the old storytellers thought of life as changing in stages.  
@@ -259,13 +259,13 @@ You have sorted seven animals and drawn their family tree. Now we ask what it me
 *Habit it breaks:* We speak of 'higher' and 'lower' animals, and we picture humans at the top of life. That habit turns a family into a ranking, and puts us outside and above our own relatives. The drawing shows that the ranking comes from how the page is laid out.  
 *Evidence:* The same seven animals and the same forks gave two drawings with the tips in a different order. Nothing about who shares which ancestor changed when the order changed.
 
-- *who am i:* You are one tip on a tree where every other tip is a relative. The bones of your arm, the hair on your skin and the code in your cells were handed down to you by ancestors you share with bats, frogs and fish. To know yourself fully, you have to know the family.
+- *who am i:* You are one tip on a tree where every other tip is a relative. Your arm bones, your hair and the code in your cells were all handed down to you. You share the arm bones with frogs and bats, the hair with bats, and the code with every living being. To know yourself fully, you have to know the family.
 - *what is life:* Life on Earth looks like many separate kinds. The tree shows one unbroken line of parents and young that has branched for more than 350 crore years. Every living being today is the same old life, still going, in a different shape.
 - *what is this world:* The world is not a stage with humans in front and other beings as scenery. Every being you meet has a line as long as yours, and has solved the problem of staying alive in their own way. You live among relatives.
 
 A family tree is drawn from plain evidence: shared bones, shared hair, shared code. Follow the evidence and you find no point where your family stops and the rest of life begins. The line between 'us' and 'them' moves depending on how far back you look, and far enough back there is no 'them'. Consciousness is the ground from which all these lines arise, and each living being is that one ground looking out through a different body. Many scientists accept the kinship and not this last step, and their view is given below.
 
-- **Kaniyan Pungundranar, a Tamil poet of the Sangam age, in a poem kept in the Purananuru:** Every town is our home town, and everyone is our kin. (The poet was speaking of people. The lesson's science stretches the same thought further: the doubling of ancestors shows that all people are cousins, and the shared code shows that all living beings are.)
+- **Kaniyan Pungundranar, a Tamil poet of the Sangam age, in a poem kept in the Purananuru:** Every town is our home town, and everyone is our kin. (The poet was speaking of people. The lesson's science stretches the same thought further. The doubling of ancestors shows that all people are cousins, and the shared code shows that all living beings are.)
 - **The Isha Upanishad:** One who sees all beings in the Self, and the Self in all beings, does not turn away from anyone. (The sage speaks of one Self, which is a teaching and not a measurement. The tree gives a smaller, checkable fact that points the same way: there is no being on Earth with whom you share no ancestor.)
 - **The Lakota people of North America, in the phrase 'Mitakuye Oyasin':** The phrase is usually translated as 'all my relations'. It is said to honour the kinship of people with animals, plants, rivers and stones. (The Lakota held this long before DNA was read. For animals and plants, the tree now gives the same kinship as a finding. For rivers and stones, science makes no such claim.)
 - Science (settled): All living beings studied so far use DNA and nearly the same code, which is strong evidence that they share ancestors.
@@ -385,7 +385,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
   *Parent does:* Count the features that each pair has in common, counting only the boxes where both say yes. Do this for the bat and the cat, for the bat and the crow, and for the bat and yourself. Write the three numbers beside the table.  
   *Parent says:* How many features does the bat share with the cat? With the crow? With you?  
   *Child mode:* Count the yes boxes shared by the bat and the cat. Then the bat and the crow. Then the bat and you.
-  - Note: Expect bat and cat 4, bat and crow 3, bat and child 4. The table can say the bat is a closer cousin of the cat than of the crow. It cannot say whether the bat is closer to the cat or to the child, and the lesson says so honestly: DNA is needed for that.
+  - Note: Expect bat and cat 4, bat and crow 3, bat and child 4. The table can say the bat is a closer cousin of the cat than of the crow. The table cannot say whether the bat is closer to the cat or to the child. The lesson says so honestly: DNA is needed for that.
 - **s4 (5 min)**  
   *Parent does:* Draw groups inside groups. First a big ring around all seven animals and write 'backbone'. Then a ring inside it around every animal with four limbs. Then a ring around every animal with a water-bag egg or birth. Then a ring around every animal with hair and milk.  
   *Parent says:* Which animal is left outside the 'four limbs' ring? Which animal is left outside the 'water-bag' ring? Which are inside the smallest ring?  
@@ -437,7 +437,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
   *Child mode:* Write cat, bat, crow and frog on four cards. A grown-up cuts the strips. Tape one card to the end of each of four strips.
   - Note: If you have no paper fasteners, tie strips together with a knot of wool through the holes, loosely enough to turn. If you have no card, fold stiff paper twice to make a strip.
 - **a2s2 (7 min)**  
-  *Parent does:* Join the cat strip and the bat strip at one fork, using a paper fastener through both holes. Join their stem to the crow's strip at a second fork. Then join that stem to the frog's strip at a third fork. Check that every joint turns.  
+  *Parent does:* Put the end holes of the cat strip, the bat strip and one spare strip (the stem) on top of each other. Push a paper fastener through all three. This is the first fork. Do the same with the stem, the crow strip and a second spare strip, then with that stem, the frog strip and a third spare strip, which is the root. Check that every joint turns.  
   *Parent says:* Cat and bat join first. Then the crow joins them. Last, the frog joins all three. Does the tree you built have the cousins in the right order?  
   *Child mode:* Join the strips at three forks. The joints must turn. Cat and bat join first, then the crow, then the frog.
   - Note: This is the order a feature table gives: hair and milk joins the cat and the bat. Then a water-bag egg joins the crow. Last the frog, whose eggs have no shell.
@@ -453,7 +453,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
   *Parent does:* Fold the strip in half and count the sections: 2. Fold it in half again: 4. Keep folding, counting after each fold, until you have made five folds. Write the numbers as you go. Open the strip and count the 32 sections.  
   *Parent says:* Each fold is one splitting of every bacterium into two. After each fold, how many bacteria do you have?  
   *Child mode:* Fold the strip in half. Count the sections. Fold again and count again. Do this five times.
-  - Note: Some bacteria can split in under an hour, so five splittings can take only a few hours. A real strip cannot be folded many more than seven times, but the numbers go on doubling.
+  - Note: Some bacteria can split in under an hour, so five splittings can take only a few hours. A paper strip is very hard to fold more than about seven times, but the numbers go on doubling.
 - **a3s2 (5 min)**  
   *Parent does:* Now read the same numbers backwards. Say: one being has 2 parents, 4 grandparents, 8 great-grandparents. The number of places for ancestors doubles with every generation back. Write the numbers 1, 2, 4, 8, 16, 32 on the strip, and write 'generations back' on the other side.  
   *Parent says:* Going forwards, one cell becomes two. Going backwards, one being has two parents. Why do both follow the same pattern?  
@@ -467,7 +467,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
 ### a4 · Look-alikes or relatives? Two clues for each pair (15 min)
 - **record:** Draw two columns, 'Probably close cousins' and 'Look-alikes only'. Write the six pairs in the columns, with the second clue for each.
 - **a4s1 (4 min)**  
-  *Parent does:* Write these six pairs on slips, one pair on each: bat and crow, dolphin and shark, cat and tiger, butterfly and crow, dolphin and cow, mushroom and a tree. Read each pair and say how they look alike.  
+  *Parent does:* Write these six pairs on slips, one pair on each. The pairs are bat and crow, dolphin and shark, cat and tiger, butterfly and crow, dolphin and cow, and mushroom and a tree. Read each pair and say how they look alike.  
   *Parent says:* Two animals can look alike for different reasons. We will look for a second clue in each pair. What clue could you check inside a body?  
   *Child mode:* Write the six pairs on slips. For each pair, say how they look alike.
   - Note: Second clues: hair and milk (a mammal's feature), a backbone, and how the animal gets food. Pairs: bat and crow look alike by wings, but the bat has hair and milk like a cat. Dolphin and shark look alike by shape, but the dolphin has hair and milk like a cow. Cat and tiger share nearly everything. Butterfly and crow have wings, but the butterfly has no backbone. Dolphin and cow share milk. A mushroom and a tree stay in one place, but DNA puts the mushroom nearer to animals.
@@ -509,7 +509,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
   *Parent says:* Which features are you not sure about? Where could you check?  
   *Child mode:* Check each feature in a book. Put a star by any being you only found in a picture.
 - **p1s6 (20 min)**  
-  *Parent does:* Draw a table with the six beings down the side and the features across the top. Choose features that split the beings, such as backbone, four limbs, hair and milk, feathers, and whether the being takes in food made by others. Draw rings inside rings from the table.  
+  *Parent does:* Draw a table with the six beings down the side and the features across the top. Choose features that split the beings. Good ones are backbone, four limbs, hair and milk, feathers, and whether the being takes in food made by others. Draw rings inside rings from the table.  
   *Parent says:* Which feature separates the plant from the others? Which separates the small animal from the animals with backbones?  
   *Child mode:* Draw the table. Draw groups inside groups. Which being leaves the rings first?
   - Note: Expect the plant to leave first. In real trees, the fungus and the animals sit together and the plant sits apart. If you have yeast, it tests the 'takes in food made by others' column. The table cannot split every pair.
@@ -537,7 +537,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
   *Child mode:* Try a level row, a circle and a mobile. Which one leaves no tip higher than another?
   - Note: A circle is the best-known fix. A mobile can be made from a coat hanger and thread.
 - **ch1s3 (9 min)**  
-  *Parent does:* Try a surprising fix. Draw the tree as a banyan, with the root in the trunk and the tips as hanging roots that all reach the ground. Or draw a rangoli with the root at the centre. Or lay the tree on the floor and let seven children stand as the tips. Pick one.  
+  *Parent does:* Try a surprising fix. Draw the tree as a banyan. Put the root in the trunk, and draw the tips as hanging roots that all reach the ground. Or draw a rangoli with the root at the centre. Or lay the tree on the floor and let seven children stand as the tips. Pick one.  
   *Parent says:* A banyan has many trunks, and no one trunk is the top. Could that be a picture of life?  
   *Child mode:* Try a banyan, a rangoli or a floor tree. Pick one and draw it.
   - Ask: What does a banyan show that a ladder cannot? (good: Many branches reaching the ground, with no one at the top.; The branches grow back to the same ground.)
@@ -564,7 +564,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
    **Answer:** ['Animals', 'Animals with backbones', 'Mammals', 'Cats']. *Why:* Each group sits inside the one before it. Every cat is a mammal, every mammal has a backbone, and every animal with a backbone is an animal.
 7. (write) Name two body parts you share with a cat. Say why sharing them points to a common ancestor.  
    **Answer:** Two body parts such as a backbone, hair, four limbs or the bones of the arm. A good answer says the shared parts are best explained if the cat and the child inherited them from one ancestor.. *Why:* A strong answer names two shared parts and gives a reason from inheritance, not just 'we both have them'.
-8. (draw) Draw a tree of a cat, a bat and a crow. Let the cat and bat meet nearer the tips. Label a tip, a branch and a fork.  
+8. (draw) Draw a cat, bat and crow tree. Join the cat and bat first. Label a tip, a branch and a fork.  
    **Answer:** Three tips at the same level. The cat and bat lines join at a fork near the tips. That fork's line joins the crow's line at a fork lower down. The labels show a tip, a branch and a fork.. *Why:* The tree must show the cat and bat at the first fork. The order of the tips does not matter.
 9. (mcq) Which of these is an ancestor of a puppy?  
    Options: Her mother / A kitten next door / A puppy from the same litter  
@@ -578,17 +578,17 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
 13. (mcq) Which new finding could move a branch on a tree drawing?  
    Options: Drawing the tree bigger / Colouring the branch red / DNA showing a different nearest cousin  
    **Answer:** DNA showing a different nearest cousin. *Why:* A tree is a claim made from evidence, so new evidence can move a branch. Size and colour change the look of the page, not the claim.
-14. (write) Think of one animal you saw this week. Name one feature a close cousin of hers should share, and one a distant cousin may lack.  
+14. (write) Think of an animal you saw this week. Name a feature her close cousin shares, and one a distant cousin may lack.  
    **Answer:** Any reasonable pair. For example, a pigeon's close cousin, the dove, also has feathers and a beak, while a distant cousin such as a lizard has scales instead.. *Why:* A good answer separates a feature that nearer cousins share from one that distant cousins may lack.
 15. (odd) Which is the odd one out: a bat's wing, a child's arm, a whale's flipper, a butterfly's wing?  
-   **Answer:** The butterfly's wing, because it is not built from arm bones. *Why:* The first three hold the same bones, one then two then wrist and finger bones. A butterfly's wing is a thin sheet of her outer skin with no limb bones inside.
+   **Answer:** The butterfly's wing, because that wing is not built from arm bones. *Why:* The first three hold the same bones, one then two then wrist and finger bones. A butterfly's wing is a thin sheet of her outer skin with no limb bones inside.
 ### Evidence and look-alikes (stretch) (stretch, 15 questions)
-1. (mcq) The cat and bat tips meet at fork F1. F1 meets the gecko tip at F2. F2 meets the frog tip at F3. Which pair is the most distant cousins?  
+1. (mcq) Cat and bat meet at fork F1. F1 meets the gecko at F2, and F2 meets the frog at F3. Which pair is most distant?  
    Options: Cat and frog / Cat and bat / Cat and gecko  
    **Answer:** Cat and frog. *Why:* The pair that must go down to the lowest fork are the most distant. The cat and the frog meet only at F3. The cat and bat meet at F1, and the cat and gecko at F2.
 2. (truefalse) If two animals share a feature, they must share a recent common ancestor.  
    **Answer:** False. *Why:* False. Wings arose separately in bats and in birds. A feature that arose twice says little about who is close.
-3. (write) What new finding would count as evidence against the idea that a bat is closer to a cat than to a crow? Name one kind of finding.  
+3. (write) What finding would count against the idea that a bat is closer to a cat than to a crow?  
    **Answer:** Any reasonable finding. For example, DNA from many genes that puts the bat next to the crow. A good answer says what would be seen and why it would matter.. *Why:* A strong answer names a kind of evidence that could be found, and says how it would point away from the cat.
 4. (match) Match each pair of look-alikes to the way of living that made them look alike.  
    **Answer:** dolphin and shark → swimming fast; bat and crow → flying; mole and mole cricket → digging in soil; mushroom and a tree → staying in one place. *Why:* In each pair the likeness comes from the way of living, and the beings are not close cousins. DNA and body clues show that.
@@ -596,15 +596,15 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
    **Answer:** ['Cat', 'Crow', 'Rohu', 'Mushroom', 'Jasmine']. *Why:* Cats are mammals like you. Crows are also animals with backbones. Rohu are animals with backbones too, but their line split off earlier. Mushrooms are fungi and are nearer to animals than the jasmine is. Plants split off earlier.
 6. (sort) Sort each claim by how scientists regard it.  
    **Answer:** Every cell studied so far keeps its instructions in DNA → Agreed; Viruses belong on the tree of life → Still argued; Cats and tigers share an ancestor → Agreed; 'Fish' is a proper group → Still argued; The root of the tree has one fixed place → Still argued. *Why:* Shared DNA and a shared cat ancestor are well supported. Whether viruses belong, whether 'fish' is a group, and where the root lies are open.
-7. (write) Two bacteria of different species have an almost identical gene that their close cousins lack. Would you draw a tree or a web, and why?  
+7. (write) Two bacteria of different species share a gene that their close cousins lack. Tree or web? Say why.  
    **Answer:** A web, or a tree with a sideways link. A gene found in two distant species but missing from their close cousins fits a gene passed sideways. A good answer names horizontal gene transfer and says a single tree cannot show it.. *Why:* The pattern fits genes passing sideways. A strong answer gives that reason and says the tree is still fine for most other genes.
-8. (draw) Draw a tree of yeast, a jasmine and a child. Show the child and the yeast meeting at a fork after the jasmine's line split off.  
+8. (draw) Draw yeast, a jasmine and a child. Show the child and yeast meeting at a fork after the jasmine split off.  
    **Answer:** Three tips level. The yeast and the child lines join at one fork. Their joined line meets the jasmine's line at a fork lower down. The tips can be in any order.. *Why:* Fungi are nearer cousins of animals than of plants, so the first fork joins yeast and child.
 9. (perspective) Should the everyday word 'fish' be kept?  
    **Answer:** Answers vary. A strong answer says that a branch-only name follows the history, and that an everyday name serves a different purpose.. *Why:* Both views have a real use: names for history, and names for daily life. Neither is simply wrong.
 10. (mcq) A bacterium splits in two every hour. Starting from one, how many are there after 5 hours?  
    Options: 10 / 25 / 32  
-   **Answer:** 32. *Why:* Each hour doubles the number: 1, 2, 4, 8, 16, 32. Adding 2 each hour gives 10, and multiplying 5 by 5 gives 25. Neither fits what splitting does.
+   **Answer:** 32. *Why:* Each hour doubles the number: 1, 2, 4, 8, 16, 32. Multiplying 5 by 2 gives 10, and multiplying 5 by 5 gives 25. Neither fits what splitting does.
 11. (count) A tree has 12 tips, and every fork splits into exactly two branches. How many forks does it have?  
    **Answer:** 11. *Why:* The pattern is one fewer fork than tips. 2 tips have 1 fork, 3 tips have 2 forks. So 12 tips have 11 forks.
 12. (truefalse) If a lion and a tiger can have young together, then they must be the same species.  
@@ -612,24 +612,24 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
 13. (mcq) Why are the tips of the tree a little fuzzy?  
    Options: Scientists have not looked at them / Where one species ends is partly a line people draw / Species keep changing into each other daily  
    **Answer:** Where one species ends is partly a line people draw. *Why:* Many definitions of a species exist and none fits every case. The tip is blurred because the question of where one kind ends is partly a choice. It is not because nobody has looked, and species do not change into each other in a day.
-14. (write) A friend says humans are at the top because we are the cleverest. Give two reasons from the tree that 'top' is the wrong word, and one thing to say in her favour.  
+14. (write) A friend says humans are on top because we are cleverest. Give two reasons from the tree against 'top', and one thing in her favour.  
    **Answer:** Two reasons, such as: all tips alive today have had the same time to change, and a bacterium's line is as old as ours. In her favour: humans do some things, such as writing, that no other being does.. *Why:* A strong answer gives reasons from the tree, and is fair to the friend by naming something true in what she says.
 15. (odd) Which is the odd one out: a tree, a bush, a web, a ladder?  
    **Answer:** A ladder, because it is the only one with a top and a ranking. *Why:* A tree, a bush and a web are all pictures of branching and joining. A ladder is a line from low to high, which is the picture scientists have moved away from.
 ### Webs, evidence and open questions (challenge) (challenge, 15 questions)
 1. (mcq) Which finding would count against a tree that puts mushrooms nearer to animals than to plants?  
    Options: Hundreds of genes giving a tree with mushrooms beside plants / Mushrooms stay in one place / Mushroom cell walls hold chitin like an ant's shell  
-   **Answer:** Hundreds of genes giving a tree with mushrooms beside plants. *Why:* A tree is tested by evidence. Many genes putting the mushroom beside the plant would count against it. Staying in one place is a look, and it is also what plants do, so it cannot decide. Chitin supports the animal link, so it counts for the tree.
+   **Answer:** Hundreds of genes giving a tree with mushrooms beside plants. *Why:* A tree is tested by evidence. Many genes putting the mushroom beside the plant would count against it. Staying in one place is a look, and it is also what plants do, so it cannot decide. Chitin supports the animal link, so chitin counts for the tree.
 2. (truefalse) A tree built from one gene is as trustworthy as a tree built from hundreds of genes.  
    **Answer:** False. *Why:* False. One gene can mislead, for example if it was passed sideways. When trees from many genes agree, scientists trust the branch more.
 3. (mcq) A bacterium gets a gene from a different species. Which picture of life does this challenge?  
    Options: All living beings have ancestors / Genes pass only from parent to young / Fossils are found in rock  
    **Answer:** Genes pass only from parent to young. *Why:* A plain tree assumes genes pass only down a line. A gene handed sideways breaks that rule for that gene. It does not threaten the finding that all living beings have ancestors.
-4. (write) Some scientists think life tends to arrive at similar answers, such as eyes. Others think chance decided which lines survived. If we found animals on another world, what would you look for to help decide?  
+4. (write) One view says life tends to reach similar answers, such as eyes. Another says chance decided. What would you look for on another world?  
    **Answer:** A good answer says what to look for. Eyes, limbs or brains like ours would favour the first view. Very different answers would favour the second. It notes that one world is only one test.. *Why:* A strong answer connects what we would see on another world to one of the two views and admits that no single case settles it.
 5. (sort) Sort each event as a tree event or a web event.  
    **Answer:** A cat-like ancestor's descendants split into tigers and small cats → Tree event; A bacterium hands a loop of DNA to another species → Web event; A free-living bacterium is taken in and stays as a part of a larger cell → Web event; An ancestor of the mammals splits into two lines → Tree event; Viral DNA enters an ancestor's DNA and stays → Web event. *Why:* Splitting into two lines is a fork on a tree. Passing genes or whole cells across is a link between branches, which is why some scientists draw a web.
-6. (order) F1 splits the frog from five others. F2 splits the rohu from six others. F3 splits the mammals from the gecko and crow. Order the forks, oldest first.  
+6. (order) F1 splits the frog from five others, F2 the rohu from six, F3 the mammals from two. Order the forks, oldest first.  
    **Answer:** ['F2', 'F1', 'F3']. *Why:* The rohu splits off first, then the frog, then the last fork. Each fork is younger than the forks below it.
 7. (write) What would count as evidence that life began more than once on Earth?  
    **Answer:** A good answer names a living being or fossil whose cells use a different code, so that she shares no ancestor with other life. It notes that none has been found.. *Why:* A strong answer names a kind of finding that could be seen, and says that the evidence so far does not settle it.
@@ -700,12 +700,14 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
 14. (mcq) A scientist says 'fish' is not a proper group when only branches count. What is her reason?  
    Options: A proper group holds an ancestor and all her descendants / Fish have no ancestors / Fish cannot be sorted by looks  
    **Answer:** A proper group holds an ancestor and all her descendants. *Why:* Only a group with one ancestor and every descendant counts as a clade. The ancestor of all fish also has descendants such as frogs and people, so a group of 'fish' that leaves them out is not a clade. Fish do have ancestors, and everyday words are still useful.
-15. (mcq) A new virus spreads. Why do scientists draw its family tree from samples of many patients?  
-   Options: To decide which form is higher / To prove viruses are alive / To see where it came from and how it is changing  
-   **Answer:** To see where it came from and how it is changing. *Why:* A tree of the virus samples shows which forms are close relatives and where new forms arose. That helps decide what to do next. It does not rank forms, and it does not settle whether viruses are alive, which scientists still argue about.
+15. (mcq) A new virus spreads. Why do scientists draw the family tree of the virus from samples of many patients?  
+   Options: To decide which form is higher / To prove viruses are alive / To see where the virus came from and how the virus is changing  
+   **Answer:** To see where the virus came from and how the virus is changing. *Why:* A tree of the virus samples shows which forms are close relatives and where new forms arose. That helps decide what to do next. The tree does not rank forms, and it does not settle whether viruses are alive, which scientists still argue about.
 
 ## Applications
-- A hospital laboratory in your own city may send samples of a germ to a central laboratory. The germs' genes are compared, and the family tree shows whether a set of cases came from one source or from several.A zoo or a wildlife park uses the tree to plan which animals can safely share an enclosure, because close cousins often share the same diseases. This is a guide, not a rule.When a plant gives a useful medicine, chemists look at the plant's close relatives on the tree for similar substances. Close cousins often share chemicals, though this is only a guide.
+- A hospital laboratory in your own city may send samples of a germ to a central laboratory. The germs' genes are compared. The family tree shows whether a set of cases came from one source or from several.
+- A zoo or a wildlife park uses the tree to plan which animals can safely share an enclosure, because close cousins often share the same diseases. This is a guide, not a rule.
+- When a plant gives a useful medicine, chemists look at the plant's close relatives on the tree for similar substances. Close cousins often share chemicals, though this is only a guide.
 - Plant breeders look at the wild relatives of a crop such as rice for useful features. Close cousins can share them, such as the strength to survive a disease.
 - Wildlife scientists use the tree to find species who sit alone on a long branch with no close relatives left. Losing such a species would lose a whole old branch, so some conservation lists give them extra care.
 - A forensic laboratory can read DNA from a scrap of skin or meat. It finds where the DNA fits on the tree and names the species. This helps officials who check the sale of wild animals.
