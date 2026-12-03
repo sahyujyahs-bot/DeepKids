@@ -692,7 +692,7 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 - Twelve children go to school. One bus carries all twelve. A car carries 4 children. How many cars would be needed? One bus takes the road space of about 3 cars. Fifty children go to a big school. How many cars would they need, and which way uses less road space? **12 children need 3 cars, about the same road space as the bus. 50 children need 13 cars, but one bus. A full bus uses far less road space.**. 12 ÷ 4 = 3, which you can count as 4, 8, 12. So for 12 children the bus and the 3 cars take about the same road space. For 50 children, 50 ÷ 4 is 12 and 2 left over, so 13 cars are needed. 13 cars take far more road space than one bus, and one bus has one driver and one engine. A bus saves space when it is full. (queues `math.addition-subtraction.word-problems.L1`)
 
 ## Song
-Look Right, Look Left, Look Right (sci.community.L1): Topic-level song
+Look Left, Look Right, Look Left (sci.community.L1): Topic-level song
 
 ## Links
 

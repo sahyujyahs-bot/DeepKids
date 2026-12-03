@@ -1,0 +1,66 @@
+{
+ "unit": "sci.day-night-seasons.time-zones.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "The Earth's spin fixes the poles and the equator, but nothing in nature marks a first line of longitude. People have used many starting lines. In 1884, a meeting of about 25 countries agreed to use the line through Greenwich."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The equator belongs to the Earth. The Prime Meridian belongs to us. A spinning ball looks the same all the way round, so any line from pole to pole could be number 0. Indian astronomers counted from a line through Ujjain. The Greek astronomer Ptolemy, about 150 CE, counted from islands in the Atlantic Ocean. French maps counted from Paris. By the 1800s, ships carried maps with a dozen different zeros, and that was dangerous. In October 1884, delegates from about 25 countries met in Washington, in the United States, and voted for Greenwich. Most of the world's sea charts already used it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "They argued from use: nearly two of every three ships in the world already steered by charts based on Greenwich. Choosing it would force the fewest people to change."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries, sailors could find their latitude from the Sun and stars, but not their longitude. Ships were lost for want of it. In 1707, four British warships struck rocks off the Scilly Isles, and well over a thousand sailors drowned. In 1714 the British parliament offered a huge prize for a way to find longitude at sea. Everyone knew that a clock keeping home time would do it. But most learned people held that no clock could ever keep good time on a rolling, damp ship. Isaac Newton said so. It was believable, because every clock of the day ran on a swinging pendulum, which a ship's motion upsets. They expected the answer to come from the sky. John Harrison, a carpenter's son from Yorkshire with little schooling, spent about forty years building clocks to prove otherwise. In 1761 his fourth clock, a large watch, sailed to Jamaica. After about two months it was wrong by about 5 seconds. The prize board, led by astronomers, delayed paying him for years. He received the last of his reward in 1773, aged eighty."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.4.why_open",
+   "value": "By 2035, leap seconds are due to stop, under the 2022 vote. Nobody has decided what will be done when the gap between atomic time and the Sun grows large. That choice has been left to people of the future."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "The whole country would gain evening daylight, and they argued that it would save electricity. There would still be only one time, so no border inside the country."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.who",
+   "value": "Gladys West, an American mathematician"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Kaniyan Pungundranar, in the Purananuru, the poem on every town as home"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Nagarjuna, Mulamadhyamakakarika, the chapter on the two truths"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Aitareya Brahmana, the passage on the Sun that never sets"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 3 Dec 2026: unverified, no source found in a quick search: Ahuja and Sen Gupta (half-hour proposal; text now says 'argued that it would save electricity', no size given); Hanke and Henry one-world-clock proposal; Gladys West's years of work (her 2018 Air Force Hall of Fame honour was confirmed); the satellite zero line about 102 metres east of the Greenwich strip; the Tropic of Cancer's eight states and its drift of about 15 metres a year; 27 leap seconds added since 1972 (count); the Earth spinning slightly faster from about 2020; leap seconds adding up to about a minute in a hundred years (a rough estimate, not sourced); Harrison's last payment in 1773 at age eighty; the 1707 Scilly disaster; Ptolemy about 150 CE, Hipparchus about 150 BCE and Al-Biruni about 1030 CE; US and Canadian railways on 18 November 1883 and Sandford Fleming 1879; France keeping Paris time until 1911; Survey of India maps from the Madras Observatory; Ujjain as the Surya Siddhanta prime meridian; the kamal; Kiribati 1995 and Samoa 2011 date changes; India drifting about 5 centimetres a year; Eratosthenes about 240 BCE and about 7 degrees; Wells 1963 (about 400 days in the Devonian year confirmed, the 380 million years and 22 hour day not checked); Stephenson's eclipse records; olive ridley beaches, the Putman and Lohmann loggerhead study, Amur falcon route (about 22,000 km a year and Nagaland stop confirmed); hoolock gibbons; Descartes, Augustine and Rovelli; Bagan time in Assam tea gardens (kept 'reported'); zero shadow day dates at Chennai (sources give 21 April or 24 April and 18 to 21 August, text says 'late April and mid August'); city longitudes and latitudes (rounded, not checked to a source); the speed at the equator and the AM/PM sums (arithmetic only).",
+    "Checked 3 Dec 2026: unverified, a news report dated October 2026 says the global timekeeping body decided to end leap seconds from 2027. The 2022 vote to stop by 2035 is confirmed and the text says 'by 2035'. Founder to decide whether to update to the newer date once an official source (BIPM) confirms it.",
+    "Checked 3 Dec 2026: unverified, verse wording for Purananuru 192, Mulamadhyamakakarika 24.8 to 24.10 and Aitareya Brahmana 3.44: the text is a paraphrase and the sources are now named generally; a translator check is still wanted."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

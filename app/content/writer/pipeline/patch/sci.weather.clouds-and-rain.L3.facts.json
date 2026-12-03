@@ -1,0 +1,63 @@
+{
+ "unit": "sci.weather.clouds-and-rain.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "Ooty is about 2,200 metres above sea level, and is usually about 8 to 10 degrees Celsius cooler than Coimbatore on the plain below."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Agumbe, on the sea-facing side of the Western Ghats in Karnataka, gets about 7,000 millimetres a year. Bengaluru, further inland, gets about 1,000."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Draw a baseline on the page. Write five places along it. They are Mawsynram in Meghalaya, Agumbe, Mangaluru and Bengaluru in Karnataka, and Jaisalmer in Rajasthan. Here is about how much rain each gets in a year. Mawsynram gets about 11,800 millimetres. Agumbe gets about 7,000. Mangaluru gets about 3,500. Bengaluru gets about 1,000. Jaisalmer gets less than 250."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "School pictures show water going round one neat circle: sea, cloud, rain, river, sea. The real journey has many paths. Most rain, more than three-quarters, falls straight back onto the sea. A molecule of water stays in the air for about 5 to 10 days on average, depending on how it is counted. In a river it may stay for weeks, and in the ocean for about 3,000 years. In deep groundwater it can stay for thousands of years, and ice in Antarctica has kept water for more than 8 lakh years. Living beings and people are paths too. Dams, canals, borewells, taps and drains now move a large share of the land's water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "A study led by Roxy Mathew Koll in Pune, in 2017, found that widespread extreme rain events over central India were changing. They had become about three times as common since 1950."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "This beetle lives where almost no rain falls. It faces the morning fog wind and tilts its body head-down, and drops of fog gather on its back and roll towards its mouth. Scientists once thought that tiny bumps on the shell did the work, and now think that the head-down stance matters more. For the beetle, condensation is drinking water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.who",
+   "value": "Kalidasa, in an early verse of the Meghaduta, probably 1,500 to 1,600 years ago"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.11",
+   "value": "Thirukkural 11 and 17, Chandogya Upanishad 6.10, Tao Te Ching 8, Meghaduta (an early verse), Arthashastra Book 2, Brihat Samhita."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.2.explanation",
+   "value": "After 1948 she led the making of weather instruments in India, so that more could be built at home. Before her work, most had to be bought from abroad."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 3 Dec 2026: unverified, Luke Howard's cloud names (1802), Lamarck's cloud names (1802), John Aitken's dust-nuclei jars (1880), and the years for Wegener (1911) and Bergeron (1930s) were not each found in a source. The process itself is confirmed.",
+    "Checked 3 Dec 2026: unverified, the Arthashastra rain bowl and regional rainfall list (Book 2, chapter not printed), the Brihat Samhita chapters (none printed), Kalidasa's date, and the 2003 United States review of cloud seeding were not found in a source.",
+    "Checked 3 Dec 2026: unverified, the wording of Thirukkural 11 and 17, Chandogya Upanishad 6.10, Tao Te Ching 8, and Madhvacharya's reading of 6.10 was not retrieved. Each text is a paraphrase.",
+    "Checked 3 Dec 2026: unverified, Anna Mani's instrument work at the India Meteorological Department after 1948, mitti attar from Kannauj, living root bridges of the Khasi and Jaintia people, Aadi Perukku, and the Thoothukudi rains, salt making and cholam sowing were not found in a source.",
+    "Checked 3 Dec 2026: unverified, body water (more than half, mostly replaced within a few weeks), a large tree giving off a hundred litres or more on a hot day, and a cumulonimbus top of 12 kilometres or more were not found in a source."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
