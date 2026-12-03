@@ -742,7 +742,2667 @@
    "Chandogya Upanishad fig seed teaching, the Buddha's dependent arising, and Darwin's closing lines, all paraphrased without verse numbers or exact quotation."
   ],
   "flashcard_words": [
-   "cell", "nucleus", "molecule", "atom", "DNA", "strand", "double helix", "helix", "sugar", "phosphate", "nanometre", "base", "base pair", "pairing rule", "enzyme", "genome", "chromosome", "gene", "protein", "amino acid", "RNA", "messenger RNA", "uracil", "codon", "genetic code", "ribosome", "transfer RNA", "metaphor", "gene regulation", "heredity", "trait", "biological parent", "mutation", "sickle cell disease", "population", "X-ray", "virus", "bacterium", "mitochondria", "DNA sequencing", "gene editing", "evolution", "ancestor", "life"
+   "cell",
+   "nucleus",
+   "molecule",
+   "atom",
+   "DNA",
+   "strand",
+   "double helix",
+   "helix",
+   "sugar",
+   "phosphate",
+   "nanometre",
+   "base",
+   "base pair",
+   "pairing rule",
+   "enzyme",
+   "genome",
+   "chromosome",
+   "gene",
+   "protein",
+   "amino acid",
+   "RNA",
+   "messenger RNA",
+   "uracil",
+   "codon",
+   "genetic code",
+   "ribosome",
+   "transfer RNA",
+   "metaphor",
+   "gene regulation",
+   "heredity",
+   "trait",
+   "biological parent",
+   "mutation",
+   "sickle cell disease",
+   "population",
+   "X-ray",
+   "virus",
+   "bacterium",
+   "mitochondria",
+   "DNA sequencing",
+   "gene editing",
+   "evolution",
+   "ancestor",
+   "life"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Cell",
+   "meaning": "The smallest living unit of a body. Cells are far too small to see without a microscope.",
+   "example": "Your skin is made of cells, and the new skin that closes a scrape is made by cells dividing.",
+   "art": "A skin scrape with a zoom circle showing many small cells."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The compartment inside most cells where the DNA is kept.",
+   "example": "A skin cell and a nerve cell each have a nucleus with a full set of DNA.",
+   "art": "A round cell with a smaller round nucleus in the middle."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together.",
+   "example": "A water molecule has 3 atoms, and a DNA molecule can have many crores.",
+   "art": "Three balls joined together to make a water molecule."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny piece of matter. Everything you can touch is made of atoms.",
+   "example": "A grain of salt holds more atoms than there are people on Earth.",
+   "art": "A salt grain with a zoom circle showing a tiny ball of dots, the atom."
+  },
+  {
+   "term": "DNA",
+   "meaning": "A very long, thin molecule found in nearly every cell. DNA holds the information that cells use to build and run a body. The letters stand for deoxyribonucleic acid.",
+   "example": "A neem tree, a house crow, a mushroom and a bacterium all have DNA.",
+   "art": "A twisted ladder inside the nucleus of a cell."
+  },
+  {
+   "term": "Strand",
+   "meaning": "One of the two long sides of the DNA ladder. A strand is a chain of sugars and phosphates with a base on each sugar.",
+   "example": "A DNA ladder has two strands that wind round each other.",
+   "art": "A long twisted ribbon with small coloured blocks along one side."
+  },
+  {
+   "term": "Double helix",
+   "meaning": "The shape of DNA, two strands wound round each other like a twisted ladder.",
+   "example": "Picture a rope ladder with the top held and the bottom twisted.",
+   "art": "A rope ladder twisted into a spiral."
+  },
+  {
+   "term": "Helix",
+   "meaning": "A shape that winds round like the thread of a screw.",
+   "example": "A spiral staircase is a helix.",
+   "art": "A spiral staircase seen from the side."
+  },
+  {
+   "term": "Sugar",
+   "meaning": "In DNA, a small ring of atoms that forms part of each strand's backbone. This is not the sugar you put in tea.",
+   "example": "Each rung's base is attached to a sugar on the strand.",
+   "art": "A small ring with a base attached."
+  },
+  {
+   "term": "Phosphate",
+   "meaning": "A group of atoms that joins one sugar to the next along a DNA strand.",
+   "example": "Sugars and phosphates alternate along each strand like beads.",
+   "art": "A chain of alternating small rings and small links."
+  },
+  {
+   "term": "Nanometre",
+   "meaning": "A unit of length. One nanometre is a millionth of a millimetre.",
+   "example": "A DNA ladder is about 2 nanometres wide.",
+   "art": "A ruler zooming in from a millimetre to a nanometre."
+  },
+  {
+   "term": "Base",
+   "meaning": "A small flat group of atoms on each sugar of a DNA strand. DNA has four kinds, called A, T, G and C.",
+   "example": "The order of bases along a strand is where the information is.",
+   "art": "Four small shapes labelled A, T, G and C."
+  },
+  {
+   "term": "Base pair",
+   "meaning": "Two bases meeting in the middle of the DNA ladder, one from each strand. They make one rung.",
+   "example": "An A on one strand pairs with a T on the other.",
+   "art": "A rung made of two coloured blocks meeting in the middle."
+  },
+  {
+   "term": "Pairing rule",
+   "meaning": "A always pairs with T, and G always pairs with C.",
+   "example": "If one strand reads A, T, G, G, C, the other strand must read T, A, C, C, G.",
+   "art": "Two strands side by side with matching coloured blocks."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A protein that speeds up a chemical change in a cell.",
+   "example": "The enzyme amylase in saliva starts breaking down the starch in rice as you chew.",
+   "art": "A small machine shape splitting a long chain into pieces."
+  },
+  {
+   "term": "Genome",
+   "meaning": "One complete set of a living being's DNA.",
+   "example": "One set of human DNA has about 300 crore base pairs.",
+   "art": "A long book with many pages stacked beside a cell."
+  },
+  {
+   "term": "Chromosome",
+   "meaning": "One long DNA molecule wound round proteins into a compact package.",
+   "example": "Humans have 46 chromosomes in most cells.",
+   "art": "A thread wound round small spools into a tight bundle."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A stretch of DNA that holds the information for making one protein or one working RNA molecule. Scientists use several definitions of gene, and none covers every case.",
+   "example": "A gene for the protein that carries oxygen in red blood cells is about 1,600 base pairs long.",
+   "art": "A short stretch of a DNA ladder highlighted in colour."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A molecule made of a chain of amino acids folded into a shape. Proteins do most of the work in a cell.",
+   "example": "Keratin in hair and nails and haemoglobin in blood are proteins.",
+   "art": "A tangled chain folded into a compact shape."
+  },
+  {
+   "term": "Amino acid",
+   "meaning": "One of the 20 kinds of small unit that make up proteins.",
+   "example": "A chain of amino acids folds up into a protein.",
+   "art": "Beads of different colours joined on a string."
+  },
+  {
+   "term": "RNA",
+   "meaning": "A molecule like DNA, usually with a single strand, that carries information and helps to build proteins.",
+   "example": "RNA uses the base uracil where DNA uses thymine.",
+   "art": "A single twisted strand with coloured blocks."
+  },
+  {
+   "term": "Messenger RNA",
+   "meaning": "A copy of one gene, made of RNA, that carries the gene's information out of the nucleus to where proteins are made.",
+   "example": "Cells in the pancreas make great numbers of messenger RNA copies of the insulin gene after a meal.",
+   "art": "A strand leaving the nucleus through a small door."
+  },
+  {
+   "term": "Uracil",
+   "meaning": "The base that RNA has in place of thymine. It is written U.",
+   "example": "Where DNA reads A, T, G, C, the matching RNA reads U, A, C, G.",
+   "art": "A base block labelled U beside one labelled T."
+  },
+  {
+   "term": "Codon",
+   "meaning": "A group of three bases in a row on messenger RNA. Each codon stands for one amino acid, or for stop.",
+   "example": "The codon A, U, G stands for the amino acid methionine and also means start.",
+   "art": "A strand of messenger RNA with groups of three coloured blocks circled."
+  },
+  {
+   "term": "Genetic code",
+   "meaning": "The table that says which codon stands for which amino acid.",
+   "example": "Almost every living being uses nearly the same genetic code.",
+   "art": "A table with codons on one side and amino acids on the other."
+  },
+  {
+   "term": "Ribosome",
+   "meaning": "A large cluster of RNA and protein that reads messenger RNA and joins amino acids into a protein.",
+   "example": "Every cell has many thousands of ribosomes.",
+   "art": "A messenger RNA strand threading through a ribosome that builds a chain."
+  },
+  {
+   "term": "Transfer RNA",
+   "meaning": "A small RNA molecule that brings one amino acid to the ribosome and pairs with one codon.",
+   "example": "Each transfer RNA has three bases that match one codon.",
+   "art": "A small clover-shaped molecule carrying a bead."
+  },
+  {
+   "term": "Metaphor",
+   "meaning": "A way of describing one thing by comparing it with another.",
+   "example": "Calling DNA a code or a blueprint is a metaphor borrowed from human writing and building.",
+   "art": "A DNA ladder with a pencil and a house plan beside it."
+  },
+  {
+   "term": "Gene regulation",
+   "meaning": "The way a cell controls which genes are in use, when, and how strongly.",
+   "example": "A skin cell makes a lot of keratin and a red blood cell makes haemoglobin, though both hold the same DNA.",
+   "art": "A switch panel with some genes lit and some dark."
+  },
+  {
+   "term": "Heredity",
+   "meaning": "The passing of DNA from one generation to the next.",
+   "example": "A new human starts when an egg cell and a sperm cell join, and each brings one set of DNA.",
+   "art": "A line of arrows from older generations to younger ones."
+  },
+  {
+   "term": "Trait",
+   "meaning": "A feature of a living being, such as height or flower colour.",
+   "example": "Most traits result from many genes acting together with the surroundings.",
+   "art": "A plant with a label pointing to its leaf colour."
+  },
+  {
+   "term": "Biological parent",
+   "meaning": "One of the two people whose egg cell and sperm cell joined to start a new person. The people who raise a child are that child's family, whether or not they share DNA. Families are made in many ways.",
+   "example": "A child may be raised by biological parents, by other relatives, by adopters or by a community.",
+   "art": "Two cells joining to start a new person, beside a group of people of different ages."
+  },
+  {
+   "term": "Mutation",
+   "meaning": "A change in the order of bases in DNA.",
+   "example": "A change of a single base in the haemoglobin gene causes sickle cell disease when both copies are changed.",
+   "art": "A DNA ladder with one coloured block different from its partner."
+  },
+  {
+   "term": "Sickle cell disease",
+   "meaning": "An illness in which red blood cells bend into a curved shape. It causes pain and needs medical care. A person with one changed copy of the gene is usually healthy.",
+   "example": "The change is a single base in the haemoglobin gene.",
+   "art": "A round red blood cell beside a curved one."
+  },
+  {
+   "term": "Population",
+   "meaning": "A group of living beings of one kind living in one place.",
+   "example": "The people of one town are a population, and the paddy plants in one field are a population.",
+   "art": "A crowd of figures in a village square."
+  },
+  {
+   "term": "X-ray",
+   "meaning": "Light with a very short wavelength. X-rays pass through soft parts and bounce off rows of atoms.",
+   "example": "Rosalind Franklin used X-rays to find the shape of DNA.",
+   "art": "An X-ray beam passing through a thin fibre onto a plate."
+  },
+  {
+   "term": "Virus",
+   "meaning": "A very small package of DNA or RNA inside a coat of protein. Viruses can copy only inside a living cell, and whether they are alive is an open question.",
+   "example": "The viruses that cause influenza and measles carry RNA.",
+   "art": "A small round package with spikes outside a cell."
+  },
+  {
+   "term": "Bacterium",
+   "meaning": "A living being made of one cell, with no nucleus. Bacteria are everywhere, and most are harmless to people.",
+   "example": "The bacteria in curd turn milk into curd by morning.",
+   "art": "A small rod-shaped cell with a looped DNA inside."
+  },
+  {
+   "term": "Mitochondria",
+   "meaning": "Small parts inside cells that release energy. Mitochondria carry a small loop of their own DNA.",
+   "example": "Mitochondrial DNA is passed on almost always through the egg cell.",
+   "art": "A cell with several bean-shaped parts inside."
+  },
+  {
+   "term": "DNA sequencing",
+   "meaning": "Reading the order of bases in DNA.",
+   "example": "Today a machine can read a human genome in about a day.",
+   "art": "A strip of coloured blocks coming out of a machine."
+  },
+  {
+   "term": "Gene editing",
+   "meaning": "Changing chosen bases in the DNA of a living cell. A widely used tool is called CRISPR.",
+   "example": "Gene editing treatments are approved in several countries for sickle cell disease.",
+   "art": "A pair of scissors drawn at a DNA ladder with a tiny cut."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "The slow change of living beings over many generations.",
+   "example": "Copying mistakes make the variety that evolution works with.",
+   "art": "A branching tree of living beings from a single root."
+  },
+  {
+   "term": "Ancestor",
+   "meaning": "A living being from whom later ones are descended.",
+   "example": "All life on Earth descends from the same early ancestors.",
+   "art": "A family tree of beings with a single ancestor at the root."
+  },
+  {
+   "term": "Life",
+   "meaning": "We use the word life for the things living beings do, such as grow, copy themselves and respond to the world. Science has no agreed final definition of life. Viruses sit right on the edge of every definition offered. What would you test to decide if something is alive?",
+   "example": "A seed, a crow, a mushroom and a bacterium are all alive, and a virus is an open question.",
+   "art": "A seed, a bird and a virus drawn in a row with a question mark by the last."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Why three bases? Count all the possible words",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you count how many different words four bases can make when you take them one, two or three at a time. You find out why a cell reads DNA three bases at a time.",
+   "materials": [
+    {
+     "item": "four coloured pencils",
+     "qty": 4
+    },
+    {
+     "item": "paper",
+     "qty": 2
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Write all the one-base, two-base and three-base words from the four letters A, T, G and C, and count them."
+    }
+   ],
+   "record": "Write the three counts and the sums. Write one sentence on which word length is enough to name 20 amino acids and a stop.",
+   "setup": [
+    {
+     "art": "A sheet with the four letters A, T, G, C in a column and a count of 4 beside it.",
+     "caption": "1. Write the four single bases and count them."
+    },
+    {
+     "art": "A grid of 16 two-letter words from AA to CC.",
+     "caption": "2. Write all the two-base words in a grid and count them."
+    },
+    {
+     "art": "A small tree showing one two-base word with four three-base words from it.",
+     "caption": "3. Add a third letter to one word and count how many new words it makes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Write the four bases in a column: A, T, G, C. Count them. A cell needs to name 20 kinds of amino acid and also a stop signal. Can single bases do it?",
+     "say": "How many things can four letters name if you use one at a time?",
+     "kid": "Write the four bases. How many things can one base name?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Could one base at a time name 20 amino acids?",
+       "good": [
+        "No, there are only 4.",
+        "We need longer words."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Now write all the two-base words in a grid. Start with AA, AT, AG, AC. Then TA, TT, TG, TC, and so on. Count them. Work out 4 × 4 as well.",
+     "say": "Each of the four letters can follow each of the four letters. How many words is that?",
+     "kid": "Write all two-base words. Count them.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many two-base words are there?",
+       "good": [
+        "16. Four letters, each followed by four letters, makes 4 × 4 = 16.",
+        "16 is not enough for 20 amino acids and a stop."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 7,
+     "do": "Take one two-base word, such as AT. Add each of the four bases to the end. Count the new words. Then work out 4 × 4 × 4 for all the three-base words.",
+     "say": "Each two-base word gives four three-base words. How many three-base words are there?",
+     "kid": "Add a third base to AT. Count the words. Work out all of them.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many three-base words are there, and is that enough?",
+       "good": [
+        "64. That is enough for 20 amino acids and a stop, and some are spare.",
+        "That is why a cell reads three bases at a time."
+       ]
+      }
+     ],
+     "think": "Why do you think the cell does not use longer words?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Build a protein from a messenger RNA strip",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you read a messenger RNA strip three bases at a time and build a chain of amino acids. You see how a ribosome turns an order of bases into a protein.",
+   "materials": [
+    {
+     "item": "a strip of paper with a messenger RNA written on it",
+     "qty": 1
+    },
+    {
+     "item": "coloured paper clips, beads or small paper squares in 6 colours, one colour for each amino acid",
+     "qty": 6
+    },
+    {
+     "item": "a string or a long strip of card to thread them on",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Read the messenger RNA three bases at a time, look each codon up in the table, build the chain and stop at the stop codon."
+    }
+   ],
+   "record": "Write the chain of amino acids in order. Write the DNA strand that the messenger RNA was copied from.",
+   "setup": [
+    {
+     "art": "A paper strip with the letters A U G G G C A A A C C C G A A U G G U A A.",
+     "caption": "1. Copy this messenger RNA onto a strip: A U G G G C A A A C C C G A A U G G U A A."
+    },
+    {
+     "art": "The strip with three-letter groups circled and a small table of codons beside it.",
+     "caption": "2. Circle the strip three bases at a time. Use the table to find each amino acid."
+    },
+    {
+     "art": "A string with six beads in a row, each a different colour.",
+     "caption": "3. Thread a bead of the right colour for each amino acid. Stop at the stop codon."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Write this messenger RNA on a strip: A U G G G C A A A C C C G A A U G G U A A. Draw circles round the groups of three bases. Here is a small part of the real codon table. AUG means methionine and start. GGC means glycine. AAA means lysine. CCC means proline. GAA means glutamic acid. UGG means tryptophan. UAA means stop.",
+     "say": "A ribosome reads messenger RNA three bases at a time. Each group of three is a codon.",
+     "kid": "Write the strip. Circle the groups of three. Look at the table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many codons does the strip have, counting the stop?",
+       "good": [
+        "7 codons, because 21 bases divided by 3 is 7.",
+        "The last codon, UAA, means stop."
+       ]
+      }
+     ],
+     "parent": "The table is a small part of the real genetic code. A real cell has all 64 codons, and 61 of them stand for amino acids."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Read each codon in order. For each one, thread a bead of its colour. Start at AUG and stop at UAA. Write the name of each amino acid below its codon.",
+     "say": "Be the ribosome. Read a codon, add an amino acid. Stop at the stop codon.",
+     "kid": "Read each codon. Thread a bead. Stop at UAA.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many amino acids are in the chain you built?",
+       "good": [
+        "6, from AUG to UGG.",
+        "The stop codon adds nothing and lets the chain go."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 7,
+     "do": "Now work backwards. The messenger RNA was built along one strand of DNA using the pairing rule, with U where the DNA has A. Write the DNA strand it was built along. A pairs with T, U pairs with A, G pairs with C.",
+     "say": "Messenger RNA is a copy of one side of a gene. What did the DNA say?",
+     "kid": "Write the DNA strand the messenger RNA was copied from.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the first codon A U G come from on the DNA?",
+       "good": [
+        "T A C, because U pairs with A, A with T and G with C."
+       ]
+      }
+     ],
+     "parent": "The first three DNA bases are T A C. The strand is T A C C C G T T T G G G C T T A C C A T T.",
+     "think": "Why does the cell make an RNA copy and not read the DNA directly?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "DNA, surroundings or both? Sort twelve things",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you sort things about living beings into those shaped mostly by DNA, those shaped mostly by surroundings and learning, and those shaped by both. You find out that DNA does not decide everything.",
+   "materials": [
+    {
+     "item": "twelve small slips of paper",
+     "qty": 12
+    },
+    {
+     "item": "three sheets of paper labelled Mostly DNA, Surroundings and learning, and Both",
+     "qty": 3
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write twelve things on slips, sort them into three piles and talk about the hard ones."
+    }
+   ],
+   "record": "Write which pile was biggest and which slip was the hardest to place, and why.",
+   "setup": [
+    {
+     "art": "Twelve paper slips each with a short note such as adult height or the language a child speaks.",
+     "caption": "1. Write twelve things on slips. The list is in the steps."
+    },
+    {
+     "art": "Three sheets labelled Mostly DNA, Surroundings and learning, and Both.",
+     "caption": "2. Make three piles. Sort the slips."
+    },
+    {
+     "art": "A table with a slip placed on the Both sheet and a question mark beside it.",
+     "caption": "3. Talk about the hard slips."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Write these twelve things on slips. The number of chromosomes in a rice plant. The language a child speaks. The colour of a hydrangea flower in two different soils. Adult height. Handwriting. Which words are in a person's accent. Whether a turtle egg hatches as a female or a male when the nest is warm. A song that you know. The shape of a leaf of one kind of plant. Whether a queen bee or a worker bee grows from a larva. How fast a plant grows in sun and in shade. Fingerprints.",
+     "say": "Some things come mostly from DNA, some from surroundings and learning, and some from both.",
+     "kid": "Write the twelve things on slips.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which slips do you think are mostly DNA?",
+       "good": [
+        "The number of chromosomes in a rice plant is set by DNA.",
+        "Any answer with a reason is good."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Sort the slips into the three piles. Say why for each slip.",
+     "say": "Think about what shaped each one. Is it only DNA?",
+     "kid": "Put each slip in a pile. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did you put adult height, and why?",
+       "good": [
+        "In Both, because it depends on many genes and also on food, illness and sleep in childhood.",
+        "Almost no trait has a single gene for it."
+       ]
+      }
+     ],
+     "parent": "There are no perfect answers. Several slips fit Both. The aim is to explain, not to be right."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Look at the pile of slips in Both. Count them. Pick the hardest slip and say why it was hard.",
+     "say": "Almost nothing is only DNA or only surroundings.",
+     "kid": "Count the Both pile. Which slip was hardest?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this tell you about what DNA can and cannot say?",
+       "good": [
+        "DNA does not decide everything about a living being.",
+        "Most traits come from DNA acting together with surroundings."
+       ]
+      }
+     ],
+     "think": "Is anything about you only DNA?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "A helix and its shadow: guess the shape from the pattern",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you shine a torch on a coil, a stick and a ring and look at their shadows. You see how a shape can be guessed from the pattern it makes, as Rosalind Franklin did with X-rays.",
+   "materials": [
+    {
+     "item": "a torch that runs on cells",
+     "qty": 1
+    },
+    {
+     "item": "a coil made by winding a pipe cleaner or thin wire round a pencil and sliding it off",
+     "qty": 1
+    },
+    {
+     "item": "a straight pencil",
+     "qty": 1
+    },
+    {
+     "item": "a bangle or a ring of card",
+     "qty": 1
+    },
+    {
+     "item": "a plain wall in a dim room",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Shine a torch on a coil, a stick and a ring in turn and draw their shadows, then guess a hidden shape from its shadow."
+    }
+   ],
+   "record": "Draw the three shadows. Write which shadow shows a helix and how you could tell.",
+   "setup": [
+    {
+     "art": "A torch shining on a coil held in front of a wall with a zigzag shadow.",
+     "caption": "1. Shine the torch on the coil. Look at its shadow on the wall."
+    },
+    {
+     "art": "The same torch on a straight pencil and a ring with plain shadows.",
+     "caption": "2. Do the same with the pencil and the ring."
+    },
+    {
+     "art": "A person hiding one shape behind a card and another person drawing its shadow.",
+     "caption": "3. One person hides a shape and the other guesses it from the shadow."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 6,
+     "do": "Dim the room. Shine the torch at a plain wall. Hold the coil between the torch and the wall. Look at its shadow. Draw it. Hold the coil in different directions and see how the shadow changes.",
+     "say": "A coil is a helix. A helix has a shadow with a zigzag pattern. Do you see it?",
+     "kid": "Shine the torch on the coil. Draw the shadow.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the shadow of a coil look like when you hold it upright?",
+       "good": [
+        "A zigzag of crossing lines, a row of X shapes or a wave.",
+        "Write what you see."
+       ]
+      }
+     ],
+     "parent": "Hold the coil about 20 centimetres from the wall. Thin wire gives a clearer zigzag than a thick spring."
+    },
+    {
+     "id": "a4s2",
+     "mins": 6,
+     "do": "Now hold the straight pencil and then the ring in front of the torch. Draw each shadow. Compare the three shadows.",
+     "say": "The pencil and the ring make different shadows from the coil. Can you tell them apart?",
+     "kid": "Hold the pencil and the ring up. Draw each shadow.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How can you tell the coil's shadow from the shadows of the pencil and the ring?",
+       "good": [
+        "The coil's shadow zigzags. The pencil's is a straight band and the ring's is a thin oval or a circle."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4s3",
+     "mins": 8,
+     "do": "One person hides one of the three shapes behind a card so that only the shadow shows, and the other draws the shadow and guesses the shape. Swap and play three times. Then read this together. Rosalind Franklin did not use shadows. She used X-rays, and the pattern DNA made was in the form of an X. A helix scatters X-rays into such a pattern.",
+     "say": "A shape can be guessed from its pattern, even when you cannot see it. Franklin and Gosling did this with DNA.",
+     "kid": "Guess the hidden shape from its shadow. Swap and play three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What can a pattern tell you about a shape you cannot see?",
+       "good": [
+        "You can work out the shape from the pattern, as Franklin did.",
+        "A shadow is much simpler than an X-ray pattern, so this is only a picture of the idea."
+       ]
+      }
+     ],
+     "think": "What did Franklin have to know before she could read the pattern?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Same plant, different light: two cuttings grown in sun and in shade",
+   "days": 14,
+   "mins": 65,
+   "context": "In this project you take two cuttings from one plant and grow them in two places for two weeks. You find out what happens to the same DNA in two different surroundings.",
+   "materials": [
+    {
+     "item": "a money plant, tulsi, coleus or other cutting, two pieces of the same stem with at least two leaves each",
+     "qty": 2
+    },
+    {
+     "item": "two clear jars or cut plastic bottles, filled with water",
+     "qty": 2
+    },
+    {
+     "item": "a bright window sill, and a dim corner away from windows",
+     "qty": 2
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Take two cuttings from one plant, put one in water on the bright sill and one in water in the dim corner, and measure and draw them."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Change the water, measure and draw each cutting."
+    },
+    {
+     "day": 8,
+     "mins": 10,
+     "what": "Change the water, measure and draw each cutting."
+    },
+    {
+     "day": 11,
+     "mins": 10,
+     "what": "Change the water, measure and draw each cutting."
+    },
+    {
+     "day": 14,
+     "mins": 15,
+     "what": "Measure, draw and compare the two cuttings, and write what the same DNA did in two places."
+    }
+   ],
+   "record": "On each check day write the root length, the number of new leaves and the colour of the leaves for each cutting. Draw both cuttings on day 1 and day 14.",
+   "setup": [
+    {
+     "art": "A potted plant with two stems cut about 10 centimetres long, each with two leaves.",
+     "caption": "1. Day 1: cut two pieces of the same stem, each with two leaves."
+    },
+    {
+     "art": "Two jars of water, one on a bright window sill and one in a dim corner.",
+     "caption": "2. Put one cutting in each jar and place the jars."
+    },
+    {
+     "art": "A notebook page with a table for root length, leaves and colour for each jar.",
+     "caption": "3. Write the checks in a table."
+    },
+    {
+     "art": "Two cuttings side by side on day 14, one bushier and greener than the other.",
+     "caption": "4. On day 14 compare the cuttings."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Take a stem from a plant such as a money plant or tulsi. A grown-up cuts it just below a leaf joint into two pieces of about 10 centimetres, each with at least two leaves. Put each piece in a jar of water so that the cut end is in the water and the leaves are out. Put one jar on a bright sill and the other in a dim corner. Measure the stem, count the leaves and draw each cutting.",
+     "say": "Both cuttings came from the same plant, so they carry almost the same DNA. Now we give them different light.",
+     "kid": "Cut two pieces of one stem. Put each in water. Place the jars.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What do you think will happen to the two cuttings, and why?",
+       "good": [
+        "The one in the light may grow better.",
+        "Any guess with a reason is good."
+       ]
+      }
+     ],
+     "parent": "Use a plant that roots easily. A money plant almost always roots in water. If you have a spare cutting, put two in each place in case one fails. If a day is missed, do the job the next day and carry on.",
+     "wait": "Do this on day 1"
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "On day 4, change the water in both jars. Measure any roots, count the leaves, look at the colour and draw each cutting.",
+     "say": "Look for tiny white roots. Is there a difference yet?",
+     "kid": "Change the water. Measure and draw each cutting.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What difference can you see between the two cuttings?",
+       "good": [
+        "Maybe none yet. Roots take a week or two.",
+        "Write what you see."
+       ]
+      }
+     ],
+     "parent": "If a day is missed, change the water on the next day. Keep the jars in the same places.",
+     "wait": "Do this on day 4"
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "On day 8, change the water. Measure the roots, count the leaves and look at the colour. Draw each cutting.",
+     "say": "Do you see roots? Are the leaves the same colour?",
+     "kid": "Change the water. Measure and draw each cutting.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which cutting has more roots or more new leaves?",
+       "good": [
+        "Write what you see. It may be the cutting in the light."
+       ]
+      }
+     ],
+     "parent": "If a day is missed, do it the next day. If a cutting is turning slimy or brown, replace it with a new cutting and write the date.",
+     "wait": "Do this on day 8"
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "On day 11, change the water. Measure and draw again.",
+     "say": "Is the difference getting bigger?",
+     "kid": "Change the water. Measure and draw again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What has changed since day 8?",
+       "good": [
+        "Write what you see in each cutting."
+       ]
+      }
+     ],
+     "parent": "If a day is missed, do it the next day.",
+     "wait": "Do this on day 11"
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "On day 14, measure, count and draw both cuttings. Compare them with your day 1 drawings. Write what the same DNA did in two different places.",
+     "say": "The DNA is the same. The surroundings were different. What did you see?",
+     "kid": "Compare the two cuttings. Write what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this show about DNA and surroundings?",
+       "good": [
+        "Almost the same DNA can give different results in different surroundings.",
+        "DNA does not decide everything."
+       ]
+      }
+     ],
+     "parent": "If both cuttings look the same, write that. A result with no difference is still a result.",
+     "think": "What other thing could you change to test your idea about the cuttings?",
+     "wait": "Do this on day 14"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Copy it with no mistakes: design a checking system",
+   "mins": 35,
+   "context": "This is a design problem. A cell copies 300 crore bases with very few mistakes. You design a way to copy a long strand of 40 coloured boxes quickly and with the fewest mistakes.",
+   "problem": "Copy the partner strand of a 40-box strand in 3 minutes with as few mistakes as you can. There is more than one good way.",
+   "constraints": [
+    "Use only things you can find at home. Use the pairing rule to make the partner strand.",
+    "The copy must be finished in 3 minutes on a timer.",
+    "Count your mistakes by checking every box against the original.",
+    "Try at least three ways and write the number of mistakes for each."
+   ],
+   "materials": [
+    "paper strips with 40 empty boxes, ruled by hand, and a pencil",
+    "coloured pencils in four colours",
+    "a timer on a phone",
+    "a second person to be a checker",
+    "a card with a window cut out, for one of the ideas"
+   ],
+   "setup": [
+    {
+     "art": "A long strip with 40 coloured boxes coloured in a random order.",
+     "caption": "1. Make an original strip with 40 boxes in a random order of the four colours."
+    },
+    {
+     "art": "A second strip below it with some boxes coloured in as partners.",
+     "caption": "2. Copy the partner strand quickly for 3 minutes."
+    },
+    {
+     "art": "A strip with a few boxes circled in red as mistakes.",
+     "caption": "3. Check every box against the pairing rule and count the mistakes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Make the original strip of 40 boxes with random colours. Copy the partner strip as fast as you can in 3 minutes. Then check each box against the pairing rule and count the mistakes.",
+     "say": "Red goes with blue and green goes with yellow. Copy as fast as you can. How many mistakes?",
+     "kid": "Make the original. Copy fast. Count the mistakes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many mistakes did you make, and where?",
+       "good": [
+        "Write your count. Fast copying often gives some mistakes.",
+        "Mistakes often come when you get tired or look away."
+       ]
+      }
+     ],
+     "parent": "The original strip should be hidden from the child's own memory by being swapped for a different one in later tries."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 8,
+     "do": "Try the usual fixes. Copy more slowly. Check each box straight after you copy it. Ask a second person to check as you go. Write the mistakes for each.",
+     "say": "Which fix gave the fewest mistakes?",
+     "kid": "Try slowing down and checking. Count the mistakes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which fix gave the fewest mistakes, and why?",
+       "good": [
+        "Checking as you go usually helps most.",
+        "Slowing down helps too, but costs time."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising fix. Use a card with a window to show only one box at a time. Or read the colours aloud in groups of three. Or copy twice and compare the two copies. Write the mistakes for each.",
+     "say": "Cells check their own copying. Can you build a checker too?",
+     "kid": "Try the card with the window. Try copying twice. Count mistakes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the card with a window do?",
+       "good": [
+        "It stopped you losing your place.",
+        "Any answer from your test is good."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 9,
+     "do": "Design your own system. Draw it, try it on a new strip of 40 boxes and write the mistakes. Compare with your first try.",
+     "say": "How few mistakes can you get in 3 minutes?",
+     "kid": "Try your own way. Write the mistakes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What made your own way better or worse?",
+       "good": [
+        "Any answer with a reason is good."
+       ]
+      }
+     ],
+     "think": "A real cell makes about one mistake in every hundred crore bases. How might it do so well?"
+    }
+   ],
+   "general": [
+    "Copy more slowly and check each box as you go.",
+    "Ask a second person to check your copy against the pairing rule.",
+    "Use a ruler or card to keep your place along the strip."
+   ],
+   "creative": [
+    "Cut a window in a card so that only one box shows at a time.",
+    "Copy twice, then compare the two copies. Where they differ, one of them is a mistake.",
+    "Read the colours aloud in groups of three, as a ribosome reads codons."
+   ],
+   "your_turn": "Design your own copying and checking system. Draw it, test it on a new strip and say what mistakes it catches and what it misses."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-pencils",
+   "item": "A box of coloured pencils or crayons",
+   "kind": "material",
+   "why": "For the paper ladder, the game and the activities. A box of 12 costs about Rs 40 to 150.",
+   "url": "https://www.amazon.in/s?k=colour+pencils+box",
+   "used_in": [
+    "e1",
+    "a1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Use any four colours that you have. Four felt pens or four crayons also work."
+  },
+  {
+   "id": "b-tape",
+   "item": "Clear sticky tape",
+   "kind": "material",
+   "why": "For the paper ladder and the shadow activity. A roll costs about Rs 15 to 40.",
+   "url": "https://www.amazon.in/s?k=clear+tape+roll",
+   "used_in": [
+    "e1",
+    "a4"
+   ],
+   "plan": "Glue or a staple also works."
+  },
+  {
+   "id": "b-cutting",
+   "item": "A money plant or tulsi cutting",
+   "kind": "material",
+   "why": "For the same plant, different light project. A cutting from a nursery costs about Rs 20 to 50.",
+   "url": "https://www.amazon.in/s?k=money+plant+cutting",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Ask a neighbour or a friend with a potted plant for two pieces of one stem."
+  },
+  {
+   "id": "b-wire",
+   "item": "Pipe cleaners or thin craft wire",
+   "kind": "material",
+   "why": "For making a coil in the shadow activity. A pack costs about Rs 20 to 40.",
+   "url": "https://www.amazon.in/s?k=pipe+cleaners",
+   "used_in": [
+    "a4"
+   ],
+   "plan": "A coiled spring from an old ball pen, or a spiral of thin wire from a spare lead, works. A strip of paper rolled round a pencil is a weaker substitute."
+  },
+  {
+   "id": "b-beads",
+   "item": "Coloured beads or paper clips",
+   "kind": "material",
+   "why": "For building the protein chain. A pack of beads costs about Rs 20 to 40.",
+   "url": "https://www.amazon.in/s?k=coloured+beads",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use paper squares coloured with pencil and threaded on a string."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small torch that runs on cells",
+   "kind": "tool",
+   "why": "For the helix shadow activity. A small torch costs about Rs 30 to 100.",
+   "url": "https://www.amazon.in/s?k=small+led+torch",
+   "used_in": [
+    "a4"
+   ],
+   "plan": "Use a phone torch."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the Partner Match cards",
+   "kind": "printing",
+   "why": "The strand cards, mistake cards and reminders print on 3 pages. A print shop charges about Rs 2 to 10 a page.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the 24 strand cards and the 12 mistake cards by hand onto slips of paper."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a1",
+   "a2",
+   "a3",
+   "a4",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "spotted": [
+  {
+   "text": "Look at a healing scrape or scab. New skin cells are made by cells dividing, and each division copies their DNA. Notice how new skin has the same colour and texture as the skin around it.",
+   "art": "A healed scrape on a knee with a zoom circle showing new skin cells."
+  },
+  {
+   "text": "Look at the black dots in the middle of a banana. They are not working seeds. Farmers in Tamil Nadu and Kerala grow bananas from cuttings, so the plants have the same DNA as the plant they came from.",
+   "art": "A banana cut across showing small dark dots in the centre."
+  },
+  {
+   "text": "Put a spoonful of curd in warm milk in the evening and look at the bowl in the morning. The milk has turned to curd because bacteria copied themselves again and again.",
+   "art": "A bowl of milk with a spoonful of curd before and a bowl of set curd after."
+  },
+  {
+   "text": "Look at plants of one kind growing in sun and in shade, such as tulsi on a sill and one in a corner. Compare the size and colour of their leaves.",
+   "art": "Two tulsi plants, one tall in sunlight and one pale in shade."
+  },
+  {
+   "text": "Press a clean fingertip on an ink pad or a damp paper and look at the print. Compare with a friend's print. Everyone's prints differ, even when their DNA is nearly the same.",
+   "art": "Two fingerprints side by side on paper with different swirl patterns."
+  },
+  {
+   "text": "Ask a pharmacist to show you a box of insulin. Look for the words that say it is human insulin made in bacteria or yeast. A human gene was placed in those cells, and the cells make the insulin.",
+   "art": "A pharmacy counter with an insulin pen and a small drawing of a cell making it."
+  }
+ ],
+ "applications": [
+  "Insulin for people with diabetes is made by bacteria or yeast that carry the human insulin gene. Because nearly all life uses the same genetic code, those cells can read the human gene.",
+  "DNA fingerprinting was brought into use in India in the late 1980s by Lalji Singh in Hyderabad. Wildlife scientists also use DNA in droppings to identify individual tigers and elephants without disturbing them.",
+  "Gene editing treatments made with CRISPR are approved in several countries for sickle cell disease. The editing changes chosen bases in a person's own blood cells.",
+  "Vaccines made of messenger RNA were first widely used in 2020. They give cells a messenger RNA that makes one harmless piece of a virus, so the body can learn to recognise it.",
+  "Doctors read the DNA of some people with rare illnesses to find the cause. Today a machine can read a genome in about a day.",
+  "Banana farmers grow new plants from cuttings of old ones, so each new plant has the same DNA as the plant it came from.",
+  "Many antibiotics work by jamming the ribosomes of bacteria and leaving human ribosomes alone. This is why a doctor prescribes them only when needed."
+ ],
+ "ask_kids": "A plant and a cutting from it have the same DNA. If they grow in different places, why might they not look the same? What would you check?",
+ "jokes": [
+  {
+   "j": "Why do DNA strands make such good partners?",
+   "a": "They always match perfectly."
+  },
+  {
+   "j": "Why did the chain of amino acids take up yoga?",
+   "a": "To learn to fold."
+  },
+  {
+   "j": "Why were ribosomes never lost for words?",
+   "a": "They read three bases at a time and always found their place."
+  },
+  {
+   "j": "What did the cell say to the virus?",
+   "a": "'Please stop copying me.'"
+  },
+  {
+   "j": "How did the DNA ladder pass its exam?",
+   "a": "It had all the right pairs."
+  },
+  {
+   "j": "Why did the bacterium have such a busy birthday?",
+   "a": "She turned into two."
+  },
+  {
+   "j": "Why was T not invited to the RNA party?",
+   "a": "Because U was already on the list."
+  },
+  {
+   "j": "How does one strand of DNA introduce itself to another?",
+   "a": "'Hello, I think we are a perfect match.'"
+  },
+  {
+   "j": "Why did the biologist climb the double helix?",
+   "a": "To reach the next base."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Four bases taken two at a time make how many different words? Taken three at a time? A cell must name 20 amino acids and a stop signal. Which length of word is enough?",
+   "answer": "16 two-base words and 64 three-base words. Three bases are enough, because 64 is more than 21.",
+   "explain": "4 × 4 = 16. 4 × 4 × 4 = 64. There are 21 meanings to name, so 16 is too few and 64 is enough.",
+   "math_unit": "math.logic.counting-ways.L4",
+   "how": "a1",
+   "context": "This problem counts the words that four bases can make in groups of two and three.",
+   "why_maths": "Counting how many orders are possible is how scientists show that a code is long enough to carry a message."
+  },
+  {
+   "problem": "A DNA ladder is copied. Each copy keeps one old strand and gets one new strand. Start with 1 ladder. After 3 rounds of copying, how many ladders are there? How many of them contain one of the two original strands?",
+   "answer": "8 ladders. Only 2 of them contain an original strand, so 6 contain only new strands.",
+   "explain": "The number of ladders doubles each round, so 1, 2, 4, 8. The two original strands never split again, so they end up in only 2 ladders.",
+   "math_unit": "math.patterns.number-patterns.L4",
+   "how": "e1",
+   "context": "This problem follows the half-old, half-new copying through three rounds.",
+   "why_maths": "Doubling shows how fast copying grows, and why most DNA is new while some is as old as the first copy."
+  },
+  {
+   "problem": "One cell holds about 2 metres of DNA. A body has about 30 lakh crore cells. How many metres of DNA is that in all? The Sun is about 15 crore kilometres away. About how many times would the DNA reach to the Sun and back?",
+   "answer": "About 6 followed by 13 zeros metres, which is 6,000 crore kilometres. That is about 200 trips to the Sun and back.",
+   "explain": "30 lakh crore is 3 followed by 13 zeros. 2 × 3 followed by 13 zeros is 6 followed by 13 zeros metres, or 6,000 crore kilometres. A trip to the Sun and back is 30 crore kilometres. 6,000 ÷ 30 = 200.",
+   "math_unit": "math.number-sense.big-numbers.L4",
+   "context": "This problem adds up the DNA of all the cells in a body to find a very long length.",
+   "why_maths": "Big numbers made of lakhs and crores show how much DNA there is, and why a cell must copy so carefully."
+  },
+  {
+   "problem": "One set of human DNA has about 300 crore base pairs. If you read out one base every second, about how many years would one set take? A year has about 3.15 crore seconds.",
+   "answer": "About 95 years.",
+   "explain": "300 crore is 3,000,000,000 seconds. 3,000,000,000 ÷ 31,500,000 is about 95.",
+   "math_unit": "math.time.duration.L4",
+   "context": "This problem works out how long it would take a person to read one set of human DNA aloud.",
+   "why_maths": "Dividing a big count by a rate gives a time, and it shows why machines are used to read DNA."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.genetics.L4",
+  "title": "Two Copies, One Colour",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How DNA is copied",
+   "channel": "To be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the ladder unzip and each half rebuild the other half by the pairing rule.",
+   "check": "Choose a film that shows the pairing rule and half-old, half-new copying. A parent should preview it."
+  },
+  {
+   "title": "From DNA to RNA to protein",
+   "channel": "To be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see messenger RNA leave the nucleus and a ribosome build a protein.",
+   "check": "Choose a film that shows codons and the ribosome. A parent should preview it."
+  },
+  {
+   "title": "Rosalind Franklin and Photo 51",
+   "channel": "To be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To hear how the shape of DNA was found, and the argument about credit.",
+   "check": "Choose a film that names Franklin, Gosling, Wilkins, Watson and Crick fairly. A parent should preview it."
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which describes the shape of DNA?",
+   "opts": [
+    "Two strands wound round each other like a twisted ladder",
+    "A single straight chain",
+    "A flat sheet"
+   ],
+   "a": 0,
+   "why": "DNA is a double helix, two strands wound round each other and joined by rungs. A single chain would be RNA, and DNA is not flat.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "One DNA strand reads A, T, G, C. What must the partner strand read?",
+   "opts": [
+    "A, T, G, C",
+    "T, A, C, G",
+    "C, G, T, A"
+   ],
+   "a": 1,
+   "why": "A pairs with T, and G pairs with C, so each base fixes its partner. The partner reads T, A, C, G.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a cell rebuild a whole DNA ladder from one strand alone?",
+   "opts": [
+    "Each base pairs with only one partner, so each strand fixes the other",
+    "The cell keeps a master copy somewhere else",
+    "The two strands are always identical"
+   ],
+   "a": 0,
+   "why": "The pairing rule means that one strand holds all the information needed to make the other. The strands are not identical. They are partners.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a cell make a messenger RNA copy of a gene?",
+   "opts": [
+    "RNA is stronger than DNA",
+    "DNA cannot be read",
+    "DNA stays in the nucleus, and proteins are made outside it"
+   ],
+   "a": 2,
+   "why": "The DNA stays in the nucleus. A messenger RNA copy carries one gene's information out to where proteins are made, and the DNA stays unchanged.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "What does a ribosome do?",
+   "opts": [
+    "Reads messenger RNA and joins amino acids into a protein",
+    "Copies DNA",
+    "Stores the genes"
+   ],
+   "a": 0,
+   "why": "A ribosome reads messenger RNA three bases at a time and joins the amino acids in order. DNA is copied by other machines, and genes are stored in DNA.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A teacher says DNA is a blueprint of your body. What is a fair reply?",
+   "opts": [
+    "Yes, DNA is exactly a blueprint",
+    "A blueprint shows the whole body, and DNA holds no such picture",
+    "DNA is a book that someone wrote"
+   ],
+   "a": 1,
+   "why": "A blueprint has a small picture of the finished thing. DNA holds no picture of a nose. 'Recipe' is closer, though even that is not perfect.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Two cuttings of one plant grow, one in sun and one in shade. What will likely differ?",
+   "opts": [
+    "Nothing, since the DNA is the same",
+    "Their DNA, which changes in the shade",
+    "Their size and colour, since surroundings change how genes are used"
+   ],
+   "a": 2,
+   "why": "The DNA is almost the same, but the surroundings change which genes are used and how much. DNA alone does not decide everything.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A skin cell and a nerve cell in one body have the same DNA. Why do they act differently?",
+   "opts": [
+    "They use different genes",
+    "They have different DNA",
+    "They are different ages"
+   ],
+   "a": 0,
+   "why": "Each kind of cell switches on a different set of genes from the same DNA. Gene regulation makes the difference.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Franklin's X-ray photograph was not a picture of a ladder. What did scientists do with it?",
+   "opts": [
+    "Read the order of bases straight off it",
+    "Worked out a helix from the pattern the X-rays made",
+    "Looked at the ladder through a microscope"
+   ],
+   "a": 1,
+   "why": "The photograph is a pattern of smudges. A helix scatters X-rays into such a pattern, and the spacing shows the width and the turn. A light microscope cannot see DNA.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "In DNA from any living being, the amount of A equals the amount of T. Why?",
+   "opts": [
+    "Every A is paired with a T on the other strand",
+    "DNA contains only A and T",
+    "T is made from A"
+   ],
+   "a": 0,
+   "why": "Every rung pairs an A with a T or a G with a C. So the numbers of A and T must be equal. DNA has four bases, not two.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A person claims one group of people has better genes than another. What does the DNA show?",
+   "opts": [
+    "DNA proves the claim",
+    "Groups differ in most of their DNA",
+    "People match at almost every base, and DNA gives no ranking"
+   ],
+   "a": 2,
+   "why": "Any two people match at almost every base. Most variation is found within every population. There is no gene for a race, a caste or a nation.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Scientists made RNA with a known order of bases and saw which protein came out. What did this show?",
+   "opts": [
+    "Which codons stand for which amino acids",
+    "How fast RNA is copied",
+    "Where the nucleus is"
+   ],
+   "a": 0,
+   "why": "Each known RNA gave a protein with particular amino acids. So each codon could be matched with its amino acid.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Two people each rebuild a ladder from one half. What would show the pairing rule is enough?",
+   "opts": [
+    "The new ladders look different from each other",
+    "The two new ladders match each other and the original",
+    "Only one ladder is finished"
+   ],
+   "a": 1,
+   "why": "If the rule alone is enough, both new ladders must come out the same as each other and as the first ladder.",
+   "outcome": 1
+  },
+  {
+   "t": "truefalse",
+   "p": "True or false: Because DNA is called a code, someone must have written it.",
+   "a": false,
+   "why": "False. 'Code' is a comparison borrowed from human writing. Nobody wrote DNA and nobody reads DNA. Molecules fit together by shape and attraction.",
+   "outcome": 3
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "DNA, the pairing rule and proteins (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can describe DNA, use the pairing rule and say how a cell makes a protein.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "What are the four bases of DNA written as?",
+     "opts": [
+      "A, T, G and C",
+      "A, B, C and D",
+      "U, T, G and C"
+     ],
+     "a": 0,
+     "why": "The four bases are adenine, thymine, guanine and cytosine, written A, T, G and C. U is a base of RNA.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A always pairs with ____, and G always pairs with C.",
+     "a": [
+      "T"
+     ],
+     "why": "Each rung pairs a larger base with a smaller one. A fits T, and G fits C.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of copying DNA in order.",
+     "a": [
+      "The ladder opens down the middle",
+      "Loose bases match each single strand by the pairing rule",
+      "There are two ladders, each with one old strand and one new strand"
+     ],
+     "why": "The cell unzips the ladder, builds a new partner strand on each half by the pairing rule and ends with two ladders.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each molecule to its job.",
+     "pairs": [
+      [
+       "DNA",
+       "holds the information in the nucleus"
+      ],
+      [
+       "Messenger RNA",
+       "carries a copy of a gene out of the nucleus"
+      ],
+      [
+       "Ribosome",
+       "joins amino acids into a protein"
+      ],
+      [
+       "Transfer RNA",
+       "brings an amino acid to the ribosome"
+      ],
+      [
+       "Enzyme",
+       "speeds up a chemical change"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each molecule has its own part. They work together, so none of them acts alone.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "DNA contains the base uracil, U.",
+     "a": false,
+     "why": "False. Uracil is the base RNA has in place of T. DNA has A, T, G and C.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each thing by what shapes it most.",
+     "cats": [
+      "Mostly DNA",
+      "Surroundings and learning",
+      "Both"
+     ],
+     "items": [
+      [
+       "the number of chromosomes in a rice plant",
+       "Mostly DNA"
+      ],
+      [
+       "the language a child speaks",
+       "Surroundings and learning"
+      ],
+      [
+       "a song that someone knows",
+       "Surroundings and learning"
+      ],
+      [
+       "adult height",
+       "Both"
+      ],
+      [
+       "how fast a plant grows in sun and in shade",
+       "Both"
+      ]
+     ],
+     "a": "as given",
+     "why": "DNA sets some things. Learning sets others. Most traits come from DNA acting together with the surroundings.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain in your own words why 'code' and 'letters' are useful words for DNA, but not perfect.",
+     "lines": 3,
+     "a": "Answers vary. They help us picture how an order of bases carries information. They are borrowed from human writing, though, and nobody wrote DNA or reads DNA. Molecules fit together by shape and attraction.",
+     "why": "A strong answer says why the comparison helps and where it stops.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a short stretch of DNA with 4 rungs. Label the strands, the bases and one base pair.",
+     "a": "A twisted ladder with two strands and four rungs. Each rung has two bases that pair, such as A with T. One rung is circled as a base pair.",
+     "why": "Each rung is a base pair. The two strands are the long sides of the ladder.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A DNA gene reads T, A, C. What does its messenger RNA read?",
+     "opts": [
+      "A, T, G",
+      "A, U, G",
+      "T, A, C"
+     ],
+     "a": 1,
+     "why": "The pairing rule gives A, T, G. RNA has U in place of T, so the messenger RNA reads A, U, G.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Photo 51 is a picture of a ladder.",
+     "a": false,
+     "why": "False. Photo 51 is a pattern of smudges made by X-rays bouncing off DNA. The pattern is in the form of an X, and a helix scatters X-rays into such a pattern.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "The three bases in a row on messenger RNA that stand for one amino acid are called a ____.",
+     "a": [
+      "codon"
+     ],
+     "why": "Each codon stands for one amino acid, or for stop.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "How much of their DNA do any two people share?",
+     "opts": [
+      "Almost all of it",
+      "About half of it",
+      "Very little"
+     ],
+     "a": 0,
+     "why": "Any two people match at almost every base. DNA gives no ground for ranking groups of people.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Is a living being the result of DNA, or of everything around the DNA?",
+     "views": [
+      {
+       "who": "Richard Dawkins, in his 1976 book 'The Selfish Gene'",
+       "says": "Living beings are vehicles built by genes to get the genes copied. The genes are what matter."
+      },
+      {
+       "who": "Denis Noble and Lynn Margulis, biologists",
+       "says": "Genes do nothing alone. Cells, bodies and communities shape which genes are used."
+      }
+     ],
+     "ask": "Which view would you take, and what would you test?",
+     "a": "Answers vary. A strong answer says that DNA is passed on and does a lot, that cells and surroundings decide which genes are used, and that scientists still argue where to stand when explaining life.",
+     "why": "No view is marked right. This is an argument about where to look when explaining life.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A DNA ladder has 12 rungs. How many bases are there in all?",
+     "a": 24,
+     "why": "Each rung has two bases, one from each strand. 12 × 2 = 24.",
+     "outcome": 1
+    },
+    {
+     "t": "label",
+     "p": "Draw a cell with a nucleus. Mark where DNA sits, where messenger RNA goes and where the ribosome is.",
+     "a": "A round cell with a smaller nucleus inside, labelled DNA. An arrow for messenger RNA leaving the nucleus to a ribosome outside it.",
+     "why": "DNA stays in the nucleus. Messenger RNA carries a copy out to a ribosome, where the protein is built.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Codons, proteins and surroundings (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can count codons, follow a gene to a protein and say how surroundings change what DNA does.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Four bases taken three at a time give how many possible codons?",
+     "opts": [
+      "12",
+      "64",
+      "20"
+     ],
+     "a": 1,
+     "why": "4 × 4 × 4 = 64. That is enough for 20 amino acids and a stop signal.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Of the 64 codons, 3 mean stop. The other ____ stand for amino acids.",
+     "a": [
+      "61"
+     ],
+     "why": "64 − 3 = 61. So most amino acids have more than one codon.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Every cell in your body has different DNA.",
+     "a": false,
+     "why": "False. Nearly every cell has the same DNA. Different cells use different genes, so they look and act differently.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A messenger RNA reads A U G, G G C, U A A. The ribosome stops at U A A. How many amino acids are joined?",
+     "opts": [
+      "2",
+      "3",
+      "9"
+     ],
+     "a": 0,
+     "why": "AUG gives methionine and GGC gives glycine. UAA is a stop codon and adds no amino acid. So the chain has 2.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each example to what it shows about DNA and surroundings.",
+     "pairs": [
+      [
+       "a hydrangea bush with blue and pink flowers in two soils",
+       "the same DNA gives different results in different surroundings"
+      ],
+      [
+       "a turtle egg that hatches as a female or a male by nest temperature",
+       "surroundings can set a trait"
+      ],
+      [
+       "a queen bee and a worker bee with the same DNA",
+       "the same DNA is used in different ways"
+      ],
+      [
+       "identical twins with different fingerprints",
+       "DNA does not fix every detail"
+      ]
+     ],
+     "a": "as given",
+     "why": "In each case DNA is only part of the story. The surroundings and the way genes are switched also matter.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put the steps from a gene to a protein in order.",
+     "a": [
+      "DNA opens at one gene",
+      "Messenger RNA is built along one strand",
+      "Messenger RNA leaves the nucleus",
+      "A ribosome reads it three bases at a time",
+      "Amino acids are joined into a chain that folds"
+     ],
+     "why": "The DNA stays in the nucleus. The messenger RNA carries the copy out, and the ribosome builds the chain that folds into a protein.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each change in DNA by its likely effect.",
+     "cats": [
+      "Usually no effect",
+      "Can cause harm",
+      "Can help"
+     ],
+     "items": [
+      [
+       "a change in a stretch where it makes no difference",
+       "Usually no effect"
+      ],
+      [
+       "one base change in the haemoglobin gene, with two changed copies",
+       "Can cause harm"
+      ],
+      [
+       "the same change in one copy, where malaria is common",
+       "Can help"
+      ],
+      [
+       "a change that lets a bacterium survive an antibiotic",
+       "Can help"
+      ]
+     ],
+     "a": "as given",
+     "why": "Most mutations do nothing. Some cause harm. A few help, and sometimes the same change does both, depending on the surroundings.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Two cuttings of one plant grow in sun and in shade. Explain why they may look different.",
+     "lines": 3,
+     "a": "Answers vary. The DNA is almost the same, but the light is different. Surroundings change which genes are used and how much, so the size, colour and roots can differ.",
+     "why": "A strong answer says the DNA is the same and the surroundings change the result.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a ribosome reading messenger RNA. Show a codon, a transfer RNA and a growing chain.",
+     "a": "A ribosome as a large shape with a messenger RNA strand through the middle. A transfer RNA holding an amino acid pairs with a codon, and a growing chain of beads leaves.",
+     "why": "Each transfer RNA has three bases that pair with one codon, so the pairing rule is at work again.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Who should decide whether the DNA of embryos may be changed?",
+     "views": [
+      {
+       "who": "Doctors who treat children with severe inherited illnesses (an imagined view)",
+       "says": "If a change can prevent great suffering, we should be allowed to make it with great care."
+      },
+      {
+       "who": "People who worry that such changes pass to all later generations (an imagined view)",
+       "says": "A change in an embryo cannot be undone and cannot be agreed to by the people who will inherit it."
+      }
+     ],
+     "ask": "Who should decide? What would you want to know first?",
+     "a": "Answers vary. A strong answer lists who is affected, including people not yet born, asks about safety and fairness, and does not call either view simply right.",
+     "why": "No view is marked right. Scientists and societies are still debating how far to go.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A bee larva fed royal jelly grows into a queen, though workers have the same DNA. Why?",
+     "opts": [
+      "The larva's DNA changes",
+      "Royal jelly is a gene",
+      "Food and surroundings change which genes are used"
+     ],
+     "a": 2,
+     "why": "The DNA is the same. What the larva is fed changes which genes are used, and so what she becomes.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "How many different three-base codons start with A?",
+     "a": 16,
+     "why": "After the first base there are 4 choices for the second and 4 for the third. 4 × 4 = 16.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Viruses are made of DNA or RNA inside a coat of protein.",
+     "a": true,
+     "why": "True. Viruses cannot make proteins on their own, so they copy only inside a living cell.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Many antibiotics jam the ribosomes of bacteria and leave human ribosomes alone. What does this show?",
+     "opts": [
+      "All ribosomes are identical",
+      "Bacterial ribosomes differ from human ones in some details",
+      "Antibiotics change DNA"
+     ],
+     "a": 1,
+     "why": "The two kinds of ribosome differ in some details. A medicine can fit one and not the other.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Adenine, thymine, guanine, uracil.",
+     "a": "Uracil",
+     "why": "Adenine, thymine and guanine are bases of DNA, along with cytosine. Uracil is a base of RNA.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Credit, evidence and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can reason about evidence for DNA's shape, about credit and about what nobody yet knows.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Photo 51 shows a pattern in the form of an X. What does this tell scientists?",
+     "opts": [
+      "A helix scatters X-rays into an X pattern",
+      "DNA is shaped like the letter X",
+      "The photo shows the bases"
+     ],
+     "a": 0,
+     "why": "A helix scatters X-rays into just such a pattern. The spacing gives the width of the helix and the length of one turn. DNA is not shaped like an X.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A claim says people of one group have a gene for being clever. What is the best reply?",
+     "opts": [
+      "The claim is true",
+      "Most traits involve many genes and surroundings, and no gene ranks people",
+      "Genes alone decide how clever someone is"
+     ],
+     "a": 1,
+     "why": "Traits such as this involve thousands of genes with tiny effects, working with food, health, schooling and chance. DNA gives no ground for ranking people.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A virus can make its own proteins when it is alone.",
+     "a": false,
+     "why": "False. A virus has no ribosomes and cannot make proteins alone. It uses the machinery of a living cell.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "The words 'letters' and 'code' for DNA are ____, comparisons borrowed from human writing.",
+     "a": [
+      "metaphors",
+      "metaphor"
+     ],
+     "why": "A metaphor describes one thing by comparing it with another. They help us, and they break down in places.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Explain why most mutations do nothing.",
+     "lines": 3,
+     "a": "Answers vary. A good answer says that a mutation is a change in the order of bases, that many fall in stretches where a change makes no difference, and that a few cause harm or help.",
+     "why": "A strong answer says where a change falls decides its effect.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of finding DNA's shape in order.",
+     "a": [
+      "DNA is pulled into fine fibres",
+      "X-rays are shone through them for many hours",
+      "A pattern of smudges in the form of an X appears",
+      "The spacing is used to work out the helix"
+     ],
+     "why": "Franklin and Gosling prepared the fibres, exposed them for many hours and read the pattern. The pattern showed the helix.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each scientist to their work.",
+     "pairs": [
+      [
+       "Har Gobind Khorana",
+       "built RNA with exact repeating orders to read the codons"
+      ],
+      [
+       "Venkatraman Ramakrishnan",
+       "helped to work out the shape of the ribosome"
+      ],
+      [
+       "Lalji Singh",
+       "brought DNA fingerprinting into use in Hyderabad"
+      ],
+      [
+       "Kumarasamy Thangaraj",
+       "helped to show that India's groups descend from the same ancient populations"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each of these scientists worked in India or was born there, and each added one piece to the story of DNA and RNA.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Identical twins have the same DNA. What does this show about DNA?",
+     "opts": [
+      "DNA alone does not decide every detail",
+      "They must be the same in every way",
+      "DNA is not inherited"
+     ],
+     "a": 0,
+     "why": "Twins begin with the same DNA but differ in fingerprints, tastes and health. Surroundings and chance matter too.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Does most human DNA have a function?",
+     "views": [
+      {
+       "who": "Dan Graur and other evolutionary biologists",
+       "says": "Only a small part of human DNA codes for proteins, and much of the rest is repeats and old viruses, so most has no function."
+      },
+      {
+       "who": "The ENCODE project team, which reported in 2012 that about 80 bases in 100 show some chemical activity",
+       "says": "Much of the DNA outside genes has switches and other jobs, so little is junk."
+      }
+     ],
+     "ask": "What would count as a function? What would you want to test?",
+     "a": "Answers vary. A strong answer says that the two sides use different meanings of function. Activity is not the same as function, and the question is still open.",
+     "why": "No view is marked right. Scientists disagree about how much DNA has a function.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a DNA ladder with 4 rungs in which one rung has a copying mistake. Show what happens when it is copied.",
+     "a": "A ladder with one rung where two bases do not pair by the rule, then two new ladders after copying in which the mistake is passed on.",
+     "why": "A mistake in one strand is copied, because each new strand is built along the old one.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "There is a gene for a race, a caste or a nation.",
+     "a": false,
+     "why": "False. These are groupings made by people. DNA gives no ground for ranking people.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A cell copies 600 crore bases and leaves about one wrong in every 100 crore. About how many wrong bases is that?",
+     "a": 6,
+     "why": "600 ÷ 100 = 6. Real cells also check and repair their work, so most such mistakes are fixed.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement about the word 'gene' is best?",
+     "opts": [
+      "It has one exact definition that everybody uses",
+      "A gene is always exactly one protein",
+      "A useful working word, with no single agreed definition"
+     ],
+     "a": 2,
+     "why": "Scientists use several definitions of gene and none covers every case. The word works well as a tool.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "How should the part played by Rosalind Franklin be described?",
+     "views": [
+      {
+       "who": "Historians who say Franklin's data were used without her knowledge",
+       "says": "Photo 51 and her measurements were essential. She was not asked and did not get proper credit."
+      },
+      {
+       "who": "Historians who stress that her work was published beside the model",
+       "says": "Franklin was an independent scientist working towards her own answer, and three papers appeared together."
+      }
+     ],
+     "ask": "Which parts of each view do you find strong? What would you want to know?",
+     "a": "Answers vary. A strong answer takes each view seriously, notes that historians disagree, and says that naming everyone who took part is fairer than naming one.",
+     "why": "No view is marked right. Historians disagree about how to describe her part and how she was treated.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Pick one question from this lesson that nobody can answer yet. Say how someone could start to look.",
+     "lines": 4,
+     "a": "Answers vary. A good answer names an open question, such as how the first DNA or RNA arose, or whether viruses are alive. Then it gives a way to look, such as a test with RNA that copies itself.",
+     "why": "A strong answer says what would count as evidence, not only what the answer might be.",
+     "outcome": 3
+    }
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Where in most cells is the DNA kept?",
+   "a": "In the nucleus."
+  },
+  {
+   "q": "What is a molecule?",
+   "a": "A group of atoms joined together."
+  },
+  {
+   "q": "What is the smallest living unit of a body?",
+   "a": "A cell."
+  },
+  {
+   "q": "What do proteins do in a cell?",
+   "a": "They do most of the work. They build, carry, signal and speed up changes."
+  },
+  {
+   "q": "What is a trait? Give one example.",
+   "a": "A feature of a living being, such as height or flower colour."
+  },
+  {
+   "q": "What are X-rays, in one sentence?",
+   "a": "Light with a very short wavelength."
+  },
+  {
+   "q": "What do we call a change in the order of bases in DNA?",
+   "a": "A mutation."
+  }
+ ],
+ "warm": {
+  "words": [
+   "BASES",
+   "CELLS",
+   "GENES",
+   "CODON",
+   "TWINS"
+  ],
+  "quiz": [
+   [
+    "DNA is found in nearly every cell.",
+    true,
+    "Every cell with a nucleus holds DNA, and bacteria have DNA too."
+   ],
+   [
+    "Bacteria have a nucleus.",
+    false,
+    "A bacterium has no nucleus, and its DNA floats in the cell as a closed loop."
+   ],
+   [
+    "RNA is usually a single strand.",
+    true,
+    "DNA has two strands and RNA usually has one."
+   ],
+   [
+    "A protein is a chain of amino acids.",
+    true,
+    "The chain folds into a shape that decides the protein's job."
+   ],
+   [
+    "Humans have 46 chromosomes in most cells.",
+    true,
+    "They come in 23 pairs."
+   ],
+   [
+    "Mutations always cause harm.",
+    false,
+    "Most do nothing, some cause harm and a few help."
+   ],
+   [
+    "Viruses can copy themselves outside a cell.",
+    false,
+    "A virus does nothing outside a cell."
+   ],
+   [
+    "Almost all life uses nearly the same genetic code.",
+    true,
+    "From bacteria to banyan trees to humans, the same codons mean the same amino acids."
+   ],
+   [
+    "DNA alone decides everything about a living being.",
+    false,
+    "DNA acts together with surroundings, food and chance."
+   ],
+   [
+    "The word 'blueprint' fits DNA perfectly.",
+    false,
+    "A blueprint shows the finished thing, and DNA holds no picture of a body."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Insulin",
+     "Haemoglobin",
+     "Amylase",
+     "Adenine"
+    ],
+    "Adenine",
+    "Adenine is a base. The others are proteins."
+   ],
+   [
+    [
+     "Mitochondria",
+     "Nucleus",
+     "Ribosome",
+     "Virus"
+    ],
+    "Virus",
+    "A virus is not part of a cell. The others are parts of a cell."
+   ],
+   [
+    [
+     "Hair",
+     "Nails",
+     "Feathers",
+     "Saliva"
+    ],
+    "Saliva",
+    "Hair, nails and feathers are made of keratin. Saliva is mostly water."
+   ],
+   [
+    [
+     "Cell",
+     "Tissue",
+     "Organ",
+     "Codon"
+    ],
+    "Codon",
+    "A codon is three bases on RNA. The others are levels of a body."
+   ],
+   [
+    [
+     "DNA fingerprint",
+     "Tiger",
+     "Droppings",
+     "Telescope"
+    ],
+    "Telescope",
+    "Scientists identify tigers from DNA in their droppings. A telescope is not part of this."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Half a Ladder Is Enough: copying a paper DNA ladder",
+   "mins": 40,
+   "days": 1,
+   "question": "A paper ladder is cut down the middle. Is each half enough to rebuild a whole ladder just like the first? And what happens if a copy is made in a hurry?",
+   "predict": "Before you cut, guess. Will each half be enough to rebuild a whole ladder like the first? Will the two new ladders match each other? Say why you think so.",
+   "fair_test": "This is a paper model that tests whether the pairing rule alone is enough. It does not show real DNA. The same colour key, paper and pencils are used by both builders. Each builder works alone, without seeing the other half or the first ladder, and has only the pairing rule. In round 2 only one thing changes: one builder works in a hurry. The two new ladders and the first ladder are then compared base by base.",
+   "results_table": [
+    "Rung number",
+    "Original ladder (letter)",
+    "New ladder 1 (letter)",
+    "New ladder 2 (letter)",
+    "Does it match the original? (yes or no)"
+   ],
+   "materials": [
+    {
+     "item": "plain paper of A4 size or bigger, for the ladder and the new strands",
+     "qty": 4
+    },
+    {
+     "item": "coloured pencils or crayons in 4 colours: red, blue, green and yellow",
+     "qty": 4
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "scissors for a grown-up to use",
+     "qty": 1
+    },
+    {
+     "item": "sticky tape",
+     "qty": 1
+    },
+    {
+     "item": "a timer on a phone",
+     "qty": 1
+    },
+    {
+     "item": "a second person, and a third if you can, to be the other builder",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up does the cutting.",
+   "record": "Fill in the table for the 12 rungs. Write which strips are old and which are new in each ladder. Then write one sentence each for what you think, what you saw, and why.",
+   "context": "In this experiment you build a paper model of DNA and cut it down the middle. You find out whether each half is enough to rebuild the whole, and what happens when a copy is made in a hurry.",
+   "setup": [
+    {
+     "art": "A tall sheet of paper with a line down the middle and 12 rows of coloured boxes, each row with a left and a right box.",
+     "caption": "1. Rule a line down the middle and 12 rows. Colour the left boxes in any order of red, blue, green and yellow."
+    },
+    {
+     "art": "The same sheet with the right boxes coloured by the pairing rule beside the left ones.",
+     "caption": "2. Colour the right boxes with the partner colour. Red goes with blue and green goes with yellow."
+    },
+    {
+     "art": "A sheet being cut down the middle into two long strips with a grown-up's hands holding the scissors.",
+     "caption": "3. A grown-up cuts down the middle line to split the ladder into two halves."
+    },
+    {
+     "art": "Two builders in two rooms each colouring a blank strip beside one half.",
+     "caption": "4. Each builder rebuilds a whole ladder from one half, using only the pairing rule."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 8,
+     "do": "Take a tall sheet of paper. Rule a line down the middle and 12 rows. Colour the 12 left boxes in any order with red, blue, green and yellow. Colour each right box with its partner colour. Red goes with blue and green goes with yellow. Write the 12 letters in order. Use A for red, T for blue, G for green and C for yellow.",
+     "say": "This is our DNA ladder. A pairs with T and G pairs with C. We have made 12 rungs.",
+     "kid": "Draw the ladder. Colour the left boxes. Colour the partners. Write the letters.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If the left box is red, which colour is the right box, and why?",
+       "good": [
+        "Blue, because A pairs with T.",
+        "The pairing rule fixes the partner."
+       ]
+      }
+     ],
+     "parent": "The key is A red, T blue, G green, C yellow. Keep the first ladder safe and do not let the builders see it afterwards."
+    },
+    {
+     "id": "e1s2",
+     "mins": 4,
+     "do": "Write a guess. Will each half be enough to rebuild a whole ladder like the first? Will the two new ladders match?",
+     "say": "What do you think will happen? Why?",
+     "kid": "Guess if each half is enough. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will two builders in two rooms make the same ladder? Why do you think so?",
+       "good": [
+        "Any guess with a reason is good.",
+        "Many people guess yes because the rule fixes each partner."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. The paper ladder will answer it."
+    },
+    {
+     "id": "e1s3",
+     "mins": 3,
+     "do": "A grown-up cuts straight down the middle line to split the ladder into two long halves. Put each half in an envelope or keep it face down.",
+     "say": "The ladder has been unzipped. Each half is a single strand.",
+     "kid": "A grown-up cuts down the middle. Keep the two halves apart.",
+     "adult": true,
+     "parent": "Use scissors carefully and keep them away from children under 5."
+    },
+    {
+     "id": "e1s4",
+     "mins": 12,
+     "do": "Give each half to a different builder in a different room. Each builder gets a blank strip with 12 boxes and the four pencils. Each colours the blank boxes to rebuild a full ladder, using only the pairing rule. Then each tapes the new strip beside the old half, with a pencil dot on the new strip.",
+     "say": "You have only half a ladder and the pairing rule. Build the rest. Do not look at the other half.",
+     "kid": "Take one half. Colour the blank boxes by the pairing rule. Tape it on.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How does the pairing rule tell you each colour?",
+       "good": [
+        "Each old box fixes its partner.",
+        "A red box must have a blue partner, and a green box a yellow one."
+       ]
+      }
+     ],
+     "parent": "If there is only one adult, the adult rebuilds one half first and puts the result away. Then the child rebuilds the other half without looking at the adult's ladder."
+    },
+    {
+     "id": "e1s5",
+     "mins": 6,
+     "do": "Put the two new ladders side by side. Compare them with each other and with the first ladder, one rung at a time. Fill in the table. Mark which strips are old and which are new.",
+     "say": "Are the two new ladders the same? Are they the same as the first? Each has one old half and one new half.",
+     "kid": "Compare the two new ladders with the first. Fill in the table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Are the two new ladders the same as each other and the same as the first?",
+       "good": [
+        "They should be, because the pairing rule fixes each new strip.",
+        "Write what you saw, even if there is a difference."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s6",
+     "mins": 7,
+     "do": "Round 2. Take one new ladder. A grown-up cuts it down the middle again. Two builders rebuild it, and one of them works in a hurry for 2 minutes on the timer. Compare the two results with the first ladder.",
+     "say": "Copying copies. What happens if one builder is in a hurry?",
+     "kid": "Cut the new ladder. Two builders rebuild. One works in a hurry.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Did a mistake appear, and was it passed on in a later copy?",
+       "good": [
+        "If the hurried builder made a mistake, it would be copied by the next round.",
+        "If nobody made a mistake, that is a result too."
+       ]
+      }
+     ],
+     "parent": "If the hurried builder makes no mistake, a grown-up colours one box wrong on purpose in one strand, then copy that strand again. The wrong box will be copied. Real cells check their copying, so mistakes are very rare."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Rice and Spit: an enzyme at work",
+   "mins": 20,
+   "days": 1,
+   "question": "Plain rice is not sweet. If you chew it for a minute, does the taste change, and what could be doing it?",
+   "predict": "Before you chew, guess. Will plain rice taste the same after a minute of chewing, sweeter or less sweet? Say why you think so.",
+   "fair_test": "The same kind of plain, fresh rice, the same amount of a small spoonful and the same mouth are used each time. Only the time of chewing changes, 10 seconds and then 60 seconds. You rinse your mouth with plain water between tries. Each time is repeated three times, with a new spoonful each time, because one try can be a fluke.",
+   "results_table": [
+    "Chewing time",
+    "Sweetness try 1 (0 is none, 5 is very sweet)",
+    "Try 2",
+    "Try 3",
+    "Middle score"
+   ],
+   "materials": [
+    {
+     "item": "plain cooked rice that is fresh and cool, with no salt or spices, or a piece of plain chapati with no oil",
+     "qty": 1
+    },
+    {
+     "item": "a small spoon",
+     "qty": 1
+    },
+    {
+     "item": "a glass of plain water for rinsing",
+     "qty": 1
+    },
+    {
+     "item": "a timer on a phone",
+     "qty": 1
+    },
+    {
+     "item": "a paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Sit down while you chew. Use only fresh, plain food that is safe to eat. Skip this test if rice is a problem for anyone.",
+   "record": "Fill in the table with sweetness scores. Say whether the taste changed with the time. Then write one sentence each for what you think, what you saw, and why.",
+   "context": "In this experiment you chew plain rice for different times and notice the taste. You find out what an enzyme in saliva may be doing, and what this test cannot tell us.",
+   "setup": [
+    {
+     "art": "A small bowl of plain cooked rice, a spoon, a glass of water and a phone timer on a table.",
+     "caption": "1. Set out the rice, the spoon, the water and the timer."
+    },
+    {
+     "art": "A child chewing a small spoonful of rice with a timer showing 10 seconds.",
+     "caption": "2. Chew a small spoonful for 10 seconds and score the sweetness."
+    },
+    {
+     "art": "A child chewing for 60 seconds with a timer showing 1 minute.",
+     "caption": "3. Chew a new spoonful for 60 seconds and score again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 4,
+     "do": "Set out a bowl of fresh plain rice, a spoon, a glass of water and the timer. Take a small spoonful and smell it. Write a guess.",
+     "say": "Saliva has a protein called amylase. It can break down starch in rice. Will the taste change?",
+     "kid": "Smell the rice. Guess if chewing will change the taste.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will the rice taste different after a minute of chewing? Why do you think so?",
+       "good": [
+        "Any guess with a reason is good."
+       ]
+      }
+     ],
+     "parent": "Wash hands first. Use rice from the same meal. Do not use rice that has been left out for long."
+    },
+    {
+     "id": "e2s2",
+     "mins": 6,
+     "do": "Chew a small spoonful for 10 seconds. Write a score for sweetness from 0 to 5. Rinse your mouth with water. Do this three times with a new spoonful each time.",
+     "say": "Score the sweetness each time. Rinse between tries.",
+     "kid": "Chew for 10 seconds. Score the sweetness. Rinse.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How sweet is the rice after 10 seconds?",
+       "good": [
+        "Probably not very sweet, about a 0 or a 1.",
+        "Write what you notice."
+       ]
+      }
+     ],
+     "parent": "Some people do not notice a change. That is still a result."
+    },
+    {
+     "id": "e2s3",
+     "mins": 7,
+     "do": "Chew a new small spoonful for 60 seconds without swallowing. Write a score for sweetness. Rinse your mouth. Do this three times with a new spoonful each time.",
+     "say": "Now chew for a full minute. Does the taste change?",
+     "kid": "Chew for a full minute. Score the sweetness. Rinse.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the rice sweeter after 60 seconds than after 10 seconds?",
+       "good": [
+        "It usually begins to taste slightly sweet.",
+        "If you notice nothing, try again for 2 minutes."
+       ]
+      }
+     ],
+     "parent": "If nobody notices a change, try chewing for 2 minutes. Starch in rice is broken into sugars by amylase, but the change is small."
+    },
+    {
+     "id": "e2s4",
+     "mins": 3,
+     "do": "Fill in the table. Write what you think, what you saw, and why. Say what the test cannot tell us.",
+     "say": "What could be changing the rice into something sweeter? How could you test it?",
+     "kid": "Finish the table. Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this test not tell us?",
+       "good": [
+        "It does not prove that amylase caused the change.",
+        "A test with no saliva, such as rice in a closed spoon for a minute, would help."
+       ]
+      }
+     ],
+     "think": "What other food would you test, and what do you think would happen?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Partner Match: a memory game and a mistake hunt",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough. One child can also play alone against the table.",
+   "context": "In this game you match pieces of DNA strands by the pairing rule, and then hunt for copying mistakes. You find out how the pairing rule makes copying possible, and how a mistake can be spotted.",
+   "setup": [
+    {
+     "art": "A table with 24 strand cards laid face down in 4 rows of 6.",
+     "caption": "1. Cut out the 24 strand cards. Shuffle them and lay them face down in 4 rows of 6."
+    },
+    {
+     "art": "A player turning over two cards showing two matching strands.",
+     "caption": "2. Turn over two cards on your turn. Keep them if they are partners."
+    },
+    {
+     "art": "A second pile of mistake cards face down beside the score sheet.",
+     "caption": "3. Round 2 uses the 12 mistake cards. Shuffle them and put them in a pile."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 strand cards",
+     "items": [
+      "A T G C",
+      "T A C G",
+      "G G A T",
+      "C C T A",
+      "C A T G",
+      "G T A C",
+      "T T A G",
+      "A A T C",
+      "A C G T",
+      "T G C A",
+      "G C C A",
+      "C G G T",
+      "T G A C",
+      "A C T G",
+      "C C T T",
+      "G G A A",
+      "A A G C",
+      "T T C G",
+      "G T C A",
+      "C A G T",
+      "T C G A",
+      "A G C T",
+      "C T A G",
+      "G A T C"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "12 mistake cards",
+     "items": [
+      {
+       "f": "Strand: G A T C. Copy: C T A C.",
+       "b": "The 4th base is wrong. C pairs with G, so the copy should end in G."
+      },
+      {
+       "f": "Strand: T T A G. Copy: A A T G.",
+       "b": "The 4th base is wrong. G pairs with C, so the copy should end in C."
+      },
+      {
+       "f": "Strand: C G C G. Copy: G G G C.",
+       "b": "The 2nd base is wrong. G pairs with C, so the copy should have C there."
+      },
+      {
+       "f": "Strand: A A C T. Copy: T A G A.",
+       "b": "The 2nd base is wrong. A pairs with T, so the copy should have T there."
+      },
+      {
+       "f": "Strand: G C A A. Copy: C G T A.",
+       "b": "The 4th base is wrong. A pairs with T, so the copy should end in T."
+      },
+      {
+       "f": "Strand: T C G A. Copy: A G G T.",
+       "b": "The 3rd base is wrong. G pairs with C, so the copy should have C there."
+      },
+      {
+       "f": "Strand: A T G C. Copy: T A G G.",
+       "b": "The 3rd base is wrong. G pairs with C, so the copy should have C there."
+      },
+      {
+       "f": "Strand: C C T T. Copy: G G A T.",
+       "b": "The 4th base is wrong. T pairs with A, so the copy should end in A."
+      },
+      {
+       "f": "Strand: G G A T. Copy: C G T A.",
+       "b": "The 2nd base is wrong. G pairs with C, so the copy should have C there."
+      },
+      {
+       "f": "Strand: T G C A. Copy: A C C T.",
+       "b": "The 3rd base is wrong. C pairs with G, so the copy should have G there."
+      },
+      {
+       "f": "Strand: C A T G. Copy: C T A C.",
+       "b": "The 1st base is wrong. C pairs with G, so the copy should start with G."
+      },
+      {
+       "f": "Strand: A C G T. Copy: G G C A.",
+       "b": "The 1st base is wrong. A pairs with T, so the copy should start with T."
+      }
+     ]
+    },
+    {
+     "kind": "tokens",
+     "title": "4 pairing reminders",
+     "items": [
+      "A pairs with T",
+      "T pairs with A",
+      "G pairs with C",
+      "C pairs with G"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player, with columns for matches and mistakes found",
+     "items": [
+      "Player 1. Matches. Mistakes found. Total.",
+      "Player 2. Matches. Mistakes found. Total.",
+      "Player 3. Matches. Mistakes found. Total.",
+      "Player 4. Matches. Mistakes found. Total."
+     ]
+    }
+   ],
+   "rules": [
+    "The 24 strand cards are 12 pairs. In a pair, each base of one card pairs with the base in the same place on the other card. For example, A T G C is the partner of T A C G. The four reminders show the rule.",
+    "Round 1. Shuffle the strand cards and lay them face down in 4 rows of 6. Take turns round the table.",
+    "On your turn, turn over two cards. If the two are partners by the pairing rule, say the rule aloud, keep the pair and score 1 point. Then take another turn.",
+    "If the two are not partners, turn them face down again in the same places. Everyone tries to remember where they were.",
+    "Round 1 ends when every pair has been found. There are 12 pairs, so the round must end.",
+    "Round 2. Shuffle the 12 mistake cards and put them in a pile with the strand side up. Take turns. On your turn, take the top card and read the strand and the copy aloud. Find the wrong base.",
+    "Check the back. If you found the wrong base, you score 1 point. If not, nobody scores. Read the back together. With 2 players each takes 6 cards, with 3 players 4 cards and with 4 players 3 cards, so all 12 are used.",
+    "The player with the most points wins. If there is a tie, everyone who tied wins.",
+    "Playing alone, play Round 1 with a timer and try to beat your own time. In Round 2, score 1 point for each mistake found, out of 12."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 strand cards, the 12 mistake cards and the 4 reminders. Lay the strand cards face down in 4 rows of 6. Read the pairing rule together.",
+     "say": "In DNA, A pairs with T and G pairs with C. Two cards are partners if every base pairs with the base in the same place.",
+     "kid": "Cut out the cards. Lay them face down. Read the pairing rule.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. The backs of the strand cards are blank, so they look the same."
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play Round 1. Take turns to turn over two cards. Keep partners and say the rule aloud. Turn non-partners back face down.",
+     "say": "Check each base against its partner. A with T, and G with C.",
+     "kid": "Turn over two cards. Are they partners? Say the rule.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A T G C and T A C G are partners. Why is C G T A not a partner of A T G C?",
+       "good": [
+        "A pairs with T, and the first base would be C.",
+        "Each base must pair with the base in the same place."
+       ]
+      }
+     ],
+     "think": "How does the pairing rule help a cell to copy DNA?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 8,
+     "do": "Play Round 2, the mistake hunt. Take turns to read a mistake card and find the wrong base. Check the back and score.",
+     "say": "A copy has one wrong base. Find it by checking each base with the pairing rule.",
+     "kid": "Read the strand and the copy. Find the wrong base.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How did you find the wrong base?",
+       "good": [
+        "I checked each base against its partner.",
+        "A cell's copying machines also check their own work."
+       ]
+      }
+     ],
+     "think": "Why does a cell need to check its copying?"
+    }
+   ]
+  }
+ ]
 }

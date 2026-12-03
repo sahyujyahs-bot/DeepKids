@@ -1,0 +1,38 @@
+{
+ "unit": "sci.states.expanding-when-hot.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Thermal Expansion and Contraction of Solids, Liquids and Gases",
+    "channel": "Knowledge Platform",
+    "mins": 4,
+    "youtube": "9UtfegG4DU8",
+    "why": "To see the same idea in a solid, a liquid and a gas, and watch each one take up more room when heated."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Thermal Expansion - Why are gaps left between railway tracks?",
+    "channel": "It's AumSum Time",
+    "mins": 5,
+    "youtube": "9JuKqkZVgTU",
+    "why": "To hear why railway tracks and bridges are built with small gaps, so the metal has room to grow in the heat."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Why does ice float?",
+    "channel": "SciShow",
+    "mins": 3,
+    "youtube": "nvcucRLrzuA",
+    "why": "To see why ice takes up more room than water, the one common material that breaks the rule."
+   }
+  }
+ ]
+}

@@ -641,9 +641,9 @@ Imran thought about the notebooks, the wind names and the rings in the beam. The
    **Answer:** Answers vary. A good question is open, such as how the monsoon will change, or how fast the great ice sheets can melt. A good start is more measurements, and models tested against past records.. *Why:* Good questions come from the edge of what is known, and scientists start by measuring carefully and testing their ideas.
 
 ## Videos
-- **Weather and climate: what is the difference?** (To be found, 4 min) id `to find`: To hear the difference between weather and climate explained with real records. *Check:* Search for this title and open the video to confirm that it is accurate and clear before using it.
-- **Why does it rain so much in Kerala and so little in Ladakh?** (To be found, 5 min) id `to find`: To see the five causes of climate at work on a map of India. *Check:* Search for this title and open the video to confirm that it names the causes correctly before using it.
-- **The greenhouse effect explained for children** (To be found, 5 min) id `to find`: To see how some gases hold back the Earth's heat, and what has been measured. *Check:* Search for this title and open the video to confirm that it is accurate and not alarming before using it.
+- **Weather vs. Climate: Crash Course Kids #28.1** (Crash Course Kids, 4 min) id `YbAWny7FV3w`: To hear the difference between weather, which changes day to day, and climate, which is the pattern over many years. *Check:* 
+- **Explained: Why does Monsoon always enter India via Kerala?** (The Hindu, 6 min) id `YhaKvWls4DY`: To see why the monsoon reaches India first on the Kerala coast, and how the wind brings rain across the country. *Check:* 
+- **What Is the Greenhouse Effect?** (NASA Space Place, 2 min) id `SN5-DnOHQmE`: To see how some gases in the air hold back part of the Earth's heat, as a blanket does on a bed. *Check:* 
 
 ## Quiz
 1. (mcq) Which sentence is about climate, not weather?  

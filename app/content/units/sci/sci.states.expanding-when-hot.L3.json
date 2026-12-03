@@ -1232,31 +1232,25 @@
  ],
  "videos": [
   {
-   "title": "Thermal expansion of solids, liquids and gases",
-   "channel": "To be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the same idea in a metal ring, a liquid and a gas, with the particle picture beside each.",
-   "check": "Search for this title and open the video to confirm that it shows the ball and ring or a bottle and balloon before using it."
-  },
-  {
-   "title": "Why do bridges and railway lines have gaps?",
-   "channel": "To be found",
+   "title": "Thermal Expansion and Contraction of Solids, Liquids and Gases",
+   "channel": "Knowledge Platform",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch an expansion joint on a real bridge or railway line and hear why the gap is needed.",
-   "check": "Search for this title and open the video to confirm that it shows real expansion joints before using it."
+   "youtube": "9UtfegG4DU8",
+   "why": "To see the same idea in a solid, a liquid and a gas, and watch each one take up more room when heated."
   },
   {
-   "title": "Why does ice float? Water breaks the rule",
-   "channel": "To be found",
+   "title": "Thermal Expansion - Why are gaps left between railway tracks?",
+   "channel": "It's AumSum Time",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why ice takes up more room than water, and what that means for fish in a frozen lake.",
-   "check": "Search for this title and open the video to confirm that it is accurate and clear before using it."
+   "youtube": "9JuKqkZVgTU",
+   "why": "To hear why railway tracks and bridges are built with small gaps, so the metal has room to grow in the heat."
+  },
+  {
+   "title": "Why does ice float?",
+   "channel": "SciShow",
+   "mins": 3,
+   "youtube": "nvcucRLrzuA",
+   "why": "To see why ice takes up more room than water, the one common material that breaks the rule."
   }
  ],
  "quiz": [

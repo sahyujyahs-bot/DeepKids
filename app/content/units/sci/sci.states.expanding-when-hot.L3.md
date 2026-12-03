@@ -687,9 +687,9 @@ The cart left that evening behind two white bullocks. Anbu walked beside the new
    **Answer:** Answers vary. A good question is open. One example is why water takes up the least room at about 4 degrees Celsius. Another is how much the Sun's heat cracks rocks. A good start is a test that changes one thing and is repeated.. *Why:* Good questions come from the edge of what we know. A test that changes one thing at a time is how scientists begin.
 
 ## Videos
-- **Thermal expansion of solids, liquids and gases** (To be found, 5 min) id `to find`: To see the same idea in a metal ring, a liquid and a gas, with the particle picture beside each. *Check:* Search for this title and open the video to confirm that it shows the ball and ring or a bottle and balloon before using it.
-- **Why do bridges and railway lines have gaps?** (To be found, 4 min) id `to find`: To watch an expansion joint on a real bridge or railway line and hear why the gap is needed. *Check:* Search for this title and open the video to confirm that it shows real expansion joints before using it.
-- **Why does ice float? Water breaks the rule** (To be found, 5 min) id `to find`: To see why ice takes up more room than water, and what that means for fish in a frozen lake. *Check:* Search for this title and open the video to confirm that it is accurate and clear before using it.
+- **Thermal Expansion and Contraction of Solids, Liquids and Gases** (Knowledge Platform, 4 min) id `9UtfegG4DU8`: To see the same idea in a solid, a liquid and a gas, and watch each one take up more room when heated. *Check:* 
+- **Thermal Expansion - Why are gaps left between railway tracks?** (It's AumSum Time, 5 min) id `9JuKqkZVgTU`: To hear why railway tracks and bridges are built with small gaps, so the metal has room to grow in the heat. *Check:* 
+- **Why does ice float?** (SciShow, 3 min) id `nvcucRLrzuA`: To see why ice takes up more room than water, the one common material that breaks the rule. *Check:* 
 
 ## Quiz
 1. (mcq) A steel plate is heated, then cooled back to where it began. What size is it now?  

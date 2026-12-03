@@ -668,9 +668,9 @@ That night Rafi lay awake. He thought about the red wire and the blue wire insid
    **Answer:** Answers vary. A good question is open, such as what electric charge is, or whether the world is made of yes-or-no steps. A good start is a careful measurement or a test that changes one thing at a time.. *Why:* Good questions come from the edge of what we know, and scientists make progress by testing one thing at a time.
 
 ## Videos
-- **How a simple circuit with a switch works** (To be found, 4 min) id `to find`: To see a cell, a bulb and a switch joined in a loop, and a gap in the loop turning the bulb off. *Check:* Search for this title and open the video to confirm that it uses only a small cell, and not mains electricity, before using it.
-- **Conductors and insulators for children** (To be found, 5 min) id `to find`: To see which materials let a bulb light across a gap, and which do not. *Check:* Search for this title and open the video to confirm that it uses only a cell and no mains electricity before using it.
-- **How does a transistor work?** (To be found, 6 min) id `to find`: To see how the tiny switch inside a phone chip works, and why there are so many of them. *Check:* Search for this title and open the video to confirm that it is accurate and clear before using it.
+- **Simple Electric Circuit Explained | Battery, Bulb, Switch | Basic Science for Kids** (Simple experiments, 2 min) id `xurAVQ9sFtw`: To see a battery, a bulb and a switch joined in a loop, and the bulb go off when the loop is opened. *Check:* 
+- **ELECTRICITY for kids Episode 3 Create a Circuit: Conductive Materials and Insulating Materials** (Smile and Learn - English, 4 min) id `1Cq4v1ZXeRs`: To see which materials let a bulb light when they close the circuit, and which ones stop it. *Check:* 
+- **How Does a Transistor Work?** (Veritasium, 6 min) id `IcrBqCFLHIY`: To see how a tiny electric switch inside a phone chip works, and why a chip holds so many of them. *Check:* 
 
 ## Quiz
 1. (mcq) A loop with a cell and a bulb has a hair-thin gap opened in one wire. What happens?  
