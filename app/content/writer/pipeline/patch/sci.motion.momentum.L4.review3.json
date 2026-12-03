@@ -1,0 +1,37 @@
+{
+ "unit": "sci.motion.momentum.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Flick one coin into a row of five touching coins, and one coin flies off the far end while the coin you flicked stops dead. Why one coin, and why does the flicked coin stop? In this lesson you test rows of coins and meet momentum, which is the mass of a moving thing multiplied by its velocity. You find that momentum can pass from one thing to another, but the total never changes. You also meet the other quantities that nature keeps the same."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "To change a momentum, a force must act for some time. The change equals the force multiplied by the time. Take the cricket ball with a momentum of 6.4. To stop the ball, the fielder must take away all 6.4. Suppose the hands stop the ball in one-hundredth of a second. Then the force on the hands is 640 newtons, which hurts. Now suppose the fielder lets the hands move back with the ball, and the stop takes one-tenth of a second. The force drops to about 64 newtons. The change in momentum is the same. A longer time makes a gentler force."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "To change a momentum, a force must act for some time. The change equals the force multiplied by the time. Take the cricket ball with a momentum of 6.4. To stop the ball, the fielder must take away all 6.4. Suppose the hands stop the ball in one-hundredth of a second. Then the force on the hands is 640 newtons, which hurts. Now suppose the fielder lets the hands move back with the ball, and the stop takes one-tenth of a second. The force drops to 64 newtons. The change in momentum is the same. A longer time makes a gentler force."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "Things that push only on each other share out their momentum, and the total stays the same. Whatever one gains, another loses. So the world keeps one account for everything in it. Emmy Noether showed that this account balances because the laws are the same in every place."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "Kinetic energy is the energy a thing has because it is moving. Momentum is conserved in every collision. Kinetic energy is kept only in a perfectly bouncy collision. In any other, some of it becomes heat, sound and bending."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.definition",
+   "value": "Physicists once held that nature makes no difference between left and right. So they thought a 'mirror' quantity called parity was conserved. In 1957 an experiment showed that in one kind of atomic change it is not."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

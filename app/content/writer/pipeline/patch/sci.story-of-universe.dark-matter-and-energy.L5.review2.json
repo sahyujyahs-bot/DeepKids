@@ -1,0 +1,25 @@
+{
+ "unit": "sci.story-of-universe.dark-matter-and-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "A star at a galaxy's edge goes round at a known speed. What else tells us the matter inside its path?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "Two teams measure one galaxy and agree. A third team gets a different answer. What is the best next step?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "If the hidden number is 1 or 2, two coins balance on the ruler. They sit 5 centimetres from the pencil for 1 hidden coin, and 10 for 2. If it is 3, two coins would have to sit at the very end of the ruler, 15 centimetres out. That is too far for a stack to stay on. If it is 4 or 5, they would have to sit beyond the end. In those cases write 'too short' and use a stack of 4 coins instead. It balances 3 hidden coins at 7.5 centimetres, 4 at 10 and 5 at 12.5. Work out the hidden number as the distance of the balancing stack, times its coins, divided by 10. The hidden stack is 10 centimetres from the pencil."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "Narlikar and Fred Hoyle argued for decades that the standard picture was accepted too quickly. They said other pictures of the universe deserved testing. Most of their own proposals have not fitted later measurements. Their point about questioning a popular picture still stands."
+  }
+ ]
+}

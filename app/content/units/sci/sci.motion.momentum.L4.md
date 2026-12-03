@@ -1,7 +1,7 @@
 # Momentum and things that are conserved
 `sci.motion.momentum.L4`
 
-**Summary.** Flick one coin into a row of five touching coins. One coin flies off the far end, and the coin you flicked stops dead. Why one coin, and why does the flicked coin stop? In this lesson you test rows of coins and meet momentum, which is the mass of a moving thing multiplied by its velocity. You find that momentum can pass from one thing to another, but the total never changes. You also meet the other quantities that nature keeps the same.
+**Summary.** Flick one coin into a row of five touching coins, and one coin flies off the far end while the coin you flicked stops dead. Why one coin, and why does the flicked coin stop? In this lesson you test rows of coins and meet momentum, which is the mass of a moving thing multiplied by its velocity. You find that momentum can pass from one thing to another, but the total never changes. You also meet the other quantities that nature keeps the same.
 
 **Intro.** *A cricket ball and a loaded truck both roll towards you at walking speed. You could stop one of them with your foot. Which one, and why not the other?* Both are moving at the same speed, so speed alone does not tell you how hard a thing is to stop. Something else is different. Physicists have a name and a number for it: momentum. Today you will send momentum through a row of coins and watch where it goes. Then you will see why this one idea explains rockets, seat belts, a carrom shot and a squid's way of swimming.
 
@@ -102,7 +102,7 @@ Force and momentum are easy to mix up. A force is a push or a pull that one thin
 ### A big force for a short time and a small force for a long time can make the same change in momentum · *defined*
 **Definition:** The change in a thing's momentum equals the force on it multiplied by the time the force acts. Physicists call force multiplied by time the impulse.
 
-To change a momentum, a force must act for some time. The change equals the force multiplied by the time. Take the cricket ball with a momentum of 6.4. To stop the ball, the fielder must take away all 6.4. Suppose the hands stop the ball in one-hundredth of a second. Then the force on the hands is about 640 newtons, which hurts. Now suppose the fielder lets the hands move back with the ball, and the stop takes one-tenth of a second. The force drops to about 64 newtons. The change in momentum is the same. A longer time makes a gentler force.
+To change a momentum, a force must act for some time. The change equals the force multiplied by the time. Take the cricket ball with a momentum of 6.4. To stop the ball, the fielder must take away all 6.4. Suppose the hands stop the ball in one-hundredth of a second. Then the force on the hands is 640 newtons, which hurts. Now suppose the fielder lets the hands move back with the ball, and the stop takes one-tenth of a second. The force drops to 64 newtons. The change in momentum is the same. A longer time makes a gentler force.
 - e.g. A good fielder draws the hands back while catching, and a beginner who holds the hands stiff gets stung.
 - e.g. A person who jumps from a low wall bends the knees on landing, which spreads the stop over a longer time.
 - e.g. A batter follows through with the bat so that the bat stays on the ball a little longer and gives the ball more momentum.
@@ -143,7 +143,7 @@ A carrom striker is heavier than a carrom coin. Hit a coin straight on, and the 
 - e.g. A heavy bat meeting a light cricket ball hardly slows, and the ball leaves faster than the bat was moving.
 - e.g. A table-tennis ball thrown at a football bounces straight back, and the football barely moves, though the football has gained a little forward momentum.
 ### In bouncy and in sticky collisions momentum is conserved, but the energy of movement is not always kept · *defined*
-**Definition:** Kinetic energy is the energy a thing has because it is moving. Momentum is conserved in every collision. Kinetic energy is kept only in a perfectly bouncy one, and otherwise part of it becomes heat, sound and bending.
+**Definition:** Kinetic energy is the energy a thing has because it is moving. Momentum is conserved in every collision. Kinetic energy is kept only in a perfectly bouncy collision. In any other, some of it becomes heat, sound and bending.
 
 A moving thing has energy because of its movement. This is called kinetic energy. Throw two balls of wet clay at each other at the same speed. They meet, stick and stop. Their momentums were equal and opposite, so the total was zero before and is zero after. Momentum is conserved. But the kinetic energy has gone from the movement. Both balls were moving, and now nothing is. The energy has not vanished. It went into squashing the clay and heating it slightly. Two steel balls would bounce apart and keep nearly all their kinetic energy. In every kind of collision the momentum total holds. The kinetic energy total holds only in a perfect bounce.
 - e.g. A dropped ball of atta dough lands with a thud and stays down. A rubber ball dropped from the same height bounces most of the way back.
@@ -214,7 +214,7 @@ In about 1915 the German mathematician Emmy Noether proved something that surpri
 - **Physicists before Noether:** They treated each conservation law as a separate fact found by experiment. The laws were trusted because they had never failed, and nobody could say why they held.
 - **Emmy Noether and physicists since:** The conservation laws follow from symmetries by strict mathematics. Today physicists often start from a symmetry and work out what must be conserved. Albert Einstein praised her as a mathematical genius.
 ### Physicists long thought that left-right sameness was conserved, and one experiment showed it is not · *defined*
-**Definition:** Physicists once held that nature makes no difference between left and right, so that a 'mirror' quantity called parity was conserved. In 1957 an experiment showed that in one kind of atomic change it is not.
+**Definition:** Physicists once held that nature makes no difference between left and right. So they thought a 'mirror' quantity called parity was conserved. In 1957 an experiment showed that in one kind of atomic change it is not.
 
 Not every believed conservation law has survived. Until 1956 physicists were sure that nature treats left and right alike. If you watched any process in a mirror, the mirror version should be just as possible. This gave a conserved quantity called parity. Two physicists, Tsung-Dao Lee and Chen-Ning Yang, pointed out that nobody had tested this for one kind of atomic change. Chien-Shiung Wu, an expert experimenter who had come from China to work in the United States, did the test. She cooled a kind of cobalt to near the lowest possible temperature and watched which way its atoms threw out electrons. They favoured one direction. The mirror version did not happen equally. Parity was not conserved.
 - e.g. Lee and Yang were given the Nobel Prize in 1957. Wu, whose experiment proved the point, was not included, and many physicists have called that unjust.
@@ -250,7 +250,7 @@ You have watched momentum pass along a row of coins without being lost. Now we a
 
 - *who am i:* The motion in your arm when you flick a coin did not begin with you. It came from food, and it carries on in the coin, the table and the Earth. You are a place that motion passes through, and you shape where it goes next.
 - *what is life:* A squid, a frog and a child all move the same way: by sending something backward. No living being moves alone. Each one moves by pushing on water, air or ground, and so each one moves the world a little with every stroke and step.
-- *what is this world:* The total momentum of things that push on each other never changes. Whatever one gains, another loses. So the world keeps one account for everything in it. Emmy Noether showed that this account balances because the laws are the same in every place.
+- *what is this world:* Things that push only on each other share out their momentum, and the total stays the same. Whatever one gains, another loses. So the world keeps one account for everything in it. Emmy Noether showed that this account balances because the laws are the same in every place.
 
 When the last coin slides away, nothing new has been made, and when it stops, nothing has been lost. One amount of motion has changed hands. Follow it back and you reach your finger, then your breakfast, then the Sun. Follow it forward and you reach the table, the floor and the whole Earth. The separate movers are real, and the motion is one thing shared among them. Consciousness is the ground from which every mover and every motion arises. Conservation is one way that the ground shows itself as whole. Many thinkers do not take that last step, and their view is given below.
 

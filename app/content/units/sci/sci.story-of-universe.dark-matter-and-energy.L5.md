@@ -3,7 +3,7 @@
 
 **Summary.** The stars at the edge of a galaxy go round as fast as the stars near its middle. By everything we know about gravity, they should be much slower. In this lesson you count hidden coins by what they do to a see-saw, which is how astronomers weigh what they cannot see. You follow the evidence that most of the matter in the universe gives off no light, and that the universe's growth is speeding up. Nobody knows what causes either, and you meet the rival ideas, set out fairly.
 
-**Intro.** *A friend hides some coins under a paper cup on one end of a see-saw made from a ruler. You may not lift the cup. Could you still say how many coins are there?* You can, if you watch what the see-saw does. Astronomers do the same with galaxies. They cannot put a galaxy on a scale, so they watch how its stars move and work out how much matter must be pulling on them. When they did this carefully, the answer was far more matter than all the stars and gas they could see. Later they found a second surprise about the whole universe. Today you will meet both, and you will see how much is still unknown.
+**Intro.** *A friend hides some coins under a paper tent on one end of a see-saw made from a ruler. You may not lift the tent. Could you still say how many coins are there?* You can, if you watch what the see-saw does. Astronomers do the same with galaxies. They cannot put a galaxy on a scale, so they watch how its stars move and work out how much matter must be pulling on them. When they did this carefully, the answer was far more matter than all the stars and gas they could see. Later they found a second surprise about the whole universe. Today you will meet both, and you will see how much is still unknown.
 
 ## Learning outcomes
 0. I can explain how the speed of something in orbit tells us how much matter is pulling on it.
@@ -38,7 +38,7 @@
 - **proton**: A particle in the centre of an atom with one positive electric charge. *e.g.* Every atom of hydrogen has one proton. A dark matter particle might be heavier than a proton.
 - **ordinary matter**: Everything that is made of atoms: stars, planets, gas, trees and people. It is only about one-twentieth of the universe. *e.g.* Every star you can see, every cloud of gas and every person is made of ordinary matter.
 - **transparent**: Letting light pass straight through, so that it blocks none. Dark matter is thought to be transparent, which is why 'dark' is a misleading word. *e.g.* A clear plastic bottle is transparent. You can read a page through it.
-- **hypothesis**: A possible explanation that can be tested. *e.g.* A hidden coin under the cup is a hypothesis for why the ruler tips. You can test it by adding coins.
+- **hypothesis**: A possible explanation that can be tested. *e.g.* A hidden coin under the paper tent is a hypothesis for why the ruler tips. You can test it by adding coins.
 - **particle**: A very small piece of matter, such as an atom or a part of an atom. *e.g.* A neutrino is a particle with almost no mass. Dark matter may be a kind of particle that nobody has found.
 - **neutrino**: A particle with almost no mass that hardly touches anything. Many billions pass through your thumbnail every second. *e.g.* Wolfgang Pauli predicted the neutrino in 1930 and it was caught in 1956. It shows that a particle can be real and nearly ghostly.
 - **black hole**: A place where so much matter is packed in that nothing, not even light, can get out. *e.g.* Some black holes are made when large stars die. Scientists have asked if tiny ones from the young universe could be dark matter.
@@ -98,7 +98,7 @@ A star that moves fast at the edge of a galaxy should fly off, unless strong gra
 **Definition:** A galaxy cluster is a group of hundreds or thousands of galaxies held together by gravity.
 
 In 1933 the Swiss astronomer Fritz Zwicky, working in California, measured the speeds of galaxies in a large cluster in the constellation Coma. The galaxies were moving so fast that the cluster should have scattered long ago. To hold it together, the cluster needed far more matter than its galaxies could supply. Zwicky wrote of 'dunkle Materie', German for dark matter. A year earlier the Dutch astronomer Jan Oort had found a similar hint from stars near the Sun. Hardly anyone followed up for decades.
-- e.g. Zwicky was known as a difficult man, and many colleagues did not take his odd result seriously. Being ignored is not the same as being wrong.
+- e.g. Zwicky's result looked odd to astronomers of his day, and few followed it up. Being ignored is not the same as being wrong.
 - e.g. The gap between Zwicky's cluster and Rubin and Ford's galaxies was about forty years.
 ### Gravity bends light, and that gives a second way to weigh things · *defined*
 **Definition:** Gravitational lensing is the bending of light as it passes a large mass. The more mass there is, the more the light is bent.
@@ -119,11 +119,11 @@ Most of the ordinary matter in a cluster is hot gas between the galaxies. In 200
 
 The young universe was hot and nearly smooth, and it left a faint glow that still fills the sky. The glow is not perfectly even. It has slightly hotter and cooler patches. The sizes of the patches depend on what the young universe was made of. Ordinary matter was pushed around by light and bounced like sound waves. Matter that light does not touch would simply gather under its own gravity. Space telescopes have measured the patches very finely. The pattern fits a universe with about five times as much unseen matter as ordinary matter.
 - e.g. The European satellite Planck mapped this glow, and its main results came out in 2013.
-- e.g. Computer models of the universe grow galaxies in the right places and in the right time only when unseen matter is included to pull the gas together.
+- e.g. Computer models of the universe grow galaxies in the right places and at the right times. They only do so when unseen matter is included to pull the gas together.
 ### What dark matter is not: not black, not ordinary dust, and not made of atoms · *defined*
 **Definition:** 'Dark' in dark matter means that it gives out no light, takes in no light and blocks no light. It is see-through.
 
-The name misleads. Dark matter is not black stuff. A black cloud blocks the light behind it, and we would see its outline. Whatever this is, light goes straight through. A better name might be 'transparent matter'. Could it be ordinary matter that is hard to see, such as cold gas, dim dead stars or planets with no sun? Astronomers searched for these for years. They found some, but not nearly enough. And the old light sets a limit on the total amount of matter made of atoms. So most scientists think dark matter is not made of atoms at all.
+The name misleads. Dark matter is not black stuff. A black cloud blocks the light behind it, and we would see its outline. As far as any test can tell, light goes straight through it. A better name might be 'transparent matter'. Could it be ordinary matter that is hard to see, such as cold gas, dim dead stars or planets with no sun? Astronomers searched for these for years. They found some, but not nearly enough. And the old light sets a limit on the total amount of matter made of atoms. So most scientists think dark matter is not made of atoms at all.
 - e.g. In the 1990s several teams watched millions of stars for the brief brightening that happens when a dim heavy body passes in front. They saw far too few such events to account for the dark matter.
 - e.g. If dark matter is a kind of particle, a great many of them may be passing through your body every second, without touching anything.
 ### What dark matter might be: only ideas so far · *idea*
@@ -138,7 +138,7 @@ One real particle shows that 'ghostly' matter is possible. Neutrinos are particl
 ### Searches deep underground have found nothing so far · *defined*
 **Definition:** A direct-detection experiment waits for a dark matter particle to bump into an ordinary atom inside a very quiet, shielded detector.
 
-If dark matter particles pass through the Earth, once in a long while one might bump an atom. To notice so rare a bump, a detector must be shielded from everything else. So these experiments sit deep underground, under a mountain or in an old mine, where rock blocks other particles from space. Large detectors filled with very cold liquid xenon have run for years in Italy, the United States and China. They have grown more and more sensitive. None has seen a clear signal. The largest particle machine, the Large Hadron Collider, has not made any dark matter particles either.
+If dark matter particles pass through the Earth, once in a long while one might bump an atom. To notice so rare a bump, a detector must be shielded from everything else. So these experiments sit deep underground, under a mountain or in an old mine, where rock blocks other particles from space. Large detectors filled with very cold liquid xenon have run for years in Italy, the United States and China. They have grown ever more sensitive. None has seen a clear signal. The largest particle machine, the Large Hadron Collider, has not made any dark matter particles either.
 - e.g. India has a long record of underground physics. For decades, experiments ran deep in the Kolar Gold Fields in Karnataka. A small laboratory for this kind of search has been set up in a mine at Jaduguda in Jharkhand.
 - e.g. Finding nothing is a result. Each empty search rules out some kinds of particle, and the heavy slow kind now has much less room to hide.
 - **Physicists running the searches:** The particle may touch ordinary matter even more weakly than hoped, or be of a kind these detectors cannot catch. Bigger detectors and new methods are being built.
@@ -164,7 +164,7 @@ In the 1840s the planet Uranus was not keeping to its predicted path. Urbain Le 
 Astronomers have known since the 1920s that far galaxies are moving apart. Gravity pulls all matter together, so everyone expected the growth to be slowing. In the 1990s two teams set out to measure how much. They used a kind of exploding star that always reaches nearly the same true brightness. How dim one looks tells its distance. The far ones were dimmer, and so farther, than they should be in a slowing universe. In 1998 both teams announced the same result. The growth has been speeding up for the last few billion years.
 - e.g. A street lamp of known brightness looks dimmer the farther away it is. If you know how bright it really is, its dimness tells you the distance.
 - e.g. One team was led by Saul Perlmutter and the other by Brian Schmidt, with Adam Riess. They were rivals and checked each other. The three shared the Nobel Prize in Physics in 2011.
-- e.g. In 1955 Amal Kumar Raychaudhuri of Calcutta published an equation showing that the gravity of ordinary matter always draws paths together. It is one reason why speeding up was such a shock.
+- e.g. In 1955 Amal Kumar Raychaudhuri of Calcutta published an equation. It shows that the gravity of ordinary matter always pulls nearby paths closer together. That is one reason why a speeding up was such a shock.
 ### Dark energy is a name for whatever is making the growth speed up · *idea*
 **Definition:** Dark energy is the name given to the unknown cause of the speeding up of the universe's expansion.
 
@@ -176,8 +176,8 @@ Something is pushing the growth of the universe faster, against the pull of grav
 ### The simplest guess: empty space itself has energy, called the cosmological constant · *idea*
 **Definition:** The cosmological constant is a fixed amount of energy that every bit of empty space would have, causing space to push itself apart.
 
-In 1917 Einstein believed, as nearly everyone did, that the universe was neither growing nor shrinking. His equations would not allow that, so he added an extra term, the cosmological constant, to hold the universe still. When the expansion was found in the 1920s, he dropped the term. Now it is back with a new job. If empty space has a small energy of its own, more space means more of that energy, and the push grows as the universe grows. This fits the measurements well. But no theory explains why the amount is what it is.
-- e.g. When physicists try to calculate the energy of empty space from the theory of particles, the answer comes out enormously larger than what is measured. It may be the worst mismatch between theory and measurement in physics.
+In 1917 Einstein believed, as nearly everyone did, that the universe was neither growing nor shrinking. His equations would not allow that, so he added an extra term, the cosmological constant, to hold the universe still. When the expansion was found in the 1920s, he dropped the term. Now it is back with a new job. If empty space has a small energy of its own, more space means more of that energy, and the push grows as the universe grows. This fits the measurements well. But no theory explains why the amount is what it is. A word of care: science has no final definition of 'space'. We use it for the room in which things sit and move, and physicists still argue about what space is.
+- e.g. Physicists can calculate the energy of empty space from the theory of particles. The answer is enormously larger than what is measured. It may be the worst mismatch between theory and measurement in physics.
 - e.g. The Indian physicist Thanu Padmanabhan, who worked in Pune, spent much of his career on this puzzle. He argued that it is a clue to what space is made of.
 - **Supporters of the cosmological constant:** A constant energy of space is the simplest idea, needs only one number, and has passed most tests for about twenty-five years.
 - **Supporters of a changing dark energy:** Dark energy may be a field that grows weaker or stronger over time. In 2024 and 2025 a large survey of galaxies, called DESI, reported hints of such a change. The hints are not yet strong enough to be sure.
@@ -188,7 +188,7 @@ Add up all the evidence and you get a budget. Out of every 100 parts of the univ
 - e.g. If the universe were 100 rupees, everything anyone has ever seen through any telescope would be about 5 rupees of it.
 - e.g. Even of the 5 parts, the stars are a small share. Most ordinary matter is thin gas between the galaxies.
 - **Most cosmologists:** This budget, called the standard model of cosmology, fits a very wide range of measurements with only a few numbers. It is the best account available.
-- **Jayant Narlikar, who founded the astronomy centre IUCAA in Pune, and other doubters:** Narlikar, with Fred Hoyle, argued for decades that the standard picture was accepted too quickly and that other pictures of the universe deserved testing. Most of their own proposals have not fitted later measurements. Their point about questioning a popular picture still stands.
+- **Jayant Narlikar, who founded the astronomy centre IUCAA in Pune, and other doubters:** Narlikar and Fred Hoyle argued for decades that the standard picture was accepted too quickly. They said other pictures of the universe deserved testing. Most of their own proposals have not fitted later measurements. Their point about questioning a popular picture still stands.
 ### Two ways of measuring how fast the universe grows do not agree · *debated*
 **Definition:** The expansion rate says how fast the distance between far-apart galaxies grows. Two good methods give answers that differ by about one part in twelve.
 
@@ -208,20 +208,20 @@ If dark energy stays constant, the growth keeps speeding up for ever. Distant ga
 ### What is solid and what is not known, said plainly · *defined*
 **Definition:** A measurement is what was observed. An explanation is the story told about why. In this subject the measurements are strong and the explanations are unfinished.
 
-It is easy to come away thinking that scientists have discovered two mysterious substances. That is not quite what happened. They made measurements that do not fit what was expected: fast outer stars, strong bending of light, patches in the oldest light, exploding stars that look too dim. Those measurements are solid and repeated. Then they gave names to whatever would explain them. Nobody has held dark matter or dark energy, or seen either directly. They are not proven things. They are the best current labels for two real gaps in what we understand.
+It is easy to come away thinking that scientists have discovered two mysterious substances. That is not quite what happened. They made measurements that do not fit what was expected. The outer stars were too fast. Light bent too strongly. The oldest light had patches. Exploding stars looked too dim. Those measurements are solid and repeated. Then they gave names to whatever would explain them. Nobody has held dark matter or dark energy, or seen either directly. They are not proven things. They are the best current labels for two real gaps in what we understand.
 - e.g. Solid: the outer stars of galaxies move too fast for the visible matter. Not known: why.
 - e.g. Solid: the expansion is speeding up. Not known: what drives it.
 - e.g. The gaps are a reason to keep asking, and a good place for new questions. What would you measure next?
 
 ## Mostly agreed
-- Small galaxies near the Milky Way hold far more mass, for their light, than large ones do. *How we know:* The stars of faint dwarf galaxies move much faster than the gravity of those few stars could hold. In some, the mass needed is hundreds of times the mass of the stars. Both dark matter and changed-gravity supporters accept the measurements.
+- The faintest dwarf galaxies show the largest gap between their mass and their light. *How we know:* The stars of faint dwarf galaxies move much faster than the gravity of those few stars could hold. In some, the mass needed is hundreds of times the mass of the stars. Both dark matter and changed-gravity supporters accept the measurements.
 - The Milky Way and the Andromeda galaxy are moving towards each other. *How we know:* Andromeda's light is shifted towards blue, which shows that it is approaching at about 110 kilometres each second. Their gravity has overcome the expansion of space between them. Whether they will merge in a few billion years is still being worked out.
-- Light from far galaxies is stretched to longer, redder waves on its way to us. *How we know:* Vesto Slipher measured such shifts from 1912. Henrietta Leavitt's discovery of a kind of star whose true brightness can be known gave the distances. Georges Lemaitre in 1927 and Edwin Hubble in 1929 put the two together and showed that farther galaxies recede faster.
+- The farther away a galaxy is, the faster it moves away from us. *How we know:* Vesto Slipher measured such shifts from 1912. Henrietta Leavitt's discovery of a kind of star whose true brightness can be known gave the distances. Georges Lemaitre in 1927 and Edwin Hubble in 1929 put the two together and showed that farther galaxies recede faster.
 - Galaxies are not scattered evenly. They lie along threads and sheets with great empty spaces between. *How we know:* Maps of millions of galaxies show this web. Computer models that include unseen matter produce a very similar web. Indian radio astronomers use the Giant Metrewave Radio Telescope near Pune to map the hydrogen gas in distant galaxies.
 
 ## How we found out
-**Fritz Zwicky, Vera Rubin, Kent Ford, Morton Roberts, Albert Bosma, Jeremiah Ostriker, James Peebles, Jaan Einasto, 1933 to about 1980.** For most of the 1900s astronomers assumed that the light of a galaxy shows where its matter is. It was a natural idea, since light was all they could measure, and it worked for the solar system. Fritz Zwicky's 1933 result on a galaxy cluster was treated as an oddity. In the 1970s the case built from several sides at once. Vera Rubin and Kent Ford measured flat speeds across the discs of galaxies. Radio astronomers, among them Morton Roberts and Albert Bosma, followed hydrogen gas far beyond the last stars and found the speeds still flat. In 1973 Jeremiah Ostriker and James Peebles showed on a computer that a thin disc of stars is unstable and would fall apart, unless it sits inside a large round mass. In 1974 two groups, one led by Ostriker and one by Jaan Einasto in Estonia, argued separately that galaxies are about ten times heavier than their light suggests. By about 1980 most astronomers accepted that the light does not show where most of the mass is.  
-*What people believed before:* That the visible light of a galaxy shows where its matter is. It was believable because bright things are the only things a telescope shows, and in the solar system the bright Sun really does hold nearly all the matter.
+**Fritz Zwicky, Vera Rubin, Kent Ford, Morton Roberts, Albert Bosma, Jeremiah Ostriker, James Peebles, Jaan Einasto, 1933 to about 1980.** For most of the 1900s astronomers assumed that the light of a galaxy shows where its matter is. It was a natural idea, since light was all they could measure, and it worked for the solar system. Fritz Zwicky's 1933 result on a galaxy cluster was treated as an oddity. In the 1970s the case built from several sides at once. Vera Rubin and Kent Ford measured flat speeds across the discs of galaxies. Radio astronomers, among them Morton Roberts and Albert Bosma, followed hydrogen gas far beyond the last stars and found the speeds still flat. In 1973 Jeremiah Ostriker and James Peebles used a computer to show that a thin disc of stars is unstable. It would fall apart, unless it sits inside a large round mass. In 1974 two groups argued separately that galaxies are about ten times heavier than their light suggests. One was led by Ostriker, and one by Jaan Einasto in Estonia. By about 1980 most astronomers accepted that the light does not show where most of the mass is.  
+*What people believed before:* That the visible light of a galaxy shows where its matter is. It was believable because bright things are the only things a telescope shows. In the solar system, the bright Sun really does hold nearly all the matter.
 
 ## Challenging perspectives
 - **Dark matter is a new kind of particle that is not made of atoms.** (Most astronomers and physicists, building on the work of Fritz Zwicky, Vera Rubin, Kent Ford, Jeremiah Ostriker, James Peebles and Jaan Einasto; *accepted*)  
@@ -235,7 +235,7 @@ It is easy to come away thinking that scientists have discovered two mysterious 
   Against: Theory cannot explain its size. The DESI survey has reported hints that dark energy changes with time, and the two ways of measuring the expansion rate disagree.
 - **The universe had no beginning and makes new matter all the time, so the standard picture is mistaken.** (Fred Hoyle, Hermann Bondi and Thomas Gold in 1948, and later Hoyle, Geoffrey Burbidge and Jayant Narlikar; *rejected*)  
   For: It avoided a moment of beginning that physics cannot describe, and it made clear predictions that could be tested.  
-  Against: The oldest light, found in 1965, and the way far galaxies differ from near ones do not fit a universe that has always looked the same. Later versions needed more and more special additions.
+  Against: The oldest light, found in 1965, and the way far galaxies differ from near ones do not fit a universe that has always looked the same. Later versions needed ever more special additions.
 
 ## Roots
 We have been learning that most of the universe is something nobody has seen. Now we ask what that tells us about ourselves and the world.
@@ -244,18 +244,18 @@ We have been learning that most of the universe is something nobody has seen. No
 *Habit it breaks:* We treat 'the universe' as meaning the stars and galaxies in a photograph, as if what gives light were all that is there. Seeing feels complete, so we take the seen part for the whole. The measurements of speed and bent light show that the lit part is a thin slice.  
 *Evidence:* On the see-saw, the hidden coins tipped the ruler though nobody saw them. In galaxies, the outer stars keep speeds that the visible matter cannot hold, and clusters bend light more than their visible matter can.
 
-- *who am i:* You are made of atoms, and atoms are about one-twentieth of what the universe holds. You belong to the rare part that light can touch, which is the only part that can see and be seen. Knowing this, you can ask what else about yourself is real and does not show.
+- *who am i:* You are made of atoms, and atoms are about one-twentieth of what the universe holds. You belong to the part that light can touch, which is the only part we know of that can see and be seen. Knowing this, you can ask what else about yourself is real and does not show.
 - *what is life:* Every living being we know is built from ordinary matter, the smallest share of the budget. Life has grown in the one portion of the universe where things can meet, stick, shine and sense each other. Whether anything like life could exist in the unseen portions, nobody can say.
 - *what is this world:* The world is far larger than the world that shows. Its bright part moves inside something that holds it and something that stretches it, and neither has a known nature. The most honest map of the universe has its largest areas marked 'not yet known'.
 
-This lesson is unusual, because its main finding is a gap. People measured carefully and learned that the seen world rests in a much larger unseen one. That is a fact about galaxies, and it also points somewhere. What appears is not the whole of what is, and the part that does not appear is doing most of the holding. Consciousness is the ground that everything arises from, the seen and the unseen alike. Physics does not say that dark matter or dark energy is that ground, and nobody should claim that it does. Many scientists do not take this step at all, and their view is given below.
+This lesson is unusual, because its main finding is a gap. People measured carefully and learned that the seen world rests in a much larger unseen one. That is a fact about galaxies, and it also points somewhere. What appears is not the whole of what is, and the part that does not appear is doing most of the holding. Some traditions go one step further and say that consciousness is the ground that everything arises from, the seen and the unseen alike. Physics does not say that dark matter or dark energy is that ground, and nobody should claim that it does. Many scientists do not take this step at all, and their view is given below.
 
-- **Brihadaranyaka Upanishad, the questions of Gargi Vachaknavi to the sage Yajnavalkya:** Gargi, a woman philosopher, asks what the whole world is woven upon, and then what that is woven upon, and keeps asking. At last Yajnavalkya answers that space itself is woven upon the imperishable, which is not seen and which is the seer. (Gargi's method is the lesson's method: ask what holds the visible, and then what holds that. Astronomers asked what holds a galaxy together and reached something unseen. The sage's answer is about the ground of all being, and not about particles.)
+- **Brihadaranyaka Upanishad, the questions of Gargi Vachaknavi to the sage Yajnavalkya:** Gargi, a woman philosopher, asks what the whole world is woven upon. Then she asks what that is woven upon, and she keeps asking. At last Yajnavalkya answers that space itself is woven upon the imperishable. It is not seen, and it is the seer. (Gargi's method is the lesson's method: ask what holds the visible, and then what holds that. Astronomers asked what holds a galaxy together and reached something unseen. The sage's answer is about the ground of all being, and not about particles.)
 - **Tao Te Ching, the passage on the wheel, the pot and the room:** Thirty spokes meet at a hub, and the empty hole in the middle is what makes the wheel useful. Clay is shaped into a pot, and the hollow is what makes the pot useful. What is there gives the form, and what is not there gives the use. (The bright disc of a galaxy keeps its shape because of a far larger haze that cannot be seen. In the lesson's science, as in the old Chinese text, the part that does not show is doing the work.)
 - **Socrates, as reported in Plato's Apology:** Socrates said he was wiser than others in one small way only. He did not think he knew what he did not know. (The budget of 5, 27 and 68 is science saying exactly this, with numbers. It marks how large the unknown part is, which is a kind of knowledge too.)
-- Science (settled): Measurements of galaxy speeds, bent light and the oldest light agree that ordinary matter is about 5 parts in 100 of the universe.
+- Science (settled): Measurements of galaxy speeds, bent light and the oldest light agree that ordinary matter is about 5 per cent of the universe.
 - Science (open): What dark matter and dark energy are, and whether they are substances at all or signs that gravity is not yet understood, is unknown.
-- Other view, The Charvaka thinkers of ancient India: The Charvakas held that only what the senses meet directly can be trusted as knowledge. They warned that reasoning from effects to unseen causes often goes wrong. On their view, to speak of invisible matter because stars move fast is exactly the kind of leap to be wary of, and nothing about ourselves should be built on it. Many scientists today would add that an unknown is only a job not yet done, and carries no deeper message.
+- Other view, The Charvaka thinkers of ancient India: The Charvakas held that only what the senses meet directly can be trusted as knowledge. They warned that reasoning from effects to unseen causes often goes wrong. On their view, speaking of invisible matter because stars move fast is the kind of leap to be wary of. Nothing about ourselves should be built on it. Many scientists today would add that an unknown is only a job not yet done, and carries no deeper message.
 - Practice, Listening for what you cannot see (3 min): Sit with your child by a window or on a step and ask them to close their eyes. Say: 'For five slow breaths, only listen. Each time you hear something, ask what made it, even though you cannot see it.' Wait. Then say: 'Now feel the air on your skin. You cannot see the air either. You know of it by what it does.' Wait for three more breaths. Then ask: 'How much of what is around you right now did you know only by its effects?' Do not answer for them.
 - Ask: If most of what exists cannot be seen, what does it mean to say 'I will believe it when I see it'?
 - Ask: What in your own day do you know about only from its effects on other things?
@@ -267,7 +267,7 @@ This lesson is unusual, because its main finding is a gap. People measured caref
 - *deep:* When a measurement does not fit a law, how should a scientist decide between 'there is something we cannot see' and 'the law is wrong'? (hint: Remember Neptune and Vulcan. Ask what each choice predicts next, and which prediction you could test.)
 - *deep:* If nineteen parts in twenty of the universe are unknown, how much should we trust what we say about the one part we do know? (hint: Ask whether the laws you tested at home would change if something unseen were added far away.)
 - *big:* Scientists named two unknown things 'dark matter' and 'dark energy'. Does giving a thing a name make us feel we understand it more than we do? (hint: Think of a word you use often and could not explain to a younger child.)
-- *big:* Fritz Zwicky was right in 1933 and was ignored for forty years. Vera Rubin was kept out of a university for being a woman. What does it cost science when people are not listened to? (hint: Count the years lost. Then think about who is not being listened to today.)
+- *big:* Fritz Zwicky saw the puzzle in 1933 and was ignored for forty years. Vera Rubin could not study astronomy at Princeton because she was a woman. What does it cost science when people are not listened to? (hint: Count the years lost. Then think about who is not being listened to today.)
 - *big:* The galaxies and stars are a thin slice of what there is. Does that make them less important, or more? (hint: Think about whether being rare makes a thing matter less, as with a single lamp in a large dark field.)
 - *deep:* If empty space has energy and can push, is it right to call it empty? What would truly empty mean? (hint: Try to describe a space with nothing in it, and check whether your description sneaks anything in.)
 - *big:* Most scientists hold one view of dark matter and a few hold another. Is the view held by more people more likely to be true? (hint: Think of times in this lesson when the many were right, and times when the few were.)
@@ -366,42 +366,42 @@ Walking home in the dark, Ilakkiya looked up. The band of the Milky Way lay over
   - Think: Which card would you most like to move from 'Nobody knows' to 'Measured'?
 
 ## Experiments
-### e1 · The Hidden Coins See-saw: how many coins are under the cup? (35 min)
-- **question:** A secret stack of coins sits under a paper cup on a ruler see-saw. You may not lift the cup. Can you work out how many coins are hidden, only from what the see-saw does?
-- **predict:** Before you add any coins, guess how many are hidden and say why you think so. Then guess where a stack of only two coins would have to sit to balance them, and say why.
-- **fair test:** The same ruler, pencil, cups and coins are used every time. The hidden stack always sits at the 5 centimetre mark and the visible stack is built at the 25 centimetre mark. Only the number of hidden coins changes between rounds. Three rounds are done with different hidden numbers, because one round can be a fluke.
+### e1 · The Hidden Coins See-saw: how many coins are under the paper? (35 min)
+- **question:** A secret stack of coins sits under a paper tent on a ruler see-saw. You may not lift the tent. Can you work out how many coins are hidden, only from what the see-saw does?
+- **predict:** Before you add any coins, guess how many are hidden and say why you think so. Then guess where a stack of only two coins would have to sit to balance them, or whether it could balance at all, and say why.
+- **fair test:** The same ruler, pencil, paper tent and coins are used every time. The hidden stack always sits at the 5 centimetre mark and the visible stack is built at the 25 centimetre mark. Only the number of hidden coins changes between rounds. Three rounds are done with different hidden numbers, because one round can be a fluke.
 - **safety:** Coins are a choking risk for children under five. Keep them out of reach of small children.
 - **record:** For each of three rounds, write your guess, the number of coins that balanced at 25 centimetres, and the place where two coins balanced. Work out the hidden number from the distances. Write three sentences: what I think, what I saw, why.
-- **results table:** Round | My guess | Visible coins that balanced at 25 cm | Where 2 coins balanced (cm from the pencil) | Hidden coins worked out
+- **results table:** Round | My guess | Visible coins that balanced at 25 cm | Where 2 coins balanced (cm from the pencil, or 'too short') | Hidden coins worked out
 - **s1 (5 min)**  
-  *Parent does:* Rest the ruler across the pencil at its 15 centimetre mark. Slide it a little until it sits level. Put one empty cup at the 5 centimetre mark and another at the 25 centimetre mark. Check that it is still level.  
-  *Parent says:* Today we will count coins we cannot see. First the see-saw must be level with nothing on it. Why must the two cups be the same?  
-  *Child mode:* Balance the ruler on the pencil. Put an empty cup at each mark. Check that it is level.
-  - Note: The cups must be identical, so that their weights cancel. If the ruler will not settle, use a flat-sided pencil or tape the pencil down, and accept 'nearly level'. Make sure the pencil is exactly at the 15 centimetre mark.
+  *Parent does:* Rest the ruler across the pencil at its 15 centimetre mark. Slide it a little until it sits level with nothing on it. Check that the pencil is exactly under the 15 centimetre mark.  
+  *Parent says:* Today we will count coins we cannot see. First the see-saw must be level with nothing on it. Why does it matter that it starts level?  
+  *Child mode:* Balance the ruler on the pencil. Check that it is level with nothing on it.
+  - Note: The paper tent weighs far less than one coin, so it does not matter. If the ruler will not settle, use a flat-sided pencil or tape the pencil down, and accept 'nearly level'. Make sure the pencil is exactly at the 15 centimetre mark.
 - **s2 (6 min)**  
-  *Parent does:* Round 1. The child looks away. A helper puts 1 to 5 coins in a stack under the cup at the 5 centimetre mark. The helper writes the number on a paper and hides it. The child guesses and gives a reason. Then the child builds a stack at 25 centimetres, one coin at a time, until the ruler is level. Count the coins.  
-  *Parent says:* There are some coins under the cup. How many? Why do you think so? Now add coins one at a time, and watch the ruler.  
+  *Parent does:* Round 1. The child looks away. A helper puts 1 to 5 coins in a stack under the paper tent at the 5 centimetre mark. The helper writes the number on a paper and hides it. The child guesses and gives a reason. Then the child builds a stack at 25 centimetres, one coin at a time, until the ruler is level. Count the coins.  
+  *Parent says:* There are some coins under the tent. How many? Why do you think so? Now add coins one at a time, and watch the ruler.  
   *Child mode:* Look away while a helper hides coins. Guess how many. Then add coins at 25 centimetres until the ruler is level.
   - Ask: What did the see-saw tell you about the hidden coins? (good: The number of coins that balanced is the number hidden.; The ruler is level when both sides have equal weight.)
   - Note: If the ruler tips past level, take one coin off and wait for it to settle. With stacks at equal distances from the pencil, the number of visible coins that balances should equal the hidden number. Do not look at the helper's paper until the end of the round.
 - **s3 (5 min)**  
-  *Parent does:* Round 1, the harder case. Leave the hidden coins alone. Take the coins off the 25 centimetre mark. Guess where a stack of only two coins must sit to balance them, and write the guess. Slide the two coins along the ruler until it is level. Measure the distance from the pencil.  
-  *Parent says:* The two coins are fewer than the hidden coins. Where must they sit to balance? Do you think nearer the pencil or farther away? Try it.  
-  *Child mode:* Take the coins off. Guess where a stack of two coins will balance. Slide it until the ruler is level.
-  - Ask: Why must two coins sit farther out than the hidden stack? (good: Fewer coins need a longer lever to balance the same pull.; A coin farther from the pencil pulls down harder.)
-  - Note: If the hidden number is 1, 2 or 3, two coins balance within the ruler. If it is 4 or 5, two coins would have to sit beyond the end of the ruler. That is a real result, so say 'the ruler is too short' and use a stack of 4 coins instead. Work out the hidden number as the distance of the balancing stack, times its coins, divided by 10. The hidden stack is 10 centimetres from the pencil.
+  *Parent does:* Round 1, the harder case. Leave the hidden coins alone. Take the coins off the 25 centimetre mark. Guess where a stack of only two coins must sit to balance them, and write the guess. Slide the two coins along the ruler until it is level. Measure the distance from the pencil. If the stack would have to sit beyond the end of the ruler, write 'too short' and try 4 coins instead.  
+  *Parent says:* Two coins are not the same as the hidden coins. Where must they sit to balance them? Nearer the pencil, or farther away? Try it.  
+  *Child mode:* Take the coins off. Guess where a stack of two coins will balance. Slide it until the ruler is level. If two coins are not enough, try 4.
+  - Ask: If the visible stack has fewer coins than the hidden stack, where must it sit? (good: Farther from the pencil than the hidden stack.; A coin farther from the pencil pulls down harder, so fewer coins need a longer lever.)
+  - Note: If the hidden number is 1 or 2, two coins balance on the ruler. They sit 5 centimetres from the pencil for 1 hidden coin, and 10 for 2. If it is 3, two coins would have to sit at the very end of the ruler, 15 centimetres out. That is too far for a stack to stay on. If it is 4 or 5, they would have to sit beyond the end. In those cases write 'too short' and use a stack of 4 coins instead. It balances 3 hidden coins at 7.5 centimetres, 4 at 10 and 5 at 12.5. Work out the hidden number as the distance of the balancing stack, times its coins, divided by 10. The hidden stack is 10 centimetres from the pencil.
 - **s4 (8 min)**  
-  *Parent does:* Round 2. The helper hides a different number, from 1 to 5, and does not repeat round 1. Do both tests again, the equal-distance test and the two-coin test. Work out the hidden number from the distances and check it against the first answer.  
+  *Parent does:* Round 2. The helper hides a different number, from 1 to 5, and does not repeat round 1. Do both tests again, the equal-distance test and the two-coin test. Work out the hidden number from the distances and check it against the first answer. If two coins are too few, use 4.  
   *Parent says:* Is it the same number both ways? What would it mean if the two ways gave different numbers?  
   *Child mode:* Round 2. A new hidden number. Do both tests again.
   - Ask: If the two tests gave different numbers, what might be wrong? (good: The pencil may not be at 15 centimetres, or the ruler may not be level.; A wrong idea about where the ruler balances gives a wrong count.)
-  - Note: Both tests should agree to within one coin. If they do not, check where the pencil sits and whether the cups are identical. The helper should choose three different numbers over the three rounds.
+  - Note: Both tests should agree to within one coin. If they do not, check where the pencil sits and whether the stacks sit exactly on the marks. The helper should choose three different numbers over the three rounds.
 - **s5 (7 min)**  
-  *Parent does:* Round 3. A third hidden number, different from rounds 1 and 2. Do both tests. Then lift the cup, count the coins, and compare with your working in all three rounds.  
+  *Parent does:* Round 3. A third hidden number, different from rounds 1 and 2. Do both tests. Then lift the tent, count the coins, and compare with your working in all three rounds.  
   *Parent says:* How close were you in each round? Which test gave the best answer? Why do you think so?  
-  *Child mode:* Round 3. Do both tests. Then lift the cup and check.
+  *Child mode:* Round 3. Do both tests. Then lift the tent and check.
   - Ask: Which gave the best count, equal distances or the two-coin stack? (good: Equal distances is simpler, so mistakes are fewer.; The two-coin test needs a careful distance.)
-  - Note: Lift the cup only after the child writes the final answer. Real astronomers cannot lift the cup, so they must trust their reasoning. Say that.
+  - Note: Lift the tent only after the child writes the final answer. Real astronomers cannot lift the tent, so they must trust their reasoning. Say that.
 - **s6 (4 min)**  
   *Parent does:* Write three sentences: what I think, what I saw, why. Then talk about what the test cannot tell us.  
   *Parent says:* The see-saw told you how many coins. Could it tell you what they were? Could a wrong idea about the ruler give a wrong count?  
@@ -415,7 +415,7 @@ Walking home in the dark, Ilakkiya looked up. The band of the Milky Way lay over
 - **predict:** Before you look, guess. Will the words seen through the bottle look the same, wider or smaller? Why do you think so?
 - **fair test:** The same bottle, the same page and the same lamp are used every time. Only the distance between the bottle and the page changes. Each distance is tried three times, because it is hard to hold the bottle still.
 - **record:** Write what the words look like at each distance. Draw one picture of the stretched words. Then write three sentences: what I think, what I saw, why.
-- **results table:** Try | Distance from the page to the bottle | What the words look like (same, wider, upside down)
+- **results table:** Try | Distance from the page to the bottle | What the words look like (same, wider, flipped left to right)
 - **s1 (4 min)**  
   *Parent does:* Fill a clear plastic bottle with water and put the cap on. Lay a page of large print on a table. Look at the words without the bottle. Then rest the bottle on its side, across the words, and look down through it.  
   *Parent says:* Do the words behind the bottle look the same as the words next to it? What do you notice?  
@@ -431,7 +431,7 @@ Walking home in the dark, Ilakkiya looked up. The band of the Milky Way lay over
   *Parent does:* Look down at the words through the bottle. Write what you see. Then lift the bottle slowly, about 1 centimetre at a time, up to about 5 centimetres from the page. At each height, write what the words look like. Do this three times.  
   *Parent says:* What do the words look like at each height? When do they look widest? When do they flip?  
   *Child mode:* Lift the bottle slowly. Write how the words look at each height.
-  - Ask: What happens to the words as you lift the bottle? (good: They look wider, then they may turn upside down.; They change with the distance from the page.)
+  - Ask: What happens to the words as you lift the bottle? (good: They look wider, then they may flip left to right.; They change with the distance from the page.)
   - Note: Close to the page, the words should look wider but still upright. Farther away, they may flip. A water bottle on its side bends light in one direction, so the words may stretch sideways and not up and down.
 - **s4 (3 min)**  
   *Parent does:* Draw one picture of how a row of dots or a word looks through the bottle. Write the three sentences: what I think, what I saw, why.  
@@ -563,7 +563,7 @@ Walking home in the dark, Ilakkiya looked up. The band of the Milky Way lay over
   *Parent does:* Lay the sheet across two books. The helper tapes a strong magnet under the sheet at a secret place while you look away. On the top of the sheet, draw a grid of 12 spots, 3 across and 4 down, and number them.  
   *Parent says:* Somewhere under this sheet is a magnet. How could you find it without lifting the sheet? What does a magnet do to other things?  
   *Child mode:* Draw a grid of 12 spots on the sheet. Look away while a helper hides the magnet.
-  - Note: Do not let the child see the underside. Tape the magnet well, so that it cannot slide. A sheet of ordinary corrugated or thick card is thin enough for the pull to come through.
+  - Note: Do not let the child see the underside. Tape the magnet well, so that it cannot slide. A sheet of ordinary corrugated or thick card is thin enough for the pull to come through. Use a fridge magnet or a bar magnet. Do not use tiny strong magnets: if a child swallows more than one, they can be dangerous.
 - **ch1s2 (10 min)**  
   *Parent does:* Try the usual solution. Tie a paper clip to a thread and hold the thread by its end. Lower the clip close to the sheet at each spot. At each spot, write 'strong pull', 'weak pull' or 'none' by how the clip is pulled down or sideways. Mark the strongest spots.  
   *Parent says:* Where does the clip get pulled most? Is the pull the same at every spot?  
@@ -586,9 +586,9 @@ Walking home in the dark, Ilakkiya looked up. The band of the Milky Way lay over
 
 ## Worksheets
 ### Weighing the unseen (core) (core, 15 questions)
-1. (mcq) Two moons orbit at the same distance, one round a heavier planet. Which moon moves faster?  
-   Options: The moon of the lighter planet / They move equally fast / The moon of the heavier planet  
-   **Answer:** The moon of the heavier planet. *Why:* A heavier planet pulls harder, so its moon must go faster to stay in orbit. If you chose the lighter one, you may have thought that less pull needs more speed.
+1. (mcq) How could astronomers weigh Mars without touching it?  
+   Options: By the colour of its surface / By the age of its rocks / By how fast and how far away a moon goes round it  
+   **Answer:** By how fast and how far away a moon goes round it. *Why:* A moon's speed and distance tell how strongly Mars pulls on it, and that gives the mass of Mars. Colour and age do not.
 2. (fill) 4 hidden coins sit 5 cm left of the pencil. Where do 2 coins balance them? ____ cm to the right.  
    **Answer:** ['10']. *Why:* Hidden: 4 × 5 = 20. Visible: 2 × 10 = 20. The two sides are equal, so the ruler is level.
 3. (truefalse) A galaxy's light shows exactly where all its matter is.  
@@ -620,9 +620,9 @@ Walking home in the dark, Ilakkiya looked up. The band of the Milky Way lay over
    Options: A shared mistake in all of them is unlikely / It proves what the matter is / It makes the methods unnecessary  
    **Answer:** A shared mistake in all of them is unlikely. *Why:* When methods that work differently agree, a single error is unlikely. They agree on how much, and they say nothing yet about what it is.
 ### Reading the evidence (stretch) (stretch, 15 questions)
-1. (mcq) All a galaxy's matter is at its centre. A star moves twice as far out. What should its speed do?  
-   Options: Stay the same / Fall / Rise  
-   **Answer:** Fall. *Why:* With the matter at the centre, the pull is weaker farther out. The speed needed for an orbit falls. The outer stars of real galaxies do not follow this.
+1. (mcq) A star at a galaxy's edge goes round at a known speed. What else tells us the matter inside its path?  
+   Options: The star's colour / How far the star is from the centre / The star's age  
+   **Answer:** How far the star is from the centre. *Why:* The pull needed for a given speed depends on the distance as well as on the matter. Speed and distance together give the matter inside the path. Colour and age do not.
 2. (mcq) Radio telescopes found flat speeds in gas far beyond the visible stars. What does that suggest?  
    Options: The unseen haze reaches beyond the stars / The haze ends at the stars / The gas is not moving  
    **Answer:** The unseen haze reaches beyond the stars. *Why:* If the speeds stay high far beyond the stars, something with gravity is still there. If the haze stopped at the stars, the speeds would fall.
@@ -654,9 +654,9 @@ Walking home in the dark, Ilakkiya looked up. The band of the Milky Way lay over
 15. (odd) Odd one out, and why? What dark matter is. If dark energy changes. Outer-star speeds. Space's small energy.  
    **Answer:** Outer-star speeds, because they are measured. The other three are open questions.. *Why:* A measured speed has an agreed value. The other three are questions that nobody can answer yet.
 ### What would count as evidence? (challenge) (challenge, 15 questions)
-1. (mcq) A model fits fifty galaxies but fails for clusters. A student says it is useless. What is a fairer view?  
-   Options: It works in some places, so find why it fails in others / It is useless / It is proven right  
-   **Answer:** It works in some places, so find why it fails in others. *Why:* A model that works in some cases is a clue. Its failures show where it needs more. It is neither useless nor proven.
+1. (mcq) Two teams measure one galaxy and agree. A third team gets a different answer. What is the best next step?  
+   Options: Look for a mistake in any of the three, and measure again / Ignore the third team, since two teams agree / Average all three and stop  
+   **Answer:** Look for a mistake in any of the three, and measure again. *Why:* A disagreement is a clue. It may be a hidden error in one measurement, or it may be something new. Ignoring it or averaging it away throws the clue out.
 2. (truefalse) If gravity came from visible matter only, lensing should be strongest where the gas is.  
    **Answer:** True. *Why:* True. Gas holds most of the ordinary matter. Lensing was strongest elsewhere, which is why this system is hard to explain by changing the law alone.
 3. (mcq) Which result would be hardest for changed gravity to explain?  
@@ -747,7 +747,7 @@ Walking home in the dark, Ilakkiya looked up. The band of the Milky Way lay over
 - A quiet place is part of the method. Experiments that hunt for dark matter sit under a great weight of rock, so that only the rarest particles can reach the detector.
 
 ## Spotted around us
-- At a park, watch a see-saw with a heavy child and a light one. Notice that the heavy child sits near the middle, and the light child sits far out. That is the Hidden Coins idea.
+- At a park, try a see-saw with a friend, or with a school bag on one side. When the two sides carry different weights, the side with more weight has to sit nearer the middle. That is the Hidden Coins idea.
 - Look at the Milky Way on a dark night away from city lights, if you can. In a city only a few stars show. Notice that the faint ones are hidden by light from the streets, and that unseen things can still be there.
 - Stand beside a road and listen to a bus horn as it passes. Notice that the horn sounds higher as the bus comes and lower as it goes. Light from a moving galaxy changes its colour in a similar way.
 - Look at a line of print through a clear plastic bottle of water. Notice that the letters stretch. A cluster of galaxies stretches the galaxies behind it in a similar way.
@@ -798,20 +798,21 @@ The Dark Between the Stars (sci.story-of-universe.L5): Topic-level song
 
 ## Things to buy
 - [A 30 centimetre ruler](https://www.amazon.in/s?k=30+cm+ruler+plastic) (tool): For the see-saw and for the paper work. About ₹10 to ₹30. Used in e1, a1, a2. Use a flat wooden stick or a strip of cardboard with marks at every centimetre.
-- [Paper cups, a small packet](https://www.amazon.in/s?k=paper+cups+small) (material): The two identical cups for the Hidden Coins test. About ₹20 to ₹40 for a packet. Used in e1. Use two identical small steel bowls or plastic bottle caps.
+- [Thin paper or newspaper, a few sheets](https://www.amazon.in/s?k=thin+paper+sheets) (material): To fold a light cover for the hidden coins. Almost free. Used in e1. Use a page from an old notebook or a newspaper.
 - [A flat-sided (hexagonal) pencil](https://www.amazon.in/s?k=hexagonal+pencil) (tool): The pivot for the see-saw. About ₹5 to ₹10. Used in e1. Tape a round pencil to the table.
 - [A strong fridge magnet](https://www.amazon.in/s?k=fridge+magnet+strong) (tool): For the hidden pulls project and the hidden magnet challenge. About ₹20 to ₹60. Used in p1, ch1. Use a magnet from an old fridge door or a toy. Keep it away from phones.
 - [Paper clips, a small box](https://www.amazon.in/s?k=paper+clips+box) (material): The clips that the magnet pulls. About ₹10 to ₹20. Used in p1, ch1. Use small steel pins or steel nuts.
 - [A small compass](https://www.amazon.in/s?k=small+compass+kids) (tool): For mapping the hidden magnet. About ₹30 to ₹120. Used in ch1. Use the compass app on a phone, and keep the phone away from the magnet.
 - [A pad of graph paper](https://www.amazon.in/s?k=graph+paper+pad) (material): For the graphs and the 100-rupee grid. About ₹10 to ₹30. Used in a1, a2. Use a squared notebook page, or draw squares with a ruler.
 - [Printing the game cards and the three worksheets](https://www.amazon.in/s?k=a4+printing+paper) (print): The card game needs 27 cut-out cards with answers on the back, and the worksheets need paper. About ₹10 to ₹30 at a print shop. Used in g1, ws-core, ws-stretch, ws-challenge. Copy the claims by hand on card and write the answers on the back, and answer the worksheets in a notebook.
+- [Cotton thread, sticky tape and a clear plastic water bottle](https://www.amazon.in/s?k=cotton+thread+and+tape) (material): Thread and tape for the magnet project and challenge, and to tape the pencil down for the see-saw. The bottle is the lens in the bending-light test. About ₹30 to ₹60 in all. Used in e1, e2, p1, ch1. Use thread from a sewing box, any tape, and a clean plastic bottle from the kitchen.
 
 ## Warm-up
 - What is an orbit? → The path of one body going round another, held by gravity.
 - What is the name of the galaxy that we live in? → The Milky Way.
 - What is a galaxy? → A huge family of stars, gas and dust held together by gravity.
 - What does 'expanding universe' mean? → The distances between far-apart galaxies are growing.
-- In the Hidden Coins test, why is an empty cup put on the other side? → So that the weights of the two cups cancel.
+- In the Hidden Coins test, why must the ruler be level before any coins go on? → So that any tipping comes only from the coins.
 - What is a hypothesis? → A possible explanation that can be tested.
 - What is a rotation curve? → A graph of how fast a galaxy's stars and gas go round at each distance from its centre.
 
