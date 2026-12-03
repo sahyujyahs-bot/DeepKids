@@ -1,0 +1,38 @@
+{
+ "unit": "sci.magnets.electromagnets.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What Oersted Discovered with his Compass",
+    "channel": "National MagLab",
+    "mins": 3,
+    "youtube": "RwilgsQ9xaM",
+    "why": "To see a compass needle swing when a current flows in a wire, and swing back when the current stops."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How a Scrap Yard Electromagnet Works!",
+    "channel": "Michael's Scrap-Life",
+    "mins": 2,
+    "youtube": "Cky7_GYunw8",
+    "why": "To see a large electromagnet lift a heap of iron, and let it go when the current is switched off."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Working Principle of DC Motor (animation of elementary model)",
+    "channel": "chrvoje_engineering",
+    "mins": 6,
+    "youtube": "j_F4limaHYI",
+    "why": "To see how a coil and magnet make a shaft turn, as in a fan or a mixer."
+   }
+  }
+ ]
+}

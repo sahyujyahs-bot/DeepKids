@@ -1,0 +1,264 @@
+{
+ "unit": "sci.environment.caring.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Picture one tank of water that 100 families share. One family fills an extra pot each day. That family gains a full pot. The loss, one pot less in the tank, is shared by all 100 families, so each loses a hundredth of a pot. The extra pot looks almost free. Now every family thinks the same way, and 100 extra pots leave the tank each day. Nobody meant to empty the tank. In 1968 the American scientist Garrett Hardin wrote that this would ruin every shared place in the end. He called it 'the tragedy of the commons'. The next card shows where he was wrong."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "Ostrom found that commons which last usually share several things. Five of them are these. Everyone knows who the users are. The users make the rules and keep watch. A rule-breaker pays a small fair price. There is a quick way to settle quarrels."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Elinor Ostrom studied shared forests, pastures and water channels in many countries. She asked a plain question: which ones are still healthy, and what do they have in common? She found the things listed in the definition above, and her full list is longer. None of them needs a rich owner or a distant office. In 2009 she became the first woman to win the Nobel Prize in economics for this work. India had such systems long before the prize. In Tamil Nadu, villages shared rain-fed tanks called eris. Each family gave days of work to clear silt from the tank and mend its bund. This shared work was called kudimaramathu."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "In 1730, soldiers came to the village of Khejarli in Rajasthan to cut khejri trees for a king's building. The Bishnoi people of the village hold that no green tree should be cut. By the Bishnoi account, a woman named Amrita Devi held a tree and refused to move. She was killed, and 363 villagers died the same way before the cutting was stopped. In 1973, in Chamoli in the Himalaya, villagers stopped a company from felling trees by standing against them. By the usual account, in 1974 at Reni village the men were away, and Gaura Devi led about 27 women, who stood by the trees until the cutters left. The women needed that forest every day for firewood, fodder and water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.3",
+   "value": "In 1980 the government stopped the felling of green trees in that part of the high Himalaya. The ban is usually said to have lasted 15 years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.context",
+   "value": "This card separates planting a tree from growing a tree. If a school plants 100 saplings and 20 live, its banner says 100, but the survival rate is 20 out of 100."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "By the usual account, Thimmakka was a farm labourer in Karnataka who never went to school. From about the 1950s, she and her husband Chikkaiah planted banyan saplings along the road between the villages of Hulikal and Kudur. They carried water in pots for kilometres and fenced each sapling with thorns. More than 300 of those banyans now shade about four kilometres of road. People named her Saalumarada, which means 'row of trees' in Kannada. In Assam, Jadav Payeng of the Mising community says he began planting on a bare sandbank of the Brahmaputra in about 1979. He kept going back for about forty years. A forest of several hundred hectares stands there now, and elephants, deer and many birds use it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Where does the wood of a tree come from? Most people guess the soil. In the 1600s CE, a scientist in Belgium, Jan van Helmont, grew a willow in a pot for five years. The tree grew from about 2 kilograms to about 77 kilograms. The soil lost only about 57 grams. He thought the tree was made of water. Later scientists found the missing part: a gas in the air called carbon dioxide. Leaves take this gas in, and with water and sunlight they make sugar. Wood is built from that sugar. About half the weight of dry wood is carbon that came out of the air. So a growing tree removes carbon dioxide from the air and stores it as the tree's own body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "A woodpecker or a hornbill nests in a hole in an old trunk. A plantation cut every ten years rarely has such a trunk."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "Some nursery growers add a spoon of soil from under an old tree to a new sapling's pit, to bring the right fungi along."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.who",
+   "value": "Joseph Veldman and over forty other ecologists, replying in Science in 2019"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "In October 2015, a lawyer named Afroz Shah and his elderly neighbour began picking up rubbish on Versova beach in Mumbai. Others joined each weekend. Over about three years, the volunteers cleared what is reported as thousands of tonnes from the sand. In 2018, baby olive ridley turtles were seen walking from the beach to the sea, after many years without a sighting there. A clean-up can do that much. Each high tide also brought new plastic. A clean-up deals with what has already arrived. To stop the arriving, something further back has to change: what is sold in throwaway packets, whether there are bins, and whether the waste is collected."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Before you wake, someone has swept your street. Sanitation workers and waste pickers do a very large share of the caring for India's shared places, every day of the year. Waste pickers pull paper, metal and plastic out of the waste and send it to be recycled. Their work is hard and often unsafe, and it is paid and thanked far too little. Many of them come from communities that caste pushed into this work. It is also wrong to blame families with little money for litter. A household that buys less throws away less. Where a neighbourhood has no bins and no collection van, people have no clean way to get rid of waste. That is a failure of the service."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.who",
+   "value": "The municipal corporations of large Indian cities, such as Pune and Bengaluru"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "A social norm is what people in a place take to be the usual and accepted way to behave. People read the norm from what they see around them. For example, people tend to drop litter where litter already lies, and to keep a swept place swept."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "A wall with fresh paintings by local children may gather less rubbish at its foot than a stained wall."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "One bag left at a street corner in the morning can become a heap by evening."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Ashoka's Pillar Edict 7, cut into stone in about 242 BCE, says that he had banyan trees planted along the roads to give shade to people and other animals. It also says he had mango groves planted and wells dug at regular distances. The edict can still be read on the Delhi-Topra pillar."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Researchers have compared community-managed and state-managed forests in many countries, including India and Nepal. In 2011 Luciana Porter-Bolland and others compared published studies of tropical forests. They found that community-managed forests lost tree cover more slowly, on average, than strictly protected areas."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Elinor Ostrom listed the conditions under which shared care lasts. Why some groups build trust and others never do is still studied by economists, psychologists and anthropologists, with no single answer."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Science has no agreed test. Ecologists can measure the kinds of life and the flows of water and food in a place. But 'natural' is an everyday word. The more closely old forests are studied, the more signs of past human use are found."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For much of the 1900s, many experts held that a shared place could not look after itself. In 1968 the scientist Garrett Hardin gave the idea a name, 'the tragedy of the commons'. It was easy to believe. Anyone could point to an overgrazed field or a dirty river. In some places, governments used the idea to take forests and pastures away from the villages that had used them, and to place them under an office or a private owner. An American scholar, Elinor Ostrom, did not start from the theory. She and her students went to look. They studied water channels in Nepal and Spain, mountain meadows in Switzerland, and village forests in Japan and India. Many had been shared for hundreds of years and were in good health. In the healthy ones, the users had made rules, watched each other and settled quarrels nearby. Her book 'Governing the Commons' came out in 1990, and in 2009 she won the Nobel Prize in economics. In India, by the usual account, the women of Chipko had made the same point with their own bodies in the 1970s. The people nearest a forest are often its most careful keepers."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Three Sprigs Test, the sprig with no water should droop within hours. The sprig in damp air should stay fresh longer, though no water touched the stem. All three sprigs were alike when you began. Only the water and the air around them differed. So a plant stays firm through what flows between the plant and the water and air around the plant, every hour. The sprigs have no roots, so the test shows only the leaf side of this."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A sprig cut off from water shows what life needs: a steady passing of water, air and food between a living being and the world around. A living being is less like a stone and closer to a flame or a river, which lasts only while something keeps flowing through. Science has no final definition of life. Here we use the word for beings that take in water and food, grow and respond. That is a working meaning, not the last word."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A sapling cannot be alive alone. The fine roots need wet soil, the leaves need damp air, and for three years someone or something must bring the water. A shared place works the same way at a larger size: the tank, the grove and the street stay healthy only while care keeps arriving from many hands. So the edge we draw between 'the tree' and 'the place', and between 'my home' and 'the street', is thinner than it looks. Some people hold that consciousness is the one ground from which the tree, the rain and the carer all arise, and that caring is that ground looking after itself. Many scientists would not take this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "Along the roads I have had banyan trees planted, so that they give shade to people and other animals. I have had mango groves planted and wells dug."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "The edict names animals as well as people among those the shade is for. A roadside tree is treated as a shared place for every being who passes, which is how this lesson describes a street tree."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Put the three plates in one place, such as a shelf out of direct sun. For A, put two fingers of water in the tumbler. Stand three sprigs in it with the cut ends under the water. For B, lay three sprigs on a dry plate. For C, lay three sprigs on a dry plate. Fold the cloth, wet it and squeeze out the drips. Set the cloth beside the sprigs without touching them, and turn the bowl over the plate and the cloth. Write A, B and C on paper labels and note the time."
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.0.flow.1.parent",
+   "text": " On a rainy or very humid day, put all three plates in front of a fan on low so the difference shows in a few hours. If the sprigs in the tumbler fall over, lean them against its rim."
+  },
+  {
+   "op": "append_text",
+   "path": "projects.0.flow.1.do",
+   "text": " If a day is missed, water the next morning and write 'missed' on the rota."
+  },
+  {
+   "op": "append_text",
+   "path": "projects.0.flow.3.parent",
+   "text": " Give both halves the same amount of water, so that the only difference is the mulch."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Press a small unglazed, unlit clay diya, filled with water, into the soil beside the plant. The clay may let water seep out slowly. Test it against a cup with no diya."
+  },
+  {
+   "op": "append_text",
+   "path": "challenges.0.flow.2.parent",
+   "text": " If the weather is cool and damp, put both cups in a warmer, brighter spot out of strong midday sun, or in the path of a fan on low, so that the cups dry enough to show a difference."
+  },
+  {
+   "op": "insert",
+   "list": "games.0.rules",
+   "after": -1,
+   "item": "The game is for 2 to 4 players. The 36 care cards are enough for four players for three years. With 2 or 3 players, the cards left in the pile are not used."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Choose a shared place with your child. In a block of flats, use the stairs and the lift lobby. Otherwise use the lane outside or a park corner. If the weather is bad, look out of a window and draw the shared place you can see."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Pick one thing marked with a question mark. Ask your child for one small step that the people who use the place could take. It might be a name on a rota, a bin or a note to the building's secretary. It might also be a thank you to the person who sweeps."
+  },
+  {
+   "op": "set",
+   "path": "buy.5.why",
+   "value": "Optional. For a grown-up who chooses to pick up safe litter, such as dry paper. Never pick up needles, glass or anything sharp."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.ask.0.good.1",
+   "value": "Either pile may be the biggest. Any honest answer from the table is right."
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts.2",
+   "value": "The shared grass belongs to the herder alone"
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts.1",
+   "value": "Families with no bins do not care about their place"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "Why did the sprig under the bowl stay so calm in the heat?",
+    "a": "The sprig had its own little rainy season."
+   }
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "In Uttarakhand, village forest councils called van panchayats decide when grass and wood may be cut from shared forests. Ask an older person who lives in a hill village, or read about one. Notice how the people who use the forest make the rules."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "Two lanes are equally hot at noon. Lane A has a neem tree on its footpath, and Lane B has none. Why is it cooler under the neem?",
+    "opts": [
+     "The tree makes cold air out of the soil",
+     "Leaves block sunlight, and water leaving the leaves takes heat from the air",
+     "Only the trunk blocks the Sun, and the leaves do nothing"
+    ],
+    "a": 1,
+    "why": "Leaves block sunlight, so less heat reaches the ground. The leaves also give off water vapour, and turning water into vapour uses up heat from the air around.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12",
+   "value": {
+    "t": "mcq",
+    "p": "A book says that trees feed each other through threads of fungus in the soil. What is the most careful way to say this?",
+    "opts": [
+     "It is proved that every tree in every forest shares food with its neighbours",
+     "Some studies show carbon moving between trees, but how much happens in wild forests is still argued",
+     "Nobody has ever seen fungus near tree roots"
+    ],
+    "a": 1,
+    "why": "Some studies found marked carbon moving between trees, and reviewers in 2023 said the evidence from wild forests is thin. The honest report names both.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8",
+   "value": {
+    "t": "truefalse",
+    "p": "A tree's wood is built mostly from the soil it grows in.",
+    "a": false,
+    "why": "False. Van Helmont's willow gained about 75 kilograms while the soil lost only about 57 grams. Most of the wood is built from carbon dioxide in the air and from water.",
+    "outcome": 4
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
