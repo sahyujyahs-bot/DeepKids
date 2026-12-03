@@ -702,9 +702,9 @@ Kayal had to think. Then she laughed, and coughed. Faizal had taught her a clapp
    **Answer:** Their bodies, the number of germs and their living conditions can differ. *Why:* Meeting a germ is only part of the story. The number of germs, the body's state, food and housing all matter, and nobody is at fault.
 
 ## Videos
-- **How germs spread and how to stop them** (to be found, 5 min) id `to find`: To see the routes of air, touch, water and bites in pictures, and how each protection cuts a link. *Check:* Not yet found. Find one that shows several routes, and check that it does not blame any person or place.
-- **John Snow and the Broad Street pump** (to be found, 6 min) id `to find`: To see how a map of ill households pointed to one water pump in 1854. *Check:* Not yet found. Check that it also names Henry Whitehead and does not say a map alone proved the cause.
-- **Why masks and open windows work: how drops and tiny specks move in a room** (to be found, 6 min) id `to find`: To see with smoke or light how breath drops and specks travel and thin out in a room. *Check:* Not yet found. Check it is balanced about how much masks help whole towns.
+- **How Germs Spread | Explaining the Science for Kids** (Cincinnati Children's, 2 min) id `YBGsoimPXZg`: To see the ways germs travel from one person to another, and how washing hands stops them. *Check:* 
+- **John Snow and the 1854 Broad Street cholera outbreak** (Harvard Online, 8 min) id `lNjrAXGRda4`: To see how a map of ill households pointed to one water pump in London in 1854. *Check:* 
+- **Droplets vs. Aerosols: Understanding How COVID-19 Spreads in the Air** (Infectious Diseases TV, 5 min) id `MJ6OkFonjcw`: To see how breath drops and tiny specks travel through the air of a room, and why fresh air helps. *Check:* 
 
 ## Quiz
 1. (mcq) After a wedding feast, many guests have a stomach illness the same day. Which route should be checked first?  

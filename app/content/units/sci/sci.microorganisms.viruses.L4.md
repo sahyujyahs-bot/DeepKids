@@ -663,9 +663,9 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
    **Answer:** Flu viruses change coat shape often, and measles hardly changes. *Why:* A vaccine works while the real virus still has the shape the body learnt. Flu keeps changing and measles hardly does.
 
 ## Videos
-- **How viruses are copied inside a cell** (to be found, 5 min) id `to find`: To see the steps of sticking, entering, copying and leaving drawn as an animation. *Check:* Not yet found. Check that it shows the cell doing the copying, and that it does not call a virus a creature that attacks.
-- **How viruses were first found: from filtered sap to the electron microscope** (to be found, 6 min) id `to find`: To follow the first virus hunters, who used filters, and the pictures that came later. *Check:* Not yet found. Check that it names Ivanovsky and Beijerinck and does not claim that one person found viruses alone.
-- **How small is a virus? A scale from a hair to a virus** (to be found, 4 min) id `to find`: To see sizes in micrometres and nanometres side by side on a zooming scale. *Check:* Not yet found. Check that the sizes match the lesson: a flu virus about 100 nanometres and a bacterium about 2 micrometres.
+- **Influenza Animation** (XVIVO Scientific Animation, 3 min) id `oXzwtGFyBik`: To see a flu virus stick to a cell, go inside, use the cell to make new viruses, and leave. *Check:* 
+- **How Viruses Were Discovered** (Rational Thinker, 8 min) id `rMxeUWmcxMw`: To follow the first virus hunters, who used filters before anyone could see a virus. *Check:* 
+- **MICROORGANISMS Size Comparison - 3D** (MetaBallStudios, 2 min) id `h0xTKxbIElU`: To see a virus, a bacterium and a human cell drawn to the same scale. *Check:* 
 
 ## Quiz
 1. (mcq) Which pair describes what a typical virus is made of?  

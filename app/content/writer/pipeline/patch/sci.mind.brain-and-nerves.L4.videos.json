@@ -1,0 +1,8 @@
+{
+ "unit": "sci.mind.brain-and-nerves.L4",
+ "ops": [
+  {"op": "set", "path": "videos.0", "value": {"title": "Action Potential in Neurons, Animation.", "channel": "Alila Medical Media", "mins": 6, "youtube": "iBDXOt_uHTQ", "why": "To see an electrical pulse run along a nerve fibre, and the chemical that crosses the gap to the next cell."}},
+  {"op": "set", "path": "videos.1", "value": {"title": "Reaction Time: The Ruler Drop Test Experiment (muscle memory / science project)", "channel": "Kids Fun Science", "mins": 2, "youtube": "kwXr8odzDvY", "why": "To see how a falling ruler turns a distance into a reaction time, and how to test it at home."}},
+  {"op": "set", "path": "videos.2", "value": {"title": "Why the octopus brain is so extraordinary", "channel": "TED-Ed", "mins": 4, "youtube": "VLkKiVIBxXU", "why": "To learn how an octopus spreads its neurons through its arms, which is very different from a human brain."}}
+ ]
+}

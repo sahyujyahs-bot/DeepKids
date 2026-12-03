@@ -2888,31 +2888,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How germs spread and how to stop them",
-   "channel": "to be found",
+   "title": "How Germs Spread | Explaining the Science for Kids",
+   "channel": "Cincinnati Children's",
+   "mins": 2,
+   "youtube": "YBGsoimPXZg",
+   "why": "To see the ways germs travel from one person to another, and how washing hands stops them."
+  },
+  {
+   "title": "John Snow and the 1854 Broad Street cholera outbreak",
+   "channel": "Harvard Online",
+   "mins": 8,
+   "youtube": "lNjrAXGRda4",
+   "why": "To see how a map of ill households pointed to one water pump in London in 1854."
+  },
+  {
+   "title": "Droplets vs. Aerosols: Understanding How COVID-19 Spreads in the Air",
+   "channel": "Infectious Diseases TV",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the routes of air, touch, water and bites in pictures, and how each protection cuts a link.",
-   "check": "Not yet found. Find one that shows several routes, and check that it does not blame any person or place."
-  },
-  {
-   "title": "John Snow and the Broad Street pump",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a map of ill households pointed to one water pump in 1854.",
-   "check": "Not yet found. Check that it also names Henry Whitehead and does not say a map alone proved the cause."
-  },
-  {
-   "title": "Why masks and open windows work: how drops and tiny specks move in a room",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see with smoke or light how breath drops and specks travel and thin out in a room.",
-   "check": "Not yet found. Check it is balanced about how much masks help whole towns."
+   "youtube": "MJ6OkFonjcw",
+   "why": "To see how breath drops and tiny specks travel through the air of a room, and why fresh air helps."
   }
  ],
  "buy": [

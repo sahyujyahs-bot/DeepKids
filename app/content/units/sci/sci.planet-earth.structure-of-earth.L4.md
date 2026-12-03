@@ -84,7 +84,7 @@ The deepest hole in the world is the Kola Superdeep Borehole in the far north of
 ### The rock gets hotter the deeper you go · *defined*
 **Definition:** In the upper part of the Earth, the temperature of the rock rises by about 25 to 30 degrees Celsius for each kilometre of depth.
 
-Miners were the first to notice that deep rock is hot. In the deep levels of the Kolar Gold Fields, the rock was hot enough to burn a hand, and cool air had to be pumped down. At the bottom of the Kola hole the rock was about 180 degrees Celsius, much hotter than the drillers had planned for. Reports say the heat and pressure made the rock there behave like a soft paste, and the hole kept closing. That is one reason the drilling stopped. So there is a great deal of heat inside the Earth. It leaks out slowly through the ground everywhere, and quickly through hot springs and volcanoes.
+Miners were the first to notice that deep rock is hot. In the deep levels of the Kolar Gold Fields, the rock was hot enough to burn a hand, and cool air had to be pumped down. At the bottom of the Kola hole the rock was reported to be at least 180 degrees Celsius, much hotter than the drillers had planned for. Reports say the heat and pressure made the rock there behave like a soft paste, and the hole kept closing. That is one reason the drilling stopped. So there is a great deal of heat inside the Earth. It leaks out slowly through the ground everywhere, and quickly through hot springs and volcanoes.
 - e.g. At Manikaran in Himachal Pradesh, spring water comes out of the ground nearly boiling. The water was heated by hot rock below.
 - e.g. Bakreshwar in West Bengal and the Puga valley in Ladakh also have hot springs.
 - e.g. If the temperature kept rising at 25 degrees for each kilometre all the way down, the centre would be far hotter than it is. The rise slows down in the deep Earth.
@@ -155,7 +155,7 @@ After a large earthquake, stations on the same side of the Earth record both P w
 If the whole core were liquid, P waves would bend in such a way that a wide band of the Earth's surface got none. Yet faint P waves did turn up in that band. Inge Lehmann, a Danish scientist, studied them after an earthquake in New Zealand in 1929. In 1936 she showed that the waves must have bounced off something hard in the middle of the core. That was the inner core. It is as hot as the surface of the Sun, about 5,000 to 6,000 degrees Celsius. It stays solid because the weight of the whole planet presses on it. That pressure squeezes the atoms of metal so tightly together that they cannot flow.
 - e.g. Lehmann kept her earthquake records on cardboard cards filed in empty oatmeal boxes, and worked through them by hand.
 - e.g. The pressure at the centre of the Earth is more than three million times the pressure of the air around you.
-- e.g. The inner core is a little smaller than the Moon.
+- e.g. The inner core is about seven-tenths as wide as the Moon.
 ### Three separate clues say the core is mostly iron · *defined*
 **Definition:** The core is made mostly of iron, mixed with some nickel and a small share of lighter substances that are not yet known for certain.
 

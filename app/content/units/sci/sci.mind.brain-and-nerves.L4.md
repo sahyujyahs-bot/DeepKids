@@ -661,9 +661,9 @@ Imran clapped too, trying to land his clap exactly on hers. He was a little earl
    **Answer:** A fair open question, such as why brain activity feels like something, whether plants have experiences, or how a memory is stored. A way in could be comparing brain scans with reports, or testing a plant's learning.. *Why:* An open question is one that careful scientists cannot yet answer. A start is a test or comparison that gives evidence.
 
 ## Videos
-- **How a nerve sends a message: an animation of the pulse and the synapse** (to be found, 5 min) id `to find`: To see an electrical pulse run along an axon and a chemical cross a synapse. *Check:* Not yet found. Check that it shows a pulse and a chemical and does not say that nerves are like wires.
-- **The ruler drop reaction test explained** (to be found, 4 min) id `to find`: To see how the falling ruler turns a distance into a time, and why the partner varies the wait. *Check:* Not yet found. Check that it does not rank people by their times.
-- **Octopus arms that think for themselves** (to be found, 5 min) id `to find`: To see an octopus arm explore a crack and to hear how most of their neurons sit in the arms. *Check:* Not yet found. Check that it does not claim to know what an octopus feels.
+- **Action Potential in Neurons, Animation.** (Alila Medical Media, 6 min) id `iBDXOt_uHTQ`: To see an electrical pulse run along a nerve fibre, and the chemical that crosses the gap to the next cell. *Check:* 
+- **Reaction Time: The Ruler Drop Test Experiment (muscle memory / science project)** (Kids Fun Science, 2 min) id `kwXr8odzDvY`: To see how a falling ruler turns a distance into a reaction time, and how to test it at home. *Check:* 
+- **Why the octopus brain is so extraordinary** (TED-Ed, 4 min) id `VLkKiVIBxXU`: To learn how an octopus spreads its neurons through its arms, which is very different from a human brain. *Check:* 
 
 ## Quiz
 1. (mcq) Which part of a nerve cell sends a message on to the next cell?  

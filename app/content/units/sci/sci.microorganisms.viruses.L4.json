@@ -2811,31 +2811,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How viruses are copied inside a cell",
-   "channel": "to be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the steps of sticking, entering, copying and leaving drawn as an animation.",
-   "check": "Not yet found. Check that it shows the cell doing the copying, and that it does not call a virus a creature that attacks."
+   "title": "Influenza Animation",
+   "channel": "XVIVO Scientific Animation",
+   "mins": 3,
+   "youtube": "oXzwtGFyBik",
+   "why": "To see a flu virus stick to a cell, go inside, use the cell to make new viruses, and leave."
   },
   {
-   "title": "How viruses were first found: from filtered sap to the electron microscope",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To follow the first virus hunters, who used filters, and the pictures that came later.",
-   "check": "Not yet found. Check that it names Ivanovsky and Beijerinck and does not claim that one person found viruses alone."
+   "title": "How Viruses Were Discovered",
+   "channel": "Rational Thinker",
+   "mins": 8,
+   "youtube": "rMxeUWmcxMw",
+   "why": "To follow the first virus hunters, who used filters before anyone could see a virus."
   },
   {
-   "title": "How small is a virus? A scale from a hair to a virus",
-   "channel": "to be found",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see sizes in micrometres and nanometres side by side on a zooming scale.",
-   "check": "Not yet found. Check that the sizes match the lesson: a flu virus about 100 nanometres and a bacterium about 2 micrometres."
+   "title": "MICROORGANISMS Size Comparison - 3D",
+   "channel": "MetaBallStudios",
+   "mins": 2,
+   "youtube": "h0xTKxbIElU",
+   "why": "To see a virus, a bacterium and a human cell drawn to the same scale."
   }
  ],
  "buy": [
