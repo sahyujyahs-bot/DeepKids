@@ -698,9 +698,9 @@ She did not yet know what to call the third column.
    **Answer:** False. *Why:* False. It counts only energy handed over by a force that moves something. It says nothing about the worth of a task.
 
 ## Videos
-- **Work and power explained for children** (to be chosen, 6 min) id `to find`: To see work as force times distance, and power as work divided by time, with everyday examples. *Check:* A video id is still to be found. It should say that holding something still does no work on it, and should give joules and watts correctly.
-- **How a lever, a ramp and a pulley help with lifting** (to be chosen, 6 min) id `to find`: To watch a ramp, a lever and a pulley at work, and hear why none of them makes the work smaller. *Check:* A video id is still to be found. It should not say that machines save work.
-- **What is a kilowatt-hour on an electricity bill?** (to be chosen, 5 min) id `to find`: To see what the units on a family's bill are made of: watts, and the hours they run. *Check:* A video id is still to be found. It should say that one unit is 1,000 watts for one hour and should be set in India or give numbers that suit an Indian bill.
+- **Work and Power in Physics** (MooMooMath and Science, 3 min) id `ZqCMR7PjZRU`: To see work as force times distance, and power as work divided by time, with a worked example. *Check:* 
+- **Simple Machines for Kids | Learn all about the 6 simple machines!** (Learn Bright, 7 min) id `LSfNYpCprw4`: To watch a lever, a ramp and a pulley help with lifting, and see the six simple machines side by side. *Check:* 
+- **What is a kWh - kilowatt hour + CALCULATIONS energy bill** (The Engineering Mindset, 6 min) id `SMPhh8gT_1E`: To see what one unit on an electricity bill means: 1,000 watts used for one hour. *Check:* 
 
 ## Quiz
 1. (mcq) Which of these is work in the science meaning?  

@@ -2431,31 +2431,25 @@
  ],
  "videos": [
   {
-   "title": "Photosynthesis: how plants make food from light",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see sunlight, carbon dioxide and water joining into sugar inside a leaf.",
-   "check": "A video id is still to be found. It should show chlorophyll, light, carbon dioxide, water, sugar and oxygen, and should not say that plants take food from the soil."
+   "title": "What is Photosynthesis?",
+   "channel": "Next Generation Science",
+   "mins": 4,
+   "youtube": "E22APTvfwyE",
+   "why": "To see how a leaf uses sunlight, water and carbon dioxide to make sugar and let out oxygen."
   },
   {
-   "title": "Life at a deep-sea hot vent",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the tube worms, clams and crabs that live in the dark on the energy of chemicals.",
-   "check": "A video id is still to be found. It should show the 1977 Alvin dive or similar footage of vents."
+   "title": "How Giant Tube Worms Survive at Hydrothermal Vents",
+   "channel": "I Contain Multitudes",
+   "mins": 10,
+   "youtube": "8W_ywzhkR90",
+   "why": "To see how living beings on a deep sea vent, with no sunlight, get their energy from chemicals."
   },
   {
-   "title": "How a cell releases energy from food",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see sugar and oxygen going into a cell and the energy carrier ATP coming out.",
-   "check": "A video id is still to be found. It should keep breathing and respiration apart and should say that nearly all cells make ATP."
+   "title": "Cellular Respiration (UPDATED)",
+   "channel": "Amoeba Sisters",
+   "mins": 9,
+   "youtube": "eJ9Zjc-jdys",
+   "why": "To see sugar and oxygen going into a cell, and the energy carrier ATP coming out."
   }
  ],
  "buy": [

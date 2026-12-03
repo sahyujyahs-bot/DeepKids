@@ -2314,31 +2314,25 @@
  ],
  "videos": [
   {
-   "title": "Work and power explained for children",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see work as force times distance, and power as work divided by time, with everyday examples.",
-   "check": "A video id is still to be found. It should say that holding something still does no work on it, and should give joules and watts correctly."
+   "title": "Work and Power in Physics",
+   "channel": "MooMooMath and Science",
+   "mins": 3,
+   "youtube": "ZqCMR7PjZRU",
+   "why": "To see work as force times distance, and power as work divided by time, with a worked example."
   },
   {
-   "title": "How a lever, a ramp and a pulley help with lifting",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch a ramp, a lever and a pulley at work, and hear why none of them makes the work smaller.",
-   "check": "A video id is still to be found. It should not say that machines save work."
+   "title": "Simple Machines for Kids | Learn all about the 6 simple machines!",
+   "channel": "Learn Bright",
+   "mins": 7,
+   "youtube": "LSfNYpCprw4",
+   "why": "To watch a lever, a ramp and a pulley help with lifting, and see the six simple machines side by side."
   },
   {
-   "title": "What is a kilowatt-hour on an electricity bill?",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see what the units on a family's bill are made of: watts, and the hours they run.",
-   "check": "A video id is still to be found. It should say that one unit is 1,000 watts for one hour and should be set in India or give numbers that suit an Indian bill."
+   "title": "What is a kWh - kilowatt hour + CALCULATIONS energy bill",
+   "channel": "The Engineering Mindset",
+   "mins": 6,
+   "youtube": "SMPhh8gT_1E",
+   "why": "To see what one unit on an electricity bill means: 1,000 watts used for one hour."
   }
  ],
  "buy": [

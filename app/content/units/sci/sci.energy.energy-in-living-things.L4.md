@@ -741,9 +741,9 @@ She did not ask it aloud. She wanted to keep it a little longer.
    **Answer:** energy can be counted in joules or kilocalories → Settled; the total energy stays the same in every test → Settled; what energy is, underneath the number → Still open; where the first living beings got their energy → Still open. *Why:* Counting energy and its steady total have passed every test. What energy is, and where life's first energy came from, have no agreed answer.
 
 ## Videos
-- **Photosynthesis: how plants make food from light** (to be chosen, 5 min) id `to find`: To see sunlight, carbon dioxide and water joining into sugar inside a leaf. *Check:* A video id is still to be found. It should show chlorophyll, light, carbon dioxide, water, sugar and oxygen, and should not say that plants take food from the soil.
-- **Life at a deep-sea hot vent** (to be chosen, 6 min) id `to find`: To see the tube worms, clams and crabs that live in the dark on the energy of chemicals. *Check:* A video id is still to be found. It should show the 1977 Alvin dive or similar footage of vents.
-- **How a cell releases energy from food** (to be chosen, 6 min) id `to find`: To see sugar and oxygen going into a cell and the energy carrier ATP coming out. *Check:* A video id is still to be found. It should keep breathing and respiration apart and should say that nearly all cells make ATP.
+- **What is Photosynthesis?** (Next Generation Science, 4 min) id `E22APTvfwyE`: To see how a leaf uses sunlight, water and carbon dioxide to make sugar and let out oxygen. *Check:* 
+- **How Giant Tube Worms Survive at Hydrothermal Vents** (I Contain Multitudes, 10 min) id `8W_ywzhkR90`: To see how living beings on a deep sea vent, with no sunlight, get their energy from chemicals. *Check:* 
+- **Cellular Respiration (UPDATED)** (Amoeba Sisters, 9 min) id `eJ9Zjc-jdys`: To see sugar and oxygen going into a cell, and the energy carrier ATP coming out. *Check:* 
 
 ## Quiz
 1. (mcq) Pooja has a fever and lies still in bed all day. Is her body using energy?  
