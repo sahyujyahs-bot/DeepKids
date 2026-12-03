@@ -1,0 +1,15 @@
+{
+ "unit": "sci.energy.energy-in-living-things.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Follow the heat in your cheek backwards and you never reach a place where it began in you. That heat came from a meal, a plant and the Sun, and now the heat is already leaving. The tiger depends on the deer, the deer on the grass, the grass on the light, and the decomposers hand the materials round again. No living being stands outside this. On one view, consciousness is the ground from which the Sun, the leaf and the one who eats all arise. The flow of energy is one way of seeing that they were never apart. Many scientists stop before this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "experiments.2.setup.1.art",
+   "value": "A child pouring lukewarm water into a bottle with a spoon of sugar and a spoon of yeast next to the bottle."
+  }
+ ]
+}

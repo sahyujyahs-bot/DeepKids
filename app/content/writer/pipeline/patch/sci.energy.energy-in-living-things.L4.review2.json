@@ -1,0 +1,45 @@
+{
+ "unit": "sci.energy.energy-in-living-things.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "Each step loses nine-tenths of the energy. Start with 100,000 kilocalories. After how many steps is under 10 left?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.views.0.says",
+   "value": "A plant's bending is explained by light-sensing molecules and growth chemicals. The word decide may mislead, because a plant senses and acts through chemicals, not through a brain like ours."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the dark cupboard, the moong shoots grew longer each day while the seed halves shrank. The seed did not keep the energy stored inside. The seed spent that energy on growing, and much of it left as heat. Your body does the same with every meal. So a living being is someone energy keeps passing through, and never a box where energy stays."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.art",
+   "value": "A large cell with several bean-shaped mitochondria inside, and beside them a free bacterium of the same shape, with a dotted line joining the two."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.art",
+   "value": "A money plant on a shelf with her stems bending towards a sunny window."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.context",
+   "value": "This problem tries a different share from the one-tenth rule. It uses the 5 out of every 100 that was measured for animals who make their own heat."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about two thousand years, most scholars in Europe and West Asia held that plants feed on soil, and that breath only cools the blood. Both ideas fitted what people saw. About 1640, Jan Baptista van Helmont grew a willow for five years and found the soil had lost almost no weight. In the early 1770s, in England, Joseph Priestley found that a sprig of mint could make stale air fit to breathe again. In 1779 the Dutch doctor Jan Ingenhousz showed that this happens only in light, and only in the green parts. In the early 1780s, in Paris, Antoine Lavoisier and Pierre-Simon Laplace measured the heat from a guinea pig. They showed that respiration is like a slow burning. Marie-Anne Paulze Lavoisier recorded and drew the work. In 1845 the German doctor Julius Robert Mayer wrote that plants take in the energy of sunlight and store it in another form. In 1967, Lynn Margulis proposed that mitochondria began as free bacteria who moved into larger cells. In 1977 the dive to the Pacific sea floor found life that does not depend on sunlight for food."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.text",
+   "value": "A firefly's glow gives off almost no heat, unlike a torch bulb."
+  }
+ ]
+}

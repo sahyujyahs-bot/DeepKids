@@ -1,0 +1,55 @@
+{
+ "unit": "sci.states.expanding-when-hot.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Hold a steel tumbler of cool water in both hands. Close your eyes and feel heat leaving your palms. Breathe slowly ten times. Notice that the air coming out is hotter than the air going in. Ask yourself where your body stops, for heat."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "Water breaks the rule near freezing, and life in cold lakes depends on that. Is this luck, or does it show how living beings and water fit together?"
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.2.0.1",
+   "value": "Balloon on a hot bottle"
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Thermoscope",
+    "meaning": "An early tool that showed how hot something was, by how far air in a glass bulb pushed water along a thin tube. It had no numbers at first.",
+    "example": "Galileo and others made thermoscopes in about 1600 CE, and a warm hand on the bulb made the water move along the tube.",
+    "art": "A glass bulb with a thin tube dipped in a cup of water, and a hand held round the bulb."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Welded rail",
+    "meaning": "A railway rail joined end to end by melting the steel together, so that a kilometre or more of rail has no gaps. It is clamped down firmly.",
+    "example": "On a main line with welded rails you hear hardly any clack-clack, because there are no gaps for the wheels to cross.",
+    "art": "Two rail ends melted together into one smooth rail, with clamps holding it to a concrete sleeper."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Porous",
+    "meaning": "Full of tiny holes that are too small to see, so that air, water or heat can get in.",
+    "example": "A clay pot is porous, which is why water slowly seeps through an unglazed one and keeps cool.",
+    "art": "A clay pot cut open to show tiny holes in its wall, with a drop of water seeping through."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

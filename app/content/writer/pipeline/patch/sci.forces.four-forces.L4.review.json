@@ -1,0 +1,42 @@
+{
+ "unit": "sci.forces.four-forces.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A plastic comb rubbed on dry hair can lift a scrap of paper, while the whole Earth pulls that scrap down. How does a comb beat a planet? You set small pulls against the Earth's pull, then sort every push and pull you know into four forces. Friction, a magnet and the shining of the Sun all land in that list. Science has no final answer on why there are four or why gravity will not fit with the other three."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Loop quantum gravity: smallest units of space, if any, about 10 to the power 20 times smaller than a proton (the Planck length is about 1.6 followed by 35 zeros as a decimal, in metres)."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Cecil Powell's team in Bristol identified Yukawa's particle in 1947 and Powell won the 1950 Nobel Prize. Chowdhuri and Bose reports (Nature, early 1940s) and the wartime plate shortage."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Lee and Yang looked at earlier experiments and found no test of mirror symmetry for the weak force. Wu's test was run with colleagues at the National Bureau of Standards."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Pauli's reported letter betting that the test would show nothing, now written as 'is reported to have written'."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Rubber's pull back comes mostly from long molecules coiling up again (a statistical effect), with electromagnetic forces underneath. The unit says this plainly and calls it electromagnetic in origin."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

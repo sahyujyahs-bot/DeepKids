@@ -178,7 +178,7 @@ When a caterpillar chews a leaf, many plants give off a smell into the air. Near
 - e.g. Fireflies flash patterns of light to find each other at night.
 - e.g. Bacteria give off chemicals and sense how much is around them, which tells them how many of their kind are near.
 - **Ian Baldwin and Jack Schultz, biologists in the USA, in 1983:** They found that undamaged tree seedlings changed the chemistry of their leaves when damaged seedlings were kept in the same air. They said the plants were communicating. Later scientists questioned how the tests were done, and the idea is still debated.
-- **John Maynard Smith and David Harper, in their book 'Animal Signals', in 2003:** They kept two words apart. A signal is made in order to change what another being does. A cue is something that another being simply notices. By this test, the smell of a chewed leaf might be only a cue.
+- **John Maynard Smith and David Harper, in their book 'Animal Signals', in 2003:** They kept two words apart. A signal is something that evolved to change what another being does. A cue is something that another being simply notices, though it did not evolve for that. By this test, the smell of a chewed leaf might be only a cue.
 - **Monica Gagliano, a plant scientist in Australia:** Plants sense, remember, choose and communicate. She argues that the doubt comes from a habit of measuring every being against animals with brains.
 
 ## Mostly agreed

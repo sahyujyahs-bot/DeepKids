@@ -216,7 +216,7 @@
    "examples": [
     "The Greek astronomer Hipparchus, about 150 BCE, suggested using eclipses of the Moon to find longitude.",
     "The Surya Siddhanta teaches the same way: compare the local time of an eclipse with the time worked out for the Ujjain line.",
-    "About 1030 CE the scholar Al-Biruni, who lived for years in India, worked out the longitudes of many cities. He compared the Indian and Greek methods."
+    "In the early 1000s CE the scholar Al-Biruni, who lived for years in India, worked out the longitudes of many cities. He compared the Indian and Greek methods."
    ],
    "perspectives": [],
    "one_view": "That a time difference gives a longitude difference follows directly from the Earth's steady turning, so there is one view.",
@@ -403,7 +403,7 @@
    "examples": [
     "The day grows longer by about 2 thousandths of a second every hundred years.",
     "Since 1972, an extra 'leap second' has been added to UTC 27 times, to keep the atomic clocks in step with the turning Earth.",
-    "In 2022, the world's measurement scientists voted to stop adding leap seconds by 2035 (a later news report says 2027)."
+    "In 2022, the world's measurement scientists voted to stop adding leap seconds by 2035. On 15 October 2026 they chose an earlier date: no leap seconds will be added from 20 May 2027."
    ],
    "perspectives": [
     {
@@ -422,7 +422,7 @@
    "concept": "Other beings find their place on the Earth without numbers, and how they do it is partly unknown",
    "status": "debated",
    "definition": "Many animals travel thousands of kilometres and return to the same spot. Scientists have evidence that some of them sense the Earth's magnetic field to tell where they are. How they sense it, and how they tell east from west, is still argued.",
-   "description": "Every winter, lakhs of olive ridley sea turtles come ashore at Gahirmatha and Rushikulya in Odisha to lay their eggs. Many are returning to the coast where they themselves hatched, after years in the open ocean. They carry no map. The Earth acts as a huge, weak magnet, and its magnetic field differs slightly from place to place. In tests with young loggerhead turtles, a related kind, scientists changed the magnetic field around the swimming hatchlings. The turtles changed direction as if they had been moved to another part of the ocean. They seem to carry a magnetic map.",
+   "description": "In most winters, lakhs of olive ridley sea turtles come ashore at Gahirmatha and Rushikulya in Odisha to lay their eggs. Many are returning to the coast where they themselves hatched, after years in the open ocean. They carry no map. The Earth acts as a huge, weak magnet, and its magnetic field differs slightly from place to place. In tests with young loggerhead turtles, a related kind, scientists changed the magnetic field around the swimming hatchlings. The turtles changed direction as if they had been moved to another part of the ocean. They seem to carry a magnetic map.",
    "examples": [
     "Amur falcons rest in Nagaland each autumn. They fly from Siberia and northern China to southern Africa, many thousands of kilometres, and cross the Arabian Sea on the way.",
     "The angle at which the magnetic field dips into the ground changes steadily from the equator to the poles. An animal who senses this angle would have something like latitude.",
@@ -516,9 +516,9 @@
    "claim": "Clock time should stay tied to the turning of the Earth, with leap seconds kept for ever.",
    "who": "Some astronomers and some national time laboratories",
    "for": "For all of history, time has meant the Sun in the sky. A clock that drifts from the Sun breaks the oldest link between people and the Earth's turning.",
-   "against": "Leap seconds have caused computer failures, and the drift without them would build up to only about a minute in a hundred years. In 2022 the world's measurement scientists voted to stop adding them by 2035. A news report from October 2026 says the date has since moved to 2027; the official body has not yet been seen to confirm it.",
+   "against": "Leap seconds have caused computer failures. Without them, the drift would build up to roughly a minute in a hundred years, at the rate of recent decades. In 2022 the world's measurement scientists voted to stop adding them by 2035. On 15 October 2026 their general conference chose an earlier date. From 20 May 2027 time will run without leap seconds. The clocks may then drift from the Sun by up to one hour.",
    "status": "minority",
-   "context": "This debate was settled by a vote in 2022, though some scientists still disagree with the result."
+   "context": "This debate was settled by votes in 2022 and 2026, though some scientists still disagree with the result."
   }
  ],
  "big_questions": [
@@ -696,7 +696,7 @@
   },
   {
    "q": "Should clock time be allowed to drift away from the Sun?",
-   "why_open": "Leap seconds are due to stop: by 2035 under the 2022 vote, and a news report from October 2026 says from 2027. Nobody has decided what will be done when the gap between atomic time and the Sun grows large. That choice has been left to people of the future."
+   "why_open": "Leap seconds are due to stop on 20 May 2027, by the October 2026 decision of the world's measurement scientists. The 2022 vote had said by 2035. Clock time may then drift away from the Sun by up to one hour before anything must be done. Nobody has decided what will be done when the gap grows large. That choice has been left to people of the future."
   }
  ],
  "sources": {
@@ -718,11 +718,7 @@
  "playtest": {
   "note": "Deep fields only. Nothing here was tried by hand. The Midday Hunt is a design on paper and uses printed or phone sunrise and sunset times, so it works in any season and any weather. The middle of the day for each city should come out about 4 minutes later for each degree west. Published times are rounded to the minute, so results will usually be within a few minutes of the rule and not exact. The clock times of the Sun's highest point given in the cards (about 12.38 for Mumbai, about 11.10 for Dibrugarh) are yearly averages worked out from longitude. On any one day they differ by up to about a quarter of an hour, in the same direction for every city. City longitudes and latitudes are rounded. The story's 4.20 and 5.20 first light fits summer in upper Assam and is imagined. No quiz answer should rest on a fact in the verify list.",
   "main_investigation": "The Midday Hunt: on one day, look up the sunrise and sunset times of four or five Indian cities spread from east to west (for example Dibrugarh, Kolkata, Chennai, Mumbai and Dwarka) in a newspaper or on a phone. First guess whether the middle of the day will come at the same clock time in each. Then find the middle of each city's day by halving the time between sunrise and sunset, and compare the differences with the differences in longitude at 4 minutes for each degree. Optional extra on a sunny day: mark the tip of a stick's shadow every ten minutes round midday to find the shortest shadow, and compare its clock time with 12 o'clock. Backup if there is no phone or newspaper: the lesson can supply a printed table for one date.",
-  "verify": [
-   "Checked 3 Dec 2026: unverified, no source found in a quick search: Ahuja and Sen Gupta (half-hour proposal; text now says 'argued that it would save electricity', no size given); Hanke and Henry one-world-clock proposal; Gladys West's years of work (her 2018 Air Force Hall of Fame honour was confirmed); the satellite zero line about 102 metres east of the Greenwich strip; the Tropic of Cancer's eight states and its drift of about 15 metres a year; 27 leap seconds added since 1972 (count); the Earth spinning slightly faster from about 2020; leap seconds adding up to about a minute in a hundred years (a rough estimate, not sourced); Harrison's last payment in 1773 at age eighty; the 1707 Scilly disaster; Ptolemy about 150 CE, Hipparchus about 150 BCE and Al-Biruni about 1030 CE; US and Canadian railways on 18 November 1883 and Sandford Fleming 1879; France keeping Paris time until 1911; Survey of India maps from the Madras Observatory; Ujjain as the Surya Siddhanta prime meridian; the kamal; Kiribati 1995 and Samoa 2011 date changes; India drifting about 5 centimetres a year; Eratosthenes about 240 BCE and about 7 degrees; Wells 1963 (about 400 days in the Devonian year confirmed, the 380 million years and 22 hour day not checked); Stephenson's eclipse records; olive ridley beaches, the Putman and Lohmann loggerhead study, Amur falcon route (about 22,000 km a year and Nagaland stop confirmed); hoolock gibbons; Descartes, Augustine and Rovelli; Bagan time in Assam tea gardens (kept 'reported'); zero shadow day dates at Chennai (sources give 21 April or 24 April and 18 to 21 August, text says 'late April and mid August'); city longitudes and latitudes (rounded, not checked to a source); the speed at the equator and the AM/PM sums (arithmetic only).",
-   "Checked 3 Dec 2026: unverified, a news report dated October 2026 says the global timekeeping body decided to end leap seconds from 2027. The 2022 vote to stop by 2035 is confirmed and the text says 'by 2035'. Founder to decide whether to update to the newer date once an official source (BIPM) confirms it.",
-   "Checked 3 Dec 2026: unverified, verse wording for Purananuru 192, Mulamadhyamakakarika 24.8 to 24.10 and Aitareya Brahmana 3.44: the text is a paraphrase and the sources are now named generally; a translator check is still wanted."
-  ],
+  "verify": [],
   "flashcard_words": [
    "globe",
    "axis",

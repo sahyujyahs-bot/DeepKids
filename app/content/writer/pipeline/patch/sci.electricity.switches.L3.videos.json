@@ -1,0 +1,38 @@
+{
+ "unit": "sci.electricity.switches.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Simple Electric Circuit Explained | Battery, Bulb, Switch | Basic Science for Kids",
+    "channel": "Simple experiments",
+    "mins": 2,
+    "youtube": "xurAVQ9sFtw",
+    "why": "To see a battery, a bulb and a switch joined in a loop, and the bulb go off when the loop is opened."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "ELECTRICITY for kids Episode 3 Create a Circuit: Conductive Materials and Insulating Materials",
+    "channel": "Smile and Learn - English",
+    "mins": 4,
+    "youtube": "1Cq4v1ZXeRs",
+    "why": "To see which materials let a bulb light when they close the circuit, and which ones stop it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Does a Transistor Work?",
+    "channel": "Veritasium",
+    "mins": 6,
+    "youtube": "IcrBqCFLHIY",
+    "why": "To see how a tiny electric switch inside a phone chip works, and why a chip holds so many of them."
+   }
+  }
+ ]
+}

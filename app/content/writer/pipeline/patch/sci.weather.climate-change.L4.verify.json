@@ -1,0 +1,29 @@
+{
+ "unit": "sci.weather.climate-change.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified, the 30-year convention was agreed in the 1930s (the 30-year average is confirmed by the WMO; the text no longer gives a date).",
+    "Checked 2026-12-03: unverified, Kerala's rain names Edavappathi and Thulavarsham and their months.",
+    "Checked 2026-12-03: unverified, Aristotle held the zone near the Equator to be uninhabitable.",
+    "Checked 2026-12-03: unverified, Mumbai and Nagpur temperatures in May and January; Delhi's winter mornings sometimes near freezing.",
+    "Checked 2026-12-03: unverified, Ooty about 2,200 metres, Coimbatore about 400 metres, Leh about 3,500 metres and more than 1,000 kilometres from the sea; yearly rain Kochi about 300 centimetres and Leh about 10 (text no longer gives a Kochi to Leh ratio).",
+    "Checked 2026-12-03: unverified, Chennai gets most of its rain from October to December (the text now says 'a big share'; IMD gives 48 percent for Tamil Nadu).",
+    "Checked 2026-12-03: unverified, The five Sangam landscapes and the Tolkappiyam. The India Meteorological Department's four seasons. The six seasons of Indian calendars.",
+    "Checked 2026-12-03: unverified, Chang ghar of the Mising people. Khejri roots and yak coats. (Cyanobacteria and oxygen about 240 crore years ago is confirmed.)",
+    "Checked 2026-12-03: unverified, The sea about 120 metres lower at the last ice age peak. Teak ring studies in India.",
+    "Checked 2026-12-03: unverified, A litre of petrol gives more than 2 kilograms of carbon dioxide (text says 'more than 2').",
+    "Checked 2026-12-03: unverified, Lorenz, 1963.",
+    "Checked 2026-12-03: unverified, Carbon dioxide per person for the United States about 14 tonnes. The Delhi to London flight comparison (text now says 'about as much ... as ... in many months').",
+    "Checked 2026-12-03: unverified, Bhadla solar park as one of the world's largest. Saudamini Das's mangrove study. Eri tanks and johads. Ahmedabad's heat plan and India's 2070 pledge are confirmed.",
+    "Checked 2026-12-03: unverified, Lovelock and Margulis in the 1970s, the daisy model, and the criticism by Doolittle and Dawkins.",
+    "Checked 2026-12-03: unverified, Luke Howard and city heat. Freeman Dyson's view. Satellite greening with India and China prominent. Lower protein in grains grown with extra carbon dioxide. Paul Crutzen, 2006.",
+    "Checked 2026-12-03: unverified, Perraudin about 1815 and Agassiz 1837 (Callendar 1938 is confirmed).",
+    "Checked 2026-12-03: unverified, The Tirukkural chapter on rain, the Atharva Veda hymn to the Earth, and the Bishnoi rules and the events at Khejarli in 1730 are paraphrased and no verse is cited. Guru Jambheshwar's founding date of about 1485 CE.",
+    "Checked 2026-12-03: unverified, Vaadai and thendral as Tamil wind names (the 8:30 morning rain gauge reading is confirmed)."
+   ]
+  }
+ ]
+}

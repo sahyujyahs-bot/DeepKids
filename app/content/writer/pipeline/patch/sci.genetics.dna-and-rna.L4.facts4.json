@@ -1,0 +1,75 @@
+{
+ "unit": "sci.genetics.dna-and-rna.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "He showed that traits such as flower colour are passed on by separate 'factors' that do not blend. He never saw one and did not know what they were made of. His work was little noticed for about 35 years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.explanation",
+   "value": "He made the pair 'nature' and 'nurture' famous, set them against each other as two rival causes and held that nature mattered far more. He founded eugenics, a movement to control who could have children. It led to great cruelty in many countries and is now rejected as both bad science and a moral wrong."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "The copying machines of the cell are very accurate, and they check their own work. Even so, roughly one wrong base is left for every 10 to 100 crore copied. A change in the order of bases is called a mutation. Each of us is born with about sixty or seventy new ones that neither biological parent had. Most do nothing, because they fall where a change makes no difference. A few cause harm. A few help. One example is well known in India. A change of a single base in the haemoglobin gene makes red blood cells that can bend into a curved shape. A person with two copies of the changed gene has sickle cell disease, which causes pain and needs medical care. A person with one copy is usually healthy and is partly protected against malaria."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "Any two humans match at about 996 to 999 bases in every 1,000. Most of the small variation that exists is found within every population, not between populations."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Any two people on Earth have DNA that matches at about 996 to 999 bases in every 1,000. In 1972 the geneticist Richard Lewontin showed that about 85 parts in every 100 of all human variation is found between individuals inside any one population. Only a small part separates populations from different regions. Two neighbours can differ more from each other than either does from someone across the world. Skin colour depends on a small number of genes and changed many times as people moved to sunnier or cloudier places. It says nothing about other traits. There is no gene for a race, a caste, a religion or a nation. These are groupings made by people. In the past, false claims about heredity were used to treat some people as lesser. The DNA gives no support to any such ranking."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.9.q",
+   "value": "Any two people match at about 996 to 999 bases in 1,000. Why do you think humans have so often chosen to notice the one that differs?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.2.explanation",
+   "value": "Both are reported to have said later that her data were important to their model. Crick is reported to have said that she was only two steps from the structure herself."
+  },
+  {
+   "op": "set",
+   "path": "explanations.22.description",
+   "value": "Reading DNA is now quick. The first human genome took over ten years and a huge budget. Today a machine can read one in a day or less. Reading DNA helps doctors find the cause of some illnesses. In India, the scientist Lalji Singh brought DNA fingerprinting into use in the late 1980s, in Hyderabad. It can identify a person, or a tiger from a dropping. In 2012 Jennifer Doudna and Emmanuelle Charpentier showed how to change DNA at a chosen place. They used CRISPR, a tool bacteria themselves use to cut the DNA of invading viruses. They won the Nobel Prize in 2020. The first treatment made with it for sickle cell disease was approved in the UK in 2023. Changing the DNA of a human embryo is different, because the change would pass to all later generations."
+  },
+  {
+   "op": "set",
+   "path": "terms.39.example",
+   "value": "Today a machine can read a human genome in a day or less."
+  },
+  {
+   "op": "set",
+   "path": "terms.40.example",
+   "value": "The first gene editing treatment for sickle cell disease was approved in the UK in 2023."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "The first gene editing treatment made with CRISPR for sickle cell disease was approved in the UK in 2023. The editing changes chosen bases in a person's own blood cells."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.3.think",
+   "value": "A real cell leaves very few mistakes, far fewer than one in every crore bases. How might it do so well?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after two searches, Whether Franklin knew Photo 51 was shown to Watson, and when the Perutz report reached Crick and Watson (December 1952 or February 1953): sources conflict; the unit says accounts differ.",
+    "Checked 2026-12-03: unverified after two searches, What Watson and Crick later said about Franklin's data, and Crick's remark that she was two steps from the structure: no source returned; the unit says 'are reported to have said' and 'is reported to have said'."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

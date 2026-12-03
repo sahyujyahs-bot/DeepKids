@@ -129,7 +129,7 @@ A trusted grown-up is a grown-up who cares for you and keeps you safe. They list
 - e.g. A happy surprise, such as a birthday gift, is fine to keep for a few days. A secret that makes you worried is one to tell.
 - e.g. Your body belongs to you. If any touch or game makes you feel uneasy, you can say no, move away and tell a trusted grown-up.
 - e.g. Telling is how grown-ups learn that help is needed. It is different from telling tales to get someone scolded.
-- **Counsellors who answer children's calls on Childline 1098:** Their message to children is that telling is the right thing to do, however late it is. The grown-up's part is to listen calmly and then to act.
+- **Childline India, in its guidance for parents and carers:** Their advice to grown-ups is to believe a child who tells them, to get help, and to call 1098. The grown-up's part is to listen calmly and then to act.
 - **Teachers of body safety in Indian schools:** Many teach a 'safe circle': a small group of grown-ups chosen ahead of time. A child who has a safe circle already knows whom to tell.
 ### Your body gives an alarm signal when something seems wrong · *defined*
 **Definition:** Fear is the body's alarm. The heart beats faster and the muscles get ready to move.

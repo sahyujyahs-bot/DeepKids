@@ -1,0 +1,53 @@
+{
+ "unit": "sci.genetics.dna-and-rna.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "In Cambridge, James Watson and Francis Crick were trying to build a model of DNA from card and metal. They did no X-ray work themselves. In January 1953 Maurice Wilkins, Franklin's colleague at King's, showed Watson Photo 51. Historians report that Franklin was not told, though accounts differ on this. Crick was also shown a report with Franklin's measurements, passed on by a senior scientist. With these and with Chargaff's base amounts, Watson and Crick found the pairing rule and built the correct model. In April 1953 the journal Nature printed three papers together: Watson and Crick's, one from Wilkins's group, and one by Franklin and Gosling. Franklin went on to do important work on viruses. She died of cancer in 1958, aged 37. In 1962 Watson, Crick and Wilkins received the Nobel Prize, which is not awarded after death."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.2.explanation",
+   "value": "Both later said that her data were important to their model. Crick is reported to have said that she was only two steps from the structure herself."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "By some accounts, Rosalind Franklin's photograph was used without her knowing. The model built from it was correct. Does a right answer make up for a wrong way of getting it?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified, Whether Franklin knew Photo 51 was shown to Watson (sources differ; the unit now says accounts differ). The timing of the Perutz report (December 1952 or February 1953) also differs by source.",
+    "Checked 2026-12-03: unverified, Mature red blood cells have no nucleus is confirmed; 'about 40,000 helices span a human hair' (about 35,000 to 50,000 by arithmetic).",
+    "Checked 2026-12-03: unverified, Bacteria copy hundreds of bases a second; a gut bacterium with about 46 lakh base pairs (not searched).",
+    "Checked 2026-12-03: unverified, Humans 46 chromosomes, rice 24, fruit fly 8, cultivated banana 33; Paris japonica about 50 times the human genome; onion several times; rice has more genes than humans (not searched).",
+    "Checked 2026-12-03: unverified, About 20,000 human protein-coding genes; 1 to 2 percent coding; largest genes over 20 lakh base pairs; water flea about 31,000 genes (not searched).",
+    "Checked 2026-12-03: unverified, Mendel in the 1860s ignored for about 35 years; Johannsen coined 'gene' in 1909; Evelyn Fox Keller's argument (not searched).",
+    "Checked 2026-12-03: unverified, 20 amino acids; amylase in saliva and the sweet taste of long-chewed rice (not searched).",
+    "Checked 2026-12-03: unverified, Messenger RNA shown in 1961; 64 codons, 61 for amino acids and 3 stops; AUG as start (not searched).",
+    "Checked 2026-12-03: unverified, Bacterial ribosome speed of roughly 15 to 20 amino acids a second; ribosome structures about 2000 (not searched).",
+    "Checked 2026-12-03: unverified, Human insulin made in bacteria or yeast since about 1980; human and chimpanzee DNA about 98 to 99 percent alike; mitochondria read a few codons differently (not searched).",
+    "Checked 2026-12-03: unverified, Schrodinger's 1944 'code-script' wording; McClintock's Nobel lecture phrase; Denis Noble's organ-pipes comparison (not checked against texts).",
+    "Checked 2026-12-03: unverified, Jacob and Monod 1961; McClintock's maize work in the 1940s and Nobel Prize 1983; royal jelly and queen bees (not searched).",
+    "Checked 2026-12-03: unverified, Identical twins differ in fingerprints; rise in average height within about a century; hydrangea colour and soil; nest temperature and sex in some turtles and crocodiles (not searched).",
+    "Checked 2026-12-03: unverified, Galton coined 'nature and nurture' and founded eugenics (not searched).",
+    "Checked 2026-12-03: unverified, Roughly one error per 100 crore bases copied; a few dozen new mutations per person (not searched).",
+    "Checked 2026-12-03: unverified, Humans match at about 999 bases in 1,000 (not searched).",
+    "Checked 2026-12-03: unverified, Anne Sayre's 1975 biography; Watson's 1968 book; Crick's later statements (not searched); Cobb and Comfort 2023 is confirmed.",
+    "Checked 2026-12-03: unverified, Cech and Altman Nobel Prize 1989; 'RNA world' named by Walter Gilbert in 1986; Wachtershauser's metabolism-first idea (not searched).",
+    "Checked 2026-12-03: unverified, Coronavirus genome about 30,000 bases; about 8 percent of human DNA from old viruses and a viral gene in the placenta; giant viruses from 2003; Patrick Forterre's view (not searched).",
+    "Checked 2026-12-03: unverified, A genome can be read in about a day; tigers and elephants identified from dung DNA in India (not searched).",
+    "Checked 2026-12-03: unverified, CRISPR treatments approved for sickle cell disease (approval not returned by search; the unit says 'in several countries').",
+    "Checked 2026-12-03: unverified, Mitochondrial DNA about 16,500 base pairs; Lynn Margulis 1967 and the rejections of her paper (not searched).",
+    "Checked 2026-12-03: unverified, Lederberg and Tatum 1946; Blackburn, Greider and Szostak Nobel Prize 2009 (not searched).",
+    "Checked 2026-12-03: unverified, Ohno's 'junk DNA' in 1972; ENCODE 2012 and the 80 percent figure; Dan Graur's criticism (not searched).",
+    "Checked 2026-12-03: unverified, Studies of children of women pregnant during the Dutch famine of 1944 and 1945; Lamarck about 1800 (not searched).",
+    "Checked 2026-12-03: unverified, Chandogya Upanishad fig seed teaching, the Buddha's dependent arising, Darwin's closing lines: paraphrases, not checked against texts.",
+    "Checked 2026-12-03: unverified, Exposure for Photo 51 was long (many hours), per the unit's worksheet line (not searched)."
+   ]
+  }
+ ]
+}

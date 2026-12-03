@@ -1,0 +1,22 @@
+{
+ "unit": "sci.basic-needs.staying-safe.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.who",
+   "value": "Childline India, in its guidance for parents and carers"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.explanation",
+   "value": "Their advice to grown-ups is to believe a child who tells them, to get help, and to call 1098. The grown-up's part is to listen calmly and then to act."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Founder decision, not a fact check: the gentle line on uneasy touch in the trusted grown-up card (not in the packet) is calm and non-graphic, and says to say no, move away and tell a trusted grown-up. Keep or remove it? Parents may wish to read that card first."
+   ]
+  }
+ ]
+}

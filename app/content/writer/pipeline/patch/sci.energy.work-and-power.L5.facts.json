@@ -1,0 +1,44 @@
+{
+ "unit": "sci.energy.work-and-power.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 1979 Bryan Allen pedalled the Gossamer Albatross, designed by Paul MacCready's team, across the English Channel. The aircraft weighed less than the pilot, and he had to keep up roughly 250 watts, about a third of a horsepower, for nearly three hours."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "A 9-watt LED bulb gives about as much light as an old 40- to 60-watt filament bulb."
+  },
+  {
+   "op": "set",
+   "path": "terms.30.example",
+   "value": "A 9-watt LED bulb gives about as much light as an old 40- to 60-watt filament bulb."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A ceiling fan takes in electrical energy to move air. A fan that has run for hours is warm at the motor. A grown-up can check this once the fan is switched off and still. Some of the energy became that heat, and some became the hum you hear. The share that does the wanted job is called the efficiency. An old filament bulb turned less than a tenth of its energy into light. An LED bulb turns several times more into light, which is why 9 watts can do the job of an old 40- to 60-watt bulb. Your own muscles turn about a fifth to a quarter of the food energy they use into work."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Later studies of porters in Nepal found them even more economical than the Kenyan women, and whether the same pendulum saving explains it is still being worked out. Some researchers think pacing explains the saving. Others think the first measurements were on too few people."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified, that short bursts by a strong sprinter or cyclist pass 1,000 watts (text says 'can give more than 1,000').",
+    "Checked 2026-12-03: unverified, phone chargers 'often between 10 and 30' watts (hedged with 'often').",
+    "Checked 2026-12-03: unverified, that a resting heart does about one joule per beat, about one watt (text says 'roughly' and 'about').",
+    "Checked 2026-12-03: unverified, ants carrying 'several times their own weight' (a cautious statement, no source returned).",
+    "Checked 2026-12-03: unverified, that the pendulum saving was not found in Nepalese porters, and the 'pacing' and 'too few people' views (text now says only that the cause is still being worked out).",
+    "Checked 2026-12-03: unverified, Robert Lehrman's 1973 article and William Rankine's use of 'energy' as capacity for work.",
+    "Checked 2026-12-03: unverified, the Bhagavad Gita, Tao Te Ching, Tirukkural (chapter on effort) and Samkhya passages (the text paraphrases them generally).",
+    "Checked 2026-12-03: unverified, the yetram (picottah) counterpoise water lift of South India: no source returned, text describes it plainly."
+   ]
+  }
+ ]
+}

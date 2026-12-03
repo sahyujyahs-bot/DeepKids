@@ -1,0 +1,38 @@
+{
+ "unit": "sci.weather.climate-change.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Weather vs. Climate: Crash Course Kids #28.1",
+    "channel": "Crash Course Kids",
+    "mins": 4,
+    "youtube": "YbAWny7FV3w",
+    "why": "To hear the difference between weather, which changes day to day, and climate, which is the pattern over many years."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Explained: Why does Monsoon always enter India via Kerala?",
+    "channel": "The Hindu",
+    "mins": 6,
+    "youtube": "YhaKvWls4DY",
+    "why": "To see why the monsoon reaches India first on the Kerala coast, and how the wind brings rain across the country."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "What Is the Greenhouse Effect?",
+    "channel": "NASA Space Place",
+    "mins": 2,
+    "youtube": "SN5-DnOHQmE",
+    "why": "To see how some gases in the air hold back part of the Earth's heat, as a blanket does on a bed."
+   }
+  }
+ ]
+}

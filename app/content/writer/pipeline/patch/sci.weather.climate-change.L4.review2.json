@@ -1,0 +1,37 @@
+{
+ "unit": "sci.weather.climate-change.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Sit near an open window. Breathe in slowly and think of where this air may have come from. Breathe out slowly. Think of a leaf that may take in what you gave. Do this for ten breaths. Then ask yourself whose air it is."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "The Earth is rock, water, air and living beings, each following physics and evolution. They affect one another strongly. That can be studied without supposing any awareness in the planet or any ground beneath it. On this view, the oneness of the climate system is a fact about heat and water, not about consciousness."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.2.explanation",
+   "value": "He proposed that changes in the Sun alter how many fast particles from space reach the air. He said these particles help clouds to form. Experiments at the CERN laboratory found that the effect is real and far too small to explain the heating."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Keep the torch and its height the same, and keep the lit spot at about the same distance from the torch. Slide the page if the patch drifts away from the spot. Put the lit spot near the end of the sheet that rests on the table, so that its distance from the torch stays the same. These pile heights (10, 15 and 18 centimetres) are our first guess. They were chosen on paper and no family has tried them yet. On a 20 centimetre sheet our sums say the patch should grow by about 15 percent at 10 centimetres. It should grow by about 50 percent at 15, and more than double at 18. A phone torch spreads its light, so you may see less. At 10 centimetres the patch may look only a little longer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.explanation",
+   "value": "In her work over many years she argued from cloud and rain records. She held that the monsoon is the yearly northward move of the Earth's equatorial rain belt over India. On this view the difference between land and sea is not the main cause."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Kochi and Leh are in the same country, under the same Sun. Kochi gets about thirty times more rain than Leh, and Leh's winter nights are far below freezing. Why are two places so different, year after year? You learn to tell weather from climate, test with a torch why the Sun heats some lands more, and meet what shapes a climate. Then you visit India's climate regions and the monsoon, and look carefully at how the Earth's climate is changing and why."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

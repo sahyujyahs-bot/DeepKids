@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Put your palm on your cheek. Your cheek is warm. You have not been near a stove or the Sun. So where is that heat coming from?",
-  "text": "The heat in your cheek comes from the food you ate. Your body is letting the energy of that food out, slowly, every second, in every part of you. The food got its energy from a plant, and the plant got it from sunlight. Today you will set up a test with moong seeds to see what a living being does with stored energy when no light can reach them.",
+  "text": "The heat in your cheek comes from the food you ate. Your body is letting the energy of that food out, slowly, every second, in every part of you. The food got its energy from a plant, and the plant got that energy from sunlight. Today you will set up a test with moong seeds to see what a living being does with stored energy when no light can reach them.",
   "art": "A child with a palm on a cheek, and faint arrows running back from the child to a plate of food, to a paddy plant and to the Sun."
  },
  "outcomes": [
@@ -23,12 +23,12 @@
  ],
  "explanations": [
   {
-   "concept": "Every living being uses energy all the time, even when asleep or waiting",
+   "concept": "Every living being uses energy at every moment, even when asleep or waiting",
    "status": "defined",
    "definition": "A living being needs a steady supply of energy to stay alive. The energy is used for moving, growing, mending the body and keeping every cell working.",
    "description": "When you sleep, your heart still beats and your chest still rises. Your body is still mending a scraped knee and growing a little taller. All of this needs energy. A person who lies in bed all day still uses more than half the energy they would use on a normal day. Staying alive is the biggest job a body does. This is true of a neem tree, an ant and a mushroom as well. A dry moong seed in a tin is alive too. The seed uses energy very slowly while waiting for water.",
    "examples": [
-    "A sleeping child's heart beats about 70 to 100 times each minute, all night.",
+    "A resting child's heart beats about 60 to 100 times each minute, even when the child is sitting still.",
     "A neem tree with no new leaves is still moving water up the trunk and mending bark.",
     "Dry moong seeds kept for a year will still sprout, because each seed has stayed alive on a tiny trickle of energy.",
     "A crocodile lying still on a river bank is digesting, breathing and keeping a heartbeat."
@@ -68,7 +68,7 @@
    "concept": "Food is stored energy, and food is also what a body is built from",
    "status": "defined",
    "definition": "Food holds energy in the links between its atoms. The energy in food is measured in kilocalories. One kilocalorie is the energy that heats one litre of water by one degree Celsius.",
-   "description": "Food does two jobs. Food gives a body material to build with, and food gives energy to run on. The energy is counted in kilocalories. One kilocalorie could heat a litre of water by one degree Celsius. A medium banana holds about 100 kilocalories. That is enough to heat a litre of water from fridge-cold to bath-hot, if all of it went into the water. A small spoon of oil holds about 40 kilocalories, because fat packs more than twice as much energy into each gram as rice or sugar does. So where did the banana get this energy?",
+   "description": "Food does two jobs. Food gives a body material to build with, and food gives energy to run on. The energy is counted in kilocalories. One kilocalorie could heat a litre of water by one degree Celsius. A medium banana holds about 100 kilocalories. That is enough to heat a litre of water from fridge-cold to boiling hot, if all of it went into the water. A small spoon of oil holds about 40 kilocalories, because fat packs more than twice as much energy into each gram as rice or sugar does. So where did the banana get this energy?",
    "examples": [
     "A food label in India prints 'Energy' in kilocalories, written kcal, for every 100 grams.",
     "A gram of ghee or oil holds about 9 kilocalories. A gram of sugar or starch holds about 4.",
@@ -99,7 +99,7 @@
    "concept": "A plant's body is built mostly from air and water, and very little from soil",
    "status": "defined",
    "definition": "Most of the dry weight of a plant comes from carbon dioxide taken from the air. Water supplies much of the rest. Soil supplies a small but needed share of minerals.",
-   "description": "It seems obvious that a tree grows by eating soil. About 1640, a doctor in Brussels named Jan Baptista van Helmont tested this. He planted a small willow in a tub of weighed, dried soil. For five years he gave the willow only water. The willow gained about 75 kilograms. The soil had lost only about 60 grams. So the tree was not made of soil. Van Helmont decided the tree was made of water. He was half right. He did not know that the leaves were also taking carbon dioxide from the air. About half of dry wood is carbon, and all of that carbon came from air.",
+   "description": "It seems obvious that a tree grows by eating soil. Some years before 1644, a Flemish doctor named Jan Baptista van Helmont tested this. He planted a small willow in a tub of weighed, dried soil. For five years he gave the willow only water. The willow gained about 75 kilograms. The soil had lost only about 60 grams. So the tree was not made of soil. Van Helmont decided the tree was made of water. He was half right. He did not know that the leaves were also taking carbon dioxide from the air. About half of dry wood is carbon, and all of that carbon came from air.",
    "examples": [
     "A coconut palm in a pot grows much heavier over the years, but the soil level in the pot hardly drops.",
     "A wooden door, a cotton shirt and a sheet of paper are made mostly of material that plants took from the air.",
@@ -179,7 +179,7 @@
     },
     {
      "who": "Biologists who study cells",
-     "explanation": "They keep 'respiration' for the chemistry inside the cell, and often say 'cellular respiration' to be clear. Breathing is one way of supplying that chemistry with oxygen, and many living beings respire without ever breathing."
+     "explanation": "They use 'respiration' for the chemistry inside the cell. To be clear, they often say 'cellular respiration'. Breathing is one way to bring oxygen to that chemistry. Many living beings respire without ever breathing."
     }
    ],
    "art": "A child's body with lungs marked 'breathing: air in and out', and a zoomed-in cell from a leg muscle marked 'respiration: energy out of food'.",
@@ -189,7 +189,7 @@
    "concept": "Respiration ends where burning ends, but goes there in many small steps with no flame",
    "status": "defined",
    "definition": "In respiration, sugar joins with oxygen to give carbon dioxide and water, as in burning. In a cell this happens in many small steps at body temperature, each helped by an enzyme.",
-   "description": "Burn a spoon of sugar, and it joins with oxygen. Carbon dioxide and water are made, and the energy comes out in a rush as heat and light. In your cells, sugar also ends as carbon dioxide and water, and the same amount of energy is released. But a cell does this in many small steps, at about 37 degrees Celsius, with no flame. Each step is helped by an enzyme, a protein that speeds up one change. Because the energy comes out a little at each step, the cell can catch some of it and use it. A flame catches none.",
+   "description": "When sugar burns (never try this alone), it joins with oxygen. Carbon dioxide and water are made, and the energy comes out in a rush as heat and light. In your cells, sugar also ends as carbon dioxide and water, and the same amount of energy is released. But a cell does this in many small steps, at about 37 degrees Celsius, with no flame. Each step is helped by an enzyme, a protein that speeds up one change. Because the energy comes out a little at each step, the cell can catch some of it and use it. A flame catches none.",
    "examples": [
     "A matchstick gives out its energy in a few seconds. A banana gives you the same kind of energy over hours.",
     "Sugar does not catch fire at body temperature in air. Enzymes make the slow, cool route possible.",
@@ -202,7 +202,7 @@
     },
     {
      "who": "Peter Mitchell, an English biochemist, in 1961",
-     "explanation": "He showed that the likeness to burning stops at the start and the end. Inside the cell, the energy of food is used to pile up tiny charged particles on one side of a thin skin, like water behind a dam. Their flow back makes the cell's energy carrier. Most biochemists rejected his idea for years. He received the Nobel Prize in 1978."
+     "explanation": "He showed that the likeness to burning holds only at the start and the end. Inside the cell, the energy of food piles up tiny charged particles on one side of a thin skin, like water behind a dam. Their flow back makes the cell's energy carrier. Most biochemists rejected his idea for years. He received the Nobel Prize in 1978."
     }
    ],
    "art": "On the left a spoon of sugar burning with one big flame arrow. On the right a staircase of many small steps inside a cell, with a small spark of energy at each step.",
@@ -227,10 +227,10 @@
    "concept": "Mitochondria release most of a cell's energy, and their ancestors were free-living bacteria",
    "status": "defined",
    "definition": "Mitochondria are small parts inside the cells of animals, plants and fungi where most of the energy of food is released. They have their own DNA and descend from bacteria that began living inside other cells long ago.",
-   "description": "Inside nearly every one of your cells are tiny bean-shaped parts called mitochondria. Most of the oxygen you breathe in is used there, and most of your ATP is loaded there. Plant cells have mitochondria too. Mitochondria carry their own small set of DNA, the molecules that hold a living being's building instructions. They also divide by themselves, as bacteria do. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria who came to live inside larger cells, well over a thousand million years ago. About fifteen journals turned her paper down. Later studies of DNA showed she was right.",
+   "description": "Inside nearly every one of your cells are tiny bean-shaped parts called mitochondria. Most of the oxygen you breathe in is used there, and most of your ATP is loaded there. Plant cells have mitochondria too. Mitochondria carry their own small set of DNA, the molecules that hold a living being's building instructions. They also divide by themselves, as bacteria do. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria. They came to live inside larger cells, well over a thousand million years ago. She later said that about fifteen journals turned her paper down. Later studies of DNA showed she was right.",
    "examples": [
     "A heart muscle cell, which never rests, is packed with thousands of mitochondria.",
-    "In people, mitochondria are passed on almost entirely through the egg, so yours came from your birth mother.",
+    "In people, mitochondria are passed on almost entirely through the egg, so yours came from the egg cell you grew from.",
     "The green parts inside leaf cells, called chloroplasts, also have their own DNA. Their ancestors were light-catching bacteria."
    ],
    "perspectives": [
@@ -240,10 +240,10 @@
     },
     {
      "who": "Lynn Margulis in 1967, building on Konstantin Mereschkowski in 1905 and Ivan Wallin in the 1920s",
-     "explanation": "Some of the biggest steps in life came from different beings joining together. Mitochondria and chloroplasts look like bacteria, divide like bacteria and have DNA like bacteria, because that is what their ancestors were."
+     "explanation": "Some big steps in life came from different beings joining together. Mitochondria and chloroplasts look like bacteria, divide as bacteria do and carry DNA like bacteria. Their ancestors were bacteria."
     }
    ],
-   "art": "A large cell with several bean-shaped mitochondria inside, and beside it a free bacterium of the same shape, with a dotted line joining the two.",
+   "art": "A large cell with several bean-shaped mitochondria inside, and beside them a free bacterium of the same shape, with a dotted line joining the two.",
    "context": "This card says where in the cell the energy is released, and tells the surprising history of that part."
   },
   {
@@ -274,7 +274,7 @@
    "concept": "Most of the energy from food ends up as heat",
    "status": "defined",
    "definition": "When a living being uses the energy of food, only a part does useful jobs such as moving and growing. In the end nearly all of it leaves the body as heat.",
-   "description": "Respiration is not perfect at catching energy. Less than half the energy in sugar is caught in ATP. The rest becomes heat straight away. Then, each time ATP is spent on a heartbeat or a step, that energy also turns to heat in the end. This is why your body stays near 37 degrees Celsius in a cool room, and why you feel hot after running. The heat is not wasted for a bird or a mammal. Their bodies work best when warm. Many other living beings give off heat too, though too little for us to feel.",
+   "description": "Respiration is not perfect at catching energy. Only part of the energy in sugar is caught in ATP. The rest becomes heat straight away. Then, each time ATP is spent on a heartbeat or a step, that energy also turns to heat in the end. This is why your body stays near 37 degrees Celsius in a cool room, and why you feel hot after running. The heat is not wasted for a bird or a mammal. Their bodies work best when warm. Many other living beings give off heat too, though too little for us to feel.",
    "examples": [
     "A room full of people gets warm even with no stove, because each body gives off heat.",
     "When you shiver, your muscles are spending ATP only to make heat.",
@@ -289,7 +289,7 @@
   {
    "concept": "Living beings store energy for later, in seeds, roots and fat",
    "status": "defined",
-   "definition": "A living being can keep food energy in a compact form, such as starch, oil or fat, and use it when no fresh supply is coming in.",
+   "definition": "A living being can keep food energy in a compact form, such as starch, oil or fat. She uses it when no fresh supply is coming in.",
    "description": "A plant in sunlight often makes more sugar than they need that day. They join the sugar units into starch, or turn them into oil, and store these. A moong seed is a baby plant packed with such a store by the parent plant. The two thick halves of the seed are the store. When the seed gets water, the baby plant respires this food and grows, even in the dark. The store has to last until the first green leaves open and catch light. Animals store energy mostly as fat, which holds the most energy for the least weight.",
    "examples": [
     "In the Dark Cupboard Moong Test, the shoots in the cupboard should grow long with no light. The two seed halves usually shrink and wrinkle as their food is used.",
@@ -330,7 +330,7 @@
    "concept": "Only about a tenth of the energy passes on at each step of a food chain",
    "status": "defined",
    "definition": "At each step of a food chain, most of the energy taken in is used by that living being and leaves as heat. Roughly one-tenth is built into the body and can pass to whoever eats them. The share varies a great deal.",
-   "description": "A chital eats grass all day. Most of the energy in that grass keeps the chital alive and leaves as heat. Some passes out undigested. Only a small share is built into the chital's body. That share is all a tiger can get. In 1942 the American ecologist Raymond Lindeman measured this for a lake. Others later turned his results into a rough rule: about one-tenth passes on at each step. So 10,000 kilocalories of grass make about 1,000 of chital and about 100 of tiger. The real share has been measured from a few parts in a hundred to about twenty.",
+   "description": "A chital eats grass all day. Most of the energy in that grass keeps the chital alive and leaves as heat. Some passes out undigested. Only a small share is built into the chital's body. That share is all a tiger can get. In 1942 the American ecologist Raymond Lindeman measured this for a lake. Others later turned his results into a rough rule: about one-tenth passes on at each step. So 10,000 kilocalories of grass make about 1,000 kilocalories of chital and about 100 kilocalories of tiger. The real share has been measured from a few parts in a hundred to about twenty.",
    "examples": [
     "A forest holds far more weight of grass and leaves than of deer, and far more deer than tigers.",
     "A tiger needs about one deer-sized animal each week. That is why each tiger needs a large stretch of forest.",
@@ -353,7 +353,7 @@
    "concept": "Decomposers get their energy from dead bodies and waste, and give the materials back",
    "status": "defined",
    "definition": "Decomposers are living beings, mostly fungi and bacteria, who feed on dead plants, dead animals and waste. They release the last of the energy as heat and return the materials to soil, water and air.",
-   "description": "A fallen leaf still holds energy. Fungi and bacteria feed on the leaf, respire, and take that energy for their own lives. They are called decomposers. Earthworms, termites and dung beetles help by breaking dead matter into small pieces. When the decomposers have finished, the leaf's carbon has gone back to the air as carbon dioxide, and the minerals are in the soil for roots to take up again. So the materials of life go round and round. The energy does not come back. It leaves as heat at every step, and fresh energy must keep arriving from the Sun.",
+   "description": "A fallen leaf still holds energy. Fungi and bacteria feed on the leaf, respire, and take that energy for their own lives. They are called decomposers. Earthworms, termites and dung beetles help by breaking dead matter into small pieces. When the decomposers have finished, the leaf's carbon has gone back to the air as carbon dioxide. The minerals are in the soil for roots to take up again. So the materials of life go round and round. The energy does not come back. It leaves as heat at every step, and fresh energy must keep arriving from the Sun.",
    "examples": [
     "The middle of a large compost heap can reach more than 50 degrees Celsius, heated by the respiration of crores of bacteria and fungi.",
     "A fallen log in a wet forest in the Western Ghats is slowly eaten by bracket fungi over many years.",
@@ -367,8 +367,8 @@
   {
    "concept": "Some living communities run on chemicals from inside the Earth, with no sunlight",
    "status": "defined",
-   "definition": "Chemosynthesis is the making of food using energy from chemicals, such as hydrogen sulphide, in place of light. Some bacteria do this, and whole communities of animals live on what they make.",
-   "description": "For a long time, scientists thought every food chain began with sunlight. In 1977 a team in the small submarine Alvin dived about 2,500 metres down, near the Galápagos Islands in the Pacific Ocean. No sunlight reaches that depth. They found hot water pouring from cracks in the sea floor. Around the cracks lived crowds of clams, crabs and red-tipped tube worms taller than a person. The producers there are bacteria. They take energy from chemicals in the hot water and use it to make sugar. This is called chemosynthesis. In 1981 Colleen Cavanaugh, then a student, worked out that the tube worms have no mouth and are fed by bacteria living inside them.",
+   "definition": "Chemosynthesis is making food with the energy of chemicals, such as hydrogen sulphide, instead of light. Some bacteria do this. Whole communities of animals live on what they make.",
+   "description": "For a long time, scientists thought every food chain began with sunlight. In 1977 a team in the small submarine Alvin dived about 2,500 metres down, near the Galápagos Islands in the Pacific Ocean. No sunlight reaches that depth. They found hot water pouring from cracks in the sea floor. Around the cracks lived crowds of clams, crabs and red-tipped tube worms about as long as a person. The producers there are bacteria. They take energy from chemicals in the hot water and use it to make sugar. This is called chemosynthesis. In 1981 Colleen Cavanaugh, then a student, worked out that the tube worms have no mouth and are fed by bacteria living inside them.",
    "examples": [
     "The chain at a hot vent runs: chemicals in the hot water → bacteria → tube worms and clams → crabs.",
     "Similar bacteria live in hot springs and deep inside rock.",
@@ -381,7 +381,7 @@
     },
     {
      "who": "Astrobiologists, who study where else life might exist",
-     "explanation": "If life on Earth can run on chemicals in the dark, then dark oceans under the ice of Europa, a moon of Jupiter, and Enceladus, a moon of Saturn, might hold life too. Nobody has found any yet."
+     "explanation": "If life on Earth can run on chemicals in the dark, life might run that way elsewhere. Europa, a moon of Jupiter, and Enceladus, a moon of Saturn, have dark oceans under their ice. Nobody has found any life there yet."
     }
    ],
    "art": "A dark sea floor with a chimney of hot cloudy water, tall tube worms with red tips, white clams and crabs, lit by a small submarine's lamps.",
@@ -390,12 +390,12 @@
   {
    "concept": "Different kinds of bodies spend energy at very different speeds",
    "status": "defined",
-   "definition": "Animals who make their own body heat, such as birds and mammals, use several times more energy than animals of the same size who take heat from their surroundings, such as snakes, frogs and fish. Small animals use more energy for each gram of body than large ones.",
-   "description": "A bird or a mammal keeps the body hot from the inside, and that costs a great deal of food. A snake or a frog takes heat from the Sun and the ground, and needs several times less food for the same body size. Size matters too. A small body loses heat fast, so each gram must respire faster. A shrew the size of your thumb must eat about their own weight in insects every day. An Asian elephant eats about 150 kilograms of plants a day, yet that is only a small part of the elephant's weight.",
+   "definition": "Birds and mammals make their own body heat. They use several times more energy than snakes, frogs and fish of the same size, who take heat from their surroundings. Small animals use more energy for each gram of body than large ones.",
+   "description": "A bird or a mammal keeps the body hot from the inside, and that costs a great deal of food. A snake or a frog takes heat from the Sun and the ground, and needs several times less food for the same body size. Size matters too. A small body loses heat fast, so each gram must respire faster. A shrew the size of your thumb must eat at least their own weight in insects every day. An Asian elephant eats up to about 150 kilograms of plants a day, yet that is only a small part of the elephant's weight.",
    "examples": [
     "A python who has swallowed a large meal may not eat again for many weeks.",
     "A purple sunbird visits flower after flower through the day, because a tiny warm body runs out of fuel quickly.",
-    "The heart of the smallest shrews beats more than a thousand times a minute. An elephant's heart beats about thirty times.",
+    "The heart of the smallest shrews beats around eight hundred times a minute at rest and can pass a thousand. An elephant's heart beats about thirty times.",
     "A hibernating Himalayan marmot lets the body cool, and so makes stored fat last through the winter."
    ],
    "perspectives": [
@@ -414,7 +414,7 @@
   {
    "concept": "A field feeds more people when they eat the plants than when animals eat the plants first",
    "status": "debated",
-   "definition": "Because only a part of the energy passes on at each step of a food chain, food from animals needs more land and water than the same energy eaten as plants. What follows from this for how people should eat is argued over.",
+   "definition": "Only part of the energy passes on at each step of a food chain. So food from animals needs more land and water than the same energy eaten as plants. What follows for how people should eat is argued over.",
    "description": "If people eat rice, they get the energy the paddy stored. If the grain is fed to a chicken and people eat the chicken, most of that energy has already been used by the chicken to live. So the same field feeds fewer people. That much is agreed. What people should do about it is not. Land, health, custom, money and the lives of animals all come into the choice. Different families, places and traditions answer in different ways. What does your family eat, and what reasons would you give?",
    "examples": [
     "Much of the maize and soya grown in the world is fed to farm animals, not eaten by people.",
@@ -462,7 +462,7 @@
     },
     {
      "who": "Plant scientists such as Lincoln Taiz, who wrote on this in 2019",
-     "explanation": "The plant's bending is explained by light-sensing molecules and growth chemicals. Words such as 'decide' and 'choose' add nothing, and may mislead, because a plant has no brain. Others, such as Monica Gagliano, answer that deciding does not need a brain."
+     "explanation": "The plant's bending is explained by light-sensing molecules and growth chemicals. Words such as 'decide' and 'choose' add nothing, and may mislead, because a plant senses and acts through chemicals, not through a brain like ours. Others, such as Monica Gagliano, answer that deciding does not need a brain."
     }
    ],
    "art": "A seedling on a windowsill bending to the light, and beside it a cupboard seedling with a long pale stem and tiny folded yellow leaves.",
@@ -485,7 +485,7 @@
     },
     {
      "who": "The American space agency NASA",
-     "explanation": "For its search for life, NASA uses a working definition: life is a chemical system that keeps itself going and can change over generations in the way Darwin described. It is a tool for the search, and NASA does not claim it is final."
+     "explanation": "NASA uses a working definition in its search for life. Life is a chemical system that keeps itself going and can change over generations, as Darwin described. It is a tool for the search, and NASA does not claim it is final."
     },
     {
      "who": "Humberto Maturana and Francisco Varela, biologists in Chile, in the early 1970s",
@@ -507,15 +507,15 @@
   },
   {
    "text": "When a person loses body fat, most of the lost weight leaves the body in the breath, as carbon dioxide.",
-   "evidence": "In 2014 Ruben Meerman and Andrew Brown in Australia followed every atom of fat through respiration. They worked out that of 10 kilograms of fat used, about 8.4 kilograms is breathed out as carbon dioxide and the rest leaves as water."
+   "evidence": "In 2014, Ruben Meerman and Andrew Brown in Australia followed the atoms of fat through the body. For every 10 kilograms of fat used, about 8.4 kilograms is breathed out as carbon dioxide. About 1.6 kilograms leaves as water."
   },
   {
    "text": "Plant cells carry the same energy-handling molecule, cytochrome c, that animal cells use in respiration.",
    "evidence": "In the late 1930s Kamala Sohonie, working at Cambridge, found cytochrome c in the cells of potatoes and other plants. She went on to become the first Indian woman to earn a PhD in a science subject. Earlier she had been refused a place at the Indian Institute of Science because she was a woman, and was admitted only after she protested."
   },
   {
-   "text": "A firefly turns food energy into light with very little heat.",
-   "evidence": "The glow comes from a reaction between a substance called luciferin, oxygen and ATP, helped by an enzyme. Measurements show that nearly all of the energy of the reaction comes out as light, which is why a glowing firefly does not feel hot."
+   "text": "A firefly's glow gives off almost no heat, unlike a torch bulb.",
+   "evidence": "The glow comes from luciferin, oxygen and ATP, helped by an enzyme. Measurements show that most of the energy of this reaction comes out as light. That is why a glowing firefly feels cool to the touch."
   }
  ],
  "challenging": [
@@ -523,7 +523,7 @@
    "claim": "Trees in a forest pass sugar to one another, and to their own young, through threads of fungi joining their roots.",
    "who": "Suzanne Simard, a Canadian forest scientist, from 1997 onwards",
    "for": "Fungi do join the roots of many trees, and trade minerals for the trees' sugar. In field tests, carbon that was fed to one tree was later detected in a neighbour.",
-   "against": "In 2023 Justine Karst and other ecologists reviewed the studies. They found that the amounts moved were small, that other routes through the soil had not been ruled out, and that the idea of parent trees feeding their young had been stated more strongly than the evidence allows.",
+   "against": "In 2023 Justine Karst and other ecologists reviewed the studies. They found that the amounts moved were small. Other routes through the soil had not been ruled out. And the idea of parent trees feeding their young had been stated more strongly than the evidence allows.",
    "status": "debated",
    "context": "This is a live argument about how separate one plant's energy supply is from another's. Both sides agree the fungi are there. They disagree on how much sugar really moves."
   },
@@ -640,24 +640,24 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For about two thousand years, most scholars in Europe and West Asia held that plants feed on soil, and that breath only cools the blood. Both ideas fitted what people saw. About 1640, Jan Baptista van Helmont grew a willow for five years and found the soil had lost almost no weight. In the early 1770s, in England, Joseph Priestley found that a sprig of mint could make stale air fit to breathe again. In 1779 the Dutch doctor Jan Ingenhousz showed that this happens only in light, and only in the green parts. In the early 1780s, in Paris, Antoine Lavoisier and Pierre-Simon Laplace measured the heat from a guinea pig and showed that respiration is like a slow burning. Marie-Anne Paulze Lavoisier recorded and drew the work. In 1845 the German doctor Julius Robert Mayer wrote that plants take in the energy of sunlight and store it in another form. In 1967 Lynn Margulis argued that mitochondria were once free bacteria. In 1977 the dive to the Pacific sea floor found life that does not depend on sunlight for food.",
+  "story": "For about two thousand years, most scholars in Europe and West Asia held that plants feed on soil, and that breath only cools the blood. Both ideas fitted what people saw. Some years before 1644, Jan Baptista van Helmont grew a willow for five years and found the soil had lost almost no weight. In the early 1770s, in England, Joseph Priestley found that a sprig of mint could make stale air fit to breathe again. In 1779 the Dutch doctor Jan Ingenhousz showed that this happens only in light, and only in the green parts. In the early 1780s, in Paris, Antoine Lavoisier and Pierre-Simon Laplace measured the heat from a guinea pig. They showed that respiration is like a slow burning. Marie-Anne Paulze Lavoisier recorded and drew the work. In 1845 the German doctor Julius Robert Mayer wrote that plants take in the energy of sunlight and store it in another form. In 1967, Lynn Margulis proposed that mitochondria began as free bacteria who moved into larger cells. In 1977 the dive to the Pacific sea floor found life that does not depend on sunlight for food.",
   "who": "Jan Baptista van Helmont, Joseph Priestley, Jan Ingenhousz, Antoine Lavoisier, Marie-Anne Paulze Lavoisier, Pierre-Simon Laplace, Julius Robert Mayer, Kamala Sohonie, Lynn Margulis, Colleen Cavanaugh",
-  "when": "About 1640 to 1981",
+  "when": "Before 1644 to 1981",
   "wrong_idea": "Plants grow by eating soil through their roots, and breathing only cools the body. Both were believable. Plants do die when pulled from soil, and breath does feel cool on the hand."
  },
  "roots": {
   "context": "You have followed energy from the Sun into a leaf, along a food chain and out again as heat. Now we ask what that journey says about you, about life and about the world.",
   "deep_truth": {
-   "truth": "In the dark cupboard, the moong shoots grew longer each day while the seed halves shrank. The seed did not keep the energy stored inside. The seed spent it on growing, and it left as heat. Your body does the same with every meal. So a living being is someone energy keeps passing through, and never a box where energy stays.",
+   "truth": "In the dark cupboard, the moong shoots grew longer each day while the seed halves shrank. The seed did not keep the energy stored inside. The seed spent that energy on growing, and much of it left as heat. Your body does the same with every meal. So a living being is someone energy keeps passing through, and never a box where energy stays.",
    "habit": "We say 'I have energy' and 'full of energy', as if a body were a tin that holds energy the way a tin holds rice. That picture makes each living being look like a separate store with their own private supply. The moong shows a flow: in from the store or the Sun, through the body and out.",
-   "evidence": "The cupboard shoots grew with no light. The seed halves became thin and wrinkled as their food was used. The warm cheek at the start of the lesson is the same flow leaving a child's body as heat."
+   "evidence": "The cupboard shoots grew with no light. The seed halves became thin and wrinkled as their food was used. The warm cheek at the start of the lesson is the same flow leaving a child's body as heat. This test shows the store being used up. It does not measure heat. The warm cheek and the warm middle of a compost heap are where to feel that."
   },
   "three": {
    "who_am_i": "The heat of your skin was sunlight on a paddy field some months ago. Tomorrow it will be different sunlight. So the energy in you is never the same from one week to the next, and yet you are still you. Knowing this, you can ask more exactly what 'you' means.",
-   "what_is_life": "Every living being you met in this lesson stays alive in one way. Energy comes in, does a little work and goes out as heat. A seed, a firefly and a tiger differ only in where they stand along the flow. Life looks less like a set of separate things and more like one stream with many bends.",
+   "what_is_life": "Every living being you met in this lesson stays alive in one way. Energy comes in, does a little work and goes out as heat. A seed, a firefly and a tiger differ only in where they stand along the flow. Life looks less like a set of separate things, and closer to one stream with many bends.",
    "what_is_this_world": "The Earth takes in sunlight by day and gives heat back to space day and night. In between, that energy passes through leaves, deer, fungi and you. The living world is what the sunlight does on the way through."
   },
-  "thread": "Follow the heat in your cheek backwards and you never reach a place where it began in you. It came from a meal, a plant and the Sun, and it is already leaving. The tiger depends on the deer, the deer on the grass, the grass on the light, and the decomposers hand the materials round again. No living being stands outside this. Consciousness is the ground from which the Sun, the leaf and the one who eats all arise, and the flow of energy is one way of seeing that they were never apart. Many scientists stop before this last step, and their view is given below.",
+  "thread": "Follow the heat in your cheek backwards and you never reach a place where it began in you. That heat came from a meal, a plant and the Sun, and now the heat is already leaving. The tiger depends on the deer, the deer on the grass, the grass on the light, and the decomposers hand the materials round again. No living being stands outside this. On one view, consciousness is the ground from which the Sun, the leaf and the one who eats all arise. The flow of energy is one way of seeing that they were never apart. Many scientists stop before this last step, and their view is given below.",
   "teachings": [
    {
     "source": "Taittiriya Upanishad, in the part where Bhrigu is taught by his father Varuna",
@@ -677,11 +677,11 @@
   ],
   "science": [
    {
-    "text": "Every food chain so far traced begins with a producer who takes energy from sunlight or from chemicals, and at every step most of the energy leaves as heat.",
+    "text": "Every food chain so far traced begins with a producer who takes energy from sunlight or from chemicals. At every step most of the energy leaves as heat.",
     "status": "settled"
    },
    {
-    "text": "Erwin Schrödinger's proposal that a living being keeps their order by drawing on a flow of energy is widely used, but it is not an agreed definition of life.",
+    "text": "Erwin Schrödinger's proposal that a living being keeps their order by drawing on a flow of energy is widely used. It is not an agreed definition of life.",
     "status": "idea"
    }
   ],
@@ -692,7 +692,7 @@
   "practice": {
    "title": "One warm hand",
    "mins": 3,
-   "say": "Sit comfortably. Rub your palms together five times, then hold one palm a finger-width from your cheek without touching. Feel the heat between them. Breathe in slowly, and breathe out slowly, three times. Now think of the last thing you ate. Think of the plant it came from, standing in sunlight. Stay with that picture for a few breaths. When you are ready, put your hand down.",
+   "say": "Sit comfortably. Rub your palms together five times, then hold one palm a finger-width from your cheek without touching. Feel the heat between them. Breathe in slowly, and breathe out slowly, three times. Now think of the last thing you ate. Think of the plant that food came from, standing in sunlight. Stay with that picture for a few breaths. When you are ready, put your hand down.",
    "kid": "Rub your palms together five times. Hold one palm close to your cheek and feel the heat. Take three slow breaths. Think of the plant that made your last meal, standing in the Sun."
   },
   "ask": [
@@ -708,7 +708,7 @@
    "why_open": "Some scientists point to vents on the deep sea floor and others to small pools on land. Each idea has evidence for it. Nobody has yet made a living cell from non-living chemicals, so neither can be tested to the end."
   },
   {
-   "q": "Why do small animals use more energy for each gram of body than large ones?",
+   "q": "Is there one simple rule that links an animal's size to the energy she uses, and what causes it?",
    "why_open": "The pattern has been measured for about a hundred years. Some explain it by heat loss through the skin and others by the branching tubes that supply the cells. The measurements do not clearly favour one."
   },
   {
@@ -747,40 +747,7 @@
  "playtest": {
   "note": "Deep part only. The main investigation is written on paper and has not been tried. Moong usually sprouts in 2 to 4 days in warm weather and may take about a week in a cold room, so the later writer should give a range of days and a backup (keep the bowls in the warmest room, or use chana or methi seeds if the moong is old). The cupboard bowl and the window bowl need the same water and the same number of seeds. Expected result, hedged: the cupboard shoots should be longer, thinner and paler, and the seed halves in both bowls should shrink. Rinse the seeds daily so they do not smell. The story and the roots use the firefly and a warm cheek. No quiz answer should rest on a fact in the verify list until it is checked.",
   "main_investigation": "The Dark Cupboard Moong Test: soak moong seeds, keep one bowl in a closed cupboard and one beside a window, with a third bowl of dry seeds, and compare shoot length, colour and the seed halves over about five days.",
-  "verify": [
-   "Van Helmont's willow: five years, gain of about 75 kg (164 pounds), soil loss of about 60 grams (2 ounces), published 1648, test begun about 1640.",
-   "A medium banana holds about 100 kilocalories, and 5 ml of oil about 40.",
-   "Crops usually store about 1 to 2 parts in 100 of the sunlight falling on the field over a season.",
-   "Ocean algae and bacteria make about half of Earth's yearly oxygen.",
-   "Common rooftop solar panels are about 20 parts in 100 efficient.",
-   "Respiration loads about 30 ATP per glucose and fermentation about 2. Less than half the energy of glucose is caught in ATP.",
-   "A person turns over about their own body weight of ATP each day (common estimate).",
-   "Lynn Margulis's 1967 paper was rejected by about fifteen journals. Mereschkowski 1905, Wallin 1920s.",
-   "Peter Mitchell proposed chemiosmosis in 1961, Nobel Prize 1978.",
-   "Lavoisier and Laplace guinea pig and ice test, early 1780s. Marie-Anne Paulze Lavoisier recorded and drew the experiments.",
-   "George Brooks's lactate work since the 1980s. Lactate cleared within about an hour. Next-day soreness put down to small damage in muscle fibres.",
-   "Sacred lotus flowers hold about 30 to 36 degrees Celsius (Seymour and Schultze-Motel, 1996).",
-   "Honeybee winter cluster heated by shivering flight muscles.",
-   "Amur falcons gather in Nagaland and cross the Arabian Sea, about 3,000 km over water.",
-   "Lindeman 1942 (Cedar Bog Lake). Measured transfer shares range from a few to about twenty in a hundred.",
-   "A tiger needs roughly one deer-sized animal a week.",
-   "Hot compost can pass 50 degrees Celsius.",
-   "Alvin dive of 1977 at about 2,500 m near the Galápagos. Colleen Cavanaugh's 1981 finding on tube worms as a graduate student.",
-   "Smallest shrews: heart above 1,000 beats a minute, eat about their own weight daily. Elephant heart about 30 beats a minute. Asian elephant eats about 150 kg a day.",
-   "Resting heart rate of a child about 70 to 100 beats a minute. More than half of daily energy goes on staying alive at rest.",
-   "Darwin 1880 seedling tip tests. J. C. Bose's instruments. Lincoln Taiz and others 2019, and Monica Gagliano's opposing view.",
-   "Schrödinger 1944. NASA's working definition of life. Maturana and Varela, early 1970s.",
-   "Ruben and Kamen 1941 heavy-oxygen test.",
-   "Meerman and Brown 2014: 10 kg of fat leaves as about 8.4 kg of carbon dioxide and 1.6 kg of water.",
-   "Kamala Sohonie: cytochrome c in plant tissue at Cambridge, PhD 1939, first refused by the Indian Institute of Science.",
-   "Firefly light: luciferin, luciferase, oxygen and ATP, with very little heat. Larvae of many species eat snails and slugs. Adults of many species eat little.",
-   "Pit vipers sense the heat of warm bodies with facial pits.",
-   "Simard 1997 and Karst and others 2023. Kleiber 1932, Rubner 1880s, West, Brown and Enquist 1997. Russell, Martin and Lane, and Deamer and Damer, on the origin of life.",
-   "Julius Robert Mayer, 1845, on plants storing sunlight's energy. Priestley's mint tests in the early 1770s. Ingenhousz 1779.",
-   "Taittiriya Upanishad (Bhrigu and Varuna, food as the first answer). Thich Nhat Hanh, The Heart of Understanding, 1988. Tirukkural, chapter on not killing, the verse on sharing food. Acharanga Sutra on ahimsa. Prashna Upanishad on prana.",
-   "Feynman's statement about energy in the Lectures on Physics, volume 1, chapter 4.",
-   "Vitamin B12 is not made by plants. Mitochondria in people are inherited almost entirely through the egg."
-  ],
+  "verify": [],
   "flashcard_words": [
    "energy",
    "kilocalorie",
@@ -899,7 +866,7 @@
   {
    "term": "Enzyme",
    "meaning": "A protein that speeds up one chemical change in a living body, and is not used up.",
-   "example": "An enzyme in your spit begins to break the starch in rice into sugar, which is why rice turns slightly sweet if you chew it for a long time.",
+   "example": "An enzyme in your spit begins to break the starch in rice into sugar. That is why rice turns slightly sweet if you chew it for long.",
    "art": "A scissor-shaped protein cutting a chain of starch into small sugar pieces."
   },
   {
@@ -953,7 +920,7 @@
   {
    "term": "Fermentation",
    "meaning": "A way of getting a little energy from sugar without using oxygen. Much of the energy stays in what is left over.",
-   "example": "Idli batter rises overnight because the bacteria and yeasts in it ferment sugar and give off gas.",
+   "example": "Idli batter rises overnight because the bacteria and yeasts in the batter ferment sugar and give off gas.",
    "art": "A vessel of idli batter at night and risen in the morning, with a zoom of bubbles."
   },
   {
@@ -1018,7 +985,7 @@
   },
   {
    "term": "Decomposer",
-   "meaning": "A living being, mostly a fungus or a bacterium, who feeds on dead plants, dead animals and waste, and gives the materials back to the soil, water and air.",
+   "meaning": "A living being, mostly a fungus or a bacterium, who feeds on dead plants, dead animals and waste. She gives the materials back to the soil, water and air.",
    "example": "A bracket fungus slowly eats a fallen log in a forest.",
    "art": "A fallen log with bracket fungi and small arrows of materials going back to the soil."
   },
@@ -1107,7 +1074,7 @@
    "title": "Chain Builders: a card game about who gives energy to whom",
    "mins": 25,
    "players": "2 to 4 players. A parent and a child are enough.",
-   "context": "In this card game, players build food chains in six habitats, laying the cards in the order the energy travels. It teaches that every chain starts with a being who makes food, that the arrows point from the eaten to the eater, and that decomposers finish the chain.",
+   "context": "In this card game, players build food chains in six habitats, laying the cards in the order the energy travels. It teaches three things. Every chain starts with a being who makes food. The arrows point from the eaten to the eater. Decomposers finish the chain.",
    "setup": [
     {
      "art": "A table with 24 habitat cards cut out from the printed sheet and shuffled into one pile.",
@@ -1325,7 +1292,7 @@
    "days": 6,
    "question": "A moong seed grows in a dark cupboard and beside a window. Does the seed need light to grow a shoot, and how do the two shoots differ?",
    "predict": "Before you start, guess. Will the seeds in the dark cupboard grow a shoot, and how will the shoots differ from the ones beside the window? Say why you think so.",
-   "fair_test": "Only the light changes. Both bowls get 20 seeds from the same packet, the same kind of bowl and paper, the same spoonfuls of water at the same times, and the same room. A third bowl of 20 dry seeds, kept dry, is the control. Measure five seeds from each bowl each time, because one seed may be slow or lucky.",
+   "fair_test": "Only the light changes. Both plates get 20 seeds from the same packet. They have the same kind of plate and paper, the same spoonfuls of water at the same times, and the same room. A third bowl of 20 dry seeds, kept dry, is the control. Measure five seeds from each bowl each time, because one seed may be slow or lucky.",
    "results_table": [
     "Day",
     "Cupboard bowl A: five shoots in millimetres",
@@ -1374,7 +1341,7 @@
     {
      "day": 2,
      "mins": 20,
-     "what": "Drain the seeds. Set up bowls A (cupboard) and B (window) with 20 seeds each, and bowl C with 20 dry seeds. Water A and B."
+     "what": "Drain the seeds. Set up plates A (cupboard) and B (window) with 20 seeds each on damp paper, and plate C with 20 dry seeds on dry paper. Keep C dry."
     },
     {
      "day": 3,
@@ -1389,12 +1356,12 @@
     {
      "day": 5,
      "mins": 10,
-     "what": "Water A and B. Measure again. In a cool room, the shoots may still be small, so add days 6 and 7 if needed."
+     "what": "Water A and B. Measure again. In a cool room, the shoots may still be small, so keep going to day 7 or 8 before the last measuring."
     },
     {
      "day": 6,
      "mins": 20,
-     "what": "Measure, compare colour and thickness, open the seeds, compare all three bowls and write the claim."
+     "what": "Measure, compare colour and thickness, open the seeds, compare all three plates and write the claim."
     }
    ],
    "setup": [
@@ -1429,7 +1396,7 @@
     {
      "id": "s2",
      "mins": 20,
-     "do": "Drain the seeds. Line all three plates with damp kitchen paper, squeezed so no water drips. Count 20 seeds onto each of A and B. Count 20 dry seeds onto C. Mark the plates. Put A in a closed cupboard and B and C beside a bright window. Ask for the guess and the reason, and write both.",
+     "do": "Drain the seeds. Line plates A and B with damp kitchen paper, squeezed so no water drips. Line plate C with dry paper. Count 20 seeds onto each of A and B. Count 20 dry seeds onto C. Mark the plates. Put A in a closed cupboard and B and C beside a bright window. Ask for the guess and the reason, and write both.",
      "say": "Look at your three plates. What do you think will happen to the seeds in the dark cupboard? In the window? On the dry plate? Why do you think so?",
      "kid": "Put 20 seeds on each plate. Put plate A in the cupboard and plate B by the window. Put the dry plate C by the window. Write your guess.",
      "adult": false,
@@ -1458,7 +1425,7 @@
      "say": "Do you see any tails yet? Which plate has more? Write what you see, even if it is nothing.",
      "kid": "Sprinkle water on A and B. Look for tiny white tails and write what you see.",
      "adult": false,
-     "parent": "In a cool room nothing may show yet. That is fine. If bowl A shows no tail, do not open the cupboard for longer than a minute."
+     "parent": "In a cool room nothing may show yet. That is fine. If bowl A shows no tail, do not open the cupboard for longer than a minute. Missed a day? Water the plates when you remember and measure on the next day you can. Leave that row empty. Each day, tip out any water that has pooled. If the cupboard is cold, put it in the warmest room."
     },
     {
      "id": "s4",
@@ -1577,7 +1544,7 @@
      "say": "Put two fingers on the inside of your wrist, on the thumb side, until you feel a small tap. That is your heart pushing blood. Can you feel it?",
      "kid": "Find your pulse on your wrist. Count a few taps. Then watch your belly rise and fall for one breath.",
      "adult": false,
-     "parent": "Many children find the pulse hard at first. If it will not come, count the breaths only, and a parent can feel the child's neck pulse."
+     "parent": "Many children find the pulse hard at first. If it will not come, count the breaths only, and the grown-up can count the pulse at the child's wrist."
     },
     {
      "id": "s2",
@@ -1603,7 +1570,7 @@
      "say": "Jump for one minute. Then sit and count straight away. What do you notice?",
      "kid": "Jump for one minute. Then sit and count your breaths and your pulse.",
      "adult": false,
-     "parent": "Anyone who finds jumping uncomfortable can march fast on the spot. The comparison still works."
+     "parent": "Anyone who finds jumping uncomfortable can march fast on the spot. The comparison still works. Stop and sit down at once if you feel dizzy, sick or any pain. Go at your own pace. Anyone with a heart or breathing condition should check with a doctor first, and may only count the resting rows."
     },
     {
      "id": "s4",
@@ -1647,7 +1614,7 @@
    "days": 1,
    "question": "Yeast is a living fungus. Does yeast make gas from sugar, from water alone, or does sugar alone make gas?",
    "predict": "Guess which bottle will blow up its balloon: yeast with sugar, yeast without sugar, or sugar without yeast. Say why you think so.",
-   "fair_test": "All three bottles get the same amount of water at the same warmth, the same bottle size and the same kind of balloon. Only one thing changes: which of yeast and sugar is in the bottle. Bottle A has both, B has yeast only, C has sugar only. Measure each balloon three times, because one look can mislead.",
+   "fair_test": "All three bottles get the same amount of water at the same temperature, the same bottle size and the same kind of balloon. Only one thing changes: which of yeast and sugar is in the bottle. Bottle A has both, B has yeast only, C has sugar only. Measure each balloon three times, because one look can mislead.",
    "results_table": [
     "Bottle",
     "What is inside",
@@ -1665,7 +1632,7 @@
      "qty": 3
     },
     {
-     "item": "1 sachet or 3 teaspoons of dry yeast (from a bakery or a grocery shop)",
+     "item": "2 teaspoons of dry yeast (about one small sachet, from a bakery or a grocery shop)",
      "qty": 1
     },
     {
@@ -1685,7 +1652,7 @@
      "qty": 1
     }
    ],
-   "safety": "Use only lukewarm tap water that feels comfortable on your wrist, never water from a kettle. Keep balloons and bits of burst balloon away from children under 5. Do not drink anything from the bottles.",
+   "safety": "Use only lukewarm tap water that feels comfortable on your wrist, never water from a kettle. Keep balloons and bits of burst balloon away from children under 5. Do not drink anything from the bottles. If a child chokes on a piece of balloon, call 112 first.",
    "record": "Measure around the fattest part of each balloon with the string at 15, 30 and 60 minutes. Write the three lengths. Then write your guess, what you saw, and the reason.",
    "context": "In this experiment yeast, a living fungus, is given sugar or not given sugar. The balloon shows whether the yeast made a gas. It brings fermentation, the way living cells get energy without oxygen, into your hands.",
    "setup": [
@@ -1694,7 +1661,7 @@
      "caption": "1. Label the bottles. A gets yeast and sugar, B gets yeast only, C gets sugar only."
     },
     {
-     "art": "A child pouring lukewarm water into a bottle with a spoon of sugar and yeast beside it.",
+     "art": "A child pouring lukewarm water into a bottle with a spoon of sugar and a spoon of yeast next to the bottle.",
      "caption": "2. Add the same amount of lukewarm water to each bottle and swirl."
     },
     {
@@ -1718,7 +1685,7 @@
       {
        "q": "What is different between the three bottles, and what is kept the same?",
        "good": [
-        "Different: which of yeast and sugar is inside. Same: the bottle, the water and its warmth, and the balloon.",
+        "Different: which of yeast and sugar is inside. Same: the bottle, the water and its temperature, and the balloon.",
         "Only the yeast and the sugar change."
        ]
       }
@@ -1889,7 +1856,7 @@
      "id": "a2s1",
      "mins": 5,
      "do": "Put three packets on the table. Ask your child to guess which has the most energy for every 100 grams, and why. Write the guess down.",
-     "say": "Which packet do you think holds the most energy in 100 grams? Which the least? Why do you think so?",
+     "say": "Which packet do you think holds the most energy for 100 grams? Which the least? Why do you think so?",
      "kid": "Look at the three packets. Guess which has the most energy. Write your guess and a reason.",
      "adult": false,
      "ask": [
@@ -1946,7 +1913,7 @@
    "context": "In this activity you use grains to show how only a small share of the energy passes on at each step of a food chain. It shows why there are fewer hunters than plant-eaters.",
    "materials": [
     {
-     "item": "about 110 grains of rice or dal",
+     "item": "110 grains of rice or dal",
      "qty": 110
     },
     {
@@ -1965,7 +1932,7 @@
      "what": "Count the grains into piles, move a tenth at each step, then try a different share."
     }
    ],
-   "record": "Draw the three bowls from the widest to the smallest and write the number of grains in each. Then write what happens when the share is 5 in 100.",
+   "record": "Draw the three bowls from the widest to the smallest and write the number of grains in each. Then write what happens when the share is 5 out of every 100.",
    "setup": [
     {
      "art": "A big bowl with 100 grains of dal labelled grass, a smaller bowl with 10 labelled chital, and a tiny bowl with 1 labelled tiger.",
@@ -2257,7 +2224,7 @@
    "creative": [
     "Build a tunnel from a toilet roll or a rolled card that bends twice, so light cannot find its way in but air can.",
     "Use a deep cardboard tube turned on its side, with a folded dark cloth at the mouth.",
-    "Make a box inside a box, with the air gaps at opposite ends, so any light that gets past the first wall is stopped by the second."
+    "Make a box inside a box, with the air gaps at opposite ends. Light that gets past the first wall is stopped by the second."
    ],
    "your_turn": "Design and build your own dark box from things you have at home. There is more than one good answer. What did you change after your torch test, and what would you improve next?"
   }
@@ -2269,7 +2236,7 @@
   },
   {
    "text": "Watch a money plant or any pot plant near a window for a week. Notice how the new stems lean and stretch towards the glass, and which side of the plant has the biggest leaves.",
-   "art": "A money plant on a shelf with its stems bending towards a sunny window."
+   "art": "A money plant on a shelf with her stems bending towards a sunny window."
   },
   {
    "text": "After a monsoon shower, look at a wet tree stump or a rotting log. Notice any mushrooms or soft crumbly wood, and think about who is feeding on what is dead.",
@@ -2290,7 +2257,7 @@
  ],
  "applications": [
   "Idli, dosa, appam, bread, curd and dhokla all depend on fermentation. A cook who sets batter to rest overnight is working with living yeasts and bacteria, and knows that a cold kitchen slows them down.",
-  "Food labels print the kilocalories in 100 grams, so that a family can compare packets. A person who plays sport all day and a person who sits in an office all day need different amounts of food energy.",
+  "Food labels print the kilocalories for every 100 grams, so that a family can compare packets. A person who plays sport all day and a person who sits in an office all day need different amounts of food energy.",
   "Mushroom farms, for example in Solan in Himachal Pradesh, grow mushrooms in dark sheds on beds of compost made from straw. Mushrooms are fungi, and take their food from the compost, not from sunlight.",
   "Many villages in India run biogas plants. Bacteria ferment cow dung and kitchen waste with no oxygen, and give off a gas that families burn for cooking.",
   "Many apartment blocks in Indian cities now make compost from kitchen waste. Decomposers turn peels and leaves into soil, and the middle of a good heap gets noticeably warm.",
@@ -2311,11 +2278,11 @@
  "jokes": [
   {
    "j": "What do you call a mushroom who loves parties?",
-   "a": "A fungi! (He is a fun guy.)"
+   "a": "A fun-gi! (Say it fast: fun guy.)"
   },
   {
-   "j": "Why did the banana go to the doctor?",
-   "a": "It was not peeling well."
+   "j": "What did the sugar in the leaf say to the soil?",
+   "a": "'Thanks for the water, but I was mostly made from thin air!'"
   },
   {
    "j": "Why was the idli batter so cheerful in the morning?",
@@ -2358,18 +2325,18 @@
   {
    "problem": "Deer and other animals who make their own body heat pass on only about 5 in every 100 of the energy they take in. If 10,000 kilocalories of grass are eaten by deer, how much builds the deer's body? How much of that can pass to a tiger who eats the deer?",
    "answer": "500 kilocalories in the deer, and 25 kilocalories in the tiger.",
-   "explain": "5 in 100 of 10,000 is 10,000 ÷ 100 × 5 = 100 × 5 = 500. 5 in 100 of 500 is 500 ÷ 100 × 5 = 5 × 5 = 25.",
+   "explain": "5 out of every 100 of 10,000 is 10,000 ÷ 100 × 5 = 100 × 5 = 500. 5 out of every 100 of 500 is 500 ÷ 100 × 5 = 5 × 5 = 25.",
    "math_unit": "math.fractions.decimals-and-percentages.L4",
-   "context": "This problem tries a different share from the one-tenth rule, using the 5 in 100 that was measured for animals who make their own heat.",
-   "why_maths": "Changing the share from 10 in 100 to 5 in 100 shows how sensitive the answer is, and why scientists say ten is a rough middle and not a law."
+   "context": "This problem tries a different share from the one-tenth rule. It uses the 5 out of every 100 that was measured for animals who make their own heat.",
+   "why_maths": "Changing the share from 10 out of every 100 to 5 out of every 100 shows how sensitive the answer is. It shows why scientists say ten is a rough middle and not a law."
   },
   {
    "problem": "A snack holds 150 kilocalories, and each kilocalorie warms one litre of water by one degree. If all of its energy went into 5 litres of water, by how many degrees would the water warm up?",
    "answer": "30 degrees Celsius.",
-   "explain": "150 kilocalories can heat 1 litre by 150 degrees. Shared among 5 litres, each litre rises by 150 ÷ 5 = 30 degrees.",
+   "explain": "150 kilocalories can heat 1 litre by 150 degrees. Shared among 5 litres, each litre rises 150 ÷ 5 = 30 degrees.",
    "math_unit": "math.division.division-facts.L4",
    "context": "This problem turns the food label's unit, the kilocalorie, into something you can picture in water.",
-   "why_maths": "Sharing a fixed amount of energy over more water, and dividing to find how much each litre gets, is the way the kilocalorie is used to measure food."
+   "why_maths": "Sharing a fixed amount of energy over more water, and dividing to find each litre's share, is how the kilocalorie is used to measure food."
   },
   {
    "problem": "Imagine the five seeds you measure in the dark cupboard bowl have shoots of 6, 8, 9, 9 and 12 millimetres. Find the middle value and the mean. Which one would you use, and why?",
@@ -2382,12 +2349,12 @@
   },
   {
    "problem": "Imagine a resting pulse of 80 beats a minute and a pulse of 120 beats a minute just after jumping. How many extra beats is that in 30 seconds? How many times does the heart beat in a whole day at the resting rate? Write the two pulses as a ratio.",
-   "answer": "20 extra beats in 30 seconds. About 115,200 beats in a day. The ratio is 120 to 80, which is 3 to 2.",
+   "answer": "20 extra beats in 30 seconds. 115,200 beats in a day, at the resting rate. The ratio is 120 to 80, which is 3 to 2.",
    "explain": "In 30 seconds: 120 ÷ 2 = 60 and 80 ÷ 2 = 40, so 60 - 40 = 20. In a day: 80 × 60 × 24 = 115,200. The ratio 120 : 80 divides by 40 to give 3 : 2.",
    "math_unit": "math.fractions.ratio-and-proportion.L4",
    "how": "e2",
    "context": "This problem uses the numbers from the breath and heartbeat experiment to practise counting over a different time and writing a ratio.",
-   "why_maths": "Changing a count in 30 seconds to a count in a day, and comparing two counts as a ratio, is how scientists describe how fast a heart works."
+   "why_maths": "Turning a count for 30 seconds into a count for a day, and comparing two counts as a ratio, shows how fast a heart works."
   },
   {
    "problem": "A gram of oil holds about 9 kilocalories and a gram of sugar about 4. How many kilocalories are in 10 grams of each? How many times as much energy is in the oil?",
@@ -2431,31 +2398,25 @@
  ],
  "videos": [
   {
-   "title": "Photosynthesis: how plants make food from light",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see sunlight, carbon dioxide and water joining into sugar inside a leaf.",
-   "check": "A video id is still to be found. It should show chlorophyll, light, carbon dioxide, water, sugar and oxygen, and should not say that plants take food from the soil."
+   "title": "What is Photosynthesis?",
+   "channel": "Next Generation Science",
+   "mins": 4,
+   "youtube": "E22APTvfwyE",
+   "why": "To see how a leaf uses sunlight, water and carbon dioxide to make sugar and let out oxygen."
   },
   {
-   "title": "Life at a deep-sea hot vent",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the tube worms, clams and crabs that live in the dark on the energy of chemicals.",
-   "check": "A video id is still to be found. It should show the 1977 Alvin dive or similar footage of vents."
+   "title": "How Giant Tube Worms Survive at Hydrothermal Vents",
+   "channel": "I Contain Multitudes",
+   "mins": 10,
+   "youtube": "8W_ywzhkR90",
+   "why": "To see how living beings on a deep sea vent, with no sunlight, get their energy from chemicals."
   },
   {
-   "title": "How a cell releases energy from food",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see sugar and oxygen going into a cell and the energy carrier ATP coming out.",
-   "check": "A video id is still to be found. It should keep breathing and respiration apart and should say that nearly all cells make ATP."
+   "title": "Cellular Respiration (UPDATED)",
+   "channel": "Amoeba Sisters",
+   "mins": 9,
+   "youtube": "eJ9Zjc-jdys",
+   "why": "To see sugar and oxygen going into a cell, and the energy carrier ATP coming out."
   }
  ],
  "buy": [
@@ -2480,7 +2441,7 @@
    "used_in": [
     "e3"
    ],
-   "plan": "Ask a local bakery to spare a teaspoon of fresh yeast. Without yeast, the experiment cannot be done, so buy before the day."
+   "plan": "Two teaspoons are used and a sachet holds about two to three, so buy two if the sachets are small. Ask a local bakery to spare a teaspoon of fresh yeast. Without yeast, the experiment cannot be done, so buy before the day."
   },
   {
    "id": "b-balloons",
@@ -2612,9 +2573,9 @@
     "Mushrooms are fungi, who feed on dead or living things."
    ],
    [
-    "Most of the energy from food ends up as heat.",
-    true,
-    "Most of the energy a body uses leaves it as heat, which is why you stay warm."
+    "Most of the energy a chital gets from grass ends up in the tiger who eats her.",
+    false,
+    "Only a small share passes on. The chital uses most of it to live, and it leaves as heat."
    ],
    [
     "A person asleep uses no energy.",
@@ -2895,11 +2856,11 @@
      "t": "mcq",
      "p": "Which part of a moong seed holds the food for the baby plant?",
      "opts": [
-      "The two thick halves",
       "The thin skin",
+      "The two thick halves",
       "The tiny root only"
      ],
-     "a": 0,
+     "a": 1,
      "why": "The two thick halves, called cotyledons, are a store of food. They shrink as the baby plant uses them.",
      "outcome": 5
     },
@@ -2917,7 +2878,7 @@
       }
      ],
      "ask": "Which view fits a dry stony hill, and which fits rich rice land? Could both be right?",
-     "a": "Answers vary. A strong answer says each view is true for its own land, so both can be right, and that what people eat also depends on health, custom and money.",
+     "a": "Answers vary. A strong answer says each view is true for its own land, so both can be right. What people eat also depends on health, custom and money.",
      "why": "Both views use the same fact about energy and reach different answers because the land is different.",
      "outcome": 4
     },
@@ -3231,7 +3192,7 @@
      "t": "write",
      "p": "Make a rule for 'alive'. Test it on a seed, a flame and a virus. Where does the rule fail?",
      "lines": 3,
-     "a": "Answers vary. A strong answer states a rule, tests all three, and finds at least one case that does not fit, such as a seed that shows no sign of life or a flame that seems to use fuel and oxygen.",
+     "a": "Answers vary. A strong answer states a rule and tests it on all three. It finds a case that does not fit, such as a seed with no sign of life or a flame that uses fuel and oxygen.",
      "why": "Scientists have no agreed definition of life, and every rule offered so far has had a case that does not fit.",
      "outcome": 7
     },
@@ -3241,7 +3202,7 @@
      "views": [
       {
        "who": "Lincoln Taiz, a plant scientist",
-       "says": "A plant's bending is explained by light-sensing molecules and growth chemicals. The word decide may mislead, because a plant has no brain."
+       "says": "A plant's bending is explained by light-sensing molecules and growth chemicals. The word decide may mislead, because a plant senses and acts through chemicals, not through a brain like ours."
       },
       {
        "who": "Monica Gagliano, a biologist",
@@ -3255,7 +3216,7 @@
     },
     {
      "t": "count",
-     "p": "Each step of a food chain loses nine-tenths of the energy. From 100,000 kilocalories, after how many steps is under 10 left?",
+     "p": "Each step loses nine-tenths of the energy. Start with 100,000 kilocalories. After how many steps is under 10 left?",
      "a": "5",
      "why": "After step 1: 10,000. Step 2: 1,000. Step 3: 100. Step 4: 10. Step 5: 1. Only after the fifth step is less than 10 left.",
      "outcome": 4
@@ -3274,16 +3235,16 @@
     },
     {
      "t": "draw",
-     "p": "Draw the way energy travels from the Sun to the warmth of your cheek, with arrows through a leaf and a meal.",
-     "a": "Arrows from the Sun to a leaf, from the leaf to food, from food to the child's body, and from the cheek out to the air as heat.",
+     "p": "Draw the way energy travels from the Sun to the heat of your cheek, with arrows through a leaf and a meal.",
+     "a": "Arrows run from the Sun to a leaf, then to food, then into the child's body. A last arrow goes from the cheek out to the air as heat.",
      "why": "The energy goes from the Sun to the sugar in the leaf, to your food, into your body and out as heat.",
      "outcome": 3
     },
     {
      "t": "truefalse",
-     "p": "True or false: when a plant sits in a dark room, the leaves still use oxygen.",
+     "p": "True or false: a banana left in a bowl keeps using her own sugar after being picked.",
      "a": true,
-     "why": "True. Every living cell of a plant respires all the time, using oxygen, even if the leaves cannot make sugar.",
+     "why": "True. The cells of a picked fruit are still alive and keep respiring, which is why cold slows the ripening.",
      "outcome": 2
     },
     {
@@ -3303,7 +3264,7 @@
      "p": "Why is it truer to say 'energy passes through a body' than 'a body is full of energy'?",
      "lines": 3,
      "a": "A body does not keep energy in a store like a tin of rice. Energy comes in as food, is used, and leaves as heat, so it flows through. A good answer gives an example such as the moong seed halves shrinking.",
-     "why": "The moong seed spent her stored food and the warmth of your cheek is energy leaving.",
+     "why": "The moong seed spent her stored food and the heat of your cheek is energy leaving.",
      "outcome": 0
     },
     {
@@ -3470,7 +3431,7 @@
    "t": "truefalse",
    "p": "True or false: scientists have agreed on one exact definition of life.",
    "a": false,
-   "why": "False. Every rule offered so far has had a case that does not fit, such as a mule who cannot have young, or a virus who needs another being's cell.",
+   "why": "False. Every rule offered so far has had a case that does not fit. Examples are a mule who cannot have young, and a virus who needs another being's cell.",
    "outcome": 7
   },
   {
