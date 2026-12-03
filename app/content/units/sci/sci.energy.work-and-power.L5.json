@@ -1,0 +1,705 @@
+{
+ "id": "sci.energy.work-and-power.L5",
+ "title": "Work and power: when a force does work, when it does none, and how fast the work gets done",
+ "level": 5,
+ "summary": {
+  "text": "Hold a full water bottle straight out at arm's length for one minute. Your arm aches, and yet in science you have done no work on the bottle. Why? In this lesson you lift a one-kilogram bottle slowly and then quickly, time yourself, and work out your own power in watts. You find out what scientists mean by work, how work differs from energy, and why a fast lift and a slow lift leave the bottle with exactly the same gain. Then you read the watts on the appliances at home and see what one unit on the electricity bill really is.",
+  "art": "A child lifting a one-litre water bottle from the floor to a table one metre high, with a metre scale against the table leg and a phone timer beside it."
+ },
+ "intro": {
+  "hook": "Push hard against a wall for ten seconds. Now push a chair across the floor for ten seconds. Both made you try. In which one did you do work?",
+  "text": "In everyday talk, both were work, and so is homework. In science the word is kept for one narrow thing: a force making something move. The chair moved, so you did work on the chair. The wall did not move, so you did none on the wall, however hard you pushed. That narrow meaning lets us count work as a number, and compare a child, a pump and a ceiling fan with the same ruler. Today you will measure your own work and how fast you can do it.",
+  "art": "A child pushing a wall on the left and pushing a chair across a floor on the right, with a distance arrow only under the chair."
+ },
+ "outcomes": [
+  "I can say what work means in science, with examples from daily life.",
+  "I can tell when work is done and when it is not, and say why.",
+  "I can work out work in joules by multiplying the force by the distance moved.",
+  "I can tell work and energy apart, and give an example of each.",
+  "I can say what power is, and work out power in watts from work and time.",
+  "I can read the watts on an appliance label and say what the number means.",
+  "I can explain what one unit on an electricity bill is.",
+  "I can explain why no machine gives out more work than the energy put in."
+ ],
+ "explanations": [
+  {
+   "concept": "In science, work is done only when a force makes something move",
+   "status": "defined",
+   "definition": "Work is done on a thing when a force acts on that thing and the thing moves in the direction of the force.",
+   "description": "A force is a push or a pull. In science, work needs two things together. A force must act on something, and that thing must move the way the force is pushing. Pull a drawer open, and you do work on the drawer. Lift a school bag onto your shoulder, and you do work on the bag. The everyday word is much wider. People call reading, planning and waiting at a counter 'work'. Science does not say those are unimportant. It has borrowed the word and given it one exact meaning, so that work can be measured.",
+   "examples": [
+    "Drawing a bucket of water up from a well: the rope pulls up, the bucket moves up, so work is done on the bucket.",
+    "Rolling out a chapati: the rolling pin pushes the dough, and the dough spreads, so work is done on the dough.",
+    "Kicking a football: your foot pushes the ball while they touch, and the ball moves off, so work is done on the ball.",
+    "Sitting and learning a poem by heart: no force moves anything, so in the science sense no work is done on any thing."
+   ],
+   "perspectives": [
+    {
+     "who": "Dictionaries of English, Tamil, Hindi and most languages",
+     "explanation": "Work is any effort made for a purpose: a job, a duty, a task. A teacher, a cook and a writer all work. This meaning is thousands of years older than the science one."
+    },
+    {
+     "who": "Gaspard-Gustave de Coriolis, a French engineer, in 1829",
+     "explanation": "He chose the French word for work, 'travail', for the quantity found by multiplying a force by the distance it moves something. Engineers needed one number to compare what different machines could do. The name stayed."
+    }
+   ],
+   "art": "A child pulling a bucket up a well with an arrow for the pull and an arrow for the movement, both pointing up.",
+   "context": "This card gives the science meaning of work and sets it beside the everyday meaning."
+  },
+  {
+   "concept": "A force is measured in newtons, and one kilogram presses down with about 10 newtons",
+   "status": "defined",
+   "definition": "The newton is the unit of force. On the Earth's surface, gravity pulls a mass of one kilogram down with a force of about 10 newtons. That downward force is the thing's weight.",
+   "description": "Before we can count work, we need a number for the force. Forces are measured in newtons. Hold a small lemon or a 100-gram bar of soap on your flat palm. The press you feel is about one newton. The Earth pulls every kilogram down with about 10 newtons. So a one-litre bottle of water, which has a mass of one kilogram, weighs about 10 newtons. A 5-kilogram bag of rice weighs about 50 newtons. To lift a thing steadily, you must pull up with a force equal to its weight.",
+   "examples": [
+    "A child with a mass of 30 kilograms weighs about 300 newtons.",
+    "A full 20-litre water can weighs about 200 newtons, which is why it takes two hands.",
+    "On the Moon, the same one-kilogram bottle would weigh under 2 newtons, because the Moon pulls less."
+   ],
+   "perspectives": [],
+   "one_view": "The newton is an agreed international unit, and the pull of the Earth on a kilogram is measured everywhere at close to 9.8 newtons.",
+   "art": "An open palm holding a small lemon marked 'about 1 newton', and beside it a one-litre bottle on a spring balance reading about 10 newtons.",
+   "context": "This card gives the unit of force that the work sum needs."
+  },
+  {
+   "concept": "Work is the force multiplied by the distance moved, and is measured in joules",
+   "status": "defined",
+   "definition": "Work = force × distance moved in the direction of the force. One joule is the work done when a force of one newton moves something through one metre.",
+   "description": "To find how much work was done, multiply the force by the distance the thing moved. The answer is in joules. One joule is one newton moving something one metre. Lift a small lemon from the floor to a table one metre high, and you do about one joule of work. Lift a one-kilogram bottle the same height. The force is about 10 newtons and the distance is one metre, so the work is 10 × 1 = 10 joules. Lift it two metres, and the work is 20 joules. Twice the force or twice the distance gives twice the work.",
+   "examples": [
+    "A 5-kilogram bag of rice lifted onto a shelf 2 metres up: 50 newtons × 2 metres = 100 joules.",
+    "A 30-kilogram child climbing one floor of stairs, about 3 metres up: 300 newtons × 3 metres = 900 joules.",
+    "Pushing a chair 4 metres across a floor with a steady push of 20 newtons: 20 × 4 = 80 joules.",
+    "A pump lifting 1,000 litres of water to a tank 9 metres up: 10,000 newtons × 9 metres = 90,000 joules."
+   ],
+   "perspectives": [],
+   "one_view": "This is the agreed definition of work in physics, and the joule is the agreed international unit.",
+   "art": "A bottle lifted from floor to table beside a metre scale, with the sum '10 newtons × 1 metre = 10 joules' written next to it.",
+   "context": "This card turns work into a number you can calculate."
+  },
+  {
+   "concept": "If nothing moves, no work is done, however hard the push",
+   "status": "defined",
+   "definition": "When a force acts on a thing and the thing does not move, the distance is zero, so the work done on that thing is zero.",
+   "description": "Push a wall with all your strength. The force is large. The wall moves zero metres. Any number multiplied by zero is zero, so the work done on the wall is zero joules. The same is true when you hold a heavy bucket still, or sit on a chair. Your weight presses on the chair with about 300 newtons all day, and no work is done, because nothing moves. No force also means no work. A ball rolling freely across a very smooth floor moves a long way, but nobody is pushing it along, so nobody is doing work on it.",
+   "examples": [
+    "A pillar holds up a roof for a hundred years and does no work on the roof.",
+    "A bus stuck in mud: six people push and the bus stays put, so they do no work on the bus.",
+    "A book lying on a shelf is pressed up by the shelf with a steady force, and no work is done.",
+    "The moment the stuck bus starts to roll, the same push begins to do work."
+   ],
+   "perspectives": [],
+   "one_view": "This follows directly from the definition of work, and physicists do not dispute it.",
+   "art": "A child pushing a wall with a large force arrow and a distance marked '0 metres', and the sum 'big force × 0 = 0 joules'.",
+   "context": "This card shows the clearest case of effort with no work done."
+  },
+  {
+   "concept": "Holding a load still tires you, because work is being done inside your muscles",
+   "status": "defined",
+   "definition": "A muscle holding a load still does no work on the load. Inside the muscle, tiny fibres keep pulling, letting go and pulling again, which uses the energy of food and gives out heat.",
+   "description": "A table can hold a bottle for years and use nothing. Your arm tires in a minute. If no work is done on the bottle, why? Look closer. A muscle is made of very thin fibres. To keep a pull going, tiny parts inside each fibre grip, tug, let go and grip again, many times each second. Each tiny tug is a force moving something a very short way. So work is being done inside your arm, and it all ends as heat. The bottle gains nothing. A table's legs do not have to keep re-gripping. They simply stay as they are.",
+   "examples": [
+    "Hold a full bottle at arm's length for one minute. Your shoulder should begin to ache and feel warm.",
+    "Hang the same bottle from a hook on the wall. The hook holds it without using any energy.",
+    "A person standing guard in one spot all day does almost no work on anything outside the body, and is truly tired by evening."
+   ],
+   "perspectives": [],
+   "one_view": "That muscle fibres use energy to hold a steady pull is measured and agreed. The two statements, no work on the load and work inside the muscle, are both true at their own scale.",
+   "art": "An outstretched arm holding a bottle, with a zoom-in circle on the upper arm showing tiny fibres gripping and letting go, and small heat waves.",
+   "context": "This card explains why you get tired even when the science sum says zero work."
+  },
+  {
+   "concept": "Only the part of a force that points along the movement does work",
+   "status": "defined",
+   "definition": "Work is counted using the force in the direction of the movement. A force at right angles to the movement does no work.",
+   "description": "A porter at Chennai Central lifts a suitcase onto her head. Her upward push moves the case upward, so she does work on the case. Now she walks along the level platform. She is still pushing up on the case, to stop it falling. But the case is moving sideways, not up. The upward force and the sideways movement are at right angles. So, by the definition, that force does no work on the case. When she climbs the footbridge stairs, the case rises again, and she does work on the case once more.",
+   "examples": [
+    "Carrying a school bag along a level corridor: your shoulder pushes up, the bag moves forward, so that force does no work on the bag.",
+    "Carrying the same bag up the stairs: the bag rises, so work is done on the bag.",
+    "The Earth pulls the Moon towards itself, and the Moon moves across that pull. So the Earth's pull does almost no work on the Moon, and the Moon keeps going round."
+   ],
+   "perspectives": [
+    {
+     "who": "Physics textbooks",
+     "explanation": "Carrying a load at a steady speed along level ground does zero work on the load. This is correct for the load, and it is the answer school examinations expect."
+    },
+    {
+     "who": "Scientists who study how bodies move, such as Giovanni Cavagna in Milan",
+     "explanation": "Real walking is not perfectly level. At every step the body, and the load with it, rises a little and falls a little, and speeds up and slows down. So small amounts of work are done on the load at each step. The body also uses energy to keep muscles pulling. The textbook answer describes an ideal, smooth carry."
+    }
+   ],
+   "art": "A woman porter carrying a suitcase on her head along a platform, with an upward force arrow and a sideways movement arrow at right angles, then the same porter on stairs with both arrows partly upward.",
+   "context": "This card shows why the direction of the force matters when deciding whether work is done."
+  },
+  {
+   "concept": "A force that points against the movement takes energy away, as friction and brakes do",
+   "status": "defined",
+   "definition": "When a force acts against the direction in which a thing is moving, the force takes energy out of the movement. Friction is such a force, and the energy it takes becomes heat.",
+   "description": "Slide a book across the floor and let go. The book slows and stops. Friction, the rubbing force between the book and the floor, pushed backward while the book moved forward. A force against the movement takes energy away from the moving thing. Scientists call this negative work. The energy is not lost. It becomes heat in the book and the floor. Brakes use this on purpose. A cycle's brake blocks rub the wheel rim, take the energy of the moving cycle, and turn it to heat.",
+   "examples": [
+    "Rub your palms together hard twenty times. The work you do against friction heats your skin.",
+    "After a long downhill ride, a cycle's wheel rims near the brake blocks are hot. Do not touch them to check.",
+    "When you lower a bottle slowly from a table to the floor, your hand pushes up while the bottle moves down. Your hand takes energy out of the bottle's fall."
+   ],
+   "perspectives": [],
+   "one_view": "That friction turns the energy of movement into heat has been measured many times, and physicists agree on it.",
+   "art": "A book sliding on a floor with a forward movement arrow and a backward friction arrow, and small heat waves rising where book and floor touch.",
+   "context": "This card shows what happens when a force works against a movement."
+  },
+  {
+   "concept": "Work and energy are different: a thing has energy, and work is energy being handed over by a force",
+   "status": "defined",
+   "definition": "Energy is a quantity that a thing or a system has. Work is one way that energy passes from one thing to another: by a force moving something. Both are measured in joules.",
+   "description": "People often mix up work and energy, because both are counted in joules. They are not the same. Energy is something a thing has. A raised bottle has energy, and so do a rolling ball and a laddu. Work is not something a thing has. Work is something that happens. It is energy passing from one thing to another through a force that moves something. When you lift a bottle, energy from your body passes to the bottle. The amount passed is the work. Money gives a rough picture. Energy is like the money in your purse. Work is like a payment.",
+   "examples": [
+    "A stretched rubber band has energy. When the band flings a paper pellet, the band does work on the pellet.",
+    "A full overhead tank has energy because of its height. No work is being done while the water sits there.",
+    "A laddu has a great deal of energy. The laddu does no work on anything while it lies on a plate.",
+    "We say 'the bottle has 10 joules of energy', but never 'the bottle has 10 joules of work'."
+   ],
+   "perspectives": [
+    {
+     "who": "Many school textbooks",
+     "explanation": "Energy is defined as 'the ability to do work'. This is a useful first idea, because it ties the two words together and is easy to remember."
+    },
+    {
+     "who": "Physics teachers such as Robert Lehrman, who wrote on this in 1973",
+     "explanation": "The definition is not fully true. The air in a room has a great deal of heat energy, yet almost none of that energy can be made to do work. So some energy has no ability to do work. They prefer to say that energy is a quantity that stays the same in total, and that work is one way it moves."
+    }
+   ],
+   "art": "A purse marked 'energy: what a thing has' beside two hands passing coins marked 'work: energy handed over by a force'.",
+   "context": "This card tells work and energy apart, which the board asks for, and points out a weak spot in the usual definition."
+  },
+  {
+   "concept": "The work done on a thing shows up as energy the thing has gained",
+   "status": "defined",
+   "definition": "When work is done on a thing, the thing gains that much energy. The energy may be stored because of height or stretch, or may appear as movement or heat.",
+   "description": "Do 10 joules of work lifting a bottle onto a table, and the bottle now has 10 joules more energy than it had on the floor. That energy is stored because of the bottle's height. Knock the bottle off, and the energy comes back as movement on the way down. Do work pushing a cycle from rest, and the cycle gains energy of movement. Do work against friction, and the gain is heat. So work is how you put energy into a thing, and the thing's energy tells you how much work was put in.",
+   "examples": [
+    "Winding a toy car's spring is work done on the spring. The spring stores it and then drives the car.",
+    "Pulling a swing back and up is work done on the swing. Let go, and the swing turns the stored energy into movement.",
+    "A pump does work lifting water to a rooftop tank. Hours later the stored energy pushes water out of your tap."
+   ],
+   "perspectives": [],
+   "one_view": "That the work done on a thing equals the energy it gains has been tested in countless measurements and is agreed.",
+   "art": "Three small panels: a bottle raised to a table, a cycle pushed into motion, and two palms rubbed together, each marked with the kind of energy gained.",
+   "context": "This card joins work to energy: one is the handing over, the other is what has been gained."
+  },
+  {
+   "concept": "Energy can be counted exactly, but nobody can say what energy is",
+   "status": "idea",
+   "definition": "Energy is a number that scientists can calculate for any situation and that keeps the same total through every change. Science has no final account of what energy is.",
+   "description": "You can now count energy in joules, and follow it from a meal to a muscle to a lifted bottle. In every test ever made, the total before and the total after have matched. That is all science can say. Nobody has seen energy by itself, apart from a thing that has it. The physicist Richard Feynman told his students that physics does not know what energy is, and only knows how to calculate it. What do you think the joules are a count of?",
+   "examples": [
+    "A raised bottle and the same bottle on the floor look identical, yet one has 10 joules more.",
+    "The joule can count a lifted bottle, a hot cup of tea and a laddu, three things that seem to have nothing in common."
+   ],
+   "perspectives": [
+    {
+     "who": "Richard Feynman, in his Lectures on Physics, given in the early 1960s",
+     "explanation": "Energy is a number we can calculate, and it never changes in total. It is not a description of a mechanism or of anything concrete. We have no knowledge of what energy is."
+    },
+    {
+     "who": "The Samkhya school of Indian philosophy",
+     "explanation": "This old school teaches that the world's material nature, called prakriti, is always active, and that all doing belongs to nature and not to the self who watches. It is a teaching about who acts, not a physics of joules. It asks a question physics leaves alone: what is it that does the work?"
+    }
+   ],
+   "art": "Two identical bottles, one on the floor and one on a table, with '+10 joules' beside the raised one and a question mark over both.",
+   "context": "This card says honestly where the science of energy stops."
+  },
+  {
+   "concept": "A machine never reduces the work: it lets you use a smaller force over a longer distance",
+   "status": "defined",
+   "definition": "A simple machine, such as a ramp, a lever or a set of pulleys, changes the size or direction of a force. The work needed stays the same or becomes a little more, because the smaller force must move through a longer distance.",
+   "description": "Lifting a 50-kilogram drum straight up onto a lorry one metre high needs a force of 500 newtons. That is 500 joules of work. Roll the drum up a plank 4 metres long, and the push needed is only about 125 newtons. But you push for 4 metres. 125 × 4 is still 500 joules. The ramp made the job easier, and did not make the work less. Friction on the plank adds a little more. Every simple machine makes this trade. You gain in force and pay in distance.",
+   "examples": [
+    "A ghat road up to Ooty or Munnar winds in hairpin bends. The long gentle road lets an engine climb with a smaller force.",
+    "A single pulley over a well changes the direction of the pull. Pulling down is easier for a body than pulling up, and the work is the same.",
+    "A long spanner turns a tight nut with a small force, and your hand moves in a big circle.",
+    "A wheelchair ramp is a machine: a long slope in place of a high step."
+   ],
+   "perspectives": [
+    {
+     "who": "Archimedes of Syracuse, about the 3rd century BCE",
+     "explanation": "He worked out the rule of the lever: a small weight far from the turning point balances a large weight near it. He is said to have claimed that with a place to stand and a long enough lever he could move the Earth."
+    },
+    {
+     "who": "Farmers of Tamil Nadu and Andhra Pradesh who used the yetram",
+     "explanation": "The yetram is a long pole pivoted on a post, with a bucket at one end and a weight or a walking person at the other. For many centuries it lifted well water to the fields. The users knew the trade by practice: a long, easy movement at one end gives a short, strong lift at the other."
+    }
+   ],
+   "art": "A drum being rolled up a long plank onto a lorry, with '125 newtons × 4 metres' on the plank and '500 newtons × 1 metre' on a dotted straight-up arrow.",
+   "context": "This card explains what machines really do for us, with a sum that shows the work unchanged."
+  },
+  {
+   "concept": "Power is how fast work is done, and is measured in watts",
+   "status": "defined",
+   "definition": "Power is the work done, or the energy passed on, in each second. Power = work ÷ time. One watt is one joule each second.",
+   "description": "Two children each carry a 5-kilogram bag of rice up one floor. Each does the same work, about 150 joules. One takes 5 seconds and the other takes 15. The work is equal, but something differs. The first child did the work three times as fast. How fast work is done is called power. To find it, divide the work by the time taken. The unit is the watt, which is one joule each second. The first child's power on the bag was 150 ÷ 5 = 30 watts. The second child's was 150 ÷ 15 = 10 watts.",
+   "examples": [
+    "In the Bottle Lift Power Test, twenty lifts of a one-kilogram bottle through one metre are 200 joules of work, done slowly or quickly. Only the watts change.",
+    "A small pump and a large pump can both fill the same tank. The large pump has more power, so it finishes sooner.",
+    "A tortoise and a hare of the same weight who climb the same hill do the same work. The hare has more power."
+   ],
+   "perspectives": [],
+   "one_view": "This is the agreed definition of power in physics, and the watt is the agreed international unit.",
+   "art": "Two children on a staircase with equal bags, one near the top with a timer showing 5 seconds and one lower with a timer showing 15 seconds.",
+   "context": "This card adds time to the picture: the same work can be done fast or slowly."
+  },
+  {
+   "concept": "You can work out your own power from a flight of stairs",
+   "status": "defined",
+   "definition": "A person's power while climbing is their weight in newtons, multiplied by the height climbed in metres, divided by the time in seconds.",
+   "description": "A child with a mass of 30 kilograms weighs about 300 newtons. One floor of stairs is about 3 metres high. Climbing it lifts the child's own body, so the work is 300 × 3 = 900 joules. If the walk up takes 9 seconds, the power is 900 ÷ 9 = 100 watts. If a brisk climb takes 6 seconds, the power is 150 watts. A person can keep up about 75 to 100 watts of useful power for a long time. For a few seconds, a strong sprinter or cyclist can give more than 1,000 watts, and then must slow down.",
+   "examples": [
+    "100 watts is about the power of an old-style filament bulb, and about eleven 9-watt LED bulbs.",
+    "A trained racing cyclist can hold a few hundred watts for an hour. Most people cannot hold that for a minute.",
+    "In 1979 the cyclist Bryan Allen pedalled a very light aircraft, the Gossamer Albatross, across the English Channel, on the power of his legs alone."
+   ],
+   "perspectives": [],
+   "one_view": "Human power has been measured on stairs, cycles and treadmills for over a hundred years, and the ranges are agreed.",
+   "art": "A child walking up a flight of stairs with a height arrow marked 3 metres, a weight arrow marked 300 newtons and a timer.",
+   "context": "This card lets you put a number on your own power."
+  },
+  {
+   "concept": "Horsepower: an older unit of power that came from selling steam engines",
+   "status": "defined",
+   "definition": "One horsepower is a unit of power equal to about 746 watts. The Scottish engineer James Watt set it in the late 1700s to compare his steam engines with the horses they replaced.",
+   "description": "In the late 1700s, mills and mines used horses walking in circles to turn their machines. James Watt wanted to sell steam engines to the owners. They asked how many horses one engine could replace. So Watt worked out how fast a strong mill horse does work over a full shift, and called that rate one horsepower. It equals about 746 watts. The unit of power, the watt, was later named after him. In India, water pumps and motors are still sold by horsepower. A half-horsepower pump has a power of about 373 watts.",
+   "examples": [
+    "A half-horsepower pump, working perfectly, would lift 1,000 litres to a tank 9 metres up in about 4 minutes. A real pump takes longer, because some energy becomes heat and sound.",
+    "A small scooter engine gives about 7 or 8 horsepower.",
+    "A person working steadily gives about one-tenth of a horsepower."
+   ],
+   "perspectives": [
+    {
+     "who": "James Watt, in the 1780s",
+     "explanation": "One horsepower is what a good horse can keep up hour after hour. It was a fair number for mill owners planning a day's work."
+    },
+    {
+     "who": "Biologists who have measured horses at full effort, such as R. D. Stevenson and Richard Wassersug in 1993",
+     "explanation": "A horse straining for a few seconds can give far more than one horsepower, by their estimate close to fifteen. So one horsepower is a horse's steady pace, not a horse's best."
+    }
+   ],
+   "art": "A horse walking in a circle turning a mill shaft, beside a small steam engine and a modern water pump marked '0.5 HP'.",
+   "context": "This card explains the unit printed on pumps and engines, and where it came from."
+  },
+  {
+   "concept": "The watts on an appliance tell you how fast it uses energy",
+   "status": "defined",
+   "definition": "The watt rating printed on an electrical appliance is the electrical energy the appliance takes in each second while it runs.",
+   "description": "Look at the box of an LED bulb, or the label plate on a fan or a mixer. You will find a number followed by W, for watts. A 9-watt LED bulb takes in 9 joules of electrical energy each second. An ordinary ceiling fan takes about 75 watts. A mixer takes about 500 to 750 watts, an electric iron about 1,000, and a water-heating geyser about 2,000. The number tells you the rate, and not the total. A geyser left on for ten minutes can use less energy than a fan left on all night. Read labels with your eyes only, and never touch plugs, sockets or wires.",
+   "examples": [
+    "A 9-watt LED bulb gives about as much light as an old 60-watt filament bulb.",
+    "A newer kind of ceiling fan, sold as BLDC, moves the same air on about 30 watts.",
+    "A phone charger is marked in watts too, often between 10 and 30.",
+    "In India, the Bureau of Energy Efficiency puts a star label on fridges, fans and air conditioners. More stars mean less energy for the same job."
+   ],
+   "perspectives": [],
+   "one_view": "Watt ratings are measured to agreed standards and printed by law on appliances.",
+   "art": "A row of household things with watt tags: an LED bulb 9 W, a ceiling fan 75 W, a mixer 750 W, an iron 1,000 W and a geyser 2,000 W, with a star label beside the fan.",
+   "context": "This card connects power to the numbers printed on things at home."
+  },
+  {
+   "concept": "Energy used is power multiplied by time, and one unit on the bill is one kilowatt-hour",
+   "status": "defined",
+   "definition": "Energy used = power × time. A kilowatt-hour is the energy used by 1,000 watts running for one hour. It equals 3,600,000 joules, and is the 'unit' on an Indian electricity bill.",
+   "description": "The watts say how fast energy is used. To find how much was used, multiply by the time. The joule is too small for a household, so the bill uses a bigger measure. A kilowatt is 1,000 watts. Run 1,000 watts for one hour, and you have used one kilowatt-hour. This is the 'unit' on the electricity bill. One unit is 3,600,000 joules. A 2,000-watt geyser uses one unit in half an hour. A 9-watt LED bulb takes about 111 hours to use one unit. You would have to lift a one-kilogram bottle through one metre 3,60,000 times to do one unit of work.",
+   "examples": [
+    "A 75-watt fan running 10 hours uses 750 watt-hours, which is three-quarters of a unit.",
+    "A 30-watt fan running the same 10 hours uses 300 watt-hours, under a third of a unit.",
+    "The meter outside a home counts kilowatt-hours, not watts."
+   ],
+   "perspectives": [],
+   "one_view": "The kilowatt-hour is a defined unit, and the sums are arithmetic.",
+   "art": "An electricity bill with the word 'units' circled, an arrow to '1 unit = 1,000 watts for 1 hour', and a geyser with a half-hour clock beside an LED bulb with a 111-hour clock.",
+   "context": "This card shows how watts and hours together make the units a family pays for."
+  },
+  {
+   "concept": "No machine turns all the energy it takes in into the work we want",
+   "status": "defined",
+   "definition": "The efficiency of a machine is the share of the energy taken in that comes out as the useful work or the useful energy wanted. It is always less than the whole, because some energy becomes heat, sound or other forms that are not wanted.",
+   "description": "A ceiling fan takes in electrical energy to move air. Feel the centre of a fan that has just been switched off, with a grown-up's help, and you may find it warm. Some of the energy became heat in the motor, and some became the hum you hear. The share that does the wanted job is called the efficiency. An old filament bulb turned less than a tenth of its energy into light. An LED bulb turns several times more into light, which is why 9 watts can do the job of 60. Your own muscles turn about a quarter of the food energy they use into work.",
+   "examples": [
+    "A petrol engine turns only about a quarter to a third of the fuel's energy into movement. The rest leaves as heat.",
+    "A good electric motor turns more than eight-tenths of its electrical energy into movement.",
+    "A cycle with a clean, oiled chain passes nearly all the work of the legs to the wheel."
+   ],
+   "perspectives": [],
+   "one_view": "Efficiencies are measured in laboratories to agreed standards, and none has ever been found to reach the whole.",
+   "art": "A bar for a filament bulb with a thin slice marked 'light' and a wide slice marked 'heat', beside a bar for an LED bulb with a much larger 'light' slice.",
+   "context": "This card explains why two machines with the same watts can do different amounts of useful work."
+  },
+  {
+   "concept": "Nobody has ever built a machine that gives out more work than the energy put in",
+   "status": "defined",
+   "definition": "A perpetual motion machine is an imagined machine that would keep doing work for ever with no energy supplied. Every design ever tested has failed, and the law that energy keeps the same total says none can work.",
+   "description": "For about a thousand years people have tried to build a machine that runs for ever and gives work for nothing. One of the oldest written designs is from India. About 1150 CE, the mathematician Bhaskara the Second described a wheel with curved spokes half filled with mercury, a heavy liquid metal. He thought the shifting mercury would keep one side heavier, so the wheel would turn by itself. It does not. The heavy side is always balanced by more spokes on the other side. In 1775 the Academy of Sciences in Paris announced that it would stop examining such machines. Not one has ever worked.",
+   "examples": [
+    "A toy 'drinking bird' that dips for hours is not perpetual motion. It takes heat from the air of the room.",
+    "A swinging pendulum slows and stops, because friction and air turn its energy to heat.",
+    "Videos of wheels that turn for ever have, where checked, had a hidden motor or cell."
+   ],
+   "perspectives": [
+    {
+     "who": "Bhaskara the Second, and later inventors in the Arab world and in Europe, from about 1150 CE to the 1700s",
+     "explanation": "A cleverly unbalanced wheel should fall for ever towards its heavy side. This seemed reasonable when nobody yet had the idea that energy keeps a fixed total."
+    },
+    {
+     "who": "Physicists since the mid-1800s, following Julius Robert Mayer, James Joule and Hermann von Helmholtz",
+     "explanation": "Energy is never made from nothing and never vanishes. A machine can only pass on what it receives, less what turns to heat. This rule has passed every test, though it rests on testing and cannot be proved for all time."
+    }
+   ],
+   "art": "An old drawing-style wheel with curved spokes half full of silvery liquid, more spokes crowded on one side, and a small 'does not turn' note.",
+   "context": "This card shows that the work you get out can never be more than the energy you put in, with an early Indian attempt to beat the rule."
+  },
+  {
+   "concept": "All of a piece of work can become heat, but heat can only partly be turned back into work",
+   "status": "defined",
+   "definition": "Work can be turned completely into heat, for example by friction. An engine that turns heat into work must always pass some of the heat on, unused, to something cooler.",
+   "description": "Rub your palms, and all of that work becomes heat. Going the other way is harder. A steam engine or a car engine takes heat from burning fuel and turns some of it into work. It can never turn all of it. Some heat must always flow out to cooler surroundings, through the exhaust and the radiator. In 1824 a young French engineer, Sadi Carnot, worked out that this is not a fault of poor design. It is a limit set by nature. So work and heat are two ways for energy to move, and they are not equal partners.",
+   "examples": [
+    "In 1798 Count Rumford, boring cannon barrels in Munich, found that the work of drilling kept making heat for as long as the drilling went on.",
+    "In the 1840s James Joule in England let falling weights turn paddles in water. The work of the weights heated the water by an amount he could predict.",
+    "A power station that burns coal turns only about a third of the heat into electricity. The rest leaves through cooling towers."
+   ],
+   "perspectives": [],
+   "one_view": "This limit has been tested on every kind of heat engine since the 1820s and is agreed by physicists.",
+   "art": "On the left, palms rubbing with an arrow 'work → all heat'. On the right, an engine with a wide arrow of heat going in, a narrow arrow of work coming out and a second arrow of waste heat leaving.",
+   "context": "This card shows a one-way street in nature that links work, heat and every engine."
+  },
+  {
+   "concept": "Twice the speed means four times the energy, so four times the work to stop",
+   "status": "defined",
+   "definition": "The energy of a moving thing depends on its mass and on its speed multiplied by itself. Doubling the speed makes the energy four times as large.",
+   "description": "How much energy does a moving thing have? For years, thinkers argued. Around 1720 a Dutch teacher, Willem 's Gravesande, dropped brass balls into soft clay. A ball that hit at twice the speed did not sink twice as deep. It sank about four times as deep. In 1740 the French scientist Émilie du Châtelet used his results to settle the argument. The energy of movement goes up with the speed multiplied by itself. This matters on the road. A bus at 60 kilometres per hour has four times the energy of the same bus at 30. The brakes must do four times the work to stop it.",
+   "examples": [
+    "A cycle going twice as fast needs about four times the distance to stop with the same braking force.",
+    "A cricket ball bowled at 140 kilometres per hour has nearly twice the energy of one bowled at 100.",
+    "This is one reason speed limits are low near schools and markets."
+   ],
+   "perspectives": [
+    {
+     "who": "René Descartes and the followers of Isaac Newton, in the 1600s and early 1700s",
+     "explanation": "The 'amount of motion' in a moving thing is its mass multiplied by its speed. Double the speed, and you have double the motion. This quantity, now called momentum, is real and is still used."
+    },
+    {
+     "who": "Gottfried Leibniz in the 1680s, and Émilie du Châtelet in her book of 1740",
+     "explanation": "What a moving thing can do, such as denting clay or rising against gravity, grows with the mass multiplied by the speed twice over. The clay tests showed it. Both quantities exist. They answer different questions, and du Châtelet made clear which one measures what we now call energy."
+    }
+   ],
+   "art": "Two brass balls falling into a tray of clay from different heights, one leaving a shallow dent and the faster one a dent four times as deep.",
+   "context": "This card shows how the energy of movement grows with speed, and credits the woman who settled a long debate."
+  },
+  {
+   "concept": "Living beings do work with muscles, hearts and wings, at very different powers",
+   "status": "defined",
+   "definition": "Animals do mechanical work when their muscles move their bodies or other things. The power ranges from a tiny part of a watt in an ant to thousands of watts in a large animal at full effort.",
+   "description": "Work and power are not only about machines. Your heart is a pump. At rest, your heart does roughly one joule of work with each beat, pushing blood round the body. That is a power of about one watt, kept up day and night for a whole life. An ant carrying a grain of sugar up a wall does work on the grain. A bar-headed goose flying over the Himalayas does work on the air with every wingbeat. Each animal's body sets the power they can give, and for how long.",
+   "examples": [
+    "Leafcutter and weaver ants carry loads several times their own weight. Being small helps, because a small body weighs very little compared with the strength of its muscles.",
+    "An elephant lifting a 200-kilogram log one metre does about 2,000 joules of work on the log.",
+    "A person's whole body at rest uses about 80 to 100 watts. Nearly all of it leaves as heat and very little as work on other things."
+   ],
+   "perspectives": [],
+   "one_view": "The work and power of hearts, muscles and wings have been measured directly, and the figures are agreed within a range.",
+   "art": "A child's chest with the heart drawn as a small pump marked 'about 1 watt', an ant carrying a sugar grain up a wall and a goose flying over a snow peak.",
+   "context": "This card shows that the same sums for work and power apply to living bodies."
+  },
+  {
+   "concept": "The science word 'work' leaves out most of what people mean by work",
+   "status": "idea",
+   "definition": "The physics definition of work counts only energy passed on by a force that moves something. Thinking, caring, teaching, planning and waiting are work in everyday life, and are not counted by that definition.",
+   "description": "Your brain uses about 20 watts while you solve a sum. It moves nothing, so by the physics meaning it does no work on anything. A person who watches a sick child all night lifts very little. A cook who decides what forty people will eat does the hardest part while standing still. Physics chose a narrow meaning on purpose, because a narrow thing can be measured. That choice says nothing about what is valuable. So which kinds of work should be counted, and who decides? This is a real question, and people answer it differently.",
+   "examples": [
+    "A chess player sitting for five hours can be worn out, though the pieces moved weigh a few grams.",
+    "Remembering which child needs what, and when, is work that leaves no joules behind.",
+    "A security guard, a lifeguard and a night nurse are paid to be ready, not to move things."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists and engineers",
+     "explanation": "The narrow definition is what makes it possible to compare a pump, a horse and a person fairly, and to design machines. It was never meant to measure effort or worth."
+    },
+    {
+     "who": "India's National Statistical Office, in its Time Use Survey of 2019",
+     "explanation": "The survey asked people across India how they spent each part of a day. It found that women spend far more hours than men on cooking, cleaning and caring for family members, none of it paid. Many economists argue that this work should be counted when a country measures what its people produce."
+    },
+    {
+     "who": "The Bhagavad Gita, in its teaching on action",
+     "explanation": "Krishna teaches Arjuna that a person has a right to the doing of a task and not to its results, and that the wise can see action in what looks like stillness and stillness in what looks like action. Here the measure of work is the spirit in which it is done."
+    }
+   ],
+   "art": "A woman sitting still beside a sleeping child at night, a girl bent over a chessboard and a pump lifting water, with a joule meter that reads only on the pump.",
+   "context": "This card says plainly what the physics word does not measure, and gives three views on what should count."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A fixed amount of work always gives the same amount of heat.",
+   "evidence": "In the 1840s James Joule let falling weights turn a paddle wheel inside a closed tub of water, and measured the small rise in temperature. However he did the work, about 4.2 joules were needed to heat one gram of water by one degree Celsius. Others have repeated this many times."
+  },
+  {
+   "text": "Women in parts of East Africa carry loads on their heads more cheaply, in energy, than science had expected.",
+   "evidence": "In 1986 Geoffrey Maloiy, Norman Heglund and colleagues measured the oxygen used by women of the Luo and Kikuyu peoples of Kenya while they walked with loads on their heads. The women could carry up to about a fifth of their body weight with no measurable rise in energy use. Untrained people used more energy with any load."
+  },
+  {
+   "text": "A person's leg power is enough to fly a specially built aircraft.",
+   "evidence": "In 1979 Bryan Allen pedalled the Gossamer Albatross, designed by Paul MacCready's team, across the English Channel. The aircraft weighed less than the pilot, and he had to keep up roughly 250 to 300 watts for nearly three hours."
+  },
+  {
+   "text": "Storing or wiping out information has an energy cost, however small.",
+   "evidence": "In 1961 the physicist Rolf Landauer worked out a lowest possible amount of heat that must be given off when one bit of information is erased. In 2012 a team led by Eric Lutz and Sergio Ciliberto measured this tiny amount with a single glass bead held in a beam of light."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Energy should be defined as the ability to do work.",
+   "who": "Most school textbooks, following nineteenth-century engineers such as William Rankine",
+   "for": "The definition is short, ties energy to something a child can picture, and works well for raised weights, springs and moving things.",
+   "against": "Robert Lehrman in 1973, and many physics teachers since, point out that heat energy spread evenly through a room cannot be made to do work. They argue that the definition teaches something false, and that it is more honest to say energy is a quantity whose total never changes.",
+   "status": "debated",
+   "context": "Teachers of physics still disagree about the best first definition of energy. The lesson gives the textbook line and its weak spot."
+  },
+  {
+   "claim": "People who carry head loads from childhood use a special way of walking that saves energy.",
+   "who": "Norman Heglund, Giovanni Cavagna and colleagues, in 1995",
+   "for": "Their measurements suggested that the trained women passed energy between the rise and fall of the body and its forward movement, like a swinging pendulum, more completely than other walkers. That would explain the low cost found in 1986.",
+   "against": "Later studies of porters in Nepal and of other head-load carriers did not find the same pendulum saving. Some researchers think the saving comes from slow, steady pacing and frequent rests, or that the first measurements were on too few people.",
+   "status": "debated",
+   "context": "Scientists agree that some carriers are very economical. They do not agree on how the body does it."
+  },
+  {
+   "claim": "A machine can be built that gives out more energy than it takes in.",
+   "who": "Inventors from about 1150 CE to today, including many sellers of 'free energy' devices",
+   "for": "The designs often look convincing, and a wheel can spin for a long time on good bearings.",
+   "against": "Every machine tested has stopped, or has been found to have a hidden supply. The rule that energy keeps the same total has passed every test for more than 150 years. Patent offices in several countries refuse such claims unless a working model is shown.",
+   "status": "rejected",
+   "context": "This claim is still made in advertisements and videos. It is here so that a child knows how it has been tested and why scientists reject it."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A table holds a heavy bag for ten years, and you hold it for ten minutes. Physics says neither does work on the bag. What is your body paying for that the table is not?",
+   "kind": "deep",
+   "hint": "Look at what is happening inside each of them while they hold."
+  },
+  {
+   "q": "A ramp makes a lift easier, but the work is the same or more. So what exactly does 'easier' mean?",
+   "kind": "deep",
+   "hint": "List what changes when you use the ramp and what stays the same. Then ask what a body finds hard."
+  },
+  {
+   "q": "Should what a person is paid depend on the joules of work they do? If not, what should it depend on?",
+   "kind": "big",
+   "hint": "Compare a porter, a nurse on night duty, a teacher and a pump. Try out one rule on all four."
+  },
+  {
+   "q": "You do 10 joules of work lifting a bottle. Afterwards, where is the work?",
+   "kind": "deep",
+   "hint": "Ask what is different about the bottle now, and how you could get the 10 joules back."
+  },
+  {
+   "q": "Is thinking work?",
+   "kind": "deep",
+   "hint": "Your brain uses about 20 watts and moves nothing. Decide what you would need to measure, and what you would call the result."
+  },
+  {
+   "q": "A faster machine needs more power. Is doing things faster always better, and what do we pay for speed?",
+   "kind": "big",
+   "hint": "Think about a bus at twice the speed, a geyser against a solar heater, and a meal cooked in a hurry."
+  },
+  {
+   "q": "All work can turn into heat, but heat cannot all turn back into work. What does this one-way rule tell us about the difference between past and future?",
+   "kind": "deep",
+   "hint": "Think of things you have never seen run backwards, such as a book that speeds up by cooling the floor."
+  },
+  {
+   "q": "Every perpetual motion machine has failed for about a thousand years. Why do people keep trying, and what makes an idea hard to give up?",
+   "kind": "big",
+   "hint": "Think of what the inventors hoped for, and of what would count as proof for them."
+  },
+  {
+   "q": "The joule counts a lifted bottle, a hot cup of tea and a laddu. What makes it fair to count such different things with one unit?",
+   "kind": "deep",
+   "hint": "Ask what can be turned into what, and whether anything is lost on the way."
+  }
+ ],
+ "story": {
+  "title": "Who Did the Most Work at the Wedding?",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a village near Karaikudi in Tamil Nadu. The people and the numbers are imagined, but each sum follows the real rule that work is force multiplied by distance. The energy of a laddu is given as about six lakh joules, which is about 150 kilocalories, a fair figure for one sweet.",
+  "text": [
+   "The day before her cousin's wedding, the old house near Karaikudi was full of people working. Valliammai, who was ten, had a new notebook and nothing to do. So she decided to find out who was doing the most work.",
+   "She had learnt the rule that month. Work is the force multiplied by the distance moved. A kilogram weighs about ten newtons.",
+   "Her cousin Senthil, who was twelve, was carrying water up to the kitchen on the first floor. Each pot held ten litres. She counted the steps and measured one with her hand span. 'Three metres up,' she wrote. 'Ten kilograms is a hundred newtons. A hundred times three. Three hundred joules a trip.' Senthil made twenty trips. 'Six thousand joules.'",
+   "In the courtyard, Murugan the cook was stirring payasam in a vessel as wide as a cart wheel. Valliammai pushed the long ladle once herself. It was like stirring wet sand. She guessed twenty newtons, once round, about a metre. Twenty joules a stir. He stirred for an hour. 'About sixty thousand joules,' she wrote, and looked at him with new respect.",
+   "At the gate, her uncle Chidambaram was holding up one end of the heavy pandal pole while two people tied the other. He held it for forty minutes. His arms shook. Sweat ran off his chin.",
+   "Valliammai did the sum twice. 'Force, plenty. Distance, zero.' She wrote: 'Chidambaram mama: 0 joules.'",
+   "On the swing in the hall sat Meenakshi aachi, who was eighty. She had not left the swing since morning. But every person who came in went to her first. How much rice? Which lamp? Who will fetch the flower seller? She answered each one, and the house ran. Valliammai wrote: '0 joules.'",
+   "Behind the house the electric pump hummed for five minutes, and filled the roof tank. 'A thousand litres, nine metres up. Ninety thousand joules.'",
+   "At lunch she read out her list. 'First, the pump. Second, Murugan anna. Third, Senthil. Last, mama and aachi, with nothing.'",
+   "Nobody clapped. Her uncle held up his arms, which were still trembling. 'Nothing? Come and tell that to my shoulders.'",
+   "Her aunt Alamelu was an engineer who looked after the pumps of a whole town. She took the notebook and read it carefully. 'Your sums are right,' she said. 'Every one. Now tell me what you measured.'",
+   "'Work.'",
+   "'You measured energy handed to a thing by a force that moved it. The pole got none, because the pole went nowhere. That is true. But look inside your uncle's arms. Tiny fibres were pulling and slipping and pulling again, the whole forty minutes. They did plenty of work on each other. All of it became heat. Feel his shoulder.' Valliammai felt. It was hot.",
+   "'So the pole got zero and mama spent a lot.'",
+   "'Yes. Your notebook asks only what the pole got. It is a fine question for choosing a pump. I use it every day. It cannot see what a body spends, and it cannot see your aachi at all.'",
+   "'Then it is a bad rule,' said Senthil.",
+   "'It is a narrow rule,' said Alamelu. 'A narrow rule can be measured. With it I can tell you that pump did in five minutes what would take Senthil three hundred trips. Could I tell you that with a wide word like effort?'",
+   "Murugan put a laddu on Valliammai's leaf. Alamelu smiled. 'One more sum. That laddu holds about six lakh joules.'",
+   "Valliammai looked at her list. The pump, the payasam and the water pots together came to less than two lakh. 'One laddu is more than everything on my page.'",
+   "'Bodies are costly,' said Alamelu. 'Of every four joules of food your muscles use, about one becomes work. The rest becomes heat. And most of what you eat is spent on staying alive, not on lifting.'",
+   "Valliammai ate the laddu slowly. Then she turned to a clean page and ruled two columns. Over one she wrote 'What the thing got'. Over the other she wrote 'What it cost the doer'. She looked across at the swing, where her great-grandmother was telling someone where the brass lamps were kept.",
+   "She did not yet know what to call the third column."
+  ],
+  "epiphany": "The science meaning of work asks one narrow question: how much energy did a force hand over to the thing it moved? It answers that exactly, and it stays silent on what the doing cost and on work that moves nothing at all.",
+  "ask": [
+   "Valliammai's sums were all correct, yet people were unhappy with her list. What was the list leaving out?",
+   "Alamelu called the rule narrow, and Senthil called it bad. Who do you agree with, and why?",
+   "What would you name the third column, and how would you fill it in for Meenakshi aachi?"
+  ],
+  "art": [
+   "A courtyard of an old Chettinad house with a cook stirring a very wide vessel, a boy carrying a water pot up stairs and a girl writing in a notebook.",
+   "A man holding up one end of a heavy wooden pole, arms trembling, while a girl beside him writes '0 joules'.",
+   "A girl at a banana-leaf lunch looking at a laddu, with her notebook open at a page ruled into columns, and an old woman on a swing behind her."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For centuries, heat was thought to be an invisible fluid, called caloric, that flowed out of hot things. Work was a separate matter. The idea was believable, because heat does seem to pour from a hot cup into a hand. In 1798 Count Rumford was in charge of boring cannon in Munich. The drilling made heat for as long as the horses turned the drill. A fluid stored in the metal should have run out. He argued that the work itself was becoming heat. In 1829 the French engineer Gaspard-Gustave de Coriolis gave the name 'work' to force multiplied by distance. In the 1840s the German doctor Julius Robert Mayer and the English brewer's son James Joule each showed that a fixed amount of work always gives the same amount of heat. Earlier, in 1740, Émilie du Châtelet had shown from Willem 's Gravesande's clay tests how the energy of movement grows with speed. Together these findings gave one idea: work, heat and movement are forms of one quantity, energy, whose total does not change.",
+  "who": "Émilie du Châtelet, Willem 's Gravesande, James Watt, Count Rumford (Benjamin Thompson), Gaspard-Gustave de Coriolis, Sadi Carnot, Julius Robert Mayer, James Joule",
+  "when": "About 1720 to 1850",
+  "wrong_idea": "Heat is a weightless fluid called caloric, and has nothing to do with work. It was believable because heat does seem to flow from hot things to cold ones, like water running downhill."
+ },
+ "roots": {
+  "context": "You have measured work in joules and your own power in watts. Now we ask what the gap between doing and tiring tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "You held a bottle still at arm's length, and your arm ached and grew hot. The bottle gained no energy at all. A hook on the wall could hold the same bottle for years and use nothing. Inside your arm, tiny fibres kept pulling and letting go, and that energy became heat. So how hard a thing feels and how much work is done are two separate facts.",
+   "habit": "We say 'I worked hard' and take the tiredness as the measure of what was done. That habit puts the doer at the centre and treats effort and result as one thing. The bottle test pulls them apart: a great effort can hand over nothing, and a pump can hand over a great deal without tiring.",
+   "evidence": "In the holding part of the Bottle Lift Power Test, the bottle did not rise, so force multiplied by distance gave zero joules. The arm still tired and felt hot. In the lifting part, a slow lift and a fast lift gave the bottle the same 10 joules each time."
+  },
+  "three": {
+   "who_am_i": "When you say 'I did it', the sums show many doers. The food gave the energy, your muscle fibres did tiny works on one another, and gravity and the floor took part. Knowing this, you can ask more carefully which part of the doing was you.",
+   "what_is_life": "A hook holds a bottle by staying as it is. A living arm holds it by acting again and again, every moment. A living being has to keep spending energy just to stay the same. Stillness in a living body is always a kind of doing.",
+   "what_is_this_world": "Every piece of work is energy passing from one thing to another, with the total unchanged. Nothing in the world does work alone, because there is always a giver and a receiver. The world is one account, and each thing in it is a place where energy is passing through."
+  },
+  "thread": "The work sum never has only one thing in it. There is always a thing that pushes and a thing that moves, and what one loses the other gains. Follow any lift backwards and you pass through a muscle, a meal, a plant and the Sun, with the same joules handed along. No link in that chain made the energy or owns it. Consciousness is the ground from which the pusher, the pushed and the joules between them all arise, and the unbroken account is one sign that they belong together. Many physicists accept the account and stop before this last step. Their view is given below.",
+  "teachings": [
+   {
+    "source": "The Bhagavad Gita, in Krishna's teaching to Arjuna on action",
+    "teaching": "Krishna says that the wise person sees inaction in action, and action in inaction. He also teaches that all actions are carried out by the qualities of nature, while a person misled by the sense of 'I' thinks, 'I am the doer'.",
+    "link": "The bottle held still looks like inaction, and inside the arm there is ceaseless action. That is a small physical picture of the first line. The Gita is speaking of the self and of freedom, which is far more than muscle fibres. The lesson only shows that 'who is doing?' is a real question even in a simple lift."
+   },
+   {
+    "source": "The Tao Te Ching, the Chinese classic linked to Laozi",
+    "teaching": "The text teaches wu wei, which means acting without forcing. It says that the Way never strives, and yet nothing is left undone. Water is its favourite example: soft, yielding, and able to wear away rock.",
+    "link": "A ramp, a lever and a ghat road get a heavy job done with a small force over a long path. The work is not less. The forcing is less. The teaching is about how to live, and the machine is only a small picture of it."
+   },
+   {
+    "source": "Thiruvalluvar, in the Tirukkural, in the chapter on steady effort",
+    "teaching": "The poet says that even where fortune does not help, effort gives the reward that the body's labour has earned.",
+    "link": "Here effort itself is honoured, whatever the result. The physics of this lesson separates effort from work done. The Kural reminds us that the separated part, the trying, has a worth of its own that joules do not count."
+   }
+  ],
+  "science": [
+   {
+    "text": "In every measured change, the work done on a thing equals the energy that thing gains, and the total energy of everything involved stays the same.",
+    "status": "settled"
+   },
+   {
+    "text": "What energy is, apart from the number we calculate, is not known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Most working physicists and engineers, and the physicalist view in philosophy",
+   "view": "Work and energy are bookkeeping quantities that let us predict what machines and bodies will do. That energy passes between things tells us how nature behaves, and nothing about selves, doers or oneness. On this view, 'who is the doer?' is a question about words and brains. It is not a question that the physics of work can raise or answer."
+  },
+  "practice": {
+   "title": "Hold and let go",
+   "mins": 3,
+   "say": "Sit with your back straight. Lift one arm straight out to the side and hold it still. Breathe slowly. Notice what your shoulder is doing to keep the arm there. Count ten slow breaths. Now lower the arm onto your lap and let it rest completely. Notice the difference between holding and resting. Sit for five more breaths and ask yourself quietly: when I was holding, who was doing the work?",
+   "kid": "Hold one arm straight out and keep still for ten slow breaths. Feel your shoulder working. Now rest the arm on your lap. Feel the change. Ask yourself: who was doing the work?"
+  },
+  "ask": [
+   "When your arm held the bottle still, was 'nothing happening' true or false?",
+   "If the food, the muscle fibres and gravity all took part in a lift, what do you mean when you say 'I lifted it'?",
+   "Can you think of something that took great effort and changed nothing, and something that took no effort and changed a lot?"
+  ],
+  "art": "A child sitting with one arm held straight out, a small glow at the shoulder, and a faint line of joules running back from the arm to a plate of food, a paddy plant and the Sun."
+ },
+ "open_questions": [
+  {
+   "q": "What is energy, apart from a number that never changes in total?",
+   "why_open": "Physics can calculate energy for any situation and has never found the total to change. It has no agreed account of what the number is a measure of."
+  },
+  {
+   "q": "Why can heat only partly be turned into work?",
+   "why_open": "The rule itself is well tested. Physicists explain it by saying that spread-out energy is far more likely than gathered energy. Why the universe began in such a gathered, orderly state that this one-way flow is possible is not known."
+  },
+  {
+   "q": "How do experienced head-load carriers carry so cheaply?",
+   "why_open": "Measurements in Kenya found a saving, and studies elsewhere did not find the same mechanism. The numbers of people measured are small, and the explanations disagree."
+  },
+  {
+   "q": "Does thinking have a smallest possible energy cost?",
+   "why_open": "A lowest cost for erasing one bit of information has been worked out and measured. A brain uses vastly more than that limit. Nobody knows how close a living or built thinker could come to it."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The DeepKids principles: oneness, no false simplifying, many views, underdogs credited, India first."
+  ],
+  "science": [
+   "Gaspard-Gustave de Coriolis, Du calcul de l'effet des machines, 1829.",
+   "Émilie du Châtelet, Institutions de physique, 1740.",
+   "Benjamin Thompson (Count Rumford), 'An inquiry concerning the source of the heat which is excited by friction', 1798.",
+   "James Joule, 'On the mechanical equivalent of heat', 1850.",
+   "Sadi Carnot, Reflections on the Motive Power of Fire, 1824.",
+   "Robert Lehrman, 'Energy is not the ability to do work', The Physics Teacher, 1973.",
+   "G. M. O. Maloiy, N. C. Heglund and others, 'Energetic cost of carrying loads: have African women discovered an economic way?', Nature, 1986.",
+   "N. C. Heglund, G. A. Cavagna and others, 'Energy-saving gait mechanics with head-supported loads', Nature, 1995.",
+   "R. D. Stevenson and R. J. Wassersug, 'Horsepower from a horse', Nature, 1993.",
+   "Rolf Landauer, 'Irreversibility and heat generation in the computing process', 1961, and A. Bérut and others, Nature, 2012.",
+   "National Statistical Office, Government of India, Time Use in India 2019.",
+   "Bureau of Energy Efficiency, Government of India, star labelling programme.",
+   "Richard Feynman, The Feynman Lectures on Physics, volume 1, chapter 4."
+  ]
+ },
+ "playtest": {
+  "note": "Deep part only. The main investigation is written on paper and has not been tried, so no measured results are given. It needs a one-litre plastic bottle full of water (about 1 kg), a table or shelf about one metre high measured with a scale or tape, and a phone timer. Lifts should be straight up from floor to table. Twenty lifts are 200 joules by the sum. A slow set and a fast set should give the same work and different watts, probably somewhere between 3 and 20 watts for a child. The holding part (bottle at arm's length for up to one minute) should tire the arm with zero work on the bottle. Stop if the arm hurts. The stair version is an optional extra: walk, never run, hold the rail, and use one floor only. Appliance watts are read from labels and boxes by eye only. No step touches a plug, socket, switchboard or wire, and no hands-on idea uses mains electricity. Do not touch cycle rims or fan motors to feel heat without a grown-up.",
+  "main_investigation": "The Bottle Lift Power Test: lift a one-kilogram water bottle from the floor to a table one metre high twenty times slowly and twenty times quickly, time each set, work out the joules and the watts, then hold the bottle still at arm's length and compare.",
+  "verify": [
+   "Coriolis introduced the term 'travail' (work) for force times distance in 1829.",
+   "James Watt defined horsepower in the 1780s. One horsepower is about 746 watts.",
+   "Stevenson and Wassersug 1993: peak power of a horse close to fifteen horsepower.",
+   "Sustained human useful power about 75 to 100 watts. Short bursts above 1,000 watts. Trained cyclists a few hundred watts for an hour.",
+   "Gossamer Albatross, 1979, Bryan Allen, Paul MacCready. About 250 to 300 watts for nearly three hours. Aircraft lighter than the pilot.",
+   "Typical appliance ratings: LED bulb 9 W equal in light to a 60 W filament bulb, ceiling fan about 75 W, BLDC fan about 30 W, mixer 500 to 750 W, iron about 1,000 W, geyser about 2,000 W, phone charger 10 to 30 W.",
+   "One kilowatt-hour is 3,600,000 joules and is the billing 'unit' in India.",
+   "Filament bulb turns less than a tenth of its energy into light. Petrol engine about a quarter to a third. Good electric motor above eight-tenths. Coal power station about a third. Muscle about a quarter.",
+   "Bhaskara the Second described a mercury-filled wheel about 1150 CE (in the Siddhanta Shiromani).",
+   "The Paris Academy of Sciences stopped examining perpetual motion machines in 1775.",
+   "Rumford's cannon-boring observations, Munich, 1798. Joule's paddle-wheel work in the 1840s. About 4.2 joules heat one gram of water by one degree Celsius.",
+   "Sadi Carnot, 1824.",
+   "Willem 's Gravesande's clay tests about 1720. Émilie du Châtelet's Institutions de physique, 1740. Leibniz in the 1680s, and Descartes and the Newtonians on quantity of motion.",
+   "Heart: about one joule per beat and about one watt at rest. Brain about 20 watts. Resting body about 80 to 100 watts.",
+   "Ants carry several times their own weight. Bar-headed geese fly over the Himalayas.",
+   "Maloiy and others 1986: Luo and Kikuyu women carry up to about a fifth of body weight with no rise in energy use. Heglund and others 1995 pendulum explanation. Later studies of Nepalese porters did not find the same mechanism.",
+   "Robert Lehrman 1973 article. William Rankine's use of 'energy' as capacity for work.",
+   "Landauer 1961. Bérut, Lutz, Ciliberto and others, 2012 measurement.",
+   "India's Time Use Survey 2019: women spend far more time than men on unpaid domestic and care work.",
+   "Bhagavad Gita teachings: right to action and not its fruits, action in inaction, nature's qualities as the doers. Tao Te Ching on wu wei and water. Tirukkural, chapter on effort, the verse on effort paying even when fortune fails. Samkhya on prakriti as the doer.",
+   "The yetram (picottah) counterpoise water lift of South India.",
+   "Weight of one kilogram on the Moon is under 2 newtons.",
+   "Giovanni Cavagna's work on the rise and fall of the body in walking.",
+   "Feynman's statement about energy, Lectures on Physics volume 1, chapter 4.",
+   "Patent offices refusing perpetual motion claims without a working model.",
+   "Cricket ball sum: energy at 140 km per hour is about 1.96 times that at 100 km per hour."
+  ],
+  "flashcard_words": [
+   "work", "force", "newton", "weight", "mass", "joule", "distance", "direction", "right angle", "muscle fibre", "friction", "negative work", "energy", "stored energy", "energy of movement", "heat", "simple machine", "ramp", "lever", "pulley", "yetram", "power", "watt", "horsepower", "appliance", "kilowatt", "kilowatt-hour", "unit (on a bill)", "efficiency", "LED", "star label", "perpetual motion machine", "mercury", "engine", "caloric", "momentum", "prakriti", "wu wei"
+  ]
+ }
+}

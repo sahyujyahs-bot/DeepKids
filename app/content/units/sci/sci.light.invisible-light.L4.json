@@ -1,0 +1,701 @@
+{
+ "id": "sci.light.invisible-light.L4",
+ "title": "Invisible light: infrared, ultraviolet, X-rays and radio, and why they are all one thing",
+ "level": 4,
+ "summary": {
+  "text": "Press a button on a TV remote and look at its front end. You see nothing. Look at it through a phone's camera, and a small lamp flashes. In this lesson you find out which things stop this unseen light and which let it through. Then you follow light past both ends of the rainbow: to infrared that carries heat, ultraviolet that burns skin, X-rays that show bones and radio waves that carry phone calls. All of them are the same kind of wave as the light you see, and only the length of the wave differs.",
+  "art": "A child pointing a TV remote at a phone, with the phone screen showing a bright spot at the remote's tip that the child's own eyes cannot see."
+ },
+ "intro": {
+  "hook": "Stand in the sunshine with your eyes shut. You can tell which side the Sun is on. Your skin found the Sun without your eyes. So what reached your skin?",
+  "text": "A rainbow runs from red to violet and then seems to stop. For most of history, people took those colours to be all the light there is. About two hundred years ago, two scientists put instruments just outside the two ends of the rainbow. Both instruments found something there. Since then people have found light with waves as long as a hill and as short as an atom. Our eyes catch only a thin slice of it. Today you will catch some of the rest with a phone, a remote and a steel box.",
+  "art": "A rainbow band in the middle of a long strip, with the strip continuing far to the left and right in grey, marked with small icons: a radio tower, a remote, the Sun, a hand X-ray."
+ },
+ "outcomes": [
+  "I can say what a wavelength is, and that visible light, infrared, ultraviolet, X-rays and radio waves differ only in wavelength.",
+  "I can use a phone camera to detect infrared light from a remote, and test which materials stop it.",
+  "I can put the kinds of light in order from the longest wavelength to the shortest.",
+  "I can explain why some kinds of light can harm living cells and others mostly cannot.",
+  "I can say how to stay safe from ultraviolet light and why X-rays are taken only when needed.",
+  "I can give uses of each kind of invisible light, in India and elsewhere.",
+  "I can name people who found invisible light, including some who got little credit.",
+  "I can explain why 'visible' depends on the eye that is looking."
+ ],
+ "explanations": [
+  {
+   "concept": "Light is a wave, and every wave has a wavelength",
+   "status": "defined",
+   "definition": "The wavelength of a wave is the distance from one crest to the next crest. Light is a wave of electric and magnetic force that can travel through empty space. Such a wave is called an electromagnetic wave.",
+   "description": "Drop a pebble into still water and ripples spread out. The distance from the top of one ripple to the top of the next is the wavelength. Light also travels as a wave. It is not a wave of water or air. It is a wave of electric and magnetic force, and it can cross empty space. Its wavelengths are very small. They are measured in nanometres. One nanometre is a millionth of a millimetre. Violet light has a wavelength of about 400 nanometres. Red light has about 700 nanometres. The other colours lie in between. So about 1,500 waves of red light, laid end to end, would cross one millimetre. Your eye reads different wavelengths as different colours.",
+   "examples": [
+    "Ripples in a steel tumbler of water tapped on the side have wavelengths of a few millimetres.",
+    "Green light, in the middle of the rainbow, has a wavelength of about 550 nanometres.",
+    "A human hair is about 100 times wider than one wave of red light is long."
+   ],
+   "perspectives": [],
+   "one_view": "That light has a wavelength, and what the wavelengths of the colours are, has been measured since Thomas Young's experiments in the early 1800s. What light finally is has more than one view, given in a later card.",
+   "art": "A wavy line with two crests marked and an arrow between them labelled 'wavelength', and below it a short tight violet wave beside a longer red wave.",
+   "context": "This card explains wavelength, the one measure that tells all the kinds of light apart."
+  },
+  {
+   "concept": "The electromagnetic spectrum is one thing, cut into parts by us",
+   "status": "defined",
+   "definition": "The electromagnetic spectrum is the whole range of electromagnetic waves, from the longest wavelength to the shortest. In order from long to short: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays.",
+   "description": "Wavelengths do not stop at red and violet. Waves longer than red exist, and waves shorter than violet exist. The full range is called the electromagnetic spectrum. People have named seven parts of it. From longest to shortest they are radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. These are not seven different things. They are one kind of wave at different lengths. In empty space they all travel at the same speed, about 3 lakh kilometres each second. The borders between the parts are fixed by people for convenience. Nothing in nature marks the spot where infrared becomes microwave. Visible light is a very thin slice. If the spectrum were a road from Kanyakumari to Kashmir, visible light would be much less than one step of it.",
+   "examples": [
+    "A radio wave from an FM station is about 3 metres long.",
+    "A wave of light from a TV remote is a little under one thousandth of a millimetre long.",
+    "An X-ray wave can be about as long as one atom is wide."
+   ],
+   "perspectives": [
+    {
+     "who": "James Clerk Maxwell, a Scottish physicist, in the 1860s",
+     "explanation": "His equations for electricity and magnetism predicted waves of any wavelength at all, all moving at the speed of light. At the time only visible light, infrared and ultraviolet were known. He predicted the rest of the spectrum before anyone had found it."
+    },
+    {
+     "who": "Engineers and governments",
+     "explanation": "They cut the spectrum into many more named bands, because each band is useful for a different job. In India the government decides which company may use which band of radio waves for phones, so that signals do not mix."
+    }
+   ],
+   "art": "A long horizontal strip with waves that start long and loose on the left and become short and tight on the right, with seven labels and a thin rainbow sliver in the middle.",
+   "context": "This card lays out the whole spectrum in order and shows that its seven names are labels on one continuous thing."
+  },
+  {
+   "concept": "The shorter the wavelength, the more energy each packet of light carries",
+   "status": "defined",
+   "definition": "Light arrives in tiny packets called photons. A photon of short-wavelength light carries more energy than a photon of long-wavelength light.",
+   "description": "Light acts like a wave when it travels. When it arrives, it delivers its energy in tiny packets. A packet of light is called a photon. Energy is a number physicists calculate that stays the same in total when things change. Science has no final account of what energy is, but the number works. Here is the rule that matters for this lesson. The shorter the wavelength, the more energy in each photon. A photon of violet light carries nearly twice the energy of a photon of red light. An X-ray photon carries thousands of times more. A radio photon carries far less. This one rule explains why sunshine through a window is safe to sit in, and why too much ultraviolet or X-ray light is not.",
+   "examples": [
+    "A dim violet lamp and a bright red lamp: the red lamp sends more photons, but each violet photon carries more energy.",
+    "Photographic film in old cameras was handled under red light, because red photons did not carry enough energy to spoil it."
+   ],
+   "perspectives": [
+    {
+     "who": "Max Planck in 1900 and Albert Einstein in 1905, in Germany and Switzerland",
+     "explanation": "Planck found he could match the glow of hot objects only if light's energy came in packets. He took this to be a trick of the sums. Einstein argued the packets are real. Many physicists doubted him for years, until experiments agreed."
+    }
+   ],
+   "art": "Three rows of small parcels arriving at a wall: large loose waves carrying tiny parcels (radio), medium waves carrying medium parcels (visible), tight waves carrying large parcels (X-ray).",
+   "context": "This card gives the rule that decides which kinds of light can harm living cells: shorter waves carry more energy in each packet."
+  },
+  {
+   "concept": "Infrared is light just longer than red, and it carries heat to your skin",
+   "status": "defined",
+   "definition": "Infrared is electromagnetic waves with wavelengths longer than red light and shorter than microwaves. When a thing absorbs infrared, the thing gets hotter.",
+   "description": "In 1800 the astronomer William Herschel, in England, split sunlight into colours with a glass prism. He put a thermometer in each colour. Then he put one just beyond the red end, where no light could be seen. That thermometer rose too, and by more than the ones in the colours. Something from the Sun was landing there. It is now called infrared, which means 'below red'. Infrared is light with waves a little longer than red. Your eyes do not detect it. Your skin does, as heat, because skin absorbs infrared and gets hotter. So infrared is not heat itself. It is light that heats whatever absorbs it. About half of the Sun's energy that reaches the ground arrives as infrared.",
+   "examples": [
+    "Hold your palm a little way from a hot tava, to the side and not above. The heat you feel across the gap arrives mostly as infrared.",
+    "A TV remote sends its commands as flashes of infrared light.",
+    "A coal fire or an electric heater glows red, but most of what they send out is infrared."
+   ],
+   "perspectives": [
+    {
+     "who": "Émilie du Châtelet, a French scientist, in an essay on fire written in the 1730s",
+     "explanation": "More than sixty years before Herschel, she reasoned that different colours of light carry different amounts of heat, and that there may be rays we cannot see. She had no experiment to show it. Her guess is often left out of the story."
+    }
+   ],
+   "art": "A prism spreading sunlight into a rainbow on a table, with a row of thermometers in the colours and one more just beyond the red end showing the highest reading.",
+   "context": "This card tells how infrared was found beyond the red end of the rainbow, and what it does."
+  },
+  {
+   "concept": "Every thing glows, and the temperature decides the wavelength",
+   "status": "defined",
+   "definition": "Every object gives off electromagnetic waves because of its temperature. The hotter the object, the shorter the wavelength at which it glows most strongly.",
+   "description": "A lamp glows. So does a stone, a tree and you. Every thing sends out light because of its temperature. Cool things send long waves, and hot things send shorter ones. Your body is at about 37 degrees Celsius. You glow most strongly in infrared, at a wavelength of about one hundredth of a millimetre. Nobody sees the glow, but a thermal camera does. An iron rod in a blacksmith's fire starts dark, then glows dull red, then orange, then yellow-white as it gets hotter. The surface of the Sun is at about 5,500 degrees Celsius. At that temperature the strongest glow falls in the visible range. So the light our eyes are tuned to is the light the Sun gives most of.",
+   "examples": [
+    "A forehead thermometer reads the infrared glow of your skin and works out your temperature without touching you.",
+    "Fire services use thermal cameras to find people in smoke, because infrared passes through smoke better than visible light does.",
+    "Satellites of the India Meteorological Department photograph clouds at night in infrared, because the clouds glow by their own temperature."
+   ],
+   "perspectives": [
+    {
+     "who": "Pit vipers, such as the Malabar pit viper of the Western Ghats",
+     "explanation": "These snakes have a small pit on each side of the face, between the eye and the nostril. The pits sense infrared. A pit viper can find a warm-bodied mouse in complete darkness by the mouse's own glow. For her, a living body shines."
+    },
+    {
+     "who": "Physicists, since Max Planck in 1900",
+     "explanation": "They can calculate exactly how much light of each wavelength an object gives off at any temperature. The same sum gives the temperature of a far star from its colour."
+    }
+   ],
+   "art": "A child, a cat and a hot cup of tea shown as a thermal camera would show them, in bright yellow and orange against a cool blue room.",
+   "context": "This card shows that all things give off light, mostly infrared, and that hotter things glow at shorter wavelengths."
+  },
+  {
+   "concept": "Ultraviolet is light just shorter than violet, and it can change molecules",
+   "status": "defined",
+   "definition": "Ultraviolet, or UV, is electromagnetic waves with wavelengths shorter than violet light and longer than X-rays. Its photons carry enough energy to change some molecules in living cells.",
+   "description": "In 1801, a year after Herschel, the German scientist Johann Ritter tested the other end of the rainbow. He used a chemical that darkens in light. It darkened fastest just beyond the violet, where nothing could be seen. That unseen light is called ultraviolet, which means 'beyond violet'. Sunlight carries a little of it. Ultraviolet photons have more energy than visible ones. They carry enough to change molecules in skin. Some of that change is useful. Your skin uses ultraviolet to make vitamin D, which bones need. Too much is harmful. It burns skin and can damage DNA, the long molecule in each cell that holds the cell's information. Skin of every shade can be harmed. Darker skin has more of a pigment called melanin, which gives some protection but not complete protection.",
+   "examples": [
+    "Clothes and posters left in a sunny window fade, because ultraviolet breaks the molecules of the dyes.",
+    "People who walk on snow in Ladakh wear dark glasses, because snow reflects ultraviolet into the eyes.",
+    "Ordinary window glass stops much of the ultraviolet that burns, but not all ultraviolet."
+   ],
+   "perspectives": [],
+   "one_view": "The discovery of ultraviolet and its effects on skin are well measured and agreed. How to stay safe is in the next card.",
+   "art": "A prism's rainbow on a table with a strip of light-sensitive paper along it, darkest in the unlit space just past the violet end.",
+   "context": "This card tells how ultraviolet was found beyond the violet end of the rainbow, and why it both helps and harms skin."
+  },
+  {
+   "concept": "Staying safe from ultraviolet: shade, cloth, a hat, sunscreen, and never looking at the Sun",
+   "status": "defined",
+   "definition": "The UV index is a number that says how strong the ultraviolet from the Sun is at a place and time. The higher the number, the faster unprotected skin and eyes are harmed.",
+   "description": "Ultraviolet from the Sun is strongest in the middle of the day, when the Sun is high. It is stronger in the mountains, where there is less air above you. Thin cloud does not stop it, so you can burn on a cloudy day. Four things protect you. Shade is the first. Cloth is the second: a cotton shirt with sleeves and a hat with a brim. Sunscreen on bare skin is the third, put on again after swimming or sweating. Sunglasses that block ultraviolet are the fourth. One rule has no exceptions. Never look at the Sun, with or without sunglasses, and never through a lens, binoculars or a telescope. The Sun's light can damage the back of the eye in seconds, and it does not hurt while it happens.",
+   "examples": [
+    "Most of India has a high UV index around midday for much of the year.",
+    "Playing outside before about 10 in the morning or after about 4 in the afternoon gives much less ultraviolet than playing at noon.",
+    "A solar eclipse is watched only through certified eclipse glasses or by projecting the Sun's image on a wall."
+   ],
+   "perspectives": [],
+   "one_view": "Doctors and the World Health Organization agree on these safety steps. How much sun is best for making vitamin D varies with skin, place and season, and doctors advise on it person by person.",
+   "art": "A child in a full-sleeved cotton shirt and wide hat under a neem tree at midday, with a bottle of sunscreen and sunglasses beside them, and a crossed-out picture of an eye looking at the Sun.",
+   "context": "This card gives the plain safety rules for ultraviolet light and for the Sun."
+  },
+  {
+   "concept": "The ozone layer high in the air stops most of the Sun's harmful ultraviolet",
+   "status": "defined",
+   "definition": "Ozone is a gas whose molecule is made of three oxygen atoms. A layer of air rich in ozone, about 15 to 35 kilometres above the ground, absorbs most of the Sun's shorter-wavelength ultraviolet.",
+   "description": "The Sun sends out much more ultraviolet than reaches your skin. High in the air is a layer with a gas called ozone. Ozone absorbs most of the stronger ultraviolet before it gets down. Life on land depends on this layer. In 1974 the chemists Mario Molina, from Mexico, and Sherwood Rowland warned that gases then used in fridges and spray cans would break ozone apart. Many companies said they were wrong. In 1985 three British scientists, Joseph Farman, Brian Gardiner and Jonathan Shanklin, reported that the ozone over Antarctica had thinned badly each spring. In 1987 countries signed an agreement at Montreal to stop making those gases. India joined later. The ozone layer is now slowly recovering, and is expected to take several more decades.",
+   "examples": [
+    "The gases that harmed ozone are called CFCs. New fridges and air conditioners no longer use them.",
+    "Molina and Rowland shared a Nobel Prize in 1995 with Paul Crutzen for their work on ozone."
+   ],
+   "perspectives": [],
+   "one_view": "The damage to the ozone layer, its cause and its slow recovery have been measured from the ground and from satellites, and scientists agree on them.",
+   "art": "The Earth's edge seen from the side with a thin blue-tinted layer high above the clouds, strong violet arrows from the Sun stopping in the layer and a few thin arrows reaching the ground.",
+   "context": "This card explains what shields living things from most ultraviolet, and tells how people nearly damaged that shield and then acted."
+  },
+  {
+   "concept": "Many other beings see ultraviolet, so a flower looks different to a bee",
+   "status": "defined",
+   "definition": "The range of wavelengths an eye can detect differs from one kind of animal to another. Bees, many birds and many other insects detect ultraviolet, which human eyes do not.",
+   "description": "The word 'visible' means visible to humans. Other eyes have other ranges. A honeybee's eye detects ultraviolet, blue and green. She does not detect red, so a red hibiscus looks dark to her. Many flowers have marks that show only in ultraviolet. To us a yellow flower may look plain all over. To a bee the same flower can have a dark centre with lines leading in, pointing to the nectar. Many birds also see ultraviolet, and some have feather patterns that only other birds can see. So which is the true look of the flower: ours, or the bee's? Each eye reports a different part of the same light. No eye reports all of it.",
+   "examples": [
+    "A sunflower photographed with a camera that records ultraviolet shows a dark ring at the centre that our eyes miss.",
+    "Scorpions glow blue-green under an ultraviolet lamp. Scientists are still testing ideas about why.",
+    "Our own eye's lens blocks most ultraviolet. Some people whose lens was removed in an operation have reported seeing a little of it."
+   ],
+   "perspectives": [
+    {
+     "who": "Karl von Frisch, an Austrian scientist who studied honeybees from the 1910s",
+     "explanation": "At a time when many scientists held that insects see no colour, he trained bees to come to coloured cards for sugar water. They could pick the right colour from many greys. Others soon showed that bees also respond to ultraviolet."
+    },
+    {
+     "who": "Jakob von Uexküll, a biologist from Estonia, in the early 1900s",
+     "explanation": "He argued that every animal lives in a world built by that animal's own senses, which he called the 'Umwelt'. A bee, a snake and a child standing in one garden live in three different sensed worlds."
+    }
+   ],
+   "art": "The same yellow flower drawn twice side by side: plain yellow as a child sees it, and with a bold dark centre and guide lines as a bee's ultraviolet-seeing eye would find it.",
+   "context": "This card shows that the edge of 'visible' is different for different animals, and asks whose view of a flower is the true one."
+  },
+  {
+   "concept": "X-rays pass through skin and muscle and are stopped by bone",
+   "status": "defined",
+   "definition": "X-rays are electromagnetic waves with wavelengths roughly a thousand times shorter than visible light. They pass through soft parts of the body and are absorbed more by dense parts such as bone and metal.",
+   "description": "In November 1895 the German physicist Wilhelm Röntgen was passing electricity through a glass tube with the air pumped out. The tube was wrapped in black card. A coated screen across the dark room began to glow. Something unseen was passing through the card. He did not know what it was, so he called it X, as in an unknown number. X-rays turned out to be light of very short wavelength. They pass easily through skin and muscle. Bone, which is denser and has calcium, absorbs more of them. So an X-ray picture is a shadow picture. The bones cast a shadow on the detector and show up pale. One of the first X-ray pictures was of the hand of Anna Bertha Röntgen, his wife, with her ring.",
+   "examples": [
+    "A doctor uses an X-ray picture to see where a bone has cracked.",
+    "A dentist's X-ray shows a cavity hidden between teeth.",
+    "At an airport or a metro station, a scanner uses X-rays to show the shapes of things inside a closed bag."
+   ],
+   "perspectives": [
+    {
+     "who": "Doctors, within weeks of Röntgen's report",
+     "explanation": "They began using X-rays to find broken bones and bullets. Few inventions have gone from laboratory to hospital so fast. Röntgen refused to patent his discovery, so that anyone could use it."
+    }
+   ],
+   "art": "An X-ray shadow picture of a hand with pale finger bones and a dark ring on one finger, beside a diagram of rays passing through skin and being stopped by bone.",
+   "context": "This card tells how X-rays were found and why they make a shadow picture of bones."
+  },
+  {
+   "concept": "X-ray safety: a small dose, only when needed, and never at home",
+   "status": "defined",
+   "definition": "Ionising radiation is light with enough energy in each photon to knock electrons out of atoms. X-rays, gamma rays and the shortest ultraviolet are ionising. Ionising radiation can damage the DNA in living cells.",
+   "description": "An X-ray photon carries thousands of times the energy of a visible one. It can knock an electron right out of an atom. Light that can do this is called ionising. In a living cell, that can break DNA. The cell repairs most breaks, but not always correctly. So X-rays are used with care. A medical X-ray uses a very small dose for a fraction of a second. The radiographer, who takes many each day, stands behind a screen. Parts of your body that are not being pictured may be covered with a heavy apron. A doctor asks for an X-ray only when the picture is worth the small risk. Nobody makes X-rays at home, and there is no safe way to try. The early workers did not know the danger, and some were badly hurt.",
+   "examples": [
+    "Clarence Dally, who tested X-ray tubes for the inventor Thomas Edison, was burned by years of exposure and died in 1904. Edison stopped his X-ray work after that.",
+    "During the First World War, Marie Curie fitted cars with X-ray machines and drove them to field hospitals, helped by her daughter Irène, so that surgeons could find bullets.",
+    "A single chest X-ray gives a dose similar to a few days of the natural radiation everyone receives from rocks, food and space."
+   ],
+   "perspectives": [],
+   "one_view": "Doctors and radiation safety bodies agree that medical X-rays are low in risk and should be used only when they help. They still study the effects of very low doses.",
+   "art": "A hospital X-ray room with a child standing at the machine wearing a heavy apron, and the radiographer behind a protective screen with a window.",
+   "context": "This card says plainly why X-rays can harm cells and how hospitals keep people safe."
+  },
+  {
+   "concept": "X-rays show the shapes of molecules and the hottest places in space",
+   "status": "defined",
+   "definition": "X-ray crystallography is a method that finds how atoms are arranged in a crystal from the pattern X-rays make when they bounce off it. X-ray astronomy studies the X-rays that come from very hot gas in space.",
+   "description": "An X-ray's wavelength is about the size of the gap between atoms. So when X-rays pass through a crystal, the rows of atoms scatter them into a pattern of spots. From the spots, scientists work back to where the atoms sit. William and Lawrence Bragg, a father and son, began this about 1912. Dorothy Hodgkin in England used it to find the shapes of penicillin and insulin. In Chennai, then called Madras, G. N. Ramachandran and Gopinath Kartha used it in 1954 to work out the shape of collagen, the protein of skin and tendon. X-rays also come from space, from gas at millions of degrees. The air blocks them, so the telescopes must go above it. India's AstroSat, launched in 2015, observes in X-rays and ultraviolet.",
+   "examples": [
+    "In 1952 Rosalind Franklin and Raymond Gosling in London took the X-ray picture that revealed the twisted shape of DNA.",
+    "An American X-ray telescope in space is named Chandra, after the Indian-born astrophysicist Subrahmanyan Chandrasekhar.",
+    "A grain of salt is a crystal. The Braggs found that its atoms sit in a neat grid, like a kolam of dots in three directions."
+   ],
+   "perspectives": [],
+   "one_view": "These methods and results are well tested and are used in thousands of laboratories.",
+   "art": "A beam passing through a small crystal and making a pattern of spots on a screen, beside a satellite above the Earth looking at a glowing cloud of hot gas.",
+   "context": "This card gives two uses of X-rays beyond medicine: finding the shapes of molecules and studying space, both with Indian work in them."
+  },
+  {
+   "concept": "Gamma rays have the shortest wavelengths and come from the nucleus of the atom",
+   "status": "defined",
+   "definition": "Gamma rays are electromagnetic waves with wavelengths shorter than X-rays. They are given off by the nucleus, the tiny centre of an atom, and by the most violent events in space.",
+   "description": "Beyond X-rays, at the short end of the spectrum, are gamma rays. Their waves are smaller than an atom. They come from the nucleus, the centre of an atom, when it changes or settles. The French scientist Paul Villard found them in 1900 while studying the rays from radium. Gamma photons carry the most energy of all and are strongly ionising. So they can kill living cells. Hospitals use that on purpose. Narrow beams of gamma rays are aimed at a cancer from many directions, so the cancer receives a large dose and the healthy parts around it a small one. Gamma rays are also used to kill germs on sealed medical supplies and on some spices. The Earth's air stops the gamma rays that come from space.",
+   "examples": [
+    "Syringes and bandages are often sterilised with gamma rays after they are sealed in their packets.",
+    "Exploding stars and colliding dead stars send out bursts of gamma rays that satellites detect."
+   ],
+   "perspectives": [],
+   "one_view": "The nature and uses of gamma rays are measured and agreed. The border between a hard X-ray and a gamma ray is set by where the ray comes from, which is a human choice of label.",
+   "art": "An atom's nucleus giving off a very tight wavy ray, and beside it a hospital machine sending narrow beams from several angles to meet at one small point.",
+   "context": "This card completes the short end of the spectrum with gamma rays and their use in hospitals."
+  },
+  {
+   "concept": "Microwaves are waves from a millimetre to about a foot long, used for cooking and for phones",
+   "status": "defined",
+   "definition": "Microwaves are electromagnetic waves with wavelengths from about one millimetre to about 30 centimetres, between infrared and radio waves.",
+   "description": "Now go the other way from visible light, past infrared. The waves get longer. Waves from about a millimetre to about 30 centimetres are called microwaves. A microwave oven fills its metal box with waves about 12 centimetres long. Water molecules in the food are tugged to and fro by the waves, billions of times each second. That jostling heats the food. The oven's door has a metal sheet with small holes. Visible light is short enough to pass through the holes, so you can look in. The 12 centimetre waves are far too long to fit through, so they stay inside. Mobile phones, Wi-Fi and Bluetooth also use microwaves, at very much lower power. Never use an oven whose door is damaged or does not shut.",
+   "examples": [
+    "The story goes that the American engineer Percy Spencer noticed a sweet melting in his pocket near radar equipment about 1945, and went on to design the first microwave oven.",
+    "Weather radar sends out microwaves and times the echo from raindrops to map a coming storm.",
+    "Dish antennas on rooftops collect microwaves sent by television satellites."
+   ],
+   "perspectives": [],
+   "one_view": "How microwaves heat food and why the door mesh contains them are understood and agreed. Whether weak microwaves from phones affect health is a separate question, given in a later card.",
+   "art": "A microwave oven seen from the front with long wavy lines bouncing inside, short light rays passing out through the door's dotted mesh, and the long waves stopped by it.",
+   "context": "This card explains microwaves, including why you can see into a microwave oven but the waves cannot get out."
+  },
+  {
+   "concept": "Radio waves are the longest light, and Jagadish Chandra Bose was among the first to master them",
+   "status": "defined",
+   "definition": "Radio waves are electromagnetic waves with the longest wavelengths, from about a third of a metre to many kilometres.",
+   "description": "The longest waves of all are radio waves. In about 1887 the German physicist Heinrich Hertz made the first ones on purpose, with sparks, and detected them across a room. He proved Maxwell's prediction right. In 1895, in Kolkata, Jagadish Chandra Bose gave a public demonstration. Accounts say he sent short radio waves through walls to ring a bell and set off a small charge of gunpowder in another room. His waves were only millimetres long, and he built new detectors to catch them. He chose not to patent most of his work. The Italian inventor Guglielmo Marconi built a business on radio and shared a Nobel Prize in 1909. Radio waves pass through walls and bend round hills, so they carry radio, television and many other signals.",
+   "examples": [
+    "An FM radio station broadcasts waves about 3 metres long. A medium-wave AM station uses waves hundreds of metres long.",
+    "Fishing boats off the coasts of Kerala and Tamil Nadu use radio to call for help and to receive storm warnings.",
+    "Radio collars on elephants and tigers send signals that let researchers follow where they travel."
+   ],
+   "perspectives": [
+    {
+     "who": "Historians of radio who have studied Bose's papers",
+     "explanation": "Some argue that the detector Marconi used for his famous signal across the Atlantic in 1901 was based on a design by Bose. Others say that many people were improving detectors at the same time, and no one person can be called the inventor of radio."
+    },
+    {
+     "who": "Jagadish Chandra Bose himself",
+     "explanation": "He wrote that he was interested in the science and not in making money from it, and that knowledge should be open to all. He later turned to studying how plants respond to the world around them."
+    }
+   ],
+   "art": "A man in 1890s Kolkata beside a small spark apparatus on a table, wavy lines passing through a brick wall to ring a bell in the next room.",
+   "context": "This card describes radio waves and gives a careful account of who first made and used them, including J. C. Bose."
+  },
+  {
+   "concept": "Radio telescopes hear the sky, and India has one of the largest",
+   "status": "defined",
+   "definition": "A radio telescope is a large dish or set of dishes that collects radio waves coming from space.",
+   "description": "Stars, gas clouds and galaxies send out radio waves as well as visible light. In about 1932 the American engineer Karl Jansky was hunting for the cause of crackle on telephone links. He found a hiss that came from the centre of our galaxy. That began radio astronomy. Radio waves are long, so a radio telescope must be very wide to make a sharp picture. Near Pune in Maharashtra stands the Giant Metrewave Radio Telescope, built by a team led by Govind Swarup. It has 30 dishes, each 45 metres wide, spread across about 25 kilometres and working as one. Earlier, in 1970, Swarup's team built a long radio telescope on a hillside at Ooty in Tamil Nadu, tilted to match the turning of the Earth.",
+   "examples": [
+    "In 1967 Jocelyn Bell, a student in England, noticed a radio signal from the sky that ticked every 1.3 seconds. She had found the first pulsar, a spinning dead star. The Nobel Prize for it went to her supervisor in 1974 and not to her.",
+    "Radio waves pass through cloud, so a radio telescope can work in the monsoon and in daylight."
+   ],
+   "perspectives": [],
+   "one_view": "These discoveries and instruments are matters of record. Many scientists, and Jocelyn Bell Burnell's own colleagues, have said she should have shared the prize.",
+   "art": "A row of very large wire-mesh dishes on a plain near low hills, all tilted towards the same patch of sky at dusk.",
+   "context": "This card shows how radio waves from space are collected, with India's own great radio telescopes."
+  },
+  {
+   "concept": "The air lets some light through and stops the rest, and eyes fit the light that gets through",
+   "status": "defined",
+   "definition": "The Earth's atmosphere is transparent to visible light and to many radio waves. It absorbs most ultraviolet, X-rays, gamma rays and much of the infrared.",
+   "description": "Air looks perfectly clear. To visible light and radio waves, it nearly is. To most other light it is like a thick curtain. Ozone and oxygen absorb most ultraviolet. X-rays and gamma rays from space are stopped high up. Water vapour absorbs much of the infrared. So telescopes for those kinds of light are sent into space, or put on high, dry mountains such as Hanle in Ladakh. This also says something about eyes. The Sun's strongest light is visible light. The air lets it through. Water lets it through too, and blocks nearly everything else, and the first eyes are thought to have formed in the sea. So eyes are tuned to the light that was plentiful where living beings were. A being under a different star might have a different 'visible'.",
+   "examples": [
+    "The James Webb Space Telescope observes infrared from far out in space, where no air or heat from the Earth gets in the way.",
+    "Deep in the sea only blue-green light remains, and many deep-sea animals have eyes tuned to blue-green."
+   ],
+   "perspectives": [
+    {
+     "who": "Biologists who study how eyes evolved",
+     "explanation": "Most hold that the range of animal vision was set by the light available in shallow sea water hundreds of millions of years ago. The chemistry of the light-catching molecules in eyes also sets limits."
+    },
+    {
+     "who": "Astronomers",
+     "explanation": "They speak of 'windows' in the atmosphere. Before rockets, all of astronomy was done through the visible window alone, and the universe seemed a much calmer place than the X-ray and radio views later showed."
+    }
+   ],
+   "art": "A cross-section of the atmosphere with seven kinds of rays arriving from space: the visible and radio rays reaching the ground, the others stopping at different heights.",
+   "context": "This card explains why telescopes for invisible light go to space, and why eyes detect the range that they do."
+  },
+  {
+   "concept": "Some things take in one wavelength and give out another: fluorescence and the Raman effect",
+   "status": "defined",
+   "definition": "Fluorescence is when a material absorbs light of a short wavelength and at once gives out light of a longer wavelength. The Raman effect is a tiny change in the wavelength of light when it bounces off molecules.",
+   "description": "Light does not always leave a thing at the wavelength at which it arrived. Some materials absorb ultraviolet and give out visible light. This is fluorescence. It is how unseen ultraviolet can be made to show itself. Inside a tube light, electricity makes a gas give off ultraviolet. A white coating on the glass absorbs it and gives out visible light. In 1928, in Kolkata, C. V. Raman and K. S. Krishnan found a far fainter change. When light of a single colour passes through a clear liquid, a very small part of the scattered light comes out with a slightly changed wavelength. The size of the change is different for each kind of molecule. So the changed light works like a signature of the molecule. Raman won the Nobel Prize in 1930.",
+   "examples": [
+    "Indian bank notes have marks and threads that glow under an ultraviolet lamp, to help tell real notes from false ones.",
+    "Highlighter ink looks so bright because it turns some ultraviolet from daylight into extra visible light.",
+    "Instruments using the Raman effect identify minerals, medicines and paints without harming the sample. India marks 28 February as National Science Day in memory of the discovery."
+   ],
+   "perspectives": [],
+   "one_view": "Both effects are measured and used every day in laboratories and industry.",
+   "art": "A bank note under a violet lamp with a glowing thread and number, beside a clear liquid in a glass cell with one strong beam going in and a faint beam of a slightly different colour coming out sideways.",
+   "context": "This card shows two ways light changes wavelength, one that lights our rooms and one found in India that identifies molecules."
+  },
+  {
+   "concept": "Pictures made with invisible light are translations into colours we can see",
+   "status": "idea",
+   "definition": "A false-colour image is a picture in which wavelengths the eye cannot detect are shown using colours the eye can detect.",
+   "description": "You have seen pictures of a glowing galaxy in infrared, or a body in a thermal camera, in vivid colours. Those colours are not in the light. Infrared has no colour, because colour is something an eye and brain make from visible wavelengths. A detector measures how much invisible light arrives at each spot. Then people choose a visible colour to stand for each wavelength or each strength. Often longer waves are shown as red and shorter as blue. The shapes and brightness in such a picture are real measurements. The colours are a code that people chose. Is such a picture a true picture? It is true in the way a map is true. It shows what is there in a form our senses can take in.",
+   "examples": [
+    "In a weather report, a thermal picture of a cyclone over the Bay of Bengal may show the coldest, highest clouds in red, by choice of the map-maker.",
+    "A hospital X-ray is shown in black and white, though X-rays are neither black nor white."
+   ],
+   "perspectives": [
+    {
+     "who": "Astronomers who prepare images from space telescopes",
+     "explanation": "They say the colours are chosen to carry real information, such as which gas is where. Nothing is invented. The picture is as honest as a graph."
+    },
+    {
+     "who": "Critics, including some artists and science writers",
+     "explanation": "They point out that these pictures are also made to look beautiful, and that people may take them for what a traveller would see out of a window. They ask for every such picture to say plainly how it was coloured."
+    }
+   ],
+   "art": "A plain grey grid of numbers on the left turning into a vivid coloured picture of a nebula on the right, with a colour key between them.",
+   "context": "This card explains how we can have pictures made from light that no eye can see, and how far to trust their colours."
+  },
+  {
+   "concept": "The oldest light in the universe has been stretched into microwaves",
+   "status": "defined",
+   "definition": "The cosmic microwave background is a faint glow of microwaves that comes evenly from every direction of the sky. It is light left from the hot early universe.",
+   "description": "In 1964 two American radio engineers, Arno Penzias and Robert Wilson, could not get rid of a faint hiss in their antenna. It came from every direction, day and night. They even cleaned out pigeon droppings to be sure. The hiss was light from the young universe. Long ago the universe was hot and glowing all through. That glow began as visible and infrared light. Since then space itself has stretched, and the waves of that light have stretched with it, to about a thousand times their first length. Today they are microwaves, about a millimetre or two long. This shows the deepest link of all between the parts of the spectrum. Stretch a wave of visible light enough, and it is a microwave.",
+   "examples": [
+    "A small part of the 'snow' on an old television with no station tuned in came from this ancient light.",
+    "Penzias and Wilson shared a Nobel Prize in 1978."
+   ],
+   "perspectives": [],
+   "one_view": "The microwave background has been mapped in fine detail by several satellites, and its origin in the early universe is accepted by nearly all astronomers.",
+   "art": "A short tight wave of yellow light on a small grid, and the same wave drawn long and loose on the same grid stretched wide, with a horn-shaped antenna below.",
+   "context": "This card shows that one kind of light can become another simply by being stretched, using the oldest light there is."
+  },
+  {
+   "concept": "What is light? A wave and a packet, and nobody has a single picture",
+   "status": "idea",
+   "definition": "Light shows wave behaviour when it travels and particle behaviour when it is absorbed or given out. Quantum physics, the physics of very small things, predicts both, but gives no everyday picture that covers both.",
+   "description": "This lesson called light a wave, and also said it arrives as packets called photons. Both are needed. Light bends round edges and makes patterns of bright and dark bands, as only waves do. Light also arrives one whole packet at a time, as only particles do. Quantum physics gives sums that predict exactly what will happen in every test. But a wave is spread out and a particle is in one place, and nothing in daily life is both. So physicists can calculate everything about light and still disagree about what light is. That is not a failure. It marks the place where our everyday pictures stop working, and where new ideas may grow. In physics, an 'observer' of light means any detector that measures it, and not a mind.",
+   "examples": [
+    "Send light through two narrow slits one photon at a time. Each photon lands at one spot. After thousands, the spots build up a pattern of bands that only a wave passing through both slits would make.",
+    "A solar panel works because photons knock electrons loose one at a time."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton in the 1600s, and Ibn al-Haytham of Cairo about 1020 CE before him",
+     "explanation": "Both treated light as a stream of tiny particles moving in straight lines. This explained sharp shadows and reflection well."
+    },
+    {
+     "who": "Christiaan Huygens in the 1600s and Thomas Young in the early 1800s",
+     "explanation": "They argued that light is a wave. Young's experiment with two slits showed bands that particles could not explain, and for a century the wave view won."
+    },
+    {
+     "who": "Niels Bohr, a Danish physicist, from the 1920s",
+     "explanation": "He held that wave and particle are two pictures that complete each other. We need both, cannot use both at once, and should not ask what light is apart from how we test it."
+    },
+    {
+     "who": "Physicists such as David Bohm, from 1952",
+     "explanation": "He proposed that a real particle is always guided by a real wave. His sums give the same results as the usual ones. Most physicists do not use his picture, and no experiment has chosen between them."
+    }
+   ],
+   "art": "A wall with two narrow slits, a screen behind it showing single dots building up into bands of many dots and few dots.",
+   "context": "This card says where science runs out: light can be calculated exactly, but nobody has one agreed picture of what it is."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The Earth stays warm enough for life because some gases in the air absorb infrared.",
+   "evidence": "Sunlight warms the ground, and the ground gives the energy back out as infrared. In 1856 the American scientist Eunice Foote showed that jars of carbon dioxide and of damp air heated up more in sunlight than jars of dry air. A few years later John Tyndall in London measured the absorption of infrared by these gases. Satellites now measure the infrared leaving the Earth directly."
+  },
+  {
+   "text": "Glass fibre cables carry most of the world's internet traffic as flashes of infrared light.",
+   "evidence": "In the 1950s the Indian-born physicist Narinder Singh Kapany showed that light could be sent along bundles of thin glass fibres and gave 'fibre optics' its name. In 1966 Charles Kao worked out that very pure glass could carry light for many kilometres, and won a Nobel Prize in 2009. Cables under the sea now join India to other countries with infrared light."
+  },
+  {
+   "text": "Ultraviolet light of the shortest kind kills microbes and is used to clean water.",
+   "evidence": "Short-wavelength ultraviolet damages the DNA and RNA of bacteria and viruses so that they cannot multiply. Many household water purifiers in India pass water by an ultraviolet lamp sealed inside the machine. The lamp is sealed because the same light harms skin and eyes."
+  },
+  {
+   "text": "Some animals find their way using a feature of light that people cannot detect: its polarisation.",
+   "evidence": "Karl von Frisch showed in the 1940s that honeybees can steer by the pattern of polarised light in a patch of blue sky, even when the Sun is hidden. Polarisation is the direction in which a light wave vibrates. Later work found the same ability in ants and some other insects."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The radio waves and microwaves from mobile phones and towers harm health.",
+   "who": "Some doctors and citizens' groups, and the International Agency for Research on Cancer, which in 2011 placed these waves in its group called 'possibly' cancer-causing",
+   "for": "A few studies of very heavy phone users reported slightly more of one kind of brain tumour. Phones are held against the head for hours, and they have been in wide use for only a few decades.",
+   "against": "Photons of these waves carry far too little energy to break molecules or damage DNA. Large studies following very many people over many years have not found a clear rise in tumours as phone use spread. The 'possibly' group means the evidence is too thin to decide, not that harm was shown.",
+   "status": "debated",
+   "context": "This is a question families really ask. The honest answer is that no clear harm has been found, studies continue, and limits on power are set with a wide safety margin."
+  },
+  {
+   "claim": "Jagadish Chandra Bose, and not Guglielmo Marconi, should be called the inventor of radio.",
+   "who": "Some historians and engineers, especially after a study of the old records was published in the late 1990s",
+   "for": "Bose demonstrated radio waves in public in 1895, and a detector of his design appears to have been used in Marconi's 1901 signal across the Atlantic.",
+   "against": "Hertz, Lodge, Popov, Tesla, Bose and Marconi all added pieces within a few years. Marconi turned radio into a working long-distance service. Many historians say asking for one inventor is the wrong question.",
+   "status": "debated",
+   "context": "This shows how credit for a discovery is argued over, and why naming everyone who contributed is fairer than naming one."
+  },
+  {
+   "claim": "There is no safe dose of ionising radiation: even the smallest dose adds a little risk.",
+   "who": "Most radiation protection bodies, which use this as their working rule",
+   "for": "At high doses, risk rises steadily with dose. Assuming the same straight line continues down to very small doses is the cautious choice.",
+   "against": "At very small doses the effect is too small to measure. Some scientists argue that cells repair small damage fully, so there may be a level below which there is no added risk at all. A few even suggest tiny doses switch on repair.",
+   "status": "debated",
+   "context": "This is why a doctor weighs every X-ray. Scientists agree on being careful and disagree about what happens at the smallest doses."
+  },
+  {
+   "claim": "Wave and particle are two pictures we must switch between, and asking what light 'really' is has no answer.",
+   "who": "Niels Bohr and many physicists after him",
+   "for": "Every experiment ever done agrees with the quantum sums, and the sums need no single picture.",
+   "against": "Albert Einstein, and later David Bohm and John Bell, held that physics should describe what exists, not only what we will measure. They kept looking for a fuller account.",
+   "status": "debated",
+   "context": "This is the oldest open argument in modern physics, and it starts with light."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A bee sees marks on a flower that you cannot see, and you see red that she cannot. Is there one true way the flower looks?",
+   "kind": "deep",
+   "hint": "Ask what the word 'looks' needs in order to mean anything."
+  },
+  {
+   "q": "Nothing in the light marks where 'visible' ends. So is 'visible light' a fact about light, or a fact about us?",
+   "kind": "deep",
+   "hint": "Think about whose eyes the word was made for."
+  },
+  {
+   "q": "If you could see radio waves, walls would be like glass and phone towers would blaze. What would you call 'solid' then?",
+   "kind": "deep",
+   "hint": "Notice which things stop visible light and which stop radio waves. They are not the same things."
+  },
+  {
+   "q": "The colours in a picture of a far galaxy were chosen by people. Is the picture true?",
+   "kind": "big",
+   "hint": "Compare it with a map, where rivers are blue lines and cities are dots."
+  },
+  {
+   "q": "We found most of the spectrum only in the last two hundred years. What else might be all around us that no sense or instrument has caught yet?",
+   "kind": "big",
+   "hint": "Think about how Herschel found infrared: he put an instrument where he expected nothing."
+  },
+  {
+   "q": "X-rays can harm, and they also save lives. Who should decide when a risk is worth taking: the doctor, the patient or the family?",
+   "kind": "big",
+   "hint": "Think about what each person knows that the others may not."
+  },
+  {
+   "q": "Light is a wave when it travels and a packet when it lands. Could a thing be two ways at once, or is our way of asking wrong?",
+   "kind": "deep",
+   "hint": "Think of something that looks like a circle from one side and a rectangle from another."
+  },
+  {
+   "q": "Bose would not patent his radio work, and Röntgen would not patent X-rays. Should discoveries about nature belong to anyone?",
+   "kind": "big",
+   "hint": "Think about who paid for the work, who benefits and what would have happened with a patent."
+  },
+  {
+   "q": "Stretch a wave of visible light and it becomes a microwave. Is it still the same light?",
+   "kind": "deep",
+   "hint": "Ask what stayed the same and what changed, and which of those you would call the light."
+  }
+ ],
+ "story": {
+  "title": "The Girl Who Was Three Pictures",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a hospital in Mysuru, Karnataka. All the people are imagined. What is real: an X-ray picture is a shadow picture in which bone shows pale, a thermal camera shows the infrared glow of warm skin, radio waves pass through brick walls, and some pigeons and many other birds detect ultraviolet. What a pigeon experiences is not known to anyone.",
+  "text": [
+   "Zoya, who was nine, fell off the school gate on a Tuesday. By four o'clock she was sitting in a hospital corridor in Mysuru with her left arm resting on a pillow. Her uncle Imran, who looked after her, sat beside her and held her school bag.",
+   "At the door a nurse named Sister Mary pointed a small white gadget at each forehead. It beeped. 'Thirty-six point eight,' she told Zoya. 'No fever.'",
+   "'It did not touch me,' said Zoya.",
+   "'It does not need to. You are glowing. Everyone is. It reads your glow.'",
+   "Zoya looked at her arm. It was not glowing. It was only sore.",
+   "The X-ray room was cool and dim. The radiographer, Lakshmi, laid Zoya's arm on a flat plate and put a heavy apron across her lap. 'Stay still as a stone for one second,' she said, and went behind a screen. There was a click. That was all.",
+   "A minute later a picture came up on Lakshmi's computer. Two long pale bones, and a row of small ones like pebbles. Near the wrist, a thin dark line crossed one bone.",
+   "'There. A small crack. It will mend well.'",
+   "Imran leaned in. 'So this is a photo of the inside of her arm.'",
+   "'Not a photo,' said Lakshmi. 'A photo catches light that bounces off you. This is a shadow. The X-rays went straight through her skin and muscle as if they were hardly there. Her bones stopped more of them. What you see is where the rays did not arrive.'",
+   "Zoya stared. 'So to an X-ray, I am mostly not there.'",
+   "'To an X-ray, you are a skeleton in a faint mist.'",
+   "'And to the nurse's gadget I am a lamp.'",
+   "Lakshmi laughed. 'To a thermal camera you would be a bright shape, brightest at your face, and the wall would be dark. It would not show your bones or the colour of your kurta. It would show a small extra glow at your wrist, because an injured part is usually a little hotter.'",
+   "Zoya thought about it while the picture was sent to the doctor. Outside the window, pigeons walked on the ledge. Uncle Imran's phone buzzed in his pocket.",
+   "'That call came through the wall,' Zoya said slowly. 'So to the phone's kind of light, the wall is not there either.'",
+   "'Radio waves go through brick the way sunlight goes through glass,' said Lakshmi. 'If your eyes saw by radio, this hospital would be a glass house. You could see the tower on the hill shining through three buildings.'",
+   "'And those pigeons?'",
+   "'Many birds see ultraviolet. Each of them may see marks on the other's feathers that we never will.'",
+   "Zoya looked at her own good hand. Skin, the colour of milky tea, with a pen mark on one knuckle. That was the hand she knew. But the X-ray said she was bones. The gadget said she was a glow. The radio waves said she was barely anything.",
+   "'Which one is the real me?' she asked.",
+   "Imran started to say 'This one, of course,' and tapped her hand. Then he stopped. 'I was going to say the one we can see. But that is only the one our eyes can see.'",
+   "Lakshmi switched off the screen. 'I take two hundred of these pictures a week,' she said. 'I have never once seen a whole person in one. I see a wrist, or a chest. Each kind of light asks one question. Where are you dense? Where are you hot? Where do you reflect red? And you answer every one truthfully, all at the same time.'",
+   "'So I am all the answers,' said Zoya.",
+   "'Or you are the one being asked,' said Lakshmi. 'I do not know which. I only take the pictures.'",
+   "They went to get the plaster. On the way out, Sister Mary beeped Zoya's forehead again for fun. Zoya held still and tried to feel herself glowing."
+  ],
+  "epiphany": "Each kind of light passes through some parts of a body and is stopped by others, so each makes a different true picture of the same person. The picture our eyes make is one of these and has no special claim to being the whole.",
+  "ask": [
+   "Zoya was a skeleton to the X-ray, a glow to the thermometer and skin to her own eyes. Is any one of these more real than the others? Why do you think so?",
+   "Lakshmi said each kind of light asks one question. What question does visible light ask?",
+   "If you had to describe a friend to someone who could only sense infrared, what would you say?"
+  ],
+  "art": [
+   "A hospital corridor with a girl whose arm rests on a pillow, her uncle beside her with a school bag, and a nurse pointing a forehead thermometer.",
+   "An X-ray picture on a computer screen showing two forearm bones with a thin dark crack near the wrist.",
+   "The same girl drawn three ways in a row: as her eyes see her, as a pale skeleton in mist, and as a bright thermal glow.",
+   "Pigeons on a window ledge with a phone tower on a far hill behind them."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history people held that light is what eyes see, and that the rainbow shows all of it. That was reasonable, because nobody had any other way to detect light. In 1800 William Herschel in England put a thermometer just beyond the red end of a rainbow made by a prism. It heated up. In 1801 Johann Ritter in Germany found that a light-sensitive chemical darkened fastest just beyond the violet end. So there was light at both ends that no eye could see. In the 1860s James Clerk Maxwell's equations predicted electromagnetic waves of every length. About 1887 Heinrich Hertz made radio waves and proved him right. In 1895 Wilhelm Röntgen found X-rays, and in the same year Jagadish Chandra Bose showed millimetre radio waves in Kolkata. In 1900 Paul Villard found gamma rays. By about 1912 experiments had shown that X-rays are also light of very short wavelength. Within little more than a century, the rainbow had become a small part of a far longer spectrum.",
+  "who": "William Herschel, Johann Ritter, James Clerk Maxwell, Heinrich Hertz, Wilhelm Röntgen, Jagadish Chandra Bose, Paul Villard",
+  "when": "1800 to about 1912",
+  "wrong_idea": "People held that the colours of the rainbow are all the light there is. It fitted what they saw, because eyes were the only light detectors they had. A thermometer and a light-sensitive chemical, placed where the eye saw nothing, showed it was wrong."
+ },
+ "roots": {
+  "context": "You have found light that your eyes cannot see, and learnt that it is the same kind of wave as the light you can. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "Your phone's camera showed the remote's lamp flashing, while your eyes saw nothing there. That light is the same kind of wave as red light, only a little longer. Nothing in the wave marks the place where 'visible' stops. A bee's eye sets that edge in one place, and yours sets it in another. So 'visible' describes the one who is looking, and the light itself has no such line.",
+   "habit": "We speak of 'light' and 'invisible rays' as two kinds of thing, and treat what we can see as what is there. The split feels like a fact about the world. The test shows it is a fact about the human eye.",
+   "evidence": "In the investigation, the same remote was dark to the eye and bright to the camera. A sheet that looked solid let the infrared through, and a clear tumbler of water may have dimmed it."
+  },
+  "three": {
+   "who_am_i": "Your eyes take in a thin slice of the light around you, and your skin takes in a little more. The picture of the world you carry is built from that slice. Knowing this, you can hold your own view more lightly, and ask what a bee, a snake or a radio dish would add to it.",
+   "what_is_life": "Each kind of living being meets the same light with different senses. A pit viper finds a mouse by the mouse's glow, and a bee finds nectar by marks we cannot see. Life is many ways of sensing one world, and no one of them takes in all of it.",
+   "what_is_this_world": "From radio waves to gamma rays there is one kind of wave. Even the oldest light in the universe is ordinary light, stretched. What looked like many separate rays is one thing at different lengths. The divisions were drawn by us."
+  },
+  "thread": "For thousands of years people took the visible for the whole. Two simple instruments showed that the visible is a narrow window, and that the same light runs on unbroken at both ends. The edge was in the eye, never in the light. This is a plain finding, and it invites a further question. If one of our firmest divisions turned out to be made by the looker, which others might be? Consciousness is the ground in which the light, the eye and the seeing all arise, and no single eye stands outside it to see the whole. Many scientists do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Kena Upanishad, in its opening section",
+    "teaching": "The text speaks of that which the eye does not see, but by which the eye sees. It says this, and not what people take to be the world in front of them, is the real ground.",
+    "link": "The sage is speaking of the source of seeing itself, not of infrared. The lesson offers a small picture of the same turn of mind: what the eye shows is real, and it is not all there is, even of light."
+   },
+   {
+    "source": "The story of the blind men and the elephant, told in early Buddhist and Jain traditions of India",
+    "teaching": "Several men who cannot see each touch one part of an elephant. One says the elephant is like a pillar, another like a rope, another like a fan. Each is right about what he touched. Jain thinkers used the story to teach that truth has many sides.",
+    "link": "An X-ray picture, a thermal picture and a photograph of one hand are each correct and each partial. Putting them side by side tells more than any one."
+   },
+   {
+    "source": "Jakob von Uexküll, a biologist, in his writings on the worlds of animals, early 1900s",
+    "teaching": "He wrote that every animal lives inside a world made by what that animal can sense and do, and that there are as many such worlds as there are kinds of animals.",
+    "link": "The bee's ultraviolet marks and the viper's infrared glow are measured facts that fit his idea. He was a scientist making an argument, and other biologists think he drew the worlds too far apart."
+   }
+  ],
+  "science": [
+   {
+    "text": "All electromagnetic waves, from radio to gamma rays, are the same kind of wave and differ only in wavelength.",
+    "status": "settled"
+   },
+   {
+    "text": "What light is, beneath its wave and particle behaviour, has no agreed account.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Scientific realists, such as the physicist Steven Weinberg",
+   "view": "The world exists and has its own structure whether or not anyone senses it. Our eyes are limited, but instruments have removed that limit, and physics now describes light as it is, for any observer. On this view the lesson shows the weakness of eyes, and says nothing about consciousness."
+  },
+  "practice": {
+   "title": "Feel the light you cannot see",
+   "mins": 3,
+   "say": "Sit with your child near a window where daylight comes in, out of direct Sun. Say: 'Close your eyes. Hold your palms up and open. Without looking, find the side the light comes from.' Wait a few breaths. 'Your skin is sensing infrared. Now breathe in slowly and think of light your skin cannot feel and your eyes cannot see. Radio waves are passing through this room and through you right now.' Wait three breaths. 'Open your eyes. You see only a small part of what is here.' Then ask: 'What do you think this room would look like to a bee?'",
+   "kid": "Sit near a window, out of the Sun. Close your eyes and hold your palms up. Feel which side the light comes from. Breathe slowly five times, and remember that radio waves are passing through you now."
+  },
+  "ask": [
+   "If you could add one more kind of light to your eyes, which would you choose, and what would you look at first?",
+   "The remote's light was there before you looked through the camera. What else might be there that you have no camera for?",
+   "Is a thing less real if no living being can sense it?"
+  ],
+  "art": "A child with closed eyes and upturned palms near a window, with faint waves of many lengths passing through the room, and a bee and a small snake at the window sill each looking in."
+ },
+ "open_questions": [
+  {
+   "q": "What is light, beneath its wave and particle behaviour?",
+   "why_open": "Quantum physics predicts every experiment on light exactly. Physicists still disagree about what picture of reality, if any, lies behind the sums."
+  },
+  {
+   "q": "Do the weak radio waves and microwaves from phones have any effect on living cells over a lifetime?",
+   "why_open": "Their photons cannot break molecules, and large studies have found no clear harm. But mobile phones have been in heavy use for only a few decades, so long-term studies continue."
+  },
+  {
+   "q": "Is any dose of ionising radiation, however small, harmful?",
+   "why_open": "At very small doses any effect is too small to measure against the natural background. Safety rules assume a small risk, and scientists debate whether that is right."
+  },
+  {
+   "q": "Why do scorpions glow under ultraviolet light?",
+   "why_open": "Ideas include helping scorpions sense how much light is around, or the glow being a side effect of how the outer covering hardens. Tests have not settled it."
+  },
+  {
+   "q": "What does a bee or a bird experience when detecting ultraviolet?",
+   "why_open": "Scientists can measure which wavelengths an eye responds to. Nobody has a way to find out what the seeing is like for the one who sees."
+  },
+  {
+   "q": "Is there a shortest or a longest possible wavelength of light?",
+   "why_open": "No limit has been observed. Some theories about the smallest structure of space suggest there may be a shortest length, but none has been tested."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: many views, India first, underdogs credited, say where science runs out"
+  ],
+  "science": [
+   "NASA Science, 'Tour of the Electromagnetic Spectrum'",
+   "World Health Organization pages on ultraviolet radiation and the UV index, and on electromagnetic fields and public health",
+   "International Agency for Research on Cancer, 2011 classification of radiofrequency electromagnetic fields",
+   "Nobel Prize pages: Physics 1901 (Röntgen), 1909 (Marconi and Braun), 1930 (Raman), 1978 (Penzias and Wilson); Chemistry 1995 (Crutzen, Molina, Rowland)",
+   "National Centre for Radio Astrophysics, Pune: pages on the Giant Metrewave Radio Telescope and the Ooty Radio Telescope",
+   "Indian Space Research Organisation pages on AstroSat",
+   "Biographical accounts of Jagadish Chandra Bose, G. N. Ramachandran, Jocelyn Bell Burnell, Eunice Foote and Narinder Singh Kapany",
+   "Karl von Frisch, 'Bees: Their Vision, Chemical Senses and Language'"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. Many phone rear cameras filter out infrared, so the steps must say to try the front camera first, and to test with a remote before starting. The steel box test depends on the box and the signal strength, so wrapping the phone fully in kitchen foil is the surer backup. No mains electricity is used: the remote and phone run on their own cells. The lesson never asks the child to look at the Sun, to handle an ultraviolet lamp or to go near an X-ray source. The card on the palm near a hot tava needs an adult and the hand held to the side.",
+  "main_investigation": "What Stops the Light You Cannot See?: the child points a TV or set-top box remote at a phone's front camera in a dim room and should see the remote's infrared lamp flash on the screen. The child predicts and then tests which things let the infrared through: a sheet of paper, a dark plastic carry bag, a plastic tumbler of water, a hand, a steel plate. Then a second phone is called while the first lies in a cardboard box, a plastic box and a closed steel box or a full wrap of kitchen foil, to find what stops radio waves. The child compares the two lists with what stops visible light. Backup if no remote is at home: do only the radio wave part.",
+  "verify": [
+   "Visible light runs from about 400 nanometres (violet) to about 700 nanometres (red). About 1,500 waves of red light cross one millimetre.",
+   "A human hair is about 100 times wider than a wave of red light.",
+   "FM waves about 3 metres. TV remote infrared a little under a thousandth of a millimetre (about 940 nanometres).",
+   "Herschel found infrared in 1800 and the thermometer beyond red read highest. Ritter found ultraviolet in 1801 with a silver compound.",
+   "Émilie du Châtelet's essay on fire in the 1730s suggested different colours carry different heat and that unseen rays may exist.",
+   "About half of the Sun's energy reaching the ground is infrared.",
+   "Human body glow strongest at about a hundredth of a millimetre. Sun's surface about 5,500 degrees Celsius.",
+   "Malabar pit viper has infrared-sensing pits and lives in the Western Ghats.",
+   "India Meteorological Department uses infrared satellite pictures of clouds at night.",
+   "Skin makes vitamin D with ultraviolet. Ordinary window glass stops much of the burning ultraviolet.",
+   "Ozone layer about 15 to 35 kilometres up. Molina and Rowland's warning in 1974. Farman, Gardiner and Shanklin's report in 1985. Montreal agreement in 1987. Nobel Prize 1995.",
+   "Honeybees detect ultraviolet, blue and green and not red. Karl von Frisch's colour training from the 1910s and polarised light work in the 1940s. Scorpions glow under ultraviolet.",
+   "People without an eye lens reporting seeing some ultraviolet.",
+   "Röntgen's discovery in November 1895, the picture of Anna Bertha Röntgen's hand, and that he did not patent it.",
+   "Clarence Dally's death in 1904. Marie Curie's X-ray cars with Irène in the First World War.",
+   "A chest X-ray dose is similar to a few days of natural background radiation.",
+   "The Braggs about 1912. Dorothy Hodgkin's penicillin and insulin structures. Ramachandran and Kartha's collagen structure in Madras in 1954.",
+   "AstroSat launched in 2015 and observes X-rays and ultraviolet. The Chandra X-ray telescope is named after S. Chandrasekhar.",
+   "Rosalind Franklin and Raymond Gosling's DNA X-ray picture in 1952.",
+   "Villard found gamma rays in 1900. Gamma rays used for cancer treatment and for sterilising medical supplies and some spices.",
+   "Microwave oven waves about 12 centimetres. Percy Spencer story about 1945.",
+   "Hertz about 1887. J. C. Bose's 1895 public demonstration in Kolkata with a bell and gunpowder, millimetre waves, and his not patenting most work. Marconi's Nobel Prize in 1909 and the claim about Bose's detector in the 1901 signal.",
+   "Jansky about 1932. Jocelyn Bell's pulsar in 1967 ticking every 1.3 seconds and the 1974 Nobel Prize.",
+   "Giant Metrewave Radio Telescope near Pune: 30 dishes of 45 metres across about 25 kilometres, led by Govind Swarup. Ooty Radio Telescope built in 1970.",
+   "Hanle in Ladakh as a high, dry observatory site. James Webb Space Telescope observes infrared.",
+   "Tube lights turn ultraviolet into visible light with a coating. Indian bank notes have features that glow under ultraviolet.",
+   "Raman and Krishnan in 1928 in Kolkata. Nobel Prize 1930. National Science Day on 28 February.",
+   "Penzias and Wilson in 1964, the pigeon droppings, Nobel Prize 1978. Early light stretched about a thousand times to a wavelength of a millimetre or two.",
+   "Ibn al-Haytham about 1020 CE. Young's two-slit experiment in the early 1800s. Planck 1900, Einstein 1905. Bohm 1952.",
+   "Eunice Foote's 1856 experiment and John Tyndall's measurements.",
+   "Narinder Singh Kapany's fibre optics work in the 1950s. Charles Kao 1966 and Nobel Prize 2009.",
+   "Ultraviolet lamps in household water purifiers damage the DNA and RNA of microbes.",
+   "IARC's 2011 'possibly carcinogenic' grouping of radio-frequency fields.",
+   "Kena Upanishad's opening section on that which the eye does not see but by which the eye sees. The blind men and the elephant in early Buddhist and Jain traditions. Uexküll's 'Umwelt'."
+  ],
+  "flashcard_words": [
+   "wave", "wavelength", "crest", "nanometre", "electromagnetic wave", "electromagnetic spectrum", "visible light", "photon", "energy", "infrared", "absorb", "thermal camera", "ultraviolet", "melanin", "vitamin D", "DNA", "UV index", "sunscreen", "ozone", "ozone layer", "X-ray", "radiographer", "ionising radiation", "dose", "crystal", "X-ray crystallography", "gamma ray", "nucleus", "microwave", "radio wave", "radio telescope", "pulsar", "atmosphere", "fluorescence", "Raman effect", "false-colour image", "cosmic microwave background", "polarised light", "quantum physics", "detector"
+  ]
+ }
+}
