@@ -77,7 +77,7 @@ Slide a steel spoon handle under the tight lid of a tin and press down on the bo
 ### The turning effect of a force grows with its distance from the fulcrum · *defined*
 **Definition:** The turning effect of a force is the force multiplied by its distance from the fulcrum. Scientists call this the moment of the force.
 
-A force on a lever does not simply push. The force tries to turn the lever round the fulcrum. How well it turns depends on two things: how big the force is, and how far from the fulcrum it acts. Double the distance, and the same force turns twice as well. That is why the door was hard to open near the hinges. Your finger was perhaps 5 centimetres from the fulcrum. At the handle your finger is about 80 centimetres away, sixteen times farther. So the same push has sixteen times the turning effect.
+A force on a lever does not simply push. The force tries to turn the lever round the fulcrum. How well it turns depends on two things: how big the force is, and how far from the fulcrum it acts. Double the distance, and the same force turns twice as well. That is why the door was hard to open near the hinges. Your finger was perhaps 5 centimetres from the fulcrum. At the handle of a usual home door your finger is about 80 centimetres away, sixteen times farther. So the same push has sixteen times the turning effect.
 - e.g. A long spanner loosens a tight nut that a short spanner cannot move.
 - e.g. A tap with a long handle is easier to turn than a tap with a small round knob.
 - e.g. Door handles are fixed at the edge far from the hinges. A handle in the middle would need twice the push.

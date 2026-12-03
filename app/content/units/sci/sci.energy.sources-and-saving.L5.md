@@ -110,7 +110,7 @@ The Sun rises every morning with a fresh supply of light. The Sun also heats the
 - e.g. The rise and fall of the sea, the tides, can turn machines too. The pull of the Moon and the Sun keeps the tides coming.
 - e.g. A forest cut faster than its trees can grow back stops being renewable.
 - **Astronomers:** Even the Sun is not for ever. The Sun has enough fuel to shine for about 5 billion more years. So 'renewable' means renewable on the time scale of people, forests and rivers, which is very much shorter.
-- **Forest communities such as the Soliga people of the Biligiriranga hills in Karnataka:** Some forest communities say they gather only dry, fallen wood and leave the living trees. In this way of thinking, a source is renewable only if people take no more than the forest gives back.
+- **Families of the Biligiriranga hills in Karnataka, among them the Soliga people, and the forest department:** Soliga and other families there cook with forest wood. Cutting standing trees for fuel has been banned in the sanctuary since 1987. The fuelwood that is collected comes from trees that died on their own or were broken by wind or elephants. In this way of thinking, a source is renewable only if people take no more than the forest gives back.
 ### Electricity is a carrier of energy, made from other sources · *defined*
 **Definition:** Electricity is a way of carrying energy through wires. It is made from a source such as coal, falling water, wind, sunlight or uranium. It must be used almost at the moment it is made.
 
@@ -259,7 +259,7 @@ A coal station can burn more coal when people want more light. Nobody can ask th
 ### Who uses how much: energy is shared very unequally · *defined*
 **Definition:** People in different countries, and different families in one country, use very different amounts of energy. The harm from energy use does not fall mainly on those who use the most.
 
-Divide all the electricity India uses in a year by the number of people. Each person's share is about 1,300 units. The world's average share is nearly three times that. By the usual account, the United States uses about 12,000 units, many times India's. Inside India the gap is as wide. One home runs three air conditioners. Another has one bulb, and some have had to study by a kerosene lamp. Yet floods, heat waves and failed rains from a hotter Earth strike poor families hardest. So saving energy is a different duty for different people.
+Divide all the electricity India uses in a year by the number of people. Each person's share is about 1,300 units. The world's average share is nearly three times that. By the usual account, the United States uses about 12,700 units, many times India's. Inside India the gap is as wide. One home runs three air conditioners. Another has one bulb, and some have had to study by a kerosene lamp. Yet floods, heat waves and failed rains from a hotter Earth strike poor families hardest. So saving energy is a different duty for different people.
 - e.g. At the Barefoot College in Tilonia, Rajasthan, village women, many of them grandmothers who never went to school, train as solar engineers. They return home and light their villages with solar lamps.
 - e.g. A solar panel gives nearly free electricity for 20 years or more, but the whole price must be paid on the first day.
 - e.g. Flying burns a great deal of fuel for each passenger, far more than the same trip by train.

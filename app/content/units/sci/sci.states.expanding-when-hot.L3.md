@@ -68,7 +68,7 @@ Heat a steel spoon, a cup of oil or the air in a bottle. Each one ends up a litt
 Take a steel ruler one metre long and make it 10 degrees Celsius hotter. It grows by about a tenth of a millimetre, which is about the thickness of a sheet of paper. Now take a railway rail 13 metres long. On a winter dawn the rail may be at 10 degrees Celsius. In the summer afternoon sun it can reach about 60 degrees. That is 50 degrees hotter, and the rail grows by about 8 millimetres. A whole kilometre of rail would grow by about 60 centimetres. So the longer the thing, the more the small change matters.
 - e.g. The sum for the rail: 13 metres times 12 millionths times 50 degrees comes to about 0.008 metres, which is 8 millimetres.
 - e.g. A steel bridge 500 metres long, heated by 40 degrees Celsius, grows by about 24 centimetres.
-- e.g. The Eiffel Tower in Paris is made of iron. Estimates say it stands roughly 10 to 15 centimetres taller on a hot summer day than on a cold winter day. Nobody measures it every day, so this is an estimate.
+- e.g. The Eiffel Tower in Paris is made of iron and stands a little taller on a hot summer day. Reports differ on how much: the tower's own website says a few millimetres, and some news reports say 10 to 15 centimetres. Nobody measures it every day.
 ### A solid expands in every direction, so a hole in it grows too · *defined*
 **Definition:** A heated solid gets longer, wider and thicker, all by the same share. A hole in the solid gets bigger by that share as well.
 
