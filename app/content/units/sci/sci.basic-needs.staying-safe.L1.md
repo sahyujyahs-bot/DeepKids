@@ -88,7 +88,7 @@ Let go of a ball, and the ball goes down. The Earth pulls everything towards the
 - e.g. A grinding stone, a pressure cooker and a full water pot are kept low, where they have nowhere to fall.
 - e.g. Toys left on a step can make the next person trip, so steps are kept clear.
 - e.g. A coconut tree drops coconuts and heavy leaves. People do not sit or park right under one.
-- **Isaac Newton, in England, in 1687:** He found the rule for how strongly gravity pulls, and the rule works for a falling pot and for the Moon. He wrote that he would make no guess about what causes the pull.
+- **Isaac Newton, in England, in 1687:** He found the rule for how strongly gravity pulls, and the rule works for a falling pot and for the Moon. He later wrote that he had not found what causes the pull, and that he would not guess.
 - **Albert Einstein, in 1915:** He described gravity in a new way, as a bending of space and time. Both descriptions predict a falling pot very well. Why there is gravity at all is still an open question.
 ### Medicines and cleaners can look like sweets and drinks, so only a grown-up gives them · *defined*
 **Definition:** A medicine helps the body only when the right person takes the right amount. A poison is anything that harms the body when it gets inside.
@@ -143,7 +143,7 @@ Sometimes a heart thumps, a tummy feels tight, or hands feel cold. The body want
 ### 112 is the number to call when someone is badly hurt or in danger · *defined*
 **Definition:** An emergency is a time when someone needs help at once. In India the emergency number is 112.
 
-An emergency is when someone is badly hurt, very ill or in danger, and help is needed at once. First call out for a grown-up near you. If no grown-up can help, call 112 from any phone. The call is free. 112 can send the police, an ambulance or the fire service. Say your name. Say where you are, or name a big thing near you, such as a school, a temple or a shop. Say what has happened. Then stay on the phone and answer the questions. There is also 1098, called Childline. This is a free helpline for children who need help or someone to talk to.
+An emergency is when someone is badly hurt, very ill or in danger, and help is needed at once. First call out for a grown-up near you. If no grown-up can help, call 112 from any phone. The call is free. 112 can send the police, an ambulance or the fire service. Say your name. Say where you are, or name a big thing near you, such as a school, a temple or a shop. Say what has happened. Then stay on the phone and answer the questions. There is also 1098, called Childline. In many places this is a free helpline for children who need help or someone to talk to.
 - e.g. Smoke filling a room, a person who has fallen and cannot get up, and a person who will not wake up are emergencies.
 - e.g. A lost pencil, a quarrel and a small scrape are for a grown-up at home or at school.
 - e.g. 112 is never for a game. A false call can keep helpers away from someone who needs them.
@@ -155,7 +155,7 @@ In a shared place, what one person does reaches others. A peel dropped on the st
 - e.g. Covering a cough with your elbow keeps germs from reaching the people near you.
 - e.g. Saying 'excuse me', 'please' and 'thank you' tells the people around you what you are about to do.
 - **Umasvati, in the Tattvartha Sutra, verse 5.21, a Jain text more than 1,500 years old:** Living beings exist by helping one another. No being lives by their own effort alone.
-- **A herd of Asian elephants:** When a herd senses danger, the grown elephants usually gather round the calves. Each elephant's place in the ring helps to keep the others safe.
+- **A herd of Asian elephants:** When a herd senses danger, the grown elephants often gather round the calves. Each elephant's place in the ring helps to keep the others safe.
 ### Everyone makes mistakes, so engineers build safety into things · *defined*
 **Definition:** A safety design is a change to a thing or a place that protects people even when someone makes a mistake.
 

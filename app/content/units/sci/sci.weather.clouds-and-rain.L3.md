@@ -108,7 +108,7 @@ A plant's roots draw water from the soil. The water travels up the stem to the l
 **Definition:** Air that rises spreads out into the thinner air above, and air that spreads out gets colder.
 
 Air high up is thinner, because less air is pressing down on it from above. When air rises, it spreads out into that thinner air. Air that spreads out cools. You can feel this. Air sprayed from a can feels cold because it has just spread out. Climb a mountain and the air gets cooler by about 6 degrees Celsius for each kilometre. A mountain top is a little nearer to the Sun, and it is still colder. Air rises for three main reasons: the ground below is hot, a mountain is in the way, or heavier air has pushed underneath.
-- e.g. Ooty is about 2,200 metres above sea level, and is usually about 10 degrees Celsius cooler than Coimbatore on the plain below.
+- e.g. Ooty is about 2,200 metres above sea level, and is usually about 8 to 10 degrees Celsius cooler than Coimbatore on the plain below.
 - e.g. On a hot afternoon, air over a tarred road or a dry field rises in an invisible column. Kites and eagles circle in such columns to gain height.
 - e.g. Monsoon winds that meet the Western Ghats are forced to rise, and they cool as they go up.
 ### Cooled vapour turns back into liquid: condensation · *defined*
@@ -118,7 +118,7 @@ In cool air, water molecules move more slowly. When they meet, more of them stay
 - e.g. Dew on grass and on parked scooters at sunrise is vapour that condensed in the cool of the night.
 - e.g. A cold bottle from the fridge gets wet outside faster on a damp day than on a dry day.
 - e.g. Look at a field of puffy clouds: their bottoms usually sit at one level, like cotton on a glass shelf.
-- **Scientists who study the fog-basking beetle of the Namib Desert:** This beetle lives where almost no rain falls. It faces the morning fog wind, and drops of fog gather on its back and roll towards its mouth. Scientists think that tiny bumps on the shell help the drops to form. For the beetle, condensation is drinking water.
+- **Scientists who study the fog-basking beetle of the Namib Desert:** This beetle lives where almost no rain falls. It faces the morning fog wind and tilts its body head-down, and drops of fog gather on its back and roll towards its mouth. Scientists once thought that tiny bumps on the shell did the work, and now think that the head-down stance matters more. For the beetle, condensation is drinking water.
 - **Villagers who use fog nets in parts of Chile and Morocco:** Fine mesh nets are hung on hills where fog blows in. Fog drops gather on the mesh, run into a gutter and fill a tank. People use the same change that makes dew, on purpose, to get water in dry places.
 ### Each cloud drop forms on a speck: dust, salt, smoke, pollen or a bacterium · *defined*
 **Definition:** A cloud drop forms around a tiny solid or liquid speck floating in the air. Scientists call these specks condensation nuclei.
@@ -127,7 +127,7 @@ Vapour does not easily turn into a drop in empty, clean air. It needs something 
 - e.g. Fog in North Indian cities in winter is thicker when the air is full of smoke, because smoke gives the vapour more specks to gather on.
 - e.g. Sea spray dries into tiny salt specks that drift up and start cloud drops over the ocean.
 - e.g. A single cloud drop is so small that about a hundred of them side by side would span the thickness of a coin.
-- **Kalidasa, in the Meghaduta, verse 5, about 1,600 years ago:** The poet asks what a cloud is, and answers: a coming together of smoke, light, water and wind. Three of the four match what science lists today: specks, water and moving air. He was writing a poem, and he was not reporting an experiment.
+- **Kalidasa, in an early verse of the Meghaduta, probably 1,500 to 1,600 years ago:** The poet asks what a cloud is, and answers: a coming together of smoke, light, water and wind. Three of the four match what science lists today: specks, water and moving air. He was writing a poem, and he was not reporting an experiment.
 - **David Sands, a plant scientist in the USA, in 1982:** He proposed that some bacteria who live on leaves get lifted into clouds. There they help ice to form, and they come down with the rain onto new plants. In 2008 Brent Christner found such bacteria in snow and rain around the world. How much rain they help to make is not yet known.
 ### A cloud is a crowd of tiny drops or ice crystals, and fog is a cloud on the ground · *defined*
 **Definition:** A cloud is a very large number of tiny drops of liquid water, or tiny crystals of ice, floating in the air.
@@ -189,12 +189,12 @@ Rain is measured by its depth. If rain fell on a flat floor and none ran away, h
 - e.g. A gauge is kept in the open, away from walls and trees, which would block or drip extra rain.
 - **Kautilya's Arthashastra, Book 2, about 2,000 years ago:** It tells the king's officers to keep a bowl of a fixed width at the storehouse to measure rain. It lists how much rain different regions should get for a good crop. It is among the oldest known records of measuring rain.
 - **The court of King Sejong in Korea, in 1441 CE:** Standard rain gauges of one size were sent to every province, and the readings were reported to the capital. This made one of the first rain-measuring networks.
-- **Anna Mani, a physicist of the India Meteorological Department:** After 1948 she led the making of weather instruments in India, including rain gauges, to one standard. Before her work, most had to be bought from abroad.
+- **Anna Mani, a physicist of the India Meteorological Department:** After 1948 she led the making of weather instruments in India, so that more could be built at home. Before her work, most had to be bought from abroad.
 ### Rain falls very unevenly across India, and mountains are one reason · *defined*
 **Definition:** When wind is forced up a mountain side, it cools and drops its rain there. The far side stays drier and is called a rain shadow.
 
 Mawsynram in Meghalaya gets about 11,800 millimetres of rain in a year. Jaisalmer in Rajasthan gets less than 250. Mountains explain much of this. Moist wind from the sea meets a mountain and is forced to rise. It cools, clouds form and the rain falls on that side. By the time the air crosses the top, it has lost much of its water. As it sinks on the far side it gets hotter and drier. That drier side is called a rain shadow.
-- e.g. Agumbe, on the sea-facing side of the Western Ghats in Karnataka, gets more than 7,000 millimetres a year. Bengaluru, further inland, gets about 1,000.
+- e.g. Agumbe, on the sea-facing side of the Western Ghats in Karnataka, gets about 7,000 millimetres a year. Bengaluru, further inland, gets about 1,000.
 - e.g. Mangaluru on the coast gets about 3,500 millimetres. Much of the Deccan plateau behind the Ghats gets less than a quarter of that.
 - e.g. The hills of Meghalaya stand in the path of wet winds from the Bay of Bengal, which is why Mawsynram and Cherrapunji are so wet.
 ### The monsoon is a yearly change of winds that brings most of India's rain in four months · *defined*
@@ -224,7 +224,7 @@ About half of India's farmland has no canal or well and depends on rain alone. F
 ### The monsoon differs from year to year, and it is changing · *debated*
 No two monsoons are alike. In about 1904, Gilbert Walker, the head of India's weather office, began searching world weather records for a pattern. He found that air pressure over the Pacific Ocean and the Indian Ocean swings like a see-saw. In years when the eastern Pacific Ocean is hotter than usual, called El Niño years, India's monsoon is often weak. But not always: 1997 had a very strong El Niño and a normal monsoon. Now the whole Earth is getting hotter. Hotter air can carry more vapour. What that will do to India's rain is not settled.
 - e.g. For each degree Celsius that air gets hotter, it can carry about 7 parts in every hundred more vapour before clouds form.
-- e.g. A study led by Roxy Mathew Koll in Pune, in 2017, found that very heavy rain events over central India were changing. They had become about three times as common since 1950.
+- e.g. A study led by Roxy Mathew Koll in Pune, in 2017, found that widespread extreme rain events over central India were changing. They had become about three times as common since 1950.
 - e.g. The same region had slightly less rain in total over those years: fewer rainy days, and heavier rain on some of them.
 - **Scientists who expect more rain:** Hotter seas give more vapour, and hotter air carries more of it to the land. Most computer models show India's total monsoon rain rising later in this century.
 - **Scientists who point to the records so far:** Measured rain over parts of India fell slightly in the second half of the 20th century. Smoke and haze, changes in land use and a fast-heating Indian Ocean may all weaken the winds. The models and the records do not yet agree.
@@ -240,7 +240,7 @@ Most of India's rain falls in a few months, and people need water in all twelve.
 ### The water cycle is many paths with very different waiting times, and people are part of it · *defined*
 **Definition:** The water cycle is the movement of Earth's water between sea, air, land, ice, the ground and living beings. Water takes many different paths and stays in each place for a very different time.
 
-School pictures show water going round one neat circle: sea, cloud, rain, river, sea. The real journey has many paths. Most rain, more than three-quarters, falls straight back onto the sea. A molecule of water stays in the air for about 9 days on average. In a river it may stay for weeks, and in the ocean for about 3,000 years. In deep groundwater it can stay for thousands of years, and ice in Antarctica has kept water for more than 8 lakh years. Living beings and people are paths too. Dams, canals, borewells, taps and drains now move a large share of the land's water.
+School pictures show water going round one neat circle: sea, cloud, rain, river, sea. The real journey has many paths. Most rain, more than three-quarters, falls straight back onto the sea. A molecule of water stays in the air for about 5 to 10 days on average, depending on how it is counted. In a river it may stay for weeks, and in the ocean for about 3,000 years. In deep groundwater it can stay for thousands of years, and ice in Antarctica has kept water for more than 8 lakh years. Living beings and people are paths too. Dams, canals, borewells, taps and drains now move a large share of the land's water.
 - e.g. About 97 parts in every 100 of Earth's water are salty. Most of the fresh water is locked in ice or lies under the ground.
 - e.g. A sip of water may hold molecules that were in a cloud last month and others that were deep in the sea a thousand years ago.
 - e.g. In 2022 the United States Geological Survey redrew its well-known water cycle picture to include towns, farms, dams and factories.
@@ -518,7 +518,7 @@ And she wondered something else. The cloud had come too early for Mumtaz akka an
 ### a4 · Rain in India: five bars on one page (25 min)
 - **record:** Keep the page with the five bars. Write one sentence on what it shows, and one reason that the rain is so uneven.
 - **a4s1 (5 min)**  
-  *Parent does:* Draw a baseline on the page. Write five places along it. They are Mawsynram in Meghalaya, Agumbe, Mangaluru and Bengaluru in Karnataka, and Jaisalmer in Rajasthan. Here is about how much rain each gets in a year. Mawsynram gets about 11,800 millimetres. Agumbe gets more than 7,000. Mangaluru gets about 3,500. Bengaluru gets about 1,000. Jaisalmer gets less than 250.  
+  *Parent does:* Draw a baseline on the page. Write five places along it. They are Mawsynram in Meghalaya, Agumbe, Mangaluru and Bengaluru in Karnataka, and Jaisalmer in Rajasthan. Here is about how much rain each gets in a year. Mawsynram gets about 11,800 millimetres. Agumbe gets about 7,000. Mangaluru gets about 3,500. Bengaluru gets about 1,000. Jaisalmer gets less than 250.  
   *Parent says:* India's rain is very uneven. We will draw five bars to see how uneven. The numbers are about, and you can check them in an atlas.  
   *Child mode:* Write the five places along the baseline.
   - Note: These numbers are rounded and are about. Check them in an atlas or on the India Meteorological Department's pages. Rain varies from year to year.
@@ -837,4 +837,4 @@ Shade, Rain and Wind (sci.weather.L3): Topic-level song for Weather L3
 - Laurette Piani and others, Science, 2020.
 - Luke Howard, 'On the Modifications of Clouds', 1802 to 1803. John Aitken, 1880. Tor Bergeron, 1930s.
 - Pierre Perrault, 'De l'origine des fontaines', 1674. Bernard Palissy, 1580.
-- Thirukkural 11 and 17, Chandogya Upanishad 6.10, Tao Te Ching 8, Meghaduta verse 5, Arthashastra Book 2, Brihat Samhita.
+- Thirukkural 11 and 17, Chandogya Upanishad 6.10, Tao Te Ching 8, Meghaduta (an early verse), Arthashastra Book 2, Brihat Samhita.

@@ -42,7 +42,7 @@
    "description": "The vibrating drum skin pushes the air beside it. That air pushes the air next to it, and the push goes on like this, all the way to your ear. Inside your ear a thin skin called the eardrum vibrates in the same pattern. The air from the drum does not fly to you. Only the push travels. Think of a row of children holding hands. One squeezes the next hand, and the squeeze runs down the row while every child stays in place. Sound needs something to pass the push along. Where there is nothing, there is no sound.",
    "examples": [
     "On the Moon there is almost no air, so astronauts standing side by side talk by radio.",
-    "About 1660, in England, Robert Boyle and Robert Hooke pumped the air out of a glass jar with a ticking watch inside. The ticking faded away.",
+    "By the usual account, about 1660, in England, Robert Boyle and Robert Hooke pumped the air out of a glass jar with a ticking watch inside. The ticking faded away.",
     "A fan's wind is air that travels. A sound is a push that travels through air that stays."
    ],
    "perspectives": [
@@ -77,7 +77,7 @@
    "concept": "Sound travels through solid things, often better than through air",
    "status": "defined",
    "definition": "A solid, such as wood, steel or a tight string, passes sound on faster than air does.",
-   "description": "Put your ear on a wooden table and scratch the far end with a fingernail. The scratch is loud. In a solid, the tiny bits are packed close and held together. A push passes along quickly and loses little on the way. In steel, sound travels about fifteen times as fast as in air. A string telephone works in this way. The voice shakes the cup, the cup shakes the tight string, and the string shakes the far cup. If the string hangs loose, the shake dies out.",
+   "description": "Put your ear on a wooden table and scratch the far end with a fingernail. The scratch is loud. In a solid, the tiny bits are packed close and held together. A push passes along quickly and loses little on the way. In steel, sound travels more than fifteen times as fast as in air. A string telephone works in this way. The voice shakes the cup, the cup shakes the tight string, and the string shakes the far cup. If the string hangs loose, the shake dies out.",
    "examples": [
     "A doctor's stethoscope carries the soft sounds of the heart and lungs through a tube to the doctor's ears. René Laennec in France made the first one in 1816.",
     "A knock on a wall or a water pipe can be heard in the next flat.",
@@ -86,7 +86,7 @@
    "perspectives": [
     {
      "who": "Caitlin O'Connell-Rodwell's studies of elephants",
-     "explanation": "An elephant's low rumble also travels through the ground. Caitlin O'Connell-Rodwell, a scientist in the USA, found that elephants sense these shakes in the ground through their feet and trunks, and respond to them."
+     "explanation": "An elephant's low rumble also travels through the ground. Caitlin O'Connell-Rodwell, a scientist in the USA, found that elephants respond to these shakes in the ground. She thinks they sense them through their feet and trunks."
     },
     {
      "who": "Evelyn Glennie, a musician from Scotland who is deaf",
@@ -143,7 +143,7 @@
      "explanation": "A bat flying at night sends out calls and listens to the echoes. From the echoes they know the place, size and movement of a moth. This is called echolocation, and for a bat an echo is a way of seeing."
     },
     {
-     "who": "The builders of Gol Gumbaz, finished about 1656 CE",
+     "who": "The builders of Gol Gumbaz, whose work stopped in 1656 CE",
      "explanation": "They made a round gallery under the dome where a whisper travels along the curved wall to the far side. Nobody has found a record that says if they planned the echo or found it afterwards."
     }
    ],
@@ -300,7 +300,7 @@
   },
   {
    "claim": "The click patterns of sperm whales are a language.",
-   "who": "Researchers of Project CETI, including Shane Gero, since 2020",
+   "who": "Researchers of Project CETI, including Shane Gero, in recent years",
    "for": "Whale families use their own sets of click patterns. The whales change the rhythm and speed of the patterns and combine them in many ways.",
    "against": "Nobody has shown that any pattern stands for a thing or an idea. The patterns may only say who is calling and which family they belong to.",
    "status": "debated",
@@ -386,8 +386,8 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time, people believed that bats find their way in the dark with very sharp eyes. It was believable, because every animal people knew steered by sight. In the 1790s in Italy, Lazzaro Spallanzani found that bats who could not see still flew between hanging threads without touching them. A doctor in Switzerland, Louis Jurine, then found that bats with plugged ears bumped into things. Spallanzani repeated the test and agreed. But the bats seemed silent, so most scientists refused to believe that ears could guide flight. The famous French scientist Georges Cuvier said that bats must feel their way by touch, and his view won for more than a hundred years. In 1938, at Harvard in the USA, a student named Donald Griffin took bats to the physicist George Pierce. Pierce had built a machine that could detect sounds too high for human ears. The 'silent' bats were calling loudly. With Robert Galambos, Griffin showed that bats listen to the echoes of their own calls. In 1944 he named this echolocation.",
-  "who": "Lazzaro Spallanzani, Louis Jurine, Georges Cuvier, George Pierce, Donald Griffin, Robert Galambos",
+  "story": "For a long time, people believed that bats find their way in the dark with very sharp eyes. It was believable, because every animal people knew steered by sight. In the 1790s in Italy, Lazzaro Spallanzani found that bats who could not see still flew between hanging threads without touching them. A doctor in Switzerland, Louis Jurine, then found that bats with plugged ears bumped into things. Spallanzani repeated the test and agreed. But the bats seemed silent, so most scientists refused to believe that ears could guide flight. Many scientists then said that bats must feel their way by touch, and this view lasted for more than a hundred years. In 1938, at Harvard in the USA, a student named Donald Griffin took bats to the physicist George Pierce. Pierce had built a machine that could detect sounds too high for human ears. The 'silent' bats were calling loudly. With Robert Galambos, Griffin showed that bats listen to the echoes of their own calls. In 1944 he named this echolocation.",
+  "who": "Lazzaro Spallanzani, Jurine, George Pierce, Donald Griffin, Robert Galambos",
   "when": "The 1790s to 1944",
   "wrong_idea": "Bats find their way in the dark by sharp eyesight, or by touch."
  },
@@ -484,27 +484,9 @@
   "note": "Written on paper and not tried at home. No mains electricity, no flame and no railway tracks are used anywhere. Nothing is pushed into an ear: the string is held on the small flap in front of the ear opening. The water test uses a sealed plastic bag held against the ear, so no child's head goes under water.",
   "main_investigation": "The Spoon Bell Test. Tie a steel spoon to the middle of about one metre of cotton string. Round 1: hold the two ends of the string away from the ears, let the spoon swing gently against a table edge, and listen through the air. The child guesses what will change when the string touches the ears, and says why. Round 2: wrap one end of the string round each first finger, press the fingers on the small flaps in front of the ear openings (not inside the ears), and let the spoon swing against the table edge in the same way. The spoon should now sound deep and long, like a large bell. Then compare paths for one soft scratch: through the air, with an ear on the table, through the tight string, through a loose string, and through a sealed plastic bag of water held against the ear. Fair test: the same spoon, the same swing from the same height, three tries on each path, because one try can be a fluke. Expected: the string and the table should carry the sound much better than the air, and a loose string should carry very little. Backup: if the bell note is weak, use a bigger spoon or a steel ladle, and thin cotton string in place of wool or nylon.",
   "verify": [
-   "Speed of sound: about 340 metres each second in air, about 1,500 in water, and about fifteen times the air figure in steel.",
-   "Echo distance of about 17 metres.",
-   "Boyle and Hooke's air-pump test with a watch, about 1660.",
-   "René Laennec's stethoscope, 1816.",
-   "Colladon and Sturm on Lake Geneva, 1826.",
-   "Gol Gumbaz at Vijayapura finished about 1656 CE, with its whispering gallery.",
-   "Musical pillars of the Vittala temple at Hampi.",
-   "C. V. Raman's study of the mridangam and tabla, about 1920.",
-   "Wallace Sabine's hall measurements, about 1900.",
-   "Caitlin O'Connell-Rodwell (ground vibrations sensed by elephants) and Katy Payne (1984, low elephant calls).",
-   "Evelyn Glennie's description of hearing as a kind of touch.",
-   "Ganges river dolphin: nearly blind, swims on the side, clicks too high for humans, called 'xihu' in Assamese.",
-   "Human hearing range about 20 to 20,000 shakes each second. Snakes sense ground vibrations through the jaw. Many moths hear bat calls.",
-   "Human hair cells do not regrow, and those of birds and fish do.",
-   "Decibel figures: whisper about 30, talking about 60, heavy traffic about 85.",
-   "Spallanzani and Jurine in the 1790s, Cuvier's touch idea, Griffin, Pierce and Galambos 1938 to 1944.",
-   "Appel and Cocroft 2014. Gagliano 2017. Project CETI and Shane Gero. Rauscher, Shaw and Ky 1993.",
-   "WHO noise guidelines 2018.",
-   "Brihadaranyaka Upanishad 2.4.7, Rumi's Masnavi opening, Hakuin's koan, Tarka Sangraha on akasha, the Nyaya ripple picture and the Mimamsa and Nyaya dispute: wording of each paraphrase.",
-   "George Berkeley, 1710.",
-   "The official acoustics definition of 'sound' gives both the vibration and the sensation."
+   "Checked 3 Dec 2026: unverified, the Boyle and Hooke ticking-watch test in the air pump (about 1660) was not found in a source. The text now says 'by the usual account'.",
+   "Checked 3 Dec 2026: unverified, the Mimamsa and Nyaya dispute about whether sound is eternal, and the Tarka Sangraha line on akasha, were not found in a source.",
+   "Checked 3 Dec 2026: unverified, the wording of Rumi's Masnavi opening was not retrieved. The text is a plain paraphrase."
   ],
   "flashcard_words": [
    "sound",

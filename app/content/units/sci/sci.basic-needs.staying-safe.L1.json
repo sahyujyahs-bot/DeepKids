@@ -96,7 +96,7 @@
    "perspectives": [
     {
      "who": "Isaac Newton, in England, in 1687",
-     "explanation": "He found the rule for how strongly gravity pulls, and the rule works for a falling pot and for the Moon. He wrote that he would make no guess about what causes the pull."
+     "explanation": "He found the rule for how strongly gravity pulls, and the rule works for a falling pot and for the Moon. He later wrote that he had not found what causes the pull, and that he would not guess."
     },
     {
      "who": "Albert Einstein, in 1915",
@@ -239,7 +239,7 @@
    "concept": "112 is the number to call when someone is badly hurt or in danger",
    "status": "defined",
    "definition": "An emergency is a time when someone needs help at once. In India the emergency number is 112.",
-   "description": "An emergency is when someone is badly hurt, very ill or in danger, and help is needed at once. First call out for a grown-up near you. If no grown-up can help, call 112 from any phone. The call is free. 112 can send the police, an ambulance or the fire service. Say your name. Say where you are, or name a big thing near you, such as a school, a temple or a shop. Say what has happened. Then stay on the phone and answer the questions. There is also 1098, called Childline. This is a free helpline for children who need help or someone to talk to.",
+   "description": "An emergency is when someone is badly hurt, very ill or in danger, and help is needed at once. First call out for a grown-up near you. If no grown-up can help, call 112 from any phone. The call is free. 112 can send the police, an ambulance or the fire service. Say your name. Say where you are, or name a big thing near you, such as a school, a temple or a shop. Say what has happened. Then stay on the phone and answer the questions. There is also 1098, called Childline. In many places this is a free helpline for children who need help or someone to talk to.",
    "examples": [
     "Smoke filling a room, a person who has fallen and cannot get up, and a person who will not wake up are emergencies.",
     "A lost pencil, a quarrel and a small scrape are for a grown-up at home or at school.",
@@ -267,7 +267,7 @@
     },
     {
      "who": "A herd of Asian elephants",
-     "explanation": "When a herd senses danger, the grown elephants usually gather round the calves. Each elephant's place in the ring helps to keep the others safe."
+     "explanation": "When a herd senses danger, the grown elephants often gather round the calves. Each elephant's place in the ring helps to keep the others safe."
     }
    ],
    "art": "A bus stop with people in a queue, a child putting a banana peel in a bin, and a street dog resting undisturbed nearby.",
@@ -534,23 +534,9 @@
   "note": "Written on paper and not tried at home. Checked for: calm tone, no blame, no role-play of danger, no question that asks a child about their own experience, no family shape assumed, 112 before 1098, no mains electricity, 'heat' used for heat. The card on trusted grown-ups includes one gentle line on uneasy touch, with no detail. Parents may wish to read that card first.",
   "main_investigation": "The Look-Alike Tumblers Test. Out of the child's sight, a grown-up fills three same-sized clear plastic tumblers with drinking water, and stirs one teaspoon of salt into one and one teaspoon of sugar into another until both are clear. The child looks from every side, guesses which is which and says why, without tasting or smelling. The grown-up then puts one spoonful from each tumbler on a labelled steel plate by a sunny window. Over a day or two the plain water should dry to nothing, the salt water should leave a white crust and the sugar water should leave a sticky patch. Add-on: two steel tumblers, one of cold water and one of warm (not hot) tap water, look the same until touched. Finding: looking alone cannot tell what is inside a thing or whether it is hot, and the grown-up who made the tumblers knew all along. Backup for damp weather: spread each spoonful thin and wait one more day. The child tastes nothing unless the grown-up, who made the tumblers from kitchen food, says so.",
   "verify": [
-   "112 is India's single emergency number (police, fire, ambulance), launched across India in 2019, free from any phone.",
-   "Childline 1098 began in Mumbai in 1996, started by Jeroo Billimoria. Check its present working alongside 112.",
-   "Henri Breault and the press-and-turn child-resistant cap, Canada, 1967.",
-   "Nils Bohlin, three-point seat belt, 1959, design shared freely by his company.",
-   "Sweden's Vision Zero adopted in 1997.",
-   "Ellen Sandseter's risky-play research beginning 2007.",
-   "Sam Peltzman 1975 on risk compensation.",
-   "Mineka and Cook, 1980s, monkeys learning fear of snakes by watching.",
-   "The US National Center for Missing and Exploited Children no longer teaches 'stranger danger'.",
-   "Thirukkural 435, Tattvartha Sutra 5.21, Dhammapada verse 21 (chapter 2), Enchiridion section 1: wording of each paraphrase.",
-   "The Charaka Samhita teaching on poison and medicine (given without a verse number) and Paracelsus on dose.",
-   "Newton 1687 'no guess about the cause' and Einstein 1915.",
-   "Pit vipers sense heat with facial pits. Elephant herds gather round calves when alarmed. House geckos regrow tails.",
-   "Search teams teach lost children to stay in one place.",
-   "India drives on the left, so the lesson says to look both ways and then each way again, and never only one way.",
-   "India drives on the left, so the lesson says to look both ways and then each way again. Check this wording against current road-safety advice.",
-   "The gentle line on uneasy touch in the trusted grown-up card (not in the packet): calm and non-graphic, says to say no, move away and tell a trusted grown-up. The founder may wish to keep or remove it. Also Childline's message to children that telling is the right thing, and the Charaka Samhita teaching on poison and medicine."
+   "Checked 3 Dec 2026: unverified, Childline 1098 is being joined with 112 in stages (nine states and union territories in the first phase, from 2023). Whether 1098 still answers on its own in every state was not confirmed.",
+   "Checked 3 Dec 2026: unverified, Childline's message to children that telling is the right thing was not found in an official source.",
+   "Founder decision, not a fact check: the gentle line on uneasy touch in the trusted grown-up card (not in the packet) is calm and non-graphic, and says to say no, move away and tell a trusted grown-up. Keep or remove it? Parents may wish to read that card first."
   ],
   "flashcard_words": [
    "safe",
