@@ -16,7 +16,7 @@ function P(d) { if (!PC[d]) { mp.setAttribute('d', d); PC[d] = { p: new Path2D(d
 
 // ink line that can draw itself (p 0..1), double-stroked, with a soft glow
 function ink(c, d, o = {}) {
-  const col = o.col || INK, w = o.w || 1.4, p = o.p == null ? 1 : o.p, q = P(d), r = rng(o.seed || 7);
+  const col = o.col || INK, w = o.w || 1.4, p = Math.min(o.p == null ? 1 : o.p, E.drawT == null ? 1 : clamp((E.drawT - ((o.seed || 0) % 7) * .06) / 1.2)), q = P(d), r = rng(o.seed || 7);
   if (p <= 0) return;
   c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
   c.shadowColor = o.gcol || col; c.shadowBlur = o.glow == null ? 1.5 : o.glow;
@@ -28,9 +28,18 @@ function ink(c, d, o = {}) {
   }
   c.restore();
 }
+const BR = [0, 1, 2].map((k) => { const b = document.createElement('canvas'); b.width = b.height = 400; const g = b.getContext('2d'), r = rng(50 + k), A = -.5 + k * .45;
+  g.lineCap = 'round'; for (let i = 0; i < 900; i++) { const x = r() * 400, y = r() * 400, L = 14 + r() * 60, a = A + (r() - .5) * .5, lt = r() < .5;
+    g.strokeStyle = lt ? 'rgba(255,248,230,' + (.08 + r() * .22) + ')' : 'rgba(10,6,30,' + (.08 + r() * .2) + ')'; g.lineWidth = 1.5 + r() * 7;
+    g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + Math.cos(a) * L * .5 + (r() - .5) * 6, y + Math.sin(a) * L * .5 + (r() - .5) * 6, x + Math.cos(a) * L, y + Math.sin(a) * L); g.stroke(); }
+  for (let i = 0; i < 2500; i++) { g.fillStyle = r() < .5 ? 'rgba(255,255,255,.18)' : 'rgba(0,0,0,.18)'; g.fillRect(r() * 400, r() * 400, 1 + r() * 2, 1); } return b; });
 function wash(c, d, fill, o = {}) {
-  const q = P(d); c.save(); if (o.blur) c.filter = 'blur(' + o.blur + 'px)';
-  c.globalAlpha = o.alpha == null ? 1 : o.alpha; c.globalCompositeOperation = o.comp || 'source-over'; c.fillStyle = fill; c.fill(q.p); c.restore();
+  const q = P(d), fade = E.drawT == null ? 1 : clamp((E.drawT - .5 - ((o.seed || 0) % 5) * .12) / 1.1);
+  if (fade <= 0) return;
+  c.save(); if (o.blur) c.filter = 'blur(' + o.blur + 'px)';
+  c.globalAlpha = (o.alpha == null ? 1 : o.alpha) * fade; c.globalCompositeOperation = o.comp || 'source-over'; c.fillStyle = fill; c.fill(q.p);
+  if (o.tex !== false && !o.comp && !o.blur) { c.clip(q.p); c.globalCompositeOperation = 'overlay'; c.globalAlpha = (o.texA || .55) * fade; const b = BR[(o.seed || d.length) % 3]; const px = (d.length * 37) % 400; c.drawImage(b, -px, -px, 800, 800); c.drawImage(b, 800 - px, -px, 800, 800); c.drawImage(b, -px, 800 - px, 800, 800); c.drawImage(b, 800 - px, 800 - px, 800, 800); }
+  c.restore();
 }
 const scratch = document.createElement('canvas'); scratch.width = W * 2; scratch.height = H * 2;
 // pen hatching inside a shape, fading out along a direction (shadow side)

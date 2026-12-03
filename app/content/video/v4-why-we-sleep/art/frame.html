@@ -3,27 +3,52 @@
 @font-face{font-family:"Rozha One";src:url(../fonts/rozha-one-latin-400-normal.woff2)}
 @font-face{font-family:Mukta;font-weight:600;src:url(../fonts/mukta-latin-600-normal.woff2)}
 body{margin:0;background:#000}canvas{display:block}</style>
-<svg width="0" height="0" style="position:absolute"><filter id="gou" x="0" y="0" width="100%" height="100%">
-<feTurbulence type="fractalNoise" baseFrequency="0.012 0.09" numOctaves="3" seed="4" result="n"></feTurbulence>
-<feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"></feDisplacementMap>
-<feComponentTransfer in="d"><feFuncR type="discrete" tableValues="0 .07 .14 .21 .28 .36 .43 .5 .57 .64 .71 .79 .86 .93 1"></feFuncR><feFuncG type="discrete" tableValues="0 .07 .14 .21 .28 .36 .43 .5 .57 .64 .71 .79 .86 .93 1"></feFuncG><feFuncB type="discrete" tableValues="0 .07 .14 .21 .28 .36 .43 .5 .57 .64 .71 .79 .86 .93 1"></feFuncB></feComponentTransfer>
+<svg width="0" height="0" style="position:absolute"><filter id="gou" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.012 0.08" numOctaves="3" seed="4" result="n"></feTurbulence>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G" result="d"></feDisplacementMap>
+<feColorMatrix in="d" type="matrix" values=".3 .59 .11 0 0 .3 .59 .11 0 0 .3 .59 .11 0 0 0 0 0 1 0" result="l"></feColorMatrix>
+<feComponentTransfer in="l" result="gm"><feFuncR type="table" tableValues=".06 .2 .55 .95 1"></feFuncR><feFuncG type="table" tableValues=".08 .25 .48 .63 .94"></feFuncG><feFuncB type="table" tableValues=".18 .44 .63 .48 .85"></feFuncB></feComponentTransfer>
+<feComposite in="d" in2="gm" operator="arithmetic" k1="0" k2="0.74" k3="0.26" k4="0"></feComposite>
 </filter></svg><canvas id=cv></canvas>
-<script src=engine.js></script><script src=scenes.js></script>
+<script src=engine.js></script><script src=people.js></script><script src=scenes.js></script><script src=scenes2.js></script><script src=scenes3.js></script><script src=scenes4.js></script><script src=timeline.js></script>
 <script>
 const K=+(new URLSearchParams(location.search).get('k')||2);
 const cv=document.getElementById('cv');cv.width=540*K;cv.height=960*K;
-const c=cv.getContext('2d');
-window.draw=async(name,t)=>{await document.fonts.load('17px Caveat');await document.fonts.load('30px "Rozha One"');await document.fonts.load('600 18px Mukta');
- c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);c.setTransform(K,0,0,K,0,0);
- SCENES[name](c,t);blue(c,t,name);E.post(c,cv,t,{bloom:.12,grain:.2});return true};
-function blue(c,t,name){const s=document.createElement('canvas');s.width=cv.width;s.height=cv.height;const g=s.getContext('2d');g.drawImage(cv,0,0);
- c.save();c.setTransform(1,0,0,1,0,0);c.filter='url(#gou) saturate(1.1)';c.drawImage(s,0,0);c.filter='none';c.globalCompositeOperation='screen';c.fillStyle='rgba(30,70,150,.42)';c.fillRect(0,0,cv.width,cv.height);c.restore();
- c.save();c.setTransform(K,0,0,K,0,0);
- // blueprint paper: grid, guide circles, axes, ticks (thin chalk lines)
- c.strokeStyle='rgba(200,225,255,.10)';c.lineWidth=.6;for(let x=0;x<=540;x+=30){c.beginPath();c.moveTo(x,0);c.lineTo(x,960);c.stroke()}for(let y=0;y<=960;y+=30){c.beginPath();c.moveTo(0,y);c.lineTo(540,y);c.stroke()}
- c.strokeStyle='rgba(235,245,255,.32)';c.lineWidth=.9;const r=E.rng(name.length*7);
- for(let i=0;i<3;i++){c.beginPath();c.arc(270+(r()-.5)*60,480+(r()-.5)*160,140+i*70+Math.sin(t*.5+i)*3,0,6.3);c.stroke()}
- c.setLineDash([6,5]);c.beginPath();c.moveTo(270,20);c.lineTo(270,940);c.moveTo(14,480);c.lineTo(526,480);c.stroke();c.setLineDash([]);
- for(let y=60;y<900;y+=20){c.beginPath();c.moveTo(14,y);c.lineTo(y%100==0?30:22,y);c.stroke()}
- c.restore();}
+const c=cv.getContext('2d');const buf=document.createElement('canvas');buf.width=cv.width;buf.height=cv.height;const bc=buf.getContext('2d');
+const fonts=async()=>{await document.fonts.load('17px Caveat');await document.fonts.load('30px "Rozha One"');await document.fonts.load('600 18px Mukta')};
+function paper(t){ // blueprint paper over everything: faint grid, guide circles, ticks
+ c.save();c.setTransform(K,0,0,K,0,0);c.strokeStyle='rgba(200,225,255,.06)';c.lineWidth=.6;
+ for(let x=0;x<=540;x+=30){c.beginPath();c.moveTo(x,0);c.lineTo(x,960);c.stroke()}for(let y=0;y<=960;y+=30){c.beginPath();c.moveTo(0,y);c.lineTo(540,y);c.stroke()}
+ c.strokeStyle='rgba(235,245,255,.13)';c.lineWidth=.8;for(let i=0;i<2;i++){c.beginPath();c.arc(270,480,190+i*90+Math.sin(t*.4+i)*4,0,6.3);c.stroke()}
+ c.strokeStyle='rgba(235,245,255,.25)';for(let y=60;y<900;y+=20){c.beginPath();c.moveTo(12,y);c.lineTo(y%100==0?28:20,y);c.stroke()}c.restore()}
+function grade(){bc.setTransform(1,0,0,1,0,0);bc.clearRect(0,0,buf.width,buf.height);bc.drawImage(cv,0,0);c.save();c.setTransform(1,0,0,1,0,0);c.filter='url(#gou) saturate(1.18) contrast(1.06)';c.drawImage(buf,0,0);c.filter='none';c.restore()}
+function drawShot(sh,T,ctx){const l=T-sh.a,o=sh.o(l,T);E.t=l;E.drawT=sh.paint?l:null;ctx.save();ctx.setTransform(K,0,0,K,0,0);sh.cam(l,T)(ctx);if(o.blur>.3)ctx.filter='blur('+o.blur+'px)';SCENES[sh.s](ctx,l,o);ctx.restore();E.drawT=null;return o}
+window.frame=async(T,env)=>{await fonts();E.spk=null;E.amp=0;
+ if(env){for(const k in env){const s=T-env[k].t0,i=Math.floor(s*24);if(i>=0&&i<env[k].v.length&&env[k].v[i]>E.amp){E.amp=env[k].v[i];E.spk=k}}}
+ c.setTransform(1,0,0,1,0,0);c.fillStyle='#000';c.fillRect(0,0,cv.width,cv.height);
+ const sh=shotsAt(T);let last=sh[sh.length-1],o;
+ if(sh.length>1&&last.xf){const k=E.ease((T-last.a)/last.xf);drawShot(sh[sh.length-2],T,c);bc.setTransform(1,0,0,1,0,0);bc.clearRect(0,0,buf.width,buf.height);bc.fillStyle='#000';bc.fillRect(0,0,buf.width,buf.height);o=drawShot(last,T,bc);c.save();c.setTransform(1,0,0,1,0,0);c.globalAlpha=k;c.drawImage(buf,0,0);c.restore()}
+ else o=drawShot(last,T,c);
+ grade();paper(T);
+ const wh=last.white?Math.min(1,last.white(T-last.a,T)):0;if(wh>0){c.save();c.setTransform(1,0,0,1,0,0);c.globalCompositeOperation='screen';c.fillStyle='rgba(255,236,190,'+wh+')';c.fillRect(0,0,cv.width,cv.height);c.globalCompositeOperation='source-over';c.fillStyle='rgba(255,250,235,'+Math.max(0,wh*1.4-.4)+')';c.fillRect(0,0,cv.width,cv.height);c.restore()}
+ bubbles(T,env);
+ if(last.s==='end'){c.save();c.setTransform(K,0,0,K,0,0);c.fillStyle='rgba(8,6,24,'+(.55*o.txt)+')';c.fillRect(0,0,540,960);c.textAlign='center';c.shadowColor='rgba(0,0,0,.9)';c.shadowBlur=10;
+  c.globalAlpha=o.txt;c.fillStyle='#fff6e0';c.font='36px "Rozha One"';c.fillText('Nobody knows',270,330);c.fillText('why we sleep.',270,375);
+  c.globalAlpha=E.seg(T-last.a,2,3.2);c.fillStyle='#ffd98a';c.font='32px "Rozha One"';c.fillText('What do you think?',270,450);
+  c.globalAlpha=o.url;c.font='600 20px Mukta';c.fillStyle='#e8ecff';c.fillText('DeepKids  ·  app.deepkids.in',270,880);c.restore()}
+ E.post(c,cv,T,{bloom:.14,grain:.18,vig:.55});
+ const fi=Math.min(E.clamp(T/1.2),E.clamp((TL.END-T)/1.0));if(fi<1){c.save();c.setTransform(1,0,0,1,0,0);c.fillStyle='rgba(0,0,0,'+(1-fi)+')';c.fillRect(0,0,cv.width,cv.height);c.restore()}
+ return true};
+function wrap(txt,maxW){const w=txt.split(' '),L=[];let cur='';for(const x of w){const tryL=cur?cur+' '+x:x;if(c.measureText(tryL).width>maxW&&cur){L.push(cur);cur=x}else cur=tryL}L.push(cur);return L}
+function bubbles(T,env){if(!env)return;c.save();c.setTransform(K,0,0,K,0,0);c.font='600 24px Mukta';
+ for(const k in env){const sp=env[k].spans;if(!sp)continue;for(const [a,b,txt] of sp){const t0=env[k].t0+a-.15,t1=env[k].t0+b+.45;if(T<t0||T>t1)continue;
+  const al=Math.min(E.clamp((T-t0)/.2),E.clamp((t1-T)/.25)),pop=.92+.08*E.ease(E.clamp((T-t0)/.25));const [bx,by,tx,ty]=TL.BUB[k];
+  const L=wrap(txt,380),lh=30,w=Math.max(...L.map(l=>c.measureText(l).width))+44,h=L.length*lh+26;
+  c.save();c.globalAlpha=al;c.translate(bx,by);c.scale(pop,pop);
+  const x0=-w/2,y0=-h/2,r=22;c.beginPath();c.moveTo(x0+r,y0);c.arcTo(x0+w,y0,x0+w,y0+h,r);c.arcTo(x0+w,y0+h,x0,y0+h,r);
+  const dx=(tx-bx)/pop,dy=(ty-by)/pop,down=dy>0;if(down){c.lineTo(14,y0+h);c.lineTo(dx*.35,y0+h+28);c.lineTo(-6,y0+h)}c.arcTo(x0,y0+h,x0,y0,r);c.arcTo(x0,y0,x0+w,y0,r);c.closePath();
+  if(!down){}c.fillStyle='rgba(255,250,238,.95)';c.shadowColor='rgba(0,0,10,.5)';c.shadowBlur=14;c.fill();c.shadowBlur=0;c.strokeStyle='#1f2440';c.lineWidth=2;c.stroke();
+  if(!down){c.beginPath();c.moveTo(-8,y0+2);c.lineTo(dx*.3,y0-26);c.lineTo(10,y0+2);c.fillStyle='rgba(255,250,238,.95)';c.fill();c.stroke()}
+  c.fillStyle='#1f2440';c.textAlign='center';c.textBaseline='middle';L.forEach((l,i)=>c.fillText(l,0,y0+13+lh/2+i*lh));c.restore()}}c.restore()}
+window.draw=async(name,t)=>{await fonts();E.t=t;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);c.setTransform(K,0,0,K,0,0);SCENES[name](c,t,{});grade();paper(t);E.post(c,cv,t,{bloom:.14,grain:.18});return true};
 </script>

@@ -1,12 +1,15 @@
-# Why do we sleep? Script and voice plan (draft for the founder)
-Vertical 1080x1920, about 80 s. Almost no on-screen text. Characters speak; no narrator.
+# Why do we sleep? Final script (v1 video, 90 s, 1080x1920)
+Voices: Piper (free, offline). Lines and timings in voice/lines.tsv and voice/cues.json.
 
-1. Night room (0-12 s). Child (sleepy): "Mama, why do we sleep?"  Mother (softly): "Hmm. Let me tell you what others say." Camera pushes into the lamp flame.
-2. The sea (12-30 s). Dolphin mother, to her calf: "I don't know, baby. But I rest half my brain at a time, with one eye open, so I can keep coming up to breathe, and stay with you." (Show her open eye.)
-3. Seminar (30-44 s). Scientist (woman): "In mice, the sleeping brain was washed clean. Others think sleep tidies memories, or saves energy. We are still asking." Caption: Nedergaard lab, 2013, in mice. Other scientists think: tidying memories, saving energy.
-4. Lab (44-58 s). Fly (small, shaky voice): "I don't know the answer. But does your wanting to know it make it right to hurt me?"
-5. Ashram (58-72 s). Label: "A tradition's teaching" (separate from the science). Uddalaka to Shvetaketu: "When a person sleeps, my dear, he becomes one with the True; he has gone to his own self. That is why we say svapiti." (final wording after checking a public-domain translation, see sources.md)
-6. Back in the room (72-88 s). Mother: "I once read in Charaka's Ayurveda: when the mind and the senses are tired, they pull back from the world, and then we sleep. And sleep is one of the three supports of life." Child falls asleep. End line: "Nobody knows why we sleep. What do you think?"  Then DeepKids, app.deepkids.in.
+| Time | Scene | Who (Piper voice) | Line |
+|---|---|---|---|
+| 0-8 | Night room, lamp light | Child (alba, pitched up) | "Amma... why do we sleep?" |
+| 8-21 | The sea; her half-awake brain; push into her open eye; she rises with her calf to breathe | Dolphin mother (jenny_dioco) | "I don't know, baby. But I rest half my brain at a time, with one eye open, so I can keep coming up to breathe... and stay with you." |
+| 20-34 | Seminar: Maiken Nedergaard; slide: brain washed, then awake vs asleep | Maiken Nedergaard (cori), her own words from the 2013 University of Rochester release | "The brain only has limited energy at its disposal, and it appears that it must choose between two different functional states: awake and aware, or asleep and cleaning up." |
+| 34-43 | Lab, macro: the fly in her shaken tube | Fly (kristin, pitched up) | "I don't know the answer. But does your wanting to know it... make it right to hurt me?" |
+| 43-48 | Back to the room; camera pushes into the lamp flame | - | - |
+| 48-67 | Out of the sacred fire: ashram, banyan, golden hour. Label: a tradition's teaching | Uddalaka Aruni (alan, lowered) | Max Muller's translation (1879, public domain): "Learn from me the true nature of sleep. When a man sleeps here, then, my dear son, he becomes united with the True. He is gone to his own Self. Therefore they say, svapiti: he sleeps." |
+| 67-84 | Back through the flame to the room; the child falls asleep | Mother (alba) | "I once read in Charaka's Ayurveda: when the mind and the senses are tired, they pull back from the world... and then we sleep. And sleep is one of the three supports of life." |
+| 83-90 | End | on screen | "Nobody knows why we sleep. What do you think?" DeepKids, app.deepkids.in |
 
-## Voice plan (nothing generated yet)
-Piper is not installed here; I would install it (free) and use en_GB-alba-medium and other free Piper voices, one per character: child (alba, higher pitch), mother (alba), dolphin (a calm low voice, slowed), scientist (a clear woman's voice), fly (alba, pitched up, small), Uddalaka (a deep slow voice), boy silent. Or you record some or all; I would keep your recording as it is. Check after: ffmpeg volumedetect mean about -16 dB, audio and video lengths equal.
+Music: a tanpura drone, the ocean and soft swells, all synthesised in art/music.py (no outside audio).
