@@ -1,0 +1,5 @@
+{"unit":"sci.sky.birth-of-solar-system.L4","ops":[
+{"op":"set","path":"explanations.15.examples.1","value":"In 2018 scientists reported zircon crystals about 4.2 billion years old in rock from the Singhbhum region of Odisha. The rock itself is younger, about 3.4 billion years, so the crystals are older grains that it carries inside."},
+{"op":"set","path":"sources.science.9","value":"Santosh Vadawale and others, 'Chandrayaan-3 APXS elemental abundance measurements at lunar high latitude', Nature, 2024"},
+{"op":"set","path":"playtest.verify","value":["Checked 2026-12-03: untested home effect, not a web fact: a hand pump's lower barrel warms after 30 fast strokes (written with 'should'; part of the warmth may be friction)"]}
+]}

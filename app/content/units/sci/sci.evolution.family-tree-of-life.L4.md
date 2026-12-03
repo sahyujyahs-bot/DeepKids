@@ -35,7 +35,7 @@
 - **Branch**: A line in a tree drawing that stands for a family line going back in time. *e.g.* The branch that ends at the crow runs back through all the crow's ancestors.
 - **Fork**: A place in a tree drawing where one line splits into two. It stands for the common ancestor of everyone on the branches above it. *e.g.* The fork where the lion and tiger lines join is their most recent common ancestor.
 - **Fossil**: A trace of old life kept in rock, such as a bone, a shell, a leaf or a footprint. *e.g.* A leaf pressed into stone shows a plant who lived long ago.
-- **Feature**: A part or habit of a body that you can check, such as a backbone, hair or feathers. *e.g.* Hair is a feature of a cat, a bat and a child. A frog does not have it.
+- **Feature**: A part or habit of a body that you can check, such as a backbone, hair or feathers. *e.g.* Hair is a feature of a cat, a bat and a child. A frog has neither hair nor milk.
 - **Nested groups**: Groups inside bigger groups, like boxes inside boxes. *e.g.* Cats are inside mammals, and mammals are inside animals with backbones.
 - **Vertebrate**: An animal with a backbone. *e.g.* A rohu, a frog, a crow and you are all vertebrates.
 - **Mammal**: An animal with hair who feeds her babies on milk. *e.g.* A cat, a bat, a dolphin and a child are all mammals.
@@ -118,7 +118,7 @@ Take a rohu, a frog, a gecko, a crow, a cat, a bat and yourself. All seven have 
 ### The same bones lie inside an arm, a wing and a flipper · *defined*
 **Definition:** Homologous parts are parts of different animals built from the same pieces. They match because they come from one part in a common ancestor.
 
-Your arm has one bone above the elbow, two below it, a cluster of small wrist bones, and then finger bones. A cat's front leg has the same set, and the cat walks on it. A bat's wing has the same set, with finger bones as long as the bat's body and skin stretched between them. A whale's flipper has the same set inside a paddle. The jobs are different: holding, walking, flying and swimming. A designer starting fresh would not use one plan for all four. The shared plan makes sense if all four animals inherited one limb from a common ancestor, and each line reshaped it.
+Your arm has one bone above the elbow, two below it, a cluster of small wrist bones, and then finger bones. A cat's front leg has the same set, and the cat walks on that leg. A bat's wing has the same set, with finger bones as long as the bat's body and skin stretched between them. A whale's flipper has the same set inside a paddle. The jobs are different: holding, walking, flying and swimming. A designer starting fresh would not use one plan for all four. The shared plan makes sense if all four animals inherited one limb from a common ancestor, and each line reshaped it.
 - e.g. A crow's wing also has one bone, then two bones, but only three finger bones, joined together.
 - e.g. A giraffe's long neck has seven neck bones, the same number as yours and a mouse's. Each bone is much longer.
 - e.g. Some whales have small hip bones deep inside the body, with no hind legs attached. Their ancestors walked on land.
@@ -224,10 +224,10 @@ Drawing the tree of life is unfinished work. Scientists have named about 20 lakh
 ### People use family trees of life to track diseases, find medicines and choose what to protect · *defined*
 **Definition:** A tree of relatedness is a working tool. It lets people predict what an unstudied species is like from what their relatives are like.
 
-Close cousins tend to share features, including ones nobody has looked for yet. For example, if the skin of one frog species holds a chemical that fights germs, chemists check her close cousins first, since they may hold a similar one. This makes the tree useful. When a new illness spreads, scientists read the DNA of the virus from many patients and draw the family tree of the virus. The tree shows where the virus came from and how fast new forms arise. When a plant yields a useful medicine, chemists search that plant's close relatives for similar ones. And people who protect wildlife use the tree to notice species who sit alone on a long branch, with no close relatives left. Losing such a species loses a whole old branch.
+Close cousins tend to share features, including ones nobody has looked for yet. For example, one frog species may hold a germ-fighting chemical in her skin. Chemists check her 2 or 3 closest cousins first, since they may hold a similar one. This makes the tree useful. When a new illness spreads, scientists read the DNA of the virus from many patients and draw the family tree of the virus. The tree shows where the virus came from and how fast new forms arise. When a plant yields a useful medicine, chemists search that plant's close relatives for similar ones. And people who protect wildlife use the tree to notice species who sit alone on a long branch, with no close relatives left. Losing such a species loses a whole old branch.
 - e.g. When COVID-19 began in 2019, laboratories around the world, including in India, sent in samples. Family trees of the virus were redrawn from them again and again.
 - e.g. Each year, trees of influenza viruses help decide which forms the next vaccine should prepare the body for.
-- e.g. The Zoological Society of London keeps a list of species who are both rare and alone on an old branch. The purple frog is on it.
+- e.g. The Zoological Society of London keeps a list of species who are both rare and alone on an old branch. The purple frog is on that list.
 
 ## Mostly agreed
 - Fossils of animals who stand between two living groups turn up in rocks of the predicted age. *How we know:* In 2004, Neil Shubin, Edward Daeschler and Farish Jenkins went looking for an animal between fish and four-limbed animals. They chose rocks in Arctic Canada about 37 crore years old, because the tree said the fork should lie near that time. There they found Tiktaalik, a fish with a flat head, a neck and wrist-like bones in the fins.
@@ -282,7 +282,7 @@ A family tree is drawn from plain evidence: shared bones, shared hair, shared co
 - *big:* The mosquito who bites you and the brinjal on your plate are both your distant cousins. Does being related to someone change how you should treat them? (hint: Think about how people treat close family, distant family and strangers. Is relatedness the reason, or is it something else?)
 - *deep:* You grouped the bat with the cat because of hair and milk, and not with the crow because of wings. How do we decide which likeness counts? (hint: Count how many features agree with each grouping. Then ask whether counting is enough.)
 - *deep:* If genes can pass sideways, and whole cells have merged, is 'tree' still the right picture of life? What would you draw in its place? (hint: Try a net, a river with channels that split and rejoin, or a banyan whose branches grow back into the ground.)
-- *big:* By the strict rule of branches, a crow is a dinosaur and you are a kind of fish. Should everyday words change when science finds something new? (hint: Think about what a fish seller needs from the word 'fish', and what a scientist needs from it.)
+- *big:* By the strict rule of branches, a crow is a dinosaur and you are a kind of fish. Should everyday words change when science finds something new? (hint: Think about what a fish seller needs from the word 'fish', and what a scientist needs from the word.)
 - *big:* Every one of your ancestors, back to the first cells, lived long enough to have young. Not one failed. What do you make of that? (hint: It is equally true of the ant on the floor. Does that change how the fact feels?)
 - *deep:* All known life uses one code. Does that mean life began only once, or that only one beginning has left descendants? How could anyone tell the difference? (hint: Think about what evidence a second beginning would leave behind, and where you would look for it.)
 - *deep:* If a species is partly a line that people draw, are the species real, or only the single living beings? (hint: Think about colours in a rainbow. The colours shade into each other, yet red and blue are plainly different.)
@@ -437,7 +437,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
   *Child mode:* Write cat, bat, crow and frog on four cards. A grown-up cuts the strips. Tape one card to the end of each of four strips.
   - Note: If you have no paper fasteners, tie strips together with a knot of wool through the holes, loosely enough to turn. If you have no card, fold stiff paper twice to make a strip.
 - **a2s2 (7 min)**  
-  *Parent does:* Put the end holes of the cat strip, the bat strip and one spare strip (the stem) on top of each other. Push a paper fastener through all three. This is the first fork. Do the same with the stem, the crow strip and a second spare strip, then with that stem, the frog strip and a third spare strip, which is the root. Check that every joint turns.  
+  *Parent does:* Put the end holes of the cat strip, the bat strip and one spare strip (the stem) on top of each other. Push a paper fastener through all three. This is the first fork. Do the same with the stem, the crow strip and a second spare strip. Then do it with that stem, the frog strip and a third spare strip, which is the root. Check that every joint turns.  
   *Parent says:* Cat and bat join first. Then the crow joins them. Last, the frog joins all three. Does the tree you built have the cousins in the right order?  
   *Child mode:* Join the strips at three forks. The joints must turn. Cat and bat join first, then the crow, then the frog.
   - Note: This is the order a feature table gives: hair and milk joins the cat and the bat. Then a water-bag egg joins the crow. Last the frog, whose eggs have no shell.
@@ -467,7 +467,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
 ### a4 · Look-alikes or relatives? Two clues for each pair (15 min)
 - **record:** Draw two columns, 'Probably close cousins' and 'Look-alikes only'. Write the six pairs in the columns, with the second clue for each.
 - **a4s1 (4 min)**  
-  *Parent does:* Write these six pairs on slips, one pair on each. The pairs are bat and crow, dolphin and shark, cat and tiger, butterfly and crow, dolphin and cow, and mushroom and a tree. Read each pair and say how they look alike.  
+  *Parent does:* Write these six pairs on slips, one pair on each. The pairs are bat and crow, dolphin and shark, cat and tiger, butterfly and crow, dolphin and cow, mushroom and tree. Read each pair and say how they look alike.  
   *Parent says:* Two animals can look alike for different reasons. We will look for a second clue in each pair. What clue could you check inside a body?  
   *Child mode:* Write the six pairs on slips. For each pair, say how they look alike.
   - Note: Second clues: hair and milk (a mammal's feature), a backbone, and how the animal gets food. Pairs: bat and crow look alike by wings, but the bat has hair and milk like a cat. Dolphin and shark look alike by shape, but the dolphin has hair and milk like a cow. Cat and tiger share nearly everything. Butterfly and crow have wings, but the butterfly has no backbone. Dolphin and cow share milk. A mushroom and a tree stay in one place, but DNA puts the mushroom nearer to animals.
@@ -583,7 +583,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
 15. (odd) Which is the odd one out: a bat's wing, a child's arm, a whale's flipper, a butterfly's wing?  
    **Answer:** The butterfly's wing, because that wing is not built from arm bones. *Why:* The first three hold the same bones, one then two then wrist and finger bones. A butterfly's wing is a thin sheet of her outer skin with no limb bones inside.
 ### Evidence and look-alikes (stretch) (stretch, 15 questions)
-1. (mcq) Cat and bat meet at fork F1. F1 meets the gecko at F2, and F2 meets the frog at F3. Which pair is most distant?  
+1. (mcq) F1 joins the cat and bat. F2 adds the gecko. F3 adds the frog. Which pair is most distant?  
    Options: Cat and frog / Cat and bat / Cat and gecko  
    **Answer:** Cat and frog. *Why:* The pair that must go down to the lowest fork are the most distant. The cat and the frog meet only at F3. The cat and bat meet at F1, and the cat and gecko at F2.
 2. (truefalse) If two animals share a feature, they must share a recent common ancestor.  
@@ -612,7 +612,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
 13. (mcq) Why are the tips of the tree a little fuzzy?  
    Options: Scientists have not looked at them / Where one species ends is partly a line people draw / Species keep changing into each other daily  
    **Answer:** Where one species ends is partly a line people draw. *Why:* Many definitions of a species exist and none fits every case. The tip is blurred because the question of where one kind ends is partly a choice. It is not because nobody has looked, and species do not change into each other in a day.
-14. (write) A friend says humans are on top because we are cleverest. Give two reasons from the tree against 'top', and one thing in her favour.  
+14. (write) A friend says we are on top because we are cleverest. Give two tree reasons against 'top', and one for her.  
    **Answer:** Two reasons, such as: all tips alive today have had the same time to change, and a bacterium's line is as old as ours. In her favour: humans do some things, such as writing, that no other being does.. *Why:* A strong answer gives reasons from the tree, and is fair to the friend by naming something true in what she says.
 15. (odd) Which is the odd one out: a tree, a bush, a web, a ladder?  
    **Answer:** A ladder, because it is the only one with a top and a ranking. *Why:* A tree, a bush and a web are all pictures of branching and joining. A ladder is a line from low to high, which is the picture scientists have moved away from.
@@ -625,7 +625,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
 3. (mcq) A bacterium gets a gene from a different species. Which picture of life does this challenge?  
    Options: All living beings have ancestors / Genes pass only from parent to young / Fossils are found in rock  
    **Answer:** Genes pass only from parent to young. *Why:* A plain tree assumes genes pass only down a line. A gene handed sideways breaks that rule for that gene. It does not threaten the finding that all living beings have ancestors.
-4. (write) One view says life tends to reach similar answers, such as eyes. Another says chance decided. What would you look for on another world?  
+4. (write) One view says life tends to reach similar answers, such as eyes. Another says chance decided. What would you look for elsewhere?  
    **Answer:** A good answer says what to look for. Eyes, limbs or brains like ours would favour the first view. Very different answers would favour the second. It notes that one world is only one test.. *Why:* A strong answer connects what we would see on another world to one of the two views and admits that no single case settles it.
 5. (sort) Sort each event as a tree event or a web event.  
    **Answer:** A cat-like ancestor's descendants split into tigers and small cats → Tree event; A bacterium hands a loop of DNA to another species → Web event; A free-living bacterium is taken in and stays as a part of a larger cell → Web event; An ancestor of the mammals splits into two lines → Tree event; Viral DNA enters an ancestor's DNA and stays → Web event. *Why:* Splitting into two lines is a fork on a tree. Passing genes or whole cells across is a link between branches, which is why some scientists draw a web.

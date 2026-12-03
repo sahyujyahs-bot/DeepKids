@@ -186,7 +186,8 @@
    "examples": [
     "All the air in your room could, by chance, collect in one corner. The chance is so small that it would not be expected even once in many lifetimes of the universe.",
     "Under a microscope, a grain of pollen in water is seen to jiggle about. Now and then it is kicked by the water molecules in a way that briefly gathers energy instead of spreading it.",
-    "The more coins in the tray, the closer every shake comes to half heads and half tails."
+    "The more coins in the tray, the closer every shake comes to half heads and half tails.",
+    "In 2002 a team in Canberra, Australia, followed a tiny bead held in water by a beam of light. Over fractions of a second, the bead sometimes gained energy from the water in a way that lowered entropy. Over longer times this stopped happening."
    ],
    "perspectives": [],
    "one_view": "Since Boltzmann's time physicists have agreed that the second law is statistical. Experiments on very small things confirm it, so there is one view to give.",
@@ -280,7 +281,7 @@
    "concept": "Living beings stay ordered by taking in gathered energy and giving out spread-out heat",
    "status": "defined",
    "definition": "A living being is an open system: energy and matter flow in and out. Living order is paid for by a larger rise in entropy in the surroundings, so the second law is kept.",
-   "description": "A seed grows into a tree with millions of ordered cells. A child grows too. Does life break the second law? It does not. The law says total entropy rises when you count everything involved. A living being is never alone in that count. A neem tree takes in sunlight, which is gathered energy. They use part of it to build leaves and wood. They pour the rest out as heat and water vapour. You take in food and give out heat with every breath. The order built inside is always smaller than the spreading-out caused outside. The same is true of the long history of life on Earth. Sunlight has paid for all of it. People sometimes say that the second law makes evolution impossible. It does not, for the same reason. The Earth is an open system, and the Sun's gathered light pays for all the order that life has built.",
+   "description": "A seed grows into a tree with millions of ordered cells. A child grows too. Does life break the second law? It does not. The law says total entropy rises when you count everything involved. A living being is never alone in that count. A neem tree takes in sunlight, which is gathered energy. They use part of it to build leaves and wood. They pour the rest out as heat and water vapour. You take in food and give out heat with every breath. The order built inside is always smaller than the spreading-out caused outside. The same is true of the long history of life on Earth. Sunlight has paid for all of it.",
    "examples": [
     "A hen sitting on her eggs gives them heat for about three weeks, and the food she eats pays for it.",
     "Put your hand near your mouth and breathe out. The heat you feel is spread-out energy leaving a living body.",
@@ -297,11 +298,25 @@
     },
     {
      "who": "The physicist Jeremy England, since about 2013",
-     "explanation": "England has proposed that matter driven by a strong energy source tends to arrange itself into forms that take in and spread that energy well. An example is oil heated from below in a pan, which forms rolling cells by itself. England suggests that such a drive may have helped life begin. The idea is being tested and is not accepted by all."
+     "explanation": "England has proposed that matter driven by a strong energy source tends to arrange itself into forms that take in and spread that energy well. Take a layer of oil 3 millimetres deep, heated from below in a pan. It forms rolling cells by itself. England suggests that such a drive may have helped life begin. The idea is being tested and is not accepted by all."
     }
    ],
    "art": "A neem tree with a wide yellow arrow of sunlight coming in and many small wavy red arrows of heat and vapour going out from the leaves.",
    "context": "This card shows that living order and the second law fit together, because energy flows through every living being."
+  },
+  {
+   "concept": "The second law does not rule out evolution, because the Earth is an open system",
+   "status": "defined",
+   "definition": "Evolution is the slow change of living beings over many generations. It does not break the second law, because the Earth takes in gathered sunlight and sends out spread-out heat.",
+   "description": "People sometimes say that the second law makes evolution impossible, because evolution builds richer forms of life from simpler ones. The law does not say that. It says that total entropy rises when everything involved is counted. Order can grow in one place when energy flows through it, as in a tree, a fridge or a child. Every day the Earth takes in gathered sunlight and sends out spread-out heat. That flow pays for all the order that living beings have built over all the generations. Evolution is explained by living beings who differ from each other and by which of them leave young. The second law neither adds to that explanation nor takes away from it.",
+   "examples": [
+    "A seed grows into a tree with millions of ordered cells, and nobody says that breaks the second law. The same sunlight pays for the slow growth of a lineage over generations.",
+    "A fridge in a hot kitchen makes ordered ice cubes while the kitchen warms. The order is paid for by the larger spreading of heat."
+   ],
+   "perspectives": [],
+   "one_view": "Physicists and biologists agree that the second law counts the whole flow of energy, including the Sun's, so only one honest view exists.",
+   "art": "The Earth as a small round shape, with a broad yellow arrow of sunlight coming in and many thin red arrows of heat going out into dark space.",
+   "context": "This card answers a common claim that the second law rules out evolution, and shows that it does not."
   },
   {
    "concept": "The Earth gives back as much energy as the Sun sends, but more spread out",
@@ -311,7 +326,8 @@
    "examples": [
     "On a clear night in the Thar desert, the ground cools quickly as heat rays leave for the dark sky.",
     "A cloudy night stays warmer, because clouds send some of those heat rays back down.",
-    "When gases such as carbon dioxide slow the escape of the heat rays, the Earth heats up until the outflow matches the inflow again."
+    "When gases such as carbon dioxide slow the escape of the heat rays, the Earth heats up until the outflow matches the inflow again.",
+    "Travellers' reports from about 250 years ago describe shallow clay pans of water set out in open fields in northern and eastern India. On clear still nights a thin layer of ice formed by morning, as the water lost heat to the dark sky."
    ],
    "perspectives": [],
    "one_view": "Satellites measure the sunlight arriving and the heat rays leaving, so there is one view to give.",
@@ -467,12 +483,12 @@
    "evidence": "In the early 1970s Jacob Bekenstein argued that a black hole must have entropy, or else the second law would fail when anything fell in. Stephen Hawking doubted this, and then showed in 1974 that black holes should give off a faint glow of heat. The glow is too faint to have been measured for a real black hole, but the mathematics is widely accepted."
   },
   {
-   "text": "Ice was once made in India on clear nights when the air stayed above freezing.",
-   "evidence": "Travellers' reports from about 250 years ago describe shallow clay pans of water set out in open fields in northern and eastern India. On clear, still nights the water lost heat to the dark sky as heat rays, and a thin layer of ice formed by morning. The same loss of heat to the night sky is measured by weather scientists today."
+   "text": "The kelvin, the unit of temperature, is now defined from the energy of jiggling particles.",
+   "evidence": "In 2019 the kelvin was redefined by fixing the value of a number called the Boltzmann constant. This number links the energy of a particle's movement to temperature. Before that, the kelvin was tied to the one temperature at which water, ice and vapour can sit together. Nothing became hotter or colder. The scale was simply tied to energy."
   },
   {
-   "text": "In very small things watched for very short times, entropy has been seen to go down for a moment.",
-   "evidence": "In 2002 a team in Canberra, Australia, followed a tiny bead held in water by a beam of light. Over fractions of a second, the bead sometimes gained energy from the water in a way that lowered entropy. Over longer times this stopped happening. The result matched what the chance-based view of the second law predicts."
+   "text": "The faint glow that fills space is the most perfect heat glow ever measured, at 2.7 kelvin.",
+   "evidence": "In 1990 the COBE satellite measured the colours of the glow across the sky with great care. They matched a body at 2.725 kelvin almost exactly. It is heat left from the hot young universe, cooled as space expanded. Its temperature varies across the sky by only about one part in a hundred thousand."
   }
  ],
  "challenging": [
@@ -493,10 +509,10 @@
    "context": "This view was taken seriously and tested. The energy books of living beings balance exactly like those of engines."
   },
   {
-   "claim": "Matter that is driven by a flow of energy tends to organise itself. So the beginning of life was to be expected and not a rare accident.",
+   "claim": "Matter that is driven by a flow of energy, such as a 3-millimetre layer of oil heated from below, tends to organise itself. So the beginning of life was to be expected and not a rare accident.",
    "who": "Jeremy England, an American physicist, since about 2013, building on Ilya Prigogine",
    "for": "A whirlpool in a draining sink is a neat pattern that forms by itself while water flows through. Calculations and computer models show that some driven systems settle into forms that are good at taking in energy and spreading it. Living beings are very good at this.",
-   "against": "Critics say the mathematics covers only simple cases and that being good at spreading energy is a long way from being alive. No experiment has yet shown lifelike chemistry arising in this way.",
+   "against": "Critics say the mathematics covers only simple cases. They say that being good at spreading energy is a long way from being alive. No experiment has yet shown lifelike chemistry arising in this way.",
    "status": "minority",
    "context": "This is a young idea about how the second law and the origin of life might be connected. It may turn out right, partly right or wrong."
   }
@@ -730,7 +746,8 @@
    "The teachings named in roots: the Bhagavad Gita on the real never ceasing to be, the Tattvartha Sutra on arising, passing away and staying, the Buddha's last words in the Pali account, and the Charvaka view.",
    "The shake-box coin counts: 2 coins give all heads about 1 time in 4, 4 coins 1 in 16, 10 coins 1 in 1,024 and 20 coins about 1 in 10 lakh. Shaking by hand may not be perfectly random, so the lesson hedges every count.",
    "Warm tap water for the mixing and cooling tests must be no hotter than about 45 degrees Celsius. A geyser can deliver hotter water, so a grown-up must check it with a thermometer first.",
-   "The wet-cloth cooler and the clay-pot tests depend on dry air, and give small or no differences in the damp monsoon months."
+   "The wet-cloth cooler and the clay-pot tests depend on dry air, and give small or no differences in the damp monsoon months.",
+   "In 2019 the kelvin was redefined by fixing the Boltzmann constant, and the COBE satellite measured the cosmic microwave glow at 2.725 kelvin in 1990, with differences across the sky of about one part in 100,000."
   ],
   "flashcard_words": [
    "energy",
@@ -1866,7 +1883,7 @@
     {
      "id": "a5s1",
      "mins": 8,
-     "do": "To change degrees Celsius to kelvin, add 273. Work out the kelvin number for each of these six temperatures. A freezer is at minus 18 degrees Celsius. Melting ice is at 0. A room is at 27. Your body is at 37. Boiling water at sea level is at 100. The coldest air recorded on Earth is at roughly minus 89. Write each answer.",
+     "do": "To change degrees Celsius to kelvin, add 273. Work out the kelvin number for each of these six temperatures. A freezer is at minus 18 degrees Celsius. Melting ice is at 0. A room is at 27. Your body is at 37. The top of the everyday scale, where water turns to steam, is at 100. The coldest air recorded on Earth is at roughly minus 89. Write each answer.",
      "say": "A kelvin is the same size as a degree Celsius. The only difference is where the scale starts. Where do you think kelvin starts?",
      "kid": "Add 273 to each temperature in degrees Celsius. Write the answers.",
      "adult": false,
@@ -2696,7 +2713,7 @@
     },
     {
      "t": "count",
-     "p": "Ideal engine: hot 500 kelvin, cold 300. Best share = 1 − 300 ÷ 500. How much work for each 100 joules of heat put in?",
+     "p": "Hot side 500 kelvin, cold 300. Best share: 1 − 300 ÷ 500. Work per 100 joules of heat?",
      "a": "40",
      "why": "300 ÷ 500 = 0.6, so the best share is 1 − 0.6 = 0.4. That is 40 joules of work, and at least 60 joules must go to the cold side.",
      "outcome": 4

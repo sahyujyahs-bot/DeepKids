@@ -1,0 +1,55 @@
+{
+ "unit": "sci.evolution.family-tree-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Close cousins tend to share features, including ones nobody has looked for yet. For example, if the skin of one frog species holds a germ-fighting chemical, chemists check her 2 or 3 closest cousins first, since they may hold a similar one. This makes the tree useful. When a new illness spreads, scientists read the DNA of the virus from many patients and draw the family tree of the virus. The tree shows where the virus came from and how fast new forms arise. When a plant yields a useful medicine, chemists search that plant's close relatives for similar ones. And people who protect wildlife use the tree to notice species who sit alone on a long branch, with no close relatives left. Losing such a species loses a whole old branch."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Your arm has one bone above the elbow, two below it, a cluster of small wrist bones, and then finger bones. A cat's front leg has the same set, and the cat walks on that leg. A bat's wing has the same set, with finger bones as long as the bat's body and skin stretched between them. A whale's flipper has the same set inside a paddle. The jobs are different: holding, walking, flying and swimming. A designer starting fresh would not use one plan for all four. The shared plan makes sense if all four animals inherited one limb from a common ancestor, and each line reshaped it."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.hint",
+   "value": "Think about what a fish seller needs from the word 'fish', and what a scientist needs from the word."
+  },
+  {
+   "op": "set",
+   "path": "terms.19.example",
+   "value": "Hair is a feature of a cat, a bat and a child. A frog has neither hair nor milk."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "The Zoological Society of London keeps a list of species who are both rare and alone on an old branch. The purple frog is on that list."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Put the end holes of the cat strip, the bat strip and one spare strip (the stem) on top of each other. Push a paper fastener through all three. This is the first fork. Do the same with the stem, the crow strip and a second spare strip. Then do it with that stem, the frog strip and a third spare strip, which is the root. Check that every joint turns."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Write these six pairs on slips, one pair on each. The pairs are bat and crow, dolphin and shark, cat and tiger, butterfly and crow, dolphin and cow, mushroom and tree. Read each pair and say how they look alike."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "Cat and bat meet at F1. F1 meets the gecko at F2, and F2 meets the frog at F3. Which pair is most distant?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.p",
+   "value": "A friend says humans are on top because we are cleverest. Give two reasons from the tree against 'top', and one for her."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "One view says life tends to reach similar answers, such as eyes. Another says chance decided. What would you look for elsewhere?"
+  }
+ ]
+}

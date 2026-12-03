@@ -1,0 +1,20 @@
+{
+ "unit": "sci.evolution.family-tree-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Close cousins tend to share features, including ones nobody has looked for yet. For example, one frog species may hold a germ-fighting chemical in her skin. Chemists check her 2 or 3 closest cousins first, since they may hold a similar one. This makes the tree useful. When a new illness spreads, scientists read the DNA of the virus from many patients and draw the family tree of the virus. The tree shows where the virus came from and how fast new forms arise. When a plant yields a useful medicine, chemists search that plant's close relatives for similar ones. And people who protect wildlife use the tree to notice species who sit alone on a long branch, with no close relatives left. Losing such a species loses a whole old branch."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "F1 joins the cat and bat. F2 adds the gecko. F3 adds the frog. Which pair is most distant?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.p",
+   "value": "A friend says we are on top because we are cleverest. Give two tree reasons against 'top', and one for her."
+  }
+ ]
+}

@@ -36,6 +36,7 @@
 - **Motor**: A machine of magnets and coils that turns when electric current is fed into it. *e.g.* A toy car's small motor spins its wheels when you put a cell in.
 - **Shaft**: The thin metal rod that sticks out of a motor or generator and turns round. *e.g.* The little metal rod that sticks out of a toy motor is its shaft.
 - **Magnetic field**: The region around a magnet where a compass or another magnet feels a force. Faraday pictured it as lines of force. *e.g.* Iron filings sprinkled on paper over a magnet fall into curved lines from pole to pole.
+- **Space**: The room where things are, and where a magnet's pull can reach. Scientists use the word exactly, but nobody can say finally what space is. *e.g.* A compass needle turns when a magnet is brought into the space around it, even with nothing touching.
 - **Compass**: A small magnet on a pivot, which swings round to point north. *e.g.* A compass needle turns when a magnet is brought near it.
 - **Lenz's law**: The rule that the current made by a moving magnet always pushes back against the movement that made it. *e.g.* A hand-crank torch handle gets stiffer when its lamp is switched on.
 - **Energy**: What we call the ability to make things move, light up or heat up. Energy passes from one thing to another and is not made from nothing. Scientists can count it exactly, but nobody can say what energy finally is. *e.g.* The energy in a dynamo lamp's light comes from the cyclist's legs, and the legs got it from food.
@@ -60,6 +61,7 @@
 - **Conductor**: A material that lets electric current pass through it easily. *e.g.* Copper wire is a conductor. Plastic is not, which is why wires are coated in it.
 - **Gear**: A wheel with teeth that fits into another toothed wheel, so that one turns the other. *e.g.* The gears in a hand-crank torch make a slow turn of the handle into a fast spin of the generator.
 - **Nuclear power station**: A power station whose heat comes from nuclear fuel, in which the very centres of atoms are split. The heat makes steam, and the steam turns a turbine. *e.g.* From the steam onwards, a nuclear station works like a coal station.
+- **Matter**: What everything with mass is made of, such as copper, water and air. Scientists use the word all the time, but nobody can say finally what matter is made of at the bottom. *e.g.* A copper wire, the air around it and your own hand are all matter.
 - **Atom**: A tiny piece of matter. Everything around you, including you, is made of atoms. *e.g.* A copper wire is made of a huge number of copper atoms, and its electrons move among them.
 - **Relativity**: Einstein's theory about how movement, space and time look to different watchers. One of its ideas is that only the movement of one thing compared with another matters. *e.g.* A passenger on a moving train sees a bag on the seat at rest, and a person on the platform sees the bag move.
 - **Quantum field theory**: Today's best theory of the very small, in which fields are the basic things and particles such as electrons are small ripples in them. *e.g.* In this theory, an electron is a ripple in the electron field, as a wave is a ripple in water.

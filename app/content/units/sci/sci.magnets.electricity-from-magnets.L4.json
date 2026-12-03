@@ -801,6 +801,12 @@
    "art": "Curved lines of iron filings from one pole of a magnet to the other."
   },
   {
+   "term": "Space",
+   "meaning": "The room where things are, and where a magnet's pull can reach. Scientists use the word exactly, but nobody can say finally what space is.",
+   "example": "A compass needle turns when a magnet is brought into the space around it, even with nothing touching.",
+   "art": "A bar magnet with a compass beside it and a dotted ring around the magnet."
+  },
+  {
    "term": "Compass",
    "meaning": "A small magnet on a pivot, which swings round to point north.",
    "example": "A compass needle turns when a magnet is brought near it.",
@@ -943,6 +949,12 @@
    "meaning": "A power station whose heat comes from nuclear fuel, in which the very centres of atoms are split. The heat makes steam, and the steam turns a turbine.",
    "example": "From the steam onwards, a nuclear station works like a coal station.",
    "art": "A power station with a round building and a pipe of steam going to a turbine."
+  },
+  {
+   "term": "Matter",
+   "meaning": "What everything with mass is made of, such as copper, water and air. Scientists use the word all the time, but nobody can say finally what matter is made of at the bottom.",
+   "example": "A copper wire, the air around it and your own hand are all matter.",
+   "art": "A copper wire, a glass of air and a hand, each with a small label."
   },
   {
    "term": "Atom",

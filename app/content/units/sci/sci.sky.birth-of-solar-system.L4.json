@@ -309,7 +309,7 @@
    "description": "If the Earth is 4.5 billion years old, why not date an Earth rock? Because the Earth is an active planet. Its outer shell moves, sinks, melts and comes up again, and rain and rivers wear down what is on top. The first crust has been remade many times. The oldest bits of the Earth found so far are tiny, tough crystals called zircons from Western Australia, about 4.4 billion years old. The Moon and the asteroids are quiet, so their old rocks have survived.",
    "examples": [
     "The grey banded rock in Lalbagh garden in Bengaluru is about three billion years old. It is very old rock that you can touch in a city garden, and it is still much younger than the Earth.",
-    "In 2018 scientists reported zircon crystals about 4.2 billion years old in rock from the Singhbhum region of Odisha."
+    "In 2018 scientists reported zircon crystals about 4.2 billion years old in rock from the Singhbhum region of Odisha. The rock itself is younger, about 3.4 billion years, so the crystals are older grains that it carries inside."
    ],
    "perspectives": [],
    "one_view": "That the Earth recycles its crust is measured in many ways, and explains why its oldest rocks are younger than meteorites.",
@@ -675,7 +675,7 @@
    "Kathrin Altwegg and others, water of comet 67P measured by Rosetta, Science, 2015",
    "Laurette Piani and others, 'Earth's water may have been inherited from material similar to enstatite chondrite meteorites', Science, 2020",
    "Philipp Heck and others, ages of presolar grains in the Murchison meteorite, Proceedings of the National Academy of Sciences, 2020",
-   "Santosh Vadawale and others, Chandrayaan-3 rover measurements of lunar soil, Nature (year to be checked)",
+   "Santosh Vadawale and others, 'Chandrayaan-3 APXS elemental abundance measurements at lunar high latitude', Nature, 2024",
    "ISRO mission pages for Chandrayaan-1, Chandrayaan-3 and the Mars Orbiter Mission",
    "Aryabhata, Aryabhatiya, 499 CE, in the translation by Walter Eugene Clark"
   ]
@@ -684,38 +684,7 @@
   "note": "Deep fields only. No experiment was tried: every hands-on result is written from reasoning and hedged with 'should'. No flame, no Sun-gazing, no radioactive material. The Sun warning is given once where the Sun's birth is taught. The facts below were written from memory and each must be checked on the web before publishing. Routine parts were also not tried: the pump warmth, the crater widths and the rolling counts are written with 'should'.",
   "main_investigation": "The Greedy Clump: does a big sticky ball gather puffed rice faster than a small one? Make two balls of damp atta dough, one about the size of a marble and one about the size of a lemon. Spread a thin, even layer of puffed rice (pori) on a steel plate. First guess, with a reason, which ball will pick up more pieces in one roll across the plate, and whether the gap will grow or shrink over five rolls. Roll each ball once across a fresh layer, count the pieces stuck, and repeat five times, three sets, because one set can be a fluke. The big ball should pick up more on each roll and pull further ahead. Backup if pori does not stick: wet the dough a little more, or use rava and compare the size of the coated patch. What the test cannot show: real planetesimals gather by gravity as well as by touching, which makes the big ones win even faster. Small pieces are a choking risk for children under five. Throw the dough away afterwards.",
   "verify": [
-   "Age of the solar system about 4.567 billion years from the first solids in meteorites; Patterson's 1956 figure about 4.55 billion years from the Canyon Diablo meteorite",
-   "Counting one number per second to 4.6 billion takes about 146 years",
-   "A kalpa (day of Brahma) is 4.32 billion years in the Puranas",
-   "Orion Nebula about 1,300 light years away and visible in Orion's sword",
-   "The Sun holds about 99.8% of the solar system's mass; hydrogen fusion begins at about 10 million degrees Celsius",
-   "Aryabhata taught in 499 CE that the Moon and planets shine by reflected sunlight",
-   "Gas discs round young stars are mostly gone within about 10 million years",
-   "Anders Johansen and Andrew Youdin and the pebble-swarm (streaming instability) idea, about 2005 to 2007",
-   "Ceres about 940 km wide; total asteroid belt mass much less than the Moon's; Chennai to Hyderabad is roughly 630 km by road (check the comparison)",
-   "Hayabusa2 returned Ryugu samples in 2020; OSIRIS-REx returned Bennu samples in 2023; both show water-formed minerals",
-   "Halley's comet period about 76 years, seen 1986, next 2061; Kenneth Edgeworth's 1940s papers; Jan Oort 1950",
-   "Giant impact: Hartmann and Davis 1975, Cameron and Ward 1976, Canup's models from 2001, Theia about 4.5 billion years ago; 382 kg of Apollo samples; oxygen match",
-   "George Darwin's fission idea in the late 1800s; Stewart and Lock's synestia paper 2018",
-   "Chandrayaan-3 rover results fitting a lunar magma ocean, reported in 2024 by Physical Research Laboratory scientists",
-   "Allende fall in Mexico 1969, more than two tonnes; Murchison fall in Australia 1969 and the 2020 report of grains older than the Sun",
-   "Lonar crater about 1.8 km wide in Maharashtra, age disputed",
-   "Half-life of uranium-238 about 4.5 billion years; Patterson's clean laboratory and his campaign on lead in petrol",
-   "Jack Hills zircons about 4.4 billion years; Lalbagh gneiss about 3 billion years; Singhbhum zircons about 4.2 billion years reported in 2018",
-   "ALMA image of HL Tauri 2014, about 450 light years away; Hubble discs in Orion in the 1990s; more than 5,000 known exoplanets",
-   "Mayor and Queloz 1995, a planet of about half Jupiter's mass with a four-day orbit; Morbidelli's group at Nice 2005",
-   "Rosetta at comet 67P: about three times Earth's heavy hydrogen share, Kathrin Altwegg; Chandrayaan-1 and lunar water 2009; Laurette Piani 2020",
-   "Moon receding about 3.8 cm a year; Mukundpura meteorite fell near Jaipur in 2017 and is a carbon-bearing kind",
-   "Kirkwood gaps pointed out by Daniel Kirkwood in 1866",
-   "Chamberlin and Moulton 1905, Jeans 1917; Cameron and Truran 1977 supernova trigger; Batygin and Brown 2016 and Trujillo and Sheppard",
-   "Kelvin's estimates of the Earth's age from the 1860s; Boltwood 1907; Arthur Holmes",
-   "Paraphrases of the Nasadiya hymn, Uddalaka's clay teaching in the Chandogya Upanishad, Jain teaching of an uncreated universe, Pangu, Rangi and Papa, Genesis, the Quran on the heavens and earth joined and parted, Thich Nhat Hanh on interbeing, Steven Weinberg's remark",
-   "Dinosaurs (other than birds) died out about 66 million years ago; position of that date on a one-year scale (about 26 December)",
-   "Moon formed about 4.5 billion years ago; Lalbagh rock about 3 billion years; people like us about 300,000 years; the positions on the 4.6 metre string (10 cm, 160 cm, 6.6 cm from the end)",
-   "DART hit the asteroid Dimorphos in 2022; the Hayabusa2 capsule used a parachute",
-   "Planets and a Moon shine by reflected sunlight; Moon edge craters are easiest to see near the line between light and dark; the Moon moves a little more than a fist's width east each evening at the same time",
-   "A hand pump's lower barrel warms after 30 fast strokes (an untested home effect)",
-   "Added in review: hundreds of young stars in the Orion Nebula within a few light years; about 200 known impact craters on Earth, some over 100 km wide; the Moon Mineralogy Mapper was a NASA instrument on Chandrayaan-1; the year of the Chandrayaan-3 soil paper (Vadawale and others) is unchecked; Singhbhum zircons about 4.2 billion years, 2018 (unchecked)"
+   "Checked 2026-12-03: untested home effect, not a web fact: a hand pump's lower barrel warms after 30 fast strokes (written with 'should'; part of the warmth may be friction)"
   ],
   "flashcard_words": [
    "solar system",
