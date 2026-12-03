@@ -1,0 +1,37 @@
+{
+ "unit": "sci.planet-earth.landforms.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "A straight 30 centimetre edge takes 3 steps of 10 centimetres. With 2 centimetre steps it takes ____ steps."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "One mountain is highest above sea level. Another is taller from foot to top. Which statement is true?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "Old hills are low and rounded. Young mountains are tall and sharp. What best explains the difference?"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.4.parent",
+   "value": "Fine mud can take an hour or more to settle. If the water is still cloudy, compare how cloudy the two tumblers are. Or leave them overnight and compare the mud layers in the morning."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Shrinking would wrinkle the whole Earth evenly, but mountain ranges run in a few long belts. The measured movement of plates explains the belts. Heat from radioactive rock also showed that the Earth is not simply cooling."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Stand still with your feet flat on the floor. Close your eyes. Think of what is under your feet, layer by layer. First the floor, then the building, then the soil. Then the rock of the plateau or the plain, and the deep hot rock that the land floats on. Take three slow breaths. Now think of that rock going on without a break, under the hills and the sea, to every other child standing on it. Open your eyes and look at the ground."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,22 @@
+{
+ "unit": "sci.planet-earth.landforms.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "Dogen quotes an older teacher: 'The green mountains are always walking.' He adds that doubting the mountains' walking means not yet knowing your own."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "The height of a place above sea level is how far the place stands above the average surface of the sea. It is also called altitude or elevation, and it is measured in metres."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Stand with your feet flat. Close your eyes. Think of the floor, the soil and the rock under you. Take three slow breaths. Think of that rock going on under the sea to everyone else."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.basic-needs.staying-safe.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Road Safety for Kids! | Crossing the Road | Road Safety",
+    "channel": "Twinkl Educational Publishing",
+    "mins": 3,
+    "youtube": "DaqR9Oyf1Zw",
+    "why": "To see how to cross the road safely and stay on the footpath, one step at a time."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How does a Pressure Cooker Work? - Science for Kids",
+    "channel": "Mocomi Kids",
+    "mins": 3,
+    "youtube": "TWV3FbgPPXo",
+    "why": "To see why a pressure cooker lets out steam, so the pressure does not grow too high."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "If I Get Lost: Stay Put, Remain Calm, and Ask for Help (read aloud)",
+    "channel": "Storytime with Little Book Nook",
+    "mins": 9,
+    "youtube": "0pLo4cpd4sQ",
+    "why": "To hear a calm picture story that says what to do if you cannot find your grown-up: stay put and ask a safe helper."
+   }
+  }
+ ]
+}

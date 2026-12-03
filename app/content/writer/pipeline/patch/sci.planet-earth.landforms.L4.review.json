@@ -1,0 +1,384 @@
+{
+ "unit": "sci.planet-earth.landforms.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "The land of the Earth is like your fist, only very much bigger. Some of it stands high and steep. Some is high and flat, some is low and flat, and some is dry. Some meets the sea, and some has sea all round. People have given each shape a name: mountain, plateau, plain, desert, coast and island. These shapes are called landforms. Today you meet each one, starting in India. You also find out why the borders between them are harder to pin down than a map makes them look."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A mountain rises steeply and ends in a peak or a ridge. As you climb, the air gets colder, by about 6 degrees Celsius for each 1,000 metres on average. So a high mountain can have snow on top even in a hot country. A lower, gentler rise is called a hill. But how high must a hill be to count as a mountain? There is no agreed number. People in the plains of Tamil Nadu may call a rise of 300 metres a malai, a mountain. People in Ladakh may call a rise of 300 metres a small bump. The word depends partly on the land around and on who is speaking."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Lift a table onto bricks. The top is high, and it is also flat. A plateau is land like that. Most of South India stands on one, the Deccan plateau. Bengaluru, Mysuru, Hyderabad and Pune are all on it, hundreds of metres above the sea. Yet the land round them is mostly rolling and level. Plateaus are made in different ways. The north-west of the Deccan was built by lava. About 66 million years ago, lava poured out of long cracks again and again. Each flow cooled into a flat sheet of dark rock. The layers are about 2 kilometres thick in places. The Tibetan plateau was made another way: a huge block of land was pushed up."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.1.explanation",
+   "value": "The desert is a home with its own trees, grasses, animals and seasons. The Thar is one of the most thickly peopled deserts in the world. Its people learned how to store water and move with the grass."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "For many years books gave the length of India's coast as about 7,500 kilometres. A newer official measurement gives about 11,000 kilometres. The coast did not grow. The newer survey used finer maps that follow more of the small bays and creeks. In your Torn Coast Test the same thing should happen. A long paper strip steps straight across small wiggles and misses them. A short strip goes in and out of each one. Around the middle of the 1900s, the English scientist Lewis Fry Richardson noticed that neighbouring countries gave different lengths for the same shared border. In 1967 the mathematician Benoit Mandelbrot showed why: a coast has bends within bends, at every size."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "Spain and Portugal once gave lengths for their shared border that differed by about 200 kilometres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.who",
+   "value": "Official map makers, such as the Survey of India"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.explanation",
+   "value": "These islands have been their homes for thousands of years, long before the islands appeared on any map of India. Each people has their own ways of living with the forests, reefs and tides."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The southern tip of India's mainland is Kanyakumari. But India reaches further south than that. On Great Nicobar, the last large island of the Nicobar group, stands Indira Point. This is the southernmost point of the whole country. It is closer to Indonesia than to the Indian mainland. On 26 December 2004, a very large earthquake shook the sea floor nearby. It sent a tsunami, a train of huge sea waves, across the ocean. The quake also lowered the land. By most reports, the ground at Indira Point sank by about 4 metres, and the sea now stands round the base of its lighthouse. So even the line on the map that says 'India ends here' is not fixed for ever."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "About 20,000 years ago, much of the world's water was frozen in ice sheets. The sea stood about 120 metres lower, and the coasts lay far out from where they are today."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "Reports from 2004 say that Onge and Jarawa people moved to higher ground in time. They are said to have read signs in the sea that their elders had taught them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.who",
+   "value": "Indian school geography, such as the National Institute of Open Schooling course"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.explanation",
+   "value": "The six are a simple sorting. Some books group them differently, for example by placing the desert with the plains. The north-eastern hills, the Aravallis and the Ghats do not fit neatly into any one box. A division is a tool for seeing, and the land has no such boxes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Long ago, India was a separate piece of land far to the south, with a sea between India and Asia. The plate carrying India moved north, by about the length of your finger each year. About 50 million years ago the two lands met. The floor of the sea between them was squeezed, folded and pushed up, like a cloth pushed across a table. Those folds are the Himalaya. This is why sea shells turned to stone, called fossils, are found thousands of metres up. India is still pushing north, so the Himalaya is still rising by a few millimetres a year. For mountains, 50 million years is young. The Aravalli hills of Rajasthan are thought to be much older, and are worn low."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "The Himalaya has three main rows of ranges. They are the high Himadri with the great peaks, the middle Himachal, and the low Shiwalik hills at the edge of the plains."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.who",
+   "value": "Kalidasa, in the Kumarasambhava, canto 1, verse 1, perhaps about 1,600 years ago"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.explanation",
+   "value": "The poet calls Himalaya the king of mountains. It stretches from the eastern sea to the western sea and stands like a measuring rod of the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.2.explanation",
+   "value": "The great peaks are sacred beings and guardians. Kanchenjunga is held as a protector by the people of Sikkim. The first climbers are reported to have stopped short of the very top out of respect for that."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "Most big rivers of the south rise in the Western Ghats and flow east across the tilted plateau. The Godavari, the Krishna and the Kaveri are three of them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "The sea covers about seven-tenths of the Earth. Its floor is not a smooth bowl. The longest mountain range on the planet runs along the ocean floors for about 65,000 kilometres, and almost all of it is under water. The deepest place is the Mariana Trench in the Pacific Ocean, nearly 11 kilometres down. Mount Everest would fit inside it with about 2 kilometres of water above the peak. This changes the question 'which mountain is tallest?' Mauna Kea in Hawaii stands about 4,200 metres above the sea. Measured from its foot on the sea floor, it is about 10,200 metres tall. By that measure it is taller than Everest. An island, seen this way, is the top of a mountain whose sides are under water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "The flat sea bed of the deep ocean is flatter than most plains on land."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.concept",
+   "value": "The six landforms are found across the world, shaped in the same ways"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "In 1802, a great survey of India began with one carefully measured line near Chennai. Over the next decades it crossed the whole country in chains of triangles. In about 1852, the Bengali mathematician Radhanath Sikdar led the survey's team of calculators. He is widely credited with working out that a far-off peak, listed only as Peak XV, was the highest in the world. In 1865 the British named it Everest, after a former head of the survey who had never seen it. The mountain already had names. Tibetans call it Chomolungma, often translated as 'Goddess Mother of the World'. In Nepal it is Sagarmatha. A mountain's height is measured, and a mountain's name is chosen by whoever holds the pen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "Nain Singh found the height of Lhasa by noting the temperature at which water boiled there. Water boils at a lower temperature the higher you go."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.who",
+   "value": "Geographers who measure land by height, slope and rainfall"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "Sorting by height, slope and rainfall lets people in any country measure and compare land in the same way. They need not know its poetry."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.2.explanation",
+   "value": "Their idea of an ecological region sorts land by its living communities, with its climate and soil. It has come close to what the tinai did long ago."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Almost every landform in this lesson goes back to the moving plates. That movement has been measured with satellites and is as sure as anything in geology. The deeper questions are open. Why did the Earth's shell break into moving plates at all? Venus is nearly the Earth's size, and Mars is a rocky world too. Neither has plates that move today, as far as anyone can tell. When did the plates start moving? Some geologists read the oldest rocks as showing plates more than 3 billion years ago. Others argue for a start less than 1 billion years ago. What keeps them moving is also argued over. Science can tell you exactly how fast India moves north. It cannot yet tell you why the Earth is this kind of planet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.1",
+   "value": "Tiny hard crystals called zircons are more than 4 billion years old. Some geologists read them as signs of very early plates. Others read them as nothing of the kind."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Practical surveyors answer that below the size of a sand grain or a wave, the word 'coast' loses its meaning. The shore also moves with every tide. So for any real use a sensible scale can be fixed and a real length given."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.1.q",
+   "value": "If the length of India's coast depends on the ruler, is that length a fact about India, about the ruler, or about both?"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For much of the 1800s, many geologists explained mountains by a shrinking Earth. They held that the Earth had been hot and was cooling. Its skin wrinkled as it shrank, as an apple's skin does when the apple dries. It fitted what they saw: mountains look like wrinkles. In 1912 a German weather scientist, Alfred Wegener, offered another idea. The coasts of Africa and South America fit together, and the same fossils lie on both sides of the ocean. He proposed that the continents had once been joined and had drifted apart. Nearly all geologists rejected this, because he could not say what force could move a continent. Wegener died in Greenland in 1930, still disbelieved. In the 1950s, the American map-maker Marie Tharp plotted depth readings from ships. She found a deep crack running along the middle of the Atlantic sea floor. By her own later account, her colleague at first dismissed it as 'girl talk'. By the 1960s, measurements of the sea-floor rocks showed new floor forming at that crack and spreading sideways. The continents ride on moving plates, and mountains rise where the plates meet."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Torn Coast Test, the same torn edge should come out longer each time the ruler gets shorter. The edge itself never changed. A real coast has bends within bends, so it keeps growing as the ruler shrinks. The paper edge shows only the start of this. Hills, plateaus and plains also run into each other with no sharp step. So the borders between landforms are drawn by us, across land that is one continuous surface."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Corals built islands, and roots and lichens turn mountains into soil. Life is not a visitor standing on the land. Living beings are among the makers of the land, and the land in turn feeds them. Science has no final definition of life. Here we use the word for beings that take in food, grow and respond. That is a working meaning, not the last word."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "A peak today is river sand later, then sea floor, then perhaps a peak again. The world is one surface in slow movement, and our names mark where each part is for the moment. Science also has no final definition of time. Here we use it as what clocks and the slow plates measure."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "You sorted land into six kinds, and the sorting is useful. Then you looked closely at one border and it would not stay still. The same happens with the borders between a mountain and a hill, and between a desert and dry scrub. Names help us talk and travel, but the land does not come in pieces. Some people hold that consciousness is the one ground from which rock, water, coral and the child measuring them all arise. They say each landform is that one ground in a passing shape. Many geographers would stop before this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The sage is teaching about the self. The lesson's science gives a matching picture in rock. The Ganga carries pieces of the Himalaya to the sea, and there the mountain's sand lies with the sand of every other river."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "Dogen quotes an older teacher: 'The green mountains are always walking.' He adds that if you doubt the mountains' walking, you do not yet know your own."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Stand still with your feet flat on the floor. Close your eyes. Think of what is under your feet, layer by layer. First the floor, then the building, then the soil. Then the rock of the plateau or the plain, and the deep hot rock that the land floats on. Take three slow breaths. Now think of that rock stretching out without a break, under the hills, under the sea, to every other child standing on it. Open your eyes and look at the ground."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "The timing fits, and the chemistry is possible. But it is hard to measure how much carbon dioxide weathering of mountain rock removed in the distant past. Other causes of cooling were at work too."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.question",
+   "value": "If you measure a torn paper edge with a long ruler, a short ruler and a thread, is the length the same each time?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Trace or draw the outline of India on the cardboard, leaving space round it for the sea. Mix 2 cups of atta, 1 cup of salt and about three-quarters of a cup of water until the dough is firm. Spread a thin layer, about half a centimetre, over the whole outline for the plains. Build a thick ridge in the north, about 2 centimetres high, for the Himalaya. Build a raised block in the south, about 1 centimetre high, for the plateau. Make its western edge a little higher than the east. Leave the Thar thin and flat. Make thin strips along the coasts. Press small lumps of dough in the sea. Put the Andaman and Nicobar Islands in the east and Lakshadweep in the west."
+  },
+  {
+   "op": "append_text",
+   "path": "projects.0.flow.1.parent",
+   "text": " If you miss a day, nothing is lost: the dough just keeps drying. Carry on when you can."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "A grown-up pierces the bottle cap with a nail, holding the cap on a board and away from the child's hands. Keep plastic bags away from babies and children under five. Work over a tray or near a drain, so that muddy water is easy to wipe up."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.4.parent",
+   "value": "Fine mud can take an hour or more to settle. If the water is still cloudy after ten minutes, compare how cloudy the two tumblers are, or leave them overnight and compare the mud layers in the morning."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.4.wait",
+   "value": "Leave the tumblers for ten minutes, or overnight if the water is still cloudy"
+  },
+  {
+   "op": "insert",
+   "list": "games.0.rules",
+   "after": -1,
+   "item": "The game is for 2 to 4 players. The score sheet has a row for each of four players."
+  },
+  {
+   "op": "set",
+   "path": "story.text.15",
+   "value": "'Both of you are right,' said Ms Bindu. 'It depends how long you are willing to watch.'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "Why did the plateau get the job?",
+    "a": "It was well grounded, and already at a high level."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.7",
+   "value": [
+    "The side of the Western Ghats that faces the Arabian Sea gets heavy monsoon rain.",
+    true,
+    "The wind rises, cools and drops its water there. The land east of the Ghats is much drier."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warmup.2",
+   "value": {
+    "q": "What is a coast?",
+    "a": "The strip of land along the edge of the sea."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.3",
+   "value": {
+    "q": "What is silt?",
+    "a": "Fine soil carried by a river."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.4",
+   "value": {
+    "q": "What is a peninsula, and is India's mainland one?",
+    "a": "Land with water on three sides. Yes, India's mainland is a peninsula."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.5",
+   "value": {
+    "q": "Which ruler gives the longer total for a wiggly coast, a long one or a short one?",
+    "a": "A short one, because it follows more of the bends."
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "One mountain is highest above sea level. Another is taller from its foot on the sea floor to its top. Which statement is true?",
+    "opts": [
+     "One of them must be measured wrongly",
+     "The second mountain is lower by every measure",
+     "Both can be true, since each measures from a different starting line"
+    ],
+    "a": 2,
+    "why": "Each answer starts measuring from a different line, the sea surface or the foot. Neither is wrong, so a height must always be given together with its starting line.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1",
+   "value": {
+    "t": "truefalse",
+    "p": "In the old Tamil sorting of land, any land can become paalai, the dry land, in a hard summer.",
+    "a": true,
+    "why": "True. The poets did not fix paalai to one place on the map. They counted it as a state that any land can pass through.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3",
+   "value": {
+    "t": "mcq",
+    "p": "A range of old hills is low and rounded, and a range of young mountains is tall and sharp. What best explains the difference?",
+    "opts": [
+     "Old rocks are always softer",
+     "Worn down for ages, with nothing pushing the old hills up now",
+     "Old hills sink into the sea"
+    ],
+    "a": 1,
+    "why": "Rain, rivers and wind wear a range down. A young range is still being pushed up, so it stays tall and sharp. An old range has been worn for a very long time.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.views.0.who",
+   "value": "Geographers who measure land by height, slope and rainfall"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.a",
+   "value": "Corals live only near the surface where sunlight reaches. As the volcano sinks, new corals build on the stone cups of the old ones. So the reef builds upward at about the pace that the mountain sinks."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.opts.1",
+   "value": "It is young and still rising. Size does not show age"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.why",
+   "value": "The Himalaya formed about 50 million years ago, which is young for mountains, and it still rises a little. Size does not show age."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14",
+   "value": {
+    "t": "fill",
+    "p": "A straight edge 30 centimetres long takes 3 steps with a 10 centimetre strip. With a 2 centimetre strip it takes ____ steps.",
+    "a": [
+     "15"
+    ],
+    "why": "30 ÷ 2 = 15. A straight edge has no bends, so a shorter strip only takes more steps and the total stays 30 centimetres.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Lichen",
+    "meaning": "A living crust made of a fungus and tiny green cells living together. It grows on rock and slowly breaks the rock into soil.",
+    "example": "The grey, green and orange patches on old walls and rocks are often lichens.",
+    "art": "A grey-green crusty patch of lichen on a rock."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
