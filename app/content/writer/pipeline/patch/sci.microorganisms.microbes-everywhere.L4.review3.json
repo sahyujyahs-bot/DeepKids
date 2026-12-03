@@ -1,0 +1,15 @@
+{
+ "unit": "sci.microorganisms.microbes-everywhere.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "A fuzzy patch of mould on bread grows from one spore too small to see, and the patch can grow wider than your thumbnail. Still, a mould is called a microbe. The word only says how well human eyes see. Under that one label sit beings as far apart as you and a bacterium. Mould is closer kin to you than to any bacterium."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "A bacterium is a marvellous chemical machine, and so is a person. Sensing and responding need no inner awareness. There is no reason to think a single cell has any. On this view, awareness appears only in complex brains. To speak of consciousness in a microbe stretches the word until the word means nothing."
+  }
+ ]
+}

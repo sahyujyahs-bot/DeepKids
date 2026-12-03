@@ -1,0 +1,66 @@
+{
+ "unit": "sci.the-very-small.inside-the-atom.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.who",
+   "value": "Kanada, who started the Vaisheshika school in India, more than two thousand years ago"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "The nucleus is about ten thousand to one lakh times narrower than the atom. Yet it holds more than 99.9 per cent of the atom's mass."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Archaeologists date old charcoal and wood with radioactive carbon. It changes at a steady rate, so it works as a clock. In 2019 the Tamil Nadu archaeology department reported that charcoal at Keeladi, near Madurai, is about 2,600 years old."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "The equations that treat the electron as a spread-out cloud predict every measurement made so far. In the 1960s John Bell designed tests, and they have since been carried out. The results rule out many simple pictures in which the electron has a hidden exact place."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.a",
+   "value": "Any open question with a test. One example: ask whether electrons have parts, and try a bigger machine. Another: ask why there is little antimatter, and compare matter and antimatter more closely."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "After the proton was named in 1920, most physicists believed that a nucleus held protons and electrons packed together. It fitted what they saw, because some radioactive nuclei throw out electrons, so electrons seemed to be in there. But the numbers would not work for many nuclei. In 1930 in Germany, Walther Bothe and Herbert Becker struck the light metal beryllium with fast particles. It gave off a strange ray that passed through thick lead. In Paris in early 1932, Irene Joliot-Curie and Frederic Joliot found that this ray could knock protons out of wax. They took it for a very strong kind of light. In Cambridge, James Chadwick did not think light could hit that hard. He measured how fast the ray knocked forward nuclei of different weights. The results fitted only one answer: a particle about as heavy as a proton, with no charge. In a few weeks of work he had the neutron."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.2.item",
+   "value": "one flat-sided object at least 1.5 centimetres tall and about 5 centimetres wide, kept secret: a round steel lid, a matchbox, a triangular block or an eraser"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.2.item",
+   "value": "one secret object with flat sides, at least 1.5 centimetres tall and about 5 centimetres wide: a round steel lid, a matchbox, a triangular block or an eraser"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Lay the paper on a smooth floor. Put one book under each corner of the board. Only about 5 centimetres of each book should be under it, so that the middle of every side stays open. The board should rest about 3 centimetres above the paper. Draw round the board. Then mark 10 start spots along each side, in a row centred on the middle of that side. Put them about 10 centimetres from the board and 2 centimetres apart. Number them 1 to 10."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "A marble comes out on the far side, 20 centimetres to the left of where you aimed. What does that suggest?",
+    "opts": [
+     "The board is too high",
+     "It hit a slanting side or a corner",
+     "The object has only flat sides facing it"
+    ],
+    "a": 1,
+    "why": "A marble that hits a slanting side or a corner is turned off its path. A marble that hits a flat side head-on comes straight back. A high board would not turn it.",
+    "outcome": 1
+   }
+  }
+ ]
+}

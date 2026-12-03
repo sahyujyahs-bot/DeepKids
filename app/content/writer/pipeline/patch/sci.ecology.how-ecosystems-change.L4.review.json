@@ -1,0 +1,358 @@
+{
+ "unit": "sci.ecology.how-ecosystems-change.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "In 1883 a volcano near Java burnt and buried every living being on an island. Fifty years later the island was covered in forest, and nobody had planted one tree. Who arrived first, who followed, and how did they get there? In this lesson you follow bare ground as it becomes grass, scrub and forest, and you meet the arguments about where that change ends. You also find out why removing one kind of being, such as a starfish, a fig tree or an elephant, can change many other lives."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.1.explanation",
+   "value": "The Tolkappiyam describes several kinds of land, each called a tinai. For each land the book lists the season, the trees, the birds, the animals, the water, the people's work and the mood of its poems. A place and those who live there are named as one thing. Many scholars place the book about two thousand years ago, long before the word 'ecosystem'."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "The Tolkappiyam, an old Tamil book on how a land and its beings belong together"
+  },
+  {
+   "op": "insert",
+   "list": "explanations.1.examples",
+   "after": "end",
+   "item": "In this lesson 'life' means living beings, from lichens to elephants. Scientists have no single agreed definition of life, and a few cases, such as viruses, sit on the edge."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "In August 1883 the volcano Krakatau, between Java and Sumatra, exploded. The islands that remained were buried in hot ash many metres deep. By all the evidence, no plant or animal on them lived through the blast. Nine months later a visiting scientist searched one island and reported a single small spider. After three years, a botanist found a thin film of blue-green bacteria on the ash, and ferns and a few grasses. After about fourteen years there was grassland with young trees. After about fifty years the island was under closed forest. Nobody had planted anything. This change, from bare ground to a full community, is called succession. The arrivals came in a rough order, and that order is seen in many places."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "Look at the walls of an old fort for this order. First bare stone, then lichen crusts, then moss in the damp joints, then a fern, then a peepal seedling."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A seed lands wherever the wind, the water or an animal takes it. Light seeds with fluff or wings ride the wind. Some seeds float on rivers and seas. Sticky or hooked seeds cling to fur. Seeds inside sweet fruit travel in the gut of a bird, a bat or an elephant and come out far away. So the plants that reach a new place first are the ones with the best means of travel, and the ones who happen to live nearby. Chance matters after that too. If one kind of plant arrives first and fills the space, a later kind may never get started. Scientists call this a priority effect. Two fields side by side, left alone in the same year, can turn into different communities."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.one_view",
+   "value": "The ways seeds travel have been counted in seed traps and droppings for a century. The effect of arrival order has been shown in planted test plots."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "Pollen grains kept in lake mud show that forests kept changing their mix of trees over the last 10,000 years. Each kind of tree spread at a different speed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "The great Indian bustard, blackbuck and Indian wolf live on the dry grasslands of the Deccan and Rajasthan. Fewer than 150 great Indian bustards are thought to remain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.one_view",
+   "value": "The share of trees dispersed by animals has been counted in forest plots across the tropics. The loss of large-seeded trees where large animals are gone has been measured."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A tiger eats about 50 large animals a year, mostly deer and wild pigs. So tigers hold down the numbers of plant-eaters, and plant-eaters shape the forest. That is the reasoning behind calling the tiger a keystone. But nobody can remove tigers from one forest and keep them in a matching forest, as Paine did with starfish. So the evidence is indirect. One clue comes from the Andaman Islands. Spotted deer were brought there about a hundred years ago, and no large hunter lives there. On some islands the deer now eat many of the tree seedlings. Many scientists prefer another word for the tiger: an umbrella species. A tiger needs a large area with plenty of prey. Protect that, and thousands of other beings are sheltered too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.2.explanation",
+   "value": "Many tiger reserves were made by moving out villages of Adivasi and other forest peoples. These scholars ask why a forest's health should be judged by one animal. They also ask why people who lived beside tigers for centuries were treated as the problem."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.3",
+   "value": "India banned diclofenac for animals in 2006. One study in 2024 estimated that losing the vultures caused about 1 lakh extra human deaths a year for several years. It pointed to diseases spread from carcasses and dogs. This estimate is disputed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "An invasive species is a kind of living being who was carried by people to a new region. There she spreads and pushes out many of the beings who lived there before."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.2.explanation",
+   "value": "Dense planting gives quick green cover, and that has value in a city. But the method is costly, and long-term results are little studied. In dry regions whose natural cover is open scrub or grassland, a dense thicket is the wrong aim."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.2",
+   "value": "The Nilgiri hilltops were grassland for 20,000 years and are now planted woods that people have known for 100 years. Should they be 'restored' to grassland?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "Leopold held that land has health as a body has. A thing is right, he wrote, when it tends to keep the wholeness, stability and beauty of the living community. He would call a pond with frogs, fish and reeds well, and the same pond choked by sewage, with only 1 or 2 kinds left, sick. So there is a real difference between a well and a sick land, even if it is hard to measure."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.definition",
+   "value": "Old Tamil poetry divides the land into kinds called tinai. It treats one of them, palai, as a state that other lands pass into in a harsh season."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Tamil poems written about two thousand years ago sort the land into kinds. Kurinji is the hill country. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neithal is the seashore. A fifth, palai, is the parched land. The old tradition says palai has no ground of its own. Some scholars read a passage in the epic Silappatikaram as saying that hill and forest take on the form of palai when the summer sun dries them. When the rains return, palai becomes hill and forest again. So these poets did not see a landscape as fixed. They saw that one place can pass from one state to another and back. They wrote as poets, and they measured nothing."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.2.q",
+   "value": "When people heal a place, should they aim for how it was 50 years ago, 500 years ago, or before any people lived there? Who should decide?"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Rock Pool Test, the board with no starfish ended as a carpet of mussels. The board where she ate mussels every round kept all five kinds. She added nobody to the rock. She only stopped the strongest crowder from taking every space. So an eater can be the reason many other kinds have a place to live."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "On the paper board, taking the starfish away cut the kinds from 5 to 1. On Robert Paine's real shore it cut them from 15 to 8. Nothing else was changed."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Removing one kind of living being can change the numbers of dozens of others. Experiments on seashores, in kelp forests and in lakes have shown this."
+  },
+  {
+   "op": "set",
+   "path": "story.text.14",
+   "value": "Mr Joseph frowned at the seedlings. 'Then why plant at all? Let the bird plant them.'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.art",
+   "value": "Three circles: a fig tree full of birds and bats, a termite mound cut open with a monitor lizard beside the mound, and vultures at a carcass."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Draw two boards, each with 4 rows of 5 squares. Fill the squares in this pattern. Row 1: mussel, barnacle, limpet, snail, anemone. Row 2: limpet, snail, anemone, mussel, barnacle. Row 3: anemone, mussel, barnacle, limpet, snail. Row 4: barnacle, limpet, snail, anemone, mussel. Copy it exactly onto both boards. Label them Board A, no starfish, and Board B, starfish. Count the mussel squares on each. There should be 4."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Board A does not use the dice, so every family gets the same result. Expect these numbers. After round 1, 8 mussel squares and 5 kinds. After round 2, 14 mussel squares and 4 kinds. After round 3, 20 mussel squares and 1 kind. If your numbers differ, check the spreading order."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "Board C, with the starfish eating 1 mussel, often ends with mussels over the whole board. About three plays in four end with only mussels left, and the rest keep 2 to 5 kinds. This varies with the dice, so say 'often' to your child. The real starfish ate other animals too, and real rocks differ."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.think",
+   "value": "A starfish who ate only 1 mussel a round let the mussels win much more often. What does that say about how much work a keystone has to do?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.record",
+   "value": "Fill in the table on each check day. Count the sprouts, measure the tallest in millimetres, and draw one sprout. On day 14 write what you thought, what you saw and why, one sentence each."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Wash your hands after touching soil. Nobody tastes or sniffs the soil. If anyone has asthma or allergies, a grown-up should handle the soil. Keep the trays where the child does not sit near them."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.safety",
+   "value": "If anyone in the family has a peanut allergy, use a dry leaf instead of the groundnut shell."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.context",
+   "value": "In this project you watch one small patch of bare ground, a crack or a tray of soil for three weeks. You look once a week and record what arrives. You see succession start with your own eyes."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Day 1. Choose a bare patch about the size of a plate. It can be a crack, a bare corner of a garden, or a tray of old soil. Leave the tray outdoors on a balcony or window sill. Mark its corners. Draw it, count the plants in it, and write the date. Do not plant anything."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "Missed a day? Visit within 2 days either side and write the real date. Do not water it. If there has been no rain for more than 2 weeks, give it the same small amount for all the visits."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.4",
+   "value": "Setback cards are the wildfire, lantana, dry spell, landslide and cattle cards. If a lantana card makes you miss a turn, that turn still counts as one of your 8. A Keystone card cancels one setback you draw. Play it as soon as you draw the setback."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.8",
+   "value": "Your score is the number of your final stage. If you chose the grassland card, your score is 5."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.4",
+   "value": "clear plastic cups or tumblers, one for each test"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.0.art",
+   "value": "A baking tray tilted on books with a layer of soil across it and a clear plastic cup at the low end."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.0.caption",
+   "value": "1. Tilt the tray and spread the soil. Put a clear plastic cup at the low end."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.1.art",
+   "value": "A cup of water being poured slowly down the bare soil and muddy water running into the plastic cup."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.1.caption",
+   "value": "2. Pour one cup of water over 10 seconds. Look at the water in the cup."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.2.art",
+   "value": "A slope with small ridges of soil across it and dry leaves on top, and clearer water in a plastic cup."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Tilt the tray about 10 centimetres at one end with books. Spread 3 cups of soil in a layer about 1 centimetre thick across the tray. Put a clear plastic cup at the low end. Pour 1 cup of water over 10 seconds in a line near the top. Look at the water in the glass against white paper. Let it stand for 10 minutes and measure the mud at the bottom in millimetres."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Tilt the tray about 10 centimetres at one end with books. Spread 3 cups of soil in a layer about 1 centimetre thick across the tray. Put a clear plastic cup at the low end. Pour 1 cup of water over 10 seconds in a line near the top. Look at the water in the cup against white paper. Let it stand for 10 minutes and measure the mud at the bottom in millimetres."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.kid",
+   "value": "Pour water down the bare soil. Look at the water in the cup. Measure the mud."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Put the soil back and try the usual fixes. First, make small ridges of soil across the slope, like little banks. Second, cover the soil with a layer of dry leaves. Third, put a few small stones in rows across the slope. Test each with a fresh cup of water and a fresh plastic cup. Compare with the bare slope."
+  },
+  {
+   "op": "set",
+   "path": "buy.3.plan",
+   "value": "Instead, use cut-down clear plastic bottles or any clear plastic cups from the kitchen."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why did the fig trees open a shop that never closes?",
+    "a": "Because between them, one fig tree is always in fruit."
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.p",
+   "value": "A plot has 4 kinds of plants. Each year 3 arrive and 1 is shaded out. How many kinds after 4 years?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.p",
+   "value": "A tiger needs a large area, so protecting her shelters thousands of others. She is called an ____ species."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "A paper rock went from 5 kinds to 1. How many kinds were lost, and what percentage is that?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.opts",
+   "value": [
+    "They lay for longer, and stray dogs fed on them in larger numbers",
+    "They disappeared faster",
+    "Nothing changed"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "A clear lake turns green in one season and stays green when sewage is cut back. What does this show?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts",
+   "value": [
+    "Sewage does not matter",
+    "It tipped into another stable state, so cutting back may not help",
+    "The lake will clear by itself next season"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.p",
+   "value": "A plot has 3 kinds of plants. Each year 6 arrive and 2 are lost. How many kinds after 5 years?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "Count how many of her there are",
+    "Remove her from one patch and compare it with a matching one",
+    "Ask experts to vote"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "It can say exactly what a place should be",
+    "It can say the place is certainly worse",
+    "It can measure what lives there, not what a place should be"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Tansley first used 'ecosystem' in print in 1935, and Roy Clapham suggested the word.",
+    "The Tolkappiyam's list of what belongs to each tinai.",
+    "Krakatau: August 1883. One spider reported after nine months, in May 1884, by Edmond Cotteau. Melchior Treub's visit in 1886 and what he found. Grassland with young trees after about fourteen years. Closed forest after about fifty years. Several hundred plant kinds today. Figs arriving by birds and bats across about 40 km of sea.",
+    "Soil formation rates of several hundred years for a finger's thickness.",
+    "Spribille and colleagues, 2016, on yeasts in lichens.",
+    "Jhum fallows becoming young forest in ten to twenty years in Northeast India. Ramakrishnan's findings on fallow length.",
+    "Beal's buried seed experiment: begun 1879, seeds sprouted after 142 years in 2021.",
+    "Mount St Helens, 1980: the lupin as an early settler, and pocket gophers surviving underground.",
+    "Clements, 1916. Connell and Slatyer, 1977, three patterns.",
+    "Surtsey: plants few until gulls began nesting, about twenty years after the island formed.",
+    "Gleason, 1926, and that he was little followed for about twenty years.",
+    "Nilgiri peat evidence that grasslands are more than 20,000 years old. Wattle, eucalyptus and pine planting from the 1800s. Fewer than about 150 great Indian bustards.",
+    "Aparajita Datta's findings of seedlings under hornbill nest and roost trees.",
+    "Paine: started 1963, Washington State, 15 kinds falling to 8, a stretch about 8 metres long, 'keystone' first used in 1969. Estes on sea otters in the 1970s. Mills, Soulé and Doak, 1993.",
+    "A tiger eats about 50 large animals a year. Spotted deer brought to the Andamans about a hundred years ago and their effect on seedlings. Tiger count of about 3,700 in 2022 and three-quarters of the world's wild tigers. Project Tiger in 1973 with nine reserves, and more than fifty now. Sariska and Panna.",
+    "An Asian elephant eats about 150 kg a day. Sekar and Sukumar's chalta findings. Jones, Lawton and Shachak, 1994. Frogs breeding in elephant footprints. The Arthashastra on elephant forests. Campos-Arceiz and Blake, 2011.",
+    "Terborgh, 1986, on figs. Vulture decline of more than 95 percent. Vibhu Prakash at Bharatpur. Oaks, 2004. Ban in 2006. Frank and Sudarshan, 2024, estimate of about 1 lakh deaths a year.",
+    "Soliga account of ground fires, the sanctuary and fire ban in the 1970s, lantana and the tree parasite on amla, and recognition of forest rights in 2011. Researchers Nitin Rai and Siddappa Setty.",
+    "Ashoka's pillar edict on not burning forests, about 243 BCE. Cronon's essay, 1995.",
+    "Lantana brought to India in the early 1800s. Mungi and colleagues, 2020, about 40 percent of tiger forests. The thorny American tree's local names and spread. Lantana elephant sculptures made in the Nilgiris. Ankila Hiremath's work on lantana.",
+    "Holling, 1973. Scheffer on lakes. Bengaluru lakes. Later reviews that question tipping points.",
+    "Mudappa and Raman's restoration near Valparai since about 2001, more than a hundred native kinds, and the comparison with unplanted patches after about ten years.",
+    "Auroville from 1968. Jadav Payeng from 1979 and the reported size of the forest. Miyawaki's planting density.",
+    "Recovery times from the large study of more than 70 regrowing forests: soil about 10 years, tree kinds 25 to 60 years, wood about 120 years. Age of trees with hornbill-sized hollows.",
+    "Elton, 1930, on the balance of nature. Pauly, 1995. Leopold's essay published 1949. Botkin's book, 1990. Wildlife in the Chernobyl zone.",
+    "The Silappatikaram passage on hill and forest taking the form of palai. Kurinji flowering about every twelve years. Ramanujan's and Gadgil's readings.",
+    "The largest one percent of trees holding about half the wood. Seed fall dropping within about a hundred metres of forest edge. Brahmaputra sandbar succession.",
+    "Cheetahs declared extinct in India in 1952, brought to Kuno in 2022, and the critics named. Bastin and colleagues, 2019, 900 million hectares. Veldman's reply and 'about five times too high'. Lovelock and Margulis, Dawkins, Doolittle and Ward on Gaia.",
+    "Thoreau's 1860 address and Cowles's dune studies in the 1890s.",
+    "Great hornbill nesting: female sealed in for about three to four months, the Kadar people's knowledge of nest trees, and the sound of the wings.",
+    "The Buddha's dependent arising and the Tao Te Ching line as paraphrased.",
+    "Board C result: about three plays in four end as all mussels (a hand count of the rules gives about 74 percent; the writer's own count gave about 79 percent). The Tolkappiyam date of about two thousand years is argued by scholars."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "unit": "sci.light.light-carries-messages.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A torch can only be on or off, so how can it say a whole word? And how can a video cross an ocean as flashes of light? You send a word across a room with a torch and two codes, and find out which code is quicker and which makes fewer mistakes. Then you follow the idea outwards, from hill-top fires and ship lamps to glass threads that carry most of the world's internet under the sea. At the end you meet a question nobody has settled: where is the message, in the light or in the ones who read it?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "A grown-up makes a hole in the side of the bottle with a nail or a compass point. The hole goes about 3 centimetres from the bottom. It should be small and round, about 3 millimetres across, which is a little wider than a pencil lead. Cover the hole on the outside with a small piece of sticky tape. Stand the bottle in the sink on a folded cloth, with the hole facing into the sink."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.definition",
+   "value": "Information is counted in bits. One bit is one yes-or-no answer. The number of answers needed to pick one message out of all the possible ones is the number of bits. Science has no final definition of what information is. It also has no agreed account of how a pattern comes to have meaning."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.for",
+   "value": "Quantum physics can be written as rules about what can be known and copied. The most information a region of space can hold seems to depend on its surface area. That hints that information is built deep into nature."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Single particles of light cannot be copied without changing them, so a listener leaves marks. Charles Bennett and Gilles Brassard proposed a secret-key scheme built on this in 1984. Teams in several countries have reported sending such keys through open air over hundreds of metres. ISRO in Ahmedabad is one of them. In physics the 'observer' here means any device that measures the light, and not a mind."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Kapany showed in 1954 that fibre bundles could carry pictures. He named the field in 1960, wrote an early book on it and trained many of its workers. The prize rules allow up to three winners for one prize, so there was room for more than one fibre pioneer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "Every earlier ceiling was passed by a new idea: clearer glass, amplifiers, many wavelengths, cleverer signals. Putting extra fibres in each cable, and extra cores in each fibre, can keep the growth going for decades."
+  }
+ ]
+}

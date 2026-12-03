@@ -42,7 +42,7 @@
    "definition": "In the upper part of the Earth, the temperature of the rock rises by about 25 to 30 degrees Celsius for each kilometre of depth.",
    "description": "Miners were the first to notice that deep rock is hot. In the deep levels of the Kolar Gold Fields, the rock was hot enough to burn a hand, and cool air had to be pumped down. At the bottom of the Kola hole the rock was reported to be at least 180 degrees Celsius, much hotter than the drillers had planned for. Reports say the heat and pressure made the rock there behave like a soft paste, and the hole kept closing. That is one reason the drilling stopped. So there is a great deal of heat inside the Earth. It leaks out slowly through the ground everywhere, and quickly through hot springs and volcanoes.",
    "examples": [
-    "At Manikaran in Himachal Pradesh, spring water comes out of the ground nearly boiling. The water was heated by hot rock below.",
+    "At Manikaran in Himachal Pradesh, spring water comes out of the ground so hot that pilgrims cook rice in it. The water was heated by hot rock below.",
     "Bakreshwar in West Bengal and the Puga valley in Ladakh also have hot springs.",
     "If the temperature kept rising at 25 degrees for each kilometre all the way down, the centre would be far hotter than it is. The rise slows down in the deep Earth."
    ],
@@ -90,7 +90,7 @@
     },
     {
      "who": "Lord Kelvin, a physicist in Scotland, in the 1860s",
-     "explanation": "Many geologists then thought the inside was a sea of melted rock under a thin crust. Kelvin answered that a liquid Earth would bulge with the tides, as the sea does. The Earth hardly bulges, so most of it must be as stiff as steel."
+     "explanation": "Many geologists then thought the inside was a sea of melted rock under a thin crust. Kelvin answered that a liquid Earth would bulge with the tides, as the sea does. The Earth hardly bulges, so most of it must be solid and very stiff, as stiff as glass or steel."
     }
    ],
    "art": "Four small pictures side by side: an underground world with palaces, a ball of fire under a thin shell, Halley's nested hollow shells, and a solid ball.",
@@ -186,7 +186,7 @@
    "description": "After a large earthquake, stations on the same side of the Earth record both P waves and S waves. Stations on the far side record no direct S waves at all. Something in the middle stops them. Only a liquid does that. In 1906 R. D. Oldham showed from the records that the Earth has a central core that slows the waves. In 1913 Beno Gutenberg, in Germany, worked out that the core begins about 2,900 kilometres down. In 1926 Harold Jeffreys, in England, showed that it must be liquid. So below the solid mantle lies an ocean of liquid metal, far larger than all the seas.",
    "examples": [
     "Shine a torch at a ball and a shadow falls behind it. The core casts a shadow of the same kind, in S waves, over a big part of the far side of the Earth.",
-    "The liquid outer core is hotter than 4,000 degrees Celsius.",
+    "The liquid outer core is roughly 4,000 to 5,000 degrees Celsius.",
     "P waves do cross the liquid core, but they bend and slow down as they enter it."
    ],
    "perspectives": [],
@@ -213,7 +213,7 @@
    "concept": "Three separate clues say the core is mostly iron",
    "status": "defined",
    "definition": "The core is made mostly of iron, mixed with some nickel and a small share of lighter substances that are not yet known for certain.",
-   "description": "Nobody has a sample of the core, so how do we name its metal? The first clue is density. The core must be dense enough to bring the Earth's average up to 5.5, and iron under great pressure fits. The second clue comes from space. Some meteorites, which are stones that fall from space, are lumps of iron and nickel. Scientists think they are pieces of the cores of small worlds that broke apart long ago. The third clue is the compass, which needs moving metal inside the Earth. The speed of the waves adds one more detail. The core is slightly less dense than pure iron would be. So about a tenth of it must be something lighter, and scientists still argue about what.",
+   "description": "Nobody has a sample of the core, so how do we name its metal? The first clue is density. The core must be dense enough to bring the Earth's average up to 5.5, and iron under great pressure fits. The second clue comes from space. Some meteorites, which are stones that fall from space, are lumps of iron and nickel. Scientists think they are pieces of the cores of small worlds that broke apart long ago. The third clue is the compass, which needs moving metal inside the Earth. The speed of the waves adds one more detail. The core is slightly less dense than pure iron would be. So some of it, perhaps 5 to 10 parts in every 100, must be something lighter, and scientists still argue about what.",
    "examples": [
     "Iron is one of the most common heavy substances made in stars, so a planet has plenty of it to collect at its centre.",
     "Sulphur, oxygen, silicon and hydrogen have each been proposed as the lighter part of the core."
@@ -239,7 +239,7 @@
    "examples": [
     "Pour cooking oil, water and honey into a clear plastic bottle. They settle into three layers, with the densest at the bottom.",
     "Detectors deep underground in Japan and Italy have caught tiny particles that come from the breaking-down atoms inside the Earth. The counts suggest that roughly half of the Earth's heat comes from this source, but the share is not yet known well.",
-    "The inner core is still growing, by about a millimetre a year, as the liquid iron slowly freezes onto it."
+    "The inner core is still growing, by up to about a millimetre a year, as the liquid iron slowly freezes onto it."
    ],
    "perspectives": [],
    "one_view": "Scientists agree that the layers formed by sinking and rising. How much of today's heat is left over and how much is new is still being measured.",
@@ -300,7 +300,7 @@
    "concept": "The outer shell of the Earth is broken into stiff plates that ride on softer rock",
    "status": "defined",
    "definition": "A plate is a large, stiff slab made of the crust together with the top of the mantle. The plates rest on a hotter, softer layer of the mantle and move over it.",
-   "description": "There are two ways to slice the Earth into layers. One way sorts by what the rock is made of, and gives the crust, the mantle and the core. The other way sorts by how the rock behaves. By this second way, the crust and the cold top of the mantle together form one stiff shell, about 100 kilometres thick. Below it, the mantle is hotter and softer, and it flows more easily. The stiff shell is not in one piece. It is broken into about a dozen large plates and many small ones. The plates move over the softer layer by a few centimetres a year. Most earthquakes and volcanoes happen where two plates meet.",
+   "description": "There are two ways to slice the Earth into layers. One way sorts by what the rock is made of, and gives the crust, the mantle and the core. The other way sorts by how the rock behaves. By this second way, the crust and the cold top of the mantle together form one stiff shell, about 100 kilometres thick. Below it, the mantle is hotter and softer, and it flows more easily. The stiff shell is not in one piece. It is broken into a few large plates, seven or eight by one count, and many small ones. The plates move over the softer layer by a few centimetres a year. Most earthquakes and volcanoes happen where two plates meet.",
    "examples": [
     "A cracked shell on a boiled egg stays in pieces that can slide a little over the soft white below.",
     "India and Australia ride on plates that were long counted as one. Many scientists now think the plate is slowly splitting in two under the Indian Ocean.",
@@ -441,7 +441,7 @@
    "claim": "The plates have been moving for nearly all of the Earth's history, more than 4 billion years.",
    "who": "Geologists who study very old crystals called zircons, such as those from the Jack Hills in Australia",
    "for": "The chemistry of some crystals more than 4 billion years old suggests that they formed where wet crust was pushed down and melted. That happens at plate edges today.",
-   "against": "Other geologists, among them Robert Stern, note that some rocks form only at sinking plate edges. Such rocks are not found from before about 1 billion years ago. They argue that the early Earth had a single unbroken shell and that plates began much later.",
+   "against": "Other geologists, among them Robert Stern, note that some rocks form only at sinking plate edges. Such rocks are rare or missing from before about 1 billion years ago. They argue that the early Earth had a single unbroken shell and that plates began much later.",
    "status": "debated",
    "context": "Nobody agrees on when the plates began to move. Estimates range from more than 4 billion years ago to less than 1 billion."
   },
@@ -656,16 +656,8 @@
   "note": "Deep fields only. The main investigation is written on paper and has not been tried, so the deep truth says 'should'. The helper who writes the experiment must give amounts as a range (about two measures of cornflour to one of water, adding water a spoon at a time), a backup powder (custard powder or arrowroot), and a clear note that the mix is only a model: the mantle flows because it is hot and under pressure, for a different reason from the mix. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list. Routine parts: the Slow Flow test (e1) uses about two measures of cornflour to one of water, added a spoon at a time, with custard powder or arrowroot as the backup, and says plainly that the mix is a model. It has not been tried at home, so its results say 'usually'. The mix goes in the bin and never down the sink. The mystery tubs (e2) need a second person to fill them. The nail project (p1) says that nail growth varies between people and that a ruler may not show a weekly change.",
   "main_investigation": "The Slow Flow test: a bowl of thick cornflour-and-water mix is tested with quick forces and slow forces. The child first guesses whether it is a solid or a liquid, then taps it fast with a finger and presses a finger in slowly, rolls a ball of it quickly in the hands and then holds the hand still, and rests a coin on it and times how long the coin takes to sink. Each test is done three times.",
   "verify": [
-   "Checked 2026-12-03: unverified after two searches, hot springs at Manikaran, Bakreshwar and Puga; granite about 2.7 and iron about 7.9 times water; olivine in the mantle; a fingernail growing about 3 millimetres a month.",
-   "Checked 2026-12-03: unverified after two searches, P waves about 6 and S waves about 3.5 kilometres per second near the surface; P waves cross the Earth in about twenty minutes (text says 'about').",
-   "Checked 2026-12-03: unverified after two searches, Varahamihira's earthquake chapter and its listed earlier views; Puranas on seven lower worlds; Kelvin's tidal argument 1860s; Verne 1864 (Halley's 1692 model was seen).",
-   "Checked 2026-12-03: unverified after two searches, Lalbagh rock about 3 billion years old; ocean floor no older than about 200 million years; mantle flow of a few centimetres a year; Swedish and Finnish land rising; Holmes about 1930.",
-   "Checked 2026-12-03: unverified after two searches, outer core hotter than 4,000 degrees; about a tenth of the core lighter substances; diamond anvil experiments; Earth about 4.5 billion years old; underground detectors in Japan and Italy and the half-of-heat estimate; inner core growing about a millimetre a year.",
-   "Checked 2026-12-03: unverified after two searches, magnetic pole moving tens of kilometres a year; Shen Kuo about 1088 CE; William Gilbert 1600; Blakemore 1975; two ideas on how birds sense the field; olive ridley nesting in Odisha; bar-headed geese.",
-   "Checked 2026-12-03: unverified after two searches, stiff outer shell about 100 kilometres; about a dozen large plates; Indian and Australian plates possibly splitting; Indian cities moving; Pacific plate 7 to 10 centimetres a year; W. Jason Morgan 1971; Foulger and Anderson's doubts; ammonite fossils in Spiti.",
-   "Checked 2026-12-03: unverified after two searches, Desulforudis: name from Jules Verne, very slow division; Thomas Gold 1992; upper limit for known microbes about 120 degrees Celsius.",
-   "Checked 2026-12-03: unverified after two searches, Qian Yuan 2023 on the two deep mantle regions; Song and Richards 1996; InSight and the liquid core of Mars, Mars field older than 3 billion years; heat flow under a tenth of a watt per square metre; Robert Stern; Samuel Warren Carey; the debate on the age of the inner core.",
-   "Checked 2026-12-03: unverified after two searches, Chandogya banyan seed teaching; Atharva Veda hymn to the Earth; sayings attributed to Heraclitus; India's national seismograph network, building-code zones, ONGC seismic surveys, pilgrims cooking rice at Manikaran, Panna diamond mines."
+   "Checked 2026-12-03: unverified after repeated searches, Heraclitus's sayings as worded in the lesson (fragments vary by translation, left hedged as 'sayings attributed to'); the size of the stiff shell 'about 100 kilometres' (sources give about 50 to 250 km, hedged with 'about'); Chennai and Hyderabad moving 'northeast' (the plate speed of about 5 centimetres a year was confirmed, the exact direction of each city was not); the plate count of 'seven or eight' (counts range from 7 to 15, now worded 'by one count'); the P-wave crossing time 'about twenty minutes' (supported only by a rough sum from average wave speeds, not by a travel-time table).",
+   "Checked 2026-12-03: unverified after repeated searches, cultural items: the Chandogya banyan-seed teaching and the Atharva Veda hymn to the Earth were confirmed to exist, but the lesson's paraphrases were not checked word by word against a translation."
   ],
   "flashcard_words": [
    "crust",

@@ -1,0 +1,29 @@
+{
+ "unit": "sci.microorganisms.microbes-everywhere.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "Robert Remak, a Polish-German scientist, described cells dividing in the 1840s and 1850s and wrote in 1852 that this is the only way they form. Rudolf Virchow made the rule famous in 1855, and by the usual account gave Remak little credit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "Manu Prakash, a scientist who grew up in India, and Jim Cybulski designed the Foldscope. It is a microscope folded from stiff paper. It uses a tiny glass bead as a lens and costs very little to make."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Many bacteria swim with long whip-like threads that turn like a boat's propeller, many times each second, about a hundred in some kinds. A bacterium who is swimming towards sugar keeps going straight. If the sugar grows weaker, they tumble and set off in a new direction. To do this the bacterium must compare the sugar now with the sugar a few seconds ago. That is a memory, held in the cell's molecules. Bacteria also signal. Each cell releases a little of a chemical. When many cells are near, the chemical builds up, and all of them sense it and change what they do together. Scientists call this quorum sensing. Bacteria sense, remember and decide. Many biologists prefer to call these automatic chemical responses."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not re-checked online (well-known textbook or standard-source facts, left as stated): Bar-On, Phillips and Milo 2018 ratios (plants about 80 percent, bacteria about 70 Gt C, animals about 2, humans about 0.06 confirmed in part); Chisholm and Prochlorococcus 1980s; banded iron ore ages in Karnataka and Odisha and stromatolites in India; Mereschkowski 1905 and Wallin 1920s; Louca 2019 reply; Doolittle 1999; 8 percent viral DNA; Whittaker 1969 and Mayr; Ettema 2015; the Jain, Charaka Samhita and Acharanga Sutra statements; Schatz and Waksman wording; Vreeland 2000 (text already says doubted); Strachan 1989 and Rook; the exact order of the spontaneous generation experiments; Esther Lederberg's replica plating credit and Lederberg and Tatum 1946; Hastings and Nealson 1970 (the 1970 paper by Nealson, Platt and Hastings is confirmed); electron microscope 1931; bacterial flagella turning rate.",
+    "Hedged, not settled: full stop holding 'tens of thousands, perhaps a lakh' (it depends on the dot size); about 7 in 100 named bacterial kinds are human pathogens, tiny share of all kinds; gobar gas plant count (about 47 lakh by March 2014, later figures near 50 lakh); Margulis 'about fifteen journals' is her own recollection (one source says more than twenty); Oregon honey fungus age 'thousands of years' (estimates run about 2,000 to 8,650); Subbarow led the Lederle laboratory where Duggar found the first tetracycline (1945 find, 1948 announcement); Hankin's 1896 filter result is read by many as phage but was not his own claim; the 2001 and 2005 balloon flights do not prove an origin in space.",
+    "Paraphrases to check by a person: the Chandogya Upanishad banyan seed teaching, the Acharanga Sutra teaching, the Zhuangzi passage and its date."
+   ]
+  }
+ ]
+}

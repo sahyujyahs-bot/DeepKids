@@ -1,0 +1,5 @@
+{"unit": "sci.evolution.family-tree-of-life.L4", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "Finding Tiktaalik: Neil Shubin on the Evolutionary Step from Sea to Land", "channel": "The Royal Institution", "mins": 6, "youtube": "yvDQCa7rleI", "why": "To hear how a fossil hunter used the idea of a family tree to look for a fish with limb bones, and how he found one."}},
+{"op": "set", "path": "videos.1", "value": {"title": "Intro to Cladograms and Phylogenetic Trees", "channel": "Amoeba Sisters", "mins": 10, "youtube": "cIQobFHFwcM", "why": "To practise reading the tips, branches and forks of a tree of life, and to see that closeness is read from where the lines meet."}},
+{"op": "set", "path": "videos.2", "value": {"title": "Building the Tree of Life | Douglas Soltis | TEDxUF", "channel": "TEDx Talks", "mins": 9, "youtube": "5qXz9X-rltE", "why": "To hear a botanist explain how scientists build the tree of life from evidence, and why the drawing keeps changing."}}
+]}

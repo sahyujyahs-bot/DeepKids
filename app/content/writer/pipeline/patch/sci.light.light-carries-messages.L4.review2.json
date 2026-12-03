@@ -1,0 +1,35 @@
+{
+ "unit": "sci.light.light-carries-messages.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.a",
+   "value": "A question such as 'what is information?' or 'do plants send messages?' It also gives a first step. That could be a fair test or a careful meaning of the word."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.explanation",
+   "value": "Kapany carried pictures through fibre bundles, wrote an early book on the subject and named the field. He spent his life on it. He was not included in the Nobel Prize of 2009 for fibre communication, and many people in India and elsewhere felt he was passed over."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "Leibniz showed how to do all arithmetic with only 0 and 1. The old Chinese book called the I Ching also arranges broken and unbroken lines in every possible way. He noticed this."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "A grown-up makes a hole in the side of the bottle, about 3 centimetres from the bottom, with a nail or a compass point. The hole should be small and round, about 3 millimetres across. That is a little wider than a pencil lead. Cover the hole on the outside with a small piece of sticky tape. Stand the bottle in the sink on a folded cloth, with the hole facing into the sink."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.do",
+   "value": "With the tape on the hole, fill the bottle to the top with cold tap water. Ask for the guess and the reason. A full bottle empties in about a minute. So you will run the stream in short bursts. Stop it with a finger over the hole, and refill."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.do",
+   "value": "Refill the bottle. With the torch on, tilt the bottle a little so that the stream curves more. Or lift the bottle higher, so that the stream falls from further up. Watch where the bright spot goes."
+  }
+ ]
+}

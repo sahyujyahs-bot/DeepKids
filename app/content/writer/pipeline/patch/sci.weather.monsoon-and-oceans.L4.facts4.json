@@ -1,0 +1,46 @@
+{
+ "unit": "sci.weather.monsoon-and-oceans.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "The air above us has weight, and it presses on everything below. This push is called air pressure. When the ground gets very hot, it heats the air above it. Hot air spreads out, so the same space holds less air and the pressure falls. In May and June a wide region of low pressure forms over northwest India and Pakistan. Far to the south, over the cooler Indian Ocean near Mauritius, the pressure stays high. The difference between the two is small, only a few parts in every 100. It is still enough to set air moving across a whole ocean, from the high pressure towards the low."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "The air that reaches Kerala in June began its journey south of the Equator, in the Indian Ocean near Mauritius and Madagascar. It blows towards East Africa, crosses the Equator near the coast of Somalia, and then turns towards India. The trip is several thousand kilometres long and takes several days. All the way, water evaporates from the warm sea into the moving air. You cannot see this water, because water vapour is a gas. Off Somalia the wind squeezes into a fast stream about one kilometre above the sea, called the Somali jet. The jet can blow at 50 kilometres per hour or more."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "The Western Ghats stand like a wall along India's west coast. The wind from the sea cannot go through them, so the air climbs. Higher up there is less pressure, so the air spreads out, and air that spreads out gets colder. It cools by about 5 to 6 degrees Celsius for each kilometre it climbs. Cold air cannot hold as much water vapour, so the vapour turns into drops and falls as rain. By the time the air comes down the far side, it has lost much of its water. Places there get far less rain, though they are only a short drive from the wet side."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "About half of India's farmland is rain-fed. A farmer there must decide when to sow. If the seed goes in at the first shower and a break follows, the seedlings die and the seed is lost. If the farmer waits too long, the growing season is cut short. People have long eased this risk by storing the rain. In Tamil Nadu, chains of tanks called eris catch the run-off, and each tank spills into the next. Many are centuries old. Farmers also spread the risk by choosing crops. Millets such as ragi and bajra can ripen on much less water than rice or sugarcane."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.4",
+   "value": {
+    "f": "The wet wind crosses the Equator near Somalia, some days before it reaches Kerala.",
+    "b": "May. It crosses some days before 1 June, so count it as May."
+   }
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.q",
+   "value": "The rain falling on a field in Maharashtra was sea water south of the Equator days or weeks before. At what point did it become India's rain?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after repeated searches, the air-pressure gap between the Mauritius high and the northwest India low (now worded 'a few parts in every 100') and the exact travel time of the wet wind (now worded 'several days'); the age of the eris (now 'centuries old'); Gadgil's own moving-rain-belt view (only her 2005 failed-forecast paper was seen); Skymet's office being in Noida.",
+    "Checked 2026-12-03: unverified after repeated searches, cultural items: the Sangam poems on clouds, the Tirukkural chapter on rain, the Chandogya five fires, the Tao Te Ching passage on water, and the pied cuckoo's arrival with the rains (left hedged as what people say or believe)."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{"unit": "sci.the-very-small.inside-the-atom.L4", "ops": [
+{"op":"set","path":"videos.0","value":{"title":"Rutherford Gold Foil Experiment - Backstage Science","channel":"BackstageScience","mins":4,"youtube":"XBqHkraf8iE","why":"To see the gold foil test drawn step by step, and why a few particles bounced straight back from the centre of the atom."}},
+{"op":"set","path":"videos.1","value":{"title":"How does a PET scan work?","channel":"Imperial College London","mins":4,"youtube":"yrTy03O0gWw","why":"To see a real use of antimatter: a positron meets an electron inside the body and both turn into light that the scanner picks up."}},
+{"op":"set","path":"videos.2","value":{"title":"Orbitals: Crash Course Chemistry #25","channel":"CrashCourse","mins":10,"youtube":"cPDptc0wUYI","why":"To see why electrons are described by shapes of probability, not as little planets going round a nucleus."}}
+]}

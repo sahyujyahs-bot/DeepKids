@@ -1,0 +1,5 @@
+{"unit": "sci.ecology.biodiversity.L4", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "What is biodiversity? | Natural History Museum", "channel": "Natural History Museum", "mins": 3, "youtube": "XTC4qiXd36Q", "why": "To see in a short film what biodiversity means, and how a place can hold many different kinds of living things."}},
+{"op": "set", "path": "videos.1", "value": {"title": "Why India's Vultures Are Disappearing: The Veterinary Drugs Impact Explained", "channel": "DD India", "mins": 6, "youtube": "Jo0LTZQ3KA4", "why": "To hear how the fall in India's vultures was traced to a veterinary drug, and what was done about it."}},
+{"op": "set", "path": "videos.2", "value": {"title": "Setting Camera Traps to Monitor Tiger Numbers in India", "channel": "ITV", "mins": 10, "youtube": "oLudNbo1R44", "why": "To see how camera traps are set up in India to count tigers without disturbing them."}}
+]}

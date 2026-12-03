@@ -1,0 +1,29 @@
+{
+ "unit": "sci.evolution.family-tree-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "Animals with backbones are called vertebrates. About 77,000 species are known."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "Animals with hair and milk are called mammals. About 6,500 species are known, from the tiny shrew to the blue whale."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "A teaspoon of garden soil can hold hundreds of millions of bacterial cells, and up to about a billion. That is close to the number of people in a very big country."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after repeated searches, Elephants nearest to dugongs, manatees and hyraxes, and dugongs in the Gulf of Mannar and Palk Bay",
+    "Checked 2026-12-03: unverified after repeated searches, A jellyfish gene making a bacterium glow, and human genes working in yeast",
+    "Checked 2026-12-03: unverified after repeated searches, A giraffe's seven neck bones, and hip bones in some whales"
+   ]
+  }
+ ]
+}

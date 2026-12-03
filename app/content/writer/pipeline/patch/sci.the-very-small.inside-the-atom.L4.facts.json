@@ -1,0 +1,47 @@
+{
+ "unit": "sci.the-very-small.inside-the-atom.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "The charge on one electron was measured in about 1909 in Robert Millikan's laboratory in Chicago. His student Harvey Fletcher worked on it too, but was left off the first paper and got little of the credit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "In 1909 in Manchester, Hans Geiger and a very young student, Ernest Marsden, ran a test set by Ernest Rutherford. They aimed a narrow stream of tiny, fast, positive particles at gold foil far thinner than a hair. These particles came from a radioactive material kept in a lead box. A screen around the foil gave a tiny flash wherever a particle struck. If atoms were soft all through, as Thomson pictured, every particle should pass nearly straight through. Geiger and Marsden sat in the dark for hours and counted flashes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Nearly all the particles went straight through the gold, as expected. But a very few came back towards the side they had come from. In their first careful count, about one in every 8,000 did. Rutherford said later that it was almost as surprising as firing a huge shell at tissue paper and having it come back at you. A soft bun cannot turn a fast particle round. Only something very small, very heavy and positive could do it. In 1911 Rutherford gave the answer. Almost all of an atom's matter, and all its positive charge, is packed into a tiny centre. He called it the nucleus."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "In 1920 the Bengali physicist Meghnad Saha wrote an equation for how heat knocks electrons off atoms. It lets astronomers read a star's temperature from its light. In 1925 Cecilia Payne used it to show that stars are made mostly of hydrogen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Charcoal from the old town dug up at Keeladi, near Madurai, was dated with carbon. In 2019 the Tamil Nadu archaeology department reported an age of about 2,600 years. Some archaeologists ask how far that one date can be applied to the whole site."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Archaeologists date old charcoal and wood with radioactive carbon. It changes at a steady rate, so it works as a clock. In 2019 the Tamil Nadu archaeology department reported that charcoal at Keeladi, near Madurai, is about 2,600 years old. Some archaeologists ask how far that date reaches across the whole site."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "In the early counts about one particle in 8,000 bounced back. A spread-out soft charge could never do that."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: untested home effects, not web facts: the marble, comb, tape and torch-shield results are written with 'should' and have not been tried"
+   ]
+  }
+ ]
+}

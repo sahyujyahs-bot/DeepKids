@@ -1,0 +1,38 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Why a Magnet Falls in Slow Motion Through a Copper Pipe",
+    "channel": "MerVector Technology",
+    "mins": 4,
+    "youtube": "S8TnZISO5ts",
+    "why": "To see a magnet fall slowly through a copper pipe, because the pipe pushes back on it with a current."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Alternators and Dynamos | Magnetism | Physics",
+    "channel": "FuseSchool",
+    "mins": 4,
+    "youtube": "AdwWgvIAFQA",
+    "why": "To see how a dynamo turns a magnet past a coil of wire to make electric current, the same idea as a bicycle dynamo."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Michael Faraday's supernatural experiment",
+    "channel": "The Royal Institution",
+    "mins": 8,
+    "youtube": "lvB9hZf0hRU",
+    "why": "To hear how Michael Faraday found that a moving magnet makes electricity, told by the Royal Institution."
+   }
+  }
+ ]
+}

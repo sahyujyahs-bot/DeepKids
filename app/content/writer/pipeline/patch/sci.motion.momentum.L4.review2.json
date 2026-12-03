@@ -1,0 +1,37 @@
+{
+ "unit": "sci.motion.momentum.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "A push with nothing going backward would break a law that has never failed. In 2021 a team led by Martin Tajmar in Dresden, Germany, repeated the test with great care. They found that the apparent push came from effects in the equipment, such as heating. With those allowed for, no push was left."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.1",
+   "value": "Fix a bent ruler to the car as a flipper, held back by a rubber band. Let it fling a small bag of coins off the back."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Try the usual ways. First, tape a balloon on the car with a straw as a nozzle pointing backward, and let the air out. Second, fix a bent ruler flipper to the car, held back by a rubber band. Let it fling a small bag of coins off the back. Third, stretch a rubber band so that it flings a small weight backward. Measure how far the car goes each time."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Particle accelerators have recorded huge numbers of collisions. In these, particles are made and destroyed. In every one that was checked, the charges going in add up to the charges coming out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "Momentum is the mass of a thing multiplied by its velocity. We measure mass in kilograms and velocity in metres per second. So momentum is measured in kilogram metres per second."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Some theories that join the forces say a proton should fall apart after an enormously long time. Experiments deep underground have never seen it happen. Some were in the Kolar gold mines in the 1980s, and larger ones have run in Japan since."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

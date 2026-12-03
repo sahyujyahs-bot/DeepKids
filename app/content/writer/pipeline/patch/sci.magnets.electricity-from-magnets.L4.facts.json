@@ -1,0 +1,20 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "Henry, a teacher in Albany in the United States, was building the strongest electromagnets of his day. Some accounts say he saw induction in about 1830, though the Smithsonian's record says he began this work in August 1831 and pressed on only in 1832. He was slow to publish because of his teaching work."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In 1820 Hans Christian Oersted in Denmark found that a steady electric current acts like a magnet. So people expected the reverse: put a strong, steady magnet by a wire and a steady current should appear. It seemed only fair. For about ten years they tried, and saw nothing. Michael Faraday was the son of a blacksmith and had left school early to work for a bookbinder. He learned science from the books he bound, among them Jane Marcet's 'Conversations on Chemistry', which she wrote for readers with no training. In August 1831, in London, he wound two coils on one iron ring. When he joined a battery to the first coil, a needle near the second coil twitched and then settled. It twitched again when he broke the circuit. Faraday saw what the others had missed. The effect came only during a change. Within about two months he made a current by moving a magnet in and out of a coil. Joseph Henry, a teacher in Albany in the United States, found the same effect on his own, within about a year of Faraday. He worked in the hours left over from his classes. He published after Faraday did."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "A turbine does not need steam. At a hydroelectric station, water from a river or a dam falls through large pipes and strikes the turbine blades. India's first small station of this kind began working near Darjeeling in 1897. In about 1902 a larger one opened at Shivanasamudra, on the Kaveri river in Karnataka. Its electricity went along a very long line to the Kolar gold mines. A wind turbine has long blades that the wind pushes round. A shaft from the blades turns a generator in the box at the top of the tower. A great many of them stand in the windy pass at Muppandal, near Kanyakumari in Tamil Nadu."
+  }
+ ]
+}

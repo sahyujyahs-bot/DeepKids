@@ -1,0 +1,21 @@
+{
+ "unit": "sci.sky.birth-of-solar-system.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "India's Chandrayaan-3 rover gave Indian scientists a new test of an old idea about the young Moon. On that idea, a deep ocean of melted rock once covered the whole young Moon. The test is the soil that the rover measured near the south pole."
+  },
+  {
+   "op": "set",
+   "path": "buy.2.plan",
+   "value": "Round pebbles or dry chana of one size will do."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Added in review: hundreds of young stars in the Orion Nebula within a few light years; about 200 known impact craters on Earth, some over 100 km wide; the Moon Mineralogy Mapper was a NASA instrument on Chandrayaan-1; the year of the Chandrayaan-3 soil paper (Vadawale and others) is unchecked; Singhbhum zircons about 4.2 billion years, 2018 (unchecked)"
+  }
+ ]
+}

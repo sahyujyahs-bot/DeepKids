@@ -1,0 +1,12 @@
+{
+ "unit": "sci.energy.laws-of-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "In 1990 the COBE satellite measured the colours of the glow across the sky with great care. They matched a body at 2.725 kelvin almost exactly. It is heat left from the hot young universe, cooled as space expanded. Its temperature varies across the sky by only about one part in a hundred thousand."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
