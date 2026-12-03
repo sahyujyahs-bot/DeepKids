@@ -833,5 +833,2389 @@
    "hormesis",
    "remedy"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Medicine",
+   "meaning": "A substance that a grown-up gives to prevent, ease or cure an illness.",
+   "example": "A syrup that a grown-up gives to bring down a fever is a medicine.",
+   "art": "A grown-up's hand holding a small marked cup beside a child."
+  },
+  {
+   "term": "Poison",
+   "meaning": "A substance that harms a living body when it gets inside or on it.",
+   "example": "Kerosene is a poison if a person swallows it.",
+   "art": "A bottle with a warning picture and a hand held up in a stop sign."
+  },
+  {
+   "term": "Substance",
+   "meaning": "Any kind of material, such as salt, water, sugar or a medicine.",
+   "example": "Salt and water are both substances.",
+   "art": "A row of jars holding salt, sugar and water."
+  },
+  {
+   "term": "Dose",
+   "meaning": "The measured amount of a substance that enters a body at one time.",
+   "example": "A tablet holds a measured dose of medicine. Only a grown-up and a doctor decide the dose.",
+   "art": "A small marked cup held at eye level."
+  },
+  {
+   "term": "Milligram",
+   "meaning": "A very small unit of weight. A gram is 1,000 milligrams.",
+   "example": "A paper clip weighs about one gram, which is about 1,000 milligrams.",
+   "art": "A paper clip on a scale beside a tiny pinch of powder."
+  },
+  {
+   "term": "Millilitre",
+   "meaning": "A small unit for liquids. A litre is 1,000 millilitres.",
+   "example": "A small bottle of water holds about 500 millilitres.",
+   "art": "A small bottle beside a marked measuring cup."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A tiny piece of matter made of atoms joined together, far too small to see.",
+   "example": "A molecule of salt or of a medicine is far too small to see, even with a school microscope.",
+   "art": "A small ball-and-stick drawing of a molecule, much bigger than real life."
+  },
+  {
+   "term": "Toxicology",
+   "meaning": "The science of poisons and how they harm living bodies.",
+   "example": "A toxicologist studies how much of a substance harms a body.",
+   "art": "A scientist with a notebook beside a row of labelled bottles."
+  },
+  {
+   "term": "Safe range",
+   "meaning": "The range of doses that helps without serious harm. Below it, the medicine does nothing, and above it, it harms.",
+   "example": "Doctors choose a dose inside the safe range of each medicine.",
+   "art": "A line from small to large doses with three coloured zones."
+  },
+  {
+   "term": "Label",
+   "meaning": "The printed paper on a bottle, box or strip that says what is inside and how to use it.",
+   "example": "A label shows the name of the medicine and the date after which it should not be used.",
+   "art": "A bottle with a printed label with a name and a date."
+  },
+  {
+   "term": "Expiry date",
+   "meaning": "The date after which a medicine or a food should not be used.",
+   "example": "A biscuit packet shows its expiry date, and so does a medicine box.",
+   "art": "A packet with a date printed on one edge."
+  },
+  {
+   "term": "Prescription",
+   "meaning": "A doctor's written order for a medicine, with the name and the dose for one person.",
+   "example": "A chemist gives a medicine to a grown-up who brings a prescription.",
+   "art": "A doctor writing on a pad while a grown-up and child watch."
+  },
+  {
+   "term": "Allergy",
+   "meaning": "A strong reaction of the body to something that harms very few other people.",
+   "example": "For a few people, a bee sting or a trace of peanut can cause a dangerous allergy.",
+   "art": "A child with a red, puffy hand next to a bee."
+  },
+  {
+   "term": "Route",
+   "meaning": "The way a substance enters a body: swallowed, breathed in, through the skin, or injected.",
+   "example": "A medicine for diabetes is injected, because the stomach would digest it.",
+   "art": "Four arrows entering a body outline, each labelled with a way in."
+  },
+  {
+   "term": "Liver",
+   "meaning": "A large organ that changes many medicines and poisons into forms that the body can remove.",
+   "example": "Blood passes through the liver, which changes a medicine bit by bit.",
+   "art": "A body outline with the liver coloured on the right side."
+  },
+  {
+   "term": "Kidney",
+   "meaning": "One of two organs that filter the blood and pass waste out in urine.",
+   "example": "The kidneys filter the changed medicine out of the blood.",
+   "art": "Two kidney shapes with a thin line to a bladder."
+  },
+  {
+   "term": "Half-life",
+   "meaning": "The time the body takes to clear half of a dose.",
+   "example": "If a medicine has a half-life of 6 hours, half of a dose is left after 6 hours.",
+   "art": "A bar shrinking to half its length at each clock hour."
+  },
+  {
+   "term": "Cumulative poison",
+   "meaning": "A poison that the body clears so slowly that small daily doses add up over months or years.",
+   "example": "Lead can build up in a child's body from tiny daily amounts.",
+   "art": "A glass filling drop by drop over a calendar."
+  },
+  {
+   "term": "Arsenic",
+   "meaning": "A poison that occurs naturally in some rocks and can get into well water.",
+   "example": "Well water with arsenic can look and taste clean.",
+   "art": "A hand-pump with a rock layer drawn beneath it."
+  },
+  {
+   "term": "Lead",
+   "meaning": "A heavy metal that harms the growing brain, found in some old paint and factory waste.",
+   "example": "Doctors warn that no level of lead in a child's blood is known to be safe.",
+   "art": "A flaking wall with a small warning sign."
+  },
+  {
+   "term": "Side effect",
+   "meaning": "An effect of a medicine other than the one it was taken for.",
+   "example": "A medicine for a runny nose may also make a person sleepy.",
+   "art": "A medicine box with a folded paper listing effects."
+  },
+  {
+   "term": "Venom",
+   "meaning": "A poison that an animal delivers by a bite or a sting.",
+   "example": "A cobra pushes venom in through hollow teeth.",
+   "art": "A cobra's fangs drawn large, with a thin line of venom."
+  },
+  {
+   "term": "Antivenom",
+   "meaning": "A medicine made from the blood of an animal such as a horse that makes defences against a venom. It treats a bite from the same snake.",
+   "example": "Hospitals keep antivenom for bites from the main venomous snakes.",
+   "art": "A hospital shelf with small labelled vials."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living beings, each a single cell, found almost everywhere. Most are harmless, and some cause illness.",
+   "example": "Bacteria in curd are harmless. Other bacteria cause some throat infections.",
+   "art": "A magnified drop with small rod-shaped cells."
+  },
+  {
+   "term": "Virus",
+   "meaning": "A tiny package of genes that can copy themselves only inside the cell of another living being. Scientists do not agree on whether viruses are alive.",
+   "example": "Cold viruses copy themselves inside the cells of the nose and throat.",
+   "art": "A virus with spikes entering a cell."
+  },
+  {
+   "term": "Antibiotic",
+   "meaning": "A medicine that kills bacteria or stops them multiplying. It does nothing to viruses.",
+   "example": "A doctor may give an antibiotic for a bacterial infection, and not for a cold.",
+   "art": "A tablet strip beside a bacterium and a virus, with a tick by the bacterium."
+  },
+  {
+   "term": "Resistance",
+   "meaning": "The ability of bacteria to survive an antibiotic that used to kill them.",
+   "example": "Bacteria who survive a medicine multiply, and over years the medicine stops working.",
+   "art": "A crowd of bacteria with a few shielded ones left standing."
+  },
+  {
+   "term": "Vaccine",
+   "meaning": "A weakened or killed germ, or a harmless part of one, that teaches the body to recognise that germ.",
+   "example": "A vaccine can protect a child from an illness without the child ever having it.",
+   "art": "A small injection beside a body outline with a shield."
+  },
+  {
+   "term": "Germ",
+   "meaning": "A tiny living being or virus that can cause illness.",
+   "example": "The germs that cause a cold are viruses.",
+   "art": "A cartoon-free magnified drop with a virus and a bacterium."
+  },
+  {
+   "term": "Ayurveda",
+   "meaning": "India's old system of medicine, which grew over more than 2,000 years and uses plants, diet and daily habits.",
+   "example": "An Ayurvedic doctor may suggest changes in food as well as a remedy.",
+   "art": "A page of old palm leaf text beside a bowl of herbs."
+  },
+  {
+   "term": "Siddha",
+   "meaning": "A system of medicine that grew in the Tamil country, using many plants and minerals.",
+   "example": "Siddha is practised in Tamil Nadu and in other states.",
+   "art": "A sage's palm-leaf book beside a stone grinding bowl."
+  },
+  {
+   "term": "Unani",
+   "meaning": "A system of medicine that came to India from Greek and Arab medicine.",
+   "example": "Unani doctors in many Indian cities treat patients with plant remedies and diet.",
+   "art": "A scroll beside a mortar of herbs."
+  },
+  {
+   "term": "Homeopathy",
+   "meaning": "A system of medicine begun in Germany in 1796, which uses very diluted substances. Large reviews have found no effect beyond a dummy pill.",
+   "example": "Homeopathy is officially recognised in India and used by many families.",
+   "art": "Tiny bottles in a row beside a dropper."
+  },
+  {
+   "term": "Trial",
+   "meaning": "A fair test of a medicine on people, which compares those who get it with similar people who do not.",
+   "example": "A trial gives the medicine to some patients and a dummy to others, chosen by chance.",
+   "art": "Two groups of people, one holding a medicine and one holding a dummy."
+  },
+  {
+   "term": "Placebo",
+   "meaning": "A dummy pill with no medicine in it, used in a trial. Some people feel better just from expecting a treatment.",
+   "example": "In a trial, a placebo looks exactly like the real tablet.",
+   "art": "Two identical tablets side by side with a question mark."
+  },
+  {
+   "term": "Household poison",
+   "meaning": "A useful product kept at home that harms if swallowed, breathed in or splashed on skin or eyes.",
+   "example": "Bleach, kerosene and rat poison are household poisons.",
+   "art": "A high shelf with closed bottles and a warning picture."
+  },
+  {
+   "term": "Fumes",
+   "meaning": "A harmful gas or vapour given off by a liquid or a fire.",
+   "example": "Mixing two cleaning liquids can give off fumes that harm the lungs.",
+   "art": "A bucket with a grey cloud rising from it."
+  },
+  {
+   "term": "Emergency",
+   "meaning": "A sudden and dangerous situation in which help is needed at once.",
+   "example": "A child swallowing something harmful is an emergency, and so is a snakebite.",
+   "art": "A phone showing the number 112."
+  },
+  {
+   "term": "Threshold",
+   "meaning": "A dose below which a substance causes no harm. Scientists argue about whether every poison has one.",
+   "example": "For many substances, tiny amounts do no harm, and that suggests a threshold.",
+   "art": "A line of doses with a small step marking the point where harm begins."
+  },
+  {
+   "term": "Hormesis",
+   "meaning": "The idea that a small dose of something harmful may help the body, while a large dose harms. Toxicologists disagree about how far it is true.",
+   "example": "Exercise tires a muscle a little and the body repairs it stronger, as supporters of hormesis often say.",
+   "art": "A small curve rising and then falling, with a question mark."
+  },
+  {
+   "term": "Remedy",
+   "meaning": "Any treatment, such as a plant preparation or a home cure, that people use to ease an illness.",
+   "example": "Ginger for a sore throat is a home remedy, and a fair test can show whether it works.",
+   "art": "A cup of warm ginger drink beside a question mark."
+  },
+  {
+   "term": "Evidence",
+   "meaning": "Something you can check that helps show whether an idea is right or wrong.",
+   "example": "A fair test is evidence about whether a remedy works.",
+   "art": "A hand holding a magnifying glass over a table of results."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "A push on a surface or on the inside of something, spread over its area.",
+   "example": "Divers who breathe pure oxygen under high pressure can come to harm.",
+   "art": "A diver with arrows pressing in from all sides."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Safe, Stop or Call: sort each habit into the right box",
+   "mins": 20,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a card game about safe habits with medicines, cleaning liquids, plants and snakes. You read a situation and choose one of three boxes: a safe habit, an unsafe habit to stop, or an emergency that needs 112. The back of each card gives the answer and the reason.",
+   "setup": [
+    {
+     "art": "Three labelled spaces on a table: Safe habit, Unsafe habit, and Emergency, with a draw pile beside them.",
+     "caption": "1. Draw three boxes on a sheet and label them A, B and C. Put the cards in a pile."
+    },
+    {
+     "art": "A player reading a card aloud, with the answer on the back hidden.",
+     "caption": "2. Read the front of a card aloud. Choose a box before looking at the back."
+    },
+    {
+     "art": "A score sheet with three columns and a tally of right answers.",
+     "caption": "3. Turn the card over and check. Put it in the right box. Keep a tally."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "board",
+     "title": "The board: three boxes to draw on a sheet, with these three names",
+     "items": [
+      "Box A: Safe habit. Keep doing it.",
+      "Box B: Unsafe habit. Stop it, say no or fix it, and tell a grown-up.",
+      "Box C: Emergency. Tell a grown-up now and call 112."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "24 situation cards, with the answer and the reason on the back",
+     "items": [
+      {
+       "f": "Cleaning liquids are kept in a high cupboard, each in its own bottle with the label on.",
+       "b": "Answer A. Up and away, in the original bottle with the label, is how cleaning liquids should be kept."
+      },
+      {
+       "f": "Kerosene is kept in an old soft-drink bottle under the sink.",
+       "b": "Answer B. A child may mistake it for a drink. A grown-up should move it to its own labelled container, high and away."
+      },
+      {
+       "f": "Medicines are kept in a closed box on a high shelf.",
+       "b": "Answer A. Medicines belong out of the reach of small children, in their own boxes."
+      },
+      {
+       "f": "A strip of tablets lies open on a table where children play.",
+       "b": "Answer B. Tablets can look like sweets. Tell a grown-up, who will put them away safely."
+      },
+      {
+       "f": "A child says she has swallowed something from the cleaning cupboard, though she feels fine.",
+       "b": "Answer C. Tell a grown-up at once and call 112. A person can look well for a while even after swallowing something harmful."
+      },
+      {
+       "f": "Two cleaning liquids are poured into one bucket to make a stronger cleaner.",
+       "b": "Answer B. Mixing cleaners can give off harmful fumes. Never mix them, and tell a grown-up if you see it."
+      },
+      {
+       "f": "A grown-up who cares for you gives you medicine from its own box, as the doctor said.",
+       "b": "Answer A. A medicine is taken only when a trusted grown-up gives it, following the doctor or the label."
+      },
+      {
+       "f": "A friend offers you a tablet from her bag and says it is a sweet.",
+       "b": "Answer B. Say no thank you, and tell a grown-up. Never take anything that a grown-up who cares for you has not given you."
+      },
+      {
+       "f": "A child has chewed some pretty red-and-black seeds from a vine.",
+       "b": "Answer C. Some seeds are poisonous. Tell a grown-up at once and call 112, and take a seed along to the hospital."
+      },
+      {
+       "f": "A snake is on the garden path. You step back and tell a grown-up.",
+       "b": "Answer A. Look from a distance, never touch, and let a grown-up deal with it."
+      },
+      {
+       "f": "A person is bitten by a snake in a field.",
+       "b": "Answer C. Call 112, keep the person still, and get to a hospital. Hospitals have antivenom."
+      },
+      {
+       "f": "A friend wants to touch a snake who seems dead, to see what it feels like.",
+       "b": "Answer B. A snake who seems dead may still bite. Look, step back and tell a grown-up."
+      },
+      {
+       "f": "A child has swallowed a few tablets from an open strip.",
+       "b": "Answer C. Tell a grown-up at once and call 112. Take the strip along to the hospital, so the doctor knows what it was."
+      },
+      {
+       "f": "You wash your hands after touching a garden plant.",
+       "b": "Answer A. Washing hands after handling plants removes sap that can irritate the skin. A good habit."
+      },
+      {
+       "f": "A grown-up writes down the time they gave a medicine, so that two carers do not both give it.",
+       "b": "Answer A. Writing the time helps everyone remember, and it keeps the doses spaced as the doctor said."
+      },
+      {
+       "f": "A grown-up calls a tablet 'a sweet' to make a small child take it.",
+       "b": "Answer B. Calling medicine a sweet teaches a child that tablets are sweets. Doctors ask families to call it medicine."
+      },
+      {
+       "f": "A pretty oleander bush grows by the road, and you admire it from the path.",
+       "b": "Answer A. Looking is safe. The plant is poisonous if touched or eaten, so keep your hands off."
+      },
+      {
+       "f": "A friend sniffs the bottle of cleaner closely to see how strong it is.",
+       "b": "Answer B. Fumes can harm the lungs. Never sniff or test a cleaner. Tell a grown-up."
+      },
+      {
+       "f": "Bleach and toilet cleaner stand on a high shelf, each in its own bottle.",
+       "b": "Answer A. High and apart is the safe way to keep them."
+      },
+      {
+       "f": "Two cleaning liquids were mixed, and a person is coughing badly from the fumes.",
+       "b": "Answer C. Tell a grown-up straight away and call 112. Fumes can harm the lungs within minutes."
+      },
+      {
+       "f": "You read the expiry date on a packet and tell a grown-up that it has passed.",
+       "b": "Answer A. A passed date means the food or medicine should not be used. Telling a grown-up is the right step."
+      },
+      {
+       "f": "A grown-up takes an old, expired medicine to a chemist's shop to ask how to throw it out.",
+       "b": "Answer A. Old medicines should be cleared away by a grown-up, with advice from a chemist."
+      },
+      {
+       "f": "A young child has drunk from a bottle that held a cleaning liquid.",
+       "b": "Answer C. Tell a grown-up straight away and call 112. Take the bottle along. Do not try to make the child vomit."
+      },
+      {
+       "f": "A grown-up soaks rajma beans well and boils them hard before serving them.",
+       "b": "Answer A. Raw or half-cooked rajma can make people sick. Cooking them properly makes them safe food."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player",
+     "items": [
+      "Player name, then one mark for each card placed right",
+      "Player name, then one mark for each challenge won",
+      "Total for each player, and the table's total out of 24"
+     ]
+    }
+   ],
+   "rules": [
+    "Draw the board with three boxes A, B and C on a sheet. Cut out the 24 cards. Shuffle them into a face-down draw pile. Leave room for a tricky pile.",
+    "Take turns. On your turn, take the top card, read the front aloud, and keep the back hidden. Say A, B or C and put the card in that box.",
+    "Anyone else may challenge by naming a different box. Only the first challenger counts.",
+    "Turn the card over and read the answer and the reason. If the placer was right, the placer scores 1. If the challenger was right, the challenger scores 1.",
+    "If neither of them was right, nobody scores and the card goes on the tricky pile. Read the reason aloud, so that everyone learns it.",
+    "When the draw pile is gone, shuffle the tricky pile and play it once more. A card that is wrong again is read aloud and put aside.",
+    "The game ends when no card is left to play. The player with the most points wins. If points are tied, those players share the win.",
+    "24 cards share out evenly among 2, 3 or 4 players in the first pass, so each player has the same number of turns. The tricky pile may give some players an extra turn, and that is fine.",
+    "Playing alone: place all 24 cards yourself, then check the backs. Score 1 for each right card, and play the wrong ones again once. Playing as a team: add up the right cards from everyone, and try to reach 20 of 24.",
+    "This game is for practice only. Nobody ever takes, tastes, mixes or tests anything. If a situation worries you, tell a grown-up who cares for you."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 4,
+     "do": "Draw the three boxes on a sheet and write the names in them. Cut out the 24 cards and shuffle them. Read the three box names aloud together.",
+     "say": "Every card is a situation. Box A is a safe habit. Box B is an unsafe habit that we stop or fix. Box C is an emergency, and for that we tell a grown-up and call 112. Which box will you use most?",
+     "kid": "Draw the three boxes. Cut out the cards and shuffle them.",
+     "adult": false,
+     "parent": "A child under 8 will need a grown-up to cut out the cards. Keep the tone calm. Knowing what to do makes children feel safe and not frightened. Keep the cards in an envelope for the next game."
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play by the rules. For each card, ask the child why they chose the box, before turning it over. After each card, read the reason on the back aloud.",
+     "say": "What is the one thing in this situation that matters most? Which box fits?",
+     "kid": "Take turns. Read a card, choose a box, and check the back.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A child has swallowed something harmful but feels fine. Which box, and why?",
+       "good": [
+        "Box C. A person can look well for a while after swallowing something harmful, so we tell a grown-up and call 112 at once.",
+        "Emergency, because feeling fine does not mean it is safe."
+       ]
+      },
+      {
+       "q": "A friend offers a tablet from her bag and says it is a sweet. Which box, and what do you do?",
+       "good": [
+        "Box B. Say no thank you and tell a grown-up.",
+        "Never take anything that your own grown-up has not given you."
+       ]
+      }
+     ],
+     "think": "Which card surprised you? What would you tell a friend about it?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 4,
+     "do": "Count the tallies. Ask the child to say, in their own words, the three things to do in an emergency.",
+     "say": "How many cards did you place right? What are the first things to do in an emergency?",
+     "kid": "Count your right cards. Say the three things to do in an emergency.",
+     "adult": false,
+     "parent": "The three steps are: tell a grown-up straight away, call 112, and get to a doctor or the nearest hospital. A snakebite has its own card in the game."
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Pinch and Spoonful Test: how much salt is too much for a seed?",
+   "mins": 55,
+   "days": 3,
+   "question": "Salt is a food and a body needs it. Do moong seeds sprout as well with a pinch of salt in their water as with none, and what happens with more?",
+   "predict": "Before you start, guess which of the four bowls will sprout best and which will not sprout at all. Say why you think so.",
+   "fair_test": "The four bowls hold the same cloth, the same kind and number of seeds, and the same amount of water, which is 3 tablespoons. They sit in the same warm, dim place, under the same kind of plate. Only the amount of salt in the water changes. The four amounts are none, one pinch, half a level teaspoon, and two level teaspoons, in a tumbler of about 200 millilitres. The salt is the same salt from the same jar. A grown-up measures it, so that every pinch and spoon is alike. If you have enough seeds, do the test twice, because one seed can be odd.",
+   "results_table": [
+    "Bowl",
+    "Salt in the tumbler",
+    "Seeds sprouted on Day 2",
+    "Seeds sprouted on Day 3",
+    "Longest root on Day 3, in millimetres"
+   ],
+   "materials": [
+    {
+     "item": "40 whole moong seeds, 10 for each bowl, plus a few spare",
+     "qty": 40
+    },
+    {
+     "item": "4 shallow bowls or plates",
+     "qty": 4
+    },
+    {
+     "item": "4 pieces of clean cloth or double kitchen tissue, folded",
+     "qty": 4
+    },
+    {
+     "item": "4 plates or lids to cover the bowls",
+     "qty": 4
+    },
+    {
+     "item": "4 tumblers, each holding about 200 millilitres",
+     "qty": 4
+    },
+    {
+     "item": "kitchen salt",
+     "qty": 1
+    },
+    {
+     "item": "a level teaspoon measure",
+     "qty": 1
+    },
+    {
+     "item": "a tablespoon",
+     "qty": 1
+    },
+    {
+     "item": "4 paper labels and a pen",
+     "qty": 1
+    },
+    {
+     "item": "a ruler marked in millimetres",
+     "qty": 1
+    },
+    {
+     "item": "a warm, dim place, such as a kitchen shelf",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "A grown-up makes the four salt waters. Set up four bowls with 10 seeds each, wet each cloth from its own tumbler, cover and label."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Look, count the sprouted seeds, and add one spoon from the same tumbler to any cloth that is drying."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Count the sprouted seeds in each bowl, measure the longest root, fill in the table and write the three sentences. In cool weather, count on Day 4 or Day 5."
+    }
+   ],
+   "record": "Fill in the table on Day 2 and Day 3. Write three sentences at the end: what I thought, what I saw, and why. Add one sentence about what this test cannot tell us.",
+   "context": "In this investigation you give moong seeds water with four different amounts of kitchen salt and see which seeds sprout. The test shows that the amount, called the dose, decides whether a substance helps or harms. You taste nothing, and the seeds are not eaten.",
+   "setup": [
+    {
+     "art": "Four tumblers in a row, labelled A to D, with water that is plain, with a pinch, with half a spoon and with two spoons of salt.",
+     "caption": "1. A grown-up makes four tumblers of water: plain, a pinch, half a level teaspoon, and two level teaspoons of salt."
+    },
+    {
+     "art": "Four bowls each holding a folded cloth and ten moong seeds laid in a single layer, with labels A to D.",
+     "caption": "2. Put a folded cloth in each bowl, with 10 seeds on top. Label the bowls A to D."
+    },
+    {
+     "art": "A grown-up pouring three tablespoons from the matching tumbler onto each cloth, then a plate covering each bowl.",
+     "caption": "3. Wet each cloth with 3 tablespoons from its own tumbler, and cover each bowl with a plate."
+    },
+    {
+     "art": "Four bowls uncovered on Day 3 with seeds and white roots, and a ruler beside the longest root in each.",
+     "caption": "4. On Day 3, count the sprouted seeds and measure the longest root in each bowl."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Show the child the four tumblers that are still empty and the salt. Ask for a guess about which bowl will sprout best and which not at all, and the reason. Write both at the top of the results sheet. Do not say who is right.",
+     "say": "We will give seeds four amounts of salt in their water. Which seeds do you think will sprout best? Which will not sprout at all? Why do you think so?",
+     "kid": "Guess which bowl will sprout best and which will not sprout. Write your guess and your reason.",
+     "adult": false,
+     "parent": "Any guess is fine. Many children think that any salt will stop the seeds, and some think that salt will help. The seeds will answer. The test is on seeds only. It says nothing about how much of anything a person should have."
+    },
+    {
+     "id": "s2",
+     "mins": 10,
+     "do": "A grown-up fills four tumblers with about 200 millilitres of water each. Tumbler A stays plain. Into tumbler B, put one pinch of salt, taken between a thumb and a finger. Into tumbler C, put half a level teaspoon. Into tumbler D, put two level teaspoons. Stir each one until the salt has dissolved. Your child writes a label for each: A plain, B a pinch, C half a spoon, D two spoons.",
+     "say": "A grown-up measures the salt, so that every amount is exact. What do you think is the reason for measuring and not guessing?",
+     "kid": "Watch the grown-up make the four tumblers. Write the labels A, B, C and D.",
+     "adult": true,
+     "parent": "The grown-up does the measuring and stirring. Use the same salt from the same jar for every tumbler. Use a level spoon, with the extra scraped off. The pinch is as much as fits between a thumb and a finger. Keep the salt water out of eyes, and do not drink it. Wash hands after."
+    },
+    {
+     "id": "s3",
+     "mins": 12,
+     "do": "Put a folded clean cloth in each of four bowls and label the bowls A, B, C and D. Count 10 moong seeds onto each cloth, in one layer, not touching if you can. A grown-up pours 3 tablespoons from tumbler A onto the cloth in bowl A. Then the same from B, C and D, each onto its own bowl. Check that the labels match.",
+     "say": "Count ten seeds for each bowl. How many seeds in all? Why must every bowl get the same number of seeds and the same amount of water?",
+     "kid": "Fold the cloths into the bowls. Count 10 seeds onto each. A grown-up pours the water. Check the labels.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why must every bowl get the same number of seeds and the same amount of water?",
+       "good": [
+        "So that any difference comes from the salt and nothing else.",
+        "If one bowl had more water or seeds, we would not know why it was different."
+       ]
+      }
+     ],
+     "parent": "Use whole green moong seeds that are not roasted or split. Use a separate spoon for each tumbler, or rinse the spoon between, so that the salt does not spread. Nothing is tasted, and the seeds are not for eating afterwards.",
+     "check": {
+      "t": "mcq",
+      "q": "Bowl C gets 4 tablespoons of water and the others get 3. What goes wrong with the test?",
+      "options": [
+       "We could not tell if the salt or the extra water made the difference",
+       "The test becomes easier",
+       "Nothing, since water is harmless"
+      ],
+      "a": 0,
+      "why": "A fair test changes only one thing. If bowl C also has more water, a difference could come from the water and not the salt. If you chose another answer, check what a fair test keeps the same."
+     }
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Cover each bowl with a plate, so that the water does not dry off. Put all four together in a warm, dim place, such as a kitchen shelf, away from direct sun. Write the day and time on the results sheet.",
+     "say": "The plates keep the cloth damp. Why do you think the seeds are kept in a warm place?",
+     "kid": "Cover each bowl with a plate. Put all four bowls together in a warm, dim place.",
+     "adult": false,
+     "parent": "In a cool season, a warmer spot such as the top of the fridge or a shelf near the kitchen helps, though away from direct heat. Sprouts need a little time, so do not lift the plates more than needed.",
+     "wait": "Leave the bowls until the same time tomorrow"
+    },
+    {
+     "id": "s5",
+     "mins": 10,
+     "do": "At the same time as yesterday, lift each plate and look. Count the sprouted seeds in each bowl, and write the numbers in the Day 2 column. If a cloth looks dry, a grown-up adds one spoon of water from that bowl's own tumbler. Cover the bowl again. Wash hands afterwards.",
+     "say": "Are any seeds sprouting? Which bowl has the most? Which has the fewest?",
+     "kid": "Look at each bowl and count the sprouted seeds. Write the numbers. Cover the bowls again.",
+     "adult": false,
+     "parent": "On Day 2 only a few seeds may have sprouted, and that is normal. A sprout is a small white tip coming out of the seed. If you miss a day, look the next day and write 'missed'. The test still works."
+    },
+    {
+     "id": "s6",
+     "mins": 15,
+     "do": "At the same time as before, count the sprouted seeds in each bowl. Measure the longest root in each bowl with a ruler, in millimetres. Fill in the Day 3 columns. Then write three sentences: what I thought, what I saw, why. In cool weather, wait until Day 4 or Day 5 to count. If fewer than 7 of the 10 seeds in bowl A, with plain water, have sprouted by then, the seeds are old. Start again with fresh seeds. When you have finished, put the seeds in the compost or the bin. Pour the salt water down the sink and wash hands.",
+     "say": "Which bowls sprouted best? Which did not sprout at all? Where did the harm begin? What do the seeds tell you about the amount of a substance?",
+     "kid": "Count the sprouted seeds and measure the longest root in each bowl. Write what I thought, what I saw, why. Wash your hands.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "It was the same salt from the same jar. Why did the bowls give different results?",
+       "good": [
+        "Only the amount that reached the seeds was different.",
+        "The amount of salt decides whether it does nothing or harms."
+       ]
+      }
+     ],
+     "parent": "Usually the seeds with plain water and with a pinch sprout about as well. The half-spoon bowl has fewer and shorter sprouts. The two-spoon bowl has few or none. Your numbers will differ with the seeds, the salt and the room. This test cannot tell us how much of any substance a person can take. A seed is not a person, and a person should never test amounts. Only a doctor and a grown-up who cares for you decide a dose for a medicine.",
+     "think": "If the same salt can leave seeds well in one bowl and stop them in another, what decides whether a substance is harmful?",
+     "check": {
+      "t": "mcq",
+      "q": "Bowl B, with a pinch of salt, sprouted about as well as bowl A. What does this suggest?",
+      "options": [
+       "A very small amount of salt did no noticeable harm",
+       "Salt always helps seeds",
+       "The test is wrong"
+      ],
+      "a": 0,
+      "why": "A small amount can be too little to do harm that you can see. That does not mean that salt helps seeds, or that the same is true for any other substance. If you chose another answer, look at the numbers for bowls A and B."
+     }
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "A spoon in a tumbler and in a bucket: dose and the size of a body",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you see how the same few drops of colour look in a small tumbler of water and in a big bucket. It is a safe model of why the same dose can mean different things in a small body and a big body.",
+   "materials": [
+    {
+     "item": "a clear plastic cup or tumbler",
+     "qty": 1
+    },
+    {
+     "item": "a bucket or large pot",
+     "qty": 1
+    },
+    {
+     "item": "a few drops of food colour, added by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a measuring cup",
+     "qty": 1
+    },
+    {
+     "item": "a spoon",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Compare the same drops of colour in a cup and in a bucket of water, and draw what you see."
+    }
+   ],
+   "record": "Draw the cup and the bucket, with the colour that you see in each. Write one sentence about what changes, and one about what this might mean for a small body and a big body.",
+   "setup": [
+    {
+     "art": "A clear cup of water and a bucket of water side by side on a floor, with a bottle of food colour.",
+     "caption": "1. Fill the cup and the bucket with clean water."
+    },
+    {
+     "art": "A grown-up adding the same few drops of colour to the cup and to the bucket.",
+     "caption": "2. A grown-up adds the same few drops of colour to each, and a child stirs."
+    },
+    {
+     "art": "The cup deep in colour beside the bucket only faintly coloured.",
+     "caption": "3. Compare how strong the colour looks in each."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Put clean water in the clear cup, about three-quarters full. Fill the bucket with water to about a hand's depth. Put paper under both. A grown-up opens the colour bottle. Ask the child to guess which will look more strongly coloured after the same number of drops.",
+     "say": "We will put the same drops of colour in a small cup of water and a big bucket of water. Which will look more strongly coloured? Why?",
+     "kid": "Fill the cup and a bucket with water. Guess which will look more strongly coloured.",
+     "adult": false,
+     "parent": "Use food colour only, which is made for food. Keep the bottle away from small children and from mouths. Food colour stains clothes."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "A grown-up puts 3 drops of colour into the cup, and 3 drops into the bucket. Your child stirs each one with a spoon. Look from above at each.",
+     "say": "Same drops, same colour. Look at the cup and the bucket. What do you see?",
+     "kid": "A grown-up adds 3 drops to each. Stir. Look at the cup and the bucket from above.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which looks more strongly coloured, and why?",
+       "good": [
+        "The cup, because the same drops are spread through much less water.",
+        "The bucket has more water to spread the colour through."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Draw the cup and the bucket. Ask what this might mean for a medicine. Say that the same amount of a medicine acts differently in a small body and a big body. This is one reason a doctor works out the dose for each person. Do not drink anything. Pour the water down the sink.",
+     "say": "A small body is like the cup, and a big body is like the bucket. Why can the same amount be too much for one and not for the other? Why does a doctor decide?",
+     "kid": "Draw the cup and the bucket. Why might the same amount of a medicine be too much for a small body?",
+     "adult": false,
+     "parent": "The model shows spreading only. A real body also clears a medicine through the liver and kidneys, and a child's body handles some medicines more slowly and some faster. So a doctor, and never a family member, works out each dose.",
+     "think": "A child is not just a small adult. What else might differ between bodies?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Which shelf? Sort the habit cards for keeping a home safe",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you sort twelve written habit cards into safe and unsafe habits, and then draw a safe shelf. You touch no real product.",
+   "materials": [
+    {
+     "item": "12 small paper slips",
+     "qty": 12
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "2 sheets of paper",
+     "qty": 2
+    },
+    {
+     "item": "coloured pencils (optional)",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write twelve habits on slips, sort them into two piles, and draw a safe shelf."
+    }
+   ],
+   "record": "Keep the two piles and the drawing of the safe shelf. Under the drawing, write the three habits that keep a home safe.",
+   "setup": [
+    {
+     "art": "Twelve small paper slips each with a short habit written on it, laid in two rows.",
+     "caption": "1. Write the habits on twelve slips."
+    },
+    {
+     "art": "Two piles of slips, one labelled safe and one labelled unsafe.",
+     "caption": "2. Sort the slips into a safe pile and an unsafe pile."
+    },
+    {
+     "art": "A drawing of a high cupboard with boxes and bottles in their own containers and a warning picture.",
+     "caption": "3. Draw a safe shelf."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Write these habits on twelve slips, one on each: 1 Keep cleaning liquids in a high cupboard. 2 Pour kerosene into a spare drink bottle. 3 Keep a medicine in its own box with the label on. 4 Mix two cleaners to make a stronger one. 5 Leave a strip of tablets on a table. 6 Keep bleach and toilet cleaner apart. 7 Tell a grown-up when you find an open bottle. 8 Call a tablet a sweet. 9 Read the expiry date on a packet. 10 Share a tablet with a friend who has a headache. 11 Wash hands after touching a garden plant. 12 Look at a pretty plant and keep your hands off it.",
+     "say": "Each slip is a habit. Which of these keep a home safe? Which do not?",
+     "kid": "Write each habit on a slip of paper.",
+     "adult": true,
+     "parent": "Do not use real products. The slips stand for habits only. A child under 8 can say the habits aloud, and the grown-up writes them."
+    },
+    {
+     "id": "a2s2",
+     "mins": 5,
+     "do": "Sort the slips into two piles, safe habits and unsafe habits. Ask for a reason for each. Then check against the answer: the safe habits are 1, 3, 6, 7, 9, 11 and 12. The unsafe habits are 2, 4, 5, 8 and 10.",
+     "say": "Which pile does each slip go in? What is the reason?",
+     "kid": "Sort the slips into two piles. Say why each one goes where it does.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is sharing a tablet with a friend unsafe, even when the headache looks the same?",
+       "good": [
+        "A medicine is chosen for one person's body and illness, and a friend's body may react differently.",
+        "Only a doctor and a grown-up who cares for you decide who takes what."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Draw a safe shelf: a high cupboard with medicines in their own boxes and cleaning liquids in their own bottles. Add a warning picture on the door. Write the three habits underneath: up and away, in their own containers with the label on, and never mix.",
+     "say": "Where would a safe shelf be in a home? What three habits does it show?",
+     "kid": "Draw a safe shelf. Write the three habits under it.",
+     "adult": false,
+     "think": "Whom could you tell if you saw something unsafe at a friend's home?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Read a medicine label: a paper model strip",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you read a paper model of a medicine label, written for this activity, and find the facts on it. You never touch a real medicine, and the model is pretend.",
+   "materials": [
+    {
+     "item": "a sheet of paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "the model label below, copied by hand onto the paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Copy the model label, find the parts, and answer the questions."
+    }
+   ],
+   "record": "Keep your copy of the label with the parts circled and named. Write the answers to the four questions underneath.",
+   "setup": [
+    {
+     "art": "A paper strip with a name, a strength, an expiry date and a red line drawn on it, held by a child and a grown-up.",
+     "caption": "1. Copy the model label onto a strip of paper."
+    },
+    {
+     "art": "The same strip with the name, the strength, the date and the red line circled in four colours.",
+     "caption": "2. Circle the name, the strength, the date and the red line."
+    },
+    {
+     "art": "A child pointing to the label while a grown-up listens.",
+     "caption": "3. Say what each part tells you."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Copy this model label onto a strip of paper: 'PRETEND-A, 100 mg in each tablet. Do not use after: 12/2030. Red line: use only as a doctor says. For one person only. Keep out of the reach of children.' This is a made-up label for practice, and no real medicine is used.",
+     "say": "This is a pretend label, but real labels look like it. Which part do you think is the name? Which says how strong each tablet is?",
+     "kid": "Copy the model label onto a strip of paper.",
+     "adult": false,
+     "parent": "The label is made up. It gives no advice on how much or how often to take anything. Real labels carry more details, such as the maker and a batch number, and a doctor or a chemist explains them."
+    },
+    {
+     "id": "a3s2",
+     "mins": 5,
+     "do": "Circle the name, the strength, the expiry date and the red line in four different colours. Ask what each part tells us. The name says what the medicine is. The strength says how much medicine is in each tablet. The date says when it should no longer be used. The red line says it is to be used only as a doctor says.",
+     "say": "Which part is the name? Which is the strength? Which is the date? What does the red line mean?",
+     "kid": "Circle the name, strength, date and red line in four colours.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The strength says 100 mg in each tablet. Does that tell you how many tablets a person should take?",
+       "good": [
+        "No. Only a doctor and a grown-up who cares for you decide that.",
+        "The strength is the amount in one tablet, and it is not the dose for any person."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Answer four questions on the paper: Who gives a medicine to a child? Who decides how much? What do you do if a label says the date has passed? Why is a medicine for one person never shared? Then say them aloud.",
+     "say": "Who gives the medicine? Who decides the dose? What do we do if the date has passed? Why not share?",
+     "kid": "Write the answers to the four questions. Say them aloud.",
+     "adult": false,
+     "parent": "Good answers: a grown-up who cares for you gives it, and a doctor decides the dose. Tell a grown-up if the date has passed. A medicine is chosen for one person's body and illness.",
+     "think": "What is one question you would like to ask a doctor or a chemist about a label?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Practise the emergency call: tell, call 112, and get help",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you practise what to do in an emergency, with a pretend phone, so that the steps feel familiar and calm. You also make a card with the number 112 and the name of the nearest hospital.",
+   "materials": [
+    {
+     "item": "a toy phone or a piece of card cut to look like a phone",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of card or paper",
+     "qty": 1
+    },
+    {
+     "item": "a pen",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Practise telling a grown-up and the pretend call, make the emergency card and say the steps aloud."
+    }
+   ],
+   "record": "Keep the emergency card. It lists 112 first, then the family's address, the name of the nearest hospital, and the steps in order.",
+   "setup": [
+    {
+     "art": "A child holding a pretend phone and speaking to a grown-up who is pretending to answer.",
+     "caption": "1. Practise a pretend call with a toy phone. Do not dial the real number."
+    },
+    {
+     "art": "A card with 112 written large at the top, and lines for the address and the nearest hospital.",
+     "caption": "2. Make an emergency card with 112 at the top."
+    },
+    {
+     "art": "A child saying the steps aloud while counting them on her fingers.",
+     "caption": "3. Say the steps aloud and count them on your fingers."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 8,
+     "do": "Ask your child to be the one who finds a problem, and a grown-up to be the one who answers the pretend phone. Pretend that a young child has swallowed something harmful from under the sink. The child says: 'I need help, a child has swallowed something.' Practise saying where they are, what happened, and who is hurt. Do not call the real number. Use a toy phone.",
+     "say": "In an emergency, the first thing is to tell a grown-up, even if you are afraid of being scolded. Then call 112. Tell them where you are, what happened and who needs help. Let us practise, slowly and calmly.",
+     "kid": "Practise the pretend call. Say where you are, what happened and who needs help.",
+     "adult": false,
+     "parent": "Never dial 112 for practice. Use a toy phone. Keep the tone calm and warm. The aim is for the child to feel that they know what to do. If you can, take the bottle or the strip along to the hospital, so that the doctor knows what it was. Do not try to make the person vomit, and do not give food or drink unless a doctor says so."
+    },
+    {
+     "id": "a4s2",
+     "mins": 7,
+     "do": "Make an emergency card. Write 112 in big numbers at the top. Underneath, write the family's address, the name of the nearest hospital, and the steps: 1 Tell a grown-up. 2 Call 112. 3 Get to a doctor or the nearest hospital, and take the bottle or plant along. For a snakebite: call 112, keep the person still, and get to a hospital.",
+     "say": "This card tells you what to do. Where would you keep it so that anyone can find it?",
+     "kid": "Write 112 in big numbers on a card. Write the steps under it. Where will you keep it?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the number to call for any emergency in India?",
+       "good": [
+        "112.",
+        "112 first, from any phone."
+       ]
+      }
+     ],
+     "parent": "Find out the name of the nearest hospital and write it on the card. Keep the card where every member of the family can see it, for example on a fridge door."
+    },
+    {
+     "id": "a4s3",
+     "mins": 5,
+     "do": "Say the steps aloud and count them on your fingers. Ask the child to say them in order without looking. Then ask what to do for a snakebite.",
+     "say": "What are the steps? What do you do for a snakebite?",
+     "kid": "Say the steps and count them on your fingers. What do you do for a snakebite?",
+     "adult": false,
+     "think": "Who would you tell first at home, at school or at a friend's home?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A safer home plan: look, draw and ask, over four days",
+   "days": 4,
+   "mins": 60,
+   "context": "In this project you look at your home with a grown-up and draw a plan that shows where medicines and cleaning liquids are kept. You find out how to keep them up and away, and then make a poster of the three safe habits.",
+   "materials": [
+    {
+     "item": "2 sheets of plain paper for the plan and the poster",
+     "qty": 2
+    },
+    {
+     "item": "a pencil and coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "sticky notes or small paper slips",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Walk through each room with a grown-up, looking but not touching, and draw a plan of the home."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "With a grown-up, mark on the plan where each kind of product is kept, and what should move up and away."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "A grown-up makes any changes. You check the plan again and add sticky notes to show what moved."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Make a poster of the three habits and show it to someone."
+    }
+   ],
+   "record": "Keep the plan with the sticky notes, and the poster. Write three sentences at the end: what I thought, what I found, why. If you miss a day, do not do two days' work in one. Carry on with the next day's step.",
+   "setup": [
+    {
+     "art": "A child with a grown-up walking through a kitchen, with a notebook, looking at a high cupboard.",
+     "caption": "1. Walk through the home with a grown-up, looking only."
+    },
+    {
+     "art": "A hand-drawn plan of a home with small marks for where products are kept.",
+     "caption": "2. Draw a plan and mark where each kind of product is kept."
+    },
+    {
+     "art": "The plan with sticky notes showing items moved to a high cupboard.",
+     "caption": "3. Add sticky notes for any change a grown-up makes."
+    },
+    {
+     "art": "A poster with three headings: up and away, own containers, never mix.",
+     "caption": "4. Make a poster of the three habits."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Walk through each room with a grown-up. Look at the shelves, cupboards and tables, and do not touch anything that is not yours. Draw a simple plan of the home on a sheet of paper, with a box for each room. In each room, write what a young child could reach. Use only kinds, such as 'cleaning liquids', 'medicines', 'insect killer' or 'kerosene'.",
+     "say": "We are looking for products that are useful but harmful if swallowed. Where in each room are they kept? Could a young child reach them?",
+     "kid": "Walk through the home with a grown-up. Look, and do not touch. Draw a plan and write what you see in each room.",
+     "adult": false,
+     "parent": "Children look and do not touch. A grown-up moves anything. If your home has no young children, imagine a visitor. In a small flat, a few products may be in one cupboard. That is a fine result."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "On the plan, mark each kind of product with a colour. Use green for high and in its own container with the label on. Use red for low, open, or in a drink bottle. Do this with a grown-up, and do not blame anyone for what you find.",
+     "say": "Which products are already up and away, in their own containers? Which are not?",
+     "kid": "Mark each kind of product green if safe, or red if it needs to move.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is kerosene in a drink bottle unsafe?",
+       "good": [
+        "A small child may mistake it for a drink.",
+        "A bottle that looks like a drink makes a mistake easy."
+       ]
+      }
+     ],
+     "parent": "Be gentle. The aim is to learn, not to blame. Many accidents happen because a harmful liquid looks like a drink."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "A grown-up moves what needs to move: up high, into a closed cupboard, and into its own labelled container. Meanwhile, the child checks the plan again and puts a sticky note on each change. Look at the plan once more.",
+     "say": "What has moved? Is everything now up and away, in its own container, and apart from cleaners that should not mix?",
+     "kid": "A grown-up makes the changes. Add a sticky note for each change.",
+     "adult": true,
+     "parent": "Do not let the child move products. A grown-up should also take out-of-date medicines to a chemist to ask how to throw them out."
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Make a poster with three headings: Up and away. In their own containers, with the label on. Never mix. Draw a picture for each. Show the poster to someone who has not seen it, and ask them to say what the three habits are. Write three sentences: what I thought, what I found, why.",
+     "say": "What are the three habits? Who will you show the poster to?",
+     "kid": "Make a poster of the three habits. Show it to someone.",
+     "adult": false,
+     "think": "What would you like to find out about how a chemist or a doctor keeps medicines safe?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A package a child cannot mistake: design a safer bottle",
+   "mins": 30,
+   "context": "This is a design problem. Some harmful liquids look like drinks, and small children can mistake them. You design a model bottle that tells anyone who sees it that it is not a drink, and test it on a paper model.",
+   "problem": "Design a model bottle for a harmful liquid. A small child who cannot read must not mistake it for a drink or a sweet. A grown-up must still tell at once what it is. There is more than one good answer.",
+   "constraints": [
+    "Use only paper, card, tape, pens and one clean, empty plastic bottle. Never use a real product or a real medicine.",
+    "The model must say 'model, empty' on the base so that nobody takes it for a real product.",
+    "The design must work for a child who cannot read yet.",
+    "Test your design by showing it to two people for a few seconds and asking what they think it is."
+   ],
+   "materials": [
+    "one clean, empty plastic bottle with the old label removed",
+    "paper and card",
+    "coloured pens",
+    "sticky tape",
+    "a few scraps of rough cloth, sandpaper or bubble wrap, if you have them",
+    "scissors for a grown-up"
+   ],
+   "setup": [
+    {
+     "art": "A plain clean drink bottle on a table beside a sheet of paper with the problem written on it.",
+     "caption": "1. Look at a plain empty bottle. Ask what makes a bottle look like a drink."
+    },
+    {
+     "art": "The same bottle with a big warning picture and a rough patch stuck on its side.",
+     "caption": "2. Add a warning picture, a rough texture and a clear label."
+    },
+    {
+     "art": "A child shown the bottle for a few seconds, pointing to it and saying what she thinks it is.",
+     "caption": "3. Test your bottle on two people."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Look at the plain empty bottle. Ask what makes it look like a drink: the shape, the colour, the clear plastic. Write down three things that make a bottle look like a drink.",
+     "say": "What makes a bottle look like a drink? What would make it look like something to leave alone?",
+     "kid": "Look at the plain bottle. Write three things that make it look like a drink.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is a warning in words not enough for a young child?",
+       "good": [
+        "A child who cannot read cannot use a written warning.",
+        "A picture, a feel or a shape can be understood without reading."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 8,
+     "do": "Try the usual fixes. Wrap the bottle in a label with large letters and a warning picture, such as a hand held up. Make the cap hard to open for a small child, by tying a card tag on it that says 'ask a grown-up'. Write which fix helps a child who cannot read.",
+     "say": "A warning picture says stop. A tag says ask. Which helps a child who cannot read?",
+     "kid": "Add a big warning picture and a tag. Which one helps a child who cannot read?",
+     "adult": false,
+     "parent": "Real child-resistant caps are made and tested by companies. In this model, a tag stands for one. Never test a real cap with a real product."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a creative fix. Cover the bottle in dark paper with a rough patch of sandpaper or bubble wrap, so that it feels different from a drink bottle. Add spikes made of card. Give it an odd shape, such as a flat-sided cardboard sleeve. Write 'model, empty' on the base.",
+     "say": "A bottle that feels rough and looks spiky does not feel like a drink. What else could you change so that it does not look like a drink?",
+     "kid": "Make the bottle rough, spiky or an odd shape. Write 'model, empty' on the base.",
+     "adult": true,
+     "parent": "A grown-up cuts the card, if scissors are needed. Keep the bottle empty. Do not leave the model where a small child may find and chew it."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Show your bottle to two people for a few seconds each. Ask: Is it a drink? What do you think is in it? Write what each person says. Change your design if a person thought it was a drink.",
+     "say": "Did both people say it is not a drink? What helped most?",
+     "kid": "Show your bottle to two people. Ask if it is a drink. Write what they say.",
+     "adult": false,
+     "think": "Why is it better to design a bottle that cannot be mistaken, than to rely on warning a child only?"
+    }
+   ],
+   "general": [
+    "Put a big warning picture and a label with large letters on the bottle.",
+    "Give the bottle a rough texture and a shape that is different from a drink bottle.",
+    "Add a cap or a tag that a small child cannot easily open, and keep the bottle on a high shelf."
+   ],
+   "creative": [
+    "Wrap the bottle in dark spiky card so that it looks and feels unlike a drink.",
+    "Use a bitter-looking black cover with a hand held up as a stop sign.",
+    "Make the bottle square and flat, so that it does not fit a child's hand like a drink bottle.",
+    "Tie a bell to the bottle, so that a grown-up hears if a child picks it up."
+   ],
+   "your_turn": "Invent your own way to make a harmful liquid look like something to leave alone. Which of your ideas helps a child who cannot read? Could a design ever replace keeping the bottle up and away?"
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-moong",
+   "item": "Whole green moong seeds, a small packet",
+   "kind": "food",
+   "why": "For the Pinch and Spoonful Test. You need about 40 seeds, and a small packet costs about Rs 20 to 40 at any grocery shop.",
+   "url": "any grocery shop",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, use whole chana, or whole green gram from the kitchen shelf. If fewer than 7 of 10 sprout in plain water, the seeds are old, and you should buy fresh ones."
+  },
+  {
+   "id": "b-spoons",
+   "item": "A set of measuring spoons",
+   "kind": "tool",
+   "why": "For the grown-up to measure the pinch and the level teaspoons exactly. A set costs about Rs 50 to 150.",
+   "url": "https://www.amazon.in/s?k=measuring+spoons+set",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, use a level kitchen teaspoon and scrape the top flat with a knife handle."
+  },
+  {
+   "id": "b-colour",
+   "item": "Food colour, one small bottle",
+   "kind": "material",
+   "why": "For the cup and bucket model. A small bottle costs about Rs 20 to 40 at a grocery or baking shop.",
+   "url": "https://www.amazon.in/s?k=food+colour+liquid",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Instead, use a few drops of strong, cooled tea in clear water, which also shows a colour."
+  },
+  {
+   "id": "b-paper",
+   "item": "Card, paper, coloured pens and tape",
+   "kind": "stationery",
+   "why": "For the labels, plans, posters and model bottle. A pack of coloured pens costs about Rs 50 to 100, and a roll of tape about Rs 20.",
+   "url": "https://www.amazon.in/s?k=chart+paper+sketch+pens",
+   "used_in": [
+    "a2",
+    "a3",
+    "a4",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Instead, use old cartons, the back of wrapping paper and any pencil."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the 24 game cards and the three worksheets",
+   "kind": "printing",
+   "why": "A print shop charges about Rs 2 to 10 for each page. The game needs 2 pages for the cards.",
+   "url": "any print or photocopy shop",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, copy the cards onto 24 small paper squares by hand, and write the worksheet answers in a notebook."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "a3",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "a4",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a3",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which is the best description of a dose?",
+   "opts": [
+    "How strongly a medicine smells",
+    "The measured amount that enters a body at one time",
+    "The name of the illness"
+   ],
+   "a": 1,
+   "why": "A dose is an amount that has been measured, and it is taken at one time. The smell and the name of the illness are not the dose. If you chose another answer, look for the word amount.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which one best fits the word poison?",
+   "opts": [
+    "A substance that harms a living body",
+    "Anything that tastes bitter",
+    "A product that is sold only in a shop"
+   ],
+   "a": 0,
+   "why": "A poison is defined by the harm it does to a living body. Taste does not decide it, and neither does where it is sold. Many harmful things taste sweet.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Water is needed by every body, yet a very large amount taken too fast can harm. What does this show?",
+   "opts": [
+    "Water is a poison",
+    "Only medicines have a dose",
+    "The amount decides whether a substance helps or harms"
+   ],
+   "a": 2,
+   "why": "Even a substance that a body needs can harm in a large enough amount. So the amount, and not the kind of substance alone, decides. Water is not a poison, and every substance has an amount at which it acts.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A cook says, 'Salt is a food, so it can never harm.' What is the best reply?",
+   "opts": [
+    "Salt is a medicine",
+    "A food can harm in a large enough amount",
+    "Salt is a poison"
+   ],
+   "a": 1,
+   "why": "The same substance can help in a small amount and harm in a large one, so it does not sit on one shelf only. Calling salt a medicine or a poison makes the same mistake, using one word for all amounts.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A medicine that suits a grown-up is not given to a young child in the same amount. Why?",
+   "opts": [
+    "Children do not like the taste",
+    "The medicine is stronger for grown-ups",
+    "A child's body is smaller, so a doctor works out the dose"
+   ],
+   "a": 2,
+   "why": "A body's size, age and chemistry change how a dose acts. A child is not just a small adult, so a doctor sets the child's dose. Taste and strength are not the reason.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A friend offers you a tablet from her bag and says it cured her headache. What do you do?",
+   "opts": [
+    "Say no thank you, and tell a grown-up",
+    "Take it, since it worked for her",
+    "Keep it to ask about later"
+   ],
+   "a": 0,
+   "why": "A medicine is chosen for one person's body and illness, and a trusted grown-up gives it to you. Something that worked for a friend may harm you. Keeping it is not safe either, so tell a grown-up.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A person says, 'It has not worked yet, so I will take it again now.' What is the problem with this?",
+   "opts": [
+    "Medicines never take time to act",
+    "The first dose may still be working, and doses add up",
+    "Taking more always helps faster"
+   ],
+   "a": 1,
+   "why": "The body clears a medicine slowly, so a dose can still be at work after a while. A second dose on top may push the amount into the harmful zone. Medicines often need time to act, and more is not faster.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why do doctors tell patients to leave time between doses?",
+   "opts": [
+    "To save money",
+    "Because a medicine works only at night",
+    "Doses stack up if the body has not cleared the last"
+   ],
+   "a": 2,
+   "why": "The liver and the kidneys remove a medicine bit by bit. Spacing the doses keeps the amount in the safe range. Cost and the time of day are not the reason.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Kavya, a girl in your class, has a cold that a virus causes. A friend says she needs an antibiotic. What is true?",
+   "opts": [
+    "Antibiotics act on bacteria, and not on viruses",
+    "Antibiotics cure every illness",
+    "Antibiotics work faster against viruses"
+   ],
+   "a": 0,
+   "why": "An antibiotic harms parts that bacteria have and viruses lack. For a cold it does no good, and it can bring side effects. A doctor decides when one is needed.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why does using antibiotics when they are not needed harm everybody later?",
+   "opts": [
+    "Antibiotics run out in the shops",
+    "Bacteria who survive may become resistant, and the medicine stops working",
+    "They make bacteria bigger"
+   ],
+   "a": 1,
+   "why": "Each use lets a few resistant bacteria survive and multiply. Over years, whole kinds of bacteria resist the medicine, and it fails for everyone. Shops running out or bacteria growing bigger are not what happens.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A grown-up finds kerosene kept in an old soft-drink bottle. What is the main danger?",
+   "opts": [
+    "The bottle will melt in the dark",
+    "Kerosene turns into a drink in the bottle",
+    "A small child may mistake it for a drink"
+   ],
+   "a": 2,
+   "why": "A familiar bottle makes a harmful liquid look like a drink. Liquids belong in their own labelled containers, high and away. The bottle will not melt, and the liquid does not change.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "You see a plant with pretty flowers by the roadside. What is the safe rule for a plant you do not know as food?",
+   "opts": [
+    "Look, and do not touch or taste",
+    "Pick it and bring it home",
+    "Carry it by the stem to a grown-up"
+   ],
+   "a": 0,
+   "why": "Some pretty plants are poisonous in their sap, leaves or seeds. Looking is always safe. Picking or carrying a plant is touching it. If you are worried, tell a grown-up.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A young child has swallowed something from under the sink. What should you do first?",
+   "opts": [
+    "Make the child vomit",
+    "Tell a grown-up at once, and call 112",
+    "Give water and wait to see"
+   ],
+   "a": 1,
+   "why": "Help from a trained person is the fastest safe step. Do not try to make anyone vomit, and do not wait, because harm can show late. Take the bottle along to the hospital.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A snake bites a person walking in a field. Which is the best set of steps?",
+   "opts": [
+    "Call 112, keep the person still, and get to a hospital",
+    "Try a home cure first and go to a hospital later",
+    "Wait to see if the person feels worse"
+   ],
+   "a": 0,
+   "why": "Antivenom, given at a hospital, is the treatment for a venomous bite, and speed matters. Keeping the person still slows the spread of venom. A home cure or waiting costs time.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which evidence would best show that a remedy works, in any system of medicine?",
+   "opts": [
+    "It has been used for a long time",
+    "Many people say they feel better",
+    "A fair test with similar patients, chosen by chance"
+   ],
+   "a": 2,
+   "why": "A fair test shows whether people do better with the remedy than without it. Long use shows only that it is probably not quickly harmful. Feeling better can come from expecting a cure, or from the illness passing.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a fair test of a medicine give some patients a dummy that looks the same?",
+   "opts": [
+    "To save the real medicine",
+    "People can feel better just from expecting a treatment",
+    "Because dummies work better"
+   ],
+   "a": 1,
+   "why": "Some people feel better, or worse, because of what they expect. A dummy that looks the same lets scientists separate this effect from the effect of the medicine. Saving medicine is not the reason, and dummies do not usually work better.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Doses, labels and safe habits (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what a dose is, how a medicine differs from a poison, and the safe habits and emergency steps.",
+   "items": [
+    {
+     "t": "truefalse",
+     "p": "A medicine and a poison are always two different substances.",
+     "a": false,
+     "why": "False. The same substance can help in one amount and harm in another. Salt, water and many medicines show this.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "The amount of a substance that enters a body at one time is called the ____.",
+     "a": [
+      "dose"
+     ],
+     "why": "A dose is a measured amount. A doctor and a grown-up who cares for you decide a dose, never a child.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "medicine",
+       "eases or cures an illness"
+      ],
+      [
+       "poison",
+       "harms a living body"
+      ],
+      [
+       "dose",
+       "the measured amount taken at one time"
+      ],
+      [
+       "side effect",
+       "an effect other than the one wanted"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word describes a different idea. A medicine and a poison are about the harm or help, a dose is about the amount, and a side effect is about the unwanted effects.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each habit as safe or unsafe.",
+     "cats": [
+      "Safe habit",
+      "Unsafe habit"
+     ],
+     "items": [
+      [
+       "Keep cleaning liquids in a high cupboard",
+       "Safe habit"
+      ],
+      [
+       "Pour kerosene into a drink bottle",
+       "Unsafe habit"
+      ],
+      [
+       "Keep medicine in its own box with the label on",
+       "Safe habit"
+      ],
+      [
+       "Mix two cleaning liquids to make a stronger one",
+       "Unsafe habit"
+      ],
+      [
+       "Put a cleaner back in its own labelled bottle",
+       "Safe habit"
+      ],
+      [
+       "Leave tablets on a table where children play",
+       "Unsafe habit"
+      ]
+     ],
+     "a": "as given",
+     "why": "Safe habits keep harmful products up and away, in their own labelled containers. Unsafe habits make a harmful product look like a drink, or put it within a child's reach.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these emergency steps in order.",
+     "a": [
+      "Tell a grown-up straight away",
+      "Call 112",
+      "Get to a doctor or the nearest hospital",
+      "Take the bottle or plant along"
+     ],
+     "why": "The first step is to tell a grown-up. Then call 112, get to a doctor or a hospital, and take the bottle or the plant along so that the doctor knows what it was.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Why does a grown-up, and not a child, give a medicine at home?",
+     "lines": 3,
+     "a": "A good answer says the right dose depends on the substance and on the body. Only a doctor can judge both. A child cannot tell a medicine from a sweet by looking, and a wrong dose can harm.",
+     "why": "A strong answer mentions that the dose and the body both matter, and that senses cannot tell what a tablet is.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a safe shelf: a high cupboard with medicines and cleaning liquids in their own containers with labels, and a warning picture on the door.",
+     "a": "A high cupboard with closed doors, boxes and bottles each with a label, and a warning picture such as a hand held up on the door. Items are apart from each other and out of a child's reach.",
+     "why": "A safe shelf keeps harmful products high, in their own labelled containers, and apart.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A tumbler of water and a bucket of water each get the same few drops of colour. What does this model?",
+     "opts": [
+      "Colour is a medicine",
+      "The same amount spreads out more in something bigger",
+      "A bucket is safer to drink from"
+     ],
+     "a": 1,
+     "why": "The same drops look strong in the tumbler and faint in the bucket. This is one reason the same dose can mean something different in a small body and a big body. The model shows spreading only.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If someone swallows something harmful, you should make them vomit first.",
+     "a": false,
+     "why": "False. Do not try to make anyone vomit. Tell a grown-up, call 112, and get to a doctor or hospital. Take the bottle along.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "To call for help in any emergency in India, you call ____.",
+     "a": [
+      "112"
+     ],
+     "why": "112 is the emergency number that works all over India.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A gram is 1,000 milligrams. How many milligrams are in 2 grams?",
+     "a": "2000",
+     "why": "2 × 1,000 = 2,000. A milligram is one thousandth of a gram.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Do home remedies need to be tested?",
+     "views": [
+      {
+       "who": "Practitioners of Ayurveda, Siddha and Unani",
+       "says": "These systems hold centuries of careful observation and treat the whole person. A test made for one pure chemical does not fit a treatment adjusted for each patient."
+      },
+      {
+       "who": "Doctors who ask for fair trials",
+       "says": "Long use shows a remedy is not quickly harmful, but most illnesses get better by themselves. Every system, modern medicine included, should be held to the same tests."
+      }
+     ],
+     "ask": "What kind of evidence would persuade each side?",
+     "a": "Answers vary. A strong answer notes that both views value careful observation, and that a fair test compares people who get a remedy with people who do not.",
+     "why": "Both sides respect long experience. The disagreement is about what counts as evidence that a remedy works, and about how to test treatments fitted to each person.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these do antibiotics act on?",
+     "opts": [
+      "Viruses that cause colds",
+      "The cells of the human body",
+      "Bacteria"
+     ],
+     "a": 2,
+     "why": "Antibiotics act on bacteria and harm parts that human cells lack. They do nothing to viruses, such as those that cause colds. They are made not to harm human cells.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Name one kind of plant or animal that you should look at and never touch or taste. What would you do if you saw one near a small child?",
+     "lines": 3,
+     "a": "Any real example, such as an oleander bush, a vine with red-and-black seeds, or a snake. A good answer says to keep your own hands off and tell a grown-up. It adds that 112 is called if anyone has swallowed a part or been bitten.",
+     "why": "A strong answer names a real example and a calm set of steps that starts with telling a grown-up.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: too little, the right amount, too much, a different colour?",
+     "a": "A different colour, because the other three are zones of a dose",
+     "why": "A dose can be too little to help, right to help, or too much and harmful. A colour is not an amount.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Doses, bodies and evidence (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks how a dose acts in different bodies, how people test a remedy, and where scientists disagree about it.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "In a made-up test, 9 of 10 seeds sprout with no salt, 9 with a pinch, 5 with half a spoon, and none with two spoons. Where does harm begin?",
+     "opts": [
+      "At the very first grain of salt",
+      "Only at two spoons",
+      "Somewhere between a pinch and half a spoon"
+     ],
+     "a": 2,
+     "why": "The pinch gave about the same result as no salt, and half a spoon gave fewer sprouts, so harm begins between them. Harm is not at the first grain, and it has already begun before two spoons.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Taking a medicine sooner than the doctor said makes it work faster.",
+     "a": false,
+     "why": "False. The medicine may still be in the body, so a second dose can add up to too much. Only a doctor sets the timing.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Explain why a medicine prescribed for one person in the home is never shared with another, even when their symptoms look the same.",
+     "lines": 3,
+     "a": "A good answer says the medicine is chosen for one person's body, size, age and illness. Another body may handle it differently, and the same symptoms can come from different causes. Only a doctor can judge, so a medicine is for one person only.",
+     "why": "A strong answer names at least two reasons, such as the body and the cause of the illness.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each household product to the safe habit that suits it.",
+     "pairs": [
+      [
+       "bleach and toilet cleaner",
+       "never mix them"
+      ],
+      [
+       "kerosene",
+       "keep it in its own labelled container, high and away"
+      ],
+      [
+       "an old, expired medicine",
+       "a grown-up asks a chemist how to throw it out"
+      ],
+      [
+       "a mosquito-repellent liquid",
+       "keep it up and away from children"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each habit matches a real risk: fumes, mistaking a liquid for a drink, using an expired medicine, and a child reaching a harmful product.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "If the same spoon of salt goes into each, order the containers from the saltiest water to the least salty.",
+     "a": [
+      "A small cup",
+      "A tumbler",
+      "A bucket"
+     ],
+     "why": "The same amount spread through less water is stronger. The small cup is saltiest and the bucket is least salty.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by whether it has been tested in fair trials.",
+     "cats": [
+      "Tested in fair trials",
+      "Not yet tested, or only long use"
+     ],
+     "items": [
+      [
+       "a vaccine on the standard list",
+       "Tested in fair trials"
+      ],
+      [
+       "an antibiotic for a bacterial infection",
+       "Tested in fair trials"
+      ],
+      [
+       "a remedy advertised only with customer stories",
+       "Not yet tested, or only long use"
+      ],
+      [
+       "a family home remedy passed down for generations",
+       "Not yet tested, or only long use"
+      ],
+      [
+       "oral rehydration solution for diarrhoea",
+       "Tested in fair trials"
+      ]
+     ],
+     "a": "as given",
+     "why": "Fair trials compare people who get a treatment with similar people who do not. Long use shows that a remedy is not quickly harmful, but it does not show that it works. Some old remedies work, and a fair test can show which.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A fair test gives a medicine to some people and a dummy to others, chosen by chance. Why is chance used, and why is the dummy used?",
+     "lines": 3,
+     "a": "Chance makes the two groups alike, so that any difference comes from the medicine and not from who was chosen. The dummy lets scientists separate the effect of expecting to get better from the effect of the medicine.",
+     "why": "A strong answer gives one reason for chance and one for the dummy.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a line of doses from small to large. Mark three zones: does nothing, helps, and harms.",
+     "a": "A line with the small end on the left. Zone one is labelled does nothing, zone two helps, and zone three harms. The middle zone is labelled the safe range.",
+     "why": "The three zones are the dose idea in a picture. The helping zone lies between doing nothing and harming.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Should medicines be tested on animals before they are given to people?",
+     "views": [
+      {
+       "who": "Most medicine regulators and many medical scientists",
+       "says": "A whole living body can show harms that cells in a dish cannot, such as harm to an unborn baby. Until better methods are proven, animal tests protect people."
+      },
+      {
+       "who": "Animal-protection groups and some scientists who build new test methods",
+       "says": "Animals suffer in tests, and they often fail to predict what happens in people. Cell-based tests and computer models are improving quickly."
+      }
+     ],
+     "ask": "What would a fair compromise need to include?",
+     "a": "Answers vary. A strong answer takes both the safety of people and the suffering of animals seriously, and mentions reducing, refining and replacing animal tests.",
+     "why": "Both views are held by scientists. The disagreement is about whether present methods can stand in for a whole living body.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why do antibiotics not work against a cold virus?",
+     "opts": [
+      "Viruses lack the parts antibiotics act on",
+      "Viruses are too big",
+      "Antibiotics are too weak for a cold"
+     ],
+     "a": 0,
+     "why": "An antibiotic harms a part that bacteria have and viruses lack. Viruses are far smaller than bacteria. A stronger dose would not change this, and it would bring more side effects.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "The time the body takes to clear half of a dose is called the ____.",
+     "a": [
+      "half-life"
+     ],
+     "why": "The half-life tells how fast the body clears a medicine, and doctors use it to space the doses.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Mixing two cleaning liquids makes a stronger cleaner, so it is a good idea.",
+     "a": false,
+     "why": "False. Some mixtures give off harmful fumes. Never mix cleaning liquids, and tell a grown-up if you see it.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why do doctors ask families not to call medicine 'sweets'?",
+     "opts": [
+      "Sweets are bad for teeth",
+      "A child may learn that tablets are sweets and take them alone",
+      "Medicine tastes bad"
+     ],
+     "a": 1,
+     "why": "Children can be tempted by something called a sweet. The honest name, medicine, keeps the rule clear. Teeth and taste are not the reason.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'If a snake looks dead, I can touch it.' Give a calm, kind reply.",
+     "lines": 3,
+     "a": "A kind reply: please step back, because even a snake who looks dead should not be touched. Look from a distance and tell a grown-up. A bite or a touch can be harmful, and the safest rule has no exceptions.",
+     "why": "A strong answer is calm and kind, gives the rule and a reason, and does not frighten or blame.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A tablet holds 250 milligrams of a pretend medicine. What fraction of a gram is that, as a decimal? A gram is 1,000 milligrams.",
+     "a": "0.25",
+     "why": "250 ÷ 1,000 = 0.25. So a tablet of 250 milligrams holds a quarter of a gram.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Doses over time, trials and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet gives you tricky questions about doses over time, what counts as evidence for a remedy, and questions that nobody has fully answered yet.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "In a trial, patients given a new remedy feel better, and so do patients given a dummy pill. What should scientists conclude?",
+     "opts": [
+      "The remedy has not been shown to work beyond what people expect",
+      "The remedy works well",
+      "The dummy pill is a medicine"
+     ],
+     "a": 0,
+     "why": "If the dummy does as well as the remedy, the improvement may come from expecting to feel better, or from the illness passing. The remedy has not been shown to work. This is why trials need a dummy.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "A substance either is a poison or is not, whatever the amount.",
+     "a": false,
+     "why": "False. The same substance can be harmless in a small amount and harmful in a large one. Salt and water show this.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A graph shows a medicine rising in the blood after each dose and falling in between. Why must doses be spaced?",
+     "opts": [
+      "Medicines do not work on an empty stomach",
+      "The liver wants to rest",
+      "So the level stays inside the safe range"
+     ],
+     "a": 2,
+     "why": "The body clears a medicine slowly, so if the next dose comes too soon, the level can climb into the harmful zone. Spacing keeps the level in the safe range.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Salt is a food and water is a drink, and both can harm in a large enough amount. Is there any substance that harms in every amount? What do toxicologists argue about?",
+     "lines": 3,
+     "a": "A good answer says the rule 'the dose makes the poison' suggests a threshold, below which there is no harm. Some substances may harm at any dose, and lead is an example where no safe level has been found. Toxicologists argue about whether every harmful substance has a threshold.",
+     "why": "A strong answer says what the main rule says, where it may fail, and that the question is still argued.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement by how settled it is.",
+     "cats": [
+      "Agreed by scientists",
+      "Still argued"
+     ],
+     "items": [
+      [
+       "Antibiotics do not act on viruses",
+       "Agreed by scientists"
+      ],
+      [
+       "Using antibiotics when they are not needed breeds resistance",
+       "Agreed by scientists"
+      ],
+      [
+       "Every harmful substance has a dose below which it is harmless",
+       "Still argued"
+      ],
+      [
+       "A dummy pill can sometimes ease pain",
+       "Agreed by scientists"
+      ],
+      [
+       "Animal tests can be fully replaced soon",
+       "Still argued"
+      ]
+     ],
+     "a": "as given",
+     "why": "Antibiotics and viruses, resistance and the dummy effect are well tested. Whether every poison has a harmless dose, and how soon animal tests can be replaced, are argued.",
+     "outcome": 7
+    },
+    {
+     "t": "fill",
+     "p": "Bacteria who survive an antibiotic and multiply become ____ to it.",
+     "a": [
+      "resistant"
+     ],
+     "why": "Resistant bacteria survive the antibiotic. Over years, whole kinds of bacteria resist it, and the medicine stops working.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Describe on paper only a fair test of whether a herbal remedy eases coughs. What would you compare, and what must be the same?",
+     "lines": 3,
+     "a": "Two groups of similar people, chosen by chance, one given the remedy and one given a dummy that looks the same. The illness, the length of time and how the cough is measured are kept the same. Neither the patients nor the people measuring should know who got which. This is a plan on paper only and needs doctors and careful rules.",
+     "why": "A strong answer has a dummy, chance, and a fair way of measuring, and says doctors must do it.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph of a medicine's amount in the blood over a day, after one dose. Show it rising and then falling slowly. You need no numbers.",
+     "a": "A line that rises steeply after the dose, reaches a peak, and then falls gradually. Labels on the axes: time across and amount in the blood up.",
+     "why": "The body clears a medicine bit by bit, so the line falls slowly after its peak.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is a plant remedy better as a whole plant or as one pure chemical?",
+     "views": [
+      {
+       "who": "Drug companies and many chemists",
+       "says": "A plant holds many chemicals in amounts that vary. Finding the one active chemical and making it pure gives a dose that can be measured exactly."
+      },
+      {
+       "who": "Many Ayurvedic, Siddha and Chinese practitioners",
+       "says": "A remedy is made of several plants prepared together, and they act together. Pulling out one chemical loses the balance that makes the whole remedy safe."
+      }
+     ],
+     "ask": "What would you test, to find out which view is better supported?",
+     "a": "No single answer. A strong answer proposes comparing the whole remedy and the pure chemical in a fair trial, and notes that either could win for different illnesses.",
+     "why": "Both approaches have produced real medicines. Which is better may depend on the plant and the illness, and only fair tests can show it.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A medicine is safe for a person and deadly to a dog. What does this show?",
+     "opts": [
+      "Dogs are weaker than people",
+      "The same dose acts differently in different bodies",
+      "The medicine changes in the dog's stomach"
+     ],
+     "a": 1,
+     "why": "Bodies differ in size, species and chemistry, so a dose that is safe for one can harm another. This is one reason a medicine is never shared, even with a pet.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A made-up medicine has a half-life of 4 hours. A body starts with 80 units of it. How many units are left after 12 hours?",
+     "a": "10",
+     "why": "After 4 hours, 40. After 8 hours, 20. After 12 hours, 10. The amount halves each 4 hours. This is made-up maths and gives no advice for any real medicine.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A medicine that has passed its ____ date should not be used.",
+     "a": [
+      "expiry"
+     ],
+     "why": "The expiry date is the date after which a medicine or a food should not be used. A grown-up checks it.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A vaccine teaches the body to recognise a germ without the full illness.",
+     "a": true,
+     "why": "True. A vaccine holds a weakened or killed germ, or a harmless part of one, and the body learns to recognise it. Real risks exist but are rare.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Write one question about medicines or poisons that scientists still cannot answer. How might someone test it?",
+     "lines": 3,
+     "a": "Any real open question, such as whether every harmful substance has a safe dose, which traditional remedies work, or whether animal tests can be replaced. A good answer says what would be compared and how, for example in a fair trial.",
+     "why": "A strong answer asks something that is truly open and names a way to test it.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "In an emergency, why is the bottle or the plant taken to the hospital?",
+     "opts": [
+      "So the doctor knows what was swallowed",
+      "So the hospital can use it",
+      "So nobody else touches it"
+     ],
+     "a": 0,
+     "why": "Knowing what was swallowed helps the doctor choose the right treatment fast. The container also holds the label with the name and the strength.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A paper clip weighs about 1 gram, which is 1,000 milligrams. A tiny pinch of powder weighs 5 milligrams. How many such pinches weigh the same as one paper clip?",
+   "answer": "200 pinches.",
+   "explain": "1,000 ÷ 5 = 200. A milligram is one thousandth of a gram, so very small amounts are measured in milligrams. This is a unit sum only and gives no advice about any substance.",
+   "math_unit": "math.number-sense.big-numbers.L4",
+   "context": "This problem uses the unit milligram to show how small the measured amounts of a medicine can be.",
+   "why_maths": "Changing between grams and milligrams shows how tiny measured doses are, and why factories, and not kitchens, make them."
+  },
+  {
+   "problem": "Five drops of colour go into a cup holding 200 millilitres of water. Another five drops go into a bucket holding 10 litres, which is 10,000 millilitres. How many times more water is in the bucket? So how many times paler is the colour?",
+   "answer": "50 times more water, so the colour is about 50 times paler.",
+   "explain": "10,000 ÷ 200 = 50. The same drops are spread through 50 times as much water, so the colour is about 50 times weaker. This is a model of spreading only.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "a1",
+   "context": "This problem uses the numbers from the cup and bucket model to find how much more water there is in the bucket.",
+   "why_maths": "A ratio shows how many times bigger one amount is than another. This is why the same amount means something different in a bigger body."
+  },
+  {
+   "problem": "A made-up medicine halves in the blood every 6 hours. A body starts with 64 units. How many units are left after 6, 12, 18 and 24 hours? After how many hours is it first below 10 units?",
+   "answer": "32, 16, 8 and 4 units. It is first below 10 units after 18 hours.",
+   "explain": "Halving 64 gives 32, then 16, then 8, then 4. So 8 is the first number below 10, at 18 hours. This is made-up maths for the idea of half-life and gives no advice for any real medicine.",
+   "math_unit": "math.patterns.number-patterns.L4",
+   "context": "This problem follows a made-up medicine as the body clears it, halving at each step.",
+   "why_maths": "Repeated halving is the pattern behind half-life. It shows why a medicine fades quickly at first and then more slowly."
+  },
+  {
+   "problem": "In an imagined Pinch and Spoonful Test, a family counted sprouted seeds out of 10. Plain water gave 9, one pinch gave 9, half a level teaspoon gave 5, and two level teaspoons gave 0. Write each as a percentage. By how many points did sprouting fall from the pinch bowl to the two-spoon bowl?",
+   "answer": "90%, 90%, 50% and 0%. It fell by 90 percentage points.",
+   "explain": "Each seed out of 10 is 10 percent, so 9 seeds is 90%, 5 seeds is 50% and 0 seeds is 0%. 90 − 0 = 90 percentage points. These numbers are imagined, and a real test will give different numbers.",
+   "math_unit": "math.fractions.decimals-and-percentages.L4",
+   "how": "e1",
+   "context": "This problem turns counts of sprouted seeds into percentages so that the four bowls can be compared.",
+   "why_maths": "Percentages make results easy to compare. They show where the effect changes most."
+  },
+  {
+   "problem": "In a town, 1,800 of 2,000 children have had a vaccine. What fraction and what percentage is that? How many have not?",
+   "answer": "9 out of 10, which is 90%. 200 children have not.",
+   "explain": "1,800 ÷ 2,000 = 0.9, which is 9 out of 10 and 90%. 2,000 − 1,800 = 200. These numbers are imagined. Doctors count how many in a town are protected to see whether an illness can spread.",
+   "math_unit": "math.fractions.decimals-and-percentages.L4",
+   "context": "This problem uses an imagined town to find what share of children have had a vaccine.",
+   "why_maths": "A fraction or a percentage tells how large a group is. Health workers use them to decide where more help is needed."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "Why did the moong seed say, 'I will take that with a pinch of salt'?",
+   "a": "Because two spoonfuls were far too much to take!"
+  },
+  {
+   "j": "Why do doctors like the marked cup?",
+   "a": "Because it always measures up."
+  },
+  {
+   "j": "What did the antibiotic say to the virus?",
+   "a": "'Sorry, you are not my type.'"
+  },
+  {
+   "j": "Why did the vaccine go to school?",
+   "a": "To teach the body a good lesson."
+  },
+  {
+   "j": "What did the label say to the bottle?",
+   "a": "'I will always stick by you.'"
+  },
+  {
+   "j": "Why did the oleander never get invited to the salad party?",
+   "a": "Everyone agreed she was best admired from a distance."
+  },
+  {
+   "j": "What did the toxicologist say when she felt sleepy?",
+   "a": "'It is all in the doze.'"
+  },
+  {
+   "j": "Why did the dummy pill get a promotion?",
+   "a": "It made everybody feel better without doing a thing."
+  },
+  {
+   "j": "Why was the high shelf so popular?",
+   "a": "Everything on it was up and coming."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a dose?",
+   "a": "The measured amount of a substance that enters a body at one time."
+  },
+  {
+   "q": "True or false: a child may take a tablet because it looks like a sweet.",
+   "a": "False. A child takes a medicine only when a grown-up who cares for you gives it."
+  },
+  {
+   "q": "What number do you call in an emergency in India?",
+   "a": "112."
+  },
+  {
+   "q": "What do antibiotics act on, bacteria or viruses?",
+   "a": "Bacteria. They do nothing to viruses."
+  },
+  {
+   "q": "Can salt ever harm?",
+   "a": "Yes. A very large amount can harm, even though a body needs some."
+  },
+  {
+   "q": "What is the safe rule for a plant you do not know as food?",
+   "a": "Look, and do not touch or taste."
+  }
+ ],
+ "ask_kids": [
+  "Who would you tell first if you were worried about something that you or a friend had swallowed?",
+  "A friend says, 'It is natural, so it must be safe.' What would you ask her?",
+  "Why might a grown-up write down the time that a medicine was given?",
+  "How would you explain to a younger child why medicine is not a sweet?",
+  "What question would you ask a doctor about how a medicine works?",
+  "What would you want to know before trying a remedy from a famous healer?",
+  "Why might it be easier to be calm in an emergency when you have practised what to do?"
+ ],
+ "spotted": [
+  {
+   "text": "At a chemist's shop or at home, ask a grown-up to point to the name, the strength and the expiry date on a medicine box. Look for a red line too. Do not touch the box.",
+   "art": "A medicine box on a shop counter with four small arrows pointing to its label."
+  },
+  {
+   "text": "Look at the expiry date printed on a packet of biscuits or a packet of flour in the kitchen. Notice where it is printed. Medicine boxes carry one too.",
+   "art": "A biscuit packet with the date circled in pen."
+  },
+  {
+   "text": "Look at the warning pictures on the packets and bottles of cleaning products in a shop, from a distance with a grown-up. Notice what the pictures show and how they use colour.",
+   "art": "A shop shelf with several bottles each carrying a small warning picture."
+  },
+  {
+   "text": "Compare a kitchen measuring cup, marked in millilitres, with an ordinary tumbler. Notice that the cup has marks and the tumbler has none. This is why a marked cup is used for measuring.",
+   "art": "A marked measuring cup beside a plain tumbler."
+  },
+  {
+   "text": "If you pass an oleander bush, look at its pink, white or yellow flowers from the path. Notice that it is planted by roads and temples. Keep your hands to yourself.",
+   "art": "A roadside bush with pink flowers, seen from the path."
+  },
+  {
+   "text": "If you see a plain tiger butterfly, look at her orange wings from a distance. Notice that she flies slowly. A bird who eats one is sickened by the poison stored from her caterpillar's plant, and learns to avoid her.",
+   "art": "An orange butterfly resting on a milkweed plant, with a bird watching."
+  }
+ ],
+ "applications": [
+  "A chemist gives a medicine to a grown-up who brings a doctor's prescription. The chemist checks the name and strength on the label, which is why a medicine is for the person it was prescribed for.",
+  "Hospitals keep antivenom, which is the medicine made from the blood of animals such as horses that have made defences against a snake's venom. This is why a snakebite needs a hospital quickly.",
+  "Child-resistant caps on some medicine bottles and cleaning products are made hard for a small child to open. They are designed, tested and used in many countries.",
+  "In some places, the water from hand-pumps and wells is tested for arsenic, a poison that can get into groundwater and cannot be seen or tasted. A tested pump can be marked so that families know which water to use.",
+  "A fair trial of a new medicine, with a dummy and chance, is often listed in a public register. Anyone can then check what was planned. India has such a register for trials done in the country.",
+  "Oral rehydration solution is a measured mix of salt and sugar in clean water that doctors recommend for diarrhoea. The packets are made in factories so that the amounts are exact, which shows why measured amounts matter."
+ ],
+ "links": [],
+ "videos": [
+  {
+   "title": "The dose makes the poison",
+   "channel": "a science museum or university channel, to be found",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 5,
+   "why": "To hear a short, clear account of why the amount decides whether a substance helps or harms, with everyday examples.",
+   "check": "No address is known. A person should find a short, accurate film on dose and toxicity, and preview it, since some films on poisons are not suitable for children."
+  },
+  {
+   "title": "How vaccines work",
+   "channel": "a health ministry or children's science channel, to be found",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 5,
+   "why": "To see how a vaccine teaches the body to recognise a germ, with simple animation.",
+   "check": "No address is known. A person should find a clear, calm film on how vaccines work from a trusted health or science source, and preview it."
+  },
+  {
+   "title": "Why do we need antibiotics, and why not for a cold?",
+   "channel": "a health or science channel, to be found",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 5,
+   "why": "To hear why antibiotics act on bacteria and not on viruses, and why resistance matters.",
+   "check": "No address is known. A person should find a short film from a trusted health source, and preview it."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.health.L4",
+  "title": "Clean, Strong and Happy",
+  "note": "Topic-level song"
+ },
+ "warm": {
+  "words": [
+   "DOSES",
+   "LABEL",
+   "SEEDS",
+   "VENOM",
+   "SYRUP"
+  ],
+  "quiz": [
+   [
+    "The amount of a substance decides whether it helps or harms.",
+    true,
+    "The same substance can do nothing, help or harm depending on the dose."
+   ],
+   [
+    "A child may take a tablet because it looks like a sweet.",
+    false,
+    "A child takes a medicine only when a trusted grown-up gives it."
+   ],
+   [
+    "Salt is needed by the body, and a very large amount can still harm.",
+    true,
+    "Even a substance that the body needs can harm in a large enough amount."
+   ],
+   [
+    "An antibiotic can cure a cold that a virus causes.",
+    false,
+    "Antibiotics act on bacteria and not on viruses."
+   ],
+   [
+    "A medicine prescribed for one person can safely be shared with a friend.",
+    false,
+    "A medicine is chosen for one person's body and illness."
+   ],
+   [
+    "The number 112 can be called for an emergency anywhere in India.",
+    true,
+    "It is the emergency number that works all over India."
+   ],
+   [
+    "Pretty plants by the roadside are always safe to touch and taste.",
+    false,
+    "Some pretty plants are poisonous. The rule is to look and not touch or taste."
+   ],
+   [
+    "A marked cup measures a dose better than an ordinary tumbler.",
+    true,
+    "A marked cup shows exact amounts, and a tumbler has no marks."
+   ],
+   [
+    "A vaccine teaches the body to recognise a germ.",
+    true,
+    "It holds a weakened or killed germ, or a harmless part of one."
+   ],
+   [
+    "A medicine that has passed its expiry date is fine to use.",
+    false,
+    "After the date, a medicine or a food should not be used."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "syrup",
+     "tablet",
+     "dropper",
+     "bucket"
+    ],
+    "bucket",
+    "The others are ways medicines are given or measured."
+   ],
+   [
+    [
+     "oleander",
+     "datura",
+     "castor seed",
+     "tulsi"
+    ],
+    "tulsi",
+    "The others are known poisonous plants."
+   ],
+   [
+    [
+     "cobra",
+     "krait",
+     "viper",
+     "toad"
+    ],
+    "toad",
+    "The others are snakes who deliver venom by a bite."
+   ],
+   [
+    [
+     "bleach",
+     "kerosene",
+     "rat poison",
+     "curd"
+    ],
+    "curd",
+    "The others are household poisons."
+   ],
+   [
+    [
+     "label",
+     "strength",
+     "expiry date",
+     "kitchen shelf"
+    ],
+    "kitchen shelf",
+    "The others are printed on a medicine label."
+   ]
+  ]
+ },
+ "cards_mins": 20
 }

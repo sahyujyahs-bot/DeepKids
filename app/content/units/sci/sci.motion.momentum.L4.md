@@ -1,7 +1,7 @@
 # Momentum and things that are conserved
 `sci.motion.momentum.L4`
 
-**Summary.** Flick one coin into a row of five touching coins. One coin flies off the far end, and the coin you flicked stops dead. Why one coin, and why does the flicked coin stop? In this lesson you test rows of coins and meet momentum, which is the mass of a moving thing multiplied by its velocity. You find that momentum can pass from one thing to another but the total never changes, and you meet the other quantities that nature keeps the same.
+**Summary.** Flick one coin into a row of five touching coins. One coin flies off the far end, and the coin you flicked stops dead. Why one coin, and why does the flicked coin stop? In this lesson you test rows of coins and meet momentum, which is the mass of a moving thing multiplied by its velocity. You find that momentum can pass from one thing to another, but the total never changes. You also meet the other quantities that nature keeps the same.
 
 **Intro.** *A cricket ball and a loaded truck both roll towards you at walking speed. You could stop one of them with your foot. Which one, and why not the other?* Both are moving at the same speed, so speed alone does not tell you how hard a thing is to stop. Something else is different. Physicists have a name and a number for it: momentum. Today you will send momentum through a row of coins and watch where it goes. Then you will see why this one idea explains rockets, seat belts, a carrom shot and a squid's way of swimming.
 
@@ -19,6 +19,7 @@
 - **Kilogram**: The unit we use to measure mass. We write it as kg. *e.g.* A bag of rice from the shop often has a mass of 1 kilogram or 5 kilograms.
 - **Tonne**: A mass of 1,000 kilograms. *e.g.* A loaded lorry can have a mass of several tonnes.
 - **Speed**: How much distance a thing covers in each second, minute or hour. *e.g.* A child walking along a lane covers about 1 metre in each second.
+- **Time**: How long something lasts, and the order in which things happen. We measure it with clocks. Scientists use it exactly, but nobody can say what time finally is. *e.g.* A cricket match lasts for hours, and a catch lasts a small fraction of a second.
 - **Velocity**: Speed together with the direction of travel. *e.g.* A bus going north at 10 metres per second and a bus going south at 10 metres per second have the same speed and different velocities.
 - **Direction**: The way something is pointing or moving, such as left, right, north or up. *e.g.* A ball thrown to the right and a ball thrown to the left move in opposite directions.
 - **Momentum**: The mass of a moving thing multiplied by its velocity. A moving thing carries momentum, and a thing at rest has none. *e.g.* A cycle and rider of 50 kilograms moving at 4 metres per second have a momentum of 200.
@@ -65,16 +66,16 @@
 Roll an empty steel tumbler across the floor and stop it with one finger. Fill the tumbler with rice and roll it at the same speed. Now your finger feels a harder push. The speed is the same, so the extra must come from the rice. Next, roll the empty tumbler twice as fast. Again your finger feels more. So two things decide how hard a moving thing is to stop. One is how heavy it is. The other is how fast it goes. A slow truck and a fast cricket ball can both be hard to stop, for different reasons.
 - e.g. A loaded lorry on the highway needs a far longer stretch of road to stop than a cycle moving at the same speed.
 - e.g. A table-tennis ball and a cricket ball bowled at the same speed feel very different in the hand.
-- e.g. A ship coming into Kochi harbour shuts down its engines far out at sea, because a huge mass moving even slowly takes a long time to stop.
+- e.g. A big ship coming into Kochi harbour starts slowing far out at sea. A huge mass moving even slowly takes a long time to stop.
 ### Momentum is mass multiplied by velocity · *defined*
-**Definition:** Momentum is the mass of a thing multiplied by its velocity. Mass is measured in kilograms and velocity in metres per second, so momentum is measured in kilogram metres per second.
+**Definition:** Momentum is the mass of a thing multiplied by its velocity. We measure mass in kilograms and velocity in metres per second. So momentum is measured in kilogram metres per second.
 
 Physicists join the two things into one number. Mass is the amount of material in a thing, measured in kilograms. Velocity is speed together with the direction of travel. Multiply mass by velocity and you get momentum. A rider and cycle of 50 kilograms moving at 4 metres per second have a momentum of 50 times 4, which is 200. A loaded truck of 20,000 kilograms at 10 metres per second has 2,00,000. That is a thousand times as much. A cricket ball of 0.16 kilograms bowled at 40 metres per second has only 6.4. The ball is fast, but its mass is small.
 - e.g. A child of 30 kilograms running at 5 metres per second has a momentum of 150 kilogram metres per second.
 - e.g. The same child walking at 1 metre per second has a momentum of 30.
 - e.g. Double the mass and the momentum doubles. Double the speed and the momentum also doubles.
 - **The Vaisheshika thinkers of ancient India, such as Prashastapada, well over a thousand years ago:** They wrote of vega, a quality that a push gives to a body and that keeps the body moving until something opposes it. They gave no number for it, but they treated it as something a moving body carries.
-- **Ibn Sina, in Persia, in about 1020 CE:** Ibn Sina wrote of mayl, an 'inclination' that a thrower gives to a thing. He held that a heavier body moving at the same speed holds more of it, and that it would last for ever if nothing opposed it.
+- **Ibn Sina, in Persia, in about 1020 CE:** Ibn Sina wrote of mayl, an 'inclination' that a thrower gives to a thing. He held that it would last for ever if nothing opposed it.
 - **Jean Buridan, in Paris, in the 1300s CE:** Buridan called it impetus and said it grows with both the amount of matter and the speed. That is close to the modern sum.
 - **Isaac Newton, in his 'Principia' of 1687:** Newton defined the 'quantity of motion' as mass multiplied by velocity, with a direction, and built his laws of motion on it. The word momentum came into use for it later.
 ### Momentum has a direction, so two momentums can add up or cancel · *defined*
@@ -106,14 +107,14 @@ To change a momentum, a force must act for some time. The change equals the forc
 - e.g. A person who jumps from a low wall bends the knees on landing, which spreads the stop over a longer time.
 - e.g. A batter follows through with the bat so that the bat stays on the ball a little longer and gives the ball more momentum.
 ### Seat belts, helmets and airbags protect you by making the stop take longer · *defined*
-**Definition:** Safety equipment lowers the force on a body in a crash by lengthening the time over which the body's momentum falls to zero, and by spreading the force over a wider area.
+**Definition:** Safety equipment makes a crash gentler. It lengthens the time over which the body's momentum falls to zero, and it spreads the force over a wider area.
 
-When a car stops suddenly, the people inside keep their momentum. They go on moving forward at the car's old speed until something stops them. Without a seat belt, that something is the dashboard or the windscreen, and the stop takes almost no time. The force is enormous. A seat belt is made to stretch a little. It stops the body over a longer time and spreads the force across the chest and hips, which are strong. An airbag and the foam inside a helmet do the same job by squashing. This is why every person in a car wears a seat belt, in the back seat too, and every rider on a two-wheeler wears a strapped helmet. In an emergency, call 112.
+When a car stops suddenly, the people inside keep their momentum. They go on moving forward at the car's old speed until something stops them. Without a seat belt, that something is the dashboard or the windscreen, and the stop takes almost no time. The force is enormous. A seat belt is made to stretch a little. It stops the body over a longer time and spreads the force across the chest and hips, which are strong. An airbag and the foam inside a helmet do the same job by squashing. This is why every person in a car wears a seat belt, in the back seat too. It is also why every rider on a two-wheeler wears a strapped helmet. In an emergency, call 112.
 - e.g. Suppose a child of 30 kilograms is in a car moving at 15 metres per second. The child's momentum is 450. A stop in one-hundredth of a second needs a force of about 45,000 newtons. A stop over one-tenth of a second needs about 4,500.
-- e.g. An egg dropped onto a folded towel often survives a fall that would break it on a stone floor, because the towel gives way and the stop takes longer.
+- e.g. An egg dropped onto a folded towel often survives a fall that would break it on a stone floor. The towel gives way, so the stop takes longer.
 - e.g. The sand in a long-jump pit and the thick mats under a high jump lengthen the landing.
 ### When things push only on each other, their total momentum stays the same · *defined*
-**Definition:** The law of conservation of momentum says that the total momentum of a group of things does not change, as long as no force from outside the group acts on them. 'Conserved' means the total stays the same through every change.
+**Definition:** The law of conservation of momentum says that the total momentum of a group of things does not change. This holds as long as no force from outside the group acts on them. 'Conserved' means the total stays the same through every change.
 
 Slide one coin into another coin of the same kind, straight on. The first coin stops and the second moves off at nearly the first coin's speed. The momentum has passed from one coin to the other. Add up the momentum before the hit and after the hit, and the two totals match. This always holds when things push only on each other. One may lose momentum, but another gains exactly as much. The total is conserved. 'Conserved' is a special word in science. It means the amount stays the same through every change, however the amount is shared out.
 - e.g. On a carrom board, a striker that hits a coin straight on slows down sharply, and the coin leaves with the momentum the striker lost.
@@ -126,11 +127,11 @@ Step from a small boat onto a jetty. As you step forward, the boat slides backwa
 - e.g. Let go of a blown-up balloon without tying it. Air rushes out one way and the balloon shoots off the other way.
 - e.g. A squid swims by squeezing water out of a tube in their body. The water goes one way and the squid goes the other.
 - e.g. A frog who leaps from a floating leaf sends the leaf skimming backward across the pond.
-- e.g. A garden hose turned on full will snake backward if nobody is holding it.
+- e.g. A garden hose turned on full will jerk backward if nobody is holding the nozzle end.
 ### A rocket moves by throwing gas backward, and needs no air to push against · *defined*
 **Definition:** A rocket gains forward momentum equal to the backward momentum of the gas it throws out. This works in empty space.
 
-A rocket is recoil kept up for minutes on end. The engine burns fuel and throws hot gas out of the back at great speed. The gas has backward momentum. So the rocket gains the same amount of forward momentum. Many people think the gas pushes against the air or the ground. It does not. The rocket and its gas push on each other, and that is enough. In empty space a rocket works even better, because no air gets in the way. The rocket that carried Chandrayaan-3 from Sriharikota in July 2023 had a mass of about 640 tonnes at lift-off. Most of that mass was fuel to be thrown backward.
+A rocket is recoil kept up for minutes on end. The engine burns fuel and throws hot gas out of the back at great speed. The gas has backward momentum. So the rocket gains the same amount of forward momentum. Many people think the gas pushes against the air or the ground. It does not. The rocket and its gas push on each other, and that is enough. In empty space a rocket works even better, because no air gets in the way. The rocket that carried Chandrayaan-3 from Sriharikota in July 2023 had a lift-off mass of 640 tonnes, give or take a few. Most of that mass was fuel to be thrown backward.
 - e.g. In 1920 a well-known American newspaper wrote that Robert Goddard's rocket could never work in space, because it would have nothing to push against. The paper printed a correction in 1969, as people were on their way to the Moon.
 - e.g. India's first rocket launch for science went up from Thumba in Kerala in 1963.
 - e.g. An astronaut on a spacewalk who throws a spanner one way drifts slowly the other way.
@@ -145,7 +146,7 @@ A carrom striker is heavier than a carrom coin. Hit a coin straight on, and the 
 **Definition:** Kinetic energy is the energy a thing has because it is moving. Momentum is conserved in every collision. Kinetic energy is kept only in a perfectly bouncy one, and otherwise part of it becomes heat, sound and bending.
 
 A moving thing has energy because of its movement. This is called kinetic energy. Throw two balls of wet clay at each other at the same speed. They meet, stick and stop. Their momentums were equal and opposite, so the total was zero before and is zero after. Momentum is conserved. But the kinetic energy has gone from the movement. Both balls were moving, and now nothing is. The energy has not vanished. It went into squashing the clay and heating it slightly. Two steel balls would bounce apart and keep nearly all their kinetic energy. In every kind of collision the momentum total holds. The kinetic energy total holds only in a perfect bounce.
-- e.g. A dropped ball of atta dough lands with a thud and stays down, while a rubber ball dropped from the same height bounces most of the way back.
+- e.g. A dropped ball of atta dough lands with a thud and stays down. A rubber ball dropped from the same height bounces most of the way back.
 - e.g. Two cars that crash and crumple together are warm and bent afterwards, which is where the kinetic energy went.
 - e.g. The click you hear when two carrom coins meet is a little kinetic energy leaving as sound.
 ### Momentum is not energy: one mover has both numbers, and they grow differently with speed · *defined*
@@ -156,11 +157,11 @@ A moving car has momentum and kinetic energy at the same time. They are differen
 - e.g. A slow, heavy roller and a fast, light ball can have the same momentum while the ball has much more kinetic energy.
 - e.g. A ball dropped from four times the height lands at about twice the speed, and makes a dent in soft clay about four times as deep.
 - **René Descartes, in France, in 1644:** Descartes said the true measure of motion is the size of a body multiplied by its speed. He held that the total of this in the universe never changes. He left out direction, which later proved to be a mistake.
-- **Gottfried Leibniz, in Germany, in 1686:** Leibniz said Descartes had the wrong measure. The 'living force' of a mover, he argued, is its mass multiplied by its speed twice over, because that is what decides how high a thrown thing can rise.
-- **Émilie du Châtelet, in France, in 1740:** Du Châtelet backed Leibniz with an experiment by the Dutch scientist Willem 's Gravesande. He dropped brass balls into soft clay, and a ball moving twice as fast sank about four times as deep. Her book made the case so clearly that it changed minds across Europe.
+- **Gottfried Leibniz, in Germany, in 1686:** Leibniz said Descartes had the wrong measure. The 'living force' of a mover, he argued, is its mass multiplied by its speed twice over. That is what decides how high a thrown thing can rise.
+- **Émilie du Châtelet, in France, in 1740:** Du Châtelet backed Leibniz with an experiment by the Dutch scientist Willem 's Gravesande. He dropped brass balls into soft clay, and a ball moving twice as fast sank about four times as deep. Her book helped to change minds across Europe.
 - **Physicists since the middle of the 1700s:** Both sides had found something real. Mass multiplied by velocity, counted with direction, is conserved. So is energy, once heat is counted. They are two separate conserved quantities, and the long quarrel was about which one to call 'the amount of motion'.
 ### The row of hanging steel balls: why one ball in means one ball out · *defined*
-**Definition:** In a row of equal hanging steel balls, the only result that keeps both the total momentum and the total kinetic energy the same is for as many balls to swing out as swung in, at the same speed.
+**Definition:** In a row of equal hanging steel balls, as many balls swing out as swung in, at the same speed. Only this keeps both the total momentum and the total kinetic energy the same.
 
 A Newton's cradle is a row of equal steel balls hanging from threads. Lift one ball and let go. It strikes the row and stops. One ball swings out from the far end. Why not two balls at half the speed? Count it. Say one ball arrives with mass 1 and speed 2. Its momentum is 2. Its kinetic energy number, half of 1 times 2 times 2, is also 2. Two balls leaving at speed 1 would have a momentum of 2, which is fine. But their kinetic energy would be only 1. Half the energy would be missing. Steel balls waste very little energy, so that cannot happen. Only one ball at speed 2 keeps both totals.
 - e.g. Lift two balls and let go, and two balls should swing out from the other end.
@@ -195,7 +196,7 @@ Momentum is not the only quantity that nature keeps the same. Energy is conserve
 **Definition:** A neutrino is a very light particle with no electric charge that passes through ordinary matter almost without a trace. It was predicted from conservation laws before it was found.
 
 In the 1920s physicists studied atoms that throw out a fast electron. They added up the energy and momentum before and after. The totals did not match. Some was missing every time. The great physicist Niels Bohr wondered if energy might not be conserved inside atoms. In 1930 Wolfgang Pauli made a different guess. He proposed that a small unseen particle was carrying the missing share away. He worried that nobody would ever detect it. The particle was named the neutrino. In 1956 Clyde Cowan and Frederick Reines detected neutrinos coming from a nuclear reactor. The conservation laws had been right, and they had pointed to something new.
-- e.g. In 1965 a team working deep in the Kolar gold mines in Karnataka was among the first to detect neutrinos made by cosmic rays in the air.
+- e.g. In 1965 a team deep in the Kolar gold mines in Karnataka was among the first to detect neutrinos made by cosmic rays in the air.
 - e.g. Vast numbers of neutrinos from the Sun pass through your thumbnail every second without touching anything.
 ### Light has no mass, and still carries momentum · *defined*
 **Definition:** Light carries momentum even though it has no mass. So 'mass multiplied by velocity' is the right sum for everyday things, and a simplification of a wider rule.
@@ -207,15 +208,15 @@ Here is a case where the simple sum breaks. Light has no mass. Mass multiplied b
 ### Why is anything conserved? Emmy Noether found that each conservation law comes from a sameness in nature · *defined*
 **Definition:** Noether's theorem shows that each conserved quantity matches a symmetry: a way in which the laws of nature stay the same when something is changed.
 
-In about 1915 the German mathematician Emmy Noether proved something that surprised physicists. Every conservation law is tied to a sameness in the laws of nature. Do an experiment here, and then do it again one metre to the left. The laws of physics are the same in both places. Noether showed that this sameness from place to place is the reason momentum is conserved. The laws are also the same today as tomorrow. That sameness through time is the reason energy is conserved. And the laws are the same in every direction you face, which gives the conservation of spin. So conservation is not a separate rule. It follows from the evenness of space and time.
+In about 1915 the German mathematician Emmy Noether proved something that surprised physicists. Every conservation law is tied to a sameness in the laws of nature. Do an experiment here, and then do it again one metre to the left. The laws of physics are the same in both places. Noether showed that this sameness from place to place is the reason momentum is conserved. The laws are also the same today as tomorrow. That sameness through time is the reason energy is conserved. Here 'time' is a word like 'energy'. We use it for the order of events and for how long they last, and nobody can say finally what time is. And the laws are the same in every direction you face, which gives the conservation of spin. So conservation is not a separate rule. It follows from the evenness of space and time.
 - e.g. A carrom shot works the same on a board in Chennai as on a board in Shillong. Noether's theorem ties that plain fact to conservation of momentum.
 - e.g. At the time, the university at Göttingen did not pay women to teach. For some years Noether lectured without pay, with her classes listed under a male colleague's name.
 - **Physicists before Noether:** They treated each conservation law as a separate fact found by experiment. The laws were trusted because they had never failed, and nobody could say why they held.
 - **Emmy Noether and physicists since:** The conservation laws follow from symmetries by strict mathematics. Today physicists often start from a symmetry and work out what must be conserved. Albert Einstein praised her as a mathematical genius.
-### One thing that everyone thought was conserved turned out not to be · *defined*
+### Physicists long thought that left-right sameness was conserved, and one experiment showed it is not · *defined*
 **Definition:** Physicists once held that nature makes no difference between left and right, so that a 'mirror' quantity called parity was conserved. In 1957 an experiment showed that in one kind of atomic change it is not.
 
-Not every believed conservation law has survived. Until 1956 physicists were sure that nature treats left and right alike. If you watched any process in a mirror, the mirror version should be just as possible. This gave a conserved quantity called parity. Two physicists, Tsung-Dao Lee and Chen-Ning Yang, pointed out that nobody had tested this for one kind of atomic change. Chien-Shiung Wu, an expert experimenter in the United States, did the test. She cooled a kind of cobalt to near the lowest possible temperature and watched which way its atoms threw out electrons. They favoured one direction. The mirror version did not happen equally. Parity was not conserved.
+Not every believed conservation law has survived. Until 1956 physicists were sure that nature treats left and right alike. If you watched any process in a mirror, the mirror version should be just as possible. This gave a conserved quantity called parity. Two physicists, Tsung-Dao Lee and Chen-Ning Yang, pointed out that nobody had tested this for one kind of atomic change. Chien-Shiung Wu, an expert experimenter who had come from China to work in the United States, did the test. She cooled a kind of cobalt to near the lowest possible temperature and watched which way its atoms threw out electrons. They favoured one direction. The mirror version did not happen equally. Parity was not conserved.
 - e.g. Lee and Yang were given the Nobel Prize in 1957. Wu, whose experiment proved the point, was not included, and many physicists have called that unjust.
 - e.g. Energy, momentum and charge have been tested just as sharply since, and have passed every time.
 
@@ -223,22 +224,22 @@ Not every believed conservation law has survived. Until 1956 physicists were sur
 - The modern seat belt with one strap across the chest and one across the hips was designed in 1959 and given away freely. *How we know:* Nils Bohlin, an engineer at the Swedish car maker Volvo, designed the three-point belt in 1959. Volvo let every other car maker use the design without payment. Crash records from many countries since then show that it greatly lowers the chance of death in a crash.
 - Cars are built to crumple at the front and back on purpose. *How we know:* In the 1950s the engineer Béla Barényi, working for Mercedes-Benz, showed that a stiff car passes the whole shock to the people inside. A front that folds makes the stop take longer, so the force on the passengers is smaller. Crash tests on every modern car confirm it.
 - A spacecraft can gain speed by swinging past a planet, and the planet loses a tiny amount of momentum in exchange. *How we know:* The two Voyager spacecraft, launched in 1977, picked up speed as they passed Jupiter and Saturn. The total momentum of spacecraft and planet stayed the same. The planet slowed by an amount far too small to measure, because its mass is so much greater.
-- The total electric charge has matched before and after in every particle collision ever recorded. *How we know:* Particle accelerators have recorded enormous numbers of collisions in which particles are made and destroyed. In each one, the charges of everything going in add up to the charges of everything coming out.
+- The total electric charge has matched before and after in every particle collision that has been carefully checked. *How we know:* Particle accelerators have recorded huge numbers of collisions. In these, particles are made and destroyed. In every one that was checked, the charges going in add up to the charges coming out.
 
 ## How we found out
-**Aristotle, Ibn Sina, Jean Buridan, René Descartes, John Wallis, Christopher Wren, Christiaan Huygens, Isaac Newton, Émilie du Châtelet, Emmy Noether, The 300s BCE to about 1915.** For about two thousand years, most scholars followed Aristotle. He taught that a thing moves only while something pushes it, and that motion dies away by its own nature. It fitted daily life, where every cart and ball does stop. Others doubted it. Ibn Sina in Persia and Jean Buridan in Paris argued that a thrown thing carries something given by the thrower. In 1644 René Descartes proposed that the total 'quantity of motion' in the world never changes. But he left out direction, and his rules for collisions gave wrong answers. In 1668 the Royal Society of London asked for the true rules. John Wallis, Christopher Wren and Christiaan Huygens each sent an answer. They found that the total stays the same only when motion one way is counted against motion the other way. Newton built this into his laws in 1687. A long quarrel followed over mass times velocity against mass times velocity twice over. Émilie du Châtelet's book of 1740 showed that the second measure was real too. In about 1915 Emmy Noether explained why either one is conserved at all.  
+**Aristotle, Ibn Sina, Jean Buridan, René Descartes, John Wallis, Christopher Wren, Christiaan Huygens, Isaac Newton, Émilie du Châtelet, Emmy Noether, The 300s BCE to about 1915.** For about two thousand years, many scholars followed Aristotle. He taught that a thing moves only while something pushes it, and that motion dies away by its own nature. It fitted daily life, where every cart and ball does stop. Others doubted it. Ibn Sina in Persia and Jean Buridan in Paris argued that a thrown thing carries something given by the thrower. In 1644 René Descartes proposed that the total 'quantity of motion' in the world never changes. But he left out direction, and his rules for collisions gave wrong answers. In 1668 the Royal Society of London asked for the true rules. Within months, John Wallis, Christopher Wren and Christiaan Huygens each sent an answer. They found that the total stays the same only when motion one way is counted against motion the other way. Newton built this into his laws in 1687. A long quarrel followed over mass times velocity against mass times velocity twice over. Émilie du Châtelet's book of 1740 showed that the second measure was real too. In about 1915 Emmy Noether explained why either one is conserved at all.  
 *What people believed before:* Motion dies away by its own nature, and a thing moves only while it is pushed. It was believable because everything on Earth does slow down. It was wrong because friction, a force from outside, is what takes the motion away and passes it on.
 
 ## Challenging perspectives
 - **A sealed engine with no exhaust can push a spacecraft forward, which would break conservation of momentum.** (The British engineer Roger Shawyer, from about 2001, with his 'EmDrive'; *rejected*)  
   For: Shawyer and later a small NASA team reported a very small push from a closed metal cone filled with microwaves. If true, spacecraft would need no fuel to throw backward.  
-  Against: A push with nothing going backward would break a law that has never failed. In 2021 a team led by Martin Tajmar in Dresden, Germany, repeated the test with great care and found that the push came from the equipment heating up and bending. With that removed, there was no push.
+  Against: A push with nothing going backward would break a law that has never failed. In 2021 a team led by Martin Tajmar in Dresden, Germany, repeated the test with great care. They found that the apparent push came from effects in the equipment, such as heating. With those allowed for, no push was left.
 - **Inside atoms, energy and momentum are conserved only on average and not in each single event.** (Niels Bohr, Hendrik Kramers and John Slater, in 1924; *rejected*)  
   For: The new physics of atoms was full of chance. It seemed reasonable that the conservation laws, too, might hold only when many events were averaged.  
   Against: In 1925 experiments by Walther Bothe and Hans Geiger, and by Arthur Compton and Alfred Simon, followed single collisions between light and electrons. Energy and momentum balanced in each one. Bohr accepted the result.
 - **Every particle always has an exact momentum and an exact position, even when nothing is measuring them.** (Louis de Broglie in 1927 and David Bohm in 1952; *minority*)  
   For: Their theory gives the same predictions as ordinary quantum physics. It keeps the common-sense picture that a particle is always somewhere and going somewhere, guided by a wave.  
-  Against: Most physicists follow Niels Bohr and Werner Heisenberg. They hold that a particle has no exact momentum until something measures it. Here 'measure' means any interaction with a detector or another object, and not a mind looking. No experiment has yet been able to choose between the two views.
+  Against: Many physicists follow Niels Bohr and Werner Heisenberg. They hold that a particle has no exact momentum until something measures it. Here 'measure' means any interaction with a detector or another object, and not a mind looking. No experiment has yet been able to choose between the two views.
 
 ## Roots
 You have watched momentum pass along a row of coins without being lost. Now we ask what it means that motion is handed on and never owned.
@@ -251,12 +252,12 @@ You have watched momentum pass along a row of coins without being lost. Now we a
 - *what is life:* A squid, a frog and a child all move the same way: by sending something backward. No living being moves alone. Each one moves by pushing on water, air or ground, and so each one moves the world a little with every stroke and step.
 - *what is this world:* The total momentum of things that push on each other never changes. Whatever one gains, another loses. So the world keeps one account for everything in it. Emmy Noether showed that this account balances because the laws are the same in every place.
 
-When the last coin slides away, nothing new has been made, and when it stops, nothing has been lost. One amount of motion has changed hands. Follow it back and you reach your finger, then your breakfast, then the Sun. Follow it forward and you reach the table, the floor and the whole Earth. The separate movers are real, and the motion is one thing shared among them. Consciousness is the ground from which every mover and every motion arises, and conservation is one way that the ground shows itself as whole. Many thinkers do not take that last step, and their view is given below.
+When the last coin slides away, nothing new has been made, and when it stops, nothing has been lost. One amount of motion has changed hands. Follow it back and you reach your finger, then your breakfast, then the Sun. Follow it forward and you reach the table, the floor and the whole Earth. The separate movers are real, and the motion is one thing shared among them. Consciousness is the ground from which every mover and every motion arises. Conservation is one way that the ground shows itself as whole. Many thinkers do not take that last step, and their view is given below.
 
 - **The Milindapanha, or 'Questions of King Milinda', a Buddhist text from ancient India:** The monk Nagasena is asked how anything can carry on from one life to the next if nothing crosses over. He answers with a lamp lit from another lamp. The flame carries on, yet the first lamp has not moved into the second. (In the row of coins, the motion carries on and no coin crosses over. Nagasena was speaking of lives and not of coins, so this is a likeness and not a proof.)
-- **The image of Indra's net, from the Avatamsaka Sutra tradition and the Huayan school of Buddhism in China:** The universe is pictured as a net with a jewel at every knot. Each jewel reflects all the others, so that none can be changed without changing what all the rest show. (Conservation of momentum says something exact of the same shape: no body can change its motion unless another body changes by the same amount the other way.)
-- **The Vaisheshika school of ancient India, in its teaching on vega:** Vaisheshika thinkers held that a push gives a body a quality called vega, which keeps the body going and is passed on or used up when the body meets another. (They came close to the idea of momentum as something a body carries and can hand on, many centuries before it was given a number.)
-- Science (settled): The total momentum of things that act only on each other never changes, and this follows from the laws of nature being the same in every place.
+- **The image of Indra's net, from the Avatamsaka Sutra tradition and the Huayan school of Buddhism in China:** The universe is pictured as a net with a jewel at every knot. Each jewel reflects all the others, so that none can be changed without changing what all the rest show. (Conservation of momentum says something exact of the same shape. No body can change its motion unless another body changes by the same amount the other way.)
+- **The Vaisheshika school of ancient India, in its teaching on vega:** Vaisheshika thinkers held that a push gives a body a quality called vega. Vega keeps the body going, and the body passes it on when it meets another. (They came close to the idea of momentum as something a body carries and can hand on, many centuries before it was given a number.)
+- Science (settled): The total momentum of things that act only on each other never changes. This follows from the laws of nature being the same in every place.
 - Science (open): Why the laws of nature have the symmetries they have is not known.
 - Other view, The Vaisheshika school itself, and many physicists today: Vaisheshika thinkers taught that the world is made of many real and separate substances, which truly differ from one another. Many physicists would agree in their own terms. On this view, conservation is exact bookkeeping between separate things, and it does not show that the things are one.
 - Practice, Pushing the Earth (3 min): Stand barefoot on the floor. Walk five steps as slowly as you can. With each step, feel the sole of your back foot press backward against the floor before it lifts. That backward press is what sends you forward. Now stand still. Press your palms flat against a wall and lean in gently. Feel the wall press back on your hands. Take three slow breaths while you feel both pushes at once.
@@ -272,13 +273,13 @@ When the last coin slides away, nothing new has been made, and when it stops, no
 - *big:* Chien-Shiung Wu did the experiment and others got the prize. Who should get the credit for a discovery: the one with the idea, the one who proves it, or both? (hint: Imagine the idea with no test, and then the test with no idea. Which one could stand alone?)
 - *big:* A seat belt works only if you put it on before anything goes wrong. Why is it hard for people to protect themselves from something that has not happened yet? (hint: Notice the reasons people give for not wearing one, and ask which of those reasons physics would accept.)
 - *deep:* If the laws of nature were different on Tuesdays, energy would not be conserved. What would a world be like where the laws changed from day to day? (hint: Pick one thing you rely on, such as a ball falling, and imagine not knowing what it would do tomorrow.)
-- *big:* When something in your life ends, such as a game, a school year or a sound, has it stopped, or has it been passed on in another form? (hint: The rolling ball's momentum went into the Earth. Look for what the ended thing changed around it.)
+- *big:* When something in your life ends, such as a game, a school year or a sound, has it stopped? Or has it been passed on in another form? (hint: The rolling ball's momentum went into the Earth. Look for what the ended thing changed around it.)
 - *deep:* If everything in the universe began from rest, the total momentum would still be zero today. Could the whole universe, with everything rushing about, add up to nothing? (hint: Remember the two trolleys moving in opposite directions, and how their total was found.)
 
 ## Story: The Canoe That Stepped Back
 *A made-up story set in Kuttanad, in the backwaters of Kerala. Devika, Faisal and Annamma chechi are imagined. What is real: a small boat slides backward when a person steps off, a heavy barge moves far less, a pole pushed against the bottom drives a boat forward, and a gliding boat passes its motion to the water as ripples.*
 
-The school boat had gone, and the canal lay flat and green between the paddy fields. Devika, who was nine, sat in Annamma chechi's small canoe with her feet tucked under the plank. Beside her sat Faisal, who was seven. He had come from Kozhikode for the holidays and had never been in a boat narrower than a bus.
+The school boat had gone, and the canal lay flat and green between the paddy fields. Devika, who was nine, sat in Annamma chechi's small canoe with her feet tucked under the plank. Beside her sat Faisal, who was seven. He had come from Kozhikode for the holidays and had never been in a boat smaller than a ferry.
 
 Annamma chechi ferried half the village across this canal every day. She brought the canoe alongside the stone jetty as gently as setting down a cup. 'Out you get,' she said. 'One at a time. Hold the post.'
 
@@ -449,7 +450,7 @@ Faisal looked at the water for a while. 'So who is winning?' he asked. Nobody in
   - Ask: Does a faster tin feel harder to stop than a slower tin of the same mass? (good: Yes, it is harder to stop.; It pushes harder when it goes faster.)
   - Think: If a thing could be both heavy and fast, how hard would it be to stop?
 ### a2 · Soft hands and hard hands: catching a ball (15 min)
-- **safety:** Use only a soft ball, never a cricket ball or a hard ball. Toss gently from about 2 metres.
+- **safety:** Use only a soft ball, such as a tennis ball or a ball of rolled socks, never a cricket ball or a hard ball. Toss gently from about 2 metres.
 - **record:** Draw your two ways of catching, with the hands in different places. Write 'stiff' and 'giving' beside them, and write which felt gentler.
 - **a2s1 (5 min)**  
   *Parent does:* Stand two metres from a partner. Ask your partner to toss the soft ball gently. Catch it five times with your arms and hands stiff and held still, so they do not move as the ball arrives.  
@@ -540,7 +541,7 @@ Faisal looked at the water for a while. 'So who is winning?' he asked. Nobody in
   *Parent does:* Make a ramp and stand the book wall 30 centimetres from the foot of the ramp. Put the clay passenger on the car's roof. Let the car go from the same mark on the ramp, three times, with no crumple zone. Write down where the passenger lands each time.  
   *Parent says:* This is our starting result. A real car has a front that folds in a crash. Why might that help the people inside?  
   *Child mode:* Set up the ramp and the wall. Crash the plain car three times. Write what the passenger does.
-  - Note: Keep the release point exactly the same every day, by marking it with a pencil on the ramp. If the passenger always stays on at the start, make the ramp steeper, so the crash is harder.
+  - Note: If a day is missed, nothing is lost. Keep the car, the wall and the clay together in one box. Keep the release point exactly the same every day, by marking it with a pencil on the ramp. If the passenger always stays on at the start, make the ramp steeper, so the crash is harder.
 - **p1s2 (35 min)**  
   *Parent does:* Build two different crumple zones. For design 1, fold a strip of paper like an accordion, with about six folds, and tape it to the car's front. For design 2, tape a bundle of five drinking straws to the front, pointing forward. Make each one about 3 centimetres long.  
   *Parent says:* Which design do you think will fold more, and which will protect the passenger better? Why?  
@@ -558,9 +559,10 @@ Faisal looked at the water for a while. 'So who is winning?' he asked. Nobody in
 ## Challenges
 ### ch1 · A car that moves without a push: use recoil (35 min)
 - **problem:** Make a toy car or a light cardboard cart travel at least 1 metre across a smooth floor. Use only something that is thrown or pushed out backward after you let go.
+- **safety:** Balloon pieces are a choking hazard, so keep balloons away from children under eight and pick up every piece. Coins and small stones are small parts for children under five. Wipe up any water at once.
 - **your turn:** Design your own way to move the car with nothing but recoil. Draw it, build it and test it three times. Say what you would change to make it go twice as far.
-- **constraints:** The car may not be pushed by hand once it is released.; Use only things found at home. No fire and no mains electricity.; The car must start from rest at a marked line.; Write down every try, and measure each distance.
-- **general:** Tape a balloon to the car with a straw as a nozzle, and let the air out backward.; Throw a heavy bag or small coins backward off the car, one at a time.; Use a stretched rubber band to fling a small weight backward off the car.
+- **constraints:** The car may not be pushed by hand once it is released. Whatever is thrown backward must be thrown by something fixed to the car.; Use only things found at home. No fire and no mains electricity.; The car must start from rest at a marked line.; Write down every try, and measure each distance.
+- **general:** Tape a balloon to the car with a straw as a nozzle, and let the air out backward.; Fix a bent ruler to the car as a flipper, held back by a rubber band. Let it fling a small bag of coins off the back.; Use a stretched rubber band to fling a small weight backward off the car.
 - **creative:** Make a boat of cardboard and foil on a tray of water, with a squeezed plastic bottle squirting water backward.; Build a car with two or three balloons in a row, which are let go one after another.; Fix a card propeller on the car and spin it with a wound rubber band, so that it throws air backward as it turns.
 - **ch1s1 (6 min)**  
   *Parent does:* Mark a start line and a finish line 1 metre away on a smooth floor. Put the car at the start. Without any extra parts, give the car no push and see what happens.  
@@ -569,7 +571,7 @@ Faisal looked at the water for a while. 'So who is winning?' he asked. Nobody in
   - Ask: How might the car move without a push? (good: Send something out of the back, so the car is pushed forward.; Use a balloon or throw something backward.)
   - Note: Accept any guess with a reason. The starting point is to see that something must go backward.
 - **ch1s2 (12 min)**  
-  *Parent does:* Try the usual ways. First, tape a balloon on the car with a straw as a nozzle pointing backward, and let the air out. Second, put a small bag of coins on the car and throw coins out of the back, one at a time. Third, stretch a rubber band so that it flings a small weight backward. Measure how far the car goes each time.  
+  *Parent does:* Try the usual ways. First, tape a balloon on the car with a straw as a nozzle pointing backward, and let the air out. Second, fix a bent ruler flipper to the car, held back by a rubber band. Let it fling a small bag of coins off the back. Third, stretch a rubber band so that it flings a small weight backward. Measure how far the car goes each time.  
   *Parent says:* Which way sends the car farthest? What is being thrown backward in each one?  
   *Child mode:* Try the balloon. Try throwing coins backward. Measure how far the car goes.
   - Ask: Which way gave the longest trip, and what was thrown backward? (good: The balloon, if it went farthest, with air thrown backward. Or the coins, with the coins thrown backward.; Any honest answer, with the measurements.)
@@ -646,7 +648,7 @@ Faisal looked at the water for a while. 'So who is winning?' he asked. Nobody in
    **Answer:** The clay result supports the second view, because the depth grows about four times when the speed doubles. The first view is not wrong about everything. Mass times velocity, with its direction, is conserved too. Both are real quantities.. *Why:* Both measures are real. Momentum is conserved with direction, and energy of movement decides how deep a dent goes. The long quarrel was about which one to call the amount of motion.
 11. (truefalse) On a bus that brakes hard, a standing passenger keeps moving forward until something stops her.  
    **Answer:** True. *Why:* True. She keeps her momentum until a force acts on her, such as a pole or a seat. That is why standing passengers hold on.
-12. (mcq) A garden hose turned on full snakes backward. Which explanation is best?  
+12. (mcq) A garden hose turned on full jerks backward. Which explanation is best?  
    Options: The water goes forward, so the hose is pushed back / The hose pushes against the air behind it / The ground pulls the hose backward  
    **Answer:** The water goes forward, so the hose is pushed back. *Why:* The hose pushes the water forward, and the water pushes the hose back with an equal push. The air and the ground are not needed.
 13. (fill) A car at 20 metres per second needs 20 metres to stop. At 40 metres per second it needs about ____ metres.  
@@ -696,9 +698,9 @@ Faisal looked at the water for a while. 'So who is winning?' he asked. Nobody in
 - **Crumple zones and crash tests** (A road safety or car safety institute, 5 min) id `to find`: To see crash tests in slow motion and watch how the front of a car folds to make the stop longer. *Check:* No address is known for a particular film. A person must find a film of a crash test with a clear explanation of crumple zones, check that it is suitable for children, and preview it.
 
 ## Quiz
-1. (mcq) A cycle and rider of 60 kilograms move at 5 metres per second. What is their momentum?  
-   Options: 65 / 300 kilogram metres per second / 12  
-   **Answer:** 300 kilogram metres per second. *Why:* Momentum is mass times velocity, and 60 × 5 = 300. Adding gives 65 and dividing gives 12, and neither of those is momentum.
+1. (mcq) A cycle and rider of 60 kilograms move at 5 metres per second. What is their momentum, in kilogram metres per second?  
+   Options: 65 / 300 / 12  
+   **Answer:** 300. *Why:* Momentum is mass times velocity, and 60 × 5 = 300. Adding gives 65 and dividing gives 12, and neither of those is momentum.
 2. (mcq) A very heavy lorry is parked. What is its momentum compared with the road?  
    Options: Very large, because it is so heavy / Equal to its weight in newtons / Zero, because it is not moving  
    **Answer:** Zero, because it is not moving. *Why:* Momentum is mass times velocity. A parked lorry has a velocity of zero, so its momentum is zero. Mass alone does not give momentum.
@@ -762,12 +764,12 @@ Faisal looked at the water for a while. 'So who is winning?' he asked. Nobody in
 
 ## Open questions
 - **Why do the laws of nature stay the same from place to place and from one time to the next?** Noether showed that conservation follows from these symmetries. Nobody has shown why the universe has them. They are observed, and they are the starting point of today's theories.
-- **Is the proton conserved for ever, or does it very slowly fall apart?** Some theories that join the forces predict that protons should decay after an enormously long time. Experiments deep underground, including some in the Kolar gold mines in the 1980s and larger ones in Japan since, have never seen one decay.
+- **Is the proton conserved for ever, or does it very slowly fall apart?** Some theories that join the forces say a proton should fall apart after an enormously long time. Experiments deep underground have never seen it happen. Some were in the Kolar gold mines in the 1980s, and larger ones have run in Japan since.
 - **Does a particle have an exact momentum when nothing is measuring it?** Quantum physics predicts the results of every measurement but its different readings disagree about what is there between measurements. So far no experiment separates them.
-- **Can the total momentum and energy of the whole universe be added up at all?** In Einstein's theory of gravity, adding up these totals for an expanding universe is not straightforward, and physicists disagree about whether the question has a clear meaning.
+- **Can the total momentum and energy of the whole universe be added up at all?** In Einstein's theory of gravity, adding up these totals for an expanding universe is not straightforward. Physicists disagree about whether the question has a clear meaning.
 
 ## Questions to ask kids
-- Why do you think big ships switch off their engines far from the dock when they come into a harbour?
+- Why do you think big ships start slowing down far from the dock when they come into a harbour?
 - When you jump, what do you push, and what pushes you?
 - Why do you think cricket pads and goalkeeper gloves are thick and soft?
 - If a boat stops gliding on a pond, where do you think its movement has gone?

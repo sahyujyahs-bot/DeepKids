@@ -1,0 +1,47 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "Push a magnet into a coil twice as fast. The push is bigger, and the current lasts twice as long."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.p",
+   "value": "A generator makes one forward-and-back cycle for each turn. It turns 3,000 times a minute. How many cycles each second?"
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "Edison's direct current was simple and fitted the motors of his day. Today engineers find that for very long lines, direct current at very high voltage wastes less energy, and India has built some such lines."
+  },
+  {
+   "op": "set",
+   "path": "buy.4.why",
+   "value": "It makes the coil in the coil activity. A tube 3 centimetres wide needs about 10 metres for each 100 turns. A reel costs 100 to 200 rupees."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "The coil and the magnet never touch. So what carries the effect across the gap? Faraday pictured lines of force filling the space round a magnet, like the lines that iron filings show on paper. He said these lines were real, and that a current came when a wire cut across them. Physicists now call this a magnetic field. The words 'space' and 'matter' are like the word 'energy'. We use them for where things are and what things are made of. Nobody can say finally what either one is. Physicists agree on how to calculate with a field. They do not fully agree on what it is. Is the field a real thing that fills space? Or is it a tool for working out what charges do to each other?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Twenty turns of thread unwind in a fraction of a second, so any glow is a brief flash. Watch the LED and not the motor. On many small motors a fast pull makes a short flash. A red LED needs a certain push before it glows, so a weak or slow pull may do nothing. Backup if no arm lights the LED: join two small motors together with their wires, and spin the shaft of one with the thread. Watch the shaft of the other for a small twitch. Or turn the wheel of a toy car that has a small gearbox in it, by hand and as fast as you can. Its gears make the motor spin much faster than your hand. Or use a shake torch or a hand-crank torch from a shop. Some of these keep a small store inside, so the lamp can glow for a while after you stop. Join a second LED the opposite way round across the same two wires, so that one of the two lights whichever way you spin."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "If a day is missed, nothing is lost. Tape and books hold the work for as long as it waits. Do the next stage whenever you are ready, and keep the parts together in one box. Keep the tape layers even so the spindle is round and does not wobble. Measure the finished spindle with a ruler and write the number down."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "You may see only a quick flicker, up or down, in a digital meter. A fast push gives a bigger flicker than a slow push. A digital meter updates only two or three times a second. So push and pull the magnet in and out several times, and watch for the flicker. A needle meter shows it better. If you see nothing at all, use a stronger magnet or add more turns, or use the backup of the motor and LED."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

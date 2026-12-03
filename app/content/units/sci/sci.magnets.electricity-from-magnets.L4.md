@@ -3,7 +3,7 @@
 
 **Summary.** Press a bicycle dynamo against the turning tyre and the lamp lights, with no cell anywhere. So where does the electricity come from? In this lesson you spin a small toy motor by hand and watch a tiny lamp called an LED. You find that a magnet makes an electric current in a coil of wire only while one of them is moving. Then you follow that one idea to the power stations of India, where steam, falling water and wind do the turning.
 
-**Intro.** *A torch cell can light a small bulb. A fridge magnet can hold up a drawing. Could the magnet light the bulb? What would you have to do to it?* A magnet lying beside a wire lights nothing, however long you wait. But about two hundred years ago, people found that a magnet does something new when it moves near a coil of wire. While it moves, an electric current runs in the wire. Almost all the electricity in your home is made this way. Today you will make a little of it with your own hand, and find out what the magnet does and what it does not do.
+**Intro.** *A torch cell can light a small bulb. A fridge magnet can hold up a drawing. Could the magnet light the bulb? What would you have to do to it?* A magnet lying beside a wire lights nothing, however long you wait. But about two hundred years ago, people found that a magnet does something new when it moves near a coil of wire. While it moves, an electric current runs in the wire. Most of the electricity in your home is made this way. Today you will make a little of it with your own hand, and find out what the magnet does and what it does not do.
 
 ## Learning outcomes
 0. I can say what happens in a coil of wire when a magnet moves near it, and what happens when the magnet stays still.
@@ -11,7 +11,7 @@
 2. I can explain why the current changes direction when the movement changes direction.
 3. I can explain how a bicycle dynamo lights a lamp, and why the wheel is harder to turn while the lamp is on.
 4. I can say why a generator does not make energy, and where the energy in my home's electricity comes from.
-5. I can describe how steam, falling water and wind each turn a generator in India, and name one way of making electricity that uses no moving magnet.
+5. I can describe how steam, falling water and wind turn generators in India. I can name one way of making electricity with no moving magnet.
 6. I can tell what Michael Faraday and Joseph Henry each found, and say one question about magnets and electricity that nobody has answered.
 
 ## Terms
@@ -85,15 +85,15 @@ Push the magnet into the coil and then hold it there. The meter's needle jumps, 
 Hold the coil still and push the magnet in. The needle jumps. Now hold the magnet still and slide the coil over it at the same speed. The needle jumps in just the same way. The current does not tell you which of the two moved. It only tells you that one moved compared with the other. Some machines spin the magnet inside a still coil. Others spin the coil between still magnets. Both make the same kind of current. So the question 'which one is really moving?' has no answer that the meter can give.
 - e.g. In a bicycle bottle dynamo, the magnet spins and the coil stays still.
 - e.g. In many small toy motors, the coils spin and the magnets are fixed to the case.
-- e.g. In the large generators of a power station, a spinning magnet turns inside still coils, so the heavy wires that carry the current away need not move.
+- e.g. In the large generators of a power station, a spinning magnet turns inside still coils. So the heavy wires that carry the current away need not move.
 - **Michael Faraday, in London in 1831:** Faraday tried both ways and got a current each time. He described what the wire does as 'cutting' the lines of magnetic force, whichever of the two is moved.
-- **Albert Einstein, in his 1905 paper on moving bodies:** Einstein opened his paper with this very puzzle. The physics of his day told two different stories, one for a moving magnet and one for a moving coil, yet the current was the same. He argued that only the motion of one compared with the other is real. That thought led him to his theory of relativity.
+- **Albert Einstein, in his 1905 paper on moving bodies:** Einstein opened his paper with this very puzzle. The physics of his day told two different stories, one for a moving magnet and one for a moving coil, yet the current was the same. He argued that what matters here is only the motion of one compared with the other. That thought helped lead him to his theory of relativity.
 - **The Jain teaching of anekantavada, or many-sidedness:** Jain thinkers taught that one event can be truly described from more than one standpoint, and each description is partly right. 'The magnet moved' and 'the coil moved' are two such descriptions of one event. This is a likeness, and the Jain teachers were not writing about magnets.
 ### Faster movement, more turns of wire and a stronger magnet each give a bigger electrical push · *defined*
 **Definition:** Voltage is the push that drives charge round a circuit, measured in volts. The induced voltage grows with the speed of the change, the number of turns in the coil and the strength of the magnet.
 
 The push that drives a current is called voltage. It is measured in volts. A torch cell gives 1.5 volts. Three things make the voltage from a moving magnet bigger. Move the magnet twice as fast, and the voltage is about twice as big. Wind twice as many turns of wire, and the voltage is about twice as big again, because each turn adds its own small push. Use a stronger magnet, and the voltage grows too. This is why a generator has coils with hundreds or thousands of turns. It is also why a dynamo lamp is dim when you cycle slowly and bright when you cycle fast.
-- e.g. A coil of 100 turns that gives a tenth of a volt would give about two-tenths of a volt with 200 turns, moved in the same way.
+- e.g. A coil of 100 turns might give a tenth of a volt. With 200 turns and the same movement, it gives about two-tenths.
 - e.g. A red LED needs nearly 2 volts before it lights, so a toy motor must be spun quickly to light one.
 - e.g. A dynamo lamp flickers and fades as a cycle slows down at a speed breaker.
 ### Push the magnet in and the current goes one way. Pull it out and the current goes the other way · *defined*
@@ -107,8 +107,8 @@ Push the north pole of a magnet into a coil, and the meter's needle swings to on
 **Definition:** A dynamo or generator is a machine that turns movement into electric current by moving magnets and coils past each other.
 
 A bottle dynamo is the small bottle-shaped part that presses on a bicycle tyre. At its top is a little ribbed wheel. The tyre turns this wheel very fast. The wheel is joined to a round magnet inside the case. Around the magnet sits a coil of thin copper wire that does not move. As the magnet spins, its north and south poles sweep past the coil again and again. Each pass changes the magnetism through the coil, so a current runs out along the wire to the lamp. The current is an alternating one, because the poles keep taking turns. People call this part a dynamo, though engineers keep that word for machines that give direct current.
-- e.g. A cycle wheel that turns twice a second turns the small dynamo wheel dozens of times a second, because the dynamo wheel is so much smaller than the tyre.
-- e.g. Many newer cycles have a hub dynamo, where the magnets sit inside the centre of the front wheel and go round the coil as the wheel turns.
+- e.g. A cycle wheel that turns twice a second spins the small dynamo wheel about seventy times a second. The dynamo wheel is so much smaller than the tyre.
+- e.g. Many newer cycles have a hub dynamo. Its magnets sit in the centre of the front wheel and go round the coil as the wheel turns.
 - e.g. A hand-crank torch works the same way: your hand turns gears, and the gears spin a small generator.
 ### The current pushes back against the movement that makes it: Lenz's law · *defined*
 **Definition:** Lenz's law says that an induced current always flows in the direction that opposes the change that caused it.
@@ -118,11 +118,11 @@ A current in a coil makes the coil into a magnet. That includes a current the mo
 - e.g. A cycle is a little harder to pedal when the dynamo is lighting the lamp than when the lamp is taken out.
 - e.g. A hand-crank generator turns easily with nothing joined to it. Join a lamp to it and the handle gets stiffer.
 ### The push-back has to happen, because energy cannot come from nothing · *defined*
-**Definition:** Lenz's law is how induction keeps to the rule that energy is never made from nothing: the electrical energy that comes out equals the work put in against the push-back.
+**Definition:** Lenz's law makes sure that induction never makes energy from nothing. The electrical energy that comes out equals the work you put in against the push-back.
 
-Imagine the rule went the other way. You nudge a magnet towards a coil. The current it makes attracts the magnet instead of repelling it. So the magnet speeds up. That makes more current, which attracts it harder, and so on. One small nudge would give a current that grows for ever, and energy would appear from nowhere. This has never been seen. Energy is the ability to make things move, light up or heat up, and it only passes from one thing to another. So the current must resist. The work your hand does against that push-back is exactly the energy that comes out as electricity.
+Imagine the rule went the other way. You nudge a magnet towards a coil. The current it makes attracts the magnet instead of repelling it. So the magnet speeds up. That makes more current, which attracts it harder still. Each round makes the next one bigger. One small nudge would give a current that grows for ever, and energy would appear from nowhere. This has never been seen. Energy is the ability to make things move, light up or heat up, and it only passes from one thing to another. So the current must resist. The work your hand does against that push-back is exactly the energy that comes out as electricity.
 - e.g. The brighter the lamp on a hand-crank generator, the harder the crank is to turn.
-- e.g. A dynamo that lit a lamp and cost the cyclist no effort would be a machine that makes energy from nothing, and no such machine has ever worked.
+- e.g. A dynamo that lit a lamp and cost the cyclist no effort would make energy from nothing. No such machine has ever worked.
 ### A generator does not make energy. It changes the energy of movement into electrical energy · *idea*
 **Definition:** A generator is an energy changer: energy of movement goes in, and nearly the same amount comes out as electrical energy, with the rest as heat.
 
@@ -132,12 +132,12 @@ We say that a power station generates electricity. The word can mislead. Nothing
 - **Electrical engineers:** Engineers treat a generator as a converter. They measure the turning power going in and the electrical power coming out, and the two always match once the heat is counted.
 - **Richard Feynman, in his Lectures on Physics in the 1960s:** Feynman told his students that physics has no knowledge of what energy is. It has a number that is always the same when you add up all its forms. The counting works perfectly, and the thing counted stays unexplained.
 ### A motor and a generator are the same machine run in opposite directions · *defined*
-**Definition:** A machine of magnets and coils works as a motor when current is fed in and movement comes out, and as a generator when movement is fed in and current comes out.
+**Definition:** A machine of magnets and coils is a motor when current goes in and movement comes out. It is a generator when movement goes in and current comes out.
 
 A motor has magnets and coils. Feed a current into the coils and the shaft turns. A generator has magnets and coils too. Turn the shaft and a current comes out of the coils. They are built in the same way. So a small toy motor works as a generator when you spin its shaft by hand. Engineers use this in vehicles. When the driver of an electric scooter or a metro train slows down, the motors are switched to work as generators. The wheels turn them, and they send current back to the battery or the overhead wire. The push-back of Lenz's law is what slows the vehicle.
 - e.g. Join the wires of two small toy motors together. Spin the shaft of one, and the shaft of the other should turn.
-- e.g. The Delhi Metro's trains send electricity back into the line when they brake, which saves a large part of the energy they use.
-- e.g. A ceiling fan that is switched off and still spinning is, for a few moments, turning its own motor like a generator.
+- e.g. The Delhi Metro's trains send electricity back into the line when they brake, which saves some of the energy they use.
+- e.g. Take the cells out of a toy car and push it along the floor. Its turning wheels spin the motor, which then makes a very small current.
 ### A turbine is a wheel with blades that steam, water or wind pushes round · *defined*
 **Definition:** A turbine is a wheel with blades, turned by a moving gas or liquid. In a power station the turbine turns the generator.
 
@@ -158,7 +158,7 @@ About seven of every ten units of India's electricity come from coal. In a coal 
 ### Falling water and wind turn the same kind of generator · *defined*
 **Definition:** A hydroelectric station uses falling water to turn its turbines, and a wind turbine uses moving air.
 
-A turbine does not need steam. At a hydroelectric station, water from a river or a dam falls through large pipes and strikes the turbine blades. India's first small station of this kind began working near Darjeeling in 1897. In about 1902 a larger one opened at Shivanasamudra, on the Kaveri river in Karnataka. Its electricity went along a very long line to the Kolar gold mines. A wind turbine has long blades that the wind pushes round. A shaft from the blades turns a generator in the box at the top of the tower. Thousands of them stand in the windy pass at Muppandal, near Kanyakumari in Tamil Nadu.
+A turbine does not need steam. At a hydroelectric station, water from a river or a dam falls through large pipes and strikes the turbine blades. India's first small station of this kind began working near Darjeeling in 1897. In about 1902 a larger one opened at Shivanasamudra, on the Kaveri river in Karnataka. Its electricity went along a very long line to the Kolar gold mines. A wind turbine has long blades that the wind pushes round. A shaft from the blades turns a generator in the box at the top of the tower. Many hundreds of them stand in the windy pass at Muppandal, near Kanyakumari in Tamil Nadu.
 - e.g. The Idukki dam in Kerala holds water high in the hills, and the water falls through tunnels to turbines far below.
 - e.g. Bengaluru had electric street lamps by about 1905, fed from Shivanasamudra, which was early among the cities of Asia.
 - e.g. A wind turbine's blades turn slowly, so gears or many magnets are used to get enough change in magnetism each second.
@@ -172,14 +172,14 @@ It would be wrong to say that all electricity comes from magnets. A solar panel 
 - e.g. Large solar parks at Bhadla in Rajasthan and Pavagada in Karnataka cover many square kilometres with panels.
 - e.g. An electric eel makes strong electric pulses with special cells in their body, using chemistry and no magnets.
 ### Mains current goes forward and back 50 times each second, because generators turn · *defined*
-**Definition:** Mains electricity in India is an alternating current that completes 50 forward-and-back cycles each second, at about 230 volts.
+**Definition:** Mains electricity in India is an alternating current that completes 50 forward-and-back cycles each second, at 230 volts, give or take a few.
 
-A magnet spinning inside a coil sends the current one way as a north pole passes and the other way as a south pole passes. So a turning generator gives an alternating current. In India the generators of the grid are kept in step with each other, and the current in house wiring goes forward and back 50 times each second. Its voltage is about 230 volts. That is more than 150 times the voltage of a torch cell, and it can kill. Nothing in this lesson is ever joined to a wall socket. Every test here uses only a magnet, a coil, a small motor and an LED.
+A magnet spinning inside a coil sends the current one way as a north pole passes and the other way as a south pole passes. So a turning generator gives an alternating current. In India the generators of the grid are kept in step with each other. The current in house wiring goes forward and back 50 times each second. Its voltage is 230 volts, give or take a few. That is more than 150 times the voltage of a torch cell, and it can kill. Nothing in this lesson is ever joined to a wall socket. Every test here uses only a magnet, a coil, a small motor and an LED.
 - e.g. A cell gives a direct current, so toys and torches that run on cells have a plus end and a minus end. A wall socket has no fixed plus and minus.
 - e.g. The number of cycles each second is called the frequency, measured in hertz. India, Europe and most of Asia use 50 hertz. North America uses 60.
-- e.g. If the country's generators are loaded too heavily, they slow down a little and the frequency of the whole grid drops slightly, and engineers watch this number all day.
+- e.g. If the country's generators are loaded too heavily, they slow down a little. The frequency of the whole grid then drops slightly, and engineers watch this number all day.
 ### A changing current in one coil makes a current in a second coil that it never touches · *defined*
-**Definition:** A transformer is two coils that share changing magnetism, so that an alternating current in one induces a current in the other at a higher or lower voltage.
+**Definition:** A transformer is two coils that share changing magnetism. An alternating current in one coil induces a current in the other, at a higher or lower voltage.
 
 A coil with a current in it is a magnet. If the current keeps changing, the coil's magnetism keeps changing. Put a second coil nearby, and that changing magnetism induces a current in the second coil. No magnet moves, and the two coils never touch. This is how Faraday first saw induction in 1831. If the second coil has fewer turns than the first, the voltage that comes out is lower. If the second coil has more turns, the voltage is higher. Two such coils make a transformer. It works only with a current that changes, which is one reason the mains is an alternating current.
 - e.g. The grey box on an electricity pole in the street is a transformer. It lowers the high voltage of the long-distance lines before the current enters homes.
@@ -188,28 +188,28 @@ A coil with a current in it is a magnet. If the current keeps changing, the coil
 ### Is the magnetic field a real thing in space, or a way of doing the sums? · *idea*
 **Definition:** A magnetic field is what physicists call the condition of the space around a magnet, where a compass or a moving charge feels a force.
 
-The coil and the magnet never touch. So what carries the effect across the gap? Faraday pictured lines of force filling the space round a magnet, like the lines that iron filings show on paper. He said these lines were real, and that a current came when a wire cut across them. Physicists now call this a magnetic field. They agree on how to calculate with it. They do not fully agree on what it is. Is the field a real thing that fills space? Or is it a tool for working out what charges do to each other?
+The coil and the magnet never touch. So what carries the effect across the gap? Faraday pictured lines of force filling the space round a magnet, like the lines that iron filings show on paper. He said these lines were real, and that a current came when a wire cut across them. Physicists now call this a magnetic field. The words 'space' and 'matter' are like the word 'energy'. We use them for where things are and what things are made of. Nobody can say finally what either one is. Physicists agree on how to calculate with a field. They do not fully agree on what it is. Is the field a real thing that fills space? Or is it a tool for working out what charges do to each other?
 - e.g. Iron filings sprinkled on paper over a magnet arrange themselves in curved lines from pole to pole.
-- e.g. A radio signal goes on travelling through empty space long after the aerial that sent it is switched off, which suggests that a field can exist apart from its source.
+- e.g. A radio signal goes on travelling through empty space long after the aerial that sent it is switched off. That suggests a field can exist apart from its source.
 - **Michael Faraday, from the 1830s to the 1850s:** Faraday had almost no training in mathematics and thought in pictures. He held that the lines of force are physical things in space, and that the space between a magnet and a coil is busy, not empty.
 - **André-Marie Ampère in France and Wilhelm Weber in Germany, in the 1820s to 1840s:** These mathematicians wrote exact formulas in which charges and currents act on each other directly across a distance. Their sums gave correct answers without any lines in space, so they saw no need for them.
 - **James Clerk Maxwell, in the 1860s:** Maxwell turned Faraday's pictures into equations. The equations said that fields can travel as waves, carrying energy. After such waves were found, most physicists took fields to be real.
-- **Many physicists today, who work with quantum field theory:** In today's best theory, fields are the basic things of the world, and particles such as electrons are small ripples in them. What a field is made of, if anything, the theory does not say.
+- **Physicists who work with quantum field theory:** In today's best theory, fields are the basic things of the world, and particles such as electrons are small ripples in them. What a field is made of, if anything, the theory does not say.
 ### Changing magnetism makes electric force, and changing electric force makes magnetism: together they travel as light · *defined*
 **Definition:** An electromagnetic wave is a pattern of changing electric and magnetic fields that keep making each other and travel through space at the speed of light.
 
-Faraday showed that changing magnetism pushes electric charge. In the 1860s James Clerk Maxwell, a Scottish physicist, added the other half. A changing electric push makes magnetism, even in empty space. Put the two together. A changing magnetic field makes a changing electric field, which makes a changing magnetic field, and so on. The pair moves through space as a wave. Maxwell worked out the wave's speed from measurements on coils and charged plates. It came out equal to the speed of light. So light is this kind of wave, and so are radio waves. Induction is half of what light is made of.
+Faraday showed that changing magnetism pushes electric charge. In the 1860s James Clerk Maxwell, a Scottish physicist, added the other half. A changing electric push makes magnetism, even in empty space. Put the two together. A changing magnetic field makes a changing electric field, which makes a changing magnetic field again, round after round. The pair moves through space as a wave. Maxwell worked out the wave's speed from measurements on coils and charged plates. It came out equal to the speed of light. So light is this kind of wave, and so are radio waves. Induction is half of what light is made of.
 - e.g. In about 1887 Heinrich Hertz in Germany made and caught such waves with sparks and wire loops, as Maxwell's sums had said should be possible.
-- e.g. In Kolkata in the 1890s, Jagadish Chandra Bose built equipment that sent and received very short radio waves, and used them to ring a bell across a room.
+- e.g. In Kolkata in the 1890s, Jagadish Chandra Bose built equipment that sent and received very short radio waves. He used them to ring a bell across a room.
 - e.g. A phone receives calls because radio waves induce tiny currents in its aerial.
 ### The Earth is a magnet too, so things that move across it get tiny currents · *defined*
 **Definition:** Anything that conducts electricity and moves through the Earth's magnetic field, or sits still while that field changes, has a small voltage induced in it.
 
 The Earth has a weak magnetic field of its own, which is why a compass needle points north. So a conductor that moves across the Earth is like a wire moving past a magnet. In 1832 Faraday hung wires from Waterloo Bridge in London. He hoped to detect a current made by the river Thames as its salty water flowed through the Earth's field. His meter was not sensitive enough. Later scientists did measure such voltages in sea channels. The effect also works the other way. When a burst of particles from the Sun shakes the Earth's field, currents are induced in long power lines.
-- e.g. In March 1989 a storm from the Sun disturbed the Earth's magnetic field, and the induced currents shut down the power grid of Quebec in Canada for some hours.
+- e.g. In March 1989 a storm from the Sun disturbed the Earth's magnetic field. The induced currents shut down the power grid of Quebec in Canada for some hours.
 - e.g. Voltages across long undersea cables rise and fall with the tides, as sea water moves through the Earth's field.
 - **Physicists who study the oceans:** The voltages that moving sea water induces are small but measurable, and they are used to estimate how much water an ocean current carries.
-- **The biologist Adrianus Kalmijn, from the 1970s:** Sharks and rays sense very weak electric fields through jelly-filled pores on their snouts. Kalmijn proposed that as a shark swims through the Earth's field, the shark may sense the voltage their own movement induces, and use it to find direction. Biologists are still testing this idea.
+- **The biologist Adrianus Kalmijn, from the 1970s:** Sharks and rays sense very weak electric fields through jelly-filled pores on their snouts. Kalmijn proposed that as a shark swims through the Earth's field, the shark may sense the voltage their own movement induces. The shark may use it to find direction. Biologists are still testing this idea.
 ### Why does changing magnetism push electric charge at all? Nobody knows the final reason · *idea*
 **Definition:** Induction is described exactly by a law of nature. Why nature has this law, and what electric charge finally is, are not known.
 
@@ -221,11 +221,11 @@ Physicists can say exactly how much voltage a changing magnetic field will give.
 
 ## Mostly agreed
 - An electric guitar turns the movement of its steel strings into current by induction. *How we know:* Under the strings sit small magnets wrapped in coils of very thin wire. A plucked string shakes inside the magnet's field and changes the magnetism through the coil. The coil gives a tiny alternating current with the same pattern as the string's shaking, and an amplifier makes that current loud.
-- A contactless metro card has no cell inside. The gate powers the card by induction. *How we know:* The card holds a flat coil and a small chip. The reader at the gate has a coil carrying a fast-changing current. When the card comes close, the changing magnetism induces enough current in the card's coil to run the chip for a moment, and the chip answers by radio.
+- A contactless metro card has no cell inside. The gate powers the card by induction. *How we know:* The card holds a flat coil and a small chip. The reader at the gate has a coil carrying a fast-changing current. When the card comes close, the changing magnetism induces enough current in the card's coil to run the chip for a moment. The chip answers by radio.
 - A metal detector finds a hidden coin by inducing currents in the coin. *How we know:* The detector's coil sends out changing magnetism. Any piece of metal nearby gets small swirling currents induced in it. Those currents make magnetism of their own, and a second coil in the detector picks that up. Security gates at airports and metro stations work the same way.
 
 ## How we found out
-**Hans Christian Oersted, Jane Marcet, Michael Faraday, Joseph Henry, Heinrich Lenz, 1820 to 1834.** In 1820 Hans Christian Oersted in Denmark found that a steady electric current acts like a magnet. So people expected the reverse: put a strong, steady magnet by a wire and a steady current should appear. It seemed only fair. For about ten years they tried, and saw nothing. Michael Faraday was the son of a blacksmith and had left school early to work for a bookbinder. He learned science from the books he bound, among them Jane Marcet's 'Conversations on Chemistry', which she wrote for readers with no training. In August 1831, in London, he wound two coils on one iron ring. When he joined a battery to the first coil, a needle near the second coil twitched and then settled. It twitched again when he broke the circuit. Faraday saw what the others had missed. The effect came only during a change. Within weeks he made a current by moving a magnet in and out of a coil. Joseph Henry, a teacher in Albany in the United States, found the same effect at about the same time, working in the hours left over from his classes. He published after Faraday did.  
+**Hans Christian Oersted, Jane Marcet, Michael Faraday, Joseph Henry, Heinrich Lenz, 1820 to 1834.** In 1820 Hans Christian Oersted in Denmark found that a steady electric current acts like a magnet. So people expected the reverse: put a strong, steady magnet by a wire and a steady current should appear. It seemed only fair. For about ten years they tried, and saw nothing. Michael Faraday was the son of a blacksmith and had left school early to work for a bookbinder. He learned science from the books he bound, among them Jane Marcet's 'Conversations on Chemistry', which she wrote for readers with no training. In August 1831, in London, he wound two coils on one iron ring. When he joined a battery to the first coil, a needle near the second coil twitched and then settled. It twitched again when he broke the circuit. Faraday saw what the others had missed. The effect came only during a change. Within about two months he made a current by moving a magnet in and out of a coil. Joseph Henry, a teacher in Albany in the United States, found the same effect at about the same time. He worked in the hours left over from his classes. He published after Faraday did.  
 *What people believed before:* A strong magnet resting near a wire should give a steady current, just as a steady current gives steady magnetism. It was believable because nature often works both ways round. It was wrong because only changing magnetism pushes charge.
 
 ## Challenging perspectives
@@ -233,7 +233,7 @@ Physicists can say exactly how much voltage a changing magnetic field will give.
   For: Dirac showed that if even one such single pole exists, it would explain why electric charge always comes in whole steps of the same size. Several theories of the early universe say single poles should have been made.  
   Against: Every magnet ever cut in two gives two smaller magnets, each with both poles. Careful searches have found no single pole. One signal recorded by Blas Cabrera in 1982 was never repeated.
 - **Direct current is the better way to send electricity over long distances.** (Thomas Edison in the 1880s, against Nikola Tesla and George Westinghouse, who backed alternating current; *debated*)  
-  For: Edison's direct current was simpler and suited the motors of his time. Today engineers find that for very long lines, direct current at very high voltage wastes less energy, and India has built some such lines.  
+  For: Edison's direct current was simple and fitted the motors of his day. Today engineers find that for very long lines, direct current at very high voltage wastes less energy. India has built some such lines.  
   Against: Only alternating current works with transformers, which raise the voltage for the journey and lower it again for homes. That made alternating current far cheaper to send in the 1890s, and it became the standard across the world.
 - **Joseph Henry, and not Michael Faraday, was the first to see a magnet make a current.** (Some historians of American science; *debated*)  
   For: Henry, a teacher in Albany in the United States, was building the strongest electromagnets of his day. His own account says he saw induction in about 1830. He was slow to publish because of his teaching work.  
@@ -242,22 +242,22 @@ Physicists can say exactly how much voltage a changing magnetic field will give.
 ## Roots
 You have seen that a magnet makes a current only while something moves. Now we ask what that tells us about where things come from, and about ourselves.
 
-**Deep truth.** In the Spun Motor Test, the LED should light only while the shaft is turning. The magnet inside the motor is just as strong when the shaft is still. So the magnet does not hold the electricity. The light comes from your pulling hand, and the magnet and coil only pass your movement on as current. The electricity in your home is also something's movement being passed on.  
+**Deep truth.** In the Spun Motor Test, the LED should light only while the shaft is turning. The magnet inside the motor is just as strong when the shaft is still. So the magnet does not hold the electricity. The light comes from your pulling hand, and the magnet and coil only pass your movement on as current. In the same way, the electricity in your home is the movement of a turbine, passed on through wires.  
 *Habit it breaks:* We say a power station 'makes' electricity and a socket 'has' electricity, as if electricity were a material kept in a place. That way of speaking hides where the light comes from. The test shows a current that exists only while a movement is being handed on.  
 *Evidence:* The same motor, with the same magnet inside, should give no light when still, some light when spun and brighter light when spun faster. When the pull on the thread ends, the light ends with it.
 
 - *who am i:* The light of a dynamo lamp is the rider's own movement in another form, and the rider's movement was food and sunlight before that. When you light an LED by hand, you can follow the light back through your arm and your last meal to the Sun. You are one link in that chain, with the chain running through you.
 - *what is life:* A living body keeps passing energy on, from food to muscle to movement and heat. A body that stopped passing energy on would stop living. The dynamo shows the same thing in a small way: the lamp is alight only while the passing-on continues.
-- *what is this world:* A coil answers only to a change, and it cannot tell if the magnet moved or the coil did. What matters is what happens between the two. Much of the world may be like this: made less of separate things that own their powers, and more of what happens between them.
+- *what is this world:* A coil answers only to a change, and it cannot tell if the magnet moved or the coil did. What matters is what happens between the two. Much of the world may be like this: not separate things that each own their powers, but the happenings between them.
 
-A still magnet beside a still coil gives nothing, however long they wait. The current belongs to neither. It appears between them, and only while one moves compared with the other. Follow any lamp back and you find the same handing-on: wire to generator, generator to steam or river, river to rain, rain to Sun. Consciousness is the ground from which all of these arise, and the magnet, the coil and the hand that moves them are that one ground acting on itself. Many scientists do not take this last step, and their view is given below.
+A still magnet beside a still coil gives nothing, however long they wait. The current belongs to neither. It appears between them, and only while one moves compared with the other. Follow any lamp back and you find the same handing-on: wire to generator, generator to steam or river, river to rain, rain to Sun. Consciousness is the ground from which all of these arise. The magnet, the coil and the hand that moves them are that one ground acting on itself. Many scientists do not take this last step, and their view is given below.
 
 - **The Buddha's teaching of dependent arising, found in the early Pali discourses:** The Buddha taught that things arise depending on other things. When this is present, that comes to be. When this stops, that stops. Nothing stands by its own power alone. (The current in the coil is a small, exact case. It is there while the magnet moves and gone when the movement stops. The Buddha was speaking of all experience and not of electricity, so this is a likeness and not a proof.)
 - **The Jain teaching of anekantavada, the many-sidedness of what is real:** Jain teachers held that any real thing can be truly described from many standpoints, and that a single description is never the whole of it. (The meter gives the same reading if the magnet moves or the coil moves. Both accounts are correct, and neither is the only correct one. Physics reached this view of motion in 1905.)
-- **Heraclitus of Ephesus, a Greek thinker of about 500 BCE, known from sayings quoted by later writers:** Heraclitus is remembered for teaching that everything flows, and that the world is more like a river or a fire than like a pile of fixed things. (An electric current is nothing kept in a store. A current exists only as a flow, and only while a change feeds it.)
+- **Heraclitus of Ephesus, a Greek thinker of about 500 BCE, known from sayings quoted by later writers:** Heraclitus is remembered for teaching that everything flows. He saw the world as more like a river or a fire than like a pile of fixed things. (An electric current is nothing kept in a store. A current exists only as a flow, and only while a change feeds it.)
 - Science (settled): A current is induced only by changing magnetism, and only the motion of magnet and coil compared with each other matters.
 - Science (open): Fields may be the basic things of the world, with particles as ripples in them. What a field itself is remains unanswered.
-- Other view, Physicalists, including most working physicists: They hold that fields, charges and energy are all there is to this story, and that the laws of physics describe them fully. On this view the handing-on of energy needs no ground beneath it, and words like consciousness belong to the study of brains and not to the study of coils.
+- Other view, Physicalists, including many working physicists: They hold that fields, charges and energy are all there is to this story, and that the laws of physics describe them fully. On this view the handing-on of energy needs no ground beneath it. Words like consciousness belong to the study of brains and not to the study of coils.
 - Practice, The still finger (3 min): Sit comfortably. Rest one fingertip on the back of your other hand, as lightly as you can. Keep it perfectly still. Breathe slowly and count ten breaths. Notice what happens to the feeling of the touch. Now slide the fingertip a little. Notice the feeling again. Then sit quietly for a few more breaths.
 - Ask: Your skin, like the coil, answers most strongly to change. What might that say about how any being comes to know the world?
 - Ask: If the light in your room is a river falling or coal burning far away, where does 'your' electricity begin?
@@ -354,8 +354,8 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
 ### e1 · The Spun Motor Test: when does an LED light? (35 min)
 - **question:** A small toy motor has a magnet and a coil inside, and no cell. When does a tiny lamp called an LED, joined to its two wires, light?
 - **predict:** Before you spin anything, guess. Will the LED light with the shaft still, turned slowly, pulled fast, pulled the other way, or with the LED turned round? Say why you think so.
-- **fair test:** Use the same motor, the same LED and the same thread every time. Change only one thing between arms: how the shaft moves, or which way round the LED sits. Try each arm three times, because one try can be a fluke. For the fast arms, pull the thread over the same distance each time, about the width of your outstretched arms.
-- **safety:** This test uses no cell and no wall socket. Never join the motor or the LED to a wall socket. Keep the LED, the clips and the motor away from children under five. Keep long hair and fingers clear of the thread as it unwinds.
+- **fair test:** Use the same motor, the same LED and the same thread every time. Change only one thing between arms: how the shaft moves, or which way round the LED sits. Try each arm three times, because one try can be a fluke. For the fast arms, wind the same number of turns each time and pull as hard and fast as you can.
+- **safety:** This test uses no cell and no wall socket. Never join the motor or the LED to a wall socket. Keep the LED, the clips and the motor away from children under five. Keep long hair and fingers clear of the thread as it unwinds. If anyone swallows an LED or a magnet, go to a doctor at once.
 - **record:** Draw the table with five rows. Arm A is the shaft still. Arm B is the shaft turned slowly with your fingers. Arm C is a fast pull of the thread. Arm D is a fast pull with the thread wound the other way. Arm E is a fast pull with the LED turned round. For each try, write not lit, faint or bright. Then write one sentence each for: what I think, what I saw, and why.
 - **results table:** Arm | Try 1 | Try 2 | Try 3 | What I saw: not lit, faint or bright
 - **s1 (5 min)**  
@@ -370,11 +370,11 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
   *Child mode:* Watch the LED with the shaft still. Then turn the shaft slowly with your fingers.
   - Note: With a slow turn the LED will probably stay dark, because the push may be too small. A dark LED here is a real result and not a mistake. Write it down.
 - **s3 (8 min)**  
-  *Parent does:* Arm C: wind the thread about eight times round the shaft, starting at the tip. Hold the motor body firmly. Pull the thread quickly over the width of your arms. Do this three times, in a dim room or with a hand cupped round the LED.  
+  *Parent does:* Arm C: wind the thread about 20 turns round the shaft, side by side, starting at the tip. Hold the motor body firmly. Pull the thread as fast as you can, until it flies off the shaft. Do this three times, in a dim room or with a hand cupped round the LED.  
   *Parent says:* Watch the LED the moment the thread unwinds. What do you see? Why might it only last a moment?  
   *Child mode:* Wind the thread round the shaft. Pull it fast. Watch the LED in the dark.
   - Ask: What did the LED do when you pulled the thread quickly? (good: It lit, or flashed, for a moment.; It stayed dark, which is a real result if the push was too small. Try again, then try arm E.)
-  - Note: On many small motors a fast pull makes a short flash. A red LED needs a certain push before it glows, so a weak or slow pull may do nothing. Backup if no arm lights the LED: join two small motors together with their wires, and spin the shaft of one with the thread. Watch the shaft of the other for a small twitch. Or use a shake torch or a hand-crank torch from a shop, and watch its lamp light only while you shake or crank.
+  - Note: Twenty turns of thread unwind in a fraction of a second, so any glow is a brief flash. Watch the LED and not the motor. On many small motors a fast pull makes a short flash. A red LED needs a certain push before it glows, so a weak or slow pull may do nothing. Backup if no arm lights the LED: join two small motors together with their wires, and spin the shaft of one with the thread. Watch the shaft of the other for a small twitch. Or turn the wheel of a toy car that has a small gearbox in it, by hand and as fast as you can. Its gears make the motor spin much faster than your hand. Or use a shake torch or a hand-crank torch from a shop. Some of these keep a small store inside, so the lamp can glow for a while after you stop. Join a second LED the opposite way round across the same two wires, so that one of the two lights whichever way you spin.
 - **s4 (6 min)**  
   *Parent does:* Arm D: wind the thread the other way round the shaft, so that it spins the opposite way when you pull. Pull fast, three times, and watch the LED.  
   *Parent says:* The shaft now turns the other way. Is the LED the same as before, or different?  
@@ -398,11 +398,11 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
 ### e2 · The Stiff Shaft: is a motor harder to turn when its wires are joined? (25 min)
 - **question:** A motor spun by hand can make a current. Is the shaft harder to turn when the wires are joined so that a current can flow, than when the wires are apart?
 - **predict:** Guess which will spin for longer after one pull of thread: the shaft with the wires apart or with the wires joined. Say why you think so.
-- **fair test:** Use the same motor and thread, and the same pull each time, over about the width of your arms. Only one thing changes: the two motor wires are apart or are twisted together. Do five tries of each arm, taking turns between them. The pull is never exactly the same twice, so more tries help.
+- **fair test:** Use the same motor and thread, the same number of turns of thread, and the same hard pull each time. Only one thing changes: the two motor wires are apart or are twisted together. Do five tries of each arm, taking turns between them. The pull is never exactly the same twice, so more tries help.
 - **record:** Write the ten times in the table, five in each column. Draw a circle round the middle time in each column, since the middle value is not pulled away by one odd try. Then write what I think, what I saw and why.
 - **results table:** Try | Wires apart: seconds spinning | Wires joined: seconds spinning
 - **s1 (5 min)**  
-  *Parent does:* Tape the motor to a table edge. Tape the paper flag to the shaft so that it sticks out. Leave the two wires apart, not touching. Wind the thread about eight times round the shaft.  
+  *Parent does:* Tape the motor to a table edge. Tape the paper flag to the shaft so that it sticks out. Leave the two wires apart, not touching. Wind the thread about 20 turns round the shaft, side by side.  
   *Parent says:* The flag will show us when the shaft stops. Do you think the shaft will spin for the same time if we twist the wires together?  
   *Child mode:* Tape the motor and the flag. Wind the thread on.
   - Note: Keep the bare metal ends of the two wires clear of each other. The flag must not brush the table.
@@ -413,7 +413,7 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
   - Ask: Did the shaft feel the same with the wires apart and joined? (good: It felt stiffer with the wires joined.; It felt about the same, which is an honest result and we can still time it.)
   - Note: On most small motors the shaft feels clearly stiffer when the wires are joined, because the current in the coil pushes back. If your motor has strong gearing, it may feel stiff both ways. Use a plain motor with no gearbox if you can.
 - **s3 (10 min)**  
-  *Parent does:* Pull the thread with one quick tug over about the width of your arms. Start the stopwatch when the thread leaves the shaft. Stop it when the flag stops. Do this five times with the wires apart and five times with the wires joined. Take turns: apart, joined, apart, joined, until you have five of each. Write each time in the table.  
+  *Parent does:* Pull the thread with one quick tug, until it leaves the shaft. Start the stopwatch when the thread leaves the shaft. Stop it when the flag stops. Do this five times with the wires apart and five times with the wires joined. Take turns: apart, joined, apart, joined, until you have five of each. Write each time in the table.  
   *Parent says:* Which one spins for longer? Look at the middle value in each column, and not at one odd try.  
   *Child mode:* Pull the thread. Time how long the flag spins. Take turns with wires apart and joined.
   - Ask: Which arm had the longer spin, wires apart or wires joined? (good: Wires apart, on most motors.; The two columns are close, so we cannot be sure. That is an honest answer.)
@@ -428,13 +428,13 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
 
 ## Activities
 ### a1 · Coil and magnet with a meter: slow, fast, and with extra turns (30 min)
-- **safety:** A strong magnet can pinch fingers and can break if two snap together. Keep strong magnets away from phones, bank cards, watches and anyone with a pacemaker. Keep small magnets away from children under five, who may swallow them. Use no wall sockets. A grown-up scrapes the wire ends.
+- **safety:** A strong magnet can pinch fingers and can break if two snap together. Keep strong magnets away from phones, bank cards, watches and anyone with a pacemaker. Keep small magnets away from children under five, who may swallow them. If anyone swallows a magnet, go to a doctor at once. Use no wall sockets. A grown-up scrapes the wire ends.
 - **record:** Draw a small table with three rows: slow push, fast push, fast push with more turns. For each, write the biggest number you saw on the meter and whether it was a flicker or a steady number. Then write one sentence about what changed the reading.
 - **a1s1 (8 min) · grown-up needed**  
   *Parent does:* A grown-up winds 100 turns of thin wire round the cardboard tube, with all the turns going the same way round. Leave a tail of about 15 centimetres at each end. Scrape the last 1 centimetre of each tail with sandpaper, because enamelled wire has a coat that blocks current. Tape the turns so they stay in place.  
   *Parent says:* The coil will be the part that feels the magnet. Every turn adds its own small push. Why would more turns help, do you think?  
   *Child mode:* Help to wind the wire round the tube. Count the turns as you go.
-  - Note: Counting the turns is part of the lesson. If you wind 50 turns instead of 100, the reading will still show but will be smaller.
+  - Note: Use a tube about 3 centimetres wide, so that 100 turns need about 10 metres of wire and 200 turns need about 20. Counting the turns is part of the lesson. If you wind 50 turns instead of 100, the reading will still show but will be smaller.
 - **a1s2 (4 min)**  
   *Parent does:* Join the two wire tails to the two sockets of the meter. Set the meter to its smallest direct voltage range, often marked 200 mV. Hold the tube still and read the number.  
   *Parent says:* The meter shows a number close to zero. Do you think a magnet lying next to the coil will change it?  
@@ -446,7 +446,7 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
   *Child mode:* Push the magnet in, hold it, then pull it out. Watch the number at each stage.
   - Ask: What did the number do while the magnet was held still in the tube? (good: It went back to about zero.; It stayed near zero, because nothing was changing.)
   - Ask: What did the number do when you pulled the magnet out, compared with pushing it in? (good: It showed a number of the opposite sign, or it swung the other way.; The current went the other way round.)
-  - Note: You may see only a quick flicker, up or down, in a digital meter. A fast push gives a bigger flicker than a slow push. If you see nothing at all, use a stronger magnet or add more turns, or use the backup of the motor and LED.
+  - Note: You may see only a quick flicker, up or down, in a digital meter. A fast push gives a bigger flicker than a slow push. A digital meter updates only two or three times a second. So push and pull the magnet in and out several times, and watch for the flicker. A needle meter shows it better. If you see nothing at all, use a stronger magnet or add more turns, or use the backup of the motor and LED.
 - **a1s4 (5 min) · grown-up needed**  
   *Parent does:* Wind another 100 turns on top of the first ones, in the same direction, and join the tails again. Push the magnet in as quickly as before. Compare the biggest number with the first coil's biggest number.  
   *Parent says:* Same magnet, same speed, twice the turns. What do you expect the number to do?  
@@ -479,7 +479,7 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
   - Note: This act-out is a picture of Lenz's law. A lit lamp takes more energy from the cyclist, so pedalling is harder. Do not pull hard enough to hurt anyone.
   - Think: If the lamp took nothing, would the cyclist feel anything?
 ### a3 · The slow fall: a magnet in a metal pipe (optional) (20 min)
-- **safety:** Handle strong magnets as in the coil activity. Keep them away from phones, cards and pacemakers, and from children under five. A grown-up drops the magnet, and everyone's fingers stay clear of the magnet's landing place.
+- **safety:** Handle strong magnets as in the coil activity. Keep them away from phones, cards and pacemakers, and from children under five. A grown-up drops the magnet, and everyone's fingers stay clear of the magnet's landing place. Keep the steel bolt well away from the magnet, because a strong magnet snaps onto steel and the two can pinch fingers. If anyone swallows a magnet, go to a doctor at once.
 - **record:** Write the times of three drops of the bolt and three of the magnet, or write 'slower' or 'the same' for each pair. Then write one sentence about why the magnet might fall slowly.
 - **a3s1 (6 min) · grown-up needed**  
   *Parent does:* A grown-up holds the pipe upright over the cushion. Drop the steel bolt through the pipe three times. Count 'one-and, two-and' to time each drop, or use a phone stopwatch.  
@@ -491,7 +491,7 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
   *Parent says:* The magnet falls through the same pipe. Do you think it will take the same time?  
   *Child mode:* Drop the magnet. Is it quick or slow, compared with the bolt?
   - Ask: Was the magnet's fall the same as the bolt's, or different? (good: The magnet was slower.; It was about the same, which can happen with a weak magnet or a thin-walled pipe.)
-  - Note: With a strong magnet and a thick copper pipe, the magnet is usually clearly slower than the bolt. A weak magnet or a thin or aluminium pipe may show only a small difference. The pipe is not a magnetic metal, so a slow fall means something else is slowing the magnet.
+  - Note: Stack two or three round magnets into a short rod that slides snugly down the pipe. With a strong magnet and a thick copper pipe, the magnet is usually clearly slower than the bolt. A weak magnet or a thin or aluminium pipe may show only a small difference. The pipe is not a magnetic metal, so a slow fall means something else is slowing the magnet.
 - **a3s3 (6 min)**  
   *Parent does:* Talk about why the magnet might fall slowly. Remind your child that a falling magnet is a moving magnet, and that a pipe is a ring of metal.  
   *Parent says:* A moving magnet makes current in nearby metal. What would that current do to the magnet, if it pushes back?  
@@ -524,7 +524,7 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
   *Parent does:* Wrap sticky tape round the motor shaft in layers until it is about 6 millimetres wide. Tape the motor firmly to a box or a stack of books so that the shaft sticks out over the edge. Join the LED's legs to the motor wires with the clips.  
   *Parent says:* A thin shaft is hard for a rubber band to grip. What do you think a fatter spindle will do for us?  
   *Child mode:* Wrap the tape round the shaft. Tape the motor down. Join the LED.
-  - Note: Keep the tape layers even so the spindle is round and does not wobble. Measure the finished spindle with a ruler and write the number down.
+  - Note: If a day is missed, nothing is lost. Tape and books hold the work for as long as it waits. Do the next stage whenever you are ready, and keep the parts together in one box. Keep the tape layers even so the spindle is round and does not wobble. Measure the finished spindle with a ruler and write the number down.
   - Wait: No waiting is needed.
 - **p1s2 (35 min)**  
   *Parent does:* Push the pencil through the middle of the CD, and wrap tape round the pencil until the CD fits tightly. Stick a bottle cap or a small blob of rolled tape near the rim as a knob. Rest the ends of the pencil on two stacks of books so that the CD turns freely. Measure its width.  
@@ -547,7 +547,7 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
   *Parent does:* Day 1. Find a recent electricity bill. Write down the name of the company, and the number that tells how much electricity your home used last month. If there is no bill, ask a grown-up what the electricity company is called.  
   *Parent says:* Every house has a meter that counts how much electricity it takes. Where do you think the electricity is made?  
   *Child mode:* Find the electricity bill. Write the company's name and the amount used.
-  - Note: If a family has no bill or no regular supply, a neighbour's or a school's bill will do, or skip to day 2 using a map.
+  - Note: If a day is missed, do it the next day, because each page stands by itself. If a family has no bill or no regular supply, a neighbour's or a school's bill will do, or skip to day 2 using a map.
 - **p2s2 (20 min)**  
   *Parent does:* Day 2. Together, look up how your state makes most of its electricity. A phone search for your state's electricity sources will do. Write the top two ways, such as coal, water, wind, sun or nuclear.  
   *Parent says:* Is your state's electricity made mostly one way, or in many ways? Why might that be?  
@@ -575,6 +575,7 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
 ## Challenges
 ### ch1 · A brighter, steadier light from a motor you spin by hand (35 min)
 - **problem:** Use a toy motor and an LED, with no cell and no wall socket. Make the LED glow as brightly and as steadily as you can, for as long as you can.
+- **safety:** A grown-up handles the bicycle and the pedals. Keep fingers, hair and clothes away from the spokes, the chain and every turning wheel. Use no cell and no wall socket.
 - **your turn:** Design your own way to turn the shaft, using things you find at home. Draw it, build it and test it three times. Be ready to tell the family what you would change next time.
 - **constraints:** Use only a toy motor, an LED and things you find at home. No cells and no wall sockets.; The same person must do each test three times, in the same way, so that the tests are fair.; You may not change the LED or the motor between tests, only the way you turn the shaft.; Write down what you try, even if it does not work.
 - **general:** Wind more thread on the shaft and pull faster, so the shaft spins fast for a moment.; Use a big wheel with a rubber band round a small spindle, so one slow turn makes the shaft turn many times.; Use a handle and a wheel with gears, as a hand-crank torch does, so the turning keeps going as you crank.
@@ -666,8 +667,8 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
 1. (mcq) Which result would be good evidence that the number of turns changes the push?  
    Options: Same magnet, same speed: 200 turns beat 100 turns / A bigger coil looks better on the table / The meter jumped once, with 300 turns  
    **Answer:** Same magnet, same speed: 200 turns beat 100 turns. *Why:* A fair test changes only the turns. A coil that looks bigger, or one jump of the meter, tells us nothing about the cause.
-2. (truefalse) A stronger magnet held still inside a coil can make up for the lack of movement.  
-   **Answer:** False. *Why:* False. A coil answers only to change. A stronger magnet that stays still gives no current, and so does an ordinary one.
+2. (truefalse) Push a magnet into a coil twice as fast. The push is bigger, and the current lasts twice as long.  
+   **Answer:** False. *Why:* False. The push is bigger, but the change is over in half the time, so the current lasts half as long, not twice as long.
 3. (mcq) A friend says the meter jumps only because the magnet touches the coil. Which test helps decide?  
    Options: Weigh the magnet before and after / Move the magnet fast near the coil, with no touching / Use a bigger meter  
    **Answer:** Move the magnet fast near the coil, with no touching. *Why:* If the meter still jumps when the magnet never touches the coil, touching is not needed. The test changes one thing, the contact, and keeps the movement.
@@ -690,8 +691,8 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
    **Answer:** The second coil answers only to changing magnetism. *Why:* The first coil makes changing magnetism only while its current changes, and the second coil answers only to change. A steady current makes steady magnetism, which induces nothing.
 12. (truefalse) An induction cooker heats a steel pan with currents that its changing magnetism induces in the pan.  
    **Answer:** True. *Why:* True. The flat coil under the glass top makes fast-changing magnetism, which induces swirling currents in the steel base. Those currents heat the pan.
-13. (count) A generator is given 800 parts of energy each second and gives out 760 as electricity. How many parts become heat?  
-   **Answer:** 40. *Why:* Energy is not lost. 800 − 760 = 40 parts become heat.
+13. (count) A generator makes one forward-and-back cycle for each turn. It turns 3,000 times a minute. How many cycles each second?  
+   **Answer:** 50. *Why:* 3,000 turns a minute is 3,000 ÷ 60 = 50 turns a second, so 50 cycles a second. That is the 50 hertz of the mains.
 14. (mcq) A city's lights all go dark at once when its generators stop. Which idea fits best?  
    Options: The lamps need energy handed on all the time / Electricity is stored in the wires for days / Lamps keep their own light-making store  
    **Answer:** The lamps need energy handed on all the time. *Why:* Wires and lamps hold almost no store. The energy is handed on as it is used, so when the turning stops, the lights go out.
@@ -784,7 +785,7 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
 ## Applications
 - A bicycle dynamo lamp lights without a cell, so a rider on a village road does not have to buy cells.
 - A hand-crank torch or radio gives light or sound in a power cut, with a tiny generator that your own hand turns.
-- Almost all the electricity in the grid comes from generators, in which a turbine turns magnets beside coils.
+- Most of the electricity in the grid comes from generators, in which a turbine turns magnets beside coils.
 - An electric guitar has small magnets and coils under its strings, which turn the shaking of the strings into current for the amplifier.
 - A contactless metro card gets the small current that it needs from the reader at the gate, through induction.
 - A metal detector at a gate finds metal by sending out changing magnetism and listening for the currents that the metal makes.
@@ -793,7 +794,7 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
 
 ## Spotted around us
 - On a cycle with a bottle dynamo, look at the little wheel that rests on the tyre. Notice that the lamp glows only while the wheel turns, and that it dims at a speed breaker.
-- If you have a hand-crank or shake torch, work it and watch the lamp. Notice that the light lasts only while you keep turning or shaking, and that it feels harder to crank when the lamp is bright.
+- If you have a hand-crank or shake torch, work it and watch the lamp. Notice that the light is brightest while you keep turning or shaking. In a torch with a small store inside, it fades soon after you stop. Notice also that it feels harder to crank when the lamp is bright.
 - At a metro gate or a bus ticket reader, hold a contactless card to the reader. Notice that the card has no cell, yet it answers.
 - At an airport or a metro entrance, watch people pass through the metal detector. Notice that it beeps for keys and coins and not for a paper ticket or a wooden pencil.
 - From a train window or a road, look at the tall pylons and the long wires. Notice how the wires go from town to town, and how thick the wires are.
@@ -816,7 +817,7 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
 - Some people say that the river is in the wires. In what way is that true, and in what way is it not?
 
 ## Jokes
-- What did the coil say to the magnet that would not move? *'Come on, do something! I am going round in circles waiting for you.'*
+- Why did the coil ask the magnet to stop sitting around? *'I only wake up when something moves, and you are the lazy one in this house!'*
 - Why did the LED refuse to light when it was put in backwards? *It said, 'I only go one way, and this is not it.'*
 - What did the wind say to the wind turbine? *'You are a big fan of mine.'*
 - Why does a river never get an electricity bill? *It has no meter. It just keeps running.*
@@ -842,10 +843,10 @@ Tiny Magnets, All in Line (sci.magnets.L4): Topic-level song
 - [A pack of red LEDs, 5 millimetres wide](https://www.amazon.in/s?k=5mm+red+led+pack) (material): The LED shows when a tiny current flows. A pack costs about 20 to 40 rupees. Used in e1, p1, ch1. Instead, use a shake torch or a hand-crank torch from a shop, which has a lamp and a generator built in.
 - [A pack of crocodile clip leads](https://www.amazon.in/s?k=crocodile+clip+leads) (tool): They join the LED to the motor wires without twisting. A pack costs about 50 to 100 rupees. Used in e1, e2, p1. Instead, twist thin wire round each LED leg and tape it to each motor wire.
 - [Strong round neodymium magnets, a pack of 2 to 4](https://www.amazon.in/s?k=neodymium+disc+magnet+10mm) (material): They give a bigger effect in the coil and the pipe. A pack costs 100 to 250 rupees. Used in a1, a3. Instead, use a flat ceramic bar magnet from a toy shop, which is weaker but safer. The effects will be smaller.
-- [Thin enamelled copper wire, about 10 metres](https://www.amazon.in/s?k=enamelled+copper+wire+30+swg) (material): It makes the coil in the coil activity. A small reel costs about 60 to 120 rupees. Used in a1. Instead, use thin insulated wire from an old unused charger cable, with the plastic coat left on and the ends stripped by a grown-up.
+- [Thin enamelled copper wire, about 25 metres](https://www.amazon.in/s?k=enamelled+copper+wire+30+swg) (material): It makes the coil in the coil activity. A tube 3 centimetres wide needs about 10 metres for each 100 turns. A reel costs 100 to 200 rupees. Used in a1. Instead, use thin insulated wire from an old unused charger cable, with the plastic coat left on and the ends stripped by a grown-up.
 - [A basic digital multimeter](https://www.amazon.in/s?k=digital+multimeter) (tool): It shows the tiny voltage from the coil. A basic one costs 250 to 450 rupees. Used in a1. Instead, skip the coil activity and use the motor and LED, or borrow a meter from a school science teacher.
 - [Fine sandpaper](https://www.amazon.in/s?k=fine+sandpaper+sheet) (tool): It scrapes the coat off the ends of enamelled wire. A sheet costs about 10 rupees. Used in a1. Instead, use the back of a kitchen knife blade, scraped by a grown-up.
-- [A copper or thick aluminium pipe, about 15 centimetres](https://www.amazon.in/s?k=copper+tube+10mm) (material): It lets you see the magnet fall slowly. It costs about 60 to 150 rupees at a plumber's shop. Used in a3. Instead, skip this optional activity. It is not needed for the main path.
+- [A copper or thick aluminium pipe, 15 to 30 centimetres long, a little wider than the magnets](https://www.amazon.in/s?k=copper+tube+15mm) (material): It lets you see the magnet fall slowly. It costs about 60 to 150 rupees at a plumber's shop. Used in a3. Instead, skip this optional activity. It is not needed for the main path.
 - [A hand-crank or shake torch](https://www.amazon.in/s?k=hand+crank+dynamo+torch) (material): It is the backup for the Spun Motor Test. It costs 150 to 350 rupees. Used in e1. Instead, join two small toy motors with their wires and spin one by hand.
 - [An old CD or a round lid](https://www.amazon.in/s?k=blank+cd+pack) (material): It is the big wheel in the project. An old one costs nothing. Used in p1, ch1. Instead, use a round steel lid or a thick cardboard disc cut by a grown-up.
 - [The Boy Who Harnessed the Wind (picture book edition) by William Kamkwamba and Bryan Mealer](https://www.amazon.in/s?k=the+boy+who+harnessed+the+wind+picture+book) (book): A true story that a parent can read aloud, of a Malawian boy who built a windmill and a generator from scrap, using a bicycle dynamo. It costs 300 to 500 rupees. Used in ch1. Instead, borrow it from a library, or ask a librarian for any book about how a dynamo or a windmill is built.
