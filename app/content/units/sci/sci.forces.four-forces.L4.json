@@ -227,7 +227,7 @@
    "definition": "The weak force is the force that can turn one kind of particle into another, for example a neutron into a proton. Its range is even shorter than that of the strong force.",
    "description": "The first three forces push and pull. The fourth does something different. It changes what a particle is. A neutron left alone outside a nucleus lasts about 15 minutes on average. Then the neutron turns into a proton. Two light particles fly out as this happens: an electron, and a neutrino, which is a particle with almost no mass and no charge. Nothing pushed the neutron. One of its quarks changed type, and the weak force did that. It is called weak because it acts much more slowly and gently than the strong and electromagnetic forces. Its reach is about a thousand times shorter than the strong force's. Some atoms have a nucleus that changes like this by itself. Such atoms are called radioactive.",
    "examples": [
-    "A banana has potassium, and a very small share of potassium atoms are radioactive. In one banana, several of these atoms change every second. This is natural and harmless.",
+    "A banana has potassium, and a very small share of potassium atoms are radioactive. In one banana, about fifteen of these atoms change every second. This is natural and harmless.",
     "Carbon-14 is a radioactive kind of carbon. Half of any amount changes in about 5,700 years, so scientists use the amount left to find the age of old wood, cloth and bone.",
     "Neutrinos from the Sun pass through your body in huge numbers every second, and almost never touch anything."
    ],
@@ -328,7 +328,7 @@
    "description": "Quantum physics adds a second picture of forces. Two charged particles push on each other by passing a carrier particle between them. A rough picture is two skaters throwing a ball to and fro and drifting apart. The picture is only rough, because it cannot show attraction. Each force has its own carrier. The electromagnetic force has the photon, which is also the particle of light. The strong force has gluons. The weak force has two heavy carriers named W and Z, found in 1983 at CERN, a laboratory on the border of Switzerland and France. All force carriers belong to a family of particles called bosons. The name honours Satyendra Nath Bose. In 1924, at Dhaka University, he found a new way of counting photons and sent his paper to Einstein, who had it published.",
    "examples": [
     "Light from a torch is a stream of photons.",
-    "The W and Z particles are heavy, each about 80 to 90 times the mass of a proton. That is why the weak force reaches such a short distance."
+    "The W and Z particles are heavy, each about 85 to 100 times the mass of a proton. That is why the weak force reaches such a short distance."
    ],
    "perspectives": [
     {
@@ -390,7 +390,7 @@
    "description": "Science has two great theories of forces. Quantum physics covers the electromagnetic, strong and weak forces, and works for very small things. General relativity covers gravity, and works for very large things. Each has passed every test in its own area. But the two are written in different mathematical languages, and when physicists try to combine them, the sums give answers that make no sense. This matters in places where things are both tiny and extremely heavy: the centre of a black hole, and the first moment of the universe. For those, science has no working account. Physicists have been searching for a theory of quantum gravity for about ninety years. They have serious candidates, and no experiment yet that can choose among them.",
    "examples": [
     "String theory proposes that every particle is a tiny vibrating string. The Indian physicist Ashoke Sen is one of its leading workers.",
-    "Loop quantum gravity proposes that space itself is made of tiny grains. It grew from mathematics found in the 1980s by Abhay Ashtekar, who grew up in Maharashtra."
+    "Loop quantum gravity proposes that space itself is made of tiny grains. It grew from mathematics found in the 1980s by Abhay Ashtekar, who was born in Maharashtra."
    ],
    "perspectives": [
     {
@@ -424,7 +424,7 @@
      "explanation": "Twice already, forces that looked separate were joined: electricity with magnetism, then that force with the weak force. They expect the pattern to continue."
     },
     {
-     "who": "Physicists who doubt this, such as Freeman Dyson",
+     "who": "Physicists who doubt this; Freeman Dyson is reported to have been one",
      "explanation": "Nature is under no duty to be simple. Gravity and quantum physics might be two descriptions that never join, each right in its own area."
     }
    ],
@@ -576,7 +576,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For most of history, people counted many separate forces. Falling, the pull of a lodestone, the crackle of rubbed amber and the heat of the Sun seemed to have nothing in common. That was believable, because they look and feel nothing alike. The count began to shrink in 1687 CE, when Isaac Newton showed that a falling fruit and the circling Moon obey one rule. In 1820 Hans Christian Ørsted saw electric current move a compass needle. By the 1860s James Clerk Maxwell had joined electricity, magnetism and light. Then the count grew. In 1896 Henri Becquerel found radioactivity, and Marie Curie named it. In 1911 Ernest Rutherford's team found the nucleus, and the question of what holds it together led Hideki Yukawa to the strong force in 1935. Enrico Fermi described the weak force about 1933. In 1956 Chien-Shiung Wu showed the weak force is unlike the others. In the 1960s Sheldon Glashow, Abdus Salam and Steven Weinberg joined the weak and electromagnetic forces, and their predicted particles were found in 1983. Gravity still stands apart.",
+  "story": "For most of history, people counted many separate forces. Falling, the pull of a lodestone, the crackle of rubbed amber and the heat of the Sun seemed to have nothing in common. That was believable, because they look and feel nothing alike. The count began to shrink in 1687 CE, when Isaac Newton showed that a falling fruit and the circling Moon obey one rule. In 1820 Hans Christian Ørsted saw electric current move a compass needle. By the 1860s James Clerk Maxwell had joined electricity, magnetism and light. Then the count grew. In 1896 Henri Becquerel found radioactivity, and Marie Curie named it. In 1911 Ernest Rutherford's team found the nucleus, and the question of what holds it together led Hideki Yukawa to the strong force in 1935. Enrico Fermi described the weak force about 1933. In 1956 and 1957 Chien-Shiung Wu and her team showed the weak force is unlike the others. In the 1960s Sheldon Glashow, Abdus Salam and Steven Weinberg joined the weak and electromagnetic forces, and their predicted particles were found in 1983. Gravity still stands apart.",
   "who": "Isaac Newton, Hans Christian Ørsted, James Clerk Maxwell, Henri Becquerel, Marie Curie, Ernest Rutherford, Hideki Yukawa, Enrico Fermi, Chien-Shiung Wu, Sheldon Glashow, Abdus Salam, Steven Weinberg",
   "when": "1687 CE to 1983",
   "wrong_idea": "People held that there are many unrelated forces: one for falling, one for magnets, one for rubbed amber, one for the heavens. It fitted what they saw, because these forces look nothing alike. Careful experiments showed the same few rules beneath them."
@@ -682,40 +682,15 @@
   "note": "Deep fields only. The investigation was planned on paper and has not been tried. The static test with a comb often fails on humid days, which are common on the coasts and in the monsoon, so the magnet and steel paper clip must be the fixed backup and can be the main test. No mains electricity is used anywhere. All strength comparisons are given as 'about', because they depend on how the comparison is set up. The skater picture of force carriers and the bedsheet picture of bent space are both marked in the text as rough models.",
   "main_investigation": "The Comb Against the Earth: the child predicts and then tests whether small pulls can beat the gravity of the whole Earth. A plastic comb or ruler rubbed on dry hair or wool should lift small scraps of paper, and a fridge magnet should lift a steel paper clip, usually through one or more sheets of paper. The child finds how many sheets of paper, or how big a gap, it takes before the Earth wins, and then sorts a list of everyday forces into gravity or electromagnetic. Backup for humid days: use only the magnet and the paper clip.",
   "verify": [
-   "Brahmagupta wrote in the 7th century CE that the Earth attracts bodies as water flows (commonly dated 628 CE; reported through al-Biruni).",
-   "The Vaisheshika text credited to Kanada names heaviness as the cause of falling and an unseen cause for iron moving to a magnet.",
-   "Electric repulsion between two protons is about 10 to the power 36 times their gravitational attraction.",
-   "The Earth's mass is about 6 followed by 24 zeros kilograms.",
-   "Strong force range about a millionth of a billionth of a metre, and about 100 times the electromagnetic force at that range. Weak force range about a thousand times shorter.",
-   "Relative strengths: strong 1, electromagnetic about a hundredth, weak about a millionth, gravity about 1 over a number with 38 zeros.",
-   "A free neutron lasts about 15 minutes on average.",
-   "A banana has several radioactive potassium decays each second.",
-   "Carbon-14 half-life about 5,700 years.",
-   "The Sun is about 460 crore years old, and the first fusion step needs the weak force.",
-   "Yukawa predicted his particle in 1935 and it was found in 1947.",
-   "Bibha Chowdhuri and D. M. Bose reported meson tracks from plates exposed at Darjeeling in the early 1940s, and wartime shortage of better plates.",
-   "Gell-Mann and Zweig proposed quarks in 1964. Most of a proton's mass comes from the strong force's energy.",
-   "Fermi's weak force theory about 1933, and the report that a journal turned it down.",
-   "Wu's experiment in 1956 with cobalt, Lee and Yang's Nobel Prize in 1957, and Pauli's bet in a letter.",
-   "Newton's letter calling action across empty space absurd, in the 1690s.",
-   "S. N. Bose's 1924 paper from Dhaka University sent to Einstein, and bosons named after him.",
-   "W and Z found at CERN in 1983, each about 80 to 90 times a proton's mass. Higgs boson found in 2012.",
-   "Abdus Salam born in Punjab in British India. Nobel Prize 1979 with Glashow and Weinberg.",
-   "Starlight bending measured in 1919. LIGO detection in 2015. A LIGO detector being built in Maharashtra.",
-   "Erik Verlinde's 2010 proposal. Ashoke Sen's work in string theory. Abhay Ashtekar grew up in Maharashtra and found the variables behind loop quantum gravity in the 1980s. Sabine Hossenfelder's criticism.",
-   "Fischbach's fifth force report in 1986. The speeding up of the universe's expansion found in 1998. Fermilab muon results from 2021.",
-   "IKAROS solar sail in 2010. Positron found in 1932. Antihydrogen falling downward shown at CERN in 2023.",
-   "Chandrasekhar's limit of about 1.4 Suns, worked out in 1930 at age 19, Nobel Prize 1983.",
-   "Kellar Autumn's gecko hair measurements about 2000. Geckos have no movable eyelids and lick their eyes clean.",
-   "Milgrom's proposal in 1983. Super-Kamiokande has seen no proton decay.",
-   "Kudankulam nuclear power station is in Tamil Nadu and uses fission.",
-   "Philip Anderson's essay 'More Is Different', 1972. Freeman Dyson's doubt that gravity and quantum physics must be joined.",
-   "The Chandogya Upanishad clay teaching and the Tao Te Ching line on one, two, three and the ten thousand things, both paraphrased without verse numbers.",
-   "Loop quantum gravity: smallest units of space, if any, about 10 to the power 20 times smaller than a proton (the Planck length is about 1.6 followed by 35 zeros as a decimal, in metres).",
-   "Cecil Powell's team in Bristol identified Yukawa's particle in 1947 and Powell won the 1950 Nobel Prize. Chowdhuri and Bose reports (Nature, early 1940s) and the wartime plate shortage.",
-   "Lee and Yang looked at earlier experiments and found no test of mirror symmetry for the weak force. Wu's test was run with colleagues at the National Bureau of Standards.",
-   "Pauli's reported letter betting that the test would show nothing, now written as 'is reported to have written'.",
-   "Rubber's pull back comes mostly from long molecules coiling up again (a statistical effect), with electromagnetic forces underneath. The unit says this plainly and calls it electromagnetic in origin."
+   "Checked 2026-12-03: unverified, exact wording and date of Pauli's letter and bet (sources differ; the unit says 'is reported to have written').",
+   "Checked 2026-12-03: unverified, Vaisheshika text: 'an unseen cause for iron moving to a magnet' (the sutra mentions magnet motion; the exact cause named was not confirmed).",
+   "Checked 2026-12-03: unverified, Freeman Dyson's doubt that gravity and quantum physics must be joined (his 'Is a graviton detectable?' talk was found, his exact view was not).",
+   "Checked 2026-12-03: unverified, Ashoke Sen's work in string theory (no source returned).",
+   "Checked 2026-12-03: unverified, Most of a proton's mass comes from the strong force's energy (standard account, no source returned in this pass).",
+   "Checked 2026-12-03: unverified, Starlight bending measured in 1919 (Eddington eclipse); not returned by search.",
+   "Checked 2026-12-03: unverified, Rubber's pull back is mostly coiling long molecules with electromagnetic forces underneath (not searched).",
+   "Checked 2026-12-03: unverified, Chandogya Upanishad clay teaching and Tao Te Ching line: paraphrases only, not checked against texts.",
+   "Checked 2026-12-03: unverified, Newton's 'absurd' letter: confirmed as a Bentley letter of 1692/3; the unit's paraphrase is fine, wording not re-quoted."
   ],
   "flashcard_words": [
    "force",

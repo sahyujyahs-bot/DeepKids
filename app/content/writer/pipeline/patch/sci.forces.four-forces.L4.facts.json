@@ -1,0 +1,45 @@
+{
+ "unit": "sci.forces.four-forces.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "A banana has potassium, and a very small share of potassium atoms are radioactive. In one banana, about fifteen of these atoms change every second. This is natural and harmless."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "The W and Z particles are heavy, each about 85 to 100 times the mass of a proton. That is why the weak force reaches such a short distance."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Loop quantum gravity proposes that space itself is made of tiny grains. It grew from mathematics found in the 1980s by Abhay Ashtekar, who was born in Maharashtra."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, people counted many separate forces. Falling, the pull of a lodestone, the crackle of rubbed amber and the heat of the Sun seemed to have nothing in common. That was believable, because they look and feel nothing alike. The count began to shrink in 1687 CE, when Isaac Newton showed that a falling fruit and the circling Moon obey one rule. In 1820 Hans Christian Ørsted saw electric current move a compass needle. By the 1860s James Clerk Maxwell had joined electricity, magnetism and light. Then the count grew. In 1896 Henri Becquerel found radioactivity, and Marie Curie named it. In 1911 Ernest Rutherford's team found the nucleus, and the question of what holds it together led Hideki Yukawa to the strong force in 1935. Enrico Fermi described the weak force about 1933. In 1956 and 1957 Chien-Shiung Wu and her team showed the weak force is unlike the others. In the 1960s Sheldon Glashow, Abdus Salam and Steven Weinberg joined the weak and electromagnetic forces, and their predicted particles were found in 1983. Gravity still stands apart."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.who",
+   "value": "Physicists who doubt this; Freeman Dyson is reported to have been one"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified, exact wording and date of Pauli's letter and bet (sources differ; the unit says 'is reported to have written').",
+    "Checked 2026-12-03: unverified, Vaisheshika text: 'an unseen cause for iron moving to a magnet' (the sutra mentions magnet motion; the exact cause named was not confirmed).",
+    "Checked 2026-12-03: unverified, Freeman Dyson's doubt that gravity and quantum physics must be joined (his 'Is a graviton detectable?' talk was found, his exact view was not).",
+    "Checked 2026-12-03: unverified, Ashoke Sen's work in string theory (no source returned).",
+    "Checked 2026-12-03: unverified, Most of a proton's mass comes from the strong force's energy (standard account, no source returned in this pass).",
+    "Checked 2026-12-03: unverified, Starlight bending measured in 1919 (Eddington eclipse); not returned by search.",
+    "Checked 2026-12-03: unverified, Rubber's pull back is mostly coiling long molecules with electromagnetic forces underneath (not searched).",
+    "Checked 2026-12-03: unverified, Chandogya Upanishad clay teaching and Tao Te Ching line: paraphrases only, not checked against texts.",
+    "Checked 2026-12-03: unverified, Newton's 'absurd' letter: confirmed as a Bentley letter of 1692/3; the unit's paraphrase is fine, wording not re-quoted."
+   ]
+  }
+ ]
+}
