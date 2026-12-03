@@ -30,7 +30,7 @@
    "examples": [
     "Chlorine is added to city drinking water in tiny amounts to kill germs. Chlorine gas in the air is dangerous to breathe.",
     "The science of poisons is called toxicology. The science of medicines is called pharmacology. In most colleges the two are taught side by side.",
-    "The old Greek word 'pharmakon' meant both a remedy and a poison."
+    "The old Greek word 'pharmakon' could mean both a remedy and a poison."
    ],
    "perspectives": [],
    "one_view": "These are the everyday meanings of the two words. Where exactly one ends and the other begins is the question of the whole lesson.",
@@ -64,7 +64,7 @@
    ],
    "perspectives": [
     {
-     "who": "The Charaka Samhita, a founding text of Ayurveda, put together about 2,000 years ago",
+     "who": "The Charaka Samhita, a founding text of Ayurveda, put together about 2,000 years ago, by the usual dating",
      "explanation": "The text teaches that even a strong poison can become an excellent medicine when given in the proper way. A medicine wrongly used acts as a poison."
     },
     {
@@ -144,7 +144,7 @@
    "concept": "Some poisons build up: a tiny dose every day for years",
    "status": "defined",
    "definition": "A cumulative poison is one that the body removes very slowly, so that small daily doses add up over months or years.",
-   "description": "Not every poisoning is sudden. The body clears some substances so slowly that small daily amounts pile up. Lead is one. Lead from old paint, some factory waste and some coloured powders can enter a child bit by bit and harm the growing brain. In the early 1980s, the skin doctor K. C. Saha in Kolkata saw villagers with dark spots and hard patches on their skin. He traced them to arsenic, a poison that occurs naturally in some rocks, in water from deep hand-pumps. The chemist Dipankar Chakraborti then tested many thousands of wells across West Bengal. The water looked and tasted clean. The harm came from drinking it for years.",
+   "description": "Not every poisoning is sudden. The body clears some substances so slowly that small daily amounts pile up. Lead is one. Lead from old paint, some factory waste and some coloured powders can enter a child bit by bit and harm the growing brain. In the early 1980s, the skin doctor K. C. Saha in Kolkata saw villagers with dark spots and hard patches on their skin. He traced them to arsenic, a poison that occurs naturally in some rocks, in water from deep hand-pumps. The chemist Dipankar Chakraborti then tested tens of thousands of water samples from wells across West Bengal. The water looked and tasted clean. The harm came from drinking it for years.",
    "examples": [
     "The World Health Organization says no level of lead in the blood is known to be safe for children.",
     "Khesari dal, a hardy pulse, is harmless as a small part of meals. In past famines, families who had little else ate it as their main food for months, and many were left with weak legs. India restricted its sale for decades.",
@@ -189,7 +189,7 @@
    "concept": "Many medicines began as a plant's own defence, and healers found them long before chemists did",
    "status": "defined",
    "definition": "Plants make strong chemicals to protect themselves from being eaten. People in many lands learnt to use some of these, in small doses, as medicines.",
-   "description": "A plant cannot run from a caterpillar. Many plants defend themselves with chemicals that upset the body of an animal who eats them. In a small dose, some of these chemicals do something useful in a human body. Healers found many of them by long experience. Ayurvedic texts describe the root of sarpagandha for calming the mind. In 1949 the Mumbai heart doctor Rustom Jal Vakil reported careful tests showing that it lowered high blood pressure, and a medicine was made from it. In China in the early 1970s, Tu Youyou searched old remedy books for a cure for malaria. A handbook written about 1,600 years ago gave her the clue to prepare a wormwood plant with cold water. The medicine she found has saved lakhs of lives.",
+   "description": "A plant cannot run from a caterpillar. Many plants defend themselves with chemicals that upset the body of an animal who eats them. In a small dose, some of these chemicals do something useful in a human body. Healers found many of them by long experience. Ayurvedic texts describe the root of sarpagandha for calming the mind. In 1949 the Mumbai heart doctor Rustom Jal Vakil reported careful tests showing that it lowered high blood pressure, and a medicine was made from it. In China in the early 1970s, Tu Youyou searched old remedy books for a cure for malaria. A handbook written about 1,700 years ago gave her the clue to prepare a wormwood plant with cold water. The medicine she found has saved lakhs of lives.",
    "examples": [
     "Willow bark was chewed for pain in many old cultures. A medicine based on its active substance, aspirin, was made at the Bayer company in 1897. The chemist Felix Hoffmann is usually credited. His colleague Arthur Eichengrün later said the work was done under his direction, and some historians agree.",
     "The pink periwinkle grows by roadsides all over India. It is called nithyakalyani in Tamil and sadabahar in Hindi. In the 1950s and 1960s a medicine made from this plant greatly raised the number of children who survive a kind of blood cancer. Never eat the plant: the leaves are poisonous.",
@@ -259,7 +259,7 @@
    "concept": "A vaccine is a small, safe lesson for the body's defences",
    "status": "defined",
    "definition": "A vaccine contains a weakened or killed germ, or a harmless part of one. It teaches the body to recognise that germ, so that the body can fight the real one quickly.",
-   "description": "Your body learns to fight a germ by meeting that germ. A vaccine lets the body learn without the danger of the illness. Here the dose idea returns in a new form. A whole, living smallpox virus could kill. A weakened relative, or a harmless piece, gives the lesson without the disease. Long before modern vaccines, people in India, China, Africa and Turkey protected children against smallpox by scratching in a little matter from a mild case. In 1796 the English doctor Edward Jenner tested a safer method, using the milder cowpox. Smallpox was declared gone from the whole world in 1980. India has had no polio since 2011.",
+   "description": "Your body learns to fight a germ by meeting that germ. A vaccine lets the body learn without the danger of the illness. Here the dose idea returns in a new form. A whole, living smallpox virus could kill. A weakened relative, or a harmless piece, gives the lesson without the disease. Long before modern vaccines, people in India, China, Africa and Turkey protected children against smallpox by scratching in a little matter from a mild case. In 1796 the English doctor Edward Jenner tested a safer method, using the milder cowpox. Smallpox was declared gone from the whole world in 1980. India has had no new polio case since January 2011.",
    "examples": [
     "Most side effects of vaccines are mild and short: a sore arm, or a day of fever.",
     "Serious side effects are rare, and they are real. Very rarely, the live polio drops themselves caused paralysis. This is one reason many countries have moved to an injected polio vaccine made from killed virus.",
@@ -308,7 +308,7 @@
     },
     {
      "who": "Homeopaths, and the scientific reviews of homeopathy",
-     "explanation": "Homeopaths hold that a substance diluted many times over still carries a healing effect, and many patients report feeling better. Large reviews, such as one by Australia's medical research council in 2015, found no effect beyond that of a dummy pill. Chemists add that at the usual dilutions not one molecule of the starting substance is left."
+     "explanation": "Homeopaths hold that a substance diluted many times over still carries a healing effect, and many patients report feeling better. Large reviews, such as one by Australia's medical research council in 2015, found no reliable evidence that it works for any health condition. Chemists add that at the usual dilutions not one molecule of the starting substance is left."
     }
    ],
    "art": "A table with a mortar and herbs, a jar of mineral powders, a strip of tablets and a small vial of sugar pills, and above them all a single question: 'How do we know?'",
@@ -352,7 +352,7 @@
    "examples": [
     "Some foods are poisonous until cooked properly. Raw or half-cooked rajma can cause vomiting, so the beans are soaked and boiled hard. Tapioca root, called kappa in Kerala, is peeled and boiled to remove a substance that gives off cyanide.",
     "A potato that has turned green in the light holds more of a natural poison in the skin. Cooks cut the green part away or throw the potato out.",
-    "Parthenium, a weed with small white flowers that has spread across India, gives many people an itchy rash when touched.",
+    "Parthenium, a weed with small white flowers that has spread across India, gives many people an itchy skin rash.",
     "Wash your hands after handling garden plants, and never use a twig from an unknown shrub to stir or skewer food."
    ],
    "perspectives": [
@@ -372,9 +372,9 @@
    "concept": "Venom is injected, and poison is eaten or touched: the snakes, scorpions and toads of India",
    "status": "defined",
    "definition": "Venom is a poison that an animal delivers by biting or stinging. A poisonous animal, by contrast, harms those who eat or touch them.",
-   "description": "A cobra is venomous: the venom is pushed in through hollow teeth. A toad is poisonous: glands in the skin ooze a bitter substance that sickens an animal who bites the toad. India has about 300 kinds of snakes, and most are harmless to people. Four cause most serious bites: the spectacled cobra, the common krait, Russell's viper and the saw-scaled viper. A snake makes venom to catch food such as rats, and bites a person only when stepped on, grabbed or cornered. Snakes eat the rats who eat stored grain, so farmers gain from them. The rule is the same as for plants. Look from a distance. Never touch, even a snake who seems dead.",
+   "description": "A cobra is venomous: the venom is pushed in through hollow teeth. A toad is poisonous: glands in the skin ooze a bitter substance that sickens an animal who bites the toad. India has roughly 300 kinds of snakes by the usual count, and most are harmless to people. Four cause most serious bites: the spectacled cobra, the common krait, Russell's viper and the saw-scaled viper. A snake makes venom to catch food such as rats, and bites a person only when stepped on, grabbed or cornered. Snakes eat the rats who eat stored grain, so farmers gain from them. The rule is the same as for plants. Look from a distance. Never touch, even a snake who seems dead.",
    "examples": [
-    "By some estimates, about 50,000 people in India die of snakebite in a year. Most of them live in villages far from a hospital. With quick hospital care, most bitten people recover, which is why the steps below matter.",
+    "A large study of deaths across India, the Million Death Study, estimated about 58,000 snakebite deaths a year from 2000 to 2019. Other estimates are lower. Most of them live in villages far from a hospital. With quick hospital care, most bitten people recover, which is why the steps below matter.",
     "The only cure for a venomous bite is antivenom. It is made by giving a horse small, rising doses of venom, which harm the horse little. The defensive substances that the horse's blood makes are then collected. The French doctor Albert Calmette developed the method in the 1890s.",
     "Near Chennai, a cooperative of the Irula people, founded in 1978, catches snakes, collects venom for India's antivenom makers and releases the snakes again.",
     "In Maharashtra in the 1980s, the village doctor Himmatrao Bawaskar worked out a treatment for the sting of the Indian red scorpion. It sharply cut the number of deaths."
@@ -412,11 +412,11 @@
    "concept": "Other animals use medicines and poisons too",
    "status": "defined",
    "definition": "Many animals choose particular plants when ill, or borrow poisons from plants for their own defence. The study of this is called zoopharmacognosy.",
-   "description": "People are not the only animals who know about doses. In 1987, in Tanzania, the scientist Michael Huffman and the tracker and healer Mohamedi Seifu Kalunde watched a sick chimpanzee. She chewed the bitter inside of a shrub that chimpanzees normally avoid, and by the next day she had recovered. People of the region use the same plant for stomach troubles. In India, the caterpillar of the plain tiger butterfly feeds on erukku, the milkweed whose sap is poisonous. The caterpillar stores the poison, and the grown butterfly keeps that poison. A bird who eats one is sick and learns to leave the orange wings alone. The slow loris of North-east India is one of the very few venomous mammals.",
+   "description": "People are not the only animals who know about doses. In 1987, in Tanzania, the scientist Michael Huffman and the tracker and healer Mohamedi Seifu Kalunde watched a sick chimpanzee. She chewed the bitter inside of a shrub that chimpanzees normally avoid, and by the next day she had recovered. People of the region use the same plant for stomach troubles. In India, the caterpillar of the plain tiger butterfly feeds on erukku, the milkweed whose sap is poisonous. The caterpillar stores some of the poison, and the grown butterfly can keep some of the poison. A bird who eats one may be sickened and may learn to leave the orange wings alone. The slow loris of North-east India is one of the very few venomous mammals.",
    "examples": [
-    "In 2024 scientists reported a wild orangutan in Indonesia, named Rakus. He chewed the leaves of a healing vine and pressed the paste on a wound on his face. The wound closed within days.",
+    "In 2024 scientists reported a wild orangutan in Indonesia, named Rakus. He chewed the leaves of a healing vine and pressed the paste on a wound on his face. The wound closed within days, and a month later only a faint scar was left.",
     "Dogs and cats sometimes eat grass and then vomit. Whether they do this as a remedy is not settled.",
-    "Several harmless Indian butterflies have wings that copy the plain tiger's pattern, and birds avoid them too."
+    "Several harmless Indian butterflies have wings that copy the plain tiger's pattern, and birds often avoid them too."
    ],
    "perspectives": [
     {
@@ -502,7 +502,7 @@
    "claim": "A substance diluted until none of it is left can still cure.",
    "who": "Samuel Hahnemann, who founded homeopathy in 1796, and homeopaths today",
    "for": "Many patients, in India and elsewhere, say they have been helped. The remedies cause almost no side effects, and homeopaths give patients long and careful attention.",
-   "against": "Large reviews of trials have found no effect beyond that of a dummy pill. Chemistry and physics give no way for water to keep a healing effect of something no longer in it. The danger is that a serious illness may go without effective treatment.",
+   "against": "Large reviews of trials have found no reliable evidence that it works better than a dummy pill. Chemistry and physics give no way for water to keep a healing effect of something no longer in it. The danger is that a serious illness may go without effective treatment.",
    "status": "rejected",
    "context": "Homeopathy is widely used in India and officially recognised. It is described here respectfully, with the evidence stated as it stands."
   }
@@ -598,7 +598,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For most of history, in most lands, people sorted substances into two kinds: remedies, which were good, and poisons, which were evil in themselves. It was believable, because hemlock killed and honey did not. A second belief went with it: if a little medicine helps, more will help faster. Healers who worked with strong plants knew better. About 2,000 years ago the Charaka Samhita taught that a poison rightly used becomes a medicine. About 1538 Paracelsus, attacked for giving patients mercury, answered that only the dose makes a thing a poison. In 1785 the English doctor William Withering published ten years of patient records on foxglove, a remedy he had learnt of from a village woman healer. He showed how close the helpful dose lay to the harmful one. In 1814 Mathieu Orfila, in Paris, tested poisons step by step on animals and founded toxicology. In 1961 Frances Kelsey's refusal to pass thalidomide showed that every new medicine must prove its safe dose before it is sold.",
+  "story": "For most of history, in most lands, people sorted substances into two kinds: remedies, which were good, and poisons, which were evil in themselves. It was believable, because hemlock killed and honey did not. A second belief went with it: if a little medicine helps, more will help faster. Healers who worked with strong plants knew better. About 2,000 years ago the Charaka Samhita taught that a poison rightly used becomes a medicine. About 1538 Paracelsus, attacked for giving patients mercury, answered that only the dose makes a thing a poison. In 1785 the English doctor William Withering published about ten years of patient records on foxglove. He had learnt of this remedy from a village woman healer. He showed how close the helpful dose lay to the harmful one. In 1814 Mathieu Orfila, in Paris, tested poisons step by step on animals and founded toxicology. In 1960 and 1961 Frances Kelsey's refusal to pass thalidomide showed that every new medicine must prove its safe dose before it is sold.",
   "who": "The authors of the Charaka Samhita, Paracelsus, William Withering and the unnamed woman healer, Mathieu Orfila, Frances Oldham Kelsey",
   "when": "About 2,000 years ago to 1961",
   "wrong_idea": "People thought medicines and poisons were two different kinds of substance. They also thought that taking extra medicine works faster. Both ideas fitted everyday experience. Familiar remedies seemed harmless, and familiar poisons always seemed to harm."
@@ -713,83 +713,11 @@
   "note": "The deep fields are written on paper only and nothing was tried at home. The main investigation uses only moong seeds, kitchen salt, water, four bowls and cloth. No medicine is used in any test, nothing is tasted, and the child never handles a medicine alone. The seed result is hedged with 'usually', because salt brands, spoon sizes and room temperature differ. This lesson gives no dosing advice anywhere: it says only that a grown-up and a doctor choose the dose. The emergency card gives 112 first and 'a doctor or the nearest hospital', and gives no poison-line number. Snakebite first aid is limited to: keep still, get to a hospital, call 112. Nothing in the lesson mentions self-harm. Traditional systems are described without shaming, and the evidence is stated as it stands. No quiz answer should rest on a fact in the verify list.",
   "main_investigation": "The Pinch and Spoonful Test: four bowls, each with a folded cloth and 10 moong seeds. Four tumblers of water (about 200 millilitres each) are prepared: plain, with one pinch of salt, with half a level teaspoon of salt, and with two level teaspoons of salt. The child guesses which seeds will sprout. Each cloth is wetted with three tablespoons from its own tumbler, labelled, and covered with a plate so that the water does not dry off. Day 1: set up. Day 2: look, and add one spoon from the same tumbler if a cloth is drying. Day 3: count the sprouted seeds in each bowl and compare the longest root. In cool weather, count on Day 4 or Day 5. If fewer than 7 of the 10 plain-water seeds have sprouted by then, the seeds are old: start again with fresh ones. Nothing is tasted. Hands are washed afterwards. The salt-bowl seeds go in the compost or the bin, and the salt water goes down the sink.",
   "verify": [
-   "The Greek word 'pharmakon' meaning both remedy and poison",
-   "Chlorine in drinking water, and chlorine gas being harmful",
-   "A teaspoon holding about 5 millilitres and household spoons varying widely",
-   "Deaths from drinking many litres of water quickly in contests",
-   "Pear seeds containing a trace of a cyanide-releasing substance",
-   "Vitamin A harm in very large doses, oxygen causing fits in divers under pressure, iron tablet poisoning in small children",
-   "The Charaka Samhita teaching on poison and medicine, and its date of about 2,000 years ago",
-   "Paracelsus writing about 1538 that the dose makes the poison, in defence of his use of mercury",
-   "No known safe level of lead in children's blood (World Health Organization)",
-   "Liver harm from overdose of a common fever medicine, with delayed signs",
-   "Foxglove heart medicine having a narrow safe range",
-   "Chocolate, onions and grapes harming dogs, and a human pain medicine being deadly to cats",
-   "Diclofenac and India's vultures",
-   "Genetic differences in how people handle medicines",
-   "Insulin being digested if swallowed",
-   "Carbon monoxide from fires in closed rooms",
-   "K. C. Saha and Dipankar Chakraborti's work on arsenic in West Bengal in the 1980s and after",
-   "Khesari dal, lathyrism and India's long restriction on its sale",
-   "Botulinum toxin as the most powerful known poison and its medical use",
-   "Curare and its use in surgery since the 1940s",
-   "Warfarin sold as rat poison from the late 1940s and later used as a medicine",
-   "A blood-pressure medicine designed from Brazilian pit viper venom in the 1970s",
-   "Zhang Tingdong, Harbin, and arsenic trioxide for a blood cancer",
-   "Sarpagandha in Ayurveda and Rustom Jal Vakil's 1949 report",
-   "Tu Youyou, the handbook of about 1,600 years ago (Ge Hong) and the cold-water clue",
-   "Aspirin 1897, Felix Hoffmann, and Arthur Eichengrün's claim",
-   "Periwinkle medicines of the 1950s and 1960s for childhood blood cancer, and the plant being poisonous",
-   "Quinine from cinchona as the main malaria medicine for about three hundred years",
-   "The turmeric patent of 1995 and its cancellation in 1997 after India's challenge, and R. A. Mashelkar's part",
-   "Thalidomide: sold in the late 1950s, seemed harmless in rats, thousands of babies harmed, Frances Oldham Kelsey's refusal",
-   "J. W. Trevan's 1927 test",
-   "India's 2014 ban on cosmetics testing on animals",
-   "Organs on chips",
-   "Peter Singer 1975, and Russell and Burch 1959",
-   "Fleming 1928 and his 1945 warning on resistance",
-   "Florey, Chain and Heatley around 1940",
-   "Yellapragada Subbarow leading the laboratory where an early broad-acting antibiotic was found in the 1940s",
-   "The red line on antibiotic strips in India since 2016",
-   "The Chennai Declaration of 2012",
-   "Smallpox inoculation in India, China, Africa and Turkey before Jenner, the 1767 British account from Bengal, Onesimus in Boston in 1721",
-   "Jenner 1796, smallpox declared eradicated in 1980, India's last polio case in 2011",
-   "Live polio drops very rarely causing paralysis, and the move to injected vaccine",
-   "The 1998 vaccine and autism paper being withdrawn, and large studies finding no link",
-   "India's recognised systems: Ayurveda, Siddha, Unani, Sowa-Rigpa, yoga and naturopathy, homeopathy",
-   "Homeopathy begun in 1796 by Samuel Hahnemann",
-   "Dilip Mahalanabis 1971 and Hemendra Nath Chatterjee 1953 on oral rehydration",
-   "Turmeric's active substance being poorly absorbed, and unclear trials",
-   "Robert Saper 2004: about one in five Ayurvedic products bought in Boston contained lead, mercury or arsenic",
-   "Honey not to be given to babies under one year",
-   "Ashok Vaidya and the approach of starting from traditional use",
-   "Australia's 2015 review of homeopathy",
-   "Reports of liver harm linked to some herbal products in India, and makers disputing them",
-   "Camphor causing fits in young children, and kerosene in drink bottles as a common cause of child poisoning in India",
-   "Bleach mixed with acid toilet cleaner releasing chlorine",
-   "Oleander acting on the heart, datura, gunja seeds used as goldsmiths' weights, castor seed poisonous while the oil is not, flame lily as state flower of Tamil Nadu and poisonous",
-   "Raw rajma causing vomiting, tapioca root needing peeling and boiling, green potatoes, parthenium rash",
-   "About 300 snake species in India, most harmless to people, and the four main venomous ones",
-   "About 50,000 snakebite deaths a year in India",
-   "Albert Calmette and antivenom in the 1890s, and horses given rising doses",
-   "The Irula cooperative near Chennai, founded 1978, snakes released after venom collection",
-   "Himmatrao Bawaskar's scorpion sting treatment in the 1980s",
-   "Kartik Sunagar's studies of regional venom differences from 2019",
-   "Snakes sometimes biting without injecting venom",
-   "112 as India's emergency number",
-   "Advice not to induce vomiting and to take the container to hospital",
-   "Michael Huffman and Mohamedi Seifu Kalunde, 1987, Tanzania",
-   "Plain tiger caterpillars on milkweed and birds learning to avoid them, and look-alike butterflies",
-   "Slow loris as a venomous mammal found in North-east India",
-   "The orangutan Rakus, reported in 2024",
-   "Edward Calabrese on hormesis, and Laura Vandenberg on low-dose effects of hormone-like chemicals",
-   "David Bailey 1989 and grapefruit juice",
-   "Widukind Lenz and William McBride, 1961",
-   "William Withering 1785, ten years of records, and the village woman healer",
-   "Mathieu Orfila 1814",
-   "The Thirukkural's teaching on eating in measure",
-   "The Buddha's teaching to Sona about the lute",
-   "The churning of the ocean and the poison rising first"
+   "Checked 2026-12-03: unverified after repeated searches, the narrow safe range of the foxglove heart medicine (digoxin); stated as a general fact only, no figures given",
+   "Checked 2026-12-03: unverified after repeated searches, the Greek word 'pharmakon' meaning both remedy and poison (text now says 'could mean')",
+   "Checked 2026-12-03: unverified after repeated searches, birds being sickened by plain tiger butterflies and learning to avoid them (text now says 'may')",
+   "Checked 2026-12-03: unverified after repeated searches, the Buddha's lute teaching to Sona as given in the Pali scriptures (told only as a teaching, no quoted wording)",
+   "Checked 2026-12-03: unverified after repeated searches, the churning of the ocean with the poison rising first, in the Mahabharata and the Puranas (told as a story, not a claim of science)"
   ],
   "flashcard_words": [
    "medicine",
@@ -1029,7 +957,7 @@
   },
   {
    "term": "Homeopathy",
-   "meaning": "A system of medicine begun in Germany in 1796, which uses very diluted substances. Large reviews have found no effect beyond a dummy pill.",
+   "meaning": "A system of medicine begun in Germany in 1796, which uses very diluted substances. Large reviews have found no reliable evidence that it works better than a dummy pill.",
    "example": "Homeopathy is officially recognised in India and used by many families.",
    "art": "Tiny bottles in a row beside a dropper."
   },
@@ -3057,7 +2985,7 @@
    "art": "A roadside bush with pink flowers, seen from the path."
   },
   {
-   "text": "If you see a plain tiger butterfly, look at her orange wings from a distance. Notice that she flies slowly. A bird who eats one is sickened by the poison stored from her caterpillar's plant, and learns to avoid her.",
+   "text": "If you see a plain tiger butterfly, look at her orange wings from a distance. Notice that she flies slowly. A bird who eats one may be sickened by the poison stored from her caterpillar's plant, and may learn to avoid her.",
    "art": "An orange butterfly resting on a milkweed plant, with a bird watching."
   }
  ],
