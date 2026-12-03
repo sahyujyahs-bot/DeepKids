@@ -111,8 +111,8 @@ Think of a hanging mobile over a baby's cot. Each rod can spin where it hangs, a
 **Definition:** A feature that a group shares because their common ancestor had it is a clue to relatedness. Such features make nested groups, which means groups inside bigger groups.
 
 Take a rohu, a frog, a gecko, a crow, a cat, a bat and yourself. All seven have a backbone. Six of the seven have four limbs, and the rohu has fins. Of those six, five begin life wrapped in a bag of water, inside a shelled egg or inside the mother. The frog begins as jelly eggs in a pond. Of those five, three have hair and feed their babies milk. Each feature draws a circle inside the circle before. That is the pattern a family makes: a new feature appears in one ancestor, and all the descendants inherit it. Each circle becomes one fork on the tree.
-- e.g. Animals with backbones are called vertebrates. About 70,000 species are known.
-- e.g. Animals with hair and milk are called mammals. About 6,000 species are known, from the tiny shrew to the blue whale.
+- e.g. Animals with backbones are called vertebrates. About 77,000 species are known.
+- e.g. Animals with hair and milk are called mammals. About 6,500 species are known, from the tiny shrew to the blue whale.
 - e.g. Look at a crow's legs. They are covered in scales, like a gecko's skin. Scales are a clue that birds and lizards share an ancestor.
 - e.g. Features do not make this tidy pattern in things that people design. Try sorting vehicles: wheels, engines and seats cross over in every direction.
 ### The same bones lie inside an arm, a wing and a flipper · *defined*
@@ -150,7 +150,7 @@ A mushroom stays in one place and grows from the ground, so for centuries people
 **Definition:** All species alive today sit at the tips of the tree. Each has an unbroken line of ancestors of the same age, reaching back to the first cells. No tip is higher than another.
 
 People often picture life as a ladder, with bacteria on the bottom rung and humans on the top. A tree is a different shape. A bacterium alive today is not an ancestor of yours. They are a cousin, at a tip, just as you are. Their line has been changing for as long as yours, more than 350 crore years. Their line took a different way, and that way works. Bacteria live in boiling springs, in ice and inside you. If you measure by numbers, by age or by places lived in, bacteria come first. The words 'higher' and 'lower' say what the speaker admires. They do not describe the tree. Here, time means years counted from rocks and from changes in DNA, and science has no final answer about what time itself is.
-- e.g. A spoon of garden soil can hold as many bacterial cells as there are people in India, or more.
+- e.g. A teaspoon of garden soil can hold hundreds of millions of bacterial cells, and up to about a billion. That is close to the number of people in a very big country.
 - e.g. A fern is not an 'early try' at a mango tree. Ferns alive today have had as long to change as mango trees have.
 - e.g. Charles Darwin once wrote himself a reminder never to use the words 'higher' and 'lower' for living beings.
 - **Aristotle, the Greek philosopher of the 300s BCE, and the 'great chain of being' taught in Europe for many centuries after him:** Living beings can be ranked in one line from the least to the most perfect, with humans near the top. This fitted what people saw, since humans build cities and other beings do not.

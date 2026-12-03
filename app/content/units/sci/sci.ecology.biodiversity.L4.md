@@ -92,11 +92,11 @@ Picture two balconies, each with 20 plants. On the first there are 5 tulsi, 5 hi
 
 Scientists have named about 20 lakh species so far. How many are still unnamed? In 1982 the American insect scientist Terry Erwin tried to find out. In Panama he blew insect-killing fog into the tops of 19 trees of one species and collected everything that fell. He found about 1,200 species of beetles. He guessed how many of them lived only on that kind of tree, and multiplied by the number of tropical tree species. His answer was about 3 crore species of insects and their relatives. Many scientists thought his guesses were too high. A study in 2011 led by Camilo Mora estimated about 87 lakh species, not counting bacteria. Nobody knows.
 - e.g. The Zoological Survey of India lists about one lakh species of animals recorded in India so far.
-- e.g. More than half of all named species are insects.
+- e.g. Nearly half of all named species are insects.
 - e.g. Erwin's method killed the insects he counted. Many scientists today use camera traps, sound recorders and traces of DNA left in water or soil, which harm no one.
 - e.g. For bacteria, the estimates run from lakhs to many crores of kinds, because scientists do not agree on what a species of bacteria is.
 - **Terry Erwin, 1982:** The tree-tops of the tropics hold far more insects than anyone has named. A bold estimate, even a rough one, shows how little we know.
-- **Nigel Stork and other insect scientists who checked Erwin's sums:** Fewer beetles are tied to one kind of tree than Erwin assumed. With better figures, the total comes out nearer 50 to 60 lakh insect species.
+- **Nigel Stork and other insect scientists who checked Erwin's sums:** Fewer beetles are tied to one kind of tree than Erwin assumed. With better figures, by some later estimates the total comes out nearer 50 to 60 lakh insect species.
 - **Camilo Mora and his team, 2011:** In well-studied groups, the numbers of big groups and small groups follow a pattern. Stretching that pattern to all life gives about 87 lakh species. Critics answer that the pattern may not hold for the least known groups.
 ### India is a megadiverse country · *defined*
 **Definition:** A megadiverse country is one of the 17 countries that together hold most of the world's species. India is one of them.

@@ -101,7 +101,7 @@
    "concept": "Green cells hold chloroplasts, who are descended from free-living bacteria",
    "status": "defined",
    "definition": "A chloroplast is a small green body inside a plant cell where sunlight is used to make sugar. Chloroplasts descend from bacteria who came to live inside a larger cell very long ago.",
-   "description": "A leaf is green because many of the cells hold small green bodies called chloroplasts, often 20 to 100 in one cell. Inside a chloroplast, light is used to join water with carbon dioxide, a gas in the air, to make sugar. Chloroplasts are surprising. They have a little DNA of their own. They divide in two by themselves. They are the size and shape of certain bacteria who make food from light. In 1905 the Russian botanist Konstantin Mereschkowski proposed that chloroplasts were once such bacteria, swallowed by a larger cell and kept alive. In 1967 the American scientist Lynn Margulis argued the case in full. For years many scientists rejected it. Comparisons of DNA later showed that it was right.",
+   "description": "A leaf is green because many of the cells hold small green bodies called chloroplasts, from about 20 to well over 100 in one cell. Inside a chloroplast, light is used to join water with carbon dioxide, a gas in the air, to make sugar. Chloroplasts are surprising. They have a little DNA of their own. They divide in two by themselves. They are the size and shape of certain bacteria who make food from light. In 1905 the Russian botanist Konstantin Mereschkowski proposed that chloroplasts were once such bacteria, swallowed by a larger cell and kept alive. In 1967 the American scientist Lynn Margulis argued the case in full. For years many scientists rejected it. Comparisons of DNA later showed that it was right.",
    "examples": [
     "Root cells, which live in the dark, have the same DNA as leaf cells but make no green chloroplasts.",
     "A potato left in light turns green at the skin, as cells there build chloroplasts.",
@@ -165,7 +165,7 @@
    "description": "Each pair of bean-shaped cells in the leaf skin surrounds a pore, called a stoma. The two cells are guard cells. When light falls on a leaf, the guard cells pump in a mineral called potassium from their neighbours. Water follows the potassium in. The guard cells swell. Their walls are thicker on the side that faces the pore, and bands of cellulose wrap round them like hoops round a barrel. So a swelling guard cell cannot get fatter. Each cell gets longer and bends like a banana, and a gap opens between the two. When the cells lose water, they straighten and the pore shuts. The underside of a leaf often has 100 to 300 stomata in each square millimetre.",
    "examples": [
     "Blow up a long balloon with a strip of sticky tape down one side. The balloon curves, because the taped side cannot stretch. A guard cell bends for the same reason.",
-    "A pore, fully open, is about one hundredth of a millimetre long.",
+    "A pore, fully open, is roughly one hundredth to four hundredths of a millimetre long, depending on the plant.",
     "When roots sense dry soil, they send a chemical signal up to the leaves, and the guard cells close the pores before the leaf has wilted."
    ],
    "perspectives": [
@@ -185,9 +185,9 @@
    "concept": "A leaf cannot take in air without losing water",
    "status": "defined",
    "definition": "Transpiration is the loss of water as vapour from a plant, mostly through open stomata.",
-   "description": "A leaf needs carbon dioxide from the air to make sugar. The wax coat keeps air out, so the gas enters through open stomata. But the inside of a leaf is wet, and the air outside is usually drier. So whenever the pores are open, water escapes as vapour, which is water in the form of a gas. This loss is called transpiration. A leaf cannot have one without the other. For every bit of carbon dioxide a plant takes in, the plant loses several hundred times as much water by weight. More than 95 parts in every 100 of the water a plant takes from the soil passes out through the leaves. So a plant must keep choosing between making food and saving water.",
+   "description": "A leaf needs carbon dioxide from the air to make sugar. The wax coat keeps air out, so the gas enters through open stomata. But the inside of a leaf is wet, and the air outside is usually drier. So whenever the pores are open, water escapes as vapour, which is water in the form of a gas. This loss is called transpiration. A leaf cannot have one without the other. For every bit of carbon dioxide a plant takes in, the plant can lose 200 to 400 molecules of water. More than 95 parts in every 100 of the water a plant takes from the soil passes out through the leaves. So a plant must keep choosing between making food and saving water.",
    "examples": [
-    "One maize plant is reported to give off roughly 200 litres of water in a growing season.",
+    "Field studies suggest that one maize plant gives off tens of litres of water in a growing season.",
     "A large tree on a hot day can give off several hundred litres.",
     "Tie a clear, dry plastic bag over a leafy twig of a potted plant in the morning. By afternoon the inside of the bag is usually misted with drops.",
     "The water a forest gives off cools the air and feeds clouds. A large share of the rain over a great forest fell on the forest before and was breathed out by trees."
@@ -216,7 +216,7 @@
    "concept": "Xylem is a set of pipes that carries water and minerals up from the roots",
    "status": "defined",
    "definition": "Xylem is the tissue that carries water and dissolved minerals from the roots to every other part of the plant. Its pipes are made of the empty walls of dead cells.",
-   "description": "Water enters at the roots and leaves at the leaves. Between them it travels in xylem. To make a xylem pipe, a line of long cells thickens their walls with lignin. Then the cells die, and their contents and end walls clear away. What is left is a hollow tube, open from end to end. The widest xylem pipes are about as wide as a thick hair, and many are far thinner. A tree trunk holds lakhs of them. In a tree, the wood is xylem. Only the outer rings carry water. The inner wood is blocked and serves to hold the tree up.",
+   "description": "Water enters at the roots and leaves at the leaves. Between them it travels in xylem. To make a xylem pipe, a line of long cells thickens their walls with lignin. Then the cells die, and their contents and end walls clear away. What is left is a hollow tube, open from end to end. The widest xylem pipes, in some vines and oaks, are as wide as a few hairs side by side, and many are far thinner. A tree trunk holds lakhs of them. In a tree, the wood is xylem. Only the outer rings carry water. The inner wood is blocked and serves to hold the tree up.",
    "examples": [
     "A grown-up can stand a stalk of celery or a white flower in water coloured with food colour. Within some hours the colour usually shows in the leaf veins or petals. It has travelled in the xylem.",
     "Water can move up the xylem of a tree at anything from less than a metre to many metres in an hour.",
@@ -260,7 +260,7 @@
    "definition": "The cohesion-tension theory says that water evaporating from the leaves pulls on the water in the xylem. Water holds together strongly, so it is pulled up as an unbroken thread.",
    "description": "Sucking on a straw can lift water about 10 metres and no more, because it is really the air outside that pushes the water up. The tallest trees are over 100 metres. In 1894 Henry Dixon and John Joly in Ireland gave an answer. As water evaporates from the wet walls of leaf cells, more is drawn from the xylem behind. Water molecules cling to each other strongly, which is called cohesion. So the whole thread of water, from leaf to root, is pulled up like a rope. Earlier, the German botanist Eduard Strasburger had stood tall cut trees in poison that killed every living cell. They still drew liquid to the top. So living pumps in the stem are not needed. We think this is how tall trees lift water, but not everyone has agreed.",
    "examples": [
-    "In 1965 Per Scholander sealed leafy twigs in a strong chamber and measured how hard the water in them was being pulled. He found pulls of ten to twenty times the pressure of the air, or more, as the theory needs.",
+    "In 1965 Per Scholander sealed leafy twigs in a strong chamber and measured how hard the water in them was being pulled. He found pulls from about 4 to 80 times the pressure of the air. Many were 10 to 20 times or more, as the theory needs.",
     "A tree trunk gets very slightly thinner on a hot afternoon, when the pull is strongest, and swells back at night. Sensitive bands round trunks record this.",
     "A water thread under such a pull can snap, leaving a bubble. Microphones pressed to drying stems pick up tiny clicks as threads break."
    ],
@@ -342,7 +342,7 @@
    "concept": "A plant senses and decides, pore by pore",
    "status": "idea",
    "definition": "Guard cells take in several kinds of information at once, such as light, dryness and carbon dioxide. The stoma opens more or less as a result. Whether to call this deciding is a matter on which scientists differ.",
-   "description": "Plants sense and remember. Whether they decide is the question. Each pair of guard cells senses blue light and the carbon dioxide inside the leaf. They also sense the dryness of the air and chemical signals from the roots. Each pair weighs these and sets the pore wide, narrow or shut. A plant who has been through a dry spell often keeps the stomata more closed in the next one, even after watering. Many plant scientists describe all this as automatic chemistry and avoid the word 'decide'. Old Indian thinkers held that plants are living beings who feel. In the Shanti Parva of the Mahabharata, the sage Bhrigu argues that trees feel heat and touch, since they droop, turn and respond.",
+   "description": "Plants sense and remember. Whether they decide is the question. Each pair of guard cells senses blue light and the carbon dioxide inside the leaf. They also sense the dryness of the air and chemical signals from the roots. Each pair weighs these and sets the pore wide, narrow or shut. A plant who has been through a dry spell often keeps the stomata more closed in the next one, even after watering. Many plant scientists describe all this as automatic chemistry and avoid the word 'decide'. Old Indian thinkers held that plants are living beings who feel. In the Shanti Parva of the Mahabharata, the sage Bhrigu argues that trees have senses. He points to signs such as a creeper finding its way to a trunk.",
    "examples": [
     "Jain texts count plants as living beings with one sense, touch, and ask that they be harmed as little as possible.",
     "J. C. Bose built an instrument called the crescograph in the early 1900s. It magnified plant growth many thousand times. He argued that plants respond to their surroundings as animals do.",
@@ -388,7 +388,7 @@
    "concept": "People build with plant cell walls, and engineers copy the pipes",
    "status": "defined",
    "definition": "Fibres are long, thick-walled plant cells or bundles of them. Most of the plant materials people use are the walls that such cells leave behind.",
-   "description": "When you use wood, paper, cotton, jute, coir or bamboo, you are using cell walls. Paper is made by beating wood or old cloth in water until the cells separate, then lifting a thin layer on a screen and drying it. The cells cling to each other as they dry. By the usual account, paper was first made in China about 1,900 years ago. Coir is made from the husk of the coconut. The husk is soaked for months until the soft cells rot away, and the hard fibre cells are left. Engineers also copy what plants do. In 2008 Tobias Wheeler and Abraham Stroock built a 'synthetic tree' from a soft gel that pulled water up under tension, as a leaf does.",
+   "description": "When you use wood, paper, cotton, jute, coir or bamboo, you are using cell walls. Paper is made by beating wood or old cloth in water until the cells separate, then lifting a thin layer on a screen and drying it. The cells cling to each other as they dry. By the usual account, Cai Lun of China made improved paper about 1,900 years ago. Scraps of older paper, over 2,000 years old, have been found there too. Coir is made from the husk of the coconut. The husk is soaked for months until the soft cells rot away, and the hard fibre cells are left. Engineers also copy what plants do. In 2008 Tobias Wheeler and Abraham Stroock built a 'synthetic tree' from a soft gel that pulled water up under tension, as a leaf does.",
    "examples": [
     "Coir fibre cells are hollow and rich in lignin, so a coir rope floats and resists sea water. Kerala's boats were long tied together with it.",
     "Plywood is thin sheets of wood glued with the grain crossed, copying on a large scale the crosswise cellulose threads in a single wall.",
@@ -407,7 +407,7 @@
   },
   {
    "text": "Plants were once thought to move sap round and round like blood. They do not.",
-   "evidence": "In 1727 the English clergyman Stephen Hales measured the water that plants took up and the water that their leaves gave off. He found them nearly equal. He showed that most water goes in at the roots and out at the leaves in one direction. Sugar does move both ways, but in a separate tissue."
+   "evidence": "In 1727 the English clergyman Stephen Hales measured the water that plants took up and the water that their leaves gave off. He found that most of the water taken in was given off again. He showed that most water goes in at the roots and out at the leaves in one direction. Sugar does move both ways, but in a separate tissue."
   },
   {
    "text": "Stomata are found on fossil plants more than 40 crore years old.",
@@ -418,7 +418,7 @@
   {
    "claim": "Living cells in the stem pump sap upward by pulsing.",
    "who": "Jagadish Chandra Bose, in 1923",
-   "for": "Bose recorded rhythmic electrical and mechanical changes in stems with instruments more sensitive than any others of his time. Drugs that speed or slow an animal's heart seemed to speed or slow the rise of sap in his tests.",
+   "for": "Bose recorded rhythmic electrical and mechanical changes in stems. His instruments were more sensitive than any others of his time. He also tested anaesthetics and poisons on the pulsing, and reported that they changed it.",
    "against": "Strasburger's poisoned trees and later tests showed that dead stems lift water as well as living ones. Others could not repeat Bose's pumping results. His wider claim, that plants respond electrically to what happens to them, has been confirmed.",
    "status": "rejected",
    "context": "Bose is one of India's great scientists. On this point most scientists judged him wrong, and on plant signalling they later judged him right. Both are told here."
@@ -527,7 +527,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Before microscopes, people took a plant to be solid through and through, like clay shaped into a leaf. It was believable, because nothing smaller could be seen. In 1665 the English scientist Robert Hooke cut a thin slice of cork and looked at it through a microscope he had built. He saw rows of tiny empty boxes and called them 'cells', a word then used for small rooms. He was looking at dead walls. In the 1670s Nehemiah Grew in England and Marcello Malpighi in Italy, working apart, mapped the inside of roots, stems and leaves. They saw the pipes and the pores. Many then guessed that sap goes round a plant as blood goes round a body. In 1727 Stephen Hales measured the water entering and leaving plants and showed that it travels one way. In 1838 Matthias Schleiden argued that every part of every plant is made of cells. In 1894 Henry Dixon and John Joly explained how water could be pulled to the top of a tree.",
+  "story": "Before microscopes, people took a plant to be solid through and through, like clay shaped into a leaf. It was believable, because nothing smaller could be seen. In 1665 the English scientist Robert Hooke cut a thin slice of cork and looked at it through a microscope of his own design. He saw rows of tiny empty boxes and called them 'cells', a word then used for small rooms. He was looking at dead walls. In the 1670s Nehemiah Grew in England and Marcello Malpighi in Italy, working apart, mapped the inside of roots, stems and leaves. They saw the pipes and the pores. Many then guessed that sap goes round a plant as blood goes round a body. In 1727 Stephen Hales measured the water entering and leaving plants and showed that it travels one way. In 1838 Matthias Schleiden argued that every part of every plant is made of cells. In 1894 Henry Dixon and John Joly explained how water could be pulled to the top of a tree.",
   "who": "Robert Hooke, Nehemiah Grew, Marcello Malpighi, Stephen Hales, Matthias Schleiden, Henry Dixon, John Joly",
   "when": "1665 to 1894",
   "wrong_idea": "A plant is solid material all the way through, and sap goes round and round inside like blood. Both ideas fitted what the eye could see, and the second copied what had just been learnt about animals."
@@ -639,63 +639,7 @@
   "note": "The deep fields are written on paper only and nothing was tried at home. The main investigation uses four leaves picked by hand from one plant, petroleum jelly, thread and tape. No sharp tools are used by the child. Where a card mentions peeling leaf skin, cutting celery or stripping bark, a grown-up does it, or it is described only. The result of the Four Leaves Test is hedged with 'usually', because thick waxy leaves dry slowly and grass-like leaves have pores on both sides. The lesson never calls a plant or a cell 'it'. A family without a microscope uses the picture of leaf skin with the card. No quiz answer should rest on a fact in the verify list.",
   "main_investigation": "The Four Leaves Test: a grown-up helps the child pick four leaves of the same size from one broad-leaved plant such as hibiscus or money plant. The child guesses which will stay fresh longest. One leaf is left bare, one is smeared with petroleum jelly on the top only, one on the underside only, and one on both sides. Each cut stalk end is also sealed with jelly. The four are labelled and hung on a thread indoors, away from direct sun. Day 1: set up and draw each leaf. Day 2 and Day 3: look at the same time each day, and record limpness and curling. Day 4: compare and decide. The bare leaf and the top-greased leaf usually go limp first. If no difference shows by Day 4, which can happen with thick leaves or in very damp weather, wait two more days, or repeat with thinner leaves. Do not use grass, lotus or succulent leaves.",
   "verify": [
-   "Plant cell sizes of about 10 to 100 to a millimetre, and onion skin cells about a quarter of a millimetre long",
-   "A cotton fibre being a single cell 2 to 3 centimetres long",
-   "Hooke 1665, cork, the word 'cell', and his sum of more than a hundred crore cells in a cubic inch",
-   "Robert Brown naming the nucleus in 1831 from orchid cells",
-   "Root-tip cells dividing in under a day",
-   "Cytoplasm streaming visible in hydrilla leaf cells",
-   "Cellulose as the most plentiful material made by living beings, cotton nearly pure cellulose, lignin in wood",
-   "Cotton cloth from Indus valley sites more than 4,000 years old",
-   "Pressure in a firm plant cell being several times car tyre pressure",
-   "20 to 100 chloroplasts in a leaf cell",
-   "Mereschkowski 1905 and Margulis 1967, and 'about fifteen' rejections",
-   "Julius Sachs's three tissue systems in the 1870s, and Gottlieb Haberlandt's sorting by function in the 1880s",
-   "Rhoeo, lily and betel leaves peeling easily, and jigsaw-shaped skin cells",
-   "100 to 300 stomata per square millimetre on the underside of many leaves, and pore length of about one hundredth of a millimetre",
-   "Guard cell opening by potassium and water, thicker inner wall and hoop-like cellulose bands",
-   "Francis Lloyd 1908 starch idea, S. Imamura 1943, M. Fujino 1960s, R. A. Fischer 1968",
-   "Root signal (abscisic acid) closing stomata before wilting",
-   "Several hundred units of water lost for each unit of carbon dioxide gained, and more than 95% of water taken up being transpired",
-   "A maize plant giving off about 200 litres in a season, and a large tree several hundred litres on a hot day",
-   "Forests recycling a large share of their rain",
-   "Lotus stomata on the upper side, rice on both sides, cactus, pineapple and aloe opening at night, midday closing in hot dry weather",
-   "Ian Woodward 1987: fewer stomata on newer leaves in a 200-year collection",
-   "Older leaves signalling stomatal number to younger leaves",
-   "Xylem pipe widths and flow speeds as stated",
-   "Ernst Münch 1930, Robert Turgeon 2010, Michael Knoblauch 2016 (morning glory)",
-   "Aphid mouth-tube method for collecting phloem sap, 1950s",
-   "Jute as fibre from the phloem region of the stem",
-   "A straw or suction pump lifting water about 10 metres at most, and the tallest trees over 100 metres",
-   "Dixon and Joly 1894",
-   "Eduard Strasburger's poisoned trees still lifting liquid, about 1891",
-   "Per Scholander 1965 pressure chamber and pulls of ten to twenty and more atmospheres",
-   "Tree trunks shrinking slightly by day",
-   "Clicks from breaking water threads in drying stems",
-   "J. C. Bose's 1923 book and his pulsation idea, the crescograph, and later confirmation of electrical signalling in plants",
-   "Zimmermann's probe results and the 2004 reply signed by 45 scientists",
-   "Root pressure lifting water only a few metres, guttation on grass, colocasia and tomato, sap from a cut banana stump",
-   "F. C. Steward growing carrot plants from single cells in 1958",
-   "Tissue-culture banana plants being common on Indian farms",
-   "A thousand or more plasmodesmata in one cell",
-   "Caulerpa as one giant cell up to about a metre long",
-   "Schleiden 1838 and Schwann 1839",
-   "De Bary's saying of 1879 as usually paraphrased, and Kaplan and Hagemann 1991",
-   "William Lucas's view of groups of cells joined by channels",
-   "The Bhrigu and Bharadvaja passage on trees feeling, in the Shanti Parva of the Mahabharata",
-   "Jain teaching that plants are one-sensed beings",
-   "Lilach Hadany's team 2023 recording clicks from tomato and tobacco plants",
-   "Baluška, Mancuso and Gagliano, the 2005 society for plant neurobiology and its later change of name, Alpi and 35 others in 2007, Taiz and seven others in 2019",
-   "Holbrook and Zwieniecki 1999 on refilling, Wheeler and others 2013 on the cutting error",
-   "Paper first made in China about 1,900 years ago",
-   "Coir husks soaked for months, and coir fibre being hollow and rich in lignin",
-   "Wheeler and Stroock's synthetic tree 2008, and the 2017 MIT pump based on phloem",
-   "About half the dry weight of wood being carbon",
-   "Stephen Hales 1727",
-   "Stomata on Rhynie chert fossils more than 40 crore years old",
-   "The Chandogya Upanishad's banyan seed teaching",
-   "The Acharanga Sutra's comparison of plants with people",
-   "The Tolkappiyam listing grass and trees as one-sensed beings"
+   "Checked 2026-12-03: unverified after repeated searches, the range of xylem flow speeds in trees, 'less than a metre to many metres in an hour' (stated as a wide range only; no source found for the figures)"
   ],
   "flashcard_words": [
    "cell",
@@ -2701,7 +2645,7 @@
     },
     {
      "t": "count",
-     "p": "A plant takes up 200 litres of water in a season. 195 litres leave through its leaves. How many litres stay?",
+     "p": "Suppose a plant takes up 200 litres of water in a season. 195 litres leave through its leaves. How many litres stay?",
      "a": "5",
      "why": "200 − 195 = 5. Almost all the water passes straight through the plant, and only a little stays.",
      "outcome": 4
@@ -2905,7 +2849,7 @@
    "why_maths": "Multiplying density by area is how scientists count pores on a whole leaf, and it shows why the underside matters most for water loss."
   },
   {
-   "problem": "A plant takes up 200 litres of water in a season, and about 95 in every 100 litres pass out through the leaves. How many litres leave through the leaves? How many stay in the plant?",
+   "problem": "Suppose a plant takes up 200 litres of water in a season, and about 95 in every 100 litres pass out through the leaves. How many litres leave through the leaves? How many stay in the plant?",
    "answer": "190 litres leave. 10 litres stay.",
    "explain": "95 in every 100 is 95 hundredths. 200 × 95 ÷ 100 = 190. 200 − 190 = 10. So the plant keeps only a small part of the water it drinks.",
    "math_unit": "math.fractions.decimals-and-percentages.L4",
