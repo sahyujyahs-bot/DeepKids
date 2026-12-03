@@ -1,0 +1,708 @@
+{
+ "id": "sci.story-of-universe.dark-matter-and-energy.L5",
+ "title": "Dark matter and dark energy: the nineteen parts in twenty of the universe that nobody has seen",
+ "level": 5,
+ "summary": {
+  "text": "The stars at the edge of a galaxy go round as fast as the stars near its middle. By everything we know about gravity, they should be much slower. In this lesson you count hidden coins by what they do to a see-saw, which is how astronomers weigh what they cannot see. You follow the evidence that most of the matter in the universe gives off no light, and that the universe's growth is speeding up. Nobody knows what causes either, and you meet the rival ideas, set out fairly.",
+  "art": "A spiral galaxy with its bright disc sitting inside a much larger faint round haze, and a small see-saw with coins in one corner."
+ },
+ "intro": {
+  "hook": "A friend hides some coins under a paper cup on one end of a see-saw made from a ruler. You may not lift the cup. Could you still say how many coins are there?",
+  "text": "You can, if you watch what the see-saw does. Astronomers do the same with galaxies. They cannot put a galaxy on a scale, so they watch how its stars move and work out how much matter must be pulling on them. When they did this carefully, the answer was far more matter than all the stars and gas they could see. Later they found a second surprise about the whole universe. Today you will meet both, and you will see how much is still unknown.",
+  "art": "A ruler balanced on a pencil with three coins on one end and an upturned paper cup on the other."
+ },
+ "outcomes": [
+  "I can explain how the speed of something in orbit tells us how much matter is pulling on it.",
+  "I can work out a hidden amount from its effect on something I can see, as in the Hidden Coins test.",
+  "I can tell what Vera Rubin and Kent Ford measured in galaxies, and why it was a surprise.",
+  "I can give three separate kinds of evidence that there is unseen matter, and say what each one measures.",
+  "I can state the main rival idea, that the law of gravity changes, and say where it works well and where it struggles.",
+  "I can say what was found in 1998 about the growth of the universe, and what 'dark energy' is a name for.",
+  "I can say plainly which parts of this are measured and which parts nobody knows.",
+  "I can explain why 'dark' here means 'unknown' and not 'black' or 'evil'."
+ ],
+ "explanations": [
+  {
+   "concept": "You can weigh a thing you cannot touch, from how fast something goes round it",
+   "status": "defined",
+   "definition": "An orbit is the path of one body going round another, held by gravity. The speed needed to stay in an orbit depends on how much matter is inside the orbit.",
+   "description": "Nobody has put the Sun on a scale. Yet we know how much matter the Sun has. Here is how. The Earth goes round the Sun at about 30 kilometres each second. Gravity is what keeps the Earth from flying off in a straight line. If the Sun had more matter, its gravity would be stronger, and the Earth would need to go faster to stay in the same orbit. So the speed of the thing going round tells you the amount of matter in the middle. This is the main tool of the whole lesson.",
+   "examples": [
+    "Whirl a soft ball on a string in an open space. The faster it goes round, the harder you must pull on the string. Gravity plays the part of the string for a planet.",
+    "The Moon's speed round the Earth tells us the Earth's mass in the same way.",
+    "Scientists can calculate with gravity very exactly. What gravity finally is, nobody can yet say."
+   ],
+   "perspectives": [],
+   "one_view": "Weighing by orbits has been tested on planets, moons and spacecraft for more than three hundred years and is not disputed at these scales.",
+   "art": "The Sun with the Earth on a circular path, a speed arrow on the Earth labelled '30 km each second', and a balance scale drawn faintly behind the Sun.",
+   "context": "This card gives the tool used throughout the lesson: speed in orbit shows how much matter is pulling."
+  },
+  {
+   "concept": "In the solar system, the far planets go slower than the near ones",
+   "status": "defined",
+   "definition": "When nearly all the matter is at the centre, the speed needed for an orbit falls as the distance from the centre grows.",
+   "description": "The Sun holds nearly all the matter of the solar system. Its gravity is strong close in and weak far out. So a near planet must move fast to stay in orbit, and a far planet needs only a slow speed. Mercury, the nearest, moves at about 47 kilometres each second. The Earth moves at about 30. Jupiter moves at about 13. Neptune, the farthest planet, moves at only about 5. The German astronomer Johannes Kepler found this pattern in the early 1600s, and Isaac Newton explained it with gravity later in that century.",
+   "examples": [
+    "Neptune is about 30 times as far from the Sun as the Earth is, and moves about five and a half times slower.",
+    "If you drew a graph of speed against distance for the planets, the line would slope steadily downward."
+   ],
+   "perspectives": [],
+   "one_view": "The planets' speeds are measured directly and fit the law of gravity very closely.",
+   "art": "A graph with four dots for Mercury, Earth, Jupiter and Neptune sloping down from left to right, speed on the upright axis and distance along the bottom.",
+   "context": "This card shows what orbits look like when the matter is all in the middle, so the reader knows what to expect of a galaxy."
+  },
+  {
+   "concept": "Astronomers expected the outer stars of a galaxy to be slow as well",
+   "status": "defined",
+   "definition": "A galaxy is a huge family of stars, gas and dust held together by gravity. In a spiral galaxy the stars go round the centre in a flat disc.",
+   "description": "A spiral galaxy is brightest in the middle and fades towards the edge. If the light shows where the matter is, then most of the matter is in the middle, as in the solar system. So stars far out should go round slowly. To check, you need the speeds of stars too far away to watch moving. Astronomers use the colour of their light. Light from gas moving towards us is shifted a little towards blue. Light from gas moving away is shifted a little towards red. The size of the shift gives the speed.",
+   "examples": [
+    "A train horn sounds higher as the train comes towards you and lower as it goes away. Light changes in a similar way, in colour.",
+    "One side of a spinning galaxy turns towards us and the other side turns away. So one side's light is shifted to blue and the other's to red."
+   ],
+   "perspectives": [],
+   "one_view": "Measuring speed from the shift of light is a standard, well-tested method.",
+   "art": "A tilted spiral galaxy with its left side tinted slightly blue and its right side slightly red, and arrows showing which side comes towards us.",
+   "context": "This card sets out the prediction, and explains how the speed of a far-off star can be measured at all."
+  },
+  {
+   "concept": "Vera Rubin and Kent Ford found that the outer stars do not slow down",
+   "status": "defined",
+   "definition": "A rotation curve is a graph of how fast the stars and gas of a galaxy go round, at each distance from its centre.",
+   "description": "In the late 1960s the American astronomer Vera Rubin began measuring speeds across the Andromeda galaxy, our nearest large neighbour. She worked with Kent Ford, who had built a very sensitive instrument for splitting faint light into colours. They expected the speeds to drop towards the edge. The speeds stayed almost the same, right out to the faintest parts they could measure. Through the 1970s they measured dozens of galaxies. All showed the same thing. On a graph, the line did not slope down. It ran flat.",
+   "examples": [
+    "Our Sun goes round the centre of the Milky Way at roughly 220 kilometres each second. Stars and gas much farther out move at about the same speed.",
+    "When Rubin applied to study astronomy at Princeton University in the 1940s, she was told that the programme did not take women. She studied elsewhere and did much of her work while raising four children.",
+    "Radio astronomers such as Morton Roberts and Albert Bosma traced gas far beyond the stars, and found the speeds still flat."
+   ],
+   "perspectives": [],
+   "one_view": "The flat rotation curves have been measured in thousands of galaxies by many teams. Nobody disputes the measurement. What it means is the next card.",
+   "art": "A graph with two lines: a dotted line falling away labelled 'expected', and a solid line staying level labelled 'measured', with a small spiral galaxy above it.",
+   "context": "This card gives the central observation of the lesson and credits the people who made it."
+  },
+  {
+   "concept": "The flat speeds mean one of two things: unseen matter, or a different law of gravity",
+   "status": "debated",
+   "definition": "Dark matter is the name for matter that would explain the extra gravity in galaxies, and that gives off no light of any kind.",
+   "description": "A star that moves fast at the edge of a galaxy should fly off, unless strong gravity holds it. The stars and gas we can see do not have enough gravity. Thinking carefully, there are two ways out. Either there is much more matter in each galaxy than we can see, spread in a huge round haze that reaches far beyond the stars. Or the law of gravity that works so well in the solar system does not work in the same way across a whole galaxy. Both are honest possibilities. The next cards give the evidence.",
+   "examples": [
+    "For a galaxy like ours, the unseen matter would need to be roughly five to ten times the mass of all the stars and gas.",
+    "In the Hidden Coins test, a see-saw that tips more than the visible coins can explain means hidden coins. It could also mean that the ruler does not balance where you thought."
+   ],
+   "perspectives": [
+    {
+     "who": "Most astronomers and physicists",
+     "explanation": "There is extra matter of a kind we have not met before. It does not shine, and light passes through it. Several different kinds of evidence, described in the next cards, all point to about the same amount."
+    },
+    {
+     "who": "Mordehai Milgrom of Israel, since 1983, and a smaller group of astronomers",
+     "explanation": "There is no extra matter. Gravity weakens more slowly than Newton's law says, wherever the pull is extremely gentle, as at the edges of galaxies. With one small change to the law, he could predict the speeds in a galaxy from its visible matter alone."
+    }
+   ],
+   "art": "A fork in a road with two signboards: 'more matter than we see' and 'gravity works differently far out', and a galaxy at the fork.",
+   "context": "This card names the two possible meanings of the flat speeds before any evidence is weighed."
+  },
+  {
+   "concept": "Fritz Zwicky saw the same puzzle forty years earlier, and was mostly ignored",
+   "status": "defined",
+   "definition": "A galaxy cluster is a group of hundreds or thousands of galaxies held together by gravity.",
+   "description": "In 1933 the Swiss astronomer Fritz Zwicky, working in California, measured the speeds of galaxies in a large cluster in the constellation Coma. The galaxies were moving so fast that the cluster should have scattered long ago. To hold it together, the cluster needed far more matter than its galaxies could supply. Zwicky wrote of 'dunkle Materie', German for dark matter. A year earlier the Dutch astronomer Jan Oort had found a similar hint from stars near the Sun. Hardly anyone followed up for decades.",
+   "examples": [
+    "Zwicky was known as a difficult man, and many colleagues did not take his odd result seriously. Being ignored is not the same as being wrong.",
+    "The gap between Zwicky's cluster and Rubin and Ford's galaxies was about forty years."
+   ],
+   "perspectives": [],
+   "one_view": "This is the history of who measured what, which is on record.",
+   "art": "A cluster of many small galaxies with arrows of different lengths showing their fast movement, and a note in old handwriting: 'dunkle Materie?'",
+   "context": "This card shows that the puzzle was first seen in 1933, and that good evidence can be passed over."
+  },
+  {
+   "concept": "Gravity bends light, and that gives a second way to weigh things",
+   "status": "defined",
+   "definition": "Gravitational lensing is the bending of light as it passes a large mass. The more mass there is, the more the light is bent.",
+   "description": "Albert Einstein showed in 1915 that matter bends the path of light that passes near it. This was first checked in 1919, when stars seen near the edge of the Sun during a total eclipse appeared slightly out of place. A whole cluster of galaxies bends light far more. Galaxies lying behind a cluster appear stretched into thin arcs. By measuring the arcs, astronomers work out the mass of the cluster. This method does not use speeds at all. It gives the same answer as Zwicky's method: far more mass than the visible galaxies and gas.",
+   "examples": [
+    "Look at a line of print through the curved bottom of a clear plastic tumbler. The letters stretch and bend. A cluster of galaxies does this to the galaxies behind it.",
+    "Never look at the Sun to check this, in an eclipse or at any other time."
+   ],
+   "perspectives": [],
+   "one_view": "Lensing has been photographed around hundreds of clusters and matches Einstein's prediction for light.",
+   "art": "A cluster of yellow galaxies with thin blue arcs curved around it, and dotted lines showing light from a far galaxy bending round the cluster to reach a telescope.",
+   "context": "This card adds a second, separate kind of evidence that does not depend on measuring speeds."
+  },
+  {
+   "concept": "In one pair of crashing clusters, the mass and the visible gas are in different places",
+   "status": "defined",
+   "definition": "The Bullet Cluster is a pair of galaxy clusters that passed through each other. It is used as a test of the two explanations for extra gravity.",
+   "description": "Most of the ordinary matter in a cluster is hot gas between the galaxies. In 2006 a team led by Douglas Clowe studied two clusters that had crashed through each other. The gas clouds of the two clusters had hit, slowed down and stayed in the middle. X-ray telescopes show them there. But lensing showed that most of the mass had passed straight through and now sat on either side. So most of the mass is not where most of the ordinary matter is. That is hard to explain by changing the law of gravity alone.",
+   "examples": [
+    "Picture two swarms of bees flying through each other, each carrying a cloud of smoke. The smoke clouds meet and stop. The bees pass through and fly on.",
+    "If gravity came only from visible matter, the strongest lensing should be where the gas is. It is not."
+   ],
+   "perspectives": [
+    {
+     "who": "Most astronomers",
+     "explanation": "This is the clearest single sign that dark matter is a real substance. It moved separately from the gas, and its gravity is where the gas is not."
+    },
+    {
+     "who": "Supporters of changed gravity",
+     "explanation": "One system should not settle the matter. Changed-gravity theories with some extra unseen ordinary particles might fit it, and other crashing clusters look less tidy. Most astronomers are not persuaded by this reply."
+    }
+   ],
+   "art": "Two pink blobs of hot gas close together in the middle, with two larger blue regions on either side labelled 'where the mass is'.",
+   "context": "This card describes the observation that most astronomers find the strongest evidence for dark matter."
+  },
+  {
+   "concept": "The oldest light in the universe also points to unseen matter",
+   "status": "defined",
+   "definition": "The cosmic microwave background is very faint light left over from the hot, young universe. It comes from every direction in the sky.",
+   "description": "The young universe was hot and nearly smooth, and it left a faint glow that still fills the sky. The glow is not perfectly even. It has slightly hotter and cooler patches. The sizes of the patches depend on what the young universe was made of. Ordinary matter was pushed around by light and bounced like sound waves. Matter that light does not touch would simply gather under its own gravity. Space telescopes have measured the patches very finely. The pattern fits a universe with about five times as much unseen matter as ordinary matter.",
+   "examples": [
+    "The European satellite Planck mapped this glow, and its main results came out in 2013.",
+    "Computer models of the universe grow galaxies in the right places and in the right time only when unseen matter is included to pull the gas together."
+   ],
+   "perspectives": [],
+   "one_view": "The measurements of the old light are agreed. That they give the same amount of unseen matter as galaxies and clusters do is the main reason most scientists accept dark matter.",
+   "art": "An oval map of the whole sky speckled with tiny warm and cool patches, labelled 'the oldest light'.",
+   "context": "This card gives the third separate kind of evidence, from the young universe."
+  },
+  {
+   "concept": "What dark matter is not: not black, not ordinary dust, and not made of atoms",
+   "status": "defined",
+   "definition": "'Dark' in dark matter means that it gives out no light, takes in no light and blocks no light. It is see-through.",
+   "description": "The name misleads. Dark matter is not black stuff. A black cloud blocks the light behind it, and we would see its outline. Whatever this is, light goes straight through. A better name might be 'transparent matter'. Could it be ordinary matter that is hard to see, such as cold gas, dim dead stars or planets with no sun? Astronomers searched for these for years. They found some, but not nearly enough. And the old light sets a limit on the total amount of matter made of atoms. So most scientists think dark matter is not made of atoms at all.",
+   "examples": [
+    "In the 1990s several teams watched millions of stars for the brief brightening that happens when a dim heavy body passes in front. They saw far too few such events to account for the dark matter.",
+    "If dark matter is a kind of particle, a great many of them may be passing through your body every second, without touching anything."
+   ],
+   "perspectives": [],
+   "one_view": "The searches that ruled out dim ordinary objects as the main answer are accepted. What dark matter is, as opposed to what it is not, is the next card.",
+   "art": "A window pane with stars seen clearly through it, labelled 'dark matter is see-through', beside a black cloud blocking stars, labelled 'not like this'.",
+   "context": "This card clears away what the word 'dark' wrongly suggests."
+  },
+  {
+   "concept": "What dark matter might be: only ideas so far",
+   "status": "idea",
+   "definition": "A hypothesis is a possible explanation that can be tested. Every answer to what dark matter is made of is still a hypothesis.",
+   "description": "One real particle shows that 'ghostly' matter is possible. Neutrinos are particles with almost no mass that hardly touch anything. Many billions of them from the Sun pass through your thumbnail every second. But neutrinos are too light and too fast to clump into the haze around a galaxy. So physicists have proposed new particles. Nobody has found any of them. Science has no final definition of matter, and dark matter makes that plain.",
+   "examples": [
+    "The neutrino was predicted by Wolfgang Pauli in 1930 from missing energy in experiments. It was caught in 1956. A particle guessed from its effects turned out to be real.",
+    "What would you look for, if you had to catch something that passes through walls?"
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who favour heavy, slow particles, often called WIMPs",
+     "explanation": "A new particle, heavier than a proton, that feels gravity and almost nothing else. For years this was the favourite, because such particles would have been made in about the right amount in the young universe."
+    },
+    {
+     "who": "Physicists who favour axions",
+     "explanation": "An extremely light particle, first proposed in the 1970s to solve a different puzzle about the forces inside the nucleus. Vast numbers of them would act together like a smooth fluid."
+    },
+    {
+     "who": "Physicists who favour small black holes made in the young universe",
+     "explanation": "No new particle is needed. Black holes formed in the first moments could supply the mass. Searches have ruled this out for most sizes of black hole, but not all."
+    }
+   ],
+   "art": "Three doors, each with a question mark and a label: 'heavy slow particle', 'very light particle', 'tiny old black holes', and a child standing before them.",
+   "context": "This card lists the main guesses about what dark matter is, and says plainly that they are guesses."
+  },
+  {
+   "concept": "Searches deep underground have found nothing so far",
+   "status": "defined",
+   "definition": "A direct-detection experiment waits for a dark matter particle to bump into an ordinary atom inside a very quiet, shielded detector.",
+   "description": "If dark matter particles pass through the Earth, once in a long while one might bump an atom. To notice so rare a bump, a detector must be shielded from everything else. So these experiments sit deep underground, under a mountain or in an old mine, where rock blocks other particles from space. Large detectors filled with very cold liquid xenon have run for years in Italy, the United States and China. They have grown more and more sensitive. None has seen a clear signal. The largest particle machine, the Large Hadron Collider, has not made any dark matter particles either.",
+   "examples": [
+    "India has a long record of underground physics. For decades, experiments ran deep in the Kolar Gold Fields in Karnataka. A small laboratory for this kind of search has been set up in a mine at Jaduguda in Jharkhand.",
+    "Finding nothing is a result. Each empty search rules out some kinds of particle, and the heavy slow kind now has much less room to hide."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists running the searches",
+     "explanation": "The particle may touch ordinary matter even more weakly than hoped, or be of a kind these detectors cannot catch. Bigger detectors and new methods are being built."
+    },
+    {
+     "who": "Critics, including supporters of changed gravity",
+     "explanation": "After about forty years of searching with nothing found, it is fair to ask whether the particle exists. An idea that can always retreat to 'it is harder to find than we thought' needs watching."
+    }
+   ],
+   "art": "A cutaway of a mountain with a shining tank deep inside, and thin dotted lines of particles from space stopped by the rock above.",
+   "context": "This card reports honestly that the hunt for dark matter particles has so far come up empty."
+  },
+  {
+   "concept": "The rival idea: change the law of gravity",
+   "status": "debated",
+   "definition": "Modified Newtonian dynamics, called MOND, is the proposal that gravity follows a different rule where its pull is extremely weak.",
+   "description": "In 1983 Mordehai Milgrom proposed a small change to the law of gravity. Where the pull is stronger than a certain tiny amount, nothing changes. Where it is weaker, as at the edge of a galaxy, gravity fades more slowly than Newton said. With this one rule he could take the visible stars and gas of a galaxy and predict its rotation curve. It worked for galaxy after galaxy, including kinds not yet measured when he wrote. That is a real success. The idea does less well with clusters of galaxies and with the oldest light.",
+   "examples": [
+    "MOND predicted a tight link between how much visible matter a galaxy has and how fast it spins. Astronomers such as Stacy McGaugh have found that link to hold very closely.",
+    "In clusters of galaxies, even with MOND there is not enough visible matter. Some unseen matter is still needed."
+   ],
+   "perspectives": [
+    {
+     "who": "Mordehai Milgrom, Stacy McGaugh and other supporters",
+     "explanation": "Dark matter theories did not predict the tidy link between visible matter and spin. MOND did, in advance. A regular pattern like that looks more like a law than like an accident of how haloes formed."
+    },
+    {
+     "who": "Most cosmologists",
+     "explanation": "MOND fits single galaxies and fails on larger scales, where dark matter fits several separate kinds of evidence with one number. They expect the tidy link to come out of how galaxies form inside dark matter."
+    },
+    {
+     "who": "Physicists such as Erik Verlinde, since 2016",
+     "explanation": "Gravity may not be a basic force at all, but something that arises from deeper ingredients of space. If so, the extra pull in galaxies could be a sign of that, with no new particle."
+    }
+   ],
+   "art": "A graph of gravity's strength against distance with two lines that match close in and separate far out, one labelled 'Newton' and one 'MOND'.",
+   "context": "This card gives the main rival to dark matter its strongest case, and its real difficulties."
+  },
+  {
+   "concept": "History has gone both ways: once the hidden thing was real, and once the law was wrong",
+   "status": "defined",
+   "definition": "When a measurement does not fit a law, either something unseen is acting, or the law needs changing. Science has examples of each.",
+   "description": "In the 1840s the planet Uranus was not keeping to its predicted path. Urbain Le Verrier in France and John Couch Adams in England each worked out that an unseen planet must be pulling on it. In 1846 astronomers looked where Le Verrier said, and found Neptune. Later, Mercury's path was also found to be slightly off. Le Verrier proposed another unseen planet, close to the Sun, and people named it Vulcan. Nobody ever found it. In 1915 Einstein's new theory of gravity explained Mercury's path with no extra planet.",
+   "examples": [
+    "Neptune: an unseen thing was predicted from its pull, and it was there.",
+    "Vulcan: an unseen thing was predicted from its pull, and it was not there. The law had to change."
+   ],
+   "perspectives": [],
+   "one_view": "Both stories are well-recorded history. They do not tell us which way dark matter will go.",
+   "art": "Two panels: a telescope finding a blue planet labelled 'Neptune, found 1846', and an empty patch of sky near the Sun labelled 'Vulcan, never found'.",
+   "context": "This card shows why both the dark matter idea and the changed-gravity idea deserve to be taken seriously."
+  },
+  {
+   "concept": "A second surprise: the growth of the universe is speeding up",
+   "status": "defined",
+   "definition": "The universe is expanding, which means the distances between far-apart galaxies are growing. Since 1998 the evidence has shown that this growth is getting faster.",
+   "description": "Astronomers have known since the 1920s that far galaxies are moving apart. Gravity pulls all matter together, so everyone expected the growth to be slowing. In the 1990s two teams set out to measure how much. They used a kind of exploding star that always reaches nearly the same true brightness. How dim one looks tells its distance. The far ones were dimmer, and so farther, than they should be in a slowing universe. In 1998 both teams announced the same result. The growth has been speeding up for the last few billion years.",
+   "examples": [
+    "A street lamp of known brightness looks dimmer the farther away it is. If you know how bright it really is, its dimness tells you the distance.",
+    "One team was led by Saul Perlmutter and the other by Brian Schmidt, with Adam Riess. They were rivals and checked each other. The three shared the Nobel Prize in Physics in 2011.",
+    "In 1955 Amal Kumar Raychaudhuri of Calcutta published an equation showing that the gravity of ordinary matter always draws paths together. It is one reason why speeding up was such a shock."
+   ],
+   "perspectives": [],
+   "one_view": "The speeding up has since been supported by other methods, including the oldest light and the spacing of galaxies. What causes it is the next card.",
+   "art": "A ball thrown upward that, against all expectation, moves faster the higher it gets, drawn beside a row of galaxies spreading apart with lengthening arrows.",
+   "context": "This card gives the second great surprise, the one that led to the words 'dark energy'."
+  },
+  {
+   "concept": "Dark energy is a name for whatever is making the growth speed up",
+   "status": "idea",
+   "definition": "Dark energy is the name given to the unknown cause of the speeding up of the universe's expansion.",
+   "description": "Something is pushing the growth of the universe faster, against the pull of gravity. Nobody knows what. In 1998 the American cosmologist Michael Turner gave it a name, dark energy, to match dark matter. The two share a word and almost nothing else. Dark matter pulls things together and gathers in clumps round galaxies. Dark energy seems to be spread evenly through all of space and drives distant galaxies apart. 'Dark' in both names means only that we do not know what they are.",
+   "examples": [
+    "Dark energy has no effect you could notice inside a room, a planet or even a galaxy. It shows only across the vast gaps between clusters of galaxies.",
+    "Science has no final definition of energy. Physicists can calculate with it exactly, and cannot say what it is. Dark energy is a second layer of not knowing on top of that."
+   ],
+   "perspectives": [
+    {
+     "who": "Most cosmologists",
+     "explanation": "Dark energy is a real feature of space, and the simplest version of it, described in the next card, fits nearly all measurements."
+    },
+    {
+     "who": "A smaller group of physicists",
+     "explanation": "There may be no such thing. The speeding up could mean that Einstein's law of gravity needs changing across the largest distances, much as supporters of changed gravity argue for galaxies."
+    }
+   ],
+   "art": "Two labelled jars: one marked 'dark matter: clumps, pulls together' with a lumpy haze inside, and one marked 'dark energy: smooth, pushes apart' with an even glow.",
+   "context": "This card says what the term dark energy stands for and keeps it apart from dark matter."
+  },
+  {
+   "concept": "The simplest guess: empty space itself has energy, called the cosmological constant",
+   "status": "idea",
+   "definition": "The cosmological constant is a fixed amount of energy that every bit of empty space would have, causing space to push itself apart.",
+   "description": "In 1917 Einstein believed, as nearly everyone did, that the universe was neither growing nor shrinking. His equations would not allow that, so he added an extra term, the cosmological constant, to hold the universe still. When the expansion was found in the 1920s, he dropped the term. Now it is back with a new job. If empty space has a small energy of its own, more space means more of that energy, and the push grows as the universe grows. This fits the measurements well. But no theory explains why the amount is what it is.",
+   "examples": [
+    "When physicists try to calculate the energy of empty space from the theory of particles, the answer comes out enormously larger than what is measured. It may be the worst mismatch between theory and measurement in physics.",
+    "The Indian physicist Thanu Padmanabhan, who worked in Pune, spent much of his career on this puzzle. He argued that it is a clue to what space is made of."
+   ],
+   "perspectives": [
+    {
+     "who": "Supporters of the cosmological constant",
+     "explanation": "A constant energy of space is the simplest idea, needs only one number, and has passed most tests for about twenty-five years."
+    },
+    {
+     "who": "Supporters of a changing dark energy",
+     "explanation": "Dark energy may be a field that grows weaker or stronger over time. In 2024 and 2025 a large survey of galaxies, called DESI, reported hints of such a change. The hints are not yet strong enough to be sure."
+    }
+   ],
+   "art": "A box of empty space labelled with a tiny glow, then the same box doubled in size with twice as many tiny glows, and arrows pushing its walls outward.",
+   "context": "This card explains the leading idea about dark energy at an honest, simple level, and its unsolved problem."
+  },
+  {
+   "concept": "The budget of the universe: about 5 parts ordinary matter, 27 dark matter, 68 dark energy",
+   "status": "defined",
+   "definition": "Ordinary matter is everything made of atoms. By today's best measurements it is only about one-twentieth of everything in the universe.",
+   "description": "Add up all the evidence and you get a budget. Out of every 100 parts of the universe, about 5 are ordinary matter: every star, planet, cloud of gas, tree and person. About 27 are dark matter. About 68 are dark energy. These numbers are measured, and several methods agree on them. What the 27 and the 68 are made of is not known. So the numbers are solid, and the names beside the two biggest ones are placeholders.",
+   "examples": [
+    "If the universe were 100 rupees, everything anyone has ever seen through any telescope would be about 5 rupees of it.",
+    "Even of the 5 parts, the stars are a small share. Most ordinary matter is thin gas between the galaxies."
+   ],
+   "perspectives": [
+    {
+     "who": "Most cosmologists",
+     "explanation": "This budget, called the standard model of cosmology, fits a very wide range of measurements with only a few numbers. It is the best account available."
+    },
+    {
+     "who": "Jayant Narlikar, who founded the astronomy centre IUCAA in Pune, and other doubters",
+     "explanation": "Narlikar, with Fred Hoyle, argued for decades that the standard picture was accepted too quickly and that other pictures of the universe deserved testing. Most of their own proposals have not fitted later measurements. Their point about questioning a popular picture still stands."
+    }
+   ],
+   "art": "A pie chart with a thin slice labelled 'atoms: 5', a larger slice labelled 'dark matter: 27' and the largest labelled 'dark energy: 68'.",
+   "context": "This card gives the numbers, and separates what is measured from what is only named."
+  },
+  {
+   "concept": "Two ways of measuring how fast the universe grows do not agree",
+   "status": "debated",
+   "definition": "The expansion rate says how fast the distance between far-apart galaxies grows. Two good methods give answers that differ by about one part in twelve.",
+   "description": "One way to find how fast the universe is growing today is to measure distances and speeds of galaxies directly, step by step outward. Another way is to start from the oldest light and use the standard budget to work out what the rate should be now. The two answers differ by roughly eight or nine in a hundred. Each side has checked its work for years, and the gap has not closed. Either one of the measurements has a hidden error, or something is missing from the standard picture.",
+   "examples": [
+    "Imagine measuring a child's growth with a tape each month, and also predicting it from her height as a baby. If the two keep disagreeing, either the tape or the prediction is off.",
+    "The James Webb Space Telescope has repeated some of the distance measurements with sharper pictures. So far the disagreement remains."
+   ],
+   "perspectives": [
+    {
+     "who": "Adam Riess and others who measure distances directly",
+     "explanation": "Their distance measurements have been cross-checked with different kinds of stars and different telescopes. They think the gap is real, and a sign of new physics."
+    },
+    {
+     "who": "Wendy Freedman and other careful measurers",
+     "explanation": "Some other methods of measuring distance give answers in between. A small unnoticed error in the distance steps could still explain the gap, so it is too early to rewrite the theory."
+    }
+   ],
+   "art": "Two rulers measuring the same stretch of expanding space and showing slightly different readings, with a puzzled astronomer between them.",
+   "context": "This card shows a live disagreement inside the standard picture, which may be a clue to what is missing."
+  },
+  {
+   "concept": "What happens far in the future depends on what dark energy is",
+   "status": "idea",
+   "definition": "The fate of the universe is how its expansion will go on over a very long time. It cannot be predicted until dark energy is understood.",
+   "description": "If dark energy stays constant, the growth keeps speeding up for ever. Distant galaxies will slip out of sight one by one, and after an unimaginably long time the universe will be cold, thin and dark. If dark energy grows stronger, the stretching could one day pull apart even galaxies and atoms. If it weakens or reverses, the growth could slow and turn into a collapse. Nobody can say which, because nobody knows what dark energy is. None of this affects the Earth for many billions of years.",
+   "examples": [
+    "Galaxy groups held by their own gravity, such as ours and Andromeda, are not being pulled apart. The stretching wins only across the largest gaps.",
+    "The Puranas of India describe the universe as going through endless cycles of making and unmaking. That is a teaching, not a measurement. Some physicists have proposed cycling universes too, and so far there is no evidence for them."
+   ],
+   "perspectives": [
+    {
+     "who": "Cosmologists who take the cosmological constant as it stands",
+     "explanation": "Expansion without end, with the universe growing ever colder and emptier, is the plain reading of today's measurements."
+    },
+    {
+     "who": "Cosmologists who think dark energy changes",
+     "explanation": "If the DESI hints hold up, the future is open again. A weakening dark energy would allow quite different endings."
+    }
+   ],
+   "art": "Three small sketches of the far future: galaxies spreading thin, galaxies torn into shreds, and galaxies falling back together, each with a question mark.",
+   "context": "This card shows how much of the long-term future hangs on an unanswered question."
+  },
+  {
+   "concept": "What is solid and what is not known, said plainly",
+   "status": "defined",
+   "definition": "A measurement is what was observed. An explanation is the story told about why. In this subject the measurements are strong and the explanations are unfinished.",
+   "description": "It is easy to come away thinking that scientists have discovered two mysterious substances. That is not quite what happened. They made measurements that do not fit what was expected: fast outer stars, strong bending of light, patches in the oldest light, exploding stars that look too dim. Those measurements are solid and repeated. Then they gave names to whatever would explain them. Nobody has held dark matter or dark energy, or seen either directly. They are not proven things. They are the best current labels for two real gaps in what we understand.",
+   "examples": [
+    "Solid: the outer stars of galaxies move too fast for the visible matter. Not known: why.",
+    "Solid: the expansion is speeding up. Not known: what drives it.",
+    "The gaps are a reason to keep asking, and a good place for new questions. What would you measure next?"
+   ],
+   "perspectives": [],
+   "one_view": "This card sorts what earlier cards taught into measured and not known, and adds no new claim.",
+   "art": "A table with two columns headed 'measured' and 'not known', with ticks in the first and question marks in the second.",
+   "context": "This card gathers the whole lesson into one honest list of what is known and what is not."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Small galaxies near the Milky Way hold far more mass, for their light, than large ones do.",
+   "evidence": "The stars of faint dwarf galaxies move much faster than the gravity of those few stars could hold. In some, the mass needed is hundreds of times the mass of the stars. Both dark matter and changed-gravity supporters accept the measurements."
+  },
+  {
+   "text": "The Milky Way and the Andromeda galaxy are moving towards each other.",
+   "evidence": "Andromeda's light is shifted towards blue, which shows that it is approaching at about 110 kilometres each second. Their gravity has overcome the expansion of space between them. Whether they will merge in a few billion years is still being worked out."
+  },
+  {
+   "text": "Light from far galaxies is stretched to longer, redder waves on its way to us.",
+   "evidence": "Vesto Slipher measured such shifts from 1912. Henrietta Leavitt's discovery of a kind of star whose true brightness can be known gave the distances. Georges Lemaitre in 1927 and Edwin Hubble in 1929 put the two together and showed that farther galaxies recede faster."
+  },
+  {
+   "text": "Galaxies are not scattered evenly. They lie along threads and sheets with great empty spaces between.",
+   "evidence": "Maps of millions of galaxies show this web. Computer models that include unseen matter produce a very similar web. Indian radio astronomers use the Giant Metrewave Radio Telescope near Pune to map the hydrogen gas in distant galaxies."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Dark matter is a new kind of particle that is not made of atoms.",
+   "who": "Most astronomers and physicists, building on the work of Fritz Zwicky, Vera Rubin, Kent Ford, Jeremiah Ostriker, James Peebles and Jaan Einasto",
+   "for": "Galaxy speeds, the bending of light, crashing clusters, the oldest light and the growth of galaxies all point to about the same amount of unseen matter.",
+   "against": "About forty years of searches have not caught one such particle. The idea did not predict the tidy link between a galaxy's visible matter and its spin.",
+   "status": "accepted",
+   "context": "This is the leading explanation. It is accepted by most scientists because many kinds of evidence agree, and it is not proven, because the particle has not been found."
+  },
+  {
+   "claim": "There is no dark matter. The law of gravity changes where the pull is very weak.",
+   "who": "Mordehai Milgrom since 1983, with Jacob Bekenstein, Stacy McGaugh and others",
+   "for": "One simple rule predicts the rotation curves of galaxies from their visible matter alone, and it predicted regular patterns before they were measured.",
+   "against": "It does not account for galaxy clusters, for the Bullet Cluster or for the pattern in the oldest light without adding some unseen matter after all.",
+   "status": "minority",
+   "context": "This is the main rival idea. Most scientists do not accept it, and its successes with single galaxies are real and still need explaining."
+  },
+  {
+   "claim": "Dark energy is a constant energy of empty space, the cosmological constant.",
+   "who": "Most cosmologists, following Einstein's 1917 term and the 1998 measurements",
+   "for": "It is the simplest idea and has fitted nearly all measurements for about twenty-five years.",
+   "against": "Theory cannot explain its size. The DESI survey has reported hints that dark energy changes with time, and the two ways of measuring the expansion rate disagree.",
+   "status": "debated",
+   "context": "This is the leading idea about dark energy, and it is under real pressure from new measurements."
+  },
+  {
+   "claim": "The universe had no beginning and makes new matter all the time, so the standard picture is mistaken.",
+   "who": "Fred Hoyle, Hermann Bondi and Thomas Gold in 1948, and later Hoyle, Geoffrey Burbidge and Jayant Narlikar",
+   "for": "It avoided a moment of beginning that physics cannot describe, and it made clear predictions that could be tested.",
+   "against": "The oldest light, found in 1965, and the way far galaxies differ from near ones do not fit a universe that has always looked the same. Later versions needed more and more special additions.",
+   "status": "rejected",
+   "context": "This was a serious rival to the Big Bang picture for about twenty years. It is here because it shows a bold idea being tested and set aside by evidence."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Nobody has seen dark matter. We know only its pull. Is it fair to say a thing exists when all you have is what it does to other things?",
+   "kind": "deep",
+   "hint": "Think of the hidden coins. Then think of the wind, and of what you would accept as proof of each."
+  },
+  {
+   "q": "When a measurement does not fit a law, how should a scientist decide between 'there is something we cannot see' and 'the law is wrong'?",
+   "kind": "deep",
+   "hint": "Remember Neptune and Vulcan. Ask what each choice predicts next, and which prediction you could test."
+  },
+  {
+   "q": "If nineteen parts in twenty of the universe are unknown, how much should we trust what we say about the one part we do know?",
+   "kind": "deep",
+   "hint": "Ask whether the laws you tested at home would change if something unseen were added far away."
+  },
+  {
+   "q": "Scientists named two unknown things 'dark matter' and 'dark energy'. Does giving a thing a name make us feel we understand it more than we do?",
+   "kind": "big",
+   "hint": "Think of a word you use often and could not explain to a younger child."
+  },
+  {
+   "q": "Fritz Zwicky was right in 1933 and was ignored for forty years. Vera Rubin was kept out of a university for being a woman. What does it cost science when people are not listened to?",
+   "kind": "big",
+   "hint": "Count the years lost. Then think about who is not being listened to today."
+  },
+  {
+   "q": "The galaxies and stars are a thin slice of what there is. Does that make them less important, or more?",
+   "kind": "big",
+   "hint": "Think about whether being rare makes a thing matter less, as with a single lamp in a large dark field."
+  },
+  {
+   "q": "If empty space has energy and can push, is it right to call it empty? What would truly empty mean?",
+   "kind": "deep",
+   "hint": "Try to describe a space with nothing in it, and check whether your description sneaks anything in."
+  },
+  {
+   "q": "Most scientists hold one view of dark matter and a few hold another. Is the view held by more people more likely to be true?",
+   "kind": "big",
+   "hint": "Think of times in this lesson when the many were right, and times when the few were."
+  },
+  {
+   "q": "Suppose dark matter particles pass through you all the time and never touch you. Are they part of your world?",
+   "kind": "deep",
+   "hint": "Ask what it takes for two things to share a world: being in the same place, or being able to affect each other."
+  },
+  {
+   "q": "Is it a failure of science that it cannot say what most of the universe is, or a sign that it is working?",
+   "kind": "big",
+   "hint": "Compare someone who says 'we do not know' with someone who always has an answer."
+  }
+ ],
+ "story": {
+  "title": "The Goats Who Knew",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set near Kavalur in the Javadi Hills of Tamil Nadu, where the Vainu Bappu Observatory really stands. The people and the goats' doings are imagined. What is real: Vera Rubin measured the speeds of stars and gas in galaxies with Kent Ford, the speeds stayed high far from the centre, and she was told as a young woman that a university's astronomy programme did not take women. Leopards do live in forested hills of Tamil Nadu. Which of the two explanations in the story is right, for goats or for galaxies, is left open on purpose.",
+  "text": [
+   "Selvi akka grazed forty goats on the slope below the observatory at Kavalur. Ilakkiya, who was ten, walked with her most evenings. Arasu, who was eight, came along because his cousin Ilakkiya did.",
+   "That evening the goats were strange. They would not spread out. They fed in a tight bunch on the open ground and would not go near the thicket by the dry stream. Every few moments, the old lead doe lifted her head and looked at the thicket.",
+   "'There is a leopard in there,' said Selvi akka quietly. 'We go back now. Slowly.'",
+   "'I do not see any leopard,' said Arasu.",
+   "'Neither do I,' said Selvi akka. 'I see forty goats who will not go near good grass. Something is pulling on them that I cannot see. I have watched goats for thirty years. I read the goats.'",
+   "They went back. Next morning there were paw prints in the mud of the stream bed, broad as Arasu's hand.",
+   "A week later it happened again. The goats bunched, the doe stared at the thicket, and Selvi akka turned them home. This time Ilakkiya went down with her in the morning to look. There were no prints. There was no leopard. A dead tree had fallen across the thicket in the night wind, and its white branches moved.",
+   "'So the goats were wrong,' said Arasu.",
+   "'The goats were not wrong,' said Selvi akka. 'They bunched. That was true. I was wrong about why. I thought I knew the rule: goats bunch, so a leopard is near. The rule has more in it than I knew.'",
+   "Ilakkiya told this story the next Saturday, on the visitors' evening at the observatory. Dr. Mumtaz, who worked with the big telescope, listened to all of it. Then she laughed out loud.",
+   "'You have just told me my whole subject,' she said. 'Come and see.'",
+   "She showed them a picture of a galaxy, a bright whirl with faint arms. 'There was an astronomer called Vera Rubin,' she said. 'When she was young, a famous university told her that its astronomy course did not take women. She studied somewhere else. Years later she and a man called Kent Ford measured how fast the stars go round in galaxies like this one. The stars far out at the edge should be slow. They were not. They were as fast as the ones near the middle.'",
+   "'Like goats that will not spread out,' said Ilakkiya.",
+   "'Just like that. Something was holding those stars that nobody could see. So what did the astronomers say?'",
+   "'There is a leopard,' said Arasu.",
+   "'Most of them, yes. They said there is matter out there that gives no light. They called it dark matter. They have looked for forty years. They have found many paw prints. They have never seen the leopard.'",
+   "'And the others?' asked Ilakkiya. 'The ones who say it was the tree?'",
+   "Dr. Mumtaz looked at her with interest. 'There are some. They say nothing is hiding. They say we have the rule wrong. Gravity does not behave far out in a galaxy as it does close in. They can explain a good many galaxies that way. Not everything.'",
+   "'Which is it?' asked Arasu.",
+   "'I think it is the leopard,' said Dr. Mumtaz. 'But I have not seen the leopard. And I work with a man who thinks it is the tree, and he is no fool.'",
+   "Arasu was not pleased. 'Somebody should know.'",
+   "'Somebody will,' said Dr. Mumtaz. 'Perhaps one of you. Until then the honest thing is to say what Selvi akka said. The stars are fast. That is true. Why they are fast, we are still finding out.'",
+   "Walking home in the dark, Ilakkiya looked up. The band of the Milky Way lay over the hills. She had always thought of it as the galaxy. Now she thought of it as the goats: the small bright part that you could see, moving in ways that told of something much larger that you could not.",
+   "'Akka,' she said, 'when you cannot see the leopard, how do you stop yourself being afraid of every bunch of goats?'",
+   "'I go down in the morning and look for prints,' said Selvi akka. 'Every time. That is the only cure I know.'"
+  ],
+  "epiphany": "What can be seen may be a small part of what is there, and its movements carry news of the rest. The same movement can be read as a hidden thing or as a rule not yet understood. The honest course is to hold on to the measurement and keep checking the explanation.",
+  "ask": [
+   "Selvi akka said the goats were not wrong, and she was wrong about why. What is the difference between those two?",
+   "What would count as 'seeing the leopard' for dark matter? What would count as 'finding the fallen tree'?",
+   "Dr. Mumtaz thinks one thing and her colleague thinks another, and they still work together. How can two people disagree and both be doing good science?",
+   "Is there something in your own life that you know about only from how other things behave around it?"
+  ],
+  "art": [
+   "A woman with a staff and two children on a grassy hillside at dusk, with a tight bunch of goats all looking towards a dark thicket, and a white observatory dome on the hilltop behind.",
+   "Three figures walking home under the band of the Milky Way, with the hills dark below and the observatory dome small against the sky."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of the 1900s astronomers assumed that the light of a galaxy shows where its matter is. It was a natural idea, since light was all they could measure, and it worked for the solar system. Fritz Zwicky's 1933 result on a galaxy cluster was treated as an oddity. In the 1970s the case built from several sides at once. Vera Rubin and Kent Ford measured flat speeds across the discs of galaxies. Radio astronomers, among them Morton Roberts and Albert Bosma, followed hydrogen gas far beyond the last stars and found the speeds still flat. In 1973 Jeremiah Ostriker and James Peebles showed on a computer that a thin disc of stars is unstable and would fall apart, unless it sits inside a large round mass. In 1974 two groups, one led by Ostriker and one by Jaan Einasto in Estonia, argued separately that galaxies are about ten times heavier than their light suggests. By about 1980 most astronomers accepted that the light does not show where most of the mass is.",
+  "who": "Fritz Zwicky, Vera Rubin, Kent Ford, Morton Roberts, Albert Bosma, Jeremiah Ostriker, James Peebles, Jaan Einasto",
+  "when": "1933 to about 1980",
+  "wrong_idea": "That the visible light of a galaxy shows where its matter is. It was believable because bright things are the only things a telescope shows, and in the solar system the bright Sun really does hold nearly all the matter."
+ },
+ "roots": {
+  "context": "We have been learning that most of the universe is something nobody has seen. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Hidden Coins test, you counted coins you never saw, from what they did to the see-saw. Astronomers weigh a galaxy in the same way, from how fast its stars go round. The weighing gives about five times more matter than everything that shines or blocks light. So 'everything there is' and 'everything that can be seen' are two different lists. The list of what can be seen is the short one.",
+   "habit": "We treat 'the universe' as meaning the stars and galaxies in a photograph, as if what gives light were all that is there. Seeing feels complete, so we take the seen part for the whole. The measurements of speed and bent light show that the lit part is a thin slice.",
+   "evidence": "On the see-saw, the hidden coins tipped the ruler though nobody saw them. In galaxies, the outer stars keep speeds that the visible matter cannot hold, and clusters bend light more than their visible matter can."
+  },
+  "three": {
+   "who_am_i": "You are made of atoms, and atoms are about one-twentieth of what the universe holds. You belong to the rare part that light can touch, which is the only part that can see and be seen. Knowing this, you can ask what else about yourself is real and does not show.",
+   "what_is_life": "Every living being we know is built from ordinary matter, the smallest share of the budget. Life has grown in the one portion of the universe where things can meet, stick, shine and sense each other. Whether anything like life could exist in the unseen portions, nobody can say.",
+   "what_is_this_world": "The world is far larger than the world that shows. Its bright part moves inside something that holds it and something that stretches it, and neither has a known nature. The most honest map of the universe has its largest areas marked 'not yet known'."
+  },
+  "thread": "This lesson is unusual, because its main finding is a gap. People measured carefully and learned that the seen world rests in a much larger unseen one. That is a fact about galaxies, and it also points somewhere. What appears is not the whole of what is, and the part that does not appear is doing most of the holding. Consciousness is the ground that everything arises from, the seen and the unseen alike. Physics does not say that dark matter or dark energy is that ground, and nobody should claim that it does. Many scientists do not take this step at all, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Brihadaranyaka Upanishad, the questions of Gargi Vachaknavi to the sage Yajnavalkya",
+    "teaching": "Gargi, a woman philosopher, asks what the whole world is woven upon, and then what that is woven upon, and keeps asking. At last Yajnavalkya answers that space itself is woven upon the imperishable, which is not seen and which is the seer.",
+    "link": "Gargi's method is the lesson's method: ask what holds the visible, and then what holds that. Astronomers asked what holds a galaxy together and reached something unseen. The sage's answer is about the ground of all being, and not about particles."
+   },
+   {
+    "source": "Tao Te Ching, the passage on the wheel, the pot and the room",
+    "teaching": "Thirty spokes meet at a hub, and the empty hole in the middle is what makes the wheel useful. Clay is shaped into a pot, and the hollow is what makes the pot useful. What is there gives the form, and what is not there gives the use.",
+    "link": "The bright disc of a galaxy keeps its shape because of a far larger haze that cannot be seen. In the lesson's science, as in the old Chinese text, the part that does not show is doing the work."
+   },
+   {
+    "source": "Socrates, as reported in Plato's Apology",
+    "teaching": "Socrates said he was wiser than others in one small way only. He did not think he knew what he did not know.",
+    "link": "The budget of 5, 27 and 68 is science saying exactly this, with numbers. It marks how large the unknown part is, which is a kind of knowledge too."
+   }
+  ],
+  "science": [
+   {
+    "text": "Measurements of galaxy speeds, bent light and the oldest light agree that ordinary matter is about 5 parts in 100 of the universe.",
+    "status": "settled"
+   },
+   {
+    "text": "What dark matter and dark energy are, and whether they are substances at all or signs that gravity is not yet understood, is unknown.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "The Charvaka thinkers of ancient India",
+   "view": "The Charvakas held that only what the senses meet directly can be trusted as knowledge. They warned that reasoning from effects to unseen causes often goes wrong. On their view, to speak of invisible matter because stars move fast is exactly the kind of leap to be wary of, and nothing about ourselves should be built on it. Many scientists today would add that an unknown is only a job not yet done, and carries no deeper message."
+  },
+  "practice": {
+   "title": "Listening for what you cannot see",
+   "mins": 3,
+   "say": "Sit with your child by a window or on a step and ask them to close their eyes. Say: 'For five slow breaths, only listen. Each time you hear something, ask what made it, even though you cannot see it.' Wait. Then say: 'Now feel the air on your skin. You cannot see the air either. You know of it by what it does.' Wait for three more breaths. Then ask: 'How much of what is around you right now did you know only by its effects?' Do not answer for them.",
+   "kid": "Sit still and close your eyes. Take five slow breaths and only listen. For each sound, ask yourself what made it, though you cannot see it. Then feel the air on your skin. You know the air only by what it does."
+  },
+  "ask": [
+   "If most of what exists cannot be seen, what does it mean to say 'I will believe it when I see it'?",
+   "What in your own day do you know about only from its effects on other things?",
+   "Would the universe be any different if nobody ever found out what dark matter is?",
+   "Is not knowing something uncomfortable for you? What do you do with that feeling?"
+  ],
+  "art": "A child sitting with closed eyes on a doorstep at night, a small bright patch of stars above, and a much larger, faintly shaded sky around the patch."
+ },
+ "open_questions": [
+  {
+   "q": "What is dark matter made of?",
+   "why_open": "Its gravity is measured in many ways. No experiment has caught a particle of it, and the proposed particles differ from each other enormously in mass. It is also possible that the answer is not a particle."
+  },
+  {
+   "q": "Is the law of gravity different across very large distances?",
+   "why_open": "A changed law explains single galaxies well and larger systems poorly. Extra matter explains the large systems well and has not been found. Nobody has yet built one account that does both without loose ends."
+  },
+  {
+   "q": "What is dark energy, and does it change over time?",
+   "why_open": "A constant energy of empty space fits most data, and theory cannot explain its size. Recent surveys hint that it may be changing. The hints are not yet firm."
+  },
+  {
+   "q": "Why do two good ways of measuring the expansion rate disagree?",
+   "why_open": "The gap of about one part in twelve has lasted through years of checks. It could be a small error in one method, or a sign that the standard picture leaves something out."
+  },
+  {
+   "q": "Why does a galaxy's spin follow its visible matter so closely, if most of its mass is dark?",
+   "why_open": "Changed gravity predicts this link. Dark matter models are still working out how it arises from the way galaxies form. Each side counts it as a test the other must pass."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids writer rules: oneness, many views, say where science runs out, underdogs credited, India first"
+  ],
+  "science": [
+   "Fritz Zwicky, 'Die Rotverschiebung von extragalaktischen Nebeln', Helvetica Physica Acta, 1933",
+   "Vera Rubin and Kent Ford, 'Rotation of the Andromeda Nebula from a Spectroscopic Survey of Emission Regions', Astrophysical Journal, 1970",
+   "Vera Rubin, Kent Ford and Norbert Thonnard, rotation curves of spiral galaxies, Astrophysical Journal, 1980",
+   "Jeremiah Ostriker and James Peebles, 'A Numerical Study of the Stability of Flattened Galaxies', Astrophysical Journal, 1973",
+   "Mordehai Milgrom, 'A modification of the Newtonian dynamics as a possible alternative to the hidden mass hypothesis', Astrophysical Journal, 1983",
+   "Douglas Clowe and others, 'A Direct Empirical Proof of the Existence of Dark Matter', Astrophysical Journal Letters, 2006",
+   "Adam Riess and others, 1998, and Saul Perlmutter and others, 1999: the supernova papers on accelerating expansion",
+   "Planck Collaboration, cosmological parameter results, 2013 and 2018",
+   "DESI Collaboration, results on the expansion history, 2024 and 2025",
+   "Amal Kumar Raychaudhuri, 'Relativistic Cosmology I', Physical Review, 1955",
+   "Stacy McGaugh and others, 'The Radial Acceleration Relation in Rotationally Supported Galaxies', Physical Review Letters, 2016",
+   "NASA and European Space Agency public pages on dark matter, dark energy and the Bullet Cluster",
+   "Nobel Prize organisation: the 2011 Physics Prize pages"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. No experiment was tried: every hands-on result is written from reasoning and hedged. No flame and no mains electricity. The Sun warning is given once, on the bending-of-light card. Nothing in the unit calls dark matter or dark energy proven. The facts below were written from memory and each must be checked on the web before publishing.",
+  "main_investigation": "The Hidden Coins See-saw: how many coins are under the cup? Balance a 30 centimetre ruler across a pencil at its 15 centimetre mark. Use coins of one kind only, for example ten 2-rupee coins of the same design. One person secretly puts between one and five coins in a stack at the 5 centimetre mark and covers them with a small upturned paper cup, and puts an identical empty cup on the other side so that the cups cancel. The child first guesses the number, with a reason. Then the child adds coins one at a time in a stack at the 25 centimetre mark until the ruler balances, and writes down the count. Next the child tests a harder case: with the hidden coins left alone, where must a stack of only two coins sit to balance them? The child predicts first, then tries, then works out the hidden number from the distances. Do three rounds with different hidden numbers, because one round can be a fluke. With stacks at equal distances, the number of visible coins that balances should equal the hidden number. With two coins, the balance point should be farther out when more coins are hidden. Backup if the ruler will not settle: use a flat-sided pencil or tape the pencil down, and accept 'nearly level'. What the test cannot show: it tells how much is hidden and not what it is, and a wrong idea of where the ruler balances would give a wrong count, which is the changed-gravity worry in small. Coins are a choking risk for children under five.",
+  "verify": [
+   "Orbital speeds: Mercury about 47 km/s, Earth about 30, Jupiter about 13, Neptune about 5.4; Neptune about 30 times the Earth's distance from the Sun",
+   "Kepler's laws in the early 1600s and Newton's explanation later in that century",
+   "The Sun's speed round the Milky Way about 220 km/s",
+   "Vera Rubin and Kent Ford: Andromeda work in the late 1960s (paper 1970), dozens of galaxies through the 1970s; Ford's image-tube spectrograph; Princeton's astronomy graduate programme not admitting women when she applied; her four children",
+   "Morton Roberts and Albert Bosma's radio measurements of hydrogen in the 1970s",
+   "Dark matter in a galaxy like ours being roughly five to ten times the visible mass",
+   "Fritz Zwicky 1933, Coma cluster, the phrase 'dunkle Materie'; Jan Oort 1932",
+   "Einstein 1915 on light bending; the 1919 eclipse test",
+   "Bullet Cluster study led by Douglas Clowe, 2006",
+   "Planck satellite main results 2013; about five times as much dark matter as ordinary matter",
+   "Microlensing searches of the 1990s for dim heavy bodies finding too few",
+   "Solar neutrinos: tens of billions through a thumbnail-sized area each second; Pauli 1930; detected 1956",
+   "Axions proposed in the 1970s; limits on black holes from the young universe as dark matter",
+   "Liquid xenon detectors in Italy, the United States and China with no clear signal; no dark matter made at the Large Hadron Collider",
+   "Kolar Gold Fields underground experiments; the underground laboratory at Jaduguda, Jharkhand",
+   "Milgrom 1983; Stacy McGaugh's work on the link between visible matter and spin; Erik Verlinde 2016; Jacob Bekenstein's part",
+   "Le Verrier and Adams; Neptune found in 1846; Vulcan never found; Einstein's 1915 explanation of Mercury's path",
+   "1998 discovery of speeding-up expansion; teams led by Perlmutter and by Schmidt with Riess; Nobel Prize 2011",
+   "Raychaudhuri's equation of 1955, worked out in Calcutta",
+   "Michael Turner coining 'dark energy' in 1998",
+   "Einstein's cosmological constant of 1917 and his dropping it; the huge mismatch between calculated and measured energy of empty space",
+   "Thanu Padmanabhan's work in Pune on the cosmological constant",
+   "DESI reports of 2024 and 2025 hinting at changing dark energy",
+   "Budget of about 5, 27 and 68 parts in 100; most ordinary matter being gas between galaxies",
+   "Jayant Narlikar founding IUCAA in Pune and his work with Fred Hoyle; steady-state theory by Hoyle, Bondi and Gold in 1948; the oldest light found in 1965",
+   "Two expansion-rate measurements differing by about 8 to 9 in 100; Adam Riess's and Wendy Freedman's positions; James Webb Space Telescope checks",
+   "Andromeda approaching at about 110 km/s",
+   "Vesto Slipher from 1912, Henrietta Leavitt, Georges Lemaitre 1927, Edwin Hubble 1929",
+   "Giant Metrewave Radio Telescope near Pune mapping hydrogen in distant galaxies",
+   "Ostriker and Peebles 1973; Ostriker's group and Jaan Einasto's group in 1974",
+   "Dwarf galaxies needing hundreds of times their stars' mass",
+   "Vainu Bappu Observatory at Kavalur in the Javadi Hills; leopards in forested hills of Tamil Nadu",
+   "Paraphrases of Gargi's questions in the Brihadaranyaka Upanishad, the Tao Te Ching passage on the wheel and pot, Socrates in Plato's Apology, the Charvaka view of knowledge, and the Puranic cycles"
+  ],
+  "flashcard_words": [
+   "orbit", "gravity", "mass", "matter", "galaxy", "spiral galaxy", "disc", "blue shift", "red shift", "rotation curve", "dark matter", "halo", "galaxy cluster", "gravitational lensing", "X-ray", "Bullet Cluster", "cosmic microwave background", "atom", "ordinary matter", "transparent", "hypothesis", "particle", "neutrino", "black hole", "detector", "xenon", "MOND", "law of gravity", "expansion", "supernova", "dark energy", "energy", "cosmological constant", "empty space", "expansion rate", "survey", "measurement", "explanation", "evidence", "budget"
+  ]
+ }
+}

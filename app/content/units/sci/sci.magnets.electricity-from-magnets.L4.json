@@ -1,0 +1,673 @@
+{
+ "id": "sci.magnets.electricity-from-magnets.L4",
+ "title": "Magnets make electricity",
+ "level": 4,
+ "summary": {
+  "text": "Press a bicycle dynamo against the turning tyre and the lamp lights, with no cell anywhere. So where does the electricity come from? In this lesson you spin a small toy motor by hand and watch a tiny lamp called an LED. You find that a magnet makes an electric current in a coil of wire only while one of them is moving. Then you follow that one idea to the power stations of India, where steam, falling water and wind do the turning.",
+  "art": "A bicycle back wheel with a bottle dynamo pressed on the tyre, a wire running to a glowing front lamp, and a child looking at the dynamo."
+ },
+ "intro": {
+  "hook": "A torch cell can light a small bulb. A fridge magnet can hold up a drawing. Could the magnet light the bulb? What would you have to do to it?",
+  "text": "A magnet lying beside a wire lights nothing, however long you wait. But about two hundred years ago, people found that a magnet does something new when it moves near a coil of wire. While it moves, an electric current runs in the wire. Almost all the electricity in your home is made this way. Today you will make a little of it with your own hand, and find out what the magnet does and what it does not do.",
+  "art": "A child holding a torch cell in one hand and a fridge magnet in the other, with a small unlit bulb between them and a question mark above."
+ },
+ "outcomes": [
+  "I can say what happens in a coil of wire when a magnet moves near it, and what happens when the magnet stays still.",
+  "I can name three changes that make the electrical push bigger: moving faster, more turns of wire, a stronger magnet.",
+  "I can explain why the current changes direction when the movement changes direction.",
+  "I can explain how a bicycle dynamo lights a lamp, and why the wheel is harder to turn while the lamp is on.",
+  "I can say why a generator does not make energy, and where the energy in my home's electricity comes from.",
+  "I can describe how steam, falling water and wind each turn a generator in India, and name one way of making electricity that uses no moving magnet.",
+  "I can tell what Michael Faraday and Joseph Henry each found, and say one question about magnets and electricity that nobody has answered."
+ ],
+ "explanations": [
+  {
+   "concept": "A magnet moving near a coil of wire makes an electric current in the wire",
+   "status": "defined",
+   "definition": "Electromagnetic induction is the making of an electric current in a wire by a magnet that moves near it, with no cell joined to the wire.",
+   "description": "An electric current is electric charge moving along a wire. A cell can push charge round a loop of wire. A moving magnet can do the same job. Wind a long wire into many loops. That is a coil. Join the two ends of the coil to a meter that shows small currents. Now push a bar magnet into the coil. The meter's needle jumps. There is no cell anywhere in the loop. The moving magnet has pushed the charge along. This is called electromagnetic induction. 'Induce' means to cause something in another thing without touching it.",
+   "examples": [
+    "A shake torch has no cell to replace. When you shake the torch, a magnet slides back and forth through a coil, and the current is stored to light the lamp.",
+    "A bicycle dynamo lights a lamp while the wheel turns, because the wheel spins a magnet beside a coil.",
+    "Inside a small toy motor there are magnets and coils. Spin the shaft with your fingers and the two wires of the motor carry a small current."
+   ],
+   "perspectives": [],
+   "one_view": "That a moving magnet causes a current in a nearby coil has been measured countless times since 1831, and no scientist disputes it.",
+   "art": "A bar magnet being pushed into a coil of copper wire whose two ends go to a small meter with a needle swung to one side.",
+   "context": "This card gives the main idea of the lesson: a moving magnet can make a current in a coil of wire."
+  },
+  {
+   "concept": "A magnet that stays still makes no current, however strong it is",
+   "status": "defined",
+   "definition": "A current is induced in a coil only while the magnetism passing through the coil is changing.",
+   "description": "Push the magnet into the coil and then hold it there. The meter's needle jumps, and then falls back to zero. The magnet is still inside the coil. It is as strong as before. But there is no current. Now use a magnet ten times stronger and hold it still. There is still no current. The coil answers only to change. While the magnetism through the coil is growing or shrinking, charge is pushed along the wire. When the magnetism is steady, nothing pushes the charge. This surprised the first people who tried it. They expected a strong magnet to give a steady current, the way a cell does.",
+   "examples": [
+    "A fridge magnet resting on a coil of wire for a whole year gives no current at all.",
+    "A bicycle dynamo gives nothing when the cycle is parked, though its magnet has not weakened.",
+    "In a shake torch, the lamp gets its energy only from the shaking. Leave the torch on a shelf and the magnet inside does nothing."
+   ],
+   "perspectives": [],
+   "one_view": "This is a measured result that every test repeats: steady magnetism through a coil gives no current.",
+   "art": "Two panels: a magnet moving into a coil with the meter needle swung over, and the same magnet resting still inside the coil with the needle at zero.",
+   "context": "This card shows that the strength of the magnet is not enough. Only a change makes a current."
+  },
+  {
+   "concept": "It does not matter which one moves, the magnet or the coil",
+   "status": "defined",
+   "definition": "The induced current depends only on how the magnet and the coil move compared with each other.",
+   "description": "Hold the coil still and push the magnet in. The needle jumps. Now hold the magnet still and slide the coil over it at the same speed. The needle jumps in just the same way. The current does not tell you which of the two moved. It only tells you that one moved compared with the other. Some machines spin the magnet inside a still coil. Others spin the coil between still magnets. Both make the same kind of current. So the question 'which one is really moving?' has no answer that the meter can give.",
+   "examples": [
+    "In a bicycle bottle dynamo, the magnet spins and the coil stays still.",
+    "In many small toy motors, the coils spin and the magnets are fixed to the case.",
+    "In the large generators of a power station, a spinning magnet turns inside still coils, so the heavy wires that carry the current away need not move."
+   ],
+   "perspectives": [
+    {
+     "who": "Michael Faraday, in London in 1831",
+     "explanation": "Faraday tried both ways and got a current each time. He described what the wire does as 'cutting' the lines of magnetic force, whichever of the two is moved."
+    },
+    {
+     "who": "Albert Einstein, in his 1905 paper on moving bodies",
+     "explanation": "Einstein opened his paper with this very puzzle. The physics of his day told two different stories, one for a moving magnet and one for a moving coil, yet the current was the same. He argued that only the motion of one compared with the other is real. That thought led him to his theory of relativity."
+    },
+    {
+     "who": "The Jain teaching of anekantavada, or many-sidedness",
+     "explanation": "Jain thinkers taught that one event can be truly described from more than one standpoint, and each description is partly right. 'The magnet moved' and 'the coil moved' are two such descriptions of one event. This is a likeness, and the Jain teachers were not writing about magnets."
+    }
+   ],
+   "art": "Two drawings side by side: a hand moving a magnet into a still coil, and a hand moving a coil over a still magnet, with the same meter reading in both.",
+   "context": "This card shows that the current depends on the magnet and coil moving compared with each other, and not on which one we call still."
+  },
+  {
+   "concept": "Faster movement, more turns of wire and a stronger magnet each give a bigger electrical push",
+   "status": "defined",
+   "definition": "Voltage is the push that drives charge round a circuit, measured in volts. The induced voltage grows with the speed of the change, the number of turns in the coil and the strength of the magnet.",
+   "description": "The push that drives a current is called voltage. It is measured in volts. A torch cell gives 1.5 volts. Three things make the voltage from a moving magnet bigger. Move the magnet twice as fast, and the voltage is about twice as big. Wind twice as many turns of wire, and the voltage is about twice as big again, because each turn adds its own small push. Use a stronger magnet, and the voltage grows too. This is why a generator has coils with hundreds or thousands of turns. It is also why a dynamo lamp is dim when you cycle slowly and bright when you cycle fast.",
+   "examples": [
+    "A coil of 100 turns that gives a tenth of a volt would give about two-tenths of a volt with 200 turns, moved in the same way.",
+    "A red LED needs nearly 2 volts before it lights, so a toy motor must be spun quickly to light one.",
+    "A dynamo lamp flickers and fades as a cycle slows down at a speed breaker."
+   ],
+   "perspectives": [],
+   "one_view": "These three rules were measured by Faraday and have been checked ever since, so there is one view to give.",
+   "art": "Three small pictures: a slow magnet and a fast magnet, a coil with few turns and a coil with many, a weak magnet and a strong one, each with a small and a large meter reading.",
+   "context": "This card says what decides how big the electrical push is, and names that push as voltage."
+  },
+  {
+   "concept": "Push the magnet in and the current goes one way. Pull it out and the current goes the other way",
+   "status": "defined",
+   "definition": "The direction of an induced current reverses when the direction of the change reverses. A current that keeps reversing is called an alternating current.",
+   "description": "Push the north pole of a magnet into a coil, and the meter's needle swings to one side. Pull the magnet out, and the needle swings to the other side. The current has turned round. Now keep going, in and out, in and out. The current runs forward, then backward, then forward again. A current that keeps changing direction like this is called an alternating current. A cell is different. It pushes charge one way only, and that is called a direct current. A tiny lamp called an LED lets current through in one direction only. So an LED joined to the coil lights on the push or on the pull, but not on both.",
+   "examples": [
+    "Spin a toy motor one way and an LED joined to it may light. Spin it the other way and the same LED stays dark, until you turn the LED round.",
+    "Two LEDs joined to a coil in opposite directions take turns to flash as a magnet goes in and out.",
+    "Turning the magnet so that its south pole goes in first also reverses the current."
+   ],
+   "perspectives": [],
+   "one_view": "The reversal of the current is seen on any meter, so there is one view to give.",
+   "art": "A magnet going into a coil with the meter needle to the left, and the magnet coming out with the needle to the right, with arrows on the wire showing the current turned round.",
+   "context": "This card shows that the current's direction follows the direction of the movement, and names alternating and direct current."
+  },
+  {
+   "concept": "A bicycle dynamo is a magnet spun by the tyre beside a coil of wire",
+   "status": "defined",
+   "definition": "A dynamo or generator is a machine that turns movement into electric current by moving magnets and coils past each other.",
+   "description": "A bottle dynamo is the small bottle-shaped part that presses on a bicycle tyre. At its top is a little ribbed wheel. The tyre turns this wheel very fast. The wheel is joined to a round magnet inside the case. Around the magnet sits a coil of thin copper wire that does not move. As the magnet spins, its north and south poles sweep past the coil again and again. Each pass changes the magnetism through the coil, so a current runs out along the wire to the lamp. The current is an alternating one, because the poles keep taking turns. People call this part a dynamo, though engineers keep that word for machines that give direct current.",
+   "examples": [
+    "A cycle wheel that turns twice a second turns the small dynamo wheel dozens of times a second, because the dynamo wheel is so much smaller than the tyre.",
+    "Many newer cycles have a hub dynamo, where the magnets sit inside the centre of the front wheel and go round the coil as the wheel turns.",
+    "A hand-crank torch works the same way: your hand turns gears, and the gears spin a small generator."
+   ],
+   "perspectives": [],
+   "one_view": "How a bicycle dynamo is built can be seen by opening one, so there is one view to give.",
+   "art": "A cut-open bottle dynamo showing the ribbed wheel on the tyre, the spinning round magnet, the still coil around it and a wire leading to the lamp.",
+   "context": "This card opens up the bicycle dynamo and shows the moving magnet and the still coil inside."
+  },
+  {
+   "concept": "The current pushes back against the movement that makes it: Lenz's law",
+   "status": "defined",
+   "definition": "Lenz's law says that an induced current always flows in the direction that opposes the change that caused it.",
+   "description": "A current in a coil makes the coil into a magnet. That includes a current the moving magnet has just made. So which way does the coil's own magnetism point? In 1834 Heinrich Lenz, a physicist working in Russia, found the rule. The coil's magnetism always works against the change. Push a north pole towards the coil, and the near end of the coil becomes a north pole and repels the magnet. Pull the magnet away, and that end becomes a south pole and attracts the magnet back. Either way, your hand has to work against a small force. This rule is called Lenz's law.",
+   "examples": [
+    "Drop a strong magnet down a thick copper or aluminium pipe and the magnet falls slowly, though neither metal is attracted by magnets. The falling magnet makes currents in the pipe, and they push back.",
+    "A cycle is a little harder to pedal when the dynamo is lighting the lamp than when the lamp is taken out.",
+    "A hand-crank generator turns easily with nothing joined to it. Join a lamp to it and the handle gets stiffer."
+   ],
+   "perspectives": [],
+   "one_view": "Lenz's law has matched every measurement since 1834, so there is one view to give.",
+   "art": "A magnet being pushed towards a coil, with the coil's near end marked N and a small arrow showing the coil repelling the magnet.",
+   "context": "This card gives Lenz's law: the current made by a moving magnet always resists that movement."
+  },
+  {
+   "concept": "The push-back has to happen, because energy cannot come from nothing",
+   "status": "defined",
+   "definition": "Lenz's law is how induction keeps to the rule that energy is never made from nothing: the electrical energy that comes out equals the work put in against the push-back.",
+   "description": "Imagine the rule went the other way. You nudge a magnet towards a coil. The current it makes attracts the magnet instead of repelling it. So the magnet speeds up. That makes more current, which attracts it harder, and so on. One small nudge would give a current that grows for ever, and energy would appear from nowhere. This has never been seen. Energy is the ability to make things move, light up or heat up, and it only passes from one thing to another. So the current must resist. The work your hand does against that push-back is exactly the energy that comes out as electricity.",
+   "examples": [
+    "The brighter the lamp on a hand-crank generator, the harder the crank is to turn.",
+    "A dynamo that lit a lamp and cost the cyclist no effort would be a machine that makes energy from nothing, and no such machine has ever worked."
+   ],
+   "perspectives": [],
+   "one_view": "Every measurement of induction fits the conservation of energy, so there is one view to give.",
+   "art": "A hand turning a crank joined to a small generator and a bright lamp, with an arrow marked 'your work' going in and an arrow marked 'light and heat' coming out.",
+   "context": "This card explains why the current must resist the movement: otherwise energy would come from nowhere."
+  },
+  {
+   "concept": "A generator does not make energy. It changes the energy of movement into electrical energy",
+   "status": "idea",
+   "definition": "A generator is an energy changer: energy of movement goes in, and nearly the same amount comes out as electrical energy, with the rest as heat.",
+   "description": "We say that a power station generates electricity. The word can mislead. Nothing new is made inside a generator. Something turns the shaft, and the generator passes that energy on as electrical energy. If nothing turns the shaft, nothing comes out. A large generator passes on nearly all the energy it is given. The rest becomes heat in its wires. Here science reaches an edge. Physicists use the word energy for a number that stays the same through every change, and they can count it very exactly. But no physicist can say what energy finally is. What do you think is being passed along the wire?",
+   "examples": [
+    "A dynamo lamp's light comes from the cyclist's legs, and the legs got their energy from food.",
+    "During a power cut the lamps go dark at once, because the generators far away have stopped feeding the wires."
+   ],
+   "perspectives": [
+    {
+     "who": "Electrical engineers",
+     "explanation": "Engineers treat a generator as a converter. They measure the turning power going in and the electrical power coming out, and the two always match once the heat is counted."
+    },
+    {
+     "who": "Richard Feynman, in his Lectures on Physics in the 1960s",
+     "explanation": "Feynman told his students that physics has no knowledge of what energy is. It has a number that is always the same when you add up all its forms. The counting works perfectly, and the thing counted stays unexplained."
+    }
+   ],
+   "art": "A generator drawn as a box with a turning shaft going in on one side and wires coming out on the other, with equal-sized arrows in and out and a small wavy arrow marked 'heat'.",
+   "context": "This card says that a generator only passes energy on, and admits that science cannot say what energy finally is."
+  },
+  {
+   "concept": "A motor and a generator are the same machine run in opposite directions",
+   "status": "defined",
+   "definition": "A machine of magnets and coils works as a motor when current is fed in and movement comes out, and as a generator when movement is fed in and current comes out.",
+   "description": "A motor has magnets and coils. Feed a current into the coils and the shaft turns. A generator has magnets and coils too. Turn the shaft and a current comes out of the coils. They are built in the same way. So a small toy motor works as a generator when you spin its shaft by hand. Engineers use this in vehicles. When the driver of an electric scooter or a metro train slows down, the motors are switched to work as generators. The wheels turn them, and they send current back to the battery or the overhead wire. The push-back of Lenz's law is what slows the vehicle.",
+   "examples": [
+    "Join the wires of two small toy motors together. Spin the shaft of one, and the shaft of the other should turn.",
+    "The Delhi Metro's trains send electricity back into the line when they brake, which saves a large part of the energy they use.",
+    "A ceiling fan that is switched off and still spinning is, for a few moments, turning its own motor like a generator."
+   ],
+   "perspectives": [],
+   "one_view": "Engineers build and measure such machines every day, so there is one view to give.",
+   "art": "One small motor drawn twice: on the left a cell joined to it and the shaft spinning, on the right a hand spinning the shaft and an LED joined to it glowing.",
+   "context": "This card shows that the machine you spin in the investigation is the same machine that spins a toy's wheels."
+  },
+  {
+   "concept": "A turbine is a wheel with blades that steam, water or wind pushes round",
+   "status": "defined",
+   "definition": "A turbine is a wheel with blades, turned by a moving gas or liquid. In a power station the turbine turns the generator.",
+   "description": "A hand cannot turn a generator big enough for a city. Power stations use a turbine. A turbine is a wheel with many blades, like a pinwheel. Something moving pushes on the blades and the wheel goes round. The turbine's shaft is joined to the generator's shaft, so the generator turns with it. Nearly every large power station is built this way. The stations differ only in what pushes the blades. It may be hot steam, falling water or wind. Inside the generator, the same thing happens as in a bicycle dynamo. Magnets sweep past coils, many times a second.",
+   "examples": [
+    "A paper pinwheel held in the wind is a small turbine with nothing joined to it.",
+    "In many steam power stations the turbine and its generator turn 3,000 times a minute, which is 50 times each second.",
+    "The magnets inside a large generator are usually electromagnets, fed with a small current of their own."
+   ],
+   "perspectives": [],
+   "one_view": "This is how power stations are built, and it can be seen by visiting one, so there is one view to give.",
+   "art": "A turbine wheel with blades on a long shaft joined to a generator, with three arrows marked steam, water and wind pointing at the blades.",
+   "context": "This card names the turbine, the wheel that turns the generator in a power station."
+  },
+  {
+   "concept": "India makes most of its electricity by burning coal to make steam that turns turbines",
+   "status": "defined",
+   "definition": "In a thermal power station, heat from burning fuel boils water, and the steam turns a turbine joined to a generator.",
+   "description": "About seven of every ten units of India's electricity come from coal. In a coal power station, crushed coal is burned in a tall furnace. The heat boils water in thousands of pipes. The steam, hotter than 500 degrees Celsius, rushes through the blades of a turbine. The turbine turns the generator. So the lamp in your room may be lit by a magnet spun by steam from coal dug in Jharkhand, Odisha or Chhattisgarh. A nuclear power station, such as Kudankulam in Tamil Nadu, works the same way from the steam onwards. Only the source of the heat is different.",
+   "examples": [
+    "At Neyveli in Tamil Nadu, a soft brown coal called lignite is dug and burned in power stations beside the mine.",
+    "The tall, wide towers at a thermal power station give off clouds of water vapour from cooling, and not smoke.",
+    "The coal itself formed from forests that grew using sunlight hundreds of millions of years ago."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers who run India's electricity grid",
+     "explanation": "Coal stations can run day and night in every season, and India has large stores of coal. For now they are what keeps hospitals, trains and homes supplied."
+    },
+    {
+     "who": "Climate scientists and doctors who study air",
+     "explanation": "Burning coal gives off carbon dioxide, which heats the planet, and smoke that harms lungs. They say the cost of coal electricity is larger than the bill shows."
+    },
+    {
+     "who": "Families who live and work near coal mines in central and eastern India",
+     "explanation": "Some have lost forests, fields and clean water to the mines. Others depend on the mines for their living. They ask who gains from the electricity and who carries its costs."
+    }
+   ],
+   "art": "A simple line diagram of a coal power station: furnace, pipes of boiling water, steam jet, turbine, generator and wires leaving on pylons.",
+   "context": "This card follows most of India's electricity back to steam turbines heated by coal, and gives three views on its cost."
+  },
+  {
+   "concept": "Falling water and wind turn the same kind of generator",
+   "status": "defined",
+   "definition": "A hydroelectric station uses falling water to turn its turbines, and a wind turbine uses moving air.",
+   "description": "A turbine does not need steam. At a hydroelectric station, water from a river or a dam falls through large pipes and strikes the turbine blades. India's first small station of this kind began working near Darjeeling in 1897. In about 1902 a larger one opened at Shivanasamudra, on the Kaveri river in Karnataka. Its electricity went along a very long line to the Kolar gold mines. A wind turbine has long blades that the wind pushes round. A shaft from the blades turns a generator in the box at the top of the tower. Thousands of them stand in the windy pass at Muppandal, near Kanyakumari in Tamil Nadu.",
+   "examples": [
+    "The Idukki dam in Kerala holds water high in the hills, and the water falls through tunnels to turbines far below.",
+    "Bengaluru had electric street lamps by about 1905, fed from Shivanasamudra, which was early among the cities of Asia.",
+    "A wind turbine's blades turn slowly, so gears or many magnets are used to get enough change in magnetism each second."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers who build dams and wind farms",
+     "explanation": "Water and wind are not used up, and they give off no smoke while they turn the turbines."
+    },
+    {
+     "who": "River scientists and people moved from valleys that dams have flooded",
+     "explanation": "A big dam drowns forests and villages and changes the river for the fish and other beings who live in the river. Wind blades can kill birds and bats. No way of turning a turbine is free of cost."
+    }
+   ],
+   "art": "A hillside dam with a pipe running down to a turbine house on the left, and a row of wind turbines on a ridge on the right, with wires from both joining one line of pylons.",
+   "context": "This card shows two more ways India turns its generators, with falling water and with wind."
+  },
+  {
+   "concept": "Not all electricity comes from moving magnets: solar cells and torch cells use none",
+   "status": "defined",
+   "definition": "A solar cell makes a current directly from light, and a chemical cell makes one from chemical change. Neither uses a magnet or any moving part.",
+   "description": "It would be wrong to say that all electricity comes from magnets. A solar panel has no magnet and no moving part. Light falls on thin slices of a material called silicon and knocks charge loose, and that charge flows as a current. A torch cell also has no magnet. Inside the cell, chemicals change and push charge out. Lightning and the spark from a woollen sweater come from rubbing and separating charge. So induction is one way to make a current, and it is the way most of the world's electricity is made. India's solar parks are growing fast, and their share grows each year.",
+   "examples": [
+    "A calculator with a small dark strip at the top runs on light alone.",
+    "Large solar parks at Bhadla in Rajasthan and Pavagada in Karnataka cover many square kilometres with panels.",
+    "An electric eel makes strong electric pulses with special cells in their body, using chemistry and no magnets."
+   ],
+   "perspectives": [],
+   "one_view": "These other ways of making a current are well measured, so there is one view to give.",
+   "art": "Three small pictures in a row: a solar panel in the Sun, a cut-open torch cell, and a generator, with only the generator showing a magnet.",
+   "context": "This card stops a false simplification: induction is the main way to make electricity, and not the only way."
+  },
+  {
+   "concept": "Mains current goes forward and back 50 times each second, because generators turn",
+   "status": "defined",
+   "definition": "Mains electricity in India is an alternating current that completes 50 forward-and-back cycles each second, at about 230 volts.",
+   "description": "A magnet spinning inside a coil sends the current one way as a north pole passes and the other way as a south pole passes. So a turning generator gives an alternating current. In India the generators of the grid are kept in step with each other, and the current in house wiring goes forward and back 50 times each second. Its voltage is about 230 volts. That is more than 150 times the voltage of a torch cell, and it can kill. Nothing in this lesson is ever joined to a wall socket. Every test here uses only a magnet, a coil, a small motor and an LED.",
+   "examples": [
+    "A cell gives a direct current, so toys and torches that run on cells have a plus end and a minus end. A wall socket has no fixed plus and minus.",
+    "The number of cycles each second is called the frequency, measured in hertz. India, Europe and most of Asia use 50 hertz. North America uses 60.",
+    "If the country's generators are loaded too heavily, they slow down a little and the frequency of the whole grid drops slightly, and engineers watch this number all day."
+   ],
+   "perspectives": [],
+   "one_view": "The frequency and voltage of the mains are set by law and measured all the time, so there is one view to give.",
+   "art": "A wavy line going above and below a middle line, marked 'one second' with 50 small waves, beside a small drawing of a magnet turning in a coil.",
+   "context": "This card links the back-and-forth current in house wiring to the turning of the generators, with a safety warning."
+  },
+  {
+   "concept": "A changing current in one coil makes a current in a second coil that it never touches",
+   "status": "defined",
+   "definition": "A transformer is two coils that share changing magnetism, so that an alternating current in one induces a current in the other at a higher or lower voltage.",
+   "description": "A coil with a current in it is a magnet. If the current keeps changing, the coil's magnetism keeps changing. Put a second coil nearby, and that changing magnetism induces a current in the second coil. No magnet moves, and the two coils never touch. This is how Faraday first saw induction in 1831. If the second coil has fewer turns than the first, the voltage that comes out is lower. If the second coil has more turns, the voltage is higher. Two such coils make a transformer. It works only with a current that changes, which is one reason the mains is an alternating current.",
+   "examples": [
+    "The grey box on an electricity pole in the street is a transformer. It lowers the high voltage of the long-distance lines before the current enters homes.",
+    "An induction cooker has a flat coil under its glass top. Its fast-changing magnetism makes currents swirl in the base of a steel pan, and those currents heat the pan.",
+    "A wireless phone charger has a coil in the pad and a coil in the phone, with no metal joining them."
+   ],
+   "perspectives": [],
+   "one_view": "Transformers are built and measured by the million, so there is one view to give.",
+   "art": "Two coils wound on opposite sides of an iron ring, one joined to a wavy alternating supply and the other to a lamp, with dotted loops of magnetism running round the ring.",
+   "context": "This card shows induction with no moving magnet at all: one coil's changing current makes a current in another."
+  },
+  {
+   "concept": "Is the magnetic field a real thing in space, or a way of doing the sums?",
+   "status": "idea",
+   "definition": "A magnetic field is what physicists call the condition of the space around a magnet, where a compass or a moving charge feels a force.",
+   "description": "The coil and the magnet never touch. So what carries the effect across the gap? Faraday pictured lines of force filling the space round a magnet, like the lines that iron filings show on paper. He said these lines were real, and that a current came when a wire cut across them. Physicists now call this a magnetic field. They agree on how to calculate with it. They do not fully agree on what it is. Is the field a real thing that fills space? Or is it a tool for working out what charges do to each other?",
+   "examples": [
+    "Iron filings sprinkled on paper over a magnet arrange themselves in curved lines from pole to pole.",
+    "A radio signal goes on travelling through empty space long after the aerial that sent it is switched off, which suggests that a field can exist apart from its source."
+   ],
+   "perspectives": [
+    {
+     "who": "Michael Faraday, from the 1830s to the 1850s",
+     "explanation": "Faraday had almost no training in mathematics and thought in pictures. He held that the lines of force are physical things in space, and that the space between a magnet and a coil is busy, not empty."
+    },
+    {
+     "who": "André-Marie Ampère in France and Wilhelm Weber in Germany, in the 1820s to 1840s",
+     "explanation": "These mathematicians wrote exact formulas in which charges and currents act on each other directly across a distance. Their sums gave correct answers without any lines in space, so they saw no need for them."
+    },
+    {
+     "who": "James Clerk Maxwell, in the 1860s",
+     "explanation": "Maxwell turned Faraday's pictures into equations. The equations said that fields can travel as waves, carrying energy. After such waves were found, most physicists took fields to be real."
+    },
+    {
+     "who": "Many physicists today, who work with quantum field theory",
+     "explanation": "In today's best theory, fields are the basic things of the world, and particles such as electrons are small ripples in them. What a field is made of, if anything, the theory does not say."
+    }
+   ],
+   "art": "A magnet with curved field lines drawn around it reaching a coil across a gap, and a small question mark in the gap.",
+   "context": "This card asks what carries the magnet's effect across empty space, and gives four answers people have held."
+  },
+  {
+   "concept": "Changing magnetism makes electric force, and changing electric force makes magnetism: together they travel as light",
+   "status": "defined",
+   "definition": "An electromagnetic wave is a pattern of changing electric and magnetic fields that keep making each other and travel through space at the speed of light.",
+   "description": "Faraday showed that changing magnetism pushes electric charge. In the 1860s James Clerk Maxwell, a Scottish physicist, added the other half. A changing electric push makes magnetism, even in empty space. Put the two together. A changing magnetic field makes a changing electric field, which makes a changing magnetic field, and so on. The pair moves through space as a wave. Maxwell worked out the wave's speed from measurements on coils and charged plates. It came out equal to the speed of light. So light is this kind of wave, and so are radio waves. Induction is half of what light is made of.",
+   "examples": [
+    "In about 1887 Heinrich Hertz in Germany made and caught such waves with sparks and wire loops, as Maxwell's sums had said should be possible.",
+    "In Kolkata in the 1890s, Jagadish Chandra Bose built equipment that sent and received very short radio waves, and used them to ring a bell across a room.",
+    "A phone receives calls because radio waves induce tiny currents in its aerial."
+   ],
+   "perspectives": [],
+   "one_view": "That light and radio are electromagnetic waves has been tested for over a century, so there is one view to give.",
+   "art": "A wave drawn as two sets of arrows at right angles, one marked electric and one marked magnetic, moving away from a small aerial.",
+   "context": "This card follows induction outward to light and radio waves, which are changing electric and magnetic fields making each other."
+  },
+  {
+   "concept": "The Earth is a magnet too, so things that move across it get tiny currents",
+   "status": "defined",
+   "definition": "Anything that conducts electricity and moves through the Earth's magnetic field, or sits still while that field changes, has a small voltage induced in it.",
+   "description": "The Earth has a weak magnetic field of its own, which is why a compass needle points north. So a conductor that moves across the Earth is like a wire moving past a magnet. In 1832 Faraday hung wires from Waterloo Bridge in London. He hoped to detect a current made by the river Thames as its salty water flowed through the Earth's field. His meter was not sensitive enough. Later scientists did measure such voltages in sea channels. The effect also works the other way. When a burst of particles from the Sun shakes the Earth's field, currents are induced in long power lines.",
+   "examples": [
+    "In March 1989 a storm from the Sun disturbed the Earth's magnetic field, and the induced currents shut down the power grid of Quebec in Canada for some hours.",
+    "Voltages across long undersea cables rise and fall with the tides, as sea water moves through the Earth's field."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who study the oceans",
+     "explanation": "The voltages that moving sea water induces are small but measurable, and they are used to estimate how much water an ocean current carries."
+    },
+    {
+     "who": "The biologist Adrianus Kalmijn, from the 1970s",
+     "explanation": "Sharks and rays sense very weak electric fields through jelly-filled pores on their snouts. Kalmijn proposed that as a shark swims through the Earth's field, the shark may sense the voltage their own movement induces, and use it to find direction. Biologists are still testing this idea."
+    }
+   ],
+   "art": "A river flowing under a bridge with two wires hanging into the water and joined to a meter, and faint curved lines of the Earth's magnetic field passing through the scene.",
+   "context": "This card takes induction outdoors: rivers, seas and power lines all move in the Earth's own magnetic field."
+  },
+  {
+   "concept": "Why does changing magnetism push electric charge at all? Nobody knows the final reason",
+   "status": "idea",
+   "definition": "Induction is described exactly by a law of nature. Why nature has this law, and what electric charge finally is, are not known.",
+   "description": "Physicists can say exactly how much voltage a changing magnetic field will give. The rule has never failed. Einstein's relativity adds something more. It shows that electric force and magnetic force are one force. How much of each you measure depends on how you are moving. So induction is a sign that electricity and magnetism belong together. But ask one more 'why', and the answers stop. Why is there electric charge? What is charge, apart from a name for how particles behave? Why does nature follow this rule and not some other? Science has no answer yet. What would you want to test?",
+   "examples": [
+    "Every electron ever measured has exactly the same amount of charge, and nobody can say why that amount and no other.",
+    "Physicists can write the laws of electricity and magnetism on one line, yet cannot say why those are the laws."
+   ],
+   "perspectives": [
+    {
+     "who": "Most working physicists",
+     "explanation": "A law of nature is a pattern we have found. Science explains one pattern by a deeper one, and at any time some patterns are the deepest we have. Asking why they hold may have no answer inside science."
+    },
+    {
+     "who": "Physicists who look for one theory of all the forces",
+     "explanation": "They hope that charge and its laws will one day follow from something simpler, perhaps the shape of space or a deeper symmetry. No such theory has yet passed a test."
+    }
+   ],
+   "art": "A staircase of 'why?' cards going down from a lamp to a generator to a magnet and coil to a last card that is blank.",
+   "context": "This card says honestly where the explanation of induction ends and the open questions begin."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "An electric guitar turns the movement of its steel strings into current by induction.",
+   "evidence": "Under the strings sit small magnets wrapped in coils of very thin wire. A plucked string shakes inside the magnet's field and changes the magnetism through the coil. The coil gives a tiny alternating current with the same pattern as the string's shaking, and an amplifier makes that current loud."
+  },
+  {
+   "text": "A contactless metro card has no cell inside. The gate powers the card by induction.",
+   "evidence": "The card holds a flat coil and a small chip. The reader at the gate has a coil carrying a fast-changing current. When the card comes close, the changing magnetism induces enough current in the card's coil to run the chip for a moment, and the chip answers by radio."
+  },
+  {
+   "text": "A metal detector finds a hidden coin by inducing currents in the coin.",
+   "evidence": "The detector's coil sends out changing magnetism. Any piece of metal nearby gets small swirling currents induced in it. Those currents make magnetism of their own, and a second coil in the detector picks that up. Security gates at airports and metro stations work the same way."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A magnet with only one pole, a north with no south, exists somewhere in nature.",
+   "who": "Paul Dirac, in 1931, and many physicists who work on theories that join the forces",
+   "for": "Dirac showed that if even one such single pole exists, it would explain why electric charge always comes in whole steps of the same size. Several theories of the early universe say single poles should have been made.",
+   "against": "Every magnet ever cut in two gives two smaller magnets, each with both poles. Careful searches have found no single pole. One signal recorded by Blas Cabrera in 1982 was never repeated.",
+   "status": "debated",
+   "context": "A single magnetic pole would be to magnetism what a single charge is to electricity. Nobody has found one, and nobody has shown that they cannot exist."
+  },
+  {
+   "claim": "Direct current is the better way to send electricity over long distances.",
+   "who": "Thomas Edison in the 1880s, against Nikola Tesla and George Westinghouse, who backed alternating current",
+   "for": "Edison's direct current was simpler and suited the motors of his time. Today engineers find that for very long lines, direct current at very high voltage wastes less energy, and India has built some such lines.",
+   "against": "Only alternating current works with transformers, which raise the voltage for the journey and lower it again for homes. That made alternating current far cheaper to send in the 1890s, and it became the standard across the world.",
+   "status": "debated",
+   "context": "This argument was fierce in the 1880s. Alternating current won then, and both are used now, each where it does better."
+  },
+  {
+   "claim": "Joseph Henry, and not Michael Faraday, was the first to see a magnet make a current.",
+   "who": "Some historians of American science",
+   "for": "Henry, a teacher in Albany in the United States, was building the strongest electromagnets of his day. His own account says he saw induction in about 1830. He was slow to publish because of his teaching work.",
+   "against": "Faraday's notebook records his first success in August 1831, and he published within months. Henry's paper came in 1832. Science gives credit by publication, because a result that is not shared cannot be checked.",
+   "status": "debated",
+   "context": "Two people working an ocean apart found the same thing at nearly the same time. Both are honoured: the unit for one electrical quantity is named the farad, and another the henry."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A magnet held still in a coil gives nothing, and the same magnet moving gives a current. So is the electricity in the magnet, in the coil, in the movement, or in none of them?",
+   "kind": "deep",
+   "hint": "Take each one away in your mind and ask what would be left."
+  },
+  {
+   "q": "The meter cannot tell if the magnet moved or the coil moved. Is there any fact about which one was really moving?",
+   "kind": "deep",
+   "hint": "Think of two trains side by side at a station. Then ask what 'really moving' would be compared with."
+  },
+  {
+   "q": "If a generator only passes energy on, who or what should we say makes the light in your room?",
+   "kind": "deep",
+   "hint": "Follow the chain backwards one step at a time and see if you ever reach a first maker."
+  },
+  {
+   "q": "The coil answers only to change. Is there anything you can sense that is not a change of some kind?",
+   "kind": "big",
+   "hint": "Rest a finger on your arm and keep it perfectly still for a minute. Notice what happens to the feeling."
+  },
+  {
+   "q": "The people who use the most electricity often live far from the coal mines and the flooded valleys. What would a fair way of sharing the costs look like?",
+   "kind": "big",
+   "hint": "List who gains and who pays for one unit of electricity, including beings who are not human."
+  },
+  {
+   "q": "Faraday could not do the mathematics, yet his pictures led to the answer. What can a picture know that a formula does not, and the other way round?",
+   "kind": "big",
+   "hint": "Think of a time you understood something from a drawing before you could say it in words."
+  },
+  {
+   "q": "If nobody can say what a field is made of, how can we be so sure that fields are real?",
+   "kind": "deep",
+   "hint": "Ask what you would accept as proof that something you cannot see is real. Wind is one example to test your rule on."
+  },
+  {
+   "q": "Lenz's law says the world resists a change made to it. Is that only a rule about coils, or do you see it elsewhere?",
+   "kind": "big",
+   "hint": "Look for cases where it holds and cases where it clearly does not, before you decide."
+  }
+ ],
+ "story": {
+  "title": "The Lamp That Ate Lunch",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Mandya, Karnataka. Chandana, Imran, Rukmini akka and Lakshmamma are imagined. What is real: a bicycle dynamo holds a magnet and a coil, a wheel turning a dynamo slows sooner when the lamp is taking current, and the power station at Shivanasamudra on the Kaveri has made electricity since about 1902.",
+  "text": [
+   "The sugarcane on both sides of the road had gone grey with dusk. Chandana, who was nine, pedalled hard, with her friend Imran, who was eight, sitting sideways on the carrier. On the front fork her lamp threw a yellow patch on the road. Down by the back tyre, the little dynamo whirred.",
+   "At the speed breaker near the temple tank she slowed. The yellow patch faded to brown. When she stopped to let a tractor pass, the lamp went out.",
+   "'Your battery is finished,' said Imran.",
+   "'There is no battery,' said Chandana. But she could not have said what there was.",
+   "Rukmini akka's cycle shop was still open, with one bulb over the bench. Akka had mended every cycle in that part of Mandya, and she liked questions more than she liked payment. She unclipped the dynamo, twisted off its cap and tipped two things into Chandana's palm. One was a fat grey ring. The other was a reel of copper wire as thin as hair.",
+   "'The ring is a magnet. This one is older than both of you put together, and still as strong as the day it was made. The wire sits round it and never moves. The tyre spins the magnet. That is the whole machine.'",
+   "Imran's eyes went wide. 'Then the magnet gives light for ever! Free!'",
+   "'Does it?' said akka. She put the dynamo back, lifted the cycle onto its stand and swung the dynamo away from the tyre. 'Chandana, one hard spin of the wheel. Imran, count until the wheel stops.' The wheel ran and ran. Imran reached forty-one.",
+   "Akka pressed the dynamo onto the tyre. The lamp glowed. 'Same spin.' This time the lamp shone, dimmed and died, and Imran had only reached twelve.",
+   "'That is not fair,' said Imran. 'The little wheel is rubbing on the tyre. Rubbing stops things.'",
+   "Akka looked pleased, as she always did when somebody argued well. 'So make it fair.' She unscrewed the bulb from the lamp and left the dynamo pressed on the tyre. 'Same rubbing as before. But now the current has nowhere to go.' Chandana spun the wheel. Imran counted to nineteen.",
+   "Chandana worked it out aloud, slowly. 'The rubbing took some. But when the lamp was lit, the wheel lost more. The lamp was taking it from the wheel.' She remembered the speed breaker, and how her legs had ached. 'And on the road the wheel takes it from me. So the light is my legs.'",
+   "'And your legs?' said akka.",
+   "'Ragi mudde and saaru. At lunch.'",
+   "'And the ragi?'",
+   "Chandana thought of the terraced field behind her school, green all through the rains. 'The Sun.'",
+   "Lakshmamma, who ran the tea stall next door, had been listening with a kettle in her hand. 'When I was small,' she said, 'my people said the current comes from the Kaveri. They said the river herself is in the wires.' She nodded at akka's bulb. 'I still think so.'",
+   "Imran laughed, but akka did not. 'She is right, and so is Chandana. At Shivanasamudra the Kaveri falls down a hillside through big pipes. At the bottom the water turns a wheel. The wheel turns magnets beside coils, exactly like this ring and this reel, only as big as a room. The river does there what Chandana's legs do here.'",
+   "'And who lifted the river up the hill?' asked Chandana, though she had begun to guess.",
+   "'Rain,' said Lakshmamma. 'And the Sun lifts the rain.'",
+   "Imran frowned at the grey ring. 'Then what does the magnet do? If the magnet gives nothing?'",
+   "'The magnet gives nothing and loses nothing,' said akka. 'The magnet is like the ferryman at the river. The ferryman does not make the travellers. But without the ferryman, nobody crosses.'",
+   "Chandana rode home alone after dropping Imran at his gate. She pedalled, and the yellow patch ran ahead of her. She stopped pedalling, and the dark closed in. She tried to think where the light was kept when the lamp was out. She found she could not put it anywhere. The light was not in the magnet, or in the wire, or in her legs. The light was there only while something passed from one of them to the next."
+  ],
+  "epiphany": "A dynamo's magnet neither holds electricity nor uses any up. The lamp's light is the rider's movement, handed from legs to wheel to magnet to wire, and before that from food and from sunlight. The river at a power station is doing the same handing-on at a larger size.",
+  "ask": [
+   "Lakshmamma says the river is in the wires, and Chandana says the light is her legs. In what way is each of them right?",
+   "The ferryman does not make the travellers. What else in your day carries something across without making it or using it up?",
+   "Where is the light of a dynamo lamp when the cycle is parked?"
+  ],
+  "art": [
+   "A girl cycling at dusk between sugarcane fields with a younger boy on the carrier, the front lamp throwing a yellow patch on the road and the dynamo on the back tyre.",
+   "A woman cycle mechanic at a bench holding an opened dynamo, with a grey ring magnet and a reel of fine copper wire in a girl's open palm.",
+   "A cycle on its stand with the back wheel spinning, the bulb removed from the lamp, a boy counting on his fingers and a tea seller watching with a kettle.",
+   "A girl riding alone at night, the lamp's light on the road ahead, with faint outlines of a waterfall and a rain cloud in the sky above her."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "In 1820 Hans Christian Oersted in Denmark found that a steady electric current acts like a magnet. So people expected the reverse: put a strong, steady magnet by a wire and a steady current should appear. It seemed only fair. For about ten years they tried, and saw nothing. Michael Faraday was the son of a blacksmith and had left school early to work for a bookbinder. He learned science from the books he bound, among them Jane Marcet's 'Conversations on Chemistry', which she wrote for readers with no training. In August 1831, in London, he wound two coils on one iron ring. When he joined a battery to the first coil, a needle near the second coil twitched and then settled. It twitched again when he broke the circuit. Faraday saw what the others had missed. The effect came only during a change. Within weeks he made a current by moving a magnet in and out of a coil. Joseph Henry, a teacher in Albany in the United States, found the same effect at about the same time, working in the hours left over from his classes. He published after Faraday did.",
+  "who": "Hans Christian Oersted, Jane Marcet, Michael Faraday, Joseph Henry, Heinrich Lenz",
+  "when": "1820 to 1834",
+  "wrong_idea": "A strong magnet resting near a wire should give a steady current, just as a steady current gives steady magnetism. It was believable because nature often works both ways round. It was wrong because only changing magnetism pushes charge."
+ },
+ "roots": {
+  "context": "You have seen that a magnet makes a current only while something moves. Now we ask what that tells us about where things come from, and about ourselves.",
+  "deep_truth": {
+   "truth": "In the Spun Motor Test, the LED should light only while the shaft is turning. The magnet inside the motor is just as strong when the shaft is still. So the magnet does not hold the electricity. The light comes from your pulling hand, and the magnet and coil only pass your movement on as current. The electricity in your home is also something's movement being passed on.",
+   "habit": "We say a power station 'makes' electricity and a socket 'has' electricity, as if electricity were a material kept in a place. That way of speaking hides where the light comes from. The test shows a current that exists only while a movement is being handed on.",
+   "evidence": "The same motor, with the same magnet inside, should give no light when still, some light when spun and brighter light when spun faster. When the pull on the thread ends, the light ends with it."
+  },
+  "three": {
+   "who_am_i": "The light of a dynamo lamp is the rider's own movement in another form, and the rider's movement was food and sunlight before that. When you light an LED by hand, you can follow the light back through your arm and your last meal to the Sun. You are one link in that chain, with the chain running through you.",
+   "what_is_life": "A living body keeps passing energy on, from food to muscle to movement and heat. A body that stopped passing energy on would stop living. The dynamo shows the same thing in a small way: the lamp is alight only while the passing-on continues.",
+   "what_is_this_world": "A coil answers only to a change, and it cannot tell if the magnet moved or the coil did. What matters is what happens between the two. Much of the world may be like this: made less of separate things that own their powers, and more of what happens between them."
+  },
+  "thread": "A still magnet beside a still coil gives nothing, however long they wait. The current belongs to neither. It appears between them, and only while one moves compared with the other. Follow any lamp back and you find the same handing-on: wire to generator, generator to steam or river, river to rain, rain to Sun. Consciousness is the ground from which all of these arise, and the magnet, the coil and the hand that moves them are that one ground acting on itself. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The Buddha's teaching of dependent arising, found in the early Pali discourses",
+    "teaching": "The Buddha taught that things arise depending on other things. When this is present, that comes to be. When this stops, that stops. Nothing stands by its own power alone.",
+    "link": "The current in the coil is a small, exact case. It is there while the magnet moves and gone when the movement stops. The Buddha was speaking of all experience and not of electricity, so this is a likeness and not a proof."
+   },
+   {
+    "source": "The Jain teaching of anekantavada, the many-sidedness of what is real",
+    "teaching": "Jain teachers held that any real thing can be truly described from many standpoints, and that a single description is never the whole of it.",
+    "link": "The meter gives the same reading if the magnet moves or the coil moves. Both accounts are correct, and neither is the only correct one. Physics reached this view of motion in 1905."
+   },
+   {
+    "source": "Heraclitus of Ephesus, a Greek thinker of about 500 BCE, known from sayings quoted by later writers",
+    "teaching": "Heraclitus is remembered for teaching that everything flows, and that the world is more like a river or a fire than like a pile of fixed things.",
+    "link": "An electric current is nothing kept in a store. A current exists only as a flow, and only while a change feeds it."
+   }
+  ],
+  "science": [
+   {
+    "text": "A current is induced only by changing magnetism, and only the motion of magnet and coil compared with each other matters.",
+    "status": "settled"
+   },
+   {
+    "text": "Fields may be the basic things of the world, with particles as ripples in them. What a field itself is remains unanswered.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalists, including most working physicists",
+   "view": "They hold that fields, charges and energy are all there is to this story, and that the laws of physics describe them fully. On this view the handing-on of energy needs no ground beneath it, and words like consciousness belong to the study of brains and not to the study of coils."
+  },
+  "practice": {
+   "title": "The still finger",
+   "mins": 3,
+   "say": "Sit comfortably. Rest one fingertip on the back of your other hand, as lightly as you can. Keep it perfectly still. Breathe slowly and count ten breaths. Notice what happens to the feeling of the touch. Now slide the fingertip a little. Notice the feeling again. Then sit quietly for a few more breaths.",
+   "kid": "Put one fingertip lightly on the back of your other hand. Hold it very still for ten slow breaths. Does the feeling of the touch stay strong, or fade? Now slide the finger a little. What changed?"
+  },
+  "ask": [
+   "Your skin, like the coil, answers most strongly to change. What might that say about how any being comes to know the world?",
+   "If the light in your room is a river falling or coal burning far away, where does 'your' electricity begin?",
+   "Is there anything you can think of that truly makes something out of nothing?"
+  ],
+  "art": "A child's hand pulling a thread on a small motor with an LED glowing, and behind the hand a faint chain of pictures: a plate of food, a field, the Sun."
+ },
+ "open_questions": [
+  {
+   "q": "Do magnets with a single pole exist?",
+   "why_open": "Theory allows them and would even welcome them, because one such pole would explain why charge comes in whole steps. Every search so far has found none."
+  },
+  {
+   "q": "What is a field made of, if anything?",
+   "why_open": "Physicists calculate with fields to great exactness and treat them as real. No theory says what a field is beyond the numbers it gives at each point in space."
+  },
+  {
+   "q": "Why does electric charge exist, and why does every electron carry exactly the same amount?",
+   "why_open": "The amount has been measured with great care, but no accepted theory explains why it has that value or why charge exists at all."
+  },
+  {
+   "q": "Do sharks, birds or other animals use induction to sense the Earth's magnetic field?",
+   "why_open": "Sharks and rays can sense very weak voltages, so the idea is possible. Showing that an animal in the open sea really finds direction this way has proved very hard."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy and writing rules (RULES_COMBINED.md)"
+  ],
+  "science": [
+   "Michael Faraday, Experimental Researches in Electricity, first series (1831 to 1832)",
+   "Richard Feynman, The Feynman Lectures on Physics, volumes 1 and 2",
+   "Albert Einstein, 'On the Electrodynamics of Moving Bodies' (1905), opening paragraph",
+   "NCERT Science textbooks, chapters on magnetic effects of electric current and sources of energy",
+   "Central Electricity Authority, Government of India, yearly figures on electricity generation by source",
+   "Royal Institution of Great Britain, pages on Michael Faraday's life and experiments"
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The experiments are described on paper and have not been tried, so every result is hedged. No idea in this lesson uses mains electricity. All hands-on ideas use only a magnet, a coil, a small toy motor, a sensitive meter or an LED. Strong magnets must be kept away from phones, bank cards and anyone with a pacemaker, and away from children under five, who may swallow small magnets. If anyone gets an electric shock from house wiring, call 112. The investigation needs a backup because a toy motor spun slowly may not reach the voltage a red LED needs. The backup is to join two toy motors and spin one to turn the other, or to use a shake torch or a hand-crank torch.",
+  "main_investigation": "The Spun Motor Test. Join a red LED to the two wires of a small toy motor taken from an old toy. Wind a thread round the shaft and pull it to spin the motor. Find out when the LED lights: with the shaft still, spun slowly, spun fast, spun the other way, and with the LED turned round.",
+  "verify": [
+   "Faraday's iron ring experiment was in August 1831 at the Royal Institution in London, and he published before Joseph Henry.",
+   "Joseph Henry taught at Albany, New York, saw induction in about 1830 and published in 1832.",
+   "Heinrich Lenz stated his law in 1834 while working in Russia.",
+   "Faraday was a blacksmith's son and a bookbinder's apprentice, and read Jane Marcet's 'Conversations on Chemistry'.",
+   "Einstein's 1905 relativity paper opens with the magnet and conductor example.",
+   "About seven-tenths of India's electricity generation comes from coal (check the latest Central Electricity Authority figure).",
+   "India's first hydroelectric station was at Sidrapong near Darjeeling in 1897.",
+   "The Shivanasamudra station on the Kaveri opened in about 1902 and supplied the Kolar gold mines, and Bengaluru had electric street lamps by about 1905.",
+   "Muppandal near Kanyakumari is a very large wind farm, Kudankulam is a nuclear station in Tamil Nadu, and Neyveli burns lignite.",
+   "Steam in a coal power station is hotter than 500 degrees Celsius, and many steam turbine generators on a 50 hertz grid turn 3,000 times a minute.",
+   "Indian mains is about 230 volts at 50 hertz. North America uses 60 hertz.",
+   "The Delhi Metro uses regenerative braking.",
+   "Faraday tried in 1832 at Waterloo Bridge to detect a current induced in the Thames and failed.",
+   "The March 1989 solar storm shut down the Quebec power grid for some hours.",
+   "Adrianus Kalmijn proposed in the 1970s that sharks might sense the Earth's field by induction.",
+   "Heinrich Hertz made radio waves in about 1887, and Jagadish Chandra Bose showed short radio waves in Kolkata in the 1890s.",
+   "Paul Dirac's monopole paper was in 1931, and Blas Cabrera recorded a single unrepeated event in 1982.",
+   "India has some very long high-voltage direct current lines.",
+   "Bottle dynamos give alternating current, and a red LED needs nearly 2 volts.",
+   "The teachings named in roots: dependent arising in the Pali discourses, Jain anekantavada, and Heraclitus as quoted by later writers."
+  ],
+  "flashcard_words": [
+   "electric current",
+   "electric charge",
+   "coil",
+   "magnet",
+   "magnetic field",
+   "electromagnetic induction",
+   "induce",
+   "meter",
+   "voltage",
+   "volt",
+   "LED",
+   "alternating current",
+   "direct current",
+   "dynamo",
+   "generator",
+   "motor",
+   "shaft",
+   "Lenz's law",
+   "energy",
+   "turbine",
+   "steam",
+   "thermal power station",
+   "hydroelectric",
+   "wind turbine",
+   "solar cell",
+   "mains",
+   "frequency",
+   "hertz",
+   "transformer",
+   "electromagnetic wave",
+   "radio wave",
+   "grid",
+   "lignite",
+   "conductor"
+  ]
+ }
+}

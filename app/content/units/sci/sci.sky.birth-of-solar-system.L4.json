@@ -1,0 +1,719 @@
+{
+ "id": "sci.sky.birth-of-solar-system.L4",
+ "title": "How the solar system was born: one spinning cloud that became the Sun, the planets and the ground under you",
+ "level": 4,
+ "summary": {
+  "text": "Pick up a stone. How old is it, and where was its material before there was an Earth? In this lesson you roll sticky balls through puffed rice and find out why a big clump grows faster than a small one. Then you follow a cloud of gas and dust as its own gravity pulls it into a spinning disc, a Sun, eight planets, the asteroids and the comets, about 4.6 billion years ago. You also meet the evidence, which is rocks that fell from the sky, and the parts scientists still argue about, such as how the Moon was made.",
+  "art": "A wide flat disc of dust and gas seen at a slant, with a bright young Sun at the centre and small clumps growing in rings around it."
+ },
+ "intro": {
+  "hook": "Look at the floor, then think of the Moon, then think of the Sun. Three very different things. Could all three have been made from one cloud, on one long morning of the universe?",
+  "text": "Most of us think of the Earth as 'down here' and the sky as 'up there', as if they were two different kinds of place. Astronomers have found that the Sun, the Earth, the Moon and every planet were gathered from the same cloud at about the same time. Today you will see how gathering works with a sticky ball and a plate of puffed rice. Then you will follow the story, and check how anyone can know what happened long before there were people.",
+  "art": "A child holding a small stone up against the evening sky, with the Moon and one bright planet above."
+ },
+ "outcomes": [
+  "I can tell how a cloud of gas and dust became the Sun and the planets, in the right order.",
+  "I can explain why the cloud spun faster and went flat as it shrank, and what we see today that fits this.",
+  "I can test and explain why a big clump gathers material faster than a small one.",
+  "I can say what asteroids, comets and meteorites are, and why a meteorite is like a time capsule.",
+  "I can explain how scientists measure the age of the solar system from atoms that change at a steady rate.",
+  "I can give the leading idea of how the Moon was made, the evidence for it, and one other idea.",
+  "I can tell a question that science answers with evidence from a question that origin stories answer.",
+  "I can name two things about the birth of the solar system that nobody knows yet."
+ ],
+ "explanations": [
+  {
+   "concept": "The Sun, the planets and the moons were all made together, about 4.6 billion years ago",
+   "status": "defined",
+   "definition": "The solar system is the Sun and everything that goes round it. Its parts formed together from one cloud about 4.6 billion years ago.",
+   "description": "The Sun looks nothing like the Earth, and the Earth looks nothing like the Moon. Yet they are the same age. Rocks from the Moon, rocks that fell from space and the oldest grains on the Earth all give ages close to 4.5 or 4.6 billion years. Nothing in the solar system has been found that is older than about 4.6 billion years, except tiny grains of dust that were made before the Sun. So the solar system has a birthday, and everything in it shares that birthday.",
+   "examples": [
+    "A billion is a thousand million, or one hundred crore. So 4.6 billion years is 460 crore years.",
+    "The planets are not small suns. They give off no light of their own. We see them because sunlight falls on them and bounces to our eyes.",
+    "Moon rocks brought back by astronauts and by robot craft have been dated in many laboratories. The oldest are close to 4.5 billion years old."
+   ],
+   "perspectives": [
+    {
+     "who": "Aryabhata, in the Aryabhatiya, written in 499 CE",
+     "explanation": "Aryabhata taught that the Moon and the planets have no light of their own and shine because the Sun lights them. That made them worlds, like the Earth, and not lamps. He did not write about how they were made."
+    },
+    {
+     "who": "Astronomers and rock scientists today",
+     "explanation": "The shared age is the strongest clue that these very different bodies had one beginning. If they had been made at different times in different places, their oldest rocks would give different ages."
+    }
+   ],
+   "art": "A row of four things labelled with the same age: the Sun, the Earth, the Moon and a dark meteorite stone.",
+   "context": "This card says what the lesson is about: very different sky bodies that turn out to be the same age."
+  },
+  {
+   "concept": "How long 4.6 billion years is",
+   "status": "defined",
+   "definition": "4.6 billion years is 4,600,000,000 years, far longer than people, animals with bones, or even the continents in their present shapes have existed.",
+   "description": "Big numbers are easy to say and hard to feel. Try this. If you counted one number each second, without sleeping, you would need about 146 years to count to 4.6 billion. Now shrink the whole age of the solar system into one year. The Sun and planets form on 1 January. On that scale, the first humans like us appear in the last half hour of 31 December. Everything in written history fits in the last minute.",
+   "examples": [
+    "One year has about 3 crore 15 lakh seconds. 4.6 billion divided by that number is about 146.",
+    "The dinosaurs that were not birds died out about 66 million years ago. On the one-year scale, that is around 26 December."
+   ],
+   "perspectives": [
+    {
+     "who": "The Puranas, old Indian texts that count time in very long ages",
+     "explanation": "The Puranas describe a kalpa, called a day of Brahma, that lasts 4.32 billion years. This number comes from a way of counting ages, and not from measuring rocks. It shows that people in India were at ease with spans of billions of years long before modern science reached them."
+    },
+    {
+     "who": "Geologists, who measure ages from rocks",
+     "explanation": "Their 4.6 billion years comes from counting atoms in rocks, as a later card explains. Two very different roads reached numbers of nearly the same size. Most scholars treat that as a coincidence."
+    }
+   ],
+   "art": "A calendar of one year with the Sun forming on 1 January and a tiny human figure at the last half hour of 31 December.",
+   "context": "This card helps a child feel the size of the number 4.6 billion before the story starts."
+  },
+  {
+   "concept": "It began as a cold cloud of gas and dust, called a nebula",
+   "status": "defined",
+   "definition": "A nebula is a huge cloud of gas and dust in the space between the stars.",
+   "description": "Before there was a Sun, there was a cloud. It was far wider than the whole solar system is today. Most of it was hydrogen and helium, the two lightest gases. A small part, about one or two parts in a hundred, was dust: grains of rock, metal and ice smaller than grains of flour. That dust had been made inside older stars, which threw it out when they died. So the cloud was already second-hand material.",
+   "examples": [
+    "On a clear, dark night you can find the three stars of Orion's belt. Below them, the middle 'star' of the short line called the sword looks fuzzy. That is the Orion Nebula, a cloud about 1,300 light years away where stars are forming now.",
+    "Smoke from an incense stick is tiny solid grains floating in gas. The dust of a nebula is something like that, but spread far, far thinner."
+   ],
+   "perspectives": [],
+   "one_view": "That stars form in clouds of gas and dust is seen directly with telescopes today, so there is one view here.",
+   "art": "A dark, ragged cloud among stars, with a zoom circle showing hydrogen and helium atoms and a few specks of dust.",
+   "context": "This card describes the starting material: a cloud of gas with a little dust from older stars."
+  },
+  {
+   "concept": "Gravity made the cloud fall in on itself",
+   "status": "defined",
+   "definition": "Gravity is the attraction that every bit of matter has for every other bit of matter. It made the cloud shrink towards its own middle.",
+   "description": "Every grain and every atom in the cloud attracted every other. The attraction of one grain is far too weak to notice. But the cloud held an enormous amount of material, and the attractions added up. Once one part of the cloud became a little denser than the rest, it attracted more gas, which made it denser still. The cloud began to fall inward, slowly at first. Scientists can describe very exactly how gravity acts. What gravity finally is, nobody can yet say.",
+   "examples": [
+    "A mango falls because the Earth and the mango attract each other. The same attraction, between gas and gas, pulled the cloud together.",
+    "The cloud took perhaps a hundred thousand years to fall in. That is slow for us and quick for a star."
+   ],
+   "perspectives": [
+    {
+     "who": "Astronomers who study old meteorites",
+     "explanation": "Some meteorites hold traces of a kind of atom that is made in exploding stars and lasts only a short while. This suggests that a star exploded nearby and its blast squeezed our cloud, which started the fall. It is an idea with some evidence, and it is not settled."
+    },
+    {
+     "who": "Astronomers who model clouds on computers",
+     "explanation": "A large cold cloud can start to fall in with no push at all, once it is dense enough. On this view no neighbour star is needed."
+    }
+   ],
+   "art": "A round cloud with small arrows all pointing to its middle, and a faint exploding star far off to one side with a question mark.",
+   "context": "This card explains what made the cloud start to shrink, and what may have set it off."
+  },
+  {
+   "concept": "As the cloud shrank, it spun faster and went flat",
+   "status": "defined",
+   "definition": "A turning thing spins faster when its material moves closer to the middle. A spinning cloud also flattens into a disc.",
+   "description": "The cloud was turning very slowly from the start. As it shrank, the turning speeded up. A skater does the same thing: she spins slowly with her arms out, and fast when she pulls them in. The spin also changed the cloud's shape. Gas could fall freely towards the middle from above and below. Gas going round the middle was held out by its own circling. So the ball of cloud sank into a flat, wide disc, like a dosa, turning round a bulge at the centre.",
+   "examples": [
+    "Sit on a chair that turns, hold your arms out and ask someone to spin you gently. Pull your arms in and you should turn faster.",
+    "All eight planets go round the Sun the same way, and nearly in one flat sheet. The Sun also spins that same way. This is what a flat spinning disc would leave behind.",
+    "A cook who spins roomali roti dough in the air uses the same effect. The spinning dough spreads out wide and flat."
+   ],
+   "perspectives": [],
+   "one_view": "The speeding up of a shrinking, spinning thing is a measured law of motion, and the flat layout of the planets fits it. No rival explanation of the flatness is held today.",
+   "art": "Three drawings in a row: a big slow ball of cloud, a smaller faster one, and a flat fast disc with a bulge in the middle.",
+   "context": "This card explains why the solar system is flat and why everything in it goes round the same way."
+  },
+  {
+   "concept": "The middle of the disc became the Sun",
+   "status": "defined",
+   "definition": "A star is a huge ball of gas so hot and squeezed in its centre that hydrogen atoms join to make helium, which gives out light and heat.",
+   "description": "Nearly all of the cloud ended up in the middle. As gas piled on, the centre was squeezed harder and harder, and squeezing a gas heats it. When the centre reached about one crore degrees Celsius, hydrogen atoms began to join into helium. That joining gives out energy, and the ball began to shine. A star was born. The Sun holds about 99.8 parts in every 100 of all the matter in the solar system. All the planets, moons and other bodies together are the remaining crumbs.",
+   "examples": [
+    "Pump a cycle tyre quickly and feel the bottom of the pump. It gets hot, because squeezed air heats up.",
+    "If the whole solar system weighed 1,000 grams, the Sun would be about 998 grams and Jupiter most of the last 2 grams.",
+    "Never look straight at the Sun, with eyes or through anything. Its light can damage the eye in moments."
+   ],
+   "perspectives": [],
+   "one_view": "How a star lights up has been worked out from the Sun's light and tested against thousands of other stars, so one view is given.",
+   "art": "A cutaway of the young Sun with gas falling in from a disc, and an arrow showing the hot squeezed centre.",
+   "context": "This card tells how the centre of the disc heated up and became a star."
+  },
+  {
+   "concept": "In the disc, dust stuck to dust and grew into small worlds",
+   "status": "defined",
+   "definition": "Accretion is growth by gathering: small pieces collide, stick and build bigger pieces.",
+   "description": "While the Sun was forming, the disc around it was full of dust grains going round together. Grains moving at nearly the same speed bumped gently and stuck, as dust under a bed gathers into fluff. Fluff grew into pebbles. Pebbles gathered into lumps a few kilometres wide, called planetesimals, which means 'tiny planets'. This kind of growth is called accretion. In perhaps a few million years the disc held many thousands of planetesimals.",
+   "examples": [
+    "Dust under a cupboard collects into soft balls with nobody shaping them. The grains simply meet and cling.",
+    "A planetesimal a few kilometres wide is about the size of a small town or a hill."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who test dust in laboratories and in space stations",
+     "explanation": "Tiny grains do stick well. But lumps the size of a cricket ball tend to bounce or break when they hit. How growth gets past that size is still argued about."
+    },
+    {
+     "who": "Anders Johansen, Andrew Youdin and others, since about 2005",
+     "explanation": "Pebbles drifting in the gas can crowd into dense swarms. A swarm's own gravity then pulls it together into a planetesimal in one step, with no need for sticking. Many scientists now favour this idea."
+    }
+   ],
+   "art": "A ladder of sizes from a dust grain, to fluff, to a pebble, to a lumpy rock a few kilometres wide, with a gap marked 'how?' between pebble and rock.",
+   "context": "This card explains the first steps of building planets, and the step nobody has fully worked out."
+  },
+  {
+   "concept": "Bigger clumps grow faster, so a few winners became planets",
+   "status": "defined",
+   "definition": "The more matter a body has, the stronger its gravity, so the more material it can gather.",
+   "description": "Once a lump is kilometres wide, its gravity begins to matter. It no longer waits for pebbles to hit. It pulls them in from the sides. A bigger lump pulls from farther away, so it grows faster, which makes it bigger still. In each part of the disc, a few lumps ran ahead and swept up most of the rest. These were the young planets. The last stage was violent. Bodies as big as the Moon and Mars crashed together, and the heat of the crashes melted them.",
+   "examples": [
+    "In the puffed rice test, the bigger sticky ball should pick up more pieces on each roll, because more of it touches the plate. A planet has that advantage and the advantage of gravity as well.",
+    "The Earth took perhaps a few tens of millions of years to reach nearly its full size.",
+    "A melted planet sorts itself. Heavy iron sinks to the middle and lighter rock floats above, which is why the Earth has an iron core."
+   ],
+   "perspectives": [],
+   "one_view": "That gravity grows with mass is measured, and computer models of the disc agree that a few large bodies come to rule each zone.",
+   "art": "A ring of the disc with many small lumps and one large lump drawing curved paths of pebbles towards itself.",
+   "context": "This card explains why the disc ended with a few large planets and not millions of small rocks."
+  },
+  {
+   "concept": "Where a planet formed decided what it was made of",
+   "status": "defined",
+   "definition": "The frost line is the distance from the young Sun beyond which it was cold enough for water to freeze into ice grains.",
+   "description": "Near the young Sun the disc was hot. Only rock and metal could stay solid there, and there is not much rock and metal in a cloud. So the inner planets, Mercury, Venus, Earth and Mars, are small and rocky. Farther out, past a distance called the frost line, water and other gases froze into ice grains. Ice is plentiful, so the bodies there grew large quickly. The largest grew heavy enough to hold on to hydrogen and helium gas and swelled into giants.",
+   "examples": [
+    "Jupiter is more than 300 times as heavy as the Earth, and most of it is hydrogen and helium.",
+    "The frost line was between where Mars and Jupiter are today. The asteroids lie near it."
+   ],
+   "perspectives": [],
+   "one_view": "The link between distance, heat and what can freeze is ordinary measured physics. What is argued about is whether the planets stayed where they formed, which a later card covers.",
+   "art": "The disc seen from above with a dotted circle marked 'frost line', small rocky planets inside it and big planets outside it.",
+   "context": "This card explains in a few lines why small rocky planets are near the Sun and giants are far out."
+  },
+  {
+   "concept": "The gas blew away, and planet-making ended",
+   "status": "defined",
+   "definition": "A young star sends out strong light and a stream of fast particles. Together they clear the leftover gas from its disc.",
+   "description": "Planets could gather gas only while there was gas. Astronomers look at young stars of different ages and find that the gas discs are nearly always gone after about one crore years. The young star's strong light and its outflow of particles push the gas away. So the giant planets had to finish growing fast. After the gas left, what remained was the Sun, the planets, their moons and a great many leftover lumps of rock and ice.",
+   "examples": [
+    "Jupiter and Saturn must have gathered their gas within the first few million years, before it was gone.",
+    "Uranus and Neptune are much smaller than Jupiter. One idea is that they grew slowly, far out, and the gas ran out before they could take much."
+   ],
+   "perspectives": [],
+   "one_view": "The short life of gas discs is counted from many young stars. One view is given, though the exact times for our own Sun are not known.",
+   "art": "A young Sun with arrows pushing thin gas outward past finished planets and scattered small lumps.",
+   "context": "This card explains why the planets stopped growing."
+  },
+  {
+   "concept": "Asteroids are leftover building blocks that never became a planet",
+   "status": "defined",
+   "definition": "An asteroid is a body of rock or metal, smaller than a planet, that goes round the Sun. Most lie between Mars and Jupiter.",
+   "description": "Between Mars and Jupiter there is no planet. There is a wide ring of rocky and metal lumps, the asteroids. They are planetesimals and broken pieces of planetesimals. Jupiter's strong gravity kept stirring this zone, so the lumps hit each other too hard to stick. Many were thrown out altogether. What is left is small. All the asteroids in this belt together have much less matter than our Moon. Because they never grew into a planet and melted, many have hardly changed since the beginning.",
+   "examples": [
+    "Ceres, the largest body in the belt, is about 940 kilometres wide, roughly the distance from Chennai to Hyderabad and half-way back.",
+    "Japan's Hayabusa2 craft brought back grains from the asteroid Ryugu in 2020. The United States craft OSIRIS-REx brought back pieces of the asteroid Bennu in 2023. Both samples hold minerals that formed in water."
+   ],
+   "perspectives": [],
+   "one_view": "Asteroids have been visited and sampled. That they are leftovers is agreed, so one view is given.",
+   "art": "The asteroid belt as a wide sprinkled ring between Mars and Jupiter, with Jupiter drawn large and an arrow showing its pull.",
+   "context": "This card says what asteroids are in the story of the birth: pieces that were never used."
+  },
+  {
+   "concept": "Comets are icy leftovers kept in the far cold",
+   "status": "defined",
+   "definition": "A comet is a lump of ice mixed with dust and rock that comes from the cold outer parts of the solar system.",
+   "description": "Beyond the frost line the leftover lumps were icy. Many were swallowed by the giant planets. Many more were flung outward by the giants' gravity. Some now go round the Sun in a wide belt beyond Neptune, called the Kuiper belt. Pluto is one of the largest bodies there. Astronomers think a far larger swarm lies much farther out, called the Oort cloud. Nobody has seen the Oort cloud. It is worked out from the paths of comets that fall in from all directions.",
+   "examples": [
+    "Halley's comet comes near the Sun about every 76 years. It was last seen in 1986 and should return in 2061.",
+    "The Irish astronomer Kenneth Edgeworth wrote about a belt beyond Neptune in the 1940s, before Gerard Kuiper did. Some astronomers call it the Edgeworth-Kuiper belt for that reason."
+   ],
+   "perspectives": [
+    {
+     "who": "Jan Oort, a Dutch astronomer, in 1950",
+     "explanation": "Comets with very long paths arrive from every direction, and from about the same great distance. So there must be a round swarm of them far beyond the planets."
+    },
+    {
+     "who": "Astronomers who ask for direct evidence",
+     "explanation": "The Oort cloud fits the comet paths very well, but no telescope has yet shown a body sitting in it. Until one does, it remains a well-supported idea and not something seen."
+    }
+   ],
+   "art": "The planets as a small flat disc, a ring beyond Neptune labelled Kuiper belt, and a huge faint ball of dots around everything labelled 'Oort cloud (not yet seen)'.",
+   "context": "This card says where the icy leftovers went, and which part of the picture is worked out without being seen."
+  },
+  {
+   "concept": "How did the Earth get its Moon? The leading idea is a giant crash",
+   "status": "debated",
+   "definition": "The giant impact idea says that a body about the size of Mars hit the young Earth, and the Moon gathered from the material thrown out.",
+   "description": "The Moon is odd. It is very large for a planet as small as the Earth, and it has only a small iron core. The leading idea is that a body about as big as Mars struck the Earth about 4.5 billion years ago. Scientists have named that body Theia. The crash threw melted and vaporised rock into a ring round the Earth, and the ring gathered into the Moon. The crash has not been proved, and the details are argued about.",
+   "examples": [
+    "Astronauts of the Apollo missions brought back 382 kilograms of Moon rock between 1969 and 1972. In one important measure, the kinds of oxygen atoms they hold, Moon rocks and Earth rocks are almost the same.",
+    "In 2024, scientists from the Physical Research Laboratory in Ahmedabad reported on soil measured by the rover of India's Chandrayaan-3 near the Moon's south pole. They found that it fits the idea that the young Moon was once covered by an ocean of melted rock."
+   ],
+   "perspectives": [
+    {
+     "who": "William Hartmann and Donald Davis in 1975, and Alastair Cameron and William Ward in 1976",
+     "explanation": "A giant crash explains the Moon's small iron core, because mostly rock from the outer layers was thrown out. It also explains why the Moon was once melted. Robin Canup's computer models from 2001 onward showed that such a crash can make a Moon of the right size."
+    },
+    {
+     "who": "George Darwin, in the late 1800s",
+     "explanation": "The young Earth spun so fast that a piece flew off and became the Moon. This explains why Moon rock is like Earth rock. Most scientists gave it up because the Earth could not have spun fast enough."
+    },
+    {
+     "who": "Supporters of capture, in the early and middle 1900s",
+     "explanation": "The Moon formed elsewhere and was caught by the Earth's gravity as it passed. This is very hard to do without something to slow the Moon down, and a Moon from elsewhere should not match Earth rock so closely."
+    },
+    {
+     "who": "Sarah Stewart and Simon Lock, in 2018",
+     "explanation": "A plain crash should leave a Moon made mostly of Theia, which ought to differ from the Earth. They proposed a harder crash that turned the Earth into a spinning cloud of rock vapour, in which the Moon formed. That would mix everything and explain the close match."
+    }
+   ],
+   "art": "A Mars-sized body striking the young glowing Earth at a slant, with a ring of bright debris and a small Moon gathering in it.",
+   "context": "This card gives the main idea of how the Moon was made, the evidence, and the other ideas."
+  },
+  {
+   "concept": "Meteorites are time capsules from the birth of the solar system",
+   "status": "defined",
+   "definition": "A meteorite is a piece of rock or metal from space that has fallen to the ground. Most are broken bits of asteroids.",
+   "description": "The Earth has melted, stirred and worn down its first rocks, so they are gone. Many asteroids never melted. When a piece of one falls to the ground as a meteorite, we hold rock that has hardly changed since the planets were forming. Inside some meteorites are small pale lumps that were among the first solids to form in the hot disc. They have been dated to about 4.567 billion years. That number is where the age of the solar system comes from.",
+   "examples": [
+    "In 1969 a meteorite fell near the village of Allende in Mexico, and more than two tonnes of pieces were collected. Much of what we know about the first solids comes from this meteorite.",
+    "The Murchison meteorite fell in Australia in 1969. In 2020 scientists reported that some dust grains inside it are older than the Sun, perhaps by a billion years or more. They are grains from earlier stars.",
+    "Lonar lake in Maharashtra lies in a round crater about 1.8 kilometres wide, made when a meteorite struck long ago. Scientists do not agree on how long ago."
+   ],
+   "perspectives": [],
+   "one_view": "Meteorites have been studied in many laboratories around the world, and their origin in asteroids is agreed.",
+   "art": "A cut and polished meteorite slice showing small round grains and pale lumps, with a label pointing to a pale lump: 'among the first solids'.",
+   "context": "This card explains where the evidence for the whole story comes from: old rocks that fell from the sky."
+  },
+  {
+   "concept": "A rock's age is read from atoms that change at a steady rate",
+   "status": "defined",
+   "definition": "Some kinds of atom are radioactive: they change into another kind of atom at a fixed, steady rate. Counting both kinds in a rock gives the rock's age.",
+   "description": "Uranium atoms slowly change into lead atoms. The rate is steady and has been measured. Half of any amount of the common kind of uranium turns into lead in about 4.5 billion years. Heat, cold and squeezing do not change this rate. So a grain that formed with uranium and no lead is a clock. Count the uranium left and the lead made, and you can work out how long the clock has run. Scientists check one such clock against others that use different atoms.",
+   "examples": [
+    "In 1956 the American scientist Clair Patterson measured the lead in a meteorite and found the age of the Earth and the meteorites to be about 4.55 billion years. Later work has changed that number very little.",
+    "To do this, Patterson had to build one of the first ultra-clean laboratories, because lead from petrol fumes was getting into every sample. He then spent years warning the world about lead in petrol.",
+    "Radioactive materials are handled only in special laboratories. We never try this at home."
+   ],
+   "perspectives": [
+    {
+     "who": "Rock scientists who use this method",
+     "explanation": "Different radioactive clocks, in different minerals, measured in different countries, agree with each other. That agreement is why the ages are trusted."
+    },
+    {
+     "who": "Careful doubters inside science",
+     "explanation": "A clock is right only if no uranium or lead leaked in or out of the grain. So scientists choose very tough grains, test for leaks, and throw away samples that fail. The age is a measurement with a small uncertainty, and not a guess."
+    }
+   ],
+   "art": "A sand timer with 'uranium' in the top and 'lead' in the bottom, half run through, labelled '4.5 billion years for half'.",
+   "context": "This card explains how anyone can know the age of a rock, which is the question a child will ask first."
+  },
+  {
+   "concept": "The Earth has wiped away its own baby pictures",
+   "status": "defined",
+   "definition": "The Earth's surface is always being melted, pushed down, worn away and made again, so rocks from its first days have not lasted.",
+   "description": "If the Earth is 4.5 billion years old, why not date an Earth rock? Because the Earth is an active planet. Its outer shell moves, sinks, melts and comes up again, and rain and rivers wear down what is on top. The first crust has been remade many times. The oldest bits of the Earth found so far are tiny, tough crystals called zircons from Western Australia, about 4.4 billion years old. The Moon and the asteroids are quiet, so their old rocks have survived.",
+   "examples": [
+    "The grey banded rock in Lalbagh garden in Bengaluru is about three billion years old. It is among the oldest rock you can walk on in India, and it is still much younger than the Earth.",
+    "In 2018 scientists reported zircon crystals about 4.2 billion years old in rock from the Singhbhum region of Odisha."
+   ],
+   "perspectives": [],
+   "one_view": "That the Earth recycles its crust is measured in many ways, and explains why its oldest rocks are younger than meteorites.",
+   "art": "A cutaway of the Earth's outer shell with arrows showing rock sinking, melting and rising, and a tiny zircon crystal under a magnifying glass.",
+   "context": "This card answers why the age comes from meteorites and not from rocks of the Earth."
+  },
+  {
+   "concept": "We can watch other solar systems being born",
+   "status": "defined",
+   "definition": "A protoplanetary disc is the flat disc of gas and dust around a newly formed star, in which planets grow.",
+   "description": "For about 200 years the spinning cloud was a clever idea that nobody could check. Now it can be checked. Telescopes have photographed flat discs of gas and dust around many young stars. In 2014 a group of radio dishes in the desert of Chile, called ALMA, made a sharp picture of the disc round a very young star named HL Tauri, about 450 light years away. The disc has bright rings with dark gaps between them. Many astronomers think young planets are sweeping those gaps clear.",
+   "examples": [
+    "In the 1990s the Hubble Space Telescope showed dark, flat discs round young stars in the Orion Nebula.",
+    "More than 5,000 planets have now been found going round other stars. Planet-making is common."
+   ],
+   "perspectives": [
+    {
+     "who": "Most astronomers who study discs",
+     "explanation": "A growing planet clears a lane in the dust, as a child running round a dusty field clears a track. The gaps are where planets are."
+    },
+    {
+     "who": "Astronomers who urge caution",
+     "explanation": "Gaps can also form where a gas freezes and changes how dust sticks, with no planet there. In a few discs a young planet has been photographed inside a gap. In most, nobody has seen one yet."
+    }
+   ],
+   "art": "A glowing orange disc seen nearly face-on with several dark rings, labelled 'a young star about 450 light years away'.",
+   "context": "This card shows that the story of the cloud and the disc is now seen happening round other stars."
+  },
+  {
+   "concept": "Other planet families look different from ours, so did our planets move?",
+   "status": "debated",
+   "definition": "Migration means a planet changing its distance from its star after it has formed.",
+   "description": "The neat story, rock near the Sun and giants far away, was written with only one example. In 1995 Michel Mayor and Didier Queloz found a planet about as heavy as half a Jupiter going round another star in about four days, far closer than Mercury is to the Sun. A giant cannot form there, because it is much too hot for ice. It must have formed far out and moved inward. If planets can move, did ours move too?",
+   "examples": [
+    "Venus spins backwards compared with the other planets, and Uranus lies almost on its side. Giant crashes or strong pulls in the early days may be the cause. Nobody is sure.",
+    "The Moon has huge old craters. Some scientists read them as a late burst of crashes, set off when the giant planets shifted. Others think the crashes simply tailed off slowly."
+   ],
+   "perspectives": [
+    {
+     "who": "Alessandro Morbidelli and colleagues at Nice in France, since 2005",
+     "explanation": "Their computer models have the giant planets starting closer together and then shifting. This would scatter the comets outward and explain the shapes of the outer planets' paths."
+    },
+    {
+     "who": "Scientists who doubt a big rearrangement",
+     "explanation": "Models with many adjustable starting points can be made to fit almost anything. They ask for evidence from rocks, such as crater ages, and that evidence is still disputed."
+    }
+   ],
+   "art": "Two planet families side by side: ours with giants far out, and another with a giant planet hugging its star, with a curved arrow showing it moving inward.",
+   "context": "This card shows how finding planets round other stars shook the simple story and opened a debate."
+  },
+  {
+   "concept": "Where did the Earth's water come from?",
+   "status": "debated",
+   "definition": "The Earth formed inside the frost line, where it was too hot for ice grains, so the source of its oceans needs explaining.",
+   "description": "The Earth grew in the hot inner disc, where water could not freeze into grains. Yet about seven-tenths of its surface is ocean. So where did the water come from? Scientists compare water from different places using a heavy kind of hydrogen atom. The share of this heavy hydrogen works like a fingerprint. Earth's sea water matches the water in many asteroids quite well. It does not match some comets.",
+   "examples": [
+    "In 2014 the European craft Rosetta measured the water of a comet called 67P. Kathrin Altwegg's team found about three times as much heavy hydrogen as in Earth's oceans.",
+    "Chandrayaan-1, India's first Moon mission, carried an instrument that helped to show in 2009 that even the Moon's dry-looking surface holds a little water."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who favour asteroids",
+     "explanation": "Water-bearing asteroids from beyond the frost line struck the young Earth and brought the water. The fingerprint match is their main evidence."
+    },
+    {
+     "who": "Scientists who favour comets as a part of the answer",
+     "explanation": "Not all comets are alike. A few have water closer to the Earth's, so comets may have brought some share."
+    },
+    {
+     "who": "Laurette Piani and colleagues, in 2020",
+     "explanation": "Meteorites of the kind that built the Earth hold more hydrogen than was thought. The Earth may have had most of the makings of its water from the start."
+    }
+   ],
+   "art": "The young Earth with three arrows arriving: one from an asteroid, one from a comet and one rising from inside the Earth, each with a question mark.",
+   "context": "This card shows an open debate about something as ordinary as the water in a tumbler."
+  },
+  {
+   "concept": "What this science answers, and what origin stories answer",
+   "status": "idea",
+   "definition": "Science answers questions that evidence can test, such as when and how the planets formed. An origin story answers a people's questions about why there is a world and how to live in it.",
+   "description": "People everywhere have told how the world began. These stories are much older than telescopes, and they were not made by measuring rocks. They ask who or what is behind the world, and what our place in it is. The science in this lesson starts with a cloud that was already there. It cannot say why there was a cloud, or why there is anything. So the two do not have to fight. A family can hold a story dear and still ask what the meteorites show.",
+   "examples": [
+    "A meteorite's age can be measured again by anyone with the right laboratory. That is what makes it science.",
+    "No measurement can test the question 'why is there a world at all?' That is why it stays a question for thinkers, storytellers and each of us."
+   ],
+   "perspectives": [
+    {
+     "who": "The Nasadiya hymn of the Rig Veda",
+     "explanation": "The hymn asks what there was before there was anything, and ends in doubt. Perhaps the one who watches from the highest place knows how it began, it says, or perhaps even that one does not know."
+    },
+    {
+     "who": "Jain teachers",
+     "explanation": "The universe was never created and will never end. It has no first day. It only changes its forms through endless cycles of time."
+    },
+    {
+     "who": "The Chinese story of Pangu, and the Maori story of Rangi and Papa",
+     "explanation": "In the Chinese story, the world begins as an egg from which Pangu grows and pushes the sky and the earth apart. In the Maori story of Aotearoa New Zealand, Sky Father and Earth Mother lie pressed together until their children push them apart to let in light."
+    },
+    {
+     "who": "The Book of Genesis in the Bible, and the Quran",
+     "explanation": "Genesis tells of God making the heavens, the earth and living beings in six days. The Quran speaks of the heavens and the earth as once joined together and then parted."
+    }
+   ],
+   "art": "A circle of people from different lands under one night sky, each telling a story, and beside them a table with a meteorite and a magnifying glass.",
+   "context": "This card keeps two kinds of question apart, so that a child knows which one this lesson answers."
+  },
+  {
+   "concept": "The making has not completely stopped",
+   "status": "defined",
+   "definition": "The solar system is still changing slowly: bodies still collide, dust still falls, and paths still shift.",
+   "description": "It is tempting to think the solar system was made and then finished. It is quieter now, but the same processes go on. Dust and small stones from space fall on the Earth every day. Most burn up high in the air as shooting stars. Now and then a larger piece arrives. The Moon is moving away from the Earth by about 3.8 centimetres a year, about as fast as your fingernails grow. The Sun is about half-way through the time for which it will shine as it does now.",
+   "examples": [
+    "In 2017 a meteorite fell at Mukundpura village near Jaipur. It is of a rare kind that holds water-bearing minerals and carbon.",
+    "Scientists time laser light bounced off mirrors that astronauts left on the Moon. That is how they know the Moon's distance grows each year."
+   ],
+   "perspectives": [],
+   "one_view": "These slow changes are measured directly, so one view is given.",
+   "art": "The Earth and Moon with a small arrow showing the Moon moving outward '3.8 cm a year', and a streak of a shooting star in the air.",
+   "context": "This card shows that the birth of the solar system shades into the present day."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The Sun, the Earth and the meteorites are built from the same kinds of atoms, in much the same shares once the light gases are set aside.",
+   "evidence": "Each kind of atom leaves its own dark lines in sunlight split into colours. When astronomers compare the amounts of elements such as iron, magnesium and silicon in the Sun with the amounts in the most unchanged meteorites, the two lists match closely."
+  },
+  {
+   "text": "The Moon was once melted, at least in its outer part.",
+   "evidence": "The pale highlands of the Moon are made of a light mineral that floats to the top of melted rock. Samples from Apollo, from robot craft, and measurements near the south pole by Chandrayaan-3's rover all fit this."
+  },
+  {
+   "text": "Jupiter still steers the small bodies of the solar system.",
+   "evidence": "The asteroid belt has empty lanes at exactly the distances where an asteroid would go round the Sun twice or three times for each round of Jupiter. Jupiter's repeated pull cleared those lanes. Daniel Kirkwood pointed them out in 1866."
+  },
+  {
+   "text": "Planets form in the first few million years of a star's life.",
+   "evidence": "Surveys of groups of young stars show that most stars about a million years old have gas discs, and very few stars ten million years old still do."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The planets were torn out of the Sun by a passing star.",
+   "who": "Thomas Chamberlin and Forest Moulton in 1905, and James Jeans in 1917",
+   "for": "In the early 1900s the spinning-cloud idea had a real problem. The Sun holds nearly all the matter but turns slowly, while the planets carry most of the turning motion. A passing star pulling out a streamer of gas seemed to explain that.",
+   "against": "Stars pass that close far too rarely. Hot gas pulled from the Sun would spread out and not gather into planets. Later work showed how a young star loses its spin to its disc and its outflow, which solved the old problem.",
+   "status": "rejected",
+   "context": "For about forty years this was the leading idea, and the cloud idea was out of favour. It is here to show that a rejected idea can have had good reasons behind it."
+  },
+  {
+   "claim": "The Moon formed from a ring of rock thrown out when a Mars-sized body struck the Earth.",
+   "who": "William Hartmann, Donald Davis, Alastair Cameron, William Ward and Robin Canup",
+   "for": "It explains the Moon's large size, its small iron core, its once-melted surface and the tilt and spin of the Earth and Moon.",
+   "against": "A simple crash should build the Moon mostly from the body that struck, yet Moon rock and Earth rock match almost exactly. Supporters answer with harder crashes that mix everything, or with a striker that formed close to the Earth.",
+   "status": "accepted",
+   "context": "This is the leading idea about the Moon. It is accepted by most scientists, and it has a puzzle that is not solved."
+  },
+  {
+   "claim": "A star that exploded nearby set off the birth of the solar system.",
+   "who": "Alastair Cameron and James Truran in 1977, and later groups",
+   "for": "Old meteorites carry the traces of a short-lived kind of aluminium atom that is made in large stars. It must have arrived shortly before the first solids formed.",
+   "against": "Winds from very large stars could have added the same atoms without any explosion. And a cloud can fall in with no outside push.",
+   "status": "debated",
+   "context": "This asks whether our Sun owes its start to the death of another star. The evidence can be read more than one way."
+  },
+  {
+   "claim": "A ninth planet, several times heavier than the Earth, goes round the Sun far beyond Neptune.",
+   "who": "Konstantin Batygin and Michael Brown in 2016, building on work by Chad Trujillo and Scott Sheppard",
+   "for": "A handful of very distant icy bodies have paths that seem to line up. The pull of an unseen planet would explain that.",
+   "against": "Only a few such bodies are known, and telescopes may simply have found the ones that were easiest to find in that part of the sky. Nobody has seen the planet.",
+   "status": "minority",
+   "context": "If such a planet exists, the story of how the planets formed and moved would need a new chapter."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A clay lamp is made today from clay that is millions of years old. So how old is the lamp? And in the same way, how old is the Earth, when its atoms are older than the Sun?",
+   "kind": "deep",
+   "hint": "Decide what you think a birthday marks: the material, or the shape the material has been gathered into."
+  },
+  {
+   "q": "The cloud had no plan and no builder that science can find, yet it ended as a Sun with tidy planets. Can order come from a cloud with only gravity and spin at work?",
+   "kind": "deep",
+   "hint": "Think of what happened on your plate of puffed rice, where nobody decided which ball would win."
+  },
+  {
+   "q": "Nobody was there 4.6 billion years ago. What makes it fair to say we know what happened, and how is that different from guessing?",
+   "kind": "deep",
+   "hint": "List the clues: ages of rocks, the flat layout of the planets, discs round other stars. Ask what each clue rules out."
+  },
+  {
+   "q": "If the Mars-sized body had missed the Earth, there might be no Moon, no strong tides and a different length of day. How much of your life hangs on one crash?",
+   "kind": "big",
+   "hint": "Trace one thing in your day back as far as you can, and see where the chain passes through an accident."
+  },
+  {
+   "q": "Where does the solar system end: at Neptune, at the farthest comet, or where the Sun's pull gives way to other stars?",
+   "kind": "deep",
+   "hint": "Ask what you would have to measure to draw the edge, and whether everybody would draw it in the same place."
+  },
+  {
+   "q": "Many peoples tell how the world began, and scientists tell it from meteorites. Do these have to agree? What is each one for?",
+   "kind": "big",
+   "hint": "Think about which of them can be checked with a measurement, and which answers a question no measurement reaches."
+  },
+  {
+   "q": "The calcium in your bones and the iron in your blood were once dust in the cloud. Is it right to say that you are 4.6 billion years old, or nine?",
+   "kind": "big",
+   "hint": "Think about what 'you' names: the atoms, or the pattern they are in just now."
+  },
+  {
+   "q": "We knew only one planet family for all of history, and built a neat theory on it. What other things do we believe because we have seen only one example?",
+   "kind": "big",
+   "hint": "Think of something you were sure was 'how things are' until you visited another home, town or state."
+  },
+  {
+   "q": "The asteroids were never used to build a planet, and they turned out to hold the best record of the beginning. Are leftovers less important than finished things?",
+   "kind": "big",
+   "hint": "Compare what the Earth kept of its first days with what an asteroid kept."
+  }
+ ],
+ "story": {
+  "title": "The Lamp That Was Older Than the Potter",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Pottery Town, a real neighbourhood of Bengaluru where families of potters work. The people are imagined. What is real: clay is rock worn down by water over a very long time, the gneiss rock at Lalbagh is about three billion years old, water flung from a spinning wheel flies out sideways, and the teachings the characters mention are told as they are usually told. Which answer about the lamp's birthday is right is left open on purpose.",
+  "text": [
+   "Shabnam akka's wheel stood under a tin roof in Pottery Town, in Bengaluru. Joseph, who was ten, had come to order forty lamps for his school fair. His neighbour Nandini, who was nine, had brought him. She came here every Saturday to learn the wheel.",
+   "Shabnam akka dropped a lump of wet clay on the middle of the wheel and set it spinning. She dipped her hands in a bowl of muddy water. Drops flew off the wheel sideways and hit the tin wall. Joseph saw that the wall had a brown stripe all the way round, exactly as high as the wheel. There was no mud above the stripe and none below.",
+   "'Why is it only a stripe?' he asked.",
+   "'Ask Nandini,' said Shabnam akka. 'She cleans it.'",
+   "'Because the wheel is flat,' said Nandini. 'Things that leave a spinning wheel go out sideways. They do not go up or down. Everything that comes off ends up in one flat ring.'",
+   "Shabnam akka pressed her thumbs into the lump. In less than a minute a small lamp stood on the wheel, with a lip for the wick. She cut the lamp free with a thread and set it on a board.",
+   "'One,' she said. 'Thirty-nine to go.'",
+   "'That lamp is one minute old,' said Joseph. He liked exact things.",
+   "Shabnam akka laughed. 'Is it? The lamp, yes. The clay came from a lake bed outside the city. Before the clay lay in a lake, it was rock on a hill. Rain broke that rock down grain by grain. You have seen the big grey rock in Lalbagh?'",
+   "'We climbed it on the school trip.'",
+   "'People who study rocks say that rock is about three billion years old. My clay is that kind of rock, gone soft. So tell me again how old my lamp is.'",
+   "Joseph opened his mouth and shut it.",
+   "'My ajji would say your question has no answer,' said Nandini. 'She reads the Jain teachers. They say the world was never made. It has no first day. It only keeps changing its shape, like the clay.'",
+   "'In my church we read that the world was made in six days,' said Joseph. 'So it has a first day.'",
+   "'And my nani taught me from the Quran,' said Shabnam akka, 'that the heavens and the earth were once one piece, and were parted.' She dropped a second lump on the wheel. 'One piece, parted. I think of that every time I pull a lamp out of a lump.'",
+   "'But our science book has a number,' said Joseph. 'The Earth is about four and a half billion years old. They measured it from stones that fell from the sky. So who is right?'",
+   "Nobody answered. The wheel hummed. Nandini looked at the brown stripe on the wall, and then at the lump going round.",
+   "'Joseph,' she said slowly. 'What does your book say happened four and a half billion years ago?'",
+   "'A cloud of gas and dust was spinning. It went flat. The middle became the Sun. The dust in the flat part stuck together and made the planets.'",
+   "'So the dust was already there.'",
+   "'Yes. It came from older stars.'",
+   "'Then the book's number is the day of the wheel,' said Nandini. 'It is the day the lamp got its shape. It does not say when the clay began.'",
+   "Joseph thought about that. The meteorites told when the gathering happened. They said nothing about where the first material came from, or why there was any. 'So the book and your ajji might be talking about different things,' he said. 'The book counts from the gathering. Your ajji is talking about the clay.'",
+   "'And your church, and my nani?' asked Shabnam akka.",
+   "'I think they are asking who the potter is,' said Joseph. 'The stones from the sky cannot tell me that.'",
+   "Shabnam akka cut the second lamp free. 'I have made lamps for thirty years,' she said. 'I have never once made clay. I only gather clay and give the clay a shape for a while. One day each lamp breaks, and the pieces go back to the ground. Then perhaps someone gathers them again.'",
+   "Joseph picked up the first lamp. It was still wet and cold. He held a thing that was one minute old, and three billion years old, and older than the Sun, all at once. He could not decide which number to write on the order slip. So he wrote all three."
+  ],
+  "epiphany": "A birthday marks the day a shape was gathered. The material is always older than the thing made from it. The age of the solar system is the age of the gathering, and the lesson's science is silent about where the first material came from.",
+  "ask": [
+   "Which of the three ages would you write for the lamp, and why?",
+   "Can you think of anything at all whose material is not older than the thing itself?",
+   "Joseph said the stones from the sky cannot tell him who the potter is. What kind of question is that, and how would you look for an answer?",
+   "When a lamp breaks and the pieces go back to the ground, has anything ended?"
+  ],
+  "art": [
+   "A woman potter at a spinning wheel under a tin roof, with a brown stripe of splashed mud running round the wall at the height of the wheel.",
+   "A boy holding a small wet clay lamp in both hands and looking at it closely, with a row of finished lamps on a board behind him."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "In the 1860s the physicist William Thomson, later called Lord Kelvin, worked out the Earth's age from its heat. The Earth is hot inside and loses heat steadily. He asked how long a melted ball would take to cool to today's state, and answered some tens of millions of years. It was careful physics, and for decades most scientists accepted it. Geologists objected that rivers and layers of rock needed far longer, but they had no number of their own. Then, from 1896, radioactivity was discovered. Radioactive atoms inside the Earth give out heat, so the Earth had not simply been cooling. The same atoms offered a clock. In 1907 the American chemist Bertram Boltwood compared uranium and lead in rocks and got ages up to about two billion years. The English geologist Arthur Holmes spent his working life improving the method. In 1956 Clair Patterson measured lead in a meteorite and reached about 4.55 billion years, which still stands.",
+  "who": "William Thomson (Lord Kelvin), Bertram Boltwood, Arthur Holmes, Clair Patterson",
+  "when": "About 1862 to 1956",
+  "wrong_idea": "That the Earth is only some tens of millions of years old. It was believable because it came from a sound calculation of cooling. The calculation left out a source of heat that nobody then knew about."
+ },
+ "roots": {
+  "context": "We have been learning how one cloud became the Sun, the planets and the ground we stand on. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Greedy Clump test, every ball was gathered from the same plate of puffed rice. The Sun, the planets, the Moon and the asteroids were gathered in the same way from one cloud. Meteorites and Earth rocks hold the same kinds of atoms, and their oldest grains are about the same age. So the ground under your feet and the planets in the night sky are heaps from one cloud, of different sizes.",
+   "habit": "We say 'the Earth' and 'the sky' as if they were two kinds of place, one down here and one up there. That split makes the sky look like scenery and the Earth look like the only real home. The shared age and shared atoms show one material, sorted by gravity into separate heaps.",
+   "evidence": "On the plate, the big ball and the small ball were made of the same pieces and differed only in how much they had gathered. In the sky, the oldest meteorite grains, Moon rocks and Earth's oldest crystals all give ages close to 4.5 billion years."
+  },
+  "three": {
+   "who_am_i": "The calcium in your bones and the iron in your blood were dust in that cloud. They were gathered into the Earth, then into soil, food and you. You were not placed on the Earth from somewhere else. You are a part of the cloud that has gathered for a while into the shape of a child.",
+   "what_is_life": "Life on Earth began on a planet that had the right distance from the Sun, water from a source still argued about, and a Moon from a crash. Living beings are what this gathered dust went on to do. Life did not arrive on a finished stage. Life is a later chapter of the same gathering.",
+   "what_is_this_world": "The world looks like many separate things: a Sun, eight planets, a Moon, stones, seas. Their birth shows one cloud that fell together and sorted itself by heat and gravity. The separateness came later, and it came from within."
+  },
+  "thread": "Follow any thing back far enough and you reach the same cloud. The stone, the sea, the crow on the wire and you share one beginning and one material. That is a finding of rock science, and it also points somewhere. If everything here was gathered from one cloud, then 'my body' and 'the world' are two names for parts of one gathering. Consciousness is the ground from which the cloud, the gathering and the one who asks about it all arise. Many scientists do not take that last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad, the teaching of Uddalaka to his son Shvetaketu about clay",
+    "teaching": "By knowing one lump of clay, the father says, everything made of clay is known. The pot and the lamp are names and shapes. The clay is what is really there.",
+    "link": "The sage is speaking of the one reality behind all things, and not of planets. The lesson gives a small, checkable picture of the same thought: the Sun, the Earth and the Moon are shapes, and one cloud is the clay."
+   },
+   {
+    "source": "Rig Veda, the Nasadiya hymn",
+    "teaching": "The hymn asks what there was before there was anything, and who could know. It ends by saying that perhaps the one who watches from the highest place knows, or perhaps does not know.",
+    "link": "The lesson's science begins with a cloud that was already there. It stops, honestly, at the same edge where the hymn stops and asks."
+   },
+   {
+    "source": "Thich Nhat Hanh, a Buddhist teacher from Vietnam, in his teaching on 'interbeing'",
+    "teaching": "Look deeply at a sheet of paper, he taught, and you find the cloud that rained on the tree, the sunshine and the person who cut the tree. Nothing exists by itself alone.",
+    "link": "Look deeply at a stone and you find a planet, a disc, a cloud and older stars. The lesson's history of the stone is one long chain of this kind."
+   }
+  ],
+  "science": [
+   {
+    "text": "Nearly all atoms heavier than hydrogen and helium were made inside stars that lived and died before the Sun formed. Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle showed how in 1957.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether anything came before the universe's own beginning, and why there was matter to make clouds at all, is not known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "The physicist Steven Weinberg, and many scientists who share his outlook",
+   "view": "The cloud fell together because of gravity and chance, and nothing more is needed to explain it. Weinberg wrote that the more we understand the universe, the less it seems to have any purpose. On this view a shared beginning is an interesting fact about matter, and it carries no message about who we are."
+  },
+  "practice": {
+   "title": "Holding the old stone",
+   "mins": 3,
+   "say": "Find a small stone or a pinch of soil and put it in your child's open hand. Say: 'Close your eyes and feel its weight. This was dust going round a new Sun. Then it was part of a melted Earth. Then it was rock, then this.' Wait for three slow breaths. Then say: 'Now feel the hand that holds it. The hand is made of the same old dust.' Wait for three more breaths. Then ask: 'Where does the stone end and your hand begin?' Do not answer for them.",
+   "kid": "Hold a small stone in your open hand and close your eyes. Feel how heavy the stone is. Take three slow breaths and think: this was dust near a new Sun. Now feel your hand, and take three more breaths. Your hand is made of the same old dust."
+  },
+  "ask": [
+   "If the stone and your hand came from the same cloud, what makes one of them 'you' and the other 'not you'?",
+   "Was the cloud alive in any way, if it turned into things that are alive?",
+   "What would you have to find to show that the Earth and the Moon did not share a beginning?"
+  ],
+  "art": "A child's open hand holding a small stone, with a faint swirling disc of dust drawn behind both the hand and the stone."
+ },
+ "open_questions": [
+  {
+   "q": "How do pebbles grow into bodies kilometres wide?",
+   "why_open": "In experiments, lumps of about a centimetre to a metre bounce or break when they collide. Swarms of pebbles pulled together by their own gravity are the favoured answer, but nobody has watched it happen."
+  },
+  {
+   "q": "Exactly how was the Moon made?",
+   "why_open": "A giant crash fits most of the evidence. It does not easily explain why Moon rock and Earth rock match so closely. Several versions of the crash are being tested against Moon samples."
+  },
+  {
+   "q": "Where did the Earth's water come from?",
+   "why_open": "The fingerprint of Earth's water matches many asteroids, some meteorites of the Earth's own building material, and a few comets. The shares from each source are not known."
+  },
+  {
+   "q": "Did the giant planets move after they formed, and by how much?",
+   "why_open": "Computer models that move them explain several features of the outer solar system. Rock evidence for the timing, such as crater ages on the Moon, is disputed."
+  },
+  {
+   "q": "Is a planet family like ours common or rare?",
+   "why_open": "The methods used so far find big planets close to their stars most easily. Families with small rocky planets near the star and giants far out are the hardest to find, so nobody can yet count them."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids writer rules: oneness, many views, say where science runs out, India first"
+  ],
+  "science": [
+   "NASA Solar System Exploration: 'Our Solar System: Formation' pages",
+   "Clair Patterson, 'Age of meteorites and the earth', Geochimica et Cosmochimica Acta, 1956",
+   "William Hartmann and Donald Davis, 'Satellite-sized planetesimals and lunar origin', Icarus, 1975",
+   "Robin Canup and Erik Asphaug, 'Origin of the Moon in a giant impact near the end of the Earth's formation', Nature, 2001",
+   "Simon Lock, Sarah Stewart and others, 'The origin of the Moon within a terrestrial synestia', Journal of Geophysical Research: Planets, 2018",
+   "ALMA Partnership, the 2014 image of the disc of HL Tauri, European Southern Observatory",
+   "Kathrin Altwegg and others, water of comet 67P measured by Rosetta, Science, 2015",
+   "Laurette Piani and others, 'Earth's water may have been inherited from material similar to enstatite chondrite meteorites', Science, 2020",
+   "Philipp Heck and others, ages of presolar grains in the Murchison meteorite, Proceedings of the National Academy of Sciences, 2020",
+   "Santosh Vadawale and others, Chandrayaan-3 rover measurements of lunar soil, Nature, 2024",
+   "ISRO mission pages for Chandrayaan-1, Chandrayaan-3 and the Mars Orbiter Mission",
+   "Aryabhata, Aryabhatiya, 499 CE, in the translation by Walter Eugene Clark"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. No experiment was tried: every hands-on result is written from reasoning and hedged with 'should'. No flame, no Sun-gazing, no radioactive material. The Sun warning is given once where the Sun's birth is taught. The facts below were written from memory and each must be checked on the web before publishing.",
+  "main_investigation": "The Greedy Clump: does a big sticky ball gather puffed rice faster than a small one? Make two balls of damp atta dough, one about the size of a marble and one about the size of a lemon. Spread a thin, even layer of puffed rice (pori) on a steel plate. First guess, with a reason, which ball will pick up more pieces in one roll across the plate, and whether the gap will grow or shrink over five rolls. Roll each ball once across a fresh layer, count the pieces stuck, and repeat five times, three sets, because one set can be a fluke. The big ball should pick up more on each roll and pull further ahead. Backup if pori does not stick: wet the dough a little more, or use rava and compare the size of the coated patch. What the test cannot show: real planetesimals gather by gravity as well as by touching, which makes the big ones win even faster. Small pieces are a choking risk for children under five. Throw the dough away afterwards.",
+  "verify": [
+   "Age of the solar system about 4.567 billion years from the first solids in meteorites; Patterson's 1956 figure about 4.55 billion years from the Canyon Diablo meteorite",
+   "Counting one number per second to 4.6 billion takes about 146 years",
+   "A kalpa (day of Brahma) is 4.32 billion years in the Puranas",
+   "Orion Nebula about 1,300 light years away and visible in Orion's sword",
+   "The Sun holds about 99.8% of the solar system's mass; hydrogen fusion begins at about 10 million degrees Celsius",
+   "Aryabhata taught in 499 CE that the Moon and planets shine by reflected sunlight",
+   "Gas discs round young stars are mostly gone within about 10 million years",
+   "Anders Johansen and Andrew Youdin and the pebble-swarm (streaming instability) idea, about 2005 to 2007",
+   "Ceres about 940 km wide; total asteroid belt mass much less than the Moon's; Chennai to Hyderabad is roughly 630 km by road (check the comparison)",
+   "Hayabusa2 returned Ryugu samples in 2020; OSIRIS-REx returned Bennu samples in 2023; both show water-formed minerals",
+   "Halley's comet period about 76 years, seen 1986, next 2061; Kenneth Edgeworth's 1940s papers; Jan Oort 1950",
+   "Giant impact: Hartmann and Davis 1975, Cameron and Ward 1976, Canup's models from 2001, Theia about 4.5 billion years ago; 382 kg of Apollo samples; oxygen match",
+   "George Darwin's fission idea in the late 1800s; Stewart and Lock's synestia paper 2018",
+   "Chandrayaan-3 rover results fitting a lunar magma ocean, reported in 2024 by Physical Research Laboratory scientists",
+   "Allende fall in Mexico 1969, more than two tonnes; Murchison fall in Australia 1969 and the 2020 report of grains older than the Sun",
+   "Lonar crater about 1.8 km wide in Maharashtra, age disputed",
+   "Half-life of uranium-238 about 4.5 billion years; Patterson's clean laboratory and his campaign on lead in petrol",
+   "Jack Hills zircons about 4.4 billion years; Lalbagh gneiss about 3 billion years; Singhbhum zircons about 4.2 billion years reported in 2018",
+   "ALMA image of HL Tauri 2014, about 450 light years away; Hubble discs in Orion in the 1990s; more than 5,000 known exoplanets",
+   "Mayor and Queloz 1995, a planet of about half Jupiter's mass with a four-day orbit; Morbidelli's group at Nice 2005",
+   "Rosetta at comet 67P: about three times Earth's heavy hydrogen share, Kathrin Altwegg; Chandrayaan-1 and lunar water 2009; Laurette Piani 2020",
+   "Moon receding about 3.8 cm a year; Mukundpura meteorite fell near Jaipur in 2017 and is a carbon-bearing kind",
+   "Kirkwood gaps pointed out by Daniel Kirkwood in 1866",
+   "Chamberlin and Moulton 1905, Jeans 1917; Cameron and Truran 1977 supernova trigger; Batygin and Brown 2016 and Trujillo and Sheppard",
+   "Kelvin's estimates of the Earth's age from the 1860s; Boltwood 1907; Arthur Holmes",
+   "Paraphrases of the Nasadiya hymn, Uddalaka's clay teaching in the Chandogya Upanishad, Jain teaching of an uncreated universe, Pangu, Rangi and Papa, Genesis, the Quran on the heavens and earth joined and parted, Thich Nhat Hanh on interbeing, Steven Weinberg's remark",
+   "Dinosaurs (other than birds) died out about 66 million years ago; position of that date on a one-year scale (about 26 December)"
+  ],
+  "flashcard_words": [
+   "solar system", "billion", "nebula", "gas", "dust", "hydrogen", "helium", "gravity", "matter", "dense", "spin", "disc", "star", "energy", "accretion", "planetesimal", "planet", "core", "frost line", "gas giant", "asteroid", "asteroid belt", "comet", "Kuiper belt", "Oort cloud", "giant impact", "crater", "meteorite", "time capsule", "atom", "radioactive", "uranium", "lead", "zircon", "crust", "protoplanetary disc", "light year", "migration", "origin story", "evidence"
+  ]
+ }
+}
