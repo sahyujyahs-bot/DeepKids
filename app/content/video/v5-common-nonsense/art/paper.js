@@ -38,6 +38,7 @@ function tree(c, x, y, s, cols) { strip(c, `M${x} ${y}V${y - 60 * s}`, 9 * s, '#
 function cloud(c, x, y, s, col = '#f4efe2') { paper(c, EL(x - 26 * s, y, 22 * s, 16 * s) + EL(x, y - 10 * s, 28 * s, 22 * s) + EL(x + 28 * s, y, 22 * s, 16 * s) + RR(x - 44 * s, y - 2 * s, 90 * s, 18 * s, 9 * s), col, { e: 6, box: [x - 50 * s, y - 34 * s, x + 50 * s, y + 18 * s] }); }
 // a paper doll. o: {skin, cloth, hair, dir, armL, armR (angles), sari, kid, robe, mouth:'o'|'smile'|'flat', hairStyle}
 function doll(c, x, y, s, o = {}) {
+  const sh = o.shame || 0; if (sh > 0) { o = Object.assign({}, o, { armF: (o.armF == null ? .25 : o.armF) * (1 - sh) + 2.75 * sh, armB: (o.armB == null ? .25 : o.armB) * (1 - sh) + 2.75 * sh }); c.save(); c.translate(x, y); c.scale(1 - .05 * sh, 1 - .12 * sh); c.rotate(Math.sin((window.TT || 0) * 30) * .012 * sh); c.translate(-x, -y); }
   const sk = o.skin || '#c98a5c', cl = o.cloth || '#c8443a', dir = o.dir || 1, hs = o.kid ? 1.18 : 1, bh = o.kid ? 62 : 92, bw = o.kid ? 30 : 36, hy = y - (bh + 22 * hs) * s;
   const arm = (side, ang) => { const sx = x + side * bw * .42 * s, sy = y - (bh - 12) * s, L = (o.kid ? 30 : 42) * s, ex = sx + Math.sin(ang) * L * side, ey = sy + Math.cos(ang) * L; strip(c, `M${sx} ${sy}L${ex} ${ey}`, 9 * s, o.sleeve || cl, { e: 2 }); paper(c, EL(ex, ey, 5.5 * s), sk, { e: 1 }); return [ex, ey]; };
   strip(c, `M${x - 9 * s} ${y - 14 * s}V${y}M${x + 9 * s} ${y - 14 * s}V${y}`, 8 * s, o.legs || '#4a3a5a', { e: 1 });
@@ -54,12 +55,14 @@ function doll(c, x, y, s, o = {}) {
   else if (o.hairStyle === 'hood') { paper(c, `M${x - R * 1.25} ${hy + 14 * s}A${R * 1.25} ${R * 1.4} 0 0 1 ${x + R * 1.25} ${hy + 14 * s}L${x + R * .8} ${hy + 4 * s}A${R * .85} ${R * .9} 0 0 0 ${x - R * .8} ${hy + 4 * s}Z`, cl, { e: 3 }); }
   else paper(c, `M${x - R} ${hy}A${R} ${R} 0 0 1 ${x + R} ${hy}Q${x + dir * 6 * s} ${hy - 14 * s} ${x - R} ${hy}Z`, hc, { e: 2 });
   if (o.grey) pen(c, `M${x - R * .6} ${hy - R * .7}Q${x} ${hy - R} ${x + R * .6} ${hy - R * .7}`, '#e8e2d8', 2);
-  const ex = x + dir * 3 * s; c.fillStyle = '#2a1418'; [-7, 7].forEach((dx) => { c.beginPath(); c.arc(ex + dx * s, hy + 2 * s, 2.3 * s, 0, 6.3); c.fill(); });
-  c.fillStyle = 'rgba(226,90,90,.35)'; [-12, 12].forEach((dx) => { c.beginPath(); c.arc(ex + dx * s, hy + 8 * s, 4 * s, 0, 6.3); c.fill(); });
-  if (o.mouth === 'o') { c.fillStyle = '#7a2a2a'; c.beginPath(); c.ellipse(ex, hy + 11 * s, 3.4 * s, 4.4 * s, 0, 0, 6.3); c.fill(); } else if (o.mouth === 'flat') pen(c, `M${ex - 4 * s} ${hy + 11 * s}h${8 * s}`, '#7a2a2a', 1.8); else pen(c, `M${ex - 5 * s} ${hy + 9 * s}Q${ex} ${hy + 14 * s} ${ex + 5 * s} ${hy + 9 * s}`, '#7a2a2a', 1.8);
+  const ex = x + dir * 3 * s; c.fillStyle = '#2a1418'; if (sh > .4) pen(c, `M${ex - 10 * s} ${hy + 1 * s}q${3 * s} ${4 * s} ${6 * s} 0M${ex + 4 * s} ${hy + 1 * s}q${3 * s} ${4 * s} ${6 * s} 0`, '#2a1418', 1.8 * s); else [-7, 7].forEach((dx) => { c.beginPath(); c.arc(ex + dx * s, hy + 2 * s, 2.3 * s, 0, 6.3); c.fill(); });
+  c.fillStyle = `rgba(226,60,60,${.35 + .5 * sh})`; [-12, 12].forEach((dx) => { c.beginPath(); c.arc(ex + dx * s, hy + 8 * s, (4 + 3.5 * sh) * s, 0, 6.3); c.fill(); });
+  if (sh > .4) { o = Object.assign({}, o, { mouth: 'shy', brow: false }); const dy = ((window.TT || 0) * 30 % 20) * s * .5; paper(c, `M${x + 24 * s} ${hy - 12 * s + dy}q${5 * s} ${8 * s} 0 ${11 * s}q${-5 * s} ${-3 * s} 0 ${-11 * s}Z`, '#bfe6f2', { e: 1, noEdge: true }); }
+  if (o.mouth === 'shy') pen(c, `M${ex - 6 * s} ${hy + 12 * s}q${3 * s} ${-3 * s} ${6 * s} 0t${6 * s} 0`, '#7a2a2a', 1.8); else if (o.mouth === 'o') { c.fillStyle = '#7a2a2a'; c.beginPath(); c.ellipse(ex, hy + 11 * s, 3.4 * s, 4.4 * s, 0, 0, 6.3); c.fill(); } else if (o.mouth === 'flat') pen(c, `M${ex - 4 * s} ${hy + 11 * s}h${8 * s}`, '#7a2a2a', 1.8); else pen(c, `M${ex - 5 * s} ${hy + 9 * s}Q${ex} ${hy + 14 * s} ${ex + 5 * s} ${hy + 9 * s}`, '#7a2a2a', 1.8);
   if (o.bindi) { c.fillStyle = '#c8202a'; c.beginPath(); c.arc(ex, hy - 6 * s, 1.8 * s, 0, 6.3); c.fill(); }
   if (o.brow) pen(c, `M${ex - 11 * s} ${hy - 6 * s}l${7 * s} ${3 * s}M${ex + 11 * s} ${hy - 6 * s}l${-7 * s} ${3 * s}`, '#2a1418', 1.8);
   if (o.beard) paper(c, `M${x - R * .8} ${hy + 6 * s}Q${x} ${hy + R * 1.5} ${x + R * .8} ${hy + 6 * s}Q${x} ${hy + 14 * s} ${x - R * .8} ${hy + 6 * s}Z`, o.beard, { e: 1 });
+  if (sh > 0) c.restore();
   return { hF, hB, head: [x, hy] };
 }
 // a bonnet macaque made of paper. pose: 'laugh' | 'clap' | 'point' | 'palm' | 'sit'; t animates
