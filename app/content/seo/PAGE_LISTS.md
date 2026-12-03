@@ -186,7 +186,7 @@ None of these exist yet. Each is a home challenge for ages 6 to 10, with things 
 37. **Conductor or Not?**: Test twenty household objects in a torch circuit  
    Unit: `sci.electricity.simple-circuits.L3`
 38. **Salt, Sugar and Sand**: Separate a mix three ways  
-   Unit: `sci.materials.separating-mixtures.L3`
+   Unit: `sci.materials.separating-mixtures.L4`
 39. **Which Cloth Dries Fastest?**: A fair test with the family's washing  
    Unit: `sci.changes.reversible-and-irreversible.L2`
 40. **Ice Race**: Keep an ice cube longest using only things from the kitchen  
