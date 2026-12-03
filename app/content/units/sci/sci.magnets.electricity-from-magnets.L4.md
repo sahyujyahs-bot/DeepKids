@@ -736,9 +736,9 @@ Chandana rode home alone after dropping Imran at his gate. She pedalled, and the
    **Answer:** A dam with a lake behind it and a pipe to a turbine house. Arrows to homes and towns with electricity, and to farms with water, show the gains. Arrows to drowned forest and villages, and to a changed river with fish and other beings, show the costs.. *Why:* A fair picture shows both gains and costs, and counts beings who cannot speak for themselves.
 
 ## Videos
-- **A magnet dropped through a copper pipe** (A science museum or university channel, 3 min) id `to find`: To see a magnet fall slowly through a metal pipe, which is the push-back of the induced current. *Check:* No address is known for a particular film. A person must search for a short film of a magnet falling through a copper or aluminium pipe, check that it shows the pipe and a plain object falling for comparison, and preview it.
-- **How a bicycle dynamo works** (A science teaching channel, 5 min) id `to find`: To see inside a bottle dynamo, with the magnet spinning past the still coil. *Check:* No address is known for a particular film. A person must find a film that opens a bottle dynamo or a hub dynamo and shows the magnet and the coil, then preview it.
-- **Michael Faraday and electromagnetic induction** (The Royal Institution, 6 min) id `to find`: To hear the story of Faraday's work and see induction shown with a coil and a magnet. *Check:* The Royal Institution publishes films about Faraday. A person must find one about induction, check that it matches the lesson, and preview it.
+- **Why a Magnet Falls in Slow Motion Through a Copper Pipe** (MerVector Technology, 4 min) id `S8TnZISO5ts`: To see a magnet fall slowly through a copper pipe, because the pipe pushes back on it with a current. *Check:* 
+- **Alternators and Dynamos | Magnetism | Physics** (FuseSchool, 4 min) id `AdwWgvIAFQA`: To see how a dynamo turns a magnet past a coil of wire to make electric current, the same idea as a bicycle dynamo. *Check:* 
+- **Michael Faraday's supernatural experiment** (The Royal Institution, 8 min) id `lvB9hZf0hRU`: To hear how Michael Faraday found that a moving magnet makes electricity, told by the Royal Institution. *Check:* 
 
 ## Quiz
 1. (mcq) A strong magnet sits perfectly still inside a coil joined to a meter. What does the meter show?  

@@ -3293,31 +3293,25 @@
  "links": [],
  "videos": [
   {
-   "title": "A Newton's cradle, explained",
-   "channel": "A science museum or university channel",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a Newton's cradle swing and hear why one ball in gives one ball out.",
-   "check": "No address is known for a particular film. A person must find a short film that shows the cradle with one, two and three balls, check that it explains both momentum and energy, and preview it."
+   "title": "The physics behind Newton's cradle!",
+   "channel": "Sabins",
+   "mins": 3,
+   "youtube": "DMRulHySH3c",
+   "why": "To see a Newton's cradle swing and hear why one ball going in makes one ball come out at the other end."
   },
   {
-   "title": "Why a rocket works in space",
-   "channel": "A space agency education channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why a rocket needs no air to push against, and how it uses the momentum of its exhaust.",
-   "check": "No address is known for a particular film. A person must find a short film from a space agency that explains rocket thrust, check that it says the gas and the rocket push on each other, and preview it."
+   "title": "How Do We Launch Things into Space?",
+   "channel": "NASA Space Place",
+   "mins": 3,
+   "youtube": "o2FFtPPM3iY",
+   "why": "To see how a rocket pushes gas out behind it, and so moves forward, even in space where there is no air."
   },
   {
-   "title": "Crumple zones and crash tests",
-   "channel": "A road safety or car safety institute",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see crash tests in slow motion and watch how the front of a car folds to make the stop longer.",
-   "check": "No address is known for a particular film. A person must find a film of a crash test with a clear explanation of crumple zones, check that it is suitable for children, and preview it."
+   "title": "Cars are designed to crumple",
+   "channel": "The Sydney Morning Herald and The Age",
+   "mins": 3,
+   "youtube": "kly5BM8G3iM",
+   "why": "To see why a car's front is built to fold up in a crash, so that the stop takes longer and the forces are smaller."
   }
  ]
 }

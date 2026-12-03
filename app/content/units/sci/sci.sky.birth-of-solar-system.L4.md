@@ -176,7 +176,7 @@ Uranium atoms slowly change into lead atoms. The rate is steady and has been mea
 
 If the Earth is 4.5 billion years old, why not date an Earth rock? Because the Earth is an active planet. Its outer shell moves, sinks, melts and comes up again, and rain and rivers wear down what is on top. The first crust has been remade many times. The oldest bits of the Earth found so far are tiny, tough crystals called zircons from Western Australia, about 4.4 billion years old. The Moon and the asteroids are quiet, so their old rocks have survived.
 - e.g. The grey banded rock in Lalbagh garden in Bengaluru is about three billion years old. It is very old rock that you can touch in a city garden, and it is still much younger than the Earth.
-- e.g. In 2018 scientists reported zircon crystals about 4.2 billion years old in rock from the Singhbhum region of Odisha.
+- e.g. In 2018 scientists reported zircon crystals about 4.2 billion years old in rock from the Singhbhum region of Odisha. The rock itself is younger, about 3.4 billion years, so the crystals are older grains that it carries inside.
 ### We can watch other solar systems being born · *defined*
 **Definition:** A protoplanetary disc is the flat disc of gas and dust around a newly formed star, in which planets grow.
 
@@ -874,6 +874,6 @@ Star, Planet, Moon (sci.sky.L4): Topic-level song
 - Kathrin Altwegg and others, water of comet 67P measured by Rosetta, Science, 2015
 - Laurette Piani and others, 'Earth's water may have been inherited from material similar to enstatite chondrite meteorites', Science, 2020
 - Philipp Heck and others, ages of presolar grains in the Murchison meteorite, Proceedings of the National Academy of Sciences, 2020
-- Santosh Vadawale and others, Chandrayaan-3 rover measurements of lunar soil, Nature (year to be checked)
+- Santosh Vadawale and others, 'Chandrayaan-3 APXS elemental abundance measurements at lunar high latitude', Nature, 2024
 - ISRO mission pages for Chandrayaan-1, Chandrayaan-3 and the Mars Orbiter Mission
 - Aryabhata, Aryabhatiya, 499 CE, in the translation by Walter Eugene Clark

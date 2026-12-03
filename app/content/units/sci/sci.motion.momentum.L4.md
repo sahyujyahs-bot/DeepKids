@@ -693,9 +693,9 @@ Faisal looked at the water for a while. 'So who is winning?' he asked. Nobody in
    **Answer:** A table or graph. Momentum: 2, 4, 6, 8 in a straight line. Energy of movement: 1, 4, 9, 16 in a curve that rises faster.. *Why:* Momentum is mass times speed, so it grows in equal steps. Energy of movement is half the mass times the speed twice over, so for 2 kilograms it is the speed times itself, and it grows faster.
 
 ## Videos
-- **A Newton's cradle, explained** (A science museum or university channel, 4 min) id `to find`: To see a Newton's cradle swing and hear why one ball in gives one ball out. *Check:* No address is known for a particular film. A person must find a short film that shows the cradle with one, two and three balls, check that it explains both momentum and energy, and preview it.
-- **Why a rocket works in space** (A space agency education channel, 5 min) id `to find`: To see why a rocket needs no air to push against, and how it uses the momentum of its exhaust. *Check:* No address is known for a particular film. A person must find a short film from a space agency that explains rocket thrust, check that it says the gas and the rocket push on each other, and preview it.
-- **Crumple zones and crash tests** (A road safety or car safety institute, 5 min) id `to find`: To see crash tests in slow motion and watch how the front of a car folds to make the stop longer. *Check:* No address is known for a particular film. A person must find a film of a crash test with a clear explanation of crumple zones, check that it is suitable for children, and preview it.
+- **The physics behind Newton's cradle!** (Sabins, 3 min) id `DMRulHySH3c`: To see a Newton's cradle swing and hear why one ball going in makes one ball come out at the other end. *Check:* 
+- **How Do We Launch Things into Space?** (NASA Space Place, 3 min) id `o2FFtPPM3iY`: To see how a rocket pushes gas out behind it, and so moves forward, even in space where there is no air. *Check:* 
+- **Cars are designed to crumple** (The Sydney Morning Herald and The Age, 3 min) id `kly5BM8G3iM`: To see why a car's front is built to fold up in a crash, so that the stop takes longer and the forces are smaller. *Check:* 
 
 ## Quiz
 1. (mcq) A cycle and rider of 60 kilograms move at 5 metres per second. What is their momentum, in kilogram metres per second?  

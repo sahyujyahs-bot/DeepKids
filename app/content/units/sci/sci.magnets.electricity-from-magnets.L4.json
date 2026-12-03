@@ -3434,31 +3434,25 @@
  "links": [],
  "videos": [
   {
-   "title": "A magnet dropped through a copper pipe",
-   "channel": "A science museum or university channel",
-   "mins": 3,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a magnet fall slowly through a metal pipe, which is the push-back of the induced current.",
-   "check": "No address is known for a particular film. A person must search for a short film of a magnet falling through a copper or aluminium pipe, check that it shows the pipe and a plain object falling for comparison, and preview it."
+   "title": "Why a Magnet Falls in Slow Motion Through a Copper Pipe",
+   "channel": "MerVector Technology",
+   "mins": 4,
+   "youtube": "S8TnZISO5ts",
+   "why": "To see a magnet fall slowly through a copper pipe, because the pipe pushes back on it with a current."
   },
   {
-   "title": "How a bicycle dynamo works",
-   "channel": "A science teaching channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see inside a bottle dynamo, with the magnet spinning past the still coil.",
-   "check": "No address is known for a particular film. A person must find a film that opens a bottle dynamo or a hub dynamo and shows the magnet and the coil, then preview it."
+   "title": "Alternators and Dynamos | Magnetism | Physics",
+   "channel": "FuseSchool",
+   "mins": 4,
+   "youtube": "AdwWgvIAFQA",
+   "why": "To see how a dynamo turns a magnet past a coil of wire to make electric current, the same idea as a bicycle dynamo."
   },
   {
-   "title": "Michael Faraday and electromagnetic induction",
+   "title": "Michael Faraday's supernatural experiment",
    "channel": "The Royal Institution",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear the story of Faraday's work and see induction shown with a coil and a magnet.",
-   "check": "The Royal Institution publishes films about Faraday. A person must find one about induction, check that it matches the lesson, and preview it."
+   "mins": 8,
+   "youtube": "lvB9hZf0hRU",
+   "why": "To hear how Michael Faraday found that a moving magnet makes electricity, told by the Royal Institution."
   }
  ]
 }

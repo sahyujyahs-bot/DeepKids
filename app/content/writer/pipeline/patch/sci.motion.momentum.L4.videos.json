@@ -1,0 +1,38 @@
+{
+ "unit": "sci.motion.momentum.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The physics behind Newton's cradle!",
+    "channel": "Sabins",
+    "mins": 3,
+    "youtube": "DMRulHySH3c",
+    "why": "To see a Newton's cradle swing and hear why one ball going in makes one ball come out at the other end."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How Do We Launch Things into Space?",
+    "channel": "NASA Space Place",
+    "mins": 3,
+    "youtube": "o2FFtPPM3iY",
+    "why": "To see how a rocket pushes gas out behind it, and so moves forward, even in space where there is no air."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Cars are designed to crumple",
+    "channel": "The Sydney Morning Herald and The Age",
+    "mins": 3,
+    "youtube": "kly5BM8G3iM",
+    "why": "To see why a car's front is built to fold up in a crash, so that the stop takes longer and the forces are smaller."
+   }
+  }
+ ]
+}

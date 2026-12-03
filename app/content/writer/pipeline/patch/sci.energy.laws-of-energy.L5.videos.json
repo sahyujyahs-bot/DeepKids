@@ -1,0 +1,38 @@
+{
+ "unit": "sci.energy.laws-of-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Ink In Motion",
+    "channel": "Macro Room",
+    "mins": 3,
+    "youtube": "ICxC5ekWnUc",
+    "why": "To watch ink spread through water until it is evenly mixed, with no one stirring it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How does a Refrigerator work? 3D Animation",
+    "channel": "Genius Engineering",
+    "mins": 4,
+    "youtube": "JUQ2Aw8W3BI",
+    "why": "To see how a fridge carries heat out of its cold inside and gives it off at the back, using a loop of fluid in pipes."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Entropy and the Arrow of Time",
+    "channel": "The Royal Institution",
+    "mins": 2,
+    "youtube": "L46SwgDT9To",
+    "why": "To hear why energy tends to spread out, and why time seems to run only forwards, with a plain note of what is not yet known."
+   }
+  }
+ ]
+}

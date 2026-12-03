@@ -720,9 +720,9 @@ That night the desert went cold, as it always did. Hetal lay on the roof and fel
    **Answer:** A few thick yellow arrows arriving from the Sun, and many thin red arrows leaving into space. The Earth keeps almost none of the energy. What it uses is the change of form, with gathered energy coming in and spread-out energy going out.. *Why:* The flow of energy from gathered to spread out is what drives winds, rain and living beings, and the total stays about the same.
 
 ## Videos
-- **A drop of ink spreading in water** (A science museum or university channel, 3 min) id `to find`: To watch ink spread through still water in slow motion, and see that it spreads without any stirring. *Check:* No address is known for a particular film. A person must find a short film of a drop of ink or food colour in still water, check that it shows the whole spread, and preview it.
-- **How a refrigerator moves heat** (A science teaching channel, 5 min) id `to find`: To see the fluid, the pipes and the motor of a fridge, and how heat is carried from the inside to the back. *Check:* No address is known for a particular film. A person must find a film with a clear drawing of a fridge's loop of pipes, check that it says that the fridge moves heat and does not make cold, and preview it.
-- **Why time seems to run one way** (A science museum or university channel, 8 min) id `to find`: To hear the idea that the difference between past and future is linked to entropy, and what is still not known. *Check:* No address is known for a particular film. A person must find a talk or film about entropy and the arrow of time that is clear for children, check that it says plainly what is unknown, and preview it.
+- **Ink In Motion** (Macro Room, 3 min) id `ICxC5ekWnUc`: To watch ink spread through water until it is evenly mixed, with no one stirring it. *Check:* 
+- **How does a Refrigerator work? 3D Animation** (Genius Engineering, 4 min) id `JUQ2Aw8W3BI`: To see how a fridge carries heat out of its cold inside and gives it off at the back, using a loop of fluid in pipes. *Check:* 
+- **Entropy and the Arrow of Time** (The Royal Institution, 2 min) id `L46SwgDT9To`: To hear why energy tends to spread out, and why time seems to run only forwards, with a plain note of what is not yet known. *Check:* 
 
 ## Quiz
 1. (mcq) A phone battery gives 1,000 joules to a game, and the phone gets a little hot. Which fits the first law?  
