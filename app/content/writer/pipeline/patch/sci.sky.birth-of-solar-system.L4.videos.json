@@ -1,0 +1,5 @@
+{"unit": "sci.sky.birth-of-solar-system.L4", "ops": [
+{"op":"set","path":"videos.0","value":{"title":"The Solar System's Formation","channel":"NASA Space Place","mins":3,"youtube":"RT4OO0TFLHw","why":"To see how a spinning cloud of gas and dust can flatten and gather into the Sun and the planets, from NASA's children's science site."}},
+{"op":"set","path":"videos.1","value":{"title":"Japan's Hayabusa-2 space probe brings rare asteroid samples to Earth","channel":"DW News","mins":4,"youtube":"pac5ZZTjIl0","why":"To see a real spacecraft collect dust from an asteroid and bring it home, a sample of very old material from the early solar system."}},
+{"op":"set","path":"videos.2","value":{"title":"Planet Forming Around the Young Star HL Tauri, Planetary Genesis","channel":"cosmos","mins":4,"youtube":"WMqvn2SzvHY","why":"To see the bright rings and dark gaps in the dust around a young star, which astronomers think may be made by forming planets."}}
+]}

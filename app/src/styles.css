@@ -54,6 +54,11 @@
   --sunbg: #fdf2d6;
   --sunink: #8a5a06;
   --aquabg: #e2f1ef;
+  /* motion: every animation in the app uses these timings and curves */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.3, 1);
+  --ease-spring: cubic-bezier(0.3, 1.6, 0.5, 1);
+  --t-fast: 0.15s;
+  --t-med: 0.3s;
 }
 * {
   box-sizing: border-box;
@@ -325,7 +330,18 @@ main {
   inset: 0 auto 0 0;
   border-radius: 9px;
   background: var(--forest);
-  transition: width 0.5s;
+  transition: width 0.5s var(--ease-out);
+}
+#main.enter .track span {
+  animation: fillin 1.1s var(--ease-out) 0.3s both;
+}
+@keyframes fillin {
+  0% {
+    clip-path: inset(0 100% 0 0 round 9px);
+  }
+  100% {
+    clip-path: inset(0 0 0 0 round 9px);
+  }
 }
 .track .rider {
   position: absolute;
@@ -1467,6 +1483,9 @@ dialog.sheet::backdrop {
   cursor: pointer;
   background: var(--surface);
   box-shadow: var(--shadow);
+  transition:
+    transform var(--t-med) var(--ease-out),
+    box-shadow var(--t-med) var(--ease-out);
 }
 /* the light tiles: ink stars on a sunlit sky */
 .skyt b {
@@ -1502,9 +1521,34 @@ dialog.sheet::backdrop {
 .skyt .glow {
   fill: var(--c);
   opacity: 0.18;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: twinkle 2.8s ease-in-out infinite;
+}
+.skyt .glow:nth-of-type(3n) {
+  animation-delay: -0.9s;
+}
+.skyt .glow:nth-of-type(3n + 1) {
+  animation-delay: -1.9s;
+}
+@keyframes twinkle {
+  50% {
+    opacity: 0.65;
+    transform: scale(1.6);
+  }
 }
 .skyt .on {
   fill: var(--c);
+}
+/* the constellation draws itself when the screen opens */
+#main.enter .skyt .ln line {
+  stroke-dasharray: 160;
+  animation: drawline 1.2s var(--ease-out) 0.3s both;
+}
+@keyframes drawline {
+  0% {
+    stroke-dashoffset: 160;
+  }
 }
 .skyt .half {
   fill: var(--c);
@@ -1649,7 +1693,9 @@ dialog.mini::backdrop {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  * {
+  *,
+  *::before,
+  *::after {
     animation: none !important;
     transition: none !important;
   }
@@ -1671,20 +1717,51 @@ dialog.mini::backdrop {
     transform: translateY(-4px);
   }
 }
+/* the item for right now has a heartbeat: a lub-dub pulse, and a ring that ripples out on each beat */
 .tr.focus .tcard {
+  position: relative;
   box-shadow:
     0 0 0 3px var(--c),
     0 12px 26px -12px color-mix(in srgb, var(--c) 80%, transparent);
-  animation: glow 2.6s ease-in-out infinite;
+  --beat: 1.012;
+  animation: heartbeat 1.6s ease-in-out infinite;
+}
+.tr.focus .tcard::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  animation: ripple 1.6s ease-out infinite;
 }
 .tr.focus .tcard .ic {
-  animation: pop 1.2s ease-in-out infinite;
+  --beat: 1.22;
+  animation: heartbeat 1.6s ease-in-out infinite;
 }
-@keyframes upnext {
-  50% {
-    box-shadow:
-      inset 0 0 0 6px color-mix(in srgb, var(--c, var(--sun)) 35%, transparent),
-      var(--shadow);
+@keyframes heartbeat {
+  0%,
+  24%,
+  100% {
+    transform: none;
+  }
+  10% {
+    transform: scale(var(--beat));
+  }
+  34% {
+    transform: scale(var(--beat));
+  }
+  48% {
+    transform: none;
+  }
+}
+@keyframes ripple {
+  0%,
+  8% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--c, var(--sun)) 60%, transparent);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 18px transparent;
   }
 }
 @keyframes breathe {
@@ -3284,45 +3361,50 @@ a.btn {
     box-shadow: 0 0 0 6px rgba(255, 214, 90, 0.35);
   }
 }
-#main.enter > * {
-  animation: dkin 0.45s cubic-bezier(0.2, 0.8, 0.3, 1) both;
+/* a screen arrives: each block rises and settles, one after another */
+#main.enter > .wrap > * {
+  animation: dkin 0.7s var(--ease-spring) both;
 }
-#main.enter > :nth-child(2) {
-  animation-delay: 0.05s;
+#main.enter > .wrap > :nth-child(2) {
+  animation-delay: 0.08s;
 }
-#main.enter > :nth-child(3) {
-  animation-delay: 0.1s;
+#main.enter > .wrap > :nth-child(3) {
+  animation-delay: 0.16s;
 }
-#main.enter > :nth-child(4) {
-  animation-delay: 0.15s;
+#main.enter > .wrap > :nth-child(4) {
+  animation-delay: 0.24s;
 }
-#main.enter > :nth-child(n + 5) {
-  animation-delay: 0.2s;
+#main.enter > .wrap > :nth-child(5) {
+  animation-delay: 0.32s;
+}
+#main.enter > .wrap > :nth-child(n + 6) {
+  animation-delay: 0.4s;
 }
 @keyframes dkin {
   0% {
     opacity: 0;
-    transform: translateY(12px);
+    transform: translateY(36px) scale(0.96);
   }
 }
 .iopt,
 .exopt,
 .offer,
-.menurow,
-.chip {
-  transition: transform 0.12s ease;
+.chip,
+.tcard {
+  transition: transform var(--t-fast) var(--ease-spring);
 }
 .iopt:active,
 .exopt:active,
 .menurow:active,
-.chip:active {
+.chip:active,
+.tcard:active {
   transform: scale(0.97);
 }
 .tr.done .ck {
   animation: pop 0.35s ease;
 }
 @media (prefers-reduced-motion: reduce) {
-  #main.enter > *,
+  #main.enter > .wrap > *,
   .nudge-card,
   .nudge-card .nb,
   .tr.done .ck,
@@ -4029,6 +4111,7 @@ a.btn {
   gap: 6px;
   min-height: 170px;
   overflow: hidden;
+  isolation: isolate;
   min-width: 0;
   max-width: 100%;
 }
@@ -5188,6 +5271,9 @@ strong {
   border: 0 !important;
   border-radius: var(--r-card) !important;
   background: var(--surface);
+  transition:
+    transform var(--t-med) var(--ease-out),
+    box-shadow var(--t-med) var(--ease-out);
 }
 .card {
   padding: 18px;
@@ -5250,6 +5336,9 @@ strong {
   font: 700 var(--fs-5) var(--body) !important;
   letter-spacing: 0.01em;
   background: var(--margin);
+  transition:
+    transform var(--t-fast) var(--ease-spring),
+    filter var(--t-fast);
 }
 .btn.green {
   background: var(--forest);
@@ -5278,7 +5367,7 @@ strong {
   border: 1.5px solid var(--ink) !important;
 }
 .btn:active {
-  transform: translateY(1px);
+  transform: scale(0.96);
 }
 .link {
   background: 0 0;
@@ -6024,11 +6113,8 @@ header.top #backTop {
   justify-content: center;
 }
 
-/* gentle motion: the item that is up next breathes a soft ring; the first-week guide breathes, a finished card pops */
+/* gentle motion: the first-week guide breathes, a finished card pops */
 @media (prefers-reduced-motion: no-preference) {
-  .tt.compact .tr.focus .tcard {
-    animation: upnext 2.6s ease-in-out infinite;
-  }
   .wk1 {
     animation: breathe 4s ease-in-out infinite;
   }
@@ -6267,14 +6353,26 @@ header.top #backTop {
 .thero {
   position: relative;
   margin-top: 8px;
+  overflow: hidden;
+  border-radius: 24px;
 }
+/* the day's picture breathes: a slow zoom and drift, so the sky feels alive */
 .thero img {
   display: block;
   width: 100%;
   height: 200px;
   object-fit: cover;
   object-position: right center;
-  border-radius: 24px;
+  transform-origin: 70% 50%;
+  animation: skydrift 16s ease-in-out infinite alternate;
+}
+@keyframes skydrift {
+  100% {
+    transform: scale(1.12) translateX(-2%);
+  }
+}
+#main.enter .therotxt {
+  animation: dktitle 0.8s var(--ease-out) 0.25s both;
 }
 /* a settings card that opens: the arrow turns down */
 .planfold {
@@ -8022,4 +8120,92 @@ select.inp {
   bottom: 0;
   padding: 12px 0;
   background: linear-gradient(transparent, var(--bg) 35%);
+}
+
+/* motion: titles sweep in after the screen, the tab you open hops, subject headers glow, and on a mouse
+   the things you can press lift and buttons catch the light (touch screens skip hover so nothing sticks) */
+#main.enter :is(h1, h2) {
+  animation: dktitle 0.8s var(--ease-spring) 0.15s both;
+}
+@keyframes dktitle {
+  0% {
+    opacity: 0;
+    transform: translateX(-32px);
+    letter-spacing: 0.08em;
+  }
+}
+.nav button svg {
+  transition: transform var(--t-med) var(--ease-spring);
+}
+.nav button[aria-current="page"] svg {
+  transform: translateY(-2px) scale(1.15);
+}
+body:has(#main.enter) .nav button[aria-current="page"] svg {
+  animation: navhop 0.6s var(--ease-spring);
+}
+@keyframes navhop {
+  0% {
+    transform: scale(0.6);
+  }
+  45% {
+    transform: translateY(-8px) scale(1.3) rotate(-8deg);
+  }
+}
+.chero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 260px;
+  height: 260px;
+  top: -90px;
+  left: -60px;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--c) 40%, transparent), transparent 70%);
+  animation: glowdrift 9s ease-in-out infinite alternate;
+}
+@keyframes glowdrift {
+  100% {
+    transform: translate(55%, 35%) scale(1.3);
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  button.card:hover,
+  a.card:hover,
+  button.tile:hover,
+  .menurow:hover,
+  .skyt:hover {
+    transform: translateY(-6px) scale(1.015);
+    box-shadow: 0 22px 36px -20px color-mix(in srgb, var(--c, var(--peri)) 70%, transparent) !important;
+  }
+  .btn:hover:not(:disabled) {
+    filter: brightness(1.08);
+    background-image: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.35) 50%, transparent 65%);
+    background-size: 250% 100%;
+    animation: shine 0.9s var(--ease-out);
+  }
+  .nav button:hover svg {
+    transform: translateY(-3px) scale(1.15) rotate(-6deg);
+  }
+}
+/* scrolling down the day: each item rises into view as it comes up from the bottom of the screen */
+@supports (animation-timeline: view()) {
+  .tt > .tr {
+    animation: rowin linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 80%;
+  }
+}
+@keyframes rowin {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.94);
+  }
+}
+@keyframes shine {
+  0% {
+    background-position: 130% 0;
+  }
+  100% {
+    background-position: -30% 0;
+  }
 }

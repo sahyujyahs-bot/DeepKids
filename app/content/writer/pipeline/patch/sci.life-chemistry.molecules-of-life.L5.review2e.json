@@ -1,0 +1,4 @@
+{"unit":"sci.life-chemistry.molecules-of-life.L5","ops":[
+{"op":"set","path":"worksheets.2.context","value":"This sheet checks that you can reason about codes, shapes and chains. It also asks what science does and does not know about the molecules of life."},
+{"op":"set","path":"explanations.5.definition","value":"Lipids are a family of molecules that do not dissolve in water. Fats and oils are lipids made of three long chains, called fatty acids, joined to a small molecule called glycerol."}
+],"dropped":[],"leftover":[]}

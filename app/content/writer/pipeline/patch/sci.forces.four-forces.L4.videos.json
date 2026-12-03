@@ -1,0 +1,38 @@
+{
+ "unit": "sci.forces.four-forces.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Four Fundamental Forces Of Physics Explained",
+    "channel": "Seeker",
+    "mins": 4,
+    "youtube": "a-6skWBuHaE",
+    "why": "To see gravity, electromagnetism, the strong force and the weak force named and compared in one short film."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How does a plastic comb attract paper?",
+    "channel": "It's AumSum Time",
+    "mins": 3,
+    "youtube": "3aB6TyhaSsQ",
+    "why": "To see a rubbed plastic comb lift small paper pieces, the same experiment as in the lesson."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How the Sun Shines: The Nuclear Reactions that Power the Sun",
+    "channel": "It's Just Astronomical!",
+    "mins": 9,
+    "youtube": "W8cX0YbRLFo",
+    "why": "To see how the Sun's energy comes from atoms fusing in its core, with the strong force holding them together."
+   }
+  }
+ ]
+}

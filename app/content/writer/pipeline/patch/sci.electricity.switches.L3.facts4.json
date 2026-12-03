@@ -1,0 +1,12 @@
+{
+ "unit": "sci.electricity.switches.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

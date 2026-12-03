@@ -1,0 +1,15 @@
+{
+ "unit": "sci.light.shadows.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "The Jantar Mantar observatory in Jaipur, finished about 1734 CE, has a sundial with a gnomon about 27 metres tall. Its shadow edge moves steadily along a scale, so the time can be read to within a few seconds."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.7.b",
+   "value": "Local noon. The shadow is shortest when the Sun is highest."
+  }
+ ]
+}

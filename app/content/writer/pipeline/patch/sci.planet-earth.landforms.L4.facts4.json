@@ -1,0 +1,20 @@
+{
+ "unit": "sci.planet-earth.landforms.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "About 2,000 years ago, by some scholars' estimate, Tamil poets sorted their country into five landscapes. Kurinji is the mountains. Mullai is the forest and pasture. Marutham is the river plain with its farms. Neithal is the seashore. Paalai is the dry land that appears when hills or forests are parched. Each land was named after a flower that grows there. Each had its own trees, birds, animals, water, work, music and feelings. A poem set in kurinji was understood to be about lovers meeting, and a poem set in neithal about waiting. Modern geography sorts land by height, slope and rain. The tinai sort land by everything that lives there together. Neither way is the single correct one, which is why this card is marked as an idea."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Dogen, 'Mountains and Waters Sutra' (Sansuikyo), written in Japan in 1240 CE"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  }
+ ]
+}

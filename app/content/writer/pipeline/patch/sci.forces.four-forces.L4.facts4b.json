@@ -1,0 +1,12 @@
+{
+ "unit": "sci.forces.four-forces.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Put the four side by side. Take the strong force inside a nucleus as 1. On that scale the electromagnetic force is about one hundredth. The weak force is about one millionth. This number depends on how the forces are compared, and sources differ widely, so 'about one millionth' is a rough guide only. Gravity is about 1 divided by a number with 38 zeros. Now look at reach. The strong force works across about one nucleus. The weak force works across a thousandth of that. The electromagnetic force and gravity reach without limit. So each force rules a different size of thing. The strong force rules the nucleus. The electromagnetic force rules atoms, molecules, rocks and living bodies. Gravity, the weakest, rules planets, stars and galaxies, because at that size all the electric charges have cancelled and mass keeps adding up."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

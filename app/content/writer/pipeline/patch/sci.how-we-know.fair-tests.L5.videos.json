@@ -1,0 +1,38 @@
+{
+ "unit": "sci.how-we-know.fair-tests.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Bowled Over - Isolating Variables: Crash Course Kids #39.1",
+    "channel": "Crash Course Kids",
+    "mins": 5,
+    "youtube": "BXFU86GNmrg",
+    "why": "To see how a fair test changes only one thing at a time, and keeps the others the same."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Testing and Trials: Crash Course Kids #44.2",
+    "channel": "Crash Course Kids",
+    "mins": 5,
+    "youtube": "8Uznr8uiVh0",
+    "why": "To see why a test is tried more than once, so that one odd try does not fool you."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Introduction to line plots",
+    "channel": "Khan Academy",
+    "mins": 4,
+    "youtube": "AtiOjlyOQf4",
+    "why": "To see how each measurement is marked as a dot above a number line, so every result stays visible."
+   }
+  }
+ ]
+}

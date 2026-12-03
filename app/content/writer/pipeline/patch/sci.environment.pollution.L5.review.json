@@ -1,0 +1,32 @@
+{
+ "unit": "sci.environment.pollution.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.p",
+   "value": "A sound faded at 12 steps bare and 3 steps under a pillow. How many times as far did it go bare?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.p",
+   "value": "A PM10 particle is 10 micrometres across and a PM2.5 particle is 2.5. How many PM2.5 fit across one PM10?"
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit with your child by an open window or door. Say: 'Close your eyes. For one minute, we will only listen. Find the nearest sound first. Then the next nearest. Then the farthest sound you can catch.' Sit quietly for a full minute. Then ask: 'Which sounds were made by people or machines? Which by other beings or the wind? Which sound of ours might reach someone else right now?' To end, take three slow breaths together."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The same alarm at the same volume usually gives different hearing distances under each cover. The covers were no cover, a steel dabba, a cardboard box, a towel and a pillow. Only what lies between the sound and the listener has changed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "In Kasaragod district of Kerala, helicopters sprayed a pesticide, endosulfan, over cashew plantations. This went on for more than twenty years, until about 2000. Many people in the villages below had serious health problems."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

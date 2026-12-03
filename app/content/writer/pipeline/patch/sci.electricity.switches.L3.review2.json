@@ -1,0 +1,59 @@
+{
+ "unit": "sci.electricity.switches.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A socket gives roughly 230 volts. Two AA cells in a row give 3. The socket pushes about ____ times harder."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit with your child. Say: 'Breathe in slowly. Breathe out slowly. At the end of the out-breath there is a small pause before the next breath begins. Do not hold it or stretch it. Just notice it. It is a tiny gap, like the gap in your switch. Notice it for ten breaths.' Then say: 'Now think of the light in this room. Name five things that must be there for it to shine.' Listen to the five, and add nothing."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Sit still and breathe slowly. After each out-breath there is a tiny pause. Notice it for ten breaths, without holding it. Then look at a light in the room. Name five things it needs to shine."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A relay has a strip that must move, so it is slow and it wears out. In 1947, at Bell Laboratories in the United States, John Bardeen, Walter Brattain and William Shockley made a new kind of switch. It was a solid crystal with nothing in it that moves. It was named the transistor. Silicon is a semiconductor, which means it carries current only under certain conditions. A small signal changes those conditions. Transistors can be made unbelievably small. The main chip in a recent phone holds hundreds to well over a thousand crore of them. Each can switch on and off hundreds of crore times in a second."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In 1800 Alessandro Volta in Italy built the first battery, a stack of metal discs that gave a steady current. People who used it needed a way to start and stop the current, and the first switches were simple. A metal arm was lowered by hand onto a contact, or a wire was dipped in a cup of mercury. In the 1840s telegraph clerks tapped messages with a springy key, which is a push switch. When electric lighting spread in the 1880s, people moved their switches slowly and gently. That seemed the careful thing to do, since a gentle touch is kind to most machines. But a slowly opened switch let a hot spark hang between the contacts. The spark burnt the metal, and some switches caught fire. In 1884 John Henry Holmes, an engineer in Newcastle in England, built a new switch. A spring flicked its contacts apart however slowly the handle moved. Wall switches still work this way. In the 1930s Akira Nakashima in Japan and then Claude Shannon in the United States showed that circuits of switches can carry out logic. This led to computers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.concept",
+   "value": "Electric shock: keep back, call 112 and get a grown-up"
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Atom",
+    "meaning": "A piece of matter far too small to see. Everything solid, liquid and gas is made of atoms, joined together in many ways.",
+    "example": "A copper wire is a very long line of copper atoms, with electrons drifting among them when current flows.",
+    "art": "A tiny dot with a ring around it, drawn inside a magnifying circle on a copper wire."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Molecule",
+    "meaning": "A group of atoms joined together. Some molecules are tiny, and some, like DNA, are very long.",
+    "example": "A molecule of water is made of three atoms joined together.",
+    "art": "Three small circles joined in a V shape."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

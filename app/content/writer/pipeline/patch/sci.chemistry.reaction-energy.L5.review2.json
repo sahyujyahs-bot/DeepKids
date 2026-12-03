@@ -1,0 +1,103 @@
+{
+ "unit": "sci.chemistry.reaction-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A reaction cannot be described without its surroundings, because the heat has to come from them or go to them. Whether a reaction goes at all depends on the temperature of what is around it, as ice shows. The same is true of you: your heat is borrowed from leaves and returned to the air. That is a measured fact about energy, and it points further. Some traditions, such as the Upanishads, go one step further. They say that consciousness is the ground from which all of this arises, and that the leaf, the flame and the hand are that one ground exchanging with itself. Science has not shown this, and many scientists do not take that step. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "We say 'petrol is full of energy' and 'rice gives you energy'. Seal petrol in a tin with no air and it gives nothing, for ever. The heat of burning comes from the new bonds made when fuel atoms join with oxygen atoms. Together they give out far more energy than breaking the old bonds cost. Oxygen matters as much as the fuel. The two atoms of an oxygen pair are held by a bond that is easy to break, compared with all the bonds that each oxygen atom makes with carbon or hydrogen afterwards. So half of every fire is the air. The same is true of food. A spoon of sugar gives your cells most of its energy only because you also breathe in oxygen every few seconds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Take hydrogen burning in oxygen to make water. Think of 4 grams of hydrogen and 32 grams of oxygen. First, old bonds must break. Breaking all the hydrogen pairs and all the oxygen pairs takes about 1,370 kilojoules. Then the atoms join as water, with each oxygen atom holding two hydrogen atoms. Making all those new bonds gives out about 1,850 kilojoules. So 1,370 went in and 1,850 came out. The difference, about 480 kilojoules, leaves as heat. This is for water made as steam. Water made as liquid gives out a little more, because steam turning into liquid gives out heat too. That is enough to bring more than a litre of tap water to the boil. Three bonds were broken and four were made, and the four new ones give back more than the three old ones cost. The heat is the difference."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "Fresh chuna, which is quicklime, gets very hot when water is poured on it. Whitewash workers know this well. It can burn skin and eyes, so this is one to read about and never to try."
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.p",
+   "value": "A gas burner is turned on and gas mixes with the air above it, but nothing burns until the igniter clicks. Why does the gas not burn by itself?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "Hydrogen burns with oxygen to make water and gives out heat. What do the bonds tell us?",
+    "opts": [
+     "Breaking the old bonds gives out the heat",
+     "The new bonds in water give out more energy in total than breaking the old bonds cost",
+     "The old and new bonds are the same, so no energy moves"
+    ],
+    "a": 1,
+    "why": "The heat is the extra energy left over after paying for the old bonds. Three bonds break and four new ones form, and the four give back more than the three cost. If you chose the first, remember that breaking a bond always costs energy.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.opts.0",
+   "value": "Petrol and oxygen together make new bonds that give out more"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.why",
+   "value": "Sealed in a tin with no air, petrol gives out nothing. The heat comes from making strong new bonds, and the oxygen atoms take part in those new bonds."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2",
+   "value": {
+    "t": "truefalse",
+    "p": "A cell splits ATP, and people say the energy comes from the breaking of ATP's last bond. Is this the whole truth?",
+    "a": false,
+    "why": "False. Breaking any bond costs energy. The energy comes from the whole reaction of ATP with water, because the products are more settled than the starting substances.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "spotted.0.text",
+   "value": "Next time a grown-up lights the gas stove, listen for the click before the flame. Notice that gas and air are side by side at the burner for a moment before the spark, and nothing burns until the click."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Build the slope. Prop one end of the book about 5 centimetres high. Lay the pencil across the book halfway down and tape it down at both ends so that it cannot roll. Rest the marble against the pencil on the upper side. Do not push. Watch whether the marble rolls."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Flick the marble gently with a finger so that it just passes over the pencil. Notice the push, and then repeat with the thick marker, taped down in the same way, in place of the pencil. Do each hump three times. Say each time if the push was small, medium or large."
+  },
+  {
+   "op": "insert",
+   "list": "activities.1.materials",
+   "after": "end",
+   "item": {
+    "item": "4 small pieces of sticky tape to hold the pencil and marker still",
+    "qty": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.1.setup.1.caption",
+   "value": "2. Tape the pencil across the book halfway down and rest the marble just above it."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Now try the creative fix. A grown-up puts 200 millilitres of water in the bowl and stirs in 3 level teaspoons of citric acid. Stand the bath tumbler in the bowl, so that the fizz stays well below the rim of the tumbler. Add 4 level teaspoons of baking soda a little at a time. Keep the face back from the fizz. Do this within a few minutes of step 2. Then leave it."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

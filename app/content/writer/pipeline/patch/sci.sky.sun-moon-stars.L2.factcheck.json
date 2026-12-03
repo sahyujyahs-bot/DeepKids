@@ -1,0 +1,20 @@
+{
+ "unit": "sci.sky.sun-moon-stars.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.1.setup.0.art",
+   "value": "A pencil stuck in clay in the middle of a sheet of white paper, with a 20 centimetre string running from the pencil to the edge."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.setup.0.caption",
+   "value": "1. Stand the pencil in clay in the middle of the paper. Mark a point 20 centimetres away with the string."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set on a beach in Chennai. Thenmozhi and Farida are imagined. What is real: volunteers in Chennai have walked the beaches at night in the turtle season for many years to protect nests. Baby sea turtles crawl towards the brightest low part of the sky, which on a dark beach is the sea. Street lamps can lead them the wrong way. Helpers in many places use dim red torches because red light is thought to disturb turtles less. Some night-flying birds steer by stars, and dung beetles walk straight by the glow of the Milky Way. How grown turtles find their home beach again is not fully known."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "unit": "sci.sky.sun-moon-stars.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Sky watching is among the oldest sciences, and it belongs to every people. In India, Aryabhata wrote in 499 CE that the Moon shines with the Sun's light. In about 1400 CE, Madhava and other scholars in Kerala found very exact sums for the paths of the Sun and Moon. From the late 1720s to 1734, King Sawai Jai Singh had huge stone instruments built at Jaipur, called the Jantar Mantar. Its great sundial is about 27 metres tall. Babylonians, Chinese, Maya, Greeks and Arabs kept careful records too. Each learned from others. The work goes on today."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "India's spacecraft Aditya-L1 was launched in 2023 to watch the Sun from far out in space. Nigar Shaji was its project director."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.0.explanation",
+   "value": "Aryabhata wrote that the Earth turns, and that the stars only seem to move, as the river bank seems to move to someone in a boat. Many later astronomers in India and elsewhere did not agree."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.claim",
+   "value": "Aryabhata's planet sums hint at a Sun-centred plan underneath, long before Europe accepted one."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "Some of the numbers in Aryabhata's planet tables work out neatly if the planets are described from the Sun's point of view."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Madhava and the Kerala scholars about 1400 CE; Varahamihira about 1,500 years ago; al-Biruni in India 1017 to 1030 CE (not found in searches; standard dates).",
+    "Festival rules (Deepavali, Holi, Buddha Purnima, Guru Nanak Jayanti, Eid, Pongal, Makara Sankranti, Vishu, Tamil New Year, Bihu, Easter, Mid-Autumn Festival, Onam, Karthigai Deepam); extra month every two and a half to three years; Babylonian 19-year rule by about 500 BCE; Meton 432 BCE. Standard, not searched this round.",
+    "The Tamil saying about sowing in Aadi; the kamal (reported); Njattuvela confirmed in outline only; highest tides near full and new Moon.",
+    "'Shukra' and 'Velli' for Venus; 'maasa' and 'maadham' from an old word for the Moon; rabbit in Korea (China, Japan and India confirmed).",
+    "Emlen in the 1960s on buntings; Cajochen 2013 and Casiraghi 2021 on sleep and the full Moon; Falchi 2016 and Dacke 2013 (named in the sources list).",
+    "Katha, Mundaka and Shvetashvatara Upanishads sharing the teaching on the light by which the Sun shines; the Quran on new Moons; the Emu in the Sky of the Kamilaroi. Named generally.",
+    "Turtle story: red torches and 'turtles returning after fifteen years or more' are worded as 'people say' or 'thought to'; 'thumb-length' hatchlings (about 4 cm per NOAA) not checked for Chennai.",
+    "Milky Way with perhaps 100 billion to 400 billion stars; few dark plains on the Moon's far side; Moon up for part of the day on most days; Venus before sunset. Standard."
+   ]
+  }
+ ]
+}

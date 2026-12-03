@@ -1,0 +1,702 @@
+{
+ "id": "sci.ecology.levels-of-life.L4",
+ "title": "From one living being to the whole biosphere: five levels of life, and where their edges are",
+ "level": 4,
+ "summary": {
+  "text": "One crow sits on a wire. Is the crow one living being, one of the town's crows, a neighbour of the mynas and the neem tree, a part of the town's air and water, or a part of all life on Earth? The crow is all five at once. In this lesson you learn the five levels that ecologists use: organism, population, community, ecosystem and biosphere. You find out who thought of each, where each one's edges are hard to find, and you test whether a small world on a windowsill keeps its water to itself.",
+  "art": "A crow on a wire in the centre of five rings, each ring wider than the last: the crow alone, a flock, a tree full of different animals, a town with river and clouds, and the round Earth."
+ },
+ "intro": {
+  "hook": "Write your full address on a slip of paper. Do not stop at your town. Add your district, your state, India, and keep going as far as you can. How many lines did you need before you ran out of bigger places?",
+  "text": "An address puts you inside a street, inside a town, inside a state, inside a country. Each line is bigger than the one before and contains it. Ecologists, the scientists who study how living beings live together, do something like this for every living being. Their address has five lines. It works for a crow, a banyan, a crab and you. But some of the lines turn out to be much harder to draw than a state border, and that is where this lesson gets interesting.",
+  "art": "A postcard with a long handwritten address running down it, the last lines reading 'India, Asia, Earth'."
+ },
+ "outcomes": [
+  "I can name the five levels of life in order: organism, population, community, ecosystem, biosphere.",
+  "I can say what each level adds to the one before it, with an Indian example.",
+  "I can explain why it is sometimes hard to say what counts as one organism.",
+  "I can tell the difference between a community and an ecosystem.",
+  "I can explain why an ecosystem has no wall, using what I saw in my own test.",
+  "I can describe how far the biosphere reaches, upwards, downwards and into places with no sunlight.",
+  "I can give two views on whether a river or a forest should be treated as a someone.",
+  "I can explain why the list of levels is a tool that people made, and why some scientists question it."
+ ],
+ "explanations": [
+  {
+   "concept": "Five levels, each one inside the next",
+   "status": "defined",
+   "definition": "The levels of life are five sizes at which ecologists study living beings: organism, population, community, ecosystem and biosphere.",
+   "description": "Take one house crow in Chennai. Alone, the crow is an organism, which means one living being. With all the other house crows of the city, the crow is part of a population. With the mynas, the neem trees, the squirrels, the ants and the moulds of the city, the crow is part of a community. Add the air, the rain, the soil, the sunshine and the heat of the city, and you have an ecosystem. Add every ecosystem on Earth, and you have the biosphere. Each level contains the one before, as a district contains a town.",
+   "examples": [
+    "One chital, the chital herd of Bandipur, all the living beings of Bandipur, Bandipur forest with its soil and streams, the living Earth.",
+    "One coconut palm, the palms of one Kerala village, the village's plants, animals and microbes, the village with its backwater and monsoon, the living Earth."
+   ],
+   "perspectives": [],
+   "one_view": "This card only lays out the list that school books and ecologists share. Later cards question where the edges are and whether five is the right number.",
+   "art": "Five nested boxes like a set of stacking tumblers, labelled from the smallest, 'one crow', to the largest, 'all life on Earth'.",
+   "context": "This card gives the whole list of five levels at once, using one crow, before each level is looked at closely."
+  },
+  {
+   "concept": "An organism is one living being, and 'one' is not always easy to count",
+   "status": "debated",
+   "definition": "An organism is a single living being who feeds, grows and responds as a whole. Science has no final definition of life, and no final rule for what counts as one organism.",
+   "description": "One crow is plainly one. Now look at Thimmamma Marrimanu, a banyan in Anantapur district of Andhra Pradesh. Their crown covers about 19,000 square metres, which is more than two football fields, held up by thousands of prop roots that look like separate trunks. The banyan is counted as one tree. In Utah, in the United States, a grove of about 47,000 aspen trunks grows from one shared root system, and scientists count that as one organism too. A coral is a colony of thousands of tiny animals joined by living tissue. Is a coral one, or many?",
+   "examples": [
+    "A lichen on a rock looks like one being. Each lichen is a fungus and an alga living as one body, and in 2016 Toby Spribille found a yeast, a third partner, in many of them.",
+    "Ginger and turmeric spread by underground stems. A whole patch may be one plant.",
+    "A honeybee cannot live alone for more than a few days. The hive feeds, breathes, keeps a steady heat and has young as a unit."
+   ],
+   "perspectives": [
+    {
+     "who": "Most school books",
+     "explanation": "One body with one skin is one organism. This works for crows, cats and people, and it is where the idea came from."
+    },
+    {
+     "who": "William Morton Wheeler, an American insect scientist, in 1911",
+     "explanation": "An ant colony behaves as one organism. The workers are like the colony's cells, and the queen is like the part that makes eggs. He called this a superorganism."
+    },
+    {
+     "who": "Botanists who study plants that spread by roots and runners",
+     "explanation": "They use two words. A 'genet' is everything grown from one seed, however many trunks. A 'ramet' is one trunk or shoot. Asking which is the real organism has no single answer."
+    }
+   ],
+   "art": "A huge banyan with many prop roots like pillars and a small person beneath, with a question mark over each pillar.",
+   "context": "This card looks at the first level, one organism, and shows cases where counting 'one' is hard."
+  },
+  {
+   "concept": "Some living beings move between being one and being many",
+   "status": "defined",
+   "definition": "A slime mould is a living being whose single cells live apart when food is plentiful and join into one moving body when food runs out.",
+   "description": "In forest soil lives a slime mould named Dictyostelium. For most of their life, each one is a single cell, creeping about alone and eating bacteria. Each is an organism. When the food runs out, the cells send out a chemical call. As many as a lakh of them stream together and form one slug about two millimetres long. The slug crawls towards light as a single body. Then the slug rises into a thin stalk with a ball of spores on top. About a fifth of the cells form the stalk and die, and the rest are carried off as spores.",
+   "examples": [
+    "The American biologist John Tyler Bonner filmed this in the 1940s, and went on studying slime moulds for about seventy years.",
+    "Your own body began as one cell and is now many lakh crore cells who cannot live apart."
+   ],
+   "perspectives": [
+    {
+     "who": "Biologists who study how bodies of many cells first arose",
+     "explanation": "The slime mould shows the step from one-celled life to many-celled bodies still happening today. The line between a crowd and a body can be crossed in a few hours."
+    },
+    {
+     "who": "Biologists who study cheating, such as Joan Strassmann and David Queller",
+     "explanation": "The slug is a crowd with conflicts. Some strains push others into the dying stalk and take the spore places. So the slug is less of a single being than a crow is."
+    }
+   ],
+   "art": "A sequence of four pictures: scattered single cells, cells streaming to a centre, a tiny slug, and a stalk with a round ball on top.",
+   "context": "This card shows a living being who lives as separate cells and also as one body, to test the line between the first two levels."
+  },
+  {
+   "concept": "You are one organism who carries a community",
+   "status": "defined",
+   "definition": "The microbiome is all the bacteria and other tiny living beings who live on and inside a larger living being.",
+   "description": "Count the cells in a human body, as Ron Sender, Shai Fuchs and Ron Milo did in 2016. An adult has about 30 lakh crore cells of their own. The same body carries about 38 lakh crore bacteria, mostly in the gut. Together the bacteria weigh only about 200 grams, because each one is so small. They belong to hundreds of species. They digest parts of food you cannot digest, make some vitamins, and train your body's defences. So at the first level you are one organism. Look closer, and you are also a place where populations live.",
+   "examples": [
+    "A termite cannot digest wood. Microbes living in the termite's gut do it.",
+    "A cow gets most of her food from what the microbes in her first stomach make out of grass.",
+    "A spoon of curd adds crores of living bacteria to the community in your gut."
+   ],
+   "perspectives": [
+    {
+     "who": "Lynn Margulis, an American biologist, in 1991",
+     "explanation": "A host and all their microbes should be thought of as one unit of life. She called it a holobiont."
+    },
+    {
+     "who": "Critics such as Nancy Moran and Daniel Sloan, in 2015",
+     "explanation": "Most gut bacteria are picked up fresh in each life and can live elsewhere. They have their own interests. Calling host and microbes one unit hides this."
+    }
+   ],
+   "art": "An outline of a child with the gut drawn as a busy little town full of differently shaped bacteria.",
+   "context": "This card shows that one organism can also be a home for whole populations of other living beings."
+  },
+  {
+   "concept": "A population: all of one species in one place",
+   "status": "defined",
+   "definition": "A population is all the living beings of one species who live in one place at one time.",
+   "description": "The second level gathers together everyone of one kind. A species is one kind of living being, though scientists have no single agreed rule for where one species ends. All the Asiatic lions of the Gir region in Gujarat are a population. They were counted as 674 in 2020 and 891 in 2025. A population has features that no single lion has. It has a number. It has a birth rate and a death rate. It has a mix of ages. It can grow or shrink while every lion in it simply lives a lion's life.",
+   "examples": [
+    "The tulsi plants of one street, the house sparrows of one village, the mosquitoes of one pond.",
+    "The Nilgiri tahr live in several separate hill ranges of the Western Ghats, so they form several populations.",
+    "A zoologist who asks 'how does this lion hunt?' studies an organism. One who asks 'why are there 891?' studies a population."
+   ],
+   "perspectives": [],
+   "one_view": "This is the working definition ecologists share. Where to draw the edge of 'one place' is chosen and stated in each study.",
+   "art": "A map of the Gir region dotted with lion symbols, with a counter in the corner reading 891.",
+   "context": "This card explains the second level, the population, and what it has that one animal does not."
+  },
+  {
+   "concept": "A community: all the populations living together",
+   "status": "defined",
+   "definition": "A community is all the populations of different species who live in the same place and affect one another.",
+   "description": "The third level gathers every kind. In 1877 the German zoologist Karl Möbius was asked why some oyster beds in the North Sea gave fewer oysters. He found he could not answer by studying oysters alone. Each bed also held mussels, crabs, worms, starfish, seaweeds and far more. They ate each other, sheltered each other and competed for room. He gave this living whole a name, which in English is 'community'. One fig tree shows the same thing. A banyan in fruit feeds barbets, mynas, koels, bats, squirrels and monkeys, and houses ants, tiny fig wasps, moulds and bacteria.",
+   "examples": [
+    "A rock pool on the Goa coast: barnacles, limpets, small fish, seaweeds, crabs, and the bacteria on every surface.",
+    "A handful of garden soil holds a community of thousands of species, nearly all too small to see."
+   ],
+   "perspectives": [],
+   "one_view": "That species live together and affect each other is plain to see. Whether a community is a real unit with edges is argued, and the next card gives both sides.",
+   "art": "A fruiting banyan with a barbet, a bat, a squirrel, a monkey and a line of ants each labelled, and a magnified circle showing a tiny wasp inside a fig.",
+   "context": "This card explains the third level, the community, and how the idea began with oyster beds."
+  },
+  {
+   "concept": "Is a community a real unit, or a crowd that happens to share a place?",
+   "status": "debated",
+   "definition": "Ecologists have disagreed for a century about whether the species of a community belong together as a unit or simply overlap.",
+   "description": "Walk up a hill in the Western Ghats. Low down you find one set of trees. Higher up there is another set, and on top there is grassland with small patches of forest called sholas. Do these sets have edges, like countries? Or does each species thin out at their own height, so that the sets blur into each other? Two American botanists gave opposite answers, and the argument shaped ecology.",
+   "examples": [
+    "A sharp edge: the line between a shola forest and the grassland beside it is often only a few steps wide.",
+    "A blur: walking from wet Kerala to dry Tamil Nadu across a pass, the trees change little by little over many kilometres."
+   ],
+   "perspectives": [
+    {
+     "who": "Frederic Clements, in 1916",
+     "explanation": "A plant community is like one great organism. It is born, grows, matures and has parts that belong together."
+    },
+    {
+     "who": "Henry Gleason, in 1926",
+     "explanation": "Each species spreads wherever the conditions suit them. A community is whatever happens to overlap in one spot. His paper was ignored for about twenty years, and he left ecology for a time."
+    },
+    {
+     "who": "Robert Whittaker, in the 1950s",
+     "explanation": "He measured trees all the way up mountain slopes in the United States. Mostly, each species rose and faded at a different height, as Gleason said. But some species do depend closely on others, so a few sharp groupings are real."
+    }
+   ],
+   "art": "A hillside drawn twice: once with trees in three neat bands with lines between, and once with tree kinds overlapping and fading into one another.",
+   "context": "This card gives the long argument about whether a community is a true unit or a loose overlap of species."
+  },
+  {
+   "concept": "An ecosystem: the community together with its non-living surroundings",
+   "status": "defined",
+   "definition": "An ecosystem is a community of living beings together with the non-living things around them, such as water, air, soil, light and heat, all acting on each other.",
+   "description": "The fourth level adds what is not alive. A fish cannot be understood without water, or a tree without soil and light. In the early 1930s the English botanist Arthur Tansley wanted one word for living beings and their surroundings taken as a single working whole. He asked a younger colleague, Roy Clapham, to think of one. Clapham suggested 'ecosystem', and Tansley put it in print in 1935. An ecosystem can be any size. A puddle is one. So are a village tank, the Sundarbans and the Thar desert.",
+   "examples": [
+    "A village tank, called an eri in Tamil Nadu: lotus, fish, frogs, kingfishers and algae, with the water, the mud, the sunlight and the bund that people built.",
+    "A cup of rainwater held in a hollow of a tree, with mosquito larvae, bacteria and rotting leaves, is a complete small ecosystem.",
+    "The difference from a community: the community is who lives there. The ecosystem is who lives there and what they live in."
+   ],
+   "perspectives": [],
+   "one_view": "The definition is Tansley's and is used by all ecologists. He himself said the edges are a matter of choice, and the next card takes that up.",
+   "art": "A village tank in cross-section showing fish, lotus roots in mud, a kingfisher above, sunlight arrows coming in and water vapour going up.",
+   "context": "This card explains the fourth level, the ecosystem, and who gave it its name."
+  },
+  {
+   "concept": "Ecosystems sit inside ecosystems, and none has a wall",
+   "status": "defined",
+   "definition": "An ecosystem is open. Water, air, energy and living beings cross its edges all the time.",
+   "description": "A tree hollow is inside a forest, the forest is inside a river valley, and the valley is inside the Western Ghats. Each is an ecosystem, and where one stops is decided by the person studying it. Tansley wrote that we separate ecosystems in our minds in order to study them. Nothing in nature seals them off. Every year, wind carries dust from the Sahara desert in Africa across the Atlantic Ocean. About 22,000 tonnes of phosphorus, a mineral that plants need, lands on the Amazon rainforest in that dust. That is about as much as the rain washes out of the forest each year. A desert feeds a forest an ocean away.",
+   "examples": [
+    "Amur falcons breed in Siberia and northern China, rest in Nagaland by the lakh each October, and fly on over India and the Arabian Sea to southern Africa.",
+    "The monsoon lifts water from the Indian Ocean and drops it on a ragi field in Karnataka.",
+    "A river carries soil from Himalayan slopes to the mangroves of the Sundarbans."
+   ],
+   "perspectives": [
+    {
+     "who": "Ecologists who study one lake or one forest",
+     "explanation": "Drawing an edge is useful. Inside it they can measure what comes in, what goes out and what goes round."
+    },
+    {
+     "who": "Fishing, herding and forest peoples, such as the Irular fishers of Pichavaram",
+     "explanation": "A place is known by what flows through it: the tides, the seasons, the fish that come and go. A place and its flows are not two things."
+    }
+   ],
+   "art": "A globe with a brown plume of dust crossing from the Sahara to the Amazon, and a dotted line of small falcons from Siberia over India to Africa.",
+   "context": "This card shows that ecosystems are nested and open, with things always crossing their edges."
+  },
+  {
+   "concept": "Tinai: five landscapes in Tamil poetry, about 2,000 years ago",
+   "status": "defined",
+   "definition": "Tinai is the old Tamil way of dividing the land into five kinds of landscape, each with its own plants, animals, waters, seasons and ways of living.",
+   "description": "Long before the word 'ecosystem', Tamil poets of the Sangam age sorted the land into five tinai. Kurinji is the mountains. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neythal is the seashore. Paalai is the dry wasteland. Each is named after a flower that grows there. The old grammar book called the Tolkappiyam lists what belongs to each one: the trees, the birds, the animals, the water sources, the food, the work people do, the season and the time of day. A poet who named a bird had told the listener the whole landscape.",
+   "examples": [
+    "Kurinji is named after the kurinji flower of the high hills, which blooms once in twelve years.",
+    "Neythal has the shark, the sea crow, the screwpine, salt pans and fishing people.",
+    "Marutham has the buffalo, the heron, the lotus, the river, the paddy field and farming people."
+   ],
+   "perspectives": [
+    {
+     "who": "The Sangam poets and the Tolkappiyam",
+     "explanation": "People, their work and even their feelings belong to the landscape, along with its plants and animals. Each tinai has its own mood in a poem."
+    },
+    {
+     "who": "Modern ecologists",
+     "explanation": "An ecosystem is described by what can be measured: species, water, minerals, energy. For a long time ecologists studied places as if people stood outside them. Many now say that was a mistake."
+    }
+   ],
+   "art": "Five small landscape panels side by side (mountain, forest pasture, river farmland, seashore, dry land), each with its flower drawn in the corner.",
+   "context": "This card gives an Indian classification of landscapes that is far older than the word 'ecosystem'."
+  },
+  {
+   "concept": "A city is an ecosystem too",
+   "status": "defined",
+   "definition": "An urban ecosystem is a town or city studied as an ecosystem, with people as one of its species.",
+   "description": "It is easy to think ecosystems are far away, in forests and seas. The ecologist Harini Nagendra has spent years studying Bengaluru as one. The old city was built around hundreds of tanks, joined in chains so that one overflowed into the next. The tanks held rain, fed wells, cooled the air, and gave homes to fish, birds and water plants. As tanks were filled in and built over, floods and summer heat both grew worse. Where neighbours joined to bring a lake back, as at Kaikondrahalli lake, the birds, fish and groundwater returned within a few years.",
+   "examples": [
+    "A city's crows, rats, dogs, pigeons, peepal trees and people form a community that is found in almost no forest.",
+    "A street with large trees can be several degrees cooler on a hot afternoon than a street with none."
+   ],
+   "perspectives": [],
+   "one_view": "That cities work as ecosystems is well measured. The card reports one scientist's studies of one Indian city.",
+   "art": "A city lake with apartment blocks behind, a cormorant drying their wings on a post, and people walking on the bund.",
+   "context": "This card shows that the place where most children live is an ecosystem too."
+  },
+  {
+   "concept": "The biosphere: every place on Earth where life is found",
+   "status": "defined",
+   "definition": "The biosphere is the part of the Earth where living beings are found, together with all those living beings.",
+   "description": "The fifth level has only one member. In 1875 the Austrian geologist Eduard Suess needed a word for the zone of the Earth's surface where life dwells. He called it the biosphere, and used the word only once. In 1926 the Russian scientist Vladimir Vernadsky gave it its full meaning. He argued that living beings are not passengers on the planet. Taken together, they are a force that reshapes its rocks, air and water, as strong as volcanoes or rivers. The biosphere includes the air where birds fly, all the oceans, the soil, and rock far below ground.",
+   "examples": [
+    "Limestone hills are built from the shells of sea animals who lived long ago.",
+    "Scientists also name the non-living layers: the atmosphere (air), the hydrosphere (water) and the lithosphere (rock). The biosphere runs through all three."
+   ],
+   "perspectives": [],
+   "one_view": "The word and its history are settled. Whether the biosphere regulates itself is a separate debate and is not taken up here.",
+   "art": "The Earth with a thin glowing green layer wrapped round it, drawn thicker than true so it can be seen.",
+   "context": "This card explains the fifth and largest level, the biosphere, and where the word came from."
+  },
+  {
+   "concept": "The biosphere reaches into places with no sunlight at all",
+   "status": "defined",
+   "definition": "Chemosynthesis is the making of food using the energy in chemicals, with no light needed. Some bacteria can do it.",
+   "description": "How far does life reach? In 1973 a vulture struck an aeroplane about 11,300 metres above West Africa. Small shrimp-like animals live at the bottom of the deepest ocean trench, nearly 11 kilometres down. Microbes live in tiny cracks in rock several kilometres below the ground. In 1977 the little submarine Alvin dived 2.5 kilometres down near the Galápagos Islands to look at hot springs on the sea floor. Everyone on the team was a geologist. They expected bare rock. They found tube worms two metres long, clams and crabs, in total darkness. A student named Colleen Cavanaugh worked out how in 1981. Bacteria inside the worms make food from chemicals in the hot water.",
+   "examples": [
+    "Bar-headed geese have been tracked crossing the Himalayas at about 7,000 metres on their way to and from India.",
+    "By one estimate, the microbes living deep in rock and under the sea floor make up roughly a seventh of the weight of all life.",
+    "Top to bottom, the biosphere is about 20 kilometres thick. The Earth is about 12,700 kilometres across."
+   ],
+   "perspectives": [],
+   "one_view": "These are finds made by named teams. How deep life goes in rock is still being explored, and the card gives only what has been found.",
+   "art": "A cross-section from high sky to deep rock: a vulture near the top, geese over mountains, a sea-floor vent with tall tube worms in the dark, and dots of microbes in cracked rock far below.",
+   "context": "This card shows how far the biosphere reaches, and how life was found living without sunlight."
+  },
+  {
+   "concept": "Who makes up the biosphere, by weight",
+   "status": "defined",
+   "definition": "Biomass is the weight of living beings. Scientists compare groups by the weight of carbon in their bodies.",
+   "description": "In 2018 Yinon Bar-On, Rob Phillips and Ron Milo added up the best estimates for every group of living beings. Of all the weight of life on Earth, plants are about 82 parts in 100. Bacteria are about 13. All animals together are less than half of 1 part. All eight hundred crore humans are about one part in ten thousand. Yet look only at mammals, the animals with hair who feed their young on milk. Of the weight of all mammals alive, about 60 parts in 100 are farm animals such as cattle and pigs, about 36 are humans, and about 4 are every wild mammal, from mice to whales.",
+   "examples": [
+    "Of the weight of all birds on Earth, about 70 parts in 100 are farm chickens and other poultry.",
+    "The fungi of the world weigh about six times as much as all the animals."
+   ],
+   "perspectives": [],
+   "one_view": "These are one team's estimates, with wide uncertainty for bacteria. No rival count gives a very different picture.",
+   "art": "A large bar chart made of pictures: a huge block of trees, a medium block of bacteria, a small block of fungi and a tiny sliver of animals, with a magnifier on the sliver showing cows, people and one small deer.",
+   "context": "This card shows which living beings make up most of the biosphere, and what share humans and their animals have."
+  },
+  {
+   "concept": "Is an ecosystem a someone? Rivers as persons in law",
+   "status": "debated",
+   "definition": "Some countries and courts have given a river or a forest the rights of a person in law. People disagree about whether this is right and whether it works.",
+   "description": "The levels are a scientist's list. Many peoples have long treated a river, a mountain or a forest as a living someone. Some laws now do the same. In 2008 Ecuador wrote the rights of nature into its constitution. In March 2017 New Zealand's parliament made the Whanganui River a person in law, after the Māori people of the river had asked for this for about 140 years. That same month the High Court of Uttarakhand declared the Ganga and the Yamuna to be legal persons. India's Supreme Court put that order on hold a few months later.",
+   "examples": [
+    "A Māori saying of the Whanganui people is 'I am the river, and the river is me'.",
+    "Sacred groves, called kaavu in Kerala and devarakadu in Karnataka, have been protected as the home of a deity for centuries, and often hold trees found nowhere else nearby."
+   ],
+   "perspectives": [
+    {
+     "who": "The Whanganui iwi, the Māori people of the river",
+     "explanation": "The river is an ancestor and a living whole, from the mountains to the sea. The law has only caught up with what was always so."
+    },
+    {
+     "who": "Christopher Stone, an American law professor, in 1972",
+     "explanation": "Companies and ships are already persons in law. Giving a river that standing lets someone speak for it in court when it is harmed."
+    },
+    {
+     "who": "The Uttarakhand state government, in its appeal",
+     "explanation": "If a river is a person, who answers when the river floods and people die? And a river that crosses several states cannot be looked after by one state's officers."
+    },
+    {
+     "who": "Many scientists",
+     "explanation": "An ecosystem has no edge, as an earlier card showed. A person in law needs a clear body. Protection is better written as rules about what people may do."
+    }
+   ],
+   "art": "A wide river winding from mountains to sea, with a small court building on one bank and a carved Māori post on the other.",
+   "context": "This card asks whether a level above the organism can be treated as a someone, and gives four views."
+  },
+  {
+   "concept": "People tried to build a second biosphere, and learned how hard it is",
+   "status": "defined",
+   "definition": "A closed ecosystem is one that is sealed so that no air, water or food goes in or out. Only light and heat cross its walls.",
+   "description": "In 1991 eight people, four women and four men, were sealed inside a huge glass building in the Arizona desert, named Biosphere 2. Biosphere 1 is the Earth. Inside were a small rainforest, a sea with a coral reef, a desert, a farm and about 3,000 species. The plan was to live for two years on what the building recycled. Within sixteen months the oxygen in the air had fallen from 21 parts in 100 to about 14, like the air on a high mountain. Microbes in the rich soil were using it up. Oxygen had to be pumped in. All the pollinating insects died. Ants and cockroaches multiplied.",
+   "examples": [
+    "In 1960 an Englishman, David Latimer, planted a spiderwort in a large glass bottle. He is reported to have last watered the bottle in 1972 and then sealed it, and the plant has gone on growing.",
+    "The International Space Station recycles most of its water, but food is still sent up from Earth.",
+    "In 2017 and 2018, student volunteers in Beijing lived for 370 days in a sealed cabin called Lunar Palace 1, growing most of their own food."
+   ],
+   "perspectives": [
+    {
+     "who": "Critics at the time",
+     "explanation": "Biosphere 2 was showmanship, and pumping in oxygen meant it had failed."
+    },
+    {
+     "who": "Scientists who later studied its records, and crew members such as Jane Poynter",
+     "explanation": "The surprises were the result. Nobody had predicted the oxygen loss. It showed how much the real biosphere does that we have not yet understood."
+    }
+   ],
+   "art": "A large glass building in a desert with trees visible inside, eight small figures at the door, and a gauge on the wall with its needle falling.",
+   "context": "This card tells how people tried to engineer a sealed ecosystem, and what went wrong."
+  },
+  {
+   "concept": "The list of levels is a tool that people made",
+   "status": "debated",
+   "definition": "The levels of life are a way of sorting that helps scientists ask questions. Scientists disagree about how many levels there are and how real they are.",
+   "description": "Open three science books and you may find three lists. Some add levels below the organism: cell, tissue, organ. Some add 'biome' or 'landscape' between ecosystem and biosphere. A biome is a large type of ecosystem, such as tropical rainforest or hot desert. The five in this lesson are the commonest. This tells you something. Nature did not hand us the list. People made it, because each level suits a different kind of question. Whether the levels are also real divisions in nature is argued.",
+   "examples": [
+    "'Why did this frog die?' is a question about an organism. 'Why are frogs vanishing from this hill?' is about a population. 'What happens to the insects when the frogs go?' is about a community.",
+    "A lichen does not fit: one body, yet a community of at least two species."
+   ],
+   "perspectives": [
+    {
+     "who": "Eugene Odum, whose 1953 textbook taught the levels to generations of students",
+     "explanation": "The levels are real steps. At each one, new features appear that the level below does not have."
+    },
+    {
+     "who": "Timothy Allen and Thomas Starr, in 1982",
+     "explanation": "Levels depend on the observer. What you see depends on the size of your measuring frame and how long you watch."
+    },
+    {
+     "who": "Angela Potochnik and Brian McGill, in 2012",
+     "explanation": "The neat ladder misleads. A whale and a bacterium are both organisms, yet a whale is home to whole ecosystems of bacteria. Nature is not stacked as tidily as the diagram."
+    }
+   ],
+   "art": "Three open textbooks side by side, each showing a ladder of levels with a different number of rungs.",
+   "context": "This card points out that the list of levels was made by people, and gives the argument about how real it is."
+  },
+  {
+   "concept": "We know of only one biosphere",
+   "status": "idea",
+   "definition": "No life has yet been found anywhere except on Earth, so every idea about biospheres rests on a single example.",
+   "description": "For organisms, populations, communities and ecosystems, scientists can compare many. For the biosphere they have exactly one. This makes some questions very hard. Is a biosphere common on planets, or a rare accident? Must life be built on water and carbon? Nobody can say from one case. So astronomers study the air of far planets for gases that living beings might make. In 2025 a team led by Nikku Madhusudhan, an astrophysicist born in India, reported signs of such a gas on a planet called K2-18b, about 124 light-years away. Other teams studied the same measurements and did not find the signal convincing.",
+   "examples": [
+    "Spacecraft are looking for signs of past life on Mars and studying the hidden oceans of Europa and Enceladus, which are moons of Jupiter and Saturn.",
+    "A light-year is the distance light travels in a year, about 9.5 lakh crore kilometres."
+   ],
+   "perspectives": [
+    {
+     "who": "Nikku Madhusudhan and his team at Cambridge",
+     "explanation": "The planet's light shows hints of a gas that, on Earth, is made only by living beings such as sea algae. More observing time can test it."
+    },
+    {
+     "who": "Other astronomers who re-examined the measurements",
+     "explanation": "The hint is too weak to count, the gas could be another one, and such gases might form without life."
+    }
+   ],
+   "art": "A small blue-green Earth alone on a dark page, with a telescope pointed at a faint distant planet marked with a question mark.",
+   "context": "This card points out that we have only one biosphere to study, and how people are searching for a second."
+  },
+  {
+   "concept": "Old pictures of worlds within worlds",
+   "status": "idea",
+   "definition": "Many traditions have described the world as nested wholes in which each part holds or reflects the rest.",
+   "description": "The idea that a small thing sits inside a larger whole, and depends on it, is much older than ecology. Each tradition drew the picture in its own way. Read them beside the scientist's five levels. Notice what each one includes that the others leave out.",
+   "examples": [
+    "A ripple in a pond has its own shape, yet it is made of the pond's water."
+   ],
+   "perspectives": [
+    {
+     "who": "The Avatamsaka Sutra, a Buddhist text loved by the Huayan school of China from about the 7th century CE",
+     "explanation": "It gives the picture of Indra's net. The net stretches without end, with a jewel at every knot, and every jewel reflects all the others."
+    },
+    {
+     "who": "The Maha Upanishad",
+     "explanation": "It holds the well-known line that, for those of generous heart, the whole world is one family."
+    },
+    {
+     "who": "Aldo Leopold, an American forester, in 1949",
+     "explanation": "He asked people to widen the idea of community to take in soils, waters, plants and animals, and to see themselves as plain members of it and not its rulers."
+    },
+    {
+     "who": "Scientists who work by reduction",
+     "explanation": "The reliable way to understand a whole is to take it apart and study the pieces. Pictures of nets and families are moving, but they do not tell you what to measure."
+    }
+   ],
+   "art": "A net stretching into the distance with a shining jewel at each knot, each jewel showing tiny reflections of the others.",
+   "context": "This card sets older pictures of nested wholes beside the scientist's five levels."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Many trees in a forest are joined underground by threads of fungus.",
+   "evidence": "Fungi called mycorrhizal fungi grow into or around the roots of most land plants and trade minerals for sugar. One fungus can link the roots of several trees. This has been shown by tracing labelled carbon and by reading DNA from soil. How much food passes between trees through these threads is still argued."
+  },
+  {
+   "text": "The largest known single organism is a fungus.",
+   "evidence": "In the Malheur National Forest in Oregon, in the United States, one honey fungus spreads through the soil of about 9 square kilometres. DNA tests in the early 2000s showed that samples from across the area belong to one fungus, thought to be at least 2,000 years old."
+  },
+  {
+   "text": "The Earth gains and loses a little matter every day.",
+   "evidence": "About 5,000 tonnes of dust from space fall to Earth each year, by a 2021 estimate from dust collected in Antarctic snow. About 90,000 tonnes of the lightest gas, hydrogen, leak away from the top of the air each year. Against the weight of the Earth these amounts are tiny, so the biosphere is very nearly closed for matter. It is wide open for energy: sunlight comes in and heat goes out."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A plant community is one great organism.",
+   "who": "Frederic Clements, in 1916",
+   "for": "A forest regrows after a fire in a regular order, a little as a wound heals. Some species cannot live without others.",
+   "against": "Whittaker's measurements showed most species spread along a slope independently. A community has no skin, no young of its own, and no single set of genes.",
+   "status": "minority",
+   "context": "An old idea that most ecologists set aside, though it keeps returning in new forms because the regular regrowth of forests is real."
+  },
+  {
+   "claim": "Mangrove forests saved villages from the 2004 tsunami.",
+   "who": "K. Kathiresan and N. Rajendran, who surveyed 18 villages near Pichavaram in Tamil Nadu in 2005, and many conservation groups",
+   "for": "Villages behind thick mangroves had fewer deaths and less damage than villages on the open shore nearby.",
+   "against": "Alexander Kerr, Andrew Baird and others re-analysed the figures in 2006. They found that a village's height above the sea and distance from the shore explained most of the difference. Mangroves clearly weaken ordinary storm waves. Their effect on a great tsunami is less certain.",
+   "status": "debated",
+   "context": "A claim about what one ecosystem does for the people beside it. It shows how hard it is to test something that happened once."
+  },
+  {
+   "claim": "People stand outside ecosystems, and nature is whatever is left when people are taken away.",
+   "who": "Many conservation planners of the 1900s, following the model of national parks in the United States",
+   "for": "Places with no people often hold more large animals and old trees.",
+   "against": "Many forests thought of as untouched were shaped for thousands of years by the people living in them, through small fires, planting and hunting. In the Biligiri Rangana hills of Karnataka, the Soliga people report that banning their small fires let lantana spread. The tinai poets counted people as part of each landscape.",
+   "status": "debated",
+   "context": "A view that guided where parks were made and who was moved out of them. Many ecologists now reject it, but it still shapes policy."
+  },
+  {
+   "claim": "Real explanations are always found at the smallest level, in cells and molecules.",
+   "who": "Scientists who work by reduction, a view argued strongly by Francis Crick in 1966",
+   "for": "Explaining heredity by DNA was one of the great successes of science. Knowing the parts often does explain the whole.",
+   "against": "A population's birth rate and an ecosystem's flow of water do not belong to any one cell. The physicist Philip Anderson argued in 1972 that at each new level new laws appear, which cannot be worked out from the level below.",
+   "status": "debated",
+   "context": "A disagreement about where to look for causes. It decides which kind of scientist gets asked a question."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A crow is an organism, a member of a population, a neighbour in a community, a part of an ecosystem and a part of the biosphere, all at the same moment. Is the crow five things or one thing?",
+   "kind": "deep",
+   "hint": "Ask whether anything about the crow changes when you move from one level to the next, or whether only the question changes."
+  },
+  {
+   "q": "Your body holds more bacteria than cells of your own. When you say 'I', who is included?",
+   "kind": "deep",
+   "hint": "Think about what would happen to you without them, and to them without you."
+  },
+  {
+   "q": "A slime mould cell lives alone, then joins a slug, and may die making the stalk. Did one organism die, or did a part of an organism do its job?",
+   "kind": "deep",
+   "hint": "Compare the stalk cell with a skin cell that flakes off your hand."
+  },
+  {
+   "q": "If an ecosystem has no wall, how does anyone decide where a forest ends?",
+   "kind": "deep",
+   "hint": "Think about who is asking: a bird, a forest guard, a map-maker, a tree's roots."
+  },
+  {
+   "q": "The Whanganui River is a person in law. A company is a person in law too. What should something have, to be treated as a someone?",
+   "kind": "big",
+   "hint": "Try some tests: being alive, being able to be harmed, having someone to speak for it. See which test you trust."
+  },
+  {
+   "q": "Wild mammals are only about 4 parts in 100 of all mammals by weight. The rest are people and farm animals. Is that a problem, and for whom?",
+   "kind": "big",
+   "hint": "Think about the land and food that each kilogram of animal needs, and who decided what would graze there."
+  },
+  {
+   "q": "Eight people could not keep a sealed glass world going for two years. What does the real biosphere do that they could not copy?",
+   "kind": "big",
+   "hint": "Think about size, about the number of species, and about how long the real one has had to settle."
+  },
+  {
+   "q": "The Tamil poets counted people's work and feelings as part of a landscape. Scientists left people out for a long time. Which way of describing a place is more complete?",
+   "kind": "big",
+   "hint": "Ask what each way lets you do that the other does not."
+  },
+  {
+   "q": "We know only one biosphere. Can you learn what a thing is when you have only one of it?",
+   "kind": "deep",
+   "hint": "Imagine you had only ever seen one animal. What could you say about animals in general?"
+  }
+ ],
+ "story": {
+  "title": "The Crab's Address",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in the Pichavaram mangroves near Chidambaram, Tamil Nadu. The people are imagined. What is real: Pichavaram lies between the mouths of the Vellar and the Kollidam, the northern branch of the Cauvery. Male fiddler crabs have one very large claw, feed on the mud at low tide and close their burrows when the tide comes in. Irular families have long fished these waters. Scientists count animals inside a square frame called a quadrat. Many sea prawns spend their early life in mangrove creeks.",
+  "text": [
+   "The class had a game for the bus ride. Each child had to write the longest true address they could. Nila, who was nine, had won twice with her own. So today, in the boat, she decided to write one for somebody else.",
+   "The tide was out. On the grey mud between the mangrove roots stood hundreds of small crabs, and every male had one orange claw as big as the rest of his body. The nearest one was waving it up and down as if calling a bus.",
+   "'His address,' said Nila, and wrote. 'Line one. Big Claw. One crab.'",
+   "The boat was rowed by Kanniyammal, who had fished these creeks since she was a girl. On the bank a college student named Fathima had pressed a square wire frame into the mud and was counting burrows inside it.",
+   "'How many crabs live here?' Nila called.",
+   "'Thirty-four holes in my square metre,' said Fathima. 'I do forty squares and work out the whole mudbank from that.'",
+   "'Line two,' wrote Nila. 'The fiddler crabs of this mudbank.' She looked around. A mudskipper flipped past. An egret stood on one leg. Above them the mangroves held out their shiny leaves, and under the boat something small and quick flicked away. 'Line three. Everybody who lives at Pichavaram. Crabs, trees, fish, birds, prawns. Line four. Pichavaram, with the mud and the tide. Line five. Earth.' She held it up. 'Done. Five lines.'",
+   "Kanniyammal leaned on her oar. 'Read me line four again.'",
+   "'Pichavaram, with the mud and the tide.'",
+   "'Which mud?' said Kanniyammal. 'This mud came down the Kollidam. Before that it was a hillside in Kodagu, five hundred kilometres from here. And which tide? Six hours ago this water was out in the Bay of Bengal. In six more hours it will be there again.' She pointed her chin at the place where the small quick thing had gone. 'Those prawn babies will leave when they are as long as your finger. Next year someone will catch them off Nagapattinam. And that egret sleeps in the tamarind tree behind my house. Is my tamarind tree in Pichavaram?'",
+   "Nila looked at her page. Line four had seemed the easiest one.",
+   "'She is right,' said Fathima, wading over. 'I draw a line round the mangrove because I have to stop measuring somewhere. My square is one metre because my arms are about a metre. If I were a prawn, I would draw the line out past Nagapattinam. If I were a grain of mud, I would start it in Kodagu.'",
+   "'Then line four is wrong,' said Nila.",
+   "'Not wrong,' said Fathima. 'It is useful. It lets me ask what comes into this place and what goes out. I just must not forget that I drew it.'",
+   "Nila chewed her pencil. 'Line one has a real edge. Big Claw has a shell. And line five has a real edge. Earth is round and there is space outside it. But the lines in the middle are all leaky.'",
+   "Kanniyammal laughed out loud. 'Even line one. Watch him.' The crab was scooping mud to his mouth with his small claw, rolling it and dropping tiny balls behind him. 'Hillside goes in. Crab comes out. And he is breathing my creek through his gills this minute. Where does the mud stop and the crab start?'",
+   "The water had begun to creep back over the flat. One by one the crabs went down their holes, and each pulled a plug of mud over the top like a lid.",
+   "'He has shut his door,' said Nila.",
+   "'For six hours,' said Kanniyammal. 'Then he must open it again or starve. Nobody here can keep a door shut for long.'",
+   "Nila turned to a clean page and wrote her own name on the first line. Then she stopped. She was thinking of the rice she had eaten that morning, grown in a field watered by the same river. She was thinking of the breath she had just taken. For the first time she was not sure how to write line two."
+  ],
+  "epiphany": "The lines between the middle levels are drawn by whoever is asking the question. Mud, water, food and breath cross every one of them, including the skin of a single living being.",
+  "ask": [
+   "Fathima says her line round the mangrove is 'not wrong, but useful'. What does she mean?",
+   "Where would a prawn draw the edge of their home? Where would a grain of mud?",
+   "Kanniyammal says nobody can keep a door shut for long. What doors does your own body have to keep opening?",
+   "Try to write line two of your own address in the way Nila was about to. Who would you put in it?"
+  ],
+  "art": [
+   "A girl in a rowing boat among mangrove roots at low tide, writing in a notebook, with an older woman holding the oar.",
+   "A small crab on grey mud waving one very large orange claw.",
+   "A young woman kneeling on the mud beside a square wire frame, counting holes inside it.",
+   "A map-like picture with arrows: mud coming down a river from far hills, tide moving in and out, small prawns swimming out to sea, an egret flying to a village tree.",
+   "A crab pulling a plug of mud over the top of a burrow as water creeps across the flat."
+  ]
+ },
+ "how_we_found_out": {
+  "context": "How did people come to study living beings and their surroundings as one whole? This card tells the true story, and the older habit that it replaced.",
+  "story": "For most of the 1800s, people who studied nature worked on one kind at a time. A botanist collected plants, a zoologist collected animals, and a geologist studied the rocks under both. This fitted how collections and museums were arranged, and it had filled the museums of the world with named species. In 1877 Karl Möbius, studying oyster beds off the German coast, found that the oysters' numbers could not be explained without the other species crowded on the bed. He named the living community. In 1926 Vladimir Vernadsky, in Russia, argued that life as a whole reshapes the planet. In 1935 Arthur Tansley, in England, used Roy Clapham's new word 'ecosystem' to join the living community to its water, soil and air. One of the first to study a whole ecosystem in that way was a young American, Raymond Lindeman. He spent five years measuring how the energy of sunlight passed through the plants, animals and mud of one small lake in Minnesota. Reviewers at first rejected his paper as too much theory. It was published in 1942, a few months after he died at the age of 27, and it became one of the most used papers in ecology.",
+  "who": "Karl Möbius, Vladimir Vernadsky, Arthur Tansley, Roy Clapham, Raymond Lindeman",
+  "when": "1877 to 1942",
+  "wrong_idea": "Living beings are best understood one kind at a time, apart from other kinds and from the non-living things around them. It was believable because sorting and naming species one by one had worked so well.",
+  "art": "A small lake drawn in cross-section with a young man in a rowing boat lowering a sampling jar, and arrows showing sunlight passing to water plants, to small animals, to fish and into the mud."
+ },
+ "roots": {
+  "context": "We have been learning the five levels of life and finding that their edges leak. Now we ask what this tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Leaking World Test, the tumbler with leafy stems lost water though nothing was spilled, and the bag over the leaves turned wet inside. The water had left as vapour into the air of the room. The tumbler looked like a small world of its own, and it was open on every side. A pond, a forest and a mangrove are open in the same way. Of all five levels, only the biosphere keeps nearly all of its water and atoms.",
+   "habit": "We name an ecosystem as if it were a box: 'the pond', 'the forest', 'my garden'. The name makes us picture a container with things inside. The test shows that even a tumbler with a lid of oil could not hold its water once a living plant stood in it.",
+   "evidence": "After one day the water in the tumbler with stems had dropped below the mark and drops had formed inside the bag. The tumbler without stems stayed at the mark."
+  },
+  "three": {
+   "who_am_i": "You are one organism, and also a member of the human population, a neighbour in your street's community, a part of your town's ecosystem and a part of the biosphere. None of these is more truly you than the others. Water, air and food cross your skin all day, as they crossed the edge of the tumbler.",
+   "what_is_life": "Life is found at every level at once. A cell, a crow, a flock and a forest each feed, respond and continue. A living being stays alive by remaining open to what is around them. The crab in the story could shut the burrow for six hours and no longer.",
+   "what_is_this_world": "The Earth's living layer is the one whole that keeps almost everything it has. Every pond and forest is an open part of it, drawn off by us so that we can study one piece. The pieces are real, and so is their joining."
+  },
+  "thread": "We began with five neat boxes, one inside the next. Each time we looked for the wall of a box, we found a crossing place. Bacteria live inside the organism. Falcons leave the community. Dust from Africa feeds a forest in America. The only edge that nearly holds is the edge of the whole Earth. So the levels are five ways of looking at one thing, and each of us stands at all five. Consciousness is the ground from which every level arises, and the open edges are where that one ground is most plainly continuous. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The Avatamsaka Sutra, as taught by the Huayan teacher Fazang in China, about the 7th century CE",
+    "teaching": "Indra's net has a jewel at every knot. Look into any one jewel and you see all the others reflected there, and in each reflection all the rest again.",
+    "link": "The teaching is about how all things contain one another. The lesson's science gives a countable case. Look into one organism and you find populations of bacteria. Look into one forest and you find dust from another continent."
+   },
+   {
+    "source": "The Isha Upanishad, its opening verse",
+    "teaching": "All this, whatever moves in this moving world, is filled and covered by the One. So take what is given, and do not grasp at what belongs to another.",
+    "link": "The sage speaks of the ground of everything. The lesson found something smaller that has the same shape: water, air and atoms pass through every living being and belong to none. What an organism holds is on loan from the wider whole."
+   },
+   {
+    "source": "The Tolkappiyam, the old Tamil grammar, in its section on the subject matter of poetry",
+    "teaching": "Each landscape has its own land, season and hour, its own beings and things, and its own human feeling. The three are named together because they arise together.",
+    "link": "This is a practical teaching about how to see a place whole. It meets the science where ecologists now say that people and their ways of living are inside ecosystems, and were wrongly left out."
+   }
+  ],
+  "science": [
+   {
+    "text": "Every ecosystem exchanges water, air, minerals and living beings with others. The biosphere as a whole is very nearly closed for matter and open for energy.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the levels are real divisions in nature or only convenient ways of sorting is argued among ecologists and philosophers of science.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Many biologists, and the Charvaka thinkers of ancient India",
+   "view": "Only single organisms are solid facts. A crow has a body, eats and dies. A 'community' or an 'ecosystem' is a word for many separate organisms and some water and soil, each going their own way. That things pass between them does not make them one. Charvaka thinkers would say only what the senses meet is real, and wholes are names."
+  },
+  "practice": {
+   "title": "Five breaths, five levels",
+   "mins": 3,
+   "say": "Sit comfortably and breathe in slowly. On the first breath, feel only your own body: you, one living being. On the second, think of all the people in your town, breathing now. On the third, add the trees, birds, dogs and ants of your street. On the fourth, add the air itself, the ground and the sunlight. On the fifth, think of the whole round Earth with its thin living layer. Then breathe out, and notice that the air leaving you is already part of all five.",
+   "kid": "Breathe in slowly five times. First breath: just you. Second: all the people in your town. Third: add the trees, birds and ants. Fourth: add the air, the ground and the sunlight. Fifth: the whole Earth. Now breathe out, and notice where your breath goes."
+  },
+  "ask": [
+   "At which of the five levels do you feel most like yourself? Why that one?",
+   "If your skin is not a wall, what is it?",
+   "Is there any living being on Earth that you are in no way connected to?"
+  ],
+  "art": "A child sitting cross-legged with five faint rings spreading out from them, the last ring being the curve of the Earth."
+ },
+ "open_questions": [
+  {
+   "q": "What counts as one organism?",
+   "why_open": "A crow is clear. A lichen, a coral, an aspen grove, a beehive and a person with their gut bacteria each fit some tests and fail others. Biologists use different definitions for different questions and have not agreed on one."
+  },
+  {
+   "q": "How deep into the Earth does life go?",
+   "why_open": "Living microbes have been found in rock several kilometres down, wherever people have drilled and it is not too hot. Very little of the deep rock has been sampled, so the bottom edge of the biosphere is not known."
+  },
+  {
+   "q": "Could people build a sealed ecosystem that keeps itself going for years?",
+   "why_open": "Biosphere 2 and later trials each ran into surprises. Small sealed bottles last, and large ones with people in them have not. Nobody yet knows what the smallest lasting size is, or which species it must hold."
+  },
+  {
+   "q": "Is there another biosphere anywhere?",
+   "why_open": "No sign of life beyond Earth has been confirmed. Claims from far planets so far rest on faint signals that other teams dispute. With one example, nobody can say whether life is common or rare."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Curriculum entry sci.ecology.levels-of-life.L4 (covers: one organism, a population, a community, an ecosystem, the biosphere), from the batch 10A packet",
+   "DeepKids stance and bias rules: not human-centred, living beings never 'it', many views, India first with South Indian examples"
+  ],
+  "science": [
+   "A. G. Tansley, 'The use and abuse of vegetational concepts and terms', Ecology, 1935",
+   "Karl Möbius, 'Die Auster und die Austernwirthschaft', 1877",
+   "V. I. Vernadsky, 'The Biosphere', 1926",
+   "H. A. Gleason, 'The individualistic concept of the plant association', 1926, and F. E. Clements, 'Plant Succession', 1916",
+   "R. L. Lindeman, 'The trophic-dynamic aspect of ecology', Ecology, 1942",
+   "R. Sender, S. Fuchs and R. Milo, 'Revised estimates for the number of human and bacteria cells in the body', PLOS Biology, 2016",
+   "Y. M. Bar-On, R. Phillips and R. Milo, 'The biomass distribution on Earth', PNAS, 2018",
+   "H. Yu and others, on Saharan dust and phosphorus reaching the Amazon, Geophysical Research Letters, 2015",
+   "C. M. Cavanaugh and others, on chemosynthetic bacteria in the tube worm Riftia, Science, 1981",
+   "T. Spribille and others, 'Basidiomycete yeasts in the cortex of ascomycete macrolichens', Science, 2016",
+   "Harini Nagendra, 'Nature in the City: Bengaluru in the Past, Present and Future', 2016",
+   "A. Potochnik and B. McGill, 'The limitations of hierarchical organization', Philosophy of Science, 2012",
+   "J. Allen and M. Nelson, and other crew accounts of Biosphere 2. Jane Poynter, 'The Human Experiment', 2006",
+   "K. Kathiresan and N. Rajendran, 2005, and A. M. Kerr, A. H. Baird and S. J. Campbell, 2006, on mangroves and the 2004 tsunami",
+   "The Tolkappiyam, Porulatikaram, on the five tinai"
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The hands-on parts are still to be written from these cards. The deep truth and roots refer to the main investigation by name, so that investigation must be written to match. Nothing here has been tried at home yet. The story is made up and its note says what is real.",
+  "main_investigation": "The Leaking World Test: does a small world on a windowsill keep its water to itself? Take two identical clear plastic tumblers. Pour the same amount of water into each, about three-quarters full, and mark the level on the outside with a pen. In tumbler A stand a bunch of fresh leafy stems (mint, coriander with stems, tulsi, curry leaf sprig or a money plant cutting), cut again under water just before. Tumbler B gets no plant. Gently pour one spoon of cooking oil on to the water in both, so that water cannot evaporate from the surface. Tie a clear plastic bag loosely over the leaves of A. Stand both on the same bright windowsill, out of reach of a fan. Guess, with a reason, what each level will do in one day. After 24 hours compare with the marks and look inside the bag. Expected result: the level in A drops by a few millimetres to a centimetre and drops of water form inside the bag. B stays at the mark. If a kitchen scale is at hand, weigh both before and after. Backup: if nothing shows after 24 hours (cool, humid weather or tired stems), leave for 48 hours or use fresher stems with more leaves. This overlaps a little with tests of how water climbs a plant. Here the question is different: where is the edge of this small ecosystem?",
+  "verify": [
+   "Thimmamma Marrimanu: Anantapur district, crown of about 19,000 square metres",
+   "The Utah aspen grove (Pando): about 47,000 trunks from one root system",
+   "Spribille 2016 on yeasts in lichens",
+   "Wheeler 1911 and the word superorganism. Genet and ramet",
+   "Dictyostelium: up to about a lakh of cells, slug about 2 mm, about a fifth forming the stalk. Bonner's films in the 1940s and about seventy years of study. Strassmann and Queller on cheating",
+   "Sender, Fuchs and Milo 2016: about 30 lakh crore human cells, about 38 lakh crore bacteria, about 200 grams",
+   "Margulis 1991 and 'holobiont'. Moran and Sloan 2015",
+   "Gir lion counts: 674 in 2020 and 891 in 2025",
+   "Möbius 1877 and the oyster beds",
+   "Clements 1916, Gleason 1926 (ignored for about twenty years, left ecology for a time), Whittaker in the 1950s",
+   "Tansley 1935 and Clapham's suggestion in the early 1930s. Tansley's remark about separating systems in the mind",
+   "Sahara dust: about 22,000 tonnes of phosphorus a year, about equal to what rain washes out",
+   "Amur falcon route and the gathering in Nagaland in October",
+   "Irular fishers at Pichavaram",
+   "Tinai: the five names, the flowers, the lists in the Tolkappiyam, and the examples given for neythal and marutham. Kurinji flowering once in twelve years",
+   "Harini Nagendra's work on Bengaluru's tanks and the restoration of Kaikondrahalli lake",
+   "Suess 1875 (used the word once) and Vernadsky 1926",
+   "Vulture strike at about 11,300 metres in 1973. Animals at nearly 11 km in the deepest trench. Microbes several kilometres down in rock. Bar-headed geese at about 7,000 metres",
+   "Alvin dive of 1977: 2.5 km, a team of geologists, tube worms about two metres long. Colleen Cavanaugh as a student in 1981",
+   "Deep microbes as roughly a seventh of all biomass. Biosphere about 20 km thick",
+   "Bar-On, Phillips and Milo 2018: plants about 82 in 100, bacteria about 13, animals under half of 1, humans about one in ten thousand, mammals 60, 36 and 4, poultry about 70 in 100 of birds, fungi about six times animals",
+   "Ecuador 2008. Whanganui River, March 2017, and about 140 years of asking. Uttarakhand High Court, March 2017, and the Supreme Court's stay. The Māori saying. Christopher Stone 1972. The state government's arguments as summarised",
+   "Kaavu and devarakadu",
+   "Biosphere 2: 1991 to 1993, eight people (four women, four men), about 3,000 species, oxygen from 21 to about 14 parts in 100 within sixteen months, cause in soil microbes, pollinators lost, ants and cockroaches multiplying. Jane Poynter as a crew member",
+   "David Latimer's bottle: planted 1960, last watered 1972 by report",
+   "Lunar Palace 1: 370 days, 2017 to 2018, Beijing",
+   "Odum's 1953 textbook. Allen and Starr 1982. Potochnik and McGill 2012",
+   "K2-18b: about 124 light-years, the 2025 report by Nikku Madhusudhan's team, and other teams' doubts. A light-year as about 9.5 lakh crore km",
+   "Indra's net in the Avatamsaka Sutra and Fazang's date. The Maha Upanishad line. Leopold 1949. The Isha Upanishad's opening verse as paraphrased",
+   "Agreed cards: mycorrhizal links between trees, the Oregon honey fungus (about 9 square kilometres, at least 2,000 years), about 5,000 tonnes of space dust a year (2021 estimate) and about 90,000 tonnes of hydrogen lost",
+   "Kathiresan and Rajendran 2005 (18 villages) and Kerr, Baird and others 2006",
+   "Soliga reports on fire and lantana",
+   "Crick 1966 and Philip Anderson 1972",
+   "Lindeman: five years at one Minnesota lake, first rejection, published 1942, died aged 27",
+   "Story facts: Pichavaram between the Vellar and the Kollidam, mud from as far as Kodagu about five hundred kilometres away, fiddler crab habits, prawns leaving the creeks and being caught off Nagapattinam"
+  ],
+  "flashcard_words": [
+   "organism", "population", "species", "community", "ecosystem", "biosphere", "ecologist", "colony", "lichen", "fungus", "alga", "slime mould", "spore", "cell", "bacteria", "microbiome", "birth rate", "non-living", "tank", "mangrove", "tide", "phosphorus", "mineral", "tinai", "landscape", "atmosphere", "chemosynthesis", "geologist", "biomass", "mammal", "closed ecosystem", "oxygen", "biome", "light-year", "vapour", "quadrat"
+  ]
+ }
+}

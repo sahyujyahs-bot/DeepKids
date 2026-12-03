@@ -1,4 +1,16 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/expl.1.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/expl.15.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/expl.17.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.sound.noise-and-ears.L5/expl.3.webp",
   "drawn": true
@@ -11,6 +23,14 @@
   "src": "media/img/sci.sound.noise-and-ears.L5/expl.7.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/summary.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.1.webp",
+  "drawn": true
+ },
  "term.12": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.12.webp",
   "credit": "OpenStax, Anatomy and Physiology (2013), CC BY 4.0, Figure 14.7"
@@ -18,6 +38,18 @@
  "term.13": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.13.webp",
   "credit": "OpenStax, Anatomy and Physiology (2013), CC BY 4.0, Figure 14.8"
+ },
+ "term.15": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.23.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.24.webp",
+  "drawn": true
  },
  "term.26": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.26.webp",
@@ -27,8 +59,72 @@
   "src": "media/img/sci.sound.noise-and-ears.L5/term.27.webp",
   "credit": "OpenStax, University Physics Volume 1 (2016), CC BY 4.0, Figure 17.14"
  },
+ "term.28": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.28.webp",
+  "drawn": true
+ },
+ "term.29": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.29.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.3.webp",
+  "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.30.webp",
+  "drawn": true
+ },
+ "term.36": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.36.webp",
+  "drawn": true
+ },
+ "term.37": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.37.webp",
+  "drawn": true
+ },
+ "term.38": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.38.webp",
+  "drawn": true
+ },
+ "term.43": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.43.webp",
+  "drawn": true
+ },
+ "term.44": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.44.webp",
+  "drawn": true
+ },
  "term.45": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.45.webp",
   "credit": "OpenStax, College Physics for AP Courses (2015), CC BY 4.0, Figure 25.6"
+ },
+ "term.46": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.46.webp",
+  "drawn": true
+ },
+ "term.47": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.47.webp",
+  "drawn": true
+ },
+ "term.49": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.49.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.9.webp",
+  "drawn": true
  }
 }

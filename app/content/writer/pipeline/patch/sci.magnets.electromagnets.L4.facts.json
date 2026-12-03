@@ -1,0 +1,35 @@
+{
+ "unit": "sci.magnets.electromagnets.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Because an electromagnet works only while the current flows, it can be controlled from the other end of a long wire. In an old electric bell, pressing the button sends a current to an electromagnet, which pulls an iron arm so that its hammer strikes the gong. The movement of the arm also breaks the circuit. The magnet lets go, a spring pulls the arm back, the circuit joins again, and the hammer strikes once more. This repeats many times a second. In the early 1830s, Joseph Henry rang a bell through a very long wire, hundreds of metres long and by some accounts a mile. The telegraph grew from this. An operator tapped a key in one city, and an electromagnet clicked in another. For the first time, a message travelled faster than a horse or a ship could carry a letter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "A laboratory in Florida has run a steady magnet of about 45 teslas since 1999. Newer test coils have reached a little higher."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Magnetic strength is measured in a unit called the tesla, after the engineer Nikola Tesla. The Earth's field is about 0.00005 tesla. A fridge magnet is about 0.005 tesla at its surface. Most hospital MRI scanners are about 1.5 to 3 teslas. Iron cores saturate at about 2 teslas, so stronger magnets cannot rely on iron. They need huge currents, and huge currents would melt an ordinary coil. In 1911 the Dutch physicist Heike Kamerlingh Onnes found that some metals, cooled to nearly the lowest temperature possible, lose all electrical resistance. A coil of such metal carries an enormous current and stays cool. MRI scanners use such coils. So does the Large Hadron Collider in Europe, whose magnets reach about 8 teslas."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in a scrap yard in Coimbatore, Tamil Nadu, a city known for its foundries. The people and the yard are imagined. What is real: scrap yards lift iron with large electromagnets hung from cranes, such cranes are fitted with a battery so that the load is not dropped in a power cut, and nobody is allowed to walk under the load. The old Sanskrit name for a magnet, ayaskanta, is usually explained as 'loved by iron', and the Tamil word kaantham is often linked to it."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 3 Dec 2026: unverified, the old reports of lightning reversing compasses and magnetising knives (text says sailors 'reported' it)",
+    "Checked 3 Dec 2026: unverified, that most hospital MRI scanners are 1.5 to 3 teslas (text now says 'most' and 'about')",
+    "Checked 3 Dec 2026: unverified, that Tamil kaantham comes from Sanskrit (text now says 'often linked')",
+    "Checked 3 Dec 2026: unverified, the Lieutenant Governor's part in J. C. Bose's 1895 demonstration (popular accounts say he was present; the institute's own accounts place it at Presidency College; text already says 'some say')"
+   ]
+  }
+ ]
+}

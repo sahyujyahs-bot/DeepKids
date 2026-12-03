@@ -1,0 +1,223 @@
+{
+ "unit": "sci.motion.momentum.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Flick one coin into a row of five touching coins. One coin flies off the far end, and the coin you flicked stops dead. Why one coin, and why does the flicked coin stop? In this lesson you test rows of coins and meet momentum, which is the mass of a moving thing multiplied by its velocity. You find that momentum can pass from one thing to another, but the total never changes. You also meet the other quantities that nature keeps the same."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.2",
+   "value": "A big ship coming into Kochi harbour starts slowing far out at sea. A huge mass moving even slowly takes a long time to stop."
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.0",
+   "value": "Why do you think big ships start slowing down far from the dock when they come into a harbour?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.1.explanation",
+   "value": "Ibn Sina wrote of mayl, an 'inclination' that a thrower gives to a thing. He held that it would last for ever if nothing opposed it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "Safety equipment makes a crash gentler. It lengthens the time over which the body's momentum falls to zero, and it spreads the force over a wider area."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "When a car stops suddenly, the people inside keep their momentum. They go on moving forward at the car's old speed until something stops them. Without a seat belt, that something is the dashboard or the windscreen, and the stop takes almost no time. The force is enormous. A seat belt is made to stretch a little. It stops the body over a longer time and spreads the force across the chest and hips, which are strong. An airbag and the foam inside a helmet do the same job by squashing. This is why every person in a car wears a seat belt, in the back seat too. It is also why every rider on a two-wheeler wears a strapped helmet. In an emergency, call 112."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "An egg dropped onto a folded towel often survives a fall that would break it on a stone floor. The towel gives way, so the stop takes longer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "The law of conservation of momentum says that the total momentum of a group of things does not change. This holds as long as no force from outside the group acts on them. 'Conserved' means the total stays the same through every change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.3",
+   "value": "A garden hose turned on full will jerk backward if nobody is holding the nozzle end."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A rocket is recoil kept up for minutes on end. The engine burns fuel and throws hot gas out of the back at great speed. The gas has backward momentum. So the rocket gains the same amount of forward momentum. Many people think the gas pushes against the air or the ground. It does not. The rocket and its gas push on each other, and that is enough. In empty space a rocket works even better, because no air gets in the way. The rocket that carried Chandrayaan-3 from Sriharikota in July 2023 had a lift-off mass of 640 tonnes, give or take a few. Most of that mass was fuel to be thrown backward."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "A dropped ball of atta dough lands with a thud and stays down. A rubber ball dropped from the same height bounces most of the way back."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "Leibniz said Descartes had the wrong measure. The 'living force' of a mover, he argued, is its mass multiplied by its speed twice over. That is what decides how high a thrown thing can rise."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.2.explanation",
+   "value": "Du Châtelet backed Leibniz with an experiment by the Dutch scientist Willem 's Gravesande. He dropped brass balls into soft clay, and a ball moving twice as fast sank about four times as deep. Her book helped to change minds across Europe."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "In a row of equal hanging steel balls, as many balls swing out as swung in, at the same speed. Only this keeps both the total momentum and the total kinetic energy the same."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "In 1965 a team deep in the Kolar gold mines in Karnataka was among the first to detect neutrinos made by cosmic rays in the air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "In about 1915 the German mathematician Emmy Noether proved something that surprised physicists. Every conservation law is tied to a sameness in the laws of nature. Do an experiment here, and then do it again one metre to the left. The laws of physics are the same in both places. Noether showed that this sameness from place to place is the reason momentum is conserved. The laws are also the same today as tomorrow. That sameness through time is the reason energy is conserved. Here 'time' is a word like 'energy'. We use it for the order of events and for how long they last, and nobody can say finally what time is. And the laws are the same in every direction you face, which gives the conservation of spin. So conservation is not a separate rule. It follows from the evenness of space and time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.concept",
+   "value": "Physicists long thought that left-right sameness was conserved, and one experiment showed it is not"
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Not every believed conservation law has survived. Until 1956 physicists were sure that nature treats left and right alike. If you watched any process in a mirror, the mirror version should be just as possible. This gave a conserved quantity called parity. Two physicists, Tsung-Dao Lee and Chen-Ning Yang, pointed out that nobody had tested this for one kind of atomic change. Chien-Shiung Wu, an expert experimenter who had come from China to work in the United States, did the test. She cooled a kind of cobalt to near the lowest possible temperature and watched which way its atoms threw out electrons. They favoured one direction. The mirror version did not happen equally. Parity was not conserved."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.text",
+   "value": "The total electric charge has matched before and after in every particle collision that has been carefully checked."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Particle accelerators have recorded enormous numbers of collisions in which particles are made and destroyed. In every one that was checked, the charges of everything going in add up to the charges of everything coming out."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "A push with nothing going backward would break a law that has never failed. In 2021 a team led by Martin Tajmar in Dresden, Germany, repeated the test with great care and found that the apparent push came from effects in the equipment, such as heating. With those allowed for, no push was left."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Many physicists follow Niels Bohr and Werner Heisenberg. They hold that a particle has no exact momentum until something measures it. Here 'measure' means any interaction with a detector or another object, and not a mind looking. No experiment has yet been able to choose between the two views."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about two thousand years, many scholars followed Aristotle. He taught that a thing moves only while something pushes it, and that motion dies away by its own nature. It fitted daily life, where every cart and ball does stop. Others doubted it. Ibn Sina in Persia and Jean Buridan in Paris argued that a thrown thing carries something given by the thrower. In 1644 René Descartes proposed that the total 'quantity of motion' in the world never changes. But he left out direction, and his rules for collisions gave wrong answers. In 1668 the Royal Society of London asked for the true rules. John Wallis, Christopher Wren and Christiaan Huygens each sent an answer. They found that the total stays the same only when motion one way is counted against motion the other way. Newton built this into his laws in 1687. A long quarrel followed over mass times velocity against mass times velocity twice over. Émilie du Châtelet's book of 1740 showed that the second measure was real too. In about 1915 Emmy Noether explained why either one is conserved at all."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about two thousand years, many scholars followed Aristotle. He taught that a thing moves only while something pushes it, and that motion dies away by its own nature. It fitted daily life, where every cart and ball does stop. Others doubted it. Ibn Sina in Persia and Jean Buridan in Paris argued that a thrown thing carries something given by the thrower. In 1644 René Descartes proposed that the total 'quantity of motion' in the world never changes. But he left out direction, and his rules for collisions gave wrong answers. In 1668 the Royal Society of London asked for the true rules. Within months, John Wallis, Christopher Wren and Christiaan Huygens each sent an answer. They found that the total stays the same only when motion one way is counted against motion the other way. Newton built this into his laws in 1687. A long quarrel followed over mass times velocity against mass times velocity twice over. Émilie du Châtelet's book of 1740 showed that the second measure was real too. In about 1915 Emmy Noether explained why either one is conserved at all."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.7.q",
+   "value": "When something in your life ends, such as a game, a school year or a sound, has it stopped? Or has it been passed on in another form?"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "Conservation of momentum says something exact of the same shape. No body can change its motion unless another body changes by the same amount the other way."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Vaisheshika thinkers held that a push gives a body a quality called vega. Vega keeps the body going, and the body passes it on when it meets another."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "The total momentum of things that act only on each other never changes. This follows from the laws of nature being the same in every place."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "When the last coin slides away, nothing new has been made, and when it stops, nothing has been lost. One amount of motion has changed hands. Follow it back and you reach your finger, then your breakfast, then the Sun. Follow it forward and you reach the table, the floor and the whole Earth. The separate movers are real, and the motion is one thing shared among them. Consciousness is the ground from which every mover and every motion arises. Conservation is one way that the ground shows itself as whole. Many thinkers do not take that last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "In Einstein's theory of gravity, adding up these totals for an expanding universe is not straightforward. Physicists disagree about whether the question has a clear meaning."
+  },
+  {
+   "op": "set",
+   "path": "story.text.0",
+   "value": "The school boat had gone, and the canal lay flat and green between the paddy fields. Devika, who was nine, sat in Annamma chechi's small canoe with her feet tucked under the plank. Beside her sat Faisal, who was seven. He had come from Kozhikode for the holidays and had never been in a boat smaller than a ferry."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.0.item",
+   "value": "6 round balloons of the same kind"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.safety",
+   "value": "Use only a soft ball, such as a tennis ball or a ball of rolled socks, never a cricket ball or a hard ball. Toss gently from about 2 metres."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "If a day is missed, nothing is lost. Keep the car, the wall and the clay together in one box. Keep the release point exactly the same every day, by marking it with a pencil on the ramp. If the passenger always stays on at the start, make the ramp steeper, so the crash is harder."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.1",
+   "value": "Fix a bent ruler to the car as a flipper, held back by a rubber band, and let it fling a small bag of coins off the back."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Try the usual ways. First, tape a balloon on the car with a straw as a nozzle pointing backward, and let the air out. Second, fix a bent ruler flipper to the car, held back by a rubber band, and let it fling a small bag of coins off the back. Third, stretch a rubber band so that it flings a small weight backward. Measure how far the car goes each time."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.0",
+   "value": "The car may not be pushed by hand once it is released. Whatever is thrown backward must be thrown by something fixed to the car."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.p",
+   "value": "A cycle and rider of 60 kilograms move at 5 metres per second. What is their momentum, in kilogram metres per second?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts.1",
+   "value": "300"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.p",
+   "value": "A garden hose turned on full jerks backward. Which explanation is best?"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "Balloon pieces are a choking hazard, so keep balloons away from children under eight and pick up every piece. Coins and small stones are small parts for children under five. Wipe up any water at once."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 3,
+   "item": {
+    "term": "Time",
+    "meaning": "How long something lasts, and the order in which things happen. We measure it with clocks. Scientists use it exactly, but nobody can say what time finally is.",
+    "example": "A cricket match lasts for hours, and a catch lasts a small fraction of a second.",
+    "art": "A clock face beside a cricket ball arriving in a fielder's hands."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

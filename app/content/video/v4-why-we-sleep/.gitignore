@@ -1,0 +1,7 @@
+out/*.mp4
+out/pv_*.jpg
+out/*.png
+out/*.log
+voice/*.wav
+out/parts.txt
+out/*.wav

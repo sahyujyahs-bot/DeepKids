@@ -1,0 +1,23 @@
+{
+ "sci.me-and-others.about-me.L1": [],
+ "sci.community.festivals-around-me.L1": [],
+ "sci.community.playing-fair.L1": [
+  "ICSE 1: Plays indoor and outdoor games with others and knows the rules.",
+  "ICSE 1: Plays indoor and outdoor games for fun and recreation."
+ ],
+ "sci.sky.sun-moon-stars.L2": [],
+ "sci.states.expanding-when-hot.L3": [],
+ "sci.electricity.switches.L3": [],
+ "sci.weather.climate-change.L4": [
+  "NIOS 5: Climate, the weather over 30 years or more, depends on latitude, distance from sea, height, mountains and wind direction."
+ ],
+ "sci.energy.work-and-power.L5": [
+  "ICSE 5: Explains what work is, with examples from daily life.",
+  "ICSE 5: Tells when work is done and when it is not.",
+  "ICSE 5: Tells work and energy apart, with examples."
+ ],
+ "sci.community.happy-school.L5": [
+  "NCERT 5: A green school is clean, safe and caring, where waste is managed, water and electricity are saved, and trees are planted and tended.",
+  "NCERT 5: Student explorer teams observe electricity, water, greenery, waste and traffic, then discuss what they found with the class."
+ ]
+}

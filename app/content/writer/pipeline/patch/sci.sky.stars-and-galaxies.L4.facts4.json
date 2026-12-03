@@ -1,0 +1,39 @@
+{
+ "unit": "sci.sky.stars-and-galaxies.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "Betelgeuse is usually matched with Ardra in India, and with Thiruvathirai in Tamil."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Sky stories were also working tools. Because the Earth goes round the Sun, the stars you see after sunset change through the year. The same stars come back at the same season every year. So a star group's first appearance at dawn or dusk works as a date. Farmers in many lands timed sowing by the Pleiades. In ancient Egypt, the first dawn rising of Sirius came at about the time of the Nile's yearly flood. Stars also give direction. Sailors of the Pacific islands learnt by heart the points on the horizon where dozens of stars rise and set. They steered canoes across thousands of kilometres of open sea with no instruments. A story made the pattern easy to remember and to teach."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Telescopes split many bright stars into pairs. Sirius has a faint white dwarf companion, first seen in 1862. Surveys find that more than four in every ten Sun-like stars have at least one companion star. The Sun is single."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "About seven in every ten of the stars near the Sun are small, cool, dim stars called red dwarfs. The nearest star, Proxima Centauri, is one. Not a single red dwarf is bright enough to see without a telescope, so the stars we see by eye are an unusual, extra-bright few."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "From a dark place with no Moon, a person can see a few thousand stars at one time, and the Milky Way from horizon to horizon. From the middle of a big city, you may count only twenty or thirty. The stars have not changed. Light from street lamps, signs and buildings scatters in the air and makes the sky glow, and the faint stars are lost in the glow. Most children in cities today have never seen the Milky Way. The glow also confuses other beings. Baby sea turtles on the coast of Odisha head for the brightest horizon, which should be the sea. Many birds that migrate at night steer partly by the stars. In 2022 the land around Hanle, in Ladakh, was declared India's first Dark Sky Reserve. Villages there shield their lamps to keep the sky dark."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after two searches, Henrietta Leavitt 'paid very little': hearing loss is well sourced; sources give 30 cents an hour, a little above the usual 25 cents for the women computers, so 'very little' is a judgement. Kept as it now reads, hedged 'by the usual account', by founder decision."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

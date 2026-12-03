@@ -1,0 +1,32 @@
+{
+ "unit": "sci.water.rivers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "The great plain that runs from Punjab through Uttar Pradesh and Bihar to Bengal and Assam was made by rivers. For millions of years, rivers have carried ground-up Himalayan rock down and spread it out, in layers that are now hundreds of metres deep. The Ganga begins at the Gangotri glacier in Uttarakhand and flows about 2,500 kilometres through Uttarakhand, Uttar Pradesh, Bihar, Jharkhand and West Bengal. The Brahmaputra begins in Tibet near Mount Kailash, flows east as the Tsangpo, turns into Arunachal Pradesh, crosses Assam and enters Bangladesh. That journey is about 2,900 kilometres. Both rivers are fed by rain and by melting snow, so both flow all year. Their water and silt grow the wheat, rice and sugarcane of the plains."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "A forest floor soaks up rain like a sponge and lets the water go slowly. When a hillside loses its forest, streams there often flood in the rains and dry up sooner afterwards. Try it at home: pour a cup of water over a plate and over a wet sponge held above a tray. The plate sheds the water at once, and the sponge lets it go in slow drips."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Tray River, the water from a pour is usually gone from the slope within a minute or two. Yet the channel it cut guides the next pour. After each pour the channel may be a little deeper, or may have moved a little to one side."
+  },
+  {
+   "op": "set",
+   "path": "activities.4.flow.2.parent",
+   "value": "Never press the real number during practice. Say the words aloud without dialling, or use a pretend phone. The first rule is simple. Never swim or paddle in a river alone. A grown-up must be right beside you, and must know the place. Wear a life jacket in a boat. The level of a river can rise within minutes, even under a clear sky. Rain upstream or a release of water from a dam can cause it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "Nashik, Nanded and Rajamahendravaram stand on the Godavari. Varanasi and Patna stand on the Ganga. Vijayawada is on the Krishna. Tiruchirappalli is on the Kaveri. Madurai is on the Vaigai. Guwahati is on the Brahmaputra."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

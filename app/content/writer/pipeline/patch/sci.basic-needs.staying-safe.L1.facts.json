@@ -1,0 +1,26 @@
+{
+ "unit": "sci.basic-needs.staying-safe.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.explanation",
+   "value": "He found the rule for how strongly gravity pulls, and the rule works for a falling pot and for the Moon. He later wrote that he had not found what causes the pull, and that he would not guess."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "When a herd senses danger, the grown elephants often gather round the calves. Each elephant's place in the ring helps to keep the others safe."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 3 Dec 2026: unverified, Childline 1098 is being joined with 112 in stages (nine states and union territories in the first phase, from 2023). Whether 1098 still answers on its own in every state was not confirmed.",
+    "Checked 3 Dec 2026: unverified, Childline's message to children that telling is the right thing was not found in an official source.",
+    "Founder decision, not a fact check: the gentle line on uneasy touch in the trusted grown-up card (not in the packet) is calm and non-graphic, and says to say no, move away and tell a trusted grown-up. Keep or remove it? Parents may wish to read that card first."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

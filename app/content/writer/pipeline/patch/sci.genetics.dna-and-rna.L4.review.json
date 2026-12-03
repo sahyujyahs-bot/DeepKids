@@ -1,0 +1,12 @@
+{
+ "unit": "sci.genetics.dna-and-rna.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Any two people on Earth have DNA that matches at roughly 999 bases in every 1,000. In 1972 the geneticist Richard Lewontin showed that about 85 parts in every 100 of all human variation is found between individuals inside any one population. Only a small part separates populations from different regions. Two neighbours can differ more from each other than either does from someone across the world. Skin colour depends on a small number of genes and changed many times as people moved to sunnier or cloudier places. It says nothing about other traits. There is no gene for a race, a caste, a religion or a nation. These are groupings made by people. In the past, false claims about heredity were used to treat some people as lesser. The DNA gives no support to any such ranking."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

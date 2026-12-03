@@ -1,0 +1,700 @@
+{
+ "id": "sci.plants.plant-senses.L4",
+ "title": "How plants sense and respond: light, gravity, touch and damage, and the instruments of J. C. Bose",
+ "level": 4,
+ "summary": {
+  "text": "A touch-me-not folds in a second when you brush the leaves. A moong shoot leans to a window over a day. A tamarind tree shuts their leaves every evening, even in a dark room. How does a plant, with no eyes, ears or nerves like ours, find out what is happening? In this lesson you test which colour of light a shoot follows, learn how plants sense gravity, touch and injury, and meet Jagadish Chandra Bose, who built machines in Kolkata to record what plants do.",
+  "art": "A touch-me-not with half the leaves folded, a seedling bending to a window, and a brass instrument with a fine lever touching a leaf."
+ },
+ "intro": {
+  "hook": "Stand a potted plant, or a tumbler of sprouted moong, beside a window for two days. Do not touch the plant. Then look at the stems from the side. Which way are they leaning? Now ask yourself: how did they find out where the window was?",
+  "text": "A plant cannot turn their head to look. Yet the stems lean to the light, the roots go down into the dark, and a climbing gourd finds the pole. A plant is sensing many things at once and answering each one. Plant scientists have spent about 150 years working out how. Some of what they found is settled. Some of it is still argued over hotly, including the biggest question of all: is a plant only reacting, or is somebody there?",
+  "art": "A tumbler of moong sprouts on a windowsill, all leaning the same way towards the glass."
+ },
+ "outcomes": [
+  "I can name at least six things a plant senses, and say how the plant responds to each.",
+  "I can tell a growing response from a quick movement, with an example of each.",
+  "I can explain how a shoot bends to light: where the sensing happens, what carries the message, and which colour of light matters.",
+  "I can explain how a root senses which way is down.",
+  "I can describe how a touch-me-not folds and how a Venus flytrap counts touches.",
+  "I can describe what happens inside a plant when a leaf is bitten.",
+  "I can say what J. C. Bose's crescograph and resonant recorder did, and why he needed to build them.",
+  "I can give both sides of the argument about whether plants have something like nerves and feelings."
+ ],
+ "explanations": [
+  {
+   "concept": "Plants sense many things, and answer each one",
+   "status": "defined",
+   "definition": "A stimulus is a change that a living being can sense. A response is what the living being does about it.",
+   "description": "Plants sense, decide and act. Plant scientists list more than fifteen kinds of thing a plant senses. These include the direction of light, its colour, the length of the night, gravity, touch, wind, heat and cold, water, salt, minerals in the soil, chemicals in the air, and injury. A plant has no single sense organ like an eye. The sensors are molecules inside ordinary cells, spread over the whole body. The response is usually a change in how the plant grows, or a movement, or a new chemical made in the leaves.",
+   "examples": [
+    "Stimulus: light from one side. Response: the shoot bends that way.",
+    "Stimulus: a touch on a touch-me-not. Response: the leaves fold within a second or two.",
+    "Stimulus: a caterpillar's bite. Response: the leaves make bitter chemicals within minutes."
+   ],
+   "perspectives": [
+    {
+     "who": "Plant scientists such as Anthony Trewavas, Stefano Mancuso and Monica Gagliano",
+     "explanation": "A plant weighs up many signals together and chooses between responses. That is behaviour, and it deserves the words we use for animals: sensing, deciding, remembering."
+    },
+    {
+     "who": "Plant scientists such as Lincoln Taiz",
+     "explanation": "These are automatic responses, built in over a long history. Words like 'decide' are only a manner of speaking, and may mislead."
+    }
+   ],
+   "art": "A plant in the centre with small arrows pointing in from icons all round: a sun, a moon, a downward arrow, a hand, wind lines, a water drop, a caterpillar.",
+   "context": "This card says what sensing and responding mean, and lists what plants are known to sense."
+  },
+  {
+   "concept": "Two ways to respond: by growing, and by quick movement",
+   "status": "defined",
+   "definition": "A tropism is a response in which a plant part grows towards or away from a stimulus. A nastic movement is a quick movement that goes the same way whatever side the stimulus comes from.",
+   "description": "Most plant responses are made by growing. A shoot bends to light because one side grows faster than the other. This takes hours, and the bend stays. A few responses are quick. A touch-me-not folds in one or two seconds. A Venus flytrap shuts in about a tenth of a second. These movements are made by water rushing out of some cells and into others, so that a joint goes limp or snaps over. They can be undone. The touch-me-not opens again in ten to twenty minutes.",
+   "examples": [
+    "Growing responses: a shoot to light, a root downwards, a tendril round a stick.",
+    "Quick movements: touch-me-not leaves folding, tamarind leaves closing at dusk, a flytrap snapping.",
+    "The sensitive plant's names say what they do: thottavadi in Malayalam, thotta-sinungi in Tamil, lajjabati in Bengali, chhui-mui in Hindi."
+   ],
+   "perspectives": [],
+   "one_view": "These two kinds of response are defined by how they are made, by growth or by water moving, and botanists agree on the difference.",
+   "art": "Left: a seedling bending slowly with a clock showing hours. Right: a touch-me-not leaf folding with a clock showing one second.",
+   "context": "This card sorts plant responses into slow ones made by growing and quick ones made by moving water."
+  },
+  {
+   "concept": "The tip senses the light, and a part lower down does the bending",
+   "status": "defined",
+   "definition": "Phototropism is growth towards light. In a grass seedling the light is sensed at the tip, and the bending happens lower down.",
+   "description": "In 1880 Charles Darwin and his son Francis grew canary grass seedlings beside a lamp. The shoots bent to the lamp. Then they tried covering parts. When they put a tiny cap of blackened glass or foil over the very tip, the shoot stayed straight. When they covered the lower part and left the tip bare, the shoot bent as usual. Yet the bend itself always formed lower down, below the tip. So the tip finds out where the light is, and something must travel down the shoot to tell the lower part to bend.",
+   "examples": [
+    "A shoot with a clear glass cap still bent. So the weight of the cap was not the reason.",
+    "A shoot with the tip cut off did not bend at all."
+   ],
+   "perspectives": [],
+   "one_view": "The experiment has been repeated in schools and laboratories for more than a century with the same result in grass seedlings. In other plants the sensing is spread further down the stem.",
+   "art": "Four grass seedlings beside a lamp: one bare and bending, one with a dark cap on the tip and straight, one with a clear cap and bending, one with a dark collar round the base and bending.",
+   "context": "This card tells of the experiment that showed sensing and bending happen in different parts of a shoot."
+  },
+  {
+   "concept": "Auxin: the messenger that makes the shady side grow faster",
+   "status": "defined",
+   "definition": "Auxin is a plant hormone that makes shoot cells grow longer. A hormone is a chemical made in one part of a living body that carries a message to another part.",
+   "description": "What travels down from the tip? In 1928 Frits Went, a young Dutch scientist, cut the tips off oat seedlings and stood them on small blocks of jelly for an hour. Then he threw the tips away. He placed a jelly block on one side of a cut seedling, in the dark. The seedling bent away from the block, as if lit from that side. Something had soaked from the tips into the jelly. Went named it auxin, from a Greek word for 'to grow'. When light falls from one side, more auxin gathers on the shady side. The cells there grow longer, and the shoot curves to the light.",
+   "examples": [
+    "Peter Boysen-Jensen in Denmark and Árpád Paál in Hungary did the experiments between 1910 and 1919 that led to this. Nikolai Cholodny in Ukraine reached the same idea as Went in the same years.",
+    "Auxin was first purified, in the 1930s, from human urine, because people pass out the auxin in the plants they eat."
+   ],
+   "perspectives": [
+    {
+     "who": "Went and Cholodny, in the late 1920s",
+     "explanation": "Light makes auxin move sideways to the shady side as it travels down."
+    },
+    {
+     "who": "Some later plant scientists, from the 1970s",
+     "explanation": "In some plants they could not measure more auxin on the shady side. They suggested that light also makes growth-slowing chemicals on the bright side. The auxin account has held up for most plants tested, but the details still differ between species."
+    }
+   ],
+   "art": "A seedling shown in close-up, lit from the right, with many small dots (auxin) gathered on the left side and the cells there drawn longer.",
+   "context": "This card names the messenger that carries the tip's news of light down the shoot."
+  },
+  {
+   "concept": "Plants bend to blue light, and they have about a dozen kinds of light sensor",
+   "status": "defined",
+   "definition": "A photoreceptor is a molecule that changes shape when light of a certain colour falls on it, and so starts a response.",
+   "description": "Sunlight is a mix of colours. A shoot does not bend to all of them. Shine red light from one side and the shoot grows straight up. Shine blue light and the shoot bends. In the 1990s, scientists in the laboratory of Winslow Briggs in California found the sensors for this. They are proteins named phototropins, and they answer only to blue. Plants have other sensors for other jobs. Phytochromes read red light. Cryptochromes read blue light for timing. Another sensor reads ultraviolet. The small weed thale cress has about a dozen kinds of photoreceptor. Your own eyes work with four or five.",
+   "examples": [
+    "Blue light from one side: the shoot bends. Red light from one side: the shoot does not bend, though leaves use red light well for making food.",
+    "A seed of lettuce or of many weeds sprouts after a flash of red light and stays asleep after a flash of deeper 'far-red' light."
+   ],
+   "perspectives": [],
+   "one_view": "The sensors have been found, named and their genes read. The count of 'about a dozen' is for one well-studied plant.",
+   "art": "A seedling between two lamps, a blue one on the left and a red one on the right, bending clearly towards the blue.",
+   "context": "This card shows that a plant senses different colours of light with different sensors, each for a different job."
+  },
+  {
+   "concept": "A plant can tell that neighbours are near, before they cast any shade",
+   "status": "defined",
+   "definition": "Shade avoidance is the faster upward growth of a plant that senses other plants close by.",
+   "description": "A green leaf soaks up red light and lets far-red light bounce off or pass through. Far-red is a deep red at the edge of what people can see. So the light near other plants has less red and more far-red than open sunlight. Phytochrome, one of the red sensors, measures this balance. In 1990 Carlos Ballaré and colleagues in Argentina showed that seedlings respond to far-red light bounced sideways off neighbours. At that stage the seedlings are still standing in full sun. They start to grow taller and thinner at once. The plant is reading a sign of shade that has not yet arrived.",
+   "examples": [
+    "Ragi or mustard sown too thickly grows tall, thin and weak, because every seedling senses the crowd.",
+    "Farmers and breeders have chosen wheat and rice plants that respond less to neighbours, so that the plants can be grown close together without falling over."
+   ],
+   "perspectives": [],
+   "one_view": "The experiment and the sensor are well established. How to describe it, as foresight or as a built-in rule, belongs to the wider debate in the first card.",
+   "art": "Two seedlings in full sun, one alone and short, the other beside a taller green plant and stretching upward, with wavy arrows of deep red light bouncing from the neighbour's leaf.",
+   "context": "This card shows how a plant uses the colour of light to sense other plants nearby."
+  },
+  {
+   "concept": "Plants measure the length of the night",
+   "status": "defined",
+   "definition": "Photoperiodism is the response of a plant to the length of day and night, which tells the plant the season.",
+   "description": "How does a plant know when to flower? In 1920 Wightman Garner and Harry Allard, in the United States, had a tobacco plant that would not flower in summer. They moved plants into a dark shed each afternoon to shorten the day, and the plants flowered. Later work showed that the plant really measures the unbroken dark. A flash of light in the middle of the night undoes it. The leaves do the sensing. They send a signal up to the growing tip, where flowers form. In the 1930s the Soviet scientist Mikhail Chailakhyan named this unseen signal florigen. The signal was found to be a small protein only in 2007.",
+   "examples": [
+    "Many old kinds of rice in South India flower only when nights grow long, after the monsoon.",
+    "Flower growers light chrysanthemum fields at night to hold back flowering until the season when prices are best.",
+    "The kurinji of the Nilgiris flowers once in twelve years. Nobody knows how these plants count the years."
+   ],
+   "perspectives": [],
+   "one_view": "Night-length measuring has been shown in hundreds of species, and the signal protein has been identified.",
+   "art": "A chrysanthemum plant beside a clock and a moon, with an arrow travelling from a leaf up to a bud at the tip.",
+   "context": "This card explains how a plant senses the season from the length of the night."
+  },
+  {
+   "concept": "Plants keep time with a clock inside them",
+   "status": "defined",
+   "definition": "A circadian clock is a timekeeper inside living cells that runs on a cycle of about 24 hours, even without light or dark to set it.",
+   "description": "A tamarind tree folds their small leaflets together at dusk and opens them at dawn. About 325 BCE a Greek ship's officer named Androsthenes wrote this down on an island in the Persian Gulf. It is the oldest record we have of a plant's daily movement. Are the leaves simply answering the sunset? In 1729 a French scientist, Jean-Jacques de Mairan, shut a touch-me-not in a dark cupboard. The leaves went on opening in the morning and closing in the evening, day after day, with no light to tell them. The plant keeps time from inside. Each cell holds a set of genes that switch each other on and off in a loop that takes about a day.",
+   "examples": [
+    "The rain tree is called thoongu moonji maram, 'sleepy-face tree', in Tamil, because the leaves droop shut at dusk.",
+    "Young sunflowers turn east before dawn, ahead of the Sun, as Stacey Harmer's team showed in 2016.",
+    "The same kind of clock in your cells makes you sleepy at night and gives you jet lag after a long flight."
+   ],
+   "perspectives": [],
+   "one_view": "The inner clock is found in plants, animals, fungi and some bacteria, and its genes are known.",
+   "art": "A touch-me-not inside a dark cupboard with the door ajar, leaves open, and a small clock on the shelf showing morning.",
+   "context": "This card shows that a plant's daily movements are run by a clock inside the plant."
+  },
+  {
+   "concept": "Roots grow down and shoots grow up, even on a spinning wheel",
+   "status": "defined",
+   "definition": "Gravitropism is growth in answer to gravity. Roots grow the way gravity pulls, and shoots grow the opposite way. Physicists can describe exactly how gravity acts, but have no final account of what gravity is.",
+   "description": "Lay a sprouted bean sideways in the dark. Within a day the root has turned down and the shoot has turned up. No light is involved. In 1806 an English gardener and scientist, Thomas Andrew Knight, wanted to prove that gravity was the cause. He fixed sprouting beans round the rim of a wheel and let a stream turn it fast, day and night. Spinning throws things outward, as you feel on a merry-go-round. On the wheel, every root grew outward and every shoot grew inward, towards the hub. The seedlings had treated the outward fling of the wheel as 'down'.",
+   "examples": [
+    "A potted plant knocked over sideways grows a bend in the stem and stands the tip up again within a few days.",
+    "On the International Space Station, where things float, roots grow in wandering directions unless a light is placed to guide the shoot."
+   ],
+   "perspectives": [],
+   "one_view": "Knight's result has been repeated many times and no other explanation fits it.",
+   "art": "A water wheel with sprouting beans fixed round the rim, every root pointing outward and every shoot pointing in to the hub.",
+   "context": "This card shows that plants sense gravity, and how that was first proved."
+  },
+  {
+   "concept": "Tiny grains of starch fall inside root cells and mark which way is down",
+   "status": "defined",
+   "definition": "A statolith is a heavy grain inside a cell that sinks to the lowest side and so shows the direction of gravity.",
+   "description": "How can a cell know down from up? The very tip of a root wears a root cap, a thimble of cells that protects it. In 1900 two scientists, Gottlieb Haberlandt in Austria and Bohumil Němec in Prague, each noticed that the cells in the middle of the cap hold heavy grains of starch. The grains sink to the bottom of each cell, like sand in a tilted jar. Tilt the root, and within minutes the grains settle on the new lowest side. Roots with the cap removed lose their sense of direction until a new cap grows. In 2023 teams in Japan and China found proteins that ride on the grains and mark the lowest side of the cell.",
+   "examples": [
+    "Thale cress plants bred to make no starch still sense gravity, but slowly and weakly.",
+    "Your inner ear senses tilt in a similar way, with tiny heavy crystals resting on sensitive hairs."
+   ],
+   "perspectives": [
+    {
+     "who": "Haberlandt and Němec in 1900, and most plant scientists today",
+     "explanation": "The falling starch grains are the sensor."
+    },
+    {
+     "who": "Scientists such as Randy Wayne and Mark Staves, in the 1990s",
+     "explanation": "The whole living content of a cell presses on the lower wall, and the cell senses that pressure. Starch grains only add weight. This would explain why plants without starch still respond a little."
+    }
+   ],
+   "art": "A root tip magnified to show cells, each with a cluster of dark grains resting on the cell's lower side. A second, tilted root shows the grains resettled.",
+   "context": "This card explains how a root cell senses the direction of gravity."
+  },
+  {
+   "concept": "A root tip senses water, hard objects and more",
+   "status": "defined",
+   "definition": "Hydrotropism is the growth of roots towards wetter soil.",
+   "description": "Gravity is only one of the things a root attends to. A root grows towards damp soil and away from dry soil. In 2017 Daniela Dietrich and colleagues showed that this sensing happens a little behind the tip, in the zone where the root is lengthening, and does not need the root cap. A root that meets a stone bends, slides along it and turns down again at the edge. Roots also sense salt, minerals and the roots of other plants. All of this is weighed against gravity. A root will grow sideways, or even upward, to reach water.",
+   "examples": [
+    "Roots of a peepal or banyan seedling on a wall follow a leaking pipe for metres.",
+    "In the last paragraph of his 1880 book, Charles Darwin wrote that the tip of a root, taking in many signals and directing the parts behind, acts like the brain of one of the lower animals."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin in 1880, and František Baluška and Stefano Mancuso today",
+     "explanation": "The root tip is a command centre. It gathers many kinds of information and settles on one direction."
+    },
+    {
+     "who": "Many plant scientists",
+     "explanation": "Each cell responds to what reaches it, and the root's path is the sum. No centre is needed, and 'brain' is the wrong picture."
+    }
+   ],
+   "art": "A root growing down, bending sideways round a stone, then curving towards a patch of darker, wet soil.",
+   "context": "This card shows that roots sense several things besides gravity and balance them."
+  },
+  {
+   "concept": "How a touch-me-not folds: water leaves a joint, and an electric signal spreads",
+   "status": "defined",
+   "definition": "A pulvinus is a swollen joint at the base of a leaf or leaflet. The leaf moves when cells on one side of the pulvinus lose water.",
+   "description": "At the base of every leaflet and every leaf stalk of a touch-me-not is a small swelling, the pulvinus. Its cells are normally plump with water, and they hold the leaf out. A touch sets off a tiny electric signal. Charged particles of potassium and chloride rush out of the cells on one side of the joint, and water follows them out. Those cells go limp in about a second, and the leaf drops. The electric signal runs along the stalk at about two to three centimetres each second. That is why the leaflets close in a row, pair after pair.",
+   "examples": [
+    "Touch gently at the tip of one leaf and only a few leaflets close. Pinch harder, or hold a lit incense stick near, and the signal can travel to other leaves.",
+    "The leaves open again after ten to twenty minutes, as the cells pump the particles back in and water returns."
+   ],
+   "perspectives": [],
+   "one_view": "The steps have been measured with fine electrodes and are agreed. Why the plant folds, and what the plant experiences, are separate questions.",
+   "art": "A touch-me-not leaf with a magnified circle on the joint at its base, showing plump cells on top and shrunken cells below, and drops of water moving out.",
+   "context": "This card explains the mechanism of the touch-me-not's quick folding."
+  },
+  {
+   "concept": "A Venus flytrap counts touches",
+   "status": "defined",
+   "definition": "An action potential is a brief electric pulse that travels across cells. Animal nerves and some plant cells both produce them.",
+   "description": "The Venus flytrap grows in bogs in the United States and catches insects in leaves that shut like a book. Each half of the trap has three or four stiff hairs. One touch on a hair does nothing. A second touch within about half a minute snaps the trap shut. A raindrop touches once. A walking fly touches twice. In 1873 the English doctor John Burdon-Sanderson, at Darwin's request, laid wires on a trap and recorded an electric pulse at each touch. It was the first action potential found in a plant. In 2016 Rainer Hedrich's team in Germany showed that the trap goes on counting. After about five touches from the struggling insect, the trap starts making digestive juices.",
+   "examples": [
+    "The trap closes in about a tenth of a second, among the fastest movements made by any plant.",
+    "In 2018 Ken Yokawa and colleagues showed that ether, and other drugs that put people to sleep for operations, also stop the flytrap and the touch-me-not from responding until the drug wears off."
+   ],
+   "perspectives": [
+    {
+     "who": "Rainer Hedrich and colleagues",
+     "explanation": "The plant counts and remembers for a short time. Each pulse leaves a little more calcium in the cells, and the response starts when enough has built up."
+    },
+    {
+     "who": "Scientists wary of the word 'count'",
+     "explanation": "A bucket that tips when the second cup of water is poured in is not counting. The trap adds up a chemical, and a threshold is crossed."
+    }
+   ],
+   "art": "An open Venus flytrap with a fly stepping on the hairs, and above it the numbers 1 and 2 with a small lightning mark at each.",
+   "context": "This card shows a plant that responds only to the second touch, and the electric pulse behind it."
+  },
+  {
+   "concept": "A tendril feels a stick and coils round it",
+   "status": "defined",
+   "definition": "Thigmotropism is growth in answer to touch. A tendril is a thin, thread-like part that a climbing plant uses to hold on.",
+   "description": "Bitter gourd, ridge gourd, pumpkin and grape climb with tendrils. A young tendril sweeps slowly round in circles as it grows. When one side rubs against a stick, the cells on the touched side grow less and the cells on the far side grow more. The tendril curls towards the stick and wraps round it. Then the rest of the tendril twists into a spring, which pulls the plant close and gives a little in the wind. Charles Darwin tested passionflower tendrils. A loop of thread weighing only a milligram or two was enough to start the curl, and it began within half a minute.",
+   "examples": [
+    "Darwin noticed that raindrops falling on a tendril did not make it coil. Only a rub or a steady press did.",
+    "In 2015 Yuya Fukano and Akira Yamawo in Japan reported a vine whose tendrils coil readily round other plants but avoid coiling round stems of the same plant."
+   ],
+   "perspectives": [],
+   "one_view": "Tendril coiling is easy to see and has been measured for 150 years. How a tendril tells a rub from a raindrop is only partly understood, and is in the open questions.",
+   "art": "A bitter gourd vine with one tendril reaching in a circle, one just touching a stick, and one wound tightly with a spring-shaped coil behind it.",
+   "context": "This card shows a slow response to touch that lets climbing plants hold on."
+  },
+  {
+   "concept": "When a leaf is bitten, a wave of signal crosses the whole plant",
+   "status": "defined",
+   "definition": "A wound signal is a message that spreads from an injured part of a plant to the uninjured parts, which then prepare their defences.",
+   "description": "A plant cannot run from a caterpillar. In 2018 Masatsugu Toyota and Simon Gilroy, working in the United States, bred thale cress plants whose cells glow under a special lamp when calcium rises inside them. Then they let a caterpillar bite one leaf, and filmed. A wave of light spread from the bite, down the leaf stalk and out into the other leaves, at about one millimetre each second. Within a couple of minutes, far leaves were switching on defence. They make a hormone named jasmonic acid, and then bitter or poisonous chemicals. The wave is set off by glutamate, a small molecule spilled from torn cells. Animal nerves use glutamate to signal too.",
+   "examples": [
+    "In 2014 Heidi Appel and Rex Cocroft played recordings of caterpillar chewing to plants through tiny vibrators. Those plants later made more defence chemicals than plants played wind or insect song.",
+    "Tomato leaves bitten by a caterpillar make a substance that upsets the caterpillar's digestion."
+   ],
+   "perspectives": [],
+   "one_view": "The films and measurements are published and have been repeated. What the plant experiences during the wave is a separate question, taken up in a later card.",
+   "art": "A small rosette plant in the dark with a caterpillar on one leaf, and a glowing green wave spreading from the bite along the veins into the other leaves.",
+   "context": "This card shows how a plant senses damage and warns their own other leaves."
+  },
+  {
+   "concept": "Jagadish Chandra Bose asked whether plants respond as animals do",
+   "status": "defined",
+   "definition": "Jagadish Chandra Bose was an Indian physicist and plant scientist who, from about 1900, measured the responses of plants with instruments he designed.",
+   "description": "Bose was born in 1858 in Bengal, in a town now in Bangladesh. He taught physics at Presidency College in Kolkata. Indian professors were then paid far less than British ones. Bose is reported to have refused his whole salary for three years in protest, until he was paid equally. In 1895 he sent and received very short radio waves across a hall and through walls, among the first people anywhere to do so. Then he turned to a question that few physicists would touch. When a plant is touched, heated, cut or poisoned, does anything happen inside like what happens in an animal's muscle and nerve? To find out, he needed to measure movements and electric changes too small and too quick for anyone to see.",
+   "examples": [
+    "His instruments were built in Kolkata by local craftsmen, working to his drawings.",
+    "Abala Bose, an educator who started schools for girls, travelled with him and helped to found the Bose Institute in 1917."
+   ],
+   "perspectives": [],
+   "one_view": "These are facts of his life from records of the time. Where an account is reported and not certain, the card says so.",
+   "art": "A man in a laboratory in early 1900s Kolkata, beside a table of brass instruments and a potted touch-me-not, with a craftsman filing a small part at a bench.",
+   "context": "This card introduces J. C. Bose and the question that led him to build instruments for plants."
+  },
+  {
+   "concept": "The crescograph made a plant's growth visible within seconds",
+   "status": "defined",
+   "definition": "The crescograph is an instrument, invented by J. C. Bose, that magnifies the growth of a plant about ten thousand times and draws it as a line.",
+   "description": "A moong shoot that grows two centimetres in a day lengthens by about one four-thousandth of a millimetre each second. No eye can see that. To test whether a chemical speeds or slows growth, scientists had to wait days. Bose joined the plant's tip by a thread to a light lever. The far end of that lever moved a second lever. Together they magnified the movement about 10,000 times. The last tip traced a line of dots on a plate of smoked glass. Now growth showed within seconds. He could add a drop of something to the water, or heat the air, and watch the line steepen or flatten almost at once.",
+   "examples": [
+    "With 10,000 times magnification, a real growth of one thousandth of a millimetre moves the pointer one centimetre.",
+    "He recorded growth stopping under a poison and starting again when the poison was washed out.",
+    "A later version, using a magnet and a beam of light, is said to have magnified up to a crore times."
+   ],
+   "perspectives": [],
+   "one_view": "The instrument survives at the Bose Institute in Kolkata and its working is not in dispute.",
+   "art": "A plant with a thread from the shoot tip to a system of two fine levers, the second lever's point marking a dotted rising line on a dark glass plate.",
+   "context": "This card explains what the crescograph did and why it mattered."
+  },
+  {
+   "concept": "The resonant recorder timed a touch-me-not's response to a hundredth of a second",
+   "status": "defined",
+   "definition": "The resonant recorder is an instrument, invented by J. C. Bose, in which a vibrating pointer taps a moving plate, so that a leaf's movement is recorded without drag and with exact timing.",
+   "description": "A falling leaflet is very weak. If a pen dragged along paper, the rubbing would slow the leaf and spoil the record. Bose's answer was a pointer that vibrated at a steady rate, for example a hundred times a second. It only tapped the smoked glass, leaving a row of dots, and never dragged. The gaps between dots also gave the time. With this he measured how long a touch-me-not waits between a tiny electric shock and the first movement. It was about a tenth of a second. He measured how fast the signal runs along the stalk. He also showed that cold, tiredness and drugs slow a plant's response, as they slow a frog's muscle.",
+   "examples": [
+    "He recorded the telegraph plant, whose small side leaflets jerk up and down every few minutes without any touch.",
+    "Another instrument marked the temperature at which a heated plant gave a sudden spasm, close to 60 degrees Celsius."
+   ],
+   "perspectives": [],
+   "one_view": "How the recorder works and what it measured are documented in his books of 1913 and later. What the measurements mean is argued in the next card.",
+   "art": "A touch-me-not leaf linked by a thread to a vibrating wire pointer that taps a row of dots on to a sliding dark glass plate.",
+   "context": "This card explains how Bose recorded quick plant movements without disturbing them."
+  },
+  {
+   "concept": "Was Bose right? What held up, what did not, and what is still argued",
+   "status": "debated",
+   "definition": "Bose claimed that plants have a system that carries excitation as animal nerves do. Scientists then and now have accepted parts of his work and rejected others.",
+   "description": "In 1901 Bose showed his results in London. Some leading physiologists objected strongly. The best known was John Burdon-Sanderson, the same man who had recorded the flytrap's pulse. They did not accept that plants in general carry electric signals, and a paper Bose had sent to the Royal Society is reported to have been held back. He published his work in books. For decades afterwards, most Western textbooks left him out. Today his main finding is accepted. Plants do carry electric signals over long distances. Other claims of his have not lasted.",
+   "examples": [
+    "Held up: electric signals travel through ordinary plants, and plants respond to drugs and fatigue.",
+    "Not held up: his idea that water rises in a stem because living cells pump in pulses. Water is pulled up from the leaves.",
+    "Still argued: whether these signals mean that a plant feels."
+   ],
+   "perspectives": [
+    {
+     "who": "J. C. Bose, in his books from 1902 to 1926",
+     "explanation": "The plant has a nervous mechanism. Living things, plant and animal, share one way of responding, and he saw this as a sign of a unity running through all of nature."
+    },
+    {
+     "who": "John Burdon-Sanderson, Augustus Waller and other physiologists in London, in 1901",
+     "explanation": "Electric responses belong to special tissues, such as animal nerve and the flytrap. A physicist's records from ordinary plants could be mere physical effects in wet tissue."
+    },
+    {
+     "who": "Later reviewers such as Virginia Shepherd in 2005 and P. N. Tandon in 2019",
+     "explanation": "On electric signalling, Bose was decades ahead and was treated unfairly. On some matters he reached further than his evidence. Both things are true."
+    }
+   ],
+   "art": "A lecture hall in 1901 with a man demonstrating an instrument attached to a plant, some listeners leaning in and others with arms folded.",
+   "context": "This card weighs how Bose's claims were received and how they look today."
+  },
+  {
+   "concept": "Do plants have something like nerves?",
+   "status": "debated",
+   "definition": "Plants carry electric and chemical signals over long distances, but have no nerve cells. Scientists disagree about whether the likeness to an animal's nervous system is deep or only on the surface.",
+   "description": "An animal's nerve carries pulses at up to about 100 metres each second. A plant's pulses travel a few millimetres or centimetres each second, mostly along the phloem, the tubes that carry sugar. Plants make many of the same small molecules that animal nerves signal with, including glutamate. Drugs that put animals to sleep still a touch-me-not. Is this the same kind of system built from different parts, or only a likeness? In 2006 a group of scientists proposed a new field named 'plant neurobiology'. The next year 36 plant scientists signed a letter saying the name was misleading.",
+   "examples": [
+    "A sponge is an animal with no nerve cells at all, yet a sponge senses touch and closes their pores.",
+    "A single-celled Paramecium backs away from an obstacle using an electric pulse across the cell's skin."
+   ],
+   "perspectives": [
+    {
+     "who": "Eric Brenner, Stefano Mancuso, František Baluška and others, in 2006",
+     "explanation": "Plants take in information, carry it electrically and chemically, and act on it as a whole. Study them with the questions we ask of nervous systems."
+    },
+    {
+     "who": "Amedeo Alpi and 35 other plant scientists, in 2007",
+     "explanation": "Plants have no nerve cells, no junctions between them and no brain. Borrowing those words adds confusion and no knowledge."
+    },
+    {
+     "who": "Biologists who study the earliest animals",
+     "explanation": "Electric signalling is far older than nerves. Nerves are one way of doing it, and plants have another. Neither is a lesser copy of the other."
+    }
+   ],
+   "art": "Side by side, an outline of a person with nerves drawn in yellow and an outline of a plant with the sugar tubes drawn in yellow, with a small pulse mark travelling along each.",
+   "context": "This card gives the argument about whether a plant's signalling should be compared to a nervous system."
+  },
+  {
+   "concept": "Plants respond to some sounds, and make sounds too",
+   "status": "debated",
+   "definition": "Sound is a vibration travelling through air, water or solid things. Some experiments show plants responding to particular vibrations.",
+   "description": "A vibration is a kind of touch, so perhaps it is not strange that plants respond to some. The chewing recordings in an earlier card are one case. In 2019 a team led by Lilach Hadany in Israel played the hum of a flying bee to evening primrose flowers. Within three minutes the flowers' nectar was sweeter. In 2023 the same group put microphones near tomato and tobacco plants in a quiet box. Plants that were dry or had a cut stem gave off clicks, about 30 to 50 an hour, too high for human ears. Well-watered plants gave almost none.",
+   "examples": [
+    "The clicks are thought to come from air bubbles forming and bursting in the water tubes of a thirsty stem.",
+    "A bat, a moth or a mouse a few metres away could hear clicks of that pitch."
+   ],
+   "perspectives": [
+    {
+     "who": "Lilach Hadany and colleagues",
+     "explanation": "Plants may be listening for pollinators, and other beings may be listening to plants. This could be a whole hidden layer of signals."
+    },
+    {
+     "who": "Other plant scientists",
+     "explanation": "The clicks are a side effect of drying, like a creaking door. The nectar result needs repeating by other laboratories. Nobody has yet shown that any plant or animal uses the clicks."
+    }
+   ],
+   "art": "A drooping tomato plant in a box with a small microphone beside it, and short sharp sound marks coming from the stem.",
+   "context": "This card reports new and unsettled findings about plants and sound."
+  },
+  {
+   "concept": "People use what plants sense: in farms, in space and in robots",
+   "status": "defined",
+   "definition": "Knowing what a plant senses lets people steer how the plant grows, and gives engineers ideas for machines.",
+   "description": "Gardeners dip a cutting in rooting powder before planting. The powder holds a man-made auxin, which tells the cut stem to grow roots. Growers who raise vegetables indoors use lamps that give mostly red and blue light, the colours plants use and sense most. On the International Space Station, lettuce has been grown under such lamps since 2014, with the light set above so that the shoots know which way to grow. Engineers copy plants too. In Italy, Barbara Mazzolai's team built a robot root. It grows at the tip by adding material, senses water and hard objects, and steers through soil as a root does.",
+   "examples": [
+    "A weedkiller named 2,4-D is a man-made auxin. In large amounts it makes broad-leaved weeds grow themselves to death, while grasses such as wheat are harmed far less. Its effects on health and on other living beings are argued over.",
+    "In 2017 a team at Stanford University made a soft tube robot that 'grows' forward like a vine and can pass through rubble."
+   ],
+   "perspectives": [],
+   "one_view": "These uses exist and work. The arguments about weedkillers are about safety and are not about how plants sense.",
+   "art": "Three small scenes: a hand dipping a stem cutting into powder, lettuce under red and blue lamps inside a spacecraft, and a robot root tip bending round a stone in soil.",
+   "context": "This card shows how knowledge of plant senses is put to use."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "East-facing sunflowers get more visits from bees.",
+   "evidence": "In 2016 Hagop Atamian, Stacey Harmer and colleagues turned some pots of grown sunflowers to face west. The east-facing flowers heated up faster in the morning sun and received about five times as many bee visits. When the west-facing flowers were heated with a small heater, their visits rose."
+  },
+  {
+   "text": "A plant that is touched or shaken often grows shorter and sturdier.",
+   "evidence": "In 1973 Mark Jaffe gave this a name, thigmomorphogenesis, after showing that seedlings rubbed gently for a few seconds a day grew noticeably shorter and thicker than untouched ones. In 1990 Janet Braam and Ronald Davis found genes that switch on within minutes of a touch."
+  },
+  {
+   "text": "Plants sense heat with one of their light sensors.",
+   "evidence": "In 2016 two teams, including those of Philip Wigge in Britain and Jorge Casal in Argentina, reported that phytochrome B, a red-light sensor, also changes with temperature. On hotter nights this sensor switches off sooner, and the plant grows longer stems. So one molecule reports both light and heat."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Plants are passive. They grow, but they do not behave.",
+   "who": "A view going back to Aristotle, about 350 BCE, and held by most European botanists until the late 1800s",
+   "for": "Plants stay in one place, and most of what they do is too slow for us to notice. Aristotle gave plants the power to feed and grow, and gave sensing only to animals.",
+   "against": "Every card in this lesson is a case of a plant sensing a change and doing something about it, often within seconds or minutes. Time-lapse films make the behaviour plain.",
+   "status": "rejected",
+   "context": "The old picture of plants as living things that only grow. It lasted two thousand years and still shapes how people speak about plants."
+  },
+  {
+   "claim": "A touch-me-not folds in order to frighten off animals who would eat the leaves.",
+   "who": "Many botanists, as the most likely explanation",
+   "for": "Folded leaves look smaller and wilted, the thorny stem shows, and the sudden movement may shake off insects. In one 2011 study by Katherine Jensen and colleagues, plants in dim light, who can less afford to stop making food, reopened sooner. That suggests the plant weighs the risk against the cost.",
+   "against": "Few field studies have counted whether folding really leads to fewer bites. Other ideas, such as shedding raindrops or saving water in strong wind, have not been ruled out.",
+   "status": "debated",
+   "context": "A reasonable explanation that is often stated as fact. The evidence is thinner than most books suggest."
+  },
+  {
+   "claim": "Bose was ignored only because he was Indian.",
+   "who": "Some popular accounts of his life",
+   "for": "He worked under colonial rule, was paid less, and met open prejudice. His plant results were dismissed by men who had not repeated them.",
+   "against": "His radio work was praised and published in London. Some of the resistance was to a physicist entering physiology, and some of his claims went further than his evidence. Historians such as Subrata Dasgupta describe both prejudice and real scientific disagreement.",
+   "status": "debated",
+   "context": "A claim about why a scientist's work was sidelined. The honest answer has more than one cause."
+  },
+  {
+   "claim": "Because plants carry electric signals and respond to anaesthetics, plants feel pain.",
+   "who": "Some writers on plant intelligence. Bose himself spoke of plants' feelings",
+   "for": "Plants are living beings who sense injury and respond to it with their whole body. The same drugs that remove feeling in animals stop plant responses.",
+   "against": "Anaesthetics also stop single cells and bacteria from responding, so their effect does not prove feeling. Science has no instrument that detects inner experience in anyone. So the claim cannot at present be tested for plants, and neither can its denial.",
+   "status": "debated",
+   "context": "A question at the edge of what science can test. It is here because it is the question children ask first."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The shoot bent to blue light and ignored red light that looked just as bright to you. Does the shoot sense the same light that you see?",
+   "kind": "deep",
+   "hint": "Think about what each of you would say is 'there' in the red-lit box."
+  },
+  {
+   "q": "A Venus flytrap acts on the second touch and not the first. Is that counting, remembering, or neither?",
+   "kind": "deep",
+   "hint": "Decide what you would need to see before you would call something counting in a small child."
+  },
+  {
+   "q": "Scientists can describe every step by which a touch-me-not folds. They can also describe every step by which your hand jumps back from a hot pan. Does describing the steps tell us whether anything is felt?",
+   "kind": "deep",
+   "hint": "Ask what the description of your hand leaves out, and whether it is left out for the plant too."
+  },
+  {
+   "q": "A plant has no single place where all the signals come together, as far as anyone has found. Can there be a 'someone' with no centre?",
+   "kind": "deep",
+   "hint": "Think of a flock of birds turning together, or an ant colony choosing a nest."
+  },
+  {
+   "q": "Bose built instruments because plants respond too slightly and too slowly for our eyes. What else might be happening around you that is too slow, too fast or too small for you to notice?",
+   "kind": "big",
+   "hint": "Think of things that only show up in time-lapse or slow-motion films."
+  },
+  {
+   "q": "If plants sense injury, does that change how people should treat them? People must eat plants to live.",
+   "kind": "big",
+   "hint": "Think about the difference between using and wasting, and about how different traditions have answered."
+  },
+  {
+   "q": "Experts dismissed Bose's results without repeating his experiments. How should a scientist respond to a result that seems impossible?",
+   "kind": "big",
+   "hint": "List what it would cost to check, and what it would cost to be wrong either way."
+  },
+  {
+   "q": "A plant senses more than fifteen kinds of thing, and you sense many kinds too, but they are not the same list. Is there a world as it really is, apart from what any living being senses?",
+   "kind": "deep",
+   "hint": "Try to describe a ripe mango without using anything that a sense tells you."
+  }
+ ],
+ "story": {
+  "title": "Do Not Wake the Tamarind",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a village near Sholavandan in Madurai district, Tamil Nadu, where betel vines are grown. The people are imagined. What is real: tamarind leaflets fold at dusk, and the Greek officer Androsthenes recorded this about 325 BCE. De Mairan's cupboard experiment was done in 1729. A touch-me-not folds when water leaves the cells of a joint, and an electric signal runs along the stalk. Ether stops the folding for a time. A gourd tendril coils round what it rubs against. In many Indian homes people are told not to pluck leaves or flowers after sunset. Nobody has a way to measure what a plant experiences.",
+  "text": [
+   "The lamp had just been lit when Thenmozhi, who was nine, reached up for a sprig of curry leaves.",
+   "'Leave them,' said Pechiamma paatti from the step. 'The plants are asleep. We do not pluck after dark.'",
+   "Thenmozhi's cousin Anbu, who was eleven and knew everything, snorted. 'Plants do not sleep, paatti. That is only something people say.'",
+   "Their older cousin Kayal was home from college in Madurai, where she studied plants. She was shelling groundnuts and did not look up. 'Before you decide, go and look at the tamarind.'",
+   "They went to the edge of the betel garden. In the last grey light the big tamarind looked thinner than at noon. Thenmozhi pulled down a twig. Every feathery leaf had shut, the small leaflets pressed together in pairs like hands.",
+   "'A Greek sailor wrote that down two thousand three hundred years ago,' said Kayal, coming up behind them. 'He thought it worth telling his king.'",
+   "'They close because the light goes,' said Anbu. 'That is not sleeping. That is like a door swinging shut.'",
+   "'A Frenchman thought the same,' said Kayal. 'So he shut a touch-me-not in a dark cupboard for days. No sunrise, no sunset. The leaves still opened every morning and closed every evening. The plant was keeping time from inside. You do the same. That is why you get sleepy at nine even with the lamp on.'",
+   "Anbu had no answer to that, which was rare.",
+   "A touch-me-not was growing by the well. Thenmozhi crouched and ran a finger along one leaf. The leaflets folded, pair after pair, and the whole stalk sank. 'She is frightened,' said Thenmozhi.",
+   "'She is not frightened,' said Anbu. 'Kayal akka, tell her. It is water.'",
+   "'It is water,' Kayal agreed. 'There is a tiny joint at the bottom of each leaflet. When you touch the leaf, an electric signal runs down the stalk, faster than an ant walks. Salts rush out of the cells on one side of each joint. Water follows the salts. The cells go soft, and the leaf drops.'",
+   "'So, only water,' said Anbu. 'Nobody is frightened.'",
+   "Paatti had come slowly down from the step with the lamp. 'Thenmozhi. Yesterday you touched the hot dosa pan.'",
+   "'I pulled my hand away fast.'",
+   "'Kayal, tell them how.'",
+   "Kayal smiled a little. 'A signal ran up a nerve in your arm. It crossed over in your backbone. Another signal ran down to a muscle, and salts moved in the muscle's cells. The muscle pulled. All of that happened before you even knew it was hot.'",
+   "'Only salts and signals,' said paatti. 'So nobody was hurt?'",
+   "'I was hurt!' said Thenmozhi. 'It still stings.'",
+   "'Then knowing how a thing works does not tell you whether somebody felt it,' said paatti. 'I learned to leave the plants alone at night from my grandmother, and I never needed a college to tell me why.'",
+   "'But paatti,' said Kayal gently, 'that goes both ways. I can show you the signal in the touch-me-not. I cannot show you a feeling. I cannot show you Thenmozhi's either. I only believe her because she says so, and because I am built like her. The plant is not built like us, and does not say anything. A man in Kolkata named Bose made machines to let plants write their own lines on glass. He believed they felt. Other scientists read the same lines and said they proved nothing of the kind. A hundred years later we are still arguing.'",
+   "'Give a touch-me-not ether, the stuff that made people sleep for operations, and the leaves will not fold when touched,' she added. 'Take the ether away and the leaves fold again. The same ether puts you to sleep. What that means, nobody knows.'",
+   "Thenmozhi looked at the folded leaf. Then she looked along the fence, where a bitter gourd vine had sent out a thin green tendril that morning. It had been waving in the air at breakfast. Now it was wound three times round the wire.",
+   "'That one found the wire by touching,' she said. 'In the dark. With no eyes.'",
+   "She stood up and did not take the curry leaves. On the way back she passed under the tamarind, and without quite meaning to, she walked more softly."
+  ],
+  "epiphany": "Explaining the steps of a response, in a plant or in a person, does not settle whether anything is felt. We believe in each other's feelings because we are alike and can say so, and a plant is neither like us nor able to say.",
+  "ask": [
+   "Anbu says the touch-me-not is 'only water'. Paatti says knowing how something works does not tell you whether it is felt. Who do you agree with more, and why?",
+   "Kayal says she believes Thenmozhi's pain because Thenmozhi says so and is built like her. Is that a good enough reason? What about a baby, or a dog?",
+   "Why do you think Thenmozhi walked more softly under the tamarind?",
+   "What experiment would you want to do to find out more, even if it could not settle the question?"
+  ],
+  "art": [
+   "A girl reaching for a curry leaf sprig at dusk while an old woman on a doorstep lifts a hand to stop her, a small oil lamp beside her.",
+   "A close view of a tamarind twig at dusk with every pair of leaflets pressed shut.",
+   "A touch-me-not by a stone well, half the leaves folded, with a child's finger just lifted away.",
+   "An old woman holding a lamp, a college student and two children standing in a ring in a dark garden.",
+   "A bitter gourd tendril wound three times round a fence wire."
+  ]
+ },
+ "how_we_found_out": {
+  "context": "How did people find out that a plant senses light in one place and bends in another? This card tells the true story, and the older idea that fitted what people saw.",
+  "story": "Until the late 1800s, most botanists explained a shoot's bend to light very simply. Light acts directly on the stem. The lit side is slowed or dried by the light, the shaded side grows on, and so the stem curves. It fitted what anyone could see, since the bend is on the stem and the light falls on the stem. In 1880 Charles Darwin, then 71, and his son Francis published their experiments with caps and collars on grass seedlings. They concluded that the tip senses the light and sends 'some influence' down to the part that bends. The leading plant scientist of Europe, Julius Sachs in Germany, was scornful. He wrote that the Darwins were amateurs working in a country house with poor methods. But others followed the clue. Between 1910 and 1919, Peter Boysen-Jensen in Denmark and Árpád Paál in Hungary showed that the influence could pass through a slice of jelly and not through a sheet of mica, a thin mineral. So it had to be a chemical. In 1928 Frits Went, doing army service by day and experiments at night in his father's laboratory in the Netherlands, caught the chemical in jelly blocks and named it auxin.",
+  "who": "Charles Darwin and Francis Darwin, Julius Sachs, Peter Boysen-Jensen, Árpád Paál, Frits Went, Nikolai Cholodny",
+  "when": "1880 to 1928",
+  "wrong_idea": "Light bends a stem by acting directly on the part that bends. It was believable because the light falls on the stem and the stem is what curves.",
+  "art": "An elderly man and a younger man at a table of potted grass seedlings beside an oil lamp, one of them fitting a tiny cap on a seedling with tweezers."
+ },
+ "roots": {
+  "context": "We have been learning how a plant senses light, gravity, touch and injury. Now we ask what this tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Colour Window Test, the red window and the blue window looked about equally bright to you. The moong shoots bent to the blue window and grew straight up beside the red one. Yet leaves use red light to make food, and another sensor in the same shoot reads red light to judge shade. So a plant has no one sense called 'sensing light'. Each sensor answers one narrow question, and your own eyes work the same way.",
+   "habit": "We say 'the plant senses light' and 'I see the light', as if light were one thing and sensing it were one act. That habit makes us think a sense simply shows what is there. The test shows a shoot standing in bright red light and behaving, for bending, as if in the dark.",
+   "evidence": "In the Colour Window Test the shoots behind blue film leaned to the window within a day or two, and the shoots behind red film grew upright. The films were over the same size of window, facing the same sky."
+  },
+  "three": {
+   "who_am_i": "You sense the world through sensors too, and each of yours also answers a narrow question. Your eyes have no sensor for ultraviolet, which a bee sees, or for the far-red that a seedling reads. So what you call 'what is there' is the part of the world your body asks about. Knowing this, you can hold your own view more lightly.",
+   "what_is_life": "Every living being tested so far senses their surroundings and answers. A root does it, a flytrap does it and you do it. The parts are different, and the electric pulses and many of the small molecules are shared. Sensing and responding look like something life does everywhere, in every body it has.",
+   "what_is_this_world": "The same sunlight is 'which way is the sky?' to a shoot, 'is a neighbour near?' to a leaf, 'what season is it?' to a bud, and 'what colour is that?' to you. One world is being read in many ways at once. No single reading is the whole of it."
+  },
+  "thread": "A moong shoot and a child stood at the same window in the same light. The shoot found blue and bent. The child found red and blue and saw two colours of equal brightness. Neither was wrong, and neither had the whole of the light. Bose's instruments showed that a plant answers a touch with the same kind of electric pulse an animal uses. So the differences between us and plants are real, and under them is a shared way of meeting the world. Consciousness is the ground from which the shoot, the child and the light all arise, and each sense is that one ground meeting itself from a different side. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The Mahabharata, Shanti Parva, the dialogue of the sages Bhrigu and Bharadvaja",
+    "teaching": "Bharadvaja asks whether trees are alive. Bhrigu answers that trees wither in heat, so they feel touch. A creeper winds round a tree and finds the way, so they see. They take in good and bad smells, drink through their roots, and know pleasure and pain. So trees have life and are not without awareness.",
+    "link": "Bhrigu reasons from what plants do to what plants sense, which is the method of this lesson. The science has confirmed the responses he lists. Whether they come with pleasure and pain is exactly what scientists still cannot test."
+   },
+   {
+    "source": "The Acharanga Sutra, the oldest of the Jain scriptures, in its first book",
+    "teaching": "As a person is born, grows, has awareness, falls sick when cut and needs food, so does a plant. One who understands this will not harm plants carelessly.",
+    "link": "The teaching draws a line of likeness between the plant's body and ours. Bose's records of plants slowed by cold, tired by repeated shocks and stilled by drugs gave that likeness numbers. The ethical step is the teaching's own."
+   },
+   {
+    "source": "J. C. Bose, his lecture at the Royal Institution in London, May 1901",
+    "teaching": "He ended by saying that in the records of living and non-living things he saw one phenomenon, and that this brought to his mind what his ancestors had declared on the banks of the Ganga thirty centuries before: that those who see the One in all the changing forms of this universe hold the eternal truth.",
+    "link": "Here a scientist says plainly where his science pointed him. His listeners could accept his measurements and still decline his conclusion, and many did."
+   }
+  ],
+  "science": [
+   {
+    "text": "Plants sense light of several colours, gravity, touch and injury with known sensor molecules, and carry electric signals between their parts.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether any of this is accompanied by experience in the plant is not something science can currently measure.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Lincoln Taiz and seven other plant scientists, writing in 2019, and Aristotle long before them",
+   "view": "Taiz and colleagues argue that feeling needs a brain of a certain complexity, which plants lack, and that plants have had no need for it since they cannot flee. On this view a plant's responses are real and remarkable, but nobody is home. Aristotle likewise gave plants the power to feed and grow and denied them sensation."
+  },
+  "practice": {
+   "title": "One narrow question",
+   "mins": 3,
+   "say": "Sit near a window and close your eyes. For three slow breaths, ask only one question: where is the light coming from? Feel it on your eyelids and turn your face until it is strongest. That is the shoot's question. Now for three breaths ask only: which way is down? Feel your weight on the floor. That is the root's question. Now open your eyes and notice how many questions your body starts asking at once.",
+   "kid": "Sit by a window and close your eyes. For three breaths, find where the light is strongest on your face. For three more breaths, feel which way is down. Then open your eyes and notice how much more you sense at once."
+  },
+  "ask": [
+   "What do you think the room is like for the plant on your windowsill?",
+   "If each of your senses answers only one narrow question, what questions might nobody on Earth be asking?",
+   "Can two beings who sense different things still be said to live in the same world?"
+  ],
+  "art": "A child with closed eyes and a potted seedling side by side at a window, both turned a little towards the light."
+ },
+ "open_questions": [
+  {
+   "q": "Does a plant experience anything?",
+   "why_open": "Plants sense and respond with electric and chemical signals. Science has no instrument that detects experience, in plants or in anyone, so both 'yes' and 'no' are at present beyond testing."
+  },
+  {
+   "q": "How does a plant put many signals together into one response?",
+   "why_open": "A root weighs gravity, water, touch and salt and takes one path. No central place where the signals meet has been found. Whether one exists, or the weighing is spread through every cell, is not known."
+  },
+  {
+   "q": "How does a tendril tell a stick from a raindrop?",
+   "why_open": "Both press on the tendril. Tendrils respond to a rub and ignore a tap. Touch-sensitive channels have been found in plant cells, but how they tell kinds of touch apart is not worked out."
+  },
+  {
+   "q": "How does the kurinji count twelve years?",
+   "why_open": "Day length can tell a plant the season, but not which year. No clock that counts years has been found in any plant, and an experiment would take decades."
+  },
+  {
+   "q": "Do any living beings listen to the clicks of thirsty plants?",
+   "why_open": "The clicks were recorded in 2023. Whether moths, bats or other plants respond to them has not yet been shown."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Curriculum entry sci.plants.plant-senses.L4 (covers: plants respond to touch, gravity, light and damage, and J. C. Bose's instruments that recorded plant responses), from the batch 10A packet",
+   "DeepKids stance: plants sense, decide and act, stated as fact with the other view given fairly. Living beings are never 'it'"
+  ],
+  "science": [
+   "Charles Darwin and Francis Darwin, 'The Power of Movement in Plants', 1880. Charles Darwin, 'The Movements and Habits of Climbing Plants', 1875",
+   "F. W. Went, 'Wuchsstoff und Wachstum', 1928",
+   "E. Huala and others, on the phototropin gene, Science, 1997",
+   "C. L. Ballaré, A. L. Scopel and R. A. Sánchez, 'Far-red radiation reflected from adjacent leaves: an early signal of competition in plant canopies', Science, 1990",
+   "W. W. Garner and H. A. Allard, on day length and flowering, 1920",
+   "M. Toyota and others, 'Glutamate triggers long-distance, calcium-based plant defense signaling', Science, 2018",
+   "J. Böhm and others, 'The Venus flytrap Dionaea muscipula counts prey-induced action potentials to induce sodium uptake', Current Biology, 2016",
+   "K. Yokawa and others, 'Anaesthetics stop diverse plant organ movements', Annals of Botany, 2018",
+   "H. M. Appel and R. B. Cocroft, 'Plants respond to leaf vibrations caused by insect herbivore chewing', Oecologia, 2014",
+   "I. Khait and others, 'Sounds emitted by plants under stress are airborne and informative', Cell, 2023",
+   "J. C. Bose, 'Response in the Living and Non-Living', 1902, 'Researches on Irritability of Plants', 1913, and 'The Nervous Mechanism of Plants', 1926",
+   "V. A. Shepherd, 'From semi-conductors to the rhythms of sensitive plants: the research of J. C. Bose', 2005",
+   "P. N. Tandon, 'Jagdish Chandra Bose and plant neurobiology', Indian Journal of Medical Research, 2019",
+   "E. D. Brenner and others, 'Plant neurobiology: an integrated view of plant signaling', 2006, and A. Alpi and 35 others, 'Plant neurobiology: no brain, no gain?', 2007",
+   "L. Taiz and others, 'Plants neither possess nor require consciousness', Trends in Plant Science, 2019",
+   "D. Dietrich and others, 'Root hydrotropism is controlled via a cortex-specific growth mechanism', Nature Plants, 2017"
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The hands-on parts are still to be written from these cards. The deep truth and roots refer to the main investigation by name, so that investigation must be written to match. Nothing here has been tried at home yet. The story is made up and its note says what is real.",
+  "main_investigation": "The Colour Window Test: which colour of light does a moong shoot bend towards? Lead time: soak moong overnight and sprout on damp cotton in three small cups for 3 to 4 days in dim light, until the shoots are 3 to 5 cm tall and upright. Needs three cardboard boxes that close (shoe boxes or grocery cartons) and coloured transparent film sold as cellophane or gelatin paper at stationery shops, one red sheet and one blue sheet, about 10 rupees each. Cut a window the size of a matchbox in one side of each box at the height of the shoots. Tape two layers of red film over one window, two layers of blue film over the second, and leave the third open or covered with clear plastic. Put one cup in each box with the window facing the same bright daylight (a windowsill, no lamp needed). Close the lids. Guess, with a reason, what each cup will look like. Open after 24 hours and again after 48 hours. Draw the shoots from the side. Expected result: shoots behind the blue and the clear windows lean clearly to the window. Shoots behind the red window stand upright or lean only slightly. Use at least 8 shoots per cup, because single seedlings vary. Backup: if the red-window shoots also lean strongly, the red film is letting blue light through, so add a third layer or a different red film. If nothing has bent in 48 hours, the light is too dim, so move the boxes to a brighter sill. After the result, say what the test cannot tell us: it shows which colour guides bending, and nothing about what the plant experiences.",
+  "verify": [
+   "More than fifteen kinds of thing sensed by plants (the usual figure in books by Chamovitz and Mancuso)",
+   "Touch-me-not: folds in one or two seconds, reopens in ten to twenty minutes, signal at about 2 to 3 cm per second. Regional names",
+   "Venus flytrap: three or four hairs per half, second touch within about half a minute, closing in about a tenth of a second. Burdon-Sanderson 1873 at Darwin's request. Hedrich's team 2016 and about five touches",
+   "Yokawa and colleagues 2018 on ether and other anaesthetics",
+   "Darwins 1880: canary grass, caps of blackened glass or foil, clear caps, covered bases, tips cut off",
+   "Went 1928 (jelly blocks, oat seedlings, the name auxin). Boysen-Jensen and Paál, 1910 to 1919. Cholodny. Auxin first purified from human urine in the 1930s",
+   "Doubts about the auxin account from the 1970s",
+   "Phototropins found in the 1990s in Winslow Briggs's laboratory. About a dozen photoreceptors in thale cress, four or five light-sensing molecules in human eyes. Red and far-red control of lettuce seed sprouting",
+   "Ballaré and colleagues 1990 in Argentina",
+   "Garner and Allard 1920. Night-break finding. Chailakhyan and florigen in the 1930s, the protein identified in 2007",
+   "Old South Indian rice kinds flowering as nights lengthen. Growers lighting chrysanthemum fields. Kurinji flowering once in twelve years",
+   "Androsthenes about 325 BCE and tamarind. De Mairan 1729. Rain tree's Tamil name. Harmer's team 2016 on sunflowers",
+   "Knight 1806 and the water wheel. Roots on the International Space Station",
+   "Haberlandt and Němec 1900. Starchless thale cress. The 2023 findings from Japan and China. Wayne and Staves's pressure idea",
+   "Dietrich and colleagues 2017. Darwin's 'root-brain' paragraph. Baluška and Mancuso",
+   "Darwin on passionflower tendrils: a milligram or two, within half a minute, raindrops ignored. Fukano and Yamawo 2015",
+   "Toyota and Gilroy 2018: about 1 mm per second, glutamate. Appel and Cocroft 2014. Tomato leaf defence",
+   "Bose: born 1858 in Bengal in what is now Bangladesh, Presidency College, the reported three-year salary protest, 1895 radio demonstration, instruments built by Kolkata craftsmen, Abala Bose, Bose Institute 1917",
+   "Crescograph: two levers, about 10,000 times, smoked glass, the magnetic version said to reach a crore times. The sum of one four-thousandth of a millimetre per second for 2 cm a day",
+   "Resonant recorder: vibrating pointer, about a tenth of a second delay in the touch-me-not, the telegraph plant, the spasm near 60 degrees Celsius, the 1913 book",
+   "1901: London demonstrations, objections by Burdon-Sanderson and Waller, the reported holding back of the Royal Society paper. Bose's rejected theory of how water rises. Shepherd 2005 and Tandon 2019",
+   "Bose's closing words at the Royal Institution in May 1901, as paraphrased",
+   "Nerve speeds up to about 100 metres per second, plant signals millimetres to centimetres per second, mostly in phloem. Brenner and others 2006. Alpi and 35 others 2007. Sponges and Paramecium",
+   "Hadany's team: 2019 evening primrose within three minutes, 2023 clicks at about 30 to 50 an hour from dry or cut tomato and tobacco",
+   "Rooting powder as man-made auxin. Space station lettuce since 2014 under red and blue lamps. Mazzolai's robot root. 2,4-D. Stanford vine robot 2017",
+   "Agreed cards: Atamian and Harmer 2016 (five times the visits), Jaffe 1973 and Braam and Davis 1990, phytochrome B as a heat sensor 2016 (Wigge, Casal)",
+   "Jensen and colleagues 2011 on touch-me-nots in dim light. Subrata Dasgupta on Bose. Aristotle on plants",
+   "Julius Sachs's scorn for the Darwins. Went doing army service by day. Darwin aged 71 in 1880",
+   "Mahabharata, Shanti Parva, Bhrigu and Bharadvaja on trees, as paraphrased. Acharanga Sutra, first book, on plants, as paraphrased",
+   "Taiz and seven others 2019",
+   "Story: betel growing near Sholavandan, the custom of not plucking after sunset, signal 'faster than an ant walks'"
+  ],
+  "flashcard_words": [
+   "stimulus", "response", "sensor", "tropism", "phototropism", "hormone", "auxin", "photoreceptor", "far-red light", "ultraviolet", "shade", "photoperiodism", "season", "circadian clock", "gravity", "gravitropism", "root cap", "statolith", "starch", "hydrotropism", "pulvinus", "action potential", "tendril", "thigmotropism", "wound signal", "calcium", "glutamate", "defence chemical", "crescograph", "magnify", "lever", "resonant recorder", "vibrate", "nerve", "phloem", "anaesthetic", "nectar", "protein", "cell"
+  ]
+ }
+}

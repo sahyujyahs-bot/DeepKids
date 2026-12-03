@@ -1,0 +1,53 @@
+{
+ "unit": "sci.weather.climate-science.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "A climate model does not learn from past weather the way a person learns a pattern. It starts from laws of physics that were tested in laboratories, such as how air moves when it is heated. The model cuts the globe into boxes, each about 100 kilometres wide, stacked in many layers up through the air and down through the sea. For each box, it works out what happens in the next small step of time, often about half an hour. Then it does it again, for a hundred years of steps. This takes a supercomputer weeks. About fifty teams around the world have built such models. They run the same experiments and compare results, so that the mistakes of one model can be seen against the others."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.a",
+   "value": [
+    "Cut the world into boxes of air, sea and land",
+    "Work out the next small step of time in each box using physics",
+    "Repeat for many years of small steps",
+    "Compare the result with what really happened"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "The Earth is already about 1.1 to 1.3 degrees hotter than in the late 1800s."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "Some scientists think the planet Venus may have heated without limit long ago, when its seas boiled away. Venus is closer to the Sun than the Earth is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "There are several ways to take carbon dioxide out of the air. Trees and mangroves do it as they grow, and store carbon in wood and mud. Crushed rock spread on fields slowly reacts with the gas and locks it away. Machines with fans and filters can catch the gas and pump it underground. Each way has limits. Forests need land and water, and they can burn. The machines work, but they need a lot of energy, and the largest can catch only tens of thousands of tonnes a year at most while the world adds billions. Most of the world report's pathways to 1.5 or 2 degrees include some removal. Some scientists fear that the promise of removing the gas later will become an excuse for not cutting it now."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.examples.2",
+   "value": "In 2021 a planned balloon test in Sweden was stopped after the Saami people, on whose land it would have taken place, and others objected."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Push a tumbler slowly towards the edge of a table. For a long time it only slides. Then at one point it tips and falls, and pulling your finger back does not help. Some scientists think parts of the climate behave like this. The great ice sheet of Greenland is one example. As its surface melts and gets lower, the top of the ice sits in warmer air and melts faster. Past some point the loss may continue for centuries even if the air stops heating. Other parts of the climate are less likely to tip. Model studies find that the floating sea ice of the Arctic can grow back fairly fast if the Earth cools, because the sea freezes again each winter."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after repeated searches, the climate-model box size 'about 100 kilometres' (sources give about 100 to 250 km, hedged with 'about') and the half-hour step (now worded 'often about half an hour'); Judith Curry's and Gavin Schmidt's own views on model trust (their 2018 and 2022 papers were confirmed, their stated views were not read first-hand); Dansgaard's work in the 1950s (the 1964 Tellus paper was confirmed).",
+    "Checked 2026-12-03: unverified after repeated searches, cultural items: the Buddha's dependent arising, the Bhagavad Gita wheel teaching and the Tattvartha Sutra saying by Umasvati (left hedged as teachings of these traditions, not as claims of science)."
+   ]
+  }
+ ]
+}

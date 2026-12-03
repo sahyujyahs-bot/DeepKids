@@ -1,0 +1,19 @@
+{
+ "unit": "sci.weather.clouds-and-rain.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 3 Dec 2026: unverified, Luke Howard's cloud names (1802), Lamarck's cloud names (1802), John Aitken's dust-nuclei jars (1880), and the years for Wegener (1911) and Bergeron (1930s) were not each found in a source. The process itself is confirmed.",
+    "Checked 3 Dec 2026: unverified, the Arthashastra rain bowl and regional rainfall list (Book 2, chapter not printed), the Brihat Samhita chapters (none printed), Kalidasa's date, and the 2003 United States review of cloud seeding were not found in a source.",
+    "Checked 3 Dec 2026: unverified, the wording of Thirukkural 11 and 17, Chandogya Upanishad 6.10, Tao Te Ching 8, and Madhvacharya's reading of 6.10 was not retrieved. Each text is a paraphrase.",
+    "Checked 3 Dec 2026: unverified, Anna Mani's instrument work at the India Meteorological Department after 1948, mitti attar from Kannauj, living root bridges of the Khasi and Jaintia people, Aadi Perukku, and the Thoothukudi rains, salt making and cholam sowing were not found in a source.",
+    "Checked 3 Dec 2026: unverified, body water (more than half, mostly replaced within a few weeks), a large tree giving off a hundred litres or more on a hot day, and a cumulonimbus top of 12 kilometres or more were not found in a source.",
+    "Checked 3 Dec 2026: unverified, the 1997 strong El Niño with a normal monsoon, and the United States Geological Survey water cycle diagram redrawn in 2022, were not found in a source."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

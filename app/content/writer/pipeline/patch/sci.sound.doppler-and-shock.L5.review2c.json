@@ -1,0 +1,64 @@
+{
+ "unit": "sci.sound.doppler-and-shock.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "A jet flies at Mach 2. In 3 seconds its sound goes 1,029 metres. How far does the jet go?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.kid",
+   "value": "Change each speed to metres per second. Divide by 343 metres per second to get the Mach number."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Change each speed to metres per second. To change kilometres per hour to metres per second, divide by 3.6. Divide each speed in metres per second by 343 metres per second, the speed of sound, to get the Mach number. Write it in your table. Mark each mover as subsonic if its Mach number is under 1, and supersonic if it is over 1."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.setup.1.caption",
+   "value": "Find a speed for each mover and change it to metres per second. Divide by 343 metres per second to get the Mach number."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.context",
+   "value": "This card corrects the common belief that the pitch climbs as a vehicle approaches. Take a 1,000 hertz siren coming at 72 kilometres per hour. A listener hears one steady 1,062 hertz until it passes, and then one steady 945. The card also separates pitch from loudness."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "The redshift of each galaxy can be measured very exactly. The hard part is the distance. One group of methods builds a ladder outward from nearby stars, using stars of known brightness and exploding stars. These give an expansion rate of about 73 in the units astronomers use. A second method starts from the oldest light in the universe and uses the standard theory to work out what the rate should be today. That gives about 67. Each number is claimed to be good to within one or two units. They ought to agree and they do not. The gap is called the Hubble tension. Either one of the measurements has a hidden error, or something is missing from the theory."
+  },
+  {
+   "op": "insert",
+   "list": "explanations",
+   "after": 9,
+   "item": {
+    "concept": "What is space? Science measures how distances grow and cannot yet say what space is",
+    "status": "idea",
+    "definition": "",
+    "description": "The word space has been used in the last card. We use it for the room that things move through, and for the distances between them. Astronomers measure very exactly how those distances grow. But science has no final answer to what space is. Is it a real something that can stretch, or only a way of counting how far apart things are? Confusion here is how science grows. What do you think a stretching space would be, and what would you test?",
+    "examples": [
+     "Draw two dots on a stretchy cloth and pull the cloth. The dots move apart, and the cloth between them is the space you can see.",
+     "Nobody can touch, weigh or bottle the space between two galaxies, yet its growth can be measured from the shift of light."
+    ],
+    "perspectives": [
+     {
+      "who": "Many physicists, following Albert Einstein's theory of gravity",
+      "explanation": "Space and time together make something that can bend and stretch. The stretching of space between galaxies fits the measured redshifts. What this something is made of is not known."
+     },
+     {
+      "who": "Gottfried Leibniz, a German thinker writing in the early 1700s",
+      "explanation": "Space is not a thing at all. It is only the way we describe how far apart things are, and without things there would be no space."
+     }
+    ],
+    "art": "Two galaxies drawn on a stretchy sheet with a ruler between them, and a thought bubble above asking a stretching what?",
+    "context": "This card tells the child plainly that science has no final answer to what space is, and invites them to question."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

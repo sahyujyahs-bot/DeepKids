@@ -18398,6 +18398,9 @@ const aiError = (e, hint = "") =>
    AI spend. Settings → Plan and subscription is where a family sees its plan, pays, cancels and reads its payments. */
 const rupees = (paise) => "₹" + (paise / 100).toLocaleString("en-IN");
 const dayOf = (t) => fmt(iso(new Date(t)));
+const planName = (months) => (months === 1 ? "Monthly" : months === 12 ? "Yearly" : months + " months");
+// what a subscription costs, in a few words: "₹299 a month"
+const priceSay = (sub) => (sub.inr ? `${rupees(sub.inr * 100)} ${sub.months === 12 ? "a year" : "a month"}` : "");
 // the family's plan in a line: the free week, a subscription that renews, one that ends, or none
 function planSay(P) {
   const sub = P.subscription,
@@ -18406,8 +18409,10 @@ function planSay(P) {
     live = sub && ["active", "authenticated", "pending"].includes(sub.status);
   if (live && sub.cancel_at_period_end)
     return `Ends ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
-  if (live && sub.status === "active")
-    return `Renews ${dayOf(sub.current_end)}${sub.inr ? ` · ${rupees(sub.inr * 100)} ${sub.months === 12 ? "a year" : "a month"}` : ""}`;
+  if (live && sub.status === "active") return `Renews ${dayOf(sub.current_end)}${sub.inr ? ` · ${priceSay(sub)}` : ""}`;
+  // a plan switched to: it waits for the day the old one ends
+  if (live && sub.status === "authenticated" && sub.current_end)
+    return `${planName(sub.months)} starts ${dayOf(sub.current_end)}${sub.inr ? ` · ${priceSay(sub)}` : ""}`;
   if (live && days > 0)
     return `Free week ends ${dayOf(P.trial)}, then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
   if (P.until && new Date(P.until) > now) return `Member until ${dayOf(P.until)}`;
@@ -18427,12 +18432,19 @@ function billingView() {
     live = sub && ["active", "authenticated", "pending"].includes(sub.status),
     ending = live && sub.cancel_at_period_end,
     busy = ui.bill?.busy,
-    plans = P.prices
-      .map(
-        (p) =>
-          `<div class="row" style="justify-content:space-between"><span class="sm"><b>${p.months === 1 ? "Monthly" : p.months === 12 ? "Yearly" : p.months + " months"}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round((p.inr * 100) / p.months))} a month)</span>` : ""}</span><button class="btn sm" data-act="subscribe" data-m="${p.months}" ${busy ? "disabled" : ""}>${ending ? "Resume" : "Subscribe"}</button></div>`,
-      )
-      .join("");
+    planRow = (p, act, label) =>
+      `<div class="row" style="justify-content:space-between"><span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round((p.inr * 100) / p.months))} a month)</span>` : ""}</span><button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${label}</button></div>`,
+    plans = P.prices.map((p) => planRow(p, "subscribe", ending ? "Resume" : "Subscribe")).join(""),
+    longer = live && !ending ? P.prices.filter((p) => p.months > sub.months) : [],
+    switches = longer.map((p) => planRow(p, "switchplan", `Switch to ${planName(p.months).toLowerCase()}`)).join(""),
+    // a subscription started now is charged only when the free time ends; today Razorpay takes ₹5 to set up auto-pay and gives it back
+    free = Math.max(Date.parse(P.trial) || 0, Date.parse(P.until) || 0),
+    chargeNote =
+      !live || ending
+        ? free > Date.now() + 30 * 60000
+          ? `<p class="sm">₹5 now sets up auto-pay and is refunded. The full price is charged on ${dayOf(free)}, when your free time ends.</p>`
+          : ""
+        : "";
   const hist = (P.history || [])
     .map(
       (h) =>
@@ -18441,8 +18453,9 @@ function billingView() {
     .join("");
   return `<section class="card"><span class="eyebrow">Your plan</span><b class="h4">${esc(planSay(P))}</b>
     ${live && !ending ? `<button class="btn line sm self-start" data-act="cancelsub" ${busy ? "disabled" : ""}>Cancel subscription</button>` : ""}
-    ${live && !ending ? "" : `<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
-    <p class="xs muted">${live && !ending ? "It renews by itself until you cancel here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) until you cancel here, any time. In the free week you are charged only when it ends."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
+    ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free week"} ends. Until then you keep your current plan.</p>` : ""}
+    ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
+    <p class="xs muted">${live && !ending ? "It renews by itself until you cancel here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) until you cancel here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
   <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
 }
@@ -19021,6 +19034,9 @@ Object.assign(ACT, {
   },
   subscribe(b, e, a, k) {
     billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m));
+  },
+  switchplan(b, e, a, k) {
+    billingDo(() => window.DK_PLATFORM.switchPlan(+b.dataset.m));
   },
   cancelsub(b, e, a, k) {
     if (!confirm("Cancel your subscription? You keep everything you paid for until the period ends.")) return;
@@ -20154,6 +20170,14 @@ function renderSheetBody(top) {
   sheet.scrollTop = top ? 0 : y;
   requestAnimationFrame(initPads);
 }
+// replays the screen's entrance: cards rise in one after another, titles slide in, bars and stars fill
+function playEnter() {
+  const m = document.getElementById("main");
+  m.classList.remove("enter");
+  void m.offsetWidth;
+  m.classList.add("enter");
+  setTimeout(() => m.classList.remove("enter"), 1400);
+}
 const NAV = [
   ["today", "Today"],
   ["week", "Plan"],
@@ -20970,11 +20994,7 @@ document.getElementById("nav").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-tab]");
   if (!b) return;
   fxClose(); // on a big screen a unit sits beside this bar: choosing a section leaves the unit
-  const m = document.getElementById("main");
-  m.classList.remove("enter");
-  void m.offsetWidth;
-  m.classList.add("enter");
-  setTimeout(() => m.classList.remove("enter"), 700);
+  playEnter();
   if (tab !== b.dataset.tab) navPush();
   tab = b.dataset.tab;
   sfx("tap");
@@ -21523,4 +21543,5 @@ document.addEventListener("visibilitychange", trackVisibleTime);
 boot().then(() => {
   newUnitsFromLink();
   loadReady();
+  playEnter();
 });

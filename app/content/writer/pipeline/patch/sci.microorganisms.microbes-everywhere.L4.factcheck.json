@@ -1,0 +1,22 @@
+{
+ "unit": "sci.microorganisms.microbes-everywhere.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "The first word many children learn for microbes is 'germs', and the word means trouble. Germs are real. But count them. About 1,400 kinds of germs and parasites are known to make people ill, most of them microbes. Microbe kinds number in the millions at least, so only a tiny share cause human illness. Among bacteria named so far the share is bigger, about seven in every hundred, as we name first those that trouble us. What do the rest do? They rot dead leaves and bodies back into soil. Bacteria in the roots of dal plants and other plants of the pea family take nitrogen from the air and turn it into food for plants. Microbes in your gut break down food you could not digest alone. They make curd, idli batter, vinegar and bread."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not re-checked online: eye limit and the sizes of yeast, bacterium, red blood cell and virus; Thiomargarita magnifica 2022; electron microscope 1931 and first virus pictures 1939; Foldscope details and price; Hooke 1665; Kircher 1658; Escherich 1885.",
+    "Not re-checked online: bacterial swimming speeds and turning rates; Hastings and Nealson 1970; Bassler; Woese and Fox 1977, Mayr, 1990 domains; Ettema 2015; Imachi and Nobu 2020; Thoothukudi and Lonar pink water causes; Oregon honey fungus size and age; Whittaker 1969; Ivanovsky, Beijerinck, Hankin, Twort, d'Herelle dates; giant virus 2003; Brock 1966; South African gold-mine microbes.",
+    "Not re-checked online: Bar-On, Phillips and Milo 2018 figures; Chisholm and the sea bacterium; banded iron ore ages in Karnataka and Odisha; stromatolites in India; Margulis 1967 and the fifteen rejections; Mereschkowski and Wallin; Remak and Virchow; Staley and Konopka; Banfield 2016; Locey and Lennon 2016; Louca 2019; Akiba and Ochiai; Lederberg and Tatum; 8 percent viral DNA; Doolittle 1999.",
+    "Not re-checked online: the Jain, Charaka Samhita, Varro and Fracastoro statements; Mojica, Doudna and Charpentier; Schatz and Waksman; Christner 2008; Vreeland 2000 (text already says doubted); the Indian balloon flights of 2001 and 2005; Strachan 1989 and Rook; the order of the spontaneous generation experiments; Subbarow (the text says he led the laboratory; Benjamin Duggar found the organism).",
+    "Hedged, not settled: full stop holding 'tens of thousands, perhaps a lakh' (it depends on the dot size); about 7 in 100 named bacterial kinds are human pathogens, tiny share of all kinds; gobar gas plant count (about 47 lakh by March 2014, later figures near 50 lakh).",
+    "Paraphrases to check by a person: the Chandogya Upanishad banyan seed teaching, the Acharanga Sutra teaching, the Zhuangzi passage and its date."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "unit": "sci.sky.birth-of-solar-system.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.flow.2.do",
+   "value": "Play rounds 6 to 8. The big cloud cards cannot be kept now. Handle any giant impact cards as the rules say."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.say",
+   "value": "The big cloud cards cannot be kept now. What happened to the hydrogen and helium in the real disc?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.kid",
+   "value": "Play rounds 6 to 8. The big cloud cards are out."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "India's Chandrayaan-3 rover gave Indian scientists a new test of an old idea about the young Moon. The idea is that the Moon was once covered by an ocean of melted rock. The test is the soil that the rover measured near the south pole."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "On where the cloud itself came from, the lesson's science stops at the same edge as the hymn, and it asks too."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "The 4.6 metre string stands for 4.6 billion years, with 1 centimetre for 10 million years. The last dinosaurs that were not birds lived about 66 million years ago. How far from the right-hand end of the string is that? And people like us have lived for some 300,000 years. How far is that, in millimetres?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "If the dough leaves crumbs on the plate, it is too dry. Add a few drops of water. If it leaves dough on your hand, work in a little more atta. Keep both balls from the same dough. No puffed rice? Dry rava (sooji) also sticks to the dough. For sets 2 and 3, pull every piece of rice off the dough and knead it again before you make clean balls."
+  }
+ ]
+}

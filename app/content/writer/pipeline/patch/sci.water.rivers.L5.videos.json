@@ -1,0 +1,38 @@
+{
+ "unit": "sci.water.rivers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The source of the Ganges - Ganges - BBC",
+    "channel": "BBC Studios",
+    "mins": 4,
+    "youtube": "OGeU350SkRc",
+    "why": "To follow the Ganga from its source in the Himalaya down to the plains, and see where the river begins."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Godavari River and Its Tributaries | Complete Course | Tributaries, Dams, Delta",
+    "channel": "Base IAS",
+    "mins": 9,
+    "youtube": "NU3zcGpWX8o",
+    "why": "To trace the Godavari on a map, from the Western Ghats to the Bay of Bengal, with the streams that join it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The Power of Water for Kids: How Erosion by Water Shapes Landforms for Children",
+    "channel": "Free School",
+    "mins": 3,
+    "youtube": "qqsTS67BKmA",
+    "why": "To see how moving water wears away rock and carries soil down, and so shapes the land."
+   }
+  }
+ ]
+}

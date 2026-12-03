@@ -1,0 +1,22 @@
+{
+ "unit": "sci.energy.sources-and-saving.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "Supporters say that stations run day and night on little land, with almost no carbon dioxide. For every kilowatt-hour made, fewer people have died than from coal smoke."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "A reactor gives steady power through night and monsoon and adds almost none of the gas that heats the Earth. Measured for each kilowatt-hour, coal has killed far more people."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.3.2",
+   "value": "An air conditioner takes far more watts than a fan."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

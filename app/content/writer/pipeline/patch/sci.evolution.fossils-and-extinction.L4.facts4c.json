@@ -1,0 +1,25 @@
+{
+ "unit": "sci.evolution.fossils-and-extinction.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "At Thiruvakkarai near Villupuram in Tamil Nadu, whole tree trunks many millions of years old lie on the ground, turned to stone."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set near Ariyalur in Tamil Nadu. Poonguzhali, Josephine teacher, Nasreen akka and the hen Karuppi are imagined. What is real: the limestone around Ariyalur is the floor of an ancient sea and is rich in ammonites, from the Late Cretaceous, between about 90 and 66 million years old. Ammonites died out 66 million years ago. Coiled ammonite stones from the Gandaki river in Nepal, called shaligrams, are held sacred by many Hindu families. Hens, like all birds, descend from dinosaurs."
+  },
+  {
+   "op": "set",
+   "path": "story.text.11",
+   "value": "'Somewhere between ninety million and sixty-six million years ago. I cannot tell you closer than that without knowing the exact layer.'"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  }
+ ]
+}

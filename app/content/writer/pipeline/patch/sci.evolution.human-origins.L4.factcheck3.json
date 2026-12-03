@@ -1,0 +1,15 @@
+{
+ "unit": "sci.evolution.human-origins.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "In 2016 Katherine Zink and Daniel Lieberman measured chewing. Eating more meat, slicing it and pounding roots with stone tools cut the chews needed by about one sixth, with no fire at all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "People of Papua New Guinea and Aboriginal Australians carry the most Denisovan DNA. It is about 4 of every 100 parts in some studies, and up to 5 in others."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "unit": "sci.light.invisible-light.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "Visible light from a torch",
+    "Radio waves from a tower",
+    "X-rays, which pass through soft parts and are stopped more by teeth"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 2
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

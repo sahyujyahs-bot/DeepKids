@@ -1,0 +1,3335 @@
+{
+ "id": "sci.sky.stars-and-galaxies.L4",
+ "title": "Stars and galaxies: far suns, the stories people drew between them, and the island of stars we live in",
+ "level": 4,
+ "summary": {
+  "text": "On a clear night two stars can look equally bright, though one may be a small star nearby and the other a giant very far away. How could anyone tell? You measure how a torch's light thins out with distance, and see why brightness alone cannot give a star's distance. Then you learn what stars are made of, how they live and die, and why people drew different pictures between the same stars. Last you see our galaxy, the Milky Way, as one among a vast number.",
+  "art": "A child on a terrace at night pointing a torch at a wall, with a starry sky above in which a few stars are joined by faint dotted lines."
+ },
+ "intro": {
+  "hook": "Hold your thumb up at arm's length at night and cover one star with it. Your thumb has just hidden something that may be larger than the Sun. How can a thumb do that?",
+  "text": "The Sun is so bright that you must never look at it. The stars are so faint that street lamps wash most of them out. Yet the Sun is a star, and many stars are suns greater than ours. The whole difference is distance. For most of history nobody knew how far the stars were, what they were made of or why they shine. People answered a different question instead: what do the stars look like? They joined stars into hunters, deer, sages, ladles and sisters. Today you will test with a torch why distance changes brightness so much, and then meet both the science and the stories.",
+  "art": "A thumb held up against a night sky covering one star, with a small inset showing the true huge size of that star beside a tiny Sun."
+ },
+ "outcomes": [
+  "I can explain that stars are suns, and that they look faint only because they are very far away.",
+  "I can measure how a torch's light spreads out with distance. I can say why a star's brightness alone does not give its distance.",
+  "I can say what a light-year is and use it to describe distances to stars.",
+  "I can tell from a star's colour whether the star is hotter or cooler than the Sun.",
+  "I can describe how a star is born, shines and ends, and where the atoms in my body were made.",
+  "I can explain that constellations are patterns people draw, and tell sky stories from India and other parts of the world.",
+  "I can say plainly what astronomy is and what astrology is, and how they differ.",
+  "I can describe the Milky Way as our galaxy and say that there are a vast number of other galaxies."
+ ],
+ "explanations": [
+  {
+   "concept": "A star is a sun far away",
+   "status": "defined",
+   "definition": "A star is a very large ball of very hot gas that makes its own light. The Sun is a star. It looks different from the others only because it is very much nearer.",
+   "description": "The Sun is a huge ball of glowing hot gas, wide enough for roughly 109 Earths to sit side by side across it. Every star you see at night is a ball of the same kind. Some are smaller than the Sun and many of the bright ones are far larger. They look like points because of distance. Light from the Sun reaches us in about 8 minutes. Light from the next nearest star, a faint one named Proxima Centauri, takes a little over 4 years. So that star is more than two lakh times farther than the Sun. Move the Sun that far away, and it would be one more point of light in the night.",
+   "examples": [
+    "Sirius, the brightest star of the night sky, is about twice as heavy as the Sun and about 25 times as bright in total.",
+    "A street lamp at the end of a long road looks like a dot, though close up it is larger than your head.",
+    "Planets such as Venus and Jupiter also look like bright points, but they only reflect the Sun's light."
+   ],
+   "perspectives": [
+    {
+     "who": "Anaxagoras, in Greece, about 450 BCE",
+     "explanation": "He said the Sun is a hot glowing mass and the stars are fiery bodies too far away for us to feel their heat. He is said to have been put on trial for it, because many people held the Sun to be a god."
+    },
+    {
+     "who": "Giordano Bruno, in Italy, in the 1580s",
+     "explanation": "He wrote that the stars are suns, each perhaps with worlds going round. He had no evidence, only reasoning. He was right about the suns, and since 1995 astronomers have found planets round thousands of them."
+    },
+    {
+     "who": "Many peoples through history",
+     "explanation": "Stars have been seen as ancestors, sages, lamps or holes in a dome. These accounts answered what the stars mean to people. The question of what stars are made of had to wait for instruments."
+    }
+   ],
+   "art": "The Sun drawn large on the left with a row of tiny Earths across it, and an arrow leading far to the right where the same Sun is drawn as one point among other stars.",
+   "context": "This card gives the main idea: every star is a sun, and distance makes the difference in how they look."
+  },
+  {
+   "concept": "A light-year is a distance: how far light travels in one year",
+   "status": "defined",
+   "definition": "A light-year is the distance that light travels in one year, about 9.5 lakh crore kilometres.",
+   "description": "Kilometres are too small for stars. Light is the fastest thing known, at about 3 lakh kilometres every second. In one year light covers about 9.5 lakh crore kilometres. Astronomers call that distance one light-year. Note that a light-year measures distance, though it has the word 'year' in it. On this scale the Sun is 8 light-minutes away. The nearest other star is about 4.2 light-years away. Sirius is about 8.6. Most stars you can see without a telescope are tens to hundreds of light-years away. To feel the size of this, shrink the Sun to a grain of rava. The Earth is then a speck you cannot see, about a hand's width away. The next star is another grain of rava, about 30 kilometres off.",
+   "examples": [
+    "The fastest spacecraft people have sent out of the solar system would need tens of thousands of years to cover 4 light-years.",
+    "The Moon is a little over 1 light-second away."
+   ],
+   "perspectives": [],
+   "one_view": "The light-year is a defined unit, and the distances to nearby stars have been measured by more than one method that agree.",
+   "art": "A long ruler marked in light-years with the Sun at zero, a mark at 4.2 for the nearest star and a mark at 8.6 for Sirius, and a tiny inset showing a grain of rava and a 30 kilometre road.",
+   "context": "This card gives the unit astronomers use for star distances and helps you picture how empty space is."
+  },
+  {
+   "concept": "Looking far away is looking at the past",
+   "status": "defined",
+   "definition": "Because light takes time to travel, we see every star as the star was when the light left, and not as the star is now.",
+   "description": "Light from Sirius takes about 8.6 years to arrive. So tonight you see Sirius as that star was about 8.6 years ago. If you are nine, that light set out soon after you were born. Light from the bright red star Betelgeuse has travelled for several hundred years. It left before anyone alive today was born. So the night sky is not one moment. It is a collection of different pasts, arriving together. If a far star had stopped shining last year, we would go on seeing it for a long time. Astronomers use this. To learn what the universe was like long ago, they look at things very far away.",
+   "examples": [
+    "You see the Sun as it was about 8 minutes ago.",
+    "The Andromeda galaxy can be seen as a faint smudge from a dark place. Its light has travelled for about 25 lakh years, since before there were any humans of our kind."
+   ],
+   "perspectives": [],
+   "one_view": "This follows directly from the measured speed of light and the measured distances, and astronomers agree on it.",
+   "art": "A child looking up at three stars, each joined to the child's eye by a beam labelled with a different travel time: 8 years, 500 years, 2,000 years.",
+   "context": "This card shows that starlight is old, so the sky you see is made of many different times."
+  },
+  {
+   "concept": "Brightness falls off fast with distance: twice as far means one quarter as bright",
+   "status": "defined",
+   "definition": "Light from a point spreads out as it travels. At twice the distance, the same light covers four times the area, so each part receives one quarter as much.",
+   "description": "Shine a torch on a wall from one step away, and it makes a small bright circle. Step back to two steps. The circle is about twice as wide, and it is dimmer. A circle twice as wide has four times the area. The same light now covers four times as much wall, so each patch gets a quarter of the light. At three steps the light covers nine times the area. Starlight spreads the same way in all directions. So a star's brightness in our sky depends on two things: how much light the star really gives out, and how far away the star is. A dim star nearby can outshine a brilliant star far away. Looking alone cannot separate the two.",
+   "examples": [
+    "A scooter headlamp at the far end of a street can look fainter than a diya on your own doorstep.",
+    "Sirius looks brightest of all stars mostly because Sirius is close. Rigel, in the same part of the sky, gives out thousands of times more light but is about a hundred times farther."
+   ],
+   "perspectives": [],
+   "one_view": "This rule of spreading light is geometry and has been confirmed by measurement. How astronomers get round the problem and find real distances is described in a later card.",
+   "art": "A torch on the left with its beam widening to cover one square at one step, four squares at two steps and nine squares at three steps.",
+   "context": "This card explains the result of the torch test and why a star's brightness cannot tell you its distance."
+  },
+  {
+   "concept": "A star's colour tells its temperature",
+   "status": "defined",
+   "definition": "The colour of a star shows the temperature of its surface. Red stars are the coolest, yellow-white stars are in between, and blue-white stars are the hottest.",
+   "description": "Look carefully and the stars are not all white. Some are reddish, some yellowish and some bluish. A piece of iron in a blacksmith's fire does the same thing. It glows dull red first, then orange, then yellow-white as it gets hotter. Stars follow the same rule. A red star has a surface at about 3,000 degrees Celsius. The Sun, a yellow-white star, is at about 5,500 degrees. A blue-white star can be above 10,000 degrees. So with only your eyes, you can read the temperature of something that is hundreds of light-years away. The winter evening sky shows this well. In the pattern called Orion, one shoulder star, Betelgeuse, is clearly orange-red. The star at the opposite corner, Rigel, is blue-white.",
+   "examples": [
+    "Betelgeuse is usually matched with Ardra in India, and with Thiruvathirai in Tamil.",
+    "Aldebaran, known in India as Rohini, is an orange star near Orion.",
+    "A gas stove's blue flame is hotter than a candle's yellow flame, though the reasons for flame colours are partly different from those for stars."
+   ],
+   "perspectives": [],
+   "one_view": "The link between colour and temperature has been measured in laboratories and applies to all glowing hot objects.",
+   "art": "Three stars in a row coloured red, yellow-white and blue-white with thermometers beside them reading 3,000, 5,500 and above 10,000 degrees Celsius, and a small picture of Orion with its two coloured corner stars marked.",
+   "context": "This card shows how to tell a hot star from a cooler one just by colour."
+  },
+  {
+   "concept": "What stars are made of: Meghnad Saha and Cecilia Payne read the starlight",
+   "status": "defined",
+   "definition": "A spectrum is light spread out into its colours. Dark lines in a star's spectrum show which kinds of atoms are in the star. Stars are made mostly of hydrogen and helium.",
+   "description": "Spread a star's light into a band of colours, and thin dark lines appear in it. Each kind of atom makes its own set of lines, like a signature. But the lines were hard to read, because they also change with temperature. In 1920 Meghnad Saha, a young physicist in Kolkata, worked out an equation that links the lines to temperature. In 1925 Cecilia Payne, a student from England working in the United States, used Saha's equation on many stars. She found that stars are made almost wholly of hydrogen and helium, the two lightest gases. A senior astronomer told her the result could not be right. Four years later he found the same thing himself.",
+   "examples": [
+    "Helium was found in the Sun's light during a solar eclipse seen from Guntur, in today's Andhra Pradesh, in 1868. It was found on Earth only years later. Its name comes from the Greek word for the Sun.",
+    "Sodium street lamps glow orange-yellow at exactly the wavelengths where sunlight shows a pair of dark sodium lines."
+   ],
+   "perspectives": [
+    {
+     "who": "Auguste Comte, a French thinker, in 1835",
+     "explanation": "He held that what stars are made of was the standard example of something people could never know. Within thirty years the dark lines in starlight proved him wrong. His view is a reminder that new instruments can open questions that once seemed shut."
+    },
+    {
+     "who": "Henry Norris Russell, a leading American astronomer in 1925",
+     "explanation": "He held, like nearly everyone, that stars were made of much the same mix as the Earth, mostly heavy elements. He advised Payne to call her hydrogen result doubtful, and she did. In 1929 he reached her conclusion by another route and gave her credit, though for years the finding was linked with his name."
+    }
+   ],
+   "art": "A band of rainbow colours crossed by thin dark lines, with a young woman and a young man at desks on either side, one labelled Kolkata 1920 and one labelled 1925.",
+   "context": "This card tells how people found out what stars are made of without ever going to one, with an Indian equation at the centre of it."
+  },
+  {
+   "concept": "Stars shine by joining small atoms into bigger ones",
+   "status": "defined",
+   "definition": "Nuclear fusion is the joining of the centres of light atoms to make a heavier atom. Fusion in a star's core turns hydrogen into helium and gives out the energy that becomes starlight.",
+   "description": "What keeps a star hot? Not burning, as wood burns. A Sun of coal or wood would have burned out in a few thousand years. The answer was worked out in the 1920s and 1930s. The centre of the Sun is at about 1.5 crore degrees Celsius and is squeezed very hard. There, the centres of hydrogen atoms are forced together and join to make helium. The joining is called fusion. The helium has slightly less mass than the hydrogen that went in. The missing mass has become energy. Each second, the Sun turns about 40 lakh tonnes of its mass into energy this way. It has so much hydrogen that it can do this for about 1,000 crore years in all. About half of that time has passed.",
+   "examples": [
+    "Energy made in the Sun's core takes a very long time, many thousands of years, to work its way out to the surface. From there light reaches us in 8 minutes.",
+    "Scientists are trying to make fusion work in machines on Earth as a source of electricity. A large test machine is being built in France by many countries, including India."
+   ],
+   "perspectives": [
+    {
+     "who": "Lord Kelvin and Hermann von Helmholtz, in the 1800s",
+     "explanation": "They proposed that the Sun shines because it is slowly shrinking under its own gravity and heating up. That would last only some crores of years. Geologists and Charles Darwin objected that the Earth's rocks and life needed far longer, and they were right."
+    },
+    {
+     "who": "Arthur Eddington in 1920 and Hans Bethe in 1938 and 1939",
+     "explanation": "Eddington suggested that hydrogen turning into helium could power the Sun. Bethe worked out the actual steps. Later, detectors deep underground caught particles called neutrinos coming from the Sun's core, which confirmed it."
+    }
+   ],
+   "art": "A cut-away Sun with a bright core where four small balls join into one larger ball, releasing a flash, and rays working slowly outward to the surface.",
+   "context": "This card explains what makes a star shine, and how long the Sun can keep doing it."
+  },
+  {
+   "concept": "A star is a balance between gravity pulling in and hot gas pushing out",
+   "status": "defined",
+   "definition": "Gravity is the attraction between all things that have mass. In a star, gravity pulls all the gas towards the centre, and the pressure of the hot gas pushes outward. A steady star is one where the two balance.",
+   "description": "A star has no skin holding it in, and no floor holding it up. Gravity pulls every part of the star towards the centre. If nothing resisted, the star would fall in on itself. The gas inside is extremely hot, and hot gas pushes outward in every direction. That push is called pressure. In a steady star the two are equal at every depth. This balance looks after itself. If the star shrinks a little, the core is squeezed, fusion speeds up, the gas gets hotter and pushes the star back out. If the star swells, the core cools, fusion slows, and gravity pulls the star back in. The Sun has held this balance for roughly 460 crore years.",
+   "examples": [
+    "A balloon keeps its size because the air inside pushes out as hard as the stretched rubber pushes in.",
+    "A heavier star has stronger gravity, so its core must be hotter to hold it up. It uses its hydrogen much faster and has a much shorter life."
+   ],
+   "perspectives": [],
+   "one_view": "This balance is the basis of every working model of stars, and the models match what is observed.",
+   "art": "A star in cross-section with blue arrows pointing inward from every side labelled gravity and orange arrows pointing outward labelled pressure, equal in size.",
+   "context": "This card shows why a star neither collapses nor flies apart for crores of years."
+  },
+  {
+   "concept": "Stars are born in clouds of gas and dust",
+   "status": "defined",
+   "definition": "A nebula is a large cloud of gas and dust in space. Stars form where part of such a cloud is pulled together by its own gravity until its centre is hot enough for fusion to begin.",
+   "description": "The space between stars is not quite empty. In places there are vast, cold clouds of gas and fine dust, called nebulae. One such cloud is a nebula. Where a part of a cloud is a little denser, its gravity draws in more gas. The clump grows and heats up as it is squeezed. After some lakhs of years its centre becomes hot enough for fusion to start, and a star begins to shine. Left-over gas and dust circling the new star can gather into planets. One cloud usually makes many stars, so stars are often born in groups. You can see a star nursery with your own eyes. Below the three stars of Orion's belt hangs a fuzzy patch, the Orion Nebula, about 1,300 light-years away.",
+   "examples": [
+    "The Pleiades, known in India as Krittika and in Tamil as Karthigai, are a group of young stars born together from one cloud.",
+    "The Sun and the planets formed roughly 460 crore years ago from one such cloud."
+   ],
+   "perspectives": [],
+   "one_view": "Telescopes that detect infrared light can see new stars inside these clouds at every stage of forming, and astronomers agree on the outline. Details, such as what first makes a cloud start to collapse, are still studied.",
+   "art": "A dark cloud of gas with several bright knots glowing inside it, one knot shown in close-up with a disc of dust around a new star.",
+   "context": "This card describes how stars begin, and points to a star nursery you can see in Orion."
+  },
+  {
+   "concept": "Stars end, and Chandrasekhar found the rule that decides how",
+   "status": "defined",
+   "definition": "When a star runs out of fuel, gravity wins. A star like the Sun ends as a white dwarf, a dead star about the size of the Earth. A much heavier star explodes as a supernova and leaves a neutron star or a black hole.",
+   "description": "When the hydrogen in a star's core runs out, the balance breaks. A star like the Sun swells into a red giant, puffs off its outer layers and leaves a small, dense core called a white dwarf. In 1930 Subrahmanyan Chandrasekhar, aged 19, was sailing from India to England to study. On the ship he worked out that a white dwarf heavier than about 1.4 Suns cannot hold itself up. Gravity must crush it further. In 1935 the famous astronomer Arthur Eddington dismissed the idea in public. Chandrasekhar was right. Stars that start out many times heavier than the Sun end in an explosion called a supernova. What remains is a neutron star, about as wide as a city, or a black hole, from which no light can leave. Chandrasekhar shared the Nobel Prize in 1983.",
+   "examples": [
+    "In 1054 CE astronomers in China recorded a 'guest star' bright enough to see by day for some weeks. The glowing cloud left by that supernova, the Crab Nebula, can still be seen through telescopes.",
+    "The Sun is expected to become a red giant in roughly 500 crore years."
+   ],
+   "perspectives": [
+    {
+     "who": "Arthur Eddington, in 1935",
+     "explanation": "He accepted that the sums led to collapse. But he said there should be a law of nature to stop a star behaving in such an absurd way. Some astronomers followed him for years out of respect for his fame."
+    },
+    {
+     "who": "Subrahmanyan Chandrasekhar",
+     "explanation": "He did not fight on. He wrote a book setting out his work, moved to another subject, and was proved right when collapsed stars were found from the 1960s."
+    }
+   ],
+   "art": "Two paths drawn from left to right: a Sun-like star swelling to a red giant and shrinking to a small white dot, and a large blue star exploding and leaving a tiny dense ball.",
+   "context": "This card tells how stars end, and how a nineteen-year-old from India found the limit that decides it."
+  },
+  {
+   "concept": "The atoms in your body were made in stars",
+   "status": "defined",
+   "definition": "Hydrogen and most helium formed when the universe began. Nearly all other kinds of atoms were made by fusion inside stars and in the explosions and collisions of dying stars. These include carbon, oxygen, calcium and iron.",
+   "description": "The young universe had almost nothing but hydrogen and helium. So where did the carbon in a leaf, the oxygen in air and the iron in blood come from? They were made inside stars. In its later life, a star fuses helium into carbon and oxygen. Heavy stars go on to make heavier atoms, up to iron. Still heavier ones, such as gold, form in supernova explosions and when neutron stars collide. Dying stars throw these atoms out into space. They mix into the gas clouds from which new stars and planets form. In 1957 four scientists set this out in one long paper: Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle. So the calcium in your teeth was once inside a star that died before the Sun was born.",
+   "examples": [
+    "The hydrogen in a glass of water is about as old as the universe. The oxygen in it was made in a star.",
+    "The gold in a bangle was most likely made in a collision of neutron stars or in a supernova."
+   ],
+   "perspectives": [],
+   "one_view": "The amounts of each kind of atom seen in stars match what the theory predicts, and astronomers agree on the outline. Exactly which events make the heaviest atoms is still being worked out.",
+   "art": "An old star throwing off a glowing shell of gas, with arrows leading from the gas to a new star, a planet, a tree and a child's hand.",
+   "context": "This card connects stars to your own body: nearly every atom in you was made in a star."
+  },
+  {
+   "concept": "A constellation is a pattern people draw, and its stars are usually not neighbours",
+   "status": "defined",
+   "definition": "A constellation is a group of stars that people have joined into a picture as seen from the Earth. The stars of one constellation are often at very different distances from us.",
+   "description": "From the Earth, the stars look as if they are painted on the inside of one dome. People joined the bright ones into pictures. Such a picture is a constellation. But the dome is not real. Take Orion. Betelgeuse is roughly 500 to 700 light-years away. Rigel is roughly 860. The belt stars are farther still. They only seem to be together because they lie in nearly the same direction from us. Seen from another star, they would make no hunter at all. So a constellation is real as a pattern in our sky, and it is not a real group in space. In the 1920s astronomers from many countries agreed on 88 constellations to divide up the whole sky, like districts on a map.",
+   "examples": [
+    "Two street lamps, one near and one far, can line up to look side by side from your window.",
+    "Some groups are true families. The stars of the Pleiades really are close together in space, roughly 440 light-years from us, and were born together."
+   ],
+   "perspectives": [
+    {
+     "who": "Astronomers of the International Astronomical Union, in the 1920s",
+     "explanation": "They fixed the list of 88 and drew exact borders. Most of the 88 names come from Greek, Roman and later European sky pictures. Many astronomers today point out that this choice left out the sky pictures of most of the world."
+    },
+    {
+     "who": "Sky-watchers of India",
+     "explanation": "They divided the path of the Moon into 27 parts called nakshatras, each named for a star or small group. This system is at least as old as the Vedic texts and is still used in Indian calendars."
+    }
+   ],
+   "art": "Orion as seen from Earth on the left, and on the right a side view showing the same stars strung out at very different distances along the line of sight.",
+   "context": "This card shows that star patterns depend on where you stand, and that most are chance line-ups."
+  },
+  {
+   "concept": "The same stars carry different stories in different places",
+   "status": "defined",
+   "definition": "Different cultures have joined the same stars into different pictures and told different stories about them.",
+   "description": "Seven bright stars in the northern sky show this best. In India they are the Saptarishi, the seven sages. In China they are the Northern Ladle. In North America they are called the Big Dipper, and in Britain the Plough. The little cluster called the Pleiades is Krittika in Sanskrit and Karthigai in Tamil, where the stars are the women who nursed the child Murugan. For the Māori of New Zealand it is Matariki, and its return to the dawn sky marks the new year. In Greek stories and in many stories of Aboriginal Australian peoples, the same cluster is a group of sisters. Orion is a hunter to the Greeks. In India the same stars are Mriga, the deer, and the bright star Sirius nearby is the hunter. No one of these is the correct picture.",
+   "examples": [
+    "The middle star of the Saptarishi's handle has a faint companion. In India the pair are Vasishtha and Arundhati, and in some South Indian weddings the couple are shown the pair in the sky.",
+    "The Pole Star is Dhruva in India, from the story of a child who was given a place that never moves.",
+    "Most people see six stars in the Pleiades, yet many cultures speak of seven and tell of one who was lost or is hiding."
+   ],
+   "perspectives": [
+    {
+     "who": "Aboriginal peoples of Australia, among them the Kamilaroi",
+     "explanation": "They see an emu in the sky made from the dark lanes of the Milky Way, not from stars at all. The emu's place in the sky through the year tells when emus are laying eggs. This is a picture made of darkness, which the 88 official constellations have no room for."
+    },
+    {
+     "who": "Researchers in cultural astronomy, such as Ray Norris in Australia",
+     "explanation": "They study sky knowledge as careful observation handed down by word of mouth. Norris has suggested that the 'lost seventh sister' story could be extremely old. His reason is that one of the stars has moved closer to another over a very long time. Other researchers say this cannot be shown."
+    }
+   ],
+   "art": "The same seven stars drawn three times: as seven seated sages, as a ladle and as a plough, and below them the Pleiades drawn as six women with a baby and as a group of sisters.",
+   "context": "This card gives sky stories from India and around the world for the same stars, and shows that none is the one right picture."
+  },
+  {
+   "concept": "People used the stars as a calendar and a compass",
+   "status": "defined",
+   "definition": "The stars visible in the evening change steadily through the year and return on the same dates each year. People have used this to tell seasons and directions.",
+   "description": "Sky stories were also working tools. Because the Earth goes round the Sun, the stars you see after sunset change through the year. The same stars come back at the same season every year. So a star group's first appearance at dawn or dusk works as a date. Farmers in many lands timed sowing by the Pleiades. In ancient Egypt, the first dawn rising of Sirius came at about the time of the Nile's yearly flood. Stars also give direction. Sailors of the Pacific islands learnt by heart the points on the horizon where dozens of stars rise and set. They steered canoes across thousands of kilometres of open sea with no instruments. A story made the pattern easy to remember and to teach.",
+   "examples": [
+    "In Tamil Nadu and Kerala the festival of Karthigai falls when the full Moon is near the Karthigai stars.",
+    "The names of the months in many Indian calendars come from the nakshatra near which the Moon is full in that month."
+   ],
+   "perspectives": [],
+   "one_view": "The way the evening stars shift with the seasons is a plain result of the Earth's yearly path. Historians, and the communities themselves, have recorded the uses described here.",
+   "art": "A double-hulled sailing canoe at night steering towards a star rising on the horizon, and beside it a farmer looking at a small star cluster low in a dawn sky.",
+   "context": "This card shows what star patterns were for: keeping track of the year and finding the way."
+  },
+  {
+   "concept": "Astronomy and astrology are two different things",
+   "status": "defined",
+   "definition": "Astronomy studies stars, planets and galaxies by observing, measuring and testing. Astrology is an old tradition that links the sky at a person's birth to that person's nature and future. Scientists do not count it as a science.",
+   "description": "The two words sound alike, and for a long time the same people practised both. Today they are separate. Astronomy asks what the things in the sky are and how they move. Its claims are tested. It can predict an eclipse to within a minute or two, years ahead. Astrology makes claims about people's characters and lives from the sky at their birth. These claims have been tested many times. In one careful test in 1985, astrologers were asked to match people's birth charts to their personality profiles. They did no better than guessing. No force is known by which a far planet could shape a baby's nature. So scientists do not count astrology as a science. Many families value astrology as part of their culture and customs. That is a different matter from whether its predictions are correct.",
+   "examples": [
+    "A panchangam gives the times of sunrise, moonrise, festivals and eclipses. That part is astronomy, worked out by calculation.",
+    "The pull of gravity on a newborn from the person holding them is greater than the pull from the planet Mars. Mars is so far away."
+   ],
+   "perspectives": [
+    {
+     "who": "Astronomers of old India, such as Aryabhata in 499 CE and Varahamihira in the 500s CE",
+     "explanation": "The study of the sky, called jyotisha, held both calculation and prediction about human affairs. Aryabhata's own book is about calculation: the size of the Earth, eclipses, the turning of the Earth. Varahamihira wrote on both."
+    },
+    {
+     "who": "Practising astrologers",
+     "explanation": "Many say astrology is not meant to be tested like physics. They see it as a way of thinking about one's life and choices, drawn from long tradition."
+    },
+    {
+     "who": "Scientists such as Jayant Narlikar of Pune",
+     "explanation": "He and colleagues reported a test in Maharashtra in which astrologers were asked to match birth charts to details of people's lives. Reports say the astrologers did no better than chance. He argued that astrology should not be taught as a science."
+    }
+   ],
+   "art": "Two tables side by side: on one a telescope, a notebook of measurements and a predicted eclipse time, and on the other a birth chart, with a clear line between the two tables.",
+   "context": "This card says plainly what astronomy and astrology each are, and why only the first is a science."
+  },
+  {
+   "concept": "The Milky Way is our galaxy, seen from the inside",
+   "status": "defined",
+   "definition": "A galaxy is a huge group of stars, gas and dust held together by gravity. The Milky Way is the galaxy that the Sun belongs to. It holds at least 10,000 crore stars.",
+   "description": "From a truly dark place you can see a pale, uneven band of light across the sky. In India it is called Akash Ganga, the Ganga of the sky. In China it is the Silver River. Among the San people of southern Africa, a story tells of a girl who threw wood ashes into the sky to make a path of light. In 1610 Galileo turned a small telescope on the band and saw that it is countless faint stars. We live inside a great flat disc of stars, and the band is the disc seen edge-on from within. This disc is our galaxy, the Milky Way. It holds at least 10,000 crore stars and is about 1 lakh light-years across. The Sun is about 26,000 light-years from the centre and takes about 23 crore years to go once round.",
+   "examples": [
+    "Every single star you can see with your eyes belongs to the Milky Way.",
+    "A dosa seen from the side looks like a thin line. From inside the Milky Way's flat disc, we see it as a band."
+   ],
+   "perspectives": [
+    {
+     "who": "William Herschel and Caroline Herschel, in England in the 1780s",
+     "explanation": "They counted stars in hundreds of directions to map the shape of the Milky Way. They drew it as a flat slab with the Sun near the middle. The flatness was right. The Sun's place was wrong, because dust hid the far stars from them."
+    },
+    {
+     "who": "Harlow Shapley, in the United States, about 1918",
+     "explanation": "He mapped round clusters of stars and showed that they centre on a point far from us. The Sun, he said, is nowhere near the middle. This moved us out of the centre a second time, after Copernicus."
+    }
+   ],
+   "art": "A night sky over a dark hillside with the pale band of the Milky Way crossing it, and an inset of a flat spiral disc seen from above with a small dot marked 'Sun' well away from the centre.",
+   "context": "This card explains the pale band across a dark sky: it is our own galaxy, seen from within."
+  },
+  {
+   "concept": "A giant black hole sits at the centre of the Milky Way",
+   "status": "defined",
+   "definition": "A black hole is a place where a great deal of mass is squeezed into a very small space. Its gravity lets nothing leave, not even light. The one at the centre of the Milky Way has about 40 lakh times the mass of the Sun.",
+   "description": "The centre of the Milky Way lies in the direction of the constellation Sagittarius. Dust hides it from ordinary telescopes. Infrared light gets through the dust. From the 1990s two teams tracked single stars near the centre year after year. One team was led by Andrea Ghez in the United States and the other by Reinhard Genzel in Germany. The stars were whipping round an empty-looking point at enormous speeds. One star goes round it in about 16 years. From the orbits they worked out the mass at that point: about 40 lakh Suns, in a space smaller than our solar system. Only a black hole fits. Ghez and Genzel shared the Nobel Prize in 2020. In 2022 a worldwide network of radio telescopes made a picture of the glowing gas around its dark middle.",
+   "examples": [
+    "We are in no danger from it. The Sun is about 26,000 light-years away and simply goes round the galaxy's centre.",
+    "Most large galaxies seem to have a giant black hole at the centre."
+   ],
+   "perspectives": [],
+   "one_view": "The orbits of the stars and the radio picture are independent lines of evidence, and astronomers agree a black hole is there. What happens inside a black hole is not known.",
+   "art": "Several stars on tight looping paths round a small dark point, with a ring of glowing orange gas around the point.",
+   "context": "This card tells what lies at the centre of our galaxy and how astronomers found it by watching stars for years."
+  },
+  {
+   "concept": "The Milky Way is one galaxy among a vast number: Henrietta Leavitt's ruler",
+   "status": "defined",
+   "definition": "The universe holds a vast number of galaxies beyond the Milky Way. The nearest large one, the Andromeda galaxy, is about 25 lakh light-years away.",
+   "description": "A century ago astronomers argued over whether the Milky Way was the whole universe. Telescopes showed faint spiral smudges. Were they small clouds inside our galaxy, or far galaxies of their own? To decide, someone had to measure their distance. The key came from Henrietta Leavitt, who worked at Harvard Observatory examining photographs of stars. About 1912 she found a rule for one kind of star that brightens and dims in a steady beat. The slower the beat, the more light the star truly gives out. So timing the beat tells the true brightness, and comparing that with how bright the star looks gives the distance. In 1923 Edwin Hubble found such a star in the Andromeda smudge. It was far outside the Milky Way. Andromeda is a galaxy.",
+   "examples": [
+    "From a dark place in autumn or winter, Andromeda can be seen without a telescope as a small faint smudge. It is the farthest thing most people can see with their own eyes.",
+    "By the usual account, Henrietta Leavitt was deaf, was paid very little and had little say over what she studied. She died in 1921 before her rule was used to measure the universe."
+   ],
+   "perspectives": [
+    {
+     "who": "Harlow Shapley, in a public debate in Washington in 1920",
+     "explanation": "He argued that the spiral smudges are gas clouds within one enormous Milky Way. He had measured our galaxy as far larger than others believed, which seemed to leave no room for anything outside."
+    },
+    {
+     "who": "Heber Curtis, in the same debate",
+     "explanation": "He argued that the spirals are separate 'island universes' like our own. His evidence included new stars flaring in them that looked far fainter than those in the Milky Way. On the main question he was right."
+    }
+   ],
+   "art": "A woman at a desk examining a glass photographic plate with a magnifier, and above her a spiral galaxy with one pulsing star marked.",
+   "context": "This card tells how people learnt that our galaxy is not the whole universe, using a rule found by Henrietta Leavitt."
+  },
+  {
+   "concept": "The galaxies are moving apart, because space itself is stretching",
+   "status": "defined",
+   "definition": "Nearly all galaxies are moving away from us, and the farther a galaxy is, the faster it moves away. This is because the space between galaxies is expanding. Run backward, it gives the universe an age of about 1,380 crore years.",
+   "description": "When a thing giving off light moves away, its light waves are stretched and shift towards red. From about 1912 the American astronomer Vesto Slipher measured this in the light of galaxies. Nearly all were shifted to red, so nearly all were moving away. In 1927 Georges Lemaître, a Belgian priest and physicist, showed from Einstein's equations that space itself could be expanding. In 1929 Hubble, using Leavitt's rule for distance, showed that a galaxy twice as far away moves off twice as fast. Draw dots on a balloon and blow it up. Every dot moves away from every other, and no dot is the centre. Run this backward and everything was once packed hot and close. That beginning is called the Big Bang, about 1,380 crore years ago.",
+   "examples": [
+    "A raisin cake rising in an oven carries every raisin away from every other, though no raisin moves through the dough.",
+    "The number of galaxies we could in principle see is at least 10,000 crore. One estimate in 2016 said twenty times that, and later measurements suggest fewer."
+   ],
+   "perspectives": [
+    {
+     "who": "Albert Einstein, before 1929",
+     "explanation": "His own equations said the universe should be expanding or shrinking. He disliked that and added an extra term to hold it still. He later gave the term up."
+    },
+    {
+     "who": "The steady state school: Hoyle, Bondi and Gold from 1948, with Narlikar joining Hoyle later",
+     "explanation": "They proposed a 'steady state' universe that expands but has no beginning, with new matter slowly appearing. It was a serious rival until the faint glow left from the hot early universe was found in 1964. Most astronomers then gave it up."
+    }
+   ],
+   "art": "A balloon with dots drawn on it shown small and then blown up large, the dots farther apart, beside a row of galaxies with arrows that grow longer for the more distant ones.",
+   "context": "This card shows that the universe is not standing still: galaxies are moving apart as space stretches."
+  },
+  {
+   "concept": "Galaxies spin too fast for the matter we can see: the puzzle of dark matter",
+   "status": "debated",
+   "definition": "Dark matter is the name for unseen matter that astronomers propose to explain why galaxies hold together. It has not been detected directly.",
+   "description": "In the 1970s the American astronomer Vera Rubin, working with Kent Ford, measured how fast stars go round in spiral galaxies. She expected the outer stars to go more slowly than the inner ones, as the far planets go more slowly round the Sun. They did not. The outer stars went round just as fast. At those speeds, the gravity of all the visible stars and gas is not enough to hold them in. The galaxies should fly apart, and they do not. Most astronomers conclude that each galaxy sits in a large cloud of matter that gives off no light. They call it dark matter. By their sums there is about five times more of it than ordinary matter. Nobody knows what it is. Decades of searching have not caught a single particle of it.",
+   "examples": [
+    "In the 1930s the Swiss astronomer Fritz Zwicky had seen the same problem in a cluster of galaxies. Few took notice until Rubin's measurements.",
+    "Light from far galaxies is bent by gravity as it passes clusters of galaxies. The bending is stronger than the visible matter can cause."
+   ],
+   "perspectives": [
+    {
+     "who": "Most astronomers and physicists",
+     "explanation": "Unseen matter explains galaxy spin, the bending of light and the pattern in the oldest light of the universe, all with one idea. They expect it to be a new kind of particle."
+    },
+    {
+     "who": "Mordehai Milgrom of Israel, since 1983, and a smaller group",
+     "explanation": "There may be no unseen matter. The law of gravity itself may be different where gravity is very weak. This fits single galaxies well and clusters poorly."
+    },
+    {
+     "who": "Vera Rubin herself, in later interviews",
+     "explanation": "In later interviews she is reported to have said she would be pleased if the answer were a change in the laws of gravity. She said astronomers should stay open until something is actually found."
+    }
+   ],
+   "art": "A spiral galaxy with speed arrows on its stars, all the same length from the middle to the edge, surrounded by a faint dotted halo with a question mark.",
+   "context": "This card says where the science runs out: most of what holds a galaxy together has never been seen, and nobody knows what it is."
+  },
+  {
+   "concept": "We are losing the night sky to light, and India has set aside a place to keep it",
+   "status": "defined",
+   "definition": "Light pollution is the brightening of the night sky by lamps on the ground. It hides faint stars.",
+   "description": "From a dark place with no Moon, a person can see a few thousand stars at one time, and the Milky Way from horizon to horizon. From the middle of a big city, you may count only twenty or thirty. The stars have not changed. Light from street lamps, signs and buildings scatters in the air and makes the sky glow, and the faint stars are lost in the glow. Most city children have never seen the Milky Way. The glow also confuses other beings. Baby sea turtles on the coast of Odisha head for the brightest horizon, which should be the sea. Many birds that migrate at night steer partly by the stars. In 2022 the land around Hanle, in Ladakh, was declared India's first Dark Sky Reserve. Villages there shield their lamps to keep the sky dark.",
+   "examples": [
+    "A lamp with a shade that sends light only downward lights the road just as well and spills far less into the sky.",
+    "India's AstroSat observatory, launched in 2015, and the Aditya-L1 spacecraft, launched in 2023 to study the Sun, work from space, above the air and the glow."
+   ],
+   "perspectives": [],
+   "one_view": "The brightening of the night sky has been measured from the ground and from satellites. Field biologists have recorded its effects on turtles and birds.",
+   "art": "A split picture: on the left a city street with an orange sky and five stars, and on the right a mountain village with shielded lamps under a sky full of stars and the Milky Way.",
+   "context": "This card explains why city skies show so few stars, and what is being done about it in India."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Most stars you see as single points are really two or more stars going round each other.",
+   "evidence": "Telescopes split many bright stars into pairs. Sirius has a faint white dwarf companion, first seen in 1862. Surveys find that more than four in every ten Sun-like stars have at least one companion star. The Sun is single."
+  },
+  {
+   "text": "The most common kind of star cannot be seen with the eye at all.",
+   "evidence": "About seven in every ten of the stars near the Sun are small, cool, dim stars called red dwarfs. The nearest star, Proxima Centauri, is one. Not a single red dwarf is bright enough to see without a telescope, so the stars we see by eye are an unusual, extra-bright few."
+  },
+  {
+   "text": "Planets go round other stars.",
+   "evidence": "In 1995 Michel Mayor and Didier Queloz in Switzerland detected a planet round a Sun-like star by the tiny wobble the planet gives the star. More than 5,000 such planets have been found since. In 2019 a star and its planet were given the Indian names Bibha and Santamasa, chosen through a public vote in India. Bibha honours the physicist Bibha Chowdhuri."
+  },
+  {
+   "text": "Stars twinkle because of the Earth's air, not because of anything the stars do.",
+   "evidence": "Moving layers of hot and cool air bend starlight slightly this way and that. Astronauts above the air see stars shine steadily. Planets twinkle less, because they show a tiny disc and not a point."
+  },
+  {
+   "text": "Collisions of dead stars send ripples through space that have been detected on Earth.",
+   "evidence": "In 2017 detectors in the United States and Italy caught ripples in space. They came from two neutron stars colliding in a far galaxy. Within hours, telescopes found the glow of the same event. They saw signs of freshly made heavy atoms."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Most of the matter in the universe is unseen 'dark matter'.",
+   "who": "Most astronomers, following Vera Rubin's measurements in the 1970s",
+   "for": "Galaxy spin, the bending of light by galaxy clusters and the pattern in the oldest light all fit one amount of unseen matter.",
+   "against": "No particle of it has been detected in forty years of searching. A changed law of gravity explains galaxy spin without it.",
+   "status": "debated",
+   "context": "This is one of the largest open problems in science, and it began with careful measurements of how stars move."
+  },
+  {
+   "claim": "The universe had no beginning and has always looked much the same.",
+   "who": "Fred Hoyle, Hermann Bondi and Thomas Gold from 1948, and later Jayant Narlikar",
+   "for": "It avoided a moment of beginning, which some scientists found hard to accept as science. It made clear predictions that could be tested.",
+   "against": "The faint glow of microwaves from every direction, found in 1964, is what a hot early universe would leave. It has no natural place in a steady state. Far galaxies also look younger than near ones.",
+   "status": "rejected",
+   "context": "This shows how a serious idea, held by able scientists, is given up when the evidence goes against it."
+  },
+  {
+   "claim": "Two ways of measuring how fast the universe is expanding give different answers, so something is missing from our picture.",
+   "who": "Teams led by Adam Riess and by Wendy Freedman, who measure using stars, and the team of the Planck satellite, who measure using the oldest light",
+   "for": "The gap between the two answers has stayed even as both measurements became more exact. It may point to something new in physics.",
+   "against": "Some astronomers think a small hidden error in the star measurements could still explain it. Freedman's own recent results fall in between.",
+   "status": "debated",
+   "context": "This debate is going on now. It shows that even the age and growth of the universe are still being checked."
+  },
+  {
+   "claim": "The story of the 'lost' seventh sister of the Pleiades goes back to the first humans who left Africa.",
+   "who": "Ray Norris and Barnaby Norris, in a paper of the early 2020s",
+   "for": "Very similar stories of seven sisters, with one missing, are told in Europe, Asia, Africa, the Americas and Australia. About a lakh years ago two of the stars were farther apart in the sky. They would have looked like two.",
+   "against": "Similar stories can arise separately, because the cluster does look like six with a hint of more. There is no way to date a spoken story that far back.",
+   "status": "minority",
+   "context": "This idea joins astronomy with the study of stories. It is here to show how hard it is to test a claim about the deep past."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The stars of Orion are not near one another, and their light left in different centuries. So where does the hunter, or the deer, exist?",
+   "kind": "deep",
+   "hint": "Think about what has to come together, and where, for the picture to appear."
+  },
+  {
+   "q": "One people sees a hunter, another a deer, another an emu made of dark gaps. Is any of them wrong?",
+   "kind": "big",
+   "hint": "Ask what a sky picture is for before you ask if it is correct."
+  },
+  {
+   "q": "You see a star tonight by light that left hundreds of years ago. Are you seeing the star, or a message from the star?",
+   "kind": "deep",
+   "hint": "Ask the same about a friend across the room, whose light also took time to reach you."
+  },
+  {
+   "q": "The atoms in your body were made in stars that died long ago. Does that make you part of the stars, or the stars part of you?",
+   "kind": "big",
+   "hint": "Trace one atom of calcium from a star to your tooth and see where you would draw a line."
+  },
+  {
+   "q": "Astrology and astronomy both look at the same sky. What makes one a science and the other not?",
+   "kind": "big",
+   "hint": "Think about what each one does when a prediction turns out wrong."
+  },
+  {
+   "q": "Most of the matter in a galaxy has never been seen. How sure can we be about something we know only by its pull?",
+   "kind": "deep",
+   "hint": "Think about how you know there is wind."
+  },
+  {
+   "q": "If no one had ever joined the stars into pictures, would the sky still have patterns in it?",
+   "kind": "deep",
+   "hint": "Compare the Pleiades, who are a true family, with Orion, who is a chance line-up."
+  },
+  {
+   "q": "People were moved out of the centre three times: the Earth is not the centre, the Sun is not, and our galaxy is not. Does that make us less important?",
+   "kind": "big",
+   "hint": "Ask what 'important' would be measured by."
+  },
+  {
+   "q": "A city child may never see the Milky Way. Is a dark sky something everyone has a right to, like clean air?",
+   "kind": "big",
+   "hint": "Think about who gains from bright lights and who loses, including turtles and birds."
+  }
+ ],
+ "story": {
+  "title": "Six Sisters, Seven Sisters, a Thousand Suns",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Hanle, Ladakh, where the land around the observatory is a Dark Sky Reserve and local people guide visitors under the stars. All the people are imagined. What is real: the names Karthigai, Krittika and Subaru for the Pleiades, the Tamil story of the women who nursed Murugan, the emu seen in the dark lanes of the Milky Way by Aboriginal peoples of Australia, and the facts about the cluster. The idea that the 'lost sister' story is very old is one researcher's suggestion and is not settled.",
+  "text": [
+   "At Hanle the air is thin and dry, and at night the cold comes down fast. Stanzin, who was ten, wore two sweaters and her mother's old gloves. Her mother ran a homestay, and on clear nights Stanzin showed the guests the sky. She had learnt the telescope in a course for village guides and passed it at the top.",
+   "Tonight there were three guests. Meenakshi was a retired bank clerk from Madurai. Ruby was a school teacher from Australia. Tashi, Ruby's Ladakhi driver, was nineteen and had seen this sky all his life without thinking about it.",
+   "Stanzin pointed to a small, tight knot of stars. 'Count them. Do not tell me yet.'",
+   "They counted.",
+   "'Six,' said Tashi.",
+   "'Six,' said Meenakshi. 'Of course six. That is Karthigai. Six women found the baby Murugan and nursed him, and they were given a place in the sky. We light lamps for them in the month of Karthigai.'",
+   "'Where I teach,' said Ruby, 'the old people of that country say they are sisters. Seven, running from a man who chases them across the sky. And when I ask the children to count, they say six, and then they say one sister is hiding.'",
+   "'In Japan there are six on a car badge,' said Tashi, and everyone laughed, because it was true.",
+   "'So which is right?' Tashi asked Stanzin. 'You have the telescope.'",
+   "Stanzin swung the telescope round and stepped back. Tashi bent to it and said a word his mother would not have liked. The six had become dozens, scattered like spilled sugar, blue-white and sharp.",
+   "'There are more than a thousand,' said Stanzin. 'They were born together from one cloud, about ten crore years ago, which is young for stars. They are about four hundred and forty light-years away. All of them, nearly the same distance. That is rare. Most patterns are stars that only happen to line up.'",
+   "'So everyone was wrong,' said Tashi. 'Not six, not seven. A thousand.'",
+   "Meenakshi took her turn at the eyepiece and was silent a long time. 'I was not wrong,' she said at last. 'I said six women who belong together. And they do belong together. Your telescope says so too. Sisters from one mother cloud.'",
+   "'And the hiding one?' asked Tashi.",
+   "'Two of the bright ones are very close,' said Stanzin. 'Most eyes cannot split them. One scientist thinks they stood farther apart long, long ago, so people saw seven then. Others say nobody can know that.'",
+   "Ruby pointed lower, to where the Milky Way came up from the mountains. 'Now look there. Not at the stars. At the dark places between them.' She drew a shape with her finger: a head, a long neck, a body. 'An emu. A big bird that runs. The people who taught me see her in the dark, not in the light. When she sits like that, it is time to look for eggs.'",
+   "Tashi looked. For a while there was only the bright river of stars. Then, all at once, the dark lanes became a neck and a body, and he could not stop seeing it.",
+   "'But that is only dust,' said Stanzin. 'Clouds of dust in front of the stars.'",
+   "'Dust that new stars are made from,' said Ruby. 'You told us so at dinner.'",
+   "Stanzin opened her mouth and shut it again. The emu was made of the very clouds that would one day become clusters like the six sisters.",
+   "'I thought the telescope gave the real answer,' said Tashi, 'and the stories were for people who did not have one.'",
+   "'The telescope answers how many, how far and how old,' said Stanzin slowly. 'It cannot tell you to light a lamp, or when the emus lay.' She frowned. 'And it never showed me the emu. I have looked at that part of the sky a hundred times.'",
+   "Meenakshi pulled her shawl tighter. 'Then tomorrow you show me your thousand again, and I will tell you about the six. And nobody has to lose.'",
+   "Above them the six, or seven, or thousand, went on shining with light that had left before any of their grandparents' grandparents were born."
+  ],
+  "epiphany": "The stars and the dust are there for everyone, and the lines between them are drawn by the people looking. A telescope and a story answer different questions about the same sky, and each can show something the other misses.",
+  "ask": [
+   "Tashi said everyone was wrong. Meenakshi said she was not. Who do you agree with, and why?",
+   "The Pleiades are a true family of stars, and Orion is a chance line-up. How could you find out which kind a pattern is?",
+   "Stanzin had looked at that sky a hundred times and never seen the emu. What might you be missing in things you look at every day?"
+  ],
+  "art": [
+   "A cold clear night on a high plateau with a small telescope, a girl in two sweaters and three adults looking at a tight knot of stars.",
+   "The Pleiades as seen by eye, six stars, beside the same cluster through a telescope with dozens of blue-white stars.",
+   "The Milky Way rising over mountains with the dark lanes outlined faintly as a long-necked bird.",
+   "An older woman in a shawl and a girl standing together by the telescope, both looking up."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history people took the stars to be small lights fixed on a dome not far beyond the planets. It fitted what they saw: the stars keep their patterns and turn together each night. A few thinkers guessed that stars are far suns, but nobody could test it. In 1610 CE Galileo's telescope showed the Milky Way to be countless stars. In 1838 Friedrich Bessel in Germany measured the first distance to a star. He used the tiny shift in its position as the Earth moved round the Sun. The distance was enormous, so the star had to be as bright as the Sun. From the 1860s, the dark lines in starlight showed that stars hold the same kinds of atoms as the Earth. In 1920 Meghnad Saha gave the equation to read those lines, and in 1925 Cecilia Payne showed stars are mostly hydrogen and helium. About 1912 Henrietta Leavitt found a way to measure far greater distances. In 1923 Edwin Hubble used it to show that the Milky Way is one galaxy among many.",
+  "who": "Galileo Galilei, Friedrich Bessel, Meghnad Saha, Cecilia Payne, Henrietta Leavitt, Edwin Hubble",
+  "when": "1610 CE to 1925",
+  "wrong_idea": "People held that the stars are small lights on a nearby dome, all at one distance. It fitted what they saw, because the stars show no size and keep their patterns. The first measured distance to a star, in 1838, showed that stars are suns at huge and different distances."
+ },
+ "roots": {
+  "context": "You have learnt that stars are far suns, that the patterns between them are drawn by people, and that your atoms came from stars. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In The Spreading Torch, a weak light held near and a strong light held far could look the same. So one look cannot tell you how far away a star is. The stars of Orion lie at very different distances, and their light left in different centuries. That light arrives together in one place: your eye, tonight. So the hunter or the deer is a meeting of old lights and one looker.",
+   "habit": "We speak of 'the night sky' as a thing out there, one ceiling at one moment, with pictures on it. That makes the looker seem to be outside the picture. The torch test and the distances show that a pattern like Orion exists only for a looker at this place in the sky.",
+   "evidence": "In the test, the lit circle grew about twice as wide at twice the distance, so brightness fell to about a quarter. A near dim light and a far bright light could be matched, which is why Orion's stars look like neighbours when they are not."
+  },
+  "three": {
+   "who_am_i": "The calcium in your teeth and the iron in your blood were made inside stars that died before the Sun formed. When you look at a star, atoms that were made in stars are catching light from a star. You are not a visitor looking at the universe from outside. You are a part of it that looks.",
+   "what_is_life": "Life on Earth runs on the light of one star, and is built from the ashes of older ones. A neem tree, a sea turtle and a child are all made of star atoms arranged in different ways. Turtles and night-flying birds steer by the stars too, so the sky is shared by many kinds of lookers.",
+   "what_is_this_world": "The world is far larger and older than it looks from a terrace. Our galaxy holds at least 10,000 crore stars, and there are at least that many galaxies. Yet the same few kinds of atoms and the same rules of gravity and light are found in all of it. Most of its matter is still unknown to us."
+  },
+  "thread": "Three things in this lesson point the same way. The atoms in you were made in stars. The light you see left those stars long ago and ends its journey in you. The pictures in the sky exist only where that light meets a looker. So you cannot be cleanly separated from the sky you are looking at. One view holds that consciousness is the ground in which the stars, the light and the one who looks all arise. On that view the universe sees itself in a looker. Many scientists accept the first three facts and not this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The Nasadiya hymn, the hymn of creation in the tenth book of the Rig Veda",
+    "teaching": "The poet asks where this creation came from, and who can truly say. The gods came later, so who knows? Perhaps the one who watches over it from the highest heaven knows, the poet says, or perhaps even that one does not.",
+    "link": "It is among the oldest texts to end on an honest 'nobody knows' about how the universe began. Astronomers can trace the universe back about 1,380 crore years. They too say plainly that nobody knows what came before, if anything did."
+   },
+   {
+    "source": "A poem by Kaniyan Pungundranar in the Purananuru, an anthology of old Tamil poems from about two thousand years ago",
+    "teaching": "The poet says that every town is our home town and every person is our kin. He goes on to say that life is carried along like a raft on a great river. So he neither looks up in awe at the great nor looks down on the small.",
+    "link": "The poet is speaking about people and how to live. The science of this lesson gives a physical echo: every person, and every other being on Earth, is built of atoms from the same dead stars."
+   },
+   {
+    "source": "Carl Sagan, an American astronomer, in his book and television series 'Cosmos', 1980",
+    "teaching": "He wrote that we are made of star-stuff, and that we are a way for the universe to know itself.",
+    "link": "The first half is the finding of Margaret Burbidge and her colleagues in 1957, put in plain words. The second half is Sagan's own reflection, not a result of science."
+   }
+  ],
+  "science": [
+   {
+    "text": "Nearly all atoms heavier than helium, including those in living bodies, were made in stars. Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle set this out in 1957.",
+    "status": "settled"
+   },
+   {
+    "text": "Most of the matter that holds galaxies together is of an unknown kind.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "The physicist Steven Weinberg, in his book 'The First Three Minutes', 1977",
+   "view": "He wrote that the more we understand the universe, the more it seems to have no point. On this view the universe is vast and indifferent. People are a small accident on one planet, and whatever meaning there is must be made by us. The fact that our atoms came from stars is chemistry and nothing more."
+  },
+  "practice": {
+   "title": "Receive old light",
+   "mins": 4,
+   "say": "On a clear evening, go with your child to a terrace, balcony or window where at least one star can be seen. Switch off nearby lights. Say: 'Pick one star and keep your eyes on it. Breathe slowly.' Wait five breaths. 'That light left the star long ago, before you were born. It crossed all that space and is ending its journey now, in your eye.' Wait five breaths. 'The atoms in your eye were made in a star too.' Stay quiet for a minute. Then ask: 'What did that feel like?' If the sky is cloudy, do the same with eyes closed, picturing one star.",
+   "kid": "Find one star from a window or terrace. Keep looking at that star and breathe slowly ten times. The light you see is older than you. Stay quiet and notice how that feels."
+  },
+  "ask": [
+   "If the light from a star is hundreds of years old, in what sense are you and the star together tonight?",
+   "People everywhere joined the stars into pictures. Why do you think humans do that?",
+   "Would the sky mean something different to you if you had made up your own pictures for the stars?"
+  ],
+  "art": "A child on a terrace looking at a single star, with a thin beam of light running from the star to the child's eye, and faint dots inside the child's outline matching the dots of the stars."
+ },
+ "open_questions": [
+  {
+   "q": "What is dark matter?",
+   "why_open": "Its pull is measured in galaxies and clusters, but no particle of it has been detected. A few scientists think the law of gravity is what needs changing."
+  },
+  {
+   "q": "Why do two careful ways of measuring the expansion of the universe disagree?",
+   "why_open": "One method uses stars in nearby galaxies and the other uses the oldest light. The gap may be a hidden error or a sign of unknown physics. Astronomers are still checking."
+  },
+  {
+   "q": "What happened before the Big Bang, if 'before' means anything?",
+   "why_open": "The known laws of physics stop working at the very first moment. There are several ideas and no way yet to test them."
+  },
+  {
+   "q": "How many galaxies are there?",
+   "why_open": "Counts of what telescopes can see give at least 10,000 crore. Estimates of the faint ones we cannot see differ by a large factor, and the universe beyond what light has had time to cross is unknown."
+  },
+  {
+   "q": "Is there life on planets round other stars?",
+   "why_open": "Thousands of planets have been found, some at distances from their stars where water could be liquid. No sign of life has been confirmed on any."
+  },
+  {
+   "q": "How old are the sky stories that many cultures share?",
+   "why_open": "Similar stories about the same stars are told on different continents. They could share a very old source or have arisen separately, and spoken stories leave no dates."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: many views, India first, underdogs credited, say where science runs out"
+  ],
+  "science": [
+   "NASA Science pages on stars, the life cycles of stars and galaxies",
+   "Indian Institute of Astrophysics, pages on the Indian Astronomical Observatory and the Hanle Dark Sky Reserve",
+   "Indian Space Research Organisation pages on AstroSat and Aditya-L1",
+   "Nobel Prize pages for Physics: 1983 (Chandrasekhar and Fowler), 2019 (Mayor and Queloz), 2020 (Penrose, Genzel and Ghez)",
+   "E. M. Burbidge, G. R. Burbidge, W. A. Fowler and F. Hoyle, 'Synthesis of the Elements in Stars', Reviews of Modern Physics, 1957",
+   "Shawn Carlson, 'A double-blind test of astrology', Nature, 1985",
+   "Ray Norris and Barnaby Norris, 'Why are there Seven Sisters?', 2020, and Ray Norris's writings on Aboriginal astronomy",
+   "Biographical accounts of Meghnad Saha, Cecilia Payne-Gaposchkin, Henrietta Leavitt, Vera Rubin and Subrahmanyan Chandrasekhar",
+   "International Astronomical Union pages on the constellations and on the NameExoWorlds project"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. A phone torch does not make a sharp-edged circle, so the steps should have the child mark the edge where the bright patch fades and measure the same way each time. The widths should come out roughly doubling, not exactly. The lesson never asks the child to look at the Sun. Star viewing is offered only as an extra, because city skies and monsoon cloud often hide the stars. The astrology card states what tests have found and treats family customs with respect. No sky story is ranked above another.",
+  "main_investigation": "The Spreading Torch: in a darkened room the child shines a phone torch or small torch straight at a wall from 1 step, 2 steps and 3 steps away, first guessing how the bright patch will change. The child marks and measures the width of the patch each time, three times at each distance, and should find it roughly doubles and triples while it gets dimmer. Then, with a second light if the home has one, such as a small LED lamp or another phone, the child finds how far back the brighter light must go to look the same as the dimmer one held near. Backup with one light only: compare the patch at 1 step on one sheet of paper with the patch at 2 steps on another.",
+  "verify": [
+   "Checked 2026-12-03: unverified after two searches, Henrietta Leavitt 'paid very little': hearing loss is well sourced; sources give 30 cents an hour, a little above the usual 25 cents for the women computers, so 'very little' is a judgement. Kept as it now reads, hedged 'by the usual account', by founder decision."
+  ],
+  "flashcard_words": [
+   "star",
+   "gas",
+   "light-year",
+   "brightness",
+   "distance",
+   "temperature",
+   "spectrum",
+   "atom",
+   "hydrogen",
+   "helium",
+   "nuclear fusion",
+   "core",
+   "energy",
+   "mass",
+   "gravity",
+   "pressure",
+   "nebula",
+   "red giant",
+   "white dwarf",
+   "supernova",
+   "neutron star",
+   "black hole",
+   "constellation",
+   "nakshatra",
+   "star cluster",
+   "astronomy",
+   "astrology",
+   "galaxy",
+   "Milky Way",
+   "orbit",
+   "telescope",
+   "infrared",
+   "expanding universe",
+   "Big Bang",
+   "dark matter",
+   "light pollution",
+   "red dwarf",
+   "planet",
+   "eclipse",
+   "universe"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Star",
+   "meaning": "A very large ball of very hot gas that makes its own light. The Sun is a star.",
+   "example": "Every star you see at night is a sun, far away.",
+   "art": "The Sun and a distant star drawn as two glowing balls, one very near and one very far."
+  },
+  {
+   "term": "Gas",
+   "meaning": "A kind of matter that has no fixed shape and spreads to fill the space it is in.",
+   "example": "The air you breathe is a mixture of gases.",
+   "art": "A balloon with small dots spreading out inside."
+  },
+  {
+   "term": "Light-year",
+   "meaning": "The distance that light travels in one year. It is about 9.5 lakh crore kilometres.",
+   "example": "The nearest other star is about 4.2 light-years away.",
+   "art": "A beam of light crossing a long ruler marked from the Sun to a far star."
+  },
+  {
+   "term": "Brightness",
+   "meaning": "How much light from a thing reaches your eye.",
+   "example": "A lamp close to you looks brighter than the same lamp far down the road.",
+   "art": "Two equal lamps, one near and one far, with the far one drawn dimmer."
+  },
+  {
+   "term": "Temperature",
+   "meaning": "How hot or cold something is.",
+   "example": "A star with a surface at 5,500 degrees Celsius is hotter than a red star at 3,000 degrees.",
+   "art": "A thermometer with a red mark low down and a blue mark high up."
+  },
+  {
+   "term": "Spectrum",
+   "meaning": "Light spread out into its colours. Thin dark lines in a star's spectrum show which kinds of atoms are in the star.",
+   "example": "A rainbow is a spectrum of sunlight.",
+   "art": "A band of colours with thin dark lines across it."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny piece of matter. Everything you can touch is made of atoms.",
+   "example": "A grain of salt holds more atoms than there are people on Earth.",
+   "art": "A salt grain with a zoom circle showing a tiny ball of dots, the atom."
+  },
+  {
+   "term": "Hydrogen",
+   "meaning": "The lightest kind of atom and the most common in the universe. Most of a star is hydrogen.",
+   "example": "A star like the Sun turns hydrogen into helium in its core.",
+   "art": "A single small circle labelled H with one dot beside it."
+  },
+  {
+   "term": "Helium",
+   "meaning": "The second lightest kind of atom. It was first found in the Sun's light.",
+   "example": "Helium gas fills party balloons and helps cool the magnets of hospital scanners.",
+   "art": "A balloon labelled He floating above a hand."
+  },
+  {
+   "term": "Nuclear fusion",
+   "meaning": "The joining of the centres of light atoms to make a heavier atom. Fusion in a star's core gives out the energy that becomes starlight.",
+   "example": "In the Sun, hydrogen is turned into helium by fusion.",
+   "art": "Four small balls joining into one bigger ball with light rays coming out."
+  },
+  {
+   "term": "Core",
+   "meaning": "The centre of a star or a planet.",
+   "example": "The core of the Sun is far hotter than its surface.",
+   "art": "A star cut open to show a small glowing core."
+  },
+  {
+   "term": "Energy",
+   "meaning": "We use the word energy for what lets things move, heat up, shine or change. Science has no single final definition of energy, only working ones that let us do sums. What would you test to find out?",
+   "example": "The Sun turns some of its mass into energy, which reaches us as light.",
+   "art": "The Sun with arrows of light leaving it."
+  },
+  {
+   "term": "Mass",
+   "meaning": "The amount of matter in a thing, measured in kilograms.",
+   "example": "A star has far more mass than a planet.",
+   "art": "A big star and a small planet on the two pans of a balance."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between any two things that have mass. We use the word for the pull that holds a star together and keeps the Earth near the Sun. Science has no final answer about what gravity is, and Einstein described it as bent space and time. What would you test to find out?",
+   "example": "Gravity pulls all the gas of a star towards its centre.",
+   "art": "A star with arrows pointing inwards from all sides."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "The push that a gas makes on whatever holds it in. Hot gas pushes outward with more pressure.",
+   "example": "Air pushes outward inside a bicycle tyre and makes it firm.",
+   "art": "A tyre with small arrows pointing outwards from the inside."
+  },
+  {
+   "term": "Nebula",
+   "meaning": "A large cloud of gas and dust in space. Stars form in nebulae.",
+   "example": "The Orion Nebula is a star nursery that you can see as a fuzzy patch below the three stars of Orion's belt.",
+   "art": "A glowing cloud with small bright dots forming inside it."
+  },
+  {
+   "term": "Red giant",
+   "meaning": "A star near the end of its life that has swollen to be very large.",
+   "example": "In some 500 crore years the Sun is expected to swell into a red giant.",
+   "art": "A huge orange ball beside a much smaller yellow Sun."
+  },
+  {
+   "term": "White dwarf",
+   "meaning": "A small, dense, dead star left when a star like the Sun runs out of fuel. It is about the size of the Earth.",
+   "example": "Sirius has a faint white dwarf as its companion.",
+   "art": "A tiny white dot beside a larger bright star."
+  },
+  {
+   "term": "Supernova",
+   "meaning": "The huge explosion of a very heavy star at the end of its life.",
+   "example": "A supernova seen in China in 1054 CE left the Crab Nebula.",
+   "art": "A star with a bright burst of light and a cloud spreading around it."
+  },
+  {
+   "term": "Neutron star",
+   "meaning": "A dead star left after a supernova. It is about as wide as a city and very dense.",
+   "example": "A neutron star is made of tightly packed neutrons.",
+   "art": "A tiny dark ball drawn over a city map."
+  },
+  {
+   "term": "Black hole",
+   "meaning": "A place where so much mass is squeezed into so small a space that its gravity lets nothing leave, not even light.",
+   "example": "A giant black hole sits at the centre of the Milky Way.",
+   "art": "A dark disc with bent starlight around it."
+  },
+  {
+   "term": "Constellation",
+   "meaning": "A group of stars that people have joined into a picture as seen from the Earth.",
+   "example": "Orion is a constellation, and its stars are at very different distances from us.",
+   "art": "Stars joined by dotted lines into a hunter."
+  },
+  {
+   "term": "Nakshatra",
+   "meaning": "One of the 27 star groups or patches of the sky that old Indian astronomy used to mark the Moon's path through the year.",
+   "example": "Ardra and Rohini are nakshatras.",
+   "art": "A band across the sky divided into patches, each with a few stars."
+  },
+  {
+   "term": "Star cluster",
+   "meaning": "A group of stars that really are close together in space, born together.",
+   "example": "The Pleiades are a cluster of more than a thousand young stars.",
+   "art": "A small tight group of bright blue stars."
+  },
+  {
+   "term": "Astronomy",
+   "meaning": "The science that studies stars, planets and galaxies by observing, measuring and testing.",
+   "example": "Astronomers can predict an eclipse to within a minute or two, years ahead.",
+   "art": "A telescope pointed at a starry sky."
+  },
+  {
+   "term": "Astrology",
+   "meaning": "A tradition which holds that the positions of the Sun, Moon and planets at a person's birth shape that person's nature and future. Scientists do not count it as a science.",
+   "example": "Many families keep astrology as part of their customs.",
+   "art": "A chart of a circle with symbols for planets."
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge group of stars, gas and dust held together by gravity.",
+   "example": "Our Sun is one star in the galaxy called the Milky Way.",
+   "art": "A spiral of stars with a small arrow marking the Sun."
+  },
+  {
+   "term": "Milky Way",
+   "meaning": "The galaxy that the Sun belongs to. From the inside it looks like a pale band across a dark sky.",
+   "example": "In India the band is called Akash Ganga.",
+   "art": "A pale band of stars across a dark sky above a terrace."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The curved path of a thing that goes around another because of gravity.",
+   "example": "The Earth goes round the Sun in an orbit.",
+   "art": "The Sun with the Earth moving along a ring around it."
+  },
+  {
+   "term": "Telescope",
+   "meaning": "An instrument that gathers more light than the eye can, so that faint and far things can be seen.",
+   "example": "In 1610 Galileo turned a small telescope on the Milky Way and saw that it is countless faint stars.",
+   "art": "A telescope on a stand pointing at the sky."
+  },
+  {
+   "term": "Infrared",
+   "meaning": "Light a little longer in wavelength than red. Our eyes do not detect it, but it gets through dust.",
+   "example": "Infrared telescopes see through the dust to the centre of the Milky Way.",
+   "art": "A dust cloud with infrared arrows passing through it."
+  },
+  {
+   "term": "Expanding universe",
+   "meaning": "The idea, backed by measurement, that the space between galaxies is stretching, so that nearly all galaxies move away from one another.",
+   "example": "Dots on a balloon move apart from each other as the balloon is blown up.",
+   "art": "A balloon with dots drawn on it before and after blowing up."
+  },
+  {
+   "term": "Big Bang",
+   "meaning": "The hot, dense beginning from which the universe has been expanding for about 1,380 crore years.",
+   "example": "Run the expansion backwards and everything was once packed close and hot.",
+   "art": "A small bright point with rays growing into a large circle."
+  },
+  {
+   "term": "Dark matter",
+   "meaning": "A kind of matter that gives off no light and that has never been seen. Astronomers guess it is there because galaxies spin too fast for the matter we can see.",
+   "example": "Stars at the edge of a galaxy go round as fast as those near the middle.",
+   "art": "A galaxy with a faint halo drawn around it."
+  },
+  {
+   "term": "Light pollution",
+   "meaning": "The brightening of the night sky by lamps on the ground. It hides faint stars.",
+   "example": "From the middle of a big city you may count only twenty or thirty stars.",
+   "art": "A city skyline with a bright orange glow in the sky and few stars."
+  },
+  {
+   "term": "Red dwarf",
+   "meaning": "A small, cool, dim star. Red dwarfs are the most common kind of star.",
+   "example": "The nearest star, Proxima Centauri, is a red dwarf that you cannot see without a telescope.",
+   "art": "A small red dot beside a larger yellow Sun."
+  },
+  {
+   "term": "Planet",
+   "meaning": "A large ball that goes round a star and does not make its own light. It only reflects the star's light.",
+   "example": "Venus and Jupiter are planets that look like bright points.",
+   "art": "A small ball lit on one side by a big star."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "When one thing in the sky moves in front of another and hides it. In a solar eclipse the Moon hides the Sun.",
+   "example": "A solar eclipse is watched only through certified eclipse glasses or by projecting the Sun's image on a wall.",
+   "art": "The Moon in front of the Sun with a ring of light around the edge."
+  },
+  {
+   "term": "Universe",
+   "meaning": "Everything that exists, all of space and everything in it.",
+   "example": "The universe holds a vast number of galaxies.",
+   "art": "A dark field with many small spirals of different sizes."
+  },
+  {
+   "term": "Space",
+   "meaning": "We use the word space for the room between things, where stars and galaxies sit. Nobody knows yet if space is a thing of its own or only the room between things. What would you test to find out?",
+   "example": "The space between stars is not quite empty, and it has clouds of gas and dust.",
+   "art": "A dark field between two stars with a thin cloud drifting across."
+  },
+  {
+   "term": "Twinkling",
+   "meaning": "The way a star's light seems to flicker. It happens because moving layers of air bend the light.",
+   "example": "Astronauts above the air see stars shine steadily.",
+   "art": "A star with wavy lines of air in front of it."
+  },
+  {
+   "term": "Matter",
+   "meaning": "We use the word matter for what things are made of. Nobody knows yet what dark matter is made of. What would you test to find out?",
+   "example": "Stars, planets and your own body are made of matter.",
+   "art": "A rock, a leaf and a star drawn side by side, all labelled matter."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "Light with a wavelength from about a millimetre to about 30 centimetres, longer than infrared.",
+   "example": "The oldest light in the universe has been stretched into microwaves.",
+   "art": "A wave drawn between infrared and radio on a strip."
+  },
+  {
+   "term": "Neutrino",
+   "meaning": "A particle with almost no mass and no charge. It almost never touches anything.",
+   "example": "Huge numbers of neutrinos from the Sun pass through your body every second.",
+   "art": "Arrows from the Sun passing straight through a child's body."
+  },
+  {
+   "term": "Reflection",
+   "meaning": "Light bouncing off a surface. Planets shine by the reflection of a star's light.",
+   "example": "The Moon shines because it reflects the Sun's light.",
+   "art": "A ray of sunlight hitting the Moon and bouncing to the Earth."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very small piece of matter, much smaller than an atom or part of an atom.",
+   "example": "Neutrinos and electrons are particles.",
+   "art": "A small dot with a trail of arrows."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Join the dots your own way: no right picture",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you scatter dots on paper and join them into a picture, then compare with a friend. You see that a constellation is a pattern that people choose.",
+   "materials": [
+    {
+     "item": "two sheets of plain paper",
+     "qty": 2
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a second person to compare pictures with",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Make 20 dots with your eyes closed, join them into a picture, and compare it with a second person's picture from the same dots."
+    }
+   ],
+   "record": "Keep both pictures. Write one sentence on how the pictures differ and what that shows about constellations.",
+   "setup": [
+    {
+     "art": "A child making dots on paper with a pencil while their eyes are closed.",
+     "caption": "1. Close your eyes and scatter 20 dots on a sheet of paper."
+    },
+    {
+     "art": "The same dots joined into a hunter by one person and into a boat by another.",
+     "caption": "2. Join the dots into a picture. A second person does the same on a copy."
+    },
+    {
+     "art": "Two drawings side by side with the same dots and different pictures.",
+     "caption": "3. Put the pictures side by side and compare them."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Close your eyes and scatter 20 dots on a sheet of paper. Copy the dots onto a second sheet for a second person, or trace them against a window.",
+     "say": "These dots are your stars. They are at random. Now we will see what people make of them.",
+     "kid": "Close your eyes. Make 20 dots. Copy them for a friend.",
+     "adult": false,
+     "parent": "If there is nobody to compare with, join the dots twice yourself, on two days."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Join the dots into a picture of your own. Give the picture a name. A second person does the same on the other sheet. Do not look at each other's picture until both are done.",
+     "say": "Make a picture of anything you like. There is no right answer.",
+     "kid": "Join the dots into a picture. Name it. Do not peek.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What picture did you make, and why?",
+       "good": [
+        "Any picture with a reason is good.",
+        "Different people see different things in the same dots."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Compare the two pictures. Say what is the same and what is different.",
+     "say": "The dots were the same. Why are the pictures different?",
+     "kid": "Compare your two pictures. What is different?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this tell you about constellations?",
+       "good": [
+        "A constellation is a pattern that people choose.",
+        "No picture is the one true picture."
+       ]
+      }
+     ],
+     "think": "Why do people everywhere join stars into pictures?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Sky stories from many places: tell one, draw one",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you meet sky stories from India and other places and tell one of your own. You see that the same stars carry different stories.",
+   "materials": [
+    {
+     "item": "a sheet of paper",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 6
+    },
+    {
+     "item": "a friend, neighbour or older relative to ask, if you have one",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Read three sky stories, ask someone for one more, draw your favourite, and write what the stars are for each story."
+    }
+   ],
+   "record": "Fill in a small table with the story, the place and the picture, for four stories. Keep your drawing.",
+   "setup": [
+    {
+     "art": "A family looking at the sky from a terrace while one person points out seven stars.",
+     "caption": "1. Read three stories about the same stars from different places."
+    },
+    {
+     "art": "A person telling a story to a child with a drawing of the stars in hand.",
+     "caption": "2. Ask a friend, neighbour or older relative if they know a sky story."
+    },
+    {
+     "art": "A table with four rows for the story, the place and the picture.",
+     "caption": "3. Fill in the table and draw your favourite story."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 7,
+     "do": "Read these three stories aloud. The seven stars of the Saptarishi in India are the Northern Ladle in China and the Plough in Britain. The Pleiades are Krittika in Sanskrit and Karthigai in Tamil, where they are the women who nursed the child Murugan. For the Māori of New Zealand the same group is Matariki, and its return to the dawn sky marks the new year.",
+     "say": "The same stars carry different pictures and stories. No one story is the correct one.",
+     "kid": "Listen to the three stories. Notice how different they are.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which story is your favourite, and why?",
+       "good": [
+        "Any answer with a reason is good."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Ask a friend or a neighbour for a story about the stars or the Moon. An older relative, if you have one, may know one too. Write it down in your table.",
+     "say": "Stories about the sky are told in every community. Find one in yours.",
+     "kid": "Ask someone for a sky story. Write it down.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the story say, and where does it come from?",
+       "good": [
+        "Write what you heard. Any story is good."
+       ]
+      }
+     ],
+     "parent": "If nobody is nearby, use a book from a library or one that a teacher recommends."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Draw your favourite story in the box. Write one sentence about what the stars are in the story.",
+     "say": "In science, stars are suns. In the story they are people, animals or tools. Both are true in different ways.",
+     "kid": "Draw your favourite. Write what the stars are in the story.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the difference between a star in a story and a star in science?",
+       "good": [
+        "In a story a star stands for a person or an animal.",
+        "In science a star is a huge ball of hot gas."
+       ]
+      }
+     ],
+     "think": "Why do you think stories helped people remember the stars?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The Sun as a grain of rava: a model of the distance to the nearest star",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you shrink the Sun to a grain of rava and find where the Earth and the nearest star would be. You see how empty the space between stars is.",
+   "materials": [
+    {
+     "item": "a grain or two of rava or fine sooji",
+     "qty": 2
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of dark paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Put a grain of rava on dark paper as the Sun. Measure the Earth's distance on the ruler. Work out how far the nearest star would be."
+    }
+   ],
+   "record": "Write the distance to the Earth and to the next star on this scale, and one sentence on how you feel about the size of space.",
+   "setup": [
+    {
+     "art": "A grain of rava on a sheet of dark paper beside a ruler.",
+     "caption": "1. Put a grain of rava on dark paper. This is the Sun."
+    },
+    {
+     "art": "A tiny speck marked at 11 centimetres along the ruler from the rava grain.",
+     "caption": "2. The Earth is a speck 11 centimetres away. It is too small to see."
+    },
+    {
+     "art": "A map of a town with a line marked 30 kilometres from a home.",
+     "caption": "3. The next star is another grain about 30 kilometres away."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Put a grain of rava on a dark sheet of paper. Measure 11 centimetres from it along a ruler. The grain is the Sun. The Earth is a speck at that spot, too small to see.",
+     "say": "Shrink the Sun to a grain of rava. Then the Earth is a speck about a hand's width away.",
+     "kid": "Put the grain on paper. Measure 11 centimetres. The Earth is a tiny speck there.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can you see the Earth on this scale?",
+       "good": [
+        "No. It is far too small.",
+        "The Earth is roughly 109 times narrower than the Sun, so on this scale it is about a hundredth of a millimetre wide."
+       ]
+      }
+     ],
+     "parent": "If your rava grains are larger or smaller than one millimetre, the Earth's distance changes in proportion. The scale is about right for a grain about a millimetre across."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "The next star is about 4 light-years away, which on this scale is about 30 kilometres. Find a place in your town that is about 30 kilometres away on a map. Write its name.",
+     "say": "Thirty kilometres is about an hour's drive. That is how far away the next grain of rava would be.",
+     "kid": "Find a place about 30 kilometres away. Write its name.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What lies between the two grains of rava?",
+       "good": [
+        "Almost nothing.",
+        "Mostly empty space with the odd thin cloud of gas and dust."
+       ]
+      }
+     ],
+     "parent": "Use a map on a phone, or a distance sign on a road. Any town 30 kilometres away is fine."
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Write what you notice. How many grains of rava would fit between the Sun and the next star if they were all in a line? Guess first.",
+     "say": "Space between stars is huge and mostly empty. A star is not crowded by other stars.",
+     "kid": "Write what you notice about space.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How does this change how you think about the night sky?",
+       "good": [
+        "The stars are very far apart.",
+        "Every star is a sun, with a lot of space around it."
+       ]
+      }
+     ],
+     "think": "Why do stars look so close together when they are so far apart?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Old light: when did the light you see tonight leave the star?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you work out when the light from stars left them. You see that looking far away is looking at the past.",
+   "materials": [
+    {
+     "item": "a long strip of paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw a timeline strip, mark how long light takes from the Moon, the Sun and a few stars, and write when each light left."
+    }
+   ],
+   "record": "Keep the timeline. Write one line for each: how old you were, or what was happening, when the light left.",
+   "setup": [
+    {
+     "art": "A paper strip marked with the Moon, the Sun and three stars in order of light travel time.",
+     "caption": "1. Draw a strip of paper with five marks."
+    },
+    {
+     "art": "The strip with a note below each mark saying how long its light took.",
+     "caption": "2. Write how long light takes from each."
+    },
+    {
+     "art": "The strip with notes beside each mark saying what was happening when the light left.",
+     "caption": "3. Write what was happening when the light left."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 6,
+     "do": "Draw a long strip with five marks in order. They are the Moon, the Sun, the nearest other star, Sirius and the orange star Betelgeuse. Under each mark write how long its light takes. The times are a little over 1 second, about 8 minutes, about 4 years, about 8.6 years and several hundred years.",
+     "say": "Light takes time to travel. The farther away something is, the older its light.",
+     "kid": "Draw the strip. Write how long light takes from each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the Moon's light so young and Betelgeuse's light so old?",
+       "good": [
+        "The Moon is very near.",
+        "Betelgeuse is hundreds of light-years away."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4s2",
+     "mins": 8,
+     "do": "For each mark, write what you were doing, or what was happening in the world, when the light left. For Sirius, think of when you were a baby. For Betelgeuse, think of a time hundreds of years ago, long before anyone alive today was born.",
+     "say": "The light of Sirius that you see tonight left about 8.6 years ago. How old were you then?",
+     "kid": "For each mark write what was happening when the light left.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How old were you when the light you see from Sirius tonight left it?",
+       "good": [
+        "If you are 9, you were a baby of about 5 months.",
+        "Subtract 8.6 years from your age."
+       ]
+      }
+     ],
+     "parent": "Sirius is only about 8.6 light-years away. Use a simple subtraction of your child's age."
+    },
+    {
+     "id": "a4s3",
+     "mins": 6,
+     "do": "Write: if a star went out last year, would we see it go out? Say why.",
+     "say": "If a far star stopped shining last year, we would go on seeing it for a long time.",
+     "kid": "Write what you think happens if a star goes out.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If a star stopped shining last year, why would we still see it?",
+       "good": [
+        "Its old light is still travelling.",
+        "We see a star as it was when the light left."
+       ]
+      }
+     ],
+     "think": "Is the night sky one moment, or many different pasts together?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "My sky story book: from real stars to my own story",
+   "days": 4,
+   "mins": 80,
+   "context": "In this project you collect sky stories, draw a star group, write your own story for it and read it to someone. You find out how science and stories can sit side by side.",
+   "materials": [
+    {
+     "item": "a notebook or folded sheets of paper for the book",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and coloured pencils",
+     "qty": 6
+    },
+    {
+     "item": "someone to ask for a sky story, such as a friend or a neighbour",
+     "qty": 1
+    }
+   ],
+   "safety": "If you look at the sky from a terrace or balcony at night, go with a grown-up and stay away from the edge. In an emergency, call 112.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Collect two sky stories, one from a book or a person you know and one from the stories in this lesson."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Draw a star group of your own with real facts: one bright star, one red star and one blue-white star."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Write your own story for your star group and draw its picture."
+    },
+    {
+     "day": 4,
+     "mins": 20,
+     "what": "Read your story to someone and ask what they think the stars are."
+    }
+   ],
+   "record": "Keep the book. Write on the last page what is science and what is story in your own tale.",
+   "setup": [
+    {
+     "art": "A notebook with two story titles on the first page and a short note beside each.",
+     "caption": "1. Day 1: write down two sky stories."
+    },
+    {
+     "art": "A page with a group of dots, one big, one red and one blue-white, joined into a picture.",
+     "caption": "2. Day 2: draw a star group with one bright, one red and one blue-white star."
+    },
+    {
+     "art": "A page with a story written beside the drawing.",
+     "caption": "3. Day 3: write your story."
+    },
+    {
+     "art": "A child reading the notebook to a family member on a terrace.",
+     "caption": "4. Day 4: read it to someone."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Write down two sky stories. One is from the stories in this lesson. The other comes from a book, a friend, a neighbour or an older relative, if you have one. Write the story, the place and what the stars are.",
+     "say": "Every people has sky stories. We will collect two and then make our own.",
+     "kid": "Collect two sky stories. Write them in your book.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the two stories have in common?",
+       "good": [
+        "Both turn stars into people, animals or things.",
+        "Both use stars to remember something."
+       ]
+      }
+     ],
+     "parent": "If a day is missed, do the job the next day. The project works with four days that do not have to be in a row.",
+     "wait": "Do this on day 1"
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Draw a group of stars of your own. Use real facts. Make one star big and bright, one red and one blue-white. Write beside each what we can tell from its colour: red is cooler and blue-white is hotter.",
+     "say": "Your stars will have real colours. What does colour tell you about a star?",
+     "kid": "Draw your star group. Colour one red and one blue-white.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which star in your group is the hottest, and how do you know?",
+       "good": [
+        "The blue-white one, because blue-white stars are the hottest.",
+        "Blue-white is the hottest colour."
+       ]
+      }
+     ],
+     "parent": "If a day is missed, do the job the next day.",
+     "wait": "Do this on day 2"
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Write a story for your star group. It can be about people, animals or anything you like. Add one true fact about stars, such as that the stars of a group are often at very different distances.",
+     "say": "Your story can be anything. Add one true fact.",
+     "kid": "Write your story. Add one true fact. Draw it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the true fact in your story?",
+       "good": [
+        "A fact such as stars being suns far away."
+       ]
+      }
+     ],
+     "parent": "If a day is missed, do the job the next day.",
+     "wait": "Do this on day 3"
+    },
+    {
+     "id": "p1s4",
+     "mins": 20,
+     "do": "Read your story to someone. Ask them what they think the stars in the story are. If it is a clear night, look for a bright star together with a grown-up. Say how old its light is.",
+     "say": "Share your story. Ask what they think the stars are.",
+     "kid": "Read your story to someone. Ask what they think.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did your listener think the stars were?",
+       "good": [
+        "Any answer is good."
+       ]
+      }
+     ],
+     "parent": "If the night is cloudy, skip the star-watching. If a day is missed, do the job the next day.",
+     "think": "Which part of your book is science and which is story?",
+     "wait": "Do this on day 4"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A ceiling planetarium: project your own star group",
+   "mins": 35,
+   "context": "This is a design problem. You build a small projector that puts your own star group on the ceiling of a dark room. It has big and small stars, and one red and one blue-white star.",
+   "problem": "Build a projector from things at home that puts a star group on the ceiling of a dark room. The stars must be sharp, with some big and some small, and one red star and one blue-white star. There is more than one good way.",
+   "constraints": [
+    "Use only things you can find at home. Do not use a flame or anything that plugs into the wall.",
+    "The stars must be sharp dots on the ceiling, with no light leaking around the edge.",
+    "There must be at least 8 stars, in at least two sizes, and one coloured red and one coloured blue-white.",
+    "Try at least three ways and write what you changed each time."
+   ],
+   "materials": [
+    "a paper cup that does not let light through, or a cardboard tube",
+    "a phone torch or small torch that runs on cells",
+    "a pencil tip and a thin pin, used by a grown-up",
+    "red and blue sweet wrappers or coloured plastic, and sticky tape",
+    "black paper and a ruler"
+   ],
+   "setup": [
+    {
+     "art": "A paper cup upside down with holes in the base and a phone torch held against its open end.",
+     "caption": "1. A grown-up makes holes in the base of the cup. The cup goes over the torch."
+    },
+    {
+     "art": "A dark room with a pattern of stars on the ceiling.",
+     "caption": "2. Switch off the room light. Aim the torch at the ceiling."
+    },
+    {
+     "art": "A hole covered with a small piece of red plastic and another with blue plastic.",
+     "caption": "3. Cover two holes with coloured plastic for a red star and a blue-white star."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "A grown-up makes holes in the base of the paper cup with a thin pin. Make 6 small holes and 2 large holes with the tip of a pencil. Cover the open end of the cup with the phone torch held against it. Dim the room and aim the cup at the ceiling.",
+     "say": "Each hole lets one thin beam through. Each beam makes one star on the ceiling.",
+     "kid": "A grown-up makes the holes. Aim the cup at the ceiling.",
+     "adult": true,
+     "parent": "Keep pins away from children under 5. Use a cup that blocks light. If the torch leaks around the cup, wrap the rim with black paper."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 8,
+     "do": "Try the usual fixes. Move the cup nearer to or farther from the ceiling and see how the stars change. Make the holes smaller to make the stars sharper. Cover the rim with black paper to stop leaks. Write what each change does.",
+     "say": "A smaller hole makes a sharper star but a dimmer one. What do you notice?",
+     "kid": "Change the distance and the holes. Write what each change does.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to the stars when you move the cup closer to the ceiling?",
+       "good": [
+        "They get smaller and brighter.",
+        "Farther from the ceiling, they get bigger and dimmer."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising fix. Tape a small piece of red sweet wrapper over one hole and blue over another. They make a red star and a blue-white star. Or use a tube instead of a cup. Write what works.",
+     "say": "A red star is cooler and a blue-white star is hotter. Can you show them with colours?",
+     "kid": "Cover two holes with colour. Write what works.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which colour star do you think is hottest, and why?",
+       "good": [
+        "The blue-white star is the hottest.",
+        "A red star is the coolest."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 9,
+     "do": "Design your own way. Draw a plan of your star group with the sizes and colours, build it and write the result. Show someone the ceiling.",
+     "say": "Can you make the Saptarishi or a group of your own?",
+     "kid": "Make your own star group. Show someone.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would you change to make the stars sharper?",
+       "good": [
+        "A smaller hole or a longer cup.",
+        "Any change with a reason is good."
+       ]
+      }
+     ],
+     "think": "Is your star group a real group or only a pattern, like Orion?"
+    }
+   ],
+   "general": [
+    "Make small holes in the base of a paper cup and hold a torch against the open end.",
+    "Make the big stars with a pencil tip and the small stars with a thin pin.",
+    "Cover the rim of the cup with black paper to stop light leaking."
+   ],
+   "creative": [
+    "Use a long cardboard tube to make the dots sharper.",
+    "Cover one hole with a red sweet wrapper and another with a blue one to make a red and a blue-white star.",
+    "Move the cup in a slow circle to show how the sky turns during a night."
+   ],
+   "your_turn": "Make your own star group on the ceiling for a story you made up. Draw it, build it, test it and say what is real science and what is story."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-torch",
+   "item": "A small LED torch or keychain torch",
+   "kind": "tool",
+   "why": "For the torch test, the star box and the ceiling planetarium. A small torch costs about Rs 30 to 100.",
+   "url": "https://www.amazon.in/s?k=small+led+torch",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "A phone torch works. For two lights with different brightness, use a phone torch and a small torch."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres and masking tape",
+   "kind": "tool",
+   "why": "For measuring distances and taping marks. A tape costs about Rs 30 to 100 and masking tape Rs 20 to 40.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "e1",
+    "a3"
+   ],
+   "plan": "Mark every 10 centimetres on a strip of paper with a school ruler and use that."
+  },
+  {
+   "id": "b-pins",
+   "item": "A pack of sewing pins and a needle",
+   "kind": "tool",
+   "why": "For making holes in the star box and the cup. A pack costs about Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=sewing+pins",
+   "used_in": [
+    "e2",
+    "ch1"
+   ],
+   "plan": "A sharp pencil tip makes big holes. Ask a grown-up to use a safety pin for small holes."
+  },
+  {
+   "id": "b-cellophane",
+   "item": "Red and blue cellophane or sweet wrappers",
+   "kind": "material",
+   "why": "For star colours in the ceiling planetarium. A pack of coloured cellophane sheets costs about Rs 20 to 50.",
+   "url": "https://www.amazon.in/s?k=coloured+cellophane+sheet",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use clear red and blue plastic from sweet wrappers or a plastic folder."
+  },
+  {
+   "id": "b-cups",
+   "item": "Paper cups that do not let light through",
+   "kind": "material",
+   "why": "For the ceiling planetarium. A pack of 25 costs about Rs 30 to 60.",
+   "url": "https://www.amazon.in/s?k=paper+cups",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "A cardboard tube from a kitchen foil roll works, with black paper over one end."
+  },
+  {
+   "id": "b-rava",
+   "item": "Rava or sooji",
+   "kind": "material",
+   "why": "For the model of the Sun. A packet costs about Rs 30 to 60 and most kitchens have it.",
+   "url": "https://www.amazon.in/s?k=rava+sooji",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Use a poppy seed, a grain of sugar or any grain of about a millimetre."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the Brighter in the Sky cards",
+   "kind": "printing",
+   "why": "The cards, the square table and the score sheet print on 3 pages. A print shop charges about Rs 2 to 10 a page.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the 24 cards by hand onto slips of paper."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a1",
+   "a2",
+   "a3",
+   "a4",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "spotted": [
+  {
+   "text": "On an evening walk, look at two street lamps, one near you and one far down the road. The near one looks brighter. If the two lamps are the same kind, the far one would look as bright as the near one if you stood beside it.",
+   "art": "A long road at dusk with two lamps, a bright near one and a small dim far one."
+  },
+  {
+   "text": "On a clear winter evening, find Orion. Compare the colour of the bright star at its shoulder with the bright star at its foot. One has a warm orange tint and the other a cool blue tint.",
+   "art": "The stars of Orion with one orange-red and one blue-white star marked."
+  },
+  {
+   "text": "Notice a bright point in the sky that does not flicker. It is probably a planet. Stars twinkle because moving air bends their light, and a planet shows a tiny disc and twinkles less.",
+   "art": "A steady bright point and a flickering star in the same sky."
+  },
+  {
+   "text": "Look at the lights on your street. Which lamps are bare and which have shades that send the light down? Look at the glow in the sky above your city at night.",
+   "art": "A street with one bare lamp and one shaded lamp, and a pale glow in the sky above."
+  },
+  {
+   "text": "Look at a panchangam or a calendar. Find a festival linked to a star group, such as Karthigai Deepam in Tamil Nadu and Kerala. See which star group the full Moon is near.",
+   "art": "A page of a calendar with a festival circled and a small drawing of a full Moon beside a star group."
+  },
+  {
+   "text": "Watch the insects that gather round a lamp at night. Night-flying beings that steer by light get confused by bright lamps. Notice how they circle the lamp.",
+   "art": "A night lamp with moths circling around it."
+  }
+ ],
+ "applications": [
+  "Because astronomy can predict an eclipse years ahead, schools and science centres can plan safe viewing with certified eclipse glasses or a projected image. Ask your school when the next eclipse will be visible from your town.",
+  "Street lamps with shades send light only downward. They light the road just as well and spill far less into the sky. Look at the lamps near your home or school and see which ones are shaded.",
+  "On a clear evening, note where a bright star sits above a chimney or a tree as seen from your window. Look again an hour later and see how far it has moved. Pacific island sailors read such movements as a compass, with no instruments.",
+  "Farmers in many lands timed sowing by the first rising of a star group, such as the Pleiades, at dawn or dusk. The stars worked as a calendar.",
+  "Helium was first found in the Sun's light. Today it fills party balloons and helps to cool the magnets in hospital scanners.",
+  "India's AstroSat and the Aditya-L1 spacecraft work from space, above the air and the city glow. They study stars and the Sun.",
+  "Henrietta Leavitt found a rule for stars that dim and brighten in a steady beat. The rule tells a star's true brightness. It is still used to measure the distances to nearby galaxies."
+ ],
+ "ask_kids": [
+  "Imagine naming a group of stars for a person or an animal you love. What picture would you draw, and what story would you tell?",
+  "Two stars look equally bright. What two different things could be true about them?",
+  "Pick a sky story from this lesson. What does the story tell you about the people who told it?"
+ ],
+ "jokes": [
+  {
+   "j": "How does the Moon cut his hair?",
+   "a": "Eclipse it."
+  },
+  {
+   "j": "What prize does a constellation win?",
+   "a": "A consolation prize."
+  },
+  {
+   "j": "The light from a far star arrived at the party four years late. What was its excuse?",
+   "a": "'It is a long way, and I was travelling light.'"
+  },
+  {
+   "j": "What did the red giant say to the white dwarf?",
+   "a": "'You have lost weight.'"
+  },
+  {
+   "j": "Why can a star never keep a secret?",
+   "a": "Its light gives away what it is made of."
+  },
+  {
+   "j": "Why did the telescope get promoted?",
+   "a": "It was always looking up."
+  },
+  {
+   "j": "Why are red dwarfs the shy ones of the sky?",
+   "a": "They are the most common stars, but you cannot see a single one without a telescope."
+  },
+  {
+   "j": "Why did the star and its gravity stay friends?",
+   "a": "Each pushed back just enough."
+  },
+  {
+   "j": "How do you throw a party in space?",
+   "a": "You planet."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A torch patch gets 36 units of light on each bit of wall at 1 step. At 2 steps the same light covers 4 times the wall. At 3 steps it covers 9 times the wall. How many units does each bit get at 2 steps and at 3 steps?",
+   "answer": "9 units at 2 steps and 4 units at 3 steps.",
+   "explain": "Share 36 over 4 times the wall and each bit gets 36 ÷ 4 = 9. Share it over 9 times the wall and each bit gets 36 ÷ 9 = 4.",
+   "math_unit": "math.multiplication.scaling.L4",
+   "how": "e1",
+   "context": "This problem uses the idea from the torch test that the same light spread over more wall is thinner.",
+   "why_maths": "Dividing by the square of the distance is the rule that astronomers use to compare how bright stars look."
+  },
+  {
+   "problem": "Light travels about 3 lakh kilometres each second. A year has about 3.15 crore seconds. How far does light travel in one year, in lakh crore kilometres?",
+   "answer": "About 9.5 lakh crore kilometres.",
+   "explain": "300,000 × 31,500,000 = 9,450,000,000,000 kilometres. One lakh crore is 1,000,000,000,000, so this is about 9.45, or about 9.5, lakh crore kilometres.",
+   "math_unit": "math.number-sense.big-numbers.L4",
+   "context": "This problem works out how long a light-year is from the speed of light.",
+   "why_maths": "A light-year is just a speed times a time, so you can find any distance light travels in the time you choose."
+  },
+  {
+   "problem": "In the rava model the Sun is a 1 millimetre grain. The Sun is about 14 lakh kilometres wide and the Earth is about 15 crore kilometres from it. How far away is the Earth on this scale, in centimetres?",
+   "answer": "About 11 centimetres.",
+   "explain": "15 crore is 150,000,000 kilometres and 14 lakh is 1,400,000 kilometres. 150,000,000 ÷ 1,400,000 is roughly 107, so the Earth is about 107 millimetres away, which is about 11 centimetres.",
+   "math_unit": "math.measurement-basics.scale-models.L4",
+   "how": "a3",
+   "context": "This problem uses the scale of the rava model to place the Earth.",
+   "why_maths": "A scale model keeps every ratio the same, so one measured ratio tells you where the Earth sits."
+  },
+  {
+   "problem": "The light from Sirius takes about 8.6 years to reach us. A child is 9 years old tonight. How old was the child when the light left Sirius? Give the answer in years and months.",
+   "answer": "About 5 months old.",
+   "explain": "9 − 8.6 = 0.4 years. 0.4 of a year is about 0.4 × 12 = 4.8 months, which is about 5 months.",
+   "math_unit": "math.addition-subtraction.word-problems.L4",
+   "how": "a4",
+   "context": "This problem works out when the light you see tonight left the star.",
+   "why_maths": "Subtracting the light's travel time from your age shows that looking far away is looking at the past."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.sky.L4",
+  "title": "Star, Planet, Moon",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Light seconds, light years, light centuries: How to measure extreme distances",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "Op3AYaJc0Xw",
+   "why": "To see how astronomers measure the distance to stars with light, and why a light-year is a distance and not a time."
+  },
+  {
+   "title": "Life Cycle of a Star | KS2 Science",
+   "channel": "STEM and Beyond",
+   "mins": 3,
+   "youtube": "ulGlZqwbVdw",
+   "why": "To see a star born in a cloud, shine for a long time, and end as a small white dwarf."
+  },
+  {
+   "title": "Ancient astronomy and modern technology combine to tell stories of the night sky",
+   "channel": "ABC Australia",
+   "mins": 3,
+   "youtube": "mcqVvqr9hk4",
+   "why": "To hear how people in Australia tell stories about the stars, and how old sky knowledge is still used today."
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Why do stars look like points of light, while the Sun looks like a disc?",
+   "opts": [
+    "Stars are much smaller than the Sun",
+    "Stars are far, far farther away than the Sun",
+    "Stars are not made of hot gas"
+   ],
+   "a": 1,
+   "why": "Many stars are as large as the Sun or larger. They look like points because they are so far away. If you chose smaller, many of the bright ones are in fact bigger than the Sun.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A torch lights a wall from 1 step. From 2 steps, how much light does one patch of wall get?",
+   "opts": [
+    "Half as much",
+    "The same",
+    "One quarter as much"
+   ],
+   "a": 2,
+   "why": "At twice the distance the same light covers four times as much wall, so each patch gets a quarter. Half would be right only if the area doubled.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Star A looks brighter than Star B. What can you say?",
+   "opts": [
+    "Star A may be nearer, or may give out more light",
+    "Star A is definitely nearer",
+    "Star A is definitely brighter in truth"
+   ],
+   "a": 0,
+   "why": "Brightness depends on both distance and the real light a star gives out. Looking alone cannot separate the two.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A star is 50 light-years away. What do you see when you look at it?",
+   "opts": [
+    "The star as it is now",
+    "The star as it was about 50 years ago",
+    "The star as it will be in 50 years"
+   ],
+   "a": 1,
+   "why": "Light takes time to travel. Light that left 50 years ago is arriving now, so you see the star as it was then.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Two stars are the same size. One looks orange-red and one looks blue-white. Which is hotter?",
+   "opts": [
+    "The orange-red star",
+    "They have the same temperature",
+    "The blue-white star"
+   ],
+   "a": 2,
+   "why": "The colour of a star shows the temperature of its surface. Red is the coolest and blue-white is the hottest, as with iron in a fire.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "What keeps a star such as the Sun from collapsing under its own gravity?",
+   "opts": [
+    "Hot gas pushing outward balances gravity pulling inward",
+    "A hard surface holds it up",
+    "It spins too fast to fall"
+   ],
+   "a": 0,
+   "why": "A star has no floor. The pressure of hot gas pushes out as hard as gravity pulls in. A hard surface does not exist, and spinning is not what holds it up.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Where were the calcium atoms in your bones made?",
+   "opts": [
+    "In the Earth's core",
+    "In the first minutes of the universe",
+    "Inside stars"
+   ],
+   "a": 2,
+   "why": "Hydrogen and most helium were made when the universe began. Calcium and most other heavier atoms were made inside stars and thrown out when stars died.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "People in India, China and Britain see different pictures in the same seven stars. What does that show?",
+   "opts": [
+    "Some of them are wrong",
+    "A constellation is a pattern that people choose",
+    "The stars have moved"
+   ],
+   "a": 1,
+   "why": "The pictures are not in the sky. People join stars into pictures that suit their own stories, and none is the one correct picture.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "The stars of Orion look like neighbours. Why might they not be?",
+   "opts": [
+    "They are in nearly the same direction at very different distances",
+    "They are all the same colour",
+    "They are fixed on one dome"
+   ],
+   "a": 0,
+   "why": "A constellation is a pattern as seen from the Earth. The stars may lie at very different distances and only line up as seen from the Earth.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "What makes a claim about the sky open to science?",
+   "opts": [
+    "It is old",
+    "Many people believe it",
+    "It can be tested and could turn out wrong"
+   ],
+   "a": 2,
+   "why": "Science tests claims against what is measured. A claim that cannot be tested, or that is never allowed to be wrong, is outside science, however much it is valued by a culture.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "From the Earth, the Milky Way looks like a pale band across the sky. Why?",
+   "opts": [
+    "It is a river of gas in our air",
+    "We look edge-on from inside a flat disc of stars",
+    "It is one very long star"
+   ],
+   "a": 1,
+   "why": "We live inside a flat disc of stars. Looking along the disc we see many stars in a band, and looking out of the disc we see fewer.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "What is a galaxy?",
+   "opts": [
+    "A very large star",
+    "A cloud in our air",
+    "A huge group of stars, gas and dust held together by gravity"
+   ],
+   "a": 2,
+   "why": "A galaxy holds a vast number of stars and clouds, held together by gravity. The Milky Way is the one we live in.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "You test how brightness changes with distance using a torch. What must stay the same?",
+   "opts": [
+    "The torch, the wall and the darkness of the room",
+    "The distance from the wall each time",
+    "The width of the bright patch"
+   ],
+   "a": 0,
+   "why": "A fair test changes only one thing. Here the distance changes, so the torch, the wall and the room stay the same.",
+   "outcome": 1
+  },
+  {
+   "t": "truefalse",
+   "p": "True or false: A light-year measures time.",
+   "a": false,
+   "why": "False. A light-year is a distance, how far light travels in one year, even though it has the word 'year' in it.",
+   "outcome": 2
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Stars, distance and brightness (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what a star is, how light thins out with distance and what colour tells about a star.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "What is a star?",
+     "opts": [
+      "A planet that shines",
+      "A ball of very hot gas that makes its own light",
+      "A hole in the sky"
+     ],
+     "a": 1,
+     "why": "A star makes its own light. A planet only reflects the light of a star.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A light-year is the ____ that light travels in one year.",
+     "a": [
+      "distance"
+     ],
+     "why": "A light-year is a distance and not a time. Light travels about 3 lakh kilometres each second.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "We see the Sun as it was about 8 minutes ago.",
+     "a": true,
+     "why": "True. Sunlight takes about 8 minutes to reach us, so we always see the Sun a little in the past.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each star by whether its surface is cooler or hotter than the Sun's.",
+     "cats": [
+      "Cooler than the Sun",
+      "Hotter than the Sun"
+     ],
+     "items": [
+      [
+       "a red star",
+       "Cooler than the Sun"
+      ],
+      [
+       "an orange-red star",
+       "Cooler than the Sun"
+      ],
+      [
+       "a blue-white star",
+       "Hotter than the Sun"
+      ],
+      [
+       "a very blue star",
+       "Hotter than the Sun"
+      ]
+     ],
+     "a": "as given",
+     "why": "The colour of a star shows its surface temperature. Red is coolest and blue-white is hottest.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each stage to what it is.",
+     "pairs": [
+      [
+       "Nebula",
+       "a cloud of gas and dust where stars form"
+      ],
+      [
+       "Star like the Sun",
+       "turns hydrogen into helium by fusion"
+      ],
+      [
+       "Red giant",
+       "a swollen star near the end of its life"
+      ],
+      [
+       "White dwarf",
+       "a small dense dead star"
+      ],
+      [
+       "Supernova",
+       "the explosion of a very heavy star"
+      ]
+     ],
+     "a": "as given",
+     "why": "These are the stages of a star's life, from the cloud where it forms to the way it ends.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put the life of a star like the Sun in order.",
+     "a": [
+      "A cloud of gas and dust",
+      "A star shining by fusion",
+      "A red giant",
+      "A white dwarf"
+     ],
+     "why": "A star forms in a cloud, shines for most of its life by fusion, swells into a red giant and ends as a white dwarf.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A torch patch twice as wide is dimmer. Explain why.",
+     "lines": 3,
+     "a": "Answers vary. A patch twice as wide has four times the area. The same light is spread over four times the wall. Each part gets about a quarter of the light.",
+     "why": "A strong answer links the width, the area and the share of light.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw the torch, the wall and the patch at 1 step and at 2 steps. Show why the patch gets dimmer.",
+     "a": "Two drawings of a torch and a wall. The near torch makes a small bright patch. The far torch makes a wider, dimmer patch. Lines show the light spreading.",
+     "why": "The light spreads out as it travels, so the same light covers more wall at a greater distance.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "The torch moves from 1 step to 3 steps from the wall. The patch covers how many times as much wall?",
+     "opts": [
+      "3 times",
+      "6 times",
+      "9 times"
+     ],
+     "a": 2,
+     "why": "Three times as wide and three times as tall makes 3 × 3 = 9 times the area. So each part gets about a ninth of the light.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Every star in the constellation Orion is the same distance from us.",
+     "a": false,
+     "why": "False. The stars of Orion lie at very different distances and only seem to be together because they lie in nearly the same direction.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "In the Sun's core, fusion joins hydrogen to make ____.",
+     "a": [
+      "helium"
+     ],
+     "why": "Fusion joins the centres of hydrogen atoms into helium, and gives out the energy that becomes sunlight.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Stars twinkle but planets mostly shine steadily. What makes the twinkling?",
+     "opts": [
+      "Moving layers of air bend the starlight",
+      "The stars switch on and off",
+      "The stars spin quickly"
+     ],
+     "a": 0,
+     "why": "Starlight crosses moving layers of hot and cool air, which bend it this way and that. Astronauts above the air see stars shine steadily. Stars do not switch on and off.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is astrology a science?",
+     "views": [
+      {
+       "who": "Astronomers, who test claims by measurement",
+       "says": "Astrology's claims about people have been tested and did no better than guessing, so it is not a science."
+      },
+      {
+       "who": "Families who keep astrology as part of their culture (an imagined view)",
+       "says": "Astrology is part of customs, festivals and family life, whether or not its predictions are correct."
+      }
+     ],
+     "ask": "Can both views be fair? What is the difference between a custom and a scientific claim?",
+     "a": "Answers vary. A custom can be valued for its place in a culture. A scientific claim must pass tests. The two questions are different.",
+     "why": "Scientists do not count astrology as a science. Many families still keep it as part of their culture.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A star 40 light-years away blows up today. In how many years will we see it?",
+     "a": 40,
+     "why": "The light of the explosion travels at the speed of light, so it needs 40 years to cover 40 light-years. Until then the star looks the same as before.",
+     "outcome": 2
+    },
+    {
+     "t": "label",
+     "p": "Draw two equal lamps, one near and one far. Label the one that looks brighter, and say why.",
+     "a": "Two lamps with the same real light. The near lamp is drawn bright and the far lamp dim. A label says 'looks brighter because it is nearer'.",
+     "why": "Two equal lamps look different because brightness falls with distance. Stars are lamps at different distances.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Light, colour and the life of stars (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can use the rule for brightness and distance, and link stars to the atoms in your body.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A lamp looks 90 units bright at 1 step. How bright does it look at 3 steps?",
+     "opts": [
+      "30 units",
+      "10 units",
+      "45 units"
+     ],
+     "a": 1,
+     "why": "At 3 times the distance the light covers 3 × 3 = 9 times the area. So each part gets a ninth, and 90 ÷ 9 = 10 units. If you chose 30, you divided by the distance and not by the distance times itself.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "At 3 times the distance, the light covers ____ times the area.",
+     "a": [
+      "9",
+      "nine"
+     ],
+     "why": "3 × 3 = 9. The area grows as the distance times itself.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "True or false: a red star must be smaller than a blue-white star.",
+     "a": false,
+     "why": "False. Colour shows temperature and not size. A red giant is cooler than the Sun and yet far larger.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a heavier star live a shorter life?",
+     "opts": [
+      "Its core must be hotter, so it uses hydrogen much faster",
+      "It has less hydrogen",
+      "Gravity is weaker in a heavy star"
+     ],
+     "a": 0,
+     "why": "A heavier star has stronger gravity, so its core must be hotter to hold it up. It burns through its hydrogen far faster than a light star.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each pattern by whether the stars are really a group in space.",
+     "cats": [
+      "A real group of stars close together in space",
+      "A pattern that only looks like a group from Earth"
+     ],
+     "items": [
+      [
+       "the stars of the Pleiades",
+       "A real group of stars close together in space"
+      ],
+      [
+       "the stars of Orion",
+       "A pattern that only looks like a group from Earth"
+      ],
+      [
+       "stars born together from one cloud",
+       "A real group of stars close together in space"
+      ],
+      [
+       "stars that only line up from our view",
+       "A pattern that only looks like a group from Earth"
+      ]
+     ],
+     "a": "as given",
+     "why": "The Pleiades were born together and are close to each other in space. The stars of Orion lie at very different distances.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these stars in order from the coolest surface to the hottest by their colour.",
+     "a": [
+      "Red",
+      "Orange",
+      "Yellow-white",
+      "Blue-white"
+     ],
+     "why": "Stars follow the same rule as iron in a fire. The coolest is red and the hottest is blue-white.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each kind of atom by where most of it was made.",
+     "cats": [
+      "Mostly made when the universe began",
+      "Made inside stars"
+     ],
+     "items": [
+      [
+       "hydrogen",
+       "Mostly made when the universe began"
+      ],
+      [
+       "most of the helium",
+       "Mostly made when the universe began"
+      ],
+      [
+       "the carbon in a leaf",
+       "Made inside stars"
+      ],
+      [
+       "the iron in blood",
+       "Made inside stars"
+      ],
+      [
+       "the oxygen in the air",
+       "Made inside stars"
+      ]
+     ],
+     "a": "as given",
+     "why": "Hydrogen and most helium came from the beginning of the universe. Heavier atoms were made inside stars and in their explosions.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why did many cultures use the stars as a calendar? Give one example of how a calendar could use them.",
+     "lines": 3,
+     "a": "Answers vary. The stars seen after sunset change through the year and return at the same season. So a star group first seen at dawn or dusk could tell farmers when to sow.",
+     "why": "A strong answer links the stars to the turning of the year and gives one use.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the Milky Way as a flat disc seen side-on. Mark the Sun and show why we see a band.",
+     "a": "A thin disc with a small dot inside it, and arrows along the disc showing many stars in view, with a label for the band.",
+     "why": "We live inside a flat disc of stars. Looking along the disc, we see many stars as a pale band.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Why do galaxies not fly apart?",
+     "views": [
+      {
+       "who": "Most astronomers, following the measurements of Vera Rubin",
+       "says": "Each galaxy sits in a large cloud of unseen matter, called dark matter, whose gravity holds it together."
+      },
+      {
+       "who": "Mordehai Milgrom, a physicist from Israel, and a small group of astronomers",
+       "says": "The law of gravity changes at very small strengths, so no unseen matter is needed."
+      }
+     ],
+     "ask": "Which idea would you test first? What would you want to see?",
+     "a": "Answers vary. No particle of dark matter has been caught yet. The other idea does worse for large clusters. Both are still tested.",
+     "why": "No view is marked right. Scientists still argue about the answer.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Stars at the edge of a galaxy go round as fast as those near the middle. What do most astronomers conclude?",
+     "opts": [
+      "Gravity does not work",
+      "Unseen matter helps to hold the galaxy together",
+      "The stars are heavier than they look"
+     ],
+     "a": 1,
+     "why": "The gravity of the visible matter is too weak. Most astronomers think a halo of unseen matter explains the speeds, and a few think the law of gravity needs changing.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "A torch patch is 20 cm wide at 1 step. About how wide is it at 3 steps?",
+     "a": 60,
+     "why": "Three times the distance gives three times the width. 20 × 3 = 60 centimetres.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "The Sun shines by burning, the way wood burns.",
+     "a": false,
+     "why": "False. A Sun of coal would have gone cold long ago. The Sun shines by fusion, joining hydrogen into helium.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why is the night sky a collection of different pasts?",
+     "opts": [
+      "Stars move fast",
+      "The Moon changes",
+      "The light from each star left at a different time"
+     ],
+     "a": 2,
+     "why": "Far stars have light that left long ago and near stars have light that left more recently. They all arrive at your eye together.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Red giant, white dwarf, nebula, neutron star.",
+     "a": "Nebula",
+     "why": "A nebula is a cloud where stars are born. The other three are stars, or what is left of stars.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Seeing far, seeing old and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can reason with the brightness rule, and think about evidence, credit and what nobody yet knows.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Two stars look equally bright. One is twice as far. How much more light does it give out?",
+     "opts": [
+      "Twice as much",
+      "Four times as much",
+      "The same"
+     ],
+     "a": 1,
+     "why": "At twice the distance the light is spread over four times the area. So the farther star must give out four times as much to look equally bright.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why do astronomers study very distant galaxies to learn about the early universe?",
+     "opts": [
+      "We see them as they were long ago",
+      "They are younger than near galaxies",
+      "They are brighter"
+     ],
+     "a": 0,
+     "why": "The light from a far galaxy left a very long time ago. When we see it, we see it as it was then.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "The gold in a bangle was most likely made in a supernova or a collision of dead stars.",
+     "a": true,
+     "why": "True. Very heavy atoms such as gold are thought to form in supernovae and in collisions of neutron stars.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "The colour of a star tells the temperature of its ____.",
+     "a": [
+      "surface"
+     ],
+     "why": "The colour shows how hot the surface of the star is. The core is far hotter.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Dark matter has never been caught. Why do most astronomers still believe in it?",
+     "lines": 4,
+     "a": "Answers vary. Galaxies spin too fast for the visible matter. Light from far galaxies is bent more than visible matter can cause. One amount of unseen matter fits all these facts.",
+     "why": "A strong answer names evidence that points to unseen matter without saying it is certain.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of how long their light takes to reach us, from the least to the most.",
+     "a": [
+      "The Moon",
+      "The Sun",
+      "The nearest other star",
+      "The Andromeda galaxy"
+     ],
+     "why": "The Moon's light takes a little over a second and the Sun's about 8 minutes. The nearest other star's takes about 4 years. Andromeda's takes about 25 lakh years.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each person to their work on the stars.",
+     "pairs": [
+      [
+       "Cecilia Payne",
+       "found that stars are mostly hydrogen and helium"
+      ],
+      [
+       "Meghnad Saha",
+       "worked out how dark lines in starlight depend on temperature"
+      ],
+      [
+       "Henrietta Leavitt",
+       "found a rule for measuring the distance to far stars"
+      ],
+      [
+       "Subrahmanyan Chandrasekhar",
+       "worked out the limit on the mass of a white dwarf"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each person added a step to learning what stars are. Some of them were given little credit at first.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A star pulses with a slow beat. By Leavitt's rule, how much light does it give out?",
+     "opts": [
+      "Less light than a fast-beating one",
+      "The same light as a fast-beating one",
+      "More light than a fast-beating one"
+     ],
+     "a": 2,
+     "why": "Leavitt found that the slower the beat, the more light the star truly gives out. Timing the beat tells the true brightness, and comparing that with how bright the star looks gives the distance.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is the story of a lost seventh sister of the Pleiades very old?",
+     "views": [
+      {
+       "who": "Ray Norris and Barnaby Norris, who suggested in 2020 that the story is very old",
+       "says": "Very similar stories are told on many continents, and two stars were closer together long ago and would have looked like one."
+      },
+      {
+       "who": "Scholars who say similar stories can arise separately",
+       "says": "The cluster looks like six stars with a hint of more, so people in many places could notice that independently."
+      }
+     ],
+     "ask": "What evidence would help you decide? Why is it so hard to test?",
+     "a": "Answers vary. Spoken stories leave no dates. Similar stories can arise separately. A test would need records or a way of dating a story.",
+     "why": "No view is marked right. This idea is a minority view, and it is hard to test a claim about the deep past.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw the balance in a star. Draw an arrow for gravity and an arrow for the push of hot gas.",
+     "a": "A circle for a star with arrows pointing inwards for gravity and arrows pointing outwards for the push of hot gas, equal in length.",
+     "why": "In a steady star the pull in and the push out balance at every depth.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Every galaxy is moving towards us.",
+     "a": false,
+     "why": "False. Nearly all galaxies are moving away from us, and the farther one is, the faster it moves away.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "The Sun is roughly 460 crore years old and can shine about 1,000 crore in all. How many crore years remain?",
+     "a": 540,
+     "why": "1,000 − 460 = 540 crore years. The Sun is about halfway through its shining life.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why does light pollution hide faint stars?",
+     "opts": [
+      "Stars get dimmer in cities",
+      "Lamp light scatters in the air and brightens the sky",
+      "Street lamps move the stars"
+     ],
+     "a": 1,
+     "why": "Light from lamps scatters in the air and makes the sky glow, so the faint stars are lost in the glow. The stars have not changed.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Think of a claim about the sky that could be tested. What result would show it was wrong?",
+     "lines": 3,
+     "a": "Answers vary. A good claim predicts something that can be measured, such as an eclipse at a given time. A result that did not match would show it wrong.",
+     "why": "A strong answer names a test and a result that would count against the claim.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? The Big Dipper, the Plough, the Saptarishi, the Pleiades.",
+     "a": "The Pleiades",
+     "why": "The first three are names for the same seven stars. The Pleiades are a different group of stars.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Why are stars not all white? Name one other colour.",
+   "a": "Some are reddish, some yellowish and some bluish."
+  },
+  {
+   "q": "How fast does light travel, about?",
+   "a": "About 3 lakh kilometres each second."
+  },
+  {
+   "q": "Name the galaxy we live in.",
+   "a": "The Milky Way."
+  },
+  {
+   "q": "Is the Sun a star?",
+   "a": "Yes. It is the star nearest to us."
+  },
+  {
+   "q": "Name one picture that people see in a group of stars.",
+   "a": "Orion the hunter, the seven sages, a ladle, a plough or a dipper."
+  },
+  {
+   "q": "Why do stars twinkle?",
+   "a": "Moving layers of air bend their light."
+  },
+  {
+   "q": "Why must you never look at the Sun?",
+   "a": "Its light can damage the back of the eye in seconds, and it does not hurt while it happens."
+  }
+ ],
+ "warm": {
+  "words": [
+   "STARS",
+   "LIGHT",
+   "ORBIT",
+   "ATOMS",
+   "EARTH"
+  ],
+  "quiz": [
+   [
+    "The Sun is a star.",
+    true,
+    "It is the star nearest to us."
+   ],
+   [
+    "All stars are the same colour.",
+    false,
+    "Stars can be red, yellow-white or blue-white."
+   ],
+   [
+    "The farther a star is, the longer its light takes to reach us.",
+    true,
+    "Light travels at a fixed speed, so more distance needs more time."
+   ],
+   [
+    "The Sun shines the way a coal fire does.",
+    false,
+    "A Sun of coal would have gone cold long ago. The Sun shines by fusion."
+   ],
+   [
+    "Constellations are groups of stars close together in space.",
+    false,
+    "Their stars are often at very different distances."
+   ],
+   [
+    "The Milky Way is the galaxy the Sun belongs to.",
+    true,
+    "We live inside it."
+   ],
+   [
+    "Twinkling comes from the Earth's air.",
+    true,
+    "Moving air bends the starlight."
+   ],
+   [
+    "Planets make their own light.",
+    false,
+    "A planet only reflects the light of a star."
+   ],
+   [
+    "Carbon in your body was made inside stars.",
+    true,
+    "Dying stars threw out the atoms that made the Earth."
+   ],
+   [
+    "Gravity pushes a star's gas outward.",
+    false,
+    "Gravity pulls inward and the hot gas pushes outward."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Sun",
+     "Sirius",
+     "Betelgeuse",
+     "Venus"
+    ],
+    "Venus",
+    "Venus is a planet. The other three are stars."
+   ],
+   [
+    [
+     "Hydrogen",
+     "Helium",
+     "Carbon",
+     "Galaxy"
+    ],
+    "Galaxy",
+    "A galaxy is a group of stars. The others are kinds of atoms."
+   ],
+   [
+    [
+     "Moon",
+     "Earth",
+     "Mars",
+     "Sirius"
+    ],
+    "Sirius",
+    "Sirius is a star that makes its own light. The others only reflect light."
+   ],
+   [
+    [
+     "Nebula",
+     "Cloud of dust",
+     "Star nursery",
+     "White dwarf"
+    ],
+    "White dwarf",
+    "A white dwarf is a dead star. The others are clouds where stars form."
+   ],
+   [
+    [
+     "Light-year",
+     "Kilometre",
+     "Metre",
+     "Second"
+    ],
+    "Second",
+    "A second is a unit of time. The others are units of distance."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Spreading Torch: why brightness cannot tell you the distance",
+   "mins": 40,
+   "days": 1,
+   "question": "A torch is shone at a wall from 50, 100 and 150 centimetres. How does the patch of light change, and what does that tell you about the brightness of a star?",
+   "predict": "Before you test, guess. When the torch is twice as far from the wall, will the patch be the same width, twice as wide or more? Will it be brighter or dimmer? Say why you think so.",
+   "fair_test": "The same torch is held at the same height and aimed straight at the wall in the same dark room each time. Only the distance from the wall changes. You mark the edge where the bright patch fades in the same way each time. You try each distance three times, because one try can be a fluke.",
+   "results_table": [
+    "Distance from the wall (cm)",
+    "Width of the patch, try 1 (cm)",
+    "Width, try 2 (cm)",
+    "Width, try 3 (cm)",
+    "Middle width (cm)",
+    "How bright on white paper (bright, medium, dim)"
+   ],
+   "materials": [
+    {
+     "item": "a phone torch or a small torch that runs on cells",
+     "qty": 1
+    },
+    {
+     "item": "a plain wall that is light in colour",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape or a 30 centimetre ruler",
+     "qty": 1
+    },
+    {
+     "item": "masking tape for marks on the floor and on the wall, and a sheet of white paper to tape to the wall",
+     "qty": 2
+    },
+    {
+     "item": "a second light that is clearly brighter or dimmer than the first, such as a phone torch and a small keychain torch",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Do not shine the torch into anyone's eyes.",
+   "record": "Fill in the table. Circle the middle width in each row. Write what happened to the width and the brightness when the distance doubled and tripled. Then write one sentence each for what you think, what you saw, and why.",
+   "context": "In this experiment you shine a torch at a wall from different distances and measure the bright patch. You find out how light thins out, and why a star's brightness alone cannot give its distance.",
+   "setup": [
+    {
+     "art": "A torch held steady on a pile of books, aimed straight at a wall with a white paper taped to it, and tape marks on the floor.",
+     "caption": "1. Tape three marks on the floor at 50, 100 and 150 centimetres from the wall."
+    },
+    {
+     "art": "A bright round patch on the wall with its edge marked by pencil dots and a ruler across it.",
+     "caption": "2. Mark the edge where the bright patch fades. Measure the width."
+    },
+    {
+     "art": "Three patches of different sizes on the wall, from small and bright to large and dim.",
+     "caption": "3. Do the same at each distance. Compare the width and brightness."
+    },
+    {
+     "art": "Two torches at different distances making patches that look equally bright.",
+     "caption": "4. Use a second light to find a bright far light and a dim near light that look alike."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 6,
+     "do": "Dim the room. Tape three marks on the floor at 50, 100 and 150 centimetres from the wall. Tape a sheet of white paper to the wall at the height of the torch. Put the torch on a pile of books so that it stays steady and points straight at the wall.",
+     "say": "A star is a far-away sun. A torch will show us how light thins out as it travels.",
+     "kid": "Dim the room. Mark three distances on the floor. Set the torch on books.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think will happen to the patch of light when the torch moves farther from the wall?",
+       "good": [
+        "Any guess with a reason is good.",
+        "Many people guess the patch will be bigger and dimmer."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. A phone torch does not make a sharp circle, so you will mark the edge where the bright patch fades. Mark it the same way each time. Work in a room that can be made fairly dark."
+    },
+    {
+     "id": "e1s2",
+     "mins": 4,
+     "do": "Write a guess for the width and the brightness at each distance. Say why for each.",
+     "say": "At twice the distance, what will the width be? And the brightness?",
+     "kid": "Guess the width and the brightness at each distance.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If the patch is twice as wide, how much more wall does the light cover?",
+       "good": [
+        "Any guess is fine. Test it later.",
+        "It might be four times as much, since the patch is wider and taller."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s3",
+     "mins": 12,
+     "do": "Put the torch at 50 centimetres from the wall. Switch it on. Stick masking tape on the wall at the left and right edges of the patch, where it fades. Measure between them across the middle. Do this three times. Then do the same at 100 and at 150 centimetres.",
+     "say": "Mark the edge where the bright patch fades. Do it the same way each time.",
+     "kid": "Mark the patch edge. Measure the width. Do it three times at each distance.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to the width as the torch moves back?",
+       "good": [
+        "It gets wider, roughly twice as wide at 100 and three times as wide at 150.",
+        "The numbers will not be exact. A roughly doubling and tripling pattern is the result to look for."
+       ]
+      }
+     ],
+     "parent": "The widths should come out roughly doubling and tripling, not exactly. A phone torch makes a wide patch, about as wide as its distance from the wall. If the patch is too big for your wall at 150 centimetres, use 30, 60 and 90 centimetres for every test instead. Keep the torch at the same height."
+    },
+    {
+     "id": "e1s4",
+     "mins": 5,
+     "do": "Hold a sheet of white paper in the middle of the patch at each distance. Look at how bright the paper looks. Write bright, medium or dim. Then work out the area. A patch twice as wide has four times the area, so each part gets a quarter of the light.",
+     "say": "Twice as wide means four times the wall. The same light is spread over four times the wall.",
+     "kid": "Look at the paper in each patch. Write bright, medium or dim.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the patch dimmer when it is bigger?",
+       "good": [
+        "The same light is spread over more wall.",
+        "At twice the width, each part gets about a quarter of the light."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s5",
+     "mins": 8,
+     "do": "Use the second light. Put the dim light at 50 centimetres from the wall. Then move the bright light back from the wall until its patch looks as bright as the dim one. Write the distance where they look alike.",
+     "say": "A dim light close and a bright light far can look the same. Stars are like this.",
+     "kid": "Put the dim light near. Move the bright light back until they look alike.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does it tell you that a near dim light can look like a far bright light?",
+       "good": [
+        "Brightness alone cannot tell you the distance.",
+        "Two things can look equal and be different."
+       ]
+      }
+     ],
+     "parent": "Backup with one light only: shine the torch at one sheet of white paper from 50 centimetres. Then shine it at another sheet from 100 centimetres. Compare the two patches side by side. The second light must be clearly different in brightness from the first."
+    },
+    {
+     "id": "e1s6",
+     "mins": 5,
+     "do": "Fill in the table. Write what you think, what you saw, and why. Write what the test cannot tell us.",
+     "say": "A star's brightness depends on two things. What are they?",
+     "kid": "Finish the table. Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this test not tell us about real stars?",
+       "good": [
+        "It does not tell us the real distances to stars.",
+        "It shows only that brightness and distance are tangled together."
+       ]
+      }
+     ],
+     "think": "How could an astronomer separate how far a star is from how much light it gives out?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Star Box: why city lights hide the stars",
+   "mins": 25,
+   "days": 1,
+   "question": "A box with small holes and a dim light inside looks like a starry sky. What happens to the stars when other light shines on the box?",
+   "predict": "Guess which stars will vanish first when another light shines on the lid. Will it be the big holes, the medium holes or the small holes? Say why you think so.",
+   "fair_test": "The same box, the same inside light, the same seat at 1 metre from the box and the same person counting are used each time. Only the light shining on the outside of the lid changes. You count the stars three times for each light condition, because one try can be a fluke.",
+   "results_table": [
+    "Light on the lid",
+    "Big stars seen (out of 3)",
+    "Medium stars seen (out of 6)",
+    "Small stars seen (out of 12)",
+    "Total seen"
+   ],
+   "materials": [
+    {
+     "item": "a shoebox or any cardboard box with a lid",
+     "qty": 1
+    },
+    {
+     "item": "a pencil, and a thick and a thin pin for a grown-up to use",
+     "qty": 1
+    },
+    {
+     "item": "a small torch that runs on cells, to put inside the box",
+     "qty": 1
+    },
+    {
+     "item": "white paper to wrap round the torch to make it dim",
+     "qty": 3
+    },
+    {
+     "item": "a second torch or a room light to shine on the lid",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up makes the holes. Keep pins away from children under 5.",
+   "record": "Fill in the table. Write which stars vanished first as the light on the lid grew stronger. Then write one sentence each for what you think, what you saw, and why.",
+   "context": "In this experiment you make a box that looks like a starry sky and shine other light on it. You find out why lamps on the ground hide the faint stars.",
+   "setup": [
+    {
+     "art": "A shoebox lid with three big holes, six medium holes and twelve small holes scattered across it.",
+     "caption": "1. A grown-up makes 3 big holes with a pencil tip, 6 medium holes with a thick pin and 12 small holes with a thin pin."
+    },
+    {
+     "art": "A torch wrapped in white paper lying inside the box under the lid.",
+     "caption": "2. Wrap the torch in white paper and put it in the box. Put the lid on."
+    },
+    {
+     "art": "A child seated 1 metre from the box in a dark room counting the stars on the lid.",
+     "caption": "3. Sit 1 metre from the box in a dark room. Count the stars you can see."
+    },
+    {
+     "art": "A second torch shining on the lid while the child counts again.",
+     "caption": "4. Shine another light on the lid and count again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 8,
+     "do": "A grown-up makes 3 big holes in the lid with a pencil tip. Then 6 medium holes with a thick pin, and 12 small holes with a thin pin. Scatter the holes across the lid. Draw a small chart of the three sizes.",
+     "say": "Stars are not all equally bright, so we make some big holes and some small holes.",
+     "kid": "A grown-up makes the holes. You draw a chart of the three sizes.",
+     "adult": true,
+     "parent": "Keep the pins away from children under 5. Do not make the holes too close together."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Wrap the torch in one sheet of white paper and put it inside the box, pointing at the lid. Put the lid on. Write a guess for which stars will vanish first.",
+     "say": "Which stars do you think will vanish first when other light shines on the box? Why?",
+     "kid": "Put the torch in the box. Guess which stars vanish first.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which holes do you think will vanish first, and why?",
+       "good": [
+        "The small ones, because they give out the least light.",
+        "Any guess with a reason is good."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 4,
+     "do": "Dim the room. Sit 1 metre from the box. Count the big, medium and small stars you can see. Do this three times and write each count.",
+     "say": "This is a dark country sky. How many stars can you see?",
+     "kid": "Sit 1 metre away. Count the stars you see. Do this three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can you see all of the stars?",
+       "good": [
+        "Probably all or almost all.",
+        "Write the number you see."
+       ]
+      }
+     ],
+     "parent": "If you cannot see the small stars even in the dark, wrap the torch in less paper. If all stars look too bright, add another layer of paper."
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "Keep the room dim. Shine a second torch at the lid from about 30 centimetres away, as a street lamp would. Count the stars again three times.",
+     "say": "This is a sky with a street lamp beside it. Which stars can you still see?",
+     "kid": "Shine another torch on the lid. Count the stars again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which stars are the first to vanish?",
+       "good": [
+        "The small, faint ones.",
+        "The lit lid is brighter than the faint holes."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s5",
+     "mins": 3,
+     "do": "Switch on the room light. Count the stars again three times.",
+     "say": "This is a sky over a bright city. How many stars are left?",
+     "kid": "Switch on the room light. Count the stars again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many stars are left, and which are they?",
+       "good": [
+        "Only a few, probably the big ones.",
+        "Write what you see."
+       ]
+      }
+     ],
+     "parent": "If all the stars vanish with the room light on, or if none do, change the layers of paper round the inside torch. Then try again."
+    },
+    {
+     "id": "e2s6",
+     "mins": 3,
+     "do": "Fill in the table. Write what you think, what you saw, and why. Say what the test cannot tell us.",
+     "say": "Why did the faint stars vanish first? What would a city need to do to see them again?",
+     "kid": "Finish the table. Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this test not tell us?",
+       "good": [
+        "It does not tell us how much light real stars give out.",
+        "It is a model, and a real sky has air and clouds."
+       ]
+      }
+     ],
+     "think": "What could a town do to let its children see more stars?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Brighter in the Sky: a card game with 24 imagined stars",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough. One child can also play alone, against the sums on the backs of the cards.",
+   "context": "In this card game you compare imagined stars that give out different amounts of light at different distances. You find out that the star that looks brightest is not always the one that gives out the most light.",
+   "setup": [
+    {
+     "art": "A table with 24 star cards in a pile and a small card of squares beside it.",
+     "caption": "1. Cut out the 24 star cards and the square table. Shuffle the cards and put them in a pile."
+    },
+    {
+     "art": "Two players each holding up a star card showing its real light and its distance.",
+     "caption": "2. Each player turns over one card. The cards show real light and distance."
+    },
+    {
+     "art": "A hand pointing to the card they think looks brightest, and the back of the card showing the answer.",
+     "caption": "3. Everyone guesses which looks brightest, then checks the sums on the backs."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 star cards",
+     "items": [
+      {
+       "f": "Star A. Real light: 16. Distance: 2.",
+       "b": "Looks like 16 ÷ (2 × 2) = 4."
+      },
+      {
+       "f": "Star B. Real light: 9. Distance: 3.",
+       "b": "Looks like 9 ÷ (3 × 3) = 1."
+      },
+      {
+       "f": "Star C. Real light: 100. Distance: 10.",
+       "b": "Looks like 100 ÷ (10 × 10) = 1."
+      },
+      {
+       "f": "Star D. Real light: 50. Distance: 5.",
+       "b": "Looks like 50 ÷ (5 × 5) = 2."
+      },
+      {
+       "f": "Star E. Real light: 36. Distance: 3.",
+       "b": "Looks like 36 ÷ (3 × 3) = 4."
+      },
+      {
+       "f": "Star F. Real light: 20. Distance: 2.",
+       "b": "Looks like 20 ÷ (2 × 2) = 5."
+      },
+      {
+       "f": "Star G. Real light: 18. Distance: 3.",
+       "b": "Looks like 18 ÷ (3 × 3) = 2."
+      },
+      {
+       "f": "Star H. Real light: 64. Distance: 4.",
+       "b": "Looks like 64 ÷ (4 × 4) = 4."
+      },
+      {
+       "f": "Star I. Real light: 75. Distance: 5.",
+       "b": "Looks like 75 ÷ (5 × 5) = 3."
+      },
+      {
+       "f": "Star J. Real light: 200. Distance: 10.",
+       "b": "Looks like 200 ÷ (10 × 10) = 2."
+      },
+      {
+       "f": "Star K. Real light: 8. Distance: 2.",
+       "b": "Looks like 8 ÷ (2 × 2) = 2."
+      },
+      {
+       "f": "Star L. Real light: 27. Distance: 3.",
+       "b": "Looks like 27 ÷ (3 × 3) = 3."
+      },
+      {
+       "f": "Star M. Real light: 48. Distance: 4.",
+       "b": "Looks like 48 ÷ (4 × 4) = 3."
+      },
+      {
+       "f": "Star N. Real light: 300. Distance: 10.",
+       "b": "Looks like 300 ÷ (10 × 10) = 3."
+      },
+      {
+       "f": "Star O. Real light: 12. Distance: 2.",
+       "b": "Looks like 12 ÷ (2 × 2) = 3."
+      },
+      {
+       "f": "Star P. Real light: 25. Distance: 5.",
+       "b": "Looks like 25 ÷ (5 × 5) = 1."
+      },
+      {
+       "f": "Star Q. Real light: 160. Distance: 4.",
+       "b": "Looks like 160 ÷ (4 × 4) = 10."
+      },
+      {
+       "f": "Star R. Real light: 81. Distance: 3.",
+       "b": "Looks like 81 ÷ (3 × 3) = 9."
+      },
+      {
+       "f": "Star S. Real light: 150. Distance: 5.",
+       "b": "Looks like 150 ÷ (5 × 5) = 6."
+      },
+      {
+       "f": "Star T. Real light: 400. Distance: 10.",
+       "b": "Looks like 400 ÷ (10 × 10) = 4."
+      },
+      {
+       "f": "Star U. Real light: 45. Distance: 3.",
+       "b": "Looks like 45 ÷ (3 × 3) = 5."
+      },
+      {
+       "f": "Star V. Real light: 96. Distance: 4.",
+       "b": "Looks like 96 ÷ (4 × 4) = 6."
+      },
+      {
+       "f": "Star W. Real light: 5. Distance: 1.",
+       "b": "Looks like 5 ÷ (1 × 1) = 5."
+      },
+      {
+       "f": "Star X. Real light: 7. Distance: 1.",
+       "b": "Looks like 7 ÷ (1 × 1) = 7."
+      }
+     ]
+    },
+    {
+     "kind": "board",
+     "title": "Square table, to copy by hand: 6 rows",
+     "items": [
+      "1 × 1 = 1",
+      "2 × 2 = 4",
+      "3 × 3 = 9",
+      "4 × 4 = 16",
+      "5 × 5 = 25",
+      "10 × 10 = 100"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player, with columns for right guesses and brightest stars",
+     "items": [
+      "Player 1. Right guesses. Brightest stars. Total.",
+      "Player 2. Right guesses. Brightest stars. Total.",
+      "Player 3. Right guesses. Brightest stars. Total.",
+      "Player 4. Right guesses. Brightest stars. Total."
+     ]
+    }
+   ],
+   "rules": [
+    "These stars are imagined. Each card shows how much light the star really gives out and how far away it is. The star looks dimmer the farther away it is.",
+    "To find how bright a star looks, divide its real light by the distance times itself. A star with real light 16 at distance 2 looks like 16 ÷ 4 = 4. The square table helps with the dividing.",
+    "Shuffle the 24 cards into a pile. In each round every player turns over one card from the top of the pile and puts it face up, with the sums side down.",
+    "Look at all the cards. Each player points at the star they guess will look brightest. Do not work out the sums yet.",
+    "Now turn the cards over and read the sums. A player whose guess was right scores 1 point. The player whose star looks brightest also scores 1 point. If stars tie for brightest, each of them scores 1 point.",
+    "Say aloud one sentence on what you learned. For example, 'Star C gives out more light than Star A, but Star A looks brighter because it is nearer.'",
+    "Put the used cards to one side. With 2 players there are 12 rounds, with 3 players 8 rounds and with 4 players 6 rounds. Every card is used once, so the game ends when the pile is empty.",
+    "The player with the most points wins. If there is a tie, everyone who tied wins.",
+    "Playing alone, turn over two cards at a time and guess which looks brighter, then check. Score 1 point for each right guess out of 12."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards and the square table. Shuffle the cards into a pile. Read the rule for finding how bright a star looks.",
+     "say": "Real light is how much a star gives out. A far star looks dimmer. We divide the real light by the distance times itself.",
+     "kid": "Cut out the cards. Shuffle them. Read how to find how bright a star looks.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. The numbers are imagined and are not real stars."
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play the first rounds. Each player turns over a card. Everyone guesses which star looks brightest before reading the backs. Then check the sums and score.",
+     "say": "Guess first. Then check. Which star looks brightest, and why?",
+     "kid": "Turn over a card. Guess which looks brightest. Check the backs.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Star R gives out 81 at distance 3. Star X gives out 7 at distance 1. Which looks brighter, and why?",
+       "good": [
+        "Star R looks like 9 and Star X looks like 7, so Star R looks brighter.",
+        "Distance matters as much as real light."
+       ]
+      }
+     ],
+     "think": "Can a star that gives out little light ever look brighter than one that gives out a lot?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 8,
+     "do": "Finish the pile and add up the score. Talk about which card surprised you.",
+     "say": "Which star gave out the most light, and was it the one that looked brightest?",
+     "kid": "Finish the pile. Add up the score. Which card surprised you?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which card had the most real light but did not look the brightest?",
+       "good": [
+        "The one that was far away.",
+        "Look back at your cards and name the distance."
+       ]
+      }
+     ],
+     "think": "What does this tell you about using brightness alone to find how far away a star is?"
+    }
+   ]
+  }
+ ]
+}

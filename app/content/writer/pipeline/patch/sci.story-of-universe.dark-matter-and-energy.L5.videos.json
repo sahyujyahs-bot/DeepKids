@@ -1,0 +1,5 @@
+{"unit": "sci.story-of-universe.dark-matter-and-energy.L5", "ops": [
+{"op":"set","path":"videos.0","value":{"title":"How Vera Rubin Found the First Direct Evidence for Dark Matter","channel":"Great Minds | SciShow Space","mins":5,"youtube":"ywppy_2M03I","why":"To hear how Vera Rubin measured spinning galaxies and found that their outer stars move too fast for the visible matter alone."}},
+{"op":"set","path":"videos.1","value":{"title":"How are Distant Galaxies Magnified Through Gravitational Lensing?","channel":"James Webb Space Telescope (JWST)","mins":2,"youtube":"2krcAJobiKk","why":"To see how the gravity of a heavy cluster of galaxies bends and magnifies the light of galaxies behind it."}},
+{"op":"set","path":"videos.2","value":{"title":"Dark Energy Explained | Cosmology 101 Episode 8","channel":"Perimeter Institute for Theoretical Physics","mins":6,"youtube":"nnWrUBqiGBc","why":"To see why the expansion of the universe is speeding up, and why the cause is still an open question."}}
+]}

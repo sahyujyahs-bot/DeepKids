@@ -1,0 +1,5 @@
+{"unit": "sci.waste.reduce-reuse-recycle.L4", "ops": [
+ {"op": "set", "path": "videos.0", "value": {"title": "Snodland Paper Recycling Mill", "channel": "Kent County Council", "mins": 4, "youtube": "ssUYcXqjKQU", "why": "To see used paper pulped, cleaned and made into new sheets at a real mill."}},
+ {"op": "set", "path": "videos.1", "value": {"title": "Informal Waste Pickers Keep Cities Clean but Face Discrimination", "channel": "VideoVolunteers", "mins": 4, "youtube": "DtfciwxKIEE", "why": "To see how waste pickers sort dry waste by hand and keep cities clean, and why they deserve respect and fair treatment."}},
+ {"op": "set", "path": "videos.2", "value": {"title": "How Are Aluminium Cans Recycled? | How Do They Do It?", "channel": "DCODE by Discovery", "mins": 6, "youtube": "KmMP67eC2tg", "why": "To see used cans melted down and made into new aluminium, which takes far less energy than making it from rock."}}
+]}

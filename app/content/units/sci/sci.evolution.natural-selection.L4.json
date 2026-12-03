@@ -1,0 +1,714 @@
+{
+ "id": "sci.evolution.natural-selection.L4",
+ "title": "How species change: natural selection, the peppered moth, and Darwin and Wallace",
+ "level": 4,
+ "summary": {
+  "text": "In 1848 nearly every peppered moth near Manchester, in England, was pale. Fifty years later nearly every one was dark, and today most are pale again. No moth changed colour in their own life, so what changed? In this lesson you hunt paper moths on two backgrounds and watch a group change over generations. You learn the three things that make this happen, how people tested the idea for 150 years, and how Charles Darwin and Alfred Russel Wallace both worked it out.",
+  "art": "A tree trunk split down the middle, pale and lichen-covered on the left, sooty black on the right, with one pale moth and one dark moth resting on each half."
+ },
+ "intro": {
+  "hook": "Tear a small piece from a newspaper page and drop it back on the same page. Now drop a piece of plain brown paper beside it. Close your eyes, open them, and grab the first piece you see. Which one did your hand go to?",
+  "text": "Most people grab the brown piece, because the newsprint piece is hard to see on newsprint. A hungry bird has the same problem every morning. The bird eats what the bird can find. Now think about what happens to a group of insects when one colour is found more often than another, year after year. That question has a famous answer, and people argued about that answer for more than a century. Today you will test it with your own eyes and hands.",
+  "art": "A child's hand hovering over a newspaper page with a few torn newsprint pieces and a few brown paper pieces scattered on it."
+ },
+ "outcomes": [
+  "I can name the three things natural selection needs: variation, features passed from parents to young, and more young than can survive.",
+  "I can explain why peppered moths near English factory towns went from mostly pale to mostly dark, and back again.",
+  "I can explain why no moth changed colour, and why the dark colour did not appear because the moths needed it.",
+  "I can say how scientists tested the moth story, what the doubts were, and how the doubts were checked.",
+  "I can tell how Darwin and Wallace each reached the idea, and why people still argue about who deserves the credit.",
+  "I can give an example of selection done by people, and one happening in the wild today.",
+  "I can explain why a feature that helps in one place can harm in another."
+ ],
+ "explanations": [
+  {
+   "concept": "Members of one species are never all alike",
+   "status": "defined",
+   "definition": "Variation means the differences between members of the same species.",
+   "description": "A species is one kind of living being, such as the peppered moth, the house crow or the neem tree. Scientists have no single agreed way to say exactly where one species ends and the next begins, but the word works well for everyday use. Look closely at any species and you find differences. Most peppered moths are white with black speckles, like pepper on rice. A few are dark all over. Some are in between. These differences are called variation. Without variation, nothing in this lesson could happen.",
+   "examples": [
+    "Ten street dogs in one lane differ in size, coat, ear shape and boldness.",
+    "Shell a pod of peas or a handful of groundnuts. No two seeds are the same size.",
+    "On one hibiscus bush, some flowers have slightly longer petals than others."
+   ],
+   "perspectives": [],
+   "one_view": "That members of a species differ is measured and agreed. The open part is the word 'species', which the card notes.",
+   "art": "A row of nine peppered moths, running from white with black speckles to fully dark.",
+   "context": "This card names the first thing natural selection needs: differences within one species."
+  },
+  {
+   "concept": "Many features pass from parents to their young",
+   "status": "defined",
+   "definition": "A feature is inherited when young get it from their parents through genes. Genes are the instructions, made of DNA, that are copied into every cell.",
+   "description": "Dark peppered moths mostly have dark young. Pale ones mostly have pale young. The colour is written in the moth's genes, and genes are copied from parent to egg. Not every feature passes on. A moth who loses a piece of wing to a bird does not lay eggs that hatch into moths with torn wings. Only what is in the genes is handed down. This is the second thing natural selection needs.",
+   "examples": [
+    "Breeders in England in the early 1900s crossed dark and pale peppered moths and counted the young. Dark behaved as one inherited feature.",
+    "A dog whose tail is cut short still has puppies with full tails.",
+    "A person who builds strong arms by carrying water does not have babies with stronger arms because of it."
+   ],
+   "perspectives": [
+    {
+     "who": "Jean-Baptiste Lamarck, a French naturalist, in 1809",
+     "explanation": "Lamarck held that changes a body gains during life are passed to the young. It was a careful idea for its time, and Darwin partly accepted it. Tests since then have not found it for features like a torn wing or a strong arm."
+    },
+    {
+     "who": "Scientists who study epigenetics, since the 1990s",
+     "explanation": "Some marks that sit on DNA and switch genes on or off can pass to the next generation or two. In plants this is well shown. How much it matters over many generations is still argued."
+    }
+   ],
+   "art": "A dark moth and a pale moth, each above a small cluster of eggs, with arrows to young moths of mostly the same colour.",
+   "context": "This card names the second thing natural selection needs: features that young get from their parents."
+  },
+  {
+   "concept": "Far more young are born than can live",
+   "status": "defined",
+   "definition": "Every species makes more young than the place can feed, so most young die before they have young of their own.",
+   "description": "One female peppered moth can lay about 2,000 eggs. If every egg became a moth and every pair did the same, the land would be buried in moths within a few years. The land is not buried. So nearly all of them must die young. Charles Darwin did this sum for elephants, the slowest breeders he knew. By his own count, one pair would have about fifteen million living descendants after five hundred years. He later corrected the sum, but the point held. This is the third thing natural selection needs.",
+   "examples": [
+    "A neem tree drops thousands of seeds a year. A lane does not fill with neem trees.",
+    "A female house fly can lay several hundred eggs in her short life.",
+    "If the number of crows in your town is about the same as last year, then for each pair only about two young lived to take their place."
+   ],
+   "perspectives": [
+    {
+     "who": "Thomas Malthus, an English writer, in 1798",
+     "explanation": "Malthus wrote that people multiply faster than their food can. Both Darwin and Wallace said that reading Malthus gave them the missing piece. Many later writers have argued that Malthus was wrong about people, who can change how they grow food."
+    }
+   ],
+   "art": "One moth laying a huge heap of eggs, with a thin stream of only two eggs marked as surviving to become moths.",
+   "context": "This card names the third thing natural selection needs: more young than can survive."
+  },
+  {
+   "concept": "Natural selection: put the three together and the group must change",
+   "status": "defined",
+   "definition": "Natural selection is what happens when members of a species differ, the differences are inherited, and some differences help their owners leave more young. Those differences become more common in each generation.",
+   "description": "Now join the three cards. The moths differ. The differences pass to their young. Most young die. If death were pure luck, the mix of colours would stay about the same. But suppose birds find one colour more easily. Then moths of the other colour live a little longer and lay more eggs. Their colour passes on. In the next generation that colour is a little more common. Nobody plans this and no moth has to try. It follows from the three facts, as surely as a sum.",
+   "examples": [
+    "100 moths: 50 pale and 50 dark. Birds eat 30 dark and 10 pale. Now 40 pale and 20 dark are left to lay eggs. The next generation is two-thirds pale.",
+    "In a dry year, grass plants with deeper roots set more seed, so the next year's field has more deep-rooted plants."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin and Alfred Russel Wallace, in 1858",
+     "explanation": "Selection is the main reason living beings fit the places they live in."
+    },
+    {
+     "who": "Motoo Kimura, a Japanese biologist, in 1968",
+     "explanation": "Many changes in DNA neither help nor harm. They spread or vanish by chance alone. So a great deal of the change between species is not selection at all. Most biologists now accept that both happen."
+    }
+   ],
+   "art": "Three small pictures joined by plus signs (different moths, parent and young, many eggs and few survivors) leading by an arrow to a group whose colour mix has shifted.",
+   "context": "This card joins the three needs into the one idea called natural selection."
+  },
+  {
+   "concept": "The peppered moth: from pale to dark in about fifty years",
+   "status": "defined",
+   "definition": "Between 1848 and about 1895, peppered moths near English factory towns changed from nearly all pale to nearly all dark.",
+   "description": "Moth collecting was a popular hobby in England in the 1800s. Collectors kept dated specimens, so we have a record. The first dark peppered moth on record was caught in Manchester in 1848. Collectors prized such a moth because dark ones were so rare. By about 1895, around 98 of every 100 peppered moths in Manchester were dark. A peppered moth lives one year. So the change took fewer than fifty generations. In the countryside far from the factories, the moths stayed pale.",
+   "examples": [
+    "Manchester was the centre of England's cotton mills, which burned coal all day. Much of the cotton they spun had been grown in India.",
+    "More than 70 other kinds of moth in Britain also became darker in the factory regions during the same years."
+   ],
+   "perspectives": [],
+   "one_view": "The dated collections are a record that anyone can recount, and nobody disputes that the change happened. What caused it is taken up in the next cards.",
+   "art": "A timeline from 1848 to 1895 with two pie charts: almost all pale at the start, almost all dark at the end, and factory chimneys behind.",
+   "context": "This card gives the record of what happened to the moths, before any explanation."
+  },
+  {
+   "concept": "Why dark? Soot changed the trees, and birds hunt by sight",
+   "status": "defined",
+   "definition": "Camouflage is a colour or pattern that makes a living being hard to see against their background.",
+   "description": "Peppered moths fly at night and rest on trees by day. Clean bark is often covered in lichens, which are pale, crusty living beings made of a fungus and tiny algae living together. A speckled moth on lichen is very hard to see. Coal smoke did two things. Its gases killed the lichens, and its soot blackened the bark. Now a pale moth stood out, and a dark moth was hidden. In 1896 the English moth expert J. W. Tutt suggested that birds were eating the moths they could see. The change in the trees had changed which moth was hidden.",
+   "examples": [
+    "A green grasshopper on dry brown grass is easy to spot. The same grasshopper on wet green grass is not.",
+    "A garden lizard on a tree trunk is often noticed only when the lizard moves."
+   ],
+   "perspectives": [
+    {
+     "who": "J. W. Tutt, in 1896",
+     "explanation": "Birds remove the moths that show up against the bark. That is enough to explain the change."
+    },
+    {
+     "who": "Some biologists of the early 1900s, such as J. W. Heslop Harrison",
+     "explanation": "Soot and chemicals on the leaves that caterpillars ate turned the moths dark directly. His experiments could not be repeated by others, and breeding showed the dark colour was inherited whatever the caterpillars ate."
+    }
+   ],
+   "art": "Two tree trunks side by side: a lichen-covered trunk where a pale moth is nearly invisible and a dark moth stands out, and a sooty trunk where it is the other way round.",
+   "context": "This card gives the explanation for the moths' change: hiding from birds on trees that soot had blackened."
+  },
+  {
+   "concept": "How strong was the selection? J. B. S. Haldane did the sum",
+   "status": "defined",
+   "definition": "The strength of selection can be worked out from how fast a feature spreads through a group.",
+   "description": "In 1924 the biologist J. B. S. Haldane asked a new kind of question. How much better must a dark moth survive, for dark to go from very rare to nearly all in about fifty years? He worked it out with algebra. His answer was large. For every three dark moths that lived to lay eggs, only about two pale moths did. Before this, many biologists thought selection was always too weak to notice. Haldane later moved to India in 1957, became an Indian citizen, and worked in Kolkata and Bhubaneswar.",
+   "examples": [
+    "A small edge adds up. If one colour leaves just 1 extra young in every 100, that colour can still take over a group in a few thousand generations.",
+    "The moths' edge was about 50 extra in every 100, so it took only about fifty generations."
+   ],
+   "perspectives": [],
+   "one_view": "Haldane's sum is arithmetic from the collectors' record. Later field counts gave figures of a similar size.",
+   "art": "A notebook page with a rising curve labelled 'dark moths', from near zero in 1848 to near the top in 1895, and a pencil beside it.",
+   "context": "This card shows that the speed of a change tells us how strongly selection was acting."
+  },
+  {
+   "concept": "Testing the idea: Bernard Kettlewell's two woods",
+   "status": "defined",
+   "definition": "A prediction is what must happen if an idea is true. A test checks the prediction.",
+   "description": "Tutt's idea made a prediction. In a sooty wood, pale moths should be eaten more. In a clean wood, dark moths should be eaten more. In the 1950s Bernard Kettlewell, an English doctor turned moth scientist, tested it. He bred moths, put a dot of paint under each wing and released them. Then he caught as many as he could in traps over the next nights. In a sooty wood near Birmingham in 1953, he got back about 27 of every 100 dark moths and about 13 of every 100 pale ones. In a clean wood in Dorset in 1955, the numbers were the other way round.",
+   "examples": [
+    "The scientist Niko Tinbergen filmed robins and other birds taking the moths from the trunks, and taking the easy-to-see ones first.",
+    "The same test in two opposite woods mattered. One wood alone could have been a fluke."
+   ],
+   "perspectives": [],
+   "one_view": "This card reports what Kettlewell did and counted. The arguments about whether his method was sound come in the next card.",
+   "art": "A man with a moth trap and a notebook between two woods, one sooty and one clean, with tally marks of dark and pale moths recaptured under each.",
+   "context": "This card tells how the moth idea was first tested in the wild, with marked moths in two kinds of wood."
+  },
+  {
+   "concept": "The doubts about the moth test, and how they were checked",
+   "status": "defined",
+   "definition": "A result is trusted more when other people repeat the test in a better way and get the same answer.",
+   "description": "From the 1980s, some scientists pointed out weak spots. Kettlewell released moths by day, in large numbers, and they often settled low on trunks. Wild peppered moths mostly rest higher up, under branches. In 2002 a writer, Judith Hooper, suggested he might have faked results. No evidence of faking was found. The scientist Michael Majerus decided to redo the test properly. For seven years, from 2001, he released 4,864 moths in his garden near Cambridge, a few each night, letting them choose their own resting places. Then he watched birds through binoculars. Birds ate noticeably more of the dark moths there, where the trees are now clean.",
+   "examples": [
+    "Majerus died in 2009. Four colleagues finished the sums and published them in 2012.",
+    "It remains one of the largest experiments ever done on birds hunting moths."
+   ],
+   "perspectives": [
+    {
+     "who": "Critics such as the biologists Theodore Sargent and Jerry Coyne, in the 1990s",
+     "explanation": "The textbook photographs showed dead moths pinned to trunks, and the test did not copy how moths really rest. Coyne wrote that the famous example needed doing again. After Majerus's results, he accepted it."
+    },
+    {
+     "who": "Michael Majerus, in 2007",
+     "explanation": "The weak spots were real, so the right answer was a better experiment. With the faults removed, birds still took more of the moths that showed."
+    }
+   ],
+   "art": "A man with binoculars at a window watching a bird take a dark moth from a pale branch, with a tall stack of record sheets beside him.",
+   "context": "This card tells how a famous experiment was doubted, and how scientists settled the doubt by doing it again more carefully."
+  },
+  {
+   "concept": "Cleaner air, paler moths: the change ran backwards",
+   "status": "defined",
+   "definition": "Natural selection follows the surroundings. When the surroundings change back, the group can change back.",
+   "description": "In 1956 Britain passed the Clean Air Act, which cut coal smoke. Slowly the soot washed off and the lichens returned. The moths followed. At one much-studied place near Liverpool, more than 90 of every 100 peppered moths were dark in 1959. By the early 2000s, fewer than 10 of every 100 were. Dark had been the helpful colour for a century, and then it became the harmful one. So 'better' had never meant better in every place. It had meant better on those trees, in those years.",
+   "examples": [
+    "The same reversal was recorded in the United States, around Detroit, after its clean-air laws.",
+    "A thick coat helps a dog in Ladakh and troubles a dog in Chennai. Neither coat is the better one everywhere."
+   ],
+   "perspectives": [
+    {
+     "who": "Many people, in everyday talk",
+     "explanation": "Evolution is a climb towards better and higher forms. This picture is very common in books and cartoons."
+    },
+    {
+     "who": "Most biologists today",
+     "explanation": "Selection has no direction of its own. It fits a group to the place they live in now, and it can undo its own work when the place changes."
+    }
+   ],
+   "art": "A line graph of dark moths near Liverpool rising to a peak about 1960 and falling to near zero by 2005, with a factory chimney fading into a clean tree.",
+   "context": "This card shows that the moths changed back when the air was cleaned, so selection has no fixed direction."
+  },
+  {
+   "concept": "Where the first dark moth came from: a change in DNA that came before the soot",
+   "status": "defined",
+   "definition": "A mutation is a change in DNA that can be passed on. A mutation happens by chance, and not because the living being needs it.",
+   "description": "Soot did not make moths dark. So where did the dark colour come from? In 2016 a team in Liverpool led by Ilik Saccheri found the answer in the moths' DNA. In dark moths, an extra stretch of DNA about 22,000 letters long sits inside a gene called cortex. This stretch is a 'jumping gene', a piece of DNA who can copy themselves into a new place. From the DNA around the spot, the team worked out that the jump happened in about 1819. That was years before anyone caught a dark moth, and the jump happened in one single moth.",
+   "examples": [
+    "In 1952 Esther Lederberg and Joshua Lederberg pressed a velvet pad on a dish of bacteria and stamped copies onto new dishes. Bacteria who could survive a drug were already there before the drug was added.",
+    "A dark moth born in the year 1500 CE would simply have been eaten. The same mutation was useless then."
+   ],
+   "perspectives": [
+    {
+     "who": "The usual account in biology",
+     "explanation": "Mutations arrive by chance. Selection only sorts the ones that are already there."
+    },
+    {
+     "who": "John Cairns in 1988, and scientists who followed him",
+     "explanation": "Starving bacteria seemed to produce useful mutations more often than chance allows. Later work showed that stressed bacteria raise their rate of all mutations, harmful ones too. So a living cell can change how often the dice are thrown, though not which number comes up. How to describe this is still discussed."
+    }
+   ],
+   "art": "A long strip of DNA letters with one extra block slotted into it, an arrow labelled 'about 1819', and a single dark moth among pale ones.",
+   "context": "This card answers where the dark colour came from, and shows that the change in DNA came before it was of any use."
+  },
+  {
+   "concept": "Selection by people: farmers and breeders did it first",
+   "status": "defined",
+   "definition": "Artificial selection is selection where people choose which plants or animals become the parents of the next generation.",
+   "description": "Long before anyone wrote about natural selection, farmers were selecting. Each harvest, a farmer keeps seed from the plants she likes best. Over thousands of years this made new forms. Indian farmers shaped many thousands of kinds of rice: tall ones for flood fields, quick ones for short rains, scented ones for feasts. One wild plant of the sea cliffs of Europe became cabbage, cauliflower and knol khol. Darwin kept pigeons and questioned breeders for years. He reasoned that if people can change a species by choosing parents, then life and death in the wild can do the same, more slowly and with nobody choosing.",
+   "examples": [
+    "The Rajapalayam, Chippiparai and Kombai dogs of Tamil Nadu and the Mudhol hound of Karnataka were each bred by local people for a job.",
+    "The seed-keeper Debal Deb grows more than a thousand old kinds of rice each year on a small farm in Odisha, to keep them alive.",
+    "Wild bananas are full of hard seeds. People chose plants with fewer seeds until the fruit had none."
+   ],
+   "perspectives": [
+    {
+     "who": "Farmers and herders across the world, for about ten thousand years",
+     "explanation": "Keep the best for seed. This is practical knowledge, passed on by doing, and most of it was never written down."
+    },
+    {
+     "who": "Charles Darwin, in 1859",
+     "explanation": "The breeders' work is an experiment already done. It shows that a species can be changed a great deal by selection alone."
+    }
+   ],
+   "art": "A woman farmer holding up two ears of paddy, choosing one, with baskets of different rice grains around her and three dogs of different South Indian breeds behind.",
+   "context": "This card shows that people have long used selection on crops and animals, and that this gave Darwin his best evidence."
+  },
+  {
+   "concept": "Charles Darwin: twenty years of collecting evidence",
+   "status": "defined",
+   "definition": "Charles Darwin was an English naturalist who worked out natural selection in about 1838 and published it in 1859.",
+   "description": "From 1831 to 1836 Darwin sailed round the world on a survey ship, the Beagle, collecting animals, plants and fossils. Back home he puzzled over what he had seen. In 1838 he read Malthus and the idea came together. Then he waited. He knew the idea would upset many people, and he wanted the evidence to be overwhelming. He spent eight years on barnacles alone. He bred pigeons. He wrote to hundreds of gardeners, farmers and travellers. By 1858 he had told only a few friends, and his big book was half written.",
+   "examples": [
+    "On the Galápagos Islands he collected small birds from different islands. The bird expert John Gould later showed they were closely related species with different beaks.",
+    "Darwin's wife Emma Darwin copied and corrected his manuscripts, and their children helped with his experiments on plants and worms."
+   ],
+   "perspectives": [],
+   "one_view": "These are dated facts from Darwin's own notebooks and letters. The disputes about credit come in the next two cards.",
+   "art": "A man at a cluttered desk with barnacle shells, a pigeon on the windowsill, piles of letters and a small ship drawn on a map on the wall.",
+   "context": "This card tells who Darwin was and why he held his idea back for twenty years."
+  },
+  {
+   "concept": "Alfred Russel Wallace: the same idea, from the other side of the world",
+   "status": "defined",
+   "definition": "Alfred Russel Wallace was a Welsh-born naturalist who worked out natural selection by himself in 1858, in the islands that are now Indonesia.",
+   "description": "Wallace had no family money. He paid his way by collecting birds and insects for sale. From 1854 he spent eight years in the islands of Southeast Asia and gathered more than 125,000 specimens. Much of the finding was done by local helpers. The best known is Ali, a young man from Sarawak. In February 1858 Wallace lay ill with fever. He thought about Malthus, and about why some animals live and some die. The answer came to him in an hour or two. He wrote it out and posted it to the one man he thought would care, Charles Darwin.",
+   "examples": [
+    "Ali collected many of Wallace's birds, including a bird of paradise new to science. Wallace wrote kindly of him and named him in his book.",
+    "On 1 July 1858, papers by both men were read aloud at a science meeting in London. Neither man was there. Wallace was still in the islands and did not know."
+   ],
+   "perspectives": [
+    {
+     "who": "Darwin's friends Charles Lyell and Joseph Hooker, who arranged the meeting",
+     "explanation": "Reading both papers together was fair to both. Darwin had the idea first and could prove it with dated letters. Wallace was named as an equal."
+    },
+    {
+     "who": "Some later historians",
+     "explanation": "Wallace was not asked before his private letter was made public. He had less money and no powerful friends. The arrangement protected Darwin first."
+    },
+    {
+     "who": "Alfred Russel Wallace himself",
+     "explanation": "He said he was pleased with how it was handled. He always called the idea Darwin's, and later titled his own book 'Darwinism'."
+    }
+   ],
+   "art": "A man writing under a mosquito net in a bamboo house, with a young Malay assistant beside a table of bird skins, and a letter marked 'To C. Darwin'.",
+   "context": "This card tells how Wallace reached natural selection independently, and how his paper and Darwin's were made public together."
+  },
+  {
+   "concept": "Who thought of it first? Older ideas about how living beings fit their places",
+   "status": "debated",
+   "definition": "Several people wrote down parts of the idea of natural selection before Darwin and Wallace. Historians disagree about how much credit each should get.",
+   "description": "Darwin and Wallace were not the first to notice that living beings struggle and that some forms last while others vanish. What they added was the full argument and a mountain of evidence. Read the earlier voices and decide for yourself how close each came.",
+   "examples": [
+    "A group of animals can be seen to fit their place by anyone. Explaining how the fit came about is the hard part."
+   ],
+   "perspectives": [
+    {
+     "who": "Empedocles, a Greek thinker in Sicily, about 450 BCE",
+     "explanation": "He imagined that body parts first joined at random, and only the combinations that could live and breed lasted. It was a guess with no evidence, but it has the shape of selection."
+    },
+    {
+     "who": "Al-Jahiz, a writer in Basra, in his Book of Animals, 9th century CE",
+     "explanation": "He described animals struggling to find food, to avoid being eaten and to breed. Some historians see an early idea of selection here. Others say he described nature's struggle without saying that species change."
+    },
+    {
+     "who": "William Charles Wells in 1813, and Patrick Matthew in 1831, both in Britain",
+     "explanation": "Each stated the principle in a few pages, Wells about human skin colour and Matthew in a book on timber for ships. Darwin later admitted Matthew had got there first. Neither followed the idea up."
+    },
+    {
+     "who": "Many religious traditions, and thinkers such as William Paley in 1802",
+     "explanation": "Each kind of living being was made to fit their place, and the fit shows the care of a maker. Many people hold this view today. Many others hold both that the world has a source and that selection is how living beings change."
+    },
+    {
+     "who": "J. B. S. Haldane, writing in India in the 1950s",
+     "explanation": "He pointed out that the ten avatars of Vishnu in the Puranas run from a fish, to a tortoise, to a boar, to forms closer to human. He found the order striking. The stories are about Vishnu's forms, and do not say that one species changes into another."
+    }
+   ],
+   "art": "Five small portraits in a row across time, from a Greek thinker to an Arab scholar with a book of animals to two men in Victorian coats, with a dotted line joining them.",
+   "context": "This card looks at older thinkers who wrote about the struggle of living beings, and asks how close they came to natural selection."
+  },
+  {
+   "concept": "The peacock's tail: selection by who gets chosen as a mate",
+   "status": "debated",
+   "definition": "Sexual selection is selection for features that help win a mate, even when they do not help in staying alive.",
+   "description": "A peacock's train makes him slow and easy for a leopard to see. Natural selection should have removed it. This worried Darwin. In 1871 he offered an answer. Peahens choose, and over many generations their choices built the train. A male who is not chosen leaves no young, however long he lives. Wallace disagreed with his friend. He doubted that a bird could judge beauty so finely. He thought bright colours showed health, or helped birds know their own species. The two argued by letter for years, and scientists are still testing both ideas.",
+   "examples": [
+    "In 1991 Marion Petrie reported from an English park that peacocks with more eyespots in the train won more mates.",
+    "A seven-year study in Japan, published in 2008, found no sign that peahens preferred the longer or fancier trains."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin, in 1871",
+     "explanation": "Female animals have taste, and their choosing is a force as real as hunger or cold. Many scientists of his time, nearly all men, found it hard to accept that females' choices shaped males."
+    },
+    {
+     "who": "Alfred Russel Wallace, in 1889",
+     "explanation": "A showy feature must be a sign of something useful, such as strength or health. Otherwise ordinary natural selection would remove it."
+    },
+    {
+     "who": "Amotz Zahavi, an Israeli biologist, in 1975",
+     "explanation": "The train works because it is a burden. Only a truly healthy male can carry it and still escape, so it cannot be faked."
+    }
+   ],
+   "art": "A peacock with a full fanned train facing two peahens, one looking and one walking away, with a leopard's eyes in the bushes behind.",
+   "context": "This card tells of a feature that seems to harm its owner, and of the disagreement between Darwin and Wallace about it."
+  },
+  {
+   "concept": "Who does selection act on: one animal, a gene, or a whole group?",
+   "status": "debated",
+   "definition": "Scientists disagree about whether natural selection works only on single living beings, or also on genes and on whole groups.",
+   "description": "A worker honeybee who stings a bear dies, because her sting tears out. She has no young of her own in any case. How can selection keep a feature that kills its owner and is never passed on by her? Darwin called the worker insects a special difficulty for his idea. His answer was that selection can act on the whole family. The hive that is well defended has a queen who lays more eggs, and those eggs carry the same genes as the worker who died. Since then scientists have argued hard about what exactly is being selected.",
+   "examples": [
+    "Haldane is reported to have joked that he would give his life for two brothers or eight cousins. A brother shares about half his genes, and a cousin about an eighth.",
+    "A langur who gives an alarm call may draw the leopard's eye, yet the calling goes on in every troop."
+   ],
+   "perspectives": [
+    {
+     "who": "W. D. Hamilton in 1964, and Richard Dawkins in 1976",
+     "explanation": "Follow the gene. A gene for helping relatives spreads, because relatives carry copies of the same gene."
+    },
+    {
+     "who": "David Sloan Wilson and E. O. Wilson, in 2007",
+     "explanation": "Groups whose members cooperate do better than groups whose members do not. So selection also acts between groups."
+    },
+    {
+     "who": "Peter Kropotkin, a Russian naturalist, in 1902",
+     "explanation": "After years watching animals in Siberia, he wrote that helping one another is as much a part of surviving as competing is. He thought British writers saw only the fight."
+    }
+   ],
+   "art": "A honeybee stinging a large furry paw at the entrance of a hive, with the queen and rows of eggs shown inside.",
+   "context": "This card asks what natural selection really chooses between, using the worker bee who dies for her hive."
+  },
+  {
+   "concept": "Natural selection is happening now, and you can count it",
+   "status": "defined",
+   "definition": "Natural selection can be measured within a human lifetime when the pressure is strong or the generations are short.",
+   "description": "Selection does not belong only to the past. In Gorongosa in Mozambique, a war from 1977 to 1992 was paid for partly with ivory. About nine in ten elephants were killed for their tusks. Before the war, about 18 of every 100 female elephants there had no tusks. Among the females who survived, about half had none. Tusklessness is inherited, so more of their daughters are tuskless too. In a laboratory in the United States, Richard Lenski has kept twelve flasks of gut bacteria going since 1988, through more than 75,000 generations. After about 31,000 generations, the bacteria in one flask became able to feed on a chemical their ancestors could not use.",
+   "examples": [
+    "When a medicine kills most bacteria, the few who can withstand it are left to multiply. This is why doctors ask people not to take antibiotics they do not need.",
+    "In Sri Lanka, fewer than one male elephant in ten has tusks. Many scientists think centuries of taking tuskers is one reason."
+   ],
+   "perspectives": [],
+   "one_view": "These are counts made by named teams and published. What they mean for the elephants' future is still being studied.",
+   "art": "A herd of African elephants where about half the females have no tusks, and beside them a shelf of twelve glass flasks with dates on labels.",
+   "context": "This card gives examples of natural selection measured in our own time, in elephants and in bacteria."
+  },
+  {
+   "concept": "What natural selection cannot do",
+   "status": "defined",
+   "definition": "Natural selection can only work on variation that is already there, and only for the present. It cannot plan ahead.",
+   "description": "Selection is powerful, and it has limits. It cannot make a feature because a species needs one. If no moth in the group happens to be dark, soot simply means fewer moths. It cannot look ahead. A feature that will be useful in a hundred years is not kept for that reason. It cannot start again from nothing. It can only alter the body that is already there. This is why bodies carry odd leftovers and awkward routes. And it can be too slow. When a place changes faster than a species breeds, the species may die out.",
+   "examples": [
+    "The nerve to a giraffe's voice box runs from the head down the long neck, loops under a vessel near the heart and goes back up. A straight path would be a few centimetres. The loop is left over from fish ancestors.",
+    "Whales have small hip bones deep inside their bodies, left from ancestors who walked.",
+    "A great Indian bustard lays about one egg a year. Selection cannot fit so slow a breeder to power lines that appeared in a few decades."
+   ],
+   "perspectives": [],
+   "one_view": "These limits follow from how selection works and are agreed. Whether living beings have other ways to meet change is a separate debate.",
+   "art": "A giraffe with a red line showing a nerve looping from head down to the chest and back up to the throat.",
+   "context": "This card sets out the limits of natural selection, so that it is not mistaken for a planner."
+  },
+  {
+   "concept": "Engineers borrow selection to design things",
+   "status": "defined",
+   "definition": "An evolutionary algorithm is a way of designing in which a computer makes many varied designs, tests them, keeps the best and copies them with small random changes, again and again.",
+   "description": "Selection needs only three things: variety, copying and a test that some pass better than others. A computer can supply all three. In 2006 the American space agency NASA flew a small antenna on its ST5 spacecraft. No person had drawn its shape. A computer began with random bent wires, tested each for signal strength, kept the best, copied them with small changes, and repeated this many thousands of times. The winner looked like a twisted paper clip. It worked better than the engineers' own design. People use the same method for aircraft parts, timetables and new medicines.",
+   "examples": [
+    "Plant breeders at India's farm research stations still select by hand, crossing rice or ragi plants and keeping the best seedlings each season.",
+    "Frances Arnold won a Nobel Prize in 2018 for 'directed evolution'. She makes many changed copies of an enzyme, a molecule who speeds up a chemical change in cells, and keeps those that do a new job best."
+   ],
+   "perspectives": [],
+   "one_view": "That these methods work is shown by the things built with them. No rival account is needed here.",
+   "art": "A computer screen showing rows of bent-wire shapes, most crossed out and a few ticked, with one odd twisted antenna held in a hand in front.",
+   "context": "This card shows how people use the steps of selection to design machines and molecules."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Peppered moths also choose where to rest, and the choice suits their own colour.",
+   "evidence": "In experiments in the 1950s and again in later decades, moths given striped black and white surfaces settled more often on the shade nearer their own. How a moth senses their own colour is not known. One suggestion is that the moth compares the scales round the eyes with the surface."
+  },
+  {
+   "text": "Peppered moth caterpillars change colour during their own lives to match the twig they sit on.",
+   "evidence": "In 2019 Amy Eacock and colleagues in Liverpool raised caterpillars on brown, green, black or white sticks. The caterpillars matched their stick, and did so even with their eyes covered. Their skin senses light. This is a change within one life, and is not inherited."
+  },
+  {
+   "text": "The same gene, cortex, also controls wing patterns in tropical butterflies.",
+   "evidence": "In 2016 a second team, working on Heliconius butterflies of South America, reported in the same issue of the journal Nature that cortex switches their yellow wing bands on and off. So moths and butterflies whose lines split more than a hundred million years ago use one gene for wing colour."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The peppered moth story was a fraud, so natural selection has no good example.",
+   "who": "Judith Hooper, a journalist, in 2002, and writers who quoted her",
+   "for": "Kettlewell's method had real faults, and the photographs in schoolbooks were staged with dead moths.",
+   "against": "No evidence of faked numbers has been found in his notes. Majerus repeated the test without the faults and got the same direction of result. The collectors' record and the reversal after clean-air laws do not depend on Kettlewell at all.",
+   "status": "rejected",
+   "context": "A claim that the best-known example of natural selection was dishonest. It is here to show how scientists handle doubt: by checking again."
+  },
+  {
+   "claim": "Darwin took the idea from Wallace's letter and hid when the letter arrived.",
+   "who": "A few writers, such as Roy Davies in 2008",
+   "for": "Darwin's finished theory and Wallace's letter are very alike, and the envelope is lost, so the arrival date rests on Darwin's word.",
+   "against": "Darwin had written the idea out in 1842 and 1844 and described it in a letter to the American botanist Asa Gray in 1857. In 2012 the historian John van Wyhe traced the mail ships and found the letter could have arrived when Darwin said it did.",
+   "status": "minority",
+   "context": "A claim about credit. Most historians do not accept it, but they agree Wallace was long given too little notice."
+  },
+  {
+   "claim": "Evolution has a direction: living beings become more complex and more advanced over time.",
+   "who": "Many people in everyday talk, and some scientists in a careful form, such as Daniel McShea",
+   "for": "The first living beings were single cells, and beings with trillions of cells came much later. So the most complex being alive has become more complex over time.",
+   "against": "Bacteria are still by far the most numerous living beings and have stayed single cells. Many lines have become simpler, such as cave fish who lost their eyes. Stephen Jay Gould argued in 1996 that life began at the simplest possible form, so it could only spread upwards, with no push in that direction.",
+   "status": "debated",
+   "context": "A question about whether evolution is going anywhere. The moths went one way and then back, yet the long history of life does look like a spreading out."
+  },
+  {
+   "claim": "'Survival of the fittest' shows that nature is a fight, so people should compete and let the weak fail.",
+   "who": "Herbert Spencer, who coined the phrase in 1864, and the 'Social Darwinists' who followed",
+   "for": "More are born than can live, so there is real competition in nature.",
+   "against": "Describing what happens among moths says nothing about what people ought to do. And in nature, helping is as common as fighting. Kropotkin collected hundreds of examples in 1902. Darwin himself wrote that sympathy for others is among the strongest of human instincts.",
+   "status": "rejected",
+   "context": "A claim that stretches a fact about nature into a rule for how people should treat each other. It was used to excuse cruelty, including in colonial India."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A pale moth on a sooty tree is 'badly made', and the same moth on a clean tree is 'well made'. So is being well made a fact about the moth?",
+   "kind": "deep",
+   "hint": "Think about what you would need to know, besides the moth, before you could answer."
+  },
+  {
+   "q": "The mutation for dark wings happened in about 1819 in one moth, by chance. If it had never happened, what would the story of the peppered moth have been?",
+   "kind": "deep",
+   "hint": "Think about what selection had to work with, and what else moths might have had."
+  },
+  {
+   "q": "Darwin and Wallace reached the same idea separately, after reading the same book and watching animals for years. Does an idea belong to the person who has it, or was it waiting to be found?",
+   "kind": "big",
+   "hint": "Think of two children who work out the same trick on the same day without talking."
+  },
+  {
+   "q": "Darwin waited twenty years to be sure. Wallace wrote his idea down in two days. Which is the better way to do science?",
+   "kind": "big",
+   "hint": "List what each way risks, and what each way gains."
+  },
+  {
+   "q": "Peahens' choices may have built the peacock's train. If so, who made the peacock beautiful, and for whose eyes?",
+   "kind": "deep",
+   "hint": "Ask whether a peahen and a person need to see the same thing in the train."
+  },
+  {
+   "q": "A worker bee dies defending a hive she will never have young in. Is the bee one living being, or is the hive the living being?",
+   "kind": "deep",
+   "hint": "Compare one bee in a hive with one cell in your skin."
+  },
+  {
+   "q": "People killed elephants for tusks, and now more elephants are born without tusks. We changed a species without meaning to. Are we responsible for changes we did not plan?",
+   "kind": "big",
+   "hint": "Think of other things people do every day that could be sorting who lives: nets, sprays, medicines, lights."
+  },
+  {
+   "q": "Selection kept your ancestors alive in forests and grasslands that are gone. You live in a town with shops and screens. Is your body fitted to your life, or to theirs?",
+   "kind": "big",
+   "hint": "Think about sugar, sitting still and the dark, and what each meant long ago."
+  },
+  {
+   "q": "Natural selection explains how a moth comes to match a tree. Can it also explain why you enjoy music or wonder about the stars?",
+   "kind": "deep",
+   "hint": "Wallace thought it could not, and Darwin thought it could. Ask what each of them would count as evidence."
+  }
+ ],
+ "story": {
+  "title": "The Field the Sea Chooses",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set on the islands of Kadamakkudy near Kochi, Kerala. The people are imagined. What is real: pokkali is an old rice of Kerala's coastal fields that stands in salty tidal water, grows very tall and gives less grain than modern rice. Farmers sow pokkali after the first rains and raise prawns in the same fields later in the year. Rice scientists have found a stretch of pokkali's DNA, named Saltol, that helps keep salt out of the leaves, and they use it in breeding. Which human features are records of our ancestors' lives is still argued by scientists.",
+  "text": [
+   "The first rain of June had washed the salt from the mud, and the whole island smelt of wet earth. Ammini, who was nine, carried a brass pot of seed behind Thresiamma chechi, who had kept seed for this field for forty years.",
+   "The seed was pokkali. Ammini knew what pokkali grew into. It grew taller than her uncle, thin as a reed, and it gave half the grain of the rice in the shop packets.",
+   "'Chechi,' she said, 'the shop seed gives double. Why do we sow this one?'",
+   "Thresiamma did not answer. She pointed with her chin at the next plot, where Varkey uncle's bund had broken last September. 'What did you see there?'",
+   "Ammini remembered. The tide had come through the gap, brown and salty. Varkey uncle had sown the shop seed that year. In one week his plants went yellow and lay down in the water. On this side of the bund the pokkali stood in the same salt water with their heads up.",
+   "'So pokkali learned to drink salt,' said Ammini.",
+   "'No plant in this field ever learned that in her own life,' said Thresiamma. 'Listen. For longer than anyone remembers, the tide has come into these fields. Some years a little. Some years over the bund. Every time, some plants could bear the salt better than others. The ones who could not bear it left no seed. The ones who could, we harvested, and we sowed their children. Then the tide came again.'",
+   "Ammini looked into the pot. 'So the sea chose the seed.'",
+   "'The sea chose. And I chose.' Thresiamma held up an ear from last year, heavy and gold. 'I keep seed from ears like this, because I like a full pot. The sea does not care about my pot. The sea asks one question only: who is still standing in September? Two choosers, and we want different things. That is why pokkali is tall and tough and not very generous.'",
+   "A woman in a wide hat was walking along the bund with a cloth bag. It was Dr. Shahina from the rice station across the water. She came every June for a handful of seed.",
+   "'Tell her what you do with it,' said Thresiamma.",
+   "'In pokkali's DNA,' said Dr. Shahina, 'there is a stretch that helps a plant keep salt out of the leaves. We cross pokkali with rice that gives heavy grain, and we look among the seedlings for the few who got both. The sea is rising in many places. Farmers in other lands will need those seedlings.'",
+   "'Then your new rice is better than both,' said Ammini.",
+   "Dr. Shahina shook her head. 'Better here, in salty mud. Take it up to a hill field where there is no salt at all. There the plant spends food on keeping out salt that never comes, and the plain hill rice does better. I cannot make a best rice. I can only make a rice for a place.'",
+   "Thresiamma laughed. 'Forty years I have been telling people. Do not ask which seed is best. Ask the field.'",
+   "Ammini picked one grain from the pot and held it on her palm. It looked like nothing much. But now she saw it differently. This grain was here because a plant had stood through last September. That plant was here because another had stood through a September before. Back and back, one flood after another, further than her grandmother's grandmother.",
+   "'It is like a list,' she said slowly. 'A list of every bad year. Only you cannot read it, because it is written in who is missing.'",
+   "Dr. Shahina looked at her for a long moment. 'That is the truest thing anyone has said to me this year. We read a little of that list now, in the DNA. Most of it we cannot read yet.'",
+   "Ammini turned the grain over. A new thought had come, and it made her feel strange. 'And me? I came from people who did not die before they had children. Every one of them. What bad years are written in me?'",
+   "'Scientists argue about that all the time,' said Dr. Shahina. 'For some things, we are fairly sure. For most, nobody knows.'",
+   "'Sow first,' said Thresiamma. 'Wonder while you sow.' And Ammini stepped down into the cool mud."
+  ],
+  "epiphany": "A seed, a moth or a child is here because every ancestor lived long enough to have young. So each living body carries a record of the places and dangers their ancestors came through, written by who was left out.",
+  "ask": [
+   "Thresiamma and the sea both choose the seed, and they want different things. What would pokkali be like if only Thresiamma chose? What if only the sea chose?",
+   "Dr. Shahina says she can make a rice for a place, but not a best rice. Do you agree that there is no best rice? Why?",
+   "Ammini says the list of bad years is written in who is missing. What do you think she means?",
+   "What do you think might be written in you from long ago? How could anyone test your guess?"
+  ],
+  "art": [
+   "A girl with a brass pot walking behind an older woman along a mud bund between flooded fields, with coconut palms and backwater behind.",
+   "Two fields divided by a broken bund: yellow rice lying flat on one side, very tall green rice standing in brown water on the other.",
+   "An older woman holding up one heavy golden ear of rice against a grey monsoon sky.",
+   "A woman scientist in a wide hat with a cloth bag, crouching to take a handful of seed from the pot.",
+   "A single rice grain on a child's open palm, drawn large."
+  ]
+ },
+ "how_we_found_out": {
+  "context": "How did people come to think that species change? This card tells the true story, and the older idea that fitted what everyone saw.",
+  "story": "For a very long time, most people who thought about it held that each kind of living being stays the same for ever. This fitted what everyone saw. A cat has kittens, never puppies, and no person lives long enough to watch a species change. In 1809 the French naturalist Jean-Baptiste Lamarck argued that species do change. He thought bodies alter through use and pass the alteration on. Few accepted it, because nobody could show it happening. Charles Darwin came home from the Beagle voyage in 1836 with fossils of giant extinct animals that looked like the small living ones of the same region. That was odd, if nothing ever changed. In 1838 he read Malthus on how many are born and how few live, and he saw a cause that needed no striving and no plan. He kept it private. In 1858 Alfred Russel Wallace, collecting in the Malay islands, reached the same cause and wrote to him. Their papers were read in London on 1 July 1858. The president of the society said afterwards that the year had brought no striking discovery. Darwin's book came out in November 1859, and within about ten years most naturalists agreed that species change. Agreement that selection is the main cause took until the 1930s.",
+  "who": "Jean-Baptiste Lamarck, Thomas Malthus, Charles Darwin, Alfred Russel Wallace",
+  "when": "1809 to the 1930s",
+  "wrong_idea": "Each species was fixed and never changed. It was believable because offspring always look like their parents, and the change is too slow to see in one lifetime.",
+  "art": "Two envelopes crossing a map between England and the islands of Southeast Asia, with a sailing ship between them."
+ },
+ "roots": {
+  "context": "We have been learning how a group of moths changed colour as their trees changed. Now we ask what this tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Two Barks Test, the dark paper moths were caught first on the newspaper and last on the dark cloth. They were the same paper moths both times. In England, dark wings saved moths for a hundred years, and then got them eaten when the trees came clean. So a feature is never good or bad by itself. A moth's colour and the bark under the moth decide it together.",
+   "habit": "We call a feature 'good' or 'strong' or 'better' as if the goodness sat inside the living being, like their weight. That habit makes us rank living beings, and people, on one ladder. The test shows that the same feature moves from helpful to harmful when only the background changes.",
+   "evidence": "In the Two Barks Test the hunter caught mostly dark moths on newspaper and mostly newsprint moths on the dark cloth. Near Liverpool, dark peppered moths fell from more than 90 in every 100 to fewer than 10 after the air was cleaned."
+  },
+  "three": {
+   "who_am_i": "Every one of your ancestors, back to the first cells, lived long enough to have young. Your body is what came through. What suits you depends on where you are, as it does for the moth. So when you ask what you are good at, the place and the people around you are part of the answer.",
+   "what_is_life": "Life keeps copying itself, never quite exactly, into a world that keeps changing. The small differences meet the world, and the world keeps some. Living beings and their surroundings are fitted to each other again in every generation.",
+   "what_is_this_world": "The moth's wing was shaped by the bird's eye. The bird's eye was shaped by hunting moths. The tree's bark was changed by people's chimneys. No living being was shaped alone. Each one carries the mark of the others."
+  },
+  "thread": "A dark wing is a fact about a moth. Whether that wing helps is a fact about the moth, the tree, the lichen, the bird and the air together. Natural selection is the name for how those others write themselves into the moth over generations. So when you look closely at any living being, you find their neighbours and their past in their body. The being and the world are fitted to each other so closely that one cannot be fully described without the other. Consciousness is the ground from which all of them arise, and in selection that one ground shapes itself through its many forms. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Jain teaching of anekantavada, set out by Jain thinkers such as Siddhasena Divakara, about the 5th century CE",
+    "teaching": "Reality has many sides. A statement is true from some standpoint, and each should begin with 'in a certain way'. Nothing can be fully described from one side only.",
+    "link": "The lesson's science gives a small, exact case. 'Dark is better' is true from the standpoint of a sooty tree and false from the standpoint of a clean one. The moth's worth cannot be stated without saying where the moth is."
+   },
+   {
+    "source": "The Buddha's teaching of anicca, impermanence, in the Pali Canon",
+    "teaching": "All things that have come together are changing. Nothing that is made of parts stays as it is.",
+    "link": "People once took each species to be fixed for ever. The moth record shows a species shifting within one human lifetime, twice. The teaching is about all things, and the moths are one case that could be counted."
+   },
+   {
+    "source": "Charles Darwin, the closing paragraph of 'On the Origin of Species', 1859",
+    "teaching": "He describes a tangled bank of plants, birds, insects and worms, all so different and so dependent on each other. He writes that there is grandeur in this view, in which endless forms have come from so simple a beginning.",
+    "link": "Darwin is not a sage and this is not scripture. It is a scientist saying what the science felt like to him: that all the forms are relatives, shaped by each other."
+   }
+  ],
+  "science": [
+   {
+    "text": "Whether a feature helps or harms depends on the surroundings. This has been measured in moths, elephants, bacteria and many other species.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether living beings also guide their own evolution, through what they choose and build, is under active study.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Many biologists, such as Richard Dawkins, and many people of faith, from the opposite side",
+   "view": "Dawkins and others say natural selection is a blind process with no aim and no awareness behind it, and nothing more should be read into it. Many religious people say the opposite: that the fit between living beings and their places shows a maker's purpose. Both would disagree with the idea that the world shapes itself as one conscious whole."
+  },
+  "practice": {
+   "title": "Find your bark",
+   "mins": 3,
+   "say": "Sit still and look at your own hand. Say quietly: where does this hand work well? Think of one place or job where your hand is just right, such as shelling peas or holding a pencil. Now think of one where it is all wrong, such as digging hard soil or swimming fast. Your hand did not change between the two. Take three slow breaths. With each breath, think of one more place, and notice whether your hand fits.",
+   "kid": "Look at your hand. Think of one job your hand is just right for. Now think of a job it is all wrong for. Your hand stayed the same. Take three slow breaths and think of one more place for each breath."
+  },
+  "ask": [
+   "Is there something about you that helps in one place and gets in the way in another?",
+   "If no feature is good by itself, can any living being be called better than another?",
+   "The bird shaped the moth and the moth shaped the bird. Who is shaping you, and whom are you shaping?"
+  ],
+  "art": "A child's hand held open against a tree trunk, with a pale moth resting on the bark beside it."
+ },
+ "open_questions": [
+  {
+   "q": "How does a peppered moth pick a resting place that matches their own wings?",
+   "why_open": "Experiments show that the moths do it. Nobody has shown how a moth senses the colour of their own body, or compares it with the bark."
+  },
+  {
+   "q": "How does the extra stretch of DNA in the cortex gene make a wing dark?",
+   "why_open": "The stretch does not change any protein. It seems to change when or how strongly the gene is switched on while the wing forms. The steps from there to dark scales are not worked out."
+  },
+  {
+   "q": "Do peahens really choose mates by their trains, and if so, by what?",
+   "why_open": "Careful studies in different countries have found different answers. Peahens may attend to eyespots, to the sound of shaking feathers, to calls, or to different things in different flocks."
+  },
+  {
+   "q": "Does selection act on whole groups, or only on genes and single living beings?",
+   "why_open": "Mathematicians have shown that some sums can be written either way and give the same result. Scientists still disagree about which description is the real cause, and whether there is a fact of the matter."
+  },
+  {
+   "q": "Can species keep up with changes that people are making to the climate?",
+   "why_open": "Short-lived beings such as insects and bacteria are changing fast. Slow breeders such as elephants, bustards and large trees have few generations to work with. For most species nobody has measured it."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Curriculum entry sci.evolution.natural-selection.L4 (covers: variation, survival and passing on, the peppered moth, Darwin and Wallace), from the batch 10A packet",
+   "DeepKids stance and bias rules: no ladder of living beings, living beings never 'it', many views, India first"
+  ],
+  "science": [
+   "L. M. Cook, B. S. Grant, I. J. Saccheri and J. Mallet, 'Selective bird predation on the peppered moth: the last experiment of Michael Majerus', Biology Letters, 2012",
+   "A. E. van't Hof and others, 'The industrial melanism mutation in British peppered moths is a transposable element', Nature, 2016",
+   "H. B. D. Kettlewell, 'Selection experiments on industrial melanism in the Lepidoptera', Heredity, 1955 and 1956",
+   "J. B. S. Haldane, 'A mathematical theory of natural and artificial selection', 1924",
+   "Charles Darwin, 'On the Origin of Species', 1859, and 'The Descent of Man', 1871",
+   "Alfred Russel Wallace, 'On the tendency of varieties to depart indefinitely from the original type', 1858, and 'The Malay Archipelago', 1869",
+   "S. C. Campbell-Staton and others, 'Ivory poaching and the rapid evolution of tusklessness in African elephants', Science, 2021",
+   "Z. D. Blount, C. Z. Borland and R. E. Lenski, on the evolution of citrate use in E. coli, PNAS, 2008",
+   "J. Lederberg and E. M. Lederberg, 'Replica plating and indirect selection of bacterial mutants', 1952",
+   "John van Wyhe and Kees Rookmaaker, on the dating of Wallace's Ternate letter, 2012"
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The hands-on parts are still to be written from these cards. The deep truth and roots refer to the main investigation by name, so that investigation must be written to match. Nothing here has been tried at home yet. The story is made up and its note says what is real.",
+  "main_investigation": "The Two Barks Test: does the same hunter change a group of paper moths in opposite ways on two backgrounds? Cut 20 small moth shapes from newspaper text and 20 from dark paper (brown or black, or newsprint coloured in with a dark sketch pen). Round 1 to 3 on an open newspaper sheet: scatter 10 of each, the hunter looks away, turns, and has 10 seconds to pick moths one at a time with one hand. Each survivor 'has one young' of the same colour from the spare pile, then count and record. Rounds 4 to 6: move the survivors on to a dark cloth or dark bedsheet and repeat. Expected result: the group shifts towards newsprint moths on the newspaper, then back towards dark moths on the dark cloth. This is different from the Level 5 Bean Generations Test because one group is followed through a reversal. Backup: if the hunter catches too few to see a change, give 15 seconds, or dim the room a little. If both colours are equally easy to see on the newspaper, use smaller moths (2 cm) and a page of small print with no pictures. Three hunts on each background, because one hunt can be a fluke.",
+  "verify": [
+   "First dark peppered moth recorded in Manchester in 1848, and about 98 in 100 dark there by about 1895",
+   "More than 70 British moth species showed darkening in industrial regions",
+   "J. W. Tutt proposed bird predation in 1896",
+   "A female peppered moth lays about 2,000 eggs",
+   "Darwin's elephant sum: about fifteen million after five hundred years in the first edition, later corrected",
+   "Haldane 1924: roughly two pale survivors for every three dark, and his move to India in 1957, citizenship and work in Kolkata and Bhubaneswar",
+   "Kettlewell's recapture figures: Birmingham 1953 about 27 in 100 dark and 13 in 100 pale, Dorset 1955 reversed",
+   "Niko Tinbergen filmed the birds",
+   "Majerus: 4,864 moths, 2001 to 2007, near Cambridge, published 2012 by four colleagues after his death in 2009",
+   "Sargent and Coyne as critics, and Coyne's later acceptance",
+   "Judith Hooper's 2002 book and that no evidence of fraud was found",
+   "Near Liverpool: more than 90 in 100 dark in 1959, fewer than 10 in 100 by the early 2000s. Same reversal near Detroit",
+   "Clean Air Act 1956",
+   "Cortex gene finding, 2016, Saccheri's team: inserted stretch of about 22,000 letters, dated to about 1819",
+   "Heliconius cortex paper in the same issue of Nature, and 'more than a hundred million years' for the moth and butterfly split",
+   "Lederbergs' replica plating, 1952. Cairns 1988 and the later account of stress-raised mutation rates",
+   "Heslop Harrison's claim and that it could not be repeated",
+   "Debal Deb growing more than a thousand rice varieties in Odisha",
+   "Cabbage, cauliflower and knol khol from one wild species. Wild bananas having hard seeds",
+   "Darwin: Beagle 1831 to 1836, Malthus in 1838, eight years on barnacles, 1842 and 1844 drafts, 1857 letter to Asa Gray, John Gould and the finches, Emma Darwin's help",
+   "Wallace: born in Wales, eight years from 1854, more than 125,000 specimens, Ali from Sarawak and the bird of paradise, the fever of February 1858, the 1 July 1858 reading, the president's remark, the book 'Darwinism' of 1889",
+   "Empedocles (about 450 BCE), Al-Jahiz (9th century CE, Basra), Wells 1813, Matthew 1831, Paley 1802",
+   "Haldane's remark on the avatars of Vishnu",
+   "Darwin 1871 on mate choice. Petrie 1991. The seven-year Japanese study published 2008. Zahavi 1975",
+   "Hamilton 1964, Dawkins 1976, Wilson and Wilson 2007, Kropotkin 1902. The reported Haldane joke",
+   "Gorongosa: war 1977 to 1992, about nine in ten elephants killed, tuskless females about 18 in 100 before and about half among survivors",
+   "Sri Lanka: fewer than one male elephant in ten has tusks",
+   "Lenski's experiment: twelve flasks since 1988, more than 75,000 generations, citrate use after about 31,000 generations",
+   "Giraffe's looping nerve, whale hip bones, the great Indian bustard laying about one egg a year",
+   "NASA ST5 antenna, 2006. Frances Arnold's Nobel Prize, 2018",
+   "Moths choosing matching resting places. Eacock and colleagues 2019 on caterpillars sensing colour through skin",
+   "Spencer coined 'survival of the fittest' in 1864. Darwin on sympathy",
+   "Roy Davies 2008 and John van Wyhe 2012",
+   "McShea and Gould (1996) on complexity",
+   "Siddhasena Divakara and anekantavada, about the 5th century CE",
+   "Story facts: pokkali's height, salt tolerance, June sowing, prawn rotation, the Saltol region, and that salt tolerance has a cost where there is no salt",
+   "Epigenetic marks passing for a generation or two, well shown in plants"
+  ],
+  "flashcard_words": [
+   "species", "variation", "inherit", "gene", "DNA", "generation", "natural selection", "camouflage", "lichen", "soot", "predator", "prediction", "specimen", "mutation", "jumping gene", "artificial selection", "breeder", "naturalist", "sexual selection", "mate", "tusk", "bacteria", "antibiotic", "enzyme", "evolutionary algorithm", "ancestor", "descendant", "evolution", "epigenetics", "extinct"
+  ]
+ }
+}

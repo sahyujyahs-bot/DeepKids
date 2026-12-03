@@ -1,0 +1,38 @@
+{
+ "unit": "sci.sound.sound-moves.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What is Sound? | Physics for Kids",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "3-xKZKxXuu0",
+    "why": "To see how a sound starts with a shake, and how that shake travels to your ear."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Skin & Bones - Big Idea: Echolocation (new version)",
+    "channel": "Smithsonian's National Museum of Natural History",
+    "mins": 3,
+    "youtube": "i6IF7a24AFk",
+    "why": "To see how bats send out sounds and listen for the echoes to find their way."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How to take care of our ears? to avoid hearing loss",
+    "channel": "World Health Organization (WHO)",
+    "mins": 2,
+    "youtube": "fOMBzdzh6tQ",
+    "why": "To hear simple ways to keep the ears safe, such as keeping sound low and resting the ears."
+   }
+  }
+ ]
+}

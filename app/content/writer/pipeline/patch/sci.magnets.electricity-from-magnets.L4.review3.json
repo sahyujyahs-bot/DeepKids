@@ -1,0 +1,12 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "Edison's direct current was simple and fitted the motors of his day. Today engineers find that for very long lines, direct current at very high voltage wastes less energy. India has built some such lines."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

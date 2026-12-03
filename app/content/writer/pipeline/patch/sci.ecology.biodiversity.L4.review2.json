@@ -1,0 +1,55 @@
+{
+ "unit": "sci.ecology.biodiversity.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "How many kinds of living beings did you eat today? Many children guess five or ten, and the true count is often much higher. In this lesson you count the kinds of living beings who feed you, and learn what biodiversity is and why India holds so much of it. You meet the tiger, the great Indian bustard and other endangered animals, and the reasons they are in trouble. Then you weigh the hardest arguments: fences or neighbours, which species to save first, and whom the saving is for."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.0.item",
+   "value": "40 dry pulses in 4 kinds, such as moong, chana, rajma and toor: 22 of one kind, 6 of each other (or paper squares)"
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Water hyacinth from South America, lantana from tropical America and the African catfish have all spread widely in India. At home, insects, diseases and hunters kept them in check. Those are missing here."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "A village or town can keep a People's Biodiversity Register. It lists the local species and what people know of them. If a medicine is later made from a local plant, the register helps the community share the gain fairly."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.p",
+   "value": "Years after a road cuts a forest, scientists compare a small patch with an equally good large one. What do they expect?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Ask the child to guess which balcony will give more pairs of different kinds. Then close the eyes and pick two pulses at once from Balcony A. Open the eyes and tally the pair as same or different. Put them back, mix, and pick again. Do ten picks for A and ten for B."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Choose a spot you can watch in any weather. A window, a balcony, a doorstep, a school ground or a lane will do. Sit still for ten minutes. Write each kind of living being you see or hear, and put a tally mark each time you see another one. Plants, ants, crows and pigeons all count. Use any name, such as 'small brown bird', if you do not know the real one. Do not pick or touch plants."
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.art",
+   "value": "A glass of tea with small labels pointing to the plants and the animal who gave the milk."
+  },
+  {
+   "op": "set",
+   "path": "terms.11.art",
+   "value": "A map of a hill range shaded red with a small animal drawn on the hills."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.art",
+   "value": "A map of India with four regions shaded: the Himalaya, the Western Ghats, the North-east and the Nicobar Islands, each region with one animal drawn beside it."
+  }
+ ]
+}

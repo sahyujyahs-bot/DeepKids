@@ -1,0 +1,6 @@
+{"unit":"sci.chemistry.reaction-energy.L5","ops":[
+{"op":"set","path":"explanations.1.examples.2","value":"Idli batter left to ferment overnight may be a little warmer than the room, because the yeasts and bacteria in the batter give out some heat as they feed."},
+{"op":"set","path":"explanations.21.perspectives.0.explanation","value":"By the usual account of this school, heat breaks the pot down to its smallest parts, called paramanu. Each of these changes colour, and they join again into a red pot. It happens too fast to see. This teaching is called pilupaka, the baking of atoms."},
+{"op":"set","path":"explanations.21.perspectives.1.explanation","value":"By the usual account of this school, the pot never falls apart, for we watch the same pot go in and come out. Heat enters through the fine pores of the pot and changes the whole pot at once. This teaching is called pitharapaka, the baking of the pot."},
+{"op":"set","path":"playtest.verify","value":["Checked 2026-12-03: unverified after two searches, the Vaisheshika term pilupaka and the Nyaya term pitharapaka with the clay pot and ripening mango examples (text now says 'by the usual account').","Checked 2026-12-03: unverified after two searches, that fermenting idli batter is warmer than the room (text now says 'may be a little warmer')."]}
+],"dropped":[],"leftover":[]}

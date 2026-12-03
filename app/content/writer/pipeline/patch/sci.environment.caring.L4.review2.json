@@ -1,0 +1,105 @@
+{
+ "unit": "sci.environment.caring.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "Two lanes are equally hot at noon. Only one has a neem tree. Why is it cooler under the neem?",
+    "opts": [
+     "The tree makes cold air from the soil",
+     "Leaves shade the ground, and the water they give off takes heat",
+     "Only the trunk gives shade, and leaves do nothing"
+    ],
+    "a": 1,
+    "why": "Leaves block sunlight, so less heat reaches the ground. The leaves also give off water vapour, and turning water into vapour uses up heat from the air around.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12",
+   "value": {
+    "t": "mcq",
+    "p": "A book says trees feed each other through fungus threads. What is the most careful thing to say?",
+    "opts": [
+     "It is proved for every tree in every forest",
+     "Some studies show it, but wild forests are still argued about",
+     "Nobody has ever seen fungus near tree roots"
+    ],
+    "a": 1,
+    "why": "Some studies found marked carbon moving between trees, and reviewers in 2023 said the evidence from wild forests is thin. The honest report names both.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8",
+   "value": {
+    "t": "truefalse",
+    "p": "The wood of a tree is built mostly from the soil in which the tree grows.",
+    "a": false,
+    "why": "False. Van Helmont's willow gained about 75 kilograms while the soil lost only about 57 grams. Most of the wood is built from carbon dioxide in the air and from water.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.parent",
+   "value": "The fix should help most on warm, dry or windy days. On a cool or damp day both cups may stay damp for all three days. Then put both cups in a warmer, brighter spot out of strong midday sun. Or put them in the path of a fan on low. Check on day 3 and compare the dampness, colour and feel."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Three sprigs from one bunch, in one room. The sprig with water at the stem stays firm. The sprig in open dry air droops first. The sprig in damp air under a bowl stays fresh for longer, and ends between the two or close to the first."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.explanation",
+   "value": "Using satellite pictures, they estimated that about 900 million hectares of the Earth could hold new trees. They said these trees could take up a large share of the extra carbon in the air."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Researchers have compared community-managed and state-managed forests in many countries, including India and Nepal. In 2011 Luciana Porter-Bolland and others compared published studies of tropical forests. On average, community-managed forests lost tree cover more slowly than strictly protected areas."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "A sacred grove is a patch of forest that a community protects by custom. The community usually holds the grove to belong to a deity, a spirit or the ancestors."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Show a list of native trees, such as neem, pongam, jamun, peepal and banyan. Ask your child to pick one. Then ask who in the neighbourhood might use it, such as birds, bats, squirrels, bees or people."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.do",
+   "value": "Choose the spot on paper. Draw a map with a tap, a dip where water gathers and the paths where goats, cows or cars pass. Mark the best spot and say why. Ask: is this land already someone's home, such as a grassland?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "A social norm is what people in a place take to be the usual and accepted way to behave. People read the norm from what they see around them. In a 2008 study, about one cyclist in three dropped a flyer by a clean wall. By a scribbled wall, about two in three did."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.concept",
+   "value": "Does one family's care count, or must the rules and the makers change?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.title",
+   "value": "The Three Sprigs Test: which sprig droops first, and what does that teach about a new sapling?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.4.think",
+   "value": "Who will water the seedlings if you are away for a week?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

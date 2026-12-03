@@ -1,0 +1,5 @@
+{"unit": "sci.health.medicines-and-poisons.L4", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "PARACELSUS - The Father of Toxicology", "channel": "Few Minutes Knowledge", "mins": 3, "youtube": "dm48uLZmh4U", "why": "To hear the story of the doctor who first said that the amount of a substance decides whether it harms."}},
+{"op": "set", "path": "videos.1", "value": {"title": "How do vaccines work?", "channel": "TED-Ed", "mins": 5, "youtube": "rb7TVW77ZCs", "why": "To see how a vaccine teaches the body to recognise a germ, so it can fight the real one later."}},
+{"op": "set", "path": "videos.2", "value": {"title": "Antibiotics, Antivirals, and Vaccines", "channel": "Amoeba Sisters", "mins": 9, "youtube": "uVUf_pt7Sh0", "why": "To see why antibiotics kill bacteria but not viruses, and how vaccines and other medicines differ from them."}}
+]}

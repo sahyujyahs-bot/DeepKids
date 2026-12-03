@@ -1,0 +1,5 @@
+{"unit": "sci.planet-earth.rocks.L4", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "Deccan traps: Formation & structure", "channel": "Zeta Axis (UPSC-SSC)", "mins": 5, "youtube": "Da2oHd7dmgs", "why": "To see how lava covered a large part of western India and cooled into the stepped hills of the Deccan Traps."}},
+{"op": "set", "path": "videos.1", "value": {"title": "Every fossil tells a story millions of years in the making.", "channel": "Geological Survey of India Central Headquaters", "mins": 6, "youtube": "6RoAULxJ52Y", "why": "To see what fossils are and what they tell us about the Earth's past, from India's Geological Survey."}},
+{"op": "set", "path": "videos.2", "value": {"title": "How Old is that Rock?", "channel": "Earth Sciences New Zealand", "mins": 5, "youtube": "s0_i8ltnbNU", "why": "To see how scientists work out how old a rock is, using clocks that run inside the rock."}}
+]}

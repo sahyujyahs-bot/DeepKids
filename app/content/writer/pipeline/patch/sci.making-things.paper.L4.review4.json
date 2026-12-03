@@ -1,0 +1,20 @@
+{
+ "unit": "sci.making-things.paper.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Tear a page slowly and look at the torn edge: tiny hairs stick out. What are they, and what holds them together when nobody added glue? In this lesson you find that paper is a mat of plant fibres, most of them from trees, and you make a new sheet from old newspaper. You follow paper from a wasp's nest and Cai Lun's workshop in China to the Kagzi papermakers of Sanganer and to a mill in Tamil Nadu. You also ask what a sheet costs in trees, water and energy, and how dots pressed into paper let people read by touch."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "A grown-up cuts the paper and the tape. Coins are small parts, so keep them away from the youngest children."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.materials.2.item",
+   "value": "9 strips, each 6 by 3 centimetres: 2 each of newspaper, notebook, glossy magazine and paper cup, plus 1 newspaper strip kept dry"
+  }
+ ]
+}

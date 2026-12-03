@@ -1,0 +1,17 @@
+{
+ "unit": "sci.weather.climate-change.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written on paper only and not tried. Main investigation: in a dim room, shine a phone torch straight down on squared paper from a fixed height, such as the top of a tumbler, and trace the bright patch. Then tilt the paper against a book at two or three steeper slopes, keeping the torch and its distance the same, trace each patch and count the squares. The patch should grow at each tilt. A phone torch gives a patch with a soft edge, so trace the brightest part and compare whole squares only. Backup if the edge is too soft: tape a card with a coin-sized hole over the torch. This works in any season and needs no sunlight. It tests latitude only, and the lesson says that four other causes also act. No step uses heat or flame. Rain and temperature figures in the cards were checked on 2026-12-03 against IMD tables, Kerala government statistics and 1991-2020 climate normals. The rain figures in the story are imagined and are marked so. The cards avoid fear: the facts are stated with what people are doing, and no family is blamed."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

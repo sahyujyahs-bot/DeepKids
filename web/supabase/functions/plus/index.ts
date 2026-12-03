@@ -27,6 +27,7 @@ const list = (name: string) => {
 const prices = (): Price[] => list("MEMBER_PRICES").filter((x) => Number.isInteger(x.months) && x.months > 0 && x.months <= 24 && Number(x.inr) >= 1);
 const packs = (): Pack[] => list("AI_PACKS").filter((x) => Number.isInteger(x.credits) && x.credits > 0 && x.credits <= 5000 && Number(x.inr) >= 1);
 const planKey = (months: number) => `${months}m`;
+const periodName = (months: number) => (months === 1 ? "monthly" : months === 12 ? "yearly" : months + " months");
 
 function cors(req: Request) {
   const o = req.headers.get("origin") ?? "";
@@ -98,7 +99,7 @@ async function razorpayPlan(p: Price): Promise<string | null> {
   const { ok, j } = await rzp("POST", "/plans", {
     period: yearly ? "yearly" : "monthly",
     interval: yearly ? p.months / 12 : p.months,
-    item: { name: `DeepKids membership, ${p.months === 1 ? "monthly" : p.months === 12 ? "yearly" : p.months + " months"}`, amount, currency: "INR" },
+    item: { name: `DeepKids membership, ${periodName(p.months)}`, amount, currency: "INR" },
   });
   if (!ok || !j?.id) return null;
   await admin.from("billing_plans").upsert({ plan_key: key, months: p.months, amount, razorpay_plan_id: j.id, updated_at: new Date().toISOString() });
@@ -109,7 +110,7 @@ async function razorpayPlan(p: Price): Promise<string | null> {
 // when a subscription ends, the family keeps what it paid for until then.
 async function applySub(userId: string, e: { status: string; current_end?: number | null; start_at?: number | null; charge_at?: number | null }) {
   const end = iso(e.current_end);
-  await admin.from("subscriptions").update({ status: e.status, current_end: end, updated_at: new Date().toISOString() }).eq("user_id", userId);
+  await admin.from("subscriptions").update({ status: e.status, ...(end ? { current_end: end } : {}), updated_at: new Date().toISOString() }).eq("user_id", userId);
   let until: number | null = null;
   if (e.status === "active" && e.current_end) until = e.current_end * 1000 + GRACE_MS;
   else if (e.status === "authenticated" && (e.start_at || e.charge_at)) until = ((e.start_at ?? e.charge_at) as number) * 1000 + GRACE_MS;
@@ -121,6 +122,26 @@ async function applySub(userId: string, e: { status: string; current_end?: numbe
 async function syncSub(userId: string, subId: string) {
   const { ok, j } = await rzp("GET", `/subscriptions/${subId}`);
   if (ok && j?.status) await applySub(userId, j);
+}
+
+// A new Razorpay subscription for a price, and what the checkout window needs to open it. replaces = the subscription it takes over from.
+async function newSubscription(user: { id: string; email?: string | null; user_metadata?: Record<string, string> }, price: Price, planId: string, start_at?: number, replaces?: string) {
+  const { ok, j } = await rzp("POST", "/subscriptions", { plan_id: planId, total_count: Math.max(1, Math.floor(120 / price.months)), customer_notify: 1, ...(start_at ? { start_at } : {}), notes: { user_id: user.id, product: "DeepKids membership", plan_key: planKey(price.months), ...(replaces ? { replaces } : {}) } });
+  if (!ok || !j?.id) return null;
+  return { id: j.id as string, checkout: { key_id: KEY_ID, subscription_id: j.id, what: `DeepKids membership, ${periodName(price.months)}`, free_until: start_at ? new Date(start_at * 1000).toISOString() : null, email: user.email ?? "", name: user.user_metadata?.full_name ?? "" } };
+}
+
+// A switch is confirmed: the new subscription becomes the family's and the old one is stopped, at the end of its paid period
+// (or at once if nothing was charged yet). If the old one cannot be stopped, the new one is too, so nobody is charged twice.
+async function adoptSwitch(userId: string, subId: string) {
+  const cur = await subscriptionOf(userId);
+  const { ok, j } = await rzp("GET", `/subscriptions/${subId}`);
+  if (!cur || !ok || j?.notes?.user_id !== userId || j?.notes?.replaces !== cur.razorpay_subscription_id || !["authenticated", "active"].includes(j.status)) return false;
+  const stopped = await rzp("POST", `/subscriptions/${cur.razorpay_subscription_id}/cancel`, { cancel_at_cycle_end: cur.status === "active" ? 1 : 0 });
+  if (!stopped.ok) { await rzp("POST", `/subscriptions/${subId}/cancel`, { cancel_at_cycle_end: 0 }); return false; }
+  await admin.from("subscriptions").update({ razorpay_subscription_id: subId, plan_key: j.notes.plan_key, current_end: cur.current_end, cancel_at_period_end: false }).eq("user_id", userId);
+  await applySub(userId, j);
+  return true;
 }
 
 async function subscriptionOf(userId: string) {
@@ -216,20 +237,39 @@ Deno.serve(async (req) => {
     const p = await planOf(user.id);
     const free = Math.max(p.trial_ends ? new Date(p.trial_ends).getTime() : 0, p.valid_until ? new Date(p.valid_until).getTime() : 0);
     const start_at = free > Date.now() + 30 * 60000 ? Math.floor(free / 1000) : undefined; // charged when the free time ends
-    const cycles = Math.max(1, Math.floor(120 / price.months));
-    const { ok, j } = await rzp("POST", "/subscriptions", { plan_id: planId, total_count: cycles, customer_notify: 1, ...(start_at ? { start_at } : {}), notes: { user_id: user.id, product: "DeepKids membership" } });
-    if (!ok || !j?.id) return reply(req, 502, { code: "unavailable", message: "Couldn't start the subscription. Try again." });
-    await admin.from("subscriptions").upsert({ user_id: user.id, razorpay_subscription_id: j.id, plan_key: planKey(price.months), status: "created", current_end: null, cancel_at_period_end: false, updated_at: new Date().toISOString() });
-    return reply(req, 200, { key_id: KEY_ID, subscription_id: j.id, what: `DeepKids membership, ${price.months === 1 ? "monthly" : price.months === 12 ? "yearly" : price.months + " months"}`, free_until: start_at ? new Date(start_at * 1000).toISOString() : null, email: user.email ?? "", name: user.user_metadata?.full_name ?? "" });
+    const made = await newSubscription(user, price, planId, start_at);
+    if (!made) return reply(req, 502, { code: "unavailable", message: "Couldn't start the subscription. Try again." });
+    await admin.from("subscriptions").upsert({ user_id: user.id, razorpay_subscription_id: made.id, plan_key: planKey(price.months), status: "created", current_end: null, cancel_at_period_end: false, updated_at: new Date().toISOString() });
+    return reply(req, 200, made.checkout);
+  }
+
+  // Membership: switch plan (monthly to yearly). The new one starts the day the current period ends, so nothing is charged twice;
+  // the family's row only changes once the new one is confirmed (subscribe_verify), so closing the payment window changes nothing.
+  if (body.action === "switch") {
+    if (!ready) return reply(req, 503, { code: "unavailable", message: "Payments aren't set up yet." });
+    const price = prices().find((p) => p.months === body.months);
+    if (!price) return reply(req, 400, { code: "bad_request", message: "That plan isn't available." });
+    const cur = await subscriptionOf(user.id);
+    if (!cur || !["active", "authenticated", "pending"].includes(cur.status) || cur.cancel_at_period_end) return reply(req, 404, { code: "not_found", message: "There is no subscription to switch." });
+    if (cur.plan_key === planKey(price.months)) return reply(req, 409, { code: "already", message: "You already have that plan." });
+    const { j: old } = await rzp("GET", `/subscriptions/${cur.razorpay_subscription_id}`);
+    const start_at = Number(old?.status === "active" ? old.current_end : old?.start_at ?? old?.charge_at) || 0;
+    if (start_at * 1000 < Date.now() + 30 * 60000) return reply(req, 409, { code: "too_soon", message: "Your plan renews very soon. Switch after it renews." });
+    const planId = await razorpayPlan(price);
+    if (!planId) return reply(req, 502, { code: "unavailable", message: "Couldn't set up the plan. Try again." });
+    const made = await newSubscription(user, price, planId, start_at, cur.razorpay_subscription_id);
+    if (!made) return reply(req, 502, { code: "unavailable", message: "Couldn't start the subscription. Try again." });
+    return reply(req, 200, made.checkout);
   }
 
   if (body.action === "subscribe_verify") {
     const { razorpay_payment_id: p, razorpay_subscription_id: s, razorpay_signature: sig } = body;
     if (!p || !s || !sig || !KEY_SECRET) return reply(req, 400, { code: "bad_request" });
     const cur = await subscriptionOf(user.id);
-    if (!cur || cur.razorpay_subscription_id !== s) return reply(req, 404, { code: "not_found" });
+    if (!cur) return reply(req, 404, { code: "not_found" });
     if (!same(await hmacHex(KEY_SECRET, `${p}|${s}`), sig)) return reply(req, 400, { code: "bad_signature", message: "We couldn't confirm that payment." });
-    await syncSub(user.id, s);
+    if (cur.razorpay_subscription_id === s) await syncSub(user.id, s);
+    else if (!(await adoptSwitch(user.id, s))) return reply(req, 502, { code: "unavailable", message: "Couldn't finish the switch. Nothing was charged." });
     return reply(req, 200, { ...(await planOf(user.id)), credits: await creditsOf(user.id) });
   }
 

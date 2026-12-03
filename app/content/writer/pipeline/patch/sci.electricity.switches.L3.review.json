@@ -1,0 +1,490 @@
+{
+ "unit": "sci.electricity.switches.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "The words for switches run the other way from the words for taps and doors. A closed tap stops water. A closed switch lets current through. An open door lets you pass. An open switch stops the current. The reason is that the words describe the gap. Closing a switch closes the gap in the loop. Opening a switch opens a gap. Electricians and engineers use 'closed' and 'open' because 'on' and 'off' describe the lamp. One switch does not always decide the lamp alone, as later cards show."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "When you lift the paper clip, the gap is filled with air. Air is an insulator for the gentle push of a 1.5 volt cell. So even a gap you can hardly see stops the whole loop. Test other things across the gap, one at a time. A steel spoon, a coin and a strip of foil should light the bulb. The dark core of a pencil may light it dimly, or not at all. That dark core is graphite, one of the few conductors that is not a metal. A plastic ruler, an eraser, a dry stick and a strip of paper should leave it dark."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.1",
+   "value": "If you use an LED in place of a bulb, use one sold for 3 volts, with two AA cells in a row. It lights only one way round. If it stays dark, turn it round."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "A row of 8 stay-put switches can make 256 different patterns, since each one doubles the number of patterns."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Put two paper clip switches one after the other in the loop. The bulb lights only when the first and the second are both closed. Engineers call this arrangement AND. Now join the two switches side by side, so that each one bridges the same gap. The bulb lights when the first or the second is closed, or both. Engineers call this OR. So two switches and a few strips of foil can answer a small question about the world. One example is 'are both doors shut?' Another is 'has anyone pressed a button?'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "An ordinary wall switch is on when its lower half is pressed in. Many people learn 'down is on' as children."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.concept",
+   "value": "The wall socket pushes roughly 150 times harder than one AA cell, so hands stay off"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "The volt is the unit for how hard a source pushes electric current. An AA cell pushes with 1.5 volts. The mains supply in Indian homes pushes with roughly 230 volts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Divide 230 by 1.5 and you get roughly 150. The mains pushes roughly 150 times harder than the cell in your switch. The gentle push of one cell cannot drive a harmful current through dry skin. The push of the mains can drive a current through a human body that stops the heart. That is why every test in this lesson uses small cells only. Never put a finger, a pin, foil or a wire into a wall socket. Never open a wall switch or a plug. Wet hands make it worse, because water with salts in it carries current."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "The thick wires on tall towers outside towns carry many thousands of volts. That is why nobody may climb the towers or fly a kite near the wires."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "A third wire, the earth wire, joins the metal body of a fridge or iron to the ground. If there is a fault, the current goes into the ground and not through a person."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.concept",
+   "value": "If someone gets an electric shock: do not touch them, call 112, shout for a grown-up"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "If you see someone getting a shock, do not touch them, however much you want to help. Call 112, India's emergency number, and say what happened and where. If you are alone, shout for a grown-up too. A grown-up switches off the main switch if they can reach it safely. If they cannot, they stand on something dry. They push the person clear with a dry wooden stick, never with bare hands or anything wet or metal. Stay with the person until help comes. These steps are worth saying aloud at home once, so that everyone knows them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A relay has a strip that must move, so it is slow and it wears out. In 1947, at Bell Laboratories in the United States, John Bardeen, Walter Brattain and William Shockley made a new kind of switch. It was a solid crystal with nothing in it that moves. It was named the transistor. Silicon is a semiconductor, which means it carries current only under certain conditions. A small signal changes those conditions. Transistors can be made unbelievably small. The main chip in a recent phone holds hundreds to well over a thousand crore of them, and each can switch on and off hundreds of crore times in a second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Bacteria called E. coli can feed on milk sugar. They make the tools for digesting milk sugar only when milk sugar is around. In 1961 François Jacob and Jacques Monod in Paris worked out how. A small protein sits on the DNA and blocks the gene. When milk sugar arrives, the protein lets go, and the gene is switched on. Your own nerve cells carry signals by opening and closing tiny gates in their skins. A Venus flytrap closes the trap made by her leaves only when the hairs inside are touched twice within about half a minute. One touch alone does nothing, which is like two switches in a row."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Physics has found steps in some things and none in others, so nobody can say which is deeper. The theories that might settle it cannot yet be tested."
+  },
+  {
+   "op": "set",
+   "path": "terms.22.meaning",
+   "value": "A safety wire that joins the metal body of an appliance to the ground. If there is a fault, the current goes into the ground and not through a person."
+  },
+  {
+   "op": "set",
+   "path": "terms.27.example",
+   "value": "With the strong push of the mains, a spark can form when a wall switch is turned off. That is why the spring inside makes it flick open fast."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Ammeter",
+    "meaning": "A meter that measures how much electric current flows. It is put into the loop so that the current goes through it.",
+    "example": "An ammeter placed before the bulb and another placed after it show the same reading.",
+    "art": "A small round meter with a needle, joined into a loop with a cell and a bulb."
+   }
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 1952 Alan Hodgkin and Andrew Huxley in England measured electric changes along a very thick squid nerve fibre. They showed that the signal travels as tiny gates open and shut one after another. In 1976 Erwin Neher and Bert Sakmann in Germany recorded the current through a single gate."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1",
+   "value": {
+    "text": "In a single loop, the same current flows through every part of it.",
+    "evidence": "A current meter, called an ammeter, reads the same wherever it is put into a single loop: before the bulb, after it or beside the switch. Electricians check this in circuits from torches to the wiring of a house. It is why one gap anywhere stops the current everywhere."
+   }
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Nearly every cell in one body carries the same DNA. Biologists can measure which genes are being used in a cell, and they find different sets in skin, nerve and muscle. In 1962 John Gurdon took the part that holds the DNA out of a tadpole's gut cell, and placed that part in a frog's egg cell. The egg grew into a whole tadpole. So the gut cell had still held all the genes, with many switched off."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "A flytrap waits for a second touch before shutting. In tests published in 2014, touch-me-not plants were dropped harmlessly many times, and then stopped folding their leaves. They still held back weeks later, though they folded at once for a new kind of disturbance."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Look into a sheet of paper and you can see the cloud. Without the cloud there is no rain, without rain no tree, and without the tree no paper. He called this interbeing."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "The switches in computer chips are now only some tens of atoms across. At that size electrons can slip through barriers that should stop them. Researchers have made switches from single molecules and even single atoms in laboratories. It is not clear which of these can ever be built in large numbers."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "You have 4 stay-put switches, each up or down. How many different patterns can they make? If up is 1 and down is 0, what number does the pattern up, down, up, down show? The first switch counts 8, then 4, 2 and 1."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "A wall socket gives roughly 230 volts and an AA cell gives 1.5 volts. About how many times harder does the socket push than the cell?"
+  },
+  {
+   "op": "set",
+   "path": "maths.1.answer",
+   "value": "Roughly 150 times."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "230 divided by 1.5 is a little over 153, so roughly 150 times. The comparison is a ratio, which says how many times bigger one number is than another."
+  },
+  {
+   "op": "set",
+   "path": "spotted.0.text",
+   "value": "Press a torch button on and off. If it springs back, it is closed only while your finger is on it. A slide switch stays put."
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.text",
+   "value": "Look at the wall sockets in a room from across the room, never closer. Count them, and keep your hands away."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "Why did the bulb trust two switches side by side?",
+    "a": "If one let it down, the other would not."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "Why is the stair light so easy-going?",
+    "a": "It lets you change your mind at either end."
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.a",
+   "value": "Answers vary. A strong answer says that both customs work. What matters is that everyone in a place expects the same thing, so that nobody is surprised in the dark."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "Explain why a switch works the same before the bulb as after it. Use a ring of children passing a squeeze."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.p",
+   "value": "Draw a cell, a bulb and two switches side by side. Mark the current's path when only the second switch is closed."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "Switch A is in a row with B and C, which are side by side. What is needed to light the bulb?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.p",
+   "value": "A corridor light should come on only when the door is open and it is dark. How would you join the switches?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.p",
+   "value": "Four cups: up is 1, down is 0. Up, down, down, up is 9. What does down, up, down, up show?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "Write a plan to say aloud at home for an electric shock. Put the number to call first."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "Draw a stair light with two two-way switches, a red wire and a blue wire. Show it lit."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "Roughly 230 volts comes from a socket, and 3 volts from two AA cells in a row. The socket pushes about ____ times harder."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.a",
+   "value": [
+    "77"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.why",
+   "value": "230 divided by 3 is about 77. Two cells push twice as hard as one, but the mains is still far harder, which is why only cells are used here."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.why",
+   "value": "One cell gives 1.5 volts and two in a row give 3 volts. The mains in a home gives roughly 230 volts."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "A pencil's dark core can carry the current of a small cell, yet it is not a metal. What does this show?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.opts",
+   "value": [
+    "Pull them away by the arm",
+    "Call 112, shout for a grown-up and keep back",
+    "Pour water on the wire"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.why",
+   "value": "Touching the person could pass the current into the child, and water carries current. Calling 112 and shouting for a grown-up, while keeping back, is safe."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12",
+   "value": {
+    "t": "truefalse",
+    "p": "A kite is caught on an overhead wire. Pulling its string fast is the best way to get it back.",
+    "a": false,
+    "why": "False. Overhead wires may be live, and some kite strings carry current, especially when wet. Leave the kite, keep away, and tell a grown-up, who can call the electricity office or 112.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.why",
+   "value": "Iron is a conductor, so the current could pass along it into the grown-up. A dry wooden stick is an insulator. Only a grown-up does this, and children keep back. Call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.a",
+   "value": "It depends on the picture. Franklin's picture says the current goes from the plus end, round the loop, to the minus end. The electron picture says the opposite. Both say the loop moves as a whole, so a gap anywhere stops everything. The direction only matters for parts such as an LED, which works one way round."
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "A loop's switch is open, yet the bulb is lit. A foil strip is found lying across both pins. What is it doing?",
+    "opts": [
+     "Giving the current a second path past the open switch",
+     "Making more electricity for the bulb",
+     "Cooling the cell"
+    ],
+    "a": 0,
+    "why": "Foil is a conductor. Laid across both pins, it bridges the gap, so the loop is complete even when the clip is lifted. If you chose the second, remember that foil makes no electricity.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Which of these remembers the last press, even after you walk away?",
+    "opts": [
+     "A doorbell button",
+     "A slide switch on a toy",
+     "A torch button you are holding down"
+    ],
+    "a": 1,
+    "why": "A slide switch stays where it was left, so it holds one yes-or-no answer. A doorbell button springs back and remembers nothing. If you chose the torch button, notice that it works only while your finger holds it.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "A stair light is on. You flip the top switch, a friend flips the bottom, and you flip the top again. What is the light?",
+    "opts": [
+     "Off",
+     "On",
+     "It cannot be told"
+    ],
+    "a": 0,
+    "why": "Every flip of either switch changes the light. Three flips change it three times: on to off, off to on, on to off. An odd number of flips leaves it changed.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.11",
+   "value": {
+    "f": "ARGUE IT. A slide switch is stopped half way, so its metal strip only just touches, and the bulb glows faintly. Is the switch open, closed or in between? Give your reason.",
+    "b": "There is no wrong answer. The loop is complete, so current flows and the switch is closed. A poor touch lets only a little current through, so it is neither fully on nor fully off. Everyone who gives a reason scores 1 point."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Use only a 1.5 volt AA or D cell with a 1.5 volt bulb, or two AA cells with a 3 volt LED. Never use button or lithium cells, which are dangerous to swallow and can overheat. Never use a wall socket, a plug, a charger or anything that plugs in. Do not link a cell's two ends with just foil and no bulb, because the foil and the cell get hot. If a cell, a wire or the foil feels warm, lift a joint at once. Keep split pins and paper clips away from children under 5."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.1.item",
+   "value": "a 1.5 volt torch bulb in a holder, or a 3 volt LED with two cells"
+  },
+  {
+   "op": "set",
+   "path": "buy.1.plan",
+   "value": "Instead, use a 3 volt LED (the packet says so) with two AA cells in a row, and turn it round if it stays dark."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.0",
+   "value": "Use only one AA cell of 1.5 volts, a 1.5 volt bulb, foil, card and tape. Never use button or lithium cells or anything that plugs in."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.context",
+   "value": "In this investigation you build a paper clip switch and use it with one small cell and a small bulb. You find out where a switch can go. Then you find what two switches do when they are in a row and when they are side by side."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.record",
+   "value": "Fill in the table. Then make two piles: things that lit the bulb and things that did not. Write what the first pile has in common."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.parent",
+   "value": "Metals and the pencil lead are conductors, and plastic, rubber, dry wood and dry paper are insulators. The test only used the gentle push of one cell. With a much stronger push, such as the mains, things that stop a small cell, like wet skin, can carry a harmful current. That is why hands stay off sockets."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.context",
+   "value": "In this activity two people, or your two hands, act as the two switches of a stair light. You work out when the light is on."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.context",
+   "value": "In this activity a grown-up helps you open a torch that uses ordinary AA or D cells. You find the cells, the contacts, the switch and the loop."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Tape a strip of foil inside each jaw of a clothes peg, near the tip. The two foils should touch when the peg shuts. Push a stiff card tab between the jaws to hold them apart. Tape a foil strip from one jaw's foil to the cell. Tape another from the other jaw's foil to the bulb, and one from the bulb to the cell. That makes a loop. Pull the tab out, and watch the bulb."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "The tab must be thick enough to hold the foils apart. If the bulb stays dark when the tab is pulled out, check that the foils face each other and that every joint is pressed firmly. If the peg spring is weak, use a stiffer peg. Between days, keep the card tab between the jaws, so the loop stays open and the cell is not used up. If you miss a day, nothing spoils: carry on where you stopped."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "If the bulb lights even with the flap shut, the tab is not between the jaws. Adjust the thread length, and test several times. A longer thread can pull the tab out only when the flap is well open. If the alarm waits until tomorrow, shut the flap so the tab sits between the jaws."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Build the usual sandwich. Put foil on one card and foil on another. Put a spacer card with holes in the middle between them, with the two foils facing each other. Tape a foil strip from each foil to the loop. Press the sandwich and see if the bulb lights."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.3.do",
+   "value": "Try a different kind of switch for the same problem. Try a pull-tab, a flap that opens with a puff of breath, or a see-saw lever. Test it in the same way."
+  },
+  {
+   "op": "set",
+   "path": "games.0.context",
+   "value": "This is a card game in which every card describes a loop with switches. Players guess if the bulb is lit or dark, and then say why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.kid",
+   "value": "Push two split pins through card. Hook a paper clip round one pin. Fold some foil strips. Guess if the switch must go before the bulb."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Push two split pins through a piece of card, about 3 centimetres apart. Bend their legs flat at the back. Hook a paper clip round one pin so that it can swing onto the other. Fold the foil into strips about 1 centimetre wide. Then say where you think the switch can go, and whether it matters."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Now join the two switches side by side across the same gap. Use one foil strip to join the first pins of both cards. Use another to join the second pins. Test the four settings again and record the bulb each time."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.say",
+   "value": "We are going to make a switch from a paper clip. The clip is the mover and the two pins are the contacts. Do you think the switch must go before the bulb, to stop the electricity from reaching it? Or could it go after the bulb too? Why do you think so?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.do",
+   "value": "Look at the objects. For each one, guess: will the bulb light with it across the gap? Write your guesses in the table, with a reason for two of them."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.3.kid",
+   "value": "Can one switch alone tell you if the light is on? Say why."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Walk round with the grown-up. For each switch, write its name and where it is. Look for a torch button, doorbell, fridge door switch, wall switch, stair switch and fan regulator. Look at the box of circuit breakers from a distance."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.kid",
+   "value": "Look inside. Find the cells, spring, bulb and moving strip."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.do",
+   "value": "Trace the loop with your finger. Start at one end of the cells, go through the switch and the bulb, and back to the other end. Say where the gap is when the torch is off."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Test the pad with a palm, the back of a hand, an elbow and a foot. Test whether it stays dark when you shake it. Change the holes, the spacer or the card. It must work for all four and stay off when shaken. Record each test."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.do",
+   "value": "Play twelve rounds. In each round, the reader reads a card. Everyone shows thumb up or down at once. Then the back is read. Score points for right answers and for reasons."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.kid",
+   "value": "Add up your points. Say the rule for a row. Say the rule for side by side."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.do",
+   "value": "Add up the points. Say which card taught you the most. Say which rule made it easy: a row needs all, side by side needs one."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

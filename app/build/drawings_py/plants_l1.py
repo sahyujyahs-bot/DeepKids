@@ -1,0 +1,37 @@
+"""Code-drawn object pictures for sci.plants.plants-near-me.L1: python3 app/build/drawings_py/plants_l1.py <out dir>"""
+import math, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from insects_l3 import wrap, el, circ, dot, line, poly, text, g, arrow, INK
+GRN, DGRN, POT, WAT = '#4fa84a', '#2e7d32', '#c0763a', '#6cc0f0'
+def leaf(x, y, w=60, h=26, rot=0, f=GRN): return g(f'<path class="o" d="M{-w},0 Q0,{-h * 1.8} {w},0 Q0,{h * 1.8} {-w},0 Z" fill="{f}"/><line x1="{-w * .8}" y1="0" x2="{w * .8}" y2="0" stroke="{INK}" stroke-width="2.5"/>', x, y, 1, rot)
+def pot(x, y, s=1): return g('<path class="o" d="M-70,0 L70,0 L55,120 L-55,120 Z" fill="#c0763a"/><rect class="o" x="-80" y="-18" width="160" height="22" rx="6" fill="#b3652d"/>', x, y, s)
+def tulsi(x, y, s=1): return g(line([(0, 0), (0, -150)], 7, f'stroke="{DGRN}"') + ''.join(leaf(sx * 40, -40 - k * 35, 40, 16, sx * -35, GRN) for k in range(4) for sx in (-1, 1)), x, y, s) + pot(x, y + 20, s)
+def tree(x, y, s=1, crown=GRN): return g('<rect class="o" x="-16" y="-20" width="32" height="200" fill="#8a5a2a"/>' + circ(0, -120, 110, crown) + circ(-60, -60, 70, crown) + circ(60, -60, 70, crown), x, y, s)
+def lotus(x, y, s=1): return g(''.join(f'<path class="o" d="M{-6},0 Q{-40 + k * 4},{-80} {-26 + k * 4},-110" fill="none" stroke-width="0"/>' for k in range(0)) + line([(0, 0), (0, -110)], 6, f'stroke="{DGRN}"') + ''.join(el(sx * 26, -110 + 6, 26, 12, '#f4a0c0', sx * 20) for sx in (-1, 1)) + el(0, -120, 22, 30, '#f7c2d6') + ''.join(el(sx * 40, 0, 40, 12, GRN, sx * 10) for sx in (-1, 1)), x, y, s)
+o = {}
+o['term.0'] = wrap('<rect class="o" x="150" y="390" width="500" height="30" rx="6" fill="#a8a29a"/>' + tulsi(400, 390, 1.6) + text(400, 80, 'Tulsi in a pot', 't'))
+o['term.4'] = wrap(line([(400, 560), (400, 240)], 9, f'stroke="{DGRN}"') + ''.join(leaf(400 + sx * 60, 480 - k * 90, 60, 24, sx * -25) for k, sx in ((0, -1), (1, 1), (2, -1))) + ''.join(leaf(400 + sx * 60, 480 - k * 90, 60, 24, sx * -25) for k, sx in ((0, 1), (1, -1)))[:0] + text(400, 80, 'A plant: stem and leaves', 't'))
+o['term.5'] = wrap(leaf(400, 300, 220, 80, 0) + ''.join(line([(400, 300), (400 + 170 * math.cos(a), 300 + 170 * math.sin(a) * .35)], 3, 'stroke="#2e5a2a"') for a in (-2.6, -2.0, -1.5)) + text(400, 80, 'A leaf with veins', 't'))
+o['term.6'] = wrap(tree(180, 420, 1.1) + tulsi(560, 420, 1.3) + text(180, 580, 'Neem', 's') + text(560, 580, 'Tulsi', 's') + text(400, 80, 'Neem tree and tulsi', 't'))
+o['term.8'] = wrap(tree(400, 560, 2) + el(330, 240, 20, 12, '#6b4a2e') + el(460, 210, 20, 12, '#6b4a2e') + text(400, 80, 'A neem tree with birds', 't'))
+o['term.9'] = wrap(''.join(line([(300 + k * 30, 200), (300 + k * 30, 560)], 10, f'stroke="#8a5a2a"') for k in range(5)) + circ(400, 180, 170, DGRN) + ''.join(line([(250 + k * 50, 240), (250 + k * 50, 470)], 4, f'stroke="{DGRN}"') for k in range(4)) + text(400, 80, 'A banyan with hanging roots', 't'))
+o['term.11'] = wrap('<rect y="470" width="800" height="130" fill="#f2d28a"/>' + line([(300, 470), (420, 300), (520, 130)], 16, 'stroke="#8a5a2a"') + ''.join(leaf(520, 130, 90, 26, a, GRN) for a in (-70, -30, 10, 50, 100)) + text(400, 80, 'A coconut palm by the sea', 't'))
+o['term.12'] = wrap(el(400, 300, 150, 150, '#8a5a2a') + ''.join(line([(400 + 150 * math.cos(a) * .8, 300 + 150 * math.sin(a) * .8), (400 + 150 * math.cos(a) * 1.05, 300 + 150 * math.sin(a) * 1.05)], 3) for a in [i * .4 for i in range(16)]) + text(400, 80, 'A coconut with a hairy coat', 't'))
+o['term.14'] = wrap(''.join(g(line([(0, 0), (0, -400)], 14, f'stroke="{GRN}"') + ''.join(line([(0, -150 - k * 60), (30, -170 - k * 60)], 4, f'stroke="{DGRN}"') for k in range(3)), 200 + k * 130, 580) for k in range(4)) + text(400, 80, 'A stand of bamboo', 't'))
+o['term.15'] = wrap(f'<rect y="360" width="800" height="240" fill="{WAT}"/>' + lotus(260, 430, 1.4) + lotus(540, 430, 1.1) + text(400, 80, 'A pond with lotus leaves', 't'))
+o['term.16'] = wrap(f'<rect y="440" width="800" height="160" fill="{WAT}"/>' + lotus(400, 440, 2.2) + text(400, 80, 'A pink lotus flower', 't'))
+o['term.17'] = wrap(line([(400, 580), (420, 180)], 10, f'stroke="{DGRN}"') + g(path_leaf := '<path class="o" d="M0,0 Q-150,-40 -170,-10 Q-80,60 0,0 Z" fill="#3a8a3a"/><path class="o" d="M0,0 Q150,-40 170,-10 Q80,60 0,0 Z" fill="#3a8a3a"/>', 420, 180, 1) + text(400, 80, 'A lotus leaf on a long stalk', 't'))
+o['term.18'] = wrap(leaf(400, 340, 260, 110, 0, '#4fa84a') + ''.join(circ(x, y, 20, '#cfe9f7') for x, y in ((300, 300), (380, 260), (470, 320), (430, 380), (330, 380))) + text(400, 80, 'Drops of water on a leaf', 't'))
+o['term.21'] = wrap(f'<rect y="360" width="800" height="240" fill="{WAT}"/>' + ''.join(el(120 + k * 110, 400 + (k % 3) * 40, 40, 22, GRN, k * 20) for k in range(7)) + ''.join(circ(150 + k * 110, 420 + (k % 3) * 40, 9, '#a060c0') for k in range(6)) + text(400, 80, 'Pond with water hyacinth', 't'))
+o['term.22'] = wrap(f'<rect y="380" width="800" height="220" fill="{WAT}"/>' + ''.join(line([(150 + k * 60, 380), (150 + k * 60 + 10, 260 - k * 6)], 5, f'stroke="{GRN}"') for k in range(6)) + text(400, 80, 'A small pond with reeds', 't'))
+o['term.24'] = wrap(tulsi(200, 420, 1.1) + g('<path class="o" d="M-70,0 L70,0 L55,110 L-55,110 Z" fill="#c0763a"/>' + leaf(0, -30, 60, 20, -30, '#9bc45a') + leaf(0, -30, 60, 20, 30, '#9bc45a'), 400, 430) + g(line([(0, 0), (0, -90)], 4, f'stroke="{DGRN}"') + el(0, -40, 20, 40, '#e8b020'), 600, 470) + text(400, 80, 'Tulsi, aloe and turmeric', 't'))
+o['term.27'] = wrap(pot(400, 380, 1.5) + ''.join(el(400 + sx * 60, 300, 44, 110, '#7ab648', sx * 25) for sx in (-1, 1)) + text(400, 80, 'An aloe plant in a pot', 't'))
+o['term.33'] = wrap('<path class="o" d="M250,220 L550,220 L520,440 L280,440 Z" fill="#c0763a"/>' + ''.join(line([(300 + k * 40, 440), (300 + k * 40 - 10, 520)], 6, f'stroke="{WAT}"') for k in range(5)) + text(400, 80, 'Water runs out of the pot', 't'))
+o['term.34'] = wrap('<rect y="490" width="800" height="110" fill="#a8a29a"/><rect class="o" x="380" y="120" width="30" height="300" fill="#d8c08a"/><rect class="o" x="80" y="150" width="120" height="120" fill="#fffdf5" opacity=".5"/>' + leaf(500, 300, 110, 40, -50) + line([(395, 350), (500, 300)], 8, f'stroke="{DGRN}"') + text(400, 80, 'Plant turns towards the light', 't'))
+o['term.35'] = wrap(line([(400, 560), (400, 340)], 8, f'stroke="{DGRN}"') + ''.join(leaf(400 + sx * 80, 340 + k * 40, 70, 22, sx * -20, GRN) for k in range(2) for sx in (-1, 1)) + text(400, 80, 'Touch-me-not folds its leaves', 't'))
+o['term.25'] = wrap(''.join(line([(250 + k * 80, 580), (250 + k * 80 + (k - 1) * 10, 260)], 6, f'stroke="{GRN}"') + ''.join(leaf(250 + k * 80 + (k - 1) * 10 * (1 - j / 6), 260 + j * 50, 40, 14, (-30 if k % 2 else 30), '#7ab648') for j in range(5)) for k in range(3)) + text(400, 80, 'Mint and coriander', 't'))
+o['term.26'] = wrap(g(el(0, 0, 90, 40, '#e8a020', -10) + ''.join(line([(0, 30), (sx * 60, 80)], 4) for sx in (-1, 1)), 300, 320) + '<path class="o" d="M520,470 L620,440 L640,520 L540,540 Z" fill="#e8a020"/>' + text(300, 480, 'Turmeric root', 's') + text(580, 570, 'Powder', 's') + text(400, 80, 'Turmeric root and powder', 't'))
+if __name__ == '__main__':
+    os.makedirs(sys.argv[1], exist_ok=True)
+    for k, v in o.items(): open(os.path.join(sys.argv[1], k + '.svg'), 'w').write(v)
+    print(len(o), 'drawn')

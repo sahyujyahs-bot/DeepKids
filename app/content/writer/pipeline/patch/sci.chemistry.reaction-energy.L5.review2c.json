@@ -1,0 +1,12 @@
+{
+ "unit": "sci.chemistry.reaction-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.rules.7",
+   "value": "Then go through the tricky pile together. For each card, the first player who can say the reason in their own words, without looking at the back, takes the card and 1 point. If nobody can, read the back aloud and put the card aside with no point."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

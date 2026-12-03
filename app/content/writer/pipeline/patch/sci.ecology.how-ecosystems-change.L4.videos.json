@@ -1,0 +1,38 @@
+{
+ "unit": "sci.ecology.how-ecosystems-change.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Anak Krakatau Volcano Chronology PART 1 Birth of new island",
+    "channel": "Earthfire",
+    "mins": 11,
+    "youtube": "2zOJJSNg3dA",
+    "why": "To see how a new volcanic island rises from the sea, the bare ground where life must begin."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How Starfish Changed Modern Ecology",
+    "channel": "Nature on PBS",
+    "mins": 3,
+    "youtube": "rN5KzBVxNl4",
+    "why": "To hear how removing starfish from a rock pool showed that one kind of animal can hold the whole community together."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Seed Dispersal and Habitat Fragmentation",
+    "channel": "HHMI BioInteractive Video",
+    "mins": 8,
+    "youtube": "0m6AjWZ2p8I",
+    "why": "To see how animals that eat fruit carry seeds away, so that forests can grow in new places."
+   }
+  }
+ ]
+}

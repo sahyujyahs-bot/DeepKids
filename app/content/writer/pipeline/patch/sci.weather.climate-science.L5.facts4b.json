@@ -1,0 +1,15 @@
+{
+ "unit": "sci.weather.climate-science.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "There are several ways to take carbon dioxide out of the air. Trees and mangroves do it as they grow, and store carbon in wood and mud. Crushed rock spread on fields slowly reacts with the gas and locks it away. Machines with fans and filters can catch the gas and pump it underground. Each way has limits. Forests need land and water, and they can burn. The machines work, but they need a lot of energy. The largest can catch only tens of thousands of tonnes a year at most, while the world adds billions. Most of the world report's pathways to 1.5 or 2 degrees include some removal. Some scientists fear that the promise of removing the gas later will become an excuse for not cutting it now."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Push a tumbler slowly towards the edge of a table. For a long time it only slides. Then at one point it tips and falls, and pulling your finger back does not help. Some scientists think parts of the climate behave like this. The great ice sheet of Greenland is one example. As its surface melts and gets lower, the top of the ice sits in warmer air and melts faster. Past some point the loss may continue for centuries even if the air stops heating. Other parts of the climate are less likely to tip. Model studies find that Arctic sea ice can grow back fairly fast if the Earth cools. The sea freezes again each winter."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "unit": "sci.energy.laws-of-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "Ideal engine: hot 500 kelvin, cold 300. Best share = 1 − 300 ÷ 500. How much work for each 100 joules of heat put in?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.why",
+   "value": "With 3 coins, 1 way in 8 is all heads. With 30 coins, only 1 way out of 100 crore or so is. More coins make a mix overwhelmingly more common."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.problem",
+   "value": "A small engine takes 500 joules of heat each second and gives out 150 joules of work. How many joules go to the cold side each second? What percent of the heat becomes work?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.2",
+   "value": "Rice and dal poured into one jar and shaken become mixed. Shaking them longer does not separate them."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.ask.0.good.0",
+   "value": "No. It cools fast at first, then slowly later."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.views.1.says",
+   "value": "If the universe expands slowly enough, life could in principle go on for ever, thinking slower and slower and using less and less energy."
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts.0",
+   "value": "Sunlight comes in and a larger amount of heat goes out, so total entropy rises"
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "A whirlpool in a draining sink is a neat pattern that forms by itself while water flows through. Calculations and computer models show that some driven systems settle into forms that are good at taking in energy and spreading it. Living beings are very good at this."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "The second law holds because orderly arrangements are very rare among all the possible ones. With large numbers of particles, a fall in entropy is not impossible. It is too unlikely ever to be seen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.definition",
+   "value": "Maxwell's demon is an imagined tiny being who sorts fast and slow molecules through a door. It does not beat the second law. Handling the information about each molecule produces entropy itself."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Black holes appear to hold enormous entropy, but nobody knows what arrangements are being counted. Answering this probably needs a theory joining gravity and quantum physics. That theory does not yet exist."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "A power station with steam at about 550 degrees Celsius, cooled by water at about 30, could turn at most about 63 parts out of every 100 of its heat into work. That is if it were perfect. Real ones manage 35 to 40."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A seed grows into a tree with millions of ordered cells. A child grows too. Does life break the second law? It does not. The law says total entropy rises when you count everything involved. A living being is never alone in that count. A neem tree takes in sunlight, which is gathered energy. They use part of it to build leaves and wood. They pour the rest out as heat and water vapour. You take in food and give out heat with every breath. The order built inside is always smaller than the spreading-out caused outside. The same is true of the long history of life on Earth. Sunlight has paid for all of it. People sometimes say that the second law makes evolution impossible. It does not, for the same reason. The Earth is an open system, and the Sun's gathered light pays for all the order that life has built."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Use warm tap water only, never boiling water or water from a kettle. A grown-up runs the warm water and checks it with the thermometer. If the home has a geyser, the grown-up runs the tap until the water is steady. Then the grown-up checks it before any child touches it. Geyser water can be far hotter than it feels. It must be no hotter than you can comfortably hold a finger in for five seconds. Use a digital thermometer, never one that contains mercury."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 29,
+   "item": {
+    "term": "Evolution",
+    "meaning": "The slow change of living beings over many generations, in which those that suit the place they live in best leave the most young. It is how the many kinds of life on Earth came to be.",
+    "example": "Over many generations, birds on an island can come to have beaks of different shapes, each good for a different food.",
+    "art": "Three birds on a branch, each with a differently shaped beak."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

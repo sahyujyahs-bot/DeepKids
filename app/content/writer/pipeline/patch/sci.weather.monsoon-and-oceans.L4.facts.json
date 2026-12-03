@@ -1,0 +1,30 @@
+{
+ "unit": "sci.weather.monsoon-and-oceans.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "Agumbe, in the Ghats of Karnataka, gets more than 7,000 millimetres. Ballari, farther east in the same state, gets only about 500 to 600 millimetres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "Mawsynram and Cherrapunji, in the Khasi hills of Meghalaya, get more than 11,000 millimetres of rain a year. The hills there form a funnel that faces the wind from the Bay of Bengal."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after two searches, air cools about 6 degrees Celsius per kilometre when moist (the worksheet gives 5 to 6 as data).",
+    "Checked 2026-12-03: unverified after two searches, Gadgil, Joseph and Joshi 1984 as source of the 28 degree threshold; Sikka and Gadgil 1980 on cloud belts (only seen cited as work on monsoon oscillations); Dommenget and Latif 2002.",
+    "Checked 2026-12-03: unverified after two searches, top few metres of ocean hold about as much heat as the whole atmosphere.",
+    "Checked 2026-12-03: unverified after two searches, chakara near Alappuzha, length of the monsoon fishing ban, oil sardine swings and the CMFRI explanation.",
+    "Checked 2026-12-03: unverified after two searches, Gilbert Walker's use of Indian office staff for the sums; Bjerknes 1969; Gadgil on the moving rain belt; Skymet in Noida.",
+    "Checked 2026-12-03: unverified after two searches, Samba season, eris older than a thousand years, johads, twice-weekly farm weather messages with a five-day forecast.",
+    "Checked 2026-12-03: unverified after two searches, cultural items: Sangam poems on clouds, Kalidasa's Meghaduta dating, sayings of Ghagh and Bhadli as quoted, Tirukkural, Chandogya five fires, Tao Te Ching, Lovelock and Margulis 1970s, pied cuckoo arrival, Arikamedu finds and Roman coin hoards, the 2019 positive dipole and late heavy rain."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

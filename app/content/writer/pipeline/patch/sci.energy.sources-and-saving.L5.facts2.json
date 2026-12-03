@@ -1,0 +1,12 @@
+{
+ "unit": "sci.energy.sources-and-saving.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Carbon atoms come in slightly different kinds. Carbon from ancient plants has its own mix of these kinds. By the usual account, Hans Suess began in the 1950s to measure the mix in the air. It has shifted towards the mix found in coal and oil. The amount of oxygen in the air is also falling very slightly, as burning would cause."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
