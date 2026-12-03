@@ -44,7 +44,7 @@
    "description": "Light through the air goes straight. It does not bend round a hill, a wall or the curve of the Earth. So people who signalled with light went up high. Soldiers on the Great Wall of China are said to have used fire on the towers at night. By day they used smoke, flags or gunshots, depending on the period. Each tower passed the warning to the next. A person standing on a beach sees the sea only out to about 5 kilometres, because the Earth curves away. From the top of a 50-metre tower the same person sees out to about 25 kilometres. Height buys distance. This is why lighthouses are tall and why signal fires were lit on hills.",
    "examples": [
     "Stand behind a door with a torch. A friend in the next room sees a glow on the wall but cannot read your flashes.",
-    "Many hill forts in India are reported to have passed warnings from fort to fort with fires and drums. The details differ from fort to fort and are not all well recorded.",
+    "Forts in India often stood on hills in chains, in sight of one another. Warnings are said to have passed between them by fire, smoke, drums or gunshots. The ways differ from place to place and are not all well recorded.",
     "In France in 1794, Claude Chappe built a line of towers with wooden arms that could be set in many shapes. Each tower copied the one before it, watched through a telescope. Fog and night stopped the whole line."
    ],
    "perspectives": [],
@@ -336,7 +336,7 @@
    "description": "Every link has some noise, which means unwanted flickers mixed into the signal. In 1948, Claude Shannon proved that noise sets a top rate for any link. To beat noise you can send brighter light. But glass misbehaves when the light in it is very bright. The streams begin to disturb one another, and the signal smears. So a single glass core has a ceiling. Many engineers think the best fibres are already close to it. Others are building ways round it. In 2023 a laboratory in Japan reported sending about 23 million billion bits each second through one special fibre. That fibre had many cores side by side.",
    "examples": [
     "A hollow fibre guides light through air in a thin glass tube. Light goes about one and a half times faster in it than in solid glass, and very bright light smears less.",
-    "The world's data traffic has grown by about a quarter to a third each year in recent years, by the usual estimates.",
+    "The world's internet traffic has grown by roughly a fifth to a third each year in recent years, by the usual estimates.",
     "Laying more cables always works, but each ocean cable costs thousands of crores of rupees."
    ],
    "perspectives": [
@@ -681,18 +681,9 @@
   "note": "Deep fields only. The main investigation is a torch test indoors with paper code sheets. It needs a torch or a phone torch, paper and a pencil, and works in any season and any flat. No flame, no sunlight and no mirror work with the Sun is used anywhere. The heliograph is described as history only, with a line that nobody looks at the Sun. Scripture and old texts are named generally and paraphrased, with no verse numbers. The words 'matter' and 'information' each carry a line saying science has no final definition. Every fact in the verify list was written from memory and must be checked before any quiz item is built on it.",
   "main_investigation": "The Blink Code Test. The child and a partner make two paper code sheets for the same eight letters. Code 1 is a counting code: A is 1 flash, B is 2, and so on. Code 2 uses short and long flashes, with the shortest patterns given to the letters used most. The child guesses which code will be quicker and which will cause more mistakes, and says why. Then the same four-letter word is sent across a room three times with each code. They time each try and count the wrong letters. Last, the receiver reads one sending with the wrong sheet on purpose, to see what the same flashes turn into. About 25 minutes. The result is not known beforehand: the counting code is usually slower, and which code causes more mistakes differs from family to family. If the torch button is stiff, cover and uncover the torch with a hand or a book instead.",
   "verify": [
-   "Indian hill forts signalling with fires and drums: stated as 'reported'. No solid source found for signalling in particular; keep hedged or find one.",
-   "Vail counting letters in a printer's type tray (told as 'by several accounts'); Morse's number code book. Not confirmed in the sources found.",
-   "Signal lamp speed of about ten words a minute, and that navies still use lamps.",
-   "Mahabalipuram lighthouse exists and flashes; its exact listed rhythm was not checked.",
-   "Bell's reported opinion that the photophone was a greater invention than the telephone.",
-   "Indian landing stations list: Mumbai, Chennai, Kochi, Thoothukudi, Thiruvananthapuram.",
-   "Brian O'Brien's part in cladding. Hirschowitz, Curtiss and Peters about 1957 is confirmed; the O'Brien detail rests on one book.",
-   "Cuttlefish colour vision. James Lloyd's firefly work. Far-red light and seedlings. Maynard Smith and Harper on signal and cue. Gagliano and Baluška. Terrence Deacon.",
-   "Traffic growth of about a quarter to a third each year. David Richardson and the 'capacity crunch'.",
-   "Moth and lamp studies of 2024; squid and fish gathering under fishing lamps.",
-   "Pingala's dates (hedged as 'by the usual account'). Bhartrihari's date and teaching. Indra's net and the Huayan school. Brihadaranyaka Upanishad passage on what light a person has.",
-   "Morse letter U and R meanings in the International Code of Signals (the Code is confirmed to list U and R; the exact meanings were not read)."
+   "Indian hill forts signalling with fires and drums: now worded as 'said to', no source found for fire or drum signalling between Indian hill forts in particular (second round: two searches).",
+   "Gagliano and Baluška's positions (named generally only); Terrence Deacon.",
+   "Indra's net and the Huayan school (named generally; not searched in detail)."
   ],
   "flashcard_words": [
    "signal",

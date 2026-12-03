@@ -64,7 +64,7 @@ In the day you see the Sun, clouds and blue sky. On many days you can also see t
 Never look at the Sun. Not for a second. Not through sunglasses, a phone camera, a mirror or a tube. The front of your eye gathers light to one spot at the back. Sunlight gathered like that can burn the spot. It does not hurt when it happens, so you get no warning. The harm can last for life. There is a safe way to follow the Sun. Turn your back to it and look at your shadow. Your shadow always points away from the Sun. If anyone has looked at the Sun and then sees blurry spots or a dark patch, tell a grown-up at once and see an eye doctor. In an emergency, call 112 first.
 - e.g. During an eclipse the Sun is partly covered, but the part that shows is just as harmful to look at.
 - e.g. Scientists watch the Sun with special instruments. The observatory at Kodaikanal in Tamil Nadu has taken pictures of the Sun for more than a hundred years.
-- e.g. India's spacecraft Aditya-L1 has watched the Sun since 2023. Nigar Shaji led the team that built it.
+- e.g. India's spacecraft Aditya-L1 was launched in 2023 to watch the Sun from far out in space. Nigar Shaji was its project director.
 ### The Sun rises on the east side, climbs high, and sets on the west side · *defined*
 **Definition:** The Sun's path is the line it seems to follow across the sky each day, from the east side to the west side.
 
@@ -85,7 +85,7 @@ When the Sun is low, shadows are long. When the Sun is high, shadows are short. 
 The Sun looks as if it travels across the sky. But the Earth is a huge ball, and the Earth is turning. We turn with it. The turning carries us towards the Sun in the morning and away from it in the evening. Nothing shakes or pushes us, because the ground, the air and the houses all turn together. For a very long time most people held that the Sun went round a still Earth. That fitted what they saw.
 - e.g. Sit in a train at a station. When the train starts gently, the platform seems to slide backwards.
 - e.g. When it is noon in India, it is the middle of the night on the other side of the Earth.
-- **Aryabhata, an astronomer in India, in his book of 499 CE:** Aryabhata wrote that the Earth turns, and that the stars only seem to move, as the river bank seems to move to someone in a boat. Most astronomers of his time, in India and elsewhere, did not agree.
+- **Aryabhata, an astronomer in India, in his book of 499 CE:** Aryabhata wrote that the Earth turns, and that the stars only seem to move, as the river bank seems to move to someone in a boat. Many later astronomers in India and elsewhere did not agree.
 - **Most sky watchers before about 1600, in India, Greece, China and the Arab world:** The Earth feels still and the sky looks as if it turns. So they held that the Sun, Moon and stars go round us. This idea explained sunrise and sunset well, and nobody could feel the Earth move.
 ### The Moon's shape changes in a pattern that takes about a month · *defined*
 **Definition:** The shapes of the Moon that we see are called its phases. The Moon goes from new Moon to full Moon and back to new Moon in about 29 and a half days.
@@ -155,7 +155,7 @@ Astronomy's answers are tested by measuring. It can say years ahead when the Moo
 ### People in every land have watched the sky, and many who did so in India are named here · *defined*
 **Definition:** An astronomer is a person who studies the sky carefully. An observatory is a place built for watching the sky.
 
-Sky watching is among the oldest sciences, and it belongs to every people. In India, Aryabhata wrote in 499 CE that the Moon shines with the Sun's light. In about 1400 CE, Madhava and other scholars in Kerala found very exact sums for the paths of the Sun and Moon. In the early 1700s, King Sawai Jai Singh had huge stone instruments built at Jaipur, called the Jantar Mantar. Its great sundial is about 27 metres tall. Babylonians, Chinese, Maya, Greeks and Arabs kept careful records too. Each learned from others. The work goes on today.
+Sky watching is among the oldest sciences, and it belongs to every people. In India, Aryabhata wrote in 499 CE that the Moon shines with the Sun's light. In about 1400 CE, Madhava and other scholars in Kerala found very exact sums for the paths of the Sun and Moon. From the late 1720s to 1734, King Sawai Jai Singh had huge stone instruments built at Jaipur, called the Jantar Mantar. Its great sundial is about 27 metres tall. Babylonians, Chinese, Maya, Greeks and Arabs kept careful records too. Each learned from others. The work goes on today.
 - e.g. The scholar al-Biruni travelled in India between 1017 CE and 1030 CE and wrote a careful book about Indian astronomy for Arabic readers.
 - e.g. Annapurni Subramaniam, an astronomer who studies stars, leads the Indian Institute of Astrophysics in Bengaluru.
 - e.g. In 2023, India's Chandrayaan-3 landed near the south pole of the Moon.
@@ -176,8 +176,8 @@ Sky watching is among the oldest sciences, and it belongs to every people. In In
 - **People sleep less on nights near the full Moon, even in rooms where they cannot see the Moon.** (Christian Cajochen and colleagues in Switzerland in 2013, and Leandro Casiraghi and colleagues in 2021; *debated*)  
   For: The 2013 study found people in a sleep laboratory slept about 20 minutes less near full Moon. The 2021 study found people in villages and in a city went to sleep later in the days before full Moon.  
   Against: Other teams looked at larger sets of sleep records and found no such effect. The first study was small and was not planned to test the Moon.
-- **Aryabhata's sums treated the planets as going round the Sun, a thousand years before this was accepted in Europe.** (The historian of mathematics B. L. van der Waerden, and a few others; *minority*)  
-  For: Some of the numbers in Aryabhata's planet tables work out neatly if the planets go round the Sun.  
+- **Aryabhata's planet sums hint at a Sun-centred plan underneath, long before Europe accepted one.** (The historian of mathematics B. L. van der Waerden, and a few others; *minority*)  
+  For: Some of the numbers in Aryabhata's planet tables work out neatly if the planets are described from the Sun's point of view.  
   Against: Aryabhata's own words describe the planets going round the Earth. Most historians, such as Kim Plofker, think the numbers can be explained without a Sun-centred plan. What is certain is that he wrote that the Earth turns.
 
 ## Roots
