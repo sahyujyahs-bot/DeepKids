@@ -71,7 +71,7 @@ Only four things can change a population's number. Young are born. Members die. 
 **Definition:** A population grows by multiplying, because the young grow up and have young of their own.
 
 If a shop adds 10 pencils to a shelf each month, it has 120 more after a year. Rabbits do not grow like that. The young become parents, so each step is bigger than the last. In 1202 CE the Italian mathematician Fibonacci set a puzzle. One pair of rabbits has a new pair every month, and each new pair starts breeding after a month. How many pairs after a year? His count runs 1, 2, 3, 5, 8, 13 and ends at 377. The same number pattern had been written down in India centuries earlier, by scholars counting the rhythms of poetry.
-- e.g. Virahanka, in about the 7th century CE, described this pattern. So did Gopala and Hemachandra, in the 12th century CE. They were counting ways to arrange long and short syllables in verse.
+- e.g. Virahanka, at some time between about 600 and 800 CE, described this pattern. So did Gopala and Hemachandra, in the 12th century CE. They were counting ways to arrange long and short syllables in verse.
 - e.g. Fibonacci's rabbits never die. Real rabbits do, which is why his puzzle is a sum and not a forecast.
 ### Many young with little care, or few young with much care · *defined*
 **Definition:** Some species have many young and give each little care. Others have few young and care for each for a long time.
@@ -91,7 +91,7 @@ The European rabbit comes from Spain, Portugal and nearby lands. British settler
 ### From two dozen to hundreds of crores · *defined*
 **Definition:** The rabbits of Australia spread across a continent in about fifty years, one of the fastest spreads of any mammal on record.
 
-Within a few years of 1859, Austin's estate was shooting thousands of rabbits a year and not making a dent. The rabbits moved outwards at up to about 100 kilometres a year in the dry inland. By the early 1900s they had crossed the continent, a distance of about 4,000 kilometres. Nobody could count them. Estimates for the 1920s, which are rough, run up to about 1,000 crore. A mammal is an animal with hair who feeds their young on milk. No other mammal that people have introduced anywhere is known to have spread so far, so fast.
+Within a few years of 1859, Austin's estate was shooting thousands of rabbits a year and not making a dent. The rabbits moved outwards at up to about 100 kilometres a year in the dry inland. By the early 1900s they had crossed the continent, a distance of thousands of kilometres. Nobody could count them. Estimates for the 1920s, which are rough, run up to about 1,000 crore. A mammal is an animal with hair who feeds their young on milk. No other mammal that people have introduced anywhere is known to have spread so far, so fast.
 - e.g. India is about 3,200 kilometres from north to south. The rabbits covered more than that.
 - e.g. In the 1880s the state of New South Wales was paying for crores of rabbit scalps a year, and the numbers kept rising.
 ### Why there, and not at home? What was missing in Australia · *defined*
@@ -187,7 +187,7 @@ In 1935 sugar farmers in Queensland, Australia, brought about a hundred cane toa
 
 Populations rise and fall without any help from people. In Mizoram, a bamboo called mautak covers much of the hills. For about 47 years these plants make no seed. In about the 48th year, all the mautak across the hills flower together, drop a huge crop of large fruit and die. The Mizo name for this is mautam. Black rats feast on the fruit and breed without pause, and their number soars. When the fruit is gone, the rats turn to the rice fields. Then the rats starve, and their number crashes. This happened in about 1911, in 1959 and from 2006 to 2008.
 - e.g. In 1958 Mizo elders warned that famine was coming. Officials are reported to have dismissed this as superstition. The famine of 1959 was severe.
-- e.g. In 2006 the state was ready. Farmers were urged to plant ginger and turmeric, which rats leave alone, and people were paid for each rat tail brought in.
+- e.g. The state government began preparing years before 2006. People were paid one rupee for each rat tail brought in, and farmers were encouraged to grow crops such as ginger and turmeric, which rats are said to avoid. Even so, rats still destroyed many crops.
 - **Daniel Janzen, an American ecologist, in 1976:** Flowering together overfeeds the seed-eaters. There is more seed than every rat, bird and insect can eat, so some survives. The long gap keeps the seed-eaters few.
 - **Some bamboo scientists:** The long gap may also be an accident of how the plant counts years, kept because nothing removed it. Nobody yet knows how a bamboo keeps time for half a century.
 ### Locusts change their bodies when their number rises · *defined*
@@ -270,7 +270,7 @@ We began with one number, the count of rabbits, as if it belonged to the rabbits
 - *big:* People have carried rabbits, rats, snails and weeds to almost every land. Humans have also spread from Africa to every land. Are humans an introduced species? (hint: Use the same tests you would use for the rabbit, and see where they lead.)
 
 ## Story: Whose Year Is It?
-*A made-up story set in a village in the hills of Mizoram in 2007. The people are imagined. What is real: the mautak bamboo flowers and dies across the hills about every 48 years, most recently from 2006 to 2008. Rats multiply on the fruit and then eat the rice. The flowering of 1959 brought a severe famine, and Mizo elders are reported to have warned officials beforehand. In 2006 farmers were encouraged to plant ginger and turmeric and were paid for rat tails. The idea that flowering together overfeeds the seed-eaters comes from the ecologist Daniel Janzen. 'Pi' is a Mizo word of respect for an older woman.*
+*A made-up story set in a village in the hills of Mizoram in 2007. The people are imagined. What is real: the mautak bamboo flowers and dies across the hills about every 48 years, most recently from 2006 to 2008. Rats multiply on the fruit and then eat the rice. The flowering of 1959 brought a severe famine, and Mizo elders are reported to have warned officials beforehand. Before and during the flowering the state government paid for rat tails and encouraged crops such as ginger and turmeric, which rats are said to avoid; even so, many crops were lost. The idea that flowering together overfeeds the seed-eaters comes from the ecologist Daniel Janzen. 'Pi' is a Mizo word of respect for an older woman.*
 
 The fruit had been falling for a month. Every morning the path below the bamboo was covered with them again, green and heavy, each as big as a small pear. Zuali, who was nine, kicked one down the slope and watched it roll.
 
@@ -446,7 +446,7 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
   *Parent says:* Look at 2, 3, 5, 8, 13, 21. Can you see how each number is made from the ones before it?  
   *Child mode:* Carry on to month 6. Look for the pattern in the totals.
   - Ask: How can you find the next number without moving any beans? (good: Add the last two totals together.; Use the pattern.)
-  - Note: Each total is the two totals before it added together: 2 + 3 = 5, 3 + 5 = 8, 5 + 8 = 13. The next ones are 34, 55, 89, 144, 233 and 377 at month 12. Scholars in India wrote down this pattern centuries before Fibonacci. They found it in about the 7th century CE, while counting ways to make long and short beats in verse.
+  - Note: Each total is the two totals before it added together: 2 + 3 = 5, 3 + 5 = 8, 5 + 8 = 13. The next ones are 34, 55, 89, 144, 233 and 377 at month 12. Scholars in India wrote down this pattern centuries before Fibonacci. They found it between about 600 and 800 CE, while counting ways to make long and short beats in verse.
   - Check: Month 5 has 13 pairs and month 6 has 21 pairs. What will month 7 have? → **34 pairs**
 - **a1s3 (8 min)**  
   *Parent does:* Use the calculator to fill in months 7 to 12. Then compare with a shop that adds 10 pencils a month: after 12 months it has added 120. Ask which grew more, and why. Then ask: if every rabbit lived, what would stop the number?  
@@ -487,10 +487,10 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
   - Ask: Why might people forget about a flowering that comes every 48 years? (good: It is longer than most people remember, so the warning is lost.; Only the very old have seen one before.)
   - Note: The gaps are 48 and 47 years. The next flowering would be around the 2050s. Ask your child to work out how old they will be then from the year they were born. The exact timing is not certain, and some bamboo scientists are still working out how the plant keeps time.
 - **a3s3 (8 min)**  
-  *Parent does:* Ask the child what a family could do over 48 years to be ready. Talk about the elders who warned of famine in 1958, and about the 2006 plan to plant crops the rats leave alone.  
+  *Parent does:* Ask the child what a family could do over 48 years to be ready. Talk about the elders who warned of famine in 1958, and about the plans made before 2006, such as growing crops the rats are said to avoid.  
   *Parent says:* How could knowing about the bamboo's clock help a family in the hills?  
   *Child mode:* Think of three ways to get ready for the next flowering.
-  - Note: In 2006 the state was ready and had a plan. Ask your child what a long memory helps with, and who keeps long memories in a community.
+  - Note: Before 2006 the state had made a plan, though rats still damaged many crops. Ask your child what a long memory helps with, and who keeps long memories in a community.
   - Think: Who keeps the memory of rare events where you live: a grandparent, a book, a school, a temple, a shop?
 
 ## Projects
@@ -701,7 +701,7 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
 - Forest staff count tigers about every four years using cameras that take pictures when an animal walks by. Each tiger has her own stripes, so the pictures show which tigers were seen. The count of about 3,700 tigers in 2022 is an estimate from a sample, because nobody can line up every tiger.
 - Health workers watch whether each sick person passes an illness to fewer than one other person. If so, the illness fades. The same number decides whether the virus in the Fierce and Mild Test spreads.
 - In the Biligiri Rangana hills of Karnataka, lantana spread after yearly fires were stopped. The Soliga people and craft workers now cut the stems and sell the furniture and elephant sculptures they make. Ask what else could be made from a plant that is spreading where you live.
-- As a safeguard against the next mautam, ginger and turmeric are grown in Mizoram, because rats leave them alone. Ask what crops in your own place a pest does not eat.
+- As a safeguard against the next mautam, ginger and turmeric were encouraged in Mizoram, because rats are said to avoid them. Ask what crops in your own place a pest does not eat.
 - In Bengaluru, scientists released a small Mexican beetle in 1984 to eat the weed parthenium after testing the beetle on many crops. Ask where weeds spread near you and who clears them.
 
 ## Spotted around us

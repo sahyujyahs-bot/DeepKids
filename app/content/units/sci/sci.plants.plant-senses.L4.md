@@ -64,7 +64,7 @@
 ### Plants sense many things, and answer each one · *defined*
 **Definition:** A stimulus is a change that a living being can sense. A response is what the living being does about it.
 
-Plants sense, decide and act. Plant scientists list more than fifteen kinds of thing a plant senses. These include the direction of light, its colour, the length of the night, gravity, touch, wind, heat and cold, water, salt, minerals in the soil, chemicals in the air, and injury. A plant has no single sense organ like an eye. The sensors are molecules inside ordinary cells, spread over the whole body. The response is usually a change in how the plant grows, or a movement, or a new chemical made in the leaves.
+Plants sense, decide and act. Plant scientists list at least fifteen kinds of thing a plant senses. These include the direction of light, its colour, the length of the night, gravity, touch, wind, heat and cold, water, salt, minerals in the soil, chemicals in the air, and injury. A plant has no single sense organ like an eye. The sensors are molecules inside ordinary cells, spread over the whole body. The response is usually a change in how the plant grows, or a movement, or a new chemical made in the leaves.
 - e.g. Stimulus: light from one side. Response: the shoot bends that way.
 - e.g. Stimulus: a touch on a touch-me-not. Response: the leaves fold within a second or two.
 - e.g. Stimulus: a caterpillar's bite. Response: the leaves make bitter chemicals within minutes.
@@ -73,7 +73,7 @@ Plants sense, decide and act. Plant scientists list more than fifteen kinds of t
 ### Two ways to respond: by growing, and by quick movement · *defined*
 **Definition:** A tropism is a response in which a plant part grows towards or away from a stimulus. A nastic movement is a quick movement that goes the same way whatever side the stimulus comes from.
 
-Most plant responses are made by growing. A shoot bends to light because one side grows faster than the other. This takes hours, and the bend stays. A few responses are quick. A touch-me-not folds in one or two seconds. A Venus flytrap shuts in about a tenth of a second. These movements are made by water rushing out of some cells and into others, so that a joint goes limp or snaps over. They can be undone. The touch-me-not opens again in ten to twenty minutes.
+Most plant responses are made by growing. A shoot bends to light because one side grows faster than the other. This takes hours, and the bend stays. A few responses are quick. A touch-me-not folds in one or two seconds. A Venus flytrap shuts in about a tenth of a second. These movements are made by water rushing out of some cells and into others, so that a joint goes limp or snaps over. They can be undone. The touch-me-not opens again in a few minutes.
 - e.g. Growing responses: a shoot to light, a root downwards, a tendril round a stick.
 - e.g. Quick movements: touch-me-not leaves folding, tamarind leaves closing at dusk, a flytrap snapping.
 - e.g. The sensitive plant's names say what they do: thottavadi in Malayalam, thotta-sinungi in Tamil, lajjabati in Bengali, chhui-mui in Hindi.
@@ -144,11 +144,11 @@ Gravity is only one of the things a root attends to. A root grows towards damp s
 
 At the base of every leaflet and every leaf stalk of a touch-me-not is a small swelling, the pulvinus. Its cells are normally plump with water, and they hold the leaf out. A touch sets off a tiny electric signal. Charged particles of potassium and chloride rush out of the cells on one side of the joint, and water follows them out. Those cells go limp in about a second, and the leaf drops. The electric signal runs along the stalk at about two to three centimetres each second. That is why the leaflets close in a row, pair after pair.
 - e.g. Touch gently at the tip of one leaf and only a few leaflets close. Pinch harder, or shake the stalk, and the signal can travel to other leaves.
-- e.g. The leaves open again after ten to twenty minutes, as the cells pump the particles back in and water returns.
+- e.g. The leaves open again after a few minutes, as the cells pump the particles back in and water returns.
 ### A Venus flytrap counts touches · *defined*
 **Definition:** An action potential is a brief electric pulse that travels across cells. Animal nerves and some plant cells both produce them.
 
-The Venus flytrap grows in bogs in the United States and catches insects in leaves that shut like a book. Each half of the trap has three or four stiff hairs. One touch on a hair does nothing. A second touch within about half a minute snaps the trap shut. A raindrop touches once. A walking fly touches twice. In 1873 the English doctor John Burdon-Sanderson, at Darwin's request, laid wires on a trap and recorded an electric pulse at each touch. It was the first action potential found in a plant. In 2016 Rainer Hedrich's team in Germany showed that the trap goes on counting. After about five touches from the struggling insect, the trap starts making digestive juices.
+The Venus flytrap grows in bogs in the United States and catches insects in leaves that shut like a book. Each half of the trap has three or four stiff hairs. One touch on a hair does nothing. A second touch within about half a minute snaps the trap shut. A raindrop touches once. A walking fly touches twice. In 1873 the English doctor John Burdon-Sanderson, at Darwin's request, laid wires on a trap and recorded an electric pulse at each touch. It was the first electric pulse of this kind recorded from a plant. In 2016 Rainer Hedrich's team in Germany showed that the trap goes on counting. After about five touches from the struggling insect, the trap starts making digestive juices.
 - e.g. The trap closes in about a tenth of a second, among the fastest movements made by any plant.
 - e.g. In 2018 Ken Yokawa and colleagues tested ether and other drugs that put people to sleep for operations. These drugs stop the flytrap and the touch-me-not from responding. The plants respond again when the drug wears off.
 - **Rainer Hedrich and colleagues:** The plant counts and remembers for a short time. Each pulse leaves a little more calcium in the cells, and the response starts when enough has built up.
@@ -273,7 +273,7 @@ A moong shoot and a child stood at the same window in the same light. The shoot 
 - *big:* Bose built instruments because plants respond too slightly and too slowly for our eyes. What else might be happening around you that is too slow, too fast or too small for you to notice? (hint: Think of things that only show up in time-lapse or slow-motion films.)
 - *big:* People must eat plants to live. If plants sense injury, does that change how people should treat them? (hint: Think about the difference between using and wasting, and about how different traditions have answered.)
 - *big:* Experts dismissed Bose's results without repeating his experiments. How should a scientist respond to a result that seems impossible? (hint: List what it would cost to check, and what it would cost to be wrong either way.)
-- *deep:* A plant senses more than fifteen kinds of thing, and you sense many kinds too, but they are not the same list. Is there a world as it really is, apart from what any living being senses? (hint: Try to describe a ripe mango without using anything that a sense tells you.)
+- *deep:* A plant senses at least fifteen kinds of thing, and you sense many kinds too, but they are not the same list. Is there a world as it really is, apart from what any living being senses? (hint: Try to describe a ripe mango without using anything that a sense tells you.)
 
 ## Story: Do Not Wake the Tamarind
 *A made-up story set in a village near Sholavandan in Madurai district, Tamil Nadu, where betel vines are grown. The people are imagined. What is real: tamarind leaflets fold at dusk, and the Greek officer Androsthenes recorded this about 325 BCE. De Mairan's cupboard experiment was done in 1729. A touch-me-not folds when water leaves the cells of a joint, and an electric signal runs along the stalk. Ether stops the folding for a time. A gourd tendril coils round what it rubs against. In many Indian homes people are told not to pluck leaves or flowers after sunset. Nobody has a way to measure what a plant experiences.*
@@ -468,7 +468,7 @@ She stood up and did not take the curry leaves. On the way back she passed under
   *Parent says:* Which answer surprised you? What else do you think each plant senses?  
   *Child mode:* Put a star by the answer that surprised you most.
   - Note: A plant has no eyes or ears like ours. She has sensors for light, colour, gravity, touch and water spread through her body.
-  - Think: If each plant senses more than fifteen kinds of thing, how many do you think you sense in one day?
+  - Think: If each plant senses at least fifteen kinds of thing, how many do you think you sense in one day?
 
 ## Projects
 ### p1 · Lie down and get up: a potted plant lying sideways (50 min, 5 days)
@@ -542,7 +542,7 @@ She stood up and did not take the curry leaves. On the way back she passed under
 7. (order) Put these steps in order for a leaf that has been bitten by a caterpillar.  
    **Answer:** ['The bite tears cells, which spill glutamate', 'A wave of calcium spreads from the bite', 'Far leaves begin to make a hormone', 'Far leaves make bitter chemicals']. *Why:* The tear sets off the wave, the wave carries the news, and the leaves far away prepare their defences.
 8. (write) Name three things a plant senses, and say what the plant does about each one.  
-   **Answer:** A good answer gives three pairs such as: light, and the shoot bends to it. Touch, and a tendril coils. Gravity, and the root grows down. A bite, and the leaves make bitter chemicals.. *Why:* Plants sense more than fifteen kinds of thing, each with its own sensor.
+   **Answer:** A good answer gives three pairs such as: light, and the shoot bends to it. Touch, and a tendril coils. Gravity, and the root grows down. A bite, and the leaves make bitter chemicals.. *Why:* Plants sense at least fifteen kinds of thing, each with its own sensor.
 9. (draw) Draw a shoot bending to a window on its left. Mark the shady side and the side that grows faster.  
    **Answer:** A shoot leaning left, with an arrow of light from the left. The right side is marked as the shady side and as the side that grows faster.. *Why:* The side away from the light grows faster, and the shoot curves towards the light.
 10. (perspective) When a plant bends to the light, is she deciding?  
@@ -575,8 +575,8 @@ She stood up and did not take the curry leaves. On the way back she passed under
    **Answer:** A touch-me-not folds → Within seconds; A flytrap snaps → Within seconds; A shoot bends to a window → Within hours or days; A root turns down → Within hours or days. *Why:* Quick movements are made by water moving. Growing responses take hours.
 7. (count) A wound signal moves 1 mm a second along a 3 cm stalk. How many seconds to cross?  
    **Answer:** 30. *Why:* 3 centimetres is 30 millimetres. At 1 millimetre a second, that is 30 seconds.
-8. (fill) A touch-me-not folds in about a second or two and opens again in about ____ minutes.  
-   **Answer:** ['10 to 20', 'ten to twenty', '10-20']. *Why:* The cells pump the particles back in and water returns.
+8. (fill) A touch-me-not folds in about a second or two and opens again after a few ____.  
+   **Answer:** ['minutes', 'minute']. *Why:* The cells pump the particles back in and water returns.
 9. (order) Put these steps in order for a bending shoot.  
    **Answer:** ['Light falls from one side', 'The tip senses the light', 'Auxin gathers on the shady side', 'Cells on the shady side grow longer', 'The shoot curves to the light']. *Why:* The tip senses, a messenger travels down, and growth does the bending.
 10. (perspective) Do plants have something like nerves?  
@@ -644,7 +644,7 @@ She stood up and did not take the curry leaves. On the way back she passed under
    **Answer:** A shoot bending to a window over a day. *Why:* A bend takes hours, and the bend stays. Folding and snapping are made by water rushing in and out of cells.
 4. (mcq) Why can a touch-me-not open again but a bent shoot stays bent?  
    Options: Touch-me-not leaves are made of different stuff / Shoots cannot move at all / Folding is made by water moving, and bending is made by growth  
-   **Answer:** Folding is made by water moving, and bending is made by growth. *Why:* Water can flow back, so a fold can be undone in ten to twenty minutes. Cells that have grown longer stay longer.
+   **Answer:** Folding is made by water moving, and bending is made by growth. *Why:* Water can flow back, so a fold can be undone within a few minutes. Cells that have grown longer stay longer.
 5. (mcq) Red light looks as bright as blue. It shines on a moong shoot from the side. What does the shoot do?  
    Options: Bend towards the red light / Grow straight up / Bend away from the red light  
    **Answer:** Grow straight up. *Why:* Sensors for bending answer to blue light. Red does not make a shoot bend.

@@ -93,7 +93,7 @@ Count the cells in a human body, as Ron Sender, Shai Fuchs and Ron Milo did in 2
 ### A population: all of one species in one place · *defined*
 **Definition:** A population is all the living beings of one species who live in one place at one time.
 
-The second level gathers together everyone of one kind. A species is one kind of living being, though scientists have no single agreed rule for where one species ends. All the Asiatic lions of the Gir region in Gujarat are a population. They were counted as 674 in 2020 and 891 in 2025. A population has features that no single lion has. It has a number. It has a birth rate and a death rate. It has a mix of ages. It can grow or shrink while every lion simply lives a lion's life.
+The second level gathers together everyone of one kind. A species is one kind of living being, though scientists have no single agreed rule for where one species ends. All the Asiatic lions of India, in the Gir forest and the land around it in Gujarat, are a population. They were counted as 674 in 2020 and 891 in 2025. A population has features that no single lion has. It has a number. It has a birth rate and a death rate. It has a mix of ages. It can grow or shrink while every lion simply lives a lion's life.
 - e.g. The tulsi plants of one street, the house sparrows of one village, the mosquitoes of one pond.
 - e.g. The Nilgiri tahr live in several separate hill ranges of the Western Ghats, so they form several populations.
 - e.g. A zoologist who asks 'how does this lion hunt?' studies an organism. One who asks 'why are there 891?' studies a population.
@@ -122,7 +122,7 @@ The fourth level adds what is not alive. A fish cannot be understood without wat
 ### Ecosystems sit inside ecosystems, and none has a wall · *defined*
 **Definition:** An ecosystem is open. Water, air, energy and living beings cross its edges all the time.
 
-A tree hollow is inside a forest, the forest is inside a river valley, and the valley is inside the Western Ghats. Each is an ecosystem, and where one stops is decided by the person studying it. Tansley wrote that we separate ecosystems in our minds in order to study them. Nothing in nature seals them off. Every year, wind carries dust from the Sahara desert in Africa across the Atlantic Ocean. About 22,000 tonnes of phosphorus, a mineral that plants need, lands on the Amazon rainforest in that dust. That is about as much as the rain washes out of the forest each year. A desert feeds a forest an ocean away.
+A tree hollow is inside a forest, the forest is inside a river valley, and the valley is inside the Western Ghats. Each is an ecosystem, and where one stops is decided by the person studying it. Tansley wrote that we separate ecosystems in our minds in order to study them. Nothing in nature seals them off. Every year, wind carries dust from the Sahara desert in Africa across the Atlantic Ocean. About 22,000 tonnes of phosphorus, a mineral that plants need, lands on the Amazon rainforest in that dust. That is about as much as the rain and rivers wash out of the forest each year. A desert feeds a forest an ocean away.
 - e.g. Amur falcons breed in Siberia and northern China, rest in Nagaland by the lakh each October, and fly on over India and the Arabian Sea to southern Africa.
 - e.g. The monsoon lifts water from the Indian Ocean and drops it on a ragi field in Karnataka.
 - e.g. A river carries soil from Himalayan slopes to the mangroves of the Sundarbans.
@@ -175,7 +175,7 @@ The levels are a scientist's list. Many peoples have long treated a river, a mou
 ### People tried to build a second biosphere, and learned how hard it is · *defined*
 **Definition:** A closed ecosystem is one that is sealed so that no air, water or food goes in or out. Only light and heat cross its walls.
 
-In 1991 eight people, four women and four men, were sealed inside a huge glass building in the Arizona desert, named Biosphere 2. Biosphere 1 is the Earth. Inside were a small rainforest, a sea with a coral reef, a desert, a farm and about 3,800 species. The plan was to live for two years on what the building recycled. Within sixteen months the oxygen in the air had fallen from 21 parts in 100 to about 14, like the air on a high mountain. Microbes in the rich soil were using it up. Oxygen had to be pumped in. All the pollinating insects died. Ants and cockroaches multiplied.
+In 1991 eight people, four women and four men, were sealed inside a huge glass building in the Arizona desert, named Biosphere 2. Biosphere 1 is the Earth. Inside were a small rainforest, a sea with a coral reef, a desert, a farm and about 3,800 species. The plan was to live for two years on what the building recycled. Within sixteen months the oxygen in the air had fallen from 21 parts in 100 to about 14, like the air on a high mountain. Microbes in the rich soil were using it up, and the carbon dioxide they made was soaked up by the concrete walls. Oxygen had to be pumped in. Many of the pollinating insects died. Ants and cockroaches multiplied.
 - e.g. In 1960 an Englishman, David Latimer, planted a spiderwort in a large glass bottle. He is reported to have last watered the bottle in 1972 and then sealed it, and the plant has gone on growing.
 - e.g. The International Space Station recycles most of its water, but food is still sent up from Earth.
 - e.g. In 2017 and 2018, student volunteers in Beijing lived for 370 days in a sealed cabin called Lunar Palace 1, growing much of their own food.
@@ -210,7 +210,7 @@ The idea that a small thing sits inside a larger whole, and depends on it, is mu
 
 ## Mostly agreed
 - Many trees in a forest are joined underground by threads of fungus. *How we know:* Fungi called mycorrhizal fungi grow into or around the roots of most land plants and trade minerals for sugar. One fungus can link the roots of several trees. This has been shown by tracing labelled carbon and by reading DNA from soil. How much food passes between trees through these threads is still argued.
-- The largest known single organism is a fungus. *How we know:* In the Malheur National Forest in Oregon, in the United States, one honey fungus spreads through the soil of about 9 square kilometres. DNA tests in the early 2000s showed that samples from across the area belong to one fungus, thought to be at least 2,000 years old.
+- The largest known single organism is a fungus. *How we know:* In the Malheur National Forest in Oregon, in the United States, one honey fungus spreads through the soil of nearly 10 square kilometres. DNA tests in the early 2000s showed that samples from across the area belong to one fungus, thought to be at least 2,000 years old.
 - The Earth gains and loses a little matter every day. *How we know:* About 5,000 tonnes of dust from space fall to Earth each year, by a 2021 estimate from dust collected in Antarctic snow. About 90,000 tonnes of the lightest gas, hydrogen, leak away from the top of the air each year. Against the weight of the Earth these amounts are tiny, so the biosphere is very nearly closed for matter. It is wide open for energy: sunlight comes in and heat goes out.
 
 ## How we found out
@@ -587,7 +587,7 @@ Nila turned to a clean page and wrote her own name on the first line. Then she s
    **Answer:** False. *Why:* The slug is a crowd of cells with conflicts. Some strains push others into the dying stalk. Biologists disagree about how much it is one being.
 6. (mcq) In Biosphere 2, the oxygen fell from 21 parts in 100 to about 14 within sixteen months. What did this show?  
    Options: The real biosphere does things we do not yet fully understand / Oxygen cannot be kept in glass / The soil had no microbes  
-   **Answer:** The real biosphere does things we do not yet fully understand. *Why:* Microbes in the rich soil were using the oxygen. Nobody had predicted it. The surprise showed how much the real biosphere does.
+   **Answer:** The real biosphere does things we do not yet fully understand. *Why:* Microbes in the rich soil were using the oxygen, and the concrete walls soaked up the carbon dioxide they made. Nobody had predicted it. The surprise showed how much the real biosphere does.
 7. (fill) Earth gains and loses very little matter. Sunlight comes in and heat goes out. So the biosphere is open for ____.  
    **Answer:** ['energy']. *Why:* Matter stays nearly the same, so the biosphere is almost closed for matter. Energy flows through.
 8. (write) Why is the edge of a puddle after rain hard to draw as an ecosystem?  

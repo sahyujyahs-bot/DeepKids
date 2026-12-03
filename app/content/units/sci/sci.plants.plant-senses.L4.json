@@ -26,7 +26,7 @@
    "concept": "Plants sense many things, and answer each one",
    "status": "defined",
    "definition": "A stimulus is a change that a living being can sense. A response is what the living being does about it.",
-   "description": "Plants sense, decide and act. Plant scientists list more than fifteen kinds of thing a plant senses. These include the direction of light, its colour, the length of the night, gravity, touch, wind, heat and cold, water, salt, minerals in the soil, chemicals in the air, and injury. A plant has no single sense organ like an eye. The sensors are molecules inside ordinary cells, spread over the whole body. The response is usually a change in how the plant grows, or a movement, or a new chemical made in the leaves.",
+   "description": "Plants sense, decide and act. Plant scientists list at least fifteen kinds of thing a plant senses. These include the direction of light, its colour, the length of the night, gravity, touch, wind, heat and cold, water, salt, minerals in the soil, chemicals in the air, and injury. A plant has no single sense organ like an eye. The sensors are molecules inside ordinary cells, spread over the whole body. The response is usually a change in how the plant grows, or a movement, or a new chemical made in the leaves.",
    "examples": [
     "Stimulus: light from one side. Response: the shoot bends that way.",
     "Stimulus: a touch on a touch-me-not. Response: the leaves fold within a second or two.",
@@ -49,7 +49,7 @@
    "concept": "Two ways to respond: by growing, and by quick movement",
    "status": "defined",
    "definition": "A tropism is a response in which a plant part grows towards or away from a stimulus. A nastic movement is a quick movement that goes the same way whatever side the stimulus comes from.",
-   "description": "Most plant responses are made by growing. A shoot bends to light because one side grows faster than the other. This takes hours, and the bend stays. A few responses are quick. A touch-me-not folds in one or two seconds. A Venus flytrap shuts in about a tenth of a second. These movements are made by water rushing out of some cells and into others, so that a joint goes limp or snaps over. They can be undone. The touch-me-not opens again in ten to twenty minutes.",
+   "description": "Most plant responses are made by growing. A shoot bends to light because one side grows faster than the other. This takes hours, and the bend stays. A few responses are quick. A touch-me-not folds in one or two seconds. A Venus flytrap shuts in about a tenth of a second. These movements are made by water rushing out of some cells and into others, so that a joint goes limp or snaps over. They can be undone. The touch-me-not opens again in a few minutes.",
    "examples": [
     "Growing responses: a shoot to light, a root downwards, a tendril round a stick.",
     "Quick movements: touch-me-not leaves folding, tamarind leaves closing at dusk, a flytrap snapping.",
@@ -219,7 +219,7 @@
    "description": "At the base of every leaflet and every leaf stalk of a touch-me-not is a small swelling, the pulvinus. Its cells are normally plump with water, and they hold the leaf out. A touch sets off a tiny electric signal. Charged particles of potassium and chloride rush out of the cells on one side of the joint, and water follows them out. Those cells go limp in about a second, and the leaf drops. The electric signal runs along the stalk at about two to three centimetres each second. That is why the leaflets close in a row, pair after pair.",
    "examples": [
     "Touch gently at the tip of one leaf and only a few leaflets close. Pinch harder, or shake the stalk, and the signal can travel to other leaves.",
-    "The leaves open again after ten to twenty minutes, as the cells pump the particles back in and water returns."
+    "The leaves open again after a few minutes, as the cells pump the particles back in and water returns."
    ],
    "perspectives": [],
    "one_view": "The steps have been measured with fine electrodes and are agreed. Why the plant folds, and what the plant experiences, are separate questions.",
@@ -230,7 +230,7 @@
    "concept": "A Venus flytrap counts touches",
    "status": "defined",
    "definition": "An action potential is a brief electric pulse that travels across cells. Animal nerves and some plant cells both produce them.",
-   "description": "The Venus flytrap grows in bogs in the United States and catches insects in leaves that shut like a book. Each half of the trap has three or four stiff hairs. One touch on a hair does nothing. A second touch within about half a minute snaps the trap shut. A raindrop touches once. A walking fly touches twice. In 1873 the English doctor John Burdon-Sanderson, at Darwin's request, laid wires on a trap and recorded an electric pulse at each touch. It was the first action potential found in a plant. In 2016 Rainer Hedrich's team in Germany showed that the trap goes on counting. After about five touches from the struggling insect, the trap starts making digestive juices.",
+   "description": "The Venus flytrap grows in bogs in the United States and catches insects in leaves that shut like a book. Each half of the trap has three or four stiff hairs. One touch on a hair does nothing. A second touch within about half a minute snaps the trap shut. A raindrop touches once. A walking fly touches twice. In 1873 the English doctor John Burdon-Sanderson, at Darwin's request, laid wires on a trap and recorded an electric pulse at each touch. It was the first electric pulse of this kind recorded from a plant. In 2016 Rainer Hedrich's team in Germany showed that the trap goes on counting. After about five touches from the struggling insect, the trap starts making digestive juices.",
    "examples": [
     "The trap closes in about a tenth of a second, among the fastest movements made by any plant.",
     "In 2018 Ken Yokawa and colleagues tested ether and other drugs that put people to sleep for operations. These drugs stop the flytrap and the touch-me-not from responding. The plants respond again when the drug wears off."
@@ -494,7 +494,7 @@
    "hint": "List what it would cost to check, and what it would cost to be wrong either way."
   },
   {
-   "q": "A plant senses more than fifteen kinds of thing, and you sense many kinds too, but they are not the same list. Is there a world as it really is, apart from what any living being senses?",
+   "q": "A plant senses at least fifteen kinds of thing, and you sense many kinds too, but they are not the same list. Is there a world as it really is, apart from what any living being senses?",
    "kind": "deep",
    "hint": "Try to describe a ripe mango without using anything that a sense tells you."
   }
@@ -661,16 +661,12 @@
   "note": "Only the deep fields are written here. The hands-on parts are still to be written from these cards. The deep truth and roots refer to the main investigation by name, so that investigation must be written to match. Nothing here has been tried at home yet. The story is made up and its note says what is real.",
   "main_investigation": "The Colour Window Test: which colour of light does a moong shoot bend towards? Lead time: soak moong overnight and sprout on damp cotton in three small cups for 3 to 4 days in dim light, until the shoots are 3 to 5 cm tall and upright. Needs three cardboard boxes that close (shoe boxes or grocery cartons) and coloured transparent film sold as cellophane or gelatin paper at stationery shops, one red sheet and one blue sheet, about 10 rupees each. Cut a window the size of a matchbox in one side of each box at the height of the shoots. Tape two layers of red film over one window, two layers of blue film over the second, and leave the third open or covered with clear plastic. Put one cup in each box with the window facing the same bright daylight (a windowsill, no lamp needed). Close the lids. Guess, with a reason, what each cup will look like. Open after 24 hours and again after 48 hours. Draw the shoots from the side. Expected result: shoots behind the blue and the clear windows lean clearly to the window. Shoots behind the red window stand upright or lean only slightly. Use at least 8 shoots per cup, because single seedlings vary. Backup: if the red-window shoots also lean strongly, the red film is letting blue light through, so add a third layer or a different red film. If nothing has bent in 48 hours, the light is too dim, so move the boxes to a brighter sill. After the result, say what the test cannot tell us: it shows which colour guides bending, and nothing about what the plant experiences.",
   "verify": [
-   "More than fifteen kinds of thing sensed by plants (the usual figure in books by Chamovitz and Mancuso)",
-   "Touch-me-not: folds in one or two seconds, reopens in ten to twenty minutes, signal at about 2 to 3 cm per second. Regional names",
-   "Venus flytrap: three or four hairs per half, second touch within about half a minute, closing in about a tenth of a second. Burdon-Sanderson 1873 at Darwin's request. Hedrich's team 2016 and about five touches",
    "Yokawa and colleagues 2018 on ether and other anaesthetics",
    "Darwins 1880: canary grass, caps of blackened glass or foil, clear caps, covered bases, tips cut off",
    "Went 1928 (jelly blocks, oat seedlings; the Wuchsstoff name and the army-service detail). Boysen-Jensen and Paal, 1910 to 1919. Cholodny. Auxin first purified from human urine in the 1930s",
    "Doubts about the auxin account from the 1970s",
    "Phototropins found in the 1990s in Winslow Briggs's laboratory. About a dozen photoreceptors in thale cress, four or five light-sensing molecules in human eyes. Red and far-red control of lettuce seed sprouting",
    "Ballaré and colleagues 1990 in Argentina",
-   "Garner and Allard 1920. Night-break finding. Chailakhyan and florigen in the 1930s, the protein identified in 2007",
    "Old South Indian rice kinds flowering as nights lengthen. Growers lighting chrysanthemum fields. Kurinji flowering once in twelve years",
    "Androsthenes about 325 BCE and tamarind. De Mairan 1729. Rain tree's Tamil name. Harmer's team 2016 on sunflowers",
    "Knight 1806 and the water wheel. Roots on the International Space Station",
@@ -678,10 +674,9 @@
    "Dietrich and colleagues 2017. Darwin's 'root-brain' paragraph. Baluška and Mancuso",
    "Darwin on passionflower tendrils: a milligram or two, within half a minute, raindrops ignored. Fukano and Yamawo 2015",
    "Toyota and Gilroy 2018: about 1 mm per second, glutamate. Appel and Cocroft 2014. Tomato leaf defence",
-   "Bose: the reported three-year salary protest, instruments built by Kolkata craftsmen, Abala Bose, Bose Institute 1917",
-   "Crescograph: two levers, about 10,000 times, smoked glass, the magnetic version said to reach a crore times. The sum of one four-thousandth of a millimetre per second for 2 cm a day",
-   "Resonant recorder: vibrating pointer, about a tenth of a second delay in the touch-me-not, the telegraph plant, the spasm near 60 degrees Celsius, the 1913 book",
-   "1901: London demonstrations, the reported holding back of the Royal Society paper (sources describe opposition and a priority dispute with Waller). Bose's rejected theory of how water rises. Shepherd 2005",
+   "Bose: instruments built by Kolkata craftsmen; Abala Bose helping to found the Bose Institute (salary protest and Institute 1917 confirmed)",
+   "Spasm near 60 degrees Celsius; telegraph plant (0.1 s latency and the 1913 book confirmed)",
+   "Bose rejected theory of how water rises. Shepherd 2005 (Royal Society paper opposition and Waller dispute confirmed)",
    "Bose's closing words at the Royal Institution in May 1901, as paraphrased",
    "Nerve speeds up to about 100 metres per second, plant signals millimetres to centimetres per second, mostly in phloem. Brenner and others 2006. Alpi and 35 others 2007. Sponges and Paramecium",
    "Hadany's team: 2019 evening primrose within three minutes (the 2023 click rate is now stated as about 10 to 35 an hour)",
@@ -1572,7 +1567,7 @@
      "kid": "Put a star by the answer that surprised you most.",
      "adult": false,
      "parent": "A plant has no eyes or ears like ours. She has sensors for light, colour, gravity, touch and water spread through her body.",
-     "think": "If each plant senses more than fifteen kinds of thing, how many do you think you sense in one day?"
+     "think": "If each plant senses at least fifteen kinds of thing, how many do you think you sense in one day?"
     }
    ]
   }
@@ -1918,7 +1913,7 @@
      "t": "write",
      "p": "Name three things a plant senses, and say what the plant does about each one.",
      "a": "A good answer gives three pairs such as: light, and the shoot bends to it. Touch, and a tendril coils. Gravity, and the root grows down. A bite, and the leaves make bitter chemicals.",
-     "why": "Plants sense more than fifteen kinds of thing, each with its own sensor.",
+     "why": "Plants sense at least fifteen kinds of thing, each with its own sensor.",
      "outcome": 0
     },
     {
@@ -2096,11 +2091,10 @@
     },
     {
      "t": "fill",
-     "p": "A touch-me-not folds in about a second or two and opens again in about ____ minutes.",
+     "p": "A touch-me-not folds in about a second or two and opens again after a few ____.",
      "a": [
-      "10 to 20",
-      "ten to twenty",
-      "10-20"
+      "minutes",
+      "minute"
      ],
      "why": "The cells pump the particles back in and water returns.",
      "outcome": 1
@@ -2432,7 +2426,7 @@
     "Folding is made by water moving, and bending is made by growth"
    ],
    "a": 2,
-   "why": "Water can flow back, so a fold can be undone in ten to twenty minutes. Cells that have grown longer stay longer.",
+   "why": "Water can flow back, so a fold can be undone within a few minutes. Cells that have grown longer stay longer.",
    "outcome": 1
   },
   {

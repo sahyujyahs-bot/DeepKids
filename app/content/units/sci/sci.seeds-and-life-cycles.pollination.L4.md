@@ -45,7 +45,7 @@
 - **Fruit bat**: A bat who eats fruit and drinks nectar, and who visits flowers at night. *e.g.* Fruit bats visit kapok and wild banana flowers at night.
 - **Midge**: A very small biting fly. *e.g.* A midge about two millimetres long pollinates cocoa flowers.
 - **Hoverfly**: A fly who looks like a small bee and can hang still in the air. *e.g.* Hoverflies visit mango flowers.
-- **Fig wasp**: A wasp less than two millimetres long who pollinates a fig and lays eggs in it. *e.g.* Each kind of fig has its own kind of fig wasp.
+- **Fig wasp**: A wasp only about two millimetres long who pollinates a fig and lays eggs in it. *e.g.* Each kind of fig has its own kind of fig wasp.
 - **Fossil**: The remains or marks of a living being from long ago, kept in rock. *e.g.* A fossil bee is about a hundred million years old.
 - **Amber**: Hardened tree resin that can keep a trapped animal for millions of years. *e.g.* A beetle in amber holds the pollen of a cone plant.
 - **Hand pollination**: Pollination done by people, who move the pollen with a finger, a brush or a stick. *e.g.* Vanilla pods in India are pollinated by hand, one flower at a time.
@@ -147,7 +147,7 @@ Sunbirds and flowerpeckers are India's main flower birds. A sunbird's thin curve
 
 At dusk a second set of flowers opens. Night jasmine, parijat and tuberose are white, which shows in dim light, and their scent carries far. Hawkmoths hover in front of them and drink through a tongue longer than their body. Fruit bats visit bigger flowers that smell musty or sour and hold a lot of nectar. Kapok, mahua, wild banana and several mangrove trees are among them. In 1862 someone sent Charles Darwin an orchid from Madagascar with a nectar tube about 30 centimetres long. He predicted that a moth with a tongue that long must live there. Many people laughed. In 1903 such a moth was found.
 - e.g. Researchers at Madurai Kamaraj University watched kapok trees at night and found that short-nosed fruit bats and flying foxes were the main pollinators.
-- e.g. Alfred Russel Wallace backed Darwin's prediction in 1867 and said the moth would be a hawkmoth. The moth was first seen drinking from the orchid only in the 1990s.
+- e.g. Alfred Russel Wallace backed Darwin's prediction in 1867 and said the moth would be a hawkmoth. The moth was first seen drinking from the orchid in 1992, in a tent with captured moths, and first filmed doing it in the wild only in the early 2000s.
 ### Flies and beetles: mango flowers are visited mostly by flies, and chocolate needs a midge · *defined*
 **Definition:** Flies are the second most important group of pollinating insects after bees, and for some crops they are the main one.
 
@@ -157,7 +157,7 @@ Bees get the credit, but watch a mango tree in flower. The tiny flowers have ope
 ### The fig and the fig wasp: neither can have young without the other · *defined*
 **Definition:** An obligate mutualism is a partnership in which each species depends on the other to reproduce.
 
-A fig is not a simple fruit. It is a hollow ball lined on the inside with hundreds of tiny flowers. The only way in is a pinhole at the end. A female fig wasp, less than two millimetres long, pushes through the hole, often tearing off her wings. Inside she spreads pollen that she carried from the fig where she was born. She lays eggs in some of the flowers, and dies there. Her young grow inside those flowers. The males hatch first, mate, chew an exit tunnel and die without ever leaving. The females collect pollen and fly out to find another fig. Banyan, peepal and cluster fig each have their own kind of wasp. The partnership is thought to be about 75 million years old.
+A fig is not a simple fruit. It is a hollow ball lined on the inside with hundreds of tiny flowers. The only way in is a pinhole at the end. A female fig wasp, about two millimetres long, pushes through the hole, often tearing off her wings. Inside she spreads pollen that she carried from the fig where she was born. She lays eggs in some of the flowers, and dies there. Her young grow inside those flowers. The males hatch first, mate, chew an exit tunnel and die without ever leaving. The females collect pollen and fly out to find another fig. Banyan, peepal and cluster fig each have their own kind of wasp. The partnership is thought to be about 75 million years old.
 - e.g. In Namibia, DNA tests showed that fig wasps had carried pollen between trees up to 160 kilometres apart, though each wasp lives only a day or two.
 - e.g. At the Indian Institute of Science in Bengaluru, Renee Borges's group studied fig scent. They found that a fig gives off a particular scent on the days when the flowers inside are ready. The wasps follow that scent.
 - **Most biologists:** It is the clearest case of two species who need each other. The fig feeds the wasp's young, and the wasp is the fig's only pollinator.
@@ -173,7 +173,7 @@ The oldest clear fossils of flowering plants are about 130 million years old. So
 ### People pollinate by hand, and a boy of twelve showed the world how to do vanilla · *defined*
 **Definition:** Hand pollination is pollination done by people, who move the pollen with a finger, a brush or a stick.
 
-People have pollinated by hand for at least 2,500 years. Date palms have pollen trees and fruit trees. Growers in ancient Iraq climbed the fruit trees and tied in sprays of pollen flowers, as the Greek writer Theophrastus described about 300 BCE. Vanilla is an orchid from Mexico, where certain bees pollinate it. Planters took vines to other countries, and the vines flowered but never set pods. In 1841, on the island of Réunion, an enslaved boy of twelve named Edmond Albius found the way. With a thin stick he lifted the small flap that separates the anther from the stigma, and pressed the two together with his thumb. Every vanilla pod grown outside Mexico, including India's, is still pollinated by his method, one flower at a time.
+People have pollinated by hand for at least 2,500 years. Date palms have pollen trees and fruit trees. Growers in ancient Iraq climbed the fruit trees and tied in sprays of pollen flowers, as the Greek writer Theophrastus described about 300 BCE. Vanilla is an orchid from Mexico, where certain bees pollinate it. Planters took vines to other countries, and the vines flowered but never set pods. In 1841, on the island of Réunion, an enslaved boy of twelve named Edmond Albius found the way. With a thin stick he lifted the small flap that separates the anther from the stigma, and pressed the two together with his thumb. Almost every vanilla pod grown outside Mexico, including India's, is still pollinated by his method, one flower at a time.
 - e.g. Albius was freed in 1848 when slavery ended on the island, and died poor in 1880. For years, others tried to claim his discovery.
 - e.g. Much hand pollination of cotton for hybrid seed in India has been done by girls and women for low pay. Campaigners have worked for years to end children's part in it.
 - e.g. Custard apple and pumpkin growers often pollinate by hand in the early morning to get more fruit.
@@ -616,7 +616,7 @@ In the morning she said, 'Aunty, our coffee is not only on our farm.'
    **Answer:** A good answer predicts a sunbird or another bird. It says to watch the flower at different times and write down who comes and whether pollen sticks to them.. *Why:* Flower features give a first guess, and watching tests it.
 15. (mcq) Darwin predicted a moth with a tongue about 30 centimetres long for a Madagascar orchid. What does this show?  
    Options: A flower's shape can predict its visitor / Moths grow tongues within a year / Madagascar has no moths  
-   **Answer:** A flower's shape can predict its visitor. *Why:* The moth was found in 1903, and seen drinking from the orchid in the 1990s. The prediction was tested by a later discovery.
+   **Answer:** A flower's shape can predict its visitor. *Why:* The moth was found in 1903, and seen drinking from the orchid in 1992. The prediction was tested by a later discovery.
 
 ## Videos
 - **This Vibrating Bumblebee Unlocks a Flower's Hidden Treasure** (Deep Look, 4 min) id `SZrTndD1H10`: To see a bumblebee buzz a flower so that pollen shakes loose, the way some flowers need. *Check:* 
@@ -665,13 +665,13 @@ In the morning she said, 'Aunty, our coffee is not only on our farm.'
    **Answer:** A warning sign, but an indirect one. *Why:* The pattern fits a fall in pollinators, and other causes are possible. Direct counts are still needed.
 14. (mcq) Vanilla vines outside Mexico flowered but gave no pods until a boy found a way. What did he do?  
    Options: He sprayed the flowers with sugar water / He grew the vines beside bees / He pressed anther to stigma with his thumb  
-   **Answer:** He pressed anther to stigma with his thumb. *Why:* Edmond Albius did this in 1841. Every vanilla pod grown outside Mexico, including India's, is still pollinated by hand in this way.
+   **Answer:** He pressed anther to stigma with his thumb. *Why:* Edmond Albius did this in 1841. Almost every vanilla pod grown outside Mexico, including India's, is still pollinated by hand in this way.
 
 ## Applications
 - Look at tomato or brinjal flowers in a pot or a market garden. A yellow or purple flower with a cone in the middle holds its pollen locked until a buzzing bee shakes it. Indoor growers use a vibrating wand when no bee can come.
 - Coffee growers in Kodagu in Karnataka found more berries on branches that bees could reach than on branches bagged in fine net. Wild bees visiting the flowers during the two or three days of the coffee flowering raise the harvest.
 - Ask where the apples in a shop came from. Many Himachal orchards bring in hired boxes of honeybees for the few weeks when the trees flower.
-- Every vanilla pod grown in India is pollinated by hand, one flower at a time, using a thin stick, in the way Edmond Albius found. If you see a pod of vanilla in a shop, think of the hand that pollinated the flower.
+- Almost every vanilla pod grown in India is pollinated by hand, one flower at a time, using a thin stick, in the way Edmond Albius found. If you see a pod of vanilla in a shop, think of the hand that pollinated the flower.
 - Cotton seed for hybrid crops has often been pollinated by hand, flower by flower, by girls and women working for low pay. Look at a cotton shirt and think of the many hands behind it.
 - A bundle of hollow reeds or bamboo pieces hung in a dry spot gives solitary bees a place to nest. It costs almost nothing and does what no robot bee can do, which is to make more bees.
 - The Kurumba and Jenu Kuruba peoples of the Nilgiri hills have kept long customs with the rock bees. Ask a grown-up what customs about bees or honey your own family or town keeps.

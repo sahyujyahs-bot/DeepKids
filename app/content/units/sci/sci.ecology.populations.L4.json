@@ -57,7 +57,7 @@
    "definition": "A population grows by multiplying, because the young grow up and have young of their own.",
    "description": "If a shop adds 10 pencils to a shelf each month, it has 120 more after a year. Rabbits do not grow like that. The young become parents, so each step is bigger than the last. In 1202 CE the Italian mathematician Fibonacci set a puzzle. One pair of rabbits has a new pair every month, and each new pair starts breeding after a month. How many pairs after a year? His count runs 1, 2, 3, 5, 8, 13 and ends at 377. The same number pattern had been written down in India centuries earlier, by scholars counting the rhythms of poetry.",
    "examples": [
-    "Virahanka, in about the 7th century CE, described this pattern. So did Gopala and Hemachandra, in the 12th century CE. They were counting ways to arrange long and short syllables in verse.",
+    "Virahanka, at some time between about 600 and 800 CE, described this pattern. So did Gopala and Hemachandra, in the 12th century CE. They were counting ways to arrange long and short syllables in verse.",
     "Fibonacci's rabbits never die. Real rabbits do, which is why his puzzle is a sum and not a forecast."
    ],
    "perspectives": [],
@@ -106,7 +106,7 @@
    "concept": "From two dozen to hundreds of crores",
    "status": "defined",
    "definition": "The rabbits of Australia spread across a continent in about fifty years, one of the fastest spreads of any mammal on record.",
-   "description": "Within a few years of 1859, Austin's estate was shooting thousands of rabbits a year and not making a dent. The rabbits moved outwards at up to about 100 kilometres a year in the dry inland. By the early 1900s they had crossed the continent, a distance of about 4,000 kilometres. Nobody could count them. Estimates for the 1920s, which are rough, run up to about 1,000 crore. A mammal is an animal with hair who feeds their young on milk. No other mammal that people have introduced anywhere is known to have spread so far, so fast.",
+   "description": "Within a few years of 1859, Austin's estate was shooting thousands of rabbits a year and not making a dent. The rabbits moved outwards at up to about 100 kilometres a year in the dry inland. By the early 1900s they had crossed the continent, a distance of thousands of kilometres. Nobody could count them. Estimates for the 1920s, which are rough, run up to about 1,000 crore. A mammal is an animal with hair who feeds their young on milk. No other mammal that people have introduced anywhere is known to have spread so far, so fast.",
    "examples": [
     "India is about 3,200 kilometres from north to south. The rabbits covered more than that.",
     "In the 1880s the state of New South Wales was paying for crores of rabbit scalps a year, and the numbers kept rising."
@@ -352,7 +352,7 @@
    "description": "Populations rise and fall without any help from people. In Mizoram, a bamboo called mautak covers much of the hills. For about 47 years these plants make no seed. In about the 48th year, all the mautak across the hills flower together, drop a huge crop of large fruit and die. The Mizo name for this is mautam. Black rats feast on the fruit and breed without pause, and their number soars. When the fruit is gone, the rats turn to the rice fields. Then the rats starve, and their number crashes. This happened in about 1911, in 1959 and from 2006 to 2008.",
    "examples": [
     "In 1958 Mizo elders warned that famine was coming. Officials are reported to have dismissed this as superstition. The famine of 1959 was severe.",
-    "In 2006 the state was ready. Farmers were urged to plant ginger and turmeric, which rats leave alone, and people were paid for each rat tail brought in."
+    "The state government began preparing years before 2006. People were paid one rupee for each rat tail brought in, and farmers were encouraged to grow crops such as ginger and turmeric, which rats are said to avoid. Even so, rats still destroyed many crops."
    ],
    "perspectives": [
     {
@@ -517,7 +517,7 @@
   "title": "Whose Year Is It?",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set in a village in the hills of Mizoram in 2007. The people are imagined. What is real: the mautak bamboo flowers and dies across the hills about every 48 years, most recently from 2006 to 2008. Rats multiply on the fruit and then eat the rice. The flowering of 1959 brought a severe famine, and Mizo elders are reported to have warned officials beforehand. In 2006 farmers were encouraged to plant ginger and turmeric and were paid for rat tails. The idea that flowering together overfeeds the seed-eaters comes from the ecologist Daniel Janzen. 'Pi' is a Mizo word of respect for an older woman.",
+  "note": "A made-up story set in a village in the hills of Mizoram in 2007. The people are imagined. What is real: the mautak bamboo flowers and dies across the hills about every 48 years, most recently from 2006 to 2008. Rats multiply on the fruit and then eat the rice. The flowering of 1959 brought a severe famine, and Mizo elders are reported to have warned officials beforehand. Before and during the flowering the state government paid for rat tails and encouraged crops such as ginger and turmeric, which rats are said to avoid; even so, many crops were lost. The idea that flowering together overfeeds the seed-eaters comes from the ecologist Daniel Janzen. 'Pi' is a Mizo word of respect for an older woman.",
   "text": [
    "The fruit had been falling for a month. Every morning the path below the bamboo was covered with them again, green and heavy, each as big as a small pear. Zuali, who was nine, kicked one down the slope and watched it roll.",
    "'Do not waste a seed,' said Pi Hmingi, who was her grandmother and who was sorting ginger on the step. 'That bamboo has waited forty-eight years to drop it.'",
@@ -666,32 +666,26 @@
   "note": "Only the deep fields are written here. The hands-on parts are still to be written from these cards. The deep truth and roots refer to the main investigation by name, so that investigation must be written to match and should be run many times on a computer before the numbers below are trusted. Nothing here has been tried at home yet. The story is made up and its note says what is real.",
   "main_investigation": "The Fierce and Mild Test: which virus reaches more rabbits, the one who kills in one round or the one who kills in three? Needs one die, about 40 pale beans or buttons as healthy rabbits on a plate, and two colours of small paper markers (red for fierce, blue for mild). Start with 2 rabbits carrying a red marker and 2 carrying a blue marker. Each round, roll the die once for every sick rabbit. On 4, 5 or 6 a mosquito carries that rabbit's virus to one healthy rabbit, who gets a marker of the same colour. At the end of the round, every red rabbit who has been sick for one round is removed. A blue rabbit is removed after being sick for three rounds (track with tally dots on the marker). Record the number of red and blue sick rabbits each round for 8 rounds or until no healthy rabbits remain. Expected result: red dies out within about 2 to 4 rounds, blue spreads. With a half chance per roll, a red rabbit passes the virus on to half a rabbit on average and a blue rabbit to one and a half. Play three times, because dice can give a fluke. What the test leaves out, to be said after the result: in real rabbits the fierce virus spreads better per bite, the very mildest forms also lost, and the rabbits changed too. Backup: if red happens to last, play again and add up the three games.",
   "verify": [
-   "Spread at up to about 100 km a year, across about 4,000 km by the early 1900s. Estimate of up to about 1,000 crore in the 1920s",
    "Rabbit breeding figures: 30-day pregnancy, pregnant again within a day, litters of about five, breeding at about four months, 20 to 30 young in a good year",
    "Elephant pregnancy of about 22 months and one calf every four or five years. Olive ridley eggs per nest and the survival figure",
-   "Herodotus on hares and lionesses, about 430 BCE",
-   "Fibonacci 1202 CE and 377 pairs. Virahanka (about 7th century CE), Gopala and Hemachandra (12th century CE)",
    "MacArthur and Wilson 1967. Stearns's criticism",
    "About thirty hunters of rabbits in Spain. Colautti 2004 on enemy release",
    "One rabbit per two football fields stopping tree regrowth. Bilby and burrowing bettong declines",
    "Bruce Rose 1995 on Aboriginal views of rabbits",
    "Survival times: under two weeks for the fierce virus, three to four weeks for middle forms",
    "Anderson and May 1982. Theobald Smith 1904. Kerr, Read and colleagues 2017",
-   "Calicivirus escape in 1995 from an island off South Australia, kill rates above nine in ten in dry regions, illegal release in New Zealand in 1997, about 20 crore rabbits today",
+   "Illegal release in New Zealand in 1997 (year not shown in sources found); calicivirus escape 1995 and kill rates confirmed",
    "France 1952 release",
    "House crow trapped in East Africa. Blackbuck on ranches in Argentina and the United States",
    "Brian Cooke, Peter Singer and Emma Marris (2011) views as summarised. Bishnoi and about five hundred years",
-   "Lantana brought about 1807, and the 2020 study's four-tenths of tiger forests. Water hyacinth in Bengal in the 1890s. Parthenium with wheat in the 1950s",
+   "Lantana brought about 1807 (early 1800s). Water hyacinth in Bengal in the 1890s. Parthenium with wheat in the 1950s",
    "Nine mongooses from Kolkata to Jamaica in 1872. Chital in the Andamans. Giant African snail in Kolkata in 1847. Common myna in Australia",
    "Soliga people, the fire ban and lantana craft, including lantana elephants",
-   "Davis and 18 others 2011, and the reply signed by 141 scientists. Crops that came from the Americas after 1500 CE",
-   "Cane toads: about a hundred from Hawaii in 1935, more than 20 crore now. Parthenium beetle released in Bengaluru in 1984 and the later sunflower reports. Prickly pear moth in the 1920s and the area cleared",
-   "Mautam: the elders' warning of 1958, ginger and turmeric and rat-tail payments in 2006. Janzen 1976",
+   "Parthenium beetle released in Bengaluru in 1984 and the later sunflower reports. Prickly pear moth in the 1920s and the area cleared",
    "Story figures: rat litter size and breeding age, and the trap counts are imagined",
-   "Locusts: Simpson's back-leg finding, 4 crore locusts per square kilometre eating as much as 35,000 people, the 2019 to 2020 swarms, the Locust Warning Organisation since 1939",
+   "Locust Warning Organisation since 1939",
    "Vultures: the Pinjore breeding centre",
-   "May 1976. Rogers, Johnson and Munch 2022: 172 records and about a third. The worked example with 3.9",
-   "India's 2022 tiger count of about 3,700",
+   "May 1976. The worked example with 3.9",
    "Agreed cards: rabbits re-eating soft droppings, does absorbing unborn litters, mosquitoes carrying the virus on mouthparts",
    "Williamson's tens rule 1996. Kevin Esvelt's statements on gene drives",
    "Elton: the 1930 sentence on the balance of nature and the exact 1923 year of the bookshop visit (it was in Tromso, Norway)",
@@ -1446,7 +1440,7 @@
        ]
       }
      ],
-     "parent": "Each total is the two totals before it added together: 2 + 3 = 5, 3 + 5 = 8, 5 + 8 = 13. The next ones are 34, 55, 89, 144, 233 and 377 at month 12. Scholars in India wrote down this pattern centuries before Fibonacci. They found it in about the 7th century CE, while counting ways to make long and short beats in verse.",
+     "parent": "Each total is the two totals before it added together: 2 + 3 = 5, 3 + 5 = 8, 5 + 8 = 13. The next ones are 34, 55, 89, 144, 233 and 377 at month 12. Scholars in India wrote down this pattern centuries before Fibonacci. They found it between about 600 and 800 CE, while counting ways to make long and short beats in verse.",
      "check": {
       "t": "mcq",
       "q": "Month 5 has 13 pairs and month 6 has 21 pairs. What will month 7 have?",
@@ -1630,11 +1624,11 @@
     {
      "id": "a3s3",
      "mins": 8,
-     "do": "Ask the child what a family could do over 48 years to be ready. Talk about the elders who warned of famine in 1958, and about the 2006 plan to plant crops the rats leave alone.",
+     "do": "Ask the child what a family could do over 48 years to be ready. Talk about the elders who warned of famine in 1958, and about the plans made before 2006, such as growing crops the rats are said to avoid.",
      "say": "How could knowing about the bamboo's clock help a family in the hills?",
      "kid": "Think of three ways to get ready for the next flowering.",
      "adult": false,
-     "parent": "In 2006 the state was ready and had a plan. Ask your child what a long memory helps with, and who keeps long memories in a community.",
+     "parent": "Before 2006 the state had made a plan, though rats still damaged many crops. Ask your child what a long memory helps with, and who keeps long memories in a community.",
      "think": "Who keeps the memory of rare events where you live: a grandparent, a book, a school, a temple, a shop?"
     }
    ]
@@ -2608,7 +2602,7 @@
   "Forest staff count tigers about every four years using cameras that take pictures when an animal walks by. Each tiger has her own stripes, so the pictures show which tigers were seen. The count of about 3,700 tigers in 2022 is an estimate from a sample, because nobody can line up every tiger.",
   "Health workers watch whether each sick person passes an illness to fewer than one other person. If so, the illness fades. The same number decides whether the virus in the Fierce and Mild Test spreads.",
   "In the Biligiri Rangana hills of Karnataka, lantana spread after yearly fires were stopped. The Soliga people and craft workers now cut the stems and sell the furniture and elephant sculptures they make. Ask what else could be made from a plant that is spreading where you live.",
-  "As a safeguard against the next mautam, ginger and turmeric are grown in Mizoram, because rats leave them alone. Ask what crops in your own place a pest does not eat.",
+  "As a safeguard against the next mautam, ginger and turmeric were encouraged in Mizoram, because rats are said to avoid them. Ask what crops in your own place a pest does not eat.",
   "In Bengaluru, scientists released a small Mexican beetle in 1984 to eat the weed parthenium after testing the beetle on many crops. Ask where weeds spread near you and who clears them."
  ],
  "spotted": [

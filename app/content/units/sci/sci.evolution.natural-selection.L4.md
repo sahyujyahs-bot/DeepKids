@@ -197,7 +197,7 @@ Selection does not belong only to the past. In Gorongosa in Mozambique, a war fr
 Selection is powerful, and it has limits. It cannot make a feature because a species needs one. If no moth in the group happens to be dark, soot simply means fewer moths. It cannot look ahead. A feature that will be useful in a hundred years is not kept for that reason. It cannot start again from nothing. It can only alter the body that is already there. This is why bodies carry odd leftovers and awkward routes. And it can be too slow. When a place changes faster than a species breeds, the species may die out.
 - e.g. The nerve to a giraffe's voice box runs from the head down the long neck, loops under a vessel near the heart and goes back up. A straight path would be a few centimetres. The loop is left over from fish ancestors.
 - e.g. Whales have small hip bones deep inside their bodies, left from ancestors who walked.
-- e.g. A great Indian bustard lays about one egg a year. Selection cannot fit so slow a breeder to power lines that appeared in a few decades.
+- e.g. A great Indian bustard lays one egg at a time and raises only about one chick a year. Selection cannot fit so slow a breeder to power lines that appeared in a few decades.
 ### Engineers borrow selection to design things · *defined*
 **Definition:** An evolutionary algorithm is a way of designing. A computer makes many different designs, tests them, keeps the best and copies them with small random changes, again and again.
 
@@ -256,7 +256,7 @@ A dark wing is a fact about a moth. Whether that wing helps is a fact about the 
 - *deep:* A pale moth on a sooty tree is 'badly made', and the same moth on a clean tree is 'well made'. So is being well made a fact about the moth? (hint: Think about what you would need to know, besides the moth, before you could answer.)
 - *deep:* The mutation for dark wings happened in about 1819 in one moth, by chance. If it had never happened, what would the story of the peppered moth have been? (hint: Think about what selection had to work with, and what else moths might have had.)
 - *big:* Darwin and Wallace reached the same idea separately, after reading the same book and watching animals for years. Does an idea belong to the person who has it, or was it waiting to be found? (hint: Think of two children who work out the same trick on the same day without talking.)
-- *big:* Darwin waited twenty years to be sure. Wallace wrote his idea down in two days. Which is the better way to do science? (hint: List what each way risks, and what each way gains.)
+- *big:* Darwin waited twenty years to be sure. Wallace wrote his idea down in a few days. Which is the better way to do science? (hint: List what each way risks, and what each way gains.)
 - *deep:* Peahens' choices may have built the peacock's train. If so, who made the peacock beautiful, and for whose eyes? (hint: Ask whether a peahen and a person need to see the same thing in the train.)
 - *deep:* A worker bee dies defending a hive she will never have young in. Is the bee one living being, or is the hive the living being? (hint: Compare one bee in a hive with one cell in your skin.)
 - *big:* People killed elephants for tusks, and now more elephants are born without tusks. We changed a species without meaning to. Are we responsible for changes we did not plan? (hint: Think of other things people do every day that could be sorting who lives: nets, sprays, medicines, lights.)
