@@ -1,0 +1,40 @@
+# Handover: write batch 9 (5 substantial science units) with the v2 pipeline
+
+You are the coordinator for the DeepKids founder (a homeschool app for Indian children aged 6 to 10). She is not a programmer: keep replies short and plain. Push only to branch `claude/homeschooling-app-india-83y794`, no pull requests. Commit trailers as your session tells you. A stop hook asks to commit and push whenever there are changes: do so (work-in-progress commits are fine; first `git fetch origin claude/homeschooling-app-india-83y794 && git merge --no-edit FETCH_HEAD`).
+
+## First
+`git fetch origin claude/homeschooling-app-india-83y794 && git merge --no-edit FETCH_HEAD`. Read CLAUDE.md and this file. Do NOT re-read the old handover or big files. Batches 5 to 8 (39 units today, 100 ids in `app/content/new_units.json`) are done; their scripts are not saved, use the pattern below.
+
+## Task: batch 9 = the next 5 units, chosen for substance
+Suggested five (check each is registered in `app/content/curriculum/sci.json` and has no file in `app/content/units/sci/`; swap if not): `sci.evolution.human-origins.L4`, `sci.light.light-carries-messages.L4`, `sci.ecology.how-ecosystems-change.L4`, `sci.microorganisms.microbes-everywhere.L4`, `sci.space-time.time.L4`. Other substantial candidates: ecology.populations L4, ecology.levels-of-life L4, forces.fields L4, frontiers.gene-editing L4, genetics.reading-genomes L4, mind.brain-habits L4, sound.music L4, the-very-small.nucleus L4, weather.weather L4, many Class 5 chemistry/energy ones. Do NOT choose small social topics (About me, Festivals around me, Playing fair, Sun-Moon-stars L2 are registered but unwritten: the founder dropped them as not substantial). Give her one short paragraph (list, levels, plan, rough cost), then start. She already approved the pipeline and cost pattern; she wants the weekly allowance used fully and efficiently (her weekly limit resets Fri 00:29 her time, which is about 18:59 UTC; the container clock is UTC, her phone is IST = UTC+5:30).
+
+## Pipeline (founder-approved; models: Fable for deep parts, Sonnet for everything else, Haiku for videos, never Opus; set `model` on every helper)
+Prompts are in `app/content/writer/pipeline/v2/` (FABLE_DEEP_V2.txt, SONNET_ROUTINE_V2.txt, REVIEW_V2.txt, HAIKU_VIDEOS_V2.txt, E3_mistakes.md). Pattern per batch:
+1. Packets: `app/content/writer/pipeline/batch/batch9{A,B}_packet.md` (id, level, covers from sci.json, existing units on the topic, deep truths nearby from `python3 app/build/deep_truths.py`). Copy the approach of `v2/make_packets_example.py`. Write `batch9_board.json` as `{}` if no board points.
+2. Fable deep parts: 1 or 2 helpers (use `model: "fable"`), prompt = "Read .../v2/FABLE_DEEP_V2.txt and follow it exactly with PACKET_PATH = ..." plus the care points below.
+3. As each Fable helper finishes, start its Sonnet routine helper (SONNET_ROUTINE_V2.txt), then a Sonnet reviewer (REVIEW_V2.txt), then a Haiku video helper, then ONE thorough Sonnet fact-check pass per group. Run stages for a unit group one after another (the patch tool restores a file on failure, so two helpers must never edit the same unit at once).
+4. Add the ids to `app/content/new_units.json`, build `app/content/video_veto_list12.md` from the Haiku tables (table format as video_veto_list11.md), then build: `python3 app/build/combined/build.py && python3 app/build/build_app.py && python3 web/build_web.py`, then `git checkout web/public/config.js; rm -f app/content/media/*.dl`. Commit and push.
+
+## Lessons (put them in every helper prompt)
+- DEPTH FIRST (founder, 3 Dec): do NOT limit facts to easy ones. Include hard, surprising and contested facts, real debates, rival theories with their strongest arguments, open problems, how the evidence was gathered, credit disputes, and the toughest questions a sharp 9 to 10 year old could ask. Never invent: write 'about', 'reported' or 'by the usual account' where unsure, and list every fact from memory in `playtest.verify` so the fact check can search it. Reviewers must KEEP the depth (make it clearer, not shorter).
+- `sources` is a dict {"founder": [...], "science": [...]}. `ask_kids` must be a LIST, not a string (a string shows as single letters in the app). Never run spread_answers.py: spread answer positions by hand (no two mcq answers in a row in the same position). `unit_peek.py` and `apply_patch2.py` need the symlink `ln -s /home/user/deepkids /home/user/DeepKids` (exists in this container; recreate if missing).
+- No paths, verse numbers or exact quotations of scripture are required: name texts generally and paraphrase.
+- Use "heat" where heat is meant, not "warmth". No mains electricity. Emergency number 112 first; Childline 1098 only as 'in many places a free helpline for children'. Never assume a family shape. Living beings and the molecules and cells that do life's work (DNA, RNA, viruses, enzymes) are never "it". 'Everything is conscious'-type claims are framed as one tradition's view. 'time', 'space', 'life', 'matter' need a one-sentence note that science has no final definition.
+- Experiments are written on paper only (never tried): hedge ('should', 'usually'), give expected patterns not made-up measured numbers, every hands-on step works in a city flat in any season, day-by-day schedules with missed-day rules, no flame, hot water by a grown-up and never boiling, nothing tasted. Reviewers READ EVERY STEP of every experiment, activity, game, project, challenge, buy and plan, and check all maths by hand (they found real mistakes in every batch: games that could not end, quantities that did not match, tests that could not work, wrong answer keys).
+- Fact checkers: use the Parallel_Search web_search tool first (it hits a rate limit: then WebSearch), at least two differently-worded queries per item (three for textbook facts) before calling it unverified, fix through patch files (one 'set' op per field; never re-apply an old patch: index-based sets on lists overwrite changed entries), update playtest.verify to keep only still-unverified items.
+- Videos: Haiku cannot watch videos; every video goes in the veto list for the founder. 2 to 12 minutes; reject scare, clickbait, wrong physics or biology, unsafe home experiments.
+- If a push is rejected, fetch and merge; for conflicts in app/build/data.json, app/index.html or app/units/*.json (build outputs) take theirs (`git checkout --theirs`) and rebuild.
+- The build FAILS (KeyError 'plan') while any unit file in `app/content/units/sci` has only deep parts. Before a build, move deep-only unit files aside (they have 'explanations' but no 'plan'), build, move them back.
+- If the container restarts, helpers die: check which units have `plan` (routine done), validate, and re-launch only what is missing. Push often.
+- Do not rewrite published git history.
+
+## Open items for the founder (remind her every report)
+1. Review video veto lists 5 to 11 (and 12 for this batch); weak picks are flagged in each.
+2. Facts that stay unverified are listed in each unit's `playtest.verify` (hedged in the text; no quiz answer rests on them). The main experiments have never been tried at home; the iron-pan and tea test (diseases unit) must be tried once.
+3. Decision pending: the dropped 'Our school, a happy place' draft sits in `app/content/writer/pipeline/batch/dropped/` (delete or keep); the four registered-but-unwritten units (About me, Festivals around me, Playing fair, Sun-Moon-stars L2) stay in the plan unless she says otherwise.
+4. The Class 1 community song title is 'Look Left, Look Right, Look Left' (founder's choice; NCERT teaches right-left-right; the units themselves teach 'look both ways').
+5. No Indian person with albinism could be verified for the albinism unit.
+6. GitHub marks many older commits 'Unverified' (earlier chats); re-signing would rewrite published history: only if she asks.
+
+## Cost (measured, batch 8, 10 units)
+About 5.6M subagent tokens: Fable 0.76M, Sonnet writers 1.6M, reviewers 1.3M, fact checks 1.4M, Haiku 0.5M. So 5 units is about 2.8M. Report the cost to her at the end in plain words.
