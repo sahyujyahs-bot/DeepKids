@@ -1,0 +1,295 @@
+{
+ "unit": "sci.health.medicines-and-poisons.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.8.b",
+   "value": "Answer C. Some seeds are poisonous. Tell a grown-up at once and call 112, and a grown-up can take a seed along to the hospital."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.10.b",
+   "value": "Answer C. Call 112, keep the person still, and get to a hospital. Home cures do not stop venom. Only antivenom, given in a hospital, does."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.5",
+   "value": "I can name poisons kept in many homes, and poisonous plants and animals of India. I can say the rule for each: look, do not touch or taste."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.6",
+   "value": "I can say what to do if someone swallows something harmful or is bitten by a snake. I call 112, and get to a doctor or the nearest hospital."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Your body needs salt. Nerves and muscles cannot work without it. Yet a very large amount of salt eaten at once can kill a person. Water is needed even more. Yet people who drank many litres within an hour or two, in contests, have died, because the water thinned the salt in their blood too far. This is very rare. On the other side, a pear seed holds a trace of a substance that gives off cyanide, a strong poison. One seed swallowed by accident does no harm, because the amount is so tiny. That is no reason to chew seeds. So harm depends on the amount. Toxicologists sum this up in five words: the dose makes the poison."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "A grown-up can show you the back of a strip of antibiotic tablets in India, and you need not touch it. Since 2016 many carry a red line, which means: only with a doctor's prescription."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "A grown-up can read a medicine strip with you, and you need not touch it. It shows the name of the medicine, the strength of each tablet, and the expiry date after which it should not be used. A red line means it is sold only with a doctor's prescription."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "By some estimates, about 50,000 people in India die of snakebite in a year. Most of them live in villages far from a hospital. With quick hospital care, most bitten people recover, which is why the steps below matter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "If you think someone has swallowed a medicine by mistake, a cleaning liquid, kerosene, a plant or anything unknown, do three things. Tell a grown-up straight away, even if you are afraid of being scolded. Call 112, the one number for any emergency in India. Get the person to a doctor or the nearest hospital, and take the bottle, strip or plant along, so that the doctor knows what was swallowed. Do not try to make the person vomit, and do not give anything to eat or drink, unless a doctor tells you to. For a snakebite the steps are: keep the person still, get to a hospital, and call 112. Speed and calm matter most."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "People are not the only animals who know about doses. In 1987, in Tanzania, the scientist Michael Huffman and the tracker and healer Mohamedi Seifu Kalunde watched a sick chimpanzee. She chewed the bitter inside of a shrub that chimpanzees normally avoid, and by the next day she had recovered. People of the region use the same plant for stomach troubles. In India, the caterpillar of the plain tiger butterfly feeds on erukku, the milkweed whose sap is poisonous. The caterpillar stores the poison, and the grown butterfly keeps that poison. A bird who eats one is sick and learns to leave the orange wings alone. The slow loris of North-east India is one of the very few venomous mammals."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.why",
+   "value": "Resistant bacteria survive the antibiotic. Over years, whole kinds of bacteria resist the medicine, and it stops working."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.who",
+   "value": "Parents and carers who hesitate"
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.perspectives.1.who",
+   "value": "Public-health agencies such as the World Health Organization"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.ask.0.good.0",
+   "value": "No. A doctor decides, with a grown-up who cares for you."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.ask.0.good.1",
+   "value": "Who takes what is a doctor's choice."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.parent",
+   "value": "Good answers: a grown-up who cares for you gives it, and a doctor decides the dose. Tell a grown-up if the date has passed. A medicine is picked for one person's body and the illness that person has."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "People thought medicines and poisons were two different kinds of substance. They also thought that taking extra medicine works faster. Both ideas fitted everyday experience. Familiar remedies seemed harmless, and familiar poisons always seemed to harm."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.why",
+   "value": "The body clears a medicine slowly, so a dose can still be at work after a while. A second dose on top may push the amount into the harmful zone. Medicines often need time to act, and extra is not faster."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "A household poison is a useful product that can harm a body. It harms if swallowed, breathed in, or splashed on skin or eyes. Examples are a cleaning liquid, kerosene, an insect killer and a medicine."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "The text teaches that even a strong poison can become an excellent medicine when given in the proper way. A medicine wrongly used acts as a poison."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.explanation",
+   "value": "He used mercury and other strong substances, and he defended this. He wrote that all things are poison, and that the dose alone decides whether a thing is a poison. Toxicology books usually begin with him."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "A spoon of salt in a tumbler of water is very salty. The same spoon in a bucket is hardly noticed. In the same way, a dose that suits an adult is far too much for a small child. A child has less body for the dose to spread through. But a child is not simply a small adult. A young child's liver and kidneys handle some medicines more slowly and some faster. So a child's dose is worked out by a doctor from the child's weight and age, and never by guessing. Species differ too. Chocolate is a treat for people and a poison for dogs. One pain medicine that is safe for people kills cats."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "Diclofenac is a pain medicine that is safe for cattle and people at the right dose. It killed crores of India's vultures, who fed on the bodies of treated cattle."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "Arsenic is a famous poison. In the 1970s Zhang Tingdong in Harbin, China, studied a compound of arsenic after reports of its use in a local remedy. It is now a standard treatment for one kind of blood cancer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "The pink periwinkle grows by roadsides all over India. It is called nithyakalyani in Tamil and sadabahar in Hindi. In the 1950s and 1960s a medicine made from this plant greatly raised the number of children who survive a kind of blood cancer. Never eat the plant: the leaves are poisonous."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "How does anyone know the safe range of a new medicine? It is tested in steps. First come cells grown in dishes, then animals such as mice and rats, then a few healthy adult volunteers, then patients. The need for this was learnt painfully. In the late 1950s a medicine called thalidomide was sold in many countries to pregnant women for sickness. It had seemed harmless in rats. Thousands of babies were born with short or missing limbs. In the United States, the reviewer Frances Oldham Kelsey had refused to approve it, because she judged the safety evidence too thin. After that, most countries demanded more testing, including on pregnant animals of more than one species."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.explanation",
+   "value": "A whole living body can show harms that cells in a dish cannot, such as damage to an unborn baby. Until better methods are proven, animal tests protect people. The thalidomide babies show the cost of testing too little."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.2.explanation",
+   "value": "They proposed three aims: replace animals where possible, use fewer animals, and make tests cause less pain. Animals also often fail to predict what happens in people, as thalidomide in rats showed. So better methods would help both."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.one_view",
+   "value": "It is agreed that antibiotics do not act on viruses, and that overuse breeds resistance. People argue about who is most to blame. Some point to careless prescribing, some to sales without a prescription, and some to heavy antibiotic use in farm animals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "The Indian biochemist Yellapragada Subbarow led an American laboratory. There, in the 1940s, one of the first antibiotics that acts against many kinds of bacteria was found."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "India officially recognises modern medicine. It also recognises Ayurveda, Siddha, Unani, Sowa-Rigpa, yoga and naturopathy, and homeopathy. These systems differ in their ideas of the body and in how far their remedies have been tested."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "Oral rehydration solution is a measured mix of salt and sugar in clean water. Dilip Mahalanabis proved it in the field among refugees near Kolkata in 1971. It has saved crores of children with diarrhoea. An earlier report of a similar mixture, by Hemendra Nath Chatterjee of Kolkata in 1953, was largely overlooked."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "The only cure for a venomous bite is antivenom. It is made by giving a horse small, rising doses of venom, which harm the horse little. The defensive substances that the horse's blood makes are then collected. The French doctor Albert Calmette developed the method in the 1890s."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.3",
+   "value": "In Maharashtra in the 1980s, the village doctor Himmatrao Bawaskar worked out a treatment for the sting of the Indian red scorpion. It sharply cut the number of deaths."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.0",
+   "value": "In 2024 scientists reported a wild orangutan in Indonesia, named Rakus. He chewed the leaves of a healing vine and pressed the paste on a wound on his face. The wound closed within days."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "The rule 'the dose makes the poison' suggests that below some dose there is no harm at all. For many substances this seems true, because the body's repair work keeps up. But some substances can damage DNA, the instructions inside cells. For these, many regulators assume that even the smallest dose carries a very small risk. They assume the risk rises in a straight line with the dose. Other scientists think that small doses of some harmful things switch on the body's defences and leave the body stronger. They call this hormesis. Behind the argument lies a harder question. The words 'poison' and 'safe' have no sharp scientific definition. They are judgements about how much risk is acceptable, and people judge differently."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 1989 David Bailey and colleagues in Canada were using grapefruit juice only to hide the taste of alcohol in a test. They found that the juice raised the blood level of a blood-pressure medicine several times over. A substance in the fruit blocks one of the body's medicine-clearing tools. Leaflets for such medicines now carry a warning."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Before the thalidomide disaster, many doctors assumed that the womb shielded the baby from most medicines. In 1961 Widukind Lenz in Germany and William McBride in Australia linked thalidomide to harmed babies. That ended the belief. Medicines are now labelled for safety in pregnancy."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Regulators answer that no present method can stand in for a whole living body, especially to show harm to unborn babies. They say that dropping animal tests today would put patients at risk."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "The benefit is small and uneven. It has not been shown to be safe for children. Hormesis is also sometimes used, wrongly, to defend homeopathy and to argue against limits on pollution. Homeopathy uses dilutions with no measurable dose at all."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The count of sprouted seeds in the four bowls. It was about the same with no salt and with a pinch. It was lower, with shorter roots, with half a spoon, and usually zero with two spoons."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "The gods and the asuras churned the ocean of milk to win the nectar of deathless life. The first thing to rise was a terrible poison. The poison and the nectar came out of the same ocean, by the same churning."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "At very small doses the effects are too weak to measure directly, so the answer rests on assumptions. Regulators and toxicologists choose different assumptions. For a few substances, such as lead, no safe level has been found."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.a",
+   "value": "Any real open question. Examples: does every harmful substance have a safe dose, which traditional remedies work, can animal tests be replaced. A good answer says what would be compared and how, for example in a fair trial."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "Oral rehydration solution is a measured mix of salt and sugar in clean water. Doctors recommend it for diarrhoea. The packets are made in factories so that the amounts are exact. This shows why measured amounts matter."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.kid",
+   "value": "Draw the cup and the bucket. Why might the same amount be too much for a small body?"
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Your child finds a problem. A grown-up answers the pretend phone. Pretend that a young child has swallowed something harmful from under the sink. The child says: 'I need help, a child has swallowed something.' Practise saying where they are, what happened, and who is hurt. Do not call the real number. Use a toy phone."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.kid",
+   "value": "Colour each product green if safe, red if it must move."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.p",
+   "value": "Draw a safe shelf: a high cupboard, medicines and cleaners in labelled containers, and a warning picture on the door."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.p",
+   "value": "Name a plant or animal to look at, never touch or taste. What would you do if one were near a child?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "Sprouted seeds out of 10: no salt 9, a pinch 9, half a spoon 5, two spoons 0. Where does harm begin?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.p",
+   "value": "Why is a medicine prescribed for one person never shared with another, even with the same symptoms?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.p",
+   "value": "A fair test gives a medicine to some people and a dummy to others, by chance. Why chance, and why a dummy?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "A pretend tablet holds 250 milligrams. A gram is 1,000 milligrams. What is 250 milligrams as a decimal of a gram?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "Salt and water harm only in large amounts. Does any substance harm at every amount? What do toxicologists argue about?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.p",
+   "value": "Describe, on paper only, a fair test of whether a herbal remedy eases coughs. What is compared, and what stays the same?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "Draw a graph of a medicine's amount in the blood after one dose, rising then falling slowly. No numbers needed."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.p",
+   "value": "A made-up medicine has a half-life of 4 hours. A body starts with 80 units. How many are left after 12 hours?"
+  }
+ ]
+}
