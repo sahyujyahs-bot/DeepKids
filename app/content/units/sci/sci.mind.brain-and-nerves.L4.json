@@ -3,7 +3,7 @@
  "title": "Brain and nerves: how messages travel through your body, how long they take, and what a reflex is",
  "level": 4,
  "summary": {
-  "text": "A friend lets go of a ruler, and you see it and close your fingers at once. Yet the ruler has already dropped about as far as your hand is long. Where did that time go? In this lesson you measure your own reaction time with a falling ruler, by sight, by touch and by sound. You follow a message along a nerve cell, across the gaps between cells, up to the brain and back to a muscle. You also learn why a reflex is quicker than a decision, and what science still cannot say about the mind.",
+  "text": "A friend lets go of a ruler, and you see it and close your fingers at once. Yet the ruler has already dropped about as far as your hand is long, so where did that time go? In this lesson you measure your own reaction time with a falling ruler, by sight, by touch and by sound. You follow a message along a nerve cell, across the gaps between cells, up to the brain and back to a muscle. You also learn why a reflex is quicker than a decision, and what science still cannot say about the mind.",
   "art": "A ruler falling between an open finger and thumb, with a faint line running from the eye to the brain and down the arm to the hand."
  },
  "intro": {
@@ -34,7 +34,8 @@
    ],
    "one_view": "The shape of neurons has been seen under microscopes since the late 1800s and is agreed. Whether neurons are truly separate cells was once fiercely argued, and that argument is told in a later card.",
    "art": "One neuron drawn large: a small body with branching dendrites, a long axon running across the page, and small end-branches, beside a cut cable showing many fibres.",
-   "context": "This card describes the cell that carries messages, and says what a nerve is."
+   "context": "This card describes the cell that carries messages, and says what a nerve is.",
+   "perspectives": []
   },
   {
    "concept": "The message is a small electrical pulse made by charged particles crossing the cell's skin",
@@ -71,7 +72,8 @@
    ],
    "one_view": "Nerve speeds have been measured many times in many animals since Helmholtz, and the figures are agreed.",
    "art": "Two fibres side by side as race tracks: a thick one with bead-like wrapping where a pulse leaps from gap to gap, and a thin bare one where a pulse crawls.",
-   "context": "This card gives the speed of nerve messages with real numbers, and explains the two pains of a stubbed toe."
+   "context": "This card gives the speed of nerve messages with real numbers, and explains the two pains of a stubbed toe.",
+   "perspectives": []
   },
   {
    "concept": "Between one nerve cell and the next is a tiny gap, crossed by a chemical",
@@ -112,7 +114,8 @@
    ],
    "one_view": "The division into sensory, linking and motor neurons is plain anatomy and is agreed.",
    "art": "A body outline with the brain and spinal cord in one colour and branching nerves in another, with inward arrows from a fingertip and outward arrows to an arm muscle.",
-   "context": "This card lays out the parts of the nervous system and the direction messages travel."
+   "context": "This card lays out the parts of the nervous system and the direction messages travel.",
+   "perspectives": []
   },
   {
    "concept": "A reflex is a fast answer that does not wait for the brain to decide",
@@ -149,7 +152,8 @@
    ],
    "one_view": "That the brain adjusts reflexes and that bodies learn new ones has been shown in many animals, including us, and is agreed.",
    "art": "A child carefully setting down a steaming tumbler beside a crawling baby, with a small 'hold' arrow drawn from the brain down to the spinal cord.",
-   "context": "This card shows that reflexes are not fixed: the brain can hold them back, and practice makes new ones."
+   "context": "This card shows that reflexes are not fixed: the brain can hold them back, and practice makes new ones.",
+   "perspectives": []
   },
   {
    "concept": "Reaction time is the wait between a signal and your answer to it",
@@ -163,7 +167,8 @@
    ],
    "one_view": "Reaction time is defined by how it is measured, and the fall times of a ruler follow from the measured pull of gravity.",
    "art": "A ruler marked in centimetres with a second scale beside it in seconds: 5 cm beside 0.10 s, 20 cm beside 0.20 s, 30 cm beside 0.25 s.",
-   "context": "This card defines reaction time and gives the table that turns the ruler's fall into seconds."
+   "context": "This card defines reaction time and gives the table that turns the ruler's fall into seconds.",
+   "perspectives": []
   },
   {
    "concept": "The kind of signal, what you expect, tiredness and practice all change reaction time",
@@ -177,7 +182,8 @@
    ],
    "one_view": "These effects have been measured in many thousands of people since the 1800s and are agreed.",
    "art": "Three small scenes with stopwatches: catching by sight, catching by a tap on the shoulder, and choosing between four coloured buttons, each with a different time.",
-   "context": "This card shows what makes reaction time longer or shorter, and warns against using it to judge people."
+   "context": "This card shows what makes reaction time longer or shorter, and warns against using it to judge people.",
+   "perspectives": []
   },
   {
    "concept": "In sport and on the road, reacting is too slow, so the brain predicts",
@@ -214,7 +220,8 @@
    ],
    "one_view": "The count of 86 billion has been repeated and is now the accepted figure. What each helper cell contributes to thinking is still being worked out.",
    "art": "A side view of the brain with the cerebrum, cerebellum and brainstem in three colours, and beside it a drop of liquid with many dots being counted on a grid.",
-   "context": "This card gives the size, parts and cell count of the human brain, and credits the scientist who counted."
+   "context": "This card gives the size, parts and cell count of the human brain, and credits the scientist who counted.",
+   "perspectives": []
   },
   {
    "concept": "Different parts of the brain do different work, and no part works alone",
@@ -251,7 +258,8 @@
    ],
    "one_view": "That brains change with experience is supported by many studies in people and other animals. Whether adult human brains also grow brand-new neurons is still argued.",
    "art": "Two brain outlines, before and after years of practice, with one small region drawn a little larger in the second and thicker lines joining cells.",
-   "context": "This card shows that practice and experience physically change the brain."
+   "context": "This card shows that practice and experience physically change the brain.",
+   "perspectives": []
   },
   {
    "concept": "A bigger brain is not a cleverer brain, and brains cannot be ranked",
@@ -288,7 +296,8 @@
    ],
    "one_view": "The anatomy of these nervous systems is well described. What experience is like for an octopus or a jellyfish is not known to anyone.",
    "art": "An octopus with small dots clustered along each arm, a jellyfish with a fine net through the bell, and a bee with a head brain and a chain of small centres.",
-   "context": "This card shows that brains and nerves are arranged in many ways across the animals."
+   "context": "This card shows that brains and nerves are arranged in many ways across the animals.",
+   "perspectives": []
   },
   {
    "concept": "Messages without nerves: plants, slime moulds and single cells also sense and respond",
@@ -628,7 +637,7 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Ruler Drop Test is safe, needs only a 30 centimetre ruler and two people, and works in any home in any season. It is written on paper and has not been tried here, so expected results are given as usual ranges. The fall times come from the standard formula for a falling object. No person or group is ranked by reaction time or brain size anywhere in the lesson. The left-brain and right-brain idea and the 'ten per cent' idea are named only to correct them. Another DeepKids lesson on nerves and hormones may already use a ruler drop: a reviewer should check and, if so, keep this one focused on comparing sight, touch and sound.",
+  "note": "Only the deep fields are written here. The Ruler Drop Test is safe, needs only a 30 centimetre ruler and two people, and works in any home in any season. It is written on paper and has not been tried here, so expected results are given as usual ranges. The fall times come from the standard formula for a falling object. No person or group is ranked by reaction time or brain size anywhere in the lesson. The left-brain and right-brain idea and the 'ten per cent' idea are named only to correct them. Another DeepKids lesson on nerves and hormones may already use a ruler drop: a reviewer should check and, if so, keep this one focused on comparing sight, touch and sound. Checked sci.body.messages-in-the-body.L4: it has no ruler drop, so this lesson's Ruler Drop Test compares sight, touch and sound and keeps its own focus on reaction time. The test is optional, and no times are compared between people. Checked sci.body.messages-in-the-body.L4, which has no ruler drop. Another lesson, sci.senses.five-senses.L4, also has a ruler drop and a reaction ruler, so this lesson keeps its own focus: it compares sight, touch and sound and works out how much of the time is the trip along nerves. The test is optional, and no times are compared between people.",
   "main_investigation": "The Ruler Drop Test: catch a falling 30 centimetre ruler when you see the drop, when you feel a tap on the shoulder at the drop, and when you hear the word 'go' with eyes shut, five tries each, then turn the middle distance of each set into seconds with the table.",
   "verify": [
    "Longest human neuron about one metre in an adult; giraffe's looping nerve of several metres.",
@@ -657,7 +666,2429 @@
    "Kena Upanishad opening; Katha Upanishad chariot image; Zhuangzi's Cook Ding (all paraphrased, no verse numbers)."
   ],
   "flashcard_words": [
-   "cell", "neuron", "nerve", "axon", "dendrite", "nerve impulse", "pulse", "ion", "volt", "myelin", "synapse", "neurotransmitter", "sensor", "sensory neuron", "motor neuron", "spinal cord", "brain", "central nervous system", "peripheral nervous system", "reflex", "reflex arc", "conditioned reflex", "pupil", "reaction time", "signal", "predict", "cerebrum", "cerebellum", "brainstem", "glia", "region", "neuroplasticity", "practice", "nerve net", "slime mould", "consciousness", "experience", "anaesthetic", "EEG", "cochlear implant", "gland", "muscle", "electricity", "energy", "metres per second"
+   "cell",
+   "neuron",
+   "nerve",
+   "axon",
+   "dendrite",
+   "nerve impulse",
+   "pulse",
+   "ion",
+   "volt",
+   "myelin",
+   "synapse",
+   "neurotransmitter",
+   "sensor",
+   "sensory neuron",
+   "motor neuron",
+   "spinal cord",
+   "brain",
+   "central nervous system",
+   "peripheral nervous system",
+   "reflex",
+   "reflex arc",
+   "conditioned reflex",
+   "pupil",
+   "reaction time",
+   "signal",
+   "predict",
+   "cerebrum",
+   "cerebellum",
+   "brainstem",
+   "glia",
+   "region",
+   "neuroplasticity",
+   "practice",
+   "nerve net",
+   "slime mould",
+   "consciousness",
+   "experience",
+   "anaesthetic",
+   "EEG",
+   "cochlear implant",
+   "gland",
+   "muscle",
+   "electricity",
+   "energy",
+   "metres per second"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Cell",
+   "meaning": "The smallest unit that can live by itself. Your body is built of trillions of cells.",
+   "example": "A skin cell and a nerve cell are both cells, with different shapes.",
+   "art": "A cell drawn as a bag with a centre and tiny parts inside."
+  },
+  {
+   "term": "Neuron",
+   "meaning": "A nerve cell, shaped to carry messages as small electrical pulses.",
+   "example": "The longest neurons in a grown-up run from the lower back to the big toe.",
+   "art": "A neuron drawn with a body, branches and one long fibre."
+  },
+  {
+   "term": "Nerve",
+   "meaning": "A bundle of thousands of neuron fibres wrapped together like wires in a cable.",
+   "example": "The nerve you bump at your funny bone is a nerve.",
+   "art": "A bundle of thin threads inside a thicker cord."
+  },
+  {
+   "term": "Axon",
+   "meaning": "The long fibre of a neuron that sends a message on to the next cell.",
+   "example": "An axon from your back to your toe is about a metre long in a grown-up.",
+   "art": "A long thread leaving a neuron."
+  },
+  {
+   "term": "Dendrite",
+   "meaning": "One of the short branches of a neuron that receive messages. The word is Greek for tree.",
+   "example": "The dendrites of a neuron look like a bare tree.",
+   "art": "A neuron with short branches like a tree."
+  },
+  {
+   "term": "Nerve impulse",
+   "meaning": "A brief electrical pulse that travels along a neuron.",
+   "example": "An impulse moves along an axon like a row of dominoes falling.",
+   "art": "A pulse running along a nerve fibre."
+  },
+  {
+   "term": "Pulse",
+   "meaning": "A short burst, for example of electricity in a nerve or of blood in an artery.",
+   "example": "Every pulse in one neuron is the same size.",
+   "art": "A small wave moving along a line."
+  },
+  {
+   "term": "Ion",
+   "meaning": "A tiny particle that carries an electric charge. Salt in water splits into ions.",
+   "example": "Ions rush through gates in the skin of a neuron to make a pulse.",
+   "art": "Charged dots passing through gates in a cell's skin."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very small bit of something, too small to see.",
+   "example": "A speck of dust in a sunbeam is a particle, and an ion is a far smaller one.",
+   "art": "Dust specks in a sunbeam."
+  },
+  {
+   "term": "Volt",
+   "meaning": "The unit for measuring electrical push.",
+   "example": "A pulse in a neuron is about one-tenth of a volt, and a pencil cell gives 1.5 volts.",
+   "art": "A pencil cell next to a label of 1.5 volts."
+  },
+  {
+   "term": "Myelin",
+   "meaning": "A fatty wrapping round many nerve fibres that makes the pulse travel much faster.",
+   "example": "Fibres with myelin carry pulses far faster than bare ones.",
+   "art": "A nerve fibre with sleeves along it."
+  },
+  {
+   "term": "Synapse",
+   "meaning": "The tiny gap where one neuron passes a message to the next cell.",
+   "example": "A chemical crosses the gap at a synapse.",
+   "art": "Two nerve ends with a tiny gap between them."
+  },
+  {
+   "term": "Neurotransmitter",
+   "meaning": "A chemical that crosses a synapse and starts a new pulse in the next cell.",
+   "example": "The chemical Otto Loewi moved between two frog hearts was a neurotransmitter.",
+   "art": "Dots drifting across a synapse."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A part of the body that turns something such as light, touch or heat into nerve pulses.",
+   "example": "The sensors in your skin tell your brain that the tawa is hot.",
+   "art": "A skin sensor sending a pulse up a nerve."
+  },
+  {
+   "term": "Sensory neuron",
+   "meaning": "A neuron that carries messages from a sensor towards the spinal cord and brain.",
+   "example": "A sensory neuron carries news of the heat from your finger.",
+   "art": "A neuron from a fingertip to the spine."
+  },
+  {
+   "term": "Motor neuron",
+   "meaning": "A neuron that carries messages out from the spinal cord or brain to a muscle or gland.",
+   "example": "A motor neuron tells your arm muscles to pull back.",
+   "art": "A neuron from the spine to an arm muscle."
+  },
+  {
+   "term": "Spinal cord",
+   "meaning": "The rope of nerve tissue inside your backbone, as thick as your finger.",
+   "example": "Most messages from the body pass up the spinal cord to the brain.",
+   "art": "A backbone with a cord inside."
+  },
+  {
+   "term": "Brain",
+   "meaning": "The large mass of nerve tissue inside the skull, with about 86 billion neurons.",
+   "example": "Your brain works on messages from your eyes, ears, skin and more.",
+   "art": "A side view of a brain."
+  },
+  {
+   "term": "Central nervous system",
+   "meaning": "The brain and the spinal cord together.",
+   "example": "The central nervous system links sensing to acting.",
+   "art": "A brain and spinal cord drawn as one."
+  },
+  {
+   "term": "Peripheral nervous system",
+   "meaning": "All the nerves outside the brain and spinal cord.",
+   "example": "The nerves in your arms and legs are part of the peripheral nervous system.",
+   "art": "A body outline with nerves reaching the hands and feet."
+  },
+  {
+   "term": "Reflex",
+   "meaning": "A quick, automatic response to a signal, with a short path that does not wait for the brain to decide.",
+   "example": "A blink when something flies at your face is a reflex.",
+   "art": "A hand pulling back from a hot pan."
+  },
+  {
+   "term": "Reflex arc",
+   "meaning": "The short path of a reflex: sensor, sensory neuron, spinal cord, motor neuron and muscle.",
+   "example": "In a knee jerk, the reflex arc crosses a single synapse.",
+   "art": "An arc of arrows from a knee to the spine and back."
+  },
+  {
+   "term": "Conditioned reflex",
+   "meaning": "A reflex that the body has learnt by experience.",
+   "example": "A dog's mouth watering at the sound of a feeding signal is a conditioned reflex.",
+   "art": "A dog with water drops at the mouth beside a bell."
+  },
+  {
+   "term": "Pupil",
+   "meaning": "The dark opening in the middle of the eye that lets light in.",
+   "example": "The pupil gets smaller in bright light.",
+   "art": "An eye with a big dark circle and an eye with a small one."
+  },
+  {
+   "term": "Reaction time",
+   "meaning": "The wait between a signal reaching your sensors and your body answering on purpose.",
+   "example": "A fifth of a second passes between seeing a ruler fall and closing your fingers.",
+   "art": "A child's hand catching a falling ruler."
+  },
+  {
+   "term": "Signal",
+   "meaning": "A message sent from one place to another, such as a pulse or a flash.",
+   "example": "A traffic light is a signal for drivers.",
+   "art": "A light flashing beside a road."
+  },
+  {
+   "term": "Predict",
+   "meaning": "To work out in advance what will happen and act before it does.",
+   "example": "A batter predicts where the ball will bounce.",
+   "art": "A batter looking at the bowler's arm."
+  },
+  {
+   "term": "Cerebrum",
+   "meaning": "The large wrinkled top part of the brain, used for sensing, moving, speaking and thinking.",
+   "example": "You use your cerebrum to read this word.",
+   "art": "A brain with the top part coloured."
+  },
+  {
+   "term": "Cerebellum",
+   "meaning": "The part at the back and low down in the brain that smooths and times movements.",
+   "example": "The cerebellum helps you ride a bicycle without wobbling.",
+   "art": "A brain with the back lower part coloured."
+  },
+  {
+   "term": "Brainstem",
+   "meaning": "The part of the brain that joins it to the spinal cord and keeps breathing and the heartbeat going.",
+   "example": "Your brainstem works while you are asleep.",
+   "art": "A brain with the stalk coloured."
+  },
+  {
+   "term": "Glia",
+   "meaning": "The helper cells in the brain that feed neurons, make myelin and clear away waste.",
+   "example": "There are about as many glia as neurons in the brain.",
+   "art": "Small round helper cells beside a neuron."
+  },
+  {
+   "term": "Region",
+   "meaning": "One part of the brain that has a particular job.",
+   "example": "A region at the back of the brain works on what you see.",
+   "art": "A brain with four regions in different colours."
+  },
+  {
+   "term": "Neuroplasticity",
+   "meaning": "The brain's ability to change its connections in response to what a person does and learns.",
+   "example": "Taxi drivers who learn thousands of streets grow a larger region for finding the way.",
+   "art": "A neuron growing new branches."
+  },
+  {
+   "term": "Practice",
+   "meaning": "Doing something again and again so that you get better at it.",
+   "example": "Practice made the first wobbly bicycle rides smooth.",
+   "art": "A child on a bicycle at three stages."
+  },
+  {
+   "term": "Nerve net",
+   "meaning": "A web of neurons spread through a body, with no brain in a head.",
+   "example": "A jellyfish has a nerve net.",
+   "art": "A jellyfish with a web of lines through the body."
+  },
+  {
+   "term": "Slime mould",
+   "meaning": "A single giant cell that spreads like a yellow net and can find the shortest path to food.",
+   "example": "A slime mould found the shortest path through a maze.",
+   "art": "A yellow net of slime between two oat flakes."
+  },
+  {
+   "term": "Consciousness",
+   "meaning": "The inner side of being aware, such as what a ripe mango tastes like. Science has no final definition of the word and cannot yet say why brain activity comes with it.",
+   "example": "You know what it is like to taste a mango. How that is made is an open question.",
+   "art": "A child tasting a mango with a thought bubble."
+  },
+  {
+   "term": "Experience",
+   "meaning": "What it is like to see, taste, feel or think something. It is the same as the inner side of consciousness.",
+   "example": "The taste of a mango is an experience.",
+   "art": "A child with eyes closed enjoying a taste."
+  },
+  {
+   "term": "Anaesthetic",
+   "meaning": "A medicine that stops pain or switches off experience for a while.",
+   "example": "A dentist's injection blocks the ion gates in nerve fibres so that pain messages do not leave the tooth.",
+   "art": "A dentist's tray with a small syringe."
+  },
+  {
+   "term": "EEG",
+   "meaning": "A way of recording the faint electrical rhythms of the brain from discs placed on the scalp.",
+   "example": "Doctors use an EEG to study sleep and seizures.",
+   "art": "A cap of discs on a head, wires leading to a screen."
+  },
+  {
+   "term": "Cochlear implant",
+   "meaning": "A device that sends pulses straight to the hearing nerve for some people who are deaf.",
+   "example": "A cochlear implant has a microphone outside and tiny wires in the inner ear.",
+   "art": "An ear with a small device and wires."
+  },
+  {
+   "term": "Gland",
+   "meaning": "A body part that makes a fluid such as saliva or tears.",
+   "example": "Your salivary glands make saliva when you smell tadka.",
+   "art": "A mouth with glands drawn under the tongue."
+  },
+  {
+   "term": "Muscle",
+   "meaning": "A body part that shortens to make a part of the body move.",
+   "example": "Your finger muscles close on the ruler.",
+   "art": "An arm with muscles drawn under the skin."
+  },
+  {
+   "term": "Electricity",
+   "meaning": "A flow of electric charge. Nobody has a final definition of what charge is.",
+   "example": "A nerve pulse is a flow of ions, and a wire carries a flow of electrons.",
+   "art": "A battery, a wire and a bulb."
+  },
+  {
+   "term": "Energy",
+   "meaning": "The ability to make things move, heat up or change. Science has no final definition of what energy is.",
+   "example": "Your brain uses about one-fifth of the energy your resting body spends.",
+   "art": "A running child, a battery and a flame."
+  },
+  {
+   "term": "Metres per second",
+   "meaning": "A unit of speed that tells how many metres something covers in one second.",
+   "example": "A nerve pulse in a fast fibre travels about 100 metres per second.",
+   "art": "A runner with a measuring tape."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass. It makes a ruler fall.",
+   "example": "A ruler falls because of gravity, and the longer it falls, the faster it goes.",
+   "art": "A ruler falling from a hand."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "The slow change in living beings over many generations.",
+   "example": "Nervous systems have evolved in very different shapes in octopuses, jellyfish and bees.",
+   "art": "A line of animals changing shape across time."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with a very small electric charge. A flow of electrons is the electricity in a wire.",
+   "example": "In a copper wire, electrons carry the current, while in a nerve ions carry the pulse.",
+   "art": "A tiny dot with a ripple around it."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on a surface.",
+   "example": "The steam pushing on the lid of a pressure cooker is a kind of pressure.",
+   "art": "A pressure cooker with arrows of steam pushing up."
+  },
+  {
+   "term": "Reflection",
+   "meaning": "The picture you see in a mirror, made when light bounces back from a surface.",
+   "example": "In mirror tracing you watch the reflection of your hand.",
+   "art": "A hand and its picture in a mirror."
+  },
+  {
+   "term": "Time",
+   "meaning": "Time is what clocks measure. Science has no final definition of what time is, and we use the word for the waiting between one event and the next.",
+   "example": "A ruler falls for a fifth of a second before you catch it, and a clock can measure that wait.",
+   "art": "A clock beside a falling ruler."
+  },
+  {
+   "term": "Life",
+   "meaning": "Nobody has a final definition of life. We call a being alive when they keep themselves going and respond to their surroundings.",
+   "example": "A slime mould, an octopus and a tree are all alive.",
+   "art": "A slime mould, an octopus and a tree side by side."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Ruler Drop Test: is sight, touch or sound quickest?",
+   "mins": 35,
+   "days": 1,
+   "question": "Does a person take the same time to catch a falling ruler when they see it drop, feel a tap or hear a word? Where does the time go?",
+   "predict": "Before you start, guess. Which signal will give the shortest fall of the ruler: sight, touch or sound? Say why you think so.",
+   "fair_test": "The same ruler, the same catching hand, the same start position and the same person catching stay the same. Only the signal changes. The person who drops waits a different time before each drop, so that nobody can guess the moment. Each signal is tried five times, because one catch can be a fluke, and the middle value of the five is used.",
+   "results_table": [
+    "Signal",
+    "Catch 1 (cm)",
+    "Catch 2 (cm)",
+    "Catch 3 (cm)",
+    "Catch 4 (cm)",
+    "Catch 5 (cm)",
+    "Middle value (cm)",
+    "Time from the table (seconds)"
+   ],
+   "materials": [
+    {
+     "item": "a flat 30 centimetre ruler marked in centimetres, plastic or wooden (or a strip of card marked in centimetres)",
+     "qty": 1
+    },
+    {
+     "item": "a partner to drop the ruler, a grown-up or another child",
+     "qty": 1
+    },
+    {
+     "item": "a table and a chair, or a table edge to rest the forearm on",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for the results table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for the three signals. Circle the middle value in each row. Use the table to turn each middle value into seconds. Then write what you think, what you saw and why. Do not compare your times with other people. Compare the three signals for one person.",
+   "context": "In this experiment you measure your own reaction time with a falling ruler, and compare three signals: sight, touch and sound. The test is optional, and the aim is to find out about the signals and not to score anyone.",
+   "setup": [
+    {
+     "art": "A child sitting with a forearm on a table edge, thumb and forefinger apart, and a partner holding a ruler between them with the zero end down.",
+     "caption": "1. Rest the forearm on the table. Hold the ruler so the zero end is level with the top of the thumb."
+    },
+    {
+     "art": "The partner standing beside the child and letting the ruler go, with the child's eyes on the ruler.",
+     "caption": "2. For the sight test, the child watches the ruler and catches it when it drops."
+    },
+    {
+     "art": "The partner tapping the child's shoulder with one hand as the other hand lets go, with the child's eyes shut.",
+     "caption": "3. For the touch test, the child shuts their eyes. The partner taps the shoulder and lets go at the same moment."
+    },
+    {
+     "art": "The partner saying 'go' as the ruler drops, with the child's eyes shut.",
+     "caption": "4. For the sound test, the partner says 'go' at the moment of letting go."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 5,
+     "do": "Sit with a forearm resting on the edge of the table. Hold your thumb and forefinger about 3 centimetres apart, with the hand past the edge. Your partner holds the ruler between your fingers with the zero end down. The top of your thumb should be level with the 0 mark. Practise 3 catches to get the feel.",
+     "say": "Keep your fingers apart and do not touch the ruler. Catch it by closing your thumb and finger. Where does the ruler stop when you catch it?",
+     "kid": "Rest your forearm on the table. Practise three catches.",
+     "adult": false,
+     "parent": "This test is optional. A child who does not want to be timed can be the dropper and read the numbers aloud. If the ruler is metal and slides, use a plastic or wooden one. If it spins as it falls, tape a paper strip to the zero end to keep it straight."
+    },
+    {
+     "id": "e1s2",
+     "mins": 3,
+     "do": "Write your guess for the order of the three signals, with a reason. Then do not talk about it until the end.",
+     "say": "Which signal do you think will be the quickest? Say why. We find out by doing the test.",
+     "kid": "Guess which signal will give the shortest fall.",
+     "adult": false,
+     "think": "Which part of your body gets the message first in each test?"
+    },
+    {
+     "id": "e1s3",
+     "mins": 6,
+     "do": "Sight test. The partner says 'ready' and then waits for a different time before each drop, between 2 and 6 seconds. Keep your eyes on the bottom end of the ruler and catch it as soon as it moves. Read the number at the top of your thumb. Do 5 drops and write each number in the table.",
+     "say": "Watch the ruler, not the partner's hand. Catch it as soon as it moves. If you catch before it drops, the try does not count.",
+     "kid": "Watch the ruler. Catch it when it falls. Do five drops.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the partner wait a different time before each drop?",
+       "good": [
+        "So you cannot guess when it will fall and start early.",
+        "If the wait is always the same, you predict the drop and do not react."
+       ]
+      }
+     ],
+     "parent": "If a catch is under 3 centimetres, the catcher probably guessed the moment. Repeat that drop with a longer wait. If the ruler falls past 30 centimetres, catch it with the other hand and write 30 or more."
+    },
+    {
+     "id": "e1s4",
+     "mins": 6,
+     "do": "Touch test. Shut your eyes. The partner says 'ready' and waits a different time before each drop. At the moment of letting go, the partner taps your shoulder with the other hand. Catch the ruler when you feel the tap. Read the number at the top of your thumb. Do 5 drops.",
+     "say": "Keep your eyes shut. Catch when you feel the tap. Do five drops and write each number.",
+     "kid": "Shut your eyes. Catch when you feel a tap. Do five drops.",
+     "adult": false,
+     "parent": "The tap and the release must happen together, which is hard to do. If the partner lets go a little before or after the tap, the numbers will be noisy. Practise the move twice before starting."
+    },
+    {
+     "id": "e1s5",
+     "mins": 6,
+     "do": "Sound test. Keep your eyes shut. The partner says 'ready' and waits a different time before each drop. At the moment of letting go, the partner says 'go' in a short, clear voice. Catch the ruler when you hear it. Do 5 drops and write each number.",
+     "say": "Keep your eyes shut. Catch the ruler when you hear 'go'. Do five drops.",
+     "kid": "Shut your eyes. Catch when you hear 'go'. Do five drops.",
+     "adult": false,
+     "parent": "The word must come at the same moment as the release. Use the same short word each time and a similar loudness."
+    },
+    {
+     "id": "e1s6",
+     "mins": 9,
+     "do": "Find the middle value for each signal: put the five numbers in order and take the third. Turn each into seconds with the table. The table says 5 centimetres is 0.10 seconds and 10 is 0.14. It says 15 is 0.17, 20 is 0.20, 25 is 0.23 and 30 is 0.25. For numbers between the marks, pick the nearest. Then ask where the time went. The message runs about 1 metre along nerves, so at 100 metres per second it takes about 0.01 seconds. Write the three sentences: what I think, what I saw, why.",
+     "say": "Which signal gave the shortest fall? How big is the gap? How much of the time is the trip along the nerves, and what is the rest?",
+     "kid": "Find the middle value for each signal. Use the table. Work out the time along the nerves. Write what you saw.",
+     "adult": false,
+     "parent": "Touch and sound are often a little quicker than sight, but your results may differ. Only about a hundredth of a second is the trip along fast nerves. The rest is the eye's sensors, the brain's judging and choosing, and the muscles starting to pull. Real nerves are not all fast, so this is an estimate. A gap of 1 or 2 centimetres is within the usual wobble from try to try, and many people find no clear difference. That is a real result too. The test cannot tell us how fast one nerve is, because it also includes the brain's work and the muscles. Never compare times between people. Reaction time changes with tiredness, practice and attention, and says nothing about how well anyone thinks.",
+     "think": "What would you change to find out if practice makes the catches shorter?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Pupil Test: a reflex you can watch",
+   "mins": 22,
+   "days": 1,
+   "question": "When you cover your eyes in a bright place and then uncover them, does the dark opening in the middle of your eye change size? Can you stop it by deciding?",
+   "predict": "Guess what the dark circle in the middle of the eye will do when the hands are taken away. Say why you think so.",
+   "fair_test": "The same person's eyes are watched each time, in the same place, facing the same window, with the same time of covering. The watcher looks at the same eye each time. We do three tries, because one try can be a fluke.",
+   "results_table": [
+    "Try",
+    "Size of the dark circle at the start (draw)",
+    "Size 1 second after uncovering (draw)",
+    "Size 5 seconds after uncovering (draw)"
+   ],
+   "materials": [
+    {
+     "item": "a bright window with daylight, but not direct sunlight",
+     "qty": 1
+    },
+    {
+     "item": "a partner to watch the eye",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    },
+    {
+     "item": "a clock or timer",
+     "qty": 1
+    },
+    {
+     "item": "a phone to film the eye close up, optional",
+     "qty": 1
+    }
+   ],
+   "safety": "Face a bright window but never look at the Sun. Never press on the eyes. Never shine a torch or a phone light into anyone's eyes.",
+   "record": "Draw the dark circle in each column and write big, medium or small beside it. Then write what you think, what you saw and why.",
+   "context": "In this experiment you watch your pupil, the dark opening in the middle of the eye, change size when the light changes. A reflex does this without waiting for you to decide.",
+   "setup": [
+    {
+     "art": "A child sitting facing a bright window with a partner beside them watching one eye.",
+     "caption": "1. Sit facing a bright window. The partner looks at one eye."
+    },
+    {
+     "art": "The child's palms covering both eyes gently, with the partner holding a clock.",
+     "caption": "2. Cover your eyes gently with your palms for 30 seconds."
+    },
+    {
+     "art": "The partner looking closely at the child's eye as the hands drop, with a pencil ready to draw.",
+     "caption": "3. Take the hands away. The partner watches the dark circle straight away."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 4,
+     "do": "Sit facing a bright window, with daylight coming in but no direct sun. The partner sits close, at about an arm's length, and looks at one of your eyes. The partner draws the dark circle in the first column as a circle of the size they see.",
+     "say": "Look straight at your partner's face, not at the window. Your partner will draw the dark circle in your eye. How big is it?",
+     "kid": "Sit facing a bright window. Your partner draws the dark circle in your eye.",
+     "adult": false,
+     "parent": "Use daylight by a window. On a dull day, sit closer to the window. If the dark circle is hard to see, film the eye close up with the phone camera and watch the film slowly."
+    },
+    {
+     "id": "e2s2",
+     "mins": 5,
+     "do": "Cover both eyes with your palms for 30 seconds. Rest the palms lightly over the eyes and press nothing. Count slowly. Keep the eyes open under the hands.",
+     "say": "Keep your eyes open in the dark under your hands. What will the dark circle do in the dark?",
+     "kid": "Cover your eyes lightly with your palms for 30 seconds.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think the dark circle does while your eyes are covered?",
+       "good": [
+        "It gets bigger, to let in more of the little light there is.",
+        "It opens wide in the dark."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 8,
+     "do": "Take the hands away and look straight at your partner. The partner watches the dark circle at once, and draws its size at 1 second and again at 5 seconds. Repeat the whole test two more times, with a minute's rest between.",
+     "say": "What did the dark circle do when the light came back? Was it fast or slow?",
+     "kid": "Take your hands away. Your partner watches and draws the dark circle. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the dark circle do as the light came back?",
+       "good": [
+        "It shrank, in a second or two, to let in less light.",
+        "The pupil got smaller on its own."
+       ]
+      }
+     ],
+     "parent": "Usually the dark circle is large at the start and shrinks within a second or two of the light coming back. If it does not change, check that the covering lasted 30 seconds and the window is bright."
+    },
+    {
+     "id": "e2s4",
+     "mins": 5,
+     "do": "Try to stop it. Cover your eyes again for 30 seconds and uncover them. This time try to keep the dark circle large by deciding to. Ask your partner whether it worked. Write what you think, what you saw and why.",
+     "say": "Can you decide to keep the dark circle big? What does that tell you about a reflex?",
+     "kid": "Try to keep the dark circle big by deciding to. Can you?",
+     "adult": false,
+     "parent": "Almost nobody can hold this reflex back. The message goes from the eye to the base of the brain and back to the muscle ring of the pupil. It does not need the thinking parts. The test cannot show the path, only that the answer is quick and not under your control.",
+     "think": "Why might it be good for the pupil to change without waiting for you to decide?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Two touches at once: do they feel the same?",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity tests whether two touches in different places feel like one moment, and works out how much longer the message from the farther place takes.",
+   "materials": [
+    {
+     "item": "a partner",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Do ten pairs of touches, say 'same' or 'first', and then work out the time difference."
+    }
+   ],
+   "record": "Write the number of times you said 'same'. Then write the time each message takes and the difference.",
+   "setup": [
+    {
+     "art": "A child with closed eyes and a partner touching the cheek and the foot at the same moment.",
+     "caption": "1. Close your eyes. Your partner touches your cheek and your foot at the same time."
+    },
+    {
+     "art": "A table with two columns showing a message from the cheek and a message from the foot.",
+     "caption": "2. Work out how long each message takes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Sit with your eyes shut. Your partner touches your cheek with one finger and your foot with another finger at the same moment. Say 'same', 'cheek first' or 'foot first'. Do ten pairs. Mix the order so you cannot guess.",
+     "say": "The message from your foot has farther to go. Can you tell which touch arrived first?",
+     "kid": "Close your eyes. Say 'same', 'cheek first' or 'foot first'. Do ten pairs.",
+     "adult": false,
+     "parent": "If the partner is not exact, some pairs will be off by a little. That is part of the real result. Say that the partner's timing is not perfect."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Work out the times. The cheek is about 0.2 metres from the brain along the nerve. The foot is about 1.3 metres. A fast nerve fibre carries a pulse at 100 metres per second. Divide each distance by 100 to get the time in seconds.",
+     "say": "How long does each message take? How big is the difference?",
+     "kid": "Work out the two times. Subtract.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How long does the message from the foot take at 100 metres per second?",
+       "good": [
+        "0.013 seconds, because 1.3 divided by 100 is 0.013.",
+        "About one hundredth of a second."
+       ]
+      },
+      {
+       "q": "How big is the difference between the two?",
+       "good": [
+        "About 0.011 seconds, or a little over a hundredth of a second.",
+        "Very small, too small for most people to notice."
+       ]
+      }
+     ],
+     "think": "If nerves were a hundred times slower, would the two touches still feel the same?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Brain map: where does it happen?",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity uses a drawing of a brain and paper slips. You place everyday actions on the parts of the brain that help, and see that no action uses only one part.",
+   "materials": [
+    {
+     "item": "a large sheet of paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "8 small paper slips",
+     "qty": 8
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw a brain, place slips on it, then notice that real tasks use many parts."
+    }
+   ],
+   "record": "Keep your drawing. Write which slips were hard to place and why.",
+   "setup": [
+    {
+     "art": "A big drawing of a brain seen from the side with three parts outlined and labelled cerebrum, cerebellum and brainstem.",
+     "caption": "1. Draw a brain from the side and label its three main parts."
+    },
+    {
+     "art": "Slips on the brain drawing: 'seeing a mango' at the back and 'moving a hand' on a strip across the top.",
+     "caption": "2. Place each slip on the part of the brain that helps most."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Draw a side view of a brain like a large wrinkled bean. Draw a smaller wrinkled lump at the back, low down. Draw a short stalk going down from the middle. Label the big part cerebrum, the lump cerebellum and the stalk brainstem.",
+     "say": "The big part on top is the cerebrum. The small lump at the back is the cerebellum. The stalk joins the brain to the spinal cord.",
+     "kid": "Draw a brain from the side. Label three parts.",
+     "adult": false,
+     "parent": "Do not worry about drawing well. A bean, a lump and a stalk are enough."
+    },
+    {
+     "id": "a2s2",
+     "mins": 12,
+     "do": "Write one action on each of 8 slips. Use seeing a mango, hearing a bell and moving a hand. Add saying a word, balancing on one leg and breathing in sleep. Add remembering a song and reading one word. Place each slip on the part of the brain you think helps most. Then say which actions probably use more than one part.",
+     "say": "Where does seeing happen? Where is balance smoothed? Which actions use many places at once?",
+     "kid": "Write the actions on slips. Place each on the brain.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which of your slips needed more than one part of the brain?",
+       "good": [
+        "Reading one word, because it uses many regions on both sides of the brain.",
+        "Most of them, because real tasks use many regions working together."
+       ]
+      }
+     ],
+     "parent": "Sight is worked on at the back of the cerebrum. Movement is controlled by a strip across the top. Speech is worked on towards the front on the left in most people. Reading one word uses many regions on both sides. The idea that people are left-brained or right-brained is a myth, and so is the idea that we use only a tenth of the brain.",
+     "think": "Why might a map of the brain with one job for each part be too simple?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "React or predict: clapping with a beat",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity shows why you can keep time only by predicting. You try to clap with a beat by reacting, and then by predicting, and see which lands on the beat.",
+   "materials": [
+    {
+     "item": "a steel plate or a table and a spoon to tap",
+     "qty": 1
+    },
+    {
+     "item": "a partner to tap the beat",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Clap by reacting, then by predicting, then try a surprise change."
+    }
+   ],
+   "record": "Write which way landed on the beat, and what happened when the partner changed the speed.",
+   "setup": [
+    {
+     "art": "A partner tapping a steady beat on a steel plate with a spoon.",
+     "caption": "1. The partner taps a steady, slow beat."
+    },
+    {
+     "art": "A child clapping a fraction after each tap, then clapping with the tap.",
+     "caption": "2. Try to clap as soon as you hear each tap. Then try to clap with the beat."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "The partner taps a slow, steady beat, about one tap every second. Clap as soon as you hear each tap. Say whether your clap lands before, with or after the tap.",
+     "say": "Do not guess the beat. Wait to hear each tap and clap at once. When does your clap land?",
+     "kid": "Clap as soon as you hear each tap. Where does your clap land?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does your clap land after the tap?",
+       "good": [
+        "Your message takes time to travel along nerves, so you are always a little late.",
+        "It takes about a fifth of a second to hear a sound and move the hand."
+       ]
+      }
+     ],
+     "parent": "Most people clap a little after each tap when they wait to react. A fifth of a second is common."
+    },
+    {
+     "id": "a3s2",
+     "mins": 9,
+     "do": "Now do not wait for each tap. Feel the beat and send your hands early, so that they arrive on time. Then ask the partner to slow the beat without warning. See what your hands do.",
+     "say": "Let the beat run inside you. Clap with the next tap before you hear it. What happens when the beat slows?",
+     "kid": "Clap with the beat before you hear each tap. Then the partner slows down.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened when the partner changed the beat?",
+       "good": [
+        "The clap came early into silence, and then the ears corrected the guess.",
+        "The prediction was wrong at first, and then the brain adjusted."
+       ]
+      }
+     ],
+     "think": "Is your clap now a reaction or a prediction? Who made the prediction?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Many kinds of nervous system: draw and compare",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity compares how an octopus, a jellyfish, an earthworm and a honeybee carry messages, by drawing each one and showing where the neurons are.",
+   "materials": [
+    {
+     "item": "4 sheets of paper or one large sheet and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils or crayons",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw each animal and the neurons inside, then sort the four into one big centre, many centres or a net."
+    }
+   ],
+   "record": "Keep your four drawings. Write one sentence for what is the same and one for what differs.",
+   "setup": [
+    {
+     "art": "Four outline animals: an octopus, a jellyfish, an earthworm and a honeybee, with the neurons drawn in a bright colour.",
+     "caption": "1. Draw each animal and colour in where the neurons are."
+    },
+    {
+     "art": "Four cards sorted into three piles: one big centre, many centres and a net.",
+     "caption": "2. Sort the four animals into three piles."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 12,
+     "do": "Draw an octopus. Colour about two-thirds of the neurons in the eight arms and a small part in the head. Draw a jellyfish with neurons as a net spread through the body. Draw an earthworm with a cord of nerve tissue along the body and a small swelling in each segment. Draw a honeybee with a brain in the head and small nerve centres along the body.",
+     "say": "Where do you think the neurons are in each animal? Are they all in a head? Colour the neurons in a bright colour.",
+     "kid": "Draw each animal. Colour in where the neurons are.",
+     "adult": false,
+     "parent": "Octopus arms hold most of the neurons, and a jellyfish has a net instead of a head brain. Different layouts can all sense and learn."
+    },
+    {
+     "id": "a4s2",
+     "mins": 8,
+     "do": "Sort the four animals into three piles: one big centre, many centres, a net. Then say what each animal can do. An octopus arm can work out a crack, and a box jellyfish has been reported to learn to avoid an obstacle. Ask what you can observe and what nobody knows.",
+     "say": "Which animal has a head brain? Which has none? What is being an octopus like? Does anyone know?",
+     "kid": "Sort the animals into three piles. Say what each can do.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do all animals need a head brain to sense and to learn?",
+       "good": [
+        "No. A jellyfish with a nerve net has been reported to learn to avoid obstacles.",
+        "No. A jellyfish with a nerve net has been reported to learn from bumps."
+       ]
+      }
+     ],
+     "think": "What would you need to know to say what an octopus arm feels?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Mirror tracing: does practice change the path?",
+   "days": 6,
+   "mins": 75,
+   "context": "In this project you trace a star while looking only in a mirror, every day for six days, and watch your own times and slips change. You compare only with yourself.",
+   "materials": [
+    {
+     "item": "a sheet of paper with a large 5-pointed star drawn by hand, about 15 centimetres wide",
+     "qty": 6
+    },
+    {
+     "item": "a small mirror or a shiny steel plate that shows a clear reflection",
+     "qty": 1
+    },
+    {
+     "item": "a book or a cardboard to hide the paper from direct view",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and a phone timer",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Draw the star outline, set up the mirror and book, and do three traces. Write the time and the slips."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Do three traces. Write the time and the slips."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Do three traces. Write the time and the slips."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Do three traces. Write the time and the slips."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Do three traces. Write the time and the slips."
+    },
+    {
+     "day": 6,
+     "mins": 20,
+     "what": "Do three traces, draw a graph of all the days and write what you found."
+    }
+   ],
+   "record": "Keep a table with the day, the trace number, the time in seconds and the number of times the pencil left the line. On day 6, draw a graph with the days across and the middle time up.",
+   "setup": [
+    {
+     "art": "A paper star on a table, a book blocking the view of the paper and a small mirror showing the paper.",
+     "caption": "1. Hide the paper with a book. Look only in the mirror."
+    },
+    {
+     "art": "A child tracing the star outline while looking at the mirror.",
+     "caption": "2. Trace the star while looking only in the mirror."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Draw a large five-pointed star outline on a sheet of paper. Set a mirror in front of you and a book so that you cannot see the paper directly. Trace round the star once, looking only in the mirror. Time each trace with the phone and count the times the pencil leaves the line. Do three traces on day 1.",
+     "say": "This is hard because the mirror flips left and right for your hand. What do you think will happen after a few days of practice?",
+     "kid": "Draw the star. Hide the paper. Trace it three times while looking only in the mirror.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think will happen to your time over six days?",
+       "good": [
+        "It should get shorter, because practice strengthens the paths you use.",
+        "Probably shorter, though not on every day."
+       ]
+      }
+     ],
+     "parent": "Compare only with your own earlier days. If a day is missed, do that day the next day and write 'late'. If two days are missed, do five days in all and say so on your graph.",
+     "wait": "Next day, for the next three traces"
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Do three traces again. Write each time and the number of slips. Do not look at yesterday's numbers until you have finished.",
+     "say": "Notice what feels easier today. What still feels strange?",
+     "kid": "Do three traces. Write each time and your slips.",
+     "adult": false,
+     "wait": "Next day"
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Do three traces. Write each time and the number of slips.",
+     "say": "Is it the same as yesterday or different? What is your hand doing?",
+     "kid": "Do three traces. Write times and slips.",
+     "adult": false,
+     "wait": "Next day"
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Do three traces. Write each time and the number of slips.",
+     "say": "Which part of the star is hardest now?",
+     "kid": "Do three traces. Write times and slips.",
+     "adult": false,
+     "wait": "Next day"
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Do three traces. Write each time and the number of slips.",
+     "say": "Is the drop in time getting smaller now? What do you think a brain does with practice?",
+     "kid": "Do three traces. Write times and slips.",
+     "adult": false,
+     "wait": "Next day, to draw the graph"
+    },
+    {
+     "id": "p1s6",
+     "mins": 20,
+     "do": "Do three traces. Then find the middle time for each day and draw a graph with the days across and the time up. Write one sentence on what you found. Then try writing your name while looking in the mirror. Is that easier or harder than before?",
+     "say": "Did practice at the star help with your name? What does that say about whether practice spreads?",
+     "kid": "Do three traces. Draw your graph. Try your name in the mirror.",
+     "adult": false,
+     "parent": "Many people get quicker on the practised task over the days, but the changes are uneven and some days are worse. Practice improves the practised task, and often little else. Do not rank anyone by speed.",
+     "think": "If practice changes the brain, what else could you practise to change it?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Where should the warning sign go? Give drivers time to react near a school",
+   "mins": 40,
+   "context": "This is a design problem. A driver needs time to notice a sign and start to brake. You work out how far a vehicle travels in that time at four speeds, and place a warning sign on a scale model of a road.",
+   "problem": "Place a warning sign on a model road. A driver needs 1 second to notice and start braking, and must have started before the school gate. Do this at each of four speed limits, then say what else could help. There is more than one good answer.",
+   "constraints": [
+    "Use a strip of paper at least 60 centimetres long as the road. Let 1 centimetre stand for 1 metre.",
+    "Work out the distance a vehicle travels in 1 second at 20, 30, 40 and 50 kilometres per hour.",
+    "Braking takes extra distance after the driver starts to brake. Add 10 metres for it as a guess, and say why it is only a guess.",
+    "Show where the sign goes for each speed limit.",
+    "Ask two other people whether they would notice your sign in time."
+   ],
+   "materials": [
+    "a strip of paper 60 centimetres long and 5 centimetres wide",
+    "a ruler and a pencil",
+    "a coin or a small toy to be the vehicle",
+    "paper slips for signs and speed bumps"
+   ],
+   "setup": [
+    {
+     "art": "A paper road strip with a school gate at one end and a sign slip placed some centimetres before it.",
+     "caption": "1. Mark the school gate at one end of the strip. Let 1 centimetre stand for 1 metre."
+    },
+    {
+     "art": "A coin being moved along the strip a measured number of centimetres while a parent counts one second.",
+     "caption": "2. Move the coin the distance for 1 second and see where the driver is when the sign is passed."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Change each speed to metres per second by dividing by 3.6. Then multiply by 1 second. At 20 kilometres per hour the answer is about 5.6 metres. Work out the other three: 30, 40 and 50 kilometres per hour. Write the four distances.",
+     "say": "A vehicle keeps moving while the driver notices a sign. How far does it go in 1 second at each speed?",
+     "kid": "Divide each speed by 3.6. Write the distance for 1 second.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How far does a vehicle at 40 kilometres per hour travel in 1 second?",
+       "good": [
+        "About 11 metres, because 40 divided by 3.6 is about 11.1 metres per second.",
+        "Roughly 11 metres."
+       ]
+      }
+     ],
+     "parent": "The four distances are about 5.6, 8.3, 11.1 and 13.9 metres. Divide a speed in kilometres per hour by 3.6 to get metres per second."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Make the usual version. For each speed, place a sign at the reaction distance plus 10 metres from the gate. On your model that is 1 centimetre for each metre. Show where the driver has started to brake. Move the coin along to check.",
+     "say": "If the sign is only 5 metres from the gate at 40 kilometres per hour, what happens? Why add extra for braking?",
+     "kid": "Mark the sign at the distance plus 10 metres. Move the coin along the strip.",
+     "adult": false,
+     "parent": "Real braking distance grows quickly with speed and depends on the road and the vehicle. Engineers measure it, and the 10 metres here is only a guess."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try surprising fixes. Add a speed bump, a painted road marking and a lower speed limit near the gate. Work out the new distances for the lower speed. Test again, and ask two people whether they would notice the sign in time.",
+     "say": "Which fix gives the driver more time? Which needs no driver to be careful?",
+     "kid": "Add a bump, a paint mark or a lower limit. Test the new plan.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How does a lower speed limit help?",
+       "good": [
+        "The vehicle travels less distance in the driver's reaction time.",
+        "Less distance in each second leaves more road for braking."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Compare your plans. Choose the best and say what it cannot do. A sign helps only if the driver sees it, and drivers can be tired or reading a phone.",
+     "say": "Which plan would you give an engineer? What can a sign never be sure of?",
+     "kid": "Compare your plans. Choose one and say what it cannot do.",
+     "adult": false,
+     "think": "If reaction time changes with tiredness, how should engineers plan for that?"
+    }
+   ],
+   "general": [
+    "Place the sign at the reaction distance plus braking distance before the gate for each speed.",
+    "Lower the speed limit near the school, which shortens the distance in every second.",
+    "Put a speed bump or a narrow gap in the road to make drivers slow down."
+   ],
+   "creative": [
+    "Use a sign that flashes a child's picture so it is seen sooner.",
+    "Paint wide stripes on the road before the gate, closer together as drivers reach the gate, so that vehicles feel as if they are speeding up.",
+    "Build a school gate that opens onto a quiet lane, so that children never step straight into traffic."
+   ],
+   "your_turn": "Design your own plan for a school road. How far back did you put your sign, and why? Which part of your plan would still work if a driver were tired?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Reflex, Learnt or Chosen? A race along a hand-drawn track",
+   "mins": 25,
+   "players": [
+    "with a parent",
+    "with friends"
+   ],
+   "context": "You race along a track of 12 squares by saying whether a situation is a reflex, a learnt reflex or a choice. Two answers can sometimes be fair, so you may need to argue your case.",
+   "setup": [
+    {
+     "art": "A track of 12 squares drawn on paper, with a Start at one end and a Finish at the other, and a pile of cards beside it.",
+     "caption": "1. Draw a track of 12 squares on paper. Mark Start and Finish."
+    },
+    {
+     "art": "Each player's paper token on Start, and a pile of 24 situation cards face down.",
+     "caption": "2. Put a paper token for each player on Start. Shuffle the 24 cards."
+    },
+    {
+     "art": "One player reading a card aloud while the others say a word.",
+     "caption": "3. One player reads a card. The others say Reflex, Learnt or Chosen."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 situation cards (front: the situation; back: the answer and why)",
+     "items": [
+      {
+       "f": "Your hand touches a hot tawa and pulls back before you feel any pain.",
+       "b": "Reflex. The message turns round in the spinal cord, which is a short path."
+      },
+      {
+       "f": "A tap just under the kneecap makes the lower leg kick.",
+       "b": "Reflex. The path crosses a single synapse in the spinal cord."
+      },
+      {
+       "f": "Dust tickles your nose and you sneeze.",
+       "b": "Reflex. The sneeze is an automatic answer, though the brainstem helps."
+      },
+      {
+       "f": "You step from a dim room into bright sunshine and the pupils in your eyes shrink.",
+       "b": "Reflex. The pupils change without waiting for you to decide."
+      },
+      {
+       "f": "Something flies at your face and your eyelids shut.",
+       "b": "Reflex. A blink takes about a tenth of a second."
+      },
+      {
+       "f": "You tread on a sharp stone and your foot lifts away.",
+       "b": "Reflex. The foot pulls away before you feel the pain."
+      },
+      {
+       "f": "Water goes down the wrong way and you cough.",
+       "b": "Reflex. The cough clears the airway without any decision."
+      },
+      {
+       "f": "A baby's hand closes round a finger that touches the palm.",
+       "b": "Reflex. This grip is present in young babies without any learning."
+      },
+      {
+       "f": "Your mouth waters at the whistle of the pressure cooker.",
+       "b": "Learnt. Practice joined the sound to food, so this is a conditioned reflex."
+      },
+      {
+       "f": "After years of cycling you correct a wobble without thinking.",
+       "b": "Learnt. Practice moved the skill below deliberate thought."
+      },
+      {
+       "f": "A goalkeeper starts to dive before the ball has left the foot.",
+       "b": "Learnt. Years of practice let her predict from early clues. Also fair: Chosen, because the decision is made in advance."
+      },
+      {
+       "f": "A batter swings at a fast ball by reading the bowler's arm.",
+       "b": "Learnt. The batter predicts, because reacting would be too slow."
+      },
+      {
+       "f": "You tie your shoelaces while talking and do not look.",
+       "b": "Learnt. Practice has made the steps automatic."
+      },
+      {
+       "f": "A typist types a familiar word in a blink.",
+       "b": "Learnt. Repeated practice has made a whole word a single automatic move."
+      },
+      {
+       "f": "A dancer's feet follow a drum pattern they know well.",
+       "b": "Learnt. The pattern runs inside the dancer and the feet predict it."
+      },
+      {
+       "f": "After years of driving you stop at a red light without thinking.",
+       "b": "Learnt. The skill has become automatic. Also fair: Chosen, if you are a new driver who still thinks 'stop'."
+      },
+      {
+       "f": "You look at a heap of mangoes and pick the one you want.",
+       "b": "Chosen. The decision goes through the thinking parts of the brain."
+      },
+      {
+       "f": "Four lights are on a board and you must press the button that matches the one that lights up.",
+       "b": "Chosen. Choosing among several answers takes longer than one answer."
+      },
+      {
+       "f": "You decide to wave to a friend across the road.",
+       "b": "Chosen. You decide first, and the message then goes to the muscles."
+      },
+      {
+       "f": "A child asks you a question and you choose the words to answer.",
+       "b": "Chosen. Choosing words uses regions across both sides of the brain."
+      },
+      {
+       "f": "A new driver sees a child step into the road and thinks 'brake'.",
+       "b": "Chosen. A new driver still thinks the step. After years it becomes learnt."
+      },
+      {
+       "f": "You carry a hot tumbler of milk near a baby and put it down slowly, though it burns.",
+       "b": "Chosen. Messages from the brain hold back the reflex to drop it."
+      },
+      {
+       "f": "You plan your route to school and decide where to turn.",
+       "b": "Chosen. Planning is a thinking job, which uses many regions."
+      },
+      {
+       "f": "You stand at the edge of a pool and decide whether to jump in.",
+       "b": "Chosen. You weigh things up before you act."
+      }
+     ]
+    },
+    {
+     "kind": "board",
+     "title": "Track, to draw by hand: 12 squares in a row from Start to Finish",
+     "items": [
+      "Draw 12 squares in a row. Write Start at the left of square 1 and Finish at the right of square 12.",
+      "Write the words Reflex, Learnt and Chosen on a small card for each player, to hold up when they answer."
+     ]
+    }
+   ],
+   "rules": [
+    "A reflex is a quick automatic response with a short path that does not need the brain to decide. A learnt reflex is a response that practice has made automatic. A chosen action is one you decide to do.",
+    "Each player has a paper token on Start of a track of 12 squares. Shuffle the 24 cards and put them face down.",
+    "The reader draws a card and reads the front aloud. The reader does not show the back.",
+    "Every other player says one word, Reflex, Learnt or Chosen, and why in one short sentence. They may hold up a word card at the same moment.",
+    "The reader reads the back. A player who said the right word moves 2 squares. A player who said a different word that the back says is also fair, and who argued it well, moves 1 square.",
+    "The next player to the left becomes the reader. Pass the cards on.",
+    "The first token to reach Finish wins. If the cards run out first, the token that is farthest ahead wins. If tokens are level, the players win together.",
+    "With two players, the reader reads and the other player answers. Swap each card.",
+    "After the game, talk about the card that was hardest to decide. A reflex can become a learnt skill, and a new driver and an old driver can do the same action in different ways."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Draw the track of 12 squares. Cut out the 24 cards. Shuffle them. Put a paper token for each player on Start. Read the three words together.",
+     "say": "A reflex is fast and automatic. A learnt reflex is a response that practice has made automatic. A chosen action is one you decide to do.",
+     "kid": "Draw the track. Cut out the cards. Put your tokens on Start.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for another day."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play. The reader reads a card. The other players say a word and a reason. The reader reads the back. Right answers move 2 squares, and a fair different answer that was argued well moves 1.",
+     "say": "Is it a reflex, a learnt reflex or a chosen action? What is your reason? Could another answer be fair?",
+     "kid": "Read a card. Say Reflex, Learnt or Chosen. Move your token.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A goalkeeper starts to dive before the ball is kicked. Which word fits?",
+       "good": [
+        "Learnt, because practice has taught her to predict from early clues.",
+        "Learnt, though Chosen is also fair, because the dive was decided in advance."
+       ]
+      }
+     ],
+     "think": "Which card was hardest to decide, and why?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Finish the game. Say who won. Talk about which card made the two of you disagree.",
+     "say": "Which card would you change? What would make a reflex into a learnt skill?",
+     "kid": "Say who won. Talk about the hardest card.",
+     "adult": false
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Nerve cells, speed, reflexes and reaction time (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know the parts of a nerve cell, how fast messages travel, what a reflex is and what a ruler drop measures.",
+   "items": [
+    {
+     "t": "fill",
+     "p": "The long fibre of a nerve cell that sends a message on is called the ____.",
+     "a": [
+      "axon"
+     ],
+     "why": "The axon is the long fibre. The short branches that receive messages are the dendrites.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each part to its job.",
+     "pairs": [
+      [
+       "dendrite",
+       "receives messages"
+      ],
+      [
+       "axon",
+       "sends the message on"
+      ],
+      [
+       "myelin",
+       "a fatty wrapping that speeds the pulse"
+      ],
+      [
+       "synapse",
+       "the gap where a chemical passes the message"
+      ]
+     ],
+     "a": "as given",
+     "why": "A neuron receives messages through its dendrites and sends them along its axon. Myelin speeds the pulse, and a synapse is the gap between cells.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put the path of a reflex in order.",
+     "a": [
+      "A sensor in the skin fires",
+      "A sensory neuron carries the pulse to the spinal cord",
+      "A synapse in the spinal cord passes it on",
+      "A motor neuron carries it to a muscle",
+      "The muscle shortens"
+     ],
+     "why": "A reflex arc is short: in through a sensory neuron, across a synapse or two in the spinal cord, and out through a motor neuron.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A nerve message is a small electrical pulse.",
+     "a": true,
+     "why": "True. A pulse is made by charged particles, called ions, moving in and out through the cell's skin.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A message travels 0.6 metres along an arm nerve at 100 metres per second. How many seconds does it take?",
+     "a": "0.006",
+     "why": "0.6 ÷ 100 = 0.006 seconds, which is six thousandths of a second.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A doctor taps below your kneecap and your leg kicks. Which statement is true?",
+     "opts": [
+      "The brain decides to kick",
+      "The message crosses a single synapse in the spinal cord",
+      "The leg kicks with no nerves involved"
+     ],
+     "a": 1,
+     "why": "A knee jerk is a reflex. The path is short, so the leg moves before the brain has decided anything.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each action into reflex or chosen.",
+     "cats": [
+      "Reflex",
+      "Chosen"
+     ],
+     "items": [
+      [
+       "eyelids shutting when something flies at your face",
+       "Reflex"
+      ],
+      [
+       "picking a mango at a stall",
+       "Chosen"
+      ],
+      [
+       "a foot lifting from a sharp stone",
+       "Reflex"
+      ],
+      [
+       "writing your name",
+       "Chosen"
+      ],
+      [
+       "a sneeze when dust tickles the nose",
+       "Reflex"
+      ],
+      [
+       "deciding which road to cross by",
+       "Chosen"
+      ]
+     ],
+     "a": "as given",
+     "why": "A reflex is an automatic response with a short path. A choice is made by the thinking parts of the brain.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Catch A fell 15 centimetres, or 0.17 seconds. Catch B fell 20 centimetres, or 0.20 seconds. Which was quicker?",
+     "opts": [
+      "Catch A",
+      "Catch B",
+      "They were the same"
+     ],
+     "a": 0,
+     "why": "A shorter fall means a shorter time. A fall of 15 centimetres is 0.17 seconds, which is quicker than 0.20 seconds.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "The farther the ruler falls before you catch it, the ____ your reaction time.",
+     "a": [
+      "longer"
+     ],
+     "why": "The ruler speeds up as it falls, so a longer fall means more time passed before your fingers closed.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Reaction time is one fixed number for each person.",
+     "a": false,
+     "why": "False. It changes with the signal, with tiredness, with how many choices there are and with practice.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says we use only a tenth of our brain. Which reply is best?",
+     "opts": [
+      "Yes, the rest is saved for emergencies",
+      "Scans show activity all through the brain over a day",
+      "Only while we sleep"
+     ],
+     "a": 1,
+     "why": "Scans show that the whole brain is active over a day, even in sleep. The tenth idea is a myth.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A friend says 'people with bigger heads must be cleverer'. Write one reply with a reason.",
+     "lines": 3,
+     "a": "A good answer says brain size mostly follows body size. It may use a whale's large brain or a crow's small one that solves puzzles.",
+     "why": "Brain size cannot rank how well anyone thinks. Neurons packed densely, connections and practice all matter.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a nerve cell. Label the dendrites, the cell body, the axon and the gap to the next cell.",
+     "a": "A cell body with short tree-like branches (dendrites) on one side and one long thread (axon) leaving on the other. At the end of the axon, a small gap (synapse) to a second cell.",
+     "why": "The picture shows how a message passes along one cell and crosses a gap to the next.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Do plants think? Two views.",
+     "views": [
+      {
+       "who": "A researcher who studies plant signals (an imagined view)",
+       "says": "Plants sense, send signals, remember and change what they do. That is a kind of thinking spread through the whole body."
+      },
+      {
+       "who": "A plant scientist who is cautious (an imagined view)",
+       "says": "Plant signals are real, but slower and less organised than nerve signals. Plants have nothing like a brain, so the word thinking misleads."
+      }
+     ],
+     "ask": "What would you need to see in a plant before you called that thinking?",
+     "a": "Answers vary. A strong answer says what thinking means to them, and what evidence would settle it, such as learning that lasts or choosing between options.",
+     "why": "Scientists disagree because the word thinking has no final definition. Both views start from the same facts.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists have shown exactly why brain activity comes with an inner experience.",
+     "a": false,
+     "why": "False. Scientists can link experiences to patterns of activity, but nobody can yet explain why there is an experience at all.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Fall times, reflex paths and what changes reaction (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to work with numbers from the ruler drop, to draw a reflex arc and to weigh how reaction time changes.",
+   "items": [
+    {
+     "t": "count",
+     "p": "Time = square root of (2 × distance in metres ÷ 9.8). Find the time for a 20 centimetre fall, in seconds.",
+     "a": "0.2",
+     "why": "20 centimetres is 0.2 metres. 2 × 0.2 ÷ 9.8 is about 0.041, and the square root is about 0.20 seconds.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "At 100 metres per second, how long does a message take to travel 1.5 metres?",
+     "opts": [
+      "0.15 seconds",
+      "0.015 seconds",
+      "1.5 seconds"
+     ],
+     "a": 1,
+     "why": "1.5 ÷ 100 = 0.015 seconds. If you chose 0.15, you divided by 10.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A pulse in a thin bare fibre travels about 1 metre each second. A path of 1.3 metres takes about ____ seconds.",
+     "a": [
+      "1.3"
+     ],
+     "why": "1.3 ÷ 1 = 1.3 seconds. This is why slow fibres carry the dull ache that comes after the sharp pain.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each part of the brain to its job.",
+     "pairs": [
+      [
+       "cerebrum",
+       "sensing, moving, speaking and thinking"
+      ],
+      [
+       "cerebellum",
+       "smoothing and timing movements"
+      ],
+      [
+       "brainstem",
+       "joining the brain to the spinal cord and keeping breathing going"
+      ],
+      [
+       "glia",
+       "feeding neurons and making myelin"
+      ]
+     ],
+     "a": "as given",
+     "why": "The brain has parts with different jobs, and they work together.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A reflex path usually has fewer synapses than a path through the thinking parts of the brain.",
+     "a": true,
+     "why": "True. Fewer synapses mean less time, because each synapse takes about a thousandth of a second.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of a ruler catch in order.",
+     "a": [
+      "Light from the falling ruler enters the eye",
+      "Sensor cells in the eye fire",
+      "The brain works out that the ruler is moving and chooses to grip",
+      "Pulses run down the spinal cord and out along the arm",
+      "The finger muscles shorten"
+     ],
+     "why": "The message goes in, is worked on, goes out, and the muscles act. Each step takes a little time.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A driver reads a phone message and brakes late for a child on the road. What is the best explanation?",
+     "opts": [
+      "Doing two things at once slows reaction",
+      "The brakes work slower on that day",
+      "Phones make eyes slower"
+     ],
+     "a": 0,
+     "why": "Doing two things at once slows everyone's reaction. The brain must switch between tasks.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A scooter covers 10 metres a second. Braking starts 1 second late. How far is that? What should the gap ahead be?",
+     "lines": 3,
+     "a": "10 metres before braking starts. The gap to the vehicle ahead must be longer than 10 metres, and longer still if the rider is tired or the road is wet.",
+     "why": "A longer gap gives time to react. This is why warning signs are put before bends and schools.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each factor by how it usually changes reaction time.",
+     "cats": [
+      "Makes it longer",
+      "Makes it shorter"
+     ],
+     "items": [
+      [
+       "being very tired",
+       "Makes it longer"
+      ],
+      [
+       "doing two things at once",
+       "Makes it longer"
+      ],
+      [
+       "choosing among four buttons",
+       "Makes it longer"
+      ],
+      [
+       "practice at the same task",
+       "Makes it shorter"
+      ],
+      [
+       "expecting the signal",
+       "Makes it shorter"
+      ],
+      [
+       "a sound instead of a sight, usually",
+       "Makes it shorter"
+      ]
+     ],
+     "a": "as given",
+     "why": "Practice, expecting the signal and sound or touch usually shorten reaction. Tiredness, doing two things and many choices lengthen it.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A crow's brain is the size of a walnut, yet crows solve puzzles in steps. What helps explain this?",
+     "opts": [
+      "Crows have two brains",
+      "Puzzles for crows are easy",
+      "Birds pack their neurons very densely"
+     ],
+     "a": 2,
+     "why": "A small brain can hold many neurons packed close together. Size alone does not tell how well a being thinks.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A person with a bigger brain is cleverer than a person with a smaller one.",
+     "a": false,
+     "why": "False. Brain size mostly follows body size. Among people, brain size does not tell how well anyone thinks.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "An octopus keeps most of their neurons in the arms. What does that suggest about whether thinking needs a single brain?",
+     "lines": 4,
+     "a": "It suggests that sensing and working things out can be spread through a body. An arm can explore a crack while the head attends to something else, so one central brain is not the only layout.",
+     "why": "Nervous systems come in many shapes. What an octopus feels is not known to anyone.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Does Libet's experiment show that free choice is an illusion?",
+     "views": [
+      {
+       "who": "Benjamin Libet and others who read it this way (an imagined view)",
+       "says": "Brain activity began before volunteers noticed a wish to move, so the brain starts a movement before we feel that we choose."
+      },
+      {
+       "who": "Aaron Schurger and others (an imagined view)",
+       "says": "The early activity may be ordinary background rise and fall in the brain, and the movement happens when it crosses a level. Nothing was decided early."
+      }
+     ],
+     "ask": "Which reading seems stronger to you? What other test could you try?",
+     "a": "Answers vary. A strong answer notes that judging the moment of a wish is hard and that a tiny meaningless movement may not stand for real choices.",
+     "why": "Scientists and philosophers still argue about what the experiment shows.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a reflex arc for a finger leaving a hot pot, from sensor to muscle. Add an arrow to the brain.",
+     "a": "A fingertip sensor, a line up the arm, a short line out to a muscle, and an arrow to the brain.",
+     "why": "The short path moves the hand at once, and a copy of the message goes on to the brain, which is why the pain comes after.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Five catches fell 12, 14, 15, 17 and 22 centimetres. Find the middle value. Take 15 centimetres as 0.17 seconds.",
+     "a": "15 centimetres, 0.17 seconds",
+     "why": "Put them in order: 12, 14, 15, 17, 22. The third is 15, which the table gives as 0.17 seconds.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Speed, evidence and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to compare nerve speeds, check a test for fairness and weigh questions about the brain that nobody has settled.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why is a nerve pulse far slower than electricity in a copper wire?",
+     "opts": [
+      "Nerves are much longer than wires",
+      "Nerves carry no electricity at all",
+      "Ions must pass through gates along the fibre, which takes time"
+     ],
+     "a": 2,
+     "why": "A nerve pulse is made by ions moving through gates in the cell's skin at each spot, one after the other. In a wire, nothing has to open and close.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A 1.3 metre message takes 0.013 seconds in a fast fibre. How long does it take in a fibre 100 times slower?",
+     "a": "1.3",
+     "why": "A fibre 100 times slower takes 100 times as long. 0.013 × 100 = 1.3 seconds.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Falls of 5 and 20 centimetres take 0.10 and 0.20 seconds. A fall 4 times as long takes ____ times as long.",
+     "a": [
+      "2",
+      "two"
+     ],
+     "why": "The ruler speeds up as it falls, so the time grows with the square root of the distance. 4 times the distance is 2 times the time.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why must the person who drops the ruler vary the wait before each drop?",
+     "opts": [
+      "So the catcher cannot guess the moment and start early",
+      "So the ruler falls faster",
+      "So the table works better"
+     ],
+     "a": 0,
+     "why": "If the wait is always the same, the catcher predicts the drop and the test measures a guess and not a reaction.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A skilled batter reacts faster than a beginner on a plain button test.",
+     "a": false,
+     "why": "False. Studies find that experts are not much quicker on plain tests. Their advantage is in reading early clues from the bowler's body.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A fast ball reaches the batter in under half a second. Why can the batter not just wait and watch?",
+     "lines": 4,
+     "a": "Reaction alone takes about a fifth of a second, and the swing takes more time. If the batter waited, the ball would be past. The batter must predict from the bowler's arm and the first part of the flight.",
+     "why": "Reacting is too slow for fast events, so skilled players predict.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each person to their work.",
+     "pairs": [
+      [
+       "Suzana Herculano-Houzel",
+       "counted about 86 billion neurons"
+      ],
+      [
+       "Eleanor Maguire",
+       "found a larger region for finding the way in taxi drivers"
+      ],
+      [
+       "Paul Broca",
+       "linked a region on the left side to producing speech"
+      ],
+      [
+       "Alice Lee",
+       "found no link between skull size and achievement"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each found something about the brain by measuring and comparing carefully.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Do beings with other kinds of signals, such as a slime mould, think?",
+     "views": [
+      {
+       "who": "Researchers who say yes (an imagined view)",
+       "says": "A slime mould finds the shortest path to food and changes what they do with experience. That is a kind of thinking, done with chemical signals."
+      },
+      {
+       "who": "Researchers who say no (an imagined view)",
+       "says": "This is automatic response by simple rules. Thinking should be kept for animals with brains."
+      }
+     ],
+     "ask": "What would you need to see before you used the word thinking? What would settle the matter?",
+     "a": "Answers vary. A strong answer says what they mean by thinking and what test would count, and notes that the word has no final definition.",
+     "why": "Both views accept the same facts, and they disagree about the word.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which would count as explaining consciousness, and not only linking it to the brain?",
+     "opts": [
+      "Finding which region is busy during a taste",
+      "Showing why the activity feels like something",
+      "Counting the neurons in that region"
+     ],
+     "a": 1,
+     "why": "Scientists can already find which regions are busy. Nobody has explained why the activity comes with an inner experience.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "In Libet's test, brain activity rose before volunteers reported a wish to move. Give two explanations that people have offered.",
+     "lines": 4,
+     "a": "One is that the brain starts a movement before we feel that we choose. Another is that the early activity is ordinary background rise and fall, and that judging the moment of a wish is hard.",
+     "why": "The experiment has more than one reading, so scientists still argue.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw three nervous systems: an octopus, a jellyfish and an earthworm. Show where the neurons are in each.",
+     "a": "An octopus with many neurons in the eight arms and some in the head. A jellyfish with a net of neurons through the body. An earthworm with a cord along the body and a swelling in each segment.",
+     "why": "Nervous systems come in different layouts. Sensing and learning do not need one head brain.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "In a reflex, a copy of the message also travels up to the brain.",
+     "a": true,
+     "why": "True. That is why you feel the pain after your hand has already moved.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A scooter covers 10 metres each second. A rider's reaction takes 0.2 seconds. How far does it go in that time?",
+     "a": "2",
+     "why": "10 × 0.2 = 2 metres before the rider's body even begins to respond.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Five catches fell 14, 15, 15, 16 and 30 centimetres. Which is the best number to report?",
+     "opts": [
+      "15 cm, the middle value, which ignores the odd catch",
+      "18 cm, the average, because it uses every catch",
+      "30 cm, the longest"
+     ],
+     "a": 0,
+     "why": "One catch of 30 may be a slip. The middle value is not pulled by it. The average of 18 is dragged up by the odd one.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Write one fair question about the mind that nobody can answer yet. Say how you might start to find out.",
+     "lines": 4,
+     "a": "A fair open question, such as why brain activity feels like something, whether plants have experiences, or how a memory is stored. A way in could be comparing brain scans with reports, or testing a plant's learning.",
+     "why": "An open question is one that careful scientists cannot yet answer. A start is a test or comparison that gives evidence.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which part of a nerve cell sends a message on to the next cell?",
+   "opts": [
+    "The axon, a long fibre",
+    "The dendrites, the short branches",
+    "The myelin wrapping"
+   ],
+   "a": 0,
+   "why": "The axon is the long fibre that sends the message on. The dendrites receive messages, and myelin only speeds the pulse.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "What crosses the tiny gap between two nerve cells at most synapses?",
+   "opts": [
+    "A spark of electricity",
+    "A drop of blood",
+    "A chemical"
+   ],
+   "a": 2,
+   "why": "At most synapses the electrical pulse stops, and a chemical crosses the gap to start a new pulse.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A thick wrapped fibre and a thin bare fibre both run from your toe. Which carries the message faster?",
+   "opts": [
+    "The thin bare fibre, because it is shorter",
+    "The thick wrapped fibre, because the pulse jumps along the wrapping",
+    "Both are equally fast, because nerves are instant"
+   ],
+   "a": 1,
+   "why": "Myelin lets the pulse jump from gap to gap, so wrapped fibres are much faster. Nerves are not instant.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A message travels 1.2 metres along a nerve at 60 metres each second. How long does the trip take?",
+   "opts": [
+    "0.02 seconds",
+    "0.2 seconds",
+    "2 seconds"
+   ],
+   "a": 0,
+   "why": "Time is distance divided by speed. 1.2 ÷ 60 = 0.02 seconds.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Your hand pulls back from a hot pan before you feel the pain. Why?",
+   "opts": [
+    "The pain message travels backwards",
+    "Your hand is faster than your brain",
+    "The reflex path turns round in the spinal cord, with few synapses"
+   ],
+   "a": 2,
+   "why": "The short path saves time. A copy of the message goes on to the brain, which is why the pain comes later.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is a reflex?",
+   "opts": [
+    "Choosing a mango at the market",
+    "The pupil shrinking in bright light",
+    "Writing your name"
+   ],
+   "a": 1,
+   "why": "A reflex is an automatic response that does not wait for a decision. Choosing and writing are done on purpose.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A ruler falls 10 centimetres before you catch it, and a table says that is 0.14 seconds. What does 0.14 seconds measure?",
+   "opts": [
+    "How fast the ruler was thrown",
+    "How long the ruler is",
+    "The time from the drop to your fingers closing"
+   ],
+   "a": 2,
+   "why": "The ruler falls faster and faster, so the distance it fell tells the time that passed between the drop and your catch.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why take five tries and use the middle value in a ruler drop test?",
+   "opts": [
+    "One try may be a fluke, and the middle value resists it",
+    "Five tries make your hands faster",
+    "The ruler gets shorter each time"
+   ],
+   "a": 0,
+   "why": "One try can be a fluke. The middle of five is not pulled by an odd catch.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A cricketer cannot react in time to a fast ball. What does the brain do instead?",
+   "opts": [
+    "Waits for the ball to arrive",
+    "Uses early clues to predict where the ball will go",
+    "Closes the eyes"
+   ],
+   "a": 1,
+   "why": "Reaction takes a fifth of a second or more, and the ball does not wait. A skilled brain predicts from early clues.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which change most likely makes reaction time longer?",
+   "opts": [
+    "Doing two things at once",
+    "Practising the task",
+    "Knowing the signal is about to come"
+   ],
+   "a": 0,
+   "why": "Doing two things at once, tiredness and many choices slow reaction. Practice and expecting the signal shorten it.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A whale's brain is bigger than a person's. What does this tell us about cleverness?",
+   "opts": [
+    "Whales are cleverer than people",
+    "Small brains are never clever",
+    "Brain size mostly follows body size, so it cannot rank beings"
+   ],
+   "a": 2,
+   "why": "Big bodies have big brains. A crow with a walnut-sized brain solves puzzles, so size cannot rank who thinks well.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which part of the brain smooths and times movements?",
+   "opts": [
+    "The cerebrum",
+    "The cerebellum",
+    "The brainstem"
+   ],
+   "a": 1,
+   "why": "The cerebellum smooths and times movements. The cerebrum senses, moves, speaks and thinks, and the brainstem keeps breathing going.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A slime mould finds the shortest path through a maze. What is the fairest conclusion?",
+   "opts": [
+    "They sense and respond, but whether that is thinking is debated",
+    "Slime moulds are cleverer than people",
+    "The maze was too easy"
+   ],
+   "a": 0,
+   "why": "A slime mould senses and responds using signals through the single giant cell. Scientists disagree on whether to call that thinking.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Scientists can show which brain region is busy when you taste a mango. What can they not yet explain?",
+   "opts": [
+    "Which region is busy",
+    "Whether brains use energy",
+    "Why the activity comes with an inner experience"
+   ],
+   "a": 2,
+   "why": "Linking activity to an experience is possible. Explaining why there is an experience at all is an open question.",
+   "outcome": 7
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Watch a friend's eyes when they step from a dim place into daylight. Notice the dark centre of the eye getting smaller without them deciding anything.",
+   "art": "A child squinting as she steps out of a doorway into bright light."
+  },
+  {
+   "text": "Next time dust or a strong smell makes you sneeze, notice how little warning you get. Think about which path the message took.",
+   "art": "A child sneezing as dust floats in a sunbeam."
+  },
+  {
+   "text": "Watch a cricket or carrom player in a game. Notice where they look just before the ball or the striker arrives.",
+   "art": "A batter's eyes following a bowler's arm."
+  },
+  {
+   "text": "Look at the road signs and speed bumps before a school or a bend. Notice how far ahead of the hazard they are placed, and ask why.",
+   "art": "A road with a warning sign well before a school."
+  },
+  {
+   "text": "Listen to a group of musicians or a school choir. Notice how they stay together without waiting to hear each other's notes.",
+   "art": "A school choir with a teacher keeping time."
+  },
+  {
+   "text": "Watch a baby, if you meet one, grip a finger placed in their palm. Notice that no one taught them how.",
+   "art": "A baby's hand closed round a grown-up's finger."
+  }
+ ],
+ "applications": [
+  "Doctors use an EEG to record the faint electrical rhythms of the brain from the scalp. It helps to study sleep and to find where seizures start.",
+  "A cochlear implant has a microphone outside the ear and tiny wires in the inner ear that send pulses to the hearing nerve. Many Deaf people use sign languages and some choose not to have an implant, and both are good ways to live.",
+  "Road engineers place warning signs and bumps well before a school or a bend, to give drivers the reaction time they need.",
+  "Cricket coaches teach batters to read the bowler's arm and the first part of the ball's flight, because reacting alone would be too slow.",
+  "Physiotherapists use practice and mirrors to help the brain redraw its map after an injury or the loss of a limb. The brain changes with use.",
+  "If someone is knocked out, cannot be woken, or has a fit that does not stop, call 112 first. Calling early is care, and nobody is blamed for it."
+ ],
+ "ask_kids": [
+  "In your ruler test, which signal gave the shortest fall for you? What might explain that?",
+  "When you are asleep, which parts of you are still working? Who is in charge of them?",
+  "If every sight and sound reaches you a little late, what does the word 'now' mean?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the neuron get a job at the post office?",
+   "a": "It was good at passing messages across the gap."
+  },
+  {
+   "j": "What did the reflex say to the brain?",
+   "a": "'Sorry, I could not wait for you.'"
+  },
+  {
+   "j": "Why did the ruler arrive late for the reaction test?",
+   "a": "It was always falling behind."
+  },
+  {
+   "j": "Why do nerves make good friends?",
+   "a": "They always pass on the good news."
+  },
+  {
+   "j": "Why did the slime mould win the maze race?",
+   "a": "It took the shortest path and had no brain to argue about it."
+  },
+  {
+   "j": "What do you call a jellyfish with a good idea?",
+   "a": "A net gain."
+  },
+  {
+   "j": "Why did the octopus do so well in drawing?",
+   "a": "Eight arms, each with its own ideas."
+  },
+  {
+   "j": "What did the pupil say to the bright light?",
+   "a": "'I will keep this short.'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A message travels from the toe to the brain, 1.3 metres. In a fast fibre the speed is 100 metres per second, and in a slow fibre it is 1 metre per second. Find the time in each, and how many times longer the slow fibre takes.",
+   "answer": "0.013 seconds in the fast fibre and 1.3 seconds in the slow one. The slow fibre takes 100 times as long.",
+   "explain": "Time is distance divided by speed. Fast: 1.3 ÷ 100 = 0.013 seconds. Slow: 1.3 ÷ 1 = 1.3 seconds. 1.3 ÷ 0.013 = 100.",
+   "math_unit": "math.measurement-basics.standard-units.L4",
+   "context": "This problem uses the speeds of two kinds of nerve fibre to find how long a message takes to travel the same distance.",
+   "why_maths": "Dividing distance by speed explains why a stubbed toe gives a sharp pain at once and a dull ache a second later."
+  },
+  {
+   "problem": "Imagine a child's catches. Sight: 15, 18, 15, 17, 16 centimetres. Touch: 13, 14, 14, 15, 16 centimetres. Find each middle value. Take 14 centimetres as about 0.17 seconds and 16 as about 0.18 seconds. Is the gap bigger than the wobble?",
+   "answer": "Sight: middle 16 centimetres, about 0.18 seconds. Touch: middle 14 centimetres, about 0.17 seconds. The difference is about 0.01 seconds, which is smaller than the wobble.",
+   "explain": "Order sight: 15, 15, 16, 17, 18, so the middle is 16. Order touch: 13, 14, 14, 15, 16, so the middle is 14. The two times differ by about 0.01 seconds. The catches in one row vary by 2 to 3 centimetres, which is 0.02 to 0.03 seconds, so the gap is smaller than the try-to-try wobble.",
+   "math_unit": "math.data.bar-charts.L4",
+   "context": "This problem uses a made-up set of catches to compare two signals, and checks whether a gap is bigger than the wobble in the results.",
+   "why_maths": "Scientists compare a gap with the spread of the results. A gap smaller than the spread may be only a fluke, and more tries are needed."
+  },
+  {
+   "problem": "A fast bowler sends the ball at 140 kilometres per hour over 18 metres. Find the speed in metres per second and the time the ball takes. Then say whether the batter has time to wait and react if reaction takes about 0.2 seconds and the swing takes about 0.2 seconds more.",
+   "answer": "About 39 metres per second and about 0.46 seconds. The batter needs about 0.4 seconds in all, which leaves almost nothing, so the batter must predict.",
+   "explain": "140 × 1,000 ÷ 3,600 is about 38.9 metres per second. 18 ÷ 38.9 is about 0.46 seconds. Reaction plus swing is about 0.2 + 0.2 = 0.4 seconds, so only about 0.06 seconds is left. The batter needs to begin early.",
+   "math_unit": "math.measurement-basics.standard-units.L4",
+   "context": "This problem changes kilometres per hour to metres per second and compares the time of the ball with the time the brain needs.",
+   "why_maths": "Changing units lets us compare the ball's time with the brain's time. The sum shows why a skilled batter must predict and cannot wait."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.mind.L4",
+  "title": "Messages, Fast and Slow",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How a nerve sends a message: an animation of the pulse and the synapse",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see an electrical pulse run along an axon and a chemical cross a synapse.",
+   "check": "Not yet found. Check that it shows a pulse and a chemical and does not say that nerves are like wires."
+  },
+  {
+   "title": "The ruler drop reaction test explained",
+   "channel": "to be found",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how the falling ruler turns a distance into a time, and why the partner varies the wait.",
+   "check": "Not yet found. Check that it does not rank people by their times."
+  },
+  {
+   "title": "Octopus arms that think for themselves",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see an octopus arm explore a crack and to hear how most of their neurons sit in the arms.",
+   "check": "Not yet found. Check that it does not claim to know what an octopus feels."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-ruler",
+   "item": "A flat 30 centimetre ruler marked in centimetres",
+   "kind": "tool",
+   "why": "For the Ruler Drop Test and the reaction ruler challenge. A plastic or wooden ruler costs about Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler+plastic",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Mark centimetres on a strip of card, using any ruler as a guide."
+  },
+  {
+   "id": "b-mirror",
+   "item": "A small hand mirror",
+   "kind": "tool",
+   "why": "For the mirror tracing project. About Rs 30 to 100.",
+   "url": "https://www.amazon.in/s?k=small+hand+mirror",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use a shiny steel plate or the camera of a phone showing a mirror image."
+  },
+  {
+   "id": "b-card",
+   "item": "A few sheets of thick card or old cardboard",
+   "kind": "material",
+   "why": "For the reaction ruler challenge and the game cards. About Rs 5 to 20 a sheet.",
+   "url": "https://www.amazon.in/s?k=chart+paper+white",
+   "used_in": [
+    "ch1",
+    "g1"
+   ],
+   "plan": "Use the back of a cereal box or an old notebook cover."
+  },
+  {
+   "id": "b-pencils",
+   "item": "A small set of coloured pencils or crayons",
+   "kind": "tool",
+   "why": "For drawing nervous systems and the brain map. About Rs 40 to 100.",
+   "url": "https://www.amazon.in/s?k=coloured+pencils+12",
+   "used_in": [
+    "a2",
+    "a4"
+   ],
+   "plan": "Use an ordinary pencil and mark the neurons with a different shading."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing: 4 pages for the game cards and up to 6 pages for the worksheets",
+   "kind": "printing",
+   "why": "The game needs 24 cards cut out. At a print shop this costs about Rs 2 to 5 a page.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the 24 cards by hand onto small pieces of card, and write the worksheets on notebook paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a nerve cell called?",
+   "a": "A neuron."
+  },
+  {
+   "q": "What is a reflex arc?",
+   "a": "The short path of a reflex: sensor, sensory neuron, spinal cord, motor neuron and muscle."
+  },
+  {
+   "q": "Name the three main parts of the brain.",
+   "a": "The cerebrum, the cerebellum and the brainstem."
+  },
+  {
+   "q": "What is reaction time?",
+   "a": "The wait between a signal reaching your sensors and your body answering on purpose."
+  },
+  {
+   "q": "What is a conditioned reflex?",
+   "a": "A reflex that the body has learnt by experience."
+  },
+  {
+   "q": "Why can we not rank brains by size?",
+   "a": "Brain size mostly follows body size, and a small brain can hold many tightly packed neurons."
+  },
+  {
+   "q": "What does neuroplasticity mean?",
+   "a": "The brain's ability to change its connections with what a person does and learns."
+  }
+ ],
+ "warm": {
+  "words": [
+   "BRAIN",
+   "NERVE",
+   "PULSE",
+   "REACT",
+   "SIGHT"
+  ],
+  "quiz": [
+   [
+    "Your brain has three main parts: the cerebrum, the cerebellum and the brainstem.",
+    true,
+    "These three parts do different jobs, and they work together."
+   ],
+   [
+    "The brain feels pain when a surgeon touches it.",
+    false,
+    "The brain has no pain sensors, so surgeons can operate on it while the patient is awake."
+   ],
+   [
+    "Practice can change your brain.",
+    true,
+    "The paths you use grow stronger, and regions can change size."
+   ],
+   [
+    "Some people are left-brained and others are right-brained.",
+    false,
+    "Scans of more than a thousand people found no sign of this, and people use both halves."
+   ],
+   [
+    "A cut-off octopus arm can still pull away from a pinch for a while.",
+    true,
+    "The arm's own neurons run the response."
+   ],
+   [
+    "Reflexes need the brain to decide first.",
+    false,
+    "A reflex path turns round in the spinal cord, so the answer comes before any decision."
+   ],
+   [
+    "Your eyes show you the world exactly as it is, with no delay.",
+    false,
+    "Every sight reaches you a little after it happened."
+   ],
+   [
+    "A stronger touch is signalled by bigger pulses.",
+    false,
+    "Pulses are all the same size. A stronger touch gives more pulses each second."
+   ],
+   [
+    "A jellyfish has a net of neurons and no brain in a head.",
+    true,
+    "Sensing and learning do not need one particular layout."
+   ],
+   [
+    "A cochlear implant sends pulses straight to the hearing nerve.",
+    true,
+    "A microphone picks up sound, and tiny wires in the inner ear send matching pulses."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Axon",
+     "Dendrite",
+     "Synapse",
+     "Pupil"
+    ],
+    "Pupil",
+    "The first three belong to nerve cells. The pupil is the dark opening in the eye."
+   ],
+   [
+    [
+     "Knee jerk",
+     "Blink",
+     "Sneeze",
+     "Writing your name"
+    ],
+    "Writing your name",
+    "The first three are reflexes. Writing is a chosen action."
+   ],
+   [
+    [
+     "Sight",
+     "Touch",
+     "Sound",
+     "Sleep"
+    ],
+    "Sleep",
+    "The first three are signals the body senses. Sleep is a state of the body."
+   ],
+   [
+    [
+     "Octopus",
+     "Jellyfish",
+     "Earthworm",
+     "Pebble"
+    ],
+    "Pebble",
+    "The first three are animals with nerves. A pebble is not alive."
+   ],
+   [
+    [
+     "EEG",
+     "Cochlear implant",
+     "Pacemaker",
+     "Compass"
+    ],
+    "Compass",
+    "The first three are devices that read or send electrical signals in the body."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a3"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "a3",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a4",
+   "ch1",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

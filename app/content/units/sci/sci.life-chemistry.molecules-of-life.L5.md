@@ -1,13 +1,13 @@
 # The molecules of life: carbohydrates, lipids, proteins and nucleic acids, and what each does in a living body
 `sci.life-chemistry.molecules-of-life.L5`
 
-**Summary.** A silkworm eats only mulberry leaves and spins silk. A calf drinks only milk and grows horns, hooves and muscle. How does one kind of food turn into so many different things? In this lesson you meet the four families of large molecules that every living being is built from: carbohydrates, lipids, proteins and nucleic acids. You learn what each family does, how a body takes food molecules apart and builds its own, and why a banyan, a bacterium and you all use the same four.
+**Summary.** A silkworm eats only mulberry leaves and spins silk, and a calf drinks only milk and grows horns, hooves and muscle. How does one kind of food turn into so many different things? In this lesson you meet the four families of large molecules that every living being is built from: carbohydrates, lipids, proteins and nucleic acids. You learn what each family does, how a body takes food apart and builds its own, and why a banyan, a bacterium and you all use the same four.
 
-**Intro.** *Press a peeled groundnut hard onto a piece of paper and rub. Hold the paper up to the window. Why has a clear spot appeared where the nut was, and why does it not dry away like a water spot?* The clear spot is oil, and oil is one of four families of molecules that living bodies are built from. A molecule is a group of atoms joined together. The groundnut plant made that oil to feed a seed. Your body makes oils and fats too, and uses them for more than you might guess. Today you will test foods from your kitchen to see which families are in them. Then you will follow each family into a living cell and find out what work its molecules do there.
+**Intro.** *Press a peeled groundnut hard onto a piece of paper and rub. Hold the paper up to the window. Why has a clear spot appeared where the nut was, and why does it not dry away like a water spot?* The clear spot is oil, and oil is one of four families of molecules that living bodies are built from. A molecule is a group of atoms joined together. The groundnut plant made that oil to feed a seed. Your body makes oils and fats too, and uses them for more than you might guess. Today you will test foods from your kitchen to see which families are in them. Then you will follow each family into a living cell and find out what work the molecules of each family do there.
 
 ## Learning outcomes
 0. I can name the four families of large molecules in living beings: carbohydrates, lipids, proteins and nucleic acids.
-1. I can say that three of the families are long chains made of small units joined together, and name the unit of each.
+1. I can say that three of the families are long chains made of small units joined together, and name the small building block of each.
 2. I can give one job of each family in a living body and one food in which each is plentiful.
 3. I can explain why starch and cellulose are so different though both are made of glucose.
 4. I can explain that a protein's job depends on its folded shape, and say what heat or acid does to that shape.
@@ -22,15 +22,16 @@
 - **Protein**: A family of molecules made of chains of amino acids that fold into working shapes. *e.g.* The white of an egg, the curd in dal and your own muscles are rich in protein.
 - **Nucleic acid**: A family of molecules made of chains of nucleotides that carry instructions. DNA and RNA are nucleic acids. *e.g.* The instructions for building a mango tree are written in a nucleic acid inside every cell.
 - **Polymer**: A very long molecule made by joining many small units one after another. *e.g.* A starch chain is a polymer of glucose, like a garland is a string of flowers.
-- **Monomer**: One small unit that joins with others to make a polymer. *e.g.* One glucose is a monomer of starch, and one amino acid is a monomer of a protein.
+- **Monomer**: One small building block that joins with others to make a polymer. *e.g.* One glucose is a monomer of starch, and one amino acid is a monomer of a protein.
 - **Digestion**: Taking food apart into small units that are small enough to pass from the gut into the blood. *e.g.* When you chew roti, the starch begins to be cut into sugars in your mouth.
 - **Sugar**: A small carbohydrate that tastes sweet and dissolves in water. *e.g.* The sweetness in sugarcane juice comes from sugars.
+- **Energy**: A number scientists work out for anything that can make a change happen, such as a moving ball, a hot pan or a lump of sugar. Science can count energy and has no final answer to what energy is. *e.g.* A rolling ball has energy. It can push a second ball and make that ball roll too.
 - **Glucose**: The sugar that nearly every cell uses for energy and that plants make in their leaves. *e.g.* Your blood carries glucose to every cell all day.
 - **Sucrose**: Table sugar, made of one glucose joined to one fructose. *e.g.* Sugar from sugarcane or beet is sucrose.
 - **Lactose**: The sugar in milk, made of one glucose joined to one galactose. *e.g.* A glass of milk holds lactose.
-- **Starch**: A chain of glucose that plants store as fuel, with every unit facing the same way. *e.g.* Rice, ragi, potato and tapioca are all full of starch.
+- **Starch**: A chain of glucose that plants store as fuel, with every glucose facing the same way. *e.g.* Rice, ragi, potato and tapioca are all full of starch.
 - **Glycogen**: A chain of glucose that animals store as fuel, mostly in the liver and muscles. *e.g.* Between meals, your liver cuts glucose off glycogen and sends it into your blood.
-- **Cellulose**: A chain of glucose in which every second unit is flipped, so the chain runs straight and strong. *e.g.* A cotton shirt, a coir mat and paper are mostly cellulose.
+- **Cellulose**: A chain of glucose in which every second glucose is flipped, so the chain runs straight and strong. *e.g.* A cotton shirt, a coir mat and paper are mostly cellulose.
 - **Fibre**: Strands of cellulose and other tough plant material that pass through the gut. *e.g.* The strings in a drumstick pod are fibre.
 - **Chitin**: A tough carbohydrate found in the outer skin of insects and in the walls of fungal cells. *e.g.* The hard shell of a beetle holds chitin.
 - **Fat**: A lipid that stores energy and is solid at room temperature. *e.g.* Ghee is a fat that is solid on a cold morning.
@@ -42,6 +43,7 @@
 - **Cholesterol**: A lipid with four small rings that every animal cell needs in the membrane. *e.g.* Your liver makes most of the cholesterol your body uses.
 - **Hormone**: A messenger molecule that travels in the blood and tells cells what to do. *e.g.* Insulin is a hormone that tells cells to take in glucose.
 - **Vitamin**: A small molecule that a body needs in tiny amounts to keep working. *e.g.* Sunlit skin makes vitamin D.
+- **Mineral**: A simple substance, such as salt, calcium or iron, that a body needs and that is not built from chains of carbon. *e.g.* The calcium in your bones is a mineral.
 - **Amino acid**: One of the twenty small units that join in chains to make proteins. *e.g.* Digestion cuts the protein in dal into single amino acids.
 - **Essential amino acid**: An amino acid that a body cannot make for itself and must get from food. *e.g.* Milk, eggs, fish, soya and combinations of grains with pulses supply them.
 - **Fold**: To bend into a particular shape. A protein chain folds into one exact shape within a fraction of a second. *e.g.* A strip of paper folded into an origami crane has a fixed shape.
@@ -67,37 +69,35 @@
 
 ## Explanations
 ### A living body is mostly water plus four families of large carbon molecules · *defined*
-**Definition:** The four families of large molecules found in all living beings are carbohydrates, lipids, proteins and nucleic acids. Together with water and some minerals, they make up almost all of any living body.
+**Definition:** The four families of large molecules found in all living beings are carbohydrates, lipids, proteins and nucleic acids. Together with water and some minerals, which are simple substances such as salt and calcium, they make up almost all of any living body.
 
 Take any living being: a tulsi plant, a crow, a mushroom, a bacterium, you. Chemists who take a tiny sample apart find the same list every time. Most of the sample is water. In a grown human body, roughly 60 parts in every 100 by weight are water. Nearly all the rest belongs to four families of molecules built around chains and rings of carbon atoms. Carbohydrates are the sugars and the chains made from sugars. Lipids are the fats, oils and waxes. Proteins are chains that fold into working shapes. Nucleic acids, DNA and RNA, carry instructions. Each family has its own jobs, and no living being manages without all four.
 - e.g. In a bacterium such as E. coli, about 70 parts in 100 are water. More than half of what is left is protein.
 - e.g. A grain of rice is mostly carbohydrate, with some protein, a little lipid, and DNA in every cell.
-- e.g. Another lesson, on carbon, explains why carbon atoms can build such long chains and rings.
 ### Three of the four families are chains: small units joined end to end · *defined*
 **Definition:** A polymer is a long molecule made of many small units, called monomers, joined in a chain. Large carbohydrates, proteins and nucleic acids are polymers. Lipids are not long chains of repeating units.
 
 A garland is made by threading flowers one after another. Cells build their largest molecules the same way. Sugar units join to make starch. Amino acids join to make a protein. Nucleotides join to make DNA and RNA. Each time two units join, the cell removes one molecule of water from between them. To take a chain apart, the cell does the reverse and adds a water molecule back at each link. That is what digestion is: adding water to food chains, link by link, until only the small units are left. The small units are small enough to pass from your gut into your blood.
 - e.g. One starch molecule can hold thousands of glucose units.
 - e.g. When a grain of dry rice is cooked, water enters and the starch swells. The cutting of the chains into single sugars happens later, in your mouth and gut.
-- e.g. The lessons on polymers look at long-chain molecules in plastic, rubber and wool.
 ### Carbohydrates begin with sugars, and glucose is the sugar nearly every cell uses for energy · *defined*
 **Definition:** Carbohydrates are molecules made of carbon, hydrogen and oxygen atoms, built from one or more sugar units. Glucose is a sugar with six carbon atoms.
 
-The smallest carbohydrates are single sugars. Glucose is the most common. Plants make glucose in their leaves from carbon dioxide, water and sunlight. Your blood carries glucose to every cell, all day and all night. A cell joins glucose with oxygen and uses the energy given out. Other sugars are close relatives. Fructose is the main sugar of ripe fruit and honey. Table sugar, called sucrose, is one glucose joined to one fructose. The sugar in milk, called lactose, is one glucose joined to a sugar called galactose. All of these taste sweet because your tongue has sensors that fit small sugar molecules.
+The smallest carbohydrates are single sugars. Glucose is the most common. Plants make glucose in their leaves from carbon dioxide, water and sunlight. Your blood carries glucose to every cell, all day and all night. A cell joins glucose with oxygen and uses the energy given out. Energy is a number scientists can count for anything that can make a change happen, and science has no final answer to what energy is. Other sugars are close relatives. Fructose is a main sugar of ripe fruit and honey. Table sugar, called sucrose, is one glucose joined to one fructose. The sugar in milk, called lactose, is one glucose joined to a sugar called galactose. All of these taste sweet because your tongue has sensors that fit small sugar molecules.
 - e.g. Sugarcane and palm trees send sucrose through their sap. Jaggery is that sap boiled down.
-- e.g. Babies of all mammals make an enzyme, lactase, that splits lactose. Many grown people around the world make less of this enzyme, and that is an ordinary difference between bodies.
+- e.g. Mammal babies make an enzyme, lactase, that splits lactose. Many grown people around the world make less of this enzyme, and that is an ordinary difference between bodies.
 - e.g. Curd holds less lactose than milk, because the bacteria who set the curd have turned some lactose into sour lactic acid.
 ### Starch and glycogen are glucose chains for storing fuel · *defined*
 **Definition:** Starch is a carbohydrate made of many glucose units joined in chains that coil and branch. Plants store glucose as starch. Animals and fungi store glucose as a similar, more branched chain called glycogen.
 
-A plant makes more glucose on a sunny day than the plant can use. Loose glucose would dissolve and draw water into the cell. So the plant joins the glucose units into starch, which packs into dry grains. Rice, ragi, wheat, potato and tapioca are all places where a plant has stored starch for a seed or a new shoot. Your body keeps a store as well. Your liver and muscles hold glycogen, about enough to run your body for a day. Between meals, the liver cuts glucose off the glycogen chains and sends the glucose into the blood. Starch does not taste sweet, because whole chains are too big to fit the sweet sensors on your tongue.
+A plant makes more glucose on a sunny day than the plant can use. Loose glucose would dissolve and draw water into the cell. So the plant joins the glucose units into starch, which packs into dry grains. Rice, ragi, wheat, potato and tapioca are all places where a plant has stored starch for a seed or a new shoot. Your body keeps a store as well. Your liver and muscles hold glycogen, enough to keep you going for many hours. Between meals, the liver cuts glucose off the glycogen chains and sends the glucose into the blood. Starch does not taste sweet, because whole chains are too big to fit the sweet sensors on your tongue.
 - e.g. Chew a mouthful of plain rice or roti for a full minute. It usually begins to taste slightly sweet, because an enzyme in saliva is cutting starch into sugars.
 - e.g. A drop of iodine solution from a first-aid box turns blue-black on starch. The iodine slips inside the coils of the starch chain.
 - e.g. A sprouting ragi seed breaks down their starch to feed the tiny growing root.
 ### Cellulose is also a glucose chain, but a different link makes a strong fibre instead of a food store · *defined*
 **Definition:** Cellulose is a carbohydrate made of glucose units joined in straight chains. The chains lie side by side and hold on to each other, forming strong fibres. Cellulose makes the walls of plant cells.
 
-Starch and cellulose are both made of nothing but glucose. In starch every unit faces the same way, and the chain coils. In cellulose every second unit is flipped over, and the chain runs straight. Straight chains pack side by side into fibres that water cannot easily pull apart. So one small change in the link gives two very different materials. One becomes idli and the other becomes a cotton shirt. Wood, paper, coir, jute and the strings in a drumstick pod are mostly cellulose. Your enzymes fit the starch link and cannot cut the cellulose link. So cellulose passes through you as fibre, which feeds the bacteria living in your gut.
+Starch and cellulose are both made of nothing but glucose. In starch every glucose faces the same way, and the chain coils. In cellulose every second glucose is flipped over, and the chain runs straight. Straight chains pack side by side into fibres that water cannot easily pull apart. So one small change in the link gives two very different materials. One becomes idli and the other becomes a cotton shirt. Wood, paper, coir, jute and the strings in a drumstick pod are mostly cellulose. Your enzymes fit the starch link and cannot cut the cellulose link. So cellulose passes through you as fibre, which feeds the bacteria living in your gut.
 - e.g. A cow cannot cut cellulose by her own enzymes either. Microbes living in her stomach do the cutting, and she lives on what they make.
 - e.g. Termites eat wood with the help of microbes in their gut.
 - e.g. Chitin is a close relative of cellulose with nitrogen added. Chitin makes the hard outer skin of a beetle and the cell walls of a mushroom.
@@ -127,18 +127,18 @@ Not every lipid is a fat. Waxes are lipids that stay solid and shed water. A lot
 ### Proteins are chains of amino acids, and there are twenty kinds of amino acid to choose from · *defined*
 **Definition:** A protein is a large molecule made of one or more chains of amino acids. An amino acid is a small molecule containing carbon, hydrogen, oxygen and nitrogen. Living beings build proteins from twenty kinds of amino acid.
 
-Starch is a chain of one unit repeated. A protein is a chain in which each place can hold any one of twenty different units. That changes everything. With the 26 letters of English you can write a shopping list or a poem. With twenty amino acids, a cell can write a chain that becomes silk, or one that becomes a muscle fibre, or one that digests milk. The order decides which. Chains differ in length too. Insulin, a small protein that tells cells to take in glucose, has 51 amino acids. The longest protein in your muscles has more than 30,000. Your body makes many tens of thousands of different proteins.
-- e.g. A chain of only 5 amino acids can be ordered in 20 × 20 × 20 × 20 × 20 ways, which is 32 lakh different chains.
+Starch is a chain of one building block repeated. A protein is a chain in which each place can hold any one of twenty different units. That changes everything. With the 26 letters of English you can write a shopping list or a poem. With twenty amino acids, a cell can write a chain that becomes silk, or one that becomes a muscle fibre, or one that digests milk. The order decides which. Chains differ in length too. Insulin, a small protein that tells cells to take in glucose, has 51 amino acids. The longest protein in your muscles has more than 30,000. Your body makes many tens of thousands of different proteins.
+- e.g. A chain of only 5 amino acids can be ordered in 20 × 20 × 20 × 20 × 20 ways. That is 32 lakh different chains.
 - e.g. Hair, nails, a peacock's feather and a rhinoceros's horn are all made mainly of proteins called keratins.
 - e.g. The word protein was first used in 1838. It comes from a Greek word meaning 'of first rank'.
 ### A protein works because of its folded shape, and heat or acid can undo the fold · *defined*
 **Definition:** A protein chain folds into a particular three-dimensional shape that is set by the order of its amino acids. When a protein loses this shape, the protein is said to be denatured and usually stops working.
 
-A protein chain does not stay straight. Within a fraction of a second after being made, most chains fold into coils, flat sheets and loops, and then into one exact shape. Some amino acids avoid water and tuck inside. Others face outward. The shape gives the protein pockets and grips that fit other molecules, and that fit is how the protein does a job. Heat shakes the fold apart. This is what you see when clear egg white turns solid and white in a pan. The chains have unfolded and tangled together. Acid does the same to milk. A squeeze of lemon makes the milk protein clump into paneer.
-- e.g. A high fever is dangerous partly because some of the body's proteins begin to lose their shape when they get too hot.
+A protein chain does not stay straight. Within a fraction of a second after being made, most chains fold into coils, flat sheets and loops, and then into one exact shape. Some amino acids avoid water and tuck inside. Others face outward. The shape gives the protein pockets and grips that fit other molecules, and that fit is how the protein does a job. Heat shakes the fold apart. This is what you see when clear egg white turns solid and white in a pan. The chains have unfolded and tangled together. Acid does the same to milk. A squeeze of lemon splits hot milk, and the clumps are pressed into paneer.
+- e.g. A very high fever is dangerous partly because some of the body's proteins begin to lose their shape when they get too hot.
 - e.g. In sickle cell disease, one amino acid out of 146 in a chain of the oxygen-carrying protein is different. That one change can make red blood cells bend out of shape. Many people in India and Africa live with this condition.
-- e.g. In Chennai in 1963, G. N. Ramachandran with C. Ramakrishnan and V. Sasisekharan worked out which bends a protein chain can and cannot make. Their map, called the Ramachandran plot, is still used to check every new protein structure.
-- **Christian Anfinsen, an American biochemist, in experiments around 1960:** He unfolded an enzyme and watched the chain fold back correctly by themselves when conditions were restored. He concluded that the order of amino acids alone holds all the information for the shape.
+- e.g. In Madras, now called Chennai, in 1963, G. N. Ramachandran with C. Ramakrishnan and V. Sasisekharan worked out which bends a protein chain can and cannot make. Their map, called the Ramachandran plot, is still used to check every new protein structure.
+- **Christian Anfinsen, an American biochemist, in experiments around 1960:** He unfolded an enzyme and watched the chains fold back correctly on their own once conditions were restored. He concluded that the order of amino acids alone holds all the information for the shape.
 - **Cell biologists since the 1980s:** Inside a crowded cell, many chains need helper proteins, called chaperones, to fold correctly and not stick to their neighbours. So the order sets the shape, but the cell often has to help the chain get there.
 - **The teams behind the computer programs AlphaFold and Rosetta, honoured with the Nobel Prize in Chemistry in 2024:** Computers trained on known proteins can now predict most shapes from the order of amino acids. Predicting a shape is not the same as understanding how the chain finds that shape so fast, and that part is still being studied.
 ### Proteins do most of the work in a cell: speeding reactions, carrying, building, moving, defending and signalling · *defined*
@@ -146,15 +146,15 @@ A protein chain does not stay straight. Within a fraction of a second after bein
 
 If you ask what is doing a job inside a living body, the answer is nearly always a protein. Enzymes are proteins that speed up reactions. Carrier proteins move things about. Haemoglobin, the red protein in your blood, carries oxygen from your lungs to your toes. Structural proteins give strength. Collagen holds your skin, bones and tendons together, and is the most plentiful protein in your body. Two proteins called actin and myosin slide past each other to shorten a muscle. That is how you lift a spoon. Antibodies are proteins that grip one particular germ and mark that germ for removal. Some hormones, such as insulin, are proteins that carry messages.
 - e.g. A spider's web and a silkworm's cocoon are both made of protein spun from liquid into thread.
-- e.g. In 1954 in Chennai, G. N. Ramachandran and Gopinath Kartha proposed that collagen is three chains twisted together like a rope. Later work by others refined the model, and the three-chain rope is accepted.
+- e.g. In 1954 in Madras, now Chennai, G. N. Ramachandran and Gopinath Kartha proposed that collagen is three chains twisted together like a rope. Later work by others refined the model, and the three-chain rope is accepted.
 - e.g. A venus flytrap digests a trapped insect with enzymes, as your stomach does with food.
 ### Enzymes: each one fits one job and makes one reaction go thousands of times faster · *defined*
 **Definition:** An enzyme is a molecule made by a living cell that speeds up one particular reaction without being used up. Nearly all enzymes are proteins.
 
-Left alone in water at body temperature, starch would take years to break into sugars. With the enzyme amylase from saliva, the breaking starts within seconds. Each enzyme has a pocket shaped to hold one kind of molecule. The enzyme grips that molecule, bends its bonds a little, and the reaction happens. Then the enzyme lets go and takes the next one. One enzyme molecule can handle many thousands of molecules every second. Because the fit is so exact, the enzyme that cuts starch does nothing to protein, and the enzyme that cuts protein does nothing to fat. A cell controls its chemistry by deciding which enzymes to make.
+Left alone in water at body temperature, starch would take years to break into sugars. With the enzyme amylase from saliva, the breaking starts within seconds. Each enzyme has a pocket shaped to hold one kind of molecule. The enzyme grips that molecule, bends the bonds a little, and the reaction happens. Then the enzyme lets go and takes the next one. Some enzyme molecules handle thousands of molecules every second. Because the fit is so exact, the enzyme that cuts starch does nothing to protein, and the enzyme that cuts protein does nothing to fat. A cell controls its chemistry by deciding which enzymes to make.
 - e.g. Raw pineapple and raw papaya hold enzymes that cut proteins. Cooks use papaya paste to soften meat for this reason.
 - e.g. Washing powders sold as 'bio' have enzymes that cut the proteins and fats in food stains.
-- e.g. Kamala Sohonie studied enzymes in plants at Cambridge in the 1930s and is widely described as the first Indian woman to earn a PhD in a science subject. She later studied the food value of Indian foods.
+- e.g. Kamala Sohonie studied enzymes in plants at Cambridge in the 1930s. She is widely described as the first Indian woman to earn a PhD in a science subject. She later studied the food value of Indian foods.
 ### Protein in food: your body needs nine amino acids from outside, and many kinds of plate supply them · *defined*
 **Definition:** An essential amino acid is one that a body cannot make and must get from food. Humans have nine essential amino acids. The body makes the other eleven from other molecules.
 
@@ -169,7 +169,7 @@ It is easy to picture a body as a finished building that food only fuels, the wa
 - e.g. The cells lining your gut are replaced every few days. Red blood cells last about four months.
 - e.g. Most of the proteins in your liver are taken apart and replaced within days or weeks.
 - e.g. The hard enamel of your teeth is one of the few parts that is hardly renewed at all.
-- **The Taittiriya Upanishad:** The text teaches that all beings on earth are born from food, live by food and pass into food at the end. It names the body 'the self made of food'. The sages reached this by reflection and not by tracing atoms.
+- **The Taittiriya Upanishad:** The text teaches that all beings on earth are born from food, live by food and pass into food at the end. It names the body 'the self made of food'. The sages reached this by thinking and not by tracing atoms.
 - **The Charaka Samhita, an early text of Ayurveda:** This text teaches that the body is the product of food. It describes food being changed step by step into the tissues of the body by an inner fire of digestion.
 - **Rudolf Schoenheimer, in his lectures published in 1942:** He called his finding 'the dynamic state of body constituents'. The measurement shows that atoms are exchanged. It does not say anything about a self.
 ### Nucleic acids carry the instructions: three letters of DNA or RNA stand for one amino acid · *defined*
@@ -178,7 +178,6 @@ It is easy to picture a body as a finished building that food only fuels, the wa
 A protein's job depends on the order of the amino acids. Something must remember that order. DNA molecules do. Each DNA chain is written in four kinds of nucleotide, known by the letters A, T, G and C. A cell copies one stretch of DNA into RNA, a close relative that can leave the cell's centre. The cell then reads the RNA three letters at a time. Each group of three stands for one amino acid. Four letters taken three at a time give 64 groups, which is more than enough for twenty amino acids. So most amino acids have several spellings. In the 1960s, Marshall Nirenberg, Har Gobind Khorana and others worked out which group means which amino acid.
 - e.g. Khorana was born in a village in Punjab, in what was then British India. He made RNA chains with known repeating letters and saw which amino acids they produced. He shared the Nobel Prize in 1968.
 - e.g. The DNA in one human cell holds about 300 crore pairs of letters. Stretched out, the chains would be about 2 metres long.
-- e.g. The lessons on DNA and RNA tell how the twisted-ladder shape was found and how a cell copies DNA.
 ### One nucleotide, ATP, carries energy around every cell · *defined*
 **Definition:** ATP is a nucleotide with three phosphate groups in a row. Cells use ATP to carry energy from the reactions that give energy out to the reactions that need energy put in.
 
@@ -190,18 +189,18 @@ Nucleotides are not only letters. One of the four RNA letters, with two extra ph
 **Definition:** A ribosome is a tiny machine found in every cell that reads an RNA message and joins amino acids in the order the message gives. Ribosomes are made of RNA and proteins together.
 
 An RNA copy of a gene is only a list. Something has to read the list and build the chain. That is the work of ribosomes. An RNA message threads through a ribosome like a tape. For each group of three letters, a small helper RNA brings the matching amino acid. The ribosome joins that amino acid to the growing chain and moves on three letters. A bacterium's ribosome adds about 15 to 20 amino acids every second. One cell can hold many thousands of ribosomes. In about 2000, scientists finally saw the ribosome atom by atom. They found a surprise: the part that joins the amino acids is made of RNA and not of protein.
-- e.g. Venkatraman Ramakrishnan, born in Chidambaram in Tamil Nadu, shared the Nobel Prize in Chemistry in 2009 with Ada Yonath of Israel and Thomas Steitz of the United States for showing the structure of the ribosome.
+- e.g. Venkatraman Ramakrishnan was born in Chidambaram in Tamil Nadu. In 2009 he shared the Nobel Prize in Chemistry with Ada Yonath of Israel and Thomas Steitz of the United States, for showing the structure of the ribosome.
 - e.g. Ada Yonath began trying to make crystals of ribosomes around 1980, when many scientists thought this could not be done.
 - e.g. Several antibiotics work by jamming the ribosomes of bacteria. Human ribosomes are a little different, so they keep working.
 ### The four families are often joined to one another, as in the sugars that mark your blood group · *defined*
 **Definition:** A glycoprotein is a protein with sugar chains attached. A glycolipid is a lipid with sugar chains attached. Many molecules on the surface of cells are of these joined kinds.
 
-The four families are a way of sorting, and cells do not keep them apart. The outside of every cell in your body is covered in short sugar chains. Each chain is fixed to a protein or a lipid in the membrane. Other cells read these chains by touch, the way fingers read Braille. Your blood group is one such label. People with group A have one kind of sugar at the tip of a chain on their red blood cells. People with group B have a slightly different sugar there. People with group AB have both, and people with group O have neither. A hospital checks these sugars before giving blood, because the body's defences react to an unfamiliar one.
+The four families are a way of sorting, and cells do not keep them apart. The outside of every cell in your body is covered in short sugar chains. Each chain is fixed to a protein or a lipid in the membrane. Other cells read these chains by touch, the way fingers read Braille. Your blood group is one such label. People with group A have one kind of sugar at the tip of a chain on their red blood cells. People with group B have a slightly different sugar there. People with group AB have both, and people with group O have neither of these two. A hospital checks these sugars before giving blood, because the body's defences react to an unfamiliar one.
 - e.g. Fats travel in your watery blood packed inside small parcels of protein and lipid, called lipoproteins.
 - e.g. The slippery coat on a fish and the mucus in your nose are made of proteins carrying a great many sugar chains.
-- e.g. Many viruses and bacteria find the cell they infect by gripping a particular sugar chain on its surface.
+- e.g. Many viruses and bacteria find the cell they infect by gripping a particular sugar chain on the surface of the cell.
 ### Every living being uses the same four families and nearly the same code · *defined*
-**Definition:** All known living beings store instructions in nucleic acids, build proteins from the same twenty amino acids with nearly the same genetic code, and enclose their cells in lipid membranes.
+**Definition:** All known living beings store instructions in nucleic acids. They build proteins from the same twenty amino acids, using nearly the same genetic code. Their cells are wrapped in lipid membranes.
 
 A tiger, a tamarind tree, a yeast cell and a bacterium in a hot spring look as different as things can. Their molecules are startlingly alike. All four store instructions in DNA with the same four letters. All read the instructions with ribosomes, using almost exactly the same code. All build proteins from the same twenty amino acids. All wrap their cells in lipid membranes and carry energy in ATP. A human gene placed in a bacterium is read correctly, and the bacterium makes the human protein. Most insulin used by people with diabetes is made this way. Biologists take this sameness as strong evidence that all life on Earth descends from the same ancestors, more than 350 crore years ago.
 - e.g. A virus is built from the same families: nucleic acid inside a protein coat, sometimes with a lipid wrapping. A virus uses a cell's ribosomes to make their proteins.
@@ -218,25 +217,25 @@ Hold up your two hands. They have the same parts, yet a left glove will not fit 
 ### Which came first? Proteins need nucleic acids to be built, and nucleic acids need proteins to be copied · *debated*
 In a cell today, DNA cannot be copied without enzymes, which are proteins. Proteins cannot be built without the instructions in DNA and RNA. Each needs the other. So how did either begin? In 1952 Stanley Miller, working with Harold Urey, passed sparks through a mixture of simple gases and water. Within days the water held several amino acids. Amino acids have since been found in meteorites and in samples brought back from asteroids. So the small units form by themselves, on Earth and in space. Joining them into chains that copy themselves is the hard part. No one has yet made that happen from simple beginnings. Scientists disagree about the most likely path.
 - e.g. In the early 1980s Thomas Cech and Sidney Altman found RNA molecules that act as enzymes. Before that, most scientists assumed only proteins could.
-- e.g. Samples from the asteroids Ryugu and Bennu, brought to Earth by Japanese and American spacecraft, were reported to hold amino acids and the letters used in DNA and RNA.
+- e.g. Japanese and American spacecraft brought samples from the asteroids Ryugu and Bennu to Earth. Reports say the samples hold amino acids and the letters used in DNA and RNA.
 - **Supporters of the 'RNA world', named by Walter Gilbert in 1986 after ideas of Carl Woese, Francis Crick and Leslie Orgel in the 1960s:** RNA can both store instructions and speed up reactions. So the first living systems may have used RNA for both jobs, with DNA and proteins added later. The RNA heart of the ribosome looks like a leftover from that time.
 - **Supporters of 'metabolism first', such as Günter Wächtershäuser and, more recently, Michael Russell and Nick Lane:** RNA is hard to make and falls apart easily. They think cycles of simple reactions came first, driven by energy at hot vents on the sea floor, and that the copying molecules came later.
-- **Scientists who think several things arose together, including the chemist John Sutherland:** His team showed that one set of simple starting chemicals, under ultraviolet light, can give the beginnings of RNA, amino acids and lipids at the same time. On this view there was no single 'first'.
+- **Scientists who think several things arose together, including the chemist John Sutherland:** His team showed that one set of simple chemicals, under ultraviolet light, can give the beginnings of RNA, amino acids and lipids together. On this view there was no single 'first'.
 ### Are these molecules alive? Science has no agreed definition of life · *idea*
-A dry enzyme in a bottle on a laboratory shelf does nothing. Add water and starch, and the enzyme cuts starch exactly as in a mouth. DNA in a tube sits unchanged for years. Put that DNA into a cell and a protein gets made. No single one of these molecules eats, grows or has young. Yet a cell is nothing but these molecules, with water and salts, working together. So where does life begin? Science does not have an agreed answer. Scientists use working definitions. One used by NASA says life is a chemical system that keeps itself going and can evolve. Every definition offered so far lets in something odd or leaves out something that seems alive. Living and non-living is a line that people draw. The molecules on both sides of that line sense, fit and respond. What would you count?
+A dry enzyme in a bottle on a laboratory shelf does nothing. Add water and starch, and the enzyme cuts starch exactly as in a mouth. DNA in a tube sits unchanged for years. Put that DNA into a cell and a protein gets made. No single one of these molecules eats, grows or has young. Yet a cell is nothing but these molecules, with water and salts, working together. So where does life begin? Scientists use working definitions, such as the one NASA uses: life is a chemical system that keeps itself going and can evolve. Every definition offered so far lets in something odd or leaves out something that seems alive. Living and non-living is a line that people draw. The molecules on both sides of that line sense, fit and respond. What would you count?
 - e.g. A virus outside a cell is as still as a grain of salt. Inside a cell, the virus has copies made of themselves and evolves.
 - e.g. A dried tardigrade or a dry seed can show no measurable activity for years and then carry on living when water returns.
 - **Most biologists:** Life is something that whole cells do. The molecules are parts, and a part of a living thing need not be alive, just as one wheel is not a bicycle.
-- **The Charvaka school of ancient India, as described by other schools:** Charvaka thinkers taught that awareness arises when the elements combine in a body, as the power to intoxicate arises when certain ingredients ferment together, though none of them has it alone. On this view life and mind are new properties of a mixture, and end when the mixture ends.
+- **The Charvaka school of ancient India, as described by other schools:** Charvaka thinkers taught that awareness arises when the elements combine in a body. Their picture was fermenting ingredients: together they gain the power to intoxicate, though none has it alone. On this view life and mind are new properties of a mixture, and end when the mixture ends.
 
 ## Mostly agreed
-- Each protein has one exact order of amino acids, the same in every copy. *How we know:* In the early 1950s in Cambridge, Frederick Sanger worked out the complete order of the 51 amino acids in insulin, piece by piece. Before this, many chemists thought proteins might be loose mixtures with no fixed order. Every protein examined since has had a definite order.
+- Every copy of one protein has its amino acids in exactly the same sequence. *How we know:* In the early 1950s in Cambridge, Frederick Sanger read the sequence of the 51 amino acids in insulin, piece by piece. Until then, many chemists thought proteins might be loose mixtures with no fixed sequence. Every protein read since has had its own fixed sequence.
 - Enzymes work outside living cells, so their action is chemistry and needs no separate 'life force'. *How we know:* In 1833 Anselme Payen and Jean-François Persoz in France took a substance out of sprouting barley that turned starch into sugar in a dish. In 1897 Eduard Buchner ground up yeast, filtered out every whole cell, and found the clear juice still fermented sugar.
-- DNA, and not protein, carries inherited instructions in cells. *How we know:* In 1944 Oswald Avery, Colin MacLeod and Maclyn McCarty in New York showed that pure DNA taken from one kind of bacterium could pass an inherited feature to another kind. Destroying the protein made no difference, and destroying the DNA stopped the change.
+- Plant oils and animal fats are built from the same kinds of parts: fatty acids joined to glycerol. *How we know:* In the early 1800s Michel Eugène Chevreul in France split animal fats and plant oils with alkali. He found the same two kinds of parts in each, glycerol and fatty acids. The fats differ in which fatty acids they hold and not in how they are built.
 
 ## How we found out
 **Friedrich Wöhler, William Prout, Friedrich Miescher, Oswald Avery, Colin MacLeod, Maclyn McCarty, Dorothy Hodgkin, Rosalind Franklin, 1827 to the 1950s.** Until the 1800s, most chemists believed that the substances of living bodies could be made only by a 'vital force' inside living things. It was a fair belief: nobody had ever made one in a flask. In 1828 Friedrich Wöhler in Germany made urea, a substance found in urine, from a mineral salt. Others followed, and the belief slowly faded. In 1827 William Prout in England sorted foods into three classes: sugary, oily and albuminous. These became carbohydrates, lipids and proteins. In 1869 Friedrich Miescher, working in Germany with pus from hospital bandages, found a new substance rich in phosphorus in the centres of cells. He named the new substance nuclein. This was the fourth family. For decades most scientists thought nuclein too plain to matter and expected proteins to carry inheritance. In 1944 Oswald Avery's team showed that DNA does. In the 1950s Dorothy Hodgkin in Oxford and others used X-rays to find the exact shapes of these molecules, and Rosalind Franklin's X-ray pictures revealed the shape of DNA.  
-*What people believed before:* People believed that the substances of living bodies needed a special life force to make them, and later that nucleic acids were too plain to carry inheritance.
+*What people believed before:* People believed that living bodies needed a special life force to make their substances. Later they believed that nucleic acids were too plain to carry inheritance.
 
 ## Challenging perspectives
 - **A protein alone, with no DNA or RNA, can carry information from one body to another and cause disease.** (Stanley Prusiner, from 1982; *accepted*)  
@@ -252,7 +251,7 @@ A dry enzyme in a bottle on a laboratory shelf does nothing. Add water and starc
 ## Roots
 You have met the four families of molecules that build every living body, and seen how food is taken apart and rebuilt. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In the Paper Window Test, a crushed groundnut and a drop of ghee left the same kind of clear spot. A plant made one fat and a cow made the other, and your body can use both. Your gut takes food chains apart into small units, and your cells join those units in your own order. So the units of your body have belonged to other living beings and will again. What is yours is the order, and that order is written in a code all life shares.  
+**Deep truth.** In the Paper Window Test, a crushed groundnut and a drop of ghee left the same kind of clear spot. A plant made one fat and an animal made the other, yet the paper treated them alike. The same families of molecules fill seeds, milk and you. Your gut takes food chains apart into small units, and your cells join those units in your own order. So the units of your body have belonged to other living beings and will again. What is yours is the order, and that order is written in a code all life shares.  
 *Habit it breaks:* We say 'my body' as if the body were a fixed stock of matter that belongs to one person. The label makes each living being look like a separate lump with an owner. The chemistry shows a pattern that matter passes through.  
 *Evidence:* Fat from a plant seed and fat from an animal's milk gave the same result on paper. Digestion breaks every food protein into the same twenty amino acids, and Schoenheimer's traced atoms were found built into the body within days.
 
@@ -262,14 +261,14 @@ You have met the four families of molecules that build every living body, and se
 
 You tested foods and found the same families in a seed and in milk. Then you learnt that a body takes those molecules apart and builds its own from the pieces, so that matter flows through every living being. A leaf becomes a caterpillar, and dal becomes a hand. The line between one body and the next is real for a while and crossed all the time. Consciousness is the ground from which matter and its patterns arise, and each living being is that ground taking a shape for a time. Many scientists do not take that last step, and their view is given below.
 
-- **Taittiriya Upanishad:** The text says that from food all beings are born, by food they live, and into food they pass. Near its end a sage sings in wonder that he is food, and he is the eater of food. (The chemistry says something close in its own words: the units of one body become the units of another, and each of us is both eater and, in time, eaten. The Upanishad goes further and speaks of a Self beyond the body of food, which chemistry does not address.)
+- **Taittiriya Upanishad:** The text says that from food all beings are born, by food they live, and into food they pass. Near its end a sage sings in wonder that he is food, and he is the eater of food. (The chemistry says something close in its own words. The units of one body become the units of another, and each of us is both eater and, in time, eaten. The Upanishad goes further and speaks of a Self beyond the body of food, which chemistry does not address.)
 - **Chandogya Upanishad, in the teaching of Uddalaka to his son Shvetaketu:** Uddalaka teaches that food, once eaten, is divided. The coarsest part leaves the body, the middle part becomes flesh, and the finest part becomes mind. (The details differ from modern findings. The shape of the idea is the same as this lesson's: food does not stay as food but is sorted and built into the eater.)
-- **Thich Nhat Hanh, a Vietnamese Buddhist teacher of the 20th century, in his teaching of 'interbeing':** He asks us to look at a sheet of paper and see the cloud, the rain, the tree and the logger in it. Without each of them the paper could not be. He says the paper 'inter-is' with them. (Look at a hand in the same way and the lesson supplies the list: the pulse plant, the cow, the soil bacteria who gave the plant nitrogen, the sunlight. The chemistry shows the connection is material, atom by atom.)
+- **Thich Nhat Hanh, a Vietnamese Buddhist teacher of the 20th century, in his teaching of 'interbeing':** He asks us to look at a sheet of paper and see the cloud, the rain, the tree and the logger in the paper. Without each of them the paper could not be. He says the paper 'inter-is' with them. (Look at a hand in the same way. The lesson supplies the list: the pulse plant, the cow, the soil bacteria who gave the plant nitrogen, the sunlight. The chemistry shows the connection is material, atom by atom.)
 - Science (settled): The molecules of a living body are continually replaced by molecules from food, while the form of the body stays.
 - Science (open): How the first self-copying molecules arose from simple chemistry is not known.
-- Other view, Physicalism, the view of most biologists, and the Buddha's teaching of anatta from a different direction: Most biologists say a person is this pattern of molecules and nothing beneath it. When the pattern stops, the person ends, and no ground of consciousness is needed to explain it. The Buddha's teaching of anatta, no fixed self, agrees that nothing unchanging is found in the flow, and does not replace it with a single ground either.
-- Practice, One mouthful, followed (3 min): At your next meal, take one mouthful and chew slowly, twenty times. Notice the taste change as you chew. Before you swallow, name where this food came from: which plant or animal, and what fed them. Swallow, and sit still for three breaths. Think: in a few hours, some of this will be part of my hand. Then look at your hand for a moment before you go on eating.
-- Ask: If every unit in your body is replaced over time, what is it that you call 'me'?
+- Other view, Physicalism, the view of most biologists, and the Buddha's teaching of anatta from a different direction: Most biologists say a person is this pattern of molecules and nothing beneath it. When the pattern stops, the person ends, and no ground of consciousness is needed to explain it. The Buddha's teaching of anatta, no fixed self, agrees that nothing unchanging is found in the flow. It does not put a single ground in its place either.
+- Practice, One mouthful, followed (3 min): At your next meal, take one mouthful and chew slowly, twenty times. Notice the taste change as you chew. Before you swallow, name where this food came from: which plant or animal, and what fed them. Swallow, and sit still for three breaths. Think: in a day or two, some of this may be part of my hand. Then look at your hand for a moment before you go on eating.
+- Ask: If the molecules in your body are all replaced over time, what is it that you call 'me'?
 - Ask: A tiger and a tulsi plant read the same code. What follows from that, if anything, for how we treat them?
 - Ask: Where would you put the line between living and not living, and what made you put it there?
 
@@ -280,8 +279,8 @@ You tested foods and found the same families in a seed and in milk. Then you lea
 - *big:* A banyan and a bacterium read the same code. Does that make them your relatives in the same sense that a cousin is? (hint: Ask what 'relative' means, and how far back you are willing to count.)
 - *deep:* DNA holds instructions, but a ribosome made by following those instructions is needed to read them. Which one is in charge? (hint: Look for other pairs where each needs the other, and ask if 'in charge' is the right question.)
 - *big:* A silkworm, a cow, a rice plant and a fish each turn very different food into the same twenty amino acids. What does that say about the idea of 'pure' and 'impure' foods? (hint: Follow one amino acid from a leaf to a body and see if anything about its source travels with it.)
-- *deep:* Enzymes fit their molecules exactly and fix their own mistakes. Is it fair to say an enzyme recognises something? (hint: Decide what you mean by 'recognise' when you use it about yourself.)
-- *big:* Many discoveries in this lesson came from people whose names were left out for years. Who decides whose name goes on a discovery? (hint: Think about who did the work, who wrote it up, and who was listened to.)
+- *deep:* Enzymes fit their molecules so exactly that each picks out one kind from a crowd. Is it fair to say an enzyme recognises something? (hint: Decide what you mean by 'recognise' when you use it about yourself.)
+- *big:* Some discoveries in this lesson, such as the shape of DNA, came partly from people whose names were left out for years. Who decides whose name goes on a discovery? (hint: Think about who did the work, who wrote it up, and who was listened to.)
 - *big:* If life on another world used different molecules, how would we know we had found life? (hint: List what you would look for that does not depend on any particular molecule.)
 
 ## Story: The Thread That Was a Leaf
@@ -388,7 +387,7 @@ The trays went on sounding like rain.
   *Child mode:* Hold each square to the light. Write what you see in the table.
   - Ask: Which foods left a clear spot that stayed, and what do they have in common? (good: Groundnut, coconut and ghee, and they all hold fat or oil.; Whatever the squares show, honestly.)
   - Ask: What can this test not tell us? (good: How much fat is in each food, or what kind.; Whether a faint or missing spot means no fat at all, because fat may be locked inside a food.; Anything about proteins or sugars.)
-  - Note: Fat foods such as groundnut, coconut and ghee should leave a see-through spot that stays, because the oil fills the tiny gaps between the fibres of the paper and lets more light through. Water should dry away. Rice, dal, banana and curd may leave a damp mark that fades, and curd may leave a faint spot. If spots are faint, use thinner paper such as a newspaper margin, press harder, and look again the next day. The test shows that fat is present, and says nothing about how much.
+  - Note: Fat foods such as groundnut, coconut and ghee should leave a see-through spot that stays. The oil fills the tiny gaps between the fibres of the paper and lets more light through. Water should dry away. Rice, dal, banana and curd may leave a damp mark that fades, and curd may leave a faint spot. If spots are faint, use thinner paper such as a newspaper margin, press harder, and look again the next day. The test shows that fat is present, and says nothing about how much.
   - Check: The square with one drop of water has no spot after 20 minutes. What does this control show? → **Water alone does not leave a lasting spot.**
 ### e2 · Acid and a protein: why hot milk splits (30 min)
 - **question:** When lemon juice or vinegar is added to hot milk, the milk splits into lumps and a watery liquid. What has happened to the proteins in the milk?
@@ -415,12 +414,12 @@ The trays went on sounding like rain.
   - Note: Cups A and B should split into soft white lumps and a thin yellowish watery liquid, within a minute or two. Cup C should stay smooth. If the lumps are small or few, stir in a little more acid. If nothing changes in 10 minutes, the milk was too cool or the acid was too little, so reheat and try again.
   - Wait: Watch for 10 minutes in all.
 - **e2s4 (6 min)**  
-  *Parent does:* Pour cup A through the clean cloth into the empty cup C, or through a strainer. Look at what stays on the cloth and what drips through. Press the lumps gently with a spoon.  
+  *Parent does:* Pour cup A through the clean cloth into a clean bowl, or through a strainer. Look at what stays on the cloth and what drips through. Press the lumps gently with a spoon.  
   *Parent says:* What stays on the cloth, and what goes through? What does this remind you of in the kitchen?  
   *Child mode:* Pour cup A through a cloth. Look at what stays and what goes through.
   - Ask: What do you call the lumps in the kitchen? (good: Paneer or curds, depending on the food.; The milk proteins clumped together.)
 - **e2s5 (4 min)**  
-  *Parent does:* Draw a protein chain folded into a ball for the milk, and a tangled mass for the lumps. Write what I think, what I saw and why.  
+  *Parent does:* Draw a protein chain folded into a ball for the milk, and a tangled knot for the lumps. Write what I think, what I saw and why.  
   *Parent says:* Milk proteins are folded chains. What did the acid do to the folds? What can this test not tell us?  
   *Child mode:* Draw a folded chain and a tangled chain. Write what I think, what I saw and why.
   - Ask: What did the acid do, and what can the test not tell us? (good: It undid the fold, so the chains clumped together.; It cannot show the chains themselves, which are far too small to see.; It cannot tell why an acid does this, only that it does.)
@@ -432,12 +431,12 @@ The trays went on sounding like rain.
 - **record:** Draw the three chains you made and the code key.
 - **a1s1 (7 min)**  
   *Parent does:* Thread 10 beads of the same colour onto the string and tie the ends. This is a starch chain. Say aloud what each bead is: one glucose. Then untie the chain and let the beads fall into a bowl. Dab a drop of water on the string where you untied it. This is digestion, which adds water at each link.  
-  *Parent says:* A starch chain is one unit repeated. What does your body need to do before the units can pass from the gut into the blood?  
+  *Parent says:* A starch chain is one building block repeated. What does your body need to do before the units can pass from the gut into the blood?  
   *Child mode:* Thread 10 beads of one colour. Untie the chain and dab water on the link.
   - Ask: What did digestion do to the chain? (good: It cut the chain into single units, one at a time, by adding water at each link.; It made units small enough to pass into the blood.)
-  - Note: Cells build a chain by taking out one water molecule at each join. Digestion adds one back at each link. The water drop is a reminder and not a measure.
+  - Note: Cells build a chain by taking out one water molecule at each join. Digestion adds one back at each link. The water drop is a reminder and not a measure. Beads are small parts, so keep them away from children under 5.
 - **a1s2 (8 min)**  
-  *Parent does:* Thread 12 beads in red, yellow, green and blue to make a DNA strip, in this order: red red red, green green blue, red yellow green, blue yellow red. Draw the code key on paper. Red red red is a blue bead, and green green blue is a red bead. Red yellow green is a green bead, and blue yellow red is a yellow bead. Read the strip three beads at a time. Pick one bead for each group and thread a new chain of four, in order.  
+  *Parent does:* Thread 12 beads in red, yellow, green and blue to make a DNA strip. Use this order: red red red, green green blue, red yellow green, blue yellow red. Draw the code key on paper. Red red red is a blue bead, and green green blue is a red bead. Red yellow green is a green bead, and blue yellow red is a yellow bead. Read the strip three beads at a time. Pick one bead for each group and thread a new chain of four, in order.  
   *Parent says:* The cell reads the instruction three letters at a time. Which four beads make your new protein? What happens if you read the strip two beads at a time?  
   *Child mode:* Make the DNA strip. Read it three beads at a time. Build the new chain with the key.
   - Ask: Why does the order of the groups matter? (good: A different order gives a different chain, and a different protein.; The chain comes out in the order the strip was read.)
@@ -521,7 +520,7 @@ The trays went on sounding like rain.
   *Parent says:* Which bowl has changed? Did bowl A hold its shape when you tilted it? What is the liquid on top?  
   *Child mode:* Look at both bowls. Tilt them gently. Write what you see. Do not taste anything.
   - Ask: What was different about bowl A and bowl B? (good: Bowl A set into a soft solid and bowl B stayed liquid.; Bacteria in the curd made acid, and the acid clumped the milk proteins.)
-  - Note: Bowl A should have set into soft curd with some thin liquid on top. Bowl B should still be liquid, although in hot weather it may also begin to turn sour from bacteria that came from the air. That would be a finding too. If A has not set after 24 hours, the starter was too old or the room too cold. Try again with fresh starter, in a warmer place.
+  - Note: Bowl A should have set into soft curd with some thin liquid on top. Bowl B should still be liquid, although in hot weather it may also begin to turn sour from bacteria that came from the air. That would be a finding too. If A has not set after 24 hours, the starter was too old or the room too cold. Try again with fresh starter, in a warmer place. If you miss day 2, cover bowl A and put it in the fridge as soon as you can. Do the straining the next day.
   - Wait: Leave the bowls overnight, for 8 to 16 hours.
 - **p1s3 (15 min)**  
   *Parent does:* Put 3 tablespoons of curd from bowl A in the middle of a clean cloth. Tie it up and hang it over a bowl for one hour, or sit it in a strainer over a bowl. Measure the watery liquid with a measuring cup. Draw the lumps and the liquid. Write what I think, what I saw and why.  
@@ -545,7 +544,7 @@ The trays went on sounding like rain.
   *Child mode:* Read the labels of eight foods. Copy the numbers into a table.
   - Ask: Which family gives the most energy for each gram, and which gives the quickest fuel? (good: Fat gives the most energy for each gram, and carbohydrate is the quickest to use.; Any answer with a reason from the labels.)
 - **ch1s2 (10 min)**  
-  *Parent does:* Plan a bag on paper. Write each food and its grams. Add the grams and check the total is 300 or less. For each food, write the grams of fat, carbohydrate and protein. A label that says 20 grams of fat for each 100 grams means that 50 grams of that food holds 10 grams of fat. Add up the fat, carbohydrate and protein for the whole bag.  
+  *Parent does:* Plan a bag on paper. Write each food and its grams. Add the grams and check the total is 300 or less. For each food, write the grams of fat, carbohydrate and protein. Read a label like this. If it says 20 grams of fat for each 100 grams, then 50 grams of that food holds 10 grams of fat. Add up the fat, carbohydrate and protein for the whole bag.  
   *Parent says:* How much of each family does your bag hold? Which part gives quick fuel and which gives long-lasting fuel?  
   *Child mode:* Write each food and its grams. Add the totals.
   - Note: Let the child choose. A plan can be made from roasted chana, jaggery, sesame, puffed rice, dried coconut and dates, or from any foods the family has. Do not rank the foods as good or bad.
@@ -577,9 +576,9 @@ The trays went on sounding like rain.
 6. (fill) A protein's job depends on its folded ____.  
    **Answer:** ['shape']. *Why:* The fold gives a protein pockets and grips that fit other molecules, and the fit is how it does a job.
 7. (order) Put these in order to show what your body does with the protein in a meal.  
-   **Answer:** ['Food protein is cut into single amino acids', 'Amino acids pass from the gut into the blood', 'A cell reads its instructions in DNA and RNA', 'The cell joins amino acids in a new order into its own protein']. *Why:* Digestion cuts the protein apart, the units travel in the blood, and the cell builds a new protein by following its own instructions.
-8. (truefalse) A mango tree and a mouse use completely different kinds of molecules.  
-   **Answer:** False. *Why:* False. Both use the same four families, store instructions in DNA, build proteins from the same twenty amino acids and carry energy in ATP.
+   **Answer:** ['Food protein is cut into single amino acids', 'Amino acids pass from the gut into the blood', 'A cell reads the instructions in DNA and RNA', 'The cell joins amino acids in a new order into a protein']. *Why:* Digestion cuts the protein apart, the units travel in the blood, and the cell builds a new protein by following the instructions in DNA.
+8. (truefalse) A mango tree and a mouse both store their instructions in DNA.  
+   **Answer:** True. *Why:* True. Both use DNA, build proteins from the same twenty amino acids and carry energy in ATP.
 9. (mcq) In the paper test, which would you choose as the control?  
    Options: A piece of banana / A smear of ghee / One drop of water  
    **Answer:** One drop of water. *Why:* A control shows what happens when the thing you are testing for is missing. Water dries away, so any lasting spot made by the others must come from something else.
@@ -591,7 +590,7 @@ The trays went on sounding like rain.
    Options: Salt crystals / Lipids / Nucleic acids  
    **Answer:** Salt crystals. *Why:* The four families are carbohydrates, lipids, proteins and nucleic acids. Salt is a small mineral and not a chain or a family of carbon molecules.
 13. (perspective) A family wants enough protein. How should they think about plant foods and animal foods?  
-   **Answer:** Answers vary. A strong answer says all three ways supply the nine amino acids that a body cannot make, and that no one way is the only right way. Families choose on grounds of habit, belief, cost and what is grown nearby.. *Why:* Plant foods and animal foods can each supply the amino acids a body needs. The views differ in how, and not in whether.
+   **Answer:** Answers vary. A strong answer says each of these ways can supply the nine amino acids a body cannot make. No one way is the only right way. Families choose on grounds of habit, belief, cost and what is grown nearby.. *Why:* Plant foods and animal foods can each supply the amino acids a body needs. The views differ in how, and not in whether.
 14. (count) A DNA strip has 12 letters, read three at a time. How many amino acids does it spell?  
    **Answer:** 4. *Why:* 12 ÷ 3 = 4. Each group of three letters stands for one amino acid.
 15. (write) Two chains made of the same unit can make very different materials. Give an example and say what changes.  
@@ -606,9 +605,9 @@ The trays went on sounding like rain.
    **Answer:** False. *Why:* False. Heat shakes a fold apart, and the chains tangle together. A new working shape is built by the cell's own machinery.
 4. (fill) Acid makes the proteins in hot milk clump into lumps called ____, and leaves a watery liquid.  
    **Answer:** ['curds', 'curd', 'paneer']. *Why:* The lumps are milk proteins that lost their folds. In the kitchen they are called curds or paneer, and the watery liquid is whey.
-5. (mcq) Two proteins have the same units in a different order. What is most likely?  
-   Options: They fold the same way / They are the same protein / They fold differently and do different jobs  
-   **Answer:** They fold differently and do different jobs. *Why:* The order of the units decides how the chain folds, and the fold decides the job. If you chose the first or the second, think of the same letters in a different order spelling a different word.
+5. (mcq) The enzyme amylase in your spit cuts starch. Which of these would amylase leave alone?  
+   Options: Starch in a grain of rice / Starch in a roti / A protein chain in dal  
+   **Answer:** A protein chain in dal. *Why:* Each enzyme has a pocket shaped for one kind of molecule. Amylase fits the link in starch, and it does nothing to a protein. If you chose the first or second, remember that both are starch.
 6. (order) Put these in order to show how a cell makes a protein.  
    **Answer:** ['A stretch of DNA is copied into RNA', 'The RNA threads through a ribosome', 'Matching amino acids are brought three letters at a time', 'The amino acids are joined into a chain, which folds']. *Why:* The instruction is copied, read and used to build a chain, which then folds into a working shape.
 7. (match) Match each to what it does.  
@@ -616,20 +615,20 @@ The trays went on sounding like rain.
 8. (count) A protein has 120 amino acids. How many letters of RNA code for it, with three letters for each amino acid?  
    **Answer:** 360. *Why:* 120 × 3 = 360. Each amino acid is spelled by a group of three letters.
 9. (write) Fed amino acids were soon built into animals' bodies. Why is a body more like a fountain than a building?  
-   **Answer:** The shape of the body stays, but the molecules it is made of are always leaving and being replaced from food. A fountain keeps its shape while the water in it changes.. *Why:* A strong answer says that the matter changes while the pattern stays, and does not say that the body is a fixed lump that food only fuels.
+   **Answer:** The shape of the body stays, but the molecules it is made of are always leaving and being replaced from food. A fountain keeps its shape while the water in it changes.. *Why:* A strong answer says that the matter changes while the pattern stays. It does not say that the body is a fixed lump that food only fuels.
 10. (sort) Sort each job by the family of molecule that does it.  
-   **Answer:** carry oxygen in the blood → Protein; form the skin around a cell → Lipid; store the instructions for a protein → Nucleic acid; give quick fuel in the blood → Carbohydrate; slide past each other to shorten a muscle → Protein. *Why:* Each job suits the family's shape and chemistry: lipids do not mix with water, proteins fold into working shapes, nucleic acids carry a code and carbohydrates give fuel.
-11. (truefalse) A protein made of a mix of left-handed and right-handed amino acids would fold properly.  
-   **Answer:** False. *Why:* False. A mixed chain could not fold properly, which is one reason using one form makes sense. Why life uses the left-handed form is still unknown.
+   **Answer:** carry oxygen in the blood → Protein; form the skin around a cell → Lipid; store the instructions for a protein → Nucleic acid; give quick fuel in the blood → Carbohydrate; slide past each other to shorten a muscle → Protein. *Why:* Each job suits the family's chemistry. Lipids do not mix with water, and proteins fold into working shapes. Nucleic acids carry a code, and carbohydrates give fuel.
+11. (truefalse) A protein made only of left-handed amino acids can fold into one working shape.  
+   **Answer:** True. *Why:* True. Cells build their proteins almost only from left-handed amino acids, and these chains fold into working shapes. A chain of mixed forms could not fold properly.
 12. (perspective) Which came first on the young Earth, proteins or the molecules that carry instructions?  
    **Answer:** Answers vary. A strong answer picks a side and names a test, such as making RNA copy itself or showing that a simple cycle runs by itself. No one has settled the question.. *Why:* Scientists still argue about this, and each idea has evidence and gaps. No view is marked right.
 13. (write) Plan a paper test for fat in three mystery foods. Name the control and what the test cannot show.  
    **Answer:** Rub the same amount of each food on a square of paper. Use a water drop as a control, wait 20 minutes, and hold each square to the light. The test cannot tell how much fat there is, which fat it is, or whether a faint result means none.. *Why:* A strong answer names the same amount, the same paper, a water control and a fair wait, and says what the result does not show.
 14. (draw) Draw a protein chain of beads, then folded, then what heat does to it.  
    **Answer:** A straight string of different coloured beads, the same string folded into a compact shape, and an arrow labelled heat leading to a loose tangle.. *Why:* A protein's job depends on its fold, and heat shakes the fold apart so the chains tangle.
-15. (mcq) One food leaves a bigger spot on paper than another. A friend says it must hold more fat. What is the problem?  
-   Options: Bigger spots never show fat / A bigger spot may come from more food or harder rubbing / Spots only show protein  
-   **Answer:** A bigger spot may come from more food or harder rubbing. *Why:* The test shows that fat is present, but spot size also depends on how much food was used and how hard it was rubbed. To compare amounts you would have to keep both the same.
+15. (mcq) The vitamins A, D, E and K dissolve in fat and not in water. What does this suggest about a meal with no fat at all?  
+   Options: Those vitamins would turn into sugar / The body may take in less of those vitamins from that meal / Water would carry those vitamins best  
+   **Answer:** The body may take in less of those vitamins from that meal. *Why:* Vitamins that dissolve in fat are taken in best when a meal has a little fat in it. This is a fact about how molecules dissolve, and no food is good or bad because of it.
 ### Code, shape and open questions (challenge) (challenge, 15 questions)
 1. (count) A chain of 5 units is made from only 4 kinds of unit. How many different chains are possible?  
    **Answer:** 1024. *Why:* 4 × 4 × 4 × 4 × 4 = 1,024. Each of the 5 places can hold any of 4 units.
@@ -639,7 +638,7 @@ The trays went on sounding like rain.
    Options: The chain gets shorter / The protein gets heavier / The new unit can change how the chain folds and fits  
    **Answer:** The new unit can change how the chain folds and fits. *Why:* A different unit can change how the chain folds, and the fold decides the fit with other molecules. The chain stays as long when one unit is swapped.
 4. (write) Life on another world might use other molecules. Name three tests for a strange sample, and say what each cannot show.  
-   **Answer:** Answers vary. Good tests might look for a membrane that keeps an inside apart, for a chain that stores a code, and for a chemical system that keeps itself going. Each would show a feature of life and not prove the sample is alive, since science has no agreed definition of life.. *Why:* A strong answer gives three different tests and says what each cannot show, and does not claim that one test can settle what life is.
+   **Answer:** Answers vary. Good tests might look for a membrane that keeps an inside apart. Others might look for a chain that stores a code, or for a chemical system that keeps itself going. Each would show a feature of life and not prove the sample is alive, since science has no agreed definition of life.. *Why:* A strong answer gives three different tests and says what each cannot show, and does not claim that one test can settle what life is.
 5. (mcq) An enzyme works well at body temperature and stops working in very hot water. Why?  
    Options: Heat unfolds the enzyme, so the pocket no longer fits / Hot water uses up the enzyme / The enzyme turns into starch  
    **Answer:** Heat unfolds the enzyme, so the pocket no longer fits. *Why:* An enzyme is a protein whose job depends on its fold, and heat shakes the fold apart. It is not used up and it does not become a sugar.
@@ -662,8 +661,8 @@ The trays went on sounding like rain.
    **Answer:** The protein in food is cut into amino acids, and the cells join the amino acids in a new order, following instructions in DNA. What is right is that the matter in the body did come from food, from plants and animals.. *Why:* A strong answer says that the units come from food and the order comes from the body's own instructions.
 14. (draw) Draw two chains of the same glucose beads, one coiled and one straight. Label them starch and cellulose.  
    **Answer:** A coiled string of identical beads labelled starch, and a bundle of straight strings of identical beads packed side by side labelled cellulose.. *Why:* The units are the same. How they are joined makes one coil as a fuel store and the other line up as a strong fibre.
-15. (truefalse) Insulin and a muscle protein are both chains of amino acids, though of different lengths.  
-   **Answer:** True. *Why:* True. Proteins can be very short or very long, and each is a chain of amino acids joined in its own order.
+15. (truefalse) A longer protein must use more than twenty kinds of amino acid.  
+   **Answer:** False. *Why:* False. Every protein, short or long, is built from the same twenty kinds. A longer chain uses the kinds in a longer order.
 
 ## Videos
 - **Biomolecules: carbohydrates, lipids, proteins and nucleic acids** (To be found, 8 min) id `to find`: To see the four families of molecules and the small units that build the chains. *Check:* Search for a clear, short video on the four families. Not yet chosen.
@@ -679,7 +678,7 @@ The trays went on sounding like rain.
    **Answer:** Each is made by joining many small units one after another. *Why:* All three are chains of small units. Starch repeats one unit, a protein uses twenty kinds and DNA uses four. If you chose the second or third, check which chain each fits.
 3. (mcq) During digestion, what is added at each link to take a chain apart?  
    Options: Heat / A new unit / A molecule of water  
-   **Answer:** A molecule of water. *Why:* A cell takes out one water molecule when it joins two units, and digestion puts one back at each link to cut the chain. Heat alone does not cut the links in a body, and no new unit is added.
+   **Answer:** A molecule of water. *Why:* When a cell joins two units, one water molecule is taken out. Digestion puts one back at each link to cut the chain. Heat alone does not cut the links in a body, and no new unit is added.
 4. (mcq) Which job fits proteins best?  
    Options: Storing instructions for building cells / Carrying oxygen in the blood / Forming the waterproof skin of a cell  
    **Answer:** Carrying oxygen in the blood. *Why:* Haemoglobin is a protein that carries oxygen. Nucleic acids store instructions and lipids make the cell's skin.
@@ -698,7 +697,7 @@ The trays went on sounding like rain.
 9. (mcq) A child who eats no animal foods and a child who eats eggs both grow strong muscles. How can both build proteins?  
    Options: Both get amino acids from their food and join them in a new order / Only animal foods contain amino acids / A body can only build from the same food that it ate  
    **Answer:** Both get amino acids from their food and join them in a new order. *Why:* Plant foods and animal foods are both made of proteins that are cut into amino acids. If you chose the second, every plant also makes proteins from amino acids.
-10. (mcq) A banyan, a bacterium and a child all store instructions in DNA. What does this carefully suggest?  
+10. (mcq) A banyan, a bacterium and a child all store instructions in DNA. What does this suggest?  
    Options: It proves they all started in one place / It fits an idea of a shared origin, though nobody can yet say how life began / It shows that all living beings are the same  
    **Answer:** It fits an idea of a shared origin, though nobody can yet say how life began. *Why:* The shared chemistry is strong evidence for a shared origin, but how life began is still an open question. Proves goes further than the evidence, and the same chemistry does not make beings the same.
 11. (mcq) Which of these questions can science not yet answer?  
@@ -706,7 +705,7 @@ The trays went on sounding like rain.
    **Answer:** Why do living cells use almost only left-handed amino acids?. *Why:* Nobody knows why life chose one hand of the mirror-image forms. The other two questions have been answered by many tests.
 12. (mcq) A food leaves a see-through spot on paper that stays after 20 minutes. What is the best conclusion?  
    Options: It is made of protein / It holds no water / It probably holds fat or oil  
-   **Answer:** It probably holds fat or oil. *Why:* A lasting see-through spot is made by something that does not dry away, and fat or oil does that. Protein and water do not leave such a spot.
+   **Answer:** It probably holds fat or oil. *Why:* A lasting see-through spot is made by something that does not dry away, and fat or oil does that. Protein and water do not usually leave such a spot.
 13. (mcq) Groundnut and ghee both leave clear spots on paper. What can this test not tell you?  
    Options: Whether either holds fat / Which one holds more fat / Whether paper can go see-through  
    **Answer:** Which one holds more fat. *Why:* The spot shows that fat is likely present and says nothing about how much. A bigger spot could come from more food or harder rubbing.
