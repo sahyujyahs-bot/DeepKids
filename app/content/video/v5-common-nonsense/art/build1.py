@@ -45,7 +45,7 @@ for k in range(int(END / .42)):
     f = scale[mel[(k + (k // 16) * 3) % 16]] * (2 if k % 4 == 0 else 1); i = int(k * .42 * SR); n = int(1.2 * SR); x = np.arange(n) / SR
     mus[i:i + n] += (np.sin(2 * np.pi * f * x) + .4 * np.sin(2 * np.pi * f * 3 * x) * np.exp(-x * 9) + .25 * np.sin(2 * np.pi * f / 2 * x)) [:N - i] * np.exp(-x * 4.5)[:N - i] * .3
 # the charmer's pungi: a nasal reed tune over a drone, until the pipe stops
-sn = [s for s in TL if s['s'] == 'snake'][0]; p0 = sn['a'] + .9; p1 = sn['tr'] + 1.8; pun = np.zeros(N); Sa = 311.13
+sn = [s for s in TL if s['s'] == 'snake'][0]; p0 = sn['a'] + .9; p1 = sn['b'] - .3; pun = np.zeros(N); Sa = 311.13
 seq = [0, 1, 4, 5, 7, 5, 4, 1, 0, 1, 4, 1, 0, -1, 0, 0, 7, 8, 7, 5, 4, 5, 7, 5, 4, 1, 0, 1, 0, -1, 0, 0]
 def reed(f, n):
     x = np.arange(n) / SR; ph = 2 * np.pi * np.cumsum(f * (1 + .008 * np.sin(2 * np.pi * 6 * x))) / SR; return sum(np.sin(ph * h) * (1 / h) * (1.6 if h in (3, 4, 5) else 1) for h in range(1, 12))
