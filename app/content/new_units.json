@@ -100,6 +100,12 @@
   "sci.weather.climate-science.L5",
   "sci.weather.clouds-and-rain.L3",
   "sci.weather.monsoon-and-oceans.L4",
-  "sci.weather.natural-events.L4"
+  "sci.weather.natural-events.L4",
+  "sci.evolution.human-origins.L4",
+  "sci.ecology.how-ecosystems-change.L4",
+  "sci.microorganisms.microbes-everywhere.L4",
+  "sci.light.light-carries-messages.L4",
+  "sci.space-time.time.L4",
+  "sci.sky.sun-moon-stars.L2"
  ]
 }

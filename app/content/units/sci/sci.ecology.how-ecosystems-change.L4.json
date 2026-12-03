@@ -38,7 +38,7 @@
     },
     {
      "who": "The Tolkappiyam, the old Tamil book of grammar and poetry",
-     "explanation": "The Tolkappiyam describes several kinds of land, each called a tinai. For each land the book lists the season, the trees, the birds, the animals, the water, the people's work and the mood of its poems. A place and those who live there are named as one thing. Many scholars place the book about two thousand years ago, long before the word 'ecosystem'."
+     "explanation": "The Tolkappiyam describes several kinds of land, each called a tinai. For each land the book lists the season, the trees, the birds, the animals, the water, the people's work and the mood of its poems. A place and those who live there are named as one thing. Scholars date the book very differently. Some place it before the common era and some a few centuries after. About two thousand years ago is a rough guide, and it was long before the word 'ecosystem'."
     }
    ],
    "art": "A pond drawn as a cut-away, with arrows joining sunlight, algae, a snail, a frog, mud and bacteria in a web, and a dotted outline that fades at the edges.",
@@ -48,12 +48,12 @@
    "concept": "Succession: bare ground fills with life in a rough order, as the island of Krakatau showed",
    "status": "defined",
    "definition": "Succession is the change in the community of a place over time, as some kinds of living beings arrive and others are replaced.",
-   "description": "In August 1883 the volcano Krakatau, between Java and Sumatra, exploded. The islands that remained were buried in hot ash many metres deep. By all the evidence, no plant or animal on them lived through the blast. Nine months later a visiting scientist searched one island and reported a single small spider. After three years, a botanist found a thin film of blue-green bacteria on the ash, and ferns and a few grasses. After about fourteen years there was grassland with young trees. After about fifty years the island was under closed forest. Nobody had planted anything. This change, from bare ground to a full community, is called succession. The arrivals came in a rough order, and that order is seen in many places.",
+   "description": "In August 1883 the volcano Krakatau, between Java and Sumatra, exploded. The islands that remained were buried in hot ash many metres deep. By all the evidence, no plant or animal on them lived through the blast. Nine months later a visiting scientist searched one island and reported a single small spider. After three years, a botanist found a thin film of blue-green bacteria on the ash, and ferns and a few grasses. After about fourteen years there was tall grassland with a few small trees and shrubs. After about fifty years the island was under closed forest. Nobody had planted anything. This change, from bare ground to a full community, is called succession. The arrivals came in a rough order, and that order is seen in many places.",
    "examples": [
     "The spider probably arrived by air. Young spiders of many kinds let out a silk thread and sail on the wind.",
     "The first plants on Krakatau came as light spores on the wind and as seeds that float in sea water, such as coconuts.",
     "Fig trees arrived later, as seeds in the droppings of birds and fruit bats who flew about 40 kilometres across the sea.",
-    "Today the islands hold several hundred kinds of plants. That is still fewer than the forests of nearby Java.",
+    "Today the islands hold more than two hundred kinds of plants. That is still fewer than the forests of nearby Java.",
     "In this lesson 'life' means living beings, from lichens to elephants. Scientists have no single agreed definition of life, and a few cases, such as viruses, sit on the edge."
    ],
    "perspectives": [],
@@ -212,7 +212,7 @@
    "concept": "A keystone species holds a community together: the starfish experiment",
    "status": "defined",
    "definition": "A keystone species is a kind of living being whose effect on the community is very large compared with how many of them there are.",
-   "description": "In 1963 the American ecologist Robert Paine chose a stretch of rocky seashore in Washington State. Fifteen kinds of animals lived fixed or crawling on that rock: mussels, barnacles, limpets, sea snails and others. One kind of starfish hunted there, eating mostly mussels. Paine removed every starfish from one stretch, again and again, and left the next stretch alone. Within a few years the rock without starfish was covered by mussels. The mussels crowded out the others, and the number of kinds fell from fifteen to eight. Where the starfish stayed, all fifteen kinds remained. Paine named such a being a keystone species. A keystone is the top stone of a stone arch. Take that stone out and the arch falls.",
+   "description": "In 1963 the American ecologist Robert Paine chose a stretch of rocky seashore in Washington State. Fifteen kinds of animals lived fixed or crawling on that rock: mussels, barnacles, limpets, sea snails and others. One kind of starfish hunted there, eating mostly mussels. Paine removed every starfish from one stretch, again and again, and left the next stretch alone. Within a year the number of kinds on that rock fell from fifteen to eight, as barnacles and then mussels crowded out the rest. Over five years mussels covered almost all of it. Where the starfish stayed, all fifteen kinds remained. Paine named such a being a keystone species. A keystone is the top stone of a stone arch. Take that stone out and the arch falls.",
    "examples": [
     "The starfish were few. The mussels were thousands. The few controlled what the thousands could do.",
     "Paine's stretch of rock was only about 8 metres long. He pulled the starfish off by hand and threw them into deeper water.",
@@ -456,7 +456,7 @@
    "concept": "The Sangam poets of Tamil country named a landscape that appears when two others dry out",
    "status": "idea",
    "definition": "Old Tamil poetry divides the land into kinds called tinai. It treats one of them, palai, as a state that other lands pass into in a harsh season.",
-   "description": "Tamil poems written about two thousand years ago sort the land into kinds. Kurinji is the hill country. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neithal is the seashore. A fifth, palai, is the parched land. The old tradition says palai has no ground of its own. Some scholars read a passage in the epic Silappatikaram this way. Hill and forest take on the form of palai when the summer sun dries them. When the rains return, palai becomes hill and forest again. So these poets did not see a landscape as fixed. They saw that one place can pass from one state to another and back. They wrote as poets, and they measured nothing.",
+   "description": "Tamil poems written about two thousand years ago sort the land into kinds. Kurinji is the hill country. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neithal is the seashore. A fifth, palai, is the parched land. The old tradition says palai has no ground of its own. By the usual account, a passage in the epic Silappatikaram, written later than the early poems, says this. Hill and forest take on the form of palai when the summer sun dries them. When the rains return, palai becomes hill and forest again. So these poets did not see a landscape as fixed. They saw that one place can pass from one state to another and back. They wrote as poets, and they measured nothing.",
    "examples": [
     "The kurinji shrub, who gives the hill land its name, flowers once in about twelve years and turns Nilgiri slopes blue.",
     "Each tinai in the poems has its own flower, tree, bird, animal, water source and way of earning a living.",
@@ -507,7 +507,7 @@
    "claim": "Planting a trillion trees is the best way to slow the warming of the Earth.",
    "who": "Jean-François Bastin, Thomas Crowther and colleagues, in a paper of 2019",
    "for": "Growing trees take carbon dioxide from the air and store the carbon as wood. Using satellite maps, the team estimated that the Earth has room for about 900 million more hectares of tree cover. They calculated that such cover could store a large share of the carbon people have released.",
-   "against": "Joseph Veldman and about forty other scientists replied within months. They said the estimate was about five times too high. It counted natural grasslands and savannas as empty land, and it ignored the carbon already in their soils. Others add that planted trees often die, and that cutting the burning of coal and oil cannot be replaced by planting.",
+   "against": "Joseph Veldman and about forty other scientists replied within months. They said the carbon estimate was about five times too high. It counted natural grasslands and savannas as empty land, and it ignored the carbon already in their soils. Others add that planted trees often die, and that cutting the burning of coal and oil cannot be replaced by planting.",
    "status": "debated",
    "context": "Trees do store carbon. The argument is about how much, and about whose land would be planted."
   },
@@ -714,38 +714,11 @@
   "note": "Only the deep fields are written here. Every fact below was written from memory and must be checked before the lesson is shown to families. The main investigation is a paper board game with no flame and nothing tasted, and works in a city flat in any season. Its numbers were rebuilt so that the starfish cannot eat every mussel and the game always ends. The optional seed bank tray (e2) is kept as an extra. Anyone with asthma or allergies leaves the soil to a grown-up. A second, optional investigation suits the succession half of the lesson: put a cup of soil from any old flowerpot or roadside in a tray, sow nothing, keep it damp on a window sill for two weeks, and count what sprouts from the soil seed bank. That one depends on the soil, so it should stay an extra. The Silappatikaram passage on palai is paraphrased from memory and must be checked by someone who reads the text. No verse numbers or quotations from scripture are used.",
   "main_investigation": "The Rock Pool Test, redesigned and checked by hand and by a computer count. Two boards of 20 squares, 4 rows of 5, with this pattern. Row 1: mussel, barnacle, limpet, snail, anemone. Row 2: limpet, snail, anemone, mussel, barnacle. Row 3: anemone, mussel, barnacle, limpet, snail. Row 4: barnacle, limpet, snail, anemone, mussel. Mussels start at 4 squares on each board. Spreading rule for both boards: go through the mussel squares in reading order. Each mussel that was there at the start of the round spreads into the first neighbour that is not mussel, checking right, then below, then left, then above. Board A has no starfish. Expected result, worked square by square: mussel squares 8, 14, 20 after rounds 1, 2, 3, and kinds 5, 4, 1. Board B has the starfish, who each round eats 2 of the 4 mussel squares, chosen with a dice by their reading-order number, with a re-roll on 5, 6 and repeats. Empty squares are refilled by the dice with barnacle, limpet, snail or anemone, with a re-roll on 5 and 6. Then the mussels spread. Each round ends with 4 mussel squares and 5 kinds, in 20,000 simulated plays of 5 rounds, so Board B can never run out of mussels, never end with fewer than 5 kinds and always ends after 5 rounds. Optional Board C: the starfish eats only 1 mussel a round, and in 5000 simulated plays about 79 percent ended as all mussels and the rest kept 2 to 5 kinds. The child predicts first which board will end with more kinds. Board B is played twice.",
   "verify": [
-   "Tansley first used 'ecosystem' in print in 1935, and Roy Clapham suggested the word.",
-   "The Tolkappiyam's list of what belongs to each tinai.",
-   "Krakatau: August 1883. One spider reported after nine months, in May 1884, by Edmond Cotteau. Melchior Treub's visit in 1886 and what he found. Grassland with young trees after about fourteen years. Closed forest after about fifty years. Several hundred plant kinds today. Figs arriving by birds and bats across about 40 km of sea.",
-   "Soil formation rates of several hundred years for a finger's thickness.",
-   "Spribille and colleagues, 2016, on yeasts in lichens.",
-   "Jhum fallows becoming young forest in ten to twenty years in Northeast India. Ramakrishnan's findings on fallow length.",
-   "Beal's buried seed experiment: begun 1879, seeds sprouted after 142 years in 2021.",
-   "Mount St Helens, 1980: the lupin as an early settler, and pocket gophers surviving underground.",
-   "Clements, 1916. Connell and Slatyer, 1977, three patterns.",
-   "Surtsey: plants few until gulls began nesting, about twenty years after the island formed.",
-   "Gleason, 1926, and that he was little followed for about twenty years.",
-   "Nilgiri peat evidence that grasslands are more than 20,000 years old. Wattle, eucalyptus and pine planting from the 1800s. Fewer than about 150 great Indian bustards.",
-   "Aparajita Datta's findings of seedlings under hornbill nest and roost trees.",
-   "Paine: started 1963, Washington State, 15 kinds falling to 8, a stretch about 8 metres long, 'keystone' first used in 1969. Estes on sea otters in the 1970s. Mills, Soulé and Doak, 1993.",
-   "A tiger eats about 50 large animals a year. Spotted deer brought to the Andamans about a hundred years ago and their effect on seedlings. Tiger count of about 3,700 in 2022 and three-quarters of the world's wild tigers. Project Tiger in 1973 with nine reserves, and more than fifty now. Sariska and Panna.",
-   "An Asian elephant eats about 150 kg a day. Sekar and Sukumar's chalta findings. Jones, Lawton and Shachak, 1994. Frogs breeding in elephant footprints. The Arthashastra on elephant forests. Campos-Arceiz and Blake, 2011.",
-   "Terborgh, 1986, on figs. Vulture decline of more than 95 percent. Vibhu Prakash at Bharatpur. Oaks, 2004. Ban in 2006. Frank and Sudarshan, 2024, estimate of about 1 lakh deaths a year.",
-   "Soliga account of ground fires, the sanctuary and fire ban in the 1970s, lantana and the tree parasite on amla, and recognition of forest rights in 2011. Researchers Nitin Rai and Siddappa Setty.",
-   "Ashoka's pillar edict on not burning forests, about 243 BCE. Cronon's essay, 1995.",
-   "Lantana brought to India in the early 1800s. Mungi and colleagues, 2020, about 40 percent of tiger forests. The thorny American tree's local names and spread. Lantana elephant sculptures made in the Nilgiris. Ankila Hiremath's work on lantana.",
-   "Holling, 1973. Scheffer on lakes. Bengaluru lakes. Later reviews that question tipping points.",
-   "Mudappa and Raman's restoration near Valparai since about 2001, more than a hundred native kinds, and the comparison with unplanted patches after about ten years.",
-   "Auroville from 1968. Jadav Payeng from 1979 and the reported size of the forest. Miyawaki's planting density.",
-   "Recovery times from the large study of more than 70 regrowing forests: soil about 10 years, tree kinds 25 to 60 years, wood about 120 years. Age of trees with hornbill-sized hollows.",
-   "Elton, 1930, on the balance of nature. Pauly, 1995. Leopold's essay published 1949. Botkin's book, 1990. Wildlife in the Chernobyl zone.",
-   "The Silappatikaram passage on hill and forest taking the form of palai. Kurinji flowering about every twelve years. Ramanujan's and Gadgil's readings.",
-   "The largest one percent of trees holding about half the wood. Seed fall dropping within about a hundred metres of forest edge. Brahmaputra sandbar succession.",
-   "Cheetahs declared extinct in India in 1952, brought to Kuno in 2022, and the critics named. Bastin and colleagues, 2019, 900 million hectares. Veldman's reply and 'about five times too high'. Lovelock and Margulis, Dawkins, Doolittle and Ward on Gaia.",
-   "Thoreau's 1860 address and Cowles's dune studies in the 1890s.",
-   "Great hornbill nesting: female sealed in for about three to four months, the Kadar people's knowledge of nest trees, and the sound of the wings.",
-   "The Buddha's dependent arising and the Tao Te Ching line as paraphrased.",
-   "Board C result: about three plays in four end as all mussels (a hand count of the rules gives about 74 percent; the writer's own count gave about 79 percent). The Tolkappiyam date of about two thousand years is argued by scholars."
+   "Not re-checked online: Tansley 1935 and Clapham; soil formation rates; Spribille 2016; Ramakrishnan on jhum fallows; Mount St Helens lupin and gophers; Clements 1916, Connell and Slatyer 1977, Gleason 1926; Surtsey gulls timing; Nilgiri peat age; wattle, eucalyptus and pine dates; fewer than about 150 great Indian bustards.",
+   "Not re-checked online: Aparajita Datta's hornbill seedlings; Estes 1970s on sea otters; Mills, Soule and Doak 1993; tiger kills per year; Andaman spotted deer; tiger count of about 3,700 and Project Tiger numbers; Sariska and Panna; elephant 150 kg a day; Sekar and Sukumar; Jones, Lawton and Shachak 1994; Terborgh 1986; vulture decline above 95 percent; Frank and Sudarshan 2024 (about 1 lakh deaths a year, text says disputed).",
+   "Not re-checked online: Soliga fire account, the 1970s fire ban and 2011 rights; Ashoka's edict about 243 BCE; Lantana arrival date and Mungi 2020 (about 40 percent); Holling 1973; Mudappa and Raman restoration results; Auroville 1968; Jadav Payeng's forest size; Poorter recovery times; Elton 1930, Pauly 1995, Botkin 1990; Kuno cheetah details; Thoreau 1860 and Cowles 1890s; hornbill nest sealing.",
+   "Still uncertain by nature: the date of the Tolkappiyam (text now says scholars differ widely); the Silappatikaram palai passage is cited from standard textbooks and is worded 'by the usual account'; Board C result (about three plays in four; a hand count gives about 74 percent, the writer's count 79).",
+   "Paraphrases to check by a person: the Buddha's dependent arising and the Tao Te Ching line."
   ],
   "flashcard_words": [
    "ecosystem",
