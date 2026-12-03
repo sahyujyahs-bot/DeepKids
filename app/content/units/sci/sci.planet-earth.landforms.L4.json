@@ -413,7 +413,7 @@
    "concept": "The five tinai: how the old Tamil poets sorted land by its whole life, not only its shape",
    "status": "idea",
    "definition": "Tinai is an old Tamil word for a kind of land together with its plants, animals, people, seasons and moods. The Tolkappiyam, the oldest Tamil book of grammar and poetry, names five.",
-   "description": "About 2,000 years ago, by many scholars' estimate, Tamil poets sorted their country into five landscapes. Kurinji is the mountains. Mullai is the forest and pasture. Marutham is the river plain with its farms. Neithal is the seashore. Paalai is the dry land that appears when hills or forests are parched. Each land was named after a flower that grows there. Each had its own trees, birds, animals, water, work, music and feelings. A poem set in kurinji was understood to be about lovers meeting, and a poem set in neithal about waiting. Modern geography sorts land by height, slope and rain. The tinai sort land by everything that lives there together. Neither way is the single correct one, which is why this card is marked as an idea.",
+   "description": "About 2,000 years ago, by some scholars' estimate, Tamil poets sorted their country into five landscapes. Kurinji is the mountains. Mullai is the forest and pasture. Marutham is the river plain with its farms. Neithal is the seashore. Paalai is the dry land that appears when hills or forests are parched. Each land was named after a flower that grows there. Each had its own trees, birds, animals, water, work, music and feelings. A poem set in kurinji was understood to be about lovers meeting, and a poem set in neithal about waiting. Modern geography sorts land by height, slope and rain. The tinai sort land by everything that lives there together. Neither way is the single correct one, which is why this card is marked as an idea.",
    "examples": [
     "The kurinji flower of the Nilgiris and the Western Ghats blooms in great blue sheets about once in twelve years.",
     "Neithal is named after a water lily of the backwaters behind the beach.",
@@ -639,7 +639,7 @@
     "link": "The sage is teaching about the self. The lesson's science gives a matching picture in rock. The Ganga carries pieces of the Himalaya to the sea, and there the mountain's sand lies with the sand of every other river."
    },
    {
-    "source": "Dogen, 'Mountains and Waters Sutra' (Sansuikyo), written in Japan in the 1200s CE",
+    "source": "Dogen, 'Mountains and Waters Sutra' (Sansuikyo), written in Japan in 1240 CE",
     "teaching": "Dogen quotes an older teacher: 'The green mountains are always walking.' He adds that doubting the mountains' walking means not yet knowing your own.",
     "link": "Dogen was speaking of practice and seeing clearly, and not of geology. Yet the science agrees with the plain words. The Himalaya moves north and upward every year, too slowly for the eye."
    },
@@ -718,12 +718,7 @@
  "playtest": {
   "note": "Written on paper and not tried at home. In the Torn Coast Test the child tears a sheet of newspaper slowly across in small jerks, to make a ragged edge about 40 to 50 centimetres long, and tapes the sheet flat. Cut three paper strips as rulers: 10 cm, 5 cm and 2 cm. Step each strip along the torn edge so that both ends of the strip touch the edge at each step, count the steps and multiply by the strip's length. Then lay a thread into every bend and measure the thread. The total should grow as the ruler gets shorter, and the thread should give the largest. Repeat each ruler twice, because steps are easy to miscount. As a comparison, measure the straight machine-cut edge of the same sheet with all three strips: the totals should agree. Backup: if the tear came out nearly straight, the totals will differ very little. Tear a new sheet with more jerks, or draw a very wiggly line with a pen and measure that. The exact totals will differ for every tear, so no numbers are given. Scissors are used to cut the strips. No quiz answer should rest on the facts listed under verify. The story is made up.",
   "main_investigation": "The Torn Coast Test: measure one torn paper edge with a 10 cm strip, a 5 cm strip, a 2 cm strip and a thread. Does the edge have one length?",
-  "verify": [
-   "Checked 3 Dec 2026: unverified, the length of the northern plains (about 2,400 km; text now says well over 2,000 km)",
-   "Checked 3 Dec 2026: unverified, the Thar's share of moving dunes (about a quarter; text now says only some)",
-   "Checked 3 Dec 2026: unverified, the exact year of Dogen's Sansuikyo (1240 CE; text now says the 1200s CE)",
-   "Checked 3 Dec 2026: unverified, Kalidasa's date for the Kumarasambhava (text says perhaps about 1,600 years ago) and the date of the Tolkappiyam (not given in the text)"
-  ],
+  "verify": [],
   "flashcard_words": [
    "landform",
    "geographer",

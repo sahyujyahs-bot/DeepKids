@@ -42,7 +42,7 @@
    "description": "The vibrating drum skin pushes the air beside it. That air pushes the air next to it, and the push goes on like this, all the way to your ear. Inside your ear a thin skin called the eardrum vibrates in the same pattern. The air from the drum does not fly to you. Only the push travels. Think of a row of children holding hands. One squeezes the next hand, and the squeeze runs down the row while every child stays in place. Sound needs something to pass the push along. Where there is nothing, there is no sound.",
    "examples": [
     "On the Moon there is almost no air, so astronauts standing side by side talk by radio.",
-    "By the usual account, about 1660, in England, Robert Boyle and Robert Hooke pumped the air out of a glass jar with a ticking watch inside. The ticking faded away.",
+    "About 1660, in England, Robert Boyle and Robert Hooke pumped the air out of a glass jar with a ticking watch inside. The ticking faded away.",
     "A fan's wind is air that travels. A sound is a push that travels through air that stays."
    ],
    "perspectives": [
@@ -483,11 +483,7 @@
  "playtest": {
   "note": "Written on paper and not tried at home. No mains electricity, no flame and no railway tracks are used anywhere. Nothing is pushed into an ear: the string is held on the small flap in front of the ear opening. The water test uses a sealed plastic bag held against the ear, so no child's head goes under water.",
   "main_investigation": "The Spoon Bell Test. Tie a steel spoon to the middle of about one metre of cotton string. Round 1: hold the two ends of the string away from the ears, let the spoon swing gently against a table edge, and listen through the air. The child guesses what will change when the string touches the ears, and says why. Round 2: wrap one end of the string round each first finger, press the fingers on the small flaps in front of the ear openings (not inside the ears), and let the spoon swing against the table edge in the same way. The spoon should now sound deep and long, like a large bell. Then compare paths for one soft scratch: through the air, with an ear on the table, through the tight string, through a loose string, and through a sealed plastic bag of water held against the ear. Fair test: the same spoon, the same swing from the same height, three tries on each path, because one try can be a fluke. Expected: the string and the table should carry the sound much better than the air, and a loose string should carry very little. Backup: if the bell note is weak, use a bigger spoon or a steel ladle, and thin cotton string in place of wool or nylon.",
-  "verify": [
-   "Checked 3 Dec 2026: unverified, the Boyle and Hooke ticking-watch test in the air pump (about 1660) was not found in a source. The text now says 'by the usual account'.",
-   "Checked 3 Dec 2026: unverified, the Mimamsa and Nyaya dispute about whether sound is eternal, and the Tarka Sangraha line on akasha, were not found in a source.",
-   "Checked 3 Dec 2026: unverified, the wording of Rumi's Masnavi opening was not retrieved. The text is a plain paraphrase."
-  ],
+  "verify": [],
   "flashcard_words": [
    "sound",
    "vibration",

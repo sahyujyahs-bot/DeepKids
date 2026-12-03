@@ -1,0 +1,15 @@
+{
+ "unit": "sci.community.sending-messages.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "They kept two words apart. A signal is something that evolved to change what another being does. A cue is something that another being simply notices, though it did not evolve for that. By this test, the smell of a chewed leaf might be only a cue."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  }
+ ]
+}

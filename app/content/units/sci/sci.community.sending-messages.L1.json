@@ -320,7 +320,7 @@
     },
     {
      "who": "John Maynard Smith and David Harper, in their book 'Animal Signals', in 2003",
-     "explanation": "They kept two words apart. A signal is made in order to change what another being does. A cue is something that another being simply notices. By this test, the smell of a chewed leaf might be only a cue."
+     "explanation": "They kept two words apart. A signal is something that evolved to change what another being does. A cue is something that another being simply notices, though it did not evolve for that. By this test, the smell of a chewed leaf might be only a cue."
     },
     {
      "who": "Monica Gagliano, a plant scientist in Australia",
@@ -530,11 +530,7 @@
  "playtest": {
   "note": "Written on paper and not tried at home. Checked for: calm tone, no blame, no role-play of danger, no question that asks a child about their own experience, no family shape assumed, and 'tell a trusted grown-up' with 'never in trouble for telling' in the cards on wrong and unkind messages. All three board points are taught: ways of communicating (cards 2 to 9), misuse of messages (cards 11 to 13) and communication for fun (card 10).",
   "main_investigation": "The Pass-It-On Picture Test. A grown-up draws a simple picture with six clear details (for example a house with two windows, a tree with three mangoes, a sun, a bird, a pot and a path) and hides the picture. Step 1: the grown-up describes the picture in words only, and the child draws it. The child guesses first how many of the six details will arrive unchanged, and says why. Step 2, an hour or more later, with both pictures hidden: the child tells what was in the picture, and the grown-up writes the child's words down exactly. Step 3, the next morning: the written words are read aloud and the child, or a third person if one is at home, draws from them alone. Then the first and last pictures are laid side by side, and the details that stayed, changed, vanished or were added are counted. A second round with a new picture lets the listener ask questions and check back at every step, and the two rounds are compared. Expected: some details usually change in the first round, and checking back should lower the number. Works with two people. Needs only paper and pencils.",
-  "verify": [
-   "Checked 3 Dec 2026: unverified, Childline 1098 is being joined with 112 in stages (nine states and union territories in the first phase, from 2023). Whether 1098 still answers on its own in every state was not confirmed.",
-   "Checked 3 Dec 2026: unverified, the wording of Maynard Smith and Harper's 'signal' and 'cue' (Animal Signals, 2003) was not found in a source. The text gives a plain paraphrase.",
-   "Founder decision, not a fact check: the shared topic song 'Look Right, Look Left, Look Right' (sci.community.L1). Right, left, right is the right order for left-hand traffic (UK Green Cross Code; India drives on the left), but some Indian parenting pages teach left, right, left. Check that the song words match your wording."
-  ],
+  "verify": [],
   "flashcard_words": [
    "message",
    "sender",

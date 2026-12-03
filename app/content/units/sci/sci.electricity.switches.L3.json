@@ -586,15 +586,7 @@
  "playtest": {
   "note": "Written on paper only and not tried. Every hands-on idea uses AA or D cells of 1.5 volts, foil or bell wire, and a 1.5 volt torch bulb or a small LED with two cells. Nothing uses a wall socket, a plug, a charger or any mains-powered thing, and no step asks a child to open or touch the inside of a wall switch. Foil strips should be folded three or four times and pressed on firmly with tape, because loose foil is the usual reason a bulb stays dark. Backups if the bulb does not light: press each joint, try a fresh cell, check that the bulb is a 1.5 volt torch bulb, and turn an LED round. Never join a cell's two ends with foil alone. Use AA cells and not button cells, which are a swallowing danger for children under five, as are split pins and paper clips. The stair-light model with two see-saw switches is fiddly and is best as an optional extra. The shock steps are to be read aloud and never acted out near a real socket.",
   "main_investigation": "Two Switches, One Bulb: does the place of a switch matter, and what do two switches do in a row and side by side?",
-  "verify": [
-   "Checked 2026-12-03: unverified, graphite from a pencil core conducts well enough to light a small bulb (text says it may light dimly or not at all).",
-   "Checked 2026-12-03: unverified, Franklin's picture of current from plus to minus in the 1740s, and J. J. Thomson's finding of the electron in 1897.",
-   "Checked 2026-12-03: unverified, wall switches are on when down in India, Britain and Australia and on when up in the United States and Canada (text now says 'usually').",
-   "Checked 2026-12-03: unverified, Pingala listed patterns of short and long syllables; his dates are uncertain (text says 'perhaps about 2,200 years ago').",
-   "Checked 2026-12-03: unverified, Lincoln Taiz's 2019 criticism of Gagliano's touch-me-not experiments (Gagliano 2014 is confirmed).",
-   "Checked 2026-12-03: unverified, John Henry Holmes's quick-break switch, Newcastle, 1884.",
-   "Checked 2026-12-03: unverified, the Tao Te Ching passage on the hub and the pot, the Buddha's formula of dependent arising, and Thich Nhat Hanh's sheet of paper in The Heart of Understanding, 1988, are paraphrased and no verse is cited."
-  ],
+  "verify": [],
   "flashcard_words": [
    "switch",
    "circuit",

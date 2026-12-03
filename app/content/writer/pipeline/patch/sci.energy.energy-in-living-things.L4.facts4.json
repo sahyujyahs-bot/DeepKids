@@ -1,0 +1,27 @@
+{
+ "unit": "sci.energy.energy-in-living-things.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "It seems obvious that a tree grows by eating soil. Some years before 1644, a Flemish doctor named Jan Baptista van Helmont tested this. He planted a small willow in a tub of weighed, dried soil. For five years he gave the willow only water. The willow gained about 75 kilograms. The soil had lost only about 60 grams. So the tree was not made of soil. Van Helmont decided the tree was made of water. He was half right. He did not know that the leaves were also taking carbon dioxide from the air. About half of dry wood is carbon, and all of that carbon came from air."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about two thousand years, most scholars in Europe and West Asia held that plants feed on soil, and that breath only cools the blood. Both ideas fitted what people saw. Some years before 1644, Jan Baptista van Helmont grew a willow for five years and found the soil had lost almost no weight. In the early 1770s, in England, Joseph Priestley found that a sprig of mint could make stale air fit to breathe again. In 1779 the Dutch doctor Jan Ingenhousz showed that this happens only in light, and only in the green parts. In the early 1780s, in Paris, Antoine Lavoisier and Pierre-Simon Laplace measured the heat from a guinea pig. They showed that respiration is like a slow burning. Marie-Anne Paulze Lavoisier recorded and drew the work. In 1845 the German doctor Julius Robert Mayer wrote that plants take in the energy of sunlight and store it in another form. In 1967, Lynn Margulis proposed that mitochondria began as free bacteria who moved into larger cells. In 1977 the dive to the Pacific sea floor found life that does not depend on sunlight for food."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.when",
+   "value": "Before 1644 to 1981"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

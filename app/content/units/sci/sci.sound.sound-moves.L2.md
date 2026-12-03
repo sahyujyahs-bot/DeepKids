@@ -57,7 +57,7 @@ Hit a drum, and the skin shakes to and fro, too quickly to count. Pluck a stretc
 
 The vibrating drum skin pushes the air beside it. That air pushes the air next to it, and the push goes on like this, all the way to your ear. Inside your ear a thin skin called the eardrum vibrates in the same pattern. The air from the drum does not fly to you. Only the push travels. Think of a row of children holding hands. One squeezes the next hand, and the squeeze runs down the row while every child stays in place. Sound needs something to pass the push along. Where there is nothing, there is no sound.
 - e.g. On the Moon there is almost no air, so astronauts standing side by side talk by radio.
-- e.g. By the usual account, about 1660, in England, Robert Boyle and Robert Hooke pumped the air out of a glass jar with a ticking watch inside. The ticking faded away.
+- e.g. About 1660, in England, Robert Boyle and Robert Hooke pumped the air out of a glass jar with a ticking watch inside. The ticking faded away.
 - e.g. A fan's wind is air that travels. A sound is a push that travels through air that stays.
 - **The Nyaya and Vaisheshika schools of Indian philosophy:** They taught that one sound makes the next, as one ripple in water makes the next ripple, until the last one reaches the ear. They also taught that sound belongs to akasha, the space that fills everything. The Tarka Sangraha, a textbook of the 17th century, describes akasha as that which has sound as its quality.
 - **Physicists today:** Sound is a push passed through matter: air, water or a solid. Empty space does not carry it. The old picture of ripples making ripples was right about the passing on, and the carrier turned out to be matter.

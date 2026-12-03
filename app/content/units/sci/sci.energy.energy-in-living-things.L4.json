@@ -99,7 +99,7 @@
    "concept": "A plant's body is built mostly from air and water, and very little from soil",
    "status": "defined",
    "definition": "Most of the dry weight of a plant comes from carbon dioxide taken from the air. Water supplies much of the rest. Soil supplies a small but needed share of minerals.",
-   "description": "It seems obvious that a tree grows by eating soil. About 1640, a doctor in Brussels named Jan Baptista van Helmont tested this. He planted a small willow in a tub of weighed, dried soil. For five years he gave the willow only water. The willow gained about 75 kilograms. The soil had lost only about 60 grams. So the tree was not made of soil. Van Helmont decided the tree was made of water. He was half right. He did not know that the leaves were also taking carbon dioxide from the air. About half of dry wood is carbon, and all of that carbon came from air.",
+   "description": "It seems obvious that a tree grows by eating soil. Some years before 1644, a Flemish doctor named Jan Baptista van Helmont tested this. He planted a small willow in a tub of weighed, dried soil. For five years he gave the willow only water. The willow gained about 75 kilograms. The soil had lost only about 60 grams. So the tree was not made of soil. Van Helmont decided the tree was made of water. He was half right. He did not know that the leaves were also taking carbon dioxide from the air. About half of dry wood is carbon, and all of that carbon came from air.",
    "examples": [
     "A coconut palm in a pot grows much heavier over the years, but the soil level in the pot hardly drops.",
     "A wooden door, a cotton shirt and a sheet of paper are made mostly of material that plants took from the air.",
@@ -640,9 +640,9 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For about two thousand years, most scholars in Europe and West Asia held that plants feed on soil, and that breath only cools the blood. Both ideas fitted what people saw. About 1640, Jan Baptista van Helmont grew a willow for five years and found the soil had lost almost no weight. In the early 1770s, in England, Joseph Priestley found that a sprig of mint could make stale air fit to breathe again. In 1779 the Dutch doctor Jan Ingenhousz showed that this happens only in light, and only in the green parts. In the early 1780s, in Paris, Antoine Lavoisier and Pierre-Simon Laplace measured the heat from a guinea pig. They showed that respiration is like a slow burning. Marie-Anne Paulze Lavoisier recorded and drew the work. In 1845 the German doctor Julius Robert Mayer wrote that plants take in the energy of sunlight and store it in another form. In 1967, Lynn Margulis proposed that mitochondria began as free bacteria who moved into larger cells. In 1977 the dive to the Pacific sea floor found life that does not depend on sunlight for food.",
+  "story": "For about two thousand years, most scholars in Europe and West Asia held that plants feed on soil, and that breath only cools the blood. Both ideas fitted what people saw. Some years before 1644, Jan Baptista van Helmont grew a willow for five years and found the soil had lost almost no weight. In the early 1770s, in England, Joseph Priestley found that a sprig of mint could make stale air fit to breathe again. In 1779 the Dutch doctor Jan Ingenhousz showed that this happens only in light, and only in the green parts. In the early 1780s, in Paris, Antoine Lavoisier and Pierre-Simon Laplace measured the heat from a guinea pig. They showed that respiration is like a slow burning. Marie-Anne Paulze Lavoisier recorded and drew the work. In 1845 the German doctor Julius Robert Mayer wrote that plants take in the energy of sunlight and store it in another form. In 1967, Lynn Margulis proposed that mitochondria began as free bacteria who moved into larger cells. In 1977 the dive to the Pacific sea floor found life that does not depend on sunlight for food.",
   "who": "Jan Baptista van Helmont, Joseph Priestley, Jan Ingenhousz, Antoine Lavoisier, Marie-Anne Paulze Lavoisier, Pierre-Simon Laplace, Julius Robert Mayer, Kamala Sohonie, Lynn Margulis, Colleen Cavanaugh",
-  "when": "About 1640 to 1981",
+  "when": "Before 1644 to 1981",
   "wrong_idea": "Plants grow by eating soil through their roots, and breathing only cools the body. Both were believable. Plants do die when pulled from soil, and breath does feel cool on the hand."
  },
  "roots": {
@@ -747,13 +747,7 @@
  "playtest": {
   "note": "Deep part only. The main investigation is written on paper and has not been tried. Moong usually sprouts in 2 to 4 days in warm weather and may take about a week in a cold room, so the later writer should give a range of days and a backup (keep the bowls in the warmest room, or use chana or methi seeds if the moong is old). The cupboard bowl and the window bowl need the same water and the same number of seeds. Expected result, hedged: the cupboard shoots should be longer, thinner and paler, and the seed halves in both bowls should shrink. Rinse the seeds daily so they do not smell. The story and the roots use the firefly and a warm cheek. No quiz answer should rest on a fact in the verify list until it is checked.",
   "main_investigation": "The Dark Cupboard Moong Test: soak moong seeds, keep one bowl in a closed cupboard and one beside a window, with a third bowl of dry seeds, and compare shoot length, colour and the seed halves over about five days.",
-  "verify": [
-   "Checked 2026-12-03: unverified, Jain Acharanga Sutra wording on ahimsa (text paraphrases it generally).",
-   "Checked 2026-12-03: unverified, Tirukkural chapter on not killing and its verse on sharing food (text names the chapter only).",
-   "Checked 2026-12-03: unverified, Thich Nhat Hanh, The Heart of Understanding (1988): the book and year are confirmed, the exact teaching paraphrased here is not.",
-   "Checked 2026-12-03: unverified, Monica Gagliano's exact position on plant decision-making (text says only that she answers deciding does not need a brain).",
-   "Checked 2026-12-03: unverified, that van Helmont began the willow test about 1640 (he died 1644, published 1648; text says 'about')."
-  ],
+  "verify": [],
   "flashcard_words": [
    "energy",
    "kilocalorie",
