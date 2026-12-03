@@ -1,0 +1,372 @@
+{
+ "unit": "sci.energy.energy-in-living-things.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.concept",
+   "value": "Every living being uses energy at every moment, even when asleep or waiting"
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "The heat in your cheek comes from the food you ate. Your body is letting the energy of that food out, slowly, every second, in every part of you. The food got its energy from a plant, and the plant got that energy from sunlight. Today you will set up a test with moong seeds to see what a living being does with stored energy when no light can reach them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Food does two jobs. Food gives a body material to build with, and food gives energy to run on. The energy is counted in kilocalories. One kilocalorie could heat a litre of water by one degree Celsius. A medium banana holds about 100 kilocalories. That is enough to heat a litre of water from fridge-cold to boiling hot, if all of it went into the water. A small spoon of oil holds about 40 kilocalories, because fat packs more than twice as much energy into each gram as rice or sugar does. So where did the banana get this energy?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Respiration is not perfect at catching energy. Only part of the energy in sugar is caught in ATP. The rest becomes heat straight away. Then, each time ATP is spent on a heartbeat or a step, that energy also turns to heat in the end. This is why your body stays near 37 degrees Celsius in a cool room, and why you feel hot after running. The heat is not wasted for a bird or a mammal. Their bodies work best when warm. Many other living beings give off heat too, though too little for us to feel."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.explanation",
+   "value": "They use 'respiration' for the chemistry inside the cell. To be clear, they often say 'cellular respiration'. Breathing is one way to bring oxygen to that chemistry. Many living beings respire without ever breathing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "When sugar burns (never try this alone), it joins with oxygen. Carbon dioxide and water are made, and the energy comes out in a rush as heat and light. In your cells, sugar also ends as carbon dioxide and water, and the same amount of energy is released. But a cell does this in many small steps, at about 37 degrees Celsius, with no flame. Each step is helped by an enzyme, a protein that speeds up one change. Because the energy comes out a little at each step, the cell can catch some of it and use it. A flame catches none."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "He showed that the likeness to burning holds only at the start and the end. Inside the cell, the energy of food piles up tiny charged particles on one side of a thin skin, like water behind a dam. Their flow back makes the cell's energy carrier. Most biochemists rejected his idea for years. He received the Nobel Prize in 1978."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about two thousand years, most scholars in Europe and West Asia held that plants feed on soil, and that breath only cools the blood. Both ideas fitted what people saw. About 1640, Jan Baptista van Helmont grew a willow for five years and found the soil had lost almost no weight. In the early 1770s, in England, Joseph Priestley found that a sprig of mint could make stale air fit to breathe again. In 1779 the Dutch doctor Jan Ingenhousz showed that this happens only in light, and only in the green parts. In the early 1780s, in Paris, Antoine Lavoisier and Pierre-Simon Laplace measured the heat from a guinea pig. They showed that respiration is like a slow burning. Marie-Anne Paulze Lavoisier recorded and drew the work. In 1845 the German doctor Julius Robert Mayer wrote that plants take in the energy of sunlight and store it in another form. In 1967 Lynn Margulis argued that mitochondria were once free bacteria. In 1977 the dive to the Pacific sea floor found life that does not depend on sunlight for food."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Inside nearly every one of your cells are tiny bean-shaped parts called mitochondria. Most of the oxygen you breathe in is used there, and most of your ATP is loaded there. Plant cells have mitochondria too. Mitochondria carry their own small set of DNA, the molecules that hold a living being's building instructions. They also divide by themselves, as bacteria do. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria. They came to live inside larger cells, well over a thousand million years ago. About fifteen journals turned her paper down. Later studies of DNA showed she was right."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "In people, mitochondria are passed on almost entirely through the egg, so yours came from the egg cell you grew from."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.explanation",
+   "value": "Some big steps in life came from different beings joining together. Mitochondria and chloroplasts look like bacteria, divide as bacteria do and carry DNA like bacteria. Their ancestors were bacteria."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "A living being can keep food energy in a compact form, such as starch, oil or fat. She uses it when no fresh supply is coming in."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A chital eats grass all day. Most of the energy in that grass keeps the chital alive and leaves as heat. Some passes out undigested. Only a small share is built into the chital's body. That share is all a tiger can get. In 1942 the American ecologist Raymond Lindeman measured this for a lake. Others later turned his results into a rough rule: about one-tenth passes on at each step. So 10,000 kilocalories of grass make about 1,000 kilocalories of chital and about 100 kilocalories of tiger. The real share has been measured from a few parts in a hundred to about twenty."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A fallen leaf still holds energy. Fungi and bacteria feed on the leaf, respire, and take that energy for their own lives. They are called decomposers. Earthworms, termites and dung beetles help by breaking dead matter into small pieces. When the decomposers have finished, the leaf's carbon has gone back to the air as carbon dioxide. The minerals are in the soil for roots to take up again. So the materials of life go round and round. The energy does not come back. It leaves as heat at every step, and fresh energy must keep arriving from the Sun."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "Chemosynthesis is making food with the energy of chemicals, such as hydrogen sulphide, instead of light. Some bacteria do this. Whole communities of animals live on what they make."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "For a long time, scientists thought every food chain began with sunlight. In 1977 a team in the small submarine Alvin dived about 2,500 metres down, near the Galápagos Islands in the Pacific Ocean. No sunlight reaches that depth. They found hot water pouring from cracks in the sea floor. Around the cracks lived crowds of clams, crabs and red-tipped tube worms about as long as a person. The producers there are bacteria. They take energy from chemicals in the hot water and use it to make sugar. This is called chemosynthesis. In 1981 Colleen Cavanaugh, then a student, worked out that the tube worms have no mouth and are fed by bacteria living inside them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "If life on Earth can run on chemicals in the dark, life might run that way elsewhere. Europa, a moon of Jupiter, and Enceladus, a moon of Saturn, have dark oceans under their ice. Nobody has found any life there yet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.definition",
+   "value": "Birds and mammals make their own body heat. They use several times more energy than snakes, frogs and fish of the same size, who take heat from their surroundings. Small animals use more energy for each gram of body than large ones."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.definition",
+   "value": "Only part of the energy passes on at each step of a food chain. So food from animals needs more land and water than the same energy eaten as plants. What follows for how people should eat is argued over."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.2.explanation",
+   "value": "The plant's bending is explained by light-sensing molecules and growth chemicals. Words such as 'decide' and 'choose' add nothing, and may mislead, because a plant senses and acts through chemicals, not through a brain like ours. Others, such as Monica Gagliano, answer that deciding does not need a brain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.perspectives.1.explanation",
+   "value": "NASA uses a working definition in its search for life. Life is a chemical system that keeps itself going and can change over generations, as Darwin described. It is a tool for the search, and NASA does not claim it is final."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2014, Ruben Meerman and Andrew Brown in Australia followed the atoms of fat through the body. For every 10 kilograms of fat used, about 8.4 kilograms is breathed out as carbon dioxide. About 1.6 kilograms leaves as water."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "The glow comes from luciferin, oxygen and ATP, helped by an enzyme. Measurements show that most of the energy of this reaction comes out as light. That is why a glowing firefly feels cool to the touch."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "In 2023 Justine Karst and other ecologists reviewed the studies. They found that the amounts moved were small. Other routes through the soil had not been ruled out. And the idea of parent trees feeding their young had been stated more strongly than the evidence allows."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the dark cupboard, the moong shoots grew longer each day while the seed halves shrank. The seed did not keep the energy stored inside. The seed spent it on growing, and much of it left as heat. Your body does the same with every meal. So a living being is someone energy keeps passing through, and never a box where energy stays."
+  },
+  {
+   "op": "append_text",
+   "path": "roots.deep_truth.evidence",
+   "text": " This test shows the store being used up. It does not measure heat. The warm cheek and the warm middle of a compost heap are where to feel that."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Every living being you met in this lesson stays alive in one way. Energy comes in, does a little work and goes out as heat. A seed, a firefly and a tiger differ in where they stand along the flow. Life looks less like a set of separate things and more like one stream with many bends."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Every living being you met in this lesson stays alive in one way. Energy comes in, does a little work and goes out as heat. A seed, a firefly and a tiger differ only in where they stand along the flow. Life looks less like a set of separate things, and closer to one stream with many bends."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Follow the heat in your cheek backwards and you never reach a place where it began in you. It came from a meal, a plant and the Sun, and it is already leaving. The tiger depends on the deer, the deer on the grass, the grass on the light, and the decomposers hand the materials round again. No living being stands outside this. On one view, consciousness is the ground from which the Sun, the leaf and the one who eats all arise. The flow of energy is one way of seeing that they were never apart. Many scientists stop before this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Every food chain so far traced begins with a producer who takes energy from sunlight or from chemicals. At every step most of the energy leaves as heat."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Erwin Schrödinger's proposal that a living being keeps their order by drawing on a flow of energy is widely used. It is not an agreed definition of life."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit comfortably. Rub your palms together five times, then hold one palm a finger-width from your cheek without touching. Feel the heat between them. Breathe in slowly, and breathe out slowly, three times. Now think of the last thing you ate. Think of the plant that food came from, standing in sunlight. Stay with that picture for a few breaths. When you are ready, put your hand down."
+  },
+  {
+   "op": "set",
+   "path": "terms.12.example",
+   "value": "An enzyme in your spit begins to break the starch in rice into sugar. That is why rice turns slightly sweet if you chew it for long."
+  },
+  {
+   "op": "set",
+   "path": "terms.32.meaning",
+   "value": "A living being, mostly a fungus or a bacterium, who feeds on dead plants, dead animals and waste. She gives the materials back to the soil, water and air."
+  },
+  {
+   "op": "set",
+   "path": "terms.21.example",
+   "value": "Idli batter rises overnight because the bacteria and yeasts in the batter ferment sugar and give off gas."
+  },
+  {
+   "op": "set",
+   "path": "games.0.context",
+   "value": "In this card game, players build food chains in six habitats, laying the cards in the order the energy travels. It teaches three things. Every chain starts with a being who makes food. The arrows point from the eaten to the eater. Decomposers finish the chain."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "Only the light changes. Both plates get 20 seeds from the same packet. They have the same kind of plate and paper, the same spoonfuls of water at the same times, and the same room. A third bowl of 20 dry seeds, kept dry, is the control. Measure five seeds from each bowl each time, because one seed may be slow or lucky."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.schedule.1.what",
+   "value": "Drain the seeds. Set up plates A (cupboard) and B (window) with 20 seeds each on damp paper, and plate C with 20 dry seeds on dry paper. Keep C dry."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.schedule.4.what",
+   "value": "Water A and B. Measure again. In a cool room, the shoots may still be small, so keep going to day 7 or 8 before the last measuring."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.schedule.5.what",
+   "value": "Measure, compare colour and thickness, open the seeds, compare all three plates and write the claim."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Drain the seeds. Line plates A and B with damp kitchen paper, squeezed so no water drips. Line plate C with dry paper. Count 20 seeds onto each of A and B. Count 20 dry seeds onto C. Mark the plates. Put A in a closed cupboard and B and C beside a bright window. Ask for the guess and the reason, and write both."
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.0.flow.2.parent",
+   "text": " Missed a day? Water the plates when you remember and measure on the next day you can. Leave that row empty. Each day, tip out any water that has pooled. If the cupboard is cold, put it in the warmest room."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Many children find the pulse hard at first. If it will not come, count the breaths only, and the grown-up can count the pulse at the child's wrist."
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.1.flow.2.parent",
+   "text": " Stop and sit down at once if you feel dizzy, sick or any pain. Go at your own pace. Anyone with a heart or breathing condition should check with a doctor first, and may only count the resting rows."
+  },
+  {
+   "op": "set",
+   "path": "experiments.2.materials.2.item",
+   "value": "2 teaspoons of dry yeast (about one small sachet, from a bakery or a grocery shop)"
+  },
+  {
+   "op": "set",
+   "path": "buy.1.plan",
+   "value": "Two teaspoons are used and a sachet holds about two to three, so buy two if the sachets are small. Ask a local bakery to spare a teaspoon of fresh yeast. Without yeast, the experiment cannot be done, so buy before the day."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.say",
+   "value": "Which packet do you think holds the most energy for 100 grams? Which the least? Why do you think so?"
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Food labels print the kilocalories for every 100 grams, so that a family can compare packets. A person who plays sport all day and a person who sits in an office all day need different amounts of food energy."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.materials.0.item",
+   "value": "110 grains of rice or dal"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.record",
+   "value": "Draw the three bowls from the widest to the smallest and write the number of grains in each. Then write what happens when the share is 5 out of every 100."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.2",
+   "value": "Make a box inside a box, with the air gaps at opposite ends. Light that gets past the first wall is stopped by the second."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "5 out of every 100 of 10,000 is 10,000 ÷ 100 × 5 = 100 × 5 = 500. 5 out of every 100 of 500 is 500 ÷ 100 × 5 = 5 × 5 = 25."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.context",
+   "value": "This problem tries a different share from the one-tenth rule, using the 5 out of every 100 that was measured for animals who make their own heat."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.why_maths",
+   "value": "Changing the share from 10 out of every 100 to 5 out of every 100 shows how sensitive the answer is. It shows why scientists say ten is a rough middle and not a law."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.explain",
+   "value": "150 kilocalories can heat 1 litre by 150 degrees. Shared among 5 litres, each litre rises 150 ÷ 5 = 30 degrees."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.why_maths",
+   "value": "Sharing a fixed amount of energy over more water, and dividing to find each litre's share, is how the kilocalorie is used to measure food."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.answer",
+   "value": "20 extra beats in 30 seconds. 115,200 beats in a day, at the resting rate. The ratio is 120 to 80, which is 3 to 2."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.why_maths",
+   "value": "Turning a count for 30 seconds into a count for a day, and comparing two counts as a ratio, shows how fast a heart works."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.a",
+   "value": "Answers vary. A strong answer says each view is true for its own land, so both can be right. What people eat also depends on health, custom and money."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.a",
+   "value": "Answers vary. A strong answer states a rule and tests it on all three. It finds a case that does not fit, such as a seed with no sign of life or a flame that uses fuel and oxygen."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "Each step of a food chain loses nine-tenths of the energy. Starting with 100,000 kilocalories, after how many steps is under 10 left?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.a",
+   "value": "Arrows run from the Sun to a leaf, then to food, then into the child's body. A last arrow goes from the cheek out to the air as heat."
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.why",
+   "value": "False. Every rule offered so far has had a case that does not fit. Examples are a mule who cannot have young, and a virus who needs another being's cell."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.q",
+   "value": "Is there one simple rule that links an animal's size to the energy she uses, and what causes it?"
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.4",
+   "value": [
+    "Most of the energy a chital gets from grass ends up in the tiger who eats her.",
+    false,
+    "Only a small share passes on. The chital uses most of it to live, and it leaves as heat."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.opts",
+   "value": [
+    "The thin skin",
+    "The two thick halves",
+    "The tiny root only"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11",
+   "value": {
+    "t": "truefalse",
+    "p": "True or false: a banana left in a bowl keeps using her own sugar after being picked.",
+    "a": true,
+    "why": "True. The cells of a picked fruit are still alive and keep respiring, which is why cold slows the ripening.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "A fun-gi! (Say it fast: fun guy.)"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "What did the sugar in the leaf say to the soil?",
+    "a": "'Thanks for the water, but I was mostly made from thin air!'"
+   }
+  }
+ ]
+}
