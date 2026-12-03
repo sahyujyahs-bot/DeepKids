@@ -54,7 +54,7 @@ SC.snake = (c, t, o = {}) => { const k = o.k == null ? 1 : o.k, mv = o.still == 
     paper(c, EL(gx, gy, 20, 17), '#e9a03c', { e: 4, hl: .4 }); pen(c, `M${gx - 12} ${gy - 6}q12 -8 24 0`, 'rgba(120,60,10,.5)', 2);
     paper(c, EL(gx + 14, gy + 18, 6), '#b87a4c', { e: 1 }); paper(c, EL(gx + 34, gy + 34, 6), '#b87a4c', { e: 1 }); // fingers on the pipes
     c.restore();
-    if (mv > .3) { for (let i = 0; i < 3; i++) { const ph = (t * .5 + i / 3) % 1, nx = 250 + ph * 60 + Math.sin(t * 3 + i) * 6, ny = 600 - ph * 110; c.save(); c.globalAlpha = mv * (1 - ph); pen(c, `M${nx} ${ny}v-18l10 -4v18`, '#3a2a5a', 2.2); c.fillStyle = '#3a2a5a'; c.beginPath(); c.ellipse(nx - 3, ny, 5, 3.6, -.3, 0, 6.3); c.ellipse(nx + 7, ny - 4, 5, 3.6, -.3, 0, 6.3); c.fill(); c.restore(); }
+    { for (let i = 0; i < 3; i++) { const ph = (t * .5 + i / 3) % 1, nx = 250 + ph * 60 + Math.sin(t * 3 + i) * 6, ny = 600 - ph * 110; c.save(); c.globalAlpha = 1 - ph; pen(c, `M${nx} ${ny}v-18l10 -4v18`, '#3a2a5a', 2.2); c.fillStyle = '#3a2a5a'; c.beginPath(); c.ellipse(nx - 3, ny, 5, 3.6, -.3, 0, 6.3); c.ellipse(nx + 7, ny - 4, 5, 3.6, -.3, 0, 6.3); c.fill(); c.restore(); }
       c.save(); c.globalAlpha = .5 * mv; pen(c, `M${226 + sw * 30} 640q-10 -8 -4 -20M${300 + sw * 30} 646q10 -8 4 -20`, '#fff6df', 3); c.restore(); } });
   if (o.say) tag(c, 150, 430, ['She loves', 'the music.'], { tx: 160, ty: 580 });
   troop(c, t, o.mk || 0, ['palm', 'laugh', 'laugh', 'clap']); };
