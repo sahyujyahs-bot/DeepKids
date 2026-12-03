@@ -650,9 +650,9 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
    **Answer:** A good answer says that in one year the bamboo feeds the rats. Over 50 years it keeps the rats few, by giving no food for 47 years.. *Why:* The answer depends on the time you look at.
 
 ## Videos
-- **How rabbits took over Australia** (a science or history channel, 8 min) id `to find`: To see the rabbit story with real photographs and maps. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
-- **The myxoma virus and the rabbits: how both changed** (a science channel, 7 min) id `to find`: To see how the virus and the rabbits changed together. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
-- **Why India's vultures vanished** (a wildlife conservation channel, 8 min) id `to find`: To see how a medicine for cattle led to a crash in vultures and a rise in dogs. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
+- **The rabbits that (nearly) destroyed a continent** (BBC Ideas, 6 min) id `6raEpri_wbU`: To see how rabbits released in Australia multiplied, with real photographs and maps of the spread. *Check:* 
+- **MB354 Co-Evolution of Host and Pathogen: Myxoma virus and European Rabbits in Australia** (ksrncsu, 6 min) id `VjeNTwlLfZc`: To see how the myxoma virus and the rabbits changed together over the years after the virus was released. *Check:* 
+- **Why India's Vultures Are Disappearing: The Veterinary Drugs Impact Explained** (DD India, 6 min) id `Jo0LTZQ3KA4`: To see how a medicine given to cattle caused a crash in India's vultures, and why more dogs were left to feed. *Check:* 
 
 ## Quiz
 1. (mcq) A village has 100 monkeys. This year 30 are born, 20 die, 5 arrive and 5 leave. How many now?  

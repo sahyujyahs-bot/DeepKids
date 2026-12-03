@@ -628,9 +628,9 @@ She stood up and did not take the curry leaves. On the way back she passed under
    **Answer:** A shoot bending to a window, because it is a response to light. The others are steps in the wound signal.. *Why:* The wound signal begins with the bite and spreads by glutamate and calcium.
 
 ## Videos
-- **How plants bend to light: a time-lapse of seedlings** (a science or botany channel, 5 min) id `to find`: To see a shoot bend to a window in a few seconds of film. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
-- **The touch-me-not and the Venus flytrap** (a nature channel, 6 min) id `to find`: To see quick plant movements filmed close up. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
-- **J. C. Bose and his plant instruments** (a history of science channel, 8 min) id `to find`: To see Bose's instruments and hear the story of his work. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
+- **Phototropism Explained** (Science Sauce, 4 min) id `HmHvWDeTt7Y`: To see how a shoot bends toward light, and why the bending happens. *Check:* 
+- **Why Do Touch-Me-Not (Mimosa Pudica) Leaves Close When Touched?** (ScienceABC II, 4 min) id `sAXh1XYG8Bg`: To see why a touch-me-not folds its leaves within a second of being touched. *Check:* 
+- **Jagadish Chandra Bose | Pioneer of Wireless Science & Plant Intelligence** (ParthivCore, 6 min) id `xrdfiuccvAU`: To hear how J. C. Bose, an Indian scientist, studied plant responses with his own instruments. *Check:* 
 
 ## Quiz
 1. (mcq) A touch-me-not is moved to a dark cupboard, and the leaves still close at dusk. What does this suggest?  

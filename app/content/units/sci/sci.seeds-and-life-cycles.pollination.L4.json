@@ -2891,31 +2891,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a bee carries pollen and how buzz pollination works",
-   "channel": "a science or nature channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a bee buzz a flower and pollen shoot out.",
-   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+   "title": "This Vibrating Bumblebee Unlocks a Flower's Hidden Treasure",
+   "channel": "Deep Look",
+   "mins": 4,
+   "youtube": "SZrTndD1H10",
+   "why": "To see a bumblebee buzz a flower so that pollen shakes loose, the way some flowers need."
   },
   {
-   "title": "The fig and the fig wasp: a partnership of 75 million years",
-   "channel": "a nature channel",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the fig wasp enter a fig and hear the whole story.",
-   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+   "title": "Are there really dead wasps in figs? - Carolyn Beans",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "WRfZf43dnj8",
+   "why": "To learn how a fig and its fig wasp need each other to make seeds."
   },
   {
-   "title": "Edmond Albius and the vanilla flower",
-   "channel": "a history or science channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear how a boy found the way to pollinate vanilla by hand.",
-   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+   "title": "The Story of Vanilla! Edmond Albius a Black Man Invented Hand Pollination",
+   "channel": "KidsBlackHistory",
+   "mins": 5,
+   "youtube": "7N3cW24NVuc",
+   "why": "To hear how Edmond Albius, a young boy, found a way to pollinate vanilla flowers by hand."
   }
  ],
  "plan": {

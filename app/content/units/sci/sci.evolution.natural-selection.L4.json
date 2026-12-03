@@ -2817,31 +2817,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The peppered moth story, and how it was tested",
-   "channel": "a science museum or university channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see real peppered moths on pale and dark bark, and how the test was repeated.",
-   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+   "title": "Evolution of the Peppered Moth by Natural Selection",
+   "channel": "Rachel Taylor",
+   "mins": 3,
+   "youtube": "Pop-xetGaBM",
+   "why": "To see how the pale and dark peppered moths on different bark show natural selection at work."
   },
   {
-   "title": "Alfred Russel Wallace and Charles Darwin: two people, one idea",
-   "channel": "a history of science channel",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To meet both naturalists and the letter that brought them together.",
-   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+   "title": "Wallace, Darwin's Forgotten Frenemy",
+   "channel": "SciShow",
+   "mins": 5,
+   "youtube": "WJpZLwMIgk4",
+   "why": "To meet Alfred Russel Wallace and see how he and Darwin reached the same idea apart."
   },
   {
-   "title": "Selection by people: how farmers changed rice and dogs",
-   "channel": "an agriculture or science channel",
-   "mins": 7,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see that farmers have been choosing parents for thousands of years.",
-   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+   "title": "Why are there so many different kinds of dogs?",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "ikxGwImO5sc",
+   "why": "To see how people have chosen parents for thousands of years, which is selection by people."
   }
  ],
  "plan": {

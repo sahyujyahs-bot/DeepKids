@@ -610,9 +610,9 @@ Ammini turned the grain over. A new thought had come, and it made her feel stran
    **Answer:** A good answer asks for dates of letters, who had written the idea first, how each man was treated, and what each man said himself.. *Why:* A fair answer separates facts from feelings and checks sources.
 
 ## Videos
-- **The peppered moth story, and how it was tested** (a science museum or university channel, 6 min) id `to find`: To see real peppered moths on pale and dark bark, and how the test was repeated. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
-- **Alfred Russel Wallace and Charles Darwin: two people, one idea** (a history of science channel, 8 min) id `to find`: To meet both naturalists and the letter that brought them together. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
-- **Selection by people: how farmers changed rice and dogs** (an agriculture or science channel, 7 min) id `to find`: To see that farmers have been choosing parents for thousands of years. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
+- **Evolution of the Peppered Moth by Natural Selection** (Rachel Taylor, 3 min) id `Pop-xetGaBM`: To see how the pale and dark peppered moths on different bark show natural selection at work. *Check:* 
+- **Wallace, Darwin's Forgotten Frenemy** (SciShow, 5 min) id `WJpZLwMIgk4`: To meet Alfred Russel Wallace and see how he and Darwin reached the same idea apart. *Check:* 
+- **Why are there so many different kinds of dogs?** (TED-Ed, 5 min) id `ikxGwImO5sc`: To see how people have chosen parents for thousands of years, which is selection by people. *Check:* 
 
 ## Quiz
 1. (mcq) Frogs in a pond differ in speed, and speed is inherited. Every tadpole lives. Will natural selection change them?  

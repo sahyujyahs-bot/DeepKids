@@ -619,9 +619,9 @@ In the morning she said, 'Aunty, our coffee is not only on our farm.'
    **Answer:** A flower's shape can predict its visitor. *Why:* The moth was found in 1903, and seen drinking from the orchid in 1992. The prediction was tested by a later discovery.
 
 ## Videos
-- **How a bee carries pollen and how buzz pollination works** (a science or nature channel, 6 min) id `to find`: To see a bee buzz a flower and pollen shoot out. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
-- **The fig and the fig wasp: a partnership of 75 million years** (a nature channel, 8 min) id `to find`: To see the fig wasp enter a fig and hear the whole story. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
-- **Edmond Albius and the vanilla flower** (a history or science channel, 6 min) id `to find`: To hear how a boy found the way to pollinate vanilla by hand. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
+- **This Vibrating Bumblebee Unlocks a Flower's Hidden Treasure** (Deep Look, 4 min) id `SZrTndD1H10`: To see a bumblebee buzz a flower so that pollen shakes loose, the way some flowers need. *Check:* 
+- **Are there really dead wasps in figs? - Carolyn Beans** (TED-Ed, 5 min) id `WRfZf43dnj8`: To learn how a fig and its fig wasp need each other to make seeds. *Check:* 
+- **The Story of Vanilla! Edmond Albius a Black Man Invented Hand Pollination** (KidsBlackHistory, 5 min) id `7N3cW24NVuc`: To hear how Edmond Albius, a young boy, found a way to pollinate vanilla flowers by hand. *Check:* 
 
 ## Quiz
 1. (mcq) A papaya tree has only pollen flowers. Will she bear fruit?  

@@ -609,9 +609,9 @@ Nila turned to a clean page and wrote her own name on the first line. Then she s
    **Answer:** 15. *Why:* 60 ÷ 4 = 15. The weight of the farm animals is 15 times the weight of the wild ones.
 
 ## Videos
-- **The five levels of ecology, from organism to biosphere** (an education channel, 6 min) id `to find`: To see the five levels with real examples. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
-- **Life in the dark at the bottom of the sea: tube worms and hot springs** (a science or ocean channel, 8 min) id `to find`: To see how life lives without sunlight. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
-- **Biosphere 2: eight people sealed in a glass world** (a science history channel, 10 min) id `to find`: To see how a sealed world is hard to keep going. *Check:* The video id is still to be found. A parent should preview it for accuracy and length before showing it.
+- **Organism, Population, Community, and Ecosystem | Levels of Ecology** (Science with Mr. J, 4 min) id `t23qsWZigLU`: To see the five levels of ecology from one organism up to the whole ecosystem, with simple examples. *Check:* 
+- **Hydrothermal vents: Explore a bizarre deep ocean habitat** (MBARI, 4 min) id `JtV-FP212Uc`: To see how tube worms and other life live near hot vents on the sea floor, where there is no sunlight. *Check:* 
+- **Biosphere 2: An American Space Odyssey** (Retro Report | The New York Times, 10 min) id `oUJGR6qNVzA`: To see how a sealed glass world with eight people inside was hard to keep alive, and what it taught about living systems. *Check:* 
 
 ## Quiz
 1. (mcq) Which list gives the five levels from smallest to largest?  

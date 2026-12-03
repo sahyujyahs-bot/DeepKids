@@ -2921,31 +2921,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How rabbits took over Australia",
-   "channel": "a science or history channel",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the rabbit story with real photographs and maps.",
-   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+   "title": "The rabbits that (nearly) destroyed a continent",
+   "channel": "BBC Ideas",
+   "mins": 6,
+   "youtube": "6raEpri_wbU",
+   "why": "To see how rabbits released in Australia multiplied, with real photographs and maps of the spread."
   },
   {
-   "title": "The myxoma virus and the rabbits: how both changed",
-   "channel": "a science channel",
-   "mins": 7,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how the virus and the rabbits changed together.",
-   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+   "title": "MB354 Co-Evolution of Host and Pathogen: Myxoma virus and European Rabbits in Australia",
+   "channel": "ksrncsu",
+   "mins": 6,
+   "youtube": "VjeNTwlLfZc",
+   "why": "To see how the myxoma virus and the rabbits changed together over the years after the virus was released."
   },
   {
-   "title": "Why India's vultures vanished",
-   "channel": "a wildlife conservation channel",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a medicine for cattle led to a crash in vultures and a rise in dogs.",
-   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+   "title": "Why India's Vultures Are Disappearing: The Veterinary Drugs Impact Explained",
+   "channel": "DD India",
+   "mins": 6,
+   "youtube": "Jo0LTZQ3KA4",
+   "why": "To see how a medicine given to cattle caused a crash in India's vultures, and why more dogs were left to feed."
   }
  ],
  "plan": {
