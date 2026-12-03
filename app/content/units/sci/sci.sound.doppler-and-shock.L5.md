@@ -62,7 +62,7 @@
 **Definition:** Frequency is the number of waves that pass a point each second. It is measured in hertz. Pitch is how high or low a sound seems to a listener, and it follows the frequency of the waves arriving at the ear.
 
 A sound is a train of squeezes travelling through the air. Each squeeze is a place where the air is pressed a little tighter than usual. One squeeze and the gap after it make one wave. If 440 waves reach your eardrum each second, your eardrum is pushed in and out 440 times a second. You hear the note that musicians tune to. If more waves arrive each second, you hear a higher note. If fewer arrive, you hear a lower note. Notice where the counting happens. It happens at your ear. So anything that changes how often waves arrive at your ear changes the pitch you hear. This is true even if the thing making the sound does exactly what it did before.
-- e.g. A mosquito's whine is between 400 and 600 wing beats a second, so that many waves reach you each second.
+- e.g. A mosquito's whine is often between 400 and 600 wing beats a second, so that many waves reach you each second.
 - e.g. People with good hearing can hear from about 20 waves a second up to about 20,000.
 - e.g. The lessons on volume and pitch and on vibration explain how sounds are made high or low at the source.
 ### Sound leaves a moving thing at the speed the air allows, not faster · *defined*
@@ -225,7 +225,7 @@ The cone is not special to sound. It appears whenever a source moves faster than
 
 ## Mostly agreed
 - Thunder is a shock wave made by lightning. *How we know:* A lightning stroke heats a narrow channel of air to tens of thousands of degrees in a few millionths of a second. The air expands faster than sound can carry the pressure away, and a shock wave forms. It weakens into the ordinary sound we hear as thunder. Measurements of pressure near lightning strikes confirm this.
-- The Doppler shift of light includes a small extra part from moving clocks running slow, exactly as Einstein's theory says. *How we know:* In 1938 Herbert Ives and G. R. Stilwell in the United States measured the light from fast-moving hydrogen atoms, looking both along and against their motion. The two shifts were not quite equal and opposite. The small difference matched Einstein's prediction. Ives himself did not accept relativity and had hoped to show otherwise.
+- The Doppler shift of light includes a small extra part from moving clocks running slow, exactly as Einstein's theory says. *How we know:* In 1938 Herbert Ives and G. R. Stilwell in the United States measured the light from fast-moving hydrogen atoms, looking both along and against their motion. The two shifts were not quite equal and opposite. The small difference matched Einstein's prediction. Ives himself did not accept relativity and explained the result in a different way.
 - A star with a planet wobbles, and the wobble shows as a Doppler shift that swings between red and blue. *How we know:* In 1995 Michel Mayor and Didier Queloz in Switzerland found that the lines of the star 51 Pegasi shifted back and forth every 4.2 days. An unseen planet about half the mass of Jupiter was pulling the star to and fro. Hundreds of planets have since been found the same way.
 
 ## How we found out

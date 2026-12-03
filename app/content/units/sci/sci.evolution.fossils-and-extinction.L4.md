@@ -699,9 +699,9 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
    **Answer:** A good answer says that the plants had heavy seeds that could not cross wide oceans. So the lands must have been joined when the trees lived there. Wegener used this and other clues.. *Why:* The same land plants on far-apart lands are best explained if the lands were once one.
 
 ## Videos
-- **How a bone becomes a fossil** (To be found, 5 min) id `to find`: To see slowly in pictures what no child can watch happen: a body buried, the minerals filling the bone and the stone being dug up. *Check:* Video id still to find. Look for a short, accurate film of 3 to 6 minutes from a museum or a university. A parent should preview it.
-- **Mary Anning and the fossil hunters of Lyme Regis** (To be found, 6 min) id `to find`: To see the cliffs where Mary Anning worked and hear her story told, with credit to her. *Check:* Video id still to find. Look for a children's film from a museum, library or broadcaster that names her as the finder. A parent should preview it.
-- **Birds are living dinosaurs** (To be found, 5 min) id `to find`: To see feathered dinosaur fossils and a bird's skeleton side by side, so that a child can see the shared features. *Check:* Video id still to find. Look for a short film from a natural history museum. A parent should preview it.
+- **How do dinosaur fossils form?** (Natural History Museum, 4 min) id `87E8bQrX4Wg`: To see in simple pictures how a buried bone slowly fills with minerals and turns to stone. *Check:* 
+- **Mary Anning: Fossil Hunter | Science for Kids** (SciShow Kids, 4 min) id `koota_lwU_4`: To hear how Mary Anning found the fossils on the cliffs of Lyme Regis as a girl, and why her name matters. *Check:* 
+- **It's a Bird! It's a Plane! It's a DINOSAUR!** (SciShow Kids, 4 min) id `syAwnjoLNV8`: To see how birds are living dinosaurs, with feathers and features they share with the dinosaurs of long ago. *Check:* 
 
 ## Quiz
 1. (mcq) A rock has a shell-shaped hollow but no shell inside. What is it?  

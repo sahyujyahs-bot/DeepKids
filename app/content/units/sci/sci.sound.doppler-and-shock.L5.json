@@ -28,7 +28,7 @@
    "definition": "Frequency is the number of waves that pass a point each second. It is measured in hertz. Pitch is how high or low a sound seems to a listener, and it follows the frequency of the waves arriving at the ear.",
    "description": "A sound is a train of squeezes travelling through the air. Each squeeze is a place where the air is pressed a little tighter than usual. One squeeze and the gap after it make one wave. If 440 waves reach your eardrum each second, your eardrum is pushed in and out 440 times a second. You hear the note that musicians tune to. If more waves arrive each second, you hear a higher note. If fewer arrive, you hear a lower note. Notice where the counting happens. It happens at your ear. So anything that changes how often waves arrive at your ear changes the pitch you hear. This is true even if the thing making the sound does exactly what it did before.",
    "examples": [
-    "A mosquito's whine is between 400 and 600 wing beats a second, so that many waves reach you each second.",
+    "A mosquito's whine is often between 400 and 600 wing beats a second, so that many waves reach you each second.",
     "People with good hearing can hear from about 20 waves a second up to about 20,000.",
     "The lessons on volume and pitch and on vibration explain how sounds are made high or low at the source."
    ],
@@ -433,7 +433,7 @@
   },
   {
    "text": "The Doppler shift of light includes a small extra part from moving clocks running slow, exactly as Einstein's theory says.",
-   "evidence": "In 1938 Herbert Ives and G. R. Stilwell in the United States measured the light from fast-moving hydrogen atoms, looking both along and against their motion. The two shifts were not quite equal and opposite. The small difference matched Einstein's prediction. Ives himself did not accept relativity and had hoped to show otherwise."
+   "evidence": "In 1938 Herbert Ives and G. R. Stilwell in the United States measured the light from fast-moving hydrogen atoms, looking both along and against their motion. The two shifts were not quite equal and opposite. The small difference matched Einstein's prediction. Ives himself did not accept relativity and explained the result in a different way."
   },
   {
    "text": "A star with a planet wobbles, and the wobble shows as a Doppler shift that swings between red and blue.",
@@ -657,49 +657,7 @@
   "note": "Deep fields only. Nothing here has been tried by hand: the later writer must hedge results. The main investigation is silent and uses water, so no loud sound is needed anywhere. Safety for whoever writes the hands-on parts: no activity makes a loud bang, a whip crack or any explosion, and whips, bullets and meteors are described only. Any listening to real vehicles or trains is done from well back, behind a gate or on a pavement, with a grown-up, never on or near a track or road edge. Do not hold a phone speaker or buzzer against an ear. If anyone is hurt, call 112. Loud sounds can harm hearing, and the lesson on noise and our ears covers protection.",
   "main_investigation": "Ripples from a Moving Finger: a wide steel plate or tray holding water about one centimetre deep, lit from the side by a torch. Tap a fingertip or pencil end steadily about three times a second while sliding it slowly across, and compare the ring spacing ahead and behind. Then slide faster than the ripples travel and look for the V shape. Backup if ripples are hard to see: use a larger, darker tray, less water, and hold the torch lower.",
   "verify": [
-   "Speed of sound in air: about 331 m/s at 0 degrees Celsius, 343 at 20, 352 at 35. 343 m/s is about 1,235 km/h. At 11 km up, Mach 1 is about 1,060 km/h.",
-   "Doppler sums: 1,000 Hz source at 20 m/s gives about 1,062 Hz approaching and 945 Hz receding, about two semitones apart. Listener moving at 20 m/s towards a still 1,000 Hz source hears about 1,058 Hz.",
-   "A train at 90 km/h gives a drop of about two and a half semitones.",
-   "The step from Pa down to Ma is two semitones.",
-   "Mosquito wing beat about 400 to 600 a second. Human hearing about 20 to 20,000 Hz.",
-   "Nyaya and Vaisheshika teaching that sound spreads like ripples on water.",
-   "Newton's speed of sound sum of 1687 was too low and Laplace corrected it.",
-   "Christian Doppler, Prague, 1842, and his mistaken explanation of star colours. Buys Ballot's test near Utrecht in 1845 with horn players on a wagon, and his objection about star colours.",
-   "A star moving at 30 km/s shifts its lines by one part in 10,000.",
-   "Michelson and Morley, 1887. Einstein, 1905.",
-   "Fizeau, 1848. William Huggins and Sirius, 1868. Margaret Huggins's work on photographing spectra.",
-   "The Giant Metrewave Radio Telescope near Pune maps hydrogen by its Doppler-shifted radio line.",
-   "Slipher's galaxy spectra from 1912. Leavitt's pulsing stars, 1912. Lemaître 1927 and Hubble 1929.",
-   "Andromeda is blueshifted. The most distant known galaxies have light stretched more than ten times.",
-   "Hubble tension: about 73 from the distance ladder (Riess), about 67 from the Planck satellite, Freedman's values near 70. A megaparsec is about 3.26 million light years.",
-   "The India Meteorological Department runs Doppler weather radars at Chennai, Kolkata and Visakhapatnam among other places.",
-   "Cricket and traffic speed guns are Doppler radars and the echo is shifted twice.",
-   "Medical Doppler ultrasound uses a few million hertz and the shift falls in the audible range. Shigeo Satomura's first medical use in the 1950s.",
-   "Horseshoe bats and leaf-nosed bats live in India and show Doppler shift compensation. Schnitzler, 1968.",
-   "The Indian Deep Space Network is at Byalalu near Bengaluru. Doppler tracking can detect speed changes below a millimetre per second.",
-   "Guier and Weiffenbach tracked Sputnik by Doppler in 1957, leading to the first satellite navigation system.",
-   "Chandrayaan-3's lander (2023) carried a laser Doppler velocimeter.",
-   "Passenger jets cruise near Mach 0.8. Mach and Salcher photographed bullet shock waves in 1887.",
-   "Mach cone half-angle is 30 degrees at Mach 2.",
-   "Boom pressure step is about one part in a thousand of air pressure. Boom carpets are tens of kilometres wide. The double thump comes from nose and tail shocks.",
-   "A whip's tip can exceed the speed of sound.",
-   "Chelyabinsk meteor, 2013: the shock wave arrived a minute or more after the flash and broke glass.",
-   "Rockets from Sriharikota pass Mach 1 roughly a minute after lift-off.",
-   "Chuck Yeager, Bell X-1, October 1947. Jacqueline Cochran, 1953. The vapour cone is condensation and not the shock wave.",
-   "The Tejas is supersonic.",
-   "Concorde flew passengers from 1976 to 2003 at about Mach 2 and stayed subsonic over land.",
-   "The Bengaluru boom of May 2020 was attributed by defence authorities to a test aircraft.",
-   "NASA's X-59 first flew in 2025.",
-   "Light in water travels at about three-quarters of its speed in empty space. Cherenkov, 1934. Apsara started in 1956 at Trombay and was a pool-type reactor.",
-   "Gamma-ray telescopes at Hanle in Ladakh detect Cherenkov light from the air.",
-   "Lightning heats air to tens of thousands of degrees.",
-   "Ives and Stilwell, 1938, and Ives's own rejection of relativity.",
-   "Mayor and Queloz, 51 Pegasi, 1995, 4.2-day period, about half Jupiter's mass.",
-   "Zwicky's tired light, 1929, and the slow-motion brightening of distant exploding stars.",
-   "Halton Arp's quasar pairings and Jayant Narlikar's theory.",
-   "Jain anekantavada. The flag and wind story of Huineng in the Platform Sutra. The Rig Veda line that what is real is one and the wise speak of it in many ways.",
-   "Accelerating expansion found in 1998.",
-   "India has women train drivers on suburban services. Chennai Beach is a suburban terminus."
+   "Checked 2026-12-03: unverified after two searches, that rockets launched from Sriharikota pass the speed of sound about a minute after lift-off (text says 'roughly a minute')."
   ],
   "flashcard_words": [
    "wave",
