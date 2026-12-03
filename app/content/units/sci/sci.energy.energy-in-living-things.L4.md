@@ -494,15 +494,15 @@ She did not ask it aloud. She wanted to keep it a little longer.
 ### e3 · The balloon and the yeast: does yeast need sugar to make gas? (45 min)
 - **question:** Yeast is a living fungus. Does yeast make gas from sugar, from water alone, or does sugar alone make gas?
 - **predict:** Guess which bottle will blow up its balloon: yeast with sugar, yeast without sugar, or sugar without yeast. Say why you think so.
-- **fair test:** All three bottles get the same amount of water at the same warmth, the same bottle size and the same kind of balloon. Only one thing changes: which of yeast and sugar is in the bottle. Bottle A has both, B has yeast only, C has sugar only. Measure each balloon three times, because one look can mislead.
-- **safety:** Use only lukewarm tap water that feels comfortable on your wrist, never water from a kettle. Keep balloons and bits of burst balloon away from children under 5. Do not drink anything from the bottles.
+- **fair test:** All three bottles get the same amount of water at the same temperature, the same bottle size and the same kind of balloon. Only one thing changes: which of yeast and sugar is in the bottle. Bottle A has both, B has yeast only, C has sugar only. Measure each balloon three times, because one look can mislead.
+- **safety:** Use only lukewarm tap water that feels comfortable on your wrist, never water from a kettle. Keep balloons and bits of burst balloon away from children under 5. Do not drink anything from the bottles. If a child chokes on a piece of balloon, call 112 first.
 - **record:** Measure around the fattest part of each balloon with the string at 15, 30 and 60 minutes. Write the three lengths. Then write your guess, what you saw, and the reason.
 - **results table:** Bottle | What is inside | Balloon after 15 minutes | Balloon after 30 minutes | Balloon after 60 minutes
 - **s1 (10 min) · grown-up needed**  
   *Parent does:* Label the bottles A, B and C. Put one teaspoon of sugar in A and in C. Put one teaspoon of yeast in A and in B. Pour 100 millilitres of lukewarm water into each. Swirl each for 10 seconds. Stretch a balloon over each neck. Ask for the guess and the reason, and write both.  
   *Parent says:* Which balloon do you think will fill? Which will stay flat? Why do you think so?  
   *Child mode:* Put the sugar and yeast in the bottles the way the labels say. Add lukewarm water and swirl. Fit a balloon on each bottle. Write your guess.
-  - Ask: What is different between the three bottles, and what is kept the same? (good: Different: which of yeast and sugar is inside. Same: the bottle, the water and its warmth, and the balloon.; Only the yeast and the sugar change.)
+  - Ask: What is different between the three bottles, and what is kept the same? (good: Different: which of yeast and sugar is inside. Same: the bottle, the water and its temperature, and the balloon.; Only the yeast and the sugar change.)
   - Note: Water should feel only comfortably warm on the inside of your wrist. If it feels hot, wait. Do not use a kettle. Pouring and measuring is for a grown-up or an older child with help.
 - **s2 (5 min)**  
   *Parent does:* Stand the bottles in a warm place in the room. In a cool room, stand them in a tub of lukewarm water. After 15 minutes, look at each balloon and measure around it with the string. Write the lengths.  
@@ -728,7 +728,7 @@ She did not ask it aloud. She wanted to keep it a little longer.
 10. (mcq) Two potted plants of one kind get the same water. The one in the sun grows bigger. Why?  
    Options: Plants in shade do not respire / The soil in the sun is richer / More light let the sunny leaves make more sugar for growing  
    **Answer:** More light let the sunny leaves make more sugar for growing. *Why:* Light is the energy that drives sugar-making. More light means more sugar for building a bigger plant, given the same water and air.
-11. (draw) Draw the way energy travels from the Sun to the warmth of your cheek, with arrows through a leaf and a meal.  
+11. (draw) Draw the way energy travels from the Sun to the heat of your cheek, with arrows through a leaf and a meal.  
    **Answer:** Arrows from the Sun to a leaf, from the leaf to food, from food to the child's body, and from the cheek out to the air as heat.. *Why:* The energy goes from the Sun to the sugar in the leaf, to your food, into your body and out as heat.
 12. (truefalse) True or false: when a plant sits in a dark room, the leaves still use oxygen.  
    **Answer:** True. *Why:* True. Every living cell of a plant respires all the time, using oxygen, even if the leaves cannot make sugar.
@@ -736,7 +736,7 @@ She did not ask it aloud. She wanted to keep it a little longer.
    Options: Plants grow well in ice / Earth life can run on chemicals, so life elsewhere might / Sunlight is brightest there  
    **Answer:** Earth life can run on chemicals, so life elsewhere might. *Why:* Vent communities show that life can use energy from chemicals, so dark oceans under ice might hold life. Nobody has found any yet.
 14. (write) Why is it truer to say 'energy passes through a body' than 'a body is full of energy'?  
-   **Answer:** A body does not keep energy in a store like a tin of rice. Energy comes in as food, is used, and leaves as heat, so it flows through. A good answer gives an example such as the moong seed halves shrinking.. *Why:* The moong seed spent her stored food and the warmth of your cheek is energy leaving.
+   **Answer:** A body does not keep energy in a store like a tin of rice. Energy comes in as food, is used, and leaves as heat, so it flows through. A good answer gives an example such as the moong seed halves shrinking.. *Why:* The moong seed spent her stored food and the heat of your cheek is energy leaving.
 15. (sort) Sort each into what science has settled and what is still open.  
    **Answer:** energy can be counted in joules or kilocalories → Settled; the total energy stays the same in every test → Settled; what energy is, underneath the number → Still open; where the first living beings got their energy → Still open. *Why:* Counting energy and its steady total have passed every test. What energy is, and where life's first energy came from, have no agreed answer.
 

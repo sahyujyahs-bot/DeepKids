@@ -2069,9 +2069,9 @@
     {
      "id": "s1",
      "mins": 15,
-     "do": "Put the empty bottle, with its cap on, in the fridge for 15 minutes. While you wait, blow up a balloon once and let the air out, so it is soft and stretchy. Draw two small pictures of what you think the balloon will do, one in the hot bowl and one in the cold bowl, and say why.",
-     "say": "We will seal some air in a bottle with a balloon. Nothing can go in or out. What do you think the balloon will do when the bottle stands in the hot bowl, and what will it do in the cold bowl? Why do you think so?",
-     "kid": "Put the bottle in the fridge. Blow up a balloon once and let it down. Then draw what you think the balloon will do in the hot bowl and in the cold bowl, and say why.",
+     "do": "Put the empty bottle, with its cap on, in the fridge for 15 minutes. While you wait, blow up a balloon once and let the air out, so it is soft and stretchy. Then draw two small pictures of your guess. One shows the balloon in the hot bowl and one in the cold bowl. Say why.",
+     "say": "We will seal some air in a bottle with a balloon, so nothing can go in or out. What will the balloon do in the hot bowl? What will it do in the cold bowl? Why do you think so?",
+     "kid": "Put the bottle in the fridge. Blow up a balloon once and let it down. Then draw your guess for the hot bowl and for the cold bowl, and say why.",
      "adult": false,
      "ask": [
       {
