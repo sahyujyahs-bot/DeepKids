@@ -705,9 +705,9 @@ Nobody answered straight away. A scooter went past. Revathi took the old brown p
    **Answer:** Answers vary. A good answer names an open question, such as how the first DNA or RNA arose, or whether viruses are alive. Then it gives a way to look, such as a test with RNA that can make copies of RNA.. *Why:* A strong answer says what would count as evidence, not only what the answer might be.
 
 ## Videos
-- **How DNA is copied** (To be chosen, 5 min) id `to find`: To see the ladder unzip and each half rebuild the other half by the pairing rule. *Check:* Choose a film that shows the pairing rule and half-old, half-new copying. A parent should preview it.
-- **From DNA to RNA to protein** (To be chosen, 5 min) id `to find`: To see messenger RNA leave the nucleus and a ribosome build a protein. *Check:* Choose a film that shows codons and the ribosome. A parent should preview it.
-- **Rosalind Franklin and Photo 51** (To be chosen, 5 min) id `to find`: To hear how the shape of DNA was found, and the argument about credit. *Check:* Choose a film that names Franklin, Gosling, Wilkins, Watson and Crick fairly. A parent should preview it.
+- **DNA replication - 3D** (yourgenome, 3 min) id `TNKWgcFPHqw`: To see the two halves of the DNA ladder unzip, and each half rebuild its partner by the pairing rule. *Check:* 
+- **From DNA to protein - 3D** (yourgenome, 3 min) id `gG7uCskUOrA`: To see messenger RNA leave the nucleus and a ribosome build a protein from it, in a calm animation. *Check:* 
+- **Rosalind Franklin: DNA's unsung hero** (TED-Ed, 4 min) id `BIP0lYrdirI`: To hear how Rosalind Franklin's X-ray pictures helped find the shape of DNA, and why her work was not given full credit at the time. *Check:* 
 
 ## Quiz
 1. (mcq) Which describes the shape of DNA?  

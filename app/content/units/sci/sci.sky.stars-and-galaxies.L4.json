@@ -1928,31 +1928,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How far away are the stars?",
-   "channel": "To be chosen",
+   "title": "Light seconds, light years, light centuries: How to measure extreme distances",
+   "channel": "TED-Ed",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how astronomers tell the distance to a star, and why brightness alone is not enough.",
-   "check": "Choose a film that explains light-years and brightness. A parent should preview it."
+   "youtube": "Op3AYaJc0Xw",
+   "why": "To see how astronomers measure the distance to stars with light, and why a light-year is a distance and not a time."
   },
   {
-   "title": "The life of a star, from a cloud to a white dwarf",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a star is born, shines and ends.",
-   "check": "Choose a film that shows nebulae, fusion, red giants and white dwarfs. A parent should preview it."
+   "title": "Life Cycle of a Star | KS2 Science",
+   "channel": "STEM and Beyond",
+   "mins": 3,
+   "youtube": "ulGlZqwbVdw",
+   "why": "To see a star born in a cloud, shine for a long time, and end as a small white dwarf."
   },
   {
-   "title": "Sky stories from many cultures",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear the same stars described in different ways in India, China, Australia and elsewhere.",
-   "check": "Choose a film that names the cultures and does not rank one story above another. A parent should preview it."
+   "title": "Ancient astronomy and modern technology combine to tell stories of the night sky",
+   "channel": "ABC Australia",
+   "mins": 3,
+   "youtube": "mcqVvqr9hk4",
+   "why": "To hear how people in Australia tell stories about the stars, and how old sky knowledge is still used today."
   }
  ],
  "quiz": [

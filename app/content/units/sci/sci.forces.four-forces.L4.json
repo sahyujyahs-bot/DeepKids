@@ -1880,31 +1880,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The four fundamental forces of nature",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see all four forces named and compared in one short film.",
-   "check": "Choose a film that names gravity, the electromagnetic force, the strong force and the weak force. A parent should preview it."
+   "title": "The Four Fundamental Forces Of Physics Explained",
+   "channel": "Seeker",
+   "mins": 4,
+   "youtube": "a-6skWBuHaE",
+   "why": "To see gravity, electromagnetism, the strong force and the weak force named and compared in one short film."
   },
   {
-   "title": "How magnets and static electricity work",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a rubbed comb and a magnet pulling on small things, as in the experiment.",
-   "check": "Choose a film that shows static electricity with common objects. A parent should preview it."
+   "title": "How does a plastic comb attract paper?",
+   "channel": "It's AumSum Time",
+   "mins": 3,
+   "youtube": "3aB6TyhaSsQ",
+   "why": "To see a rubbed plastic comb lift small paper pieces, the same experiment as in the lesson."
   },
   {
-   "title": "Why does the Sun shine?",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how fusion in the Sun depends on the weak force and the strong force.",
-   "check": "Choose a film that explains fusion in the Sun. A parent should preview it."
+   "title": "How the Sun Shines: The Nuclear Reactions that Power the Sun",
+   "channel": "It's Just Astronomical!",
+   "mins": 9,
+   "youtube": "W8cX0YbRLFo",
+   "why": "To see how the Sun's energy comes from atoms fusing in its core, with the strong force holding them together."
   }
  ],
  "quiz": [

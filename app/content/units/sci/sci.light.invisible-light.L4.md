@@ -700,9 +700,9 @@ They went to get the plaster. On the way out, Sister Mary beeped Zoya's forehead
    **Answer:** Answers vary. A good answer names an open question, such as why scorpions glow under ultraviolet. Then it gives a way to look, such as comparing scorpions in different light.. *Why:* A strong answer says what would count as evidence, not only what the answer might be.
 
 ## Videos
-- **The electromagnetic spectrum, from radio to gamma rays** (To be chosen, 5 min) id `to find`: To see all seven parts of the spectrum in order and what each is used for. *Check:* Choose a film that names all seven parts and shows wavelengths. A parent should preview it.
-- **How an X-ray picture is made** (To be chosen, 5 min) id `to find`: To see why bones show up pale and how the radiographer keeps the dose small. *Check:* Choose a film from a hospital or a science channel. A parent should preview it.
-- **How bees see flowers in ultraviolet** (To be chosen, 5 min) id `to find`: To see marks on flowers that show only in ultraviolet. *Check:* Choose a film with real photographs of flowers in ultraviolet. A parent should preview it.
+- **Electromagnetic Spectrum Explained - Radio, Microwave, Infrared, Visible Light, UV, X-ray, Gamma Ray** (Illustrate to Educate, 5 min) id `C4os2eqc8Y4`: To see all the parts of the spectrum in order, from radio waves to gamma rays, and what each one is used for. *Check:* 
+- **How X-rays see through your skin** (TED-Ed, 5 min) id `gsV7SJDDCY4`: To see how X-rays pass through a body and make pictures of the bones inside, as doctors use them. *Check:* 
+- **How Bees Can See the Invisible** (Be Smart, 3 min) id `N1TUDFCOwjY`: To see flowers with patterns that only bees can see, because those patterns show in ultraviolet light. *Check:* 
 
 ## Quiz
 1. (mcq) Visible light, X-rays and radio waves are all light. What tells them apart?  

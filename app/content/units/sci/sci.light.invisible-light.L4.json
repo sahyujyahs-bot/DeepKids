@@ -1951,31 +1951,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The electromagnetic spectrum, from radio to gamma rays",
-   "channel": "To be chosen",
+   "title": "Electromagnetic Spectrum Explained - Radio, Microwave, Infrared, Visible Light, UV, X-ray, Gamma Ray",
+   "channel": "Illustrate to Educate",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see all seven parts of the spectrum in order and what each is used for.",
-   "check": "Choose a film that names all seven parts and shows wavelengths. A parent should preview it."
+   "youtube": "C4os2eqc8Y4",
+   "why": "To see all the parts of the spectrum in order, from radio waves to gamma rays, and what each one is used for."
   },
   {
-   "title": "How an X-ray picture is made",
-   "channel": "To be chosen",
+   "title": "How X-rays see through your skin",
+   "channel": "TED-Ed",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why bones show up pale and how the radiographer keeps the dose small.",
-   "check": "Choose a film from a hospital or a science channel. A parent should preview it."
+   "youtube": "gsV7SJDDCY4",
+   "why": "To see how X-rays pass through a body and make pictures of the bones inside, as doctors use them."
   },
   {
-   "title": "How bees see flowers in ultraviolet",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see marks on flowers that show only in ultraviolet.",
-   "check": "Choose a film with real photographs of flowers in ultraviolet. A parent should preview it."
+   "title": "How Bees Can See the Invisible",
+   "channel": "Be Smart",
+   "mins": 3,
+   "youtube": "N1TUDFCOwjY",
+   "why": "To see flowers with patterns that only bees can see, because those patterns show in ultraviolet light."
   }
  ],
  "quiz": [

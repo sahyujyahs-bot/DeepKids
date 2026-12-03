@@ -688,9 +688,9 @@ Ammini teacher smiled and passed him the plate. 'What do you think? And how woul
    **Answer:** Proton. *Why:* A photon, a gluon and a W particle carry forces. A proton is a particle that makes up a nucleus.
 
 ## Videos
-- **The four fundamental forces of nature** (To be chosen, 5 min) id `to find`: To see all four forces named and compared in one short film. *Check:* Choose a film that names gravity, the electromagnetic force, the strong force and the weak force. A parent should preview it.
-- **How magnets and static electricity work** (To be chosen, 5 min) id `to find`: To see a rubbed comb and a magnet pulling on small things, as in the experiment. *Check:* Choose a film that shows static electricity with common objects. A parent should preview it.
-- **Why does the Sun shine?** (To be chosen, 5 min) id `to find`: To see how fusion in the Sun depends on the weak force and the strong force. *Check:* Choose a film that explains fusion in the Sun. A parent should preview it.
+- **The Four Fundamental Forces Of Physics Explained** (Seeker, 4 min) id `a-6skWBuHaE`: To see gravity, electromagnetism, the strong force and the weak force named and compared in one short film. *Check:* 
+- **How does a plastic comb attract paper?** (It's AumSum Time, 3 min) id `3aB6TyhaSsQ`: To see a rubbed plastic comb lift small paper pieces, the same experiment as in the lesson. *Check:* 
+- **How the Sun Shines: The Nuclear Reactions that Power the Sun** (It's Just Astronomical!, 9 min) id `W8cX0YbRLFo`: To see how the Sun's energy comes from atoms fusing in its core, with the strong force holding them together. *Check:* 
 
 ## Quiz
 1. (mcq) A cyclist brakes and the tyres grip the road. Which force is that grip?  

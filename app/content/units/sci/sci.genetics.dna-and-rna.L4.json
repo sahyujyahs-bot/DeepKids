@@ -2016,31 +2016,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How DNA is copied",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the ladder unzip and each half rebuild the other half by the pairing rule.",
-   "check": "Choose a film that shows the pairing rule and half-old, half-new copying. A parent should preview it."
+   "title": "DNA replication - 3D",
+   "channel": "yourgenome",
+   "mins": 3,
+   "youtube": "TNKWgcFPHqw",
+   "why": "To see the two halves of the DNA ladder unzip, and each half rebuild its partner by the pairing rule."
   },
   {
-   "title": "From DNA to RNA to protein",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see messenger RNA leave the nucleus and a ribosome build a protein.",
-   "check": "Choose a film that shows codons and the ribosome. A parent should preview it."
+   "title": "From DNA to protein - 3D",
+   "channel": "yourgenome",
+   "mins": 3,
+   "youtube": "gG7uCskUOrA",
+   "why": "To see messenger RNA leave the nucleus and a ribosome build a protein from it, in a calm animation."
   },
   {
-   "title": "Rosalind Franklin and Photo 51",
-   "channel": "To be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear how the shape of DNA was found, and the argument about credit.",
-   "check": "Choose a film that names Franklin, Gosling, Wilkins, Watson and Crick fairly. A parent should preview it."
+   "title": "Rosalind Franklin: DNA's unsung hero",
+   "channel": "TED-Ed",
+   "mins": 4,
+   "youtube": "BIP0lYrdirI",
+   "why": "To hear how Rosalind Franklin's X-ray pictures helped find the shape of DNA, and why her work was not given full credit at the time."
   }
  ],
  "quiz": [

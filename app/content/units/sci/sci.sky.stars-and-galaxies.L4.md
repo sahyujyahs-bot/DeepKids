@@ -692,9 +692,9 @@ Above them the six, or seven, or thousand, went on shining with light that had l
    **Answer:** The Pleiades. *Why:* The first three are names for the same seven stars. The Pleiades are a different group of stars.
 
 ## Videos
-- **How far away are the stars?** (To be chosen, 5 min) id `to find`: To see how astronomers tell the distance to a star, and why brightness alone is not enough. *Check:* Choose a film that explains light-years and brightness. A parent should preview it.
-- **The life of a star, from a cloud to a white dwarf** (To be chosen, 5 min) id `to find`: To see how a star is born, shines and ends. *Check:* Choose a film that shows nebulae, fusion, red giants and white dwarfs. A parent should preview it.
-- **Sky stories from many cultures** (To be chosen, 5 min) id `to find`: To hear the same stars described in different ways in India, China, Australia and elsewhere. *Check:* Choose a film that names the cultures and does not rank one story above another. A parent should preview it.
+- **Light seconds, light years, light centuries: How to measure extreme distances** (TED-Ed, 5 min) id `Op3AYaJc0Xw`: To see how astronomers measure the distance to stars with light, and why a light-year is a distance and not a time. *Check:* 
+- **Life Cycle of a Star | KS2 Science** (STEM and Beyond, 3 min) id `ulGlZqwbVdw`: To see a star born in a cloud, shine for a long time, and end as a small white dwarf. *Check:* 
+- **Ancient astronomy and modern technology combine to tell stories of the night sky** (ABC Australia, 3 min) id `mcqVvqr9hk4`: To hear how people in Australia tell stories about the stars, and how old sky knowledge is still used today. *Check:* 
 
 ## Quiz
 1. (mcq) Why do stars look like points of light, while the Sun looks like a disc?  
