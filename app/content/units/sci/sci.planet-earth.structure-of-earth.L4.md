@@ -85,7 +85,7 @@ The deepest hole in the world is the Kola Superdeep Borehole in the far north of
 **Definition:** In the upper part of the Earth, the temperature of the rock rises by about 25 to 30 degrees Celsius for each kilometre of depth.
 
 Miners were the first to notice that deep rock is hot. In the deep levels of the Kolar Gold Fields, the rock was hot enough to burn a hand, and cool air had to be pumped down. At the bottom of the Kola hole the rock was reported to be at least 180 degrees Celsius, much hotter than the drillers had planned for. Reports say the heat and pressure made the rock there behave like a soft paste, and the hole kept closing. That is one reason the drilling stopped. So there is a great deal of heat inside the Earth. It leaks out slowly through the ground everywhere, and quickly through hot springs and volcanoes.
-- e.g. At Manikaran in Himachal Pradesh, spring water comes out of the ground nearly boiling. The water was heated by hot rock below.
+- e.g. At Manikaran in Himachal Pradesh, spring water comes out of the ground so hot that pilgrims cook rice in it. The water was heated by hot rock below.
 - e.g. Bakreshwar in West Bengal and the Puga valley in Ladakh also have hot springs.
 - e.g. If the temperature kept rising at 25 degrees for each kilometre all the way down, the centre would be far hotter than it is. The rise slows down in the deep Earth.
 ### The whole Earth is much heavier than its surface rocks can explain · *defined*
@@ -104,7 +104,7 @@ What lies below the ground is an old question. Since nobody could go and look, p
 - **The Puranas, old Sanskrit books of India:** The Puranas describe seven lower worlds beneath the Earth, the lowest often called Patala, with their own cities and beings. These accounts belong to sacred story. They were not offered as measurements.
 - **Varahamihira of Ujjain, in the Brihat Samhita, 6th century CE:** In his chapter on earthquakes he set down several explanations given by earlier teachers. Some said great animals in the waters shake the Earth. Others said winds clash and strike the ground. He recorded more than one view and did not claim the matter was closed.
 - **Edmond Halley, an English astronomer, in 1692:** Halley was puzzled that compass needles slowly change direction over the years. He proposed that the Earth is made of hollow shells, one inside another, each turning at its own speed. It was a careful guess that fitted his data. Later measurements of the Earth's mass ruled it out.
-- **Lord Kelvin, a physicist in Scotland, in the 1860s:** Many geologists then thought the inside was a sea of melted rock under a thin crust. Kelvin answered that a liquid Earth would bulge with the tides, as the sea does. The Earth hardly bulges, so most of it must be as stiff as steel.
+- **Lord Kelvin, a physicist in Scotland, in the 1860s:** Many geologists then thought the inside was a sea of melted rock under a thin crust. Kelvin answered that a liquid Earth would bulge with the tides, as the sea does. The Earth hardly bulges, so most of it must be solid and very stiff, as stiff as glass or steel.
 ### An earthquake sends waves right through the Earth, and instruments far away record them · *defined*
 **Definition:** Seismic waves are shakings that travel through rock from an earthquake. A seismograph is an instrument that records them as a wavy line.
 
@@ -147,7 +147,7 @@ S waves pass through the mantle, so the mantle is solid. Yet over a very long ti
 
 After a large earthquake, stations on the same side of the Earth record both P waves and S waves. Stations on the far side record no direct S waves at all. Something in the middle stops them. Only a liquid does that. In 1906 R. D. Oldham showed from the records that the Earth has a central core that slows the waves. In 1913 Beno Gutenberg, in Germany, worked out that the core begins about 2,900 kilometres down. In 1926 Harold Jeffreys, in England, showed that it must be liquid. So below the solid mantle lies an ocean of liquid metal, far larger than all the seas.
 - e.g. Shine a torch at a ball and a shadow falls behind it. The core casts a shadow of the same kind, in S waves, over a big part of the far side of the Earth.
-- e.g. The liquid outer core is hotter than 4,000 degrees Celsius.
+- e.g. The liquid outer core is roughly 4,000 to 5,000 degrees Celsius.
 - e.g. P waves do cross the liquid core, but they bend and slow down as they enter it.
 ### Inge Lehmann found a solid inner core inside the liquid one · *defined*
 **Definition:** The inner core is a solid ball of metal at the centre of the Earth, about 1,220 kilometres from its centre to its edge.
@@ -159,7 +159,7 @@ If the whole core were liquid, P waves would bend in such a way that a wide band
 ### Three separate clues say the core is mostly iron · *defined*
 **Definition:** The core is made mostly of iron, mixed with some nickel and a small share of lighter substances that are not yet known for certain.
 
-Nobody has a sample of the core, so how do we name its metal? The first clue is density. The core must be dense enough to bring the Earth's average up to 5.5, and iron under great pressure fits. The second clue comes from space. Some meteorites, which are stones that fall from space, are lumps of iron and nickel. Scientists think they are pieces of the cores of small worlds that broke apart long ago. The third clue is the compass, which needs moving metal inside the Earth. The speed of the waves adds one more detail. The core is slightly less dense than pure iron would be. So about a tenth of it must be something lighter, and scientists still argue about what.
+Nobody has a sample of the core, so how do we name its metal? The first clue is density. The core must be dense enough to bring the Earth's average up to 5.5, and iron under great pressure fits. The second clue comes from space. Some meteorites, which are stones that fall from space, are lumps of iron and nickel. Scientists think they are pieces of the cores of small worlds that broke apart long ago. The third clue is the compass, which needs moving metal inside the Earth. The speed of the waves adds one more detail. The core is slightly less dense than pure iron would be. So some of it, perhaps 5 to 10 parts in every 100, must be something lighter, and scientists still argue about what.
 - e.g. Iron is one of the most common heavy substances made in stars, so a planet has plenty of it to collect at its centre.
 - e.g. Sulphur, oxygen, silicon and hydrogen have each been proposed as the lighter part of the core.
 - **Scientists who squeeze iron between two diamond tips:** They press a speck of iron between diamonds and heat it with a laser, to reach the pressure and heat of the core. They then measure its density and how fast sound travels in it, and compare these with the seismic waves.
@@ -170,7 +170,7 @@ Nobody has a sample of the core, so how do we name its metal? The first clue is 
 The Earth formed about 4.5 billion years ago, as rock and metal from space crashed together. The crashes gave out so much heat that much of the young planet melted. In a liquid, dense material sinks and light material rises. So the iron sank to the middle, and the lighter rock floated above it. The lightest rock of all gathered at the top and later cooled into the first crust. The planet has been cooling ever since. Two things keep it hot inside. One is heat left over from those early crashes. The other is heat given out by a few kinds of atoms in the rock, such as uranium, as they slowly break down.
 - e.g. Pour cooking oil, water and honey into a clear plastic bottle. They settle into three layers, with the densest at the bottom.
 - e.g. Detectors deep underground in Japan and Italy have caught tiny particles that come from the breaking-down atoms inside the Earth. The counts suggest that roughly half of the Earth's heat comes from this source, but the share is not yet known well.
-- e.g. The inner core is still growing, by about a millimetre a year, as the liquid iron slowly freezes onto it.
+- e.g. The inner core is still growing, by up to about a millimetre a year, as the liquid iron slowly freezes onto it.
 ### Liquid iron moving in the outer core makes the Earth a magnet · *defined*
 **Definition:** The Earth's magnetic field is the region around the Earth where a compass needle is turned. It is made by electric currents in the moving liquid iron of the outer core.
 
@@ -193,7 +193,7 @@ The field that turns a compass also guides living beings. Many birds who fly tho
 ### The outer shell of the Earth is broken into stiff plates that ride on softer rock · *defined*
 **Definition:** A plate is a large, stiff slab made of the crust together with the top of the mantle. The plates rest on a hotter, softer layer of the mantle and move over it.
 
-There are two ways to slice the Earth into layers. One way sorts by what the rock is made of, and gives the crust, the mantle and the core. The other way sorts by how the rock behaves. By this second way, the crust and the cold top of the mantle together form one stiff shell, about 100 kilometres thick. Below it, the mantle is hotter and softer, and it flows more easily. The stiff shell is not in one piece. It is broken into about a dozen large plates and many small ones. The plates move over the softer layer by a few centimetres a year. Most earthquakes and volcanoes happen where two plates meet.
+There are two ways to slice the Earth into layers. One way sorts by what the rock is made of, and gives the crust, the mantle and the core. The other way sorts by how the rock behaves. By this second way, the crust and the cold top of the mantle together form one stiff shell, about 100 kilometres thick. Below it, the mantle is hotter and softer, and it flows more easily. The stiff shell is not in one piece. It is broken into a few large plates, seven or eight by one count, and many small ones. The plates move over the softer layer by a few centimetres a year. Most earthquakes and volcanoes happen where two plates meet.
 - e.g. A cracked shell on a boiled egg stays in pieces that can slide a little over the soft white below.
 - e.g. India and Australia ride on plates that were long counted as one. Many scientists now think the plate is slowly splitting in two under the Indian Ocean.
 - e.g. Satellites measure the movement of the plates directly. Chennai and Hyderabad shift a few centimetres northeast each year.
@@ -250,7 +250,7 @@ With thousands of seismographs, scientists can now make rough pictures of the de
   Against: The seismic pictures are blurred, and under some volcanoes no deep column is seen. Gillian Foulger, Don Anderson and others argue that cracks and stretching in the plates can explain these volcanoes without deep columns.
 - **The plates have been moving for nearly all of the Earth's history, more than 4 billion years.** (Geologists who study very old crystals called zircons, such as those from the Jack Hills in Australia; *debated*)  
   For: The chemistry of some crystals more than 4 billion years old suggests that they formed where wet crust was pushed down and melted. That happens at plate edges today.  
-  Against: Other geologists, among them Robert Stern, note that some rocks form only at sinking plate edges. Such rocks are not found from before about 1 billion years ago. They argue that the early Earth had a single unbroken shell and that plates began much later.
+  Against: Other geologists, among them Robert Stern, note that some rocks form only at sinking plate edges. Such rocks are rare or missing from before about 1 billion years ago. They argue that the early Earth had a single unbroken shell and that plates began much later.
 - **The continents moved apart because the whole Earth is slowly getting bigger.** (Samuel Warren Carey, a geologist in Australia, from the 1950s; *rejected*)  
   For: The continents fit together neatly on a smaller globe, and the ocean floors are all young. Carey helped to convince others that continents move, at a time when most geologists denied it.  
   Against: Satellite measurements show that the Earth's size is not changing by any amount that can be detected. Old ocean floor is seen sinking back into the mantle, which balances the new floor that forms.

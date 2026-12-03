@@ -181,7 +181,7 @@
    "examples": [
     "A steel tumbler of very hot milk cools quickly at first, and then ever more slowly as it nears the temperature of the room.",
     "Hold your palm near a hot iron pan, without touching, after the stove is off. You feel heat coming off it through the air, and less of it as the pan cools.",
-    "Scientists think the planet Venus did heat without limit long ago, when its seas boiled away. Venus is closer to the Sun than the Earth is."
+    "Some scientists think the planet Venus may have heated without limit long ago, when its seas boiled away. Venus is closer to the Sun than the Earth is."
    ],
    "perspectives": [],
    "one_view": "The way hot objects give off heat is tested physics, and satellites measure the heat leaving the Earth.",
@@ -249,7 +249,7 @@
    "examples": [
     "Svante Arrhenius of Sweden worked out the first estimate by hand in 1896. He got 5 to 6 degrees.",
     "In a paper model of ice and sea, change the strength of one loop from a half to one. A push of one step then grows to seven steps in place of one and a half. Small changes in a loop's strength give large changes in the result.",
-    "The Earth is already about 1.2 to 1.3 degrees hotter than in the late 1800s."
+    "The Earth is already about 1.1 to 1.3 degrees hotter than in the late 1800s."
    ],
    "perspectives": [
     {
@@ -272,7 +272,7 @@
    "concept": "A climate model is the Earth rebuilt in maths and divided into boxes",
    "status": "defined",
    "definition": "A climate model is a computer program. It cuts the air, sea and land into boxes. Then it uses the laws of physics to work out, step by step through time, how heat, air and water move between the boxes.",
-   "description": "A climate model does not learn from past weather the way a person learns a pattern. It starts from laws of physics that were tested in laboratories, such as how air moves when it is heated. The model cuts the globe into boxes, each about 100 kilometres wide, stacked in many layers up through the air and down through the sea. For each box, it works out what happens in the next half hour. Then it does it again, for a hundred years of half hours. This takes a supercomputer weeks. About fifty teams around the world have built such models. They run the same experiments and compare results, so that the mistakes of one model can be seen against the others.",
+   "description": "A climate model does not learn from past weather the way a person learns a pattern. It starts from laws of physics that were tested in laboratories, such as how air moves when it is heated. The model cuts the globe into boxes, each about 100 kilometres wide, stacked in many layers up through the air and down through the sea. For each box, it works out what happens in the next small step of time, often about half an hour. Then it does it again, for a hundred years of steps. This takes a supercomputer weeks. About fifty teams around the world have built such models. They run the same experiments and compare results, so that the mistakes of one model can be seen against the others.",
    "examples": [
     "In 1922 the English scientist Lewis Fry Richardson tried the method by hand for one small region. It took him weeks to forecast six hours, and the answer was wrong. He imagined a hall of 64,000 people doing the sums together.",
     "Syukuro Manabe, born in Japan, built the first models that gave a believable answer for carbon dioxide in the 1960s. He shared the Nobel Prize in Physics in 2021.",
@@ -381,7 +381,7 @@
    "concept": "Some changes may pass a point where they keep going by themselves, and scientists argue about where those points are",
    "status": "debated",
    "definition": "A tipping point is a level of change beyond which an amplifying loop keeps a part of the climate changing even if the first push stops.",
-   "description": "Push a tumbler slowly towards the edge of a table. For a long time it only slides. Then at one point it tips and falls, and pulling your finger back does not help. Some scientists think parts of the climate behave like this. The great ice sheet of Greenland is one example. As its surface melts and gets lower, the top of the ice sits in warmer air and melts faster. Past some point the loss may continue for centuries even if the air stops heating. Other parts of the climate are less likely to tip. The floating sea ice of the Arctic should grow back within years if the Earth cools, because the sea freezes again each winter.",
+   "description": "Push a tumbler slowly towards the edge of a table. For a long time it only slides. Then at one point it tips and falls, and pulling your finger back does not help. Some scientists think parts of the climate behave like this. The great ice sheet of Greenland is one example. As its surface melts and gets lower, the top of the ice sits in warmer air and melts faster. Past some point the loss may continue for centuries even if the air stops heating. Other parts of the climate are less likely to tip. Model studies find that Arctic sea ice can grow back fairly fast if the Earth cools. The sea freezes again each winter.",
    "examples": [
     "Five parts are most often named. They are the ice sheets of Greenland and West Antarctica, the Amazon forest, the coral reefs and a great current in the Atlantic Ocean.",
     "The ice sheets would take hundreds to thousands of years to melt, even after passing such a point."
@@ -434,7 +434,7 @@
    "concept": "One kind of geoengineering takes carbon dioxide back out of the air",
    "status": "debated",
    "definition": "Geoengineering means changing the Earth's climate on purpose. Carbon dioxide removal is the kind that takes the gas out of the air and stores it in plants, soil, rock or the sea.",
-   "description": "There are several ways to take carbon dioxide out of the air. Trees and mangroves do it as they grow, and store carbon in wood and mud. Crushed rock spread on fields slowly reacts with the gas and locks it away. Machines with fans and filters can catch the gas and pump it underground. Each way has limits. Forests need land and water, and they can burn. The machines work, but they need a lot of energy, and the largest catch only thousands of tonnes a year while the world adds billions. Most of the world report's pathways to 1.5 or 2 degrees include some removal. Some scientists fear that the promise of removing the gas later will become an excuse for not cutting it now.",
+   "description": "There are several ways to take carbon dioxide out of the air. Trees and mangroves do it as they grow, and store carbon in wood and mud. Crushed rock spread on fields slowly reacts with the gas and locks it away. Machines with fans and filters can catch the gas and pump it underground. Each way has limits. Forests need land and water, and they can burn. The machines work, but they need a lot of energy. The largest can catch only tens of thousands of tonnes a year at most, while the world adds billions. Most of the world report's pathways to 1.5 or 2 degrees include some removal. Some scientists fear that the promise of removing the gas later will become an excuse for not cutting it now.",
    "examples": [
     "The mangrove forests of the Sundarbans in West Bengal and Pichavaram in Tamil Nadu store a great deal of carbon in their mud.",
     "In 2009 Indian and German scientists on a research ship added iron to a patch of the Southern Ocean, to feed the drifting plants there. The plants multiplied, but small animals ate most of them, and little carbon sank to the deep sea.",
@@ -465,7 +465,7 @@
    "examples": [
     "In 1815 the volcano Tambora in Indonesia erupted. The next year crops failed in Europe and North America, and people called it the year without a summer.",
     "Another idea is to spray sea water into low clouds over the ocean to make them whiter. It has been tried only on a very small scale.",
-    "In 2021 a planned balloon test in Sweden was cancelled after the Saami people, on whose land it would have taken place, and others objected."
+    "In 2021 a planned balloon test in Sweden was stopped after the Saami people, on whose land it would have taken place, and others objected."
    ],
    "perspectives": [
     {
@@ -745,20 +745,8 @@
   "note": "Deep fields only. The main investigation is a model run on paper, so its results are exact sums and need no hedging: with the rules below, feedback number 0 ends at 1 step, a half ends at 1.5 steps, and 1 ends at 7 steps with all six ice counters gone. The helper who writes the experiment should have the child guess each result first, and should say plainly what the paper model leaves out (the damping loop, clouds, seasons). A sunny-day test of a dark and a light surface can be an optional extra, never the main investigation, because it depends on the weather. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list. Routine parts: the Ice Strip Model (e1) is a paper model with exact sums: feedback 0 ends at 1, a half ends at 1.5 and 1 ends at 7 with all six counters gone. The cooling test (e2) uses hot tap water poured by a grown-up, never boiled water, and its results say 'usually'. The ice cube test (a1) needs a sunny spot and is outside the core path. The coin and rice activities, the role play (a4) and the project have not been tried at home. No part uses a flame or mains electricity.",
   "main_investigation": "The Ice Strip Model: draw a strip of 10 squares and a number line for temperature starting at 0. Put white counters, for ice, on 6 squares. Rule 1, the push: move the temperature marker up 1 step, once. Rule 2, melting: for every whole step the marker stands above 0, one ice counter must be off the strip. Rule 3, the loop: each time a counter comes off, move the marker up by the feedback number. Repeat rules 2 and 3 until nothing changes. Run it with the feedback number set to 0, then a half, then 1, guessing each result first. Then run a push of 1 step down, adding ice, to see the loop work in the cooling direction.",
   "verify": [
-   "Checked 2026-12-03: unverified after two searches, global thermometer record since about 1850; Dansgaard's isotope thermometer; teak tree-ring studies at IITM Pune; Kyoto cherry blossom dates since the 9th century CE; INCOIS running India's floats (seen only in an INCOIS technical paper).",
-   "Checked 2026-12-03: unverified after two searches, last ice age about 20,000 years ago: ice about 3 kilometres thick, sea about 120 metres lower, Sri Lanka joined to India, carbon dioxide about 190 against 280, end about 11,700 years ago; ice ages about every 100,000 years.",
-   "Checked 2026-12-03: unverified after two searches, James Croll as caretaker and the 1860s; Milankovic's work to 1941; Hays, Imbrie and Shackleton 1976.",
-   "Checked 2026-12-03: unverified after two searches, snow reflecting 80 to 90 parts in 100 and open sea under 10; Arctic heating three to four times as fast; Earth reflecting about 30 parts in 100; Budyko and Sellers 1969; Kirschvink 1992.",
-   "Checked 2026-12-03: unverified after two searches, about 7 parts in 100 more water vapour per degree; vapour loop roughly doubling the heating; vapour staying about ten days; Venus runaway heating; Lindzen's iris 2001; Sherwood and colleagues 2020 (25 authors); Palmer and Stevens 2019.",
-   "Checked 2026-12-03: unverified after two searches, about 40 billion tonnes of carbon dioxide a year, about half taken up; permafrost holding nearly twice the carbon of the air; the 2019 greening study naming India and China; Watson and Lovelock 1983; Peter Ward 2009; Arrhenius 1896 figure of 5 to 6 degrees; no-feedback heating a little over 1 degree; heating so far about 1.2 to 1.3 degrees.",
-   "Checked 2026-12-03: unverified after two searches, model boxes about 100 kilometres and half-hour steps; about fifty modelling teams; Richardson 1922 and the 64,000 people; Manabe 2021 Nobel Prize; the IITM Earth System Model (Swapna Panickal, R. Krishnan); Hansen's team's Pinatubo prediction of 'about half a degree' (observed cooling up to 0.5 degrees was confirmed, but the size of the prediction was not seen).",
-   "Checked 2026-12-03: unverified after two searches, the 2022 advice on 'hot models' and the views of Gavin Schmidt and Judith Curry; Lorenz about 1961 and the two-week limit for weather forecasts.",
-   "Checked 2026-12-03: unverified after two searches, IPCC 2021 scenarios from about 1.4 to about 4.4 degrees; current policies pointing to about 2.5 to 3 degrees; heating fingerprint, satellite Sun record since about 1978, Hasselmann; more than nine in ten climate scientists agree; Lenton 2008; Arctic sea ice recovery.",
-   "Checked 2026-12-03: unverified after two searches, carbon dioxide per person (India about 2 tonnes, world nearly 5, United States about 14); Paris 2015; India net zero 2070; Ahmedabad heat plan 2013; Agarwal and Narain 1991; Nordhaus; Stern 2006; the 1.5 degree aim; largest direct air capture machines catching thousands of tonnes a year; Anderson and Peters 2016; Sundarbans and Pichavaram mangroves.",
-   "Checked 2026-12-03: unverified after two searches, Budyko 1974; Crutzen 2006; Tambora 1815; Sweden balloon test cancelled in 2021 after the Saami Council objected; Govindasamy Bala; the 2022 non-use letter led by Frank Biermann; the 2023 letter signed by James Hansen; more than nine-tenths of the extra heat in the oceans; Montreal 1987 and ozone recovery; Walker, Hays and Kasting 1981.",
-   "Checked 2026-12-03: unverified after two searches, Bastin, Crowther and colleagues 2019 and the replies; Svensmark 1997 and Jasper Kirkby's CERN experiment; Ditlevsen and Ditlevsen 2023 and the Atlantic current measured directly since 2004.",
-   "Checked 2026-12-03: unverified after two searches, Eunice Foote 1856 and her paper read by a man; Tyndall 1859; Revelle and Suess 1957; Manabe and Wetherald 1967; living root bridges (rubber fig roots through betel nut trunks, fifteen years or more); the Sohra rain gauge read for well over a hundred years.",
-   "Checked 2026-12-03: unverified after two searches, Buddha's dependent arising; Bhagavad Gita wheel teaching; Tattvartha Sutra saying by Umasvati; Hyderabad ocean information centre advice to fishers; cool roofs in some Indian cities and states."
+   "Checked 2026-12-03: unverified after repeated searches, the climate-model box size 'about 100 kilometres' (sources give about 100 to 250 km, hedged with 'about') and the half-hour step (now worded 'often about half an hour'); Judith Curry's and Gavin Schmidt's own views on model trust (their 2018 and 2022 papers were confirmed, their stated views were not read first-hand); Dansgaard's work in the 1950s (the 1964 Tellus paper was confirmed).",
+   "Checked 2026-12-03: unverified after repeated searches, cultural items: the Buddha's dependent arising, the Bhagavad Gita wheel teaching and the Tattvartha Sutra saying by Umasvati (left hedged as teachings of these traditions, not as claims of science)."
   ],
   "flashcard_words": [
    "climate",
@@ -2520,8 +2508,8 @@
      "p": "Put these steps of a climate model run in order.",
      "a": [
       "Cut the world into boxes of air, sea and land",
-      "Work out the next half hour in each box using physics",
-      "Repeat for many years of half hours",
+      "Work out the next small step of time in each box using physics",
+      "Repeat for many years of small steps",
       "Compare the result with what really happened"
      ],
      "why": "The model first needs its boxes. It then steps through time using the laws of physics, and the last step is a check against the real climate.",

@@ -68,7 +68,7 @@
    "concept": "Hot land makes the air above it lighter, and heavier air flows in from the cooler sea",
    "status": "defined",
    "definition": "Air pressure is the push of the weight of the air above a place. Air flows from where the pressure is higher to where it is lower.",
-   "description": "The air above us has weight, and it presses on everything below. This push is called air pressure. When the ground gets very hot, it heats the air above it. Hot air spreads out, so the same space holds less air and the pressure falls. In May and June a wide region of low pressure forms over northwest India and Pakistan. Far to the south, over the cooler Indian Ocean near Mauritius, the pressure stays high. The difference between the two is small, only about 2 or 3 parts in every 100. It is still enough to set air moving across a whole ocean, from the high pressure towards the low.",
+   "description": "The air above us has weight, and it presses on everything below. This push is called air pressure. When the ground gets very hot, it heats the air above it. Hot air spreads out, so the same space holds less air and the pressure falls. In May and June a wide region of low pressure forms over northwest India and Pakistan. Far to the south, over the cooler Indian Ocean near Mauritius, the pressure stays high. The difference between the two is small, only a few parts in every 100. It is still enough to set air moving across a whole ocean, from the high pressure towards the low.",
    "examples": [
     "A sealed bag of puffed rice packed at the coast looks puffed up when you carry it to a hill town. There is less air pressing on the bag from outside in the hills.",
     "A weather map on the news in June shows a large letter L over Rajasthan. The L stands for low pressure.",
@@ -83,7 +83,7 @@
    "concept": "The summer wind starts south of the Equator and gathers water all the way to India",
    "status": "defined",
    "definition": "Evaporation is water turning into an invisible gas called water vapour. A wind that crosses a warm sea takes in water vapour for the whole journey.",
-   "description": "The air that reaches Kerala in June began its journey south of the Equator, in the Indian Ocean near Mauritius and Madagascar. It blows towards East Africa, crosses the Equator near the coast of Somalia, and then turns towards India. The trip is several thousand kilometres long and takes about a week. All the way, water evaporates from the warm sea into the moving air. You cannot see this water, because water vapour is a gas. Off Somalia the wind squeezes into a fast stream about one kilometre above the sea, called the Somali jet. The jet can blow at 50 kilometres per hour or more.",
+   "description": "The air that reaches Kerala in June began its journey south of the Equator, in the Indian Ocean near Mauritius and Madagascar. It blows towards East Africa, crosses the Equator near the coast of Somalia, and then turns towards India. The trip is several thousand kilometres long and takes several days. All the way, water evaporates from the warm sea into the moving air. You cannot see this water, because water vapour is a gas. Off Somalia the wind squeezes into a fast stream about one kilometre above the sea, called the Somali jet. The jet can blow at 50 kilometres per hour or more.",
    "examples": [
     "In Kochi in June, washing on a line can stay damp all day. The air arriving from the sea already holds so much water vapour that little more can evaporate into it.",
     "A wet floor dries faster under a fan. Moving air carries the water vapour away, and a wind does the same over the sea.",
@@ -121,7 +121,7 @@
    "concept": "When the wet wind climbs the Western Ghats, the air cools and drops its rain on one side",
    "status": "defined",
    "definition": "The windward side of a mountain faces the wind and gets the rain. The dry area on the far side is called a rain shadow.",
-   "description": "The Western Ghats stand like a wall along India's west coast. The wind from the sea cannot go through them, so the air climbs. Higher up there is less pressure, so the air spreads out, and air that spreads out gets colder. It cools by about 6 degrees Celsius for each kilometre it climbs. Cold air cannot hold as much water vapour, so the vapour turns into drops and falls as rain. By the time the air comes down the far side, it has lost much of its water. Places there get far less rain, though they are only a short drive from the wet side.",
+   "description": "The Western Ghats stand like a wall along India's west coast. The wind from the sea cannot go through them, so the air climbs. Higher up there is less pressure, so the air spreads out, and air that spreads out gets colder. It cools by about 5 to 6 degrees Celsius for each kilometre it climbs. Cold air cannot hold as much water vapour, so the vapour turns into drops and falls as rain. By the time the air comes down the far side, it has lost much of its water. Places there get far less rain, though they are only a short drive from the wet side.",
    "examples": [
     "Mahabaleshwar, on top of the Ghats in Maharashtra, gets more than 5,000 millimetres of rain in a year. Pune, about 100 kilometres away on the far side, gets about 700 millimetres.",
     "Agumbe, in the Ghats of Karnataka, gets more than 7,000 millimetres. Ballari, farther east in the same state, gets only about 550 millimetres.",
@@ -366,7 +366,7 @@
    "concept": "Farmers plan the year around a rain they cannot be sure of",
    "status": "defined",
    "definition": "Kharif crops are the crops sown with the summer rains, such as rice, ragi, jowar, bajra, cotton and groundnut. Rain-fed land is farmland with no canal or well, which depends on the rain alone.",
-   "description": "About half of India's farmland is rain-fed. A farmer there must decide when to sow. If the seed goes in at the first shower and a break follows, the seedlings die and the seed is lost. If the farmer waits too long, the growing season is cut short. People have long eased this risk by storing the rain. In Tamil Nadu, chains of tanks called eris catch the run-off, and each tank spills into the next. Many are more than a thousand years old. Farmers also spread the risk by choosing crops. Millets such as ragi and bajra can ripen on much less water than rice or sugarcane.",
+   "description": "About half of India's farmland is rain-fed. A farmer there must decide when to sow. If the seed goes in at the first shower and a break follows, the seedlings die and the seed is lost. If the farmer waits too long, the growing season is cut short. People have long eased this risk by storing the rain. In Tamil Nadu, chains of tanks called eris catch the run-off, and each tank spills into the next. Many are centuries old. Farmers also spread the risk by choosing crops. Millets such as ragi and bajra can ripen on much less water than rice or sugarcane.",
    "examples": [
     "A paddy farmer in the Kaveri delta of Tamil Nadu depends on summer rain that falls far away. It falls in the hills of Kodagu in Karnataka, where the river begins.",
     "In Rajasthan, small earth dams called johads hold the monsoon run-off so that it soaks down and refills the wells.",
@@ -512,7 +512,7 @@
  ],
  "big_questions": [
   {
-   "q": "The rain falling on a field in Maharashtra was sea water south of the Equator a week or two before. At what point did it become India's rain?",
+   "q": "The rain falling on a field in Maharashtra was sea water south of the Equator days or weeks before. At what point did it become India's rain?",
    "kind": "deep",
    "hint": "Follow one drop along its journey and try to mark the exact place where its owner changes."
   },
@@ -702,14 +702,8 @@
   "note": "Deep fields only. The main investigation is written on paper and has not been tried, so the deep truth says 'should'. The helper who writes the experiment must give a backup for a day with no sunshine: put both bowls in the fridge for 20 to 30 minutes and compare which cooled more. If a home has no dry sand, dry soil from a pot, rava or salt can stand in for land. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list. Routine parts: the Land and Sea Bowls test (e1) is written as 30 minutes in the sun with a swap of places at 15 minutes, then 30 minutes in the shade, with the fridge as the backup for a day without sun. It has not been tried at home, so its results say 'usually'. The farmer's dice test (a3) uses invented scores and says so. The Year Line game cards (g1) fix each event to one month for the game.",
   "main_investigation": "The Land and Sea Bowls test: two identical steel bowls, one with a cup of dry sand and one with a cup of water, start at room temperature, stand in the same sunshine for 30 minutes and then in the shade for 30 minutes. The child guesses first, then compares them by touch or with a thermometer at the start, after the sun and after the shade.",
   "verify": [
-   "Checked 2026-12-03: unverified after two searches, ground or air above 45 degrees Celsius in central India in May and sea off Kochi about 30 degrees; pressure difference of about 2 to 3 parts in 100; the wind's journey taking about a week.",
-   "Checked 2026-12-03: unverified after two searches, air cools about 6 degrees Celsius per kilometre when moist (the worksheet gives 5 to 6 as data); about 7 parts in 100 more vapour per degree.",
-   "Checked 2026-12-03: unverified after two searches, Gadgil, Joseph and Joshi 1984 as source of the 28 degree threshold; Sikka and Gadgil 1980 on cloud belts (only seen cited for monsoon oscillations); Dommenget and Latif 2002; the 2019 positive dipole and late heavy rain.",
-   "Checked 2026-12-03: unverified after two searches, top few metres of ocean hold about as much heat as the whole atmosphere; the Somali Current being among the fastest open-ocean currents.",
-   "Checked 2026-12-03: unverified after two searches, chakara near Alappuzha, length of the monsoon fishing ban, oil sardine swings and the CMFRI explanation.",
-   "Checked 2026-12-03: unverified after two searches, 2009 rain about one-fifth below average (2002 at 19% below was confirmed); Gilbert Walker's use of Indian office staff for the sums; Bjerknes 1969; Gadgil's moving rain belt view and her work on failed forecasts; Skymet in Noida.",
-   "Checked 2026-12-03: unverified after two searches, Samba season, eris older than a thousand years, johads, twice-weekly farm weather messages with a five-day forecast.",
-   "Checked 2026-12-03: unverified after two searches, cultural items: Sangam poems on clouds, Kalidasa's Meghaduta dating, Tirukkural, Chandogya five fires, Tao Te Ching, Lovelock and Margulis 1970s, pied cuckoo arrival, Arikamedu finds and Roman coin hoards."
+   "Checked 2026-12-03: unverified after repeated searches, the air-pressure gap between the Mauritius high and the northwest India low (now worded 'a few parts in every 100') and the exact travel time of the wet wind (now worded 'several days'); the age of the eris (now 'centuries old'); Gadgil's own moving-rain-belt view (only her 2005 failed-forecast paper was seen); Skymet's office being in Noida.",
+   "Checked 2026-12-03: unverified after repeated searches, cultural items: the Sangam poems on clouds, the Tirukkural chapter on rain, the Chandogya five fires, the Tao Te Ching passage on water, and the pied cuckoo's arrival with the rains (left hedged as what people say or believe)."
   ],
   "flashcard_words": [
    "monsoon",
@@ -1167,8 +1161,8 @@
        "b": "May. One busy time is around May. The larger one is in October and November."
       },
       {
-       "f": "The wet wind crosses the Equator near Somalia, about a week before it reaches Kerala.",
-       "b": "May. It crosses about a week before 1 June, so count it as May."
+       "f": "The wet wind crosses the Equator near Somalia, some days before it reaches Kerala.",
+       "b": "May. It crosses some days before 1 June, so count it as May."
       },
       {
        "f": "The summer monsoon reaches Kerala.",
