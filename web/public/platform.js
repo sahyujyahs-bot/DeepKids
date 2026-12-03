@@ -196,7 +196,7 @@
   function install(){Object.assign(caps,{db:makeDb(),user:makeUser(),sample:(AI===true||(AI&&plusOn()))?makeSample():null,assets:makeAssets(),request:makeRequest(),chats:makeChats(),downloads});
     window.claude=Object.freeze({use:async name=>caps[name]||null});
     window.DK_PLATFORM={name:"web",edits:makeEdits(),signOut:async()=>{await sb.auth.signOut();location.reload()},user:()=>session?.user||null,plus:()=>({...plus,on:plusOn(),member:memberOn()})};
-    if(plus.payments)Object.assign(window.DK_PLATFORM,{upgrade,subscribe,cancelSubscription,refreshPlus:plusStatus})}
+    if(plus.payments)Object.assign(window.DK_PLATFORM,{upgrade,subscribe,switchPlan,cancelSubscription,refreshPlus:plusStatus})}
 
   /* ---------- without signing in: the family's plan stays on this phone; no database, photos or AI ---------- */
   function installGuest(){Object.assign(caps,{db:null,user:null,sample:null,assets:null,request:null,chats:null,downloads});
@@ -221,8 +221,8 @@
   function razorpay(){return rzpLoad=rzpLoad||(window.Razorpay?Promise.resolve():load("https://checkout.razorpay.com/v1/checkout.js").catch(e=>{rzpLoad=null;throw e}))}
   /* Membership is a subscription that renews by itself (card or UPI AutoPay), like Netflix. Starting one in the free week charges
      nothing until the week ends. months = the plan; true when the family ends up subscribed. */
-  async function subscribe(months){
-    const ord=await fn("plus",{action:"subscribe",months});
+  async function subscribe(months,action="subscribe"){
+    const ord=await fn("plus",{action,months});
     await razorpay();
     /* the app's sheet is a modal dialog that would sit above Razorpay's window; close it (the app restores its state) */
     document.querySelectorAll("dialog[open]").forEach(d=>d.close());
@@ -232,6 +232,8 @@
         modal:{ondismiss:()=>fin(false)},
         handler:async r=>{try{await fn("plus",{action:"subscribe_verify",...r});await plusStatus();fin(!!plus.subscription&&plus.subscription.status!=="created")}catch(e){fin(false)}}});
       rzp.open()})}
+  /* from one plan to another (monthly to yearly): the new one starts the day the current period ends, and is paid for like a new subscription */
+  const switchPlan=months=>subscribe(months,"switch");
   async function cancelSubscription(){await fn("plus",{action:"cancel"});await plusStatus();return true}
   /* AI credits: a one-off pack; true when the family has credits */
   async function upgrade(){
