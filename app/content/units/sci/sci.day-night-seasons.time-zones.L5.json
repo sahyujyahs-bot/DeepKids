@@ -3154,31 +3154,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Latitude and longitude explained",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how the lines of latitude and longitude make a net on a globe and fix any place with two numbers.",
-   "check": "The id is still to find. Choose a video that says that the Prime Meridian was chosen by people and does not suggest that nature fixed it."
+   "title": "Longitude and Latitude Explained: Map Skills",
+   "channel": "ClickView",
+   "mins": 3,
+   "youtube": "NldgslCvJrI",
+   "why": "To see how the lines of latitude and longitude make a grid, and how two numbers fix any place on a map."
   },
   {
-   "title": "Why India has one time zone",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear about Indian Standard Time and the debate over one zone or two.",
-   "check": "The id is still to find. Choose a video that gives both sides of the debate."
+   "title": "Why Does India Have Only ONE Time Zone",
+   "channel": "NeuronVoltz",
+   "mins": 9,
+   "youtube": "pmBOTMbJWE4",
+   "why": "To hear why India keeps one clock time across its whole width, and the argument for having two."
   },
   {
-   "title": "How the Earth's spin gives us days and time zones",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a turning Earth makes noon move round the world, and why a zone is an hour wide.",
-   "check": "The id is still to find. Choose a video that shows the Earth turning towards the east."
+   "title": "Earth's Rotation & Revolution: Crash Course Kids 8.1",
+   "channel": "Crash Course Kids",
+   "mins": 4,
+   "youtube": "l64YwNl1wr0",
+   "why": "To see how the Earth turns once in a day, which is why the Sun seems to move across the sky."
   }
  ],
  "buy": [

@@ -786,8 +786,8 @@ Thenmozhi thought about that for a long time. Then, under her drawing, she wrote
 
 ## Videos
 - **How a coal power station makes electricity** (to be chosen, 5 min) id `to find`: To see the path from burning coal to steam, turbine, generator and wires, and where the leftover heat goes. *Check:* The id is still to find. Choose a video that shows the cooling towers and does not say the Earth makes coal quickly.
-- **How a biogas plant works in a village** (to be chosen, 5 min) id `to find`: To see dung, water and microbes in a tank, the dome that collects the gas, and the manure that is left. *Check:* The id is still to find. Choose a video from an Indian village that shows the whole cycle.
-- **How wind turbines and solar panels make electricity** (to be chosen, 5 min) id `to find`: To see how a turbine's blades turn a generator and how a solar cell makes electricity with nothing burning. *Check:* The id is still to find. Choose one that also mentions the costs of land, birds or metals, and not only the good side.
+- **Biogas Plant | Science | Working Model and Explanation** (LearnFatafat, 4 min) id `ymCQWxwatuk`: To see dung and water in a tank, the dome that collects the gas, and the manure that is left behind. *Check:* 
+- **Renewable Energy – Wind, Hydro and Solar** (Next Generation Science, 7 min) id `XpF9zc57HAE`: To see how wind, falling water and sunlight each make electricity without burning anything. *Check:* 
 
 ## Quiz
 1. (mcq) Which pair has one renewable source and one non-renewable source?  

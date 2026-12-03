@@ -749,9 +749,9 @@ That night Kayal lay awake. All her life she had thought that being strong was s
    **Answer:** Its class changes with how it is used. *Why:* The class depends on how the tool is used, because it depends on where the fulcrum, load and effort are. The same spade can be two classes.
 
 ## Videos
-- **How a lever works: fulcrum, effort and load** (to be chosen, 5 min) id `to find`: To see a lever balance and to see how the position of the fulcrum changes the push needed. *Check:* The id is still to find. Choose a video that shows the three classes and the rule of weight times distance.
-- **The levers inside your body** (to be chosen, 5 min) id `to find`: To see how the elbow, the knee and the jaw work as levers, with muscles that pull in pairs. *Check:* The id is still to find. Choose a video that shows muscles pulling only and does not treat the body as nothing but a machine.
-- **Archimedes and the lever, and old Indian balances** (to be chosen, 6 min) id `to find`: To see how people used levers and balances long before they could explain them. *Check:* The id is still to find. Choose a video that also names the Harappan weights and the tarazu, and not only Greek stories.
+- **Super Simple Machines: Levers** (SciShow Kids, 3 min) id `lueqE0lxLyc`: To see a lever turn about its fulcrum, with the effort and the load on either side. *Check:* 
+- **Biomechanics and Levers in the Body** (Visible Body, 2 min) id `zW6JXKTQ_M0`: To see how the elbow and other joints work as levers, with muscles that pull to bend and straighten them. *Check:* 
+- **The mighty mathematics of the lever** (TED-Ed, 5 min) id `YlYEi0PgG1g`: To see the lever rule worked out with numbers, and how it was understood long before we had a name for it. *Check:* 
 
 ## Quiz
 1. (mcq) A child pops a tin lid with a spoon pressed on the tin's rim. Which part is the fulcrum?  

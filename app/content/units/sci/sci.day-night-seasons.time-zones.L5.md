@@ -753,9 +753,9 @@ He thought of his school friends, still asleep in the dark, whose phones were sh
    **Answer:** It becomes Wednesday. *Why:* Crossing the line going west moves the date forward by a day. The calendar gains a day, so the ship goes from Tuesday to Wednesday.
 
 ## Videos
-- **Latitude and longitude explained** (to be chosen, 5 min) id `to find`: To see how the lines of latitude and longitude make a net on a globe and fix any place with two numbers. *Check:* The id is still to find. Choose a video that says that the Prime Meridian was chosen by people and does not suggest that nature fixed it.
-- **Why India has one time zone** (to be chosen, 6 min) id `to find`: To hear about Indian Standard Time and the debate over one zone or two. *Check:* The id is still to find. Choose a video that gives both sides of the debate.
-- **How the Earth's spin gives us days and time zones** (to be chosen, 5 min) id `to find`: To see how a turning Earth makes noon move round the world, and why a zone is an hour wide. *Check:* The id is still to find. Choose a video that shows the Earth turning towards the east.
+- **Longitude and Latitude Explained: Map Skills** (ClickView, 3 min) id `NldgslCvJrI`: To see how the lines of latitude and longitude make a grid, and how two numbers fix any place on a map. *Check:* 
+- **Why Does India Have Only ONE Time Zone** (NeuronVoltz, 9 min) id `pmBOTMbJWE4`: To hear why India keeps one clock time across its whole width, and the argument for having two. *Check:* 
+- **Earth's Rotation & Revolution: Crash Course Kids 8.1** (Crash Course Kids, 4 min) id `l64YwNl1wr0`: To see how the Earth turns once in a day, which is why the Sun seems to move across the sky. *Check:* 
 
 ## Quiz
 1. (mcq) A ship sails from the Northern Hemisphere into the Southern Hemisphere. Which line must it cross?  
