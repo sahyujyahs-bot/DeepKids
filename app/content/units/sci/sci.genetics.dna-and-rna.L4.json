@@ -3,7 +3,7 @@
  "title": "DNA and RNA: the twisted ladder of four letters, how cells copy and read it, and how its shape was found",
  "level": 4,
  "summary": {
-  "text": "Every time one of your cells divides, about two metres of DNA must be copied with almost no mistakes. How can a cell copy something that long without a master copy to check against? In this lesson you build a paper ladder with DNA's pairing rule, cut it down the middle and find out if each half alone is enough to rebuild the whole. Then you follow how cells read DNA with the help of RNA to build proteins, and why 'code' and 'instructions' are only our words for it. You also learn how Rosalind Franklin's X-ray photograph revealed the shape, and what DNA can and cannot say about who you are.",
+  "text": "Every time one of your cells divides, about two metres of DNA must be copied with almost no mistakes. How can a cell copy something that long without a master copy to check against? You build a paper ladder with DNA's pairing rule, cut it down the middle and find out if each half alone can rebuild the whole. Then you follow how cells use RNA to read DNA and build proteins, and why 'code' is only our word for it. You also learn how Rosalind Franklin's X-ray photograph helped reveal the shape, and what DNA can and cannot say about who you are.",
   "art": "A paper ladder with coloured rungs being cut down the middle by a child with scissors, each half lying beside a pile of loose coloured half-rungs."
  },
  "intro": {
@@ -13,10 +13,10 @@
  },
  "outcomes": [
   "I can describe the shape of DNA as a twisted ladder and name its four bases.",
-  "I can use the pairing rule to work out one side of a DNA ladder from the other, and explain how that lets a cell copy DNA.",
+  "I can use the pairing rule to work out one side of a DNA ladder from the other. I can explain how that lets a cell copy DNA.",
   "I can explain how a cell uses RNA to carry information from DNA and build a protein.",
   "I can say why 'code', 'letters' and 'instructions' are helpful comparisons and where each one stops being true.",
-  "I can explain that DNA does not decide everything about a living being, and give an example.",
+  "I can explain that DNA is only one of the things that shape a living being, and give an example.",
   "I can tell how Rosalind Franklin, Raymond Gosling, Maurice Wilkins, James Watson and Francis Crick each contributed to finding the shape of DNA.",
   "I can explain why DNA gives no ground for ranking people or groups of people.",
   "I can name scientists from India who helped us understand DNA and RNA."
@@ -94,10 +94,10 @@
    "context": "This card explains what your paper ladder showed: half a ladder is enough to rebuild the whole."
   },
   {
-   "concept": "The DNA in one human cell is about two metres long and holds about 600 crore base pairs",
+   "concept": "The DNA in one human cell is about two metres long and holds roughly 600 crore base pairs",
    "status": "defined",
-   "definition": "A genome is one complete set of a living being's DNA. One set of human DNA has about 300 crore base pairs. Most human cells carry two sets.",
-   "description": "One full set of a living being's DNA is called a genome. One set of human DNA has about 300 crore base pairs. Most of your cells hold two sets, so about 600 crore pairs. Stretched out, the DNA from a single cell would be about 2 metres long. It fits in a nucleus less than a hundredth of a millimetre wide, because the thread is so thin and is wound up tightly. Now think of all your cells together. The DNA in your whole body, laid end to end, would reach to the Sun and back many times. If you read out one base every second without stopping, one set would take about 95 years.",
+   "definition": "A genome is one complete set of a living being's DNA. One set of human DNA has roughly 300 crore base pairs. Most human cells carry two sets.",
+   "description": "One full set of a living being's DNA is called a genome. In a human, one set holds roughly 300 crore base pairs. Most of your cells hold two sets, so roughly 600 crore pairs. Stretched out, the DNA from a single cell would be about 2 metres long. It fits in a nucleus less than a hundredth of a millimetre wide, because the thread is so thin and is wound up tightly. Now think of all your cells together. The DNA in your whole body, laid end to end, would reach to the Sun and back many times. If you read out one base every second without stopping, one set would take about 95 years.",
    "examples": [
     "The first full reading of human DNA was a project by scientists in many countries. Most of it was finished in 2003, and the last gaps were filled in 2022.",
     "A bacterium that lives in the human gut has about 46 lakh base pairs."
@@ -108,7 +108,7 @@
    "context": "This card gives the size of the task: how much DNA a single cell holds and must copy."
   },
   {
-   "concept": "DNA is packed into chromosomes, and more DNA does not mean a 'higher' being",
+   "concept": "DNA is packed into chromosomes, and having more DNA does not make a being 'higher'",
    "status": "defined",
    "definition": "A chromosome is one long DNA molecule wound round proteins into a compact package. Humans have 46 chromosomes in most cells, in 23 pairs.",
    "description": "Two metres of thread in a tiny space would tangle. So the cell winds DNA round small protein spools, then coils the string of spools again and again. Each long DNA molecule packed this way is a chromosome. You have 46 in most cells, in 23 pairs. Other beings have other numbers. A rice plant has 24. A fruit fly has 8. The amount of DNA also varies widely, and not in the way people expect. A rare mountain plant of Japan, Paris japonica, has roughly 50 times as much DNA as a human. An onion has several times as much as we do. So neither the number of chromosomes nor the amount of DNA measures how complex or how 'advanced' a being is. No such ranking exists in the DNA.",
@@ -132,7 +132,7 @@
   {
    "concept": "What is a gene? A useful word with no single agreed definition",
    "status": "debated",
-   "definition": "A common working definition: a gene is a stretch of DNA that holds the information for making one protein or one working RNA molecule. Scientists use several definitions, and none covers every case.",
+   "definition": "A gene is often defined as a stretch of DNA with the information to make one protein or one working RNA molecule. Scientists use several definitions, and none covers every case.",
    "description": "Along the DNA there are stretches that cells use to make particular molecules. Such a stretch is called a gene. Humans have about 20,000 genes that carry information for proteins. This working meaning lets scientists find genes, count them and study what happens when one changes. But look closely and the edges blur. One stretch of DNA can be used to make several different proteins. Some genes overlap. Many stretches make RNA that is never turned into protein and still does a job. Switches that control a gene can lie far away along the DNA. And only about 1 or 2 bases in every 100 of human DNA lie in protein-making stretches at all. So 'gene' is a tool-word. It works well, and scientists still argue about what exactly it names.",
    "examples": [
     "The gene for the protein that carries oxygen in your blood is about 1,600 base pairs long. Some genes are over 20 lakh base pairs long.",
@@ -153,7 +153,7 @@
     },
     {
      "who": "Philosophers and historians of biology, such as Evelyn Fox Keller",
-     "explanation": "She argued that the word 'gene' has done so many different jobs that it hides as much as it shows, and that the cell as a whole, not the gene, should be at the centre of the picture."
+     "explanation": "She argued that the word 'gene' has done so many different jobs that it hides as much as it shows. She said the cell as a whole, and not the gene, should be at the centre of the picture."
     }
    ],
    "art": "A long strip of DNA with several stretches highlighted, some overlapping, some far apart but joined by dotted lines, and a label 'gene?' with a question mark.",
@@ -191,7 +191,7 @@
    "concept": "Three bases stand for one amino acid: the genetic code, and Har Gobind Khorana's part in reading it",
    "status": "defined",
    "definition": "A codon is a group of three bases in a row on messenger RNA. Each codon stands for one amino acid, or for 'stop'. The table that says which codon stands for which amino acid is called the genetic code.",
-   "description": "How does an order of four kinds of base become an order of 20 kinds of amino acid? The cell reads the messenger RNA three bases at a time. Each group of three is called a codon. Four bases taken three at a time give 64 possible codons. Of these, 61 stand for amino acids, and 3 mean 'stop'. So most amino acids have more than one codon. In 1961 Marshall Nirenberg and Heinrich Matthaei in the United States made an RNA of only U, U, U, U and found it gave a protein of only one amino acid. That was the first codon read. Har Gobind Khorana, who was born in a village in Punjab and studied in Lahore, then built RNA molecules with exact repeating orders and worked out many more. He shared the Nobel Prize in 1968.",
+   "description": "How does an order of four kinds of base become an order of 20 kinds of amino acid? The cell reads the messenger RNA three bases at a time. Each group of three is called a codon. Four bases taken three at a time give 64 possible codons. Of these, 61 stand for amino acids, and 3 mean 'stop'. So most amino acids have more than one codon. In 1961 Marshall Nirenberg and Heinrich Matthaei in the United States made an RNA of only U bases. It gave a protein of only one amino acid. That was the first codon read. Har Gobind Khorana was born in a village in Punjab and studied in Lahore. He then built RNA molecules with exact repeating orders and worked out many more codons. He shared the Nobel Prize in 1968.",
    "examples": [
     "The codon A, U, G stands for the amino acid methionine and also means 'start here'.",
     "In the 1970s Khorana's team built the first working gene made wholly in a laboratory."
@@ -199,16 +199,16 @@
    "perspectives": [],
    "one_view": "The genetic code has been fully worked out since the mid-1960s and confirmed countless times.",
    "art": "A strand of RNA with its bases bracketed in threes, each bracket pointing to a differently coloured bead, and the beads joining into a chain.",
-   "context": "This card explains how a cell turns an order of bases into an order of amino acids, and credits the Indian-born scientist who helped read the code."
+   "context": "This card explains how a cell turns an order of bases into an order of amino acids. It credits the Indian-born scientist who helped read the code."
   },
   {
    "concept": "The ribosome builds the protein, and Venki Ramakrishnan helped show how",
    "status": "defined",
-   "definition": "A ribosome is a large machine in the cell, made of RNA and protein, that reads messenger RNA and joins amino acids in the right order to make a protein.",
-   "description": "The reading is done by a ribosome. A ribosome is a large cluster of RNA and proteins, and every cell has many thousands. The messenger RNA threads through the ribosome. Small RNA molecules called transfer RNAs bring in the amino acids. Each transfer RNA carries one amino acid and has three bases that pair with one codon. So the pairing rule is at work again. The ribosome joins each new amino acid to the growing chain and moves on three bases. At a 'stop' codon the finished chain is let go and folds into shape. The exact shape of the ribosome was worked out about the year 2000 by Ada Yonath of Israel, Thomas Steitz of the United States and Venkatraman Ramakrishnan, who was born in Chidambaram in Tamil Nadu. They shared the Nobel Prize in 2009.",
+   "definition": "A ribosome is a machine in the cell, made of RNA and protein. It reads messenger RNA and joins amino acids in the right order to make a protein.",
+   "description": "The reading is done by a ribosome, a large cluster of RNA and proteins. Every cell has many thousands. The messenger RNA threads through the ribosome. Small RNA molecules called transfer RNAs bring in the amino acids. Each transfer RNA carries one amino acid and has three bases that pair with one codon. So the pairing rule is at work again. The ribosome joins each new amino acid to the growing chain and moves on three bases. At a 'stop' codon the finished chain is let go and folds into shape. The exact shape of the ribosome was worked out about the year 2000. The work was done by Ada Yonath of Israel, Thomas Steitz of the United States and Venkatraman Ramakrishnan. Ramakrishnan was born in Chidambaram in Tamil Nadu. They shared the Nobel Prize in 2009.",
    "examples": [
     "A ribosome in a bacterium adds roughly 15 to 20 amino acids each second.",
-    "Many antibiotics, the medicines that act against bacteria, work by jamming the ribosomes of bacteria while leaving human ribosomes alone."
+    "Many antibiotics, the medicines that act against bacteria, work by jamming the ribosomes of bacteria while mostly leaving human ribosomes alone."
    ],
    "perspectives": [],
    "one_view": "The structure and working of the ribosome have been determined atom by atom and are agreed.",
@@ -222,7 +222,7 @@
    "description": "Here is one of the most striking facts in biology. The codon table is nearly the same in every living being ever tested. A codon that means a certain amino acid in a bacterium means the same in a tiger, a mushroom, a paddy plant and you. There is no chemical reason the table had to be this one. Many other tables would work. The simplest explanation is that all life on Earth descends from the same early ancestors, who already used this table. The shared code has a practical result. A gene moved from one being to another can still be read. Since about 1980, the human gene for insulin has been placed in bacteria or yeast, who then make human insulin. Most people with diabetes who need insulin now use insulin made this way.",
    "examples": [
     "Human DNA and chimpanzee DNA match at about 98 to 99 bases in every 100.",
-    "You share many genes with yeast, the tiny fungus that makes bread dough rise, because some jobs inside a cell have stayed the same for a very long time.",
+    "You share many genes with yeast, the tiny fungus that makes bread dough rise. Some jobs inside a cell have stayed the same for a very long time.",
     "A few small exceptions exist. The tiny energy-producing parts inside our cells, called mitochondria, read a few codons differently."
    ],
    "perspectives": [],
@@ -234,7 +234,7 @@
    "concept": "'Code', 'letters', 'instructions' and 'blueprint' are comparisons, and each one breaks somewhere",
    "status": "idea",
    "definition": "A metaphor is a way of describing one thing by comparing it with another. The words used for DNA, such as code, letters, instructions and blueprint, are metaphors borrowed from human writing and building.",
-   "description": "This lesson has used the words letters, code, read and information. All are borrowed from human writing. They help, and they can mislead. Nobody wrote DNA, and nobody reads DNA. Molecules fit together by shape and electric attraction, and the result is as if a message were read. 'Blueprint' is worse. A blueprint shows a small picture of the finished house, with each line matching a wall. DNA holds no picture of a body. No stretch of DNA matches your nose. 'Recipe' is closer, because a recipe lists steps and not the finished dish. Even that fails, because a recipe needs a cook, and DNA has no cook outside the cell. The cell that uses the DNA was itself built using DNA. Every picture we have is partial. Scientists have no single agreed way to say what DNA is to a living being.",
+   "description": "This lesson has used the words letters, code, read and information. All are borrowed from human writing. They help, and they can mislead. Nobody wrote DNA, and nobody reads DNA. Molecules fit together by shape and electric attraction, and the result is as if a message were read. 'Blueprint' is worse. A blueprint is a small picture of the finished house. DNA holds no picture of a body. No stretch of DNA matches your nose. 'Recipe' is closer, because a recipe lists steps and not the finished dish. Even that fails, because a recipe needs a cook, and DNA has no cook outside the cell. The cell that uses the DNA was itself built using DNA. Every picture we have is partial. Scientists have no single agreed way to say what DNA is to a living being.",
    "examples": [
     "DNA by itself in a test tube does nothing at all. Only inside a living cell is DNA copied and used.",
     "The same DNA in a caterpillar and in the butterfly that the caterpillar becomes is used in very different ways."
@@ -242,7 +242,7 @@
    "perspectives": [
     {
      "who": "Erwin Schrödinger, a physicist, in his 1944 book 'What Is Life?'",
-     "explanation": "Before anyone knew DNA's structure, he suggested that heredity is carried by a molecule holding a 'code-script'. The idea inspired many physicists to enter biology, and the code picture has shaped the field ever since."
+     "explanation": "Before anyone knew DNA's structure, he suggested that heredity is carried by a molecule holding a 'code-script'. The idea inspired many physicists to enter biology. The code picture has shaped the field ever since."
     },
     {
      "who": "Barbara McClintock, an American geneticist, in her Nobel lecture of 1983",
@@ -264,9 +264,9 @@
    "concept": "Every cell in a body has the same DNA and uses different parts of it",
    "status": "defined",
    "definition": "Gene regulation is the way a cell controls which genes are in use, when, and how strongly. Different kinds of cell use different sets of genes from the same DNA.",
-   "description": "A nerve cell and a skin cell in your body look and act nothing alike. Yet both hold the same DNA. The difference is in which genes each cell uses. A skin cell makes a lot of keratin and no haemoglobin. A cell that will become a red blood cell does the opposite. Cells switch genes on and off using proteins that attach to DNA near a gene, and small chemical tags placed on the DNA and on its spools. The switching responds to signals from neighbouring cells, to food, to light, to stress. In 1961 two French scientists, François Jacob and Jacques Monod, showed the first such switch in a bacterium. The bacterium makes the enzymes for digesting milk sugar only when milk sugar is present. A bacterium senses the food around them and responds.",
+   "description": "A nerve cell and a skin cell in your body look and act nothing alike. Yet both hold the same DNA. The difference is in which genes each cell uses. A skin cell makes a lot of keratin and no haemoglobin. A cell that will become a red blood cell does the opposite. Cells switch genes on and off using proteins that attach to DNA near a gene. They also use small chemical tags placed on the DNA and on its spools. The switching responds to signals from neighbouring cells, to food, to light, to stress. In 1961 two French scientists, François Jacob and Jacques Monod, showed the first such switch in a bacterium. The bacterium makes the enzymes for digesting milk sugar only when milk sugar is present. A bacterium senses the food around them and responds.",
    "examples": [
-    "In the 1940s Barbara McClintock found, in maize plants, pieces of DNA that move from place to place and switch nearby genes on or off. Most scientists doubted her for decades. She won the Nobel Prize in 1983.",
+    "In the 1940s Barbara McClintock found, in maize plants, pieces of DNA that move from place to place and switch nearby genes on or off. Many scientists doubted her for years. She won the Nobel Prize in 1983.",
     "Worker bees and a queen bee can have the same DNA. A larva fed royal jelly throughout uses her genes differently and grows into a queen."
    ],
    "perspectives": [],
@@ -275,12 +275,12 @@
    "context": "This card answers a puzzle: how cells with identical DNA become so different from one another."
   },
   {
-   "concept": "Heredity: DNA is passed on, and DNA alone does not decide who anyone becomes",
+   "concept": "Heredity: DNA is passed on, and DNA alone does not settle who anyone becomes",
    "status": "defined",
    "definition": "Heredity is the passing of DNA from one generation to the next. A trait is a feature of a living being, such as height or eye colour. Most traits result from many genes acting together with the surroundings in which the being grows.",
-   "description": "A new human starts when an egg cell and a sperm cell join. Each brings one set of DNA. The two people those cells came from are called the biological parents. The people who raise a child are that child's family, whether or not they share DNA. Families are made in many ways. Shared DNA is why relatives by birth often look alike. But DNA does not fix an outcome. Height depends on hundreds of genes and also on food, illness and sleep in childhood. Identical twins begin with the same DNA and still differ in fingerprints, handwriting, tastes and health. The language you speak, the songs you know and what you care about are not in DNA at all. Almost no trait has a single gene 'for' it.",
+   "description": "A new human starts when an egg cell and a sperm cell join. Each brings one set of DNA. The two people those cells came from are called the biological parents. The people who raise a child are that child's family, whether or not they share DNA. Families are made in many ways. Shared DNA is why relatives by birth often look alike. But DNA does not fix an outcome. Height depends on thousands of small differences in DNA and also on food, illness and sleep in childhood. Identical twins begin with the same DNA and still differ in fingerprints, handwriting, tastes and health. The language you speak, the songs you know and what you care about are not in DNA at all. Almost no trait has a single gene 'for' it.",
    "examples": [
-    "Children in many countries have grown taller than their grandparents' generation within about a hundred years. DNA did not change that fast. Food and health did.",
+    "Children in many countries today are taller than children were about a hundred years ago. DNA did not change that fast. Food and health did.",
     "A hydrangea bush grows blue flowers in one kind of soil and pink in another, from the same DNA.",
     "In some turtles and crocodiles, the temperature of the nest decides if an egg hatches as a female or a male."
    ],
@@ -303,7 +303,7 @@
    "definition": "A mutation is a change in the order of bases in DNA. Mutations happen through copying mistakes and through damage, for example from ultraviolet light.",
    "description": "The copying machines of the cell are very accurate, and they check their own work. Even so, roughly one wrong base is left for every 100 crore copied. A change in the order of bases is called a mutation. Each of us is born with a few dozen new ones that neither biological parent had. Most do nothing, because they fall where a change makes no difference. A few cause harm. A few help. One example is well known in India. A change of a single base in the haemoglobin gene makes red blood cells that can bend into a curved shape. A person with two copies of the changed gene has sickle cell disease, which causes pain and needs medical care. A person with one copy is usually healthy and is partly protected against malaria.",
    "examples": [
-    "Sickle cell disease is more common among communities whose ancestors lived for long in places with malaria, including many Adivasi communities in central India and in the Nilgiris.",
+    "Sickle cell disease is more common among communities whose ancestors lived for long in places with malaria. These include many Adivasi communities in central India and in the Nilgiris.",
     "Mutations are also the source of all the variety that evolution works with. Without copying mistakes, life could not have changed over time."
    ],
    "perspectives": [],
@@ -314,10 +314,10 @@
   {
    "concept": "All humans share almost all their DNA, and DNA gives no ground for ranking people",
    "status": "defined",
-   "definition": "Any two humans match at about 999 bases in every 1,000. Most of the small variation that exists is found within every population, not between populations.",
-   "description": "Take any two people on Earth. Their DNA matches at about 999 bases in every 1,000. In 1972 the geneticist Richard Lewontin measured where the small differences lie. About 85 parts in 100 of all human variation is found between individuals inside any one population. Only a small part separates populations from different regions. Two neighbours can differ more from each other than either does from someone across the world. Skin colour depends on a small number of genes and changed many times as people moved to sunnier or cloudier places. It says nothing about other traits. There is no gene for a race, a caste, a religion or a nation. These are groupings made by people. In the past, false claims about heredity were used to treat some people as lesser. The DNA gives no support to any such ranking.",
+   "definition": "Any two humans match at roughly 999 bases in every 1,000. Most of the small variation that exists is found within every population, not between populations.",
+   "description": "Any two people on Earth have DNA that matches at roughly 999 bases in every 1,000. In 1972 the geneticist Richard Lewontin showed that about 85 parts in every 100 of all human variation is found between individuals inside any one population. Only a small part separates populations from different regions. Two neighbours can differ more from each other than either does from someone across the world. Skin colour depends on a small number of genes and changed many times as people moved to sunnier or cloudier places. It says nothing about other traits. There is no gene for a race, a caste, a religion or a nation. These are groupings made by people. In the past, false claims about heredity were used to treat some people as lesser. The DNA gives no support to any such ranking.",
    "examples": [
-    "A study in 2009 by scientists from Hyderabad and the United States, including Kumarasamy Thangaraj and Lalji Singh, found that nearly all groups in India descend from a mixture of the same ancient populations.",
+    "A study in 2009 found that most groups in India descend from a mixture of the same ancient populations. It was done by scientists from Hyderabad and the United States. Kumarasamy Thangaraj and Lalji Singh were among them.",
     "The DNA of living people shows that all humans descend from ancestors who lived in Africa."
    ],
    "perspectives": [],
@@ -329,7 +329,7 @@
    "concept": "Photo 51: how Rosalind Franklin and Raymond Gosling caught the shape of DNA",
    "status": "defined",
    "definition": "Photo 51 is an X-ray picture of DNA fibres taken in May 1952 at King's College London by Raymond Gosling, working under Rosalind Franklin. Its pattern showed that DNA is a helix.",
-   "description": "DNA is far too thin to see with a light microscope. In the early 1950s the best tool was X-rays. X-rays are light with waves short enough to bounce off rows of atoms. Rosalind Franklin was an expert in this method. At King's College London, she and her student Raymond Gosling pulled DNA into fine fibres, kept the air around them damp, and shone a narrow X-ray beam through them for many hours. In May 1952 they got an unusually clear picture, numbered 51. It is not a picture of a ladder. It is a pattern of dark smudges in the form of an X, with gaps in a regular order. A helix scatters X-rays into exactly such an X. From the spacing, Franklin worked out the width of the helix and the distance for one full turn.",
+   "description": "DNA is far too thin to see with a light microscope. In the early 1950s the best tool was X-rays. X-rays are light with waves short enough to bounce off rows of atoms. Rosalind Franklin was an expert in this method. At King's College London, she and her student Raymond Gosling pulled DNA into fine fibres. They kept the air around the fibres damp and shone a narrow X-ray beam through them for many hours. In May 1952 they got an unusually clear picture, numbered 51. It is not a picture of a ladder. It is a pattern of dark smudges in the form of an X, with gaps in a regular order. A helix scatters X-rays into exactly such an X. From the spacing, Franklin worked out the width of the helix and the distance for one full turn.",
    "examples": [
     "Franklin had also shown that the phosphate parts of DNA must be on the outside of the molecule, where water can reach them. An earlier model by others had put them in the middle.",
     "Shine a laser pointer through the coiled spring of a ball pen, and the pattern on a far wall is an X much like Photo 51. This is a demonstration for a science centre or school, because laser light must never reach anyone's eyes."
@@ -342,10 +342,10 @@
   {
    "concept": "Who found the double helix? Four names, one prize and a long argument about credit",
    "status": "debated",
-   "definition": "James Watson and Francis Crick proposed the double helix model in 1953, using X-ray results from Rosalind Franklin, Raymond Gosling and Maurice Wilkins. Historians disagree about how to describe Franklin's part and how she was treated.",
-   "description": "In Cambridge, James Watson and Francis Crick were trying to build a model of DNA from card and metal. They did no X-ray work themselves. In January 1953 Maurice Wilkins, Franklin's colleague at King's, showed Watson Photo 51. Franklin did not know. Crick was also shown a report with Franklin's measurements, passed on by a senior scientist. With these and with Chargaff's base amounts, Watson and Crick found the pairing rule and built the correct model. In April 1953 the journal Nature printed three papers together: Watson and Crick's, one from Wilkins's group, and one by Franklin and Gosling. Franklin went on to do important work on viruses. She died of cancer in 1958, aged 37. In 1962 Watson, Crick and Wilkins received the Nobel Prize, which is not awarded after death.",
+   "definition": "James Watson and Francis Crick proposed the double helix model in 1953. They used X-ray results from Rosalind Franklin, Raymond Gosling and Maurice Wilkins. Historians disagree about how to describe Franklin's part and how she was treated.",
+   "description": "In Cambridge, James Watson and Francis Crick were trying to build a model of DNA from card and metal. They did no X-ray work themselves. In January 1953 Maurice Wilkins, Franklin's colleague at King's, showed Watson Photo 51. Historians report that Franklin did not know. Crick was also shown a report with Franklin's measurements, passed on by a senior scientist. With these and with Chargaff's base amounts, Watson and Crick found the pairing rule and built the correct model. In April 1953 the journal Nature printed three papers together: Watson and Crick's, one from Wilkins's group, and one by Franklin and Gosling. Franklin went on to do important work on viruses. She died of cancer in 1958, aged 37. In 1962 Watson, Crick and Wilkins received the Nobel Prize, which is not awarded after death.",
    "examples": [
-    "Watson's 1968 book described Franklin in a belittling way. Many who knew her, including Crick, said the picture was unfair.",
+    "Watson's 1968 book described Franklin in a belittling way. Many who knew her said the picture was unfair.",
     "Raymond Gosling, the student who took the photograph, is left out of most tellings."
    ],
    "perspectives": [
@@ -359,7 +359,7 @@
     },
     {
      "who": "James Watson and Francis Crick in later years",
-     "explanation": "Both stated that they could not have built the model without Franklin's data. Crick wrote that she was only a few steps from the structure herself."
+     "explanation": "Both later said that her data were important to their model. Crick is reported to have said that she was only a few steps from the structure herself."
     }
    ],
    "art": "A tall metal-and-card model of the double helix on a table, with four portraits around it of equal size: a woman and three men, and a fifth smaller portrait of a young student.",
@@ -368,7 +368,7 @@
   {
    "concept": "RNA can do work as well as carry information, which may be a clue to how life began",
    "status": "idea",
-   "definition": "The RNA world is the hypothesis that early life used RNA both to store information and to speed up chemical changes, before DNA and proteins took over those jobs.",
+   "definition": "The RNA world is the idea that early life used RNA both to store information and to speed up chemical changes. DNA and proteins took over those jobs later.",
    "description": "Life today has a chicken-and-egg problem. DNA is copied by proteins. Proteins are made using DNA. Which came first? In the early 1980s Thomas Cech and Sidney Altman each found RNA molecules that act like enzymes. They speed up chemical changes with no protein involved. Later the very centre of the ribosome, where amino acids are joined, was found to be made of RNA and not protein. So RNA can hold information, like DNA, and do work, like a protein. That suggests an answer. Perhaps the earliest life used RNA for both jobs. This idea is called the RNA world. It is a serious hypothesis and not a settled fact. Nobody has yet made RNA that fully copies itself in a laboratory, and how the first RNA formed is unknown.",
    "examples": [
     "Cech and Altman shared the Nobel Prize in 1989.",
@@ -381,7 +381,7 @@
     },
     {
      "who": "Supporters of 'metabolism first', such as Günter Wächtershäuser",
-     "explanation": "RNA is too delicate and too hard to make without living cells. They propose that cycles of simple chemical reactions on mineral surfaces, perhaps at hot vents in the sea floor, came first, and information molecules came later."
+     "explanation": "RNA is too delicate and too hard to make without living cells. They propose that cycles of simple chemical reactions came first, on mineral surfaces, perhaps at hot vents in the sea floor. Information molecules came later."
     }
    ],
    "art": "A single RNA strand folded into a compact shape cutting another strand, beside a faint drawing of a hot vent on a dark sea floor with a question mark.",
@@ -394,7 +394,7 @@
    "description": "A virus is DNA or RNA wrapped in protein, sometimes with an outer skin of fat. Viruses are far smaller than cells. A virus has no ribosomes and cannot make proteins alone. When a virus enters a cell, the cell's own machinery reads the virus's DNA or RNA and builds new viruses. The viruses that cause influenza, measles and COVID-19 carry RNA. The coronavirus has about 30,000 bases, compared with our 300 crore pairs. Are viruses alive? They carry hereditary information, they evolve and they multiply. But outside a cell they do nothing at all. Scientists use the word 'life' every day, and there is no agreed definition of it. Viruses sit right on the edge of every definition that has been offered.",
    "examples": [
     "Most viruses on Earth infect bacteria. A spoonful of sea water holds many lakhs of them.",
-    "A small part of human DNA, about 8 parts in 100, is the remains of viruses that entered our ancestors' DNA long ago. One such piece is now used by our bodies to help form the placenta."
+    "A small part of human DNA, about 8 parts in every 100, is the remains of viruses that entered our ancestors' DNA long ago. One such piece is now used by our bodies to help form the placenta."
    ],
    "perspectives": [
     {
@@ -406,7 +406,7 @@
      "explanation": "A virus should be judged while active inside a cell, where the infected cell becomes a virus-making being. Some giant viruses, found from 2003 onward, carry more genes than some bacteria."
     },
     {
-     "who": "A third group",
+     "who": "Biologists who see 'alive' as a matter of degree",
      "explanation": "They say the question shows that 'alive' is not a yes-or-no matter. Nature has no sharp line there, and the line is one we draw."
     }
    ],
@@ -451,19 +451,19 @@
   },
   {
    "text": "Bacteria can pass genes directly to one another, even between different kinds.",
-   "evidence": "Bacteria exchange small loops of DNA through direct contact, and also pick up DNA from their surroundings. Joshua Lederberg and Edward Tatum showed gene exchange between bacteria in 1946. This is how the ability to survive an antibiotic spreads quickly among bacteria, which is why antibiotics are taken only when a doctor prescribes them."
+   "evidence": "Bacteria exchange small loops of DNA through direct contact. They also pick up DNA from their surroundings. Joshua Lederberg and Edward Tatum showed gene exchange between bacteria in 1946. This is how the ability to survive an antibiotic spreads quickly among bacteria. That is why antibiotics are taken only when a doctor prescribes them."
   },
   {
    "text": "The ends of chromosomes have protective caps that shorten as cells divide.",
-   "evidence": "Elizabeth Blackburn and Carol Greider found in the 1980s the enzyme that rebuilds these caps, called telomeres, and shared a Nobel Prize in 2009 with Jack Szostak. In most body cells the caps get a little shorter at each division, which is one of the things that limits how many times a cell can divide."
+   "evidence": "In the 1980s Elizabeth Blackburn and Carol Greider found the enzyme that rebuilds these caps, which are called telomeres. They shared a Nobel Prize in 2009 with Jack Szostak. In most body cells the caps get a little shorter at each division. This is one of the things that limit how many times a cell can divide."
   }
  ],
  "challenging": [
   {
    "claim": "Most human DNA has no function.",
    "who": "Many evolutionary biologists, such as Dan Graur, building on work by Susumu Ohno, who used the phrase 'junk DNA' in 1972",
-   "for": "Only about 1 or 2 bases in 100 lie in protein-making stretches. Much of the rest is repeated copies and the remains of old viruses. An onion gets by with several times more DNA than a human, which is hard to explain if all of it is needed.",
-   "against": "A large project called ENCODE reported in 2012 that about 80 bases in 100 show some kind of chemical activity. Many stretches once called junk have turned out to hold switches. Critics of ENCODE reply that activity is not the same as function.",
+   "for": "Only about 1 or 2 bases in every 100 lie in protein-making stretches. Much of the rest is repeated copies and the remains of old viruses. An onion gets by with several times more DNA than a human, which is hard to explain if all of it is needed.",
+   "against": "A large project called ENCODE reported in 2012 that about 80 bases in every 100 show some kind of chemical activity. Many stretches once called junk have turned out to hold switches. Critics of ENCODE reply that activity is not the same as function.",
    "status": "debated",
    "context": "Scientists agree that some DNA outside genes matters. They disagree strongly about how much."
   },
@@ -494,7 +494,7 @@
   {
    "claim": "A person's intelligence and character are fixed by their genes.",
    "who": "Francis Galton in the 1800s, and supporters of eugenics after him",
-   "for": "Relatives by birth do tend to resemble one another in many measured traits, including some scores on tests.",
+   "for": "Relatives by birth often resemble one another in many measured traits. Some test scores are an example.",
    "against": "Such traits involve thousands of genes, each with a tiny effect, working together with food, health, schooling, safety and chance. Test scores of whole populations have risen greatly within decades, far too fast for genes to explain. The claim was used to justify great cruelty and has failed as science.",
    "status": "rejected",
    "context": "This view is here because it is still heard. Scientists reject it, and its history shows how bad science can do harm."
@@ -544,7 +544,7 @@
   {
    "q": "A virus does nothing outside a cell and multiplies inside one. Is 'alive' a line in nature, or a line we draw?",
    "kind": "deep",
-   "hint": "Try to write a rule for 'alive' that fits a seed, a flame and a virus the way you think it should."
+   "hint": "Try to write a rule for 'alive' that gives the answers you think are right for a seed, a flame and a virus."
   },
   {
    "q": "Any two people match at 999 bases in 1,000. Why do you think humans have so often chosen to notice the one that differs?",
@@ -576,7 +576,7 @@
    "Anbu opened her mouth and found nothing in it. She knew this part from class. 'There is no tailor. The cell does it. And the cell was made using the DNA.' She frowned. 'The cloth cuts itself. Using a pattern that is inside the cloth.'",
    "'Then DNA is a stranger thing than any pattern of mine.'",
    "Deepa akka from the next shop put her head in for a measuring tape and stayed to listen. She had opinions. 'My mother says blood is blood,' she said. 'You cannot change what is in the blood.'",
-   "'DNA is not only in blood,' said Anbu. 'And my teacher said the same DNA does different things in different cells. So even the DNA does not decide alone.'",
+   "'DNA is not only in blood,' said Anbu. 'And my teacher said the same DNA does different things in different cells. So even the DNA is not the only thing that matters.'",
    "'And any two people, any two at all, have almost the same DNA,' said Revathi. 'You and me. You and Deepa. I read it in your textbook while you were asleep.'",
    "Deepa akka took the tape. 'Then what makes a family?'",
    "Nobody answered straight away. A scooter went past. Revathi took the old brown pattern and pinned a fresh sheet under it to trace a new one, because the edges were wearing soft. Anbu watched the pencil go round. The new pattern would be the same as the old one, nearly. A slip of the pencil here, a nick there.",
@@ -598,7 +598,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "In 1869 a young Swiss doctor, Friedrich Miescher, was studying pus on used hospital bandages. He found a new substance in the nucleus of cells, later named DNA. For the next seventy years most scientists held that DNA could not be what carries heredity. DNA has only four bases, and proteins have twenty amino acids. So proteins seemed the only molecules varied enough for the job. It was a reasonable view. In 1944 Oswald Avery, Colin MacLeod and Maclyn McCarty in New York showed that pure DNA from one kind of bacterium could change another kind, and the change was passed on. Many still doubted. In 1952 Alfred Hershey and Martha Chase showed that a virus sends DNA, not protein, into a bacterium to make new viruses. Erwin Chargaff had found in 1950 that A equals T and G equals C. In 1952 Rosalind Franklin and Raymond Gosling took the X-ray picture that showed a helix. In 1953 James Watson and Francis Crick, using those results and others from Maurice Wilkins, built the double helix model.",
+  "story": "In 1869 a young Swiss doctor, Friedrich Miescher, was studying pus on used hospital bandages. He found a new substance in the nucleus of cells, later named DNA. For the next seventy years most scientists held that DNA could not be what carries heredity. DNA has only four bases, and proteins have twenty amino acids. So proteins seemed the only molecules varied enough for the job. It was a reasonable view. In 1944 Oswald Avery, Colin MacLeod and Maclyn McCarty in New York showed that pure DNA from one kind of bacterium could change another kind. The change was passed on. Many still doubted. In 1952 Alfred Hershey and Martha Chase showed that a virus sends DNA, not protein, into a bacterium to make new viruses. Erwin Chargaff had found in 1950 that A equals T and G equals C. In 1952 Rosalind Franklin and Raymond Gosling took the X-ray picture whose pattern showed a helix. In 1953 James Watson and Francis Crick, using those results and others from Maurice Wilkins, built the double helix model.",
   "who": "Friedrich Miescher, Oswald Avery, Colin MacLeod, Maclyn McCarty, Erwin Chargaff, Alfred Hershey, Martha Chase, Rosalind Franklin, Raymond Gosling, Maurice Wilkins, James Watson, Francis Crick",
   "when": "1869 to 1953",
   "wrong_idea": "For about seventy years most scientists held that proteins carry heredity and DNA is only a dull support. It was believable, because proteins have twenty kinds of unit and DNA only four. Experiments with bacteria and viruses in 1944 and 1952 showed that DNA is the carrier."
@@ -607,7 +607,7 @@
   "context": "You have seen how DNA is built, copied and read, and that each strand holds what is needed to make the other. Now we ask what that tells us about ourselves and the world.",
   "deep_truth": {
    "truth": "In Half a Ladder Is Enough, each half of your paper ladder was built back into a whole ladder. The two new ladders matched, and each kept one old strand and gained one new strand. Cells copy DNA in the same way. So every DNA strand in a living cell was built along an older strand, and that one along a still older one. The line of copying runs unbroken from the first cells to you.",
-   "habit": "We speak of a 'new life' and treat each living being as a fresh start, separate from every other. That makes birth look like a beginning from nothing. The copying rule shows that no strand of DNA in any cell began from nothing.",
+   "habit": "We speak of a 'new life' and treat each living being as a fresh start, separate from every other. That makes birth look like a beginning from nothing. The copying rule shows that no strand of DNA in any living cell began from nothing. How the very first DNA or RNA formed is not known.",
    "evidence": "In the investigation, two people in different rooms each rebuilt a full ladder from half, and the two results were the same. Each rebuilt ladder was half old paper and half new."
   },
   "three": {
@@ -615,12 +615,12 @@
    "what_is_life": "A bacterium, a banyan and a tiger all use DNA, RNA, the same four bases and nearly the same code. Life on Earth looks like one family that has been copying and changing for a very long time. Each cell senses what is around them and uses their DNA in response.",
    "what_is_this_world": "The atoms in DNA are ordinary: carbon, hydrogen, oxygen, nitrogen and phosphorus. Arranged in one way they are air and rock. Arranged in another they copy themselves and build an eye. Science cannot yet say how the first such arrangement arose, or where exactly non-living ends and living begins."
   },
-  "thread": "The paper ladder showed that copying needs something older to copy from. Follow that back, and your DNA links you to your biological ancestors, then to all humans, then to every animal, plant, fungus and bacterium. The shared genetic code is the evidence that this is one line and not many. So the boundary we draw round 'me' or 'my kind' crosses a thread that was never cut. Consciousness is the ground from which matter and life arise, and one unbroken life has been showing up as bacterium, banyan, tiger and child. Science supports the unbroken line of copying. It does not show this last step, and the other view is given below.",
+  "thread": "The paper ladder showed that copying needs something older to copy from. Follow that back, and your DNA links you to your biological ancestors, then to all humans, then to every animal, plant, fungus and bacterium. The shared genetic code is the evidence that this is one line and not many. So the boundary we draw round 'me' or 'my kind' crosses a thread that was never cut. One view holds that consciousness is the ground from which matter and life arise. On that view one unbroken life has been showing up as bacterium, banyan, tiger and child. Science supports the unbroken line of copying. It does not show this last step, and the other view is given below.",
   "teachings": [
    {
     "source": "Chandogya Upanishad, in the teaching of Uddalaka to his son Shvetaketu",
     "teaching": "Uddalaka asks his son to break open a fig and then one of its tiny seeds, and to say what he sees inside. The son sees nothing. The father says that from this fine essence which he cannot see, the great fig tree grows, and that this essence is the self of all.",
-    "link": "The sage is pointing to an unseen ground of all things, and was not describing DNA. The lesson gives a small parallel that can be tested: what makes a seed grow into a fig tree is indeed something too small to see, and is shared in kind by every living being."
+    "link": "The sage is pointing to an unseen ground of all things, and was not describing DNA. The lesson gives a small parallel that can be tested. What makes a seed grow into a fig tree is indeed something too small to see. It is shared in kind by every living being."
    },
    {
     "source": "The Buddha's teaching of dependent arising, found in the early Buddhist discourses",
@@ -629,7 +629,7 @@
    },
    {
     "source": "Charles Darwin, in the closing lines of 'On the Origin of Species', 1859",
-    "teaching": "Darwin wrote that there is grandeur in the view that from so simple a beginning, endless forms most beautiful and wonderful have been, and are being, evolved.",
+    "teaching": "Darwin wrote that there is grandeur in this view of life. From so simple a beginning, he said, endless forms most beautiful and wonderful have been, and are being, evolved.",
     "link": "Darwin knew nothing of DNA. The shared genetic code, found a century later, is among the strongest evidence for his view that all living beings are related by descent."
    }
   ],
@@ -671,7 +671,7 @@
   },
   {
    "q": "How much of human DNA has a function?",
-   "why_open": "Estimates run from under 15 parts in 100 to about 80, depending on what counts as function. The methods and the definition are both in dispute."
+   "why_open": "Estimates run from under 15 parts in every 100 to about 80, depending on what counts as function. The methods and the definition are both in dispute."
   },
   {
    "q": "How does a fertilised egg, with one set of DNA, become a body with hundreds of kinds of cells in the right places?",
@@ -739,7 +739,11 @@
    "Lederberg and Tatum 1946. Blackburn, Greider and Szostak, Nobel Prize 2009.",
    "Ohno's 'junk DNA' in 1972. ENCODE 2012 and the 80 percent figure. Dan Graur's criticism.",
    "Studies of children of women pregnant during the Dutch famine of 1944 and 1945. Lamarck about 1800.",
-   "Chandogya Upanishad fig seed teaching, the Buddha's dependent arising, and Darwin's closing lines, all paraphrased without verse numbers or exact quotation."
+   "Chandogya Upanishad fig seed teaching, the Buddha's dependent arising, and Darwin's closing lines, all paraphrased without verse numbers or exact quotation.",
+   "Sickle-cell and malaria wording (more common among many Adivasi communities in central India and the Nilgiris).",
+   "Crick said Franklin was only a few steps from the structure (reported). Both Watson and Crick later said her data were important.",
+   "Lewontin 1972: about 85 percent of variation within populations.",
+   "Lederberg and Tatum 1946. Nirenberg and Matthaei 1961. Khorana born in a village in Punjab."
   ],
   "flashcard_words": [
    "cell",
@@ -882,7 +886,7 @@
   {
    "term": "Genome",
    "meaning": "One complete set of a living being's DNA.",
-   "example": "One set of human DNA has about 300 crore base pairs.",
+   "example": "One set of human DNA has roughly 300 crore base pairs.",
    "art": "A long book with many pages stacked beside a cell."
   },
   {
@@ -1055,8 +1059,8 @@
   },
   {
    "term": "Mineral",
-   "meaning": "A solid natural material that is found in rocks and the ground.",
-   "example": "Salt and quartz are minerals.",
+   "meaning": "A solid natural material that forms in rocks and the ground, such as salt, quartz or mica.",
+   "example": "Some scientists think the first chemical cycles of life may have run on mineral surfaces at hot vents in the sea floor.",
    "art": "A few shiny crystals of different shapes on a table."
   }
  ],
@@ -1226,7 +1230,7 @@
     {
      "id": "a2s2",
      "mins": 8,
-     "do": "Read each codon in order. For each one, thread a bead of its colour. Start at AUG and stop at UAA. Write the name of each unit below its codon.",
+     "do": "Read each codon in order. For each one, thread a bead of its colour. Start at AUG and stop at UAA. Write what each codon stands for below it.",
      "say": "Be the ribosome. Read a codon, add an amino acid. Stop at the stop codon.",
      "kid": "Read each codon. Thread a bead. Stop at UAA.",
      "adult": false,
@@ -1265,7 +1269,7 @@
    "title": "DNA, surroundings or both? Sort twelve things",
    "mins": 15,
    "days": 1,
-   "context": "In this activity you sort things about living beings into three piles. One is shaped mostly by DNA, one by surroundings and learning, and one by both. You find out that DNA does not decide everything.",
+   "context": "In this activity you sort things about living beings into three piles. One is shaped mostly by DNA, one by surroundings and learning, and one by both. You find out that DNA does not settle everything.",
    "materials": [
     {
      "item": "twelve small slips of paper",
@@ -1349,7 +1353,7 @@
       {
        "q": "What does this tell you about what DNA can and cannot say?",
        "good": [
-        "DNA does not decide everything about a living being.",
+        "DNA does not settle everything about a living being.",
         "Most traits come from DNA acting together with surroundings."
        ]
       }
@@ -1630,7 +1634,7 @@
        "q": "What does this show about DNA and surroundings?",
        "good": [
         "Almost the same DNA can give different results in different surroundings.",
-        "DNA does not decide everything."
+        "DNA does not settle everything."
        ]
       }
      ],
@@ -1692,7 +1696,7 @@
        ]
       }
      ],
-     "parent": "The original strip should be hidden from the child's own memory by being swapped for a different one in later tries."
+     "parent": "In later tries use a new strip, so the child cannot copy from memory."
     },
     {
      "id": "ch1s2",
@@ -1925,7 +1929,11 @@
   "Banana farmers grow new plants from cuttings of old ones, so each new plant has the same DNA as the plant that gave the cutting.",
   "Many antibiotics work by jamming the ribosomes of bacteria and leaving human ribosomes alone. This is why a doctor prescribes them only when needed."
  ],
- "ask_kids": "A plant and a cutting taken from that plant have the same DNA. If they grow in different places, why might they not look the same? What would you check?",
+ "ask_kids": [
+  "A plant and a cutting taken from that plant have the same DNA. If they grow in different places, why might they not look the same? What would you check?",
+  "Pick one thing you can do or like. Could it be in your DNA, in what you learned, or in both? How would you find out?",
+  "If a cell can copy two metres of DNA with almost no mistakes, what do you think it has to do to check its work?"
+ ],
  "jokes": [
   {
    "j": "Why do DNA strands make such good partners?",
@@ -1985,14 +1993,14 @@
   },
   {
    "problem": "One cell holds about 2 metres of DNA. A body has about 30 lakh crore cells. How many metres of DNA is that in all? The Sun is about 15 crore kilometres away. About how many times would the DNA reach to the Sun and back?",
-   "answer": "About 6 followed by 13 zeros metres, which is 6,000 crore kilometres. That is about 200 trips to the Sun and back.",
+   "answer": "About 6 followed by 13 zeros metres, which is 6,000 crore kilometres. That is roughly 200 trips to the Sun and back.",
    "explain": "30 lakh crore is 3 followed by 13 zeros. 2 × 3 followed by 13 zeros is 6 followed by 13 zeros metres, or 6,000 crore kilometres. A trip to the Sun and back is 30 crore kilometres. 6,000 ÷ 30 = 200.",
    "math_unit": "math.number-sense.big-numbers.L4",
    "context": "This problem adds up the DNA of all the cells in a body to find a very long length.",
    "why_maths": "Big numbers made of lakhs and crores show how much DNA there is, and why a cell must copy so carefully."
   },
   {
-   "problem": "One set of human DNA has about 300 crore base pairs. If you read out one base every second, about how many years would one set take? A year has about 3.15 crore seconds.",
+   "problem": "A human genome has roughly 300 crore bases. Suppose you read one base every second without stopping. About how many years would that take? A year has about 3.15 crore seconds.",
    "answer": "About 95 years.",
    "explain": "300 crore is 3,000,000,000 seconds. 3,000,000,000 ÷ 31,500,000 is about 95.",
    "math_unit": "math.time.duration.L4",
@@ -2050,25 +2058,25 @@
   },
   {
    "t": "mcq",
-   "p": "One DNA strand reads A, T, G, C. What must the partner strand read?",
+   "p": "One DNA strand reads T, G, G, A. What must the partner strand read?",
    "opts": [
-    "A, T, G, C",
-    "T, A, C, G",
-    "C, G, T, A"
+    "T, G, G, A",
+    "A, C, C, T",
+    "C, A, A, G"
    ],
    "a": 1,
-   "why": "A pairs with T, and G pairs with C, so each base fixes its partner. The partner reads T, A, C, G.",
+   "why": "A pairs with T, and G pairs with C, so each base fixes its partner. The partner of T, G, G, A reads A, C, C, T.",
    "outcome": 1
   },
   {
    "t": "mcq",
    "p": "Why can a cell rebuild a whole DNA ladder from one strand alone?",
    "opts": [
-    "Each base has one partner, so each strand fixes the other",
+    "The two strands are always identical",
     "The cell keeps a master copy somewhere else",
-    "The two strands are always identical"
+    "Each base has one partner, so each strand fixes the other"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The pairing rule means that one strand holds all the information needed to make the other. The strands are not identical. They are partners.",
    "outcome": 1
   },
@@ -2076,11 +2084,11 @@
    "t": "mcq",
    "p": "Why does a cell make a messenger RNA copy of a gene?",
    "opts": [
-    "RNA is stronger than DNA",
+    "DNA stays in the nucleus, and proteins are made outside it",
     "DNA cannot be read",
-    "DNA stays in the nucleus, and proteins are made outside it"
+    "RNA is stronger than DNA"
    ],
-   "a": 2,
+   "a": 0,
    "why": "The DNA stays in the nucleus. A messenger RNA copy carries one gene's information out to where proteins are made, and the DNA stays unchanged.",
    "outcome": 2
   },
@@ -2088,11 +2096,11 @@
    "t": "mcq",
    "p": "What does a ribosome do?",
    "opts": [
-    "Reads messenger RNA and joins amino acids into a protein",
     "Copies DNA",
+    "Reads messenger RNA and joins amino acids into a protein",
     "Stores the genes"
    ],
-   "a": 0,
+   "a": 1,
    "why": "A ribosome reads messenger RNA three bases at a time and joins the amino acids in order. DNA is copied by other machines, and genes are stored in DNA.",
    "outcome": 2
   },
@@ -2101,10 +2109,10 @@
    "p": "A teacher says DNA is a blueprint of your body. What is a fair reply?",
    "opts": [
     "Yes, DNA is exactly a blueprint",
-    "A blueprint shows the whole body, and DNA holds no such picture",
-    "DNA is a book that someone wrote"
+    "DNA is a book that someone wrote",
+    "A blueprint shows the whole body, and DNA holds no such picture"
    ],
-   "a": 1,
+   "a": 2,
    "why": "A blueprint has a small picture of the finished thing. DNA holds no picture of a nose. 'Recipe' is closer, though even that is not perfect.",
    "outcome": 3
   },
@@ -2112,23 +2120,23 @@
    "t": "mcq",
    "p": "Two cuttings of one plant grow, one in sun and one in shade. What will likely differ?",
    "opts": [
-    "Nothing, since the DNA is the same",
+    "Their size and colour, since surroundings change how genes are used",
     "Their DNA, which changes in the shade",
-    "Their size and colour, since surroundings change how genes are used"
+    "Nothing, since the DNA is the same"
    ],
-   "a": 2,
-   "why": "The DNA is almost the same, but the surroundings change which genes are used and how much. DNA alone does not decide everything.",
+   "a": 0,
+   "why": "The DNA is almost the same, but the surroundings change which genes are used and how much. DNA alone does not settle everything.",
    "outcome": 4
   },
   {
    "t": "mcq",
    "p": "A skin cell and a nerve cell in one body have the same DNA. Why do they act differently?",
    "opts": [
-    "They use different genes",
     "They have different DNA",
+    "They use different genes",
     "They are different ages"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Each kind of cell switches on a different set of genes from the same DNA. Gene regulation makes the difference.",
    "outcome": 4
   },
@@ -2137,10 +2145,10 @@
    "p": "Franklin's X-ray photograph was not a picture of a ladder. What did scientists do with it?",
    "opts": [
     "Read the order of bases straight off it",
-    "Worked out a helix from the pattern the X-rays made",
-    "Looked at the ladder through a microscope"
+    "Looked at the ladder through a microscope",
+    "Worked out a helix from the pattern the X-rays made"
    ],
-   "a": 1,
+   "a": 2,
    "why": "The photograph is a pattern of smudges. A helix scatters X-rays into such a pattern, and the spacing shows the width and the turn. A light microscope cannot see DNA.",
    "outcome": 5
   },
@@ -2161,10 +2169,10 @@
    "p": "A person claims one group of people has better genes than another. What does the DNA show?",
    "opts": [
     "DNA proves the claim",
-    "Groups differ in most of their DNA",
-    "People match at almost every base, and DNA gives no ranking"
+    "People match at almost every base, and DNA gives no ranking",
+    "Groups differ in most of their DNA"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Any two people match at almost every base. Most variation is found within every population. There is no gene for a race, a caste or a nation.",
    "outcome": 6
   },
@@ -2172,24 +2180,24 @@
    "t": "mcq",
    "p": "Scientists made RNA with a known order of bases and saw which protein came out. What did this show?",
    "opts": [
-    "Which codons stand for which amino acids",
+    "Where the nucleus is",
     "How fast RNA is copied",
-    "Where the nucleus is"
+    "Which codons stand for which amino acids"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Each known RNA gave a protein with particular amino acids. So each codon could be matched with its amino acid.",
    "outcome": 7
   },
   {
    "t": "mcq",
-   "p": "Two people each rebuild a ladder from one half. What would show the pairing rule is enough?",
+   "p": "A copy of a copy of a DNA strand picks up one wrong base. What happens in later copies?",
    "opts": [
-    "The new ladders look different from each other",
-    "The two new ladders match each other and the original",
-    "Only one ladder is finished"
+    "The wrong base is copied on, unless it is checked and fixed",
+    "The cell erases it at once",
+    "The wrong base turns into the right one"
    ],
-   "a": 1,
-   "why": "If the rule alone is enough, both new ladders must come out the same as each other and as the first ladder.",
+   "a": 0,
+   "why": "Each new strand is built along the old one, so a wrong base is copied like any other. Cells check and repair most mistakes, and a few get through. If you chose the second or third, remember that nothing in the pairing rule corrects a base.",
    "outcome": 1
   },
   {
@@ -2286,19 +2294,19 @@
      ],
      "items": [
       [
-       "the number of chromosomes in a rice plant",
+       "the number of legs on a spider",
        "Mostly DNA"
       ],
       [
-       "the language a child speaks",
+       "how to ride a bicycle",
        "Surroundings and learning"
       ],
       [
-       "a song that someone knows",
+       "the words someone uses to greet a friend",
        "Surroundings and learning"
       ],
       [
-       "adult height",
+       "the height of a papaya tree in good and in poor soil",
        "Both"
       ],
       [
@@ -2339,9 +2347,9 @@
     },
     {
      "t": "truefalse",
-     "p": "Photo 51 is a picture of a ladder.",
-     "a": false,
-     "why": "False. Photo 51 is a pattern of smudges made by X-rays bouncing off DNA. The pattern is in the form of an X, and a helix scatters X-rays into such a pattern.",
+     "p": "True or false: messenger RNA is a copy of one gene.",
+     "a": true,
+     "why": "True. A cell copies one gene into messenger RNA, and the DNA itself stays safe in the nucleus.",
      "outcome": 5
     },
     {
@@ -2355,14 +2363,14 @@
     },
     {
      "t": "mcq",
-     "p": "How much of their DNA do any two people share?",
+     "p": "Which pair uses nearly the same genetic code?",
      "opts": [
-      "Almost all of it",
-      "About half of it",
-      "Very little"
+      "Only people and chimpanzees",
+      "Only plants",
+      "A tiger and a mushroom"
      ],
-     "a": 0,
-     "why": "Any two people match at almost every base. DNA gives no ground for ranking groups of people.",
+     "a": 2,
+     "why": "Nearly all life on Earth reads codons in the same way, from bacteria to banyan trees to people. That points to shared ancestors.",
      "outcome": 6
     },
     {
@@ -2429,9 +2437,9 @@
     },
     {
      "t": "truefalse",
-     "p": "Every cell in your body has different DNA.",
-     "a": false,
-     "why": "False. Nearly every cell has the same DNA. Different cells use different genes, so they look and act differently.",
+     "p": "True or false: a mature human red blood cell has no nucleus, so it has no DNA.",
+     "a": true,
+     "why": "True. Red blood cells push out their nucleus as they mature, to make room for carrying oxygen.",
      "outcome": 4
     },
     {
@@ -2516,10 +2524,10 @@
     },
     {
      "t": "write",
-     "p": "Two cuttings of one plant grow in sun and in shade. Explain why they may look different.",
+     "p": "A caterpillar and the butterfly she becomes have the same DNA. How can they be so different?",
      "lines": 3,
-     "a": "Answers vary. The DNA is almost the same, but the light is different. Surroundings change which genes are used and how much, so the size, colour and roots can differ.",
-     "why": "A strong answer says the DNA is the same and the surroundings change the result.",
+     "a": "Answers vary. The same DNA is used in different ways at different times. Different genes are switched on in the caterpillar and in the butterfly.",
+     "why": "A strong answer says that the DNA stays the same and that gene regulation changes which genes are used.",
      "outcome": 4
     },
     {
@@ -2615,31 +2623,30 @@
     },
     {
      "t": "mcq",
-     "p": "A claim says people of one group have a gene for being clever. What is the best reply?",
+     "p": "Two neighbours differ more from each other than either differs from a stranger across the world. Is that possible?",
      "opts": [
-      "The claim is true",
-      "Most traits involve many genes and surroundings, and no gene ranks people",
-      "Genes alone decide how clever someone is"
+      "No, neighbours are always the most alike",
+      "Yes, most human variation is found within any one population",
+      "No, DNA differs most between regions"
      ],
      "a": 1,
-     "why": "Traits such as this involve thousands of genes with tiny effects, working with food, health, schooling and chance. DNA gives no ground for ranking people.",
+     "why": "Lewontin found that most of the small variation among people lies within any one population. So two neighbours can differ more than two people from far-off places.",
      "outcome": 6
     },
     {
      "t": "truefalse",
-     "p": "Viruses can make proteins on their own.",
+     "p": "True or false: all scientists agree on one definition of life.",
      "a": false,
-     "why": "False. Viruses have no ribosomes and cannot make proteins alone. They use the machinery of a living cell.",
+     "why": "False. Science has working definitions of life and no agreed final one. Viruses sit on the edge of every definition offered.",
      "outcome": 2
     },
     {
      "t": "fill",
-     "p": "The words 'letters' and 'code' for DNA are ____, comparisons borrowed from human writing.",
+     "p": "Bacteria pass the ability to survive an antibiotic to each other by swapping small loops of ____.",
      "a": [
-      "metaphors",
-      "metaphor"
+      "DNA"
      ],
-     "why": "A metaphor describes one thing by comparing it with another. They help us, and they break down in places.",
+     "why": "Bacteria exchange small loops of DNA through direct contact, so a helpful gene can spread fast. That is why antibiotics are taken only when a doctor prescribes them.",
      "outcome": 3
     },
     {
@@ -2691,7 +2698,7 @@
      "t": "mcq",
      "p": "Identical twins have the same DNA. What does this show about DNA?",
      "opts": [
-      "DNA alone does not decide every detail",
+      "DNA alone does not settle every detail",
       "They must be the same in every way",
       "DNA is not inherited"
      ],
@@ -2726,9 +2733,9 @@
     },
     {
      "t": "truefalse",
-     "p": "There is a gene for a race, a caste or a nation.",
+     "p": "True or false: DNA left alone in a test tube copies itself.",
      "a": false,
-     "why": "False. These are groupings made by people. DNA gives no ground for ranking people.",
+     "why": "False. Copying needs enzymes and the machinery of a living cell. DNA by itself does nothing.",
      "outcome": 6
     },
     {
@@ -2854,7 +2861,7 @@
     "A virus does nothing outside a cell."
    ],
    [
-    "Almost all life uses nearly the same genetic code.",
+    "Bacteria, tigers and people read their DNA with nearly the same code.",
     true,
     "From bacteria to banyan trees to humans, the same codons mean the same amino acids."
    ],

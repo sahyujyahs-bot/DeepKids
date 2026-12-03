@@ -1,13 +1,13 @@
 # Stars and galaxies: far suns, the stories people drew between them, and the island of stars we live in
 `sci.sky.stars-and-galaxies.L4`
 
-**Summary.** On a clear night two stars can look equally bright. One may be a small star nearby and the other a giant very far away, so how could anyone tell? In this lesson you measure how a torch's light thins out as it travels, and use that to see why a star's brightness alone cannot give its distance. Then you find out what stars are made of, how they are born and die, and why people across the world joined the same stars into different pictures. Last you step back to see our galaxy, the Milky Way, as one among a vast number of galaxies.
+**Summary.** On a clear night two stars can look equally bright, though one may be a small star nearby and the other a giant very far away. How could anyone tell? You measure how a torch's light thins out with distance, and see why brightness alone cannot give a star's distance. Then you learn what stars are made of, how they live and die, and why people drew different pictures between the same stars. Last you see our galaxy, the Milky Way, as one among a vast number.
 
 **Intro.** *Hold your thumb up at arm's length at night and cover one star with it. Your thumb has just hidden something that may be larger than the Sun. How can a thumb do that?* The Sun is so bright that you must never look at it. The stars are so faint that street lamps wash most of them out. Yet the Sun is a star, and many stars are suns greater than ours. The whole difference is distance. For most of history nobody knew how far the stars were, what they were made of or why they shine. People answered a different question instead: what do the stars look like? They joined stars into hunters, deer, sages, ladles and sisters. Today you will test with a torch why distance changes brightness so much, and then meet both the science and the stories.
 
 ## Learning outcomes
 0. I can explain that stars are suns, and that they look faint only because they are very far away.
-1. I can measure how the light of a torch spreads out with distance, and say why a star's brightness alone does not tell how far away the star is.
+1. I can measure how a torch's light spreads out with distance. I can say why a star's brightness alone does not give its distance.
 2. I can say what a light-year is and use it to describe distances to stars.
 3. I can tell from a star's colour whether the star is hotter or cooler than the Sun.
 4. I can describe how a star is born, shines and ends, and where the atoms in my body were made.
@@ -40,7 +40,7 @@
 - **Constellation**: A group of stars that people have joined into a picture as seen from the Earth. *e.g.* Orion is a constellation, and its stars are at very different distances from us.
 - **Nakshatra**: One of the 27 star groups or patches of the sky that old Indian astronomy used to mark the Moon's path through the year. *e.g.* Ardra and Rohini are nakshatras.
 - **Star cluster**: A group of stars that really are close together in space, born together. *e.g.* The Pleiades are a cluster of more than a thousand young stars.
-- **Astronomy**: The science that studies stars, planets and galaxies by observing, measuring and testing. *e.g.* Astronomers can predict an eclipse to the second, hundreds of years ahead.
+- **Astronomy**: The science that studies stars, planets and galaxies by observing, measuring and testing. *e.g.* Astronomers can predict an eclipse to within a minute or two, years ahead.
 - **Astrology**: A tradition which holds that the positions of the Sun, Moon and planets at a person's birth shape that person's nature and future. Scientists do not count it as a science. *e.g.* Many families keep astrology as part of their customs.
 - **Galaxy**: A huge group of stars, gas and dust held together by gravity. *e.g.* Our Sun is one star in the galaxy called the Milky Way.
 - **Milky Way**: The galaxy that the Sun belongs to. From the inside it looks like a pale band across a dark sky. *e.g.* In India the band is called Akash Ganga.
@@ -67,11 +67,11 @@
 ### A star is a sun far away · *defined*
 **Definition:** A star is a very large ball of very hot gas that makes its own light. The Sun is a star. It looks different from the others only because it is very much nearer.
 
-The Sun is a huge ball of glowing hot gas, wide enough for about 109 Earths to sit side by side across it. Every star you see at night is a ball of the same kind. Some are smaller than the Sun and many of the bright ones are far larger. They look like points because of distance. Light from the Sun reaches us in about 8 minutes. Light from the next nearest star, a faint one named Proxima Centauri, takes a little over 4 years. So that star is more than two lakh times farther than the Sun. Move the Sun that far away, and it would be one more point of light in the night.
+The Sun is a huge ball of glowing hot gas, wide enough for roughly 109 Earths to sit side by side across it. Every star you see at night is a ball of the same kind. Some are smaller than the Sun and many of the bright ones are far larger. They look like points because of distance. Light from the Sun reaches us in about 8 minutes. Light from the next nearest star, a faint one named Proxima Centauri, takes a little over 4 years. So that star is more than two lakh times farther than the Sun. Move the Sun that far away, and it would be one more point of light in the night.
 - e.g. Sirius, the brightest star of the night sky, is about twice as heavy as the Sun and about 25 times as bright in total.
 - e.g. A street lamp at the end of a long road looks like a dot, though close up it is larger than your head.
 - e.g. Planets such as Venus and Jupiter also look like bright points, but they only reflect the Sun's light.
-- **Anaxagoras, in Greece, about 450 BCE:** He said the Sun is a hot glowing mass and the stars are fiery bodies too far away for us to feel their heat. He was put on trial for it, because people held the Sun to be a god.
+- **Anaxagoras, in Greece, about 450 BCE:** He said the Sun is a hot glowing mass and the stars are fiery bodies too far away for us to feel their heat. He is said to have been put on trial for it, because many people held the Sun to be a god.
 - **Giordano Bruno, in Italy, in the 1580s:** He wrote that the stars are suns, each perhaps with worlds going round. He had no evidence, only reasoning. He was right about the suns, and since 1995 astronomers have found planets round thousands of them.
 - **Many peoples through history:** Stars have been seen as ancestors, sages, lamps or holes in a dome. These accounts answered what the stars mean to people. The question of what stars are made of had to wait for instruments.
 ### A light-year is a distance: how far light travels in one year · *defined*
@@ -102,14 +102,15 @@ Look carefully and the stars are not all white. Some are reddish, some yellowish
 ### What stars are made of: Meghnad Saha and Cecilia Payne read the starlight · *defined*
 **Definition:** A spectrum is light spread out into its colours. Dark lines in a star's spectrum show which kinds of atoms are in the star. Stars are made mostly of hydrogen and helium.
 
-In 1835 the French thinker Auguste Comte wrote that people would never know what stars are made of. Within thirty years he was shown wrong. Spread a star's light into a band of colours, and thin dark lines appear in it. Each kind of atom makes its own set of lines, like a signature. But the lines were hard to read, because they also change with temperature. In 1920 Meghnad Saha, a young physicist in Kolkata, worked out an equation that links the lines to temperature. In 1925 Cecilia Payne, a student from England working in the United States, used Saha's equation on many stars. She found that stars are made almost wholly of hydrogen and helium, the two lightest gases. A senior astronomer told her the result could not be right. Four years later he found the same thing himself.
+Spread a star's light into a band of colours, and thin dark lines appear in it. Each kind of atom makes its own set of lines, like a signature. But the lines were hard to read, because they also change with temperature. In 1920 Meghnad Saha, a young physicist in Kolkata, worked out an equation that links the lines to temperature. In 1925 Cecilia Payne, a student from England working in the United States, used Saha's equation on many stars. She found that stars are made almost wholly of hydrogen and helium, the two lightest gases. A senior astronomer told her the result could not be right. Four years later he found the same thing himself.
 - e.g. Helium was found in the Sun's light during a solar eclipse seen from Guntur, in today's Andhra Pradesh, in 1868. It was found on Earth only years later. Its name comes from the Greek word for the Sun.
 - e.g. Sodium street lamps glow orange-yellow at exactly the wavelengths where sunlight shows a pair of dark sodium lines.
+- **Auguste Comte, a French thinker, in 1835:** He held that what stars are made of was the standard example of something people could never know. Within thirty years the dark lines in starlight proved him wrong. His view is a reminder that new instruments can open questions that once seemed shut.
 - **Henry Norris Russell, a leading American astronomer in 1925:** He held, like nearly everyone, that stars were made of much the same mix as the Earth, mostly heavy elements. He advised Payne to call her hydrogen result doubtful, and she did. In 1929 he reached her conclusion by another route and gave her credit, though for years the finding was linked with his name.
 ### Stars shine by joining small atoms into bigger ones · *defined*
 **Definition:** Nuclear fusion is the joining of the centres of light atoms to make a heavier atom. Fusion in a star's core turns hydrogen into helium and gives out the energy that becomes starlight.
 
-What keeps a star hot? Not burning, as wood burns. A Sun made of coal would have gone cold long ago. The answer was worked out in the 1920s and 1930s. The centre of the Sun is at about 1.5 crore degrees Celsius and is squeezed very hard. There, the centres of hydrogen atoms are forced together and join to make helium. The joining is called fusion. The helium has slightly less mass than the hydrogen that went in. The missing mass has become energy. Each second, the Sun turns about 40 lakh tonnes of its mass into energy this way. It has so much hydrogen that it can do this for about 1,000 crore years in all. About half of that time has passed.
+What keeps a star hot? Not burning, as wood burns. A Sun of coal or wood would have burned out in a few thousand years. The answer was worked out in the 1920s and 1930s. The centre of the Sun is at about 1.5 crore degrees Celsius and is squeezed very hard. There, the centres of hydrogen atoms are forced together and join to make helium. The joining is called fusion. The helium has slightly less mass than the hydrogen that went in. The missing mass has become energy. Each second, the Sun turns about 40 lakh tonnes of its mass into energy this way. It has so much hydrogen that it can do this for about 1,000 crore years in all. About half of that time has passed.
 - e.g. Energy made in the Sun's core takes a very long time, many thousands of years, to work its way out to the surface. From there light reaches us in 8 minutes.
 - e.g. Scientists are trying to make fusion work in machines on Earth as a source of electricity. A large test machine is being built in France by many countries, including India.
 - **Lord Kelvin and Hermann von Helmholtz, in the 1800s:** They proposed that the Sun shines because it is slowly shrinking under its own gravity and heating up. That would last only some crores of years. Geologists and Charles Darwin objected that the Earth's rocks and life needed far longer, and they were right.
@@ -117,7 +118,7 @@ What keeps a star hot? Not burning, as wood burns. A Sun made of coal would have
 ### A star is a balance between gravity pulling in and hot gas pushing out · *defined*
 **Definition:** Gravity is the attraction between all things that have mass. In a star, gravity pulls all the gas towards the centre, and the pressure of the hot gas pushes outward. A steady star is one where the two balance.
 
-A star has no skin holding it in, and no floor holding it up. Gravity pulls every part of the star towards the centre. If nothing resisted, the star would fall in on itself. The gas inside is extremely hot, and hot gas pushes outward in every direction. That push is called pressure. In a steady star the two are equal at every depth. This balance looks after itself. If the star shrinks a little, the core is squeezed, fusion speeds up, the gas gets hotter and pushes the star back out. If the star swells, the core cools, fusion slows, and gravity pulls the star back in. The Sun has held this balance for about 460 crore years.
+A star has no skin holding it in, and no floor holding it up. Gravity pulls every part of the star towards the centre. If nothing resisted, the star would fall in on itself. The gas inside is extremely hot, and hot gas pushes outward in every direction. That push is called pressure. In a steady star the two are equal at every depth. This balance looks after itself. If the star shrinks a little, the core is squeezed, fusion speeds up, the gas gets hotter and pushes the star back out. If the star swells, the core cools, fusion slows, and gravity pulls the star back in. The Sun has held this balance for roughly 460 crore years.
 - e.g. A balloon keeps its size because the air inside pushes out as hard as the stretched rubber pushes in.
 - e.g. A heavier star has stronger gravity, so its core must be hotter to hold it up. It uses its hydrogen much faster and has a much shorter life.
 ### Stars are born in clouds of gas and dust · *defined*
@@ -125,17 +126,17 @@ A star has no skin holding it in, and no floor holding it up. Gravity pulls ever
 
 The space between stars is not quite empty. In places there are vast, cold clouds of gas and fine dust, called nebulae. One such cloud is a nebula. Where a part of a cloud is a little denser, its gravity draws in more gas. The clump grows and heats up as it is squeezed. After some lakhs of years its centre becomes hot enough for fusion to start, and a star begins to shine. Left-over gas and dust circling the new star can gather into planets. One cloud usually makes many stars, so stars are often born in groups. You can see a star nursery with your own eyes. Below the three stars of Orion's belt hangs a fuzzy patch, the Orion Nebula, about 1,300 light-years away.
 - e.g. The Pleiades, known in India as Krittika and in Tamil as Karthigai, are a group of young stars born together from one cloud.
-- e.g. The Sun and the planets formed about 460 crore years ago from one such cloud.
+- e.g. The Sun and the planets formed roughly 460 crore years ago from one such cloud.
 ### Stars end, and Chandrasekhar found the rule that decides how · *defined*
 **Definition:** When a star runs out of fuel, gravity wins. A star like the Sun ends as a white dwarf, a dead star about the size of the Earth. A much heavier star explodes as a supernova and leaves a neutron star or a black hole.
 
 When the hydrogen in a star's core runs out, the balance breaks. A star like the Sun swells into a red giant, puffs off its outer layers and leaves a small, dense core called a white dwarf. In 1930 Subrahmanyan Chandrasekhar, aged 19, was sailing from India to England to study. On the ship he worked out that a white dwarf heavier than about 1.4 Suns cannot hold itself up. Gravity must crush it further. In 1935 the famous astronomer Arthur Eddington dismissed the idea in public. Chandrasekhar was right. Stars that start out many times heavier than the Sun end in an explosion called a supernova. What remains is a neutron star, about as wide as a city, or a black hole, from which no light can leave. Chandrasekhar shared the Nobel Prize in 1983.
 - e.g. In 1054 CE astronomers in China recorded a 'guest star' bright enough to see by day for some weeks. The glowing cloud left by that supernova, the Crab Nebula, can still be seen through telescopes.
-- e.g. The Sun is expected to become a red giant in about 500 crore years.
-- **Arthur Eddington, in 1935:** He accepted that the sums led to collapse, but said there should be a law of nature to stop a star behaving in such an absurd way. Many astronomers followed him for years out of respect for his fame.
+- e.g. The Sun is expected to become a red giant in roughly 500 crore years.
+- **Arthur Eddington, in 1935:** He accepted that the sums led to collapse. But he said there should be a law of nature to stop a star behaving in such an absurd way. Some astronomers followed him for years out of respect for his fame.
 - **Subrahmanyan Chandrasekhar:** He did not fight on. He wrote a book setting out his work, moved to another subject, and was proved right when collapsed stars were found from the 1960s.
 ### The atoms in your body were made in stars · *defined*
-**Definition:** Hydrogen and most helium were formed when the universe began. Nearly all other kinds of atoms, including carbon, oxygen, calcium and iron, were made by fusion inside stars and in the explosions and collisions of dying stars.
+**Definition:** Hydrogen and most helium formed when the universe began. Nearly all other kinds of atoms were made by fusion inside stars and in the explosions and collisions of dying stars. These include carbon, oxygen, calcium and iron.
 
 The young universe had almost nothing but hydrogen and helium. So where did the carbon in a leaf, the oxygen in air and the iron in blood come from? They were made inside stars. In its later life, a star fuses helium into carbon and oxygen. Heavy stars go on to make heavier atoms, up to iron. Still heavier ones, such as gold, form in supernova explosions and when neutron stars collide. Dying stars throw these atoms out into space. They mix into the gas clouds from which new stars and planets form. In 1957 four scientists set this out in one long paper: Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle. So the calcium in your teeth was once inside a star that died before the Sun was born.
 - e.g. The hydrogen in a glass of water is about as old as the universe. The oxygen in it was made in a star.
@@ -145,33 +146,33 @@ The young universe had almost nothing but hydrogen and helium. So where did the 
 
 From the Earth, the stars look as if they are painted on the inside of one dome. People joined the bright ones into pictures. Such a picture is a constellation. But the dome is not real. Take Orion. Betelgeuse is roughly 500 to 700 light-years away. Rigel is roughly 860. The belt stars are farther still. They only seem to be together because they lie in nearly the same direction from us. Seen from another star, they would make no hunter at all. So a constellation is real as a pattern in our sky, and it is not a real group in space. In the 1920s astronomers from many countries agreed on 88 constellations to divide up the whole sky, like districts on a map.
 - e.g. Two street lamps, one near and one far, can line up to look side by side from your window.
-- e.g. Some groups are true families. The stars of the Pleiades really are close together in space, about 440 light-years from us, and were born together.
+- e.g. Some groups are true families. The stars of the Pleiades really are close together in space, roughly 440 light-years from us, and were born together.
 - **Astronomers of the International Astronomical Union, in the 1920s:** They fixed the list of 88 and drew exact borders. Most of the 88 names come from Greek, Roman and later European sky pictures. Many astronomers today point out that this choice left out the sky pictures of most of the world.
 - **Sky-watchers of India:** They divided the path of the Moon into 27 parts called nakshatras, each named for a star or small group. This system is at least as old as the Vedic texts and is still used in Indian calendars.
 ### The same stars carry different stories in different places · *defined*
 **Definition:** Different cultures have joined the same stars into different pictures and told different stories about them.
 
-Seven bright stars in the northern sky show this best. In India they are the Saptarishi, the seven sages. In China they are the Northern Ladle. In North America they are called the Big Dipper, and in Britain the Plough. The little cluster called the Pleiades is Krittika in Sanskrit and Karthigai in Tamil, where the stars are the women who nursed the child Murugan. In Japan it is Subaru. For the Māori of New Zealand it is Matariki, and its return to the dawn sky marks the new year. In Greek stories and in many stories of Aboriginal Australian peoples, the same cluster is a group of sisters. Orion is a hunter to the Greeks. In India the same stars are Mriga, the deer, and the bright star Sirius nearby is the hunter. No one of these is the correct picture.
+Seven bright stars in the northern sky show this best. In India they are the Saptarishi, the seven sages. In China they are the Northern Ladle. In North America they are called the Big Dipper, and in Britain the Plough. The little cluster called the Pleiades is Krittika in Sanskrit and Karthigai in Tamil, where the stars are the women who nursed the child Murugan. For the Māori of New Zealand it is Matariki, and its return to the dawn sky marks the new year. In Greek stories and in many stories of Aboriginal Australian peoples, the same cluster is a group of sisters. Orion is a hunter to the Greeks. In India the same stars are Mriga, the deer, and the bright star Sirius nearby is the hunter. No one of these is the correct picture.
 - e.g. The middle star of the Saptarishi's handle has a faint companion. In India the pair are Vasishtha and Arundhati, and in some South Indian weddings the couple are shown the pair in the sky.
 - e.g. The Pole Star is Dhruva in India, from the story of a child who was given a place that never moves.
 - e.g. Most people see six stars in the Pleiades, yet many cultures speak of seven and tell of one who was lost or is hiding.
 - **Aboriginal peoples of Australia, among them the Kamilaroi:** They see an emu in the sky made from the dark lanes of the Milky Way, not from stars at all. The emu's place in the sky through the year tells when emus are laying eggs. This is a picture made of darkness, which the 88 official constellations have no room for.
-- **Researchers in cultural astronomy, such as Ray Norris in Australia:** They study sky knowledge as careful observation handed down by word of mouth. Norris has suggested the 'lost seventh sister' story could be extremely old, because one of the stars has moved closer to another over a very long time. Other researchers say this cannot be shown.
+- **Researchers in cultural astronomy, such as Ray Norris in Australia:** They study sky knowledge as careful observation handed down by word of mouth. Norris has suggested that the 'lost seventh sister' story could be extremely old. His reason is that one of the stars has moved closer to another over a very long time. Other researchers say this cannot be shown.
 ### People used the stars as a calendar and a compass · *defined*
 **Definition:** The stars visible in the evening change steadily through the year and return on the same dates each year. People have used this to tell seasons and directions.
 
-Sky stories were also working tools. Because the Earth goes round the Sun, the stars you see after sunset change through the year, and the same stars come back at the same season every year. So a star group's first appearance at dawn or dusk works as a date. Farmers in many lands timed sowing by the Pleiades. In ancient Egypt, the first dawn rising of Sirius came just before the Nile's yearly flood. Stars also give direction. Sailors of the Pacific islands learnt by heart the points on the horizon where dozens of stars rise and set, and steered canoes across thousands of kilometres of open sea with no instruments. A story made the pattern easy to remember and to teach.
+Sky stories were also working tools. Because the Earth goes round the Sun, the stars you see after sunset change through the year. The same stars come back at the same season every year. So a star group's first appearance at dawn or dusk works as a date. Farmers in many lands timed sowing by the Pleiades. In ancient Egypt, the first dawn rising of Sirius came just before the Nile's yearly flood. Stars also give direction. Sailors of the Pacific islands learnt by heart the points on the horizon where dozens of stars rise and set. They steered canoes across thousands of kilometres of open sea with no instruments. A story made the pattern easy to remember and to teach.
 - e.g. In Tamil Nadu and Kerala the festival of Karthigai falls when the full Moon is near the Karthigai stars.
 - e.g. The names of the months in many Indian calendars come from the nakshatra near which the Moon is full in that month.
 ### Astronomy and astrology are two different things · *defined*
-**Definition:** Astronomy is the science that studies stars, planets and galaxies by observing, measuring and testing. Astrology is a tradition which holds that the positions of the Sun, Moon and planets at a person's birth shape that person's nature and future.
+**Definition:** Astronomy studies stars, planets and galaxies by observing, measuring and testing. Astrology is an old tradition that links the sky at a person's birth to that person's nature and future. Scientists do not count it as a science.
 
-The two words sound alike, and for a long time the same people practised both. Today they are separate. Astronomy asks what the things in the sky are and how they move. Its claims are tested. It can predict an eclipse to the second, hundreds of years ahead. Astrology makes claims about people's characters and lives from the sky at their birth. These claims have been tested many times. In one careful test in 1985, astrologers were asked to match people's birth charts to their personality profiles. They did no better than guessing. No force is known by which a far planet could shape a baby's nature. So scientists do not count astrology as a science. Many families value astrology as part of their culture and customs. That is a different matter from whether its predictions are correct.
+The two words sound alike, and for a long time the same people practised both. Today they are separate. Astronomy asks what the things in the sky are and how they move. Its claims are tested. It can predict an eclipse to within a minute or two, years ahead. Astrology makes claims about people's characters and lives from the sky at their birth. These claims have been tested many times. In one careful test in 1985, astrologers were asked to match people's birth charts to their personality profiles. They did no better than guessing. No force is known by which a far planet could shape a baby's nature. So scientists do not count astrology as a science. Many families value astrology as part of their culture and customs. That is a different matter from whether its predictions are correct.
 - e.g. A panchangam gives the times of sunrise, moonrise, festivals and eclipses. That part is astronomy, worked out by calculation.
-- e.g. The pull of gravity on a newborn from the person holding them is greater than the pull from the planet Mars, because Mars is so far away.
+- e.g. The pull of gravity on a newborn from the person holding them is greater than the pull from the planet Mars. Mars is so far away.
 - **Astronomers of old India, such as Aryabhata in 499 CE and Varahamihira in the 500s CE:** The study of the sky, called jyotisha, held both calculation and prediction about human affairs. Aryabhata's own book is about calculation: the size of the Earth, eclipses, the turning of the Earth. Varahamihira wrote on both.
 - **Practising astrologers:** Many say astrology is not meant to be tested like physics. They see it as a way of thinking about one's life and choices, drawn from long tradition.
-- **Scientists such as Jayant Narlikar of Pune:** He and colleagues ran a test in Maharashtra in which astrologers were asked to tell, from birth charts, which children were very bright and which had learning difficulties. The astrologers did no better than chance. He argued that astrology should not be taught as a science.
+- **Scientists such as Jayant Narlikar of Pune:** He and colleagues reported a test in Maharashtra in which astrologers were asked to match birth charts to details of people's lives. Reports say the astrologers did no better than chance. He argued that astrology should not be taught as a science.
 ### The Milky Way is our galaxy, seen from the inside · *defined*
 **Definition:** A galaxy is a huge group of stars, gas and dust held together by gravity. The Milky Way is the galaxy that the Sun belongs to. It holds at least 10,000 crore stars.
 
@@ -181,9 +182,9 @@ From a truly dark place you can see a pale, uneven band of light across the sky.
 - **William Herschel and Caroline Herschel, in England in the 1780s:** They counted stars in hundreds of directions to map the shape of the Milky Way. They drew it as a flat slab with the Sun near the middle. The flatness was right. The Sun's place was wrong, because dust hid the far stars from them.
 - **Harlow Shapley, in the United States, about 1918:** He mapped round clusters of stars and showed that they centre on a point far from us. The Sun, he said, is nowhere near the middle. This moved us out of the centre a second time, after Copernicus.
 ### A giant black hole sits at the centre of the Milky Way · *defined*
-**Definition:** A black hole is a place where a great deal of mass is squeezed into so small a space that its gravity lets nothing leave, not even light. The one at the centre of the Milky Way has about 40 lakh times the mass of the Sun.
+**Definition:** A black hole is a place where a great deal of mass is squeezed into a very small space. Its gravity lets nothing leave, not even light. The one at the centre of the Milky Way has about 40 lakh times the mass of the Sun.
 
-The centre of the Milky Way lies in the direction of the constellation Sagittarius. Dust hides it from ordinary telescopes. Infrared light gets through the dust. From the 1990s two teams, one led by Andrea Ghez in the United States and one by Reinhard Genzel in Germany, tracked single stars near the centre year after year. The stars were whipping round an empty-looking point at enormous speeds. One star goes round it in about 16 years. From the orbits they worked out the mass at that point: about 40 lakh Suns, in a space smaller than our solar system. Only a black hole fits. Ghez and Genzel shared the Nobel Prize in 2020. In 2022 a worldwide network of radio telescopes made a picture of the glowing gas around its dark middle.
+The centre of the Milky Way lies in the direction of the constellation Sagittarius. Dust hides it from ordinary telescopes. Infrared light gets through the dust. From the 1990s two teams tracked single stars near the centre year after year. One team was led by Andrea Ghez in the United States and the other by Reinhard Genzel in Germany. The stars were whipping round an empty-looking point at enormous speeds. One star goes round it in about 16 years. From the orbits they worked out the mass at that point: about 40 lakh Suns, in a space smaller than our solar system. Only a black hole fits. Ghez and Genzel shared the Nobel Prize in 2020. In 2022 a worldwide network of radio telescopes made a picture of the glowing gas around its dark middle.
 - e.g. We are in no danger from it. The Sun is about 26,000 light-years away and simply goes round the galaxy's centre.
 - e.g. Most large galaxies seem to have a giant black hole at the centre.
 ### The Milky Way is one galaxy among a vast number: Henrietta Leavitt's ruler · *defined*
@@ -191,7 +192,7 @@ The centre of the Milky Way lies in the direction of the constellation Sagittari
 
 A century ago astronomers argued over whether the Milky Way was the whole universe. Telescopes showed faint spiral smudges. Were they small clouds inside our galaxy, or far galaxies of their own? To decide, someone had to measure their distance. The key came from Henrietta Leavitt, who worked at Harvard Observatory examining photographs of stars. About 1912 she found a rule for one kind of star that brightens and dims in a steady beat. The slower the beat, the more light the star truly gives out. So timing the beat tells the true brightness, and comparing that with how bright the star looks gives the distance. In 1923 Edwin Hubble found such a star in the Andromeda smudge. It was far outside the Milky Way. Andromeda is a galaxy.
 - e.g. From a dark place in autumn or winter, Andromeda can be seen without a telescope as a small faint smudge. It is the farthest thing most people can see with their own eyes.
-- e.g. Henrietta Leavitt was deaf, was paid very little and was not allowed to choose her own research. She died in 1921 before her rule was used to measure the universe.
+- e.g. Henrietta Leavitt was deaf, was paid very little and had little say over what she studied. She died in 1921 before her rule was used to measure the universe.
 - **Harlow Shapley, in a public debate in Washington in 1920:** He argued that the spiral smudges are gas clouds within one enormous Milky Way. He had measured our galaxy as far larger than others believed, which seemed to leave no room for anything outside.
 - **Heber Curtis, in the same debate:** He argued that the spirals are separate 'island universes' like our own. His evidence included new stars flaring in them that looked far fainter than those in the Milky Way. On the main question he was right.
 ### The galaxies are moving apart, because space itself is stretching · *defined*
@@ -201,7 +202,7 @@ When a thing giving off light moves away, its light waves are stretched and shif
 - e.g. A raisin cake rising in an oven carries every raisin away from every other, though no raisin moves through the dough.
 - e.g. The number of galaxies we could in principle see is at least 10,000 crore. One estimate in 2016 said twenty times that, and later measurements suggest fewer.
 - **Albert Einstein, before 1929:** His own equations said the universe should be expanding or shrinking. He disliked that and added an extra term to hold it still. He later gave the term up.
-- **Fred Hoyle, Hermann Bondi and Thomas Gold, from 1948, with Jayant Narlikar joining Hoyle later:** They proposed a 'steady state' universe that expands but has no beginning, with new matter slowly appearing. It was a serious rival until the faint glow left from the hot early universe was found in 1964. Most astronomers then gave it up.
+- **The steady state school: Hoyle, Bondi and Gold from 1948, with Narlikar joining Hoyle later:** They proposed a 'steady state' universe that expands but has no beginning, with new matter slowly appearing. It was a serious rival until the faint glow left from the hot early universe was found in 1964. Most astronomers then gave it up.
 ### Galaxies spin too fast for the matter we can see: the puzzle of dark matter · *debated*
 **Definition:** Dark matter is the name for unseen matter that astronomers propose to explain why galaxies hold together. It has not been detected directly.
 
@@ -210,7 +211,7 @@ In the 1970s the American astronomer Vera Rubin, working with Kent Ford, measure
 - e.g. Light from far galaxies is bent by gravity as it passes clusters of galaxies. The bending is stronger than the visible matter can cause.
 - **Most astronomers and physicists:** Unseen matter explains galaxy spin, the bending of light and the pattern in the oldest light of the universe, all with one idea. They expect it to be a new kind of particle.
 - **Mordehai Milgrom of Israel, since 1983, and a smaller group:** There may be no unseen matter. The law of gravity itself may be different where gravity is very weak. This fits single galaxies well and clusters poorly.
-- **Vera Rubin herself, in later interviews:** She said she would be pleased if the answer turned out to be a change in the laws of gravity, and that astronomers should stay open until something is actually found.
+- **Vera Rubin herself, in later interviews:** In later interviews she is reported to have said she would be pleased if the answer were a change in the laws of gravity. She said astronomers should stay open until something is actually found.
 ### We are losing the night sky to light, and India has set aside a place to keep it · *defined*
 **Definition:** Light pollution is the brightening of the night sky by lamps on the ground. It hides faint stars.
 
@@ -223,10 +224,10 @@ From a dark place with no Moon, a person can see about 2,500 stars at one time, 
 - The most common kind of star cannot be seen with the eye at all. *How we know:* About three-quarters of the stars near the Sun are small, cool, dim stars called red dwarfs. The nearest star, Proxima Centauri, is one. Not a single red dwarf is bright enough to see without a telescope, so the stars we see by eye are an unusual, extra-bright few.
 - Planets go round other stars. *How we know:* In 1995 Michel Mayor and Didier Queloz in Switzerland detected a planet round a Sun-like star by the tiny wobble the planet gives the star. More than 5,000 such planets have been found since. In 2019 a star and its planet were given the Indian names Bibha and Santamasa, chosen through a public vote in India. Bibha honours the physicist Bibha Chowdhuri.
 - Stars twinkle because of the Earth's air, not because of anything the stars do. *How we know:* Moving layers of hot and cool air bend starlight slightly this way and that. Astronauts above the air see stars shine steadily. Planets twinkle less, because they show a tiny disc and not a point.
-- Collisions of dead stars send ripples through space that have been detected on Earth. *How we know:* In 2017 detectors in the United States and Italy caught ripples in space from two neutron stars colliding in a far galaxy. Within hours, telescopes found the glow from the same event and saw signs of freshly made heavy atoms.
+- Collisions of dead stars send ripples through space that have been detected on Earth. *How we know:* In 2017 detectors in the United States and Italy caught ripples in space. They came from two neutron stars colliding in a far galaxy. Within hours, telescopes found the glow of the same event. They saw signs of freshly made heavy atoms.
 
 ## How we found out
-**Galileo Galilei, Friedrich Bessel, Meghnad Saha, Cecilia Payne, Henrietta Leavitt, Edwin Hubble, 1610 CE to 1925.** For most of history people took the stars to be small lights fixed on a dome not far beyond the planets. It fitted what they saw: the stars keep their patterns and turn together each night. A few thinkers guessed that stars are far suns, but nobody could test it. In 1610 CE Galileo's telescope showed the Milky Way to be countless stars. In 1838 Friedrich Bessel in Germany measured the first distance to a star, by the tiny shift in its position as the Earth moved round the Sun. The distance was enormous, so the star had to be as bright as the Sun. From the 1860s, the dark lines in starlight showed that stars hold the same kinds of atoms as the Earth. In 1920 Meghnad Saha gave the equation to read those lines, and in 1925 Cecilia Payne showed stars are mostly hydrogen and helium. About 1912 Henrietta Leavitt found a way to measure far greater distances, and in 1923 Edwin Hubble used it to show that the Milky Way is one galaxy among many.  
+**Galileo Galilei, Friedrich Bessel, Meghnad Saha, Cecilia Payne, Henrietta Leavitt, Edwin Hubble, 1610 CE to 1925.** For most of history people took the stars to be small lights fixed on a dome not far beyond the planets. It fitted what they saw: the stars keep their patterns and turn together each night. A few thinkers guessed that stars are far suns, but nobody could test it. In 1610 CE Galileo's telescope showed the Milky Way to be countless stars. In 1838 Friedrich Bessel in Germany measured the first distance to a star. He used the tiny shift in its position as the Earth moved round the Sun. The distance was enormous, so the star had to be as bright as the Sun. From the 1860s, the dark lines in starlight showed that stars hold the same kinds of atoms as the Earth. In 1920 Meghnad Saha gave the equation to read those lines, and in 1925 Cecilia Payne showed stars are mostly hydrogen and helium. About 1912 Henrietta Leavitt found a way to measure far greater distances. In 1923 Edwin Hubble used it to show that the Milky Way is one galaxy among many.  
 *What people believed before:* People held that the stars are small lights on a nearby dome, all at one distance. It fitted what they saw, because the stars show no size and keep their patterns. The first measured distance to a star, in 1838, showed that stars are suns at huge and different distances.
 
 ## Challenging perspectives
@@ -235,33 +236,33 @@ From a dark place with no Moon, a person can see about 2,500 stars at one time, 
   Against: No particle of it has been detected in forty years of searching. A changed law of gravity explains galaxy spin without it.
 - **The universe had no beginning and has always looked much the same.** (Fred Hoyle, Hermann Bondi and Thomas Gold from 1948, and later Jayant Narlikar; *rejected*)  
   For: It avoided a moment of beginning, which some scientists found hard to accept as science. It made clear predictions that could be tested.  
-  Against: The faint glow of microwaves from every direction, found in 1964, is what a hot early universe would leave and has no natural place in a steady state. Far galaxies also look younger than near ones.
+  Against: The faint glow of microwaves from every direction, found in 1964, is what a hot early universe would leave. It has no natural place in a steady state. Far galaxies also look younger than near ones.
 - **Two ways of measuring how fast the universe is expanding give different answers, so something is missing from our picture.** (Teams led by Adam Riess and by Wendy Freedman, who measure using stars, and the team of the Planck satellite, who measure using the oldest light; *debated*)  
   For: The gap between the two answers has stayed even as both measurements became more exact. It may point to something new in physics.  
   Against: Some astronomers think a small hidden error in the star measurements could still explain it. Freedman's own recent results fall in between.
-- **The story of the 'lost' seventh sister of the Pleiades goes back to the first humans who left Africa.** (Ray Norris and Barnaby Norris, in a paper of 2020; *minority*)  
-  For: Very similar stories of seven sisters, one missing, are told in Europe, Asia, Africa, the Americas and Australia. Two of the stars were farther apart in the sky about a lakh years ago and would have looked like two.  
+- **The story of the 'lost' seventh sister of the Pleiades goes back to the first humans who left Africa.** (Ray Norris and Barnaby Norris, in a paper of the early 2020s; *minority*)  
+  For: Very similar stories of seven sisters, with one missing, are told in Europe, Asia, Africa, the Americas and Australia. About a lakh years ago two of the stars were farther apart in the sky. They would have looked like two.  
   Against: Similar stories can arise separately, because the cluster does look like six with a hint of more. There is no way to date a spoken story that far back.
 
 ## Roots
 You have learnt that stars are far suns, that the patterns between them are drawn by people, and that your atoms came from stars. Now we ask what that tells us about ourselves and the world.
 
 **Deep truth.** In The Spreading Torch, a weak light held near and a strong light held far could look the same. So one look cannot tell you how far away a star is. The stars of Orion lie at very different distances, and their light left in different centuries. That light arrives together in one place: your eye, tonight. So the hunter or the deer is a meeting of old lights and one looker.  
-*Habit it breaks:* We speak of 'the night sky' as a thing out there, one ceiling at one moment, with pictures on it. That makes the looker seem to be outside the picture. The torch test and the distances show that the picture forms only where the light and a looker meet.  
+*Habit it breaks:* We speak of 'the night sky' as a thing out there, one ceiling at one moment, with pictures on it. That makes the looker seem to be outside the picture. The torch test and the distances show that a pattern like Orion exists only for a looker at this place in the sky.  
 *Evidence:* In the test, the lit circle grew about twice as wide at twice the distance, so brightness fell to about a quarter. A near dim light and a far bright light could be matched, which is why Orion's stars look like neighbours when they are not.
 
 - *who am i:* The calcium in your teeth and the iron in your blood were made inside stars that died before the Sun formed. When you look at a star, atoms that were made in stars are catching light from a star. You are not a visitor looking at the universe from outside. You are a part of it that looks.
 - *what is life:* Life on Earth runs on the light of one star, and is built from the ashes of older ones. A neem tree, a sea turtle and a child are all made of star atoms arranged in different ways. Turtles and night-flying birds steer by the stars too, so the sky is shared by many kinds of lookers.
-- *what is this world:* The world is far larger and older than it looks from a terrace: at least 10,000 crore stars in our galaxy, and at least that many galaxies. Yet the same few kinds of atoms and the same rules of gravity and light are found in all of it. Most of its matter is still unknown to us.
+- *what is this world:* The world is far larger and older than it looks from a terrace. Our galaxy holds at least 10,000 crore stars, and there are at least that many galaxies. Yet the same few kinds of atoms and the same rules of gravity and light are found in all of it. Most of its matter is still unknown to us.
 
-Three things in this lesson point the same way. The atoms in you were made in stars. The light you see left those stars long ago and ends its journey in you. The pictures in the sky exist only where that light meets a looker. So you cannot be cleanly separated from the sky you are looking at. Consciousness is the ground in which the stars, the light and the one who looks all arise, and in a looker the universe sees itself. Many scientists accept the first three facts and not this last step, and their view is given below.
+Three things in this lesson point the same way. The atoms in you were made in stars. The light you see left those stars long ago and ends its journey in you. The pictures in the sky exist only where that light meets a looker. So you cannot be cleanly separated from the sky you are looking at. One view holds that consciousness is the ground in which the stars, the light and the one who looks all arise. On that view the universe sees itself in a looker. Many scientists accept the first three facts and not this last step, and their view is given below.
 
-- **The Nasadiya hymn, the hymn of creation in the tenth book of the Rig Veda:** The poet asks where this creation came from, and who can truly say. The gods came later, so who knows? Perhaps the one who watches over it from the highest heaven knows, the poet says, or perhaps even that one does not. (It is one of the oldest texts anywhere to end on an honest 'nobody knows' about the beginning of the universe. Astronomers today can trace the universe back about 1,380 crore years, and they too say plainly that what came before, if anything, is unknown.)
-- **A poem by Kaniyan Pungundranar in the Purananuru, an anthology of old Tamil poems from about two thousand years ago:** The poet says that every town is our home town and every person is our kin. He goes on to say that life is carried along like a raft on a great river, and so he neither looks up in awe at the great nor looks down on the small. (The poet is speaking about people and how to live. The science of this lesson gives a physical echo: every person, and every other being on Earth, is built of atoms from the same dead stars.)
+- **The Nasadiya hymn, the hymn of creation in the tenth book of the Rig Veda:** The poet asks where this creation came from, and who can truly say. The gods came later, so who knows? Perhaps the one who watches over it from the highest heaven knows, the poet says, or perhaps even that one does not. (It is among the oldest texts to end on an honest 'nobody knows' about how the universe began. Astronomers can trace the universe back about 1,380 crore years. They too say plainly that nobody knows what came before, if anything did.)
+- **A poem by Kaniyan Pungundranar in the Purananuru, an anthology of old Tamil poems from about two thousand years ago:** The poet says that every town is our home town and every person is our kin. He goes on to say that life is carried along like a raft on a great river. So he neither looks up in awe at the great nor looks down on the small. (The poet is speaking about people and how to live. The science of this lesson gives a physical echo: every person, and every other being on Earth, is built of atoms from the same dead stars.)
 - **Carl Sagan, an American astronomer, in his book and television series 'Cosmos', 1980:** He wrote that we are made of star-stuff, and that we are a way for the universe to know itself. (The first half is the finding of Margaret Burbidge and her colleagues in 1957, put in plain words. The second half is Sagan's own reflection, not a result of science.)
 - Science (settled): Nearly all atoms heavier than helium, including those in living bodies, were made in stars. Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle set this out in 1957.
 - Science (open): Most of the matter that holds galaxies together is of an unknown kind.
-- Other view, The physicist Steven Weinberg, in his book 'The First Three Minutes', 1977: He wrote that the more we understand the universe, the more it seems to have no point. On this view the universe is vast and indifferent, people are a small accident on one planet, and whatever meaning there is must be made by us. The fact that our atoms came from stars is chemistry and nothing more.
+- Other view, The physicist Steven Weinberg, in his book 'The First Three Minutes', 1977: He wrote that the more we understand the universe, the more it seems to have no point. On this view the universe is vast and indifferent. People are a small accident on one planet, and whatever meaning there is must be made by us. The fact that our atoms came from stars is chemistry and nothing more.
 - Practice, Receive old light (4 min): On a clear evening, go with your child to a terrace, balcony or window where at least one star can be seen. Switch off nearby lights. Say: 'Pick one star and keep your eyes on it. Breathe slowly.' Wait five breaths. 'That light left the star long ago, before you were born. It crossed all that space and is ending its journey now, in your eye.' Wait five breaths. 'The atoms in your eye were made in a star too.' Stay quiet for a minute. Then ask: 'What did that feel like?' If the sky is cloudy, do the same with eyes closed, picturing one star.
 - Ask: If the light from a star is hundreds of years old, in what sense are you and the star together tonight?
 - Ask: People everywhere joined the stars into pictures. Why do you think humans do that?
@@ -305,7 +306,7 @@ Stanzin swung the telescope round and stepped back. Tashi bent to it and said a 
 
 'So everyone was wrong,' said Tashi. 'Not six, not seven. A thousand.'
 
-Meenakshi took her turn at the eyepiece and was silent a long time. 'I do not think I was wrong,' she said at last. 'I said six women who belong together. And they do belong together. Your telescope says so too. Sisters from one mother cloud.'
+Meenakshi took her turn at the eyepiece and was silent a long time. 'I was not wrong,' she said at last. 'I said six women who belong together. And they do belong together. Your telescope says so too. Sisters from one mother cloud.'
 
 'And the hiding one?' asked Tashi.
 
@@ -379,11 +380,11 @@ Above them the six, or seven, or thousand, went on shining with light that had l
   *Child mode:* Guess the width and the brightness at each distance.
   - Ask: If the patch is twice as wide, how much more wall does the light cover? (good: Any guess is fine. Test it later.; It might be four times as much, since the patch is wider and taller.)
 - **e1s3 (12 min)**  
-  *Parent does:* Put the torch at 50 centimetres from the wall. Switch it on. Mark the edge of the bright patch on the paper with small pencil dots. Measure the width across the middle. Do this three times. Then do the same at 100 and at 150 centimetres.  
+  *Parent does:* Put the torch at 50 centimetres from the wall. Switch it on. Stick masking tape on the wall at the left and right edges of the patch, where it fades. Measure between them across the middle. Do this three times. Then do the same at 100 and at 150 centimetres.  
   *Parent says:* Mark the edge where the bright patch fades. Do it the same way each time.  
   *Child mode:* Mark the patch edge. Measure the width. Do it three times at each distance.
   - Ask: What happens to the width as the torch moves back? (good: It gets wider, roughly twice as wide at 100 and three times as wide at 150.; The numbers will not be exact. A roughly doubling and tripling pattern is the result to look for.)
-  - Note: The widths should come out roughly doubling and tripling, not exactly. If the patch is too big at 150 centimetres, use a bigger wall or write the width as bigger than the paper. Keep the torch the same height.
+  - Note: The widths should come out roughly doubling and tripling, not exactly. A phone torch makes a wide patch, about as wide as its distance from the wall. If the patch is too big for your wall at 150 centimetres, use 30, 60 and 90 centimetres for every test instead. Keep the torch at the same height.
 - **e1s4 (5 min)**  
   *Parent does:* Hold a sheet of white paper in the middle of the patch at each distance. Look at how bright the paper looks. Write bright, medium or dim. Then work out the area. A patch twice as wide has four times the area, so each part gets a quarter of the light.  
   *Parent says:* Twice as wide means four times the wall. The same light is spread over four times the wall.  
@@ -486,7 +487,7 @@ Above them the six, or seven, or thousand, went on shining with light that had l
   *Parent does:* Put a grain of rava on a dark sheet of paper. Measure 11 centimetres from it along a ruler. The grain is the Sun. The Earth is a speck at that spot, too small to see.  
   *Parent says:* Shrink the Sun to a grain of rava. Then the Earth is a speck about a hand's width away.  
   *Child mode:* Put the grain on paper. Measure 11 centimetres. The Earth is a tiny speck there.
-  - Ask: Can you see the Earth on this scale? (good: No. It is far too small.; The Earth is hundreds of times smaller than the Sun.)
+  - Ask: Can you see the Earth on this scale? (good: No. It is far too small.; The Earth is roughly 109 times narrower than the Sun, so on this scale it is about a hundredth of a millimetre wide.)
   - Note: If your rava grains are larger or smaller than one millimetre, the Earth's distance changes in proportion. The scale is about right for a grain about a millimetre across.
 - **a3s2 (8 min)**  
   *Parent does:* The next star is about 4 light-years away, which on this scale is about 30 kilometres. Find a place in your town that is about 30 kilometres away on a map. Write its name.  
@@ -508,7 +509,7 @@ Above them the six, or seven, or thousand, went on shining with light that had l
   *Child mode:* Draw the strip. Write how long light takes from each.
   - Ask: Why is the Moon's light so young and Betelgeuse's light so old? (good: The Moon is very near.; Betelgeuse is hundreds of light-years away.)
 - **a4s2 (8 min)**  
-  *Parent does:* For each mark, write what you were doing, or what was happening in the world, when the light left. For Sirius, think of when you were a baby. For Betelgeuse, think of the time of your family's older stories.  
+  *Parent does:* For each mark, write what you were doing, or what was happening in the world, when the light left. For Sirius, think of when you were a baby. For Betelgeuse, think of a time hundreds of years ago, long before anyone alive today was born.  
   *Parent says:* The light of Sirius that you see tonight left about 8.6 years ago. How old were you then?  
   *Child mode:* For each mark write what was happening when the light left.
   - Ask: How old were you when the light you see from Sirius tonight left it? (good: If you are 9, you were a baby of about 5 months.; Subtract 8.6 years from your age.)
@@ -608,25 +609,25 @@ Above them the six, or seven, or thousand, went on shining with light that had l
    **Answer:** 9 times. *Why:* Three times as wide and three times as tall makes 3 × 3 = 9 times the area. So each part gets about a ninth of the light.
 10. (truefalse) Every star in the constellation Orion is the same distance from us.  
    **Answer:** False. *Why:* False. The stars of Orion lie at very different distances and only seem to be together because they lie in nearly the same direction.
-11. (fill) The Sun is held steady by gravity pulling in and the push of hot gas pushing ____.  
-   **Answer:** ['out', 'outward', 'outwards']. *Why:* The two balance. If the Sun shrinks, fusion speeds up and pushes it out again.
-12. (mcq) A friend says the Plough is the one true picture of the seven stars. What is a good reply?  
-   Options: Every people drew their own picture. None is the true one / Your friend is right / Only the picture from India is right  
-   **Answer:** Every people drew their own picture. None is the true one. *Why:* The same stars are a ladle, a plough, a dipper and seven sages in different places. The pictures are chosen by people.
+11. (fill) In the Sun's core, fusion joins hydrogen to make ____.  
+   **Answer:** ['helium']. *Why:* Fusion joins the centres of hydrogen atoms into helium, and gives out the energy that becomes sunlight.
+12. (mcq) Stars twinkle but planets mostly shine steadily. What makes the twinkling?  
+   Options: Moving layers of air bend the starlight / The stars switch on and off / The stars spin quickly  
+   **Answer:** Moving layers of air bend the starlight. *Why:* Starlight crosses moving layers of hot and cool air, which bend it this way and that. Astronauts above the air see stars shine steadily. Stars do not switch on and off.
 13. (perspective) Is astrology a science?  
    **Answer:** Answers vary. A custom can be valued for its place in a culture. A scientific claim must pass tests. The two questions are different.. *Why:* Scientists do not count astrology as a science. Many families still keep it as part of their culture.
-14. (count) A star is 12 light-years away. How many years ago did the light we see tonight leave it?  
-   **Answer:** 12. *Why:* Light takes one year to travel one light-year, so light from 12 light-years away left 12 years ago.
+14. (count) A star 40 light-years away blows up today. In how many years will we see it?  
+   **Answer:** 40. *Why:* The light of the explosion travels at the speed of light, so it needs 40 years to cover 40 light-years. Until then the star looks the same as before.
 15. (label) Draw two equal lamps, one near and one far. Label the one that looks brighter, and say why.  
    **Answer:** Two lamps with the same real light. The near lamp is drawn bright and the far lamp dim. A label says 'looks brighter because it is nearer'.. *Why:* Two equal lamps look different because brightness falls with distance. Stars are lamps at different distances.
 ### Light, colour and the life of stars (stretch) (stretch, 15 questions)
-1. (mcq) A torch at 2 steps gives a patch of brightness B. What is the brightness at 4 steps?  
-   Options: B ÷ 2 / B ÷ 4 / B ÷ 16  
-   **Answer:** B ÷ 4. *Why:* Going from 2 steps to 4 steps doubles the distance. Twice the distance means one quarter of the brightness, so B ÷ 4.
+1. (mcq) A lamp looks 90 units bright at 1 step. How bright does it look at 3 steps?  
+   Options: 30 units / 10 units / 45 units  
+   **Answer:** 10 units. *Why:* At 3 times the distance the light covers 3 × 3 = 9 times the area. So each part gets a ninth, and 90 ÷ 9 = 10 units. If you chose 30, you divided by the distance and not by the distance times itself.
 2. (fill) At 3 times the distance, the light covers ____ times the area.  
    **Answer:** ['9', 'nine']. *Why:* 3 × 3 = 9. The area grows as the distance times itself.
-3. (truefalse) A star that looks red must be cooler than a star that looks blue-white.  
-   **Answer:** True. *Why:* True. Colour shows the surface temperature, with red the coolest and blue-white the hottest.
+3. (truefalse) True or false: a red star must be smaller than a blue-white star.  
+   **Answer:** False. *Why:* False. Colour shows temperature and not size. A red giant is cooler than the Sun and yet far larger.
 4. (mcq) Why does a heavier star live a shorter life?  
    Options: Its core must be hotter, so it uses hydrogen much faster / It has less hydrogen / Gravity is weaker in a heavy star  
    **Answer:** Its core must be hotter, so it uses hydrogen much faster. *Why:* A heavier star has stronger gravity, so its core must be hotter to hold it up. It burns through its hydrogen far faster than a light star.
@@ -635,7 +636,7 @@ Above them the six, or seven, or thousand, went on shining with light that had l
 6. (order) Put these stars in order from the coolest surface to the hottest by their colour.  
    **Answer:** ['Red', 'Orange', 'Yellow-white', 'Blue-white']. *Why:* Stars follow the same rule as iron in a fire. The coolest is red and the hottest is blue-white.
 7. (sort) Sort each kind of atom by where most of it was made.  
-   **Answer:** hydrogen → Mostly made when the universe began; most of the helium → Mostly made when the universe began; the carbon in a leaf → Made inside stars; the iron in blood → Made inside stars; the calcium in teeth → Made inside stars. *Why:* Hydrogen and most helium came from the beginning of the universe. Heavier atoms were made inside stars and in their explosions.
+   **Answer:** hydrogen → Mostly made when the universe began; most of the helium → Mostly made when the universe began; the carbon in a leaf → Made inside stars; the iron in blood → Made inside stars; the oxygen in the air → Made inside stars. *Why:* Hydrogen and most helium came from the beginning of the universe. Heavier atoms were made inside stars and in their explosions.
 8. (write) Why did many cultures use the stars as a calendar? Give one example of how a calendar could use them.  
    **Answer:** Answers vary. The stars seen after sunset change through the year and return at the same season. So a star group first seen at dawn or dusk could tell farmers when to sow.. *Why:* A strong answer links the stars to the turning of the year and gives one use.
 9. (draw) Draw the Milky Way as a flat disc seen side-on. Mark the Sun and show why we see a band.  
@@ -671,16 +672,16 @@ Above them the six, or seven, or thousand, went on shining with light that had l
    **Answer:** ['The Moon', 'The Sun', 'The nearest other star', 'The Andromeda galaxy']. *Why:* The Moon's light takes a little over a second and the Sun's about 8 minutes. The nearest other star's takes about 4 years. Andromeda's takes about 25 lakh years.
 7. (match) Match each person to their work on the stars.  
    **Answer:** Cecilia Payne → found that stars are mostly hydrogen and helium; Meghnad Saha → worked out how dark lines in starlight depend on temperature; Henrietta Leavitt → found a rule for measuring the distance to far stars; Subrahmanyan Chandrasekhar → worked out the limit on the mass of a white dwarf. *Why:* Each person added a step to learning what stars are. Some of them were given little credit at first.
-8. (mcq) Why might two groups tell different stories about the same stars?  
-   Options: Only one group looked / The stars changed / People make stories to remember patterns, and each place makes its own  
-   **Answer:** People make stories to remember patterns, and each place makes its own. *Why:* The pictures and stories are made by people to remember the sky. Different places have different lives and different stories.
+8. (mcq) A star pulses with a slow beat. By Leavitt's rule, how much light does it give out?  
+   Options: Less light than a fast-beating one / The same light as a fast-beating one / More light than a fast-beating one  
+   **Answer:** More light than a fast-beating one. *Why:* Leavitt found that the slower the beat, the more light the star truly gives out. Timing the beat tells the true brightness, and comparing that with how bright the star looks gives the distance.
 9. (perspective) Is the story of a lost seventh sister of the Pleiades very old?  
    **Answer:** Answers vary. Spoken stories leave no dates. Similar stories can arise separately. A test would need records or a way of dating a story.. *Why:* No view is marked right. This idea is a minority view, and it is hard to test a claim about the deep past.
 10. (draw) Draw the balance in a star. Draw an arrow for gravity and an arrow for the push of hot gas.  
    **Answer:** A circle for a star with arrows pointing inwards for gravity and arrows pointing outwards for the push of hot gas, equal in length.. *Why:* In a steady star the pull in and the push out balance at every depth.
 11. (truefalse) Every galaxy is moving towards us.  
    **Answer:** False. *Why:* False. Nearly all galaxies are moving away from us, and the farther one is, the faster it moves away.
-12. (count) The Sun is about 460 crore years old and can shine about 1,000 crore in all. How many crore years remain?  
+12. (count) The Sun is roughly 460 crore years old and can shine about 1,000 crore in all. How many crore years remain?  
    **Answer:** 540. *Why:* 1,000 − 460 = 540 crore years. The Sun is about halfway through its shining life.
 13. (mcq) Why does light pollution hide faint stars?  
    Options: Stars get dimmer in cities / Lamp light scatters in the air and brightens the sky / Street lamps move the stars  
@@ -727,7 +728,7 @@ Above them the six, or seven, or thousand, went on shining with light that had l
    Options: It is old / Many people believe it / It can be tested and could turn out wrong  
    **Answer:** It can be tested and could turn out wrong. *Why:* Science tests claims against what is measured. A claim that cannot be tested, or that is never allowed to be wrong, is outside science, however much it is valued by a culture.
 11. (mcq) From the Earth, the Milky Way looks like a pale band across the sky. Why?  
-   Options: We look edge-on from inside a flat disc of stars / It is a river of gas in our air / It is one very long star  
+   Options: It is a river of gas in our air / We look edge-on from inside a flat disc of stars / It is one very long star  
    **Answer:** We look edge-on from inside a flat disc of stars. *Why:* We live inside a flat disc of stars. Looking along the disc we see many stars in a band, and looking out of the disc we see fewer.
 12. (mcq) What is a galaxy?  
    Options: A very large star / A cloud in our air / A huge group of stars, gas and dust held together by gravity  
@@ -739,16 +740,16 @@ Above them the six, or seven, or thousand, went on shining with light that had l
    **Answer:** False. *Why:* False. A light-year is a distance, how far light travels in one year, even though it has the word 'year' in it.
 
 ## Applications
-- Because astronomy can predict an eclipse to the second, schools and science centres can plan safe viewing with certified eclipse glasses or a projected image. Ask your school when the next eclipse will be visible from your town.
+- Because astronomy can predict an eclipse years ahead, schools and science centres can plan safe viewing with certified eclipse glasses or a projected image. Ask your school when the next eclipse will be visible from your town.
 - Street lamps with shades send light only downward. They light the road just as well and spill far less into the sky. Look at the lamps near your home or school and see which ones are shaded.
-- Sailors of the Pacific islands learned the points on the horizon where dozens of stars rise and set. They steered canoes across thousands of kilometres of open sea with no instruments.
+- On a clear evening, note where a bright star sits above a chimney or a tree as seen from your window. Look again an hour later and see how far it has moved. Pacific island sailors read such movements as a compass, with no instruments.
 - Farmers in many lands timed sowing by the first rising of a star group, such as the Pleiades, at dawn or dusk. The stars worked as a calendar.
 - Helium was first found in the Sun's light. Today it fills party balloons and helps to cool the magnets in hospital scanners.
 - India's AstroSat and the Aditya-L1 spacecraft work from space, above the air and the city glow. They study stars and the Sun.
 - Henrietta Leavitt found a rule for stars that dim and brighten in a steady beat. The rule tells a star's true brightness. It is still used to measure the distances to nearby galaxies.
 
 ## Spotted around us
-- On an evening walk, look at two street lamps, one near you and one far down the road. The near one looks brighter. If you could stand beside the far one, it would look as bright as the near one does.
+- On an evening walk, look at two street lamps, one near you and one far down the road. The near one looks brighter. If the two lamps are the same kind, the far one would look as bright as the near one if you stood beside it.
 - On a clear winter evening, find Orion. Compare the colour of the bright star at its shoulder with the bright star at its foot. One has a warm orange tint and the other a cool blue tint.
 - Notice a bright point in the sky that does not flicker. It is probably a planet. Stars twinkle because moving air bends their light, and a planet shows a tiny disc and twinkles less.
 - Look at the lights on your street. Which lamps are bare and which have shades that send the light down? Look at the glow in the sky above your city at night.
@@ -764,136 +765,9 @@ Above them the six, or seven, or thousand, went on shining with light that had l
 - **How old are the sky stories that many cultures share?** Similar stories about the same stars are told on different continents. They could share a very old source or have arisen separately, and spoken stories leave no dates.
 
 ## Questions to ask kids
-- I
-- f
--  
-- y
-- o
-- u
--  
-- c
-- o
-- u
-- l
-- d
--  
-- n
-- a
-- m
-- e
--  
-- a
--  
-- g
-- r
-- o
-- u
-- p
--  
-- o
-- f
--  
-- s
-- t
-- a
-- r
-- s
--  
-- f
-- o
-- r
--  
-- a
--  
-- p
-- e
-- r
-- s
-- o
-- n
--  
-- o
-- r
--  
-- a
-- n
--  
-- a
-- n
-- i
-- m
-- a
-- l
--  
-- y
-- o
-- u
--  
-- l
-- o
-- v
-- e
-- ,
--  
-- w
-- h
-- a
-- t
--  
-- p
-- i
-- c
-- t
-- u
-- r
-- e
--  
-- w
-- o
-- u
-- l
-- d
--  
-- y
-- o
-- u
--  
-- d
-- r
-- a
-- w
-- ,
--  
-- a
-- n
-- d
--  
-- w
-- h
-- a
-- t
--  
-- s
-- t
-- o
-- r
-- y
--  
-- w
-- o
-- u
-- l
-- d
--  
-- y
-- o
-- u
--  
-- t
-- e
-- l
-- l
-- ?
+- Imagine naming a group of stars for a person or an animal you love. What picture would you draw, and what story would you tell?
+- Two stars look equally bright. What two different things could be true about them?
+- Pick a sky story from this lesson. What does the story tell you about the people who told it?
 
 ## Jokes
 - How does the Moon cut his hair? *Eclipse it.*
@@ -909,7 +783,7 @@ Above them the six, or seven, or thousand, went on shining with light that had l
 ## Connected maths
 - A torch patch gets 36 units of light on each bit of wall at 1 step. At 2 steps the same light covers 4 times the wall. At 3 steps it covers 9 times the wall. How many units does each bit get at 2 steps and at 3 steps? **9 units at 2 steps and 4 units at 3 steps.**. Share 36 over 4 times the wall and each bit gets 36 ÷ 4 = 9. Share it over 9 times the wall and each bit gets 36 ÷ 9 = 4. (queues `math.multiplication.scaling.L4`)
 - Light travels about 3 lakh kilometres each second. A year has about 3.15 crore seconds. How far does light travel in one year, in lakh crore kilometres? **About 9.5 lakh crore kilometres.**. 300,000 × 31,500,000 = 9,450,000,000,000 kilometres. One lakh crore is 1,000,000,000,000, so this is about 9.45, or about 9.5, lakh crore kilometres. (queues `math.number-sense.big-numbers.L4`)
-- In the rava model the Sun is a 1 millimetre grain. The Sun is about 14 lakh kilometres wide and the Earth is about 15 crore kilometres from it. How far away is the Earth on this scale, in centimetres? **About 11 centimetres.**. 15 crore is 150,000,000 kilometres and 14 lakh is 1,400,000 kilometres. 150,000,000 ÷ 1,400,000 is about 107, so the Earth is about 107 millimetres away, which is about 11 centimetres. (queues `math.measurement-basics.scale-models.L4`)
+- In the rava model the Sun is a 1 millimetre grain. The Sun is about 14 lakh kilometres wide and the Earth is about 15 crore kilometres from it. How far away is the Earth on this scale, in centimetres? **About 11 centimetres.**. 15 crore is 150,000,000 kilometres and 14 lakh is 1,400,000 kilometres. 150,000,000 ÷ 1,400,000 is roughly 107, so the Earth is about 107 millimetres away, which is about 11 centimetres. (queues `math.measurement-basics.scale-models.L4`)
 - The light from Sirius takes about 8.6 years to reach us. A child is 9 years old tonight. How old was the child when the light left Sirius? Give the answer in years and months. **About 5 months old.**. 9 − 8.6 = 0.4 years. 0.4 of a year is about 0.4 × 12 = 4.8 months, which is about 5 months. (queues `math.addition-subtraction.word-problems.L4`)
 
 ## Song
