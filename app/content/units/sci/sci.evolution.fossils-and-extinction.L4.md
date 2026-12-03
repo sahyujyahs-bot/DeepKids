@@ -1,18 +1,18 @@
 # Fossils, dinosaurs and extinction: how bone turns to stone, what Mary Anning found, and why birds are living dinosaurs
 `sci.evolution.fossils-and-extinction.L4`
 
-**Summary.** A dinosaur bone in a museum is as heavy and hard as rock, because it is rock. So how did a living bone become a stone of the same shape? In this lesson you soak sponges in salt water and watch the holes fill, as the spaces in a buried bone fill with minerals. You learn how fossils form and why so few living beings become one, and you meet Mary Anning, who read the sea cliffs better than the scholars of her day. Then you follow the dinosaurs to their great dying 66 million years ago, and to the ones who came through and are alive today as birds.
+**Summary.** A dinosaur bone in a museum is as heavy and hard as rock, because it is rock. So how did a living bone become a stone of the same shape? In this lesson you soak sponges in salt water and watch the holes fill, as the spaces in a buried bone fill with minerals. You learn how fossils form, and you meet Mary Anning, who read the sea cliffs better than the scholars of her day. Then you follow the dinosaurs to their great dying 66 million years ago, and to the ones who came through and are alive today as birds.
 
 **Intro.** *Next time you see a crow or a pigeon up close, look at their feet. The skin is scaly, like a lizard's, and each foot has three long toes forward and one back. Where have you seen a foot like that before?* Pictures of Tyrannosaurus show the same scaly, three-toed foot. That is no accident. The bird at your window belongs to the dinosaur family. We know about their ancient relatives only because, now and then, a dead body was buried in mud and slowly turned to stone. Today you will copy one step of that change with a sponge and salt. Then you will read the story that the rocks have kept.
 
 ## Learning outcomes
-0. I can say what a fossil is and name four kinds: stone bones and shells, moulds and casts, traces such as footprints, and bodies kept in amber or ice.
+0. I can say what a fossil is. I can name four kinds: stone bones and shells, moulds and casts, traces such as footprints, and bodies kept in amber or ice.
 1. I can explain, step by step, how a buried bone becomes stone, and why very few living beings become fossils.
 2. I can explain how layers of rock give the order of events and how scientists put ages on them.
 3. I can place the dinosaurs in time using the three great eras, and name fossil sites and dinosaurs of India.
 4. I can tell the story of Mary Anning, what she found and why she was not given credit in her lifetime.
 5. I can give four features that birds share with other dinosaurs, and explain why scientists call birds living dinosaurs.
-6. I can give the evidence for the asteroid and for the Deccan volcanoes in the extinction of 66 million years ago, and say what is still debated.
+6. I can give the evidence for the asteroid and for the Deccan volcanoes in the extinction of 66 million years ago. I can say what is still debated.
 7. I can test how salt water of different strengths changes a drying sponge.
 
 ## Terms
@@ -54,6 +54,7 @@
 - **Wishbone**: The forked bone in the chest of a bird. *e.g.* A hen's wishbone is shaped like a letter V.
 - **Descendant**: A child, grandchild or later relative who comes from an ancestor through many births. *e.g.* You are a descendant of every ancestor in your family line, however long ago.
 - **Ancestor**: A relative from long ago whose line of children, grandchildren and later relatives leads to you. *e.g.* Small feathered dinosaurs are ancestors of today's birds.
+- **Pressure**: The push of a weight pressing on something. Deep in the ground, the rock above squeezes everything below. *e.g.* Press a wet sponge in your hand and water squeezes out. Rock piled above squeezes mud in the same way, only far harder.
 - **Species**: One kind of living being, whose members can have young together. *e.g.* The Indian peafowl is one species and the house crow is another.
 - **Extinct**: Said of a kind of living being when none of them is left alive anywhere. *e.g.* The dodo is extinct. Nobody has seen one for more than 300 years.
 - **Mass extinction**: A time when very many species die out together in a short time. *e.g.* About 66 million years ago, about three-quarters of species died out.
@@ -64,6 +65,7 @@
 - **Basalt**: A dark, heavy rock that forms when lava cools. *e.g.* Most of Maharashtra stands on basalt, and the caves of Ajanta and Ellora are cut into it.
 - **Deccan Traps**: The huge pile of hardened lava flows that covers much of western and central India. *e.g.* The stepped, flat-topped hills around Lonavala show the separate flows.
 - **Survivor**: A living being who comes through a danger that kills many others. *e.g.* Birds, crocodiles and small mammals were among the survivors of the great dying.
+- **Evolution**: The slow change in the kinds of living beings over many generations, as families gain new features and split into new kinds. *e.g.* Birds come from small feathered dinosaurs, and their bodies have changed over millions of years.
 - **Technofossil**: A thing made by people that is buried and may be kept in rock for a very long time. *e.g.* A buried plastic bottle or a brick could be a technofossil.
 - **Anthropocene**: A name some scientists propose for the time in which people have changed the whole planet. Others say it is not an official age. *e.g.* Concrete, plastic and billions of chickens are signs that some scientists point to.
 
@@ -71,32 +73,32 @@
 ### A fossil is any trace of ancient life kept in rock, amber or ice · *defined*
 **Definition:** A fossil is the remains or the trace of a living being from long ago, preserved in the Earth. Most scientists use the word for remains older than about 10,000 years.
 
-A fossil can be part of a body, such as a bone, a tooth, a shell or a leaf. It can also be a trace that a living being left behind, such as a footprint, a burrow or a dropping. Scientists who study fossils are called palaeontologists. Body fossils tell them what an animal or plant was built like. Trace fossils tell them what a living animal did. A line of footprints shows how fast a dinosaur walked and whether a herd moved together. No skeleton can show that. Fossils are found on every continent, on mountain tops and under the sea floor.
+A fossil can be part of a body, such as a bone, a tooth, a shell or a leaf. It can also be a trace that a living being left behind, such as a footprint, a burrow or a dropping. Scientists who study fossils are called palaeontologists. Body fossils tell them what an animal or plant was built like. Trace fossils tell them what a living animal did. A line of footprints can show roughly how fast a dinosaur walked and whether a herd moved together. No skeleton can show that. Fossils are found on every continent, on mountain tops and under the sea floor.
 - e.g. At Thiruvakkarai near Villupuram in Tamil Nadu, whole tree trunks about 20 million years old lie on the ground, turned to stone.
 - e.g. Coal is made of fossil plants. Pieces of coal sometimes split to show the print of a leaf.
 - e.g. The word 'fossil' comes from a Latin word meaning 'dug up'.
 ### How a bone turns to stone: burial, water and minerals · *defined*
-**Definition:** Permineralisation is the slow filling of the tiny spaces in a buried bone, shell or piece of wood by minerals carried in water, until the remains are stone.
+**Definition:** Permineralisation is the slow filling of the tiny spaces in a buried bone, shell or piece of wood. Minerals carried in water fill them, until the remains are stone.
 
 An animal dies beside a river. A flood covers the body with mud before scavengers can scatter the bones. The soft parts rot away. More mud piles on top, year after year, and the lower layers are pressed into rock. Bone looks solid but is full of tiny spaces. Water seeps through the ground, carrying dissolved minerals, as tea carries dissolved sugar. In the spaces of the bone the minerals come out of the water as tiny crystals. Over thousands and millions of years the spaces fill. Often the bone material itself is slowly replaced. What remains has the bone's exact shape, down to marks you need a microscope to see.
 - e.g. Fossil wood from Thiruvakkarai shows growth rings and bark, though every part is now stone.
 - e.g. A fossil bone is much heavier than a fresh bone of the same size, because the spaces are full of mineral.
-- e.g. The white crust inside a kettle or on a tap in a hard-water area is the same thing on a small scale: minerals left behind by water.
+- e.g. In a hard-water area, the white crust inside a kettle or on a tap is a small version of this. It is minerals left behind by water.
 ### Moulds, casts, footprints, amber and ice: other ways to become a fossil · *defined*
 **Definition:** A mould is a hollow in rock in the shape of a body that has dissolved away. A cast forms when the hollow fills with new mineral. Whole small bodies can also be preserved in amber, which is hardened tree resin, or frozen in ice.
 
 A shell is buried in mud, and the mud hardens. Later, water dissolves the shell and leaves a shell-shaped hollow, the mould. If minerals fill the hollow, they make a stone copy, the cast. Footprints work the same way: a foot presses into wet mud, the mud dries, and the next flood fills the print with sand. Resin oozing from a tree can trap an insect and harden into amber, keeping even the hairs on the legs. In the frozen ground of Siberia, people have found woolly mammoths with skin, hair and stomach contents. Even droppings can turn to stone, and they show what an animal ate.
-- e.g. Fossil droppings are called coprolites. Mary Anning noticed that certain stones lay inside the skeletons of sea reptiles and held fish bones and scales. The geologist William Buckland published the explanation in 1829.
-- e.g. In 2016 the Chinese palaeontologist Lida Xing found a piece of amber in a market in Myanmar holding part of a small dinosaur's tail, covered in feathers.
+- e.g. Fossil droppings are called coprolites. Mary Anning noticed that certain stones lay inside the skeletons of sea reptiles and held fish bones and scales. The geologist William Buckland explained them in print in 1829.
+- e.g. In 2016 the Chinese palaeontologist Lida Xing found a piece of amber in a market in Myanmar. It held part of a small dinosaur's tail, covered in feathers.
 - e.g. Dinosaur footprints have been found in the rocks of Jaisalmer district in Rajasthan.
 - **Palaeontologists who study amber from Myanmar, such as Lida Xing:** This amber, about 99 million years old, has given views of feathers, insects and flowers that no rock fossil can match.
 - **The Society of Vertebrate Paleontology, in a letter of 2020:** Much of this amber is dug in a region of armed conflict, and its sale may pay for violence. The society asked journals to stop publishing studies of amber bought there after 2017. Scientists still disagree about what is right.
 ### Almost nobody becomes a fossil, so the rocks hold only a small sample of past life · *defined*
 **Definition:** Fossilisation is rare. It usually needs hard body parts, quick burial and little oxygen. So the fossil record is a small and uneven sample of the life of the past.
 
-Think of a crow who dies in a park. Within days, ants, beetles, dogs and bacteria have taken the body apart. Within months the bones have crumbled. This is how nature recycles, and it is what happens to nearly every body. To become a fossil, a body must be buried quickly, usually under water, in mud with little oxygen. Hard parts last best. So the record is full of sea shells and has few forest animals. Soft-bodied animals such as jellyfish and worms hardly appear. Scientists think that only a tiny share of all the species that ever lived have left any fossil that people have found.
+Think of a crow who dies in a park. Within days, ants, beetles, dogs and bacteria have taken the body apart. Within months only a few bones and feathers are left. This is how nature recycles, and it is what happens to nearly every body. To become a fossil, a body must be buried quickly, usually under water, in mud with little oxygen. Hard parts last best. So the record is full of sea shells and has few forest animals. Soft-bodied animals such as jellyfish and worms hardly appear. Scientists think that only a tiny share of all the species that ever lived have left any fossil that people have found.
 - e.g. A whole dinosaur skeleton is a rare prize. Many kinds of dinosaur are known from a single bone or a few teeth.
-- e.g. At a few special places, such as the Burgess Shale in Canada, fine mud buried soft animals so fast that their outlines and even their guts were kept.
+- e.g. At a few special places, such as the Burgess Shale in Canada, fine mud buried soft animals very fast. Their outlines and even their guts were kept.
 - e.g. A missing fossil does not prove that an animal was missing. It may mean only that nobody like that was buried in the right mud.
 - **Charles Darwin, in 'On the Origin of Species', 1859:** He compared the fossil record to a history book of which only a few pages remain, with only a few lines on each page. Gaps are what we should expect.
 - **Niles Eldredge and Stephen Jay Gould, in 1972:** Not every gap is a missing page. In many well-studied rock sequences a species stays the same for a very long time and is then replaced quite suddenly. They argued that this pattern is real and shows how new species arise. How common this pattern is remains debated.
@@ -115,9 +117,9 @@ Everything is made of tiny particles called atoms. A few kinds of atom are unsta
 - e.g. In 1956 the American scientist Clair Patterson used a uranium clock on meteorites and found the age of the Earth: about 4.5 billion years.
 - e.g. Different clocks, based on different atoms and run in different laboratories, give matching ages for the same rock. That agreement is why scientists trust them.
 ### Deep time in plain terms: three great eras of large, visible life · *defined*
-**Definition:** Geologists divide the last 540 million years or so into three eras: the Paleozoic, which means 'old life', the Mesozoic, 'middle life', and the Cenozoic, 'recent life'.
+**Definition:** Geologists divide the last 540 million years or so into three eras. The Paleozoic means 'old life', the Mesozoic 'middle life' and the Cenozoic 'recent life'.
 
-The Earth is about 4.5 billion years old. For most of that time, living beings were single cells. The Paleozoic era ran from about 540 to 250 million years ago. In it came fish, the first forests, insects and the first four-legged animals on land. The Mesozoic era ran from about 250 to 66 million years ago. This was the time of the great reptiles, among them the dinosaurs, who first appeared about 230 million years ago. The first birds, the first mammals and the first flowers also belong to the Mesozoic. The Cenozoic era runs from 66 million years ago to today. In it, mammals and birds spread into many forms.
+The Earth is about 4.5 billion years old. For most of that time, living beings were single cells. The Paleozoic era ran from about 540 million years ago to about 250 million years ago. In it came fish, the first forests, insects and the first four-legged animals on land. The Mesozoic era ran from about 250 million years ago to 66 million years ago. This was the time of the great reptiles, among them the dinosaurs, who first appeared about 230 million years ago. The first birds, the first mammals and the first flowers also belong to the Mesozoic. The Cenozoic era runs from 66 million years ago to today. In it, mammals and birds spread into many forms.
 - e.g. Squeeze the Earth's whole history into one day of 24 hours. The first dinosaurs appear at about a quarter to eleven at night.
 - e.g. On the same clock, the great dying that ended the Mesozoic comes at about 11.39 at night.
 - e.g. On the same clock, our own species, about 3 lakh years old, arrives in the last six seconds before midnight.
@@ -126,11 +128,11 @@ The Earth is about 4.5 billion years old. For most of that time, living beings w
 ### Mary Anning read the cliffs of Lyme Regis, and others took the credit · *defined*
 **Definition:** Mary Anning, who lived from 1799 to 1847, was an English fossil collector and palaeontologist. She found and correctly understood some of the first great sea reptile fossils known to science.
 
-Mary Anning grew up poor in Lyme Regis, a town on the south coast of England where the sea cliffs crumble in winter storms. Her father, a carpenter, taught her to find fossils to sell to visitors. He died when she was eleven and left the family in debt. In 1811 and 1812 her brother Joseph found a huge skull, and Mary found and dug out the rest. This was the first ichthyosaur skeleton to be studied by scientists. In 1823 she found the first complete plesiosaur, and in 1828 the first pterosaur found in Britain. She taught herself anatomy by cutting up fish and cuttlefish. Scientists visited her for her knowledge, then wrote papers that did not name her.
+Mary Anning grew up poor in Lyme Regis, a town on the south coast of England where the sea cliffs crumble in winter storms. Her father, a carpenter, taught her to find fossils to sell to visitors. He died when she was eleven and left the family in debt. In 1811 and 1812 her brother Joseph found a huge skull, and Mary found and dug out the rest. This was the first ichthyosaur skeleton to be studied by scientists. In 1823 she found the first complete plesiosaur, and in 1828 the first pterosaur found in Britain. She taught herself anatomy by cutting up fish and cuttlefish. Scientists visited her for her knowledge, and many then wrote papers that did not name her.
 - e.g. As a woman, she could not join the Geological Society of London or even attend its meetings. The society did not admit women until the 1900s.
 - e.g. Her work was dangerous. In 1833 a landslide just missed her and killed her dog, Tray.
 - e.g. Her friend Elizabeth Philpot, also a collector, found that the dried ink in fossil relatives of squid could be ground and used to draw. In 2022 a statue of Mary Anning was put up in Lyme Regis after a campaign begun by a schoolgirl, Evie Swire.
-- **Georges Cuvier, the leading anatomist of France, in 1823 and 1824:** He doubted her plesiosaur. The neck had far more bones than he thought any reptile could have, and he suspected a fake made from two animals. A meeting of geologists examined the fossil and found it real, and Cuvier accepted this.
+- **Georges Cuvier, the leading anatomist of France, in 1823 and 1824:** He doubted her plesiosaur. The neck had far more bones than he thought any reptile could have, and he suspected a fake made from two animals. Geologists examined the fossil and found it real, and Cuvier later accepted this.
 - **The gentlemen geologists of her time, such as William Buckland and Henry De la Beche:** Several respected her and helped raise money for her. Yet they followed the custom of their class, in which the buyer of a fossil, not the finder, was named in print.
 - **Historians of science today, such as Hugh Torrens:** Her class, her sex and her religion together kept her out. Her family were Dissenters, outside the official church. She was a scientist in everything but title, and the finds that made others famous were hers.
 ### What a dinosaur is: a land reptile with legs held straight under the body · *defined*
@@ -143,9 +145,9 @@ A lizard's legs stick out sideways, so a lizard's belly swings close to the grou
 ### India's dinosaurs and fossil sites · *defined*
 **Definition:** India has fossils from every era, including dinosaur bones, nests and eggs, sea animals from vanished seas, and mammals of the Himalayan foothills.
 
-The first dinosaur bones from Asia were found at Jabalpur in 1828 by William Sleeman, an officer of the East India Company. In the years around 1960, a team from the Indian Statistical Institute in Kolkata dug up a long-necked plant-eater in what is now Telangana. They named the dinosaur Barapasaurus tagorei, 'big-legged lizard', in honour of Rabindranath Tagore. At Rahioli near Balasinor in Gujarat, geologists in the 1980s found one of the largest dinosaur nesting grounds known, with thousands of eggs. From the same rocks came Rajasaurus narmadensis, a meat-eater with a horn on the head, named in 2003. The bones had been collected by the geologist Suresh Srivastava.
-- e.g. At a site in Gujarat, a fossil snake about 3.5 metres long was found coiled in a nest beside a dinosaur hatchling just out of the egg. Dhananjay Mohabey found the fossil, and the snake was named Sanajeh in 2010.
-- e.g. In the Siwalik hills, at the foot of the Himalayas, Hugh Falconer and Proby Cautley in the 1830s found a giant tortoise and Sivatherium, a huge relative of the giraffe.
+William Sleeman, an officer of the East India Company, found some of the first dinosaur bones known from Asia. They came from near Jabalpur, in about 1828. In the years around 1960, a team from the Indian Statistical Institute in Kolkata dug up a long-necked plant-eater in what is now Telangana. They named the dinosaur Barapasaurus tagorei, 'big-legged lizard', in honour of Rabindranath Tagore. At Rahioli near Balasinor in Gujarat, geologists in the 1980s found one of the largest dinosaur nesting grounds known, with thousands of eggs. From the same rocks came Rajasaurus narmadensis, a meat-eater with a horn on the head, named in 2003. The bones had been collected by the geologist Suresh Srivastava.
+- e.g. At a site in Gujarat, a fossil snake about 3.5 metres long was found coiled in a nest. Beside her lay a dinosaur hatchling just out of the egg. Dhananjay Mohabey found the fossil, and the snake was named Sanajeh in 2010.
+- e.g. In the 1830s Hugh Falconer and Proby Cautley dug in the Siwalik hills, at the foot of the Himalayas. They found a giant tortoise and Sivatherium, a huge relative of the giraffe.
 - e.g. Birbal Sahni, who studied India's fossil plants, founded an institute for that science in Lucknow in 1946.
 ### The same fossils on far-apart lands show that the continents were once joined · *defined*
 **Definition:** Fossils of the same land plants and animals are found in India, Africa, South America, Australia and Antarctica. These lands were once joined in a single southern continent, called Gondwana.
@@ -164,42 +166,42 @@ In 1861 quarry workers in Germany split a slab of limestone and found Archaeopte
 - e.g. Some feathered dinosaurs could not fly at all. Feathers seem to have come first for keeping in heat and for display, and were used for flight only later.
 - e.g. Even large relatives of Tyrannosaurus have been found with a coat of fine feathers.
 ### A bird is a living dinosaur · *defined*
-**Definition:** Birds descend from small feathered meat-eating dinosaurs. In the way biologists name groups, a descendant belongs to the group of its ancestors, so birds are dinosaurs.
+**Definition:** Birds descend from small feathered meat-eating dinosaurs. In the way biologists name groups, descendants belong to the group of their ancestors, so birds are dinosaurs.
 
 Look at what a crow shares with a small meat-eating dinosaur such as Velociraptor. Both have feathers. Both have hollow bones. Both have a wishbone, the forked bone you find in a chicken's chest. Both have a hand built on three main fingers, which in the crow are joined inside the wing. Both lay hard-shelled eggs in a nest and sit on them. Both walk on scaly, three-toed feet. Biologists name a group by descent: your grandmother's grandchildren are part of her family whatever they look like. By that rule, birds are a branch of the dinosaurs. The ones who died out are now called non-bird dinosaurs.
-- e.g. A dinosaur fossil from Mongolia, first named 'egg thief' in the 1920s, was later found sitting on a nest of the dinosaur's own eggs, in the pose of a brooding hen.
+- e.g. A dinosaur from Mongolia was named 'egg thief' in the 1920s, because bones lay beside a nest of eggs. Later fossils showed that this kind of dinosaur sat on their own nests, like a brooding hen.
 - e.g. A small dinosaur fossil from China, named Mei long, was found curled up asleep with the head tucked under one arm, as ducks sleep.
 - e.g. There are about 11,000 kinds of bird alive today, and about 6,500 kinds of mammal. Counted that way, we still live in a time of dinosaurs.
-- **Nearly all palaeontologists, following Huxley, Ostrom and the Chinese finds:** More than a hundred features of the skeleton, together with feathers, eggs and sleeping pose, link birds to one group of meat-eating dinosaurs. No other explanation fits so many facts.
-- **Alan Feduccia, an American bird scientist:** He has argued for decades that birds arose from earlier tree-living reptiles and that the feathered 'dinosaurs' are really early flightless birds. Very few scientists now agree, but his challenges pushed others to test their evidence harder.
-- **Everyday speech and most children's books:** 'Dinosaur' is used for the big extinct animals only. That is a different way of naming, by look and not by descent. Neither use is wrong, as long as we know which one we mean.
+- **Nearly all palaeontologists, following Huxley, Ostrom and the Chinese finds:** Many features of the skeleton, together with feathers, eggs and sleeping pose, link birds to one group of meat-eating dinosaurs. No other explanation fits so many facts.
+- **Alan Feduccia, an American bird scientist:** For decades he has argued that birds arose from earlier tree-living reptiles. He says the feathered 'dinosaurs' are really early birds who could not fly. Very few scientists now agree, but his challenges pushed others to test their evidence harder.
+- **Most people, and most children's dinosaur books:** 'Dinosaur' is used for the big extinct animals only. That is a different way of naming, by look and not by descent. Neither use is wrong, as long as we know which one we mean.
 ### What fossils can and cannot tell us about colour and behaviour · *defined*
 **Definition:** A few very fine fossils keep microscopic colour packets from feathers, and some sites keep nests and tracks. From these, scientists can work out a few colours and behaviours. Most remain unknown.
 
-For most of the last two centuries, every colour in a dinosaur painting was a guess. In 2008 the Danish scientist Jakob Vinther showed that tiny packets in fossil feathers were colour packets. In living birds, the shape of such a packet goes with the colour: sausage shapes for black, round ones for reddish-brown. In 2010 teams in China, Britain and the USA found that Sinosauropteryx had a reddish-brown tail with pale rings. Behaviour is read from traces. In 1978, in Montana in the USA, a rock-shop owner named Marion Brandvold found the tiny bones of baby dinosaurs. Nearby were nests with worn-toothed young still in them, so the parents must have brought food.
+For most of the last two centuries, every colour in a dinosaur painting was a guess. In 2008 the Danish scientist Jakob Vinther showed that tiny packets in fossil feathers were colour packets. In living birds, the shape of such a packet goes with the colour: sausage shapes for black, round ones for reddish-brown. In 2010 an international team found that Sinosauropteryx had a reddish-brown tail with pale rings. Behaviour is read from traces. In 1978, in Montana in the USA, a rock-shop owner named Marion Brandvold found the tiny bones of baby dinosaurs. Nearby were nests with worn-toothed young still in them, so the parents probably brought food.
 - e.g. The nesting dinosaur from Montana was named Maiasaura, 'good mother lizard', by Jack Horner and Bob Makela.
 - e.g. Skin colours without feathers, the sounds dinosaurs made, and most of how they lived are still unknown.
 - e.g. Pictures in older books show dinosaurs as scaly, grey and dragging their tails. Trackways show no tail marks, so the tails were held up.
 - **Jakob Vinther and other researchers on fossil colour:** The colour packets survive and can be matched to living birds, so a few dinosaurs can now be painted from evidence.
-- **Cautious palaeontologists, such as Maria McNamara in Ireland:** Heat and pressure during burial change the shape of the packets, and other colours, such as yellows and greens, come from materials that do not survive. So even the best fossil gives only part of the picture.
+- **Cautious palaeontologists, such as Maria McNamara in Ireland:** Heat and pressure (the squeezing weight of the rock above) during burial change the shape of the packets. Other colours, such as yellows and greens, come from materials that do not survive. So even the best fossil gives only part of the picture.
 ### Extinction means every member of a kind has died · *defined*
 **Definition:** A species is extinct when no individual of that species is left alive anywhere. By most estimates, more than 99 in every 100 species that ever lived are extinct.
 
-Until about 1800, most scholars in Europe believed that no kind of animal could vanish completely. Strange fossil bones were said to belong to animals still living in unexplored lands. In 1796 Georges Cuvier compared the bones of living Indian and African elephants with fossil bones from Siberia and North America. The fossil animals, the mammoth and the mastodon, were clearly different kinds. Animals so huge could hardly be hiding. Cuvier concluded that whole species had died out. Extinction is an ordinary part of the history of life. Species usually last for a few million years. A few times, very many have died together in a short time. This is called a mass extinction.
-- e.g. The dodo, a large flightless pigeon of Mauritius, was last seen in the late 1600s, within about a hundred years of sailors arriving with dogs, pigs and rats.
+Until about 1800, many scholars in Europe believed that no kind of animal could vanish completely. Strange fossil bones were said to belong to animals still living in unexplored lands. In 1796 Georges Cuvier compared the bones of living Indian and African elephants with fossil bones from Siberia and North America. The fossil animals, the mammoth and the mastodon, were clearly different kinds. Animals so huge could hardly be hiding. Cuvier concluded that whole species had died out. Extinction is an ordinary part of the history of life. Species usually last for a few million years. A few times, very many have died together in a short time. This is called a mass extinction.
+- e.g. The dodo was a large flightless pigeon of Mauritius. The last ones were seen in the late 1600s, within about a hundred years of sailors arriving with dogs, pigs and rats.
 - e.g. The cheetah was declared extinct in India in 1952. In 2022 cheetahs from Africa were brought to Kuno in Madhya Pradesh.
 - e.g. In 1938 Marjorie Courtenay-Latimer, a museum curator in South Africa, noticed a strange blue fish in a fisherman's catch. The fish was a coelacanth, of a group known only from fossils and thought to have died out with the dinosaurs.
-- **Thomas Jefferson, who became President of the USA, in the 1780s and 1790s:** He held that nature would never allow any link in the chain of living beings to be lost, and expected explorers to find living mastodons in the American West. They did not.
+- **Thomas Jefferson, who became President of the USA, in the 1780s and 1790s:** He held that nature would never let any link in the chain of living beings be lost. He expected explorers to find living mastodons in the American West. They did not.
 - **Georges Cuvier, in 1796 and after:** The bones prove that species have vanished. He thought sudden catastrophes were the cause. For a century most geologists preferred slow, steady change, and the evidence of the 1980s brought catastrophes back.
 ### Sixty-six million years ago: the evidence for an asteroid · *defined*
 **Definition:** About 66 million years ago an asteroid about 10 kilometres wide struck the Earth where Mexico is today. The crater, a thin worldwide layer of rare metal and other signs are the evidence.
 
-At the top of the Mesozoic rocks, all round the world, lies a thin layer of clay. Below it are dinosaur fossils. Above it there are none except birds. In 1980 a team in the USA reported that the clay was rich in iridium, a metal rare on the Earth's surface and common in asteroids. The team was Luis Alvarez, his son Walter Alvarez, Frank Asaro and Helen Michel. They proposed that an asteroid had struck. The crater was found later, buried under the coast of Mexico at Chicxulub, about 180 kilometres across. Dust and soot would have darkened the sky for months or years. Plants need sunlight to make food, so plants failed, and then plant-eaters and meat-eaters starved.
+At the top of the Mesozoic rocks, all round the world, lies a thin layer of clay. Below it are dinosaur fossils. Above it there are none except birds. In 1980 a team in the USA reported that the clay was rich in iridium, a metal rare on the Earth's surface and common in asteroids. The team was Luis Alvarez, his son Walter Alvarez, Frank Asaro and Helen Michel. They proposed that an asteroid had struck. The crater was found later, buried under the coast of Mexico at Chicxulub, about 180 kilometres across. Dust and soot may have darkened the sky for months or years. Plants need sunlight to make food, so many plants failed, and then plant-eaters and meat-eaters starved.
 - e.g. The crater had been detected in 1978 by Glen Penfield and Antonio Camargo, geologists searching for oil. Their report was little noticed until 1991.
 - e.g. The clay layer also holds grains of quartz with a pattern of cracks that only a violent shock can make.
 - e.g. About three-quarters of all species of animals and plants died out, in the sea and on land.
 ### The Deccan Traps: India's giant lava flows of the same time · *defined*
-**Definition:** The Deccan Traps are a huge pile of hardened lava flows covering much of western and central India. They erupted over hundreds of thousands of years around 66 million years ago.
+**Definition:** The Deccan Traps are a huge pile of hardened lava flows covering much of western and central India. They erupted mostly within about a million years, around 66 million years ago.
 
 Lava is rock so hot that it flows. Most of Maharashtra and parts of Gujarat, Madhya Pradesh and Karnataka stand on layer upon layer of dark lava rock called basalt. In the Western Ghats the pile is more than 2 kilometres thick. Today the flows cover about 5 lakh square kilometres, and they were once wider. The lava did not come from one cone-shaped volcano. It poured from long cracks in the ground, flow after flow. With the lava came enormous amounts of gas. Some of the gases cool the air for a few years, and others heat it for thousands of years. Such swings would have stressed living beings across the world.
 - e.g. 'Trap' comes from a Scandinavian word for stairs. The flat-topped, stepped hills round Mahabaleshwar and Lonavala show the separate flows.
@@ -208,7 +210,7 @@ Lava is rock so hot that it flows. Most of Maharashtra and parts of Gujarat, Mad
 ### Asteroid, volcanoes or both? How much each did is debated · *debated*
 **Definition:** Scientists agree that an asteroid struck and that the Deccan volcanoes erupted near the same time. They disagree about how much of the extinction each one caused.
 
-The trouble is timing. The extinction, the asteroid and the main eruptions all fall within a few hundred thousand years, 66 million years ago. Atomic clocks at that distance cannot separate events much closer together than some tens of thousands of years. Two teams dated the Deccan lavas in 2019 with different methods. One found that the biggest eruptions came just before the extinction. The other found that they came just after. Sea-floor mud, which records ancient temperatures, has been read both ways. The question is a real one about how the living world breaks: by one sudden blow, by long strain, or by a blow that lands on a world already strained.
+The trouble is timing. The extinction, the asteroid and the main eruptions all fall within a few hundred thousand years, 66 million years ago. Atomic clocks at that distance cannot separate events much closer together than some tens of thousands of years. Two teams dated the Deccan lavas in 2019 with different methods. One found that the biggest eruptions came just before the extinction. The other found that they came just after. Sea-floor mud, which records ancient temperatures, has been read both ways. The question is a real one about how the living world breaks. It may break by one sudden blow, by long strain, or by a blow that lands on a world already strained.
 - e.g. After 252 million years ago, an even greater mass extinction is linked to giant lava flows in Siberia, with no asteroid known. So volcanoes alone can do it.
 - e.g. No other mass extinction is firmly linked to an asteroid, though several large craters are known.
 - **Pincelli Hull and a large team in 2020, and an earlier panel of 41 scientists led by Peter Schulte in 2010:** The fossils of tiny sea creatures change suddenly, exactly at the asteroid layer. The climate effects of the eruptions were over or small by then. The asteroid was the main cause.
@@ -221,23 +223,23 @@ No land animal much heavier than a large dog seems to have survived. Small anima
 - e.g. Crocodiles can go for many months without food, and lived in rivers fed by rotting matter.
 - e.g. The mammals who survived were mostly small, about the size of a rat or a shrew, and many probably burrowed.
 - e.g. Fossil pollen and spores show a 'fern spike' just above the asteroid layer: ferns, who spread quickly over bare ground, covered the land for a time.
-- **Daniel Field and co-workers, in 2018:** Fossil pollen shows forests collapsing worldwide. The bird lines that survived trace back to ground-dwellers, and tree-dwelling birds evolved again later.
+- **Daniel Field and co-workers, in 2018:** Fossil pollen shows forests collapsing worldwide. The bird lines that survived trace back to ground-dwellers. Tree-dwelling birds appeared again later through evolution (the slow change of living beings over many generations).
 - **Derek Larson and co-workers, in 2016:** Small toothed bird-like dinosaurs lasted right up to the end and then vanished, while toothless seed-eaters came through. Diet was what counted.
 - **Stephen Jay Gould and others who stress chance:** The features that helped were not built for surviving an asteroid. Survivors were lucky to have them. Run the history again and a different set might come through.
 ### The fossils of our own time: what will remain of us? · *idea*
-**Definition:** Things made by people, such as concrete, plastic and bricks, and the bones of the animals people raise, are being buried now and may become the fossils of the future. Whether this marks a new age of the Earth is debated.
+**Definition:** Things made by people, such as concrete, plastic and bricks, are being buried now. So are the bones of the animals people raise. They may become the fossils of the future. Whether this marks a new age of the Earth is debated.
 
-Fossils are still forming. Every river carries mud to the sea, and whatever lies in that mud may be kept. For our time that includes plastic, glass, concrete and metal. The geologist Jan Zalasiewicz calls such objects technofossils. In 2018 Carys Bennett and her team pointed to another marker. More than 20 billion chickens are alive at any moment, far more than any wild bird, and their bones are buried in rubbish heaps across the world. Some scientists proposed naming a new age, the Anthropocene, for the time in which people have changed the planet. In 2024 a committee of geologists voted against making this an official age.
+Fossils are still forming. Every river carries mud to the sea, and whatever lies in that mud may be kept. For our time that includes plastic, glass, concrete and metal. The geologist Jan Zalasiewicz calls such objects technofossils. In 2018 Carys Bennett and her team pointed to another marker. More than 20 billion chickens are alive at any moment, far more than any wild bird. Their bones are buried in rubbish heaps across the world. Some scientists proposed naming a new age, the Anthropocene, for the time in which people have changed the planet. In 2024 a committee of geologists voted against making this an official age.
 - e.g. A brick is fired clay and can last as long as natural rock. The bricks of Harappa are over 4,000 years old and still hard.
-- e.g. A plastic bottle buried in river mud may keep its shape as a mould long after the plastic itself has broken down.
+- e.g. A plastic bottle buried in river mud may leave a bottle-shaped mould in the rock long after the plastic has broken down.
 - e.g. The broiler chicken's bones are so unlike those of the wild junglefowl of India, from whom chickens descend, that a future palaeontologist would notice the change.
 - **Jan Zalasiewicz, Colin Waters and the Anthropocene Working Group:** From about 1950 a clear worldwide layer has been forming, with traces of nuclear tests, plastics and concrete. That is enough to mark a new age in the rocks.
 - **The geologists who voted against the proposal in 2024, such as Philip Gibbard:** People have been changing the Earth for thousands of years through farming and fire. A single start date in 1950 is too recent and too sharp. They suggest calling the Anthropocene an ongoing event, and not a formal age.
 
 ## Mostly agreed
-- Whales descend from four-legged land mammals, and key fossils of that change come from India and Pakistan. *How we know:* Indohyus, a small deer-like mammal about 48 million years old, was first collected in Kashmir by the Indian geologist A. Ranga Rao. In 2007 Hans Thewissen and his team showed that the ear bone of Indohyus has a thick form found otherwise only in whales, and that the heavy limb bones suited wading in water. Other fossils from the region show the steps from walking to swimming.
-- Fossil sharks' teeth were once believed to be the tongues of serpents turned to stone. *How we know:* In 1666 fishermen in Italy caught a huge shark, and Niels Steno cut up the head. He saw that the teeth matched the 'tongue stones' that people dug from the hills and sold as charms. He concluded that the stones were the teeth of ancient sharks, buried in mud when the hills were under the sea.
-- The nearest living relatives of birds, apart from other birds, are crocodiles. *How we know:* Comparisons of skeletons and of DNA both place crocodiles and birds on neighbouring branches. Crocodiles also build nests, guard them and answer the calls of their young, as birds do, and fossils show that at least some dinosaurs did the same.
+- Whales descend from four-legged land mammals, and key fossils of that change come from India and Pakistan. *How we know:* Indohyus, a small deer-like mammal about 48 million years old, was first collected in Kashmir by the Indian geologist A. Ranga Rao. In 2007 Hans Thewissen and his team studied the bones of Indohyus. The ear bone has a thick form that is found otherwise only in whales. The heavy limb bones suited wading in water. Other fossils from the region show the steps from walking to swimming.
+- Fossil 'tongue stones' are the teeth of ancient sharks, though people once believed that they were the tongues of serpents turned to stone. *How we know:* In 1666 fishermen in Italy caught a huge shark, and Niels Steno cut up the head. He saw that the teeth matched the 'tongue stones' that people dug from the hills and sold as charms. He concluded that the stones were the teeth of ancient sharks, buried in mud when the hills were under the sea.
+- The nearest living relatives of birds, apart from other birds, are crocodiles. *How we know:* Comparisons of skeletons and of DNA both place crocodiles and birds on neighbouring branches. Crocodiles also build nests, guard them and answer the calls of their young, as birds do. Fossils show that at least some dinosaurs did the same.
 
 ## How we found out
 **Xenophanes, Shen Kuo, Ibn Sina, Niels Steno, Georges Cuvier, Mary Anning, About 500 BCE to the 1820s.** People have always found fossils. A few early thinkers read them rightly. Xenophanes in Greece, about 2,500 years ago, saw sea shells in the hills and reasoned that the sea had once covered the land. In China in the 1000s CE, Shen Kuo found stone bamboo in a dry northern region and concluded that the climate had changed. About the same time, the Persian scholar Ibn Sina wrote that a stone-making fluid could turn bodies to rock. In Europe, though, most scholars until the 1600s held that fossils grew inside rocks by themselves, as crystals do. The idea was believable, because many fossils matched no living animal, and the Earth was thought to be only a few thousand years old. In 1666 Niels Steno cut up a shark's head and saw that the teeth were the same as the 'tongue stones' dug from hills. In 1796 Georges Cuvier showed from elephant bones that whole species had vanished. Then Mary Anning's sea reptiles, found from 1811 onward, showed whole lost worlds of animals that nobody could explain away.  
@@ -246,26 +248,26 @@ Fossils are still forming. Every river carries mud to the sea, and whatever lies
 ## Challenging perspectives
 - **Stretchy tissue and traces of protein have survived inside dinosaur bones for more than 60 million years.** (Mary Schweitzer and her team in the USA, from 2005; *debated*)  
   For: When they dissolved the mineral from a Tyrannosaurus leg bone, soft, stretchy material was left that looked like blood vessels. Later tests reported pieces of a bone protein whose pattern is closest to that of birds. Other teams have reported similar material in other fossils.  
-  Against: Critics, such as Thomas Kaye in 2008, argued that the soft material could be slime made by bacteria long after burial, or modern contamination in the laboratory. Chemists doubted that any protein could last so long. The debate has moved towards accepting some survival, but how much is original is still argued.
+  Against: Critics, such as Thomas Kaye in 2008, argued that the soft material could be slime made by bacteria long after burial. Others thought it could be modern contamination in the laboratory. Chemists doubted that any protein could last so long. The debate has moved towards accepting some survival, but how much is original is still argued.
 - **The griffin of ancient legend, a lion with an eagle's beak, was inspired by dinosaur fossils.** (Adrienne Mayor, an American historian of ancient science, in a book of 2000; *minority*)  
   For: Skeletons of Protoceratops, a beaked four-legged dinosaur, lie exposed in the deserts of Central Asia, near old gold-trade routes. Ancient writers placed griffins in that region, guarding gold.  
-  Against: In 2024 Mark Witton and Richard Hing argued that griffin pictures are older than the trade routes and look like mixtures of known animals, and that the fossil sites are hundreds of kilometres from the gold. There is no ancient text that links a griffin to bones.
+  Against: In 2024 Mark Witton and Richard Hing argued against the idea. They said that griffin pictures are older than the trade routes and look like mixtures of known animals. They also said that the fossil sites are hundreds of kilometres from the gold. No ancient text is known that links a griffin to bones.
 - **Dinosaurs were already dying out for millions of years before the asteroid struck.** (Manabu Sakamoto and co-workers in 2016, and Fabien Condamine and co-workers in 2021; *debated*)  
-  For: Counting species through time with statistical methods, they found that new dinosaur species were appearing more slowly than old ones were vanishing for some ten million years before the end.  
+  For: They counted dinosaur species through time. For some ten million years before the end, they found, new species appeared more slowly than old ones vanished.  
   Against: Joseph Bonsor and co-workers in 2020, and others, argued that the apparent decline comes from having fewer rocks of the right age to search. Where the rocks are good, as in western North America, dinosaurs look varied right up to the asteroid layer.
 
 ## Roots
 We have learnt how bone becomes stone, and how one branch of the dinosaurs lives on as birds. Now we ask what this tells us about ourselves and the world.
 
-**Deep truth.** In the Salt Sponge Test, the sponge from the strong salt water dried stiff, because salt had filled the holes. The sponge's shape stayed, and what filled the shape was new. A fossil bone is the same: stone in the exact shape of a bone that is gone. The living dinosaur line went another way, from egg to egg, and is the bird at your window. So the past has not gone anywhere. Part became stone under your feet, and part is still hatching.  
+**Deep truth.** In the Salt Sponge Test, the sponge from the strong salt water usually dries stiff and heavy, because salt has filled its holes. The sponge keeps its shape, but something new now fills it. A fossil bone is a far slower change of the same kind. Minerals fill the holes of the bone, and what is left is stone in the exact shape of a bone that is gone. The dinosaur line went another way, from egg to egg, and is the bird at your window. So the past is not simply gone. Part of it became stone under your feet, and part of it is still hatching.  
 *Habit it breaks:* We say 'the dinosaurs are gone' and 'the past is over', as if the past were a separate place that has closed. That habit cuts the present off from everything that made it. The lesson shows the past still here in two forms, as kept shapes and as unbroken living lines.  
 *Evidence:* The sponge soaked in strong salt water usually dries hard while keeping its shape, as minerals do in bone. A crow or pigeon shows the scaly three-toed foot, the feathers and the wishbone of the small meat-eating dinosaurs.
 
-- *who am i:* You are the present end of a line of parents that has never once been broken, back through mammals who survived the great dying and far beyond. Your own bones are made of minerals that have been rock and sea before. So you are very old and very new at once.
+- *who am i:* You are the present end of a line of parents that has never once been broken. It runs back through mammals who survived the great dying, and far beyond. Your own bones are made of minerals that have been rock and sea before. So you are very old and very new at once.
 - *what is life:* Individual bodies last a short time and species last a few million years, yet the living line has not stopped for billions of years. Life goes on by changing form. The dinosaur becomes the sparrow, and what dies is recycled into the living.
 - *what is this world:* The ground is a record. The hill you stand on may be an old sea floor or an old lava flow. The world keeps a memory of what happened to it, layer on layer, and we have learnt to read some of the pages.
 
-A fossil seems at first to be about loss: an animal who is gone, a sea that dried. Read more carefully, the lesson is about continuity. Nothing in the story left the Earth. The shell became limestone, the limestone becomes cement and houses, and the dinosaur became the hen. What we call an ending is, each time, a change of form. Consciousness is the ground in which all these forms arise and pass. Many scientists would say only that matter is recycled and lineages continue by chance, and their view is given below.
+A fossil seems at first to be about loss: an animal who is gone, a sea that dried. Read more carefully, the lesson is about continuity. Nothing in the story left the Earth. The shell became limestone, the limestone becomes cement and houses, and the dinosaur became the hen. What we call an ending is, each time, a change of form. In the Advaita Vedanta tradition of India, consciousness is the ground in which all these forms arise and pass. Many scientists would say only that matter is recycled and lineages continue by chance, and their view is given below.
 
 - **The Buddha's teaching on impermanence, called anicca, found throughout the early Buddhist texts:** Everything that is put together comes apart. Nothing that has arisen stays as it is. (The rock record shows this on the largest scale: seas, mountains and whole families of animals arise and pass. The teaching asks a person to see this calmly in their own life as well. The science supplies the evidence and leaves the calm to us.)
 - **Thiruvalluvar, in the Tirukkural, the chapter on impermanence:** The world has this strange greatness: someone who was here yesterday is not here today. (Valluvar is speaking of people, and the ammonite is a sharper case of the same thing. He calls this a greatness of the world, not a fault in it, which is close to what the lesson finds: every ending made room.)
@@ -318,7 +320,7 @@ Nasreen akka pointed at the ground. 'Here. Everything you can see was under a se
 
 Poonguzhali tried to think of a hundred million years and could not. 'Are there ammonites in the sea at Nagapattinam?'
 
-'There are none in any sea. Sixty-six million years ago they all died out, in the same great dying that took the big dinosaurs. Some scientists say a rock from space caused the dying. Some say it was the lava that poured out where Maharashtra is now. Most think that both had a part. They are still arguing over how much each did.'
+'There are none in any sea. Sixty-six million years ago they all died out, in the same great dying that took the big dinosaurs. Some scientists say a rock from space caused the dying. Some say it was the lava that poured out where Maharashtra is now. Many think that both had a part. They are still arguing over how much each did.'
 
 Josephine teacher had walked over to listen. 'So my neighbour's sacred stone is a dead sea animal?' She did not sound upset. She sounded as if she was weighing the idea.
 
@@ -351,7 +353,7 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
 
 ## Games
 ### g1 · Layers of Time: a card game about when things lived (20 min)
-- **rules:** Cut out the 24 cards and the 3 era labels. Lay the labels in a row, with the oldest on the left. Shuffle the cards and put them face down in a pile.; On your turn, draw the top card and read the front aloud. Say which era you think it belongs to, and give one reason or a guess. Point at that label.; Before the card is turned over, any other player may say a different era and give a reason.; Turn the card over and read the back aloud. If the era you chose is right, keep the card in front of you for 1 point. If you were wrong but a challenger was right, the challenger keeps the card for 1 point.; If nobody was right, put the card on a separate tricky pile. Read the back aloud so everyone learns it.; The 24 cards make 12 turns each for 2 players, 8 turns each for 3 players and 6 turns each for 4 players, so every player has the same number of turns.; When the main pile is finished, play the tricky round. Shuffle the tricky pile. Starting with the youngest player and going round the table, each player draws a tricky card and tries again. A right answer is 1 point. Then the card is out of the game, right or wrong.; The game ends when the tricky pile is empty. If there is no tricky pile, the game ends when the main pile is finished.; The player with the most points wins. If points are equal, those players share the win, because they all found out together.; Playing alone: draw each card, choose an era, then check. Keep right cards in one pile and the rest in a tricky pile. Play the tricky pile once more. Try to keep 18 of the 24 cards, and beat your own score next time.
+- **rules:** Cut out the 24 cards and the 3 era labels. Lay the labels in a row, with the oldest on the left. Shuffle the cards and put them face down in a pile.; On your turn, draw the top card and read the front aloud. Say which era you think it belongs to, and give one reason or a guess. Point at that label.; Before the card is turned over, any other player may say a different era and give a reason.; Turn the card over and read the back aloud. If the era you chose is right, keep the card in front of you for 1 point. If you were wrong but a challenger was right, the challenger keeps the card for 1 point.; If nobody was right, put the card on a separate tricky pile. Read the back aloud so everyone learns it.; The 24 cards divide evenly among 2, 3 or 4 players. That makes 12 turns each for 2 players, 8 for 3 players and 6 for 4 players.; When the main pile is finished, play the tricky round. Shuffle the tricky pile. Starting with the youngest player and going round the table, each player draws a tricky card and tries again. A right answer is 1 point. Then the card is out of the game, right or wrong.; The game ends when the tricky pile is empty. If there is no tricky pile, the game ends when the main pile is finished.; The player with the most points wins. If points are equal, those players share the win, because they all found out together.; Playing alone: draw each card, choose an era, then check. Keep right cards in one pile and the rest in a tricky pile. Play the tricky pile once more. Try to keep 18 of the 24 cards, and beat your own score next time.
 - **Printable cards: 24 fossil cards (clue on the front, answer on the back):** Trilobite: a sea animal with a hard, ridged shell. Which era did she live in? (back: Paleozoic. Her hard shell fossilises well, so trilobites are common finds.); The first fish. Which era? (back: Paleozoic. Fish belong to the 'old life' era, long before any dinosaur.); Dunkleosteus: a fish whose head was covered in bony armour. Which era? (back: Paleozoic. Armoured fish swam in the old seas, long before the dinosaurs.); The first forests of tall ferns and their relatives. Which era? (back: Paleozoic. The first forests grew in the era of 'old life'.); The first insects. Which era? (back: Paleozoic. Insects are very old, and they were here long before the dinosaurs.); The first four-legged animals to walk on land. Which era? (back: Paleozoic. Animals first came out of the water onto land in this era.); Glossopteris: a tree with tongue-shaped leaves, whose leaf fossils lie in India's coalfields. Which era? (back: Paleozoic. She lived more than 250 million years ago.); Dimetrodon: a big animal with a tall sail on her back. She is not a dinosaur. Which era? (back: Paleozoic. She lived before the first dinosaurs.); Barapasaurus: a long-necked plant-eater whose bones were dug up in Telangana. Which era? (back: Mesozoic. The great reptiles, dinosaurs among them, belong to the middle life era.); Rajasaurus: a horned meat-eater whose bones were found in Gujarat. Which era? (back: Mesozoic. She lived near the end of the era, not long before the great dying.); Sanajeh: a snake about 3.5 metres long found coiled in a nest in Gujarat. Which era? (back: Mesozoic. She lived with the dinosaurs, and her fossil lay beside a hatchling.); Tyrannosaurus: a huge meat-eating dinosaur. Which era? (back: Mesozoic. Tyrannosaurus lived at the very end of the era.); Archaeopteryx: an animal with feathers, wings, teeth and a long bony tail. Which era? (back: Mesozoic. She is one of the in-between forms that link dinosaurs to birds.); An ichthyosaur: a dolphin-shaped sea reptile. Which era? (back: Mesozoic. She swam in the Mesozoic seas, but she was not a dinosaur.); The first flowers. Which era? (back: Mesozoic. Flowering plants first appeared while the dinosaurs were alive.); The first mammals: small animals, about the size of a shrew. Which era? (back: Mesozoic. The first mammals lived beside the dinosaurs.); A woolly mammoth with hair and long tusks. Which era? (back: Cenozoic. Mammals and birds spread into many forms in the recent life era.); Sivatherium: a huge relative of the giraffe whose fossils lie in the Siwalik hills. Which era? (back: Cenozoic. She lived after the dinosaurs had gone, as mammals spread.); A giant tortoise of the Siwalik hills. Which era? (back: Cenozoic. Her bones lie in the foothills of the Himalayas.); Indohyus: a small deer-like animal from Kashmir, related to whales. Which era? (back: Cenozoic. Whales came from land animals like her, after the dinosaurs.); A sabre-toothed cat. Which era? (back: Cenozoic. Large cats with long teeth lived among the mammals of this era.); The dodo of Mauritius, last seen in the late 1600s. Which era? (back: Cenozoic. She lived in the era we are still in.); Our own species, about 3 lakh years old. Which era? (back: Cenozoic. People are very new. We arrived in the last six seconds of the day-long clock.); The bee hummingbird of Cuba, who weighs about 2 grams. Which era? (back: Cenozoic. She is alive today, and she is a living dinosaur.)
 - **Printable cards: 3 era labels:** PALEOZOIC. Old life. From about 540 million years ago to about 250 million years ago. (back: Oldest. Lay this label on the left.); MESOZOIC. Middle life. From about 250 million years ago to about 66 million years ago. (back: Middle. Lay this label in the middle.); CENOZOIC. Recent life. 66 million years ago until today. (back: Newest. Lay this label on the right.)
 - **Printable score sheet: Score sheet, to copy by hand: one row for the main round, one for the tricky round and one for the total:** Main round. Write each player's name, then one tally mark for each card kept.; Tricky round. Write one tally mark for each tricky card answered right.; Total for each player. Add the two rows.; Winner or winners.
@@ -411,21 +413,21 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
   *Parent says:* Press each sponge the same way. Which one feels different from the others today? What do you see on its surface?  
   *Child mode:* Press each sponge once a day. Write a word for how it feels. Look for white grains.
   - Ask: Which sponge feels different today, and what can you see on it? (good: The strong-salt sponge may feel stiffer and show white grains.; They may feel alike on day 2, because they are all still damp.)
-  - Note: If you miss a day, press them when you remember and write which day it was. One missed check does not spoil the test, because the sponges keep drying. After rain or in humid weather the pieces may stay damp. Give them up to 3 more days, 8 in all, and do the day 5 comparison when all three are dry.
+  - Note: If you miss a day, press them when you remember and write which day it was. One missed check does not spoil the test, because the sponges keep drying. After rain or in humid weather the pieces may stay damp. Give them up to 3 more days, 8 in all, and do the day 5 comparison when all three are dry. Strong salt draws water from damp air. If the strong-salt sponge is still damp after 8 days, compare anyway and write that it stayed damp. Then try a drier room or a spot in front of a fan.
   - Wait: Leave the sponges to dry between checks
 - **s6 (10 min)**  
   *Parent does:* When all three are dry, compare them. Press each, bend each gently and hold the three on your palm to feel which is heavier. If you have a kitchen scale, weigh each piece in grams. Write one sentence each for what you think, what you saw and why.  
   *Parent says:* Which sponge changed most? What do you think stayed behind in its holes? Is it what you guessed?  
   *Child mode:* Press, bend and lift each sponge. Which changed most? Write what you saw and why.
   - Ask: What does this test suggest about a buried bone and the minerals in water? (good: Minerals left by water can fill holes and make something stiffer and heavier.; The strong-salt sponge usually changes most, because more salt stayed in its holes.)
-  - Note: What the test cannot tell us: salt crystals are not stone, and real fossils are made by minerals such as silica or calcite, in the ground, over a very long time. This test models only the step in which minerals fill spaces. If all three feel alike, do not change the answer. That is a real result. Try again with three equal folded squares of thick cotton cloth and the same steps, or use thicker pieces and give them extra days. Cloth that holds strong salt usually dries stiffer.
+  - Note: What the test cannot tell us: salt crystals are not stone. Real fossils are made by minerals such as silica or calcite, in the ground, over a very long time. This test models only the step in which minerals fill spaces. If all three feel alike, do not change the answer. That is a real result. Try again with three equal folded squares of thick cotton cloth and the same steps, or use thicker pieces and give them extra days. Cloth that holds strong salt usually dries stiffer.
   - Think: A real bone turns to stone over thousands to millions of years. What is the same in this test, and what is very different?
 
 ## Activities
 ### a1 · Mould and cast: make your own fossil copy (25 min)
 - **record:** Draw your object, the mould and the cast side by side. Mark with an arrow a place where the object is raised, a place where the mould is hollow and the same place on the cast.
 - **a1s1 (6 min)**  
-  *Parent does:* Mix 6 tablespoons of atta with 1 tablespoon of salt. Add water a spoonful at a time, until you have a soft dough that does not stick to your fingers. Make two balls of dough, one about the size of a lime and one about the size of a small lemon.  
+  *Parent does:* Mix 8 tablespoons of atta with 1 tablespoon of salt. Add water a spoonful at a time, until you have a soft dough that does not stick to your fingers. Make two balls of dough, one about the size of a lemon and one about the size of a lime.  
   *Parent says:* We will make a fossil copy in dough. What do you think a mould is? What do you think a cast is?  
   *Child mode:* Mix atta, salt and water into a soft dough. Make two balls.
   - Ask: What do you think the difference is between a mould and a cast? (good: A mould is a hollow and a cast is a copy that fills the hollow.; Any guess with a reason is fine. The next steps will show.)
@@ -452,22 +454,22 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
 ### a2 · The Layer Jar: the lowest layer is the oldest (20 min)
 - **record:** Draw the jar with four layers. Write A, B, C and D on the layers. Mark the oldest and the youngest.
 - **a2s1 (8 min)**  
-  *Parent does:* Pour about 4 tablespoons of the first grain into the tumbler. Level it with a spoon. Lay slip A on top. Add the second grain and slip B, then the third with slip C and the fourth with slip D.  
+  *Parent does:* Pour about 4 tablespoons of the first grain into the tumbler. Level it with a spoon. Lay slip A on top, pressed against the glass so that it shows from outside. Add the second grain and slip B, then the third with slip C and the fourth with slip D.  
   *Parent says:* Each layer is a different time. The first layer fell on the sea floor first. Which slip was laid down first, and which last?  
   *Child mode:* Pour four layers, one at a time. Put a slip on each layer.
   - Ask: Which slip is the oldest, and how do you know? (good: Slip A, because it went in first and is at the bottom.; The lowest one, because every other layer came after it.)
-  - Note: Pour slowly so that the layers stay flat and neat. If the grains mix a little, that is fine, and real layers are also not always neat.
+  - Note: Pour slowly so that the layers stay flat and neat. If you do not have four kinds, use three or two and swap them in turn. If the grains mix a little, that is fine, and real layers are also not always neat.
 - **a2s2 (6 min)**  
   *Parent does:* Stand the jar on a table at eye level. Ask your child to put the slips in order from oldest to youngest, without moving the jar. Then ask what would happen to the order if a river dug through the layers and a new layer filled the hollow.  
   *Parent says:* Can you write A, B, C and D in order, oldest first? Which slip would a scientist dig down to for the oldest fossils?  
   *Child mode:* Say the slips in order, oldest first. Where is the oldest one?
   - Ask: If a fossil in slip B looks like a fossil in a layer far away, what could that tell a scientist? (good: The two layers may be about the same age.; The same kind of animal lived in both places at that time.)
 - **a2s3 (6 min)**  
-  *Parent does:* Hold the jar and tilt it slowly to about 45 degrees on the table, with one hand under the base. Look at the stripes. Then put the jar back upright.  
+  *Parent does:* Hold the jar and tilt it slowly, by no more than about 20 degrees, with one hand under the base. Look at the stripes. Then put the jar back upright.  
   *Parent says:* The stripes still run in the same order, but now they lean. In real rock, the Earth's slow movements can tilt or fold layers. What do you think a scientist checks to tell which side is the oldest?  
   *Child mode:* Tilt the jar. Do the layers keep their order? Put it back.
   - Ask: In a tilted layer of rock, how can fossils help a scientist find the oldest side? (good: Fossil kinds appear in a known order, so they show which layers came first.; Matching the fossils to the layers on flat ground gives the order.)
-  - Note: Keep the jar on a shelf as a display, or pour the grains back into the kitchen jars if they are still clean.
+  - Note: Do not tilt it more than a little, or the grains slide and spill. Keep the jar on a shelf as a display, or pour the grains back into the kitchen jars if they are still clean.
   - Think: If you wanted to read the story of a place, which layer would you want to dig down to first, and why?
 ### a3 · A living dinosaur at your window: look for the features (20 min)
 - **record:** Draw the bird's foot and mark how many toes point forward and how many point back. Fill in a table with the features: seen, or not seen.
@@ -483,7 +485,7 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
   *Child mode:* Count the toes. Look at the skin. Draw the foot.
   - Ask: What do you see on her foot that you would also see on a lizard? (good: Scales on the skin and claws on the toes.; The skin of the foot looks like a lizard's.)
 - **a3s3 (7 min)**  
-  *Parent does:* Fill in a table with the five features of a small feathered dinosaur: feathers, hollow bones, a wishbone, scaly three-toed feet and hard-shelled eggs in a nest. Tick 'seen' for those you saw today. For the others, write how you could find out.  
+  *Parent does:* Fill in a table with five features of a small feathered dinosaur. They are feathers, hollow bones, a wishbone, scaly three-toed feet and hard-shelled eggs in a nest. Tick 'seen' for those you saw today. For the others, write how you could find out.  
   *Parent says:* Which features could you see today? Which ones can you not see from a window? How could you find out about those?  
   *Child mode:* Tick the features you saw. For the others, write how you could find out.
   - Ask: Which features could you not see, and how could someone check them? (good: Hollow bones and a wishbone are inside the body, and a museum skeleton shows them.; Eggs need a nest. Many birds lay eggs in spring or in the rainy season.)
@@ -493,7 +495,7 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
 - **record:** Write the finished label on the card, with a small drawing of the fossil above the words.
 - **a4s1 (5 min)**  
   *Parent does:* Read aloud the card 'Mary Anning read the cliffs of Lyme Regis, and others took the credit' from the explanations. Or read a children's book about her, such as 'Stone Girl, Bone Girl' by Laurence Anholt, if you have it. Ask your child to say what she found and who gave her the credit.  
-  *Parent says:* A museum puts a small card next to a fossil. In Mary Anning's time, many of those cards did not name her. Who do you think should be named on the card?  
+  *Parent says:* A museum puts a small card next to a fossil. In Mary Anning's time, many of the papers about her finds did not name her. Who do you think should be named on the card?  
   *Child mode:* Listen to the story of Mary Anning. Who should be named on a museum card?
   - Ask: Who should be named on the card for a fossil she found? (good: Mary Anning, who found and dug it out.; Anyone who found it, dug it out or worked out what it was, and that includes her brother Joseph.)
   - Note: The facts to keep straight: Mary Anning lived about 1799 to 1847 in Lyme Regis in England. She found the first ichthyosaur skeleton to be studied about 1811 and 1812, with her brother Joseph, and later the first complete plesiosaur and a pterosaur. Do not add details you are not sure of.
@@ -544,7 +546,7 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
   - Wait: Leave the tub until day 3
 - **p1s2 (25 min)**  
   *Parent does:* On days 3, 5, 7, 9 and 11, sprinkle 2 tablespoons of water on the soil if it looks dry. Close the lid. Do not dig.  
-  *Parent says:* We water it a little so the soil stays damp, like mud. We do not dig, because digging would stop the change.  
+  *Parent says:* We water it a little so the soil stays damp, like mud. We do not dig, except for one gentle look on day 6, because digging would stop the change.  
   *Child mode:* Sprinkle two spoons of water on the soil. Close the lid. Do not dig.
   - Note: Days 3, 5, 7, 9 and 11 are each a 5 minute job. If the soil is soggy, skip the water that day. If you miss a day, water when you remember. A missed day does not spoil the project. If the weather is cool or dry, little may change by day 12. Leave the tub until day 20 and look again.
 - **p1s3 (10 min)**  
@@ -563,19 +565,19 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
 
 ## Challenges
 ### ch1 · The fossil jacket: carry a fragile fossil safely (35 min)
-- **problem:** Make a jacket for a fragile 'fossil', a plain biscuit. The biscuit must not break when dropped from 20 centimetres onto a folded towel.
+- **problem:** Make a jacket for a fragile 'fossil', a plain biscuit. The biscuit must stay whole when it is dropped from 50 centimetres onto a hard floor.
 - **your turn:** Invent your own way to carry the biscuit and test it with the same drop. What did you change, and why do you think it worked? Is there more than one good way?
-- **constraints:** Use only things from home, with a plain biscuit as the fossil.; The jacket may use paper, cloth strips, flour paste and a box, but not tape or glue.; Test each jacket once with the same drop from the same height onto the same folded towel.; Use a fresh biscuit for each test, and do not eat any of the test biscuits.
+- **constraints:** Use only things from home, with a plain biscuit as the fossil.; The jacket may use paper, cloth strips, flour paste and a box, but not tape or glue.; Test each jacket once with the same drop from the same height onto the same hard floor.; Use a fresh biscuit for each test, and do not eat any of the test biscuits.
 - **general:** Wrap the fossil in many layers of soft paper or cloth and pack it tightly in a box, so that it cannot move.; Carry it on a flat tray or board instead of in the hands, so that nothing bends it.; Pack soft crumpled paper all round it in a box, as a museum does when sending fragile things.
 - **creative:** Make a hard jacket from cloth strips dipped in flour paste, as fossil hunters do with plaster, and leave it to set before moving the fossil.; Build a small box with a cloth sling inside, so that the biscuit hangs and is not touched on any side.; Bury the biscuit in a box of puffed rice. The puffs fill every gap and give way slowly when the box is dropped.
 - **ch1s1 (5 min)**  
-  *Parent does:* Fold a towel and put it on the floor. Drop the first biscuit from 20 centimetres, held by a ruler, onto the towel. Look at what happens. Write down whether it broke.  
+  *Parent does:* Hold the first biscuit 50 centimetres above a hard floor, measured with a ruler. Drop it. Look at what happens. Write down whether it broke. If it stayed whole, use a fresh biscuit and drop it from 1 metre, and use that height for every test.  
   *Parent says:* This biscuit is our fossil, and it has no protection. What do you think will happen? Why?  
   *Child mode:* Drop a biscuit from 20 centimetres onto the towel. Did it break?
   - Ask: Why do real fossil hunters not carry a bone in their bare hands? (good: A fossil bone is fragile and a knock can break it.; A crack can wreck the shape that scientists need.)
-  - Note: Do not eat any of the biscuits. Put the crumbs out for birds or in the bin when you are done.
+  - Note: Do not eat any of the biscuits. Sweep up the crumbs at once, so nobody slips. Put the crumbs out for birds or in the bin when you are done.
 - **ch1s2 (8 min)**  
-  *Parent does:* Try the usual fix. Wrap the second biscuit in many layers of newspaper and cloth, and pack it in the box with more paper around it. Drop the box from the same height onto the towel. Open it and look.  
+  *Parent does:* Try the usual fix. Wrap the second biscuit in many layers of newspaper and cloth, and pack it in the box with more paper around it. Drop the box from the same height onto the floor. Open it and look.  
   *Parent says:* Now the fossil is wrapped. Do you think it will survive? What does the wrapping do to the knock?  
   *Child mode:* Wrap the biscuit in paper and cloth. Pack it in the box. Drop the box. Did it break?
   - Ask: How did the wrapping help, or not help? (good: It spread the knock over a wider space.; It made the fall softer, so the biscuit moved less.)
@@ -587,7 +589,7 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
   - Note: In damp weather the paste can take longer to dry. Give it up to 5 hours or overnight. If it is still soft, test it anyway and write that it was not dry.
   - Wait: Leave the paste jacket to dry for 2 to 3 hours
 - **ch1s4 (10 min)**  
-  *Parent does:* When the jacket is hard, drop it from 20 centimetres onto the towel. Unwrap it carefully. Compare all three biscuits: bare, wrapped and in a paste jacket. Write which survived and which broke.  
+  *Parent does:* When the jacket is hard, drop it from the same height onto the floor. Unwrap it carefully. Compare all three biscuits: bare, wrapped and in a paste jacket. Write which survived and which broke.  
   *Parent says:* Which jacket kept the fossil safest? Did the hardest one work best? Does that match your guess?  
   *Child mode:* Drop the jacket. Unwrap the biscuit. Which biscuits survived?
   - Ask: Which of the three kept the biscuit safest, and what does that suggest? (good: Whichever stayed whole. Many people find the hard jacket works best.; Any honest result with a reason is fine.)
@@ -622,16 +624,16 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
 12. (mcq) Scientists agree about two things at 66 million years ago. Which pair is it?  
    Options: Only an asteroid struck / Only volcanoes erupted / An asteroid struck and the Deccan volcanoes erupted  
    **Answer:** An asteroid struck and the Deccan volcanoes erupted. *Why:* Both happened close to the same time. What scientists still argue about is how much each one caused the great dying.
-13. (count) Imagine a dry sponge weighs 12 grams. With salt in its holes it later weighs 15 grams. How much salt stayed?  
+13. (count) Imagine a dry sponge piece weighs 2 grams. With salt in its holes it later weighs 5 grams. How much salt stayed?  
    **Answer:** 3. *Why:* 15 minus 12 is 3 grams. The salt stayed in the holes while the water dried. These numbers are imagined to practise the sum, not results from the test.
 14. (draw) Draw one sponge piece before and after drying with strong salt water. Show where the salt is.  
    **Answer:** A sponge full of holes filled with salt water before. After, a dry sponge with white salt crystals sitting in and around the holes.. *Why:* The water dries away but the salt stays behind in the holes. In a buried bone, minerals do something similar over a very long time.
 15. (odd) Which is the odd one out, and why? Paleozoic, Mesozoic, Cenozoic, Gondwana.  
    **Answer:** Gondwana, because it is a great southern continent. The other three are eras of time.. *Why:* Eras are stretches of time. Gondwana is a place, the land that held India, Africa, South America, Australia and Antarctica together.
 ### Reading rocks and reasoning (stretch) (stretch, 15 questions)
-1. (mcq) Two cliffs far apart both have a layer with the same ammonite. What might geologists conclude?  
-   Options: The layers are probably about the same age / Both places had the same weather / Rivers carried the shells between them  
-   **Answer:** The layers are probably about the same age. *Why:* Ammonite shells changed fast, so one kind marks a short time. If you chose the weather or the rivers, you have not used the idea of index fossils.
+1. (mcq) A stone sea shell lies high on a mountain, far from any sea. What is the best explanation?  
+   Options: The rock was once sea floor and was lifted up / Sea animals climbed the mountain / Someone dropped it there long ago  
+   **Answer:** The rock was once sea floor and was lifted up. *Why:* Fossil shells lie in the layers of a rock. If the shell is in the rock, the rock formed under water. Slow movements of the Earth can push old sea floor up into mountains. If you chose the second option, remember that the shell is part of the rock itself.
 2. (count) A rock formed with 80 unstable atoms. After three half-lives, how many are still unchanged?  
    **Answer:** 10. *Why:* 80 to 40 is one half-life, 40 to 20 is two and 20 to 10 is three. So 10 are left.
 3. (truefalse) Rock layers that are tilted must have been laid down tilted.  
@@ -641,11 +643,11 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
 5. (order) Put these in order on the time string, from nearest to the NOW end to farthest.  
    **Answer:** ['Our species appears', 'The great dying', 'The first dinosaurs', 'The Earth forms']. *Why:* Our species is about 3 lakh years old. The great dying was 66 million years ago. The first dinosaurs came about 230 million years ago, and the Earth formed about 4.5 billion years ago.
 6. (match) Match each place in India with what was found there.  
-   **Answer:** Balasinor in Gujarat → a huge dinosaur nesting ground; Jabalpur → the first dinosaur bones found in Asia; Ariyalur in Tamil Nadu → limestone full of ammonites; the Siwalik hills → a giant tortoise and a giant relative of the giraffe. *Why:* India has fossils from every era. Each of these places holds a different part of the story.
+   **Answer:** Balasinor in Gujarat → a huge dinosaur nesting ground; Jabalpur → some of the first dinosaur bones found in Asia; Ariyalur in Tamil Nadu → limestone full of ammonites; the Siwalik hills → a giant tortoise and a giant relative of the giraffe. *Why:* India has fossils from every era. Each of these places holds a different part of the story.
 7. (label) Draw a crow's foot. Label three features it shares with the foot of a small meat-eating dinosaur.  
    **Answer:** ['Scales: rows of small hard plates on the skin', 'Three long toes pointing forward: with one more toe pointing back', 'Claws: a hard pointed nail at the end of each toe']. *Why:* A strong drawing shows scaly skin and three forward toes. These are the features that remind us that a bird is a living dinosaur.
 8. (write) Mary Anning sold fossils and also worked out what they were. Was she a collector or a scientist? Why?  
-   **Answer:** Answers vary. A strong answer gives a reason, for example: she was both, because she found fossils and she also studied bodies and worked out what she had found. Scientists came to ask her, so her knowledge counted.. *Why:* The two jobs overlap. The reason matters more than which word you pick.
+   **Answer:** Answers vary. A strong answer gives a reason. For example, she was both: she found fossils, and she also studied bodies and worked out what she had found. Scientists came to ask her, so her knowledge counted.. *Why:* The two jobs overlap. The reason matters more than which word you pick.
 9. (perspective) Why did the dinosaurs die out 66 million years ago?  
    **Answer:** Answers vary. A good answer asks for more exact dates for the lava flows and the impact, or for records of old sea temperatures.. *Why:* Scientists still argue about how much each cause did. The timing is too close for the dating methods to separate easily.
 10. (mcq) Which clue points to a sudden violent shock, and not to slow change?  
@@ -663,8 +665,8 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
    **Answer:** ['plants']. *Why:* Plants need sunlight to make food. When plants failed, the animals who ate them starved, and then the animals who ate those.
 ### Hard questions and open puzzles (challenge) (challenge, 15 questions)
 1. (mcq) A kettle in a hard-water area has a white crust inside. How is this like a fossil forming?  
-   Options: Minerals left behind by water / Water turning into rock / Metal turning into salt  
-   **Answer:** Metal turning into salt. *Why:* Water carries dissolved minerals. When the water dries or moves on, the minerals stay behind. If you chose the second option, water itself does not turn into rock.
+   Options: Water turning into rock / Metal turning into salt / Minerals left behind by water  
+   **Answer:** Minerals left behind by water. *Why:* Water carries dissolved minerals. When the water dries or moves on, the minerals stay behind. If you chose the first option, water itself does not turn into rock.
 2. (write) A layer of rock holds no fossil of a certain animal. Can we say she did not exist then? Explain.  
    **Answer:** No. A missing fossil may mean none of that kind was buried fast. Or the fossils may lie where nobody has dug. A missing fossil is not proof.. *Why:* The fossil record is a small and uneven sample, so a missing fossil is weak evidence.
 3. (fill) In a rock, one-sixteenth of the unstable atoms are left. That is ____ half-lives.  
@@ -694,7 +696,7 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
 14. (truefalse) Every feathered dinosaur could fly.  
    **Answer:** False. *Why:* False. Many feathered dinosaurs could not fly. Feathers seem to have helped with heat and display first.
 15. (write) The same Glossopteris leaves lie in India and in Africa. How could this show that the two lands were once joined?  
-   **Answer:** A good answer says that the plants had heavy seeds that could not cross wide oceans, so the lands must have been joined when the trees lived there. Wegener used this and other clues.. *Why:* The same land plants on far-apart lands are best explained if the lands were once one.
+   **Answer:** A good answer says that the plants had heavy seeds that could not cross wide oceans. So the lands must have been joined when the trees lived there. Wegener used this and other clues.. *Why:* The same land plants on far-apart lands are best explained if the lands were once one.
 
 ## Videos
 - **How a bone becomes a fossil** (To be found, 5 min) id `to find`: To see slowly in pictures what no child can watch happen: a body buried, the minerals filling the bone and the stone being dug up. *Check:* Video id still to find. Look for a short, accurate film of 3 to 6 minutes from a museum or a university. A parent should preview it.
@@ -735,9 +737,9 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
 11. (mcq) Why do biologists call a crow a dinosaur?  
    Options: Crows look just like Tyrannosaurus / Crows descend from dinosaurs, so they belong / Crows grow as big as dinosaurs  
    **Answer:** Crows descend from dinosaurs, so they belong. *Why:* Biologists name groups by descent. A descendant belongs to the group of her ancestors, whatever she looks like.
-12. (mcq) A fossil shows bones only. Can we tell if the dinosaur had feathers?  
-   Options: No, only fuzz prints or colour packets show it / Yes, bones always show feathers / Yes, from the size of the bones  
-   **Answer:** No, only fuzz prints or colour packets show it. *Why:* Feathers are soft and rarely kept. Scientists need an impression of fuzz or the tiny colour packets, which a bone alone does not have.
+12. (mcq) A fossil shows only bones, with no print of skin or fuzz. Can scientists usually tell whether the dinosaur had feathers?  
+   Options: Usually not, because feathers are soft and are kept only in very fine rock / Yes, bones always show feathers / Yes, from the size of the bones  
+   **Answer:** Usually not, because feathers are soft and are kept only in very fine rock. *Why:* Feathers are soft and rarely kept. Scientists need an impression of fuzz or the tiny colour packets, which a bone alone does not have. A few bones have small bumps where feathers were anchored, but most do not.
 13. (mcq) A thin clay layer all round the world is rich in iridium, rare on the Earth's surface. What does it suggest?  
    Options: Fish carried the metal from the sea / Rain washed the metal from old forests / Much of the metal came from space  
    **Answer:** Much of the metal came from space. *Why:* Iridium is rare at the Earth's surface but common in asteroids. A worldwide layer rich in it suggests something from space.
@@ -750,7 +752,7 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
 16. (mcq) Why does the Salt Sponge Test use three equal pieces cut from one sponge?  
    Options: So each piece is a different kind of sponge / So all three dry in one hour / So only the salt changes between them  
    **Answer:** So only the salt changes between them. *Why:* In a fair test, one thing changes and the rest stays the same. Equal pieces from one sponge mean any difference comes from the salt.
-17. (mcq) The strong-salt sponge dried stiffest in five days. What does this show about real fossils?  
+17. (mcq) Suppose the strong-salt sponge dries stiffest after five days. What does this show about real fossils?  
    Options: Fossils form in only five days / Minerals filling spaces can make something hard / Real fossils are made of salt  
    **Answer:** Minerals filling spaces can make something hard. *Why:* The test copies one step: something left behind in holes makes the sponge hard. Real fossils take thousands to millions of years, and are made of minerals such as silica or calcite.
 
@@ -772,7 +774,7 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
 - Look at a cement bag or a wall of plaster. Notice that the cement comes from limestone, which began as the shells of sea animals.
 
 ## Open questions
-- **How much of the extinction 66 million years ago was caused by the asteroid, and how much by the Deccan eruptions?** Both happened within a span too short for present dating methods to separate cleanly, and two careful datings of the lavas disagree. Better dates and more complete rock sequences, including in India, are needed.
+- **How much of the extinction 66 million years ago was caused by the asteroid, and how much by the Deccan eruptions?** Both happened so close together that present dating methods cannot separate them cleanly. Two careful datings of the lavas disagree. Scientists need better dates, and fuller rock sequences, including ones in India.
 - **Why did some groups survive the extinction and others not?** Small size, diet, burrowing and living in fresh water all seem to have helped, but there are exceptions to each. With so few fossils from the critical years, chance cannot be separated from advantage.
 - **What did most dinosaurs look and sound like?** Colour is known for only a handful of feathered species, and even there only in part. Voices, displays and most behaviour leave no fossil trace.
 - **How long can soft tissue and proteins last inside a fossil?** Reports of such material in dinosaur bones are disputed. Chemists and palaeontologists do not yet agree on what is original, what is contamination, or how such survival could work.
@@ -786,7 +788,7 @@ That night Poonguzhali put the ammonite on the windowsill. She thought about the
 - When someone says 'the dinosaurs are gone', what could you say back?
 
 ## Jokes
-- What did the sponge say to the salt water? *'Stay! I will hold on to you for as long as I can.'*
+- What did the sponge say after a day in strong salt water? *'I am feeling a bit crusty.'*
 - Why did the chicken cross the road? *She was a dinosaur, and she had been crossing since before there were roads.*
 - What is a fossil's favourite song? *'Rock Around the Clock'.*
 - What did one trilobite say to another when they met after a long time? *'Long time no sea!'*
@@ -808,10 +810,10 @@ Alike and Different (sci.evolution.L4): Topic-level song
 
 ## Things to buy
 - [A soft kitchen foam sponge, about 1 piece](https://www.amazon.in/s?k=kitchen+foam+sponge) (material): The Salt Sponge Test needs three equal pieces cut from one sponge. A pack of two or three costs about 20 to 40 rupees at any grocery or stationery shop. Used in e1. Instead use three equal folded squares of thick cotton cloth from an old towel or duster, and follow the same steps.
-- [A small magnifying glass](https://www.amazon.in/s?k=magnifying+glass+kids) (tool): To look at salt crystals on the sponge, a bird's foot and the layers in a stone. A basic one costs between 100 and 200 rupees. Used in e1, a3, p1. Instead use the zoom of a phone camera held very still, or look closely with your eyes.
-- [A packet of plain biscuits (Marie or Parle-G)](https://www.amazon.in/s?k=marie+biscuits) (material): The 'fossil' in the fossil jacket challenge. It costs about 10 to 20 rupees. You need 3 biscuits. Used in ch1. Instead use any dry, thin, crisp biscuit or a papad that breaks easily.
+- [A small magnifying glass](https://www.amazon.in/s?k=magnifying+glass+kids) (tool): To look at salt crystals on the sponge, a bird's foot and the layers in a stone. A basic one costs between 100 and 200 rupees. Used in e1, a3. Instead use the zoom of a phone camera held very still, or look closely with your eyes.
+- [A packet of plain biscuits (Marie or Parle-G)](https://www.amazon.in/s?k=marie+biscuits) (material): The 'fossil' in the fossil jacket challenge. A packet costs about 10 to 20 rupees. You need at least 3 biscuits, and one packet gives a few spare. Used in ch1. Instead use any dry, thin, crisp biscuit or a papad that breaks easily.
 - [Printing: the game cards and worksheets](https://www.amazon.in/s?k=printer+paper+a4) (printing): The game needs about 3 pages (24 cards, 3 era labels and a score sheet) and the three worksheets need about 6 pages. At a copy shop this costs about 2 to 5 rupees a page. Used in g1, ws-core, ws-stretch, ws-challenge. Instead copy the cards by hand on small pieces of paper, and write the worksheet answers in a notebook.
-- [A picture book about Mary Anning, such as 'Stone Girl, Bone Girl' by Laurence Anholt](https://www.amazon.in/s?k=stone+girl+bone+girl+mary+anning) (book): A story about her life, for a parent to read aloud. A copy may cost about 500 to 800 rupees, and the price and edition vary. Used in a4. Instead borrow it from a library, or use the card about Mary Anning in this lesson.
+- [A picture book about Mary Anning, such as 'Stone Girl, Bone Girl' by Laurence Anholt (look for it in a library)](https://www.amazon.in/s?k=stone+girl+bone+girl+mary+anning) (book): A story about her life, for a parent to read aloud. It may be hard to find in India, so ask a library or a second-hand bookshop. It is not needed, because the card about her in this lesson is enough. Used in a4. Instead use the card about Mary Anning in this lesson, or ask a librarian for any children's book about her.
 
 ## Warm-up
 - A fossil is a trace of old life kept in rock. Name one thing that could be a fossil. → A bone, tooth, shell, leaf, footprint or burrow.

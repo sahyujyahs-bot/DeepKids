@@ -1,0 +1,21 @@
+{
+ "unit": "sci.weather.monsoon-and-oceans.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after two searches, ground or air above 45 degrees Celsius in central India in May and sea off Kochi about 30 degrees; pressure difference of about 2 to 3 parts in 100; the wind's journey taking about a week.",
+    "Checked 2026-12-03: unverified after two searches, air cools about 6 degrees Celsius per kilometre when moist (the worksheet gives 5 to 6 as data); about 7 parts in 100 more vapour per degree.",
+    "Checked 2026-12-03: unverified after two searches, Gadgil, Joseph and Joshi 1984 as source of the 28 degree threshold; Sikka and Gadgil 1980 on cloud belts (only seen cited for monsoon oscillations); Dommenget and Latif 2002; the 2019 positive dipole and late heavy rain.",
+    "Checked 2026-12-03: unverified after two searches, top few metres of ocean hold about as much heat as the whole atmosphere; the Somali Current being among the fastest open-ocean currents.",
+    "Checked 2026-12-03: unverified after two searches, chakara near Alappuzha, length of the monsoon fishing ban, oil sardine swings and the CMFRI explanation.",
+    "Checked 2026-12-03: unverified after two searches, 2009 rain about one-fifth below average (2002 at 19% below was confirmed); Gilbert Walker's use of Indian office staff for the sums; Bjerknes 1969; Gadgil's moving rain belt view and her work on failed forecasts; Skymet in Noida.",
+    "Checked 2026-12-03: unverified after two searches, Samba season, eris older than a thousand years, johads, twice-weekly farm weather messages with a five-day forecast.",
+    "Checked 2026-12-03: unverified after two searches, cultural items: Sangam poems on clouds, Kalidasa's Meghaduta dating, Tirukkural, Chandogya five fires, Tao Te Ching, Lovelock and Margulis 1970s, pied cuckoo arrival, Arikamedu finds and Roman coin hoards."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

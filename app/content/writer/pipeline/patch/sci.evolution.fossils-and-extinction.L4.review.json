@@ -1,0 +1,526 @@
+{
+ "unit": "sci.evolution.fossils-and-extinction.L4",
+ "ops": [
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 47,
+   "item": {
+    "term": "Evolution",
+    "meaning": "The slow change in the kinds of living beings over many generations, as families gain new features and split into new kinds.",
+    "example": "Birds come from small feathered dinosaurs, and their bodies have changed over millions of years.",
+    "art": "A small feathered dinosaur on the left changing step by step into a crow on the right."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 37,
+   "item": {
+    "term": "Pressure",
+    "meaning": "The push of a weight pressing on something. Deep in the ground, the rock above squeezes everything below.",
+    "example": "Press a wet sponge in your hand and water squeezes out. Rock piled above squeezes mud in the same way, only far harder.",
+    "art": "A hand squeezing a wet sponge with water dripping out."
+   }
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A dinosaur bone in a museum is as heavy and hard as rock, because it is rock. So how did a living bone become a stone of the same shape? In this lesson you soak sponges in salt water and watch the holes fill, as the spaces in a buried bone fill with minerals. You learn how fossils form, and you meet Mary Anning, who read the sea cliffs better than the scholars of her day. Then you follow the dinosaurs to their great dying 66 million years ago, and to the ones who came through and are alive today as birds."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.0",
+   "value": "I can say what a fossil is. I can name four kinds: stone bones and shells, moulds and casts, traces such as footprints, and bodies kept in amber or ice."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.6",
+   "value": "I can give the evidence for the asteroid and for the Deccan volcanoes in the extinction of 66 million years ago. I can say what is still debated."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "A fossil can be part of a body, such as a bone, a tooth, a shell or a leaf. It can also be a trace that a living being left behind, such as a footprint, a burrow or a dropping. Scientists who study fossils are called palaeontologists. Body fossils tell them what an animal or plant was built like. Trace fossils tell them what a living animal did. A line of footprints can show roughly how fast a dinosaur walked and whether a herd moved together. No skeleton can show that. Fossils are found on every continent, on mountain tops and under the sea floor."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "Permineralisation is the slow filling of the tiny spaces in a buried bone, shell or piece of wood. Minerals carried in water fill them, until the remains are stone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "In a hard-water area, the white crust inside a kettle or on a tap is a small version of this. It is minerals left behind by water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.0",
+   "value": "Fossil droppings are called coprolites. Mary Anning noticed that certain stones lay inside the skeletons of sea reptiles and held fish bones and scales. The geologist William Buckland explained them in print in 1829."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "In 2016 the Chinese palaeontologist Lida Xing found a piece of amber in a market in Myanmar. It held part of a small dinosaur's tail, covered in feathers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Think of a crow who dies in a park. Within days, ants, beetles, dogs and bacteria have taken the body apart. Within months only a few bones and feathers are left. This is how nature recycles, and it is what happens to nearly every body. To become a fossil, a body must be buried quickly, usually under water, in mud with little oxygen. Hard parts last best. So the record is full of sea shells and has few forest animals. Soft-bodied animals such as jellyfish and worms hardly appear. Scientists think that only a tiny share of all the species that ever lived have left any fossil that people have found."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "At a few special places, such as the Burgess Shale in Canada, fine mud buried soft animals very fast. Their outlines and even their guts were kept."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "Geologists divide the last 540 million years or so into three eras. The Paleozoic means 'old life', the Mesozoic 'middle life' and the Cenozoic 'recent life'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "The Earth is about 4.5 billion years old. For most of that time, living beings were single cells. The Paleozoic era ran from about 540 million years ago to about 250 million years ago. In it came fish, the first forests, insects and the first four-legged animals on land. The Mesozoic era ran from about 250 million years ago to 66 million years ago. This was the time of the great reptiles, among them the dinosaurs, who first appeared about 230 million years ago. The first birds, the first mammals and the first flowers also belong to the Mesozoic. The Cenozoic era runs from 66 million years ago to today. In it, mammals and birds spread into many forms."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Mary Anning grew up poor in Lyme Regis, a town on the south coast of England where the sea cliffs crumble in winter storms. Her father, a carpenter, taught her to find fossils to sell to visitors. He died when she was eleven and left the family in debt. In 1811 and 1812 her brother Joseph found a huge skull, and Mary found and dug out the rest. This was the first ichthyosaur skeleton to be studied by scientists. In 1823 she found the first complete plesiosaur, and in 1828 the first pterosaur found in Britain. She taught herself anatomy by cutting up fish and cuttlefish. Scientists visited her for her knowledge, and many then wrote papers that did not name her."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "He doubted her plesiosaur. The neck had far more bones than he thought any reptile could have, and he suspected a fake made from two animals. Geologists examined the fossil and found it real, and Cuvier later accepted this."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Some of the first dinosaur bones known from Asia were found near Jabalpur in about 1828 by William Sleeman, an officer of the East India Company. In the years around 1960, a team from the Indian Statistical Institute in Kolkata dug up a long-necked plant-eater in what is now Telangana. They named the dinosaur Barapasaurus tagorei, 'big-legged lizard', in honour of Rabindranath Tagore. At Rahioli near Balasinor in Gujarat, geologists in the 1980s found one of the largest dinosaur nesting grounds known, with thousands of eggs. From the same rocks came Rajasaurus narmadensis, a meat-eater with a horn on the head, named in 2003. The bones had been collected by the geologist Suresh Srivastava."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "At a site in Gujarat, a fossil snake about 3.5 metres long was found coiled in a nest. Beside her lay a dinosaur hatchling just out of the egg. Dhananjay Mohabey found the fossil, and the snake was named Sanajeh in 2010."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "In the 1830s Hugh Falconer and Proby Cautley dug in the Siwalik hills, at the foot of the Himalayas. They found a giant tortoise and Sivatherium, a huge relative of the giraffe."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Birds descend from small feathered meat-eating dinosaurs. In the way biologists name groups, descendants belong to the group of their ancestors, so birds are dinosaurs."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "A dinosaur from Mongolia was named 'egg thief' in the 1920s, because bones lay beside a nest of eggs. Later fossils showed that this kind of dinosaur sat on their own nests, like a brooding hen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "Many features of the skeleton, together with feathers, eggs and sleeping pose, link birds to one group of meat-eating dinosaurs. No other explanation fits so many facts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.2.who",
+   "value": "Most people, and most children's dinosaur books"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "For most of the last two centuries, every colour in a dinosaur painting was a guess. In 2008 the Danish scientist Jakob Vinther showed that tiny packets in fossil feathers were colour packets. In living birds, the shape of such a packet goes with the colour: sausage shapes for black, round ones for reddish-brown. In 2010 an international team found that Sinosauropteryx had a reddish-brown tail with pale rings. Behaviour is read from traces. In 1978, in Montana in the USA, a rock-shop owner named Marion Brandvold found the tiny bones of baby dinosaurs. Nearby were nests with worn-toothed young still in them, so the parents probably brought food."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "Heat and pressure (the squeezing weight of the rock above) during burial change the shape of the packets, and other colours, such as yellows and greens, come from materials that do not survive. So even the best fossil gives only part of the picture."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Until about 1800, many scholars in Europe believed that no kind of animal could vanish completely. Strange fossil bones were said to belong to animals still living in unexplored lands. In 1796 Georges Cuvier compared the bones of living Indian and African elephants with fossil bones from Siberia and North America. The fossil animals, the mammoth and the mastodon, were clearly different kinds. Animals so huge could hardly be hiding. Cuvier concluded that whole species had died out. Extinction is an ordinary part of the history of life. Species usually last for a few million years. A few times, very many have died together in a short time. This is called a mass extinction."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "The dodo was a large flightless pigeon of Mauritius. The last ones were seen in the late 1600s, within about a hundred years of sailors arriving with dogs, pigs and rats."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "He held that nature would never let any link in the chain of living beings be lost. He expected explorers to find living mastodons in the American West. They did not."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "At the top of the Mesozoic rocks, all round the world, lies a thin layer of clay. Below it are dinosaur fossils. Above it there are none except birds. In 1980 a team in the USA reported that the clay was rich in iridium, a metal rare on the Earth's surface and common in asteroids. The team was Luis Alvarez, his son Walter Alvarez, Frank Asaro and Helen Michel. They proposed that an asteroid had struck. The crater was found later, buried under the coast of Mexico at Chicxulub, about 180 kilometres across. Dust and soot may have darkened the sky for months or years. Plants need sunlight to make food, so many plants failed, and then plant-eaters and meat-eaters starved."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "The Deccan Traps are a huge pile of hardened lava flows covering much of western and central India. They erupted mostly within about a million years, around 66 million years ago."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "The trouble is timing. The extinction, the asteroid and the main eruptions all fall within a few hundred thousand years, 66 million years ago. Atomic clocks at that distance cannot separate events much closer together than some tens of thousands of years. Two teams dated the Deccan lavas in 2019 with different methods. One found that the biggest eruptions came just before the extinction. The other found that they came just after. Sea-floor mud, which records ancient temperatures, has been read both ways. The question is a real one about how the living world breaks. It may break by one sudden blow, by long strain, or by a blow that lands on a world already strained."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "Fossil pollen shows forests collapsing worldwide. The bird lines that survived trace back to ground-dwellers, and tree-dwelling birds appeared again later through evolution (the slow change of living beings over many generations)."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.definition",
+   "value": "Things made by people, such as concrete, plastic and bricks, are being buried now. So are the bones of the animals people raise. They may become the fossils of the future. Whether this marks a new age of the Earth is debated."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Fossils are still forming. Every river carries mud to the sea, and whatever lies in that mud may be kept. For our time that includes plastic, glass, concrete and metal. The geologist Jan Zalasiewicz calls such objects technofossils. In 2018 Carys Bennett and her team pointed to another marker. More than 20 billion chickens are alive at any moment, far more than any wild bird. Their bones are buried in rubbish heaps across the world. Some scientists proposed naming a new age, the Anthropocene, for the time in which people have changed the planet. In 2024 a committee of geologists voted against making this an official age."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "A plastic bottle buried in river mud may leave a bottle-shaped mould in the rock long after the plastic has broken down."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Indohyus, a small deer-like mammal about 48 million years old, was first collected in Kashmir by the Indian geologist A. Ranga Rao. In 2007 Hans Thewissen and his team studied the bones of Indohyus. The ear bone has a thick form that is found otherwise only in whales. The heavy limb bones suited wading in water. Other fossils from the region show the steps from walking to swimming."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "Fossil 'tongue stones' are the teeth of ancient sharks, though people once believed that they were the tongues of serpents turned to stone."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Comparisons of skeletons and of DNA both place crocodiles and birds on neighbouring branches. Crocodiles also build nests, guard them and answer the calls of their young, as birds do. Fossils show that at least some dinosaurs did the same."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Critics, such as Thomas Kaye in 2008, argued that the soft material could be slime made by bacteria long after burial. Others thought it could be modern contamination in the laboratory. Chemists doubted that any protein could last so long. The debate has moved towards accepting some survival, but how much is original is still argued."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "In 2024 Mark Witton and Richard Hing argued against the idea. They said that griffin pictures are older than the trade routes and look like mixtures of known animals. They also said that the fossil sites are hundreds of kilometres from the gold. No ancient text is known that links a griffin to bones."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "They counted dinosaur species through time. For some ten million years before the end, they found, new species appeared more slowly than old ones vanished."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Salt Sponge Test, the sponge from the strong salt water usually dries stiff and heavy, because salt has filled its holes. The sponge keeps its shape, but something new now fills it. A fossil bone is a far slower change of the same kind. Minerals fill the holes of the bone, and what is left is stone in the exact shape of a bone that is gone. The dinosaur line went another way, from egg to egg, and is the bird at your window. So the past is not simply gone. Part of it became stone under your feet, and part of it is still hatching."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "You are the present end of a line of parents that has never once been broken. It runs back through mammals who survived the great dying, and far beyond. Your own bones are made of minerals that have been rock and sea before. So you are very old and very new at once."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A fossil seems at first to be about loss: an animal who is gone, a sea that dried. Read more carefully, the lesson is about continuity. Nothing in the story left the Earth. The shell became limestone, the limestone becomes cement and houses, and the dinosaur became the hen. What we call an ending is, each time, a change of form. In the Advaita Vedanta tradition of India, consciousness is the ground in which all these forms arise and pass. Many scientists would say only that matter is recycled and lineages continue by chance, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "Both happened so close together that present dating methods cannot separate them cleanly. Two careful datings of the lavas disagree. Scientists need better dates, and fuller rock sequences, including ones in India."
+  },
+  {
+   "op": "set",
+   "path": "story.text.13",
+   "value": "'There are none in any sea. Sixty-six million years ago they all died out, in the same great dying that took the big dinosaurs. Some scientists say a rock from space caused the dying. Some say it was the lava that poured out where Maharashtra is now. Many think that both had a part. They are still arguing over how much each did.'"
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.5",
+   "value": "The 24 cards divide evenly among 2, 3 or 4 players. That makes 12 turns each for 2 players, 8 for 3 players and 6 for 4 players."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "If you miss a day, press them when you remember and write which day it was. One missed check does not spoil the test, because the sponges keep drying. After rain or in humid weather the pieces may stay damp. Give them up to 3 more days, 8 in all, and do the day 5 comparison when all three are dry. Strong salt draws water from damp air. If the strong-salt sponge is still damp after 8 days, compare anyway, write that it stayed damp, and try a drier room or a spot in front of a fan."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "What the test cannot tell us: salt crystals are not stone. Real fossils are made by minerals such as silica or calcite, in the ground, over a very long time. This test models only the step in which minerals fill spaces. If all three feel alike, do not change the answer. That is a real result. Try again with three equal folded squares of thick cotton cloth and the same steps, or use thicker pieces and give them extra days. Cloth that holds strong salt usually dries stiffer."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.0.item",
+   "value": "atta, about 8 tablespoons, plus a little extra for dusting"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.2.item",
+   "value": "water, about 4 tablespoons"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Mix 8 tablespoons of atta with 1 tablespoon of salt. Add water a spoonful at a time, until you have a soft dough that does not stick to your fingers. Make two balls of dough, one about the size of a lemon and one about the size of a lime."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.materials.1.item",
+   "value": "four kinds of dry grain or dal that look different, about 4 tablespoons each (for example white rice, yellow toor dal, orange masoor dal and black urad dal)"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Pour about 4 tablespoons of the first grain into the tumbler. Level it with a spoon. Lay slip A on top, pressed against the glass so that it shows from outside. Add the second grain and slip B, then the third with slip C and the fourth with slip D."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.parent",
+   "value": "Pour slowly so that the layers stay flat and neat. If you do not have four kinds, use three or two and swap them in turn. If the grains mix a little, that is fine, and real layers are also not always neat."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.do",
+   "value": "Hold the jar and tilt it slowly, by no more than about 20 degrees, with one hand under the base. Look at the stripes. Then put the jar back upright."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.parent",
+   "value": "Do not tilt it more than a little, or the grains slide and spill. Keep the jar on a shelf as a display, or pour the grains back into the kitchen jars if they are still clean."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.context",
+   "value": "In this activity you look closely at a crow, pigeon, sparrow or hen. You check which features she shares with small feathered dinosaurs. You find out what a feature list can and cannot show."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.do",
+   "value": "Fill in a table with five features of a small feathered dinosaur. They are feathers, hollow bones, a wishbone, scaly three-toed feet and hard-shelled eggs in a nest. Tick 'seen' for those you saw today. For the others, write how you could find out."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.say",
+   "value": "A museum puts a small card next to a fossil. In Mary Anning's time, many of the papers about her finds did not name her. Who do you think should be named on the card?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.say",
+   "value": "We water it a little so the soil stays damp, like mud. We do not dig, except for one gentle look on day 6, because digging would stop the change."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Make a jacket for a fragile 'fossil', a plain biscuit. The biscuit must stay whole when it is dropped from 50 centimetres onto a hard floor."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.2",
+   "value": "Test each jacket once with the same drop from the same height onto the same hard floor."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.5",
+   "value": "a hard floor (tiles or cement) and a ruler or measuring tape"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Hold the first biscuit 50 centimetres above a hard floor, measured with a ruler. Drop it. Look at what happens. Write down whether it broke. If it stayed whole, use a fresh biscuit and drop it from 1 metre, and use that height for every test."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Try the usual fix. Wrap the second biscuit in many layers of newspaper and cloth, and pack it in the box with more paper around it. Drop the box from the same height onto the floor. Open it and look."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.3.do",
+   "value": "When the jacket is hard, drop it from the same height onto the floor. Unwrap it carefully. Compare all three biscuits: bare, wrapped and in a paste jacket. Write which survived and which broke."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "Do not eat any of the biscuits. Sweep up the crumbs at once, so nobody slips. Put the crumbs out for birds or in the bin when you are done."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.0.art",
+   "value": "A plain biscuit lying above a hard floor with a ruler standing beside it to show 50 centimetres."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.0.caption",
+   "value": "1. Drop the plain biscuit from 50 centimetres onto a hard floor. This is the test."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "This is a design problem. A fragile fossil bone breaks easily, so fossil hunters wrap it in a hard jacket before they carry it away. You use a biscuit as the fossil and invent a jacket that keeps it whole through a drop test onto a hard floor."
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.p",
+   "value": "A fossil shows only bones, with no print of skin or fuzz. Can scientists usually tell whether the dinosaur had feathers?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "Usually not, because feathers are soft and are kept only in very fine rock",
+    "Yes, bones always show feathers",
+    "Yes, from the size of the bones"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.why",
+   "value": "Feathers are soft and rarely kept. Scientists need an impression of fuzz or the tiny colour packets, which a bone alone does not have. A few bones have small bumps where feathers were anchored, but most do not."
+  },
+  {
+   "op": "set",
+   "path": "quiz.16.p",
+   "value": "Suppose the strong-salt sponge dries stiffest after five days. What does this show about real fossils?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.p",
+   "value": "Imagine a dry sponge piece weighs 2 grams. With salt in its holes it later weighs 5 grams. How much salt stayed?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "A hiker finds a stone shell of a sea animal high on a mountain slope, far from any sea. What is the best explanation?",
+    "opts": [
+     "The rock was once sea floor and was lifted up",
+     "Sea animals climbed the mountain",
+     "Someone dropped it there long ago"
+    ],
+    "a": 0,
+    "why": "Fossil shells lie in the layers of a rock. If the shell is in the rock, the rock formed under water. Slow movements of the Earth can push old sea floor up into mountains. If you chose the second option, remember that the shell is part of the rock itself.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.pairs.1.1",
+   "value": "some of the first dinosaur bones found in Asia"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.a",
+   "value": "Answers vary. A strong answer gives a reason. For example, she was both: she found fossils, and she also studied bodies and worked out what she had found. Scientists came to ask her, so her knowledge counted."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.a",
+   "value": "A good answer says that the plants had heavy seeds that could not cross wide oceans. So the lands must have been joined when the trees lived there. Wegener used this and other clues."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts",
+   "value": [
+    "Water turning into rock",
+    "Metal turning into salt",
+    "Minerals left behind by water"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.why",
+   "value": "Water carries dissolved minerals. When the water dries or moves on, the minerals stay behind. If you chose the first option, water itself does not turn into rock."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "What did the sponge say after a day in strong salt water?",
+    "a": "'I am feeling a bit crusty.'"
+   }
+  },
+  {
+   "op": "set",
+   "path": "buy.4.item",
+   "value": "A picture book about Mary Anning, such as 'Stone Girl, Bone Girl' by Laurence Anholt (look for it in a library)"
+  },
+  {
+   "op": "set",
+   "path": "buy.4.why",
+   "value": "A story about her life, for a parent to read aloud. It may be hard to find in India, so ask a library or a second-hand bookshop. It is not needed, because the card about her in this lesson is enough."
+  },
+  {
+   "op": "set",
+   "path": "buy.4.plan",
+   "value": "Instead use the card about Mary Anning in this lesson, or ask a librarian for any children's book about her."
+  },
+  {
+   "op": "set",
+   "path": "buy.2.why",
+   "value": "The 'fossil' in the fossil jacket challenge. A packet costs about 10 to 20 rupees. You need at least 3 biscuits, and one packet gives a few spare."
+  },
+  {
+   "op": "set",
+   "path": "buy.1.used_in",
+   "value": [
+    "e1",
+    "a3"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Thiruvakkarai fossil wood park near Villupuram: stone tree trunks about 20 million years old.",
+    "Coprolites: Mary Anning's observations and William Buckland's publication of 1829.",
+    "Lida Xing's feathered tail in amber, 2016, Myanmar, about 99 million years old; Society of Vertebrate Paleontology letter of 2020 about amber bought after 2017.",
+    "Dinosaur footprints in Jaisalmer district, Rajasthan.",
+    "Darwin's image of the fossil record as a book with few pages; Eldredge and Gould 1972.",
+    "Steno's rule 1669 and shark head 1666; William Smith's map of 1815.",
+    "Ariyalur limestone as ancient sea floor with ammonites, between about 100 and 66 million years old.",
+    "Potassium to argon half-life about 1.3 billion years; Clair Patterson 1956, Earth about 4.5 billion years.",
+    "Eras: Paleozoic about 540 to 250, Mesozoic about 250 to 66, Cenozoic 66 million years ago to now; first dinosaurs about 230 million years ago. One-day clock: first dinosaurs about 10.45 at night, extinction about 11.39, our species (about 3 lakh years) in the last six seconds.",
+    "A 'day of Brahma' of 4.32 billion years in the Puranas.",
+    "Mary Anning 1799 to 1847; father a carpenter who died when she was eleven; ichthyosaur 1811 to 1812 with Joseph; plesiosaur 1823; pterosaur 1828; Dissenter family; Geological Society admitted women only in the 1900s; landslide of 1833 and her dog Tray; Elizabeth Philpot and fossil ink; statue 2022 and Evie Swire; Cuvier's doubt; Hugh Torrens.",
+    "Richard Owen coined 'dinosaur' in 1842; Patagotitan more than 30 metres; bee hummingbird about 2 grams.",
+    "William Sleeman, Jabalpur, about 1828, among the first dinosaur bones known from Asia; Barapasaurus tagorei, Telangana, Indian Statistical Institute, dug around 1960, named 1975; Rahioli near Balasinor nesting ground found in the 1980s, thousands of eggs; Rajasaurus named 2003, bones collected by Suresh Srivastava; Sanajeh 2010, about 3.5 metres, found by Dhananjay Mohabey.",
+    "Falconer and Cautley in the Siwaliks in the 1830s: giant tortoise and Sivatherium; Birbal Sahni's institute in Lucknow, 1946.",
+    "Glossopteris more than 250 million years old, in eastern Indian coalfields and across the southern continents; Wegener 1912; du Toit; Harold Jeffreys; origin of the name Gondwana; ammonites in Spiti; shaligrams from the Gandaki river.",
+    "Archaeopteryx 1861; Huxley; Ostrom and Deinonychus in the 1960s; Li Yumin and Sinosauropteryx 1996; Xu Xing; feathered relatives of Tyrannosaurus.",
+    "The 'egg thief' dinosaur found brooding; Mei long; about 11,000 bird species and about 6,500 mammal species; Alan Feduccia's view.",
+    "Vinther 2008; Sinosauropteryx tail colour 2010; Marion Brandvold, Jack Horner and Bob Makela, Maiasaura, Montana, 1978; Maria McNamara's cautions.",
+    "Cuvier 1796 on elephants and mammoths; Jefferson and living mastodons; more than 99 in 100 species extinct; dodo last seen in the late 1600s; cheetah declared extinct in India 1952, brought to Kuno 2022; Marjorie Courtenay-Latimer and the coelacanth, 1938.",
+    "Alvarez team 1980 including Helen Michel; asteroid about 10 kilometres; Chicxulub crater about 180 kilometres; Penfield and Camargo 1978, recognised 1991; shocked quartz; about three-quarters of species lost.",
+    "Deccan Traps: more than 2 kilometres thick in the Western Ghats, about 5 lakh square kilometres; 'trap' from a Scandinavian word for stairs; Ajanta and Ellora cut in basalt; black cotton soil.",
+    "Hull 2020; Schulte 2010 (41 scientists); Keller and Courtillot; Richards and Renne 2015; the two 2019 datings; Siberian lava flows and the extinction of 252 million years ago.",
+    "Field 2018; Larson 2016; the fern spike; no land animal much heavier than a large dog survived.",
+    "Zalasiewicz's 'technofossils'; Bennett 2018, more than 20 billion chickens; the 2024 vote against a formal Anthropocene; Philip Gibbard; Harappa bricks over 4,000 years old; chickens descend from the junglefowl of India and South-east Asia.",
+    "Indohyus about 48 million years old, collected in Kashmir by A. Ranga Rao, Thewissen 2007; crocodiles as the nearest living relatives of birds.",
+    "Schweitzer from 2005; Kaye 2008; Adrienne Mayor 2000; Witton and Hing 2024; Sakamoto 2016; Condamine 2021; Bonsor 2020.",
+    "Xenophanes; Shen Kuo in the 1000s CE; Ibn Sina; Gould's 'Wonderful Life', 1989.",
+    "The Buddha's teaching on impermanence; Tirukkural chapter on impermanence; Puranic cycles of time (all paraphrased, no verse numbers).",
+    "Picture book 'Stone Girl, Bone Girl' by Laurence Anholt: title and author only, no price, shown as a library suggestion.",
+    "Deccan Traps erupting mostly within about a million years; the two 2019 datings (one finds the main eruptions before the impact, one after).",
+    "Witton and Hing 2024: griffin pictures older than the trade routes, fossil sites far from the gold, no ancient text linking a griffin to bones.",
+    "Cuvier later accepting the plesiosaur after geologists examined it; Elizabeth Philpot and fossil ink; whether Anning's name was left out of papers (said as 'many').",
+    "Egg-thief dinosaur: named in the 1920s, brooding pose found later; hens and crows share the features named in the card."
+   ]
+  }
+ ]
+}

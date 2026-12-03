@@ -1,0 +1,12 @@
+{
+ "unit": "sci.life-chemistry.molecules-of-life.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "A tiger, a tamarind tree, a yeast cell and a bacterium in a hot spring look as different as things can. Their molecules are startlingly alike. All four store instructions in DNA with the same four letters. All read the instructions with ribosomes, using almost exactly the same code. All build proteins from the same twenty amino acids. All wrap their cells in lipid membranes and carry energy in ATP. A human gene placed in a bacterium is read correctly, and the bacterium makes the human protein. Most insulin used by people with diabetes is made this way. Biologists take this sameness as strong evidence that all life on Earth descends from the same ancestors, 350 crore years ago or earlier."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

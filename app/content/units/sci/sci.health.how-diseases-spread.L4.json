@@ -39,7 +39,7 @@
     },
     {
      "who": "The Sushruta Samhita, an old Indian book of medicine and surgery",
-     "explanation": "The text lists some illnesses, among them fevers, skin diseases and eye diseases, as passing from person to person. The paths the text names include touch, breath, eating together and sharing beds and clothes. The authors knew that illness travels long before anyone had seen a microbe."
+     "explanation": "The text is usually read as listing some illnesses, among them fevers, skin diseases and eye diseases, as passing from person to person. The paths named include touch, breath, eating together and sharing beds and clothes. The authors knew that illness travels long before anyone had seen a microbe."
     },
     {
      "who": "Doctors of the miasma school, in Europe and Asia until the late 1800s",
@@ -290,7 +290,7 @@
    "definition": "For many years most health bodies taught that chest germs travel mainly in big drops that fall within a metre or two. Since 2020 many scientists have shown that small floating specks matter much more than was thought.",
    "description": "The answer decides what protects people. If germs ride only in heavy drops, then keeping a metre apart and washing hands are enough. If germs also ride in specks that float, then a closed room is risky even at a distance, and open windows matter. Early in the COVID-19 pandemic, the first view was the official one. Scientists who study particles in air disagreed, and reports of spread in choirs and restaurants supported them. Within about a year, the official advice changed to include floating specks. How much each path matters for each illness is still being measured.",
    "examples": [
-    "At a choir practice in the USA in March 2020, one person with mild signs sang with about 60 others for two and a half hours. Most of the choir fell ill.",
+    "At a choir practice in the USA in March 2020, one person with mild signs sang with about 60 others for two and a half hours. Most of the singers there became ill, by test or by their signs.",
     "Smoke from an agarbatti shows the idea: a visible stream rises close by, yet the smell reaches every corner of a closed room."
    ],
    "perspectives": [
@@ -408,8 +408,8 @@
    "definition": "Germs pass between people who cannot see them, often before anyone feels ill. Blaming or shunning an ill person or group does not stop spread, and makes people hide illness.",
    "description": "For centuries people with leprosy, tuberculosis and later HIV were driven away from their families and villages. The fear was understandable, because nobody knew the routes. Now the routes are known, and all three illnesses can be treated. Blame still does harm. A person who expects to be shamed hides a cough and avoids the clinic, so the chain goes on unseen. In 2015 the World Health Organization asked scientists to stop naming new diseases after places, peoples or animals, because such names had brought insult and harm. An illness begins somewhere by chance and could have begun anywhere.",
    "examples": [
-    "In the early 1900s Mary Mallon, a cook in New York, carried typhoid bacteria and felt well. She was kept apart on an island for more than 20 years. Other carriers were not held for so long. People still argue about whether she was treated fairly.",
-    "The word 'quarantine' comes from the forty days that ships had to wait off port cities such as Venice in the 1300s CE.",
+    "In the early 1900s Mary Mallon, a cook in New York, carried typhoid bacteria and felt well. She was kept apart on an island for more than 20 years. Few other carriers are known to have been held for so long. People still argue about whether she was treated fairly.",
+    "The word 'quarantine' comes from the Italian for forty. In the plague years of the 1300s CE, port cities such as Dubrovnik and Venice made ships wait for thirty days and then forty.",
     "If someone is struggling to breathe or cannot be woken, call 112. Calling for help early is care, and is never a cause for shame."
    ],
    "perspectives": [
@@ -1005,7 +1005,7 @@
   {
    "term": "Quarantine",
    "meaning": "Keeping people apart for a while so that germs cannot spread.",
-   "example": "The word comes from the forty days ships waited off Venice.",
+   "example": "The word comes from the Italian for forty, the days that ships waited off port cities.",
    "art": "A ship waiting off a harbour with a flag."
   },
   {

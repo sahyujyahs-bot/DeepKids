@@ -131,7 +131,7 @@
    "concept": "Other lipids work as waterproofing, messengers and vitamins",
    "status": "defined",
    "definition": "Waxes, cholesterol, some hormones and some vitamins are lipids. A hormone is a messenger molecule that one part of a body sends to another through the blood or sap.",
-   "description": "Not every lipid is a fat. Waxes are lipids that stay solid and shed water. A lotus leaf is coated in wax, so raindrops roll off in beads. Worker honeybees make wax in glands under their bodies and build the comb from it. Cholesterol is a lipid with four small rings of carbon atoms. Every animal cell needs cholesterol in the membrane, to keep the membrane from being too runny or too stiff. Your liver makes most of the cholesterol your body uses. From cholesterol your body also makes vitamin D, when sunlight falls on your skin, and several hormones. So the word cholesterol names a needed part of your body, and not a harmful substance.",
+   "description": "Not every lipid is a fat. Waxes are lipids that stay solid and shed water. A lotus leaf is coated in wax, so raindrops roll off in beads. Worker honeybees make wax in glands under their bodies and build the comb from it. Cholesterol is a lipid with four small rings of carbon atoms. Every animal cell needs cholesterol in the membrane, to keep the membrane from being too runny or too stiff. Your liver is the main place where your body makes cholesterol. From cholesterol your body also makes vitamin D, when sunlight falls on your skin, and several hormones. So the word cholesterol names a needed part of your body, and not a harmful substance.",
    "examples": [
     "The shine on a mango leaf and on an apple's skin is a layer of wax that keeps water in.",
     "A duck spreads oil from a gland near the tail over their feathers, and water runs off.",
@@ -246,7 +246,7 @@
     },
     {
      "who": "The Charaka Samhita, an early text of Ayurveda",
-     "explanation": "This text teaches that the body is the product of food. It describes food being changed step by step into the tissues of the body by an inner fire of digestion."
+     "explanation": "By the usual account, this text teaches that the body is the product of food. It describes food being changed step by step into the tissues of the body by an inner fire of digestion."
     },
     {
      "who": "Rudolf Schoenheimer, in his lectures published in 1942",
@@ -319,7 +319,7 @@
    "concept": "Every living being uses the same four families and nearly the same code",
    "status": "defined",
    "definition": "All known living beings store instructions in nucleic acids. They build proteins from the same twenty amino acids, using nearly the same genetic code. Their cells are wrapped in lipid membranes.",
-   "description": "A tiger, a tamarind tree, a yeast cell and a bacterium in a hot spring look as different as things can. Their molecules are startlingly alike. All four store instructions in DNA with the same four letters. All read the instructions with ribosomes, using almost exactly the same code. All build proteins from the same twenty amino acids. All wrap their cells in lipid membranes and carry energy in ATP. A human gene placed in a bacterium is read correctly, and the bacterium makes the human protein. Most insulin used by people with diabetes is made this way. Biologists take this sameness as strong evidence that all life on Earth descends from the same ancestors, more than 350 crore years ago.",
+   "description": "A tiger, a tamarind tree, a yeast cell and a bacterium in a hot spring look as different as things can. Their molecules are startlingly alike. All four store instructions in DNA with the same four letters. All read the instructions with ribosomes, using almost exactly the same code. All build proteins from the same twenty amino acids. All wrap their cells in lipid membranes and carry energy in ATP. A human gene placed in a bacterium is read correctly, and the bacterium makes the human protein. Most insulin used by people with diabetes is made this way. Biologists take this sameness as strong evidence that all life on Earth descends from the same ancestors, 350 crore years ago or earlier.",
    "examples": [
     "A virus is built from the same families: nucleic acid inside a protein coat, sometimes with a lipid wrapping. A virus uses a cell's ribosomes to make their proteins.",
     "The protein that helps your cells copy DNA is recognisably similar to the one in a rice plant.",
@@ -538,7 +538,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Until the 1800s, most chemists believed that the substances of living bodies could be made only by a 'vital force' inside living things. It was a fair belief: nobody had ever made one in a flask. In 1828 Friedrich Wöhler in Germany made urea, a substance found in urine, from a mineral salt. Others followed, and the belief slowly faded. In 1827 William Prout in England sorted foods into three classes: sugary, oily and albuminous. These became carbohydrates, lipids and proteins. In 1869 Friedrich Miescher, working in Germany with pus from hospital bandages, found a new substance rich in phosphorus in the centres of cells. He named the new substance nuclein. This was the fourth family. For decades most scientists thought nuclein too plain to matter and expected proteins to carry inheritance. In 1944 Oswald Avery's team showed that DNA does. In the 1950s, X-rays let people see the shapes of these molecules. Dorothy Hodgkin in Oxford found the shapes of penicillin and vitamin B12. Rosalind Franklin's X-ray pictures in London showed the shape of DNA.",
+  "story": "Until the 1800s, most chemists believed that the substances of living bodies could be made only by a 'vital force' inside living things. It was a fair belief: nobody had ever made one in a flask. In 1828 Friedrich Wöhler in Germany made urea, a substance found in urine, from a mineral salt. Others followed, and the belief slowly faded. In 1827 William Prout in England sorted foods into three classes: sugary, oily and albuminous. These became carbohydrates, lipids and proteins. In 1869 Friedrich Miescher, working in Germany with pus from hospital bandages, found a new substance rich in phosphorus in the centres of cells. He named the new substance nuclein. This was the fourth family. For decades most scientists thought nuclein too plain to matter and expected proteins to carry inheritance. In 1944 Oswald Avery's team showed that DNA does. In the 1940s and 1950s, X-rays let people see the shapes of these molecules. Dorothy Hodgkin in Oxford found the shapes of penicillin and vitamin B12. Rosalind Franklin's X-ray pictures in London showed the shape of DNA.",
   "who": "Friedrich Wöhler, William Prout, Friedrich Miescher, Oswald Avery, Colin MacLeod, Maclyn McCarty, Dorothy Hodgkin, Rosalind Franklin",
   "when": "1827 to the 1950s",
   "wrong_idea": "People believed that living bodies needed a special life force to make their substances. Later they believed that nucleic acids were too plain to carry inheritance."
@@ -636,45 +636,8 @@
   "note": "Deep fields only. Nothing here has been tried by hand: the later writer must hedge results. The main investigation uses only food and paper. Safety for whoever writes the hands-on parts: no tasting of test materials, iodine solution from a first-aid box is optional and is handled by a grown-up and kept off skin, clothes and food, a grown-up handles any heated milk and never boiling liquid near a child, tested food goes in the bin and not back on a plate. Check for nut allergy before using groundnuts and offer sesame seeds or grated coconut as a swap. If anyone is hurt or has a reaction, call 112. No food is called good, bad, pure or impure anywhere, and protein sources from plants and animals are stated side by side. Sickle cell disease and lower lactase in adults are stated as ordinary facts about bodies.",
   "main_investigation": "The Paper Window Test: rub or press about eight kitchen foods (for example groundnut, grated coconut, ghee, cooked rice, boiled dal, banana, curd, a drop of water as the control) on squares of plain paper, let them dry for 20 minutes, and hold each to the light to see which leave a lasting see-through spot. Backup if spots are faint: use thinner paper such as newspaper margin and press harder.",
   "verify": [
-   "An adult human body is roughly 60 percent water. E. coli is about 70 percent water and more than half the dry weight is protein.",
-   "Fat gives about 37 kJ per gram and carbohydrate about 17 kJ per gram.",
-   "Liver and muscle glycogen is about a day's supply.",
-   "Chewed rice or roti usually tastes slightly sweet after about a minute.",
-   "Iodine solution turns blue-black with starch.",
-   "Cellulose links differ from starch links by every second glucose being flipped. Humans lack the enzyme that cuts cellulose. Microbes in the guts of cows and termites cut it for them.",
-   "Chitin is in insect outer skins and fungal cell walls.",
-   "Amur falcons stop in Nagaland and nearby states in autumn and fatten before a long sea crossing towards Africa.",
-   "A cell membrane is a few millionths of a millimetre thick.",
-   "The COVID-19 virus has a lipid coat that soap disrupts.",
-   "The liver makes most of the body's cholesterol. Vitamin D is made from a cholesterol relative in sunlit skin.",
-   "Insulin has 51 amino acids. The longest human muscle protein, titin, has more than 30,000.",
-   "'Protein' was first used in 1838.",
-   "Sickle cell disease: one amino acid changed out of 146 in the beta chain of haemoglobin.",
-   "Ramachandran plot, 1963, Madras, with C. Ramakrishnan and V. Sasisekharan. Collagen triple helix, 1954, Ramachandran and Gopinath Kartha.",
-   "Anfinsen's refolding experiments around 1960. Nobel Prize in Chemistry 2024 for protein structure prediction and design.",
-   "Kamala Sohonie: Cambridge PhD in the 1930s on plant enzymes, widely described as the first Indian woman with a science PhD, later nutrition work.",
-   "Nine essential amino acids for humans. Pulses are lower in methionine and cereals lower in lysine. Soya has all nine in good balance.",
-   "Schoenheimer's isotope tracer experiments in the 1930s and his 1942 book.",
-   "Gut lining cells last a few days and red blood cells about four months.",
-   "Taittiriya Upanishad on beings born from food and 'I am food, I am the eater of food'. Chandogya Upanishad on food dividing into three parts. Charaka Samhita on the body as the product of food.",
-   "Genetic code: 64 three-letter groups. Khorana born in Punjab in British India, Nobel Prize 1968 with Nirenberg and Holley.",
-   "Human cell DNA: about 600 crore letter pairs in two copies, and about 2 metres long per cell.",
-   "ATP found in 1929 by Lohmann, and by Fiske and Subbarow. Subbarow born in Bhimavaram.",
-   "Bacterial ribosomes add about 15 to 20 amino acids per second. The joining site is RNA. Ribosome structures about 2000. Nobel 2009 to Ramakrishnan (born Chidambaram), Yonath and Steitz. Yonath began crystals about 1980.",
-   "ABO blood groups differ by the sugar at the tip of a chain. O lacks that last sugar.",
-   "Most insulin for diabetes is made by microbes carrying the human gene.",
-   "Life on Earth is more than 350 crore years old.",
-   "Pasteur found mirror-image molecules in 1848. Some meteorite amino acids show a small left-handed excess.",
-   "Miller and Urey, 1952. Cech and Altman, RNA enzymes, early 1980s. Gilbert named the RNA world in 1986. Wächtershäuser, Russell, Lane and Sutherland's positions.",
-   "Samples from Ryugu and Bennu hold amino acids and nucleobases.",
-   "Sanger and insulin's sequence, early 1950s. Payen and Persoz, 1833. Buchner, 1897. Avery, MacLeod and McCarty, 1944.",
-   "Prusiner, prions, 1982, Nobel 1997. Giant viruses found since 2003. Forterre's 'virus factory' view. National Research Council report of 2007 on other chemistries.",
-   "Wöhler made urea in 1828. Prout's three food classes, 1827. Miescher's nuclein from pus on bandages, 1869. Hodgkin's X-ray structures.",
-   "Charvaka analogy of awareness arising like the power to intoxicate from fermenting ingredients, as reported by other schools.",
-   "Thich Nhat Hanh's sheet of paper and the cloud.",
-   "Mulberry silkworms feed about four weeks. A cocoon is one thread many hundreds of metres long. Eri silkworms eat castor leaves and their cocoons are spun after the moth leaves. Ramanagara is a silk cocoon district.",
-   "Raw papaya and pineapple hold protein-cutting enzymes.",
-   "Chevreul, early 1800s: animal fats and plant oils both split into glycerol and fatty acids."
+   "Checked 2026-12-03: unverified after two searches, that the Charaka Samhita teaches the body as the product of food (text now says 'by the usual account').",
+   "Checked 2026-12-03: unverified after two searches, that liver and muscle glycogen last about a day (text says 'many hours', which the stored amounts, about 80 g in liver and 500 g in muscle, support)."
   ],
   "flashcard_words": [
    "molecule",
@@ -875,7 +838,7 @@
   {
    "term": "Cholesterol",
    "meaning": "A lipid with four small rings that every animal cell needs in the membrane.",
-   "example": "Your liver makes most of the cholesterol your body uses.",
+   "example": "Your liver is the main place where your body makes cholesterol.",
    "art": "Four joined rings shown tucked among phospholipids."
   },
   {
