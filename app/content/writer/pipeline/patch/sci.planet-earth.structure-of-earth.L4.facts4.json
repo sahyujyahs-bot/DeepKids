@@ -1,0 +1,48 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "At Manikaran in Himachal Pradesh, spring water comes out of the ground so hot that pilgrims cook rice in it. The water was heated by hot rock below."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "The liquid outer core is roughly 4,000 to 5,000 degrees Celsius."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Nobody has a sample of the core, so how do we name its metal? The first clue is density. The core must be dense enough to bring the Earth's average up to 5.5, and iron under great pressure fits. The second clue comes from space. Some meteorites, which are stones that fall from space, are lumps of iron and nickel. Scientists think they are pieces of the cores of small worlds that broke apart long ago. The third clue is the compass, which needs moving metal inside the Earth. The speed of the waves adds one more detail. The core is slightly less dense than pure iron would be. So some of it, perhaps 5 to 10 parts in every 100, must be something lighter, and scientists still argue about what."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "The inner core is still growing, by up to about a millimetre a year, as the liquid iron slowly freezes onto it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.3.explanation",
+   "value": "Many geologists then thought the inside was a sea of melted rock under a thin crust. Kelvin answered that a liquid Earth would bulge with the tides, as the sea does. The Earth hardly bulges, so most of it must be solid and very stiff, as stiff as glass or steel."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "There are two ways to slice the Earth into layers. One way sorts by what the rock is made of, and gives the crust, the mantle and the core. The other way sorts by how the rock behaves. By this second way, the crust and the cold top of the mantle together form one stiff shell, about 100 kilometres thick. Below it, the mantle is hotter and softer, and it flows more easily. The stiff shell is not in one piece. It is broken into a few large plates, seven or eight by one count, and many small ones. The plates move over the softer layer by a few centimetres a year. Most earthquakes and volcanoes happen where two plates meet."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Other geologists, among them Robert Stern, note that some rocks form only at sinking plate edges. Such rocks are rare or missing from before about 1 billion years ago. They argue that the early Earth had a single unbroken shell and that plates began much later."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after repeated searches, Heraclitus's sayings as worded in the lesson (fragments vary by translation, left hedged as 'sayings attributed to'); the size of the stiff shell 'about 100 kilometres' (sources give about 50 to 250 km, hedged with 'about'); Chennai and Hyderabad moving 'northeast' (the plate speed of about 5 centimetres a year was confirmed, the exact direction of each city was not); the plate count of 'seven or eight' (counts range from 7 to 15, now worded 'by one count').",
+    "Checked 2026-12-03: unverified after repeated searches, cultural items: Chandogya banyan-seed teaching and Atharva Veda hymn to the Earth were confirmed to exist, but the lesson's paraphrases are not checked word by word; building-code zones (Zones II to V under IS 1893 were confirmed, ONGC's seismic surveys were not)."
+   ]
+  }
+ ]
+}

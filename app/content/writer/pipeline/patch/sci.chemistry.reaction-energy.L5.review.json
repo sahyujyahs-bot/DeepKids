@@ -1,0 +1,12 @@
+{
+ "unit": "sci.chemistry.reaction-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "The word energy has been used in every card so far. Scientists use it as a number they can work out for anything. It might be a moving ball, a hot pan or a lump of sugar with the oxygen it could burn in. When things change, the numbers move from one place to another, and the total stays the same. That rule has never failed in any test. But a rule for counting something does not tell you what the something is. Science has no final answer to that. Energy ready to come out in a reaction is called chemical energy. What do you think is being stored? Matter is another word like this. We use it for whatever you can weigh and that takes up room. What matter is at the deepest level is still an open question."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

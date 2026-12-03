@@ -1,0 +1,40 @@
+{
+ "unit": "sci.life-chemistry.molecules-of-life.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Not every lipid is a fat. Waxes are lipids that stay solid and shed water. A lotus leaf is coated in wax, so raindrops roll off in beads. Worker honeybees make wax in glands under their bodies and build the comb from it. Cholesterol is a lipid with four small rings of carbon atoms. Every animal cell needs cholesterol in the membrane, to keep the membrane from being too runny or too stiff. Your liver is the main place where your body makes cholesterol. From cholesterol your body also makes vitamin D, when sunlight falls on your skin, and several hormones. So the word cholesterol names a needed part of your body, and not a harmful substance."
+  },
+  {
+   "op": "set",
+   "path": "terms.24.example",
+   "value": "Your liver is the main place where your body makes cholesterol."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "A tiger, a tamarind tree, a yeast cell and a bacterium in a hot spring look as different as things can. Their molecules are startlingly alike. All four store instructions in DNA with the same four letters. All read the instructions with ribosomes, using almost exactly the same code. All build proteins from the same twenty amino acids. All wrap their cells in lipid membranes and carry energy in ATP. A human gene placed in a bacterium is read correctly, and the bacterium makes the human protein. Most insulin used by people with diabetes is made this way. Biologists take this sameness as strong evidence that all life on Earth descends from the same ancestors, about 350 crore years ago, or earlier."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the 1800s, most chemists believed that the substances of living bodies could be made only by a 'vital force' inside living things. It was a fair belief: nobody had ever made one in a flask. In 1828 Friedrich Wöhler in Germany made urea, a substance found in urine, from a mineral salt. Others followed, and the belief slowly faded. In 1827 William Prout in England sorted foods into three classes: sugary, oily and albuminous. These became carbohydrates, lipids and proteins. In 1869 Friedrich Miescher, working in Germany with pus from hospital bandages, found a new substance rich in phosphorus in the centres of cells. He named the new substance nuclein. This was the fourth family. For decades most scientists thought nuclein too plain to matter and expected proteins to carry inheritance. In 1944 Oswald Avery's team showed that DNA does. In the 1940s and 1950s, X-rays let people see the shapes of these molecules. Dorothy Hodgkin in Oxford found the shapes of penicillin and vitamin B12. Rosalind Franklin's X-ray pictures in London showed the shape of DNA."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "By the usual account, this text teaches that the body is the product of food. It describes food being changed step by step into the tissues of the body by an inner fire of digestion."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after two searches, that the Charaka Samhita teaches the body as the product of food (text now says 'by the usual account').",
+    "Checked 2026-12-03: unverified after two searches, that liver and muscle glycogen last about a day (text says 'many hours', which the stored amounts, about 80 g in liver and 500 g in muscle, support)."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

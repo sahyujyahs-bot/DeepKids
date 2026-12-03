@@ -1,0 +1,38 @@
+{
+ "unit": "sci.light.invisible-light.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Electromagnetic Spectrum Explained - Radio, Microwave, Infrared, Visible Light, UV, X-ray, Gamma Ray",
+    "channel": "Illustrate to Educate",
+    "mins": 5,
+    "youtube": "C4os2eqc8Y4",
+    "why": "To see all the parts of the spectrum in order, from radio waves to gamma rays, and what each one is used for."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How X-rays see through your skin",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "gsV7SJDDCY4",
+    "why": "To see how X-rays pass through a body and make pictures of the bones inside, as doctors use them."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Bees Can See the Invisible",
+    "channel": "Be Smart",
+    "mins": 3,
+    "youtube": "N1TUDFCOwjY",
+    "why": "To see flowers with patterns that only bees can see, because those patterns show in ultraviolet light."
+   }
+  }
+ ]
+}

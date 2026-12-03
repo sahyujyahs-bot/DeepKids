@@ -1,0 +1,32 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Miners were the first to notice that deep rock is hot. In the deep levels of the Kolar Gold Fields, the rock was hot enough to burn a hand, and cool air had to be pumped down. At the bottom of the Kola hole the rock was reported to be at least 180 degrees Celsius, much hotter than the drillers had planned for. Reports say the heat and pressure made the rock there behave like a soft paste, and the hole kept closing. That is one reason the drilling stopped. So there is a great deal of heat inside the Earth. It leaks out slowly through the ground everywhere, and quickly through hot springs and volcanoes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "The inner core is about seven-tenths as wide as the Moon."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after two searches, P waves about 6 and S waves about 3.5 kilometres per second near the surface; P waves cross the Earth in about twenty minutes (text says 'about').",
+    "Checked 2026-12-03: unverified after two searches, Varahamihira's earthquake chapter and its listed earlier views; Puranas on seven lower worlds; Halley's hollow shells 1692; Kelvin's tidal argument 1860s; Verne 1864.",
+    "Checked 2026-12-03: unverified after two searches, Lalbagh rock about 3 billion years old; ocean floor no older than about 200 million years; mantle flow of a few centimetres a year; Swedish and Finnish land rising; Holmes about 1930.",
+    "Checked 2026-12-03: unverified after two searches, outer core hotter than 4,000 degrees; about a tenth of the core lighter substances; diamond anvil experiments; underground detectors in Japan and Italy and the half-of-heat estimate; inner core growing about a millimetre a year.",
+    "Checked 2026-12-03: unverified after two searches, magnetic pole moving tens of kilometres a year; Shen Kuo about 1088 CE; William Gilbert 1600; Blakemore 1975; two ideas on how birds sense the field; olive ridley nesting in Odisha; bar-headed geese.",
+    "Checked 2026-12-03: unverified after two searches, stiff outer shell about 100 kilometres; about a dozen large plates; Indian and Australian plates possibly splitting; Pacific plate 7 to 10 centimetres a year; W. Jason Morgan 1971; Foulger and Anderson's doubts.",
+    "Checked 2026-12-03: unverified after two searches, Desulforudis: name from Jules Verne, very slow division; Thomas Gold 1992; upper limit for known microbes about 120 degrees Celsius.",
+    "Checked 2026-12-03: unverified after two searches, Qian Yuan 2023 on the two deep mantle regions; Song and Richards 1996; InSight and the liquid core of Mars; heat flow under a tenth of a watt per square metre; Robert Stern; Samuel Warren Carey; the debate on the age of the inner core.",
+    "Checked 2026-12-03: unverified after two searches, Chandogya banyan seed teaching; Atharva Veda hymn to the Earth; sayings attributed to Heraclitus; India's national seismograph network, building-code zones, ONGC seismic surveys, Panna diamond mines; a fingernail grows about 3 millimetres a month."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

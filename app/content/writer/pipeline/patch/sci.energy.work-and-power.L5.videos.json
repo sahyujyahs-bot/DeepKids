@@ -1,0 +1,8 @@
+{
+ "unit": "sci.energy.work-and-power.L5",
+ "ops": [
+  {"op": "set", "path": "videos.0", "value": {"title": "Work and Power in Physics", "channel": "MooMooMath and Science", "mins": 3, "youtube": "ZqCMR7PjZRU", "why": "To see work as force times distance, and power as work divided by time, with a worked example."}},
+  {"op": "set", "path": "videos.1", "value": {"title": "Simple Machines for Kids | Learn all about the 6 simple machines!", "channel": "Learn Bright", "mins": 7, "youtube": "LSfNYpCprw4", "why": "To watch a lever, a ramp and a pulley help with lifting, and see the six simple machines side by side."}},
+  {"op": "set", "path": "videos.2", "value": {"title": "What is a kWh - kilowatt hour + CALCULATIONS energy bill", "channel": "The Engineering Mindset", "mins": 6, "youtube": "SMPhh8gT_1E", "why": "To see what one unit on an electricity bill means: 1,000 watts used for one hour."}}
+ ]
+}

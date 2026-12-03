@@ -1,0 +1,49 @@
+{
+ "unit": "sci.ecology.how-ecosystems-change.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.opts",
+   "value": [
+    "They lay rotting for longer, and stray dogs fed on them more",
+    "They disappeared faster",
+    "Nothing changed"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "A doctor knows what a healed arm is, because she knows what a healthy arm does. What is a healed ecosystem? Healed back to what? A lake could be compared with last year, with a hundred years ago or with the time before people farmed nearby. Each choice gives a different target, and science cannot settle which one to pick. People once spoke of a 'balance of nature', a steady state that nature keeps. Long records show no such steady state. Numbers rise and fall, and communities shift. People also forget. Each generation takes the nature of their own childhood as normal. In 1995 the fisheries scientist Daniel Pauly named this the shifting baseline. So choosing a target for a place is a choice about what people value."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Where a seed lands depends on the wind, the water and the animals who carry seeds. Light seeds with fluff or wings ride the wind. Some seeds float on rivers and seas. Sticky or hooked seeds cling to fur. Seeds inside sweet fruit travel in the gut of a bird, a bat or an elephant and come out far away. So the plants that reach a new place first are the ones with the best means of travel, and the ones who happen to live nearby. Chance matters after that too. If one kind of plant arrives first and fills the space, a later kind may never get started. Scientists call this a priority effect. Two fields side by side, left alone in the same year, can turn into different communities."
+  },
+  {
+   "op": "set",
+   "path": "intro.art",
+   "value": "A crack in a grey pavement with a tiny fern and a seedling growing in the crack, and an ant walking past."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "In the 1990s Vibhu Prakash, a scientist at the Bombay Natural History Society, counted the vultures of Bharatpur in Rajasthan and saw them collapse. In 2004 a team led by Lindsay Oaks showed that diclofenac was the cause."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "Resilience is how much disturbance an ecosystem can take and still return to much the same community. A tipping point is the level of damage past which it settles into a different, lasting state."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "On Brahmaputra sandbars, tall grasses settle fresh sand within a season or two. Trees such as silk cotton follow within a few years. Satellite pictures taken year after year show bars forming, turning green and washing away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Tamil poems written about two thousand years ago sort the land into kinds. Kurinji is the hill country. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neithal is the seashore. A fifth, palai, is the parched land. The old tradition says palai has no ground of its own. Some scholars read a passage in the epic Silappatikaram this way. Hill and forest take on the form of palai when the summer sun dries them. When the rains return, palai becomes hill and forest again. So these poets did not see a landscape as fixed. They saw that one place can pass from one state to another and back. They wrote as poets, and they measured nothing."
+  }
+ ]
+}

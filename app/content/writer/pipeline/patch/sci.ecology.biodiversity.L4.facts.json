@@ -1,0 +1,64 @@
+{
+ "unit": "sci.ecology.biodiversity.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "Nearly half of all named species are insects."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "Fewer beetles are tied to one kind of tree than Erwin assumed. With better figures, by some later estimates the total comes out nearer 50 to 60 lakh insect species."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after repeated searches, India reported to have more than a thousand mango varieties",
+    "Checked 2026-12-03: unverified after repeated searches, The 1992 Convention on Biological Diversity's three levels",
+    "Checked 2026-12-03: unverified after repeated searches, Nigel Stork's lower figures and Camilo Mora 2011 estimate of about 87 lakh species",
+    "Checked 2026-12-03: unverified after repeated searches, 17 megadiverse countries listed by Russell Mittermeier's group in the late 1990s",
+    "Checked 2026-12-03: unverified after repeated searches, India being the only country with both wild lions and wild tigers",
+    "Checked 2026-12-03: unverified after repeated searches, Kareiva and Marvier 2003 on 'coldspots'",
+    "Checked 2026-12-03: unverified after repeated searches, Nicobar megapode nesting in mounds, and hoolock gibbon as India's only non-human ape",
+    "Checked 2026-12-03: unverified after repeated searches, Rival explanations of the latitude pattern attributed to David Currie, Alfred Russel Wallace and Klaus Rohde",
+    "Checked 2026-12-03: unverified after repeated searches, Vibhu Prakash at Keoladeo and Lindsay Oaks 2004 (named credits in the vulture story)",
+    "Checked 2026-12-03: unverified after repeated searches, L. Scott Mills 1993 review of the keystone idea",
+    "Checked 2026-12-03: unverified after repeated searches, Pokkali rice: reported survival in the 2018 floods (sources give a mixed picture)",
+    "Checked 2026-12-03: unverified after repeated searches, R. H. Richharia's collection of many thousands of rice varieties",
+    "Checked 2026-12-03: unverified after repeated searches, M. S. Swaminathan's early warnings and the phrase 'evergreen revolution'",
+    "Checked 2026-12-03: unverified after repeated searches, Charles Elton 1958 and the year of Brian Walker's redundancy paper",
+    "Checked 2026-12-03: unverified after repeated searches, Gharial mainly in the Chambal; Ganges river dolphin as national aquatic animal and nearly blind",
+    "Checked 2026-12-03: unverified after repeated searches, Lantana brought to India in the 1800s from the Americas",
+    "Checked 2026-12-03: unverified after repeated searches, The Supreme Court's 2013 order on lions for Kuno",
+    "Checked 2026-12-03: unverified after repeated searches, Pink-headed duck not seen for certain since the mid 1900s",
+    "Checked 2026-12-03: unverified after repeated searches, Jerdon's courser seen again in 1986",
+    "Checked 2026-12-03: unverified after repeated searches, Loss rates of 100 to 1,000 times the background rate",
+    "Checked 2026-12-03: unverified after repeated searches, Daniel Pauly's 'shifting baselines', 1995",
+    "Checked 2026-12-03: unverified after repeated searches, Barnosky 2011, and the views given for Stuart Pimm, Gerardo Ceballos and Chris Thomas",
+    "Checked 2026-12-03: unverified after repeated searches, Project Tiger 1973, Ullas Karanth's camera-trap method and his pugmark criticism",
+    "Checked 2026-12-03: unverified after repeated searches, Karanth and Gopalaswamy's criticisms of the official tiger estimate",
+    "Checked 2026-12-03: unverified after repeated searches, Sacred grove names: kavu, kovil kaadu, devarakadu, devrai, law kyntang",
+    "Checked 2026-12-03: unverified after repeated searches, Bishnoi: Guru Jambheshwar about 1485 CE, 29 rules, reports of more blackbuck on Bishnoi lands",
+    "Checked 2026-12-03: unverified after repeated searches, Apatani rice and fish farming in Arunachal Pradesh",
+    "Checked 2026-12-03: unverified after repeated searches, Biological Diversity Act 2002, People's Biodiversity Registers, Forest Rights Act 2006",
+    "Checked 2026-12-03: unverified after repeated searches, Soliga community forest rights in BRT Tiger Reserve in 2011, and reported rise in tigers after",
+    "Checked 2026-12-03: unverified after repeated searches, Nagarahole and Bhadra relocations as described",
+    "Checked 2026-12-03: unverified after repeated searches, Views given for Valmik Thapar, Ramachandra Guha (1989), Kalpavriksh and Ghazala Shahabuddin",
+    "Checked 2026-12-03: unverified after repeated searches, Perfecto and Vandermeer's reply, E. O. Wilson's Half-Earth 2016, B\u00fcscher and Fletcher's criticism",
+    "Checked 2026-12-03: unverified after repeated searches, Shade coffee in Kodagu holding many forest birds",
+    "Checked 2026-12-03: unverified after repeated searches, Arne Naess 1973, Kareiva and Marvier 2012, Michael Soul\u00e9 2013",
+    "Checked 2026-12-03: unverified after repeated searches, Canopy bridges for lion-tailed macaques in the Anamalai hills",
+    "Checked 2026-12-03: unverified after repeated searches, National Gene Bank in New Delhi holding several lakh samples",
+    "Checked 2026-12-03: unverified after repeated searches, Thomas Lovejoy's forest fragments project near Manaus begun in 1979, and Anamalai fragment studies",
+    "Checked 2026-12-03: unverified after repeated searches, Alexandra-Maria Klein 2007: about three-quarters of main crops benefit from animal pollinators",
+    "Checked 2026-12-03: unverified after repeated searches, Compassionate conservation (Marc Bekoff, Arian Wallach) and Mark Davis 2011",
+    "Checked 2026-12-03: unverified after repeated searches, George Church's mammoth work and Stuart Pimm's criticism",
+    "Checked 2026-12-03: unverified after repeated searches, Asad Rahmani's arguments on neglected grassland species",
+    "Checked 2026-12-03: unverified after repeated searches, The Thirukkural couplet on sharing food and protecting many lives",
+    "Checked 2026-12-03: unverified after repeated searches, The Tattvartha Sutra line on mutual support of living beings"
+   ]
+  }
+ ]
+}

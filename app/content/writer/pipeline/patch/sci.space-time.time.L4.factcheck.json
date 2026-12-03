@@ -1,0 +1,15 @@
+{
+ "unit": "sci.space-time.time.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "In about 1941, Bibha Chowdhuri and Debendra Mohan Bose, working in Kolkata, reported the tracks of such cosmic particles on photographic plates left on high ground near Darjeeling. Better plates could not be had in wartime, and the war stopped their work. The Nobel Prize for this kind of work went to Cecil Powell in 1950."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Bryce DeWitt and John Wheeler wrote the main equation that tries to join gravity with quantum physics in 1967. It has no time in it at all. Page and Wootters showed how a universe that is still as a whole could look as if it changes to someone inside it. In 2014 a team in Italy reported a small laboratory version of this using two particles of light."
+  }
+ ]
+}

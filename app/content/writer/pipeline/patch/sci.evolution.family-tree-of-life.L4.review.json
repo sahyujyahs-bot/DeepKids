@@ -1,0 +1,242 @@
+{
+ "unit": "sci.evolution.family-tree-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "A crow hatched from an egg laid by a mother crow. That mother hatched from an egg too. A mango tree grew from a seed made by a parent tree. No living being that people have studied has started from nothing. So behind every living being there is a line of ancestors: parents, grandparents, great-grandparents, and on back. Count your own line. You have 2 parents, 4 grandparents and 8 great-grandparents. Each step back is called a generation. For people, one generation is about 25 years. For a mouse, a generation is a few months, and for some bacteria, under an hour."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "A grain of rice on your plate came from a rice plant. That plant grew from a seed, and the seed came from another plant, back through thousands of harvests."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.definition",
+   "value": "In a tree of life, each tip is a group alive today or known from fossils. Each branch is a family line. Each fork is a common ancestor, where one line became two."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.1",
+   "value": "A famous early sketch of such a tree is in a notebook of Charles Darwin from 1837. Above it he wrote the words 'I think'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "Homologous parts are parts of different animals built from the same pieces. They match because they come from one part in a common ancestor."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.2.who",
+   "value": "Believers who read creation stories, such as the Book of Genesis, as saying each kind was made separately"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "People often picture life as a ladder, with bacteria on the bottom rung and humans on the top. A tree is a different shape. A bacterium alive today is not an ancestor of yours. They are a cousin, at a tip, just as you are. Their line has been changing for as long as yours, more than 350 crore years. Their line took a different way, and that way works. Bacteria live in boiling springs, in ice and inside you. If you measure by numbers, by age or by places lived in, bacteria come first. The words 'higher' and 'lower' say what the speaker admires. They do not describe the tree."
+  },
+  {
+   "op": "append_text",
+   "path": "explanations.11.description",
+   "text": " Here, time means years counted from rocks and from changes in DNA, and science has no final answer about what time itself is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "A spoon of garden soil can hold as many bacterial cells as there are people in India, or more."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.2.explanation",
+   "value": "The old Tamil tradition sorts living beings by their senses too. It also sorts the land into five kinds of country, each with its own plants and animals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "In 2015 a team led by Thijs Ettema found DNA of archaea in deep-sea mud. These archaea seem to be the nearest known cousins of our own kind of cell."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "When COVID-19 began in 2019, laboratories around the world, including in India, sent in samples. Family trees of the virus were redrawn from them again and again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Close cousins tend to share features, including ones nobody has looked for yet. For example, if the skin of one frog species holds a chemical that fights germs, chemists check her close cousins first, since they may hold a similar one. This makes the tree useful. When a new illness spreads, scientists read the DNA of the virus from many patients and draw the family tree of the virus. The tree shows where the virus came from and how fast new forms arise. When a plant yields a useful medicine, chemists search that plant's close relatives for similar ones. And people who protect wildlife use the tree to notice species who sit alone on a long branch, with no close relatives left. Losing such a species loses a whole old branch."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "The Zoological Society of London keeps a list of species who are both rare and alone on an old branch. The purple frog is on it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.one_view",
+   "value": "These uses are in daily practice. What people still argue about is the last one. Should a species on a lonely branch get more care than a species with many close cousins?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Long before trees were drawn, people sorted living beings. The feature they chose decided the groups. Carl Linnaeus of Sweden sorted by body parts. In books published from 1735, he put each species in a small group, called a genus, inside bigger and bigger groups. He gave each species a name of two words. The tiger is Panthera tigris and the lion is Panthera leo. The shared first word says they sit in one genus. Linnaeus also placed humans in the same group as monkeys and apes, which some readers disliked. His groups inside groups were made before anyone spoke of a family tree. Later, the tree explained why his method worked."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "The birds and reptiles of the Andaman and Nicobar Islands are most like those of nearby South-east Asia. Each island group also has species found nowhere else. This is what a family tree predicts: a few arrivals, and descendants who changed in their new home."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "Camera-like eyes arose separately in octopuses and in animals with backbones. Flight arose on its own in insects, birds, bats and the flying reptiles of old. Big brains arose in apes, crows, elephants and dolphins."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "Each kind of living being stays as it is. The kinds can be ranked on one ladder, from lowest to highest. This was easy to believe. Nobody sees a species change in one lifetime, and humans do things no other animal does."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "You are one tip on a tree where every other tip is a relative. Your arm bones, your hair and the code in your cells were all handed down to you. You share the arm bones with frogs and bats, the hair with bats, and the code with every living being. To know yourself fully, you have to know the family."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The poet was speaking of people. The lesson's science stretches the same thought further. The doubling of ancestors shows that all people are cousins, and the shared code shows that all living beings are."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Write these six pairs on slips, one pair on each. The pairs are bat and crow, dolphin and shark, cat and tiger, butterfly and crow, dolphin and cow, and mushroom and a tree. Read each pair and say how they look alike."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.5.do",
+   "value": "Draw a table with the six beings down the side and the features across the top. Choose features that split the beings. Good ones are backbone, four limbs, hair and milk, feathers, and whether the being takes in food made by others. Draw rings inside rings from the table."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try a surprising fix. Draw the tree as a banyan. Put the root in the trunk, and draw the tips as hanging roots that all reach the ground. Or draw a rangoli with the root at the centre. Or lay the tree on the floor and let seven children stand as the tips. Pick one."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Expect bat and cat 4, bat and crow 3, bat and child 4. The table can say the bat is a closer cousin of the cat than of the crow. The table cannot say whether the bat is closer to the cat or to the child. The lesson says so honestly: DNA is needed for that."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "Some bacteria can split in under an hour, so five splittings can take only a few hours. A paper strip is very hard to fold more than about seven times, but the numbers go on doubling."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.materials.1.item",
+   "value": "3 paper fasteners (brass split pins), or wool for knots"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Put the end holes of the cat strip, the bat strip and one spare strip (the stem) on top of each other. Push a paper fastener through all three. This is the first fork. Do the same with the stem, the crow strip and a second spare strip, then with that stem, the frog strip and a third spare strip, which is the root. Check that every joint turns."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "A hospital laboratory in your own city may send samples of a germ to a central laboratory. The germs' genes are compared. The family tree shows whether a set of cases came from one source or from several."
+  },
+  {
+   "op": "insert",
+   "list": "applications",
+   "after": 0,
+   "item": "A zoo or a wildlife park uses the tree to plan which animals can safely share an enclosure, because close cousins often share the same diseases. This is a guide, not a rule."
+  },
+  {
+   "op": "insert",
+   "list": "applications",
+   "after": 1,
+   "item": "When a plant gives a useful medicine, chemists look at the plant's close relatives on the tree for similar substances. Close cousins often share chemicals, though this is only a guide."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.p",
+   "value": "Draw a cat, bat and crow tree. Join the cat and bat first. Label a tip, a branch and a fork."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.p",
+   "value": "Think of an animal you saw this week. Name a feature her close cousin shares, and one a distant cousin may lack."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "Cat and bat meet at fork F1. F1 meets the gecko at F2, and F2 meets the frog at F3. Which pair is most distant?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.p",
+   "value": "What finding would count against the idea that a bat is closer to a cat than to a crow?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.p",
+   "value": "Two bacteria of different species share a gene that their close cousins lack. Tree or web? Say why."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "Draw yeast, a jasmine and a child. Show the child and yeast meeting at a fork after the jasmine split off."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.p",
+   "value": "A friend says humans are on top because we are cleverest. Give two reasons from the tree against 'top', and one thing in her favour."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "One view says life tends to reach similar answers, such as eyes. Another says chance decided. What would you look for on another world?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "F1 splits the frog from five others, F2 the rohu from six, F3 the mammals from two. Order the forks, oldest first."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.views.0.says",
+   "value": "Only groups made of one ancestor and all her descendants are real. 'Fish' leaves out some descendants, so drop the word."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.why",
+   "value": "A tree is tested by evidence. Many genes putting the mushroom beside the plant would count against it. Staying in one place is a look, and it is also what plants do, so it cannot decide. Chitin supports the animal link, so chitin counts for the tree."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.a",
+   "value": "The butterfly's wing, because that wing is not built from arm bones"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.why",
+   "value": "Each hour doubles the number: 1, 2, 4, 8, 16, 32. Multiplying 5 by 2 gives 10, and multiplying 5 by 5 gives 25. Neither fits what splitting does."
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.p",
+   "value": "A new virus spreads. Why do scientists draw the family tree of the virus from samples of many patients?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.opts.2",
+   "value": "To see where the virus came from and how the virus is changing"
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.why",
+   "value": "A tree of the virus samples shows which forms are close relatives and where new forms arose. That helps decide what to do next. The tree does not rank forms, and it does not settle whether viruses are alive, which scientists still argue about."
+  }
+ ]
+}

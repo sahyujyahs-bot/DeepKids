@@ -1,0 +1,17 @@
+{
+ "unit": "sci.forces.simple-machines.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "A force on a lever does not simply push. The force tries to turn the lever round the fulcrum. How well it turns depends on two things: how big the force is, and how far from the fulcrum it acts. Double the distance, and the same force turns twice as well. That is why the door was hard to open near the hinges. Your finger was perhaps 5 centimetres from the fulcrum. At the handle of a usual home door your finger is about 80 centimetres away, sixteen times farther. So the same push has sixteen times the turning effect."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after four searches, the door handle about 80 centimetres from the hinges (door widths of 80 to 90 centimetres are confirmed by Indian building-code guides, but the handle position is not sourced; text now says 'a usual home door')."
+   ]
+  }
+ ]
+}

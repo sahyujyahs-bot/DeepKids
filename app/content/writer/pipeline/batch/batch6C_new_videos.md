@@ -1,0 +1,16 @@
+# Batch 6C: videos added (for founder veto list)
+
+Each video below was added to its unit's empty slots by patch file (`<id>.videos.json`). YouTube ids were checked with the oEmbed endpoint; all six return a title and channel. Nobody watched these videos, so every row is marked in the Unsure column.
+
+| Unit id | Title | Channel | Mins | YouTube id | Why (parent sentence) | Unsure |
+|---|---|---|---|---|---|---|
+| sci.energy.energy-in-living-things.L4 | What is Photosynthesis? | Next Generation Science | 4 | E22APTvfwyE | To see how a leaf uses sunlight, water and carbon dioxide to make sugar and let out oxygen. | Not watched in full. Check it does not say plants take food from the soil, and that it names chlorophyll. |
+| sci.energy.energy-in-living-things.L4 | How Giant Tube Worms Survive at Hydrothermal Vents | I Contain Multitudes | 10 | 8W_ywzhkR90 | To see how living beings on a deep sea vent, with no sunlight, get their energy from chemicals. | Not watched in full. Channel is not known to us. Check it shows the vents and the chemical energy, and does not call the worms "it". At 10 minutes 21 seconds it is at the top of the range. |
+| sci.energy.energy-in-living-things.L4 | Cellular Respiration (UPDATED) | Amoeba Sisters | 9 | eJ9Zjc-jdys | To see sugar and oxygen going into a cell, and the energy carrier ATP coming out. | Not watched in full. Written for older students, so the pace and words may be hard for ages 9 to 10. Check it keeps breathing and respiration apart. |
+| sci.energy.work-and-power.L5 | Work and Power in Physics | MooMooMath and Science | 3 | ZqCMR7PjZRU | To see work as force times distance, and power as work divided by time, with a worked example. | Not watched in full. Check the definition of work: force times distance moved in the direction of the force, in joules, and power in watts. Likely pitched at older students. |
+| sci.energy.work-and-power.L5 | Simple Machines for Kids \| Learn all about the 6 simple machines! | Learn Bright | 7 | LSfNYpCprw4 | To watch a lever, a ramp and a pulley help with lifting, and see the six simple machines side by side. | Not watched in full. Check that it does not say machines save work: they change the size or direction of a force, and the work stays the same. |
+| sci.energy.work-and-power.L5 | What is a kWh - kilowatt hour + CALCULATIONS energy bill | The Engineering Mindset | 6 | SMPhh8gT_1E | To see what one unit on an electricity bill means: 1,000 watts used for one hour. | Not watched in full. Likely uses UK or US bill examples, not Indian ones. Check it says one unit is 1 kWh and shows the calculation. Check for heavy ads. |
+
+Slots left blank: none. Every video slot in both units now has an id.
+
+Rejected in search (not used): the Hindi-language electricity bill video from KGS Railway Exams (in Hindi); the Crash Course Physics #9 "Work, Energy, and Power" video (about 10 minutes, and written for high-school physics rather than ages 9 to 10); the Khan Academy "Work and power" video (12 minutes 52 seconds, over the 12 minute limit for this kind of pick); the Hydrothermal Vents "Oases in the Deep Sea" video (about 20 minutes); the Dr. Binocs and Peekaboo Kidz photosynthesis videos, which are generic and not checked; and the very short and very low-view clips for hot vents and kWh.

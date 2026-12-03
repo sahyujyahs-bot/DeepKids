@@ -1,0 +1,10 @@
+{
+ "unit": "sci.energy.energy-in-living-things.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.examples.2",
+   "value": "The heart of the smallest shrews beats around eight hundred times a minute at rest and can pass a thousand. An elephant's heart beats about thirty times."
+  }
+ ]
+}

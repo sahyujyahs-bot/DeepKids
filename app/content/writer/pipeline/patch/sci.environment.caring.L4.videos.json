@@ -1,0 +1,38 @@
+{
+ "unit": "sci.environment.caring.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "LEAF TRANSPIRATION Experiment (what is transpiration?)",
+    "channel": "Kids Fun Science",
+    "mins": 4,
+    "youtube": "YeOw-wJR9fc",
+    "why": "To see water leaving a leaf in a simple experiment, and why a plant needs its roots to replace the water its leaves lose."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "A day in History: Chipko Movement",
+    "channel": "DD News",
+    "mins": 2,
+    "youtube": "Hqwns1tyN0M",
+    "why": "To hear how villagers, many of them women, hugged the trees to stop them being cut down in the Himalaya."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "This Beach Was Covered in Waste - 1000+ Volunteers Changed That in 2 Hours!",
+    "channel": "Green Guardians (YuWaah - Generation Unlimited India)",
+    "mins": 4,
+    "youtube": "NCYte4jXq34",
+    "why": "To see volunteers in India clearing a beach together, and what a shared place needs to stay clean."
+   }
+  }
+ ]
+}

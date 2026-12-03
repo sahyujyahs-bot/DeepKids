@@ -1,0 +1,35 @@
+{
+ "unit": "sci.making-things.paper.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "Thenmozhi tried to think it through. The wood had been a tree, then a shutter, and now a piece of that wood was a nest. The cotton had been a plant, then a veshti, then a page. Nothing had been made from nothing. The wasp, the papermaker and the scribe had each taken fibres that a plant had built, and laid them down in a new order. The words had done the same thing the other way round. They had stayed the same words while their bodies changed, leaf after leaf after page."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.p",
+   "value": "What held your plain sheet together, with nothing added? If it crumbled, what would you change?"
+  },
+  {
+   "op": "set",
+   "path": "outcomes.5",
+   "value": "I can name what a mill uses to make paper: trees or other plants, water and energy. I can give reasons to use paper only when it is needed."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Tear a page slowly and look at the torn edge: tiny hairs stick out. What are they, and what holds them together when nobody added glue? In this lesson you find that paper is a mat of plant fibres, most of them from trees. You make a new sheet from old newspaper. You follow paper from a wasp's nest and Cai Lun's workshop in China to the Kagzi papermakers of Sanganer, and to a mill beside the sugarcane fields of Tamil Nadu. You also ask what a sheet costs in trees, water and energy, and how dots pressed into paper let people read by touch."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We call a sheet 'paper' as if paper were a material of its own. We forget the tree that came before and the pulp that comes after. The name makes one stage look like a finished thing with nothing behind it."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "In 2021 researchers in Graz, Austria, recycled carton board 25 times in their laboratory. They reported that the board had not lost strength. Others reply that a careful laboratory is gentler than a real mill, where ink, glue and dirt must also be removed."
+  }
+ ]
+}

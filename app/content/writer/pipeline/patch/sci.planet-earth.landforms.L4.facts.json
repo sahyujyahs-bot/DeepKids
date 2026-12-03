@@ -1,0 +1,45 @@
+{
+ "unit": "sci.planet-earth.landforms.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "A plain is low and flat for a long way. The great northern plains of India stretch for well over 2,000 kilometres, from Punjab to Assam. How did so much land become so level? Rivers did it. The Indus, the Ganga and the Brahmaputra flow down from the Himalaya carrying sand and silt. When a river reaches low ground it slows down, and slow water drops what it carries. Every flood spreads a thin new layer. Over millions of years these layers filled a long trough at the foot of the mountains. In places the river-laid soil is several kilometres deep. Such soil is rich and easy to plough, so plains feed very many people."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Most people picture a desert as hot sand. The real test is dryness. A place is a desert when so little rain or snow falls that few plants can cover the ground. The Thar desert, mostly in Rajasthan, is a hot desert. Only some of it is bare moving sand dunes. The rest is rock, gravel, scrub and thorny trees. Ladakh, high in the Himalaya, is a cold desert. The mountains to its south block the rain clouds, and Leh gets only about 100 millimetres a year. The largest desert on Earth is Antarctica, which is covered in ice and receives very little new snow. A desert is also full of life that knows how to live with little water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The southern tip of India's mainland is Kanyakumari. But India reaches further south than that. On Great Nicobar, the last large island of the Nicobar group, stands Indira Point. This is the southernmost point of the whole country. It is closer to Indonesia than to the Indian mainland. On 26 December 2004, a very large earthquake shook the sea floor nearby. It sent a tsunami, a train of huge sea waves, across the ocean. The quake also lowered the land. By most reports, the ground at Indira Point sank by about 3 to 4 metres, and the sea now stands round the base of its lighthouse. So even the line on the map that says 'India ends here' is not fixed for ever."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "In the 1850s, surveyors measuring India found a puzzle. A weight hung on a string should be pulled slightly sideways by a huge mountain range nearby. Near the Himalaya, the string was pulled far less than the sums predicted. John Pratt in Kolkata and George Airy in England each looked for a reason. Airy's answer is the one mostly used today. The crust under a mountain range goes down much deeper than elsewhere, like the hidden part of a floating iceberg. This deep root is made of lighter rock than the mantle around, so the total pull is smaller than expected. The crust under the Himalaya and Tibet is about 50 to 70 kilometres thick, up to twice the usual thickness of land."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Two kinds of work shape the land. Forces inside the Earth push land up. Rain, rivers, wind and ice wear land down and carry the pieces away. Both go on together. The Ganga and the Brahmaputra together carry, by many estimates, about a billion tonnes of sand and silt out of the Himalaya each year. Where they meet the Bay of Bengal, the water slows and drops this load. The dropped silt has built the largest delta in the world, shared by India and Bangladesh. The Sundarbans forest grows on it. So a mountain, a plain and a delta are three stages of one journey. The rock of a peak today may be the mud of a rice field later."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Dogen, 'Mountains and Waters Sutra' (Sansuikyo), written in Japan in the 1200s CE"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 3 Dec 2026: unverified, the length of the northern plains (about 2,400 km; text now says well over 2,000 km)",
+    "Checked 3 Dec 2026: unverified, the Thar's share of moving dunes (about a quarter; text now says only some)",
+    "Checked 3 Dec 2026: unverified, the exact year of Dogen's Sansuikyo (1240 CE; text now says the 1200s CE)",
+    "Checked 3 Dec 2026: unverified, Kalidasa's date for the Kumarasambhava (text says perhaps about 1,600 years ago) and the date of the Tolkappiyam (not given in the text)"
+   ]
+  }
+ ]
+}

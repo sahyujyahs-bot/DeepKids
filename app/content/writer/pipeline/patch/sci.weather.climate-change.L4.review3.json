@@ -1,0 +1,62 @@
+{
+ "unit": "sci.weather.climate-change.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Keep the torch and its height the same, and keep the lit spot at about the same distance from the torch. Slide the page if the patch drifts away from the spot. Put the lit spot near the end of the sheet that rests on the table, so that its distance from the torch stays the same. These pile heights (10, 15 and 18 centimetres) are our first guess. They were chosen on paper and no family has tried them yet. On a 20 centimetre sheet our sums say the patch should grow by about 15 percent at 10 centimetres. It should grow by about 50 percent at 15, and by over double at 18. A phone torch spreads its light, so you may see less. At 10 centimetres the patch may look only a little longer."
+  },
+  {
+   "op": "set",
+   "path": "quiz.14",
+   "value": {
+    "t": "mcq",
+    "p": "A farmer in Kerala wants to learn from a farmer overseas with a similar climate. Whom should she ask?",
+    "opts": [
+     "A farmer in a polar zone, such as Greenland",
+     "A farmer in a temperate zone with cold winters",
+     "A farmer in a tropical zone, hot and wet all year"
+    ],
+    "a": 2,
+    "why": "Climate zones group places with a similar pattern of heat and rain. Kerala is in the tropical zone, so a farmer in another tropical place knows similar weather. The lines between zones are drawn by people, but the grouping is still useful.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4",
+   "value": {
+    "t": "match",
+    "p": "Match each zone or word to its meaning.",
+    "pairs": [
+     [
+      "Tropical zone",
+      "Hot all year, on both sides of the Equator"
+     ],
+     [
+      "Polar zone",
+      "Very cold belts round the North and South Poles"
+     ],
+     [
+      "Temperate zone",
+      "Clear hot and cold seasons, between the tropics and the poles"
+     ],
+     [
+      "Rain shadow",
+      "The dry land beyond a mountain range"
+     ]
+    ],
+    "a": "as given",
+    "why": "Zones group places by their usual pattern of heat and rain. The lines between zones are drawn by people on a smooth change. Rain shadow is one of the five causes that can make a dry place inside any zone.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.2.parent",
+   "value": "Use any picture of a house in another place. The point is that the shape of a building follows the climate, and the five causes explain the climate. You can also say which zone each house is in: tropical, temperate or polar."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

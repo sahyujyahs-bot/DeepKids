@@ -1,0 +1,20 @@
+{
+ "unit": "sci.microorganisms.viruses.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "Outside a body, a flu virus on a steel surface often stops working within a day or two. Some tests found that it lasted longer. No new ones appear."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Flu viruses and coronaviruses wear an outer layer of fat taken from the cell they left. Soap molecules push into fat and pull the layer to pieces. A virus without the wrapping cannot enter a cell. In laboratory tests, such viruses lost much of their power to infect within seconds of meeting soapy water. Health guides ask us to wash for 20 seconds to be sure. Viruses with a bare protein coat, such as rhinoviruses, are tougher, and washing mainly lifts them off the skin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "British doctors in Bengal in the 1700s wrote descriptions of Indian inoculators, who by their accounts travelled from place to place."
+  }
+ ]
+}

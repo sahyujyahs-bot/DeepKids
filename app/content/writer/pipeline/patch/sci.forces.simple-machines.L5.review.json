@@ -1,0 +1,12 @@
+{
+ "unit": "sci.forces.simple-machines.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Coin and Ruler Balance, one coin far from the pencil balanced three coins near it. Your elbow is the same ruler used the other way round. The muscle pulls close to the joint, and your hand is far from it. So, for an adult, the muscle pulls about seven times harder than the weight you hold. Your hand moves about seven times as far. The rule you found on the table had been at work inside your arm all along."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

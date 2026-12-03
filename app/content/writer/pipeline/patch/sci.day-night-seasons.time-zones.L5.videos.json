@@ -1,0 +1,38 @@
+{
+ "unit": "sci.day-night-seasons.time-zones.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Longitude and Latitude Explained: Map Skills",
+    "channel": "ClickView",
+    "mins": 3,
+    "youtube": "NldgslCvJrI",
+    "why": "To see how the lines of latitude and longitude make a grid, and how two numbers fix any place on a map."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Why Does India Have Only ONE Time Zone",
+    "channel": "NeuronVoltz",
+    "mins": 9,
+    "youtube": "pmBOTMbJWE4",
+    "why": "To hear why India keeps one clock time across its whole width, and the argument for having two."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Earth's Rotation & Revolution: Crash Course Kids 8.1",
+    "channel": "Crash Course Kids",
+    "mins": 4,
+    "youtube": "l64YwNl1wr0",
+    "why": "To see how the Earth turns once in a day, which is why the Sun seems to move across the sky."
+   }
+  }
+ ]
+}

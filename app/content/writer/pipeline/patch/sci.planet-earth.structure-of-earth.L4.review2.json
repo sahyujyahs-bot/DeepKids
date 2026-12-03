@@ -1,0 +1,15 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the 1800s many geologists held that the Earth was a ball of melted rock under a thin crust. It fitted what they saw: lava pours out of volcanoes, and mines get hotter with depth. In the 1860s the physicist Lord Kelvin argued that this could not be right, because a liquid Earth would bulge with the tides. The answer came from earthquakes. In 1906 R. D. Oldham, of the Geological Survey of India, showed from earthquake records that waves slow down in a central core. In 1909 Andrija Mohorovičić, in Zagreb, found the lower edge of the crust from a local earthquake. In 1913 Beno Gutenberg placed the top of the core about 2,900 kilometres down. In 1926 Harold Jeffreys showed that the core is liquid, because the side-to-side waves do not cross it. Then in 1936 Inge Lehmann, in Denmark, explained a few faint waves that nobody could account for. They had bounced off a solid inner core. So the old picture was partly right, since there is liquid inside. It lies far deeper than anyone had thought, and most of the Earth above it is solid rock."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Slow Flow test, the cornflour mix should crack like a solid when you hit it. Left alone, the same mix should run like a liquid. The mix works for a different reason than rock, but both show that the answer depends on how fast you push. Mantle rock is solid to an earthquake wave, which passes in minutes. Over millions of years the same rock flows, and it has carried India across an ocean. So 'solid' and 'liquid' also depend on how long we watch."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "unit": "sci.plants.inside-plants.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Plants sense and remember. Whether they decide is the question. Each pair of guard cells senses blue light and the carbon dioxide inside the leaf. They also sense the dryness of the air and chemical signals from the roots. Each pair weighs these and sets the pore wide, narrow or shut. A plant who has been through a dry spell often keeps the stomata more closed in the next one, even after watering. Many plant scientists describe all this as automatic chemistry and avoid the word 'decide'. Old Indian thinkers held that plants are living beings who feel. In the Shanti Parva of the Mahabharata, the sage Bhrigu argues that trees have senses. He points to signs such as a creeper finding its way to a trunk."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In 1965 Per Scholander sealed leafy twigs in a strong chamber and measured how hard the water in them was being pulled. He found pulls from about 4 to 80 times the pressure of the air. Many were 10 to 20 times or more, as the theory needs."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Bose recorded rhythmic electrical and mechanical changes in stems. His instruments were more sensitive than any others of his time. He also tested anaesthetics and poisons on the pulsing, and reported that they changed it."
+  }
+ ]
+}

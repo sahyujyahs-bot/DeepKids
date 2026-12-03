@@ -1,0 +1,36 @@
+{
+ "unit": "sci.community.sending-messages.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "A dog who wants to play drops the front legs low and keeps the back end up. This 'play bow' tells the other dog that the chasing to come is a game. Marc Bekoff in the USA studied these bows for many years. Other researchers think the bow may do other jobs too, so this is still discussed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.1.explanation",
+   "value": "Many hearing people then believed that signing was only acting things out. Stokoe showed that the signs of American Sign Language are built from small parts, as spoken words are built from sounds. Later work showed its grammar too. Deaf communities had always known this."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.explanation",
+   "value": "He asked people to retell a story, some again and again, and some passing it on from one person to the next. The story got shorter, odd details vanished, and people changed things to fit what they already knew."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.explanation",
+   "value": "They found that undamaged tree seedlings changed the chemistry of their leaves when damaged seedlings were kept in the same air. They said the plants were communicating. Later scientists questioned how the tests were done, and the idea is still debated."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 3 Dec 2026: unverified, Childline 1098 is being joined with 112 in stages (nine states and union territories in the first phase, from 2023). Whether 1098 still answers on its own in every state was not confirmed.",
+    "Checked 3 Dec 2026: unverified, the wording of Maynard Smith and Harper's 'signal' and 'cue' (Animal Signals, 2003) was not found in a source. The text gives a plain paraphrase.",
+    "Founder decision, not a fact check: the shared topic song 'Look Right, Look Left, Look Right' (sci.community.L1). Right, left, right is the right order for left-hand traffic (UK Green Cross Code; India drives on the left), but some Indian parenting pages teach left, right, left. Check that the song words match your wording."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

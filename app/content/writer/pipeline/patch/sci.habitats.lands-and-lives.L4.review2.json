@@ -1,0 +1,30 @@
+{
+ "unit": "sci.habitats.lands-and-lives.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "A Ladakhi roof is flat, made of poles, twigs and packed mud. Families stack firewood and animal feed on the roof for the winter."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.q",
+   "value": "Which one fact would tell you most about life in a place: its height, its rain or its distance from the sea?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.a",
+   "value": "Answers vary. A strong answer asks about cost, safety in an earthquake, heat kept in winter and who builds the houses. It may find a mix of both."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Air pressure measured at Leh is about two-thirds of the pressure at sea level. Visitors are told to rest for a day or two after arriving. Tibetans and Ladakhis carry inherited differences in how their blood handles oxygen, after living at great heights for a very long time. Geneticists have identified these differences."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Studies after the tsunami of 2004 disagreed. The villages behind mangroves also differed in height and distance from the sea. A fair test would need many matched villages and a great wave, and nobody can arrange that."
+  }
+ ]
+}

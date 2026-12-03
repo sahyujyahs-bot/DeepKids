@@ -1,0 +1,12 @@
+{
+ "unit": "sci.day-night-seasons.time-zones.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Midday Hunt, the Sun's midday fell at a different clock time in every city you checked. The Sun gives each line of longitude its own noon, and nobody can move it. The 12 on India's clocks is the noon of one line close to Mirzapur, which people chose. So a clock shows what people have agreed to share, and a shadow shows what the Earth is doing."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,15 @@
+{
+ "unit": "sci.health.medicines-and-poisons.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "People are not the only animals who know about doses. In 1987, in Tanzania, the scientist Michael Huffman and the tracker and healer Mohamedi Seifu Kalunde watched a sick chimpanzee. She chewed the bitter inside of a shrub that chimpanzees normally avoid, and by the next day she had recovered. People of the region use the same plant for stomach troubles. In India, the caterpillar of the plain tiger butterfly feeds on erukku, the milkweed whose sap is poisonous. The caterpillar stores some of the poison, and the grown butterfly can keep some of the poison. A bird who eats one may be sickened and may learn to leave the orange wings alone. The slow loris of North-east India is one of the very few venomous mammals."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, in most lands, people sorted substances into two kinds: remedies, which were good, and poisons, which were evil in themselves. It was believable, because hemlock killed and honey did not. A second belief went with it: if a little medicine helps, more will help faster. Healers who worked with strong plants knew better. About 2,000 years ago the Charaka Samhita taught that a poison rightly used becomes a medicine. About 1538 Paracelsus, attacked for giving patients mercury, answered that only the dose makes a thing a poison. In 1785 the English doctor William Withering published about ten years of patient records on foxglove. He had learnt of this remedy from a village woman healer. He showed how close the helpful dose lay to the harmful one. In 1814 Mathieu Orfila, in Paris, tested poisons step by step on animals and founded toxicology. In 1960 and 1961 Frances Kelsey's refusal to pass thalidomide showed that every new medicine must prove its safe dose before it is sold."
+  }
+ ]
+}

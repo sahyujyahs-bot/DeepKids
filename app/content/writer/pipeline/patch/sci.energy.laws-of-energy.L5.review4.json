@@ -1,0 +1,51 @@
+{
+ "unit": "sci.energy.laws-of-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.4.flow.0.do",
+   "value": "To change degrees Celsius to kelvin, add 273. Work out the kelvin number for each of these six temperatures. A freezer is at minus 18 degrees Celsius. Melting ice is at 0. A room is at 27. Your body is at 37. The top of the everyday scale, where water turns to steam, is at 100. The coldest air recorded on Earth is at roughly minus 89. Write each answer."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Critics say the mathematics covers only simple cases. They say that being good at spreading energy is a long way from being alive. No experiment has yet shown lifelike chemistry arising in this way."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2",
+   "value": {
+    "text": "The kelvin, the unit of temperature, is now defined from the energy of jiggling particles.",
+    "evidence": "In 2019 the kelvin was redefined by fixing the value of a number called the Boltzmann constant. This number links the energy of a particle's movement to temperature. Before that, the kelvin was tied to the one temperature at which water, ice and vapour can sit together. Nothing became hotter or colder. The scale was simply tied to energy."
+   }
+  },
+  {
+   "op": "set",
+   "path": "agreed.3",
+   "value": {
+    "text": "The faint glow that fills space is the most perfect heat glow ever measured, at 2.7 kelvin.",
+    "evidence": "In 1990 the COBE satellite measured the colours of the glow across the sky with great care. They matched a body at 2.725 kelvin almost exactly. It is heat left from the hot young universe, cooled as space expanded. Its temperature varies across the sky by only about one part in 100,000."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "explanations.8.examples",
+   "after": "end",
+   "item": "In 2002 a team in Canberra, Australia, followed a tiny bead held in water by a beam of light. Over fractions of a second, the bead sometimes gained energy from the water in a way that lowered entropy. Over longer times this stopped happening."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.15.examples",
+   "after": "end",
+   "item": "Travellers' reports from about 250 years ago describe shallow clay pans of water set out in open fields in northern and eastern India. On clear still nights a thin layer of ice formed by morning, as the water lost heat to the dark sky."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "In 2019 the kelvin was redefined by fixing the Boltzmann constant, and the COBE satellite measured the cosmic microwave glow at 2.725 kelvin in 1990, with differences across the sky of about one part in 100,000."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

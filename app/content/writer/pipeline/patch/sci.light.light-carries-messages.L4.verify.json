@@ -1,0 +1,23 @@
+{
+ "unit": "sci.light.light-carries-messages.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Indian hill forts signalling with fires and drums: stated as 'reported'. No solid source found for signalling in particular; keep hedged or find one.",
+    "Vail counting letters in a printer's type tray (told as 'by several accounts'); Morse's number code book. Not confirmed in the sources found.",
+    "Signal lamp speed of about ten words a minute, and that navies still use lamps.",
+    "Mahabalipuram lighthouse exists and flashes; its exact listed rhythm was not checked.",
+    "Bell's reported opinion that the photophone was a greater invention than the telephone.",
+    "Indian landing stations list: Mumbai, Chennai, Kochi, Thoothukudi, Thiruvananthapuram.",
+    "Brian O'Brien's part in cladding. Hirschowitz, Curtiss and Peters about 1957 is confirmed; the O'Brien detail rests on one book.",
+    "Cuttlefish colour vision. James Lloyd's firefly work. Far-red light and seedlings. Maynard Smith and Harper on signal and cue. Gagliano and Baluška. Terrence Deacon.",
+    "Traffic growth of about a quarter to a third each year. David Richardson and the 'capacity crunch'.",
+    "Moth and lamp studies of 2024; squid and fish gathering under fishing lamps.",
+    "Pingala's dates (hedged as 'by the usual account'). Bhartrihari's date and teaching. Indra's net and the Huayan school. Brihadaranyaka Upanishad passage on what light a person has.",
+    "Morse letter U and R meanings in the International Code of Signals (the Code is confirmed to list U and R; the exact meanings were not read)."
+   ]
+  }
+ ]
+}

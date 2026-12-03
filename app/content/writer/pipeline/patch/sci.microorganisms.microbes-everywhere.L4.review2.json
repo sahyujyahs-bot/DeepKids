@@ -1,0 +1,45 @@
+{
+ "unit": "sci.microorganisms.microbes-everywhere.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Take one millimetre on your ruler and cut it into a thousand equal parts. Each part is one micrometre. A hair is about 70 micrometres wide. A yeast cell, the kind that raises bread dough, is about 5 micrometres across. A common bacterium is about 2 micrometres long. So about 35 such bacteria, end to end, would cross one hair. Viruses are smaller again. A typical virus is about 0.1 micrometres across, so 20 of them in a row would be as long as one bacterium. Here is another way to hold these sizes. Imagine a bacterium as long as a grain of rice. Then a hair would be as wide as a school ruler is long, and you would be about 4 kilometres tall."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Put one hand on your chest and one on your stomach. Take five slow breaths. With each breath, remember the tiny beings. They are in the air, on your skin and inside you. Most of them help. Notice that you are never alone in your own body."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Since the 1940s, scientists have tested thousands of soil samples. They looked for microbes that stop other microbes growing. Streptomycin and tetracycline came from soil bacteria. The Indian scientist Yellapragada Subbarow led the laboratory where the first tetracycline was found, in 1945."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.examples.1",
+   "value": "Bacteria defend themselves against viruses. They store a short piece of each attacker's DNA, like a wanted poster. The Spanish scientist Francisco Mojica worked out what these stored pieces were for. In 2012 Jennifer Doudna and Emmanuelle Charpentier turned the system into a tool for changing DNA."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Much of the iron ore of Karnataka and Odisha lies in striped rocks. These rocks are about 2.5 billion years old or more. Many geologists think the stripes formed when iron dissolved in the early sea met oxygen and settled out as rust."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "A fuzzy patch of mould on bread grows from one spore too small to see. Yet the patch can grow wider than your thumbnail. Still, a mould is called a microbe. The word only says how well human eyes see. Under that one label sit beings as far apart as you and a bacterium, and mould is closer kin to you than to any bacterium."
+  },
+  {
+   "op": "set",
+   "path": "experiments.2.schedule.6.what",
+   "value": "Final look. Count the patches, measure the widest again and compare with day 5."
+  },
+  {
+   "op": "set",
+   "path": "buy.3.item",
+   "value": "Clear zip bags or plastic food boxes, for the optional bread mould extra"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "unit": "sci.how-we-know.fair-tests.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.p",
+   "value": "The company selling a new seed ran the test and says the seed is best. What would you most want to know?"
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 27,
+   "item": {
+    "term": "Chit",
+    "meaning": "A small slip of paper with a mark or a name on it, folded and drawn from a bowl so that chance decides.",
+    "example": "Five chits say Tile, five say Mat and five say Towel. You draw one without looking to choose the next roll.",
+    "art": "Three small folded paper slips next to a bowl."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

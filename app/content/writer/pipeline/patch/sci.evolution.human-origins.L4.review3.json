@@ -1,0 +1,10 @@
+{
+ "unit": "sci.evolution.human-origins.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.p",
+   "value": "The brain is 2 percent of body weight but uses 20 percent of resting energy. Per kilogram, that is ____ times average."
+  }
+ ]
+}

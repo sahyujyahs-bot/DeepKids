@@ -1,0 +1,27 @@
+{
+ "unit": "sci.electricity.switches.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.0.text",
+   "value": "Signals travel along nerves as charged particles pass through tiny doors in the nerve's skin, one after another."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "A current meter gives the same reading everywhere along a single loop."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "A current meter, called an ammeter, is put into the loop so that the current goes through it. It reads the same before the bulb, after the bulb and beside the switch. Electricians check this in circuits from torches to the wiring of a house. It is why one gap anywhere stops the current everywhere."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "Your skin cells and nerve cells read different parts of the same DNA."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

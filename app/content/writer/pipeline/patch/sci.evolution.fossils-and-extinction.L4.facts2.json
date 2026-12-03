@@ -1,0 +1,15 @@
+{
+ "unit": "sci.evolution.fossils-and-extinction.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "In 2024 Mark Witton and Richard Hing argued against the idea. They said that griffins appear in the art of Egypt and the Middle East from about 5,000 years ago. The griffins look like mixtures of big cats and birds. They said that the spread of griffin art does not fit a story that began with fossils in Central Asia. The fossil sites are hundreds of kilometres from the gold. They found no clear mention of the fossils in ancient writings."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "The bones of the broiler chicken are very unlike those of the wild red junglefowl of South and South-east Asia. Chickens descend from the junglefowl. A future palaeontologist would notice the change."
+  }
+ ]
+}

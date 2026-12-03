@@ -1,0 +1,38 @@
+{
+ "unit": "sci.genetics.dna-and-rna.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "DNA replication - 3D",
+    "channel": "yourgenome",
+    "mins": 3,
+    "youtube": "TNKWgcFPHqw",
+    "why": "To see the two halves of the DNA ladder unzip, and each half rebuild its partner by the pairing rule."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "From DNA to protein - 3D",
+    "channel": "yourgenome",
+    "mins": 3,
+    "youtube": "gG7uCskUOrA",
+    "why": "To see messenger RNA leave the nucleus and a ribosome build a protein from it, in a calm animation."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Rosalind Franklin: DNA's unsung hero",
+    "channel": "TED-Ed",
+    "mins": 4,
+    "youtube": "BIP0lYrdirI",
+    "why": "To hear how Rosalind Franklin's X-ray pictures helped find the shape of DNA, and why her work was not given full credit at the time."
+   }
+  }
+ ]
+}

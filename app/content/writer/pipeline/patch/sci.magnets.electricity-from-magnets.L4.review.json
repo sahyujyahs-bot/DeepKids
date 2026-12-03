@@ -1,0 +1,342 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "A magnet lying beside a wire lights nothing, however long you wait. But about two hundred years ago, people found that a magnet does something new when it moves near a coil of wire. While it moves, an electric current runs in the wire. Most of the electricity in your home is made this way. Today you will make a little of it with your own hand, and find out what the magnet does and what it does not do."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.5",
+   "value": "I can describe how steam, falling water and wind turn generators in India. I can name one way of making electricity with no moving magnet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "In the large generators of a power station, a spinning magnet turns inside still coils. So the heavy wires that carry the current away need not move."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.explanation",
+   "value": "Einstein opened his paper with this very puzzle. The physics of his day told two different stories, one for a moving magnet and one for a moving coil, yet the current was the same. He argued that what matters here is only the motion of one compared with the other. That thought helped lead him to his theory of relativity."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "A coil of 100 turns might give a tenth of a volt. With 200 turns and the same movement, it gives about two-tenths."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "A cycle wheel that turns twice a second spins the small dynamo wheel about seventy times a second. The dynamo wheel is so much smaller than the tyre."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "Many newer cycles have a hub dynamo. Its magnets sit in the centre of the front wheel and go round the coil as the wheel turns."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "Lenz's law makes sure that induction never makes energy from nothing. The electrical energy that comes out equals the work you put in against the push-back."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Imagine the rule went the other way. You nudge a magnet towards a coil. The current it makes attracts the magnet instead of repelling it. So the magnet speeds up. That makes more current, which attracts it harder still. Each round makes the next one bigger. One small nudge would give a current that grows for ever, and energy would appear from nowhere. This has never been seen. Energy is the ability to make things move, light up or heat up, and it only passes from one thing to another. So the current must resist. The work your hand does against that push-back is exactly the energy that comes out as electricity."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "A dynamo that lit a lamp and cost the cyclist no effort would make energy from nothing. No such machine has ever worked."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.definition",
+   "value": "A machine of magnets and coils is a motor when current goes in and movement comes out. It is a generator when movement goes in and current comes out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "The Delhi Metro's trains send electricity back into the line when they brake, which saves some of the energy they use."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "Take the cells out of a toy car and push it along the floor. Its turning wheels spin the motor, which then makes a very small current."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "A turbine does not need steam. At a hydroelectric station, water from a river or a dam falls through large pipes and strikes the turbine blades. India's first small station of this kind began working near Darjeeling in 1897. In about 1902 a larger one opened at Shivanasamudra, on the Kaveri river in Karnataka. Its electricity went along a very long line to the Kolar gold mines. A wind turbine has long blades that the wind pushes round. A shaft from the blades turns a generator in the box at the top of the tower. Many hundreds of them stand in the windy pass at Muppandal, near Kanyakumari in Tamil Nadu."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "Mains electricity in India is an alternating current that completes 50 forward-and-back cycles each second, at 230 volts, give or take a few."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A magnet spinning inside a coil sends the current one way as a north pole passes and the other way as a south pole passes. So a turning generator gives an alternating current. In India the generators of the grid are kept in step with each other. The current in house wiring goes forward and back 50 times each second. Its voltage is 230 volts, give or take a few. That is more than 150 times the voltage of a torch cell, and it can kill. Nothing in this lesson is ever joined to a wall socket. Every test here uses only a magnet, a coil, a small motor and an LED."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.2",
+   "value": "If the country's generators are loaded too heavily, they slow down a little. The frequency of the whole grid then drops slightly, and engineers watch this number all day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "A transformer is two coils that share changing magnetism. An alternating current in one coil induces a current in the other, at a higher or lower voltage."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "The coil and the magnet never touch. So what carries the effect across the gap? Faraday pictured lines of force filling the space round a magnet, like the lines that iron filings show on paper. He said these lines were real, and that a current came when a wire cut across them. Physicists now call this a magnetic field. The word 'space' is like the word 'energy': we use it for where things are and where fields reach, and nobody can say finally what space is. Physicists agree on how to calculate with a field. They do not fully agree on what it is. Is the field a real thing that fills space? Or is it a tool for working out what charges do to each other?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "A radio signal goes on travelling through empty space long after the aerial that sent it is switched off. That suggests a field can exist apart from its source."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.3.who",
+   "value": "Physicists who work with quantum field theory"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Faraday showed that changing magnetism pushes electric charge. In the 1860s James Clerk Maxwell, a Scottish physicist, added the other half. A changing electric push makes magnetism, even in empty space. Put the two together. A changing magnetic field makes a changing electric field, which makes a changing magnetic field again, round after round. The pair moves through space as a wave. Maxwell worked out the wave's speed from measurements on coils and charged plates. It came out equal to the speed of light. So light is this kind of wave, and so are radio waves. Induction is half of what light is made of."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "In Kolkata in the 1890s, Jagadish Chandra Bose built equipment that sent and received very short radio waves. He used them to ring a bell across a room."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "In March 1989 a storm from the Sun disturbed the Earth's magnetic field. The induced currents shut down the power grid of Quebec in Canada for some hours."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "Sharks and rays sense very weak electric fields through jelly-filled pores on their snouts. Kalmijn proposed that as a shark swims through the Earth's field, the shark may sense the voltage their own movement induces. The shark may use it to find direction. Biologists are still testing this idea."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "The card holds a flat coil and a small chip. The reader at the gate has a coil carrying a fast-changing current. When the card comes close, the changing magnetism induces enough current in the card's coil to run the chip for a moment. The chip answers by radio."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In 1820 Hans Christian Oersted in Denmark found that a steady electric current acts like a magnet. So people expected the reverse: put a strong, steady magnet by a wire and a steady current should appear. It seemed only fair. For about ten years they tried, and saw nothing. Michael Faraday was the son of a blacksmith and had left school early to work for a bookbinder. He learned science from the books he bound, among them Jane Marcet's 'Conversations on Chemistry', which she wrote for readers with no training. In August 1831, in London, he wound two coils on one iron ring. When he joined a battery to the first coil, a needle near the second coil twitched and then settled. It twitched again when he broke the circuit. Faraday saw what the others had missed. The effect came only during a change. Within weeks he made a current by moving a magnet in and out of a coil. Joseph Henry, a teacher in Albany in the United States, found the same effect at about the same time. He worked in the hours left over from his classes. He published after Faraday did."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In 1820 Hans Christian Oersted in Denmark found that a steady electric current acts like a magnet. So people expected the reverse: put a strong, steady magnet by a wire and a steady current should appear. It seemed only fair. For about ten years they tried, and saw nothing. Michael Faraday was the son of a blacksmith and had left school early to work for a bookbinder. He learned science from the books he bound, among them Jane Marcet's 'Conversations on Chemistry', which she wrote for readers with no training. In August 1831, in London, he wound two coils on one iron ring. When he joined a battery to the first coil, a needle near the second coil twitched and then settled. It twitched again when he broke the circuit. Faraday saw what the others had missed. The effect came only during a change. Within about two months he made a current by moving a magnet in and out of a coil. Joseph Henry, a teacher in Albany in the United States, found the same effect at about the same time. He worked in the hours left over from his classes. He published after Faraday did."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Spun Motor Test, the LED should light only while the shaft is turning. The magnet inside the motor is just as strong when the shaft is still. So the magnet does not hold the electricity. The light comes from your pulling hand, and the magnet and coil only pass your movement on as current. In the same way, the electricity in your home is the movement of a turbine, passed on through wires."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "A coil answers only to a change, and it cannot tell if the magnet moved or the coil did. What matters is what happens between the two. Much of the world may be like this: not separate things that each own their powers, but the happenings between them."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A still magnet beside a still coil gives nothing, however long they wait. The current belongs to neither. It appears between them, and only while one moves compared with the other. Follow any lamp back and you find the same handing-on: wire to generator, generator to steam or river, river to rain, rain to Sun. Consciousness is the ground from which all of these arise. The magnet, the coil and the hand that moves them are that one ground acting on itself. Many scientists do not take this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Heraclitus is remembered for teaching that everything flows. He saw the world as more like a river or a fire than like a pile of fixed things."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.who",
+   "value": "Physicalists, including many working physicists"
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "They hold that fields, charges and energy are all there is to this story, and that the laws of physics describe them fully. On this view the handing-on of energy needs no ground beneath it. Words like consciousness belong to the study of brains and not to the study of coils."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Most of the electricity in the grid comes from generators, in which a turbine turns magnets beside coils."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "If you have a hand-crank or shake torch, work it and watch the lamp. Notice that the light is brightest while you keep turning or shaking. In a torch with a small store inside, it fades soon after you stop. Notice also that it feels harder to crank when the lamp is bright."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "Why did the coil ask the magnet to stop sitting around?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "'I only wake up when something moves, and you are the lazy one in this house!'"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "Use the same motor, the same LED and the same thread every time. Change only one thing between arms: how the shaft moves, or which way round the LED sits. Try each arm three times, because one try can be a fluke. For the fast arms, wind the same number of turns each time and pull as hard and fast as you can."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "This test uses no cell and no wall socket. Never join the motor or the LED to a wall socket. Keep the LED, the clips and the motor away from children under five. Keep long hair and fingers clear of the thread as it unwinds. If anyone swallows an LED or a magnet, go to a doctor at once."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Arm C: wind the thread about 20 turns round the shaft, side by side, starting at the tip. Hold the motor body firmly. Pull the thread as fast as you can, until it flies off the shaft. Do this three times, in a dim room or with a hand cupped round the LED."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Twenty turns of thread unwind in a fraction of a second, so any glow is a brief flash. Watch the LED and not the motor. On many small motors a fast pull makes a short flash. A red LED needs a certain push before it glows, so a weak or slow pull may do nothing. Backup if no arm lights the LED: join two small motors together with their wires, and spin the shaft of one with the thread. Watch the shaft of the other for a small twitch. Or use a shake torch or a hand-crank torch from a shop, and watch its lamp light only while you shake or crank."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Twenty turns of thread unwind in a fraction of a second, so any glow is a brief flash. Watch the LED and not the motor. On many small motors a fast pull makes a short flash. A red LED needs a certain push before it glows, so a weak or slow pull may do nothing. Backup if no arm lights the LED: join two small motors together with their wires, and spin the shaft of one with the thread. Watch the shaft of the other for a small twitch. Or turn the wheel of a toy car that has a small gearbox in it, by hand and as fast as you can, because its gears make the motor spin much faster than your hand. Or use a shake torch or a hand-crank torch from a shop. Some of these keep a small store inside, so the lamp can glow for a while after you stop. Join a second LED the opposite way round across the same two wires, so that one of the two lights whichever way you spin."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "Use the same motor and thread, the same number of turns of thread, and the same hard pull each time. Only one thing changes: the two motor wires are apart or are twisted together. Do five tries of each arm, taking turns between them. The pull is never exactly the same twice, so more tries help."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Tape the motor to a table edge. Tape the paper flag to the shaft so that it sticks out. Leave the two wires apart, not touching. Wind the thread about 20 turns round the shaft, side by side."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Pull the thread with one quick tug, until it leaves the shaft. Start the stopwatch when the thread leaves the shaft. Stop it when the flag stops. Do this five times with the wires apart and five times with the wires joined. Take turns: apart, joined, apart, joined, until you have five of each. Write each time in the table."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.1.item",
+   "value": "thin insulated or enamelled copper wire, about 25 metres"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "A strong magnet can pinch fingers and can break if two snap together. Keep strong magnets away from phones, bank cards, watches and anyone with a pacemaker. Keep small magnets away from children under five, who may swallow them. If anyone swallows a magnet, go to a doctor at once. Use no wall sockets. A grown-up scrapes the wire ends."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "Use a tube about 3 centimetres wide, so that 100 turns need about 10 metres of wire and 200 turns need about 20. Counting the turns is part of the lesson. If you wind 50 turns instead of 100, the reading will still show but will be smaller."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "You may see only a quick flicker, up or down, in a digital meter. A fast push gives a bigger flicker than a slow push. A digital meter updates only two or three times a second, so push and pull the magnet in and out several times and watch for the flicker. A needle meter shows it better. If you see nothing at all, use a stronger magnet or add more turns, or use the backup of the motor and LED."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "Handle strong magnets as in the coil activity. Keep them away from phones, cards and pacemakers, and from children under five. A grown-up drops the magnet, and everyone's fingers stay clear of the magnet's landing place. Keep the steel bolt well away from the magnet, because a strong magnet snaps onto steel and the two can pinch fingers. If anyone swallows a magnet, go to a doctor at once."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.materials.0.item",
+   "value": "a pipe of copper or thick aluminium, about 15 to 30 centimetres long and a little wider than the magnet, from a plumber's or hardware shop"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "Stack two or three round magnets into a short rod that slides snugly down the pipe. With a strong magnet and a thick copper pipe, the magnet is usually clearly slower than the bolt. A weak magnet or a thin or aluminium pipe may show only a small difference. The pipe is not a magnetic metal, so a slow fall means something else is slowing the magnet."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "If a day is missed, nothing is lost. Tape and books hold the work for as long as it waits, so do the next stage whenever you are ready and keep the parts together in one box. Keep the tape layers even so the spindle is round and does not wobble. Measure the finished spindle with a ruler and write the number down."
+  },
+  {
+   "op": "set",
+   "path": "projects.1.flow.0.parent",
+   "value": "If a day is missed, do it the next day, because each page stands by itself. If a family has no bill or no regular supply, a neighbour's or a school's bill will do, or skip to day 2 using a map."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "A magnet is pushed into a coil twice as fast as before. The push is bigger, and the current lasts twice as long."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.why",
+   "value": "False. The push is bigger, but the change is over in half the time, so the current lasts half as long, not twice as long."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.p",
+   "value": "In a simple generator, the current goes forward and back once for each turn of the shaft. The shaft turns 3,000 times a minute. How many forward-and-back cycles each second?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.a",
+   "value": "50"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.why",
+   "value": "3,000 turns a minute is 3,000 ÷ 60 = 50 turns a second, so 50 cycles a second. That is the 50 hertz of the mains."
+  },
+  {
+   "op": "set",
+   "path": "buy.4.item",
+   "value": "Thin enamelled copper wire, about 25 metres"
+  },
+  {
+   "op": "set",
+   "path": "buy.4.why",
+   "value": "It makes the coil in the coil activity. A tube 3 centimetres wide needs about 10 metres for each 100 turns. A reel costs about 100 to 200 rupees."
+  },
+  {
+   "op": "set",
+   "path": "buy.7.item",
+   "value": "A copper or thick aluminium pipe, 15 to 30 centimetres long, a little wider than the magnets"
+  },
+  {
+   "op": "set",
+   "path": "buy.7.url",
+   "value": "https://www.amazon.in/s?k=copper+tube+15mm"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.t",
+   "value": "count"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.a",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "A grown-up handles the bicycle and the pedals. Keep fingers, hair and clothes away from the spokes, the chain and every turning wheel. Use no cell and no wall socket."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,411 @@
+{
+ "unit": "sci.light.light-carries-messages.L4",
+ "ops": [
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 3,
+   "item": {
+    "term": "Sender",
+    "meaning": "The one who makes a signal and sends it to a receiver.",
+    "example": "A girl on a boat flashes a lamp so that a friend on another boat can read it.",
+    "art": "A simple drawing of: A girl on a boat flashes a lamp so that a friend on another boat can read it."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 6,
+   "item": {
+    "term": "Line of sight",
+    "meaning": "A straight, clear path between two places, with nothing in the way.",
+    "example": "You have a line of sight from one hilltop to the next hilltop, if no taller hill stands between.",
+    "art": "A simple drawing of: You have a line of sight from one hilltop to the next hilltop, if no taller hill stands between."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 14,
+   "item": {
+    "term": "Rate",
+    "meaning": "The number of bits sent each second. A higher rate sends more message in the same time.",
+    "example": "A link of 100 megabits sends one hundred million bits each second.",
+    "art": "A simple drawing of: A link of 100 megabits sends one hundred million bits each second."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 22,
+   "item": {
+    "term": "Loss",
+    "meaning": "The share of light that fades away as it travels through glass.",
+    "example": "A window pane loses very little light in one centimetre, but a block of it several metres thick looks dark.",
+    "art": "A simple drawing of: A window pane loses very little light in one centimetre, but a block of it several metres thick looks dark."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 19,
+   "item": {
+    "term": "Data",
+    "meaning": "Anything written as numbers so that a machine can store or send it.",
+    "example": "A photo on a phone is data: millions of numbers, one set for each tiny dot.",
+    "art": "A simple drawing of: A photo on a phone is data: millions of numbers, one set for each tiny dot."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 20,
+   "item": {
+    "term": "Packet",
+    "meaning": "A small bundle of bits with an address on it, sent through a network.",
+    "example": "A photo is cut into many packets that may take different routes and are put back in order at the far end.",
+    "art": "A simple drawing of: A photo is cut into many packets that may take different routes and are put back in order at the far end."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 27,
+   "item": {
+    "term": "Wavelength division multiplexing",
+    "meaning": "Sending many streams of data through one fibre, each on its own wavelength of light.",
+    "example": "Eighty lasers, each with a slightly different infrared wavelength, share one core.",
+    "art": "A simple drawing of: Eighty lasers, each with a slightly different infrared wavelength, share one core."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 31,
+   "item": {
+    "term": "Submarine cable",
+    "meaning": "A cable of optical fibres laid on the sea floor between countries.",
+    "example": "A cable joins Chennai to the Andaman and Nicobar Islands.",
+    "art": "A simple drawing of: A cable joins Chennai to the Andaman and Nicobar Islands."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 35,
+   "item": {
+    "term": "Delay",
+    "meaning": "The time a signal takes to get from the sender to the receiver.",
+    "example": "A call through a faraway satellite has a pause of about a quarter of a second.",
+    "art": "A simple drawing of: A call through a faraway satellite has a pause of about a quarter of a second."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 36,
+   "item": {
+    "term": "Satellite",
+    "meaning": "A machine that goes round the Earth in space.",
+    "example": "A satellite can pass phone and TV signals to ships and to villages that no cable reaches.",
+    "art": "A simple drawing of: A satellite can pass phone and TV signals to ships and to villages that no cable reaches."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 38,
+   "item": {
+    "term": "Cue",
+    "meaning": "Something that a living being notices, although nobody made it for them.",
+    "example": "A seedling senses far-red light that passed through a neighbour's leaf. The leaf did not make that light for the seedling.",
+    "art": "A simple drawing of: A seedling senses far-red light that passed through a neighbour's leaf. The leaf did not make that light for the seedling."
+   }
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A torch can only be on or off. So how can a torch say a whole word, and how can a video cross an ocean as flashes of light? In this lesson you send a word across a room with a torch and two different codes. You find out which code is quicker and which makes fewer mistakes. Then you follow the same idea outwards: hill-top fires, ship lamps, mirrors flashing sunlight, and glass threads as thin as a hair that carry most of the world's internet under the sea. At the end you meet a question nobody has settled: where is the message, in the light or in the ones who read it?"
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A torch can only be on or off. So how can a torch say a whole word, and how can a video cross an ocean as flashes of light? In this lesson you send a word across a room with a torch and two different codes. You find out which code is quicker and which makes fewer mistakes. Then you follow the same idea outwards. You meet hill-top fires, ship lamps, mirrors flashing sunlight, and glass threads as thin as a hair that carry most of the world's internet under the sea. At the end you meet a question nobody has settled: where is the message, in the light or in the ones who read it?"
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A torch can only be on or off. So how can a torch say a whole word, and how can a video cross an ocean as flashes of light? In this lesson you send a word across a room with a torch and two different codes. You find out which code is quicker and which makes fewer mistakes. Then you follow the same idea outwards. You meet hill-top fires, ship lamps, mirrors flashing sunlight and glass threads as thin as a hair that carry most of the world's internet under the sea. At the end you meet a question nobody has settled: where is the message, in the light or in the ones who read it?"
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A torch can only be on or off. So how can a torch say a whole word, and how can a video cross an ocean as flashes of light? In this lesson you send a word across a room with a torch and two different codes. You find out which code is quicker and which makes fewer mistakes. Then you follow the same idea outwards. You meet hill-top fires, ship lamps, mirrors flashing sunlight and glass threads as thin as a hair. Those threads carry most of the world's internet under the sea. At the end you meet a question nobody has settled: where is the message, in the light or in the ones who read it?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Light through the air goes straight. It does not bend round a hill, a wall or the curve of the Earth. So people who signalled with light went up high. Soldiers on the Great Wall of China are said to have lit fires on towers at night and made smoke by day. Each tower passed the warning to the next. A person standing on a beach sees the sea only out to about 5 kilometres, because the Earth curves away. From the top of a 50-metre tower the same person sees out to about 25 kilometres. Height buys distance. This is why lighthouses are tall and why signal fires were lit on hills."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "A kolam drawn at the door, a rangoli, a school bell and a train guard's green flag are all signals. They work because the people nearby share the code."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.explanation",
+   "value": "In his book on sentences and words, Bhartrihari argued that meaning is grasped whole, in one flash of understanding. It does not sit in the separate sounds. On this view the pattern is only a doorway, and the meaning lives in the understanding of the one who receives it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.explanation",
+   "value": "Pingala's book on poetic metres lists every way to arrange short and long syllables in a line. There are 2 ways for one syllable, 4 for two and 8 for three. This is the same doubling that bits follow. He was counting poems, and his dates are uncertain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Light itself is always fast. But a message is slow if the sender is slow. A person with a signal lamp makes only a few signals each second at the very best, and the watcher's eyes must keep up. So a page of writing takes many minutes. To send more, you need flashes that are much shorter and a receiver that can count them. A machine can do what a hand cannot. A small laser can switch tens of billions of times each second, and a tiny light sensor can count every flash. That is the difference between a ship's lamp and the internet. Both use light. One makes a few flashes a second, and the other makes billions."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "A few minutes of film can need about a billion bits. Even at 10 bits a second, which is faster than any hand lamp, that would take about three years without a rest."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "Your eyes stop seeing separate flashes at somewhere around 60 flashes a second and see a steady light instead. So no human can read fast light signals without a machine."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.explanation",
+   "value": "Kapany carried pictures through fibre bundles, wrote an early book on the subject, named the field and spent his life on it. He was not included in the Nobel Prize of 2009 for fibre communication, and many in India and elsewhere felt he was passed over."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "Fibre glass is made from gases that are cleaned again and again. By the usual account, fewer than one atom in a billion is an unwanted one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "A cable carries far more data than any one satellite, and its delay is shorter. So the sea floor is the sensible place for the main roads of the internet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Somewhere in the world a sea cable is damaged about three or four times every week. By the usual counts, about two-thirds of the damage comes from fishing nets and ships' anchors. Earthquakes and undersea landslides cause much of the rest. Engineers on shore send a flash into the fibre and time the faint echo from the break. Light in glass travels about 2 lakh kilometres each second, so the echo's delay tells them how far away the break is. Then a cable ship sails out, drags a hook along the sea floor, lifts both ends and joins in a new piece. Each hair-thin fibre is melted to the next under a microscope. A repair often takes one to two weeks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "When you watch a video kept on a computer in another country, the bits almost never go by satellite. By the usual estimates, more than 95 out of every 100 parts of the data between continents goes through cables on the sea floor. There are more than 500 such cables, about 14 lakh kilometres in all. In deep water a cable is about as thick as a garden hose. Inside are a few hair-thin fibres, a copper layer for power, steel wires for strength and a plastic coat. India's cables come ashore at landing stations in Mumbai, Chennai, Kochi, Thoothukudi and Thiruvananthapuram, among other places. A cable laid in 2020 joins Chennai to the Andaman and Nicobar Islands, about 2,300 kilometres away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "A call through a satellite parked about 36,000 kilometres above the Earth has a pause of about a quarter of a second. The path up and down is so long. Satellites in low orbits, only a few hundred kilometres up, have a much shorter pause."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Every link has some noise, which means unwanted flickers mixed into the signal. In 1948, Claude Shannon proved that noise sets a top rate for any link. To beat noise you can send brighter light. But glass misbehaves when the light in it is very bright. The streams begin to disturb one another, and the signal smears. So a single glass core has a ceiling. Many engineers think the best fibres are already close to it. Others are building ways round it. In 2023 a laboratory in Japan reported sending about 23 million billion bits each second through one special fibre. That fibre had many cores side by side."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2018 a team led by Giuseppe Marra in the United Kingdom reported a surprise. Tiny changes in laser light sent through long cables showed the shaking from distant earthquakes. Later studies with working ocean cables found the same. Most of the sea floor has no earthquake sensors, so this may fill a large gap."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Kapany showed in 1954 that fibre bundles could carry pictures, named the field in 1960, wrote an early book on it and trained many of its workers. The prize rules allow up to three winners for one prize, so there was room for more than one fibre pioneer."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "One sea cable carries far more data than a whole fleet of satellites can today. The radio link from a satellite to the ground is narrow, and heavy rain can stop it. By the usual estimates, cables carry more than 95 parts in 100 of the data between continents."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "One sea cable carries far more data than a whole fleet of satellites can today. The radio link from a satellite to the ground is narrow, and heavy rain can stop it. By the usual estimates, cables carry more than 95 out of every 100 parts of the data between continents."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.1.q",
+   "value": "The same flashes hold the same number of bits when they spell a poem and when they spell a jumble. So what is the difference between the two?"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the 1960s, engineers held that glass could never carry messages far. It fitted everything they could measure. In the best glass they had, light faded to one part in a hundred within about 20 metres. In 1954, Narinder Singh Kapany and Harold Hopkins in London, and Abraham van Heel in the Netherlands, had sent pictures through bundles of glass fibres. But the pictures travelled only a few metres. In 1966, Charles Kao, born in Shanghai, and George Hockham, working in Harlow in England, measured many samples of glass. They argued that the loss came from traces of metals left in the glass, and that pure glass could carry light for kilometres. Kao travelled to glass makers in several countries to persuade them to try. Most doubted him. In 1970, Robert Maurer, Donald Keck and Peter Schultz at Corning in the United States made a fibre clear enough. The first telephone calls ran through fibre in the later 1970s. Kao shared the Nobel Prize in 2009. Kapany was not included, and people still argue about that."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "A receiver with the matching code sheet read the flashes as the right word. A receiver with the other sheet read the same flashes as a wrong word or no word. Nothing about the light had changed."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "Engineers can count it in bits, and that count works perfectly for building networks. But nobody has agreed what information is. Some physicists say it is a basic part of nature. Others say it is only a way of describing matter and energy."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.a",
+   "value": "A question such as 'what is information?' or 'do plants send messages?' It also gives a first step, such as a fair test or a careful meaning of the word."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.explain",
+   "value": "One quarter more means × 1.25. 100 × 1.25 = 125. 125 × 1.25 = 156.25. 156.25 × 1.25 is close to 195.3. So the answer is close to 195."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11",
+   "value": {
+    "t": "truefalse",
+    "p": "Two friends can invent a code that nobody else has ever used, and it still works.",
+    "a": true,
+    "why": "True. A code is only an agreement between the sender and the receiver. It works as long as both of them hold the same list.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "story.text.24",
+   "value": "Selvi picked up the torch. It was heavier than it looked. She pointed it at the far ship and pressed the button. Short. Short. Short. Far away, the ship's lamp flashed once. She did not know yet what one flash meant. She looked down at the squid turning in the lamplight, and wondered what they would say about her."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials",
+   "value": [
+    {
+     "item": "a clear plastic bottle of 1 litre or more, with the label removed (the cap is not needed)",
+     "qty": 1
+    },
+    {
+     "item": "a plain torch with a flat front (not a phone, because of the water)",
+     "qty": 1
+    },
+    {
+     "item": "a sink or a large tray",
+     "qty": 1
+    },
+    {
+     "item": "cold tap water",
+     "qty": 1
+    },
+    {
+     "item": "a nail, a compass point or a sharp pin for a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "sticky tape",
+     "qty": 1
+    },
+    {
+     "item": "a cloth and a towel",
+     "qty": 1
+    },
+    {
+     "item": "a room or a bathroom that can be made dark",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "A grown-up makes the hole, away from the child's hands. Use only cold tap water. Wipe up spilt water at once, so that no one slips. Aim the torch at the bottle, not at anyone's face. Use a plain battery torch and keep it dry. Do not use a phone near water."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "A grown-up makes a hole in the side of the bottle with a nail or a compass point, about 3 centimetres from the bottom. The hole should be small and round, about 3 millimetres across, which is a little wider than a pencil lead. Cover the hole on the outside with a small piece of sticky tape. Stand the bottle in the sink on a folded cloth, with the hole facing into the sink."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.say",
+   "value": "Please make a small round hole near the bottom of the bottle, and cover it with tape. Keep your hands out of the way."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Hold the bottle on the cloth and push the point in with a twisting motion. The cap is not needed, and it must stay off, because a bottle with its cap on will not pour from a side hole. A ragged hole breaks the stream into drops, so make it neat. If the stream sprays, make the next hole smaller."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.do",
+   "value": "With the tape on the hole, fill the bottle to the top with cold tap water. Ask for the guess and the reason. The stream will empty a full bottle in about a minute, so you will run it in short bursts, stop it with a finger over the hole and refill."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Make the room as dark as you can. Keep the torch switched off. Peel the tape off the hole and let the water run for about 10 seconds. Watch the stream and the place where it lands. Then stop it with a finger over the hole."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.mins",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "Refill the bottle to the top. Switch the torch on. One person holds it flat against the bottle on the side opposite the hole, aimed at the hole. The other person takes the finger off. Let the water run for about 10 seconds. Look at the stream from the side and at the place where it lands. Then stop the water with a finger, refill and do it again. Do this three times in all."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.mins",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.do",
+   "value": "Refill the bottle. With the torch on, tilt the bottle a little so that the stream curves more, or lift the bottle higher so the stream falls from further up. Watch where the bright spot goes."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints",
+   "value": [
+    "Use only a torch or a phone torch, paper and a pencil. Coloured cellophane is allowed if you have it.",
+    "The receiver may flash back, but every flash back costs time, so count those flashes in your answer.",
+    "Use the long and short code with the letters A, E, I, M, N, O, S and T.",
+    "Test your idea at least three times, once with a flash left out on purpose."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.4.what",
+   "value": "Send the same test word, MEAT, as on Day 1 and compare."
+  },
+  {
+   "op": "set",
+   "path": "buy.3.item",
+   "value": "A clear plastic water bottle of 1 litre"
+  },
+  {
+   "op": "set",
+   "path": "buy.3.why",
+   "value": "For the water jet experiment. The cap is not needed. A plain bottle of drinking water costs about ₹20, and you can empty and use it."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.1",
+   "value": "Great Wall of China beacon towers used fire at night and smoke by day: now written as 'are said to have'. Keep hedged or find a source."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.31",
+   "value": "Japan 2023 report of about 22.9 petabits each second in a multi-core fibre, written in the text as 'about 23 million billion bits'. Check the number."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Satellites in low orbits, a few hundred kilometres up, have a much shorter pause than one 36,000 km up."
+  }
+ ]
+}

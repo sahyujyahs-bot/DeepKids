@@ -1,0 +1,313 @@
+{
+ "unit": "sci.life-chemistry.molecules-of-life.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Molecule",
+     "meaning": "A small group of atoms joined together and moving as one piece.",
+     "example": "Water is a molecule of one oxygen atom joined to two hydrogen atoms.",
+     "art": "A water molecule drawn as one large ball with two small balls attached."
+    },
+    {
+     "term": "Carbohydrate",
+     "meaning": "A family of molecules made of sugars, either single sugars or chains of sugars.",
+     "example": "Rice, roti and ripe mango are rich in carbohydrates, mostly as starch and sugars.",
+     "art": "A plate of rice, a roti and a mango with sugar rings drawn beside them."
+    },
+    {
+     "term": "Lipid",
+     "meaning": "A family of molecules that do not mix with water, such as fats, oils and waxes.",
+     "example": "Ghee floating in a bowl of rasam is a lipid.",
+     "art": "A bowl of rasam with golden drops floating on top."
+    },
+    {
+     "term": "Protein",
+     "meaning": "A family of molecules made of chains of amino acids that fold into working shapes.",
+     "example": "The white of an egg, the curd in dal and your own muscles are rich in protein.",
+     "art": "A chain of coloured beads folded into a ball."
+    },
+    {
+     "term": "Nucleic acid",
+     "meaning": "A family of molecules made of chains of nucleotides that carry instructions. DNA and RNA are nucleic acids.",
+     "example": "The instructions for building a mango tree are written in a nucleic acid inside every cell.",
+     "art": "A long ladder-like chain inside a cell with four colours of rungs."
+    },
+    {
+     "term": "Polymer",
+     "meaning": "A very long molecule made by joining many small units one after another.",
+     "example": "A starch chain is a polymer of glucose, like a garland is a string of flowers.",
+     "art": "A garland of marigolds with each flower labelled unit."
+    },
+    {
+     "term": "Monomer",
+     "meaning": "One small building block that joins with others to make a polymer.",
+     "example": "One glucose is a monomer of starch, and one amino acid is a monomer of a protein.",
+     "art": "A single marigold flower beside a full garland."
+    },
+    {
+     "term": "Digestion",
+     "meaning": "Taking food apart into small units that are small enough to pass from the gut into the blood.",
+     "example": "When you chew roti, the starch begins to be cut into sugars in your mouth.",
+     "art": "A chain of beads being snipped into single beads inside a stomach outline."
+    },
+    {
+     "term": "Sugar",
+     "meaning": "A small carbohydrate that tastes sweet and dissolves in water.",
+     "example": "The sweetness in sugarcane juice comes from sugars.",
+     "art": "A glass of sugarcane juice beside two sugar crystals."
+    },
+    {
+     "term": "Energy",
+     "meaning": "A number scientists work out for anything that can make a change happen, such as a moving ball, a hot pan or a lump of sugar. Science can count energy and has no final answer to what energy is.",
+     "example": "A rolling ball has energy. It can push a second ball and make that ball roll too.",
+     "art": "A rolling ball about to push a second ball."
+    },
+    {
+     "term": "Glucose",
+     "meaning": "The sugar that nearly every cell uses for energy and that plants make in their leaves.",
+     "example": "Your blood carries glucose to every cell all day.",
+     "art": "A hexagon of balls labelled glucose with a red blood vessel beside it."
+    },
+    {
+     "term": "Sucrose",
+     "meaning": "Table sugar, made of one glucose joined to one fructose.",
+     "example": "Sugar from sugarcane or beet is sucrose.",
+     "art": "Two linked rings, one labelled glucose and one fructose."
+    },
+    {
+     "term": "Lactose",
+     "meaning": "A chain of glucose that plants store as fuel, with every glucose facing the same way.",
+     "example": "A glass of milk holds lactose.",
+     "art": "A glass of milk with two linked rings drawn beside it."
+    },
+    {
+     "term": "Starch",
+     "meaning": "A chain of glucose that plants store as fuel, with every glucose facing the same way.",
+     "example": "Rice, ragi, potato and tapioca are all full of starch.",
+     "art": "A coiled chain of beads inside a grain of rice."
+    },
+    {
+     "term": "Glycogen",
+     "meaning": "A chain of glucose in which every second glucose is flipped, so the chain runs straight and strong.",
+     "example": "Between meals, your liver cuts glucose off glycogen and sends it into your blood.",
+     "art": "A liver and a muscle with tiny branched chains of beads inside."
+    },
+    {
+     "term": "Cellulose",
+     "meaning": "A chain of glucose in which every second glucose is flipped, so the chain runs straight and strong.",
+     "example": "A cotton shirt, a coir mat and paper are mostly cellulose.",
+     "art": "Straight parallel chains packed side by side into a fibre."
+    },
+    {
+     "term": "Fibre",
+     "meaning": "Strands of cellulose and other tough plant material that pass through the gut.",
+     "example": "The strings in a drumstick pod are fibre.",
+     "art": "A drumstick pod cut open with long strings showing."
+    },
+    {
+     "term": "Chitin",
+     "meaning": "A tough carbohydrate found in the outer skin of insects and in the walls of fungal cells.",
+     "example": "The hard shell of a beetle holds chitin.",
+     "art": "A beetle with its outer shell highlighted."
+    },
+    {
+     "term": "Fat",
+     "meaning": "A lipid that stores energy and is solid at room temperature.",
+     "example": "Ghee is a fat that is solid on a cold morning.",
+     "art": "A small steel katori of solid ghee."
+    },
+    {
+     "term": "Oil",
+     "meaning": "A fat that stays liquid at room temperature.",
+     "example": "Coconut oil in a bottle pours when it is warm.",
+     "art": "A bottle pouring golden oil into a pan."
+    },
+    {
+     "term": "Fatty acid",
+     "meaning": "A small chain of carbon atoms that is the building block of fats and oils.",
+     "example": "Fats are made from three fatty acids joined to a small hub.",
+     "art": "Three wiggly tails joined to a small hub."
+    },
+    {
+     "term": "Phospholipid",
+     "meaning": "A lipid with a head that mixes with water and two tails that avoid water.",
+     "example": "Phospholipids line up to make the skin around every cell.",
+     "art": "A drawing of a round head with two tails, many lined up in two rows."
+    },
+    {
+     "term": "Cell membrane",
+     "meaning": "The thin skin around every cell, made of a double sheet of lipids with proteins in it.",
+     "example": "A membrane keeps the inside of a cell from mixing with the outside.",
+     "art": "A cell zoomed in to show a double sheet of heads and tails."
+    },
+    {
+     "term": "Wax",
+     "meaning": "A lipid that stays solid and sheds water.",
+     "example": "Raindrops roll off a lotus leaf because the leaf is coated in wax.",
+     "art": "A lotus leaf with silver drops of rain rolling off."
+    },
+    {
+     "term": "Cholesterol",
+     "meaning": "A lipid with four small rings that every animal cell needs in the membrane.",
+     "example": "Your liver makes most of the cholesterol your body uses.",
+     "art": "Four joined rings shown tucked among phospholipids."
+    },
+    {
+     "term": "Hormone",
+     "meaning": "A messenger molecule that travels in the blood and tells cells what to do.",
+     "example": "Insulin is a hormone that tells cells to take in glucose.",
+     "art": "A small molecule travelling in a blood vessel to a cell."
+    },
+    {
+     "term": "Mineral",
+     "meaning": "A simple substance, such as salt, calcium or iron, that a body needs and that is not built from chains of carbon.",
+     "example": "The calcium in your bones is a mineral.",
+     "art": "A bone with a small label saying calcium."
+    },
+    {
+     "term": "Vitamin",
+     "meaning": "A small molecule that a body needs in tiny amounts to keep working.",
+     "example": "Sunlit skin makes vitamin D.",
+     "art": "A child in the sun with a small vitamin symbol over the skin."
+    },
+    {
+     "term": "Amino acid",
+     "meaning": "One of the twenty small units that join in chains to make proteins.",
+     "example": "Digestion cuts the protein in dal into single amino acids.",
+     "art": "A row of twenty different coloured beads."
+    },
+    {
+     "term": "Essential amino acid",
+     "meaning": "An amino acid that a body cannot make for itself and must get from food.",
+     "example": "Milk, eggs, fish, soya and combinations of grains with pulses supply them.",
+     "art": "A plate with a spread of foods with small bead symbols."
+    },
+    {
+     "term": "Fold",
+     "meaning": "To bend into a particular shape. A protein chain folds into one exact shape within a fraction of a second.",
+     "example": "A strip of paper folded into an origami crane has a fixed shape.",
+     "art": "A straight bead chain beside a folded shape."
+    },
+    {
+     "term": "Denatured",
+     "meaning": "Having lost the fold. A protein is denatured when heat or acid shakes the shape apart.",
+     "example": "Egg white turns solid in a hot pan because the proteins are denatured.",
+     "art": "A folded protein turning into a tangled thread."
+    },
+    {
+     "term": "Enzyme",
+     "meaning": "A protein that makes one reaction go thousands of times faster. Each enzyme fits one kind of molecule.",
+     "example": "An enzyme in your spit starts to cut starch into sugars.",
+     "art": "An enzyme as a pocket gripping a starch chain."
+    },
+    {
+     "term": "Haemoglobin",
+     "meaning": "The red protein in blood that carries oxygen from the lungs to the rest of the body.",
+     "example": "Haemoglobin gives blood its red colour.",
+     "art": "A red blood cell with oxygen balls riding on small red shapes."
+    },
+    {
+     "term": "Collagen",
+     "meaning": "A strong, rope-like protein that holds skin, bones and tendons together.",
+     "example": "Collagen is the most plentiful protein in your body.",
+     "art": "Three strands twisted into one rope inside skin."
+    },
+    {
+     "term": "Antibody",
+     "meaning": "A protein that grips one particular germ and marks the germ for removal.",
+     "example": "After a vaccine, your body makes antibodies that fit a particular germ.",
+     "art": "A Y-shaped protein gripping a round germ."
+    },
+    {
+     "term": "Turnover",
+     "meaning": "The steady taking out and putting in of molecules in a living body, so that what a body is made of keeps changing.",
+     "example": "Many molecules in your muscles today were not there last month.",
+     "art": "A fountain with water leaving and arriving while the shape stays."
+    },
+    {
+     "term": "DNA",
+     "meaning": "A nucleic acid written in four kinds of nucleotide, which stores the instructions for making proteins.",
+     "example": "Every cell in a mango tree holds the same DNA.",
+     "art": "A twisted ladder with four colours of rungs."
+    },
+    {
+     "term": "RNA",
+     "meaning": "A nucleic acid like DNA that carries a copy of an instruction out of the centre of the cell to the ribosome.",
+     "example": "RNA is the copy that is read by a ribosome.",
+     "art": "A single strand leaving a cell's centre."
+    },
+    {
+     "term": "Nucleotide",
+     "meaning": "One unit of DNA or RNA. There are four kinds in each.",
+     "example": "The letters A, T, G and C stand for the four nucleotides of DNA.",
+     "art": "Four coloured beads labelled A, T, G and C."
+    },
+    {
+     "term": "Genetic code",
+     "meaning": "The rule that three letters of DNA or RNA stand for one amino acid.",
+     "example": "The three letters GCC stand for one particular amino acid.",
+     "art": "A short strand cut into groups of three letters with a bead below each group."
+    },
+    {
+     "term": "ATP",
+     "meaning": "A small molecule that carries energy inside cells from where it is made to where it is used.",
+     "example": "ATP is like small change in a market. Big notes of fuel are broken into coins that every stall accepts.",
+     "art": "A coin-like shape passing a small piece to a working molecule."
+    },
+    {
+     "term": "Phosphate",
+     "meaning": "A small group of one phosphorus atom surrounded by oxygen atoms.",
+     "example": "ATP passes on its last phosphate to give a reaction a push.",
+     "art": "A small ball with four smaller balls around it."
+    },
+    {
+     "term": "Ribosome",
+     "meaning": "A small machine in every cell that reads an RNA copy and joins amino acids into a protein. A ribosome is built from RNA and proteins.",
+     "example": "A bacterium's ribosome adds many amino acids every second.",
+     "art": "An RNA tape threading through a two-part machine as a chain grows."
+    },
+    {
+     "term": "Glycoprotein",
+     "meaning": "A protein with a short sugar chain fixed to it.",
+     "example": "The sugar chains on the outside of your red blood cells are fixed to proteins or lipids.",
+     "art": "A protein shape with a small branching sugar chain on top."
+    },
+    {
+     "term": "Blood group",
+     "meaning": "A label on the outside of red blood cells, made of a sugar chain, that hospitals check before giving blood.",
+     "example": "People with group A, B, AB or O have different sugars at the tips of the chains.",
+     "art": "Four red blood cells with different sugar tips."
+    },
+    {
+     "term": "Virus",
+     "meaning": "A tiny package of genes in a protein coat, sometimes with a lipid coat too. Viruses copy themselves only by using the machinery of a cell they get into.",
+     "example": "A cold is caused by a virus.",
+     "art": "A virus shown as a round shell with small spikes next to a large cell."
+    },
+    {
+     "term": "Mirror-image molecule",
+     "meaning": "One of two forms of a molecule that have the same parts but are mirror images, like a left and a right hand.",
+     "example": "A left glove will not fit a right hand, just as one form of a molecule will not fit a pocket built for the other.",
+     "art": "A left hand and a right hand side by side with a mirror line between."
+    },
+    {
+     "term": "Prion",
+     "meaning": "A protein that folds into a wrong shape and makes other copies of the same protein fold wrongly too.",
+     "example": "Prions cause some rare diseases of the brain in people and other animals.",
+     "art": "A correctly folded protein beside a wrongly folded one."
+    },
+    {
+     "term": "Life",
+     "meaning": "The word we use for things like cells, plants and animals. Scientists have no agreed definition of life, only working ones.",
+     "example": "One working definition says life is a chemical system that keeps itself going and can evolve.",
+     "art": "A banyan, a bacterium and a child with a question mark above."
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

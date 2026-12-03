@@ -1,0 +1,57 @@
+{
+ "unit": "sci.life-chemistry.molecules-of-life.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A silkworm eats only mulberry leaves and spins silk, and a calf drinks only milk and grows horns, hooves and muscle. How does one kind of food turn into so many different things? In this lesson you meet the four families of large molecules that every living being is built from: carbohydrates, lipids, proteins and nucleic acids. You learn what each family does and how a body takes food apart and builds its own. You also find out why a banyan, a bacterium and you all use the same four."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "The DNA in one human cell holds about six hundred crore pairs of letters, in two copies of the instructions. Stretched out, the chains would be about 2 metres long."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.definition",
+   "value": "Every living being is built from water, a few minerals such as salt and calcium, and four families of large molecules. Chemists name them carbohydrates, lipids, proteins and nucleic acids."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.context",
+   "value": "This sheet checks that you can name the four families, say what each does and say how a chain is built."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.context",
+   "value": "This sheet checks that you can count chains, say what changes a protein's shape, and say how a body rebuilds itself from food."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "You tested foods and found the same families in a seed and in milk. Then you learnt that a body takes those molecules apart and builds its own from the pieces, so that matter flows through every living being. A leaf becomes a caterpillar, and dal becomes a hand. The line between one body and the next is real for a while and crossed all the time. Some traditions, such as the Upanishads, go one step further. They say that consciousness is the ground from which matter and its patterns arise. On that view each living being is that ground taking a shape for a time. Science has not shown this, and many scientists do not take that step. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.why_maths",
+   "value": "A percentage is a part of a whole. It shows how much of a living body is water and how little is the large molecules."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Venkatraman Ramakrishnan was born in Chidambaram in Tamil Nadu. He shared the 2009 Nobel Prize in Chemistry with Ada Yonath of Israel and Thomas Steitz of the United States. They showed the structure of the ribosome."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.definition",
+   "value": "Lipids are a family of molecules, made mostly of carbon and hydrogen, that do not dissolve in water. Fats and oils are lipids: three long chains called fatty acids are joined to a small molecule called glycerol."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "A virus has no ribosomes. Without a cell, viruses can make no ATP and no protein. Many biologists say that something unable to do any chemistry alone is better called a part of life than a living being."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

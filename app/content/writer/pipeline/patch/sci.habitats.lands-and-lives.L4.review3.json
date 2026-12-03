@@ -1,0 +1,10 @@
+{
+ "unit": "sci.habitats.lands-and-lives.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "projects.0.record",
+   "value": "Keep a table with the food, the place it came from, the land type (plain, desert, coast or mountain) and how you found out. At the end, mark each food on the map with a dot of the colour of its land. If you miss a day, write down the meals you remember, or skip that day. Four days of meals are enough for a map."
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "unit": "sci.states.expanding-when-hot.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.3.p",
+   "value": "Steel and wood sit in one room all night, at the same temperature. Why does the steel feel colder?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.p",
+   "value": "A steel rod is set in concrete. If steel grew ten times more than concrete in summer, what could happen?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.p",
+   "value": "Four 1 metre bars get equal heat. Millimetres grown: aluminium 2.3, glass 0.9, steel 1.2, brass 1.9. Order them, least first."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "A worker says a rail that grew 8 millimetres for 50 degrees will grow 16 for 25 degrees. What is wrong?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "An 80 metre steel deck grows 12 millionths of its length per degree. Heated 25 degrees, it grows about ____ millimetres."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "Two metals joined in a strip curl when heated, with metal A on the outside of the curve. Which grows more?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.p",
+   "value": "Long welded rails are clamped down hard with almost no gaps. Give one good point and one cost of building this way."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "Which is the odd one out, and why: a hot-air balloon, thermometer liquid, wooden door in the monsoon, or rail in summer?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.p",
+   "value": "Aluminium grows about 2.3 millimetres per metre for 100 degrees. How much does a 4 metre bar grow for 50 degrees?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Water heated from just above freezing to boiling expands by about 4 percent. A steel pot heated the same way expands far less. That is why the water spills. A liquid thermometer has a small glass bulb full of coloured alcohol, joined to a tube as thin as a hair. When the bulb gets hotter, the alcohol expands more than the glass, and the extra alcohol has nowhere to go except up the tube. The tube is so thin that a tiny extra amount climbs a long way. That turns a change too small to see into one you can read."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "Water takes up the least room at about 4 degrees Celsius. Cooled below that, water expands, and when water freezes into ice it takes up about 9 percent more room."
+  },
+  {
+   "op": "set",
+   "path": "maths.3.problem",
+   "value": "Water takes up about 9 percent more room when it freezes. A cup holds 200 millilitres of water. How many millilitres of room must a cup leave above the water for it to freeze without overflowing?"
+  },
+  {
+   "op": "set",
+   "path": "maths.3.explain",
+   "value": "9 percent means 9 out of every 100. In 200 millilitres there are two lots of 100, so the growth is 2 times 9 = 18 millilitres. The cup should have at least about 18 millilitres of empty space, which is a little more than a tablespoon."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Take the bottle out of the fridge, remove its cap and stretch the balloon over the mouth at once. A grown-up holds the bottle by the neck and stands it in the hot bowl for 2 minutes. The water reaches its shoulder. Stand a ruler beside the balloon and read its height. Write the answer in the table."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Hold a steel tumbler of cool water in both hands. Close your eyes and feel heat leaving your palms. Breathe slowly ten times. Notice that the air coming out of your nose is hotter than the air going in. Ask yourself where your body stops, for heat."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "Each 10 degrees adds 2 centimetres. So 20 degrees gives 4 and 30 degrees gives 6. 25 degrees is halfway between 20 and 30, so it gives halfway between 4 and 6, which is 5 centimetres."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.parent",
+   "value": "The ice melts over several hours. Wipe the plate if it drips. If you cannot look the next morning, look whenever you can. Once the ice has melted, the level stays the same, apart from a little that dries away."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

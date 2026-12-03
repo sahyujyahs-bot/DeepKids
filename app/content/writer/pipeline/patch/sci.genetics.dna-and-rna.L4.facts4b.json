@@ -1,0 +1,27 @@
+{
+ "unit": "sci.genetics.dna-and-rna.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "Any two humans match at about 99.6 to 99.9 bases in every 100. Most of the small variation that exists is found within every population, not between populations."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Any two people on Earth have DNA that matches at about 99.6 to 99.9 bases in every 100. In 1972 the geneticist Richard Lewontin showed that about 85 parts in every 100 of all human variation is found between individuals inside any one population. Only a small part separates populations from different regions. Two neighbours can differ more from each other than either does from someone across the world. Skin colour depends on a small number of genes and changed many times as people moved to sunnier or cloudier places. It says nothing about other traits. There is no gene for a race, a caste, a religion or a nation. These are groupings made by people. In the past, false claims about heredity were used to treat some people as lesser. The DNA gives no support to any such ranking."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.9.q",
+   "value": "Any two people match at about 99.6 to 99.9 bases in every 100. Why do you think humans have so often chosen to notice the one that differs?"
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "CRISPR gene editing was first approved as a treatment for sickle cell disease in the UK, in 2023. The editing changes chosen bases in a person's own blood cells."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

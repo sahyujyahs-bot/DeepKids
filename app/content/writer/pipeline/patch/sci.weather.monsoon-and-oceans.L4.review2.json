@@ -1,0 +1,67 @@
+{
+ "unit": "sci.weather.monsoon-and-oceans.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "In most years, steady winds push the warm surface water of the Pacific westwards, towards Indonesia. Air rises over that warm water and rain falls there. In an El Niño year those winds weaken. The warm water spreads back east, towards Peru, and the rising air and the rain move with it. Air must come down somewhere else. More of it sinks over Indonesia and India. Sinking air gives little rain. Many of India's worst droughts of the last hundred years came in El Niño years. But not every El Niño brings a drought. In 1997 the Pacific had one of its strongest El Niños on record, and India's rain was close to normal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "In some years the sea near East Africa is warmer than usual, and the sea near Sumatra in Indonesia is cooler. Scientists call this a positive dipole. More air rises over the warm western water. More wet wind then tends to flow towards India. So a positive dipole often helps India's monsoon. In a negative dipole the pattern is the other way round, and it tends to hurt. The dipole may explain why 1997 did not bring a drought. That year the Indian Ocean had a strong positive dipole at the same time as the Pacific had its El Niño. In 2019 another strong positive dipole came with very heavy rain late in the season."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "This farmer worries less about the rain overhead than about the level of the dams upstream. What matters is the rain that fell hundreds of kilometres away, weeks before."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.2.explanation",
+   "value": "They hold that a sign in the local sky may tell a little about the next few days. The season's total depends on oceans thousands of kilometres away, which no local sign can show."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "In Kerala people call the summer monsoon edavappathi, after the month of Edavam. They call the rains of October and November thulavarsham, after the month of Thulam."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "Mahabaleshwar gets about 5,000 millimetres of rain in a year. Pune, about 100 kilometres away, gets about 700 millimetres. How many times as much rain does Mahabaleshwar get? What part of Mahabaleshwar's rain is Pune's, in parts in every 100?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "A day swings from 10 degrees to 40 degrees. A reporter says 'it is 25 degrees today'. What does that hide?",
+    "opts": [
+     "The sum is wrong",
+     "The day swung from cold to hot",
+     "It was 25 degrees all day"
+    ],
+    "a": 1,
+    "why": "The average of 10 and 40 is 25, which is right. But it hides that the day was cold at night and hot at noon. One number cannot show the swing.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "The rain gauge in a bottle shows 25 on its ruler, in millimetres. What does that tell you?",
+    "opts": [
+     "Rain fell for 25 minutes",
+     "Rain would lie 25 millimetres deep on flat ground",
+     "25 drops fell into the bottle"
+    ],
+    "a": 1,
+    "why": "A straight-sided bottle shows how deep the rain would lie on flat ground. It says nothing about minutes or number of drops.",
+    "outcome": 6
+   }
+  }
+ ]
+}

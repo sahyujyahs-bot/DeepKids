@@ -1,0 +1,24 @@
+{
+ "unit": "sci.light.light-carries-messages.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "Forts in India often stood on hills in chains, in sight of one another. Warnings are said to have passed between them by fire, smoke, drums or gunshots. The ways differ from place to place and are not all well recorded."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "The world's internet traffic has grown by roughly a fifth to a third each year in recent years, by the usual estimates."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Indian hill forts signalling with fires and drums: now worded as 'said to', no source found for fire or drum signalling between Indian hill forts in particular (second round: two searches).",
+    "Gagliano and Baluška's positions (named generally only); Terrence Deacon.",
+    "Indra's net and the Huayan school (named generally; not searched in detail)."
+   ]
+  }
+ ]
+}

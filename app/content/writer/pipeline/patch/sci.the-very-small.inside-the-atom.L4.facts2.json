@@ -1,0 +1,10 @@
+{
+ "unit": "sci.the-very-small.inside-the-atom.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "Robert Millikan's laboratory in Chicago measured the charge on one electron, from about 1909. His student Harvey Fletcher worked on it too. He was left off the first paper and got little credit."
+  }
+ ]
+}

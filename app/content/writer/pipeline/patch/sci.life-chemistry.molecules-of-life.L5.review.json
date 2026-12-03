@@ -1,0 +1,521 @@
+{
+ "unit": "sci.life-chemistry.molecules-of-life.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A silkworm eats only mulberry leaves and spins silk, and a calf drinks only milk and grows horns, hooves and muscle. How does one kind of food turn into so many different things? In this lesson you meet the four families of large molecules that every living being is built from: carbohydrates, lipids, proteins and nucleic acids. You learn what each family does, how a body takes food apart and builds its own, and why a banyan, a bacterium and you all use the same four."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "The clear spot is oil, and oil is one of four families of molecules that living bodies are built from. A molecule is a group of atoms joined together. The groundnut plant made that oil to feed a seed. Your body makes oils and fats too, and uses them for more than you might guess. Today you will test foods from your kitchen to see which families are in them. Then you will follow each family into a living cell and find out what work the molecules of each family do there."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.1",
+   "value": "I can say that three of the families are long chains made of small units joined together, and name the small building block of each."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.definition",
+   "value": "The four families of large molecules found in all living beings are carbohydrates, lipids, proteins and nucleic acids. Together with water and some minerals, which are simple substances such as salt and calcium, they make up almost all of any living body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Starch and cellulose are both made of nothing but glucose. In starch every glucose faces the same way, and the chain coils. In cellulose every second glucose is flipped over, and the chain runs straight. Straight chains pack side by side into fibres that water cannot easily pull apart. So one small change in the link gives two very different materials. One becomes idli and the other becomes a cotton shirt. Wood, paper, coir, jute and the strings in a drumstick pod are mostly cellulose. Your enzymes fit the starch link and cannot cut the cellulose link. So cellulose passes through you as fibre, which feeds the bacteria living in your gut."
+  },
+  {
+   "op": "set",
+   "path": "terms.12.meaning",
+   "value": "A chain of glucose that plants store as fuel, with every glucose facing the same way."
+  },
+  {
+   "op": "set",
+   "path": "terms.14.meaning",
+   "value": "A chain of glucose in which every second glucose is flipped, so the chain runs straight and strong."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Starch is a chain of one building block repeated. A protein is a chain in which each place can hold any one of twenty different units. That changes everything. With the 26 letters of English you can write a shopping list or a poem. With twenty amino acids, a cell can write a chain that becomes silk, or one that becomes a muscle fibre, or one that digests milk. The order decides which. Chains differ in length too. Insulin, a small protein that tells cells to take in glucose, has 51 amino acids. The longest protein in your muscles has more than 30,000. Your body makes many tens of thousands of different proteins."
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.0",
+   "value": "If the molecules in your body are all replaced over time, what is it that you call 'me'?"
+  },
+  {
+   "op": "set",
+   "path": "terms.6.meaning",
+   "value": "One small building block that joins with others to make a polymer."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.say",
+   "value": "A starch chain is one building block repeated. What does your body need to do before the units can pass from the gut into the blood?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "The smallest carbohydrates are single sugars. Glucose is the most common. Plants make glucose in their leaves from carbon dioxide, water and sunlight. Your blood carries glucose to every cell, all day and all night. A cell joins glucose with oxygen and uses the energy given out. Energy is a number scientists can count for anything that can make a change happen, and science has no final answer to what energy is. Other sugars are close relatives. Fructose is a main sugar of ripe fruit and honey. Table sugar, called sucrose, is one glucose joined to one fructose. The sugar in milk, called lactose, is one glucose joined to a sugar called galactose. All of these taste sweet because your tongue has sensors that fit small sugar molecules."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "Mammal babies make an enzyme, lactase, that splits lactose. Many grown people around the world make less of this enzyme, and that is an ordinary difference between bodies."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "A plant makes more glucose on a sunny day than the plant can use. Loose glucose would dissolve and draw water into the cell. So the plant joins the glucose units into starch, which packs into dry grains. Rice, ragi, wheat, potato and tapioca are all places where a plant has stored starch for a seed or a new shoot. Your body keeps a store as well. Your liver and muscles hold glycogen, enough to keep you going for many hours. Between meals, the liver cuts glucose off the glycogen chains and sends the glucose into the blood. Starch does not taste sweet, because whole chains are too big to fit the sweet sensors on your tongue."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A protein chain does not stay straight. Within a fraction of a second after being made, most chains fold into coils, flat sheets and loops, and then into one exact shape. Some amino acids avoid water and tuck inside. Others face outward. The shape gives the protein pockets and grips that fit other molecules, and that fit is how the protein does a job. Heat shakes the fold apart. This is what you see when clear egg white turns solid and white in a pan. The chains have unfolded and tangled together. Acid does the same to milk. A squeeze of lemon splits hot milk, and the clumps are pressed into paneer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "A very high fever is dangerous partly because some of the body's proteins begin to lose their shape when they get too hot."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "In Madras, now called Chennai, in 1963, G. N. Ramachandran with C. Ramakrishnan and V. Sasisekharan worked out which bends a protein chain can and cannot make. Their map, called the Ramachandran plot, is still used to check every new protein structure."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "In 1954 in Madras, now Chennai, G. N. Ramachandran and Gopinath Kartha proposed that collagen is three chains twisted together like a rope. Later work by others refined the model, and the three-chain rope is accepted."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "He unfolded an enzyme and watched the chains fold back correctly on their own once conditions were restored. He concluded that the order of amino acids alone holds all the information for the shape."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Left alone in water at body temperature, starch would take years to break into sugars. With the enzyme amylase from saliva, the breaking starts within seconds. Each enzyme has a pocket shaped to hold one kind of molecule. The enzyme grips that molecule, bends the bonds a little, and the reaction happens. Then the enzyme lets go and takes the next one. Some enzyme molecules handle thousands of molecules every second. Because the fit is so exact, the enzyme that cuts starch does nothing to protein, and the enzyme that cuts protein does nothing to fat. A cell controls its chemistry by deciding which enzymes to make."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "Kamala Sohonie studied enzymes in plants at Cambridge in the 1930s. She is widely described as the first Indian woman to earn a PhD in a science subject. She later studied the food value of Indian foods."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "A chain of only 5 amino acids can be ordered in 20 × 20 × 20 × 20 × 20 ways. That is 32 lakh different chains."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "The DNA in one human cell holds about 600 crore pairs of letters. Stretched out, the chains would be about 2 metres long."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "The four families are a way of sorting, and cells do not keep them apart. The outside of every cell in your body is covered in short sugar chains. Each chain is fixed to a protein or a lipid in the membrane. Other cells read these chains by touch, the way fingers read Braille. Your blood group is one such label. People with group A have one kind of sugar at the tip of a chain on their red blood cells. People with group B have a slightly different sugar there. People with group AB have both, and people with group O have neither of these two. A hospital checks these sugars before giving blood, because the body's defences react to an unfamiliar one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "Many viruses and bacteria find the cell they infect by gripping a particular sugar chain on the surface of the cell."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Venkatraman Ramakrishnan was born in Chidambaram in Tamil Nadu. In 2009 he shared the Nobel Prize in Chemistry with Ada Yonath of Israel and Thomas Steitz of the United States, for showing the structure of the ribosome."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.1",
+   "value": "Japanese and American spacecraft brought samples from the asteroids Ryugu and Bennu to Earth. Reports say the samples hold amino acids and the letters used in DNA and RNA."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.2.explanation",
+   "value": "His team showed that one set of simple chemicals, under ultraviolet light, can give the beginnings of RNA, amino acids and lipids together. On this view there was no single 'first'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.definition",
+   "value": "All known living beings store instructions in nucleic acids. They build proteins from the same twenty amino acids, using nearly the same genetic code. Their cells are wrapped in lipid membranes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "A dry enzyme in a bottle on a laboratory shelf does nothing. Add water and starch, and the enzyme cuts starch exactly as in a mouth. DNA in a tube sits unchanged for years. Put that DNA into a cell and a protein gets made. No single one of these molecules eats, grows or has young. Yet a cell is nothing but these molecules, with water and salts, working together. So where does life begin? Scientists use working definitions, such as the one NASA uses: life is a chemical system that keeps itself going and can evolve. Every definition offered so far lets in something odd or leaves out something that seems alive. Living and non-living is a line that people draw. The molecules on both sides of that line sense, fit and respond. What would you count?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.perspectives.1.explanation",
+   "value": "Charvaka thinkers taught that awareness arises when the elements combine in a body. Their picture was fermenting ingredients: together they gain the power to intoxicate, though none has it alone. On this view life and mind are new properties of a mixture, and end when the mixture ends."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.explanation",
+   "value": "The text teaches that all beings on earth are born from food, live by food and pass into food at the end. It names the body 'the self made of food'. The sages reached this by thinking and not by tracing atoms."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 1944 Oswald Avery, Colin MacLeod and Maclyn McCarty in New York worked with two kinds of bacterium. Pure DNA from one kind could pass an inherited feature to the other kind. Destroying the protein made no difference, and destroying the DNA stopped the change."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "People believed that living bodies needed a special life force to make their substances. Later they believed that nucleic acids were too plain to carry inheritance."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The chemistry says something close in its own words. The units of one body become the units of another, and each of us is both eater and, in time, eaten. The Upanishad goes further and speaks of a Self beyond the body of food, which chemistry does not address."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "Look at a hand in the same way. The lesson supplies the list: the pulse plant, the cow, the soil bacteria who gave the plant nitrogen, the sunlight. The chemistry shows the connection is material, atom by atom."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "He asks us to look at a sheet of paper and see the cloud, the rain, the tree and the logger in the paper. Without each of them the paper could not be. He says the paper 'inter-is' with them."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "Most biologists say a person is this pattern of molecules and nothing beneath it. When the pattern stops, the person ends, and no ground of consciousness is needed to explain it. The Buddha's teaching of anatta, no fixed self, agrees that nothing unchanging is found in the flow. It does not put a single ground in its place either."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Fat foods such as groundnut, coconut and ghee should leave a see-through spot that stays. The oil fills the tiny gaps between the fibres of the paper and lets more light through. Water should dry away. Rice, dal, banana and curd may leave a damp mark that fades, and curd may leave a faint spot. If spots are faint, use thinner paper such as a newspaper margin, press harder, and look again the next day. The test shows that fat is present, and says nothing about how much."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.do",
+   "value": "Draw a protein chain folded into a ball for the milk, and a tangled knot for the lumps. Write what I think, what I saw and why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "Pour cup A through the clean cloth into a clean bowl, or through a strainer. Look at what stays on the cloth and what drips through. Press the lumps gently with a spoon."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Thread 12 beads in red, yellow, green and blue to make a DNA strip. Use this order: red red red, green green blue, red yellow green, blue yellow red. Draw the code key on paper. Red red red is a blue bead, and green green blue is a red bead. Red yellow green is a green bead, and blue yellow red is a yellow bead. Read the strip three beads at a time. Pick one bead for each group and thread a new chain of four, in order."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "Cells build a chain by taking out one water molecule at each join. Digestion adds one back at each link. The water drop is a reminder and not a measure. Beads are small parts, so keep them away from children under 5."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.materials.0.item",
+   "value": "three food packets or bottles with labels, such as a milk packet, a dal or atta packet, a biscuit packet or an oil bottle"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Plan a bag on paper. Write each food and its grams. Add the grams and check the total is 300 or less. For each food, write the grams of fat, carbohydrate and protein. Read a label like this. If it says 20 grams of fat for each 100 grams, then 50 grams of that food holds 10 grams of fat. Add up the fat, carbohydrate and protein for the whole bag."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.a",
+   "value": "Answers vary. A strong answer says each of these ways can supply the nine amino acids a body cannot make. No one way is the only right way. Families choose on grounds of habit, belief, cost and what is grown nearby."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.why",
+   "value": "A strong answer says that the matter changes while the pattern stays. It does not say that the body is a fixed lump that food only fuels."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.why",
+   "value": "Each job suits the family's chemistry. Lipids do not mix with water, and proteins fold into working shapes. Nucleic acids carry a code, and carbohydrates give fuel."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.a",
+   "value": "Answers vary. Good tests might look for a membrane that keeps an inside apart. Others might look for a chain that stores a code, or for a chemical system that keeps itself going. Each would show a feature of life and not prove the sample is alive, since science has no agreed definition of life."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.a.2",
+   "value": "A cell reads the instructions in DNA and RNA"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.a.3",
+   "value": "The cell joins amino acids in a new order into a protein"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.why",
+   "value": "Digestion cuts the protein apart, the units travel in the blood, and the cell builds a new protein by following the instructions in DNA."
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.why",
+   "value": "When a cell joins two units, one water molecule is taken out. Digestion puts one back at each link to cut the chain. Heat alone does not cut the links in a body, and no new unit is added."
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.p",
+   "value": "A banyan, a bacterium and a child all store instructions in DNA. What does this suggest?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.why",
+   "value": "A lasting see-through spot is made by something that does not dry away, and fat or oil does that. Protein and water do not usually leave such a spot."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.7.q",
+   "value": "Some discoveries in this lesson, such as the shape of DNA, came partly from people whose names were left out for years. Who decides whose name goes on a discovery?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "Enzymes fit their molecules so exactly that each picks out one kind from a crowd. Is it fair to say an enzyme recognises something?"
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "At your next meal, take one mouthful and chew slowly, twenty times. Notice the taste change as you chew. Before you swallow, name where this food came from: which plant or animal, and what fed them. Swallow, and sit still for three breaths. Think: in a day or two, some of this may be part of my hand. Then look at your hand for a moment before you go on eating."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.5",
+   "value": "Cellulose links differ from starch links by every second glucose being flipped. Humans lack the enzyme to cut cellulose. Gut microbes in cows and termites cut cellulose."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.22",
+   "value": "Human DNA: about 300 crore letter pairs in one copy, about 600 crore in a cell with two copies, and about 2 metres per cell."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "Bowl A should have set into soft curd with some thin liquid on top. Bowl B should still be liquid, although in hot weather it may also begin to turn sour from bacteria that came from the air. That would be a finding too. If A has not set after 24 hours, the starter was too old or the room too cold. Try again with fresh starter, in a warmer place. If you miss day 2, cover bowl A and put it in the fridge as soon as you can. Do the straining the next day."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Paper Window Test, a crushed groundnut and a drop of ghee left the same kind of clear spot. A plant made one fat and an animal made the other, yet the paper treated them alike. The same families of molecules fill seeds, milk and you. Your gut takes food chains apart into small units, and your cells join those units in your own order. So the units of your body have belonged to other living beings and will again. What is yours is the order, and that order is written in a code all life shares."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples",
+   "value": [
+    "In a bacterium such as E. coli, about 70 parts in 100 are water. More than half of what is left is protein.",
+    "A grain of rice is mostly carbohydrate, with some protein, a little lipid, and DNA in every cell."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples",
+   "value": [
+    "One starch molecule can hold thousands of glucose units.",
+    "When a grain of dry rice is cooked, water enters and the starch swells. The cutting of the chains into single sugars happens later, in your mouth and gut."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples",
+   "value": [
+    "Khorana was born in a village in Punjab, in what was then British India. He made RNA chains with known repeating letters and saw which amino acids they produced. He shared the Nobel Prize in 1968.",
+    "The DNA in one human cell holds about 300 crore pairs of letters. Stretched out, the chains would be about 2 metres long."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.p",
+   "value": "A mango tree and a mouse both store their instructions in DNA."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.a",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.why",
+   "value": "True. Both use DNA, build proteins from the same twenty amino acids and carry energy in ATP."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "A protein made only of left-handed amino acids can fold into one working shape."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.a",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.why",
+   "value": "True. Cells build their proteins almost only from left-handed amino acids, and these chains fold into working shapes. A chain of mixed forms could not fold properly."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.p",
+   "value": "A longer protein must use more than twenty kinds of amino acid."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.a",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.why",
+   "value": "False. Every protein, short or long, is built from the same twenty kinds. A longer chain uses the kinds in a longer order."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.p",
+   "value": "The enzyme amylase in your spit cuts starch. Which of these would amylase leave alone?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.opts",
+   "value": [
+    "Starch in a grain of rice",
+    "Starch in a roti",
+    "A protein chain in dal"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.why",
+   "value": "Each enzyme has a pocket shaped for one kind of molecule. Amylase fits the link in starch, and it does nothing to a protein. If you chose the first or second, remember that both are starch."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "The vitamins A, D, E and K dissolve in fat and not in water. What does this suggest about a meal with no fat at all?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.opts",
+   "value": [
+    "Those vitamins would turn into sugar",
+    "The body may take in less of those vitamins from that meal",
+    "Water would carry those vitamins best"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.why",
+   "value": "Vitamins that dissolve in fat are taken in best when a meal has a little fat in it. This is a fact about how molecules dissolve, and no food is good or bad because of it."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.text",
+   "value": "Every copy of one protein has its amino acids in exactly the same sequence."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In the early 1950s in Cambridge, Frederick Sanger read the sequence of the 51 amino acids in insulin, piece by piece. Until then, many chemists thought proteins might be loose mixtures with no fixed sequence. Every protein read since has had its own fixed sequence."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "Plant oils and animal fats are built from the same kinds of parts: fatty acids joined to glycerol."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In the early 1800s Michel Eugène Chevreul in France split animal fats and plant oils with alkali. He found the same two kinds of parts in each, glycerol and fatty acids. The fats differ in which fatty acids they hold and not in how they are built."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "An adult human body is roughly 60 percent water. E. coli is about 70 percent water and more than half the dry weight is protein.",
+    "Fat gives about 37 kJ per gram and carbohydrate about 17 kJ per gram.",
+    "Liver and muscle glycogen is about a day's supply.",
+    "Chewed rice or roti usually tastes slightly sweet after about a minute.",
+    "Iodine solution turns blue-black with starch.",
+    "Cellulose links differ from starch links by every second glucose being flipped. Humans lack the enzyme to cut cellulose. Cow and termite gut microbes cut it.",
+    "Chitin is in insect outer skins and fungal cell walls.",
+    "Amur falcons stop in Nagaland and nearby states in autumn and fatten before a long sea crossing towards Africa.",
+    "A cell membrane is a few millionths of a millimetre thick.",
+    "The COVID-19 virus has a lipid coat that soap disrupts.",
+    "The liver makes most of the body's cholesterol. Vitamin D is made from a cholesterol relative in sunlit skin.",
+    "Insulin has 51 amino acids. The longest human muscle protein, titin, has more than 30,000.",
+    "'Protein' was first used in 1838.",
+    "Sickle cell disease: one amino acid changed out of 146 in the beta chain of haemoglobin.",
+    "Ramachandran plot, 1963, Madras, with C. Ramakrishnan and V. Sasisekharan. Collagen triple helix, 1954, Ramachandran and Gopinath Kartha.",
+    "Anfinsen's refolding experiments around 1960. Nobel Prize in Chemistry 2024 for protein structure prediction and design.",
+    "Kamala Sohonie: Cambridge PhD in the 1930s on plant enzymes, widely described as the first Indian woman with a science PhD, later nutrition work.",
+    "Nine essential amino acids for humans. Pulses are lower in methionine and cereals lower in lysine. Soya has all nine in good balance.",
+    "Schoenheimer's isotope tracer experiments in the 1930s and his 1942 book.",
+    "Gut lining cells last a few days and red blood cells about four months.",
+    "Taittiriya Upanishad on beings born from food and 'I am food, I am the eater of food'. Chandogya Upanishad on food dividing into three parts. Charaka Samhita on the body as the product of food.",
+    "Genetic code: 64 three-letter groups. Khorana born in Punjab in British India, Nobel Prize 1968 with Nirenberg and Holley.",
+    "Human DNA: about 300 crore letter pairs and about 2 metres per cell.",
+    "ATP found in 1929 by Lohmann, and by Fiske and Subbarow. Subbarow born in Bhimavaram.",
+    "Bacterial ribosomes add about 15 to 20 amino acids per second. The joining site is RNA. Ribosome structures about 2000. Nobel 2009 to Ramakrishnan (born Chidambaram), Yonath and Steitz. Yonath began crystals about 1980.",
+    "ABO blood groups differ by the sugar at the tip of a chain. O lacks that last sugar.",
+    "Most insulin for diabetes is made by microbes carrying the human gene.",
+    "Life on Earth is more than 350 crore years old.",
+    "Pasteur found mirror-image molecules in 1848. Some meteorite amino acids show a small left-handed excess.",
+    "Miller and Urey, 1952. Cech and Altman, RNA enzymes, early 1980s. Gilbert named the RNA world in 1986. Wächtershäuser, Russell, Lane and Sutherland's positions.",
+    "Samples from Ryugu and Bennu hold amino acids and nucleobases.",
+    "Sanger and insulin's sequence, early 1950s. Payen and Persoz, 1833. Buchner, 1897. Avery, MacLeod and McCarty, 1944.",
+    "Prusiner, prions, 1982, Nobel 1997. Giant viruses found since 2003. Forterre's 'virus factory' view. National Research Council report of 2007 on other chemistries.",
+    "Wöhler made urea in 1828. Prout's three food classes, 1827. Miescher's nuclein from pus on bandages, 1869. Hodgkin's X-ray structures.",
+    "Charvaka analogy of awareness arising like the power to intoxicate from fermenting ingredients, as reported by other schools.",
+    "Thich Nhat Hanh's sheet of paper and the cloud.",
+    "Mulberry silkworms feed about four weeks. A cocoon is one thread many hundreds of metres long. Eri silkworms eat castor leaves and their cocoons are spun after the moth leaves. Ramanagara is a silk cocoon district.",
+    "Raw papaya and pineapple hold protein-cutting enzymes.",
+    "Chevreul, early 1800s: animal fats and plant oils both split into glycerol and fatty acids."
+   ]
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 25,
+   "item": {
+    "term": "Mineral",
+    "meaning": "A simple substance, such as salt, calcium or iron, that a body needs and that is not built from chains of carbon.",
+    "example": "The calcium in your bones is a mineral.",
+    "art": "A bone with a small label saying calcium."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 8,
+   "item": {
+    "term": "Energy",
+    "meaning": "A number scientists work out for anything that can make a change happen, such as a moving ball, a hot pan or a lump of sugar. Science can count energy and has no final answer to what energy is.",
+    "example": "A rolling ball has energy. It can push a second ball and make that ball roll too.",
+    "art": "A rolling ball about to push a second ball."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,36 @@
+{
+ "unit": "sci.energy.energy-in-living-things.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "A resting child's heart beats about 60 to 100 times each minute, even when the child is sitting still."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Inside nearly every one of your cells are tiny bean-shaped parts called mitochondria. Most of the oxygen you breathe in is used there, and most of your ATP is loaded there. Plant cells have mitochondria too. Mitochondria carry their own small set of DNA, the molecules that hold a living being's building instructions. They also divide by themselves, as bacteria do. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria. They came to live inside larger cells, well over a thousand million years ago. She later said that about fifteen journals turned her paper down. Later studies of DNA showed she was right."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "A bird or a mammal keeps the body hot from the inside, and that costs a great deal of food. A snake or a frog takes heat from the Sun and the ground, and needs several times less food for the same body size. Size matters too. A small body loses heat fast, so each gram must respire faster. A shrew the size of your thumb must eat at least their own weight in insects every day. An Asian elephant eats up to about 150 kilograms of plants a day, yet that is only a small part of the elephant's weight."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.2",
+   "value": "The heart of the smallest shrews beats about 800 times a minute at rest and can pass a thousand. An elephant's heart beats about thirty times."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified, Jain Acharanga Sutra wording on ahimsa (text paraphrases it generally).",
+    "Checked 2026-12-03: unverified, Tirukkural chapter on not killing and its verse on sharing food (text names the chapter only).",
+    "Checked 2026-12-03: unverified, Thich Nhat Hanh, The Heart of Understanding (1988): the book and year are confirmed, the exact teaching paraphrased here is not.",
+    "Checked 2026-12-03: unverified, Monica Gagliano's exact position on plant decision-making (text says only that she answers deciding does not need a brain).",
+    "Checked 2026-12-03: unverified, that van Helmont began the willow test about 1640 (he died 1644, published 1648; text says 'about')."
+   ]
+  }
+ ]
+}

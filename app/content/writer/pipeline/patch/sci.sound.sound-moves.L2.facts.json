@@ -1,0 +1,56 @@
+{
+ "unit": "sci.sound.sound-moves.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "By the usual account, about 1660, in England, Robert Boyle and Robert Hooke pumped the air out of a glass jar with a ticking watch inside. The ticking faded away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Put your ear on a wooden table and scratch the far end with a fingernail. The scratch is loud. In a solid, the tiny bits are packed close and held together. A push passes along quickly and loses little on the way. In steel, sound travels more than fifteen times as fast as in air. A string telephone works in this way. The voice shakes the cup, the cup shakes the tight string, and the string shakes the far cup. If the string hangs loose, the shake dies out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.explanation",
+   "value": "An elephant's low rumble also travels through the ground. Caitlin O'Connell-Rodwell, a scientist in the USA, found that elephants respond to these shakes in the ground. She thinks they sense them through their feet and trunks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.who",
+   "value": "The builders of Gol Gumbaz, whose work stopped in 1656 CE"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, people believed that bats find their way in the dark with very sharp eyes. It was believable, because every animal people knew steered by sight. In the 1790s in Italy, Lazzaro Spallanzani found that bats who could not see still flew between hanging threads without touching them. A doctor in Switzerland, Jurine, then found that bats with plugged ears bumped into things. Spallanzani repeated the test and agreed. But the bats seemed silent, so most scientists refused to believe that ears could guide flight. The famous French scientist Georges Cuvier said that bats must feel their way by touch, and his view won for more than a hundred years. In 1938, at Harvard in the USA, a student named Donald Griffin took bats to the physicist George Pierce. Pierce had built a machine that could detect sounds too high for human ears. The 'silent' bats were calling loudly. With Robert Galambos, Griffin showed that bats listen to the echoes of their own calls. In 1944 he named this echolocation."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, people believed that bats find their way in the dark with very sharp eyes. It was believable, because every animal people knew steered by sight. In the 1790s in Italy, Lazzaro Spallanzani found that bats who could not see still flew between hanging threads without touching them. A doctor in Switzerland, Louis Jurine, then found that bats with plugged ears bumped into things. Spallanzani repeated the test and agreed. But the bats seemed silent, so most scientists refused to believe that ears could guide flight. Many scientists then said that bats must feel their way by touch, and this view lasted for more than a hundred years. In 1938, at Harvard in the USA, a student named Donald Griffin took bats to the physicist George Pierce. Pierce had built a machine that could detect sounds too high for human ears. The 'silent' bats were calling loudly. With Robert Galambos, Griffin showed that bats listen to the echoes of their own calls. In 1944 he named this echolocation."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.who",
+   "value": "Lazzaro Spallanzani, Jurine, George Pierce, Donald Griffin, Robert Galambos"
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.who",
+   "value": "Researchers of Project CETI, including Shane Gero, in recent years"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 3 Dec 2026: unverified, the Boyle and Hooke ticking-watch test in the air pump (about 1660) was not found in a source. The text now says 'by the usual account'.",
+    "Checked 3 Dec 2026: unverified, the Mimamsa and Nyaya dispute about whether sound is eternal, and the Tarka Sangraha line on akasha, were not found in a source.",
+    "Checked 3 Dec 2026: unverified, the wording of Rumi's Masnavi opening was not retrieved. The text is a plain paraphrase."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

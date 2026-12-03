@@ -1,0 +1,314 @@
+{
+ "unit": "sci.weather.climate-science.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "In both cases a change came back round and acted on itself. Scientists call that a feedback loop. Some loops calm a change down, and some make it grow. The Earth's climate is full of both kinds, and they are the main reason climate is hard to study. In this lesson you find out how scientists measure the loops, and how they read the climate of long ago from ice, trees and caves. You find out how they build models to ask about the future. You also see what the models cannot say, where experts disagree, and why people argue about what to do."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "One hot day tells you about the weather. Thirty years of days tell you about the climate. So the most valuable measurements are the long, patient ones. Thermometers around the world have been read daily since about 1850. In 1958 Charles David Keeling began to measure the gas carbon dioxide in clean air on a mountain in Hawaii. He found roughly 315 parts of the gas in each million parts of air. The same measurement today gives more than 420. In the oceans, about 4,000 robot floats sink and rise every ten days and report the temperature of the deep water. Satellites measure the ice, the height of the sea and the heat leaving the planet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Thermometer records go back less than 200 years. To see further, scientists use proxies. In Antarctica and Greenland the snow never melts. Each year's snow buries the last, and under the weight it turns to ice. Tiny bubbles of air are trapped as it does so. Scientists drill out rods of ice several kilometres long. The deepest ice from Antarctica is roughly 800,000 years old. They crush a piece in a sealed chamber and measure the old air directly. The water of the ice also carries a signal. Its atoms come in lighter and heavier kinds, and the mix depends on how cold the air was when the snow fell."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "In the 1950s and 1960s the Danish scientist Willi Dansgaard showed that ice can be read as a thermometer. The mix of lighter and heavier atoms in it tells how cold the air was."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The ice cores show a rhythm. About every 100,000 years the Earth has cooled into an ice age and then come back out. At the peak of the last one, about 20,000 years ago, ice 3 kilometres thick covered Canada and northern Europe. The whole Earth was about 5 degrees Celsius colder than in recent centuries. So much water was locked in ice that the sea stood about 120 metres lower. The air then held roughly 190 parts of carbon dioxide in a million, against 280 in warm times. The trigger is known. The Earth's tilt and the shape of its path round the Sun change slowly. But these changes shift the sunlight only a little. Something must make that small push grow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "At the end of each summer, the sea ice left on the Arctic Ocean now covers much less area than in 1979, when satellites began to measure it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Water vapour is water as an invisible gas. For each degree Celsius that the air heats up, it can hold roughly 7 parts in every 100 more water vapour. Water vapour traps heat that is leaving the Earth, as carbon dioxide does. So the loop goes like this. Extra carbon dioxide heats the air a little. The hotter air takes up more water vapour from the seas. The extra vapour traps more heat. This loop roughly doubles the heating that the carbon dioxide would cause alone. Water vapour cannot start a change by itself, though. Any extra vapour falls out as rain within about ten days, unless the air has first become hotter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "A steel tumbler of very hot milk cools quickly at first, and then ever more slowly as it nears the temperature of the room."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Scientists want one number that sums up all the loops. They ask how much the Earth would heat if the carbon dioxide in the air doubled, starting at 280 parts in a million and reaching 560. With no feedback loops at all, the answer is a little more than 1 degree Celsius. The amplifying loops raise it. In 1979 a group of American scientists led by Jule Charney gave a range of 1.5 to 4.5 degrees. Forty years of work have narrowed it. The world's climate scientists, reporting together in 2021, gave a likely range of 2.5 to 4 degrees, with 3 as the best estimate. The range is still wide, mostly because of clouds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In a paper model of ice and sea, change the strength of one loop from a half to one. A push of one step then grows to seven steps in place of one and a half. Small changes in a loop's strength give large changes in the result."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "A climate model is a computer program. It cuts the air, sea and land into boxes. Then it uses the laws of physics to work out, step by step through time, how heat, air and water move between the boxes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Nobody should trust a model only because it is complicated. Models are tested in three ways. First, a model is started in 1850 and run forward to today. Its result is compared with the thermometer record. Second, it is asked to copy very different climates, such as the last ice age, and compared with the proxies. Third, and best, it is tested on a surprise. In June 1991 the volcano Pinatubo in the Philippines threw millions of tonnes of gas high into the air. The gas formed a haze that dimmed the Sun. Within months James Hansen's team used their model to predict that the Earth would cool by about half a degree. It did."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "In about 1961 the American scientist Edward Lorenz ran a small weather model twice. The second time he typed a starting number with three decimal places in place of six. After a while in the model, the two runs showed completely different weather. That is why no forecast of a single day can reach much past two weeks. So how can anyone speak about 2050? The answer is that the two questions are different. Toss a coin, and nobody can say how it will land. Toss it a thousand times, and you can say that close to five hundred will be heads. Climate is the thousand tosses. A model cannot say if it will rain in Madurai on a given day in 2050. It can describe a typical year in the 2050s."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.2.explanation",
+   "value": "She argues that the models are less certain than official reports suggest. She also argues that natural swings of the oceans matter more than the models show. Many climate scientists think she gives too much weight to the unknowns, but they agree that the unknowns should be stated."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "Five parts are most often named. They are the ice sheets of Greenland and West Antarctica, the Amazon forest, the coral reefs and a great current in the Atlantic Ocean."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "A model can say that a certain amount of gas gives a certain amount of heating. It cannot say who should cut their gas first, or how much to spend now for the sake of people not yet born. Those are questions of fairness. A person in India puts about 2 tonnes of carbon dioxide into the air each year, on average. The world average is nearly 5, and in the United States it is about 14. A family that cooks on firewood and travels by bus has added very little. So countries argue about how to share the task. They also argue about how much effort to put into cutting the gases. Some effort can go into adapting instead. Adapting means preparing for the heat, floods and droughts that will come anyway."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.explanation",
+   "value": "They argued that gas from a poor farmer's paddy field or cooking fire is not the same as gas from a rich person's second car. They called the first survival emissions and the second luxury emissions, and asked that every person have an equal share of the air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.0.explanation",
+   "value": "The panel finds that some removal will be needed. It would balance the gases that are hardest to stop, such as those from making cement and growing rice. It treats removal as an addition to cutting emissions."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.definition",
+   "value": "Solar geoengineering means reflecting a small part of the Sun's light back to space, to cool the Earth. One way is to spread a fine haze high in the air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "The eruption of Pinatubo in 1991 showed that a haze high in the air can cool the Earth. The cooling was about half a degree, for a year or two. So some scientists have proposed making such a haze on purpose, with aircraft. It would be fast and fairly cheap. The risks are large. The haze treats the heat and leaves the gas, so the seas would go on turning more acid. It must be renewed every year. If it stopped suddenly, decades of heating would arrive within a few years. Models suggest it could weaken the monsoon rains of Asia and Africa. And no rule yet says who would decide how cool to make a planet that everyone shares."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In the 1970s and 1980s scientists found that certain gases from fridges and spray cans were destroying the ozone layer. This layer shields living beings from harmful rays of the Sun. In 1987 countries agreed in Montreal to stop making those gases. Measurements show the ozone layer slowly healing."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Ice cores show that the last ice age ended about 11,700 years ago. Since then the Earth's temperature has changed little, compared with the large swings before. All of written history falls within this steady time."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.3.q",
+   "value": "One country could cool the whole Earth by spreading a haze, but its neighbour's rains might fail as a result. Who should have the right to decide?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.4.hint",
+   "value": "Think of how sure you are that it will rain before you carry an umbrella. Does the answer change when being wrong costs more?"
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A feedback loop is a plain piece of physics that you can run on paper with counters. It also shows something that is easy to miss. When two things each change the other, the line we draw between cause and effect is a line we added for telling the story. So is the line between the actor and the one acted upon. The same holds between people and the climate: we change the climate and the climate changes us. Some Indian traditions go further and say that consciousness is the ground from which the ice, the air and the one who measures them all arise. In that view the loops are one ground acting on itself. Many scientists do not accept this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We describe the world as chains with a start and an end: this caused that. We do it because one-way stories are easy to tell, and they let us point at one thing to blame or to praise. Once a feedback loop is running, it has no first link, so the question 'which one caused it?' has no single answer."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Bhagavad Gita, the teaching on the turning wheel"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.26",
+   "value": "The Buddha's teaching of dependent arising. Bhagavad Gita, the teaching on the wheel. Tattvartha Sutra saying on mutual support, by Umasvati."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "This is a teaching about duty, and its picture of rain is not a scientific one. The lesson does show a real wheel of the same kind. Living beings take from the air and give back to it, and so help to set the climate they live in."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "The lesson found that plants and the drifting life of the sea take in about half of the carbon dioxide people add each year. That is support of a kind that can be measured in tonnes."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "A cloud is far smaller than a model's box. Satellites have watched clouds closely for only a few decades. Most evidence points to a modest amplifying effect, but its size is uncertain. This is the main reason the range for climate sensitivity is wide."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "The thermometer record, the ice ages and the models each give a somewhat different answer. Each method has a known weakness. The likely range has narrowed to 2.5 to 4 degrees. Serious scientists still argue for values outside it."
+  },
+  {
+   "op": "set",
+   "path": "terms.5.example",
+   "value": "In 1958 the air held roughly 315 parts per million of carbon dioxide, and today it holds more than 420."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "India's weather office and a research institute in Pune use computer models for the monsoon forecast. Look at the forecast on the news. Notice that it gives chances, not a promise."
+  },
+  {
+   "op": "set",
+   "path": "terms.29.art",
+   "value": "A cut-away of frozen ground with plant remains inside."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "Cosmic rays can help tiny particles form in the air, and cloud drops need particles to grow on. When the Sun is active, fewer cosmic rays reach the Earth, so there could be fewer clouds. That would mean more heating."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.answer",
+   "value": "The snow absorbs 100 units and the sea absorbs 450 units. The sea absorbs 4.5 times as much."
+  },
+  {
+   "op": "set",
+   "path": "maths.3.problem",
+   "value": "In one round of 10 coin tosses you get 3 heads. With 100 tosses you get 52 heads. Write each as a fraction and a decimal. Which is closer to one half?"
+  },
+  {
+   "op": "set",
+   "path": "maths.3.answer",
+   "value": "3 in 10 is 3/10 or 0.3. 52 out of 100 is 52/100 or 0.52. The 100 tosses are closer to a half."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a",
+   "value": "A circle of four boxes joined by arrows, such as warmer air, ice melts, dark water shows and extra sunlight is taken in. The last arrow goes back to the first, and the loop is marked as pushing the heating up."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.record",
+   "value": "Make a table with ten rows. In each row, write how many heads you got in ten tosses. At the end, add the rows to get the total number of heads in a hundred tosses."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Ask your child to guess how many heads they will get in 10 tosses, and in a hundred tosses. Write both guesses."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.say",
+   "value": "Can you say for sure what one toss will do? What about the number of heads in a hundred tosses?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.kid",
+   "value": "Guess the heads in 10 tosses. Guess the heads in a hundred tosses."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.ask.0.q",
+   "value": "Can you say what one toss will do? Can you say about how many heads in a hundred tosses?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.ask.0.good.0",
+   "value": "Not one toss. In a hundred tosses it should be around 50."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.record",
+   "value": "Fill in the table every 2 minutes, 10 readings in all. Work out the drop for each reading. Then write one sentence each for what you think, what you saw and why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.parent",
+   "value": "The hotter tumbler usually drops more degrees in each 2 minutes, and the drops usually shrink as the water nears the room's temperature. The Earth loses heat to space only as infrared light. It too sends out more heat the hotter it is."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.parent",
+   "value": "Do not correct the guesses. A whole step means the marker is at 1 or more. At 1.5 there is still only one whole step. Before every run, put all six ice counters back on the first six squares and the marker back on 0."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Now run the loop the other way. Put the six ice counters back on the first six squares. Start the marker at 0 and push it down 1 step. For each whole step below 0, add one ice counter to an empty square. Each added counter moves the marker down by the feedback number. Try feedback a half and then 1."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.parent",
+   "value": "Use the same spoon for every year. Tap the glass gently so each layer is flat. If the layers slope, the reader may find them hard to read. That is part of the lesson about records. Playing alone? Write the list, fold it away and wait until the next day, or ask a friend, a neighbour or a grown-up to be the writer."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.parent",
+   "value": "Read the role to the player. They may add their own words. Nobody in this play is the villain. Each has a fair worry. With fewer than 4 players, one person takes two roles, or the grown-up reads the missing roles aloud."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8",
+   "value": {
+    "t": "write",
+    "p": "A cave stone records a very weak monsoon about 4,200 years ago. Name one thing the stone cannot tell us about that time.",
+    "a": "A good answer names something lost. Examples are whether the dry spell came as many weak seasons or a few very bad ones, what the weather was on one day, or what people did. Every record keeps some things and loses others.",
+    "why": "A stalagmite keeps the chemistry of the rain, layer by layer, and loses the rest. That is why scientists check one record against others.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6",
+   "value": {
+    "t": "write",
+    "p": "Someone says the heating comes from a brighter Sun. Name one measurement that argues against this.",
+    "a": "A good answer names a measurement. Satellites have measured the Sun's brightness since about 1978 and found no rise. Or the lower air has heated while the high air has cooled, which a brighter Sun would not do.",
+    "why": "Each cause leaves its own pattern, like a fingerprint. The patterns found match greenhouse gases and not a brighter Sun.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8",
+   "value": {
+    "t": "write",
+    "p": "Scientists disagree about where tipping points lie. Give one reason it is hard to say, and one reason it still matters.",
+    "a": "A good answer gives a reason such as: the changes are slow, nobody has watched one happen, and the models differ. It also says why it still matters, such as that every bit of heating avoided lowers the chance of crossing a line.",
+    "why": "A tipping point can be seen clearly only after it has been passed. Even so, the risk is smaller the less the Earth heats.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "Why did the microphone and the loudspeaker fall out?",
+    "a": "Each one kept repeating what the other said, only louder."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why is a fridge so good at feedback?",
+    "a": "Whenever it gets too warm inside, it does something about it."
+   }
+  }
+ ]
+}

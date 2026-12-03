@@ -1,0 +1,303 @@
+{
+ "unit": "sci.magnets.electromagnets.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A plain iron nail picks up no pins, but wrapped in wire and joined to a cell it should pick up pins until you let go. Where did the magnet come from, and where did it go? In this lesson you make an electromagnet, find what makes it stronger, and compare it with a stroked needle. Then you follow the idea from bells and fans to the Earth and your heartbeat. You find why scientists treat electricity and magnetism as one force."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "If anyone is hurt, or anything burns or smells hot, call 112 first. Use only 1.5-volt cells, such as AA or D cells. Never use a wall socket, an inverter, a vehicle battery, a phone or power-bank battery, a button cell or any lithium cell. The wire and the cell can get hot, so keep each touch to about 5 seconds and rest for 30 seconds. If anything feels hot, let go. If a cell swells, leaks or smells, stop and give it to a grown-up. Keep pins, needles and cells away from children under five."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "If anyone is hurt, or anything burns or smells hot, call 112 first. Use only a 1.5-volt AA or D cell. Touch the wire to the cell for about 5 seconds, then rest for 30 seconds. Let go if anything feels hot. Keep pins and cells away from children under five."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "If anyone is hurt, or anything burns or smells hot, call 112 first. Use one fresh 1.5-volt cell and keep each touch to 2 seconds, because this short wire path heats fast. Let go if the wire feels warm."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.safety",
+   "value": "If anyone is hurt, or anything burns or smells hot, call 112 first. The cell and the touches are the same small 1.5-volt ones as in the Nail Magnet Test, so keep each touch to about 5 seconds and rest for 30 seconds. A grown-up handles the needles, whose points are sharp."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "If anyone is hurt, or anything burns or smells hot, call 112 first. Only small 1.5-volt cells go in this crane, and each switch-on lasts about 5 seconds at most. Never connect the crane to a wall socket or an inverter. Let go of the wire if anything feels hot."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.safety",
+   "value": "Do not breathe in iron filings or rub your eyes, and wash your hands afterwards. Steel wool splinters can prick, so a grown-up cuts it. Keep the magnet away from phones, watches and bank cards."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.1.item",
+   "value": "a bar magnet or another strong magnet (a fridge magnet is usually too weak)"
+  },
+  {
+   "op": "append_text",
+   "path": "activities.0.flow.1.parent",
+   "text": " A fridge magnet or a weak toy magnet often cannot magnetise a needle. Use a bar magnet, a ring magnet from an old loudspeaker or a strong magnet from a toy shop. With a weak magnet, stroke 100 times and test with the compass, which shows even a weak pull. If nothing works, skip this activity and use the nail magnet instead."
+  },
+  {
+   "op": "append_text",
+   "path": "projects.0.flow.0.parent",
+   "text": " A fridge magnet is usually too weak for the needle. Use a bar magnet or a strong ring magnet."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "A grown-up helps. Stroke one needle about 40 times from eye to point with one end of the magnet. Lift the magnet away in a wide arc each time. Leave the other needle plain. Test both needles on the pins and with the compass. Then wind 40 turns round the nail. Touch the wire to the cell for 5 seconds and test on the pins with the current on. Lift the wire off the cell and test again. Write all the counts."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.kid",
+   "value": "Put the compass flat on the table. Guess what the needle will do when a current flows in a wire."
+  },
+  {
+   "op": "set",
+   "path": "buy.1.item",
+   "value": "About 4 metres of thin insulated single-strand wire (about ₹20 to ₹50 at an electrical shop)"
+  },
+  {
+   "op": "insert",
+   "list": "games.0.rules",
+   "after": -1,
+   "item": "The game is for 2 to 4 players. With 4 players, set 2 cards aside unseen before you start, so that every player has the same number of turns. With 2 or 3 players all 30 cards are played."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "A coil is a wire wound into many loops, called turns. A long, even coil is called a solenoid. A solenoid with a current has a magnetic field like that of a bar magnet. It has a north pole at one end and a south pole at the other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Slide an iron nail into the coil, and the weak magnet becomes a strong one. Iron is made of very many tiny regions, each of which is already a small magnet. In a plain nail these regions point in all directions, and their effects cancel. The coil's field turns many of them to face one way. Now the iron's own magnetism adds to the coil's, and the total can be hundreds of times stronger than the coil alone. In about 1824, William Sturgeon made the first electromagnet. He was a shoemaker's son and former soldier in England who had taught himself science. He bent an iron bar into a horseshoe, varnished it and wound about 18 turns of bare copper wire round it. It weighed about two hundred grams and lifted about four kilograms."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "You can turn a steel needle into a magnet with no electricity at all. Lay the needle flat. Stroke it from eye to point with one end of a magnet. Lift the magnet away in a wide arc, and stroke again the same way, about 40 times. Each stroke pulls more of the steel's tiny magnets into line. The needle should now lift a pin or two, and should go on doing so tomorrow. This is the stroke method. The electrical method is the one you used on the nail: a coil and a current. Both methods do the same thing inside the metal. They line up tiny magnets that were already there. The stroke method needs a magnet to begin with. The electrical method needs only a current."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.2",
+   "value": "Many factories magnetise permanent magnets by the electrical method, with a short, very large pulse of current through a coil."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.0.explanation",
+   "value": "He described how experts rubbed the point of a needle with a lodestone, a natural magnetic rock, so that the needle pointed south. He also noted that the needle does not point exactly south. This is one of the oldest clear accounts of the stroke method."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "It is reported to list the magnet, called ayaskanta, among the ways a surgeon may draw out an iron arrowhead lodged in the body. If so, people in India knew the magnet's pull and put it to practical use very early."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "The strength of an electromagnet grows with the number of turns in the coil and with the size of the current. An iron core greatly increases it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "Saturation is the state of a piece of iron when nearly all of its tiny magnets point the same way. It then cannot be magnetised much further."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "It would be easy to think that a thousand turns and a huge current would make a small nail lift a car. They would not. The iron core helps because its tiny magnets turn to line up with the coil's field. Once nearly all of them are lined up, the iron has given all it can. This is called saturation. After that, extra current adds only the coil's own weak field, and it heats the wire. So a stronger electromagnet needs a bigger core, a better core material, or a completely different design. Some of the strongest magnets in the world use no iron core at all. They use enormous currents in special wires, as a later card describes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "Suppose 20 turns lift a few pins and 40 turns lift about twice as many. Then 400 turns on the same small nail will usually lift far fewer than twenty times as many."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "The electricity in the wires of a home in India goes back and forth 50 times each second, so it changes direction 100 times a second. An electromagnet run from it swaps poles that often. This is one reason some machines hum."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "If anyone ever gets a shock from house wiring, call 112 first. Do not touch the person with bare hands. A grown-up switches off the main switch."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A home holds dozens of magnets, most of them hidden. Some are permanent magnets. The soft strip round a fridge door is one, and it holds the door shut. A cupboard catch, the clasp of a pencil box or a bag, and a compass needle are others. So is the dark ring at the back of a loudspeaker. Some are electromagnets. A ceiling fan, a mixer, a water pump and a washing machine each have coils of wire on iron cores inside their motors. An electric bell has one. Many things use both kinds together. In a speaker or an earphone, a small coil sits beside a permanent magnet. The changing current of the music makes the coil push and pull against the magnet, and that movement makes the sound."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "In a car or a scooter, the small current from the starter button works a relay. The relay switches on the very large current for the starter motor."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Like poles repel and unlike poles attract. Put an electromagnet on a shaft, between the poles of a fixed magnet. Switch on, and the electromagnet swings round until its north pole faces the fixed south pole. There it would stop. But just before it gets there, the motor reverses the current in the coil. The poles of the electromagnet swap. What was attracted is now repelled, and the coil is pushed onward for another half turn. Then the current reverses again. By swapping poles at the right moment, turn after turn, the motor never reaches a resting place and keeps spinning. Fans, mixers, pumps, electric scooters and metro trains use this idea in their motors."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "A ceiling fan usually has no permanent magnet. Its coils are fed by the house supply, which changes direction 100 times a second by itself."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "Electromagnetic induction is the making of an electric current in a coil by a changing magnetic field. For example, you can move a magnet in or out of the coil. A generator is a machine that makes current in this way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "If a current makes a magnet, can a magnet make a current? Scientists tried for about ten years by placing strong magnets beside wires. Nothing happened. In 1831, Michael Faraday in London found the missing step. A magnet resting inside a coil does nothing. A magnet moving into the coil makes a current flow for as long as it moves. Pulling the magnet out makes a current the other way. The field has to be changing. Faraday had left school at about thirteen to work for a bookbinder, and had taught himself science from the books he bound. Most of the electricity people use is made by his method. In a power station, steam, falling water or wind turns a shaft, and magnets and coils spin past each other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A current makes a magnetic field. A changing magnetic field makes a current. In the 1860s, the Scottish physicist James Clerk Maxwell wrote these facts as a small set of equations. They showed something nobody had expected. A changing electric field makes a changing magnetic field, which makes a changing electric field again. The pattern moves off through empty space as a wave. Maxwell worked out how fast such a wave must travel. The answer matched the measured speed of light. So light is a travelling pattern of electric and magnetic fields. Radio waves, microwaves and X-rays are the same kind of wave with different lengths. Two subjects that had filled separate books for 2,000 years became one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "By the usual account, in 1895 in Kolkata, Jagadish Chandra Bose sent very short radio waves through walls. They rang a bell and set off a small charge of gunpowder in another room. Some say the waves passed through the body of the Lieutenant Governor, who was present."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A magnetic field pushes only on a charge that is moving. Picture a small charged speck flying along beside a wire that carries a current. The speck is pushed sideways. You, standing still, call this a magnetic force. Now ride along with the speck. From your seat the speck is at rest, and a resting charge feels no magnetic force. Yet the speck is still pushed sideways. When the sums are done from your moving seat, the wire turns out to carry a slight electric charge. You call the push an electric force. Both watchers agree on what the speck does. They disagree only on the name. In 1905, Albert Einstein began his famous paper on relativity with a puzzle of this kind, about a magnet and a coil."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Your nail was a magnet because a current flowed. What flows inside a fridge magnet? In the 1820s Ampère guessed that every particle of iron holds a tiny current that circles for ever. He was partly right. Atoms contain electrons, which carry charge and move. But in 1919, the Dutch physicist Hendrika van Leeuwen proved in her doctoral work that something was missing. Moving charges that obey the older laws of physics could give matter no lasting magnetism at all. Something more was needed. In 1925 it was found: each electron is itself a tiny magnet. Physicists named this property spin. In iron, the electrons of neighbouring atoms line up their spins, and the tiny magnets add. The name suggests a spinning ball, but an electron is not turning like a top in any ordinary sense. Why electrons have spin, nobody can say."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Break a magnet in two and each piece has a north and a south pole. Every electron in both pieces is still a complete tiny magnet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "Old lava flows keep a record of the field at the time they cooled. They show that north and south have swapped places many times. The last full swap was roughly three-quarters of a million years ago."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.definition",
+   "value": "The strength of a magnetic field is measured in teslas. A superconductor is a material that carries an electric current with no resistance when it is cold enough. The current then makes no heat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.definition",
+   "value": "Physicists use the word field for a quantity that has a value at every point in space. An example is the direction and strength of the push a compass needle would feel there. There is no agreed statement of what a field is made of."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Your nail lifted a pin across a small gap with nothing in between. To describe this, we say the nail has a magnetic field in the space round it. The field can be mapped, measured and calculated to many decimal places. But is the field a real thing sitting in empty space, or only a way of doing sums? Scientists have answered both ways. Today many physicists hold that fields are the most basic things there are, and that particles such as electrons are ripples in them. That still leaves open what a field is. The same is true of the word energy, which fields are said to carry. Physicists can calculate energy, and they have no final statement of what it is. What do you think is in the gap?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.0.explanation",
+   "value": "This old Indian text on nature lists the movement of a needle towards a lodestone among the motions whose cause is adrishta, which means 'unseen'. It is often cited in this way. Kanada did not pretend to know the cause. He gave it an honest name."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Salt water conducts electricity. As Europa moves through Jupiter's changing magnetic field, currents are induced in any conducting layer. Those currents make a small magnetic field of their own. In the late 1990s, the team of the space scientist Margaret Kivelson found exactly such a field in the readings of the Galileo spacecraft. It flipped direction as Jupiter's field changed. This is Faraday's induction at work on another world."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "When lava cools, the tiny magnets in it line up with the Earth's field of that time and are locked in place. Ships towing instruments measured stripes of stronger and weaker magnetism on the sea floor. In 1963, Frederick Vine and Drummond Matthews in England, and Lawrence Morley in Canada, explained the stripes. They are bands of lava that cooled before and after each swap of the poles."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Ampère measured this in 1820. Currents flowing the same way attract, and currents flowing opposite ways repel. The effect is so dependable that the ampere, the world's unit of electric current, was defined by the force between two such wires. This lasted from 1948 until 2019."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Ørsted's compass in 1820 and Faraday's induction in 1831 showed that each can produce the other. Maxwell's equations in the 1860s showed that both belong to one force."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For more than 2,000 years, people in India, China and Greece knew both the lodestone and the spark from rubbed amber. They saw no link between them. In 1600 the English physician William Gilbert tested them side by side and declared them different. Rubbed amber attracts any light thing, and a lodestone attracts only iron. That fitted every test of the time, and for 200 years it was taught as settled. There were hints. Sailors reported that lightning had reversed a ship's compass, and that knives in a struck house had become magnets. In 1820, in Copenhagen, Hans Christian Ørsted joined a circuit during a lecture and saw a compass needle beside the wire swing aside. Within months, André-Marie Ampère in Paris had shown that a coil of wire acts as a magnet. In about 1824, William Sturgeon, a self-taught former soldier, wound a wire round an iron horseshoe and made the first electromagnet. In 1831, Michael Faraday, once a bookbinder's apprentice, made a current with a moving magnet. In the 1860s, James Clerk Maxwell joined it all in one theory."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.2.q",
+   "value": "A push on a moving speck looks magnetic to a watcher standing still and electric to a watcher riding along. Is the name of a force part of nature, or part of the person describing it?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "Fields can be measured and calculated with great accuracy, and many physicists treat them as the most basic things there are. No theory says what a field is made of, or whether that question has an answer."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Nail Magnet Test, the nail should lift pins only while the current flows. The cell, the wire and the nail are the same before and after. What starts and stops is the movement of electric charge. So in the nail, the magnetism is the moving charge at work. The lesson later shows that the electrons inside a fridge magnet do the same job, and never switch off. So wherever we find magnetism we find electric charge at work, and the two names describe one happening."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Living cells do their work by moving charged particles. Life did not invent a force of its own. Life is one of the ways the world's single electric and magnetic force arranges itself, into nerves, hearts and the compass sense of a turtle. Science has no final definition of life. Here we mean beings that take in food, grow and respond."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The history of this lesson is a history of a border disappearing. Electricity and magnetism were two subjects, then two sides of one force, then one field that different watchers divide differently. Light joined them. The same force holds every atom together, including the atoms of the child holding the wire. Some people hold that consciousness is the one ground from which the charge, the field and the watcher all arise. They would call the unity physics has found a small sign of that deeper one. Most physicists would say the unity of forces is a fact about nature's laws and nothing more, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "Thales, from what is told of him, seems to have held that the soul causes motion. He said that the magnet has a soul because it moves iron."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "The sage speaks of the ground of everything. The lesson offers a small likeness. The pull that lifts a pin, turns a motor and guides a turtle comes from a field that no eye can see."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "The joining of electricity and magnetism is a fact about how matter behaves, written in equations that have been tested. It says nothing about consciousness or about a self. On this view awareness is something that brains do. To read oneness of mind into the unity of forces is to add a meaning the physics does not carry."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.0",
+   "value": [
+    "A copper wire is a magnet all the time, even with no current in it.",
+    false,
+    "Copper is not a magnetic metal. A wire makes a magnetic field only while a current flows."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1",
+   "value": {
+    "t": "truefalse",
+    "p": "Turning the cell round makes the north and south poles of an electromagnet swap.",
+    "a": true,
+    "why": "True. The current then flows the other way through the coil, so the field points the other way and the poles swap. A motor uses this swap.",
+    "outcome": 1
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

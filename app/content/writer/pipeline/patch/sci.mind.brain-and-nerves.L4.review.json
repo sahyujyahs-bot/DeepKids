@@ -1,0 +1,356 @@
+{
+ "unit": "sci.mind.brain-and-nerves.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Every touch, sight and sound reaches you as a message carried along nerves. Each message takes time to travel, and your brain takes time to work on it. Usually the time is too short to notice. Today you will catch that hidden time with a falling ruler and turn it into a number. Then you will see what a nerve is and how fast a message runs. You will also see why some answers of your body do not wait for you to decide."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Your body is built of tiny living units called cells. Most cells are roundish and far too small to see. A neuron is different. The main part, the cell body, is tiny, but one fibre grows out of it and can run a very long way. The longest neurons in your body start near the bottom of your back and end in your big toe. In a grown-up, that single cell is about one metre long. A nerve is thousands of these fibres side by side, wrapped together like the wires inside a cable. The one you bump at your 'funny bone' is a nerve."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "In a giraffe, one nerve runs from the brain down the neck, loops near the heart and climbs back to the voice box. The journey is several metres long."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "When salt dissolves in water, the salt splits into tiny particles that carry an electric charge. These are called ions. Your body fluids are salty, and a resting neuron keeps one kind of ion mostly outside its skin and another kind mostly inside. When the neuron is triggered, tiny gates in the skin open at one spot. Ions rush through, and the charge at that spot flips for about a thousandth of a second. This opens the gates next door, and so on down the fibre, like a row of dominoes that set themselves up again. Each pulse is about one-tenth of a volt. A pencil cell gives 1.5 volts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "In the 1940s and 1950s Alan Hodgkin and Andrew Huxley measured the ion flow in a squid's giant nerve fibre. The fibre is thick enough to hold a fine wire."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "A synapse is the place where one neuron passes a message to another cell. At most synapses the electrical pulse stops. A chemical called a neurotransmitter crosses a very narrow gap and starts a new pulse on the other side."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.definition",
+   "value": "A reflex is a quick, automatic response to a signal. The message goes in along a sensory neuron and crosses over in the spinal cord or the base of the brain. Then the message comes straight out to a muscle. This short path is called a reflex arc."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Your finger brushes a hot tawa. Before you know anything, your arm has pulled back. Here is the path. Heat sensors in the skin fire. Pulses run up the arm to the spinal cord. There, one or two synapses pass the message straight to motor neurons, and your arm muscles pull. At the same time a copy of the message sets off up the cord to the brain. That copy has farther to go. It also has more synapses to cross. So you feel the pain after your hand has already moved. The short path saves a fraction of a second, and with a burn every fraction matters."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "In sprint races, a runner who leaves the blocks less than one-tenth of a second after the gun is judged to have started falsely. No human reacts that fast."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A fast bowler sends the ball at about 140 kilometres per hour, which is about 39 metres each second. The ball covers the 18 metres or so to the batter in under half a second. The batter needs about a fifth of a second just to react. The swing takes longer. If she waited to see where the ball was going, the ball would be past her. Studies of skilled batters, such as one by Michael Land and Peter McLeod in 2000, show what they do instead. They read the bowler's arm and the first part of the flight, then look ahead to where the ball will bounce."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "The brain is about 2 parts in every 100 of your body's weight. It uses about 20 parts in every 100 of the energy your resting body spends."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Neuroplasticity is the ability of the brain to change its connections in response to what a person does and learns. Even the size of some regions can change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Each time you practise something, the synapses along the paths you use grow stronger, and unused ones weaken. In 2000 Eleanor Maguire and her team in London scanned the brains of the city's taxi drivers, who must learn thousands of streets by heart. A region used for finding the way was larger in the drivers than in other people, and larger still in those who had driven longest. In the 1960s Marian Diamond had shown something similar in rats. Rats raised with toys and companions grew a thicker outer brain layer than rats raised alone in bare cages. So a brain is never a finished thing. What you do with it rebuilds it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "Vilayanur Ramachandran is a neuroscientist born in Tamil Nadu. In the 1990s he found that some people who had lost an arm still felt pain in the missing hand. Watching the other hand in a mirror could ease the pain. The brain's map of the body had been redrawn."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.explanation",
+   "value": "They held that brain size showed mental ability, and ranked sexes and peoples by it. Their methods were shaped by what they already believed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "Size tells us about body size, not ability. Rippon adds that the small average differences between men's and women's brains are far smaller than the differences between any two people. Experience also shapes them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "Men's brains are a little larger on average because men's bodies are larger on average. Large studies find no difference in overall thinking ability between the sexes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "In 2018 Masatsugu Toyota, Simon Gilroy and their team filmed a signal spreading from a bitten leaf to far leaves. It moved at about one millimetre each second. The chemical that carried it also carries messages at many of our own synapses."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "Many ancient cultures placed thought and feeling in the heart. Injuries and experiments later showed that the brain is the main organ of sensing, moving and thinking. The heart and gut have nerve networks too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "About 1,800 years ago the doctor Galen cut a nerve in the neck of a squealing pig. The squeal stopped while the pig went on breathing. The voice was controlled through nerves from the brain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.2.explanation",
+   "value": "The gut wall holds hundreds of millions of neurons that can run digestion without the brain. The heart has a small nerve network of its own. The gut, heart and brain signal to each other all day. So the old view was not foolish: feeling does involve the whole body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "Consciousness is the inner experience of being aware, and science has no agreed definition of it and cannot yet say why brains come with it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "You know what it is like to taste a ripe mango or to feel a stubbed toe. That inner side is what most scientists mean by the word. They can show which brain regions are busy during each experience. In 1995 the philosopher David Chalmers pointed out the gap. Explaining what the brain does is hard. Explaining why the doing comes with an experience is harder, and nobody has managed it. Consciousness is the ground that everything arises from, bodies and brains included. Most neuroscientists think instead that brains produce it. What do you think, and how would you test it?"
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "Nerve cells in the outer layer of an adult's brain are mostly as old as the adult."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Skin and gut cells are replaced within days or weeks. Scientists dated brain cells by tiny traces that nuclear bomb tests of the 1950s and 1960s left in DNA. They found that most nerve cells in the outer layer of an adult's brain were made before or soon after birth. These cells last a lifetime."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "Sleep helps the brain keep what was learned."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Volunteers moved a finger whenever they chose. They reported the clock position at the moment they felt the wish to move. Electrical activity in the brain began rising about half a second before the movement, well before the reported wish. Some took this to mean that the feeling of choosing comes after the brain has already begun."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Judging the exact moment of a wish is very hard. In 2012 Aaron Schurger argued that the early activity is ordinary background rise and fall in the brain. Movement happens when the activity crosses a level. On this reading nothing was decided early. The finding also concerns a tiny, meaningless movement, not a real choice."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "In 2018 Shawn Sorrells, Arturo Alvarez-Buylla and their team looked at similar tissue. They found that new neurons became very rare after childhood. The two sides disagree about how to preserve and stain the tissue."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about 1,500 years, doctors following the Roman-era doctor Galen taught that nerves are hollow tubes. A fine fluid or 'spirit' was said to flow from the brain down the tubes and puff up the muscles. The idea was believable: nerves look like cords, a muscle bulges when it works, and the brain does have fluid-filled spaces. In the 1660s the Dutch scientist Jan Swammerdam tested it. He sealed a frog's muscle in a glass tube with a drop of water as a marker and made the muscle shorten. If fluid had flowed in, the marker should have risen. It did not. The muscle changed shape, not volume. In the 1780s Luigi Galvani in Bologna showed that electricity makes a frog's muscle twitch, and proposed that nerves carry electricity. Most scientists then assumed the signal was too fast ever to measure. Johannes Müller, the leading physiologist of the day, said so. In 1850 his own student, Hermann von Helmholtz, timed the twitch of a frog's muscle. He triggered the nerve near the muscle and then far from the muscle. The difference gave a speed of about 27 metres per second."
+  },
+  {
+   "op": "set",
+   "path": "roots.context",
+   "value": "We have measured how long a message takes to travel through nerves and brain, and found that the time changes with the sense used. Now we ask what that tells us about ourselves and the world."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Ruler Drop Test, the same hand, ruler and catcher gave a slightly different fall for sight, touch and sound. Only the way the news arrived had changed. So a catch is not one thing that you own. It is a chain of steps: sensor, nerve, brain, nerve and muscle. Change one step, and the time of the whole chain can change."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We say 'my reaction time' and 'I am quick', as if speed were one trait kept inside a person. That way of speaking hides the chain and makes people feel ranked. The test shows that the time belongs to the whole chain and to the way the news came in, which is why we never compare times between people."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The same catcher usually gave a slightly different fall for each sense, though a gap of 1 or 2 centimetres can be only wobble. The trip along a fast nerve takes only about 0.01 seconds. So most of the catch time is spent in the other steps of the chain."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "A catch is made by a sensor, a nerve, a brain and a muscle working in turn, and no single one of them is 'you'. The 'I' who notices the catch arrives a moment after it. So you are more than the part of you that notices."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "Every being meets the world by its own route in: a bee through her eyes, a snake through heat sensors, a plant through touch and chemicals. The same event arrives in different forms and at different speeds. The world you live in is built from the routes you have."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Catching a ruler feels like one quick act by one person. The test shows a chain of steps, and the chain changes when the news comes by a different route. The same is true of everything you do. A single 'I' that sees, decides and moves is what the chain feels like from inside. Nobody has shown which step, if any, is the 'I'. Consciousness is the ground in which the chain, the one who notices and the world all arise. Most neuroscientists would say instead that the chain is all there is, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "The body is a chariot and the senses are the horses. The mind is the reins and the intellect is the driver. The self is the one who rides."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.title",
+   "value": "Who caught the news?"
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit with your child, eyes closed, for one minute. Say: 'I will tap your shoulder when you do not expect it. Say yes the moment you feel the tap.' Tap three times, at uneven moments. Then ask: 'Which part of you felt the tap? Which part said yes? Was there a step between them?' Let your child answer in their own way, and do not correct the answer."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Close your eyes. Wait for a tap on your shoulder. Say yes the moment you feel it. Then think: which part of me felt the tap, and which part said yes?"
+  },
+  {
+   "op": "set",
+   "path": "roots.ask",
+   "value": [
+    "If your hand moves before you know, which part of that was you?",
+    "If the news reaches a bee, a snake and a child by different routes, do they live in the same world?",
+    "What is it that notices your thoughts arriving?"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "Scientists can link particular experiences to patterns of brain activity. No accepted theory explains why any activity is felt at all. The main theories disagree with one another, and researchers do not even agree on how to test them."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.q",
+   "value": "Do plants, slime moulds and other beings who use other kinds of signals have experiences?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Plants and slime moulds signal, remember and choose. Whether there is anything it is like to be one cannot be tested yet. There is no agreed way to detect experience, even for animals."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Strengthened synapses are clearly involved. But nobody understands how a particular memory is written. Nobody understands how it lasts for decades, while the molecules in each synapse are replaced. Nobody understands how it is found again in a fraction of a second."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.4.why_open",
+   "value": "Activity can be recorded before a person reports deciding. Nobody agrees what that activity is, or how accurately anyone can report the moment of a decision."
+  },
+  {
+   "op": "set",
+   "path": "sources.founder.0",
+   "value": "DeepKids principles: thinking is a basic process of life, and brains are one kind of equipment for it. No ranking of people or beings. Science says plainly where it runs out. Many views."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.q",
+   "value": "Sight, touch and sound gave slightly different catches in the same hand. Is 'my reaction time' one number, or a different number for every kind of news?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.hint",
+   "value": "Think about what else changed your catch: tiredness, practice, and how many choices you had."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.3.q",
+   "value": "A slime mould finds the shortest path through a maze, using signals through their one giant cell. What would have to be true for you to call that thinking?"
+  },
+  {
+   "op": "set",
+   "path": "terms.17.example",
+   "value": "Your brain works on messages from your eyes, ears, skin and other sensors."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.21.f",
+   "value": "You carry a hot tumbler of milk past a crawling baby and put the tumbler down slowly, though your hand burns."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Work out the times. The cheek is about 0.2 metres from the brain along the nerve. The foot is about 1.3 metres. A fast nerve fibre carries a pulse at 100 metres per second. Divide each distance by one hundred to get the time in seconds."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.ask.0.good.0",
+   "value": "0.013 seconds, because 1.3 divided by one hundred is 0.013."
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.1.flow.0.parent",
+   "text": " Switch the phone flash off."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "Learning thousands of streets by heart can change the size of a region in a taxi driver's brain."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.a",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.why",
+   "value": "True. Taxi drivers who learned the streets of London were found to have a larger region for finding the way. Practice can change the brain."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "Why did the neuron get a job at the post office?",
+    "a": "Passing messages across the gap was their speciality."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.4",
+   "value": {
+    "j": "Why did the slime mould win the maze race?",
+    "a": "The whole body voted for the shortest path."
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Longest human neuron about one metre in an adult; giraffe's looping nerve of several metres.",
+    "Nerve pulse about one-tenth of a volt and about a thousandth of a second at one spot.",
+    "Galvani in Bologna in the 1780s, publication 1791; Lucia Galeazzi Galvani's part (hedged); Volta's battery 1800; Hodgkin and Huxley's squid work.",
+    "Helmholtz 1850, about 27 metres per second in a frog; fastest human fibres about 100 metres per second; slowest about 1 metre per second; myelin added into the twenties.",
+    "Otto Loewi's two frog hearts, 1921; Golgi's stain 1873; Cajal from 1887; shared Nobel Prize 1906 and opposed lectures; electron microscopes showed the gap in the 1950s; Eccles changed his mind in 1951; electrical synapses exist.",
+    "Blink reflex about a tenth of a second; knee-jerk crosses a single synapse.",
+    "Sherrington's book of 1906; Sechenov 1863; Pavlov around 1900.",
+    "Ruler fall times: 5 cm 0.10 s, 10 cm 0.14 s, 15 cm 0.17 s, 20 cm 0.20 s, 30 cm 0.25 s. Typical sight reaction about one-fifth of a second. False start under one-tenth of a second.",
+    "Sound and touch reactions usually a little faster than sight.",
+    "Fast bowling about 140 kilometres per hour, about 18 metres from release to batter, under half a second; Land and McLeod 2000; Abernethy's findings on experts.",
+    "Scooter at 36 kilometres per hour covers 10 metres a second; about one second for a rider to notice and reach the brake.",
+    "Brain about 1.3 kilograms; 86 billion neurons (Herculano-Houzel 2009); cerebellum about 69 billion; 2 parts in 100 of body weight and about 20 parts in 100 of resting energy.",
+    "Broca 1861; Sperry and Gazzaniga, Nobel Prize 1981; Utah study 2013 of more than a thousand people.",
+    "Maguire 2000 taxi drivers; Marian Diamond's rats in the 1960s; Ramachandran born in Tamil Nadu, mirror work in the 1990s.",
+    "Sperm whale brain about 8 kilograms, elephant about 5; Einstein's brain about 1,230 grams; honeybee about a million neurons; Alice Lee's study about 1901; Gina Rippon 2019.",
+    "Octopus about 500 million neurons, about two-thirds in the arms; box jellyfish learning study 2023 (Denmark and Germany).",
+    "J. C. Bose's plant recordings in Kolkata in the early 1900s; Venus flytrap needs two touches within about half a minute; Toyota and Gilroy 2018, about one millimetre a second; Gagliano 2014; Nakagaki 2000; Taiz and co-authors 2019.",
+    "Egyptian embalmers kept the heart and discarded the brain; Aristotle on heart and brain; Charaka Samhita on the heart as seat of consciousness; Bhela Samhita placing the mind in the head (recalled, hedged); Hippocratic view; Galen's pig; Egyptian papyrus copy of about 1600 BCE; Gershon 1998 and hundreds of millions of gut neurons.",
+    "Chalmers 1995; Tononi and Koch; the 2023 letter by more than a hundred researchers; Anil Seth's view.",
+    "Hans Berger 1924; cochlear implants; brain-read pointer control since 2004; Chile's constitutional change of 2021; Rafael Yuste.",
+    "Nerve regrowth about one millimetre a day; neurons dated by bomb-test traces; Wilson and McNaughton 1994.",
+    "Libet 1983, about half a second; Schurger 2012; Eriksson and Gage 1998; Boldrini 2018; Sorrells 2018; the 2014 statement by about 70 scientists; the 2016 fine.",
+    "Swammerdam's frog muscle test in the 1660s; Johannes Müller's view that nerve speed could not be measured.",
+    "Kena Upanishad opening; Katha Upanishad chariot image; Zhuangzi's Cook Ding (all paraphrased, no verse numbers).",
+    "Galen's pig and the 'about 1,800 years ago' date; Ramachandran's work; Alice Lee's skull study of about 1901; the 2023 box jellyfish study; the Utah left-brain study of 2013."
+   ]
+  }
+ ]
+}

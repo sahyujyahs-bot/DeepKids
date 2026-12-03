@@ -1,0 +1,38 @@
+{
+ "unit": "sci.evolution.fossils-and-extinction.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How do dinosaur fossils form?",
+    "channel": "Natural History Museum",
+    "mins": 4,
+    "youtube": "87E8bQrX4Wg",
+    "why": "To see in simple pictures how a buried bone slowly fills with minerals and turns to stone."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Mary Anning: Fossil Hunter | Science for Kids",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "koota_lwU_4",
+    "why": "To hear how Mary Anning found the fossils on the cliffs of Lyme Regis as a girl, and why her name matters."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "It's a Bird! It's a Plane! It's a DINOSAUR!",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "syAwnjoLNV8",
+    "why": "To see how birds are living dinosaurs, with feathers and features they share with the dinosaurs of long ago."
+   }
+  }
+ ]
+}

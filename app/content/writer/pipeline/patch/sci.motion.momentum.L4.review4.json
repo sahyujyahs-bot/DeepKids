@@ -1,0 +1,12 @@
+{
+ "unit": "sci.motion.momentum.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "In about 1915 the German mathematician Emmy Noether proved something that surprised physicists. Every conservation law is tied to a sameness in the laws of nature. Do an experiment here, and then do it again one metre to the left. The laws of physics are the same in both places. Noether showed that this sameness from place to place is the reason momentum is conserved. The laws are also the same today as tomorrow. That sameness through time is the reason energy is conserved. And the laws are the same in every direction you face, which gives the conservation of spin. So conservation is not a separate rule. It follows from the evenness of space and time."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

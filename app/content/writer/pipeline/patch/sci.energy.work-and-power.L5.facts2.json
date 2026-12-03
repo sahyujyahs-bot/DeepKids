@@ -1,0 +1,15 @@
+{
+ "unit": "sci.energy.work-and-power.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 1979 Bryan Allen pedalled the Gossamer Albatross, designed by Paul MacCready's team, across the English Channel. The aircraft weighed less than the pilot. He had to keep up roughly 250 watts for nearly three hours."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Later studies of porters in Nepal found them even more economical than the Kenyan women. Whether the same pendulum saving explains it is still being worked out. Some researchers think pacing explains the saving. Others think the first measurements were on too few people."
+  }
+ ]
+}

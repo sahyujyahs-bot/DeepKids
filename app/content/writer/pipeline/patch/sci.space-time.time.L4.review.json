@@ -1,0 +1,334 @@
+{
+ "unit": "sci.space-time.time.L4",
+ "ops": [
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 18,
+   "item": {
+    "term": "Gamma rays",
+    "meaning": "The most energetic kind of light. Our eyes cannot see it.",
+    "example": "Gamma rays were sent up a tower at Harvard University to compare their beat at the top and at the bottom.",
+    "art": "A simple drawing of: Gamma rays were sent up a tower at Harvard University to compare their beat at the top and at the bottom."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 41,
+   "item": {
+    "term": "Quantum physics",
+    "meaning": "The physics of the very small, such as atoms and particles of light.",
+    "example": "Quantum physics explains how a laser or a computer chip works.",
+    "art": "A simple drawing of: Quantum physics explains how a laser or a computer chip works."
+   }
+  },
+  {
+   "op": "set",
+   "path": "terms.18.example",
+   "value": "Two optical clocks in a laboratory disagreed when one was raised by about the length of a ruler."
+  },
+  {
+   "op": "set",
+   "path": "terms.13.meaning",
+   "value": "How fast light travels in empty space: 299,792 kilometres each second, which is close to 3 lakh kilometres. It is the same for everyone who measures it."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Your minute and your partner's minute were probably different, and the clock on the wall settled the matter. We trust clocks because good clocks agree with one another. But more than a hundred years ago, people found something odd. Even perfect clocks stop agreeing when one of them moves fast or sits higher up than the other. Today you will see why, with a pencil, a ruler and squared paper."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "A minute waiting for the dosa feels long. A minute of play feels short. The wall clock counts the same sixty seconds both times. So there are two things we call time. One is felt time, which changes with mood, fear, boredom and age. The other is clock time, which good clocks agree on. Living bodies also keep time without any clock. In 1729 the French scientist Jean-Jacques de Mairan kept a touch-me-not plant in a dark cupboard. The plant still opened their leaves each morning and folded them each evening. The plant was keeping time inside. People, fruit flies, fungi and many bacteria have such a body clock. A small group of genes switch each other on and off about once a day, and that sets the clock."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Ask a physicist what time is, and the honest answer is 'what a clock measures'. That is enough for building rockets and phones. It does not say what time is. In 1687, Isaac Newton wrote that true time flows the same for everyone, everywhere, and nothing can change it. His rival Gottfried Leibniz disagreed. He said time is only the order in which things happen. Take away all the happenings and no time is left. Thinkers in India were debating what time is long before Newton and Leibniz. This question is still open, and people have changed their minds about it more than once. What do you think time is? What could you do to test your idea?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.definition",
+   "value": "In empty space, light always travels at 299,792 kilometres each second, which is close to 3 lakh kilometres. Every watcher measures this same speed, however fast the watcher or the lamp is moving."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Throw a ball forward from a moving train, and the ball's speed over the ground is the train's speed plus your throw. Speeds add up. Light breaks this rule. Shine a torch forward from a moving train. The light does not go faster. Someone on the train and someone on the platform both measure the same speed for it, 299,792 kilometres each second. In 1887, Albert Michelson and Edward Morley in the United States looked for a change in light's speed as the Earth moved round the Sun. They found none. Every test since has agreed. Now think what speed is: a distance divided by a time. If two watchers agree on the speed but not on the distance, they cannot agree on the time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Nobody noticed moving clocks running slow for thousands of years, because everything people rode was so slow compared with light. From its speed alone, a clock on a passenger plane would lose about one second in ninety thousand years. The International Space Station goes round the Earth at about 28,000 kilometres an hour. An astronaut who stays there for six months comes home about five thousandths of a second younger than if they had stayed on the ground. At three-fifths of light's speed, a clock ticks 4 times for every 5 ticks at home. At 99 per cent of light's speed, one year passes on board for every seven years at home."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.definition",
+   "value": "The twin puzzle asks who is younger when two twins meet again, if one of them flew fast to a star and back. Each twin sees the other's clock run slow on the way. The traveller is younger."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.one_view",
+   "value": "This follows directly from the measured fact that light's speed is the same for every watcher. It is built into the working of every particle laboratory."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "The Puranas tell of King Kakudmi, who visited the home of the god Brahma for a short while. He returned to find that ages had passed on Earth. In Japan, the fisherman Urashima Taro spends a few days under the sea and comes home to find centuries gone. These are stories and are not evidence, but people have long imagined time passing at different rates in different places."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In 1959, Robert Pound and Glen Rebka used a tower 22.5 metres tall at Harvard University in the United States. They sent gamma rays, a kind of light, up the tower. The beat of the rays at the top differed from the beat at the bottom by just the amount Einstein predicted. In 1976 a rocket carried an atomic clock about 10,000 kilometres up, and its clock ran faster than a twin on the ground. In 2010, two optical clocks in one laboratory disagreed when one was lifted by 33 centimetres. In 2022, Jun Ye's team in Colorado measured the difference between the top and the bottom of a cloud of atoms one millimetre tall. In 2020, Hidetoshi Katori's team carried a clock up the Tokyo Skytree tower, 450 metres high, and found the same."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "We feel time passing. The present seems real, the past gone and the future not yet made. But remember that watchers moving past each other do not share one 'now'. If there is no single now for everyone, what could it mean for 'the now' to move forward? Many physicists conclude that all moments exist together, like all the pages of a book. They say the passing is something we feel and not something the world does. Late in his life, Einstein wrote to a friend's family that for physicists the split between past, present and future is only a stubborn illusion. Others think this throws away the most obvious fact about being alive. The debate is far from over."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "An optical clock counts about a million billion beats each second, so one missing beat is a very small error."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "In about 1941, Bibha Chowdhuri and Debendra Mohan Bose, working in Kolkata, reported the tracks of such cosmic particles on photographic plates left in Darjeeling. Wartime shortages are said to have kept them from getting better plates. The Nobel Prize for this kind of work went to Cecil Powell in 1950."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.who",
+   "value": "Physicists who use the ground's point of view, as Rossi and Hall did"
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.who",
+   "value": "Physicists who use the muon's own point of view"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.who",
+   "value": "Astronomers watching a black hole from far away"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.who",
+   "value": "Relativity theorists following an explorer who falls in"
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 1967, Jocelyn Bell Burnell, then a research student in Cambridge, found radio pulses arriving every 1.3 seconds from one spot in the sky. They came from a spinning dead star, now called a pulsar. The Nobel Prize in 1974 went to her supervisor and not to her. In 1982 a team that included Shrinivas Kulkarni found a pulsar spinning hundreds of times a second. In 2023, several groups reported that tiny shifts in the timing of many pulsars show slow ripples passing through the galaxy. One group used the Giant Metrewave Radio Telescope near Pune."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "For a satellite on a circular path, the slowing from speed wins when the satellite is low. The speeding up from height wins when it is high. The sums give a crossover at about 3,200 kilometres above the ground. The Space Station, at about 400 kilometres, runs slow overall. Navigation satellites, at about 20,000 kilometres or more, run fast overall."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Bryce DeWitt and John Wheeler wrote the main equation that tries to join gravity with quantum physics in 1967. It has no time in it at all. Page and Wootters showed how a universe that is still as a whole could look as if it changes to someone inside it. In 2013 a team in Italy reported a small laboratory version of this using two particles of light."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.who",
+   "value": "Hendrik Lorentz in 1904, and a few physicists and philosophers since, such as John Bell in a 1976 essay on teaching relativity"
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.for",
+   "value": "Einstein's equations permit tunnels through spacetime. Suppose one mouth of a tunnel is moved fast and brought back. Then the two mouths are at different times, and stepping through would be a step into the past."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.who",
+   "value": "Isaac Newton, Hendrik Lorentz, Henri Poincaré, Albert Einstein, Mileva Marić and the experimenters who tested their ideas"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The sage ties countable time to the Sun, the first great clock. This lesson began in the same place: time is known by counting a change that repeats. The timeless that the sage speaks of is a teaching about the ground of things. No clock can measure it, and science makes no claim about it."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Some theories suggest a smallest possible interval. It would be far shorter than anything measurable today, about 10 to the power minus 43 of a second. Written as a decimal, that is a point, then 42 zeros, then a 1. No experiment has seen any sign of steps."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Sit still. Put two fingers on your wrist or on the side of your neck. Find the beat. Breathe in slowly and count the beats. Breathe out slowly and count again. Do this three times. Notice that you have been carrying this clock all your life."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4",
+   "value": {
+    "t": "mcq",
+    "p": "A light clock has mirrors 6 squares apart. It slides 8 squares in a tick. How long is the path?",
+    "opts": [
+     "10 squares",
+     "14 squares",
+     "6 squares"
+    ],
+    "a": 0,
+    "why": "The path goes up 6 and across 8. 6 × 6 + 8 × 8 = 36 + 64 = 100, and 10 × 10 = 100. Adding 6 and 8 would give 14, which is not the straight slant.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5",
+   "value": {
+    "t": "count",
+    "p": "Light covers 30 squares. A still tick uses 6 squares and a sliding tick uses 10. How many sliding ticks fit?",
+    "a": "3",
+    "why": "30 ÷ 10 = 3 ticks. The still clock makes 30 ÷ 6 = 5. So the moving clock makes 3 ticks for every 5.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "A light clock has mirrors 8 squares apart and slides 15 squares in a tick. How long is the path?",
+    "opts": [
+     "23 squares",
+     "15 squares",
+     "17 squares"
+    ],
+    "a": 2,
+    "why": "The path goes up 8 and across 15. 8 × 8 + 15 × 15 = 64 + 225 = 289, and 17 × 17 = 289. Adding 8 and 15 gives 23, which is not the slant.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1",
+   "value": {
+    "t": "count",
+    "p": "A sliding tick uses 17 squares of path and a still tick uses 8. How many sliding ticks match 17 still ticks?",
+    "a": "8",
+    "why": "Light covers 17 × 8 = 136 squares. The sliding clock needs 17 squares a tick, so 136 ÷ 17 = 8 ticks.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1",
+   "value": {
+    "t": "count",
+    "p": "A light clock has mirrors 9 squares apart and slides 12 squares in one tick. How many squares is the light's path?",
+    "a": "15",
+    "why": "9 × 9 + 12 × 12 = 81 + 144 = 225, and 15 × 15 = 225. So the path is 15 squares.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2",
+   "value": {
+    "t": "fill",
+    "p": "In the last clock, the moving clock ticks ____ times while a still clock ticks 10 times.",
+    "a": [
+     "6"
+    ],
+    "why": "The path is 15 squares against 9, so a tick takes 15/9 as long. In the time of 10 still ticks, the sliding clock makes 10 × 9 ÷ 15 = 6 ticks.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.5",
+   "value": {
+    "q": "Name a clock that is not a machine.",
+    "a": "Your own body clock, which makes you sleepy at night and awake in the morning. A touch-me-not plant opening and folding their leaves is another."
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.1",
+   "value": "Use a wide upper cup, so the level falls only a little during the test."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "Make the upper cup wide at the top and narrow at the bottom, so that the level falls at a steadier speed."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.2",
+   "value": "Make the lower cup narrower at the top than at the bottom. Put the time marks where the level really reaches after each half minute."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try the usual fixes. Top up the upper cup, drop by drop, from a second cup, to keep its level the same. Or use a wide upper cup, so the level falls only a little. Test again and measure the rise in each half minute."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.parent",
+   "value": "A wide upper cup changes its level more slowly for the same drip. Keeping the water level the same by topping up keeps the pressure the same."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.3.do",
+   "value": "Try a creative idea. Use an upper cup that is wide at the top and narrow at the bottom, such as a cut-off funnel shape. Or make the lower cup narrower at the top than at the bottom. Or float a small cork in the upper cup. Test one idea and measure."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.3.ask",
+   "value": [
+    {
+     "q": "Why might a cup that is wide at the top help?",
+     "good": [
+      "When the water is high the drip is fast, and a wide top gives the water more room, so the level falls at a steadier speed.",
+      "The level falls more slowly when the cup is wide."
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.3.parent",
+   "value": "There is no single right answer. Water clocks reported from Egypt and from India were bowls with a hole, and some Egyptian ones were wider at the top, to keep the flow steadier."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Do not eat the dal, and keep it away from very small children, who may put it in their mouths or noses."
+  },
+  {
+   "op": "set",
+   "path": "story.text.14",
+   "value": "'It is a perfect clock. It is keeping the time of the place where it is. Take my best watch up the hill behind the town and leave it there for a year. It will come back a tiny bit ahead of its twin in this bag. About a millionth of a second, if my sums are right. Neither watch will have made a mistake.'"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.40",
+   "value": "Story sums: a watch left for a year on a hill about 300 m higher than the town gains about a millionth of a second. Check the sum."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Water clocks in ancient Egypt and India: bowls with a hole, and the wider-at-the-top Egyptian shape. Written as 'reported'. Keep hedged or find a source."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Jantar Mantar sundial in Jaipur, named in the Sundial flashcard."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Chowdhuri and Bose: 'wartime shortages are said to have kept them from getting better plates'. Check the wording."
+  }
+ ]
+}

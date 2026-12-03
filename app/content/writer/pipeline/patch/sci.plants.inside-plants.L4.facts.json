@@ -1,0 +1,70 @@
+{
+ "unit": "sci.plants.inside-plants.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A leaf is green because many of the cells hold small green bodies called chloroplasts, from about 20 to well over 100 in one cell. Inside a chloroplast, light is used to join water with carbon dioxide, a gas in the air, to make sugar. Chloroplasts are surprising. They have a little DNA of their own. They divide in two by themselves. They are the size and shape of certain bacteria who make food from light. In 1905 the Russian botanist Konstantin Mereschkowski proposed that chloroplasts were once such bacteria, swallowed by a larger cell and kept alive. In 1967 the American scientist Lynn Margulis argued the case in full. For years many scientists rejected it. Comparisons of DNA later showed that it was right."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "A pore, fully open, is roughly one hundredth to four hundredths of a millimetre long, depending on the plant."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A leaf needs carbon dioxide from the air to make sugar. The wax coat keeps air out, so the gas enters through open stomata. But the inside of a leaf is wet, and the air outside is usually drier. So whenever the pores are open, water escapes as vapour, which is water in the form of a gas. This loss is called transpiration. A leaf cannot have one without the other. For every bit of carbon dioxide a plant takes in, the plant can lose 200 to 400 molecules of water. More than 95 parts in every 100 of the water a plant takes from the soil passes out through the leaves. So a plant must keep choosing between making food and saving water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "Field studies suggest that one maize plant gives off tens of litres of water in a growing season."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In 1965 Per Scholander sealed leafy twigs in a strong chamber and measured how hard the water in them was being pulled. He found pulls from about 4 to 80 times the pressure of the air, many of them 10 to 20 times or more, as the theory needs."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Plants sense and remember. Whether they decide is the question. Each pair of guard cells senses blue light and the carbon dioxide inside the leaf. They also sense the dryness of the air and chemical signals from the roots. Each pair weighs these and sets the pore wide, narrow or shut. A plant who has been through a dry spell often keeps the stomata more closed in the next one, even after watering. Many plant scientists describe all this as automatic chemistry and avoid the word 'decide'. Old Indian thinkers held that plants are living beings who feel. In the Shanti Parva of the Mahabharata, the sage Bhrigu argues that trees have senses, and points to signs such as a creeper finding its way to a trunk."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "When you use wood, paper, cotton, jute, coir or bamboo, you are using cell walls. Paper is made by beating wood or old cloth in water until the cells separate, then lifting a thin layer on a screen and drying it. The cells cling to each other as they dry. By the usual account, Cai Lun of China made improved paper about 1,900 years ago. Scraps of older paper, over 2,000 years old, have been found there too. Coir is made from the husk of the coconut. The husk is soaked for months until the soft cells rot away, and the hard fibre cells are left. Engineers also copy what plants do. In 2008 Tobias Wheeler and Abraham Stroock built a 'synthetic tree' from a soft gel that pulled water up under tension, as a leaf does."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Water enters at the roots and leaves at the leaves. Between them it travels in xylem. To make a xylem pipe, a line of long cells thickens their walls with lignin. Then the cells die, and their contents and end walls clear away. What is left is a hollow tube, open from end to end. The widest xylem pipes, in some vines and oaks, are as wide as a few hairs side by side, and many are far thinner. A tree trunk holds lakhs of them. In a tree, the wood is xylem. Only the outer rings carry water. The inner wood is blocked and serves to hold the tree up."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Bose recorded rhythmic electrical and mechanical changes in stems with instruments more sensitive than any others of his time. He also tested anaesthetics and poisons on the pulsing, and reported that they changed it."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 1727 the English clergyman Stephen Hales measured the water that plants took up and the water that their leaves gave off. He found that most of the water taken in was given off again. He showed that most water goes in at the roots and out at the leaves in one direction. Sugar does move both ways, but in a separate tissue."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Before microscopes, people took a plant to be solid through and through, like clay shaped into a leaf. It was believable, because nothing smaller could be seen. In 1665 the English scientist Robert Hooke cut a thin slice of cork and looked at it through a microscope of his own design. He saw rows of tiny empty boxes and called them 'cells', a word then used for small rooms. He was looking at dead walls. In the 1670s Nehemiah Grew in England and Marcello Malpighi in Italy, working apart, mapped the inside of roots, stems and leaves. They saw the pipes and the pores. Many then guessed that sap goes round a plant as blood goes round a body. In 1727 Stephen Hales measured the water entering and leaving plants and showed that it travels one way. In 1838 Matthias Schleiden argued that every part of every plant is made of cells. In 1894 Henry Dixon and John Joly explained how water could be pulled to the top of a tree."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "Suppose a plant takes up 200 litres of water in a season. 195 litres leave through its leaves. How many litres stay?"
+  },
+  {
+   "op": "set",
+   "path": "maths.2.problem",
+   "value": "Suppose a plant takes up 200 litres of water in a season, and about 95 in every 100 litres pass out through the leaves. How many litres leave through the leaves? How many stay in the plant?"
+  }
+ ]
+}

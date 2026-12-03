@@ -1,0 +1,29 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L4",
+ "ops": [
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 44,
+   "item": {
+    "term": "Matter",
+    "meaning": "What everything with mass is made of, such as copper, water and air. Scientists use the word all the time, but nobody can say finally what matter is made of at the bottom.",
+    "example": "A copper wire, the air around it and your own hand are all matter.",
+    "art": "A copper wire, a glass of air and a hand, each with a small label."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 20,
+   "item": {
+    "term": "Space",
+    "meaning": "The room where things are, and where a magnet's pull can reach. Scientists use the word exactly, but nobody can say finally what space is.",
+    "example": "A compass needle turns when a magnet is brought into the space around it, even with nothing touching.",
+    "art": "A bar magnet with a compass beside it and a dotted ring around the magnet."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

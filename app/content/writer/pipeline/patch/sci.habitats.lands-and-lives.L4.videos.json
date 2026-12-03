@@ -1,0 +1,5 @@
+{"unit": "sci.habitats.lands-and-lives.L4", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "In India's driest region, Water Harvesting is the only option: Thar Diaries", "channel": "Down To Earth", "mins": 4, "youtube": "3_CzN-R3WkA", "why": "To see how families in the Thar desert catch and store every drop of rain."}},
+{"op": "set", "path": "videos.1", "value": {"title": "Can ice stupas solve the water crisis in the Himalayan Desert?", "channel": "BBC News", "mins": 4, "youtube": "kptgonELj00", "why": "To see how villagers in Ladakh build ice towers in winter to keep water for spring sowing."}},
+{"op": "set", "path": "videos.2", "value": {"title": "Meghalaya. Living Root Bridges.", "channel": "Thirsty Universe", "mins": 4, "youtube": "1H0qTm7wNjk", "why": "To see living root bridges in Meghalaya, grown over many years by the people who tend them."}}
+]}

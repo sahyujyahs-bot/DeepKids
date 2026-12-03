@@ -1,0 +1,261 @@
+{
+ "unit": "sci.the-very-small.inside-the-atom.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Nobody has ever looked inside an atom with their eyes, so how do we know what is in there? In this lesson you find the shape of a hidden thing by rolling marbles at it. Hans Geiger, Ernest Marsden and Ernest Rutherford used the same idea to find the atom's centre. You meet the three parts of an atom, the protons, neutrons and electrons, and learn how tiny the centre is. You also learn why the well-known drawing of an atom, with balls going round like planets, is a useful picture that is not quite true."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.1",
+   "value": "I can find the shape of a hidden thing from the way marbles bounce off it. I can explain how this is like the gold foil test."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.explanation",
+   "value": "Kanada taught that everything is built of paramanu, pieces too small to see that cannot be divided or destroyed. Later teachers of his school said that they join in twos and threes to make the things we see. Scholars do not agree on when he lived."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "The nucleus is between about ten thousand and one lakh times narrower than the atom, yet it holds more than 99.9 per cent of the atom's mass."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Many books say that an atom is mostly empty space. In one way that is true. Nearly all the mass sits in the tiny nucleus. But the rest of the atom is not a hollow with nothing in it. The electrons are spread through it, and their electric charge fills it. That is a large part of why your hand does not sink through the table. The electrons at the surface of your hand and the electrons at the surface of the table repel each other. So 'empty' is a word to use with care."
+  },
+  {
+   "op": "append_text",
+   "path": "explanations.7.description",
+   "text": " A word of care: science has no final definition of 'space' either. We use it for the room in which things sit and move, and physicists still argue about what space itself is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "In the early 1940s in Calcutta, Bibha Chowdhuri and Debendra Mohan Bose put photographic plates up in the hills near Darjeeling. They found tracks of particles like Yukawa's. Wartime shortages kept them from getting better plates. In 1947 a team in England led by Cecil Powell, using better plates, was credited with the find. Historians still discuss how far the Calcutta tracks showed the same particle. Many say that Chowdhuri's work deserves more credit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "A map of where a street dog is most often found tells you where to look. It does not tell you where she is this minute. The electron cloud is a map of that kind."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "The waste stays harmful for a very long time and must be stored safely for thousands of years. Accidents are rare but serious. They ask that every power station be open about how safe it is, and some prefer other sources of electricity."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "A beam of electrons can make ripples of bright and dark, as water waves do."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 1927 Clinton Davisson and Lester Germer in the United States, and George Paget Thomson in Scotland, sent electrons at thin crystals. The electrons spread into rings of bright and dark, as waves do. J. J. Thomson had found the electron as a particle. His son showed that it also acts as a wave."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 1938 Otto Hahn and Fritz Strassmann found barium after firing neutrons at uranium. Lise Meitner, with her nephew Otto Frisch, explained that the uranium nucleus had split in two. The Nobel Prize for this went to Hahn alone. Many historians say that Meitner's part was undervalued. Joining of light nuclei is what powers the Sun."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.text",
+   "value": "Every second, cosmic rays from far away pass through each of us."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Cosmic rays are fast particles from space. Detectors on mountains, in balloons and deep in mines count them. Indian physicists ran detectors deep in the Kolar Gold Fields in Karnataka for many years to study them."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.7.q",
+   "value": "If most of what makes you heavy is energy in motion, in what sense are you a solid thing?"
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your body is made of about seven thousand million million million million atoms. Every one is built from the same three kinds of particle as a stone or a star. Most of your mass is energy moving inside protons. You are not so much a statue as a pattern that keeps going."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The inside of the atom teaches two things at once. The first is that everything is made of the same few parts. So the line between you and the rest of the world is not a line in the material. The second is that we know the world only by what comes back when we reach towards it, as you knew the hidden shape. The knower is always part of the meeting. Consciousness is the ground from which the particles, the meeting and the knower arise. Many scientists do not take that last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The inside of the atom teaches two things at once. The first is that everything is made of the same few parts. So the line between you and the rest of the world is not a line in the material. The second is that we know the world only by what comes back when we reach towards it, as you knew the hidden shape. The knower is always part of the meeting. Some traditions go one step further. They say that consciousness is the ground from which the particles, the meeting and the knower arise. Science has no test for that step, and many scientists do not take it. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "Everything we can see and touch is built from pieces too small to see, which later teachers of his school said join in pairs and threes. We know of them by reasoning from what we can see."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "The physicist Werner Heisenberg wrote in the 1950s that what we observe is nature as our way of questioning shows it. It is not nature apart from our questions."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Ask your child to close their eyes. Put a small safe object from the kitchen in their hands, such as a spoon or a lemon. Say: 'Do not guess the name yet. For three slow breaths, only notice what comes back to your fingers: cold or not, heavy or light, smooth or rough.' Wait. Then say: 'Now open your eyes and look at it for three breaths. Notice that light is coming off it into your eyes.' Wait. Then ask: 'Which told you more about what it really is, your fingers or your eyes?' Do not answer for them."
+  },
+  {
+   "op": "set",
+   "path": "story.text.18",
+   "value": "Ammini chechi had been listening from her desk. 'When I was at school,' she said, 'the teacher drew an atom on the board. A dot in the middle and rings round it. I asked her who had seen it. She said nobody had. Three scientists in England threw tiny particles at gold and watched how they bounced, and drew the rest.' She laughed. 'I thought that was cheating. Now I have watched you two for a morning, and I think it is the only way there is.'"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The marbles are always rolled the same gentle speed from marked spots, and from the same distance, on a flat floor. The object stays in one place and the board stays on the same four books. Every spot is rolled once. Any spot where the marble does not go straight through is rolled twice more, because one roll can be a fluke. The helper who hides the object keeps it secret until the very end."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The marbles are always rolled the same gentle speed from marked spots, and from the same distance, on a flat floor. The object stays in one place and the board stays on the same four books, which sit only at its corners. Every spot is rolled once. Any spot where the marble does not go straight through is rolled twice more, because one roll can be a fluke. The helper who hides the object keeps it secret until the very end."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.results_table",
+   "value": [
+    "Side of the board",
+    "Spot (1 to 10)",
+    "Roll 1 (straight, back, left, right)",
+    "Roll 2 (only if roll 1 was not straight)",
+    "Roll 3 (same)"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Lay the paper on a smooth floor. Put one book under each corner of the board, with only about 5 centimetres of each book under it, so that the middle of every side stays open. The board should rest about 3 centimetres above the paper. Draw round the board. Then mark 10 start spots along each side, in a row centred on the middle of that side. Put them about 10 centimetres from the board and 2 centimetres apart. Number them 1 to 10."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "The gap under the board must be wider than a marble. Test it with one marble before you begin. The spots should lie along a line parallel to each side. With spots 2 centimetres apart, an object about 5 centimetres wide is met by 2 or 3 spots on each side. A smaller object is hard to draw. A smooth floor makes the marbles roll straight."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Roll from sides 1 and 2. At each spot, roll a marble once, gently along a ruler, towards the board. Watch where it comes out. Mark a tick if it goes straight through. Mark an arrow if it comes back or turns. Roll twice more from every spot where it came back or turned."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.kid",
+   "value": "Roll from spots 1 to 10 on two sides. Roll each spot once. Mark what the marble does. Roll twice more where it came back or turned."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Do the same from sides 3 and 4. The marbles that came back or turned in the first two sides will help you to guess where the object is. Roll twice more from every spot where a marble came back or turned."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "The Hidden Shape: what is under the board? A grown-up or a second child hides one flat-sided object (a round steel lid, a matchbox, a triangular block or an eraser) under the middle of a large stiff board or tray raised on four books, so that marbles can roll under it but nobody can see in. First guess the shape with a reason before rolling anything. Then roll a marble under the board from a marked spot on one side, and mark on paper where it comes out. Do this from at least ten spots on each of the four sides, one roll from each spot, and two more from any spot where the marble comes back or turns, because one roll can be a fluke. Marbles that pass straight through show where the object is not. Marbles that come back or turn show where an edge is and which way it faces. Draw the shape, then roll twenty more times and improve the drawing, and only then look. A round object should send marbles off at many angles, and a flat side should send them back the same way each time. Backup if there are no marbles: use whole dry chickpeas or small rubber balls. What the test cannot show: real atoms repel the particles without touching them, and the nucleus is far smaller for its atom than any object under a board. Marbles are a choking risk for children under five."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.2.item",
+   "value": "one flat-sided object at least 1.5 centimetres tall and about 5 centimetres wide, kept secret: a round steel lid, a matchbox, a triangular block or an eraser"
+  },
+  {
+   "op": "insert",
+   "list": "games.0.printables.4.items",
+   "after": 5,
+   "item": "Atom 7. Element and points: ____"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11",
+   "value": {
+    "t": "truefalse",
+    "p": "J. J. Thomson found the electron by looking at atoms through a very strong microscope.",
+    "a": false,
+    "why": "False. Nobody can see atoms with an ordinary microscope. Thomson bent a glowing beam with magnets and charged plates and worked out what it was made of.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.context",
+   "value": "This sheet checks three things. Do you know the parts of an atom? Can you find a hidden thing from what bounces off it? Do you know how small the nucleus is?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.a",
+   "value": "Examples: do electrons and quarks have parts? What is electric charge? Why is there so little antimatter? Why does one nucleus change now and not later?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "A marble rolled under the board comes out on the far side, 20 centimetres to the left of where you aimed. What does that suggest?",
+    "opts": [
+     "The board is too high",
+     "The marble hit a slanting side or a corner of the hidden object",
+     "The hidden object has only flat sides facing the marble head-on"
+    ],
+    "a": 1,
+    "why": "A marble that hits a slanting side or a corner is turned off its path. A marble that hits a flat side head-on comes straight back. A high board would not turn it.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10",
+   "value": {
+    "t": "mcq",
+    "p": "Why do the electrons of a big atom not all sit in the lowest level?",
+    "opts": [
+     "They push each other too hard to stay together",
+     "The nucleus pushes them out",
+     "No two electrons can share one state, so the others must fill higher levels"
+    ],
+    "a": 2,
+    "why": "The exclusion principle says that two electrons cannot be in exactly the same state. The lowest level takes two, and the rest stack up above them.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.a",
+   "value": "Answers vary. A strong answer asks for a test whose result differs between the views. Tests so far give the same result for all three, so no view is marked right."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts.2",
+   "value": "Stop, because rolls can never help"
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "Some smoke alarms hold a tiny sealed radioactive source. Smoke changes a small flow of charge in the alarm and sets it off. Never take an alarm apart."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "A proton is built from three quarks: two ups and a down. A neutron is built from three quarks: one up and two downs. An up quark has a charge of plus two-thirds, and a down quark has minus one-third. Add the charges of each. What are the totals?"
+  },
+  {
+   "op": "set",
+   "path": "maths.2.problem",
+   "value": "A line of ten million atoms, side by side, is one millimetre long. A hair is about 0.1 millimetre across. About how many atoms in a row would cross a hair? How many would make a line one metre long?"
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Added in review: Davisson and Germer 1927 and G. P. Thomson's electron diffraction (Nobel 1937 shared); Keeladi dates are discussed by archaeologists; the Chowdhuri and Meitner credit statements are kept cautious and should be checked against a history of science"
+  }
+ ]
+}

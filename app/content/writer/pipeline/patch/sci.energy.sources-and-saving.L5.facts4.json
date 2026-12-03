@@ -1,0 +1,28 @@
+{
+ "unit": "sci.energy.sources-and-saving.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1",
+   "value": {
+    "who": "Families of the Biligiriranga hills in Karnataka, among them the Soliga people, and the forest department",
+    "explanation": "Soliga and other families there cook with forest wood. Since 1987, cutting standing trees for fuel has been banned in the sanctuary, and the fuelwood that is collected comes from trees that died on their own or were broken by wind or elephants. In this way of thinking, a source is renewable only if people take no more than the forest gives back."
+   }
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Divide all the electricity India uses in a year by the number of people. Each person's share is about 1,300 units. The world's average share is nearly three times that. By the usual account, the United States uses about 12,700 units, many times India's. Inside India the gap is as wide. One home runs three air conditioners. Another has one bulb, and some have had to study by a kerosene lamp. Yet floods, heat waves and failed rains from a hotter Earth strike poor families hardest. So saving energy is a different duty for different people."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. Nothing here was tried by hand. The Ice Keeper Test is a design on paper: the wrapped cube should usually last clearly longer, but times depend on the room and the wrap, so no measured numbers are given. No hands-on idea uses mains electricity or a flame. Reading the numbers printed on appliances and on a bill is looking only. Figures are given as 'about'; the facts were checked on 3 Dec 2026. No quiz answer should rest on a fact in the verify list. The story's prices and savings are invented and marked so in its note."
+  }
+ ]
+}
