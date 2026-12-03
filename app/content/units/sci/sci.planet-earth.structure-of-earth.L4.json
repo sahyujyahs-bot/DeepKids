@@ -2819,31 +2819,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How earthquake waves show what is inside the Earth",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see P and S waves cross the Earth and the shadow that the liquid outer core casts.",
-   "check": "Not yet chosen. Find an explainer that shows both wave types and the S-wave shadow, and preview it first."
+   "title": "Seismic Shadow Zones—Introduction to P & S wave shadow zones",
+   "channel": "IRIS Earthquake Science",
+   "mins": 2,
+   "youtube": "7eeqzRUg4DU",
+   "why": "To see P and S waves cross the Earth, and the shadow on the far side that shows the liquid outer core."
   },
   {
-   "title": "Inge Lehmann and the Earth's inner core",
-   "channel": "to be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear how Inge Lehmann read faint waves in 1936 and found the solid inner core.",
-   "check": "Not yet chosen. Look for a film that names her, and check that it says the inner core is solid and the outer core liquid. Preview it first."
+   "title": "Icons In Discovery: Inge Lehmann | AGU",
+   "channel": "AGU",
+   "mins": 3,
+   "youtube": "w2Tj-8FJFeY",
+   "why": "To hear how Inge Lehmann read faint earthquake waves and found the solid inner core."
   },
   {
-   "title": "How India collided with Asia and made the Himalayas",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the Indian plate move north and push up the mountains, with its speed in centimetres a year.",
-   "check": "Not yet chosen. Look for a film that gives the speed as a few centimetres a year and says the Himalayas are still rising. Preview it first."
+   "title": "Collision of India & Tectonic Evolution of SE Asia - CR Scotese",
+   "channel": "Christopher Scotese",
+   "mins": 3,
+   "youtube": "UkDzSZfWFAQ",
+   "why": "To see India move north across the map and push into Asia, building the Himalayas over millions of years."
   }
  ],
  "buy": [

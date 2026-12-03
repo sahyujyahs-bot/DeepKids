@@ -665,9 +665,9 @@ The trays went on sounding like rain.
    **Answer:** False. *Why:* False. Every protein, short or long, is built from the same twenty kinds. A longer chain uses the kinds in a longer order.
 
 ## Videos
-- **Biomolecules: carbohydrates, lipids, proteins and nucleic acids** (To be found, 8 min) id `to find`: To see the four families of molecules and the small units that build the chains. *Check:* Search for a clear, short video on the four families. Not yet chosen.
-- **How a protein folds and why shape matters** (To be found, 6 min) id `to find`: To see a chain of amino acids fold into a working shape. *Check:* Search for a video on protein folding. Not yet chosen.
-- **From DNA to protein: transcription and translation** (To be found, 7 min) id `to find`: To see an RNA copy read by a ribosome, three letters at a time. *Check:* Search for a short video on how a ribosome reads RNA. Not yet chosen.
+- **Biomolecules (Updated 2023)** (Amoeba Sisters, 8 min) id `1Dx7LDwINLU`: To see the four families of molecules, and the small units that link together to build each chain. *Check:* 
+- **Protein Structure and Folding** (Amoeba Sisters, 8 min) id `hok2hyED9go`: To see a chain of amino acids fold into a working shape, and why the shape matters. *Check:* 
+- **From DNA to protein - 3D** (yourgenome, 3 min) id `gG7uCskUOrA`: To see how the instructions in DNA are copied and then used to build a protein. *Check:* 
 
 ## Quiz
 1. (mcq) A molecule from a deep-sea microbe does not mix with water and stores energy. Which family fits best?  

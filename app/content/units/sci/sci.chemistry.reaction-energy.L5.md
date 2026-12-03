@@ -686,9 +686,9 @@ The edge of the Sun came over the coconut palms. The leaves on the water began t
    **Answer:** Break 500 units, make 420 units. *Why:* An endothermic reaction pays back less than it costs, and 420 - 500 = -80 means 80 units of heat are taken in. The first gives out 150. The third gives out none.
 
 ## Videos
-- **Exothermic and endothermic reactions with everyday examples** (To be found, 5 min) id `to find`: To see a reaction that gives out heat and one that takes it in, with a thermometer. *Check:* Search for a short, clear video that shows a thermometer in both kinds of reaction. Not yet chosen.
-- **Activation energy and the energy hill** (To be found, 6 min) id `to find`: To see why even a reaction that gives out heat can wait for a spark. *Check:* Search for a short video with an energy diagram. Not yet chosen.
-- **How a cell gets energy: respiration and ATP** (To be found, 7 min) id `to find`: To see the staircase of small steps by which a cell uses glucose and oxygen. *Check:* Search for a clear video on respiration and ATP. Not yet chosen.
+- **What Are Endothermic & Exothermic Reactions | Chemistry** (FuseSchool, 4 min) id `eJXL0IrbtqE`: To see a reaction that gives out heat and one that takes heat in, and what each does to the things around it. *Check:* 
+- **Activation Energy** (Bozeman Science, 5 min) id `YacsIU97OFc`: To see why a reaction that gives out heat can still need a spark, using a drawing of the energy hill. *Check:* 
+- **Cellular Respiration (UPDATED)** (Amoeba Sisters, 9 min) id `eJ9Zjc-jdys`: To see how a cell joins glucose with oxygen in small steps to make ATP, the energy the body uses. *Check:* 
 
 ## Quiz
 1. (mcq) A student stirs two powders into water. The thermometer falls from 26 to 22 degrees Celsius. What kind of change is it?  

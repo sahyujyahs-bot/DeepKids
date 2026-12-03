@@ -3050,31 +3050,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The Doppler effect explained with a moving source",
-   "channel": "To be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see waves crowd up in front of a moving source and stretch out behind it.",
-   "check": "Search for a short, clear video with moving rings. Not yet chosen."
+   "title": "The Doppler Effect explained visually",
+   "channel": "ScienceClic English",
+   "mins": 3,
+   "youtube": "Ur3F-JLdq_Q",
+   "why": "To see waves crowd up in front of a moving source and stretch out behind it, as a drawing."
   },
   {
-   "title": "Redshift and the expanding universe",
-   "channel": "To be found",
-   "mins": 7,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a shift in a galaxy's light shows that the galaxy is moving away.",
-   "check": "Search for a short video about redshift and the balloon model. Not yet chosen."
+   "title": "What is REDSHIFT?",
+   "channel": "Astronomic",
+   "mins": 3,
+   "youtube": "ikgRZt1BSyk",
+   "why": "To see how a shift in the light of a distant galaxy tells us that the galaxy is moving away."
   },
   {
-   "title": "Mach cones and sonic booms",
-   "channel": "To be found",
+   "title": "The sonic boom problem - Katerina Kaouri",
+   "channel": "TED-Ed",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a cone of waves forms behind something faster than sound.",
-   "check": "Search for a video with a ripple tank or an animation of a cone. Not yet chosen."
+   "youtube": "JO4_VHM69oI",
+   "why": "To see why a plane faster than sound makes a cone of shock waves, and how engineers try to make the boom quieter."
   }
  ],
  "buy": [

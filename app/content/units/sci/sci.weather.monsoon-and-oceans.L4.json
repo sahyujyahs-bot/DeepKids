@@ -2977,31 +2977,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How the Indian monsoon works",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the southwest wind cross the Equator and meet the Western Ghats, with the two branches over India.",
-   "check": "Not yet chosen. Find an explainer that names the Somali jet, the two branches and the dates, and preview it first."
+   "title": "What is a monsoon? | Met Office - Learn About Weather",
+   "channel": "Met Office - Learn About Weather",
+   "mins": 7,
+   "youtube": "lpeVqICLTig",
+   "why": "To see what a monsoon is, a wind that reverses with the seasons, and how land and sea heat differently to drive it."
   },
   {
-   "title": "Rain shadows: why one side of a mountain is wet and the other dry",
-   "channel": "to be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see moist air rise, cool and rain on one slope, and a dry area on the far side.",
-   "check": "Not yet chosen. Look for an explainer with a cross-section drawing, and check that it names cooling air and not a squeezing mountain."
+   "title": "Rain Shadow Effect - 2 Minute Geology",
+   "channel": "Nick Zentner",
+   "mins": 4,
+   "youtube": "VOMDaoG0DlM",
+   "why": "To see moist air rise over a mountain, cool and rain on the windward side, and leave the far side dry."
   },
   {
-   "title": "El Niño and La Niña explained",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how warm water moving across the Pacific changes where the rain falls, including over India.",
-   "check": "Not yet chosen. Look for a film that says El Niño changes the odds of a weak monsoon and does not make it certain, and preview it first."
+   "title": "El Niño 101 | National Geographic",
+   "channel": "National Geographic",
+   "mins": 3,
+   "youtube": "d6s0T0m3F8s",
+   "why": "To see how a warm patch of the Pacific Ocean can change the rain that falls in other parts of the world."
   }
  ],
  "buy": [

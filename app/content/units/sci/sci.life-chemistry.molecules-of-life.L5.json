@@ -3074,31 +3074,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Biomolecules: carbohydrates, lipids, proteins and nucleic acids",
-   "channel": "To be found",
+   "title": "Biomolecules (Updated 2023)",
+   "channel": "Amoeba Sisters",
    "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the four families of molecules and the small units that build the chains.",
-   "check": "Search for a clear, short video on the four families. Not yet chosen."
+   "youtube": "1Dx7LDwINLU",
+   "why": "To see the four families of molecules, and the small units that link together to build each chain."
   },
   {
-   "title": "How a protein folds and why shape matters",
-   "channel": "To be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a chain of amino acids fold into a working shape.",
-   "check": "Search for a video on protein folding. Not yet chosen."
+   "title": "Protein Structure and Folding",
+   "channel": "Amoeba Sisters",
+   "mins": 8,
+   "youtube": "hok2hyED9go",
+   "why": "To see a chain of amino acids fold into a working shape, and why the shape matters."
   },
   {
-   "title": "From DNA to protein: transcription and translation",
-   "channel": "To be found",
-   "mins": 7,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see an RNA copy read by a ribosome, three letters at a time.",
-   "check": "Search for a short video on how a ribosome reads RNA. Not yet chosen."
+   "title": "From DNA to protein - 3D",
+   "channel": "yourgenome",
+   "mins": 3,
+   "youtube": "gG7uCskUOrA",
+   "why": "To see how the instructions in DNA are copied and then used to build a protein."
   }
  ],
  "buy": [

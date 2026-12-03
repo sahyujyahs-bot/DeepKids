@@ -34,7 +34,8 @@
    ],
    "one_view": "What counts as a fossil is a matter of definition that palaeontologists share. The age limit of about 10,000 years is a convention and not a sharp line.",
    "art": "Four small fossils in a row: a stone bone, a coiled shell, a three-toed footprint in rock and a leaf print on a split piece of coal.",
-   "context": "This card says what a fossil is and separates body fossils from trace fossils."
+   "context": "This card says what a fossil is and separates body fossils from trace fossils.",
+   "perspectives": []
   },
   {
    "concept": "How a bone turns to stone: burial, water and minerals",
@@ -48,7 +49,8 @@
    ],
    "one_view": "The steps of permineralisation have been studied in fossils of every age and copied in laboratories, and are agreed.",
    "art": "Four panels: an animal's body on a riverbank, mud covering the skeleton, layers piling up with water seeping down, and a stone skeleton inside rock.",
-   "context": "This card gives the usual way a bone, shell or tree trunk becomes a fossil."
+   "context": "This card gives the usual way a bone, shell or tree trunk becomes a fossil.",
+   "perspectives": []
   },
   {
    "concept": "Moulds, casts, footprints, amber and ice: other ways to become a fossil",
@@ -108,7 +110,8 @@
    ],
    "one_view": "The ordering of layers and the use of index fossils have been tested wherever people have dug and drilled, and are agreed.",
    "art": "A cliff face of four coloured layers, each holding a different shell shape, with a stack of dated newspapers drawn beside it.",
-   "context": "This card explains how the order of rock layers gives the order of past life."
+   "context": "This card explains how the order of rock layers gives the order of past life.",
+   "perspectives": []
   },
   {
    "concept": "Putting years on rocks: clocks made of atoms",
@@ -122,7 +125,8 @@
    ],
    "one_view": "The steady rates of these atomic changes have been measured for over a century, and independent methods agree, so the ages are accepted science.",
    "art": "A row of 16 dots, with 8 changed colour after one half-life, 12 after two and 14 after three, beside a layer of grey ash between two fossil layers.",
-   "context": "This card explains how scientists know the ages of rocks and fossils in years."
+   "context": "This card explains how scientists know the ages of rocks and fossils in years.",
+   "perspectives": []
   },
   {
    "concept": "Deep time in plain terms: three great eras of large, visible life",
@@ -186,7 +190,8 @@
    ],
    "one_view": "The features that define the dinosaur group are agreed among palaeontologists, though the exact branching at the base of the family tree is still being revised.",
    "art": "A lizard with legs sprawled to the sides beside a small dinosaur with legs straight under the hips, and outlines of a plesiosaur and a pterosaur marked 'not dinosaurs'.",
-   "context": "This card says what makes an animal a dinosaur, and which famous ancient reptiles were not."
+   "context": "This card says what makes an animal a dinosaur, and which famous ancient reptiles were not.",
+   "perspectives": []
   },
   {
    "concept": "India's dinosaurs and fossil sites",
@@ -200,7 +205,8 @@
    ],
    "one_view": "These finds are described in published scientific papers and held in Indian museums and institutes.",
    "art": "A map of India with small drawings at Jabalpur, Telangana, Balasinor, Ariyalur, Thiruvakkarai and the Siwalik hills showing a bone, a long-necked dinosaur, eggs, an ammonite, a stone log and a giant tortoise.",
-   "context": "This card names the main dinosaur and fossil sites of India and the people who found them."
+   "context": "This card names the main dinosaur and fossil sites of India and the people who found them.",
+   "perspectives": []
   },
   {
    "concept": "The same fossils on far-apart lands show that the continents were once joined",
@@ -237,7 +243,8 @@
    ],
    "one_view": "The feathered fossils are real objects held in museums and studied by many teams, and their meaning is accepted by nearly all palaeontologists. The one well-known dissent is given in the next card.",
    "art": "A slab of pale stone holding a small skeleton with a long tail, clawed hands and clear feather prints fanned out from the arms and tail.",
-   "context": "This card tells how fossil finds linked birds to dinosaurs, and who found them."
+   "context": "This card tells how fossil finds linked birds to dinosaurs, and who found them.",
+   "perspectives": []
   },
   {
    "concept": "A bird is a living dinosaur",
@@ -324,7 +331,8 @@
    ],
    "one_view": "That a large asteroid struck at this time is accepted by almost all scientists. How much of the extinction the asteroid caused is debated, and has its own card.",
    "art": "A cliff section with a thin dark line between lower layers holding dinosaur bones and upper layers without, and a small inset of a crater on the coast of Mexico.",
-   "context": "This card gives the evidence that an asteroid struck the Earth at the end of the age of non-bird dinosaurs."
+   "context": "This card gives the evidence that an asteroid struck the Earth at the end of the age of non-bird dinosaurs.",
+   "perspectives": []
   },
   {
    "concept": "The Deccan Traps: India's giant lava flows of the same time",
@@ -338,7 +346,8 @@
    ],
    "one_view": "The size and age of the Deccan Traps are measured and agreed. Their part in the extinction is the debated question of the next card.",
    "art": "A stepped hillside of the Western Ghats showing dark horizontal bands of lava rock, with a cave temple cut into one band.",
-   "context": "This card describes the Deccan lava flows and why they matter to the story of the extinction."
+   "context": "This card describes the Deccan lava flows and why they matter to the story of the extinction.",
+   "perspectives": []
   },
   {
    "concept": "Asteroid, volcanoes or both? How much each did is debated",
@@ -688,6 +697,9 @@
    "Schweitzer from 2005; Kaye 2008; Adrienne Mayor 2000; Witton and Hing 2024; Sakamoto 2016; Condamine 2021; Bonsor 2020.",
    "Xenophanes; Shen Kuo in the 1000s CE; Ibn Sina; Gould's 'Wonderful Life', 1989.",
    "The Buddha's teaching on impermanence; Tirukkural chapter on impermanence; Puranic cycles of time (all paraphrased, no verse numbers).",
+   "Picture book 'Stone Girl, Bone Girl' by Laurence Anholt: title, author and price in the buy list.",
+   "Picture book 'Stone Girl, Bone Girl' by Laurence Anholt: title, author and price in the buy list.",
+   "Picture book 'Stone Girl, Bone Girl' by Laurence Anholt: title, author and price in the buy list.",
    "Picture book 'Stone Girl, Bone Girl' by Laurence Anholt: title, author and price in the buy list."
   ],
   "flashcard_words": [
@@ -890,13 +902,13 @@
   },
   {
    "term": "Paleozoic",
-   "meaning": "The era from about 540 to 250 million years ago. The name means 'old life'.",
+   "meaning": "The era from about 540 million years ago to about 250 million years ago. The name means 'old life'.",
    "example": "Fish, the first forests, insects and the first four-legged animals on land belong to this era.",
    "art": "A fern forest beside a swamp with a fish in the water."
   },
   {
    "term": "Mesozoic",
-   "meaning": "The era from about 250 to 66 million years ago. The name means 'middle life'.",
+   "meaning": "The era from about 250 million years ago to about 66 million years ago. The name means 'middle life'.",
    "example": "The great reptiles, among them the dinosaurs, lived in this era.",
    "art": "A long-necked dinosaur beside a fern tree."
   },
@@ -952,7 +964,7 @@
    "term": "Feather",
    "meaning": "A light, strong growth on the skin of birds and of some dinosaurs, made of the same material as hair and nails.",
    "example": "A crow's feathers keep in heat, and the long ones also help her to fly.",
-   "art": "A black crow feather with its fine edges."
+   "art": "A black crow feather with fine, soft edges."
   },
   {
    "term": "Wishbone",
@@ -1004,7 +1016,7 @@
   },
   {
    "term": "Iridium",
-   "meaning": "A silvery metal that is rare on the Earth's surface and more common in asteroids.",
+   "meaning": "A silvery metal that is rare on the Earth's surface but common in asteroids.",
    "example": "A thin clay layer rich in iridium, found all round the world, is a clue to the asteroid.",
    "art": "A thin band of clay between two layers of rock."
   },
@@ -1174,11 +1186,11 @@
      "title": "3 era labels",
      "items": [
       {
-       "f": "PALEOZOIC. Old life. About 540 to 250 million years ago.",
+       "f": "PALEOZOIC. Old life. From about 540 million years ago to about 250 million years ago.",
        "b": "Oldest. Lay this label on the left."
       },
       {
-       "f": "MESOZOIC. Middle life. About 250 to 66 million years ago.",
+       "f": "MESOZOIC. Middle life. From about 250 million years ago to about 66 million years ago.",
        "b": "Middle. Lay this label in the middle."
       },
       {
@@ -1370,7 +1382,7 @@
     {
      "id": "s1",
      "mins": 5,
-     "do": "A grown-up cuts a soft kitchen sponge into three equal pieces, each about 4 centimetres long, 3 centimetres wide and 2 centimetres thick. Lay the pieces side by side to check that they match. Mark one corner of each with a pen: one dot, two dots and three dots.",
+     "do": "A grown-up cuts a soft kitchen sponge into three equal pieces. Each is about 4 centimetres long, 3 centimetres wide and 2 centimetres thick. Lay the pieces side by side to check that they match. Mark one corner of each with a pen: one dot, two dots and three dots.",
      "say": "We cut three matching pieces from one sponge. Then any difference we see later can come only from the salt, and not from the sponge.",
      "kid": "A grown-up cuts three equal pieces. Mark them with one, two and three dots.",
      "adult": true,
@@ -1397,7 +1409,7 @@
     {
      "id": "s3",
      "mins": 8,
-     "do": "Set out three plastic cups and mark them with one, two and three dots. Pour half a tumbler of water, about 100 millilitres, into each. Leave cup 1 as plain water. Stir 1 level teaspoon of salt into cup 2. Into cup 3, stir in salt one teaspoon at a time, stirring for a full minute after each, until some grains stay at the bottom and will not dissolve. This takes about 6 teaspoons. Do not taste any of the water.",
+     "do": "Set out three plastic cups and mark them with one, two and three dots. Pour half a tumbler of water, about 100 millilitres, into each. Leave cup 1 as plain water. Stir 1 level teaspoon of salt into cup 2. Into cup 3, stir in salt one teaspoon at a time. Stir for a full minute after each spoon. Stop when some grains stay at the bottom and will not dissolve. This takes about 6 teaspoons. Do not taste any of the water.",
      "say": "Cup 3 holds as much salt as the water can carry. The salt seems to vanish, but it is still there. What do you think the salt does when it goes into the water?",
      "kid": "Make plain water, weak salt water and strong salt water. Do not taste them.",
      "adult": false,
@@ -1467,7 +1479,7 @@
       }
      ],
      "think": "A real bone turns to stone over thousands to millions of years. What is the same in this test, and what is very different?",
-     "parent": "What the test cannot tell us: salt crystals are not stone, and real fossils are made by minerals such as silica or calcite, in the ground, over a very long time. This test models only the step in which minerals fill spaces. If all three feel alike, do not change the answer. That is a real result. Try again with three equal folded squares of thick cotton cloth and the same steps, or use thicker pieces and more days. Cloth that holds strong salt usually dries stiffer."
+     "parent": "What the test cannot tell us: salt crystals are not stone, and real fossils are made by minerals such as silica or calcite, in the ground, over a very long time. This test models only the step in which minerals fill spaces. If all three feel alike, do not change the answer. That is a real result. Try again with three equal folded squares of thick cotton cloth and the same steps, or use thicker pieces and give them extra days. Cloth that holds strong salt usually dries stiffer."
     }
    ]
   }
@@ -1508,7 +1520,7 @@
      "what": "Make the dough, press an object in to make a mould, then make a cast from the mould and compare."
     }
    ],
-   "record": "Draw your object, its mould and its cast side by side. Mark with an arrow a place where the object is raised, a place where the mould is hollow and the same place on the cast.",
+   "record": "Draw your object, the mould and the cast side by side. Mark with an arrow a place where the object is raised, a place where the mould is hollow and the same place on the cast.",
    "setup": [
     {
      "art": "A bowl of atta, salt and water being mixed into a soft dough by a child's hands.",
@@ -1878,7 +1890,7 @@
     {
      "id": "a4s3",
      "mins": 5,
-     "do": "Read the label aloud. Ask whether anything important is missing. Then ask your child to name two other people who might also deserve a name on a label, such as someone who dug the fossil out, wrapped it or paid for the work.",
+     "do": "Read the label aloud. Ask whether anything important is missing. Then ask your child to name two other people who might deserve a name on a label. They could be people who dug the fossil out, wrapped it or paid for the work.",
      "say": "Read your label to me. Would a visitor know who found the fossil? Who else helped to bring a fossil to a museum?",
      "kid": "Read your label aloud. Is the finder's name clear? Who else helped?",
      "adult": false,
@@ -1997,7 +2009,7 @@
       }
      ],
      "think": "The dinosaur line did not end 66 million years ago. Where would you put the birds on your string?",
-     "parent": "0.3 million divided by 10 million is 0.03. A pen dot is about 0.5 millimetres wide, so the dot is bigger than the span of our species on the string."
+     "parent": "We use the word time for how long something lasts, measured by a clock or by the half-lives of atoms. Science has no final answer to what time itself is, and nobody knows yet. Ask your child what they think time is. 0.3 million divided by 10 million is 0.03. A pen dot is about 0.5 millimetres wide, so the dot is bigger than the span of our species on the string."
     }
    ]
   }
@@ -2175,7 +2187,7 @@
    "title": "The fossil jacket: carry a fragile fossil safely",
    "mins": 35,
    "context": "This is a design problem. A fragile fossil bone breaks easily, so fossil hunters wrap it in a hard jacket before they carry it away. You use a biscuit as the fossil and invent a jacket that keeps it whole through a drop test.",
-   "problem": "Carry a fragile 'fossil', a plain biscuit, across the room and set it in a box so that it survives a drop of 20 centimetres onto a folded towel without breaking.",
+   "problem": "Make a jacket for a fragile 'fossil', a plain biscuit. The biscuit must not break when dropped from 20 centimetres onto a folded towel.",
    "constraints": [
     "Use only things from home, with a plain biscuit as the fossil.",
     "The jacket may use paper, cloth strips, flour paste and a box, but not tape or glue.",
@@ -2243,7 +2255,7 @@
     {
      "id": "ch1s3",
      "mins": 12,
-     "do": "Try the creative fix. Mix 3 tablespoons of atta with water into a thick paste like cream. Dip strips of cloth into the paste and wrap the third biscuit in 3 or 4 layers. Put it on a plate in a warm, airy place and leave it for 2 to 3 hours, until it is hard to the touch.",
+     "do": "Try the creative fix. Mix 3 tablespoons of atta with water into a thick paste like cream. Dip strips of cloth into the paste and wrap the third biscuit in 3 or 4 layers. Put it on a plate in a warm, airy place. Leave it for 2 to 3 hours, until it is hard to the touch.",
      "say": "Fossil hunters wrap a bone in strips of cloth dipped in plaster, which sets hard like a shell. Our paste is like their plaster. What do you think it will do?",
      "kid": "Dip cloth strips in paste. Wrap the biscuit. Leave it to dry hard.",
      "adult": false,
@@ -2370,7 +2382,7 @@
      "t": "write",
      "p": "Why are there far fewer fossils than animals that ever lived? Give one reason.",
      "lines": 2,
-     "a": "A good answer gives one reason, such as: most bodies are eaten or rot away quickly, a body must be buried fast to be kept, soft parts rarely last, and fossils may be destroyed later or lie where nobody has looked.",
+     "a": "A good answer gives one reason. Most bodies are eaten or rot away fast. A body must be buried quickly to be kept. Soft parts rarely last.",
      "why": "Fossilisation is rare. It needs quick burial and usually hard parts, so the rocks hold only a small sample of past life.",
      "outcome": 1
     },
@@ -2428,7 +2440,7 @@
       }
      ],
      "ask": "Which would you put on the label, or would you name both? What reason would you give?",
-     "a": "Answers vary. A strong answer says why one person, or both, deserves a name. Many people think both should be named, because finding and understanding are both work. Mary Anning did both.",
+     "a": "Answers vary. A strong answer says why one person, or both, deserves a name. Finding and understanding are both work, and Mary Anning did both.",
      "why": "Both views have a real reason. Many fossils in the past were credited only to scholars and not to the finders. Naming everyone who did the work is fair.",
      "outcome": 4
     },
@@ -2462,7 +2474,7 @@
     },
     {
      "t": "count",
-     "p": "Imagine a dry sponge weighs 12 grams. After drying with salt in its holes it weighs 15 grams. How many grams of salt stayed?",
+     "p": "Imagine a dry sponge weighs 12 grams. With salt in its holes it later weighs 15 grams. How much salt stayed?",
      "a": "3",
      "why": "15 minus 12 is 3 grams. The salt stayed in the holes while the water dried. These numbers are imagined to practise the sum, not results from the test.",
      "outcome": 7
@@ -2532,7 +2544,7 @@
       "The first dinosaurs",
       "The Earth forms"
      ],
-     "why": "Our species is about 3 lakh years old, the great dying was 66 million years ago, the first dinosaurs about 230 million years ago and the Earth about 4.5 billion years ago.",
+     "why": "Our species is about 3 lakh years old. The great dying was 66 million years ago. The first dinosaurs came about 230 million years ago, and the Earth formed about 4.5 billion years ago.",
      "outcome": 3
     },
     {
@@ -2580,7 +2592,7 @@
     },
     {
      "t": "write",
-     "p": "Mary Anning sold the fossils she found and also worked out what they were. Was she a collector or a scientist? Give a reason.",
+     "p": "Mary Anning sold fossils and also worked out what they were. Was she a collector or a scientist? Why?",
      "lines": 3,
      "a": "Answers vary. A strong answer gives a reason, for example: she was both, because she found fossils and she also studied bodies and worked out what she had found. Scientists came to ask her, so her knowledge counted.",
      "why": "The two jobs overlap. The reason matters more than which word you pick.",
@@ -2604,7 +2616,7 @@
       }
      ],
      "ask": "What kind of evidence would help to decide between them?",
-     "a": "Answers vary. A good answer asks for more exact dating of the lava flows against the impact, or for records of ancient temperatures in sea mud.",
+     "a": "Answers vary. A good answer asks for more exact dates for the lava flows and the impact, or for records of old sea temperatures.",
      "why": "Scientists still argue about how much each cause did. The timing is too close for the dating methods to separate easily.",
      "outcome": 6
     },
@@ -2663,7 +2675,7 @@
     },
     {
      "t": "count",
-     "p": "On the time string, 1 centimetre stands for 10 million years. How many centimetres from NOW is an event 300 million years ago?",
+     "p": "On the time string, 1 centimetre is 10 million years. How far from NOW is an event 300 million years ago?",
      "a": "30",
      "why": "300 divided by 10 is 30. So the event is 30 centimetres from the NOW end.",
      "outcome": 3
@@ -2672,7 +2684,7 @@
      "t": "write",
      "p": "Your plain sponge and your strong-salt sponge both dried stiff. What would you do next, and why?",
      "lines": 3,
-     "a": "A good answer reports the result honestly, then tries again, for example with thicker pieces, more days or cloth, and checks whether the sponge itself dries stiff. It does not change the result to match the guess.",
+     "a": "A good answer reports the result honestly, then tries again with thicker pieces, more days or cloth. It does not change the result to match the guess.",
      "why": "An unexpected result is a real result. Scientists test again and change one thing at a time.",
      "outcome": 7
     },
@@ -2708,9 +2720,9 @@
     },
     {
      "t": "write",
-     "p": "A scientist finds no fossil of a certain animal in a layer of rock. Can she say that animal did not exist then? Explain.",
+     "p": "A layer of rock holds no fossil of a certain animal. Can we say she did not exist then? Explain.",
      "lines": 3,
-     "a": "No. A missing fossil may mean that no one from that kind was buried quickly, or that the fossils are still in the ground nobody has dug, or that they were destroyed. Absence of a fossil is not proof of absence.",
+     "a": "No. A missing fossil may mean none of that kind was buried fast. Or the fossils may lie where nobody has dug. A missing fossil is not proof.",
      "why": "The fossil record is a small and uneven sample, so a missing fossil is weak evidence.",
      "outcome": 1
     },
@@ -2733,7 +2745,7 @@
     },
     {
      "t": "mcq",
-     "p": "The Mesozoic lasted from about 250 to 66 million years ago. How long is that?",
+     "p": "The Mesozoic began 250 million years ago and ended 66 million years ago. How long was it?",
      "opts": [
       "184 million years",
       "316 million years",
@@ -2809,7 +2821,7 @@
      "t": "write",
      "p": "Write what a scientist would need to find to show whether the volcanoes or the asteroid came first.",
      "lines": 3,
-     "a": "A good answer asks for exact ages: dating of the lava flows and of the impact layer so close together that they can be put in order, or records of sea temperature before and after.",
+     "a": "A good answer asks for exact ages of the lava flows and the impact, close enough to put them in order. Records of sea temperature before and after would also help.",
      "why": "Scientists still argue because the dating cannot yet separate events a few tens of thousands of years apart.",
      "outcome": 6
     },
@@ -2827,7 +2839,7 @@
     },
     {
      "t": "count",
-     "p": "If the Earth's history were one 24-hour day, a dinosaur from 150 million years ago lived how many minutes before midnight? The Earth is 4,500 million years old.",
+     "p": "Earth is 4,500 million years old. On a 24-hour day, how many minutes before midnight was 150 million years ago?",
      "a": "48",
      "why": "150 divided by 4,500 is one thirtieth of a day. One thirtieth of 1,440 minutes is 48 minutes. So it is about 11.12 pm.",
      "outcome": 3
@@ -3006,12 +3018,12 @@
    "t": "mcq",
    "p": "A thin clay layer all round the world is rich in iridium, rare on the Earth's surface. What does it suggest?",
    "opts": [
-    "Fish brought it from the sea",
-    "Rain washed it from old forests",
-    "Much of it came from space"
+    "Fish carried the metal from the sea",
+    "Rain washed the metal from old forests",
+    "Much of the metal came from space"
    ],
    "a": 2,
-   "why": "Iridium is rare at the Earth's surface and more common in asteroids. A worldwide layer rich in it suggests something from space.",
+   "why": "Iridium is rare at the Earth's surface but common in asteroids. A worldwide layer rich in it suggests something from space.",
    "outcome": 6
   },
   {
@@ -3153,7 +3165,7 @@
    "why_maths": "Rock clocks work by halving, so counting how many halvings fit turns an amount of atoms into an age."
   },
   {
-   "problem": "Squeeze the Earth's whole history of 4.5 billion years into one day of 24 hours. The great dying was 66 million years ago. How many minutes before midnight did it come?",
+   "problem": "Imagine the Earth's 4.5 billion years as a single clock day. The great dying was 66 million years ago. How many minutes before midnight is that?",
    "answer": "About 21 minutes before midnight, at about 11.39 at night.",
    "explain": "4.5 billion is 4,500 million. 66 ÷ 4,500 is about 0.0147 of a day. A day has 1,440 minutes. 0.0147 × 1,440 is about 21 minutes.",
    "math_unit": "math.fractions.ratio-and-proportion.L4",
@@ -3221,7 +3233,7 @@
    "id": "b-lens",
    "item": "A small magnifying glass",
    "kind": "tool",
-   "why": "To look at salt crystals on the sponge, a bird's foot and the layers in a stone. A basic one costs about 100 to 200 rupees.",
+   "why": "To look at salt crystals on the sponge, a bird's foot and the layers in a stone. A basic one costs between 100 and 200 rupees.",
    "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
    "used_in": [
     "e1",

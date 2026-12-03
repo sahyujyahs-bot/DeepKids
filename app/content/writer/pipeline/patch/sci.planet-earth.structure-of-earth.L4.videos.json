@@ -1,0 +1,38 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Seismic Shadow Zones—Introduction to P & S wave shadow zones",
+    "channel": "IRIS Earthquake Science",
+    "mins": 2,
+    "youtube": "7eeqzRUg4DU",
+    "why": "To see P and S waves cross the Earth, and the shadow on the far side that shows the liquid outer core."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Icons In Discovery: Inge Lehmann | AGU",
+    "channel": "AGU",
+    "mins": 3,
+    "youtube": "w2Tj-8FJFeY",
+    "why": "To hear how Inge Lehmann read faint earthquake waves and found the solid inner core."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Collision of India & Tectonic Evolution of SE Asia - CR Scotese",
+    "channel": "Christopher Scotese",
+    "mins": 3,
+    "youtube": "UkDzSZfWFAQ",
+    "why": "To see India move north across the map and push into Asia, building the Himalayas over millions of years."
+   }
+  }
+ ]
+}

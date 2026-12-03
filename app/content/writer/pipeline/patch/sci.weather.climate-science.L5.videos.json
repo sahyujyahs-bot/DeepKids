@@ -1,0 +1,38 @@
+{
+ "unit": "sci.weather.climate-science.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What do Antarctic ice cores tell us about climate change?",
+    "channel": "Natural History Museum",
+    "mins": 3,
+    "youtube": "VjTsj-fi-p0",
+    "why": "To see how the air trapped in old Antarctic ice is a record of the past climate."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Climate Feedback Loops Explained",
+    "channel": "Mr Carter's Human Geography Class",
+    "mins": 3,
+    "youtube": "9oIMNHPumPE",
+    "why": "To see how one change in the climate can set off a loop that feeds back on itself, such as melting ice."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "A Short Introduction to Climate Models - CMIP & CMIP6",
+    "channel": "World Climate Research Programme",
+    "mins": 4,
+    "youtube": "WdRiYPJLt4o",
+    "why": "To see how scientists build a climate model from the laws of physics and compare its results with what happened."
+   }
+  }
+ ]
+}

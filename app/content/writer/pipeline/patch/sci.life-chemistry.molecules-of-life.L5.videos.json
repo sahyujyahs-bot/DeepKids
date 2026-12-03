@@ -1,0 +1,5 @@
+{"unit": "sci.life-chemistry.molecules-of-life.L5", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "Biomolecules (Updated 2023)", "channel": "Amoeba Sisters", "mins": 8, "youtube": "1Dx7LDwINLU", "why": "To see the four families of molecules, and the small units that link together to build each chain."}},
+{"op": "set", "path": "videos.1", "value": {"title": "Protein Structure and Folding", "channel": "Amoeba Sisters", "mins": 8, "youtube": "hok2hyED9go", "why": "To see a chain of amino acids fold into a working shape, and why the shape matters."}},
+{"op": "set", "path": "videos.2", "value": {"title": "From DNA to protein - 3D", "channel": "yourgenome", "mins": 3, "youtube": "gG7uCskUOrA", "why": "To see how the instructions in DNA are copied and then used to build a protein."}}
+]}

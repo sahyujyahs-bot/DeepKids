@@ -3171,31 +3171,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How ice cores show the climate of the past",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how scientists drill an ice core, read the bubbles of old air and count the layers.",
-   "check": "Not yet chosen. Look for an explainer that shows bubbles being measured, and preview it first."
+   "title": "What do Antarctic ice cores tell us about climate change?",
+   "channel": "Natural History Museum",
+   "mins": 3,
+   "youtube": "VjTsj-fi-p0",
+   "why": "To see how the air trapped in old Antarctic ice is a record of the past climate."
   },
   {
-   "title": "Feedback loops in the climate: the ice and the water vapour",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the melting-ice loop and the water vapour loop as circles of cause and effect.",
-   "check": "Not yet chosen. Look for a film that also mentions loops that damp the change, and preview it first."
+   "title": "Climate Feedback Loops Explained",
+   "channel": "Mr Carter's Human Geography Class",
+   "mins": 3,
+   "youtube": "9oIMNHPumPE",
+   "why": "To see how one change in the climate can set off a loop that feeds back on itself, such as melting ice."
   },
   {
-   "title": "How climate models work and how they are tested",
-   "channel": "to be found",
-   "mins": 7,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the Earth cut into boxes, and how a model is checked against the past.",
-   "check": "Not yet chosen. Look for a film that says plainly what models cannot do well, and preview it first."
+   "title": "A Short Introduction to Climate Models - CMIP & CMIP6",
+   "channel": "World Climate Research Programme",
+   "mins": 4,
+   "youtube": "WdRiYPJLt4o",
+   "why": "To see how scientists build a climate model from the laws of physics and compare its results with what happened."
   }
  ],
  "buy": [

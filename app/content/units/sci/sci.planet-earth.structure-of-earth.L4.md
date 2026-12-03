@@ -675,9 +675,9 @@ Nisha knocked. The sound was somewhere between tok and thup. She frowned. 'I can
    **Answer:** A good answer says that the first way gives crust, mantle and core, by material. The second gives a stiff outer shell broken into plates, sitting on softer rock that flows. Each answers a different question.. *Why:* The crust and the cold top of the mantle behave as one stiff shell, though they are different materials.
 
 ## Videos
-- **How earthquake waves show what is inside the Earth** (to be found, 6 min) id `to find`: To see P and S waves cross the Earth and the shadow that the liquid outer core casts. *Check:* Not yet chosen. Find an explainer that shows both wave types and the S-wave shadow, and preview it first.
-- **Inge Lehmann and the Earth's inner core** (to be found, 5 min) id `to find`: To hear how Inge Lehmann read faint waves in 1936 and found the solid inner core. *Check:* Not yet chosen. Look for a film that names her, and check that it says the inner core is solid and the outer core liquid. Preview it first.
-- **How India collided with Asia and made the Himalayas** (to be found, 6 min) id `to find`: To see the Indian plate move north and push up the mountains, with its speed in centimetres a year. *Check:* Not yet chosen. Look for a film that gives the speed as a few centimetres a year and says the Himalayas are still rising. Preview it first.
+- **Seismic Shadow Zones—Introduction to P & S wave shadow zones** (IRIS Earthquake Science, 2 min) id `7eeqzRUg4DU`: To see P and S waves cross the Earth, and the shadow on the far side that shows the liquid outer core. *Check:* 
+- **Icons In Discovery: Inge Lehmann | AGU** (AGU, 3 min) id `w2Tj-8FJFeY`: To hear how Inge Lehmann read faint earthquake waves and found the solid inner core. *Check:* 
+- **Collision of India & Tectonic Evolution of SE Asia - CR Scotese** (Christopher Scotese, 3 min) id `UkDzSZfWFAQ`: To see India move north across the map and push into Asia, building the Himalayas over millions of years. *Check:* 
 
 ## Quiz
 1. (mcq) A volcano carries up a lump of rock from far below the crust. Which layer did it most likely come from?  

@@ -686,9 +686,9 @@ Ammini looked at the drop in his hand, and then at the hills, already hidden in 
    **Answer:** A good answer names a real open question. One example is whether the monsoon will bring more or less rain in a hotter world. It also gives one way to start, such as more measurements or a computer test.. *Why:* Asking an open question and a way to start is how science grows.
 
 ## Videos
-- **How the Indian monsoon works** (to be found, 6 min) id `to find`: To see the southwest wind cross the Equator and meet the Western Ghats, with the two branches over India. *Check:* Not yet chosen. Find an explainer that names the Somali jet, the two branches and the dates, and preview it first.
-- **Rain shadows: why one side of a mountain is wet and the other dry** (to be found, 5 min) id `to find`: To see moist air rise, cool and rain on one slope, and a dry area on the far side. *Check:* Not yet chosen. Look for an explainer with a cross-section drawing, and check that it names cooling air and not a squeezing mountain.
-- **El Niño and La Niña explained** (to be found, 6 min) id `to find`: To see how warm water moving across the Pacific changes where the rain falls, including over India. *Check:* Not yet chosen. Look for a film that says El Niño changes the odds of a weak monsoon and does not make it certain, and preview it first.
+- **What is a monsoon? | Met Office - Learn About Weather** (Met Office - Learn About Weather, 7 min) id `lpeVqICLTig`: To see what a monsoon is, a wind that reverses with the seasons, and how land and sea heat differently to drive it. *Check:* 
+- **Rain Shadow Effect - 2 Minute Geology** (Nick Zentner, 4 min) id `VOMDaoG0DlM`: To see moist air rise over a mountain, cool and rain on the windward side, and leave the far side dry. *Check:* 
+- **El Niño 101 | National Geographic** (National Geographic, 3 min) id `d6s0T0m3F8s`: To see how a warm patch of the Pacific Ocean can change the rain that falls in other parts of the world. *Check:* 
 
 ## Quiz
 1. (mcq) A coastal wind blows from the sea for four months and from the land for four months. What is this pattern?  

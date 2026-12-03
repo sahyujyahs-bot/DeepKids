@@ -682,9 +682,9 @@ Far off, another horn sounded, high and steady. Nila turned her face towards it 
    **Answer:** True. *Why:* True. The moving thing receives the waves at a shifted frequency. Then it sends them back as a moving source, so the echo is shifted a second time.
 
 ## Videos
-- **The Doppler effect explained with a moving source** (To be found, 5 min) id `to find`: To see waves crowd up in front of a moving source and stretch out behind it. *Check:* Search for a short, clear video with moving rings. Not yet chosen.
-- **Redshift and the expanding universe** (To be found, 7 min) id `to find`: To see how a shift in a galaxy's light shows that the galaxy is moving away. *Check:* Search for a short video about redshift and the balloon model. Not yet chosen.
-- **Mach cones and sonic booms** (To be found, 6 min) id `to find`: To see how a cone of waves forms behind something faster than sound. *Check:* Search for a video with a ripple tank or an animation of a cone. Not yet chosen.
+- **The Doppler Effect explained visually** (ScienceClic English, 3 min) id `Ur3F-JLdq_Q`: To see waves crowd up in front of a moving source and stretch out behind it, as a drawing. *Check:* 
+- **What is REDSHIFT?** (Astronomic, 3 min) id `ikgRZt1BSyk`: To see how a shift in the light of a distant galaxy tells us that the galaxy is moving away. *Check:* 
+- **The sonic boom problem - Katerina Kaouri** (TED-Ed, 6 min) id `JO4_VHM69oI`: To see why a plane faster than sound makes a cone of shock waves, and how engineers try to make the boom quieter. *Check:* 
 
 ## Quiz
 1. (mcq) A train whistle blows one steady note. As the train comes toward you, you hear a higher note. Why?  

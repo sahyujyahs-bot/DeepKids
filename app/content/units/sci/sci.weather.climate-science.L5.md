@@ -736,9 +736,9 @@ She held out her hand for the bamboo strip. 'Show me the knot,' she said.
    **Answer:** A good answer names a real open question, such as how clouds will change or where tipping points lie. It also gives one way to start, such as more satellite records.. *Why:* Asking an open question and a way to start is how science grows.
 
 ## Videos
-- **How ice cores show the climate of the past** (to be found, 6 min) id `to find`: To see how scientists drill an ice core, read the bubbles of old air and count the layers. *Check:* Not yet chosen. Look for an explainer that shows bubbles being measured, and preview it first.
-- **Feedback loops in the climate: the ice and the water vapour** (to be found, 6 min) id `to find`: To see the melting-ice loop and the water vapour loop as circles of cause and effect. *Check:* Not yet chosen. Look for a film that also mentions loops that damp the change, and preview it first.
-- **How climate models work and how they are tested** (to be found, 7 min) id `to find`: To see the Earth cut into boxes, and how a model is checked against the past. *Check:* Not yet chosen. Look for a film that says plainly what models cannot do well, and preview it first.
+- **What do Antarctic ice cores tell us about climate change?** (Natural History Museum, 3 min) id `VjTsj-fi-p0`: To see how the air trapped in old Antarctic ice is a record of the past climate. *Check:* 
+- **Climate Feedback Loops Explained** (Mr Carter's Human Geography Class, 3 min) id `9oIMNHPumPE`: To see how one change in the climate can set off a loop that feeds back on itself, such as melting ice. *Check:* 
+- **A Short Introduction to Climate Models - CMIP & CMIP6** (World Climate Research Programme, 4 min) id `WdRiYPJLt4o`: To see how scientists build a climate model from the laws of physics and compare its results with what happened. *Check:* 
 
 ## Quiz
 1. (mcq) In a school hall, one child claps, others join, and the clapping gets louder and louder. What kind of loop is this?  
