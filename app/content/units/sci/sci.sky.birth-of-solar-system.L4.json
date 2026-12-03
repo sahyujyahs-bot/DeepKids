@@ -520,7 +520,7 @@
    "hint": "Think about what 'you' names: the atoms, or the pattern they are in just now."
   },
   {
-   "q": "We knew only one planet family for all of history, and built a neat theory on it. What other things do we believe because we have seen only one example?",
+   "q": "We knew only one planet family for all of history, and built a neat theory on it. What other things do we hold true because we have seen only one example?",
    "kind": "big",
    "hint": "Think of something you were sure was 'how things are' until you visited another home, town or state."
   },
@@ -681,7 +681,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. No experiment was tried: every hands-on result is written from reasoning and hedged with 'should'. No flame, no Sun-gazing, no radioactive material. The Sun warning is given once where the Sun's birth is taught. The facts below were written from memory and each must be checked on the web before publishing.",
+  "note": "Deep fields only. No experiment was tried: every hands-on result is written from reasoning and hedged with 'should'. No flame, no Sun-gazing, no radioactive material. The Sun warning is given once where the Sun's birth is taught. The facts below were written from memory and each must be checked on the web before publishing. Routine parts were also not tried: the pump warmth, the crater widths and the rolling counts are written with 'should'.",
   "main_investigation": "The Greedy Clump: does a big sticky ball gather puffed rice faster than a small one? Make two balls of damp atta dough, one about the size of a marble and one about the size of a lemon. Spread a thin, even layer of puffed rice (pori) on a steel plate. First guess, with a reason, which ball will pick up more pieces in one roll across the plate, and whether the gap will grow or shrink over five rolls. Roll each ball once across a fresh layer, count the pieces stuck, and repeat five times, three sets, because one set can be a fluke. The big ball should pick up more on each roll and pull further ahead. Backup if pori does not stick: wet the dough a little more, or use rava and compare the size of the coated patch. What the test cannot show: real planetesimals gather by gravity as well as by touching, which makes the big ones win even faster. Small pieces are a choking risk for children under five. Throw the dough away afterwards.",
   "verify": [
    "Age of the solar system about 4.567 billion years from the first solids in meteorites; Patterson's 1956 figure about 4.55 billion years from the Canyon Diablo meteorite",
@@ -710,7 +710,11 @@
    "Chamberlin and Moulton 1905, Jeans 1917; Cameron and Truran 1977 supernova trigger; Batygin and Brown 2016 and Trujillo and Sheppard",
    "Kelvin's estimates of the Earth's age from the 1860s; Boltwood 1907; Arthur Holmes",
    "Paraphrases of the Nasadiya hymn, Uddalaka's clay teaching in the Chandogya Upanishad, Jain teaching of an uncreated universe, Pangu, Rangi and Papa, Genesis, the Quran on the heavens and earth joined and parted, Thich Nhat Hanh on interbeing, Steven Weinberg's remark",
-   "Dinosaurs (other than birds) died out about 66 million years ago; position of that date on a one-year scale (about 26 December)"
+   "Dinosaurs (other than birds) died out about 66 million years ago; position of that date on a one-year scale (about 26 December)",
+   "Moon formed about 4.5 billion years ago; Lalbagh rock about 3 billion years; people like us about 300,000 years; the positions on the 4.6 metre string (10 cm, 160 cm, 6.6 cm from the end)",
+   "DART hit the asteroid Dimorphos in 2022; the Hayabusa2 capsule used a parachute",
+   "Planets and a Moon shine by reflected sunlight; Moon edge craters are easiest to see near the line between light and dark; the Moon moves a little more than a fist's width east each evening at the same time",
+   "A hand pump's lower barrel warms after 30 fast strokes (an untested home effect)"
   ],
   "flashcard_words": [
    "solar system",
@@ -839,6 +843,12 @@
    "meaning": "A word we use for what lets things happen: movement, heat and light are some forms of it. Science has no final answer to what energy is. We use the word to keep track of changes.",
    "example": "A rolling cycle, hot tea and sunlight all have energy. When the cloud fell in, the movement of falling turned into heat.",
    "art": "A cycle, a cup of hot tea and the Sun, each with a small arrow."
+  },
+  {
+   "term": "particle",
+   "meaning": "A very small piece of matter, such as an atom or a part of an atom.",
+   "example": "A grain of smoke is made of many particles. The Sun sends out a stream of fast particles.",
+   "art": "A few tiny dots flying out from a bright ball."
   },
   {
    "term": "accretion",
@@ -1042,7 +1052,7 @@
      "qty": 1
     }
    ],
-   "record": "Fill in the table for each of the three sets. After each roll, count all the pieces stuck on the ball and write the new ones, which are the total now minus the total before. Then write three sentences: what I think, what I saw, and why.",
+   "record": "Fill in the table for each of the three sets. After each roll, count all the pieces stuck on the ball. The new ones are the total now minus the total before. Then write three sentences: what I think, what I saw, and why.",
    "context": "In this experiment you roll a small and a big sticky ball over puffed rice. You find out whether the big ball gathers faster. This is the way the small lumps in the young solar system grew into planets.",
    "safety": "Puffed rice pieces and dough balls can choke a child under five, so keep them away from small children. Wash hands after handling the dough and put it in the bin afterwards.",
    "setup": [
@@ -1440,9 +1450,9 @@
     {
      "id": "g1s3",
      "mins": 8,
-     "do": "Play rounds 5 to 8. Remember that gas cannot be kept after round 5. Handle any giant impact cards as the rules say.",
-     "say": "Gas cannot be kept now. What happened to the gas in the real disc?",
-     "kid": "Play rounds 5 to 8. No gas now.",
+     "do": "Play rounds 5 to 8. The big cloud cards cannot be kept now. Handle any giant impact cards as the rules say.",
+     "say": "The big cloud cards cannot be kept now. What happened to the hydrogen and helium in the real disc?",
+     "kid": "Play rounds 5 to 8. The big cloud cards are out.",
      "adult": false,
      "ask": [
       {
@@ -1476,5 +1486,1924 @@
     }
    ]
   }
- ]
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "A string for 4.6 billion years: where do the Moon, a Bengaluru rock and the dinosaurs fall?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you lay a 4.6 metre string along the floor so that 1 centimetre stands for 10 million years. You find out how small the time of people and dinosaurs is beside the age of the solar system.",
+   "materials": [
+    {
+     "item": "4.6 metres of string, a strip of paper tape or old newspaper strips taped end to end",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape or a ruler",
+     "qty": 1
+    },
+    {
+     "item": "small paper flags or sticky notes",
+     "qty": 6
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Lay out the string, mark five events on it, and find the place where people like us would appear."
+    }
+   ],
+   "record": "Draw the string as a long line on a strip of paper. Write the five events above their places and the distances from the left end.",
+   "setup": [
+    {
+     "art": "A long string laid along a floor with a flag at the left end marked Solar system begins and a flag at the right end marked Today.",
+     "caption": "1. Lay out 460 centimetres of string. Put a flag at each end."
+    },
+    {
+     "art": "A measuring tape beside the string with a flag at 10 centimetres marked Moon.",
+     "caption": "2. Measure and mark the events with flags."
+    },
+    {
+     "art": "A child pointing at a tiny pencil dot very close to the right end of the string.",
+     "caption": "3. Find the spot for people like us. It is smaller than a pencil mark."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Cut or join 460 centimetres of string or tape, which is 4 metres and 60 centimetres. Lay it straight along a floor or around two walls. Put a flag at the left end, 'The solar system begins', and one at the right end, 'Today'.",
+     "say": "This string is 4.6 billion years long. One centimetre stands for 10 million years. How many centimetres are there in the whole string?",
+     "kid": "Lay the string on the floor. Flag the left end 'begins' and the right end 'today'.",
+     "adult": false,
+     "parent": "If the string will not lie straight, bend it round a corner. Count in tens of centimetres so that the child sees the pattern. 460 centimetres for 4.6 billion years means each metre is a billion years."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Mark the Moon at 10 centimetres from the left end. Mark the grey banded rock in Lalbagh, Bengaluru, at 160 centimetres. Say that both marks are about, and that the Moon's age is the leading idea, not a proven fact.",
+     "say": "The Moon is about 4.5 billion years old. That is 0.1 billion years after the beginning. How many centimetres from the left end is that?",
+     "kid": "Put a flag 10 centimetres from the left end for the Moon. Put a flag at 160 centimetres for the Lalbagh rock.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How did we know to put the Lalbagh rock at 160 centimetres?",
+       "good": [
+        "It is about 3 billion years old, so it is 1.6 billion years after the start.",
+        "4.6 minus 3 gives 1.6, and each billion is 100 centimetres."
+       ]
+      }
+     ],
+     "parent": "Maths for the Lalbagh rock: 4.6 minus 3 equals 1.6 billion years after the start. Each billion is 100 centimetres on the string, so 160 centimetres."
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Mark the end of the non-bird dinosaurs about 66 million years ago. That is 6.6 centimetres from the right end. Then try to place people like us, who are only about 300,000 years old.",
+     "say": "The dinosaurs ended 66 million years ago. How many centimetres from today is that? And where would we put people like us?",
+     "kid": "Put a flag 6.6 centimetres from the right end for the dinosaurs. Find where people like us would go.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why can we hardly show people on the string?",
+       "good": [
+        "300,000 years is only about 3 tenths of a millimetre.",
+        "It is far thinner than a pencil line."
+       ]
+      }
+     ],
+     "parent": "300,000 years is 0.03 centimetres, which is about 0.3 of a millimetre. The width of a pencil line is bigger. A child's whole life is about 0.001 centimetre. Say 'about' for both numbers."
+    },
+    {
+     "id": "a1s4",
+     "mins": 6,
+     "do": "Walk along the string from the left end to the right. Ask what happened in all the empty parts between the flags. Then draw your strip on paper.",
+     "say": "Most of the string is empty of flags. What happened there? What can we still not tell from this string?",
+     "kid": "Walk along the string. Then draw the line on paper with the flags.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does a string like this tell us why there was a cloud at all?",
+       "good": [
+        "No, it only counts the years from the gathering.",
+        "It cannot say what came before the cloud."
+       ]
+      }
+     ],
+     "parent": "The string starts at the gathering of the cloud into the Sun and planets. The cloud's dust is older, and science has no firm answer to what came before.",
+     "think": "If you added all the stories of people on the string, how much of it would still be empty?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A clock made of paper squares: how counting what is left tells the time",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you model a radioactive clock with paper squares. You find out why counting what is left, and what has changed, tells how long a clock has run. The real atoms are not shaken, and no real radioactive material is used.",
+   "materials": [
+    {
+     "item": "64 small squares of paper, about 3 centimetres wide, cut from old paper",
+     "qty": 64
+    },
+    {
+     "item": "a pencil to mark a cross on one side of every square",
+     "qty": 1
+    },
+    {
+     "item": "a steel bowl or a box with a lid to shake them in",
+     "qty": 1
+    },
+    {
+     "item": "a tray or plate to tip them out on",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of squared paper for a graph",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make the squares, play six rounds, repeat twice, and draw one graph."
+    }
+   ],
+   "record": "Write the number of squares left after each round for all three plays. Draw a graph with rounds across and squares left up.",
+   "setup": [
+    {
+     "art": "A child cutting 64 small paper squares and marking a cross on the back of each one.",
+     "caption": "1. Cut 64 squares. Mark a cross on one side only."
+    },
+    {
+     "art": "A hand shaking squares in a steel bowl and tipping them on a tray, some cross-up.",
+     "caption": "2. Shake all squares in the bowl and tip them on the tray."
+    },
+    {
+     "art": "A graph on squared paper with a curve that drops quickly and then more slowly.",
+     "caption": "3. Take away the cross-up squares. Count the rest. Draw your graph."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 7,
+     "do": "Cut 64 squares of paper, about 3 centimetres wide. Mark a cross on one side of each. Count them out in groups of 8 so that you know there are 64.",
+     "say": "Each square is a radioactive atom. The cross-up ones have changed into another kind of atom. Can you guess how many will have changed after one shake?",
+     "kid": "Cut 64 squares. Mark a cross on one side. Count them.",
+     "adult": false,
+     "parent": "Use paper so that nothing small can be a choking hazard. Cut the squares out in advance if the child is under 8."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Round 1. Shake all the squares in the bowl, tip them on the tray and take away every cross-up square. Count the squares left and write the number. Put the left-over squares back in the bowl. Do round 2 the same way, up to round 6, or until none are left.",
+     "say": "How many squares changed? How many are left? What do you think will happen to the number in the next round?",
+     "kid": "Shake the squares, tip them out and take away the cross-up ones. Count and write. Do six rounds.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "About what share of the squares changed in each round?",
+       "good": [
+        "About half of them, though not exactly.",
+        "Close to half, but it jumps a little each time."
+       ]
+      }
+     ],
+     "parent": "Paper squares may not fall cross-up exactly half the time, so the numbers jump around a little. That is normal. In this model each square changes by chance. A real clock has trillions of atoms, so its average is far smoother."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Play the whole game again twice, starting with all 64 squares each time. Write each play on its own line.",
+     "say": "Did all three plays give the same numbers? Which numbers were most alike? Why?",
+     "kid": "Play two more times. Write each play.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do the three plays differ a little?",
+       "good": [
+        "Each square changes by chance.",
+        "With only 64 squares, chance matters more than it would with a million."
+       ]
+      }
+     ],
+     "parent": "Three plays show that a pattern can be steady while a single play is not. This is why a real clock is made of a huge number of atoms."
+    },
+    {
+     "id": "a2s4",
+     "mins": 4,
+     "do": "Draw a graph with the six rounds across the bottom and the number of squares left up the side. Join your points. Look at the shape.",
+     "say": "Does the line drop by the same number of squares each round, or by smaller and smaller numbers?",
+     "kid": "Draw the graph. Describe its shape.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If you found a box with only 8 squares and no cross-up squares, how many rounds ago would the box have had 64?",
+       "good": [
+        "Three rounds, because 64 halves to 32, 16, then 8.",
+        "Count the halvings backwards from 8 to 64."
+       ]
+      }
+     ],
+     "parent": "Counting halvings backwards is how a real clock gives an age. A real atom clock cannot be sped up or slowed down by heat, cold or squeezing. Shaking changes nothing about real atoms.",
+     "think": "What would you need to know about a real grain before its clock could tell you its age?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Crater tray: how does the way something falls change the hole it makes?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you drop balls into a tray of flour and measure the craters. You find out how the height of the drop changes the size of the hole, as it does for the craters on the Moon.",
+   "materials": [
+    {
+     "item": "a steel tray or a large plate with a rim, about 3 centimetres deep",
+     "qty": 1
+    },
+    {
+     "item": "about 1 kilogram of flour or rava, enough for a layer 2 to 3 centimetres deep",
+     "qty": 1
+    },
+    {
+     "item": "a tablespoon of cocoa powder or turmeric to dust over the top",
+     "qty": 1
+    },
+    {
+     "item": "3 marbles, round pebbles or round dry chana of the same size",
+     "qty": 3
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "newspaper to lay under the tray",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make the flour bed, drop a ball from two heights, measure each crater three times and compare."
+    }
+   ],
+   "record": "Write the height of each drop and the width of each crater. Draw a small picture of each crater from above.",
+   "safety": "Marbles and chana are a choking risk for children under five. Do not blow on the flour. Put the flour and the powder in the bin afterwards.",
+   "setup": [
+    {
+     "art": "A tray of smooth flour with a light dusting of cocoa powder on top, standing on newspaper.",
+     "caption": "1. Spread a flat layer of flour 2 to 3 centimetres deep. Dust the top lightly with cocoa or turmeric."
+    },
+    {
+     "art": "A marble dropped from a hand held 30 centimetres above the flour.",
+     "caption": "2. Drop one marble from 30 centimetres. Lift it out and measure the crater."
+    },
+    {
+     "art": "A ruler across a round crater with a white rim and a darker floor.",
+     "caption": "3. Measure the crater's width across the rim. Repeat from 100 centimetres."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Put the tray on newspaper. Pour in flour and shake the tray gently until it lies flat. Dust the top with cocoa or turmeric through a sieve or between your fingers. The dark powder makes the crater show clearly.",
+     "say": "The Moon is covered with craters. Do you think a faster crash makes a bigger hole? Why?",
+     "kid": "Make a flat bed of flour. Dust the top with cocoa.",
+     "adult": false,
+     "parent": "Do not press the flour down. A loose, flat bed shows craters best. If cocoa is not at home, use a pinch of turmeric or ground pepper."
+    },
+    {
+     "id": "a3s2",
+     "mins": 5,
+     "do": "Hold the ruler upright beside the tray. Drop one marble from 30 centimetres above the flour. Lift the marble out gently and measure the crater across its widest part. Write it down. Smooth the flour and repeat twice.",
+     "say": "How wide is the crater? Is it the same each time? Why might it differ a little?",
+     "kid": "Drop a marble from 30 centimetres. Measure the crater. Do it three times.",
+     "adult": false,
+     "parent": "Small differences are normal. Take the middle of the three widths for each height."
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Now drop the same marble from 100 centimetres, three times, smoothing the flour each time. A parent may hold it, because the height is above a child's reach. Measure and write each crater.",
+     "say": "Which height gave wider craters? Did the cocoa spray out in rays?",
+     "kid": "Drop from 100 centimetres three times. Measure each crater.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think made the crater wider when the marble fell from higher?",
+       "good": [
+        "It hit the flour faster.",
+        "A faster hit pushes more flour away."
+       ]
+      }
+     ],
+     "parent": "The higher drop should give wider craters in most homes. If the craters look the same, check that the marble is dropped without a push and the flour bed is smooth. Real impacts are far faster than a dropped marble."
+    },
+    {
+     "id": "a3s4",
+     "mins": 4,
+     "do": "Compare your two heights. Look at the picture of a Moon crater, or at the Moon with binoculars if you can. Tidy up.",
+     "say": "Now think about the Moon. What do the many craters on the Moon say about its early days? What can this tray not show?",
+     "kid": "Compare the craters. Tidy up.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this tray not show about real craters?",
+       "good": [
+        "Real impacts are far faster than a dropped marble.",
+        "The Moon has rock, not flour."
+       ]
+      }
+     ],
+     "parent": "The tray shows only that a harder hit makes a larger hole. Scientists use crater counts to estimate the ages of surfaces, and they still argue about whether the Moon had a sudden burst of crashes.",
+     "think": "If a crater is very large, what do you think hit it?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Stories of how the world began: collect two and compare what each one asks",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you collect two stories of how the world began and compare the questions they ask with the questions that meteorite science asks. You find out why a story and a measurement can both be worth keeping.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "two people to ask, or a library book, or the stories on the explanation card",
+     "qty": 2
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Hear or read two stories, fill in the three-column table, and talk about the differences."
+    }
+   ],
+   "record": "Make a table with the story, the question it asks and how anyone could test it. Add a row for the meteorite science.",
+   "setup": [
+    {
+     "art": "Two people sitting with a child while one of them tells a story, with a lamp lit nearby.",
+     "caption": "1. Ask someone, or read, one story of how the world began."
+    },
+    {
+     "art": "A child writing a three-column table on paper.",
+     "caption": "2. Write down the story, the question it asks, and whether anyone could test it."
+    },
+    {
+     "art": "A child and a parent pointing at a row labelled Meteorite science.",
+     "caption": "3. Add the row for the meteorite science and compare the three questions."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 8,
+     "do": "Ask an older person, a neighbour, a teacher or a friend for a story of how the world began. Ask them to tell it in their own words. If nobody is near, read two from the explanation card on origin stories. Write the main parts of each story.",
+     "say": "Who could tell you a story of how the world began? What does the story say came first?",
+     "kid": "Hear or read two stories. Write what each one says.",
+     "adult": false,
+     "parent": "Ask in a friendly way and do not argue with the story. Every story deserves to be heard as it is told. Ask the teller where they heard it. Do not judge the story as right or wrong."
+    },
+    {
+     "id": "a4s2",
+     "mins": 8,
+     "do": "For each story, write the question it seems to ask. It might ask who or what is behind the world. It might ask what our place in it is. Then write how anyone could test it, if they could.",
+     "say": "What question does this story answer? Could a measurement answer it?",
+     "kid": "Fill in the table. Write the question each story asks.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the question 'why is there a world at all?' something a laboratory could test?",
+       "good": [
+        "No measurement can test it.",
+        "It is a question for thinkers and storytellers."
+       ]
+      }
+     ],
+     "parent": "Many stories ask who or what lies behind the world, and what we should do. A laboratory cannot test those. That does not make them worthless."
+    },
+    {
+     "id": "a4s3",
+     "mins": 9,
+     "do": "Add a row for the meteorite science. Its question is when and how the Sun and planets were gathered from a cloud. Say how anyone could test it, which is to measure meteorite ages again in another laboratory. Then discuss: do the stories and the science have to fight?",
+     "say": "What is the meteorite question? Is it the same as the story questions? Can a family hold a story dear and also ask what the meteorites show?",
+     "kid": "Add a row for the meteorite science. Compare the questions.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might a story and a measurement both be worth keeping?",
+       "good": [
+        "They answer different questions.",
+        "A story can say what matters, and a measurement can say how old."
+       ]
+      }
+     ],
+     "parent": "There is no right answer to the last question. Some families will say yes, some will say the stories are for faith, and some will say they are not sure. Let your child think and do not hurry the end.",
+     "think": "Which question do you most want answered, and who could answer it?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A week of Moon watching: the Moon's face, evening by evening",
+   "mins": 45,
+   "days": 7,
+   "context": "In this project you draw the Moon each evening for a week and note where it stands. You find out how its lit shape changes and how it moves, and you look at the craters that tell its history.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a safe place with a clear view of the evening sky, such as a balcony, a terrace or an open window",
+     "qty": 1
+    },
+    {
+     "item": "a calendar or a phone to find the Moon's phase",
+     "qty": 1
+    },
+    {
+     "item": "binoculars, if you have them (optional)",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 17,
+     "what": "Find a day just after the new Moon (the day after amavasya). Choose a landmark. Draw the first Moon about an hour after sunset."
+    },
+    {
+     "day": 2,
+     "mins": 4,
+     "what": "Draw the Moon at the same clock time and note where it stands against the landmark."
+    },
+    {
+     "day": 3,
+     "mins": 4,
+     "what": "Draw the Moon again at the same time."
+    },
+    {
+     "day": 4,
+     "mins": 4,
+     "what": "Draw the Moon, and look for dark patches and bright spots."
+    },
+    {
+     "day": 5,
+     "mins": 4,
+     "what": "Draw the Moon and try binoculars if you have them."
+    },
+    {
+     "day": 6,
+     "mins": 4,
+     "what": "Draw the Moon again."
+    },
+    {
+     "day": 7,
+     "mins": 8,
+     "what": "Draw the last Moon. Then lay out all seven drawings in order and answer the questions."
+    }
+   ],
+   "record": "Keep one page for each evening. Write the date and the clock time. Draw the lit shape. Note the place against your landmark. Write 'cloud' if you could not see the Moon.",
+   "safety": "Look only after the Sun has set, and never look at the Sun. Go up to a terrace or balcony with a grown-up, and keep away from edges.",
+   "setup": [
+    {
+     "art": "A child with a notebook on a balcony at dusk looking at a thin Moon above a rooftop.",
+     "caption": "1. Day 1: pick a landmark and draw the first thin Moon."
+    },
+    {
+     "art": "Seven small drawings in a row, showing the lit part of the Moon growing from a thin curve to a half disc.",
+     "caption": "2. Days 2 to 6: draw the Moon at the same time each evening."
+    },
+    {
+     "art": "The seven drawings laid out in order on a table with a child pointing at the growing shape.",
+     "caption": "3. Day 7: lay out the drawings and look for the pattern."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "Use a calendar or a phone to find the day of the new Moon, called amavasya. Start one or two days after it, when a thin Moon shows low in the west after sunset. Choose a landmark that you can see from the same spot every evening. A building's edge or a tree will do. Draw the landmark.",
+     "say": "Where in the sky will the Moon be? Is it the same place every evening? What do you think will change?",
+     "kid": "Find the new Moon day. Choose a landmark. Draw it.",
+     "adult": false,
+     "parent": "Missed-day rule: if you miss a day, or an evening is cloudy, write 'cloud' and carry on the next evening. The project needs at least 5 drawings. If you have fewer than 5 by day 7, carry on for up to 7 more days. If you cannot see the Moon from the flat at all, go to a terrace or a park with a grown-up."
+    },
+    {
+     "id": "p1s2",
+     "mins": 7,
+     "do": "Go out about an hour after sunset. Draw the lit part of the Moon as you see it, and mark the Moon's place against your landmark. Write the date and the time.",
+     "say": "What shape is the lit part? Where is it, compared with your landmark?",
+     "kid": "Draw the lit part of the Moon. Write the time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the Moon look like a thin curve instead of a full circle?",
+       "good": [
+        "We see only the part that the Sun lights.",
+        "The rest faces away from us."
+       ]
+      }
+     ],
+     "parent": "If the sky is cloudy, write 'cloud'. Draw only what you see, not what you expect."
+    },
+    {
+     "id": "p1s3",
+     "mins": 8,
+     "do": "On evenings 2 and 3, go out at the same clock time. Draw the lit shape and its place against the landmark. Write what changed since yesterday.",
+     "say": "Is the lit part bigger or smaller than yesterday? Has the Moon moved against your landmark?",
+     "kid": "Draw the Moon at the same time. Write what changed.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which way does the Moon seem to move from one evening to the next?",
+       "good": [
+        "It should stand a little farther east each evening.",
+        "It should be higher or farther round the sky at the same time."
+       ]
+      }
+     ],
+     "parent": "At the same clock time each evening, the Moon should stand a little farther east than before. The move is a little more than a fist at arm's length. Cloud can hide it, so wait for the next clear evening."
+    },
+    {
+     "id": "p1s4",
+     "mins": 12,
+     "do": "On evenings 4 to 6, draw the Moon at the same time. Look for dark patches and bright spots. If you have binoculars, try them for one minute. Along the edge of the lit part, look for small craters that show as dark hollows with bright rims.",
+     "say": "Can you see dark patches? Those are broad flat plains. The rough bright parts are older and covered in craters. Which are older?",
+     "kid": "Draw the Moon on three evenings. Look for craters.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where on the Moon are craters easiest to see?",
+       "good": [
+        "Near the edge of the lit part, where the Sun is low and shadows are long.",
+        "In the rough bright parts."
+       ]
+      }
+     ],
+     "parent": "Craters are easiest to see near the dividing line between light and dark. Binoculars should show some. Do not use binoculars before the Sun has set, and never point them near the Sun."
+    },
+    {
+     "id": "p1s5",
+     "mins": 8,
+     "do": "On day 7, draw the last Moon. Lay out all the drawings in order. Write answers to three questions. How did the lit part change? How did the Moon's place change? What do the craters say about its history?",
+     "say": "Look at the seven Moons. What is the pattern? What does the pattern tell you?",
+     "kid": "Draw the last Moon. Lay out your drawings. Find the pattern.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the craters tell us about the Moon's early history?",
+       "good": [
+        "Many bodies hit it long ago.",
+        "A surface with many craters is old, and the Moon has no rain or rivers to wear them away."
+       ]
+      }
+     ],
+     "parent": "The Moon's craters are a record of the leftover lumps that were still crashing about in the young solar system. Some scientists think there was a burst of crashes at one time, and others think the crashes tailed off slowly. Both views are given on the explanation card.",
+     "think": "Where did the Moon's material come from? What would your drawings look like if the Moon had no craters at all?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A sample capsule: bring a rock home from an asteroid without breaking it",
+   "mins": 30,
+   "context": "This is a design problem. When a spacecraft brings home grains from an asteroid, the grains must reach the ground unbroken. You design a capsule that protects a breakable 'asteroid rock' when it is dropped.",
+   "problem": "Design a capsule for a plain biscuit, which stands for a fragile asteroid rock. The biscuit must stay whole when the capsule is dropped from 1 metre onto a floor. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home, such as paper, cloth, cotton wool, rubber bands, thread, plastic tubs and cups.",
+    "The biscuit must come out in one piece, with no more than two small crumbs lost.",
+    "The capsule must be opened easily and shut again.",
+    "Test your capsule three times, and write what happens each time.",
+    "A grown-up holds the capsule at 1 metre, because the height is above a child's reach."
+   ],
+   "materials": [
+    "3 plain biscuits, such as Marie biscuits, or dry crackers",
+    "a small plastic tub with a lid, about the size of a cup",
+    "cotton wool, tissue, crumpled paper, an old cloth",
+    "rubber bands, thread and sticky tape",
+    "a plastic bag or a cloth for a parachute",
+    "a measuring tape or a metre ruler"
+   ],
+   "setup": [
+    {
+     "art": "A plain biscuit dropped from 1 metre onto a tile floor, broken into pieces.",
+     "caption": "1. Drop a bare biscuit from 1 metre to see what happens."
+    },
+    {
+     "art": "A plastic tub with a biscuit surrounded by cotton wool and crumpled paper.",
+     "caption": "2. Pad the biscuit in a tub and drop it again."
+    },
+    {
+     "art": "A biscuit hanging in the middle of a tub on rubber bands, or under a small cloth parachute.",
+     "caption": "3. Try a surprising design and compare."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Drop one bare biscuit from 1 metre onto a floor and look at what happens. Write down the number of pieces. This is the problem the capsule must solve.",
+     "say": "What happens to a bare biscuit? Why does it break?",
+     "kid": "Drop a bare biscuit from 1 metre. Count the pieces.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a biscuit break when it hits the floor?",
+       "good": [
+        "It stops suddenly and the force is too much for it.",
+        "The floor does not give, so the biscuit takes all the force."
+       ]
+      }
+     ],
+     "parent": "A grown-up holds it at 1 metre. Most biscuits break into several pieces. Sweep up the crumbs afterwards."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 8,
+     "do": "Try the usual solution first. Pack the biscuit in a tub with cotton wool or crumpled paper all round it. Close the lid. Drop it from 1 metre three times and open it each time.",
+     "say": "Does padding help? How many pieces this time?",
+     "kid": "Pad the biscuit in a tub. Drop it three times. Count the pieces.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How does padding protect the biscuit?",
+       "good": [
+        "It slows the stop, so there is less force.",
+        "It spreads the force over a longer time."
+       ]
+      }
+     ],
+     "parent": "Padding makes the stop slower and gentler. Most padded tubs should do better than a bare biscuit, but a tub with loose padding may still break the biscuit. Add more padding if it does."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising design. Hang the biscuit in the middle of a tub with rubber bands so that it touches nothing. Or tie the capsule under a cloth or plastic-bag parachute and drop it. Test each design three times and count the pieces.",
+     "say": "Which design kept the biscuit in one piece most times? Which would you trust on a real asteroid trip?",
+     "kid": "Try the rubber bands or the parachute. Test three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might a parachute help a real sample capsule?",
+       "good": [
+        "It slows the fall, so the landing is gentler.",
+        "The air pushes up on the cloth."
+       ]
+      }
+     ],
+     "parent": "A parachute slows the fall, but a light capsule may drift sideways. Rubber bands make a hammock inside the capsule that takes the shock. A real sample capsule, like the one from Hayabusa2, used a parachute."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Choose the design that worked best. Write why it worked. Then think of one way to improve it and test that.",
+     "say": "What did you change that made the biscuit safer? Is there one best design?",
+     "kid": "Pick your best design. Write why it worked.",
+     "adult": false,
+     "parent": "Do not rank the designs. They worked in different ways. If two designs both saved the biscuit, say that both are good answers.",
+     "think": "What would you change if the capsule had to fall from 10 metres?"
+    }
+   ],
+   "general": [
+    "Pad the biscuit in a tub with cotton wool or crumpled paper, so that it stops slowly.",
+    "Pack it snugly so that it cannot rattle about and hit the walls.",
+    "Put the tub inside a second, larger tub with more padding between them."
+   ],
+   "creative": [
+    "Hang the biscuit in the middle of a tub on rubber bands, like a hammock, so that it never touches the sides.",
+    "Tie the capsule under a cloth or plastic bag parachute to slow the fall.",
+    "Make the capsule out of a crumple-able material, such as a paper cone, that squashes and takes the shock instead of the biscuit."
+   ],
+   "your_turn": "Design your own capsule using only things at home, and test it three times. Which part of your design protects the biscuit most? Do you think any design could protect it from any fall?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "From cloud to worlds (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know how a cloud became the Sun and the planets, what the leftovers are, and how ages are measured.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these was already in the cloud before the Sun formed?",
+     "opts": [
+      "Eight finished planets",
+      "Hydrogen gas and tiny dust grains",
+      "A shining star at the middle"
+     ],
+     "a": 1,
+     "why": "The cloud held gas and dust. Planets and a star came later. If you chose the planets or the star, you put the end of the story at the beginning.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The Sun and the planets were gathered from one cloud of ____ and dust.",
+     "a": [
+      "gas"
+     ],
+     "why": "The cloud was mostly hydrogen and helium gas, with a little dust.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "The planets are small suns that make their own light.",
+     "a": false,
+     "why": "False. Planets give off no light of their own. We see them because sunlight bounces off them.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "In the sticky-ball test, which result would make you doubt that bigger balls gather faster?",
+     "opts": [
+      "Both balls pick up the same number each time",
+      "The big ball picks up more each roll",
+      "The small ball is covered sooner"
+     ],
+     "a": 0,
+     "why": "If the two balls gathered the same every time, size would not matter. The other two results fit the idea. A ball that is covered sooner has less bare dough left.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each leftover by what it is mostly made of.",
+     "cats": [
+      "Mostly rock and metal",
+      "Mostly ice and dust"
+     ],
+     "items": [
+      [
+       "a lump that goes round the Sun between Mars and Jupiter",
+       "Mostly rock and metal"
+      ],
+      [
+       "Halley's comet",
+       "Mostly ice and dust"
+      ],
+      [
+       "a body in the Kuiper belt beyond Neptune",
+       "Mostly ice and dust"
+      ],
+      [
+       "a stone that fell from the sky as a meteorite",
+       "Mostly rock and metal"
+      ]
+     ],
+     "a": "as given",
+     "why": "Beyond the frost line the leftover lumps were icy. The asteroids and most meteorites are rock and metal from nearer the Sun.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "asteroid",
+       "a rocky leftover that goes round the Sun"
+      ],
+      [
+       "comet",
+       "an icy leftover with a glowing tail near the Sun"
+      ],
+      [
+       "meteorite",
+       "a space rock that has landed on the ground"
+      ],
+      [
+       "planetesimal",
+       "a lump a few kilometres wide that grew in the young disc"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word names a different stage or place. A meteorite is a piece that has landed, so it has already left its path round the Sun.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of planet-making in order.",
+     "a": [
+      "A cloud of gas and dust falls inward",
+      "The spinning cloud flattens into a disc",
+      "Dust grains stick into lumps a few kilometres wide",
+      "A few big lumps sweep up the rest and become planets"
+     ],
+     "why": "The cloud has to fall in first. Spin then flattens it. Grains grow into lumps, and the biggest lumps win last.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A friend says nobody was there 4.6 billion years ago, so nobody can know the age. What would you say?",
+     "lines": 3,
+     "a": "A good answer says that we cannot watch the past, but rocks keep a record. Atoms that change at a steady rate work like a clock inside them. Different clocks in different laboratories agree. A strong answer adds that the age is a measurement with a small uncertainty and not a guess.",
+     "why": "A strong answer names the evidence, which is the rocks and the steady atoms, and explains why that is different from guessing.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw the young solar system from the side. Show the Sun, the flat disc and two growing lumps.",
+     "a": "A bright ball at the middle. A thin wide disc through the middle, seen edge-on. Two lumps in the disc at different distances, one larger than the other. Labels: Sun, disc, lump.",
+     "why": "The side view shows how flat the disc is. The lumps sit inside the disc, not above or below it.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Two ways of asking about the world's beginning.",
+     "views": [
+      {
+       "who": "A meteorite scientist (an imagined view)",
+       "says": "I can measure when the planets were gathered, using atoms in the rocks."
+      },
+      {
+       "who": "A storyteller of a creation story (an imagined view)",
+       "says": "My story tells why the world is here and what our place in it is. I do not measure rocks."
+      }
+     ],
+     "ask": "Which question does each one answer? Does either one have to be wrong?",
+     "a": "Answers vary. A strong answer says the scientist answers a question about when and how, which a measurement can test. The storyteller answers a question about why and about meaning, which a measurement cannot test. They need not fight, though some people think they must.",
+     "why": "Each view asks a different question. The disagreement is about whether one kind of answer can replace the other.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Mud flies off a spinning potter's wheel. Where does it land?",
+     "opts": [
+      "Straight up",
+      "Straight down",
+      "In a flat ring round the wheel"
+     ],
+     "a": 2,
+     "why": "Things leaving a spinning wheel go out sideways. The same spin helped to make the cloud into a flat disc. Mud does not go up or down.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "On a 4.6 metre string, 1 centimetre stands for 10 million years. How many centimetres stand for 460 million years?",
+     "a": "46",
+     "why": "460 million ÷ 10 million = 46. So 460 million years is 46 centimetres on the string.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A radioactive atom changes into another kind of atom at a ____ rate.",
+     "a": [
+      "steady",
+      "fixed",
+      "constant"
+     ],
+     "why": "The steady rate is what makes it work as a clock. Heat, cold and squeezing do not change it.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Write one thing about the birth of the solar system that nobody knows. How might someone find out?",
+     "lines": 3,
+     "a": "Any open question with a way to test it. Examples are how pebbles grow into big lumps, how the Moon was made, where the Earth's water came from, whether the giant planets moved, or whether planet families like ours are common.",
+     "why": "The strongest answers point to evidence that could be found, such as a sample from a comet or a picture of a disc with a planet in a gap.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Asteroid, comet, planetesimal, Sun.",
+     "a": "The Sun, because it is a star that makes its own light. The other three are leftover lumps of rock or ice.",
+     "why": "The asteroid, comet and planetesimal are all small bodies that never became planets. The Sun is the ball of gas that formed at the middle.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Evidence and rival ideas (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use what you know in new cases. It covers the frost line, ideas about the Moon, atom clocks and the Earth's water.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Gravity grows with mass. Two lumps have masses 1 and 100. What should happen to the gap?",
+     "opts": [
+      "It shrinks, because the small one catches up",
+      "It stays the same",
+      "It grows, because the big one gathers faster"
+     ],
+     "a": 2,
+     "why": "The big lump pulls in more, so it grows faster, and the gap should widen. If you chose that it shrinks, you may have thought that small lumps can grow as fast as big ones.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A young star has a hot inner disc. Where would you expect small rocky worlds to form?",
+     "opts": [
+      "Close to the star",
+      "Far out in the cold",
+      "Equally everywhere"
+     ],
+     "a": 0,
+     "why": "Near the star only rock and metal stay solid, and there is not much of that. Small rocky worlds form there. Far out, ice is plentiful and bodies grow larger.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A comet and an asteroid are both leftovers, so they must be made of the same things.",
+     "a": false,
+     "why": "False. Comets formed beyond the frost line and hold much ice. Asteroids are mostly rock and metal.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "In a pretend clock, half the atoms left change each hour. It starts with 800. After two hours, ____ have not changed.",
+     "a": [
+      "200"
+     ],
+     "why": "After one stretch, 800 ÷ 2 = 400 are left. After two, 400 ÷ 2 = 200 are left.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each piece of evidence by how it was studied.",
+     "cats": [
+      "Studied by touching a sample",
+      "Seen from far away or built on a computer"
+     ],
+     "items": [
+      [
+       "Moon rock brought back by astronauts",
+       "Studied by touching a sample"
+      ],
+      [
+       "a picture of a young star's disc from radio dishes",
+       "Seen from far away or built on a computer"
+      ],
+      [
+       "a meteorite cut open in a laboratory",
+       "Studied by touching a sample"
+      ],
+      [
+       "a computer model of giant planets shifting",
+       "Seen from far away or built on a computer"
+      ]
+     ],
+     "a": "as given",
+     "why": "Samples can be measured again by anyone with the right laboratory. Pictures and models give other kinds of evidence, which need other checks.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each Moon idea to its main problem.",
+     "pairs": [
+      [
+       "Giant impact",
+       "Moon rock matches Earth rock too closely for a simple crash"
+      ],
+      [
+       "A piece flew off a fast-spinning Earth",
+       "The Earth could not have spun fast enough"
+      ],
+      [
+       "The Moon formed elsewhere and was caught",
+       "A passing Moon is hard to slow down, and its rock should differ"
+      ]
+     ],
+     "a": "as given",
+     "why": "Every idea has a weak point. The giant-impact idea is the leading one because its weak point has possible answers, such as a harder crash that mixed everything.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these from nearest to farthest from the Sun.",
+     "a": [
+      "The Earth",
+      "The asteroid belt",
+      "The Kuiper belt",
+      "The Oort cloud"
+     ],
+     "why": "The Earth is nearest. The belt of asteroids lies between Mars and Jupiter. The Kuiper belt lies beyond Neptune. The Oort cloud is thought to lie much farther out still.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Explain why 'science cannot say why there was a cloud at all' is not a failure of science.",
+     "lines": 3,
+     "a": "Science answers questions that evidence can test. A measurement of meteorites can say when the cloud gathered, but it cannot test why there is anything at all. Every area of knowledge has edges, and saying where they are is honest.",
+     "why": "A strong answer says that science works on questions it can test and is honest about where its tools stop.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph of atoms left against time for a clock that starts with 800 atoms. Show four points.",
+     "a": "Points at 800, 400, 200 and 100 at equal steps of time, joined by a curve that falls steeply at first and then flattens.",
+     "why": "Halving each time gives a curve that falls fast at first and then slowly.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Where did the Earth's water come from?",
+     "views": [
+      {
+       "who": "Scientists who favour asteroids",
+       "says": "Water-bearing asteroids from beyond the frost line struck the young Earth. Their water matches the sea."
+      },
+      {
+       "who": "Scientists who favour comets as part of the answer",
+       "says": "A few comets have water close to the Earth's, so comets may have brought a share."
+      },
+      {
+       "who": "Laurette Piani and colleagues",
+       "says": "The rock that built the Earth may have held most of the makings of water from the start."
+      }
+     ],
+     "ask": "What evidence would help you choose between them?",
+     "a": "Answers vary. A strong answer asks for more samples from asteroids and comets, or for tests of the rocks that built the Earth. No view is marked right, because scientists still disagree.",
+     "why": "All three views have some evidence and none is settled. The question is open.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "All eight planets go round the Sun the same way. Which idea fits best?",
+     "opts": [
+      "Each planet formed elsewhere at a different time",
+      "They gathered from one cloud that was turning one way",
+      "The Sun pushes them round"
+     ],
+     "a": 1,
+     "why": "A disc turning one way leaves its leftovers going round one way. Planets from different places would likely move in mixed directions.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why check a uranium clock against clocks made from other atoms?",
+     "opts": [
+      "To make the age smaller",
+      "Uranium clocks are always wrong",
+      "To see if independent clocks agree"
+     ],
+     "a": 2,
+     "why": "If different clocks in different minerals give about the same age, a mistake in one is unlikely. This agreement is why the ages are trusted.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Suppose the Moon moves 4 centimetres farther away each year. How many metres farther is it after 100 years?",
+     "a": "4",
+     "why": "4 centimetres × 100 = 400 centimetres, which is 4 metres.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "We have seen only one planet family up close, so our theory of how planets form must be right.",
+     "a": false,
+     "why": "False. One example cannot show how typical it is. Planets found round other stars looked very different, which is why scientists asked whether ours moved.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Name one belief you hold because you have seen only one example. What would a second example change?",
+     "lines": 3,
+     "a": "Any honest belief with a reason, such as 'all birds fly' until a penguin. A good answer says what a second example would show, such as that the first was an exception or a common case.",
+     "why": "The question is about how one example can mislead, as our own solar system did for a long time.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "What would count as evidence? (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet gives you faulty arguments to mend, evidence to weigh, and questions that nobody can answer yet.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Earth's oldest crystal is younger than the meteorites. A student says Earth must be younger. What is the flaw?",
+     "opts": [
+      "Crystals cannot be dated at all",
+      "Earth has recycled its first crust away",
+      "Meteorites are younger than the Sun"
+     ],
+     "a": 1,
+     "why": "The Earth melts, sinks and remakes its crust, so its first rocks are gone. The oldest crystal left gives only a lower limit for the Earth's age.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "The sticky-ball test proves that real planets grew by touching alone.",
+     "a": false,
+     "why": "False. The test can show that bigger lumps gather faster by touch. Real lumps also pull things in with gravity, which the test leaves out.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which finding would weaken the idea of an Oort cloud round the whole solar system?",
+     "opts": [
+      "Comets that arrive from every direction",
+      "Long-path comets from far away",
+      "Long-path comets from one direction only"
+     ],
+     "a": 2,
+     "why": "A round cloud sends comets in from all sides. Comets from one direction only would point to something else. The other two findings fit the idea.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Every 100 years, half of a clock's atoms change. Only one eighth are left. This many years have passed: ____.",
+     "a": [
+      "300"
+     ],
+     "why": "One half after 100 years, one quarter after 200 and one eighth after 300. Three halvings make 300 years.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "What would count as evidence for the giant-impact idea? What would count against it?",
+     "lines": 3,
+     "a": "For: Moon rock that matches Earth rock in some measures, a small iron core, a once-melted Moon, and computer models of crashes that make a Moon of the right size. Against: a Moon that differs sharply from Earth rock. A strong answer says what each would show.",
+     "why": "Naming evidence on both sides shows that you can test an idea and not only believe it.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A rival idea says the Moon formed far away and was caught. Which evidence counts against it?",
+     "opts": [
+      "Moon rock closely matches Earth rock",
+      "The Moon has craters",
+      "The Moon shines by sunlight"
+     ],
+     "a": 0,
+     "why": "A Moon from another place should differ from Earth rock, but it matches closely. Craters and moonlight are true but do not help choose.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is a computer model with many adjustable settings good evidence?",
+     "views": [
+      {
+       "who": "Scientists who model the giant planets (an imagined view)",
+       "says": "A model that explains many separate facts at once is a strong clue."
+      },
+      {
+       "who": "Doubters of big rearrangements (an imagined view)",
+       "says": "With many settings, a model can be made to fit almost anything. We need checks from rocks."
+      }
+     ],
+     "ask": "What would persuade you?",
+     "a": "Answers vary. A strong answer asks for a check that the model did not tune itself to, such as the ages of craters. Neither side is marked right, because the evidence from rocks is still disputed.",
+     "why": "Both views make a fair point about how much a model can show. The disagreement is about how much weight a model deserves.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Meteorite ages, why there is a world, Ceres's width, what asteroids are made of.",
+     "a": "Why there is a world, because no measurement can test it. The other three can be measured.",
+     "why": "Science works on questions that evidence can test. The odd question is for thinkers and storytellers, and for each of us.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw the young solar system from above. Mark the frost line and write where small rocky planets and giant planets formed.",
+     "a": "A Sun at the middle. A dotted circle for the frost line between the Mars region and the Jupiter region. Small rocky planets inside the circle and giant planets outside, with labels.",
+     "why": "The frost line explains why the inner planets are small and rocky and the outer ones large.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each idea to the observation that supports it.",
+     "pairs": [
+      [
+       "The Earth recycles its crust",
+       "Its oldest crystals are younger than the meteorites"
+      ],
+      [
+       "Gas discs do not last long",
+       "Young stars of different ages show gas gone after a short time"
+      ],
+      [
+       "Planets can move after forming",
+       "A giant planet found very close to another star"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each idea explains an observation that would otherwise be puzzling.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Write a question about the solar system's birth that nobody can answer yet. How would you find out?",
+     "lines": 3,
+     "a": "Any open question with a way to test it. For example, send a craft to a comet, take pictures of discs, or measure more meteorites. A good answer says what you would measure.",
+     "why": "A good open question names something that could be measured one day.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A fragment holds minerals that form only when water touches rock. What can we infer about its parent body?",
+     "opts": [
+      "It never met any water",
+      "Water once reached it",
+      "It formed inside the Sun"
+     ],
+     "a": 1,
+     "why": "Those minerals are a record of water. A body that held them was once touched by water, even if it is dry now.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "If a second laboratory gets the same meteorite age, that is the kind of evidence science asks for.",
+     "a": true,
+     "why": "True. A result that anyone with the right laboratory can repeat is what makes it science.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "Each stretch, half the uranium left turns to lead. A grain has 3 lead atoms per uranium atom. How many stretches passed?",
+     "a": "2",
+     "why": "3 lead and 1 uranium make 4 atoms in all, so one quarter of the uranium is left. Half of half is a quarter, so 2 stretches have passed.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Dust grains in the disc moved round at nearly the same speed. Why did they stick and not smash?",
+     "opts": [
+      "The Sun pushed them together",
+      "Dust is made of glue",
+      "They met gently, so they could cling"
+     ],
+     "a": 2,
+     "why": "Grains moving together at nearly the same speed bump softly and stay stuck. At large speed differences they would break. Dust is not glue, and the Sun does not press grains together.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Moon rocks, meteorites and Earth's oldest crystals give nearly the same age. What does that best suggest?",
+   "opts": [
+    "They were all gathered at about the same time",
+    "Meteorites are far older than anything else",
+    "Age cannot tell us how a rock formed"
+   ],
+   "a": 0,
+   "why": "Bodies that give the same age were likely gathered together. If you chose the second option, remember that the meteorites match the others and are not far older.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A cloud of gas shrinks to a quarter of its width while turning. What should happen to its turning?",
+   "opts": [
+    "It turns more slowly",
+    "It stops turning",
+    "It turns faster"
+   ],
+   "a": 2,
+   "why": "A turning thing spins faster when its material moves closer to the middle, as a skater does when she pulls her arms in. Slower would be right only for a cloud that grows.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In a spinning cloud, gas going round the middle is held out. What shape does the cloud take?",
+   "opts": [
+    "A taller ball",
+    "A flat disc",
+    "A long thin tube"
+   ],
+   "a": 1,
+   "why": "Gas can fall in from above and below, but gas going round is held out. So the cloud sinks to a flat disc.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A marble-sized and a lemon-sized dough ball roll over puffed rice. Why should the bigger one pull ahead?",
+   "opts": [
+    "Its dough is stickier",
+    "Puffed rice prefers big balls",
+    "More surface touches the rice"
+   ],
+   "a": 2,
+   "why": "Both balls are the same dough, so stickiness is not the difference. A bigger ball has more surface to meet the rice and stays uncovered longer.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A planet-sized lump pulls pebbles from farther away than a hill-sized lump. What does that do to their growth?",
+   "opts": [
+    "The big lump grows even faster",
+    "Both grow at the same rate",
+    "The big lump stops growing"
+   ],
+   "a": 0,
+   "why": "More mass means more gravity, so the big lump reaches farther and gathers more. This is why a few lumps came to rule each part of the disc.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A giant planet's pull flings an icy lump out into the far cold. What leftover is it likely to be?",
+   "opts": [
+    "An asteroid in the belt",
+    "A comet",
+    "A new planet"
+   ],
+   "a": 1,
+   "why": "Icy lumps flung to the outer solar system are comets. Asteroids are rocky and stay nearer the Sun. One lump alone is far too small to be a planet.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a meteorite a better time capsule than a mountain rock?",
+   "opts": [
+    "Its asteroid hardly changed since the start",
+    "It is made of atoms not found on Earth",
+    "Mountain rocks cannot be measured"
+   ],
+   "a": 0,
+   "why": "The Earth melts and remakes its rocks, but many asteroids never changed. A meteorite from one keeps the first days. Meteorites are made of the same kinds of atoms as Earth rocks.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why can uranium turning into lead work as a clock?",
+   "opts": [
+    "It stops when the rock cools",
+    "It runs faster in older rocks",
+    "It runs at one steady rate"
+   ],
+   "a": 2,
+   "why": "A steady rate means that counting the lead made tells how long the clock has run. A rate that changed would give a wrong time.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Some lead leaked out of a grain after it formed. What age would its clock show?",
+   "opts": [
+    "Too old",
+    "Too young",
+    "The right age"
+   ],
+   "a": 1,
+   "why": "Less lead looks like less time has passed. So scientists test for leaks and throw out leaky grains.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a giant crash explain the Moon's small iron core?",
+   "opts": [
+    "Iron cannot stick to the Moon",
+    "The Moon formed far from iron",
+    "The ring was mostly outer rock"
+   ],
+   "a": 2,
+   "why": "The Earth's iron sank to the middle, so the crash threw out mostly the rock above it. A Moon gathered from that rock would have little iron.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Moon rock matches Earth rock closely. How do some scientists answer this puzzle for the giant-impact idea?",
+   "opts": [
+    "A harder crash mixed Earth and the striker",
+    "The Moon formed far away and was caught",
+    "Nothing can explain it"
+   ],
+   "a": 0,
+   "why": "A harder crash would mix the material, so the Moon would look like Earth. Capture would make the rocks differ, and that is why it is doubted.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says meteorites also show why the world exists. What is wrong with that?",
+   "opts": [
+    "Meteorites cannot be measured",
+    "Measuring shows when, not why anything exists",
+    "Nothing is wrong"
+   ],
+   "a": 1,
+   "why": "The measurements say when the planets were gathered. They cannot test a question about why there is anything at all.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about the birth of the solar system is still open?",
+   "opts": [
+    "Whether planets go round the Sun",
+    "Whether the Sun is a star",
+    "Where the Earth's water came from"
+   ],
+   "a": 2,
+   "why": "Scientists still argue about asteroids, comets and the Earth's own rock as sources of water. The first two are settled.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Which order fits the story of the solar system?",
+   "opts": [
+    "Cloud falls in, disc flattens, Sun lights, planets finish growing",
+    "Planets grow, then a cloud falls in, then the Sun lights",
+    "The Sun lights first, then a disc forms from nothing"
+   ],
+   "a": 0,
+   "why": "The planets and the Sun are made from the cloud, so the cloud must come first. Spin flattens it, the middle lights up, and the planets finish growing in the disc.",
+   "outcome": 0
+  }
+ ],
+ "applications": [
+  "Geologists date rocks by counting uranium and lead atoms, and they check one clock against others. The same method gave the age of the meteorites. It is used on rocks in India and everywhere else to read the history of mountains.",
+  "Sample-return craft bring home pieces of asteroids. Japan's Hayabusa2 returned grains from the asteroid Ryugu in 2020. They were studied in laboratories to learn about the early solar system, and they needed a capsule that landed unbroken.",
+  "In 2022 a United States craft named DART hit a small asteroid on purpose to see whether a crash could change its path. The idea is that, if a dangerous asteroid is ever found, we may learn to turn it aside.",
+  "Astronomers hunting for new planets look for flat discs of gas and dust round young stars. The picture of a disc with gaps tells them where to look for planets that are still being made.",
+  "India's Chandrayaan-3 rover measured the soil near the Moon's south pole. Scientists at the Physical Research Laboratory in Ahmedabad used the results to test an idea. The idea is that the young Moon was once covered by an ocean of melted rock.",
+  "Space agencies count craters on the Moon and on Mars to estimate how old a surface is. A surface with few craters is younger than one packed with them, and this helps to choose safe landing places."
+ ],
+ "spotted": [
+  {
+   "text": "Look under a cot or a cupboard for soft grey balls of dust. Notice that no one made them. Grains met, clung and grew, which is the same kind of growth that built the first lumps in the disc.",
+   "art": "Soft grey balls of dust under a wooden cot, with a broom handle at the edge."
+  },
+  {
+   "text": "Watch a cook toss and spin dough into a thin round roti, or a dosa spreading on a tava. Notice how a spinning, spreading shape ends up flat and wide.",
+   "art": "A round dough sheet spinning in the air above a cook's hands."
+  },
+  {
+   "text": "Stir a glass of water with tea leaves in it. Watch the leaves circle and notice that they stay in the same flat layer as the water goes round.",
+   "art": "A steel tumbler seen from above with tea leaves circling in a spiral."
+  },
+  {
+   "text": "On a clear dark evening in winter, find the three stars in a row of Orion's belt. Below them look for the fuzzy middle star of the sword. It is a cloud where new stars are forming now.",
+   "art": "The three belt stars of Orion with a short line of stars below, the middle one a fuzzy glow."
+  },
+  {
+   "text": "Look at the Moon through the window or on a terrace after sunset. Notice the round dark patches and the bright rough parts. They are craters and plains, made when leftover lumps hit.",
+   "art": "A half Moon with dark patches and small round craters near its edge."
+  },
+  {
+   "text": "Look for sparks on an old tin roof or for a fading streak in the night sky. Most shooting stars are grains of dust that burn up in the air. They are small leftovers of the same kind that built the planets.",
+   "art": "A dark sky over rooftops with one thin bright streak."
+  }
+ ],
+ "ask_kids": [
+  "If you could ask the cloud one question, what would it be?",
+  "Where did the dust in the cloud come from? What does that say about the stuff in your own body?",
+  "Which is older, the Moon or the Earth's oldest crystal? How would you check?",
+  "A friend says the Earth and the sky are two different kinds of place. What would you say?",
+  "What is the difference between 'how old is the solar system?' and 'why is there a solar system?'",
+  "If you were choosing where to send a craft to learn the most about the first days, where would you send it? Why?",
+  "What do you think the Earth's water was doing before the Earth was here?",
+  "Which story of how the world began do you know? What question does it ask?"
+ ],
+ "jokes": [
+  {
+   "j": "How does the solar system hold up its trousers?",
+   "a": "With an asteroid belt!"
+  },
+  {
+   "j": "How do you throw a party in space?",
+   "a": "You planet!"
+  },
+  {
+   "j": "Why didn't the Sun go to college?",
+   "a": "It already had a million degrees."
+  },
+  {
+   "j": "Why did the Moon skip dinner?",
+   "a": "It was already full."
+  },
+  {
+   "j": "What did gravity say to the apple?",
+   "a": "'I am falling for you.'"
+  },
+  {
+   "j": "Why was the comet so good at telling stories?",
+   "a": "It always had a long tail, or tale."
+  },
+  {
+   "j": "What did one dust grain say to the other?",
+   "a": "'Let us stick together. We are going places.'"
+  },
+  {
+   "j": "Why are asteroids never lonely?",
+   "a": "They live in a belt full of friends."
+  },
+  {
+   "j": "How old is a clay lamp?",
+   "a": "One minute, three billion years, or older than the Sun, depending on which part of the story you ask."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "The 4.6 metre string stands for 4.6 billion years, with 1 centimetre for 10 million years. The dinosaurs that were not birds died out about 66 million years ago. How far from the right-hand end of the string is that? And people like us have lived for about 300,000 years. How far is that, in millimetres?",
+   "answer": "6.6 centimetres from the end. About 0.3 of a millimetre.",
+   "explain": "66 million ÷ 10 million = 6.6 centimetres. 300,000 ÷ 10 million = 0.03 centimetres, which is 0.3 of a millimetre. A pencil line is wider than that.",
+   "math_unit": "math.measurement-basics.scale-models.L4",
+   "how": "a1",
+   "context": "This problem uses the string timeline to turn very long times into small distances.",
+   "why_maths": "A scale turns a number too big to imagine into a length you can see, so you can compare very different times."
+  },
+  {
+   "problem": "A grain starts with 640 radioactive atoms. After each equal stretch of time, half of those left change. Write how many are left after 1, 2, 3, 4, 5 and 6 stretches. After how many stretches are fewer than 10 left?",
+   "answer": "320, 160, 80, 40, 20, 10. After 7 stretches, with 5 left, there are fewer than 10.",
+   "explain": "Halve each number. 640 ÷ 2 = 320, 320 ÷ 2 = 160, 160 ÷ 2 = 80, 80 ÷ 2 = 40, 40 ÷ 2 = 20, and 20 ÷ 2 = 10. After 6 stretches there are exactly 10, which is not fewer than 10. After 7, there are 5.",
+   "math_unit": "math.patterns.number-patterns.L4",
+   "how": "a2",
+   "context": "This problem uses the same halving pattern as the paper-square clock.",
+   "why_maths": "An atom clock is a halving pattern. Counting halvings forwards or backwards is how an age is worked out."
+  },
+  {
+   "problem": "Suppose the Sun is 998 of every 1,000 parts of the solar system's matter. What fraction is left for everything else? What percentage of the whole is that?",
+   "answer": "2 in 1,000, which is 1 in 500, which is 0.2 in every 100, or 0.2 per cent.",
+   "explain": "1,000 - 998 = 2. 2 ÷ 1,000 = 0.002, which is 0.2 per cent. 2 in 1,000 is the same as 1 in 500.",
+   "math_unit": "math.fractions.decimals-and-percentages.L4",
+   "context": "This problem shares out the matter of the solar system between the Sun and everything else.",
+   "why_maths": "Writing the same share as a fraction, a decimal and a percentage shows how small the planets are beside the Sun."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.sky.L4",
+  "title": "Star, Planet, Moon",
+  "note": "Topic-level song"
+ },
+ "links": [
+  {
+   "title": "NASA Solar System Exploration",
+   "url": "https://science.nasa.gov/solar-system/",
+   "kind": "website",
+   "why": "Free pages and pictures about every planet, the asteroids and the comets, with news of craft that visit them."
+  },
+  {
+   "title": "ISRO",
+   "url": "https://www.isro.gov.in/",
+   "kind": "website",
+   "why": "India's space agency. It has pages on Chandrayaan, with pictures and results from the Moon."
+  },
+  {
+   "title": "IUCAA, Pune",
+   "url": "https://www.iucaa.in/",
+   "kind": "place",
+   "where": "Pune",
+   "why": "An Indian astronomy institute with public lectures and a science centre. Check the website for visiting times."
+  },
+  {
+   "title": "Nehru Science Centre, Mumbai",
+   "url": "https://nehrusciencecentre.gov.in/",
+   "kind": "place",
+   "where": "Worli, Mumbai",
+   "why": "A science museum with displays on space. Check the website for opening times before going."
+  }
+ ],
+ "videos": [
+  {
+   "title": "How the solar system formed from a cloud",
+   "channel": "to be chosen",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the cloud, the spinning disc and the growing planets move, with the gathering shown step by step.",
+   "check": "No video has been chosen yet. Look for a short explainer that shows the flat disc and the frost line, and does not call the Moon's origin settled. Watch it first."
+  },
+  {
+   "title": "Hayabusa2 brings home grains from the asteroid Ryugu",
+   "channel": "to be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a real craft collect and return a sample, which links to the capsule challenge.",
+   "check": "No video has been chosen yet. Look for a clear account from the space agency or a science channel. Watch it first."
+  },
+  {
+   "title": "A radio picture of a young star's disc",
+   "channel": "to be chosen",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the real bright rings and dark gaps that astronomers read as young planets.",
+   "check": "No video has been chosen yet. Look for an explainer that says plainly that gaps may have other causes. Watch it first."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-pump",
+   "item": "A bicycle hand pump",
+   "kind": "tool",
+   "why": "For the squeezed-air test. About ₹150 to ₹400 at a cycle shop or on amazon.in.",
+   "url": "https://www.amazon.in/s?k=bicycle+hand+pump",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Borrow one from a neighbour or ask a cycle shop to let you pump a tyre there."
+  },
+  {
+   "id": "b-pori",
+   "item": "Puffed rice (pori or murmura), 250 grams",
+   "kind": "material",
+   "why": "For the sticky-ball test. About ₹20 to ₹40 at any grocery.",
+   "url": "https://www.amazon.in/s?k=puffed+rice+murmura",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use dry rava instead and compare the size of the coated patch."
+  },
+  {
+   "id": "b-marbles",
+   "item": "A small bag of marbles",
+   "kind": "material",
+   "why": "For the crater tray. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=glass+marbles+kids",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Use round dry chana or round pebbles of the same size."
+  },
+  {
+   "id": "b-cocoa",
+   "item": "Cocoa powder, a small packet",
+   "kind": "material",
+   "why": "A dark dusting makes the craters show up in white flour. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=cocoa+powder",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Use turmeric or ground black pepper."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 5 metres",
+   "kind": "tool",
+   "why": "For the string timeline, the crater widths and the capsule drop. About ₹40 to ₹120.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+5+metre",
+   "used_in": [
+    "a1",
+    "a3",
+    "ch1"
+   ],
+   "plan": "Mark a string at every 10 centimetres by holding it against a school ruler."
+  },
+  {
+   "id": "b-string",
+   "item": "5 metres of string or paper tape",
+   "kind": "material",
+   "why": "For the timeline of 4.6 billion years. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=cotton+string+roll",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Tape old newspaper strips end to end."
+  },
+  {
+   "id": "b-cotton",
+   "item": "Cotton wool, a small packet",
+   "kind": "material",
+   "why": "Padding for the sample capsule. About ₹20 to ₹40 at a medical shop.",
+   "url": "https://www.amazon.in/s?k=cotton+wool+roll",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use crumpled tissue or an old cloth."
+  },
+  {
+   "id": "b-biscuit",
+   "item": "A packet of plain biscuits",
+   "kind": "material",
+   "why": "The fragile 'asteroid rock' in the capsule challenge. About ₹10 to ₹20.",
+   "url": "https://www.amazon.in/s?k=marie+biscuits",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use dry crackers."
+  },
+  {
+   "id": "b-binoc",
+   "item": "Small binoculars (optional)",
+   "kind": "tool",
+   "why": "To see Moon craters better during the Moon watch. A child's pair costs about ₹500 to ₹1,500.",
+   "url": "https://www.amazon.in/s?k=kids+binoculars",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "You do not need them. The shape of the Moon and its dark patches show to the eye. Find a friend or a school that can lend a pair."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and the three worksheets",
+   "kind": "print",
+   "why": "The card game needs 38 cut-out cards, and the worksheets need paper. About ₹10 to ₹30 at a print shop.",
+   "url": "https://www.amazon.in/s?k=a4+printing+paper",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand on card or old paper, and answer the worksheets in a notebook."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a billion in the Indian way of counting?",
+   "a": "One hundred crore."
+  },
+  {
+   "q": "Name the two gases that made up most of the cloud.",
+   "a": "Hydrogen and helium."
+  },
+  {
+   "q": "What do we call a lump a few kilometres wide that grew in the young disc?",
+   "a": "A planetesimal."
+  },
+  {
+   "q": "Where do most asteroids lie?",
+   "a": "Between Mars and Jupiter."
+  },
+  {
+   "q": "Why must you never look straight at the Sun?",
+   "a": "Its light can damage the eye in moments."
+  },
+  {
+   "q": "Which part of the cloud became the Sun?",
+   "a": "The middle, where gas was squeezed and heated."
+  },
+  {
+   "q": "What is a meteorite?",
+   "a": "A piece of rock or metal from space that has fallen to the ground."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CLOUD",
+   "COMET",
+   "DENSE",
+   "FROST",
+   "SPINS"
+  ],
+  "quiz": [
+   [
+    "Planets give off their own light.",
+    false,
+    "Planets shine because sunlight bounces off them."
+   ],
+   [
+    "A spinning cloud that shrinks turns faster.",
+    true,
+    "Material closer to the middle turns faster, as a skater does with her arms in."
+   ],
+   [
+    "The Sun holds most of the matter in the solar system.",
+    true,
+    "The Sun has nearly all of it. The planets and moons are the leftover crumbs."
+   ],
+   [
+    "Ice could freeze close to the young Sun.",
+    false,
+    "Near the Sun it was too hot. Ice froze only beyond the frost line."
+   ],
+   [
+    "A bigger lump pulls in more than a smaller one.",
+    true,
+    "More mass means more gravity, so a bigger lump gathers faster."
+   ],
+   [
+    "Comets are made mostly of ice and dust.",
+    true,
+    "Comets formed in the cold outer parts and hold much ice."
+   ],
+   [
+    "A meteorite is a rock from space that has landed on the ground.",
+    true,
+    "A space rock that burns up in the air is a shooting star. One that lands is a meteorite."
+   ],
+   [
+    "Scientists have proved exactly how the Moon was made.",
+    false,
+    "The giant crash is the leading idea, but scientists still argue about its details."
+   ],
+   [
+    "Nobody is sure yet where all of the Earth's water came from.",
+    true,
+    "Asteroids, comets and the Earth's own rock are all argued about."
+   ],
+   [
+    "Heat and squeezing change how fast uranium turns into lead.",
+    false,
+    "The rate stays steady, which is why it works as a clock."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Asteroid",
+     "Comet",
+     "Planetesimal",
+     "Sun"
+    ],
+    "Sun",
+    "The other three are leftover lumps. The Sun is a star."
+   ],
+   [
+    [
+     "Nebula",
+     "Disc",
+     "Frost line",
+     "Crater"
+    ],
+    "Crater",
+    "The first three belong to the making of the disc. A crater is a hole made by a crash."
+   ],
+   [
+    [
+     "Meteorite",
+     "Moon rock",
+     "Zircon",
+     "Sunlight"
+    ],
+    "Sunlight",
+    "The first three are rocks that can be dated. Sunlight is not a rock."
+   ],
+   [
+    [
+     "Jupiter",
+     "Saturn",
+     "Mars",
+     "Neptune"
+    ],
+    "Mars",
+    "Mars is small and rocky. The other three are large worlds that grew outside the frost line."
+   ],
+   [
+    [
+     "Halley's comet",
+     "Kuiper belt",
+     "Oort cloud",
+     "Allende meteorite"
+    ],
+    "Allende meteorite",
+    "The first three are icy and far away. A meteorite has landed on Earth and is rocky."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "a1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "a4",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ }
 }

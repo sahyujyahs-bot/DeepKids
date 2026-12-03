@@ -643,7 +643,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. No experiment was tried: every hands-on result is written from reasoning and hedged with 'should'. No flame, no mains electricity and no radioactive material anywhere. The comb test depends on dry air and dry hair, so it is given as an example and not as the main investigation. The facts below were written from memory and each must be checked on the web before publishing.",
+  "note": "Deep fields only. No experiment was tried: every hands-on result is written from reasoning and hedged with 'should'. No flame, no mains electricity and no radioactive material anywhere. The comb test depends on dry air and dry hair, so it is given as an example and not as the main investigation. The facts below were written from memory and each must be checked on the web before publishing. The routine parts were also not tried: the marble results, the tape and comb results and the torch shield results are written with 'should'.",
   "main_investigation": "The Hidden Shape: what is under the board? A grown-up or a second child hides one flat-sided object (a round steel lid, a matchbox, a triangular block or an eraser) under the middle of a large stiff board or tray raised on four books, so that marbles can roll under it but nobody can see in. First guess the shape with a reason before rolling anything. Then roll a marble under the board from a marked spot on one side, and mark on paper where it comes out. Do this from at least ten spots on each of the four sides, three rolls from each spot, because one roll can be a fluke. Marbles that pass straight through show where the object is not. Marbles that come back or turn show where an edge is and which way it faces. Draw the shape, then roll twenty more times and improve the drawing, and only then look. A round object should send marbles off at many angles, and a flat side should send them back the same way each time. Backup if there are no marbles: use whole dry chickpeas or small rubber balls. What the test cannot show: real atoms repel the particles without touching them, and the nucleus is far smaller for its atom than any object under a board. Marbles are a choking risk for children under five.",
   "verify": [
    "Kanada and the Vaisheshika paramanu teaching, with dates uncertain; Democritus about 400 BCE; Jain paramanu; Dalton in the early 1800s",
@@ -669,10 +669,2609 @@
    "Bothe and Becker 1930; the Joliot-Curies' early 1932 result",
    "The human body has about 7 followed by 27 zeros atoms",
    "Paraphrases of the Kena Upanishad's opening, the Jain anekantavada teaching and elephant story, Nagarjuna's view, Heisenberg's remark, Feynman's remark on energy, and Ian Hacking's argument",
-   "Human echolocation by some blind people; insect-eating bats hunting by echoes"
+   "Human echolocation by some blind people; insect-eating bats hunting by echoes",
+   "Proton numbers used in the project: sodium 11, aluminium 13, chlorine 17, calcium 20, iron 26, copper 29; steel is mostly iron; pencil lead is graphite, a form of carbon",
+   "A hair is about 0.05 to 0.1 millimetre wide; the electron cloud of hydrogen in its lowest level is thickest near the nucleus",
+   "Photocopiers use electric charge to pull powder on to paper; many ionisation smoke alarms hold a tiny sealed radioactive source; PET scans use short-lived positron-emitting atoms",
+   "Pulled off a table side by side, two tape strips push apart; pulled apart after being stuck together, they attract; a comb rubbed on hair gains electrons from the hair",
+   "Neutron numbers used in the game: hydrogen 0, helium 2, lithium 4, beryllium 5 (the most common kinds)"
   ],
   "flashcard_words": [
-   "atom", "element", "particle", "electric charge", "positive", "negative", "attract", "repel", "electron", "mass", "model", "plum pudding model", "radioactive", "gold foil test", "nucleus", "proton", "neutron", "isotope", "strong force", "energy", "energy level", "electron cloud", "exclusion principle", "boson", "ion", "radioactivity", "half-life", "radiation warning sign", "quark", "matter", "field", "antimatter", "positron", "fundamental particle", "evidence", "scatter"
+   "atom",
+   "element",
+   "particle",
+   "electric charge",
+   "positive",
+   "negative",
+   "attract",
+   "repel",
+   "electron",
+   "mass",
+   "model",
+   "plum pudding model",
+   "radioactive",
+   "gold foil test",
+   "nucleus",
+   "proton",
+   "neutron",
+   "isotope",
+   "strong force",
+   "energy",
+   "energy level",
+   "electron cloud",
+   "exclusion principle",
+   "boson",
+   "ion",
+   "radioactivity",
+   "half-life",
+   "radiation warning sign",
+   "quark",
+   "matter",
+   "field",
+   "antimatter",
+   "positron",
+   "fundamental particle",
+   "evidence",
+   "scatter"
+  ]
+ },
+ "terms": [
+  {
+   "term": "atom",
+   "meaning": "The smallest piece of an element that is still that element. Atoms are far too small to see, and they are made of even smaller parts.",
+   "example": "A gold ring is made of gold atoms. About ten million atoms side by side would make a line one millimetre long.",
+   "art": "A gold ring zoomed in step by step until a tiny round shape is seen."
+  },
+  {
+   "term": "element",
+   "meaning": "A kind of matter made of only one kind of atom, such as gold, iron or oxygen.",
+   "example": "A copper wire is the element copper. Every atom in it has the same number of protons.",
+   "art": "A copper wire next to a row of identical atom dots."
+  },
+  {
+   "term": "particle",
+   "meaning": "A very small piece of matter, such as an atom or one of the parts inside an atom.",
+   "example": "A grain of smoke is made of many particles. An electron is a particle far smaller than an atom.",
+   "art": "A spray of tiny dots flying out from a bright point."
+  },
+  {
+   "term": "electric charge",
+   "meaning": "A property of matter that comes in two kinds, called positive and negative. Scientists can measure charge exactly. What charge finally is, nobody can yet say.",
+   "example": "A plastic comb rubbed on dry hair gains charge, and it can lift small bits of paper.",
+   "art": "A comb near bits of paper with a few bits jumping up to it."
+  },
+  {
+   "term": "positive",
+   "meaning": "One of the two kinds of electric charge. Protons carry it.",
+   "example": "The name positive was chosen by Benjamin Franklin in the 1700s. It could just as well have been the other way round.",
+   "art": "A circle with a plus sign inside it."
+  },
+  {
+   "term": "negative",
+   "meaning": "The other kind of electric charge. Electrons carry it.",
+   "example": "A comb rubbed on dry hair picks up electrons from the hair, so the comb becomes negative.",
+   "art": "A circle with a minus sign inside it."
+  },
+  {
+   "term": "attract",
+   "meaning": "To pull towards. Opposite charges attract each other.",
+   "example": "A positive and a negative charge pull together, like two opposite ends of a pair of magnets.",
+   "art": "Two circles, one plus and one minus, with arrows pointing at each other."
+  },
+  {
+   "term": "repel",
+   "meaning": "To push away. Charges of the same kind repel each other.",
+   "example": "Two strips of tape pulled off a table in the same way push each other apart.",
+   "art": "Two circles with plus signs and arrows pointing apart."
+  },
+  {
+   "term": "electron",
+   "meaning": "A very light particle with negative electric charge, found outside the nucleus of an atom.",
+   "example": "It takes about 1,800 electrons to weigh as much as the lightest atom. The charge that you move to a comb by rubbing is made of electrons.",
+   "art": "A tiny dot with a minus sign, next to a much larger ball."
+  },
+  {
+   "term": "mass",
+   "meaning": "How much matter a thing has. We use the word for how hard a thing is to speed up or slow down.",
+   "example": "A full steel tumbler has more mass than an empty one, so it is harder to push along a table.",
+   "art": "An empty tumbler and a full tumbler on a pair of scales."
+  },
+  {
+   "term": "gravity",
+   "meaning": "The pull that every bit of matter has on every other bit of matter. Scientists can measure how gravity acts very exactly. Nobody yet knows what gravity is at its deepest level.",
+   "example": "A mango falls to the ground because the Earth and the mango pull on each other. Gravity is far too weak to matter between single atoms.",
+   "art": "A mango falling from a tree with arrows between the mango and the Earth."
+  },
+  {
+   "term": "model",
+   "meaning": "A picture, a drawing or a description that scientists build to explain what they have measured. It is kept while it fits the evidence and changed when it does not.",
+   "example": "A drawing of an atom is a model. So is a map that shows where a street dog is most often found.",
+   "art": "A child's drawing of a ball with circles round it, with a question mark."
+  },
+  {
+   "term": "plum pudding model",
+   "meaning": "J. J. Thomson's guess that an atom is a soft ball of positive charge with electrons dotted through it, like raisins in a bun.",
+   "example": "A raisin bun has dough all through it and raisins scattered in the dough. Thomson's atom was soft all the way through.",
+   "art": "A round bun with raisins, labelled as an atom."
+  },
+  {
+   "term": "radioactive",
+   "meaning": "Describes an atom of an unstable kind. Sooner or later it throws out a particle or a ray and becomes a different kind of atom.",
+   "example": "Uranium is radioactive. The tiny fast particles that Rutherford used came from a radioactive material.",
+   "art": "A large atom with a small particle flying out of it."
+  },
+  {
+   "term": "gold foil test",
+   "meaning": "The test in which fast particles were fired at a very thin sheet of gold, to find what is inside an atom.",
+   "example": "Nearly all the particles went straight through. A few bounced back, which showed that the atom has a tiny heavy centre.",
+   "art": "A thin gold sheet with a stream of dots passing through and a few bouncing back."
+  },
+  {
+   "term": "nucleus",
+   "meaning": "The tiny, heavy, positively charged centre of an atom. It holds protons and neutrons.",
+   "example": "If an atom were as wide as your room, its nucleus would be a speck about as thin as a hair.",
+   "art": "A small bright dot at the middle of a big faint cloud."
+  },
+  {
+   "term": "proton",
+   "meaning": "A particle in the nucleus with one positive charge. The number of protons decides which element an atom is.",
+   "example": "An atom with six protons is always carbon. An atom with eight is always oxygen.",
+   "art": "A small ball with a plus sign inside a nucleus."
+  },
+  {
+   "term": "neutron",
+   "meaning": "A particle in the nucleus with no electric charge. It weighs about the same as a proton.",
+   "example": "A helium nucleus has two protons and two neutrons, which is why it weighs about as much as four protons.",
+   "art": "A small ball with no sign next to two balls with plus signs."
+  },
+  {
+   "term": "isotope",
+   "meaning": "One of the kinds of atom of one element. They have the same number of protons and different numbers of neutrons.",
+   "example": "Most carbon atoms have six neutrons, a few have seven, and a very few have eight. All of them are carbon.",
+   "art": "Three carbon nuclei with the same protons and different neutrons."
+  },
+  {
+   "term": "strong force",
+   "meaning": "The attraction that holds the protons and neutrons of a nucleus together. It is much stronger than the push between protons, and it acts only across a nucleus.",
+   "example": "Two magnets with like ends together push apart. The strong force holds protons together against a push like that.",
+   "art": "Protons in a nucleus with short arrows pulling them together."
+  },
+  {
+   "term": "energy",
+   "meaning": "A word we use for what lets things happen. Movement, heat and light are some forms of it. Science has no final answer to what energy is. We use the word to keep track of changes.",
+   "example": "An electron in an atom can have only certain amounts of energy. It gives out light when it drops to a lower one.",
+   "art": "A ladder with steps, with a ball dropping from a high step to a low one."
+  },
+  {
+   "term": "energy level",
+   "meaning": "One of the fixed amounts of energy that an electron in an atom can have. It is like a step of a ladder, with nothing between the steps.",
+   "example": "Hot sodium gives out yellow light. The colour is the size of one step in the sodium atom.",
+   "art": "A ladder of four steps with a glowing arrow from the top step to a lower one."
+  },
+  {
+   "term": "electron cloud",
+   "meaning": "A map of where an electron is likely to be found around a nucleus. It is thick where finding the electron is likely and thin where it is unlikely.",
+   "example": "A map that shows where a street dog is most often found tells you where to look, and not where she is this minute.",
+   "art": "A fuzzy shaded ball, thick near the middle and thin at the edge."
+  },
+  {
+   "term": "exclusion principle",
+   "meaning": "The rule that no two electrons in an atom can be in exactly the same state. So the electrons must fill different levels.",
+   "example": "People fill the seats in a hall one to a seat. When the front row is full, the next person sits farther back.",
+   "art": "A row of seats filling from the front, with one person on each seat."
+  },
+  {
+   "term": "boson",
+   "meaning": "A kind of particle that can crowd into one state with any number of others. Light is made of bosons. The name honours Satyendra Nath Bose.",
+   "example": "Any number of particles of light can share one state, unlike electrons.",
+   "art": "Many small particles stacked in one place."
+  },
+  {
+   "term": "ion",
+   "meaning": "An atom that has lost or gained one or more electrons, so that it carries an electric charge. It is still the same element, because its protons have not changed.",
+   "example": "When salt dissolves in water, its atoms are in the form of ions.",
+   "art": "An atom with one electron flying off, labelled with a plus sign."
+  },
+  {
+   "term": "radioactivity",
+   "meaning": "The change of an unstable nucleus into a different nucleus, in which it throws out particles or rays.",
+   "example": "Henri Becquerel noticed in 1896 that uranium fogs a wrapped photographic plate. Marie Curie gave this its name.",
+   "art": "A wrapped photographic plate with a dark patch beside a lump of rock."
+  },
+  {
+   "term": "half-life",
+   "meaning": "The time in which half of the atoms of a radioactive kind have changed. Each kind has its own fixed half-life.",
+   "example": "A radioactive kind of carbon has a half-life of about 5,730 years, and it is used to date things that were once alive.",
+   "art": "A pile of dots that halves in each of three steps."
+  },
+  {
+   "term": "radiation warning sign",
+   "meaning": "A sign with three black blades on a yellow ground. It means radioactive material. Keep away, and tell a grown-up.",
+   "example": "Hospitals and laboratories use the sign on doors and boxes that hold radioactive material.",
+   "art": "A yellow sign with three black blades round a dot."
+  },
+  {
+   "term": "quark",
+   "meaning": "A particle that protons and neutrons are made of. Each proton and each neutron holds three.",
+   "example": "A proton holds two 'up' quarks and one 'down' quark. A neutron holds one up and two down.",
+   "art": "A proton shown as a ball with three small dots inside."
+  },
+  {
+   "term": "matter",
+   "meaning": "Whatever things are made of. Science has working meanings for matter and no final one.",
+   "example": "A stone, a neem tree and your own body are all matter, made from the same few kinds of particle.",
+   "art": "A stone, a leaf and a hand in a row."
+  },
+  {
+   "term": "field",
+   "meaning": "Something that fills a region of space and can push or pull on things in it. Many physicists think of a particle as a small ripple in a field.",
+   "example": "A magnet's pull spreads round it. You can see it when iron filings line up near the magnet.",
+   "art": "Iron filings in curved lines round a magnet."
+  },
+  {
+   "term": "antimatter",
+   "meaning": "Matter made of particles that match ordinary particles in mass but have the opposite charge.",
+   "example": "A positron is the antimatter twin of an electron. When the two meet, both vanish and light comes out.",
+   "art": "An electron and a positron meeting in a flash of light."
+  },
+  {
+   "term": "positron",
+   "meaning": "The antimatter twin of the electron. It has the same mass and a positive charge.",
+   "example": "A PET scan in a hospital uses a safe, tiny amount of a substance that gives off positrons.",
+   "art": "A small ball with a plus sign next to a small ball with a minus sign."
+  },
+  {
+   "term": "fundamental particle",
+   "meaning": "A particle that has no parts, as far as any test so far can tell.",
+   "example": "Electrons and quarks look like points with no inside in every test made so far. Nobody knows if a bigger machine would find parts.",
+   "art": "A single dot labelled with a question mark."
+  },
+  {
+   "term": "evidence",
+   "meaning": "Something we can see, measure or test that helps to show whether an idea is right or wrong.",
+   "example": "The way marbles bounce is evidence for the shape of the hidden object under the board.",
+   "art": "A magnifying glass over a pencil drawing of a hidden shape."
+  },
+  {
+   "term": "scatter",
+   "meaning": "To send in many directions after a hit. Scientists study how a beam of particles scatters to learn what it hit.",
+   "example": "The few particles that bounced straight back from the gold foil told Rutherford that the nucleus is heavy.",
+   "art": "A stream of dots hitting a target and spreading out in several directions."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Hidden Shape: what is under the board?",
+   "mins": 40,
+   "days": 1,
+   "question": "A flat-sided object is hidden under a board. You may not look. Can you draw its shape only from where rolled marbles come out?",
+   "predict": "Before rolling anything, guess the shape of the hidden object and say why you think so. Will marbles that hit the middle of a flat side come straight back, or turn off?",
+   "fair_test": "The marbles are always rolled the same gentle speed from marked spots, and from the same distance, on a flat floor. The object stays in one place and the board stays on the same four books. Every spot is tried three times, because one roll can be a fluke. The helper who hides the object keeps it secret until the very end.",
+   "results_table": [
+    "Side of the board",
+    "Spot (1 to 10)",
+    "Roll 1 (straight, back, left, right)",
+    "Roll 2",
+    "Roll 3"
+   ],
+   "materials": [
+    {
+     "item": "a large stiff board or tray, about 40 centimetres by 30 centimetres (a chopping board or a baking tray turned over)",
+     "qty": 1
+    },
+    {
+     "item": "4 books or wooden blocks, each about 3 centimetres thick, to raise the corners of the board",
+     "qty": 4
+    },
+    {
+     "item": "one flat-sided object at least 1.5 centimetres tall, kept secret: a round steel lid, a matchbox, a triangular block or an eraser",
+     "qty": 1
+    },
+    {
+     "item": "6 marbles, or whole dry chana or small rubber balls",
+     "qty": 6
+    },
+    {
+     "item": "a large sheet of paper, such as two sheets of newspaper taped together, to cover the floor under and round the board",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "tape to hold the object and the paper in place",
+     "qty": 1
+    },
+    {
+     "item": "a second person to hide the object",
+     "qty": 1
+    }
+   ],
+   "record": "Draw the board's outline on the paper. For each of the 40 spots, write whether the marble went straight through, came back, or turned left or right. Then draw the shape that you think is under the board, say why, and look.",
+   "context": "In this experiment you work out the shape of a hidden object from the way marbles bounce off it. Scientists did the same thing with atoms. You find out how a shape you cannot see can still be drawn from evidence.",
+   "safety": "Marbles are a choking risk for children under five. Keep them out of reach of small children.",
+   "setup": [
+    {
+     "art": "A large sheet of paper on a floor with a board raised on four books in the middle and a pencil outline of the board on the paper.",
+     "caption": "1. Lay the paper on a smooth floor. Raise the board on four books, and draw round the board on the paper."
+    },
+    {
+     "art": "Forty small start marks drawn in a line along each of the four sides of the board, ten for each side, about 10 centimetres from the board.",
+     "caption": "2. Mark 10 start spots on each of the four sides, about 3 centimetres apart. Number them."
+    },
+    {
+     "art": "A grown-up sliding a matchbox under the middle of the board while a child looks away.",
+     "caption": "3. While you look away, a helper hides one object under the middle of the board. Do not look."
+    },
+    {
+     "art": "A child rolling a marble along a ruler towards the board from a numbered spot, with a pencil arrow where it comes out.",
+     "caption": "4. Roll a marble from spot 1 three times. Mark where each one comes out. Then do every spot."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Lay the paper on a smooth floor. Put the four books in a rectangle and rest the board on them, about 3 centimetres above the paper. Draw round the board. Then mark 10 start spots along each of the four sides, about 10 centimetres from the board and 3 centimetres apart. Number them 1 to 10.",
+     "say": "We will find a hidden shape without lifting the board. First we build the test. Why do you think we need ten spots on each side?",
+     "kid": "Lay the paper down. Put the board on the books. Mark ten start spots on each side.",
+     "adult": false,
+     "parent": "The gap under the board must be wider than a marble. Test it with one marble before you begin. The spots should lie along a line parallel to each side. A smooth floor makes the marbles roll straight."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "The helper hides the object under the middle of the board while the child is out of the room. The helper tapes it to the paper so that a marble cannot push it. The object must be shorter than the gap under the board.",
+     "say": "Look away while I hide something under the board. Do not peek. You will find out what it is by rolling marbles.",
+     "kid": "Look away. A helper hides one shape under the board.",
+     "adult": false,
+     "parent": "If you are on your own with the child, hide it yourself while the child is in another room. Do not say what it is. Choose a shape with flat sides, such as a matchbox or a round lid."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Ask for a guess about the shape and the reason. Write both at the top of the page.",
+     "say": "What do you think is hidden? Why do you think so? How could a marble tell you?",
+     "kid": "Guess the hidden shape. Write what you think and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If a marble hits a flat side head-on, which way do you think it goes?",
+       "good": [
+        "It comes back along the way it went.",
+        "It bounces straight back."
+       ]
+      },
+      {
+       "q": "If a marble hits a round object, which way do you think it goes?",
+       "good": [
+        "It goes off at an angle.",
+        "It could go off in many directions."
+       ]
+      }
+     ],
+     "parent": "Any guess with a reason is a good guess. Do not say whether it is right."
+    },
+    {
+     "id": "s4",
+     "mins": 9,
+     "do": "Roll from sides 1 and 2. At each spot, roll a marble three times, gently along a ruler, towards the board. Watch where each one comes out. Mark a tick if it goes straight through. Mark an arrow if it comes back or turns.",
+     "say": "Roll gently and the same each time. Does the marble go straight, come back or turn? Which spots make it do something different?",
+     "kid": "Roll from spots 1 to 10 on two sides. Roll each spot three times. Mark what the marble does.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does it tell you when a marble goes straight through?",
+       "good": [
+        "Nothing is in the way on that path.",
+        "The object is not on that line."
+       ]
+      }
+     ],
+     "parent": "Roll at the same speed each time. A gentle push, not a flick. Most spots at the edges should send the marble straight through. A few spots near the middle may send it back or off to one side. Fetch the marbles after each spot. If you are not sure what it did, roll it again."
+    },
+    {
+     "id": "s5",
+     "mins": 9,
+     "do": "Do the same from sides 3 and 4. The marbles that came back or turned in the first two sides will help you to guess where the object is.",
+     "say": "Where do the marbles come back? What shape would send them back that way?",
+     "kid": "Roll from the other two sides. Mark what the marbles do.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where on the board did the marbles do something different from the rest?",
+       "good": [
+        "Near the middle, where the object is.",
+        "At the spots that line up with the object."
+       ]
+      }
+     ],
+     "parent": "If a marble does not come out, wait a moment. It may have stopped under the board. Tilt the board a little to free it, and do not look at the object."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Look at all your marks. Draw the shape that you think is hidden, with its sides and corners, on a clean part of the paper. Write the sentence: I think the shape is ... because ...",
+     "say": "Where are the sides? Are they flat, or curved? How long is each one? Draw what the marbles told you.",
+     "kid": "Draw the hidden shape from your marks. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which marks tell you where a flat side is?",
+       "good": [
+        "The ones that came back along their path.",
+        "The ones that all bounced the same way."
+       ]
+      }
+     ],
+     "parent": "A round object should send marbles off at many angles. A flat side should send them back the same way each time. This is the same kind of reasoning as in the gold foil test."
+    },
+    {
+     "id": "s7",
+     "mins": 4,
+     "do": "Roll twenty more times at the spots where you are least sure. Add what you find to your drawing, and change it if you must.",
+     "say": "Which part of your drawing are you least sure about? Which spots will help there?",
+     "kid": "Roll twenty more marbles where you are unsure. Improve your drawing.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do more rolls improve the drawing?",
+       "good": [
+        "Each roll tests one more path.",
+        "The gaps in the picture get filled in."
+       ]
+      }
+     ],
+     "parent": "Let the child choose the spots. More rolls in a few chosen places teach more than more rolls everywhere."
+    },
+    {
+     "id": "s8",
+     "mins": 2,
+     "do": "Lift the board and look at the object. Compare it with your drawing. Write three sentences: what I think, what I saw, why.",
+     "say": "How close was your drawing? Which part was hardest to find? What can marbles not tell you about the object?",
+     "kid": "Lift the board. Compare. Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What could marbles not tell you about the hidden object?",
+       "good": [
+        "Its colour.",
+        "What it is made of, or how tall it is."
+       ]
+      }
+     ],
+     "parent": "Real atoms do not touch the particles they bounce. They repel them over a small distance. The nucleus is also far smaller for its atom than any object is for its board. The test cannot show that, so it is only a picture of the method.",
+     "think": "If the object had been a shape with a hole in it, how many more rolls would you have needed?"
+    }
+   ],
+   "backup": "If you have no marbles, use whole dry chana or small rubber balls. If the marbles stick under the board, raise it on thicker books. If the board bends and touches the object, use a stiffer board."
+  },
+  {
+   "id": "e2",
+   "title": "Rubbed things: can you move electric charge, and are there two kinds?",
+   "mins": 25,
+   "days": 1,
+   "question": "When you rub a plastic comb on dry hair, does it pick up paper? When you pull two strips of tape off a table, do they push or pull each other?",
+   "predict": "Before you rub anything, guess. Will a comb pick up small bits of paper before it is rubbed? After it is rubbed? Why do you think so?",
+   "fair_test": "The same comb, the same bits of paper and the same number of strokes are used each time. The comb is held the same distance from the paper, about one finger-width. Each try is repeated three times, because dry air and dry hair change the result from day to day.",
+   "results_table": [
+    "Try",
+    "Strokes",
+    "Bits of paper that jumped",
+    "Tape strips: pushed, pulled or nothing"
+   ],
+   "materials": [
+    {
+     "item": "a plastic comb or a plastic ruler",
+     "qty": 1
+    },
+    {
+     "item": "about 20 tiny bits of tissue or paper, each about 1 centimetre across",
+     "qty": 1
+    },
+    {
+     "item": "a roll of clear sticky tape",
+     "qty": 1
+    },
+    {
+     "item": "a smooth table",
+     "qty": 1
+    },
+    {
+     "item": "a balloon, as a backup",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Write how many bits of paper jumped after each try. Write what the two tape strips did. Then write three sentences: what I think, what I saw, why.",
+   "context": "In this experiment you rub a comb and pull tape to move electric charge. You find out that rubbing moves charge and that charge comes in two kinds. Charge is inside all ordinary matter, including the atoms in this lesson.",
+   "setup": [
+    {
+     "art": "A plastic comb held above a pile of small paper bits on a table, before rubbing, with nothing moving.",
+     "caption": "1. Spread the bits of paper on a table. Hold the unrubbed comb one finger-width above them."
+    },
+    {
+     "art": "A child rubbing a comb through dry hair 20 times.",
+     "caption": "2. Rub the comb through dry hair 20 times. Then hold it above the paper bits."
+    },
+    {
+     "art": "Two strips of sticky tape hanging from a child's fingers, swinging apart.",
+     "caption": "3. Pull two tape strips off the table. Hold them near each other."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Cut 20 tiny bits of paper or tissue and spread them on the table. Hold the plain comb one finger-width above them and look. Count how many bits jump.",
+     "say": "Does the plain comb pick anything up? Write the number. We will try again after rubbing.",
+     "kid": "Spread the bits of paper. Hold the plain comb above them. Count.",
+     "adult": false,
+     "parent": "The room should be as dry as you can find, such as a cool morning with the window shut. A very damp day can stop the effect. If nothing works at the end, write 'no effect today' and try again on a drier day."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask for the guess and the reason. Write both on the results page.",
+     "say": "What will the comb do after it is rubbed? Why do you think so?",
+     "kid": "Guess what the comb will do after rubbing. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think rubbing changes about the comb?",
+       "good": [
+        "Something moves from the hair to the comb.",
+        "The comb gets something it did not have."
+       ]
+      }
+     ],
+     "parent": "Do not name charge yet. Let the child say what they think."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Rub the comb through dry hair 20 times, or on a dry woollen or nylon cloth. Hold it one finger-width above the paper bits. Count how many jump. Do this three times and write each number.",
+     "say": "What happens to the bits of paper? Is it the same each time? Why do you think the comb can do this?",
+     "kid": "Rub the comb 20 times. Hold it above the paper. Count. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the 'something' on the comb come from?",
+       "good": [
+        "From the hair, by rubbing.",
+        "It was moved from the hair to the comb."
+       ]
+      }
+     ],
+     "parent": "Most families see several bits jump. If none jump, rub 20 more strokes and use dry hair or a dry woollen cloth. If still nothing, try the balloon on dry hair."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Tear two strips of sticky tape, each about 15 centimetres long. Fold a small tab at the end of each. Press both strips side by side on the table. Pull them off quickly, hold them by the tabs and bring them near each other. Then press one strip on top of the other, pull them apart quickly and bring them near each other again.",
+     "say": "Do the two strips push or pull each other the first time? What about the second time? Why might they be different?",
+     "kid": "Pull two tape strips off the table. Bring them near. Then try the stuck-together pair.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do your two tries suggest about electric charge?",
+       "good": [
+        "There are two kinds of charge.",
+        "Strips with the same kind push apart, and strips with different kinds pull together."
+       ]
+      }
+     ],
+     "parent": "Pulled off the table side by side, the strips should push apart. Pulled apart after being stuck together, they should pull towards each other. Both effects need dry air. Tape may stick to a hand or a sleeve, so hold the tabs only."
+    },
+    {
+     "id": "s5",
+     "mins": 4,
+     "do": "Write the three sentences: what I think, what I saw, why. Then talk about what the test cannot tell us.",
+     "say": "Rubbing moved something. What might it be? Can this test tell us what charge is?",
+     "kid": "Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What can this test not tell us about charge?",
+       "good": [
+        "It cannot say what charge finally is.",
+        "It cannot say what is moving, such as electrons."
+       ]
+      }
+     ],
+     "parent": "The test cannot tell us what charge is. Scientists can measure charge exactly, and nobody can yet say what it finally is. It also does not show that electrons moved. That comes from other tests.",
+     "think": "If rubbing can move charge, where must charge be before rubbing?"
+    }
+   ],
+   "backup": "On a damp day, rub a balloon on dry hair and hold it near the paper bits. Or do the tape test only. If nothing works, write 'no effect today' as a real result, and try again on a drier day."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Build the Atom: a card game about protons, neutrons and electrons",
+   "mins": 25,
+   "players": [
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this card game you collect protons, neutrons and electrons to build whole atoms. You find out that the number of protons names the element and that an atom with no charge has as many electrons as protons.",
+   "setup": [
+    {
+     "art": "A table with 54 part cards shuffled into a face-down pile and 8 element cards laid face up in a row.",
+     "caption": "1. Cut out the 54 part cards and the 8 element cards. Shuffle the part cards. Lay the element cards in a row."
+    },
+    {
+     "art": "Two players each with an element card, a hand of four part cards and a sheet with a small circle for the nucleus.",
+     "caption": "2. Each player takes an element card and draws 4 cards. Draw a small circle for the nucleus on a sheet."
+    },
+    {
+     "art": "A player placing a proton and a neutron in the circle and an electron outside it.",
+     "caption": "3. On your turn, draw a card, then place cards on your atom."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "18 proton cards",
+     "items": [
+      "Proton 1 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 2 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 3 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 4 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 5 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 6 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 7 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 8 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 9 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 10 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 11 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 12 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 13 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 14 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 15 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 16 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 17 of 18. Positive charge. Goes in the nucleus.",
+      "Proton 18 of 18. Positive charge. Goes in the nucleus."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "18 neutron cards",
+     "items": [
+      "Neutron 1 of 18. No charge. Goes in the nucleus.",
+      "Neutron 2 of 18. No charge. Goes in the nucleus.",
+      "Neutron 3 of 18. No charge. Goes in the nucleus.",
+      "Neutron 4 of 18. No charge. Goes in the nucleus.",
+      "Neutron 5 of 18. No charge. Goes in the nucleus.",
+      "Neutron 6 of 18. No charge. Goes in the nucleus.",
+      "Neutron 7 of 18. No charge. Goes in the nucleus.",
+      "Neutron 8 of 18. No charge. Goes in the nucleus.",
+      "Neutron 9 of 18. No charge. Goes in the nucleus.",
+      "Neutron 10 of 18. No charge. Goes in the nucleus.",
+      "Neutron 11 of 18. No charge. Goes in the nucleus.",
+      "Neutron 12 of 18. No charge. Goes in the nucleus.",
+      "Neutron 13 of 18. No charge. Goes in the nucleus.",
+      "Neutron 14 of 18. No charge. Goes in the nucleus.",
+      "Neutron 15 of 18. No charge. Goes in the nucleus.",
+      "Neutron 16 of 18. No charge. Goes in the nucleus.",
+      "Neutron 17 of 18. No charge. Goes in the nucleus.",
+      "Neutron 18 of 18. No charge. Goes in the nucleus."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "18 electron cards",
+     "items": [
+      "Electron 1 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 2 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 3 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 4 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 5 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 6 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 7 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 8 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 9 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 10 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 11 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 12 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 13 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 14 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 15 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 16 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 17 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.",
+      "Electron 18 of 18. Negative charge. Goes outside the nucleus, in the electron cloud."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "8 element cards",
+     "items": [
+      "Hydrogen. 1 proton, 0 neutrons and 1 electron. Worth 1 point.",
+      "Hydrogen. 1 proton, 0 neutrons and 1 electron. Worth 1 point.",
+      "Helium. 2 protons, 2 neutrons and 2 electrons. Worth 2 points.",
+      "Helium. 2 protons, 2 neutrons and 2 electrons. Worth 2 points.",
+      "Lithium. 3 protons, 4 neutrons and 3 electrons. Worth 3 points.",
+      "Lithium. 3 protons, 4 neutrons and 3 electrons. Worth 3 points.",
+      "Beryllium. 4 protons, 5 neutrons and 4 electrons. Worth 4 points.",
+      "Beryllium. 4 protons, 5 neutrons and 4 electrons. Worth 4 points."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each atom that a player completes, and a total",
+     "items": [
+      "Atom 1. Element and points: ____",
+      "Atom 2. Element and points: ____",
+      "Atom 3. Element and points: ____",
+      "Atom 4. Element and points: ____",
+      "Atom 5. Element and points: ____",
+      "Atom 6. Element and points: ____",
+      "Total points: ____"
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the 8 element cards face up in a row. Each player takes one. Two players may build the same element, because each element has two cards.",
+    "Each player draws 4 part cards and keeps them hidden. Put the rest face down as the draw pile. Draw a small circle for the nucleus on a sheet of paper. Electrons go outside the circle.",
+    "On your turn, draw the top card of the draw pile. Or take the top card of the discard pile. If you do that, you must place at least one card on your atom that turn.",
+    "Then place any cards from your hand on your atom. Protons and neutrons go in the nucleus circle. Electrons go outside it. You may not place more cards of a kind than your element card asks for.",
+    "At the end of your turn, if you hold more than 6 cards, discard down to 6.",
+    "An atom is complete when it has exactly the protons, neutrons and electrons that its element card shows. Say 'Complete'. Score the points on the card and write them on your score sheet. Put the atom's cards on the discard pile.",
+    "After you complete an atom, take another element card from the row if one is left. If none is left, you stop building and keep drawing and discarding.",
+    "The game ends when the draw pile runs out. Finish the round, so that everyone has the same number of turns. An atom that is not complete scores nothing.",
+    "The player with the most points wins. If there is a tie, the tied players share the win.",
+    "Say it aloud each time: the number of protons names the element, and the electrons balance the protons."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 54 part cards and the 8 element cards. Shuffle the part cards. Lay out the element cards. Each player takes one, draws 4 cards and draws a nucleus circle on paper.",
+     "say": "Each of you will build one atom. The element card says how many protons, neutrons and electrons it needs. Which element will you take?",
+     "kid": "Cut out the cards. Choose an element. Draw 4 cards.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for next time. Read the rules aloud once before the first turn. The neutron numbers shown are those of the most common kind of each atom."
+    },
+    {
+     "id": "g1s2",
+     "mins": 8,
+     "do": "Play the first few turns. Draw a card, then place the protons, neutrons and electrons that your element needs. Discard down to six cards.",
+     "say": "Which cards do you need? Which ones can you put down now?",
+     "kid": "Draw a card. Place cards on your atom. Keep six or fewer.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does an atom need the same number of electrons as protons?",
+       "good": [
+        "The charges cancel, so the atom has no overall charge.",
+        "Positive and negative balance."
+       ]
+      }
+     ],
+     "parent": "Hold cards you cannot place yet. A card you do not need can be discarded, and another player might want it from the discard pile."
+    },
+    {
+     "id": "g1s3",
+     "mins": 10,
+     "do": "Keep playing until the draw pile runs out. Finish the round so that each player has had the same number of turns. Complete as many atoms as you can.",
+     "say": "Which atom will you finish next? What would change if it had one more proton?",
+     "kid": "Keep playing. Complete atoms. Stop when the pile runs out.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would an atom with one extra proton be?",
+       "good": [
+        "A different element.",
+        "The next element in the list."
+       ]
+      }
+     ],
+     "parent": "If the draw pile runs out sooner than the players would like, the rules say the game ends. That is the point: no one is stuck forever."
+    },
+    {
+     "id": "g1s4",
+     "mins": 2,
+     "do": "Add up the points. Say who won. Ask what was hard about getting a big atom.",
+     "say": "Who won? Which element was hardest to build? Why?",
+     "kid": "Add up your points. Say who won.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why was beryllium harder to finish than hydrogen?",
+       "good": [
+        "It needs more parts, 13 against 2.",
+        "It has more protons, neutrons and electrons."
+       ]
+      }
+     ],
+     "parent": "Hydrogen needs 2 cards and beryllium needs 13, but beryllium is worth 4 points. There is no single best choice.",
+     "think": "If a game had a 20-proton element, how many cards would you need?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "An atom as wide as your room: how big is the nucleus?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you blow up an atom until it is as wide as your room. You work out how wide the nucleus would be and compare it with a hair. You find out how small the nucleus is beside its atom.",
+   "materials": [
+    {
+     "item": "a measuring tape or a ruler",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a phone or a calculator",
+     "qty": 1
+    },
+    {
+     "item": "one hair, pulled out gently by its owner, or a thin thread",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Measure a room, work out the width of the nucleus for a room-sized atom and compare it with a hair."
+    }
+   ],
+   "record": "Write the width of the room in millimetres, the sum you used, and the width of the model nucleus. Draw the room with the atom in it.",
+   "setup": [
+    {
+     "art": "A child measuring the width of a room with a tape, standing at one wall.",
+     "caption": "1. Measure the width of a room in metres."
+    },
+    {
+     "art": "A calculator on a table with a sum written on paper beside it.",
+     "caption": "2. Change the width to millimetres. Divide by 60,000."
+    },
+    {
+     "art": "A single hair held between two fingers against a white sheet of paper.",
+     "caption": "3. Find a hair. Its width is about the width of the model nucleus."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Measure the width of a room, such as a bedroom or a hall, in metres. Round it to the nearest half metre. A room 5 metres wide works well.",
+     "say": "Imagine a hydrogen atom as wide as this room. How wide do you think its nucleus would be? As wide as your fist? A coin? A grain of rice?",
+     "kid": "Measure how wide your room is. Guess how wide the nucleus would be.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Before we work it out, how wide do you think the nucleus would be?",
+       "good": [
+        "Any guess is fine, such as a coin or a grain of rice.",
+        "Smaller than anything in the room."
+       ]
+      }
+     ],
+     "parent": "Write down the guess. Most children guess something like a marble or a coin."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Change the width into millimetres. For 5 metres that is 5,000 millimetres. Divide by 60,000. For 5,000 millimetres the answer is about 0.08 millimetres.",
+     "say": "In a hydrogen atom the nucleus is about 60,000 times narrower than the atom. So divide the room by 60,000. What do you get?",
+     "kid": "Change metres to millimetres. Divide by 60,000. Write the answer.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is 0.08 millimetres more or less than a millimetre?",
+       "good": [
+        "Less. It is about a twelfth of a millimetre.",
+        "Much less, about the width of a hair."
+       ]
+      }
+     ],
+     "parent": "A hydrogen atom's nucleus is about 60,000 times narrower than the atom. For other atoms the number runs from ten thousand to a hundred thousand. Say 'about'. For a different room width, work the sum in the same way."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Find a hair and hold it against white paper. Compare its width with the answer. A hair is about 0.05 to 0.1 millimetre wide. Then wave your arms about the room, to show where the electron cloud would be.",
+     "say": "The nucleus would be about as thin as one hair, in the middle of the room. Where would the electron be?",
+     "kid": "Hold a hair against the paper. That is about the width of the nucleus. Wave your arms for the cloud.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If the room is the atom, where is almost all of the atom's mass?",
+       "good": [
+        "In the nucleus, the hair-wide speck.",
+        "In the tiny centre."
+       ]
+      }
+     ],
+     "parent": "Hairs differ in width, so the match is only about right. The cloud of the electron fills the whole room. The nucleus holds almost all of the mass, though it is a very small part of the width."
+    },
+    {
+     "id": "a1s4",
+     "mins": 4,
+     "do": "Draw the room as a big circle with a tiny dot in the middle and a shaded cloud filling the rest. Write the width of the nucleus beside the dot.",
+     "say": "Is an atom mostly empty space? What would you say, now that you have seen how small the nucleus is?",
+     "kid": "Draw the room as the atom. Put a tiny dot in the middle.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the rest of the room really empty?",
+       "good": [
+        "It holds the electron cloud, so 'empty' is a word to use with care.",
+        "The electrons fill it with charge."
+       ]
+      }
+     ],
+     "parent": "Physicists argue about the word 'empty'. Most of the mass sits in the nucleus. The rest of the atom holds the electron cloud and its electric charge. This is why a hand rests on a table and does not sink into it.",
+     "think": "If the nucleus is so small, what does your hand touch when it touches a table?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A dot cloud: a map of likely places, not a path",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you tap pencil dots on a target with your eyes closed. The dots make a cloud that is thick near the middle and thin at the edge. You find out how an electron cloud is a map of likely places and not a path.",
+   "materials": [
+    {
+     "item": "a sheet of paper",
+     "qty": 1
+    },
+    {
+     "item": "a blunt pencil",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a compass or a round steel lid to draw rings",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Draw a target, tap 50 dots with your eyes closed, count the dots in each ring and describe the cloud."
+    }
+   ],
+   "record": "Write the number of dots in the middle circle, in the next ring and in the outer ring. Describe the shape of your cloud in one sentence.",
+   "setup": [
+    {
+     "art": "A sheet of paper with a small cross at the middle and three round rings drawn round it.",
+     "caption": "1. Draw a cross at the middle of the paper. Draw three rings round it, 2, 4 and 6 centimetres from the cross."
+    },
+    {
+     "art": "A child with closed eyes holding a pencil above the cross.",
+     "caption": "2. Hold a pencil about a hand's width above the cross. Close your eyes and tap a dot."
+    },
+    {
+     "art": "A sheet covered with about fifty dots, thick in the middle and thin at the edges.",
+     "caption": "3. Tap 50 dots. Open your eyes and count the dots in each ring."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Draw a small cross in the middle of a sheet. Draw three rings round it, 2, 4 and 6 centimetres from the cross. A round lid or a compass will help.",
+     "say": "This is a target. The cross is the nucleus. We will make a cloud of dots round it.",
+     "kid": "Draw a cross and three rings round it.",
+     "adult": false,
+     "parent": "The rings need not be perfect. The aim is only to count the dots in each ring."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Close your eyes. Hold a blunt pencil about a hand's width above the cross. Aim for the cross and tap one dot. Lift the pencil up, aim again and tap another. Tap 50 dots without looking.",
+     "say": "Aim for the cross each time. Where do you think most dots will land?",
+     "kid": "Close your eyes. Aim at the cross. Tap 50 dots.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where do you think most dots will land?",
+       "good": [
+        "Close to the cross.",
+        "In the middle rings."
+       ]
+      }
+     ],
+     "parent": "Keep the hand at the same height. Count the taps aloud. A child may peek, and that is fine, but ask them to try not to."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Open your eyes. Count the dots in the middle circle, in the next ring and in the outer ring. Write the numbers. Look at the shape of the cloud.",
+     "say": "Are there more dots near the cross or far from it? Can you tell the path of any single dot?",
+     "kid": "Count the dots in each ring. Describe the cloud.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can you tell from the dots where the next dot will land?",
+       "good": [
+        "Not exactly. We can only say where it is likely to land.",
+        "We can say which ring it is likely to land in."
+       ]
+      }
+     ],
+     "parent": "Most dots should be close to the cross. If yours are all over the place, tap again with a steadier aim. For an electron, scientists disagree about whether there is a hidden exact place. This activity cannot settle that, because here the spread comes from a wobbly hand.",
+     "think": "If you could see only the cloud and not the dots one by one, what would you still know?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Give the credit: a thank-you card for someone who was left out",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you pick one person whose work on the atom was not given its credit. You make a thank-you card for them and find out why it matters who is remembered.",
+   "materials": [
+    {
+     "item": "the explanation cards in this lesson, which tell about the people",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of paper or card and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils, optional",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Choose a person, write what they did and who got the credit, then make and read out the card."
+    }
+   ],
+   "record": "On the card, write the person's name, what they did, who was given the credit, and one thing you would say to thank them.",
+   "setup": [
+    {
+     "art": "A child reading a lesson card with a finger under a line about a scientist.",
+     "caption": "1. Read the lesson cards about Harvey Fletcher, Bibha Chowdhuri, Margaret Todd or Marie Curie."
+    },
+    {
+     "art": "A child writing a card with a drawing of a gold atom on it.",
+     "caption": "2. Write the person's name and what they did."
+    },
+    {
+     "art": "A child reading the card aloud to a grown-up.",
+     "caption": "3. Read the card aloud and say why it matters who is remembered."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Find the lesson cards about Harvey Fletcher and the charge on the electron. Find the cards about Bibha Chowdhuri and D. M. Bose, about Margaret Todd and the word isotope, and about Marie Curie. Read two of them. Pick one person.",
+     "say": "Which of these people would you like to write to? Why?",
+     "kid": "Read about two people. Pick one.",
+     "adult": false,
+     "parent": "Use only what the lesson cards say. Do not add dates or facts from memory. If your child wants to write about someone else, help them to look the person up in a library book."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Write the card. Put the person's name, what they did, who got most of the credit, and a line of thanks. Draw a picture on the front, such as a gold atom or a photographic plate.",
+     "say": "What did this person do? Who got the credit? What would you say to thank them?",
+     "kid": "Write the card. Say what the person did. Say who got the credit. Add a thank-you line.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might a person's work be forgotten?",
+       "good": [
+        "Those with power may be listed first.",
+        "Women and workers in small labs were often left out."
+       ]
+      },
+      {
+       "q": "Does it change the science if the wrong person gets the credit?",
+       "good": [
+        "The science is the same, but the story is not true.",
+        "It changes who gets to carry on the work."
+       ]
+      }
+     ],
+     "parent": "Credit is sometimes debated, and historians do not always agree. Say what the lesson says, and say 'the lesson says'. It is fine to be unsure."
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Read the card aloud to a grown-up or a friend. Talk about why it matters who is remembered. Keep the card.",
+     "say": "Why does it matter who is remembered? Whose name do you think should be in the books?",
+     "kid": "Read your card aloud. Talk about why credit matters.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does it matter who is remembered in science?",
+       "good": [
+        "People remember who they can follow.",
+        "Children see who can be a scientist."
+       ]
+      }
+     ],
+     "parent": "There is no single right answer. Let the child think. You may ask: what would you do if you were the one left out?",
+     "think": "Is there someone in your own life who did a lot of work and did not get thanked?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The kitchen table of elements: find ten elements at home",
+   "mins": 70,
+   "days": 5,
+   "context": "In this project you hunt through your home for ten elements and make a poster that shows how many protons each one has. You find out that the world is built from a short list of kinds of atom, each named by its number of protons.",
+   "materials": [
+    {
+     "item": "a large sheet of paper or the back of a calendar for the poster",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "a notebook for the list",
+     "qty": 1
+    },
+    {
+     "item": "a magnet, if you have one (a fridge magnet will do)",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Search the kitchen for carbon, aluminium, iron and copper. Write each find in the list."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Search the bathroom, the toolbox and the stationery for more elements, and find the elements in water, salt and chalk."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Draw a nucleus and an electron cloud for the smaller elements. Write the proton number in each nucleus."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Ask a friend or a grown-up to guess which things on your list are elements and which are joined."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Make the poster and show it."
+    }
+   ],
+   "record": "Make a table with these columns: the item, the element, its number of protons, and whether the element is pure or joined to another. Then make a poster.",
+   "safety": "Look at things only. Do not open batteries, bulbs, thermometers or tins of chemicals. Do not taste. Keep away from flames and sharp edges.",
+   "setup": [
+    {
+     "art": "A kitchen counter with a steel tawa, a nail, a copper vessel and a roll of aluminium foil on it, labelled with element names.",
+     "caption": "1. Day 1: find carbon, aluminium, iron and copper in the kitchen."
+    },
+    {
+     "art": "A child holding a magnet to a steel vessel and a copper wire to test which is magnetic.",
+     "caption": "2. Day 2: test more items and add them to the list."
+    },
+    {
+     "art": "A page with a small nucleus dot and a few electron dots round it, with the number 13 beside it.",
+     "caption": "3. Day 3: draw a nucleus and an electron cloud for each element."
+    },
+    {
+     "art": "A poster with ten elements, their items, and their proton numbers.",
+     "caption": "4. Day 5: make the poster."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Search the kitchen for items made of one element. Pencil lead and charcoal are carbon, which has 6 protons. Aluminium foil is aluminium, which has 13 protons. An iron nail or an old iron tawa is mostly iron, with 26 protons. A copper wire or vessel is copper, with 29 protons. Write each find and its number in the table.",
+     "say": "Which things in the kitchen do you think are made of just one element? Which numbers tell you which element it is?",
+     "kid": "Search the kitchen. Write each find, its element and its number of protons.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If two things are both iron, what do their atoms share?",
+       "good": [
+        "The same number of protons, 26.",
+        "The proton number is what makes them iron."
+       ]
+      }
+     ],
+     "parent": "Steel is mostly iron. Pencil lead is graphite, which is carbon. A tawa may be iron or steel. Only look and test with a magnet. Iron should stick to a magnet, and aluminium and copper should not."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Search the bathroom, a toolbox and a pencil case. A steel spoon or a nail is mostly iron. Add the elements that are joined: water holds hydrogen, 1 proton, and oxygen, 8 protons. Salt holds sodium, 11 protons, and chlorine, 17 protons. Chalk holds calcium, 20 protons, with carbon and oxygen.",
+     "say": "Which of these things are one element, and which are two or more joined together? How can you tell?",
+     "kid": "Search for more things. Mark which ones are joined elements.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is water not an element?",
+       "good": [
+        "It has two kinds of atom joined, hydrogen and oxygen.",
+        "An element has only one kind of atom."
+       ]
+      }
+     ],
+     "parent": "Do not open a battery or a light bulb. Do not use a mercury thermometer. Only look at things that are whole. If your family has a gold ring, gold has 79 protons. That is a nice extra and it is not needed."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Pick four elements from your list. Draw a nucleus as a small circle and write the number of protons inside it. Draw the same number of electron dots in a cloud round it. For carbon, draw 6 dots. For aluminium, draw 13. For iron and copper, write the number and say the dots are too many to draw.",
+     "say": "How many electrons does an atom with no charge have? Where do you draw them?",
+     "kid": "Draw a nucleus and a cloud for four elements. Write the proton number.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do you draw the same number of electron dots as protons?",
+       "good": [
+        "So that the charges cancel.",
+        "An atom with no overall charge has equal numbers."
+       ]
+      }
+     ],
+     "parent": "The cloud is drawn as shaded dots, not as little balls on tracks. The electrons are not placed exactly. Say that a drawing is a model."
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Ask a friend or a grown-up to look at your list and guess which things are one element and which are joined. Then show them your answers.",
+     "say": "Did they guess the same as you? Which one surprised them?",
+     "kid": "Ask someone to guess. Show your answers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which item was hardest to decide?",
+       "good": [
+        "Steel, because it is a mixture that is mostly iron.",
+        "Salt, because it looks like one thing but is two elements."
+       ]
+      }
+     ],
+     "parent": "Some answers are hard, because many everyday things are mixtures. That is an honest point. Say it."
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Make a poster. Draw each element's name, the item that holds it, and its number of protons in a big circle. Put it where the family can see it. Add one question you still have.",
+     "say": "What do all the things in your home have in common at the smallest level?",
+     "kid": "Make the poster. Put it on the wall.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does a neem tree, a crow and a steel spoon share at the smallest level?",
+       "good": [
+        "They are all built from protons, neutrons and electrons.",
+        "The same three kinds of particle."
+       ]
+      }
+     ],
+     "parent": "This is the point of the project. The world's variety comes from number and arrangement of the same few particles. If you miss a day, do two steps in one sitting. Days 1 to 3 can be done in any order.",
+     "think": "If everything is built from the same three particles, what makes a spoon different from a crow?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A shield for a beam: how thin can you make a wall that hides a torch?",
+   "mins": 30,
+   "context": "This is a design problem. People who work with radioactive materials put layers between themselves and the source. Light is not radioactivity, but the idea of a layered shield is the same. You design the thinnest wall that hides the glow of a torch.",
+   "problem": "Build a wall from things at home that hides the glow of a torch in a dark place. Use as few layers and as little thickness as you can. There is more than one good answer.",
+   "constraints": [
+    "Use only things from home, such as paper, newspaper, foil, cloth, cardboard and plastic bags.",
+    "Work in a dark cupboard or a dark room. Never look straight into the torch.",
+    "Test each wall three times and write what you see.",
+    "Count the layers, and measure the thickness of the thinnest wall that hides the glow.",
+    "Use a battery torch or a phone torch. Use no mains electricity."
+   ],
+   "materials": [
+    "a torch or a phone with a torch, with the light as bright as it goes",
+    "sheets of newspaper, plain paper, aluminium foil, cloth, cardboard and plastic bags",
+    "a ruler",
+    "tape",
+    "paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A torch lying on a table with a single sheet of paper held in front of it and a faint glow showing through.",
+     "caption": "1. Test one sheet of paper. See how much glow comes through."
+    },
+    {
+     "art": "A stack of paper sheets in front of the torch with the glow nearly gone.",
+     "caption": "2. Add sheets one at a time until the glow is hidden."
+    },
+    {
+     "art": "A wall made of foil sandwiched between two sheets of cardboard.",
+     "caption": "3. Try other materials, and mixes, to make the thinnest wall."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 5,
+     "do": "Go into a dark cupboard or a dark room. Lay the torch on a table pointing at the wall. Hold one sheet of paper in front of the torch. Look at the glow from the side, not from the front. Write what you see.",
+     "say": "How much of the glow gets through one sheet of paper? Can you see the torch's glow?",
+     "kid": "Test one sheet of paper. Write how much glow gets through.",
+     "adult": false,
+     "parent": "Never look into the torch. Look at the glow on the wall or on a sheet. The test shows the idea of a shield. Radioactivity is not light, and real shields use thick materials such as lead or concrete."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Add one sheet of paper at a time to the wall. Count how many it takes until you cannot see any glow. Do this three times and write the counts.",
+     "say": "How many sheets did it take? Was it the same each time? What could change the count?",
+     "kid": "Add paper one sheet at a time. Count how many hide the glow.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does adding more layers help?",
+       "good": [
+        "Each layer stops some of the light.",
+        "Light that gets through one layer meets the next."
+       ]
+      }
+     ],
+     "parent": "The count of sheets depends on the paper. Newspaper and plain paper differ. Write the kind of paper next to the count."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try other materials. Test one layer of foil, one of cloth, one of cardboard and one of a plastic bag. Then try mixing them, such as foil between two sheets of paper. Find the thinnest wall that hides the glow.",
+     "say": "Which material hides the glow best in one layer? Which mix is thinnest?",
+     "kid": "Test foil, cloth and cardboard. Find the thinnest wall.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which material would you use first for a real shield? Why?",
+       "good": [
+        "The one that blocks the most for its thickness.",
+        "The one that works with fewer layers."
+       ]
+      }
+     ],
+     "parent": "Foil usually hides the glow in one layer, but it may tear. Keep an open mind. Different materials stop different things. A real wall for radioactivity must be tested with the right instruments, and never by children."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Choose your thinnest working wall. Measure its thickness. Write why it works, and one way to improve it.",
+     "say": "Which wall do you think is the best? Why? Is there only one best wall?",
+     "kid": "Pick your best wall. Write why it works.",
+     "adult": false,
+     "parent": "Do not rank the walls. Two walls with different layers can both be good. If two walls both hide the glow, say that both are good answers.",
+     "think": "What would you do if the torch were ten times brighter?"
+    }
+   ],
+   "general": [
+    "Stack sheets of paper until the glow is hidden, and count them.",
+    "Use a layer of foil, which hides the glow in one thin layer.",
+    "Fold a sheet several times to make a thick wall in a small space."
+   ],
+   "creative": [
+    "Sandwich foil between two sheets of paper, so that the foil cannot tear.",
+    "Make a bent wall like a tunnel, so that light cannot slip past the sides.",
+    "Use a thick dark cloth with a layer of cardboard, so that a soft wall holds a hard one."
+   ],
+   "your_turn": "Design your own wall from what you have at home. Test it three times and write the thickness. What does your wall stop well, and what could still get past it? Do you think any wall could stop everything?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Parts, tests and sizes (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know the parts of an atom, how a hidden thing can be found from what bounces off it, and how small the nucleus is.",
+   "items": [
+    {
+     "t": "sort",
+     "p": "Sort each one by its electric charge.",
+     "cats": [
+      "Positive",
+      "Negative",
+      "No charge"
+     ],
+     "items": [
+      [
+       "a proton",
+       "Positive"
+      ],
+      [
+       "an electron",
+       "Negative"
+      ],
+      [
+       "a neutron",
+       "No charge"
+      ],
+      [
+       "a whole nucleus",
+       "Positive"
+      ]
+     ],
+     "a": "as given",
+     "why": "A nucleus holds protons and neutrons. The neutrons add no charge, so the protons make the nucleus positive.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each part to its place and its charge.",
+     "pairs": [
+      [
+       "proton",
+       "in the nucleus, positive"
+      ],
+      [
+       "neutron",
+       "in the nucleus, no charge"
+      ],
+      [
+       "electron",
+       "outside the nucleus, negative"
+      ]
+     ],
+     "a": "as given",
+     "why": "The nucleus holds the two heavy kinds of particle. The light electrons are in the cloud round it.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Almost all of an atom's mass is in its nucleus.",
+     "a": true,
+     "why": "True. The nucleus is a tiny part of the atom's width, but it holds nearly all the mass. Electrons are far lighter.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Marbles rolled under a board from ten spots all come out the far side without turning. What can you say?",
+     "opts": [
+      "It is a round object",
+      "It is a triangle",
+      "The hidden object is not on those paths"
+     ],
+     "a": 2,
+     "why": "A marble that goes straight through met nothing. It tells you where the object is not. A round or triangular shape would have turned some of them.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "The number of ____ in a nucleus decides which element an atom is.",
+     "a": [
+      "protons",
+      "proton"
+     ],
+     "why": "Every atom of one element has the same number of protons. The number of neutrons can change, and the atom is still the same element.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these discoveries in order.",
+     "a": [
+      "The electron is found",
+      "The nucleus is found",
+      "The proton is named",
+      "The neutron is found"
+     ],
+     "why": "Each discovery used the one before it. Finding the electron showed atoms have parts. The nucleus came from the bounce-back test. The proton and the neutron were found in the nucleus later.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A friend says you cannot know what is inside a closed box without opening it. What would you reply?",
+     "lines": 3,
+     "a": "A good answer says that you can learn a lot from what comes back when you tilt, tap, weigh or roll things at the box. It adds that your picture may be wrong and that more tests can improve it.",
+     "why": "A strong answer names a way to get evidence without looking, and says that the picture can be improved but never proved perfect.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw the atom as scientists picture it today. Show a nucleus and an electron cloud. Label both.",
+     "a": "A tiny dot or small ball at the middle labelled nucleus, with protons and neutrons inside. A big shaded fuzzy cloud round it labelled electron cloud, thick near the middle and thin at the edge.",
+     "why": "The cloud is shaded, not drawn as balls on rings, because it shows where an electron is likely to be found.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is the picture of electrons circling like planets useful or misleading?",
+     "views": [
+      {
+       "who": "A teacher of young children (an imagined view)",
+       "says": "The ring picture is easy to draw and to remember. It puts the main parts in the right places."
+      },
+      {
+       "who": "A physicist who works with atoms (an imagined view)",
+       "says": "An electron is a cloud of likely places, not a ball on a track. The rings can mislead."
+      }
+     ],
+     "ask": "When would you use each picture?",
+     "a": "Answers vary. A strong answer says the ring picture is useful for a first look and for counting electrons. The cloud picture is needed to explain how atoms behave. Neither is called wrong, but one leaves out more than the other.",
+     "why": "Both views are fair. The ring picture is a simplified model, and the cloud fits more measurements.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A model atom is 5 metres wide. Its model nucleus is 50,000 times narrower. How many millimetres wide is that?",
+     "a": "0.1",
+     "why": "5 metres is 5,000 millimetres. 5,000 ÷ 50,000 = 0.1 millimetre, which is about the width of a hair.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is a use of radioactive atoms?",
+     "opts": [
+      "Finding the age of old charcoal",
+      "Making a torch brighter",
+      "Cooking rice faster"
+     ],
+     "a": 0,
+     "why": "Radioactive carbon in charcoal changes at a steady rate, so it works as a clock. A torch and a cooker work in other ways.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "J. J. Thomson found electrons in only one kind of metal.",
+     "a": false,
+     "why": "False. He got the same particles whatever metal he used. That showed electrons are inside every kind of atom.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "To find a hidden shape, send something at it and study what comes ____.",
+     "a": [
+      "back",
+      "off",
+      "out"
+     ],
+     "why": "What bounces back or turns tells you where the shape is. The same idea found the nucleus.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Write one question about atoms that nobody can answer yet.",
+     "lines": 3,
+     "a": "Any honest open question. For example: do electrons and quarks have parts, what is electric charge, why is there so little antimatter, or why does one nucleus change now and not later?",
+     "why": "A good open question is one that a test might answer one day.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Proton, neutron, electron, nucleus.",
+     "a": "The nucleus, because it is a group of particles. The other three are each one kind of particle.",
+     "why": "A nucleus is made of protons and neutrons, so it is not one kind of particle.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Reasoning from bounces (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use bounces, sizes and changes to the nucleus in new cases, and to weigh rival pictures of the electron.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Marbles from spot A always come straight back. Marbles from spots B and C pass through. What does that suggest?",
+     "opts": [
+      "The object is round",
+      "A flat face stands across spot A",
+      "The board is tilted"
+     ],
+     "a": 1,
+     "why": "A flat face sends a marble back along its path. A round object would turn marbles at many angles, and a tilted board would make all spots behave alike.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A model says all particles go straight through. A test shows a few bounce back. What should scientists do?",
+     "opts": [
+      "Change the model",
+      "Ignore the few that bounced",
+      "Stop doing tests"
+     ],
+     "a": 0,
+     "why": "A model is kept only while it fits the evidence. A few bounces that the model cannot explain are a reason to change it.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "An atom's width is set mostly by where its electrons are, not by its nucleus.",
+     "a": true,
+     "why": "True. The electron cloud fills the atom. The nucleus holds the mass but is a tiny part of the width.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "The nucleus holds nearly all an atom's ____, but little of its width.",
+     "a": [
+      "mass"
+     ],
+     "why": "The nucleus is small and very heavy. The light electrons spread out to make the width.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each change by what it does to the element.",
+     "cats": [
+      "Makes a different element",
+      "Stays the same element"
+     ],
+     "items": [
+      [
+       "adding one proton",
+       "Makes a different element"
+      ],
+      [
+       "adding one neutron",
+       "Stays the same element"
+      ],
+      [
+       "losing one electron",
+       "Stays the same element"
+      ],
+      [
+       "losing one proton",
+       "Makes a different element"
+      ]
+     ],
+     "a": "as given",
+     "why": "The number of protons names the element. Neutrons and electrons can change and the element stays. A change in the number of protons gives a different element.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each drawing to the finding that made scientists drop it.",
+     "pairs": [
+      [
+       "A solid ball with no inside",
+       "Electrons were found coming out of every metal"
+      ],
+      [
+       "A bun with raisins",
+       "A few fast particles bounced straight back"
+      ],
+      [
+       "Electrons circling like planets",
+       "Such atoms would give off light and collapse, and they do not"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each drawing met a result that it could not explain. That is how models are improved.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from widest to narrowest.",
+     "a": [
+      "A human hair",
+      "An atom",
+      "A nucleus",
+      "A proton"
+     ],
+     "why": "A hair is wider than the atoms in it. An atom is far wider than its nucleus. A proton is a part of a nucleus, so it is narrower again.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Explain why twenty more rolls improve your drawing but cannot prove it is perfect.",
+     "lines": 3,
+     "a": "Each new roll tests one more path, so gaps in the drawing get filled. But some paths are never tried. A shape that fits every roll could still differ in a place that nobody tested.",
+     "why": "A strong answer says evidence can raise our trust in a picture without proving it.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw how an electron cloud differs from a planet's track. Use dots or shading, and label both.",
+     "a": "A planet's track drawn as a single ring with a dot on it, labelled track. An electron cloud drawn as shaded dots, thick near the middle and thin at the edge, labelled cloud.",
+     "why": "A track says where the thing is at every moment. A cloud says only where it is likely to be found.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "What is an electron in an atom?",
+     "views": [
+      {
+       "who": "Niels Bohr and Werner Heisenberg",
+       "says": "Before it is measured the electron has no exact place. The cloud is all there is to say."
+      },
+      {
+       "who": "Albert Einstein",
+       "says": "The equation works, but it is incomplete. A full theory would say where the electron really is."
+      },
+      {
+       "who": "Louis de Broglie and later David Bohm",
+       "says": "The electron is a real particle with a real place, guided by a real wave."
+      }
+     ],
+     "ask": "What test would you want before choosing a side?",
+     "a": "Answers vary. A strong answer asks for a test whose result differs between the views. Tests so far do not decide among them, so no view is marked right.",
+     "why": "All three views give the same predictions so far. Scientists still disagree about what the cloud means.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Radioactive carbon is used on old charcoal. Which question can it help to answer?",
+     "opts": [
+      "Who lit the fire",
+      "What the tree was called",
+      "How long ago the tree died"
+     ],
+     "a": 2,
+     "why": "The radioactive carbon changes at a steady rate, so it measures time. It cannot tell who lit a fire or what the tree was named.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "In a model atom 120 metres wide, the nucleus is 60,000 times narrower. How many millimetres wide is the nucleus?",
+     "a": "2",
+     "why": "120 metres is 120,000 millimetres. 120,000 ÷ 60,000 = 2 millimetres, about a mustard seed.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Gold and lead atoms are built from different kinds of particle.",
+     "a": false,
+     "why": "False. Both are built from protons, neutrons and electrons. Only the numbers differ.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Three times, people thought they had found the smallest piece. What would you need to see before saying electrons are the smallest?",
+     "lines": 3,
+     "a": "Tests at higher and higher energies that find no size and no parts, from many experiments. A good answer adds that a bigger machine might still find something, so we can only say 'so far'.",
+     "why": "The strongest answers say what is needed and admit that no test can prove there is nothing smaller.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Carbon dating, a PET scan, reading with a torch, treating cancer.",
+     "a": "Reading with a torch, because the other three use radioactive atoms.",
+     "why": "A torch works by light from a bulb. The others use the changes of radioactive atoms.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "What would count as evidence? (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet gives you evidence to weigh and puzzles to solve, and asks what is real and who gets the credit.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Two people draw different shapes, and both fit every roll so far. What should they do next?",
+     "opts": [
+      "Roll from new angles that tell the shapes apart",
+      "Choose the one they like best",
+      "Stop, because rolls cannot decide"
+     ],
+     "a": 0,
+     "why": "A test that gives different results for the two shapes can decide between them. Choosing by liking is not evidence, and stopping gives up too early.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "The gold foil test showed what the nucleus is made of.",
+     "a": false,
+     "why": "False. It showed that a nucleus exists, small, heavy and positive. What is inside it was found later.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A test finds an electron at many different distances in the same level. Which picture fits?",
+     "opts": [
+      "Electrons on fixed tracks",
+      "Electrons inside the nucleus",
+      "The cloud picture"
+     ],
+     "a": 2,
+     "why": "A cloud has no single distance. A fixed track would always give the same distance. The nucleus is much smaller than the places where electrons are found.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "An atom has 6 protons and 8 neutrons. Its nucleus holds ____ particles in all.",
+     "a": [
+      "14"
+     ],
+     "why": "6 + 8 = 14. This is an isotope of carbon with two more neutrons than the usual kind.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "What would count as evidence for the cloud picture of the electron? What would count against it?",
+     "lines": 3,
+     "a": "For: the cloud picture predicts measured colours and sizes of atoms very exactly. Against: a test that finds an electron following one exact path, or a result that the cloud cannot predict. A strong answer says what each would show.",
+     "why": "Naming evidence on both sides shows you can test an idea and not only believe it.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Are electrons real?",
+     "views": [
+      {
+       "who": "A scientific realist, such as the philosopher Ian Hacking",
+       "says": "Engineers steer beams of electrons and build machines with them. A thing you can use as a tool is as real as anything gets."
+      },
+      {
+       "who": "A believer in models as tools (an imagined view)",
+       "says": "Our pictures of electrons are useful because they predict well. They may not show what electrons truly are."
+      }
+     ],
+     "ask": "What would count as a test of 'real'?",
+     "a": "Answers vary. A strong answer says that using a thing to make something else happen is a reason to trust it. It also says that a model can be useful without being complete. Neither view is marked right.",
+     "why": "The disagreement is about how much a useful model tells us about what is really there.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which question is the odd one out? What is charge? How wide is a hydrogen atom? Do electrons have parts?",
+     "a": "How wide is a hydrogen atom? It has been measured. The others are open questions.",
+     "why": "Open questions have no agreed answer yet. A width can be measured and has an agreed value.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a board from above with a hidden shape. Add arrows for three marble paths that would reveal the shape.",
+     "a": "A rectangle for the board with a shape in the middle. Three arrows: one passing the shape, one hitting a flat side and coming back, and one bouncing off a corner at an angle.",
+     "why": "Paths that hit the shape tell you where its edges are. Paths that miss it tell you where it is not.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each puzzle to the finding that solved it.",
+     "pairs": [
+      [
+       "A helium nucleus weighs about as much as four protons but has two",
+       "A particle with no charge, the neutron"
+      ],
+      [
+       "Protons push each other apart but a nucleus holds together",
+       "A stronger attraction that works at very short range"
+      ],
+      [
+       "Circling electrons should lose energy and spiral in",
+       "Electrons can have only fixed energy levels"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each puzzle was a gap between a model and the evidence. A new idea closed each gap, and each idea was then tested.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Write a question about the inside of an atom that nobody can answer. Say what test might help.",
+     "lines": 3,
+     "a": "Any open question with a test. For example, ask whether electrons have parts and try a bigger machine, or ask why there is little antimatter and compare matter and antimatter more closely.",
+     "why": "A good open question names something that could be measured one day.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A scan uses radioactive atoms with a very short life. Why is a short life useful?",
+     "opts": [
+      "They make the scan cheaper",
+      "They are gone from the body soon after",
+      "They cannot be detected"
+     ],
+     "a": 1,
+     "why": "Atoms that change quickly stop giving off rays soon, so the body is exposed for less time. Short life does not make the atoms hard to detect.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A model nucleus is 1 millimetre wide. The atom is 100,000 times wider. How wide is the model atom, in metres?",
+     "a": "100",
+     "why": "1 millimetre × 100,000 = 100,000 millimetres, which is 100 metres, about a cricket ground.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "If a better test shows that electrons have a size, the picture of electrons as points must change.",
+     "a": true,
+     "why": "True. Point-like is the picture that fits every test so far. A test that found a size would force a new picture.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is known to be made of smaller parts?",
+     "opts": [
+      "A proton",
+      "An electron",
+      "A positron"
+     ],
+     "a": 0,
+     "why": "A proton holds three quarks. No test has found parts in an electron, and a positron is the electron's antimatter twin.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Some people who made discoveries were left out of the credit. Why does that happen, and why does it matter?",
+     "lines": 3,
+     "a": "Reasons: some people had little power, such as women or workers in small laboratories. Others had poor equipment, or a famous team published first. Why it matters: children may think that only some kinds of people do science, and the true story of how we know is lost.",
+     "why": "A good answer gives a reason and says what is lost when credit goes wrong.",
+     "outcome": 2
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "An atom has 5 electrons and no overall charge. How many protons does it have?",
+   "opts": [
+    "3",
+    "5",
+    "8"
+   ],
+   "a": 1,
+   "why": "An atom with no overall charge has as many protons as electrons, so that the charges cancel.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Neutrons have no charge. Why were they hard to find?",
+   "opts": [
+    "Magnets and charged plates cannot bend their path",
+    "They are far too heavy",
+    "They hide inside electrons"
+   ],
+   "a": 0,
+   "why": "Scientists find charged particles by bending their paths. A particle with no charge does not bend. Neutrons are about as heavy as protons, not too heavy.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "You roll marbles at a hidden shape. Some come straight back along their path. What does that suggest?",
+   "opts": [
+    "Nothing is there",
+    "A round object is there",
+    "A flat side faces them"
+   ],
+   "a": 2,
+   "why": "A flat side sends a marble back the way it came. A round object would turn marbles at many angles. If nothing were there, marbles would pass through.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "You roll marbles at a hidden shape from only three spots. Why is your drawing weak?",
+   "opts": [
+    "Marbles show only round shapes",
+    "Three spots leave most of it untested",
+    "A drawing can never improve"
+   ],
+   "a": 1,
+   "why": "Each spot tests one path. Most of the shape lies on paths that you did not try. Extra spots and extra rolls make the drawing better.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Only a very few particles bounced back from the gold foil. What does that show about the nucleus?",
+   "opts": [
+    "It is as wide as the atom",
+    "The foil was too thick",
+    "It is a very small target"
+   ],
+   "a": 2,
+   "why": "Most particles missed the nucleus and went through. Only the few that came near it bounced back. A nucleus as wide as the atom would turn most of them.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Thomson's beam bent the same way whatever metal he used. What did that show?",
+   "opts": [
+    "Every kind of atom holds electrons",
+    "Only one metal has electrons",
+    "Electrons are bigger than atoms"
+   ],
+   "a": 0,
+   "why": "The same particles came from every metal, so they are part of every kind of atom. Electrons are far lighter than atoms.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A model atom is 100 metres wide. Its model nucleus is 10,000 times narrower. How wide is that?",
+   "opts": [
+    "1 millimetre",
+    "1 centimetre",
+    "1 metre"
+   ],
+   "a": 1,
+   "why": "100 metres is 10,000 centimetres. 10,000 ÷ 10,000 = 1 centimetre. The nucleus is a tiny part of the width.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Atom A has 9 protons and 10 neutrons. Atom B has 9 protons and 9 neutrons. What are they?",
+   "opts": [
+    "Two different elements",
+    "The same isotope",
+    "Isotopes of one element"
+   ],
+   "a": 2,
+   "why": "The same number of protons means the same element. Different numbers of neutrons make them different isotopes of it.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A nucleus gains one proton and nothing else changes. What happens to the element?",
+   "opts": [
+    "It becomes a different element",
+    "It stays the same element",
+    "It becomes an ion"
+   ],
+   "a": 0,
+   "why": "The number of protons names the element. One more proton makes the next element. An ion has a different number of electrons.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why is the picture of electrons circling like tiny planets only a simplified model?",
+   "opts": [
+    "Atoms have no electrons",
+    "Electrons fit a cloud of likely places better",
+    "Electrons really are planets"
+   ],
+   "a": 1,
+   "why": "Tests fit the cloud picture better than tracks. The ring picture is kept because it is easy to draw, but it leaves out how electrons behave.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A cloud picture is thick in one place. What does thick mean?",
+   "opts": [
+    "The electron is likely to be found there",
+    "The electron is heavier there",
+    "The electron is slower there"
+   ],
+   "a": 0,
+   "why": "The cloud is a map of likely places. Thick means a high chance of finding the electron there, and not a change in weight or speed.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "You see a yellow sign with three black blades on a box. What do you do?",
+   "opts": [
+    "Open the box a little",
+    "Touch it with a glove",
+    "Keep away and tell a grown-up"
+   ],
+   "a": 2,
+   "why": "The sign means radioactive material. Only trained people with the right shielding handle it. A glove gives no protection.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why can the change of radioactive atoms work as a clock?",
+   "opts": [
+    "It runs faster in the cold",
+    "Nothing ordinary speeds it or slows it",
+    "It stops at night"
+   ],
+   "a": 1,
+   "why": "Heat, cold and squeezing do not change the rate. A steady rate lets counting tell the time that has passed.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about the inside of atoms is still open?",
+   "opts": [
+    "Whether electrons and quarks have parts",
+    "Whether atoms have protons",
+    "Whether electrons are negative"
+   ],
+   "a": 0,
+   "why": "No test has found parts in electrons or quarks, but a bigger machine might. The other two are settled by measurement.",
+   "outcome": 7
+  }
+ ],
+ "applications": [
+  "Hospitals use PET scans to see inside the body. The patient is given a tiny safe amount of a substance that gives off positrons. Each time a positron meets an electron, light flies out and a machine records where it came from.",
+  "Archaeologists date charcoal and wood with radioactive carbon, which changes at a steady rate. In 2019 the Tamil Nadu archaeology department reported about 2,600 years for charcoal found at Keeladi, near Madurai.",
+  "Some of the electricity in Indian homes comes from nuclear power stations. They split heavy nuclei to make heat. Their waste stays harmful for a very long time, so it must be kept safe.",
+  "Astronomers read what stars are made of from their colours. Each element gives out and takes in its own exact colours, so a star's light carries a signature that shows its elements.",
+  "A photocopier uses electric charge. It puts a pattern of charge on a drum. Black powder sticks to the charged parts. The powder is then pressed on to the paper. It is the same effect as the comb and the paper.",
+  "Many smoke alarms hold a tiny sealed radioactive source. Smoke changes a small flow of charge in the alarm and sets it off. Never take an alarm apart."
+ ],
+ "spotted": [
+  {
+   "text": "On a dry day, pull off a synthetic dupatta, a nylon shirt or a woollen shawl in a dim room. Listen for a crackle. That is charge jumping back, as with the comb.",
+   "art": "A child pulling a shawl over her head in a dim room, with tiny sparks near the cloth."
+  },
+  {
+   "text": "Look at the street lamps on your road at night. A strong yellow lamp is glowing sodium. Its colour comes from electrons dropping between steps in the atom.",
+   "art": "A street at night with a yellow lamp glowing above a row of parked scooters."
+  },
+  {
+   "text": "After combing dry hair in the morning, watch the strands rise towards the comb. Notice that the hair strands rise away from each other. Like charges push apart.",
+   "art": "A child's hair standing up and spreading towards a plastic comb."
+  },
+  {
+   "text": "Rub a balloon on dry hair and stick it to a wall. Notice how long it stays. Notice that on a damp day it falls much sooner.",
+   "art": "A balloon sticking to a painted wall beside a child's hand."
+  },
+  {
+   "text": "If you pass a hospital or a clinic, look for the yellow sign with three black blades on a door of a scanning room. Notice that the sign says to keep away. Do not go in.",
+   "art": "A yellow sign with three black blades on a closed hospital door."
+  },
+  {
+   "text": "Pick up a closed parcel, a tin or a school bag. Tilt it, tap it and listen. Guess what is inside from the weight and the sounds. Then open it and see how close you were.",
+   "art": "A child holding a closed tin to her ear and tilting it."
+  }
+ ],
+ "ask_kids": [
+  "If you could never open a box, how would you find out what is inside?",
+  "Which of your own senses works by catching what bounces off things?",
+  "Which things in your home do you think are the same element all the way through?",
+  "Which picture of the atom do you like best, the planets or the cloud? Why?",
+  "What would you want to know about the electron that nobody knows yet?",
+  "When you touch a table, what do you think is really happening between your hand and the table?",
+  "Why do you think some scientists were left out when the credit was given?",
+  "What question would you ask Marie Curie, if you could meet her?"
+ ],
+ "jokes": [
+  {
+   "j": "A neutron walks into a shop and asks, 'How much for a laddoo?'",
+   "a": "The shopkeeper says, 'For you, no charge.'"
+  },
+  {
+   "j": "Why can you never trust an atom?",
+   "a": "They make up everything!"
+  },
+  {
+   "j": "Why was the proton always invited to parties?",
+   "a": "It was so positive."
+  },
+  {
+   "j": "Why did the two electrons break up?",
+   "a": "They kept repelling each other."
+  },
+  {
+   "j": "What did the marble say when it hit the hidden wall?",
+   "a": "'I'm back!'"
+  },
+  {
+   "j": "Why did the physicist bring a bag of marbles to the party?",
+   "a": "To scatter the guests."
+  },
+  {
+   "j": "Why is an electron cloud so hard to question?",
+   "a": "It never gives a straight answer."
+  },
+  {
+   "j": "Why did the nucleus get so much attention?",
+   "a": "It was small, heavy and always at the centre of things."
+  },
+  {
+   "j": "Why did the electron get a speeding ticket?",
+   "a": "It was last seen everywhere at once."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "An atom is blown up until it is as wide as a room 6 metres wide. Its nucleus is about 60,000 times narrower. How wide is the model nucleus, in millimetres? Compare it with a hair, which is about 0.1 millimetre wide.",
+   "answer": "0.1 millimetre, about the width of a hair.",
+   "explain": "6 metres is 6,000 millimetres. 6,000 ÷ 60,000 = 0.1 millimetre. A hair is about 0.1 millimetre wide, so the nucleus would be about as wide as a hair.",
+   "math_unit": "math.measurement-basics.scale-models.L4",
+   "how": "a1",
+   "context": "This problem uses the room model of the atom to turn an unimaginably small width into one you can see.",
+   "why_maths": "Dividing by the size ratio shrinks or grows a model so that you can compare very different sizes."
+  },
+  {
+   "problem": "An up quark has a charge of plus two-thirds. A down quark has minus one-third. A proton holds two up quarks and one down. A neutron holds one up and two down. Add the charges of each. What are the totals?",
+   "answer": "Proton: plus 1. Neutron: 0.",
+   "explain": "Proton: 2/3 + 2/3 − 1/3 = 4/3 − 1/3 = 3/3 = 1. Neutron: 2/3 − 1/3 − 1/3 = 2/3 − 2/3 = 0.",
+   "math_unit": "math.number-sense.negative-numbers.L4",
+   "context": "This problem adds positive and negative charges to find the charge of a particle that is made of smaller ones.",
+   "why_maths": "Positive and negative charges cancel as positive and negative numbers do, which is how scientists check a model of the proton."
+  },
+  {
+   "problem": "About ten million atoms in a row make a line one millimetre long. A hair is about 0.1 millimetre across. About how many atoms in a row would cross a hair? How many would make a line one metre long?",
+   "answer": "About 1 million across a hair. About 10,000 million in a metre.",
+   "explain": "One tenth of a millimetre holds one tenth of 10 million, which is 1 million atoms. A metre is 1,000 millimetres. 1,000 × 10 million = 10,000 million, which is 1,000 crore.",
+   "math_unit": "math.number-sense.big-numbers.L4",
+   "context": "This problem uses the number of atoms in a millimetre to work out the number in other lengths.",
+   "why_maths": "The numbers of atoms are huge, and multiplying by tens and thousands lets you see how many there are in everyday lengths."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.the-very-small.L4",
+  "title": "Inside the Very Small",
+  "note": "Topic-level song"
+ },
+ "links": [
+  {
+   "title": "PhET Build an Atom",
+   "url": "https://phet.colorado.edu/en/simulations/build-an-atom",
+   "kind": "simulation",
+   "why": "A free online simulation. Add protons, neutrons and electrons and see which element you make and what its charge is."
+  },
+  {
+   "title": "CERN",
+   "url": "https://home.cern/",
+   "kind": "website",
+   "why": "The home of the Large Hadron Collider near Geneva. It has pages on particles and on the experiments that Indian institutes take part in."
+  },
+  {
+   "title": "Tata Institute of Fundamental Research, Mumbai",
+   "url": "https://www.tifr.res.in/",
+   "kind": "website",
+   "why": "The research institute that Homi Bhabha founded. It has pages on particle physics and public talks."
+  },
+  {
+   "title": "Nehru Science Centre, Mumbai",
+   "url": "https://nehrusciencecentre.gov.in/",
+   "kind": "place",
+   "where": "Worli, Mumbai",
+   "why": "A science museum with hands-on displays on electricity and matter. Check the website for opening times before going."
+  }
+ ],
+ "videos": [
+  {
+   "title": "How the gold foil test found the nucleus",
+   "channel": "to be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the test of Geiger, Marsden and Rutherford drawn step by step, and why a few particles bounced back.",
+   "check": "No video has been chosen yet. Look for an explainer that shows the screen and the foil and gives the credit to Geiger and Marsden as well as Rutherford. Watch it first."
+  },
+  {
+   "title": "How a PET scan works",
+   "channel": "to be chosen",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a real use of antimatter, as positrons meeting electrons inside the body.",
+   "check": "No video has been chosen yet. Look for a short account from a hospital or a science channel. Watch it first."
+  },
+  {
+   "title": "What the electron cloud means",
+   "channel": "to be chosen",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see why scientists draw electrons as a cloud and not as little planets.",
+   "check": "No video has been chosen yet. Look for an explainer that says plainly that scientists still argue about what the cloud means. Watch it first."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-marbles",
+   "item": "A small bag of marbles",
+   "kind": "material",
+   "why": "The Hidden Shape test needs six marbles that roll straight. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=glass+marbles+kids",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use whole dry chana or small rubber balls."
+  },
+  {
+   "id": "b-paper",
+   "item": "Chart paper or a few sheets of newspaper",
+   "kind": "material",
+   "why": "A large sheet to lay under the board for the Hidden Shape. Chart paper is about ₹10 to ₹25 a sheet.",
+   "url": "https://www.amazon.in/s?k=chart+paper+white",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Tape two sheets of newspaper together."
+  },
+  {
+   "id": "b-tape",
+   "item": "Clear sticky tape, one roll",
+   "kind": "material",
+   "why": "For the tape charge test and to hold the hidden object. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=cellophane+tape",
+   "used_in": [
+    "e1",
+    "e2"
+   ],
+   "plan": "Use a masking tape or ask a shop to cut you a metre."
+  },
+  {
+   "id": "b-balloon",
+   "item": "A few balloons",
+   "kind": "material",
+   "why": "A backup for the comb test on damp days. About ₹10 to ₹30 for a packet.",
+   "url": "https://www.amazon.in/s?k=balloons+pack",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Use a plastic ruler or a plastic pen, rubbed on dry hair."
+  },
+  {
+   "id": "b-comb",
+   "item": "A plastic comb",
+   "kind": "tool",
+   "why": "For the rubbed comb test. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=plastic+comb",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Use a plastic ruler or a plastic spoon."
+  },
+  {
+   "id": "b-tape-measure",
+   "item": "A measuring tape of 5 metres",
+   "kind": "tool",
+   "why": "To measure a room for the model atom. About ₹40 to ₹120.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+5+metre",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Count your steps and measure one step with a ruler."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small torch with a battery",
+   "kind": "tool",
+   "why": "For the shield challenge. About ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=led+torch+battery",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use the torch of a phone."
+  },
+  {
+   "id": "b-foil",
+   "item": "A roll of aluminium foil",
+   "kind": "material",
+   "why": "A thin shield layer and an element to find. About ₹40 to ₹90.",
+   "url": "https://www.amazon.in/s?k=aluminium+foil+roll",
+   "used_in": [
+    "ch1",
+    "p1"
+   ],
+   "plan": "Use the foil from a packet of sweets or a medicine strip."
+  },
+  {
+   "id": "b-magnet",
+   "item": "A small magnet",
+   "kind": "tool",
+   "why": "To test which things hold iron. About ₹20 to ₹60.",
+   "url": "https://www.amazon.in/s?k=fridge+magnet",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use a magnet from an old fridge door or a toy."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and the three worksheets",
+   "kind": "print",
+   "why": "The card game needs 62 cut-out cards, and the worksheets need paper. About ₹10 to ₹30 at a print shop.",
+   "url": "https://www.amazon.in/s?k=a4+printing+paper",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand on card or old paper, and answer the worksheets in a notebook."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Name the three parts of an atom.",
+   "a": "Protons, neutrons and electrons."
+  },
+  {
+   "q": "Which part of an atom has a negative charge?",
+   "a": "The electron."
+  },
+  {
+   "q": "What do like charges do to each other?",
+   "a": "They repel, which means they push apart."
+  },
+  {
+   "q": "What is the nucleus?",
+   "a": "The tiny, heavy centre of an atom."
+  },
+  {
+   "q": "About how many atoms side by side make a line one millimetre long?",
+   "a": "About ten million."
+  },
+  {
+   "q": "What does the word 'isotope' mean?",
+   "a": "One of the kinds of atom of one element, with a different number of neutrons."
+  },
+  {
+   "q": "What is a model, in science?",
+   "a": "A picture or description that explains what we measured. We change it if the evidence does not fit."
+  }
+ ],
+ "warm": {
+  "words": [
+   "QUARK",
+   "CLOUD",
+   "ATOMS",
+   "LEVEL",
+   "REPEL"
+  ],
+  "quiz": [
+   [
+    "An electron is far lighter than a proton.",
+    true,
+    "A proton is about 1,800 times as heavy as an electron."
+   ],
+   [
+    "Atoms have no parts.",
+    false,
+    "They have a nucleus and electrons, and the nucleus has parts too."
+   ],
+   [
+    "Like charges attract.",
+    false,
+    "Like charges repel and opposite charges attract."
+   ],
+   [
+    "Neutrons have no electric charge.",
+    true,
+    "A neutron has no charge, and a proton has positive charge."
+   ],
+   [
+    "The drawing of electrons circling like planets is exactly right.",
+    false,
+    "It is a simplified model. A cloud of likely places fits better."
+   ],
+   [
+    "A rubbed comb picks up paper because charge moved onto it.",
+    true,
+    "Rubbing moves charge from the hair to the comb."
+   ],
+   [
+    "All atoms of one element have the same number of protons.",
+    true,
+    "The number of protons names the element."
+   ],
+   [
+    "Nobody has ever opened an atom and looked inside.",
+    true,
+    "All we know comes from what bounces off or what light comes out."
+   ],
+   [
+    "Heating a radioactive atom makes it change faster.",
+    false,
+    "Heat, cold and squeezing do not change the rate."
+   ],
+   [
+    "Scientists are sure that electrons have no parts.",
+    false,
+    "Tests so far find none, but a bigger machine might."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Hydrogen",
+     "Helium",
+     "Carbon",
+     "Salt"
+    ],
+    "Salt",
+    "The first three are elements. Salt holds two elements joined, sodium and chlorine."
+   ],
+   [
+    [
+     "Gold",
+     "Iron",
+     "Water",
+     "Copper"
+    ],
+    "Water",
+    "The other three are elements. Water holds two elements joined."
+   ],
+   [
+    [
+     "Electron",
+     "Positron",
+     "Proton",
+     "Neutron"
+    ],
+    "Neutron",
+    "The first three carry charge. The neutron has none."
+   ],
+   [
+    [
+     "Comb on hair",
+     "Nylon shirt crackle",
+     "Balloon on a wall",
+     "Boiling water"
+    ],
+    "Boiling water",
+    "The other three show charge moved by rubbing."
+   ],
+   [
+    [
+     "Kudankulam",
+     "Kalpakkam",
+     "Tarapur",
+     "Keeladi"
+    ],
+    "Keeladi",
+    "The first three are nuclear power stations. Keeladi is a dig site where charcoal was dated."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "a1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

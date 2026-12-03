@@ -284,7 +284,7 @@
     },
     {
      "who": "Jain teachers, as set out in Umasvati's Tattvartha Sutra",
-     "explanation": "Living beings are sorted by how many senses they have, from one sense, touch, in plants, up to five senses. On this view every one of them is a living self that can be harmed."
+     "explanation": "Living beings are sorted by how many kinds of sense they use. In this scheme plants have touch alone, and the groups climb to beings who use sight, hearing, smell, taste and touch together. The scheme is a classic count, and it is simpler than what we now know, because the body has many more kinds of sensor. On this view every one of them is a living self that can be harmed."
     },
     {
      "who": "Tamil poets of the Sangam age and the grammar called the Tolkappiyam",
@@ -749,5 +749,2384 @@
    "primate",
    "evidence"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Ancestor",
+   "meaning": "A parent, a grandparent or anyone further back in a family line.",
+   "example": "A crow's mother, her mother and her mother's mother are all that crow's ancestors.",
+   "art": "A crow with a chain of fainter crows behind her, each joined by a thin line."
+  },
+  {
+   "term": "Descendant",
+   "meaning": "Anyone who comes later in a family line.",
+   "example": "A mango tree is a descendant of the tree whose seed grew her, and of every tree before that.",
+   "art": "A small mango tree with arrows pointing back to older and older trees."
+  },
+  {
+   "term": "Generation",
+   "meaning": "One step in a family line, from parents to their young.",
+   "example": "A mouse has a new generation in a few months. For people, a generation is about 25 years.",
+   "art": "Three steps in a row, each with a parent and a young one, with a clock showing a different time for each kind of animal."
+  },
+  {
+   "term": "Common ancestor",
+   "meaning": "An ancestor that two or more living beings share.",
+   "example": "Two puppies from one litter share a mother, so she is their common ancestor.",
+   "art": "Two puppies at the bottom with lines rising to meet at one dog, who is circled."
+  },
+  {
+   "term": "Relative",
+   "meaning": "A living being who shares a common ancestor with you.",
+   "example": "A tiger and a pet cat are relatives, because their family lines meet in cat-like ancestors long ago.",
+   "art": "A tiger and a pet cat at the tips of two branches that join low down."
+  },
+  {
+   "term": "Species",
+   "meaning": "One kind of living being, such as the tiger or the neem. Scientists use it as a working word, because the line between two species is partly drawn by people.",
+   "example": "A pet cat and a tiger are two species.",
+   "art": "A pet cat and a tiger side by side, each with her name below."
+  },
+  {
+   "term": "Population",
+   "meaning": "All the living beings of one kind who live in one place.",
+   "example": "All the house sparrows who nest in one old market make one population.",
+   "art": "A flock of sparrows on the roof of one market street."
+  },
+  {
+   "term": "Limb",
+   "meaning": "An arm, a leg, a wing or a flipper.",
+   "example": "A cat has four limbs, and so does a crow. Her two legs and her two wings are her four.",
+   "art": "A cat and a crow, with each limb ringed in colour."
+  },
+  {
+   "term": "Cell",
+   "meaning": "A tiny living room. Bodies are built from cells, and some living beings are only one cell.",
+   "example": "A drop of curd holds a very great number of bacteria, and each one is a single cell.",
+   "art": "A magnified drop of curd with many small oval cells in it."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A tiny piece of matter made of atoms joined together, far too small to see.",
+   "example": "A molecule of water is made of three atoms joined together.",
+   "art": "A water molecule drawn as three joined balls, much bigger than real life."
+  },
+  {
+   "term": "DNA",
+   "meaning": "A long molecule inside cells that holds the instructions for building and running a body.",
+   "example": "A crow's cells, a banyan's cells and your cells all keep their instructions in DNA.",
+   "art": "A twisted ladder inside a cell, with the cell drawn very large."
+  },
+  {
+   "term": "Gene",
+   "meaning": "One short piece of DNA that holds one instruction.",
+   "example": "One gene in a crow's DNA is one line of the recipe for building her body.",
+   "art": "A long ladder with one short stretch coloured and labelled 'one gene'."
+  },
+  {
+   "term": "Common descent",
+   "meaning": "The finding that all known living beings on Earth come from shared ancestors.",
+   "example": "A banyan, a bacterium and a child read their DNA by nearly the same code, and this fits common descent.",
+   "art": "A banyan, a bacterium and a child with lines running down to one spot."
+  },
+  {
+   "term": "LUCA",
+   "meaning": "Short for 'last universal common ancestor': the oldest ancestor that every living being today shares. Nobody knows for sure what LUCA was like.",
+   "example": "The crow, the jasmine and the yeast in your idli batter all have LUCA among their ancestors.",
+   "art": "The base of a tree where all branches meet, with a question mark."
+  },
+  {
+   "term": "Tree of life",
+   "meaning": "A branching drawing that shows how living beings are related.",
+   "example": "A tree of seven animals shows the fish branching off first and the cat, bat and child last.",
+   "art": "A sideways branching tree with seven animals at the tips."
+  },
+  {
+   "term": "Tip",
+   "meaning": "The end of a branch in a tree drawing. It stands for one group of living beings alive today, or known from fossils.",
+   "example": "On a tree of cats, the lion is one tip and the tiger is another.",
+   "art": "A tree with every tip circled and labelled with an animal."
+  },
+  {
+   "term": "Branch",
+   "meaning": "A line in a tree drawing that stands for a family line going back in time.",
+   "example": "The branch that ends at the crow runs back through all the crow's ancestors.",
+   "art": "One branch coloured thick, running from a crow's tip down to the root."
+  },
+  {
+   "term": "Fork",
+   "meaning": "A place in a tree drawing where one line splits into two. It stands for the common ancestor of everyone on the branches above it.",
+   "example": "The fork where the lion and tiger lines join is their most recent common ancestor.",
+   "art": "A fork drawn as a bold dot where two lines join."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "A trace of old life kept in rock, such as a bone, a shell, a leaf or a footprint.",
+   "example": "A leaf pressed into stone shows a plant who lived long ago.",
+   "art": "A grey rock with the print of a leaf in it."
+  },
+  {
+   "term": "Feature",
+   "meaning": "A part or habit of a body that you can check, such as a backbone, hair or feathers.",
+   "example": "Hair is a feature of a cat, a bat and a child. A frog does not have it.",
+   "art": "A cat with an arrow to her fur and a label 'feature: hair'."
+  },
+  {
+   "term": "Nested groups",
+   "meaning": "Groups inside bigger groups, like boxes inside boxes.",
+   "example": "Cats are inside mammals, and mammals are inside animals with backbones.",
+   "art": "Four boxes one inside another with an animal named in each."
+  },
+  {
+   "term": "Vertebrate",
+   "meaning": "An animal with a backbone.",
+   "example": "A rohu, a frog, a crow and you are all vertebrates.",
+   "art": "A rohu and a crow with the backbone drawn inside each as a row of small bones."
+  },
+  {
+   "term": "Mammal",
+   "meaning": "An animal with hair who feeds her babies on milk.",
+   "example": "A cat, a bat, a dolphin and a child are all mammals.",
+   "art": "A cat with kittens drinking milk."
+  },
+  {
+   "term": "Homologous parts",
+   "meaning": "Parts of different animals that are built from the same pieces, because they come from the same part in a common ancestor.",
+   "example": "A child's arm, a bat's wing and a whale's flipper hold the same bones in the same order.",
+   "art": "Four limbs in a row, with the same bones in the same colours."
+  },
+  {
+   "term": "Convergence",
+   "meaning": "When animals who are not close relatives come to look alike because they live in a similar way.",
+   "example": "A bat and a crow both have wings, but the wings are built differently inside.",
+   "art": "A bat wing and a crow wing side by side with their bones showing."
+  },
+  {
+   "term": "Fungi",
+   "meaning": "A group of living beings that includes mushrooms, moulds and yeast. They take in food made by others, and they are nearer cousins of animals than of plants.",
+   "example": "Yeast cells in idli batter are fungi.",
+   "art": "A mushroom, a yeast cell and a mould side by side."
+  },
+  {
+   "term": "Chitin",
+   "meaning": "A tough material found in the cell walls of fungi and in the outer shell of insects.",
+   "example": "An ant's hard shell and a mushroom's cell walls both contain chitin.",
+   "art": "An ant and a mushroom each with a small window showing the same tough lattice."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "A group of tiny living beings that are each a single cell, found almost everywhere.",
+   "example": "Bacteria turn warm milk into curd.",
+   "art": "A bowl of curd with a magnified circle showing small rod-shaped cells."
+  },
+  {
+   "term": "Archaea",
+   "meaning": "A second great group of single cells, as different from bacteria as you are. Some live in hot springs and very salty water.",
+   "example": "Some archaea live in salt pans, where the water is much saltier than the sea.",
+   "art": "A salt pan with a magnified circle showing round single cells."
+  },
+  {
+   "term": "Classification",
+   "meaning": "Sorting living beings into named groups.",
+   "example": "Putting the tiger and the lion into one group of big cats is classification.",
+   "art": "Boxes of different sizes with animals sorted into them."
+  },
+  {
+   "term": "Genus",
+   "meaning": "A small group of closely related species whose scientific names start with the same word.",
+   "example": "The tiger, Panthera tigris, and the lion, Panthera leo, are in the genus Panthera.",
+   "art": "A tiger and a lion inside one small box labelled Panthera."
+  },
+  {
+   "term": "Primate",
+   "meaning": "A group of animals with hands that grasp and eyes at the front of the face, such as monkeys, apes and people.",
+   "example": "A bonnet macaque and a child are both primates.",
+   "art": "A macaque and a child sitting together, each looking out of the picture."
+  },
+  {
+   "term": "Clade",
+   "meaning": "A group made of one ancestor and all of that ancestor's descendants, with nobody left out.",
+   "example": "Mammals form a clade: one ancestor and every mammal who came from her.",
+   "art": "A branch circled whole, with every twig above one fork inside the loop."
+  },
+  {
+   "term": "Cladistics",
+   "meaning": "The way of drawing trees that accepts only clades as proper groups.",
+   "example": "In cladistics, 'fish' is not a proper group unless frogs, crows and people are counted in it.",
+   "art": "A tree with solid loops round clades and a dotted loop round an old-style group."
+  },
+  {
+   "term": "Horizontal gene transfer",
+   "meaning": "Genes passing sideways from one living being to another who is not a descendant. It joins branches of the tree.",
+   "example": "One bacterium can hand a small loop of DNA to a neighbour of a different species.",
+   "art": "Two bacteria with a thin thread passing a small loop of DNA between them."
+  },
+  {
+   "term": "Virus",
+   "meaning": "A tiny package of genes that can copy themselves only inside the cell of another living being. Scientists do not agree on whether viruses are alive.",
+   "example": "Influenza viruses copy themselves inside the cells of the nose and throat.",
+   "art": "A virus with spikes drawn beside the cell she is entering."
+  },
+  {
+   "term": "Root of the tree",
+   "meaning": "The point where all the family lines of a tree meet. For the tree of life, its place is not settled.",
+   "example": "The tree of life drawn from below fades into fog at the root.",
+   "art": "The bottom of a tree fading into fog with a question mark."
+  },
+  {
+   "term": "Evidence",
+   "meaning": "Something you can check that helps show whether an idea is right or wrong.",
+   "example": "A fossil found where the tree said it should be is evidence for the tree.",
+   "art": "A hand holding a magnifying glass over a fossil."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "The change in the features of groups of living beings over many generations.",
+   "example": "Over many generations, the descendants of one cat-like ancestor changed into tigers and into small cats.",
+   "art": "A row of animals that change a little at each step, from a cat-like ancestor to a tiger."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid natural material found in rock, such as salt or quartz.",
+   "example": "Salt is a mineral, and a grain of it comes from the ground or the sea.",
+   "art": "A lump of rock salt beside a pinch of table salt."
+  },
+  {
+   "term": "Life",
+   "meaning": "A word for beings who grow, use energy, and make young. Science has no final definition of it, only working ones.",
+   "example": "A seed, a sparrow and a mushroom are all called living. Nobody has one rule that covers them all and leaves viruses clearly in or out.",
+   "art": "A seed, a sparrow, a mushroom and a virus in a row with a question mark above."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Nested Rings: place each animal where she belongs",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a card game about groups inside groups. You draw an animal card, place her in one of six boxes on a hand-drawn board, and anyone may challenge you. The back of the card shows the right box.",
+   "setup": [
+    {
+     "art": "A big sheet of paper divided into six boxes, each with a name written in it.",
+     "caption": "1. Draw the board: six boxes on one big sheet. Write one name in each box."
+    },
+    {
+     "art": "A table with twenty-four cards cut out and shuffled into a pile, face down, beside the board.",
+     "caption": "2. Cut out the 24 cards. Shuffle them and put them face down as the draw pile."
+    },
+    {
+     "art": "A player holding a card so that only the front can be seen, about to put it into a box.",
+     "caption": "3. Keep the back of each card hidden. Place the card in the box you think is right."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "board",
+     "title": "The board: six boxes to draw on one big sheet, with these six names",
+     "items": [
+      "Box 1: No backbone",
+      "Box 2: Backbone and fins",
+      "Box 3: Four limbs, young start in water",
+      "Box 4: Scaly skin, shelled egg",
+      "Box 5: Feathers",
+      "Box 6: Hair and milk"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "24 animal cards, with the right box and the reason on the back",
+     "items": [
+      {
+       "f": "Honeybee. Clue: six legs and no backbone.",
+       "b": "No backbone. A bee is an insect, and an insect's skeleton is a hard shell on the outside."
+      },
+      {
+       "f": "Earthworm. Clue: a soft body made of rings.",
+       "b": "No backbone. She has a soft body of rings and no bones at all."
+      },
+      {
+       "f": "Garden snail. Clue: a soft body with a shell.",
+       "b": "No backbone. A snail is a soft-bodied animal, and her shell is outside her body."
+      },
+      {
+       "f": "River crab. Clue: a hard shell outside and ten legs.",
+       "b": "No backbone. A crab's skeleton is a hard shell on the outside."
+      },
+      {
+       "f": "Rohu. Clue: lives in ponds and rivers, with fins and gills.",
+       "b": "Backbone and fins. She has a backbone and fins, and no legs."
+      },
+      {
+       "f": "Hilsa. Clue: a silvery fish who swims up rivers.",
+       "b": "Backbone and fins. She is a fish with a backbone and fins."
+      },
+      {
+       "f": "Seahorse. Clue: a curled tail, a horse-shaped head and fins.",
+       "b": "Backbone and fins. A seahorse looks odd, but she is a fish with a backbone, fins and gills."
+      },
+      {
+       "f": "Indian bullfrog. Clue: lays jelly eggs in water, and her young are tadpoles.",
+       "b": "Four limbs, young start in water. Her eggs have no shell, and she has four limbs when grown."
+      },
+      {
+       "f": "Common Indian toad. Clue: dry, bumpy skin, and tadpoles in a pond.",
+       "b": "Four limbs, young start in water. Her skin looks dry, but she lays jelly eggs in water like a frog."
+      },
+      {
+       "f": "Purple frog. Clue: a plump frog with a pointed snout who digs in soil.",
+       "b": "Four limbs, young start in water. She is a frog, and her tadpoles grow in monsoon pools."
+      },
+      {
+       "f": "House gecko. Clue: climbs walls, has scaly skin, and lays small hard-shelled eggs.",
+       "b": "Scaly skin, shelled egg. She has four limbs, scales and an egg with a shell."
+      },
+      {
+       "f": "Indian cobra. Clue: no legs, and scales all along her body.",
+       "b": "Scaly skin, shelled egg. She lost her legs long ago, but she has scales and lays eggs with a shell."
+      },
+      {
+       "f": "Indian star tortoise. Clue: a domed shell, and eggs buried in soil.",
+       "b": "Scaly skin, shelled egg. A tortoise has scaly skin on her legs and lays eggs with a shell."
+      },
+      {
+       "f": "Mugger crocodile. Clue: a long snout and a nest of eggs on a river bank.",
+       "b": "Scaly skin, shelled egg. She has scaly skin and lays eggs with a shell."
+      },
+      {
+       "f": "Crow. Clue: black wings, and she calls from the wall.",
+       "b": "Feathers. A crow has feathers and a beak, and she lays eggs with a shell."
+      },
+      {
+       "f": "Peacock. Clue: a long tail with eyespots and a loud call.",
+       "b": "Feathers. A peacock is a bird, so his body is covered in feathers."
+      },
+      {
+       "f": "House sparrow. Clue: small and brown, nesting under the roof.",
+       "b": "Feathers. A sparrow is a bird with feathers."
+      },
+      {
+       "f": "Kingfisher. Clue: a bright blue back, and she dives for fish.",
+       "b": "Feathers. A kingfisher is a bird, with feathers and a long beak."
+      },
+      {
+       "f": "Cat. Clue: purrs, and her kittens drink her milk.",
+       "b": "Hair and milk. A cat has hair, and she feeds her kittens milk."
+      },
+      {
+       "f": "Bat. Clue: has wings and flies at night.",
+       "b": "Hair and milk. A bat has wings, but she also has hair and feeds her baby milk. Her wing is a hand with skin stretched between long fingers."
+      },
+      {
+       "f": "Dolphin. Clue: swims with flippers and a fin on her back.",
+       "b": "Hair and milk. A dolphin breathes air and feeds her calf on milk, so she is a mammal, not a fish."
+      },
+      {
+       "f": "Elephant. Clue: a trunk, and a calf who drinks milk.",
+       "b": "Hair and milk. An elephant has a few hairs, and she feeds her calf on milk."
+      },
+      {
+       "f": "Bonnet macaque. Clue: sits on temple walls and grasps with her hands.",
+       "b": "Hair and milk. She has hair, and she feeds her baby on milk."
+      },
+      {
+       "f": "A child, like you. Clue: has two arms, two legs and hair on the head.",
+       "b": "Hair and milk. Babies of your own kind drink milk, so people are mammals too."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player",
+     "items": [
+      "Player name, then one mark for each card placed right",
+      "Player name, then one mark for each challenge won",
+      "Total for each player, and the table's total out of 24"
+     ]
+    }
+   ],
+   "rules": [
+    "Draw the board with six boxes on a big sheet and write the six names in them. Cut out the 24 cards and shuffle them into a face-down draw pile. Keep a space for the tricky pile.",
+    "Take turns. On your turn, take the top card. Read the front aloud, but keep the back hidden. Put the card in the box you think is right.",
+    "Now anyone else may challenge. A challenger points to a different box. Only the first challenger counts.",
+    "Turn the card over and read the back. If the placer was right, the placer scores 1. If the challenger was right, the challenger scores 1 and the card stays in the right box.",
+    "If neither the placer nor the challenger chose the right box, nobody scores and the card goes on the tricky pile. Read the back aloud first, so everyone learns why.",
+    "A right card stays in its box, so the board slowly fills with groups. Look at the board between turns.",
+    "When the draw pile is gone, shuffle the tricky pile and play it once more as the draw pile. A card that is wrong again is read aloud and put aside, and nobody scores.",
+    "The game ends when no card is left to play. The player with most points wins. If points are tied, those players share the win.",
+    "24 cards share out evenly among 2, 3 or 4 players in the first pass, so each player has the same number of turns. The tricky pile may give some players one extra turn, and that is fine.",
+    "Playing alone: place every card yourself, then check the backs. Score 1 for each card right. Play the cards you got wrong once more, and try to beat your own score. Playing as a team: add up the cards placed right by anyone, and try to reach 20 of 24."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 6,
+     "do": "Draw the board on a big sheet with six boxes and write the six names in them. Cut out the 24 cards and shuffle them. Put the draw pile face down and leave room for the tricky pile.",
+     "say": "We are going to sort animals into six boxes. Each box is a group of animals who share a feature. Which box do you think will hold the most animals?",
+     "kid": "Draw six boxes and write a name in each. Cut out the cards and shuffle them.",
+     "adult": false,
+     "parent": "A child under 8 will need a grown-up to cut the cards. Keep the cards in an envelope for the next game. The boxes are a flat picture. In the real tree of life, the birds' branch grows from inside the scaly-skinned reptiles, so the board is a simple version."
+    },
+    {
+     "id": "g1s2",
+     "mins": 14,
+     "do": "Play the game by the rules. Say aloud why you chose each box. When a card is turned over, read the back aloud, even when the placer was right.",
+     "say": "Look at the front of the card. What is the one clue that decides the box? Is there a second clue that could fool you?",
+     "kid": "Take turns. Draw a card, place it in a box, and let others challenge. Read the back aloud.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The bat has wings. Why does she go in the hair and milk box and not the feathers box?",
+       "good": [
+        "Hair and milk are shared with the cat and the child.",
+        "Her wing is a hand with skin, not a feathered arm.",
+        "The feature that matches the cat and the child counts more than wings."
+       ]
+      },
+      {
+       "q": "The dolphin has fins like the rohu. Which box does she go in, and what tells you?",
+       "good": [
+        "Hair and milk, because she feeds her calf milk and breathes air.",
+        "Fins are the way she lives. Milk is the clue about her family."
+       ]
+      }
+     ],
+     "think": "Which card was the hardest to place, and what made it hard?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Look at the board together. Ask which boxes could sit inside bigger boxes. Draw loops round them on the board with a pencil or a finger.",
+     "say": "Every animal in the feathers box has a backbone, four limbs and a shelled egg. Which boxes could be drawn inside each other?",
+     "kid": "Look at the board. Which boxes could go inside other boxes? Draw loops to show it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which box would sit inside the most other boxes?",
+       "good": [
+        "Hair and milk, since those animals also have a backbone, four limbs and a water-bag birth.",
+        "The feathers box also sits inside backbone and four limbs."
+       ]
+      }
+     ],
+     "parent": "Hair and milk sits inside four limbs, which sits inside backbone. This is the nested pattern a tree is built from."
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Cousin Tree Test: whose cousin is the bat?",
+   "mins": 35,
+   "days": 1,
+   "question": "When we sort seven animals by the features they share, whose cousin does the table point to for the bat? Does it matter which tip sits beside which?",
+   "predict": "Before you fill the table, guess. Is the bat's nearest cousin the crow or the cat? Say why you think so.",
+   "fair_test": "The same seven animals are asked the same five questions, and the answer for each is written as yes or no. The tree is built only from the table. The sixth column, wings, is added after the tree is drawn, as a check. The tree is drawn twice, once as first built and once with the branches swung round their forks. The only thing that changes between the two drawings is the order of the tips. The answers are facts about each animal and not measurements, so each animal is asked once, but a second person should check the table.",
+   "results_table": [
+    "Animal",
+    "Backbone",
+    "Four limbs",
+    "Water-bag egg or birth",
+    "Hair and milk",
+    "Feathers"
+   ],
+   "materials": [
+    {
+     "item": "2 sheets of plain paper",
+     "qty": 2
+    },
+    {
+     "item": "a pencil and an eraser",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils (optional)",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "an animal picture book or photos on a phone, to check a feature you are unsure of",
+     "qty": 1
+    }
+   ],
+   "record": "Keep the table and both tree drawings. Under them, write three sentences: what you thought at the start, what the table showed, and why you think so. Add one sentence about what this test cannot tell you.",
+   "context": "In this investigation you sort seven animals by five shared features and turn the groups into a family tree. Then you redraw the tree with the branches swung round, to see whether any cousin changes.",
+   "setup": [
+    {
+     "art": "A sheet with seven animal names down the side and five feature names across the top, forming a grid.",
+     "caption": "1. Draw the table: seven animals down the side, five features across the top."
+    },
+    {
+     "art": "Four rings drawn one inside another, with animal names written inside the ring that fits them.",
+     "caption": "2. Draw groups inside groups. Every animal goes inside the ring for each feature she has."
+    },
+    {
+     "art": "A sideways branching tree with seven tips lined up at the right edge and a dot at every fork.",
+     "caption": "3. Turn the rings into a tree. Put every tip level, and put a dot at each fork."
+    },
+    {
+     "art": "The same tree drawn again beside the first, with two forks swung round and the tips in a new order.",
+     "caption": "4. Draw the same tree again with two forks swung round. Check that every cousin is the same."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Ask for the guess before anything is drawn. Write the guess and the reason at the top of a sheet. Do not say who is right.",
+     "say": "A bat has wings like a crow and fur like a cat. Is the bat's nearest cousin the crow or the cat? Why do you think so?",
+     "kid": "Guess. Is the bat's nearest cousin the crow or the cat? Write your guess and your reason.",
+     "adult": false,
+     "parent": "Either guess is fine. The table will give a way to check. Many people guess the crow, because of the wings."
+    },
+    {
+     "id": "s2",
+     "mins": 7,
+     "do": "Draw the table with seven animals down the side: rohu, frog, house gecko, crow, cat, bat and you. Write the five features across the top. For each box, write yes or no. If you are unsure, check a picture book.",
+     "say": "Does a rohu have a backbone? Does she have four limbs? We write yes or no for every animal and every feature.",
+     "kid": "Draw the table. Fill each box with yes or no. If you are not sure, look at a picture.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A crow has two legs and two wings. Does she have four limbs?",
+       "good": [
+        "Yes. Her wings are limbs, built from the same bones as an arm.",
+        "Yes, two legs and two wings make four."
+       ]
+      }
+     ],
+     "parent": "Answer key, in order backbone, four limbs, water-bag egg or birth, hair and milk, feathers. Rohu: yes, no, no, no, no. Frog: yes, yes, no, no, no. Gecko: yes, yes, yes, no, no. Crow: yes, yes, yes, no, yes. Cat, bat and child: yes, yes, yes, yes, no. A 'water-bag' egg or birth means the young grow inside a protective bag of water, either in a shelled egg or inside the mother. The frog's jelly eggs have no shell and must stay in water."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Count the features that each pair has in common, counting only the boxes where both say yes. Do this for the bat and the cat, for the bat and the crow, and for the bat and yourself. Write the three numbers beside the table.",
+     "say": "How many features does the bat share with the cat? With the crow? With you?",
+     "kid": "Count the yes boxes shared by the bat and the cat. Then the bat and the crow. Then the bat and you.",
+     "adult": false,
+     "parent": "Expect bat and cat 4, bat and crow 3, bat and child 4. The table can say the bat is a closer cousin of the cat than of the crow. It cannot say whether the bat is closer to the cat or to the child, and the lesson says so honestly: DNA is needed for that."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Draw groups inside groups. First a big ring around all seven animals and write 'backbone'. Then a ring inside it around every animal with four limbs. Then a ring around every animal with a water-bag egg or birth. Then a ring around every animal with hair and milk.",
+     "say": "Which animal is left outside the 'four limbs' ring? Which animal is left outside the 'water-bag' ring? Which are inside the smallest ring?",
+     "kid": "Draw the four rings, one inside another. Write the animals inside the rings where they fit.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the smallest ring hold only three animals?",
+       "good": [
+        "Only the cat, the bat and the child have hair and milk.",
+        "Each ring takes away the animals who do not have that feature."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "Which ring holds the most animals?",
+      "options": [
+       "The backbone ring",
+       "The hair and milk ring",
+       "The four limbs ring"
+      ],
+      "a": 0,
+      "why": "Every animal in this test has a backbone, so the biggest ring holds all seven. If you chose the hair and milk ring, you picked the smallest ring. Each new feature makes a ring inside the one before."
+     }
+    },
+    {
+     "id": "s5",
+     "mins": 7,
+     "do": "Turn the rings into a tree lying on its side. Put seven tips down the right edge, all level. The rohu's line splits off first. Next the frog's. Then the gecko and the crow split from the cat, the bat and you. Join the cat, the bat and you at one fork with three branches, and write 'the table cannot split these three'. Put a dot at each fork.",
+     "say": "Each ring becomes a fork. Which animal's line splits off first? Which three stay together to the end?",
+     "kid": "Draw the tree on its side. Put all seven tips level. Mark every fork with a dot.",
+     "adult": false,
+     "parent": "The gecko and the crow sit together only because they are the two animals left without hair. A missing feature is a weak clue. Scientists using DNA and fossils place them together, and the scales on a crow's legs are a hint. Mark that fork with a question mark and say so. The tree is a claim and new evidence can move a branch.",
+     "think": "The table says nothing about whether the cat or the child is nearer to the bat. What other evidence would you need?"
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Draw the tree again on a new sheet. Swing at least two forks so the tips come out in a different order. For example, swing the rohu fork and the cat, bat and child fork. Then, for each pair, slide a finger down from each tip until the fingers meet. Check that every pair meets at the same fork as before.",
+     "say": "In the new drawing, the tips are in a different order. Does any pair of cousins change? Where is your own tip now?",
+     "kid": "Draw the tree again with two forks swung round. Slide your fingers down from two tips to find where they meet.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "After swinging, the frog sits next to you. Is the frog now a closer cousin?",
+       "good": [
+        "No. The frog still meets you at the same fork as before.",
+        "Closeness comes from the forks, not from who sits next to whom."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "In the swung tree, the frog tip sits next to your tip. What is true?",
+      "options": [
+       "The frog is now your nearest cousin",
+       "Nothing about who is related has changed",
+       "The tree has been drawn wrong"
+      ],
+      "a": 1,
+      "why": "A fork can swing round without changing the tree. The frog's line still joins yours at the same fork as before. If you chose the first option, you read closeness from the page. Read it from the forks, by sliding fingers down to where two lines meet."
+     }
+    },
+    {
+     "id": "s7",
+     "mins": 4,
+     "do": "Add a sixth column to the table called 'wings'. Write yes for the bat and the crow and no for the others. Count again the features that the bat shares with the cat and with the crow. Then write three sentences: what I thought, what I saw and why.",
+     "say": "With the wings column added, how many features does the bat now share with the cat, and with the crow? What does that tell you about counting features?",
+     "kid": "Add a wings column. Count again. Then write: what I thought, what I saw, and why.",
+     "adult": false,
+     "parent": "With wings added, the bat shares 4 with the cat and 4 with the crow. The count ties. Counting features is not enough, because some features, such as wings, arose more than once. The inside of the wing differs: a hand with skin for the bat, a feathered arm for the crow. This test cannot tell us which features arose once and which arose twice. Scientists use DNA, fossils and the inside bones to decide. Ask: what else would you look at?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Same bones, different jobs: your hand as a wing and a flipper",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you feel the bones in your own arm. Then you turn a traced hand into a bat's wing and a whale's flipper. You see how one set of bones can do different jobs.",
+   "materials": [
+    {
+     "item": "2 sheets of plain paper",
+     "qty": 2
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a little glue or tape",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Feel your arm bones, trace your hand, then change the drawing into a wing and a flipper."
+    }
+   ],
+   "record": "Keep the three drawings: the hand, the wing and the flipper. Under each, write the name of the animal and what her limb is used for.",
+   "setup": [
+    {
+     "art": "A child holding out an arm and feeling the bones above and below the elbow.",
+     "caption": "1. Feel your arm: one bone above the elbow and two below it."
+    },
+    {
+     "art": "A hand traced on paper with fingers spread wide.",
+     "caption": "2. Trace your hand with the fingers spread out."
+    },
+    {
+     "art": "The traced hand with skin drawn between the fingers, and a second tracing with the fingers close together inside a paddle shape.",
+     "caption": "3. Draw skin between the fingers for a wing. Draw a paddle round closed fingers for a flipper."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 4,
+     "do": "Ask your child to hold out one arm and feel with the other hand. Find one long bone between the shoulder and the elbow. Then find two bones side by side between the elbow and the wrist. Turn the hand over and see the two bones cross.",
+     "say": "Feel your arm. How many bones are above your elbow, and how many below it?",
+     "kid": "Feel your arm. One bone above the elbow, and two below it.",
+     "adult": false,
+     "parent": "This is the one-bone, two-bones pattern that cats, bats, whales and people all share."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Trace the hand on paper with the fingers spread wide. Draw a line for each finger bone and a few small boxes for the wrist. Then draw skin between the fingers, joining the finger tips, so that the hand looks like the wing of a bat. Trace the hand a second time with the fingers pressed together, and draw one paddle shape round them for a whale's flipper.",
+     "say": "The bat's wing is a hand with very long fingers and skin stretched between them. What would your hand need to fly? What would it need to swim?",
+     "kid": "Draw skin between the finger tips for a wing. Draw a paddle round the closed fingers for a flipper.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What changed between the hand, the wing and the flipper?",
+       "good": [
+        "The shape and the job changed, but the bones are in the same order.",
+        "The fingers got longer for the wing and stayed together for the flipper."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Look at the three drawings together and ask for the key question. Put the three drawings in a row with the traced hand on the left.",
+     "say": "A designer starting fresh would not choose one plan for holding, flying and swimming. Why might all three share one plan?",
+     "kid": "Put your three drawings in a row. Why might one plan be used for all three jobs?",
+     "adult": false,
+     "parent": "Richard Owen explained the same bones as one ideal pattern. Darwin explained them by descent from one ancestor. Both used the same bones as evidence.",
+     "think": "If you had to explain this to a friend, what would you say about the animals who share the plan?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A tree you can spin: see that swinging a fork changes nothing",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you make a small paper tree with joints at the forks. You swing a branch round with your hand and see that the cousins stay the same.",
+   "materials": [
+    {
+     "item": "thick card or an old cereal box, cut into strips about 1.5 centimetres wide",
+     "qty": 1
+    },
+    {
+     "item": "3 paper fasteners (brass split pins), or wool and a needle for knots",
+     "qty": 3
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "scissors, used by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "4 small cards or sticky notes for the tips",
+     "qty": 4
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Cut the strips, fasten them at the forks, write four animals on the tips and spin the branches."
+    }
+   ],
+   "record": "Draw the tree in two different positions. Under each, write who is the nearest cousin of the cat.",
+   "setup": [
+    {
+     "art": "Four animal names on small cards laid in a row on a table, with strips of card beside them.",
+     "caption": "1. Write four animals on four cards: cat, bat, crow and frog."
+    },
+    {
+     "art": "Strips of card joined with paper fasteners into a tree with three forks, the joints able to turn.",
+     "caption": "2. Join the strips at three forks with paper fasteners. The joints must turn."
+    },
+    {
+     "art": "The same card tree with one fork turned over, the tips in a new order.",
+     "caption": "3. Turn one fork over. The tips change order but the forks stay joined the same way."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "The grown-up cuts about 7 strips from thick card, each about 12 centimetres long. The grown-up pokes a small hole at each end with a pencil point. Write cat, bat, crow and frog on four small cards and tape one at the end of four strips.",
+     "say": "We will make a tree you can spin. Which two animals should join at the first fork, nearest to the tips?",
+     "kid": "Write cat, bat, crow and frog on four cards. A grown-up cuts the strips. Tape one card to the end of each of four strips.",
+     "adult": true,
+     "parent": "If you have no paper fasteners, tie strips together with a knot of wool through the holes, loosely enough to turn. If you have no card, fold stiff paper twice to make a strip."
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Join the cat strip and the bat strip at one fork, using a paper fastener through both holes. Join their stem to the crow's strip at a second fork. Then join that stem to the frog's strip at a third fork. Check that every joint turns.",
+     "say": "Cat and bat join first. Then the crow joins them. Last, the frog joins all three. Does the tree you built have the cousins in the right order?",
+     "kid": "Join the strips at three forks. The joints must turn. Cat and bat join first, then the crow, then the frog.",
+     "adult": false,
+     "parent": "This is the order a feature table gives: hair and milk joins the cat and the bat. Then a water-bag egg joins the crow. Last the frog, whose eggs have no shell."
+    },
+    {
+     "id": "a2s3",
+     "mins": 8,
+     "do": "Hold the tree by its root strip. Swing the cat and bat fork round so that the bat is on the left. Then swing the crow fork. Each time, ask who the cat's nearest cousin is. Follow the strips down from the cat to the first fork.",
+     "say": "Now the frog is beside the cat. Is the frog the cat's nearest cousin? How do you know?",
+     "kid": "Swing the forks. Each time, follow the strips down from the cat to the first fork.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The tips are in a new order. What stayed the same?",
+       "good": [
+        "Which strips are joined to which. The forks did not change.",
+        "The cat's nearest cousin is still the bat."
+       ]
+      }
+     ],
+     "think": "Why do people draw the same tree in so many different ways?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Fold the doubling strip: forwards in time and backwards",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you fold a long strip of paper in half again and again. The numbers grow fast, as they do when a bacterium splits in two. They grow the same way when you count ancestors backwards.",
+   "materials": [
+    {
+     "item": "a long strip of newspaper or plain paper, about 50 centimetres by 5 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a phone calculator",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Fold the strip five times, count the sections each time and write the numbers."
+    }
+   ],
+   "record": "Write the numbers 1, 2, 4, 8, 16, 32 in a row. Under them, write one sentence for what happens to a bacterium, and one for what happens to the number of ancestors.",
+   "setup": [
+    {
+     "art": "A strip of paper laid flat, with a pencil dot at one end labelled 1 bacterium.",
+     "caption": "1. Lay out the strip. It stands for one bacterium."
+    },
+    {
+     "art": "The strip folded in half, then in half again, with the section counts 2 and 4 written on it.",
+     "caption": "2. Fold in half, count the sections, and write the number. Fold again."
+    },
+    {
+     "art": "The folded strip opened out showing 32 equal sections with numbers written in each.",
+     "caption": "3. After five folds, open the strip and count 32 sections."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Fold the strip in half and count the sections: 2. Fold it in half again: 4. Keep folding, counting after each fold, until you have made five folds. Write the numbers as you go. Open the strip and count the 32 sections.",
+     "say": "Each fold is one splitting of every bacterium into two. After each fold, how many bacteria do you have?",
+     "kid": "Fold the strip in half. Count the sections. Fold again and count again. Do this five times.",
+     "adult": false,
+     "parent": "Some bacteria can split in under an hour, so five splittings can take only a few hours. A real strip cannot be folded many more than seven times, but the numbers go on doubling."
+    },
+    {
+     "id": "a3s2",
+     "mins": 5,
+     "do": "Now read the same numbers backwards. Say: one being has 2 parents, 4 grandparents, 8 great-grandparents. The number of places for ancestors doubles with every generation back. Write the numbers 1, 2, 4, 8, 16, 32 on the strip, and write 'generations back' on the other side.",
+     "say": "Going forwards, one cell becomes two. Going backwards, one being has two parents. Why do both follow the same pattern?",
+     "kid": "Look at the numbers again. Going back in time, 1 being has 2 parents. How many places for ancestors are there 5 generations back?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many places for ancestors are there five generations back?",
+       "good": [
+        "32, the same as the sections on the folded strip.",
+        "2 doubled five times is 32."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Use the calculator to continue the pattern: double 32 five more times to reach 1,024. Say that this is ten generations back. Soon the doubling gives more places than there ever were beings, so some ancestors fill many places.",
+     "say": "We cannot fold paper ten times, but the calculator can. What number do we reach after ten doublings?",
+     "kid": "Use a calculator to keep doubling from 32. What do you reach after ten doublings?",
+     "adult": false,
+     "think": "If the number of places keeps growing so fast, what must be true of the ancestors who fill them?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Look-alikes or relatives? Two clues for each pair",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you take pairs of animals who look alike in one way. You look for a second clue in their bodies. The clue tells you whether they are close relatives or only look-alikes.",
+   "materials": [
+    {
+     "item": "6 small pieces of paper",
+     "qty": 6
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "an animal picture book or photos on a phone",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write six pairs on paper slips, find two clues for each pair and sort the pairs into two piles."
+    }
+   ],
+   "record": "Draw two columns, 'Probably close cousins' and 'Look-alikes only'. Write the six pairs in the columns, with the second clue for each.",
+   "setup": [
+    {
+     "art": "Six small paper slips in pairs, each pair showing two animal names.",
+     "caption": "1. Write a pair of animals on each slip."
+    },
+    {
+     "art": "Two piles on a table, one labelled 'close cousins' and one 'look-alikes only'.",
+     "caption": "2. Make two piles. For each pair, look for a second clue, then choose a pile."
+    },
+    {
+     "art": "A page of notes beside each pile with a second clue written for each pair.",
+     "caption": "3. Write the clue that made you choose."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 4,
+     "do": "Write these six pairs on slips, one pair on each: bat and crow, dolphin and shark, cat and tiger, butterfly and crow, dolphin and cow, mushroom and a tree. Read each pair and say how they look alike.",
+     "say": "Two animals can look alike for different reasons. We will look for a second clue in each pair. What clue could you check inside a body?",
+     "kid": "Write the six pairs on slips. For each pair, say how they look alike.",
+     "adult": false,
+     "parent": "Second clues: hair and milk (a mammal's feature), a backbone, and how the animal gets food. Pairs: bat and crow look alike by wings, but the bat has hair and milk like a cat. Dolphin and shark look alike by shape, but the dolphin has hair and milk like a cow. Cat and tiger share nearly everything. Butterfly and crow have wings, but the butterfly has no backbone. Dolphin and cow share milk. A mushroom and a tree stay in one place, but DNA puts the mushroom nearer to animals."
+    },
+    {
+     "id": "a4s2",
+     "mins": 7,
+     "do": "For each pair, find a second clue from a picture book or from what you know. Ask: does the second clue agree with the look-alike? Put the pair in a pile.",
+     "say": "Does the second clue agree with how they look? If it does, they might be close cousins. If it does not, they look alike for another reason.",
+     "kid": "Find a second clue for each pair. Sort the pairs into the two piles.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which pair looked alike but had a second clue that said they are not close?",
+       "good": [
+        "Bat and crow, or dolphin and shark, or butterfly and crow.",
+        "Any pair where the clue inside the body did not match the look."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4s3",
+     "mins": 4,
+     "do": "Add up the piles. Ask your child to say which pairs are the best examples of look-alikes, and what made them look alike: flying, swimming, or staying in one place.",
+     "say": "What did flying or swimming do to the shape of the animals?",
+     "kid": "Look at your piles. What made the look-alikes look alike?",
+     "adult": false,
+     "think": "If you can be fooled by a likeness, how many clues do you want before you decide who is related?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "My window tree: seven days of spotting living beings, and one family tree",
+   "days": 7,
+   "mins": 90,
+   "context": "In this project you spot six living beings over a week. You note a few features of each. On the last two days you build a family tree of them and swing two forks.",
+   "materials": [
+    {
+     "item": "a notebook or 6 sheets of paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils (optional)",
+     "qty": 1
+    },
+    {
+     "item": "an animal and plant picture book, or photos on a phone",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose a spotting place and write down the first two living beings you see, with their features."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Spot one or two more and write their features."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Spot one or two more and write their features."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Add the last beings. You need six, and you can be one of them."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Fill gaps in the notes from a book, and mark any being you only found in a picture."
+    },
+    {
+     "day": 6,
+     "mins": 20,
+     "what": "Make a feature table and draw groups inside groups."
+    },
+    {
+     "day": 7,
+     "mins": 15,
+     "what": "Draw the tree, swing two forks and write three sentences."
+    }
+   ],
+   "record": "Keep the notes, the feature table and two tree drawings. Write three sentences at the end: what I thought, what I found, why. If you missed a day, do not do two days' work in one. Carry on with the next day and add the missing being from a picture on day 5.",
+   "setup": [
+    {
+     "art": "A child at a window with a notebook, looking at a crow on a wire and a plant in a pot.",
+     "caption": "1. Pick one spot to watch from: a window, a balcony, a doorway or a short walk."
+    },
+    {
+     "art": "A notebook page with six names and four small boxes for features beside each name.",
+     "caption": "2. Write each being in the notebook with a few features: legs, wings, hair, feathers, stays still or moves."
+    },
+    {
+     "art": "A sideways tree with six tips drawn from the notebook list.",
+     "caption": "3. Make the table, the rings and then the tree."
+    },
+    {
+     "art": "The same tree again with two forks swung round.",
+     "caption": "4. Swing two forks and check that every cousin is the same."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose a spotting place that works in any weather: a window, a balcony, a doorway, or the lane outside. Watch for ten minutes. Write down the first two living beings you see. Plants count, and so do ants, flies, pigeons and the grown-up beside you. Write what you notice: legs, wings, hair, feathers, and whether the being stays in one place.",
+     "say": "Look out for living beings for ten minutes. Who can you see? What does each one have? Does she stay still, or does she move?",
+     "kid": "Pick your spotting place. Watch for ten minutes. Write two living beings and what each one has.",
+     "adult": false,
+     "parent": "You need six beings by the end. Include at least one plant, one small animal without a backbone, one bird, and one animal with hair, which can be you. Yeast in idli or dosa batter counts as a living fungus, if you have batter in the house."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Watch for ten minutes at the same time of day. Write one or two more beings and their features. If you see the same being again, look for a new being instead.",
+     "say": "Who is new today? What has she got that yesterday's beings did not have?",
+     "kid": "Watch for ten minutes. Write one or two new beings and what they have.",
+     "adult": false,
+     "parent": "If it rains or you cannot see anyone, use a picture from a book or phone and write 'from a picture'."
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Watch again. Add one or two more beings. Check that you have at least one with no backbone, and one with a backbone.",
+     "say": "Which beings have a backbone? How could you tell without seeing inside?",
+     "kid": "Watch for ten minutes. Add one or two new beings. Which ones have a backbone?",
+     "adult": false
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Add your last beings so that you have six. Include yourself if you have fewer. Write the six names in a column.",
+     "say": "Do you have a plant, a bird, a small animal and an animal with hair? What is missing?",
+     "kid": "Check that you have six beings. Write all six names in a column.",
+     "adult": false
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Fill any gap in the notes. Use a picture book or phone to check each feature. Mark any being you found only in a picture with a small star.",
+     "say": "Which features are you not sure about? Where could you check?",
+     "kid": "Check each feature in a book. Put a star by any being you only found in a picture.",
+     "adult": false
+    },
+    {
+     "id": "p1s6",
+     "mins": 20,
+     "do": "Draw a table with the six beings down the side and the features across the top. Choose features that split the beings, such as backbone, four limbs, hair and milk, feathers, and whether the being takes in food made by others. Draw rings inside rings from the table.",
+     "say": "Which feature separates the plant from the others? Which separates the small animal from the animals with backbones?",
+     "kid": "Draw the table. Draw groups inside groups. Which being leaves the rings first?",
+     "adult": false,
+     "parent": "Expect the plant to leave first. In real trees, the fungus and the animals sit together and the plant sits apart. If you have yeast, it tests the 'takes in food made by others' column. The table cannot split every pair."
+    },
+    {
+     "id": "p1s7",
+     "mins": 15,
+     "do": "Turn the rings into a tree with the six tips level. Draw the tree again with two forks swung round. Check that every pair of cousins is the same. Write the three sentences.",
+     "say": "In your second drawing, where is your own tip? Did any cousin change?",
+     "kid": "Draw the tree. Swing two forks and draw it again. Write what I thought, what I found, why.",
+     "adult": false,
+     "think": "Which being in your tree would you like to know more about, and what would you look up?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A tree with no top: draw life so that nobody can read it as a ladder",
+   "mins": 30,
+   "context": "This is a design problem. A family tree drawn with one tip at the top looks like a ladder. You design a drawing of seven animals with no tip higher than another. A reader must still find the nearest cousin of any tip.",
+   "problem": "Draw the family tree of seven animals so that no tip looks higher or more important than another. A friend who has never seen the tree must still find the nearest cousin of any tip. There is more than one good answer.",
+   "constraints": [
+    "Use the same seven animals as in the Cousin Tree Test: rohu, frog, house gecko, crow, cat, bat and a child.",
+    "Show every fork with a dot, and keep the forks the same as in your first tree.",
+    "No arrow may point to one tip, and no tip may be larger than the rest.",
+    "Test it: ask one other person to find the nearest cousin of two animals, and write whether they found them."
+   ],
+   "materials": [
+    "2 or 3 sheets of plain paper, or the back of old wrapping paper",
+    "a pencil and coloured pencils",
+    "a ruler",
+    "a piece of string or wool, about a metre"
+   ],
+   "setup": [
+    {
+     "art": "A first tree with the tips in a row down the right edge, with a ladder of arrows drawn beside it, crossed out.",
+     "caption": "1. Look at a tree that can be read as a ladder. Find what makes it look like one."
+    },
+    {
+     "art": "A round tree with the root in the centre and seven tips on the outer circle.",
+     "caption": "2. Try a different shape. Put the root in the middle and the tips in a circle."
+    },
+    {
+     "art": "A friend pointing at two tips and sliding a finger down to the fork where they meet.",
+     "caption": "3. Test your drawing: can a friend find the nearest cousin of two animals?"
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Draw the tree sideways as in the Cousin Tree Test. Ask what in the picture makes one tip look more important, such as being at the top or at the far end. Write down what you find.",
+     "say": "A tree can be drawn so that one tip looks like the goal. What makes a tip look like the top?",
+     "kid": "Draw the tree sideways. What makes one tip look more important? Write your ideas.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is it about the page that makes one tip look like the top?",
+       "good": [
+        "Being drawn higher, bigger or at the end.",
+        "Having an arrow, a crown or a label that says 'best'."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual fixes. Draw the tips level in a row. Draw the tree round, with the root in the middle and the tips on the edge of a circle. Hang a loose mobile from the string. Ask which fix leaves no tip higher than another.",
+     "say": "In a circle, every tip is the same distance from the root. Why does that help?",
+     "kid": "Try a level row, a circle and a mobile. Which one leaves no tip higher than another?",
+     "adult": false,
+     "parent": "A circle is the best-known fix. A mobile can be made from a coat hanger and thread."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 9,
+     "do": "Try a surprising fix. Draw the tree as a banyan, with the root in the trunk and the tips as hanging roots that all reach the ground. Or draw a rangoli with the root at the centre. Or lay the tree on the floor and let seven children stand as the tips. Pick one.",
+     "say": "A banyan has many trunks, and no one trunk is the top. Could that be a picture of life?",
+     "kid": "Try a banyan, a rangoli or a floor tree. Pick one and draw it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does a banyan show that a ladder cannot?",
+       "good": [
+        "Many branches reaching the ground, with no one at the top.",
+        "The branches grow back to the same ground."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Test the drawing with a friend. Ask the friend to find the nearest cousin of the cat and of the frog. Write down what the friend did, and change the drawing if the friend was confused.",
+     "say": "Could your friend find the nearest cousin? Where did the friend slow down?",
+     "kid": "Ask a friend to find two nearest cousins in your drawing. Did they find them?",
+     "adult": false,
+     "think": "Does a tree with no top still say anything about who is more important?"
+    }
+   ],
+   "general": [
+    "Draw the tree sideways and line all seven tips up at the right edge, all the same size.",
+    "Draw a round tree with the root in the centre and all the tips on the outer circle.",
+    "Make a hanging mobile with the tips at the same height."
+   ],
+   "creative": [
+    "Draw the tree as a banyan, where every hanging root reaches the same ground.",
+    "Make a rangoli or kolam tree, with a dot for each fork and lines joining dots, and the tips all on the outer ring.",
+    "Seven children stand in a ring on the floor, each holding a string to the middle, where the root is.",
+    "Draw the tree as the delta of a river, with all the mouths reaching the same sea."
+   ],
+   "your_turn": "Invent your own way to draw a tree of life with no top. What did you change in the picture to get rid of the ladder? Do you think any drawing can be completely free of a top?"
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-paper",
+   "item": "Chart paper, plain paper and coloured pencils",
+   "kind": "stationery",
+   "why": "For the board, the tree drawings and the notes. A sheet of chart paper costs about Rs 10 to 20, and a pack of coloured pencils about Rs 50 to 100.",
+   "url": "https://www.amazon.in/s?k=chart+paper+coloured+pencils",
+   "used_in": [
+    "e1",
+    "g1",
+    "a1",
+    "a4",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Instead, use the back of old wrapping paper, a school notebook and any pencil."
+  },
+  {
+   "id": "b-fasteners",
+   "item": "Brass paper fasteners (split pins), one small box",
+   "kind": "tool",
+   "why": "For the tree you can spin. A box of 50 costs about Rs 20 to 40 at a stationery shop.",
+   "url": "https://www.amazon.in/s?k=paper+fasteners+brass",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Instead, tie the card strips together with a loose knot of wool or thread."
+  },
+  {
+   "id": "b-card",
+   "item": "Thick card, such as an old cereal box or a file cover",
+   "kind": "material",
+   "why": "For the tree you can spin. A grown-up cuts the strips.",
+   "url": "any stationery shop",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Instead, fold thick paper twice to make a stiff strip."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the 24 game cards and the three worksheets",
+   "kind": "printing",
+   "why": "A print shop charges about Rs 2 to 10 for each page. The game needs 2 pages for the cards.",
+   "url": "any print or photocopy shop",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, copy the cards onto 24 pieces of paper by hand, and write the worksheet answers in a notebook."
+  },
+  {
+   "id": "b-book",
+   "item": "A picture book of Indian animals and plants",
+   "kind": "book",
+   "why": "To check a feature when you are unsure. A library or a school may lend one, and a new one costs about Rs 150 to 400.",
+   "url": "https://www.amazon.in/s?k=children+book+animals+of+india",
+   "used_in": [
+    "e1",
+    "a4",
+    "p1"
+   ],
+   "plan": "Instead, use the pictures on a phone, with a grown-up beside the child."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a1",
+   "a3",
+   "a4",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Mala and Rani are hens who hatched from eggs of two different hens. Both of those hens hatched from eggs of one old hen. What do Mala and Rani share?",
+   "opts": [
+    "Nothing, since their mothers differ",
+    "A common ancestor, the old hen",
+    "The same mother"
+   ],
+   "a": 1,
+   "why": "The old hen is a common ancestor of both, so Mala and Rani are relatives. If you chose the other options, you stopped at the mothers. Go back one more step in each line and see where the lines meet.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Pair X shares a common ancestor from 5 generations back. Pair Y shares one from 50 generations back. Which pair are closer cousins?",
+   "opts": [
+    "Pair X",
+    "Pair Y, since an older ancestor means more related",
+    "Both pairs are equally related"
+   ],
+   "a": 0,
+   "why": "The further back you must go to meet, the more distant the cousins. Pair X meets after 5 steps, so they are closer. Choosing Pair Y reads an older ancestor as a stronger link. It is the opposite: more steps back means a more distant relative.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A mushroom and a crow read their DNA by almost the same code, and many other codes would work. What is the best explanation?",
+   "opts": [
+    "The code is the only one that can work",
+    "Mushrooms copied the code from crows",
+    "They inherited the code from shared ancestors"
+   ],
+   "a": 2,
+   "why": "If many codes would work, sharing the same one by chance is very unlikely. The plain explanation is that both inherited it from ancestors they share. The code is not the only possible one, and the mushroom did not copy it from the crow.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A student says: 'Yeast and I are relatives, so I must have come from yeast.' What is the best reply?",
+   "opts": [
+    "Yes, relatives always come from the smaller one",
+    "We share an ancestor, and neither of us came from the other",
+    "No, yeast and people are not related at all"
+   ],
+   "a": 1,
+   "why": "Relatives share a common ancestor. Living yeast and living people are cousins at two tips, and neither is the ancestor of the other. The idea that relatives descend from the smaller or simpler one mixes up a cousin with an ancestor.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "On a tree, the hen tip and the peacock tip meet at one fork. That group meets the goose tip at a fork lower down. Who is the hen's nearest cousin?",
+   "opts": [
+    "The goose, since she sits last in the row",
+    "All three are equally near",
+    "The peacock"
+   ],
+   "a": 2,
+   "why": "The nearest cousin is the tip whose line meets the hen's line at the first fork going down. That is the peacock. The goose joins at a lower fork, so she is a more distant cousin. Position in the row tells you nothing.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A tree is redrawn as a circle with the root in the middle. What happens to who is related to whom?",
+   "opts": [
+    "Nothing changes, since the forks are the same",
+    "Tips nearer the middle are older",
+    "The tips now show a new order of importance"
+   ],
+   "a": 0,
+   "why": "A tree can be drawn upright, sideways or round. The forks decide the cousins, and the forks are the same in every drawing. All tips alive today have had the same time to change, so the middle is not older and no tip is more important.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "An animal has a backbone and four limbs. Her young hatch from jelly-like eggs in a pond. Which feature groups does she belong inside?",
+   "opts": [
+    "Backbone, four limbs and hair and milk",
+    "Backbone and four limbs, but not water-bag egg",
+    "Backbone only"
+   ],
+   "a": 1,
+   "why": "Jelly eggs with no shell are not a water-bag egg, so she stays outside that ring. She is inside the first two rings. If you chose hair and milk, you added a feature she does not have. If you chose backbone only, you forgot that she has four limbs.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Every animal with hair and milk has four limbs. Some animals with four limbs have neither hair nor milk. How should the two rings be drawn?",
+   "opts": [
+    "Hair and milk inside the four limbs ring",
+    "Four limbs inside the hair and milk ring",
+    "Two rings that do not touch"
+   ],
+   "a": 0,
+   "why": "A ring for one feature goes inside the ring for another when every animal with the first has the second. Hair-and-milk animals all have four limbs, but not the other way round, so the smaller ring goes inside the bigger one.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A gliding lizard and a flying squirrel both glide on stretched skin. Does gliding show that they are close cousins?",
+   "opts": [
+    "Yes, because gliding is rare",
+    "Yes, because both live in forests",
+    "No, so look for other clues such as scales or fur"
+   ],
+   "a": 2,
+   "why": "Gliding is a way of living that arose separately in each. A second clue settles it: the squirrel has fur and feeds her young on milk, and the lizard has scales. Rare and shared habitat are not enough to show shared ancestors.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Animals A, B and C all swim with fins. A and B have hair and feed their young on milk. C has neither. Which two are likely the closest cousins?",
+   "opts": [
+    "B and C",
+    "A and B",
+    "A and C"
+   ],
+   "a": 1,
+   "why": "A and B share two more features, hair and milk, that C lacks. Fins are a likeness from living in water, so they do not point to the closest pair. A and C or B and C would need further clues.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says, 'A fern alive today is an early try at making a mango tree.' What is wrong with this?",
+   "opts": [
+    "Ferns alive today have had as long to change as mangoes",
+    "Ferns are too small to be early tries",
+    "Mango trees grew first, then ferns"
+   ],
+   "a": 0,
+   "why": "Both lines run back unbroken to the same first cells, so both have been changing for the same time. A fern is a cousin at a tip, not an ancestor or a rough draft of the mango. The other options assume one of them is ahead.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Does a wolf in a forest today count as the ancestor of the dog on your street?",
+   "opts": [
+    "Yes, because dogs came from wolves",
+    "Yes, but only for some breeds",
+    "No, both come from wolves of long ago"
+   ],
+   "a": 2,
+   "why": "A living wolf is a cousin of the dog. Both come from an older population of wolves who no longer live. Cousins live at the same time and neither is the other's ancestor.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Scientists who agree that all life is related still disagree about one thing. Which is it?",
+   "opts": [
+    "Whether living beings have ancestors",
+    "Whether the early tree is better drawn as a web",
+    "Whether bats have hair"
+   ],
+   "a": 1,
+   "why": "Genes pass sideways between bacteria, so some scientists say the early history looks like a web. Others say a tree with a web laid over it is a true picture. Nobody disputes that living beings have ancestors.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A scientist says 'fish' is not a proper group when only branches count. What is her reason?",
+   "opts": [
+    "A proper group holds an ancestor and all her descendants",
+    "Fish have no ancestors",
+    "Fish cannot be sorted by looks"
+   ],
+   "a": 0,
+   "why": "Only a group with one ancestor and every descendant counts as a clade. The ancestor of all fish also has descendants such as frogs and people, so a group of 'fish' that leaves them out is not a clade. Fish do have ancestors, and everyday words are still useful.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A new virus spreads. Why do scientists draw its family tree from samples of many patients?",
+   "opts": [
+    "To decide which form is higher",
+    "To prove viruses are alive",
+    "To see where it came from and how it is changing"
+   ],
+   "a": 2,
+   "why": "A tree of the virus samples shows which forms are close relatives and where new forms arose. That helps decide what to do next. It does not rank forms, and it does not settle whether viruses are alive, which scientists still argue about.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Cousins, forks and groups (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can read a family tree, sort animals into groups inside groups, and say why a look-alike is not always a cousin.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "In a tree drawing, which part stands for a common ancestor?",
+     "opts": [
+      "A tip",
+      "A fork",
+      "The paper's top edge"
+     ],
+     "a": 1,
+     "why": "A fork is where one line becomes two, so it stands for the ancestor of everyone on the branches above it. A tip is a group alive today. The page edge stands for nothing.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A shared ancestor of two cousins is called a ____ ancestor.",
+     "a": [
+      "common"
+     ],
+     "why": "An ancestor that two or more beings share is called a common ancestor.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Two beings with a common ancestor must look alike.",
+     "a": false,
+     "why": "False. Relatives can look very different, as a whale and a bat do. Looking alike can also happen without being relatives, so likeness alone does not decide.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each group to the feature that sorts animals into it.",
+     "pairs": [
+      [
+       "vertebrates",
+       "a backbone"
+      ],
+      [
+       "mammals",
+       "hair and milk"
+      ],
+      [
+       "birds",
+       "feathers"
+      ],
+      [
+       "frogs",
+       "jelly eggs in water"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each feature makes a group inside a bigger group. The feature belongs to the group because the group's ancestor had it and passed it on.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each animal by whether she has hair and feeds her young on milk.",
+     "cats": [
+      "Hair and milk",
+      "No hair and milk"
+     ],
+     "items": [
+      [
+       "cat",
+       "Hair and milk"
+      ],
+      [
+       "crow",
+       "No hair and milk"
+      ],
+      [
+       "bat",
+       "Hair and milk"
+      ],
+      [
+       "rohu",
+       "No hair and milk"
+      ],
+      [
+       "dolphin",
+       "Hair and milk"
+      ],
+      [
+       "frog",
+       "No hair and milk"
+      ]
+     ],
+     "a": "as given",
+     "why": "The cat, the bat and the dolphin are mammals. The crow, the rohu and the frog are not. Living in water or flying does not decide it.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these groups in order from the biggest to the smallest.",
+     "a": [
+      "Animals",
+      "Animals with backbones",
+      "Mammals",
+      "Cats"
+     ],
+     "why": "Each group sits inside the one before it. Every cat is a mammal, every mammal has a backbone, and every animal with a backbone is an animal.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Name two body parts you share with a cat. Say why sharing them points to a common ancestor.",
+     "lines": 3,
+     "a": "Two body parts such as a backbone, hair, four limbs or the bones of the arm. A good answer says the shared parts are best explained if the cat and the child inherited them from one ancestor.",
+     "why": "A strong answer names two shared parts and gives a reason from inheritance, not just 'we both have them'.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a tree of a cat, a bat and a crow. Let the cat and bat meet nearer the tips. Label a tip, a branch and a fork.",
+     "a": "Three tips at the same level. The cat and bat lines join at a fork near the tips. That fork's line joins the crow's line at a fork lower down. The labels show a tip, a branch and a fork.",
+     "why": "The tree must show the cat and bat at the first fork. The order of the tips does not matter.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is an ancestor of a puppy?",
+     "opts": [
+      "Her mother",
+      "A kitten next door",
+      "A puppy from the same litter"
+     ],
+     "a": 0,
+     "why": "An ancestor is a parent or anyone further back in the line. A litter-mate is a sibling and a kitten is a different species. If you chose the litter-mate, you picked a relative who is not in her line of ancestors.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A fossil can be a tip on a tree, and her branch can end lower than the others.",
+     "a": true,
+     "why": "True. A fossil group that died out has a tip too. Her branch ends lower down because her line stopped, while the living tips go on to today.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "How many places for ancestors are there 4 generations back, if each being has 2 parents?",
+     "a": "16",
+     "why": "2 parents, 4 grandparents, 8, then 16. Each step doubles: 2 × 2 × 2 × 2 = 16.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "A drawing of life has humans at the top.",
+     "views": [
+      {
+       "who": "A person who likes the ladder picture (an imagined view)",
+       "says": "Humans are the cleverest, so they belong at the top of the drawing."
+      },
+      {
+       "who": "A person who likes the bush picture (an imagined view)",
+       "says": "Every tip is alive today and has had the same time. No tip is the top."
+      }
+     ],
+     "ask": "Which picture would you put on a school wall, and why?",
+     "a": "Answers vary. A strong answer says what 'top' would mean, and notes that all living tips have changed for the same length of time.",
+     "why": "The tree has no top. The ladder picture measures one skill and ignores every other way of living well. Either answer is acceptable if the reason is clear.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which new finding could move a branch on a tree drawing?",
+     "opts": [
+      "Drawing the tree bigger",
+      "Colouring the branch red",
+      "DNA showing a different nearest cousin"
+     ],
+     "a": 2,
+     "why": "A tree is a claim made from evidence, so new evidence can move a branch. Size and colour change the look of the page, not the claim.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Think of one animal you saw this week. Name one feature a close cousin of hers should share, and one a distant cousin may lack.",
+     "lines": 3,
+     "a": "Any reasonable pair. For example, a pigeon's close cousin, the dove, also has feathers and a beak, while a distant cousin such as a lizard has scales instead.",
+     "why": "A good answer separates a feature that nearer cousins share from one that distant cousins may lack.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: a bat's wing, a child's arm, a whale's flipper, a butterfly's wing?",
+     "a": "The butterfly's wing, because it is not built from arm bones",
+     "why": "The first three hold the same bones, one then two then wrist and finger bones. A butterfly's wing is a thin sheet of her outer skin with no limb bones inside.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Evidence and look-alikes (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks what would count as evidence, how to read forks, and how scientists argue about names and groups.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "The cat and bat tips meet at fork F1. F1 meets the gecko tip at F2. F2 meets the frog tip at F3. Which pair is the most distant cousins?",
+     "opts": [
+      "Cat and frog",
+      "Cat and bat",
+      "Cat and gecko"
+     ],
+     "a": 0,
+     "why": "The pair that must go down to the lowest fork are the most distant. The cat and the frog meet only at F3. The cat and bat meet at F1, and the cat and gecko at F2.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If two animals share a feature, they must share a recent common ancestor.",
+     "a": false,
+     "why": "False. Wings arose separately in bats and in birds. A feature that arose twice says little about who is close.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "What new finding would count as evidence against the idea that a bat is closer to a cat than to a crow? Name one kind of finding.",
+     "lines": 3,
+     "a": "Any reasonable finding. For example, DNA from many genes that puts the bat next to the crow. A good answer says what would be seen and why it would matter.",
+     "why": "A strong answer names a kind of evidence that could be found, and says how it would point away from the cat.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each pair of look-alikes to the way of living that made them look alike.",
+     "pairs": [
+      [
+       "dolphin and shark",
+       "swimming fast"
+      ],
+      [
+       "bat and crow",
+       "flying"
+      ],
+      [
+       "mole and mole cricket",
+       "digging in soil"
+      ],
+      [
+       "mushroom and a tree",
+       "staying in one place"
+      ]
+     ],
+     "a": "as given",
+     "why": "In each pair the likeness comes from the way of living, and the beings are not close cousins. DNA and body clues show that.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the nearest cousin of a child to the farthest.",
+     "a": [
+      "Cat",
+      "Crow",
+      "Rohu",
+      "Mushroom",
+      "Jasmine"
+     ],
+     "why": "Cats are mammals like you. Crows are also animals with backbones. Rohu are animals with backbones too, but their line split off earlier. Mushrooms are fungi and are nearer to animals than the jasmine is. Plants split off earlier.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each claim by how scientists regard it.",
+     "cats": [
+      "Agreed",
+      "Still argued"
+     ],
+     "items": [
+      [
+       "Every cell studied so far keeps its instructions in DNA",
+       "Agreed"
+      ],
+      [
+       "Viruses belong on the tree of life",
+       "Still argued"
+      ],
+      [
+       "Cats and tigers share an ancestor",
+       "Agreed"
+      ],
+      [
+       "'Fish' is a proper group",
+       "Still argued"
+      ],
+      [
+       "The root of the tree has one fixed place",
+       "Still argued"
+      ]
+     ],
+     "a": "as given",
+     "why": "Shared DNA and a shared cat ancestor are well supported. Whether viruses belong, whether 'fish' is a group, and where the root lies are open.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Two bacteria of different species have an almost identical gene that their close cousins lack. Would you draw a tree or a web, and why?",
+     "lines": 3,
+     "a": "A web, or a tree with a sideways link. A gene found in two distant species but missing from their close cousins fits a gene passed sideways. A good answer names horizontal gene transfer and says a single tree cannot show it.",
+     "why": "The pattern fits genes passing sideways. A strong answer gives that reason and says the tree is still fine for most other genes.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a tree of yeast, a jasmine and a child. Show the child and the yeast meeting at a fork after the jasmine's line split off.",
+     "a": "Three tips level. The yeast and the child lines join at one fork. Their joined line meets the jasmine's line at a fork lower down. The tips can be in any order.",
+     "why": "Fungi are nearer cousins of animals than of plants, so the first fork joins yeast and child.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Should the everyday word 'fish' be kept?",
+     "views": [
+      {
+       "who": "Willi Hennig and the cladists",
+       "says": "Only groups made of one ancestor and all her descendants are real. 'Fish' leaves out some descendants, so drop it."
+      },
+      {
+       "who": "A fish seller and a cook (an imagined view)",
+       "says": "'Fish' tells me how an animal lives, in water with gills. That is useful, so keep the word."
+      }
+     ],
+     "ask": "Which would you follow in a school book, and what would you lose?",
+     "a": "Answers vary. A strong answer says that a branch-only name follows the history, and that an everyday name serves a different purpose.",
+     "why": "Both views have a real use: names for history, and names for daily life. Neither is simply wrong.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A bacterium splits in two every hour. Starting from one, how many are there after 5 hours?",
+     "opts": [
+      "10",
+      "25",
+      "32"
+     ],
+     "a": 2,
+     "why": "Each hour doubles the number: 1, 2, 4, 8, 16, 32. Adding 2 each hour gives 10, and multiplying 5 by 5 gives 25. Neither fits what splitting does.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A tree has 12 tips, and every fork splits into exactly two branches. How many forks does it have?",
+     "a": "11",
+     "why": "The pattern is one fewer fork than tips. 2 tips have 1 fork, 3 tips have 2 forks. So 12 tips have 11 forks.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If a lion and a tiger can have young together, then they must be the same species.",
+     "a": false,
+     "why": "False. Some animals of different species can have young in zoos. Scientists use more than one working definition, and none fits every case.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why are the tips of the tree a little fuzzy?",
+     "opts": [
+      "Scientists have not looked at them",
+      "Where one species ends is partly a line people draw",
+      "Species keep changing into each other daily"
+     ],
+     "a": 1,
+     "why": "Many definitions of a species exist and none fits every case. The tip is blurred because the question of where one kind ends is partly a choice. It is not because nobody has looked, and species do not change into each other in a day.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A friend says humans are at the top because we are the cleverest. Give two reasons from the tree that 'top' is the wrong word, and one thing to say in her favour.",
+     "lines": 3,
+     "a": "Two reasons, such as: all tips alive today have had the same time to change, and a bacterium's line is as old as ours. In her favour: humans do some things, such as writing, that no other being does.",
+     "why": "A strong answer gives reasons from the tree, and is fair to the friend by naming something true in what she says.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: a tree, a bush, a web, a ladder?",
+     "a": "A ladder, because it is the only one with a top and a ranking",
+     "why": "A tree, a bush and a web are all pictures of branching and joining. A ladder is a line from low to high, which is the picture scientists have moved away from.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Webs, evidence and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet gives you tricky evidence questions about trees and webs, and questions that scientists have not yet answered.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which finding would count against a tree that puts mushrooms nearer to animals than to plants?",
+     "opts": [
+      "Hundreds of genes giving a tree with mushrooms beside plants",
+      "Mushrooms stay in one place",
+      "Mushroom cell walls hold chitin like an ant's shell"
+     ],
+     "a": 0,
+     "why": "A tree is tested by evidence. Many genes putting the mushroom beside the plant would count against it. Staying in one place is a look, and it is also what plants do, so it cannot decide. Chitin supports the animal link, so it counts for the tree.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A tree built from one gene is as trustworthy as a tree built from hundreds of genes.",
+     "a": false,
+     "why": "False. One gene can mislead, for example if it was passed sideways. When trees from many genes agree, scientists trust the branch more.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A bacterium gets a gene from a different species. Which picture of life does this challenge?",
+     "opts": [
+      "All living beings have ancestors",
+      "Genes pass only from parent to young",
+      "Fossils are found in rock"
+     ],
+     "a": 1,
+     "why": "A plain tree assumes genes pass only down a line. A gene handed sideways breaks that rule for that gene. It does not threaten the finding that all living beings have ancestors.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Some scientists think life tends to arrive at similar answers, such as eyes. Others think chance decided which lines survived. If we found animals on another world, what would you look for to help decide?",
+     "lines": 3,
+     "a": "A good answer says what to look for. Eyes, limbs or brains like ours would favour the first view. Very different answers would favour the second. It notes that one world is only one test.",
+     "why": "A strong answer connects what we would see on another world to one of the two views and admits that no single case settles it.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each event as a tree event or a web event.",
+     "cats": [
+      "Tree event",
+      "Web event"
+     ],
+     "items": [
+      [
+       "A cat-like ancestor's descendants split into tigers and small cats",
+       "Tree event"
+      ],
+      [
+       "A bacterium hands a loop of DNA to another species",
+       "Web event"
+      ],
+      [
+       "A free-living bacterium is taken in and stays as a part of a larger cell",
+       "Web event"
+      ],
+      [
+       "An ancestor of the mammals splits into two lines",
+       "Tree event"
+      ],
+      [
+       "Viral DNA enters an ancestor's DNA and stays",
+       "Web event"
+      ]
+     ],
+     "a": "as given",
+     "why": "Splitting into two lines is a fork on a tree. Passing genes or whole cells across is a link between branches, which is why some scientists draw a web.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "F1 splits the frog from five others. F2 splits the rohu from six others. F3 splits the mammals from the gecko and crow. Order the forks, oldest first.",
+     "a": [
+      "F2",
+      "F1",
+      "F3"
+     ],
+     "why": "The rohu splits off first, then the frog, then the last fork. Each fork is younger than the forks below it.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "What would count as evidence that life began more than once on Earth?",
+     "lines": 3,
+     "a": "A good answer names a living being or fossil whose cells use a different code, so that she shares no ancestor with other life. It notes that none has been found.",
+     "why": "A strong answer names a kind of finding that could be seen, and says that the evidence so far does not settle it.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a tree with one sideways link: one bacterium handing a gene to a branch of a different line.",
+     "a": "A tree with several tips and forks, and a thin extra line joining two branches that are not each other's descendants, labelled 'gene passed sideways'.",
+     "why": "The extra line must join two separate branches. Without it, the drawing is only a tree.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Do viruses belong on the tree of life?",
+     "views": [
+      {
+       "who": "Patrick Forterre",
+       "says": "Viruses are living beings in their own right and have shaped every branch, so the tree is missing most of the players."
+      },
+      {
+       "who": "David Moreira and Purificación López-García",
+       "says": "Viruses have no cells and borrow genes from hosts again and again, so they cannot be placed on a tree of cells."
+      }
+     ],
+     "ask": "Which view is better supported by what you know, and what would you want to test?",
+     "a": "No single answer. A strong answer says the answer depends on whether viruses count as alive, which science has not settled, and names a test.",
+     "why": "Science has no agreed definition of life, so the question is open. Both views are held by scientists who study viruses.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Octopuses and animals with backbones both have camera-like eyes, but their last common ancestor had none. What is the best conclusion?",
+     "opts": [
+      "Octopuses must be closely related to us",
+      "Eyes cannot change over time",
+      "Such eyes arose separately, so they are a poor clue to kinship"
+     ],
+     "a": 2,
+     "why": "Convergence can build the same part twice. A poor clue is one that arises more than once, so the eyes alone do not show who is related. The octopus is not a close cousin, and parts change over time.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A group of bacteria starts with 3 cells and doubles every hour. How many cells are there after 4 hours?",
+     "a": "48",
+     "why": "After 1 hour 6, then 12, 24, 48. Or 3 × 2 × 2 × 2 × 2 = 3 × 16 = 48.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A group made of one ancestor and all of her descendants is called a ____.",
+     "a": [
+      "clade"
+     ],
+     "why": "A clade holds one ancestor and every descendant, with nobody left out.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists argue about how to draw the deepest branches, so common descent is in doubt.",
+     "a": false,
+     "why": "False. The argument is about details, such as the root and the web. The finding that living beings share ancestors rests on strong evidence and is agreed.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Give one thing a family tree of life can tell us, and one thing it cannot.",
+     "lines": 3,
+     "a": "It can tell us who is related to whom, how closely, and what features a relative is likely to share. It cannot tell us how we should treat other living beings, which is a question of ethics, nor why life exists.",
+     "why": "A strong answer separates what the drawing shows from what a person must decide for herself.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Scientists find a new frog. What does the tree let them predict?",
+     "opts": [
+      "She must look just like her nearest cousin",
+      "She probably shares features with her nearest cousin frogs",
+      "She has no relatives"
+     ],
+     "a": 1,
+     "why": "Close cousins tend to share features, even ones nobody has checked yet, so the tree is a useful guess. It does not say that she looks the same, and every being has relatives.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A bacterium splits into two every 30 minutes. Starting from one, how many are there after 3 hours? How many places for ancestors are there 6 generations back, if every being has 2 parents?",
+   "answer": "64 bacteria, and 64 places for ancestors.",
+   "explain": "3 hours is 6 half-hours. Doubling 6 times gives 2 × 2 × 2 × 2 × 2 × 2 = 64. Going back 6 generations also doubles 6 times, so there are 64 places. Splitting forwards and counting ancestors backwards follow the same pattern.",
+   "math_unit": "math.number-sense.powers-and-roots.L4",
+   "context": "This problem uses doubling to compare how fast bacteria multiply with how fast ancestors multiply as you look back.",
+   "why_maths": "Doubling grows very fast. The same sum counts bacteria forwards in time and ancestors backwards, and it shows why the lines of any two beings soon overlap."
+  },
+  {
+   "problem": "A tree has 3 forks. Each fork can be swung round without changing the tree. How many different drawings show the same tree? How many for a tree with 4 forks?",
+   "answer": "8 drawings for 3 forks and 16 drawings for 4 forks.",
+   "explain": "Each fork can swing two ways, and the forks are independent. For 3 forks, 2 × 2 × 2 = 8. For 4 forks, 2 × 2 × 2 × 2 = 16.",
+   "math_unit": "math.patterns.number-patterns.L4",
+   "context": "This problem counts the different drawings that all show the same family tree.",
+   "why_maths": "It shows why one tree can be drawn in many ways and why the order of the tips is not the evidence."
+  },
+  {
+   "problem": "A feature table lists wings as a sixth column. The bat has backbone, four limbs, water-bag birth, hair and milk, and wings. The cat has the first four. The crow has backbone, four limbs, water-bag egg, feathers and wings. Count the features each pair shares. What does the result say about counting features?",
+   "answer": "The bat and the cat share 4. The bat and the crow share 4. It is a tie, so counting alone does not decide.",
+   "explain": "Bat and cat: backbone, four limbs, water-bag birth, hair and milk is 4. Bat and crow: backbone, four limbs, water-bag, and wings is 4. The tie shows that some features, such as wings, arose more than once, so scientists must also look inside the bones and at the DNA.",
+   "math_unit": "math.data.reading-data.L4",
+   "context": "This problem counts shared features for pairs of animals and finds a tie.",
+   "why_maths": "A count can mislead when some of the things counted are not equally good clues. This is a real reason scientists use more kinds of evidence."
+  },
+  {
+   "problem": "A tree puts the people-and-cats fork at about 9 crore years and the people-and-frogs fork at about 35 crore. About how many times older is the frog fork? Which cousin is closer?",
+   "answer": "About 4 times older. The cat's fork is more recent, so the cat is the closer cousin.",
+   "explain": "35 ÷ 9 is about 3.9, which is about 4. A more recent shared ancestor means a closer cousin. These dates are estimates, so the ratio is only about 4.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem compares two estimated fork ages to find which cousin is closer.",
+   "why_maths": "Dividing one time by another shows how many times older it is. This is a way to feel very long spans of time."
+  },
+  {
+   "problem": "A tree has 2 tips with 1 fork, 3 tips with 2 forks and 4 tips with 3 forks, and every fork splits into exactly two. Find the pattern. How many forks does a tree with 7 tips have?",
+   "answer": "One fewer fork than tips, so 6 forks.",
+   "explain": "1, 2, 3 forks go with 2, 3, 4 tips, so forks are tips minus 1. For 7 tips, 7 − 1 = 6. Each fork joins two lines into one, so to join 7 lines into one root you need 6 joinings.",
+   "math_unit": "math.patterns.number-patterns.L4",
+   "context": "This problem finds the pattern between the number of tips and forks in a tree.",
+   "why_maths": "Finding a pattern from a few small cases and checking it with a reason is how scientists and mathematicians work."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "Why did the mushroom get invited to the animal cousins' party?",
+   "a": "Because he is a real fun-gi!"
+  },
+  {
+   "j": "What did the ant say about her great-great-great-grandmother?",
+   "a": "'She was a real ant-cestor.'"
+  },
+  {
+   "j": "Why did the frog sit next to the child when the tree was swung round?",
+   "a": "'I just swung by!'"
+  },
+  {
+   "j": "What did one fork in the tree say to the other?",
+   "a": "'I think we should split.' 'Good idea. Then we can both branch out!'"
+  },
+  {
+   "j": "Why did the bat get picked for the hair-and-milk team?",
+   "a": "She made a very good fur-st impression."
+  },
+  {
+   "j": "What did the cat say when the bat asked if they were related?",
+   "a": "'Purr-haps. Let me check the fork.'"
+  },
+  {
+   "j": "Why was the bat so good at family trees?",
+   "a": "Because she was always hanging around with all the branches."
+  },
+  {
+   "j": "Why was the family tree of life so hard to count?",
+   "a": "Because every time you looked, someone said, 'And I am related too!'"
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What do we call an animal's parents, grandparents and everyone further back in her line?",
+   "a": "Her ancestors."
+  },
+  {
+   "q": "In a tree drawing, what is a fork?",
+   "a": "A place where one line splits into two, standing for a common ancestor."
+  },
+  {
+   "q": "What do cats, bats and people have that frogs do not?",
+   "a": "Hair, and they feed their babies milk."
+  },
+  {
+   "q": "Name one thing that is the same inside a crow, a banyan and you.",
+   "a": "Cells, and DNA with nearly the same code."
+  },
+  {
+   "q": "True or false: you can tell the nearest cousin from which tips sit side by side.",
+   "a": "False. Follow the lines down to the first fork instead."
+  },
+  {
+   "q": "What does the word species mean?",
+   "a": "One kind of living being, such as the tiger or the neem."
+  }
+ ],
+ "ask_kids": [
+  "You see a crow and an ant today. Whose family line has been going longer, the crow's or the ant's? How could you check?",
+  "If you could ask a crow one question about her family, what would it be?",
+  "Which of the things you ate today were relatives of yours: a plant, a fungus, an animal? How do you know?",
+  "Draw your hand. If it were a bat's wing, which part of the drawing would you stretch?",
+  "Some people say 'fish' should stop being a word. What would you say to a fish seller about that?",
+  "Is there any living being near you right now with whom you share no ancestor? What would you need to find out?",
+  "What would you want to know about a cousin you have never met, who lives in a place you have never been?"
+ ],
+ "spotted": [
+  {
+   "text": "Watch a crow on a wall or a wire. Look at her legs and feet. Notice the dry scales, like a gecko's skin. This likeness is a hint that birds and lizards are cousins.",
+   "art": "A crow's foot close up with scales on the leg, beside a gecko's foot on a wall."
+  },
+  {
+   "text": "Look at idli or dosa batter on the second day, when it has risen and is bubbling. Notice that tiny living cells, mostly bacteria with some yeast, made the bubbles. Yeast is a fungus, a nearer cousin of yours than the rice and dal in the batter.",
+   "art": "A bowl of risen batter with a magnified circle showing round yeast cells."
+  },
+  {
+   "text": "Feel the bones of your own forearm and hand. Notice one bone above the elbow and two below it. A cat's front leg and a bat's wing have the same pattern inside.",
+   "art": "A child feeling her forearm with the pattern of bones drawn over it."
+  },
+  {
+   "text": "On a rooftop, watch a pigeon and a crow together for two minutes. Notice their feet, beaks, feathers and how they walk. Both are birds, so they are relatives, but they differ in many ways.",
+   "art": "A pigeon and a crow standing side by side on a railing."
+  },
+  {
+   "text": "Look at a house gecko and a cat on a wall in the evening. Notice that the gecko has scales and lays eggs, and the cat has hair and feeds her kittens milk. Ask which features they share, such as a backbone and four limbs.",
+   "art": "A gecko on a wall and a cat on the ground below her, both with four limbs ringed in colour."
+  },
+  {
+   "text": "Look at a weed growing in a crack in the pavement, and at a pot plant. Notice that both stay in one place and make their food from sunlight. Both are plants, and both are cousins of yours, at a far tip of the tree.",
+   "art": "A weed in a pavement crack beside a pot plant on a windowsill."
+  }
+ ],
+ "applications": [
+  "A hospital laboratory in your own city may send samples of a germ to a central laboratory. The germs' genes are compared, and the family tree shows whether a set of cases came from one source or from several.A zoo or a wildlife park uses the tree to plan which animals can safely share an enclosure, because close cousins often share the same diseases. This is a guide, not a rule.When a plant gives a useful medicine, chemists look at the plant's close relatives on the tree for similar substances. Close cousins often share chemicals, though this is only a guide.",
+  "Plant breeders look at the wild relatives of a crop such as rice for useful features. Close cousins can share them, such as the strength to survive a disease.",
+  "Wildlife scientists use the tree to find species who sit alone on a long branch with no close relatives left. Losing such a species would lose a whole old branch, so some conservation lists give them extra care.",
+  "A forensic laboratory can read DNA from a scrap of skin or meat. It finds where the DNA fits on the tree and names the species. This helps officials who check the sale of wild animals."
+ ],
+ "links": [],
+ "videos": [
+  {
+   "title": "Great Transitions: The Origin of Tetrapods",
+   "channel": "HHMI BioInteractive",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 17,
+   "why": "To see how fossil hunters used the idea of a family tree to choose where to dig, and how a fish with limb bones was found.",
+   "check": "A film with this title is published by HHMI BioInteractive. A YouTube address was not found, so a person must find it and preview it."
+  },
+  {
+   "title": "How to read an evolutionary tree",
+   "channel": "a university or museum channel, to be found",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 5,
+   "why": "To practise reading tips, branches and forks, and to see that swinging a fork changes nothing.",
+   "check": "No address is known. A person should search for a short film on reading a tree of life, and preview it for accuracy."
+  },
+  {
+   "title": "The tree of life and where it is argued",
+   "channel": "a science museum or university channel, to be found",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 8,
+   "why": "To hear scientists talk about the web of life, the root of the tree and the place of viruses.",
+   "check": "No address is known. A person should find a talk or film on the tree of life and its open questions, and preview it."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.evolution.L4",
+  "title": "Alike and Different",
+  "note": "Topic-level song"
+ },
+ "warm": {
+  "words": [
+   "FORKS",
+   "CLADE",
+   "BONES",
+   "CELLS",
+   "WINGS"
+  ],
+  "quiz": [
+   [
+    "A fork in a tree stands for a common ancestor of the beings on the branches above it.",
+    true,
+    "Where two lines join, that point is the ancestor they share."
+   ],
+   [
+    "The tip at the top of a tree drawing is the most important living being.",
+    false,
+    "Every tip is alive today. No tip is higher than another."
+   ],
+   [
+    "A bat and a cat both have hair and feed their babies milk.",
+    true,
+    "Both are mammals, whatever their wings or looks."
+   ],
+   [
+    "A crow and a bat are close cousins because both have wings.",
+    false,
+    "Wings arose separately in each. Other features point elsewhere."
+   ],
+   [
+    "You can swing a branch round its fork without changing who is related.",
+    true,
+    "The forks decide the cousins, not the order of the tips."
+   ],
+   [
+    "Living people came from the chimpanzees alive today.",
+    false,
+    "Both come from older apes who are no longer alive."
+   ],
+   [
+    "A mushroom is a nearer cousin of a sparrow than of a mango tree.",
+    true,
+    "DNA and body clues place fungi beside animals."
+   ],
+   [
+    "Every cell studied so far keeps its instructions in DNA.",
+    true,
+    "The cells of all known living beings use DNA, written in nearly the same code."
+   ],
+   [
+    "A bacterium alive today is an ancestor of yours.",
+    false,
+    "She is a cousin at a tip. Her line has changed as long as yours."
+   ],
+   [
+    "Scientists agree on where the root of the tree of life lies.",
+    false,
+    "The root and the deepest branches are still argued."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "cat",
+     "bat",
+     "child",
+     "crow"
+    ],
+    "crow",
+    "The others have hair and feed their young on milk."
+   ],
+   [
+    [
+     "fork",
+     "tip",
+     "branch",
+     "table"
+    ],
+    "table",
+    "The other three are parts of a tree drawing."
+   ],
+   [
+    [
+     "rohu",
+     "frog",
+     "gecko",
+     "mushroom"
+    ],
+    "mushroom",
+    "The others are animals with backbones."
+   ],
+   [
+    [
+     "bone",
+     "wing",
+     "feather",
+     "flipper"
+    ],
+    "feather",
+    "The others are limbs built from bones."
+   ],
+   [
+    [
+     "bacteria",
+     "archaea",
+     "fungi",
+     "ladder"
+    ],
+    "ladder",
+    "The others are groups of living beings."
+   ]
+  ]
+ },
+ "cards_mins": 20
 }
