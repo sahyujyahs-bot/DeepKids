@@ -4,7 +4,7 @@
 `sci.basic-needs.clothes.L1` keeps its three cards (women's clothes in old India, when a rule about covering a woman's body is control and not choice, Afghan women's face-covering rules). Still to do: check the facts listed in the unit's `playtest.verify` before release (Channar struggle and the 1859 order, Iran 1936 and the later law, Afghanistan decrees and what is true now, Indus, Sanchi, Bharhut and Ajanta dates).
 
 ## Also open
-- food-for-all-ages.L1 repeats some cards of food-through-life.L1 (first milk, soft food at six months, teeth, soft food for older people): trim or keep? (added 3 Dec 2026)
+- DONE (3 Dec 2026): food-for-all-ages.L1 trimmed: the milk-bank, whale-milk, Kerala/Bengal first-food and Ayurveda parts now live only in food-through-life.L1.
 - Review video veto lists 6 and 7 (30 and 27 videos; weak picks marked).
 - The next batch is handed over to a new chat: see app/content/writer/pipeline/v2/HANDOVER_NEXT_BATCH.md.
 - Check the other new units for "warmth" where "heat" is meant (highest: fresh air in the house, using the sun's heat and light, my house, pets and birds, water at home). One small Sonnet pass.

@@ -61,19 +61,15 @@ A baby's main job is to grow. A baby weighs twice as much at about five months a
 
 A new baby has no teeth. A new baby can suck and swallow, and cannot yet chew or sit up. So a new baby's food has to be a drink. Many babies drink breastmilk at the breast. Some drink breastmilk from a cup or a bottle. Some drink milk given by another mother. Some drink infant formula, which is a milk powder made specially for babies. Each of these babies is being fed and cared for. A baby's milk holds water, sugar, fat and building material in the amounts that a baby needs. Ordinary cow's milk, tea or biscuits cannot take the place of milk for a small baby.
 - e.g. A new baby's stomach is very small, so a new baby drinks a little milk many times in a day and a night.
-- e.g. A hospital can store milk given by mothers for babies who need it. Dr Armida Fernandez started a milk bank of this kind at Sion Hospital in Mumbai in 1989.
 - e.g. Formula must be mixed with clean, boiled water in the exact amounts on the tin. A grown-up does this.
 - **The World Health Organization and the Indian Academy of Pediatrics:** They advise breastmilk alone for about the first six months where this is possible. After that, breastmilk can go on beside other foods for two years or longer.
 - **Families and doctors who use infant formula:** Not every baby can be breastfed. A mother may be ill, may have too little milk, may be away at work, or may not be there. A baby may be adopted. Formula that is mixed carefully feeds these babies well.
-- **Scientists who study the milk of other mammals:** A mammal is an animal whose mother makes milk. Each kind of milk suits its own baby. A whale's milk is thick with fat, and helps the calf build a layer of fat against the cold sea. Human milk is thin and sweet, which suits a baby whose brain is growing fast.
 ### From about six months, soft food joins the milk · *defined*
 **Definition:** At about six months, a baby begins to eat soft, mashed food as well as milk.
 
 At about six months a baby can sit with help, hold the head steady and reach for food. The first teeth often appear about now. Milk alone is no longer enough for such a fast-growing body. So the baby begins on soft food. It is smooth at first, then lumpy, and then in small soft pieces by about the first birthday. Milk goes on beside it. A grown-up always feeds the baby or sits right beside the baby. One food must wait. Honey is not given before a baby's first birthday, not even a taste. Honey can carry the sleeping form of a germ. An older child's gut stops these germs from growing. A small baby's gut cannot yet do that, and the baby can fall ill.
 - e.g. In Karnataka and Tamil Nadu, many babies begin with thin ragi porridge.
-- e.g. In Kerala, many babies begin with porridge made from the powder of dried raw bananas.
 - e.g. In Bengal, Odisha and Assam, many babies begin with soft rice mashed with dal.
-- e.g. In many homes a baby's first rice is a happy family occasion. It is called choroonu in Kerala and annaprashan in Bengal.
 ### Teeth cut and grind food so that food can be swallowed · *defined*
 **Definition:** Chewing breaks food into small, wet pieces that can slide down the throat safely.
 
@@ -104,7 +100,6 @@ As the years go by, some people lose teeth. Many make less spit, often because o
 - e.g. A tumbler of water or buttermilk kept within reach helps a person who seldom feels thirsty.
 - e.g. Dal poured over rice wets the rice and adds building food in one go.
 - e.g. A child with a sore throat or a missing front tooth also wants soft food for a few days.
-- **Ayurveda, India's old system of medicine:** Food for a person who is old or weak should be freshly cooked, soft and easy to digest, such as thin rice kanji.
 - **Doctors who care for older people:** Soft should not mean thin. A person who lives on kanji alone gets too little building food, and their muscles shrink. Dal, curd, egg or fish should be in the soft food.
 - **Older people speaking for themselves:** Taste and smell fade for many people with age, so they may want food with more flavour, not less. They want to choose their own food, as they always have.
 ### Two pipes share one throat, so food can go the wrong way · *defined*
