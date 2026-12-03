@@ -1,7 +1,7 @@
 // Video 1 scenes. SC.name(c, t, o): o.k pop-up amount, o.say bubble, o.mk monkeys (0..1), o.tr truth flap (0..1)
 function troop(c, t, k, poses, y = 892) { if (k <= 0) return;
   pop(c, y + 8, k, () => { paper(c, RR(40, y - 6, 460, 26, 6), '#b9773f', { e: 6, box: [40, y - 6, 500, y + 20] }); for (let i = 0; i < 9; i++) pen(c, `M${70 + i * 50} ${y - 4}v22`, 'rgba(70,30,10,.3)', 1.5);
-    const P = poses || ['laugh', 'clap', 'point', 'laugh'];
+    const P = window.CALM ? ['sit', 'sit', 'sit', 'sit'] : (poses || ['laugh', 'clap', 'point', 'laugh']);
     monkey(c, 120, y - 4, 1.25, { t, pose: P[0], fur: '#9a8a78', dir: 1 }); // grandmother
     monkey(c, 230, y - 4, 1.35, { t: t + .3, pose: P[1], dir: 1 }); monkey(c, 246, y - 10, .6, { t: t + .5, pose: 'sit', fur: '#b8926a' }); // mother and baby
     monkey(c, 340, y - 4, 1.05, { t: t + .6, pose: P[2], dir: -1, fur: '#b08a5e' }); monkey(c, 430, y - 4, 1.1, { t: t + .9, pose: P[3], dir: -1, roll: P[3] === 'laugh' }); }); }
@@ -27,27 +27,41 @@ SC.rain = (c, t, o = {}) => { const k = o.k == null ? 1 : o.k, tr = o.tr || 0;
     for (let i = 0; i < 5; i++) { const x = 175 + i * 46 + Math.sin(t * 3 + i) * 4, y = 478 - Math.sin(i / 4 * 3.14) * 26; paper(c, EL(x, y, 9), '#d7372b', { e: 3 }); for (let a = 0; a < 6.28; a += .9) pen(c, `M${x + Math.cos(a) * 9} ${y + Math.sin(a) * 9}l${Math.cos(a) * 6} ${Math.sin(a) * 6}`, '#d7372b', 2.2); } c.restore(); }
   if (o.say) tag(c, 190, 420, ["You'll catch", 'a cold!'], { tx: 215, ty: 560 });
   troop(c, t, o.mk || 0, ['laugh', 'clap', 'point', 'laugh']); };
-SC.snake = (c, t, o = {}) => { const k = o.k == null ? 1 : o.k;
+SC.snake = (c, t, o = {}) => { const k = o.k == null ? 1 : o.k, mv = o.still == null ? 1 : 1 - o.still, sw = Math.sin(t * 2.6) * mv; // sw: the sway of the pipe, -1..1
   page(c, '#f0b660', '#d99a56'); paper(c, EL(400, 170, 62), '#fbe7a8', { e: 6 });
   pop(c, 600, seg(k, 0, .6), () => { paper(c, 'M14 600L120 380L210 600Z', '#c97f4a', { e: 5, box: [14, 380, 210, 600] }); paper(c, 'M150 600L300 330L450 600Z', '#b56a44', { e: 6, box: [150, 330, 450, 600] }); tree(c, 470, 600, 1.2, ['#58a06a', '#3f8a5a']); house(c, 90, 600, 1.1, '#f4e3c0', '#3f7f86'); });
-  ground(c, '#e2b276'); pop(c, 680, seg(k, .2, .8), () => { bush(c, 70, 690, 100, ['#e9853c', '#f6c453', '#3f8a5a'], 3); bush(c, 480, 676, 96, ['#58a06a', '#f08aa0', '#f6c453'], 4); });
-  pop(c, 780, seg(k, .35, 1), () => { const sw = o.still ? 0 : Math.sin(t * 2.4) * 16;
-    const ch = doll(c, 150, 780, 1.5, { cloth: '#e8e0cc', hairStyle: 'turban', turban: '#d7372b', beard: '#3a2a2a', dir: 1, armF: 1.5, armB: 1.2, mouth: 'flat', skin: '#b87a4c' });
-    const px = 225 + sw, py = 640; strip(c, `M${ch.hF[0]} ${ch.hF[1] - 6}L${px} ${py}`, 7, '#8a5a34', { e: 3 }); paper(c, EL((ch.hF[0] + px) / 2 + 4, (ch.hF[1] + py) / 2 - 4, 15, 12), '#e9a03c', { e: 3 });
-    paper(c, 'M300 780Q296 730 316 716H404Q424 730 420 780Z', '#c98a4a', { e: 5, box: [296, 716, 424, 780] }); for (let i = 0; i < 5; i++) pen(c, `M${304 + i * 2} ${728 + i * 11}H${416 - i * 2}`, 'rgba(90,40,10,.4)', 1.5);
-    const hx = 360 + sw * .8, hy = 610; strip(c, `M360 730C340 690,${380 + sw * .3} 660,${hx} ${hy + 20}`, 15, '#6a7a3a', { e: 3 });
-    paper(c, `M${hx} ${hy - 26}C${hx - 34} ${hy - 22},${hx - 30} ${hy + 22},${hx - 6} ${hy + 30}H${hx + 6}C${hx + 30} ${hy + 22},${hx + 34} ${hy - 22},${hx} ${hy - 26}Z`, '#7f8f44', { e: 4, box: [hx - 34, hy - 26, hx + 34, hy + 30] });
-    paper(c, EL(hx, hy - 2, 11, 16), '#e8d89a', { e: 0, noEdge: true }); c.fillStyle = '#1a1010'; [-5, 5].forEach((d) => { c.beginPath(); c.arc(hx + d, hy - 14, 2.2, 0, 6.3); c.fill(); }); pen(c, `M${hx} ${hy - 4}v8l-3 5M${hx} ${hy + 4}l3 5`, '#c8202a', 1.6);
-    if (!o.still) for (let i = 0; i < 3; i++) { const nx = 250 + i * 34, ny = 560 - i * 22 + Math.sin(t * 3 + i) * 5; pen(c, `M${nx} ${ny}v-18l10 -4v18`, '#3a2a5a', 2.2); c.fillStyle = '#3a2a5a'; c.beginPath(); c.ellipse(nx - 3, ny, 5, 3.6, -.3, 0, 6.3); c.ellipse(nx + 7, ny - 4, 5, 3.6, -.3, 0, 6.3); c.fill(); } });
-  if (o.say) tag(c, 170, 470, ['She loves', 'the music.'], { tx: 160, ty: 610 });
+  ground(c, '#e2b276'); pop(c, 680, seg(k, .2, .8), () => { bush(c, 60, 690, 90, ['#e9853c', '#f6c453', '#3f8a5a'], 3); bush(c, 486, 676, 90, ['#58a06a', '#f08aa0', '#f6c453'], 4); });
+  pop(c, 790, seg(k, .35, 1), () => {
+    // the cobra: coiled in her basket, risen, hood spread, following the pipe a beat behind
+    const lag = Math.sin(t * 2.6 - .5) * mv, hx = 372 + lag * 34, hy = 560 + Math.abs(lag) * 8;
+    paper(c, 'M296 790Q290 728 314 712H430Q454 728 448 790Z', '#c98a4a', { e: 6, box: [290, 712, 454, 790] }); for (let i = 0; i < 6; i++) pen(c, `M${300 + i * 2} ${724 + i * 11}H${444 - i * 2}`, 'rgba(90,40,10,.4)', 1.5);
+    strip(c, 'M330 716Q372 690 414 716', 22, '#5c6e34', { e: 2 }); strip(c, `M400 712C350 690,${330 - lag * 16} 650,${372 + lag * 10} 620S${hx + lag * 8} 590,${hx} ${hy + 30}`, 24, '#6f8040', { e: 4 });
+    for (let i = 0; i < 5; i++) pen(c, `M${352 + i * 5 + lag * i * 3} ${690 - i * 22}h20`, 'rgba(240,230,170,.5)', 2);
+    c.save(); c.translate(hx, hy); c.rotate(lag * .22);
+    paper(c, 'M0 -44C-58 -40,-62 20,-22 44L-12 52H12L22 44C62 20,58 -40,0 -44Z', '#7f9048', { e: 5, box: [-62, -44, 62, 52] }); paper(c, 'M0 -30C-34 -26,-38 14,-12 36H12C38 14,34 -26,0 -30Z', '#e6d89a', { e: 0, noEdge: true });
+    pen(c, 'M-14 4a8 8 0 1 0 12 0M2 4a8 8 0 1 0 12 0M-2 6h4', '#5a4a1a', 2.4); // her spectacle mark
+    paper(c, EL(0, -34, 15, 13), '#7f9048', { e: 2 }); c.fillStyle = '#1a1010'; [-6, 6].forEach((d) => { c.beginPath(); c.arc(d, -37, 2.6, 0, 6.3); c.fill(); }); if (Math.sin(t * 7) > .2) pen(c, 'M0 -24v10l-4 6M0 -14l4 6', '#c8202a', 1.8);
+    c.restore();
+    // the charmer, cross-legged, leaning with his pungi: a gourd with two reed pipes
+    c.save(); c.translate(150, 790); c.rotate(sw * .07); c.translate(-150, -790);
+    paper(c, 'M88 790Q84 752 150 750Q216 752 212 790Z', '#e8e0cc', { e: 4, box: [84, 750, 216, 790] }); // folded legs
+    const ch = doll(c, 150, 762, 1.5, { cloth: '#e8e0cc', hairStyle: 'turban', turban: '#d7372b', beard: '#3a2a2a', dir: 1, armF: 1.25, armB: 1.0, mouth: 'flat', skin: '#b87a4c', legs: 'rgba(0,0,0,0)' });
+    const mx = ch.head[0] + 16, my = ch.head[1] + 16, tx = 262 + sw * 30, ty = 660 + Math.abs(sw) * 6, gx = mx + (tx - mx) * .42, gy = my + (ty - my) * .42;
+    strip(c, `M${mx} ${my}L${gx} ${gy}`, 7, '#8a5a34', { e: 3 }); strip(c, `M${gx - 3} ${gy + 4}L${tx - 5} ${ty + 6}M${gx + 5} ${gy - 2}L${tx + 5} ${ty - 2}`, 6, '#c9a05a', { e: 3 });
+    paper(c, EL(gx, gy, 20, 17), '#e9a03c', { e: 4, hl: .4 }); pen(c, `M${gx - 12} ${gy - 6}q12 -8 24 0`, 'rgba(120,60,10,.5)', 2);
+    paper(c, EL(gx + 14, gy + 18, 6), '#b87a4c', { e: 1 }); paper(c, EL(gx + 34, gy + 34, 6), '#b87a4c', { e: 1 }); // fingers on the pipes
+    c.restore();
+    if (mv > .3) { for (let i = 0; i < 3; i++) { const ph = (t * .5 + i / 3) % 1, nx = 250 + ph * 60 + Math.sin(t * 3 + i) * 6, ny = 600 - ph * 110; c.save(); c.globalAlpha = mv * (1 - ph); pen(c, `M${nx} ${ny}v-18l10 -4v18`, '#3a2a5a', 2.2); c.fillStyle = '#3a2a5a'; c.beginPath(); c.ellipse(nx - 3, ny, 5, 3.6, -.3, 0, 6.3); c.ellipse(nx + 7, ny - 4, 5, 3.6, -.3, 0, 6.3); c.fill(); c.restore(); }
+      c.save(); c.globalAlpha = .5 * mv; pen(c, `M${226 + sw * 30} 640q-10 -8 -4 -20M${300 + sw * 30} 646q10 -8 4 -20`, '#fff6df', 3); c.restore(); } });
+  if (o.say) tag(c, 150, 430, ['She loves', 'the music.'], { tx: 160, ty: 580 });
   troop(c, t, o.mk || 0, ['palm', 'laugh', 'laugh', 'clap']); };
 SC.shave = (c, t, o = {}) => { const k = o.k == null ? 1 : o.k;
   page(c, '#9fd0cc', '#e8dcc6'); for (let y = 60; y < 560; y += 50) for (let x = 14 + ((y / 50) % 2) * 25; x < 520; x += 50) pen(c, RR(x, y, 46, 46, 4), 'rgba(255,255,255,.35)', 1.5);
   pop(c, 600, seg(k, 0, .6), () => { paper(c, RR(150, 150, 240, 300, 120), '#d8a23c', { e: 7, box: [150, 150, 390, 450] }); paper(c, RR(166, 166, 208, 268, 104), '#dff2f4', { e: 0, g: .2, hl: .5 }); pen(c, 'M200 240l40 -50M220 280l66 -84', 'rgba(255,255,255,.7)', 5);
     c.save(); c.beginPath(); c.rect(166, 166, 208, 268); c.clip(); c.globalAlpha = .55; doll(c, 270, 500, 1.7, { cloth: '#f4efe2', dir: -1, armF: 2.4, mouth: 'flat' }); c.restore();
     paper(c, RR(60, 520, 420, 44, 10), '#f6f1e6', { e: 6 }); paper(c, RR(240, 480, 16, 44, 4), '#b8c4cc', { e: 3 }); paper(c, RR(214, 474, 60, 14, 6), '#b8c4cc', { e: 3 }); });
-  pop(c, 800, seg(k, .3, 1), () => { const f = doll(c, 270, 800, 1.9, { cloth: '#f4efe2', dir: 1, armF: 2.5, armB: .3, mouth: 'o', hair: '#2a1a22' });
-    paper(c, `M${270 - 26} ${f.head[1] + 6}Q270 ${f.head[1] + 52} ${270 + 26} ${f.head[1] + 6}Q270 ${f.head[1] + 22} ${270 - 26} ${f.head[1] + 6}Z`, '#ffffff', { e: 2 }); // shaving foam
+  pop(c, 800, seg(k, .3, 1), () => { const f = doll(c, 270, 800, 1.9, { cloth: '#f4efe2', dir: 1, armF: 2.5, armB: .3, mouth: 'flat', hair: '#2a1a22' });
+    [[-34, 8, 11], [-28, 24, 12], [-14, 35, 11], [2, 38, 11], [17, 33, 11], [29, 22, 12], [34, 7, 10]].forEach(([dx, dy, r]) => paper(c, EL(270 + dx, f.head[1] + dy, r), '#ffffff', { e: 1.5, g: .05 })); // shaving foam along his jaw
     paper(c, RR(f.hF[0] - 5, f.hF[1] - 26, 10, 26, 3), '#3f7f86', { e: 2 }); paper(c, RR(f.hF[0] - 12, f.hF[1] - 34, 24, 10, 3), '#c8ccd2', { e: 2 }); });
   if (o.tr) { c.save(); c.globalAlpha = o.tr; paper(c, RR(60, 300, 420, 190, 14), '#fff6df', { e: 9, g: .06, box: [60, 300, 480, 490] }); // a hair before and after the razor: pointed tip, blunt tip, same width
     strip(c, 'M170 470V360', 26, '#2a1a22', { cap: 'butt', e: 2 }); paper(c, 'M157 362L170 318L183 362Z', '#2a1a22', { e: 2 }); strip(c, 'M370 470V372', 26, '#2a1a22', { cap: 'butt', e: 2 });
