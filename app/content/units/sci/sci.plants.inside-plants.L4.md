@@ -642,9 +642,9 @@ Aleena tied the fibre round her finger. Above them the palm went on lifting wate
    **Answer:** With plenty of the gas outside, fewer open pores are needed. *Why:* A plant can take in enough gas through fewer pores when the air holds more of it, and fewer pores save water. The other options do not explain the link with the gas.
 
 ## Videos
-- **Plant cells under the microscope** (a science museum or university channel, to be found, 5 min) id `to find`: To see a plant cell with its wall, nucleus and chloroplasts under a microscope, and to compare it with the drawings. *Check:* No address is known. A person should find a short film that shows real plant cells under a microscope, and preview it.
-- **Stomata opening and closing** (a science museum or university channel, to be found, 4 min) id `to find`: To watch guard cells swell and shrink and a pore open and close, in a time-lapse or a microscope film. *Check:* No address is known. A person should find a film that shows real guard cells moving, and preview it.
-- **How does water get to the top of a tree?** (a science museum or university channel, to be found, 6 min) id `to find`: To hear the leaf-pull explanation, and to see why scientists still test it. *Check:* No address is known. A person should find a clear film on the cohesion-tension idea, and preview it for accuracy.
+- **What do Plant Cells look like under the microscope.** (Mr. Clark Science, 4 min) id `or6N_vnr5Dw`: To see real plant cells under a microscope, with their walls and green parts, and compare them with the drawings. *Check:* 
+- **Stomata & Guard Cells - GCSE Biology** (Launchpad Learning, 4 min) id `6zl6xaXTxxk`: To see how the two guard cells around each leaf pore swell and shrink to open and close it. *Check:* 
+- **How Do Trees Transport Water from Roots to Leaves?** (California Academy of Sciences, 2 min) id `9-dicqNoODg`: To hear how water travels up a tree through its pipes, and how the leaves help pull it up. *Check:* 
 
 ## Quiz
 1. (mcq) A scientist removes the nucleus from a plant cell. What does the cell lose?  

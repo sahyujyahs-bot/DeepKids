@@ -677,9 +677,9 @@ Nobody won the argument. Thomas planted half his field with the new rice and hal
    **Answer:** Her numbers are falling fast. *Why:* Risk looks at how many are left, how fast the number is falling and how small the area is. A species can be common today and still fall very fast. The other options are not part of the way risk is judged.
 
 ## Videos
-- **What is biodiversity?** (a science museum or university channel, to be found, 5 min) id `to find`: To see the three levels of biodiversity in a short film, with examples of how a place can have many kinds. *Check:* No address is known. A person should search for a short, accurate film on what biodiversity means, and preview it.
-- **Vultures and the diclofenac story in India** (an Indian wildlife or science channel, to be found, 8 min) id `to find`: To hear how the decline of vultures was traced to a medicine for cattle, and what India did about it. *Check:* No address is known. A person should find a film from a reliable source, such as a wildlife institute or a news channel's science programme, and preview it.
-- **How India counts its tigers** (an Indian wildlife or science channel, to be found, 8 min) id `to find`: To see how camera traps are used to count tigers and how scientists discuss the method. *Check:* No address is known. A person should find a film on the tiger count with camera traps, and preview it.
+- **What is biodiversity? | Natural History Museum** (Natural History Museum, 3 min) id `XTC4qiXd36Q`: To see in a short film what biodiversity means, and how a place can hold many different kinds of living things. *Check:* 
+- **Why India's Vultures Are Disappearing: The Veterinary Drugs Impact Explained** (DD India, 6 min) id `Jo0LTZQ3KA4`: To hear how the fall in India's vultures was traced to a veterinary drug, and what was done about it. *Check:* 
+- **Setting Camera Traps to Monitor Tiger Numbers in India** (ITV, 10 min) id `oLudNbo1R44`: To see how camera traps are set up in India to count tigers without disturbing them. *Check:* 
 
 ## Quiz
 1. (mcq) A market stall sells long, round and white brinjals, all of one species. Which level of variety is this?  

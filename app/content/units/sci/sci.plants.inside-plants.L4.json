@@ -3040,31 +3040,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Plant cells under the microscope",
-   "channel": "a science museum or university channel, to be found",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 5,
-   "why": "To see a plant cell with its wall, nucleus and chloroplasts under a microscope, and to compare it with the drawings.",
-   "check": "No address is known. A person should find a short film that shows real plant cells under a microscope, and preview it."
-  },
-  {
-   "title": "Stomata opening and closing",
-   "channel": "a science museum or university channel, to be found",
-   "youtube": "",
-   "status": "find-id",
+   "title": "What do Plant Cells look like under the microscope.",
+   "channel": "Mr. Clark Science",
    "mins": 4,
-   "why": "To watch guard cells swell and shrink and a pore open and close, in a time-lapse or a microscope film.",
-   "check": "No address is known. A person should find a film that shows real guard cells moving, and preview it."
+   "youtube": "or6N_vnr5Dw",
+   "why": "To see real plant cells under a microscope, with their walls and green parts, and compare them with the drawings."
   },
   {
-   "title": "How does water get to the top of a tree?",
-   "channel": "a science museum or university channel, to be found",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 6,
-   "why": "To hear the leaf-pull explanation, and to see why scientists still test it.",
-   "check": "No address is known. A person should find a clear film on the cohesion-tension idea, and preview it for accuracy."
+   "title": "Stomata & Guard Cells - GCSE Biology",
+   "channel": "Launchpad Learning",
+   "mins": 4,
+   "youtube": "6zl6xaXTxxk",
+   "why": "To see how the two guard cells around each leaf pore swell and shrink to open and close it."
+  },
+  {
+   "title": "How Do Trees Transport Water from Roots to Leaves?",
+   "channel": "California Academy of Sciences",
+   "mins": 2,
+   "youtube": "9-dicqNoODg",
+   "why": "To hear how water travels up a tree through its pipes, and how the leaves help pull it up."
   }
  ],
  "song": {

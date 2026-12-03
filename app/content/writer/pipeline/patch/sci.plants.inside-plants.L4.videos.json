@@ -1,0 +1,5 @@
+{"unit": "sci.plants.inside-plants.L4", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "What do Plant Cells look like under the microscope.", "channel": "Mr. Clark Science", "mins": 4, "youtube": "or6N_vnr5Dw", "why": "To see real plant cells under a microscope, with their walls and green parts, and compare them with the drawings."}},
+{"op": "set", "path": "videos.1", "value": {"title": "Stomata & Guard Cells - GCSE Biology", "channel": "Launchpad Learning", "mins": 4, "youtube": "6zl6xaXTxxk", "why": "To see how the two guard cells around each leaf pore swell and shrink to open and close it."}},
+{"op": "set", "path": "videos.2", "value": {"title": "How Do Trees Transport Water from Roots to Leaves?", "channel": "California Academy of Sciences", "mins": 2, "youtube": "9-dicqNoODg", "why": "To hear how water travels up a tree through its pipes, and how the leaves help pull it up."}}
+]}

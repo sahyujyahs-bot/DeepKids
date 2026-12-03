@@ -653,9 +653,9 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
    **Answer:** She probably shares features with her nearest cousin frogs. *Why:* Close cousins tend to share features, even ones nobody has checked yet, so the tree is a useful guess. It does not say that she looks the same, and every being has relatives.
 
 ## Videos
-- **Great Transitions: The Origin of Tetrapods** (HHMI BioInteractive, 17 min) id `to find`: To see how fossil hunters used the idea of a family tree to choose where to dig, and how a fish with limb bones was found. *Check:* A film with this title is published by HHMI BioInteractive. A YouTube address was not found, so a person must find it and preview it.
-- **How to read an evolutionary tree** (a university or museum channel, to be found, 5 min) id `to find`: To practise reading tips, branches and forks, and to see that swinging a fork changes nothing. *Check:* No address is known. A person should search for a short film on reading a tree of life, and preview it for accuracy.
-- **The tree of life and where it is argued** (a science museum or university channel, to be found, 8 min) id `to find`: To hear scientists talk about the web of life, the root of the tree and the place of viruses. *Check:* No address is known. A person should find a talk or film on the tree of life and its open questions, and preview it.
+- **Finding Tiktaalik: Neil Shubin on the Evolutionary Step from Sea to Land** (The Royal Institution, 6 min) id `yvDQCa7rleI`: To hear how a fossil hunter used the idea of a family tree to look for a fish with limb bones, and how he found one. *Check:* 
+- **Intro to Cladograms and Phylogenetic Trees** (Amoeba Sisters, 10 min) id `cIQobFHFwcM`: To practise reading the tips, branches and forks of a tree of life, and to see that closeness is read from where the lines meet. *Check:* 
+- **Building the Tree of Life | Douglas Soltis | TEDxUF** (TEDx Talks, 9 min) id `5qXz9X-rltE`: To hear a botanist explain how scientists build the tree of life from evidence, and why the drawing keeps changing. *Check:* 
 
 ## Quiz
 1. (mcq) Mala and Rani are hens who hatched from eggs of two different hens. Both of those hens hatched from eggs of one old hen. What do Mala and Rani share?  

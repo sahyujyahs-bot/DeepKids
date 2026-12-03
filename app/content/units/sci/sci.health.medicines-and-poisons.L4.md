@@ -654,9 +654,9 @@ At the gate, the teacher counted heads. Nila looked back at the rows of pots. Ea
    **Answer:** So the doctor knows what was swallowed. *Why:* Knowing what was swallowed helps the doctor choose the right treatment fast. The container also holds the label with the name and the strength.
 
 ## Videos
-- **The dose makes the poison** (a science museum or university channel, to be found, 5 min) id `to find`: To hear a short, clear account of why the amount decides whether a substance helps or harms, with everyday examples. *Check:* No address is known. A person should find a short, accurate film on dose and toxicity, and preview it, since some films on poisons are not suitable for children.
-- **How vaccines work** (a health ministry or children's science channel, to be found, 5 min) id `to find`: To see how a vaccine teaches the body to recognise a germ, with simple animation. *Check:* No address is known. A person should find a clear, calm film on how vaccines work from a trusted health or science source, and preview it.
-- **Why do we need antibiotics, and why not for a cold?** (a health or science channel, to be found, 5 min) id `to find`: To hear why antibiotics act on bacteria and not on viruses, and why resistance matters. *Check:* No address is known. A person should find a short film from a trusted health source, and preview it.
+- **PARACELSUS - The Father of Toxicology** (Few Minutes Knowledge, 3 min) id `dm48uLZmh4U`: To hear the story of the doctor who first said that the amount of a substance decides whether it harms. *Check:* 
+- **How do vaccines work?** (TED-Ed, 5 min) id `rb7TVW77ZCs`: To see how a vaccine teaches the body to recognise a germ, so it can fight the real one later. *Check:* 
+- **Antibiotics, Antivirals, and Vaccines** (Amoeba Sisters, 9 min) id `uVUf_pt7Sh0`: To see why antibiotics kill bacteria but not viruses, and how vaccines and other medicines differ from them. *Check:* 
 
 ## Quiz
 1. (mcq) Which is the best description of a dose?  
