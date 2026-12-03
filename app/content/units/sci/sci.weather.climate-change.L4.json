@@ -3,7 +3,7 @@
  "title": "Climate and climate change: why Kerala is wet and Ladakh is dry, and what is changing",
  "level": 4,
  "summary": {
-  "text": "Kochi and Leh are in the same country, under the same Sun. Kochi gets about thirty times more rain than Leh, and Leh's winter nights are far below freezing. Why are two places so different, year after year? In this lesson you learn to tell weather from climate, and you test with a torch why the Sun heats some lands more than others. You meet the five things that shape a climate, India's climate regions and the monsoon, and then you look carefully at how the Earth's climate is changing and what people know about the causes.",
+  "text": "Kochi and Leh are in the same country, under the same Sun. Kochi gets about thirty times more rain than Leh, and Leh's winter nights are far below freezing. Why are two places so different, year after year? You learn to tell weather from climate, test with a torch why the Sun heats some lands more, and meet what shapes a climate. Then you visit India's climate regions and the monsoon, and look carefully at how the Earth's climate is changing and why.",
   "art": "A map of India with a rain-soaked coconut coast at Kochi and a dry, snowy mountain valley at Leh, joined by a dotted line, with one Sun above both."
  },
  "intro": {
@@ -87,7 +87,7 @@
    "definition": "The sea takes a long time to heat up and a long time to cool down. Land heats and cools quickly. So places near the sea have milder summers and milder winters than places far inland.",
    "description": "Mumbai and Nagpur are at nearly the same latitude. Mumbai is on the coast and Nagpur is far inland. In May, afternoons in Nagpur often pass 42 degrees Celsius, while Mumbai stays near 33. On January nights Nagpur falls to about 13 degrees, and Mumbai stays near 18. The sea beside Mumbai has taken in heat all summer and gives it back slowly in winter. Winds from the sea carry that evenness to the coast. Nagpur has no sea nearby to do this, so its temperature swings widely.",
    "examples": [
-    "Kochi, Chennai and Visakhapatnam feel much the same from month to month. Delhi, far from any sea, has freezing-cold winter mornings and very hot summer afternoons.",
+    "Kochi, Chennai and Visakhapatnam feel much the same from month to month. Delhi, far from any sea, has chilly winter mornings, sometimes near freezing, and very hot summer afternoons.",
     "Coastal air also holds more water, so coasts usually feel sticky."
    ],
    "perspectives": [],
@@ -99,7 +99,7 @@
    "concept": "Height: the higher a place, the colder its air",
    "status": "defined",
    "definition": "Air gets colder with height, by about 6 and a half degrees Celsius for every 1,000 metres climbed, on average.",
-   "description": "Ooty stands about 2,200 metres up in the Nilgiri hills. Coimbatore lies below at about 400 metres. That is a climb of about 1,800 metres, so Ooty should be about 12 degrees colder, and it is. This seems backwards, since a hilltop is nearer the Sun. But 2 kilometres is nothing beside the 15 crore kilometres to the Sun. Sunlight passes through air without heating it much. It heats the ground, and the ground heats the air above it. High up, the air is also thinner, and thin air holds less heat.",
+   "description": "Ooty stands about 2,200 metres up in the Nilgiri hills. Coimbatore lies below at about 400 metres. That is a climb of about 1,800 metres, so Ooty should be about 12 degrees cooler, and it is close to that. This seems backwards, since a hilltop is nearer the Sun. But 2 kilometres is nothing beside the 15 crore kilometres to the Sun. Sunlight passes through air without heating it much. It heats the ground, and the ground heats the air above it. High up, the air is also thinner, and thin air holds less heat.",
    "examples": [
     "Kodaikanal, Munnar, Shillong, Darjeeling and Shimla are hill towns that stay cool when the plains below are very hot.",
     "Snow lies all year on high Himalayan peaks, though some of them are no further from the Equator than hot desert towns."
@@ -127,7 +127,7 @@
    "concept": "Wind direction: a wind brings the weather of the place it came from, and the monsoon is India's great example",
    "status": "defined",
    "definition": "A monsoon is a wind that changes direction with the season. India's summer monsoon blows from the sea to the land and brings rain. In winter the wind blows from the land towards the sea.",
-   "description": "A wind off the sea is wet. A wind off a desert is dry. From June to September, winds blow onto India from the south-west, across thousands of kilometres of ocean. They reach Kerala around the first of June and spread north. These months give India about three-quarters of its whole year's rain. From October the winds turn and blow from the north-east. Over land they are dry. But they cross the Bay of Bengal on the way to Tamil Nadu, pick up water, and give Chennai most of its rain from October to December.",
+   "description": "A wind off the sea is wet. A wind off a desert is dry. From June to September, winds blow onto India from the south-west, across thousands of kilometres of ocean. They reach Kerala around the first of June and spread north. These months give India about three-quarters of its whole year's rain. From October the winds turn and blow from the north-east. Over land they are dry. But they cross the Bay of Bengal on the way to Tamil Nadu and pick up water. They give Chennai most of its rain from October to December.",
    "examples": [
     "The word monsoon comes from mausim, an Arabic word for season. Arab and Indian sailors used these winds to sail between Arabia and India.",
     "Hot, dry summer winds from the desert side, called loo, blow across the northern plains in May."
@@ -149,15 +149,15 @@
    "perspectives": [
     {
      "who": "Edmond Halley, an English scientist, in 1686",
-     "explanation": "He proposed that the monsoon is caused by the land heating more than the sea in summer, which pulls sea air in over the land. This sea-breeze picture is still taught in most schools."
+     "explanation": "He proposed that the monsoon is caused by the land heating more than the sea in summer, which pulls sea air in over the land. This sea-breeze picture is still taught in many schools."
     },
     {
      "who": "Sulochana Gadgil, an Indian scientist of the monsoon, from the 1980s onwards",
-     "explanation": "She argued from cloud and rain records that the monsoon is the yearly northward move of the Earth's equatorial rain belt over India. On this view the difference between land and sea is not the main cause."
+     "explanation": "In her work over many years she argued from cloud and rain records. She held that the monsoon is the yearly northward move of the Earth's equatorial rain belt over India. On this view the difference between land and sea is not the main cause."
     },
     {
      "who": "Researchers who study the Himalayas and Tibet",
-     "explanation": "For decades many held that the high Tibetan land acts as a heater in the sky that pulls the monsoon north. In 2010 William Boos and Zhiming Kuang argued from computer models that the mountains matter mainly as a wall, which keeps cold, dry northern air away from India's wet air."
+     "explanation": "For decades many held that the high Tibetan land acts as a heater in the sky that pulls the monsoon north. In 2010 William Boos and Zhiming Kuang argued from computer models that the mountains matter mainly as a wall. It keeps cold, dry northern air away from India's wet air."
     }
    ],
    "art": "A map of the Indian Ocean with a wide band of cloud drawn near the Equator in January and the same band drawn over India in July, with an arrow showing the move north.",
@@ -198,7 +198,7 @@
     },
     {
      "who": "The India Meteorological Department",
-     "explanation": "For forecasts and records it divides the year into four seasons: winter, the hot weather before the monsoon, the south-west monsoon and the months after the monsoon."
+     "explanation": "For forecasts and records it divides the year into four seasons. They are winter, the hot weather before the monsoon, the south-west monsoon and the months after the monsoon."
     }
    ],
    "art": "A map of India shaded in seven soft colours for its climate regions, with small drawings of a coconut palm, a camel, a snow peak and a paddy field in the matching places.",
@@ -222,7 +222,7 @@
    "concept": "Living beings fit their climate, and they also help to make it",
    "status": "defined",
    "definition": "Plants, animals and other beings are suited to the heat and rain of their home. They also change the air, the water and the ground, and so change the climate.",
-   "description": "A khejri tree in the Thar sends roots very deep to reach water. A yak in Ladakh grows a thick coat. People build to their climate too: steep roofs in Kerala to shed rain, thick walls in Rajasthan to keep heat out, and houses on stilts in Assam to stay above floods. But climate is not only something that happens to living beings. A large forest draws water up through its trees and breathes it out from their leaves. That water falls again as rain further on. So a forest helps to make the rain that keeps the forest alive.",
+   "description": "A khejri tree in the Thar sends roots very deep to reach water. A yak in Ladakh grows a thick coat. People build to their climate too. Kerala has steep roofs to shed rain, Rajasthan has thick walls to keep heat out, and Assam has houses on stilts to stay above floods. But climate is not only something that happens to living beings. A large forest draws water up through its trees and breathes it out from their leaves. That water falls again as rain further on. So a forest helps to make the rain that keeps the forest alive.",
    "examples": [
     "The Mising people of Assam build their houses, called chang ghar, on bamboo stilts above the flood level of the Brahmaputra.",
     "Tiny living beings called cyanobacteria began filling the air with oxygen more than 200 crore years ago. The air we breathe is partly their work.",
@@ -231,7 +231,7 @@
    "perspectives": [
     {
      "who": "Biologists who study how beings sense their surroundings",
-     "explanation": "Living beings sense their climate and answer it. A tree times their flowering by the length of the day and the heat. A bird decides when to fly south. Plants feel, remember and decide."
+     "explanation": "Living beings sense their climate and answer it. Trees time their flowering by the length of the day and the heat. A bird decides when to fly south. They argue that plants also feel, remember and decide."
     },
     {
      "who": "Biologists who prefer mechanical language",
@@ -291,7 +291,7 @@
    "concept": "What has been measured: more carbon dioxide in the air, and a hotter Earth",
    "status": "defined",
    "definition": "Parts per million is a way of counting a rare gas: how many particles of that gas there are in every ten lakh particles of air.",
-   "description": "In 1958 Charles David Keeling began measuring carbon dioxide on a mountain in Hawaii, far from any city. The air then held about 315 parts per million of it. The measuring has gone on ever since, and the number has risen every year. It is now more than 420. Bubbles in old ice show that before about 1750, for thousands of years, it stayed near 280. Over the same time, thermometers on land, on ships and on satellites show that the Earth's average surface temperature has risen by a little more than 1 degree Celsius since the late 1800s.",
+   "description": "In 1958 Charles David Keeling began measuring carbon dioxide on a mountain in Hawaii, far from any city. The air then held roughly 315 parts per million of it. The measuring has gone on ever since, and the number has risen nearly every year. It is now roughly 420 or more. Bubbles in old ice show that before about 1750, for thousands of years, it stayed near 280. Thermometers on land and on ships, and later satellites, show that the Earth's average surface temperature has risen. The rise is a little more than 1 degree Celsius since the late 1800s.",
    "examples": [
     "One degree sounds small. The difference between today and the depth of the last ice age was only about 5 or 6 degrees on average.",
     "A report by Indian scientists in 2020 found that India's average temperature rose by about 0.7 degrees Celsius between 1901 and 2018."
@@ -305,7 +305,7 @@
    "concept": "Why most climate scientists say that human burning is the main cause, and what others have argued",
    "status": "defined",
    "definition": "Fossil fuels are coal, oil and gas, formed from living beings that died many lakhs of years ago. Burning them joins their carbon with oxygen and puts carbon dioxide into the air.",
-   "description": "Since about 1750, people have burnt more and more coal, oil and gas, and have cleared many forests. Scientists give three main reasons for linking this to the heating. First, the extra carbon dioxide in the air carries the chemical marks of very old plant matter, which is what coal and oil are. Second, satellites have measured the Sun's output since the late 1970s, and it has not risen. Third, the lower air is heating while the air very high up is cooling. Gases that hold heat near the ground would do that. A brighter Sun would heat both.",
+   "description": "Since about 1750, people have burnt ever larger amounts of coal, oil and gas, and have cleared many forests. Scientists give three main reasons for linking this to the heating. First, the extra carbon dioxide in the air carries the chemical marks of very old plant matter, which is what coal and oil are. Second, satellites have measured the Sun's output since the late 1970s, and it has not risen. Third, the lower air is heating while the air very high up is cooling. Gases that hold heat near the ground would do that. A brighter Sun would heat both.",
    "examples": [
     "The world's climate scientists review the evidence together every few years. Their 2021 report said that it is beyond doubt that human activity has heated the air, sea and land.",
     "Burning a litre of petrol puts more than 2 kilograms of carbon dioxide into the air, because each carbon particle joins two heavier oxygen particles."
@@ -321,14 +321,14 @@
     },
     {
      "who": "Henrik Svensmark, a Danish physicist, from 1997",
-     "explanation": "He proposed that changes in the Sun alter the number of fast particles from space reaching the air, and that these particles help clouds to form. Experiments at the CERN laboratory found that the effect is real and far too small to explain the heating."
+     "explanation": "He proposed that changes in the Sun alter how many fast particles from space reach the air. He said these particles help clouds to form. Experiments at the CERN laboratory found that the effect is real and far too small to explain the heating."
     }
    ],
    "art": "A balance with three small weights on one pan labelled 'old-carbon marks', 'steady Sun' and 'cooling high air', and a factory chimney and a felled tree drawn behind.",
    "context": "This card gives the evidence for the human cause of the heating, and the main arguments raised against it."
   },
   {
-   "concept": "What is changing, said carefully",
+   "concept": "Sea, ice, hot days and heavy rain: what is changing, said carefully",
    "status": "defined",
    "definition": "Climate change means a lasting shift in the long-term pattern of weather. The present change includes higher average temperatures, rising seas, shrinking ice and a different pattern of rain.",
    "description": "Some changes are measured with confidence. The sea has risen about 20 centimetres since 1900. Most of the world's glaciers, which are slow rivers of ice in high mountains, are shrinking. Very hot days come more often than they did fifty years ago. Hotter air can hold more water, so rain tends to come in heavier bursts. Records over central India show more days of very heavy rain than in the 1950s. Other things are less sure, such as how the total monsoon rain will change. And no single flood or heat wave can be blamed on climate change alone. Scientists can only say how much more likely it has become.",
@@ -345,7 +345,7 @@
   {
    "concept": "Tomorrow's weather is hard to foretell, yet a climate can be worked out decades ahead",
    "status": "defined",
-   "definition": "A climate model is a very large set of calculations, run on a computer, that follows heat, air and water round the Earth using the laws of physics.",
+   "definition": "A climate model is a very large set of calculations run on a computer. It follows heat, air and water round the Earth using the laws of physics.",
    "description": "Weather forecasts are useful for about a week. Beyond that, tiny differences in today's air grow into large ones. Edward Lorenz, an American scientist, showed this in 1963. So how can anyone speak of the climate in 2060? Toss a coin once, and nobody can say how it will land. Toss it a thousand times, and you can be sure that about half will be heads. In the same way, nobody can say if it will rain on a given day ten years from now. But the average of many days depends on things that can be calculated, such as the Sun's heat and the gases in the air.",
    "examples": [
     "You cannot say if the fifteenth of next May will be the hottest day of that month. You can say that May will be hotter than December.",
@@ -372,7 +372,7 @@
    "description": "Count by person, and the picture is very uneven. An average person in India adds about 2 tonnes of carbon dioxide a year. The world average is nearly 5 tonnes. In the United States it is about 14 tonnes. Inside every country, wealthy people add far more than poor people. A family that cooks on firewood and owns no vehicle adds very little, and is often hurt most by floods and heat. Such families are not the cause. Count by country, and India is among the largest, because India has so many people. So what is fair depends on how you count.",
    "examples": [
     "A flight from Delhi to London and back adds more carbon dioxide for one passenger than an average person in India adds in half a year.",
-    "At a world meeting in Rio de Janeiro in 1992, countries agreed that all share the task and that those who added more and can afford more should do more."
+    "At a world meeting in Rio de Janeiro in 1992, countries agreed that all share the task. They agreed that those who added more, and can afford more, should do more."
    ],
    "perspectives": [
     {
@@ -385,7 +385,7 @@
     },
     {
      "who": "Climate researchers who add up each country's total over history",
-     "explanation": "Carbon dioxide stays in the air for a very long time. Countries that built their wealth by burning coal and oil for 200 years have added the most in total, so they should cut first and help others pay for cleaner energy."
+     "explanation": "Carbon dioxide stays in the air for a very long time. Countries that built their wealth by burning coal and oil for 200 years have added the most in total. So they should cut first and help others pay for cleaner energy."
     }
    ],
    "art": "Three bar charts of the same three countries drawn three ways, by person, by country total and by total over history, with the tallest bar different in each.",
@@ -395,10 +395,10 @@
    "concept": "What people are doing, in two directions: adding less gas and living with the change",
    "status": "defined",
    "definition": "Mitigation means adding less greenhouse gas to the air, or taking some out. Adaptation means changing how we live so that heat, floods and rising seas do less harm.",
-   "description": "People are working on both. Electricity can be made from sunlight and wind, which burn nothing. India has built some of the world's largest solar parks, such as Bhadla in Rajasthan, and has said it will add no net carbon dioxide by 2070. Forests and mangroves take carbon dioxide out of the air and also shield the land. Cities are learning to live with heat. In 2013 Ahmedabad made a plan for very hot days, with early warnings, drinking water and cool shelters, and other Indian cities followed. How much the Earth heats depends on choices that are still being made.",
+   "description": "People are working on both. Electricity can be made from sunlight and wind, which burn nothing. India has built some of the world's largest solar parks, such as Bhadla in Rajasthan. It has said it will add no net greenhouse gas by 2070. Forests and mangroves take carbon dioxide out of the air and also shield the land. Cities are learning to live with heat. In 2013 Ahmedabad made a plan for very hot days, with early warnings, drinking water and cool shelters, and other Indian cities followed. How much the Earth heats depends on choices that are still being made.",
    "examples": [
-    "A study by the economist Saudamini Das found that villages in Odisha with wider mangrove forests in front of them lost fewer lives in the great cyclone of 1999.",
-    "Old water works such as the eri tanks of Tamil Nadu and the johads of Rajasthan catch rain when it falls in bursts and hold it for dry months.",
+    "The economist Saudamini Das studied villages in Odisha in the great cyclone of 1999. Villages with wider mangrove forests in front of them lost fewer lives.",
+    "Old water works such as the eri tanks of Tamil Nadu and the johads of Rajasthan catch rain when it falls in bursts. They hold it for the dry months.",
     "In Paris in 2015, nearly every country agreed to try to keep the heating well below 2 degrees Celsius."
    ],
    "perspectives": [
@@ -448,11 +448,11 @@
   },
   {
    "text": "A very large volcanic eruption cools the whole Earth for a year or two.",
-   "evidence": "In 1991 Mount Pinatubo in the Philippines threw a great amount of fine material high into the air, where it reflected sunlight. The Earth's average temperature fell by about half a degree Celsius for about two years, as climate models had forecast soon after the eruption. After the eruption of Tambora in Indonesia in 1815, the next year was so cold in parts of Europe and North America that crops failed."
+   "evidence": "In 1991 Mount Pinatubo in the Philippines threw a great amount of fine material high into the air. It reflected sunlight. The Earth's average temperature fell by about half a degree Celsius for about two years. Climate models had forecast this soon after the eruption. After the eruption of Tambora in Indonesia in 1815, the next year was so cold in parts of Europe and North America that crops failed."
   },
   {
    "text": "A city is hotter than the countryside round it.",
-   "evidence": "Luke Howard, a London chemist, compared thermometer readings in the city and outside in the early 1800s and found the city hotter, most of all at night. Concrete and tar take in heat by day and give it out after dark, and there are fewer trees. Weather offices allow for this when they work out long-term records."
+   "evidence": "Luke Howard, a London chemist, compared thermometer readings in the city and outside it in the early 1800s. He found the city hotter, most of all at night. Concrete and tar take in heat by day and give it out after dark, and there are fewer trees. Weather offices allow for this when they work out long-term records."
   }
  ],
  "challenging": [
@@ -475,8 +475,8 @@
   {
    "claim": "More carbon dioxide will do more good than harm, because plants feed on it.",
    "who": "The physicist Freeman Dyson, among others",
-   "for": "Plants build their bodies from carbon dioxide. Satellites show that the Earth has grown greener over recent decades, with India and China among the countries that greened most, partly through farming and tree planting.",
-   "against": "Plants also need water and bearable heat. Heat waves, droughts and floods damage crops. Some tests find that grains grown in air with extra carbon dioxide hold less protein and fewer minerals. Most scientists who study farming expect the harm to outweigh the gain as heating goes on.",
+   "for": "Plants build their bodies from carbon dioxide. Satellites show that the Earth has grown greener over recent decades. India and China are among the countries that greened most, partly through farming and tree planting.",
+   "against": "Plants also need water and bearable heat. Heat waves, droughts and floods damage crops. Some tests find that grains grown in air with extra carbon dioxide hold less protein and fewer minerals. Many scientists who study farming expect the harm to outweigh the gain if heating goes on.",
    "status": "minority",
    "context": "Part of this claim is true and measured. The argument is about the balance of gain and harm."
   },
@@ -506,7 +506,7 @@
    "hint": "Go through the five causes one at a time and ask which would be left."
   },
   {
-   "q": "A forest helps to make the rain that keeps the forest alive. Is the forest living in a climate, or making one?",
+   "q": "Forests draw up water that later falls as rain. Is a forest living in a climate, or making one?",
    "kind": "deep",
    "hint": "Try to say where the forest ends and the climate begins."
   },
@@ -516,7 +516,7 @@
    "hint": "Compare a rock that rolls downhill with a person who pushes one."
   },
   {
-   "q": "A family that owns only a cycle loses its home in a flood made worse by other people's smoke. What would be fair?",
+   "q": "A family that owns only a cycle loses its home in a flood made worse by gases that others added. What would be fair?",
    "kind": "big",
    "hint": "Think about who gained, who lost, and who is able to help."
   },
@@ -568,7 +568,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For about two thousand years, scholars who followed the Greeks held that a climate is fixed by latitude and never changes. It fitted what they saw, since no lifetime was long enough to notice otherwise. In the Swiss Alps, mountain people saw something else. In about 1815 Jean-Pierre Perraudin, a hunter and farmer, pointed out huge boulders lying far below the glaciers and scratches on the valley rocks. He said the ice must once have reached there. Scientists doubted him at first. In 1837 Louis Agassiz took the idea further and argued for a past age of ice across Europe. So climate could change. In 1856 Eunice Foote found that carbon dioxide in sunlight heats more than ordinary air. In 1896 Svante Arrhenius calculated that burning coal could heat the Earth. Few took it seriously. In 1938 Guy Callendar, an English steam engineer working in his spare time, collected old temperature records and showed that the Earth was already getting hotter. From 1958 Charles David Keeling's measurements showed carbon dioxide rising year by year.",
+  "story": "For about two thousand years, many scholars who followed the Greeks held that a climate is fixed by latitude and never changes. It fitted what they saw, since no lifetime was long enough to notice otherwise. In the Swiss Alps, mountain people saw something else. In about 1815 Jean-Pierre Perraudin, a hunter and farmer, pointed out huge boulders lying far below the glaciers and scratches on the valley rocks. He said the ice must once have reached there. Scientists doubted him at first. In 1837 Louis Agassiz took the idea further and argued for a past age of ice across Europe. So climate could change. In 1856 Eunice Foote found that carbon dioxide in sunlight heats more than ordinary air. In 1896 Svante Arrhenius calculated that burning coal could heat the Earth. Few took it seriously. In 1938 Guy Callendar, an English steam engineer working in his spare time, collected old temperature records and showed that the Earth was already getting hotter. From 1958 Charles David Keeling's measurements showed carbon dioxide rising year by year.",
   "who": "Jean-Pierre Perraudin, Louis Agassiz, Eunice Foote, Svante Arrhenius, Guy Callendar, Charles David Keeling",
   "when": "About 1815 to 1958",
   "wrong_idea": "A place's climate is fixed for ever by its latitude, and people are far too small to change the air of a whole planet."
@@ -585,7 +585,7 @@
    "what_is_life": "Living beings do not only put up with a climate. Forests help to make rain, and tiny sea beings filled the air with oxygen. Life and climate have shaped each other for hundreds of crores of years. To understand climate is to see life as something the whole Earth does.",
    "what_is_this_world": "Heat arriving at the Equator is carried by winds and seas towards the poles. Rain that falls on Kerala rose from a sea thousands of kilometres away. No place has a climate alone. The world is one system of air, water, rock and living beings, and a change in one part reaches the others."
   },
-  "thread": "The torch showed that hot and cold lands are made by one light on one round Earth. The monsoon showed that India's rain is made over a distant ocean. The measurements showed that smoke from one country changes the sea level of another. Each step makes it harder to find a line where 'my place' ends. Consciousness is the ground from which air, sea, forest and people all arise, and the Earth's climate is one of the ways that single ground moves as a whole. Many scientists do not accept this last step, and their view is given below.",
+  "thread": "The torch showed that hot and cold lands are made by one light on one round Earth. The monsoon showed that India's rain is made over a distant ocean. The measurements showed that gases added in one country change the sea level of another. Each step makes it harder to find a line where 'my place' ends. Consciousness is the ground from which air, sea, forest and people all arise. The Earth's climate is one of the ways that single ground moves as a whole. Many scientists do not accept this last step, and their view is given below.",
   "teachings": [
    {
     "source": "Tirukkural by Thiruvalluvar, the chapter in praise of rain near the start of the book",
@@ -615,13 +615,13 @@
   ],
   "other_view": {
    "who": "Biologists such as Richard Dawkins and many Earth scientists",
-   "view": "The Earth is rock, water, air and living beings, each following physics and evolution. They affect one another strongly, and that can be studied without supposing any awareness in the planet or any ground beneath it. On this view, the oneness of the climate system is a fact about heat and water and not about consciousness."
+   "view": "The Earth is rock, water, air and living beings, each following physics and evolution. They affect one another strongly. That can be studied without supposing any awareness in the planet or any ground beneath it. On this view, the oneness of the climate system is a fact about heat and water, not about consciousness."
   },
   "practice": {
    "title": "One breath of shared air",
    "mins": 3,
-   "say": "Sit with your child near an open window or door. Say: 'Breathe in slowly. This air has travelled. Some of it has crossed the sea. Some of its oxygen was made by a tree, and some by tiny beings in the ocean. Breathe out slowly. The air you give back carries a little carbon dioxide. A leaf somewhere may take it in. Do this for ten slow breaths, and each time think of one place the air may have come from or may go to.' Afterwards ask: 'Whose air is it?'",
-   "kid": "Sit near an open window. Breathe in slowly and think of where this air may have come from. Breathe out slowly and think of a leaf that may take in what you gave. Do this for ten breaths. Then ask yourself whose air it is."
+   "say": "Sit with your child near an open window or door. Say: 'Breathe in slowly. This air has travelled. Some of it has crossed the sea. Some of its oxygen was made by a tree, and some by tiny beings in the ocean. Breathe out slowly. The air you give back carries a little carbon dioxide. A leaf somewhere may take it in. Do this for ten slow breaths. Each time, think of one place the air may have come from or may go to.' Afterwards ask: 'Whose air is it?'",
+   "kid": "Sit near an open window. Breathe in slowly and think of where this air may have come from. Breathe out slowly. Think of a leaf that may take in what you gave. Do this for ten breaths. Then ask yourself whose air it is."
   },
   "ask": [
    "If rain in Kerala is made over a far ocean, where does Kerala's climate begin?",
@@ -644,7 +644,7 @@
    "why_open": "Ice sheets can lose ice by melting on top and by sliding into the sea. The sliding is hard to measure under kilometres of ice and hard to calculate. So estimates of sea level in a hundred years differ widely."
   },
   {
-   "q": "Why did the rhythm of the ice ages change about ten lakh years ago, from one every 41,000 years or so to one every 100,000 years or so?",
+   "q": "About ten lakh years ago the rhythm of the ice ages changed. Why did it go from one every 41,000 years or so to one every 100,000 years or so?",
    "why_open": "The slow changes in the Earth's path did not alter at that time. Scientists have proposed changes in carbon dioxide, in the ice sheets and in the rock beneath them, and none has been confirmed."
   },
   {
@@ -654,7 +654,7 @@
  ],
  "sources": {
   "founder": [
-   "DeepKids writer rules: the stance on oneness and on living beings as beings who sense and decide, and the rules of many views, no blame on poor families and no fear."
+   "DeepKids writer rules. They set the stance on oneness and on living beings who sense and decide. They also set the rules of many views, no blame on poor families and no fear."
   ],
   "science": [
    "NIOS Class 5 Environmental Studies and NCERT textbooks, the chapters on weather, climate and India's climate.",
@@ -948,7 +948,7 @@
   {
    "term": "Parts per million",
    "meaning": "A way of counting a rare gas: how many particles of the gas there are in every ten lakh particles of air.",
-   "example": "Carbon dioxide in the air is now more than 420 parts per million.",
+   "example": "Carbon dioxide in the air is now roughly 420 parts per million or a little more.",
    "art": "A jar of ten lakh dots with 420 of them coloured red."
   },
   {
@@ -1251,8 +1251,8 @@
    "a": "'Rain or shine, I am glad we fell together.'"
   },
   {
-   "j": "Why did the climate scientist carry thirty umbrellas?",
-   "a": "She wanted a long-term record."
+   "j": "What is the difference between weather and climate?",
+   "a": "Weather is why you forgot your umbrella today. Climate is why you own one."
   },
   {
    "j": "Why did the hill town feel cool and calm?",
@@ -1275,7 +1275,7 @@
   {
    "problem": "Five yearly average temperatures in a town, in degrees Celsius, were 24.2, 24.4, 24.3, 24.7 and 24.9 (imagined numbers). Draw a line graph with the years across and the temperature up. Which year was not higher than the year before? About what will the next year be if the pattern goes on?",
    "answer": "The third year, at 24.3, was lower than the second. If the pattern goes on, the next might be about 25.0 or 25.1.",
-   "explain": "Plot each year's number and join the points. The line rises, with one small dip at the third year. From 24.2 to 24.9 is a rise of 0.7 over 4 steps, which is about 0.2 for each year, so the next year might be about 25.1.",
+   "explain": "Plot each year's number and join the points. The line rises, with one small dip at the third year. From 24.2 to 24.9 is a rise of 0.7 over 4 steps. That is about 0.2 for each year, so the next year might be about 25.1.",
    "math_unit": "math.data.line-graphs.L4",
    "context": "This problem uses imagined yearly temperatures to show how a line graph reveals a slow rise and one odd year.",
    "why_maths": "A line graph shows a trend at a glance, and shows that one odd year does not break a rising pattern."
@@ -1289,8 +1289,8 @@
    "why_maths": "A rate, such as degrees for each thousand metres, lets you work out the change for any height."
   },
   {
-   "problem": "Carbon dioxide in the air was about 315 parts per million in 1958 and is now about 420. By how many parts per million has it risen? What fraction of 315 is that rise?",
-   "answer": "It has risen by 105 parts per million, which is one-third of 315.",
+   "problem": "Carbon dioxide in the air was roughly 315 parts per million in 1958 and is now roughly 420. By how many parts per million has it risen? What fraction of 315 is that rise?",
+   "answer": "The rise is 105 parts per million, which is one-third of 315.",
    "explain": "420 minus 315 is 105. 315 divided by 3 is 105, so the rise is one-third of the first number.",
    "math_unit": "math.fractions.fractions-of-a-whole.L4",
    "context": "This problem uses the measured carbon dioxide in the air to find how much it has risen.",
@@ -1307,7 +1307,7 @@
   {
    "problem": "A village of 200 people adds 400 tonnes of carbon dioxide in a year. A city of 2,000 people adds 20,000 tonnes. How many tonnes does each person add in each place? Which place adds more in total, and which more for each person?",
    "answer": "The village adds 2 tonnes for each person and the city adds 10 tonnes for each person. The city adds more in total, and it adds more for each person too.",
-   "explain": "400 divided by 200 is 2. 20,000 divided by 2,000 is 10. The city is bigger and also adds more for each person. A big place can add a large total even when each person adds little, and a small place can add a small total even when each person adds a lot.",
+   "explain": "Share 400 tonnes among 200 people, and each adds 2 tonnes. Share 20,000 tonnes among 2,000 people, and each adds 10 tonnes. The city is bigger and also adds more for each person. A big place can add a large total even when each person adds little. A small place can add a small total even when each person adds a lot.",
    "math_unit": "math.division.division-facts.L4",
    "context": "This problem uses imagined numbers to show why counting by place and by person can tell different stories.",
    "why_maths": "Dividing a total by the number of people gives a fair share, which is the basis of the debate about fairness."
@@ -1587,15 +1587,15 @@
   },
   {
    "t": "mcq",
-   "p": "Which record would best show a shift in climate?",
+   "p": "A farmer in Kerala wants to learn from a farmer overseas with a similar climate. Whom should she ask?",
    "opts": [
-    "The hottest day of last May",
-    "A heat wave in the news",
-    "The average temperature for each of the last 40 years"
+    "A farmer in a polar zone, such as Greenland",
+    "A farmer in a temperate zone with cold winters",
+    "A farmer in a tropical zone, hot and wet all year"
    ],
    "a": 2,
-   "why": "A shift shows when a whole pattern changes over many years. One hot day or one heat wave is weather.",
-   "outcome": 6
+   "why": "Climate zones group places with a similar pattern of heat and rain. Kerala is in the tropical zone, so a farmer in another tropical place knows similar weather. The lines between zones are drawn by people, but the grouping is still useful.",
+   "outcome": 3
   },
   {
    "t": "mcq",
@@ -1606,7 +1606,7 @@
     "People cannot be counted"
    ],
    "a": 0,
-   "why": "A big country adds a large total even if each person adds little, and a small country can add little in total even if each person adds a lot. What is fair depends on how you count.",
+   "why": "A big country adds a large total even if each person adds little. A small country can add little in total even if each person adds a lot. What is fair depends on how you count.",
    "outcome": 7
   }
  ],
@@ -1685,28 +1685,28 @@
     },
     {
      "t": "match",
-     "p": "Match each word to its meaning.",
+     "p": "Match each zone or word to its meaning.",
      "pairs": [
       [
-       "Equator",
-       "The imaginary line round the middle of the Earth"
+       "Tropical zone",
+       "Hot all year, on both sides of the Equator"
       ],
       [
-       "Latitude",
-       "How far north or south of the Equator a place is"
+       "Polar zone",
+       "Very cold belts round the North and South Poles"
+      ],
+      [
+       "Temperate zone",
+       "Clear hot and cold seasons, between the tropics and the poles"
       ],
       [
        "Rain shadow",
        "The dry land beyond a mountain range"
-      ],
-      [
-       "Monsoon",
-       "A wind that changes direction with the season"
       ]
      ],
      "a": "as given",
-     "why": "These four words are the tools for describing a climate. Each one names one of the causes, or the line they are measured from.",
-     "outcome": 2
+     "why": "Zones group places by their usual pattern of heat and rain. The lines between zones are drawn by people on a smooth change. Rain shadow is one of the five causes that can make a dry place inside any zone.",
+     "outcome": 3
     },
     {
      "t": "order",
@@ -1728,7 +1728,7 @@
     },
     {
      "t": "mcq",
-     "p": "Three towns are at the same latitude: a coastal town at 100 metres, an inland town at 100 metres and a hill town at 2,000 metres. Which is the coolest?",
+     "p": "Three towns share a latitude: coastal at 100 metres, inland at 100 metres, hill at 2,000 metres. Which is coolest?",
      "opts": [
       "The coastal town",
       "The inland town",
@@ -1804,7 +1804,7 @@
     },
     {
      "t": "write",
-     "p": "One family cooks on firewood and owns no vehicle. Another has a car and flies often. Who adds more carbon dioxide for each person? Is it fair to blame the first family?",
+     "p": "Family A cooks on firewood and has no vehicle. Family B flies often. Who adds more carbon dioxide? Is blaming A fair?",
      "lines": 4,
      "a": "The family with the car and flights usually adds much more for each person. The first family adds very little, and often suffers most from floods and heat, so it is not fair to blame them.",
      "why": "A strong answer looks at the amount each family adds, and notes that those who add least are often hurt most.",
@@ -1821,7 +1821,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Air gets colder by about 6 degrees for every 1,000 metres of height. A town at 2,000 metres is about how much cooler than a town at sea level at the same latitude?",
+     "p": "Air cools about 6 degrees per 1,000 metres up. How much cooler is a 2,000 metre town than a sea-level town?",
      "opts": [
       "About 3 degrees",
       "About 12 degrees",
@@ -1954,7 +1954,7 @@
      "views": [
       {
        "who": "Edmond Halley, an English scientist, in 1686",
-       "says": "The land heats more than the sea in summer, so hot air rises over the land and wet sea air flows in, like a giant sea breeze."
+       "says": "The land heats more than the sea in summer. Hot air rises over the land and wet sea air flows in, like a giant sea breeze."
       },
       {
        "who": "Sulochana Gadgil, an Indian scientist, from the 1980s",
@@ -1980,9 +1980,9 @@
     },
     {
      "t": "count",
-     "p": "Carbon dioxide in the air was about 315 parts per million in 1958 and about 420 now. By how many parts per million has it risen?",
-     "a": "105",
-     "why": "420 minus 315 is 105 parts per million, which is one-third of 315.",
+     "p": "Before 1750 carbon dioxide was near 280 parts per million. Now it is roughly 420. How big is the rise?",
+     "a": "140",
+     "why": "420 minus 280 is 140 parts per million, which is half of 280. These are rounded numbers, so the rise is about this much.",
      "outcome": 4
     },
     {
@@ -2006,7 +2006,7 @@
     },
     {
      "t": "write",
-     "p": "A new school is built in a cool hill town. Name two features that follow from the climate, and say which cause each answers.",
+     "p": "A new school is built in a cool hill town. Name two features that suit the climate, and the cause each answers.",
      "lines": 4,
      "a": "For example: a steep roof for heavy rain, which answers mountains or wind direction. Warm rooms with small windows to keep heat in, which answers height. Strong walls against wind, which answers wind direction.",
      "why": "A strong answer links each feature to one of the five causes, which shows that you can read a climate from a building.",
@@ -2042,7 +2042,7 @@
     },
     {
      "t": "fill",
-     "p": "The Earth's average temperature is about 15 degrees with greenhouse gases and about minus 18 without them. The gases add about ____ degrees.",
+     "p": "Earth's average is about 15 degrees with greenhouse gases and about minus 18 without. The gases add about ____ degrees.",
      "a": [
       "33"
      ],
@@ -2051,7 +2051,7 @@
     },
     {
      "t": "mcq",
-     "p": "A town stands high on a plateau, far from the sea, behind a wall of mountains. Which of its climate causes explain a cold desert?",
+     "p": "A town is high on a plateau, far from the sea, behind mountains. Which climate causes explain a cold desert?",
      "opts": [
       "Only latitude",
       "Only the colour of the soil",
@@ -2149,16 +2149,16 @@
     },
     {
      "t": "count",
-     "p": "In one ten-year spell a rain gauge showed more than 10 centimetres on 8 mornings. In the next ten years it did so on 19 mornings. How many more heavy-rain mornings is that?",
+     "p": "A gauge showed over 10 centimetres on 8 mornings in ten years, then on 19 in the next ten. How many more?",
      "a": "11",
      "why": "19 minus 8 is 11 more mornings. This is a change in how the rain falls, and not in the total.",
      "outcome": 6
     },
     {
      "t": "write",
-     "p": "A child's family lives in a village that adds very little carbon dioxide. A flood made worse by other people's smoke destroys their home. Write two things that different people could do, and who should help to pay.",
+     "p": "A family that adds little carbon dioxide loses its home in a flood. What could people do, and who should help pay?",
      "lines": 4,
-     "a": "Answers vary. Strong answers name actions at several levels: the village can rebuild with better drainage, governments can share the cost, and those who added the most can pay more. They say why.",
+     "a": "Answers vary. Strong answers name actions at several levels. The village can rebuild with better drainage. Governments can share the cost. Those who added the most can pay more. They say why.",
      "why": "Fairness is a question about who gained, who lost and who can help. There are several reasonable answers.",
      "outcome": 7
     },
@@ -2255,7 +2255,7 @@
      "mins": 7,
      "do": "Make the room dim by closing the curtains or by working in a room with no window. Lay the phone across two book stacks, torch side down, about 20 centimetres above the table. Tape the card with the hole over the torch, so the light makes a clear round patch. Lay a page of squared paper under it. Then guess what will happen when the page is tilted.",
      "say": "We are going to shine the same torch on a page, first flat and then tilted. What do you think the bright patch will do when the page is tilted? Why do you think so?",
-     "kid": "Make the room dim. Hold the torch above the page and tape the card with a hole over it. Guess what the patch will do when you tilt the page.",
+     "kid": "Make the room dim. Hold the torch above the page. Tape the card with the hole over it. Guess what the patch will do when you tilt the page.",
      "adult": false,
      "ask": [
       {
@@ -2266,7 +2266,7 @@
        ]
       }
      ],
-     "parent": "Do not correct the guess. A grown-up can make the hole in the card. A small torch of an ordinary kind works too, but a phone torch is steadier. If the edge of the patch is soft, make the hole smaller or the room darker. Trace the brightest part of the patch and count whole squares only."
+     "parent": "Do not correct the guess. Use a sheet about 20 centimetres long (cut or fold your squared paper) taped to a stiff card, so that it stays flat. A grown-up can make the hole in the card. A small torch of an ordinary kind works too, but a phone torch is steadier. If the edge of the patch is soft, make the hole smaller or the room darker. Trace the brightest part of the patch and count whole squares only."
     },
     {
      "id": "s2",
@@ -2288,11 +2288,11 @@
     {
      "id": "s3",
      "mins": 5,
-     "do": "Prop the far end of the page on a pile of books about 10 centimetres high, with the lit spot staying under the torch. Trace the new patch with a different colour, count the squares and write them down. Look at how bright the squares are.",
+     "do": "Prop the far end of the page on a pile of books about 10 centimetres high. Keep the lit spot under the torch. Trace the new patch with a different colour, count the squares and write them down. Look at how bright the squares are.",
      "say": "We tilted the page a little. Is the patch bigger, smaller or the same? How many squares now? Is each square brighter or dimmer?",
      "kid": "Tilt the page on a pile of books. Trace the patch in a new colour. Count the squares.",
      "adult": false,
-     "parent": "Keep the torch and its height the same, and keep the lit spot at about the same distance from the torch. Slide the page if the patch drifts away from the spot. The patch should be a little longer than before."
+     "parent": "Keep the torch and its height the same, and keep the lit spot at about the same distance from the torch. Slide the page if the patch drifts away from the spot. Put the lit spot near the end of the sheet that rests on the table, so that its distance from the torch stays the same. These pile heights (10, 15 and 18 centimetres) are our first guess. They were chosen on paper and no family has tried them yet. On a 20 centimetre sheet our sums say the patch should grow by about 15 percent at 10 centimetres. It should grow by about 50 percent at 15, and by over double at 18. A phone torch spreads its light, so you may see less. At 10 centimetres the patch may look only a little longer."
     },
     {
      "id": "s4",
@@ -2310,7 +2310,7 @@
        ]
       }
      ],
-     "parent": "The patch should be clearly longer than the one before. If the numbers do not grow, check that the torch is still pointing straight down and that the page has really been tilted more."
+     "parent": "The patch should be clearly longer than the one before, by roughly half again on a 20 centimetre sheet. If the numbers do not grow, check that the torch is still pointing straight down and that the page has really been tilted more."
     },
     {
      "id": "s5",
@@ -2319,7 +2319,7 @@
      "say": "This is the steepest. How many squares does it cover now? Is the light still as bright on each square?",
      "kid": "Make the pile very high. Trace the patch once more and count the squares.",
      "adult": false,
-     "parent": "At a very steep tilt the patch is long and dim, which is like the ground near the poles. If the edge of the patch is too soft, put the card closer to the torch."
+     "parent": "At a very steep tilt the patch is long and dim, which is like the ground near the poles. If the sheet slides, tape it to the books. If the edge of the patch is too soft, put the card closer to the torch."
     },
     {
      "id": "s6",
@@ -2397,7 +2397,7 @@
      "mins": 5,
      "do": "Label the cups Year 1 to Year 5. Put 6, 2, 5, 8 and 4 spoons of water in them, in that order. Look at which year had the most rain and which had the least.",
      "say": "Each cup is one year of rain. Year 4 was the wettest and Year 2 was the driest. If someone asks what a normal year of rain is, what would you say?",
-     "kid": "Fill the five cups with 6, 2, 5, 8 and 4 spoons of water. Which year was wettest and which was driest?",
+     "kid": "Fill five cups with 6, 2, 5, 8 and 4 spoons. Which year was wettest, and which was driest?",
      "adult": false,
      "parent": "Use a level spoon for each count. The numbers add up to 25, so each cup will end up with 5 spoons."
     },
@@ -2406,7 +2406,7 @@
      "mins": 8,
      "do": "Pour water from the fullest cups into the emptiest until all five look level. Then count the spoons in one cup to check.",
      "say": "Share the water between the cups until they are all level. What is in each cup now? How many spoons?",
-     "kid": "Pour from the fullest cups to the emptiest until all five are level. How many spoons are in each?",
+     "kid": "Pour from full cups into empty ones until all five are level. How many spoons are in each?",
      "adult": false,
      "ask": [
       {
@@ -2500,7 +2500,7 @@
     {
      "id": "a2s2",
      "mins": 6,
-     "do": "Stand at one end of the tray and spray a fine mist across it towards the wall, about 20 times, aiming along the tray. Stop and look at both sheets of paper.",
+     "do": "Stand at one end of the tray. Spray a fine mist towards the wall about 20 times. Stop and look at both sheets of paper.",
      "say": "Spray the mist towards the mountain. Now look at both sheets. What do you see?",
      "kid": "Spray a mist towards the wall. Look at both sheets of paper.",
      "adult": false,
@@ -2513,7 +2513,7 @@
        ]
       }
      ],
-     "parent": "The near paper should be spotted with many drops, and the far paper should stay mostly dry. If you have no spray bottle, dip a clean toothbrush in water and flick it towards the wall. In the real mountains, the wet wind is also lifted up the slope, where it cools and drops its rain, and the model only shows the blocking."
+     "parent": "The near paper should be spotted with many drops, and the far paper should stay mostly dry. If you have no spray bottle, dip a clean toothbrush in water and flick it towards the wall. In the real mountains, the wet wind is also lifted up the slope, where it cools and drops its rain. The model only shows the blocking."
     },
     {
      "id": "a2s3",
@@ -2592,7 +2592,7 @@
     {
      "id": "a3s3",
      "mins": 5,
-     "do": "Look at your list. Say what the names tell you about the climate, and how this way of knowing is like a weather record and how it is different.",
+     "do": "Look at your list. Say what the names tell you about the climate. Say how this is like a weather record, and how it is different.",
      "say": "What do these names tell us? How is a name for a wind like a notebook of rain? What does each one tell us that the other cannot?",
      "kid": "Say what the names tell you. Say how they are like a record, and how they are different.",
      "adult": false,
@@ -2645,7 +2645,7 @@
     {
      "id": "a4s2",
      "mins": 10,
-     "do": "Look for at least three features. Try the slope of the roof, the shade over the windows, a balcony, a verandah, thick walls, a jaali or a wide overhang. Write what weather each one answers.",
+     "do": "Look for at least three features. Look at the roof slope, window shade, a balcony, a verandah, thick walls, a jaali or a wide overhang. Write what weather each one answers.",
      "say": "Does the roof slope? Why do you think so? Are the windows large or small? Is there shade over them?",
      "kid": "Find three parts of the building. Write what weather each one answers.",
      "adult": false,
@@ -2663,11 +2663,11 @@
     {
      "id": "a4s3",
      "mins": 5,
-     "do": "Compare your building with a photograph of a house in another climate, such as a snowy hill village or a stilt house. Say what is different, and which cause of climate explains it.",
+     "do": "Compare your building with a photo of a house in another climate, such as a snowy hill village. Say what is different, and which cause of climate explains it.",
      "say": "How is that house different from ours? Which of the five causes of climate explains the difference?",
      "kid": "Compare your building with another house. Say which cause explains the difference.",
      "adult": false,
-     "parent": "Use any picture of a house in another place. The point is that the shape of a building follows the climate, and the five causes explain the climate.",
+     "parent": "Use any picture of a house in another place. The point is that the shape of a building follows the climate, and the five causes explain the climate. You can also say which zone each house is in: tropical, temperate or polar.",
      "think": "If your family moved to Ladakh, what would you change about your home first?"
     }
    ]
@@ -2750,7 +2750,7 @@
     {
      "id": "p1s1",
      "mins": 10,
-     "do": "Draw a table with seven rows and three columns: day, highest temperature and the weather in words. Find a place to read the day's highest temperature, such as a weather website, the newspaper, or a thermometer in the shade. Write the first day's number. Guess whether the week will be hotter or cooler than the usual for this month.",
+     "do": "Draw a table with seven rows and three columns: day, highest temperature and the weather in words. Find a place to read the day's highest temperature: a weather website, the newspaper or a shaded thermometer. Write the first day's number. Guess whether the week will be hotter or cooler than the usual for this month.",
      "say": "We will keep a diary of the weather for a week. Where can we read the highest temperature each day? Do you think this week will be hotter or cooler than usual for this month? Why?",
      "kid": "Draw the table. Find where to read the temperature. Write today's number.",
      "adult": false,
@@ -2779,7 +2779,7 @@
     {
      "id": "p1s3",
      "mins": 20,
-     "do": "Write the last day's number. Add up the seven highest temperatures and divide by 7 to find the average. Draw a line graph with the days across and the temperature up, and a dotted line at the average. Find the usual highest temperature for this month in your city from a weather page, and compare it with your average.",
+     "do": "Write the last day's number. Add up the seven highest temperatures and divide by 7 to find the average. Draw a line graph with the days across and the temperature up, and a dotted line at the average. Find the usual highest temperature for this month in your city on a weather page. Compare it with your average.",
      "say": "What is the average of the week? Which day was hottest? Which was coolest? Is the week above or below the usual for the month? Can one week tell us about the climate?",
      "kid": "Add up the seven numbers and divide by 7. Draw the line graph. Compare your average with the usual for the month.",
      "adult": false,
@@ -2804,7 +2804,7 @@
    "title": "Catch the burst: a model that holds a sudden downpour for the dry months",
    "mins": 40,
    "context": "This is a design problem. In many places rain comes in sudden heavy bursts, with long dry gaps between. Villages have built tanks and ponds to catch the burst and hold it. You design a model that holds a burst of water on a tray and keeps three small houses dry.",
-   "problem": "A jug of water poured over a model hill is a burst of rain. Design a catcher that holds at least half the water in a tank, so it can be used in the dry months, and keeps three small model houses dry.",
+   "problem": "A jug of water poured over a model hill is a burst of rain. Design a catcher that holds at least half the water in a tank, for use in the dry months. It must also keep three small model houses dry.",
    "constraints": [
     "Use only things you can find at home: trays, cups, foil, cardboard, a sponge, gravel or dal, and clay or dough.",
     "Pour a bottle of water, about a litre, over the hill in about 10 seconds. Do it the same way for every test.",
@@ -2843,7 +2843,7 @@
     {
      "id": "ch1s2",
      "mins": 12,
-     "do": "Design a catcher using one of the usual ideas. Use a channel of folded foil leading into a tank, a bowl as a pond, or a wall of clay to hold water back. Build it, then pour the same amount of water in the same way. Measure what you caught and see if the houses stayed dry.",
+     "do": "Design a catcher using one of the usual ideas. Use a channel of folded foil into a tank, a bowl as a pond, or a clay wall. Build it, then pour the same amount of water in the same way. Measure what you caught and see if the houses stayed dry.",
      "say": "How can the water be led to a tank and kept away from the houses? Try your idea. How much did you catch?",
      "kid": "Build a channel and a tank. Pour the water and measure what you caught.",
      "adult": false,
@@ -2861,7 +2861,7 @@
     {
      "id": "ch1s3",
      "mins": 14,
-     "do": "Improve your design. Try a bigger tank, a deeper channel, a wall, a layer of sponge or gravel that soaks up water, or several small tanks in steps. Test each change, one at a time, and write down how much you caught.",
+     "do": "Improve your design. Try a bigger tank, a deeper channel, a wall, sponge or gravel, or several small tanks in steps. Test each change, one at a time, and write down how much you caught.",
      "say": "What did you change? Did it catch more? Did the houses stay dry?",
      "kid": "Change one thing at a time. Pour again. Write down how much you caught.",
      "adult": false,
@@ -2872,7 +2872,7 @@
      "mins": 8,
      "do": "Say which design caught the most and what it cost. Say where a real tank like yours might be built in a village and who would use the water.",
      "say": "Which design worked best? What would a real village need that your model does not have? Who would own the water?",
-     "kid": "Say which design worked best, and where a real one could be built.",
+     "kid": "Say which design worked best. Say where a real one could go.",
      "adult": false,
      "parent": "A real tank needs to be big, to be kept clean, and to be shared fairly. Ask who looks after it, and who uses the water first in a dry year.",
      "think": "If the rain came in even bursts all year and not in a few big ones, would a village need a tank?"
@@ -2956,7 +2956,7 @@
        "b": "4 or 5. Both can be defended. Mountains force the wind up, and the wind from the sea is wet. Anyone who chose 4 or 5 and gives a reason scores 1 point."
       },
       {
-       "f": "Kochi, Chennai and Visakhapatnam feel much the same from month to month, while Delhi has very cold mornings in winter and very hot afternoons in summer. Which cause explains the difference?",
+       "f": "Kochi, Chennai and Visakhapatnam feel much the same from month to month, while Delhi has chilly mornings in winter and very hot afternoons in summer. Which cause explains the difference?",
        "b": "2. Distance from the sea. The sea keeps coasts even, and Delhi is far from any sea."
       },
       {
@@ -3091,7 +3091,7 @@
    "id": "b-cups",
    "item": "Clear plastic cups, a pack",
    "kind": "material",
-   "why": "For the levelling activity, where five identical cups stand for five years of rain. About Rs 20 to 40 for a pack.",
+   "why": "For the levelling activity, where five identical cups stand for five years of rain. About Rs 20 to 40 for a pack. Paper cups work too for the three model houses of the rain-catching challenge.",
    "url": "https://www.amazon.in/s?k=clear+plastic+cups",
    "used_in": [
     "a1",
