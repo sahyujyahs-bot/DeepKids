@@ -1,0 +1,17 @@
+{
+ "unit": "sci.states.expanding-when-hot.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified, rails in Indian summer sun can reach about 60 degrees Celsius (text now says 'about 60'; the 13 m rail length is confirmed by the IRICEN long welded rail manual).",
+    "Checked 2026-12-03: unverified, the Eiffel Tower height change between winter and summer: one source gives 12 to 15 centimetres, the tower's own site says a few millimetres (text now says 'roughly 10 to 15 centimetres' and 'an estimate').",
+    "Checked 2026-12-03: unverified, a puri puffs mainly because of steam (text says 'by the usual account').",
+    "Checked 2026-12-03: unverified, the Vaisheshika view that heat acts on the smallest parts and the Nyaya view that heat acts on the whole pot (text gives no date, only 'many centuries ago').",
+    "Checked 2026-12-03: unverified, Lavoisier and caloric in the 1780s.",
+    "Checked 2026-12-03: unverified, the sayings credited to Heraclitus, the Buddha's teaching of anicca, and the Jain teaching of anekantavada are paraphrased and no verse is cited."
+   ]
+  }
+ ]
+}

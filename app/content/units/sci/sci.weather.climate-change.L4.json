@@ -3,7 +3,7 @@
  "title": "Climate and climate change: why Kerala is wet and Ladakh is dry, and what is changing",
  "level": 4,
  "summary": {
-  "text": "Kochi and Leh are in the same country, under the same Sun. Kochi gets about thirty times more rain than Leh, and Leh's winter nights are far below freezing. Why are two places so different, year after year? You learn to tell weather from climate, test with a torch why the Sun heats some lands more, and meet what shapes a climate. Then you visit India's climate regions and the monsoon, and look carefully at how the Earth's climate is changing and why.",
+  "text": "Kochi and Leh are in the same country, under the same Sun. Kochi gets many times more rain than Leh, and Leh's winter nights are far below freezing. Why are two places so different, year after year? You learn to tell weather from climate, test with a torch why the Sun heats some lands more, and meet what shapes a climate. Then you visit India's climate regions and the monsoon, and look carefully at how the Earth's climate is changing and why.",
   "art": "A map of India with a rain-soaked coconut coast at Kochi and a dry, snowy mountain valley at Leh, joined by a dotted line, with one Sun above both."
  },
  "intro": {
@@ -26,14 +26,14 @@
    "concept": "Weather is what the air is doing now, and climate is the pattern of weather over 30 years or more",
    "status": "defined",
    "definition": "Weather is the state of the air at one place and time: how hot, how wet, how windy. Climate is the usual pattern of weather at a place, worked out from records of 30 years or more.",
-   "description": "Today in Chennai it may be raining. That is weather, and it can change by the afternoon. Chennai also has a climate. It is hot for most of the year, and most of its rain comes from October to December. That pattern holds year after year, though no two years are the same. Weather is what you dress for in the morning. Climate is what you build a house for. To know a climate, people measure the weather every day for decades and look for what keeps coming back.",
+   "description": "Today in Chennai it may be raining. That is weather, and it can change by the afternoon. Chennai also has a climate. It is hot for most of the year, and a big share of its rain comes from October to December. That pattern holds year after year, though no two years are the same. Weather is what you dress for in the morning. Climate is what you build a house for. To know a climate, people measure the weather every day for decades and look for what keeps coming back.",
    "examples": [
     "A sudden hailstorm in Bengaluru in April is weather. That April is usually hot and dry there with a few thunderstorms is climate.",
     "A weather report says 'rain tomorrow'. A climate record says 'Kochi gets about 300 centimetres of rain in a year'."
    ],
    "perspectives": [
     {
-     "who": "The world's weather offices, working together since the 1930s",
+     "who": "The world's weather offices, working together",
      "explanation": "They agreed to work out climate from 30 years of records. Thirty years is long enough for odd years to even out and short enough that records exist. The number 30 was chosen by people and is a convention."
     },
     {
@@ -127,7 +127,7 @@
    "concept": "Wind direction: a wind brings the weather of the place it came from, and the monsoon is India's great example",
    "status": "defined",
    "definition": "A monsoon is a wind that changes direction with the season. India's summer monsoon blows from the sea to the land and brings rain. In winter the wind blows from the land towards the sea.",
-   "description": "A wind off the sea is wet. A wind off a desert is dry. From June to September, winds blow onto India from the south-west, across thousands of kilometres of ocean. They reach Kerala around the first of June and spread north. These months give India about three-quarters of its whole year's rain. From October the winds turn and blow from the north-east. Over land they are dry. But they cross the Bay of Bengal on the way to Tamil Nadu and pick up water. They give Chennai most of its rain from October to December.",
+   "description": "A wind off the sea is wet. A wind off a desert is dry. From June to September, winds blow onto India from the south-west, across thousands of kilometres of ocean. They reach Kerala around the first of June and spread north. These months give India about three-quarters of its whole year's rain. From October the winds turn and blow from the north-east. Over land they are dry. But they cross the Bay of Bengal on the way to Tamil Nadu and pick up water. They give Chennai a big share of its rain, mostly from October to December.",
    "examples": [
     "The word monsoon comes from mausim, an Arabic word for season. Arab and Indian sailors used these winds to sail between Arabia and India.",
     "Hot, dry summer winds from the desert side, called loo, blow across the northern plains in May."
@@ -371,7 +371,7 @@
    "definition": "Emissions are the greenhouse gases that people's activities put into the air. They can be counted by country, by person, or added up over history.",
    "description": "Count by person, and the picture is very uneven. An average person in India adds about 2 tonnes of carbon dioxide a year. The world average is nearly 5 tonnes. In the United States it is about 14 tonnes. Inside every country, wealthy people add far more than poor people. A family that cooks on firewood and owns no vehicle adds very little, and is often hurt most by floods and heat. Such families are not the cause. Count by country, and India is among the largest, because India has so many people. So what is fair depends on how you count.",
    "examples": [
-    "A flight from Delhi to London and back adds more carbon dioxide for one passenger than an average person in India adds in half a year.",
+    "A return flight from Delhi to London adds about as much carbon dioxide as an average person in India adds in many months.",
     "At a world meeting in Rio de Janeiro in 1992, countries agreed that all share the task. They agreed that those who added more, and can afford more, should do more."
    ],
    "perspectives": [
@@ -670,41 +670,24 @@
   "note": "Written on paper only and not tried. Main investigation: in a dim room, shine a phone torch straight down on squared paper from a fixed height, such as the top of a tumbler, and trace the bright patch. Then tilt the paper against a book at two or three steeper slopes, keeping the torch and its distance the same, trace each patch and count the squares. The patch should grow at each tilt. A phone torch gives a patch with a soft edge, so trace the brightest part and compare whole squares only. Backup if the edge is too soft: tape a card with a coin-sized hole over the torch. This works in any season and needs no sunlight. It tests latitude only, and the lesson says that four other causes also act. No step uses heat or flame. All rain and temperature figures in the cards are rounded from memory and need checking. The rain figures in the story are imagined and are marked so. The cards avoid fear: the facts are stated with what people are doing, and no family is blamed.",
   "main_investigation": "The Slanting Torch: does the same light cover more squares, and give each square less, when the page is tilted?",
   "verify": [
-   "Weather offices use 30-year averages for climate, a convention agreed in the 1930s.",
-   "Kerala's rain names Edavappathi and Thulavarsham and their months.",
-   "Latitudes: Kanniyakumari about 8 degrees north, Srinagar and Leh about 34 degrees north. The Tropic of Cancer passes through eight Indian states.",
-   "The word climate comes from the Greek klima, slope. Aristotle held the zone near the Equator to be uninhabitable.",
-   "Mumbai and Nagpur temperatures in May and January. Delhi's winter mornings are sometimes near freezing, not usually at it.",
-   "Air cools about 6.5 degrees Celsius per 1,000 metres. Ooty about 2,200 metres, Coimbatore about 400 metres, Leh about 3,500 metres and more than 1,000 kilometres from the sea.",
-   "Yearly rain: Kochi about 300 centimetres, Madurai about 85, Agumbe more than 700, Mawsynram nearly 1,200, Jaisalmer less than 25, Leh about 10.",
-   "The monsoon reaches Kerala around 1 June and gives India about three-quarters of its yearly rain. Chennai gets most of its rain from October to December.",
-   "Monsoon comes from the Arabic mausim.",
-   "Halley's 1686 explanation, Sulochana Gadgil's view of the monsoon as the equatorial rain belt, and Boos and Kuang's 2010 paper.",
-   "The five Sangam landscapes and the Tolkappiyam. Köppen's classification from the 1880s. The India Meteorological Department's four seasons. The six seasons of Indian calendars.",
-   "The coldest-month 18 degree rule for the tropical zone.",
-   "Chang ghar of the Mising people. Cyanobacteria and oxygen more than 200 crore years ago. Khejri roots and yak coats.",
-   "The last ice age peak about 20,000 years ago with the sea about 120 metres lower. Antarctic ice records of about 8 lakh years. Teak ring studies in India. The weakening monsoon and the Harappan cities.",
-   "Milanković's calculations. Hays, Imbrie and Shackleton, 1976.",
-   "Earth's average temperature about 15 degrees Celsius, and about minus 18 without greenhouse gases. Venus at about 460 degrees Celsius.",
-   "Eunice Foote, 1856, and that her paper was read by a man. Tyndall around 1860. Arrhenius, 1896.",
-   "Keeling's record from 1958 at about 315 parts per million, now above 420, and about 280 before 1750.",
-   "Heating of a little more than 1 degree Celsius since the late 1800s. India's rise of about 0.7 degrees from 1901 to 2018.",
-   "The ice age was about 5 or 6 degrees colder on average.",
-   "The three lines of evidence for the human cause, and the wording of the 2021 report.",
-   "A litre of petrol gives more than 2 kilograms of carbon dioxide.",
-   "Lindzen's 2001 cloud idea and Svensmark's 1997 idea, and the CERN cloud experiment results.",
-   "Sea level rise of about 20 centimetres since 1900. Goswami and colleagues, 2006. The steadier Karakoram glaciers.",
-   "Lorenz, 1963. Manabe and Wetherald, 1967, and Manabe's 2021 Nobel Prize. The 2020 review of old model forecasts. The Pune climate model used in the worldwide reports.",
-   "Carbon dioxide per person: India about 2 tonnes, world nearly 5, United States about 14. The Delhi to London flight comparison.",
-   "The 1992 Rio agreement. Agarwal and Narain, 1991. The Paris Agreement of 2015.",
-   "Bhadla solar park. India's 2070 pledge. Ahmedabad's 2013 heat plan. Saudamini Das's mangrove study. Eri tanks and johads.",
-   "Lovelock and Margulis in the 1970s, the daisy model, and the criticism by Doolittle and Dawkins.",
-   "Pinatubo, 1991, cooling of about half a degree. Tambora, 1815. Luke Howard and city heat.",
-   "Freeman Dyson's view. Satellite greening with India and China prominent. Lower protein in grains grown with extra carbon dioxide. Paul Crutzen, 2006.",
-   "Perraudin about 1815, Agassiz 1837, Callendar 1938.",
-   "Likely heating for doubled carbon dioxide of about 2.5 to 4 degrees. The change in ice age rhythm about ten lakh years ago.",
-   "The Tirukkural chapter on rain, the Atharva Veda hymn to the Earth, and the Bishnoi rules and the events at Khejarli in 1730 are paraphrased and no verse is cited. Guru Jambheshwar's founding date of about 1485 CE.",
-   "Vaadai and thendral as Tamil wind names, and rain gauges read at half past eight in the morning."
+   "Checked 2026-12-03: unverified, the 30-year convention was agreed in the 1930s (the 30-year average is confirmed by the WMO; the text no longer gives a date).",
+   "Checked 2026-12-03: unverified, Kerala's rain names Edavappathi and Thulavarsham and their months.",
+   "Checked 2026-12-03: unverified, Aristotle held the zone near the Equator to be uninhabitable.",
+   "Checked 2026-12-03: unverified, Mumbai and Nagpur temperatures in May and January; Delhi's winter mornings sometimes near freezing.",
+   "Checked 2026-12-03: unverified, Ooty about 2,200 metres, Coimbatore about 400 metres, Leh about 3,500 metres and more than 1,000 kilometres from the sea; yearly rain Kochi about 300 centimetres and Leh about 10 (text no longer gives a Kochi to Leh ratio).",
+   "Checked 2026-12-03: unverified, Chennai gets most of its rain from October to December (the text now says 'a big share'; IMD gives 48 percent for Tamil Nadu).",
+   "Checked 2026-12-03: unverified, The five Sangam landscapes and the Tolkappiyam. The India Meteorological Department's four seasons. The six seasons of Indian calendars.",
+   "Checked 2026-12-03: unverified, Chang ghar of the Mising people. Khejri roots and yak coats. (Cyanobacteria and oxygen about 240 crore years ago is confirmed.)",
+   "Checked 2026-12-03: unverified, The sea about 120 metres lower at the last ice age peak. Teak ring studies in India.",
+   "Checked 2026-12-03: unverified, A litre of petrol gives more than 2 kilograms of carbon dioxide (text says 'more than 2').",
+   "Checked 2026-12-03: unverified, Lorenz, 1963.",
+   "Checked 2026-12-03: unverified, Carbon dioxide per person for the United States about 14 tonnes. The Delhi to London flight comparison (text now says 'about as much ... as ... in many months').",
+   "Checked 2026-12-03: unverified, Bhadla solar park as one of the world's largest. Saudamini Das's mangrove study. Eri tanks and johads. Ahmedabad's heat plan and India's 2070 pledge are confirmed.",
+   "Checked 2026-12-03: unverified, Lovelock and Margulis in the 1970s, the daisy model, and the criticism by Doolittle and Dawkins.",
+   "Checked 2026-12-03: unverified, Luke Howard and city heat. Freeman Dyson's view. Satellite greening with India and China prominent. Lower protein in grains grown with extra carbon dioxide. Paul Crutzen, 2006.",
+   "Checked 2026-12-03: unverified, Perraudin about 1815 and Agassiz 1837 (Callendar 1938 is confirmed).",
+   "Checked 2026-12-03: unverified, The Tirukkural chapter on rain, the Atharva Veda hymn to the Earth, and the Bishnoi rules and the events at Khejarli in 1730 are paraphrased and no verse is cited. Guru Jambheshwar's founding date of about 1485 CE.",
+   "Checked 2026-12-03: unverified, Vaadai and thendral as Tamil wind names (the 8:30 morning rain gauge reading is confirmed)."
   ],
   "flashcard_words": [
    "weather",
@@ -2926,7 +2909,7 @@
        "b": "4. Mountains. The wet wind is forced up the hills and drops its rain on the Kochi side. Madurai is in the rain shadow."
       },
       {
-       "f": "Chennai gets most of its rain between October and December, when the winds turn. Which cause explains it?",
+       "f": "Chennai gets a big share of its rain between October and December, when the winds turn. Which cause explains it?",
        "b": "5. Wind direction. The north-east winds cross the Bay of Bengal, pick up water and bring rain to the coast."
       },
       {

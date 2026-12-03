@@ -65,10 +65,10 @@ Heat a steel spoon, a cup of oil or the air in a bottle. Each one ends up a litt
 ### The change is small, but it adds up over a long length · *defined*
 **Definition:** A steel bar grows by about 12 millionths of its length for each degree Celsius that it gets hotter. A millionth is one part out of ten lakh.
 
-Take a steel ruler one metre long and make it 10 degrees Celsius hotter. It grows by about a tenth of a millimetre, which is about the thickness of a sheet of paper. Now take a railway rail 13 metres long. On a winter dawn the rail may be at 10 degrees Celsius. In the summer afternoon sun it can reach 60 degrees. That is 50 degrees hotter, and the rail grows by about 8 millimetres. A whole kilometre of rail would grow by about 60 centimetres. So the longer the thing, the more the small change matters.
+Take a steel ruler one metre long and make it 10 degrees Celsius hotter. It grows by about a tenth of a millimetre, which is about the thickness of a sheet of paper. Now take a railway rail 13 metres long. On a winter dawn the rail may be at 10 degrees Celsius. In the summer afternoon sun it can reach about 60 degrees. That is 50 degrees hotter, and the rail grows by about 8 millimetres. A whole kilometre of rail would grow by about 60 centimetres. So the longer the thing, the more the small change matters.
 - e.g. The sum for the rail: 13 metres times 12 millionths times 50 degrees comes to about 0.008 metres, which is 8 millimetres.
 - e.g. A steel bridge 500 metres long, heated by 40 degrees Celsius, grows by about 24 centimetres.
-- e.g. The Eiffel Tower in Paris is made of iron. It stands more than 10 centimetres taller on a hot summer day than on a cold winter day.
+- e.g. The Eiffel Tower in Paris is made of iron. Estimates say it stands roughly 10 to 15 centimetres taller on a hot summer day than on a cold winter day. Nobody measures it every day, so this is an estimate.
 ### A solid expands in every direction, so a hole in it grows too · *defined*
 **Definition:** A heated solid gets longer, wider and thicker, all by the same share. A hole in the solid gets bigger by that share as well.
 
@@ -133,7 +133,7 @@ Water heated from just above freezing to boiling expands by about 4 percent. A s
 
 Stretch a balloon over the mouth of an empty plastic bottle. The bottle is full of air. A grown-up stands the bottle in a bowl of hot water. The air inside expands, pushes into the balloon and lifts it. In cold water the air contracts, and the balloon goes limp. Air heated from 20 to 60 degrees Celsius grows by about one part in seven. That is hundreds of times more than steel. There is a surprise here. Solids and liquids each expand by their own amount, but gases all expand by the same share.
 - e.g. A hot-air balloon rises because the heated air inside has expanded. A balloonful of hot air is lighter than the same balloonful of cool air.
-- e.g. A puri puffs up mostly for a different reason. Water in the dough turns into steam, and steam takes up far more room than the water did.
+- e.g. A puri puffs up mostly for a different reason, by the usual account. Water in the dough turns into steam, and steam takes up far more room than the water did.
 - e.g. A football left in a cold room overnight feels softer in the morning, because the air inside has contracted.
 - **Jacques Charles, a French scientist and balloonist, in about 1787:** He found that different gases expand by the same amount for the same heating. He did not publish his results.
 - **Joseph Gay-Lussac, a French chemist, in 1802:** He measured the expanding of several gases carefully, published the rule, and gave Charles the credit for finding it first.
@@ -196,7 +196,7 @@ In a desert a rock may be very hot at noon and cold before dawn. Each day the ro
 ### The same rule at the size of the Earth: a hotter sea stands higher · *defined*
 **Definition:** Sea water expands when it gets hotter, like any other liquid. Because the sea is so deep, a tiny share of expanding raises its surface.
 
-The sea is about 4 kilometres deep on average. If its upper layers get even a little hotter, the water takes up more room, and the only way to go is up. The level of the sea has risen by about 20 centimetres since the year 1900. Scientists who measure it say that a large part of the recent rise comes from sea water expanding. Much of the rest comes from ice on land melting and running into the sea. So the change that loosens a jar lid in a kitchen also acts on the whole ocean.
+The sea is nearly 4 kilometres deep on average. If its upper layers get even a little hotter, the water takes up more room, and the only way to go is up. The level of the sea has risen by about 20 centimetres since the year 1900. Scientists who measure it say that about a third of the rise comes from sea water expanding. Most of the rest comes from ice on land melting and running into the sea. So the change that loosens a jar lid in a kitchen also acts on the whole ocean.
 - e.g. Tide gauges, which are measuring posts in harbours such as Mumbai, Kochi and Chennai, have recorded the sea's level for many decades.
 - e.g. Since the 1990s, satellites have measured the height of the sea surface from space.
 ### What does heat do to the smallest parts? An old debate between two Indian schools · *idea*

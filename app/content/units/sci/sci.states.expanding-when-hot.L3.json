@@ -40,11 +40,11 @@
    "concept": "The change is small, but it adds up over a long length",
    "status": "defined",
    "definition": "A steel bar grows by about 12 millionths of its length for each degree Celsius that it gets hotter. A millionth is one part out of ten lakh.",
-   "description": "Take a steel ruler one metre long and make it 10 degrees Celsius hotter. It grows by about a tenth of a millimetre, which is about the thickness of a sheet of paper. Now take a railway rail 13 metres long. On a winter dawn the rail may be at 10 degrees Celsius. In the summer afternoon sun it can reach 60 degrees. That is 50 degrees hotter, and the rail grows by about 8 millimetres. A whole kilometre of rail would grow by about 60 centimetres. So the longer the thing, the more the small change matters.",
+   "description": "Take a steel ruler one metre long and make it 10 degrees Celsius hotter. It grows by about a tenth of a millimetre, which is about the thickness of a sheet of paper. Now take a railway rail 13 metres long. On a winter dawn the rail may be at 10 degrees Celsius. In the summer afternoon sun it can reach about 60 degrees. That is 50 degrees hotter, and the rail grows by about 8 millimetres. A whole kilometre of rail would grow by about 60 centimetres. So the longer the thing, the more the small change matters.",
    "examples": [
     "The sum for the rail: 13 metres times 12 millionths times 50 degrees comes to about 0.008 metres, which is 8 millimetres.",
     "A steel bridge 500 metres long, heated by 40 degrees Celsius, grows by about 24 centimetres.",
-    "The Eiffel Tower in Paris is made of iron. It stands more than 10 centimetres taller on a hot summer day than on a cold winter day."
+    "The Eiffel Tower in Paris is made of iron. Estimates say it stands roughly 10 to 15 centimetres taller on a hot summer day than on a cold winter day. Nobody measures it every day, so this is an estimate."
    ],
    "perspectives": [],
    "one_view": "These are measured numbers that engineers use every day, so there is one view.",
@@ -202,7 +202,7 @@
    "description": "Stretch a balloon over the mouth of an empty plastic bottle. The bottle is full of air. A grown-up stands the bottle in a bowl of hot water. The air inside expands, pushes into the balloon and lifts it. In cold water the air contracts, and the balloon goes limp. Air heated from 20 to 60 degrees Celsius grows by about one part in seven. That is hundreds of times more than steel. There is a surprise here. Solids and liquids each expand by their own amount, but gases all expand by the same share.",
    "examples": [
     "A hot-air balloon rises because the heated air inside has expanded. A balloonful of hot air is lighter than the same balloonful of cool air.",
-    "A puri puffs up mostly for a different reason. Water in the dough turns into steam, and steam takes up far more room than the water did.",
+    "A puri puffs up mostly for a different reason, by the usual account. Water in the dough turns into steam, and steam takes up far more room than the water did.",
     "A football left in a cold room overnight feels softer in the morning, because the air inside has contracted."
    ],
    "perspectives": [
@@ -366,7 +366,7 @@
    "concept": "The same rule at the size of the Earth: a hotter sea stands higher",
    "status": "defined",
    "definition": "Sea water expands when it gets hotter, like any other liquid. Because the sea is so deep, a tiny share of expanding raises its surface.",
-   "description": "The sea is about 4 kilometres deep on average. If its upper layers get even a little hotter, the water takes up more room, and the only way to go is up. The level of the sea has risen by about 20 centimetres since the year 1900. Scientists who measure it say that a large part of the recent rise comes from sea water expanding. Much of the rest comes from ice on land melting and running into the sea. So the change that loosens a jar lid in a kitchen also acts on the whole ocean.",
+   "description": "The sea is nearly 4 kilometres deep on average. If its upper layers get even a little hotter, the water takes up more room, and the only way to go is up. The level of the sea has risen by about 20 centimetres since the year 1900. Scientists who measure it say that about a third of the rise comes from sea water expanding. Most of the rest comes from ice on land melting and running into the sea. So the change that loosens a jar lid in a kitchen also acts on the whole ocean.",
    "examples": [
     "Tide gauges, which are measuring posts in harbours such as Mumbai, Kochi and Chennai, have recorded the sea's level for many decades.",
     "Since the 1990s, satellites have measured the height of the sea surface from space."
@@ -630,30 +630,12 @@
   "note": "Written on paper only and not tried. Main investigation: chill an empty 1-litre plastic bottle in the fridge for about 15 minutes, stretch a balloon that has been blown up once over its mouth, then a grown-up stands the bottle in a bowl of hot water and later in a bowl of cold water with ice. The balloon should stand up in the hot bowl and go limp in the cold bowl. The water should be hot from the tap or a vessel, too hot to keep a hand in, and never boiling, because boiling water can soften a plastic bottle and can scald. Only a grown-up pours and moves hot water. The lift of the balloon is modest, so the backup is a wet coin laid on the mouth of the chilled bottle, which should click as hands heat the air, or a soap film across the mouth, which should bulge. The stuck lid and stuck tumblers are grown-up demonstrations. No test uses glass for hot water, a flame or mains electricity. The rubber band and the ball and ring are described and not done.",
   "main_investigation": "Bottle, Balloon and Two Bowls: does the same air take up more room when hot?",
   "verify": [
-   "Steel expands about 12 millionths per degree Celsius, aluminium about 23, brass about 19, ordinary glass about 9, borosilicate glass about 3, invar about 1.",
-   "A common rail length on Indian Railways is 13 metres, and rails in sun can reach about 60 degrees Celsius.",
-   "The Eiffel Tower is more than 10 centimetres taller in summer heat than in winter cold.",
-   "The ball and ring demonstration is credited to Willem 's Gravesande, early 1700s.",
-   "Lavoisier and caloric in the 1780s. Rumford's cannon boring in Munich in 1798. Joule's paddle experiments in the 1840s.",
-   "Feynman's statement that physics has no knowledge of what energy is.",
-   "John Harrison and the first bimetallic strip in the 1750s, and his two-metal pendulum.",
-   "Water expands about 4 percent between 4 and 100 degrees Celsius. Ice takes about 9 percent more room than water. Water is densest at about 4 degrees Celsius.",
-   "A gas expands by about 1 part in 273 per degree. Jacques Charles about 1787 and Gay-Lussac 1802.",
-   "A puri puffs mainly because of steam.",
-   "Otto Schott and borosilicate glass in Jena in the 1880s, expanding about a third as much as ordinary glass.",
-   "Long welded rails are used on main lines of Indian Railways and are fixed at a chosen temperature.",
-   "An aluminium wire 100 metres long grows about 7 centimetres for 30 degrees.",
-   "The Howrah Bridge is a riveted bridge.",
-   "A stretched rubber band contracts when heated. Zirconium tungstate shrinks when heated and was studied in the 1990s.",
-   "David Griggs's 1936 laboratory test on granite and Martha-Cary Eppes's field studies of boulders since about 2010.",
-   "Sea level has risen about 20 centimetres since 1900, with a large share of the recent rise from sea water expanding. The average depth of the sea is about 4 kilometres.",
-   "The Vaisheshika view that heat acts on the smallest parts and the Nyaya view that heat acts on the whole pot, and that both are more than 1,500 years old.",
-   "The 1889 metre bar was defined at 0 degrees Celsius. Steel tapes are marked for 20 degrees Celsius. The metre has been defined by light since 1983.",
-   "Guillaume found invar in 1896, with about 36 percent nickel, and received the Nobel Prize in Physics in 1920.",
-   "Concorde grew by more than 15 centimetres in flight.",
-   "Wilhelm Röntgen proposed in 1892 that water is a mixture of two arrangements.",
-   "Galileo's thermoscope in about 1600, Santorio's scale, and the sealed Florentine thermometers of about 1654.",
-   "The sayings credited to Heraclitus, the Buddha's teaching of anicca, and the Jain teaching of anekantavada are paraphrased and no verse is cited."
+   "Checked 2026-12-03: unverified, rails in Indian summer sun can reach about 60 degrees Celsius (text now says 'about 60'; the 13 m rail length is confirmed by the IRICEN long welded rail manual).",
+   "Checked 2026-12-03: unverified, the Eiffel Tower height change between winter and summer: one source gives 12 to 15 centimetres, the tower's own site says a few millimetres (text now says 'roughly 10 to 15 centimetres' and 'an estimate').",
+   "Checked 2026-12-03: unverified, a puri puffs mainly because of steam (text says 'by the usual account').",
+   "Checked 2026-12-03: unverified, the Vaisheshika view that heat acts on the smallest parts and the Nyaya view that heat acts on the whole pot (text gives no date, only 'many centuries ago').",
+   "Checked 2026-12-03: unverified, Lavoisier and caloric in the 1780s.",
+   "Checked 2026-12-03: unverified, the sayings credited to Heraclitus, the Buddha's teaching of anicca, and the Jain teaching of anekantavada are paraphrased and no verse is cited."
   ],
   "flashcard_words": [
    "expand",

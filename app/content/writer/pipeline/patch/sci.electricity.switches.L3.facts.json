@@ -1,0 +1,30 @@
+{
+ "unit": "sci.electricity.switches.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "An ordinary wall switch is usually on when its lower half is pressed in. Many people learn 'down is on' as children."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "An ordinary wall switch is usually on when it is flipped up. Both customs work equally well. The electricity follows the loop and is not affected by which way people agreed to mount the switch."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.art",
+   "value": "A fingertip holding a phone chip, with a zoom-in showing a grid of tiny identical switches and a note 'hundreds to over a thousand crore'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.1",
+   "value": "In a wire, the electrons drift very slowly, far slower than you walk. The loop responds at once because all the electrons start together."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in a block of flats in Kozhikode, Kerala. The people and the building are imagined. What is real: a stair light with two two-way switches is on when both switches touch the same wire, each flip of either switch changes the light, wall switches are usually on when down in India and usually on when up in the United States, and only an electrician opens a switch, with the main switch off."
+  }
+ ]
+}

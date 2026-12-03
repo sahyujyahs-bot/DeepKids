@@ -139,8 +139,8 @@ Put two paper clip switches one after the other in the loop. The bulb lights onl
 A stair light often has one switch at the bottom and one at the top. Either switch can turn the light on or off, whatever the other is doing. Each switch is like a see-saw that touches one of two wires running between them. If both switches touch the same wire, the loop is complete and the light is on. If they touch different wires, the loop has a gap. So flipping either switch always changes the light. With these switches, the position of one switch alone tells you nothing about the light.
 - e.g. A bedroom light with one switch at the door and another beside the bed is wired this way.
 - e.g. You can model it with small cells: two card see-saws of foil, two foil 'traveller' strips between them, a cell and a bulb.
-- **Electricians in India, Britain and Australia:** An ordinary wall switch is on when its lower half is pressed in. Many people learn 'down is on' as children.
-- **Electricians in the United States and Canada:** An ordinary wall switch is on when it is flipped up. Both customs work equally well. The electricity follows the loop and is not affected by which way people agreed to mount the switch.
+- **Electricians in India, Britain and Australia:** An ordinary wall switch is usually on when its lower half is pressed in. Many people learn 'down is on' as children.
+- **Electricians in the United States and Canada:** An ordinary wall switch is usually on when it is flipped up. Both customs work equally well. The electricity follows the loop and is not affected by which way people agreed to mount the switch.
 ### The wall socket pushes roughly 150 times harder than one AA cell, so hands stay off · *defined*
 **Definition:** The volt is the unit for how hard a source pushes electric current. An AA cell pushes with 1.5 volts. The mains supply in Indian homes pushes with roughly 230 volts.
 
@@ -214,7 +214,7 @@ A switch seems to be purely on or off. Look closer, and for a tiny moment the co
 
 When your switch is closed, electrons drift round the loop. They move because each one carries electric charge, and the cell pushes on charge. Scientists use the word charge for whatever it is that makes this push and pull happen. They can measure it very exactly. Every electron carries the same tiny amount, first measured by Robert Millikan and his student Harvey Fletcher in about 1909. But why there is charge at all, and why it comes in that one fixed amount, no theory yet explains. So what is it that your paper clip is holding back?
 - e.g. A rubbed balloon sticks to a wall because rubbing has moved some charge onto the balloon.
-- e.g. In a wire, the electrons drift very slowly, about as fast as a snail. The loop responds at once because all the electrons start together.
+- e.g. In a wire, the electrons drift very slowly, far slower than you walk. The loop responds at once because all the electrons start together.
 - **Physicists who use charge every day:** Charge is defined by what it does. If we can predict every push and pull exactly, that is all a definition needs to give.
 - **Physicists and philosophers who ask what things are:** Knowing what charge does is not the same as knowing what it is. Why this property exists, and why in fixed amounts, is a real unanswered question and may point to something deeper.
 
@@ -273,7 +273,7 @@ In the test you looked for the one switch that lit the bulb, and could not find 
 - *big:* India says down is on, and America says up is on. Which other rules that feel like laws of nature are really only habits people agreed on? (hint: Look at the side of the road people drive on, the colours of traffic lights and the days of the week.)
 
 ## Story: The Stair Switch That Could Not Say On or Off
-*A made-up story set in a block of flats in Kozhikode, Kerala. The people and the building are imagined. What is real: a stair light with two two-way switches is on when both switches touch the same wire, each flip of either switch changes the light, wall switches are on when down in India and on when up in the United States, and only an electrician opens a switch, with the main switch off.*
+*A made-up story set in a block of flats in Kozhikode, Kerala. The people and the building are imagined. What is real: a stair light with two two-way switches is on when both switches touch the same wire, each flip of either switch changes the light, wall switches are usually on when down in India and usually on when up in the United States, and only an electrician opens a switch, with the main switch off.*
 
 Rafi, who was eight, lived on the ground floor of Jasmine Apartments in Kozhikode. The stairs had one light, halfway up. There was a switch for it at the bottom and another at the top, outside Ammini teacher's door. Rafi had one firm rule about switches. Down is on. Up is off.
 

@@ -170,11 +170,11 @@
    "perspectives": [
     {
      "who": "Electricians in India, Britain and Australia",
-     "explanation": "An ordinary wall switch is on when its lower half is pressed in. Many people learn 'down is on' as children."
+     "explanation": "An ordinary wall switch is usually on when its lower half is pressed in. Many people learn 'down is on' as children."
     },
     {
      "who": "Electricians in the United States and Canada",
-     "explanation": "An ordinary wall switch is on when it is flipped up. Both customs work equally well. The electricity follows the loop and is not affected by which way people agreed to mount the switch."
+     "explanation": "An ordinary wall switch is usually on when it is flipped up. Both customs work equally well. The electricity follows the loop and is not affected by which way people agreed to mount the switch."
     }
    ],
    "art": "A staircase with a switch at the bottom and one at the top, joined by a red wire and a blue wire, and each switch drawn as a see-saw touching one of them.",
@@ -283,7 +283,7 @@
      "explanation": "They showed that a semiconductor crystal could do more than detect. A small current could control a larger one, so the crystal could act as a switch and as an amplifier, which makes a weak signal stronger."
     }
    ],
-   "art": "A fingertip holding a phone chip, with a zoom-in showing a grid of tiny identical switches and a note 'several hundred crore'.",
+   "art": "A fingertip holding a phone chip, with a zoom-in showing a grid of tiny identical switches and a note 'hundreds to over a thousand crore'.",
    "context": "This card follows the switch down to the transistor, the tiny switch inside phones and computers."
   },
   {
@@ -359,7 +359,7 @@
    "description": "When your switch is closed, electrons drift round the loop. They move because each one carries electric charge, and the cell pushes on charge. Scientists use the word charge for whatever it is that makes this push and pull happen. They can measure it very exactly. Every electron carries the same tiny amount, first measured by Robert Millikan and his student Harvey Fletcher in about 1909. But why there is charge at all, and why it comes in that one fixed amount, no theory yet explains. So what is it that your paper clip is holding back?",
    "examples": [
     "A rubbed balloon sticks to a wall because rubbing has moved some charge onto the balloon.",
-    "In a wire, the electrons drift very slowly, about as fast as a snail. The loop responds at once because all the electrons start together."
+    "In a wire, the electrons drift very slowly, far slower than you walk. The loop responds at once because all the electrons start together."
    ],
    "perspectives": [
     {
@@ -461,7 +461,7 @@
   "title": "The Stair Switch That Could Not Say On or Off",
   "mins": 8,
   "read_aloud": true,
-  "note": "A made-up story set in a block of flats in Kozhikode, Kerala. The people and the building are imagined. What is real: a stair light with two two-way switches is on when both switches touch the same wire, each flip of either switch changes the light, wall switches are on when down in India and on when up in the United States, and only an electrician opens a switch, with the main switch off.",
+  "note": "A made-up story set in a block of flats in Kozhikode, Kerala. The people and the building are imagined. What is real: a stair light with two two-way switches is on when both switches touch the same wire, each flip of either switch changes the light, wall switches are usually on when down in India and usually on when up in the United States, and only an electrician opens a switch, with the main switch off.",
   "text": [
    "Rafi, who was eight, lived on the ground floor of Jasmine Apartments in Kozhikode. The stairs had one light, halfway up. There was a switch for it at the bottom and another at the top, outside Ammini teacher's door. Rafi had one firm rule about switches. Down is on. Up is off.",
    "On Sunday his cousin Leena, who was ten, came to stay from Chicago. At dusk Rafi pressed the bottom switch down, and the stair light came on. Leena ran up to the top landing and flipped the switch there. The light went out.",
@@ -587,33 +587,13 @@
   "note": "Written on paper only and not tried. Every hands-on idea uses AA or D cells of 1.5 volts, foil or bell wire, and a 1.5 volt torch bulb or a small LED with two cells. Nothing uses a wall socket, a plug, a charger or any mains-powered thing, and no step asks a child to open or touch the inside of a wall switch. Foil strips should be folded three or four times and pressed on firmly with tape, because loose foil is the usual reason a bulb stays dark. Backups if the bulb does not light: press each joint, try a fresh cell, check that the bulb is a 1.5 volt torch bulb, and turn an LED round. Never join a cell's two ends with foil alone. Use AA cells and not button cells, which are a swallowing danger for children under five, as are split pins and paper clips. The stair-light model with two see-saw switches is fiddly and is best as an optional extra. The shock steps are to be read aloud and never acted out near a real socket.",
   "main_investigation": "Two Switches, One Bulb: does the place of a switch matter, and what do two switches do in a row and side by side?",
   "verify": [
-   "Mains supply in Indian homes is about 230 volts, and an AA cell is 1.5 volts.",
-   "112 is India's single emergency number.",
-   "First steps for electric shock: do not touch, switch off the main switch, push clear with a dry wooden stick, call for help.",
-   "A leakage circuit breaker opens in a small fraction of a second when outgoing and returning currents differ.",
-   "Graphite in a pencil core conducts well enough to light a small bulb with one or two AA cells. This may be weak with a long or hard pencil, so keep the pencil piece short.",
-   "Benjamin Franklin's picture of current from plus to minus in the 1740s, and J. J. Thomson's finding of the electron in 1897.",
-   "Wall switches are on when down in India, Britain and Australia and on when up in the United States and Canada.",
-   "Joseph Henry built an early relay in about 1835.",
-   "The transistor was made in 1947 at Bell Laboratories by Bardeen, Brattain and Shockley.",
-   "A phone's main chip holds several hundred crore transistors.",
-   "J. C. Bose used galena crystals to detect radio waves around 1900.",
-   "Claude Shannon's 1937 thesis, Akira Nakashima's papers of the mid 1930s, and George Boole's book of 1854.",
-   "Pingala listed patterns of short and long syllables. His dates are uncertain.",
-   "Leibniz wrote on counting with 0 and 1 in 1703 and linked it to the 64 figures of the Chinese Book of Changes.",
-   "Jacob and Monod, 1961, on the milk sugar genes of E. coli.",
-   "A Venus flytrap shuts when trigger hairs are touched twice within about 20 to 30 seconds.",
-   "Barbara McClintock's work on maize in the 1940s and her later Nobel Prize.",
-   "Bose measured electrical signals in plants in the early 1900s.",
-   "Gagliano's 2014 touch-me-not experiments and Taiz's 2019 criticism.",
-   "John Wheeler's 'it from bit', about 1990.",
-   "Millikan and Fletcher measured the electron's charge in about 1909.",
-   "Electrons in a wire drift about as slowly as a snail.",
-   "Hodgkin and Huxley, 1952. Neher and Sakmann, 1976. John Gurdon, 1962.",
-   "Vasily Petrov and Humphry Davy and the electric arc, around 1800.",
-   "McCulloch and Pitts, 1943.",
-   "John Henry Holmes's quick-break switch, Newcastle, 1884. Volta's battery, 1800.",
-   "The Tao Te Ching passage on the hub and the pot, the Buddha's formula of dependent arising, and Thich Nhat Hanh's sheet of paper in The Heart of Understanding, 1988, are paraphrased and no verse is cited."
+   "Checked 2026-12-03: unverified, graphite from a pencil core conducts well enough to light a small bulb (text says it may light dimly or not at all).",
+   "Checked 2026-12-03: unverified, Franklin's picture of current from plus to minus in the 1740s, and J. J. Thomson's finding of the electron in 1897.",
+   "Checked 2026-12-03: unverified, wall switches are on when down in India, Britain and Australia and on when up in the United States and Canada (text now says 'usually').",
+   "Checked 2026-12-03: unverified, Pingala listed patterns of short and long syllables; his dates are uncertain (text says 'perhaps about 2,200 years ago').",
+   "Checked 2026-12-03: unverified, Lincoln Taiz's 2019 criticism of Gagliano's touch-me-not experiments (Gagliano 2014 is confirmed).",
+   "Checked 2026-12-03: unverified, John Henry Holmes's quick-break switch, Newcastle, 1884.",
+   "Checked 2026-12-03: unverified, the Tao Te Ching passage on the hub and the pot, the Buddha's formula of dependent arising, and Thich Nhat Hanh's sheet of paper in The Heart of Understanding, 1988, are paraphrased and no verse is cited."
   ],
   "flashcard_words": [
    "switch",
