@@ -973,7 +973,7 @@
    "term": "Trait",
    "meaning": "A feature of a living being, such as height or flower colour.",
    "example": "Most traits result from many genes acting together with the surroundings.",
-   "art": "A plant with a label pointing to its leaf colour."
+   "art": "A plant with a label pointing to the leaf colour."
   },
   {
    "term": "Biological parent",
@@ -1052,6 +1052,12 @@
    "meaning": "We use the word life for the things living beings do, such as grow, copy themselves and respond to the world. Science has no agreed final definition of life. Viruses sit right on the edge of every definition offered. What would you test to decide if something is alive?",
    "example": "A seed, a crow, a mushroom and a bacterium are all alive, and a virus is an open question.",
    "art": "A seed, a bird and a virus drawn in a row with a question mark by the last."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid natural material that is found in rocks and the ground.",
+   "example": "Salt and quartz are minerals.",
+   "art": "A few shiny crystals of different shapes on a table."
   }
  ],
  "activities": [
@@ -1079,7 +1085,7 @@
     {
      "day": 1,
      "mins": 20,
-     "what": "Write all the one-base, two-base and three-base words from the four letters A, T, G and C, and count them."
+     "what": "Write all the one-base, two-base and three-base words from A, T, G and C. Count them."
     }
    ],
    "record": "Write the three counts and the sums. Write one sentence on which word length is enough to name 20 amino acids and a stop.",
@@ -1101,7 +1107,7 @@
     {
      "id": "a1s1",
      "mins": 5,
-     "do": "Write the four bases in a column: A, T, G, C. Count them. A cell needs to name 20 kinds of amino acid and also a stop signal. Can single bases do it?",
+     "do": "Write the four bases in a column: A, T, G, C. Count them. A cell needs names for 20 kinds of protein unit and also a stop signal. Can single bases do it?",
      "say": "How many things can four letters name if you use one at a time?",
      "kid": "Write the four bases. How many things can one base name?",
      "adult": false,
@@ -1118,7 +1124,7 @@
     {
      "id": "a1s2",
      "mins": 8,
-     "do": "Now write all the two-base words in a grid. Start with AA, AT, AG, AC. Then TA, TT, TG, TC, and so on. Count them. Work out 4 × 4 as well.",
+     "do": "Now write all the two-base words in a grid. Start with AA, AT, AG, AC. Then do TA, TT, TG, TC. Carry on the same way to CC. Count them. Work out 4 × 4 as well.",
      "say": "Each of the four letters can follow each of the four letters. How many words is that?",
      "kid": "Write all two-base words. Count them.",
      "adult": false,
@@ -1186,8 +1192,8 @@
    "record": "Write the chain of amino acids in order. Write the DNA strand that the messenger RNA was copied from.",
    "setup": [
     {
-     "art": "A paper strip with the letters A U G G G C A A A C C C G A A U G G U A A.",
-     "caption": "1. Copy this messenger RNA onto a strip: A U G G G C A A A C C C G A A U G G U A A."
+     "art": "A paper strip with the letters AUGGGCAAACCCGAAUGGUAA.",
+     "caption": "1. Copy this messenger RNA onto a strip: AUGGGCAAACCCGAAUGGUAA."
     },
     {
      "art": "The strip with three-letter groups circled and a small table of codons beside it.",
@@ -1202,8 +1208,8 @@
     {
      "id": "a2s1",
      "mins": 5,
-     "do": "Write this messenger RNA on a strip: A U G G G C A A A C C C G A A U G G U A A. Draw circles round the groups of three bases. Here is a small part of the real codon table. AUG means methionine and start. GGC means glycine. AAA means lysine. CCC means proline. GAA means glutamic acid. UGG means tryptophan. UAA means stop.",
-     "say": "A ribosome reads messenger RNA three bases at a time. Each group of three is a codon.",
+     "do": "Write this messenger RNA on a strip: AUGGGCAAACCCGAAUGGUAA. Draw circles round the groups of three bases. Look at the small codon table in the notes.",
+     "say": "A ribosome reads messenger RNA three bases at a time. Each group of three is a codon. Here is a small part of the real codon table. AUG means methionine and start. GGC means glycine. AAA means lysine. CCC means proline. GAA means glutamic acid. UGG means tryptophan. UAA means stop.",
      "kid": "Write the strip. Circle the groups of three. Look at the table.",
      "adult": false,
      "ask": [
@@ -1215,12 +1221,12 @@
        ]
       }
      ],
-     "parent": "The table is a small part of the real genetic code. A real cell has all 64 codons, and 61 of them stand for amino acids."
+     "parent": "The table in the words above is a small part of the real genetic code. A real cell has all 64 codons, and 61 of them stand for amino acids."
     },
     {
      "id": "a2s2",
      "mins": 8,
-     "do": "Read each codon in order. For each one, thread a bead of its colour. Start at AUG and stop at UAA. Write the name of each amino acid below its codon.",
+     "do": "Read each codon in order. For each one, thread a bead of its colour. Start at AUG and stop at UAA. Write the name of each unit below its codon.",
      "say": "Be the ribosome. Read a codon, add an amino acid. Stop at the stop codon.",
      "kid": "Read each codon. Thread a bead. Stop at UAA.",
      "adult": false,
@@ -1237,7 +1243,7 @@
     {
      "id": "a2s3",
      "mins": 7,
-     "do": "Now work backwards. The messenger RNA was built along one strand of DNA using the pairing rule, with U where the DNA has A. Write the DNA strand it was built along. A pairs with T, U pairs with A, G pairs with C.",
+     "do": "Now work backwards. The messenger RNA was built along one strand of DNA using the pairing rule, with U where the DNA has A. Write the DNA strand that the messenger RNA was built along. A pairs with T, U pairs with A, G pairs with C.",
      "say": "Messenger RNA is a copy of one side of a gene. What did the DNA say?",
      "kid": "Write the DNA strand the messenger RNA was copied from.",
      "adult": false,
@@ -1259,7 +1265,7 @@
    "title": "DNA, surroundings or both? Sort twelve things",
    "mins": 15,
    "days": 1,
-   "context": "In this activity you sort things about living beings into those shaped mostly by DNA, those shaped mostly by surroundings and learning, and those shaped by both. You find out that DNA does not decide everything.",
+   "context": "In this activity you sort things about living beings into three piles. One is shaped mostly by DNA, one by surroundings and learning, and one by both. You find out that DNA does not decide everything.",
    "materials": [
     {
      "item": "twelve small slips of paper",
@@ -1444,7 +1450,7 @@
     {
      "id": "a4s3",
      "mins": 8,
-     "do": "One person hides one of the three shapes behind a card so that only the shadow shows, and the other draws the shadow and guesses the shape. Swap and play three times. Then read this together. Rosalind Franklin did not use shadows. She used X-rays, and the pattern DNA made was in the form of an X. A helix scatters X-rays into such a pattern.",
+     "do": "One person hides one of the three shapes behind a card so that only the shadow shows. The other draws the shadow and guesses the shape. Swap and play three times. Then read this together. Rosalind Franklin did not use shadows. She used X-rays, and the pattern DNA made was in the form of an X. A helix scatters X-rays into such a pattern.",
      "say": "A shape can be guessed from its pattern, even when you cannot see it. Franklin and Gosling did this with DNA.",
      "kid": "Guess the hidden shape from its shadow. Swap and play three times.",
      "adult": false,
@@ -1495,7 +1501,7 @@
     {
      "day": 1,
      "mins": 20,
-     "what": "Take two cuttings from one plant, put one in water on the bright sill and one in water in the dim corner, and measure and draw them."
+     "what": "Take two cuttings from one plant. Put one in water on the bright sill and one in the dim corner. Measure and draw them."
     },
     {
      "day": 4,
@@ -1591,7 +1597,7 @@
        ]
       }
      ],
-     "parent": "If a day is missed, do it the next day. If a cutting is turning slimy or brown, replace it with a new cutting and write the date.",
+     "parent": "If a day is missed, do it the next day. If a cutting is turning slimy or brown, replace the cutting with a new one and write the date.",
      "wait": "Do this on day 8"
     },
     {
@@ -1907,19 +1913,19 @@
   },
   {
    "text": "Ask a pharmacist to show you a box of insulin. Look for the words that say it is human insulin made in bacteria or yeast. A human gene was placed in those cells, and the cells make the insulin.",
-   "art": "A pharmacy counter with an insulin pen and a small drawing of a cell making it."
+   "art": "A pharmacy counter with an insulin pen and a small drawing of a cell making insulin."
   }
  ],
  "applications": [
   "Insulin for people with diabetes is made by bacteria or yeast that carry the human insulin gene. Because nearly all life uses the same genetic code, those cells can read the human gene.",
-  "DNA fingerprinting was brought into use in India in the late 1980s by Lalji Singh in Hyderabad. Wildlife scientists also use DNA in droppings to identify individual tigers and elephants without disturbing them.",
+  "Courts and police use DNA fingerprints to match samples. The method compares short stretches of DNA that vary between people.",
   "Gene editing treatments made with CRISPR are approved in several countries for sickle cell disease. The editing changes chosen bases in a person's own blood cells.",
-  "Vaccines made of messenger RNA were first widely used in 2020. They give cells a messenger RNA that makes one harmless piece of a virus, so the body can learn to recognise it.",
-  "Doctors read the DNA of some people with rare illnesses to find the cause. Today a machine can read a genome in about a day.",
-  "Banana farmers grow new plants from cuttings of old ones, so each new plant has the same DNA as the plant it came from.",
+  "Many hospitals in India use DNA tests to find the bacteria that cause tuberculosis and to check whether a common medicine will work.",
+  "Doctors read the DNA of some people with rare illnesses to look for the cause, and the answer can guide the treatment.",
+  "Banana farmers grow new plants from cuttings of old ones, so each new plant has the same DNA as the plant that gave the cutting.",
   "Many antibiotics work by jamming the ribosomes of bacteria and leaving human ribosomes alone. This is why a doctor prescribes them only when needed."
  ],
- "ask_kids": "A plant and a cutting from it have the same DNA. If they grow in different places, why might they not look the same? What would you check?",
+ "ask_kids": "A plant and a cutting taken from that plant have the same DNA. If they grow in different places, why might they not look the same? What would you check?",
  "jokes": [
   {
    "j": "Why do DNA strands make such good partners?",
@@ -1938,8 +1944,8 @@
    "a": "'Please stop copying me.'"
   },
   {
-   "j": "How did the DNA ladder pass its exam?",
-   "a": "It had all the right pairs."
+   "j": "How did the ladder pass the exam?",
+   "a": "All the pairs were right."
   },
   {
    "j": "Why did the bacterium have such a busy birthday?",
@@ -1950,7 +1956,7 @@
    "a": "Because U was already on the list."
   },
   {
-   "j": "How does one strand of DNA introduce itself to another?",
+   "j": "How does a strand of DNA say hello to another strand?",
    "a": "'Hello, I think we are a perfect match.'"
   },
   {
@@ -2058,7 +2064,7 @@
    "t": "mcq",
    "p": "Why can a cell rebuild a whole DNA ladder from one strand alone?",
    "opts": [
-    "Each base pairs with only one partner, so each strand fixes the other",
+    "Each base has one partner, so each strand fixes the other",
     "The cell keeps a master copy somewhere else",
     "The two strands are always identical"
    ],
@@ -2188,7 +2194,7 @@
   },
   {
    "t": "truefalse",
-   "p": "True or false: Because DNA is called a code, someone must have written it.",
+   "p": "True or false: Because DNA is called a code, someone must have written the code.",
    "a": false,
    "why": "False. 'Code' is a comparison borrowed from human writing. Nobody wrote DNA and nobody reads DNA. Molecules fit together by shape and attraction.",
    "outcome": 3
@@ -2373,7 +2379,7 @@
       }
      ],
      "ask": "Which view would you take, and what would you test?",
-     "a": "Answers vary. A strong answer says that DNA is passed on and does a lot, that cells and surroundings decide which genes are used, and that scientists still argue where to stand when explaining life.",
+     "a": "Answers vary. DNA is passed on and does a lot. Cells and surroundings decide which genes are used. Scientists still argue where to stand when explaining life.",
      "why": "No view is marked right. This is an argument about where to look when explaining life.",
      "outcome": 4
     },
@@ -2430,7 +2436,7 @@
     },
     {
      "t": "mcq",
-     "p": "A messenger RNA reads A U G, G G C, U A A. The ribosome stops at U A A. How many amino acids are joined?",
+     "p": "The messenger RNA reads AUG, GGC, UAA. A ribosome stops at UAA. How many amino acids are joined?",
      "opts": [
       "2",
       "3",
@@ -2472,7 +2478,7 @@
       "DNA opens at one gene",
       "Messenger RNA is built along one strand",
       "Messenger RNA leaves the nucleus",
-      "A ribosome reads it three bases at a time",
+      "A ribosome reads the messenger RNA three bases at a time",
       "Amino acids are joined into a chain that folds"
      ],
      "why": "The DNA stays in the nucleus. The messenger RNA carries the copy out, and the ribosome builds the chain that folds into a protein.",
@@ -2621,9 +2627,9 @@
     },
     {
      "t": "truefalse",
-     "p": "A virus can make its own proteins when it is alone.",
+     "p": "Viruses can make proteins on their own.",
      "a": false,
-     "why": "False. A virus has no ribosomes and cannot make proteins alone. It uses the machinery of a living cell.",
+     "why": "False. Viruses have no ribosomes and cannot make proteins alone. They use the machinery of a living cell.",
      "outcome": 2
     },
     {
@@ -2640,7 +2646,7 @@
      "t": "write",
      "p": "Explain why most mutations do nothing.",
      "lines": 3,
-     "a": "Answers vary. A good answer says that a mutation is a change in the order of bases, that many fall in stretches where a change makes no difference, and that a few cause harm or help.",
+     "a": "Answers vary. A mutation is a change in the order of bases. Many fall in stretches where a change makes no difference. A few cause harm or help.",
      "why": "A strong answer says where a change falls decides its effect.",
      "outcome": 4
     },
@@ -2702,7 +2708,7 @@
        "says": "Only a small part of human DNA codes for proteins, and much of the rest is repeats and old viruses, so most has no function."
       },
       {
-       "who": "The ENCODE project team, which reported in 2012 that about 80 bases in 100 show some chemical activity",
+       "who": "The ENCODE project team, which reported in 2012 that about four in five bases show some chemical activity",
        "says": "Much of the DNA outside genes has switches and other jobs, so little is junk."
       }
      ],
@@ -2714,7 +2720,7 @@
     {
      "t": "draw",
      "p": "Draw a DNA ladder with 4 rungs in which one rung has a copying mistake. Show what happens when it is copied.",
-     "a": "A ladder with one rung where two bases do not pair by the rule, then two new ladders after copying in which the mistake is passed on.",
+     "a": "A ladder with one rung where two bases do not pair by the rule. Then two new ladders after copying, in which the mistake is passed on.",
      "why": "A mistake in one strand is copied, because each new strand is built along the old one.",
      "outcome": 1
     },
@@ -2766,7 +2772,7 @@
      "t": "write",
      "p": "Pick one question from this lesson that nobody can answer yet. Say how someone could start to look.",
      "lines": 4,
-     "a": "Answers vary. A good answer names an open question, such as how the first DNA or RNA arose, or whether viruses are alive. Then it gives a way to look, such as a test with RNA that copies itself.",
+     "a": "Answers vary. A good answer names an open question, such as how the first DNA or RNA arose, or whether viruses are alive. Then it gives a way to look, such as a test with RNA that can make copies of RNA.",
      "why": "A strong answer says what would count as evidence, not only what the answer might be.",
      "outcome": 3
     }
@@ -2820,7 +2826,7 @@
    [
     "Bacteria have a nucleus.",
     false,
-    "A bacterium has no nucleus, and its DNA floats in the cell as a closed loop."
+    "Bacteria have no nucleus, and their DNA floats in the cell as a closed loop."
    ],
    [
     "RNA is usually a single strand.",
@@ -2969,7 +2975,7 @@
    ],
    "safety": "A grown-up does the cutting.",
    "record": "Fill in the table for the 12 rungs. Write which strips are old and which are new in each ladder. Then write one sentence each for what you think, what you saw, and why.",
-   "context": "In this experiment you build a paper model of DNA and cut it down the middle. You find out whether each half is enough to rebuild the whole, and what happens when a copy is made in a hurry.",
+   "context": "In this experiment you build a paper model of DNA and cut the model down the middle. You find out whether each half is enough to rebuild the whole, and what happens when a copy is made in a hurry.",
    "setup": [
     {
      "art": "A tall sheet of paper with a line down the middle and 12 rows of coloured boxes, each row with a left and a right box.",
@@ -3400,7 +3406,7 @@
        ]
       }
      ],
-     "think": "Why does a cell need to check its copying?"
+     "think": "Why does a cell need to check the copying?"
     }
    ]
   }
