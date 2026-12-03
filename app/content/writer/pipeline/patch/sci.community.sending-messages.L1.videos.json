@@ -1,0 +1,38 @@
+{
+ "unit": "sci.community.sending-messages.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Journey of a Letter",
+    "channel": "The Postal Museum",
+    "mins": 6,
+    "youtube": "8pFd8DLcPIY",
+    "why": "To follow a letter from the post box through the hands of the workers who carry it to a door."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Module 1.2 Greeting and salutations in Indian Sign Language",
+    "channel": "Indian Sign Language Research and Training Centre",
+    "mins": 2,
+    "youtube": "5vHmvYA8Z6Q",
+    "why": "To see people greet each other in Indian Sign Language, with the hands, face and body."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Does Radio Work?! The Secret of Invisible Waves (For Kids!)",
+    "channel": "Young Scientist",
+    "mins": 6,
+    "youtube": "snmjwqZh0gc",
+    "why": "To see how a voice can travel through the air as invisible waves and be heard on a radio far away."
+   }
+  }
+ ]
+}

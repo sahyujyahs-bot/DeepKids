@@ -1,0 +1,47 @@
+{
+ "unit": "sci.magnets.electromagnets.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "If anyone is hurt, call 112 first. Use only a 1.5-volt AA or D cell. Touch the wire to the cell for about 5 seconds, then rest for 30 seconds. Let go if anything feels hot. Keep pins and cells away from children under five."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "In any emergency, 112 comes first. Use one fresh 1.5-volt cell and keep each touch to 2 seconds, because this short wire path heats fast. Let go if the wire feels warm."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.safety",
+   "value": "For any emergency, call 112 first. The cell is the same small 1.5-volt one as in the Nail Magnet Test. Keep each touch to about 5 seconds and rest for 30 seconds. A grown-up handles the needles, whose points are sharp."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "Call 112 first if anything goes wrong. Only small 1.5-volt cells go in this crane, and each switch-on lasts about 5 seconds at most. Never connect the crane to a wall socket or an inverter. Let go of the wire if anything feels hot."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Your nail was a magnet because a current flowed. What flows inside a fridge magnet? In the 1820s Ampère guessed that every particle of iron holds a tiny current that circles for ever. Atoms do contain electrons, which carry charge and move. But in 1919, the Dutch physicist Hendrika van Leeuwen proved in her doctoral work that something was missing. Moving charges that obey the older laws of physics could give matter no lasting magnetism at all. In 1925 the missing part was found: each electron is itself a tiny magnet. Physicists named this property spin. In iron, the electrons of neighbouring atoms line up their spins, and the tiny magnets add. The name suggests a spinning ball, but an electron is not turning like a top in any ordinary sense. Why electrons have spin, nobody can say."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "Electromagnetism is the single force that includes both electric and magnetic effects. An electromagnetic wave is a pattern of changing electric and magnetic fields that travels through space. Light is such a wave."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Electric charges come singly, as plus or minus. Dirac showed that one single magnetic pole, anywhere, would explain why electric charge comes in whole units. Several theories of the early universe predict such particles."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "A light-sensitive molecule in birds' eyes responds to very weak magnetic fields in laboratory tests. Caged robins lose their sense of direction under certain colours of light. They also lose it when weak radio waves are switched on. This fits the idea."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

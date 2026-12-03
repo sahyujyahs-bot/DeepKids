@@ -1,0 +1,38 @@
+{
+ "unit": "sci.weather.clouds-and-rain.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What Are Clouds Made Of?",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "DigBbR3FeP8",
+    "why": "To see that a cloud is made of tiny drops or ice crystals, and how they stay up in the air."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "WHAT IS MONSOON? The Science of Monsoon - How does rainy weather happen? - How Monsoon affects India",
+    "channel": "Suppandi & Friends",
+    "mins": 5,
+    "youtube": "1Tl1qPIUkSw",
+    "why": "To see how the monsoon winds bring rain to India, and how the rain affects people's lives."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Step wells of India : historical water management",
+    "channel": "WildFilmsIndia",
+    "mins": 10,
+    "youtube": "NEJUBVKUMQo",
+    "why": "To see how old stepwells in India store rain and groundwater for people through the dry months."
+   }
+  }
+ ]
+}
