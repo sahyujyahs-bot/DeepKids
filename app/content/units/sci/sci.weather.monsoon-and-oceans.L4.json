@@ -699,7 +699,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is written on paper and has not been tried, so the deep truth says 'should'. The helper who writes the experiment must give a backup for a day with no sunshine: put both bowls in the fridge for 20 to 30 minutes and compare which cooled more. If a home has no dry sand, dry soil from a pot, rava or salt can stand in for land. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list.",
+  "note": "Deep fields only. The main investigation is written on paper and has not been tried, so the deep truth says 'should'. The helper who writes the experiment must give a backup for a day with no sunshine: put both bowls in the fridge for 20 to 30 minutes and compare which cooled more. If a home has no dry sand, dry soil from a pot, rava or salt can stand in for land. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list. Routine parts: the Land and Sea Bowls test (e1) is written as 30 minutes in the sun with a swap of places at 15 minutes, then 30 minutes in the shade, with the fridge as the backup for a day without sun. It has not been tried at home, so its results say 'usually'. The farmer's dice test (a3) uses invented scores and says so. The Year Line game cards (g1) fix each event to one month for the game.",
   "main_investigation": "The Land and Sea Bowls test: two identical steel bowls, one with a cup of dry sand and one with a cup of water, start at room temperature, stand in the same sunshine for 30 minutes and then in the shade for 30 minutes. The child guesses first, then compares them by touch or with a thermometer at the start, after the sun and after the shade.",
   "verify": [
    "Monsoon comes from the Arabic mausim, season.",
@@ -735,10 +735,2532 @@
    "Indian Ocean about 1 degree hotter over a hundred years. About 7 parts in 100 more vapour per degree. Roxy and colleagues 2017, threefold rise 1950 to 2015. Ramanathan and colleagues 2005.",
    "Cyclone seasons with two peaks. Arikamedu finds and Roman coin hoards. Cloud seeding experiment at Solapur. Quade and colleagues 1989.",
    "The famine of 1876 to 1878.",
-   "Tirukkural's chapter in praise of rain. The five fires teaching in the Chandogya Upanishad. The Tao Te Ching passage on water. Lovelock and Margulis in the 1970s."
+   "Tirukkural's chapter in praise of rain. The five fires teaching in the Chandogya Upanishad. The Tao Te Ching passage on water. Lovelock and Margulis in the 1970s.",
+   "Timeline game cards: purple frogs, winged termites, globe skimmers and kharif sowing counted as June events; heavy rain counted as July; the rough-weather fishing pause in the applications; cyclone peaks in May and in October and November.",
+   "The 2 to 3 week July break wilting crops; the 5 to 6 degrees per kilometre cooling used in a worksheet as given data."
   ],
   "flashcard_words": [
-   "monsoon", "season", "southwest", "northeast", "heat", "temperature", "air pressure", "low pressure", "high pressure", "Equator", "evaporation", "water vapour", "Somali jet", "Coriolis effect", "windward side", "rain shadow", "Western Ghats", "Arabian Sea branch", "Bay of Bengal branch", "onset", "active spell", "break", "low", "depression", "northeast monsoon", "rain belt", "Tibetan Plateau", "sea surface temperature", "fresh water", "ocean current", "Somali Current", "upwelling", "nutrient", "phytoplankton", "chakara", "El Niño", "La Niña", "drought", "flood", "Indian Ocean Dipole", "forecast", "long-range forecast", "average", "computer model", "kharif crop", "rain-fed land", "eri", "johad", "millet", "rain gauge", "traditional knowledge", "almanac", "migration", "haze", "cloud seeding", "cyclone"
+   "monsoon",
+   "season",
+   "southwest",
+   "northeast",
+   "heat",
+   "temperature",
+   "air pressure",
+   "low pressure",
+   "high pressure",
+   "Equator",
+   "evaporation",
+   "water vapour",
+   "Somali jet",
+   "Coriolis effect",
+   "windward side",
+   "rain shadow",
+   "Western Ghats",
+   "Arabian Sea branch",
+   "Bay of Bengal branch",
+   "onset",
+   "active spell",
+   "break",
+   "low",
+   "depression",
+   "northeast monsoon",
+   "rain belt",
+   "Tibetan Plateau",
+   "sea surface temperature",
+   "fresh water",
+   "ocean current",
+   "Somali Current",
+   "upwelling",
+   "nutrient",
+   "phytoplankton",
+   "chakara",
+   "El Niño",
+   "La Niña",
+   "drought",
+   "flood",
+   "Indian Ocean Dipole",
+   "forecast",
+   "long-range forecast",
+   "average",
+   "computer model",
+   "kharif crop",
+   "rain-fed land",
+   "eri",
+   "johad",
+   "millet",
+   "rain gauge",
+   "traditional knowledge",
+   "almanac",
+   "migration",
+   "haze",
+   "cloud seeding",
+   "cyclone"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Monsoon",
+   "meaning": "A big wind that blows one way for part of the year and the opposite way for the rest.",
+   "example": "Over India the wind comes from the sea in summer and from the land in winter.",
+   "art": "A map of India with a wide arrow from the sea in summer and a wide arrow from the land in winter."
+  },
+  {
+   "term": "Season",
+   "meaning": "A part of the year with its own usual weather.",
+   "example": "Many families in India talk of a hot season, a rainy season and a cooler season.",
+   "art": "Three small pictures of one street in a hot, a rainy and a cool time of year."
+  },
+  {
+   "term": "Southwest",
+   "meaning": "The direction halfway between south and west.",
+   "example": "A southwest wind comes from the southwest and blows towards the northeast.",
+   "art": "A compass with the southwest arm coloured in."
+  },
+  {
+   "term": "Northeast",
+   "meaning": "The direction halfway between north and east.",
+   "example": "A northeast wind comes from the northeast and blows towards the southwest.",
+   "art": "A compass with the northeast arm coloured in."
+  },
+  {
+   "term": "Heat",
+   "meaning": "What passes from a hotter thing to a cooler thing and warms the cooler one.",
+   "example": "Heat from a hot tea tumbler passes into your cold hands.",
+   "art": "Two hands round a steel tumbler with small wavy arrows going into the hands."
+  },
+  {
+   "term": "Temperature",
+   "meaning": "How hot or cold something is, measured in degrees Celsius.",
+   "example": "A cool room is about 25 degrees Celsius and the sea off Kochi is about 30.",
+   "art": "A thermometer with a red column and the numbers 25 and 30 marked."
+  },
+  {
+   "term": "Air pressure",
+   "meaning": "The push of the weight of the air above a place.",
+   "example": "The air presses on your whole body all the time, and you rarely notice it.",
+   "art": "A person with small arrows pressing in from the air above and all round."
+  },
+  {
+   "term": "Low pressure",
+   "meaning": "A place where the air pushes less than in the places around it.",
+   "example": "On a June weather map a letter L over Rajasthan shows low pressure.",
+   "art": "A weather map of India with a large L over Rajasthan and curved lines around it."
+  },
+  {
+   "term": "High pressure",
+   "meaning": "A place where the air pushes more than in the places around it.",
+   "example": "The air over the cooler Indian Ocean near Mauritius is at higher pressure than the air over hot northwest India.",
+   "art": "A weather map with a large H over the southern Indian Ocean."
+  },
+  {
+   "term": "Equator",
+   "meaning": "The imaginary line round the middle of the Earth, halfway between the North Pole and the South Pole.",
+   "example": "The wind that brings Kerala its rain crosses the Equator near Somalia.",
+   "art": "A globe with a red line round the middle labelled Equator."
+  },
+  {
+   "term": "Evaporation",
+   "meaning": "Water turning into an invisible gas called water vapour.",
+   "example": "A wet patch on a steel plate gets smaller and smaller, and the water goes into the air.",
+   "art": "A wet patch on a plate with tiny arrows rising from it."
+  },
+  {
+   "term": "Water vapour",
+   "meaning": "Water as an invisible gas in the air.",
+   "example": "In June in Kochi the air already holds so much water vapour that washing dries slowly.",
+   "art": "A room with faint dots floating in the air above a steaming kettle and a washing line."
+  },
+  {
+   "term": "Somali jet",
+   "meaning": "A fast stream of wind about one kilometre above the sea off Somalia, on the way to India.",
+   "example": "The Somali jet carries water vapour from the Indian Ocean towards the Indian coast.",
+   "art": "A map showing a thick arrow curving from Somalia across the Arabian Sea."
+  },
+  {
+   "term": "Coriolis effect",
+   "meaning": "Moving air turns to the right in the northern half of the world and to the left in the southern half. This happens because the Earth spins.",
+   "example": "The wind that crosses the Equator going north curves round to come from the southwest.",
+   "art": "A globe with a straight arrow and a curved arrow showing the turn."
+  },
+  {
+   "term": "Windward side",
+   "meaning": "The side of a mountain that faces the wind.",
+   "example": "The sea side of the Western Ghats is the windward side and gets very heavy rain.",
+   "art": "A cross-section of a mountain with wind arrows hitting the left slope and cloud and rain on it."
+  },
+  {
+   "term": "Rain shadow",
+   "meaning": "The dry area on the far side of a mountain, where the wind has already lost much of its water.",
+   "example": "Pune lies in the rain shadow of the Western Ghats and gets far less rain than the hills.",
+   "art": "The same mountain with the right-hand side dry and sunny."
+  },
+  {
+   "term": "Western Ghats",
+   "meaning": "The long line of hills along India's west coast.",
+   "example": "The Western Ghats run from Gujarat down to the southern tip of India, past Mahabaleshwar and Agumbe.",
+   "art": "A map of India with the hills along the west coast shaded brown."
+  },
+  {
+   "term": "Arabian Sea branch",
+   "meaning": "The part of the summer monsoon that comes up the west coast of India from the Arabian Sea.",
+   "example": "The Arabian Sea branch reaches Kerala first and then Mumbai.",
+   "art": "A map with an arrow along the west coast of India."
+  },
+  {
+   "term": "Bay of Bengal branch",
+   "meaning": "The part of the summer monsoon that crosses the Bay of Bengal and then turns west along the Ganga plain.",
+   "example": "The Bay of Bengal branch brings rain to Meghalaya and then to Delhi.",
+   "art": "A map with an arrow crossing the bay and turning west along the Ganga."
+  },
+  {
+   "term": "Onset",
+   "meaning": "The start of the rainy season in a place.",
+   "example": "The onset of the monsoon over Kerala is usually about 1 June.",
+   "art": "A calendar page with a rain cloud over the first of June."
+  },
+  {
+   "term": "Active spell",
+   "meaning": "A run of days in the monsoon when rain falls over much of the country.",
+   "example": "In an active spell, rivers in Odisha can rise within days.",
+   "art": "A sky full of grey cloud over a river that is rising."
+  },
+  {
+   "term": "Break",
+   "meaning": "A run of days in the monsoon season when the rain stops over most of the country.",
+   "example": "In a break, the sky over central India is blue and hot for a week or more.",
+   "art": "A blue sky over a dry field with a calendar showing several crossed-out days."
+  },
+  {
+   "term": "Low",
+   "meaning": "A large spinning storm of rain and wind that forms over the sea and moves inland.",
+   "example": "Many lows form over the Bay of Bengal in the monsoon and bring rain to central India.",
+   "art": "A satellite-style swirl of cloud over the Bay of Bengal."
+  },
+  {
+   "term": "Depression",
+   "meaning": "A low that has grown stronger and can water a path hundreds of kilometres wide.",
+   "example": "A depression moving over Odisha can bring a week of rain.",
+   "art": "A bigger swirl of cloud moving over eastern India."
+  },
+  {
+   "term": "Northeast monsoon",
+   "meaning": "The wind that blows from the land of Asia towards the sea from about October to December and brings rain to the southeast coast of India.",
+   "example": "The northeast monsoon gives Chennai more than half of its yearly rain.",
+   "art": "A map with an arrow from the northeast crossing the Bay of Bengal to Tamil Nadu."
+  },
+  {
+   "term": "Rain belt",
+   "meaning": "A band of tall rain clouds near the Equator where winds from north and south meet.",
+   "example": "From space the rain belt looks like a line of tall clouds that goes right round the Earth.",
+   "art": "A globe with a white line of clouds near the Equator."
+  },
+  {
+   "term": "Tibetan Plateau",
+   "meaning": "A very high, wide area of land north of the Himalayas, about 4 to 5 kilometres above the sea.",
+   "example": "Some scientists say the heat of the Tibetan Plateau helps to drive the monsoon.",
+   "art": "A cross-section from the Indian Ocean up the Himalayas to a flat high plateau."
+  },
+  {
+   "term": "Sea surface temperature",
+   "meaning": "How warm the top layer of the sea is.",
+   "example": "Tall rain clouds form easily over a tropical sea when its surface is warmer than about 28 degrees Celsius.",
+   "art": "A thermometer dipped into the top of a wave."
+  },
+  {
+   "term": "Fresh water",
+   "meaning": "Water with almost no salt in it, such as rain and river water.",
+   "example": "River water pouring into the Bay of Bengal floats on top of the salty sea.",
+   "art": "A river mouth with a thin pale layer floating over darker sea."
+  },
+  {
+   "term": "Ocean current",
+   "meaning": "A steady flow of sea water in one direction, like a river with no banks.",
+   "example": "A bottle dropped in the sea off Kerala would drift one way in July and another way in January.",
+   "art": "A sea map with long arrows showing water flowing along a coast."
+  },
+  {
+   "term": "Somali Current",
+   "meaning": "The strong ocean current along the coast of Somalia that flows north in summer and south in winter.",
+   "example": "The Somali Current is among the fastest currents in any open ocean.",
+   "art": "The coast of Somalia with a thick arrow in the sea running north."
+  },
+  {
+   "term": "Upwelling",
+   "meaning": "Cold water from deep in the sea rising to the surface when wind pushes the surface water away from a coast.",
+   "example": "In summer, upwelling off southwest India brings cold, rich water to the top.",
+   "art": "A cross-section of the sea with wind pushing surface water away and deep water rising."
+  },
+  {
+   "term": "Nutrient",
+   "meaning": "A substance that a living being needs in order to grow.",
+   "example": "Deep sea water holds many nutrients that tiny drifting plants use.",
+   "art": "Tiny dots rising from deep water towards a green layer."
+  },
+  {
+   "term": "Phytoplankton",
+   "meaning": "Tiny plants that drift in the sea and are food for many sea animals.",
+   "example": "When phytoplankton multiply, the sea off Kerala looks greener from space.",
+   "art": "A drop of sea water magnified to show tiny green cells."
+  },
+  {
+   "term": "Chakara",
+   "meaning": "A calm, muddy patch of sea near the Kerala shore after the first monsoon storms, where fish and prawns crowd.",
+   "example": "Fishers near Alappuzha know chakara by its calm water and its fish.",
+   "art": "Fishing boats near the shore around a calm, muddy-brown patch of sea."
+  },
+  {
+   "term": "El Niño",
+   "meaning": "An unusual warming of the Pacific Ocean near the Equator that comes every few years and changes weather in many countries.",
+   "example": "In many El Niño years India's monsoon is weaker, but not in every one.",
+   "art": "A map of the Pacific with a warm patch spreading east towards Peru."
+  },
+  {
+   "term": "La Niña",
+   "meaning": "The opposite of El Niño: the eastern Pacific is cooler than usual.",
+   "example": "La Niña years usually bring India good rain.",
+   "art": "A map of the Pacific with a cool patch in the east."
+  },
+  {
+   "term": "Drought",
+   "meaning": "A long time with much less rain than usual, so that crops and wells run short.",
+   "example": "A drought can follow a monsoon that fails over a district.",
+   "art": "A cracked dry field under a clear sky."
+  },
+  {
+   "term": "Flood",
+   "meaning": "Too much water arriving, so that it covers land that is usually dry.",
+   "example": "In August 2018 Kerala had its worst floods in about a hundred years.",
+   "art": "A street under water with a boat and people being helped."
+  },
+  {
+   "term": "Indian Ocean Dipole",
+   "meaning": "A pattern in which one side of the Indian Ocean is warmer than usual and the other side is cooler.",
+   "example": "When the sea near East Africa is warm and the sea near Sumatra is cool, the dipole is called positive.",
+   "art": "An ocean map with a warm patch on the left and a cool patch on the right."
+  },
+  {
+   "term": "Forecast",
+   "meaning": "A statement about the weather that is still to come, made from measurements and past records.",
+   "example": "A forecast says how likely rain is, and gives no promise.",
+   "art": "A weather presenter's map with a rain symbol and a percentage."
+  },
+  {
+   "term": "Long-range forecast",
+   "meaning": "A forecast made weeks or months ahead of how much rain a season will bring.",
+   "example": "Each April the weather office gives a long-range forecast for the June to September rain.",
+   "art": "A calendar with April and June to September marked and an arrow between them."
+  },
+  {
+   "term": "Average",
+   "meaning": "One number that stands for many numbers, found by adding them and dividing by how many there are.",
+   "example": "Two children with 10 laddus and 0 laddus have an average of 5 each.",
+   "art": "Two plates with 10 and 0 laddus and the number 5 above."
+  },
+  {
+   "term": "Computer model",
+   "meaning": "A computer program that works out how air and water will move, from the laws of physics.",
+   "example": "A computer model of the monsoon works out the winds and oceans for the next weeks.",
+   "art": "A screen showing a coloured map of India with swirling arrows."
+  },
+  {
+   "term": "Kharif crop",
+   "meaning": "A crop sown with the summer rains, such as rice, ragi, jowar, bajra, cotton and groundnut.",
+   "example": "A farmer sows ragi as a kharif crop when the first lasting rain arrives.",
+   "art": "A field with young ragi plants under a rain cloud."
+  },
+  {
+   "term": "Rain-fed land",
+   "meaning": "Farmland with no canal or well, which depends on rain alone.",
+   "example": "About half of India's farmland is rain-fed.",
+   "art": "A farm with no canal in sight and a rain cloud above."
+  },
+  {
+   "term": "Eri",
+   "meaning": "A tank, built in Tamil Nadu long ago, that catches monsoon run-off and spills into the next tank.",
+   "example": "A chain of eris holds the water of one downpour for the dry months.",
+   "art": "A row of tanks on a slope, each spilling into the next."
+  },
+  {
+   "term": "Johad",
+   "meaning": "A small earth dam in Rajasthan that holds monsoon run-off so that it soaks down and refills wells.",
+   "example": "A village builds a johad across a gully before the rains.",
+   "art": "A curved earth wall across a gully with water behind it."
+  },
+  {
+   "term": "Millet",
+   "meaning": "A small, hardy grain such as ragi, bajra or jowar that can ripen on little water.",
+   "example": "Ragi grows well in dry fields where rice would fail.",
+   "art": "Heads of ragi, bajra and jowar side by side."
+  },
+  {
+   "term": "Rain gauge",
+   "meaning": "A tool that measures how deep the rain would lie on flat ground, in millimetres.",
+   "example": "A straight-sided bottle with a ruler taped to it makes a simple rain gauge.",
+   "art": "A cut plastic bottle standing in a pot with a ruler taped to its side."
+  },
+  {
+   "term": "Traditional knowledge",
+   "meaning": "What a community has learned by watching for many generations and passed down in sayings, songs and work.",
+   "example": "Some farmers use the first call of a bird as a sign for sowing.",
+   "art": "An older farmer and a child looking at the sky together."
+  },
+  {
+   "term": "Almanac",
+   "meaning": "A yearly book of dates and sky signs, used to plan work such as sowing.",
+   "example": "Many farmers use the star calendar in an almanac to choose a day for sowing.",
+   "art": "An open book with a calendar and small star drawings."
+  },
+  {
+   "term": "Migration",
+   "meaning": "A regular journey that a living being makes each year to another place.",
+   "example": "Pied cuckoos fly in from Africa at about the time the monsoon starts.",
+   "art": "A bird flying across the sea with an arrow marking the route."
+  },
+  {
+   "term": "Haze",
+   "meaning": "A thin cloud of smoke, dust and tiny specks that makes the sky look dull.",
+   "example": "On a hazy day the Sun looks pale and the horizon is blurred.",
+   "art": "A city skyline with a pale yellow-grey haze and a faint Sun."
+  },
+  {
+   "term": "Cloud seeding",
+   "meaning": "Putting tiny particles into a cloud, from a plane or the ground, to try to make more rain fall.",
+   "example": "Cloud seeding can work only on a cloud that already holds water.",
+   "art": "A small plane releasing a trail of particles into a cloud."
+  },
+  {
+   "term": "Mass",
+   "meaning": "The amount of material in something, which we measure in kilograms.",
+   "example": "A kilogram of sand and a kilogram of water have the same mass, though the sand takes up less room.",
+   "art": "A balance scale with a bag of sand on one side and a bag of water on the other, level."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or marks of a living being from long ago, kept in rock.",
+   "example": "Scientists read the age of the first monsoon partly from fossil leaves and teeth found in old soils.",
+   "art": "A fossil leaf pressed in a grey stone."
+  },
+  {
+   "term": "Cyclone",
+   "meaning": "A huge spinning storm over warm sea with strong winds and heavy rain.",
+   "example": "Cyclones in the seas around India form mostly just before and just after the summer monsoon.",
+   "art": "A satellite-style swirl with an eye in the middle over the Bay of Bengal."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Monsoon Year Line: a card game about the order of the year",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this card game you place events of the monsoon year in order along a line, from February round to November. You learn when the wind turns, the rain arrives and leaves, and what lives by it.",
+   "setup": [
+    {
+     "art": "A table with 21 cut-out cards, shuffled, in one pile with their month sides face down.",
+     "caption": "1. Cut out the 21 cards from the printed sheet and shuffle them."
+    },
+    {
+     "art": "Two players holding four cards each close to their chests and one card face up in the middle of the table.",
+     "caption": "2. Deal 4 cards to each player. Turn one card over in the middle to start the line."
+    },
+    {
+     "art": "A line of five cards on the table, two players adding a card between two of them.",
+     "caption": "3. On your turn, put a card in the line where you think it belongs in time."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "21 monsoon year cards. Write the event on the front and the month on the back.",
+     "items": [
+      {
+       "f": "The northeast wind from the land fades, after blowing since about October.",
+       "b": "February. The northeast wind blows from about October to February."
+      },
+      {
+       "f": "The weather office gives its long-range forecast for the June to September rain.",
+       "b": "April. The forecast is given each April."
+      },
+      {
+       "f": "Land in central India is at its hottest, in some places above 45 degrees Celsius.",
+       "b": "May. Land in India is usually at its hottest in May."
+      },
+      {
+       "f": "Cyclones form over the seas around India, in the first of the year's two busy times.",
+       "b": "May. One busy time is around May. The larger one is in October and November."
+      },
+      {
+       "f": "The wet wind crosses the Equator near Somalia, about a week before it reaches Kerala.",
+       "b": "May. It crosses about a week before 1 June, so count it as May."
+      },
+      {
+       "f": "The summer monsoon reaches Kerala.",
+       "b": "June. The usual date is about 1 June."
+      },
+      {
+       "f": "Purple frogs come up from underground for a few days to breed.",
+       "b": "June. They come up at the start of the monsoon."
+      },
+      {
+       "f": "Winged termites fly out of their nests after the first heavy rains.",
+       "b": "June. This is at the start of the monsoon, so count it as June."
+      },
+      {
+       "f": "The summer monsoon reaches Mumbai.",
+       "b": "June. The usual date is about 10 June."
+      },
+      {
+       "f": "Farmers on rain-fed land sow kharif crops after the first lasting rain.",
+       "b": "June. This is at the start of the rains, so count it as June."
+      },
+      {
+       "f": "The summer monsoon reaches Delhi.",
+       "b": "June. The usual date is about the end of June."
+      },
+      {
+       "f": "Globe skimmer dragonflies arrive in great numbers on the monsoon winds.",
+       "b": "June. They come with the monsoon, so count them as June."
+      },
+      {
+       "f": "The two branches of the monsoon have covered the whole country.",
+       "b": "July. The usual date is about 8 July."
+      },
+      {
+       "f": "A break of two or three weeks can dry out the middle of the country.",
+       "b": "July. A break in July can wilt a crop."
+      },
+      {
+       "f": "The rain is at its heaviest, though the land is now cooler than in May.",
+       "b": "July. The heaviest rain is in July and August, so count it as July."
+      },
+      {
+       "f": "Kerala has its worst floods in about a hundred years, in the year 2018.",
+       "b": "August. The floods came in August 2018."
+      },
+      {
+       "f": "The monsoon starts to leave northwest India.",
+       "b": "September. It leaves over about six weeks."
+      },
+      {
+       "f": "The wind turns round and begins to blow from the northeast.",
+       "b": "October. This is the start of the northeast monsoon."
+      },
+      {
+       "f": "Rain from the northeast monsoon begins on the Tamil Nadu coast.",
+       "b": "October. The rains last from October to December."
+      },
+      {
+       "f": "Cyclones form again over the Bay of Bengal, in the larger of the year's two busy times.",
+       "b": "November. This busy time is in October and November, so count it as November."
+      },
+      {
+       "f": "Delhi has dry air and clear skies under the northeast wind.",
+       "b": "November. The wind off the land is dry."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Notes for alone play, to copy by hand: one row for each card you place",
+     "items": [
+      "Card placed. Right or wrong?",
+      "Total right out of 6.",
+      "My best total so far."
+     ]
+    }
+   ],
+   "rules": [
+    "The line runs from earlier in the year on the left to later in the year on the right. The year here runs from February to November.",
+    "Each card shows an event on its front. The back shows its month. Keep the backs hidden in your hand.",
+    "Deal 4 cards to each player. Put one card in the middle with its front up, to start the line. Put the rest face down as a draw pile.",
+    "On your turn, put one card from your hand into the line. Put it between two cards, or at either end, where you think it belongs in time. Keep the front face up.",
+    "Then turn the card over, and also its two neighbours in the line, and read the months. If your card's month is not earlier than the card on its left, and not later than the card on its right, it is right. Cards from the same month can go in either order.",
+    "If your card is right, it stays in the line and you have one card fewer. If it is wrong, take it out and put it in a tricky pile. Draw one card from the draw pile instead, if there is one.",
+    "Turn the neighbour cards face up again after the check. The line always shows fronts, so no one can read the months.",
+    "The first player with no cards left wins. If the draw pile is empty, a wrong card just goes to the tricky pile and your hand is smaller by one.",
+    "If two players could win in the same round, the player who has had the fewest wrong cards wins. If that is also tied, you share the win.",
+    "Playing alone? Deal yourself 6 cards and place them one after another. Count how many are right. Try to beat your own best total.",
+    "Talk about a card when two months seem right. A card can be easy to defend in two places, and that is a good thing to argue about."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 4,
+     "do": "Cut out the 21 cards from the printed sheet and shuffle them. Look at one card together, front and back.",
+     "say": "Each card is a part of the monsoon year. Which month would you put this one in? Check the back.",
+     "kid": "Cut out the cards. Look at one front and one back.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is young. If you have no printer, copy the cards by hand. Use 21 small pieces of paper, with the event on one side and the month on the other."
+    },
+    {
+     "id": "g1s2",
+     "mins": 17,
+     "do": "Deal 4 cards to each player. Turn one over in the middle. Take turns to place a card, check it, and keep it or put it on the tricky pile.",
+     "say": "Where does your card go? Is it earlier or later than the cards in the line? Say why you think so.",
+     "kid": "Place a card in the line. Check the months on the back.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which card in your hand were you most sure about, and which one were you unsure about?",
+       "good": [
+        "I was sure about the Kerala card, because that is the first rain.",
+        "I was unsure about the dragonflies, so I guessed from when the monsoon starts."
+       ]
+      }
+     ],
+     "parent": "If your child places a card wrongly, say 'Good try, let us see'. The tricky pile is not a punishment. Each card that is wrong teaches something."
+    },
+    {
+     "id": "g1s3",
+     "mins": 4,
+     "do": "When the game is over, look at the whole line. Read the cards from left to right as the story of one year.",
+     "say": "Read the line out loud. Where does the wind change? Where does the rain stop in the north and start in the south?",
+     "kid": "Read the whole line. Find where the wind turns.",
+     "adult": false,
+     "think": "Which two cards were the hardest to place? What would you need to know to be sure?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Land and Sea Bowls: does sand warm up faster than water?",
+   "mins": 88,
+   "days": 1,
+   "question": "Two identical bowls stand in the same sunshine. One holds a cup of dry sand and one holds a cup of water. Which one warms up more, and which one changes more when the sun is gone?",
+   "predict": "Guess which bowl will feel warmer after 30 minutes in the sun, and by how much. Say why you think so.",
+   "fair_test": "The two steel bowls are identical. Each holds the same volume, one cup. Both start at room temperature, because they stand together in the shade for at least 30 minutes first. They sit side by side on the same sill. Halfway through the sun time we swap their places, so a brighter patch of sun cannot favour one bowl. We test each bowl in the same way, with the same fingertip pushed 2 centimetres in. Only the filling changes: sand or water. One try can be a fluke, so if you have time, repeat the whole test on another day and see if the order stays the same.",
+   "results_table": [
+    "When",
+    "Sand bowl: warmer, cooler or same? (and degrees Celsius if you have a thermometer)",
+    "Water bowl: warmer, cooler or same? (and degrees Celsius)",
+    "Which bowl is warmer?"
+   ],
+   "materials": [
+    {
+     "item": "2 identical steel bowls (or 2 steel katoris of the same size)",
+     "qty": 2
+    },
+    {
+     "item": "1 cup of dry sand (or dry soil from a pot, dry rava or table salt, if you have no sand)",
+     "qty": 1
+    },
+    {
+     "item": "1 cup of tap water at room temperature",
+     "qty": 1
+    },
+    {
+     "item": "a cup or small tumbler to measure with, used for both",
+     "qty": 1
+    },
+    {
+     "item": "a sunny window sill, balcony ledge or table where direct sun falls for at least 30 minutes",
+     "qty": 1
+    },
+    {
+     "item": "a shady spot in the same room",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a digital or kitchen thermometer made of plastic (optional, the test also works by touch)",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Use a digital or plastic thermometer, never a glass or mercury one. On a hot day the steel bowl can get hot in strong sun. Touch only the sand or the water with a fingertip, and a grown-up checks the bowls first. Wash your hands afterwards and put the sand in a pot or bin, not down the sink.",
+   "backup": "If there is no direct sun for 30 minutes (a cloudy day or a shaded flat), use the fridge. Fill both bowls an hour ahead and read them at room temperature. Then put both bowls in the fridge on the same shelf for 25 minutes and read them again. Which one cooled more? Sand usually cools much more than water in this time, which shows the same difference from the other side. Take the bowls out, stand them on a table for 25 minutes, and read them a third time to see which one warms back up more.",
+   "cannot_tell": "This test shows that sand and water change at different rates. It cannot show how much this drives the monsoon. The real sea mixes its heat into deep water and moves it with currents, and a bowl does not. What would you add to make the water act more like the sea?",
+   "record": "Fill in the table three times: at the start, after 30 minutes in the sun and after 30 minutes in the shade. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment you put dry sand and water in two identical bowls and find out which one heats up more in the same sunshine. It is the first step of the monsoon story: land and sea do not take up heat at the same rate.",
+   "setup": [
+    {
+     "art": "Two identical steel bowls side by side on a window sill, one full of pale sand and one full of water, with a pencil and a cup beside them.",
+     "caption": "1. Fill one bowl with a cup of dry sand and the other with a cup of water. Leave them in the shade together."
+    },
+    {
+     "art": "A child pressing a fingertip about 2 centimetres into the sand in one bowl, with the other bowl beside it.",
+     "caption": "2. Push a fingertip 2 centimetres into each bowl and note which feels warmer."
+    },
+    {
+     "art": "The same two bowls on a sunny sill with a clock showing 30 minutes and a hand swapping their places.",
+     "caption": "3. Put both bowls in the sun for 30 minutes. Swap their places halfway."
+    },
+    {
+     "art": "The two bowls moved back into the shade of the room, with a results table and pencil beside them.",
+     "caption": "4. Move both bowls to the shade for 30 minutes and read them again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 7,
+     "do": "At least 30 minutes before the test, put 1 cup of dry sand in one steel bowl. Put 1 cup of tap water in the other. Stand both in the shade together.",
+     "say": "We fill both bowls with the same amount. We keep them together so they begin at the same temperature.",
+     "kid": "Put a cup of sand in one bowl. Put a cup of water in the other.",
+     "adult": false,
+     "parent": "Use the same cup for both. If you use a thermometer, push the end 2 centimetres in, and wait one minute for the reading to settle.",
+     "wait": "Leave the bowls side by side in the shade for at least 30 minutes"
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Ask your child to push a fingertip 2 centimetres into the sand and count to five. Then do the same in the water. Write down which feels warmer, or the thermometer reading.",
+     "say": "Before we start, which bowl do you think will be warmer after half an hour in the sun? Why do you think so?",
+     "kid": "Guess which bowl will get warmer. Say why. Then feel each bowl.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which bowl do you think will be warmer after 30 minutes in the sun, and why?",
+       "good": [
+        "The sand, because it is dry and heats quickly like a beach.",
+        "The water, because it holds heat. Any guess with a reason is good."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. A guess that turns out wrong is useful. Both bowls should feel the same now. If they do not, wait 10 more minutes."
+    },
+    {
+     "id": "s3",
+     "mins": 15,
+     "do": "Put both bowls side by side on the sunny sill. Start a 15 minute timer.",
+     "say": "The sun is shining on both bowls in the same way. Let us watch the clock.",
+     "kid": "Put both bowls in the sun. Wait 15 minutes.",
+     "adult": false,
+     "wait": "Wait 15 minutes. You can read the first explanation cards while you wait"
+    },
+    {
+     "id": "s4",
+     "mins": 16,
+     "do": "Swap the places of the two bowls. Start another 15 minute timer. At the end, push a fingertip into each bowl and write down which is warmer.",
+     "say": "We swap the bowls, so that one bowl cannot get a better patch of sun than the other.",
+     "kid": "Swap the bowls. Wait 15 more minutes. Then feel each bowl.",
+     "adult": false,
+     "parent": "Check the bowls first on a hot day. Ask your child to touch the sand and the water only, and never the steel.",
+     "wait": "Wait 15 minutes, then feel and write"
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "Write the sun results in the table. Ask your child to say which bowl changed more and by how much.",
+     "say": "Which bowl is warmer now? What does that tell you about how the two heat up?",
+     "kid": "Write which bowl is warmer. Say what you think happened.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which bowl got warmer, and what does that tell you?",
+       "good": [
+        "The sand got warmer. Sand heats up faster than water in the same sunshine.",
+        "Sand heats up more than water when both get the same sun."
+       ]
+      }
+     ],
+     "parent": "In most homes the sand should feel clearly warmer, and a thermometer should show a gap of several degrees. On a cloudy or cool day, the gap is smaller. That is still a real result."
+    },
+    {
+     "id": "s6",
+     "mins": 30,
+     "do": "Move both bowls into the shade, side by side. Start a 30 minute timer. In this time, read the story or the first cards together.",
+     "say": "The sun is gone. Now we find out which bowl gives its heat back faster.",
+     "kid": "Put both bowls in the shade. Wait 30 minutes.",
+     "adult": false,
+     "wait": "Wait 30 minutes in the shade"
+    },
+    {
+     "id": "s7",
+     "mins": 9,
+     "do": "Read both bowls again by touch or with the thermometer. Fill in the last row. Then ask your child for the three sentences: what I think, what I saw, why.",
+     "say": "Which bowl changed the most between the start and now? Which one changed the least?",
+     "kid": "Feel both bowls. Fill in the last row. Say what you saw.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which bowl changed more in total: sand or water? What would that mean for a hot land and a cooler sea?",
+       "good": [
+        "The sand changed more. A hot land would heat much more than a sea in the same sun.",
+        "Sand warms and cools quickly, and water does so slowly. So land and sea would differ."
+       ]
+      }
+     ],
+     "think": "If land heats up much more than the sea each day, what do you think happens to the air above each?",
+     "parent": "After the shade the sand is usually close to its starting temperature again, and the water, which changed less, is too. If both feel the same, use the fridge backup to see the cooling side more clearly."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Fan or no fan: which wet patch dries first?",
+   "mins": 36,
+   "days": 1,
+   "question": "Two equal wet patches lie on two steel plates. You fan one and leave the other still. Which patch dries first, and does moving air carry the water away?",
+   "predict": "Guess which patch will dry first, the fanned one or the still one, and how many minutes it will take. Say why you think so.",
+   "fair_test": "The two plates are the same kind. Each gets half a teaspoon of water spread to a patch about the size of your palm. The plates stand 1 metre apart on the same table, so the fan does not move the air over the still plate. The paper card fans at the same distance, 20 centimetres, once each second. Only the moving air changes. Then we swap the plates and repeat, because one try can be a fluke.",
+   "results_table": [
+    "Minutes",
+    "Fanned patch (all there, half, small or gone)",
+    "Still patch (all there, half, small or gone)"
+   ],
+   "materials": [
+    {
+     "item": "2 steel plates or trays of the same kind",
+     "qty": 2
+    },
+    {
+     "item": "a teaspoon and a small glass of tap water",
+     "qty": 1
+    },
+    {
+     "item": "a stiff paper card or a school notebook cover to fan with",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "backup": "On a very humid day both patches may stay wet for more than 20 minutes. Then look at how much smaller each patch is at the end. The fanned one should still be smaller. On a very hot dry day both patches may vanish in less than 6 minutes. Then use a full teaspoon of water for each plate next time.",
+   "cannot_tell": "This test shows that moving air takes the water away faster. It cannot show where the water goes, because water vapour is invisible. It also cannot tell us how fast the real sea gives water to the monsoon wind. How could you find out where the water went?",
+   "record": "Write what each patch looks like every 2 minutes. Run the test twice and swap the plates for the second go. Then write what you think, what you saw and why.",
+   "context": "In this experiment you fan one wet patch and leave another still, and find out if moving air carries water away. The monsoon wind does this over the sea for a whole week before it reaches Kerala.",
+   "setup": [
+    {
+     "art": "Two steel plates 1 metre apart on a table, each with a wet patch the size of a palm spread with a fingertip.",
+     "caption": "1. Spread half a teaspoon of water into a palm-sized patch on each plate. Put the plates 1 metre apart."
+    },
+    {
+     "art": "A child waving a stiff paper card 20 centimetres above one plate while the other plate lies still.",
+     "caption": "2. Fan one patch once each second from 20 centimetres. Leave the other still."
+    },
+    {
+     "art": "The two plates with the fanned patch nearly gone and the still patch half as big, beside a clock.",
+     "caption": "3. Every 2 minutes, look at both patches and write how much is left."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Put the two plates on a table 1 metre apart. Put half a teaspoon of water on each plate. Spread it with a clean fingertip into a patch about as wide as your palm.",
+     "say": "We make both patches the same, so that only the fanning is different. Why do we keep the plates apart?",
+     "kid": "Put a little water on each plate. Spread each into a palm-sized patch.",
+     "adult": false,
+     "parent": "Keep the plates 1 metre apart, so that the fanning does not stir the air over the still plate. Stand the still plate away from any open window or fan."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask your child to guess which patch will dry first and how long it will take. Write both guesses on the paper.",
+     "say": "Which patch do you think will dry first? Why do you think so?",
+     "kid": "Guess which patch dries first. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which patch dries first, and why do you think so?",
+       "good": [
+        "The fanned one, because the moving air takes the water away.",
+        "The still one, because the fan makes no difference. Any guess with a reason is good."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. Say 'We will test it'."
+    },
+    {
+     "id": "s3",
+     "mins": 12,
+     "do": "Start the timer. One person fans one patch with the card, 20 centimetres above it, once each second. Do not blow with your mouth. Every 2 minutes look at both patches and write down what you see. Swap fanners if an arm gets tired.",
+     "say": "Fan gently and steadily. At each check, say how much of each patch is left.",
+     "kid": "Fan one patch. Check both every 2 minutes. Write what you see.",
+     "adult": false,
+     "parent": "Blowing with the mouth adds your breath, which is damp. Use the card. If one patch vanishes early, keep the timer going and keep watching the other."
+    },
+    {
+     "id": "s4",
+     "mins": 3,
+     "do": "When one patch is gone, or after 12 minutes, stop. Write which was first, and how many minutes it took.",
+     "say": "Which patch went first? How much was left of the other?",
+     "kid": "Write which patch dried first. Say how many minutes it took.",
+     "adult": false,
+     "parent": "If both patches are still wet after 12 minutes on a very humid day, compare how much smaller each one is. That is still the result."
+    },
+    {
+     "id": "s5",
+     "mins": 12,
+     "do": "Wipe the plates. Swap the plates, so the plate that was fanned is now the still one. Repeat the test. Then write what you think, what you saw and why.",
+     "say": "We swap the plates. If the same patch dries first again, was it the plate or the fanning?",
+     "kid": "Swap the plates. Do the test again. Write what you saw.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If the fanned patch dries first again on the other plate, what does that show?",
+       "good": [
+        "It was the fanning and not the plate.",
+        "The plate did not matter, because the result stayed the same."
+       ]
+      }
+     ],
+     "think": "Where did the water go? If you cannot see it, how could you show that it went into the air?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Walk the wind: a sponge carries water from the sea to the Ghats",
+   "mins": 22,
+   "days": 1,
+   "context": "In this activity you are the monsoon wind. You carry a sponge of water across a floor map and find out what happens when the wind climbs a wall of hills.",
+   "materials": [
+    {
+     "item": "7 sheets of paper for the stops: Mauritius, Equator, Somalia coast, Arabian Sea, Kerala coast, Western Ghats, far side",
+     "qty": 7
+    },
+    {
+     "item": "2 steel bowls of water for the warm sea stops",
+     "qty": 2
+    },
+    {
+     "item": "1 kitchen sponge",
+     "qty": 1
+    },
+    {
+     "item": "2 trays or deep plates, one for the windward side and one for the far side",
+     "qty": 2
+    },
+    {
+     "item": "a towel to put under the trays",
+     "qty": 1
+    },
+    {
+     "item": "3 cushions or a pile of books for the Ghats",
+     "qty": 1
+    },
+    {
+     "item": "a marker pen",
+     "qty": 1
+    }
+   ],
+   "record": "Draw the route as a line of seven stops. Write how much water you thought would be in each tray before you began, and how much you saw.",
+   "setup": [
+    {
+     "art": "Seven sheets of paper in a long line across a floor, labelled with place names, with two bowls of water at two of them.",
+     "caption": "1. Lay the seven stops in a line, about 3 big steps apart. Put a bowl of water at Mauritius and at the Arabian Sea."
+    },
+    {
+     "art": "A pile of cushions after the sixth sheet, with a tray on the near slope and another tray on the far side.",
+     "caption": "2. Build the Ghats from cushions. Put one tray on the sea side and one on the far side."
+    },
+    {
+     "art": "A child with a damp sponge walking along the line of sheets, turning a quarter-turn to the right at the Equator.",
+     "caption": "3. Walk the route with the sponge. Turn a quarter-turn to the right when you cross the Equator."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Lay seven sheets in a line, about 3 big steps apart. In order, they are Mauritius, Equator, Somalia coast, Arabian Sea, Kerala coast, Western Ghats and far side. Put a bowl of water on the Mauritius sheet and another on the Arabian Sea sheet. Build the Ghats from cushions after the Kerala sheet. Put a tray on the sea side of the cushions and a tray on the far side. Put the towel under both trays.",
+     "say": "This floor is a map. The sponge is the wind's air. Where do you think the sponge will get its water?",
+     "kid": "Lay out the seven stops. Put the bowls and trays in place.",
+     "adult": false,
+     "parent": "Do this on a floor that can get wet, or in a bathroom. The sponge is a model of air. It is not a real picture of how air holds vapour."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Ask your child to start at Mauritius with a dry sponge. Dip the sponge in the bowl and squeeze it lightly once. Walk to the Equator sheet. Turn a quarter-turn to the right. Walk to the Somalia sheet, and then to the Arabian Sea sheet. Dip the sponge again.",
+     "say": "You are the wind. You pick up water over a warm sea all the way. Why does the wind turn right after the Equator?",
+     "kid": "Dip the sponge. Walk the route. Turn right at the Equator.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the wind turn to the right after it crosses the Equator?",
+       "good": [
+        "Because the Earth spins, and that turns moving air to the right in the northern half.",
+        "The Earth's turning bends the wind. It is called the Coriolis effect."
+       ]
+      }
+     ],
+     "parent": "The quarter-turn is a simple picture of the turning. The real turn is gradual."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Walk to the Kerala sheet and up to the cushions. Press the sponge firmly over the sea-side tray, once, and then walk over to the far side. Press the sponge lightly over the far tray.",
+     "say": "The wind has to climb the Ghats. Where did most of the water fall?",
+     "kid": "Press the sponge hard over the first tray. Press it lightly over the second.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which tray has more water, and where would you build a farm?",
+       "good": [
+        "The sea-side tray, because the hill takes most of the water out first.",
+        "The sea-side tray. A farm on the far side would need to store rain."
+       ]
+      }
+     ],
+     "parent": "The hard press stands for the air losing water as it climbs and cools. In real air, the cooling does the pressing and no hand does."
+    },
+    {
+     "id": "a1s4",
+     "mins": 4,
+     "do": "Look at both trays. Ask your child to say what is the same and what is different between the sponge model and the real wind.",
+     "say": "The real wind is invisible vapour and not a wet sponge. What else is different?",
+     "kid": "Say one thing the sponge shows and one thing it does not.",
+     "adult": false,
+     "think": "In the real world, what makes the water leave the air? What is doing the squeezing?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A line that curves: drawing on a turning plate",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you draw a straight line on a plate while it turns, and see the line come out curved. This is the same turning that bends the monsoon wind to the right.",
+   "materials": [
+    {
+     "item": "a paper plate, or a round tray",
+     "qty": 1
+    },
+    {
+     "item": "a washable marker or a pen",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a flat table",
+     "qty": 1
+    },
+    {
+     "item": "a second person to turn the plate slowly (or use the alone method below)",
+     "qty": 1
+    }
+   ],
+   "record": "Draw the plate three times. Show the lines made while it was still, while it turned anticlockwise, and while it turned clockwise.",
+   "setup": [
+    {
+     "art": "A paper plate on a table with a ruler laid across its centre and a child's hand holding a marker at the ruler's edge.",
+     "caption": "1. Lay a ruler across a still plate and draw a straight line along its edge."
+    },
+    {
+     "art": "The same plate turning anticlockwise with a friend's hand on its rim, and a marker drawing along the ruler's edge.",
+     "caption": "2. Turn the plate slowly anticlockwise and draw along the ruler again."
+    },
+    {
+     "art": "The finished plate with one straight line and two curved lines, one curving each way.",
+     "caption": "3. Compare the three lines."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Put the plate on a flat table. Lay the ruler across it, through the middle. Hold the ruler still with one hand. Draw a line from the middle of the plate out to the edge along the ruler with the marker.",
+     "say": "First we draw on a still plate. What kind of line do you expect?",
+     "kid": "Hold the ruler still. Draw one line from the middle to the edge.",
+     "adult": false,
+     "parent": "Hold the ruler steady with books on its ends if you need both hands. Use a marker that does not smudge."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Ask a second person to turn the plate slowly anticlockwise, about one turn in 5 seconds. While it turns, draw a line from the middle to the edge along the same ruler edge, at a steady pace. Then turn the plate clockwise and draw again.",
+     "say": "Your hand moves straight along the ruler. The plate turns under it. What shape does the line make on the plate?",
+     "kid": "Turn the plate. Draw along the ruler. Look at the line.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which way did the line bend when the plate turned anticlockwise? Which way did it bend when the plate turned clockwise?",
+       "good": [
+        "It bent to the right when the plate turned anticlockwise, and to the left when it turned clockwise.",
+        "The line curved, though the hand went straight."
+       ]
+      }
+     ],
+     "parent": "Alone? Fix the ruler with books. Turn the plate with your left hand, and draw with your right. The line should curve to the right when the plate turns anticlockwise, seen from above. If it curves the other way, check the way you turned the plate."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Look at the three lines. Ask your child why the first line was straight and the others curved, though the hand went straight each time.",
+     "say": "The Earth turns like the plate. What would a wind that blows straight north look like drawn on a turning Earth?",
+     "kid": "Say why the lines curved. Say what the plate shows about wind.",
+     "adult": false,
+     "think": "Over the northern half of the Earth the turn is to the right. What would you expect in the southern half?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Sow now or wait? A farmer's dice test with the weather",
+   "mins": 28,
+   "days": 1,
+   "context": "In this activity you play a farmer who must choose when to sow, without knowing if a break in the rain will follow the first shower. You test three ways to sow and find out which choice is the safest.",
+   "materials": [
+    {
+     "item": "1 die (or 6 paper scraps numbered 1 to 6 in a bowl)",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of paper and a pencil for the score table",
+     "qty": 1
+    },
+    {
+     "item": "a second person to play, or play alone and write both parts",
+     "qty": 1
+    }
+   ],
+   "record": "Write a table with ten rows, one for each season, and three columns for Field A, Field B and Field C. At the end, add up each column and write the lowest score in each column.",
+   "setup": [
+    {
+     "art": "Three fields drawn on a sheet of paper, labelled A, B and C, each with ten small seed dots.",
+     "caption": "1. Draw three fields. Each field has ten seeds."
+    },
+    {
+     "art": "A die being rolled beside a score table with ten rows.",
+     "caption": "2. Roll the die once for each season. A 1 or 2 means a break follows the first shower."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Draw three fields on the paper and write the rule for each. Field A: sow all ten seeds at the first shower. Field B: wait for the second shower and sow all ten. Field C: sow five at the first shower and five at the second. Draw a table with ten rows, one for each season.",
+     "say": "These numbers are invented for a game and are not real farm figures. They show how a farmer can think about risk.",
+     "kid": "Draw three fields and the table. Read the rules aloud.",
+     "adult": false,
+     "parent": "Scores for each season. A: 10 if no break, 0 if a break. B: always 6, because late sowing loses some of the growing time. C: 8 if no break (5 early plus 3 late), and 3 if a break (the early five die and the late five give 3)."
+    },
+    {
+     "id": "a3s2",
+     "mins": 15,
+     "do": "Roll the die for each of the ten seasons. A 1 or 2 means a break follows the first shower. Any other number means no break. Write each field's score in the table.",
+     "say": "Roll the die. Did a break come? Which field did best that season? Which did worst?",
+     "kid": "Roll the die for each season. Write the scores in your table.",
+     "adult": false,
+     "parent": "If you have no die, write 1 to 6 on scraps of paper, put them in a bowl, draw one and put it back each time."
+    },
+    {
+     "id": "a3s3",
+     "mins": 8,
+     "do": "Add up each column and find the lowest score in each. Ask: which field has the best total? Which field has the safest worst year?",
+     "say": "Field A usually gives the most, yet it also gave a zero. If a zero meant no food for the year, which field would you choose?",
+     "kid": "Add up each field. Find its worst season. Say which field you would pick.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If one zero year meant your family had no food, which field would you pick, and why?",
+       "good": [
+        "Field B or C, because they never give zero.",
+        "It depends on how much risk a family can afford. A family with stored grain might pick A."
+       ]
+      }
+     ],
+     "think": "Farmers in dry places often grow millets, or store rain in tanks. How would those choices change the scores?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The bottle rain gauge and a wind diary: fifteen days of weather",
+   "days": 15,
+   "mins": 74,
+   "context": "In this project you make a rain gauge from a plastic bottle. You keep a diary of the rain, the wind and the clouds for fifteen days. You find your own patterns, and see how hard rain is to forecast.",
+   "materials": [
+    {
+     "item": "1 straight-sided plastic bottle of 1 litre or more",
+     "qty": 1
+    },
+    {
+     "item": "scissors (for the grown-up to cut the bottle)",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with millimetres and strong tape",
+     "qty": 1
+    },
+    {
+     "item": "a heavy pot or bucket to stand the bottle in so wind cannot knock it over",
+     "qty": 1
+    },
+    {
+     "item": "a strip of thin cloth or paper, 30 centimetres long, tied to a stick (for the wind streamer)",
+     "qty": 1
+    },
+    {
+     "item": "a phone compass, to find north once",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Grown-up cuts the top off the bottle. Tape the ruler on. Stand the gauge and the streamer outside and find north."
+    },
+    {
+     "day": 2,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 3,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 4,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 5,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 6,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 7,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 8,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 9,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 10,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 11,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 12,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 13,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 14,
+     "mins": 3,
+     "what": "Read the rain depth in millimetres, empty the gauge, and note wind and clouds. Do this at the same time each morning."
+    },
+    {
+     "day": 15,
+     "mins": 15,
+     "what": "Draw the graphs and find your patterns."
+    }
+   ],
+   "record": "Make a table with 15 rows. For each day write the rain in millimetres, which way the streamer points, and whether the sky is clear, partly cloudy or full of cloud. At the end draw a bar chart of the rain for each day.",
+   "setup": [
+    {
+     "art": "A plastic bottle cut off at the shoulder, standing in a pot on a window ledge, with a ruler taped to its side.",
+     "caption": "1. A grown-up cuts the top off the bottle. Tape a ruler on the side, starting at 0 at the bottom."
+    },
+    {
+     "art": "A streamer on a stick tied to a balcony rail, with a note showing north on the ledge.",
+     "caption": "2. Tie a streamer to a stick. Find north with a phone compass and mark it."
+    },
+    {
+     "art": "A notebook page with a table of fifteen rows for rain, wind and cloud.",
+     "caption": "3. Each morning read the gauge, empty it and fill in one row."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "A grown-up cuts the top off a straight-sided plastic bottle, about at the shoulder. Tape the ruler to the outside, with 0 at the bottom. Stand the bottle upright in a pot or bucket on a ledge or balcony in the open, not under a roof. Tie the streamer to a stick and fix it near the gauge. Use the phone compass once, to find north and mark it.",
+     "say": "A rain gauge measures how deep the rain would lie on flat ground. Why must the bottle be straight-sided?",
+     "kid": "Cut a bottle (with a grown-up). Tape on the ruler. Set it outside.",
+     "adult": true,
+     "parent": "The grown-up does the cutting and checks the sharp edge. Fold the edge over with tape. Test the gauge: pour a little water in and check that the ruler reads the depth of the water. The depth in a straight-sided bottle is the depth of rain."
+    },
+    {
+     "id": "p1s2",
+     "mins": 39,
+     "do": "Each morning, at about the same time, read the depth of water in the bottle in millimetres. Empty the bottle. Look at the streamer and write which way it points. Look at the sky and write clear, part cloud or full cloud. Fill in one row of the table. Each day takes about 3 minutes.",
+     "say": "Did it rain? Which way does the streamer point? The wind comes from the opposite side. What do you see in the sky?",
+     "kid": "Read the rain. Empty the bottle. Look at the streamer and the sky.",
+     "adult": false,
+     "parent": "Missed a day? Read the gauge anyway on the next morning, and write the rain as 'two days' in that row. Do not guess the missing day. If no rain falls for the whole fifteen days, that is a real result. A zero is data. In a dry season, you can compare your own zeroes with the rain figures that the weather office gives for your district, if you have internet.",
+     "wait": "Do this each morning for 13 days (days 2 to 14)"
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "On day 15, add up the rain. Draw a bar chart of the rain for each day. Look for patterns. Did a change in the wind come before rain? Was there a run of dry days like a break?",
+     "say": "Which day had the most rain? Did the wind change before it? Could you have guessed the rain a day ahead?",
+     "kid": "Draw the bars. Look for a pattern. Say what you found.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Could you forecast tomorrow's rain from your diary? How sure would you be?",
+       "good": [
+        "Only a little, because I have only fifteen days of notes.",
+        "Sometimes rain came after cloud, but not every time. So I could say how likely, not promise."
+       ]
+      }
+     ],
+     "think": "If you could add a second diary from a friend in another town, what would you compare?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Store the downpour: catch the run-off in a chain of tanks",
+   "mins": 38,
+   "context": "In this challenge you design a chain of tanks to catch one sudden downpour, so less water runs away to the sea. People in India have solved this problem for centuries with eris, johads and ponds.",
+   "problem": "A sloping tray stands for a hillside. You pour 500 millilitres of water over it in about 20 seconds, like a sudden heavy shower. Build tanks at the foot of the slope that hold as much of the water as you can. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home, and a tray or a board for the slope. No pump and no mains electricity.",
+    "The slope stays at one angle, about 2 books high, for every test.",
+    "Pour exactly 500 millilitres each time, measured with a jug, in about 20 seconds.",
+    "Measure the water that runs past your tanks into a tray on the floor, and the water that stays in your tanks.",
+    "Test your design at least three times, because one test can be a fluke."
+   ],
+   "materials": [
+    "a large steel tray or a board for the slope, and 2 to 3 books to prop it",
+    "plastic cups, small bowls, steel katoris and a spoon",
+    "a lump of atta dough or clay to make small walls, and a flat spoon",
+    "a measuring jug with millilitres and a second large tray to catch the run-off",
+    "a towel, and a sponge or cloth to mop up",
+    "paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A large steel tray propped up on two books, with a row of cups at the low end and a big tray on the floor below.",
+     "caption": "1. Prop the slope on 2 books. Put the catching tray at the foot."
+    },
+    {
+     "art": "A child pouring a jug of water over the sloping tray while a chain of three cups waits at the bottom.",
+     "caption": "2. Pour 500 millilitres in about 20 seconds and watch where the water goes."
+    },
+    {
+     "art": "A jug being used to measure the water left in each cup and the water in the floor tray.",
+     "caption": "3. Measure the water in each tank and in the floor tray."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Do this near a sink, in a bathroom or on a towel. Prop the tray on 2 books. Put the large tray under the low end. Pour 500 millilitres over the slope in about 20 seconds with no tanks, and measure the water that reaches the floor tray.",
+     "say": "First we see what happens with no tanks. How much of the water runs away? Why do you think so?",
+     "kid": "Pour water down the slope with no tanks. Measure what runs away.",
+     "adult": false,
+     "parent": "Pour from a low height so the water does not splash out. Mop up between tests. Keep the water for the garden or a plant afterwards."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Build a chain of tanks with your cups and dough, each tank spilling into the next. Test it with a new 500 millilitres. Measure what stays in the tanks and what runs away.",
+     "say": "A chain of tanks catches what the first tank cannot hold. How much stays in your tanks this time?",
+     "kid": "Build a chain of tanks. Pour. Measure what stays.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a chain of tanks hold more than one tank of the same size?",
+       "good": [
+        "Because each tank passes its extra water on to the next one, so less is lost.",
+        "The extra water from one tank fills the next tank."
+       ]
+      }
+     ],
+     "parent": "Let the child choose the number and size of tanks. Do not say which design is right."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Now try a more creative design. For example, dig channels in the dough to lead water to the tanks. Or put a folded cloth where the water will land, so it soaks in. Or use a lid to cut the water lost in the air. Test again. Compare with the first design.",
+     "say": "Which design held more? Did a surprising idea beat the usual one?",
+     "kid": "Try a new idea. Pour again. Measure again.",
+     "adult": false,
+     "parent": "The usual answers are tanks in a chain and walls of dough. Creative answers soak the water in (like a johad) or spread it, or slow it down with ridges across the slope. There is no single right answer."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 8,
+     "do": "Compare all designs in a table: water kept, water lost, and what you changed. Ask your child to pick the design to build on a real hillside. Ask what the real hill would need that the tray does not have.",
+     "say": "What would a real village have to think about that a tray does not show?",
+     "kid": "Compare your designs. Pick one. Say what a real hill would need.",
+     "adult": false,
+     "think": "A town can get a month's rain in one afternoon and still run short of water in the dry months. What would you build, to keep the afternoon's water for the dry months?"
+    }
+   ],
+   "general": [
+    "Build a chain of tanks, with each tank spilling into the next, as the eris of Tamil Nadu do.",
+    "Build a low wall of dough across the slope to slow the water down, so more of it soaks in or is caught.",
+    "Make one large tank at the bottom instead of many small ones, and compare how much each design holds."
+   ],
+   "creative": [
+    "Lay a damp cloth or sponge on the slope so that some water soaks in before it can run away, as the soil does.",
+    "Cut shallow channels in the dough that bring the water to the tanks, like the channels that feed an eri.",
+    "Cover one tank with a lid or a plate. After an hour, check if it lost less water to the air than an open tank."
+   ],
+   "your_turn": "Design your own way to hold one downpour for the dry months, using things at home. What did you change that kept more water? Would your design work for a flat city street, a village field or a hillside? Why?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Heat, wind and mountains (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks three things. You say why land and sea warm differently, how a wind picks up and loses water, and how the two monsoons differ.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A road and a lake beside it get the same sun all morning. At noon, which is hotter to touch?",
+     "opts": [
+      "The lake",
+      "The road",
+      "They are the same"
+     ],
+     "a": 1,
+     "why": "The same sunshine raises dry ground much more than deep water. Choosing the lake treats water as quick to heat, which it is not.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A monsoon wind blows from the same direction all year.",
+     "a": false,
+     "why": "False. A monsoon reverses with the seasons. Over India the wind comes from the southwest in summer and from the northeast in winter.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Air flows from higher pressure towards ____ pressure.",
+     "a": [
+      "lower"
+     ],
+     "why": "Air moves from where it pushes more to where it pushes less. The hot plain in summer has lower pressure, so air flows in.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Does the wind pick up water or drop it? Sort each one.",
+     "cats": [
+      "Picks up water",
+      "Drops water as rain"
+     ],
+     "items": [
+      [
+       "blowing over the warm sea south of the Equator",
+       "Picks up water"
+      ],
+      [
+       "climbing the windward side of the Western Ghats",
+       "Drops water as rain"
+      ],
+      [
+       "crossing the warm Bay of Bengal in October",
+       "Picks up water"
+      ],
+      [
+       "rising and cooling in a tall cloud",
+       "Drops water as rain"
+      ]
+     ],
+     "a": "as given",
+     "why": "Warm sea feeds water vapour into the air. Rising air cools, and cool air cannot hold as much vapour, so it falls as rain.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each word to what it means.",
+     "pairs": [
+      [
+       "Windward side",
+       "The side that faces the wind and gets the rain"
+      ],
+      [
+       "Rain shadow",
+       "The dry area behind a mountain"
+      ],
+      [
+       "Break",
+       "Days when the rain stops over most of the country"
+      ],
+      [
+       "Active spell",
+       "A run of days with rain over much of the country"
+      ]
+     ],
+     "a": "as given",
+     "why": "A windward slope is wet and the far side is dry. Inside a rainy season, wet spells and breaks follow each other.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put the wind's journey in order, from the start.",
+     "a": [
+      "Begins over the cool Indian Ocean south of the Equator",
+      "Crosses the Equator near Somalia",
+      "Turns to come from the southwest",
+      "Reaches the coast of Kerala",
+      "Climbs the Western Ghats"
+     ],
+     "why": "The wind starts far south, crosses the Equator, turns right because of the Earth's spin, and then meets the land. The hills come last.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Two towns 100 kilometres apart get 5,000 and 700 millimetres of rain a year under the same wind. Why?",
+     "opts": [
+      "A line of hills lies between them",
+      "One town is older",
+      "One town has more people"
+     ],
+     "a": 0,
+     "why": "Hills make air climb and lose its water on one side. Age and people do not change the rain.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "In winter, most of India has clear skies because the wind comes from dry land.",
+     "a": true,
+     "why": "True. The northeast wind blows off the land, so it has little water for most places. Only where it crosses a sea, such as the Bay of Bengal, does it bring rain.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A farmer in Tamil Nadu sows paddy in October. A farmer in Maharashtra sows ragi in June. What does this show?",
+     "opts": [
+      "One of them is sowing at the wrong time",
+      "The wind is the same, only the farmers differ",
+      "Each waits for the rain of a different monsoon"
+     ],
+     "a": 2,
+     "why": "The Tamil Nadu coast gets much of its rain from the northeast monsoon, and Maharashtra from the southwest monsoon. Each farmer follows the wind that waters her own field.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Water vapour is invisible. Where is the water in Kerala's June air, and how could you show it?",
+     "a": "A good answer says the water is in the air as an invisible gas called water vapour, taken up from the warm sea. It can be shown by a cold glass or steel plate, where drops form on the outside as the vapour cools.",
+     "why": "The wind carries water without showing it. Cooling a surface turns some vapour back into drops we can see.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a mountain wall with wind from the left. Mark the rain, the rain shadow and where the air cools.",
+     "a": "A slope facing the wind, with arrows climbing it. Rain and cloud on that slope. A label where the air cools. A dry area on the far side.",
+     "why": "The wind loses its water as it climbs and cools, so the far side is dry.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "Suppose sand warms five times as much as water. Sand warms 10 degrees. How much does the water warm?",
+     "a": "2",
+     "why": "10 divided by 5 is 2. The water rises 2 degrees for the same heat that raises the sand 10 degrees.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Should the weather office count the monsoon by calendar months or by when the rain really comes?",
+     "views": [
+      {
+       "who": "A weather office statistician (an imagined view)",
+       "says": "Count the same four months each year, from June to September. Then we can compare one year with another."
+      },
+      {
+       "who": "A farmer on rain-fed land (an imagined view)",
+       "says": "Count by the rain on my field. The monsoon has not come until a lasting rain falls."
+      }
+     ],
+     "ask": "Which view would you use to compare 50 years of seasons? Which would you use to decide when to sow?",
+     "a": "Answers vary. A strong answer sees that the fixed months suit comparing years, and the rain-based view suits a farmer's decision. Neither is wrong, because they answer different questions.",
+     "why": "The fixed months make a fair record over many years. The rain on a field decides a crop. Which one is better depends on what you want to know.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Which is a fair test of whether sand heats faster than water?",
+     "opts": [
+      "Big bowl of sand in sun, cup of water in shade",
+      "Same bowls, same amounts, side by side in the same sun",
+      "Sand in the sun an hour, water ten minutes"
+     ],
+     "a": 1,
+     "why": "A fair test changes one thing. Different amounts, places or times would change more than one thing, so the answer would not be clear.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A district gets double its usual rain and another gets none. What is the average of the two, compared with the usual?",
+     "opts": [
+      "Exactly the usual rain",
+      "Double the usual rain",
+      "No rain"
+     ],
+     "a": 0,
+     "why": "Double and none balance out, so the average looks normal. Neither district had a normal year, which is why one number for a whole country can hide floods and droughts.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Oceans, forecasts and fair tests (stretch)",
+   "tier": "stretch",
+   "mins": 28,
+   "context": "This sheet asks you to use the ideas in new places. You look at how long a wind spends over the sea, how El Niño works, and how a forecast fits a farmer's needs.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which change would make a wind carry less water from a warm sea?",
+     "opts": [
+      "A longer route over the same warm sea",
+      "The same warm sea a day later",
+      "Crossing a cool sea instead of a warm one"
+     ],
+     "a": 2,
+     "why": "Water evaporates faster from a warm sea, and the wind takes up more water the longer it stays over it. The cool sea gives it much less.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "On a summer afternoon dry land is ____ than the sea beside it.",
+     "a": [
+      "hotter",
+      "warmer"
+     ],
+     "why": "Dry ground heats up faster than water in the same sun, and that difference starts the wind.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "The northeast monsoon and the southwest monsoon bring rain to the same coasts at the same time.",
+     "a": false,
+     "why": "False. The southwest monsoon waters the west coast and most of the country in summer. The northeast monsoon waters the southeast coast, such as Tamil Nadu, from about October.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A wet sea wind meets a 2 kilometre high coastal range. Where is the driest place likely to be?",
+     "opts": [
+      "On the far side of the range",
+      "On the sea side of the range",
+      "On the top of the range"
+     ],
+     "a": 0,
+     "why": "The far side lies in the rain shadow, because the air has already lost much of its water on the climb.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of an El Niño year in order, from the start.",
+     "a": [
+      "The steady Pacific winds weaken",
+      "Warm water spreads east towards Peru",
+      "Rising air and rain move east with the warm water",
+      "More air sinks over Indonesia and India",
+      "India's monsoon rain is often weaker"
+     ],
+     "why": "The winds that pile up warm water in the west weaken first. The warm water moves east and rain follows it. Air must sink somewhere else, and sinking air gives little rain.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each ocean pattern to what it is.",
+     "pairs": [
+      [
+       "El Niño",
+       "Warm water spreads east across the Pacific"
+      ],
+      [
+       "La Niña",
+       "The eastern Pacific is cooler than usual"
+      ],
+      [
+       "Positive dipole",
+       "Warm sea near East Africa and cool sea near Sumatra"
+      ],
+      [
+       "Upwelling",
+       "Cold deep water rising near a coast"
+      ]
+     ],
+     "a": "as given",
+     "why": "El Niño and La Niña are two sides of one Pacific pattern. The dipole is a pattern of the Indian Ocean. Upwelling is a coastal effect of wind.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "The weather office warns that rain will be above normal. Why might a farmer in a dry district still lose her crop?",
+     "opts": [
+      "Forecasts are always wrong",
+      "The rain may come in one burst, followed by a long break",
+      "Above-normal rain harms every crop"
+     ],
+     "a": 1,
+     "why": "A season's total says nothing about timing. Seedlings can wilt in a three-week break even in a year with plenty of rain.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A village has an eri tank. What can it do in a three-week break, and what can it not do?",
+     "a": "A good answer says the tank can store water from earlier rain, so the crop can be watered through the break. It cannot make rain, and it cannot help if it was never filled or if the break is longer than its store.",
+     "why": "Storage spreads the rain over time. It cannot create rain that never fell.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Which monsoon does each one describe?",
+     "cats": [
+      "Southwest monsoon",
+      "Northeast monsoon"
+     ],
+     "items": [
+      [
+       "blows from the sea towards the land",
+       "Southwest monsoon"
+      ],
+      [
+       "blows from the land towards the sea",
+       "Northeast monsoon"
+      ],
+      [
+       "reaches Kerala first, about 1 June",
+       "Southwest monsoon"
+      ],
+      [
+       "crosses the Bay of Bengal before it reaches the coast",
+       "Northeast monsoon"
+      ]
+     ],
+     "a": "as given",
+     "why": "The summer wind comes in from the sea and the winter wind goes out from the land. Only part of the winter wind crosses a sea on the way to the southeast coast.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a labelled sketch to show how the monsoon wind gets its water. Include the sun, the sea, vapour and the wind.",
+     "a": "The Sun above a warm sea. Arrows of vapour rising from the sea. A wind arrow crossing to a coast. A label on each part.",
+     "why": "The Sun warms the sea, water evaporates into the air, and the wind carries the vapour towards the land.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why is a steel tumbler of water in the sun cooler to touch than an empty steel tumbler beside it?",
+     "opts": [
+      "Steel cannot hold any heat",
+      "Water reflects all the sunlight",
+      "Water takes in much heat for a small warming"
+     ],
+     "a": 2,
+     "why": "It takes much more heat to raise the temperature of water than of the empty tumbler's air. Steel does hold heat, and water does not reflect all the light.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Has haze made the monsoon weaker, or is a hotter world making it stronger? Scientists still argue.",
+     "views": [
+      {
+       "who": "Scientists who study haze over South Asia",
+       "says": "Smoke and dust dim the sunshine, so there is less evaporation and a smaller difference in heat. This may have weakened the monsoon for some decades."
+      },
+      {
+       "who": "Climate modellers",
+       "says": "Hotter air holds more water vapour, so most models give more rain as the world heats. They also say the models copy the monsoon less well than temperature."
+      }
+     ],
+     "ask": "Which view would you want more evidence for? What would you ask a scientist for?",
+     "a": "Answers vary. A strong answer asks for measurements over many years, or a test of the models against past monsoons. It treats neither view as settled.",
+     "why": "Both ideas have evidence and both have gaps. When scientists have not yet agreed, the fair step is to ask what would settle the question.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "Three days of rain are 0, 0 and 90 millimetres. What is the average? Did any day have that much?",
+     "a": "30 millimetres a day. No day had 30 millimetres.",
+     "why": "0 + 0 + 90 = 90, and 90 divided by 3 is 30. Yet no single day had 30 millimetres. The average does not describe a day.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a wind take up more water on a long trip over a warm sea than on a short one?",
+     "opts": [
+      "It has more time to take up vapour",
+      "The sea gets saltier on a long trip",
+      "Waves are higher in the middle"
+     ],
+     "a": 0,
+     "why": "Water keeps evaporating into the wind all the time it is over the warm sea. The longer the trip, the more it holds.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If the Pacific Ocean is warm near Peru, the rain in India is certain to be low.",
+     "a": false,
+     "why": "False. A warm patch makes a poor monsoon more likely, and some El Niño years have had near-normal rain in India.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty sums and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to find what an average hides, to follow a chain of causes, and to ask questions that scientists have not answered yet.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Rain over four weeks was 0, 0, 0 and 120 millimetres. A reporter says '30 millimetres a week'. What does that hide?",
+     "opts": [
+      "The sum is wrong",
+      "Three weeks were dry and one was very wet",
+      "It rained every week"
+     ],
+     "a": 1,
+     "why": "The average of 30 is right, but it hides that nearly all the rain fell in one week. A crop would suffer in the three dry weeks.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "In summer the sea is warmer than the land at midnight, because the sea keeps its heat.",
+     "a": true,
+     "why": "True. Water loses heat slowly, and dry land loses it quickly, so after sunset the order reverses.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Suppose a wind takes up equal water each hour. After 2 days it holds ____ as much vapour as after 1.",
+     "a": [
+      "twice"
+     ],
+     "why": "Two days is twice the time, so it takes up twice the water. Real winds do not take up the same each hour, but this simple idea shows why a long trip matters.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Air at a ridge's foot is 30 degrees and cools 6 degrees per kilometre up. How warm is it 2 kilometres up?",
+     "opts": [
+      "12 degrees",
+      "24 degrees",
+      "18 degrees"
+     ],
+     "a": 2,
+     "why": "Two kilometres cool it by 6 + 6 = 12 degrees, so 30 - 12 = 18. Choosing 24 counts only one kilometre, and 12 gives the amount cooled instead of the temperature.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A forecast gives chances, not promises. Write one thing a farmer can do to protect her crop from a poor outcome.",
+     "a": "A good answer names one real action. Examples are sowing in two lots, growing a millet that needs little water, storing rain in a tank, or asking for the forecast for her district.",
+     "why": "A forecast of chances is useful if you plan for the less likely result too. Spreading the risk is one way.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order to show how heat on land starts a wind.",
+     "a": [
+      "The Sun heats the dry land strongly",
+      "The air above the land heats and spreads out",
+      "The air pressure over the land falls",
+      "Air from the cooler sea flows in"
+     ],
+     "why": "Heat comes first. Hot air spreads, so its pressure falls. Air then moves from higher to lower pressure.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each idea about what drives the monsoon to who holds it.",
+     "pairs": [
+      [
+       "The Sun heats Asia more than the ocean, so air flows in",
+       "Edmond Halley"
+      ],
+      [
+       "The monsoon is the tropical rain belt moving north",
+       "Sulochana Gadgil"
+      ],
+      [
+       "The Himalayas matter mainly as a wall against cold dry air",
+       "William Boos and Zhiming Kuang"
+      ],
+      [
+       "A heated high plateau makes the monsoon strong",
+       "Scientists who study the Tibetan Plateau"
+      ]
+     ],
+     "a": "as given",
+     "why": "These four ideas each explain part of the evidence. None has settled the question, which is why scientists still argue.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Warm water moves from Indonesia towards Peru. Why might India then get less rain?",
+     "opts": [
+      "More air sinks over India, and sinking air gives little rain",
+      "The monsoon wind stops completely",
+      "The Indian Ocean turns cold"
+     ],
+     "a": 0,
+     "why": "Air that rises over the warm water must sink somewhere else. When more of it sinks over India, there is less rising air to make rain.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Some scientists think the dipole is partly an effect of El Niño. Name one test that could show if they are right.",
+     "a": "A good answer looks for years when the dipole formed with no El Niño. Or it counts how often each comes alone over many years. Or it runs a computer model with the Pacific held steady.",
+     "why": "If the dipole sometimes comes alone, it is a pattern of its own. If it never does, it may be an effect of the Pacific.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Mahabaleshwar, Agumbe, Mawsynram, Pune.",
+     "a": "Pune, because it lies in the rain shadow of the Ghats. The other three lie in or on hills that face the wet wind.",
+     "why": "The three wettest places stand where the wind is forced up a slope. Pune is on the dry side.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "In one year the fisher's boat stays on the sand, and the farmer's field gets good rain. Is that a good monsoon?",
+     "views": [
+      {
+       "who": "A farmer on rain-fed land (an imagined view)",
+       "says": "A good monsoon is the rain that grows the crop on time."
+      },
+      {
+       "who": "A fisher on the Kerala coast (an imagined view)",
+       "says": "A good monsoon feeds the sea, so there are fish after the rough weeks."
+      },
+      {
+       "who": "A city dweller after a flood (an imagined view)",
+       "says": "A good monsoon fills the lakes and does not flood the streets."
+      }
+     ],
+     "ask": "Who should decide what a good monsoon is? Could one number show it?",
+     "a": "Answers vary. A strong answer says each person judges the same wind from where they stand. So one number, such as total rain, cannot say if a season was good for everyone.",
+     "why": "The same wind does different things in different places. Words like good and bad come from where we stand.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph with weeks across and rain up for a season with a three-week break in the middle. Mark the break.",
+     "a": "A graph with tall bars or a high line for the first weeks, three weeks of near-zero bars labelled break, and tall bars again afterwards.",
+     "why": "A break is a run of days with almost no rain between wet spells, even in a season whose total is normal.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "Suppose a wind covers 3,000 kilometres in 6 days at a steady pace. How many kilometres does it cover each day?",
+     "a": "500",
+     "why": "3,000 divided by 6 is 500 kilometres a day. This is its average speed over the whole trip.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A computer model that uses the laws of physics can never be wrong.",
+     "a": false,
+     "why": "False. A model is only as good as what it copies. The monsoon's clouds are hard to copy, and forecasters have said that models still miss some droughts.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Write one question about the monsoon that nobody can answer yet. How might a scientist start to find out?",
+     "a": "A good answer names a real open question. One example is whether the monsoon will bring more or less rain in a hotter world. It also gives one way to start, such as more measurements or a computer test.",
+     "why": "Asking an open question and a way to start is how science grows.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A coastal wind blows from the sea for four months and from the land for four months. What is this pattern?",
+   "opts": [
+    "A cyclone",
+    "A monsoon",
+    "A sea breeze that turns each day"
+   ],
+   "a": 1,
+   "why": "A monsoon turns with the seasons. A sea breeze turns every day, and a cyclone is a spinning storm. If you chose the sea breeze, you matched the turning but not the timetable.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which place has the bigger swing between day and night temperatures?",
+   "opts": [
+    "A coastal town, where the sea heats quickly",
+    "Both swing the same, under the same Sun",
+    "A desert town, where dry ground heats and cools fast"
+   ],
+   "a": 2,
+   "why": "Dry ground changes temperature quickly and the sea changes slowly, so the desert swings more. Choosing the coast takes the sea to be as quick as the sand.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Air over a hot plain is warmer than air over a nearby sea. Which way does the wind blow at the ground?",
+   "opts": [
+    "From the sea towards the plain",
+    "From the plain towards the sea",
+    "It does not blow at all"
+   ],
+   "a": 0,
+   "why": "Hot air spreads out, so the pressure over the plain falls. Air flows from higher pressure to lower, so the wind comes in from the sea.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A raindrop falls on Kerala in June. Where did most of its water come from?",
+   "opts": [
+    "Melted snow from the Himalayas",
+    "The warm sea the wind crossed",
+    "Kerala's own soil that morning"
+   ],
+   "a": 1,
+   "why": "The wind picked up water vapour from the warm sea all along its journey. Himalayan snow melts into rivers and does not feed the wind.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A wind that crosses the Equator going north ends up coming from the southwest. Why does it turn?",
+   "opts": [
+    "The spinning Earth turns moving air to the right",
+    "Hills push it towards the west",
+    "The Sun pulls it towards the east"
+   ],
+   "a": 0,
+   "why": "Moving air is turned to the right in the northern half of the world because the Earth spins under it. Hills and the Sun do not make this turn.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why does rain fall on the side of a mountain that faces the wind?",
+   "opts": [
+    "Mountains make water inside themselves",
+    "Sinking air squeezes drops out of the clouds",
+    "Rising air cools, and its vapour turns into drops"
+   ],
+   "a": 2,
+   "why": "Air that climbs gets cooler, and cool air holds less vapour, so the vapour turns to drops. Sinking air warms up and keeps its water.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "In November, the coast near Chennai gets rain while Delhi has clear skies, under the same northeast wind. Why?",
+   "opts": [
+    "Chennai lies nearer the Equator and is always wet",
+    "On its way to the coast the wind crosses warm sea",
+    "The wind blows only over southern India"
+   ],
+   "a": 1,
+   "why": "A wind that crosses a warm sea picks up vapour and can rain on the coast. The wind that reaches Delhi has come over dry land.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "In 6 of 10 El Niño years India's rain was low. In 4 it was normal. What can we say?",
+   "opts": [
+    "El Niño always dries India",
+    "El Niño has no effect on India's rain",
+    "El Niño makes a poor monsoon more likely, not certain"
+   ],
+   "a": 2,
+   "why": "Six in ten is more than chance would give, but four years were normal. So El Niño changes the odds and leaves the result open.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A farmer asks about rain on one Tuesday. The April forecast says normal rain for all India. Can it answer?",
+   "opts": [
+    "No, it covers the whole season and country",
+    "Yes, normal means rain every Tuesday",
+    "Yes, it names the rain for each district"
+   ],
+   "a": 0,
+   "why": "A forecast of the season's total says nothing about one week in one field. For that, a farmer needs the short forecasts for her district.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A forecaster gives a 7 in 10 chance of above-average rain. The season is below average. What is fair to say?",
+   "opts": [
+    "The forecast was wrong, because it said rain",
+    "Not necessarily wrong, since the less likely result can happen",
+    "The forecaster should have said 10 in 10"
+   ],
+   "a": 1,
+   "why": "A 7 in 10 chance leaves 3 in 10 for the other result. A forecast of chances is checked over many seasons and not by one.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Two scientists disagree about what drives the monsoon. What is the best first step?",
+   "opts": [
+    "Pick the older explanation",
+    "Pick the one who sounds most sure",
+    "Ask what evidence each one has"
+   ],
+   "a": 2,
+   "why": "Age and confidence say nothing about whether an idea is right. Evidence can be checked, so we start by asking what each scientist has found.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Nobody can remove the Himalayas to see what they do to the monsoon. How can scientists still test the idea?",
+   "opts": [
+    "Run computer experiments with the mountains changed",
+    "They cannot, so the question is meaningless",
+    "Ask farmers to vote on it"
+   ],
+   "a": 0,
+   "why": "A computer model can be run with and without a mountain. It is not proof, but it is a fair test of what the idea predicts.",
+   "outcome": 7
+  }
+ ],
+ "applications": [
+  "The India Meteorological Department sends farmers a message twice a week with the forecast for their own district for the next five days. A farmer on rain-fed land uses it to decide whether to sow this week or wait.",
+  "A reservoir behind a dam fills in the monsoon and is let out for towns, fields and power through the dry months. Look up the level of a dam near you after the rains, and notice how it falls through the year.",
+  "In the Kaveri delta of Tamil Nadu, the water for paddy comes from rain that fell weeks earlier in the hills of Kodagu. Canal gates open and close according to the level of the dam upstream.",
+  "Fishing boats in many coastal states stay on land during the roughest weeks of the monsoon. The pause also protects the breeding fish, so the catch can recover.",
+  "Cities plan drains, and some ask new buildings to catch rainwater on the roof or in the ground. Notice the pipes and tanks on buildings near you, and think of the eris and johads they copy.",
+  "Almanacs and the sayings of Ghagh and Bhadli turn long watching of winds, clouds and birds into rules for sowing. Researchers have tested some of them, and found that some do better than chance."
+ ],
+ "spotted": [
+  {
+   "text": "Wet one finger each morning for a week and hold it up outside a window. Notice which side feels cooler, and whether that side changes when the rains start.",
+   "art": "A child holding a wet finger up at an open window with small arrows showing the wind."
+  },
+  {
+   "text": "On a humid day and on a dry day, hang a damp cloth on a line. Notice how long it takes to dry each time, and what the air feels like.",
+   "art": "Two damp cloths on a line, one in a humid cloudy sky and one in a dry bright sky."
+  },
+  {
+   "text": "Fill a steel tumbler with cold water on a monsoon day and stand it on the table. Notice the drops that form on the outside, and where the water in them came from.",
+   "art": "A steel tumbler with drops running down its outside on a kitchen table."
+  },
+  {
+   "text": "After a heavy shower, watch where the water runs on your road or school ground. Notice which low places hold it, and where the drains take it.",
+   "art": "A street after rain with arrows showing water running along the edge to a drain."
+  },
+  {
+   "text": "In a grocery shop, look at packets of rice, ragi, bajra and jowar. Notice which grains are grown with less water, and ask the shopkeeper which comes from nearby.",
+   "art": "Shelves of grain sacks with small labels for rice, ragi, bajra and jowar."
+  },
+  {
+   "text": "On the evening news or a weather app, look at the map in the monsoon months. Notice the colour for heavy rain, and see if your district is in it.",
+   "art": "A phone showing a weather map of India with coloured warning districts."
+  }
+ ],
+ "ask_kids": [
+  "In the place where you live, which months feel wet and which feel dry? Does the wind feel different in them?",
+  "If you were a frog, a farmer or a fisher, what would you want to know about the rain, and how far ahead?",
+  "Would you rather know the rain for a whole season, or whether it will rain on your school's sports day? Why?",
+  "What did the two bowls show you? What would you want to test next?"
+ ],
+ "jokes": [
+  {
+   "j": "What did the dry sand say to the cool sea?",
+   "a": "'You take forever to warm up!' The sea said, 'And you cannot keep anything warm for long!'"
+  },
+  {
+   "j": "Why does the monsoon wind never get lost?",
+   "a": "It has its own map: go southwest, and turn right at the Equator."
+  },
+  {
+   "j": "What did the cloud say when it reached the Western Ghats?",
+   "a": "'I am going to have to let it all out on this side!'"
+  },
+  {
+   "j": "Why did the purple frog stay underground for most of the year?",
+   "a": "He was waiting for the rain to ring his doorbell."
+  },
+  {
+   "j": "What is the monsoon's favourite music?",
+   "a": "Anything with lots of drops."
+  },
+  {
+   "j": "What did the Indian Ocean say to El Niño?",
+   "a": "'Why are you so warm? It is not even Christmas!' (The Peruvian fishers named El Niño because it often came near Christmas.)"
+  },
+  {
+   "j": "Why did the sponge win the monsoon race?",
+   "a": "It was the only runner who knew how to carry water and let it go at the right time."
+  },
+  {
+   "j": "What did the Himalayas say to the cold dry wind?",
+   "a": "'Sorry, we are a wall, not a doorway.'"
+  },
+  {
+   "j": "Why was the farmer happy with the average?",
+   "a": "Because her field was exactly average: half of it was flooded and half of it was dry."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "The weather office's long-period average for June to September is about 87 centimetres. 'Normal' rain is from 96 to 104 parts in 100 of that. Find the normal range in centimetres. Then find the rain in a year that is one-fifth short.",
+   "answer": "About 83.5 to 90.5 centimetres. One-fifth short is about 69.6 centimetres.",
+   "explain": "87 × 0.96 = 83.52 and 87 × 1.04 = 90.48. One-fifth short means 4 parts in 5 of the average, so 87 × 0.8 = 69.6.",
+   "math_unit": "math.fractions.decimals-and-percentages.L4",
+   "context": "This problem turns the weather office's parts of an average into real centimetres.",
+   "why_maths": "Forecasts are given as parts of an average, so you need percentages to see what a season's rain means."
+  },
+  {
+   "problem": "Mahabaleshwar gets about 5,000 millimetres of rain in a year and Pune, about 100 kilometres away, gets about 700. How many times as much rain does Mahabaleshwar get? What part of Mahabaleshwar's rain is Pune's, in parts in 100?",
+   "answer": "About 7 times as much. Pune gets about 14 parts in 100.",
+   "explain": "5,000 ÷ 700 is about 7.1. 700 ÷ 5,000 is 0.14, which is 14 parts in 100.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem compares two towns under the same wind with a ratio.",
+   "why_maths": "A ratio shows how strongly a mountain changes the rain, which one number for one place cannot show."
+  },
+  {
+   "problem": "Five districts got 400, 100, 600, 500 and 400 millimetres of rain in a season. Find the average. Which district is furthest from it, and by how much?",
+   "answer": "The average is 400 millimetres. The district with 100 millimetres is furthest, 300 millimetres below.",
+   "explain": "400 + 100 + 600 + 500 + 400 = 2,000, and 2,000 ÷ 5 = 400. The gaps from 400 are 0, 300, 200, 100 and 0.",
+   "math_unit": "math.data.reading-data.L4",
+   "context": "This problem shows an average that looks normal while one district is far below it.",
+   "why_maths": "An average can hide a drought, so you check how far each number is from it."
+  },
+  {
+   "problem": "Suppose the same heat raises a bowl of sand by 15 degrees, and raises the same amount of water by one-fifth as much. By how many degrees does the water rise? A bowl of water starts at 28 degrees. What does it reach?",
+   "answer": "The water rises 3 degrees and reaches 31 degrees.",
+   "explain": "15 ÷ 5 = 3. Then 28 + 3 = 31.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the idea from the bowl test, that water changes much less than sand for the same heat. The numbers are made up for the sum.",
+   "why_maths": "A ratio of changes tells us how many times faster land warms than sea, which is what starts a wind."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.weather.L4",
+  "title": "Ready Before the Rain",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How the Indian monsoon works",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the southwest wind cross the Equator and meet the Western Ghats, with the two branches over India.",
+   "check": "Not yet chosen. Find an explainer that names the Somali jet, the two branches and the dates, and preview it first."
+  },
+  {
+   "title": "Rain shadows: why one side of a mountain is wet and the other dry",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see moist air rise, cool and rain on one slope, and a dry area on the far side.",
+   "check": "Not yet chosen. Look for an explainer with a cross-section drawing, and check that it names cooling air and not a squeezing mountain."
+  },
+  {
+   "title": "El Niño and La Niña explained",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how warm water moving across the Pacific changes where the rain falls, including over India.",
+   "check": "Not yet chosen. Look for a film that says El Niño changes the odds of a weak monsoon and does not make it certain, and preview it first."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-therm",
+   "item": "A digital kitchen thermometer",
+   "kind": "tool",
+   "why": "For the Land and Sea Bowls test, to show the gap in degrees Celsius. About ₹150 to ₹400. The test also works by touch.",
+   "url": "https://www.amazon.in/s?k=digital+kitchen+thermometer",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, use your fingertip: push it 2 centimetres into each bowl and say which feels warmer. Never use a glass or mercury thermometer."
+  },
+  {
+   "id": "b-sand",
+   "item": "A small bag of clean dry sand",
+   "kind": "material",
+   "why": "The sand bowl in the Land and Sea Bowls test. About ₹30 to ₹60 at a hardware or aquarium shop.",
+   "url": "https://www.amazon.in/s?k=play+sand+1+kg",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, use dry soil from a pot, dry rava or table salt. All of them heat much faster than water."
+  },
+  {
+   "id": "b-sponge",
+   "item": "A kitchen sponge",
+   "kind": "material",
+   "why": "The wind's air in Walk the wind. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=kitchen+sponge",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Instead, use a folded cloth that holds water, such as a clean dishcloth."
+  },
+  {
+   "id": "b-die",
+   "item": "A die, or a ludo set",
+   "kind": "game",
+   "why": "The weather rolls in the farmer's dice test. About ₹10 to ₹30 for a die.",
+   "url": "https://www.amazon.in/s?k=dice+set",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Instead, write 1 to 6 on six paper scraps and draw one from a bowl each time."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A strong waterproof tape and a ruler with millimetres",
+   "kind": "tool",
+   "why": "To make the bottle rain gauge in the diary project and to measure the tanks. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=waterproof+tape+ruler",
+   "used_in": [
+    "p1",
+    "ch1"
+   ],
+   "plan": "Instead, draw a scale on a strip of paper and tape it flat, or use a school ruler and clear tape."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the 21 game cards and the worksheets",
+   "kind": "printing",
+   "why": "For the card game, the Year Line cards (2 pages) and the 3 worksheets (about 6 pages). About ₹2 to ₹5 a page at a print shop, or about ₹40 to ₹60 in all.",
+   "url": "any print and stationery shop",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, copy the 21 cards by hand onto small pieces of paper, and answer the worksheets in a notebook."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What happens to a puddle in the sun, and where does its water go?",
+   "a": "It evaporates. The water turns into invisible water vapour in the air."
+  },
+  {
+   "q": "Is hot air lighter or heavier than the same amount of cool air?",
+   "a": "Lighter, because it spreads out. That is why hot air rises."
+  },
+  {
+   "q": "Why do drops form on the outside of a cold glass of water on a humid day?",
+   "a": "Water vapour in the air meets the cold glass, cools and turns back into drops."
+  },
+  {
+   "q": "Is the Equator north or south of India?",
+   "a": "South of India."
+  },
+  {
+   "q": "A wind that blows towards the southwest is named after where it comes from. What is it called?",
+   "a": "A northeast wind."
+  },
+  {
+   "q": "A teacher says the average of 4 and 8 is 6. How did she find it?",
+   "a": "She added them to get 12 and divided by 2."
+  }
+ ],
+ "warm": {
+  "words": [
+   "OCEAN",
+   "WINDS",
+   "BREAK",
+   "CLOUD",
+   "RAINS"
+  ],
+  "quiz": [
+   [
+    "Dry sand warms up faster than the same amount of water in the same sunshine.",
+    true,
+    "Water needs much more heat to rise one degree, so the sand warms more."
+   ],
+   [
+    "At night the sea cools down faster than the land.",
+    false,
+    "Land loses its heat faster. The sea keeps its heat longer."
+   ],
+   [
+    "Air flows from higher pressure towards lower pressure.",
+    true,
+    "That is how a wind starts: air moves from where it pushes more to where it pushes less."
+   ],
+   [
+    "A monsoon wind blows from the same direction all year.",
+    false,
+    "A monsoon reverses with the seasons. It blows from the sea for part of the year and from the land for the rest."
+   ],
+   [
+    "Water vapour is a gas that you cannot see.",
+    true,
+    "Water in the air is invisible until it cools and turns into drops."
+   ],
+   [
+    "The side of a mountain that faces the wind is called the rain shadow.",
+    false,
+    "That side is the windward side. The rain shadow lies behind the mountain."
+   ],
+   [
+    "If the rain for all India is normal, no place had a flood or a drought.",
+    false,
+    "Floods and droughts can both happen in a year whose average is normal."
+   ],
+   [
+    "A wind is named after the direction it comes from.",
+    true,
+    "A northeast wind comes from the northeast and blows towards the southwest."
+   ],
+   [
+    "The Pacific Ocean can change the rain over India.",
+    true,
+    "El Niño often brings a weaker monsoon, though not every time."
+   ],
+   [
+    "Cold air can hold as much water vapour as warm air.",
+    false,
+    "Cold air holds less, which is why vapour turns to rain when air climbs and cools."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Sand",
+     "Steel spoon",
+     "Water",
+     "Iron gate"
+    ],
+    "Water",
+    "The other three heat up quickly in the sun. Water needs much more heat to warm up."
+   ],
+   [
+    [
+     "Mawsynram",
+     "Agumbe",
+     "Mahabaleshwar",
+     "Jaisalmer"
+    ],
+    "Jaisalmer",
+    "The first three stand in hills that face the wet wind. Jaisalmer in the Thar desert is very dry."
+   ],
+   [
+    [
+     "El Niño",
+     "La Niña",
+     "Dipole",
+     "Cyclone"
+    ],
+    "Cyclone",
+    "The other three are patterns of warm and cool sea. A cyclone is a spinning storm."
+   ],
+   [
+    [
+     "Ragi",
+     "Bajra",
+     "Jowar",
+     "Sugarcane"
+    ],
+    "Sugarcane",
+    "The first three are millets that ripen on little water. Sugarcane needs a lot."
+   ],
+   [
+    [
+     "Eri",
+     "Johad",
+     "Tank",
+     "Rain gauge"
+    ],
+    "Rain gauge",
+    "The other three store rain. A rain gauge measures it."
+   ]
+  ]
+ },
+ "cards_mins": 25,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "ch1",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

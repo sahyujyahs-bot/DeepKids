@@ -728,5 +728,2612 @@
    "prion",
    "life"
   ]
+ },
+ "terms": [
+  {
+   "term": "Molecule",
+   "meaning": "A small group of atoms joined together and moving as one piece.",
+   "example": "Water is a molecule of one oxygen atom joined to two hydrogen atoms.",
+   "art": "A water molecule drawn as one large ball with two small balls attached."
+  },
+  {
+   "term": "Carbohydrate",
+   "meaning": "A family of molecules made of sugars, either single sugars or chains of sugars.",
+   "example": "Rice, roti and ripe mango are rich in carbohydrates, mostly as starch and sugars.",
+   "art": "A plate of rice, a roti and a mango with sugar rings drawn beside them."
+  },
+  {
+   "term": "Lipid",
+   "meaning": "A family of molecules that do not mix with water, such as fats, oils and waxes.",
+   "example": "Ghee floating in a bowl of rasam is a lipid.",
+   "art": "A bowl of rasam with golden drops floating on top."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A family of molecules made of chains of amino acids that fold into working shapes.",
+   "example": "The white of an egg, the curd in dal and your own muscles are rich in protein.",
+   "art": "A chain of coloured beads folded into a ball."
+  },
+  {
+   "term": "Nucleic acid",
+   "meaning": "A family of molecules made of chains of nucleotides that carry instructions. DNA and RNA are nucleic acids.",
+   "example": "The instructions for building a mango tree are written in a nucleic acid inside every cell.",
+   "art": "A long ladder-like chain inside a cell with four colours of rungs."
+  },
+  {
+   "term": "Polymer",
+   "meaning": "A very long molecule made by joining many small units one after another.",
+   "example": "A starch chain is a polymer of glucose, like a garland is a string of flowers.",
+   "art": "A garland of marigolds with each flower labelled unit."
+  },
+  {
+   "term": "Monomer",
+   "meaning": "One small unit that joins with others to make a polymer.",
+   "example": "One glucose is a monomer of starch, and one amino acid is a monomer of a protein.",
+   "art": "A single marigold flower beside a full garland."
+  },
+  {
+   "term": "Digestion",
+   "meaning": "Taking food apart into small units that are small enough to pass from the gut into the blood.",
+   "example": "When you chew roti, the starch begins to be cut into sugars in your mouth.",
+   "art": "A chain of beads being snipped into single beads inside a stomach outline."
+  },
+  {
+   "term": "Sugar",
+   "meaning": "A small carbohydrate that tastes sweet and dissolves in water.",
+   "example": "The sweetness in sugarcane juice comes from sugars.",
+   "art": "A glass of sugarcane juice beside two sugar crystals."
+  },
+  {
+   "term": "Glucose",
+   "meaning": "The sugar that nearly every cell uses for energy and that plants make in their leaves.",
+   "example": "Your blood carries glucose to every cell all day.",
+   "art": "A hexagon of balls labelled glucose with a red blood vessel beside it."
+  },
+  {
+   "term": "Sucrose",
+   "meaning": "Table sugar, made of one glucose joined to one fructose.",
+   "example": "Sugar from sugarcane or beet is sucrose.",
+   "art": "Two linked rings, one labelled glucose and one fructose."
+  },
+  {
+   "term": "Lactose",
+   "meaning": "The sugar in milk, made of one glucose joined to one galactose.",
+   "example": "A glass of milk holds lactose.",
+   "art": "A glass of milk with two linked rings drawn beside it."
+  },
+  {
+   "term": "Starch",
+   "meaning": "A chain of glucose that plants store as fuel, with every unit facing the same way.",
+   "example": "Rice, ragi, potato and tapioca are all full of starch.",
+   "art": "A coiled chain of beads inside a grain of rice."
+  },
+  {
+   "term": "Glycogen",
+   "meaning": "A chain of glucose that animals store as fuel, mostly in the liver and muscles.",
+   "example": "Between meals, your liver cuts glucose off glycogen and sends it into your blood.",
+   "art": "A liver and a muscle with tiny branched chains of beads inside."
+  },
+  {
+   "term": "Cellulose",
+   "meaning": "A chain of glucose in which every second unit is flipped, so the chain runs straight and strong.",
+   "example": "A cotton shirt, a coir mat and paper are mostly cellulose.",
+   "art": "Straight parallel chains packed side by side into a fibre."
+  },
+  {
+   "term": "Fibre",
+   "meaning": "Strands of cellulose and other tough plant material that pass through the gut.",
+   "example": "The strings in a drumstick pod are fibre.",
+   "art": "A drumstick pod cut open with long strings showing."
+  },
+  {
+   "term": "Chitin",
+   "meaning": "A tough carbohydrate found in the outer skin of insects and in the walls of fungal cells.",
+   "example": "The hard shell of a beetle holds chitin.",
+   "art": "A beetle with its outer shell highlighted."
+  },
+  {
+   "term": "Fat",
+   "meaning": "A lipid that stores energy and is solid at room temperature.",
+   "example": "Ghee is a fat that is solid on a cold morning.",
+   "art": "A small steel katori of solid ghee."
+  },
+  {
+   "term": "Oil",
+   "meaning": "A fat that stays liquid at room temperature.",
+   "example": "Coconut oil in a bottle pours when it is warm.",
+   "art": "A bottle pouring golden oil into a pan."
+  },
+  {
+   "term": "Fatty acid",
+   "meaning": "A small chain of carbon atoms that is the building block of fats and oils.",
+   "example": "Fats are made from three fatty acids joined to a small hub.",
+   "art": "Three wiggly tails joined to a small hub."
+  },
+  {
+   "term": "Phospholipid",
+   "meaning": "A lipid with a head that mixes with water and two tails that avoid water.",
+   "example": "Phospholipids line up to make the skin around every cell.",
+   "art": "A drawing of a round head with two tails, many lined up in two rows."
+  },
+  {
+   "term": "Cell membrane",
+   "meaning": "The thin skin around every cell, made of a double sheet of lipids with proteins in it.",
+   "example": "A membrane keeps the inside of a cell from mixing with the outside.",
+   "art": "A cell zoomed in to show a double sheet of heads and tails."
+  },
+  {
+   "term": "Wax",
+   "meaning": "A lipid that stays solid and sheds water.",
+   "example": "Raindrops roll off a lotus leaf because the leaf is coated in wax.",
+   "art": "A lotus leaf with silver drops of rain rolling off."
+  },
+  {
+   "term": "Cholesterol",
+   "meaning": "A lipid with four small rings that every animal cell needs in the membrane.",
+   "example": "Your liver makes most of the cholesterol your body uses.",
+   "art": "Four joined rings shown tucked among phospholipids."
+  },
+  {
+   "term": "Hormone",
+   "meaning": "A messenger molecule that travels in the blood and tells cells what to do.",
+   "example": "Insulin is a hormone that tells cells to take in glucose.",
+   "art": "A small molecule travelling in a blood vessel to a cell."
+  },
+  {
+   "term": "Vitamin",
+   "meaning": "A small molecule that a body needs in tiny amounts to keep working.",
+   "example": "Sunlit skin makes vitamin D.",
+   "art": "A child in the sun with a small vitamin symbol over the skin."
+  },
+  {
+   "term": "Amino acid",
+   "meaning": "One of the twenty small units that join in chains to make proteins.",
+   "example": "Digestion cuts the protein in dal into single amino acids.",
+   "art": "A row of twenty different coloured beads."
+  },
+  {
+   "term": "Essential amino acid",
+   "meaning": "An amino acid that a body cannot make for itself and must get from food.",
+   "example": "Milk, eggs, fish, soya and combinations of grains with pulses supply them.",
+   "art": "A plate with a spread of foods with small bead symbols."
+  },
+  {
+   "term": "Fold",
+   "meaning": "To bend into a particular shape. A protein chain folds into one exact shape within a fraction of a second.",
+   "example": "A strip of paper folded into an origami crane has a fixed shape.",
+   "art": "A straight bead chain beside a folded shape."
+  },
+  {
+   "term": "Denatured",
+   "meaning": "Having lost the fold. A protein is denatured when heat or acid shakes the shape apart.",
+   "example": "Egg white turns solid in a hot pan because the proteins are denatured.",
+   "art": "A folded protein turning into a tangled thread."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A protein that makes one reaction go thousands of times faster. Each enzyme fits one kind of molecule.",
+   "example": "An enzyme in your spit starts to cut starch into sugars.",
+   "art": "An enzyme as a pocket gripping a starch chain."
+  },
+  {
+   "term": "Haemoglobin",
+   "meaning": "The red protein in blood that carries oxygen from the lungs to the rest of the body.",
+   "example": "Haemoglobin gives blood its red colour.",
+   "art": "A red blood cell with oxygen balls riding on small red shapes."
+  },
+  {
+   "term": "Collagen",
+   "meaning": "A strong, rope-like protein that holds skin, bones and tendons together.",
+   "example": "Collagen is the most plentiful protein in your body.",
+   "art": "Three strands twisted into one rope inside skin."
+  },
+  {
+   "term": "Antibody",
+   "meaning": "A protein that grips one particular germ and marks the germ for removal.",
+   "example": "After a vaccine, your body makes antibodies that fit a particular germ.",
+   "art": "A Y-shaped protein gripping a round germ."
+  },
+  {
+   "term": "Turnover",
+   "meaning": "The steady taking out and putting in of molecules in a living body, so that what a body is made of keeps changing.",
+   "example": "Many molecules in your muscles today were not there last month.",
+   "art": "A fountain with water leaving and arriving while the shape stays."
+  },
+  {
+   "term": "DNA",
+   "meaning": "A nucleic acid written in four kinds of nucleotide, which stores the instructions for making proteins.",
+   "example": "Every cell in a mango tree holds the same DNA.",
+   "art": "A twisted ladder with four colours of rungs."
+  },
+  {
+   "term": "RNA",
+   "meaning": "A nucleic acid like DNA that carries a copy of an instruction out of the centre of the cell to the ribosome.",
+   "example": "RNA is the copy that is read by a ribosome.",
+   "art": "A single strand leaving a cell's centre."
+  },
+  {
+   "term": "Nucleotide",
+   "meaning": "One unit of DNA or RNA. There are four kinds in each.",
+   "example": "The letters A, T, G and C stand for the four nucleotides of DNA.",
+   "art": "Four coloured beads labelled A, T, G and C."
+  },
+  {
+   "term": "Genetic code",
+   "meaning": "The rule that three letters of DNA or RNA stand for one amino acid.",
+   "example": "The three letters GCC stand for one particular amino acid.",
+   "art": "A short strand cut into groups of three letters with a bead below each group."
+  },
+  {
+   "term": "ATP",
+   "meaning": "A small molecule that carries energy inside cells from where it is made to where it is used.",
+   "example": "ATP is like small change in a market. Big notes of fuel are broken into coins that every stall accepts.",
+   "art": "A coin-like shape passing a small piece to a working molecule."
+  },
+  {
+   "term": "Phosphate",
+   "meaning": "A small group of one phosphorus atom surrounded by oxygen atoms.",
+   "example": "ATP passes on its last phosphate to give a reaction a push.",
+   "art": "A small ball with four smaller balls around it."
+  },
+  {
+   "term": "Ribosome",
+   "meaning": "A small machine in every cell that reads an RNA copy and joins amino acids into a protein. A ribosome is built from RNA and proteins.",
+   "example": "A bacterium's ribosome adds many amino acids every second.",
+   "art": "An RNA tape threading through a two-part machine as a chain grows."
+  },
+  {
+   "term": "Glycoprotein",
+   "meaning": "A protein with a short sugar chain fixed to it.",
+   "example": "The sugar chains on the outside of your red blood cells are fixed to proteins or lipids.",
+   "art": "A protein shape with a small branching sugar chain on top."
+  },
+  {
+   "term": "Blood group",
+   "meaning": "A label on the outside of red blood cells, made of a sugar chain, that hospitals check before giving blood.",
+   "example": "People with group A, B, AB or O have different sugars at the tips of the chains.",
+   "art": "Four red blood cells with different sugar tips."
+  },
+  {
+   "term": "Virus",
+   "meaning": "A tiny package of genes in a protein coat, sometimes with a lipid coat too. Viruses copy themselves only by using the machinery of a cell they get into.",
+   "example": "A cold is caused by a virus.",
+   "art": "A virus shown as a round shell with small spikes next to a large cell."
+  },
+  {
+   "term": "Mirror-image molecule",
+   "meaning": "One of two forms of a molecule that have the same parts but are mirror images, like a left and a right hand.",
+   "example": "A left glove will not fit a right hand, just as one form of a molecule will not fit a pocket built for the other.",
+   "art": "A left hand and a right hand side by side with a mirror line between."
+  },
+  {
+   "term": "Prion",
+   "meaning": "A protein that folds into a wrong shape and makes other copies of the same protein fold wrongly too.",
+   "example": "Prions cause some rare diseases of the brain in people and other animals.",
+   "art": "A correctly folded protein beside a wrongly folded one."
+  },
+  {
+   "term": "Life",
+   "meaning": "The word we use for things like cells, plants and animals. Scientists have no agreed definition of life, only working ones.",
+   "example": "One working definition says life is a chemical system that keeps itself going and can evolve.",
+   "art": "A banyan, a bacterium and a child with a question mark above."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Four Families: a card game of sorting molecules",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a sorting card game. You read a card about a molecule, decide which of the four families it belongs to, and say one job it does. Some cards belong to two families at once and are the best ones to argue about.",
+   "setup": [
+    {
+     "art": "A pile of 24 cards cut from a sheet, face down on a table.",
+     "caption": "1. Cut out the 24 cards and shuffle them. Put them face down in a pile."
+    },
+    {
+     "art": "Five paper labels in a row on a table.",
+     "caption": "2. Write five labels on paper: Carbohydrate, Lipid, Protein, Nucleic acid and Joined. Lay them in a row."
+    },
+    {
+     "art": "A child holding a card above the label row while another player listens.",
+     "caption": "3. Take turns to draw a card, say a family and one job, and then turn the card over to check."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 molecule cards, with the answer on the back",
+     "items": [
+      {
+       "f": "Starch in a potato",
+       "b": "Carbohydrate. A chain of glucose that a plant stores as fuel."
+      },
+      {
+       "f": "Glycogen in your liver and muscles",
+       "b": "Carbohydrate. A chain of glucose that an animal stores as fuel between meals."
+      },
+      {
+       "f": "Cellulose in a cotton shirt",
+       "b": "Carbohydrate. A straight, strong chain of glucose that makes plant fibre."
+      },
+      {
+       "f": "Sucrose in sugarcane juice",
+       "b": "Carbohydrate. One glucose joined to one fructose. It tastes sweet."
+      },
+      {
+       "f": "Lactose in milk",
+       "b": "Carbohydrate. One glucose joined to one galactose."
+      },
+      {
+       "f": "Glucose in your blood",
+       "b": "Carbohydrate. A single sugar that cells use for energy."
+      },
+      {
+       "f": "Ghee",
+       "b": "Lipid. A fat that stores energy and does not mix with water."
+      },
+      {
+       "f": "Coconut oil",
+       "b": "Lipid. A liquid fat that stores energy."
+      },
+      {
+       "f": "The wax on a lotus leaf",
+       "b": "Lipid. A wax that sheds water, so raindrops roll off."
+      },
+      {
+       "f": "Beeswax in a honeycomb",
+       "b": "Lipid. A wax that worker bees make and build into comb."
+      },
+      {
+       "f": "The thin skin around a cell",
+       "b": "Lipid. Phospholipids with water-loving heads and water-avoiding tails."
+      },
+      {
+       "f": "Cholesterol in a cell's skin",
+       "b": "Lipid. Keeps the membrane from being too runny or too stiff."
+      },
+      {
+       "f": "Haemoglobin in red blood cells",
+       "b": "Protein. Carries oxygen from the lungs to the rest of the body."
+      },
+      {
+       "f": "Collagen in skin and bone",
+       "b": "Protein. A strong, rope-like protein that holds the body together."
+      },
+      {
+       "f": "Amylase in your spit",
+       "b": "Protein, and an enzyme. Starts to cut starch into sugars."
+      },
+      {
+       "f": "An antibody",
+       "b": "Protein. Grips one particular germ and marks the germ for removal."
+      },
+      {
+       "f": "Actin and myosin in a muscle",
+       "b": "Proteins. They slide past each other to shorten the muscle."
+      },
+      {
+       "f": "The thread of a silkworm's cocoon",
+       "b": "Protein. Silk is a chain of amino acids spun into a thread."
+      },
+      {
+       "f": "DNA in a cell",
+       "b": "Nucleic acid. DNA stores the instructions for making proteins."
+      },
+      {
+       "f": "An RNA copy of a gene",
+       "b": "Nucleic acid. The copy carries the instruction out to a ribosome."
+      },
+      {
+       "f": "ATP, the cell's small change",
+       "b": "Nucleic acid family. ATP is a nucleotide with extra phosphates, and carries energy."
+      },
+      {
+       "f": "The RNA inside a ribosome",
+       "b": "Nucleic acid. This RNA does the joining of the amino acids."
+      },
+      {
+       "f": "A whole ribosome",
+       "b": "Joined. A ribosome is made of RNA and proteins working together."
+      },
+      {
+       "f": "The sugar chain on a red blood cell that makes a blood group",
+       "b": "Joined. A carbohydrate chain fixed to a protein or a lipid."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player, with columns for right families, job points, tricky pile points and total",
+     "items": [
+      "Player name. Right families (1 point each).",
+      "Job points for naming one job correctly before turning the card (1 point each).",
+      "Tricky pile points (1 point for each card you explain at the end).",
+      "Total points."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 24 cards and put them face down. Lay the five labels Carbohydrate, Lipid, Protein, Nucleic acid and Joined in a row.",
+    "Take turns. On your turn, draw the top card and read the front aloud. Put the card under the label that you think is right.",
+    "Say one job of that molecule, such as store fuel, carry oxygen or hold instructions. You may say you are not sure and guess.",
+    "Any other player may say a different family and give a reason. Listen to every reason before you turn the card over.",
+    "Turn the card over and read the back. If your family was right, keep the card for 1 point. If you also named a job that fits the back, take 1 job point.",
+    "If your family was wrong, put the card in the middle in a tricky pile. A wrong answer is never a loss of points.",
+    "The game ends when the draw pile is empty. The 24 cards make 12 turns each for 2 players, 8 for 3 players and 6 for 4 players.",
+    "Then go through the tricky pile together. For each card, the first player who can say why it belongs where the back says takes the card and 1 point.",
+    "The player with the most points wins. Tied players share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards from the printed sheet. Shuffle them. Write the five labels and lay them in a row. Read the Joined label together and say why it is there.",
+     "say": "A family is a way of sorting molecules, and some molecules sit in two families at once. Which family do you think a molecule that carries oxygen belongs to?",
+     "kid": "Cut out the cards and shuffle them. Put the five labels on the table.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for another day. Keep the cut pieces away from children under 5."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. Draw, read, answer and say a job. Let every player argue before the card is turned over. Keep a score on the sheet.",
+     "say": "Which family do you think this belongs to? What does it do in a body? Why do you think so?",
+     "kid": "Draw a card. Put it under a label. Say one job.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A ribosome is made of RNA and proteins. Which label do you put it under?",
+       "good": [
+        "Joined, because it has both a nucleic acid and proteins.",
+        "A good argument for either family also counts, since the card is both."
+       ]
+      }
+     ],
+     "think": "Which card was the hardest to place? What made it hard?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Go through the tricky pile together. Read each back aloud. Ask who can explain each card in their own words. Add up the points and say the winner.",
+     "say": "Which card fooled most of us? What was our first idea?",
+     "kid": "Look at the tricky pile together. Explain each card in your own words.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did we find that card hard?",
+       "good": [
+        "It looked like one family but belongs to another.",
+        "The molecule is joined to a molecule of another family."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Paper Window Test: which foods leave a see-through spot?",
+   "mins": 40,
+   "days": 1,
+   "question": "Rub eight foods on squares of plain paper. After the paper has dried, which foods leave a spot that light shines through, and which leave no mark?",
+   "predict": "Before you rub, guess which foods will leave a clear spot that stays after 20 minutes. Say why you think so.",
+   "fair_test": "Every square is the same plain paper. Every food is the same pea-sized amount, rubbed ten slow times. Every square waits the same 20 minutes in the same room. A drop of water is the control. Do every food on two squares, because one rub can be a fluke.",
+   "results_table": [
+    "Food",
+    "Spot after 20 minutes (clear and stays, faint, or none)",
+    "Second square agrees? (yes or no)"
+   ],
+   "materials": [
+    {
+     "item": "plain white paper, 1 sheet of A4 cut into 16 squares about 5 centimetres wide",
+     "qty": 1
+    },
+    {
+     "item": "groundnuts, crushed, a level teaspoon (swap for sesame seeds if anyone has a nut allergy)",
+     "qty": 1
+    },
+    {
+     "item": "grated coconut, a level teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "ghee, a pea-sized amount (swap for coconut oil if the family does not use ghee)",
+     "qty": 1
+    },
+    {
+     "item": "cooked rice, a pea-sized lump",
+     "qty": 1
+    },
+    {
+     "item": "boiled dal, a pea-sized amount, with the water drained",
+     "qty": 1
+    },
+    {
+     "item": "a piece of banana, a pea-sized lump",
+     "qty": 1
+    },
+    {
+     "item": "curd, a pea-sized amount",
+     "qty": 1
+    },
+    {
+     "item": "water, one drop on each control square, and a clean teaspoon for each food",
+     "qty": 1
+    },
+    {
+     "item": "a pencil, a window or a torch, and a table",
+     "qty": 1
+    }
+   ],
+   "safety": "In an emergency call 112. Check for nut allergy before using groundnuts, and swap for sesame seeds or grated coconut if anyone has one. Do not taste anything used in the test. Put tested food in the bin and not back on a plate. Wash hands afterwards.",
+   "record": "Fill in the table. Draw each square. Then write three sentences: what I think, what I saw and why.",
+   "context": "In this experiment you rub eight foods on paper and see which ones leave a lasting see-through spot. You find out which foods hold fat, one of the four families of molecules in living beings.",
+   "setup": [
+    {
+     "art": "A table with 16 paper squares in two rows, each with a pencil label.",
+     "caption": "1. Cut the paper into 16 squares. Write the name of a food in pencil on 2 squares each."
+    },
+    {
+     "art": "A finger rubbing a smear of food on a paper square.",
+     "caption": "2. Press a pea-sized amount of each food onto its squares and rub ten slow circles."
+    },
+    {
+     "art": "Paper squares in a row on a table with a clock beside them.",
+     "caption": "3. Wait 20 minutes while the squares dry."
+    },
+    {
+     "art": "A hand holding a paper square against a window with a bright clear spot.",
+     "caption": "4. Hold each square up to a window or a torch and look for spots that let light through."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "A grown-up cuts a sheet of A4 paper into 16 squares, or tears it along folded lines. Write the name of a food in pencil on 2 squares each. There are 8 foods, and one of them is a drop of water. Lay the squares in two rows on a table. Put each food in a separate small heap with its own spoon.",
+     "say": "Fat, or oil, does not mix with water. If you rub fat on paper, what do you think it will do to the paper? Which foods do you think hold fat? Why do you think so?",
+     "kid": "Write the name of a food on each paper square. Lay them out in two rows.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What will stay the same for every food, and what will change?",
+       "good": [
+        "The paper, the amount and the waiting time stay the same.",
+        "Only the food changes."
+       ]
+      }
+     ],
+     "parent": "Ask about nut allergy first. If anyone who will touch the paper has one, use sesame seeds or grated coconut in place of groundnuts. Do not correct any guess. Write each guess down so that the child can compare it with the result."
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Press a pea-sized amount of the first food on its square. Rub ten slow circles with a clean finger. Scrape off the extra food with the spoon into a bowl. Do this for each of the 8 foods on both squares. For the control, put one drop of water on the square and spread it with a clean finger. Wash your hands.",
+     "say": "Rub each food the same way, ten slow circles. Why is it important to do each one the same?",
+     "kid": "Press and rub each food on its own square. Rub ten circles each time. Wash your hands.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we rub every food the same number of times?",
+       "good": [
+        "So the amount of food is the same and the test is fair.",
+        "If one is rubbed harder, that could be why it leaves a spot."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 20,
+     "do": "Leave the squares flat to dry for 20 minutes. While you wait, write for each food whether you think the spot will stay, fade or not show. Then read your guesses aloud.",
+     "say": "While we wait, what do you think will happen to the drop of water? Will its spot stay?",
+     "kid": "Leave the squares for 20 minutes. Write a guess for each food.",
+     "adult": false,
+     "parent": "The water drop is the control. It should dry and leave nothing, which shows what a spot made only by water looks like.",
+     "wait": "Leave the squares for 20 minutes."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Hold each square up to the window or to a torch. Look for spots that let more light through than the paper around them. Write clear and stays, faint or none for each food in the table. Compare both squares for each food. Put the used squares and food in the bin. Wipe the table and wash your hands.",
+     "say": "Which foods left a clear spot? Did the water drop? What does that tell you about what is in those foods?",
+     "kid": "Hold each square to the light. Write what you see in the table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which foods left a clear spot that stayed, and what do they have in common?",
+       "good": [
+        "Groundnut, coconut and ghee, and they all hold fat or oil.",
+        "Whatever the squares show, honestly."
+       ]
+      },
+      {
+       "q": "What can this test not tell us?",
+       "good": [
+        "How much fat is in each food, or what kind.",
+        "Whether a faint or missing spot means no fat at all, because fat may be locked inside a food.",
+        "Anything about proteins or sugars."
+       ]
+      }
+     ],
+     "parent": "Fat foods such as groundnut, coconut and ghee should leave a see-through spot that stays, because the oil fills the tiny gaps between the fibres of the paper and lets more light through. Water should dry away. Rice, dal, banana and curd may leave a damp mark that fades, and curd may leave a faint spot. If spots are faint, use thinner paper such as a newspaper margin, press harder, and look again the next day. The test shows that fat is present, and says nothing about how much.",
+     "check": {
+      "t": "mcq",
+      "q": "The square with one drop of water has no spot after 20 minutes. What does this control show?",
+      "options": [
+       "Water alone does not leave a lasting spot.",
+       "The paper cannot show any spot.",
+       "Water has fat in it."
+      ],
+      "a": 0,
+      "why": "The water dried away, so any lasting spot on the other squares must come from something else in the food. If you chose the second, look at the squares with fat and see that the paper does show spots."
+     }
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Acid and a protein: why hot milk splits",
+   "mins": 30,
+   "days": 1,
+   "question": "When lemon juice or vinegar is added to hot milk, the milk splits into lumps and a watery liquid. What has happened to the proteins in the milk?",
+   "predict": "Guess what will happen in each of the three cups. Say why you think so.",
+   "fair_test": "All three cups get the same amount of milk from the same pan at the same time. One gets lemon juice, one gets vinegar and one gets nothing. Each is stirred the same way once. The cup with nothing is the control.",
+   "results_table": [
+    "Cup",
+    "What was added",
+    "After 1 minute",
+    "After 10 minutes"
+   ],
+   "materials": [
+    {
+     "item": "milk, 250 millilitres (cow or buffalo milk works best, and soya milk gives smaller lumps)",
+     "qty": 1
+    },
+    {
+     "item": "steel pan to heat the milk, used by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "steel katoris or cups of 100 millilitres",
+     "qty": 3
+    },
+    {
+     "item": "fresh lemon juice, 1 tablespoon",
+     "qty": 1
+    },
+    {
+     "item": "vinegar, 1 tablespoon",
+     "qty": 1
+    },
+    {
+     "item": "spoons, one for each cup",
+     "qty": 3
+    },
+    {
+     "item": "a clean cloth or a tea strainer",
+     "qty": 1
+    },
+    {
+     "item": "a clock and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "In an emergency call 112. A grown-up heats and pours the milk, which should steam but never boil, and keeps children back from the stove and the hot pan. Let the milk cool for 2 minutes before a child stirs. Do not taste anything used in the test.",
+   "record": "Fill in the table. Draw each cup after 10 minutes. Then write three sentences: what I think, what I saw and why.",
+   "context": "In this experiment you add acid to hot milk and watch the proteins change. You find out that a protein's working shape can be undone by acid, and that heat is not the only thing that does it.",
+   "setup": [
+    {
+     "art": "A grown-up pouring steaming milk from a pan into three steel cups.",
+     "caption": "1. A grown-up heats the milk until steam rises, switches off the stove and pours it into three cups."
+    },
+    {
+     "art": "Three cups with a spoon of lemon juice, a spoon of vinegar and a plain cup.",
+     "caption": "2. Add lemon juice to cup A, vinegar to cup B and nothing to cup C."
+    },
+    {
+     "art": "Three cups with small white lumps forming in two of them.",
+     "caption": "3. Stir each once and watch them for 10 minutes."
+    },
+    {
+     "art": "White lumps held in a cloth with clear yellowish liquid beneath.",
+     "caption": "4. Pour cup A through a cloth to separate the lumps from the watery liquid."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 6,
+     "do": "A grown-up heats 250 millilitres of milk in a pan on the stove. Stop when you see steam and small bubbles at the edge. Do not let it boil. Switch off the stove. Pour about 80 millilitres into each of the three cups. Wait 2 minutes.",
+     "say": "The milk is hot. What do you think will happen when we add something sour? Why do you think so?",
+     "kid": "A grown-up heats the milk and pours it into the cups. Wait 2 minutes.",
+     "adult": true,
+     "parent": "Milk that is too cool gives a poor result, and milk that has boiled is not needed. If the packet says the milk is ultra-heat-treated, use an extra half spoon of lemon juice."
+    },
+    {
+     "id": "e2s2",
+     "mins": 4,
+     "do": "Add 1 tablespoon of lemon juice to cup A and 1 tablespoon of vinegar to cup B. Add nothing to cup C. Stir each cup once with its own spoon. Start the clock.",
+     "say": "Which cup do you think will change most, and why?",
+     "kid": "Add lemon juice to A and vinegar to B. Add nothing to C. Stir once.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does cup C get nothing added?",
+       "good": [
+        "It is the control. It shows what hot milk does on its own.",
+        "If it also splits, the acid was not the cause."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 10,
+     "do": "Look at the cups after 1 minute and again after 10 minutes. Write what you see in each. Look for lumps, a watery liquid and any change of colour.",
+     "say": "What do you see in cup A and cup B? What does cup C look like? What are the lumps?",
+     "kid": "Look at the three cups after 1 minute and 10 minutes. Write what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is different between cups A and B and cup C?",
+       "good": [
+        "A and B have white lumps and a clearer liquid. C stayed smooth.",
+        "Whatever you see, honestly."
+       ]
+      }
+     ],
+     "parent": "Cups A and B should split into soft white lumps and a thin yellowish watery liquid, within a minute or two. Cup C should stay smooth. If the lumps are small or few, stir in a little more acid. If nothing changes in 10 minutes, the milk was too cool or the acid was too little, so reheat and try again.",
+     "wait": "Watch for 10 minutes in all."
+    },
+    {
+     "id": "e2s4",
+     "mins": 6,
+     "do": "Pour cup A through the clean cloth into the empty cup C, or through a strainer. Look at what stays on the cloth and what drips through. Press the lumps gently with a spoon.",
+     "say": "What stays on the cloth, and what goes through? What does this remind you of in the kitchen?",
+     "kid": "Pour cup A through a cloth. Look at what stays and what goes through.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you call the lumps in the kitchen?",
+       "good": [
+        "Paneer or curds, depending on the food.",
+        "The milk proteins clumped together."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s5",
+     "mins": 4,
+     "do": "Draw a protein chain folded into a ball for the milk, and a tangled mass for the lumps. Write what I think, what I saw and why.",
+     "say": "Milk proteins are folded chains. What did the acid do to the folds? What can this test not tell us?",
+     "kid": "Draw a folded chain and a tangled chain. Write what I think, what I saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the acid do, and what can the test not tell us?",
+       "good": [
+        "It undid the fold, so the chains clumped together.",
+        "It cannot show the chains themselves, which are far too small to see.",
+        "It cannot tell why an acid does this, only that it does."
+       ]
+      }
+     ],
+     "parent": "Milk contains proteins that stay folded and spread out in the liquid. Acid shakes the folds apart and the chains tangle into lumps. This is the same thing that happens to the clear egg white in a hot pan. The test shows what happened and not why, and you cannot see single chains.",
+     "check": {
+      "t": "mcq",
+      "q": "A cook adds lemon juice to hot milk and lumps form. What happened to the milk proteins?",
+      "options": [
+       "They were used up by the lemon juice.",
+       "They lost their fold and tangled together.",
+       "They turned into sugar."
+      ],
+      "a": 1,
+      "why": "Acid undoes the working shape of a protein and the chains clump. Nothing is used up and nothing turns into sugar. If you chose the first, ask where the protein went."
+     }
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Garland chains: build starch and a protein, take them apart, build again",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you thread beads into chains the way a cell builds starch, DNA and proteins. Then you cut a chain apart as digestion does, and build a new chain from the units in an order set by a code.",
+   "materials": [
+    {
+     "item": "beads or small paper circles in 4 colours, about 40 in all",
+     "qty": 40
+    },
+    {
+     "item": "thread or string, 60 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "paper for a code key",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Thread a starch chain, cut it into single beads, then use a code to build a new protein chain."
+    }
+   ],
+   "record": "Draw the three chains you made and the code key.",
+   "setup": [
+    {
+     "art": "A string of ten identical beads like a garland.",
+     "caption": "1. Thread 10 beads of one colour on a string to make a starch chain."
+    },
+    {
+     "art": "Single beads on a table with tiny water drops beside them.",
+     "caption": "2. Cut or untie the chain into single beads. Put a drop of water on each cut."
+    },
+    {
+     "art": "A strip of 12 beads in four colours with a bracket over each group of three.",
+     "caption": "3. Thread 12 beads in four colours as a DNA strip, and read it three beads at a time with the key."
+    },
+    {
+     "art": "A short chain of four different coloured beads under the DNA strip.",
+     "caption": "4. Build a new chain of four beads, one for each group of three."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 7,
+     "do": "Thread 10 beads of the same colour onto the string and tie the ends. This is a starch chain. Say aloud what each bead is: one glucose. Then untie the chain and let the beads fall into a bowl. Dab a drop of water on the string where you untied it. This is digestion, which adds water at each link.",
+     "say": "A starch chain is one unit repeated. What does your body need to do before the units can pass from the gut into the blood?",
+     "kid": "Thread 10 beads of one colour. Untie the chain and dab water on the link.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did digestion do to the chain?",
+       "good": [
+        "It cut the chain into single units, one at a time, by adding water at each link.",
+        "It made units small enough to pass into the blood."
+       ]
+      }
+     ],
+     "parent": "Cells build a chain by taking out one water molecule at each join. Digestion adds one back at each link. The water drop is a reminder and not a measure."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Thread 12 beads in red, yellow, green and blue to make a DNA strip, in this order: red red red, green green blue, red yellow green, blue yellow red. Draw the code key on paper. Red red red is a blue bead, and green green blue is a red bead. Red yellow green is a green bead, and blue yellow red is a yellow bead. Read the strip three beads at a time. Pick one bead for each group and thread a new chain of four, in order.",
+     "say": "The cell reads the instruction three letters at a time. Which four beads make your new protein? What happens if you read the strip two beads at a time?",
+     "kid": "Make the DNA strip. Read it three beads at a time. Build the new chain with the key.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the order of the groups matter?",
+       "good": [
+        "A different order gives a different chain, and a different protein.",
+        "The chain comes out in the order the strip was read."
+       ]
+      }
+     ],
+     "parent": "This key is made up. The real genetic code has 64 three-letter groups for twenty amino acids. A real protein has hundreds of units, and a real cell makes thousands of different ones."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Look at your four-bead chain and the single beads from the first chain. Say aloud one way in which the garland is like a real chain and one way it is not. Draw both chains.",
+     "say": "A cell takes chains apart and builds new ones all the time. What stays the same and what changes?",
+     "kid": "Draw the chains. Say one way they are like real chains and one way they are not.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How are your beads like real chains and how are they not?",
+       "good": [
+        "Real chains are joined by chemical bonds, and beads are only threaded.",
+        "Real proteins fold into shapes, and our chain does not fold itself."
+       ]
+      }
+     ],
+     "think": "When you eat starch and make a protein, what stays the same, and what changes?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Chew plain rice for a minute: does an enzyme in your spit make it sweet?",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you chew plain rice for a minute and notice if the taste changes. You see a hint of an enzyme in your spit cutting starch into sugars, and you see that people can differ.",
+   "materials": [
+    {
+     "item": "plain cooked rice, with no salt or spices, one level teaspoon for each person",
+     "qty": 1
+    },
+    {
+     "item": "a clock or a timer",
+     "qty": 1
+    },
+    {
+     "item": "a cup of water",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Chew a spoon of plain rice for one minute, write when the taste changes, and talk about why."
+    }
+   ],
+   "record": "Draw a line with 0 at the start and 60 seconds at the end. Mark when you noticed any sweetness, and how strong it was, from 0 to 5.",
+   "setup": [
+    {
+     "art": "A child sitting at a table with a spoon of rice and a timer.",
+     "caption": "1. Sit down with a teaspoon of plain rice and a clock."
+    },
+    {
+     "art": "A child chewing with a thought bubble showing a small sugar cube.",
+     "caption": "2. Chew slowly for one minute and note when the taste changes."
+    },
+    {
+     "art": "A timeline drawn on paper with a mark at 30 seconds.",
+     "caption": "3. Mark the time and strength of any sweetness on a line from 0 to 60 seconds."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 3,
+     "do": "Sit on a chair. Take one level teaspoon of plain cooked rice. Make sure it has no salt, curry or spice. Draw the 0 to 60 second line on paper.",
+     "say": "Rice has no sweet taste at the start. What do you think will happen to the taste if you chew slowly for a whole minute?",
+     "kid": "Sit down with a spoon of plain rice. Draw a line on paper from 0 to 60 seconds.",
+     "adult": false,
+     "parent": "Children under 5 should not do this, because small foods can choke a child who is moving. Keep the amount to one teaspoon. If a person has trouble swallowing, skip it."
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Put the rice in your mouth. Chew slowly and do not swallow for the first 30 seconds. Notice the taste at 10 seconds, 30 seconds and 60 seconds. Mark each on the line. Swallow when the minute ends and sip some water.",
+     "say": "Is there any sweetness? When did you first notice it? Is it the same for everyone in your family?",
+     "kid": "Chew slowly for one minute. Mark any sweetness on your line.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the taste change as you chewed, and why might it?",
+       "good": [
+        "It may taste a little sweeter, because an enzyme in spit cuts starch into sugars.",
+        "If it did not, that is a real result too, since people differ."
+       ]
+      }
+     ],
+     "parent": "Many people notice a slight sweetness after a minute or so. Some people notice less, because spit differs between people and between days. Any result is a real result. Do not tell the child what to taste."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Say what changed. Starch tastes of nothing, since whole chains are too big to fit the taste sensors on the tongue. An enzyme in spit, called amylase, cuts the chains into small sugars that fit. Draw a starch chain being cut by an enzyme.",
+     "say": "What did the enzyme do to the starch? Why does the cutting need time?",
+     "kid": "Draw an enzyme cutting a starch chain into sugars.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What can this test not tell us?",
+       "good": [
+        "It cannot tell us how many sugar units were made.",
+        "It cannot tell us if the change is certainly the enzyme and not something else in the mouth."
+       ]
+      }
+     ],
+     "think": "If an enzyme can cut starch in your mouth, what else might your body use enzymes for?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Oil, water and soap: why lipids need a two-ended molecule",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you shake oil and water in a bottle, watch them part, and then add soap. You see why a lipid does not mix with water and how a molecule with a water-loving head and an oil-loving tail can bridge the two.",
+   "materials": [
+    {
+     "item": "a clear plastic bottle with a lid, about 500 millilitres",
+     "qty": 1
+    },
+    {
+     "item": "water, about 150 millilitres",
+     "qty": 1
+    },
+    {
+     "item": "cooking oil, 2 tablespoons",
+     "qty": 1
+    },
+    {
+     "item": "dishwashing liquid, 5 drops",
+     "qty": 1
+    },
+    {
+     "item": "a spoon and a clock",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Shake oil and water, watch them part, add soap, shake again, and compare."
+    }
+   ],
+   "record": "Draw the bottle before and after the soap, and write how long the oil took to part from the water each time.",
+   "setup": [
+    {
+     "art": "A clear bottle with a layer of water and a layer of golden oil.",
+     "caption": "1. Pour water and oil into the bottle and put on the lid."
+    },
+    {
+     "art": "A bottle shaken to cloudy, then clearing from the top.",
+     "caption": "2. Shake hard for 10 seconds, then put the bottle down and watch for a minute."
+    },
+    {
+     "art": "A bottle with a few drops of soap going in and a creamy cloud inside.",
+     "caption": "3. Add 5 drops of dishwashing liquid, shake again and watch."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Pour about 150 millilitres of water into the bottle. Add 2 tablespoons of oil. Close the lid tightly. Shake hard for 10 seconds and put the bottle on a table. Start the clock and watch for 1 minute. Write what you see.",
+     "say": "Oil is a lipid. What do you think the oil will do after you stop shaking? Why do you think so?",
+     "kid": "Put water and oil in the bottle. Shake it. Watch for one minute.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened to the oil when you stopped shaking?",
+       "good": [
+        "The oil rose and gathered on top, and the water stayed below.",
+        "They did not stay mixed."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s2",
+     "mins": 5,
+     "do": "Open the lid. Add 5 drops of dishwashing liquid. Close the lid and shake hard for 10 seconds. Put the bottle down and watch for a minute. Compare with before. Wash your hands. Do not mix the soap with any other cleaner.",
+     "say": "Soap changes the way the oil and water behave together. What do you notice? How long does it take to part this time?",
+     "kid": "Add 5 drops of dishwashing liquid. Shake again. Compare the mixture with before.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How was the second mixture different from the first?",
+       "good": [
+        "It stayed cloudy and mixed for longer.",
+        "The oil and water did not part as quickly."
+       ]
+      }
+     ],
+     "parent": "The mixture should stay cloudy for longer, though it may still part later. A soap molecule has a head that mixes with water and a tail that mixes with oil, which is similar to a phospholipid. Soap is not a phospholipid, but both have two different ends. If the second try parts as quickly as the first, shake for longer or add a few more drops."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Draw the bottle with tiny drops of oil. Draw soap molecules with round heads facing the water and tails inside the oil. Say how a cell's membrane is similar. Pour the mixture down the sink and wash the bottle.",
+     "say": "The cell's skin is made of molecules with a head and two tails. Which way would the heads face, and which way the tails?",
+     "kid": "Draw a drop of oil with soap molecules around it. Heads face the water.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do the two ends of a phospholipid line up the way they do?",
+       "good": [
+        "The heads mix with water and the tails avoid it, so the tails hide in the middle.",
+        "That makes a double sheet, which is the cell membrane."
+       ]
+      }
+     ],
+     "think": "If a cell's membrane were made of a molecule with no water-loving end, what would go wrong?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Read a food label: the families on a packet",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity uses the labels on food packets at home. You see how much carbohydrate, fat and protein is in every 100 grams of different foods, and you ask where the fourth family hides.",
+   "materials": [
+    {
+     "item": "three food packets or bottles with labels from the kitchen, such as a milk packet, a dal or atta packet, a biscuit packet or an oil bottle",
+     "qty": 3
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils (optional)",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Find the numbers for fat, carbohydrate and protein on three labels, draw bars and talk about what the labels leave out."
+    }
+   ],
+   "record": "A table of three foods and their fat, carbohydrate and protein for 100 grams, and a bar drawing.",
+   "setup": [
+    {
+     "art": "Three food packets lying on a table with their labels facing up.",
+     "caption": "1. Pick three food packets and find the table of nutrition on each label."
+    },
+    {
+     "art": "A hand copying numbers into a table with three rows.",
+     "caption": "2. Copy the numbers for fat, carbohydrate and protein per 100 grams into a table."
+    },
+    {
+     "art": "Bar drawings of three foods with different coloured bars.",
+     "caption": "3. Draw three coloured bars for each food, one for each family."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 5,
+     "do": "Choose three packets or bottles. On each label, find the table that gives fat, carbohydrate and protein for 100 grams. Copy the three numbers for each food into your table.",
+     "say": "Which food do you think has the most fat? The most protein? The most carbohydrate? Why do you think so?",
+     "kid": "Find the numbers for fat, carbohydrate and protein on three labels. Copy them down.",
+     "adult": false,
+     "parent": "Use any three foods at home. Labels in India usually list energy, protein, carbohydrate and fat for each 100 grams or each serving. If a label gives each serving, use the number as it is and say so."
+    },
+    {
+     "id": "a4s2",
+     "mins": 6,
+     "do": "Draw a short bar for each number, with the same scale for each food, such as 1 centimetre for 10 grams. Look at the bars. Which family is the biggest in each food? Which food is richest in each family?",
+     "say": "What do your bars show? Is a food with a lot of fat a good or a bad food? What does the label not tell you?",
+     "kid": "Draw a bar for each number. Which family is biggest in each food?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does a big bar of fat mean a food is bad?",
+       "good": [
+        "No. A label says what is in a food and does not say if it is good or bad.",
+        "Fat is a fuel store and a part of every cell membrane."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4s3",
+     "mins": 4,
+     "do": "Look for nucleic acids on the label. They are not listed. Say where they are: in the cells of every plant and animal that the food came from. Say one thing the label leaves out.",
+     "say": "Why is there no number for nucleic acids on a label? Where are they?",
+     "kid": "Look for nucleic acids on the label. Say where they are.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where are the nucleic acids in a packet of dal?",
+       "good": [
+        "In every cell of every seed, as DNA and RNA.",
+        "They are there, but they are too small in amount to be listed."
+       ]
+      }
+     ],
+     "think": "A food label groups molecules into three lists. What does it leave out about how the food is made or what the food does for a body?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "From milk to curd: bacteria turn milk into acid and proteins clump, three days",
+   "days": 3,
+   "mins": 50,
+   "context": "In this project you set two bowls of milk, one with a spoon of curd and one without. Over a night, bacteria in the curd make acid, and the milk proteins lose their fold and clump together.",
+   "materials": [
+    {
+     "item": "milk, 500 millilitres",
+     "qty": 1
+    },
+    {
+     "item": "a spoon of fresh curd from a shop or a home kitchen, as a starter",
+     "qty": 1
+    },
+    {
+     "item": "clean steel or glass bowls with lids or plates to cover them",
+     "qty": 2
+    },
+    {
+     "item": "a pan, used by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a clean muslin cloth or a tea strainer",
+     "qty": 1
+    },
+    {
+     "item": "a measuring cup with millilitres",
+     "qty": 1
+    },
+    {
+     "item": "a teaspoon, paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "In an emergency call 112. A grown-up heats the milk and never lets it boil, and keeps children back from the stove. The milk for the bowl without starter is thrown away after day 2, and nobody tastes it.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "A grown-up heats the milk, lets it cool until just warm, and sets two bowls: one with a spoon of curd and one without."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Look at both bowls, draw what you see, and tilt the bowls gently. Throw away the bowl without starter."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Strain a few spoons of curd through a cloth for one hour and measure the watery liquid."
+    }
+   ],
+   "record": "A table with the two bowls for day 2 and the measures from day 3. Draw each bowl.",
+   "setup": [
+    {
+     "art": "A grown-up with a pan of milk and a clean finger testing the heat.",
+     "caption": "1. A grown-up warms the milk and lets it cool until it feels just warm to a clean finger."
+    },
+    {
+     "art": "Two covered bowls side by side, one with a teaspoon of curd beside it.",
+     "caption": "2. Pour half into each bowl. Stir a spoon of curd into one bowl. Cover both."
+    },
+    {
+     "art": "Two bowls on a shelf near a kitchen window in the morning light.",
+     "caption": "3. Leave both in a warm corner overnight and look at them the next day."
+    },
+    {
+     "art": "A cloth bag holding curd over a bowl with a measuring cup beside it.",
+     "caption": "4. Strain a few spoons of the curd through a cloth and measure the liquid that drips out."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "A grown-up heats 500 millilitres of milk in a pan until it steams, and switches off the stove. Do not let it boil. Let it cool until a clean finger can stay in it while you count to ten. This is just warm. Pour about 250 millilitres into each of two bowls. Mix 1 teaspoon of curd into one spoon of the milk, then stir that into bowl A. Leave bowl B plain. Cover both bowls. Put them side by side in the warmest corner of the kitchen. In cool weather, wrap each in a cloth or put them in a lidded box.",
+     "say": "Curd holds tiny bacteria. What do you think they will do to the milk overnight? Which bowl do you think will change, and why?",
+     "kid": "A grown-up warms the milk. Stir a spoon of curd into bowl A. Leave bowl B plain. Cover both.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why do we keep one bowl without curd?",
+       "good": [
+        "It is the control. It shows what milk does on its own.",
+        "If both change, the curd was not the only cause."
+       ]
+      }
+     ],
+     "parent": "Hot milk kills the bacteria in the starter, so the milk must be just warm. In very hot weather, the milk may set in 4 to 6 hours, and in cool weather it may take 12 to 16 hours or more. Use curd that is fresh and not too sour."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Next morning, look at both bowls without moving them for a moment. Then tilt each bowl gently. Write which has set and which is still liquid. Look for a clear yellowish liquid on top of the set curd. Do not taste either bowl. Throw away bowl B and wash the bowl. Keep bowl A covered in the fridge.",
+     "say": "Which bowl has changed? Did bowl A hold its shape when you tilted it? What is the liquid on top?",
+     "kid": "Look at both bowls. Tilt them gently. Write what you see. Do not taste anything.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What was different about bowl A and bowl B?",
+       "good": [
+        "Bowl A set into a soft solid and bowl B stayed liquid.",
+        "Bacteria in the curd made acid, and the acid clumped the milk proteins."
+       ]
+      }
+     ],
+     "parent": "Bowl A should have set into soft curd with some thin liquid on top. Bowl B should still be liquid, although in hot weather it may also begin to turn sour from bacteria that came from the air. That would be a finding too. If A has not set after 24 hours, the starter was too old or the room too cold. Try again with fresh starter, in a warmer place.",
+     "wait": "Leave the bowls overnight, for 8 to 16 hours."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Put 3 tablespoons of curd from bowl A in the middle of a clean cloth. Tie it up and hang it over a bowl for one hour, or sit it in a strainer over a bowl. Measure the watery liquid with a measuring cup. Draw the lumps and the liquid. Write what I think, what I saw and why.",
+     "say": "The liquid that drips out is called whey. What is left behind in the cloth? Which is more, the whey or the curd?",
+     "kid": "Hang a few spoons of curd in a cloth. Measure the liquid after one hour.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the bacteria do, and what can this test not tell us?",
+       "good": [
+        "They made acid from the sugar in milk, and the acid clumped the milk proteins.",
+        "The test cannot show the bacteria or the proteins, which are far too small to see.",
+        "It cannot tell how many bacteria are in the curd."
+       ]
+      }
+     ],
+     "parent": "Bacteria make lactic acid by using the sugar in milk, which is lactose. The acid unfolds the milk proteins, which then clump, as in the hot milk and lemon test. The bacteria are living beings that eat, grow and divide. This test cannot show how many there were.",
+     "think": "Hot milk and lemon juice made lumps in minutes. Curd took a whole night. What is the same, and what is different?",
+     "wait": "Leave the cloth for one hour."
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A light trek snack bag with energy that lasts",
+   "mins": 30,
+   "context": "This is a design problem. You plan a snack bag for a day-long walk that is light to carry and gives both quick and long-lasting fuel, using what you know about carbohydrates, fats and proteins.",
+   "problem": "Plan a snack bag of no more than 300 grams for a day-long walk. It must give quick fuel, long-lasting fuel and some proteins for the body to build with. There is more than one good answer.",
+   "constraints": [
+    "The bag must weigh no more than 300 grams, counted from the packets or with a kitchen scale.",
+    "No fridge is available, so every food must keep for a day.",
+    "No nuts, because someone on the walk may have an allergy. Seeds and coconut are allowed.",
+    "Use at least three foods and write the grams of each.",
+    "The plan must suit any family, with or without foods from animals, and no food is called good or bad."
+   ],
+   "materials": [
+    "food labels or packets from the kitchen, such as roasted chana, jaggery, sesame, puffed rice, dried coconut, dates, banana chips or a biscuit packet",
+    "paper and a pencil",
+    "a calculator or a phone",
+    "a kitchen scale, if you have one"
+   ],
+   "setup": [
+    {
+     "art": "A table with eight snack packets and a notebook open beside them.",
+     "caption": "1. Collect labels or packets for eight snack foods and read the fat, carbohydrate and protein for each 100 grams."
+    },
+    {
+     "art": "A paper plan with food names and grams in a column and a total at the bottom.",
+     "caption": "2. Plan the bag on paper: write the grams of each food and add them up."
+    },
+    {
+     "art": "Two children comparing paper plans side by side.",
+     "caption": "3. Check that the bag has quick fuel, long-lasting fuel and protein, and share it with a friend."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Collect labels or packets of eight snack foods. For each, copy the fat, carbohydrate and protein for 100 grams into a table.",
+     "say": "Which foods do you think give quick fuel? Which give long-lasting fuel? Which help the body build?",
+     "kid": "Read the labels of eight foods. Copy the numbers into a table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which family gives the most energy for each gram, and which gives the quickest fuel?",
+       "good": [
+        "Fat gives the most energy for each gram, and carbohydrate is the quickest to use.",
+        "Any answer with a reason from the labels."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Plan a bag on paper. Write each food and its grams. Add the grams and check the total is 300 or less. For each food, write the grams of fat, carbohydrate and protein. A label that says 20 grams of fat for each 100 grams means that 50 grams of that food holds 10 grams of fat. Add up the fat, carbohydrate and protein for the whole bag.",
+     "say": "How much of each family does your bag hold? Which part gives quick fuel and which gives long-lasting fuel?",
+     "kid": "Write each food and its grams. Add the totals.",
+     "adult": false,
+     "parent": "Let the child choose. A plan can be made from roasted chana, jaggery, sesame, puffed rice, dried coconut and dates, or from any foods the family has. Do not rank the foods as good or bad."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 8,
+     "do": "Check your plan. Does it have a quick fuel, such as jaggery or dates? Does it have a long-lasting fuel, such as sesame or coconut? Does it have protein, such as roasted chana or a seed mix? Change the grams if one part is missing.",
+     "say": "Is there anything you would change? Why?",
+     "kid": "Check the plan has quick fuel, long-lasting fuel and protein.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which foods in your bag give protein, and where would a body use it?",
+       "good": [
+        "Roasted chana or seeds, and a body uses amino acids to build and mend muscles and other parts.",
+        "Any food with a protein number on its label."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Show your plan to a friend or a grown-up. Compare the plans. Ask each other why you chose each food.",
+     "say": "Which bag would you rather carry, and why? Could two very different bags both be good?",
+     "kid": "Compare your plan with someone else's plan.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can two different bags both be good answers?",
+       "good": [
+        "Yes. There is more than one way to meet the problem.",
+        "Different foods can give the same kinds of fuel and protein."
+       ]
+      }
+     ],
+     "parent": "The plans will differ. Many foods, plant or animal, supply carbohydrates, fats and proteins. A bag is judged by the weight, the keeping for a day and the three kinds of fuel, and not by which foods it uses."
+    }
+   ],
+   "general": [
+    "Mix roasted chana, jaggery and sesame seeds, so that the bag has protein, quick fuel and a long-lasting fuel.",
+    "Pack puffed rice, dried coconut and dates for light carbohydrate and fat.",
+    "Choose foods with the most fat and carbohydrate for each gram, and fewer heavy, watery foods."
+   ],
+   "creative": [
+    "Make sesame and jaggery balls at home, so that quick and long-lasting fuel are in one bite.",
+    "Roast makhana, which is light, and mix it with roasted chana.",
+    "Pack a small packet of roasted gram flour mix that can be shaped into balls with a little water on the trail."
+   ],
+   "your_turn": "Make your own trek bag from foods at home. Weigh it or add up the grams from the labels. What did you change to make it lighter or to give more lasting energy? Could a very different bag be as good?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "The four families and their jobs (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can name the four families of molecules, say what each does, and say how a chain is built.",
+   "items": [
+    {
+     "t": "sort",
+     "p": "Sort each thing by the family of molecule it is mostly made of.",
+     "cats": [
+      "Carbohydrate",
+      "Lipid",
+      "Protein",
+      "Nucleic acid"
+     ],
+     "items": [
+      [
+       "the sweetness in mango juice",
+       "Carbohydrate"
+      ],
+      [
+       "the oil in a coconut",
+       "Lipid"
+      ],
+      [
+       "the lumps in paneer",
+       "Protein"
+      ],
+      [
+       "the instructions stored in a seed",
+       "Nucleic acid"
+      ],
+      [
+       "a thread of cotton",
+       "Carbohydrate"
+      ],
+      [
+       "the wax comb of a bee hive",
+       "Lipid"
+      ]
+     ],
+     "a": "as given",
+     "why": "Sugars and cotton are carbohydrates. Oil and wax are lipids. The lumps in paneer are clumped milk proteins. The instructions in a seed are written in a nucleic acid.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A starch chain is made by joining many ____ units, one after another.",
+     "a": [
+      "glucose"
+     ],
+     "why": "Starch is a chain of glucose, which is a sugar. Plants store fuel in this way.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each chain or molecule to its small unit.",
+     "pairs": [
+      [
+       "Starch",
+       "glucose"
+      ],
+      [
+       "A protein",
+       "amino acids"
+      ],
+      [
+       "DNA",
+       "nucleotides"
+      ],
+      [
+       "A fat",
+       "fatty acids"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each of these is built from small units joined together. A fat is built from three fatty acids and a small hub.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A cell needs a thin waterproof skin around itself. Which family does the building?",
+     "opts": [
+      "Carbohydrates",
+      "Lipids",
+      "Nucleic acids"
+     ],
+     "a": 1,
+     "why": "Lipids do not mix with water, so they make a good skin. Carbohydrates dissolve in water. Nucleic acids carry instructions.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Starch and cellulose are made of different small units.",
+     "a": false,
+     "why": "False. Both are made only of glucose. The way the units are joined makes one a food store and the other a strong fibre.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A protein's job depends on its folded ____.",
+     "a": [
+      "shape"
+     ],
+     "why": "The fold gives a protein pockets and grips that fit other molecules, and the fit is how it does a job.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order to show what your body does with the protein in a meal.",
+     "a": [
+      "Food protein is cut into single amino acids",
+      "Amino acids pass from the gut into the blood",
+      "A cell reads its instructions in DNA and RNA",
+      "The cell joins amino acids in a new order into its own protein"
+     ],
+     "why": "Digestion cuts the protein apart, the units travel in the blood, and the cell builds a new protein by following its own instructions.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A mango tree and a mouse use completely different kinds of molecules.",
+     "a": false,
+     "why": "False. Both use the same four families, store instructions in DNA, build proteins from the same twenty amino acids and carry energy in ATP.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "In the paper test, which would you choose as the control?",
+     "opts": [
+      "A piece of banana",
+      "A smear of ghee",
+      "One drop of water"
+     ],
+     "a": 2,
+     "why": "A control shows what happens when the thing you are testing for is missing. Water dries away, so any lasting spot made by the others must come from something else.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Pick one food you like. Which family of molecules is it rich in, and what does that family do in a body?",
+     "lines": 3,
+     "a": "Answers vary. A good answer names a food such as rice, ghee, dal, egg, curd or banana. It names a family such as carbohydrate, lipid or protein. It gives one job, such as fuel, a fuel store, building and mending, or carrying.",
+     "why": "A strong answer matches the family to the food correctly and says what the family does, and does not call any food good or bad.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a garland chain for a protein of six beads in three colours. Label a bead and the chain.",
+     "a": "A string of six beads using three colours in a mixed order, one bead labelled amino acid and the whole string labelled protein chain.",
+     "why": "A protein is a chain of amino acids joined in a particular order. Different colours show that the units are different kinds.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is not one of the four families of large molecules in living beings?",
+     "opts": [
+      "Salt crystals",
+      "Lipids",
+      "Nucleic acids"
+     ],
+     "a": 0,
+     "why": "The four families are carbohydrates, lipids, proteins and nucleic acids. Salt is a small mineral and not a chain or a family of carbon molecules.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "A family wants enough protein. How should they think about plant foods and animal foods?",
+     "views": [
+      {
+       "who": "A dietitian (an imagined view)",
+       "says": "Eat a mix over a day, such as a grain with a pulse. Grains and pulses fill each other's gaps."
+      },
+      {
+       "who": "A family that eats eggs, fish or meat (an imagined view)",
+       "says": "Foods from animals supply all nine essential amino acids in good balance."
+      },
+      {
+       "who": "A family that eats no animal foods (an imagined view)",
+       "says": "Grains with pulses over a day, and soya, can supply all nine."
+      }
+     ],
+     "ask": "Which of these ways would you explain to a friend, and what is true in all three?",
+     "a": "Answers vary. A strong answer says all three ways supply the nine amino acids that a body cannot make, and that no one way is the only right way. Families choose on grounds of habit, belief, cost and what is grown nearby.",
+     "why": "Plant foods and animal foods can each supply the amino acids a body needs. The views differ in how, and not in whether.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A DNA strip has 12 letters, read three at a time. How many amino acids does it spell?",
+     "a": "4",
+     "why": "12 ÷ 3 = 4. Each group of three letters stands for one amino acid.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Two chains made of the same unit can make very different materials. Give an example and say what changes.",
+     "lines": 3,
+     "a": "Starch and cellulose are both chains of glucose. In starch the chain coils and stores fuel. In cellulose the chain runs straight and packs into strong fibres, as in cotton and paper. What changes is how the units are joined.",
+     "why": "A strong answer names the same unit in two materials and says that the way the units are joined, and not the unit, makes the difference.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Chains, shapes and the body's rebuild (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet checks that you can count and explain chains, say what changes a protein's shape, and say how a body takes food apart and builds itself again.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A starch chain has 100 glucose units. How many joins hold it together?",
+     "a": "99",
+     "why": "A chain of 100 units has 100 - 1 = 99 joins, because each join holds two neighbours.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Wood, paper and coir are mostly cellulose. What do straight chains packed side by side give?",
+     "opts": [
+      "Strong fibres that water cannot easily pull apart",
+      "A sweet taste",
+      "A quick supply of fuel"
+     ],
+     "a": 0,
+     "why": "Straight chains pack side by side into strong fibres. A sweet taste comes from small sugars, and quick fuel comes from glucose in the blood.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Heat can fold a protein into a new working shape.",
+     "a": false,
+     "why": "False. Heat shakes a fold apart, and the chains tangle together. A new working shape is built by the cell's own machinery.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Acid makes the proteins in hot milk clump into lumps called ____, and leaves a watery liquid.",
+     "a": [
+      "curds",
+      "curd",
+      "paneer"
+     ],
+     "why": "The lumps are milk proteins that lost their folds. In the kitchen they are called curds or paneer, and the watery liquid is whey.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Two proteins have the same units in a different order. What is most likely?",
+     "opts": [
+      "They fold the same way",
+      "They are the same protein",
+      "They fold differently and do different jobs"
+     ],
+     "a": 2,
+     "why": "The order of the units decides how the chain folds, and the fold decides the job. If you chose the first or the second, think of the same letters in a different order spelling a different word.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order to show how a cell makes a protein.",
+     "a": [
+      "A stretch of DNA is copied into RNA",
+      "The RNA threads through a ribosome",
+      "Matching amino acids are brought three letters at a time",
+      "The amino acids are joined into a chain, which folds"
+     ],
+     "why": "The instruction is copied, read and used to build a chain, which then folds into a working shape.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each to what it does.",
+     "pairs": [
+      [
+       "DNA",
+       "keeps the instructions"
+      ],
+      [
+       "An RNA copy",
+       "carries a copy to the ribosome"
+      ],
+      [
+       "A ribosome",
+       "reads the copy and joins amino acids"
+      ],
+      [
+       "An enzyme",
+       "speeds up one reaction"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each of these has its own job in the chain from instruction to working protein.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A protein has 120 amino acids. How many letters of RNA code for it, with three letters for each amino acid?",
+     "a": "360",
+     "why": "120 × 3 = 360. Each amino acid is spelled by a group of three letters.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Fed amino acids were soon built into animals' bodies. Why is a body more like a fountain than a building?",
+     "lines": 3,
+     "a": "The shape of the body stays, but the molecules it is made of are always leaving and being replaced from food. A fountain keeps its shape while the water in it changes.",
+     "why": "A strong answer says that the matter changes while the pattern stays, and does not say that the body is a fixed lump that food only fuels.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each job by the family of molecule that does it.",
+     "cats": [
+      "Carbohydrate",
+      "Lipid",
+      "Protein",
+      "Nucleic acid"
+     ],
+     "items": [
+      [
+       "carry oxygen in the blood",
+       "Protein"
+      ],
+      [
+       "form the skin around a cell",
+       "Lipid"
+      ],
+      [
+       "store the instructions for a protein",
+       "Nucleic acid"
+      ],
+      [
+       "give quick fuel in the blood",
+       "Carbohydrate"
+      ],
+      [
+       "slide past each other to shorten a muscle",
+       "Protein"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each job suits the family's shape and chemistry: lipids do not mix with water, proteins fold into working shapes, nucleic acids carry a code and carbohydrates give fuel.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A protein made of a mix of left-handed and right-handed amino acids would fold properly.",
+     "a": false,
+     "why": "False. A mixed chain could not fold properly, which is one reason using one form makes sense. Why life uses the left-handed form is still unknown.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Which came first on the young Earth, proteins or the molecules that carry instructions?",
+     "views": [
+      {
+       "who": "A scientist who favours RNA first (an imagined view)",
+       "says": "RNA can both store instructions and speed up reactions, so it could have come before proteins."
+      },
+      {
+       "who": "A scientist who favours reactions first (an imagined view)",
+       "says": "Simple chemical cycles on rock or in vents could have started first, before any chain copied itself."
+      }
+     ],
+     "ask": "Which would you look into first, and what would you test?",
+     "a": "Answers vary. A strong answer picks a side and names a test, such as making RNA copy itself or showing that a simple cycle runs by itself. No one has settled the question.",
+     "why": "Scientists still argue about this, and each idea has evidence and gaps. No view is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Plan a paper test for fat in three mystery foods. Name the control and what the test cannot show.",
+     "lines": 3,
+     "a": "Rub the same amount of each food on a square of paper. Use a water drop as a control, wait 20 minutes, and hold each square to the light. The test cannot tell how much fat there is, which fat it is, or whether a faint result means none.",
+     "why": "A strong answer names the same amount, the same paper, a water control and a fair wait, and says what the result does not show.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a protein chain of beads, then folded, then what heat does to it.",
+     "a": "A straight string of different coloured beads, the same string folded into a compact shape, and an arrow labelled heat leading to a loose tangle.",
+     "why": "A protein's job depends on its fold, and heat shakes the fold apart so the chains tangle.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "One food leaves a bigger spot on paper than another. A friend says it must hold more fat. What is the problem?",
+     "opts": [
+      "Bigger spots never show fat",
+      "A bigger spot may come from more food or harder rubbing",
+      "Spots only show protein"
+     ],
+     "a": 1,
+     "why": "The test shows that fat is present, but spot size also depends on how much food was used and how hard it was rubbed. To compare amounts you would have to keep both the same.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Code, shape and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet checks that you can reason about codes, shapes and chains, and think about what science does and does not know about the molecules of life.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A chain of 5 units is made from only 4 kinds of unit. How many different chains are possible?",
+     "a": "1024",
+     "why": "4 × 4 × 4 × 4 × 4 = 1,024. Each of the 5 places can hold any of 4 units.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Two different groups of three letters can stand for the same amino acid.",
+     "a": true,
+     "why": "True. There are 64 groups and only twenty amino acids, so most amino acids have several spellings.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Changing one amino acid in a long chain can change a protein's job. Why?",
+     "opts": [
+      "The chain gets shorter",
+      "The protein gets heavier",
+      "The new unit can change how the chain folds and fits"
+     ],
+     "a": 2,
+     "why": "A different unit can change how the chain folds, and the fold decides the fit with other molecules. The chain stays as long when one unit is swapped.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Life on another world might use other molecules. Name three tests for a strange sample, and say what each cannot show.",
+     "lines": 3,
+     "a": "Answers vary. Good tests might look for a membrane that keeps an inside apart, for a chain that stores a code, and for a chemical system that keeps itself going. Each would show a feature of life and not prove the sample is alive, since science has no agreed definition of life.",
+     "why": "A strong answer gives three different tests and says what each cannot show, and does not claim that one test can settle what life is.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "An enzyme works well at body temperature and stops working in very hot water. Why?",
+     "opts": [
+      "Heat unfolds the enzyme, so the pocket no longer fits",
+      "Hot water uses up the enzyme",
+      "The enzyme turns into starch"
+     ],
+     "a": 0,
+     "why": "An enzyme is a protein whose job depends on its fold, and heat shakes the fold apart. It is not used up and it does not become a sugar.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Haemoglobin, collagen, amylase, or glycogen?",
+     "a": "Glycogen. The other three are proteins, and glycogen is a carbohydrate, a chain of glucose.",
+     "why": "Haemoglobin carries oxygen, collagen holds tissues together, and amylase is an enzyme. All three are proteins, while glycogen is a store of sugar.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each observation to what it suggests.",
+     "pairs": [
+      [
+       "All living beings use the same twenty amino acids",
+       "A shared origin is likely"
+      ],
+      [
+       "Life uses almost only left-handed amino acids",
+       "No agreed reason is known"
+      ],
+      [
+       "Amino acids form in lab sparks and are found in meteorites",
+       "Small units can form without life"
+      ],
+      [
+       "Nobody has made a copying chain from scratch",
+       "A step is still unexplained"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each observation points toward an idea without settling it. Several of these are open questions that scientists are still working on.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Is a virus alive?",
+     "views": [
+      {
+       "who": "A biologist who says yes (an imagined view)",
+       "says": "Viruses carry genes and change over time, so they belong to the family of living things."
+      },
+      {
+       "who": "A biologist who says no (an imagined view)",
+       "says": "Viruses have no metabolism of their own and copy only by using a cell, so they are not alive."
+      }
+     ],
+     "ask": "Which would you choose, and what would change your mind?",
+     "a": "Answers vary. A strong answer picks a side and says what would change it, such as finding viruses with their own metabolism. Scientists still disagree, and the word life has no agreed definition.",
+     "why": "Both views are held by scientists. The question shows that life is a word we use, with no sharp line.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "A phospholipid has a head that mixes with water and two ____ that avoid water.",
+     "a": [
+      "tails"
+     ],
+     "why": "The tails hide in the middle of the sheet and the heads face the water on both sides, making the membrane of a cell.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Suppose a ribosome adds 15 amino acids a second. How many seconds make a protein of 300?",
+     "a": "20",
+     "why": "300 ÷ 15 = 20 seconds.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement by what the paper test can and cannot show.",
+     "cats": [
+      "The paper test can show this",
+      "The paper test cannot show this"
+     ],
+     "items": [
+      [
+       "A spot that stays see-through suggests fat or oil is present",
+       "The paper test can show this"
+      ],
+      [
+       "A spot that dries away is probably water",
+       "The paper test can show this"
+      ],
+      [
+       "Which kind of fat it is, from a plant or an animal",
+       "The paper test cannot show this"
+      ],
+      [
+       "How many grams of fat are in the food",
+       "The paper test cannot show this"
+      ]
+     ],
+     "a": "as given",
+     "why": "The paper test shows a yes or a no for lasting spots. It cannot give an amount or a kind, and a faint result does not prove there is no fat.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Digestion cuts chains into units small enough to pass into the blood. Which chain gives amino acids?",
+     "opts": [
+      "Starch",
+      "A protein",
+      "Cellulose"
+     ],
+     "a": 1,
+     "why": "The units of a protein are amino acids. Starch and cellulose are chains of glucose.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'My muscles are made of the protein I ate.' What is wrong with this, and what is right?",
+     "lines": 3,
+     "a": "The protein in food is cut into amino acids, and the cells join the amino acids in a new order, following instructions in DNA. What is right is that the matter in the body did come from food, from plants and animals.",
+     "why": "A strong answer says that the units come from food and the order comes from the body's own instructions.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw two chains of the same glucose beads, one coiled and one straight. Label them starch and cellulose.",
+     "a": "A coiled string of identical beads labelled starch, and a bundle of straight strings of identical beads packed side by side labelled cellulose.",
+     "why": "The units are the same. How they are joined makes one coil as a fuel store and the other line up as a strong fibre.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Insulin and a muscle protein are both chains of amino acids, though of different lengths.",
+     "a": true,
+     "why": "True. Proteins can be very short or very long, and each is a chain of amino acids joined in its own order.",
+     "outcome": 1
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A molecule from a deep-sea microbe does not mix with water and stores energy. Which family fits best?",
+   "opts": [
+    "Carbohydrates",
+    "Lipids",
+    "Nucleic acids"
+   ],
+   "a": 1,
+   "why": "Lipids are the molecules that do not mix with water, and fats and oils store energy. Carbohydrates dissolve in water, and nucleic acids carry instructions.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which is true of a starch chain, a protein chain and a DNA chain?",
+   "opts": [
+    "Each is made by joining many small units one after another",
+    "Each is made of one unit repeated",
+    "Each is made of twenty kinds of unit"
+   ],
+   "a": 0,
+   "why": "All three are chains of small units. Starch repeats one unit, a protein uses twenty kinds and DNA uses four. If you chose the second or third, check which chain each fits.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "During digestion, what is added at each link to take a chain apart?",
+   "opts": [
+    "Heat",
+    "A new unit",
+    "A molecule of water"
+   ],
+   "a": 2,
+   "why": "A cell takes out one water molecule when it joins two units, and digestion puts one back at each link to cut the chain. Heat alone does not cut the links in a body, and no new unit is added.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which job fits proteins best?",
+   "opts": [
+    "Storing instructions for building cells",
+    "Carrying oxygen in the blood",
+    "Forming the waterproof skin of a cell"
+   ],
+   "a": 1,
+   "why": "Haemoglobin is a protein that carries oxygen. Nucleic acids store instructions and lipids make the cell's skin.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Starch and cellulose are both chains of glucose. Which statement shows the right idea?",
+   "opts": [
+    "The same units always make the same material",
+    "Cellulose is made of a different sugar from starch",
+    "How units are joined can make very different materials"
+   ],
+   "a": 2,
+   "why": "Both are glucose, yet one is a food store and the other is a strong fibre, because the links are different. If you chose the first, think of an idli and a cotton shirt.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Clear egg white turns white and solid in a hot pan. What changed?",
+   "opts": [
+    "The proteins lost their folds and tangled together",
+    "The water in the egg turned into protein",
+    "The sugar in the egg burned away"
+   ],
+   "a": 0,
+   "why": "Heat shakes a protein's fold apart, and the chains tangle together. Nothing turned into a new family of molecule.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Two proteins are chains of the same twenty kinds of amino acid. Why can they do different jobs?",
+   "opts": [
+    "They are made of different twenty amino acids",
+    "The units are in a different order and fold into a different shape",
+    "One is a chain and the other is a ring"
+   ],
+   "a": 1,
+   "why": "The order of the units decides the fold, and the fold decides the job. If you chose the first, remember that the same twenty are used by all proteins.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A child eats a bowl of dal. What happens to the proteins in the dal inside the body?",
+   "opts": [
+    "They go into the blood whole and become body proteins",
+    "They stay in the gut until they leave",
+    "They are cut into amino acids, and cells build new proteins from these"
+   ],
+   "a": 2,
+   "why": "The gut cuts food proteins into amino acids, and cells join them in a new order, following instructions in DNA. If you chose the first, the pieces would be too large to pass into the blood.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A child who eats no animal foods and a child who eats eggs both grow strong muscles. How can both build proteins?",
+   "opts": [
+    "Both get amino acids from their food and join them in a new order",
+    "Only animal foods contain amino acids",
+    "A body can only build from the same food that it ate"
+   ],
+   "a": 0,
+   "why": "Plant foods and animal foods are both made of proteins that are cut into amino acids. If you chose the second, every plant also makes proteins from amino acids.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A banyan, a bacterium and a child all store instructions in DNA. What does this carefully suggest?",
+   "opts": [
+    "It proves they all started in one place",
+    "It fits an idea of a shared origin, though nobody can yet say how life began",
+    "It shows that all living beings are the same"
+   ],
+   "a": 1,
+   "why": "The shared chemistry is strong evidence for a shared origin, but how life began is still an open question. Proves goes further than the evidence, and the same chemistry does not make beings the same.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these questions can science not yet answer?",
+   "opts": [
+    "Why do living cells use almost only left-handed amino acids?",
+    "Do cells store instructions in DNA?",
+    "Do proteins fold into shapes?"
+   ],
+   "a": 0,
+   "why": "Nobody knows why life chose one hand of the mirror-image forms. The other two questions have been answered by many tests.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A food leaves a see-through spot on paper that stays after 20 minutes. What is the best conclusion?",
+   "opts": [
+    "It is made of protein",
+    "It holds no water",
+    "It probably holds fat or oil"
+   ],
+   "a": 2,
+   "why": "A lasting see-through spot is made by something that does not dry away, and fat or oil does that. Protein and water do not leave such a spot.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Groundnut and ghee both leave clear spots on paper. What can this test not tell you?",
+   "opts": [
+    "Whether either holds fat",
+    "Which one holds more fat",
+    "Whether paper can go see-through"
+   ],
+   "a": 1,
+   "why": "The spot shows that fat is likely present and says nothing about how much. A bigger spot could come from more food or harder rubbing.",
+   "outcome": 7
+  }
+ ],
+ "cards_mins": 20,
+ "applications": [
+  "At home, paneer is made by adding lemon juice or another acid to hot milk. The acid unfolds the milk proteins, and they clump into the lumps that are pressed into paneer. The watery liquid left is whey.",
+  "Cotton shirts, jute sacks, coir mats and paper are all mostly cellulose. Look at a cotton thread and a jute rope. They are chains of glucose laid straight and side by side into strong fibres.",
+  "Soap and dishwashing liquid clean oily plates because each of their molecules has a head that mixes with water and a tail that mixes with oil. The tails grip the oil and the heads let the water carry it away.",
+  "Silk sarees, from places such as Kanchipuram and Mysuru, are woven from silk thread. Silk is a protein that a silkworm spins from a liquid into a long thread.",
+  "Before a hospital gives blood to a patient, it checks the blood group, which is a short sugar chain on the red blood cells. If the group does not match, the patient's body may attack the blood given.",
+  "A doctor or a nurse can measure the glucose in a drop of blood with a small meter and a test strip. Glucose is the sugar your cells use for energy, and the meter shows how much is in the blood at that moment.",
+  "Food labels list fat, carbohydrate and protein. A trekker or a cricketer can use them to plan what to carry or eat, choosing foods with the right mix of quick and long-lasting fuel."
+ ],
+ "spotted": [
+  {
+   "text": "Look at rasam, sambar or dal with a spoon of ghee or oil on top. Notice that the fat floats in round drops and does not mix, however much you stir.",
+   "art": "A steel bowl of sambar with golden oil drops floating on the surface."
+  },
+  {
+   "text": "After rain, look at a lotus, taro or banana leaf. Notice that water stays in round beads and rolls off. A wax on the leaf is a lipid.",
+   "art": "A taro leaf with silver raindrops beading on its surface."
+  },
+  {
+   "text": "Look at set curd in a bowl. Notice any clear, yellowish liquid on top. That is whey, left behind when the milk proteins clump.",
+   "art": "A steel bowl of set curd with a thin pool of liquid on top."
+  },
+  {
+   "text": "Look at a cotton shirt, a jute bag and a coir mat in your home. Notice that they are made of strong, straight plant fibres, which are mostly cellulose.",
+   "art": "A cotton shirt, a jute bag and a coir mat laid out together."
+  },
+  {
+   "text": "Watch a dosa batter stand overnight, or idli batter rise. Notice the bubbles. Microbes are making gas from the sugars in the batter.",
+   "art": "A bowl of risen batter with bubbles on top."
+  },
+  {
+   "text": "Look at the nutrition table on a packet of biscuits, dal or milk. Notice the three families that are listed, and which one is missing.",
+   "art": "A packet with its nutrition table circled with a pencil."
+  }
+ ],
+ "ask_kids": [
+  "You and a tree both start from a small seed or egg and build a large body. What does that tell you about the chemistry of all living beings?",
+  "An idli and a cotton shirt are both mostly glucose chains. How could the same units make a food and a shirt?",
+  "Two children eat different foods. Both build the proteins their own bodies need. How can that be?",
+  "A recipe says to add lemon juice to hot milk to make paneer. What do you think the lemon does to the milk? How could you check?",
+  "Why do you think a cell needs a skin, and why might that skin be made of something that does not mix with water?",
+  "Nobody knows why life uses only the left-handed form of amino acids. What do you think could be the reason, and how would you test your idea?",
+  "A friend says, 'I am what I eat.' What would you say to explain how true that is?",
+  "If you found a strange object in a river on another planet, how would you decide whether it was alive?"
+ ],
+ "jokes": [
+  {
+   "j": "What do you call twenty amino acids in a conga line?",
+   "a": "A protein!"
+  },
+  {
+   "j": "What did the enzyme say to the molecule?",
+   "a": "'You fit me perfectly!'"
+  },
+  {
+   "j": "Why did the protein join the origami club?",
+   "a": "Because proteins are great at folding!"
+  },
+  {
+   "j": "Why don't oil and water ever go on a date?",
+   "a": "They just have no chemistry."
+  },
+  {
+   "j": "What did the cell say to ATP?",
+   "a": "'Keep the change!'"
+  },
+  {
+   "j": "Why was glucose invited to every party?",
+   "a": "Everyone said glucose brought the energy!"
+  },
+  {
+   "j": "What did the ribosome say to the RNA?",
+   "a": "'Read me a story, three letters at a time!'"
+  },
+  {
+   "j": "Why did starch and cellulose never agree on anything?",
+   "a": "One always coiled up and the other always stayed straight!"
+  },
+  {
+   "j": "What did the DNA say to the other DNA at the cell party?",
+   "a": "'Can I copy your notes?'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A packet holds 20 grams of fat and 50 grams of carbohydrate for every 100 grams. Fat gives about 37 kilojoules a gram and carbohydrate about 17. How much energy do the fat and carbohydrate give for every 100 grams, and what share of this comes from the fat?",
+   "answer": "1,590 kilojoules in all. The fat gives 740, which is nearly half.",
+   "explain": "Fat gives 20 × 37 = 740. Carbohydrate gives 50 × 17 = 850. The total is 740 + 850 = 1,590. The fat share is 740 ÷ 1,590, which is about 0.47, or nearly half.",
+   "math_unit": "math.fractions.percentages.L5",
+   "context": "This problem uses a made-up food label to work out where the energy comes from.",
+   "why_maths": "A small weight of fat gives a large share of the energy, and only a calculation can show how large."
+  },
+  {
+   "problem": "The code reads DNA in groups of letters. DNA has 4 kinds of letter, and a cell needs a different group for each of 20 amino acids. How many groups are there with 2 letters, and with 3 letters? Which size is enough?",
+   "answer": "2 letters make 16 groups, which is too few. 3 letters make 64 groups, which is enough.",
+   "explain": "Two letters: 4 × 4 = 16, which is fewer than 20. Three letters: 4 × 4 × 4 = 64, which is more than 20.",
+   "math_unit": "math.number-sense.multiplication.L5",
+   "context": "This problem works out why the genetic code reads three letters at a time.",
+   "why_maths": "Counting the possible groups shows why three letters are needed, and why some amino acids have more than one spelling."
+  },
+  {
+   "problem": "A starch chain has 200 glucose units. How many joins hold it together? How many water molecules are taken out when it is built, and how many are added when it is fully digested?",
+   "answer": "199 joins. 199 water molecules are taken out and 199 are added.",
+   "explain": "A chain of 200 units has 200 - 1 = 199 joins. One water molecule leaves at each join when it is built and one returns at each link when it is cut apart.",
+   "math_unit": "math.number-sense.addition-subtraction.L5",
+   "context": "This problem counts the joins in a chain and the water that moves when it is built and taken apart.",
+   "why_maths": "Counting the links is the way to count the water, and it shows that building and digesting are exact opposites."
+  },
+  {
+   "problem": "A protein chain is made from 20 kinds of amino acid. How many different chains are there of 3 units, and of 5 units?",
+   "answer": "8,000 chains of 3 units and 3,200,000 chains of 5 units.",
+   "explain": "For 3 units: 20 × 20 × 20 = 8,000. For 5 units: 20 × 20 × 20 × 20 × 20 = 3,200,000.",
+   "math_unit": "math.number-sense.multiplication.L5",
+   "context": "This problem counts how many different chains can be made from twenty units.",
+   "why_maths": "The number of chains grows very fast with length, which shows why twenty units are enough to make the huge variety of proteins."
+  },
+  {
+   "problem": "A 40 kilogram child's body is roughly 60 parts in every 100 water by weight. About how many kilograms of water is that, and about how many kilograms are the rest, which is mostly the four families?",
+   "answer": "About 24 kilograms of water and about 16 kilograms of the rest.",
+   "explain": "60 ÷ 100 × 40 = 24. The rest is 40 - 24 = 16.",
+   "math_unit": "math.fractions.percentages.L5",
+   "context": "This problem uses the lesson's rough figure for the water in a body.",
+   "why_maths": "A percentage is a part of a whole, and it shows how much of a living body is water, and how little is the families of large molecules."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.life-chemistry.L5",
+  "title": "Garlands of Life",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Biomolecules: carbohydrates, lipids, proteins and nucleic acids",
+   "channel": "To be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the four families of molecules and the small units that build the chains.",
+   "check": "Search for a clear, short video on the four families. Not yet chosen."
+  },
+  {
+   "title": "How a protein folds and why shape matters",
+   "channel": "To be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a chain of amino acids fold into a working shape.",
+   "check": "Search for a video on protein folding. Not yet chosen."
+  },
+  {
+   "title": "From DNA to protein: transcription and translation",
+   "channel": "To be found",
+   "mins": 7,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see an RNA copy read by a ribosome, three letters at a time.",
+   "check": "Search for a short video on how a ribosome reads RNA. Not yet chosen."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-beads",
+   "item": "A packet of beads or small buttons in 4 colours, about 60 pieces",
+   "kind": "material",
+   "why": "For the garland chains. About Rs 30 to 60.",
+   "url": "https://www.amazon.in/s?k=assorted+beads+for+kids+thread",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Punch paper circles in four colours or use dried beans or coloured seeds on a thread."
+  },
+  {
+   "id": "b-muslin",
+   "item": "A square of clean muslin or thin cotton cloth",
+   "kind": "tool",
+   "why": "To strain the lumps from the hot milk and the curd. About Rs 20 to 50.",
+   "url": "https://www.amazon.in/s?k=muslin+cloth+strainer",
+   "used_in": [
+    "e2",
+    "p1"
+   ],
+   "plan": "A clean old handkerchief or a tea strainer works too."
+  },
+  {
+   "id": "b-scale",
+   "item": "A kitchen weighing scale up to 2 kilograms",
+   "kind": "tool",
+   "why": "To weigh the trek snack bag. About Rs 300 to 700.",
+   "url": "https://www.amazon.in/s?k=kitchen+weighing+scale+digital+2kg",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Add up the grams printed on packets instead, or weigh with a shopkeeper's scale."
+  },
+  {
+   "id": "b-vinegar",
+   "item": "White vinegar, a small bottle",
+   "kind": "material",
+   "why": "One tablespoon for the milk test. About Rs 30 to 50.",
+   "url": "https://www.amazon.in/s?k=white+vinegar+small+bottle",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Use a second tablespoon of lemon juice instead."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the card game and the worksheets",
+   "kind": "print",
+   "why": "The game needs 2 printed pages for the cards and a score sheet. The worksheets need about 6 pages. About Rs 2 to 5 a page at a print shop.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto 24 slips of paper if you have no printer."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What are the four families of large molecules in living beings?",
+   "a": "Carbohydrates, lipids, proteins and nucleic acids."
+  },
+  {
+   "q": "What is a polymer?",
+   "a": "A long molecule made by joining many small units one after another."
+  },
+  {
+   "q": "How many kinds of amino acid are used to make proteins?",
+   "a": "Twenty."
+  },
+  {
+   "q": "What does heat do to a protein's fold?",
+   "a": "It shakes the fold apart."
+  },
+  {
+   "q": "What is the small unit that makes starch?",
+   "a": "Glucose."
+  },
+  {
+   "q": "Which family does not mix with water?",
+   "a": "Lipids, which are fats, oils and waxes."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CHAIN",
+   "SUGAR",
+   "CELLS",
+   "UNITS",
+   "FOLDS"
+  ],
+  "quiz": [
+   [
+    "Starch is a chain of glucose units.",
+    true,
+    "Plants join many glucose units into starch to store fuel."
+   ],
+   [
+    "Fat mixes easily with water.",
+    false,
+    "Fats and oils are lipids, and lipids do not mix with water."
+   ],
+   [
+    "A protein works because of its folded shape.",
+    true,
+    "The shape makes pockets and grips that fit other molecules."
+   ],
+   [
+    "Heat can undo a protein's fold.",
+    true,
+    "Heat shakes the fold apart, as when egg white turns solid in a pan."
+   ],
+   [
+    "The body uses food proteins exactly as they are.",
+    false,
+    "The gut cuts them into amino acids, and the cells build their own proteins."
+   ],
+   [
+    "A tiger and a tamarind tree both use DNA.",
+    true,
+    "Plants and animals keep their instructions in DNA."
+   ],
+   [
+    "Proteins from plants cannot be used by the body.",
+    false,
+    "Plant proteins are cut into amino acids like any other, and the body builds from them."
+   ],
+   [
+    "Wood and cotton are mostly cellulose.",
+    true,
+    "Cellulose chains pack side by side into the strong fibres of plants."
+   ],
+   [
+    "ATP carries energy inside cells.",
+    true,
+    "ATP moves energy from where it is made to where work is done."
+   ],
+   [
+    "Lipids are chains of sugar units.",
+    false,
+    "Chains of sugar units are carbohydrates. Lipids are fats, oils and waxes."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Starch",
+     "Glycogen",
+     "Cellulose",
+     "Wax"
+    ],
+    "Wax",
+    "The others are carbohydrates made of glucose, but wax is a lipid."
+   ],
+   [
+    [
+     "Haemoglobin",
+     "Collagen",
+     "Amylase",
+     "Cholesterol"
+    ],
+    "Cholesterol",
+    "The others are proteins but cholesterol is a lipid."
+   ],
+   [
+    [
+     "DNA",
+     "RNA",
+     "ATP",
+     "Collagen"
+    ],
+    "Collagen",
+    "The others are made from nucleotides but collagen is a protein."
+   ],
+   [
+    [
+     "Ghee",
+     "Coconut oil",
+     "Beeswax",
+     "Sucrose"
+    ],
+    "Sucrose",
+    "The others are lipids but sucrose is a sugar."
+   ],
+   [
+    [
+     "Glucose",
+     "Amino acid",
+     "Nucleotide",
+     "Starch"
+    ],
+    "Starch",
+    "The others are single units but starch is a long chain."
+   ]
+  ]
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "a2",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "a3",
+   "a4",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
  }
 }

@@ -716,5 +716,2593 @@
    "thunder",
    "ether"
   ]
+ },
+ "terms": [
+  {
+   "term": "Wave",
+   "meaning": "A pattern that travels through something, such as water or air, while the water or air itself mostly stays where it is.",
+   "example": "A ripple spreads across a puddle when a drop falls, and a floating leaf only bobs up and down.",
+   "art": "A leaf bobbing on a pond while rings spread outwards."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard the air or water pushes on a surface.",
+   "example": "A pumped-up bicycle tyre has more pressure inside than the air outside.",
+   "art": "A bicycle tyre being pumped with a small gauge beside it."
+  },
+  {
+   "term": "Frequency",
+   "meaning": "The number of waves that pass a place each second.",
+   "example": "If a bell makes 440 waves reach your ear each second, its frequency is 440.",
+   "art": "A row of waves passing a ruler mark with a clock beside it."
+  },
+  {
+   "term": "Hertz",
+   "meaning": "The unit of frequency. One hertz is one wave each second.",
+   "example": "A note of 440 hertz sends 440 waves to your ear every second.",
+   "art": "A tuning fork with the number 440 and the word hertz."
+  },
+  {
+   "term": "Pitch",
+   "meaning": "How high or low a note sounds. A higher frequency gives a higher pitch.",
+   "example": "A mosquito's whine has a higher pitch than a truck's rumble.",
+   "art": "A mosquito and a truck with a high and a low note symbol."
+  },
+  {
+   "term": "Loudness",
+   "meaning": "How strong a sound is, which is a different thing from its pitch.",
+   "example": "A drum can be loud or soft and still make the same low note.",
+   "art": "A drum shown twice, once with big waves and once with small."
+  },
+  {
+   "term": "Speed of sound",
+   "meaning": "How fast a sound wave moves through a material. In air at 20 degrees Celsius it is about 343 metres every second.",
+   "example": "Thunder is heard about 3 seconds after the flash for each kilometre of distance.",
+   "art": "A flash of lightning and a child counting seconds on fingers."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The distance between one wave and the next.",
+   "example": "The ripples from a dripping tap may be a few centimetres apart.",
+   "art": "A line of rings on water with a ruler between two of them."
+  },
+  {
+   "term": "Source",
+   "meaning": "The thing that makes the waves, such as a siren, a horn or a finger tapping water.",
+   "example": "A siren is the source of the sound that a person on the road hears.",
+   "art": "A siren on an ambulance with sound rings spreading out."
+  },
+  {
+   "term": "Relative motion",
+   "meaning": "How two things are moving compared with each other, which is not the same as how fast either one moves.",
+   "example": "A cyclist riding beside a bus at the same speed is not moving compared with the bus.",
+   "art": "A cyclist and a bus side by side with matching arrows."
+  },
+  {
+   "term": "Doppler effect",
+   "meaning": "The change in the frequency you receive when the source and you are moving toward or away from each other.",
+   "example": "An ambulance siren sounds higher as it comes toward you and lower as it goes away.",
+   "art": "An ambulance with crowded rings in front and stretched rings behind."
+  },
+  {
+   "term": "Semitone",
+   "meaning": "The smallest step between two notes on a harmonium or a piano.",
+   "example": "Moving from one key to the very next key is one semitone.",
+   "art": "Two neighbouring harmonium keys with a small arrow between them."
+  },
+  {
+   "term": "Echo",
+   "meaning": "A wave that bounces off something and comes back.",
+   "example": "A shout in an empty hall may come back a moment later as an echo.",
+   "art": "A shout bouncing from a wall back to a child."
+  },
+  {
+   "term": "Radar",
+   "meaning": "A way of finding where something is, or how fast it moves, by sending out radio waves and listening for the echo.",
+   "example": "A speed gun at a cricket match uses radar to find how fast the ball was bowled.",
+   "art": "A bowler with a speed gun and a ball with echo arrows."
+  },
+  {
+   "term": "Ultrasound",
+   "meaning": "Sound with a pitch too high for people to hear. Doctors use it to look inside a body.",
+   "example": "A scan of a blood vessel uses ultrasound and listens to the echoes.",
+   "art": "A doctor with a scanner on a person's arm and echo lines."
+  },
+  {
+   "term": "Echolocation",
+   "meaning": "Finding things by calling out and listening to the echoes. Many bats do this.",
+   "example": "A bat finds a moth in the dark by listening to the echo of their own call.",
+   "art": "A bat sending out sound rings toward a moth."
+  },
+  {
+   "term": "Doppler shift compensation",
+   "meaning": "A bat lowering the pitch of their call as they speed up, so that the echo comes back at the pitch the bat hears best.",
+   "example": "A horseshoe bat flying fast lowers the pitch of their call in this way.",
+   "art": "A bat with a down arrow beside the bat's call and a steady arrow beside the echo."
+  },
+  {
+   "term": "Light",
+   "meaning": "A kind of wave that our eyes can see. Its frequency sets its colour. Science describes what light does very well, and says less about what light is.",
+   "example": "Sunlight through a prism splits into the colours of a rainbow.",
+   "art": "A beam of white light through a prism splitting into colours."
+  },
+  {
+   "term": "Spectrum",
+   "meaning": "Light spread out into its colours, like a rainbow, so that you can see how much of each colour there is.",
+   "example": "A thin glass prism spreads sunlight into a spectrum on a wall.",
+   "art": "A rainbow strip on a wall from a prism."
+  },
+  {
+   "term": "Spectral line",
+   "meaning": "A thin dark or bright line in a spectrum, at a place fixed by the kind of atom that made it.",
+   "example": "Hydrogen atoms always make lines in the same places in a laboratory and in a star.",
+   "art": "A rainbow strip with three thin dark lines."
+  },
+  {
+   "term": "Redshift",
+   "meaning": "A shift of light toward the red end, when the source moves away from us or its light is stretched on the way.",
+   "example": "The light of most distant galaxies is shifted toward red.",
+   "art": "A rainbow strip with its dark lines moved toward the red end."
+  },
+  {
+   "term": "Blueshift",
+   "meaning": "A shift of light toward the blue end, when a source moves toward us.",
+   "example": "The Andromeda galaxy is moving toward us, so its light is a little blueshifted.",
+   "art": "A rainbow strip with its dark lines moved toward the blue end."
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge family of stars, gas and dust held together by gravity. Our own is called the Milky Way.",
+   "example": "On a dark night away from city lights you may see the pale band of the Milky Way.",
+   "art": "A spiral of stars with a small arrow marking the Sun."
+  },
+  {
+   "term": "Expansion of the universe",
+   "meaning": "The finding that distant galaxies are moving apart, because the space between them is stretching.",
+   "example": "Dots on a balloon move apart as the balloon is inflated, with no dot at the centre.",
+   "art": "A balloon with dots, half blown up and fully blown up."
+  },
+  {
+   "term": "Hubble tension",
+   "meaning": "A disagreement between two careful ways of measuring how fast the universe is expanding. The two give different answers and nobody yet knows why.",
+   "example": "One way builds a ladder of distances out from nearby stars, and another starts from the oldest light.",
+   "art": "Two scales showing slightly different numbers."
+  },
+  {
+   "term": "Mach number",
+   "meaning": "How fast something moves compared with the speed of sound. Mach 1 is the speed of sound and Mach 2 is twice that.",
+   "example": "A jet at twice the speed of sound is flying at Mach 2.",
+   "art": "A jet with a number 2 and a sound wave ring beside it."
+  },
+  {
+   "term": "Supersonic",
+   "meaning": "Faster than the speed of sound in the air around.",
+   "example": "A fighter jet over the sea may fly supersonic.",
+   "art": "A jet leaving its own sound rings behind."
+  },
+  {
+   "term": "Shock wave",
+   "meaning": "A very thin sheet where the pressure of the air jumps suddenly, made when something moves faster than its own sound.",
+   "example": "A supersonic jet drags a shock wave behind it.",
+   "art": "A jet with a thin bright sheet of air trailing in a cone."
+  },
+  {
+   "term": "Mach cone",
+   "meaning": "The cone-shaped region behind something supersonic, where the waves it made pile up.",
+   "example": "A boat's V-shaped wake is the same shape in two dimensions.",
+   "art": "A jet at the tip of a cone with lines spreading back."
+  },
+  {
+   "term": "Sonic boom",
+   "meaning": "The loud double thump heard when the edge of a Mach cone sweeps past you.",
+   "example": "A person on the ground hears the boom as a supersonic jet passes overhead.",
+   "art": "A person on the ground with a cone sweeping over them."
+  },
+  {
+   "term": "Boom carpet",
+   "meaning": "The strip of ground swept by a sonic boom under the path of a supersonic plane.",
+   "example": "A high-flying jet can sweep a carpet tens of kilometres wide.",
+   "art": "A map with a jet's path and a wide band along it."
+  },
+  {
+   "term": "Sound barrier",
+   "meaning": "An old name for the great rise in drag that planes met near the speed of sound. It was never a wall.",
+   "example": "Planes were reshaped with thin wings and pointed noses to pass it.",
+   "art": "A jet flying through a thin dotted line."
+  },
+  {
+   "term": "Wake",
+   "meaning": "The trail of ripples left behind a moving boat.",
+   "example": "A ferry on a river leaves a V-shaped wake.",
+   "art": "A boat with a V of ripples behind it."
+  },
+  {
+   "term": "Cherenkov light",
+   "meaning": "A cone of blue light made when a fast particle moves through water or air faster than light can travel there.",
+   "example": "The glow in the water of a nuclear research pool is Cherenkov light.",
+   "art": "A glowing blue cone behind a fast particle in water."
+  },
+  {
+   "term": "Thunder",
+   "meaning": "The sound of the air snapping as lightning heats it.",
+   "example": "Count the seconds between the flash and the thunder to find how far away the lightning is.",
+   "art": "A lightning flash over rooftops and a child counting."
+  },
+  {
+   "term": "Ether",
+   "meaning": "An invisible material that people once guessed must carry light, as air carries sound. Experiments found no sign of it, and scientists dropped it.",
+   "example": "People once imagined the ether as something like a still lake that light was rippling through.",
+   "art": "A still lake with faint ripples labelled ether."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Pitch Sorter: a card game of moving sources and listeners",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a sorting card game. You read a scene with something moving, decide if the waves arrive more often, less often, at the same rate or pile up, and say why. Some cards are tricky because the answer is not what it first seems.",
+   "setup": [
+    {
+     "art": "A pile of 24 cards cut from a sheet, face down on a table.",
+     "caption": "1. Cut out the 24 cards and shuffle them. Put them face down in a pile."
+    },
+    {
+     "art": "Four paper labels in a row on a table.",
+     "caption": "2. Write four labels on paper: Higher, Lower, Same and Pile-up or cone. Lay them in a row."
+    },
+    {
+     "art": "A child holding a card above the label row while another player listens.",
+     "caption": "3. Take turns to draw a card, say a label and a reason, and then turn the card over to check."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 scene cards, with the answer on the back",
+     "items": [
+      {
+       "f": "An ambulance drives toward you with its siren on",
+       "b": "Higher. The siren's waves reach you more often. The note is steady until it passes."
+      },
+      {
+       "f": "You ride a train toward a bell that stands still at a level crossing",
+       "b": "Higher. You meet the bell's waves more often."
+      },
+      {
+       "f": "A bat flies straight toward a wall and listens to the echo of their own call",
+       "b": "Higher. The echo comes back with a higher pitch than the call."
+      },
+      {
+       "f": "A police radar gun points at a car coming toward it",
+       "b": "Higher. The echo is shifted up, because the car is moving toward the radar."
+      },
+      {
+       "f": "A star moves toward Earth and you look at its spectrum",
+       "b": "Higher frequency, which means bluer. The lines move toward blue."
+      },
+      {
+       "f": "A spacecraft comes toward a ground station and sends a radio signal",
+       "b": "Higher. The signal arrives with a slightly higher frequency."
+      },
+      {
+       "f": "The same ambulance after it has passed you and drives away",
+       "b": "Lower. The waves reach you less often. The note is steady and lower."
+      },
+      {
+       "f": "You ride a train away from a bell that stands still",
+       "b": "Lower. You meet the bell's waves less often."
+      },
+      {
+       "f": "A far galaxy moves away from us and you look at its spectrum",
+       "b": "Lower frequency, which means redder. The lines move toward red."
+      },
+      {
+       "f": "A bat flies straight away from a wall and listens to its echo",
+       "b": "Lower. The echo comes back with a lower pitch than the call."
+      },
+      {
+       "f": "Blood cells move away from a doctor's ultrasound scanner",
+       "b": "Lower. The echo from the moving cells is shifted down a little."
+      },
+      {
+       "f": "A cricket ball races away from a speed gun",
+       "b": "Lower. The echo is shifted down, and the size of the shift gives the speed."
+      },
+      {
+       "f": "The driver sits inside the moving ambulance",
+       "b": "Same. The driver moves with the siren, so the waves arrive at the same rate."
+      },
+      {
+       "f": "A parked ambulance with its siren on, beside you",
+       "b": "Same. Nothing is moving, so there is no shift."
+      },
+      {
+       "f": "A cyclist rides beside a bus at exactly the bus's speed while its horn sounds",
+       "b": "Same. There is no motion between the two, so the note is steady."
+      },
+      {
+       "f": "You sit still beside a temple bell that is ringing",
+       "b": "Same. Nothing is moving, so you hear the bell's true note."
+      },
+      {
+       "f": "A phone rings on a table while you sit beside it",
+       "b": "Same. The phone and you are both still."
+      },
+      {
+       "f": "A lamp stays still on a table and you look at its light",
+       "b": "Same. There is no shift in the colour when nothing moves."
+      },
+      {
+       "f": "A jet flies at twice the speed of sound",
+       "b": "Pile-up or cone. The waves stay behind the jet and overlap along a cone."
+      },
+      {
+       "f": "A source moves at exactly the speed of sound",
+       "b": "Pile-up or cone. Every wave piles up at its nose."
+      },
+      {
+       "f": "A fast boat crosses a lake faster than its own ripples",
+       "b": "Pile-up or cone. The ripples make a V-shaped wake."
+      },
+      {
+       "f": "A supersonic passenger jet such as Concorde flies at about twice the speed of sound over the sea",
+       "b": "Pile-up or cone. A boom follows the plane for the whole flight."
+      },
+      {
+       "f": "A rocket is rising faster than sound after lift-off",
+       "b": "Pile-up or cone. A cone of waves trails behind the rocket."
+      },
+      {
+       "f": "A fast particle moves through water faster than light can there",
+       "b": "Pile-up or cone. It makes a cone of blue light, the Cherenkov light."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player, with columns for right answers, reason points, tricky pile points and total",
+     "items": [
+      "Player name. Right answers (1 point each).",
+      "Reason points for a reason that mentions the waves arriving more often or less often, or piling up (1 point each).",
+      "Tricky pile points (1 point for each card you explain at the end).",
+      "Total points."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 24 cards and put them face down. Lay the four labels Higher, Lower, Same and Pile-up or cone in a row.",
+    "Take turns. On your turn, draw the top card and read the front aloud. Put the card under the label that you think is right.",
+    "Say why in one sentence. A good reason says that the waves reach the listener more often, less often, at the same rate or pile up.",
+    "Any other player may say a different label and give a reason. Listen to every reason before you turn the card over.",
+    "Turn the card over and read the back. If your label was right, keep the card for 1 point. If your reason also fits the back, take 1 reason point.",
+    "If your label was wrong, put the card in the middle in a tricky pile. A wrong answer is never a loss of points.",
+    "The game ends when the draw pile is empty. The 24 cards make 12 turns each for 2 players, 8 for 3 players and 6 for 4 players.",
+    "Then go through the tricky pile together. For each card, the first player who can say why the back is right takes the card and 1 point.",
+    "The player with the most points wins. Tied players share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards from the printed sheet. Shuffle them. Write the four labels and lay them in a row. Read the Same label together and say why some scenes have no shift.",
+     "say": "A shift happens only when the source and the listener move toward or away from each other. Which scenes have no shift?",
+     "kid": "Cut out the cards and shuffle them. Put the four labels on the table.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for another day. Keep cut pieces away from children under 5."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. Draw, read, answer and say why. Let every player argue before the card is turned over. Keep a score on the sheet.",
+     "say": "Do the waves reach the listener more often or less often? Why do you think so?",
+     "kid": "Draw a card. Put it under a label. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A cyclist rides beside a bus at the same speed. Which label do you choose?",
+       "good": [
+        "Same, because there is no motion between them.",
+        "A good argument that the air matters also counts, and the card says same."
+       ]
+      }
+     ],
+     "think": "Which card was the hardest to place? What made it hard?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Go through the tricky pile together. Read each back aloud. Ask who can explain each card in their own words. Add up the points and say the winner.",
+     "say": "Which card fooled most of us? What was our first idea?",
+     "kid": "Look at the tricky pile together. Explain each card in your own words.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did we find that card hard?",
+       "good": [
+        "We forgot that it matters who is moving compared with whom.",
+        "The thing was moving but the listener moved with it."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Ripples from a Moving Finger: where do the waves crowd up?",
+   "mins": 35,
+   "days": 1,
+   "question": "A fingertip taps water at a steady rate. When the finger slides along, are the rings ahead of the finger closer together or farther apart than the rings behind it? What happens if the finger slides faster than the ripples travel?",
+   "predict": "Before you start, guess what the rings will look like ahead of the finger, behind it and when the finger moves very fast. Say why you think so.",
+   "fair_test": "The tray, the depth of the water, the torch and the finger stay the same. The tapping rate stays at about three taps each second, by saying a steady rhythm aloud. Only the way the finger moves changes: still, slow and fast. Do each way three times, because one try can be a fluke.",
+   "results_table": [
+    "What the finger did",
+    "Gap between rings in front (centimetres)",
+    "Gap between rings behind (centimetres)",
+    "What I saw (draw it)"
+   ],
+   "materials": [
+    {
+     "item": "a wide steel plate, a thali or a baking tray, at least 30 centimetres across and with a low rim",
+     "qty": 1
+    },
+    {
+     "item": "water, about as deep as the thickness of a pencil, which is about one centimetre",
+     "qty": 1
+    },
+    {
+     "item": "a battery torch, to shine low across the water from the side",
+     "qty": 1
+    },
+    {
+     "item": "a towel to stand the tray on and a cloth for spills",
+     "qty": 1
+    },
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Stand the tray on a towel and wipe up any spilt water so that nobody slips. Do not shine the torch into anyone's eyes.",
+   "record": "Fill in the table. Draw the rings for each way of moving. Then write three sentences: what I think, what I saw and why.",
+   "context": "In this experiment you tap water with a fingertip and slide the finger along. You find out where the ripples crowd together and where they spread out, which is what happens to sound from a moving siren.",
+   "setup": [
+    {
+     "art": "A wide steel tray of still water standing on a towel.",
+     "caption": "1. Stand a wide steel tray on a towel and pour in water about one centimetre deep. Wait until the water is still."
+    },
+    {
+     "art": "A torch lying on the table beside a tray with a ruler on the other side.",
+     "caption": "2. Lay a torch low beside the tray so that its light skims across the water, and lay the ruler beside the tray."
+    },
+    {
+     "art": "A fingertip tapping the centre of a tray with even rings spreading out.",
+     "caption": "3. Tap one place about three times a second and look at the rings."
+    },
+    {
+     "art": "A fingertip moving across a tray with rings crowded ahead and spread out behind.",
+     "caption": "4. Slide the tapping finger across the tray and look at the rings ahead and behind."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Stand the tray on the towel on a table. Pour in water until it is about as deep as a pencil is thick. Wait for 30 seconds until the water is still. Lay the torch on the table just beside the tray so that its light skims low across the water. Lay the ruler beside the tray. Sit where you can look down on the water.",
+     "say": "The finger is the source of waves. If it moves while it taps, what do you think happens to the rings in front of it and behind it? Why do you think so?",
+     "kid": "Pour a thin layer of water in the tray. Wait until it is still. Lay the torch low beside it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What will stay the same in this test, and what will change?",
+       "good": [
+        "The tray, the water, the torch and the tapping rate stay the same.",
+        "Only the way the finger moves changes."
+       ]
+      }
+     ],
+     "parent": "The torch must be low and to one side, since the ripples show up as bright and dark lines. If the rings are hard to see, use a darker tray, less water, or hold the torch lower. No loud sound is needed anywhere in this test. Let the child guess first and do not correct the guess."
+    },
+    {
+     "id": "s2",
+     "mins": 7,
+     "do": "Tap one place in the middle of the tray with a fingertip about three times each second. Say 'tap, tap, tap' aloud in a steady rhythm to keep the time. Look at the rings. Lay the ruler beside the tray and read the gap between two bright rings on each side of the finger. Write both gaps in the table. Draw the rings.",
+     "say": "Where is the finger? Are the rings equal on every side? How far apart are they?",
+     "kid": "Tap the middle of the tray three times a second. Look at the rings. Measure the gap between two rings.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Are the rings spaced the same on all sides of the finger when it stays still?",
+       "good": [
+        "Yes. They spread out in even circles.",
+        "The gaps in front and behind are the same."
+       ]
+      }
+     ],
+     "parent": "Expect circles with a gap of a few centimetres between rings, which is about the width of a hand. The exact gap depends on the tray and the water. The ripples spread out at a speed that is set by the water and not by the finger."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Tap again about three times a second. Slide the finger slowly across the tray while you keep tapping. Move about one hand-width in each second. Look at the gap between rings just in front of the finger and just behind it. Try three times. Write what you see in the table. Draw the rings.",
+     "say": "Which rings are closer together, the ones in front or the ones behind? Why do you think that is?",
+     "kid": "Tap and slide the finger slowly across the tray. Look at the rings in front and behind. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which rings are closer together, those ahead of the finger or those behind it?",
+       "good": [
+        "The rings ahead are closer together, and the rings behind are farther apart.",
+        "The finger moves toward the rings it made last, so they crowd in front."
+       ]
+      }
+     ],
+     "parent": "The rings in front should crowd closer and the rings behind should be stretched out. If you cannot see a difference, slide a little faster and tap a little faster, about five taps a second. The finger is still tapping at the same rate, but each ring starts from a place a little farther along."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Now slide the finger across the tray as fast as you can while you keep tapping. Or drag the tip of a pencil steadily with no tapping. Try to move faster than the ripples travel. Look for a V shape behind the finger. Try three times. Write what you see in the table. Draw the shape.",
+     "say": "What shape do you see? Where are the rings now? Is the finger ahead of its own ripples?",
+     "kid": "Slide the finger very fast across the tray. Look for a V behind it. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What shape do the ripples make when the finger is faster than the ripples?",
+       "good": [
+        "A V shape that trails behind the finger.",
+        "The ripples cannot get ahead of the finger."
+       ]
+      }
+     ],
+     "parent": "Ripples in shallow water may travel about as fast as a slow walk. A finger that crosses a tray in about a second should be fast enough. If no V shows, use a larger tray, less water and a lower torch, and drag a pencil tip in a straight line."
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Look at your table and drawings. Write what I think, what I saw and why. Say one thing this test cannot tell us.",
+     "say": "How do rings ahead of a moving finger differ from rings behind? What does the V tell us about the finger and its ripples? What can't this test tell us?",
+     "kid": "Write what I think, what I saw and why. Say one thing the test cannot tell us.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What can this test not tell us?",
+       "good": [
+        "The exact speed of the ripples, which needs a clock as well.",
+        "What would happen with sound in air, since this is only a model with water.",
+        "Whether a very small difference is real if the finger taps unevenly."
+       ]
+      }
+     ],
+     "parent": "Water ripples are a model. Sound moves through the air in all directions, and the speed of sound is set by the air. The same crowding idea fits both. Ask what else the child would test, such as a different depth or a faster tap.",
+     "check": {
+      "t": "mcq",
+      "q": "The finger taps at the same rate, but moves toward the rings it made. What happens to the rings in front?",
+      "options": [
+       "They crowd closer together.",
+       "They spread farther apart.",
+       "They stay the same."
+      ],
+      "a": 0,
+      "why": "Each new ring starts nearer to the last one, so the rings in front crowd. If you chose farther apart, check the rings behind the finger instead."
+     }
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "How does the finger's speed change the crowding?",
+   "mins": 30,
+   "days": 1,
+   "question": "A finger taps water at a steady rate and slides across the tray at three different speeds. How does the crowding of rings in front change as the finger goes faster?",
+   "predict": "Guess how tight the rings in front will be at a slow speed, a medium speed and a fast speed. Say why you think so.",
+   "fair_test": "The tray, the water, the torch and the three taps each second stay the same. Only the speed of the finger changes. Time each speed three times and use the middle time, because a stopwatch finger is never exactly on time.",
+   "results_table": [
+    "Time to cross the tray (seconds, middle of 3 tries)",
+    "Speed of the finger (centimetres per second)",
+    "Crowding of rings in front (1 = loose, 5 = tight)",
+    "V shape? (yes or no)"
+   ],
+   "materials": [
+    {
+     "item": "the same tray, water, torch and towel as in the first experiment",
+     "qty": 1
+    },
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1
+    },
+    {
+     "item": "two strips of paper tape or two pencils to mark the start and finish lines on the tray's rim",
+     "qty": 2
+    },
+    {
+     "item": "a phone stopwatch, and a helper to time the crossing",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Stand the tray on a towel and wipe up any spilt water so that nobody slips.",
+   "record": "Fill in the table. Work out each speed as the width divided by the time. Then write three sentences: what I think, what I saw and why.",
+   "context": "In this experiment you slide a tapping finger across the tray at three speeds and rate the crowding in front of it. You find out how the crowding grows with speed, and where the rings no longer get ahead of the finger.",
+   "setup": [
+    {
+     "art": "A ruler laid across a tray with two tape marks on the rim.",
+     "caption": "1. Measure the width of the tray from rim to rim, and mark a start line and a finish line."
+    },
+    {
+     "art": "A helper with a phone stopwatch watching a finger cross a tray.",
+     "caption": "2. A helper holds a phone stopwatch to time each crossing."
+    },
+    {
+     "art": "A finger crossing a tray with arrows labelled slow, medium and fast.",
+     "caption": "3. Slide the tapping finger across slowly, at a medium speed and fast, three times each."
+    },
+    {
+     "art": "A table of ratings next to a drawing of a V-shaped wake.",
+     "caption": "4. Rate the crowding in front of the finger for each speed and look for a V."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Measure the width of the tray from one rim to the other in centimetres and write it down. Mark a start line and a finish line on the rim with paper tape. Pour water about one centimetre deep. Wait until it is still.",
+     "say": "How far will the finger go from start to finish? How will we find its speed?",
+     "kid": "Measure the width of the tray. Mark the start and finish. Pour in the water.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How can we work out the speed of the finger?",
+       "good": [
+        "Divide the width by the time taken to cross.",
+        "Speed is distance divided by time."
+       ]
+      }
+     ],
+     "parent": "A tray of 30 centimetres is enough. Write the width in centimetres. The speed will be in centimetres per second."
+    },
+    {
+     "id": "e2s2",
+     "mins": 7,
+     "do": "Practise each speed without tapping. A slow crossing takes about 6 seconds, a medium one about 3 seconds and a fast one about 1 second. Let your helper time each practice and say 'too fast' or 'too slow'.",
+     "say": "Can you keep the same speed all the way across? How do you know?",
+     "kid": "Practise crossing the tray slowly, at a medium speed and fast. Your helper times you.",
+     "adult": false,
+     "parent": "The speeds do not need to be exact. They only need to be clearly different. A steady crossing is better than a perfect time."
+    },
+    {
+     "id": "e2s3",
+     "mins": 10,
+     "do": "Tap about three times a second and slide the finger across at the slow speed. The helper times the crossing. Look at the rings in front of the finger. Rate them from 1, which is loose, to 5, which is tight. Write the time and the rating. Do it three times. Repeat for the medium speed and for the fast speed. At the fast speed, look for a V.",
+     "say": "How tight are the rings in front at each speed? When do they stop getting ahead of the finger?",
+     "kid": "Cross the tray at each speed, three times. Give the crowding a score from 1 to 5.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How does the crowding in front change as the finger goes faster?",
+       "good": [
+        "It gets tighter as the finger goes faster.",
+        "At a great enough speed the rings form a V behind the finger."
+       ]
+      }
+     ],
+     "parent": "Rating by eye is rough, but a pattern should show. If the ratings are all the same, tap faster, about five taps a second. If the fast speed shows no V, use a pencil tip dragged steadily or a larger tray."
+    },
+    {
+     "id": "e2s4",
+     "mins": 6,
+     "do": "For each speed, put the three times in order and circle the middle one. Divide the width by the middle time to get the speed in centimetres per second. Write it in the table. Look for a pattern between speed, crowding and the V.",
+     "say": "As the speed goes up, what happens to the crowding? What is the speed of the V, compared with the speed of the ripples?",
+     "kid": "Work out each speed. Look for a pattern.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What pattern do you see between speed and crowding?",
+       "good": [
+        "The faster the finger, the tighter the rings in front.",
+        "At the highest speed the finger outruns the rings and a V forms."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "A finger crosses a 30 centimetre tray in 2 seconds. What is its speed?",
+      "options": [
+       "15 centimetres per second",
+       "60 centimetres per second",
+       "32 centimetres per second"
+      ],
+      "a": 0,
+      "why": "Speed is distance divided by time, and 30 ÷ 2 = 15 centimetres in each second. If you chose 60, you multiplied instead of dividing."
+     }
+    },
+    {
+     "id": "e2s5",
+     "mins": 2,
+     "do": "Write what I think, what I saw and why. Say one thing the test cannot tell us.",
+     "say": "What does the speed of the finger have to be for the rings to stop getting ahead?",
+     "kid": "Write what I think, what I saw and why.",
+     "adult": false,
+     "parent": "The test cannot tell the exact speed of the ripples, since ratings are rough. In the challenge you will measure the ripple speed itself.",
+     "think": "At what speed do you think the rings in front would pile up exactly on the finger, with no gap at all?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Draw the crowding: rings from a moving source, slow and supersonic",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you draw the rings that a moving source leaves behind, first for a source slower than its waves and then for one faster. You see the rings crowd in front and spread behind, and then you see the cone.",
+   "materials": [
+    {
+     "item": "two sheets of plain paper in landscape position",
+     "qty": 2
+    },
+    {
+     "item": "a school compass, or a pencil tied to a thread, for drawing circles",
+     "qty": 1
+    },
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1
+    },
+    {
+     "item": "a protractor",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "The point of a compass is sharp. Hold it by the top and close it after use.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Draw five rings for a slow source, then five rings for a fast source, and measure the cone."
+    }
+   ],
+   "record": "Two drawings, one for each speed, with the gaps in front and behind written in centimetres, and the angle of the cone.",
+   "setup": [
+    {
+     "art": "A paper sheet with a line and five dots labelled A to E one centimetre apart.",
+     "caption": "1. On the first sheet, draw a straight line and mark five points A to E, 1 centimetre apart. The source moves from A to E."
+    },
+    {
+     "art": "Concentric-looking circles of different sizes shifted to the left of the line.",
+     "caption": "2. Draw five circles, one around each point. The radii are 8, 6, 4, 2 and 0 centimetres, from A to E."
+    },
+    {
+     "art": "Five circles in a row with two straight lines touching them in a V.",
+     "caption": "3. On the second sheet, mark five points 2 centimetres apart with radii 4, 3, 2, 1 and 0, and draw two straight lines from the last point."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "On the first sheet, draw a straight line across the middle. Mark point A about 9 centimetres from the left edge. Mark B, C, D and E each 1 centimetre farther along. The source sends out a wave at each point. Each wave grows by 2 centimetres each step, while the source moves 1 centimetre each step. Draw circles of radius 8 centimetres at A, 6 at B, 4 at C and 2 at D. Put a dot at E.",
+     "say": "The source moves half as fast as its waves. Where do you think the circles will be crowded?",
+     "kid": "Mark five points 1 centimetre apart. Draw a circle at each, with radii 8, 6, 4 and 2 centimetres.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where are the circles closer together, in front of the source or behind it?",
+       "good": [
+        "In front, on the right, where the source is heading.",
+        "The circles bunch up in front and spread out behind."
+       ]
+      }
+     ],
+     "parent": "The drawing is a snapshot at the moment the source is at E. Each circle is the wave sent from one point. Use a compass or a pencil tied to a thread and held at the centre by a finger."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Measure the gap between neighbouring circles on the right side, along the line, and on the left side. In front the gaps should be about 1 centimetre and behind about 3 centimetres. A still source would give 2 centimetres on both sides. Now take the second sheet. Mark five points 2 centimetres apart. The waves grow 1 centimetre each step, and the source moves 2 centimetres. Draw circles of radius 4, 3, 2 and 1 centimetre at the first four points, and a dot at the last point. Draw two straight lines from the last point so that each just touches the outer edges of the circles. Measure the angle between one line and the path with a protractor.",
+     "say": "The source is now faster than its waves. Can the waves get in front of it? What shape do the lines make?",
+     "kid": "Measure the gaps in the first drawing. Draw the fast source on the second sheet. Draw two lines touching the circles.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What shape do the circles make when the source moves faster than its waves?",
+       "good": [
+        "A cone, drawn here as a V, with the source at the tip.",
+        "The circles overlap along two straight lines."
+       ]
+      }
+     ],
+     "parent": "The half-angle of the V should be about 30 degrees, since the source moves twice as fast as its waves. A small error is normal. If the lines do not touch every circle, redraw a circle or move the line."
+    },
+    {
+     "id": "a1s3",
+     "mins": 7,
+     "do": "Write one sentence about each drawing. Say where the waves arrive more often. Say why a listener inside the V would hear nothing until the V reached them. Compare the 30-degree angle with the shape of a boat's wake.",
+     "say": "Which listener hears the note go up, and which hears it go down? Which listener hears a boom?",
+     "kid": "Write one sentence about each drawing. Say where the waves arrive more often.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why would a listener not hear a fast source coming?",
+       "good": [
+        "The source arrives before its own waves, which are stuck behind the V.",
+        "The waves cannot get ahead of the source."
+       ]
+      }
+     ],
+     "think": "If the source moved faster still, would the V be wider or narrower? Try drawing it."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A galaxy's barcode: measure a redshift on paper",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you draw the dark lines of a spectrum for a still galaxy and for a galaxy moving away. You measure how far the lines shift and use the shift to find a speed.",
+   "materials": [
+    {
+     "item": "a sheet of plain paper",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils in blue, green and red",
+     "qty": 1
+    },
+    {
+     "item": "a 30 centimetre ruler with millimetres",
+     "qty": 1
+    },
+    {
+     "item": "a sharp pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw two spectrum strips, shift the lines by a fraction, measure the shift and find the speed."
+    }
+   ],
+   "record": "Two strips, a table of the lines' positions and shifts, and the speed that you found.",
+   "setup": [
+    {
+     "art": "A long strip shaded from blue on the left to red on the right.",
+     "caption": "1. Draw a strip 20 centimetres long and 2 centimetres tall, and shade it from blue on the left to red on the right."
+    },
+    {
+     "art": "The same strip with three thin dark lines.",
+     "caption": "2. Draw three thin dark lines at 5, 10 and 15 centimetres from the left end. This is a still galaxy."
+    },
+    {
+     "art": "A second strip with its lines slightly nearer the red end.",
+     "caption": "3. Draw a second strip with the lines moved to 5.25, 10.5 and 15.75 centimetres. Measure how far each line moved."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Draw a strip 20 centimetres long and 2 centimetres tall. Shade it from blue at the left end, through green, to red at the right end. Draw three thin dark lines across it at 5, 10 and 15 centimetres from the left end. Write 'lines of a galaxy that is not moving' beside it.",
+     "say": "Each kind of atom makes its lines in the same places, in a laboratory and in a star. What will happen to the lines if a galaxy moves away from us?",
+     "kid": "Draw a strip from blue to red. Draw three dark lines at 5, 10 and 15 centimetres.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which way will the lines move if the galaxy moves away from us?",
+       "good": [
+        "Toward the red end, to the right.",
+        "The light is stretched, so the lines move to longer waves."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Draw a second strip below the first. Draw its three lines at 5.25, 10.5 and 15.75 centimetres from the left end. Measure how far each line moved from its place on the first strip. Write the three shifts in a table. Divide each shift by the line's first place, for example 0.25 ÷ 5.",
+     "say": "How far did the lines move? Did the line farther along move more? Is the shift the same fraction each time?",
+     "kid": "Draw the second strip. Measure how far each line moved. Divide each shift by its first place.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you notice about the three divisions?",
+       "good": [
+        "They all give 0.05, so each line moved by the same small fraction, 5 per cent.",
+        "A fraction is the same, while the shifts in centimetres are different."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "A line at 10 centimetres moves to 10.5 centimetres. What fraction of its place did it move?",
+      "options": [
+       "0.5 of its place",
+       "0.05 of its place",
+       "5 of its place"
+      ],
+      "a": 1,
+      "why": "The shift is 0.5 and the place is 10. Dividing 0.5 ÷ 10 gives 0.05. If you chose 0.5, you forgot to divide by the place."
+     }
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "A shift of a fraction of 0.05 means the galaxy moves away at about 0.05 of the speed of light. Light travels about 300,000 kilometres each second. Work out the speed. Then draw a third strip for a galaxy moving toward us. Put its lines at 4.75, 9.5 and 14.25 centimetres.",
+     "say": "What speed did you find? Which way did the lines of the third strip move? What is that called?",
+     "kid": "Work out the speed. Draw a third strip for a galaxy moving toward us.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the speed, and what is the third strip called?",
+       "good": [
+        "About 15,000 kilometres each second, found from 0.05 × 300,000.",
+        "A blueshift, because the lines moved toward blue."
+       ]
+      }
+     ],
+     "parent": "The rule 'speed is the fraction times the speed of light' is only good for small shifts. For big shifts astronomers use a more careful sum. Real shifts are much smaller than the 5 per cent drawn here, and real lines are many, not three.",
+     "think": "Why would a very small shift need a very careful measurement of the lines?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The balloon universe: dots that drift apart",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you mark dots on a balloon and blow it up. You see how the stretching of the balloon carries the dots away from each other, as the stretching of space carries galaxies apart.",
+   "materials": [
+    {
+     "item": "a balloon",
+     "qty": 1
+    },
+    {
+     "item": "a marker pen",
+     "qty": 1
+    },
+    {
+     "item": "a piece of string 40 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "A balloon that pops gives a loud bang that can hurt ears. Blow up the balloon only until it is about as big as a grapefruit, and never hold it near your face. Pieces of a broken balloon can choke small children, so keep them away from children under 8. Skip this activity if anyone is allergic to latex.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Mark five dots on a balloon, measure distances, blow the balloon up and measure again."
+    }
+   ],
+   "record": "A table of distances from dot A to each other dot, before and after, and the number of times each grew.",
+   "setup": [
+    {
+     "art": "A flat balloon with five marker dots in a line.",
+     "caption": "1. Blow the balloon up a little, let the air out, and mark five dots A to E in a row about 2 centimetres apart."
+    },
+    {
+     "art": "A string laid along a balloon between two dots, then against a ruler.",
+     "caption": "2. Lay the string along the balloon from A to each dot, then lay the string against a ruler to measure."
+    },
+    {
+     "art": "A grown-up holding a part-inflated balloon with the dots farther apart.",
+     "caption": "3. A grown-up blows up the balloon to the size of a grapefruit and ties the neck. Measure again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 7,
+     "do": "Blow the balloon up a little, let the air out, and lay it flat. With the marker, draw five dots in a row, labelled A to E, about 2 centimetres apart. Lay the string along the balloon from A to B and mark the length against a ruler. Do the same for A to C, A to D and A to E. Write the four distances in a table.",
+     "say": "These dots are like galaxies. When the balloon grows, which dot do you think will move farthest from A?",
+     "kid": "Draw five dots on a balloon. Measure the distance from A to each other dot.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which dot do you think will move farthest from A, and why do you think so?",
+       "good": [
+        "The dot that is already farthest from A, because there is more balloon between them to stretch.",
+        "Any guess with a reason."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "A grown-up blows up the balloon until it is about as big as a grapefruit and ties the neck. Do not blow it up tight. Measure the distance from A to B, C, D and E again with the string. Write the new distances in the table. Divide each new distance by the old one.",
+     "say": "Which dot moved farthest from A? Did every distance grow by about the same number of times?",
+     "kid": "Measure from A to each dot again. Divide each new distance by the old one.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Did every distance grow by about the same number of times?",
+       "good": [
+        "Yes, by about the same, and the farthest dot moved the most in centimetres.",
+        "The balloon stretches evenly, so every gap grows by the same fraction."
+       ]
+      }
+     ],
+     "parent": "The numbers will be rough, because rubber stretches a little unevenly and the string is hard to lay along the curve. Roughly the same growth for every gap is enough."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Look at your table. Find the dot that is the centre of the stretching. Is there one?",
+     "say": "Is dot A the centre? Would you see the same thing from dot C? What does this tell you about galaxies and the centre of the universe?",
+     "kid": "Look at the table. Is there a centre of the stretching?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is there a centre, and what would you see from dot C?",
+       "good": [
+        "No dot is the centre. From any dot, the others move away, and the farther ones move faster.",
+        "The same pattern appears from every dot."
+       ]
+      }
+     ],
+     "parent": "A balloon is a model, and a flat surface that stretches. Space has three dimensions, so the model has limits. It shows that when everything stretches, every galaxy sees the others move away, and the farther ones move faster.",
+     "think": "If you could stand on one of the dots, how would you know whether the balloon was growing?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Listen for the drop: a pavement watch, if a road is near",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you listen to vehicles passing a safe spot and notice if the note changes as they pass. You are listening to the Doppler effect in real life. Do it only if you have a safe spot near a road.",
+   "materials": [
+    {
+     "item": "a grown-up to come with you, and a safe place such as a balcony or a pavement behind a gate or railing",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil on a clipboard or book",
+     "qty": 1
+    }
+   ],
+   "safety": "In an emergency call 112. Stay with a grown-up, at least 3 metres back from the road edge, behind a gate or a railing. Never listen near railway tracks. Loud horns can hurt hearing, so cover your ears with your hands if a horn sounds close, and never go near a vehicle to hear it better.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Listen to five passing vehicles from a safe place and write what you hear."
+    }
+   ],
+   "record": "A table of five vehicles with the words clear drop, small drop or no change, and one sentence on why.",
+   "setup": [
+    {
+     "art": "A child and a grown-up standing behind a gate beside a quiet road.",
+     "caption": "1. Go to a safe spot with a grown-up, well back from the road, behind a gate or a railing."
+    },
+    {
+     "art": "A child listening with a hand cupped near an ear as a bus passes.",
+     "caption": "2. Listen to a passing vehicle. Notice the note as it comes and as it goes."
+    },
+    {
+     "art": "A clipboard with a table of five vehicles and short notes.",
+     "caption": "3. Write what you heard for each vehicle in a table."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 4,
+     "do": "Find a safe spot with a grown-up. Stand behind a gate or a railing, at least 3 metres from the road edge. Draw a table with five rows. Decide to listen to each vehicle's steady engine or horn, not to a sudden loud one.",
+     "say": "What do you think you will hear when a vehicle passes at a steady speed? Will the note change?",
+     "kid": "Go to a safe spot with a grown-up. Draw a table with five rows.",
+     "adult": true,
+     "parent": "This activity depends on traffic, so it does not always work. Quiet roads with steady vehicles, such as a bus or an autorickshaw, give the clearest change. A fast steady vehicle gives a bigger change than a slow one. If there is no safe spot, skip this activity."
+    },
+    {
+     "id": "a4s2",
+     "mins": 12,
+     "do": "Listen to five passing vehicles, one at a time. For each, listen to the note as it comes toward you, as it passes and as it goes away. Write 'clear drop', 'small drop' or 'no change' in your table. Say what kind of vehicle it was.",
+     "say": "Does the note stay the same, or change as it passes? When does the change happen?",
+     "kid": "Listen to five vehicles passing. Write what you hear.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "When does the note change, as the vehicle comes or as it passes?",
+       "good": [
+        "Mostly at the moment it passes. It is steady and higher while it comes, and steady and lower while it goes.",
+        "Any honest answer from what you heard."
+       ]
+      }
+     ],
+     "parent": "Some vehicles will give no clear change, and that is a real result. The shift for a vehicle at city speed is small, about a semitone or less for a bus. The change is heard best when the vehicle passes close and steadily. Do not tell the child what to hear."
+    },
+    {
+     "id": "a4s3",
+     "mins": 4,
+     "do": "Look at your table. Say what the driver of each vehicle heard. Say which vehicles gave the clearest change and why.",
+     "say": "What did the driver hear? Why is it different from what you heard?",
+     "kid": "Look at your table. Which vehicle gave the clearest change?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the driver hear no change?",
+       "good": [
+        "The driver moves with the vehicle, so the waves reach the driver at a steady rate.",
+        "The driver and the vehicle do not move compared with each other."
+       ]
+      }
+     ],
+     "think": "If you were riding on one of the vehicles, what would you hear when another vehicle passed you?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A Mach chart: how fast are things compared with sound?",
+   "days": 4,
+   "mins": 70,
+   "context": "In this project you collect the speeds of six movers, change them to metres per second, work out each one's Mach number, and draw the cones of the ones that are faster than sound.",
+   "materials": [
+    {
+     "item": "a book or a grown-up's phone to look up speeds",
+     "qty": 1
+    },
+    {
+     "item": "a calculator or phone",
+     "qty": 1
+    },
+    {
+     "item": "plain paper, a ruler and a protractor",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose six movers and find a speed for each."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Change each speed to metres per second and work out its Mach number."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Draw the cone for each mover that is faster than sound."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Make a neat chart and write what you found."
+    }
+   ],
+   "record": "A table of six movers with their speeds, Mach numbers and cone angles, and a drawing of each cone.",
+   "setup": [
+    {
+     "art": "A list of six movers with blank spaces for speeds.",
+     "caption": "1. Choose six movers, such as a cyclist, a fast train, a passenger jet, a supersonic jet, a rocket and the speed of sound itself."
+    },
+    {
+     "art": "A calculator beside a table with columns for speed, metres per second and Mach number.",
+     "caption": "2. Find a speed for each mover, change it to metres per second and divide by 343 to get the Mach number."
+    },
+    {
+     "art": "A drawing of a plane at the tip of a cone with a protractor beside it.",
+     "caption": "3. Draw the cone for each mover with a Mach number over 1, using the table of angles."
+    },
+    {
+     "art": "A finished chart with six movers and their cones.",
+     "caption": "4. Fill in the chart and write what you found."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose six movers. Find a speed for each from a book, from a grown-up's search, or from the list in the parent note. Write each speed with its unit. Write the speed of sound in air as 343 metres per second.",
+     "say": "Which of your movers do you think are faster than sound? Why do you think so?",
+     "kid": "Choose six movers. Find a speed for each. Write the speed with its unit.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which movers do you think are faster than sound?",
+       "good": [
+        "The jets and the rocket, probably, and not a cyclist or a train.",
+        "Any guess with a reason."
+       ]
+      }
+     ],
+     "parent": "If you cannot find speeds, use these rough ones. A cyclist goes about 5 metres per second. A fast train goes about 40. A passenger jet cruises at about 250. A supersonic jet may reach about 700. A rocket passes the speed of sound a minute or so after lift-off. The speed of sound is about 343 metres per second in air at 20 degrees Celsius, and a little less in colder air."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Change each speed to metres per second. To change kilometres per hour to metres per second, divide by 3.6. Divide each speed in metres per second by 343 to get the Mach number. Write it in your table. Mark each mover as subsonic if its Mach number is under 1, and supersonic if it is over 1.",
+     "say": "What is the Mach number of your fastest mover? How many of your movers are supersonic?",
+     "kid": "Change each speed to metres per second. Divide by 343 to get the Mach number.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A jet flies at 686 metres per second. What is its Mach number?",
+       "good": [
+        "2, because 686 ÷ 343 = 2.",
+        "It is twice the speed of sound."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "A train goes at 36 kilometres per hour. What is that in metres per second?",
+      "options": [
+       "10 metres per second",
+       "130 metres per second",
+       "3.6 metres per second"
+      ],
+      "a": 0,
+      "why": "To change kilometres per hour to metres per second, divide by 3.6. 36 ÷ 3.6 = 10. If you chose 130, you multiplied by 3.6 instead of dividing."
+     }
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "For each mover with a Mach number over 1, draw a path line on paper and put the mover at the end. Use the table to find the half-angle of its cone. Mach 1.2 gives about 56 degrees, Mach 1.5 about 42 and Mach 2 about 30. Mach 3 gives about 20 and Mach 5 about 12. Use a protractor to draw the two edges of the cone back from the mover at that angle. Write the Mach number and the angle beside each cone.",
+     "say": "Which cone is the widest and which is the narrowest? What happens to the angle as the Mach number goes up?",
+     "kid": "Draw a cone for each supersonic mover. Use the table to find the angle.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to the cone as a mover goes faster?",
+       "good": [
+        "The cone gets narrower.",
+        "The faster the mover, the smaller the angle."
+       ]
+      }
+     ],
+     "parent": "The table is rough. The angle comes from sin of the half-angle being 1 divided by the Mach number, and a table is easier than a calculator for this age. If you want to check, draw a right-angled triangle with a long side of 10 centimetres and a short side of 10 divided by the Mach number, and measure the angle."
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Make a neat chart with the six movers in order from slowest to fastest, with their speed, Mach number and cone angle. Write three sentences about what you found. Say which cone gives the widest boom carpet on the ground, if the movers all flew at the same height.",
+     "say": "What did you find about the speeds? What does the Mach number tell you that a speed in kilometres per hour does not?",
+     "kid": "Make a chart of the six movers in order. Write three sentences.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does a Mach number tell you that kilometres per hour does not?",
+       "good": [
+        "How fast something is compared with sound, which decides if it makes a cone.",
+        "A speed in kilometres per hour does not say whether the air can get out of the way."
+       ]
+      }
+     ],
+     "think": "If a jet slows down from Mach 2 to Mach 1.2, what happens to its cone and the boom carpet? Draw it."
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "How fast do ripples travel? Find the speed with no special tools",
+   "mins": 30,
+   "context": "This is a design problem. You find the speed at which ripples travel across a tray, using only a ruler, a phone or a clock and your own ideas, and you then work out your finger's Mach number.",
+   "problem": "Find the speed of ripples on a tray of shallow water, in centimetres per second, using two different methods. Compare the answers. There is more than one good method.",
+   "constraints": [
+    "Use only things from home, such as a phone, a ruler, a bottle and a spoon.",
+    "Make no loud sound at all.",
+    "Use the same tray and the same depth of water for both methods.",
+    "Repeat each measurement at least three times and use the middle value.",
+    "Write down the speed from each method and say how close the two are."
+   ],
+   "materials": [
+    "the tray, water, torch and ruler from the first experiment",
+    "a phone with a stopwatch and a video camera",
+    "a small plastic bottle with a tiny hole in the cap, made by a grown-up, or a dropper (optional)",
+    "paper tape for marks",
+    "paper and a pencil",
+    "a calculator"
+   ],
+   "setup": [
+    {
+     "art": "A tray of still water with two tape marks 15 centimetres apart on the rim.",
+     "caption": "1. Set up the tray with water about one centimetre deep and mark a distance of 15 centimetres across it with two paper tape marks."
+    },
+    {
+     "art": "A phone on a stand above a tray, with a tap point and a tape mark.",
+     "caption": "2. Try the usual method: film one tap from above and count the frames until its ring crosses the 15 centimetres."
+    },
+    {
+     "art": "A tray with a ruler laid beside the rings and a hand tapping.",
+     "caption": "3. Try a creative method: tap at a steady rate, measure the gap between rings, and multiply by the taps each second."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 5,
+     "do": "Set up the tray with water about one centimetre deep. Put a paper tape mark on each side of the tray, 15 centimetres apart. Wait until the water is still. Choose a tap place beside one mark.",
+     "say": "A speed is a distance divided by a time. What distance will you use, and how will you find the time?",
+     "kid": "Set up the tray. Mark 15 centimetres across it. Pick a place to tap.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How can we find a speed?",
+       "good": [
+        "Divide a distance by the time it takes.",
+        "Measure how far a ring goes and how long it takes."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Method 1. Stand the phone on a stack of books so that it films the tray from above. Start filming. Tap once beside the first mark. Stop filming. Play the video one frame at a time. Count the frames from the tap until the first ring reaches the second mark. Most phones film 30 frames each second, so divide the frames by 30 to get the seconds. Do this three times. Then divide 15 by the middle time.",
+     "say": "How many frames did it take? What is the speed of the ripple?",
+     "kid": "Film one tap from above. Count the frames until the ring crosses 15 centimetres. Work out the speed.",
+     "adult": false,
+     "parent": "Check your phone's frame rate in its camera settings. If it is 60 frames each second, divide by 60. The ripple may take about half a second to cross 15 centimetres, but this depends on the depth of the water and on the tray."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Method 2. Tap steadily, counting 20 taps while the phone stopwatch runs. Work out the taps each second. Lay the ruler beside the rings and read the gap between two neighbouring rings. Multiply the gap by the taps each second to get the speed. Do this three times and use the middle.",
+     "say": "Why does the gap between rings times the taps each second give the speed? Is this answer close to the first one?",
+     "kid": "Tap steadily for 20 taps. Time it. Measure the gap between rings. Multiply the gap by the taps each second.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the gap times the taps each second give the speed?",
+       "good": [
+        "Each tap sends out one ring. The gap is how far a wave goes between taps.",
+        "Distance for each tap times the taps in a second is the distance in a second."
+       ]
+      }
+     ],
+     "parent": "This works because a wave moves one gap in the time between taps. It is a good way to find a speed without a clock on the wave itself. The two methods will not match exactly, and the difference is itself a result."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Compare the two speeds. Then slide your finger across the tray in one second and find its speed from the width. Divide by the ripple speed to get its Mach number. Say which method you trust more and why.",
+     "say": "What is your finger's Mach number? Was the finger faster than the ripples? How did you know?",
+     "kid": "Compare your two speeds. Work out the Mach number of your finger.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which method do you trust more, and why?",
+       "good": [
+        "The one with less error from fingers and clocks, or the one that was closer on three tries.",
+        "Any answer with a reason."
+       ]
+      }
+     ],
+     "think": "How could you find the speed with the rings piling up exactly in front of the finger?"
+    }
+   ],
+   "general": [
+    "Film one ring crossing a measured distance and count the frames, then divide the distance by the time.",
+    "Tap at a steady rate, measure the gap between rings and multiply by the number of taps each second.",
+    "Have a helper call 'now' as the ring reaches a mark, time five tries with a stopwatch and use the middle time."
+   ],
+   "creative": [
+    "Slide the finger at different speeds and find the speed at which the rings in front pile up with no gap. That speed is the speed of the ripples.",
+    "Drip a steady drop from a bottle with a tiny hole and count the drops each second. The gap between rings times the drops each second gives the speed.",
+    "Make the water deeper and shallower in turn and see whether the ripple speed changes, then try to explain what you find."
+   ],
+   "your_turn": "Make your own way of finding the ripple speed. Compare it with another method. How close are the two answers, and why might they differ? Would the speed be the same in a bigger tray?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Waves, pitch and the moving siren (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say what a pitch is, say who hears a change from a moving source, and say what a cone of waves is.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these changes the pitch you hear from a moving siren?",
+     "opts": [
+      "How loud the siren is",
+      "How often the waves reach your ear",
+      "The colour of the ambulance"
+     ],
+     "a": 1,
+     "why": "Pitch is the number of waves that reach your ear each second. Loudness is a different thing, and the colour has nothing to do with sound.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A higher note means that more ____ reach your ear each second.",
+     "a": [
+      "waves"
+     ],
+     "why": "Pitch is set by how many waves reach your ear each second. A higher pitch means more of them.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "The driver of an ambulance hears the siren's note drop as the ambulance passes a house.",
+     "a": false,
+     "why": "False. The driver moves with the siren, so the waves reach the driver at the same rate. The note drops only for a person standing by the road.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A person on a bridge hears a train horn change from higher to lower. When does the change happen?",
+     "opts": [
+      "While the train slowly approaches",
+      "Only when the horn is switched off",
+      "As the train passes, with a steady note before and after"
+     ],
+     "a": 2,
+     "why": "A steady note is heard while the train comes and another steady note while it goes. The change happens in the moment of passing. A slide while it approaches is a common mistake.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each use of the Doppler effect by the kind of wave it uses.",
+     "cats": [
+      "Sound waves",
+      "Radio waves",
+      "Light"
+     ],
+     "items": [
+      [
+       "an ultrasound scan of a blood vessel",
+       "Sound waves"
+      ],
+      [
+       "a cricket speed gun",
+       "Radio waves"
+      ],
+      [
+       "astronomers reading a galaxy's speed",
+       "Light"
+      ],
+      [
+       "a bat finding a moth",
+       "Sound waves"
+      ],
+      [
+       "weather radar tracking rain",
+       "Radio waves"
+      ],
+      [
+       "tracking a spacecraft's signal",
+       "Radio waves"
+      ]
+     ],
+     "a": "as given",
+     "why": "The idea of crowded and stretched waves is the same for every kind of wave. Ultrasound and a bat's call are sound. A radar gun, weather radar and a spacecraft signal use radio waves. Astronomers read light.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A still source has waves 40 centimetres apart. It moves toward you. How far apart are the waves in front?",
+     "opts": [
+      "Less than 40 centimetres",
+      "More than 40 centimetres",
+      "Exactly 40 centimetres"
+     ],
+     "a": 0,
+     "why": "The source moves toward the waves it made, so each new wave starts closer to the last. The gap in front gets less than 40 centimetres.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each word to what it means.",
+     "pairs": [
+      [
+       "Redshift",
+       "light shifted toward the red end"
+      ],
+      [
+       "Blueshift",
+       "light shifted toward the blue end"
+      ],
+      [
+       "Spectral line",
+       "a fixed mark made by one kind of atom"
+      ],
+      [
+       "Galaxy",
+       "a huge family of stars"
+      ]
+     ],
+     "a": "as given",
+     "why": "These four words are the tools for reading a star's or a galaxy's light. The shift of a line from its place tells us the motion.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order to show how a moving source crowds its waves.",
+     "a": [
+      "The source sends a wave",
+      "The source moves forward",
+      "The source sends the next wave from a new place",
+      "The waves in front end up closer together than the waves behind"
+     ],
+     "why": "Each new wave starts a little farther along. The waves it sends ahead are closer to the last one, and the waves behind are farther away.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A galaxy whose lines are shifted toward red is probably moving toward us.",
+     "a": false,
+     "why": "False. A shift toward red means the light is stretched, as when a source moves away. A shift toward blue means moving toward us.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A source moves at exactly the speed of its own waves. What happens in front of it?",
+     "opts": [
+      "The waves spread out evenly",
+      "The waves pile up right at its nose",
+      "There are no waves at all"
+     ],
+     "a": 1,
+     "why": "The source keeps up with the waves it makes, so each new wave sits on the last one at the nose. Even spreading is what happens when the source is still.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Explain to a friend why the driver of an ambulance never hears the siren's note change. Use the word waves.",
+     "lines": 3,
+     "a": "The driver moves along with the siren, so the waves reach the driver at the same rate all the time. The change in note happens only for someone who is not moving with the siren, because the waves reach them more often or less often.",
+     "why": "A strong answer says that the driver and the siren move together, and uses the idea of waves arriving at the same rate.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw the rings from a source that moves slowly to the right. Show the rings crowded in front and stretched out behind.",
+     "a": "A row of rings that are not centred on one point. The right-hand edges are close together and the left-hand edges are farther apart. An arrow shows the source moving to the right.",
+     "why": "A moving source starts each wave from a new place, so the waves in front are closer and the waves behind are farther apart.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A supersonic plane makes one loud boom as it passes the speed of sound, and then flies on quietly.",
+     "a": false,
+     "why": "False. The cone follows the plane for the whole supersonic flight, and each place on the ground hears a boom as the cone passes.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Should passenger planes be allowed to fly faster than sound over land?",
+     "views": [
+      {
+       "who": "A traveller who values time (an imagined view)",
+       "says": "Flying faster saves hours, so supersonic flights should be allowed."
+      },
+      {
+       "who": "A person who lives under the route (an imagined view)",
+       "says": "The boom carpet shakes windows and wakes people, and the people below gain nothing, so it should not be allowed."
+      },
+      {
+       "who": "An engineer (an imagined view)",
+       "says": "Allow it only when a quieter aircraft shape makes the boom much gentler."
+      }
+     ],
+     "ask": "Which view would you choose, and what would change your mind?",
+     "a": "Answers vary. A strong answer picks a view, gives a reason, and says what would change it, such as measuring a much quieter boom. No view is right for everyone.",
+     "why": "A fair rule has to weigh the time gained by a few against the noise suffered by many. Engineers work on shapes that make the boom softer.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A horn makes 400 waves a second. You hear 440 a second as it comes toward you. How many more is that?",
+     "a": "40",
+     "why": "440 - 400 = 40. The waves reach you more often, which you hear as a higher note.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Shifts, speeds and cones (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet checks that you can work out how much waves crowd, read a galaxy's speed from its lines, and draw and explain the cone of a fast source.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A still source has waves 40 centimetres apart. Moving, it makes the gap in front 36. What fraction of 40 is the gap shortened by?",
+     "a": "0.1",
+     "why": "The gap is shortened by 40 - 36 = 4 centimetres. 4 ÷ 40 = 0.1, which is one tenth.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A source moves at half its waves' speed. In front, the waves are ____ as far apart as when it was still.",
+     "a": [
+      "half"
+     ],
+     "why": "In the drawing of the slow source, the gap in front was 1 centimetre against 2 centimetres when still. That is half.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A doctor's Doppler scan listens to blood in a vessel. What is being measured?",
+     "opts": [
+      "The temperature of the blood",
+      "The colour of the blood",
+      "How fast the blood moves"
+     ],
+     "a": 2,
+     "why": "Echoes from moving blood cells are shifted, and the size of the shift shows how fast they move. Temperature and colour do not change the shift.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "True or false: some bats lower their call when they fly faster, so the echo stays at their best pitch.",
+     "a": true,
+     "why": "True. A fast flying bat is a moving source and a moving listener at once, so the echo would be shifted up. Lowering the call keeps the echo at the best pitch.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order to find how fast a galaxy moves away.",
+     "a": [
+      "Spread the galaxy's light into a spectrum",
+      "Find the dark lines in it",
+      "Measure how far the lines have moved from their laboratory places",
+      "Work out the speed from the size of the shift"
+     ],
+     "why": "The marks of each atom are fixed, so any shift from those places can be measured, and the size of the shift gives the speed.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each use of the Doppler effect to what it measures.",
+     "pairs": [
+      [
+       "A police speed gun",
+       "the speed of a car"
+      ],
+      [
+       "Weather radar",
+       "the movement of rain"
+      ],
+      [
+       "An ultrasound scan",
+       "the flow of blood"
+      ],
+      [
+       "Spacecraft tracking",
+       "the speed of a spacecraft"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each use sends waves at something or listens to waves from something, and the size of the shift gives a speed.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Most distant galaxies are redshifted, and the farther ones more. What is the usual explanation?",
+     "opts": [
+      "The space between galaxies is stretching and carrying them apart",
+      "Distant galaxies are hotter",
+      "Our galaxy is the centre and pushes the others away"
+     ],
+     "a": 0,
+     "why": "Slipher, Lemaître and Hubble showed that the farther a galaxy is, the greater its redshift, which fits a stretching space. If you chose the third, remember that on a balloon there is no centre dot.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A jet flies faster than sound and passes overhead in silence. Why does the sound come later?",
+     "lines": 3,
+     "a": "The jet is ahead of the sound it made on the way to the person. The sound is behind the jet, inside the cone. Only after the jet has passed does the edge of the cone reach the person, so the boom comes after the jet has gone by.",
+     "why": "A strong answer says that the jet outruns its own waves, and that the cone's edge reaches the person later.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw the cone for a source at twice its waves' speed. Mark the source, three circles and the two edges.",
+     "a": "A dot for the source at the tip. Three circles centred along the path behind it, with the biggest one farthest back. Two straight lines from the dot that touch each circle and make a V of about 30 degrees on each side of the path.",
+     "why": "The circles are the waves sent at earlier moments. Their edges line up along two straight lines, which make a cone.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "People along a long route under a supersonic plane each hear a boom, but at different times.",
+     "a": true,
+     "why": "True. The cone sweeps along the route with the plane, and each place hears the boom as the cone passes.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why is the strip of ground that hears a plane's boom called a carpet?",
+     "opts": [
+      "The boom is soft like a carpet",
+      "The cone sweeps a wide strip of ground along the route",
+      "Planes fly low like a carpet"
+     ],
+     "a": 1,
+     "why": "A carpet is a long wide strip, and the cone drags a strip across the ground as the plane flies. It can be tens of kilometres wide under a high plane.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Two careful measurements of how fast the universe expands give different answers. What could this mean?",
+     "views": [
+      {
+       "who": "A scientist who suspects a hidden error (an imagined view)",
+       "says": "One of the two methods has a mistake or a bias that nobody has found yet, and finding it will make the two agree."
+      },
+      {
+       "who": "A scientist who suspects new physics (an imagined view)",
+       "says": "The standard theory may be missing something, so the two methods are both right and the theory needs to change."
+      }
+     ],
+     "ask": "Which would you look into first, and what would you test?",
+     "a": "Answers vary. A strong answer picks a side and names a test, such as checking a method against a different kind of star. Scientists still argue about this, and no view is marked right.",
+     "why": "The disagreement has lasted through many checks. Either idea could be right, or both.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Explain why astronomers use the dark lines in starlight and not the colour of a star to find its speed.",
+     "lines": 3,
+     "a": "A star's colour depends on how hot it is and on many other things, and the shift from motion is tiny. The dark lines are fixed marks made by each kind of atom, so a small shift from their known places can be measured even when the colour change is too small to see.",
+     "why": "A strong answer says that the lines are fixed marks that make a small shift measurable, and that the colour has other causes. This is where Doppler went wrong.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each thing by whether it moves slower or faster than the waves it makes.",
+     "cats": [
+      "Slower than its waves",
+      "Faster than its waves"
+     ],
+     "items": [
+      [
+       "a bus on a road, and its sound",
+       "Slower than its waves"
+      ],
+      [
+       "a jet at Mach 2",
+       "Faster than its waves"
+      ],
+      [
+       "a cyclist, and the sound of a bell",
+       "Slower than its waves"
+      ],
+      [
+       "a boat whose V-shaped wake is visible",
+       "Faster than its waves"
+      ],
+      [
+       "a passenger jet cruising at Mach 0.8",
+       "Slower than its waves"
+      ],
+      [
+       "a fast particle making Cherenkov light in water",
+       "Faster than its waves"
+      ]
+     ],
+     "a": "as given",
+     "why": "A cone appears only when something moves faster than the waves it makes. A boat's V, a jet's boom and the blue light in water all have the same cause.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A jet at Mach 2 and its sound start together. After 3 seconds the sound has gone 1,029 metres. How far has the jet gone?",
+     "a": "2058",
+     "why": "Mach 2 means twice as fast as sound, so the jet has gone 2 × 1,029 = 2,058 metres.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "The air, the evidence and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet checks that you can reason about why sound and light differ, weigh what a shift in light can and cannot tell us, and think about open questions.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "You drive toward a still siren at a steady speed. How does the note compare with a siren moving toward you at that speed?",
+     "opts": [
+      "Exactly the same",
+      "Slightly different, because for sound the air matters",
+      "Much higher"
+     ],
+     "a": 1,
+     "why": "For sound the air is a third player, so a moving listener and a moving source give slightly different answers. For light there is no air, and only the motion between the two counts.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A 1,000 hertz source is heard at 1,062 hertz coming and 945 going. By how many hertz do the two notes differ?",
+     "a": "117",
+     "why": "1,062 - 945 = 117 hertz. The gap is about two keys of a harmonium.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Christian Doppler said that the colours of stars are caused by their motion, and he was right about that.",
+     "a": false,
+     "why": "False. Doppler was right that motion shifts light, but the shift is tiny unless the speed is enormous, and star colours come mostly from temperature.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why did astronomers need a distance ruler as well as redshift to show that farther galaxies move faster?",
+     "lines": 3,
+     "a": "The redshift gives the speed but says nothing about how far away the galaxy is. A distance ruler, such as stars whose pulsing shows their true brightness, was needed to put the galaxies in order of distance. Only then could they compare speed with distance.",
+     "why": "A strong answer says that speed and distance are two separate measurements, and that comparing them needed both.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A boat's V-shaped wake is very narrow. What does this suggest about the boat?",
+     "opts": [
+      "It is much faster than its ripples",
+      "It is slower than its ripples",
+      "The water is very deep"
+     ],
+     "a": 0,
+     "why": "The faster a source is compared with its waves, the narrower the cone. A slow source makes no V at all.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A boat's wake, a Mach cone, Cherenkov light, or a siren's drop in note?",
+     "a": "A siren's drop in note. The other three are cones made by something faster than its waves, and the drop in note happens at any speed.",
+     "why": "A cone needs a source faster than its waves. The Doppler change in pitch happens for any moving source, fast or slow.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each idea to how scientists treat it.",
+     "pairs": [
+      [
+       "The ether",
+       "guessed, tested and dropped"
+      ],
+      [
+       "Redshift from stretching space",
+       "accepted, and checked many ways"
+      ],
+      [
+       "Differing measures of the expansion",
+       "an open puzzle"
+      ],
+      [
+       "A Mach cone",
+       "well understood and photographed"
+      ]
+     ],
+     "a": "as given",
+     "why": "Science holds ideas at different levels of trust. Some are tested and dropped, some are accepted after many checks, and some are open puzzles.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Doppler was wrong about star colours but right about the effect. Was his idea a failure?",
+     "views": [
+      {
+       "who": "A historian of science (an imagined view)",
+       "says": "No. The effect is real and now used in radar, medicine and astronomy, and wrong guesses are part of how science grows."
+      },
+      {
+       "who": "A strict scientist (an imagined view)",
+       "says": "His claim about star colours was wrong, and credit should go to those who tested it, such as Buys Ballot and the later astronomers."
+      }
+     ],
+     "ask": "Which would you choose, and what does a wrong idea add to science?",
+     "a": "Answers vary. A strong answer says that both are partly right. The effect is real, the claim about stars was wrong, and tests are what separated the two.",
+     "why": "Both views are held. The history shows that an idea can be half right, and that testing sorts the right half from the wrong.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A jet at Mach 2 makes a cone with a half-angle of about ____ degrees.",
+     "a": [
+      "30"
+     ],
+     "why": "At Mach 2 the sine of the half-angle is one half, which is an angle of 30 degrees. At higher Mach numbers the cone is narrower.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A bat hears the echo of their call 0.02 seconds later. Sound goes 343 metres a second. How far away is the insect?",
+     "a": "3.43",
+     "why": "The sound goes there and back in 0.02 seconds, so one way takes 0.01 seconds. 343 × 0.01 = 3.43 metres.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A supersonic plane's boom reaches you after the plane has gone past. Why?",
+     "opts": [
+      "Sound travels slower high in the sky",
+      "The plane turns its engines off",
+      "The plane is ahead of its sound, which is inside the cone"
+     ],
+     "a": 2,
+     "why": "The sound the plane made on its way to you is still behind it, inside the cone. The edge of the cone reaches you only after the plane has passed.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement by how well it is tested.",
+     "cats": [
+      "Well tested",
+      "Still argued about"
+     ],
+     "items": [
+      [
+       "Distant galaxies are mostly redshifted",
+       "Well tested"
+      ],
+      [
+       "How fast the universe expands today",
+       "Still argued about"
+      ],
+      [
+       "A sonic boom follows a plane for the whole supersonic flight",
+       "Well tested"
+      ],
+      [
+       "Whether two measures of the expansion will come to agree",
+       "Still argued about"
+      ]
+     ],
+     "a": "as given",
+     "why": "That distant galaxies are redshifted has been measured many times. The exact value of the expansion rate has two careful answers that do not yet agree, and nobody knows why.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Write one question about redshift that nobody can answer yet. Say how you would begin to look.",
+     "lines": 3,
+     "a": "Answers vary. A good question might ask why two careful methods give different expansion rates, or whether space itself stretches or the galaxies move through it. A good way to begin is to say what you would measure, or which method you would check first.",
+     "why": "A strong answer asks a real open question and says what the first test would be, and does not ask something that already has an answer.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a spectrum strip for a still galaxy and one for a galaxy moving toward us. Label the second.",
+     "a": "Two strips shaded from blue to red. One has three dark lines at set places. The other has the same lines moved toward the blue end, with the label blueshift.",
+     "why": "A galaxy moving toward us has its lines shifted toward blue, and the shift grows in step with each line's place along the strip.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A radar speed gun gets the speed from a shift in the echo, and the echo is shifted twice.",
+     "a": true,
+     "why": "True. The moving thing receives the waves at a shifted frequency, and then sends them back as a moving source, so the echo is shifted a second time.",
+     "outcome": 3
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A train whistle blows one steady note. As the train comes toward you, you hear a higher note. Why?",
+   "opts": [
+    "The whistle blows faster",
+    "The waves reach you more often",
+    "The waves travel faster in air"
+   ],
+   "a": 1,
+   "why": "The waves are crowded in front of the moving train, so more of them reach your ear each second. If you chose the third, remember that the air decides how fast a sound wave travels, and the train's speed is not added.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "You stand still while a cyclist rings a bell and rides away from you. What do you hear?",
+   "opts": [
+    "A lower note than the bell makes",
+    "A higher note than the bell makes",
+    "The same note as the bell makes"
+   ],
+   "a": 0,
+   "why": "The waves are stretched behind a moving source, so fewer reach you each second and the note is lower. The higher note is what you would hear if the cyclist came toward you.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "An ambulance drives past you with a steady siren. Why does the driver hear no change?",
+   "opts": [
+    "The siren is quieter inside",
+    "The driver's ears get used to it",
+    "The driver moves with the siren, so the rate stays the same"
+   ],
+   "a": 2,
+   "why": "A change happens only if the source and the listener move toward or away from each other. The driver and the siren move together. Loudness and ears getting used to a sound are different things.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "An ambulance drives straight toward you at a steady speed. Which describes the note you hear?",
+   "opts": [
+    "A note that keeps rising",
+    "A steady note, higher than the true one",
+    "The true note, with no change"
+   ],
+   "a": 1,
+   "why": "While the ambulance comes at a steady speed, the waves reach you at a steady, higher rate. The change happens at the moment it passes. If you chose the first, the sliding sound people remember is the moment of passing.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "An ambulance and a cyclist both ring a 1,000 hertz bell while coming toward you. Which note is shifted more?",
+   "opts": [
+    "The cyclist's, because it is smaller",
+    "They are shifted the same",
+    "The ambulance's, because it moves faster"
+   ],
+   "a": 2,
+   "why": "The faster the source moves toward you, the more the waves crowd, so the bigger the shift. Size and loudness do not set the shift.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A still siren has waves 34 centimetres apart. Moving toward you, the gap in front is 32. What do you hear?",
+   "opts": [
+    "A higher note",
+    "A lower note",
+    "The same note"
+   ],
+   "a": 0,
+   "why": "Closer waves reach you more often each second, so the note is higher. If you chose lower, check which way the gap between waves changed.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Ground staff find a spacecraft's speed from its radio signal. What do they measure?",
+   "opts": [
+    "The size of the dish",
+    "How the signal's frequency has shifted",
+    "How loud the signal is"
+   ],
+   "a": 1,
+   "why": "The ground station knows the frequency that the spacecraft sends, so a shift in the frequency it receives shows the speed. Loudness does not give a speed.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A weather radar sends waves into a rain cloud and listens to the echo. What does the shift tell it?",
+   "opts": [
+    "The temperature of the rain",
+    "How many drops there are",
+    "How fast the rain moves toward or away"
+   ],
+   "a": 2,
+   "why": "A moving cloud shifts the echo, and the shift gives its speed along the radar's line of sight. The number of drops affects how strong the echo is and not how much it shifts.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "The light of a distant galaxy has its dark lines shifted toward red. What does this suggest?",
+   "opts": [
+    "The galaxy is moving away from us",
+    "The galaxy is moving toward us",
+    "The galaxy is very hot"
+   ],
+   "a": 0,
+   "why": "Red light has longer waves, so a shift to red means the waves are stretched, as when a source moves away. A shift to blue would mean moving toward us.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why can astronomers find a star's speed from dark lines in its light?",
+   "opts": [
+    "The lines show its temperature only",
+    "Each atom's lines sit at fixed marks, so shifts show",
+    "The lines change colour on their own"
+   ],
+   "a": 1,
+   "why": "The marks of each kind of atom are in the same places in a laboratory and in a star, so any shift from those places can be measured. The colour of a whole star would be too hard to read.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A boat crosses a lake faster than its own ripples travel. What shape do the ripples make behind it?",
+   "opts": [
+    "A V shape",
+    "Rings round the boat",
+    "Straight lines across the lake"
+   ],
+   "a": 0,
+   "why": "The ripples cannot get ahead of the boat, so they overlap along two lines that make a V. Rings round the boat appear only when the boat is slower or still.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A plane flies supersonic along a long route. When does a person on the ground hear a boom?",
+   "opts": [
+    "Only when the plane first goes faster than sound",
+    "When the plane takes off",
+    "When the edge of the cone sweeps past them"
+   ],
+   "a": 2,
+   "why": "The cone follows the plane for the whole supersonic flight, and each person hears a boom as it passes. If you chose the first, a plane does not make a single bang.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Two careful teams measure how fast the universe expands and get different answers. What should scientists do next?",
+   "opts": [
+    "Pick the team with the bigger telescope",
+    "Look for errors or new ideas, and test again",
+    "Average the two and stop"
+   ],
+   "a": 1,
+   "why": "When careful measurements disagree, scientists check for hidden errors and for new ideas, and then test again. Choosing by size or averaging hides the puzzle.",
+   "outcome": 7
+  }
+ ],
+ "cards_mins": 20,
+ "applications": [
+  "The speed shown for a bowler's delivery at a cricket match comes from a radar gun, and traffic police use similar guns. The gun sends radio waves at the ball or the vehicle. The echo comes back shifted by the movement, and the size of the shift gives the speed.",
+  "India's weather department runs Doppler weather radars along its coasts, including at Chennai and Kolkata. They send radio waves into a rain cloud. The shift of the echoes shows how fast the rain moves toward or away from the radar, which helps to track a cyclone.",
+  "A doctor can listen to blood moving in a vessel with a Doppler ultrasound scanner. Echoes from the moving blood cells are shifted, and the machine plays the shift as a whooshing sound, which shows how fast the blood is flowing.",
+  "Astronomers find planets around other stars by watching a star's spectrum. A planet's pull makes the star wobble slightly toward and away from us, and the lines in the star's light shift back and forth by a tiny amount.",
+  "The Giant Metrewave Radio Telescope near Pune listens to the radio waves from hydrogen gas in distant galaxies. The shift of the wave's frequency shows how fast each galaxy's gas moves toward or away from us.",
+  "A fast ferry on a river or a lake leaves a V-shaped wake behind it. This is the same cone shape as a sonic boom, drawn on a flat surface of water, and it appears whenever a boat moves faster than its own ripples.",
+  "Most countries do not allow civil passenger jets to fly faster than sound over land, because the boom carpet would shake windows and wake people for tens of kilometres. Engineers are working on designs with a gentler boom."
+ ],
+ "spotted": [
+  {
+   "text": "Watch a ferry, a speedboat or even a duck swimming fast on a pond. Notice the V-shaped ripples behind it. The V is wide for a slow boat and narrow for a fast one.",
+   "art": "A speedboat on a lake with a narrow V of ripples behind it."
+  },
+  {
+   "text": "Let a tap drip steadily into a tub of still water. Notice the even rings. Move your hand along the water while the drops fall and watch the rings crowd on one side.",
+   "art": "A dripping tap above a basin with rings and a hand moving through them."
+  },
+  {
+   "text": "Stand on a pavement, well back from a road, and listen to a passing bus. Notice how the steady note drops as it goes by.",
+   "art": "A child behind a railing watching a bus pass with sound rings drawn on both sides."
+  },
+  {
+   "text": "Next time you hear a distant train horn from a place far from the track, notice how the note changes as the train passes your end of the station. Never go near the track to listen.",
+   "art": "A level crossing with a train in the distance and a child far back on a road."
+  },
+  {
+   "text": "When a cyclist rings a bell and passes you on a road, notice if the note of the bell sounds different as the cyclist comes and goes.",
+   "art": "A cyclist ringing a bell on a lane with a child watching from the side."
+  },
+  {
+   "text": "On the television, watch a cricket match's speed display for each ball. Notice that every speed was found with a radar gun, using the Doppler shift of the echo.",
+   "art": "A television showing a bowler and a speed number on the screen."
+  }
+ ],
+ "ask_kids": [
+  "The ambulance driver says the siren always sounds the same. You say the note drops as it passes. Who is right, and what would you tell each of them?",
+  "Why does it matter whether the ambulance is moving toward you or away from you, but not how loud the siren is?",
+  "Imagine a boat that moves exactly as fast as its own ripples. What would the water look like in front of it?",
+  "A plane has already passed overhead before you hear it. How can a thing arrive before its own sound?",
+  "A bat can fly in complete darkness and catch a moth. What does the bat have to listen for, and what does it have to work out?",
+  "Astronomers measure the speed of a galaxy by a shift of lines too small to see. How could someone check that such a measurement is right?",
+  "Two careful measurements of how fast the universe expands give different answers. What would you do next if you were the scientist?",
+  "If everything in the universe is moving away from everything else, where is the centre? Can there be a universe with no centre?"
+ ],
+ "jokes": [
+  {
+   "j": "What did the ear say to the ambulance as it drove past?",
+   "a": "'You really changed your tune!'"
+  },
+  {
+   "j": "Why did the sound wave cross the road?",
+   "a": "To get to the other ear!"
+  },
+  {
+   "j": "Why do supersonic jets never tell jokes?",
+   "a": "The punchline arrives after they have left!"
+  },
+  {
+   "j": "Why was the galaxy so embarrassed?",
+   "a": "It was moving away and turning red!"
+  },
+  {
+   "j": "Why did the boat make a V?",
+   "a": "It was practising for victory!"
+  },
+  {
+   "j": "What did the bat say to the moth?",
+   "a": "'I can hear you coming, even in the dark!'"
+  },
+  {
+   "j": "Why was the speed gun so good at cricket?",
+   "a": "It always knew how fast the ball was going!"
+  },
+  {
+   "j": "What did the siren say to the road?",
+   "a": "'Sorry about the drop in pitch!'"
+  },
+  {
+   "j": "Why did the ripple stay behind the finger?",
+   "a": "It was never allowed to get ahead!"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Take the speed of sound as 343 metres per second. A horn makes a steady note of 500 hertz. How far apart are its waves when it stands still? If the horn moves toward you at 20 metres per second, how far apart are the waves in front, and what frequency do you hear?",
+   "answer": "The waves are 0.686 metres apart. In front they are 0.646 metres apart, and you hear about 531 hertz.",
+   "explain": "The spacing is 343 ÷ 500 = 0.686 metres. In one wave's time, 1 ÷ 500 of a second, the horn moves 20 ÷ 500 = 0.04 metres. In front the spacing is 0.686 - 0.04 = 0.646 metres. You hear 343 ÷ 0.646, which is about 531 waves each second.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "context": "This problem works out how much a moving horn changes its note for a person ahead of it.",
+   "why_maths": "The shift comes from a sum of distances and times, and it is the sum that tells us how large the change in the note is."
+  },
+  {
+   "problem": "A jet flies at 850 metres per second and the speed of sound is 343 metres per second. What is the jet's Mach number? Draw a right-angled triangle with a long side of 8.5 centimetres and a short side of 3.43 centimetres. Measure the angle opposite the short side. What is it?",
+   "answer": "The Mach number is about 2.5. The angle is about 24 degrees.",
+   "explain": "850 ÷ 343 is about 2.48, so about 2.5. The ratio of the short side to the long side is 343 to 850, the same as 1 to the Mach number. The angle opposite the short side is the half-angle of the cone, and it measures about 24 degrees.",
+   "math_unit": "math.geometry.angles.L5",
+   "context": "This problem finds the shape of a jet's cone from its speed.",
+   "why_maths": "The width of the cone is set by a ratio of two speeds, and a scale drawing turns the ratio into an angle."
+  },
+  {
+   "problem": "In a laboratory, hydrogen makes a line at 656 nanometres. In the light of a galaxy, the same line is at 676 nanometres. By what fraction has it shifted, and about how fast is the galaxy moving away? Light travels at about 300,000 kilometres each second.",
+   "answer": "The line shifted by about 0.03, which is 3 per cent. The galaxy moves away at about 9,000 kilometres each second.",
+   "explain": "The shift is 676 - 656 = 20 nanometres. 20 ÷ 656 is about 0.03. Then 0.03 × 300,000 = 9,000 kilometres each second.",
+   "math_unit": "math.fractions.fractions-of-amounts.L5",
+   "context": "This problem turns a shift in a spectral line into a speed.",
+   "why_maths": "A shift is only useful as a fraction of the original line, because the fraction is the speed as a share of the speed of light."
+  },
+  {
+   "problem": "A bat sends out a call and hears the echo from a wall 0.6 seconds later. How far away is the wall? Take the speed of sound as 343 metres per second.",
+   "answer": "About 103 metres.",
+   "explain": "The sound goes to the wall and back in 0.6 seconds, so it goes one way in 0.3 seconds. The distance is 343 × 0.3 = 102.9 metres, which is about 103 metres.",
+   "math_unit": "math.number-sense.multiplication.L5",
+   "context": "This problem works out how a bat or a radar finds the distance to something from the time of an echo.",
+   "why_maths": "An echo covers the distance twice, so halving the time is the key step."
+  },
+  {
+   "problem": "Galaxy X is 200 million light years away and moves away at 5,000 kilometres each second. Galaxy Y is 400 million light years away and moves away at 10,000 kilometres each second. How fast does each galaxy move for every million light years of distance? What pattern do you see, and how fast would a galaxy 1,000 million light years away move if the pattern kept going?",
+   "answer": "Both move at 25 kilometres each second for every million light years. The farther galaxy moves faster, in proportion to its distance. A galaxy at 1,000 million light years would move at about 25,000 kilometres each second.",
+   "explain": "5,000 ÷ 200 = 25 and 10,000 ÷ 400 = 25. The speed grows in step with the distance. 25 × 1,000 = 25,000.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "context": "This problem uses made-up numbers to show the pattern that Hubble found in the redshifts of galaxies.",
+   "why_maths": "A steady ratio between speed and distance is the pattern that shows the universe is stretching, and only a division reveals it."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.sound.L5",
+  "title": "Waves in the Air",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The Doppler effect explained with a moving source",
+   "channel": "To be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see waves crowd up in front of a moving source and stretch out behind it.",
+   "check": "Search for a short, clear video with moving rings. Not yet chosen."
+  },
+  {
+   "title": "Redshift and the expanding universe",
+   "channel": "To be found",
+   "mins": 7,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a shift in a galaxy's light shows that the galaxy is moving away.",
+   "check": "Search for a short video about redshift and the balloon model. Not yet chosen."
+  },
+  {
+   "title": "Mach cones and sonic booms",
+   "channel": "To be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a cone of waves forms behind something faster than sound.",
+   "check": "Search for a video with a ripple tank or an animation of a cone. Not yet chosen."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-torch",
+   "item": "A small battery torch, preferably LED",
+   "kind": "tool",
+   "why": "To light the ripples from the side. About Rs 80 to 200.",
+   "url": "https://www.amazon.in/s?k=led+torch+small",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "The torch on a phone, held low and to one side, also works."
+  },
+  {
+   "id": "b-tray",
+   "item": "A large steel thali or baking tray with a low rim, 30 centimetres or more across",
+   "kind": "tool",
+   "why": "For the ripples. A bigger tray makes the rings easier to see. About Rs 150 to 350.",
+   "url": "https://www.amazon.in/s?k=steel+baking+tray+large",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "A large thali, a plastic tub lid with a rim or a big dish from the kitchen works well."
+  },
+  {
+   "id": "b-balloons",
+   "item": "A pack of 10 balloons",
+   "kind": "material",
+   "why": "For the balloon universe. Only one balloon is used in a try, and a few spares are useful. About Rs 30 to 60.",
+   "url": "https://www.amazon.in/s?k=balloons+pack+of+10",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Skip the activity if anyone is allergic to latex. Draw the dots on a stretchy cloth and stretch it instead."
+  },
+  {
+   "id": "b-geometry",
+   "item": "A school geometry box with a compass, a protractor and a 30 centimetre ruler",
+   "kind": "tool",
+   "why": "For the drawings of rings and cones. About Rs 60 to 150.",
+   "url": "https://www.amazon.in/s?k=geometry+box+school",
+   "used_in": [
+    "a1",
+    "a2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "A pencil tied to a thread and a printed protractor from the school also work."
+  },
+  {
+   "id": "b-tape",
+   "item": "A roll of paper masking tape",
+   "kind": "material",
+   "why": "To mark start and finish lines and distances on the tray. About Rs 20 to 40.",
+   "url": "https://www.amazon.in/s?k=paper+masking+tape",
+   "used_in": [
+    "e2",
+    "ch1"
+   ],
+   "plan": "Use two pencils laid on the rim instead."
+  },
+  {
+   "id": "b-dropper",
+   "item": "A plastic dropper or pipette",
+   "kind": "tool",
+   "why": "For a steady drip in the challenge. About Rs 20 to 40.",
+   "url": "https://www.amazon.in/s?k=plastic+dropper+pipette",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "A grown-up makes a tiny hole in a small bottle cap with a pin."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the card game and the worksheets",
+   "kind": "print",
+   "why": "The game needs 2 printed pages for the cards and a score sheet. The worksheets need about 6 pages. About Rs 2 to 5 a page at a print shop.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto 24 slips of paper if you have no printer."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What do we call the number of waves that reach you each second?",
+   "a": "The frequency. For sound, a higher frequency is a higher pitch."
+  },
+  {
+   "q": "A source moves toward you. Do the waves reach you more often or less often?",
+   "a": "More often, so you hear a higher note."
+  },
+  {
+   "q": "Does a siren's note change for the driver of the ambulance?",
+   "a": "No. The driver moves with the siren, so the waves arrive at the same rate."
+  },
+  {
+   "q": "What do astronomers call the shift of light toward red?",
+   "a": "Redshift. It means the source is moving away, or the light has been stretched."
+  },
+  {
+   "q": "What shape do waves make when a source moves faster than its waves?",
+   "a": "A cone, which looks like a V on a flat surface."
+  },
+  {
+   "q": "What number tells you how fast something is compared with the speed of sound?",
+   "a": "The Mach number."
+  }
+ ],
+ "warm": {
+  "words": [
+   "WAVES",
+   "SOUND",
+   "PITCH",
+   "RADAR",
+   "LIGHT"
+  ],
+  "quiz": [
+   [
+    "A siren's note drops for a person on the road as the ambulance passes.",
+    true,
+    "The waves reach the person more often as the ambulance comes and less often as it goes."
+   ],
+   [
+    "A siren's note changes for the driver of the ambulance.",
+    false,
+    "A change needs motion between source and listener, and the driver has none."
+   ],
+   [
+    "Waves reach you more often when the source moves toward you.",
+    true,
+    "Each new wave starts closer, so the waves crowd in front."
+   ],
+   [
+    "Sound travels faster when the horn is on a moving train.",
+    false,
+    "The air decides how fast a sound wave travels, and the train's speed is not added."
+   ],
+   [
+    "Light from a moving star can be shifted in colour.",
+    true,
+    "Light is a wave, and moving toward or away shifts its frequency a little."
+   ],
+   [
+    "A plane makes one single bang at the moment it breaks the sound barrier.",
+    false,
+    "The cone follows the plane, so a boom reaches each place as the cone sweeps past."
+   ],
+   [
+    "The Doppler effect happens with ripples on water as well as with sound.",
+    true,
+    "Any kind of wave crowds up in front of a moving source."
+   ],
+   [
+    "A faster-than-sound plane arrives before its own sound.",
+    true,
+    "The plane is ahead of its waves, and the cone reaches you later."
+   ],
+   [
+    "Radar needs the moving thing to make its own waves.",
+    false,
+    "Radar sends waves out and listens to the echo from the moving thing."
+   ],
+   [
+    "Redshift means that the light has been stretched toward longer waves.",
+    true,
+    "Longer waves are redder, so the lines of the spectrum move toward red."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "An ambulance",
+     "A train horn",
+     "A bat's call",
+     "A stone"
+    ],
+    "A stone",
+    "The others make sound but a stone does not."
+   ],
+   [
+    [
+     "A speed gun",
+     "An ultrasound scan",
+     "A bat",
+     "A torch"
+    ],
+    "A torch",
+    "The others use echoes but a torch does not."
+   ],
+   [
+    [
+     "Mach 0.5",
+     "Mach 0.9",
+     "Mach 2",
+     "Mach 0.2"
+    ],
+    "Mach 2",
+    "The others are slower than sound but Mach 2 is faster."
+   ],
+   [
+    [
+     "Redshift",
+     "Blueshift",
+     "Echo",
+     "Spectrum"
+    ],
+    "Echo",
+    "The others are about the colours of light but an echo is about sound."
+   ],
+   [
+    [
+     "A boom carpet",
+     "A boat's wake",
+     "A Mach cone",
+     "A rainbow"
+    ],
+    "A rainbow",
+    "The others come from something faster than its waves but a rainbow does not."
+   ]
+  ]
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "e2",
+   "g1",
+   "a2",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a4",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
  }
 }

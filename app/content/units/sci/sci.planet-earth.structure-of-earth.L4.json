@@ -653,7 +653,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is written on paper and has not been tried, so the deep truth says 'should'. The helper who writes the experiment must give amounts as a range (about two measures of cornflour to one of water, adding water a spoon at a time), a backup powder (custard powder or arrowroot), and a clear note that the mix is only a model: the mantle flows because it is hot and under pressure, for a different reason from the mix. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list.",
+  "note": "Deep fields only. The main investigation is written on paper and has not been tried, so the deep truth says 'should'. The helper who writes the experiment must give amounts as a range (about two measures of cornflour to one of water, adding water a spoon at a time), a backup powder (custard powder or arrowroot), and a clear note that the mix is only a model: the mantle flows because it is hot and under pressure, for a different reason from the mix. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list. Routine parts: the Slow Flow test (e1) uses about two measures of cornflour to one of water, added a spoon at a time, with custard powder or arrowroot as the backup, and says plainly that the mix is a model. It has not been tried at home, so its results say 'usually'. The mix goes in the bin and never down the sink. The mystery tubs (e2) need a second person to fill them. The nail project (p1) says that nail growth varies between people and that a ruler may not show a weekly change.",
   "main_investigation": "The Slow Flow test: a bowl of thick cornflour-and-water mix is tested with quick forces and slow forces. The child first guesses whether it is a solid or a liquid, then taps it fast with a finger and presses a finger in slowly, rolls a ball of it quickly in the hands and then holds the hand still, and rests a coin on it and times how long the coin takes to sink. Each test is done three times.",
   "verify": [
    "Kola Superdeep Borehole: a little over 12 kilometres, stopped in 1989, about 180 degrees Celsius at the bottom, about the width of a dinner plate, drilled over about twenty years.",
@@ -680,10 +680,2452 @@
    "The two large regions at the base of the mantle under Africa and the Pacific. Qian Yuan and colleagues 2023. Song and Richards 1996 and later studies on the inner core.",
    "InSight landed 2018 and found a liquid core on Mars. Magnetic field older than 3 billion years. Heat flow less than a tenth of a watt per square metre.",
    "Zircons from the Jack Hills older than 4 billion years. Robert Stern's later date for plates. Samuel Warren Carey and the expanding Earth. The debate on the age of the inner core.",
-   "Chandogya Upanishad banyan seed teaching. Atharva Veda hymn to the Earth and its request about digging. Sayings attributed to Heraclitus."
+   "Chandogya Upanishad banyan seed teaching. Atharva Veda hymn to the Earth and its request about digging. Sayings attributed to Heraclitus.",
+   "Layer Detectives game cards: the answers for each layer follow the lesson cards. The inner core can carry S waves because it is solid is stated softly.",
+   "Applications: India's national seismograph network, earthquake zones in building rules, ONGC seismic surveys, pilgrims cooking rice in the hot spring at Manikaran, Panna diamond mines.",
+   "A fingernail grows about 3 millimetres a month, which is about 0.1 millimetre a day. P waves cross the Earth in about 20 minutes."
   ],
   "flashcard_words": [
-   "crust", "mantle", "core", "outer core", "inner core", "borehole", "mine", "temperature", "heat", "hot spring", "density", "mass", "hollow", "molten", "earthquake", "seismic wave", "seismograph", "P wave", "S wave", "solid", "liquid", "boundary", "continental crust", "oceanic crust", "granite", "basalt", "mineral", "olivine", "diamond", "kimberlite", "pressure", "convection", "glacier", "iron", "nickel", "meteorite", "atom", "uranium", "magnetic field", "compass", "electric current", "magnetic pole", "microbe", "bacterium", "crystal", "plate", "Gondwana", "fossil", "ammonite", "lava", "plateau", "collision", "model", "evidence"
+   "crust",
+   "mantle",
+   "core",
+   "outer core",
+   "inner core",
+   "borehole",
+   "mine",
+   "temperature",
+   "heat",
+   "hot spring",
+   "density",
+   "mass",
+   "hollow",
+   "molten",
+   "earthquake",
+   "seismic wave",
+   "seismograph",
+   "P wave",
+   "S wave",
+   "solid",
+   "liquid",
+   "boundary",
+   "continental crust",
+   "oceanic crust",
+   "granite",
+   "basalt",
+   "mineral",
+   "olivine",
+   "diamond",
+   "kimberlite",
+   "pressure",
+   "convection",
+   "glacier",
+   "iron",
+   "nickel",
+   "meteorite",
+   "atom",
+   "uranium",
+   "magnetic field",
+   "compass",
+   "electric current",
+   "magnetic pole",
+   "microbe",
+   "bacterium",
+   "crystal",
+   "plate",
+   "Gondwana",
+   "fossil",
+   "ammonite",
+   "lava",
+   "plateau",
+   "collision",
+   "model",
+   "evidence"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Crust",
+   "meaning": "The thin outer layer of rock that we live on.",
+   "example": "The hills, the sea floor and the ground under your feet are all crust.",
+   "art": "A cut-away Earth with a very thin brown outer skin."
+  },
+  {
+   "term": "Mantle",
+   "meaning": "The thick layer of hot, dense rock between the crust and the core.",
+   "example": "Lumps of mantle rock are sometimes torn off by volcanoes and carried to the surface.",
+   "art": "A cut-away Earth with a thick orange layer under the thin crust."
+  },
+  {
+   "term": "Core",
+   "meaning": "The metal ball at the centre of the Earth, made of an outer liquid part and an inner solid part.",
+   "example": "The core is more than 2,900 kilometres below your feet, and its movement turns a compass needle.",
+   "art": "A cut-away Earth with a grey-white ball at the centre."
+  },
+  {
+   "term": "Outer core",
+   "meaning": "The layer of liquid metal that surrounds the inner core.",
+   "example": "Earthquake waves that shake rock sideways cannot cross the outer core.",
+   "art": "A thick ring of swirling silver liquid around a small ball."
+  },
+  {
+   "term": "Inner core",
+   "meaning": "The solid ball of metal at the very centre of the Earth.",
+   "example": "The inner core stays solid, because the weight of the whole planet presses on it.",
+   "art": "A small bright ball at the centre of a cut-away Earth."
+  },
+  {
+   "term": "Borehole",
+   "meaning": "A narrow, deep hole drilled into the ground to take samples or measure temperature.",
+   "example": "The deepest borehole in the world goes a little over 12 kilometres down, in northern Russia.",
+   "art": "A tall drilling rig above a thin, very deep hole."
+  },
+  {
+   "term": "Mine",
+   "meaning": "A place dug into the ground to take out rock, metal or gems.",
+   "example": "The Kolar Gold Fields in Karnataka were deep mines where the rock was very hot.",
+   "art": "A lift cage going down a mine shaft with rock layers on each side."
+  },
+  {
+   "term": "Temperature",
+   "meaning": "How hot or cold something is, measured in degrees Celsius.",
+   "example": "Deep in the Kolar mines the rock was hot enough to burn a hand.",
+   "art": "A thermometer pushed into a hole in rock."
+  },
+  {
+   "term": "Heat",
+   "meaning": "What passes from a hotter thing to a cooler thing and warms the cooler one.",
+   "example": "Heat from deep inside the Earth leaks out slowly through the ground everywhere.",
+   "art": "Wavy arrows rising from the ground through a cut-away hillside."
+  },
+  {
+   "term": "Hot spring",
+   "meaning": "A place where water comes out of the ground warm or nearly boiling, heated by hot rock below.",
+   "example": "At Manikaran in Himachal Pradesh the spring water comes out nearly boiling.",
+   "art": "Steam rising from a pool among hills."
+  },
+  {
+   "term": "Density",
+   "meaning": "How much mass is packed into a given space.",
+   "example": "A bottle of sand is much heavier than the same bottle of cotton wool, because sand is denser.",
+   "art": "Two identical jars on a balance, one of sand and one of cotton wool."
+  },
+  {
+   "term": "Mass",
+   "meaning": "The amount of material in something, which we measure in kilograms.",
+   "example": "A litre of water has a mass of 1 kilogram.",
+   "art": "A one-litre bottle of water beside a 1 kilogram weight on a scale."
+  },
+  {
+   "term": "Hollow",
+   "meaning": "Empty inside, with a space where the middle should be.",
+   "example": "A coconut shell with no kernel is hollow and gives a ringing knock.",
+   "art": "A coconut shell cut in half showing an empty space."
+  },
+  {
+   "term": "Molten",
+   "meaning": "Melted into a hot liquid.",
+   "example": "Rock that comes out of a volcano is molten until it cools.",
+   "art": "Glowing orange rock flowing down a slope."
+  },
+  {
+   "term": "Earthquake",
+   "meaning": "A sudden shaking of the ground when rock deep below breaks and slips.",
+   "example": "A strong earthquake in Indonesia can be recorded in Hyderabad a few minutes later.",
+   "art": "A crack in the ground with waves spreading out from it."
+  },
+  {
+   "term": "Seismic wave",
+   "meaning": "A shaking that travels through rock from an earthquake.",
+   "example": "Seismic waves spread out in all directions like ripples on a pond.",
+   "art": "Circles spreading out from a point deep in a cut-away Earth."
+  },
+  {
+   "term": "Seismograph",
+   "meaning": "An instrument that records the shaking of the ground as a wavy line.",
+   "example": "A seismograph writes down exactly when each wave arrives.",
+   "art": "A drum with paper and a pen drawing a wavy line."
+  },
+  {
+   "term": "P wave",
+   "meaning": "The faster kind of earthquake wave, which squeezes and stretches rock along its path and can pass through solids and liquids.",
+   "example": "A P wave is the first wave to reach a seismograph after an earthquake.",
+   "art": "A row of dots bunching and spreading as a squeeze runs along it."
+  },
+  {
+   "term": "S wave",
+   "meaning": "The slower kind of earthquake wave, which shakes rock from side to side and can pass only through solids.",
+   "example": "S waves stop where a liquid begins.",
+   "art": "A rope with a sideways wiggle running along it."
+  },
+  {
+   "term": "Solid",
+   "meaning": "A material that keeps its own shape, because its parts stay in place.",
+   "example": "A stone, a steel spoon and a table are solids.",
+   "art": "A steel bowl, a stone and a wooden block."
+  },
+  {
+   "term": "Liquid",
+   "meaning": "A material that flows and takes the shape of its container.",
+   "example": "Water poured from a jug takes the shape of the glass.",
+   "art": "Water poured from a jug into a glass."
+  },
+  {
+   "term": "Boundary",
+   "meaning": "A line where one layer ends and the next begins.",
+   "example": "Andrija Mohorovičić found the boundary between the crust and the mantle from earthquake waves.",
+   "art": "A layered cake with a bright line between two layers."
+  },
+  {
+   "term": "Continental crust",
+   "meaning": "The thick, light and often very old part of the crust that makes up the continents.",
+   "example": "The grey rock of Lalbagh hill in Bengaluru is old continental crust.",
+   "art": "A cross-section of a continent with a thick grey layer."
+  },
+  {
+   "term": "Oceanic crust",
+   "meaning": "The thin, dark, dense and young part of the crust under the sea floor.",
+   "example": "No ocean floor is older than about 200 million years, because old floor sinks back into the Earth.",
+   "art": "A cross-section of an ocean with a thin dark layer on the floor."
+  },
+  {
+   "term": "Granite",
+   "meaning": "A light-coloured rock made of large grains, found in many hills of south India.",
+   "example": "Many of the round boulders in the hills near Hampi are granite.",
+   "art": "A grey-pink speckled boulder."
+  },
+  {
+   "term": "Basalt",
+   "meaning": "A dark, dense rock that forms when lava cools.",
+   "example": "The black rock around Pune and Mumbai is basalt.",
+   "art": "A dark grey rock with a fine smooth grain."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A natural solid, made in the ground, from which rocks are built.",
+   "example": "Olivine is a green mineral found in mantle rock.",
+   "art": "Three coloured crystals on a table."
+  },
+  {
+   "term": "Olivine",
+   "meaning": "A green mineral found in the rock of the mantle.",
+   "example": "Pieces of mantle rock brought up by volcanoes are rich in olivine.",
+   "art": "A small green crystal beside a dark rock."
+  },
+  {
+   "term": "Diamond",
+   "meaning": "A very hard clear mineral that forms deep in the Earth under great pressure.",
+   "example": "The diamonds of Golconda and Panna were carried up from the mantle.",
+   "art": "A cut diamond catching the light."
+  },
+  {
+   "term": "Kimberlite",
+   "meaning": "A rock that rises fast from deep in the Earth and can carry diamonds up with it.",
+   "example": "Kimberlite is found at Wajrakarur in Andhra Pradesh.",
+   "art": "A pipe of dark rock rising from deep below a hill."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "The push of weight pressing on a thing from all sides.",
+   "example": "Deep in the Earth the weight of all the rock above presses very hard.",
+   "art": "Arrows pressing in on a small ball buried in rock."
+  },
+  {
+   "term": "Convection",
+   "meaning": "The slow turning over of a material when its hot part rises and its cool part sinks.",
+   "example": "The mantle turns over by convection at a few centimetres a year.",
+   "art": "A loop of arrows rising on one side and sinking on the other."
+  },
+  {
+   "term": "Glacier",
+   "meaning": "A very large body of ice that slowly flows down a valley.",
+   "example": "A glacier is solid ice, yet it creeps down the valley a little each day.",
+   "art": "A river of white ice between two mountains."
+  },
+  {
+   "term": "Iron",
+   "meaning": "A heavy, hard metal that is the main metal of the Earth's core.",
+   "example": "A litre of iron has a mass of about 7.9 kilograms.",
+   "art": "A grey iron bar with a magnet beside it."
+  },
+  {
+   "term": "Nickel",
+   "meaning": "A silvery metal that is often found mixed with iron.",
+   "example": "Some meteorites are lumps of iron mixed with nickel.",
+   "art": "A shiny silver-grey coin-sized piece of metal."
+  },
+  {
+   "term": "Meteorite",
+   "meaning": "A stone or lump of metal from space that has fallen to the Earth.",
+   "example": "Some meteorites are lumps of iron and nickel, probably from the cores of small worlds that broke apart.",
+   "art": "A dark lump of metal in a field with a small crater."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny building block of everything, too small to see.",
+   "example": "The iron in your blood is made of the same kind of atom as the iron in the Earth's core.",
+   "art": "A greatly magnified ball with a smaller dot at the centre."
+  },
+  {
+   "term": "Uranium",
+   "meaning": "A heavy metal whose atoms slowly break apart and give out heat.",
+   "example": "Heat from uranium in the rock helps to keep the inside of the Earth hot.",
+   "art": "A lump of dull metal inside a layer of rock, with wavy lines of heat."
+  },
+  {
+   "term": "Magnetic field",
+   "meaning": "The space around a magnet or the Earth where a compass needle is turned.",
+   "example": "The Earth's magnetic field turns a compass needle to point roughly north.",
+   "art": "Curved lines going from one pole of the Earth to the other."
+  },
+  {
+   "term": "Compass",
+   "meaning": "An instrument with a magnetised needle that turns to point roughly north.",
+   "example": "A phone compass or a ship's compass is turned by the Earth's magnetic field.",
+   "art": "A round compass with a red needle pointing up."
+  },
+  {
+   "term": "Electric current",
+   "meaning": "A flow of electric charge along a wire or through moving metal.",
+   "example": "A current flows in a torch's wire when a cell lights the bulb.",
+   "art": "A torch with a cell, a wire and a lit bulb, and small arrows along the wire."
+  },
+  {
+   "term": "Magnetic pole",
+   "meaning": "One of the two places on the Earth, near the far north and far south, where the magnetic field is the strongest.",
+   "example": "The magnetic north pole is not fixed. It slowly wanders.",
+   "art": "A globe with a small flag near the top that is not at the geographic pole."
+  },
+  {
+   "term": "Microbe",
+   "meaning": "A living being too small to see without a microscope.",
+   "example": "Microbes live in tiny cracks in rock kilometres below the ground.",
+   "art": "A drop of water magnified to show tiny moving cells."
+  },
+  {
+   "term": "Bacterium",
+   "meaning": "A very small living being with one cell, found nearly everywhere on Earth.",
+   "example": "Some bacteria grow a chain of tiny magnetic crystals that lines them up with the Earth's field.",
+   "art": "A rod-shaped cell with a chain of small crystals inside."
+  },
+  {
+   "term": "Crystal",
+   "meaning": "A solid whose parts are lined up in a regular pattern, often with flat shiny faces.",
+   "example": "A diamond, a grain of salt and a speck of olivine are crystals.",
+   "art": "A clear crystal with straight edges."
+  },
+  {
+   "term": "Plate",
+   "meaning": "A large, stiff slab of the Earth's outer shell that moves slowly over the softer rock below.",
+   "example": "India sits on a plate that is moving northeast about 5 centimetres a year.",
+   "art": "A map of the world with the plates drawn as coloured pieces."
+  },
+  {
+   "term": "Gondwana",
+   "meaning": "The great southern continent that held India, Africa, Antarctica and Australia together long ago.",
+   "example": "The rocks and fossils of India match those of Africa, because both were part of Gondwana.",
+   "art": "A map showing the southern continents joined into one."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or marks of a living being from long ago, kept in rock.",
+   "example": "Fossils of sea animals are found high in the Himalayas.",
+   "art": "A spiral shell pressed into a grey stone."
+  },
+  {
+   "term": "Ammonite",
+   "meaning": "A sea animal with a coiled shell that lived long ago and is now found as a fossil.",
+   "example": "Ammonite fossils found in Spiti show that the rock there was once sea mud.",
+   "art": "A coiled fossil shell in a flat stone."
+  },
+  {
+   "term": "Lava",
+   "meaning": "Hot, melted rock that has come out of a volcano onto the surface.",
+   "example": "Huge floods of lava built the Deccan plateau about 66 million years ago.",
+   "art": "Orange lava pouring down the side of a volcano."
+  },
+  {
+   "term": "Plateau",
+   "meaning": "A wide area of high, fairly flat land.",
+   "example": "The Deccan plateau covers much of the middle and south of India.",
+   "art": "A flat-topped high land with steep sides."
+  },
+  {
+   "term": "Collision",
+   "meaning": "A crash, when two moving things hit each other.",
+   "example": "India's collision with Asia pushed up the Himalayas.",
+   "art": "Two large land masses pressing together, with mountains rising between them."
+  },
+  {
+   "term": "Model",
+   "meaning": "A simple copy or picture of something, made to help us understand it.",
+   "example": "A cornflour mix is a model of how a solid can flow, but the mantle flows for a different reason.",
+   "art": "A toy globe beside a real photograph of Earth."
+  },
+  {
+   "term": "Magnetism",
+   "meaning": "The pull or push that a magnet puts on iron and on other magnets.",
+   "example": "A fridge magnet sticks to a steel door because of magnetism.",
+   "art": "A small magnet sticking to a steel fridge door."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that everything with mass has on everything else, which holds us to the ground.",
+   "example": "Gravity pulls a dropped stone down, and it also holds the Moon near the Earth.",
+   "art": "A stone falling towards the ground with an arrow pointing down."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What makes things move, heat up or change. Scientists use the word every day, but nobody has a final definition of what energy is.",
+   "example": "A cooking stove, a moving bus and a warm bowl of dal all involve energy, though we cannot see it itself.",
+   "art": "A steaming bowl, a moving bus and a stove drawn together with small arrows."
+  },
+  {
+   "term": "Evidence",
+   "meaning": "Facts you can check that help to show if an idea is true.",
+   "example": "The missing S waves are evidence that the outer core is liquid.",
+   "art": "A magnifying glass over a seismograph trace."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Layer Detectives: a card game to find the hidden layer",
+   "mins": 25,
+   "players": [
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this card game one player is the Earth and holds a secret layer. The other players are detectives who run tests to find which layer it is. You learn what each layer is like and what each test tells you.",
+   "setup": [
+    {
+     "art": "Four layer cards and ten test cards on a table, with the layer cards face down in a pile.",
+     "caption": "1. Cut out the 4 layer cards and the 10 test cards. Shuffle the layer cards face down."
+    },
+    {
+     "art": "One player holding a layer card hidden from two players who hold pencils and a score sheet.",
+     "caption": "2. The Earth player draws a layer card and keeps it hidden. The detectives sit opposite."
+    },
+    {
+     "art": "A detective pointing at Test 4 while the Earth player reads a result from the back of the layer card.",
+     "caption": "3. A detective picks a test number. The Earth player reads the result for that test."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "4 layer cards. The front shows the layer's name for the Earth player. The back lists its results for tests 1 to 10.",
+     "items": [
+      {
+       "f": "Crust",
+       "b": "1. Yes. Mines and boreholes have gone down into it. | 2. Yes, S waves pass through it. | 3. No, it is solid. | 4. No, it is only about 30 to 50 kilometres thick under the land. | 5. No, it is mostly rock. | 6. No, it is a thin skin. | 7. No, but diamonds are carried up through it. | 8. No, it is solid rock. | 9. Yes, we stand on it. | 10. No, it is the coolest layer."
+      },
+      {
+       "f": "Mantle",
+       "b": "1. No. No mine or borehole has reached it. | 2. Yes, S waves pass through it, so it is solid. | 3. No, it is solid, though it flows very slowly. | 4. Yes, it is about 2,900 kilometres thick. | 5. No, it is hot rock. | 6. Yes, it makes up most of the planet. | 7. Yes, diamonds form in the deep mantle. | 8. No, the mantle is solid rock. | 9. No, it lies below the crust. | 10. No, it is cooler than the core."
+      },
+      {
+       "f": "Outer core",
+       "b": "1. No. It is far too deep. | 2. No. S waves stop at it. | 3. Yes, it is liquid metal. | 4. Yes, it is about 2,200 kilometres thick. | 5. Yes, it is mostly iron. | 6. No, it is much smaller than the mantle. | 7. No, diamonds form in the mantle. | 8. Yes, its moving liquid iron makes the magnetic field. | 9. No, it is deep inside. | 10. No, the inner core is hotter."
+      },
+      {
+       "f": "Inner core",
+       "b": "1. No. It is at the very centre. | 2. Yes, it is solid, and a solid can carry S waves. | 3. No, it is solid, held tight by the pressure. | 4. No, it is about 1,220 kilometres from centre to edge. | 5. Yes, it is mostly iron. | 6. No, it is a small ball. | 7. No, diamonds form in the mantle. | 8. No, its metal is solid. The liquid around it makes the field. | 9. No, it is at the very centre. | 10. Yes, it is the hottest part of the Earth."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "10 test cards",
+     "items": [
+      "Test 1. Can a mine or a borehole reach it?",
+      "Test 2. Do S waves pass through it?",
+      "Test 3. Is it a liquid?",
+      "Test 4. Is it more than 2,000 kilometres thick?",
+      "Test 5. Is it mostly iron?",
+      "Test 6. Is it more than four-fifths of the Earth by volume?",
+      "Test 7. Do diamonds form in it?",
+      "Test 8. Does moving liquid iron in it make the magnetic field?",
+      "Test 9. Do we stand on it?",
+      "Test 10. Is it the hottest layer?"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each round, with columns for each detective's tests used and points",
+     "items": [
+      "Round 1. Who is the Earth? Tests used, who guessed, right or wrong, points.",
+      "Round 2. Who is the Earth? Tests used, who guessed, right or wrong, points.",
+      "Round 3. Who is the Earth? Tests used, who guessed, right or wrong, points.",
+      "Round 4. Who is the Earth? Tests used, who guessed, right or wrong, points.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "One player is the Earth. The others are detectives. Each round the Earth shuffles the 4 layer cards face down, draws one, and looks at it in secret.",
+    "On a turn, a detective names one test number from 1 to 10. The Earth player reads out only the result for that test from the card. A test can be asked only once in a round.",
+    "Detectives write down each test and its result. They can talk to each other and share clues.",
+    "Instead of asking a test, a detective may guess the layer. A right guess ends the round. A wrong guess puts that detective out until the next round.",
+    "If every detective is out, the round ends and the Earth player wins it.",
+    "A detective who guesses right scores 5 points minus the number of tests asked in the round. The score is never less than 1. The Earth player scores 1 point for each detective who guessed wrong.",
+    "Play one round for each player, so everyone is the Earth once. With 2 players that is 2 rounds, with 3 players it is 3, and with 4 it is 4.",
+    "The player with the most points at the end wins. If two players are tied, they share the win.",
+    "Test results use the same facts as the lesson. If you argue about a result, talk about the evidence and look at the card.",
+    "Hint to share after the game: two good tests, one about thickness and one about iron, can tell all four layers apart. Which two?"
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 4 layer cards and the 10 test cards. Read the test cards together and say what each one asks.",
+     "say": "Each test asks about one thing. Which test do you think will help the most?",
+     "kid": "Cut out the cards. Read the tests aloud.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is young. If you have no printer, copy the tests onto small pieces of paper. Write each layer's results on a separate card."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play one round for each player. The Earth draws a layer in secret. Detectives name tests and write down results until someone guesses.",
+     "say": "Which test will you ask first? What does the result tell you? Which layers can you now rule out?",
+     "kid": "Ask a test. Write the result. Rule out layers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which test cut the choices down the most, and why?",
+       "good": [
+        "Test 3, because only one layer is a liquid.",
+        "A test with a yes for two layers and a no for the others cuts the choices in half."
+       ]
+      }
+     ],
+     "parent": "Let the child be the Earth in some rounds. If a detective gets stuck, ask which layers are still possible."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "At the end, add up the scores. Then talk about which tests were the best and why.",
+     "say": "Which two tests would tell all four layers apart? How is this like what scientists do?",
+     "kid": "Add up the scores. Talk about the best tests.",
+     "adult": false,
+     "think": "Scientists cannot ask the Earth a question. What do they use instead of tests?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Slow Flow: is a cornflour mix a solid or a liquid?",
+   "mins": 40,
+   "days": 1,
+   "question": "A bowl of cornflour and water can act like a solid when you hit it fast, and like a liquid when you touch it slowly. Does the speed of a push change what the mix does?",
+   "predict": "Before you touch it, guess if the mix is a solid or a liquid, and what will happen if you tap it fast. Say why you think so.",
+   "fair_test": "We use one bowl of mix and never add water between tests. The same finger, the same coin and the same hands do every test. The only thing that changes is the speed of the push, quick or slow. Each test is done three times, because one try can be a fluke.",
+   "results_table": [
+    "Test",
+    "Try 1",
+    "Try 2",
+    "Try 3",
+    "What the mix did: solid-like or liquid-like?"
+   ],
+   "materials": [
+    {
+     "item": "about 1 cup of cornflour (custard powder or arrowroot also work)",
+     "qty": 1
+    },
+    {
+     "item": "about half a cup of water, to add a spoon at a time",
+     "qty": 1
+    },
+    {
+     "item": "a wide steel bowl or plastic tub",
+     "qty": 1
+    },
+    {
+     "item": "a spoon for stirring and a teaspoon for adding water",
+     "qty": 1
+    },
+    {
+     "item": "a tray or a sheet of newspaper to work on",
+     "qty": 1
+    },
+    {
+     "item": "a coin, kept away from children under 5",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a second bowl of water for rinsing hands, and paper towels",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Never rinse the mix down a sink, because it can block the drain. Scrape it into a bin, wipe the bowl with paper, and then wash the bowl. A coin is a small part, so keep it away from children under 5.",
+   "backup": "If the mix stays like thin soup, stir in another spoon of cornflour. If it is too stiff to stir, add a few drops of water. If cornflour is hard to find, use custard powder or arrowroot in the same way. A good mix is about two measures of powder to one of water. It cracks if you poke it fast and runs if you lift it slowly.",
+   "cannot_tell": "This test shows that one material can act like a solid or like a liquid, depending on how fast you push it. It cannot show why the Earth's mantle flows. The mix acts this way because its tiny grains jam when pushed quickly, and the mantle flows because it is hot and under great pressure. What other everyday things act as a solid quickly and flow slowly?",
+   "record": "Fill in the table for each test. Write if the mix acted like a solid or like a liquid. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment you push a bowl of cornflour mix quickly and slowly and find out what it does each time. The mantle of the Earth is solid when an earthquake wave crosses it, and flows over a million years. This test shows that how long we push or watch can change the answer.",
+   "setup": [
+    {
+     "art": "A steel bowl of thick white mix on a tray with a spoon, a cup of cornflour and a small cup of water beside it.",
+     "caption": "1. Mix about 2 measures of cornflour with 1 of water, adding the water a spoon at a time."
+    },
+    {
+     "art": "A child's finger tapping fast on the surface of the mix, and the same finger pressing slowly into it.",
+     "caption": "2. Tap the surface fast. Then press a finger in slowly."
+    },
+    {
+     "art": "Two hands rolling a ball of the mix, and then the ball flattening and running down the palm over the bowl.",
+     "caption": "3. Roll a ball quickly. Then hold it still in your open hand."
+    },
+    {
+     "art": "A coin resting on the mix with a clock showing the time it takes to sink.",
+     "caption": "4. Rest a coin on the surface and time how long it takes to sink."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "Spread newspaper on the table. Put 1 cup of cornflour in the bowl. Add water a teaspoon at a time and stir. Stop when the mix is thick. It should crack if you poke it fast and run if you lift it slowly.",
+     "say": "We make a mix of about two cups of powder to one of water. If you could not touch it, would you call it a solid or a liquid?",
+     "kid": "Mix the cornflour and water. Add the water slowly.",
+     "adult": false,
+     "parent": "This takes patience. Add the water a spoon at a time. If the mix is too runny, add a spoon of powder. If it is too stiff, add a few drops of water. Do not add water again once the tests start."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask your child to guess whether the mix is a solid or a liquid, and what a fast tap will do. Write both guesses.",
+     "say": "Is it a solid or a liquid? What do you think will happen when you tap it fast? Why do you think so?",
+     "kid": "Guess if it is solid or liquid. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the mix a solid or a liquid, and why do you think so?",
+       "good": [
+        "A liquid, because it is made with water and it is runny when stirred.",
+        "A solid, because it feels hard if you hit it. Any guess with a reason is good."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. Say 'We will test it'."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Tap the surface fast with a flat finger, 3 times. Then press a finger slowly into the mix, 3 times. After each try, write what the mix did and how it felt.",
+     "say": "Tap it fast. Then press it slowly. What is the difference?",
+     "kid": "Tap fast, 3 times. Press slowly, 3 times. Write what happens.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the mix do when you tapped it fast, and what did it do when you pressed it slowly?",
+       "good": [
+        "A fast tap felt hard and the finger stayed on top. A slow press sank in.",
+        "It acted like a solid when quick and like a liquid when slow."
+       ]
+      }
+     ],
+     "parent": "A fast flat tap usually makes the surface feel hard. A slow press usually sinks in easily. If your mix does not do this, adjust it as the backup says."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Scoop a little mix and roll it fast between your palms to make a ball. Then hold your hand open over the bowl and keep it still. Do this 3 times.",
+     "say": "Roll it fast. What shape does it keep? Now stop. What happens?",
+     "kid": "Roll a ball fast. Then hold it still over the bowl.",
+     "adult": false,
+     "parent": "Do this over the bowl. The ball usually holds its shape while rolling. When you stop, it usually flattens and runs off the hand."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Lay a coin gently on the surface. Start the timer. Write how many seconds it takes to sink out of sight. Do this 3 times, and smooth the surface in between.",
+     "say": "The coin pushes down slowly all the time. How long will it take to sink?",
+     "kid": "Rest the coin on the mix. Time how long it takes to sink.",
+     "adult": false,
+     "parent": "Times vary with the mix. If the coin sinks at once, the mix is too wet. If it never sinks, add a few drops of water and stir. Keep the coin away from children under 5."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Look at the results table. Ask your child to say what a slow push and a fast push did. Then ask the think question. Scrape the mix into a bin and clean up.",
+     "say": "A quick push made it act like a solid. A slow push made it act like a liquid. What would that mean for something that is pushed for a million years?",
+     "kid": "Read your table. Say what the mix did. Clean up with a grown-up.",
+     "adult": false,
+     "think": "Mantle rock rings like a solid when an earthquake wave crosses it, and flows over a million years. Does the answer to 'solid or liquid' depend on how long you watch?",
+     "parent": "The mix is only a model. The mantle flows because it is hot and under great pressure. The mix flows slowly because its grains jam when pushed fast."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Mystery tubs: what is inside, without opening?",
+   "mins": 30,
+   "days": 1,
+   "question": "Four sealed tubs look the same. Can you tell what is inside each one without opening it, by lifting, shaking and listening?",
+   "predict": "Guess which tub holds water, which holds rice, which holds sand and which holds crumpled paper. Say why you think so.",
+   "fair_test": "All four tubs are the same kind, filled to the top and sealed. We lift each tub with the same hand, shake each one in the same gentle way 3 times, and tilt each one slowly. Only the filling is different. We test each tub three times, in a different order each time, because one try can be a fluke.",
+   "results_table": [
+    "Tub",
+    "Heaviness rank (1 is heaviest)",
+    "Sound when shaken",
+    "Feel when tilted",
+    "My guess",
+    "What was inside"
+   ],
+   "materials": [
+    {
+     "item": "4 identical plastic tubs or jars with lids, such as 500 millilitre containers",
+     "qty": 4
+    },
+    {
+     "item": "water to fill one tub",
+     "qty": 1
+    },
+    {
+     "item": "dry rice or dal to fill one tub",
+     "qty": 1
+    },
+    {
+     "item": "dry sand (or dry salt or dry soil) to fill one tub",
+     "qty": 1
+    },
+    {
+     "item": "crumpled paper to fill one tub",
+     "qty": 1
+    },
+    {
+     "item": "strong tape to seal the lids",
+     "qty": 1
+    },
+    {
+     "item": "labels or paper: A, B, C and D",
+     "qty": 1
+    },
+    {
+     "item": "a kitchen scale (optional, for a number check)",
+     "qty": 1
+    },
+    {
+     "item": "a second person to fill the tubs in secret",
+     "qty": 1
+    }
+   ],
+   "backup": "If you have no sand, use dry soil or salt. If you have no rice, use dal. If you cannot find four identical tubs, use four small steel katoris with plates taped on top as lids, and keep the same fill level. If two tubs sound alike, this is a real result. Use the heaviness to tell them apart.",
+   "cannot_tell": "This test shows that you can learn a lot about a hidden thing from outside clues. It cannot tell you everything. Rice and sand may sound alike when shaken, and you may need the weight too. What other test would help you tell them apart?",
+   "record": "Fill in the table for each tub. Write your guess before you look. Then open the tubs and write what was inside. Mark which guesses were right.",
+   "context": "In this experiment a grown-up fills four tubs in secret and you work out what is in each one without opening it. This is how scientists work on the inside of the Earth, which nobody can open.",
+   "setup": [
+    {
+     "art": "Four identical plastic tubs with lids taped shut and labelled A to D, on a table.",
+     "caption": "1. A grown-up fills four tubs in secret and tapes the lids shut. Label them A, B, C and D."
+    },
+    {
+     "art": "A child lifting two tubs, one in each hand, and comparing their weight.",
+     "caption": "2. Lift each tub with the same hand. Rank them from heaviest to lightest."
+    },
+    {
+     "art": "A child holding a tub next to the ear and shaking it gently, with sound lines.",
+     "caption": "3. Shake each tub 3 times and listen. Then tilt it slowly and feel."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "A second person fills the 4 tubs to the top in secret. One holds water, one rice, one sand and one crumpled paper. Seal each lid with tape. Label the tubs A to D in a mixed order, and write the secret on a slip of paper.",
+     "say": "The filler keeps the secret. The others must find out what is in each tub without opening it.",
+     "kid": "Fill the tubs in secret. Tape the lids. Label A to D.",
+     "adult": true,
+     "parent": "A grown-up can be the filler. Make sure the tubs are filled to the top, so there is little air. Seal the lids very well, as the water tub must not leak. If a child is alone, close your eyes while a grown-up mixes the order."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask your child to guess what each tub holds, and why. Write the guesses in the table before any testing.",
+     "say": "Look at the four tubs. They look the same. What do you think is inside each one?",
+     "kid": "Guess what is in each tub. Write your guesses.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which tub do you think holds water, and why?",
+       "good": [
+        "The heavy one that sloshes, because water moves when you shake it.",
+        "I do not know yet. Any guess with a reason is good."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. The tests will show."
+    },
+    {
+     "id": "s3",
+     "mins": 7,
+     "do": "Lift each tub with the same hand. Then rank the tubs from heaviest to lightest. Write the ranks in the table. If you have a scale, weigh each tub and write the number.",
+     "say": "Which tub is the heaviest? Which is the lightest? What might that tell you?",
+     "kid": "Lift each tub. Rank them from heaviest to lightest.",
+     "adult": false,
+     "parent": "Weights usually differ a lot: sand and water are heavy for their size, rice is lighter, and crumpled paper is lightest. A scale gives numbers, and lifting works too."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Shake each tub gently 3 times and listen. Write the sound. Then tilt each tub slowly and feel what moves inside. Write what you feel.",
+     "say": "What does each tub sound like? What do you feel when you tilt it?",
+     "kid": "Shake each tub and listen. Tilt it slowly and feel.",
+     "adult": false,
+     "parent": "Water usually sloshes as a lump. Rice usually rustles and runs. Sand usually hisses and shifts, and paper rustles and feels very light. Test each tub 3 times, in a different order each time."
+    },
+    {
+     "id": "s5",
+     "mins": 7,
+     "do": "Write your final guess for each tub. Then open the tubs together and write what was inside. Mark the right guesses. Then say which clue helped most.",
+     "say": "Which clue helped you most: the weight, the sound or the tilt? Which tubs were hard to tell apart?",
+     "kid": "Write your guesses. Open the tubs. Check them.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which clue helped most, and which tubs were hard to tell apart?",
+       "good": [
+        "The weight helped most. Rice and sand were hard to tell apart by sound.",
+        "The sloshing told me about the water. I used two clues together."
+       ]
+      }
+     ],
+     "think": "Nobody can open the Earth. What would be your clues for something inside it?",
+     "parent": "Put the rice and dal back in the kitchen and the sand in a pot. Pour the water on a plant."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Push waves and wiggle waves: two ways to send a shake",
+   "mins": 18,
+   "days": 1,
+   "context": "In this activity you send a push along a row of coins and a sideways wiggle along a rope. These are models of the two kinds of earthquake wave, and they show why one kind can cross a liquid and the other cannot.",
+   "materials": [
+    {
+     "item": "8 flat coins or carrom men, kept away from children under 5",
+     "qty": 8
+    },
+    {
+     "item": "2 rulers or 2 pencils to make a straight track",
+     "qty": 2
+    },
+    {
+     "item": "a skipping rope or a long strip of cloth, about 2 to 3 metres",
+     "qty": 1
+    },
+    {
+     "item": "a chair or table leg to tie one end to",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Draw the coin row and the rope. Draw an arrow for the direction the wave went, and an arrow for the direction the coins or the rope moved.",
+   "setup": [
+    {
+     "art": "Eight coins touching in a straight line between two rulers on a table, with a ninth coin about to hit the end.",
+     "caption": "1. Line up 8 coins, touching, between two rulers. Slide one more coin into the end."
+    },
+    {
+     "art": "A rope tied to a chair leg with a child flicking the free end sideways and a wave running along the rope.",
+     "caption": "2. Tie a rope to a chair. Flick the other end sideways once."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 7,
+     "do": "Lay 2 rulers about one coin-width apart on a flat table. Line up 8 coins between them, all touching. Slide a ninth coin into the end of the row. Watch which coin moves. Try 3 times.",
+     "say": "You gave a push at one end. What did the far end do? Did the coins in the middle move much?",
+     "kid": "Line up 8 coins. Slide a ninth into the end. Watch the far coin.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which coin moved, and what happened to the push?",
+       "good": [
+        "The last coin jumped, and the coins in the middle hardly moved. The push passed along.",
+        "The push travelled through the row, and the coins only passed it on."
+       ]
+      }
+     ],
+     "parent": "The last coin should leap away. The push is a squeeze that passes from coin to coin. This is the model for a P wave. Keep coins from children under 5."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Tie one end of the rope to a chair leg. Walk back until the rope is nearly straight. Flick the free end sideways once, quickly. Watch the wiggle run along the rope. Try 3 times.",
+     "say": "You flicked sideways. Which way did the wiggle go? Which way did each bit of rope move?",
+     "kid": "Tie the rope. Flick it sideways. Watch the wiggle run.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which way did the wiggle travel, and which way did the rope move?",
+       "good": [
+        "The wiggle went along the rope. The rope moved up and down, or from side to side.",
+        "The wiggle travelled forward and the rope moved across it."
+       ]
+      }
+     ],
+     "parent": "The rope wiggle is a model for an S wave, which shakes rock from side to side. A rope holds its shape, so it can pass on a sideways shake."
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Look at your two drawings. Ask your child what a liquid is like inside: do its parts stay in place or slide past each other? Then ask which kind of wave could cross a liquid.",
+     "say": "A liquid's parts slide past each other. Could a sideways wiggle run through it? Could a squeeze?",
+     "kid": "Look at your drawings. Think about a liquid. Which wave crosses it?",
+     "adult": false,
+     "think": "If an earthquake wave reaches the far side of the Earth, and only the squeeze arrives, what could be in the middle?",
+     "parent": "A liquid can be squeezed, so a P wave passes through it. Its parts slide past each other, so it cannot hold a sideways wiggle. That is why S waves stop at the liquid outer core."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Layers in a bottle: heavy things sink, light things float",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you pour honey, water and oil into one bottle and watch them settle into layers. It shows why heavy iron sank to the middle of the young Earth when it was hot and partly melted.",
+   "materials": [
+    {
+     "item": "a tall clear plastic bottle or cup",
+     "qty": 1
+    },
+    {
+     "item": "3 tablespoons of honey (or thick sugar syrup)",
+     "qty": 1
+    },
+    {
+     "item": "3 tablespoons of water coloured with a pinch of turmeric or a drop of food colour",
+     "qty": 1
+    },
+    {
+     "item": "3 tablespoons of cooking oil",
+     "qty": 1
+    },
+    {
+     "item": "a spoon",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Draw the bottle with its three layers and label each one. Write which layer was the densest and which was the lightest.",
+   "setup": [
+    {
+     "art": "A tall clear plastic cup with a layer of honey at the bottom, with a spoon pouring water down its inside wall.",
+     "caption": "1. Pour the honey in first. Then pour the coloured water slowly down the side of the cup."
+    },
+    {
+     "art": "The cup with three layers: gold honey, yellow water and clear oil on top.",
+     "caption": "2. Pour the oil on last. Look at the three layers."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 3,
+     "do": "Ask your child to guess the order of honey, water and oil from bottom to top. Draw the guess.",
+     "say": "Honey, water and oil are all liquids. If they sit in one bottle, which will be at the bottom? Which will be on top?",
+     "kid": "Guess the order from bottom to top. Draw it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "In what order do you think honey, water and oil will settle, and why?",
+       "good": [
+        "Honey at the bottom, then water, then oil, because honey is the thickest and heaviest.",
+        "Oil on top, because oil floats on water. Any guess with a reason is good."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. Mark the guesses on paper before pouring."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Pour the honey into the cup, without touching the sides. Hold a spoon against the wall and pour the coloured water slowly over its back, so it settles on the honey.",
+     "say": "Pour slowly. Does the water mix with the honey straight away, or does it sit on top?",
+     "kid": "Pour the honey in. Pour the water slowly over a spoon.",
+     "adult": false,
+     "parent": "Pour slowly and gently. If the water gets cloudy near the honey, that is normal. A little honey mixes in over time. If you have no honey, a thick sugar syrup works. A grown-up stirs 4 spoons of sugar into 2 spoons of warm tap water until clear, and lets it cool."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Pour the oil in the same way, over the back of the spoon. Look at the three layers. Write the order from bottom to top.",
+     "say": "What is at the bottom? What is on top? Was your guess right?",
+     "kid": "Pour the oil in. Look at the layers. Write the order.",
+     "adult": false,
+     "parent": "The usual order is honey at the bottom, water in the middle and oil on top. The layers stay for hours, and the edge between honey and water slowly blurs."
+    },
+    {
+     "id": "a2s4",
+     "mins": 2,
+     "do": "Ask your child to say how this is like the young Earth, and one way it is not.",
+     "say": "When the Earth was partly melted, the heavy iron sank to the middle. Which layer is like the iron? How is the bottle different from the Earth?",
+     "kid": "Say how the bottle is like the young Earth. Say one way it is not.",
+     "adult": false,
+     "think": "The Earth's layers formed from melted rock and iron. What stopped them from mixing again?",
+     "parent": "The bottle is a model. Honey, water and oil are not rock and iron, and the Earth's layers formed from molten material that later cooled."
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The Earth on a strip of paper: the layers drawn to scale",
+   "mins": 18,
+   "days": 1,
+   "context": "In this activity you draw the Earth's layers on a strip of paper, using 1 centimetre for each 500 kilometres. You find out how thin the crust is, and how far the deepest hole goes.",
+   "materials": [
+    {
+     "item": "a strip of paper about 15 centimetres long and 4 centimetres wide",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1
+    },
+    {
+     "item": "a pencil with a sharp point and 3 coloured pencils",
+     "qty": 1
+    }
+   ],
+   "record": "Keep the finished strip. Write below it the length you drew for each layer and how you worked it out.",
+   "setup": [
+    {
+     "art": "A paper strip with a ruler along it, a dot at the left end marked 'centre' and the number 12.8 cm at the right end.",
+     "caption": "1. Mark the centre of the Earth at the left end. The surface is 12.8 centimetres away."
+    },
+    {
+     "art": "The strip coloured in four sections with labels for inner core, outer core, mantle and crust, and a small dot labelled 'deepest hole'.",
+     "caption": "2. Colour in the layers. Mark the deepest hole near the surface end."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 3,
+     "do": "Draw a line along the strip. Make a mark at the left end and write 'centre'. Measure 12.8 centimetres from it and make a mark for the surface. This is 6,400 kilometres at 1 centimetre for each 500 kilometres.",
+     "say": "The Earth's radius is about 6,400 kilometres. If 1 centimetre stands for 500 kilometres, how long is the line?",
+     "kid": "Draw a line. Mark the centre. Mark the surface at 12.8 centimetres.",
+     "adult": false,
+     "parent": "6,400 ÷ 500 = 12.8. Check the working together."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Mark the edge of the inner core at 2.4 centimetres. Mark the edge of the outer core at 6.8 centimetres. Mark the edge of the mantle at about 12.7 centimetres. Colour each section a different colour and label it.",
+     "say": "The inner core is about 1,220 kilometres from the centre. How many centimetres is that? What about the outer core, which ends at about 3,400?",
+     "kid": "Mark the four layers. Colour them. Label them.",
+     "adult": false,
+     "parent": "1,220 ÷ 500 is about 2.4. The outer core ends about 3,400 kilometres from the centre, and 3,400 ÷ 500 = 6.8. The mantle ends about 6,350 kilometres out, which is about 12.7 centimetres. The crust is only about 0.1 centimetre."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "The crust is about 30 to 50 kilometres thick, so it is thinner than a pencil line. Draw one thin line at the surface for it. Now find 12 kilometres, the deepest hole. How many centimetres is that?",
+     "say": "The deepest hole is about 12 kilometres. How long is it on your strip? Is it more or less than the width of your pencil point?",
+     "kid": "Draw the crust as one line. Work out the length of the deepest hole.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How long is the deepest hole on your strip, and what does that tell you?",
+       "good": [
+        "12 ÷ 500 is about 0.02 centimetres. It is smaller than a pencil point. So people have only scratched the surface.",
+        "It is too small to draw. It is a tiny fraction of the way to the centre."
+       ]
+      }
+     ],
+     "parent": "12 ÷ 500 = 0.024 centimetres, which is about a quarter of a millimetre. Say that this is smaller than the point of the pencil."
+    },
+    {
+     "id": "a3s4",
+     "mins": 5,
+     "do": "Look at the finished strip. Ask your child which layer is the biggest, and what the strip says about how much of the Earth people have seen.",
+     "say": "Which layer is the thickest on your strip? How much of the strip have people ever touched?",
+     "kid": "Look at your strip. Which layer is thickest? How much have we seen?",
+     "adult": false,
+     "think": "If nobody has seen below the crust, how can we say anything about the layers?",
+     "parent": "The mantle is the thickest. We know the rest from clues: waves, weight, space stones and compasses."
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A slow speed you can measure: your fingernail and India",
+   "days": 22,
+   "mins": 40,
+   "context": "In this project you measure how fast a fingernail grows over three weeks, and work out its speed in centimetres a year. You compare it with the speed of India as it moves into Asia and with the slow flow of the mantle.",
+   "materials": [
+    {
+     "item": "a fine permanent marker or a dot of nail polish, to mark one nail",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1
+    },
+    {
+     "item": "a magnifying glass (optional)",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a calendar or the date on a phone",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Mark a tiny dot on one nail near the base. Measure from the edge of the skin to the dot. Write the date and the number."
+    },
+    {
+     "day": 8,
+     "mins": 5,
+     "what": "Measure from the skin edge to the same dot. Write the date and the number."
+    },
+    {
+     "day": 15,
+     "mins": 5,
+     "what": "Measure again in the same way. Write the date and the number."
+    },
+    {
+     "day": 22,
+     "mins": 20,
+     "what": "Measure for the last time. Work out the growth and the speed. Compare with India."
+    }
+   ],
+   "record": "Make a table with four rows: day, date, and the distance from the skin edge to the dot in millimetres. Add a line for the growth since day 1 and the speed in millimetres a day.",
+   "setup": [
+    {
+     "art": "A fingertip with a tiny dot of nail polish near the base of the nail and a ruler laid beside it.",
+     "caption": "1. Put a tiny dot on the nail near its base. Measure from the skin edge to the dot."
+    },
+    {
+     "art": "A table in a notebook with four rows for days 1, 8, 15 and 22.",
+     "caption": "2. Write each measurement and the date in a table."
+    },
+    {
+     "art": "A strip of paper with a short line for the nail's speed and a very long line for India's speed.",
+     "caption": "3. Compare your nail's speed with India's speed."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "On day 1, put a tiny dot of marker or polish in the middle of one nail, near the base. Measure the distance from the edge of the skin to the dot, with the ruler held flat. Write the date and the distance to the nearest half millimetre.",
+     "say": "Fingernails grow all the time, but too slowly to see. If the dot moves away from the skin, how will you know how far it went?",
+     "kid": "Put a dot on a nail. Measure from the skin to the dot. Write it down.",
+     "adult": false,
+     "parent": "Use the same nail each time. Measure to the nearest half millimetre and write the day number. A magnifying glass helps. If the dot washes off, put a new dot on the same day, measure it, and use it as a new start."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "On day 8 and on day 15, measure again in exactly the same way. Write the date and the distance. Do not worry if you cannot see a change. A nail grows about a tenth of a millimetre a day, and a ruler may not show it week by week.",
+     "say": "Does the number get bigger? By how much each week?",
+     "kid": "Measure on day 8 and day 15. Write the numbers.",
+     "adult": false,
+     "parent": "Missed a day? Measure the next day and write the real date. Work out the speed from the actual number of days between readings. A nail usually grows about 3 millimetres a month, but this varies from person to person. Readings can be off by half a millimetre. That is part of the result."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "On day 22, measure for the last time. Subtract the day 1 number from the day 22 number. Divide by 21 to get the growth in millimetres a day. Multiply by the 365 days in a year, and divide by 10, to get centimetres a year. Compare with India's speed of about 5 centimetres a year.",
+     "say": "How fast does your nail grow in centimetres a year? Is that faster or slower than India?",
+     "kid": "Measure for the last time. Work out your nail's speed in centimetres a year.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How does your nail's speed compare with India's speed, and why can you not see either one move?",
+       "good": [
+        "My nail grows a few centimetres a year, which is a similar size to India's 5 centimetres.",
+        "Both are too slow to see in a day. You can only see them over weeks, or over years."
+       ]
+      }
+     ],
+     "think": "If your nail kept this speed for a million years, how far would it grow? How far would India move at 5 centimetres a year?",
+     "parent": "An example: 2 millimetres in 21 days is about 0.1 millimetre a day, which is about 3.5 centimetres a year. A million years at 5 centimetres a year is 50 kilometres. Do not worry if your answer is higher or lower. The point is that it is the same size as the speed of plates, a few centimetres a year."
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Build a seismograph: tell a gentle shake from a strong one",
+   "mins": 40,
+   "context": "In this challenge you build a seismograph from things at home. It draws a line on paper when the table shakes, so you can compare a gentle shake with a strong one. Scientists use the same idea to record earthquakes that start thousands of kilometres away.",
+   "problem": "Build a device that draws a line on paper when a table shakes, so that a gentle tap and a strong tap leave different marks. Your device should have a heavy part that stays almost still while the base shakes. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home. No electricity, and no phone app made for earthquakes.",
+    "The heavy part must hang free, so that it can stay still when the base moves.",
+    "The pen must touch the paper only lightly, or it will drag the weight along.",
+    "Test your device at least 3 times with a gentle tap and 3 times with a strong tap on the table's edge.",
+    "Never shake the table so hard that things fall off it."
+   ],
+   "materials": [
+    "a stiff board, a tray or a large book to be the base, and a long strip of paper",
+    "a cardboard carton or 2 sticks and strong tape, to make a frame that stands up on the base",
+    "a 500 millilitre plastic bottle half full of water or sand, to be the heavy weight",
+    "about 40 centimetres of string and a thin marker pen",
+    "scissors (for a grown-up) and sticky tape",
+    "a table and paper to record your results"
+   ],
+   "setup": [
+    {
+     "art": "A board with a cardboard frame standing at one end and a strip of paper taped flat along the board.",
+     "caption": "1. Make a frame on the base board. Tape a paper strip along the board."
+    },
+    {
+     "art": "A water bottle hanging from the top of the frame by a string, with a marker pen taped to its bottom touching the paper.",
+     "caption": "2. Hang the bottle from the frame. Tape a pen to its bottom so the tip touches the paper lightly."
+    },
+    {
+     "art": "A child tapping the edge of the table while another child pulls the paper strip slowly under the pen, drawing a wavy line.",
+     "caption": "3. Pull the paper slowly under the pen. Tap the table gently, and then hard."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Build the frame on the base board from the carton or sticks and tape. An arm should stick out over the board. A grown-up does any cutting. Tape the paper strip flat along the board under the arm.",
+     "say": "A seismograph needs a heavy part that stays still. How will you make it hang freely from the frame?",
+     "kid": "Build a frame on the board. Tape the paper strip under the arm.",
+     "adult": true,
+     "parent": "A grown-up cuts the carton if needed. The frame must stand firmly on the base board, so that the board and the frame move as one."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Tie the string to the bottle's neck and hang the bottle from the arm. It should hang just above the paper. Tape the marker to the bottom of the bottle so that its tip touches the paper very lightly. Check that the bottle hangs free and still.",
+     "say": "If the table shakes, the frame moves, but the heavy bottle tends to stay put. What will the pen do?",
+     "kid": "Hang the bottle. Tape on the pen. Make it touch the paper lightly.",
+     "adult": false,
+     "parent": "Add water or sand to the bottle if it swings too easily. A heavier weight stays still better. The pen should only just touch. If it digs into the paper, raise the string."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Ask a helper to pull the paper strip slowly and steadily under the pen. At the same time, tap the edge of the table gently, 3 times. Then do the same with a strong tap, 3 times. Look at the lines.",
+     "say": "Did the gentle tap and the strong tap make different lines? How are they different?",
+     "kid": "Pull the paper. Tap gently. Then tap hard. Compare the lines.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How do the lines from the gentle tap and the strong tap differ?",
+       "good": [
+        "The strong tap made wiggles that were taller or wider.",
+        "A gentle tap made small wiggles, and a hard tap made big wiggles."
+       ]
+      }
+     ],
+     "parent": "You may only get a straight line at first. Tap harder, or hang the bottle lower. Expect to need several tries. If the bottle swings wildly, tape a card to the string to slow it. A messy first try is normal."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Improve your device. Change one thing, such as the weight, the string length or how light the pen touches. Test again with the same gentle and strong taps. Write what changed.",
+     "say": "What one change made the lines clearer? Why do you think so?",
+     "kid": "Change one thing. Test again. Write what changed.",
+     "adult": false,
+     "parent": "Change only one thing at a time. If you change three things, you cannot tell which one helped."
+    },
+    {
+     "id": "ch1s5",
+     "mins": 8,
+     "do": "Compare your results in a table: the change you made, the gentle line, the strong line. Ask your child to say how a real seismograph is the same and how it is different.",
+     "say": "A real seismograph records waves from far away. What would you need to improve to record a very small shake?",
+     "kid": "Compare your tests. Say how a real seismograph is like yours.",
+     "adult": false,
+     "think": "A real seismograph must stay still while the whole Earth moves. Where is the still point on the Earth?"
+    }
+   ],
+   "general": [
+    "Hang a heavy weight from a frame and let a pen on the weight draw on paper that is fixed to the shaking base.",
+    "Make the pen longer with a stick, so a tiny shake makes a bigger mark.",
+    "Stand a cup of water on the base and watch the ripples, and compare a gentle tap with a strong one."
+   ],
+   "creative": [
+    "Film the hanging weight with a phone camera, and replay the video slowly to measure how far the base moved while the weight stood still.",
+    "Put a tray of dry rice on the base and look at how far the grains jump for a gentle tap and a strong tap.",
+    "Tape a mirror to the weight and shine a torch on it, so the spot on the wall swings far for a tiny movement."
+   ],
+   "your_turn": "Design your own way to show a tiny shake of the table. What did you change that made the marks clearer? How could you tell a shake that lasts a long time from one that is short?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Layers, heat and waves (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks three things. You name the layers of the Earth, say how far people have been, and say how the two kinds of wave behave.",
+   "items": [
+    {
+     "t": "order",
+     "p": "Put the Earth's layers in order, from the surface to the centre.",
+     "a": [
+      "Crust",
+      "Mantle",
+      "Outer core",
+      "Inner core"
+     ],
+     "why": "The crust is the thin outer shell. Below it lie the thick mantle, then the liquid outer core, then the solid inner core at the centre.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Someone has drilled a hole all the way to the centre of the Earth.",
+     "a": false,
+     "why": "False. The deepest hole is only about 12 kilometres deep, and the centre is about 6,400 kilometres down.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "On a model where 1 millimetre stands for 1 kilometre, how many millimetres deep is a 12 kilometre hole?",
+     "a": "12",
+     "why": "1 millimetre for each kilometre gives 12 millimetres. On this model the Earth is 6,400 millimetres, or 6.4 metres, to the centre, so the hole is a small scratch.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "P wave or S wave? Sort each fact.",
+     "cats": [
+      "P wave",
+      "S wave"
+     ],
+     "items": [
+      [
+       "squeezes the rock along its path",
+       "P wave"
+      ],
+      [
+       "shakes the rock from side to side",
+       "S wave"
+      ],
+      [
+       "can pass through a liquid",
+       "P wave"
+      ],
+      [
+       "stops where a liquid begins",
+       "S wave"
+      ],
+      [
+       "arrives first at a station",
+       "P wave"
+      ]
+     ],
+     "a": "as given",
+     "why": "P waves are the faster squeeze and pass through solids and liquids. S waves are the slower sideways shake and pass only through solids.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each layer to what it is like.",
+     "pairs": [
+      [
+       "Crust",
+       "A thin outer shell of rock"
+      ],
+      [
+       "Mantle",
+       "Thick hot rock that flows very slowly"
+      ],
+      [
+       "Outer core",
+       "Liquid metal"
+      ],
+      [
+       "Inner core",
+       "A solid ball of metal"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each layer is different in what it is made of and how it behaves. The only liquid layer is the outer core.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Station A records the first wave 4 minutes after an earthquake. Station B records it after 12 minutes. Which is probably nearer?",
+     "opts": [
+      "Station B",
+      "Station A",
+      "They are equally far"
+     ],
+     "a": 1,
+     "why": "Waves take time to travel, so the station that records them first is usually the nearer one. The gap between waves at one station also shows its distance.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Hot mantle rock turns over by ____: hot rock rises and cooler rock sinks.",
+     "a": [
+      "convection"
+     ],
+     "why": "This slow turning over is called convection. It moves the rock a few centimetres a year.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Mantle rock is hot and under great pressure. What happens to it over millions of years?",
+     "opts": [
+      "It flows very slowly",
+      "It sets harder and harder",
+      "It stays perfectly still"
+     ],
+     "a": 0,
+     "why": "Hot rock under steady pressure creeps, one tiny shift at a time. Over millions of years this moves continents.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Nobody has a sample of the core. Give one clue that the core is mostly iron.",
+     "a": "A good answer names one clue. The Earth is heavier than its surface rocks, so something dense is inside. Or some meteorites are iron and nickel. Or the compass shows moving metal inside the Earth.",
+     "why": "The three clues come from different places, so together they are strong evidence.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a slice through the Earth. Label the four layers and mark which one is liquid.",
+     "a": "A circle with four rings or sections labelled crust, mantle, outer core and inner core. The outer core is marked as liquid.",
+     "why": "The layers are in this order from the outside, and the outer core is the only liquid one.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "A country can pay for one project: one very deep drill hole, or 100 more seismographs. Which should it pick?",
+     "views": [
+      {
+       "who": "A drilling engineer (an imagined view)",
+       "says": "A drill brings up real rock. The deepest hole gave surprises that no wave could show."
+      },
+      {
+       "who": "A seismologist (an imagined view)",
+       "says": "Seismographs scan the whole Earth, including places no drill can reach, for far less money."
+      }
+     ],
+     "ask": "Which would you pick for learning about the whole Earth? Which would you pick for learning what rock is made of at 12 kilometres?",
+     "a": "Answers vary. A strong answer says seismographs show the whole inside, and a drill shows one place in great detail. Both kinds of evidence help.",
+     "why": "A hole shows rock directly but only in one place. Waves cover the whole Earth but need to be read. Scientists use both.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A solid can never flow.",
+     "a": false,
+     "why": "False. A glacier is solid ice and still flows down a valley. Mantle rock is solid and flows over millions of years.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "India moves about 5 centimetres a year. How many metres does it move in 100 years?",
+     "a": "5",
+     "why": "5 centimetres × 100 years = 500 centimetres, which is 5 metres.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which question about the deep Earth is still open?",
+     "opts": [
+      "Does the Earth have a core?",
+      "Is the outer core liquid?",
+      "What lighter substance is mixed in with the core's iron?"
+     ],
+     "a": 2,
+     "why": "The core and its liquid outer part are well supported by waves. The lighter part of the core is still debated, and tests at the pressure of the core are very hard.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why must cool air be pumped down very deep mines?",
+     "opts": [
+      "Mines have no air at all",
+      "The rock gets hotter the deeper you go",
+      "Miners get tired of the dark"
+     ],
+     "a": 1,
+     "why": "The temperature of rock rises with depth. In the deep levels of some mines it is hot enough to burn a hand.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Waves, iron and moving plates (stretch)",
+   "tier": "stretch",
+   "mins": 28,
+   "context": "This sheet asks you to use the clues in new places: reading waves, explaining the compass, and thinking about what moves the plates.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "P waves reach a station before S waves. What does that tell you?",
+     "opts": [
+      "P waves start before S waves",
+      "S waves were blocked by a liquid",
+      "P waves travel faster than S waves"
+     ],
+     "a": 2,
+     "why": "Both waves start at the same time at the earthquake. The P wave arrives first because it is faster, not because it started earlier.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "P waves can cross the liquid core, but they bend and slow down as they enter it.",
+     "a": true,
+     "why": "True. A liquid can be squeezed, so P waves pass through. The change of material makes them bend and slow, which is another clue about where the core begins.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Lumps of iron and nickel that fall from space are a clue about the Earth's ____.",
+     "a": [
+      "core"
+     ],
+     "why": "Scientists think such lumps are pieces of the cores of small worlds that broke apart. So they hint that a core is made of iron and nickel.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Heat destroys the magnetism of iron. So why can the hot core give the Earth a magnetic field?",
+     "opts": [
+      "The field comes from moving liquid iron, not a fixed magnet",
+      "The core is cooler than the mantle",
+      "Heat helps magnets last longer"
+     ],
+     "a": 0,
+     "why": "Moving liquid iron carries electric currents, and currents make magnetism. A fixed magnet would not survive the heat.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order to show how mantle rock turns over.",
+     "a": [
+      "Rock near the core is heated",
+      "It becomes lighter and slowly rises",
+      "It cools near the top",
+      "It becomes denser and slowly sinks"
+     ],
+     "why": "Heat comes first. Hot rock is lighter and rises. At the top it cools, becomes denser and sinks, and the loop starts again.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each clue to what it tells us.",
+     "pairs": [
+      [
+       "S waves stop at the middle",
+       "Part of the core is liquid"
+      ],
+      [
+       "The Earth is heavier than its rocks",
+       "Something dense lies inside"
+      ],
+      [
+       "A compass needle turns",
+       "Moving metal lies in the core"
+      ],
+      [
+       "Diamonds come up in kimberlite",
+       "The mantle is deep, hot rock"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each clue is a different kind of evidence, and each points to one feature of the inside of the Earth.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why do scientists need seismographs all around the world, and not just one?",
+     "a": "A good answer says that arrival times at many stations show how fast waves travelled and from which direction, like a scan from many angles. One station cannot find where the earthquake was or map the inside.",
+     "why": "A scan of a body uses beams from many directions. The same is true for a scan of the Earth with waves.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Was it measured directly, or worked out from clues?",
+     "cats": [
+      "Measured directly",
+      "Worked out from clues"
+     ],
+     "items": [
+      [
+       "the temperature at the bottom of a deep mine",
+       "Measured directly"
+      ],
+      [
+       "the thickness of the liquid outer core",
+       "Worked out from clues"
+      ],
+      [
+       "a diamond brought up by a volcano",
+       "Measured directly"
+      ],
+      [
+       "the size of the inner core",
+       "Worked out from clues"
+      ],
+      [
+       "India's movement seen by satellites",
+       "Measured directly"
+      ]
+     ],
+     "a": "as given",
+     "why": "We can touch rock and measure temperature in a mine or a hole. The deep layers are known only from waves and other clues.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which result would support the idea that sinking plate edges pull plates along?",
+     "opts": [
+      "Plates with no sinking edge move fastest",
+      "Plates with long sinking edges move fastest",
+      "All plates move at exactly the same speed"
+     ],
+     "a": 1,
+     "why": "If pull from sinking edges drives the plates, the plates with the longest sinking edges should move fastest. Scientists found this match, although they still argue about what else matters.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a plate edge sinking into the mantle. Use an arrow to show the pull on the rest of the plate.",
+     "a": "A slab bending down into the mantle at one end, with an arrow along the plate pointing towards the sinking edge.",
+     "why": "The cold, dense edge sinks and drags the rest of the plate after it, like a cloth sliding off a table.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "India moved at about 15 centimetres a year for a time. How many kilometres is that in 1 million years?",
+     "a": "150",
+     "why": "15 centimetres × 1,000,000 years = 15,000,000 centimetres. 100,000 centimetres make a kilometre, so 15,000,000 ÷ 100,000 = 150 kilometres.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is a cornflour mix a good model of the mantle?",
+     "views": [
+      {
+       "who": "A teacher who uses the mix (an imagined view)",
+       "says": "It shows that one material can act as a solid when pushed fast and as a liquid when pushed slowly."
+      },
+      {
+       "who": "A geologist (an imagined view)",
+       "says": "It flows for a different reason. Its grains jam, and the mantle flows because it is hot and under pressure."
+      }
+     ],
+     "ask": "What does the model show well? What would you warn a friend not to believe from it?",
+     "a": "Answers vary. A strong answer says the mix shows that solid or liquid can depend on speed. It also warns that the mantle flows because of heat and pressure, so the model is only a likeness.",
+     "why": "A model can show one idea well and mislead about another. Saying where it stops working is part of using it well.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "The Earth's magnetic field comes from a fixed iron magnet in the middle.",
+     "a": false,
+     "why": "False. The inside is far too hot to keep a fixed magnet. The field comes from moving liquid iron in the outer core.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which would sink if oceanic crust and continental crust were pushed together?",
+     "opts": [
+      "The continental crust, because it is thick",
+      "Neither, they both stay level",
+      "The oceanic crust, because it is denser"
+     ],
+     "a": 2,
+     "why": "Oceanic crust is thin, dark and dense, and old ocean floor sinks back into the Earth. Continental crust is light and stays on top.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "What is the best way to find out if India is still moving?",
+     "opts": [
+      "Measure its position with satellites over several years",
+      "Look at an old map of India",
+      "Ask which way the wind blows"
+     ],
+     "a": 0,
+     "why": "Satellites can measure the position of a place very exactly. If it shifts a little each year, the plate is moving.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty claims and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to follow clues, to spot a faulty argument and to ask questions that nobody has answered yet.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Faint P waves arrive where a wholly liquid core would send none. What could explain them?",
+     "opts": [
+      "A second earthquake started there",
+      "A solid ball inside the liquid bounced them",
+      "The mantle is hollow there"
+     ],
+     "a": 1,
+     "why": "Waves bounce off a hard surface. A solid inner core inside the liquid one would send faint P waves into that region.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If two groups of scientists disagree about the core's lighter part, one of them must be careless.",
+     "a": false,
+     "why": "False. The tests at the pressure of the core are very hard, and careful groups can get different results. More tests are needed.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "Suppose S waves go 3 kilometres each second. A station 600 kilometres away gets an S wave ____ seconds after the earthquake.",
+     "a": [
+      "200"
+     ],
+     "why": "600 ÷ 3 = 200 seconds. If P waves go 6 kilometres each second, they arrive after 100 seconds, so the gap tells how far away the earthquake was.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "The core is a little lighter than pure iron would be. What do scientists conclude?",
+     "opts": [
+      "Iron is not in the core",
+      "The clues cannot be trusted",
+      "Something lighter is mixed in with the iron"
+     ],
+     "a": 2,
+     "why": "Several clues agree on iron. A small difference in density points to a lighter substance mixed in. It does not undo the other clues.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Nobody can visit the core. Write two ways to check a claim about it.",
+     "a": "A good answer names two ways. Examples are new earthquake records from more stations, squeezing iron in a lab to the pressure of the core, computer models, or studying meteorites.",
+     "why": "A claim is stronger when it passes tests from several directions.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of India's journey in order, earliest first.",
+     "a": [
+      "India is joined to Africa, Antarctica and Australia",
+      "India breaks away and moves north across an ocean",
+      "India meets Asia and the sea floor is squeezed up",
+      "The Himalayas rise and keep rising slowly"
+     ],
+     "why": "India was once part of Gondwana. It then moved north, collided with Asia, and the squeezed sea floor became mountains that are still rising.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each idea about what moves the plates to its picture.",
+     "pairs": [
+      [
+       "Belt idea",
+       "Mantle currents carry the plates along"
+      ],
+      [
+       "Cloth idea",
+       "Sinking edges pull the plates along"
+      ],
+      [
+       "Column idea",
+       "Narrow columns of hot rock push up from deep down"
+      ]
+     ],
+     "a": "as given",
+     "why": "Scientists still argue about how much each one matters. Each fits some of the evidence.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A scientist says the Earth is slowly growing bigger. Which observation argues against this?",
+     "opts": [
+      "Old ocean floor is seen sinking back into the mantle",
+      "Continents seem to fit like jigsaw pieces",
+      "Volcanoes still erupt in many places"
+     ],
+     "a": 0,
+     "why": "If old ocean floor sinks as fast as new floor forms, the Earth does not need to grow. The jigsaw fit and the volcanoes do not argue either way.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw the Earth with an earthquake on one side. Show where P waves arrive and where S waves are missing.",
+     "a": "A circle with a dot for the earthquake on one side. Wave paths go through the circle. P waves reach the far side. A shaded region on the far side shows where no S waves arrive.",
+     "why": "The liquid core stops S waves and leaves a shadow on the far side.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Is it fair to say 'the Earth's core is iron' as a plain fact?",
+     "views": [
+      {
+       "who": "A teacher of science (an imagined view)",
+       "says": "Yes. Three separate clues agree, and a short plain statement is easiest to remember."
+      },
+      {
+       "who": "A core researcher (an imagined view)",
+       "says": "Not quite. About a tenth of the core is something lighter, so we should say mostly iron."
+      }
+     ],
+     "ask": "Which sentence would you put in a book? What would you add to make it fair?",
+     "a": "Answers vary. A strong answer prefers 'mostly iron, with some nickel and a lighter part not yet known'. It says what is solid and where it ends.",
+     "why": "A simple sentence is easy to read, but it may claim more than the evidence supports. Saying where knowledge ends is part of being truthful.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Weight of the Earth, iron meteorites, S-wave shadow, compass needle.",
+     "a": "The S-wave shadow, because it is the clue that the outer core is liquid. The other three are clues that the core is mostly iron.",
+     "why": "Three different clues point to iron. The S-wave shadow points to a liquid layer.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A wave goes 6 kilometres each second. How many minutes does it take to cross 12,000 kilometres?",
+     "a": "about 33",
+     "why": "12,000 ÷ 6 = 2,000 seconds, and 2,000 ÷ 60 is about 33 minutes. Real waves take about 20 minutes, because they go faster in the denser rock deeper down.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Write one question about the inside of the Earth that nobody can answer yet. How might a scientist start to find out?",
+     "a": "A good answer names a real open question. One example is what the two huge regions at the base of the mantle are. It also gives one way to start, such as more stations or a lab test.",
+     "why": "Asking an open question and a way to start is how science grows.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "India moves about 5 centimetres a year. In 20 years it has moved about 1 metre.",
+     "a": true,
+     "why": "True. 5 centimetres × 20 = 100 centimetres, which is 1 metre.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Scientists slice the Earth in two ways: by what it is made of, and by how it behaves. Why two ways?",
+     "a": "A good answer says that the first way gives crust, mantle and core, by material. The second gives a stiff outer shell broken into plates, sitting on softer rock that flows. Each answers a different question.",
+     "why": "The crust and the cold top of the mantle behave as one stiff shell, though they are different materials.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A volcano carries up a lump of rock from far below the crust. Which layer did it most likely come from?",
+   "opts": [
+    "The outer core",
+    "The inner core",
+    "The mantle"
+   ],
+   "a": 2,
+   "why": "Some volcanoes tear off lumps of mantle rock on the way up. The cores are far deeper and are metal, and nothing from them has been carried to the surface.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which is the best reason no one can drill to the centre of the Earth?",
+   "opts": [
+    "It is very far, and deep rock is hot and soft",
+    "The centre is hollow, so a drill would fall",
+    "Drills cannot cut through any rock"
+   ],
+   "a": 0,
+   "why": "The centre is thousands of kilometres down, and the rock gets hotter with depth until it softens and closes the hole. The Earth is not hollow, and drills do cut rock.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "How do scientists learn about parts of the Earth that no one can reach?",
+   "opts": [
+    "By sending people down in strong capsules",
+    "From clues, such as waves that travel through it",
+    "By guessing, since no facts can be found"
+   ],
+   "a": 1,
+   "why": "Earthquake waves, the weight of the planet, space stones and compasses are all clues we can measure. Many different clues agreeing is far from guessing.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "After a big earthquake, stations on the far side record P waves but no S waves. What does that suggest?",
+   "opts": [
+    "Something liquid lies in the middle",
+    "The waves were too weak to travel that far",
+    "The middle of the Earth is hollow"
+   ],
+   "a": 0,
+   "why": "S waves cannot cross a liquid, and P waves can. If the waves were only weak, the P waves would fade too. A hollow Earth would be lighter than the Earth really is.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why can P waves cross a liquid, but S waves cannot?",
+   "opts": [
+    "P waves are stronger than S waves",
+    "S waves travel only through the air",
+    "A liquid can be squeezed, but cannot hold a sideways shake"
+   ],
+   "a": 2,
+   "why": "A P wave is a squeeze, which a liquid can pass on. An S wave is a sideways shake, and a liquid's parts slide past each other and do not spring back.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Some stones that fall from space are mostly iron and nickel. Why does this help us guess the core's metal?",
+   "opts": [
+    "They prove the core is made of iron",
+    "They may be pieces of the cores of small broken worlds",
+    "Space stones are made from the Earth's core"
+   ],
+   "a": 1,
+   "why": "Small worlds that broke apart may have had iron cores like ours, so the stones are a hint. They are not proof by themselves, which is why other clues are needed.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Three separate clues say the core is mostly iron. Why does that make scientists more sure?",
+   "opts": [
+    "One clue can fool you, but unlike clues rarely agree by chance",
+    "Each clue alone is already certain",
+    "Three clues are a vote, and three beats two"
+   ],
+   "a": 0,
+   "why": "A single clue may have another explanation. When clues of very different kinds point the same way, a shared mistake becomes much less likely.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A glacier is solid ice, yet it slowly flows down a valley. What does this suggest about mantle rock?",
+   "opts": [
+    "Flowing rock must be liquid, not solid",
+    "The mantle is made of ice",
+    "A solid can flow when pushed for a very long time"
+   ],
+   "a": 2,
+   "why": "A solid can creep over long times and break or ring over short ones. The mantle is solid to an earthquake wave and flows over millions of years.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "What makes solid mantle rock turn over slowly?",
+   "opts": [
+    "The pull of the Moon on the rock",
+    "Heat: hot rock rises and cooler rock sinks",
+    "Rain soaking into the ground"
+   ],
+   "a": 1,
+   "why": "Rock near the core is hotter and lighter, so it rises. Rock near the top cools and becomes denser, so it sinks. This is convection.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Rock at the top of a mountain holds fossils of sea animals. What is the best explanation?",
+   "opts": [
+    "The rock was once sea floor and was pushed up",
+    "Floods carried the fossils to the top",
+    "Sea animals climbed the mountain to live there"
+   ],
+   "a": 0,
+   "why": "Layers of sea-floor mud can be squeezed and lifted when two plates collide. Animals do not climb mountains to leave fossils, and floods cannot lift rock into the layers.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "The rocks and fossils of India match those of Africa and Australia. What does this suggest?",
+   "opts": [
+    "Birds carried rocks between them",
+    "The animals swam across each year",
+    "The lands were once joined as one"
+   ],
+   "a": 2,
+   "why": "Matching rocks and fossils across oceans point to lands that were once together. Living beings do not carry rocks and fossils into matching layers.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these do scientists still argue about?",
+   "opts": [
+    "Whether the outer core is liquid",
+    "What the two huge regions at the base of the mantle are",
+    "Whether S waves can cross a liquid"
+   ],
+   "a": 1,
+   "why": "Every large earthquake has confirmed the liquid outer core. The two huge regions slow the waves down, but nobody knows what they are made of.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A scientist says: 'We do not yet know what lighter substance is mixed into the core.' What does this show?",
+   "opts": [
+    "Saying plainly what is unknown is part of good science",
+    "She is not a real expert",
+    "The whole idea of a core is wrong"
+   ],
+   "a": 0,
+   "why": "The core's iron is well supported, and its lighter part is not known. Naming what is unknown shows where more questions can be asked.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "India has a national network of seismographs that records earthquakes and posts their size and place soon after. Look up the earthquake map for your state and see which zone you live in.",
+  "Building rules in India give each region an earthquake zone, and buildings in higher zones need stronger frames. Look at a tall building near you and notice how its frame is built.",
+  "Companies searching for oil and gas, such as ONGC, send shakes into the ground and record how the waves come back. This is the same idea as using earthquake waves to see inside the Earth.",
+  "The compass in a phone senses the Earth's magnetic field to show north. Open the compass app and turn slowly, and notice how it changes.",
+  "At hot springs such as Manikaran in Himachal Pradesh, water heated by hot rock below comes out of the ground. Pilgrims there cook rice in the hot water.",
+  "Diamonds from the mines of Panna in Madhya Pradesh came up from deep in the mantle in a rock called kimberlite. A cut diamond is a small piece of the deep Earth."
+ ],
+ "spotted": [
+  {
+   "text": "Knock on a watermelon, a coconut or a door. Notice which sounds dull and which rings, and what that tells you about the inside.",
+   "art": "A child knocking on a watermelon with two knuckles and listening."
+  },
+  {
+   "text": "Hold a fist-sized stone in one hand and a similar-sized lump of wood or a plastic ball in the other. Notice which feels heavier for its size.",
+   "art": "A child with a stone in one hand and a wooden block in the other, weighing them."
+  },
+  {
+   "text": "On a walk or a bus ride, look at the rock in a wall, a hill or a quarry. Notice if it is light and speckled like granite or dark and fine like basalt.",
+   "art": "A roadside cutting with grey speckled rock on one side and dark rock on the other."
+  },
+  {
+   "text": "Hold a phone compass away from metal, and then close to a steel almirah or a fridge. Notice how the needle swings when metal is near.",
+   "art": "A phone compass near a steel almirah with the needle pointing off course."
+  },
+  {
+   "text": "When a heavy truck or a train passes near your home, put your hand flat on the floor or a wall. Notice the small shake that has travelled through the ground to you.",
+   "art": "A hand on a wall with small wave lines, and a truck passing on the road outside."
+  },
+  {
+   "text": "Look at a map of India and trace the line of the Himalayas along the north. Notice how the mountains curve where India meets Asia.",
+   "art": "A map of India with the Himalayas traced in a curved line and an arrow pointing north."
+  }
+ ],
+ "ask_kids": [
+  "How can the sound of a knock tell you what is inside a melon or a door? What other clues could you use?",
+  "What do you know today that you learned only from clues, and never saw yourself?",
+  "What did the cornflour mix do when you hit it, and what did it do when you touched it gently?",
+  "If you could ask the Earth one question, what would it be, and how could you find an answer?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the rock stay home from the party?",
+   "a": "It did not want to be taken for granite!"
+  },
+  {
+   "j": "Why did the mantle go to see a counsellor?",
+   "a": "It was under too much pressure."
+  },
+  {
+   "j": "What did the seismograph say to the earthquake?",
+   "a": "'I felt that!'"
+  },
+  {
+   "j": "Why did the cornflour mix go to the doctor?",
+   "a": "It could not decide if it was a solid or a liquid!"
+  },
+  {
+   "j": "What did the outer core say to the inner core?",
+   "a": "'You are so solid. I just go with the flow.'"
+  },
+  {
+   "j": "Why is the Earth like an onion?",
+   "a": "It has layers, but nobody cries when you dig through the crust."
+  },
+  {
+   "j": "Why did the compass needle never get lost?",
+   "a": "It always followed its core values."
+  },
+  {
+   "j": "Why did the volcano lose the argument?",
+   "a": "It blew its top."
+  },
+  {
+   "j": "What did the seismologist say about her new hobby?",
+   "a": "'I find it shaking up my whole life.'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "On a drawing, 1 centimetre stands for 500 kilometres. How long is the line for the mantle, which is about 2,900 kilometres thick? How long is the line for the deepest hole, which is about 12 kilometres?",
+   "answer": "The mantle is about 5.8 centimetres. The deepest hole is about 0.024 centimetres, less than a quarter of a millimetre.",
+   "explain": "2,900 ÷ 500 = 5.8. 12 ÷ 500 = 0.024 centimetres, which is 0.24 millimetres.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "a3",
+   "context": "This problem uses the scale of the strip drawing to compare the thickness of the mantle with the deepest hole.",
+   "why_maths": "A scale lets us draw something too big to see, and show how little of the Earth people have reached."
+  },
+  {
+   "problem": "Suppose India moved at 5 centimetres a year for 50 million years. How many kilometres is that?",
+   "answer": "2,500 kilometres.",
+   "explain": "5 × 50,000,000 = 250,000,000 centimetres. 100,000 centimetres make a kilometre, so 250,000,000 ÷ 100,000 = 2,500 kilometres.",
+   "math_unit": "math.number-sense.place-value.L5",
+   "context": "This problem shows how a very slow speed adds up over a very long time.",
+   "why_maths": "A tiny speed times a huge number of years gives a long journey, which is how a plate can cross an ocean."
+  },
+  {
+   "problem": "A litre of granite has a mass of about 2.7 kilograms and a litre of iron about 7.9. How many times as heavy is iron? What is the difference for a 5 litre box?",
+   "answer": "Iron is about 3 times as heavy. A 5 litre box of iron has a mass of 39.5 kilograms, and granite 13.5, so the difference is 26 kilograms.",
+   "explain": "7.9 ÷ 2.7 is about 2.9. 5 × 7.9 = 39.5. 5 × 2.7 = 13.5. 39.5 - 13.5 = 26.",
+   "math_unit": "math.fractions.decimals-and-percentages.L4",
+   "context": "This problem compares a dense metal with rock, as in the clue that something dense lies inside the Earth.",
+   "why_maths": "Density is a ratio of mass to space, and comparing densities shows why the Earth must hold something much denser than surface rock."
+  },
+  {
+   "problem": "A station is 700 kilometres from an earthquake. P waves travel at 6 kilometres each second and S waves at 3.5. How many seconds apart do they arrive?",
+   "answer": "About 83 seconds apart.",
+   "explain": "P: 700 ÷ 6 is about 117 seconds. S: 700 ÷ 3.5 = 200 seconds. 200 - 117 = 83 seconds.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the speeds of the two wave types to find the gap between their arrivals.",
+   "why_maths": "The gap between the two waves grows with distance, so scientists can use it to tell how far away an earthquake was."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.planet-earth.L4",
+  "title": "Know Where You Stand",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How earthquake waves show what is inside the Earth",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see P and S waves cross the Earth and the shadow that the liquid outer core casts.",
+   "check": "Not yet chosen. Find an explainer that shows both wave types and the S-wave shadow, and preview it first."
+  },
+  {
+   "title": "Inge Lehmann and the Earth's inner core",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To hear how Inge Lehmann read faint waves in 1936 and found the solid inner core.",
+   "check": "Not yet chosen. Look for a film that names her, and check that it says the inner core is solid and the outer core liquid. Preview it first."
+  },
+  {
+   "title": "How India collided with Asia and made the Himalayas",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the Indian plate move north and push up the mountains, with its speed in centimetres a year.",
+   "check": "Not yet chosen. Look for a film that gives the speed as a few centimetres a year and says the Himalayas are still rising. Preview it first."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-cornflour",
+   "item": "Cornflour (corn starch), a 250 gram pack",
+   "kind": "material",
+   "why": "The Slow Flow test. About ₹40 to ₹80 at any grocery store or online.",
+   "url": "https://www.amazon.in/s?k=cornflour+250g",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, use custard powder or arrowroot powder in the same amounts. Plain atta will not work, because it is sticky."
+  },
+  {
+   "id": "b-tubs",
+   "item": "4 identical plastic jars or tubs with lids, about 500 millilitres",
+   "kind": "material",
+   "why": "The mystery tubs experiment. About ₹80 to ₹200 for four. You can also reuse jars from the kitchen.",
+   "url": "https://www.amazon.in/s?k=plastic+jar+with+lid+500ml",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Instead, use four small steel katoris with plates taped on top as lids, or any four matching jars. Fill all to the same level."
+  },
+  {
+   "id": "b-sand",
+   "item": "A small bag of clean dry sand",
+   "kind": "material",
+   "why": "One of the filling choices for the mystery tubs. About ₹30 to ₹60 at a hardware shop or an aquarium shop.",
+   "url": "https://www.amazon.in/s?k=play+sand+1+kg",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Instead, use dry soil from a pot, or dry salt."
+  },
+  {
+   "id": "b-scale",
+   "item": "A kitchen scale that weighs in grams",
+   "kind": "tool",
+   "why": "To put numbers on the weight of each tub, and to measure the mass of a litre of different things. About ₹300 to ₹700. It is optional.",
+   "url": "https://www.amazon.in/s?k=kitchen+weighing+scale+digital",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Instead, lift the tubs one in each hand and rank them by feel. The ranking is enough."
+  },
+  {
+   "id": "b-honey",
+   "item": "A small bottle of honey",
+   "kind": "material",
+   "why": "The layers in a bottle. About ₹60 to ₹150.",
+   "url": "https://www.amazon.in/s?k=honey+250g",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Instead, a grown-up can make a thick sugar syrup from 4 spoons of sugar and 2 spoons of warm tap water."
+  },
+  {
+   "id": "b-rope",
+   "item": "A skipping rope",
+   "kind": "toy",
+   "why": "The sideways wiggle in the push waves activity. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=skipping+rope",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Instead, use a long strip of cloth, a dupatta twisted into a rope, or a long ribbon."
+  },
+  {
+   "id": "b-marker",
+   "item": "A fine permanent marker and a ruler with millimetres",
+   "kind": "tool",
+   "why": "For marking the nail in the slow speed project, for the scale strip and for the seismograph. About ₹30 to ₹80 together.",
+   "url": "https://www.amazon.in/s?k=fine+permanent+marker+ruler",
+   "used_in": [
+    "p1",
+    "a3",
+    "ch1"
+   ],
+   "plan": "Instead, use a dot of nail polish and a school ruler, and a normal pen for the seismograph."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and the worksheets",
+   "kind": "printing",
+   "why": "For the 4 layer cards, the 10 test cards (2 pages) and the 3 worksheets (about 6 pages). About ₹2 to ₹5 a page at a print shop, or about ₹40 to ₹60 in all.",
+   "url": "any print and stationery shop",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, copy the cards by hand onto small pieces of paper, and answer the worksheets in a notebook."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "How can you tell a full coconut from an empty shell without opening it?",
+   "a": "Shake it and knock on it. A full coconut sloshes and sounds dull, and an empty shell rings."
+  },
+  {
+   "q": "Which has more mass: a litre of water or a litre of dry sand?",
+   "a": "The sand has more. It is denser, so more material is packed into the same space."
+  },
+  {
+   "q": "What does a compass needle point towards?",
+   "a": "Roughly north."
+  },
+  {
+   "q": "What is the difference between a solid and a liquid?",
+   "a": "A solid keeps its own shape. A liquid flows and takes the shape of its container."
+  },
+  {
+   "q": "What is an earthquake?",
+   "a": "A sudden shaking of the ground when rock deep below breaks and slips."
+  },
+  {
+   "q": "How many metres are there in a kilometre?",
+   "a": "1,000 metres."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CRUST",
+   "WAVES",
+   "PLATE",
+   "SOLID",
+   "FLOWS"
+  ],
+  "quiz": [
+   [
+    "Earthquake waves can pass right through the Earth.",
+    true,
+    "Waves from a big earthquake are recorded on the far side of the world."
+   ],
+   [
+    "S waves can travel through a liquid.",
+    false,
+    "A liquid cannot pass on a sideways shake, so S waves stop where a liquid begins."
+   ],
+   [
+    "The deepest hole ever drilled reaches the mantle.",
+    false,
+    "It goes a little over 12 kilometres, which is still inside the crust."
+   ],
+   [
+    "The Earth's outer core is made of liquid metal.",
+    true,
+    "S waves do not cross it, and only a liquid does that."
+   ],
+   [
+    "Mantle rock is solid, yet it flows very slowly over long times.",
+    true,
+    "S waves cross it like a solid, and over millions of years it creeps."
+   ],
+   [
+    "The crust is the thickest layer of the Earth.",
+    false,
+    "The crust is the thinnest layer. The mantle is the thickest."
+   ],
+   [
+    "The Earth's magnetic field comes from moving liquid iron in the outer core.",
+    true,
+    "Electric currents in the moving metal make the magnetic field."
+   ],
+   [
+    "Everything we know about the inside of the Earth comes from drilling.",
+    false,
+    "Most of it comes from earthquake waves and other clues."
+   ],
+   [
+    "India sits on a plate that is still moving.",
+    true,
+    "Satellites show it moving northeast a few centimetres each year."
+   ],
+   [
+    "Scientists know exactly what lighter substance is mixed into the core.",
+    false,
+    "Several are proposed, and the tests are very hard, so this is still open."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Crust",
+     "Mantle",
+     "Core",
+     "Ocean"
+    ],
+    "Ocean",
+    "The first three are layers of the solid Earth. The ocean lies on top of the crust."
+   ],
+   [
+    [
+     "Granite",
+     "Basalt",
+     "Olivine",
+     "Cornflour"
+    ],
+    "Cornflour",
+    "The other three come from rock. Cornflour is a kitchen powder."
+   ],
+   [
+    [
+     "Seismograph",
+     "Compass",
+     "Thermometer",
+     "Stopwatch"
+    ],
+    "Stopwatch",
+    "The first three measure a shake, a field and a temperature. A stopwatch measures only time."
+   ],
+   [
+    [
+     "Manikaran",
+     "Puga",
+     "Bakreshwar",
+     "Mawsynram"
+    ],
+    "Mawsynram",
+    "The first three have hot springs. Mawsynram is known for very heavy rain."
+   ],
+   [
+    [
+     "Diamond",
+     "Kimberlite",
+     "Olivine",
+     "Glacier"
+    ],
+    "Glacier",
+    "The first three come from the mantle. A glacier is a river of ice."
+   ]
+  ]
+ },
+ "cards_mins": 25,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "ch1",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
