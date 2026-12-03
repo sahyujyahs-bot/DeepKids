@@ -1,0 +1,38 @@
+{
+ "unit": "sci.evolution.human-origins.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Laetoli Footprints: Protecting Traces of Our Earliest Ancestors",
+    "channel": "Getty Conservation Institute",
+    "mins": 6,
+    "youtube": "0EZi_EAyIoQ",
+    "why": "To see the Laetoli footprints in Africa, the traces that show early relatives walked upright."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Relative Dating vs Absolute Dating (Updated)",
+    "channel": "Color Me Scientifically",
+    "mins": 8,
+    "youtube": "Y0g4fQ5MOSk",
+    "why": "To see how layers of ground show which find is older, and how atoms in ash and carbon give an exact age."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Map Shows How Humans Migrated Across The Globe",
+    "channel": "Insider Science",
+    "mins": 2,
+    "youtube": "CJdT6QcSbQ0",
+    "why": "To see the routes people took out of Africa to reach every continent."
+   }
+  }
+ ]
+}

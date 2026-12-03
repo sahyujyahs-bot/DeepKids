@@ -3101,31 +3101,25 @@
  "cards_mins": 20,
  "videos": [
   {
-   "title": "The story of the first humans in Africa: fossils and footprints",
-   "channel": "",
-   "mins": 10,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the real fossils and the Laetoli footprints, and to hear the evidence for an African start.",
-   "check": "Video still to be chosen. A parent should preview it, as the ages and names given must match this lesson."
+   "title": "Laetoli Footprints: Protecting Traces of Our Earliest Ancestors",
+   "channel": "Getty Conservation Institute",
+   "mins": 6,
+   "youtube": "0EZi_EAyIoQ",
+   "why": "To see the Laetoli footprints in Africa, the traces that show early relatives walked upright."
   },
   {
-   "title": "How scientists date old bones: layers, ash and carbon",
-   "channel": "",
+   "title": "Relative Dating vs Absolute Dating (Updated)",
+   "channel": "Color Me Scientifically",
    "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how layers of ash and tiny atoms work as clocks.",
-   "check": "Video still to be chosen. A parent should preview it."
+   "youtube": "Y0g4fQ5MOSk",
+   "why": "To see how layers of ground show which find is older, and how atoms in ash and carbon give an exact age."
   },
   {
-   "title": "How people spread across the world: DNA and old tools",
-   "channel": "",
-   "mins": 10,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To follow the routes of the first travellers and the evidence for each.",
-   "check": "Video still to be chosen. A parent should preview it, as the dates differ among scientists."
+   "title": "Map Shows How Humans Migrated Across The Globe",
+   "channel": "Insider Science",
+   "mins": 2,
+   "youtube": "CJdT6QcSbQ0",
+   "why": "To see the routes people took out of Africa to reach every continent."
   }
  ],
  "links": [],

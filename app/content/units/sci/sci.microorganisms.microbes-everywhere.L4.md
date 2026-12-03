@@ -761,9 +761,9 @@ Ameena pressed one finger gently on the pudding and left a small dent. She wonde
    **Answer:** Answers vary. A strong answer notes that most microbes help or are harmless, that disease-causing ones are few, and that communities depend on many.. *Why:* A strong answer gives a reason.
 
 ## Videos
-- **What is a microbe? Bacteria, fungi and viruses explained** (, 8 min) id `to find`: To see the five families of microbes and how they differ. *Check:* Video still to be chosen. A parent should preview it.
-- **How Leeuwenhoek's lenses first showed the tiny world** (, 8 min) id `to find`: To see how a cloth seller made lenses and saw bacteria. *Check:* Video still to be chosen. A parent should preview it, as stories vary.
-- **How microbes make curd, bread and idli** (, 6 min) id `to find`: To see microbes doing useful work in the kitchen. *Check:* Video still to be chosen. A parent should preview it.
+- **What are microorganisms? Bacteria, Viruses and Fungi** (Smile and Learn - English, 3 min) id `9JW63U2mzqo`: To see the main kinds of microbes, bacteria, viruses and fungi, and how each one is different. *Check:* 
+- **The Gadget That Changed How We See The World** (BBC Earth Science, 5 min) id `YlETYpbQaqY`: To see how a cloth seller's simple lens first revealed the tiny living beings no one had seen before. *Check:* 
+- **How does milk turn into curd? | Kitchen Chemistry** (Pratham Open School English, 7 min) id `1mJjajDylxA`: To see how tiny microbes in warm milk turn it into curd, a kitchen job that microbes do. *Check:* 
 
 ## Quiz
 1. (mcq) A hair is about 70 micrometres wide and a bacterium about 2. How many bacteria would span the hair?  

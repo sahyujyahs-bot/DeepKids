@@ -715,9 +715,9 @@ She gave the stone back. Nilavu closed her fingers over the thick end once more.
    **Answer:** A creation account answers questions of meaning and purpose and of how to live. The fossil evidence answers how human bodies came to be and when. Many thinkers say they answer different questions.. *Why:* A strong answer shows respect for each and says what each can and cannot tell.
 
 ## Videos
-- **The story of the first humans in Africa: fossils and footprints** (, 10 min) id `to find`: To see the real fossils and the Laetoli footprints, and to hear the evidence for an African start. *Check:* Video still to be chosen. A parent should preview it, as the ages and names given must match this lesson.
-- **How scientists date old bones: layers, ash and carbon** (, 8 min) id `to find`: To see how layers of ash and tiny atoms work as clocks. *Check:* Video still to be chosen. A parent should preview it.
-- **How people spread across the world: DNA and old tools** (, 10 min) id `to find`: To follow the routes of the first travellers and the evidence for each. *Check:* Video still to be chosen. A parent should preview it, as the dates differ among scientists.
+- **Laetoli Footprints: Protecting Traces of Our Earliest Ancestors** (Getty Conservation Institute, 6 min) id `0EZi_EAyIoQ`: To see the Laetoli footprints in Africa, the traces that show early relatives walked upright. *Check:* 
+- **Relative Dating vs Absolute Dating (Updated)** (Color Me Scientifically, 8 min) id `Y0g4fQ5MOSk`: To see how layers of ground show which find is older, and how atoms in ash and carbon give an exact age. *Check:* 
+- **Map Shows How Humans Migrated Across The Globe** (Insider Science, 2 min) id `CJdT6QcSbQ0`: To see the routes people took out of Africa to reach every continent. *Check:* 
 
 ## Quiz
 1. (mcq) Fossils point to Africa as the place our branch began. What separate evidence agrees?  

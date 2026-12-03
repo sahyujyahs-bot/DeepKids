@@ -702,9 +702,9 @@ The hornbill finished and flew off towards the far ridge. Whoosh. Whoosh. Somewh
    **Answer:** A named argument with questions such as the size of the place, the soil, the evidence, the cost and who will care for it.. *Why:* A strong answer asks for evidence and names who is affected.
 
 ## Videos
-- **How a bare volcanic island turns into forest: succession on Krakatau** (, 10 min) id `to find`: To see how new ground fills with life, and who arrives first. *Check:* Video still to be chosen. A parent should preview it, as dates differ among sources.
-- **The starfish experiment and the keystone species idea** (, 8 min) id `to find`: To see the real rock where Robert Paine removed starfish. *Check:* Video still to be chosen. A parent should preview it.
-- **How hornbills and elephants plant forests** (, 8 min) id `to find`: To see animals carrying seeds across a forest. *Check:* Video still to be chosen. A parent should preview it.
+- **Anak Krakatau Volcano Chronology PART 1 Birth of new island** (Earthfire, 11 min) id `2zOJJSNg3dA`: To see how a new volcanic island rises from the sea, the bare ground where life must begin. *Check:* 
+- **How Starfish Changed Modern Ecology** (Nature on PBS, 3 min) id `rN5KzBVxNl4`: To hear how removing starfish from a rock pool showed that one kind of animal can hold the whole community together. *Check:* 
+- **Seed Dispersal and Habitat Fragmentation** (HHMI BioInteractive Video, 8 min) id `0m6AjWZ2p8I`: To see how animals that eat fruit carry seeds away, so that forests can grow in new places. *Check:* 
 
 ## Quiz
 1. (mcq) Bare rock has no soil. Which living beings usually settle first?  
