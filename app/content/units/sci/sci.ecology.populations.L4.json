@@ -1,0 +1,712 @@
+{
+ "id": "sci.ecology.populations.L4",
+ "title": "Why numbers of animals rise and fall: the rabbits of Australia",
+ "level": 4,
+ "summary": {
+  "text": "In 1859 a farmer in Australia set free about two dozen rabbits. Seventy years later there were several hundred crore. The same species is now endangered in Spain, where rabbits first lived. Why does one kind of animal multiply in one place and shrink in another? In this lesson you follow the rabbits, the fences and the viruses sent against them, and you test with dice why the deadliest virus did not win.",
+  "art": "A map of Australia with a tiny dot of rabbits at the south-east corner in 1859 and a brown wave of rabbits covering most of the map by 1910."
+ },
+ "intro": {
+  "hook": "Think of a pair of rabbits in a field with plenty of grass and no fox, no eagle and no sickness. Guess how many rabbits could come from that one pair in three years. Say your number aloud, and say why you chose it.",
+  "text": "Most people guess a few hundred. A female rabbit can have a litter of about five young every five or six weeks, and the young can breed at about four months. On paper, one pair can become thousands within three years. On real ground it never goes on like that for long, and the reasons why are what this lesson is about. One true story shows all of them. It begins on Christmas Day in 1859.",
+  "art": "Two rabbits in a grassy field, with a thought bubble showing the field completely covered in rabbits and a question mark."
+ },
+ "outcomes": [
+  "I can say what a population is, and name the four things that change its number.",
+  "I can explain why rabbits multiplied so fast in Australia and not in Spain.",
+  "I can explain why fences and shooting did not bring the rabbits' number down for long.",
+  "I can tell what happened when the myxoma virus was released, and why the deadliest form of the virus did not last.",
+  "I can give Indian examples of a population that rose fast and of one that crashed, and say what caused each.",
+  "I can give both sides of the argument about bringing in a disease or a new species to control another.",
+  "I can explain why a number that rises for one species can mean a fall for another."
+ ],
+ "explanations": [
+  {
+   "concept": "A population is all the members of one species in one place",
+   "status": "defined",
+   "definition": "A population is all the living beings of one species who live in one place at one time.",
+   "description": "The house crows of your town are a population. So are the chital of Bandipur forest, and the tulsi plants on your street. A species is one kind of living being. Scientists have no single agreed rule for where one species ends and the next begins, but the word works for everyday counting. A population has something that no single animal has, which is a number. That number can go up, stay steady or go down. Ecologists, the scientists who study how living beings live together, spend much of their time asking why.",
+   "examples": [
+    "India counted about 3,700 tigers in 2022. That is a population spread over many forests.",
+    "The ants of one nest are a population you can watch from a doorstep.",
+    "The bacteria in one spoon of curd are a population of many crore."
+   ],
+   "perspectives": [],
+   "one_view": "This is the working definition ecologists share. Where to draw the edge of 'one place' is a choice each study makes and states.",
+   "art": "A town street with every crow circled in the same colour and a tally in the corner.",
+   "context": "This card says what a population is, the thing whose number this lesson follows."
+  },
+  {
+   "concept": "Births and arrivals add, deaths and departures take away",
+   "status": "defined",
+   "definition": "A population's number rises when births and arrivals are more than deaths and departures. It falls when they are fewer.",
+   "description": "Only four things can change a population's number. Young are born. Members die. Some arrive from elsewhere. Some leave. Everything else, such as food, rain, disease and hunters, works by changing one of these four. If a place has 100 rabbits, and in a year 300 are born and 280 die, with nobody coming or going, there are 120 at the end. A steady number does not mean that nothing is happening. It means births and deaths are nearly equal.",
+   "examples": [
+    "A female rabbit, called a doe, is pregnant for about 30 days and can become pregnant again within a day of giving birth.",
+    "Swallows and Amur falcons arrive in India each year from far north, so the local number jumps without a single birth.",
+    "The number of crows in a town often stays about the same for years, though hundreds hatch and hundreds die."
+   ],
+   "perspectives": [],
+   "one_view": "This is bookkeeping, and it is true of every population. The debates are about what drives the births and deaths.",
+   "art": "A bucket labelled 'population' with two taps filling it (births, arrivals) and two holes draining it (deaths, departures).",
+   "context": "This card gives the four ways a population's number can change."
+  },
+  {
+   "concept": "Multiplying is far faster than adding",
+   "status": "defined",
+   "definition": "A population grows by multiplying, because the young grow up and have young of their own.",
+   "description": "If a shop adds 10 pencils to a shelf each month, it has 120 more after a year. Rabbits do not grow like that. The young become parents, so each step is bigger than the last. In 1202 CE the Italian mathematician Fibonacci set a puzzle. One pair of rabbits has a new pair every month, and each new pair starts breeding after a month. How many pairs after a year? His count runs 1, 2, 3, 5, 8, 13 and ends at 377. The same number pattern had been written down in India centuries earlier, by scholars counting the rhythms of poetry.",
+   "examples": [
+    "Virahanka, in about the 7th century CE, and later Gopala and Hemachandra, in the 12th century CE, described this pattern while counting ways to arrange long and short syllables in verse.",
+    "Fibonacci's rabbits never die. Real rabbits do, which is why his puzzle is a sum and not a forecast."
+   ],
+   "perspectives": [],
+   "one_view": "The arithmetic of multiplying is not in dispute. What stops it in real places is the subject of the rest of the lesson.",
+   "art": "A family tree of rabbit pairs widening month by month, with the numbers 1, 2, 3, 5, 8, 13 down the side.",
+   "context": "This card shows why a population that is not held back grows faster and faster."
+  },
+  {
+   "concept": "Many young with little care, or few young with much care",
+   "status": "defined",
+   "definition": "Some species have many young and give each little care. Others have few young and care for each for a long time.",
+   "description": "A rabbit doe may raise 20 to 30 young in a good year. A female elephant is pregnant for about 22 months and has one calf every four or five years. Both ways keep a population going. Rabbits lose most of their young to foxes, eagles, cold and disease, and make up for it with numbers. Elephants lose few, because a whole herd guards each calf. This matters for our story. A species built to replace heavy losses will multiply very fast in a place where the losses stop.",
+   "examples": [
+    "The Greek writer Herodotus noted in about 430 BCE that animals who are hunted, such as hares, have many young, while a lioness has very few.",
+    "An olive ridley turtle on the Odisha coast lays about 100 eggs in a nest and gives no care. Perhaps one hatchling in a thousand grows up.",
+    "A mango tree makes thousands of seeds over the years. A coconut palm makes far fewer, each with a large store of food."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert MacArthur and E. O. Wilson, in 1967",
+     "explanation": "Species lie between two types. One type breeds fast and suits places that are often emptied. The other breeds slowly and suits crowded, steady places."
+    },
+    {
+     "who": "Later ecologists such as Stephen Stearns, from the 1970s",
+     "explanation": "The two-type picture is too tidy. A cod lays millions of eggs and lives for decades. A tree may live for centuries and still scatter seed like a weed. Each species has their own mix."
+    }
+   ],
+   "art": "A rabbit doe with a crowd of small kits on one side, and on the other a ring of elephants around one calf.",
+   "context": "This card compares two ways of having young, to show why rabbits can multiply so quickly."
+  },
+  {
+   "concept": "Christmas Day, 1859: how the rabbits arrived",
+   "status": "defined",
+   "definition": "An introduced species is one that people have carried to a place where that species did not live before.",
+   "description": "The European rabbit comes from Spain, Portugal and nearby lands. British settlers carried tame rabbits to Australia from 1788 onwards, for meat. Those rabbits stayed near the farms. Then a wealthy settler named Thomas Austin, who missed hunting, sent to England for wild ones. About two dozen reached his estate in Victoria on Christmas Day in 1859, and he set them free. In 2022 a team led by Joel Alves read the DNA of rabbits from across Australia. Most of them trace back to that one batch. The wild-caught rabbits knew how to live in the open. The tame ones had not.",
+   "examples": [
+    "Austin was praised in the newspapers at the time. Within a few years his neighbours were complaining.",
+    "People carried rabbits to more than 800 islands around the world, often so that shipwrecked sailors would have food."
+   ],
+   "perspectives": [],
+   "one_view": "The dates come from records of the time, and the 2022 DNA study matched them. No serious rival account exists.",
+   "art": "A sailing ship at a dock with a wooden crate of rabbits being unloaded, and a man in a hunting coat waiting.",
+   "context": "This card tells how wild rabbits came to Australia, the start of the lesson's main story."
+  },
+  {
+   "concept": "From two dozen to hundreds of crores",
+   "status": "defined",
+   "definition": "The rabbits of Australia spread across a continent in about fifty years, one of the fastest spreads of any mammal on record.",
+   "description": "Within a few years of 1859, Austin's estate was shooting thousands of rabbits a year and not making a dent. The rabbits moved outwards at up to about 100 kilometres a year in the dry inland. By the early 1900s they had crossed the continent, a distance of about 4,000 kilometres. Nobody could count them. Estimates for the 1920s, which are rough, run up to about 1,000 crore. A mammal is an animal with hair who feeds their young on milk. No other mammal that people have introduced anywhere is known to have spread so far, so fast.",
+   "examples": [
+    "India is about 3,200 kilometres from north to south. The rabbits covered more than that.",
+    "In the 1880s the state of New South Wales was paying for crores of rabbit scalps a year, and the numbers kept rising."
+   ],
+   "perspectives": [],
+   "one_view": "The spread is recorded in government reports of the time. The total number is a rough estimate, and the card says so.",
+   "art": "Four small maps of Australia for 1860, 1880, 1900 and 1920, with a brown patch growing from one corner until it covers the southern two-thirds.",
+   "context": "This card gives the numbers and speed of the rabbits' rise."
+  },
+  {
+   "concept": "Why there, and not at home? What was missing in Australia",
+   "status": "defined",
+   "definition": "A limiting factor is anything that holds a population's number down, such as too little food, enemies, disease or cold.",
+   "description": "In Spain, rabbits have lived for hundreds of thousands of years beside those who eat them. Lynx, foxes, eagles and about thirty other hunters feed on rabbits there. Their viruses and fleas travel with them. Winter stops the breeding. In Australia most of this was missing. Winters were mild, so does bred for most of the year. Farmers had cleared forest into pasture and shot the dingoes and eagles. The rabbits' own diseases had been left behind. Each of the things that removed rabbits at home was weaker or absent. Births stayed high, deaths fell, and the number grew.",
+   "examples": [
+    "Rabbits dug into soft soil, and also moved into the burrows of wombats and other diggers.",
+    "A long drought could still crash the number. After rain it bounced back within a year or two."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Elton, in his 1958 book on invasions, and many ecologists since",
+     "explanation": "A species that leaves their enemies behind is released from them and multiplies. This is called enemy release."
+    },
+    {
+     "who": "Ecologists who have tested the idea, such as Robert Colautti in 2004",
+     "explanation": "Enemy release is real in some cases and weak in others. Often what matters more is that people have already disturbed the land, which opens room for a newcomer."
+    }
+   ],
+   "art": "Two panels: a rabbit in Spain surrounded by a lynx, an eagle, a fox and snow, and a rabbit in Australia surrounded only by open grass and sunshine.",
+   "context": "This card explains why the same animal multiplied in Australia and was held down at home."
+  },
+  {
+   "concept": "What the rabbits did to the land and to others",
+   "status": "defined",
+   "definition": "When one population grows very large, the populations that share its food and space change too.",
+   "description": "Rabbits eat grass down to the soil, and they eat seedlings. In dry country, even one rabbit for every two football fields can stop some trees from ever growing back, because every seedling is eaten. With the plants gone, wind and rain carried soil away. Small native animals who ate the same plants or used the same burrows went hungry. The bilby and the burrowing bettong, both small diggers found only in Australia, vanished from most of their range. Sheep farmers lost pasture. So the rabbits' rise was a fall for many others.",
+   "examples": [
+    "Foxes and cats, also brought by settlers, fed on the rabbits and grew in number. In droughts, when rabbits crashed, they turned to the small native animals.",
+    "Wedge-tailed eagles came to depend on rabbits for much of their food."
+   ],
+   "perspectives": [
+    {
+     "who": "Farmers and most conservation scientists in Australia",
+     "explanation": "The rabbit is the most costly animal ever brought to the country, for farms and for native species alike."
+    },
+    {
+     "who": "Some Aboriginal communities of central Australia, as reported by the researcher Bruce Rose in 1995",
+     "explanation": "Rabbits have been a main food for several generations and are now thought of as belonging to the country. Many people there said they did not want the rabbits wiped out."
+    }
+   ],
+   "art": "A bare, eroded hillside dotted with rabbit holes, with one fenced square in the middle where shrubs and young trees grow thickly.",
+   "context": "This card shows how one population's rise changed the land and the numbers of other species."
+  },
+  {
+   "concept": "Fences, guns and poison: why killing many did not work",
+   "status": "defined",
+   "definition": "A population that breeds fast can replace heavy losses quickly, as long as the place can still feed and shelter the survivors.",
+   "description": "Between 1901 and 1907 Western Australia built a fence 1,833 kilometres long to keep the rabbits out. They were already past it before it was finished. Shooting, trapping and poison killed crores every year. The number hardly moved. The reason is in the arithmetic. If nine rabbits in ten are killed, the tenth has ten times the grass. More of the young live, and in a year or two the number is back. What worked better was destroying the burrows, called warrens. In the Australian heat a rabbit cannot survive without a burrow. That hit the thing rabbits could not do without.",
+   "examples": [
+    "In 1887 New South Wales offered a prize of 25,000 pounds for a way to end the rabbits. Louis Pasteur in France sent his nephew with a chicken disease. It was not used.",
+    "A lizard on your wall and a mosquito in your room follow the same rule. Remove a few and others take the space."
+   ],
+   "perspectives": [],
+   "one_view": "The fence dates and the failure of shooting are on record, and the arithmetic is agreed. The arguments are about what should have been done, and they come later.",
+   "art": "A long wire fence running to the horizon across red earth, with rabbits on both sides of it.",
+   "context": "This card explains why fences and killing did not bring the rabbits' number down for long."
+  },
+  {
+   "concept": "The myxoma virus, and the woman who pushed for it",
+   "status": "defined",
+   "definition": "Biological control means using one living being, or a virus, to bring down the number of another.",
+   "description": "A virus is a tiny packet of genes in a coat, who can make copies only inside a living cell. Science has no final definition of life, and viruses sit right at the edge of every definition. The myxoma virus lives in wild rabbits of South America and gives them only a small lump. In European rabbits the same virus is deadly. In the 1930s the Australian doctor Jean Macnamara saw this in a laboratory in the United States. She urged her government for years to try it. In 1950 scientists released the virus in the Murray valley. Mosquitoes carried the virus from rabbit to rabbit. Within about two years the rabbits fell from roughly 60 crore to roughly 10 crore.",
+   "examples": [
+    "In 1951 people feared the virus was making humans ill. Three scientists, Frank Fenner, Macfarlane Burnet and Ian Clunies Ross, injected themselves with it to show that it was not.",
+    "At first the virus killed more than 99 of every 100 rabbits who caught it."
+   ],
+   "perspectives": [],
+   "one_view": "These events are documented. Whether releasing the virus was right is a separate question with several sides, given in a later card.",
+   "art": "A woman doctor in 1930s dress holding a letter, beside a map of the Murray river with mosquitoes drawn over it.",
+   "context": "This card tells how a virus was used against the rabbits, and who argued for it."
+  },
+  {
+   "concept": "The virus changed, and so did the rabbits",
+   "status": "defined",
+   "definition": "When two populations affect each other's survival, each can change over generations in answer to the other.",
+   "description": "Frank Fenner did something unusual. He kept samples of the first virus and of wild rabbits, and went on testing year after year. Within three or four years, the commonest forms of the virus in the wild were milder. They killed about 70 to 95 rabbits in 100, and took longer to do it. The rabbits changed too. At one lake, wild rabbits were tested with the same strong virus each year. At first about 90 in 100 died. Seven years later about 25 in 100 did. Rabbits who happened to withstand the virus had left more young. The rabbits' number began to climb again.",
+   "examples": [
+    "Fenner sorted the virus into five grades, from grade 1, the deadliest, to grade 5, the mildest. Grade 3 became the commonest.",
+    "The same double change was recorded in France and Britain after the virus reached Europe."
+   ],
+   "perspectives": [],
+   "one_view": "Fenner's yearly tests are among the best records of two populations changing together. The explanation is in the next card.",
+   "art": "Two line graphs side by side: 'how deadly the virus is' falling over the years, and 'how many tested rabbits die' also falling.",
+   "context": "This card reports how both the virus and the rabbits changed within a few years of 1950."
+  },
+  {
+   "concept": "Why the deadliest virus lost",
+   "status": "debated",
+   "definition": "A virus who kills the host very fast has little time to be carried to a new host. A host is the living being a virus lives in.",
+   "description": "The myxoma virus cannot fly. A mosquito must bite a sick rabbit and then a healthy one. The deadliest virus killed a rabbit in under two weeks. A milder virus left the rabbit alive and sick for three or four weeks, with many more mosquito bites in that time. So the milder virus reached more rabbits and made more copies. The very mildest forms lost as well, because they made too little virus in the skin for a mosquito to pick up. The middle forms won. In 1982 Roy Anderson and Robert May wrote this out as mathematics.",
+   "examples": [
+    "A cold virus that sent everyone straight to bed would meet fewer new people than one that lets them walk about sneezing.",
+    "A fire that burns a forest in a day has nothing left to spread to."
+   ],
+   "perspectives": [
+    {
+     "who": "Theobald Smith, an American scientist, in 1904, and many doctors after him",
+     "explanation": "Given time, every disease becomes gentle, because harming the host is bad for the germ."
+    },
+    {
+     "who": "Roy Anderson and Robert May, in 1982",
+     "explanation": "A germ does not always become gentle. Each germ settles at whatever level spreads best. For some diseases that is a deadly level."
+    },
+    {
+     "who": "Peter Kerr, Andrew Read and colleagues, in 2017",
+     "explanation": "From the 1990s some myxoma viruses in Australia became deadlier again, in a new way that shuts down the rabbit's defences. As the rabbits get tougher, so does the virus. The contest has not settled."
+    }
+   ],
+   "art": "Three rabbits in a row marked 'fierce', 'middle' and 'mild', each with a number of mosquitoes above showing how many carry the virus onward: few, many, few.",
+   "context": "This card explains why a milder form of the virus spread better than the deadliest one."
+  },
+  {
+   "concept": "A second virus, and where the number stands today",
+   "status": "defined",
+   "definition": "Controlling a fast-breeding population is never finished, because the survivors and their enemies keep changing.",
+   "description": "By the 1990s rabbits were again in the hundreds of crores in places. Scientists were testing a second virus, called calicivirus, on an island off South Australia. In 1995 the virus escaped to the mainland, probably carried by flies. In dry regions it killed more than nine rabbits in ten. Rare plants and small animals came back in places where they had not been seen for decades. Since then the rabbits have grown tougher against this virus as well. Australia today has perhaps 20 crore rabbits. That is far fewer than a century ago, and still far too many for the dry country to carry without damage.",
+   "examples": [
+    "In 1997 some farmers in New Zealand brought the second virus into their country secretly, against the law, and spread it themselves.",
+    "Scientists now release new forms of the virus every few years, as the rabbits change."
+   ],
+   "perspectives": [],
+   "one_view": "The events are recorded. The estimates of numbers are rough, and the card says so.",
+   "art": "A timeline from 1859 to today with a jagged line: a steep climb, a cliff at 1950, a slow climb, a second cliff at 1995, and a wobble since.",
+   "context": "This card brings the rabbit story up to the present."
+  },
+  {
+   "concept": "The same rabbit is too many in Australia and too few in Spain",
+   "status": "defined",
+   "definition": "Whether a population is 'too many' or 'too few' is a judgement about a species in a place, made from someone's point of view.",
+   "description": "In 1952 a French doctor released the myxoma virus on his own estate to clear the rabbits. The virus spread across Europe within two years. In Spain and Portugal, the rabbits' homeland, it killed most of them, and the second virus arrived in the 1980s. The Iberian lynx eats almost nothing but rabbits. By 2002 fewer than 100 lynx were left in the world. In 2019 the European rabbit was listed as endangered in their home range. So Spain now breeds rabbits and sets them free, while Australia spends crores of rupees a year killing them. Both countries are dealing with one species.",
+   "examples": [
+    "With rabbits bred and released, and land protected, the lynx had climbed to about 2,000 by 2023.",
+    "The house crow is a neighbour in India and is trapped as a harmful newcomer in parts of East Africa.",
+    "The blackbuck is protected in India and hunted as an introduced animal on ranches in Argentina and the United States."
+   ],
+   "perspectives": [],
+   "one_view": "The counts on both continents are published. The card states them side by side and leaves the judging to the reader.",
+   "art": "A split picture: on the left, people in Spain opening a crate to release rabbits near a lynx. On the right, people in Australia ploughing up a rabbit warren.",
+   "context": "This card sets the rabbit in Australia beside the rabbit in Spain, to question the words 'too many'."
+  },
+  {
+   "concept": "Is it right to set a disease on an animal?",
+   "status": "debated",
+   "definition": "People disagree about whether, and how, humans should bring down the number of an animal that humans introduced.",
+   "description": "A rabbit with myxoma virus takes one to two weeks to die, blind and swollen. Crores of rabbits have died this way. The rabbits did not choose to come to Australia. People brought them. But without control, the bilby and many plants would be gone for ever. No answer here is free of harm. Read each view and notice what each one puts first.",
+   "examples": [
+    "A farmer, a wildlife ranger and an animal doctor could all love animals and still disagree about this."
+   ],
+   "perspectives": [
+    {
+     "who": "Conservation scientists such as Brian Cooke in Australia",
+     "explanation": "The viruses saved native species that fences and guns could not. Doing nothing is also a choice, and it lets other animals die out."
+    },
+    {
+     "who": "Animal welfare groups, and the philosopher Peter Singer",
+     "explanation": "The suffering of each rabbit counts. If numbers must come down, people owe the animals the least painful way, such as methods that stop breeding."
+    },
+    {
+     "who": "Jain teachers, and the Bishnoi people of Rajasthan",
+     "explanation": "Ahimsa means doing no harm to any living being. The Bishnoi have let blackbuck and chinkara graze their fields for about five hundred years, and accept the loss of some crop as their share."
+    },
+    {
+     "who": "Emma Marris, a science writer, in 2011",
+     "explanation": "The old Australia cannot be brought back. People should ask which mix of species can thrive now, with the newcomers included, and stop fighting wars that cannot be won."
+    }
+   ],
+   "art": "A balance scale with a rabbit on one pan and a bilby with a small shrub on the other, and four people of different kinds standing around it talking.",
+   "context": "This card gives four views on whether people should use disease to control an animal they introduced."
+  },
+  {
+   "concept": "Newcomers in India, and Indian species abroad",
+   "status": "defined",
+   "definition": "An invasive species is an introduced species whose number grows so large that it harms the species already living there.",
+   "description": "India has stories like the rabbit's. Lantana, a bush with small bright flowers, was brought from tropical America as a garden plant in about 1807. A study in 2020 found lantana growing across about four-tenths of India's tiger forests. Water hyacinth came to Bengal in the 1890s for the purple flowers, and choked rivers within decades. The seeds of a weed called parthenium are thought to have arrived mixed in imported wheat in the 1950s. India has sent newcomers abroad too. In 1872 a sugar planter took nine mongooses from Kolkata to Jamaica to kill rats. The mongooses ate the island's birds and lizards as well.",
+   "examples": [
+    "Chital deer were released on the Andaman Islands about a hundred years ago and have eaten the forest floor bare in places.",
+    "The giant African snail in many Indian gardens is reported to descend from a pair released in a Kolkata garden in 1847.",
+    "The common myna, loved in India, is counted among the most harmful introduced birds in Australia."
+   ],
+   "perspectives": [
+    {
+     "who": "Forest managers in much of India",
+     "explanation": "Lantana must be cut out, because it crowds out the grasses that deer and elephants eat."
+    },
+    {
+     "who": "The Soliga people of the Biligiri Rangana hills in Karnataka, and craft workers trained there",
+     "explanation": "Lantana spread after their yearly small fires were banned. Since lantana is here, use the stems. They make furniture and life-sized elephants from it."
+    }
+   ],
+   "art": "A forest floor thick with lantana bushes in flower, an elephant pushing through, and in one corner a craftswoman weaving a lantana-stem chair.",
+   "context": "This card gives Indian examples of populations that rose fast after people moved them."
+  },
+  {
+   "concept": "Is 'invasive' a fair word?",
+   "status": "debated",
+   "definition": "Scientists disagree about whether species should be judged by where they came from or by what they do.",
+   "description": "Words such as 'alien', 'invader' and 'pest' sound like facts about an animal. They are judgements made by people. A rabbit in Australia is doing exactly what a rabbit in Spain does. In 2011 the ecologist Mark Davis and 18 others wrote in the journal Nature that species should be judged on the harm or good they do, and not on their origins. A reply signed by 141 scientists said this was dangerous, because by the time harm is proven it is too late to act. The argument continues.",
+   "examples": [
+    "Tomato, potato, chilli, guava and papaya all came to India from the Americas after about 1500 CE. Nobody calls them invaders.",
+    "The eucalyptus trees planted across South India came from Australia, the land that got the rabbits."
+   ],
+   "perspectives": [
+    {
+     "who": "Mark Davis and 18 co-authors, in 2011",
+     "explanation": "Most introduced species do no harm, and some help. Calling them all enemies wastes effort and copies the way people talk about human strangers."
+    },
+    {
+     "who": "Daniel Simberloff and 140 other scientists, in their reply",
+     "explanation": "A small share of newcomers cause most extinctions on islands. Nobody can tell in advance which ones, so caution about every new arrival is wise."
+    }
+   ],
+   "art": "A market basket with tomato, chilli, potato and guava, each with a tiny tag showing a ship and the words 'arrived after 1500'.",
+   "context": "This card questions the words we use for species that people have moved."
+  },
+  {
+   "concept": "Bringing in an enemy: sometimes a cure, sometimes a second problem",
+   "status": "defined",
+   "definition": "Biological control can work well when the enemy brought in feeds on one species only, and can fail badly when it does not.",
+   "description": "In 1935 sugar farmers in Queensland, Australia, brought about a hundred cane toads from Hawaii to eat beetles in the cane. The toads did not eat many beetles. They ate nearly everything else, and their skin poison killed the snakes and lizards who tried to eat them. There are now more than 20 crore cane toads. In India in 1984, scientists in Bengaluru released a small Mexican beetle who eats parthenium. They had first tested the beetle on many crops. The beetle has cleared parthenium from large areas. Even so, a few years later some beetles were found nibbling sunflower, and the testing had to be done again.",
+   "examples": [
+    "In the 1920s a small moth from Argentina cleared prickly pear cactus from an area of Australia larger than Tamil Nadu.",
+    "Today a new control insect is tested on dozens of related plants for years before release."
+   ],
+   "perspectives": [],
+   "one_view": "These successes and failures are on record. The engineering lesson that came from them, to test for years first, is agreed.",
+   "art": "Two panels: a huge warty toad sitting unbothered in a sugarcane field full of beetles, and a small striped beetle eating a parthenium leaf.",
+   "context": "This card shows what people learned about using one species to control another."
+  },
+  {
+   "concept": "A bamboo that holds the rats down for 47 years, then feeds them all at once",
+   "status": "defined",
+   "definition": "A mast year is a year when all the plants of one species in a region make seed together, after years of making little or none.",
+   "description": "Populations rise and fall without any help from people. In Mizoram, a bamboo called mautak covers much of the hills. For about 47 years these plants make no seed. In about the 48th year, all the mautak across the hills flower together, drop a huge crop of large fruit and die. The Mizo name for this is mautam. Black rats feast on the fruit and breed without pause, and their number soars. When the fruit is gone, the rats turn to the rice fields. Then the rats starve, and their number crashes. This happened in about 1911, in 1959 and from 2006 to 2008.",
+   "examples": [
+    "In 1958 Mizo elders warned that famine was coming. Officials are reported to have dismissed this as superstition. The famine of 1959 was severe.",
+    "In 2006 the state was ready. Farmers were urged to plant ginger and turmeric, which rats leave alone, and people were paid for each rat tail brought in."
+   ],
+   "perspectives": [
+    {
+     "who": "Daniel Janzen, an American ecologist, in 1976",
+     "explanation": "Flowering together overfeeds the seed-eaters. There is more seed than every rat, bird and insect can eat, so some survives. The long gap keeps the seed-eaters few."
+    },
+    {
+     "who": "Some bamboo scientists",
+     "explanation": "The long gap may also be an accident of how the plant counts years, kept because nothing removed it. Nobody yet knows how a bamboo keeps time for half a century."
+    }
+   ],
+   "art": "A hillside of bamboo in flower with pear-shaped fruits falling, rats on the ground among the fruit, and a small rice terrace below.",
+   "context": "This card gives an Indian example of a natural rise and crash, driven by a plant's timing."
+  },
+  {
+   "concept": "Locusts change their bodies when their number rises",
+   "status": "defined",
+   "definition": "In some species, crowding itself changes how each member looks and behaves.",
+   "description": "A desert locust living alone is green, shy and avoids other locusts. After good rain in the desert, plants spring up and locusts multiply. When the plants dry, the locusts are squeezed onto the last green patches. Stephen Simpson and his colleagues found that being bumped again and again on the back legs sets off a change. Within hours a shy locust starts seeking company. The young of crowded locusts grow up yellow and black, and march together. A swarm covering one square kilometre can hold about 4 crore locusts and eat as much in a day as 35,000 people.",
+   "examples": [
+    "In 2019 and 2020, swarms reached Rajasthan, Gujarat and Madhya Pradesh, India's worst in more than 25 years.",
+    "India has had a Locust Warning Organisation since 1939, which watches the desert rains to forecast swarms."
+   ],
+   "perspectives": [],
+   "one_view": "The change and its trigger have been shown in the laboratory many times. Why some rains lead to swarms and others do not is still being worked out.",
+   "art": "A single green locust alone on a twig, and beside it a crowd of yellow-and-black locusts packed on a stem, with an arrow between them.",
+   "context": "This card shows that a rising number can change the animals themselves."
+  },
+  {
+   "concept": "India's vultures: a crash that raised another number",
+   "status": "defined",
+   "definition": "When one population falls, a population that was sharing its food can rise.",
+   "description": "In the 1980s India had perhaps 4 crore vultures. In the 1990s Vibhu Prakash, counting birds at Keoladeo in Rajasthan, saw them vanishing. By 2007 the commonest kind had fallen by more than 99 in every 100. In 2004 a team working in Pakistan, led by Lindsay Oaks, found the cause. A pain medicine given to cattle, called diclofenac, stayed in the dead animals and destroyed the kidneys of vultures who fed on them. India banned its use on animals in 2006. Meanwhile dead cattle lay uneaten, and street dogs fed on them. Dogs increased by crores, and so did dog bites and the disease called rabies.",
+   "examples": [
+    "A study in 2024 estimated that the loss of vultures led to about 5 lakh extra human deaths in India in five years.",
+    "Breeding centres at Pinjore in Haryana and elsewhere now raise vultures for release."
+   ],
+   "perspectives": [],
+   "one_view": "The counts and the cause are published and accepted. The estimate of human deaths is one study's figure, and the card says so.",
+   "art": "A bare tree with one vulture where there used to be dozens, and below it a pack of dogs around a dead cow.",
+   "context": "This card gives an Indian example of a population crash, and of the rise it caused in another species."
+  },
+  {
+   "concept": "Even a simple rule can give numbers that nobody can forecast",
+   "status": "debated",
+   "definition": "Chaos, in mathematics, means that a simple fixed rule produces numbers that jump about so that tiny differences at the start lead to very different results.",
+   "description": "People long hoped that with enough facts, any population could be forecast. In 1976 the physicist Robert May tried the simplest rule he could write. Next year's number depends on this year's number and on how crowded it is. With slow breeding, the number settled. With faster breeding, it swung between two values, then four. With faster breeding still, it never repeated at all. The rule had no dice in it, yet the result looked random. So a population might rise and fall wildly with no change in weather, food or enemies.",
+   "examples": [
+    "Try it: start with 0.3. Multiply it by (1 minus itself) and then by 3.9. Do the same to the answer, twenty times over. Then start with 0.31 and compare.",
+    "Weather forecasts fail beyond about two weeks for the same kind of reason."
+   ],
+   "perspectives": [
+    {
+     "who": "Many field ecologists, in the 1980s and 1990s",
+     "explanation": "Chaos is a feature of equations. Real populations are too buffered by many foods and many enemies to behave that way."
+    },
+    {
+     "who": "Tanya Rogers, Bethany Johnson and Stephan Munch, in 2022",
+     "explanation": "They tested 172 long records of real populations with newer methods and found signs of chaos in about a third, most often in plankton and insects."
+    }
+   ],
+   "art": "Three small graphs in a row from the same rule: a line that levels off, a line that zigzags evenly, and a line that jumps about with no pattern.",
+   "context": "This card shows that rises and falls can come from a simple rule itself, and asks whether real populations do this."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Rabbits eat some of their own droppings, which lets them live on very poor plants.",
+   "evidence": "A rabbit makes two kinds of dropping. The soft kind, made after food has been worked on by gut bacteria, is eaten again straight away, so the rabbit takes in what the bacteria made. This is well described by animal scientists and is one reason rabbits could live on dry Australian grass."
+  },
+  {
+   "text": "A rabbit doe can take a litter that has started growing inside her back into her body.",
+   "evidence": "In drought or severe crowding, the unborn young can be broken down and absorbed, and the doe does not give birth. Researchers in Australia and New Zealand recorded this in wild rabbits in the 1950s and 1960s. So births fall quickly when times are bad and can restart quickly when rain comes."
+  },
+  {
+   "text": "Mosquitoes carry the myxoma virus on their mouthparts, like a dirty needle.",
+   "evidence": "Fenner and colleagues showed in the 1950s that the virus does not multiply inside the mosquito. The mosquito picks the virus up from the skin of a sick rabbit and carries it to the next. This is why the amount of virus in the skin, and the number of days a rabbit stays alive, decide how well each form of the virus spreads."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A species brought to a new place will always multiply out of control.",
+   "who": "A common belief after famous cases such as the rabbit",
+   "for": "The rabbit, the cane toad, lantana and water hyacinth all did.",
+   "against": "Mark Williamson's 'tens rule' of 1996 estimates that only about one introduced species in ten settles, and about one in ten of those becomes a problem. Tame rabbits lived in Australia for seventy years before 1859 without spreading.",
+   "status": "rejected",
+   "context": "A belief that grew from a few dramatic stories. Most newcomers die out quietly, which is why nobody tells their story."
+  },
+  {
+   "claim": "Germs always become gentle over time, so every new disease will fade.",
+   "who": "Theobald Smith in 1904, and still a common belief",
+   "for": "The myxoma virus became milder within a few years. Many old human diseases are milder than when they first appeared.",
+   "against": "The myxoma virus stopped at a level that still kills most rabbits, and some forms have since become deadlier. Malaria is very old and still deadly. What spreads best is what lasts.",
+   "status": "debated",
+   "context": "A hopeful idea that the rabbit story is often used to support. The full record supports it only in part."
+  },
+  {
+   "claim": "Rabbits should now be accepted as part of Australia, and the killing should stop.",
+   "who": "Some animal ethicists, some rural communities, and writers who argue for 'novel ecosystems'",
+   "for": "Rabbits have been there for more than 160 years. Eagles and some people depend on them. Total removal is impossible, and control causes great suffering.",
+   "against": "Where rabbits are held very low, native plants and small animals return within years. Where control stops, they vanish again. Accepting rabbits means accepting those losses.",
+   "status": "minority",
+   "context": "A view held by a small number of people, given here because the question of when a newcomer belongs has no agreed answer."
+  },
+  {
+   "claim": "People can now end an introduced species safely by changing their genes.",
+   "who": "Some genetic engineers, such as Kevin Esvelt, who also warns about the risks",
+   "for": "A 'gene drive' is a changed gene that passes to nearly all young. In laboratory cages it has spread through mosquitoes and made a whole cage population die out.",
+   "against": "A gene drive could cross borders and reach the species' homeland. A drive released against rabbits in Australia could reach Spain, where rabbits are endangered. Esvelt himself has said that a drive that spreads by itself should not be used for conservation.",
+   "status": "debated",
+   "context": "A new tool that has not been used in the wild. It raises the rabbit story's old question again: what happens after release?"
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Australia says there are too many rabbits. Spain says there are too few. The rabbits are doing the same thing in both places. So where does 'too many' come from?",
+   "kind": "deep",
+   "hint": "Ask who is counting in each country, and what they are hoping to see when they look at the land."
+  },
+  {
+   "q": "Thomas Austin wanted a few rabbits to hunt. Was he to blame for what followed, when nobody at the time knew what would happen?",
+   "kind": "big",
+   "hint": "Think about the difference between causing something and being able to foresee it."
+  },
+  {
+   "q": "The virus who killed fastest lost, and the rabbit who gave in fastest left no young. After seventy years both are still there. Are the virus and the rabbit enemies?",
+   "kind": "deep",
+   "hint": "Think about what each would be like today if the other had never existed."
+  },
+  {
+   "q": "Tomatoes and chillies are newcomers that India welcomed. Lantana is a newcomer that India fights. What makes a living being belong to a place?",
+   "kind": "big",
+   "hint": "Try several tests: how long, how useful, how harmful, who brought them. See which test you really use."
+  },
+  {
+   "q": "To save the bilby, people give rabbits a painful disease. Is the life of a rare animal worth more than the life of a common one?",
+   "kind": "big",
+   "hint": "Ask whether you are counting single animals or whole species, and whether the two ways of counting can disagree."
+  },
+  {
+   "q": "A bamboo gives no seed for 47 years and then feeds every rat in the hills. Is the bamboo feeding the rats, or starving them?",
+   "kind": "deep",
+   "hint": "Look at one year. Then look at fifty years. See if your answer changes."
+  },
+  {
+   "q": "A lone locust is green and shy. The same locust in a crowd turns yellow and joins a swarm. Which one is the real locust?",
+   "kind": "deep",
+   "hint": "Think about how you are when you are alone and when you are in a big group."
+  },
+  {
+   "q": "If a simple rule can make a number jump about for ever, how would you ever know whether a rise in a population had a cause?",
+   "kind": "deep",
+   "hint": "Think about what you could compare: other places, other years, or the same place with one thing changed."
+  },
+  {
+   "q": "People have carried rabbits, rats, snails and weeds to almost every land. Humans have also spread from Africa to every land. Are humans an introduced species?",
+   "kind": "big",
+   "hint": "Use the same tests you would use for the rabbit, and see where they lead."
+  }
+ ],
+ "story": {
+  "title": "Whose Year Is It?",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a village in the hills of Mizoram in 2007. The people are imagined. What is real: the mautak bamboo flowers and dies across the hills about every 48 years, most recently from 2006 to 2008. Rats multiply on the fruit and then eat the rice. The flowering of 1959 brought a severe famine, and Mizo elders are reported to have warned officials beforehand. In 2006 farmers were encouraged to plant ginger and turmeric and were paid for rat tails. The idea that flowering together overfeeds the seed-eaters comes from the ecologist Daniel Janzen. 'Pi' is a Mizo word of respect for an older woman.",
+  "text": [
+   "The fruit had been falling for a month. Every morning the path below the bamboo was covered with them again, green and heavy, each as big as a small pear. Zuali, who was nine, kicked one down the slope and watched it roll.",
+   "'Do not waste a seed,' said Pi Hmingi, who was her grandmother and who was sorting ginger on the step. 'That bamboo has waited forty-eight years to drop it.'",
+   "'I hate the bamboo,' said Zuali. 'Because of the bamboo there are rats. Because of the rats we could not plant rice.'",
+   "It was true about the rats. They ran along the roof beams at night. They had eaten the neighbour's whole maize patch in two days. A college student named Rini had come up from Aizawl to count them. Each evening she set a hundred traps in a line. In March she had caught four rats. Last night she had caught sixty-one.",
+   "'Sit,' said Pi Hmingi. 'I was your age the last time. In 1959. The old people knew the year was coming. They had counted. They went down and told the officers that when the bamboo flowers, the rats come, and after the rats comes hunger. The officers smiled. They said bamboo is a plant and famine is a famine, and one has nothing to do with the other.'",
+   "'And then?'",
+   "'And then the bamboo flowered. That year we ate roots from the forest. Some families did not have enough roots.' She was quiet for a little. 'This time the officers came to us with ginger to plant. It took them forty-eight years to hear.'",
+   "Rini had come up the path with her notebook and sat down on the lowest step.",
+   "'Sixty-one,' said Zuali. 'Why so many? In March there were four.'",
+   "'A mother rat with plenty to eat can have a litter of six or more every month,' said Rini. 'Her daughters can have their own after about two months. In an ordinary year the forest has little for a rat, so most of the young die. This year the food lies on the ground everywhere, more than they can finish. So nearly all the young live, and then theirs do.'",
+   "'So the bamboo is stupid,' said Zuali. 'They feed their own seeds to the rats.'",
+   "Pi Hmingi laughed. 'Is that what you see? Come.' She walked Zuali to the edge of the yard and parted the dead leaves with her foot. Under them, as thick as hair, stood thousands of thin green shoots, each no longer than a finger.",
+   "'For forty-seven years the bamboo gave the rats nothing,' she said. 'So the rats stayed few. Then, in one year, every bamboo on every hill gave everything. All the rats in Mizoram, eating day and night, could not finish it. These little ones are what the rats could not eat. If each bamboo had dropped a few seeds every year, the rats would have taken every one.'",
+   "Zuali crouched and touched a shoot. 'So for the bamboo this is a good year.'",
+   "'The best in fifty.'",
+   "'And for the rats?'",
+   "Rini answered that. 'The best in fifty, until about October. By then the fruit will be gone. There will be a hundred times more rats than the forest can feed. Most of them will starve. By next year my traps will be nearly empty again.'",
+   "Zuali thought about that. The bamboo was dying on every hill, and it was the bamboo's best year. The rats were having their greatest feast, and nearly all of them would be dead by the cold season. The people had no rice, but they had ginger, because this time someone had listened to the old women and men.",
+   "'Everyone keeps saying mautam is a bad year,' she said slowly. 'But it is three different years. One for us, one for the rats, and one for the bamboo. They just happen all at once.'",
+   "'Who taught you that?' asked Pi Hmingi.",
+   "'Nobody. It is just there, if you look from where the bamboo is standing.' Zuali picked up one of the heavy green fruits. She did not kick it this time. 'When they flower again I will be fifty-seven. I had better count properly.'",
+   "'Count,' said her grandmother. 'And when the time comes, go down and tell them. They may need telling again.'"
+  ],
+  "epiphany": "The same event is a rise for one population and a fall for another, and a population can be held down for decades by what another species does not give. The numbers of bamboo, rats and people in those hills are tied to one clock that the bamboo keeps.",
+  "ask": [
+   "Zuali says mautam is three different years happening at once. What would the year look like if a rat told the story?",
+   "Why did the rats stay few for forty-seven years, when rats can breed so fast?",
+   "The elders in 1959 had no graphs, but they knew. What kind of knowing was that, and why do you think the officers did not trust it?",
+   "Is there something in your own place that happens only once in many years? How would people remember it?"
+  ],
+  "art": [
+   "A steep path under tall bamboo with green pear-shaped fruits scattered on the ground and a girl about to kick one.",
+   "An old woman on a doorstep sorting ginger roots into a bamboo basket, with a rat running along the roof beam above her.",
+   "A young woman student setting a line of small cage traps along the edge of a field at dusk.",
+   "A foot parting dead bamboo leaves to show a thick carpet of tiny green shoots.",
+   "A girl holding one bamboo fruit in both hands and looking across hills of dry, flowering bamboo."
+  ]
+ },
+ "how_we_found_out": {
+  "context": "How did people find out that the numbers of wild animals rise and fall? This card tells the true story, and the older idea that fitted what most people saw.",
+  "story": "For a very long time, people who wrote about nature held that it keeps a balance. Each kind of animal stays at about the same number, year after year. It fitted what most people saw. The sparrows and the deer of one's own village seemed to be there in about the same numbers every year. In 1923 a young English zoologist named Charles Elton was on his way back from the Arctic. In a bookshop in Norway he bought a book about Norwegian mammals that he could hardly read. With a dictionary he made out an account of 'lemming years'. Every three or four years, these small animals swarmed in huge numbers and then nearly vanished. Elton wondered if the same happened elsewhere. He turned to the records of the Hudson's Bay Company, which had bought furs from trappers in Canada, many of them from Cree, Dene and other First Nations, since the 1700s. The yearly fur counts rose and fell in waves about ten years long. In 1930 Elton wrote that the balance of nature does not exist and perhaps never has. Ecologists then set out to find what drives the waves, and they are still arguing about parts of the answer.",
+  "who": "Charles Elton, with the trappers and clerks whose fur records he used",
+  "when": "1923 to 1930",
+  "wrong_idea": "Nature keeps the number of each kind of animal steady. It was believable because numbers near home often look steady over the few years a person watches closely.",
+  "art": "A young man in a bookshop holding a thick book and a small dictionary, with a ledger of fur counts and a zigzag graph on the wall behind."
+ },
+ "roots": {
+  "context": "We have been learning why the number of rabbits rose and fell, and why the deadliest virus did not win. Now we ask what this tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Fierce and Mild Test, the fierce virus killed each rabbit after one round and soon had no rabbit to travel from. The mild virus left each rabbit alive for three rounds and reached many more. In Australia the same thing happened within a few years of 1950. So the virus who destroyed the host fastest did not last. The viruses and rabbits alive today descend from those who did not finish each other off.",
+   "habit": "We call a virus and a rabbit, or a hunter and the hunted, 'enemies', and we think the stronger enemy wins by destroying the other. That word makes them look like two separate sides. The test shows that the side that destroys the other most completely is the first to disappear.",
+   "evidence": "In the Fierce and Mild Test the fierce markers died out within a few rounds while the mild markers spread across the board. Fenner's yearly tests found the deadliest grade of virus replaced by middle grades within about four years."
+  },
+  "three": {
+   "who_am_i": "Your body holds crores of bacteria and has met many viruses. You descend from people who lived through their diseases, and the germs you carry descend from germs that did not kill everyone they met. So your body was shaped partly by the tiny beings who live on it, and they were shaped by bodies like yours.",
+   "what_is_life": "No population lives by its own number alone. The rabbits' number depended on grass, mosquitoes, a virus and rain. Each living being's count is held in place by many others. To be alive is to be tied in this way to others.",
+   "what_is_this_world": "A rise for the rabbits was a fall for the bilby. A crash for the vultures was a rise for the dogs. The numbers of different species move together, like the two ends of a see-saw with many arms. The world's living beings form one account, and a change in one part shows up in others."
+  },
+  "thread": "We began with one number, the count of rabbits, as if it belonged to the rabbits. It turned out to depend on a farmer's wish to hunt, on Spanish winters that were missing, on mosquitoes and on a virus. The virus's own success depended on keeping rabbits alive. Follow any population and you are led to the others. Their numbers cannot be explained one at a time. Consciousness is the ground from which every one of these beings arises, and their tied numbers are one way that the single ground shows through the many. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The Buddha's teaching of dependent arising, in the Pali Canon",
+    "teaching": "When this is, that is. When this arises, that arises. When this is not, that is not. Nothing comes to be by itself alone.",
+    "link": "The teaching is about all things, including sorrow and its ending. The rabbit story is a small case that can be counted. When the vultures were not, the dogs were. When the bamboo fruit was, the rats were."
+   },
+   {
+    "source": "The Tattvartha Sutra of the Jain teacher Umasvati, about the 2nd to 5th century CE",
+    "teaching": "Living beings exist by supporting one another. This line is often used as the motto of the Jain tradition.",
+    "link": "The lesson's science shows support and harm tangled together. The virus kills rabbits, yet a virus that kills too well ends itself. Each lasts only in a form the other can survive."
+   },
+   {
+    "source": "Thiruvalluvar, Tirukkural, the chapter in praise of rain",
+    "teaching": "If the rain fails, hunger troubles the whole wide world, though it is ringed by sea. Without rain, not even a blade of grass will show its head.",
+    "link": "Thiruvalluvar ties every living number to one thing outside them all. The desert locusts and the Australian rabbits both rose after rain and crashed in drought, exactly as the verse would lead you to expect."
+   }
+  ],
+  "science": [
+   {
+    "text": "Hosts and the viruses and germs that live on them change each other over generations. This has been measured in rabbits and myxoma virus for seventy years.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether populations in the wild are mostly steady, cycling or chaotic is still argued.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Many biologists, following George Williams and Richard Dawkins",
+   "view": "Nothing is working together here. Each virus and each rabbit leaves as many copies as possible. The milder virus spread because that virus made more copies, and for no other reason. Talk of ties and a shared account is a pleasing way to describe millions of separate struggles. The Charvaka thinkers of ancient India would add that only the separate bodies we can see are real."
+  },
+  "practice": {
+   "title": "Count what counts on you",
+   "mins": 3,
+   "say": "Sit quietly and hold one hand open. Think of one living being whose number depends partly on you. It might be a plant you water, the ants who find your crumbs, or the bacteria in your gut. Take a slow breath. Now think of one living being whose number you depend on, such as the rice plants, or the bees who visit the mango flowers. Take a slow breath. Do this three times, with new beings each time. Then close your hand gently.",
+   "kid": "Hold one hand open. Think of one living being who depends on you. Breathe slowly. Now think of one you depend on. Breathe slowly. Do it three times, then gently close your hand."
+  },
+  "ask": [
+   "Is there anyone you call an enemy whose ending would also change you?",
+   "If every population's number depends on others, can any species be counted alone?",
+   "The virus who took less lasted longer. Where else might that be true?"
+  ],
+  "art": "A rabbit and a mosquito facing each other on a patch of grass, with faint lines joining them to a lynx, a bilby, a rain cloud and a child's open hand."
+ },
+ "open_questions": [
+  {
+   "q": "Will the rabbits and the myxoma virus ever settle at a steady level?",
+   "why_open": "After seventy years both are still changing. The rabbits keep getting tougher and some forms of the virus have become deadlier in new ways. Nobody can say whether this ends, cycles, or goes on."
+  },
+  {
+   "q": "How does a bamboo count 48 years?",
+   "why_open": "Plants of the same kind flower together even when grown far apart, so the clock seems to be inside them. No such clock has been found in the cells, and experiments would take a human lifetime."
+  },
+  {
+   "q": "Can anyone tell beforehand which introduced species will multiply and do harm?",
+   "why_open": "Scientists have lists of warning signs, such as fast breeding and a wide diet. The lists miss many cases and flag many harmless ones. The rabbit failed to spread for seventy years and then succeeded."
+  },
+  {
+   "q": "Are the ups and downs of wild populations mostly caused by weather, food and enemies, or do many come from chaos?",
+   "why_open": "Telling the two apart needs counts over many decades, and few species have them. The newest tests suggest chaos is commoner than was thought, but the methods are still argued."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Curriculum entry sci.ecology.populations.L4 (covers: rabbits in Australia, why numbers of animals rise and fall), from the batch 10A packet",
+   "DeepKids stance and bias rules: no being is 'a pest', living beings and viruses are never 'it', many views, India first"
+  ],
+  "science": [
+   "Frank Fenner and Bernardino Fantini, 'Biological Control of Vertebrate Pests: The History of Myxomatosis', 1999",
+   "J. M. Alves and others, 'A single introduction of wild rabbits triggered the biological invasion of Australia', PNAS, 2022",
+   "R. M. Anderson and R. M. May, 'Coevolution of hosts and parasites', Parasitology, 1982",
+   "P. J. Kerr and others, 'Next step in the ongoing arms race between myxoma virus and wild rabbits in Australia is a novel disease phenotype', PNAS, 2017",
+   "Charles Elton, 'Animal Ecology and Evolution', 1930, and 'The Ecology of Invasions by Animals and Plants', 1958",
+   "R. M. May, 'Simple mathematical models with very complicated dynamics', Nature, 1976",
+   "T. L. Rogers, B. J. Johnson and S. B. Munch, 'Chaos is not rare in natural ecosystems', Nature Ecology and Evolution, 2022",
+   "M. A. Davis and others, 'Don't judge species on their origins', Nature, 2011, and the reply by D. Simberloff and 140 others",
+   "J. L. Oaks and others, 'Diclofenac residues as the cause of vulture population decline in Pakistan', Nature, 2004",
+   "E. Frank and A. Sudarshan, 'The social costs of keystone species collapse: evidence from the decline of vultures in India', American Economic Review, 2024",
+   "N. A. Mungi, Q. Qureshi and Y. V. Jhala, on the spread of lantana in India's tiger habitats, 2020",
+   "D. H. Janzen, 'Why bamboos wait so long to flower', 1976",
+   "M. L. Anstey and others, 'Serotonin mediates behavioral gregarization underlying swarm formation in desert locusts', Science, 2009",
+   "Food and Agriculture Organization of the United Nations, Locust Watch"
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The hands-on parts are still to be written from these cards. The deep truth and roots refer to the main investigation by name, so that investigation must be written to match and should be run many times on a computer before the numbers below are trusted. Nothing here has been tried at home yet. The story is made up and its note says what is real.",
+  "main_investigation": "The Fierce and Mild Test: which virus reaches more rabbits, the one who kills in one round or the one who kills in three? Needs one die, about 40 pale beans or buttons as healthy rabbits on a plate, and two colours of small paper markers (red for fierce, blue for mild). Start with 2 rabbits carrying a red marker and 2 carrying a blue marker. Each round, roll the die once for every sick rabbit. On 4, 5 or 6 a mosquito carries that rabbit's virus to one healthy rabbit, who gets a marker of the same colour. At the end of the round, every red rabbit who has been sick for one round is removed. A blue rabbit is removed after being sick for three rounds (track with tally dots on the marker). Record the number of red and blue sick rabbits each round for 8 rounds or until no healthy rabbits remain. Expected result: red dies out within about 2 to 4 rounds, blue spreads. With a half chance per roll, a red rabbit passes the virus on to half a rabbit on average and a blue rabbit to one and a half. Play three times, because dice can give a fluke. What the test leaves out, to be said after the result: in real rabbits the fierce virus spreads better per bite, the very mildest forms also lost, and the rabbits changed too. Backup: if red happens to last, play again and add up the three games.",
+  "verify": [
+   "Thomas Austin, Barwon Park, Victoria, about two dozen wild rabbits, Christmas Day 1859. Tame rabbits in Australia from 1788",
+   "Alves and others 2022: most Australian rabbits trace to Austin's batch",
+   "Rabbits carried to more than 800 islands",
+   "Spread at up to about 100 km a year, across about 4,000 km by the early 1900s. Estimate of up to about 1,000 crore in the 1920s",
+   "Rabbit breeding figures: 30-day pregnancy, pregnant again within a day, litters of about five, breeding at about four months, 20 to 30 young in a good year",
+   "Elephant pregnancy of about 22 months and one calf every four or five years. Olive ridley eggs per nest and the survival figure",
+   "Herodotus on hares and lionesses, about 430 BCE",
+   "Fibonacci 1202 CE and 377 pairs. Virahanka (about 7th century CE), Gopala and Hemachandra (12th century CE)",
+   "MacArthur and Wilson 1967. Stearns's criticism",
+   "About thirty hunters of rabbits in Spain. Colautti 2004 on enemy release",
+   "One rabbit per two football fields stopping tree regrowth. Bilby and burrowing bettong declines",
+   "Bruce Rose 1995 on Aboriginal views of rabbits",
+   "Rabbit-proof fence: 1901 to 1907, 1,833 km",
+   "New South Wales prize of 25,000 pounds in 1887 and Pasteur's nephew",
+   "Jean Macnamara's role in the 1930s. Release in 1950 in the Murray valley. Fall from roughly 60 crore to roughly 10 crore in about two years",
+   "Fenner, Burnet and Clunies Ross injecting themselves in 1951",
+   "Fenner's figures: more than 99 in 100 killed at first, 70 to 95 in 100 within three or four years, five grades with grade 3 commonest, and 90 in 100 falling to about 25 in 100 over seven years at one lake",
+   "Survival times: under two weeks for the fierce virus, three to four weeks for middle forms",
+   "Anderson and May 1982. Theobald Smith 1904. Kerr, Read and colleagues 2017",
+   "Calicivirus escape in 1995 from an island off South Australia, kill rates above nine in ten in dry regions, illegal release in New Zealand in 1997, about 20 crore rabbits today",
+   "France 1952 release. Iberian lynx fewer than 100 in 2002 and about 2,000 in 2023. European rabbit listed as endangered in 2019",
+   "House crow trapped in East Africa. Blackbuck on ranches in Argentina and the United States",
+   "Brian Cooke, Peter Singer and Emma Marris (2011) views as summarised. Bishnoi and about five hundred years",
+   "Lantana brought about 1807, and the 2020 study's four-tenths of tiger forests. Water hyacinth in Bengal in the 1890s. Parthenium with wheat in the 1950s",
+   "Nine mongooses from Kolkata to Jamaica in 1872. Chital in the Andamans. Giant African snail in Kolkata in 1847. Common myna in Australia",
+   "Soliga people, the fire ban and lantana craft, including lantana elephants",
+   "Davis and 18 others 2011, and the reply signed by 141 scientists. Crops that came from the Americas after 1500 CE",
+   "Cane toads: about a hundred from Hawaii in 1935, more than 20 crore now. Parthenium beetle released in Bengaluru in 1984 and the later sunflower reports. Prickly pear moth in the 1920s and the area cleared",
+   "Mautam years (about 1911, 1959, 2006 to 2008), the 48-year gap, the elders' warning of 1958, ginger and turmeric and rat-tail payments in 2006. Janzen 1976",
+   "Story figures: rat litter size and breeding age, and the trap counts are imagined",
+   "Locusts: Simpson's back-leg finding, 4 crore locusts per square kilometre eating as much as 35,000 people, the 2019 to 2020 swarms, the Locust Warning Organisation since 1939",
+   "Vultures: about 4 crore in the 1980s, Vibhu Prakash at Keoladeo, more than 99 in 100 lost by 2007, Oaks 2004, ban in 2006, the 2024 estimate of about 5 lakh deaths, Pinjore breeding centre",
+   "May 1976. Rogers, Johnson and Munch 2022: 172 records and about a third. The worked example with 3.9",
+   "India's 2022 tiger count of about 3,700",
+   "Agreed cards: rabbits re-eating soft droppings, does absorbing unborn litters, mosquitoes carrying the virus on mouthparts",
+   "Williamson's tens rule 1996. Kevin Esvelt's statements on gene drives",
+   "Elton: the Norwegian bookshop in 1923, lemming years, Hudson's Bay Company records, and the 1930 sentence on the balance of nature",
+   "Tattvartha Sutra line and its date range. The Tirukkural chapter on rain as paraphrased. The Pali Canon formula"
+  ],
+  "flashcard_words": [
+   "population", "species", "ecologist", "birth", "litter", "doe", "kit", "multiply", "introduced species", "mammal", "limiting factor", "enemy release", "pasture", "warren", "burrow", "drought", "erosion", "virus", "host", "biological control", "resistant", "strain", "endangered", "invasive species", "native", "mast year", "famine", "swarm", "locust", "vulture", "rabies", "chaos", "estimate", "crash", "gene drive"
+  ]
+ }
+}
