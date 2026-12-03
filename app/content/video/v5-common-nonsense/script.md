@@ -6,7 +6,7 @@ End (both): "Common nonsense. Until somebody checks. What will you test?" DeepKi
 ## Video 1: "Five things you heard at home. All wrong."
 1. Rain street. Grandmother takes the ice cream: "You'll catch a cold!" Narrator: "Colds come from viruses, passed from one person to another. Not from curd, ice cream or rain."
 2. Snake charmer: "She loves the music." Narrator: "She barely hears the tune. She is watching the pipe move, and guarding herself." (pipe stops, she stops)
-3. Father shaving: "It grows back thicker." Narrator: "A cut hair has a blunt tip, so it feels rough. She is the same hair."
+3. Father shaving: "It grows back thicker." Narrator: "In a test, men shaved one leg for months. The hair grew back no thicker. Stubble only feels rough, because its tip is cut flat."
 4. Birthday party, parent: "It's all that sugar." Narrator: "In tests, nobody knew which children got sugar. Nobody could tell them apart."
 5. Desert: "Black? You'll roast!" Narrator: "A loose black robe was tested in the desert. Moving air carried the extra heat away. No hotter than white."
 
