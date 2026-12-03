@@ -1,7 +1,7 @@
 # Work and power: when a force does work, when it does none, and how fast the work gets done
 `sci.energy.work-and-power.L5`
 
-**Summary.** Hold a full water bottle straight out at arm's length for one minute. Your arm aches, and yet in science you have done no work on the bottle, so why is that? In this lesson you lift a one-kilogram bottle slowly and then quickly, time yourself, and work out your own power in watts. You find out what scientists mean by work, how work differs from energy, and why a fast lift and a slow lift leave the bottle with exactly the same gain. Then you read the watts on the appliances at home and see what one unit on the electricity bill really is.
+**Summary.** Hold a full water bottle straight out at arm's length for one minute. Your arm aches, and yet in science you have done no work on the bottle, so why is that? In this lesson you lift a one-kilogram bottle slowly, then quickly, and find that the gain is the same but the watts are not. You find out what scientists mean by work and how it differs from energy. Then you read the watts on the appliances at home and see what one unit on the electricity bill really is.
 
 **Intro.** *Push hard against a wall for ten seconds. Now push a chair across the floor for ten seconds. Both made you try. In which one did you do work?* In everyday talk, both were work, and so is homework. In science the word is kept for one narrow thing: a force making something move. The chair moved, so you did work on the chair. The wall did not move, so you did none on the wall, however hard you pushed. That narrow meaning lets us count work as a number, and compare a child, a pump and a ceiling fan with the same ruler. Today you will measure your own work and how fast you can do it.
 
@@ -37,10 +37,10 @@
 - **Ramp**: A slope that lets you lift a load with a smaller push over a longer path. *e.g.* A plank leaned against a lorry lets you roll a drum up with a smaller push than lifting it straight up.
 - **Lever**: A stiff bar that turns on a fixed point. A small force far from the turning point can balance a large load near it. *e.g.* A long spanner turns a tight nut with a small push.
 - **Pulley**: A wheel with a rope over it. A pulley changes the direction of a pull, and a set of pulleys can share a load between several ropes. *e.g.* A pulley over a well lets you pull down to raise a bucket.
-- **Yetram**: A South Indian water lift: a long pole turning on a post, with a bucket on one end and a weight on the other, used for raising well water. *e.g.* Farmers in Tamil Nadu and Andhra Pradesh used the yetram to water fields.
+- **Yetram**: A South Indian water lift. It is a long pole turning on a post, with a bucket on one end and a weight on the other, used for raising well water. *e.g.* Farmers in Tamil Nadu and Andhra Pradesh used the yetram to water fields.
 - **Power**: How fast work is done. Power is the work divided by the time taken, and it is measured in watts. *e.g.* Two children carry the same bag up the same stairs. The one who takes less time has more power.
 - **Watt**: The unit of power. One watt is one joule each second. *e.g.* A 9-watt bulb takes in 9 joules of electrical energy each second it is on.
-- **Horsepower**: An older unit of power, about 746 watts. Many pumps and engines in India are still sold by horsepower. *e.g.* A half-horsepower water pump has a power of about 373 watts.
+- **Horsepower**: An older unit of power, roughly 746 watts. Many pumps and engines in India are still sold by horsepower. *e.g.* A half-horsepower water pump has a power of roughly 373 watts.
 - **Appliance**: A machine used in the home, such as a fan, a mixer or a fridge, that runs on electricity. *e.g.* A ceiling fan is an appliance with its power in watts printed on a label.
 - **Kilowatt**: One thousand watts. *e.g.* An electric iron of 1,000 watts is one kilowatt.
 - **Kilowatt-hour**: The energy used by 1,000 watts running for one hour. It is the 'unit' on an Indian electricity bill. *e.g.* A 2,000-watt geyser running for half an hour uses one kilowatt-hour.
@@ -72,8 +72,8 @@ A force is a push or a pull. In science, work needs two things together. A force
 **Definition:** The newton is the unit of force. On the Earth's surface, gravity pulls a mass of one kilogram down with a force of about 10 newtons. That downward force is the thing's weight.
 
 Before we can count work, we need a number for the force. Forces are measured in newtons. Hold a small lemon or a 100-gram bar of soap on your flat palm. The press you feel is about one newton. The Earth pulls every kilogram down with about 10 newtons. So a one-litre bottle of water, which has a mass of one kilogram, weighs about 10 newtons. A 5-kilogram bag of rice weighs about 50 newtons. To lift a thing steadily, you must pull up with a force equal to its weight.
-- e.g. A child with a mass of 30 kilograms weighs about 300 newtons.
-- e.g. A full 20-litre water can weighs about 200 newtons, which is why it takes two hands.
+- e.g. A child with a mass of 30 kilograms weighs roughly 300 newtons.
+- e.g. A full 20-litre water can weighs roughly 200 newtons, which is why it takes two hands.
 - e.g. On the Moon, the same one-kilogram bottle would weigh under 2 newtons, because the Moon pulls less.
 ### Work is the force multiplied by the distance moved, and is measured in joules · *defined*
 **Definition:** Work = force × distance moved in the direction of the force. One joule is the work done when a force of one newton moves something through one metre.
@@ -86,7 +86,7 @@ To find how much work was done, multiply the force by the distance the thing mov
 ### If nothing moves, no work is done, however hard the push · *defined*
 **Definition:** When a force acts on a thing and the thing does not move, the distance is zero, so the work done on that thing is zero.
 
-Push a wall with all your strength. The force is large. The wall moves zero metres. Any number multiplied by zero is zero, so the work done on the wall is zero joules. The same is true when you hold a heavy bucket still, or sit on a chair. Your weight presses on the chair with about 300 newtons all day, and no work is done, because nothing moves. No force also means no work. A ball rolling freely across a very smooth floor moves a long way, but nobody is pushing it along, so nobody is doing work on it.
+Push a wall with all your strength. The force is large. The wall moves zero metres. Any number multiplied by zero is zero, so the work done on the wall is zero joules. The same is true when you hold a heavy bucket still, or sit on a chair. A child's weight presses on the chair with roughly 300 newtons all day, and no work is done, because nothing moves. No force also means no work. A ball rolling freely across a very smooth floor moves a long way, but nobody is pushing it along, so nobody is doing work on it.
 - e.g. A pillar holds up a roof for a hundred years and does no work on the roof.
 - e.g. A bus stuck in mud: six people push and the bus stays put, so they do no work on the bus.
 - e.g. A book lying on a shelf is pressed up by the shelf with a steady force, and no work is done.
@@ -134,15 +134,15 @@ Do 10 joules of work lifting a bottle onto a table, and the bottle now has 10 jo
 ### Energy can be counted exactly, but nobody can say what energy is · *idea*
 **Definition:** Energy is a number that scientists can calculate for any situation and that keeps the same total through every change. Science has no final account of what energy is.
 
-You can now count energy in joules, and follow it from a meal to a muscle to a lifted bottle. In every test ever made, the total before and the total after have matched. That is all science can say. Nobody has seen energy by itself, apart from a thing that has it. The physicist Richard Feynman told his students that physics does not know what energy is, and only knows how to calculate it. What do you think the joules are a count of?
+You can now count energy in joules, and follow it from a meal to a muscle to a lifted bottle. In every test ever made, the total before and the total after have matched. That is all science can say. Nobody has seen energy by itself, apart from a thing that has it. The physicist Richard Feynman told his students that physics does not know what energy is, and only knows how to calculate it. What do you think the joules are a count of? Time is in the same position. Every power sum divides by it, and a clock counts it, but what time itself is, nobody can say for sure.
 - e.g. A raised bottle and the same bottle on the floor look identical, yet one has 10 joules more.
 - e.g. The joule can count a lifted bottle, a hot cup of tea and a laddu, three things that seem to have nothing in common.
 - **Richard Feynman, in his Lectures on Physics, given in the early 1960s:** Energy is a number we can calculate, and it never changes in total. It is not a description of a mechanism or of anything concrete. We have no knowledge of what energy is.
-- **The Samkhya school of Indian philosophy:** This old school teaches that the world's material nature, called prakriti, is always active, and that all doing belongs to nature and not to the self who watches. It is a teaching about who acts, not a physics of joules. It asks a question physics leaves alone: what is it that does the work?
+- **The Samkhya school of Indian philosophy:** This old school teaches that the world's material nature, called prakriti, is always active. All doing belongs to nature, and not to the self who watches. It is a teaching about who acts, not a physics of joules. It asks a question physics leaves alone: what is it that does the work?
 ### A machine never reduces the work: it lets you use a smaller force over a longer distance · *defined*
 **Definition:** A simple machine, such as a ramp, a lever or a set of pulleys, changes the size or direction of a force. The work needed stays the same or becomes a little more, because the smaller force must move through a longer distance.
 
-Lifting a 50-kilogram drum straight up onto a lorry one metre high needs a force of 500 newtons. That is 500 joules of work. Roll the drum up a plank 4 metres long, and the push needed is only about 125 newtons. But you push for 4 metres. 125 × 4 is still 500 joules. The ramp made the job easier, and did not make the work less. Friction on the plank adds a little more. Every simple machine makes this trade. You gain in force and pay in distance.
+Lifting a 50-kilogram drum straight up onto a lorry one metre high needs a force of 500 newtons. That is 500 joules of work. Roll the drum up a plank 4 metres long, and the push needed is only roughly 125 newtons. But you push for 4 metres. 125 × 4 is still 500 joules. The ramp made the job easier, and did not make the work less. Friction on the plank adds a little more. Every simple machine makes this trade. You gain in force and pay in distance.
 - e.g. A ghat road up to Ooty or Munnar winds in hairpin bends. The long gentle road lets an engine climb with a smaller force.
 - e.g. A single pulley over a well changes the direction of the pull. Pulling down is easier for a body than pulling up, and the work is the same.
 - e.g. A long spanner turns a tight nut with a small force, and your hand moves in a big circle.
@@ -152,21 +152,21 @@ Lifting a 50-kilogram drum straight up onto a lorry one metre high needs a force
 ### Power is how fast work is done, and is measured in watts · *defined*
 **Definition:** Power is the work done, or the energy passed on, in each second. Power = work ÷ time. One watt is one joule each second.
 
-Two children each carry a 5-kilogram bag of rice up one floor. Each does the same work, about 150 joules. One takes 5 seconds and the other takes 15. The work is equal, but something differs. The first child did the work three times as fast. How fast work is done is called power. To find it, divide the work by the time taken. The unit is the watt, which is one joule each second. The first child's power on the bag was 150 ÷ 5 = 30 watts. The second child's was 150 ÷ 15 = 10 watts.
+Two children each carry a 5-kilogram bag of rice up one floor. Each does the same work, roughly 150 joules. One takes 5 seconds and the other takes 15. The work is equal, but something differs. The first child did the work three times as fast. How fast work is done is called power. To find it, divide the work by the time taken. The unit is the watt, which is one joule each second. The first child's power on the bag was 150 ÷ 5 = 30 watts. The second child's was 150 ÷ 15 = 10 watts.
 - e.g. In the Bottle Lift Power Test, twenty lifts of a one-kilogram bottle through one metre are 200 joules of work, done slowly or quickly. Only the watts change.
 - e.g. A small pump and a large pump can both fill the same tank. The large pump has more power, so it finishes sooner.
 - e.g. A tortoise and a hare of the same weight who climb the same hill do the same work. The hare has more power.
 ### You can work out your own power from a flight of stairs · *defined*
 **Definition:** A person's power while climbing is their weight in newtons, multiplied by the height climbed in metres, divided by the time in seconds.
 
-A child with a mass of 30 kilograms weighs about 300 newtons. One floor of stairs is about 3 metres high. Climbing it lifts the child's own body, so the work is 300 × 3 = 900 joules. If the walk up takes 9 seconds, the power is 900 ÷ 9 = 100 watts. If a brisk climb takes 6 seconds, the power is 150 watts. A person can keep up about 75 to 100 watts of useful power for a long time. For a few seconds, a strong sprinter or cyclist can give more than 1,000 watts, and then must slow down.
+Take a child with a mass of 30 kilograms. Her weight is roughly 300 newtons. One floor of stairs is about 3 metres high. Climbing it lifts the child's own body, so the work is 300 × 3 = 900 joules. If the walk up takes 9 seconds, the power is 900 ÷ 9 = 100 watts. If a brisk climb takes 6 seconds, the power is 150 watts. A person can keep up about 75 to 100 watts of useful power for a long time. For a few seconds, a strong sprinter or cyclist can give more than 1,000 watts, and then must slow down. Bigger or smaller, stronger or weaker, every body has its own numbers, and none is better. The sum only shows how weight, height and time fit together.
 - e.g. 100 watts is about the power of an old-style filament bulb, and about eleven 9-watt LED bulbs.
 - e.g. A trained racing cyclist can hold a few hundred watts for an hour. Most people cannot hold that for a minute.
 - e.g. In 1979 the cyclist Bryan Allen pedalled a very light aircraft, the Gossamer Albatross, across the English Channel, on the power of his legs alone.
 ### Horsepower: an older unit of power that came from selling steam engines · *defined*
-**Definition:** One horsepower is a unit of power equal to about 746 watts. The Scottish engineer James Watt set it in the late 1700s to compare his steam engines with the horses they replaced.
+**Definition:** One horsepower is a unit of power equal to roughly 746 watts. The Scottish engineer James Watt set it in the late 1700s to compare his steam engines with the horses they replaced.
 
-In the late 1700s, mills and mines used horses walking in circles to turn their machines. James Watt wanted to sell steam engines to the owners. They asked how many horses one engine could replace. So Watt worked out how fast a strong mill horse does work over a full shift, and called that rate one horsepower. It equals about 746 watts. The unit of power, the watt, was later named after him. In India, water pumps and motors are still sold by horsepower. A half-horsepower pump has a power of about 373 watts.
+In the late 1700s, mills and mines used horses walking in circles to turn their machines. James Watt wanted to sell steam engines to the owners. They asked how many horses one engine could replace. So Watt worked out how fast a strong mill horse does work over a full shift, and called that rate one horsepower. It equals roughly 746 watts. The unit of power, the watt, was later named after him. In India, water pumps and motors are still sold by horsepower. A half-horsepower pump has a power of roughly 373 watts.
 - e.g. A half-horsepower pump, working perfectly, would lift 1,000 litres to a tank 9 metres up in about 4 minutes. A real pump takes longer, because some energy becomes heat and sound.
 - e.g. A small scooter engine gives about 7 or 8 horsepower.
 - e.g. A person working steadily gives about one-tenth of a horsepower.
@@ -175,7 +175,7 @@ In the late 1700s, mills and mines used horses walking in circles to turn their 
 ### The watts on an appliance tell you how fast it uses energy · *defined*
 **Definition:** The watt rating printed on an electrical appliance is the electrical energy the appliance takes in each second while it runs.
 
-Look at the box of an LED bulb, or the label plate on a fan or a mixer. You will find a number followed by W, for watts. A 9-watt LED bulb takes in 9 joules of electrical energy each second. An ordinary ceiling fan takes about 75 watts. A mixer takes about 500 to 750 watts, an electric iron about 1,000, and a water-heating geyser about 2,000. The number tells you the rate, and not the total. A geyser left on for ten minutes can use less energy than a fan left on all night. Read labels with your eyes only, and never touch plugs, sockets or wires.
+Look at the box of an LED bulb, or the label plate on a fan or a mixer. You will find a number followed by W, for watts. A 9-watt LED bulb takes in 9 joules of electrical energy each second. An ordinary ceiling fan takes roughly 75 watts. A mixer takes roughly 500 to 750 watts, an electric iron roughly 1,000, and a water-heating geyser about 2,000. The number tells you the rate, and not the total. A geyser left on for ten minutes can use less energy than a fan left on all night. Read labels with your eyes only, and never touch plugs, sockets or wires.
 - e.g. A 9-watt LED bulb gives about as much light as an old 60-watt filament bulb.
 - e.g. A newer kind of ceiling fan, sold as BLDC, moves the same air on about 30 watts.
 - e.g. A phone charger is marked in watts too, often between 10 and 30.
@@ -188,14 +188,14 @@ The watts say how fast energy is used. To find how much was used, multiply by th
 - e.g. A 30-watt fan running the same 10 hours uses 300 watt-hours, under a third of a unit.
 - e.g. The meter outside a home counts kilowatt-hours, not watts.
 ### No machine turns all the energy it takes in into the work we want · *defined*
-**Definition:** The efficiency of a machine is the share of the energy taken in that comes out as the useful work or the useful energy wanted. It is always less than the whole, because some energy becomes heat, sound or other forms that are not wanted.
+**Definition:** The efficiency of a machine is the share of the energy put in that comes out as the useful job wanted. The share is always less than the whole, because some energy becomes unwanted heat or sound.
 
-A ceiling fan takes in electrical energy to move air. Feel the centre of a fan that has just been switched off, with a grown-up's help, and you may find it warm. Some of the energy became heat in the motor, and some became the hum you hear. The share that does the wanted job is called the efficiency. An old filament bulb turned less than a tenth of its energy into light. An LED bulb turns several times more into light, which is why 9 watts can do the job of 60. Your own muscles turn about a quarter of the food energy they use into work.
+A ceiling fan takes in electrical energy to move air. A fan that has run for hours is warm at the motor. A grown-up can check this once the fan is switched off and still. Some of the energy became that heat, and some became the hum you hear. The share that does the wanted job is called the efficiency. An old filament bulb turned less than a tenth of its energy into light. An LED bulb turns several times more into light, which is why 9 watts can do the job of 60. Your own muscles turn about a quarter of the food energy they use into work.
 - e.g. A petrol engine turns only about a quarter to a third of the fuel's energy into movement. The rest leaves as heat.
 - e.g. A good electric motor turns more than eight-tenths of its electrical energy into movement.
 - e.g. A cycle with a clean, oiled chain passes nearly all the work of the legs to the wheel.
 ### Nobody has ever built a machine that gives out more work than the energy put in · *defined*
-**Definition:** A perpetual motion machine is an imagined machine that would keep doing work for ever with no energy supplied. Every design ever tested has failed, and the law that energy keeps the same total says none can work.
+**Definition:** A perpetual motion machine is an imagined machine that would keep working for ever with no energy supplied. Every design tested has failed. The law that energy keeps the same total says none can work.
 
 For about a thousand years people have tried to build a machine that runs for ever and gives work for nothing. One of the oldest written designs is from India. About 1150 CE, the mathematician Bhaskara the Second described a wheel with curved spokes half filled with mercury, a heavy liquid metal. He thought the shifting mercury would keep one side heavier, so the wheel would turn by itself. It does not. The heavy side is always balanced by more spokes on the other side. In 1775 the Academy of Sciences in Paris announced that it would stop examining such machines. Not one has ever worked.
 - e.g. A toy 'drinking bird' that dips for hours is not perpetual motion. It takes heat from the air of the room.
@@ -227,7 +227,7 @@ Work and power are not only about machines. Your heart is a pump. At rest, your 
 - e.g. An elephant lifting a 200-kilogram log one metre does about 2,000 joules of work on the log.
 - e.g. A person's whole body at rest uses about 80 to 100 watts. Nearly all of it leaves as heat and very little as work on other things.
 ### The science word 'work' leaves out most of what people mean by work · *idea*
-**Definition:** The physics definition of work counts only energy passed on by a force that moves something. Thinking, caring, teaching, planning and waiting are work in everyday life, and are not counted by that definition.
+**Definition:** The physics meaning of work counts only energy passed on by a force that moves something. Thinking, caring, teaching, planning and waiting are work in everyday life. The physics meaning does not count them.
 
 Your brain uses about 20 watts while you solve a sum. It moves nothing, so by the physics meaning it does no work on anything. A person who watches a sick child all night lifts very little. A cook who decides what forty people will eat does the hardest part while standing still. Physics chose a narrow meaning on purpose, because a narrow thing can be measured. That choice says nothing about what is valuable. So which kinds of work should be counted, and who decides? This is a real question, and people answer it differently.
 - e.g. A chess player sitting for five hours can be worn out, though the pieces moved weigh a few grams.
@@ -235,25 +235,25 @@ Your brain uses about 20 watts while you solve a sum. It moves nothing, so by th
 - e.g. A security guard, a lifeguard and a night nurse are paid to be ready, not to move things.
 - **Physicists and engineers:** The narrow definition is what makes it possible to compare a pump, a horse and a person fairly, and to design machines. It was never meant to measure effort or worth.
 - **India's National Statistical Office, in its Time Use Survey of 2019:** The survey asked people across India how they spent each part of a day. It found that women spend far more hours than men on cooking, cleaning and caring for family members, none of it paid. Many economists argue that this work should be counted when a country measures what its people produce.
-- **The Bhagavad Gita, in its teaching on action:** Krishna teaches Arjuna that a person has a right to the doing of a task and not to its results, and that the wise can see action in what looks like stillness and stillness in what looks like action. Here the measure of work is the spirit in which it is done.
+- **The Bhagavad Gita, in its teaching on action:** Krishna teaches Arjuna that a person has a right to the doing of a task, and not to its results. He also says that the wise can see action in what looks like stillness, and stillness in what looks like action. Here the measure of work is the spirit in which it is done.
 
 ## Mostly agreed
 - A fixed amount of work always gives the same amount of heat. *How we know:* In the 1840s James Joule let falling weights turn a paddle wheel inside a closed tub of water, and measured the small rise in temperature. However he did the work, about 4.2 joules were needed to heat one gram of water by one degree Celsius. Others have repeated this many times.
-- Women in parts of East Africa carry loads on their heads more cheaply, in energy, than science had expected. *How we know:* In 1986 Geoffrey Maloiy, Norman Heglund and colleagues measured the oxygen used by women of the Luo and Kikuyu peoples of Kenya while they walked with loads on their heads. The women could carry up to about a fifth of their body weight with no measurable rise in energy use. Untrained people used more energy with any load.
+- Women in parts of East Africa carry loads on their heads more cheaply, in energy, than science had expected. *How we know:* In 1986, Geoffrey Maloiy, Norman Heglund and colleagues measured the oxygen used by women of the Luo and Kikuyu peoples of Kenya. The women walked with loads on their heads. They could carry up to about a fifth of their body weight with no measurable rise in energy use. People who had never carried loads this way used more energy with any load.
 - A person's leg power is enough to fly a specially built aircraft. *How we know:* In 1979 Bryan Allen pedalled the Gossamer Albatross, designed by Paul MacCready's team, across the English Channel. The aircraft weighed less than the pilot, and he had to keep up roughly 250 to 300 watts for nearly three hours.
-- Storing or wiping out information has an energy cost, however small. *How we know:* In 1961 the physicist Rolf Landauer worked out a lowest possible amount of heat that must be given off when one bit of information is erased. In 2012 a team led by Eric Lutz and Sergio Ciliberto measured this tiny amount with a single glass bead held in a beam of light.
+- Storing or wiping out information has an energy cost, however small. *How we know:* In 1961 the physicist Rolf Landauer worked out the smallest amount of heat that must be given off when one bit of information is erased. In 2012 a team including Antoine Bérut, Sergio Ciliberto and Eric Lutz measured this tiny amount. They used a single glass bead held in a beam of light.
 
 ## How we found out
-**Émilie du Châtelet, Willem 's Gravesande, James Watt, Count Rumford (Benjamin Thompson), Gaspard-Gustave de Coriolis, Sadi Carnot, Julius Robert Mayer, James Joule, About 1720 to 1850.** For centuries, heat was thought to be an invisible fluid, called caloric, that flowed out of hot things. Work was a separate matter. The idea was believable, because heat does seem to pour from a hot cup into a hand. In 1798 Count Rumford was in charge of boring cannon in Munich. The drilling made heat for as long as the horses turned the drill. A fluid stored in the metal should have run out. He argued that the work itself was becoming heat. In 1829 the French engineer Gaspard-Gustave de Coriolis gave the name 'work' to force multiplied by distance. In the 1840s the German doctor Julius Robert Mayer and the English brewer's son James Joule each showed that a fixed amount of work always gives the same amount of heat. Earlier, in 1740, Émilie du Châtelet had shown from Willem 's Gravesande's clay tests how the energy of movement grows with speed. Together these findings gave one idea: work, heat and movement are forms of one quantity, energy, whose total does not change.  
+**Émilie du Châtelet, Willem 's Gravesande, James Watt, Count Rumford (Benjamin Thompson), Gaspard-Gustave de Coriolis, Sadi Carnot, Julius Robert Mayer, James Joule, About 1720 to 1850.** For centuries, heat was thought to be an invisible fluid, called caloric, that flowed out of hot things. Work was a separate matter. The idea was believable, because heat does seem to pour from a hot cup into a hand. In 1798 Count Rumford was in charge of boring cannon in Munich. The drilling made heat for as long as the horses turned the drill. A fluid stored in the metal should have run out. He argued that the work itself was becoming heat. In 1829 the French engineer Gaspard-Gustave de Coriolis gave the name 'work' to force multiplied by distance. In the 1840s two men each showed that a fixed amount of work always gives the same amount of heat. They were the German doctor Julius Robert Mayer and the English brewer's son James Joule. Earlier, in 1740, Émilie du Châtelet had shown from Willem 's Gravesande's clay tests how the energy of movement grows with speed. Together these findings gave one idea: work, heat and movement are forms of one quantity, energy, whose total does not change.  
 *What people believed before:* Heat is a weightless fluid called caloric, and has nothing to do with work. It was believable because heat does seem to flow from hot things to cold ones, like water running downhill.
 
 ## Challenging perspectives
 - **Energy should be defined as the ability to do work.** (Most school textbooks, following nineteenth-century engineers such as William Rankine; *debated*)  
   For: The definition is short, ties energy to something a child can picture, and works well for raised weights, springs and moving things.  
-  Against: Robert Lehrman in 1973, and many physics teachers since, point out that heat energy spread evenly through a room cannot be made to do work. They argue that the definition teaches something false, and that it is more honest to say energy is a quantity whose total never changes.
+  Against: Robert Lehrman in 1973, and many physics teachers since, point out a problem. Heat energy spread evenly through a room cannot be made to do work. They say the definition teaches something false. They think it is more honest to say energy is a quantity whose total never changes.
 - **People who carry head loads from childhood use a special way of walking that saves energy.** (Norman Heglund, Giovanni Cavagna and colleagues, in 1995; *debated*)  
-  For: Their measurements suggested that the trained women passed energy between the rise and fall of the body and its forward movement, like a swinging pendulum, more completely than other walkers. That would explain the low cost found in 1986.  
-  Against: Later studies of porters in Nepal and of other head-load carriers did not find the same pendulum saving. Some researchers think the saving comes from slow, steady pacing and frequent rests, or that the first measurements were on too few people.
+  For: Their measurements suggested that the trained women swapped energy between the rise and fall of the body and its forward movement, like a swinging pendulum. They did this more fully than other walkers. That would explain the low cost found in 1986.  
+  Against: Later studies of porters in Nepal and other head-load carriers did not find the same pendulum saving. Some researchers think pacing explains the saving. Others think the first measurements were on too few people.
 - **A machine can be built that gives out more energy than it takes in.** (Inventors from about 1150 CE to today, including many sellers of 'free energy' devices; *rejected*)  
   For: The designs often look convincing, and a wheel can spin for a long time on good bearings.  
   Against: Every machine tested has stopped, or has been found to have a hidden supply. The rule that energy keeps the same total has passed every test for more than 150 years. Patent offices in several countries refuse such claims unless a working model is shown.
@@ -269,9 +269,9 @@ You have measured work in joules and your own power in watts. Now we ask what th
 - *what is life:* A hook holds a bottle by staying as it is. A living arm holds it by acting again and again, every moment. A living being has to keep spending energy just to stay the same. Stillness in a living body is always a kind of doing.
 - *what is this world:* Every piece of work is energy passing from one thing to another, with the total unchanged. Nothing in the world does work alone, because there is always a giver and a receiver. The world is one account, and each thing in it is a place where energy is passing through.
 
-The work sum never has only one thing in it. There is always a thing that pushes and a thing that moves, and what one loses the other gains. Follow any lift backwards and you pass through a muscle, a meal, a plant and the Sun, with the same joules handed along. No link in that chain made the energy or owns it. Consciousness is the ground from which the pusher, the pushed and the joules between them all arise, and the unbroken account is one sign that they belong together. Many physicists accept the account and stop before this last step. Their view is given below.
+The work sum never has only one thing in it. There is always a thing that pushes and a thing that moves, and what one loses the other gains. Follow any lift backwards and you pass through a muscle, a meal, a plant and the Sun, with the same joules handed along. No link in that chain made the energy or owns it. On one view, consciousness is the ground from which the pusher, the pushed and the joules between them all arise. The unbroken account is one sign that they belong together. Many physicists accept the account and stop before this last step. Their view is given below.
 
-- **The Bhagavad Gita, in Krishna's teaching to Arjuna on action:** Krishna says that the wise person sees inaction in action, and action in inaction. He also teaches that all actions are carried out by the qualities of nature, while a person misled by the sense of 'I' thinks, 'I am the doer'. (The bottle held still looks like inaction, and inside the arm there is ceaseless action. That is a small physical picture of the first line. The Gita is speaking of the self and of freedom, which is far more than muscle fibres. The lesson only shows that 'who is doing?' is a real question even in a simple lift.)
+- **The Bhagavad Gita, in Krishna's teaching to Arjuna on action:** Krishna says that the wise person sees inaction in action, and action in inaction. He also teaches that all actions are carried out by the qualities of nature. A person misled by the sense of 'I' thinks, 'I am the doer'. (The bottle held still looks like inaction, and inside the arm there is ceaseless action. That is a small physical picture of the first line. The Gita is speaking of the self and of freedom, which is far more than muscle fibres. The lesson only shows that 'who is doing?' is a real question even in a simple lift.)
 - **The Tao Te Ching, the Chinese classic linked to Laozi:** The text teaches wu wei, which means acting without forcing. It says that the Way never strives, and yet nothing is left undone. Water is its favourite example: soft, yielding, and able to wear away rock. (A ramp, a lever and a ghat road get a heavy job done with a small force over a long path. The work is not less. The forcing is less. The teaching is about how to live, and the machine is only a small picture of it.)
 - **Thiruvalluvar, in the Tirukkural, in the chapter on steady effort:** The poet says that even where fortune does not help, effort gives the reward that the body's labour has earned. (Here effort itself is honoured, whatever the result. The physics of this lesson separates effort from work done. The Kural reminds us that the separated part, the trying, has a worth of its own that joules do not count.)
 - Science (settled): In every measured change, the work done on a thing equals the energy that thing gains, and the total energy of everything involved stays the same.
@@ -336,7 +336,7 @@ Valliammai looked at her list. The pump, the payasam and the water pots together
 
 'Bodies are costly,' said Alamelu. 'Of every four joules of food your muscles use, about one becomes work. The rest becomes heat. And most of what you eat is spent on staying alive, not on lifting.'
 
-Valliammai ate the laddu slowly. Then she turned to a clean page and ruled two columns. Over one she wrote 'What the thing got'. Over the other she wrote 'What it cost the doer'. She looked across at the swing, where her great-grandmother was telling someone where the brass lamps were kept.
+Valliammai ate the laddu slowly. Then she turned to a clean page and ruled two columns. Over one she wrote 'What the thing got'. Over the other she wrote 'What it cost the doer'. She looked across at the swing, where her grandmother was telling someone where the brass lamps were kept.
 
 She did not yet know what to call the third column.
 
@@ -355,7 +355,7 @@ She did not yet know what to call the third column.
   *Parent does:* Cut out the 24 cards and shuffle them. Read the rules together. Do one practice card with the card on top, and show how the back checks the answer.  
   *Parent says:* In this game we use the science meaning of work: a force moves something in the direction of the force. Which do you think does work, pushing a wall or pushing a chair? Why?  
   *Child mode:* Cut out the cards and shuffle them. Learn the rules and try one card for practice.
-  - Ask: Does pushing a wall do work on the wall? (good: No. The wall does not move, so the distance is zero and the work is zero.; No work, however hard you push.)
+  - Ask: Does pushing a wall do work on the wall? (good: No. A wall moves no distance, and anything times zero is zero, so no joules are handed over.; No work, however hard you push.)
   - Note: Cutting is for the grown-up if the child is under 10. Keep the cards in an envelope after the game. Keep the answers on the backs hidden.
 - **g1s2 (20 min)**  
   *Parent does:* Play until all 24 cards are read. Take turns as reader. After each card, ask one guesser to tell the working out loud before the reader turns the card.  
@@ -384,7 +384,7 @@ She did not yet know what to call the third column.
   *Parent says:* Will lifting slowly and lifting quickly give the bottle the same energy? Will the watts be the same? Why do you think so?  
   *Child mode:* Measure the table height. Write your guess and a reason.
   - Ask: What stays the same and what changes between the slow set and the fast set? (good: Same: the bottle, the height and the number of lifts. Different: the time.; Only the speed of the lifting changes.)
-  - Note: One litre of water has a mass of one kilogram, and the bottle adds only a few grams. Use 10 newtons for the weight. If the table is not exactly one metre, use the real height in the sums.
+  - Note: One litre of water has a mass of one kilogram, and the bottle adds only a few grams. Use 10 newtons for the weight. If the table is not exactly one metre, use the real height in the sums. Anyone can do ten lifts instead of twenty, or use a half-full bottle (about 5 newtons). Change the sums to match. Bodies differ, so nobody's watts are better or worse than anybody else's.
 - **s2 (8 min)**  
   *Parent does:* Slow set. The helper starts the timer as the bottle first leaves the floor. Lift it to the table and lower it gently, twenty times, taking about 3 seconds for each lift. The helper counts the lifts and stops the timer after the twentieth. Write the time.  
   *Parent says:* Lift slowly and steadily, about three seconds each lift. Keep count. How does your arm feel at the end?  
@@ -395,7 +395,7 @@ She did not yet know what to call the third column.
   *Parent does:* Rest for 5 minutes. While resting, work out the work for the slow set: 20 × 10 × the table height. Then divide by the time to find the watts.  
   *Parent says:* While your arm rests, work out the joules. Then divide by the seconds. What is your power in watts?  
   *Child mode:* Rest. Work out the joules and the watts for the slow set.
-  - Note: Hedged result to expect: for a child, the power for the whole set is probably somewhere between a few watts and about twenty watts. Lowering the bottle is included in the time, which makes the number lower than the power of the lifting alone.
+  - Note: Hedged result to expect: for a child, the power for the whole set is probably between a few watts and twenty watts. The time includes lowering the bottle. So the number is lower than the power of the lifting alone.
 - **s4 (6 min)**  
   *Parent does:* Fast set. Do twenty lifts as quickly as you can, lifting the bottle all the way to the table and lowering it with control. The helper times the whole set. Write the time. Then work out the joules and the watts.  
   *Parent says:* Now twenty quick lifts. Keep control. Stop if your arm hurts. How much faster was it than the slow set?  
@@ -420,11 +420,12 @@ She did not yet know what to call the third column.
   *Parent says:* Are your watts about the same as yesterday? Why might they differ?  
   *Child mode:* Repeat the slow and fast sets. Work out the watts. Compare with day 1.
   - Ask: Why do we repeat the test on a second day? (good: Because one try can be a fluke, and tiredness or pace can change the numbers.; To see whether the answer holds up.)
-  - Note: Backup: if the table is too high or too low, use a stool or shelf you can lift to safely, and measure its height. If no 1-litre bottle is available, two 500-millilitre bottles tied together work the same way.
+  - Note: Backup: if the table is too high or too low, use a stool or shelf you can lift to safely, and measure its height. If no 1-litre bottle is available, two 500-millilitre bottles tied together work the same way. If day 2 is missed, do it on the next day you can. If more than a week passes, treat it as a fresh day 1.
 ### e2 · Twice the speed: the dough dent test (35 min)
 - **question:** A hard ball drops into soft dough from three different heights. When the ball arrives at twice the speed, how much deeper is the dent?
 - **predict:** A ball dropped from 40 centimetres lands at twice the speed of one dropped from 10 centimetres. Guess how much deeper the dent will be. Will it be twice as deep, four times as deep, or something else? Say why you think so.
 - **fair test:** The same ball, the same dough and the same person drop each time. Only the height changes. The dough is smoothed flat before every drop. Each height is dropped three times, because one drop can land on a hard or a soft spot. Measure each dent and take the middle value.
+- **safety:** A steel ball or a supari is a choking risk for children under 5, so keep it away from them. Drop the ball over a table, and keep toes clear.
 - **record:** Write the dent depth for each drop and the middle value for each height. Then write what you thought, what you saw and why. Compare the 40 centimetre dent with the 10 centimetre dent.
 - **results table:** Height of drop (centimetres) | Dent depth, drop 1 (millimetres) | Dent depth, drop 2 (millimetres) | Dent depth, drop 3 (millimetres) | Middle value (millimetres)
 - **s1 (8 min)**  
@@ -432,7 +433,7 @@ She did not yet know what to call the third column.
   *Parent says:* The ball from 40 centimetres lands at twice the speed of the ball from 10 centimetres. How much deeper will the dent be? Twice, four times or something else? Why do you think so?  
   *Child mode:* Make the dough flat and smooth. Write your guess and a reason.
   - Ask: What is kept the same, and what is changed? (good: Kept: the ball, the dough and the way of dropping. Changed: only the height.; Only the height changes.)
-  - Note: If the dough is too stiff to dent or so soft that it swallows the ball, add a little flour or water. Fresh atta dough works better than dough that has dried. Do not tell the child which answer is right.
+  - Note: If the dough is too stiff to dent or so soft that it swallows the ball, add a little flour or water. Fresh atta dough works better than dough that has dried. Do not tell the child which answer is right. If the dent from 10 centimetres is under 2 millimetres, use softer dough or a heavier ball.
 - **s2 (10 min)**  
   *Parent does:* Drop the ball from 10 centimetres, three times. After each drop, push a toothpick into the dent until it touches the bottom. Mark the dough level with a finger and measure the toothpick against the ruler. Smooth the dough flat before the next drop. Write each depth.  
   *Parent says:* Let the ball go without pushing it. How deep is each dent? Smooth the dough before the next drop.  
@@ -457,7 +458,7 @@ She did not yet know what to call the third column.
 ### a1 · Work or no work: six things to push, pull and hold (20 min)
 - **record:** Draw a table with four columns: the thing, was there a force, did it move in the direction of the force, and was work done. Fill in one row for each of the six.
 - **a1s1 (5 min)**  
-  *Parent does:* Draw the table. Draw the table. Then list the six tries. Push the wall for 10 seconds. Push the chair 2 metres across the floor. Hold the full bottle at arm's length for 20 seconds. Carry the bottle across the room. Lift the bottle onto the table. Slide the book across the floor and let it stop. Ask the child to guess the work call for each, with a reason.  
+  *Parent does:* Draw the table. Then list the six tries. Push the wall for 10 seconds. Push the chair 2 metres across the floor. Hold the full bottle at arm's length for 20 seconds. Carry the bottle across the room. Lift the bottle onto the table. Slide the book across the floor and let it stop. Ask the child to guess the work call for each, with a reason.  
   *Parent says:* For each try, we will ask three questions. Is there a force? Does the thing move in the direction of the force? So is work done on it? Guess first. What do you think for each?  
   *Child mode:* Draw the table. Write your guess for each of the six tries.
   - Ask: Which of the six do you think will tire you the most, and which will do the most work? (good: Any honest guess. The one that tires the most may not be the one that does the most work.; Holding the bottle tires the arm, but no work is done on the bottle.)
@@ -467,20 +468,20 @@ She did not yet know what to call the third column.
   *Child mode:* Do each try. Then fill in a row of the table.
   - Ask: When you carry the bottle across the room, why is your upward pull not doing work? (good: Because the bottle moves sideways and your pull is upward, at a right angle to the movement.; The movement is not in the direction of the pull.)
   - Ask: When the book slides and stops, what takes energy away from the book? (good: Friction between the book and the floor, which turns the energy to heat.; The rubbing force acts against the movement.)
-  - Note: In real walking the body rises and falls a little, so some work is done on the bottle at each step. The textbook answer treats a smooth carry. Ask the child to feel the floor under the book afterwards: it may feel slightly warm.
+  - Note: In real walking the body rises and falls a little, so some work is done on the bottle at each step. The textbook answer treats a smooth carry. The heat made by one slide is too small to feel. Rubbing your palms together hard for ten seconds makes more.
 - **a1s3 (5 min)**  
   *Parent does:* Look at the finished table. Ask which row surprised the child most, and ask about work and energy: what did the bottle gain when it was lifted onto the table?  
   *Parent says:* Which tired you most? Which did the most work on the thing? Are they the same? What did the bottle have more of after it was lifted?  
   *Child mode:* Look at your table. Which tired you most? Which did the most work?
   - Ask: What is the difference between the work done on the bottle and the energy the bottle gained? (good: The work is the energy handed over by your lift. The bottle then has that much more stored energy because of its height.; Work is the handing over, and energy is what the bottle has afterwards.)
   - Think: Is there anything you did today that tired you out and did no work in the science sense?
-### a2 · Stairs: your power on one floor (an optional extra) (25 min)
+### a2 · Stairs: the power of a bag lift on one flight (an optional extra) (25 min)
 - **record:** Write the height of one step, the number of steps, the total height, the two times, and the work and power for each pace.
 - **a2s1 (8 min) · grown-up needed**  
   *Parent does:* Measure one step from floor to floor in centimetres, and count the steps in one flight. Multiply to find the total height in metres. Pack two 1-kilogram packets in a strong bag, which weighs about 20 newtons.  
   *Parent says:* How high is one step? How many steps are there? So how high is the whole flight? How much does the bag weigh in newtons?  
   *Child mode:* Measure one step and count the steps. Work out the height of the flight.
-  - Note: Walk and never run. Hold the rail on every step, with one hand free. A grown-up stays on the stairs. The sum counts the bag only. Your own body is lifted too, which is far more work. If you do not have stairs, step up onto a low sturdy stool 20 times. Measure its height, and use 20 times the height as the total.
+  - Note: Walk and never run. Hold the rail on every step, with one hand free. A grown-up stays on the stairs. The sum counts the bag only. Your own body is lifted too, which is far more work. If you do not have stairs, step up onto a low sturdy stool 20 times. Measure its height, and use 20 times the height as the total. This stair test is optional. Skip it if stairs are hard for anyone at home: the table lift in the first experiment shows the same idea. Any pace is fine, nobody is compared, and no body is better or worse at it.
 - **a2s2 (10 min) · grown-up needed**  
   *Parent does:* Walk up the flight with the bag at a slow, easy pace. The helper times you from the bottom to the top. Rest. Then go up at a brisk walking pace, never running. Write both times.  
   *Parent says:* First go up slowly. Then go up briskly, but do not run. Who is timing you?  
@@ -501,9 +502,9 @@ She did not yet know what to call the third column.
   *Parent says:* Watts tell us how fast a thing uses energy. A bigger number means more joules each second. Which thing in your home do you think has the biggest number? Which the smallest?  
   *Child mode:* Learn the rule: look with your eyes only. Draw the table. Guess which thing has the biggest watts.
   - Ask: Why do we only look and never touch? (good: The plugs and wires carry the electricity that comes into the home, which is dangerous.; Mains electricity can hurt people, so only grown-ups touch plugs and sockets.)
-  - Note: If anyone gets an electric shock or is hurt, call 112 first. Nobody plugs in, switches on or opens anything for this activity. Read labels on boxes, bulbs, a charger that is already unplugged, and the plate on the base of a mixer or an iron. A fan or a geyser can be read from the floor with a torch.
+  - Note: If anyone gets an electric shock, nobody touches them until a grown-up has switched off the power at the main switch. Then call 112. Nobody plugs in, switches on or opens anything for this activity. Read labels on boxes, bulbs and a charger that is already unplugged. A grown-up can lift a mixer or a cool iron, unplugged, to show the plate on its base. A fan or a geyser can be read from the floor with a torch.
 - **a3s2 (10 min) · grown-up needed**  
-  *Parent does:* With the grown-up, find at least eight labels. Look for an LED bulb or its box, a fan, a mixer, an iron, a geyser, a phone charger, a television and a fridge. Copy the name and the watts. If there is no label, look at the box, or search for the model on a phone with the grown-up.  
+  *Parent does:* With the grown-up, find at least eight labels. Look for an LED bulb or its box, a fan, a mixer, an iron and a geyser. Look for a phone charger, a television and a fridge too. Copy the name and the watts. If there is no label, look at the box, or search for the model on a phone with the grown-up.  
   *Parent says:* Find the number with W. Write the name and the watts. Which has the most? Which has the least?  
   *Child mode:* Find eight labels. Write each name and its watts in your table.
   - Note: Watt numbers on labels can be for the highest power the thing uses. A fridge uses its power only while its motor runs. If your home uses a different set of things, use whatever you have.
@@ -519,7 +520,7 @@ She did not yet know what to call the third column.
   *Parent does:* Ask a grown-up to show a past bill. Find the units used and the number of days. Divide the units by the days. Write the units a day. The family's bill is private, so do not share a photo of it.  
   *Parent says:* How many units did the family use in this bill? Over how many days? How many units is that in a day?  
   *Child mode:* Find the units and the days on a bill. Divide to find the units a day.
-  - Ask: What is one unit on the bill? (good: One unit is the energy used by 1,000 watts running for one hour.; One kilowatt-hour.)
+  - Ask: What is one unit on the bill? (good: A unit is a kilowatt-hour: a 1,000-watt machine switched on for an hour.; One kilowatt-hour.)
   - Note: If a bill is not available, use the sum: a house using 120 units in 30 days uses 4 units a day. Keep amounts of money private.
 - **a4s2 (10 min)**  
   *Parent does:* Work out how many hours three appliances need to use one unit. The sum is 1,000 divided by the watts. Try a 9-watt bulb, a 75-watt fan and a 2,000-watt geyser. Use a calculator if you like.  
@@ -542,7 +543,7 @@ She did not yet know what to call the third column.
   *Parent says:* Which things use electricity at home? What watts are on their labels? Which do you think will use the most units in a day? Why do you think so?  
   *Child mode:* List the appliances. Write the watts from each label. Guess which will use the most units.
   - Ask: Which appliance has the most watts on your list? (good: Any honest answer, often the geyser, an iron or a heater.; The thing with the biggest number before the W.)
-  - Note: If anyone gets an electric shock or is hurt, call 112 first. Read labels only. If your home has few appliances, use the ones in the lesson. If a label cannot be found, ask the grown-up for the usual watts or use a search on a phone.
+  - Note: If anyone is hurt, call 112. Read labels only. If your home has few appliances, use the ones in the lesson. If a label cannot be found, ask the grown-up for the usual watts or use a search on a phone.
 - **p1s2 (10 min)**  
   *Parent does:* At the end of the day, ask the grown-up how many hours each appliance was on. Write the hours in the table. For a fridge, which switches on and off, ask the usual hours its motor runs, or leave it out.  
   *Parent says:* How many hours was each thing on today? Is that a guess or a count? Write 'guess' if it is a guess.  
@@ -567,7 +568,7 @@ She did not yet know what to call the third column.
 - **problem:** Raise a full one-litre bottle from the floor onto a table with the smallest push. Then check what the machine does to the work.
 - **your turn:** Design your own way to raise a heavy thing with a small push from things at home. There is more than one good answer. What did you gain, and what did you pay?
 - **constraints:** Use only things you can find at home. No glass.; The bottle must end on the table, lifted from the floor.; Measure the push with a stout rubber band: the longer the stretch, the bigger the push.; Try the straight lift first, so you have something to compare with.; Lift slowly and steadily, and never throw the bottle.
-- **general:** A long ramp, so the push is small and the distance is long.; A lever, such as a ruler over a pencil, so a small push at the long end lifts the bottle at the short end.; A rope over a smooth hook or rod, so you pull down and the bottle goes up.
+- **general:** A long ramp, so the push is small and the distance is long.; A lever, such as a stout plank over a brick, so a small push at the long end lifts the bottle a short way. Lift it a step at a time and slide books underneath.; A rope over a smooth hook or rod, so you pull down and the bottle goes up. The pull stays the same size, and only its direction changes.
 - **creative:** A set of steps made from books, so each lift is small and nothing is carried far.; A counterweight: a bag of rice on the other end of a rope that balances most of the bottle's weight, as the yetram does.; A spiral ramp wound around a tube, so the long path fits in a small space.
 - **ch1s1 (8 min)**  
   *Parent does:* Tie the rubber band to the bottle's string loop. Lift the bottle slowly straight up by the band to the table. A helper reads the stretch of the band in millimetres while the bottle moves. Write the stretch and the table height in centimetres.  
@@ -645,7 +646,7 @@ She did not yet know what to call the third column.
    **Answer:** 30,000 joules of work done by a pump → Energy (joules or units); a pump that does 250 joules every second → Power (watts); 2 units used by a heater → Energy (joules or units); a heater that uses 1,000 joules every second → Power (watts). *Why:* Energy is an amount. Power is how fast the energy is handed over, which is an amount each second.
 8. (write) Pump A fills a tank in 10 minutes. Pump B fills the same tank in 5. Compare their work and power.  
    **Answer:** The work is the same, because the same water is lifted the same height. Pump B has twice the power, because it does the same work in half the time.. *Why:* A good answer says the work is equal and the power differs, and links the power to the time.
-9. (mcq) A 12 W bulb runs 5 hours a day and a 9 W bulb runs 8, with equal light. Which uses more energy?  
+9. (mcq) Two bulbs give equal light: 12 W for 5 hours, or 9 W for 8 hours. Which uses more energy?  
    Options: The 12 W bulb, because it has more watts / They use the same energy / The 9 W bulb, 72 watt-hours against 60  
    **Answer:** The 9 W bulb, 72 watt-hours against 60. *Why:* Energy is power times time. 9 × 8 = 72 watt-hours, and 12 × 5 = 60 watt-hours. The bulb with fewer watts can use more if it is on for longer.
 10. (count) A 1,500 W heater runs for 2 hours. A unit is 1,000 watts used for one hour. How many units is that?  
@@ -654,7 +655,7 @@ She did not yet know what to call the third column.
    **Answer:** A plank from the ground to the lorry bed with the drum on it, a push arrow along the plank and a long distance marked. A note such as: the push is smaller but acts over a longer distance, so force × distance is about the same.. *Why:* A ramp trades a smaller force for a longer path, and friction makes the work a little more.
 12. (perspective) Should unpaid care work be counted when a country measures what its people produce?  
    **Answer:** Answers vary. A strong answer separates the physics meaning from the question of what a society should count, and gives a reason for the choice.. *Why:* The two views answer different questions, so they can both hold.
-13. (mcq) A machine takes in 100 joules, yet a claim says it gives out 120 joules of work. What is the likely explanation?  
+13. (mcq) A machine is given 100 joules, yet a claim says it gives out 120 joules of work. What is the likely explanation?  
    Options: The measurement is wrong, or there is a hidden energy supply / The machine made extra energy / The machine is very efficient  
    **Answer:** The measurement is wrong, or there is a hidden energy supply. *Why:* Energy is not made from nothing, and every machine tested gives out less than it takes in. So a claim of more points to a mistake or a hidden supply.
 14. (fill) A cyclist does 6,000 joules of work in 30 seconds. Her power is ____ watts.  
@@ -698,8 +699,8 @@ She did not yet know what to call the third column.
 
 ## Videos
 - **Work and power explained for children** (to be chosen, 6 min) id `to find`: To see work as force times distance, and power as work divided by time, with everyday examples. *Check:* A video id is still to be found. It should say that holding something still does no work on it, and should give joules and watts correctly.
-- **How a lever, a ramp and a pulley help with lifting** (to be chosen, 6 min) id `to find`: To see that a simple machine trades a smaller force for a longer distance and does not reduce the work. *Check:* A video id is still to be found. It should not say that machines save work.
-- **What is a kilowatt-hour on an electricity bill?** (to be chosen, 5 min) id `to find`: To see how watts and hours multiply into the units on a bill. *Check:* A video id is still to be found. It should say that one unit is 1,000 watts for one hour and should be set in India or give numbers that suit an Indian bill.
+- **How a lever, a ramp and a pulley help with lifting** (to be chosen, 6 min) id `to find`: To watch a ramp, a lever and a pulley at work, and hear why none of them makes the work smaller. *Check:* A video id is still to be found. It should not say that machines save work.
+- **What is a kilowatt-hour on an electricity bill?** (to be chosen, 5 min) id `to find`: To see what the units on a family's bill are made of: watts, and the hours they run. *Check:* A video id is still to be found. It should say that one unit is 1,000 watts for one hour and should be set in India or give numbers that suit an Indian bill.
 
 ## Quiz
 1. (mcq) Which of these is work in the science meaning?  
@@ -743,10 +744,10 @@ She did not yet know what to call the third column.
    **Answer:** False. *Why:* False. A ramp lets you use a smaller push, but over a longer path. The work is the same or a little more because of friction.
 
 ## Applications
-- Water pumps for homes, farms and apartment buildings in India are sold by their power, often in horsepower. A farmer or plumber chooses a pump by asking how much water, lifted how high, in how many minutes, which is work divided by time.
+- Water pumps for homes, farms and apartment blocks in India are sold by their power, often in horsepower. A farmer or plumber chooses a pump by asking three things: how much water, lifted how high, in how many minutes. That is work divided by time.
 - India's Bureau of Energy Efficiency star label on fans, fridges and air conditioners tells a family how much electricity the same job needs. A 5-star fan does the same work as a 2-star fan on fewer watts.
 - A switch from old filament bulbs to LED bulbs lets the same light come from far fewer watts. The LED turns a bigger share of the electricity into light.
-- Ramps, lifts and long hill roads are built so that people and vehicles can climb with a small force over a long distance. Ramps also make buildings usable by wheelchair users, who cannot use stairs.
+- Ramps, lifts and long hill roads are built so that people and vehicles can climb with a small force over a long distance. Ramps also make buildings usable by wheelchair users, for whom stairs are hard or impossible.
 - Cranes at ports such as Chennai and Mumbai lift very heavy containers. Engineers choose the motor by the work to be done and the time allowed, which is the power.
 - Cyclists and runners use power meters on a bike or a gym machine. These show how many watts they can give for a few seconds and for an hour, which shows how to train.
 - Many families in India have a solar water heater on the roof. It collects heat from the Sun, so that the geyser's thousands of watts do not have to run for as long.
@@ -794,7 +795,7 @@ She did not yet know what to call the third column.
 - A 30-kilogram drum has a weight of 300 newtons. Lifting it straight up 1 metre onto a lorry takes 300 joules of work. A smooth plank 3 metres long is used as a ramp, with no friction. What is the push along the ramp? **100 newtons. If friction makes the push 110 newtons, the work is 330 joules.**. The work stays 300 joules. The plank is 3 metres long, so the push is 300 ÷ 3 = 100 newtons. With 110 newtons, the work is 110 × 3 = 330 joules. (queues `math.fractions.ratio-and-proportion.L5`)
 - The energy of a moving thing grows with its speed multiplied by itself. Take the energy of a bus at 30 kilometres per hour as 1 unit. What is it at 60 and at 90 kilometres per hour? If the same braking force stops the bus in 10 metres from 30 kilometres per hour, how far does it need from 60? **4 units at 60 and 9 units at 90. About 40 metres from 60 kilometres per hour.**. At 60, the speed is twice as much, and 2 × 2 = 4. At 90, the speed is three times as much, and 3 × 3 = 9. The braking work equals the energy. The work is force times distance with the same force, so four times the energy needs four times the distance: 4 × 10 = 40 metres. (queues `math.number-sense.powers-and-roots.L5`)
 - Imagine a student's table is 0.8 metres high. She lifts a 1-kilogram bottle 20 times in 80 seconds, and again 20 times in 25 seconds. Use 10 newtons for the bottle. Find the work for each set, and the power for each. **The work is 160 joules for each set. The power is 2 watts for the slow set and 6.4 watts for the fast set.**. The work for 20 lifts is 20 × 10 × 0.8 = 160 joules. The slow power is 160 ÷ 80 = 2 watts. The fast power is 160 ÷ 25 = 6.4 watts. (queues `math.algebra.formulas.L5`)
-- A laddu holds about 600,000 joules (6 lakh joules) of energy. A one-kilogram bottle lifted through 1 metre gets 10 joules. If all of the laddu's energy could be turned into lifting, how many lifts is that? If each lift took 3 seconds, how many hours is that? **60,000 lifts, which is 50 hours.**. 600,000 ÷ 10 = 60,000 lifts. 60,000 × 3 = 180,000 seconds. 180,000 ÷ 3,600 = 50 hours. A real body turns only a part of the food's energy into lifting, so the real number is lower. (queues `math.number-sense.big-numbers.L5`)
+- A laddu holds roughly 600,000 joules (6 lakh joules) of energy. A one-kilogram bottle lifted through 1 metre gets 10 joules. If all of the laddu's energy could be turned into lifting, how many lifts is that? If each lift took 3 seconds, how many hours is that? **60,000 lifts, which is 50 hours.**. 600,000 ÷ 10 = 60,000 lifts. 60,000 × 3 = 180,000 seconds. 180,000 ÷ 3,600 = 50 hours. A real body turns only a part of the food's energy into lifting, so the real number is lower. (queues `math.number-sense.big-numbers.L5`)
 
 ## Song
 Where Did It Come From? (sci.energy.L5): Topic-level song for Energy L5

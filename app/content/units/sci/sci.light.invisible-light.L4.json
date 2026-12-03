@@ -3,7 +3,7 @@
  "title": "Invisible light: infrared, ultraviolet, X-rays and radio, and why they are all one thing",
  "level": 4,
  "summary": {
-  "text": "Press a button on a TV remote and look at its front end. You see nothing. Look at it through a phone's camera, and a small lamp flashes. In this lesson you find out which things stop this unseen light and which let it through. Then you follow light past both ends of the rainbow: to infrared that carries heat, ultraviolet that burns skin, X-rays that show bones and radio waves that carry phone calls. All of them are the same kind of wave as the light you see, and only the length of the wave differs.",
+  "text": "Press a button on a TV remote and look at its front end, and you see nothing. Look at it through a phone's camera, and a small lamp flashes. In this lesson you find out which things stop this unseen light and which let it through. Then you follow light past both ends of the rainbow: to infrared that carries heat, ultraviolet that burns skin, X-rays that show bones and radio waves that carry phone calls. All of them are the same kind of wave as the light you see, and only the length of the wave differs.",
   "art": "A child pointing a TV remote at a phone, with the phone screen showing a bright spot at the remote's tip that the child's own eyes cannot see."
  },
  "intro": {
@@ -695,7 +695,2704 @@
    "Kena Upanishad's opening section on that which the eye does not see but by which the eye sees. The blind men and the elephant in early Buddhist and Jain traditions. Uexküll's 'Umwelt'."
   ],
   "flashcard_words": [
-   "wave", "wavelength", "crest", "nanometre", "electromagnetic wave", "electromagnetic spectrum", "visible light", "photon", "energy", "infrared", "absorb", "thermal camera", "ultraviolet", "melanin", "vitamin D", "DNA", "UV index", "sunscreen", "ozone", "ozone layer", "X-ray", "radiographer", "ionising radiation", "dose", "crystal", "X-ray crystallography", "gamma ray", "nucleus", "microwave", "radio wave", "radio telescope", "pulsar", "atmosphere", "fluorescence", "Raman effect", "false-colour image", "cosmic microwave background", "polarised light", "quantum physics", "detector"
+   "wave",
+   "wavelength",
+   "crest",
+   "nanometre",
+   "electromagnetic wave",
+   "electromagnetic spectrum",
+   "visible light",
+   "photon",
+   "energy",
+   "infrared",
+   "absorb",
+   "thermal camera",
+   "ultraviolet",
+   "melanin",
+   "vitamin D",
+   "DNA",
+   "UV index",
+   "sunscreen",
+   "ozone",
+   "ozone layer",
+   "X-ray",
+   "radiographer",
+   "ionising radiation",
+   "dose",
+   "crystal",
+   "X-ray crystallography",
+   "gamma ray",
+   "nucleus",
+   "microwave",
+   "radio wave",
+   "radio telescope",
+   "pulsar",
+   "atmosphere",
+   "fluorescence",
+   "Raman effect",
+   "false-colour image",
+   "cosmic microwave background",
+   "polarised light",
+   "quantum physics",
+   "detector"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Wave",
+   "meaning": "A pattern that carries energy from one place to another without carrying the stuff along. Ripples on water are waves.",
+   "example": "A pebble dropped in a steel basin of water sends ripples across the water.",
+   "art": "A pebble in a basin with circular ripples spreading outwards."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The distance from the top of one wave to the top of the next.",
+   "example": "Ripples made by a tap on a tumbler of water have a wavelength of a few millimetres.",
+   "art": "Two ripples drawn side by side with an arrow between the tops of the waves."
+  },
+  {
+   "term": "Crest",
+   "meaning": "The top of a wave.",
+   "example": "The crest of a ripple is the raised ring that moves outwards from where the pebble fell.",
+   "art": "A wave drawn side on with its crests marked by small dots."
+  },
+  {
+   "term": "Nanometre",
+   "meaning": "A unit of length. One nanometre is a millionth of a millimetre.",
+   "example": "Red light has a wavelength of about 700 nanometres.",
+   "art": "A ruler zooming in from a millimetre down to a nanometre."
+  },
+  {
+   "term": "Electromagnetic wave",
+   "meaning": "A wave of electric and magnetic force that can travel through empty space.",
+   "example": "Sunlight, radio signals and X-rays are all electromagnetic waves.",
+   "art": "A wavy line with small arrows for electric and magnetic force crossing through space."
+  },
+  {
+   "term": "Electromagnetic spectrum",
+   "meaning": "The whole range of electromagnetic waves, from the longest wavelength to the shortest.",
+   "example": "From long to short, the spectrum runs from radio waves to gamma rays, with visible light as a thin slice.",
+   "art": "A long strip with seven labelled parts and a thin rainbow in the middle."
+  },
+  {
+   "term": "Visible light",
+   "meaning": "The thin slice of the spectrum that human eyes detect.",
+   "example": "A rainbow shows all the visible light, from red to violet.",
+   "art": "A rainbow with red at one end and violet at the other."
+  },
+  {
+   "term": "Photon",
+   "meaning": "A packet of light. Light travels as a wave and arrives as photons.",
+   "example": "A solar panel works because photons knock electrons loose one at a time.",
+   "art": "A wavy line that ends in a small dot hitting a surface."
+  },
+  {
+   "term": "Energy",
+   "meaning": "We use the word energy for what lets things move, heat up, shine or change. Science has no final definition of energy, only working ones that let us do sums. What would you test to find out what energy really is?",
+   "example": "A photon of violet light carries more energy than a photon of red light.",
+   "art": "A violet dot and a red dot with the violet dot drawn with a bigger glow."
+  },
+  {
+   "term": "Infrared",
+   "meaning": "Light with a wavelength a little longer than red. Your skin senses it as heat, and your eyes do not detect it.",
+   "example": "A TV remote sends its commands as flashes of infrared light.",
+   "art": "A TV remote with dotted lines flowing from its tip."
+  },
+  {
+   "term": "Absorb",
+   "meaning": "To take in. A thing that absorbs light takes the light's energy into itself.",
+   "example": "A black cloth in the sun absorbs a lot of light and gets hot.",
+   "art": "A black cloth with arrows going into it and small heat marks."
+  },
+  {
+   "term": "Thermal camera",
+   "meaning": "A camera that makes a picture from the infrared glow of warm things.",
+   "example": "A thermal camera shows a warm cup as a bright shape against a cool wall.",
+   "art": "A thermal picture of a cup of tea glowing bright against a dark wall."
+  },
+  {
+   "term": "Ultraviolet",
+   "meaning": "Light with a wavelength a little shorter than violet. Your eyes do not detect it, and too much of it can burn skin.",
+   "example": "Sunlight carries a little ultraviolet, which is why you can get sunburnt.",
+   "art": "The Sun with short wavy lines reaching a child's arm in the shade of a hat."
+  },
+  {
+   "term": "Melanin",
+   "meaning": "A pigment in the skin that gives some protection from ultraviolet. Every skin shade can still be harmed.",
+   "example": "People whose skin has more melanin burn less quickly, but they can still be burned.",
+   "art": "Skin drawn in layers with small dots in the top layer."
+  },
+  {
+   "term": "Vitamin D",
+   "meaning": "A substance the body needs for strong bones. Skin makes it using a little ultraviolet.",
+   "example": "A few minutes in daylight help the skin make vitamin D.",
+   "art": "A child's arm with a small sun above and a bone drawn inside."
+  },
+  {
+   "term": "DNA",
+   "meaning": "The long molecule in each cell that holds the cell's information.",
+   "example": "Too much ultraviolet or an X-ray can break DNA in a skin cell.",
+   "art": "A twisted ladder with one rung broken."
+  },
+  {
+   "term": "UV index",
+   "meaning": "A number that says how strong the Sun's ultraviolet is at a place and time. The higher the number, the faster skin and eyes are harmed.",
+   "example": "The UV index is high around midday in most of India.",
+   "art": "A scale from one to eleven with a pointer at a high number."
+  },
+  {
+   "term": "Sunscreen",
+   "meaning": "A cream that stops some ultraviolet from reaching the skin.",
+   "example": "You put sunscreen on bare skin before playing in the sun and again after swimming.",
+   "art": "A tube of sunscreen and a child's arm with a thin shine on it."
+  },
+  {
+   "term": "Ozone",
+   "meaning": "A gas whose molecule is made of three oxygen atoms.",
+   "example": "Ozone high in the air absorbs most of the Sun's strongest ultraviolet.",
+   "art": "A molecule drawn as three joined balls labelled O."
+  },
+  {
+   "term": "Ozone layer",
+   "meaning": "A layer of air rich in ozone about 15 to 35 kilometres above the ground.",
+   "example": "The ozone layer is why most of the Sun's harmful ultraviolet never reaches your skin.",
+   "art": "The Earth with a thin shell high above it and arrows bouncing off."
+  },
+  {
+   "term": "X-ray",
+   "meaning": "Light with a very short wavelength, about a thousand times shorter than visible light. It passes through skin and muscle and is stopped by bone.",
+   "example": "A doctor uses an X-ray picture to see a cracked bone.",
+   "art": "An X-ray picture of a hand with pale bones."
+  },
+  {
+   "term": "Radiographer",
+   "meaning": "A trained person who takes X-ray pictures safely.",
+   "example": "A radiographer stands behind a screen while the X-ray is taken.",
+   "art": "A radiographer behind a screen with a child on a plate."
+  },
+  {
+   "term": "Ionising radiation",
+   "meaning": "Light with enough energy in each photon to knock electrons out of atoms. X-rays and gamma rays are ionising.",
+   "example": "An X-ray photon can break a molecule in a cell, and a radio photon cannot.",
+   "art": "A photon hitting an atom and knocking an electron out."
+  },
+  {
+   "term": "Dose",
+   "meaning": "The amount of radiation a body takes in.",
+   "example": "A medical X-ray gives a very small dose for a fraction of a second.",
+   "art": "A measuring cup labelled small dose next to a tiny X-ray picture."
+  },
+  {
+   "term": "Crystal",
+   "meaning": "A solid in which the atoms sit in a neat repeating pattern.",
+   "example": "A grain of salt is a crystal.",
+   "art": "Grains of salt with a zoom circle showing a grid of dots."
+  },
+  {
+   "term": "X-ray crystallography",
+   "meaning": "A method that finds how atoms are arranged in a crystal from the pattern X-rays make when they bounce off it.",
+   "example": "G. N. Ramachandran and Gopinath Kartha used this method in Chennai to find the shape of collagen.",
+   "art": "X-rays hitting a crystal and scattering in a pattern of spots on a plate."
+  },
+  {
+   "term": "Gamma ray",
+   "meaning": "Light with the shortest wavelengths, shorter than X-rays. Gamma rays come from the nucleus of an atom.",
+   "example": "Hospitals aim narrow beams of gamma rays at a cancer to kill its cells.",
+   "art": "Beams from three sides meeting at one point inside a body shape."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The tiny centre of an atom.",
+   "example": "Gamma rays come out of the nucleus when it changes or settles.",
+   "art": "An atom with a small dark centre and a ring of dots around it."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "Light with a wavelength from about a millimetre to about 30 centimetres.",
+   "example": "A microwave oven uses waves about 12 centimetres long to heat food.",
+   "art": "A small oven with wavy lines in the box and food inside."
+  },
+  {
+   "term": "Radio wave",
+   "meaning": "Light with the longest wavelengths, from about a third of a metre to many kilometres.",
+   "example": "An FM radio station sends waves about 3 metres long.",
+   "art": "A radio tower with long curved waves spreading from it."
+  },
+  {
+   "term": "Radio telescope",
+   "meaning": "A large dish or set of dishes that collects radio waves from space.",
+   "example": "The Giant Metrewave Radio Telescope near Pune collects radio waves from the sky.",
+   "art": "A field of large white dishes pointing at the sky."
+  },
+  {
+   "term": "Pulsar",
+   "meaning": "A spinning dead star that sends out a beam of radio waves that sweeps past like a lighthouse.",
+   "example": "In 1967 a student called Jocelyn Bell noticed the first pulsar as a signal that ticked every 1.3 seconds.",
+   "art": "A small star with a beam sweeping round like a lighthouse."
+  },
+  {
+   "term": "Atmosphere",
+   "meaning": "The layer of air around the Earth.",
+   "example": "The atmosphere lets visible light and many radio waves through and absorbs most ultraviolet and X-rays.",
+   "art": "The Earth with a thin blue shell around it."
+  },
+  {
+   "term": "Fluorescence",
+   "meaning": "When a material absorbs light of a short wavelength and gives out light of a longer wavelength straight away.",
+   "example": "Highlighter ink looks so bright because it turns some ultraviolet from daylight into visible light.",
+   "art": "A yellow highlighter mark on paper with a bright glow around it."
+  },
+  {
+   "term": "Raman effect",
+   "meaning": "A tiny change in the wavelength of light when it bounces off molecules. It was found by C. V. Raman and K. S. Krishnan in 1928.",
+   "example": "Instruments using the Raman effect identify minerals and medicines without harming them.",
+   "art": "A beam of one colour entering a liquid and a very faint beam of another colour leaving."
+  },
+  {
+   "term": "False-colour image",
+   "meaning": "A picture in which light the eye cannot detect is shown in colours the eye can detect.",
+   "example": "A thermal picture of a cyclone may show the coldest clouds in red, by the choice of the map-maker.",
+   "art": "A swirl of cloud in bright red, yellow and blue with a colour key beside it."
+  },
+  {
+   "term": "Cosmic microwave background",
+   "meaning": "A faint glow of microwaves that comes evenly from every direction of the sky. It is light left over from the hot early universe.",
+   "example": "Penzias and Wilson found it as a hiss in a radio antenna that they could not get rid of.",
+   "art": "A sky all around with a faint even glow and a radio antenna in the foreground."
+  },
+  {
+   "term": "Polarised light",
+   "meaning": "Light whose waves vibrate in one direction. Honeybees can use it to find the Sun's direction.",
+   "example": "A honeybee steers by the pattern of polarised light in a patch of blue sky.",
+   "art": "A bee flying under blue sky with small double arrows in a pattern above."
+  },
+  {
+   "term": "Quantum physics",
+   "meaning": "The physics of very small things. It describes how light acts as a wave when it travels and as a packet when it lands.",
+   "example": "Quantum physics predicts the pattern of bands made when single photons go through two narrow slits.",
+   "art": "Two slits with dots building up into bands on a screen."
+  },
+  {
+   "term": "Detector",
+   "meaning": "A thing that senses something. An eye, a phone camera and a radio dish are all detectors of light.",
+   "example": "A phone camera is a detector that senses the infrared flash of a remote.",
+   "art": "An eye, a camera and a radio dish drawn side by side."
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge group of stars, gas and dust held together by gravity.",
+   "example": "Our Sun is one star in a galaxy called the Milky Way.",
+   "art": "A spiral of stars with a small arrow marking the Sun."
+  },
+  {
+   "term": "Wavelength and colour",
+   "meaning": "Your eye and brain read different wavelengths of visible light as different colours.",
+   "example": "Wavelengths of about 700 nanometres look red and about 400 nanometres look violet.",
+   "art": "A strip from red at one end to violet at the other, with wavelength numbers below."
+  },
+  {
+   "term": "Reflection",
+   "meaning": "Light bouncing off a surface. Light reflects off a mirror at the same angle at which it arrives.",
+   "example": "A steel plate reflects the light of a torch, and a mirror reflects it best.",
+   "art": "A torch beam hitting a mirror and bouncing off at the same angle."
+  },
+  {
+   "term": "Magnetism",
+   "meaning": "The pull or push of magnets. It is one part of the electromagnetic force.",
+   "example": "A fridge magnet pulls on a steel paper clip across a small gap.",
+   "art": "A fridge magnet with a paper clip jumping towards it."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid natural material that is found in rocks and the ground.",
+   "example": "Salt, quartz and mica are minerals.",
+   "art": "A few shiny crystals of different shapes on a table."
+  },
+  {
+   "term": "Space",
+   "meaning": "We use the word space for the room between things, which light can cross. Nobody knows yet if space is a thing of its own or only the room between things. What would you test to find out?",
+   "example": "Light from the Sun crosses space to reach the Earth.",
+   "art": "The Sun and the Earth with a dark gap between them and a ray crossing it."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The spectrum strip: seven parts of one wave",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you draw the whole spectrum on a strip of paper and add one thing from home to each part. You see that the waves get shorter along the strip, and that visible light is only a thin slice.",
+   "materials": [
+    {
+     "item": "a long strip of paper or the edge of a newspaper page",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 7
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Draw seven boxes in order, draw a wave in each that gets shorter, and add one example from home to each."
+    }
+   ],
+   "record": "Keep the strip. Circle the visible light box and write how its width compares with the rest.",
+   "setup": [
+    {
+     "art": "A long paper strip divided into seven boxes labelled radio, microwave, infrared, visible, ultraviolet, X-ray and gamma.",
+     "caption": "1. Fold or draw a strip into seven boxes. Label them from longest wavelength to shortest."
+    },
+    {
+     "art": "A wave drawn in each box, long and lazy at the left and short and tight at the right.",
+     "caption": "2. Draw a wave in each box. Make the waves shorter as you go along."
+    },
+    {
+     "art": "Small drawings in the boxes: a radio, a microwave oven, a remote, a rainbow, a sun, a hand X-ray and a hospital.",
+     "caption": "3. Add one thing from daily life to each box."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Fold or draw a strip into seven equal boxes. Write the seven names in order from the longest wavelength to the shortest.",
+     "say": "The seven names are radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays.",
+     "kid": "Draw seven boxes. Write the names in order.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which name comes first and which comes last?",
+       "good": [
+        "Radio waves first, with the longest wavelength.",
+        "Gamma rays last, with the shortest."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Draw a wave in each box. Make the waves longer at the left and shorter at the right. Add one thing from daily life to each box.",
+     "say": "Each box is the same kind of wave. Only the wavelength changes.",
+     "kid": "Draw a wave in each box. Add one thing you know.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which thing did you add to the infrared box, and how do you use it?",
+       "good": [
+        "A TV remote.",
+        "A forehead thermometer or a heater."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Look at your strip. The boxes are equal, but visible light is much thinner than seven equal boxes show. Colour a very thin line in the visible light box and write one sentence about it.",
+     "say": "On a real spectrum, the part our eyes detect is far thinner than it looks here.",
+     "kid": "Colour a thin line in the visible box. It is the part we see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did people think the rainbow was all the light?",
+       "good": [
+        "Eyes were the only detectors they had.",
+        "Nobody had put an instrument where the eye sees nothing."
+       ]
+      }
+     ],
+     "think": "Which part of your strip would you most like to see with your own eyes?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "What would a bee draw? A flower through other eyes",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you draw a flower as you see it and as a bee may see the flower. You find out that 'visible' depends on whose eyes are looking.",
+   "materials": [
+    {
+     "item": "a flower or a picture of one, a yellow or red one if you can",
+     "qty": 1
+    },
+    {
+     "item": "paper",
+     "qty": 2
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 6
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Draw a flower as you see it, then draw it as a bee may see the flower, and compare."
+    }
+   ],
+   "record": "Keep both drawings. Write one sentence on what is the same and what is different.",
+   "setup": [
+    {
+     "art": "A child looking at a red hibiscus flower with a pencil and paper.",
+     "caption": "1. Look at a flower. Draw it as you see it."
+    },
+    {
+     "art": "A second drawing with the red petals coloured dark and a dark ring and lines in the centre.",
+     "caption": "2. Draw it as a bee might see the flower. Red petals look dark, and lines may lead to the middle."
+    },
+    {
+     "art": "The two drawings side by side with a note between them.",
+     "caption": "3. Put the drawings side by side. Write what changed."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Look at a flower or a picture of one. Draw it as you see it, with its true colours.",
+     "say": "This is the flower as a person sees it. Look carefully at the petals and the middle.",
+     "kid": "Draw the flower with its colours.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which colours do you see?",
+       "good": [
+        "Any answer from looking is good."
+       ]
+      }
+     ],
+     "parent": "If there is no flower, use a picture or a photo from a book."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Now read this together. A honeybee detects ultraviolet, blue and green. She does not detect red. Many flowers have marks that show only in ultraviolet, such as a dark centre with lines leading in. Draw the flower as a bee may see the flower.",
+     "say": "This is a guess based on what scientists measured. A red petal looks dark to the bee. Add the lines she may see.",
+     "kid": "Draw the flower for a bee. Make red parts dark. Add lines that lead to the middle.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which parts of the flower did you change for the bee, and why?",
+       "good": [
+        "Red parts became dark, because bees do not detect red.",
+        "Lines to the centre, because many flowers show such marks in ultraviolet."
+       ]
+      }
+     ],
+     "parent": "Nobody knows what the bee's seeing is like for her. This drawing shows only which wavelengths her eye responds to."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Put your two drawings side by side. Ask which one is the true look of the flower.",
+     "say": "Which drawing is the true look of the flower, yours or the bee's?",
+     "kid": "Look at both drawings. Which is true? Why?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is there one true look of a flower?",
+       "good": [
+        "Each eye shows only the part of the light that it detects.",
+        "No eye detects all of it."
+       ]
+      }
+     ],
+     "think": "What would a snake that senses infrared add to the flower's picture?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Shadow pictures: guess what is inside the envelope",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you make shadow pictures with a torch and guess hidden things. An X-ray picture is a shadow picture too, in which bone casts a shadow.",
+   "materials": [
+    {
+     "item": "a thin paper envelope or a folded sheet of tracing paper",
+     "qty": 1
+    },
+    {
+     "item": "a key, a coin and a paper clip, or three other small flat things",
+     "qty": 3
+    },
+    {
+     "item": "a torch that runs on cells",
+     "qty": 1
+    },
+    {
+     "item": "a dim room",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "One person hides three things in an envelope, the other shines a torch through it and draws the shadows, then guesses what is inside."
+    }
+   ],
+   "record": "Draw the shadow picture and write your guess. Then open the envelope and write how close you were.",
+   "setup": [
+    {
+     "art": "A child hiding a key, a coin and a paper clip inside a thin paper envelope.",
+     "caption": "1. One person hides three small flat things in the envelope."
+    },
+    {
+     "art": "A torch held behind the envelope in a dim room, with dark shapes showing on the front.",
+     "caption": "2. Shine the torch from behind. Look at the front."
+    },
+    {
+     "art": "A drawing of the three shadow shapes and a guess written below.",
+     "caption": "3. Draw the shadows. Guess what is inside, then check."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "One person puts the three small flat things inside the thin envelope without the other looking. The other person dims the room.",
+     "say": "This is like a hospital picture. The things inside are the bones, and light is the X-ray.",
+     "kid": "Hide three things in the envelope. Dim the room.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think you will see when the torch shines through?",
+       "good": [
+        "Dark shapes where the things block the light."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Hold the torch behind the envelope and look at the front. Draw the dark shapes you see. Try holding the torch closer and farther. Write what you notice.",
+     "say": "Light passes through the paper and the things block it. A shadow picture shows where light did not arrive.",
+     "kid": "Shine the torch from behind. Draw the shadows.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What changes when the torch is closer to the envelope?",
+       "good": [
+        "The shadows are sharper or bigger.",
+        "Write what you see."
+       ]
+      }
+     ],
+     "parent": "Thin white paper lets enough torchlight through. If nothing shows, use a brighter torch or thinner paper, or dim the room more."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Guess what is inside from your drawing. Open the envelope and compare. Read this together: in an X-ray picture, bone stops most of the X-rays, so bones show pale where fewer rays arrived.",
+     "say": "Your picture is a shadow, and so is an X-ray. In both, the picture is where light did not arrive.",
+     "kid": "Guess what is inside. Open the envelope. How close were you?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How is your picture like a hospital X-ray?",
+       "good": [
+        "Both are shadow pictures.",
+        "Things that block the light show up in the picture."
+       ]
+      }
+     ],
+     "think": "What could you not tell about the objects from their shadows alone?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "The signal map: where do radio waves reach in your home?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you map where a phone's signal bars are strong or weak around your home. You find out which places let radio waves through and which places weaken them.",
+   "materials": [
+    {
+     "item": "a phone that shows signal bars",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of paper for a plan of your home",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and coloured pencils",
+     "qty": 3
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw a plan of your home, walk to eight spots, write the number of bars at each, and colour the plan."
+    }
+   ],
+   "record": "Keep the plan with the eight numbers. Write the strongest and weakest spots and one reason you think so.",
+   "setup": [
+    {
+     "art": "A rough floor plan of a flat with eight small crosses in different rooms.",
+     "caption": "1. Draw a plan of your home and mark eight spots."
+    },
+    {
+     "art": "A child standing by a window holding up a phone showing signal bars.",
+     "caption": "2. At each spot, hold the phone still and count the bars."
+    },
+    {
+     "art": "A plan coloured green where the signal is strong and red where it is weak.",
+     "caption": "3. Colour the plan and look for a pattern."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 5,
+     "do": "Draw a rough plan of your home. Mark eight spots in different rooms, including a window, a corner far from any window and a bathroom.",
+     "say": "Radio waves carry your phone's signal. Let us find where they reach well.",
+     "kid": "Draw your home. Mark eight spots.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where do you think the signal will be strongest, and why?",
+       "good": [
+        "Near a window, because there is less in the way."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4s2",
+     "mins": 10,
+     "do": "Stand at each spot and hold the phone still for 10 seconds. Write the number of bars. Wait a moment, since the bars can change.",
+     "say": "Count the bars at each spot. Write them on the plan.",
+     "kid": "Stand at each spot. Count the bars. Write them down.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which spots had the fewest bars, and what was between you and the window?",
+       "good": [
+        "Walls and metal doors can weaken the signal.",
+        "Write what you notice."
+       ]
+      }
+     ],
+     "parent": "Bars can move a little even when you stand still. Use the usual number you see. Use the same phone for every spot. Results depend on the network in your area."
+    },
+    {
+     "id": "a4s3",
+     "mins": 5,
+     "do": "Colour the plan, green for many bars and red for few. Look for a pattern. Write one reason for the weakest spot.",
+     "say": "What is different about the red spots?",
+     "kid": "Colour the plan. Find the pattern.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does your map tell you about what weakens radio waves?",
+       "good": [
+        "Thick walls and metal weaken them.",
+        "Be careful: the map does not prove the reason, it only suggests one."
+       ]
+      }
+     ],
+     "think": "Why do people in lifts often lose their signal?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The fading window: does sunlight change coloured paper?",
+   "days": 10,
+   "mins": 50,
+   "context": "In this project you leave coloured paper in a sunny window for ten days and compare it with paper kept in the dark. You find out whether sunlight changes coloured things, and learn what this test cannot tell you.",
+   "materials": [
+    {
+     "item": "coloured paper in red, blue and green, cut into 2 squares of 5 centimetres in each colour",
+     "qty": 6
+    },
+    {
+     "item": "newspaper cut into 2 pieces",
+     "qty": 2
+    },
+    {
+     "item": "stiff card to cover half of each square",
+     "qty": 1
+    },
+    {
+     "item": "paper clips or tape",
+     "qty": 1
+    },
+    {
+     "item": "a sunny window sill that gets direct sun for a few hours",
+     "qty": 1
+    },
+    {
+     "item": "a closed book to keep the control squares in the dark",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Never look at the Sun when you check the window.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Cut the squares, cover half of each with card, put them on the sunny sill, and put matching squares in a closed book."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Lift the card and compare covered and uncovered halves with the control squares. Write what you see."
+    },
+    {
+     "day": 7,
+     "mins": 10,
+     "what": "Compare again and write what changed."
+    },
+    {
+     "day": 10,
+     "mins": 15,
+     "what": "Compare once more, draw the squares and write what you found and what the test cannot tell."
+    }
+   ],
+   "record": "On days 4, 7 and 10, compare the uncovered half with the covered half and the control. Write same, a little different or clearly different. Draw the squares on day 10.",
+   "setup": [
+    {
+     "art": "Six coloured paper squares and two pieces of newspaper laid out on a table.",
+     "caption": "1. Day 1: cut two squares of each colour. Cut two pieces of newspaper."
+    },
+    {
+     "art": "Half of each square covered by card held with a paper clip, sitting on a sunny sill.",
+     "caption": "2. Cover half of each square with card. Set them on a sunny sill."
+    },
+    {
+     "art": "Matching squares kept inside a closed book on a shelf.",
+     "caption": "3. Keep matching squares in a closed book, as the control."
+    },
+    {
+     "art": "Squares side by side showing a lighter uncovered half and a darker covered half.",
+     "caption": "4. On days 4, 7 and 10, lift the card and compare."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Cut 2 squares of each colour. Put 1 of each colour on the sunny sill, with half of it covered by card. Put the other square of each colour in a closed book. Do the same with the two pieces of newspaper. Write the date.",
+     "say": "Sunlight does things you can see, like fading. Let us find out how fast.",
+     "kid": "Set up the squares on the sill. Keep one set in the book.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think will happen to the uncovered halves, and why?",
+       "good": [
+        "They may fade, because sunlight changes the dyes.",
+        "Any guess with a reason is good."
+       ]
+      }
+     ],
+     "parent": "Use a window that gets direct sun for a few hours. Rainy days slow the test, so add days if it is cloudy. If a day is missed, check on the next day and note the day. Do not move the squares between checks.",
+     "wait": "Do this on day 1"
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "On day 4, lift the card and compare the two halves of each square and the control. Write same, a little different or clearly different. Put the card back.",
+     "say": "Look at the edge where the card was. Is there a line?",
+     "kid": "Lift the card. Compare. Write what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can you see a line where the card was?",
+       "good": [
+        "Maybe not yet. Many papers show a change only after a week or two.",
+        "Write what you see."
+       ]
+      }
+     ],
+     "parent": "If a day is missed, check on the next day. If there is no change at all, carry on to day 10 and write 'no change seen'. Newspaper often turns yellow faster than coloured paper.",
+     "wait": "Do this on day 4"
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "On day 7, compare again. Write what changed since day 4.",
+     "say": "Is the line clearer now?",
+     "kid": "Compare again. Write what changed.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which colour changed most, and which least?",
+       "good": [
+        "Write what you saw. Different dyes fade at different speeds."
+       ]
+      }
+     ],
+     "parent": "If a day is missed, check the next day. If still nothing shows, leave the squares for 10 more days or use the newspaper pieces.",
+     "wait": "Do this on day 7"
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "On day 10, compare once more. Draw the squares and write what you found. Say what the test cannot tell you.",
+     "say": "Sunlight has many parts. Do you know which part did the fading?",
+     "kid": "Compare a last time. Draw the squares. Write what you found.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What can this test not tell us?",
+       "good": [
+        "It cannot tell which part of sunlight did the fading. Ultraviolet is thought to do much of it, but visible light may help.",
+        "It cannot tell why dyes fade."
+       ]
+      }
+     ],
+     "think": "What could you do to test which part of sunlight does the fading?",
+     "wait": "Do this on day 10"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Light round the corner: show the remote's flash with a book in the way",
+   "mins": 35,
+   "context": "This is a design problem. A book hides the remote from the phone's camera, and you must get the remote's unseen light to the camera by bouncing it off shiny things.",
+   "problem": "Make the phone screen show the remote's flash when a book blocks the straight line between the remote and the camera. There is more than one good way.",
+   "constraints": [
+    "Use only things you can find at home. The phone and the remote are not to be taken apart.",
+    "The book must stay between the remote and the camera the whole time.",
+    "The flash must show on the screen for at least 10 seconds while you hold the button.",
+    "Try at least three ways and write what you changed each time."
+   ],
+   "materials": [
+    "a remote that works and a phone with a front camera",
+    "a hand mirror, a steel plate, a steel spoon or kitchen foil stuck on card",
+    "two or three books to stand as a wall and to prop the phone",
+    "tape and a ruler",
+    "a torch for a backup"
+   ],
+   "setup": [
+    {
+     "art": "A phone propped against books with a tall book between the phone and a remote.",
+     "caption": "1. Prop the phone. Stand a book between the camera and the remote."
+    },
+    {
+     "art": "A mirror held at an angle to the side so the camera can see the remote's tip in it.",
+     "caption": "2. Hold a mirror so the camera sees the remote's lit end in the mirror."
+    },
+    {
+     "art": "Two mirrors set up as a periscope with a dotted line of light going round the book.",
+     "caption": "3. Try two mirrors, or foil on card, to bend the path twice."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Prop the phone with its front camera on. Stand a tall book between the phone and the remote so the camera cannot see the remote's lit end. Press and hold a button and look at the screen.",
+     "say": "With the book in the way, does the phone see the flash? This is the control.",
+     "kid": "Hide the remote behind the book. Look at the screen. Is there a flash?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is there no flash now?",
+       "good": [
+        "The book stops the infrared light.",
+        "The light cannot go round the book."
+       ]
+      }
+     ],
+     "parent": "If you saw no flash in the other experiment, use a torch here. Look for the torch beam on the screen instead. The same shapes work for visible light."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual fix. Hold a flat mirror at an angle to the side so the camera sees the remote's lit end in the mirror. Move the mirror until the flash shows. Write the angle and the distance.",
+     "say": "A mirror turns light to a new direction. Light bounces off a mirror at the same angle it arrives.",
+     "kid": "Hold a mirror to the side. Move it until the flash shows.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did you change to make the flash appear?",
+       "good": [
+        "The angle of the mirror.",
+        "The distance of the mirror from the remote."
+       ]
+      }
+     ],
+     "parent": "Try a steel plate, a steel spoon or kitchen foil on card if there is no mirror. Shiny metal reflects infrared too."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising fix. Use two mirrors, or foil on card, like a periscope, to bend the light round the book twice. Or bounce the light off a white wall, a ceiling or a shiny steel dish. Write what works best.",
+     "say": "Can you bend it twice? Does a white wall work as well as a mirror?",
+     "kid": "Try two mirrors or a bounce off a wall. Write what works.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which fix gave the clearest flash, and why?",
+       "good": [
+        "A flat shiny surface usually reflects the best.",
+        "A rough wall scatters the light, so less reaches the camera."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 9,
+     "do": "Design your own way. Draw your plan, try it and write the result. Compare it with the torch version.",
+     "say": "Which way would you pick for a long corridor with two corners?",
+     "kid": "Try your own way. Draw it. Write the result.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would you change to carry the light round two corners?",
+       "good": [
+        "Any change with a reason and a result is good."
+       ]
+      }
+     ],
+     "think": "Is the light you cannot see bent by the same rules as light you can see?"
+    }
+   ],
+   "general": [
+    "Tilt one flat mirror until the camera sees the remote's lit end in it.",
+    "Use shiny kitchen foil on stiff card as a mirror, with the shiny side out.",
+    "Move the remote and the mirror closer to the camera to make the flash brighter."
+   ],
+   "creative": [
+    "Build a periscope from two mirrors to carry the light round the book twice.",
+    "Bounce the light off a ceiling or a steel dish to see how a rough surface changes the flash.",
+    "Line a cardboard tube with foil and send the light through the tube round a bend."
+   ],
+   "your_turn": "Make a path for the remote's light round two books. Draw it, build it, test it and say which things bent the light and which did not."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-remote",
+   "item": "A spare TV, air conditioner or set-top box remote",
+   "kind": "tool",
+   "why": "For the experiment on unseen light. A spare remote costs about Rs 100 to 300, and many homes already have one.",
+   "url": "https://www.amazon.in/s?k=universal+tv+remote",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use any remote that works at home. If none flashes on the camera, do only the radio wave part."
+  },
+  {
+   "id": "b-foil",
+   "item": "A roll of kitchen foil",
+   "kind": "material",
+   "why": "For wrapping the phone and as a mirror. A roll costs about Rs 60 to 120.",
+   "url": "https://www.amazon.in/s?k=aluminium+foil+roll",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "A steel tiffin box with a tight lid is the other test. Foil is the surer wrap, so ask a neighbour for a sheet if you have none."
+  },
+  {
+   "id": "b-mirror",
+   "item": "A small hand mirror",
+   "kind": "tool",
+   "why": "For the light round the corner challenge. A hand mirror costs about Rs 20 to 60.",
+   "url": "https://www.amazon.in/s?k=small+hand+mirror",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "A steel plate, a steel spoon or foil on card works as a mirror."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape and a 30 centimetre ruler",
+   "kind": "tool",
+   "why": "For gaps and rope humps. A tape costs about Rs 30 to 100 and a ruler Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Mark 10 centimetres on a strip of paper with a school ruler and use that."
+  },
+  {
+   "id": "b-rope",
+   "item": "A skipping rope or a thick cotton rope",
+   "kind": "material",
+   "why": "For shaking waves in the rope experiment. A skipping rope costs about Rs 50 to 150.",
+   "url": "https://www.amazon.in/s?k=skipping+rope",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "A thick strip of cloth or a rolled-up dupatta works if it is held fairly tight."
+  },
+  {
+   "id": "b-paper",
+   "item": "Coloured paper in red, blue and green",
+   "kind": "material",
+   "why": "For the fading window project. A pack of sheets costs about Rs 30 to 80.",
+   "url": "https://www.amazon.in/s?k=coloured+paper+pack",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use any coloured card or an old magazine page. A newspaper strip also works."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the Spectrum Road cards",
+   "kind": "printing",
+   "why": "The cards and labels print on 3 pages. A print shop charges about Rs 2 to 10 a page.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the 24 cards and the 7 labels by hand onto 31 slips of paper."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a1",
+   "a2",
+   "a3",
+   "a4",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "spotted": [
+  {
+   "text": "At a hospital, a clinic or an airport, look for a screen or gadget that reads your forehead without touching it. It reads the infrared glow of your skin.",
+   "art": "A nurse holding a small thermometer a few centimetres from a child's forehead."
+  },
+  {
+   "text": "Look at a poster, curtain or calendar that has hung in a sunny window. Find a place that was covered by a frame or a fold, and compare its colour with the rest.",
+   "art": "A faded poster with a brighter rectangle where a picture frame once covered it."
+  },
+  {
+   "text": "Look at the door of a microwave oven when it is switched off. Notice the tiny holes in its metal sheet. Light passes through the holes, but the oven's long waves do not.",
+   "art": "A microwave oven door with a mesh of tiny holes and a plate of food inside."
+  },
+  {
+   "text": "Notice what happens to your phone signal in a lift or a steel cupboard. A steel box stops radio waves much as a steel plate stopped them in the test.",
+   "art": "A person in a metal lift looking at a phone showing no signal bars."
+  },
+  {
+   "text": "Watch a bee or a butterfly on a flower in a pot or a park. The flower may look plain to you. The bee may see marks on the flower that lead to the nectar.",
+   "art": "A bee on a yellow flower with faint lines leading to the centre drawn in dotted light."
+  },
+  {
+   "text": "When you go for an X-ray, look for the sign on the door and the heavy apron that the radiographer uses. Ask why the radiographer stands behind a screen.",
+   "art": "An X-ray room door with a warning sign and a heavy apron hanging beside it."
+  }
+ ],
+ "applications": [
+  "Solar panels on rooftops in Indian cities turn sunlight into electricity. Photons of light knock electrons loose in the panel, one at a time.",
+  "Weather reports and many phone apps give the day's UV index. Check the number before a day outdoors, and plan shade, a hat and sunscreen for the hours when it is high.",
+  "The India Meteorological Department uses infrared pictures from satellites to follow clouds and cyclones at night, because clouds glow by their own temperature.",
+  "Doctors and dentists use X-ray pictures to find cracked bones and hidden cavities. Airport and metro scanners use X-rays to show the shapes inside a closed bag.",
+  "Every mobile call, Wi-Fi link and Bluetooth speaker uses microwaves or radio waves. When a call drops in a lift, a steel box is stopping the waves.",
+  "The Giant Metrewave Radio Telescope near Pune collects radio waves from space. A team led by Govind Swarup built it. It works in daylight and in the monsoon.",
+  "Many automatic taps and hand dryers switch on when your hand blocks or reflects a beam of infrared. Next time you use one, wave your hand near the sensor and see how close it must be."
+ ],
+ "ask_kids": "Your palm can feel the warmth from a hot tava across a gap, with no touching. What carries the warmth to your hand, and why can you not see it?",
+ "jokes": [
+  {
+   "j": "A photon checks into a hotel. The clerk asks, 'Any luggage?'",
+   "a": "The photon says, 'No, I am travelling light.'"
+  },
+  {
+   "j": "Why do X-rays make poor liars?",
+   "a": "You can see right through them."
+  },
+  {
+   "j": "What does a bee say when you show her a red hibiscus?",
+   "a": "'Nice, but why is everything so dark in here?'"
+  },
+  {
+   "j": "Why did the TV remote go to see a doctor?",
+   "a": "It kept flashing things nobody could see."
+  },
+  {
+   "j": "Why does a microwave oven door have tiny holes?",
+   "a": "So you can see your dinner without the waves joining you."
+  },
+  {
+   "j": "Why was the thermal camera never fooled by the dark?",
+   "a": "It could tell how warm everyone was feeling."
+  },
+  {
+   "j": "Why did the radio wave make such a good friend?",
+   "a": "It always came through the wall for you."
+  },
+  {
+   "j": "Why did the gamma ray get promoted?",
+   "a": "It had the highest energy in the office."
+  },
+  {
+   "j": "What did the infrared ray say to the fire fighter in the smoke?",
+   "a": "'I will find you, even if you cannot see me.'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A wave of infrared light is about 1,000 nanometres long. One millimetre is 1,000,000 nanometres. How many such waves fit in 1 millimetre? How many would fit in 1 metre?",
+   "answer": "1,000 waves in 1 millimetre. 1,000,000 waves in 1 metre, which is ten lakh.",
+   "explain": "1,000,000 ÷ 1,000 = 1,000 waves in 1 millimetre. A metre has 1,000 millimetres, so it holds 1,000 × 1,000 = 1,000,000 waves.",
+   "math_unit": "math.number-sense.powers-and-roots.L4",
+   "context": "This problem counts how many tiny light waves fit along a small length.",
+   "why_maths": "Dividing a length by a wavelength tells you how many waves fit, which is how scientists compare very small things."
+  },
+  {
+   "problem": "An FM radio station sends waves 3 metres long, and the waves travel 300,000,000 metres each second. How many waves pass you in one second?",
+   "answer": "100,000,000 waves, which is 10 crore waves each second.",
+   "explain": "The waves cover 300,000,000 metres in a second and each is 3 metres long, so 300,000,000 ÷ 3 = 100,000,000.",
+   "math_unit": "math.division.division-facts.L4",
+   "context": "This problem uses the length of a radio wave and the speed of light to count the waves that pass each second.",
+   "why_maths": "Waves per second times wavelength gives the speed, so you can find any one of the three if you know the other two."
+  },
+  {
+   "problem": "A photon's energy is in proportion to 1 divided by its wavelength. Violet light has a wavelength of about 400 nanometres and red about 700. How many times more energy has a violet photon than a red one? An X-ray has a wavelength 1,000 times shorter than red light. How many times more energy has an X-ray photon than a red one?",
+   "answer": "A violet photon has about 1.75 times the energy of a red one. An X-ray photon has about 1,000 times the energy of a red one.",
+   "explain": "700 ÷ 400 = 1.75. If the wavelength is 1,000 times shorter, 1 divided by that wavelength is 1,000 times bigger, so the energy is 1,000 times bigger.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem compares the energy in photons of different wavelengths.",
+   "why_maths": "A ratio tells how many times bigger one thing is, so it shows why short waves can harm cells and long waves cannot."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.light.L4",
+  "title": "The Rest of the Rainbow",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The electromagnetic spectrum, from radio to gamma rays",
+   "channel": "To be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see all seven parts of the spectrum in order and what each is used for.",
+   "check": "Choose a film that names all seven parts and shows wavelengths. A parent should preview it."
+  },
+  {
+   "title": "How an X-ray picture is made",
+   "channel": "To be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see why bones show up pale and how the radiographer keeps the dose small.",
+   "check": "Choose a film from a hospital or a science channel. A parent should preview it."
+  },
+  {
+   "title": "How bees see flowers in ultraviolet",
+   "channel": "To be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see marks on flowers that show only in ultraviolet.",
+   "check": "Choose a film with real photographs of flowers in ultraviolet. A parent should preview it."
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Visible light, X-rays and radio waves are all light. What tells them apart?",
+   "opts": [
+    "Their wavelength",
+    "Their speed in empty space",
+    "What they are made of"
+   ],
+   "a": 0,
+   "why": "They are the same kind of wave, and in empty space they all go at the same speed. Only the wavelength differs. If you chose what they are made of, remember they are all waves of electric and magnetic force.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A remote's lamp looks dark to you, but flashes on a phone screen. What does this show?",
+   "opts": [
+    "The phone makes light that is not there",
+    "The camera detects light that your eyes do not",
+    "The phone screen is broken"
+   ],
+   "a": 1,
+   "why": "The camera can detect infrared and human eyes cannot. If you chose the first option, test with another remote and see if the flash comes back.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "You want to test which materials stop the remote's light. Which test is fair?",
+   "opts": [
+    "Use a different remote and distance for each material",
+    "Change the material and also the room's light each time",
+    "Keep all else the same and change only the material"
+   ],
+   "a": 2,
+   "why": "A fair test changes one thing. Here only the material changes, so a different result must come from the material.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which list goes from the longest wavelength to the shortest?",
+   "opts": [
+    "Radio, infrared, ultraviolet, X-rays",
+    "X-rays, ultraviolet, infrared, radio",
+    "Infrared, radio, X-rays, ultraviolet"
+   ],
+   "a": 0,
+   "why": "Radio waves are the longest. Then come infrared, visible light, ultraviolet and X-rays. The second list is the order from shortest to longest.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why can X-rays damage a living cell while radio waves from a phone mostly cannot?",
+   "opts": [
+    "Radio waves travel more slowly",
+    "Each X-ray photon carries much more energy",
+    "Radio waves cannot pass through skin"
+   ],
+   "a": 1,
+   "why": "A photon of short wavelength carries more energy. An X-ray photon can knock an electron out of an atom and can break DNA. A radio photon carries far too little. Radio waves do pass through skin and walls, and they are not slower.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A dim violet lamp and a bright red lamp shine. What is true of each photon?",
+   "opts": [
+    "Red photons carry more energy, since the red lamp is brighter",
+    "Both carry the same energy",
+    "Each violet photon carries more energy than each red photon"
+   ],
+   "a": 2,
+   "why": "Brightness is how many photons arrive. The energy of one photon depends on its wavelength, and violet is shorter than red. So each violet photon carries more.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "It is a thin cloudy day at noon. Can you still get sunburnt?",
+   "opts": [
+    "No, clouds stop all ultraviolet",
+    "Yes, thin cloud does not stop most ultraviolet",
+    "Only if you look at the Sun"
+   ],
+   "a": 1,
+   "why": "Thin cloud does not stop most ultraviolet, so you can burn on a cloudy day. Shade, cloth, a hat and sunscreen help. Looking at the Sun is a different danger.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "What is the safe way to watch a solar eclipse?",
+   "opts": [
+    "With certified eclipse glasses or a projected image",
+    "Through dark sunglasses for a short time",
+    "Straight at the Sun for a few seconds, then look away"
+   ],
+   "a": 0,
+   "why": "The Sun's light can damage the back of the eye in seconds, and it does not hurt while it happens. Ordinary sunglasses are not safe for looking at the Sun.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A dentist wants to see a cavity hidden between two teeth. Which light helps most?",
+   "opts": [
+    "Visible light from a torch",
+    "X-rays, which pass through soft parts and are stopped more by teeth",
+    "Radio waves from a tower"
+   ],
+   "a": 1,
+   "why": "X-rays pass through skin and muscle and bone absorbs them more, so the shadow shows the hidden parts. Visible light does not get through, and radio waves are too long to make a sharp picture of a tooth.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A microwave oven door is metal with tiny holes, and you can still see the food. Why?",
+   "opts": [
+    "Light fits through the holes, but the long waves do not",
+    "The oven's waves are shorter than visible light",
+    "The holes let the heat out"
+   ],
+   "a": 0,
+   "why": "Visible light has a very short wavelength, so it passes through the holes. The oven's waves are about 12 centimetres long, far too long to fit. They stay inside.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "People who found new light often began by noticing something odd. What is the best response to an unexplained reading?",
+   "opts": [
+    "Assume the instrument is broken and stop",
+    "Check for ordinary causes, then keep the result if it stays",
+    "Delete it because nobody expects it"
+   ],
+   "a": 1,
+   "why": "A careful scientist checks the instrument and the usual causes first. If the odd result stays, it may be a discovery. Stopping at once, or deleting it, can lose it.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A bee sees marks on a flower that you cannot see. What does that show?",
+   "opts": [
+    "The bee's eyes are broken",
+    "The marks are not real",
+    "Each kind of eye detects a different range of the same light"
+   ],
+   "a": 2,
+   "why": "The word 'visible' means visible to human eyes. A bee detects ultraviolet, and her eyes do not detect red. Each eye reports a different part of the same light.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Stretch a wave of visible light until it is about a millimetre long. Which part of the spectrum is it now?",
+   "opts": [
+    "Microwave",
+    "X-ray",
+    "Ultraviolet"
+   ],
+   "a": 0,
+   "why": "Microwaves run from about a millimetre to about 30 centimetres. Stretching a wave makes it longer, so it moves to the long end of the spectrum, and X-rays and ultraviolet are at the short end.",
+   "outcome": 2
+  },
+  {
+   "t": "truefalse",
+   "p": "True or false: Wi-Fi uses waves from the same family as light.",
+   "a": true,
+   "why": "True. Wi-Fi uses microwaves, which are electromagnetic waves like visible light, only longer.",
+   "outcome": 0
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Invisible light: what it is and what it does (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what wavelength means, that you can order the spectrum and that you know what each kind of light does.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "What is the wavelength of a wave?",
+     "opts": [
+      "The distance from one crest to the next",
+      "How fast the wave goes",
+      "How tall the wave is"
+     ],
+     "a": 0,
+     "why": "The wavelength is the distance from the top of one wave to the top of the next. Speed and height are different things.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Light is a wave of electric and magnetic force, so it is called an ____ wave.",
+     "a": [
+      "electromagnetic"
+     ],
+     "why": "Electromagnetic means electric and magnetic together. Light, radio waves and X-rays are all electromagnetic waves.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the longest wavelength to the shortest.",
+     "a": [
+      "Radio waves",
+      "Microwaves",
+      "Infrared",
+      "Visible light",
+      "Ultraviolet",
+      "X-rays",
+      "Gamma rays"
+     ],
+     "why": "The seven parts of the spectrum run from radio waves, with the longest waves, to gamma rays, with the shortest.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each kind of light to a use.",
+     "pairs": [
+      [
+       "Radio waves",
+       "a fishing boat's call for help"
+      ],
+      [
+       "Microwaves",
+       "heating food in an oven"
+      ],
+      [
+       "Infrared",
+       "a TV remote's commands"
+      ],
+      [
+       "X-rays",
+       "a picture of a cracked bone"
+      ],
+      [
+       "Gamma rays",
+       "making sealed syringes germ-free"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each kind of light is used for what its wavelength and energy suit. Long waves carry messages and short waves can pass through the body or kill germs.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Skin of every shade can be harmed by ultraviolet.",
+     "a": true,
+     "why": "True. Darker skin has more melanin, which gives some protection, but not complete protection.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each kind of light by whether it is ionising, which means it can knock electrons out of atoms.",
+     "cats": [
+      "Ionising",
+      "Not ionising"
+     ],
+     "items": [
+      [
+       "X-rays",
+       "Ionising"
+      ],
+      [
+       "gamma rays",
+       "Ionising"
+      ],
+      [
+       "radio waves",
+       "Not ionising"
+      ],
+      [
+       "microwaves",
+       "Not ionising"
+      ],
+      [
+       "infrared",
+       "Not ionising"
+      ],
+      [
+       "visible light",
+       "Not ionising"
+      ]
+     ],
+     "a": "as given",
+     "why": "Only photons with a lot of energy can knock electrons out of atoms. X-rays and gamma rays have enough. Longer waves do not.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says her remote has no light, since she sees none. What would you tell her?",
+     "lines": 3,
+     "a": "Answers vary. The remote sends infrared, which human eyes do not detect. She can look at its lit end through a phone's front camera in a dim room and see a flash.",
+     "why": "A strong answer says that not seeing a thing does not mean it is not there, and gives a test with a different detector.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw two waves, one with a long wavelength and one with a short wavelength. Mark one wavelength on each.",
+     "a": "Two wavy lines, one with big gentle waves and one with small tight waves, each with an arrow from one crest to the next.",
+     "why": "The wavelength is the distance from one crest to the next. A short wavelength fits many waves in the same length.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A phone's rear camera shows no flash from a remote. What is a good next step?",
+     "opts": [
+      "Decide the remote is broken",
+      "Try the front camera",
+      "Hold the remote nearer in bright light"
+     ],
+     "a": 1,
+     "why": "Many rear cameras filter out infrared, so the front camera is the one to try first. A bright room hides the flash more.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A radio wave from a phone can pass through a brick wall.",
+     "a": true,
+     "why": "True. Radio waves pass through walls and bend round hills, which is why they carry phone calls and broadcasts.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Wilhelm Röntgen called his new rays X-rays because the X meant an unknown ____.",
+     "a": [
+      "number"
+     ],
+     "why": "In sums, an X stands for a number nobody knows yet. He did not know what the new rays were.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why do we call the light our eyes detect 'visible'?",
+     "opts": [
+      "Because only that light is real",
+      "Because it is the strongest light",
+      "Because human eyes detect it, and other eyes detect other ranges"
+     ],
+     "a": 2,
+     "why": "The word describes the viewer and not the light. A bee detects ultraviolet, which human eyes do not.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Does a flower have one true look?",
+     "views": [
+      {
+       "who": "Jakob von Uexküll, a biologist who wrote that each animal lives in a world made by what the animal senses",
+       "says": "A bee's flower and a person's flower are two different worlds, and neither is the whole flower."
+      },
+      {
+       "who": "Scientific realists, such as the physicist Steven Weinberg",
+       "says": "The flower has its own structure whatever senses meet it, and instruments can measure it for any viewer."
+      }
+     ],
+     "ask": "Which view would you pick for the flower, and why? Could both be partly right?",
+     "a": "Answers vary. A strong answer says that both are useful. The measurements of the light are real for every viewer, and what the seeing is like differs for each kind of eye.",
+     "why": "Scientists agree that eyes detect different ranges. They disagree about how far that makes worlds differ.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "How many of these are parts of the spectrum of light: radio waves, sound waves, X-rays, ripples on water, microwaves?",
+     "a": 3,
+     "why": "Radio waves, X-rays and microwaves are electromagnetic waves. Sound waves and water ripples are waves of air or water.",
+     "outcome": 2
+    },
+    {
+     "t": "label",
+     "p": "Draw a remote, a phone and an arrow of infrared. Label what the eye sees and what the camera shows.",
+     "a": "A remote, a phone and an arrow marked infrared between them. The labels say 'eye: nothing' and 'camera: a bright flash'.",
+     "why": "The same light is detected by one detector and not by another. The camera detects infrared and the eye does not.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Wavelength, energy and safety (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can link the wavelength of light to its energy, and use that link for safety and for uses.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which has photons with the most energy?",
+     "opts": [
+      "Radio waves",
+      "Infrared",
+      "Ultraviolet"
+     ],
+     "a": 2,
+     "why": "The shorter the wavelength, the more energy in each photon. Ultraviolet is the shortest of the three.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Every kind of light travels at the same speed in empty space, about 3 lakh ____ each second.",
+     "a": [
+      "kilometres"
+     ],
+     "why": "In empty space all the waves of the spectrum travel at the same speed, about 3 lakh kilometres each second.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Infrared is heat itself.",
+     "a": false,
+     "why": "False. Infrared is light. It heats whatever absorbs it, so your skin senses it as warmth.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Where is the Sun's ultraviolet usually strongest?",
+     "opts": [
+      "At midday on a high mountain",
+      "Late in the evening in a valley",
+      "Under a thick tree at noon"
+     ],
+     "a": 0,
+     "why": "Ultraviolet is strongest when the Sun is high, and stronger in the mountains, where there is less air above. A thick tree gives shade.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each person to what they did.",
+     "pairs": [
+      [
+       "Wilhelm Röntgen",
+       "found X-rays"
+      ],
+      [
+       "Jagadish Chandra Bose",
+       "showed millimetre radio waves in Kolkata"
+      ],
+      [
+       "Dorothy Hodgkin",
+       "used X-rays to find the shape of penicillin and insulin"
+      ],
+      [
+       "C. V. Raman",
+       "found a faint change in the wavelength of scattered light"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each person added one piece to the story of light. Hodgkin used the way X-rays scatter from crystals, and Raman worked in Kolkata in 1928.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of an X-ray picture in order.",
+     "a": [
+      "A source sends X-rays at the body",
+      "Skin and muscle let most pass",
+      "Bone absorbs more of them",
+      "The detector behind shows bone as pale"
+     ],
+     "why": "The picture is a shadow. Where fewer X-rays arrive, the picture shows pale.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each effect by the kind of light that causes it.",
+     "cats": [
+      "Infrared",
+      "Ultraviolet",
+      "X-rays"
+     ],
+     "items": [
+      [
+       "warms your palm across a gap",
+       "Infrared"
+      ],
+      [
+       "fades a poster in a window",
+       "Ultraviolet"
+      ],
+      [
+       "shows a cracked bone",
+       "X-rays"
+      ],
+      [
+       "lets a remote change a channel",
+       "Infrared"
+      ],
+      [
+       "helps your skin make vitamin D",
+       "Ultraviolet"
+      ],
+      [
+       "shows a cavity between teeth",
+       "X-rays"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each kind has its own wavelength and energy. Infrared warms, ultraviolet changes molecules, and X-rays pass through soft parts.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A single X-ray gives a tiny dose. Explain in your own words why a doctor still asks for one only when needed.",
+     "lines": 3,
+     "a": "Answers vary. X-ray photons carry enough energy to break molecules such as DNA. A cell repairs most breaks but not always correctly. So a doctor asks only when the picture is worth the small risk.",
+     "why": "A strong answer links the photon's energy to the risk and does not call the risk zero or large.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw the rope as you shake it slowly, then quickly. Mark one wavelength on each drawing.",
+     "a": "Two drawings of a rope tied at one end, one with one long hump and one with several shorter humps, each marked with a wavelength.",
+     "why": "A faster shake makes a shorter wavelength on the same rope. A short wavelength of light carries more energy in each photon.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Do waves from mobile phones harm health?",
+     "views": [
+      {
+       "who": "The International Agency for Research on Cancer, which in 2011 placed these waves in its 'possibly' group",
+       "says": "A few studies of very heavy phone users hint at a small risk, so we should keep checking."
+      },
+      {
+       "who": "Scientists who point to large studies over many years",
+       "says": "Phone photons carry too little energy to break molecules, and tumours have not risen clearly as phone use spread."
+      }
+     ],
+     "ask": "What would you want to know before you decide? What would you test?",
+     "a": "Answers vary. The evidence is too thin to decide. Phones have been in wide use for only a few decades, and studies continue.",
+     "why": "The 'possibly' group means the evidence is too thin, not that harm was shown. Scientists keep studying it.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A thermal camera shows a hot cup in bright red. Where does the red come from?",
+     "opts": [
+      "The cup glows red",
+      "People chose red to stand for the strongest infrared",
+      "Infrared is red light"
+     ],
+     "a": 1,
+     "why": "Infrared has no colour. People choose a visible colour to stand for each strength. The shapes and brightness are real measurements, and the colours are a code.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "Suppose a station's waves are 3 metres long. How many waves fit along 30 metres?",
+     "a": 10,
+     "why": "30 ÷ 3 = 10. Dividing a length by a wavelength tells you how many waves fit.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Radio waves pass through cloud, so a radio telescope can work in the monsoon.",
+     "a": true,
+     "why": "True. Radio waves pass through cloud, so a radio telescope works in rain and in daylight.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A microwave oven door is cracked and will not close. What should you do?",
+     "opts": [
+      "Use it for short times only",
+      "Keep using it on low power",
+      "Stop using it until it is mended"
+     ],
+     "a": 2,
+     "why": "A door that does not shut properly may let the waves out. Mobile phones use these waves at far lower power, but the oven's power is high.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A radio telescope must be very wide to make a sharp picture, because radio waves are very ____.",
+     "a": [
+      "long"
+     ],
+     "why": "Long waves make a blurry picture unless the dish is very wide, so radio telescopes are huge.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Light, eyes and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can reason about light you cannot see, about risk and credit, and about what nobody yet knows.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A student says, 'Invisible light is not really light.' What is the best reply?",
+     "opts": [
+      "The same kind of wave, with a different wavelength",
+      "It is a different substance",
+      "It is a kind of sound"
+     ],
+     "a": 0,
+     "why": "Radio waves, infrared and X-rays are electromagnetic waves like visible light. Only the wavelength differs. 'Visible' means visible to human eyes.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "If you stretch a wave of light enough, it can become a radio wave.",
+     "a": true,
+     "why": "True. The waves of the oldest light in the universe began as visible and infrared light and have been stretched into microwaves.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A cell repairs most breaks in its DNA. Why are X-rays still used carefully?",
+     "opts": [
+      "Cells never repair damage",
+      "Repair is not always correct, so a risk remains",
+      "X-rays heat cells"
+     ],
+     "a": 1,
+     "why": "The cell repairs most breaks but not always correctly. A small dose adds a small risk, and that is why a doctor asks only when it is needed.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "The UV index is a number that says how ____ the Sun's ultraviolet is.",
+     "a": [
+      "strong"
+     ],
+     "why": "The higher the number, the faster unprotected skin and eyes are harmed.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A creature lives deep in the sea, where only blue-green light reaches. Which light should its eyes detect, and why?",
+     "lines": 4,
+     "a": "Answers vary. Its eyes should be tuned to blue and green, the light that reaches deep water. Eyes fit the light that is plentiful where the being lives.",
+     "why": "A strong answer links the eye's range to the light that is there and says that no eye detects all of it.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? A chest X-ray, a hospital gamma beam, window sunlight, a dentist's X-ray.",
+     "a": "Sunlight through a window",
+     "why": "The other three use ionising light, which can break molecules in cells. Sunlight through a window is mostly visible light, which is not ionising.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each of these people to their work with light.",
+     "pairs": [
+      [
+       "Karl Jansky",
+       "found a hiss that came from the centre of our galaxy"
+      ],
+      [
+       "Marie Curie",
+       "fitted cars with X-ray machines for field hospitals"
+      ],
+      [
+       "Narinder Singh Kapany",
+       "showed that light can be sent along thin glass fibres"
+      ],
+      [
+       "Govind Swarup",
+       "led the team that built the Giant Metrewave Radio Telescope"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each person opened a new way to use or to see light. They worked on different parts of the spectrum.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A radio telescope dish is very wide. Why?",
+     "opts": [
+      "Radio waves are heavy",
+      "Wide dishes make waves shorter",
+      "Radio waves are long, so the dish must be wide"
+     ],
+     "a": 2,
+     "why": "A sharp picture needs a dish much wider than the wave. Radio waves are long, so the dish must be huge.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Who invented radio?",
+     "views": [
+      {
+       "who": "Some historians and engineers who point to Jagadish Chandra Bose's public demonstration in Kolkata in 1895",
+       "says": "Bose showed radio waves in public and built new detectors, so he deserves the title."
+      },
+      {
+       "who": "Historians who say many people added pieces",
+       "says": "Hertz, Lodge, Popov, Tesla, Bose and Marconi each added something, so asking for one inventor is the wrong question."
+      }
+     ],
+     "ask": "Which view is fairer? What would help you decide?",
+     "a": "Answers vary. A strong answer says that credit is argued over, that many people took part, and that naming all of them is fairer than naming one.",
+     "why": "Historians still argue about how to share the credit. No view is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a strip of the whole spectrum with visible light shown as a very thin slice. Label the two ends.",
+     "a": "A long strip labelled radio waves at one end and gamma rays at the other. A very thin coloured line in the middle is visible light.",
+     "why": "Visible light is a thin slice of a far longer spectrum, and the borders between the parts were drawn by people.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Gamma rays are used on purpose in hospitals to kill cancer cells.",
+     "a": true,
+     "why": "True. Narrow beams are aimed from many directions so the cancer gets a large dose and healthy parts get a small one.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A microwave oven's waves are 12 centimetres long. How many waves fit along 60 centimetres?",
+     "a": 5,
+     "why": "60 ÷ 12 = 5. Dividing a length by a wavelength gives the number of waves that fit.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A phone call reaches a phone inside a cardboard box but not one wrapped fully in foil. Explain why.",
+     "lines": 3,
+     "a": "Answers vary. Cardboard lets radio waves through. Metal foil stops them, so the phone inside the foil receives nothing.",
+     "why": "A strong answer says which material the waves pass through and which stops them, and does not claim that all light behaves the same.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which sentence about a false-colour picture is best?",
+     "opts": [
+      "The colours are in the invisible light",
+      "The shapes and brightness are measured, and the colours are chosen",
+      "Everything in it is invented"
+     ],
+     "a": 1,
+     "why": "A detector measures how much invisible light arrives at each spot. People choose the colours. The picture is true as a map is true.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Choose one open question from this lesson. Say how a first test could begin.",
+     "lines": 4,
+     "a": "Answers vary. A good answer names an open question, such as why scorpions glow under ultraviolet. Then it gives a way to look, such as comparing scorpions in different light.",
+     "why": "A strong answer says what would count as evidence, not only what the answer might be.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which part of the spectrum has waves a little longer than red light?",
+   "a": "Infrared."
+  },
+  {
+   "q": "What does the word ultraviolet mean?",
+   "a": "Beyond violet."
+  },
+  {
+   "q": "What can an X-ray picture show that a photograph cannot?",
+   "a": "The bones inside the body."
+  },
+  {
+   "q": "True or false: radio waves are a kind of light.",
+   "a": "True. They are the same kind of wave with a much longer wavelength."
+  },
+  {
+   "q": "Name one use of radio waves.",
+   "a": "Radio and TV broadcasts, phone calls, or radio telescopes."
+  },
+  {
+   "q": "What do we call a packet of light?",
+   "a": "A photon."
+  },
+  {
+   "q": "Name one way to protect your skin from ultraviolet.",
+   "a": "Shade, a hat, a sleeved cotton shirt, or sunscreen."
+  }
+ ],
+ "warm": {
+  "words": [
+   "WAVES",
+   "RADIO",
+   "LIGHT",
+   "GAMMA",
+   "OZONE"
+  ],
+  "quiz": [
+   [
+    "Radio waves are longer than X-rays.",
+    true,
+    "Radio waves are the longest and X-rays are very short."
+   ],
+   [
+    "Visible light is the whole spectrum.",
+    false,
+    "It is a thin slice of the spectrum."
+   ],
+   [
+    "Ultraviolet means 'below red'.",
+    false,
+    "That is infrared. Ultraviolet means 'beyond violet'."
+   ],
+   [
+    "Ozone high in the air absorbs most of the Sun's harmful ultraviolet.",
+    true,
+    "That is why the ozone layer matters."
+   ],
+   [
+    "X-rays pass through bone more easily than through skin.",
+    false,
+    "Bone absorbs more X-rays, so it shows pale."
+   ],
+   [
+    "A thermal camera shows the infrared glow of warm things.",
+    true,
+    "Warm things send out infrared."
+   ],
+   [
+    "Gamma rays have the shortest wavelengths.",
+    true,
+    "They are at the short end of the spectrum."
+   ],
+   [
+    "Bees detect red light better than we do.",
+    false,
+    "A bee does not detect red but detects ultraviolet."
+   ],
+   [
+    "Visible light can pass through the small holes in a microwave oven's door.",
+    true,
+    "The holes are far bigger than light's waves."
+   ],
+   [
+    "Light can travel through empty space.",
+    true,
+    "It is a wave of electric and magnetic force and needs no air."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Radio wave",
+     "Microwave",
+     "Sound wave",
+     "X-ray"
+    ],
+    "Sound wave",
+    "The others are electromagnetic waves. Sound is a wave of air."
+   ],
+   [
+    [
+     "Infrared",
+     "Ultraviolet",
+     "Gamma ray",
+     "Ozone"
+    ],
+    "Ozone",
+    "Ozone is a gas. The other three are kinds of light."
+   ],
+   [
+    [
+     "TV remote",
+     "Thermal camera",
+     "Forehead thermometer",
+     "Torch"
+    ],
+    "Torch",
+    "A torch gives visible light. The other three use infrared."
+   ],
+   [
+    [
+     "Shade",
+     "Hat with a brim",
+     "Sunscreen",
+     "Staring at the Sun"
+    ],
+    "Staring at the Sun",
+    "The other three protect your skin. Staring at the Sun harms the eye."
+   ],
+   [
+    [
+     "X-ray",
+     "Dentist's picture",
+     "Cracked bone picture",
+     "Radio dish"
+    ],
+    "Radio dish",
+    "The other three are about X-rays."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "What Stops the Light You Cannot See?",
+   "mins": 40,
+   "days": 1,
+   "question": "A TV remote sends light that your eyes cannot see, but a phone camera can. Which things stop this unseen light, and which stop the radio waves of a phone call? Are they the things that stop light you can see?",
+   "predict": "Before you test, guess for each material whether the remote's unseen light will get through. Guess too which things will stop a phone call. Say why you think so.",
+   "fair_test": "The same remote, the same button, the same phone camera, the same room and the same distance of 10 centimetres are used for every material. Only the material changes. The 'nothing' test is the control. Each material is tried three times, because one try can be a fluke. For the phone call, the same two phones, spot and number of rings are used with each box. Each box is tried three times.",
+   "results_table": [
+    "Material",
+    "My guess for the remote's light (yes, a little, no)",
+    "On the phone screen (bright, dim, none)",
+    "Torchlight through it (yes, a little, no)",
+    "Phone call through it (ring or no ring)"
+   ],
+   "materials": [
+    {
+     "item": "a TV, set-top box or air conditioner remote that works",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a front camera, ringer on, and a second phone with a person to call from it",
+     "qty": 2
+    },
+    {
+     "item": "a sheet of paper",
+     "qty": 1
+    },
+    {
+     "item": "a dark plastic carry bag",
+     "qty": 1
+    },
+    {
+     "item": "a clear plastic tumbler with a little water, about a quarter full",
+     "qty": 1
+    },
+    {
+     "item": "a steel plate or a steel lid",
+     "qty": 1
+    },
+    {
+     "item": "a cardboard box with a lid, big enough for a phone",
+     "qty": 1
+    },
+    {
+     "item": "a plastic box with a lid, big enough for a phone",
+     "qty": 1
+    },
+    {
+     "item": "a steel tiffin box or steel box with a tight lid, big enough for a phone",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil",
+     "qty": 1
+    },
+    {
+     "item": "a torch that runs on cells",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Do not open the remote. Keep small batteries and foil scraps away from children under 5. Hold the tumbler of water beside the phone and not above it.",
+   "record": "Fill in the table. Draw two lists: the things that stopped the remote's light and the things that stopped the call. Then write one sentence each for what you think, what you saw, and why.",
+   "context": "In this experiment you use a phone camera to see a remote's unseen light and test what stops it. Then you test what stops the radio waves of a phone call, and you compare the two lists with what stops light you can see.",
+   "setup": [
+    {
+     "art": "A dim room with a phone propped against books and a remote held 10 centimetres in front of the camera lens.",
+     "caption": "1. Prop the phone with its front camera on. Hold the remote's lit end 10 centimetres from the lens."
+    },
+    {
+     "art": "A paper sheet, a dark bag, a tumbler of water, a hand and a steel plate in a row on a table.",
+     "caption": "2. Hold each material between the remote and the lens. Watch the phone screen."
+    },
+    {
+     "art": "A phone lying in a cardboard box, a plastic box and a steel tiffin, with a second phone beside the caller.",
+     "caption": "3. Put the ringing phone in each box in turn while a second person calls it."
+    },
+    {
+     "art": "A phone wrapped fully in two layers of kitchen foil with no gaps.",
+     "caption": "4. Wrap the phone fully in kitchen foil and call it once more."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 5,
+     "do": "Dim the room. Switch on the phone's front camera. Hold the remote's lit end 10 centimetres from the lens. Press and hold a button. Watch the screen for a white or purple flash.",
+     "say": "Your eyes cannot see the remote's light. Let us see if the phone can.",
+     "kid": "Dim the room. Point the remote at the front camera. Press a button. Look for a flash.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the phone screen show a flash when your eyes show nothing?",
+       "good": [
+        "The camera detects infrared light, and our eyes do not.",
+        "Different detectors sense different ranges of light."
+       ]
+      }
+     ],
+     "parent": "Many rear cameras filter out infrared, so use the front camera first. If you see nothing, try another remote such as an air conditioner remote. If no remote at home gives a flash, skip to step 5 and do only the radio wave part. Do not open the remote."
+    },
+    {
+     "id": "e1s2",
+     "mins": 3,
+     "do": "Write a guess for each material in the table: paper, dark plastic bag, tumbler of water, hand and steel plate. Say why for each.",
+     "say": "Which of these do you think will stop the flash? Why?",
+     "kid": "Guess for each material. Write yes, a little, or no.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which material do you think will stop the flash first, and why?",
+       "good": [
+        "Any guess with a reason is good.",
+        "A steel plate is a common guess, because it stops visible light."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guesses. The test will answer them."
+    },
+    {
+     "id": "e1s3",
+     "mins": 11,
+     "do": "Hold each material between the remote and the lens, 10 centimetres from the lens, for 3 seconds. Write bright, dim or none. Try it three times. Start with nothing in between, as the control.",
+     "say": "Keep the remote at the same distance each time. Only the material changes.",
+     "kid": "Hold each material in front of the lens. Write bright, dim or none.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which materials let the flash through and which stopped it?",
+       "good": [
+        "Write what you saw even if it is not what you guessed.",
+        "A thin or clear thing may let the flash through, and a steel plate usually stops it."
+       ]
+      }
+     ],
+     "parent": "Results depend on the material. A thin dark bag may let the flash through, and a thick one may not. A thin part of a hand may let a very little through. The tumbler may dim the flash. Write what you see. Keep the tumbler beside the phone."
+    },
+    {
+     "id": "e1s4",
+     "mins": 3,
+     "do": "Now test with a torch. Switch the torch on and hold each material in front of it in a dim room. Write whether the torchlight gets through.",
+     "say": "This is the light you can see. Does it get through the same things?",
+     "kid": "Shine the torch through each material. Write yes, a little, or no.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the list of things that stop the torchlight the same as the list for the remote's light?",
+       "good": [
+        "Compare your two lists and say.",
+        "Some things, such as a dark bag, may stop one and not the other."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s5",
+     "mins": 8,
+     "do": "Put the first phone on the table with the ringer on. Ask someone to call it from the second phone, using a normal phone call. Then put it in each box in turn, with the lid on. The caller listens for the ring tone. The person with the phone watches the screen. Try each box three times.",
+     "say": "Radio waves carry the call. What do you think will stop them?",
+     "kid": "Put the phone in each box. Someone calls. Listen for the ring.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the caller hear when the call reaches the phone, and when it does not?",
+       "good": [
+        "A ring tone when the call reaches the phone.",
+        "A message that the phone cannot be reached when the waves are blocked."
+       ]
+      }
+     ],
+     "parent": "Signal strength varies from room to room. If a steel box does not block the call, the lid may have a gap. Then wrap the phone fully in two layers of kitchen foil with no gaps. Test the open table first, as a control. The first phone must have its mobile network on."
+    },
+    {
+     "id": "e1s6",
+     "mins": 6,
+     "do": "Make two lists. One is the things that stopped the remote's light. The other is the things that stopped the call. Write which things stopped visible light as well.",
+     "say": "Do the three kinds of light have the same list?",
+     "kid": "Make your lists. Write what you think and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this test not tell us?",
+       "good": [
+        "It does not tell us why steel stops radio waves and paper does not.",
+        "It does not tell us what happens to other kinds of light, such as X-rays."
+       ]
+      }
+     ],
+     "think": "If you could see radio waves, what would you call solid?"
+    },
+    {
+     "id": "e1s7",
+     "mins": 4,
+     "do": "Fill in the table. Write what you think, what you saw, and why. Clean up.",
+     "say": "What did you find out about light you cannot see?",
+     "kid": "Finish the table. Write what you think, what you saw and why.",
+     "adult": false
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Shake a Rope: why shorter waves need faster shakes",
+   "mins": 25,
+   "days": 1,
+   "question": "A rope tied at one end shows waves when you shake the other end. When you shake faster, are the waves longer, shorter or the same?",
+   "predict": "Guess what will happen to the length of the waves when you shake the rope faster. Say why you think so.",
+   "fair_test": "The same rope, the same length of 3 metres and the same pull are used each time. Only how fast you shake changes. You count your shakes in 10 seconds with a timer, and you try each speed three times, because one try can be a fluke.",
+   "results_table": [
+    "Speed",
+    "Shakes in 10 seconds",
+    "Number of humps along the rope",
+    "Length of one hump (cm)"
+   ],
+   "materials": [
+    {
+     "item": "a skipping rope or a thick cotton rope, about 3 metres long and without knots",
+     "qty": 1
+    },
+    {
+     "item": "a door handle or a table leg to tie one end to",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Keep the rope away from faces and shake it in a clear space.",
+   "record": "Fill in the table for a slow, a medium and a fast shake. Say what happened to the length of one hump as you shook faster. Then write one sentence each for what you think, what you saw, and why.",
+   "context": "In this experiment you make waves in a rope. You find out how the length of a wave changes with how fast you shake, and why that matters for light.",
+   "setup": [
+    {
+     "art": "A rope tied to a door handle and stretched out 3 metres across a hall, with a child holding the other end.",
+     "caption": "1. Tie one end of the rope to a door handle. Walk back until the rope is almost tight, 3 metres long."
+    },
+    {
+     "art": "A child shaking the rope slowly with one big hump along it.",
+     "caption": "2. Shake the free end sideways, slowly. You should see one big hump."
+    },
+    {
+     "art": "The same rope shaken faster with two shorter humps.",
+     "caption": "3. Shake faster. Count the humps and measure one."
+    },
+    {
+     "art": "A table with three rows for slow, medium and fast shakes, with numbers filled in.",
+     "caption": "4. Write the numbers in the table after each speed."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Tie one end of the rope to a door handle. Walk back until the rope is almost tight at 3 metres. Keep the rope at hip height.",
+     "say": "Light is a wave, and a rope can show a wave you can see. Shake the free end sideways and watch.",
+     "kid": "Tie the rope. Walk back. Hold the end at hip height.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think will happen when you shake faster?",
+       "good": [
+        "Any guess with a reason is good.",
+        "Many people guess the waves will get shorter."
+       ]
+      }
+     ],
+     "parent": "If the hall is shorter than 3 metres, use 2 metres, and keep it the same for every try. A thick rope works best. Keep the rope away from faces."
+    },
+    {
+     "id": "e2s2",
+     "mins": 8,
+     "do": "Shake the free end sideways slowly for 10 seconds while the timer runs. Count the shakes to and fro. Count the humps along the rope. Measure one hump with the tape. Do this three times.",
+     "say": "Count your shakes. Count the humps. Is it one big hump, or more?",
+     "kid": "Shake slowly. Count the shakes and humps. Measure one hump.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many humps did you get with a slow shake?",
+       "good": [
+        "Usually one.",
+        "Write what you saw."
+       ]
+      }
+     ],
+     "parent": "Ask a helper to count if the child cannot count and shake together. One hump is half a wavelength. The numbers will not be exact, and that is fine."
+    },
+    {
+     "id": "e2s3",
+     "mins": 8,
+     "do": "Shake faster, then faster again. Count the shakes in 10 seconds each time, count the humps and measure one hump. Do each speed three times.",
+     "say": "Faster shakes should give more humps. Do the humps get longer or shorter?",
+     "kid": "Shake faster. Count the shakes and humps. Measure a hump.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to the length of one hump as you shake faster?",
+       "good": [
+        "It gets shorter.",
+        "More humps fit along the rope."
+       ]
+      }
+     ],
+     "parent": "Many people find 1 hump when slow, 2 when faster, and sometimes 3 or more. A thin or loose rope may give fewer. Write what you see."
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "Fill in the table and write what you think, what you saw, and why. Read this together. For light, shorter waves have more energy in each photon.",
+     "say": "A shorter wave needed a faster shake. Light works in a similar way. Shorter waves carry more energy in each photon.",
+     "kid": "Finish the table. Say why shorter waves needed faster shakes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this test not tell us about light?",
+       "good": [
+        "It does not show that light waves are like rope waves. It is only a picture.",
+        "Light is a wave of electric and magnetic force, and a rope is not."
+       ]
+      }
+     ],
+     "think": "What would you need to shake faster to make X-rays?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Spectrum Road: a card game with 24 clues",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough. One child can also play alone against the tricky pile.",
+   "context": "In this card game you decide which part of the spectrum each clue belongs to. You lay the seven parts out from the longest wavelength to the shortest, and learn how they are all one kind of wave.",
+   "setup": [
+    {
+     "art": "A table with seven labelled squares in a row from radio waves at the left to gamma rays at the right.",
+     "caption": "1. Cut out the seven labels and put them in a row from longest wavelength to shortest."
+    },
+    {
+     "art": "A pile of 24 clue cards with the clue side up and a hand reading the top card aloud.",
+     "caption": "2. Put the 24 cards in a pile with the clue side up. The reader reads one clue aloud."
+    },
+    {
+     "art": "A small side pile labelled tricky pile with a few cards in it.",
+     "caption": "3. A wrong answer goes to the tricky pile, which is played again at the end."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "tokens",
+     "title": "7 spectrum labels",
+     "items": [
+      "1. RADIO WAVES (longest)",
+      "2. MICROWAVES",
+      "3. INFRARED",
+      "4. VISIBLE LIGHT",
+      "5. ULTRAVIOLET",
+      "6. X-RAYS",
+      "7. GAMMA RAYS (shortest)"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "24 clue cards",
+     "items": [
+      {
+       "f": "These waves, about 3 metres long, carry FM radio stations.",
+       "b": "Radio waves. They are the longest waves of light."
+      },
+      {
+       "f": "Radio collars on elephants send out signals that researchers follow.",
+       "b": "Radio waves."
+      },
+      {
+       "f": "A large set of dishes near Pune collects waves from stars and galaxies.",
+       "b": "Radio waves. It is the Giant Metrewave Radio Telescope."
+      },
+      {
+       "f": "Fishing boats off Kerala use these to call for help and hear storm warnings.",
+       "b": "Radio waves."
+      },
+      {
+       "f": "Waves about 12 centimetres long shake the water in food and heat it.",
+       "b": "Microwaves."
+      },
+      {
+       "f": "Weather radar sends these out and times the echo from raindrops.",
+       "b": "Microwaves."
+      },
+      {
+       "f": "The oldest light in the universe has been stretched until it reached this part of the spectrum.",
+       "b": "Microwaves. The glow is about a millimetre or two in wavelength today."
+      },
+      {
+       "f": "A TV remote sends its commands as flashes of this unseen light.",
+       "b": "Infrared."
+      },
+      {
+       "f": "A forehead thermometer reads this glow from your skin without touching it.",
+       "b": "Infrared."
+      },
+      {
+       "f": "Fire services use cameras that sense this glow to find people in smoke.",
+       "b": "Infrared."
+      },
+      {
+       "f": "In 1800, a thermometer placed just beyond the red end of a rainbow got warmer.",
+       "b": "Infrared. It means 'below red'."
+      },
+      {
+       "f": "Your eyes detect this thin slice of the spectrum.",
+       "b": "Visible light."
+      },
+      {
+       "f": "A rainbow shows all of this part, from red to violet.",
+       "b": "Visible light."
+      },
+      {
+       "f": "Skin uses this light to make vitamin D, and too much burns skin.",
+       "b": "Ultraviolet."
+      },
+      {
+       "f": "A bee sees marks on a flower that show only in this light.",
+       "b": "Ultraviolet."
+      },
+      {
+       "f": "A tube light's coating changes this invisible light into visible light.",
+       "b": "Ultraviolet. This is called fluorescence."
+      },
+      {
+       "f": "The ozone layer high in the air absorbs most of the harmful kind of this light.",
+       "b": "Ultraviolet."
+      },
+      {
+       "f": "These waves pass through skin and muscle and are stopped by bone.",
+       "b": "X-rays."
+      },
+      {
+       "f": "A dentist uses these to find a hidden cavity between teeth.",
+       "b": "X-rays."
+      },
+      {
+       "f": "A scanner at an airport shows the shapes of things inside a closed bag with these.",
+       "b": "X-rays."
+      },
+      {
+       "f": "These waves are about as long as the gap between atoms, so scientists use them to find where atoms sit in a crystal.",
+       "b": "X-rays. This method is called X-ray crystallography."
+      },
+      {
+       "f": "Narrow beams of these are aimed at a cancer from many directions in a hospital.",
+       "b": "Gamma rays."
+      },
+      {
+       "f": "These come from the nucleus of an atom when it changes or settles.",
+       "b": "Gamma rays."
+      },
+      {
+       "f": "Syringes sealed in their packets are often made germ-free with these.",
+       "b": "Gamma rays."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player, with columns for cards kept and bonus points",
+     "items": [
+      "Player 1. Cards kept. Bonus points. Total.",
+      "Player 2. Cards kept. Bonus points. Total.",
+      "Player 3. Cards kept. Bonus points. Total.",
+      "Player 4. Cards kept. Bonus points. Total."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 24 clue cards and put them in a pile with the clue side up. Lay the seven labels in a row from radio waves on the left to gamma rays on the right.",
+    "Take turns round the table. On your turn, the player on your left reads the top clue aloud. The answer is on the back, and only the reader looks at it.",
+    "You point to one label and say one sentence of why. If you can also say whether that kind of light has a longer or a shorter wavelength than visible light, you score a bonus point.",
+    "The reader checks the back. If your label is right, you keep the card and score 1 point. If it is wrong, the card goes to the tricky pile.",
+    "Some clues fit two parts of the spectrum a little. The back says which one the clue is about. If you can argue for another one, say so, and the reader may give a bonus point for a good reason.",
+    "Every card is read once, so the first round ends when the pile is empty. With 2 players each takes 12 turns, with 3 players 8 turns, and with 4 players 6 turns.",
+    "Now play the tricky pile. Read each card in turn. The first player to give the right label and a reason scores 1 bonus point. If nobody can, read the back together. Nobody scores.",
+    "The player with the most points wins. If there are fewer than 6 cards in the tricky pile, everyone at the table wins together as well.",
+    "Playing alone, you score 1 point for each card you keep. Try to beat your own score next time."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards and the 7 labels. Lay the labels in a row from the longest wavelength to the shortest. Say the order aloud together.",
+     "say": "These are seven parts of one spectrum. All are the same kind of wave. They differ in wavelength.",
+     "kid": "Cut out the cards and labels. Lay the labels in a row. Say the order.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for another day."
+    },
+    {
+     "id": "g1s2",
+     "mins": 13,
+     "do": "Play the first round. The reader reads a clue and the player on turn points to a label and gives a reason. Put wrong answers in the tricky pile.",
+     "say": "Point to a part of the spectrum and tell us why. The reason matters more than the label.",
+     "kid": "Listen to the clue. Point to a label. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A TV remote and a forehead thermometer both use the same part. Why can your eyes not see either?",
+       "good": [
+        "Both use infrared, and human eyes do not detect it.",
+        "Visible light is only a thin slice of the spectrum."
+       ]
+      }
+     ],
+     "think": "Which part of the spectrum has the most clues?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 7,
+     "do": "Play the tricky pile and add up the score. Read each back aloud and talk about why the answer fits.",
+     "say": "These are the hard ones. Try again, and say your reason first.",
+     "kid": "Try the tricky pile. Say why. Add up the score.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which clue was hardest, and what made you pick a different part?",
+       "good": [
+        "Some clues fit two parts a little, so I looked at the wavelength.",
+        "Any honest reason is a good answer."
+       ]
+      }
+     ],
+     "think": "If all seven are one kind of wave, why do we give them seven names?"
+    }
+   ]
+  }
+ ]
 }

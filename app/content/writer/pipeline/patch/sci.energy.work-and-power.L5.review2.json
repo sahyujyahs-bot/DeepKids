@@ -1,0 +1,45 @@
+{
+ "unit": "sci.energy.work-and-power.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Hold a full water bottle straight out at arm's length for one minute. Your arm aches, and yet in science you have done no work on the bottle, so why is that? In this lesson you lift a one-kilogram bottle slowly and then quickly, time yourself, and find that both lifts give the bottle exactly the same gain but not the same power in watts. You find out what scientists mean by work and how it differs from energy. Then you read the watts on the appliances at home and see what one unit on the electricity bill really is."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.p",
+   "value": "Two bulbs give equal light: 12 W for 5 hours, or 9 W for 8 hours. Which uses more energy?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "In the late 1700s, mills and mines used horses walking in circles to turn their machines. James Watt wanted to sell steam engines to the owners. They asked how many horses one engine could replace. So Watt worked out how fast a strong mill horse does work over a full shift, and called that rate one horsepower. It equals roughly 746 watts. The unit of power, the watt, was later named after him. In India, water pumps and motors are still sold by horsepower. A half-horsepower pump has a power of roughly 373 watts."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries, heat was thought to be an invisible fluid, called caloric, that flowed out of hot things. Work was a separate matter. The idea was believable, because heat does seem to pour from a hot cup into a hand. In 1798 Count Rumford was in charge of boring cannon in Munich. The drilling made heat for as long as the horses turned the drill. A fluid stored in the metal should have run out. He argued that the work itself was becoming heat. In 1829 the French engineer Gaspard-Gustave de Coriolis gave the name 'work' to force multiplied by distance. In the 1840s two men each showed that a fixed amount of work always gives the same amount of heat. They were the German doctor Julius Robert Mayer and the English brewer's son James Joule. Earlier, in 1740, Émilie du Châtelet had shown from Willem 's Gravesande's clay tests how the energy of movement grows with speed. Together these findings gave one idea: work, heat and movement are forms of one quantity, energy, whose total does not change."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "Their measurements suggested that the trained women swapped energy between the rise and fall of the body and its forward movement, like a swinging pendulum. They did this more fully than other walkers. That would explain the low cost found in 1986."
+  },
+  {
+   "op": "set",
+   "path": "videos.1.why",
+   "value": "To watch a ramp, a lever and a pulley at work, and hear why none of them makes the work smaller."
+  },
+  {
+   "op": "set",
+   "path": "videos.2.why",
+   "value": "To see what the units on a family's bill are made of: watts, and the hours they run."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.ask.0.good.0",
+   "value": "No. A wall moves no distance, and anything times zero is zero, so no joules are handed over."
+  }
+ ]
+}
