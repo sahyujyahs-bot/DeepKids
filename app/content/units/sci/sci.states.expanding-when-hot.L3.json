@@ -444,7 +444,7 @@
    "claim": "The Sun's daily heating and the night's cooling are enough to crack rocks.",
    "who": "Field geologists such as Martha-Cary Eppes, against earlier laboratory work by David Griggs",
    "for": "Sensors on real boulders have recorded cracking events that follow the Sun's daily path. Cracks in desert boulders often line up in directions that fit the Sun's heating.",
-   "against": "In laboratory tests, dry rock heated and cooled many thousands of times showed no damage. Water, salt and plant roots also crack rock, and it is hard to separate their work from the Sun's.",
+   "against": "In laboratory tests, dry rock heated and cooled many thousands of times showed no damage. Water, salt and plant roots also crack rock, and their work is hard to separate from the Sun's.",
    "status": "debated",
    "context": "This is an open argument about whether expanding and contracting alone can break rock in nature."
   },
@@ -1130,7 +1130,7 @@
    "why_maths": "Percentages let us work out how much extra room any amount of water will need, not just one cup."
   },
   {
-   "problem": "Asha says: 'A rail twice as long grows twice as much. A rail heated twice as much also grows twice as much.' A rail that is twice as long and is heated twice as much grows how many times as much as before?",
+   "problem": "Asha says: 'A rail twice as long grows twice as much. A rail heated twice as much also grows twice as much.' A rail twice as long and heated twice as much grows how many times as much?",
    "answer": "4 times as much.",
    "explain": "Doubling the length gives 2 times the growth. Doubling the heating doubles that again, so 2 times 2 = 4 times the growth. If the first rail grew 8 millimetres, this rail grows 32 millimetres.",
    "math_unit": "math.multiplication.properties.L4",
@@ -1534,7 +1534,7 @@
     },
     {
      "t": "count",
-     "p": "Each 10 metre section of a flyover grows 3 millimetres on a hot afternoon. The flyover has 6 sections. How many millimetres of room must the gaps hold in all?",
+     "p": "Each flyover section grows 3 millimetres on a hot afternoon. There are 6 sections. How much room must the gaps hold in all, in millimetres?",
      "a": "18",
      "why": "6 sections times 3 millimetres is 18 millimetres. These are imagined numbers, to show that small growths add up.",
      "outcome": 2
@@ -1617,9 +1617,9 @@
     },
     {
      "t": "write",
-     "p": "Where could you look at home or in the street for something that leaves room to grow? Say what you would look for.",
+     "p": "Where at home or in the street could you find room left for growing? Say what to look for.",
      "lines": 3,
-     "a": "A good answer names a real place, such as the lines between road slabs, a flyover joint, a rail fishplate or a sagging wire, and says what to look for, such as a gap or a curve.",
+     "a": "A good answer names a real place and says what to look for. Examples are the lines between road slabs, a flyover joint, a rail fishplate or a sagging wire.",
      "why": "Spotting these gaps shows that you can use the idea outside the lesson.",
      "outcome": 3
     }
@@ -1634,7 +1634,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A steel rail grows 8 millimetres. A second steel rail is half as long and is heated by twice as much. How much does it grow?",
+     "p": "A steel rail grows 8 millimetres. Another is half as long and heated twice as much. How much does it grow?",
      "opts": [
       "4 millimetres",
       "8 millimetres",
@@ -1662,7 +1662,7 @@
     },
     {
      "t": "mcq",
-     "p": "Aluminium grows about twice as much as steel for the same heating. Two wires of the same length are heated the same. Which sags more?",
+     "p": "Aluminium grows about twice as much as steel when heated. Two wires of equal length are heated the same. Which sags more?",
      "opts": [
       "The aluminium wire",
       "The steel wire",
@@ -1674,7 +1674,7 @@
     },
     {
      "t": "order",
-     "p": "A 1 metre bar of each is heated the same. Aluminium grows 2.3 millimetres, glass 0.9, steel 1.2 and brass 1.9. Put them in order from least growth to most.",
+     "p": "Four 1 metre bars are heated the same. Growth in millimetres: aluminium 2.3, glass 0.9, steel 1.2, brass 1.9. Order them from least to most.",
      "a": [
       "Glass",
       "Steel",
@@ -1756,7 +1756,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a bottle with a balloon on its mouth in a hot bowl and in a cold bowl. Add arrows to show what the air particles are doing.",
+     "p": "Draw a bottle with a balloon in a hot bowl and in a cold bowl. Add arrows for the air particles.",
      "a": "Two bottles. In the hot bowl the balloon stands up and the arrows inside are long. In the cold bowl the balloon is limp and the arrows are short.",
      "why": "Hotter particles move harder and need more room, so the air pushes the balloon up. In cold water the air contracts.",
      "outcome": 1
@@ -1793,7 +1793,7 @@
     },
     {
      "t": "count",
-     "p": "Imagine that each metre of a steel rail grows 0.6 millimetres on a hot afternoon. How many millimetres does a 25 metre rail grow?",
+     "p": "Suppose each metre of rail grows 0.6 millimetres in the afternoon heat. How many millimetres does a 25 metre rail grow?",
      "a": "15",
      "why": "25 metres times 0.6 millimetres is 15 millimetres.",
      "outcome": 2
@@ -1957,7 +1957,7 @@
     },
     {
      "t": "count",
-     "p": "An aluminium bar grows about 2.3 millimetres for each metre when it is heated by 100 degrees. How many millimetres does a 4 metre bar grow when heated by 50 degrees?",
+     "p": "An aluminium bar grows about 2.3 millimetres per metre for 100 degrees of heating. How much does a 4 metre bar grow for 50 degrees?",
      "a": "4.6",
      "why": "For 100 degrees, 4 metres grow 4 times 2.3 = 9.2 millimetres. Half the heating gives half, which is 4.6 millimetres.",
      "outcome": 2
@@ -1966,7 +1966,7 @@
      "t": "write",
      "p": "A water pipe in a cold hill village freezes in winter. Give two ways builders could stop it from bursting.",
      "lines": 3,
-     "a": "Any two good ones: bury the pipe deeper, wrap it in something that slows the cooling, drain it when a freeze is near, or use a flexible pipe that has room for the ice.",
+     "a": "Any two good ones. Bury the pipe deeper. Wrap it to slow the cooling. Drain it when a freeze is near. Or use a flexible pipe with room for the ice.",
      "why": "Ice takes up more room than water, so the answers either keep the water from freezing, remove the water, or give the ice room.",
      "outcome": 6
     },
@@ -2092,7 +2092,7 @@
      "say": "I will fill one bowl with hot water and one with cold water and ice. I do the hot water because it can scald. You can watch from here.",
      "kid": "Ask a grown-up to fill one bowl with hot water and one with cold water and ice. Stay back until they say it is safe.",
      "adult": true,
-     "parent": "Run the tap until the water is hot, and then let it stand for a minute. Never use boiling water. If you have no hot tap, use hot water from a flask, or ask the grown-up to warm water in a vessel, let it cool for a minute and carry it with care. The water should reach at least halfway up the bottle."
+     "parent": "Run the tap until the water is hot, and then let it stand for a minute. Never use boiling water. If you have no hot tap, use hot water from a flask. Or the grown-up can warm water in a vessel, let it cool for a minute and carry it with care. The water should reach at least halfway up the bottle."
     },
     {
      "id": "s3",
@@ -2110,7 +2110,7 @@
        ]
       }
      ],
-     "parent": "The balloon should lean and then stand up, perhaps as tall as a hand. If it only wobbles, the air was not cold enough or the water was not hot enough, so run hotter tap water and try again. A backup that needs no hot water: with the chilled bottle open, wet the rim with a drop of water, lay a flat coin over the mouth, and cup both hands round the bottle for a minute. The coin should click as the warming air expands and escapes. The sound is the evidence."
+     "parent": "The balloon should lean and then stand up, perhaps as tall as a hand. If it only wobbles, the air was not cold enough or the water was not hot enough, so run hotter tap water and try again. A backup needs no hot water. Take the chilled bottle, open, and wet its rim with a drop of water. Lay a flat coin over the mouth and cup both hands round the bottle for a minute. The coin should click as the warming air expands and escapes. The click is the evidence."
     },
     {
      "id": "s4",
@@ -2156,7 +2156,7 @@
    "title": "The Straw Thermometer: does coloured water climb a straw when it is heated?",
    "mins": 30,
    "days": 1,
-   "context": "In this investigation you seal a bottle of coloured water with a straw through the stopper, and find out whether a liquid expands when it is heated and shrinks when it is cooled.",
+   "context": "In this investigation you seal a straw into a bottle of coloured water. You find out whether a liquid expands when heated and contracts when cooled.",
    "question": "A bottle is full of coloured water, with a straw sealed into its neck. Does the water in the straw rise when the bottle is heated and fall when it is cooled?",
    "predict": "Guess whether the water in the straw will rise, fall or stay put in the hot bowl, and what it will do in the cold bowl. Say why you think so.",
    "fair_test": "The bottle, the water, the straw, the clay seal and the time in each bowl (3 minutes by a clock) stay the same. Only the heat of the bowl changes. Move the bottle hot, cold, hot, which is three tries, because one try can be a fluke.",
@@ -2223,7 +2223,7 @@
     {
      "id": "e2s1",
      "mins": 7,
-     "do": "Fill the bottle to the brim with cool tap water coloured with a few drops of food colouring or a spoon of turmeric. Press the clay firmly round the straw, about a third of the way down. Push the straw's lower end into the water and press the clay down into the neck, so no air can get past. The water should climb a little way up the straw. Stick a strip of tape on the straw at the water level, to make the first mark.",
+     "do": "Fill the bottle to the brim with cool tap water coloured with a few drops of food colouring or a spoon of turmeric. Press the clay firmly round the straw, about a third of the way down. Push the straw's lower end into the water and press the clay down into the neck, so no air can get past. The water should rise a little way up the straw. Stick a strip of tape on the straw at the water level, to make the first mark.",
      "say": "We are going to build a thermometer from a bottle, a straw and some clay. The clay has to seal the bottle, so no air can get in or out. Let us see where the water stands in the straw. We will mark it.",
      "kid": "Fill the bottle with coloured water to the top. Push the straw through the clay and push the clay into the neck. Stick tape on the straw where the water stands.",
      "adult": false,
@@ -2279,11 +2279,11 @@
      "mins": 4,
      "do": "Look at the table and say: what I think, what I saw, and why. Then talk about how this bottle could become a real thermometer.",
      "say": "What did the water do in the hot bowl and in the cold bowl? Why does the straw make the change easy to see? What could we do to turn this into a real thermometer, and what does it still not tell us?",
-     "kid": "Say what you saw. Say why the water climbed. Say what you would need to read the temperature from it.",
+     "kid": "Say what you saw. Say why the water rose. Say what you would need to read the temperature from it.",
      "adult": false,
      "ask": [
       {
-       "q": "Why does the water climb the thin straw so far, when the bottle holds so much?",
+       "q": "Why does the water rise so far in the thin straw, when the bottle holds so much?",
        "good": [
         "The water has only a narrow place to go, so a small growth makes a big climb.",
         "A thin tube makes a tiny change easy to see."
@@ -2344,9 +2344,9 @@
     {
      "id": "a1s1",
      "mins": 4,
-     "do": "A grown-up closes the lid on the empty jar as tightly as they can. Try to open it with your bare hands. Then say what you think will happen if hot water runs over the lid, and why.",
+     "do": "A grown-up closes the lid on the empty jar as tightly as they can. Try to open it with your bare hands. Then say what you think will happen if a stream of hot tap water runs over the lid, and why.",
      "say": "Try to open this lid. It is stuck. If hot water runs over only the lid, do you think it will turn more easily, or less? Why do you think so?",
-     "kid": "Try to open the tight lid. Then guess: will hot water make it easier or harder? Say why.",
+     "kid": "Try to open the tight lid. Then guess: will heat from a tap make it easier or harder? Say why.",
      "adult": false,
      "ask": [
       {
@@ -2532,7 +2532,7 @@
     {
      "id": "a3s1",
      "mins": 5,
-     "do": "With a grown-up, choose three things to look for: a toothed gap on a flyover or bridge, thin lines between concrete or paving slabs, rail joints at a station, a wire between poles, or lines between tiles. If you cannot go out, look from a window, at photos, or at the tiles, the door frames and the window frames at home.",
+     "do": "With a grown-up, choose three things to look for. Pick from a toothed gap on a flyover, lines between concrete or paving slabs, rail joints at a station, a wire between poles, or lines between tiles. If you cannot go out, look from a window or at photos, or at tiles and door frames at home.",
      "say": "Today we look for room that builders left on purpose. Where do you think we will find some? What do you think the room is for?",
      "kid": "Choose three things to look for. Guess where you will find gaps.",
      "adult": false,
@@ -2789,8 +2789,8 @@
    "id": "ch1",
    "title": "A bridge that can grow: leave room in a model deck",
    "mins": 40,
-   "context": "This is a design problem. A model bridge deck made of cardboard strips must stay flat and keep carrying a toy car when its two ends are pushed together, as if the heat made the bridge grow.",
-   "problem": "Build a model bridge deck from three cardboard strips resting on two stacks of books. When you push the two stacks 1 centimetre closer, to pretend the strips have grown, the deck must not hump up or buckle, and a toy car must still roll across.",
+   "context": "This is a design problem. A model bridge deck of cardboard strips must stay flat and carry a toy car when its ends are pushed together, as if heat made the bridge grow.",
+   "problem": "Build a model bridge deck from three cardboard strips resting on two stacks of books. Push the stacks 1 centimetre closer, to pretend the strips have grown. The deck must not hump up or buckle, and a toy car must still roll across.",
    "constraints": [
     "Use only things you can find at home: cardboard strips, pencils, tape, books and a toy car.",
     "The deck must still be one road with no big holes, so the car can cross.",
@@ -2953,7 +2953,7 @@
       },
       {
        "f": "FREEZER. A plastic bottle filled to the brim with water, with its cap on, goes into the freezer. What is likely? A) Nothing changes. B) The bottle may bulge or split. C) The water shrinks into a smaller lump.",
-       "b": "B. Water takes up more room as ice. Always leave a gap at the top when you freeze water."
+       "b": "B. Water takes up more room as ice, so a full capped bottle can split."
       },
       {
        "f": "ARGUE IT. A new railway can use rails with gaps, or long rails that are welded and clamped firmly. Which would you choose, and why? A) Gaps. B) Welded and clamped. C) Another way.",
