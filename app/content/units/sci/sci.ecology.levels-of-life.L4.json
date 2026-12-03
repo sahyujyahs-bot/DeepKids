@@ -696,7 +696,2325 @@
    "Story facts: Pichavaram between the Vellar and the Kollidam, mud from as far as Kodagu about five hundred kilometres away, fiddler crab habits, prawns leaving the creeks and being caught off Nagapattinam"
   ],
   "flashcard_words": [
-   "organism", "population", "species", "community", "ecosystem", "biosphere", "ecologist", "colony", "lichen", "fungus", "alga", "slime mould", "spore", "cell", "bacteria", "microbiome", "birth rate", "non-living", "tank", "mangrove", "tide", "phosphorus", "mineral", "tinai", "landscape", "atmosphere", "chemosynthesis", "geologist", "biomass", "mammal", "closed ecosystem", "oxygen", "biome", "light-year", "vapour", "quadrat"
+   "organism",
+   "population",
+   "species",
+   "community",
+   "ecosystem",
+   "biosphere",
+   "ecologist",
+   "colony",
+   "lichen",
+   "fungus",
+   "alga",
+   "slime mould",
+   "spore",
+   "cell",
+   "bacteria",
+   "microbiome",
+   "birth rate",
+   "non-living",
+   "tank",
+   "mangrove",
+   "tide",
+   "phosphorus",
+   "mineral",
+   "tinai",
+   "landscape",
+   "atmosphere",
+   "chemosynthesis",
+   "geologist",
+   "biomass",
+   "mammal",
+   "closed ecosystem",
+   "oxygen",
+   "biome",
+   "light-year",
+   "vapour",
+   "quadrat"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Organism",
+   "meaning": "One living being who feeds, grows and responds as a whole.",
+   "example": "A house crow, a neem tree and a person are each one organism.",
+   "art": "A crow, a neem tree and a child standing in a row."
+  },
+  {
+   "term": "Population",
+   "meaning": "All the living beings of one species who live in one place at one time.",
+   "example": "The Asiatic lions of Gir are a population.",
+   "art": "Several lions resting under a tree in Gir forest."
+  },
+  {
+   "term": "Species",
+   "meaning": "One kind of living being, such as the house crow or the neem tree.",
+   "example": "The house crow is one species and the myna is another.",
+   "art": "A crow and a myna on a wall."
+  },
+  {
+   "term": "Community",
+   "meaning": "All the populations of different species who live in the same place and affect one another.",
+   "example": "A fig tree in fruit with its birds, bats, ants and wasps is a community.",
+   "art": "A fig tree with a barbet, a bat, ants and a tiny wasp."
+  },
+  {
+   "term": "Ecosystem",
+   "meaning": "A community of living beings together with the non-living things around them, such as water, air, soil, light and heat, all acting on each other.",
+   "example": "A village tank with its lotus, fish, mud, water and sunlight is an ecosystem.",
+   "art": "A village tank with lotus, fish, a kingfisher, mud and the sun above."
+  },
+  {
+   "term": "Biosphere",
+   "meaning": "The part of the Earth where living beings are found, together with all those living beings.",
+   "example": "The biosphere reaches from the deep sea floor to the sky where geese fly.",
+   "art": "The Earth with a thin glowing layer around the surface."
+  },
+  {
+   "term": "Ecologist",
+   "meaning": "A scientist who studies how living beings live together and with their surroundings.",
+   "example": "An ecologist counts the crabs in a mangrove creek.",
+   "art": "A person with a notebook beside a mangrove creek."
+  },
+  {
+   "term": "Colony",
+   "meaning": "A group of living beings of one kind who live joined together or very close, often working as one.",
+   "example": "A coral is a colony of thousands of tiny animals.",
+   "art": "A branch of coral with tiny polyps along it."
+  },
+  {
+   "term": "Lichen",
+   "meaning": "A crusty living being made of a fungus and tiny algae living together as one body.",
+   "example": "A pale-green lichen grows on old tree trunks in the Western Ghats.",
+   "art": "A round pale-green lichen patch on bark."
+  },
+  {
+   "term": "Fungus",
+   "meaning": "A living being who is not a plant or an animal and feeds by growing threads into food. Mushrooms and moulds are fungi.",
+   "example": "A mould on old bread is a fungus.",
+   "art": "A mushroom with thin white threads running through the soil."
+  },
+  {
+   "term": "Alga",
+   "meaning": "A simple living being who makes food from light, found in water and damp places. More than one are algae.",
+   "example": "The green on a wet wall is made of tiny algae.",
+   "art": "Green algae in a pond seen through a magnifier."
+  },
+  {
+   "term": "Slime mould",
+   "meaning": "A living being whose single cells live apart when food is plentiful and join into one moving body when food runs out.",
+   "example": "In forest soil, as many as a lakh slime mould cells stream together to make one slug.",
+   "art": "Many tiny cells streaming together into one slug."
+  },
+  {
+   "term": "Spore",
+   "meaning": "A tiny cell that can grow into a new fungus or other living being.",
+   "example": "A mushroom drops millions of spores from under the cap.",
+   "art": "Tiny dots falling from under a mushroom cap."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The smallest living unit. Your body has many lakh crore cells.",
+   "example": "A drop of pond water has many single cells swimming in it.",
+   "art": "A round cell with a smaller round centre drawn inside."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living beings made of one cell. Bacteria are everywhere, and most do us no harm.",
+   "example": "Bacteria in the gut help to digest food.",
+   "art": "A group of rod-shaped bacteria on a spoon of curd."
+  },
+  {
+   "term": "Microbiome",
+   "meaning": "All the bacteria and other tiny living beings who live on and inside a larger living being.",
+   "example": "Your gut holds a microbiome of hundreds of species.",
+   "art": "A child with a cut-away of the gut full of tiny colourful cells."
+  },
+  {
+   "term": "Birth rate",
+   "meaning": "How many young are born in a population in a given time.",
+   "example": "Birth rate tells us how fast a group of lions is growing.",
+   "art": "A mother lion with cubs and a tally of numbers beside her."
+  },
+  {
+   "term": "Non-living",
+   "meaning": "Not alive, such as water, air, soil, rock, sunlight and heat.",
+   "example": "A stone in a stream is non-living.",
+   "art": "A stone, a puddle and sunlight."
+  },
+  {
+   "term": "Tank",
+   "meaning": "A man-made pond that stores rain, called an eri in Tamil Nadu.",
+   "example": "Old Bengaluru was built around hundreds of tanks joined in chains.",
+   "art": "A village tank with lotus leaves and a stone bund."
+  },
+  {
+   "term": "Mangrove",
+   "meaning": "A kind of tree that grows in salty water along the coast, with roots that stick up out of the mud.",
+   "example": "The mangroves of Pichavaram stand in the water at high tide.",
+   "art": "Mangrove trees with roots rising from mud at low tide."
+  },
+  {
+   "term": "Tide",
+   "meaning": "The rise and fall of the sea each day, caused by the pull of the Moon and the Sun.",
+   "example": "At low tide the mud under the mangroves is bare, and at high tide it is under water.",
+   "art": "A shore at low tide and the same shore at high tide."
+  },
+  {
+   "term": "Phosphorus",
+   "meaning": "A mineral that plants need to grow.",
+   "example": "Dust from the Sahara carries phosphorus across the sea to the Amazon forest.",
+   "art": "A dust cloud crossing an ocean towards a forest."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A natural non-living material, such as salt, that is found in rocks, soil and water.",
+   "example": "Plants take minerals from the soil through their roots.",
+   "art": "A pinch of salt crystals beside a plant root."
+  },
+  {
+   "term": "Tinai",
+   "meaning": "The old Tamil way of dividing the land into five kinds of landscape, each with its own plants, animals, waters and ways of living.",
+   "example": "Kurinji, mullai, marutham, neythal and paalai are the five tinai.",
+   "art": "Five small scenes: hills, forest, fields, shore and dry land."
+  },
+  {
+   "term": "Landscape",
+   "meaning": "A stretch of land with its own look, plants, animals and waters.",
+   "example": "The hills and the seashore are two different landscapes.",
+   "art": "A wide scene of hills, fields and a river."
+  },
+  {
+   "term": "Atmosphere",
+   "meaning": "The layer of air around the Earth.",
+   "example": "Birds fly in the lowest part of the atmosphere.",
+   "art": "The Earth with a thin blue layer of air."
+  },
+  {
+   "term": "Chemosynthesis",
+   "meaning": "Making food using the energy in chemicals, with no light needed. Some bacteria do this.",
+   "example": "Bacteria inside tube worms at the sea floor use chemicals in hot water to make food.",
+   "art": "A tube worm beside a hot spring in the dark sea."
+  },
+  {
+   "term": "Geologist",
+   "meaning": "A scientist who studies rocks and the Earth.",
+   "example": "The geologists on Alvin expected bare rock on the sea floor.",
+   "art": "A person with a hammer beside a layered cliff."
+  },
+  {
+   "term": "Biomass",
+   "meaning": "The weight of living beings. Scientists compare groups by the weight of carbon in their bodies.",
+   "example": "Plants make up about 82 parts in every 100 of the biomass on Earth.",
+   "art": "A set of scales with a tree on one side and a crowd of animals on the other."
+  },
+  {
+   "term": "Mammal",
+   "meaning": "An animal with hair who feeds their young on milk.",
+   "example": "A cow, a bat and a person are mammals.",
+   "art": "A cow with her calf and a bat in flight."
+  },
+  {
+   "term": "Closed ecosystem",
+   "meaning": "An ecosystem sealed so that no air, water or food goes in or out. Only light and heat cross its walls.",
+   "example": "A glass bottle garden sealed for years is a closed ecosystem.",
+   "art": "A sealed glass bottle with a plant growing inside."
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "A gas in the air that most living beings use to breathe.",
+   "example": "Plants give out oxygen in the light.",
+   "art": "A leaf with small bubbles rising from it in water."
+  },
+  {
+   "term": "Biome",
+   "meaning": "A large type of ecosystem, such as tropical rainforest or hot desert.",
+   "example": "The Thar is part of the desert biome.",
+   "art": "A map with patches of forest, desert and grassland."
+  },
+  {
+   "term": "Light-year",
+   "meaning": "The distance light travels in a year, about 9.5 lakh crore kilometres.",
+   "example": "A planet 124 light-years away is very far from us.",
+   "art": "A beam of light crossing a starry sky with a ruler beneath."
+  },
+  {
+   "term": "Vapour",
+   "meaning": "A gas made by water when it dries into the air.",
+   "example": "The steam above a cup of tea is vapour that has cooled into tiny drops.",
+   "art": "Wavy lines rising from a puddle in the sun."
+  },
+  {
+   "term": "Quadrat",
+   "meaning": "A square frame laid on the ground so that you can count the living beings inside it.",
+   "example": "A student put a wire quadrat on the mud and counted burrows.",
+   "art": "A square frame on mud with small holes inside."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The tiny piece that all matter is made of. Atoms are far too small to see.",
+   "example": "A drop of water is made of countless atoms.",
+   "art": "A very small ball with a tiny dot in the middle, shown beside a grain of sand."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Two or more atoms joined together.",
+   "example": "A water molecule is two hydrogen atoms joined to one oxygen atom.",
+   "art": "Three joined balls forming a small bent shape."
+  },
+  {
+   "term": "Reflection",
+   "meaning": "What you see when light bounces back from a smooth surface.",
+   "example": "You see your face in the water of a still tank, as a reflection.",
+   "art": "A child looking at her face in a still tank."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Leaking World Test: does a small world on a windowsill keep its water to itself?",
+   "mins": 40,
+   "days": 2,
+   "question": "Two tumblers stand on a windowsill. Each has the same water and a layer of oil on top. One holds leafy stems and the other holds none. Does the water stay in the tumbler?",
+   "predict": "Before you start, guess what the water level in each tumbler will do in one day. Say why you think so.",
+   "fair_test": "The two tumblers are the same kind, the same water, the same oil and the same place on the same windowsill. The only thing that differs is that one has leafy stems and a bag over the leaves. The oil is the same in both, so that water cannot dry from the surface. The leafy stems come from one plant, so that they are alike. We use at least 8 stems, because one stem can behave differently from the others.",
+   "results_table": [
+    "Tumbler",
+    "Water level at the start (mark)",
+    "Water level after 24 hours",
+    "How far the water dropped (millimetres)",
+    "What else you saw"
+   ],
+   "materials": [
+    {
+     "item": "2 identical clear plastic tumblers, narrow ones about 6 to 7 centimetres across are best",
+     "qty": 2
+    },
+    {
+     "item": "water",
+     "qty": 1
+    },
+    {
+     "item": "8 or more fresh leafy stems, 15 to 20 centimetres long. Mint, coriander with stems, tulsi, a curry leaf sprig or a money plant cutting all work",
+     "qty": 8
+    },
+    {
+     "item": "1 clear plastic bag",
+     "qty": 1
+    },
+    {
+     "item": "a rubber band or string",
+     "qty": 1
+    },
+    {
+     "item": "cooking oil and a spoon",
+     "qty": 1
+    },
+    {
+     "item": "2 strips of tape and a pen for marking the water level",
+     "qty": 2
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1
+    },
+    {
+     "item": "a kitchen scale (optional)",
+     "qty": 1
+    },
+    {
+     "item": "a bright windowsill or a table by a bright window",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Draw each tumbler at the start and after 24 hours, showing the water level and anything inside the bag. Then write three sentences: what I think, what I saw, why.",
+   "context": "In this experiment you set up a small world in a tumbler and leave it for a day. You find out whether a small world with a living plant in it keeps its water, or lets the water leave.",
+   "safety": "Keep the tumblers well back from the edge of a window, and never lean out of a window. Do not tip oil down the sink afterwards. Wipe it with paper and put the paper in the bin.",
+   "setup": [
+    {
+     "art": "Two identical clear tumblers, each with a strip of tape on the side and a pen line at the water level.",
+     "caption": "1. Fill two tumblers three-quarters full with the same water. Stick tape on the side and mark the level with a pen."
+    },
+    {
+     "art": "A bunch of mint stems standing in one tumbler, with an oil layer floating on the water.",
+     "caption": "2. Put 8 or more leafy stems in tumbler A. Pour one spoon of oil on the water in both tumblers."
+    },
+    {
+     "art": "A clear plastic bag loosely tied over the leaves of tumbler A, with both tumblers on a sunny sill.",
+     "caption": "3. Tie a plastic bag loosely over the leaves of A. Stand both on a bright sill, away from a fan."
+    },
+    {
+     "art": "Tumbler A with drops on the inside of the bag, and a ruler measuring the gap between the pen line and the water.",
+     "caption": "4. After 24 hours look inside the bag. Measure how far each water level has dropped below its mark."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "Pour the same amount of water into two clear tumblers, until each is about three-quarters full. Stick a strip of tape on the outside of each. Draw a pen line across the tape at the water level. Write A on one tumbler and B on the other. Measure the distance from the line to the top of the water to check it is zero.",
+     "say": "These tumblers are going to be two small worlds. What do you think is going to happen to the water in each one?",
+     "kid": "Fill two tumblers with the same amount of water. Mark the water level on each with a tape strip. Write A and B.",
+     "adult": false,
+     "parent": "Narrow tumblers show a change best, because a small loss of water makes a bigger drop. If you have a kitchen scale, weigh each tumbler with its water now, and write it down. A tape strip with a straight pen line is easier to measure against than a mark on the plastic."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask the child to guess what each level will do in one day, and why. Write both guesses at the top of the results page.",
+     "say": "Tumbler A will have leafy stems and tumbler B will not. After one day, what will happen to the water in each? Why do you think so?",
+     "kid": "Write your guess for A and for B. Write why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If the water level in A changes, where could the water have gone?",
+       "good": [
+        "Into the plant.",
+        "Into the air.",
+        "Somewhere else I have not thought of."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. A day will tell."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Take 8 or more fresh stems that you have cut from the same plant. Pull off the leaves from the bottom 5 centimetres of each stem, so that no leaf will sit in the water. Cut a little off the bottom of each stem again, with the stem under water in a bowl. Stand the stems in tumbler A so that they stand upright.",
+     "say": "Plants drink through their stems. Where do you think the water will go after the plant drinks the water?",
+     "kid": "Take 8 stems. Pull off the lowest leaves. Cut each stem again under water. Stand them in A.",
+     "adult": true,
+     "parent": "Use scissors with a grown-up, and mind the fingers. Cutting under water stops a bubble of air from blocking the stem. Choose stems with plenty of leaves, because more leaves lose more water. Cut them on the same day if you can. If the stems are old or wilted, the result will be much smaller."
+    },
+    {
+     "id": "s4",
+     "mins": 4,
+     "do": "Pour one spoon of cooking oil gently on to the water in both tumblers. It forms a thin layer on top. Then tie a clear plastic bag loosely over the leaves of tumbler A. Tie it around the tumbler's upper part, so that the bag holds the leaves but does not press them. Do not tie it airtight. Do nothing to B.",
+     "say": "Oil floats on water and covers the top like a lid. What do you think the oil is there for?",
+     "kid": "Pour one spoon of oil on each tumbler. Tie a bag loosely over the leaves of A.",
+     "adult": false,
+     "parent": "The oil is there so that no water can dry away from the surface of either tumbler. Any water that leaves A must therefore leave in another way. Keep the oil out of the leaves, because oil on leaves blocks their pores."
+    },
+    {
+     "id": "s5",
+     "mins": 0,
+     "do": "Stand the tumblers side by side on the same bright windowsill, or on a table beside a bright window. Keep them out of the path of a fan. Keep them out of the strongest afternoon sun, because the bag can get hot and the leaves can wilt. Leave them for 24 hours.",
+     "say": "We will leave them for a day. What do you think we will see in the bag?",
+     "kid": "Put both tumblers side by side in a bright place. Leave them for 24 hours.",
+     "adult": false,
+     "parent": "Set the time and write it down. If you cannot check at 24 hours, check at any time up to 30 hours. Missing a few hours does not spoil the test. If you forget for a whole day, the test still works, and it may show more.",
+     "wait": "Leave the tumblers for 24 hours"
+    },
+    {
+     "id": "s6",
+     "mins": 12,
+     "do": "After 24 hours, look at the bag on A without opening it, and draw what you see. Then take the bag off. Measure with the ruler how far the water in each tumbler has dropped below its pen line. Write the numbers in the table. If you have a scale, weigh each tumbler with its water and stems, without the bag, and write the weights.",
+     "say": "What do you see inside the bag? How far has the water dropped in A? In B? Does that match your guess?",
+     "kid": "Look at the bag. Measure how far each water level has dropped. Write the numbers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The water left tumbler A, but the oil covered the top. Where did the water go?",
+       "good": [
+        "Up the stems and out of the leaves into the air.",
+        "Into the bag as vapour that turned back into drops."
+       ]
+      }
+     ],
+     "parent": "Usually the water in A has dropped by a few millimetres up to about a centimetre, and small drops of water have formed inside the bag. The water in B should stay at its line, within a millimetre. On a scale, A is usually a few grams to a few tens of grams lighter. If A has dropped by less than 2 millimetres, put the bag back and wait another day. Or try again with fresher stems that have more leaves. Cool, humid weather slows the water loss.",
+     "check": {
+      "t": "mcq",
+      "q": "The oil covered the water in both tumblers. The water in A dropped and the water in B did not. What does this show?",
+      "options": [
+       "The plant let water out through the leaves into the air.",
+       "Oil drinks water.",
+       "Water leaves a tumbler by itself after a day."
+      ],
+      "a": 0,
+      "why": "Both tumblers had the same oil lid, but only A had a plant. So the water left through the plant. If you chose the second, remember that B had oil as well and kept its water."
+     }
+    },
+    {
+     "id": "s7",
+     "mins": 7,
+     "do": "Talk about what you saw. A tumbler with a plant looked like a small world, but the tumbler lost water. Ask what other small worlds, such as a pond or a forest, might lose or gain. Write what I think, what I saw and why. Then put the stems in soil or a vase. Wipe up the oil with paper and put the paper in the bin. Wash the tumblers.",
+     "say": "The tumbler with a plant looked like a small world, and the tumbler was open on every side. Where else could this happen?",
+     "kid": "Write what you think, what you saw and why. Tidy up.",
+     "adult": false,
+     "parent": "What this test cannot tell us: we only used one kind of plant and one loosely tied bag, and we did not weigh the bag. It cannot tell us how much water each leaf lets out, or what the plant does at night. What else would you test? You could use a different plant, put the tumbler in a darker place, or add a second plant.",
+     "think": "A tumbler with a lid of oil lost water once a plant stood in the tumbler. Can a pond, a forest or a garden keep their water?"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 21,
+     "what": "Set up the two tumblers, the stems, the oil and the bag, and leave them on the sill."
+    },
+    {
+     "day": 2,
+     "mins": 19,
+     "what": "After 24 hours look inside the bag, measure the water levels and talk about what you saw."
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Rings of Life: a card game about the five levels and their edges",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this card game you place cards on five rings drawn on paper, from one living being up to the whole Earth. You find out which level each thing belongs to, and meet four cards that belong to two.",
+   "setup": [
+    {
+     "art": "Five rings drawn one inside the other on a big sheet of paper, labelled organism, population, community, ecosystem and biosphere.",
+     "caption": "1. Draw five rings, one inside the other, on a big sheet. Label them from the middle: organism, population, community, ecosystem, biosphere."
+    },
+    {
+     "art": "A pile of 24 cards face down, with a score sheet beside the rings.",
+     "caption": "2. Shuffle the 24 cards and put them face down. The back of each card holds the answer."
+    },
+    {
+     "art": "A player placing a card on a ring and another player turning the card over.",
+     "caption": "3. Draw a card, read it aloud, place it on the ring you think is right, and then turn it over."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 cards, each with the thing on the front and the answer on the back",
+     "items": [
+      {
+       "f": "One house crow on a wire in Chennai",
+       "b": "Organism. One living being."
+      },
+      {
+       "f": "One neem tree outside a school",
+       "b": "Organism. One living being."
+      },
+      {
+       "f": "One earthworm in a flower pot",
+       "b": "Organism. One living being."
+      },
+      {
+       "f": "One tigress in Tadoba forest",
+       "b": "Organism. One living being."
+      },
+      {
+       "f": "All the house sparrows of one village",
+       "b": "Population. Many of one species in one place."
+      },
+      {
+       "f": "The tulsi plants growing on one street",
+       "b": "Population. Many of one species in one place."
+      },
+      {
+       "f": "All the Asiatic lions of Gir forest",
+       "b": "Population. Many of one species in one place."
+      },
+      {
+       "f": "The mosquitoes of one village pond",
+       "b": "Population. Many of one species in one place."
+      },
+      {
+       "f": "The crabs, mudskippers, mangrove trees and mud bacteria of one creek",
+       "b": "Community. Many species living together."
+      },
+      {
+       "f": "The birds, bats, ants, wasps and moulds that live on one fruiting fig tree",
+       "b": "Community. Many species living together."
+      },
+      {
+       "f": "All the plants, animals and microbes of one rock pool on the Goa coast",
+       "b": "Community. Many species living together."
+      },
+      {
+       "f": "All the many species living in one handful of garden soil",
+       "b": "Community. Many species living together."
+      },
+      {
+       "f": "A village tank with its lotus, fish, mud, water and sunlight",
+       "b": "Ecosystem. The living beings and the non-living things around them."
+      },
+      {
+       "f": "The Thar desert, with its sand, heat, plants and animals",
+       "b": "Ecosystem. The living beings and the non-living things around them."
+      },
+      {
+       "f": "A cup of rainwater in a tree hollow with larvae, bacteria and rotting leaves",
+       "b": "Ecosystem. The living beings and the non-living things around them."
+      },
+      {
+       "f": "The Sundarbans, with its mangroves, tides, mud and salt water",
+       "b": "Ecosystem. The living beings and the non-living things around them."
+      },
+      {
+       "f": "Every place on Earth where life is found",
+       "b": "Biosphere. The whole living layer of the Earth."
+      },
+      {
+       "f": "All the ecosystems on Earth, added together",
+       "b": "Biosphere. The whole living layer of the Earth."
+      },
+      {
+       "f": "The living layer that stretches from the deepest sea trench to the sky where bar-headed geese fly",
+       "b": "Biosphere. The whole living layer of the Earth."
+      },
+      {
+       "f": "The living Earth, which Vladimir Vernadsky said reshapes rocks, air and water",
+       "b": "Biosphere. The whole living layer of the Earth."
+      },
+      {
+       "f": "A lichen on a rock: a fungus and an alga living as one body",
+       "b": "Edge card. Organism or community. Both answers count. One body, and also two species living together."
+      },
+      {
+       "f": "A beehive that feeds, keeps its heat and has young as one unit",
+       "b": "Edge card. Organism or population. Both answers count. William Morton Wheeler called a colony a superorganism, and the bees are also one species in one place."
+      },
+      {
+       "f": "A person with the bacteria that live in their gut",
+       "b": "Edge card. Organism or community. Both answers count. One body, and also a place where hundreds of species live."
+      },
+      {
+       "f": "An aspen grove of about 47,000 trunks growing from one shared root system",
+       "b": "Edge card. Organism or population. Both answers count. One root system, and also many trunks of one species."
+      }
+     ]
+    },
+    {
+     "kind": "board",
+     "title": "The rings, to draw by hand on a big sheet",
+     "items": [
+      "Draw a small circle in the middle and write 'Organism: one living being'.",
+      "Draw a second ring and write 'Population: all of one species in one place'.",
+      "Draw a third ring and write 'Community: all the species living together'.",
+      "Draw a fourth ring and write 'Ecosystem: the community and the non-living things around it'.",
+      "Draw a fifth ring round the edge and write 'Biosphere: all of life on Earth'."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player",
+     "items": [
+      "Player name, then points for each card won.",
+      "Total points at the end."
+     ]
+    }
+   ],
+   "rules": [
+    "Draw five rings on a big sheet of paper, one inside the other, from organism in the middle to biosphere on the outside. Label each ring.",
+    "Shuffle the 24 cards face down. Keep the backs hidden. Each card has a thing on the front and the answer on the back.",
+    "Take turns. On your turn, draw the top card and read the front aloud. Place the card face up on the ring where you think it belongs.",
+    "Then turn the card over to check. If you placed it on the right ring, you score 2 points.",
+    "Four cards are edge cards. Two rings can both be right. If you place an edge card on either ring, you score 2 points. If you also say one sentence about why, you score 1 more point.",
+    "If you placed a card on the wrong ring, you score no points. The player on your left may say which ring is right. If that player is right, they score 1 point.",
+    "The check is not a quarrel. If a player argues that a card belongs on a ring the back does not list, and gives a reason, the others vote. A majority makes it count.",
+    "The game ends when all the cards have been drawn. The player with the most points wins. If the points are equal, the players share the win. The cards are divided so that every player has the same number of turns in a game of 1, 2, 3 or 4 players.",
+    "Playing alone: you place all 24 cards and try to score 40 or more points.",
+    "Everyone should look at the rings at the end. Which ring has the most cards? Which card was the hardest to place?"
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 8,
+     "do": "Draw five rings on a big sheet, one inside the other. Write the five levels in order, from the middle outwards. Copy the 24 cards onto slips with the thing on the front and the answer on the back. Shuffle them.",
+     "say": "Today we will place living beings and places on rings. Which ring do you think a crow belongs on? How about all the crows in a town?",
+     "kid": "Draw five rings and label them. Shuffle the cards.",
+     "adult": false,
+     "parent": "The answers are on the back of each card. A child who cannot write quickly can read the thing aloud while a parent writes the card, or use the printable. Cards with an answer that says 'Edge card' have two right answers."
+    },
+    {
+     "id": "g1s2",
+     "mins": 14,
+     "do": "Take turns. Draw a card, read it aloud, place it on a ring, and then turn it over to check. Score points as the rules say. Talk about each edge card as it comes up.",
+     "say": "Which ring would you choose? Why? Could any other ring be right?",
+     "kid": "Draw a card. Read it. Place it on a ring. Turn it over.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is a lichen an edge card?",
+       "good": [
+        "It is one body, but it is also two kinds of living beings living together.",
+        "Some scientists count it as one organism and some as a community."
+       ]
+      }
+     ],
+     "parent": "Edge cards are on purpose. Scientists really do disagree about whether a lichen or a beehive is one living being or many. Let your child argue either side."
+    },
+    {
+     "id": "g1s3",
+     "mins": 3,
+     "do": "Count the points. Look at the rings. Ask which ring has the most cards and which cards were the hardest.",
+     "say": "Which cards were hardest to place? What made them hard?",
+     "kid": "Count your points. Which card was hardest to place?",
+     "adult": false,
+     "parent": "In a computer run with players guessing at random, a game scored about 13 out of 52 for a solo player. Understanding the levels should score much more. The point of the game is the talk about the edges.",
+     "think": "Where would you place yourself, and could you place yourself on more than one ring?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Five rings of one living being near you",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you choose one living being you can see and draw her five rings, from her own body out to the whole Earth. You find out what each level adds and where it is hard to say.",
+   "materials": [
+    {
+     "item": "a big sheet of paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and coloured pens",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose a living being, draw five rings, and write who belongs in each ring."
+    }
+   ],
+   "record": "The sheet with five rings, and the names in each ring. A star beside any ring that was hard to fill.",
+   "setup": [
+    {
+     "art": "A child looking at a neem tree from a window with a paper on her knee.",
+     "caption": "1. Choose a living being you can see, such as a neem tree, a crow or an ant."
+    },
+    {
+     "art": "Five rings drawn one inside the other with the tree's name in the middle.",
+     "caption": "2. Draw five rings. Write the living being in the middle."
+    },
+    {
+     "art": "Names written in each ring, with a star beside one ring.",
+     "caption": "3. Fill each ring. Put a star where it was hard."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 4,
+     "do": "Choose one living being that you can see now, such as a neem tree, a crow, an ant or a money plant. Draw five rings, one inside the other, on the sheet. Write the living being's name in the middle ring and the word 'organism' beside it.",
+     "say": "Look at one living being near you. What is her name? Is she one organism or more than one?",
+     "kid": "Choose a living being near you. Draw five rings. Write her name in the middle.",
+     "adult": false,
+     "parent": "Good choices are a tree outside, a crow on a wall or a plant in a pot. Avoid anything you cannot see."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "In the second ring write the population: all of that kind in your lane or village. In the third ring write the community: the other kinds of living beings that live in the same place. In the fourth ring write the ecosystem: add the non-living things, such as soil, rain, air, light and heat. In the fifth ring write the biosphere. Ask your child for one example for each ring.",
+     "say": "Who else of her kind lives near her? Who else lives with her? What does she need that is not alive?",
+     "kid": "Fill in each ring. Add one example for each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which ring was hardest to fill in? Why?",
+       "good": [
+        "The community, because there are so many.",
+        "The ecosystem, because the non-living things are not obvious."
+       ]
+      }
+     ],
+     "parent": "For a neem tree outside, the rings might hold the neem trees of the street. Then the crows, squirrels and ants on and under the tree. Then the soil, rain and sunlight. Then the whole living Earth. The answers vary with the living being."
+    },
+    {
+     "id": "a1s3",
+     "mins": 3,
+     "do": "Ask your child to put a star on any ring where it was hard to say where the edge lies. Ask what crosses each edge, such as water, air or food.",
+     "say": "Which ring has an edge you could not easily draw?",
+     "kid": "Put a star on the ring where the edge was hardest.",
+     "adult": false,
+     "parent": "Water, air, food and living beings cross all the edges except, nearly, the last one. The edges are drawn by the person asking the question.",
+     "think": "If the edges are drawn by us, who decides where a living being ends and the world begins?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A hundred squares of life: who weighs how much?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you colour hundred-square grids to show who makes up the weight of life on Earth. You find out that the weights are very different from what most people expect.",
+   "materials": [
+    {
+     "item": "squared paper",
+     "qty": 2
+    },
+    {
+     "item": "coloured pens or pencils in four colours",
+     "qty": 4
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Colour three hundred-square grids and compare them."
+    }
+   ],
+   "record": "Three hundred-square grids, each labelled and coloured.",
+   "setup": [
+    {
+     "art": "A ten-by-ten grid of squares on squared paper with the first rows coloured green.",
+     "caption": "1. Draw a ten-by-ten grid. This is all the weight of life on Earth."
+    },
+    {
+     "art": "A second grid half coloured to show farm animals and people.",
+     "caption": "2. Draw a second grid for all mammals."
+    },
+    {
+     "art": "Three grids side by side with a legend.",
+     "caption": "3. Colour the three grids and write what you notice."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 7,
+     "do": "Draw a ten-by-ten grid on squared paper. It has 100 squares, and each square stands for 1 part in 100 of the weight of all life on Earth. Colour 82 squares green for plants. Colour 13 squares blue for bacteria. Colour the other 5 squares yellow. The yellow squares hold all the fungi, animals and other living beings. All animals together are less than half of one square.",
+     "say": "Plants are 82 of the 100 squares. How many are left? Where do all the animals fit?",
+     "kid": "Draw the grid. Colour 82 green, 13 blue and 5 yellow.",
+     "adult": false,
+     "parent": "These are the 2018 estimates of Yinon Bar-On, Rob Phillips and Ron Milo, with wide uncertainty for bacteria. Humans are about one part in ten thousand, so you would need a grid of 10,000 squares to give humans a single square. 100 × 100 = 10,000."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Now draw a second grid for all the mammals, the animals with hair who feed their young on milk. Colour 60 squares red for farm animals such as cattle and pigs. Colour 36 squares orange for humans. Colour 4 squares brown for every wild mammal, from mice to whales. Then draw a third grid for all the birds. Colour 70 squares for farm chickens and other poultry and 30 squares for wild birds.",
+     "say": "Which grid surprised you most? What do you think it means that wild mammals are only 4 squares?",
+     "kid": "Draw two more grids. Colour them from the numbers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the three grids show about who lives on Earth?",
+       "good": [
+        "Most of the weight is plants, then bacteria.",
+        "Among mammals, cattle, pigs and humans far outweigh the wild ones."
+       ]
+      }
+     ],
+     "parent": "These are also estimates by Bar-On, Phillips and Milo. The numbers are by weight, so a single whale weighs far more than a mouse. For birds, poultry is about 70 in every 100 by weight. Do not rush to say what it means. Let the child say what they notice first.",
+     "check": {
+      "t": "mcq",
+      "q": "In the grid of all life, plants are 82 squares and bacteria are 13 squares. How many squares are left for everything else?",
+      "options": [
+       "5 squares",
+       "95 squares",
+       "13 squares"
+      ],
+      "a": 0,
+      "why": "82 + 13 = 95, and 100 − 95 = 5. The answer 95 is what you get by adding, and 13 is only the bacteria."
+     }
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Talk about the grids. Ask who decided how much land and food goes to farm animals, and what it means for the wild ones. Ask whether weight is the only way to count a living being.",
+     "say": "What do you think about the way the squares are shared? Is weight a fair way to count?",
+     "kid": "Write one thing you noticed and one question you have.",
+     "adult": false,
+     "parent": "Weight is only one way to count. A single bacterium weighs almost nothing, but there are huge numbers of them. The question 'is that a problem, and for whom?' has no single answer.",
+     "think": "If you had to draw a grid of how many living beings there are, and not their weight, would it look the same?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Three edges for one potted plant: where does her world end?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you draw a line round a pot plant three times, as an ant, a gardener and a rain cloud might draw it. You find out that the edge of an ecosystem depends on who is asking.",
+   "materials": [
+    {
+     "item": "a potted plant or a plant outside",
+     "qty": 1
+    },
+    {
+     "item": "3 sheets of paper",
+     "qty": 3
+    },
+    {
+     "item": "coloured pens",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw the same plant three times and draw a different edge each time."
+    }
+   ],
+   "record": "Three drawings with an edge line, and a sentence under each for who drew it.",
+   "setup": [
+    {
+     "art": "A potted plant on a window ledge with an ant on the pot's edge.",
+     "caption": "1. Choose a plant. Imagine an ant who lives on the pot."
+    },
+    {
+     "art": "Three drawings of the same plant, each with a different line drawn round the plant.",
+     "caption": "2. Draw the plant three times. Draw a different edge each time."
+    },
+    {
+     "art": "A table with the three questioners and what each includes.",
+     "caption": "3. Under each drawing, write what is inside the line."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Look at the plant. Imagine an ant who lives on the pot. Draw the plant and then draw a line round the ant's whole world. Ask what the ant would need: soil, a crack to hide in, a crumb, a leaf to walk on. Write what is inside the line.",
+     "say": "Where do you think the ant's world stops? What does the ant need?",
+     "kid": "Draw the plant. Draw a line round an ant's whole world.",
+     "adult": false,
+     "parent": "An ant may roam along the window ledge or the wall as well. The edge depends on how far she goes."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Draw the plant again. Draw a line round the gardener's world: the plant, the pot, the water can, the sun from the window. Draw it a third time for a rain cloud. The cloud's world holds the water that the monsoon lifts from the sea. It also holds the water that leaves the leaves.",
+     "say": "Where would a gardener draw her line? Where would a rain cloud draw hers? Why are the lines different?",
+     "kid": "Draw the plant two more times, with the gardener's line and the cloud's line.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which line is the right one?",
+       "good": [
+        "None is wrong. Each shows what the one asking cares about.",
+        "They are all useful, and each leaves something out."
+       ]
+      }
+     ],
+     "parent": "Water, air and heat cross every one of these lines. The ecologist Arthur Tansley wrote that we separate ecosystems in our minds so that we can study them. The edge is useful, and it is not a wall."
+    },
+    {
+     "id": "a3s3",
+     "mins": 7,
+     "do": "Write one sentence under each drawing about who drew it and what is inside the line. Ask your child what crosses the lines, such as water, air, light and food. Ask whether the plant is open or closed.",
+     "say": "What goes across your lines? Is the plant's world open or closed?",
+     "kid": "Write a sentence under each drawing. List what crosses the lines.",
+     "adult": false,
+     "parent": "Fathima in the story says her line round the mangrove is 'not wrong, but useful'. The same is true here.",
+     "think": "If every edge is drawn by someone asking a question, what question are you asking when you draw yours?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Visitors to one plant: a diary of a community",
+   "days": 6,
+   "mins": 75,
+   "context": "In this project you watch one plant for six days and write down every living being who visits her. You find out how many kinds of living beings share one place, and what they do there.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a potted plant on a balcony or windowsill, or a tree or bush you can see from your window",
+     "qty": 1
+    },
+    {
+     "item": "a magnifier (optional)",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose the plant and the time. Watch for 10 minutes and write who visits."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Watch at the same time. Write who visits."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Watch at the same time. Write who visits."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Watch at the same time. Write who visits."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Watch at the same time. Write who visits."
+    },
+    {
+     "day": 6,
+     "mins": 20,
+     "what": "Watch for the last time, then draw the web of visitors."
+    }
+   ],
+   "record": "A table with the day, the time and the visitors you saw. A drawing on day 6 with the plant in the middle and arrows to each visitor.",
+   "setup": [
+    {
+     "art": "A child sitting by a window with a notebook, watching a potted plant with a bee on the flower.",
+     "caption": "1. Choose one plant that you can watch every day."
+    },
+    {
+     "art": "A table with six rows listing the day, the time and visitors.",
+     "caption": "2. Make a table. Watch for 10 minutes at the same time each day."
+    },
+    {
+     "art": "A drawing with a plant in the centre and arrows to an ant, a bee and a bird.",
+     "caption": "3. On day 6, draw the plant with arrows to every visitor."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose a plant you can see from one safe place. A potted plant on a balcony, a bush from a window or a tree on the street will do. Pick one time of day, such as late morning. Watch for 10 minutes. Write down every living being who comes to the plant, even an ant, a fly or a tiny insect. Write what each one does, such as sitting, eating or flying past.",
+     "say": "Who do you think will visit this plant? What do you think each one wants from her?",
+     "kid": "Choose a plant. Watch for 10 minutes. Write who visits.",
+     "adult": false,
+     "parent": "Keep your child back from the balcony edge. Never touch bees, wasps or other insects, and never touch or feed street animals. If you see no one, write 'none seen', which is a real result. Seeing nobody is a finding, and you can ask why."
+    },
+    {
+     "id": "p1s2",
+     "mins": 40,
+     "do": "On days 2 to 5, watch at the same time and the same place for 10 minutes. Write the visitors in the table. Count how many of each kind you see. If you miss a day, skip it and watch on the next day. You need at least 4 days of watching.",
+     "say": "Is it the same visitors as yesterday? Which visitors are new?",
+     "kid": "Watch the plant for 10 minutes at the same time. Write who comes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Who visits more than once? Who comes only once?",
+       "good": [
+        "Ants and flies come often, and bees may come at certain times.",
+        "Some visitors are passing by."
+       ]
+      }
+     ],
+     "parent": "A missed day does not spoil the project. The weather can change who visits. Rain brings fewer insects. A diary with some empty days is still a good diary."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "On day 6, watch for the last time. Then draw the plant in the middle of a page, with arrows to each visitor you saw. Write what each one does and what each gets from the plant. Ask your child: is this a population, a community or an ecosystem?",
+     "say": "Who visits the plant? What does each get? What does the plant get in return?",
+     "kid": "Draw the plant with arrows to every visitor. Write what each one does.",
+     "adult": false,
+     "parent": "The visitors are a community. Add the pot, soil, water, air and sun, and it becomes an ecosystem. You may also see that some visitors are not good for the plant. Some eat leaves, and some carry pollen. A community does not have to be a friendly one.",
+     "think": "If one of the visitors stopped coming, what do you think would change for the others?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The water catcher: collect what a plant lets out into the air",
+   "mins": 40,
+   "context": "In this design problem you build a cover that catches the water a plant lets out of her leaves, and you measure the water you catch. You find out how an open edge can be made to give something back.",
+   "problem": "Make a cover for a leafy plant that catches the water she lets into the air. The cover should channel the water into a cup, so that you can measure it after 24 hours. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home, such as plastic bags, bottles, cups, tape and string.",
+    "The cover must not crush or cut the leaves.",
+    "The plant must stay in light, so the cover must be clear.",
+    "Measure the water you catch in teaspoons after 24 hours, with a small spoon."
+   ],
+   "materials": [
+    "8 or more leafy stems standing in a tumbler of water with a spoon of oil on top, as in the Leaking World Test",
+    "a clear plastic bag, a clear plastic bottle that a grown-up has cut in half, and a clear plastic sheet",
+    "a small cup, a spoon, tape, string and a rubber band",
+    "a bright windowsill",
+    "paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "Mint stems in a tumbler with a clear bag tied over the top and a drop of water on the inside of the bag.",
+     "caption": "1. Start with the stems in a tumbler of water, with a spoon of oil on the water."
+    },
+    {
+     "art": "A tilted clear plastic sheet tent over the stems with a cup placed under its lowest edge.",
+     "caption": "2. Build a cover that makes the water run down into a cup."
+    },
+    {
+     "art": "A teaspoon next to a cup holding a few drops.",
+     "caption": "3. After 24 hours, measure the water you have caught."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Look at what you know from the Leaking World Test. Water leaves the leaves as vapour and turns into drops on a cold or clear surface. Think how to make those drops run to one place. Draw two ideas on paper. Pick one to build.",
+     "say": "Where did the drops end up in the bag? How could you make them gather in one place?",
+     "kid": "Draw two ideas for a cover that gathers drops into a cup.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would make drops run to one point?",
+       "good": [
+        "A sloping surface that leads to a low point.",
+        "A cone or a tilted sheet."
+       ]
+      }
+     ],
+     "parent": "Drops form when vapour touches a surface that is cooler than the air around the plant. A smooth tilted surface makes drops run down. A grown-up should cut any bottles."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Build the usual solutions first. Tie a clear bag over the stems. Put a small cup under the bag's lowest corner, so that drops can run into the cup. Or put a clear bottle upside down over the stems, with the cup under the rim. Try one of these.",
+     "say": "The bag lets the water drip. Where will the drops gather?",
+     "kid": "Build a bag or a bottle cover. Put a cup where the drops will run.",
+     "adult": true,
+     "parent": "Use a grown-up to cut any bottle. The cup must catch drops without touching the leaves. Use a spoon to measure after 24 hours.",
+     "check": {
+      "t": "mcq",
+      "q": "The bag over the leaves has drops inside. Which design is likely to collect the most water in a cup?",
+      "options": [
+       "A tilted cover with a cup at its lowest point",
+       "A bag with the cup far from the drops",
+       "A cover with a hole in the top"
+      ],
+      "a": 0,
+      "why": "Drops gather where the surface slopes down, so the cup must be at the low point. A hole lets the vapour escape, so it collects less."
+     }
+    },
+    {
+     "id": "ch1s3",
+     "mins": 7,
+     "do": "Try a creative improvement. Make a tent from a clear plastic sheet. Let it slope to a gutter of folded paper or a bent strip of card that leads to the cup. Or use a bigger bag with a smaller opening. Set both in the same bright place and wait 24 hours.",
+     "say": "What if you made the slope steeper? What if you added a gutter?",
+     "kid": "Make a better cover. Put both in the same bright place.",
+     "adult": false,
+     "parent": "Do not put the stems in the hot afternoon sun, as the cover can heat and the leaves can wilt. Both designs should have the same stems and the same place, so that the test is fair.",
+     "wait": "Leave the covers for 24 hours"
+    },
+    {
+     "id": "ch1s4",
+     "mins": 10,
+     "do": "After 24 hours, measure the water in each cup with a teaspoon. Write the amounts in a table. Which design caught more? What would you change to catch even more?",
+     "say": "Which cover collected the most water? Why do you think so?",
+     "kid": "Measure the water in each cup. Write the amounts. Which design is best?",
+     "adult": false,
+     "parent": "Expect from a few drops to a few teaspoons. A little water is a normal result for a day. Cooler or more humid weather gives less. If a cup is empty, look inside the cover for drops that did not reach the cup and improve the slope.",
+     "think": "A real pond or forest also gives off water to the air. Who catches it?"
+    }
+   ],
+   "general": [
+    "Tie a clear bag over the leaves and let the drops run down to the lowest corner into a cup.",
+    "Cover the stems with the top of a clear bottle, upside down, with a cup under the rim.",
+    "Use a clear plastic cover with a steeper slope so the drops run faster."
+   ],
+   "creative": [
+    "Build a tent of clear plastic with a gutter of folded paper that leads to the cup.",
+    "Use a funnel shape so that drops from all sides run to one point.",
+    "Make the plastic cooler, for example by putting a damp cloth on top, so that more vapour turns into drops."
+   ],
+   "your_turn": "Design your own water catcher using different household things. Predict how many teaspoons it will catch and why. Then test it for 24 hours."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "The five levels and what each adds (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can name the five levels, place examples on them, and say what each level adds to the one before.",
+   "items": [
+    {
+     "t": "order",
+     "p": "Put these in order from smallest to largest.",
+     "a": [
+      "One myna",
+      "All the mynas of a town",
+      "All the species living in the town's trees",
+      "The town with its air, water and soil",
+      "All life on Earth"
+     ],
+     "why": "Each level takes in the one before. The last is the biosphere, which holds every ecosystem.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which living beings belong to the population of house sparrows in a village?",
+     "opts": [
+      "The sparrows and crows of the village",
+      "All the house sparrows living in that village",
+      "One sparrow and her nest"
+     ],
+     "a": 1,
+     "why": "A population is one species in one place. Adding crows makes it a community, and one sparrow is one organism.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one into its level.",
+     "cats": [
+      "Population",
+      "Community",
+      "Ecosystem"
+     ],
+     "items": [
+      [
+       "The tulsi plants on one street",
+       "Population"
+      ],
+      [
+       "The insects, birds and bats on one mango tree",
+       "Community"
+      ],
+      [
+       "A village tank with its water, mud and sunlight",
+       "Ecosystem"
+      ],
+      [
+       "All the tigers of the Sundarbans",
+       "Population"
+      ],
+      [
+       "The mangroves, crabs and mud bacteria of one creek",
+       "Community"
+      ]
+     ],
+     "a": "as given",
+     "why": "A population is one species. A community is many species together. An ecosystem adds the non-living things.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A community includes the soil and the water around the living beings.",
+     "a": false,
+     "why": "A community is only the living beings. When you add the soil, water, air and light, it becomes an ecosystem.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "An ecosystem is a community together with the ____ things around it, such as water, soil and light.",
+     "a": [
+      "non-living",
+      "nonliving"
+     ],
+     "why": "The living beings and the non-living things act on each other. A fish needs water, and a tree needs soil and light.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which one is easy to count as one organism?",
+     "opts": [
+      "One crow on a wire",
+      "A coral reef",
+      "An aspen grove"
+     ],
+     "a": 0,
+     "why": "A crow is one body with one skin. A coral is a colony of tiny animals, and an aspen grove grows from one shared root system, so both are harder.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each level to what it adds.",
+     "pairs": [
+      [
+       "Organism",
+       "Feeds, grows and responds as a whole"
+      ],
+      [
+       "Population",
+       "A number, a birth rate and a death rate"
+      ],
+      [
+       "Community",
+       "Species who affect one another"
+      ],
+      [
+       "Ecosystem",
+       "Water, air, soil, light and heat"
+      ],
+      [
+       "Biosphere",
+       "All of life on Earth"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each level has something the one before it has not. A single lion has no birth rate, and a single species has no food web.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each question by the level it asks about.",
+     "cats": [
+      "Organism",
+      "Population",
+      "Community"
+     ],
+     "items": [
+      [
+       "How does this crow find food?",
+       "Organism"
+      ],
+      [
+       "Why are there more crows than last year?",
+       "Population"
+      ],
+      [
+       "What happens to the insects if the crows go?",
+       "Community"
+      ],
+      [
+       "How long does one crow live?",
+       "Organism"
+      ],
+      [
+       "Why are the crows of the town getting fewer?",
+       "Population"
+      ]
+     ],
+     "a": "as given",
+     "why": "A question about one body is about an organism. A question about numbers is about a population. A question about who depends on whom is about a community.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw five rings. Place a crow, a flock, a tree with animals, a town and the Earth.",
+     "a": "From the middle: the crow, the flock, the tree with the animals on the tree, the town with air and water, the Earth.",
+     "why": "Each ring holds more than the one before.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Is a beehive one living being or many?",
+     "views": [
+      {
+       "who": "Followers of William Morton Wheeler",
+       "says": "A hive feeds, keeps its heat and has young as one unit, like one organism."
+      },
+      {
+       "who": "Scientists who count single bodies",
+       "says": "Each bee is a body with her own skin, so a hive is many organisms of one species."
+      }
+     ],
+     "ask": "Which view do you find stronger? What fact would change your mind?",
+     "a": "Answers vary. A strong answer picks a view and names a fact, such as that a bee cannot live alone for more than a few days.",
+     "why": "Scientists have no single rule for what counts as one organism, so both views are used.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A student says a fish pond is a community. What is missing for it to be an ecosystem?",
+     "opts": [
+      "More fish",
+      "A bigger pond",
+      "The water, mud, air and sunlight"
+     ],
+     "a": 2,
+     "why": "The fish, plants and microbes are the community. Add the non-living things they live in and with, and it is an ecosystem. Size does not matter.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A lichen is one body made of one species.",
+     "a": false,
+     "why": "A lichen is a fungus and an alga living together as one body. Some also hold a yeast as a third partner.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "The five levels, from smallest to largest, end with the ____.",
+     "a": [
+      "biosphere"
+     ],
+     "why": "The biosphere is the part of the Earth where life is found, with all the living beings. There is only one.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Name one population, one community and one ecosystem near where you live.",
+     "a": "A good answer gives, for example, the crows of the town. It gives the animals and plants of one tree. It gives a pond or a park with water and soil.",
+     "why": "Each level has a different kind of thing in it.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Water, soil, sunlight, a neem tree.",
+     "a": "The neem tree, because she is alive. The others are non-living things in an ecosystem.",
+     "why": "An ecosystem has both living beings and non-living things.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Edges, flows and how far life reaches (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet checks that you can show that an ecosystem has no wall, say how far the biosphere reaches, and weigh a view about rivers.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Amur falcons breed in Siberia, rest in Nagaland and fly on to Africa. What does this show?",
+     "opts": [
+      "Living beings cross the edges of an ecosystem every year",
+      "Nagaland is a closed box",
+      "Falcons belong only to the biosphere"
+     ],
+     "a": 0,
+     "why": "Beings, water and minerals cross edges all the time. The falcons spend part of the year in one place and part in another.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "The biosphere is 20 km thick and the Earth is 12,700 km across. How many times wider is the Earth?",
+     "a": "635",
+     "why": "12,700 ÷ 20 = 635. The living layer is very thin compared with the Earth.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Life needs sunlight everywhere on Earth.",
+     "a": false,
+     "why": "Tube worms live in total darkness at the sea floor. Bacteria in their bodies make food from chemicals.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Bar-headed geese fly over the Himalaya at about 7,000 metres. What does this show?",
+     "opts": [
+      "Geese live only in the mountains",
+      "The biosphere reaches high into the air",
+      "Birds are outside the biosphere"
+     ],
+     "a": 1,
+     "why": "Life is found high in the air, deep in the sea and in rock below ground. All of it is the biosphere.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A friend says her garden is a closed box with its own water. Use your water test to reply.",
+     "a": "A good answer says the tumbler with a plant lost water as vapour, even with an oil lid. A garden is bigger and open, so it also loses and gains water.",
+     "why": "The plant let water out of the leaves, so the small world was open.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each crossing to what crosses.",
+     "pairs": [
+      [
+       "Monsoon rain on a ragi field",
+       "Water lifted from the Indian Ocean"
+      ],
+      [
+       "Falcons in Nagaland each October",
+       "Living beings from far away"
+      ],
+      [
+       "A river at the Sundarbans",
+       "Soil carried from Himalayan slopes"
+      ],
+      [
+       "Sahara dust over the Amazon",
+       "Minerals such as phosphorus"
+      ]
+     ],
+     "a": "as given",
+     "why": "Water, soil, minerals and living beings pass between places that look separate.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Should a river be a person in law?",
+     "views": [
+      {
+       "who": "The Whanganui iwi, the Māori people of the river",
+       "says": "The river is an ancestor and a living whole. The law has caught up with what was always so."
+      },
+      {
+       "who": "The Uttarakhand state government",
+       "says": "If a river is a person, who answers when the river floods and people die?"
+      },
+      {
+       "who": "Many scientists",
+       "says": "An ecosystem has no clear edge. Protection is better written as rules about what people may do."
+      }
+     ],
+     "ask": "Which view do you find strongest? What would you ask the others?",
+     "a": "Answers vary. A strong answer uses a reason from one view and asks one fair question of another.",
+     "why": "Each view cares about the river and about people. They differ on how the law should do it.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Three science books give three different lists of levels. Write one reason why lists may differ.",
+     "a": "A good answer says people made the lists to answer different questions, so books add or drop levels such as cell, organ, biome or landscape.",
+     "why": "The list is a tool that people made.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Nature handed scientists the list of five levels.",
+     "a": false,
+     "why": "Scientists chose the list because each level suits a different kind of question. Some books use other lists.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "In an aspen grove, a botanist calls each trunk a ramet. What is a genet?",
+     "opts": [
+      "One trunk alone",
+      "All the trees in a forest",
+      "Everything grown from one seed, however many trunks"
+     ],
+     "a": 2,
+     "why": "A genet is the whole plant grown from one seed. A ramet is one trunk or shoot. Asking which is the real organism has no single answer.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Arthur Tansley said ecosystems are separate boxes in nature.",
+     "a": false,
+     "why": "He wrote that we separate ecosystems in our minds so that we can study them. Nothing in nature seals them off.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one: is it part of the community or a non-living surrounding?",
+     "cats": [
+      "Part of the community",
+      "Non-living surrounding"
+     ],
+     "items": [
+      [
+       "Mynas",
+       "Part of the community"
+      ],
+      [
+       "Soil",
+       "Non-living surrounding"
+      ],
+      [
+       "Mangrove trees",
+       "Part of the community"
+      ],
+      [
+       "Tides",
+       "Non-living surrounding"
+      ],
+      [
+       "Bacteria in the mud",
+       "Part of the community"
+      ]
+     ],
+     "a": "as given",
+     "why": "The community is the living beings. The ecosystem adds water, soil, tides and light.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a village tank. Circle its community. Mark three non-living things that act on it.",
+     "a": "A tank with fish, lotus, birds and microbes circled, and water, mud and sunlight marked as non-living things.",
+     "why": "The community and the non-living surroundings together make the ecosystem.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A crow, a lichen, a coral, an aspen grove.",
+     "a": "The crow, because she is clearly one body. The others are hard to count as one organism.",
+     "why": "A crow is one organism. Lichens, corals and aspen groves each fit some tests and fail others.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A population can grow or shrink while every member simply lives their own life.",
+     "a": true,
+     "why": "A population has a number and a birth rate, which no single animal has. These change even when each member does ordinary things.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Where scientists disagree (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet pushes you to weigh views on the levels, on communities and on rivers. It also asks what a test and a map can and cannot show.",
+   "items": [
+    {
+     "t": "perspective",
+     "p": "Are the levels of life real divisions in nature?",
+     "views": [
+      {
+       "who": "Eugene Odum",
+       "says": "The levels are real steps. At each one, new features appear that the level below does not have."
+      },
+      {
+       "who": "Timothy Allen and Thomas Starr",
+       "says": "Levels depend on the observer. What you see depends on the size of your frame and how long you watch."
+      },
+      {
+       "who": "Angela Potochnik and Brian McGill",
+       "says": "The neat ladder misleads. A whale is an organism and also a home to whole ecosystems of bacteria."
+      }
+     ],
+     "ask": "Which view would you use to teach a younger child? What would you leave out?",
+     "a": "Answers vary. A strong answer picks a view, gives a reason and admits what it leaves out.",
+     "why": "The levels help us ask questions, and scientists still argue about how real they are.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Is a community one great organism, or a crowd that shares a place?",
+     "views": [
+      {
+       "who": "Frederic Clements",
+       "says": "A plant community is like one organism. It is born, grows and has parts that belong together."
+      },
+      {
+       "who": "Henry Gleason",
+       "says": "Each species spreads where the conditions suit it. A community is whatever overlaps in one spot."
+      },
+      {
+       "who": "Robert Whittaker",
+       "says": "Mostly, each species rose and faded at a different height, as Gleason said. Some species do depend closely on others."
+      }
+     ],
+     "ask": "Walk up a hill and watch the trees change. Which view does it support? What would you measure?",
+     "a": "Answers vary. A strong answer names a measure, such as counting each tree species at every height.",
+     "why": "Measurements favour Gleason for most species, and a few close dependences are real.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Give two different answers to 'Where does the Thar desert end?', each from someone with a different question.",
+     "a": "A good answer gives two edges. For example, a map-maker draws a line by rainfall, and a camel herder draws a line where the grazing ends.",
+     "why": "The edge depends on who asks and why.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A state government said a river cannot be a legal person. Which worry did they raise?",
+     "opts": [
+      "Rivers are too small to count",
+      "Who answers when the river floods and people die",
+      "Rivers cannot be seen from space"
+     ],
+     "a": 1,
+     "why": "A person in law can be sued and can be responsible. The government asked who would answer for the river's harm.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "The slime mould slug is simply one organism, like a crow.",
+     "a": false,
+     "why": "The slug is a crowd of cells with conflicts. Some strains push others into the dying stalk. Biologists disagree about how much it is one being.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "In Biosphere 2, the oxygen fell from 21 parts in 100 to about 14 within sixteen months. What did this show?",
+     "opts": [
+      "The real biosphere does things we do not yet fully understand",
+      "Oxygen cannot be kept in glass",
+      "The soil had no microbes"
+     ],
+     "a": 0,
+     "why": "Microbes in the rich soil were using the oxygen. Nobody had predicted it. The surprise showed how much the real biosphere does.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Earth gains and loses very little matter. Sunlight comes in and heat goes out. So the biosphere is open for ____.",
+     "a": [
+      "energy"
+     ],
+     "why": "Matter stays nearly the same, so the biosphere is almost closed for matter. Energy flows through.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Why is the edge of a puddle after rain hard to draw as an ecosystem?",
+     "a": "A good answer says a puddle fills and dries and swaps water with the air and soil. Its living beings arrive and leave, so its edges and its time are not fixed.",
+     "why": "An ecosystem is open, so its edge is a choice.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement by the view it supports.",
+     "cats": [
+      "Treat the river as a person",
+      "Write rules for what people may do"
+     ],
+     "items": [
+      [
+       "The river is an ancestor and a living whole",
+       "Treat the river as a person"
+      ],
+      [
+       "Someone can speak for the river in court when it is harmed",
+       "Treat the river as a person"
+      ],
+      [
+       "An ecosystem has no clear edge, and a person in law needs a body",
+       "Write rules for what people may do"
+      ],
+      [
+       "Protection is better as rules about what people may do",
+       "Write rules for what people may do"
+      ]
+     ],
+     "a": "as given",
+     "why": "Both views care about the river. They differ on whether a river fits the idea of a person.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Biosphere 2, Lunar Palace 1, a sealed bottle garden, the Earth.",
+     "a": "The Earth, because nobody built it or sealed it. The others were built to be closed.",
+     "why": "The Earth is nearly closed for matter by itself. The others are built wholes that needed care.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw two ladders for one crow: the five levels, and the five plus cell and organ. Which questions does each suit?",
+     "a": "One ladder with five steps, and one that adds cell and organ below. A note such as: 'why did this crow die' suits the lower steps, and 'why are crows fewer' suits the upper ones.",
+     "why": "The list is chosen to suit the question.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists know of more than one biosphere.",
+     "a": false,
+     "why": "We know only one. This is why nobody can say whether life is common or rare.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "One scientist counts each aspen trunk as an organism. Another counts the grove as one. What decides who is right?",
+     "opts": [
+      "Only one of them can be right",
+      "The one who counts more trunks",
+      "It depends on the question each is asking"
+     ],
+     "a": 2,
+     "why": "Biologists use different definitions for different questions. A tree's roots, a forester and a seed-counter ask different things.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A Whanganui saying is 'I am the river, and the river is me'. What does this suggest about where a person ends?",
+     "a": "A good answer says that water, food and air pass through a person. A person is not sealed off, and a river is part of what people are.",
+     "why": "This is a view from a people's long experience, and the science of open edges shows a similar shape.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "Farm animals are 60 parts and wild mammals 4 parts of all mammals' weight. How many times heavier are farm animals?",
+     "a": "15",
+     "why": "60 ÷ 4 = 15. The weight of the farm animals is 15 times the weight of the wild ones.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which list gives the five levels from smallest to largest?",
+   "opts": [
+    "Organism, community, population, ecosystem, biosphere",
+    "Organism, population, community, ecosystem, biosphere",
+    "Population, organism, ecosystem, community, biosphere"
+   ],
+   "a": 1,
+   "why": "Each level contains the one before. A community takes in many populations, so it comes after population.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A zoologist asks why the lions of one forest grew in number over five years. Which level is she studying?",
+   "opts": [
+    "Organism",
+    "Community",
+    "Population"
+   ],
+   "a": 2,
+   "why": "A number and its rise or fall belongs to a group of one species. One lion has no birth rate.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "What does the community level add that one population does not have?",
+   "opts": [
+    "Different species who affect one another",
+    "A count of the members",
+    "Soil and water around them"
+   ],
+   "a": 0,
+   "why": "A population is one species. A community has many species, such as who eats whom. Soil and water come in at the next level.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which one is a community?",
+   "opts": [
+    "All the fig trees of one village",
+    "The birds, bats, ants and wasps living on one fruiting fig tree",
+    "A fig tree with soil and rain"
+   ],
+   "a": 1,
+   "why": "Many species living together is a community. All the fig trees is a population, and adding soil and rain makes an ecosystem.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A lichen is a fungus and an alga in one body. Why is it hard to say she is one organism?",
+   "opts": [
+    "Lichens are too small to see",
+    "Lichens are not alive",
+    "She is one body and also two species living together"
+   ],
+   "a": 2,
+   "why": "A lichen fits some tests for one organism and some for a community. This is why scientists have no single rule.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Scientists count a grove of aspen trunks in Utah as one organism. Why?",
+   "opts": [
+    "All the trunks grow from one shared root system",
+    "They are all the same height",
+    "They stand close together"
+   ],
+   "a": 0,
+   "why": "Standing together or being alike does not make one organism. A shared root system does.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "What is the difference between a community and an ecosystem?",
+   "opts": [
+    "A community has plants only",
+    "An ecosystem is always smaller",
+    "An ecosystem adds non-living things such as water, air, soil and light"
+   ],
+   "a": 2,
+   "why": "Living beings are the community. Add what they live in, and they become an ecosystem.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A cup of rainwater in a tree hollow holds mosquito larvae, bacteria and leaves. What is it?",
+   "opts": [
+    "Only a population",
+    "A small ecosystem",
+    "A biosphere"
+   ],
+   "a": 1,
+   "why": "It has a community of living beings and non-living water and leaves. An ecosystem can be any size, even a cup.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A tumbler with a plant and an oil lid lost water. What does this suggest about a pond?",
+   "opts": [
+    "A pond is also open, so water crosses its edge",
+    "A pond keeps all its water",
+    "Only tumblers leak"
+   ],
+   "a": 0,
+   "why": "The plant let water out as vapour. A pond is open in the same way, and so is a forest.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Dust from the Sahara lands on the Amazon forest. What does this show?",
+   "opts": [
+    "Deserts and forests are the same ecosystem",
+    "Dust only matters in a desert",
+    "An ecosystem has no wall, since dust and minerals cross its edge"
+   ],
+   "a": 2,
+   "why": "A desert feeds a forest an ocean away. Edges between ecosystems let things through.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which is the best description of the biosphere?",
+   "opts": [
+    "The air around the Earth",
+    "All places where life is found, and the living beings",
+    "The deepest part of the ocean"
+   ],
+   "a": 1,
+   "why": "The biosphere runs through air, water and rock, wherever life is found. It reaches into dark places too.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Tube worms live 2.5 kilometres down in the dark. How do they get food?",
+   "opts": [
+    "Bacteria inside them make food from chemicals",
+    "They eat sunlight that reaches the floor",
+    "They eat fallen leaves"
+   ],
+   "a": 0,
+   "why": "No sunlight reaches there. The bacteria use chemicals in the hot water. This is called chemosynthesis.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why do some people want a river to be treated as a person in law?",
+   "opts": [
+    "Because rivers can vote",
+    "Because rivers pay taxes",
+    "So someone can speak for the river in court"
+   ],
+   "a": 2,
+   "why": "Companies are persons in law, so a river with that standing could have a voice. Others say rules about what people may do are better.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Three science books give three different lists of levels. What does this suggest?",
+   "opts": [
+    "Two of the books must be wrong",
+    "People made the list as a tool for asking questions",
+    "Nature has exactly five levels, and some books are careless"
+   ],
+   "a": 1,
+   "why": "Scientists argue about how real the levels are. The list helps us ask questions.",
+   "outcome": 7
+  }
+ ],
+ "maths": [
+  {
+   "problem": "The Earth is about 12,700 kilometres across. The biosphere is about 20 kilometres thick. Draw a ball of the Earth 12.7 centimetres across, so that 1 centimetre stands for 1,000 kilometres. How thick is the biosphere on your ball?",
+   "answer": "0.02 centimetres, which is 0.2 millimetres, about the thickness of a sheet of paper.",
+   "explain": "1 centimetre stands for 1,000 kilometres, so 20 kilometres is 20 ÷ 1,000 = 0.02 centimetres. That is 0.2 millimetres. The living layer on a ball the size of an orange would be thinner than a coat of paint.",
+   "math_unit": "math.measurement-basics.scale-models.L4",
+   "context": "This problem shows how thin the biosphere is compared with the size of the Earth.",
+   "why_maths": "A scale model turns a very large number into something you can see, so you can feel how thin the living layer is."
+  },
+  {
+   "problem": "A person's own body holds 30 lakh crore cells. The bacteria on and in the same body number 38 lakh crore. Are there more bacteria than cells, and by how many times?",
+   "answer": "Yes. About 1.3 bacteria for each cell, since 38 ÷ 30 is about 1.27.",
+   "explain": "Compare 38 and 30, both in lakh crores. 38 ÷ 30 = 1.27, which is about 1.3.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the count of cells in a human body as one organism that also holds a community.",
+   "why_maths": "A ratio compares two counts so that very big numbers can be understood together."
+  },
+  {
+   "problem": "In the Leaking World Test, tumbler A is 6.5 centimetres across, and the water dropped by 4 millimetres. About how much water left? Use the volume of a cylinder, which is 3.14 × radius × radius × height.",
+   "answer": "About 13 millilitres, which is about 2 and a half teaspoons.",
+   "explain": "The radius is 6.5 ÷ 2 = 3.25 centimetres. The height is 4 millimetres = 0.4 centimetres. Volume = 3.14 × 3.25 × 3.25 × 0.4 = 13.3 cubic centimetres. 1 cubic centimetre is 1 millilitre, so about 13 millilitres, or about 2 and a half teaspoons.",
+   "math_unit": "math.area-perimeter.volume.L4",
+   "how": "e1",
+   "context": "This problem uses the numbers from your own water test to find how much water the plant let out.",
+   "why_maths": "A small drop in the water level can hide a large amount of water. A volume sum shows how much."
+  }
+ ],
+ "applications": [
+  "Ask whether there was once a tank or pond near your home that has been filled in. Harini Nagendra's studies of Bengaluru found that restoring a lake, as neighbours did at Kaikondrahalli, helps the lake and the people around it.",
+  "Sacred groves, called kaavu in Kerala and devarakadu in Karnataka, have been kept as the home of a deity for centuries. They often hold trees found nowhere else nearby. Ask whether one is near your family's home town.",
+  "On a hot afternoon, stand in the shade of a big tree and then on bare pavement. Feel the difference on your hand, and ask what the leaves are doing.",
+  "Mangroves at Pichavaram in Tamil Nadu and in the Sundarbans of West Bengal are planted and protected. They weaken storm waves and shelter young fish. Scientists still argue about how much they help against a very big tsunami.",
+  "Notice which fermented foods your family eats, such as curd, idli batter or buttermilk. The living bacteria in them join the community in your gut, where they help to digest food.",
+  "Tiger reserves are managed as whole ecosystems. Water points, grassland, the deer that tigers eat and the villages around them are all looked after together, and not only the tigers.",
+  "Amur falcons rest in Nagaland by the lakh each October on their way from Siberia to southern Africa. A place can matter to a bird who is only there for a few weeks."
+ ],
+ "spotted": [
+  {
+   "text": "Look at a pond or a village tank from the bank. Notice the lotus, the fish, the birds, the mud, the water and the sun. Ask which are living and which are not, and which ones would be part of the community.",
+   "art": "A village tank with lotus leaves, a kingfisher on a stone and a boy at the edge."
+  },
+  {
+   "text": "Stand under a big tree and then on bare pavement on a hot afternoon. Notice which place feels cooler, and what lives in the tree.",
+   "art": "Two street scenes side by side, one shaded by a large neem and one in glaring sun."
+  },
+  {
+   "text": "Find a pale, crusty patch on an old wall or a tree trunk. This may be a lichen, which is a fungus and an alga living as one body. Notice its shape and colour, and think about whether she is one being or two.",
+   "art": "A round pale-green lichen patch on a rough old wall."
+  },
+  {
+   "text": "Watch a crow on a wire or a wall. Say her five levels aloud. First one crow. Then the crows of your town. Then the community of the street. Then the ecosystem with the air and rain. Then the whole living Earth.",
+   "art": "A crow on a wire above a busy lane, with faint rings around her."
+  },
+  {
+   "text": "After a rain, look at the edge of a puddle or a wet drain from a safe distance. Notice how it fills and dries in a day or two, and how many kinds of living beings come to the edge.",
+   "art": "A puddle by a roadside with a sparrow drinking and small insects at the edge."
+  },
+  {
+   "text": "Look at the batter after it has risen overnight, if your family makes idli or dosa. Notice the bubbles. They are made by the living beings in the batter, and they join the community of the kitchen.",
+   "art": "A steel bowl of risen batter with small bubbles on the surface."
+  }
+ ],
+ "ask_kids": [
+  "Think of one place near your home where living beings meet, such as a tree, a pond or a drain. Who do you think lives there? Who is only passing by?",
+  "If you wrote the address of a crow as five lines, what would line three say, and what would line four say?",
+  "The oil kept the water from leaving the top of the tumbler. How could water still leave? What would you try next?",
+  "Is your own body a community? What might live inside it?",
+  "If a pond and a forest are both open, what do you think crosses the edge of your own home?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the crow get a five-line address?",
+   "a": "Because she wanted to be found at every level."
+  },
+  {
+   "j": "What did the pond say to the forest?",
+   "a": "'You are leaking too, you know. Water has been dripping out of your leaves all morning.'"
+  },
+  {
+   "j": "Why did the lichen refuse to say how many she was?",
+   "a": "Because the question was too personal. 'We are discussing it.'"
+  },
+  {
+   "j": "What did the banyan say when asked how many trees she was?",
+   "a": "'I am one, with a few thousand legs.'"
+  },
+  {
+   "j": "Why did the biosphere never get lonely?",
+   "a": "Because everyone on Earth lives inside it."
+  },
+  {
+   "j": "Why did the slime mould cell join the crowd?",
+   "a": "It said, 'I was getting hungry for company.'"
+  },
+  {
+   "j": "What did the tumbler say to the plant stems?",
+   "a": "'I thought I was a closed box until you came along.'"
+  },
+  {
+   "j": "Why did the ecologist bring a ruler to the tide pool?",
+   "a": "To measure where the community ends. The crab replied, 'Where do you think?'"
+  },
+  {
+   "j": "Why did the tube worm refuse to move to the sunny shore?",
+   "a": "She said, 'I already have bacteria at home who cook for me.'"
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-tumblers",
+   "item": "Two identical clear plastic tumblers (narrow ones are best)",
+   "kind": "material",
+   "why": "For the Leaking World Test and the water catcher challenge. About ₹10 to ₹30 for two.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+tumbler+small",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Cut the top off two small clear plastic bottles, or use two tall transparent glasses made of plastic. Never use glass."
+  },
+  {
+   "id": "b-bags",
+   "item": "Clear plastic bags without printing",
+   "kind": "material",
+   "why": "The bag goes over the leaves in the Leaking World Test. About ₹20 for a pack.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+bags+zip",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "A clean transparent plastic bag from the kitchen or a shop will do."
+  },
+  {
+   "id": "b-tape",
+   "item": "Paper masking tape",
+   "kind": "material",
+   "why": "For the water level strips. About ₹30 to ₹60 a roll.",
+   "url": "https://www.amazon.in/s?k=paper+masking+tape+1+inch",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "A strip of paper stuck on with a little glue also works."
+  },
+  {
+   "id": "b-pens",
+   "item": "Coloured pens or pencils, 4 colours",
+   "kind": "tool",
+   "why": "For the rings, the grids and the drawings. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=coloured+pencils+12",
+   "used_in": [
+    "a1",
+    "a2",
+    "a3"
+   ],
+   "plan": "Use any pens or pencils you have."
+  },
+  {
+   "id": "b-squared",
+   "item": "Squared paper or a squared notebook",
+   "kind": "material",
+   "why": "For the hundred-square grids. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=squared+notebook",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Rule ten rows of ten squares on plain paper with a ruler."
+  },
+  {
+   "id": "b-spoon",
+   "item": "A set of measuring spoons, or a small teaspoon",
+   "kind": "tool",
+   "why": "To measure the water in the cups. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=measuring+spoons",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "An ordinary teaspoon from the kitchen works. One teaspoon is about 5 millilitres."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing of the 24 cards, the rings and the score sheet for Rings of Life",
+   "kind": "print",
+   "why": "About 2 to 3 pages. About ₹5 to ₹10 a page at a print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto 24 slips of paper and draw the rings on a big sheet."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Name the five levels of life, from the smallest to the largest.",
+   "a": "Organism, population, community, ecosystem, biosphere."
+  },
+  {
+   "q": "What is the difference between a population and a community?",
+   "a": "A population is one species in one place. A community is all the species living together."
+  },
+  {
+   "q": "What does an ecosystem have that a community does not?",
+   "a": "The non-living things such as water, air, soil, light and heat."
+  },
+  {
+   "q": "True or false: an ecosystem has a wall that keeps everything in.",
+   "a": "False. Water, air, energy and living beings cross its edges all the time."
+  },
+  {
+   "q": "Is a lichen one organism or two? What do scientists say?",
+   "a": "A lichen is a fungus and an alga living as one body. Scientists use different rules for different questions."
+  },
+  {
+   "q": "How far does life reach?",
+   "a": "From the deep sea floor and the rock below ground to the air where geese fly, even into places with no sunlight."
+  },
+  {
+   "q": "True or false: the list of five levels was given to us by nature.",
+   "a": "False. People made it as a tool, and some books use other lists."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CROWS",
+   "WATER",
+   "TANKS",
+   "LEVEL",
+   "RINGS"
+  ],
+  "quiz": [
+   [
+    "A population is all the living beings of one species in one place.",
+    true,
+    "A community has many species together."
+   ],
+   [
+    "An ecosystem is only the living beings in a place.",
+    false,
+    "It includes the non-living things as well, such as water, air, soil and light."
+   ],
+   [
+    "A lichen is a fungus and an alga living together as one body.",
+    true,
+    "Some lichens have a yeast as a third partner."
+   ],
+   [
+    "An ecosystem has a wall that keeps its water and air inside.",
+    false,
+    "Water, air and living beings cross its edges all the time."
+   ],
+   [
+    "The biosphere is the part of the Earth where life is found.",
+    true,
+    "It reaches from deep rock to the high air."
+   ],
+   [
+    "All life on Earth needs sunlight.",
+    false,
+    "Tube worms live in the dark and depend on bacteria who use chemicals."
+   ],
+   [
+    "Your body holds bacteria as well as cells of your own.",
+    true,
+    "Your gut alone holds many species of bacteria."
+   ],
+   [
+    "Scientists know of more than one biosphere.",
+    false,
+    "Only the Earth's biosphere is known."
+   ],
+   [
+    "A village tank is an ecosystem.",
+    true,
+    "It has living beings together with water, mud and sunlight."
+   ],
+   [
+    "The list of five levels is the only way to sort life.",
+    false,
+    "Some books add cell, organ, biome or landscape."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Soil",
+     "Water",
+     "Sunlight",
+     "Crow"
+    ],
+    "Crow",
+    "The first three are non-living parts of an ecosystem. The crow is alive."
+   ],
+   [
+    [
+     "Organism",
+     "Population",
+     "Community",
+     "Cloud"
+    ],
+    "Cloud",
+    "The first three are levels of life. A cloud is not."
+   ],
+   [
+    [
+     "Mangrove",
+     "Lotus",
+     "Banyan",
+     "Stone"
+    ],
+    "Stone",
+    "The first three are plants. A stone is not alive."
+   ],
+   [
+    [
+     "Coral",
+     "Lichen",
+     "Crow",
+     "Aspen grove"
+    ],
+    "Crow",
+    "The crow is clearly one organism. The others are harder to count as one."
+   ],
+   [
+    [
+     "Tide",
+     "Rain",
+     "Wind",
+     "Mynas"
+    ],
+    "Mynas",
+    "The first three are non-living parts of a place. The mynas are alive."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "song": {
+  "topic_level": "sci.ecology.L4",
+  "title": "Everybody Eats",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The five levels of ecology, from organism to biosphere",
+   "channel": "an education channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the five levels with real examples.",
+   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+  },
+  {
+   "title": "Life in the dark at the bottom of the sea: tube worms and hot springs",
+   "channel": "a science or ocean channel",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how life lives without sunlight.",
+   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+  },
+  {
+   "title": "Biosphere 2: eight people sealed in a glass world",
+   "channel": "a science history channel",
+   "mins": 10,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a sealed world is hard to keep going.",
+   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "g1",
+   "how_we_found_out",
+   "a1",
+   "agreed",
+   "challenging",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

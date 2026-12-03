@@ -708,7 +708,2175 @@
    "Epigenetic marks passing for a generation or two, well shown in plants"
   ],
   "flashcard_words": [
-   "species", "variation", "inherit", "gene", "DNA", "generation", "natural selection", "camouflage", "lichen", "soot", "predator", "prediction", "specimen", "mutation", "jumping gene", "artificial selection", "breeder", "naturalist", "sexual selection", "mate", "tusk", "bacteria", "antibiotic", "enzyme", "evolutionary algorithm", "ancestor", "descendant", "evolution", "epigenetics", "extinct"
+   "species",
+   "variation",
+   "inherit",
+   "gene",
+   "DNA",
+   "generation",
+   "natural selection",
+   "camouflage",
+   "lichen",
+   "soot",
+   "predator",
+   "prediction",
+   "specimen",
+   "mutation",
+   "jumping gene",
+   "artificial selection",
+   "breeder",
+   "naturalist",
+   "sexual selection",
+   "mate",
+   "tusk",
+   "bacteria",
+   "antibiotic",
+   "enzyme",
+   "evolutionary algorithm",
+   "ancestor",
+   "descendant",
+   "evolution",
+   "epigenetics",
+   "extinct"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Species",
+   "meaning": "One kind of living being, such as the peppered moth, the house crow or the neem tree. Members of one species can usually have young together.",
+   "example": "Ten street dogs in one lane are all one species, though they look different.",
+   "art": "Several street dogs of different sizes and coats standing in one lane."
+  },
+  {
+   "term": "Variation",
+   "meaning": "The small differences between members of the same species.",
+   "example": "Peas in one pod are not all the same size. That difference is variation.",
+   "art": "Five pea pods opened, with peas of slightly different sizes in a row."
+  },
+  {
+   "term": "Inherit",
+   "meaning": "To get a feature from your parents through genes. A feature that is inherited can be passed to the next young.",
+   "example": "Kittens inherit their mother's fur colour. A cat who loses her whisker does not have kittens with a missing whisker.",
+   "art": "A tabby cat with two kittens of the same stripes."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A piece of the instructions inside every cell. Genes are copied from parents to young and help decide a feature.",
+   "example": "One gene helps decide whether a moth's wings are pale or dark.",
+   "art": "A pale moth and a dark moth with a tiny chain of letters drawn inside each wing."
+  },
+  {
+   "term": "DNA",
+   "meaning": "The long, thin molecule inside cells that carries the genes. It is like a very long recipe written in four kinds of letters.",
+   "example": "Copying a recipe for sambar means copying every line. A cell copies all its DNA before it divides.",
+   "art": "A twisted ladder shape glowing inside a round cell."
+  },
+  {
+   "term": "Generation",
+   "meaning": "One step in a family line: parents, then their young, then the young's young.",
+   "example": "A peppered moth lives one year, so a new generation of moths arrives every year.",
+   "art": "Three moths in a row, a grandparent, a parent and a young one, with arrows between them."
+  },
+  {
+   "term": "Natural selection",
+   "meaning": "What happens when members of a species differ, the differences are inherited, and some differences help their owners leave more young. Those differences become more common in each generation.",
+   "example": "Birds find pale moths on a sooty trunk more easily. The dark moths live longer and have more young, so dark moths become more common.",
+   "art": "A sooty tree trunk with one pale moth being picked off by a bird and a dark moth resting safe."
+  },
+  {
+   "term": "Camouflage",
+   "meaning": "A colour or pattern that makes a living being hard to see against their background.",
+   "example": "A green grasshopper on wet green grass is hard to spot. On dry brown grass the same grasshopper is easy to spot.",
+   "art": "A green grasshopper nearly invisible on a green leaf."
+  },
+  {
+   "term": "Lichen",
+   "meaning": "A crusty pale-green or grey living being made of a fungus and tiny algae living together. Lichens grow on bark and rocks, and they need clean air.",
+   "example": "Old tree trunks in the Western Ghats are often patched with pale lichen.",
+   "art": "A tree trunk with round grey-green lichen patches."
+  },
+  {
+   "term": "Soot",
+   "meaning": "The fine black powder that smoke leaves behind when coal, wood or oil burns.",
+   "example": "The bottom of a pot cooked on a wood fire turns black with soot.",
+   "art": "A blackened cooking pot on a three-stone stove."
+  },
+  {
+   "term": "Predator",
+   "meaning": "A living being who hunts and eats other animals.",
+   "example": "A crow who picks insects off a tree is a predator of insects.",
+   "art": "A crow with a moth in her beak on a branch."
+  },
+  {
+   "term": "Prediction",
+   "meaning": "A statement of what must happen if an idea is true. A test checks it.",
+   "example": "If birds eat the moths they can see, then on a sooty tree more pale moths should be eaten. That is a prediction.",
+   "art": "A child writing a guess on a card above a toy tree."
+  },
+  {
+   "term": "Specimen",
+   "meaning": "A sample of one living being, kept so that it can be studied later.",
+   "example": "The collectors in 1800s England pinned dated moth specimens in boxes, so we can count them today.",
+   "art": "A shallow wooden box with pinned moths and dated labels."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or marks of a living being from long ago, kept in rock.",
+   "example": "A fossil of a shell in a rock in Kutch shows that the sea once covered the place.",
+   "art": "A stone slab with the clear print of a coiled shell."
+  },
+  {
+   "term": "Mutation",
+   "meaning": "A change in DNA that can be passed on. A mutation happens by chance and not because the living being needs it.",
+   "example": "A mutation in one peppered moth, in about 1819, made dark wings. The moth did not need it. It just happened.",
+   "art": "A strip of letters with one letter changed from blue to red."
+  },
+  {
+   "term": "Jumping gene",
+   "meaning": "A piece of DNA who can copy themselves into a new place in the DNA.",
+   "example": "In dark peppered moths a jumping gene of about 22,000 letters sits inside the cortex gene.",
+   "art": "A short piece of DNA hopping from one place on a long strand to another."
+  },
+  {
+   "term": "Artificial selection",
+   "meaning": "Selection where people choose which plants or animals become the parents of the next generation.",
+   "example": "A farmer in Odisha keeps seed from her best rice plants each year. That is artificial selection.",
+   "art": "A farmer's hands choosing the fullest rice ears from a field."
+  },
+  {
+   "term": "Breeder",
+   "meaning": "A person who chooses which plants or animals will have young, to shape the next generation.",
+   "example": "The people who kept Rajapalayam dogs in Tamil Nadu were breeders.",
+   "art": "A woman beside a white Rajapalayam hound and her pups."
+  },
+  {
+   "term": "Naturalist",
+   "meaning": "A person who studies living beings by watching them closely, often outdoors.",
+   "example": "Wallace and Darwin were naturalists. They collected and watched plants and animals for years.",
+   "art": "A person with a notebook and a net in a forest."
+  },
+  {
+   "term": "Sexual selection",
+   "meaning": "Selection for features that help a living being win a mate, even when the feature does not help them stay alive.",
+   "example": "A peacock's long train may have grown because peahens chose it.",
+   "art": "A peacock with his train open and a peahen watching."
+  },
+  {
+   "term": "Mate",
+   "meaning": "A partner that an animal chooses to have young with.",
+   "example": "A peahen chooses a mate from the peacocks who display.",
+   "art": "Two peafowl facing each other in a clearing."
+  },
+  {
+   "term": "Tusk",
+   "meaning": "A very long tooth that sticks out of the mouth, as in an elephant.",
+   "example": "Some female elephants in Gorongosa have no tusks at all.",
+   "art": "An elephant with two curved tusks."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living beings made of one cell. Bacteria are everywhere, and most do us no harm.",
+   "example": "A spoon of curd holds millions of bacteria who make milk sour.",
+   "art": "A round-bottomed flask with a swarm of tiny rod-shaped cells."
+  },
+  {
+   "term": "Antibiotic",
+   "meaning": "A medicine that kills bacteria or stops them growing.",
+   "example": "A doctor may give an antibiotic for a throat infection caused by bacteria.",
+   "art": "A tablet strip and a spoonful of syrup beside a glass of water."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A molecule that speeds up one chemical change inside a cell.",
+   "example": "An enzyme in your spit begins to break down starch in a chapati as you chew.",
+   "art": "A big molecule shaped like a lock with a smaller piece fitting into it."
+  },
+  {
+   "term": "Evolutionary algorithm",
+   "meaning": "A way of designing. A computer makes many different designs, tests them, keeps the best and copies them with small random changes, again and again.",
+   "example": "NASA used it in 2006 to design a small antenna that looked like a twisted paper clip.",
+   "art": "A row of bent wires, the best one picked out and copied with small changes."
+  },
+  {
+   "term": "Ancestor",
+   "meaning": "A relative from long ago, from whom a living being is descended.",
+   "example": "Your grandparent's grandparent is an ancestor of yours.",
+   "art": "A line of people from a child back to a faded old portrait."
+  },
+  {
+   "term": "Descendant",
+   "meaning": "A living being who comes later in a family line, from an ancestor.",
+   "example": "A moth hatching this year is a descendant of every moth who lived in the same wood last year.",
+   "art": "A tree diagram with one old moth at the top and many moths below."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "The slow change in the kinds of living beings over many generations.",
+   "example": "The peppered moths of Manchester changed from mostly pale to mostly dark in fewer than fifty generations.",
+   "art": "Three moth panels showing a group turning from mostly pale to mostly dark."
+  },
+  {
+   "term": "Epigenetics",
+   "meaning": "The study of small marks on DNA that switch genes on or off. Some marks can pass to the next generation or two.",
+   "example": "In some plants, a mark caused by a dry year can pass to the next generation's seedlings.",
+   "art": "A strand of DNA with little flags attached along it."
+  },
+  {
+   "term": "Extinct",
+   "meaning": "A kind of living being who has no members left alive.",
+   "example": "Dodos are extinct. There is no dodo living anywhere on Earth.",
+   "art": "An empty nest beside a bird skeleton in a museum case."
+  },
+  {
+   "term": "Pokkali",
+   "meaning": "An old kind of rice from Kerala that grows tall in salty, flooded fields and is sown in June.",
+   "example": "Farmers near Kochi grow pokkali in the same fields where they raise prawns in the dry months.",
+   "art": "Tall green rice standing in a flooded paddy with a coconut palm beyond."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Two Barks Test: does the same hunter change a group of paper moths in opposite ways on two backgrounds?",
+   "mins": 45,
+   "days": 1,
+   "question": "A hunter picks paper moths from a sheet. Does the group of moths change one way on newspaper, and the opposite way on a dark cloth?",
+   "predict": "Before you start, guess. After three hunts on newspaper, will there be more newsprint moths, more dark moths, or the same of each? Then guess what will happen on the dark cloth. Say why you think so.",
+   "fair_test": "The same 20 moths, the same hunter, the same 10 seconds and the same size of moth are used every round. The only thing that changes is the background: newspaper for rounds 1 to 3 and a dark cloth for rounds 4 to 6. The hunter looks away while you scatter the moths and picks with one hand, one moth at a time. There are three hunts on each background, because one hunt can be a fluke.",
+   "results_table": [
+    "Round",
+    "Background",
+    "Newsprint moths at the start",
+    "Dark moths at the start",
+    "Newsprint moths left",
+    "Dark moths left",
+    "New group: newsprint moths out of 20"
+   ],
+   "materials": [
+    {
+     "item": "old newspaper, two open pages of text with few pictures",
+     "qty": 1
+    },
+    {
+     "item": "dark paper such as brown or black chart paper, or newspaper coloured in thickly with a dark sketch pen",
+     "qty": 2
+    },
+    {
+     "item": "a dark cloth or bedsheet, or a sheet of black chart paper, about 60 centimetres across",
+     "qty": 1
+    },
+    {
+     "item": "scissors with rounded tips",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and a 3 centimetre strip of card to use as a moth pattern",
+     "qty": 1
+    },
+    {
+     "item": "a plastic cup for caught moths",
+     "qty": 1
+    },
+    {
+     "item": "a phone or clock with a seconds timer",
+     "qty": 1
+    },
+    {
+     "item": "a calculator",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for six rounds. Then draw three bars of 20 squares: for the start, round 3 and round 6. Colour newsprint squares pale and dark squares dark. Write three sentences: what I think, what I saw, why.",
+   "context": "In this experiment you act as a bird. You hunt paper moths on a newspaper and then on a dark cloth. You find out how a group of moths changes when the background decides which ones are easy to see.",
+   "safety": "Use scissors with rounded tips. A grown-up cuts the moths, or watches the child cut.",
+   "setup": [
+    {
+     "art": "Two piles on a table: twenty moths cut from newsprint and twenty cut from dark paper, each moth the same size.",
+     "caption": "1. Cut 20 moths from newspaper text and 20 from dark paper. Make them all the same size."
+    },
+    {
+     "art": "Ten newsprint moths and ten dark moths scattered over an open newspaper page, with a child turned away.",
+     "caption": "2. Scatter 10 moths of each colour on the newspaper. The hunter looks away, then turns back."
+    },
+    {
+     "art": "A hand picking one dark moth into a cup while a phone timer shows ten seconds.",
+     "caption": "3. The hunter has 10 seconds to pick moths into a cup, one at a time, with one hand."
+    },
+    {
+     "art": "The same moths scattered on a dark cloth, with a calculator and a results table beside them.",
+     "caption": "4. For rounds 4 to 6, move the moths onto a dark cloth and hunt in the same way."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "Draw one moth about 3 centimetres wide on a strip of card and cut it out as a pattern. A grown-up cuts 20 moths from the printed text of a newspaper, using the pattern, and 20 from dark paper. Keep the two piles apart. If the dark paper is newspaper coloured with a pen, colour both sides thickly. Cut the newsprint moths from the middle of a block of print, so that the letters cover the whole moth.",
+     "say": "These moths are going to be hunted. Which colour do you think the hunter will find first on a newspaper? Why do you think so?",
+     "kid": "Cut 20 moths from newspaper print and 20 from dark paper. Make them all the same size. Keep two piles.",
+     "adult": true,
+     "parent": "The newsprint moths must be covered in small print, or they stand out on the page. If you have only coloured pages, use a page of small print with no pictures. Cut the moths about 3 centimetres wide. If both colours seem equally easy to see on the newspaper, make the moths 2 centimetres wide."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask for the guess and the reason, and write both at the top of the results page. Ask the same for the dark cloth.",
+     "say": "What will the group look like after three hunts on newspaper? What will happen when we change to the dark cloth? Why?",
+     "kid": "Write your guess for the newspaper rounds and for the dark cloth rounds. Write why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which moths do you think a hungry bird would find first on newspaper?",
+       "good": [
+        "The dark ones, because they stand out against the pale print.",
+        "The ones that look different from the page."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. The hunts will answer."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Open two newspaper pages flat on the floor or a table. Practise one hunt with 3 spare moths of each colour. The hunter turns away while you scatter the 6 moths. Then the hunter turns back and picks moths one at a time, with one hand, into the cup for 10 seconds. Then put all the moths back. Rules: one hand only, one moth at a time, stop when the timer ends.",
+     "say": "We practise once. Pick as fast as you can, but only one moth at a time.",
+     "kid": "Practise one hunt with six moths. Turn away, turn back, pick for 10 seconds, then stop.",
+     "adult": false,
+     "parent": "Most hunters pick about 5 to 8 moths in 10 seconds. If the hunter picks fewer than 4, use 15 seconds. If the hunter picks more than 12, use 8 seconds. Keep the same time for every round. For the real hunts you will use all 20 moths."
+    },
+    {
+     "id": "s4",
+     "mins": 13,
+     "do": "Rounds 1 to 3 on the newspaper. Start with 10 newsprint and 10 dark moths. Round 1: write the starting numbers. Scatter the 20 moths on the newspaper. The hunter looks away, turns back and picks for 10 seconds. Count the moths left of each colour and write them. Each moth who is left has one young of the same colour, but the place has room for only 20 moths. So the new group keeps the same share as the moths left. Work out the new newsprint number: newsprint left × 20 ÷ all moths left, rounded to the nearest whole number. The dark number is 20 minus that. Write both. Use this group for round 2, and again for round 3.",
+     "say": "The moths that are left have young. The young look like their parents. Next round's group has the same share of each colour as the moths that were left. Which colour will go up?",
+     "kid": "Do rounds 1, 2 and 3 on the newspaper. Write the numbers each time. Work out the new group with the calculator.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "After round 1, which colour is more common than at the start? Why?",
+       "good": [
+        "The colour that was hard to see, because the hunter missed more of those.",
+        "The hunter picked more of the colour that stood out."
+       ]
+      }
+     ],
+     "parent": "Example: 6 newsprint and 7 dark moths are left, 13 in all. 6 × 20 ÷ 13 = 9.2, so 9 newsprint and 11 dark. Hunters vary. Usually the newsprint number is above 10 by round 3, often 12 to 16 out of 20. One hunt can go the other way, so look at all three. If a colour drops to 0, put back 1 moth of that colour and take 1 from the other colour. Real moths could get a new colour only by a chance mutation.",
+     "check": {
+      "t": "mcq",
+      "q": "After round 1 the hunter missed more newsprint moths. What will round 2 start with?",
+      "options": [
+       "The same number of each colour as round 1.",
+       "More newsprint moths than dark ones, because those left have young like themselves.",
+       "More dark moths, because the hunter picked them."
+      ],
+      "a": 1,
+      "why": "The moths left have young of their own colour, so the colour that was missed becomes more common. The same number of each colour would mean the hunt changed nothing. If you chose dark, you counted the moths who were picked and not those who were left."
+     }
+    },
+    {
+     "id": "s5",
+     "mins": 13,
+     "do": "Rounds 4 to 6 on the dark cloth. Spread the dark cloth flat. Start with the group you ended with after round 3. Scatter it on the cloth and hunt in the same way for 10 seconds. Count the moths left, work out the new group of 20 in the same way and write everything in the table. Do rounds 4, 5 and 6.",
+     "say": "Now the background is different, but the moths and the hunter are the same. What do you think will happen to the newsprint moths?",
+     "kid": "Do rounds 4, 5 and 6 on the dark cloth. Write the numbers each time.",
+     "adult": false,
+     "parent": "Usually the newsprint number falls again, often to about 10 to 13 by round 6. Pale newsprint moths stand out on dark cloth. It does not usually fall as fast as it rose. One round can go the wrong way. If the group has not moved back at all after three rounds, play three more on the cloth."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Draw the three bars of 20 squares. Write what I think, what I saw and why. Then talk about the moths. Put the caught moths and all the others back in two piles, and put the paper in the recycling.",
+     "say": "The moths did not change colour. What changed? What would a real bird need to be, for this to work? What can this test not tell us?",
+     "kid": "Draw the three bars. Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "What this test cannot tell us: a real bird is not a game player. Real moths choose where to rest, and they fly at night. The test also has only six rounds and no real new colours. What would you test next? You could try a patterned cloth that is half newsprint and half dark.",
+     "think": "The same moths were easy to find on one background and hard to find on the other. Was either colour ever 'better' by itself?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Bark Bets: a dice game about which colour of moth will gain",
+   "mins": 30,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this game a patch of moths faces six years of hungry birds. Before each year, every player bets whether the pale moths will gain or lose, by reading what the bark looks like.",
+   "setup": [
+    {
+     "art": "A plate holding 6 pale and 6 dark tokens, with a bag of spare tokens and a die beside it.",
+     "caption": "1. Put 6 pale tokens and 6 dark tokens on the plate. This is the patch. Keep the spare tokens in a bag."
+    },
+    {
+     "art": "Twelve year cards in a face-down pile with a score sheet and pencil beside them.",
+     "caption": "2. Shuffle the 12 year cards face down. You will play six of them."
+    },
+    {
+     "art": "A child holding a die over the plate while another child writes a bet on the score sheet.",
+     "caption": "3. Everyone bets. Then the bird rolls the die for each moth."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 year cards",
+     "items": [
+      "Clean bark year 1. The air is clean and the bark is pale with lichen. A pale moth is eaten on a roll of 1. A dark moth is eaten on a roll of 1, 2 or 3.",
+      "Clean bark year 2. The air is clean and the bark is pale with lichen. A pale moth is eaten on a roll of 1. A dark moth is eaten on a roll of 1, 2 or 3.",
+      "Clean bark year 3. The air is clean and the bark is pale with lichen. A pale moth is eaten on a roll of 1. A dark moth is eaten on a roll of 1, 2 or 3.",
+      "Clean bark year 4. The air is clean and the bark is pale with lichen. A pale moth is eaten on a roll of 1. A dark moth is eaten on a roll of 1, 2 or 3.",
+      "Sooty bark year 1. Factory smoke has blackened the bark. A pale moth is eaten on a roll of 1, 2 or 3. A dark moth is eaten on a roll of 1.",
+      "Sooty bark year 2. Factory smoke has blackened the bark. A pale moth is eaten on a roll of 1, 2 or 3. A dark moth is eaten on a roll of 1.",
+      "Sooty bark year 3. Factory smoke has blackened the bark. A pale moth is eaten on a roll of 1, 2 or 3. A dark moth is eaten on a roll of 1.",
+      "Sooty bark year 4. Factory smoke has blackened the bark. A pale moth is eaten on a roll of 1, 2 or 3. A dark moth is eaten on a roll of 1.",
+      "Patchy bark year 1. Half the bark is pale and half is sooty. A pale moth and a dark moth are both eaten on a roll of 1 or 2.",
+      "Patchy bark year 2. Half the bark is pale and half is sooty. A pale moth and a dark moth are both eaten on a roll of 1 or 2.",
+      "Patchy bark year 3. Half the bark is pale and half is sooty. A pale moth and a dark moth are both eaten on a roll of 1 or 2.",
+      "Patchy bark year 4. Half the bark is pale and half is sooty. A pale moth and a dark moth are both eaten on a roll of 1 or 2."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "Danger table, to copy by hand on one card",
+     "items": [
+      "Clean bark: pale moth eaten on 1. Dark moth eaten on 1, 2 or 3.",
+      "Sooty bark: pale moth eaten on 1, 2 or 3. Dark moth eaten on 1.",
+      "Patchy bark: pale and dark both eaten on 1 or 2."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: six rows for years 1 to 6",
+     "items": [
+      "Year 1. Bark card, each player's bet (more pale or fewer pale), pale moths before and after, who scored.",
+      "Year 2. Same columns.",
+      "Year 3. Same columns.",
+      "Year 4. Same columns.",
+      "Year 5. Same columns.",
+      "Year 6. Same columns, then total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "You need a die and about 30 pale and 30 dark tokens, such as white beans and dark beans. Buttons or small paper squares in two colours also work. Put 6 pale tokens and 6 dark tokens on a plate. This is the patch of moths. The other tokens go in a bag, which is the next wood.",
+    "Shuffle the year cards and put them face down. You play six years.",
+    "Each year, turn over the top card and read it aloud. Every player now bets 'more pale' or 'fewer pale'. This means: will the plate hold more pale moths than before, or fewer? Write the bets on the score sheet.",
+    "One player is the bird this year and rolls the die once for each moth on the plate, one moth at a time. If the roll is at or below the danger number on the card, that moth is eaten and goes back into the bag.",
+    "Every moth who lives has one young of the same colour. For each moth left on the plate, add one token of the same colour from the bag.",
+    "The place has room for only 12 moths. If there are more than 12 tokens, put them all in a cup and shake. Without looking, take out 12 and put them on the plate. The rest go back in the bag.",
+    "If there are fewer than 12 tokens, add tokens from the bag until there are 12. Add one pale, then one dark, and keep alternating.",
+    "If a colour has fewer than 2 moths at the start of a year, add tokens of that colour to make 2. A few moths have flown in from the next wood.",
+    "Count the pale moths now and compare with the count before the year. A correct bet scores 1 point. If the number of pale moths is the same as before, nobody scores.",
+    "The bird's job passes to the next player each year. After six years, the player with the most points wins. Players with the same points share the win.",
+    "Playing alone: bet each year and try to score 4 or more points. A score of 5 or 6 is a very good game."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Collect the tokens, the die, a plate, a bag, a cup, a pencil and paper. Copy the score sheet. Write the 12 year cards on 12 small pieces of paper, or print them, and cut them out. Put 6 pale and 6 dark tokens on the plate.",
+     "say": "Today we are watching a patch of moths over six years. We cannot control the birds, but we can guess what the bark will do.",
+     "kid": "Set up the plate, the bag, the die and the cards. Shuffle the cards.",
+     "adult": false,
+     "parent": "Dried white beans and black or brown chana make good tokens. You need at least 30 of each colour. Do not use tokens small enough for a child under 5 to put in the mouth. Keep them out of reach of small children."
+    },
+    {
+     "id": "g1s2",
+     "mins": 8,
+     "do": "Play years 1 and 2 slowly. Turn a card, read it aloud and make bets. The bird rolls for every moth. Add the young, shake out 12 and count the pale moths. Explain each step as you go.",
+     "say": "Before the bird rolls, which colour does the bark make easy to see? So who should be eaten more?",
+     "kid": "Play two years. Bet first, then roll, then count the pale moths.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How can a bet go wrong even when you read the card right?",
+       "good": [
+        "The die can be lucky for the moths who are easy to see.",
+        "Only some moths are eaten, so chance matters in a small patch."
+       ]
+      }
+     ],
+     "parent": "Let your child think about each bet and say the reason. Mixed years are coin tosses on purpose. Even on a sooty year, a lucky roll can go the other way."
+    },
+    {
+     "id": "g1s3",
+     "mins": 14,
+     "do": "Play years 3 to 6 in the same way. Write the points. At the end, add up each player's points and decide the winner.",
+     "say": "What do you notice about the colour of the moths over the six years? Did it always go in one direction?",
+     "kid": "Play years 3, 4, 5 and 6. Add your points.",
+     "adult": false,
+     "parent": "Most informed bets are right about 8 times in 10 on clean and sooty years, and about 5 times in 10 on patchy years. A tie in pale moths is common, about 1 year in 5. Some games end with a mostly pale patch and some with a mostly dark one, depending on the years."
+    },
+    {
+     "id": "g1s4",
+     "mins": 3,
+     "do": "Look back at the score sheet. Which kinds of year made pale moths gain? Which made them lose? Could a pale moth ever be the better moth?",
+     "say": "The same moth was better in one year and worse in another. What did the moth have to do with that?",
+     "kid": "Look at the score sheet. Which years helped pale moths? Which helped dark moths?",
+     "adult": false,
+     "parent": "The game never changes the colour of a single moth. Only who lives and has young changes. If your child says a colour is 'better', ask 'better where?'.",
+     "think": "In this game, who chose which moth lived: the birds, the bark, or the dice?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "One pair, six young: how fast a lane fills if everyone lives",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you do Darwin's sum with a pair of moths. You find out how fast a group would grow if every young lived, and why that cannot happen.",
+   "materials": [
+    {
+     "item": "a calculator",
+     "qty": 1
+    },
+    {
+     "item": "squared paper or plain paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Work out how many moths there would be in each generation if every young lived, and compare with the room in a lane."
+    }
+   ],
+   "record": "Copy the table and fill in the number of moths for each generation. Circle the first generation where the lane overflows.",
+   "setup": [
+    {
+     "art": "A table with two columns, generation and number of moths, and the first row filled in with 2.",
+     "caption": "1. Draw a table with generations 0 to 6. Write 2 for generation 0."
+    },
+    {
+     "art": "A calculator showing 6 beside a pair of moths and their six young.",
+     "caption": "2. Each pair has 6 young, which become 3 pairs. Multiply by 3 each time."
+    },
+    {
+     "art": "A lane drawn as a long strip with room for 100 small squares and a pile of moths spilling over.",
+     "caption": "3. Draw a lane that has room for 100 moths. Find where the lane overflows."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Draw a table. Generation 0 is one pair, which is 2 moths. In each generation, every pair has 6 young, and all 6 live. Three young pairs come from each old pair, so the number of moths is multiplied by 3 each time. Fill in generations 1 to 4 with the calculator.",
+     "say": "One pair has six young and they all live. How many moths will there be in the next generation?",
+     "kid": "Start with 2 moths. Multiply by 3 for each new generation. Fill in generations 1 to 4.",
+     "adult": false,
+     "parent": "The numbers are 2, 6, 18, 54, 162. This is far fewer than a real female peppered moth, who lays about 2,000 eggs. We use 6 so that the sums stay small."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Draw a lane on the page as a long strip with room for 100 moths. Ask which generation fills the lane. Then carry on to generation 6.",
+     "say": "The lane holds 100 moths. In which generation do the moths no longer fit?",
+     "kid": "Find the first generation with more than 100 moths. Then fill in generations 5 and 6.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to the extra moths in generation 4?",
+       "good": [
+        "They cannot all find food or a place to rest, so many do not live.",
+        "Many are eaten or starve, and few reach adulthood."
+       ]
+      }
+     ],
+     "parent": "Generation 3 has 54 and generation 4 has 162, so the lane overflows in generation 4. Generation 6 has 1,458, which is more than 14 lanes' worth.",
+     "check": {
+      "t": "mcq",
+      "q": "Why does a lane that holds 100 moths stay about the same year after year?",
+      "options": [
+       "Each pair has only two young.",
+       "Moths only lay eggs when there is room.",
+       "Most young die before they have young of their own."
+      ],
+      "a": 2,
+      "why": "If every young lived, the lane would overflow in a few generations. It does not, so most young must die. A pair that has only two young is not what we see, because moths lay hundreds of eggs. If you chose the third, remember that eggs are laid whether or not there is room."
+     }
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "Now work out how many of the six young must die for the lane to stay at the same size. Each pair needs to be replaced by one pair. Colour 2 of every 6 young and cross out the other 4. Say what fraction of young lives and what fraction dies. Then ask: if the ones who live are not picked by chance, who lives?",
+     "say": "If only 2 of 6 young live, what is it that decides which 2? What if some young are harder for a bird to see?",
+     "kid": "Colour 2 of every 6 young, and cross out 4. What fraction live? What fraction die?",
+     "adult": false,
+     "parent": "2 of 6 is one-third live and two-thirds die. In real life, far more die. A pair of peppered moths who lay 2,000 eggs need only two to live to replace them, so about 1,998 do not. Darwin did the same sum for elephants. This gap is why the colour of the survivors matters.",
+     "think": "If most young must die, does it matter which ones live?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Passed on or not? Sorting what a body gains from what genes hand down",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you sort ten facts into two piles: features handed down through genes, and changes a body gains in its own life. Only the first kind matters for natural selection.",
+   "materials": [
+    {
+     "item": "two plates or two sheets of paper labelled 'In the genes' and 'Gained in life'",
+     "qty": 2
+    },
+    {
+     "item": "ten small pieces of paper or ten dried beans to sort",
+     "qty": 10
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Sort ten facts, then talk about the facts that are hard to place."
+    }
+   ],
+   "record": "Draw two columns. List the ten facts in the column where you put them. Put a star beside any fact you were unsure about.",
+   "setup": [
+    {
+     "art": "Two plates labelled 'In the genes' and 'Gained in life' with ten slips of paper beside them.",
+     "caption": "1. Label two plates. Put the ten slips in a pile."
+    },
+    {
+     "art": "A child placing a slip on one plate while a parent reads the next fact aloud.",
+     "caption": "2. Read each fact aloud. Place its slip on a plate."
+    },
+    {
+     "art": "The two plates with slips sorted and a few slips placed between them.",
+     "caption": "3. Look at your plates. Put a star on any you found hard."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 3,
+     "do": "Write each fact on its own slip, or read them aloud and drop a bean on a plate. The facts: a dog's tail is cut short, and her puppies are born with full tails. A girl who carries water pots gets strong arms. A peppered moth is born dark. A boy learns to ride a bicycle. A scar from a fall. Brown eyes that run in a family. A parrot learns to say a word. The tall stems of pokkali rice. A female elephant who is born without tusks.",
+     "say": "We will sort ten facts. Which ones can a parent hand down to a young one, and which ones cannot?",
+     "kid": "Get two plates ready. You will hear ten facts.",
+     "adult": false,
+     "parent": "Facts for the 'in the genes' plate: dark moth, brown eyes, pokkali's tall stems, elephant born without tusks. Facts for the 'gained in life' plate: the cut tail, the strong arms, the bicycle, the scar and the parrot's word."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Read the facts one at a time. Ask your child to put each on a plate and say why. Do not correct at once. Ask what they would need to see to be sure.",
+     "say": "Where does this one go? What makes you think so?",
+     "kid": "Put each fact on a plate. Say why you chose that plate.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do puppies of a dog with a cut tail still have full tails?",
+       "good": [
+        "The tail is not changed in her genes, only in her body.",
+        "Genes are copied from parent to young, and a cut does not change them."
+       ]
+      }
+     ],
+     "check": {
+      "t": "mcq",
+      "q": "A bird loses a toe in a fight. Will her chicks be born with a missing toe?",
+      "options": [
+       "No, because the cut did not change her genes.",
+       "Yes, because chicks copy their parent's body.",
+       "Yes, but only if the injury was bad."
+      ],
+      "a": 0,
+      "why": "A change made to the body in life is not written in the genes. Chicks get genes from their parents, and the genes did not change. If you chose yes, you may be thinking of Lamarck's old idea, which tests have not supported for injuries."
+     }
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Talk about one place where scientists are still checking. Some marks on DNA that switch genes on and off can pass to the next generation or two, especially in plants. Ask your child what test could show it.",
+     "say": "Scientists have found that a few marks can pass on. How could you test whether a change in one generation shows in the next?",
+     "kid": "Talk about how you might test a change passing from a parent to young.",
+     "adult": false,
+     "parent": "Epigenetic marks are real and have been shown in plants. How much they matter over many generations is still argued. Lamarck's idea, that a body's gains pass on, was a careful idea in 1809, and part of it survives in this small way.",
+     "think": "Which would you rather test first: a plant or a dog? Why?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The tusk model: when hunters choose, who is left?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you use beads and a die as a model of the elephants of Gorongosa in Mozambique. Ivory hunters took mostly tusked elephants. You see how the group changes.",
+   "materials": [
+    {
+     "item": "32 beads or buttons of one colour for elephants with tusks",
+     "qty": 32
+    },
+    {
+     "item": "8 beads or buttons of another colour for elephants without tusks",
+     "qty": 8
+    },
+    {
+     "item": "a die",
+     "qty": 1
+    },
+    {
+     "item": "a bowl",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make a model herd of 40, let the hunters take elephants by rolling the die, and count who is left. Do it three times."
+    }
+   ],
+   "record": "Make a table with columns for run 1, run 2 and run 3. Write the number of elephants left with tusks and without. Work out the share without tusks each time.",
+   "setup": [
+    {
+     "art": "A bowl with 32 dark beads and 8 pale beads, a die and a notebook.",
+     "caption": "1. Put 32 beads for tusked elephants and 8 for tuskless in the bowl. Both kinds are mixed."
+    },
+    {
+     "art": "A hand taking one bead out and a die showing a number beside the bowl.",
+     "caption": "2. Take each bead out and roll the die. Follow the rule for its kind."
+    },
+    {
+     "art": "Two small piles of beads, one dark and one pale, with a table of counts.",
+     "caption": "3. Count the beads who are left in each pile and work out the share."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Put 32 beads of one colour and 8 of another colour in the bowl. The first colour is elephants with tusks. The second is elephants without tusks. In the real herd before the war, about 18 out of 100 females had no tusks. So 8 in 40 is a close model.",
+     "say": "This is a model of a herd of elephants. Most have tusks and a few do not. Which ones will ivory hunters want?",
+     "kid": "Put the 40 beads in the bowl. Dark beads have tusks. Pale beads have none.",
+     "adult": false,
+     "parent": "This is a model, with numbers chosen to make the sums easy. It is not the real count. The herd in Gorongosa lost about 9 in 10 elephants in a war between 1977 and 1992."
+    },
+    {
+     "id": "a3s2",
+     "mins": 12,
+     "do": "Take the beads out one at a time and roll the die for each. For an elephant with tusks, the hunters take her unless the roll is 1. So she is left only if you roll a 1. For an elephant without tusks, the hunters take her on a roll of 1, 2 or 3. She is left on 4, 5 or 6. Put taken beads in the bowl and left beads on the table. Count what is left of each kind. Do three runs, putting all 40 beads back each time.",
+     "say": "Hunters want ivory. So which beads will be taken more often? Which will be left more often?",
+     "kid": "Take each bead out. Roll the die. Follow the rule. Do three runs.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which kind is left more often, compared with how many there were at the start?",
+       "good": [
+        "The ones without tusks, because the hunters do not want them as much.",
+        "The share without tusks goes up even though fewer are left in all."
+       ]
+      }
+     ],
+     "parent": "Most runs leave about 5 beads with tusks and about 4 without. So the share of tuskless beads goes from about 1 in 5 to near 2 in 5. A single run can differ a lot, which is why we do three. If a run leaves fewer than 5 beads, still count the share."
+    },
+    {
+     "id": "a3s3",
+     "mins": 8,
+     "do": "For each run, divide the beads left without tusks by all the beads left. Say it as 'about so many in 10'. Compare with the start, which was 2 in 10. Then say: elephants without tusks are born to mothers without tusks. In the real herd, their daughters are more often without tusks too. After the war, about half of the females who were left had no tusks.",
+     "say": "The hunters did not mean to change the herd. What did they change?",
+     "kid": "Work out the share without tusks for each run. Compare with 2 in 10 at the start.",
+     "adult": false,
+     "parent": "Tusklessness is inherited. In Gorongosa, tuskless females were about 18 out of 100 before the war and about half among the survivors. The model shows the direction and the model is not the real number. The model cannot tell us how many elephants were hunted from each family, or how the herd is doing today.",
+     "think": "People did not choose which elephants had young. Who did?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A week of different-ness: how alike are the members of one kind?",
+   "days": 6,
+   "mins": 75,
+   "context": "In this project you look at one group of living beings near you for six days and record the ways they differ. You find out how much variation there is inside one species.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils for a bar graph",
+     "qty": 1
+    },
+    {
+     "item": "a ruler (only if you choose the leaf backup)",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose the group to watch. Draw the table for the features to count."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Count for 10 minutes at the same time and place. Fill in the table."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Count again at the same time and place."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Count again."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Count again."
+    },
+    {
+     "day": 6,
+     "mins": 20,
+     "what": "Add up the counts, draw a bar graph and write what you found."
+    }
+   ],
+   "record": "A table with a column for each feature, such as colour, and a row for each day. A bar graph at the end showing how many of each kind you saw.",
+   "setup": [
+    {
+     "art": "A child at a window with a notebook, looking at pigeons on a ledge.",
+     "caption": "1. Choose a group you can see every day, such as pigeons from a window."
+    },
+    {
+     "art": "A table with the days down the side and the colours across the top, with tally marks in a few boxes.",
+     "caption": "2. Make a tally table with the features you will count."
+    },
+    {
+     "art": "A bar graph with five coloured bars, one for each colour of pigeon.",
+     "caption": "3. On day 6, add up the tallies and draw a bar graph."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose one group of living beings that you can see every day for about 10 minutes. Pigeons on a ledge, crows on a wire, street dogs in a lane or ants on a path all work. If you do not have these, use a plant. Take 20 leaves from one neem, hibiscus or money plant, a few each day from low branches. Measure each leaf's length in centimetres. Draw a tally table with a column for each feature you will count, such as colour or size.",
+     "say": "Look closely at one group. In what ways are they all alike? In what ways are they different?",
+     "kid": "Choose a group of animals or one plant. Draw a table for the features you will count.",
+     "adult": false,
+     "parent": "Pigeons in Indian towns come in grey, white, brown, black and chequered patterns. Never touch wild birds or street animals, and watch from a distance. If you cannot see a group every day, use the leaf backup, which works anywhere there is a plant."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "At the same time each day, spend 10 minutes counting the group. Make a tally mark for each one you see, in the column for the colour or size. If you miss a day, count on the next day, and do not count twice in one day. You need at least 3 counts.",
+     "say": "Count how many are of each kind. Does it look the same as yesterday?",
+     "kid": "Count for 10 minutes. Make a tally mark for each one you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What features differ most within the group?",
+       "good": [
+        "Colour or size shows the biggest difference.",
+        "Some features, such as the number of legs, are the same for all."
+       ]
+      }
+     ],
+     "parent": "Days 2 to 5 follow the same steps. If it rains and no birds come, use the leaf backup for that day or skip it. A missed day does not spoil the project. Three counts are enough to see a pattern."
+    },
+    {
+     "id": "p1s3",
+     "mins": 30,
+     "do": "Count again on day 3, day 4 and day 5, in the same way and at the same time. Write the number beside each tally.",
+     "say": "Is the group the same each day, or do the numbers change?",
+     "kid": "Count again on days 3, 4 and 5.",
+     "adult": false,
+     "parent": "Counts will differ from day to day because different individuals pass by. The pattern is what matters, not the exact numbers."
+    },
+    {
+     "id": "p1s4",
+     "mins": 20,
+     "do": "On day 6, add up the tallies for each feature. Draw a bar graph with one bar for each kind. Then ask: if a hawk took the most easily seen ones from this group over many years, which kind would be left? Do you need to know whether the features pass to the young, to say what would change?",
+     "say": "Which kind is the most common in your group? Which is the least common? What would have to be true for a hawk to change the group?",
+     "kid": "Add up the tallies. Draw a bar graph. Write what you found.",
+     "adult": false,
+     "parent": "Nobody has measured here whether the colours pass from parent to young. For some pigeon colours, this is known. For natural selection to act, a feature must be inherited, so you cannot tell from counting alone. That is a good thing to say out loud.",
+     "think": "You counted differences. What else would you need to know to say natural selection is happening in this group?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Hide a paper moth: design a camouflage that a hunter cannot find in ten seconds",
+   "mins": 30,
+   "context": "In this design problem you make a paper moth that is as hard as possible to find on a patch of background at home. You find out how living beings can be shaped by who finds them.",
+   "problem": "Make a paper moth no wider than 3 centimetres that two people looking for 10 seconds find as rarely as possible on a background you choose. There is more than one good answer.",
+   "constraints": [
+    "The moth must lie flat in plain view. It cannot be hidden under or behind anything.",
+    "Use only paper, a pencil, coloured pens and scissors with rounded tips.",
+    "The hunter searches for 10 seconds and is not told where to look.",
+    "Test each design with at least 5 hunts, using different hunters or different starting looks."
+   ],
+   "materials": [
+    "a patterned background such as a printed cloth, a mat, a magazine page, a floor tile or a patch of wall",
+    "coloured paper, a pencil, coloured pens",
+    "scissors with rounded tips",
+    "a timer or clock with a seconds hand",
+    "paper to write the results"
+   ],
+   "setup": [
+    {
+     "art": "A plain white paper moth on a patterned printed cloth, easy to see.",
+     "caption": "1. Choose a background. Put a plain paper moth on it. Time how long a hunter takes to find the moth."
+    },
+    {
+     "art": "Three paper moths with different designs, one a match of the cloth's colour, one with stripes and one with jagged edges.",
+     "caption": "2. Make three more moths, each with a different idea for hiding."
+    },
+    {
+     "art": "A scoreboard showing how many seconds each moth lasted before being found.",
+     "caption": "3. Test each moth, keep the best, and copy it with small changes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 5,
+     "do": "Choose the background. Draw and cut one plain white paper moth and place it on the background. A hunter looks for 10 seconds. Write if the hunter found it, and how long it took.",
+     "say": "A plain white moth on a printed cloth. Do you think the hunter will find it quickly?",
+     "kid": "Choose a background. Make one plain white moth. Time how long the hunter takes to find it.",
+     "adult": false,
+     "parent": "Try to choose a background that has a pattern, such as a floral dupatta, a kolam-patterned mat or a page of small print. A plain background is too easy."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 8,
+     "do": "Try the usual solutions. Colour a moth to match the main colour of the background. Cut one from a spare corner of the background if you can, such as from the same magazine page. Test each one 5 times and write the results.",
+     "say": "What is the first idea you would try to hide a moth?",
+     "kid": "Try the usual ideas. Test each one 5 times. Write how many hunts found it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which idea hid the moth best?",
+       "good": [
+        "The one that copied the colour and pattern of the background best.",
+        "The one cut from the background itself, if you tried that."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try creative ideas. Break the moth's outline with stripes or jagged edges so it looks like part of the pattern. Copy a small piece of the background's pattern on the moth's wings. Make the moth a leaf shape or any shape that appears in the pattern. Test each one 5 times.",
+     "say": "What if the moth's edge looked like part of the pattern? What if its shape was one that is already there?",
+     "kid": "Try two creative ideas. Test each one 5 times.",
+     "adult": false,
+     "parent": "Many camouflaged animals use colours that break up their outline. A speckled moth on lichen is nearly invisible because the speckles look like the lichen."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 7,
+     "do": "Now do one round of 'selection'. Lay out the best two moths so far. Make four new moths, each one a copy of the best, but with one small random change in colour, pattern or shape. Test all six and keep the best one. Say how this is like the way engineers use evolutionary algorithms.",
+     "say": "In this round, who chose which moth was kept?",
+     "kid": "Make four copies of your best moth with small changes. Test all six. Keep the best.",
+     "adult": false,
+     "parent": "Evolutionary algorithms work this way: make many varied designs, test, keep the best, copy with small changes, and repeat. You just did one round. NASA used thousands of rounds for an antenna in 2006.",
+     "think": "Your changes were random, and the test was not. Which one made the moth better hidden?"
+    }
+   ],
+   "general": [
+    "Colour the moth to match the main colour of the background.",
+    "Cut the moth from a spare piece of the background material.",
+    "Make the moth very small so a hunter might miss it."
+   ],
+   "creative": [
+    "Break the outline with stripes or jagged edges that look like part of the pattern.",
+    "Copy a piece of the background's pattern on the wings, so the moth seems to be made of it.",
+    "Run a small selection game: make many random designs, test them, keep the best and copy them with changes."
+   ],
+   "your_turn": "Invent your own way to hide a paper moth, using only things on the list. Test it five times. Write one sentence about what made it hard to see."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Variation, passing on and the three needs (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks three things. Can you say what natural selection needs? Can you tell what is handed down from what is gained? Can you follow how a colour becomes common?",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which one shows variation within one species?",
+     "opts": [
+      "A crow and a sparrow, with different beaks",
+      "Five crows in one yard, with beaks of slightly different lengths",
+      "One crow in the morning and the same crow at night"
+     ],
+     "a": 1,
+     "why": "Variation means differences between members of the same kind. A crow and a sparrow are two species, and one crow at two times is the same member.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A cat who loses part of her tail in a fight will have kittens with shorter tails.",
+     "a": false,
+     "why": "A cut changes the body and does not change the genes. Kittens get their genes from their parents, so the kittens are born with full tails.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Natural selection needs differences, passing on to young, and so many young that most do not ____.",
+     "a": [
+      "live",
+      "survive"
+     ],
+     "why": "If every young lived, nobody would be left out, and no difference could help one living being leave more young than another.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "Each pair has 4 young and all live. Start with 1 pair. How many beetles in generation 4?",
+     "a": "32",
+     "why": "Each generation doubles: 2, 4, 8, 16, 32. So 2 × 2 × 2 × 2 × 2 = 32. A lane could not hold this for long, which shows why most young must die.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "What does camouflage do for a moth resting on a tree?",
+     "opts": [
+      "Makes the moth hard for a bird to see against the bark",
+      "Makes the moth taste bad to birds",
+      "Lets the moth change colour in a day"
+     ],
+     "a": 0,
+     "why": "Camouflage is a colour or pattern that matches the background, so a hunter who hunts by sight misses the moth. Moths do not change colour to match, and taste is a different protection.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of the peppered moth story in the order they happened.",
+     "a": [
+      "Coal smoke blackens the tree bark",
+      "Pale moths stand out and birds eat more of them",
+      "Dark moths live longer and have more young",
+      "Dark moths become the most common"
+     ],
+     "why": "Each step causes the next. The change in the trees comes first, then who is seen, who lives, and who has young.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one: is it handed down in the genes, or gained in life?",
+     "cats": [
+      "Handed down in the genes",
+      "Gained in life"
+     ],
+     "items": [
+      [
+       "Curly hair that runs in a family",
+       "Handed down in the genes"
+      ],
+      [
+       "A boy's tanned skin after a summer outdoors",
+       "Gained in life"
+      ],
+      [
+       "The dark wings of a moth born to dark parents",
+       "Handed down in the genes"
+      ],
+      [
+       "A bird learns to open a milk bottle top",
+       "Gained in life"
+      ],
+      [
+       "A leg that healed crooked after a fall",
+       "Gained in life"
+      ]
+     ],
+     "a": "as given",
+     "why": "A feature can be handed down only if it is in the genes. Tanned skin, a learned trick and an old injury come from what happened to one body.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each case to the kind of selection it shows.",
+     "pairs": [
+      [
+       "A farmer keeps seed from her tallest millet",
+       "Selection by people"
+      ],
+      [
+       "Birds eat pale moths on a sooty trunk",
+       "Natural selection"
+      ],
+      [
+       "A peahen chooses a long-tailed peacock",
+       "Sexual selection"
+      ],
+      [
+       "A computer keeps the best antenna design",
+       "Selection by a design method"
+      ]
+     ],
+     "a": "as given",
+     "why": "In each case something chooses who has young. A person, a bird's eye, a peahen or a computer test can all do the choosing.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Each crow pair raises several chicks a year, yet the lane never fills with crows. Why not?",
+     "a": "A good answer says that most chicks die before they have young of their own, because food and places are limited. It may add that this leaves room for the ones who live, and that who lives is not always chance.",
+     "why": "Natural selection starts from this gap between how many are born and how many live.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A mutation appears in a living being because the living being needs it.",
+     "a": false,
+     "why": "A mutation is a change in DNA that happens by chance. The first dark peppered moth was born years before the soot made dark wings useful.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Is natural selection a climb towards better and higher forms?",
+     "views": [
+      {
+       "who": "Many people, in books and cartoons",
+       "says": "Evolution climbs from simple to complex, always upwards."
+      },
+      {
+       "who": "Most biologists today",
+       "says": "Selection fits a group to the place they live in now. It can undo its own work when the place changes."
+      }
+     ],
+     "ask": "Which view fits the peppered moths, who went dark and then pale? What would you need to know to call a moth better?",
+     "a": "Answers vary. A strong answer says the moths went one way and then back, so there was no climb. 'Better' needs a place, as dark was better on sooty bark and worse on clean bark.",
+     "why": "The moth record shows a change in both directions, so 'better' depends on the place and the years.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which would make a test of the moth idea stronger?",
+     "opts": [
+      "Running it in one sooty wood many times",
+      "Asking people which moth they like best",
+      "Running it in a sooty wood and in a clean wood"
+     ],
+     "a": 2,
+     "why": "If the idea is right, the result should reverse between the two woods. One wood alone could be a fluke. What people like says nothing about what birds find.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a pale trunk and a sooty trunk, each with a pale and a dark moth. Circle what a bird sees first.",
+     "a": "Two trunks. On the pale trunk, the dark moth is circled. On the sooty trunk, the pale moth is circled.",
+     "why": "The same moth is easy to see on one trunk and hard on the other, so the background decides.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which one is natural selection happening now?",
+     "opts": [
+      "A dog learns to sit",
+      "Bacteria left alive after a medicine multiply",
+      "A tree grows taller in the sun"
+     ],
+     "a": 1,
+     "why": "Only some bacteria can survive the medicine, they have young like themselves, and the group changes. A learned trick or growth in one life is not handed down.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out? Thick hill coat, dark wings on sooty bark, strong arms from carrying water, long legs of a wader.",
+     "a": "Strong arms from carrying water pots, because the arms are gained in one life and are not handed down. The others are features that natural selection shaped over many generations.",
+     "why": "Only inherited features can be selected over generations.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Sums, tests and credit (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet checks that you can follow selection with numbers, say how a test was made stronger, and weigh who gets credit for an idea.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Only the 2 slowest of 100 tadpoles live. If speed is inherited, what happens to the next frogs' average speed?",
+     "opts": [
+      "It stays the same, because speed is chance",
+      "It goes up, because the fast ones died",
+      "It goes down, because the slow ones are the parents"
+     ],
+     "a": 2,
+     "why": "Only the survivors have young, so their features fill the next generation. If speed is inherited, slow parents give slower young on average. Fast ones dying does not make the next group fast.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "80 pale and 20 dark moths. Birds eat 20 pale and 10 dark. What fraction of the survivors are dark?",
+     "a": "1 in 7 (10 out of 70)",
+     "why": "Left: 60 pale and 10 dark, which is 70 moths. 10 out of 70 is 1 in 7. Before, dark moths were 20 out of 100, which is 1 in 5. So dark moths became rarer.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "For every 3 dark moths that live, about 2 pale moths live. If 30 dark live, about ____ pale live.",
+     "a": [
+      "20"
+     ],
+     "why": "3 dark to 2 pale is the same as 30 dark to 20 pale, because 30 is 10 times 3 and 20 is 10 times 2.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "The dark-wing mutation happened in about 1819, before the soot. Why does that matter?",
+     "opts": [
+      "Selection can only choose among differences that already exist",
+      "The moths knew the soot was coming",
+      "Mutations only happen in dirty air"
+     ],
+     "a": 0,
+     "why": "The dark colour was already there, by chance, when soot made it useful. Selection did not make it. If you chose the second, remember that mutations happen in clean air too.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "After clean air returned, birds began to prefer eating dark moths.",
+     "a": false,
+     "why": "The birds did not change. They still eat the moths they can see. The bark got paler, so dark moths became the easy ones to see.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Critics said Kettlewell's moths rested low on trunks, which is not where wild moths rest. Which fix answers this?",
+     "opts": [
+      "Release the moths in the dark and not look",
+      "Let the moths choose where to rest, as Majerus did",
+      "Use twice as many moths in the same way"
+     ],
+     "a": 1,
+     "why": "The weak spot was where the moths rested. A better test removes that fault. More moths in the same set-up repeats the fault.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Darwin waited twenty years to publish. Wallace wrote his idea in days. Give one gain and one risk of waiting.",
+     "a": "A good answer gives a gain, such as more evidence. It also gives a risk, such as losing credit.",
+     "why": "Both ways trade care for speed, so neither is simply right.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each case to what did the choosing.",
+     "pairs": [
+      [
+       "Rajapalayam dogs of Tamil Nadu",
+       "People who bred them for a job"
+      ],
+      [
+       "Tuskless elephants in Gorongosa",
+       "Ivory hunting left them alive more often"
+      ],
+      [
+       "The NASA ST5 antenna",
+       "A computer that tested many designs"
+      ],
+      [
+       "Lenski's flasks of bacteria",
+       "Many generations in the same flasks"
+      ]
+     ],
+     "a": "as given",
+     "why": "In each case something decides who leaves more young: people, hunters, a computer's test or the flask itself.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one: can natural selection do it, or not?",
+     "cats": [
+      "Natural selection can",
+      "Natural selection cannot"
+     ],
+     "items": [
+      [
+       "Favour a colour that is already in the group",
+       "Natural selection can"
+      ],
+      [
+       "Make a new colour because the group needs it",
+       "Natural selection cannot"
+      ],
+      [
+       "Keep a feature for a need a hundred years away",
+       "Natural selection cannot"
+      ],
+      [
+       "Change a group in under fifty generations when the pressure is strong",
+       "Natural selection can"
+      ]
+     ],
+     "a": "as given",
+     "why": "Selection works on what exists now. It cannot plan, and it cannot supply what is missing.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Who should get the credit for the idea of natural selection?",
+     "views": [
+      {
+       "who": "Darwin's friends Lyell and Hooker",
+       "says": "Reading both papers together was fair. Darwin had the idea first and could prove it with dated letters."
+      },
+      {
+       "who": "Some later historians",
+       "says": "Wallace was not asked first, and he had less money and fewer powerful friends. Darwin was protected first."
+      },
+      {
+       "who": "Wallace himself",
+       "says": "He was pleased with how it was done, and he called the idea Darwin's."
+      }
+     ],
+     "ask": "Whose view do you find most convincing, and what would you want to check?",
+     "a": "Answers vary. A strong answer picks a view and names evidence, such as Darwin's notes of 1842 and 1844, or Wallace's own words.",
+     "why": "A fair answer weighs the same facts in different ways. Wallace's own view counts, and so do the facts about money and friends.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A farmer sprays a field and 99 out of 100 beetles die. The next year the same spray kills fewer. Why?",
+     "opts": [
+      "Beetles learn to dislike the spray",
+      "The spray gets weaker each year",
+      "The survivors could cope, and their young are like them"
+     ],
+     "a": 2,
+     "why": "The few who survived passed on whatever let them survive. Beetles do not decide to change, and a spray does not weaken by itself.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of an evolutionary algorithm in order.",
+     "a": [
+      "Make many random designs",
+      "Test every design",
+      "Keep the best ones",
+      "Copy the best with small random changes",
+      "Repeat from the testing step"
+     ],
+     "why": "The method has the same three things as natural selection: variety, copying and a test that some designs pass better.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Graph the share of dark moths over 100 years: 50 years of soot, then 50 of clean air.",
+     "a": "A line that rises through the sooty years and then falls through the clean years.",
+     "why": "The share follows the trees, first up and then down.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "White hares hide in snow, not on bare soil. If snow melts earlier, what happens to their share over time, and why?",
+     "a": "A good answer says white hares are seen more, so fewer have young, and the share of white hares falls if the colour is inherited. It may say that it takes many generations.",
+     "why": "This is the same idea as the moths, with snow instead of bark.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A test in two opposite woods, with results that reverse as predicted, is stronger than one wood alone.",
+     "a": true,
+     "why": "Opposite results in opposite places fit the idea and are hard to explain by a fluke. One place could be an accident.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Fitness, doubt and the limits of the idea (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet pushes you to use the idea in new places, find weak points in a test, and say what is still unknown.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "All 50 pond beetles have identical genes for speed. A hunter eats the slowest each year. Does speed change?",
+     "opts": [
+      "Yes, because the slowest are eaten",
+      "No, because there is no difference to choose between",
+      "Yes, but only after a hundred years"
+     ],
+     "a": 1,
+     "why": "Selection needs variation. If every beetle has the same speed gene, taking some out leaves the same group. A new gene would first have to arise by chance.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "20 dark and 80 pale moths. Half the pale and three-quarters of the dark live. What fraction of survivors is dark?",
+     "a": "3 in 11",
+     "why": "Dark: 20 × 3 ÷ 4 = 15. Pale: 80 ÷ 2 = 40. Together 55. Dark moths are 15 out of 55, which is 3 in 11 or about 27 out of 100, up from 20 out of 100.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Stressed bacteria make more of every kind of mutation, not only useful ones. Why does this support 'mutations come by chance'?",
+     "a": "A good answer says stressed cells raise the rate of all mutations, so the useful ones appear by chance among many harmful ones. The cell does not pick the useful change.",
+     "why": "The raised rate is not aimed at a need. Selection then keeps the useful ones.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Does natural selection act on genes, on single animals, or on whole groups?",
+     "views": [
+      {
+       "who": "W. D. Hamilton and Richard Dawkins",
+       "says": "Follow the gene. A gene for helping relatives spreads, because relatives carry copies of it."
+      },
+      {
+       "who": "David Sloan Wilson and E. O. Wilson",
+       "says": "Groups of helpers do better than groups of non-helpers, so selection also acts between groups."
+      },
+      {
+       "who": "Peter Kropotkin",
+       "says": "Helping is as much a part of survival as competing. British writers saw only the fight."
+      }
+     ],
+     "ask": "A worker bee dies stinging a bear and never has young. Which view explains her best, and what test might separate the views?",
+     "a": "Answers vary. A strong answer says the gene view counts the relatives' copies and the group view counts the hive. A test is hard because the sums can match.",
+     "why": "Scientists disagree about which description is the real cause, and some sums work either way.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A study released 4,864 moths in a garden where trees are clean, and watched birds. Which claim does it support most?",
+     "opts": [
+      "Moths turn pale when trees are clean",
+      "Dark moths are always worse",
+      "Birds took more dark moths on clean trees"
+     ],
+     "a": 2,
+     "why": "The study measured who birds took. It did not show that moths change their own colour. Dark moths were worse on clean trees and better on sooty ones.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Antibiotics make bacteria become resistant on purpose.",
+     "a": false,
+     "why": "The medicine does not make bacteria change. Bacteria who can already survive the medicine are left to multiply, and the group changes.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each doubt about the moth story to the check that answered it.",
+     "pairs": [
+      [
+       "Kettlewell released moths by day, in large numbers",
+       "Majerus let moths choose their own resting places for seven years"
+      ],
+      [
+       "Textbook photos showed dead moths pinned to trunks",
+       "Collectors' records and the reversal after clean-air laws do not use those photos"
+      ],
+      [
+       "Someone suggested the results were faked",
+       "No sign of faking was found, and later tests went the same way"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each doubt was handled by a new check. The idea was kept because other kinds of evidence also pointed the same way.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "'Survival of the fittest' is sometimes read as 'the strongest win'. Which is a better reading?",
+     "opts": [
+      "Those who fit their place leave more young",
+      "Bigger animals always win",
+      "Fighting is the only way to live"
+     ],
+     "a": 0,
+     "why": "Fit means matching a place, as dark wings matched sooty bark. Strength is only one way to fit, and helping is as common as fighting.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw three generations of moths on a sooty tree. Show one dark moth born by mutation, and who lives.",
+     "a": "A tree with one pair at the top and young below. One dark young is born by chance and marked as living. Pale cousins are marked as eaten.",
+     "why": "The dark colour arrives by chance, and the tree decides who lives.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Your ancestors lived in places now gone. Name one thing in life today that may not fit that history, and why.",
+     "a": "A good answer names something such as easy sugar, long hours of sitting, or lights at night. It says this was rare for the ancestors.",
+     "why": "This is an idea, not a measured fact for every case, and a strong answer says so.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one: do people choose the parents, or does nobody choose?",
+     "cats": [
+      "People choose the parents",
+      "Nobody chooses"
+     ],
+     "items": [
+      [
+       "A farmer in Odisha saves seed from her best rice",
+       "People choose the parents"
+      ],
+      [
+       "Birds find pale moths easily on a sooty trunk",
+       "Nobody chooses"
+      ],
+      [
+       "A research station crosses ragi plants and keeps the best seedlings",
+       "People choose the parents"
+      ],
+      [
+       "Grass with deep roots sets more seed in a dry year",
+       "Nobody chooses"
+      ]
+     ],
+     "a": "as given",
+     "why": "If a person decides which plants have young, it is selection by people. If the place decides, nobody is choosing.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out? A seed saver picking rice, a pigeon breeder picking fast birds, birds eating pale moths, a dog breeder.",
+     "a": "Birds eating pale moths, because nobody chooses the parents. In the other three a person decides.",
+     "why": "Natural selection has no chooser, while artificial selection does.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Dark wings helped a moth just as much on pale bark in 1500 CE as on sooty bark in 1850 CE.",
+     "a": false,
+     "why": "On pale bark the dark moth stands out and is eaten. The same colour is helpful on sooty bark. A feature is helpful or harmful only with a place.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "Natural selection can only work on variation that is already ____.",
+     "a": [
+      "there",
+      "present",
+      "in the group"
+     ],
+     "why": "It cannot supply a feature that does not yet exist. It can only sort what chance has already made.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Some say Darwin deserves most credit, others say Wallace was ignored. What would you check before deciding?",
+     "a": "A good answer asks for dates of letters, who had written the idea first, how each man was treated, and what each man said himself.",
+     "why": "A fair answer separates facts from feelings and checks sources.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Frogs in a pond differ in speed, and speed is inherited. Every tadpole lives. Will natural selection change them?",
+   "opts": [
+    "Yes. The faster frogs always win",
+    "No. If every young lives, no difference helps anyone leave more young",
+    "Yes, but only after a hundred years"
+   ],
+   "a": 1,
+   "why": "Natural selection needs more young than can live. If nobody is left out, nobody leaves more young than anyone else. The idea that faster frogs always win leaves out the lives of all the others.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A factory blackens the bark near a village. Grey and black moths rest there. After twenty years, which is likely?",
+   "opts": [
+    "More black moths, because birds find grey ones more easily",
+    "More grey moths, because grey moths were here first",
+    "Every moth has turned black in their own life"
+   ],
+   "a": 0,
+   "why": "Birds see the grey moths and eat them. The black moths live and have young. If you chose the third, remember that moths do not change colour in a day. The change is in who is left.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says: 'The moths needed to be dark, so they became dark.' What is the best reply?",
+   "opts": [
+    "Moths can change colour when they feel danger",
+    "Dark moths were made by the factories",
+    "Dark came by chance, and soot changed who lived"
+   ],
+   "a": 2,
+   "why": "A mutation happens by chance, years before it is useful. Soot only changed which moths were seen. The idea that moths change on purpose has not been found in tests.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Two fruit bats of the same species differ in size. Which feature can natural selection act on over many generations?",
+   "opts": [
+    "One the bat gains by flying a lot",
+    "One that is passed on in the genes",
+    "One the bat learns from a friend"
+   ],
+   "a": 1,
+   "why": "Only features in the genes are copied to the young. Strong wings gained from use, or a trick learned, are not in the genes.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A newspaper says the moth story is a fraud, so natural selection is not real. Which reply is best?",
+   "opts": [
+    "The reversal after clean-air laws does not depend on that one test",
+    "One bad test means the whole idea is wrong",
+    "The newspaper has to be right"
+   ],
+   "a": 0,
+   "why": "Many kinds of evidence point the same way, including collectors' records. One flawed test can be fixed without throwing out the rest.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why was it a good idea for a scientist to redo the moth test with moths that chose their own resting places?",
+   "opts": [
+    "The first test must have been faked",
+    "Moths are too small to test once",
+    "Others redoing the test better makes it more trusted"
+   ],
+   "a": 2,
+   "why": "The first test had weak spots. A better design can remove them. The better test found the same direction of result, so the trust grew.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Someone says Darwin stole Wallace's idea. Which evidence best argues against that?",
+   "opts": [
+    "Wallace was born in Wales",
+    "Darwin's notes of 1842 and 1844 came before the letter",
+    "Darwin was very famous"
+   ],
+   "a": 1,
+   "why": "Dated notes made before the letter show the idea was Darwin's own as well. Where each man was born, or how famous he was, does not show who thought of it first.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A farmer saves seed only from rice that stood through a flood. Years later, more of her rice stands. What is this?",
+   "opts": [
+    "Selection by a person who chooses the parents",
+    "Natural selection, because no one chooses",
+    "Plants changing in their own life because they tried"
+   ],
+   "a": 0,
+   "why": "A person decided which plants had young, so this is artificial selection. The plants did not try to change. The seed from the survivors carried the feature on.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why do doctors ask people not to take antibiotics they do not need?",
+   "opts": [
+    "The medicine stops working on the body",
+    "Bacteria learn to like the medicine",
+    "Bacteria who survive each medicine are left to multiply"
+   ],
+   "a": 2,
+   "why": "Each time the medicine is used, only bacteria who can survive the medicine are left to have young. Using it when not needed gives them more chances.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A tall rice thrives in flooded fields but falls over in wind on a dry hill. What does this show?",
+   "opts": [
+    "A feature that helps in one place can harm in another",
+    "Tall rice is the best rice everywhere",
+    "Tall rice is always weak"
+   ],
+   "a": 0,
+   "why": "A feature helps or harms only in a place. Dark wings were helpful on sooty bark and harmful on clean bark.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which statement about the peppered moth record is the best reading?",
+   "opts": [
+    "Dark moths were always the better kind",
+    "Dark moths were helpful on sooty trees and harmful on clean ones",
+    "Pale moths were stronger than dark ones"
+   ],
+   "a": 1,
+   "why": "The moths did not change. The trees did. The same colour was a help and then a harm.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A tree drops 200 seeds in a lane, and only 2 grow into plants. What does this suggest?",
+   "opts": [
+    "Most young die, so who lives could matter",
+    "Seeds do not matter",
+    "Every seed has a good chance"
+   ],
+   "a": 0,
+   "why": "If nearly all die, any small difference that helps could decide who is left. If every seed lived, the lane would be full.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A scientist says dark moths became common because they 'tried' to hide. What would you test to check this?",
+   "opts": [
+    "Whether moths feel afraid",
+    "Whether moths like dark places",
+    "Whether dark is in the genes and came before soot"
+   ],
+   "a": 2,
+   "why": "The idea can be tested by breeding moths and by reading DNA. The DNA showed the dark change was there years before it was useful.",
+   "outcome": 2
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A wood has 40 pale moths and 60 dark moths. In a sooty year, 3 of every 4 dark moths live and 2 of every 4 pale moths live. How many of each live? What share of the moths left are dark?",
+   "answer": "20 pale and 45 dark live. Dark moths are 45 of 65, which is 9 in every 13, or about 69 out of 100, up from 60 out of 100.",
+   "explain": "Pale: 40 × 2 ÷ 4 = 20. Dark: 60 × 3 ÷ 4 = 45. All left: 20 + 45 = 65. The dark share is 45 ÷ 65 = 9 ÷ 13, about 0.69. The share went up from 60 out of 100 although nobody changed colour.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem uses the same kind of sum as the Two Barks Test, where you worked out a new share from the moths who were left.",
+   "why_maths": "Fractions of each colour that live, and then the share of those who are left, are the sums by which natural selection is measured."
+  },
+  {
+   "problem": "A female peppered moth lays about 2,000 eggs. For the number of moths to stay the same, only 2 of her young need to live to have young. What fraction of her eggs live? How many in every 1,000 live?",
+   "answer": "2 in 2,000, which is 1 in 1,000. So 1 in every 1,000 lives.",
+   "explain": "2 ÷ 2,000 = 1 ÷ 1,000. So out of 2,000 young, 1,998 die. The few who live are the ones who were not eaten, found food and had young.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "a1",
+   "context": "This problem uses the idea from the pair-and-lane activity, that nearly all young must die for the number to stay steady.",
+   "why_maths": "A small fraction who live shows how strong the filter of survival is, and why a small difference can matter."
+  },
+  {
+   "problem": "Near Liverpool, dark peppered moths fell from over 90 in every 100 in 1959 to under 10 in every 100 in the early 2000s. How many times smaller is the share? Draw both as bars of 100 squares.",
+   "answer": "About 9 times smaller or more, since 90 ÷ 10 = 9.",
+   "explain": "90 ÷ 10 = 9. The share is at least 9 times smaller. The bars show 90 dark squares and then 10 dark squares or fewer.",
+   "math_unit": "math.data.line-graphs.L4",
+   "context": "This problem uses the real record of the reversal after the clean-air laws.",
+   "why_maths": "Comparing two shares as a ratio shows how big a change is, which a bare pair of numbers does not."
+  }
+ ],
+ "applications": [
+  "Doctors ask people not to take antibiotics they do not need, and to finish a prescribed course. Each time a medicine is used, the bacteria who can survive the medicine are left to multiply, so the medicine can stop working. Look at a strip of antibiotic tablets with a grown-up and read the instructions on it.",
+  "Seed keepers save and swap old kinds of rice. Debal Deb in Odisha grows more than a thousand old kinds each year. Pokkali rice in Kerala grows tall in salty flooded fields. Each kind was shaped by farmers who chose seed over many seasons.",
+  "Dog breeds of India were each shaped by local people who kept the dogs that did a job well. The Rajapalayam and Chippiparai come from Tamil Nadu and the Mudhol hound from Karnataka. Look at a dog in your lane and ask what job the ancestors did.",
+  "Farmers who spray a field year after year find that the same spray kills fewer pests, because those who survive each spray have the young. This is why some farmers mix methods, with crop changes, traps and sprays used less often.",
+  "Plant breeders at India's farm research stations cross rice, ragi and other crops and keep the best seedlings each season. Ask a farmer or a seed shop which kind of rice is grown nearby and why.",
+  "Engineers use evolutionary algorithms, which copy the three needs of selection, to design things. NASA used one in 2006 to find the shape of a small antenna. The same method is used for aircraft parts and timetables.",
+  "Scientists such as Frances Arnold, who won a Nobel Prize in 2018, use directed evolution. They make many changed copies of an enzyme, keep those that do a new job best, and repeat. Some detergents and medicines are made this way."
+ ],
+ "spotted": [
+  {
+   "text": "On a walk to school, look closely at a tree trunk or a compound wall. Find a lizard, gecko or insect resting on the wall or trunk. Notice how long you took to see them and whether their colour matches the surface.",
+   "art": "A grey-brown gecko almost invisible on a weathered wall in afternoon light."
+  },
+  {
+   "text": "At the vegetable market, look at a heap of brinjals or green chillies. Notice that no two are the same size or shade. Ask the seller which ones she keeps for seed, and why.",
+   "art": "A heap of purple brinjals of different sizes with one set apart in a basket."
+  },
+  {
+   "text": "Watch crows or pigeons from a window for five minutes. Look for small differences between birds, such as the length of the beak or the pattern of the feathers.",
+   "art": "Several pigeons on a ledge, each with slightly different feather patterns."
+  },
+  {
+   "text": "At a rice shop, look at the different kinds in the sacks: sona masuri, ponni, red rice and basmati. Notice the grain length and colour, and ask which place each kind comes from.",
+   "art": "Four open sacks of rice in a shop, each with grains of a different length and colour."
+  },
+  {
+   "text": "Look at a litter of puppies or kittens if you meet one in a safe place. Notice that no two have exactly the same patches, though they have the same mother.",
+   "art": "A mother cat and four kittens with different coat patterns."
+  },
+  {
+   "text": "Look at moths or insects that gather around a window light at dusk. Notice how many kinds you can see and which ones are hardest to see against the wall.",
+   "art": "A few moths of different colours around a window frame at dusk."
+  }
+ ],
+ "ask_kids": [
+  "Think about an animal you know. In what ways is she different from others of her kind? Which of those differences came from her parents?",
+  "If you were a bird hunting moths, which colour would you least like to find? Where would you look first?",
+  "A forest fire blackens every tree trunk in a wood. What do you think would happen to the pale moths over many years, and why?",
+  "Your cousin says some animals have changed colour to hide, because they needed to. What would you ask her to check?",
+  "If a field is flooded every year, which rice seeds would a farmer keep? What would that do to the field?"
+ ],
+ "jokes": [
+  {
+   "j": "What did the moth say when the bird asked, 'Are you pale or dark?'",
+   "a": "'That depends on the tree!'"
+  },
+  {
+   "j": "Why did the caterpillar get a job as a painter?",
+   "a": "She could match any twig."
+  },
+  {
+   "j": "What is the best way to hide a pale moth on a dark tree?",
+   "a": "Move her to a pale tree."
+  },
+  {
+   "j": "Knock, knock. Who is there? Moth. Moth who?",
+   "a": "Moth-ing to see here. I am hiding on your wall."
+  },
+  {
+   "j": "What did the peahen say to the peacock who forgot what he was saying?",
+   "a": "'You have really lost your train of thought!'"
+  },
+  {
+   "j": "Why did the paper moth lose at hide-and-seek on a dark cloth?",
+   "a": "She was made of newspaper. Everyone could read her!"
+  },
+  {
+   "j": "What did the dark moth write in her diary after the clean-air law?",
+   "a": "'Dear diary, today everybody could see me. I did not like it.'"
+  },
+  {
+   "j": "Why did the pale moth tell her cousin not to move to the sooty city?",
+   "a": "She said she did not want to stand out in a crowd."
+  },
+  {
+   "j": "What do you get if you cross a moth with a lamp?",
+   "a": "A bright idea, and a lot of confused moths."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-chart",
+   "item": "Black or dark brown chart paper, 2 sheets",
+   "kind": "material",
+   "why": "For the dark moths in the Two Barks Test and the camouflage challenge. About ₹10 to ₹20 a sheet at any stationery shop.",
+   "url": "https://www.amazon.in/s?k=black+chart+paper",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Instead, colour newspaper thickly with a dark sketch pen on both sides, or use the brown paper from an old grocery bag."
+  },
+  {
+   "id": "b-pen",
+   "item": "A dark sketch pen or marker",
+   "kind": "tool",
+   "why": "To colour the dark moths if you have no dark paper, and to draw the moth pattern. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=black+sketch+pen",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "A black or dark blue ballpoint pen also works if you press hard."
+  },
+  {
+   "id": "b-cloth",
+   "item": "A dark cloth about 60 centimetres across",
+   "kind": "material",
+   "why": "The dark background for rounds 4 to 6 of the Two Barks Test. A piece of an old dark dupatta or a dark bedsheet is free. A black chart paper also works.",
+   "url": "https://www.amazon.in/s?k=black+chart+paper+large",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Tape two sheets of black chart paper together if you have no cloth."
+  },
+  {
+   "id": "b-beans",
+   "item": "Two colours of dried beans, about 60 of each: white lobia and dark kala chana",
+   "kind": "material",
+   "why": "The pale and dark moths in Bark Bets and the beads in the tusk model. About ₹20 to ₹40 for both.",
+   "url": "https://www.amazon.in/s?k=white+lobia+beans",
+   "used_in": [
+    "g1",
+    "a3"
+   ],
+   "plan": "Use two colours of buttons or paper squares instead. Keep tokens away from children under 5."
+  },
+  {
+   "id": "b-die",
+   "item": "A die",
+   "kind": "tool",
+   "why": "For Bark Bets and the tusk model. About ₹10 to ₹20 at a toy or stationery shop.",
+   "url": "https://www.amazon.in/s?k=dice+6+sided",
+   "used_in": [
+    "g1",
+    "a3"
+   ],
+   "plan": "Cut six slips of paper numbered 1 to 6, fold them and draw one from a bowl each time, putting it back."
+  },
+  {
+   "id": "b-calc",
+   "item": "A basic calculator",
+   "kind": "tool",
+   "why": "For the new group in the Two Barks Test and the sums in the pair-and-lane activity. About ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=basic+calculator",
+   "used_in": [
+    "e1",
+    "a1"
+   ],
+   "plan": "The calculator on a phone does the same job."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing of the year cards and the score sheet for Bark Bets",
+   "kind": "print",
+   "why": "One page for 12 year cards and one page for the score sheet. About ₹5 to ₹10 a page at a print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the year cards by hand on 12 pieces of paper and draw the score sheet with a ruler."
+  },
+  {
+   "id": "b-pencils",
+   "item": "A box of coloured pencils",
+   "kind": "tool",
+   "why": "For the bar graphs and the moth drawings. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=coloured+pencils+12",
+   "used_in": [
+    "e1",
+    "p1"
+   ],
+   "plan": "Use any two colours of pen or pencil. You need at least a pale and a dark one."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is variation?",
+   "a": "The small differences between members of the same species."
+  },
+  {
+   "q": "Name one feature that is passed from parents to young through genes.",
+   "a": "Any honest example, such as eye colour, the colour of a moth's wings or the height of a rice plant."
+  },
+  {
+   "q": "A moth lays about 2,000 eggs. Why is the land not full of moths?",
+   "a": "Most young die before they have young of their own."
+  },
+  {
+   "q": "What is camouflage?",
+   "a": "A colour or pattern that makes a living being hard to see against the background."
+  },
+  {
+   "q": "True or false: a moth can change her wing colour to match a tree in one day.",
+   "a": "False. The group changes when some colours live and others do not."
+  },
+  {
+   "q": "True or false: the first dark peppered moth was born because moths needed to be dark.",
+   "a": "False. A change in DNA happened by chance, years before dark wings were useful."
+  },
+  {
+   "q": "Who worked out natural selection in 1858 on the other side of the world from Darwin?",
+   "a": "Alfred Russel Wallace, in the islands that are now Indonesia."
+  }
+ ],
+ "warm": {
+  "words": [
+   "MOTHS",
+   "SOOTY",
+   "GENES",
+   "BIRDS",
+   "TUSKS"
+  ],
+  "quiz": [
+   [
+    "Soot from coal made tree bark darker.",
+    true,
+    "Coal smoke blackened the bark and killed the lichens."
+   ],
+   [
+    "A moth who is born pale can turn dark when she lands on a dark tree.",
+    false,
+    "A moth keeps their colour. The group changes because of who lives."
+   ],
+   [
+    "Genes are copied from parents to their young.",
+    true,
+    "Genes are the instructions that are copied into an egg or seed."
+   ],
+   [
+    "A mutation happens because the living being needs it.",
+    false,
+    "A mutation is a change in DNA that happens by chance."
+   ],
+   [
+    "Natural selection needs more young to be born than can live.",
+    true,
+    "If every young lived, nobody would be left out."
+   ],
+   [
+    "After the clean-air laws, dark moths became more common.",
+    false,
+    "Dark moths became rarer, because the bark got paler again."
+   ],
+   [
+    "Farmers choosing which seed to keep is a kind of selection.",
+    true,
+    "People choose the parents, so this is selection by people."
+   ],
+   [
+    "A dog with a cut tail has puppies with cut tails.",
+    false,
+    "A cut does not change genes."
+   ],
+   [
+    "Natural selection can plan for the future.",
+    false,
+    "It works only on what lives now."
+   ],
+   [
+    "Peahens may have helped to shape the peacock's train by their choices.",
+    true,
+    "Darwin offered this idea in 1871. Scientists are still testing it."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Soot",
+     "Lichen",
+     "Bark",
+     "Cloud"
+    ],
+    "Cloud",
+    "Soot, lichen and bark are all part of the moth's tree. A cloud is not."
+   ],
+   [
+    [
+     "Camouflage",
+     "Variation",
+     "Mutation",
+     "Toothache"
+    ],
+    "Toothache",
+    "The other three are words from natural selection."
+   ],
+   [
+    [
+     "Tusk",
+     "Beak",
+     "Wing",
+     "Trumpet"
+    ],
+    "Trumpet",
+    "A trumpet is a musical instrument. The others are parts of an animal."
+   ],
+   [
+    [
+     "Darwin",
+     "Wallace",
+     "Malthus",
+     "Kettlewell"
+    ],
+    "Kettlewell",
+    "Darwin and Wallace worked out natural selection, and Malthus gave them a key idea. Kettlewell tested the moth story."
+   ],
+   [
+    [
+     "Rice",
+     "Pigeon",
+     "Ragi",
+     "Mango"
+    ],
+    "Pigeon",
+    "The other three are plants that farmers choose seed from."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "song": {
+  "topic_level": "sci.evolution.L4",
+  "title": "Alike and Different",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The peppered moth story, and how it was tested",
+   "channel": "a science museum or university channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see real peppered moths on pale and dark bark, and how the test was repeated.",
+   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+  },
+  {
+   "title": "Alfred Russel Wallace and Charles Darwin: two people, one idea",
+   "channel": "a history of science channel",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To meet both naturalists and the letter that brought them together.",
+   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+  },
+  {
+   "title": "Selection by people: how farmers changed rice and dogs",
+   "channel": "an agriculture or science channel",
+   "mins": 7,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see that farmers have been choosing parents for thousands of years.",
+   "check": "The video id is still to be found. A parent should preview it for accuracy and length before showing it."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "g1",
+   "how_we_found_out",
+   "a1",
+   "agreed",
+   "challenging",
+   "a2",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "ch1",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
