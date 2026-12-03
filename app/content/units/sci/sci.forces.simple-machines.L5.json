@@ -3153,31 +3153,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a lever works: fulcrum, effort and load",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a lever balance and to see how the position of the fulcrum changes the push needed.",
-   "check": "The id is still to find. Choose a video that shows the three classes and the rule of weight times distance."
+   "title": "Super Simple Machines: Levers",
+   "channel": "SciShow Kids",
+   "mins": 3,
+   "youtube": "lueqE0lxLyc",
+   "why": "To see a lever turn about its fulcrum, with the effort and the load on either side."
   },
   {
-   "title": "The levers inside your body",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how the elbow, the knee and the jaw work as levers, with muscles that pull in pairs.",
-   "check": "The id is still to find. Choose a video that shows muscles pulling only and does not treat the body as nothing but a machine."
+   "title": "Biomechanics and Levers in the Body",
+   "channel": "Visible Body",
+   "mins": 2,
+   "youtube": "zW6JXKTQ_M0",
+   "why": "To see how the elbow and other joints work as levers, with muscles that pull to bend and straighten them."
   },
   {
-   "title": "Archimedes and the lever, and old Indian balances",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how people used levers and balances long before they could explain them.",
-   "check": "The id is still to find. Choose a video that also names the Harappan weights and the tarazu, and not only Greek stories."
+   "title": "The mighty mathematics of the lever",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "YlYEi0PgG1g",
+   "why": "To see the lever rule worked out with numbers, and how it was understood long before we had a name for it."
   }
  ],
  "buy": [
