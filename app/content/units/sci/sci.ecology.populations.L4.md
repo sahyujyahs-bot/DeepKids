@@ -32,7 +32,7 @@
 - **Warren**: The system of burrows where rabbits live together. *e.g.* A warren has many tunnels and rooms under the ground.
 - **Burrow**: A hole or tunnel in the ground that an animal digs or uses as a home. *e.g.* A bilby sleeps in a burrow by day.
 - **Drought**: A long time with very little rain. *e.g.* In a drought the grass dries up and many rabbits starve.
-- **Erosion**: The wearing away of soil by wind and water. *e.g.* When rabbits eat every seedling, the soil has no roots to hold it, and the wind carries it away.
+- **Erosion**: The wearing away of soil by wind and water. *e.g.* When rabbits eat every seedling, no roots are left to hold the soil, and the wind carries the soil away.
 - **Virus**: A tiny packet of genes in a coat. A virus can make copies only inside a living cell. Scientists still argue about whether viruses are alive. *e.g.* The myxoma virus lives inside rabbit cells and is carried by mosquitoes.
 - **Host**: The living being that a virus or germ lives in. *e.g.* A sick rabbit is the host of the myxoma virus.
 - **Biological control**: Using one living being, or a virus, to bring down the number of another. *e.g.* Scientists released a beetle in Bengaluru to eat the weed parthenium.
@@ -71,7 +71,7 @@ Only four things can change a population's number. Young are born. Members die. 
 **Definition:** A population grows by multiplying, because the young grow up and have young of their own.
 
 If a shop adds 10 pencils to a shelf each month, it has 120 more after a year. Rabbits do not grow like that. The young become parents, so each step is bigger than the last. In 1202 CE the Italian mathematician Fibonacci set a puzzle. One pair of rabbits has a new pair every month, and each new pair starts breeding after a month. How many pairs after a year? His count runs 1, 2, 3, 5, 8, 13 and ends at 377. The same number pattern had been written down in India centuries earlier, by scholars counting the rhythms of poetry.
-- e.g. Virahanka, in about the 7th century CE, and later Gopala and Hemachandra, in the 12th century CE, described this pattern while counting ways to arrange long and short syllables in verse.
+- e.g. Virahanka, in about the 7th century CE, described this pattern. So did Gopala and Hemachandra, in the 12th century CE. They were counting ways to arrange long and short syllables in verse.
 - e.g. Fibonacci's rabbits never die. Real rabbits do, which is why his puzzle is a sum and not a forecast.
 ### Many young with little care, or few young with much care · *defined*
 **Definition:** Some species have many young and give each little care. Others have few young and care for each for a long time.
@@ -86,7 +86,7 @@ A rabbit doe may raise 20 to 30 young in a good year. A female elephant is pregn
 **Definition:** An introduced species is one that people have carried to a place where that species did not live before.
 
 The European rabbit comes from Spain, Portugal and nearby lands. British settlers carried tame rabbits to Australia from 1788 onwards, for meat. Those rabbits stayed near the farms. Then a wealthy settler named Thomas Austin, who missed hunting, sent to England for wild ones. About two dozen reached his estate in Victoria on Christmas Day in 1859, and he set them free. In 2022 a team led by Joel Alves read the DNA of rabbits from across Australia. Most of them trace back to that one batch. The wild-caught rabbits knew how to live in the open. The tame ones had not.
-- e.g. Austin was praised in the newspapers at the time. Within a few years his neighbours were complaining.
+- e.g. Austin wanted the rabbits for hunting and, like most people of his time, had no way to know what they would do in a land without winter.
 - e.g. People carried rabbits to more than 800 islands around the world, often so that shipwrecked sailors would have food.
 ### From two dozen to hundreds of crores · *defined*
 **Definition:** The rabbits of Australia spread across a continent in about fifty years, one of the fastest spreads of any mammal on record.
@@ -116,7 +116,7 @@ Rabbits eat grass down to the soil, and they eat seedlings. In dry country, even
 Between 1901 and 1907 Western Australia built a fence 1,833 kilometres long to keep the rabbits out. They were already past it before it was finished. Shooting, trapping and poison killed crores every year. The number hardly moved. The reason is in the arithmetic. If nine rabbits in ten are killed, the tenth has ten times the grass. More of the young live, and in a year or two the number is back. What worked better was destroying the burrows, called warrens. In the Australian heat a rabbit cannot survive without a burrow. That hit the thing rabbits could not do without.
 - e.g. In 1887 New South Wales offered a prize of 25,000 pounds for a way to end the rabbits. Louis Pasteur in France sent his nephew with a chicken disease. It was not used.
 - e.g. A lizard on your wall and a mosquito in your room follow the same rule. Remove a few and others take the space.
-### The myxoma virus, and the woman who pushed for it · *defined*
+### The myxoma virus, and the woman who pushed to try the virus · *defined*
 **Definition:** Biological control means using one living being, or a virus, to bring down the number of another.
 
 A virus is a tiny packet of genes in a coat, who can make copies only inside a living cell. Science has no final definition of life, and viruses sit right at the edge of every definition. The myxoma virus lives in wild rabbits of South America and gives them only a small lump. In European rabbits the same virus is deadly. In the 1930s the Australian doctor Jean Macnamara saw this in a laboratory in the United States. She urged her government for years to try it. In 1950 scientists released the virus in the Murray valley. Mosquitoes carried the virus from rabbit to rabbit. Within about two years the rabbits fell from roughly 60 crore to roughly 10 crore.
@@ -199,7 +199,7 @@ A desert locust living alone is green, shy and avoids other locusts. After good 
 ### India's vultures: a crash that raised another number · *defined*
 **Definition:** When one population falls, a population that was sharing its food can rise.
 
-In the 1980s India had perhaps 4 crore vultures. In the 1990s Vibhu Prakash, counting birds at Keoladeo in Rajasthan, saw them vanishing. By 2007 the commonest kind had fallen by more than 99 in every 100. In 2004 a team working in Pakistan, led by Lindsay Oaks, found the cause. A pain medicine given to cattle, called diclofenac, stayed in the dead animals and destroyed the kidneys of vultures who fed on them. India banned its use on animals in 2006. Meanwhile dead cattle lay uneaten, and street dogs fed on them. Dogs increased by crores, and so did dog bites and the disease called rabies.
+In the 1980s India had perhaps 4 crore vultures. In the 1990s Vibhu Prakash, counting birds at Keoladeo in Rajasthan, saw them vanishing. By 2007 the commonest kind had fallen by more than 99 in every 100. In 2004 a team working in Pakistan, led by Lindsay Oaks, found the cause. A pain medicine given to cattle, called diclofenac, stayed in the dead animals and destroyed the kidneys of vultures who fed on them. India banned its use on animals in 2006. Meanwhile dead cattle lay uneaten, and street dogs fed on them. Dogs increased by about 50 lakh, and so did dog bites and the disease called rabies.
 - e.g. A study in 2024 estimated that the loss of vultures led to about 5 lakh extra human deaths in India in five years.
 - e.g. Breeding centres at Pinjore in Haryana and elsewhere now raise vultures for release.
 ### Even a simple rule can give numbers that nobody can forecast · *debated*
@@ -217,13 +217,13 @@ People long hoped that with enough facts, any population could be forecast. In 1
 - Mosquitoes carry the myxoma virus on their mouthparts, like a dirty needle. *How we know:* Fenner and colleagues showed in the 1950s that the virus does not multiply inside the mosquito. The mosquito picks the virus up from the skin of a sick rabbit and carries it to the next. This is why the amount of virus in the skin, and the number of days a rabbit stays alive, decide how well each form of the virus spreads.
 
 ## How we found out
-**Charles Elton, with the trappers and clerks whose fur records he used, 1923 to 1930.** For a very long time, people who wrote about nature held that it keeps a balance. Each kind of animal stays at about the same number, year after year. It fitted what most people saw. The sparrows and the deer of one's own village seemed to be there in about the same numbers every year. In 1923 a young English zoologist named Charles Elton was on his way back from the Arctic. In a bookshop in Norway he bought a book about Norwegian mammals that he could hardly read. With a dictionary he made out an account of 'lemming years'. Every three or four years, these small animals swarmed in huge numbers and then nearly vanished. Elton wondered if the same happened elsewhere. He turned to the records of the Hudson's Bay Company, which had bought furs from trappers in Canada, many of them from Cree, Dene and other First Nations, since the 1700s. The yearly fur counts rose and fell in waves about ten years long. In 1930 Elton wrote that the balance of nature does not exist and perhaps never has. Ecologists then set out to find what drives the waves, and they are still arguing about parts of the answer.  
+**Charles Elton, with the trappers and clerks whose fur records he used, 1923 to 1930.** For a very long time, people who wrote about nature held that it keeps a balance. Each kind of animal stays at about the same number, year after year. It fitted what most people saw. The sparrows and the deer of one's own village seemed to be there in about the same numbers every year. In 1923 a young English zoologist named Charles Elton was on his way back from the Arctic. In a bookshop in Norway he bought a book about Norwegian mammals that he could hardly read. With a dictionary he made out an account of 'lemming years'. Every three or four years, these small animals swarmed in huge numbers and then nearly vanished. Elton wondered if the same happened elsewhere. He turned to the records of the Hudson's Bay Company. Since the 1700s it had bought furs from trappers in Canada, many of them Cree, Dene and other First Nations people. The yearly fur counts rose and fell in waves about ten years long. In 1930 Elton wrote that the balance of nature does not exist and perhaps never has. Ecologists still argue about what drives the waves.  
 *What people believed before:* Nature keeps the number of each kind of animal steady. It was believable because numbers near home often look steady over the few years a person watches closely.
 
 ## Challenging perspectives
 - **A species brought to a new place will always multiply out of control.** (A common belief after famous cases such as the rabbit; *rejected*)  
   For: The rabbit, the cane toad, lantana and water hyacinth all did.  
-  Against: Mark Williamson's 'tens rule' of 1996 estimates that only about one introduced species in ten settles, and about one in ten of those becomes a problem. Tame rabbits lived in Australia for seventy years before 1859 without spreading.
+  Against: Mark Williamson's 'tens rule' of 1996 estimates that about one introduced species in ten settles. About one in ten of those becomes a problem. Tame rabbits lived in Australia for seventy years before 1859 without spreading.
 - **Germs always become gentle over time, so every new disease will fade.** (Theobald Smith in 1904, and still a common belief; *debated*)  
   For: The myxoma virus became milder within a few years. Many old human diseases are milder than when they first appeared.  
   Against: The myxoma virus stopped at a level that still kills most rabbits, and some forms have since become deadlier. Malaria is very old and still deadly. What spreads best is what lasts.
@@ -237,9 +237,9 @@ People long hoped that with enough facts, any population could be forecast. In 1
 ## Roots
 We have been learning why the number of rabbits rose and fell, and why the deadliest virus did not win. Now we ask what this tells us about ourselves and the world.
 
-**Deep truth.** In the Fierce and Mild Test, the fierce virus killed each rabbit after one round and soon had no rabbit to travel from. The mild virus left each rabbit alive for three rounds and reached many more. In Australia the same thing happened within a few years of 1950. So the virus who destroyed the host fastest did not last. The viruses and rabbits alive today descend from those who did not finish each other off.  
+**Deep truth.** In the Fierce and Mild Test, the fierce virus killed each rabbit after one round and usually had no rabbit left to travel from. The mild virus left each rabbit alive for three rounds and reached many more. In Australia the same thing happened within a few years of 1950. So the virus who destroyed the host fastest did not last. The viruses and rabbits alive today descend from those who did not finish each other off.  
 *Habit it breaks:* We call a virus and a rabbit, or a hunter and the hunted, 'enemies', and we think the stronger enemy wins by destroying the other. That word makes them look like two separate sides. The test shows that the side that destroys the other most completely is the first to disappear.  
-*Evidence:* In the Fierce and Mild Test the fierce markers died out within a few rounds while the mild markers spread across the board. Fenner's yearly tests found the deadliest grade of virus replaced by middle grades within about four years.
+*Evidence:* In the Fierce and Mild Test the fierce markers usually died out within a few rounds, while the mild markers spread across the board. Fenner's yearly tests found the deadliest grade of virus replaced by middle grades within about four years.
 
 - *who am i:* Your body holds crores of bacteria and has met many viruses. You descend from people who lived through their diseases, and the germs you carry descend from germs that did not kill everyone they met. So your body was shaped partly by the tiny beings who live on it, and they were shaped by bodies like yours.
 - *what is life:* No population lives by its own number alone. The rabbits' number depended on grass, mosquitoes, a virus and rain. Each living being's count is held in place by many others. To be alive is to be tied in this way to others.
@@ -247,9 +247,9 @@ We have been learning why the number of rabbits rose and fell, and why the deadl
 
 We began with one number, the count of rabbits, as if it belonged to the rabbits. It turned out to depend on a farmer's wish to hunt, on Spanish winters that were missing, on mosquitoes and on a virus. The virus's own success depended on keeping rabbits alive. Follow any population and you are led to the others. Their numbers cannot be explained one at a time. Consciousness is the ground from which every one of these beings arises, and their tied numbers are one way that the single ground shows through the many. Many scientists do not take this last step, and their view is given below.
 
-- **The Buddha's teaching of dependent arising, in the Pali Canon:** When this is, that is. When this arises, that arises. When this is not, that is not. Nothing comes to be by itself alone. (The teaching is about all things, including sorrow and its ending. The rabbit story is a small case that can be counted. When the vultures were not, the dogs were. When the bamboo fruit was, the rats were.)
-- **The Tattvartha Sutra of the Jain teacher Umasvati, about the 2nd to 5th century CE:** Living beings exist by supporting one another. This line is often used as the motto of the Jain tradition. (The lesson's science shows support and harm tangled together. The virus kills rabbits, yet a virus that kills too well ends itself. Each lasts only in a form the other can survive.)
-- **Thiruvalluvar, Tirukkural, the chapter in praise of rain:** If the rain fails, hunger troubles the whole wide world, though it is ringed by sea. Without rain, not even a blade of grass will show its head. (Thiruvalluvar ties every living number to one thing outside them all. The desert locusts and the Australian rabbits both rose after rain and crashed in drought, exactly as the verse would lead you to expect.)
+- **The Buddha's teaching of dependent arising, in the Pali Canon:** Everything comes to be because other things are there, and ends when they are gone. Nothing comes to be by itself alone. (The teaching is about all things, including sorrow and its ending. The rabbit story is a small case that can be counted. When the vultures were not, the dogs were. When the bamboo fruit was, the rats were.)
+- **The Tattvartha Sutra of the Jain teacher Umasvati, about the 2nd to 5th century CE:** Living beings exist by supporting one another. This line is often used as the motto of the Jain tradition. (The lesson's science shows support and harm tangled together. The virus kills rabbits, yet a virus who kills too well soon has nobody left to travel in. Each lasts only in a form the other can survive.)
+- **Thiruvalluvar, Tirukkural, the chapter in praise of rain:** When the rain fails, hunger troubles the whole wide world, even though the sea rings it. Without rain, not even grass grows. (Thiruvalluvar ties every living number to one thing outside them all. The desert locusts and the Australian rabbits both rose after rain and crashed in drought, exactly as the verse would lead you to expect.)
 - Science (settled): Hosts and the viruses and germs that live on them change each other over generations. This has been measured in rabbits and myxoma virus for seventy years.
 - Science (debated): Whether populations in the wild are mostly steady, cycling or chaotic is still argued.
 - Other view, Many biologists, following George Williams and Richard Dawkins: Nothing is working together here. Each virus and each rabbit leaves as many copies as possible. The milder virus spread because that virus made more copies, and for no other reason. Talk of ties and a shared account is a pleasing way to describe millions of separate struggles. The Charvaka thinkers of ancient India would add that only the separate bodies we can see are real.
@@ -325,7 +325,7 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
 
 ## Games
 ### g1 · Hold the Line: a team game about stopping rabbits from taking over (25 min)
-- **rules:** Start with 8 rabbits and a grass limit of 40. The grass limit is the most rabbits the land can feed. Write both numbers on the score sheet.; Lay the eight control cards face up. They are four Shoot cards, two Destroy the warrens cards, one virus card and one fence card.; Each year, the team may play one control card, or none. Play it first. A card, once played, is out of the game.; Shoot takes 8 rabbits away. Destroying the warrens lowers the grass limit by 15, but never below 10. The virus takes away 3 out of every 4 rabbits. The fence changes nothing. The number of rabbits never goes below 2.; After the card, roll the die. A roll of 1 or 2 means the rabbits multiply by 3. A roll of 3 or 4 means they multiply by 4. A roll of 5 or 6 means they multiply by 5.; If the number is now above the grass limit, the extra rabbits die of hunger. Write the grass limit as the new number.; At the end of the year, if there are 15 rabbits or more, it is a bad year for the bilbies and other small native animals. Mark one bad year.; Play eight years. The team wins if there are no more than 2 bad years.; Playing alone is the same. If you want to play against another team, see who ends with fewer bad years.; Talk together before each card. Which card will hold the number down for the longest?
+- **rules:** Start with 8 rabbits and a grass limit of 40. The grass limit is the most rabbits the land can feed. Write both numbers on the score sheet.; Lay the eight control cards face up. They are four Shoot cards, two Destroy the warrens cards, one virus card and one fence card.; Each year, the team may play one control card, or none. Play it first. A card, once played, is out of the game.; Shoot takes 8 rabbits away. Destroying the warrens lowers the grass limit by 15, but never below 10. The virus takes away 3 out of every 4 rabbits. The fence changes nothing. The number of rabbits never goes below 2.; After the card, roll the die. A roll of 1 or 2 means the rabbits multiply by 3. A roll of 3 or 4 means they multiply by 4. A roll of 5 or 6 means they multiply by 5.; If the number is now above the grass limit, the extra rabbits die of hunger. So the number of rabbits becomes the grass limit. Write that number.; At the end of the year, if there are 15 rabbits or more, it is a bad year for the bilbies and other small native animals. Mark one bad year.; Play eight years. The team wins if there are no more than 2 bad years.; Playing alone is the same. If you want to play against another team, see who ends with fewer bad years.; Talk together before each card. Which card will hold the number down for the longest?
 - **Printable cards: 8 control cards:** Shoot (card 1). Take 8 rabbits away. Two always hide, so the number never goes below 2.; Shoot (card 2). Take 8 rabbits away. Two always hide, so the number never goes below 2.; Shoot (card 3). Take 8 rabbits away. Two always hide, so the number never goes below 2.; Shoot (card 4). Take 8 rabbits away. Two always hide, so the number never goes below 2.; Destroy the warrens (card 1). Lower the grass limit by 15. The limit never goes below 10.; Destroy the warrens (card 2). Lower the grass limit by 15. The limit never goes below 10.; Release the virus. Take away 3 out of every 4 rabbits. Two always survive.; Build a fence. The rabbits were already past it. Nothing changes.
 - **Printable score sheet: Score sheet, to copy by hand: eight rows for years 1 to 8:** Year 1. Card played, die roll and multiplier, rabbits after breeding, grass limit, rabbits at the end, bad year (yes or no).; Year 2. Same columns.; Year 3. Same columns.; Year 4. Same columns.; Year 5. Same columns.; Year 6. Same columns.; Year 7. Same columns.; Year 8. Same columns, then the number of bad years.
 - **g1s1 (5 min)**  
@@ -352,17 +352,17 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
   - Think: Which is better, taking rabbits away or lowering the number that the land can hold? Why?
 
 ## Experiments
-### e1 · The Fierce and Mild Test: which virus reaches more rabbits, the one who kills in one round or the one who kills in three? (45 min)
+### e1 · The Fierce and Mild Test: which virus reaches more rabbits, the one who kills in one round or the one who kills in three? (48 min)
 - **question:** Two viruses spread through a crowd of rabbits. One kills each rabbit after one round. The other keeps each rabbit sick for three rounds. Which one reaches more rabbits?
 - **predict:** Before you start, guess. Which virus will reach more rabbits, the fierce one or the mild one? Say why you think so.
 - **fair test:** Both viruses start with 2 sick rabbits. Both spread by the same rule: a roll of 4, 5 or 6 means a mosquito carries the virus to one healthy rabbit. The only thing that differs is how long a rabbit stays sick: one round for the fierce virus and three rounds for the mild one. You play three games, because dice can give a fluke.
 - **record:** Fill in the table for each game. At the end of each game, add up the rabbits who caught the red virus. Do the same for the blue virus. Count the first two sick rabbits of each colour. Then write three sentences: what I think, what I saw, why.
 - **results table:** Round | New fierce (red) rabbits | New mild (blue) rabbits | Red sick at the end | Blue sick at the end | Healthy rabbits left
-- **s1 (6 min)**  
-  *Parent does:* Make 20 red and 20 blue slips about 2 centimetres square, using a red and a blue pen. Put 36 pale beans on the plate. These are the healthy rabbits. Put a red slip on each of two more beans and a blue slip on each of two others. These four are the sick rabbits. Keep the bowl for rabbits who are gone.  
+- **s1 (8 min)**  
+  *Parent does:* Cut 6 red and 30 blue paper slips, about 2 centimetres on a side, or write R and B on plain slips. Put 36 pale beans on the large plate. These are the healthy rabbits. Put 2 beans on red slips and 2 beans on blue slips. These are the 4 sick rabbits. Set out four small plates and label them Red, Blue 3, Blue 2 and Blue 1. The number tells how many more rolls a rabbit on that plate has. Put the 2 red sick rabbits on Red and the 2 blue sick rabbits on Blue 3. Keep a bowl for rabbits who are gone.  
   *Parent says:* Today the beans are rabbits. Two sick rabbits have the fierce virus, who kills fast, and two have the mild virus, who takes longer. Which virus do you think will reach more rabbits?  
-  *Child mode:* Make red and blue slips. Put 36 pale beans on the plate. Mark four more beans as sick rabbits.
-  - Note: No special things are needed. If you have no red and blue pens, mark the slips with R and B in pencil.
+  *Child mode:* Make the red and blue slips. Put 36 pale beans on the large plate. Set out the four small plates and put the sick rabbits on them.
+  - Note: No special things are needed. If you have no red and blue pens, write R and B in pencil. When a rabbit is gone, keep her slip to use again for the next new sick rabbit.
 - **s2 (3 min)**  
   *Parent does:* Ask for the guess and the reason. Write both at the top of the page.  
   *Parent says:* Which virus will reach more rabbits, and why do you think so?  
@@ -370,68 +370,68 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
   - Ask: Which do you think will win: the virus who kills fast, or the virus who lets a rabbit live? (good: The fierce virus, because they kill more rabbits.; The mild one, because the rabbit stays alive longer to pass it on.; I am not sure.)
   - Note: Do not say who is right. The dice will answer.
 - **s3 (5 min)**  
-  *Parent does:* Practise one round. Roll the die once for each sick rabbit on the plate. On a 4, 5 or 6, take one healthy bean and give the new sick rabbit a slip of the same colour. Set that rabbit beside the sick ones. These new sick rabbits do not roll in this round. After all the rolls, put a pencil dot on the slip of each rabbit who rolled. Remove each red rabbit with 1 dot and each blue rabbit with 3 dots to the bowl.  
+  *Parent does:* Practise one round. Roll the die once for each rabbit on the Red, Blue 3, Blue 2 and Blue 1 plates. On a 4, 5 or 6, a mosquito carries the virus. Take one healthy bean and give her a slip of the same colour as the rabbit who rolled. Set her to the side as a new sick rabbit. New sick rabbits do not roll in this round. When everyone has rolled, do this in order. Move every rabbit on Red to the bowl, because the fierce virus kills after one round. Move every rabbit on Blue 1 to the bowl. Move Blue 2 to Blue 1, and Blue 3 to Blue 2. Last, put the new red rabbits on Red and the new blue rabbits on Blue 3.  
   *Parent says:* A roll of 4, 5 or 6 is a mosquito bite that carries the virus. What are the chances of that on one roll?  
-  *Child mode:* Practise one round. Roll for each sick rabbit. Put a dot on each slip who rolled.
+  *Child mode:* Practise one round. Roll for each sick rabbit. Then move the rabbits along the plates and add the new ones.
   - Note: Half the rolls are 4, 5 or 6. So a red rabbit, who rolls only once, passes the virus on to half a rabbit on average. A blue rabbit rolls three times and passes it to about one and a half. Put the beans back for the real game.
   - Check: A red rabbit rolls once and a blue rabbit rolls three times. On average, which passes the virus to more rabbits? → **The blue rabbit, because three rolls give more chances.**
 - **s4 (12 min)**  
-  *Parent does:* Reset the plate with 36 healthy beans and 4 sick ones. Play game 1 for up to 8 rounds. In each round, roll once for each sick rabbit who was sick at the start of the round. Add the new sick rabbits. Put a dot on each slip who rolled. Remove red rabbits with 1 dot and blue rabbits with 3 dots. Then write the new red, the new blue, the red sick, the blue sick and the healthy left. Stop if no sick or no healthy rabbits are left.  
+  *Parent does:* Reset the plates: 36 healthy beans, 2 sick rabbits on Red, 2 on Blue 3 and nothing on the others. Play game 1 for up to 8 rounds in the same way as the practice round. After each round, write the new red, the new blue, the red sick, the blue sick and the healthy left. Stop if no sick or no healthy rabbits are left.  
   *Parent says:* Keep the rules the same for both colours. After each round, what do you notice about the red and the blue slips?  
-  *Child mode:* Play game 1. Roll, add new sick rabbits, put dots, remove rabbits, and write the numbers.
-  - Ask: What is happening to the red slips as the rounds go on? (good: There are fewer red slips each round.; Red rabbits keep leaving, so the red virus runs out of rabbits to travel in.)
+  *Child mode:* Play game 1. Roll, move the rabbits along the plates, add the new sick rabbits, and write the numbers.
+  - Ask: What is happening to the red rabbits as the rounds go on? (good: There are fewer red rabbits each round.; Red rabbits keep leaving, so the red virus runs out of rabbits to travel in.)
   - Note: Do not stop early because red looks like it is dying. If a game ends in fewer than 8 rounds, write down the round when it ended. Beans can be tipped on to a tray to check how many are left.
-- **s5 (12 min)**  
+- **s5 (15 min)**  
   *Parent does:* Play games 2 and 3 in the same way. Write a new table for each game, or draw lines to split one table into three.  
   *Parent says:* Is the result the same each time? Why might a game go a different way?  
   *Child mode:* Play games 2 and 3. Write the numbers for each game.
   - Note: Dice can give a fluke. In a computer run of thousands of games, the red virus was usually gone by round 4, in about 9 games out of 10. The blue virus reached more rabbits than the red one in about 19 games out of 20. Your games may differ, so add up all three before you decide.
-- **s6 (7 min)**  
+- **s6 (5 min)**  
   *Parent does:* For each game, add up how many rabbits caught each virus, counting the first two of each colour. Add the three games together. Write what I think, what I saw and why. Then put the beans and slips away.  
   *Parent says:* Which virus reached more rabbits in all three games? What do you think the viruses would be like after many years?  
   *Child mode:* Add up the rabbits who caught each virus in all three games. Write what you think, what you saw and why.
   - Note: What this test cannot tell us: a real virus is more complicated. In real rabbits the fierce virus spreads better per bite, the very mildest forms also lost, and the rabbits changed too. What else would you want to test? You could change how many rolls a rabbit gets, or the number of healthy rabbits.
   - Think: The virus who killed fastest left the fewest rabbits carrying it. Is a virus who destroys everyone around them winning, or losing?
-### e2 · The Bean Census: can you count a crowd that you cannot count? (35 min)
-- **question:** A bowl holds a secret number of beans. Can you find out about how many without counting every bean?
-- **predict:** Look at the bowl and guess how many beans there are. Say why you chose that number.
-- **fair test:** The same bowl, the same beans and the same number of marked beans are used each time. Between rounds the beans are stirred for a full minute. Each handful is picked without looking, from different parts of the bowl. There are three handfuls, because one handful can be a fluke.
-- **record:** Fill in the table for the three handfuls. Work out the estimate: 40 × all the beans taken ÷ all the beans with a dot. Write your guess, your estimate and the true number. Then write what I think, what I saw and why.
-- **results table:** Handful | Beans taken out | Beans with a dot | Total beans taken so far | Total with a dot so far
-- **s1 (6 min)**  
-  *Parent does:* A grown-up counts out a secret number of beans between 150 and 250 into the bowl. Then the grown-up writes the number on a paper, folds it and hides it. The child must not see the number or the count.  
-  *Parent says:* There are a lot of beans in this bowl. Counting every one takes ages, and there may be too many animals in a forest to count them all. Can we find out another way?  
-  *Child mode:* Look away while a grown-up counts the beans. The grown-up hides the number.
-  - Note: Keep the number secret until the end. Use any dry bean, but all the beans must be the same kind and size, so that none are easier to pick than others.
+### e2 · The Bamboo Year Test: does a plant keep more seeds by dropping them all in one year? (35 min)
+- **question:** Two bamboo patches make the same number of seeds in four years. Patch A drops 6 seeds every year. Patch B drops all 24 in year 4. Three rats live beside each patch. Which patch has more seeds left that no rat has eaten?
+- **predict:** Before you start, guess. Will one patch keep more seeds, or will they keep the same number? Say why you think so.
+- **fair test:** Both patches make 24 seeds in all. They have the same 3 rats, the same die and the same rules. The only thing that differs is when the seeds fall. You do three trials, because dice can give a fluke.
+- **record:** Fill in the table for three trials. Add up the seeds left for each patch. Then write three sentences: what I think, what I saw, why.
+- **results table:** Trial | Patch A seeds left, year 1 | Year 2 | Year 3 | Year 4 | Patch A seeds left in all | Patch B seeds left
+- **s1 (5 min)**  
+  *Parent does:* Count out 24 beans. These are the bamboo seeds. Set out two plates, A and B. Stand 3 paper rats beside each plate. Draw the results table on a page and put a bowl beside you for seeds that are left over.  
+  *Parent says:* Two bamboo patches will make the same number of seeds. Patch A drops a few every year. Patch B waits three years and then drops everything at once. Rats live beside both. Which patch will keep more seeds?  
+  *Child mode:* Count out 24 beans. Set out two plates and six paper rats. Draw the results table.
+  - Note: Rats are paper squares with R on them. Any small things of one kind will do, such as buttons. A rat's roll is how many seeds she eats in a year.
 - **s2 (3 min)**  
-  *Parent does:* Ask the child to look at the bowl and guess the number. Write the guess and the reason.  
-  *Parent says:* About how many beans do you think are in the bowl? Why do you think so?  
-  *Child mode:* Look at the bowl. Write your guess and your reason.
-  - Ask: How could you find out the number without counting every bean? (good: Count a small part and multiply.; Mark some beans and see how many marked ones turn up.)
-  - Note: Do not say who is right.
-- **s3 (8 min)**  
-  *Parent does:* Take out exactly 40 beans and count them as you go. Put a dot of dark pen on each of two sides of every bean, so that the dot is easy to see. Leave them to dry for two minutes. Put the 40 marked beans back in the bowl. Stir the bowl for a full minute, so that the marked beans spread everywhere.  
-  *Parent says:* We have marked 40 beans. If the bowl has 200 beans, how many in each hundred are marked? How do you think this will help us?  
-  *Child mode:* Take out 40 beans. Mark each with a dot. Put them back and stir for a minute.
-  - Note: The dots must be dry. If ink smudges on the bowl, wipe it. The stirring is important, because a marked bean at the top gives a wrong count. A different size of bean would be picked more or less often and would give a wrong answer.
-- **s4 (10 min)**  
-  *Parent does:* Without looking, put your hand into the bowl and pick 40 beans from different parts of it, counting as you pick. Count how many have a dot. Write it in the table. Put all 40 back, stir for a minute and do it again. Do this three handfuls in all.  
-  *Parent says:* If the marked beans are well mixed in, about how many marked beans do you expect in a handful of 40? Why?  
-  *Child mode:* Pick 40 beans without looking. Count how many have a dot. Do this three times.
-  - Ask: Why do we stir the bowl and pick without looking? (good: So that the marked beans are spread out and we do not pick them on purpose.; To make the handful a fair sample of the whole bowl.)
-  - Note: With about 200 beans, you should expect about 8 marked beans in each handful of 40, but any one handful can have 5 or 12. That is why we use three handfuls.
+  *Parent does:* Ask for the guess and the reason, and write both at the top of the page.  
+  *Parent says:* Which patch will keep more seeds that no rat eats? Why do you think so?  
+  *Child mode:* Write which patch you think will keep more seeds, and why.
+  - Ask: Which patch do you think will keep more seeds that no rat eats? (good: Patch B, because the rats cannot eat so many seeds at once.; Patch A, because it has seeds in every year.; They will keep the same, because both make 24 seeds. I am not sure.)
+  - Note: Do not say who is right. The dice will answer.
+- **s3 (5 min)**  
+  *Parent does:* Practise one year of Patch A. Put 6 beans on plate A. One rat at a time rolls the die and takes that many beans from the plate. If fewer beans are left than the die shows, the rat takes what is left. Count the beans still on the plate. Then put all the beans back in the pile.  
+  *Parent says:* One roll is how many seeds that rat eats this year. Three rats roll. About how many seeds will they eat in all?  
+  *Child mode:* Practise one year of Patch A. Put 6 beans on the plate. Each rat rolls and takes that many beans. Count what is left.
+  - Note: A rat eats about 3 or 4 seeds a year on average, so three rats eat about 10. Patch A drops only 6 a year. Say that out loud, and ask what it means for the seeds.
+  - Check: Three rats eat about 10 seeds a year. Patch A drops 6 seeds in a year. About how many are left? → **Almost none, because the rats can eat more than 6**
+- **s4 (12 min)**  
+  *Parent does:* Do trial 1. For Patch A, repeat this for each of the four years. Put 6 beans on plate A, let the three rats roll one after another, and write the seeds left. Put the leftover beans in the bowl. For Patch B, put all 24 beans on plate B, let the three rats roll one after another, and write the seeds left. Then put all 24 beans back in a pile and do trials 2 and 3 in the same way.  
+  *Parent says:* In patch B, three years go by with nothing. Why do you think the rats stay few in those years?  
+  *Child mode:* Do trial 1 for Patch A (four years) and Patch B (one big year). Write the numbers. Then do trials 2 and 3.
+  - Ask: What do you notice about the seeds left in patch A, year after year? (good: There are hardly any, because the rats eat all of the few seeds.; Almost every seed is eaten.)
+  - Note: Expect Patch A to keep almost nothing each year. Expect about 13 seeds in Patch B, though one trial can give anything from about 6 to 20. Rats in the real forest stay few in the 47 empty years because there is little for them to eat. A real rat eats other things too, and your paper rats do not.
 - **s5 (5 min)**  
-  *Parent does:* Add up all the beans taken in the three handfuls, which is 120, and all the beans with a dot. Work out the estimate: 40 × 120 ÷ the total with dots. Write it down.  
-  *Parent says:* If 24 dots turned up in 120 beans, then 1 in 5 beans is marked. The 40 marked beans are 1 in 5 of the bowl. How many beans is that?  
-  *Child mode:* Add up the dotted beans. Work out 40 × 120 ÷ the total with dots.
-  - Note: Example: 24 dots in 120 beans. 40 × 120 = 4,800. 4,800 ÷ 24 = 200. The estimate is 200. If no dots turn up at all, stir and pick another handful.
-  - Check: In the three handfuls, 120 beans were taken and 20 had dots. 40 beans were marked. What is the estimate? → **240 beans**
-- **s6 (3 min)**  
-  *Parent does:* Open the paper and compare the true number with the estimate and the guess. Talk about what could make the estimate wrong. Put the beans away or return them to the kitchen.  
-  *Parent says:* How close was your estimate? Was it closer than your first guess? What could make an estimate worse?  
-  *Child mode:* Compare your estimate with the true number.
-  - Note: Most families get an estimate within about one-fifth of the true number, but a small sample can be further off. What this test cannot tell us: the method assumes the animals mix evenly, which real animals do not always do. A shy animal is caught less often. A real animal can also die or move away between the two counts. How would you change the test for an animal who hides?
-  - Think: Scientists use a method like this to estimate how many tigers or turtles live in a place. What would they do about animals who never come to a trap?
+  *Parent does:* Try Patch B again, but with 8 paper rats beside the plate, as if the rats had bred during a feast. Do it three times and write the seeds left each time.  
+  *Parent says:* Now the rats have bred. What will happen to the seeds this time?  
+  *Child mode:* Do Patch B again with 8 rats. Do it three times and write the seeds left.
+  - Note: With 8 rats, the rats eat about 28 seeds on average, which is more than 24. So usually 0 to 3 seeds are left. In the story, the bamboo shoots were already up by the time the rats had bred. The seeds must sprout first.
+- **s6 (5 min)**  
+  *Parent does:* Add up the seeds left for Patch A and for Patch B across the three trials. Write what I think, what I saw and why. Put the beans back in the packet.  
+  *Parent says:* Which patch kept more seeds? What do you think the bamboo gained by waiting?  
+  *Child mode:* Add up the seeds left for each patch. Write what you think, what you saw and why.
+  - Note: What this test cannot tell us: real rats also eat other food, and birds, insects and pigs eat bamboo seed too. The ecologist Daniel Janzen put forward this idea in 1976, but some scientists think the long wait may have other reasons. What else would you test? You could change the number of rats or the number of seeds each year.
+  - Think: Why might a bamboo that drops all its seed together every 48 years keep more young plants than one that drops a few every year?
 
 ## Activities
 ### a1 · Fibonacci's rabbits: count the pairs month by month (20 min)
@@ -458,7 +458,7 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
 - **record:** Draw six rows. In each, write the two populations, and an arrow up or down for each.
 - **a2s1 (4 min)**  
   *Parent does:* Label two plates: rabbits and bilbies. Put 10 beans on each. Read the first event: rabbits multiplied across Australia and ate the grass and seedlings. Ask your child to move beans to show what happened to each number, and to say why.  
-  *Parent says:* Rabbits rose across Australia. What happened to the number of bilbies, who eat the same plants and use the same burrows? Why?  
+  *Parent says:* Rabbits rose across Australia. What happened to the number of bilbies, who share some of the same food and burrows? Why?  
   *Child mode:* Label two plates: rabbits and bilbies. Move beans to show what happened.
   - Note: Bilbies and burrowing bettongs vanished from most of their range. The number of rabbits rose, and the number of the small digging animals fell.
 - **a2s2 (12 min)**  
@@ -521,7 +521,7 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
 - **your turn:** Choose something else big that you could not count one by one, such as windows on a building or leaves on a tree. Invent your own way to estimate the number. Write the steps and test it.
 - **constraints:** You may count only a small part and then work out the rest.; Your method must work for a different heap or floor, not only this one.; Write your method in steps so that someone else could repeat it.; A grown-up counts everything afterwards to check.
 - **general:** Count one sample, find how many samples make the whole, and multiply.; Count in groups of 5 or 10, to count faster and make fewer mistakes.; Take the average of several samples.
-- **creative:** Spread the items in one layer on a squared tray, count five random squares and scale up.; Mark some items, mix them back in and see how many marked ones turn up in a handful, as in the Bean Census.; Photograph a part of the floor, count the tiles in the picture and use a grid.
+- **creative:** Spread the items in one layer on a squared tray, count five random squares and scale up.; Mark some items, mix them back in, take a handful and see what share of it is marked. Then scale up from that share.; Photograph a part of the floor, count the tiles in the picture and use a grid.
 - **ch1s1 (5 min)**  
   *Parent does:* Choose the heap, the floor or the plant. Look and write down a guess for how many there are, with a reason. Then talk about how you might find the number without counting every one.  
   *Parent says:* How would you find out how many there are, if counting every one takes too long?  
@@ -584,7 +584,7 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
 1. (count) In Fibonacci's puzzle, month 6 has 21 pairs and month 7 has 34 pairs. How many pairs does month 8 have?  
    **Answer:** 55. *Why:* Each month's total is the last two added together: 21 + 34 = 55.
 2. (mcq) A doe has 20 to 30 young a year. Why does she not fill the land at home?  
-   Options: Rabbits at home lay fewer eggs / Hunters, cold and disease remove most of the young / Does stop breeding when the grass is long  
+   Options: Rabbits at home have fewer young / Hunters, cold and disease remove most of the young / Does stop breeding when the grass is long  
    **Answer:** Hunters, cold and disease remove most of the young. *Why:* In Spain the young are lost to lynx, foxes, eagles, winter cold and disease, so births and deaths nearly match.
 3. (fill) If 9 rabbits in 10 are killed, each survivor has ____ times the grass.  
    **Answer:** ['10']. *Why:* One rabbit now shares the grass that 10 shared. More of her young live, and the number is soon back.
@@ -679,9 +679,9 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
 8. (mcq) Why did the myxoma virus kill fewer rabbits as the years went by?  
    Options: The virus changed, and rabbits who resisted had more young / Mosquitoes stopped biting rabbits / Rabbits learned to avoid the virus  
    **Answer:** The virus changed, and rabbits who resisted had more young. *Why:* Fenner's tests showed both changes, a milder virus and rabbits who resisted better. The second choice is only half the story.
-9. (mcq) A cattle medicine poisoned India's vultures. Dead cattle lay uneaten. What happened next?  
-   Options: The cattle rotted without anyone noticing / Street dogs fed on them and their number rose / Dogs left the dead cattle alone  
-   **Answer:** Street dogs fed on them and their number rose. *Why:* The dead animals were food for dogs, who increased by crores. So did dog bites and rabies.
+9. (mcq) A spray kills nearly all the spiders in a field. What is likely to happen to the aphids that spiders eat?  
+   Options: Aphids stay the same, because spiders are small / Aphids rise, because fewer hunters are left / Aphids fall, because the spiders were their friends  
+   **Answer:** Aphids rise, because fewer hunters are left. *Why:* Spiders were holding the aphids' number down. With the hunters gone, more aphids live and the number rises. This is the same link as vultures and dogs, in a new place.
 10. (mcq) In Mizoram, rat numbers soar when the bamboo fruits. What is the main reason?  
    Options: The rats follow the bamboo from far away / The fruit makes the rats grow bigger / Huge fruit crops feed rats who breed without pause  
    **Answer:** Huge fruit crops feed rats who breed without pause. *Why:* A great supply of food lets births go up and deaths go down. When the fruit is gone, the rats crash.
@@ -698,9 +698,9 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
 ## Applications
 - India's Locust Warning Organisation, set up in 1939, watches the desert rains and the first crowds of locusts to warn farmers before swarms form. Look up the nearest office or read about the 2019 and 2020 swarms in Rajasthan and Gujarat.
 - Vultures are bred at the Pinjore centre in Haryana and other centres. They are set free once the cattle medicine diclofenac is out of the dead animals they eat. Ask a vet or a forest guard whether vultures nest near you.
-- Forest staff count tigers about every four years using cameras that take pictures when an animal walks by. The count of about 3,700 tigers in 2022 is an estimate from a sample, as in the Bean Census.
+- Forest staff count tigers about every four years using cameras that take pictures when an animal walks by. Each tiger has her own stripes, so the pictures show which tigers were seen. The count of about 3,700 tigers in 2022 is an estimate from a sample, because nobody can line up every tiger.
 - Health workers watch whether each sick person passes an illness to fewer than one other person. If so, the illness fades. The same number decides whether the virus in the Fierce and Mild Test spreads.
-- In the Biligiri Rangana hills of Karnataka, lantana spread after yearly fires were stopped. The Soliga people and craft workers now cut the stems and make furniture and life-sized elephants.
+- In the Biligiri Rangana hills of Karnataka, lantana spread after yearly fires were stopped. The Soliga people and craft workers now cut the stems and sell the furniture and elephant sculptures they make. Ask what else could be made from a plant that is spreading where you live.
 - As a safeguard against the next mautam, ginger and turmeric are grown in Mizoram, because rats leave them alone. Ask what crops in your own place a pest does not eat.
 - In Bengaluru, scientists released a small Mexican beetle in 1984 to eat the weed parthenium after testing the beetle on many crops. Ask where weeds spread near you and who clears them.
 
@@ -713,7 +713,7 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
 - Look at a poster at a zoo, a sanctuary or a museum showing a count of a rare animal. Notice whether the count is an estimate and what the poster says about how it was counted.
 
 ## Open questions
-- **Will the rabbits and the myxoma virus ever settle at a steady level?** After seventy years both are still changing. The rabbits keep getting tougher and some forms of the virus have become deadlier in new ways. Nobody can say whether this ends, cycles, or goes on.
+- **Will the rabbits and the myxoma virus ever settle at a steady level?** The rabbits keep getting tougher and some forms of the virus have become deadlier in new ways. Nobody can say whether this ends, cycles, or goes on.
 - **How does a bamboo count 48 years?** Plants of the same kind flower together even when grown far apart, so the clock seems to be inside them. No such clock has been found in the cells, and experiments would take a human lifetime.
 - **Can anyone tell beforehand which introduced species will multiply and do harm?** Scientists have lists of warning signs, such as fast breeding and a wide diet. The lists miss many cases and flag many harmless ones. The rabbit failed to spread for seventy years and then succeeded.
 - **Are the ups and downs of wild populations mostly caused by weather, food and enemies, or do many come from chaos?** Telling the two apart needs counts over many decades, and few species have them. The newest tests suggest chaos is commoner than was thought, but the methods are still argued.
@@ -728,8 +728,8 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
 ## Jokes
 - Why did the rabbit refuse to play hide-and-seek in Australia? *Because everybody kept finding thousands more of him.*
 - What did one rat say to the other when the bamboo fruit fell? *'Finally! A buffet that comes only once in 48 years!'*
-- Why did the virus quit the job of making rabbits sick too fast? *It kept running out of customers.*
-- What do you call a rabbit who loves maths? *A multiply-ing machine.*
+- Why did the virus quit the job of making rabbits sick too fast? *They kept running out of customers.*
+- Why are rabbits so good at maths? *Because they are always multiplying.*
 - Why did the mosquito get a prize at the rabbit meeting? *For bringing all the news from rabbit to rabbit.*
 - What did the vulture say to the dog? *'You are welcome to my leftovers, but I wish I had been asked.'*
 - Why did the lantana get invited to every garden? *Because it looked so pretty. Then it never left.*
@@ -753,7 +753,6 @@ Everybody Eats (sci.ecology.L4): Topic-level song
 - [A basic calculator](https://www.amazon.in/s?k=basic+calculator) (tool): For the estimates and the number patterns. About ₹100 to ₹250. Used in e2, a1, a3, ch1. The calculator on a phone does the same job.
 - [Squared paper or a notebook with squared pages](https://www.amazon.in/s?k=squared+notebook) (material): For the timeline, the graphs and the tray of squares. About ₹30 to ₹60. Used in a3, p1, ch1. Rule squares on plain paper with a pencil and a ruler.
 - [Printing of the control cards and the score sheet for Hold the Line](https://www.amazon.in/s?k=printer+paper+a4) (print): One page for the 8 control cards and one for the score sheet. About ₹5 to ₹10 a page at a print shop. Used in g1. Copy the cards by hand on 8 pieces of paper.
-- [A book to read aloud about the rabbit-proof fence, such as a children's book on Australian history](https://www.amazon.in/s?k=rabbit+proof+fence+book) (book): For a parent to read from if the child wants to know more about the rabbits of Australia. About ₹300 to ₹500, or borrow from a library. Used in a1. A library book or an article on a trusted museum website will do.
 
 ## Warm-up
 - What is a population? → All the living beings of one species who live in one place at one time.

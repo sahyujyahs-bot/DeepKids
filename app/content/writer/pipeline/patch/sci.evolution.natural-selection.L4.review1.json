@@ -1,0 +1,156 @@
+{
+ "unit": "sci.evolution.natural-selection.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a very long time, most people held that each kind of living being stays the same for ever. This fitted what everyone saw. A cat has kittens, never puppies, and nobody lives long enough to watch a species change. In 1809 the French naturalist Jean-Baptiste Lamarck argued that species do change, because bodies alter through use and pass the alteration on. Few accepted it, because nobody could show it happening. Charles Darwin came home from the Beagle voyage in 1836 with fossils of giant extinct animals that looked like the small living ones of the same region. That seemed odd if nothing ever changed. In 1838 he read Malthus on how many are born and how few live, and saw a cause that needed no striving and no plan. He kept it private. In 1858 Alfred Russel Wallace, collecting in the Malay islands, reached the same cause and wrote to him. Their papers were read in London on 1 July 1858. Darwin's book came out in November 1859, and within about ten years most naturalists agreed that species change. Agreement that selection is the main cause took until the 1930s."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "In 1848 nearly every peppered moth near Manchester, in England, was pale. Fifty years later nearly every one was dark, and today most are pale again. No moth changed colour in their own life, so what changed? In this lesson you hunt paper moths on two backgrounds and watch a group change over generations. You learn the three things that make this happen. You also learn how people tested the idea for 150 years, and how Charles Darwin and Alfred Russel Wallace both worked it out."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.0",
+   "value": "I can name the three things natural selection needs: differences between members, features passed from parents to young, and too many young for all of them to live."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.2.perspectives",
+   "after": "end",
+   "item": {
+    "who": "Charles Darwin, in 1859, on the word 'struggle'",
+    "explanation": "Darwin used 'struggle for existence' in a wide sense. A seedling at the edge of a desert struggles against drought, and no neighbour fights it. Many young die from cold, drought, disease or being eaten, and not from a fight between two neighbours."
+   }
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.who",
+   "value": "Evolutionary biologists since Darwin and Wallace"
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "Natural selection is what happens when members of a species differ and the differences are inherited. If some differences help their owners leave more young, those differences become more common in each generation."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.1.explanation",
+   "value": "Soot and chemicals on the leaves that caterpillars ate turned the moths dark directly. Other scientists could not repeat his experiments. Breeding also showed that the dark colour was inherited, whatever the caterpillars ate."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.definition",
+   "value": "An evolutionary algorithm is a way of designing. A computer makes many different designs, tests them, keeps the best and copies them with small random changes, again and again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "A small edge adds up. If one colour leaves just 1 extra young in every 100, that colour can still take over a group in about a thousand generations or more."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "A dark moth born in the year 1500 CE would probably have been eaten sooner than a pale moth, because the bark was pale. The same mutation was a handicap then."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "Darwin's wife Emma Darwin read and corrected his drafts, and their children helped with his experiments on plants and worms."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "When a medicine kills most bacteria, the few who can withstand the medicine are left to multiply. This is why doctors ask people not to take antibiotics they do not need."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Describing what happens among moths says nothing about what people ought to do. And in nature, helping is as common as fighting. Kropotkin collected many examples in 1902. Darwin himself wrote that sympathy for others is a deep part of the social instincts of people."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.claim",
+   "value": "Evolution has a direction: living beings get more complex and advanced over time."
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.0",
+   "value": "Is there a feature of you that helps in one place and gets in the way in another?"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Two Barks Test, the dark paper moths were usually caught first on the newspaper and last on the dark cloth. They were the same paper moths both times. In England, dark wings saved moths for a hundred years, and then got them eaten when the trees came clean. So a feature is not good or bad by itself. A moth's colour and the bark under the moth decide it together."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Two Barks Test the hunter usually caught more dark moths on newspaper and more newsprint moths on the dark cloth. Near Liverpool, dark peppered moths fell from more than 90 in every 100 to fewer than 10 after the air was cleaned."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 2016 a second team, working on Heliconius butterflies of South America, reported in the same issue of the journal Nature that cortex switches their yellow wing bands on and off. So moths and butterflies, whose lines split more than a hundred million years ago, use one gene for wing colour."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Soot did not make moths dark. So where did the dark colour come from? In 2016 a team in Liverpool led by Ilik Saccheri found the answer in the moths' DNA. In dark moths, an extra stretch of DNA about 22,000 letters long sits inside a gene called cortex. This stretch is a 'jumping gene', a piece of DNA who can copy themselves into a new place. From the DNA around the spot, the team worked out that the jump happened in about 1819. That was about thirty years before anyone caught a dark moth, and the jump happened in one single moth."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Write each fact on its own slip, or read them aloud and drop a bean on a plate. The facts: a dog's tail is cut short, and her puppies are born with full tails. A child who carries heavy water cans every day gets strong arms. A peppered moth is born dark. A boy learns to ride a bicycle. A scar from a fall. Brown eyes that run in a family. A parrot learns to say a word. The tall stems of pokkali rice. A female elephant who is born without tusks. Curly hair that runs in a family."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.parent",
+   "value": "Facts for the 'in the genes' plate: dark moth, brown eyes, pokkali's tall stems, elephant born without tusks, curly hair. Facts for the 'gained in life' plate: the cut tail, the strong arms, the bicycle, the scar and the parrot's word."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.3",
+   "value": "Test each design with at least 3 hunts, using different hunters or different starting looks."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.your_turn",
+   "value": "Invent your own way to hide a paper moth, using only things on the list. Test it three times. Write one sentence about what made it hard to see."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.8",
+   "value": "Count the pale moths now and compare with the count at the start of the year, after any top-up. A correct bet scores 1 point. If the number of pale moths is the same as before, nobody scores."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "A river is fished for years and only big fish are kept. Now the fish there grow up smaller. Why?",
+    "opts": [
+     "Each fish chose to stay small",
+     "Small fish were left alive and had young",
+     "The river got colder"
+    ],
+    "a": 1,
+    "why": "Keeping only the big fish leaves the small ones to have young, and size is partly inherited, so the group shifts. Fish do not choose to shrink, and cold is not what the story says.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Survival of the fittest",
+    "meaning": "A phrase coined by Herbert Spencer in 1864. In biology, fit means suited to the place, so that a living being leaves more young there. It does not mean strongest.",
+    "example": "Dark moths were fit on sooty bark and unfit on clean bark. They were the same moths, so fit is about the place.",
+    "art": "A pale moth and a dark moth, each on bark that matches the other one."
+   }
+  }
+ ]
+}

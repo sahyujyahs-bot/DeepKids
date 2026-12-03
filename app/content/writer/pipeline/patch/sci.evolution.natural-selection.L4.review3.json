@@ -1,0 +1,30 @@
+{
+ "unit": "sci.evolution.natural-selection.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "Dawkins and others say natural selection is a blind process. It has no aim and no awareness behind it, and nothing more should be read into it. Many religious people say the opposite. To them the fit between living beings and their places shows a maker's purpose. Both would disagree with the idea that the world shapes itself as one conscious whole."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.4.explanation",
+   "value": "He is reported to have pointed out that the ten avatars of Vishnu in the Puranas run from a fish to a tortoise, then a boar, then forms closer to human. He found the order striking. The stories are about Vishnu's forms. They do not say that one species changes into another."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "In 1952 Esther Lederberg and Joshua Lederberg pressed a velvet pad on a dish of bacteria. They stamped copies onto new dishes. Some bacteria could survive a drug, and they were already there before the drug was added."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "Suppose the number of crows in your town is about the same as last year. Then each pair raised only about two young who lived to take their place."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a very long time, most people held that each kind of living being stays the same for ever. This fitted what everyone saw. A cat has kittens, never puppies, and nobody lives long enough to watch a species change. In 1809 the French naturalist Jean-Baptiste Lamarck argued that species do change, because bodies alter through use and pass the alteration on. Few accepted it, because nobody could show it happening. In 1836 Charles Darwin came home from the Beagle voyage with fossils of giant extinct animals. They looked like the small living animals of the same region. That seemed odd if nothing ever changed. In 1838 he read Malthus on how many are born and how few live. He saw a cause that needed no striving and no plan, and kept it private. In 1858 Alfred Russel Wallace, collecting in the Malay islands, reached the same cause and wrote to him. Their papers were read in London on 1 July 1858. Darwin's book came out in November 1859, and within about ten years most naturalists agreed that species change. Agreement that selection is the main cause took until the 1930s."
+  }
+ ]
+}
