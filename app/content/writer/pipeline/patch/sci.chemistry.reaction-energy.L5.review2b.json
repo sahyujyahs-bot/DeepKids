@@ -1,0 +1,27 @@
+{
+ "unit": "sci.chemistry.reaction-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "We say 'petrol is full of energy' and 'rice gives you energy'. Seal petrol in a tin with no air and it gives nothing, for ever. The heat of burning comes from the new bonds made when fuel atoms join with oxygen atoms. Together they give out far more energy than breaking the old bonds cost. Oxygen matters as much as the fuel. The two atoms of an oxygen pair are held by a bond that is easy to break. Afterwards each oxygen atom makes several bonds with carbon or hydrogen, and together those give back much more. So half of every fire is the air. The same is true of food. A spoon of sugar gives your cells most of its energy only because you also breathe in oxygen every few seconds."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A reaction cannot be described without its surroundings, because the heat has to come from them or go to them. Whether a reaction goes at all depends on the temperature of what is around it, as ice shows. The same is true of you: your heat is borrowed from leaves and returned to the air. That is a measured fact about energy, and it points further. Some traditions, such as the Upanishads, go one step further. They say that consciousness is the ground from which all of this arises. On that view the leaf, the flame and the hand are one ground exchanging with itself. Science has not shown this, and many scientists do not take that step. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.p",
+   "value": "True or false: when ATP is split in a cell, the energy comes from the last bond of ATP breaking."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Take hydrogen burning in oxygen to make water. Think of 4 grams of hydrogen and 32 grams of oxygen. First, old bonds must break. Breaking all the hydrogen pairs and all the oxygen pairs takes about 1,370 kilojoules. Then the atoms join as water, with each oxygen atom holding two hydrogen atoms. Making all those new bonds gives out about 1,850 kilojoules. The difference, about 480 kilojoules, leaves as heat. This is for water made as steam. Water made as liquid gives out a little more, because steam turning into liquid gives out heat too. About 480 kilojoules can bring more than a litre of tap water to the boil. Three bonds broke and four formed, and the four give back more than the three cost. The heat is the difference."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

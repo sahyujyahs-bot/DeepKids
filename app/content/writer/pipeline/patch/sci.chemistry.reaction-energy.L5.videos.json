@@ -1,0 +1,5 @@
+{"unit": "sci.chemistry.reaction-energy.L5", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "What Are Endothermic & Exothermic Reactions | Chemistry", "channel": "FuseSchool", "mins": 4, "youtube": "eJXL0IrbtqE", "why": "To see a reaction that gives out heat and one that takes heat in, and what each does to the things around it."}},
+{"op": "set", "path": "videos.1", "value": {"title": "Activation Energy", "channel": "Bozeman Science", "mins": 5, "youtube": "YacsIU97OFc", "why": "To see why a reaction that gives out heat can still need a spark, using a drawing of the energy hill."}},
+{"op": "set", "path": "videos.2", "value": {"title": "Cellular Respiration (UPDATED)", "channel": "Amoeba Sisters", "mins": 9, "youtube": "eJ9Zjc-jdys", "why": "To see how a cell joins glucose with oxygen in small steps to make ATP, the energy the body uses."}}
+]}

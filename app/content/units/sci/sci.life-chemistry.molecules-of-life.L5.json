@@ -3,7 +3,7 @@
  "title": "The molecules of life: carbohydrates, lipids, proteins and nucleic acids, and what each does in a living body",
  "level": 5,
  "summary": {
-  "text": "A silkworm eats only mulberry leaves and spins silk, and a calf drinks only milk and grows horns, hooves and muscle. How does one kind of food turn into so many different things? In this lesson you meet the four families of large molecules that every living being is built from: carbohydrates, lipids, proteins and nucleic acids. You learn what each family does, how a body takes food apart and builds its own, and why a banyan, a bacterium and you all use the same four.",
+  "text": "A silkworm eats only mulberry leaves and spins silk, and a calf drinks only milk and grows horns, hooves and muscle. How does one kind of food turn into so many different things? In this lesson you meet the four families of large molecules that every living being is built from: carbohydrates, lipids, proteins and nucleic acids. You learn what each family does and how a body takes food apart and builds its own. You also find out why a banyan, a bacterium and you all use the same four.",
   "art": "A steel plate with rice, dal, a spoon of ghee and a boiled egg, with four zoom circles showing a chain of sugar units, a fat molecule with three tails, a folded protein and a short twisted ladder of DNA."
  },
  "intro": {
@@ -25,10 +25,10 @@
   {
    "concept": "A living body is mostly water plus four families of large carbon molecules",
    "status": "defined",
-   "definition": "The four families of large molecules found in all living beings are carbohydrates, lipids, proteins and nucleic acids. Together with water and some minerals, which are simple substances such as salt and calcium, they make up almost all of any living body.",
+   "definition": "Every living being is built from water, a few minerals such as salt and calcium, and four families of large molecules. Chemists name them carbohydrates, lipids, proteins and nucleic acids.",
    "description": "Take any living being: a tulsi plant, a crow, a mushroom, a bacterium, you. Chemists who take a tiny sample apart find the same list every time. Most of the sample is water. In a grown human body, roughly 60 parts in every 100 by weight are water. Nearly all the rest belongs to four families of molecules built around chains and rings of carbon atoms. Carbohydrates are the sugars and the chains made from sugars. Lipids are the fats, oils and waxes. Proteins are chains that fold into working shapes. Nucleic acids, DNA and RNA, carry instructions. Each family has its own jobs, and no living being manages without all four.",
    "examples": [
-    "In a bacterium such as E. coli, about 70 parts in 100 are water. More than half of what is left is protein.",
+    "In a bacterium such as E. coli, about 7 parts in every 10 are water. More than half of what is left is protein.",
     "A grain of rice is mostly carbohydrate, with some protein, a little lipid, and DNA in every cell."
    ],
    "perspectives": [],
@@ -99,7 +99,7 @@
   {
    "concept": "Lipids are the molecules that do not mix with water, and fats and oils store the most energy in the least weight",
    "status": "defined",
-   "definition": "Lipids are a family of molecules, made mostly of carbon and hydrogen, that do not dissolve in water. Fats and oils are lipids in which three long chains called fatty acids are joined to a small molecule called glycerol.",
+   "definition": "Lipids are a family of molecules that do not dissolve in water. Fats and oils are lipids made of three long chains, called fatty acids, joined to a small molecule called glycerol.",
    "description": "Pour oil into water and the oil floats in drops. That one behaviour puts a molecule in the lipid family. A fat that is liquid at room temperature is called an oil. Gram for gram, fat stores more than twice as much energy as carbohydrate or protein. One gram of fat gives about 37 kilojoules when joined with oxygen. One gram of starch gives about 17. Fat also packs with no water around it. So fat is the lightest way to carry a large store of fuel. Seeds pack oil to feed the young plant. Animals carry fat under the skin and around organs, where the fat also holds heat in and cushions against knocks.",
    "examples": [
     "Groundnut, sesame, mustard seed and coconut are all seeds or fruits in which a plant has stored oil.",
@@ -263,7 +263,7 @@
    "description": "A protein's job depends on the order of the amino acids. Something must remember that order. DNA molecules do. Each DNA chain is written in four kinds of nucleotide, known by the letters A, T, G and C. A cell copies one stretch of DNA into RNA, a close relative that can leave the cell's centre. The cell then reads the RNA three letters at a time. Each group of three stands for one amino acid. Four letters taken three at a time give 64 groups, which is more than enough for twenty amino acids. So most amino acids have several spellings. In the 1960s, Marshall Nirenberg, Har Gobind Khorana and others worked out which group means which amino acid.",
    "examples": [
     "Khorana was born in a village in Punjab, in what was then British India. He made RNA chains with known repeating letters and saw which amino acids they produced. He shared the Nobel Prize in 1968.",
-    "The DNA in one human cell holds about 300 crore pairs of letters. Stretched out, the chains would be about 2 metres long."
+    "In 1929, Karl Lohmann in Germany found ATP in muscle. At the same time, Cyrus Fiske and Yellapragada Subbarow found it in the United States. Subbarow was born in Bhimavaram, in today's Andhra Pradesh."
    ],
    "perspectives": [],
    "one_view": "The genetic code has been read in thousands of species and confirmed by building genes to order.",
@@ -276,7 +276,7 @@
    "definition": "ATP is a nucleotide with three phosphate groups in a row. Cells use ATP to carry energy from the reactions that give energy out to the reactions that need energy put in.",
    "description": "Nucleotides are not only letters. One of the four RNA letters, with two extra phosphate groups added, is ATP. A phosphate group is a phosphorus atom surrounded by oxygen atoms. When a cell joins glucose with oxygen, the cell uses part of the energy to make ATP. ATP molecules then drift to wherever work is being done. There the last phosphate is passed on, and the reaction that needed a push can go. What is left is rebuilt into ATP and used again. So ATP works like small change in a market. Big notes of fuel are broken into coins that every stall accepts. A cell holds only a little ATP at any moment and remakes each molecule many times a day.",
    "examples": [
-    "ATP was found in muscle in 1929, by Karl Lohmann in Germany and separately by Cyrus Fiske and Yellapragada Subbarow in the United States. Subbarow was born in Bhimavaram in today's Andhra Pradesh.",
+    "The DNA in one human cell holds about six hundred crore pairs of letters, in two copies of the instructions. Stretched out, the chains would be about 2 metres long.",
     "A firefly's light, a muscle's pull and the copying of DNA all run on ATP.",
     "Bacteria, mushrooms, mango trees and humans all use the same ATP."
    ],
@@ -291,7 +291,7 @@
    "definition": "A ribosome is a tiny machine found in every cell that reads an RNA message and joins amino acids in the order the message gives. Ribosomes are made of RNA and proteins together.",
    "description": "An RNA copy of a gene is only a list. Something has to read the list and build the chain. That is the work of ribosomes. An RNA message threads through a ribosome like a tape. For each group of three letters, a small helper RNA brings the matching amino acid. The ribosome joins that amino acid to the growing chain and moves on three letters. A bacterium's ribosome adds about 15 to 20 amino acids every second. One cell can hold many thousands of ribosomes. In about 2000, scientists finally saw the ribosome atom by atom. They found a surprise: the part that joins the amino acids is made of RNA and not of protein.",
    "examples": [
-    "Venkatraman Ramakrishnan was born in Chidambaram in Tamil Nadu. In 2009 he shared the Nobel Prize in Chemistry with Ada Yonath of Israel and Thomas Steitz of the United States, for showing the structure of the ribosome.",
+    "Venkatraman Ramakrishnan was born in Chidambaram in Tamil Nadu. He shared the 2009 Nobel Prize in Chemistry with Ada Yonath of Israel and Thomas Steitz of the United States. They showed the structure of the ribosome.",
     "Ada Yonath began trying to make crystals of ribosomes around 1980, when many scientists thought this could not be done.",
     "Several antibiotics work by jamming the ribosomes of bacteria. Human ribosomes are a little different, so they keep working."
    ],
@@ -427,7 +427,7 @@
   {
    "claim": "A protein alone, with no DNA or RNA, can carry information from one body to another and cause disease.",
    "who": "Stanley Prusiner, from 1982",
-   "for": "Certain brain diseases of sheep, cattle and people could be passed on by material that stayed infectious after treatments that destroy nucleic acids. Prusiner showed that the agent is a misfolded protein, which he named a prion, that makes normal copies of the same protein misfold in turn.",
+   "for": "Some brain diseases of sheep, cattle and people spread by material that stayed infectious after treatments that destroy DNA and RNA. Prusiner showed that the cause is a misfolded protein, which he named a prion. A prion makes normal copies of the same protein misfold too.",
    "against": "For years many scientists expected a hidden virus to be found, because all other infections need nucleic acid. None was found, and prions made in the laboratory were shown to pass on disease. Prusiner received the Nobel Prize in 1997.",
    "status": "accepted",
    "context": "This claim was once a minority view and is now accepted. It is here because it broke the rule that only nucleic acids can pass information on."
@@ -436,7 +436,7 @@
    "claim": "Viruses are living beings.",
    "who": "Virologists such as Patrick Forterre and Jean-Michel Claverie, against the older textbook view",
    "for": "Viruses have genes, evolve, and are built from the same families of molecules as cells. Some giant viruses found since 2003 have more genes than some bacteria. Forterre argues that the living form of a virus is the infected cell, taken over as a 'virus factory'.",
-   "against": "A virus has no ribosomes and cannot make ATP or any protein without a cell. Many biologists say that something unable to do any chemistry by themselves is better called a part of life than a living being.",
+   "against": "A virus has no ribosomes. Without a cell, viruses can make no ATP and no protein. Many biologists say that something unable to do any chemistry alone is better called a part of life than a living being.",
    "status": "debated",
    "context": "Scientists disagree here, and the disagreement is partly about what the word 'life' should mean."
   },
@@ -538,7 +538,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Until the 1800s, most chemists believed that the substances of living bodies could be made only by a 'vital force' inside living things. It was a fair belief: nobody had ever made one in a flask. In 1828 Friedrich Wöhler in Germany made urea, a substance found in urine, from a mineral salt. Others followed, and the belief slowly faded. In 1827 William Prout in England sorted foods into three classes: sugary, oily and albuminous. These became carbohydrates, lipids and proteins. In 1869 Friedrich Miescher, working in Germany with pus from hospital bandages, found a new substance rich in phosphorus in the centres of cells. He named the new substance nuclein. This was the fourth family. For decades most scientists thought nuclein too plain to matter and expected proteins to carry inheritance. In 1944 Oswald Avery's team showed that DNA does. In the 1950s Dorothy Hodgkin in Oxford and others used X-rays to find the exact shapes of these molecules, and Rosalind Franklin's X-ray pictures revealed the shape of DNA.",
+  "story": "Until the 1800s, most chemists believed that the substances of living bodies could be made only by a 'vital force' inside living things. It was a fair belief: nobody had ever made one in a flask. In 1828 Friedrich Wöhler in Germany made urea, a substance found in urine, from a mineral salt. Others followed, and the belief slowly faded. In 1827 William Prout in England sorted foods into three classes: sugary, oily and albuminous. These became carbohydrates, lipids and proteins. In 1869 Friedrich Miescher, working in Germany with pus from hospital bandages, found a new substance rich in phosphorus in the centres of cells. He named the new substance nuclein. This was the fourth family. For decades most scientists thought nuclein too plain to matter and expected proteins to carry inheritance. In 1944 Oswald Avery's team showed that DNA does. In the 1950s, X-rays let people see the shapes of these molecules. Dorothy Hodgkin in Oxford found the shapes of penicillin and vitamin B12. Rosalind Franklin's X-ray pictures in London showed the shape of DNA.",
   "who": "Friedrich Wöhler, William Prout, Friedrich Miescher, Oswald Avery, Colin MacLeod, Maclyn McCarty, Dorothy Hodgkin, Rosalind Franklin",
   "when": "1827 to the 1950s",
   "wrong_idea": "People believed that living bodies needed a special life force to make their substances. Later they believed that nucleic acids were too plain to carry inheritance."
@@ -555,7 +555,7 @@
    "what_is_life": "No single molecule in a cell eats or grows. Carbohydrates, lipids, proteins and nucleic acids each do one kind of work, and each needs the others. Seen through this lesson, life is what these four do together, and no one of them holds it.",
    "what_is_this_world": "The same four families build a banyan, a tiger and a bacterium, and their units have been found in rocks from space. The stuff of living bodies is ordinary matter arranged in certain ways. So the world is not split into dead material and living beings. It is one material that can live."
   },
-  "thread": "You tested foods and found the same families in a seed and in milk. Then you learnt that a body takes those molecules apart and builds its own from the pieces, so that matter flows through every living being. A leaf becomes a caterpillar, and dal becomes a hand. The line between one body and the next is real for a while and crossed all the time. Consciousness is the ground from which matter and its patterns arise, and each living being is that ground taking a shape for a time. Many scientists do not take that last step, and their view is given below.",
+  "thread": "You tested foods and found the same families in a seed and in milk. Then you learnt that a body takes those molecules apart and builds its own from the pieces, so that matter flows through every living being. A leaf becomes a caterpillar, and dal becomes a hand. The line between one body and the next is real for a while and crossed all the time. Some traditions, such as the Upanishads, go one step further. They say that consciousness is the ground from which matter and its patterns arise. On that view each living being is that ground taking a shape for a time. Science has not shown this, and many scientists do not take that step. Their view is given below.",
   "teachings": [
    {
     "source": "Taittiriya Upanishad",
@@ -641,7 +641,7 @@
    "Liver and muscle glycogen is about a day's supply.",
    "Chewed rice or roti usually tastes slightly sweet after about a minute.",
    "Iodine solution turns blue-black with starch.",
-   "Cellulose links differ from starch links by every second glucose being flipped. Humans lack the enzyme to cut cellulose. Cow and termite gut microbes cut it.",
+   "Cellulose links differ from starch links by every second glucose being flipped. Humans lack the enzyme that cuts cellulose. Microbes in the guts of cows and termites cut it for them.",
    "Chitin is in insect outer skins and fungal cell walls.",
    "Amur falcons stop in Nagaland and nearby states in autumn and fatten before a long sea crossing towards Africa.",
    "A cell membrane is a few millionths of a millimetre thick.",
@@ -658,7 +658,7 @@
    "Gut lining cells last a few days and red blood cells about four months.",
    "Taittiriya Upanishad on beings born from food and 'I am food, I am the eater of food'. Chandogya Upanishad on food dividing into three parts. Charaka Samhita on the body as the product of food.",
    "Genetic code: 64 three-letter groups. Khorana born in Punjab in British India, Nobel Prize 1968 with Nirenberg and Holley.",
-   "Human DNA: about 300 crore letter pairs and about 2 metres per cell.",
+   "Human cell DNA: about 600 crore letter pairs in two copies, and about 2 metres long per cell.",
    "ATP found in 1929 by Lohmann, and by Fiske and Subbarow. Subbarow born in Bhimavaram.",
    "Bacterial ribosomes add about 15 to 20 amino acids per second. The joining site is RNA. Ribosome structures about 2000. Nobel 2009 to Ramakrishnan (born Chidambaram), Yonath and Steitz. Yonath began crystals about 1980.",
    "ABO blood groups differ by the sugar at the tip of a chain. O lacks that last sugar.",
@@ -802,7 +802,7 @@
   },
   {
    "term": "Lactose",
-   "meaning": "The sugar in milk, made of one glucose joined to one galactose.",
+   "meaning": "A sugar made of one glucose joined to one galactose. It is the main sugar in milk.",
    "example": "A glass of milk holds lactose.",
    "art": "A glass of milk with two linked rings drawn beside it."
   },
@@ -814,7 +814,7 @@
   },
   {
    "term": "Glycogen",
-   "meaning": "A chain of glucose that animals store as fuel, mostly in the liver and muscles.",
+   "meaning": "A branched chain of glucose that animals store as fuel in the liver and muscles.",
    "example": "Between meals, your liver cuts glucose off glycogen and sends it into your blood.",
    "art": "A liver and a muscle with tiny branched chains of beads inside."
   },
@@ -885,16 +885,16 @@
    "art": "A small molecule travelling in a blood vessel to a cell."
   },
   {
-   "term": "Vitamin",
-   "meaning": "A small molecule that a body needs in tiny amounts to keep working.",
-   "example": "Sunlit skin makes vitamin D.",
-   "art": "A child in the sun with a small vitamin symbol over the skin."
-  },
-  {
    "term": "Mineral",
    "meaning": "A simple substance, such as salt, calcium or iron, that a body needs and that is not built from chains of carbon.",
    "example": "The calcium in your bones is a mineral.",
    "art": "A bone with a small label saying calcium."
+  },
+  {
+   "term": "Vitamin",
+   "meaning": "A small molecule that a body needs in tiny amounts to keep working.",
+   "example": "Sunlit skin makes vitamin D.",
+   "art": "A child in the sun with a small vitamin symbol over the skin."
   },
   {
    "term": "Amino acid",
@@ -1172,7 +1172,7 @@
     "Turn the card over and read the back. If your family was right, keep the card for 1 point. If you also named a job that fits the back, take 1 job point.",
     "If your family was wrong, put the card in the middle in a tricky pile. A wrong answer is never a loss of points.",
     "The game ends when the draw pile is empty. The 24 cards make 12 turns each for 2 players, 8 for 3 players and 6 for 4 players.",
-    "Then go through the tricky pile together. For each card, the first player who can say why it belongs where the back says takes the card and 1 point.",
+    "Then go through the tricky pile together. For each card, the first player who can say why it belongs where the back says takes the card and 1 point. If nobody can, read the back aloud and put the card aside with no point.",
     "The player with the most points wins. Tied players share the win."
    ],
    "flow": [
@@ -2057,7 +2057,7 @@
        ]
       }
      ],
-     "parent": "Bowl A should have set into soft curd with some thin liquid on top. Bowl B should still be liquid, although in hot weather it may also begin to turn sour from bacteria that came from the air. That would be a finding too. If A has not set after 24 hours, the starter was too old or the room too cold. Try again with fresh starter, in a warmer place. If you miss day 2, cover bowl A and put it in the fridge as soon as you can. Do the straining the next day.",
+     "parent": "Bowl A should have set into soft curd with some thin liquid on top. Bowl B should still be liquid, although in hot weather it may also begin to turn sour from bacteria that came from the air. That would be a finding too. If A has not set after 24 hours, the starter was too old or the room too cold. Try again with fresh starter, in a warmer place. If you miss day 2, cover bowl A and put it in the fridge as soon as you can. Do the straining the next day. With no fridge, keep bowl A covered in the coolest corner and strain it that same evening.",
      "wait": "Leave the bowls overnight, for 8 to 16 hours."
     },
     {
@@ -2089,7 +2089,7 @@
    "id": "ch1",
    "title": "A light trek snack bag with energy that lasts",
    "mins": 30,
-   "context": "This is a design problem. You plan a snack bag for a day-long walk that is light to carry and gives both quick and long-lasting fuel, using what you know about carbohydrates, fats and proteins.",
+   "context": "This is a design problem. You plan a snack bag for a day-long walk. The bag must be light to carry and give both quick and long-lasting fuel. Use what you know about carbohydrates, fats and proteins.",
    "problem": "Plan a snack bag of no more than 300 grams for a day-long walk. It must give quick fuel, long-lasting fuel and some proteins for the body to build with. There is more than one good answer.",
    "constraints": [
     "The bag must weigh no more than 300 grams, counted from the packets or with a kitchen scale.",
@@ -2200,7 +2200,7 @@
    "title": "The four families and their jobs (core)",
    "tier": "core",
    "mins": 25,
-   "context": "This sheet checks that you can name the four families of molecules, say what each does, and say how a chain is built.",
+   "context": "This sheet checks that you can name the four families, say what each does and say how a chain is built.",
    "items": [
     {
      "t": "sort",
@@ -2405,7 +2405,7 @@
    "title": "Chains, shapes and the body's rebuild (stretch)",
    "tier": "stretch",
    "mins": 30,
-   "context": "This sheet checks that you can count and explain chains, say what changes a protein's shape, and say how a body takes food apart and builds itself again.",
+   "context": "This sheet checks that you can count chains, say what changes a protein's shape, and say how a body rebuilds itself from food.",
    "items": [
     {
      "t": "count",
@@ -2585,7 +2585,7 @@
     },
     {
      "t": "mcq",
-     "p": "The vitamins A, D, E and K dissolve in fat and not in water. What does this suggest about a meal with no fat at all?",
+     "p": "Vitamins A, D, E and K dissolve in fat, not in water. What may happen if a meal has no fat?",
      "opts": [
       "Those vitamins would turn into sugar",
       "The body may take in less of those vitamins from that meal",
@@ -2602,7 +2602,7 @@
    "title": "Code, shape and open questions (challenge)",
    "tier": "challenge",
    "mins": 35,
-   "context": "This sheet checks that you can reason about codes, shapes and chains, and think about what science does and does not know about the molecules of life.",
+   "context": "This sheet checks that you can reason about codes, shapes and chains. It also asks what science does and does not know about the molecules of life.",
    "items": [
     {
      "t": "count",
@@ -3063,7 +3063,7 @@
    "explain": "60 ÷ 100 × 40 = 24. The rest is 40 - 24 = 16.",
    "math_unit": "math.fractions.percentages.L5",
    "context": "This problem uses the lesson's rough figure for the water in a body.",
-   "why_maths": "A percentage is a part of a whole, and it shows how much of a living body is water, and how little is the families of large molecules."
+   "why_maths": "A percentage is a part of a whole. It shows how much of a living body is water and how little is the large molecules."
   }
  ],
  "song": {
@@ -3074,31 +3074,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Biomolecules: carbohydrates, lipids, proteins and nucleic acids",
-   "channel": "To be found",
+   "title": "Biomolecules (Updated 2023)",
+   "channel": "Amoeba Sisters",
    "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the four families of molecules and the small units that build the chains.",
-   "check": "Search for a clear, short video on the four families. Not yet chosen."
+   "youtube": "1Dx7LDwINLU",
+   "why": "To see the four families of molecules, and the small units that link together to build each chain."
   },
   {
-   "title": "How a protein folds and why shape matters",
-   "channel": "To be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a chain of amino acids fold into a working shape.",
-   "check": "Search for a video on protein folding. Not yet chosen."
+   "title": "Protein Structure and Folding",
+   "channel": "Amoeba Sisters",
+   "mins": 8,
+   "youtube": "hok2hyED9go",
+   "why": "To see a chain of amino acids fold into a working shape, and why the shape matters."
   },
   {
-   "title": "From DNA to protein: transcription and translation",
-   "channel": "To be found",
-   "mins": 7,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see an RNA copy read by a ribosome, three letters at a time.",
-   "check": "Search for a short video on how a ribosome reads RNA. Not yet chosen."
+   "title": "From DNA to protein - 3D",
+   "channel": "yourgenome",
+   "mins": 3,
+   "youtube": "gG7uCskUOrA",
+   "why": "To see how the instructions in DNA are copied and then used to build a protein."
   }
  ],
  "buy": [

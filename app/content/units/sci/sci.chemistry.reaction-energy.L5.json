@@ -43,7 +43,7 @@
    "definition": "An exothermic reaction is a reaction that gives heat to the things around it, so they get hotter. 'Exo' means out and 'thermic' means heat.",
    "description": "Burning is the exothermic reaction everyone knows. Wood, cooking gas, kerosene and candle wax all join with oxygen and give out heat and light. Many exothermic reactions have no flame at all. Iron rusting gives out heat, so slowly that the gate never feels hot. The heat leaves as fast as it is made. Put the same reaction in a small packet with iron powder, and it becomes a hand warmer that stays hot for hours. The reaction in your own cells that joins food with oxygen is exothermic too. It keeps your body near 37 degrees Celsius on a cold morning in Ooty.",
    "examples": [
-    "Chuna, also called quicklime, gets very hot when water is poured on it. Whitewash workers know this well. It can burn skin and eyes, so this is one to read about and never to try.",
+    "Fresh chuna, which is quicklime, gets very hot when water is poured on it. Whitewash workers know this well. It can burn skin and eyes, so this is one to read about and never to try.",
     "A compost heap gets hot in the middle. Microbes in the heap are breaking down leaves and peels, and their reactions give out heat.",
     "Idli batter left to ferment overnight is slightly hotter than the room, because the yeasts and bacteria in the batter give out heat as they feed.",
     "A bombardier beetle mixes two liquids inside their body. The reaction is so exothermic that the spray comes out close to the boiling point of water."
@@ -154,7 +154,7 @@
    "concept": "A reaction is exothermic when the new bonds give out more energy than breaking the old bonds took",
    "status": "defined",
    "definition": "The heat of a reaction is the energy given out by all the bonds made, minus the energy taken in by all the bonds broken. If more comes out than went in, the reaction is exothermic. If less comes out, it is endothermic.",
-   "description": "Take hydrogen burning in oxygen to make water. Think of 4 grams of hydrogen and 32 grams of oxygen. First, old bonds must break. Breaking all the hydrogen pairs and all the oxygen pairs takes about 1,370 kilojoules. Then the atoms join as water, with each oxygen atom holding two hydrogen atoms. Making all those new bonds gives out about 1,850 kilojoules. So 1,370 went in and 1,850 came out. The difference, about 480 kilojoules, leaves as heat. This is for water made as steam. Water made as liquid gives out a little more, because steam turning into liquid gives out heat too. That is enough to bring more than a litre of tap water to the boil. The bonds in water are stronger than the bonds the atoms had before, and the heat is the difference.",
+   "description": "Take hydrogen burning in oxygen to make water. Think of 4 grams of hydrogen and 32 grams of oxygen. First, old bonds must break. Breaking all the hydrogen pairs and all the oxygen pairs takes about 1,370 kilojoules. Then the atoms join as water, with each oxygen atom holding two hydrogen atoms. Making all those new bonds gives out about 1,850 kilojoules. The difference, about 480 kilojoules, leaves as heat. This is for water made as steam. Water made as liquid gives out a little more, because steam turning into liquid gives out heat too. About 480 kilojoules can bring more than a litre of tap water to the boil. Three bonds broke and four formed, and the four give back more than the three cost. The heat is the difference.",
    "examples": [
     "In an endothermic reaction the sums go the other way. Breaking the old bonds costs more than the new, weaker bonds pay back, and the shortfall is taken from the surroundings as heat.",
     "Run the water reaction backwards and split 36 grams of water vapour. You must now put in the same 480 kilojoules that came out."
@@ -168,7 +168,7 @@
    "concept": "A fuel alone holds no heat: the energy belongs to the fuel and the oxygen together",
    "status": "defined",
    "definition": "The chemical energy of a fuel is the energy that would come out if the fuel reacted with oxygen. It is a property of the two together, and of the products they would make.",
-   "description": "We say 'petrol is full of energy' and 'rice gives you energy'. Seal petrol in a tin with no air and it gives nothing, for ever. The heat of burning comes from the strong new bonds made when fuel atoms join with oxygen atoms. Oxygen matters as much as the fuel. Its atoms are held to each other by a rather weak bond, and they make much stronger bonds with carbon and hydrogen. So half of every fire is the air. The same is true of food. A spoon of sugar gives your cells most of its energy only because you also breathe in oxygen every few seconds.",
+   "description": "We say 'petrol is full of energy' and 'rice gives you energy'. Seal petrol in a tin with no air and it gives nothing, for ever. The heat of burning comes from the new bonds made when fuel atoms join with oxygen atoms. Together they give out far more energy than breaking the old bonds cost. Oxygen matters as much as the fuel. The two atoms of an oxygen pair are held by a bond that is easy to break. Afterwards each oxygen atom makes several bonds with carbon or hydrogen, and together those give back much more. So half of every fire is the air. The same is true of food. A spoon of sugar gives your cells most of its energy only because you also breathe in oxygen every few seconds.",
    "examples": [
     "A candle under an upturned tumbler goes out while most of the wax is still there. The wax did not run out of energy. The pair ran out of one partner.",
     "On the Moon there is no air. A rocket there must carry its own oxygen as well as its fuel.",
@@ -563,7 +563,7 @@
    "what_is_life": "A living being takes in energy, uses the drop to build and to move, and gives heat back. A leaf climbs the energy hill, and an animal comes down the same hill. Seen through this lesson, life is that round trip kept going, with each being doing part of it.",
    "what_is_this_world": "Nothing in the world changes without energy moving to or from the things around it. The total never changes, and it keeps spreading. So the world is not a set of separate events. It is one account of energy, kept by everything together."
   },
-  "thread": "A reaction cannot be described without its surroundings, because the heat has to come from them or go to them. Whether a reaction goes at all depends on the temperature of what is around it, as ice shows. The same is true of you: your heat is borrowed from leaves and returned to the air. That is a measured fact about energy, and it points further. Consciousness is the ground from which all of this arises, and the leaf, the flame and the hand are that one ground exchanging with itself. Many scientists do not take that last step, and their view is given below.",
+  "thread": "A reaction cannot be described without its surroundings, because the heat has to come from them or go to them. Whether a reaction goes at all depends on the temperature of what is around it, as ice shows. The same is true of you: your heat is borrowed from leaves and returned to the air. That is a measured fact about energy, and it points further. Some traditions, such as the Upanishads, go one step further. They say that consciousness is the ground from which all of this arises. On that view the leaf, the flame and the hand are one ground exchanging with itself. Science has not shown this, and many scientists do not take that step. Their view is given below.",
   "teachings": [
    {
     "source": "Katha Upanishad",
@@ -1101,7 +1101,7 @@
     "Turn the card over and read the back. If your first answer was right, keep the card in front of you for 1 point. If you also named chemical or physical correctly, take 1 bonus point.",
     "If your first answer was wrong, put the card in the middle in a tricky pile. A wrong answer is never a loss of points.",
     "The game ends when the draw pile is empty. The 24 cards make 12 turns each for 2 players, 8 for 3 players and 6 for 4 players.",
-    "Then go through the tricky pile together. For each card, the first player who can say the reason in their own words, without looking at the back, takes the card and 1 point.",
+    "Then go through the tricky pile together. For each card, the first player who can say the reason in their own words, without looking at the back, takes the card and 1 point. If nobody can, read the back aloud and put the card aside with no point.",
     "The player with the most points wins. Tied players share the win."
    ],
    "flow": [
@@ -1642,6 +1642,10 @@
     {
      "item": "paper and a pencil",
      "qty": 1
+    },
+    {
+     "item": "4 small pieces of sticky tape to hold the pencil and marker still",
+     "qty": 4
     }
    ],
    "schedule": [
@@ -1659,7 +1663,7 @@
     },
     {
      "art": "A pencil lying across a sloping book with a marble resting against it on the uphill side.",
-     "caption": "2. Lay the pencil across the book halfway down and rest the marble just above it."
+     "caption": "2. Tape the pencil across the book halfway down and rest the marble just above it."
     },
     {
      "art": "A finger pushing the marble over the pencil, with a dotted path down to the foot of the slope.",
@@ -1670,7 +1674,7 @@
     {
      "id": "a2s1",
      "mins": 6,
-     "do": "Build the slope. Prop one end of the book about 5 centimetres high. Lay the pencil across the book halfway down. Rest the marble against the pencil on the upper side. Do not push. Watch whether the marble rolls.",
+     "do": "Build the slope. Prop one end of the book about 5 centimetres high. Lay the pencil across the book halfway down and tape it down at both ends so that it cannot roll. Rest the marble against the pencil on the upper side. Do not push. Watch whether the marble rolls.",
      "say": "The marble could roll all the way down. Why doesn't it? What is stopping it?",
      "kid": "Build the slope. Rest the marble above the pencil. Watch.",
      "adult": false,
@@ -1687,7 +1691,7 @@
     {
      "id": "a2s2",
      "mins": 8,
-     "do": "Flick the marble gently with a finger so that it just passes over the pencil. Notice the push, and then repeat with the thick marker in place of the pencil. Do each hump three times. Say each time if the push was small, medium or large.",
+     "do": "Flick the marble gently with a finger so that it just passes over the pencil. Notice the push, and then repeat with the thick marker, taped down in the same way, in place of the pencil. Do each hump three times. Say each time if the push was small, medium or large.",
      "say": "Which hump needs the biggest push? Once the marble is over the top, who pushes it down the slope?",
      "kid": "Flick the marble over each hump. Which needs the biggest push? Do each hump three times.",
      "adult": false,
@@ -2125,7 +2129,7 @@
     {
      "id": "ch1s3",
      "mins": 10,
-     "do": "Now try the creative fix. A grown-up puts 200 millilitres of water in the bowl and stirs in 3 level teaspoons of citric acid. Stand the bath tumbler in the bowl. Add 4 level teaspoons of baking soda a little at a time. Keep the face back from the fizz. Do this within a few minutes of step 2. Then leave it.",
+     "do": "Now try the creative fix. A grown-up puts 200 millilitres of water in the bowl and stirs in 3 level teaspoons of citric acid. Stand the bath tumbler in the bowl, so that the fizz stays well below the rim of the tumbler. Add 4 level teaspoons of baking soda a little at a time. Keep the face back from the fizz. Do this within a few minutes of step 2. Then leave it.",
      "say": "This cooling comes from a reaction that takes in heat. Where does the heat for the reaction come from? Will the tumbler lose heat into the bowl?",
      "kid": "A grown-up makes the cold bath. Stand the tumbler in it. Wait.",
      "adult": true,
@@ -2399,9 +2403,9 @@
     },
     {
      "t": "truefalse",
-     "p": "Some bonds give out energy when they break.",
+     "p": "True or false: when ATP is split in a cell, the energy comes from the last bond of ATP breaking.",
      "a": false,
-     "why": "False. Every bond costs energy to break. A bond between atoms that are more settled together always needs energy to pull apart.",
+     "why": "False. Breaking any bond costs energy. The energy comes from the whole reaction of ATP with water, because the products are more settled than the starting substances.",
      "outcome": 2
     },
     {
@@ -2521,12 +2525,12 @@
      "t": "mcq",
      "p": "A person says, 'Petrol is full of energy.' Why is this only half of the story?",
      "opts": [
-      "Petrol and oxygen together make stronger bonds",
+      "Petrol and oxygen together make new bonds that give out more",
       "Petrol has no energy at all",
       "Oxygen is the only part that matters"
      ],
      "a": 0,
-     "why": "Sealed in a tin with no air, petrol gives out nothing. The heat comes from making strong new bonds, and oxygen supplies half of the atoms in those bonds.",
+     "why": "Sealed in a tin with no air, petrol gives out nothing. The heat comes from making strong new bonds, and the oxygen atoms take part in those new bonds.",
      "outcome": 3
     },
     {
@@ -2799,7 +2803,7 @@
   },
   {
    "t": "mcq",
-   "p": "Cooking gas and air sit together in a pipe all day with no fire. Why does the gas not burn?",
+   "p": "A gas burner is turned on and gas mixes with the air above it, but nothing burns until the igniter clicks. Why does the gas not burn by itself?",
    "opts": [
     "Burning gives out no heat",
     "The air has no oxygen in it",
@@ -2895,14 +2899,14 @@
   },
   {
    "t": "mcq",
-   "p": "Hydrogen burns with oxygen to make water and gives out heat. How do the bonds in water compare?",
+   "p": "Hydrogen burns with oxygen to make water and gives out heat. What do the bonds tell us?",
    "opts": [
-    "Weaker, so energy comes out when they break",
-    "Stronger, so making them gives out more than breaking cost",
-    "The same, so no energy moves"
+    "Breaking the old bonds gives out the heat",
+    "The new bonds in water give out more energy in total than breaking the old bonds cost",
+    "The old and new bonds are the same, so no energy moves"
    ],
    "a": 1,
-   "why": "The heat is the extra energy left over from making stronger bonds. If you chose the first, remember that breaking a bond always costs energy.",
+   "why": "The heat is the extra energy left over after paying for the old bonds. Three bonds break and four new ones form, and the four give back more than the three cost. If you chose the first, remember that breaking a bond always costs energy.",
    "outcome": 3
   }
  ],
@@ -2918,7 +2922,7 @@
  ],
  "spotted": [
   {
-   "text": "Next time a grown-up lights the gas stove, listen for the click before the flame. Notice that the gas and air were together in the pipe for hours and nothing happened until the spark.",
+   "text": "Next time a grown-up lights the gas stove, listen for the click before the flame. Notice that gas and air are side by side at the burner for a moment before the spark, and nothing burns until the click.",
    "art": "A child at the kitchen door watching a stove igniter spark before a blue flame."
   },
   {
@@ -3048,31 +3052,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Exothermic and endothermic reactions with everyday examples",
-   "channel": "To be found",
+   "title": "What Are Endothermic & Exothermic Reactions | Chemistry",
+   "channel": "FuseSchool",
+   "mins": 4,
+   "youtube": "eJXL0IrbtqE",
+   "why": "To see a reaction that gives out heat and one that takes heat in, and what each does to the things around it."
+  },
+  {
+   "title": "Activation Energy",
+   "channel": "Bozeman Science",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a reaction that gives out heat and one that takes it in, with a thermometer.",
-   "check": "Search for a short, clear video that shows a thermometer in both kinds of reaction. Not yet chosen."
+   "youtube": "YacsIU97OFc",
+   "why": "To see why a reaction that gives out heat can still need a spark, using a drawing of the energy hill."
   },
   {
-   "title": "Activation energy and the energy hill",
-   "channel": "To be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why even a reaction that gives out heat can wait for a spark.",
-   "check": "Search for a short video with an energy diagram. Not yet chosen."
-  },
-  {
-   "title": "How a cell gets energy: respiration and ATP",
-   "channel": "To be found",
-   "mins": 7,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the staircase of small steps by which a cell uses glucose and oxygen.",
-   "check": "Search for a clear video on respiration and ATP. Not yet chosen."
+   "title": "Cellular Respiration (UPDATED)",
+   "channel": "Amoeba Sisters",
+   "mins": 9,
+   "youtube": "eJ9Zjc-jdys",
+   "why": "To see how a cell joins glucose with oxygen in small steps to make ATP, the energy the body uses."
   }
  ],
  "buy": [

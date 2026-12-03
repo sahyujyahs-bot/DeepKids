@@ -1,0 +1,9 @@
+{"unit":"sci.health.how-diseases-spread.L4","ops":[
+{"op":"set","path":"explanations.14.concept","value":"Fresh air thins out germs: windows, fans and the outdoors"},
+{"op":"set","path":"explanations.3.perspectives.1.explanation","value":"For COVID-19 the danger from surfaces was overstated. Early tests had put huge numbers of viruses on surfaces, far more than a real cough leaves. Later studies agreed that this virus spreads mainly through the air. Germs differ, and each one has a main route that suits them."},
+{"op":"set","path":"explanations.5.perspectives.1.explanation","value":"Grassi showed that only Anopheles mosquitoes carry human malaria. He also followed the parasite's full cycle in people. He and Ross quarrelled bitterly over who deserved the credit. Historians now say both pieces were needed."},
+{"op":"set","path":"explanations.0.perspectives.0.explanation","value":"Each infectious disease is caused by one particular kind of microbe. Koch showed this for anthrax in 1876 and for tuberculosis in 1882. He found the same bacteria in every ill animal and caused the illness again with them."},
+{"op":"set","path":"explanations.12.perspectives.0.who","value":"Jason Abaluck, Mushfiq Mobarak and their team, in a trial across six hundred villages in Bangladesh, reported in 2021 and 2022"},
+{"op":"set","path":"explanations.19.examples.1","value":"In 2022 Benjamin Bleier and a team in Boston reported that cooling the nose by a few degrees weakened one of its defences against viruses."},
+{"op":"set","path":"open_questions.1.why_open","value":"For most germs, nobody has measured this number in people. Infecting volunteers on purpose is rarely allowed. Estimates come from animals and from a few careful human studies, and they vary widely from one germ to another."}
+]}

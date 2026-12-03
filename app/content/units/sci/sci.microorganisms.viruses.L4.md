@@ -3,7 +3,7 @@
 
 **Summary.** In 1892 a scientist pressed the juice of sick tobacco leaves through a filter so fine that no bacterium could pass. The clear juice still made healthy plants ill, so what had slipped through? In this lesson you pour mixtures through three filters and find out what each one can and cannot catch. You learn what a virus is, how small viruses are, and why they can make copies only inside a living cell. You also learn why colds and flu keep coming back, why antibiotics do not work on them, and why most viruses never trouble people at all.
 
-**Intro.** *Look at the full stop at the end of this sentence. About 500 bacteria could lie in a row across that dot. Across one of those bacteria, about 20 flu viruses could lie in a row. How would you ever find out that something so small exists?* For a long time nobody could see a virus, and nobody had a filter fine enough to catch one. People knew viruses only by what they did: a plant that sickened, a child with measles. Today you will work like those first virus hunters. You will test what passes through a strainer, a cloth and a paper filter. Then you will follow a virus into a cell and see why a virus can do nothing alone.
+**Intro.** *Look at the full stop at the end of this sentence. Roughly 500 bacteria could lie in a row across that dot. Across one of those bacteria, about 20 flu viruses could lie in a row. How would you ever find out that something so small exists?* For a long time nobody could see a virus, and nobody had a filter fine enough to catch one. People knew viruses only by what they did: a plant that sickened, a child with measles. Today you will work like those first virus hunters. You will test what passes through a strainer, a cloth and a paper filter. Then you will follow a virus into a cell and see why a virus can do nothing alone.
 
 ## Learning outcomes
 0. I can say what a virus is made of: a set of instructions, written in DNA or RNA, inside a coat of protein.
@@ -16,24 +16,24 @@
 7. I can give reasons for and against calling a virus alive.
 
 ## Terms
-- **Cell**: The smallest unit that can live by itself, with a skin, a watery inside and working parts. *e.g.* Your body has trillions of cells, and a bacterium is a single cell.
+- **Cell**: The smallest unit that can live alone, with a skin, a watery inside and working parts. *e.g.* Your body has trillions of cells, and a bacterium is a single cell.
 - **Virus**: A tiny particle with instructions in a coat. Viruses can be copied only inside a living cell. *e.g.* A cold virus does nothing on a door handle and is copied only in cells of the nose and throat.
 - **Virion**: One whole virus particle, outside any cell. *e.g.* A single flu virion is a ball with spikes, drifting in the air.
 - **Bacterium**: A tiny living being made of one cell. Many bacteria are harmless or helpful. *e.g.* A bacterium in curd turns milk into curd.
 - **DNA**: A long molecule that holds a cell's instructions, written as a code. *e.g.* Each cell in your body keeps a copy of your DNA.
 - **RNA**: A molecule like DNA that also holds instructions. Flu viruses keep their instructions in RNA. *e.g.* The instructions of a flu virus are RNA.
-- **Instructions**: The code in DNA or RNA that tells a cell or a virus how to build its parts. *e.g.* A recipe is a set of instructions that a kitchen can follow.
+- **Instructions**: The code in DNA or RNA that tells a cell or a virus how to build the parts. *e.g.* A recipe is a set of instructions that a kitchen can follow.
 - **Protein**: A long chain of building blocks, made by cells, that forms hair, nails, muscles and virus coats. *e.g.* Your hair and nails are made mostly of protein.
 - **Coat**: The layer of protein around a virus's instructions. *e.g.* The coat of a rhinovirus is a ball of 20 flat triangles.
 - **Fat wrapping**: An outer layer of fat that some viruses, such as flu viruses, wear over their coat. *e.g.* Soap can pull a fat wrapping to pieces.
 - **Molecule**: A group of atoms joined together, too small to see. *e.g.* Water, sugar and DNA are all made of molecules.
 - **Atom**: One of the tiny building blocks that everything is made of. *e.g.* A grain of salt holds more atoms than anyone could count.
 - **Micrometre**: One thousandth of a millimetre. A hair is about 70 micrometres wide. *e.g.* A gut bacterium is about 2 micrometres long.
-- **Nanometre**: One thousandth of a micrometre, or one millionth of a millimetre. *e.g.* A flu virus is about 100 nanometres across.
+- **Nanometre**: One thousandth of a micrometre, or one millionth of a millimetre. *e.g.* A flu virus is roughly 100 nanometres across.
 - **Light microscope**: A microscope that uses visible light and lenses to show small things. *e.g.* A light microscope can show a bacterium but not a typical virus.
 - **Electron microscope**: A microscope that uses a beam of electrons, and can show viruses. *e.g.* The first electron microscope pictures of viruses were made in the 1930s.
 - **Electron**: A tiny particle with a very short wave. A beam of electrons can show things far smaller than light can. *e.g.* An electron microscope uses electrons in place of light.
-- **Wave**: A ripple that carries energy from one place to another, such as a wave of light. *e.g.* Light travels as waves, and the waves we see are between about 400 and 700 nanometres long.
+- **Wave**: A ripple that carries energy from one place to another, such as a wave of light. *e.g.* Light travels as waves, and the waves we see are between roughly 400 and 700 nanometres long.
 - **Energy**: The ability to make things move, heat up or change. Nobody has a final definition of what energy is. *e.g.* Cells use energy from food to build new parts.
 - **Filter**: A thing with holes that lets small things through and holds back bigger ones. *e.g.* A tea strainer holds back leaves and lets the tea through.
 - **Pore**: A tiny hole in a filter, a cloth or skin. *e.g.* The pores in a cloth are the gaps between the threads.
@@ -59,12 +59,12 @@
 - **Virome**: All the viruses that live on and in a healthy body. *e.g.* Your gut holds a virome of phages among the bacteria.
 - **Amoeba**: A single-celled being who lives in water and moves by changing shape. *e.g.* Giant viruses were first found inside an amoeba from a cooling tower.
 - **Giant virus**: A virus large enough to see with a light microscope, with hundreds of genes. *e.g.* The mimivirus is a giant virus.
-- **Retrovirus**: A virus that writes a copy of their instructions into the DNA of the cell they infect. *e.g.* Old retrovirus instructions make up about 8 parts in 100 of human DNA.
+- **Retrovirus**: A virus that writes a copy of their instructions into the DNA of the cell they infect. *e.g.* Old retrovirus instructions make up about 8 parts in every 100 of human DNA.
 - **Placenta**: The organ inside a mother that feeds a baby before birth. *e.g.* A gene from an ancient virus helps to build a layer of the placenta.
 - **Gene**: A stretch of DNA that holds the instructions for one thing, such as one protein. *e.g.* A gene for a protein can come from a parent.
 - **Vector**: A changed virus used to carry useful instructions into cells. The same word also means an animal who carries germs. *e.g.* A harmless cold virus of chimpanzees was used as a vector in a vaccine.
 - **Evolve**: To change over many generations as copies that fit their surroundings become more common. *e.g.* Flu viruses evolve quickly because their copying makes many mistakes.
-- **Life**: Nobody has a final definition. We call something alive when it keeps itself going and can evolve, and viruses fit some of that and not all. *e.g.* A dry seed is called alive because it can start again when wet.
+- **Life**: Nobody has a final definition. We call something alive when it keeps itself going and can evolve, and viruses fit some of that and not all. *e.g.* A dry seed is called alive because the seed can start again when wet.
 - **Nutrient**: A substance a living being needs to grow, such as sugar or a mineral. *e.g.* The contents of burst bacteria become nutrients for other microbes in the sea.
 - **Sap**: The watery juice that runs through the tubes of a plant. *e.g.* Whiteflies drink sap from a bhindi leaf.
 - **Whitefly**: A tiny white insect that drinks sap and carries some plant viruses. *e.g.* Whiteflies carry the yellow vein mosaic virus to bhindi.
@@ -77,21 +77,21 @@
 ### A virus is a set of instructions wrapped in a coat · *defined*
 **Definition:** A virus is a tiny particle made of instructions, written in DNA or RNA, inside a coat of protein. Some viruses have an outer wrapping of fat as well.
 
-Every living body is built of cells. A cell is the smallest unit that can live by itself, with a skin, a watery inside and working parts that make energy and build new material. Each cell keeps instructions for building itself, written in long molecules called DNA and RNA. A virus has the instructions and almost nothing else. Round the instructions is a coat built of protein, the same kind of material as your hair and nails. A virus has no parts for taking in food, making energy or building anything. A single virus particle is called a virion.
+Every living body is built of cells. A cell is the smallest unit that can live alone. A cell has a skin, a watery inside and working parts that make energy and build new material. Each cell keeps instructions for building the cell's parts, written in long molecules called DNA and RNA. A virus has the instructions and almost nothing else. Round the instructions is a coat built of protein, the same kind of material as your hair and nails. A virus has no parts for taking in food, making energy or building anything. A single virus particle is called a virion.
 - e.g. A flu virus is a small ball with a wrapping of fat, studded with protein spikes, and RNA inside.
 - e.g. A tobacco mosaic virus is a stiff rod: one long thread of RNA with about 2,000 copies of one protein stacked round the thread.
 - e.g. A cold virus of the commonest kind, a rhinovirus, is a bare ball of protein with 20 flat triangular faces and RNA inside.
 ### How small: a ladder of sizes from a hair down to a cold virus · *defined*
 **Definition:** Most viruses are between 20 and 300 nanometres across. A nanometre is one millionth of a millimetre. Most bacteria are about 1,000 to 5,000 nanometres long.
 
-Start with one millimetre on your ruler. Cut it into 1,000 equal parts, and each part is a micrometre. Cut one micrometre into 1,000 parts, and each is a nanometre. A hair from your head is about 70 micrometres wide. Many cells of your body are about 20 micrometres across. A common gut bacterium is about 2 micrometres long. A flu virus is about 100 nanometres across, which is one-tenth of a micrometre. A rhinovirus is about 30 nanometres. So about 20 flu viruses could lie in a row along one bacterium, and about 200 across one of your cells.
+Start with one millimetre on your ruler. Cut it into 1,000 equal parts, and each part is a micrometre. Cut one micrometre into 1,000 parts, and each is a nanometre. A hair from your head is about 70 micrometres wide. Many cells of your body are about 20 micrometres across. A common gut bacterium is about 2 micrometres long. A flu virus is roughly 100 nanometres across, which is one-tenth of a micrometre. A rhinovirus is about 30 nanometres. So about 20 flu viruses could lie in a row along one bacterium, and roughly 200 across one of your cells.
 - e.g. Make everything 10,000 times bigger. The flu virus becomes a mustard seed, about 1 millimetre across.
 - e.g. At that scale the bacterium is a groundnut, about 2 centimetres long, and one of your cells is a coconut, about 20 centimetres across.
 - e.g. At that scale your hair is 70 centimetres thick, and a child 1.3 metres tall stands 13 kilometres high.
 ### An ordinary microscope cannot show most viruses, because light itself is too coarse · *defined*
-**Definition:** A light microscope cannot show clearly anything much smaller than about 200 nanometres, because the waves of visible light are longer than that. An electron microscope uses a beam of electrons, and can show viruses.
+**Definition:** A light microscope cannot show clearly anything much smaller than roughly 200 nanometres. This is because of the waves of visible light. An electron microscope uses a beam of electrons, and can show viruses.
 
-Light travels as waves. The waves of the light we see are between about 400 and 700 nanometres long. Try to feel the shape of a mustard seed while wearing thick woollen gloves. The gloves are too coarse for the job. In the same way, light waves are too long to pick out a virus of 100 nanometres. In 1931, in Germany, Ernst Ruska and Max Knoll built a microscope that used electrons, tiny particles with far shorter waves. By the end of the 1930s, people had the first pictures of viruses. Until then every virus was known only by the illness that followed.
+Light travels as waves. The waves of the light we see are between roughly 400 and 700 nanometres long. Try to feel the shape of a mustard seed while wearing thick woollen gloves. The gloves are too coarse for the job. In the same way, light waves are too long to pick out a virus of 100 nanometres. In 1931, in Germany, Ernst Ruska and Max Knoll built a microscope that used electrons, tiny particles with far shorter waves. By the end of the 1930s, people had the first pictures of viruses. Until then every virus was known only by the illness that followed.
 - e.g. Bacteria were first seen in the 1670s by Antonie van Leeuwenhoek with a single glass lens. Viruses waited more than 250 years longer.
 - e.g. June Almeida, the daughter of a Glasgow bus driver, left school at 16 and became a laboratory technician. In the 1960s she made the first clear pictures of a human coronavirus.
 - e.g. Today scientists freeze viruses in a thin film of ice and map their coats atom by atom with electron microscopes.
@@ -107,7 +107,7 @@ Put one bacterium in warm broth with food, and they divide into two in about 20 
 ### Key and lock: each virus can enter only the cells that fit · *defined*
 **Definition:** The outside of a virus carries proteins with a particular shape. A virus can enter only a cell whose surface has a matching shape, called a receptor.
 
-The skin of every cell is dotted with proteins that the cell uses for the cell's own work, such as taking in food or receiving signals. A virus's coat proteins happen to fit one of these, as a key fits a lock. When they meet, the virus sticks, and the cell takes the virus in. Without the fit, the virus bumps against the cell and drifts away. This is why a cold virus infects the cells lining your nose and throat and leaves your toes alone. It is also why most viruses of plants, bacteria and other animals cannot infect you. The lock was never made for the virus. The virus is the one who fits it.
+The skin of every cell is dotted with proteins that the cell uses for the cell's own work, such as taking in food or receiving signals. A virus's coat proteins happen to fit one of these, as a key fits a lock. When they meet, the virus sticks, and the cell takes the virus in. Without the fit, the virus bumps against the cell and drifts away. This is why a cold virus infects the cells lining your nose and throat and leaves your toes alone. It is also why most viruses of plants, bacteria and other animals cannot infect you. The lock was never made for the virus. The virus is the one who fits the lock.
 - e.g. The virus who causes bhindi yellow vein mosaic infects bhindi plants and has no effect on the person who eats the bhindi.
 - e.g. Rabies viruses fit nerve cells, and travel along the nerves towards the brain.
 - e.g. Now and then a copying mistake changes a virus's key so that a new lock fits. Some flu viruses of birds and pigs have come to infect people in this way.
@@ -116,8 +116,8 @@ The skin of every cell is dotted with proteins that the cell uses for the cell's
 
 A cell reads instructions all day, to build what the cell needs. The cell's tools cannot tell the cell's own instructions from a virus's. So they read the virus's RNA or DNA and begin to make virus coat proteins and fresh copies of the virus's instructions. The new parts find each other and click together, with no builder guiding them. Then the new viruses leave. Some push out through the cell's skin and take a piece of the skin as their fat wrapping. Others leave when the cell bursts. One infected cell can release hundreds or thousands of new viruses within hours.
 - e.g. The steps in order: stick, enter, uncoat, read and copy, assemble, leave.
-- e.g. In 1955 Heinz Fraenkel-Conrat and Robley Williams took a tobacco mosaic virus apart into RNA and protein, mixed them again in a tube, and the parts rebuilt working viruses by themselves.
-- e.g. In the 1950s Rosalind Franklin and her team worked out the shape of the tobacco mosaic virus: a hollow rod with the RNA wound inside the protein.
+- e.g. In 1955 Heinz Fraenkel-Conrat and Robley Williams took a tobacco mosaic virus apart into RNA and protein. They mixed the parts again in a tube, and the parts rebuilt working viruses by themselves.
+- e.g. Rosalind Franklin and her team worked out the shape of the tobacco mosaic virus in the 1950s. The virus is a hollow rod, with the RNA wound inside the protein.
 ### Copying mistakes make viruses change · *defined*
 **Definition:** Each time a virus's instructions are copied, small mistakes can happen. A mistake is called a mutation, and mutations are how viruses change over time.
 
@@ -139,7 +139,7 @@ A cold brings a runny or blocked nose, sneezing, a sore throat and sometimes a m
 
 People often call any bad cold 'flu', but the two are different. A cold builds slowly and stays mostly in the nose. Flu arrives within hours, with a high temperature, an aching body, a headache and a dry cough. Most healthy people recover in about a week, though the tiredness can last longer. For babies, elders and people who already have an illness, flu can be dangerous, which is why a yearly vaccine is offered to them. A flu virus keeps their RNA in eight separate pieces. When two different flu viruses infect the same cell, the new viruses can come out with a mixture of pieces from both.
 - e.g. A mixed flu virus that nobody's body has met can travel round the world. This happened in 1918 and again in 2009.
-- e.g. The flu of 1918 killed many millions of people in India, at a time before flu vaccines, antibiotics for chest infections that follow flu, or hospital oxygen.
+- e.g. The flu of 1918 killed many millions of people in India. This was before flu vaccines, before antibiotics for the chest infections that follow flu, and before hospital oxygen.
 - e.g. Flu viruses also live in wild ducks and other water birds, usually without making the birds ill.
 ### Much of feeling ill is your own body's defence at work · *defined*
 **Definition:** Fever, a runny nose, coughing and tiredness are mostly produced by the body's defences as they respond to an infection.
@@ -149,20 +149,20 @@ A virus in your nose cells does some damage. But most of what you feel is your o
 - e.g. A sneeze clears viruses out of the nose, and also carries them towards the next person.
 - e.g. If someone has trouble breathing, a fever that will not come down, or cannot be woken, see a doctor at once or call 112.
 - **Matthew Kluger, a physiologist in the USA, in 1975:** He infected desert lizards with bacteria and let them choose where to sit. The infected lizards moved to hotter spots and raised their body temperature. Those kept from the heat died more often. Fever looks like an old and useful defence shared by many animals.
-- **Children's doctors:** A mild fever need not always be brought down. Medicine for fever is given for comfort and rest. A very young baby with any fever, or a child with a very high one, needs a doctor quickly, because the cause matters more than the number.
+- **Children's doctors:** A mild fever need not always be brought down. Medicine for fever is given for comfort and rest. A very young baby with any fever, or a child with a very high one, needs a doctor quickly. The cause matters more than the number.
 ### Antibiotics do not work on viruses · *defined*
 **Definition:** An antibiotic is a medicine that kills bacteria or stops them multiplying by damaging parts that only bacteria have. Viruses have none of those parts.
 
 A bacterium is a whole cell with a wall and working parts of the bacterium's own. Antibiotics are aimed at those parts. Penicillin, for example, stops bacteria from building their cell wall. A virus has no wall and no working parts. Inside your body the virus is being copied by your own cells' tools, and a medicine that broke those tools would harm you. So an antibiotic has nothing to attack in a cold or flu. Taking one for a cold does not help the cold. It also kills helpful bacteria in the gut and gives tough bacteria a chance to take over.
 - e.g. A few medicines called antivirals do work against particular viruses, by blocking a step that only that virus uses.
-- e.g. Gertrude Elion, an American chemist who was turned away from laboratory jobs because she was a woman, led the making of acyclovir in the 1970s. This was one of the first antivirals that worked well, and she shared a Nobel Prize in 1988.
+- e.g. Gertrude Elion was an American chemist who was turned away from laboratory jobs because she was a woman. She led the making of acyclovir in the 1970s, one of the first antivirals that worked well. She shared a Nobel Prize in 1988.
 - e.g. A doctor may give an antibiotic during flu only if bacteria have caused a second infection, for example in the lungs.
 ### A vaccine shows the body a harmless likeness of a virus in advance · *defined*
 **Definition:** A vaccine contains a weakened virus, a killed virus, or just a part or a set of instructions for a part. The body's defences learn the shape and can answer quickly if the real virus arrives.
 
 Long before anyone knew of viruses, people in India, China, Africa and Turkey protected children against smallpox. They scratched a little matter from a mild smallpox sore into the skin of a healthy child. The child usually had a mild illness and was then safe for life. The method carried real risk. In 1796 the English doctor Edward Jenner used matter from cowpox, a milder disease of cattle, which was much safer. The word vaccine comes from the Latin word for cow. Smallpox was declared ended across the world in 1980. Vaccines now protect against measles, polio, rabies and other viral illnesses.
-- e.g. In 1721 Onesimus, an enslaved African man in Boston, described the African method to the man who held him, and this helped bring the practice to North America.
-- e.g. In the same years Lady Mary Wortley Montagu saw the method used by women in Turkey, had her own children treated, and pressed doctors in England to try it.
+- e.g. In 1721 Onesimus, an enslaved African man in Boston, described the African method to the man who held him. This helped bring the practice to North America.
+- e.g. In the same years Lady Mary Wortley Montagu saw women in Turkey use the method. She had her own children treated and pressed doctors in England to try it.
 - e.g. British doctors in Bengal in the 1700s wrote descriptions of Indian inoculators who travelled from village to village.
 - **Doctors and public health scientists:** Vaccines have ended smallpox and nearly ended polio, and are tested on many thousands of people before use. For most vaccines the risk from the illness is far greater than the risk from the vaccine.
 - **Families and doctors who ask careful questions:** Every vaccine has side effects. Most are mild, such as a sore arm or a short fever, and serious ones are rare but real. Some vaccines protect for life and others, such as the flu vaccine, only for a season. People deserve plain numbers on both the benefit and the risk.
@@ -170,9 +170,9 @@ Long before anyone knew of viruses, people in India, China, Africa and Turkey pr
 ### Phages are viruses who infect bacteria · *defined*
 **Definition:** A bacteriophage, or phage, is a virus who infects bacteria. Phages are thought to be the most numerous of all viruses.
 
-Bacteria catch viruses too. Many phages look like a tiny landing craft: a head packed with DNA, a tail, and thin leg-like fibres. The fibres grip a bacterium, and the tail injects the DNA through the cell wall. About half an hour later the bacterium bursts and releases perhaps a hundred new phages. In 1896 Ernest Hankin, a British scientist working in India, reported that water from the Ganga and the Yamuna killed cholera bacteria, and that boiling the water removed this power. Many scientists now think phages were the cause. Frederick Twort in 1915 and Félix d'Herelle in 1917 each found phages. D'Herelle gave them their name, which means 'bacteria eaters'.
+Bacteria catch viruses too. Many phages look like a tiny landing craft: a head packed with DNA, a tail, and thin leg-like fibres. The fibres grip a bacterium, and the tail injects the DNA through the cell wall. About half an hour later the bacterium bursts and releases perhaps a hundred new phages. In 1896 Ernest Hankin, a British scientist working in India, reported that water from the Ganga and the Yamuna killed cholera bacteria. Boiling the water removed this power. Many scientists now think phages were the cause. Frederick Twort in 1915 and Félix d'Herelle in 1917 each found phages. D'Herelle gave them their name, which means 'bacteria eaters'.
 - e.g. Each kind of phage infects only one or a few kinds of bacteria, so a phage against cholera bacteria leaves helpful gut bacteria alone.
-- e.g. Doctors in Georgia and Poland have treated infections with phages for about a hundred years.
+- e.g. Doctors in Georgia have treated infections with phages for about a hundred years, and doctors in Poland for many decades.
 - e.g. Bacteria defend themselves by keeping short pieces of phage DNA as a record and cutting any matching DNA that enters. People borrowed this for a gene-editing tool called CRISPR.
 - **Doctors at the Eliava Institute in Tbilisi, Georgia, founded in 1923:** Phages can cure infections that no antibiotic can treat, and they have been used safely there for generations.
 - **Medicine regulators in Europe, India and the USA:** Results from single patients are encouraging, but large fair trials are still few. Each phage fits so few bacteria that a treatment must be matched to each patient, which is hard to test and approve.
@@ -186,21 +186,21 @@ A teaspoon of seawater usually holds millions of virus particles. Almost all are
 ### Plants catch viruses too, and insects often carry them · *defined*
 **Definition:** Plant viruses infect the cells of plants. Since plant cells have tough walls, the viruses usually enter through a wound, often one made by a feeding insect.
 
-A plant cell has a stiff wall outside the skin, so a virus cannot simply stick and enter. Most plant viruses ride in the mouthparts of insects who pierce leaves to drink sap. Whiteflies carry the virus who causes yellow vein mosaic in bhindi. The leaf veins turn yellow, the leaves pale, and the plant bears small pale fruits. Aphids carry the virus who causes ringspot in papaya. The plant is not helpless. Plant cells can recognise a virus's RNA and cut the RNA into pieces, and they send a warning signal through the plant's sap tubes to leaves not yet infected.
+A plant cell has a stiff wall outside the skin, so a virus cannot simply stick and enter. Most plant viruses ride in the mouthparts of insects who pierce leaves to drink sap. Whiteflies carry the virus who causes yellow vein mosaic in bhindi. The leaf veins turn yellow, the leaves pale, and the plant bears small pale fruits. Aphids carry the virus who causes ringspot in papaya. The plant is not helpless. Plant cells can recognise a virus's RNA and cut the RNA into pieces. They also send a warning signal through the plant's sap tubes to leaves not yet infected.
 - e.g. The striped tulips prized in the Netherlands in the 1600s owed their stripes to a virus carried by aphids.
 - e.g. Farmers protect bhindi by growing kinds that resist the virus and by removing infected plants early.
 - e.g. Tobacco mosaic virus can pass on the hands and tools of people who work with the plants.
 ### Giant viruses are bigger than some bacteria · *defined*
 **Definition:** A few kinds of virus, called giant viruses, are large enough to see with a light microscope and carry hundreds or thousands of genes. They still cannot be copied outside a cell.
 
-In 1992 scientists in Bradford, England, found a round microbe living inside an amoeba from a water cooling tower. An amoeba is a single-celled being who lives in water. The microbe was big enough to see with a light microscope, so everyone took them for a bacterium. About ten years later a French team led by Didier Raoult and Bernard La Scola showed that the microbe was a virus. They named them mimivirus, because they mimic a microbe. A mimivirus is about 400 to 700 nanometres across and carries about a thousand genes, while a flu virus carries about a dozen. So 'far smaller than bacteria' is true of most viruses, not all.
-- e.g. The filter that defined viruses for a century was the very thing that hid the giant ones, because they were caught in the filter with the bacteria.
+In 1992 scientists in Bradford, England, found a round microbe living inside an amoeba from a water cooling tower. An amoeba is a single-celled being who lives in water. The microbe was big enough to see with a light microscope, so everyone took them for a bacterium. About ten years later a French team led by Didier Raoult and Bernard La Scola showed that the microbe was a virus. They named them mimivirus, because they mimic a microbe. A mimivirus is roughly 400 to 700 nanometres across and carries about a thousand genes, while a flu virus carries about a dozen. So 'far smaller than bacteria' is true of most viruses, not all.
+- e.g. The filter that defined viruses for a century was the very thing that hid the giant ones. The giant viruses were caught in the filter with the bacteria.
 - e.g. Giant viruses have since been found in ponds, seas and soil, mostly infecting amoebas.
 - e.g. In 2008 scientists found a tiny virus who can be copied only inside an amoeba already infected by a giant virus. A virus can be troubled by a virus.
 - **Didier Raoult, Jean-Michel Claverie and others who study giant viruses:** Giant viruses carry genes for tasks once thought to belong only to cells. They may descend from an ancient kind of cell and deserve a branch of their own on the tree of life.
 - **David Moreira and Purificación López-García, in 2009:** Giant viruses picked up those genes from the cells they infected, as all viruses sometimes do. They are large viruses and nothing more, and viruses do not belong on the tree of life.
 ### Old virus instructions are part of your own DNA · *defined*
-**Definition:** About 8 parts in every 100 of human DNA came from viruses who infected our ancestors long ago and whose instructions stayed in the DNA passed to children.
+**Definition:** About 8 parts in every 100 of human DNA came from viruses. These viruses infected our ancestors long ago, and their instructions stayed in the DNA passed to children.
 
 Some viruses, called retroviruses, write a copy of their instructions into the DNA of the cell they infect. Now and then, over millions of years, this happened in an egg cell or a sperm cell of an ancestor. The baby who grew from that cell carried the virus's instructions in every cell, and passed them on. Most of these old instructions are broken and silent. A few have been put to work. One gives the instructions for a protein that joins cells together. A virus once used the protein to merge with a cell. Mammals now use this protein to build a layer of the placenta, the organ that feeds a baby before birth.
 - e.g. The placenta protein is called syncytin. In 2000 several research teams showed that the gene for syncytin came from a virus.
@@ -228,23 +228,23 @@ Viruses leave no fossils, so their past must be worked out from the viruses and 
 - **Eugene Koonin and co-workers, who compare virus genes by computer:** The copying genes of viruses look very old, perhaps older than the first cells, while coat genes seem to have been taken from cells later. So both the first and second ideas may be partly right.
 - **Supporters of the shrunken-cell idea, such as Jean-Michel Claverie:** At least the giant viruses are best explained as descendants of cells who became dependent on other cells.
 ### People now use viruses as tools · *defined*
-**Definition:** Because a virus is a natural carrier of instructions into cells, scientists can replace part of a virus's instructions with useful ones and use the virus as a delivery vehicle.
+**Definition:** Scientists can use a virus as a delivery vehicle for instructions. A virus naturally carries instructions into cells. So scientists replace part of the virus's instructions with useful ones.
 
-A virus's great skill is getting instructions into a cell. Scientists remove the instructions that let a virus be copied, and put in instructions they want delivered. Such a changed virus is called a vector. The Covishield vaccine given to crores of people in India used a harmless cold virus of chimpanzees to carry the instructions for one coronavirus protein into a few of our cells. Those cells made the protein, and the body's defences learnt the shape. Doctors use other vectors to carry a working gene into the cells of people born with a faulty one. Farmers in some countries spray insect viruses that infect only one kind of caterpillar.
+A virus's great skill is getting instructions into a cell. Scientists remove the instructions that let a virus be copied, and put in instructions they want delivered. Such a changed virus is called a vector. The Covishield vaccine, given to crores of people in India, used a harmless cold virus of chimpanzees as a vector. The vector carried the instructions for one coronavirus protein into a few of our cells. Those cells made the protein, and the body's defences learnt the shape. Doctors use other vectors to carry a working gene into the cells of people born with a faulty one. Farmers in some countries spray insect viruses that infect only one kind of caterpillar.
 - e.g. Phage-based sprays are used in some countries to remove harmful bacteria from food without affecting other microbes.
 - e.g. Laboratories use viruses to switch single genes on or off in cells, to learn what each gene does.
 - e.g. A treatment for one inherited kind of blindness uses a small harmless virus to carry a working gene into cells at the back of the eye.
-- **Gene therapy researchers:** Virus vectors have made it possible to treat conditions that had no treatment at all.
+- **Gene therapy researchers:** With virus vectors, conditions that had no treatment at all can now be treated.
 - **Doctors and ethicists who urge caution:** In early trials some patients were harmed, and one young man, Jesse Gelsinger, died in 1999 after his body reacted strongly to a vector. The treatments are also very costly. Safety and fair access both need care.
 
 ## Mostly agreed
-- Soap breaks apart viruses who have a fat wrapping. *How we know:* Flu viruses and coronaviruses wear an outer layer of fat taken from the cell they left. Soap molecules push into fat and pull the layer to pieces, and a virus without the wrapping cannot enter a cell. Laboratory tests show such viruses losing their power to infect within about 20 seconds of contact with soapy water. Viruses with a bare protein coat, such as rhinoviruses, are tougher, and washing mainly lifts them off the skin.
+- Soap breaks apart viruses who have a fat wrapping. *How we know:* Flu viruses and coronaviruses wear an outer layer of fat taken from the cell they left. Soap molecules push into fat and pull the layer to pieces. A virus without the wrapping cannot enter a cell. Laboratory tests show such viruses losing their power to infect within about 20 seconds of contact with soapy water. Viruses with a bare protein coat, such as rhinoviruses, are tougher, and washing mainly lifts them off the skin.
 - Some viruses stay in the body for life after the illness ends. *How we know:* The chickenpox virus retreats into nerve cells and stays there, silent. Decades later, often in old age, the same virus can travel back along a nerve and cause a painful band of blisters called shingles. Doctors can find the virus's DNA in the nerve cells of people who had chickenpox long ago.
-- A virus can cross from one kind of animal to another when the key comes to fit a new lock. *How we know:* By reading the RNA of viruses, scientists have traced HIV to viruses of chimpanzees and other African primates that crossed to people about a hundred years ago. Measles is thought to have come, many centuries ago, from a virus of cattle that is now extinct in the wild thanks to vaccination of cattle.
+- A virus can cross from one kind of animal to another when the key comes to fit a new lock. *How we know:* Scientists read the RNA of viruses. They traced HIV to viruses of chimpanzees and other African primates that crossed to people about a hundred years ago. Measles is thought to have come, many centuries ago, from a cattle virus called rinderpest. Vaccination of cattle wiped rinderpest out in 2011.
 
 ## How we found out
-**Adolf Mayer, Dmitri Ivanovsky, Martinus Beijerinck, Friedrich Loeffler, Paul Frosch, About 1882 to 1898.** By the 1880s scientists had learnt that bacteria cause many diseases, and most assumed that every catching disease had a bacterium behind it. The idea was reasonable, because each new disease they studied seemed to confirm it. Then came tobacco mosaic, a disease that blotches tobacco leaves. In the Netherlands, Adolf Mayer showed in the 1880s that the sap of a sick plant could infect a healthy one, but he could find no bacterium. In 1892, in Russia, Dmitri Ivanovsky pressed the sap through a porcelain filter whose pores stopped every known bacterium. The filtered sap still infected plants. Ivanovsky suspected a poison, or a flaw in his filter. In 1898 the Dutch scientist Martinus Beijerinck repeated the test. He showed that the infecting agent multiplied in the plant, as no poison could, yet would not grow in any broth. He decided this was a new kind of thing, and used the old Latin word 'virus'. In the same year Friedrich Loeffler and Paul Frosch in Germany found that foot-and-mouth disease of cattle also passed through such filters.  
-*What people believed before:* Every catching disease is caused by a bacterium that a fine filter can catch and a microscope can show. The idea was believable because it had been true for anthrax, tuberculosis, cholera and many others.
+**Adolf Mayer, Dmitri Ivanovsky, Martinus Beijerinck, Friedrich Loeffler, Paul Frosch, About 1882 to 1898.** By the 1880s scientists had learnt that bacteria cause many diseases. Most assumed that every catching disease had a bacterium as the cause. The idea was reasonable, because each new disease they studied seemed to confirm it. Then came tobacco mosaic, a disease that blotches tobacco leaves. In the Netherlands, Adolf Mayer showed in the 1880s that the sap of a sick plant could infect a healthy one. He could find no bacterium. In 1892, in Russia, Dmitri Ivanovsky pressed the sap through a porcelain filter whose pores stopped every known bacterium. The filtered sap still infected plants. Ivanovsky suspected a poison, or a flaw in his filter. In 1898 the Dutch scientist Martinus Beijerinck repeated the test. He showed that the infecting agent multiplied in the plant, as no poison could, yet would not grow in any broth. He decided this was a new kind of thing, and used the old Latin word 'virus'. In the same year Friedrich Loeffler and Paul Frosch in Germany found that foot-and-mouth disease of cattle also passed through such filters.  
+*What people believed before:* Every catching disease is caused by a bacterium. A fine filter can catch the bacterium, and a microscope can show the bacterium too. The idea was believable because it was true for anthrax, tuberculosis, cholera and many others.
 
 ## Challenging perspectives
 - **Taking large amounts of vitamin C prevents colds.** (Linus Pauling, an American chemist who won two Nobel Prizes, in a book of 1970; *rejected*)  
@@ -258,21 +258,21 @@ A virus's great skill is getting instructions into a cell. Scientists remove the
   Against: Bacteria become resistant to phages too. Each phage fits only a few kinds of bacteria, so the right one must be found for each patient. The few fair trials done so far have given mixed results.
 
 ## Roots
-We have learnt that a virus is a set of instructions too small for a filter to catch, and that a virus acts only inside a cell. Now we ask what this tells us about ourselves and the world.
+We have learnt that a virus is a set of instructions too small for a filter to catch. A virus acts only inside a cell. Now we ask what this tells us about ourselves and the world.
 
-**Deep truth.** In the Three Filters Test, the strainer caught the rava and the cloth caught most of the atta. The tea colour ran through all three, and the water below still looked brown. Each filter could only tell you about things bigger than its own holes. Ivanovsky's filter said 'no bacteria here', and the juice still carried viruses. So 'nothing there' always means 'nothing that this tool can catch'.  
+**Deep truth.** In the Three Filters Test, the strainer usually caught the rava and the cloth caught most of the atta. The tea colour went through all three filters. Each filter could only tell you about things bigger than its own holes. Ivanovsky's filter held back every bacterium, and the juice still made plants ill. So when a tool finds nothing, that means nothing that the tool can catch.  
 *Habit it breaks:* We say 'clean', 'clear', 'empty' and 'nothing' as if they described the world. They describe the limit of the tool we used, whether that tool is a filter, a microscope or an eye. The habit makes us treat the edge of our seeing as the edge of what exists.  
-*Evidence:* In the test the same mixture usually gives a different result at each filter: clear of rava after the strainer, mostly clear of atta after the cloth, and never clear of colour. For ten years the giant mimivirus was filed as a bacterium only because the filter caught them.
+*Evidence:* The same mixture usually gave a different result at each filter. The water was clear of rava after the strainer and mostly clear of atta after the cloth, but never clear of colour. For ten years the giant mimivirus was filed as a bacterium only because the filter caught them.
 
 - *who am i:* Your body is built from instructions, and some of those instructions came from viruses long ago. Your gut carries viruses now who live among your bacteria. So what you call yourself is partly made of beings you were taught to think of as outsiders.
-- *what is life:* A virus shows that the line round 'life' is hard to draw. Viruses evolve and have ancestors, and yet they act only through another's cell. Life looks less like a list of separate living things and more like one busy exchange of instructions.
+- *what is life:* A virus shows that the line round 'life' is hard to draw. Viruses evolve and have ancestors, and yet they act only through another's cell. Life looks less like a list of separate living things and closer to one busy exchange of instructions.
 - *what is this world:* Every teaspoon of sea and every pinch of soil is crowded with beings that no eye or ordinary microscope can show. The world you can see is a thin slice of the world there is, and each new tool has shown more.
 
 For most of history, people knew nothing of viruses and were shaped by them all the same. Finding them did not need better eyes. It needed someone to doubt the word 'nothing' when a filtered juice still made plants ill. That doubt is useful beyond virology. Whenever we say that something is not there, it is worth asking what we looked with. Consciousness is the ground from which the seen and the unseen both arise, and no tool stands outside it. Many scientists would say only that tools have limits, and their view is given below.
 
-- **Chandogya Upanishad, the teaching of Uddalaka to his son Shvetaketu:** The father asks his son to break open a banyan fruit, and then one of its tiny seeds. The son sees nothing inside. The father says that from this fine essence, which he cannot see, the great banyan tree grows. (Ivanovsky's clear juice also seemed to hold nothing, and held what would change a whole plant. The Upanishad is speaking of the ground of all being, and the science of something much smaller. Both say that 'I see nothing' is not the end of the matter.)
+- **Chandogya Upanishad 6.12, the teaching of Uddalaka to his son Shvetaketu:** The father asks his son to break open a banyan fruit, and then one of its tiny seeds. The son sees nothing inside. The father says that from this fine essence, which he cannot see, the great banyan tree grows. (Ivanovsky's clear juice also seemed to hold nothing, and held what would change a whole plant. The Upanishad is speaking of the ground of all being, and the science of something much smaller. Both say that 'I see nothing' is not the end of the matter.)
 - **Jain teaching on the finest forms of life, called nigoda, found in many Jain texts:** The whole world, including air, water and earth, is packed with living beings far too fine to be seen. Because of this, a person should move through the world with care. (Jain thinkers reasoned their way to an unseen living world many centuries before microscopes. Their beings are not the same as viruses, and their reasons were different. But counting what a spoonful of seawater holds makes the old picture feel less strange.)
-- **Lynn Margulis, an American biologist of the 20th century:** Life did not take over the Earth by fighting, she wrote, but by joining up. She showed that parts inside our cells were once free-living bacteria. (Margulis was mocked for years before her evidence won. The old virus genes that build the placenta are another case of the same kind: a being who came from outside became part of the body.)
+- **Lynn Margulis, an American biologist of the 20th century:** Life did not take over the Earth by fighting, she wrote, but by joining up. She showed that parts inside our cells were once free-living bacteria. (Margulis's idea was rejected by many scientists for years before the evidence won. The old virus genes that build the placenta are another case of the same kind: a being who came from outside became part of the body.)
 - Science (settled): About 8 parts in every 100 of human DNA came from ancient viruses, and at least one such gene is needed to build the placenta.
 - Science (debated): Whether viruses count as alive, and whether they are older than cells, are both unsettled.
 - Other view, Many molecular biologists, for example David Moreira and Purificación López-García: A virus is a packet of chemicals that cells are tricked into copying. A virus has no life of their own and nothing like a mind. Speaking of viruses as beings or as kin is a figure of speech, and may confuse more than it explains.
@@ -283,7 +283,7 @@ For most of history, people knew nothing of viruses and were shaped by them all 
 
 ## Deep and big questions
 - *deep:* A virus does nothing alone and becomes active only inside a cell. So where is the virus really: in the particle, in the cell, or in the meeting of the two? (hint: Think of a recipe on a shelf and the same recipe being cooked. Which one would you point to if asked 'where is the dish'?)
-- *deep:* If about 8 parts in 100 of your DNA came from viruses, are those parts 'you' or 'them'? (hint: Ask how long something has to be in a family before it belongs to the family.)
+- *deep:* If about 8 parts in every 100 of your DNA came from viruses, are those parts 'you' or 'them'? (hint: Ask how long something has to be in a family before it belongs to the family.)
 - *big:* The filter that was used to define viruses hid the giant viruses for years. What else might our tools be hiding by the way they sort things? (hint: Think of a test or a sorting rule you know, and ask what would slip through or get wrongly caught.)
 - *deep:* Scientists cannot agree whether a virus is alive. Does the virus change when we choose the word, or does only our list change? (hint: Ask what the word 'alive' is for, and who needs it.)
 - *deep:* A cold virus who makes you sneeze is spread by the sneeze. Is the sneeze your body's defence, the virus's way of travelling, or both? (hint: Describe what the sneeze does for you, and then what the sneeze does for the virus.)
@@ -372,14 +372,14 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
 - **question:** Do a strainer, a cloth and a paper filter each catch only what is bigger than the filter's holes? Test rava, atta and tea in water.
 - **predict:** Before you pour, guess. What will each filter catch from each mixture? Will any filter make the tea clear? Say why you think so.
 - **fair test:** The same amount of each mixture goes through each filter, poured from the same height and stirred first. Only the filter changes for one mixture, and only the mixture changes for one filter. Each pour is done three times, because one pour can be a fluke. We rinse the cup and the filter between tries.
-- **safety:** Do not taste any of the mixtures. Wipe up spills at once, because wet floors are slippery.
+- **safety:** Do not taste any of the mixtures. A grown-up makes the tea and lets the tea cool all the way. Wipe up spills at once, because wet floors are slippery.
 - **record:** Fill in the table for each filter and mixture. Write what came through: clear, cloudy with bits, or coloured. Then write what you think, what you saw and why. Say what each filter cannot tell you.
 - **results table:** Filter | Mixture | Try 1: what came through | Try 2: what came through | Try 3: what came through
 - **e1s1 (6 min)**  
   *Parent does:* Make the mixtures. Stir a tablespoon of rava into a cup of water. Stir a tablespoon of atta into a second cup. Use a cup of strong tea that has already cooled for the third. Set out the strainer, the cloth, the paper cones and the tumblers.  
   *Parent says:* Each mixture has something different in it. Rava has coarse grains, atta has a fine powder, and tea has colour. What do you think each filter will hold back?  
   *Child mode:* Stir the three mixtures. Set out the strainer, cloth and paper cones.
-  - Note: If you have no cold tea, stir a few drops of food colour into a cup of water. That is a good backup, because the colour will pass every filter. Rava sinks fast, so stir it again before every pour.
+  - Note: If you have no cold tea, stir a few drops of food colour into a cup of water. That is a good backup, because the colour will pass every filter. Rava sinks fast, so stir it again before every pour. A grown-up makes the tea beforehand and lets the tea cool completely.
 - **e1s2 (3 min)**  
   *Parent does:* Write your guesses in the table before pouring. For each filter and mixture, write 'caught' or 'passed'.  
   *Parent says:* Write your guess first, and give a reason. A wrong guess is useful, because it shows what we find out.  
@@ -400,7 +400,7 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
   *Parent does:* Stand a paper cone in each of three tumblers. Pour a quarter of a cup of the same mixture into each cone. Leave them to drip. When they have dripped, look at the water in each tumbler. Do the same for the other two mixtures with fresh cones.  
   *Parent says:* The paper's holes are the smallest yet. What will come through? Why does it take longer?  
   *Child mode:* Stand paper cones in three tumblers. Pour in a mixture. Wait for the drips.
-  - Note: Usually the paper gives the clearest water of the three filters, and the tea is still brown. Paper filters drip slowly, so use the waiting time to write in the table. If a cone tears, use a fresh one.
+  - Note: Usually the paper gives the clearest water of the three filters, and the tea is still brown. Paper filters drip slowly, so use the waiting time to write in the table. If a cone tears, use a fresh one. Atta can clog the paper, so that the paper drips for ten minutes or more. Pour the atta cones first and write in the table while you wait. If little has come through after 5 minutes, write 'slow' and move on.
 - **e1s6 (5 min)**  
   *Parent does:* Compare all nine results. Write the three sentences: what I think, what I saw, why. Then answer what no filter could tell you.  
   *Parent says:* A filter can say 'nothing bigger than my holes is here'. Can it say 'nothing is here'? What would a very fine filter still miss?  
@@ -440,7 +440,7 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
 ### a1 · A million times bigger: the size ladder on your floor (25 min)
 - **record:** Draw the size ladder. Write the new size for the virus, the bacterium, the cell and the hair. Write one thing that surprised you.
 - **a1s1 (10 min)**  
-  *Parent does:* Work out the new sizes together. A million times bigger turns each micrometre into 1 metre and each nanometre into 1 millimetre. A flu virus about 100 nanometres wide becomes 100 millimetres. A gut bacterium of about 2 micrometres becomes 2 metres. One of your cells of about 20 micrometres becomes 20 metres. A hair of about 70 micrometres becomes 70 metres.  
+  *Parent does:* Work out the new sizes together. A million times bigger turns each micrometre into 1 metre. It turns each nanometre into 1 millimetre. A flu virus of roughly 100 nanometres becomes 100 millimetres. A gut bacterium of roughly 2 micrometres becomes 2 metres. One of your cells, roughly 20 micrometres, becomes 20 metres. A hair of roughly 70 micrometres becomes 70 metres.  
   *Parent says:* Everything gets a million times bigger. A flu virus becomes the size of a small ball. How long would a gut bacterium be?  
   *Child mode:* Work out the new sizes. Write them in a table.
   - Note: Check the sums together: 100 nanometres is 0.0001 millimetres, and a million times that is 100 millimetres, which is 10 centimetres. The sizes are about, not exact.
@@ -448,7 +448,7 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
   *Parent does:* Make the sizes real. Draw a circle 10 centimetres wide for the flu virus. Mark 2 metres on a string for the bacterium. Walk or measure 20 metres along a corridor, a terrace or a road for the cell. Mark 70 metres on a road or a field if there is room, or say how many corridors long it is.  
   *Parent says:* Stand next to the bacterium. How does it compare with your own height? How many flu viruses fit along the bacterium?  
   *Child mode:* Draw the virus. Mark the other lengths on a string or a corridor. Stand beside each one.
-  - Ask: At this scale, how many flu viruses would lie along the bacterium? (good: About 20, because 2 metres is 200 centimetres and each virus is 10 centimetres.; Twenty, since 200 divided by 10 is 20.)
+  - Ask: At this scale, how many flu viruses would lie along the bacterium? (good: About 20, because 2 metres is 200 centimetres and each virus is 10 centimetres.; Twenty: 200 divided by 10 is 20.)
   - Think: If a flu virus is the size of a ball here, where would a child be in this picture?
 ### a2 · A copy of a copy: how mistakes build up (20 min)
 - **record:** Stick the five copies in a row. Count how many shapes changed in each copy. Mark any change that you think would still work.
@@ -500,7 +500,7 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
 - **record:** Keep a table of the real size and the model size for each virus. On day 4 write a label for each model with its name, size, what it infects and one thing the model leaves out.
 - **schedule:** day 1: Work out the sizes at a million times bigger and plan the three models. (20 min); day 2: Make the flu virus ball with spikes and the cold virus ball from dough. (30 min); day 3: Make the tobacco mosaic rod from a straw and paper strips, and finish the dough models. (25 min); day 4: Write the labels, set up the museum and say what each model leaves out. (15 min)
 - **p1s1 (20 min)**  
-  *Parent does:* Write the real sizes. A flu virus is about 100 nanometres and a rhinovirus about 30 nanometres. A tobacco mosaic virus is about 300 nanometres long and 18 wide. A million times bigger makes each nanometre a millimetre. Work out the model sizes: 10 centimetres, 3 centimetres, and a rod 30 centimetres long and about 2 centimetres wide.  
+  *Parent does:* Write the real sizes. A flu virus is roughly 100 nanometres across. A rhinovirus is roughly 30 nanometres. A tobacco mosaic virus is roughly 300 nanometres long and 18 wide. A million times bigger makes each nanometre a millimetre. Work out the model sizes: 10 centimetres, 3 centimetres, and a rod 30 centimetres long and about 2 centimetres wide.  
   *Parent says:* Everything becomes a million times bigger. How wide will the flu virus be? How long will the tobacco virus be?  
   *Child mode:* Work out the model sizes. Write them in a table.
   - Note: A nanometre is a millionth of a millimetre, so a million times bigger it becomes 1 millimetre. The sizes are about, not exact. If you miss a day, do that day's work the next day and say so on your label.
@@ -541,7 +541,7 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
   *Child mode:* Make a funnel from half a bottle. Try cloth, two layers of cloth and tissue. Score each.
   - Note: A grown-up cuts the bottle with scissors. Do not use a knife. Keep the cut edge away from the child's hands.
 - **ch1s3 (12 min)**  
-  *Parent does:* Try a surprising fix. Build layers inside the funnel: a plug of cotton wool at the neck, then a layer of sand or rice, then a layer of cloth on top. Or let the muddy water settle for 10 minutes first and pour off only the top. Score each design three times.  
+  *Parent does:* Try a surprising fix. Build layers inside the funnel. Put a plug of cotton wool at the neck. Add a layer of sand or rice. Put a layer of cloth on top. Or let the muddy water settle for 10 minutes first and pour off only the top. Score each design three times.  
   *Parent says:* Why might letting the water settle first help? What would layers of different fineness do?  
   *Child mode:* Build a funnel with layers, or let the muddy water settle first. Score the water.
   - Ask: Why does letting mud settle first help the filter? (good: The biggest bits sink, so the filter has less to hold back.; Most of the mud ends up at the bottom, and only fine mud is left to filter.)
@@ -555,11 +555,11 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
 ### What a virus is, how small, and how viruses copy (core) (core, 16 questions)
 1. (fill) A virus has instructions written in DNA or ____, inside a coat of protein.  
    **Answer:** ['RNA']. *Why:* A virus carries the instructions as DNA or RNA. Flu viruses use RNA.
-2. (sort) Sort each item by whether a typical virus has it or lacks it.  
+2. (sort) Sort each part by whether a typical virus has that part or lacks that part.  
    **Answer:** instructions in DNA or RNA → A virus has this; a coat of protein → A virus has this; parts that make energy → A virus lacks this; tools to build new material → A virus lacks this; a fat wrapping, in flu viruses → A virus has this. *Why:* A virus brings instructions and a coat. The energy and the tools for building copies belong to the cell.
 3. (mcq) Which is the biggest?  
    Options: A flu virus / A gut bacterium / A cell of your body  
-   **Answer:** A cell of your body. *Why:* A flu virus is about 100 nanometres. A gut bacterium is about 2 micrometres, which is 20 times bigger. A cell of your body is about 20 micrometres, which is bigger again.
+   **Answer:** A cell of your body. *Why:* A flu virus is roughly 100 nanometres. A gut bacterium is about 2 micrometres, which is 20 times bigger. A cell of your body is about 20 micrometres, which is bigger again.
 4. (order) Put these in order from smallest to largest.  
    **Answer:** ['A cold virus', 'A gut bacterium', 'A cell of your body', 'The width of a hair']. *Why:* The sizes are about 30 nanometres, 2 micrometres, 20 micrometres and 70 micrometres.
 5. (truefalse) A virus kept in a clean steel box will slowly multiply there.  
@@ -576,8 +576,8 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
    **Answer:** Fever and aching muscles that come on within hours. *Why:* A cold builds slowly and stays mostly in the nose. Flu usually arrives within hours with a high temperature and an aching body.
 10. (fill) More than 200 different viruses can cause the common ____.  
    **Answer:** ['cold']. *Why:* There are so many cold viruses that your body meets a new one again and again.
-11. (truefalse) An antibiotic can shorten a cold.  
-   **Answer:** False. *Why:* False. A cold is caused by a virus, and an antibiotic acts on parts that only bacteria have.
+11. (truefalse) Most kinds of virus on Earth make people ill.  
+   **Answer:** False. *Why:* False. Nearly all viruses infect bacteria and other microbes. Only a few hundred kinds are known to make people ill.
 12. (mcq) You pour atta and water through a tea strainer, and the water below looks cloudy. What is the best explanation?  
    Options: The strainer broke the atta into smaller bits / Many bits of atta are smaller than the strainer's holes / Atta cannot be strained  
    **Answer:** Many bits of atta are smaller than the strainer's holes. *Why:* A filter holds back only things bigger than its holes. Fine atta slips through the holes of a strainer.
@@ -596,9 +596,9 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
    **Answer:** ['70']. *Why:* 70 micrometres × 10,000 = 700,000 micrometres = 700 millimetres, which is 70 centimetres.
 3. (mcq) Why can a light microscope not show a virus of 100 nanometres?  
    Options: Light waves are longer than the virus / Viruses move too fast / Viruses are invisible  
-   **Answer:** Light waves are longer than the virus. *Why:* Visible light waves are about 400 to 700 nanometres long, which is too long to pick out something of 100 nanometres.
+   **Answer:** Light waves are longer than the virus. *Why:* Visible light waves are roughly 400 to 700 nanometres long, which is too long to pick out something of 100 nanometres.
 4. (mcq) Flu vaccines are updated every year. Why?  
-   Options: Flu viruses change through copying mistakes / The vaccine goes bad in a year / Flu viruses get stronger when it rains  
+   Options: The vaccine goes bad in a year / Flu viruses change through copying mistakes / Flu viruses get stronger when it rains  
    **Answer:** Flu viruses change through copying mistakes. *Why:* Flu viruses keep making copying mistakes, so their coats change, and the vaccine must match the new shapes.
 5. (truefalse) A virus that fits the lock on a cell will always make the person ill.  
    **Answer:** False. *Why:* False. The body's defences, such as interferon, can stop many infections, and many are cleared with little or no illness.
@@ -624,18 +624,18 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
 15. (count) One cell releases 500 viruses. Each virus infects another cell that releases 500. How many viruses do those cells release?  
    **Answer:** 250000. *Why:* 500 × 500 = 250,000. A single infected cell can lead to a very large number within a few rounds. This happens only if the viruses meet cells they fit and the body's defences do not stop them.
 16. (mcq) Phages infect bacteria only. Why can a phage treatment for a gut infection leave helpful bacteria alone?  
-   Options: Each phage infects only some kinds of bacteria / Phages cannot enter any cell / Helpful bacteria are too big  
+   Options: Phages cannot enter any cell / Helpful bacteria are too big / Each phage infects only some kinds of bacteria  
    **Answer:** Each phage infects only some kinds of bacteria. *Why:* A phage fits only certain bacteria, like a key in a lock. So a phage for cholera bacteria does not fit most helpful gut bacteria.
 ### Scale, copying and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A giant virus was taken for a bacterium. What does this say about 'viruses are far smaller than bacteria'?  
-   Options: The rule is true of most viruses, but not all / The rule is false / Giant viruses are really bacteria  
+   Options: The rule is false / The rule is true of most viruses, but not all / Giant viruses are really bacteria  
    **Answer:** The rule is true of most viruses, but not all. *Why:* A few viruses are as big as some bacteria. A rule can be true of most cases and still have exceptions, and a sorting tool can hide them.
 2. (count) Made a million times bigger, a rhinovirus about 30 nanometres across is how many centimetres across?  
    **Answer:** 3. *Why:* 30 nanometres × 1,000,000 = 30 millimetres, which is 3 centimetres.
 3. (fill) A bacterium divides every 20 minutes in ideal conditions. Starting from one, after 2 hours there are ____ bacteria.  
    **Answer:** ['64']. *Why:* 2 hours is 6 twenty-minute steps. Doubling 6 times gives 2, 4, 8, 16, 32, 64.
 4. (mcq) A bird flu virus infects ducks but rarely people. Which change could let the virus infect a person?  
-   Options: A copying mistake that makes the coat fit a human lock / The virus eats more / A hot day  
+   Options: The virus eats more / A hot day / A copying mistake that makes the coat fit a human lock  
    **Answer:** A copying mistake that makes the coat fit a human lock. *Why:* Viruses cross to a new animal when a change in the coat lets the virus fit a lock on that animal's cells. This is rare, and it has happened.
 5. (truefalse) Taking vitamin C every day prevents most colds.  
    **Answer:** False. *Why:* False. Reviews of many trials found that regular vitamin C does not cut the number of colds for most people. It may shorten a cold slightly.
@@ -659,11 +659,11 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
 14. (write) Write one question about viruses that nobody can answer yet. Say how someone might start to find out.  
    **Answer:** A fair open question, such as how viruses began, whether viruses are alive, or what the viruses in a healthy body do. A way in could be comparing genes, or studying healthy people's samples.. *Why:* An open question is one that careful scientists cannot yet answer, and a way in is a test or a comparison that could give evidence.
 15. (mcq) A flu vaccine is needed every year, but two doses of measles vaccine often protect for life. What explains this?  
-   Options: Flu viruses change coat shape often, and measles hardly changes / Measles viruses are bigger / The measles vaccine is made in a different country  
+   Options: Measles viruses are bigger / Flu viruses change coat shape often, and measles hardly changes / The measles vaccine is made in a different country  
    **Answer:** Flu viruses change coat shape often, and measles hardly changes. *Why:* A vaccine works while the real virus still has the shape the body learnt. Flu keeps changing and measles hardly does.
 
 ## Videos
-- **How a virus copies itself inside a cell** (to be found, 5 min) id `to find`: To see the steps of sticking, entering, copying and leaving drawn as an animation. *Check:* Not yet found. Check that it shows the cell doing the copying, and that it does not call a virus a creature that attacks.
+- **How viruses are copied inside a cell** (to be found, 5 min) id `to find`: To see the steps of sticking, entering, copying and leaving drawn as an animation. *Check:* Not yet found. Check that it shows the cell doing the copying, and that it does not call a virus a creature that attacks.
 - **How viruses were first found: from filtered sap to the electron microscope** (to be found, 6 min) id `to find`: To follow the first virus hunters, who used filters, and the pictures that came later. *Check:* Not yet found. Check that it names Ivanovsky and Beijerinck and does not claim that one person found viruses alone.
 - **How small is a virus? A scale from a hair to a virus** (to be found, 4 min) id `to find`: To see sizes in micrometres and nanometres side by side on a zooming scale. *Check:* Not yet found. Check that the sizes match the lesson: a flu virus about 100 nanometres and a bacterium about 2 micrometres.
 
@@ -702,7 +702,7 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
    Options: Yes, antibiotics kill every germ / No, antibiotics act on parts that only bacteria have / Yes, but only a very strong one  
    **Answer:** No, antibiotics act on parts that only bacteria have. *Why:* A virus has no cell wall and no working parts, so an antibiotic has nothing to act on.
 12. (mcq) A filter catches everything bigger than 0.5 micrometres. The water that comes through looks clear. What can you say?  
-   Options: Nothing smaller than the holes is left in the water / Nothing bigger than 0.5 micrometres is left, but smaller things may be / The water holds nothing and is safe to drink  
+   Options: Nothing bigger than 0.5 micrometres is left, but smaller things may be / Nothing smaller than the holes is left in the water / The water holds nothing and is safe to drink  
    **Answer:** Nothing bigger than 0.5 micrometres is left, but smaller things may be. *Why:* A filter can only tell you about things bigger than its holes. Smaller things pass through, and some may be germs.
 13. (mcq) Which is a fair reason for calling viruses alive?  
    Options: They eat food / They breathe oxygen / They have ancestors and change over generations  
@@ -735,22 +735,22 @@ The lane had gone dark. Thenmozhi folded the old slip along its soft creases and
 - **Why do some people fall badly ill from a virus that gives others only a mild illness?** Age, earlier infections, genes, food and the number of viruses breathed in all seem to matter. For most viruses nobody can yet predict, for one particular person, how the illness will go.
 
 ## Questions to ask kids
-- When you say a glass of water is 'clear', what are you really saying about the water?
+- A strainer holds back rava but lets tea colour through. What would you need to hold back the colour?
 - A virus carries instructions but cannot use them alone. Can you think of something else that does nothing until it meets the right helper?
 - If you could invent a tool to see something that nobody can see yet, what would it show?
 
 ## Jokes
-- Why was the virus a bad cook? *It never had its own kitchen.*
+- Why was the virus a bad cook? *They never had a kitchen of their own.*
 - What did the cell say to the virus who knocked? *'Sorry, wrong key.'*
-- Why did the tea strainer feel proud? *It caught everything except the important thing, the flavour.*
+- Why did the tea strainer fail as a secret keeper? *Every small thing slipped through.*
 - Why do colds love crowded buses? *They like to catch a ride.*
-- Why was the antibiotic not invited to the virus party? *It had nothing to hold on to.*
+- What did the antibiotic say to the virus? *'Sorry, you are not my type!'*
 - Why did the virus fail the copying test? *There were too many mistakes in the copy.*
 - What did the soap say to the oil? *'Let us break this up, nicely.'*
 - Why did the bhindi plant call the doctor? *Her veins were turning yellow with worry.*
 
 ## Connected maths
-- Make everything a million times bigger. How long is a gut bacterium of 2 micrometres? How wide is a flu virus of 100 nanometres? How wide is a hair of 70 micrometres? **The bacterium is 2 metres, the flu virus is 10 centimetres and the hair is 70 metres.**. A million times bigger turns 1 micrometre into 1 metre and 1 nanometre into 1 millimetre. So 2 micrometres is 2 metres, 100 nanometres is 100 millimetres or 10 centimetres, and 70 micrometres is 70 metres. (queues `math.measurement-basics.standard-units.L4`)
+- Make everything a million times bigger. How long is a gut bacterium of 2 micrometres? How wide is a flu virus of 100 nanometres? How wide is a hair of 70 micrometres? **The bacterium is 2 metres, the flu virus is 10 centimetres and the hair is 70 metres.**. Make everything a million times bigger. Then 1 micrometre becomes 1 metre. And 1 nanometre becomes 1 millimetre. So 2 micrometres is 2 metres. 100 nanometres is 100 millimetres, or 10 centimetres. 70 micrometres is 70 metres. (queues `math.measurement-basics.standard-units.L4`)
 - A bacterium divides every 20 minutes in ideal conditions. Starting from one, how many are there after 2 hours? After 3 hours? Why do a million virus particles in the same broth not become more? **64 after 2 hours and 512 after 3 hours. A virus is copied only inside a living cell, so nothing in the broth makes copies.**. 2 hours is 6 steps and 6 doublings give 64. 3 hours is 9 steps and 9 doublings give 512. The broth has food and warmth, which a bacterium can use. A virus has no tools to use them. (queues `math.patterns.number-patterns.L4`)
 - A rhinovirus is about 30 nanometres across and a gut bacterium is about 2 micrometres long. About how many rhinoviruses would lie end to end along the bacterium? **About 67.**. 2 micrometres is 2,000 nanometres. 2,000 ÷ 30 is about 66.7, which is about 67. The sums use the same unit on both sides, nanometres. (queues `math.measurement-basics.standard-units.L4`)
 
@@ -781,17 +781,18 @@ Tiny Cooks (sci.microorganisms.L4): Topic-level song
 - Core: e1, e2, g1
 
 ## Sources
-- DeepKids principles: viruses and other molecules that do life's work are never 'it', science says plainly where a word such as 'life' has no final definition, many views, India first.
+- DeepKids principles: viruses and other molecules that do life's work are never 'it'. Science says plainly where a word such as 'life' has no final definition. Many views, India first.
 - Flint J., Racaniello V. and others, Principles of Virology (ASM Press), for virus structure, sizes and the steps of infection.
 - World Health Organization fact sheets on influenza (seasonal), smallpox and measles.
 - Beijerinck M. W., 1898, on the filterable agent of tobacco mosaic disease; Ivanovsky D., 1892.
 - La Scola B. and others, 'A giant virus in amoebae', Science, 2003.
-- Moreira D. and López-García P., 'Ten reasons to exclude viruses from the tree of life', Nature Reviews Microbiology, 2009; Forterre P., 'The virocell concept and environmental microbiology', ISME Journal, 2013.
+- Moreira D. and López-García P., 'Ten reasons to exclude viruses from the tree of life', Nature Reviews Microbiology, 2009.
+- Forterre P., 'The virocell concept and environmental microbiology', ISME Journal, 2013.
 - Mi S. and others, 'Syncytin is a captive retroviral envelope protein involved in human placental morphogenesis', Nature, 2000.
 - Suttle C. A., 'Viruses in the sea', Nature, 2005.
 - Kluger M. J., Ringler D. H., Anver M. R., 'Fever and survival', Science, 1975.
 - Isaacs A. and Lindenmann J., 'Virus interference. I. The interferon', Proceedings of the Royal Society B, 1957.
-- Fraenkel-Conrat H. and Williams R. C., 'Reconstitution of active tobacco mosaic virus from its inactive protein and nucleic acid components', PNAS, 1955.
+- Fraenkel-Conrat H. and Williams R. C., 1955, PNAS, on rebuilding working tobacco mosaic virus from separated protein and RNA.
 - Hemilä H. and Chalker E., 'Vitamin C for preventing and treating the common cold', Cochrane Database of Systematic Reviews, 2013.
 - Hankin E. H., 1896, on the bactericidal action of the waters of the Jumna and Ganges on the cholera microbe, Annales de l'Institut Pasteur.
 - Indian Council of Agricultural Research material on yellow vein mosaic of bhindi and papaya ringspot.
