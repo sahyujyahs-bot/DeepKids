@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Think of the last fruit you ate. Before that fruit grew, something had to happen at a flower. Who or what do you think visited that flower? Make a guess, and say why.",
-  "text": "A mango needs a fly. A fig needs a wasp smaller than a sesame seed. A brinjal needs a bee who can buzz at the right pitch, and wild bananas need a bat. Maize needs only the wind. None of these visitors comes in order to help the plant. Each comes for something of their own. How a flower turns a hungry visitor into a carrier of pollen is one of the cleverest stories in nature, and people argued for two hundred years about what was really going on.",
+  "text": "A mango tree gets much of its pollen from flies. A fig needs a wasp smaller than a sesame seed. A brinjal gives its best fruit when a bee buzzes at the right pitch, and some wild bananas are visited by bats. Maize needs only the wind. None of these visitors comes in order to help the plant. Each comes for something of their own. How does a flower turn a hungry visitor into a carrier of pollen? It is one of the cleverest stories in nature, and people argued for two hundred years about what was really going on.",
   "art": "A plate holding a mango slice, a fig, a brinjal curry and a banana, with a small fly, wasp, bee and bat drawn beside each."
  },
  "outcomes": [
@@ -224,7 +224,7 @@
    "description": "Sunbirds and flowerpeckers are India's main flower birds. A sunbird's thin curved beak and long tongue reach deep into a flower, and pollen dusts the bird's forehead or throat. Birds see red well and most bees do not, so red flowers are noticed by birds and largely left alone by bees. Birds find flowers mainly by sight, so these flowers spend little on scent. The silk cotton tree, the Indian coral tree and the flame of the forest all flower on bare branches in the dry season, when their red shows from far off. Mynas, bulbuls, drongos and crows come to drink as well.",
    "examples": [
     "In the Nilgiris, the ecologist Priya Davidar showed that the buds of some mistletoes stay shut until a flowerpecker or sunbird squeezes the tip. Then the flower springs open and dusts the bird with pollen.",
-    "In 2003 Rajesh Tandon and colleagues in Delhi found that the flame of the forest is pollinated by the purple sunbird and also by the three-striped palm squirrel, who licks the nectar."
+    "In 2003 Rajesh Tandon and colleagues in Delhi studied the flame of the forest. It is pollinated by the purple sunbird. The three-striped palm squirrel also pollinates it, as the squirrel licks the nectar."
    ],
    "perspectives": [],
    "one_view": "The match between flower features and bird visitors is well recorded. It is a tendency with exceptions, and the card says 'usually'.",
@@ -246,7 +246,7 @@
    "context": "This card describes pollination by moths and bats, and a prediction that came true."
   },
   {
-   "concept": "Flies and beetles: mango needs flies, and chocolate needs a midge",
+   "concept": "Flies and beetles: mango flowers are visited mostly by flies, and chocolate needs a midge",
    "status": "defined",
    "definition": "Flies are the second most important group of pollinating insects after bees, and for some crops they are the main one.",
    "description": "Bees get the credit, but watch a mango tree in flower. The tiny flowers have open, shallow nectar that any short tongue can reach. Most of the visitors are flies, such as house flies, blowflies and hoverflies, with ants, wasps and a few bees. One mango flower spray may hold a thousand or more flowers, and fewer than 1 in 100 becomes a mango. Cocoa, the tree that chocolate comes from, has flowers so small and twisted that only a biting midge about two millimetres long can pollinate them. A study of crops around the world, published in 2016, found that insects other than bees make roughly a quarter to a half of all visits to crop flowers.",
@@ -266,7 +266,7 @@
    "description": "A fig is not a simple fruit. It is a hollow ball lined on the inside with hundreds of tiny flowers. The only way in is a pinhole at the end. A female fig wasp, less than two millimetres long, pushes through the hole, often tearing off her wings. Inside she spreads pollen that she carried from the fig where she was born. She lays eggs in some of the flowers, and dies there. Her young grow inside those flowers. The males hatch first, mate, chew an exit tunnel and die without ever leaving. The females collect pollen and fly out to find another fig. Banyan, peepal and cluster fig each have their own kind of wasp. The partnership is thought to be about 75 million years old.",
    "examples": [
     "In Namibia, DNA tests showed that fig wasps had carried pollen between trees up to 160 kilometres apart, though each wasp lives only a day or two.",
-    "At the Indian Institute of Science in Bengaluru, Renee Borges's group found that a fig gives off a particular scent on the days when the flowers inside are ready, and the wasps follow that scent."
+    "At the Indian Institute of Science in Bengaluru, Renee Borges's group studied fig scent. They found that a fig gives off a particular scent on the days when the flowers inside are ready. The wasps follow that scent."
    ],
    "perspectives": [
     {
@@ -447,7 +447,7 @@
    "claim": "A flower and its pollinator are perfectly matched, one kind of flower to one kind of animal.",
    "who": "The idea of 'pollination syndromes', set out by botanists such as Knut Faegri and Leendert van der Pijl in 1966",
    "for": "Flower colour, shape and scent do predict the main visitor fairly often. The fig and the Madagascar orchid are exact matches.",
-   "against": "In 1996 Nickolas Waser and colleagues showed that most flowers are visited by many kinds of animal, and most pollinators visit many kinds of flower. In 2009 Jeff Ollerton's team tested the classic flower types on six continents. They predicted the commonest visitor in only about a third of cases.",
+   "against": "In 1996 Nickolas Waser and colleagues showed that most flowers are visited by many kinds of animal. Most pollinators also visit many kinds of flower. In 2009 Jeff Ollerton's team tested the classic flower types on flowers from several continents. Many flowers were visited most by an animal group that the type did not predict.",
    "status": "debated",
    "context": "A tidy rule taught in many books. It works as a first guess and fails often enough that a careful person checks by watching."
   }
@@ -540,7 +540,7 @@
  },
  "how_we_found_out": {
   "context": "How did people find out what flowers are for? This card tells the true story, and the older idea that fitted what people saw.",
-  "story": "For most of history, people took flowers to be ornaments, made lovely for human eyes or simply as nature's decoration. Nectar was thought to feed the young seed, or to be a waste. Insects on flowers were seen as thieves. It was believable, because the seeds form deep inside the flower where nobody sees anything arrive. In 1694 Rudolf Camerarius in Germany removed the anthers from some plants and showed that no seeds formed, so pollen was needed. In 1761 Joseph Kölreuter showed that in many flowers insects must carry it. Then came Christian Konrad Sprengel, the head of a school near Berlin. In 1787 he noticed fine hairs at the base of a wild geranium's petals, and reasoned that they kept rain off the nectar. But why guard nectar, unless it was meant for someone? He spent the next years lying beside flowers and watching. In 1793 he published a book describing about five hundred kinds. Colours, lines, scents and shapes were all there to bring insects and place pollen on them. Hardly anyone took notice. The poet Goethe objected that he made nature too purposeful. Sprengel is reported to have lost his post for neglecting his school, and he died in 1816 almost unknown. In 1841 the botanist Robert Brown told a young Charles Darwin to read the book. Darwin later wrote that it was full of truth, and built his own work on flowers upon it.",
+  "story": "For most of history, people took flowers to be ornaments, made lovely for human eyes. Nectar was thought to feed the young seed, or to be waste, and insects on flowers were seen as thieves. It was believable, because nobody could see pollen arrive or a seed begin. In 1694 Rudolf Camerarius in Germany removed the anthers from some plants and showed that no seeds formed, so pollen was needed. In 1761 Joseph Kölreuter showed that in many flowers insects must carry it. Then came Christian Konrad Sprengel, the head of a school near Berlin. In 1787 he noticed fine hairs at the base of a wild geranium's petals, and reasoned that they kept rain off the nectar. But why guard nectar, unless it was meant for someone? He spent years lying beside flowers, watching. In 1793 he published a book describing about five hundred kinds. Colours, lines, scents and shapes were all there to bring insects and place pollen on them. Hardly anyone took notice, and he died in 1816 almost unknown. In 1841 the botanist Robert Brown told a young Charles Darwin to read it, and Darwin built his own work on flowers upon it.",
   "who": "Rudolf Camerarius, Joseph Kölreuter, Christian Konrad Sprengel, Robert Brown, Charles Darwin",
   "when": "1694 to 1862",
   "wrong_idea": "Flowers are ornaments, and insects on them are thieves. It was believable because flowers do delight people, and nobody could see pollen arriving or seeds beginning.",
@@ -549,7 +549,7 @@
  "roots": {
   "context": "We have been learning how pollen is carried, and what the flower and the carrier each want. Now we ask what this tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Tidy Bee Test, the cotton bee was tapped and brushed clean, and still left yellow marks on flower after flower. A real bee combs herself to take the pollen home for her young. The flower's seeds begin only from the grains her legs could not reach. So the bee and the flower want different things from the same pollen. Every fruit you eat began in what was left over between them.",
+   "truth": "In the Tidy Bee Test, the cotton bee was tapped and brushed clean, and usually still left yellow marks on flower after flower. A real bee combs herself to take the pollen home for her young. The flower's seeds begin only from the grains her legs could not reach. Each wants the same grains for a different job. Every fruit you eat began in what was left over between them.",
    "habit": "We call bees and flowers 'friends' or 'partners', as if a partnership needs two sides who want the same thing. That word hides the pull between them. The test shows that pollination went on even when the bee did her best to keep everything.",
    "evidence": "In the Tidy Bee Test the cleaned cotton bee still marked several sticky stigmas in the row, fewer and fainter than the uncleaned bee. Field counts find that often fewer than 2 pollen grains in 100 reach a stigma."
   },
@@ -1141,7 +1141,7 @@
   {
    "id": "e2",
    "title": "Which body carries pollen best? A hairy bee, a smooth bee and two others",
-   "mins": 25,
+   "mins": 28,
    "days": 1,
    "question": "Four 'bees' dip in haldi once and dab six flowers. Which body carries pollen best?",
    "predict": "Before you start, guess which of the four bees will leave the most pollen on the flowers. Say why you think so.",
@@ -1244,7 +1244,7 @@
      "parent": "Usually the cotton marks most of the row, the brush marks many, and the smooth spoon and straw mark only the first one or two flowers. Your results will differ. If the haldi does not show, use white paper dabbed with a little water or oil.",
      "check": {
       "t": "mcq",
-      "q": "The steel spoon marked only the first flower. Why?",
+      "q": "Suppose the steel spoon marks only the first flower. Why might that happen?",
       "options": [
        "The smooth spoon carries very little haldi",
        "The spoon is too cold",
@@ -1256,7 +1256,7 @@
     },
     {
      "id": "e2s4",
-     "mins": 4,
+     "mins": 7,
      "do": "Do try 2 on a fresh sheet and note the numbers. Rank the four bees from most flowers marked to fewest.",
      "say": "Which body carried the pollen best? Does it match your guess?",
      "kid": "Do try 2. Rank the bees.",
@@ -1448,7 +1448,7 @@
        ]
       }
      ],
-     "parent": "Clue 5 is a carpenter bee or a blue-banded bee, who buzz the flower. Clue 6 is mostly flies. Clue 7 is a fig wasp. Clue 8 is water, as for tape grass. The clues are a first guess. Researchers testing the classic flower types on six continents found that they predicted the commonest visitor in only about a third of cases.",
+     "parent": "Clue 5 is a carpenter bee or a blue-banded bee, who buzz the flower. Clue 6 is mostly flies. Clue 7 is a fig wasp. Clue 8 is water, as for tape grass. The clues are a first guess. Researchers who tested the classic flower types on flowers from several continents found that the types often fail, because most flowers are visited by many kinds of animal.",
      "check": {
       "t": "mcq",
       "q": "A flower is white, strongly scented and opens at dusk. What is the best way to find out who really visits it?",
@@ -1632,7 +1632,7 @@
     {
      "id": "p1s1",
      "mins": 20,
-     "do": "Make a list of foods in four groups. Group A needs an animal pollinator for a good crop. It holds mango, apple, guava, pumpkin, gourds, brinjal, mustard oil, sunflower oil, cardamom, coffee and many fruits and vegetables. Group W is pollinated by wind or by itself: rice, wheat, maize, ragi and sugarcane. Group P is grown from pieces of the plant, not seed: banana and potato. Group ? is for foods you are not sure about. Draw a table with five rows for the days.",
+     "do": "Make a list of foods in four groups. Group A gives more, or better, crops when an animal pollinates it. It holds mango, apple, guava, pumpkin, gourds, brinjal, mustard oil, sunflower oil, cardamom, coffee and many fruits and vegetables. Group W is pollinated by wind or by itself: rice, wheat, maize and ragi. Group P is grown from pieces of the plant, not seed: banana, potato and sugarcane. Group ? is for foods you are not sure about. Draw a table with five rows for the days.",
      "say": "Many foods began with a flower. Which of your favourite foods do you think needed a bee, a fly or a bat?",
      "kid": "Write the four groups. Draw a table with five rows.",
      "adult": false,
@@ -2224,15 +2224,15 @@
     },
     {
      "t": "mcq",
-     "p": "Most flowers are visited by many kinds of animal. What does this mean for guessing a carrier by looks?",
+     "p": "A coffee branch is bagged so bees cannot reach it. Another stays open. Which result shows bees add fruit?",
      "opts": [
-      "It is a first guess that can fail, so watching is needed",
-      "It never works",
-      "It always works"
+      "The open branch sets many more berries",
+      "The bagged branch sets more berries",
+      "Both branches set the same berries"
      ],
      "a": 0,
-     "why": "Flower colour and shape predict the commonest visitor only in about a third of tested cases. Watching tells you who truly visits.",
-     "outcome": 2
+     "why": "Only the bees differ between the two branches, so extra berries on the open branch point to the bees. If both set the same, bees added nothing in this test.",
+     "outcome": 6
     },
     {
      "t": "truefalse",
@@ -2326,10 +2326,10 @@
     },
     {
      "t": "truefalse",
-     "p": "Honeybees can buzz-pollinate tomato flowers.",
-     "a": false,
-     "why": "Carpenter bees, blue-banded bees and bumblebees can. Honeybees do not do this, so tomato growers in greenhouses buy bumblebees or use a vibrating wand.",
-     "outcome": 4
+     "p": "A bee that keeps to one kind of flower on a trip helps the plant more than a bee that mixes kinds.",
+     "a": true,
+     "why": "Pollen can start a seed only on a stigma of the same species. A bee who keeps to one kind of flower carries pollen to the right place. A bee who mixes kinds wastes more of it.",
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2423,7 +2423,7 @@
     "You are right, colour decides"
    ],
    "a": 1,
-   "why": "Most flowers are visited by many kinds of animal. The classic types predict the commonest visitor only about a third of the time.",
+   "why": "Most flowers are visited by many kinds of animal, so colour only gives a first guess. Watching the flower shows who really visits.",
    "outcome": 2
   },
   {
@@ -2464,14 +2464,14 @@
   },
   {
    "t": "mcq",
-   "p": "Which bee can buzz-pollinate a tomato flower?",
+   "p": "A closed greenhouse of tomatoes has no bees, and the fruit is poor. What could help most?",
    "opts": [
-    "A carpenter bee",
-    "A honeybee",
-    "A butterfly"
+    "Shake the flowers gently so the locked pollen falls out",
+    "Spray the flowers with sugar water",
+    "Water the plants twice a day"
    ],
    "a": 0,
-   "why": "Carpenter bees and blue-banded bees grip the flower and shiver their flight muscles. Honeybees and butterflies do not.",
+   "why": "Tomato pollen is locked in tubes that open when shaken. Bumblebees do this by buzzing, and growers can copy them with a vibrating wand. Sugar water and extra water do not release pollen.",
    "outcome": 4
   },
   {
@@ -2555,7 +2555,7 @@
   "Coffee growers in Kodagu in Karnataka found more berries on branches that bees could reach than on branches bagged in fine net. Wild bees visiting the flowers during the two or three days of the coffee flowering raise the harvest.",
   "Ask where the apples in a shop came from. Many Himachal orchards bring in hired boxes of honeybees for the few weeks when the trees flower.",
   "Every vanilla pod grown in India is pollinated by hand, one flower at a time, using a thin stick, in the way Edmond Albius found. If you see a pod of vanilla in a shop, think of the hand that pollinated the flower.",
-  "In India much of the hand pollination of cotton for hybrid seed has been done by girls and women, often for low pay. Campaigners have worked for years to end children's part in it. Cotton cloth connects to the work of many hands.",
+  "Cotton seed for hybrid crops has often been pollinated by hand, flower by flower, by girls and women working for low pay. Look at a cotton shirt and think of the many hands behind it.",
   "A bundle of hollow reeds or bamboo pieces hung in a dry spot gives solitary bees a place to nest. It costs almost nothing and does what no robot bee can do, which is to make more bees.",
   "The Kurumba and Jenu Kuruba peoples of the Nilgiri hills have kept long customs with the rock bees. Ask a grown-up what customs about bees or honey your own family or town keeps."
  ],
@@ -2753,12 +2753,12 @@
    "a": "For food: nectar for fuel and pollen for her young."
   },
   {
-   "q": "True or false: honeybees do most of the pollinating in India.",
+   "q": "True or false: all the bees of India are honeybees.",
    "a": "False. India has more than 700 kinds of bee, and most live alone and store no honey."
   },
   {
-   "q": "Why can a honeybee not take pollen from a brinjal flower?",
-   "a": "The pollen is locked in tubes that open only when shaken at a buzz."
+   "q": "What is a pollinator?",
+   "a": "An animal who carries pollen from flower to flower."
   },
   {
    "q": "Name the plant and the wasp that cannot have young without each other.",

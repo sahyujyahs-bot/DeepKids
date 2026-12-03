@@ -1,7 +1,7 @@
 # From one living being to the whole biosphere: five levels of life, and where their edges are
 `sci.ecology.levels-of-life.L4`
 
-**Summary.** One crow sits on a wire. Is the crow one living being, one of the town's crows, a neighbour of the mynas and the neem tree, a part of the town's air and water, or a part of all life on Earth? The crow is all five at once. In this lesson you learn the five levels that ecologists use: organism, population, community, ecosystem and biosphere. You find out who thought of each, where each one's edges are hard to find, and you test whether a small world on a windowsill keeps its water to itself.
+**Summary.** One crow sits on a wire. Is the crow one living being, one of the town's crows, a neighbour of the mynas and the neem tree, a part of the town's air and water, or a part of all life on Earth? The crow is all five at once. In this lesson you learn the five levels that ecologists use: organism, population, community, ecosystem and biosphere. You find out who thought of each, and where each one's edges are hard to find. You also test whether a small world on a windowsill keeps its water to itself.
 
 **Intro.** *Write your full address on a slip of paper. Do not stop at your town. Add your district, your state, India, and keep going as far as you can. How many lines did you need before you ran out of bigger places?* An address puts you inside a street, inside a town, inside a state, inside a country. Each line is bigger than the one before and contains it. Ecologists, the scientists who study how living beings live together, do something like this for every living being. Their address has five lines. It works for a crow, a banyan, a crab and you. But some of the lines turn out to be much harder to draw than a state border, and that is where this lesson gets interesting.
 
@@ -93,7 +93,7 @@ Count the cells in a human body, as Ron Sender, Shai Fuchs and Ron Milo did in 2
 ### A population: all of one species in one place · *defined*
 **Definition:** A population is all the living beings of one species who live in one place at one time.
 
-The second level gathers together everyone of one kind. A species is one kind of living being, though scientists have no single agreed rule for where one species ends. All the Asiatic lions of the Gir region in Gujarat are a population. They were counted as 674 in 2020 and 891 in 2025. A population has features that no single lion has. It has a number. It has a birth rate and a death rate. It has a mix of ages. It can grow or shrink while every lion in it simply lives a lion's life.
+The second level gathers together everyone of one kind. A species is one kind of living being, though scientists have no single agreed rule for where one species ends. All the Asiatic lions of the Gir region in Gujarat are a population. They were counted as 674 in 2020 and 891 in 2025. A population has features that no single lion has. It has a number. It has a birth rate and a death rate. It has a mix of ages. It can grow or shrink while every lion simply lives a lion's life.
 - e.g. The tulsi plants of one street, the house sparrows of one village, the mosquitoes of one pond.
 - e.g. The Nilgiri tahr live in several separate hill ranges of the Western Ghats, so they form several populations.
 - e.g. A zoologist who asks 'how does this lion hunt?' studies an organism. One who asks 'why are there 891?' studies a population.
@@ -131,7 +131,7 @@ A tree hollow is inside a forest, the forest is inside a river valley, and the v
 ### Tinai: five landscapes in Tamil poetry, about 2,000 years ago · *defined*
 **Definition:** Tinai is the old Tamil way of dividing the land into five kinds of landscape, each with its own plants, animals, waters, seasons and ways of living.
 
-Long before the word 'ecosystem', Tamil poets of the Sangam age sorted the land into five tinai. Kurinji is the mountains. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neythal is the seashore. Paalai is the dry wasteland. Each is named after a flower that grows there. The old grammar book called the Tolkappiyam lists what belongs to each one: the trees, the birds, the animals, the water sources, the food, the work people do, the season and the time of day. A poet who named a bird had told the listener the whole landscape.
+Long before the word 'ecosystem', Tamil poets of the Sangam age sorted the land into five tinai. Kurinji is the mountains. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neythal is the seashore. Paalai is the dry wasteland. Each is named after a flower that grows there. The old grammar book called the Tolkappiyam lists what belongs to each one. It names the trees, the birds, the animals, the water sources, the food, the work people do, the season and the time of day. A poet who named a bird had told the listener the whole landscape.
 - e.g. Kurinji is named after the kurinji flower of the high hills, which blooms once in twelve years.
 - e.g. Neythal has the shark, the sea crow, the screwpine, salt pans and fishing people.
 - e.g. Marutham has the buffalo, the heron, the lotus, the river, the paddy field and farming people.
@@ -150,16 +150,16 @@ The fifth level has only one member. In 1875 the Austrian geologist Eduard Suess
 - e.g. Limestone hills are built from the shells of sea animals who lived long ago.
 - e.g. Scientists also name the non-living layers: the atmosphere (air), the hydrosphere (water) and the lithosphere (rock). The biosphere runs through all three.
 ### The biosphere reaches into places with no sunlight at all · *defined*
-**Definition:** Chemosynthesis is the making of food using the energy in chemicals, with no light needed. Some bacteria can do it.
+**Definition:** Chemosynthesis is the making of food using the energy in chemicals, with no light needed. Some bacteria do this.
 
 How far does life reach? In 1973 a vulture struck an aeroplane about 11,300 metres above West Africa. Small shrimp-like animals live at the bottom of the deepest ocean trench, nearly 11 kilometres down. Microbes live in tiny cracks in rock several kilometres below the ground. In 1977 the little submarine Alvin dived 2.5 kilometres down near the Galápagos Islands to look at hot springs on the sea floor. Everyone on the team was a geologist. They expected bare rock. They found tube worms two metres long, clams and crabs, in total darkness. A student named Colleen Cavanaugh worked out how in 1981. Bacteria inside the worms make food from chemicals in the hot water.
 - e.g. Bar-headed geese have been tracked crossing the Himalayas at about 7,000 metres on their way to and from India.
-- e.g. By one estimate, the microbes living deep in rock and under the sea floor make up roughly a seventh of the weight of all life.
+- e.g. By some estimates, microbes living deep in rock and under the sea floor are a large share of all the bacteria on Earth.
 - e.g. Top to bottom, the biosphere is about 20 kilometres thick. The Earth is about 12,700 kilometres across.
 ### Who makes up the biosphere, by weight · *defined*
 **Definition:** Biomass is the weight of living beings. Scientists compare groups by the weight of carbon in their bodies.
 
-In 2018 Yinon Bar-On, Rob Phillips and Ron Milo added up the best estimates for every group of living beings. Of all the weight of life on Earth, plants are about 82 parts in 100. Bacteria are about 13. All animals together are less than half of 1 part. All eight hundred crore humans are about one part in ten thousand. Yet look only at mammals, the animals with hair who feed their young on milk. Of the weight of all mammals alive, about 60 parts in 100 are farm animals such as cattle and pigs, about 36 are humans, and about 4 are every wild mammal, from mice to whales.
+In 2018 Yinon Bar-On, Rob Phillips and Ron Milo added up the best estimates for every group of living beings. Of all the weight of life on Earth, plants are about 82 parts in 100. Bacteria are about 13. All animals together are less than half of 1 part. All eight hundred crore humans are about one part in ten thousand. Now look only at mammals, the animals with hair who feed their young on milk. About 60 parts in 100 of all the mammal weight are farm animals such as cattle and pigs. About 36 are humans. About 4 are every wild mammal, from mice to whales.
 - e.g. Of the weight of all birds on Earth, about 70 parts in 100 are farm chickens and other poultry.
 - e.g. The fungi of the world weigh about six times as much as all the animals.
 ### Is an ecosystem a someone? Rivers as persons in law · *debated*
@@ -179,7 +179,7 @@ In 1991 eight people, four women and four men, were sealed inside a huge glass b
 - e.g. In 1960 an Englishman, David Latimer, planted a spiderwort in a large glass bottle. He is reported to have last watered the bottle in 1972 and then sealed it, and the plant has gone on growing.
 - e.g. The International Space Station recycles most of its water, but food is still sent up from Earth.
 - e.g. In 2017 and 2018, student volunteers in Beijing lived for 370 days in a sealed cabin called Lunar Palace 1, growing most of their own food.
-- **Critics at the time:** Biosphere 2 was showmanship, and pumping in oxygen meant it had failed.
+- **Journalists and scientists who judged Biosphere 2 in the early 1990s:** Biosphere 2 was showmanship, and pumping in oxygen meant it had failed.
 - **Scientists who later studied its records, and crew members such as Jane Poynter:** The surprises were the result. Nobody had predicted the oxygen loss. It showed how much the real biosphere does that we have not yet understood.
 ### The list of levels is a tool that people made · *debated*
 **Definition:** The levels of life are a way of sorting that helps scientists ask questions. Scientists disagree about how many levels there are and how real they are.
@@ -205,7 +205,7 @@ The idea that a small thing sits inside a larger whole, and depends on it, is mu
 - e.g. A ripple in a pond has its own shape, yet it is made of the pond's water.
 - **The Avatamsaka Sutra, a Buddhist text loved by the Huayan school of China from about the 7th century CE:** It gives the picture of Indra's net. The net stretches without end, with a jewel at every knot, and every jewel reflects all the others.
 - **The Maha Upanishad:** It holds the well-known line that, for those of generous heart, the whole world is one family.
-- **Aldo Leopold, an American forester, in 1949:** He asked people to widen the idea of community to take in soils, waters, plants and animals, and to see themselves as plain members of it and not its rulers.
+- **Aldo Leopold, an American forester, in 1949:** He asked people to widen the idea of community. It should take in soils, waters, plants and animals. People should see themselves as plain members of it and not its rulers.
 - **Scientists who work by reduction:** The reliable way to understand a whole is to take it apart and study the pieces. Pictures of nets and families are moving, but they do not tell you what to measure.
 
 ## Mostly agreed
@@ -214,7 +214,7 @@ The idea that a small thing sits inside a larger whole, and depends on it, is mu
 - The Earth gains and loses a little matter every day. *How we know:* About 5,000 tonnes of dust from space fall to Earth each year, by a 2021 estimate from dust collected in Antarctic snow. About 90,000 tonnes of the lightest gas, hydrogen, leak away from the top of the air each year. Against the weight of the Earth these amounts are tiny, so the biosphere is very nearly closed for matter. It is wide open for energy: sunlight comes in and heat goes out.
 
 ## How we found out
-**Karl Möbius, Vladimir Vernadsky, Arthur Tansley, Roy Clapham, Raymond Lindeman, 1877 to 1942.** For most of the 1800s, people who studied nature worked on one kind at a time. A botanist collected plants, a zoologist collected animals, and a geologist studied the rocks under both. This fitted how collections and museums were arranged, and it had filled the museums of the world with named species. In 1877 Karl Möbius, studying oyster beds off the German coast, found that the oysters' numbers could not be explained without the other species crowded on the bed. He named the living community. In 1926 Vladimir Vernadsky, in Russia, argued that life as a whole reshapes the planet. In 1935 Arthur Tansley, in England, used Roy Clapham's new word 'ecosystem' to join the living community to its water, soil and air. One of the first to study a whole ecosystem in that way was a young American, Raymond Lindeman. He spent five years measuring how the energy of sunlight passed through the plants, animals and mud of one small lake in Minnesota. Reviewers at first rejected his paper as too much theory. It was published in 1942, a few months after he died at the age of 27, and it became one of the most used papers in ecology.  
+**Karl Möbius, Vladimir Vernadsky, Arthur Tansley, Roy Clapham, Raymond Lindeman, 1877 to 1942.** For most of the 1800s, people who studied nature worked on one kind at a time. A botanist collected plants, a zoologist collected animals, and a geologist studied the rocks under both. This fitted how collections and museums were arranged, and it had filled the museums of the world with named species. In 1877 Karl Möbius, studying oyster beds off the German coast, found that the oysters' numbers could not be explained without the other species crowded on the bed. He named the living community. In 1926 Vladimir Vernadsky, in Russia, argued that life as a whole reshapes the planet. In 1935 Arthur Tansley, in England, used Roy Clapham's new word 'ecosystem' to join the living community to its water, soil and air. One of the first to study a whole ecosystem in that way was a young American, Raymond Lindeman. He spent several years measuring how the energy of sunlight passed through the plants, animals and mud of one small lake in Minnesota. Reviewers at first rejected his paper as too much theory. It was published in 1942, a few months after he died at the age of 27, and it became one of the most used papers in ecology.  
 *What people believed before:* Living beings are best understood one kind at a time, apart from other kinds and from the non-living things around them. It was believable because sorting and naming species one by one had worked so well.
 
 ## Challenging perspectives
@@ -234,9 +234,9 @@ The idea that a small thing sits inside a larger whole, and depends on it, is mu
 ## Roots
 We have been learning the five levels of life and finding that their edges leak. Now we ask what this tells us about ourselves and the world.
 
-**Deep truth.** In the Leaking World Test, the tumbler with leafy stems lost water though nothing was spilled, and the bag over the leaves turned wet inside. The water had left as vapour into the air of the room. The tumbler looked like a small world of its own, and it was open on every side. A pond, a forest and a mangrove are open in the same way. Of all five levels, only the biosphere keeps nearly all of its water and atoms.  
-*Habit it breaks:* We name an ecosystem as if it were a box: 'the pond', 'the forest', 'my garden'. The name makes us picture a container with things inside. The test shows that even a tumbler with a lid of oil could not hold its water once a living plant stood in it.  
-*Evidence:* After one day the water in the tumbler with stems had dropped below the mark and drops had formed inside the bag. The tumbler without stems stayed at the mark.
+**Deep truth.** In the Leaking World Test, the tumbler with leafy stems usually lost water though nothing was spilled, and the bag over the leaves turned wet inside, because the water had left as vapour. The tumbler looked like a small world of its own, and it was open on every side. A pond, a forest and a mangrove are open in the same way. Of all five levels, only the biosphere keeps nearly all of its water and atoms.  
+*Habit it breaks:* We name an ecosystem as if it were a box: 'the pond', 'the forest', 'my garden'. The name makes us picture a container with things inside. The test shows that a tumbler with a lid of oil usually could not hold its water once a living plant stood in the tumbler.  
+*Evidence:* After one day the water in the tumbler with stems had usually dropped below the mark, and drops had formed inside the bag. The tumbler without stems stayed at the mark.
 
 - *who am i:* You are one organism, and also a member of the human population, a neighbour in your street's community, a part of your town's ecosystem and a part of the biosphere. None of these is more truly you than the others. Water, air and food cross your skin all day, as they crossed the edge of the tumbler.
 - *what is life:* Life is found at every level at once. A cell, a crow, a flock and a forest each feed, respond and continue. A living being stays alive by remaining open to what is around them. The crab in the story could shut the burrow for six hours and no longer.
@@ -246,7 +246,7 @@ We began with five neat boxes, one inside the next. Each time we looked for the 
 
 - **The Avatamsaka Sutra, as taught by the Huayan teacher Fazang in China, about the 7th century CE:** Indra's net has a jewel at every knot. Look into any one jewel and you see all the others reflected there, and in each reflection all the rest again. (The teaching is about how all things contain one another. The lesson's science gives a countable case. Look into one organism and you find populations of bacteria. Look into one forest and you find dust from another continent.)
 - **The Isha Upanishad, its opening verse:** All this, whatever moves in this moving world, is filled and covered by the One. So take what is given, and do not grasp at what belongs to another. (The sage speaks of the ground of everything. The lesson found something smaller that has the same shape: water, air and atoms pass through every living being and belong to none. What an organism holds is on loan from the wider whole.)
-- **The Tolkappiyam, the old Tamil grammar, in its section on the subject matter of poetry:** Each landscape has its own land, season and hour, its own beings and things, and its own human feeling. The three are named together because they arise together. (This is a practical teaching about how to see a place whole. It meets the science where ecologists now say that people and their ways of living are inside ecosystems, and were wrongly left out.)
+- **The Tolkappiyam, the old Tamil grammar, in its section on the subject matter of poetry:** Each landscape has its own land, season and hour, its own beings and things, and its own human feeling. The three are named together in the description of each landscape. (This is a practical teaching about how to see a place whole. It meets the science where ecologists now say that people and their ways of living are inside ecosystems, and were wrongly left out.)
 - Science (settled): Every ecosystem exchanges water, air, minerals and living beings with others. The biosphere as a whole is very nearly closed for matter and open for energy.
 - Science (debated): Whether the levels are real divisions in nature or only convenient ways of sorting is argued among ecologists and philosophers of science.
 - Other view, Many biologists, and the Charvaka thinkers of ancient India: Only single organisms are solid facts. A crow has a body, eats and dies. A 'community' or an 'ecosystem' is a word for many separate organisms and some water and soil, each going their own way. That things pass between them does not make them one. Charvaka thinkers would say only what the senses meet is real, and wholes are names.
@@ -344,7 +344,7 @@ Nila turned to a clean page and wrote her own name on the first line. Then she s
 ### e1 · The Leaking World Test: does a small world on a windowsill keep its water to itself? (40 min, 2 days)
 - **question:** Two tumblers stand on a windowsill. Each has the same water and a layer of oil on top. One holds leafy stems and the other holds none. Does the water stay in the tumbler?
 - **predict:** Before you start, guess what the water level in each tumbler will do in one day. Say why you think so.
-- **fair test:** The two tumblers are the same kind, the same water, the same oil and the same place on the same windowsill. The only thing that differs is that one has leafy stems and a bag over the leaves. The oil is the same in both, so that water cannot dry from the surface. The leafy stems come from one plant, so that they are alike. We use at least 8 stems, because one stem can behave differently from the others.
+- **fair test:** The two tumblers are the same kind, with the same water, the same oil and the same place on the same windowsill. The main difference is that one has leafy stems. That tumbler also has a loose bag over the leaves, so that you can see the vapour. We use at least 8 stems, because one stem can behave differently from the others. Tumbler B has no stems, so any drop in B would have to come from somewhere else. The oil is on both, so that water cannot dry from the surface of either.
 - **safety:** Keep the tumblers well back from the edge of a window, and never lean out of a window. Do not tip oil down the sink afterwards. Wipe it with paper and put the paper in the bin.
 - **record:** Fill in the table. Draw each tumbler at the start and after 24 hours, showing the water level and anything inside the bag. Then write three sentences: what I think, what I saw, why.
 - **results table:** Tumbler | Water level at the start (mark) | Water level after 24 hours | How far the water dropped (millimetres) | What else you saw
@@ -366,7 +366,7 @@ Nila turned to a clean page and wrote her own name on the first line. Then she s
   *Child mode:* Take 8 stems. Pull off the lowest leaves. Cut each stem again under water. Stand them in A.
   - Note: Use scissors with a grown-up, and mind the fingers. Cutting under water stops a bubble of air from blocking the stem. Choose stems with plenty of leaves, because more leaves lose more water. Cut them on the same day if you can. If the stems are old or wilted, the result will be much smaller.
 - **s4 (4 min)**  
-  *Parent does:* Pour one spoon of cooking oil gently on to the water in both tumblers. It forms a thin layer on top. Then tie a clear plastic bag loosely over the leaves of tumbler A. Tie it around the tumbler's upper part, so that the bag holds the leaves but does not press them. Do not tie it airtight. Do nothing to B.  
+  *Parent does:* Pour one spoon of cooking oil gently on to the water in both tumblers. It forms a thin layer on top. Then tie a clear plastic bag loosely round the bundle of stems in tumbler A, just below the leaves. The bag should hang over the leaves without pressing them, and its mouth should stay well above the water. Do not tie it airtight. Do nothing to B.  
   *Parent says:* Oil floats on water and covers the top like a lid. What do you think the oil is there for?  
   *Child mode:* Pour one spoon of oil on each tumbler. Tie a bag loosely over the leaves of A.
   - Note: The oil is there so that no water can dry away from the surface of either tumbler. Any water that leaves A must therefore leave in another way. Keep the oil out of the leaves, because oil on leaves blocks their pores.
@@ -447,7 +447,7 @@ Nila turned to a clean page and wrote her own name on the first line. Then she s
   *Parent does:* Write one sentence under each drawing about who drew it and what is inside the line. Ask your child what crosses the lines, such as water, air, light and food. Ask whether the plant is open or closed.  
   *Parent says:* What goes across your lines? Is the plant's world open or closed?  
   *Child mode:* Write a sentence under each drawing. List what crosses the lines.
-  - Note: Fathima in the story says her line round the mangrove is 'not wrong, but useful'. The same is true here.
+  - Note: A scientist who draws a line round a mangrove can say the line is 'not wrong, but useful'. The same is true here.
   - Think: If every edge is drawn by someone asking a question, what question are you asking when you draw yours?
 
 ## Projects
@@ -635,9 +635,9 @@ Nila turned to a clean page and wrote her own name on the first line. Then she s
 7. (mcq) What is the difference between a community and an ecosystem?  
    Options: A community has plants only / An ecosystem is always smaller / An ecosystem adds non-living things such as water, air, soil and light  
    **Answer:** An ecosystem adds non-living things such as water, air, soil and light. *Why:* Living beings are the community. Add what they live in, and they become an ecosystem.
-8. (mcq) A cup of rainwater in a tree hollow holds mosquito larvae, bacteria and leaves. What is it?  
+8. (mcq) A bucket of pond water on a sunny balcony holds algae, tiny worms, water and light. What is it?  
    Options: Only a population / A small ecosystem / A biosphere  
-   **Answer:** A small ecosystem. *Why:* It has a community of living beings and non-living water and leaves. An ecosystem can be any size, even a cup.
+   **Answer:** A small ecosystem. *Why:* It has a community of living beings and non-living water and light. An ecosystem can be any size, even a bucket.
 9. (mcq) A tumbler with a plant and an oil lid lost water. What does this suggest about a pond?  
    Options: A pond is also open, so water crosses its edge / A pond keeps all its water / Only tumblers leak  
    **Answer:** A pond is also open, so water crosses its edge. *Why:* The plant let water out as vapour. A pond is open in the same way, and so is a forest.
@@ -668,7 +668,7 @@ Nila turned to a clean page and wrote her own name on the first line. Then she s
 
 ## Spotted around us
 - Look at a pond or a village tank from the bank. Notice the lotus, the fish, the birds, the mud, the water and the sun. Ask which are living and which are not, and which ones would be part of the community.
-- Stand under a big tree and then on bare pavement on a hot afternoon. Notice which place feels cooler, and what lives in the tree.
+- Find a damp corner outside, such as under a tap or beside a drain. Notice the moss, the insects and the soil. Ask which are living and which are not, and which ones depend on the others.
 - Find a pale, crusty patch on an old wall or a tree trunk. This may be a lichen, which is a fungus and an alga living as one body. Notice its shape and colour, and think about whether she is one being or two.
 - Watch a crow on a wire or a wall. Say her five levels aloud. First one crow. Then the crows of your town. Then the community of the street. Then the ecosystem with the air and rain. Then the whole living Earth.
 - After a rain, look at the edge of a puddle or a wet drain from a safe distance. Notice how it fills and dries in a day or two, and how many kinds of living beings come to the edge.
@@ -699,7 +699,7 @@ Nila turned to a clean page and wrote her own name on the first line. Then she s
 - Why did the tube worm refuse to move to the sunny shore? *She said, 'I already have bacteria at home who cook for me.'*
 
 ## Connected maths
-- The Earth is about 12,700 kilometres across. The biosphere is about 20 kilometres thick. Draw a ball of the Earth 12.7 centimetres across, so that 1 centimetre stands for 1,000 kilometres. How thick is the biosphere on your ball? **0.02 centimetres, which is 0.2 millimetres, about the thickness of a sheet of paper.**. 1 centimetre stands for 1,000 kilometres, so 20 kilometres is 20 ÷ 1,000 = 0.02 centimetres. That is 0.2 millimetres. The living layer on a ball the size of an orange would be thinner than a coat of paint. (queues `math.measurement-basics.scale-models.L4`)
+- The Earth is about 12,700 kilometres across. The biosphere is about 20 kilometres thick. Draw a ball of the Earth 12.7 centimetres across, so that 1 centimetre stands for 1,000 kilometres. How thick is the biosphere on your ball? **0.02 centimetres, which is 0.2 millimetres, about twice the thickness of a sheet of paper.**. 1 centimetre stands for 1,000 kilometres, so 20 kilometres is 20 ÷ 1,000 = 0.02 centimetres. That is 0.2 millimetres. The living layer on a ball the size of an orange would be thinner than a coat of paint. (queues `math.measurement-basics.scale-models.L4`)
 - A person's own body holds 30 lakh crore cells. The bacteria on and in the same body number 38 lakh crore. Are there more bacteria than cells, and by how many times? **Yes. About 1.3 bacteria for each cell, since 38 ÷ 30 is about 1.27.**. Compare 38 and 30, both in lakh crores. 38 ÷ 30 = 1.27, which is about 1.3. (queues `math.fractions.ratio-and-proportion.L4`)
 - In the Leaking World Test, tumbler A is 6.5 centimetres across, and the water dropped by 4 millimetres. About how much water left? Use the volume of a cylinder, which is 3.14 × radius × radius × height. **About 13 millilitres, which is about 2 and a half teaspoons.**. The radius is 6.5 ÷ 2 = 3.25 centimetres. The height is 4 millimetres = 0.4 centimetres. Volume = 3.14 × 3.25 × 3.25 × 0.4 = 13.3 cubic centimetres. 1 cubic centimetre is 1 millilitre, so about 13 millilitres, or about 2 and a half teaspoons. (queues `math.area-perimeter.volume.L4`)
 
@@ -721,8 +721,8 @@ Everybody Eats (sci.ecology.L4): Topic-level song
 - Name the five levels of life, from the smallest to the largest. → Organism, population, community, ecosystem, biosphere.
 - What is the difference between a population and a community? → A population is one species in one place. A community is all the species living together.
 - What does an ecosystem have that a community does not? → The non-living things such as water, air, soil, light and heat.
-- True or false: an ecosystem has a wall that keeps everything in. → False. Water, air, energy and living beings cross its edges all the time.
-- Is a lichen one organism or two? What do scientists say? → A lichen is a fungus and an alga living as one body. Scientists use different rules for different questions.
+- True or false: an ecosystem has a wall that keeps everything in. → False. Rain, wind, rivers and migrating birds carry things in and out.
+- Is a lichen one organism or two? What do scientists say? → Both answers are used. A lichen is one body, and also two or more species living together. Scientists use different rules for different questions.
 - How far does life reach? → From the deep sea floor and the rock below ground to the air where geese fly, even into places with no sunlight.
 - True or false: the list of five levels was given to us by nature. → False. People made it as a tool, and some books use other lists.
 
