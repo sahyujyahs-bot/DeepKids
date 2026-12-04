@@ -463,7 +463,13 @@
         "credit": "WATANABE Hitoshi 渡辺仁, CC BY, via iNaturalist"
        }
       },
-      "SEED: a yellow-brown methi seed",
+      {
+       "f": "SEED: a yellow-brown methi seed",
+       "img": {
+        "src": "media/cards/dna-and-rna-L3-g2-0-02.jpg",
+        "credit": "Miansari66, Public domain, via Wikimedia Commons"
+       }
+      },
       {
        "f": "PLANT: methi, with small leaves in threes",
        "img": {
@@ -471,7 +477,13 @@
         "credit": "Prof. Dr. Otto Wilhelm Thomé derivative work: Ninjatacoshell (talk), Public domain, via Wikimedia Commons"
        }
       },
-      "SEED: a green moong bean",
+      {
+       "f": "SEED: a green moong bean",
+       "img": {
+        "src": "media/cards/dna-and-rna-L3-g2-0-04.jpg",
+        "credit": "David E Mead, CC0, via Wikimedia Commons"
+       }
+      },
       {
        "f": "PLANT: moong, with long thin hairy pods",
        "img": {
@@ -479,7 +491,13 @@
         "credit": "renjus box, CC BY, via iNaturalist"
        }
       },
-      "SEED: a brown, shiny tamarind seed",
+      {
+       "f": "SEED: a brown, shiny tamarind seed",
+       "img": {
+        "src": "media/cards/dna-and-rna-L3-g2-0-06.jpg",
+        "credit": "Forest and Kim Starr, CC BY 3.0 us, via Wikimedia Commons"
+       }
+      },
       {
        "f": "PLANT: a tall tamarind tree, with tiny leaflets and curved brown pods",
        "img": {
@@ -501,7 +519,13 @@
         "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
        }
       },
-      "SEED: a big flat mango stone",
+      {
+       "f": "SEED: a big flat mango stone",
+       "img": {
+        "src": "media/cards/dna-and-rna-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "PLANT: a mango tree, with long dark green leaves",
        "img": {
@@ -509,7 +533,13 @@
         "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
        }
       },
-      "SEED: a jackfruit seed",
+      {
+       "f": "SEED: a jackfruit seed",
+       "img": {
+        "src": "media/cards/dna-and-rna-L3-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "PLANT: a jackfruit tree, with huge spiky fruits on the trunk",
        "img": {
@@ -517,7 +547,13 @@
         "credit": "Rejoice Gassah, CC BY, via iNaturalist"
        }
       },
-      "SEED: a tiny flat tomato seed",
+      {
+       "f": "SEED: a tiny flat tomato seed",
+       "img": {
+        "src": "media/cards/dna-and-rna-L3-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "PLANT: a tomato plant, with yellow flowers and red fruits",
        "img": {
@@ -567,7 +603,13 @@
         "credit": "Santhosh T, CC BY, via iNaturalist"
        }
       },
-      "SEED: a hard lotus seed",
+      {
+       "f": "SEED: a hard lotus seed",
+       "img": {
+        "src": "media/cards/dna-and-rna-L3-g2-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "PLANT: a lotus, with round leaves floating on a pond",
        "img": {

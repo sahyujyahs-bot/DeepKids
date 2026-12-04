@@ -662,7 +662,11 @@
       },
       {
        "f": "Plant: Clove, a dried flower bud",
-       "b": "Plant"
+       "b": "Plant",
+       "img": {
+        "src": "media/cards/plant-variety-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shield of clove: Eugenol, with a strong smell, stops many moulds and germs. People use clove oil for toothache, and eugenol in some dental fillings.",
@@ -718,7 +722,11 @@
       },
       {
        "f": "Plant: Garlic bulb",
-       "b": "Plant"
+       "b": "Plant",
+       "img": {
+        "src": "media/cards/plant-variety-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shield of garlic: When garlic is crushed, it makes a chemical called allicin in seconds. Allicin harms many germs. People eat garlic, and scientists study it as a germ-fighter.",
@@ -738,7 +746,11 @@
       },
       {
        "f": "Plant: Onion",
-       "b": "Plant"
+       "b": "Plant",
+       "img": {
+        "src": "media/cards/plant-variety-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shield of onion: When cut, makes a chemical that stings the eyes of animals who dig them up. People eat onions as food.",
