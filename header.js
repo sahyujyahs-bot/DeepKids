@@ -42,9 +42,9 @@
        either — the blog posts and the policies among them. Declared
        here (and harmless where a page already declares them) so the
        header and the shared footer read the same on every page. */
-    "@font-face{font-family:'Norwester';src:url('/norwester.ttf') format('truetype');",
+    "@font-face{font-family:'Norwester';src:url('/norwester.woff2') format('woff2'),url('/norwester.ttf') format('truetype');",
       'font-weight:normal;font-style:normal;font-display:swap}',
-    "@font-face{font-family:'Futura';src:url('/fonts/futura-book.otf') format('opentype');",
+    "@font-face{font-family:'Futura';src:url('/fonts/futura-book.woff2') format('woff2'),url('/fonts/futura-book.otf') format('opentype');",
       'font-weight:400;font-style:normal;font-display:swap}',
     '.dkh {',
       'position:fixed;top:0;left:0;width:100%;z-index:1000;',

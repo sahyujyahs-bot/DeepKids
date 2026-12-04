@@ -62,12 +62,12 @@
   <!-- The hero art is the largest thing on the first screen, so it is
        asked for in the head rather than discovered when the body parses. -->
   <link rel="preload" href="hero-play.webp" as="image" type="image/webp" imagesrcset="hero-play-800.webp 800w, hero-play.webp 1500w" imagesizes="(max-width: 800px) 100vw, 800px" fetchpriority="high"/>
-  <link rel="preload" href="norwester.ttf" as="font" type="font/ttf" crossorigin/>
-  <link rel="preload" href="fonts/futura-book.otf" as="font" type="font/opentype" crossorigin/>
+  <link rel="preload" href="norwester.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="fonts/futura-book.woff2" as="font" type="font/woff2" crossorigin/>
 
   <style>
-    @font-face { font-family:'Norwester'; src:url('norwester.ttf') format('truetype'); font-weight:normal; font-style:normal; font-display:swap; }
-    @font-face { font-family:'Futura'; src:url('fonts/futura-book.otf') format('opentype'); font-weight:400; font-style:normal; font-display:swap; }
+    @font-face { font-family:'Norwester'; src:url('norwester.woff2') format('woff2'),url('norwester.ttf') format('truetype'); font-weight:normal; font-style:normal; font-display:swap; }
+    @font-face { font-family:'Futura'; src:url('fonts/futura-book.woff2') format('woff2'),url('fonts/futura-book.otf') format('opentype'); font-weight:400; font-style:normal; font-display:swap; }
 
     :root {
       --purple:#aa59c8; --purple-rgb:170,89,200;
@@ -245,6 +245,11 @@
     /* Stacked on a phone, so the gap has to read as a gap between two
        products rather than as padding inside one. */
     .grid { display:grid; grid-template-columns:1fr; gap:40px; }
+    /* The cards are drawn by script, so reserve roughly their height up front.
+       Without this the sections below jump down when they arrive. Set just under
+       the real height so it never leaves a visible gap. */
+    #shop-grid { min-height:1480px; }
+    @media (min-width:1000px){ #shop-grid { min-height:560px; } }
     @media (min-width:1000px){ .grid { grid-template-columns:repeat(3,1fr); gap:clamp(20px,2.4vw,30px); } }
     /* A panel after all. Without one, a card's button sat as close to
        the next card's price as to its own, and which belonged to which
