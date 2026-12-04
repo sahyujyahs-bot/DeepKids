@@ -1,14 +1,14 @@
 # Music and sound: how one string holds many notes, and what resonance does
 `sci.sound.music.L4`
 
-**Summary.** A veena and a flute can play the very same note, and you can still tell them apart with your eyes shut. What is different, if the note is the same? In this lesson you stretch one string, find where sa, pa and upper sa sit on it, and meet the simple fractions that musicians in India, China and Greece each found. You learn that every note holds other notes inside it, which is why instruments and vowels sound different. Then you look at resonance, at the chant of Om, and at what is still argued: who decides which notes sound sweet together.
+**Summary.** A veena and a flute can play the very same note, and you can still tell them apart with your eyes shut, so what is different? In this lesson you stretch one string and find where sa, pa and upper sa sit on it. You meet the simple fractions that musicians in India, China and Greece each found. You learn that every note holds other notes inside it, which is why instruments and vowels sound different. Then you look at resonance, at the chant of Om, and at what is still argued: who decides which notes sound sweet together.
 
 **Intro.** *Sing one steady note as 'aaa'. Without changing the note, turn it slowly into 'ooo' and then 'mmm'. You did not go higher or lower. So what changed?* Your throat kept making the same note, and your mouth changed its shape. The sound changed a great deal. That means a note has something in it besides how high or low it is. Today you will find out what that something is. You will start with one string, and find the places on it where the notes of a scale are waiting.
 
 ## Learning outcomes
 0. I can say what makes a string, an air column or a drum skin give a higher or a lower note.
 1. I can find upper sa at half the string and pa at two-thirds of it, and say what those fractions do to the vibration.
-2. I can explain that one note holds a ladder of higher notes inside it, called overtones, and that the mix of overtones is why a veena and a flute sound different.
+2. I can explain that one note holds a ladder of higher notes inside it, called overtones. How strong each overtone is gives each instrument its own sound.
 3. I can explain how my mouth turns one note into 'aa', 'oo' and 'mm'.
 4. I can say what resonance is, and give an example from an instrument and from my own body.
 5. I can say what has been measured about chanting Om and humming, and which popular claims have no evidence.
@@ -65,8 +65,8 @@
 ### A musical note is a steady vibration, and its pitch is how many times it vibrates each second · *defined*
 **Definition:** A note is a sound made by a steady, regular vibration. Its frequency is the number of vibrations in one second, measured in hertz. A higher frequency is heard as a higher pitch.
 
-A vibration is a quick movement to and fro. When a thing vibrates in a steady, regular way, we hear a note with a clear pitch, which means we can say how high or low it is. When it shakes in an irregular way, as a dropped steel plate does, we hear noise. The number of vibrations in each second is called the frequency. It is counted in hertz. A string that goes to and fro 240 times in a second has a frequency of 240 hertz. Make it vibrate faster and the pitch rises. People can hear from about 20 hertz up to about 20,000 hertz when they are young.
-- e.g. A grown woman's speaking voice vibrates about 200 times each second, a grown man's about 120 and a child's about 300.
+A vibration is a quick movement to and fro. When a thing vibrates in a steady, regular way, we hear a note with a clear pitch. That means we can say how high or low it is. When it shakes in an irregular way, as a dropped steel plate does, we hear noise. The number of vibrations in each second is called the frequency. It is counted in hertz. A string that goes to and fro 240 times in a second has a frequency of 240 hertz. Make it vibrate faster and the pitch rises. People can hear from about 20 hertz up to about 20,000 hertz when they are young.
+- e.g. A grown woman's speaking voice vibrates roughly 200 times each second, a grown man's roughly 120 and a child's roughly 300.
 - e.g. A mosquito's whine is the pitch of her wings, which beat several hundred times each second.
 ### A string gives a higher note when it is shorter, tighter or thinner · *defined*
 **Definition:** The frequency of a stretched string depends on three things: its length, how tightly it is pulled, and how heavy it is for its length. Half the length gives twice the frequency.
@@ -81,7 +81,7 @@ A bamboo flute has no string. The player blows across a hole, and the air inside
 - e.g. A long nadaswaram plays lower than a short one. Players choose the length to suit the singer or the hall.
 - e.g. Blow across the mouth of an empty plastic bottle, then add water and blow again. Less air gives a higher hoot.
 ### Most drums have no clear note, because their inner vibrations do not fit together · *defined*
-**Definition:** A stretched skin vibrates in many patterns at once. In a plain drum the frequencies of these patterns are not simple multiples of the lowest one, so the ear hears a thud more than a pitch.
+**Definition:** A stretched skin vibrates in many patterns at once. In a plain drum the frequencies of these patterns are not simple multiples of the lowest one. So the ear hears a thud more than a pitch.
 
 Tighten a drum skin and its sound rises. Use a bigger skin and its sound falls. So far a drum is like a string. But tap a plain drum, a tin or a table, and try to sing the note back. It is hard. A skin vibrates in several patterns at the same moment, and each pattern has its own frequency. In a plain round skin these frequencies come at awkward steps, such as 1.59 and 2.14 times the lowest. They do not blend into one clear pitch. A string behaves differently, as a later card shows. Some drum makers found a way round this, and that has its own card.
 - e.g. A ghatam, the clay pot from Manamadurai played in Carnatic concerts, gives a ringing tone because the pot's wall and the air inside both vibrate.
@@ -89,24 +89,24 @@ Tighten a drum skin and its sound rises. Use a bigger skin and its sound falls. 
 ### The octave: double the frequency, and the note sounds like the same note again, higher · *defined*
 **Definition:** Two notes are an octave apart when one has exactly twice the frequency of the other. In Indian music these are sa and upper sa.
 
-Pluck a string, then stop it exactly at its middle and pluck one half. The half vibrates twice as fast. The new note is clearly higher, yet it sounds like the same note come again. Musicians call this step an octave. In Indian music both notes are named sa. If the lower sa is 240 hertz, upper sa is 480 hertz. When a grown man, a woman and a child sing a song together, they usually sing an octave or two apart without noticing, and everyone feels they are singing the same tune. Nearly every musical culture that has been studied treats notes an octave apart as partners.
+Pluck a string, then stop it exactly at its middle and pluck one half. The half vibrates twice as fast. The new note is clearly higher, yet it sounds like the same note come again. Musicians call this step an octave. In Indian music both notes are named sa. If the lower sa is 240 hertz, upper sa is 480 hertz. When a grown man, a woman and a child sing a song together, they usually sing an octave or two apart without noticing. Everyone feels they are singing the same tune. Many musical cultures treat notes an octave apart as partners.
 - e.g. Sa, ri, ga, ma, pa, dha, ni and then sa again: the eighth step lands on double the frequency.
-- e.g. In a test in 2000, rhesus monkeys who had learnt a simple tune recognised the tune again when it was moved up by exactly one octave, and not when it was moved by other amounts.
+- e.g. In a test in 2000, rhesus monkeys learnt a simple tune. They recognised it again when it was moved up by exactly one octave, and not when it was moved by other amounts.
 - **Hermann von Helmholtz, in his book on the sensations of tone, 1863:** The upper note adds nothing new, because every vibration in it is already present inside the lower note. That is why the two blend.
 - **Researchers who study hearing in the brain, such as Josh McDermott:** Physics explains why the two notes blend. It does not fully explain why they feel like the same note. That may depend on how brains learn from voices, and it is still being studied.
 ### Simple fractions of a string give sa, pa and ma, and three old cultures each found this · *defined*
 **Definition:** Two-thirds of a string gives a frequency one and a half times as high, which is pa. Three-quarters of the string gives ma. Notes whose frequencies stand in simple ratios, such as 2 to 3, blend smoothly.
 
-Stop a string so that two-thirds of it vibrates. The note is pa. Its frequency is one and a half times that of sa: 360 hertz if sa is 240. Three-quarters of the string gives ma, at 320 hertz. So the notes that sound most settled against sa sit at the simplest fractions. People found this in several places. In India, Bharata's Natya Shastra, written between about 200 BCE and 200 CE, describes tuning two veenas against each other to show the small steps of the scale. In China, a book of about 239 BCE gives a rule for cutting pitch pipes by thirds. In Greece, followers of Pythagoras studied the same fractions on a single string.
+Stop a string so that two-thirds of it vibrates. The note is pa. Its frequency is one and a half times that of sa: 360 hertz if sa is 240. Three-quarters of the string gives ma, at 320 hertz. So the notes that sound most settled against sa sit at the simplest fractions. People found this in several places. In India, Bharata's Natya Shastra describes tuning two veenas against each other to show the small steps of the scale. It was written between about 200 BCE and 200 CE. In China, a book of about 239 BCE gives a rule for cutting pitch pipes by thirds. In Greece, followers of Pythagoras studied the same fractions on a single string.
 - e.g. A tambura is usually tuned pa, sa, sa and low sa, so the room is filled with the ratio 2 to 3 and the octave.
 - e.g. A popular old story says Pythagoras found the fractions by hearing blacksmiths' hammers of different weights. Hammers do not behave that way, and the story is false.
 - **Bharata, in the Natya Shastra:** The octave is divided into 22 small steps called srutis. Sa and pa stand in a fixed, restful relation, and the other notes take their places from these.
 - **The Chinese text Lüshi Chunqiu, about 239 BCE:** Start with one pipe. Cut a pipe one-third shorter for the next note, then one-third longer than that for the next, and continue. Twelve pipes are made in this way.
 - **The followers of Pythagoras in Greece, from about 500 BCE:** Number is the hidden order in sound. The octave is 1 to 2, the next most blended pair 2 to 3, and all music can be built from these.
 ### One note holds many notes: a string vibrates as a whole and in parts at the same time · *defined*
-**Definition:** A vibrating string moves as a whole and also in halves, thirds, quarters and more, all at once. These give a ladder of frequencies at 2, 3, 4 and more times the lowest. The higher ones are called overtones or harmonics.
+**Definition:** A vibrating string moves as a whole and also in halves, thirds, quarters and smaller parts, all at once. These give a ladder of frequencies at 2, 3, 4, 5 and higher whole-number times the lowest. The higher ones are called overtones or harmonics.
 
-A plucked string does something hard to believe. While the whole string swings, its two halves also swing, twice as fast. Its three thirds swing three times as fast. All of this happens together. So a string sounding sa at 240 hertz also gives out 480, 720, 960 hertz and more. These higher notes are called overtones. The ear does not hear a crowd. It joins them into one note and gives it the pitch of the lowest. Now look at the numbers. 480 is upper sa. 720 is pa above that. So pa and upper sa are already present inside sa.
+A plucked string does something hard to believe. While the whole string swings, its two halves also swing, twice as fast. Its three thirds swing three times as fast. All of this happens together. So a string sounding sa at 240 hertz also gives out 480, 720 and 960 hertz, and higher ones. These higher notes are called overtones. The ear does not hear a crowd. It joins them into one note and gives it the pitch of the lowest. Now look at the numbers. 480 is upper sa. 720 is pa above that. So pa and upper sa are already present inside sa.
 - e.g. On a guitar or a veena, touch the string very lightly at its exact middle and pluck. The whole-string swing is stopped, and you hear the halves alone as a clear, bell-like upper sa.
 - e.g. Marin Mersenne wrote in 1636 that he could hear several higher notes inside the note of one string. Joseph Sauveur explained them in 1701.
 ### A veena and a flute playing the same note differ in their mix of overtones · *defined*
@@ -118,7 +118,7 @@ A veena and a bamboo flute can both play sa at 240 hertz. You can tell them apar
 ### Your mouth shapes one note into 'aa', 'oo' and 'mm' by choosing which overtones get through · *defined*
 **Definition:** The voice box makes a buzz rich in overtones. The throat, mouth and nose strengthen some overtones and weaken others. Each vowel is a different pattern of strengthened overtones.
 
-Two small folds in your voice box vibrate when you sing. They make a buzz with a long ladder of overtones. That buzz then passes through your throat and mouth. Open your mouth wide for 'aa', and the space strengthens overtones around 700 to 1,000 hertz. Round your lips for 'oo', and the strong region drops to about 300 hertz. Close your lips for 'mm', and the sound must leave through the nose, which lets mostly the low part through. The note from your throat did not change. The sacred syllable Om is often sounded as A, U, M. Sung on one note, it moves from the most open mouth shape to the closed one.
+Two small folds in your voice box vibrate when you sing. They make a buzz with a long ladder of overtones. That buzz then passes through your throat and mouth. Open your mouth wide for 'aa', and the space strengthens overtones in the range of 700 to 1,000 hertz. Round your lips for 'oo', and the strong region drops to near 300 hertz. Close your lips for 'mm', and the sound must leave through the nose, which lets mostly the low part through. The note from your throat did not change. The sacred syllable Om is often sounded as A, U, M. Sung on one note, it moves from the most open mouth shape to the closed one.
 - e.g. Throat singers of Tuva and Mongolia shape the mouth so finely that one overtone rings out as a separate whistle above the low note.
 - e.g. A baby's babbling moves through 'aa', 'oo' and 'mm' sounds early, because these need only the jaw and lips.
 - **The Mandukya Upanishad and teachers who comment on it:** The sounds A, U and M stand for waking, dreaming and deep sleep, and the silence after them stands for a fourth state behind all three. The syllable is taken as a picture of the whole of experience.
@@ -133,17 +133,17 @@ A string, a bottle of air, a steel tumbler and a room each have favourite freque
 ### Om and humming: what has been measured, and what is only claimed · *debated*
 **Definition:** Chanting and humming make the chest, throat and face vibrate, and slow the breathing. These effects are measured. No test has shown that one syllable has effects that other slow sounds do not.
 
-Hum 'mmm' with a hand on your chest and a finger on the side of your nose. You can feel both vibrating. The air spaces in your chest, mouth and nose resonate with your voice. A long chant also does something to breathing. To hold a long sound you must breathe out slowly. In a study in 2001, people reciting a mantra or a rosary prayer slowed to about six breaths a minute, and their heartbeat became steadier in rhythm. Humming also raises a gas called nitric oxide in the nose. These are real, measured effects. They come from slow breathing and vibration, and they have been found for many kinds of chant and song.
+Hum 'mmm' with a hand on your chest and a finger on the side of your nose. You can feel both vibrating. The air spaces in your chest, mouth and nose resonate with your voice. A long chant also does something to breathing. To hold a long sound you must breathe out slowly. In a study in 2001, people reciting a mantra or a rosary prayer slowed to about six breaths a minute. Their heartbeat also became steadier in rhythm. Humming also raises a gas called nitric oxide in the nose. These are real, measured effects. They come from slow breathing and vibration, and they have been found for many kinds of chant and song.
 - e.g. A widely shared message says that NASA recorded the Sun chanting Om. This is not true. The Sun's vibrations are far too slow to hear, and scientists speed them up many thousands of times to make a hum.
 - e.g. Your own voice sounds deeper to you than on a recording, because part of it reaches your ears through the bones of your head.
-- **Hindu, Buddhist, Jain and Sikh traditions:** Om, or Onkar, is held to be the first sound, from which the world unfolds, and chanting it is a way to turn the mind towards that source. This is a teaching about meaning, and it is not a claim that can be tested with a meter.
+- **Hindu, Buddhist, Jain and Sikh traditions:** Om, or Onkar, is held to be the first sound. The world is said to unfold from it, and chanting it is a way to turn the mind towards that source. This is a teaching about meaning, and it is not a claim that can be tested with a meter.
 - **Luciano Bernardi and others, in a study of 2001:** The calm that people report can be explained by slow breathing at about six breaths a minute. A Buddhist mantra and a Latin prayer had the same effect in the study.
 - **Reviewers of chanting studies in medical journals:** Many studies of Om chanting are small and lack a fair comparison, such as humming another syllable. Claims that the chant heals illness are not supported by good evidence.
 ### Sruti: in Indian music, sa is wherever the singer places it · *defined*
 **Definition:** In Indian classical music, the base note sa has no fixed frequency. Each performer chooses a sa, called the sruti or base pitch, and a drone holds it. Every other note is a relation to that sa.
 
 Ask a pianist for the note A, and you get 440 hertz. Western musicians agreed on that number at a meeting in 1939. Ask a Carnatic singer for sa, and she will ask which sruti you want. Her sa may be 208 hertz. A man's may be 139. A flute's may be 330. Sa is the home note, and it is placed where the voice or instrument is most at ease. A tambura or a small sruti box then sounds sa and pa without a break, and every other note is tuned by ear against that drone. So in this music a note's name tells you a ratio. It does not tell you a frequency.
-- e.g. The word sruti is used in two ways: for the base pitch a performer chooses, and for the smallest step of pitch that the ear can tell.
+- e.g. The word sruti is used in two ways. It names the base pitch a performer chooses, and it names the smallest step of pitch that the ear can tell.
 - e.g. When a singer has a cold she may lower her sruti for the day, and every note moves down with it.
 ### The tambura's buzz comes from a thread under the string, as C. V. Raman showed · *defined*
 **Definition:** A tambura string rests on a wide, gently curved bridge with a thread placed under it. The string grazes the bridge as it vibrates, and this throws energy into a long ladder of overtones.
@@ -155,20 +155,20 @@ A tambura has four strings and plays no tune. Yet its sound seems to shimmer wit
 **Definition:** The mridangam and the tabla have a patch of dense paste at the centre of the skin. The extra weight shifts the skin's vibration patterns so that their frequencies become simple multiples, as on a string.
 
 Most drums give a thud, because their vibration patterns do not fit together. The mridangam is different. On its right-hand skin is a black circle, built up in thin layers from a paste of cooked rice and fine stone powder. The patch loads the middle of the skin with weight. That shifts the skin's vibration patterns until their frequencies stand close to 1, 2, 3, 4 and 5 times the lowest. So the drum sounds a real note, and the player tunes it to the singer's sa. C. V. Raman measured this in 1920 and again in 1934. The method itself is far older. Generations of makers arrived at it by hand and ear.
-- e.g. Many of the families who make mridangams in Thanjavur and elsewhere in Tamil Nadu are Dalit Christians. For a long time, concert notes named the player and never the maker. T. M. Krishna's book of 2020 records the makers' names and methods.
+- e.g. Many of the families who make mridangams in Tamil Nadu are Dalit Christians. For a long time, concert notes named the player and never the maker. T. M. Krishna's book of 2020 records the makers' names and methods.
 - e.g. The tabla's patch is made in a similar way and has the same effect.
 ### Two notes that are nearly the same make a slow wobble called beats · *defined*
 **Definition:** When two notes of slightly different frequency sound together, the loudness rises and falls. The number of these beats each second is the difference between the two frequencies.
 
 Play a note of 240 hertz and another of 243 hertz together. You do not hear two notes. You hear one note that swells and fades three times every second: wah, wah, wah. These swells are called beats. They happen because the two vibrations slip in and out of step. When they push together, the sound is loud. When one pushes while the other pulls, the sound is soft. The number of beats each second is the difference: 243 minus 240 is 3. Musicians tune by this. As two strings are brought closer in pitch, the beats slow down. When the beats stop, the strings match.
 - e.g. A violinist tuning to the tambura listens for the wobble to slow and vanish.
-- e.g. Two notes about 20 to 40 hertz apart beat too fast to count, and the sound turns rough. Helmholtz argued that this roughness is what we call a clash.
+- e.g. Two notes 20 to 40 hertz apart beat too fast to count, and the sound turns rough. Helmholtz argued that this roughness is what we call a clash.
 ### The fractions do not fit together, so every way of tuning gives something up · *debated*
-**Definition:** Building a scale from exact simple ratios never closes neatly: twelve steps of 2 to 3 overshoot seven octaves by about one part in 74. Equal temperament spreads this error evenly. Just intonation keeps chosen ratios exact.
+**Definition:** Building a scale from exact simple ratios never closes neatly. Twelve steps of 2 to 3 overshoot seven octaves by about one part in 74. Equal temperament spreads this error evenly. Just intonation keeps chosen ratios exact.
 
-Go up from sa by the ratio 2 to 3, again and again, twelve times. You pass through twelve different notes and arrive very near a sa. But not exactly on it. One and a half multiplied by itself twelve times is about 129.7. Seven octaves is 2 multiplied by itself seven times, which is 128. The two do not match, and no trick can make them. Every tuning must hide the gap somewhere. In 1584 the Ming prince Zhu Zaiyu worked out twelve exactly equal steps, each a little impure. Pianos, guitars and harmoniums use that. A singer with a tambura keeps pa at the exact 2 to 3.
-- e.g. With sa at 240 hertz, the exact pa is 360 hertz. On a harmonium it is about 359.6. The exact ga used in many ragas is 300. On a harmonium it is about 302.4.
-- e.g. All India Radio kept the harmonium out of its classical broadcasts from 1940 to 1971, partly because its fixed, equal steps cannot glide or match the drone exactly.
+Go up from sa by the ratio 2 to 3, again and again, twelve times. You pass through twelve different notes and arrive very near a sa. But not exactly on it. One and a half multiplied by itself twelve times is close to 129.7. Seven octaves is 2 multiplied by itself seven times, which is 128. The two do not match, and no trick can make them. Every tuning must hide the gap somewhere. In 1584 the Ming prince Zhu Zaiyu worked out twelve exactly equal steps, each a little impure. Pianos, guitars and harmoniums use that. A singer with a tambura keeps pa at the exact 2 to 3.
+- e.g. With sa at 240 hertz, the exact pa is 360 hertz. On a harmonium it is close to 359.6. The exact ga used in many ragas is 300. On a harmonium it is close to 302.4.
+- e.g. All India Radio kept the harmonium out of its classical broadcasts from 1940 to 1971. One reason was that its fixed, equal steps cannot glide or match the drone exactly.
 - **Zhu Zaiyu in China in 1584, and Simon Stevin in the Netherlands at about the same time:** Make all twelve steps equal. Every note is slightly off, by the same small amount, and music can start from any note without retuning.
 - **Carnatic and Hindustani vocalists, and string players:** A voice or a fretless string can place each note exactly against the drone, and can slide between notes. Fixed equal steps flatten what gives a raga its character.
 - **Harmonium players such as those in Hindustani music, bhajan and qawwali:** The harmonium is loud, portable and steady. Skilled players choose their notes and bellows work so that the small differences are not heard, and listeners have accepted it for over a century.
@@ -181,10 +181,10 @@ A harmonium has 12 notes in an octave. The Natya Shastra, and the Sangita Ratnak
 - **Scholars who give the srutis as 22 exact ratios, such as Alain Daniélou:** The old texts describe a precise system, and the ratios can be worked out from sa-pa and sa-ma relations. Performers who drift are simply inexact.
 - **Nazir Jairazbhoy and many performing musicians:** The measured practice of the best artists is the music. Notes move, and the movement is the art. Twenty-two is a way of counting noticeable steps, and was never a ruler.
 ### A raga is a way of moving through notes, and claims about its powers need care · *debated*
-**Definition:** A raga is a set of notes together with rules for how to move among them: which phrases, which swings of pitch, which notes to dwell on. Two ragas can share the same notes and sound quite different.
+**Definition:** A raga is a set of notes together with rules for how to move among them. The rules say which phrases to use, which swings of pitch to make, and which notes to dwell on. Two ragas can share the same notes and sound quite different.
 
 A scale is a list of notes. A raga is more than that. It has its own typical phrases, notes to rest on, notes to touch lightly, and gamakas. Tradition also links ragas with moods, with hours of the day and with seasons. Stories tell of a raga that brought rain and another that lit lamps. These are stories, and no test has shown music doing such things. What has been measured is gentler. Music that a person likes can slow the breath, ease worry and lift mood. This holds for a lullaby, a film song or a raga. Nobody has shown that a particular raga cures a particular illness.
-- e.g. In a study of 1999, Canadian listeners who had never heard Hindustani music could often tell which raga performances were meant to be joyful and which sad.
+- e.g. In a study of 1999, Canadian listeners who had never heard Hindustani music were played ragas. They could often tell which performances were meant to be joyful and which sad.
 - e.g. The same listeners did less well with the mood of peace, which suggests that some of a raga's meaning must be learnt.
 - **Traditional teachers of Carnatic and Hindustani music:** Each raga has a rasa, a flavour of feeling, and a proper time. A trained listener meets a raga as a person with a character.
 - **Laura-Lee Balkwill and William Forde Thompson, 1999:** Some of the feeling is carried by speed, loudness and smoothness, which listeners from any culture can read. The rest comes from familiarity.
@@ -192,16 +192,16 @@ A scale is a list of notes. A raga is more than that. It has its own typical phr
 ### Do sweet-sounding note pairs come from nature or from habit? · *debated*
 **Definition:** Consonance is the name for note pairs that sound smooth or pleasant together. Scientists disagree on how much of this comes from the physics of overtones and how much is learnt.
 
-Sa with pa sounds settled to most people who grew up with Indian or Western music. Two notes right next to each other sound tense. Is that built into ears, or learnt? Helmholtz argued for physics. When two notes are in a simple ratio, their overtones fall on the same frequencies and make no rough beats. In 2016 Josh McDermott and his team tested this with the Tsimane' people, who live in the Amazon forest of Bolivia and had heard very little outside music. The Tsimane' could hear roughness. But they rated the 'smooth' and the 'tense' pairs as equally pleasant. City dwellers in Bolivia and the United States did not.
+Sa with pa sounds settled to most people who grew up with Indian or Western music. Two notes right next to each other sound tense. Is that built into ears, or learnt? Helmholtz argued for physics. When two notes are in a simple ratio, their overtones fall on the same frequencies and make no rough beats. In 2016 Josh McDermott and his team tested this with the Tsimane' people. They live in the Amazon forest of Bolivia and had heard very little outside music. The Tsimane' could hear roughness. But they rated the 'smooth' and the 'tense' pairs as equally pleasant. City dwellers in Bolivia and the United States did not.
 - e.g. In some village singing of Bulgaria, two voices sing very close notes on purpose, and the singers enjoy the ringing beats.
 - e.g. The gongs of a gamelan orchestra in Indonesia are tuned in pairs slightly apart, so that the whole orchestra shimmers with beats.
 - **Hermann von Helmholtz, 1863:** Pairs in simple ratios are free of rough beating between their overtones. The ear is built to notice roughness, so the liking has a physical base.
 - **Josh McDermott and others, 2016:** Hearing roughness is shared by everyone. Liking smoothness is not. The liking appears to be learnt from the music a person grows up with.
-- **Researchers who answered the 2016 study:** One community is a small sample, and Tsimane' music has little harmony, so the listeners may not have been judging pairs the way the test assumed. Octaves and 2 to 3 turn up in so many cultures that some shared base is likely.
+- **Researchers who answered the 2016 study:** One community is a small sample. Tsimane' music has little harmony, so the listeners may not have judged the pairs the way the test assumed. Octaves and 2 to 3 turn up in so many cultures that some shared base is likely.
 ### Other animals sing in pitches too, and whether it is music is argued · *debated*
 **Definition:** Many birds, whales and other animals produce patterned sounds with clear pitches. Some patterns follow the same overtone ladder as a string. Scientists and musicians disagree on whether to call this music.
 
-People are animals who sing, and we are not the only ones. A male hermit thrush, a small North American bird, sings notes whose frequencies fit an overtone ladder, as if he were choosing from the notes inside one string. Male humpback whales sing long songs with repeated themes. In the South Pacific, a new song has been tracked spreading from one group of whales to the next across thousands of kilometres within a few years. A koel's rising call and a gibbon's morning duet have steady pitches and patterns. Nobody can ask these singers what the song is to them.
+People are animals who sing, and we are not the only ones. A male hermit thrush is a small North American bird. His notes fit an overtone ladder, as if he were choosing from the notes inside one string. Male humpback whales sing long songs with repeated themes. In the South Pacific, a new song has been tracked spreading from one group of whales to the next. It crossed thousands of kilometres within a few years. A koel's rising call and a gibbon's morning duet have steady pitches and patterns. Nobody can ask these singers what the song is to them.
 - e.g. Emily Doolittle, who is a composer, and her fellow researchers reported the hermit thrush result in 2014.
 - e.g. Ellen Garland and others reported the spread of humpback songs in 2011.
 - **Researchers such as Emily Doolittle and Hollis Taylor, who study animal song as music:** These singers choose pitches, vary themes, learn from one another and change their songs over time. Those are the marks of music, and refusing the word says more about us than about them.
@@ -214,10 +214,10 @@ A solid thing has favourite frequencies just as a string does. A slim stone colu
 - e.g. Engineers who design concert halls shape the walls and ceiling so that no single note resonates far more than the others.
 
 ## Mostly agreed
-- Sound travels faster in air that is hotter, which is why wind instruments rise in pitch as a concert goes on. *How we know:* The speed of sound in air is about 331 metres each second at 0 degrees Celsius and about 349 at 30 degrees. A flute's note depends on that speed, so players tune after the instrument has been blown for a while.
-- The ear sorts a sound into its frequencies before the brain hears it. *How we know:* Georg von Békésy showed, in work from the 1920s to the 1940s, that different places along the coiled inner ear respond to different frequencies, high notes near the entrance and low notes at the far end. So the ear takes a note apart into its overtones, and the brain puts it back together.
-- If the lowest vibration is removed from a note, people still hear the note at the same pitch. *How we know:* Small phone speakers cannot produce the lowest vibration of a man's voice, yet the voice does not sound higher. The brain works out the missing lowest step from the spacing of the overtones that remain. This has been tested since the 1840s.
-- Loud music can damage hearing for good. *How we know:* Hair cells in the human inner ear do not grow back once they are destroyed. Long listening at high volume through earphones, or standing near concert speakers, is a known cause of early hearing loss.
+- Babies begin to learn the sounds of voices before they are born. *How we know:* In 1980 Anthony DeCasper and William Fifer tested babies only a few days old. The babies changed how they sucked on a teat to hear a recording of their mother's voice rather than a stranger's. They had heard that voice, muffled, for months before birth.
+- Different places along the inner ear answer to different pitches. *How we know:* Georg von Békésy used a microscope and fine silver specks to watch the coiled membrane inside the ear move under sound. High notes shook the part nearest the entrance, and low notes shook the far end. He won a Nobel Prize in 1961 for this work.
+- A loud, steady note at a glass's own frequency can break the glass. *How we know:* Physicists have filmed this in slow motion. The wall of the glass swings wider and wider in time with the note, until it cracks. The note must be very loud and must match the glass's own frequency closely, so ordinary singing will not do it.
+- Sound can be felt through the body as well as heard through the ears. *How we know:* The percussionist Evelyn Glennie has been deaf since childhood. She often plays barefoot, to feel the vibrations of the drums and the floor through her feet and body. Brain studies have found that touch from vibration can switch on parts of the brain that other people use for hearing.
 
 ## How we found out
 **Nicomachus, Vincenzo Galilei, Marin Mersenne, Joseph Sauveur, Hermann von Helmholtz, C. V. Raman, About 100 CE to 1921.** For about 1,500 years, writers in Europe repeated a story from Nicomachus, who lived about 100 CE. In it, Pythagoras passed a smithy and heard hammers ringing in sweet intervals. He weighed them and found weights in the ratios 2 to 1 and 3 to 2. The story was believable, because the fractions are right for string lengths. Nobody checked the hammers. In 1589 Vincenzo Galilei, a lute player and the father of Galileo, tested it with weights hung on strings. To raise a string by an octave he needed four times the weight, not twice. The old story was wrong. In 1636 Marin Mersenne measured how length, tightness and heaviness set a string's note, and reported hearing several higher notes inside one note. In 1701 Joseph Sauveur showed that a string vibrates in parts as well as whole. In 1863 Hermann von Helmholtz used hollow glass globes, each tuned to one frequency, to pick single overtones out of a voice. In 1920 and 1921, C. V. Raman turned these methods on the mridangam and the tambura.  
@@ -226,7 +226,7 @@ A solid thing has favourite frequencies just as a string does. A slim stone colu
 ## Challenging perspectives
 - **Liking for smooth note pairs is learnt from one's culture and is not built into human hearing.** (Josh McDermott and others, 2016; *debated*)  
   For: The Tsimane' of Bolivia, with little exposure to outside music, rated smooth and tense pairs as equally pleasant, though they could hear the difference.  
-  Against: It is one community, and octaves and the 2 to 3 ratio appear in the tuning of very many cultures. Some infants and some other animals show responses to smooth pairs in other studies, though those results are also disputed.
+  Against: It is one community. Octaves and the 2 to 3 ratio appear in the tuning of very many cultures. Some babies and some animals respond to smooth pairs in other studies, but those results are also disputed.
 - **Music tuned so that A is 432 hertz, in place of 440, is more natural and better for the body.** (Many websites and some musicians, from the late 1900s; *rejected*)  
   For: Some listeners say it sounds calmer. A few very small studies reported slightly lower heart rates.  
   Against: The difference is less than a third of a harmonium step. Indian music has always used any sa a singer chooses, with no harm. The studies are too small to show anything, and the historical claims made for 432 are false.
@@ -240,20 +240,20 @@ A solid thing has favourite frequencies just as a string does. A slim stone colu
 ## Roots
 You have found sa, pa and upper sa on one string and learnt that each note holds others inside it. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In Half the String, half the length gave upper sa and two-thirds gave pa. Those two notes were already sounding faintly inside the full string, because a string swings in halves and thirds while it swings whole. When you sang one note as 'aa', 'oo' and 'mm', the pitch stayed and the sound changed. Your mouth was letting different inner notes through. So what we hear as one note is many notes sounding together.  
+**Deep truth.** In Half the String, half the length gave upper sa and two-thirds gave pa. Those two notes were already sounding faintly inside the full string. Upper sa was there at twice its frequency. Pa was there at three times it, which is the same pa, an octave higher. A string swings in halves and thirds while it swings whole. When you sang one note as 'aa', 'oo' and 'mm', the pitch stayed and the sound changed. Your mouth was letting different inner notes through. So what we hear as one note is many notes sounding together.  
 *Habit it breaks:* We call a note 'one sound' and treat it as the smallest piece of music, a single thing with a single pitch. The string and the vowels show that the ear has joined a whole ladder of vibrations and named the result after the lowest step.  
-*Evidence:* The notes found at one half and two-thirds of the string matched notes that could be heard, or shown on a phone app, inside the open string's sound. One sung pitch turned into three different vowel sounds when only the mouth shape changed.
+*Evidence:* The notes found at one half and two-thirds of the string matched notes that could be heard inside the open string's sound. A phone app can show them too. One sung pitch turned into three different vowel sounds when only the mouth shape changed.
 
 - *who am i:* Your voice is known to everyone who loves you by its own mix of overtones. You did not choose that mix. It comes from the shape of your throat, mouth and nose. And your ears join many vibrations into one note without asking you. So part of what you call hearing is something your body composes.
 - *what is life:* A hermit thrush picks notes from an overtone ladder, a whale passes a song across an ocean, and a child hums back a lullaby. Living beings pass patterns of vibration to one another and are changed by them. A body is something that can be set ringing by another body.
 - *what is this world:* The fractions one half and two-thirds were found on strings in India, in China and in Greece by people who never met. They belong to any stretched string anywhere. The same simple numbers that order a string also order what we find sweet, at least in part. The world has a grain, and music runs along it.
 
-A string is one thing, and it vibrates in many ways at once. The ear takes those many vibrations and hears one note. A veena across the room answers a voice only where the two share a frequency. So in sound, the one and the many are not rivals: a single note is a company, and two separate things can move together when they hold something in common. Consciousness is the ground from which every vibration and every hearer arises, and the singer, the string and the listener are that ground in three forms. Many scientists do not take this last step, and their view is given below.
+A string is one thing, and it vibrates in many ways at once. The ear takes those many vibrations and hears one note. A veena across the room answers a voice only where the two share a frequency. So in sound, the one and the many are not rivals. A single note is a company, and two separate things can move together when they hold something in common. Some Upanishad teachers say that consciousness is the ground from which every vibration and every hearer arises. On that view the singer, the string and the listener are that ground in three forms. Many scientists do not take this last step, and their view is given below.
 
 - **Mandukya Upanishad:** This short Upanishad takes the syllable Om apart into A, U and M, and links them with waking, dreaming and deep sleep. The silence in which the sound ends is linked with a fourth, which is said to be the ground of the other three. (The text treats one syllable as holding several parts and a silence. The lesson's science found one note holding many. The text is about the self and the science is about a string, and the likeness between them is only a likeness.)
 - **Sarngadeva, Sangita Ratnakara, the opening chapters on nada:** Sarngadeva writes of two kinds of sound. Struck sound is made when things meet, and it is what we hear as music. Unstruck sound is said to be present without any striking, and is known in stillness. (Every sound in this lesson is struck sound: a plucked string, blown air, a tapped skin. The idea of an unstruck sound is a teaching about attention, and no instrument can measure it.)
 - **Jalaluddin Rumi, the opening lines of the Masnavi, the song of the reed flute:** Rumi asks us to listen to the reed flute, which sings of being cut from the reed bed and longing to return. Anyone parted from their source, he says, seeks the time of being joined again. (A reed sings only when breath passes through its hollow, and a string rings only when something that shares its note comes near. Rumi turns that fact of resonance into a picture of longing.)
-- Science (settled): A vibrating string or air column produces a ladder of frequencies at whole-number multiples of the lowest, and the ear and brain join them into one perceived pitch.
+- Science (settled): A vibrating string or air column produces a ladder of frequencies at whole-number multiples of the lowest. The ear and brain join them into one perceived pitch.
 - Science (debated): Whether the pleasure people take in simple frequency ratios is inborn or learnt is not agreed.
 - Other view, Physicalists, including most scientists who study hearing: Sound is a pressure wave in air and nothing more. Notes, sweetness and meaning are made by brains, which evolved to pick out voices. Om is a syllable whose effects come from slow breathing. The fit between simple numbers and pleasant sounds is a fact about ears and habit, and it does not point to any deeper unity.
 - Practice, One long hum (3 min): Sit comfortably and rest one hand flat on your chest. Breathe in gently through your nose. As you breathe out, hum 'mmm' on any note that is easy, for as long as the breath lasts without strain. Notice where you feel the hum: chest, throat, lips, nose. When the breath ends, sit in the quiet for a moment before the next breath. Do this five times.
@@ -267,10 +267,10 @@ A string is one thing, and it vibrates in many ways at once. The ear takes those
 - *deep:* A singer's sa today is lower than her sa yesterday, and it is still sa. So what is a note: a frequency, or a relationship? (hint: Ask what would be left of a tune if every frequency in it were doubled.)
 - *big:* The Tsimane' find a 'clashing' pair as pleasant as a 'sweet' one. Is anything beautiful to everyone? (hint: Think of a food or a sound you once disliked and now enjoy. What changed, the thing or you?)
 - *big:* The makers who load a mridangam's skin knew how to make a drum sing long before a physicist measured it. Who understood the drum? (hint: Ask what each could do that the other could not. Then ask what you mean by 'understand'.)
-- *big:* A humpback whale changes his song and other whales take it up. Is that music? Who gets to decide? (hint: Write down your own test for what counts as music. Then try it on a lullaby, a ringtone and a whale.)
+- *big:* A humpback whale changes his song and other whales take the song up. Is that music? Who gets to decide? (hint: Write down your own test for what counts as music. Then try it on a lullaby, a ringtone and a whale.)
 - *deep:* Twelve steps of 2 to 3 never land exactly on an octave. Why should numbers that describe a string refuse to fit together? (hint: Try it with paper: multiply by 3 and halve as often as you like. Can a number made only from 3s ever equal one made only from 2s?)
 - *big:* A string hums when your voice passes, but only at its own notes. Can anything be moved by something it does not already hold? (hint: Think about a time you were moved by a song or a story, and about someone beside you who was not.)
-- *big:* Chanting Om slows the breath, and so does a slow prayer in Latin. Does that make the syllable less special, or does it tell us something about all chanting? (hint: Separate what a meter can measure from what a word means to the person who says it.)
+- *big:* Chanting Om slows the breath, and so does a slow prayer in Latin. Does that make the syllable less special, or does it show what all slow chanting has in common? (hint: Separate what a meter can measure from what a word means to the person who says it.)
 
 ## Story: The Veena That Answered
 *A made-up story set in a repair shop in Thanjavur, Tamil Nadu. The people and the shop are imagined. Most instrument makers recorded in Thanjavur have been men, and the woman repairer here is invented. What is real: a string rings by resonance when a nearby voice holds one of its own frequencies, a sung sa contains the pa an octave above as its third vibration, and a tambura's tone depends on the place of a thread under the string.*
@@ -368,17 +368,17 @@ She hummed once more, and listened to the veena find what was already in her voi
 - **record:** Fill in the table. Draw the ruler, the pencils and the band, and shade the part that you plucked for each note.
 - **results table:** Length that vibrates (centimetres) | What I hear compared with the open band
 - **s1 (8 min)**  
-  *Parent does:* Tape two pencils across the ruler, near its 0 and 30 centimetre marks. Stretch the band along the ruler, over both pencils. Keep your face to one side.  
+  *Parent does:* Tape two pencils of the same thickness across the ruler, near its 0 and 30 centimetre marks. Stretch the band along the ruler, over both pencils. Keep your face to one side.  
   *Parent says:* This band is our string. The full band is sa. Pluck it and hum along.  
   *Child mode:* Stretch the band over two pencils at the ends. Pluck the whole band. Hum its note.
-  - Note: The band is a low, soft sound. Hold the ruler close to your ear, or stand it on an empty steel tumbler or a box to make the sound louder. If your band is not long enough, join two together. If you have no band, thin elastic cord taped at both ends also works.
+  - Note: The band is a low, soft sound. Hold the ruler close to your ear, or stand it on an empty steel tumbler or a box to make the sound louder. If your band is not long enough, join two together. If you have no band, thin elastic cord taped at both ends also works. Most ordinary bands will not stretch to 30 centimetres. If yours reaches only 24, use the marks 12, 16 and 18 instead of 15, 20 and 22.5.
 - **s2 (7 min)**  
-  *Parent does:* Slide the third pencil under the band at the 15 centimetre mark, measured from the left pencil. Pluck the part between the left pencil and the third pencil. Compare it with the open band. Do it 3 times.  
+  *Parent does:* Slide a third pencil of the same thickness under the band at the 15 centimetre mark, measured from the left pencil. Pluck the part between the left pencil and the third pencil. Compare it with the open band. Do it 3 times.  
   *Parent says:* Is it the same note as sa, or a different one? Is it higher or lower?  
   *Child mode:* Put the third pencil at 15. Pluck the short part. Is it sa again, but higher?
   - Ask: What do you hear? (good: The same note again, but higher. It is upper sa.)
   - Ask: What did halving the length do? (good: It made the vibration twice as fast.)
-  - Note: A rubber band is not exact. The half should sound like sa again, but a little sharp or flat is normal. If you hear nothing clear, mark only 'sounds like the same note, higher'.
+  - Note: A rubber band is not exact. The half should sound like sa again, but a little sharp or flat is normal. If you hear nothing clear, mark only 'sounds like the same note, higher'. The third pencil should only touch the band. If it lifts the band, the band stretches a little more and the notes come out sharp.
 - **s3 (7 min)**  
   *Parent does:* Move the third pencil to 20 centimetres. Pluck the left part. Then try 22.5 centimetres. Then try 17 centimetres. Hum each one against the open band.  
   *Parent says:* Which of these sounds settled with sa? Which sounds off?  
@@ -484,7 +484,7 @@ She hummed once more, and listened to the veena find what was already in her voi
   *Parent does:* Pluck an open string and listen. A grown-up who plays the instrument helps. This is the whole-string note.  
   *Parent says:* Listen to the open note first. This is sa.  
   *Child mode:* Pluck the open string. Listen to the note.
-  - Note: Ask a player or a teacher to help. On a guitar, the middle of the string is above the twelfth fret.
+  - Note: Ask a player or a teacher to help. On a guitar, the middle of the string is above the twelfth fret. No string instrument at home? Skip this one. Ladder of Lines shows the same overtones.
 - **a4s2 (10 min) · grown-up needed**  
   *Parent does:* Rest one finger lightly on the string at its exact middle. Do not press. Pluck, then lift the finger a moment later. Listen to the ringing note.  
   *Parent says:* The light touch stops the whole string from swinging and lets the halves ring alone.  
@@ -501,7 +501,7 @@ She hummed once more, and listened to the veena find what was already in her voi
   *Parent does:* Day 1. Line up 8 bowls on a table. Tap each one gently with a wooden spoon. Pour more water into one and tap again. Listen for a lower note. Tune the first bowl to your sa and the last to upper sa, which is higher. Mark the water levels with tape.  
   *Parent says:* Sing sa and upper sa to a helper. Match the first and last bowls to them. Does more water make a higher or a lower note?  
   *Child mode:* Tap a bowl. Add water. Tap again. Is the note higher or lower? Match the first and last bowls.
-  - Note: Tap on the side of the bowl, not the rim. Use a very soft tap. If the bowls do not ring, try thin china or glass-like cups instead of thick steel. You need not match any exact frequency. Match by ear.
+  - Note: Tap on the side of the bowl, not the rim. Use a very soft tap. If the bowls do not ring, try thick china cups or steel katoris of another make. Avoid thin glass, which can chip and cut. You need not match any exact frequency. Match by ear.
   - Wait: Leave the bowls overnight
 - **p1s2 (25 min)**  
   *Parent does:* Day 2. Pour water into the six bowls in between, one at a time, until each is a step higher than the last. Sing the scale: sa, ri, ga, ma, pa, dha, ni, sa. Match each bowl by ear. Mark each level with tape.  
@@ -529,7 +529,7 @@ She hummed once more, and listened to the veena find what was already in her voi
   *Parent does:* Stretch two rubber bands over the shoebox, side by side. Put a pencil under both at each end as bridges. Make the vibrating length of the first band 30 centimetres. Tape the bands down at the ends.  
   *Parent says:* Both bands must be the same tightness. Pluck them both and listen.  
   *Child mode:* Stretch two bands over the box. Set up the first one at 30 centimetres.
-  - Note: The box makes the sound louder, because it resonates with the bands. A thick cardboard shoe box works well.
+  - Note: The box makes the sound louder, because it resonates with the bands. A thick cardboard shoe box works well. A stretched band can snap, so keep your face to one side. Rubber bands are crude, so a 3 to 2 pair will never sound exact.
 - **c1s2 (15 min)**  
   *Parent does:* Slide a third pencil under the second band so that only 20 centimetres of it can vibrate. Pluck both bands one after the other, then together. Listen for a smooth sound, or a wobble.  
   *Parent says:* Does the pair sound settled, or does it wobble? What is the ratio of lengths?  
@@ -563,7 +563,7 @@ She hummed once more, and listened to the veena find what was already in her voi
 6. (match) Match each length of a 30 centimetre string to the note it gives.  
    **Answer:** 30 centimetres, the whole string → sa; 15 centimetres, one half → upper sa; 20 centimetres, two-thirds → pa; 22.5 centimetres, three-quarters → ma. *Why:* Half the string doubles the frequency. Two-thirds gives 1.5 times. Three-quarters gives 4 over 3 times.
 7. (order) Put these in order from the lowest pitch to the highest.  
-   **Answer:** ["A grown man's speaking voice", "A grown woman's speaking voice", "A child's voice", "A mosquito's whine"]. *Why:* Usual speaking pitches are about 120, 200 and 300 hertz. A mosquito's wings beat several hundred times each second.
+   **Answer:** ["A grown man's speaking voice", "A grown woman's speaking voice", "A child's voice", "A mosquito's whine"]. *Why:* Usual speaking pitches are roughly 120, 200 and 300 hertz. A mosquito's wings beat several hundred times each second.
 8. (write) Say how you can sing 'aa', 'oo' and 'mm' on one note, and what stays the same.  
    **Answer:** Keep the throat making one note and change only the mouth shape: wide for 'aa', round for 'oo', closed for 'mm'. The pitch stays the same and the vowel changes.. *Why:* A strong answer says the mouth changes the sound and the voice box keeps the pitch.
 9. (draw) Draw a string with a pencil under its middle. Shade the part that gives upper sa.  
@@ -595,13 +595,13 @@ She hummed once more, and listened to the veena find what was already in her voi
 5. (count) Two notes of 330 hertz and 334 hertz sound together. How many beats do you hear each second?  
    **Answer:** 4. *Why:* The beats are the difference: 334 − 330 = 4.
 6. (sort) Sort each statement into measured or only claimed.  
-   **Answer:** slow chanting makes breathing slower → Measured; humming raises nitric oxide in the nose → Measured; a raga can bring rain or light lamps → Only claimed; the Sun chants Om, recorded by NASA → Only claimed. *Why:* Slow breathing and the nitric oxide rise were measured. Stories of ragas bringing rain have no test, and the Sun recording is false.
+   **Answer:** slow chanting makes breathing slower → Measured; humming raises nitric oxide in the nose → Measured; a raga can bring rain or light lamps → Only claimed; music tuned to 432 hertz is better for the body → Only claimed. *Why:* Slow breathing and the nitric oxide rise were measured. Stories of ragas bringing rain have no test, and no good test shows that 432 hertz is better for the body.
 7. (match) Match each thing to how it uses resonance.  
-   **Answer:** a sitar's extra strings → ring when the main strings play; a veena's body → takes up the string's vibration and moves more air; a small tiled bathroom → some notes boom and build up; a ghatam → the wall and the air inside both ring. *Why:* Each of these answers its own favourite frequencies and rings louder.
+   **Answer:** a sitar's extra strings → ring when the main strings play; a swing pushed in time → each push adds to the last, so the swing grows; a small tiled bathroom → some notes boom and build up; a ghatam → the wall and the air inside both ring. *Why:* Each of these answers its own favourite frequencies and rings louder.
 8. (order) Put these ratios in order, from the smallest to the largest.  
    **Answer:** ['4 to 3', '3 to 2', '2 to 1']. *Why:* 4 ÷ 3 = 1.33, 3 ÷ 2 = 1.5 and 2 ÷ 1 = 2.
 9. (write) Why might a singer's ga sound different from the same note on a harmonium?  
-   **Answer:** A harmonium has fixed, equal steps, so its ga is about 302 when sa is 240. A singer may sing the exact 5 to 4 ratio, which is 300, or swing the note with gamaka.. *Why:* A strong answer says a harmonium's equal steps are a little away from the exact ratios and cannot glide.
+   **Answer:** A harmonium has fixed, equal steps, so its ga is close to 302 when sa is 240. A singer may sing the exact 5 to 4 ratio, which is 300, or swing the note with gamaka.. *Why:* A strong answer says a harmonium's equal steps are a little away from the exact ratios and cannot glide.
 10. (draw) Draw a string vibrating as a whole, and the same string vibrating in two halves.  
    **Answer:** One drawing with a single loop, and one with two loops and a still point at the middle.. *Why:* A string vibrates as a whole and in parts at the same time.
 11. (perspective) The old texts speak of 22 srutis. What were they?  
@@ -617,20 +617,19 @@ She hummed once more, and listened to the veena find what was already in her voi
 15. (count) A string is 36 centimetres long and gives sa. How long is the part that gives pa, at two-thirds?  
    **Answer:** 24. *Why:* 36 × 2 ÷ 3 = 24 centimetres.
 ### Tuning, claims and open questions (challenge) (challenge, 15 questions)
-1. (mcq) Twelve steps of 3 to 2 give 129.7 times the start. Seven octaves give 128 times. What is the mismatch?  
-   Options: Exactly zero / About a half / About one part in 74  
-   **Answer:** About one part in 74. *Why:* 129.7 ÷ 128 is about 1.0136, or one part in 74. No tuning can close it.
+1. (count) Sa is 200 hertz. Go up by 3 to 2 twice, then halve the answer. What hertz do you reach?  
+   **Answer:** 225. *Why:* 200 × 1.5 = 300, and 300 × 1.5 = 450. That is above upper sa (400), so halve it: 450 ÷ 2 = 225. This note is 9 to 8 above sa. Building notes by steps of 3 to 2 is how tunings are found.
 2. (truefalse) If two cultures like the same note pairs, the liking must be built into the ear.  
    **Answer:** False. *Why:* False. They might share the same habit, for example by hearing the same kind of music. That is why scientists tested people who had heard little outside music.
 3. (fill) With sa at 300 hertz, the pa on a harmonium is about ____ hertz. Use 300 × 1.4983.  
-   **Answer:** ['449.5']. *Why:* 300 × 1.4983 is about 449.5. The exact pa at 3 to 2 would be 450.
+   **Answer:** ['449.5']. *Why:* 300 × 1.4983 is close to 449.5. The exact pa at 3 to 2 would be 450.
 4. (mcq) Why does a sitar have strings that are never plucked?  
    Options: They hold the neck straight / They ring by resonance when the main strings play / They are for decoration  
    **Answer:** They ring by resonance when the main strings play. *Why:* The extra strings answer the notes played on the main strings and ring on their own.
 5. (odd) Which has no clear pitch? A veena string, a flute, a plain drum, a sung 'aa'.  
    **Answer:** A plain drum, because its vibration patterns do not fit together into one pitch.. *Why:* The others vibrate in steady, regular patterns. The skin of a plain drum has patterns at awkward steps.
-6. (write) A phone cannot make the lowest vibration of a man's voice, yet he sounds no higher. What does your brain do?  
-   **Answer:** It works out the missing lowest step from the spacing of the overtones that remain, and so hears the same pitch.. *Why:* A strong answer says the brain uses the overtones to hear the pitch of the lowest.
+6. (write) How could you use beats to tune a string to a tambura?  
+   **Answer:** Sound both together and listen for the wobble. Turn the peg until the wobble slows down. When it stops, the two notes match.. *Why:* A strong answer says that the wobble slows as the notes come close, and stops when they match.
 7. (match) Match each person to what they did.  
    **Answer:** Zhu Zaiyu, 1584 → worked out twelve exactly equal steps in an octave; Vincenzo Galilei, 1589 → tested the hammer story with weights and showed it false; C. V. Raman → studied the overtones of the tambura and the mridangam; Marin Mersenne, 1636 → measured the rules of a string and heard overtones. *Why:* Each of these four added a step to the understanding of notes.
 8. (perspective) A whale changes his song and the other whales learn the new song. Is that music?  
@@ -638,7 +637,7 @@ She hummed once more, and listened to the veena find what was already in her voi
 9. (write) Design a fair test to find out whether chanting Om slows breathing more than humming another sound.  
    **Answer:** Use the same person, the same time and the same number of breaths. Count breaths for one minute of Om, one minute of 'aaa' and one minute of quiet breathing. Repeat on three days.. *Why:* A strong answer changes one thing, keeps the rest the same and repeats the test.
 10. (draw) Draw the mouth shape for 'aa', 'oo' and 'mm'. Write which gets through: higher or lower overtones.  
-   **Answer:** Three faces: wide open, rounded and closed, each with a note on which overtones are strengthened.. *Why:* Wide 'aa' strengthens overtones near 700 to 1,000 hertz. Round 'oo' strengthens about 300. At 'mm' mostly the low part gets through the nose.
+   **Answer:** Three faces: wide open, rounded and closed, each with a note on which overtones are strengthened.. *Why:* Wide 'aa' strengthens overtones near 700 to 1,000 hertz. Round 'oo' strengthens overtones near 300 hertz. At 'mm' mostly the low part gets through the nose.
 11. (truefalse) Pa is already present inside sa, as an overtone one octave higher.  
    **Answer:** True. *Why:* True. A string sounding 240 hertz also gives 720 hertz, which is the pa above upper sa.
 12. (count) Two notes of 512 and 517 hertz sound together. How many beats each second?  
@@ -646,9 +645,9 @@ She hummed once more, and listened to the veena find what was already in her voi
 13. (mcq) Why can a harmonium not glide between two notes as a violin can?  
    Options: Its pitches are fixed by the reeds / It has too many keys / It is too loud  
    **Answer:** Its pitches are fixed by the reeds. *Why:* Each key sounds a reed that is tuned to one pitch. A violin string can be shortened by any amount.
-14. (mcq) A website says the Sun chants Om, recorded by NASA. What is the best response?  
-   Options: Believe it, because it is on the internet / Say it must be false because the Sun is too far away / Check the source: the vibrations are sped up many times  
-   **Answer:** Check the source: the vibrations are sped up many times. *Why:* A claim needs a source. The Sun's oscillations are far too slow to hear, and the recording is made by speeding them up many times.
+14. (mcq) A website says that music tuned to 432 hertz heals the body. What would be the strongest evidence?  
+   Options: Many websites repeat the claim / A musician says she feels calmer / A fair test where listeners did not know which tuning they heard  
+   **Answer:** A fair test where listeners did not know which tuning they heard. *Why:* A claim needs a fair test. Listeners must not know which tuning they hear, and the results must be compared. Repeating a claim, or one person's feeling, does not show that it is true.
 15. (write) You want a very deep note from a small drum. What would you change, and why?  
    **Answer:** Loosen the skin, or use a bigger skin. Tighter and smaller give higher notes, and looser and bigger give lower ones.. *Why:* A strong answer links lower pitch to a looser or bigger skin.
 
@@ -700,8 +699,8 @@ She hummed once more, and listened to the veena find what was already in her voi
 
 ## Applications
 - A Carnatic singer in Chennai or Madurai sets her sruti with a tambura or a small electronic drone box. The box sounds sa and pa together for the whole concert, and every note she sings is tuned by ear against it. Next time you hear a concert, listen for the steady drone under the voice.
-- Concert halls such as the old Music Academy halls are designed so that no one note booms far louder than the others. Engineers shape the walls and the ceiling so that no note booms. The singer's voice then carries to the back evenly.
-- A mridangam maker in Thanjavur loads the skin with a patch of paste so that the drum sounds a clear note. The player tunes it to the singer's sa by tapping and listening before every concert.
+- Good concert halls are designed so that no one note booms far louder than the others. Engineers shape the walls and the ceiling to stop that. The singer's voice then carries to the back evenly.
+- A mridangam maker in Tamil Nadu loads the skin with a patch of paste so that the drum sounds a clear note. The player tunes it to the singer's sa by tapping and listening before every concert.
 - A hearing doctor checks the quietest note you can hear at each frequency, from low to high. This works because the inner ear sorts a sound into its frequencies, so a loss may be at one pitch only. Loud earphones can harm the hair cells that sense the high notes.
 - A phone's voice call sends only part of the sound of a voice. The phone drops the lowest vibration, but your brain fills it in from the overtones. This is why a call sounds like a voice and not a whistle, even though the phone cannot make the deepest part.
 
@@ -736,7 +735,7 @@ She hummed once more, and listened to the veena find what was already in her voi
 - Why can a violin never lie? *It always gives itself away with its tone.*
 
 ## Connected maths
-- A string is 60 centimetres long and gives sa. Find the length that vibrates for upper sa (one half), pa (two-thirds) and ma (three-quarters). Then find the frequencies if sa is 240 hertz. **Upper sa: 30 cm and 480 hertz. Pa: 40 cm and 360 hertz. Ma: 45 cm and 320 hertz.**. One half of 60 is 30. Two-thirds of 60 is 40. Three-quarters of 60 is 45. A shorter string vibrates faster: the frequencies are 240 × 2 = 480, 240 × 3 ÷ 2 = 360 and 240 × 4 ÷ 3 = 320. (queues `math.fractions.fractions-of-a-whole.L4`)
+- A string is 60 centimetres long and gives sa. Find the length that vibrates for upper sa (one half), pa (two-thirds) and ma (three-quarters). Then find the frequencies if sa is 240 hertz. **Upper sa: 30 cm and 480 hertz. Pa: 40 cm and 360 hertz. Ma: 45 cm and 320 hertz.**. One half of 60 is 30. Two-thirds of 60 is 40. Three-quarters of 60 is 45. A shorter string vibrates faster. The frequencies are 240 × 2 = 480, 240 × 3 ÷ 2 = 360 and 240 × 4 ÷ 3 = 320. (queues `math.fractions.fractions-of-a-whole.L4`)
 - A tambura string sounds 240 hertz. A singer sings 246 hertz, then 243, then 240. How many beats each second does she hear each time? **6 beats, then 3 beats, then 0 beats.**. The beats each second equal the difference in frequency: 246 − 240 = 6, 243 − 240 = 3 and 240 − 240 = 0. (queues `math.fractions.fractions-of-a-whole.L4`)
 
 ## Song
@@ -757,9 +756,9 @@ Everything Has a Beat (sci.sound.L4): Topic-level song
 - What makes a sound? What is moving? → A vibration, a quick movement to and fro.
 - Is a high note a quick vibration or a slow one? → A quick one. More vibrations each second give a higher note.
 - What word do we use for how high or low a note is? → Pitch.
-- If you shorten a string, does its note go up or down? → Up. A shorter string vibrates faster.
-- Which part of a flute vibrates to make the sound: the bamboo or the air inside? → The air inside the tube.
-- Name two ways to hear a drum louder. → Hit it harder, or tap the bigger skin. A bigger skin also lowers the pitch.
+- If a drum skin is pulled tighter, does its note go up or down? → Up. A tighter skin vibrates faster.
+- Hum 'mmm' with a hand on your throat. What do you feel? → A buzz. That is your voice box vibrating.
+- Name one way to make a drum sound louder. → Hit it harder. A bigger skin would also give a lower note.
 
 ## Plan
 - Start options: e1, a1, story, big_questions, cards, g1, c1
@@ -780,3 +779,4 @@ Everything Has a Beat (sci.sound.L4): Topic-level song
 - E. L. Doolittle and others, Overtone-based pitch selection in hermit thrush song, PNAS, 2014.
 - E. C. Garland and others, Dynamic horizontal cultural transmission of humpback whale song at the ocean basin scale, Current Biology, 2011.
 - T. M. Krishna, Sebastian and Sons: A Brief History of Mrdangam Makers, 2020.
+- A. J. DeCasper and W. P. Fifer, Of human bonding: newborns prefer their mothers' voices, Science, 1980.

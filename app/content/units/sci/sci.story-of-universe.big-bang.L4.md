@@ -470,13 +470,13 @@ The wind moved in the eucalyptus. Nobody on the step had an answer, so they fini
   *Parent does:* Hold the pump upright on the floor. Pump 40 strokes at a steady pace with the nozzle open, so that air flows out easily. Count the strokes. Then feel the bottom of the barrel with your fingertips. Write how warm it feels.  
   *Parent says:* When we squeeze air, what do you think happens to its temperature? Try it, and see.  
   *Child mode:* Pump 40 times with the nozzle open. Feel the barrel. Write how warm it is.
-  - Note: With the nozzle open, the air is not squeezed much, so any warmth is mostly from the pump's seal rubbing. Use the same pace and the same pump for both rounds.
+  - Note: With the nozzle open, the air is not squeezed much, so any heat is mostly from the pump's seal rubbing. Use the same pace and the same pump for both rounds.
 - **a3s2 (8 min)**  
   *Parent does:* Put the pump aside for 5 minutes, so it cools to the room's temperature. Then pump 40 strokes at the same pace with your thumb over the nozzle. Count the strokes. Feel the bottom of the barrel again. Write how warm it feels.  
   *Parent says:* This time the air has nowhere to go. What do you think the barrel will feel like?  
   *Child mode:* Wait 5 minutes. Put your thumb over the nozzle. Pump 40 times. Feel the barrel.
   - Ask: Is the barrel warmer with the nozzle blocked than with it open? (good: Yes, a little warmer.; The squeezed air has heated up.)
-  - Note: You should feel the barrel a little warmer with the nozzle blocked, especially near the bottom. If you feel no difference, pump 60 strokes. The difference is small, because the pump is metal and spreads the heat. Some of the warmth is always from rubbing, which is why the open nozzle is the fair comparison.
+  - Note: You should feel the barrel a little warmer with the nozzle blocked, especially near the bottom. If you feel no difference, pump 60 strokes. The difference is small, because the pump is metal and spreads the heat. Some of the heat is always from rubbing, which is why the open nozzle is the fair comparison.
   - Check: Which change in the pump makes the barrel warmer? → **Squeezing the air into a smaller space**
 - **a3s3 (4 min)**  
   *Parent does:* Say how this connects to the universe. Squeezed air heats up, and when the universe was packed closely it was very hot. Ask your child to say it in their own words.  
@@ -716,7 +716,7 @@ The wind moved in the eucalyptus. Nobody on the step had an answer, so they fini
 - Look at the white noise on an untuned old radio or television, if you can find one. Notice the hiss, and remember that a tiny part of the old noise was the oldest light.
 - Drink a glass of water and think of the hydrogen atoms in it. Notice that these atoms are as old as the universe.
 - Watch a rubber band or a piece of elastic being stretched, such as a waistband. Notice that points on it move away from each other, and that the far ones move farther.
-- Look at a cooling cup of tea, and think about how you could tell from its warmth how long ago it was poured. Notice what you would have to assume.
+- Look at a cooling cup of tea, and think about how you could tell from its heat how long ago it was poured. Notice what you would have to assume.
 
 ## Open questions
 - **What happened at the very first moment, and was there anything before it?** Einstein's theory gives endless numbers there, so it cannot be trusted. A theory joining gravity with quantum physics is needed, and none has been tested. Bounces, cycles, a smooth start with no first moment and many universes are all still possible.

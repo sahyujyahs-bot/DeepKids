@@ -1486,7 +1486,7 @@
      "say": "When we squeeze air, what do you think happens to its temperature? Try it, and see.",
      "kid": "Pump 40 times with the nozzle open. Feel the barrel. Write how warm it is.",
      "adult": false,
-     "parent": "With the nozzle open, the air is not squeezed much, so any warmth is mostly from the pump's seal rubbing. Use the same pace and the same pump for both rounds."
+     "parent": "With the nozzle open, the air is not squeezed much, so any heat is mostly from the pump's seal rubbing. Use the same pace and the same pump for both rounds."
     },
     {
      "id": "a3s2",
@@ -1504,7 +1504,7 @@
        ]
       }
      ],
-     "parent": "You should feel the barrel a little warmer with the nozzle blocked, especially near the bottom. If you feel no difference, pump 60 strokes. The difference is small, because the pump is metal and spreads the heat. Some of the warmth is always from rubbing, which is why the open nozzle is the fair comparison.",
+     "parent": "You should feel the barrel a little warmer with the nozzle blocked, especially near the bottom. If you feel no difference, pump 60 strokes. The difference is small, because the pump is metal and spreads the heat. Some of the heat is always from rubbing, which is why the open nozzle is the fair comparison.",
      "check": {
       "t": "mcq",
       "q": "Which change in the pump makes the barrel warmer?",
@@ -2788,7 +2788,7 @@
    "art": "A piece of elastic with dots on it being stretched between two hands."
   },
   {
-   "text": "Look at a cooling cup of tea, and think about how you could tell from its warmth how long ago it was poured. Notice what you would have to assume.",
+   "text": "Look at a cooling cup of tea, and think about how you could tell from its heat how long ago it was poured. Notice what you would have to assume.",
    "art": "A cup of tea with a faint wisp of steam and a clock."
   }
  ],

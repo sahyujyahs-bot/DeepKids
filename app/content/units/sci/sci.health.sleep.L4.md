@@ -41,8 +41,10 @@
 - **Half-brain sleep**: Sleep in which one half of the brain shows the slow waves of sleep while the other half stays awake. *e.g.* A dolphin sleeps this way, so the awake half can bring her up to breathe.
 - **Stay apparatus**: A set of tendons and ligaments in a horse's legs that locks the joints, so that a horse can doze without falling. *e.g.* A horse can doze standing on locked legs, but must lie down for REM sleep.
 - **Tendon**: A tough cord that joins a muscle to a bone and pulls the bone when the muscle pulls. *e.g.* The cords you can feel at the front of your wrist when you make a fist are tendons.
+- **Ligament**: A tough band that joins one bone to another bone across a joint. *e.g.* Ligaments in a horse's legs help lock the joints, so she can doze standing up.
 - **Matriarch**: The oldest and most experienced female who leads a herd of elephants. *e.g.* Paul Manger's team fitted trackers on two matriarchs in Botswana to find out when they slept.
 - **Consciousness**: Having any experience at all, such as seeing, hearing or feeling something. Science has no final definition of the word. *e.g.* Awake, you experience a world. In a dream, you experience another world. Nobody knows yet why consciousness comes with brain activity.
+- **Anaesthetic**: A medicine given by a doctor before an operation, so that the person feels no pain and knows nothing of it. *e.g.* A person under an anaesthetic reports nothing, but their brain recordings differ from those of sleep.
 - **Awareness**: Knowing that something is happening, here or inside you. *e.g.* You notice the sound of a cycle bell outside. That noticing is awareness.
 - **Energy**: What makes things move, change and grow. Scientists use the word for many things, and nobody has a final definition of what energy is. *e.g.* A sleeping brain still spends energy, which is why many people expect dreams to have a purpose.
 - **Sleep inertia**: The heavy, confused feeling for some minutes after being woken from deep sleep. *e.g.* A person woken an hour after bedtime may need several minutes to think clearly.
@@ -57,7 +59,7 @@
 A sleeping cat and a cat lying still look alike. So how do scientists tell them apart? They check four marks. The sleeper stays still, often in a special posture. The sleeper needs a louder sound or a stronger touch to respond. The sleeper can wake within seconds, which is not true of a faint or of a long winter rest. And if the sleeper is kept awake, they sleep longer or deeper afterwards. This last mark is called sleep rebound. It shows that sleep is a need that builds up, like hunger.
 - e.g. A dog asleep on a Chennai pavement does not lift an ear at a passing cycle bell, but jumps up at once when their name is called loudly.
 - e.g. A fruit fly kept awake by gentle tapping all night rests much longer the next day. In 2000, two teams reported this, led by Joan Hendricks and by Paul Shaw.
-- e.g. A bear's long winter rest does not pass the test. The bear cannot be woken in seconds, so scientists call it a different state.
+- e.g. A ground squirrel's long winter sleep in a cold burrow does not pass the test. Her body cools right down and she cannot be woken in seconds, so scientists call it a different state.
 ### Two things make you sleepy: a pressure that builds all day, and a clock inside you · *defined*
 **Definition:** Sleep pressure is the need for sleep that grows with every hour awake. The body clock is a rhythm of about 24 hours that makes the body ready for sleep at night.
 
@@ -73,11 +75,11 @@ In 1962 a French cave explorer, Michel Siffre, lived alone in a dark cave for ab
 - e.g. Astronauts on the International Space Station see about 16 sunrises every 24 hours, so engineers fitted lamps that change colour and brightness to keep the crew's clocks steady.
 - e.g. Some people who are blind still set their body clocks by light, because the brightness-reporting cells in their eyes work. This was reported in the 1990s.
 - e.g. After a flight from Kochi to London, the body clock is about five hours ahead of the local time for some days. This is jet lag.
-### Plants, flies and even bacteria keep a daily clock, and it runs inside single cells · *defined*
+### Plants, flies and even bacteria keep a daily clock, run by genes inside single cells · *defined*
 **Definition:** Nearly every kind of living being that has been tested keeps a rhythm of about 24 hours, made by genes switching on and off inside cells.
 
 In 1729 CE the French scientist Jean-Jacques de Mairan put a touch-me-not plant in a dark cupboard. The plant still opened their leaves by day and folded them by night. In 1971, Ronald Konopka and Seymour Benzer found fruit flies with broken clocks, and traced the fault to one gene. A gene is a stretch of DNA that helps build one part of a living being. Later work showed how the clock ticks. A gene makes a protein, the protein builds up and switches the gene off, the protein breaks down, and the gene switches on again. One round takes about a day.
-- e.g. A tamarind tree folds their leaflets at dusk and opens them at dawn, and many Indian languages have a saying that the tamarind sleeps.
+- e.g. A tamarind tree folds their leaflets at dusk and opens them at dawn. Many children in India know the sight of folded tamarind leaflets in the evening.
 - e.g. Some bacteria who live by sunlight keep a daily clock made of just three proteins.
 - e.g. Jeffrey Hall, Michael Rosbash and Michael Young won the Nobel Prize in 2017 for the clock genes. Ronald Konopka, who found the first one, had lost his university post years before and died in 2015.
 - **Carl Linnaeus, the Swedish naturalist, in 1755:** He wrote a study called 'The Sleep of Plants' and described how many plants fold their leaves at night. He treated this as a kind of sleep.
@@ -91,14 +93,14 @@ In 1924 the German doctor Hans Berger first recorded the tiny electrical waves o
 - e.g. A newborn baby spends about half of all sleep in REM sleep. A grown-up spends about a fifth to a quarter.
 - e.g. Between cycles people often wake for a few seconds, turn over and forget it by morning.
 ### Deep sleep: slow waves, growth and repair, and the hardest time to wake · *defined*
-**Definition:** Deep sleep is the stage with large, slow brain waves, slow breathing and a slow heartbeat, in which the body releases most of its growth hormone.
+**Definition:** Deep sleep is the stage with large, slow brain waves, slow breathing and a slow heartbeat, in which the body releases much of its growth hormone.
 
-In deep sleep, millions of brain cells fall silent together and then become active together, about once a second. That is what makes the big slow wave. The heart slows, breathing is even, and the body's temperature falls by about half a degree to one degree Celsius through the night. Most of the day's growth hormone is released now. Sleepwalking and sleep-talking happen in this stage, and not during dreams as many people think. The body can move, but the part of the brain that plans and remembers is still in deep sleep.
+In deep sleep, millions of brain cells fall silent together and then become active together, about once every second or two. That is what makes the big slow wave. The heart slows, breathing is even, and the body's temperature falls by about half a degree to one degree Celsius through the night. Much of the day's growth hormone is released now. Sleepwalking happens mostly in this stage, and not during dreams as many people think. The body can move, but the part of the brain that plans and remembers is still in deep sleep.
 - e.g. A child who sleepwalks may sit up or walk with open eyes and remember nothing in the morning. It is common in children and usually stops as they grow. If it worries a family, a doctor can advise.
 - e.g. After a day of hard play, the first cycles of the night hold more deep sleep than usual.
 - e.g. A person woken from deep sleep may need several minutes to think clearly. Scientists call this sleep inertia.
 ### REM sleep: the eyes dart, the brain is as busy as when awake, and the muscles are switched off · *defined*
-**Definition:** REM sleep, short for rapid eye movement sleep, is a stage in which the brain is very active, the eyes move quickly under the lids, and most muscles cannot move.
+**Definition:** REM sleep is a stage of sleep. REM is short for rapid eye movement. In this stage the brain is very busy, the eyes dart under the lids, and most muscles cannot move.
 
 In the early 1950s Eugene Aserinsky was a student in Nathaniel Kleitman's sleep laboratory in Chicago. He wired up sleepers, including his own eight-year-old son Armond, and saw bursts of fast eye movements several times a night. People woken in those bursts usually said they had been dreaming. He and Kleitman published this in 1953. In 1959 the French scientist Michel Jouvet found the strangest part. During REM sleep the brain sends a signal down the spine that stops the big muscles from moving. So the brain can run, jump and fly in a dream while the body lies still and safe.
 - e.g. Watch a sleeping dog: paws twitch and whiskers flick. The muscle block is strong but not total, so small twitches get through.
@@ -117,7 +119,7 @@ In a dream you see with no light entering your eyes, and you hear with no sound 
 **Definition:** Scientists do not agree on what dreams are for, or on whether they are for anything.
 
 A sleeping brain spends energy on dreams every night, so many people expect a purpose. The evidence does not yet pick one answer. Some findings fit several ideas at once. For example, people often dream about what they learned that day. That fits the idea that dreams sort memories. It also fits the idea that dreams are leftovers of the sorting, with no job of their own. Read each view below at its strongest, and ask what test could separate them.
-- e.g. After hours of playing a falling-blocks game, many people in a study by Robert Stickgold in 2000 saw falling blocks as they fell asleep, including people with memory loss who could not recall playing.
+- e.g. In 2000, Robert Stickgold had people play a falling-blocks game for hours. Many saw falling blocks as they fell asleep. So did people with memory loss, who could not recall playing at all.
 - e.g. Dreams of being chased are among the most commonly reported dreams around the world.
 - **Sigmund Freud, in 'The Interpretation of Dreams', 1899:** A dream is a hidden wish in disguise. Few scientists now accept this, because it is hard to test, but Freud made dreams a serious subject of study.
 - **Allan Hobson and Robert McCarley, in 1977:** During REM sleep the lower brain sends up bursts of signals. The thinking brain does what it always does with signals, and weaves them into a story. The story has no hidden message.
@@ -127,14 +129,14 @@ A sleeping brain spends energy on dreams every night, so many people expect a pu
 ### In a lucid dream the dreamer knows it is a dream, and this has been proved in a laboratory · *defined*
 **Definition:** A lucid dream is a dream in which the sleeper is aware of dreaming while the dream goes on.
 
-For a long time many scientists doubted that anyone could know they were dreaming. How could it be shown? The answer used the one part of the body that is free in REM sleep, the eyes. In 1975, at Hull in England, Keith Hearne asked a practised lucid dreamer, Alan Worsley, to move his eyes left and right a set number of times when he knew he was dreaming. The machine showed the signal arriving in the middle of REM sleep. Stephen LaBerge in the United States showed the same thing a few years later, and became far better known for it.
+For a long time many scientists doubted that anyone could know they were dreaming. How could it be shown? The answer used the one part of the body that is free in REM sleep, the eyes. In 1975, at Hull in England, Keith Hearne asked a practised lucid dreamer, Alan Worsley, for a signal. When he knew he was dreaming, he was to move his eyes left and right a set number of times. The machine showed the signal arriving in the middle of REM sleep. Stephen LaBerge in the United States showed the same thing a few years later, and became far better known for it.
 - e.g. Tibetan Buddhist teachers have taught a practice called dream yoga for about a thousand years, in which a person trains to stay aware inside a dream.
 - e.g. In 2021, four laboratories reported that lucid dreamers could answer easy sums with eye signals while still asleep.
 ### The sleeping brain replays the day, and that helps memories last · *defined*
 **Definition:** During sleep, groups of brain cells that were active in the day become active again in the same order, and this strengthens the memory.
 
 In 1924 John Jenkins and Karl Dallenbach found that students remembered more after eight hours asleep than after eight hours awake. For decades the reason was unknown. In 1994 Matthew Wilson and Bruce McNaughton recorded single brain cells in rats. Certain cells became active one after another as a rat ran along a track. Later, when the rat slept, the same cells became active again in the same order, many times faster. The brain was running the track again. Replay happens mostly in deep sleep. It seems to pass a fresh memory from a short-term store to long-term stores.
-- e.g. Young zebra finches, small songbirds, replay the pattern of their song in their brains while they sleep. Daniel Margoliash and Amish Dave reported this in 2000.
+- e.g. Zebra finches, small songbirds, replay the pattern of their song in their brains while they sleep. Daniel Margoliash and Amish Dave reported this in 2000.
 - e.g. A tune practised on a keyboard at night is often played more smoothly the next morning, with no practice in between.
 - **Jan Born's team in Germany and many memory scientists:** Sleep actively strengthens memory. Replay moves it into long-term storage.
 - **Scientists who are more cautious, such as Jerome Siegel:** Sleep may help mainly because nothing new comes in to disturb the memory. Quiet rest awake sometimes helps almost as much, so the special role of sleep may be smaller than claimed.
@@ -149,7 +151,7 @@ Brain cells make waste as they work. In 2013 Maiken Nedergaard's laboratory in t
 ### What too little sleep does, and what a boy who stayed awake for 11 days showed · *defined*
 **Definition:** With too little sleep, attention, memory and mood get worse first, and the brain begins to take sleep in bursts of a few seconds.
 
-In 1964 Randy Gardner, a 17-year-old in California, stayed awake for about 11 days for a school science fair. The sleep scientist William Dement watched over him. Gardner grew moody and forgetful, and at times lost track of what he was saying. Afterwards he slept for about 14 hours, and recovered. He did not need to repay all the lost hours. Later studies found that a very tired brain takes microsleeps, which are blanks of a few seconds that the person does not notice. Record books later stopped accepting such attempts because of the risks.
+In 1964 Randy Gardner, a 17-year-old in California, stayed awake for about 11 days for a school science fair. The sleep scientist William Dement watched over him. Gardner grew moody and forgetful, and at times lost track of what he was saying. Afterwards he slept for about 14 hours, and recovered. He did not need to repay all the lost hours. Later studies found that a very tired brain takes microsleeps, which are blanks of a few seconds that the person does not notice. Record books later stopped accepting such attempts because of the risks, and nobody should try it.
 - e.g. After a short night, a sum that is usually easy takes longer and has more slips, though the person may feel fine.
 - e.g. Road-safety engineers cut rumble strips into highway edges. The loud buzz under the tyres wakes a driver who has drifted in a microsleep.
 - e.g. The body's defence against germs also works less well after short sleep. In studies, well-rested people caught fewer colds.
@@ -174,15 +176,15 @@ A horse's legs have a set of tendons and ligaments, called the stay apparatus, t
 
 A dreamer can tell us about a dream. Other animals cannot tell us in words, so scientists look for the body signs of REM sleep. In 2021 Sylvia Medeiros and Sidarta Ribeiro in Brazil filmed sleeping octopuses. In one stage the octopuses were pale and still. In another, their skin flashed through colours and their eyes and arms twitched. In 2022 Daniela Rössler filmed baby jumping spiders hanging from a thread at night. Their legs curled and their eye tubes moved in bursts. Octopuses, spiders and humans last shared an ancestor more than 500 million years ago.
 - e.g. A rat's brain replays the day's maze during sleep, as an earlier card described. Some scientists call that the nearest thing to proof of a rat's dream.
-- e.g. A sleeping cuttlefish, a cousin of the octopus, shows bursts of skin patterns that match the patterns they use when awake.
+- e.g. A cuttlefish is a cousin of the octopus. Some scientists report that she also twitches and changes skin pattern in a sleep stage, though fewer studies exist.
 - **Sidarta Ribeiro and David Peña-Guzmán, who wrote on animal dreams:** The body signs match ours so closely that the fairest reading is that many animals dream. Animals are someone, and a someone can dream.
 - **Cautious sleep scientists:** Twitches and colour changes show a brain state. They do not show an inner experience. Without a report from the dreamer, we should say 'active sleep' and not 'dream'.
-### Sleep is risky, yet no animal has been shown to do without it. Why? · *debated*
+### Sleep is risky, yet no animal has been shown to do without sleep. Why? · *debated*
 **Definition:** There is no agreed single reason why sleep exists. Several strong theories compete.
 
 A sleeping animal cannot eat, cannot guard young and may be eaten. If sleep had no vital use, living beings without it should have won out long ago. Yet sleep has been found in nearly every animal tested with care, down to jellyfish, who have a net of nerves and no brain in a head. So sleep must do something that being awake cannot. The rival answers are below. They may all be partly right, and sleep may have begun for one reason and picked up others over hundreds of millions of years.
 - e.g. In 2017 three students in California, Ravi Nath, Claire Bedbrook and Michael Abrams, showed that upside-down jellyfish pass the tests for sleep.
-- e.g. Brown bats sleep about 20 hours a day and wild elephants about 2. No theory yet explains the spread well.
+- e.g. Little brown bats sleep about 20 hours a day and wild elephants about 2. No theory yet explains the spread well.
 - **Giulio Tononi and Chiara Cirelli, since 2003:** Learning all day strengthens the links between brain cells until the brain is costly to run and nearly full. Sleep turns all the links down a little, so the important ones stand out and there is room to learn tomorrow.
 - **Jerome Siegel, in 2009:** Sleep is first of all a way to save energy and stay out of trouble at the hours when an animal's body is poorly suited to being active. That is why sleep times differ so much between animals.
 - **Scientists who study repair and growth:** Cells mend themselves and bodies grow best when the demands of waking life pause. Sleep is the maintenance shift.
@@ -199,7 +201,7 @@ Awake, you experience a world. In a dream, you experience a different world. In 
 - **Evan Thompson, a philosopher who works with both traditions:** Some trained meditators report a bare awareness during deep sleep. Science should test such reports instead of ruling them out.
 
 ## Mostly agreed
-- The body clock shifts later during the teenage years, in every country where it has been measured. *How we know:* Mary Carskadon, working in the United States from the 1980s, measured melatonin in the saliva of children as they grew. In teenagers the evening rise came one to two hours later than in younger children, even with the same bedtime rules. Later studies in many countries found the same shift.
+- The body clock shifts later during the teenage years, in many countries where it has been measured. *How we know:* Mary Carskadon, working in the United States from the 1980s, measured melatonin in the saliva of children as they grew. In teenagers the evening rise came one to two hours later than in younger children, even with the same bedtime rules. Later studies in many countries found the same shift.
 - REM sleep is found in mammals and birds, and a sleep stage much like it has now been recorded in some reptiles. *How we know:* In 2016 Gilles Laurent's team in Germany recorded bearded dragons, a kind of lizard, through the night. The lizards switched between two sleep stages about every 80 seconds, one of them with eye movements. This suggests that two-stage sleep is at least as old as the common ancestor of reptiles, birds and mammals.
 - A single gene change can let a few people do well on about six hours of sleep. *How we know:* In 2009 Ying-Hui Fu's team in California studied a mother and daughter who had always slept about six hours and felt well. Both carried the same rare change in one gene. Mice given that change also slept less. Such families are rare, and most people who sleep six hours are simply short of sleep.
 
@@ -216,7 +218,7 @@ Awake, you experience a world. In a dream, you experience a different world. In 
   Against: Drooping can come from changes in water pressure inside the cells. Nobody has shown that a plant is harder to rouse at night or makes up for a disturbed night, which are the tests used for animals.
 - **Everyone needs eight hours of sleep.** (Much everyday advice. Sleep doctors' societies give ranges instead; *rejected*)  
   For: Large studies link regular short sleep in grown-ups with poorer health, and most grown-ups do best with seven to nine hours.  
-  Against: Need changes with age and differs between people. Children of nine need about nine to twelve hours. A few people with rare gene changes do well on six. Records from groups living without electric light show six to seven hours. One number for everyone does not fit the measurements.
+  Against: Need changes with age and differs between people. Children of nine usually sleep about nine to twelve hours, though children differ. A few people with rare gene changes do well on six. Records from groups living without electric light show six to seven hours. One number for everyone does not fit the measurements.
 
 ## Roots
 You have kept a dream diary and followed a night through its stages. Now we ask what sleep and dreams tell us about who we are.
@@ -229,7 +231,7 @@ You have kept a dream diary and followed a night through its stages. Now we ask 
 - *what is life:* A tamarind tree, a fruit fly, a jellyfish and you all keep time with the turning Earth, and nearly every animal tested gives up hours of each day to sleep. A living being is not always doing and getting. Resting, sorting and mending are part of being alive, for almost everyone alive.
 - *what is this world:* The world you see in a dream is built inside you, with no light and no sound coming in. The waking world reaches you through your senses, and your brain builds what you see from those signals. So you never meet the world without also meeting your own way of building a picture of it.
 
-A dream fades because the sleeping brain stores new memories poorly. That is a plain finding about memory. It also means that a person is not the same as their record of themselves. Something was present for the dream, and something is present now, reading this. Consciousness is the ground in which waking, dreaming and deep sleep all arise, and the one who wakes is that same ground taking up a name again. Many scientists do not accept this last step, and their view is given below.
+A dream fades because the sleeping brain stores new memories poorly. That is a plain finding about memory. It also means that a person is not the same as their record of themselves. Something was present for the dream, and something is present now, reading this. The Advaita view, taught from the Mandukya Upanishad, goes one step further. It says that awareness is the ground in which waking, dreaming and deep sleep all arise, and that the one who wakes is that same ground taking up a name again. Many scientists do not accept this last step, and their view is given below.
 
 - **Mandukya Upanishad:** A person passes through three states: waking, in which we know the outer world, dreaming, in which we know an inner world, and deep sleep, in which we know no separate thing. Through all three runs a fourth, which is awareness itself and does not come and go. (Sleep science has mapped the same three states with brain waves and finds them truly different. Whether a fourth runs through them is not something brain waves can show. The lesson's test only shows that the remembered self is smaller than the lived one.)
 - **Zhuangzi, the Chinese Taoist book, in the story of the butterfly dream, about the 4th century BCE:** Zhuangzi dreamt he was a butterfly, happy and fluttering, with no thought of being Zhuangzi. He woke and was Zhuangzi again. He then asked whether he was a man who had dreamt of being a butterfly, or a butterfly now dreaming of being a man. (In a dream you too were sure of who and where you were. The science agrees that the dreaming brain cannot check its own state, except in a lucid dream.)
@@ -308,7 +310,7 @@ Ammini frowned. 'But I did not stop breathing. And I did not roll off the deck. 
 
 'Which one?' asked Jomon.
 
-Ammini opened her mouth and shut it again. Already the school corridor was fading. The water was gone. She could remember that there had been something she needed to tell the dolphin, and not what it was.
+Ammini opened her mouth and shut it again. Already the school corridor was fading. The water was gone. She could remember that there had been something she needed to tell the dolphin, and not what the thing was.
 
 She turned to a clean page and wrote quickly, before the rest went: Corridor. Water. Dolphin, one eye. Then she wrote one more line underneath, and it was a question.
 
@@ -321,7 +323,7 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
 ## Games
 ### g1 · Night Sleepers: a card game of how animals sleep (25 min)
 - **rules:** Cut out the 16 cards. There are four families of four. Each card starts with its family name. Put the family names where all can see them.; Deal cards: 5 each with two players, 4 each with three players, and 3 each with four players. Put the rest face down as the draw pile.; On your turn, ask any one player for a family by naming it. For example: 'Do you have any half-brain sleepers?' You may ask only if you hold at least one card of that family.; If the player has cards of that family, they hand over all of them and you ask again.; If they have none, they say 'Time to sleep.' You draw the top card of the pile. If it is of the family you asked for, show it and ask again. If not, your turn ends.; When you hold all four cards of a family, lay them face up in front of you and read each animal's card aloud. That is one book.; If your hand is empty at the start of your turn, draw two cards from the pile. If the pile is empty, you are out for the rest of the game but keep your books.; A round ends when all four books are laid down. Play one round for each player at the table, with a different player starting each time. Add up each player's books over all the rounds. The player with the most books wins. If the books are equal, the players share the win.; Playing alone: deal 5 cards to a pretend partner who always hands over cards when asked. Try to lay all four books in as few turns as you can. Count your turns, and try to beat your count next time.; After the game, talk about one card where you were surprised. Which animal's trick is the strangest, and why?
-- **Printable cards: 16 sleeper cards: four families of four:** Half-brain sleepers. Bottlenose dolphin: one half of the brain sleeps while the other half steers and brings her up to breathe.; Half-brain sleepers. Duck at the end of a row: the brain half behind the closed eye sleeps, and the open eye on the outside keeps watch.; Half-brain sleepers. Fur seal: in the water, half her brain rests while one flipper paddles. Ashore, both halves rest together.; Half-brain sleepers. Great frigatebird in flight: sleeps in short bursts while flying, often with half the brain, for about 40 minutes a day.; Sleepers on their feet. Horse: her locked leg joints let her doze standing, but she must lie down for REM sleep.; Sleepers on their feet. Mynah on a wire: a tendon closes the toes when the legs bend, so the grip holds all night.; Sleepers on their feet. Elephant matriarch: sleeps about two hours a day, mostly standing, and lies down only every few nights.; Sleepers on their feet. Cow: she dozes on her feet and lies down for her deeper sleep. Not every cow in a herd lies down together.; Sleepers with dream-stage signs. Octopus: in one stage her skin flashes colours and her eyes and arms twitch.; Sleepers with dream-stage signs. Cuttlefish: bursts of skin patterns in sleep that match the patterns used when awake.; Sleepers with dream-stage signs. Baby jumping spider: hangs from a thread at night, and her legs curl and eye tubes move in bursts.; Sleepers with dream-stage signs. Bearded dragon: this lizard switches between two sleep stages about every 80 seconds.; Sleepers who surprised scientists. Upside-down jellyfish: has a net of nerves and no brain in a head, and still passes the tests for sleep.; Sleepers who surprised scientists. Fruit fly: after a night of gentle tapping, she needs a far longer rest the next day.; Sleepers who surprised scientists. Zebra finch: a young songbird who replays the pattern of his song in his brain while asleep.; Sleepers who surprised scientists. Brown bat: sleeps about 20 hours in a day, many times longer than an elephant.
+- **Printable cards: 16 sleeper cards: four families of four:** Half-brain sleepers. Bottlenose dolphin: one half of the brain sleeps while the other half steers and brings her up to breathe.; Half-brain sleepers. Duck at the end of a row: the brain half behind the closed eye sleeps, and the open eye on the outside keeps watch.; Half-brain sleepers. Fur seal: in the water, half her brain rests while one flipper paddles. Ashore, both halves rest together.; Half-brain sleepers. Great frigatebird in flight: sleeps in short bursts while flying, often with half the brain, for about 40 minutes a day.; Sleepers on their feet. Horse: her locked leg joints let her doze standing, but she must lie down for REM sleep.; Sleepers on their feet. Mynah on a wire: a tendon closes the toes when the legs bend, so the grip holds all night.; Sleepers on their feet. Elephant matriarch: sleeps about two hours a day, mostly standing, and lies down only every few nights.; Sleepers on their feet. Cow: she dozes on her feet and lies down for her deeper sleep. Not every cow in a herd lies down together.; Sleepers with dream-stage signs. Octopus: in one stage her skin flashes colours and her eyes and arms twitch.; Sleepers with dream-stage signs. Cuttlefish: a cousin of the octopus, reported to show twitching and changing skin patterns in a sleep stage. Fewer studies exist than for the octopus.; Sleepers with dream-stage signs. Baby jumping spider: hangs from a thread at night, and her legs curl and eye tubes move in bursts.; Sleepers with dream-stage signs. Bearded dragon: this lizard switches between two sleep stages about every 80 seconds.; Sleepers who surprised scientists. Upside-down jellyfish: has a net of nerves and no brain in a head, and still passes the tests for sleep.; Sleepers who surprised scientists. Fruit fly: after a night of gentle tapping, she needs a far longer rest the next day.; Sleepers who surprised scientists. Zebra finch: a songbird who replays the pattern of his song in his brain while asleep.; Sleepers who surprised scientists. Little brown bat: sleeps about 20 hours in a day, many times longer than an elephant.
 - **Printable score sheet: Score sheet, to copy by hand: one row for each round, with the starting player and each player's books:** Round 1. Who started, then the number of books for each player.; Round 2. Who started, then the number of books for each player.; Round 3 (with three or four players). Who started, then the books.; Round 4 (with four players). Who started, then the books.; Total books for each player over all the rounds.
 - **g1s1 (8 min)**  
   *Parent does:* Write or cut out the 16 cards from the printed sheet. Shuffle them. Say the four family names aloud together.  
@@ -332,7 +334,7 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
   *Parent does:* Deal the cards and play by the rules. Ask by naming a family. When a book is laid down, read each of its cards aloud.  
   *Parent says:* Name a family and ask a player. If they have none, draw a card.  
   *Child mode:* Ask for a family by name. Hand over cards when you are asked. Lay down four of a family.
-  - Ask: Which family is hardest to collect, and why? (good: Answers vary. A good answer names a family with an odd animal in it.)
+  - Ask: Which family is hardest to collect, and why? (good: Answers vary. A good answer names a family that holds an odd animal.)
 - **g1s3 (5 min)**  
   *Parent does:* When all the rounds are done, add the books and talk. Pick the animal whose way of sleeping you find strangest.  
   *Parent says:* Which animal's trick surprised you most? Why?  
@@ -348,11 +350,11 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
 - **results table:** Morning (1 to 7) | Rule: F for first minute, L for later | Details counted (write 0 if nothing was left) | The one thing I remember best
 - **schedule:** day 1: Evening: make the Dream Notebook and fix the counting rule. (10 min); day 2: Morning 1, F: write in the first minute. (5 min); day 3: Morning 2, L: write after brushing teeth. (7 min); day 4: Morning 3, F. (5 min); day 5: Morning 4, L. (7 min); day 6: Morning 5, F. (5 min); day 7: Morning 6, L. (7 min); day 8: Morning 7, F, then work out the two averages and talk about the result. (25 min)
 - **s1 (10 min)**  
-  *Parent does:* Make the Dream Notebook together on the evening before. Rule the page into a table with seven rows and four columns, as the results table shows. Write the counting rule at the top. One detail is one person or animal, one place, one thing, one colour, one sound, one feeling or one action that your child can name. Each is counted once. Write F beside mornings 1, 3, 5 and 7, and L beside mornings 2, 4 and 6. Put the notebook and pencil on the floor beside the bed.  
+  *Parent does:* Make the Dream Notebook together on the evening before. Rule the page into a table with seven rows and four columns, as the results table shows. Write the counting rule at the top. A detail is any one of these that your child can name: a person or animal, a place, a thing, a colour, a sound, a feeling or an action. Count each detail once. Write F beside mornings 1, 3, 5 and 7, and L beside mornings 2, 4 and 6. Put the notebook and pencil on the floor beside the bed.  
   *Parent says:* Tomorrow we start a test that lasts seven mornings. A dream may still be in your head when you wake. How fast do you think a dream fades? Why do you think so?  
   *Child mode:* Make a table with seven rows. Write the counting rule at the top. Mark F and L down the side. Put the notebook and pencil by your bed.
   - Ask: How fast do you think a dream fades, and why? (good: Any guess with a reason, such as 'I forget my dreams by breakfast'.)
-  - Note: Wake at the usual time. Do not set an earlier alarm, do not wake your child in the night, and do not ask your child to sleep less or more. If your child remembers no dream on fewer than 3 of the 7 mornings, carry on for seven more mornings in the same order, F first. Or do the Fading Picture Test (e2) instead, which does not depend on dreams. If a morning is missed because of travel, a sleepover or illness, skip it and use the same rule the next morning. You need at least 3 F mornings and 2 L mornings with a count to compare.
+  - Note: Wake at the usual time. Do not set an earlier alarm, do not wake your child in the night, and do not ask your child to sleep less or more. If your child remembers a dream on fewer than 3 of the 7 mornings, carry on for seven more mornings in the same order, F first. Or do the Fading Picture Test (e2) instead, which does not depend on dreams. If a morning is missed because of travel, a sleepover or illness, skip it and use the same rule the next morning. You need at least 3 F mornings and 2 L mornings with a dream remembered to compare.
 - **s2 (5 min)**  
   *Parent does:* Morning 1 is an F morning, for the first minute. Your child stays lying down and does not speak. Within the first minute, the child reaches for the notebook on the floor. The child writes or draws everything left of the dream, for up to 3 minutes. If nothing is left, the child writes 0. Then count the details by the rule, with your child, and write the number in the table.  
   *Parent says:* Do not get up yet. Is anything of a dream left? Write or draw it before it goes.  
@@ -405,7 +407,7 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
 - **record:** Write both lists. Count the things remembered for each tray and fill the table. Circle which was higher. Then write one sentence each for what you think, what you saw and why.
 - **results table:** Tray | When the list was written | Things remembered (out of 12)
 - **s1 (5 min)**  
-  *Parent does:* Lay out two trays with 12 things each. Tray A holds a spoon, a key, a comb, a pencil, a bangle and a button. It also holds a bar of soap, a clothes peg, a rubber, a steel cup, a piece of chalk and a rubber band. Tray B holds a lemon, a tea strainer, a small ball, a toy car, a bottle cap and a reel of thread. It also holds a hair clip, a sock, a small steel bowl, a ladle, a bookmark and a hand towel. Cover both. Toss a coin: heads means tray A is written at once, and tails means tray B is. Keep all small things away from any child under 5.  
+  *Parent does:* Lay out two trays with 12 things each. Tray A holds a spoon, a key, a comb, a pencil, a bangle and a button. It also holds a bar of soap, a clothes peg, a rubber, a steel cup, a piece of chalk and a rubber band. Tray B holds a lemon, a tea strainer, a small ball, a toy car, a bottle cap and a reel of thread. Add a hair clip, a sock, a small steel bowl, a ladle, a bookmark and a hand towel. Cover both. Toss a coin: heads means tray A is written at once, and tails means tray B is. Keep all small things away from any child under 5.  
   *Parent says:* We will look at two trays of things. Can you guess how many you will remember, and why?  
   *Child mode:* Lay out the two trays and cover them. Toss the coin to choose which one you write at once.
   - Note: If you have fewer than 24 things, use 8 on each tray and score out of 8. Do not use coins, matches, safety pins or anything with a point.
@@ -437,10 +439,10 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
 ### a1 · Is it sleep? Use the four marks on eight animals (20 min)
 - **record:** Make three piles on the table. Write one reason on each card in your own words. Then circle the card you found hardest.
 - **a1s1 (5 min)**  
-  *Parent does:* Write the four marks on a sheet. One, the animal stays still. Two, they need a louder sound or a stronger touch to respond. Three, they can be woken within seconds. Four, if kept awake, they sleep longer or deeper afterwards. Write these eight scenes, one on each card. A dog ignores a cycle bell but jumps up at a loud call, and sleeps more the day after a night kept awake. A bear in a winter den cannot be woken within seconds. A child lies still with eyes shut and answers at once to a whisper. A fruit fly kept awake by tapping all night rests much longer the next day. A passenger asleep on a bus wakes for one second at each bump and then sleeps on. An octopus is pale and still for a while, then flashes colours while her arms twitch. A cow stands chewing with eyes half shut and flicks an ear when a fly lands. A jellyfish who pulses slowly at night, when nobody has yet tested if they can be woken.  
+  *Parent does:* Write the four marks on a sheet. One, the animal stays still. Two, they need a louder sound or a stronger touch to respond. Three, they can be woken within seconds. Four, if kept awake, they sleep longer or deeper afterwards. Write these eight scenes, one on each card. A dog ignores a cycle bell but jumps up at a loud call. The dog also sleeps more the day after a night kept awake. A ground squirrel in a cold winter burrow, her body cooled right down, cannot be woken within seconds. A child lies still with eyes shut and answers at once to a whisper. A fruit fly kept awake by tapping all night rests much longer the next day. A passenger asleep on a bus wakes for one second at each bump and then sleeps on. An octopus is pale and still for a while, then flashes colours while her arms twitch. A cow stands chewing with eyes half shut and flicks an ear when a fly lands. A jellyfish pulses more slowly at night, and the card does not say if anyone has tested whether she can be woken.  
   *Parent says:* There are four marks that scientists use to say an animal is asleep. Which do you think is the most important? Why?  
   *Child mode:* Write the four marks on a sheet. Write the eight scenes on eight cards.
-  - Note: The answers. Sleep: the dog, the bus passenger, and the fruit fly, who shows the rebound mark. Not sleep: the bear, whose winter rest cannot be ended within seconds, so scientists call it a different state. Also not sleep: the child who answers a whisper, who is resting. Cannot tell yet: the octopus, the cow and the jellyfish, because one scene does not show all four marks. Scientists check with careful tests. The sorting is a way to practise the reasons, and children may defend a different pile if they give a reason.
+  - Note: The answers. Sleep: the dog, the bus passenger, and the fruit fly, who shows the rebound mark. Not sleep: the ground squirrel, whose winter rest cannot be ended within seconds, so scientists call it a different state. Also not sleep: the child who answers a whisper, who is resting. Cannot tell yet: the octopus, the cow and the jellyfish, because one scene does not show all four marks. Scientists check with careful tests. The sorting is a way to practise the reasons, and children may defend a different pile if they give a reason.
 - **a1s2 (10 min)**  
   *Parent does:* Sort the eight cards onto the three sheets. For each card, your child says which marks are shown, which are missing, and what they would test next.  
   *Parent says:* Which marks does this animal show? Which marks are missing? What would you test next?  
@@ -456,7 +458,7 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
 - **record:** Write how many swaps you made without a gap, in each of the three rounds.
 - **a2s1 (5 min)**  
   *Parent does:* Sit at the table. Your child taps a steady beat of about one tap each second with the right hand, while the left hand rests in the lap. After 20 taps, you say 'swap'. Your child swaps hands and keeps the beat without a gap. Do three swaps.  
-  *Parent says:* A dolphin's brain keeps one half asleep and the other half working, and swaps every hour or two. You will swap hands. Do you think it will be easy or hard? Why?  
+  *Parent says:* A dolphin's brain keeps one half asleep and the other half working, and usually swaps sides after an hour or two. You will swap hands. Do you think it will be easy or hard? Why?  
   *Child mode:* Tap one beat each second with one hand. Rest the other hand. Swap when your helper says 'swap'.
   - Note: Use a clock with a seconds hand to keep about one tap a second, or tap to a slow song.
 - **a2s2 (5 min)**  
@@ -533,20 +535,20 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
 ## Challenges
 ### ch1 · A wake-up edge for the road: model a rumble strip (35 min)
 - **problem:** Make a lane edge for a toy road. Someone sitting 1 metre away with eyes shut should be able to tell, from the sound, when a toy car has drifted on to the edge. There is more than one good answer.
-- **your turn:** Design your own warning for the edge of a road. Predict how many times louder you think it will be than a plain edge, test it three times, and write what you found.
+- **your turn:** Design your own warning for the edge of a road. Predict the score (0, 1 or 2) you think it will get, and how it will compare with a plain edge. Test it three times, and write what you found.
 - **constraints:** Use only paper, cardboard, tape and things from home. A grown-up cuts any cardboard.; The same car, ramp and road must be used for every test.; Test each design at least three times.; A second person with eyes shut listens and says if the buzz is heard: 0 for none, 1 for faint, 2 for clear.
 - **general:** Short ridges taped across the edge at even spacing, so each wheel makes a buzz.; Grooves cut into the surface of the edge so the wheel drops slightly.; Raised bumps made of corrugated cardboard.
 - **creative:** Space the ridges closer together at the end of a long road, so the buzz rises to warn that the edge is near.; Mix ridges of two sizes so the sound is a pattern that is hard to ignore.; Add a bright reflective stripe at the edge so a driver sees as well as hears the warning.
 - **ch1s1 (10 min)**  
-  *Parent does:* Roll the car down the ramp so that it drifts on to a plain edge of the road. A helper sits 1 metre away with eyes shut and scores the sound: 0 for none, 1 for faint, 2 for clear. Do this three times and write the scores.  
+  *Parent does:* Set the ramp so that the car leaves it heading a little sideways. Let the car roll on to a plain edge of the road. A helper sits 1 metre away with eyes shut and scores the sound: 0 for none, 1 for faint, 2 for clear. Do this three times and write the scores.  
   *Parent says:* A driver in a microsleep cannot see the edge. How could the road tell the driver?  
   *Child mode:* Roll the car on to a plain edge. Your helper listens with eyes shut and scores the sound.
-  - Note: The plain edge should score 0 or 1. Keep the same ramp height and push for every test. The car must be let go and not pushed.
+  - Note: The plain edge should usually score 0 or 1. Keep the same ramp height and the same release point for every test. The car must be let go and not pushed. A toy car on card can sound faint. If every design scores 0, lay the road on a bare table or a baking tray so that the sound carries, and let the listener sit closer, about 50 centimetres, for all tests.
 - **ch1s2 (15 min) · grown-up needed**  
   *Parent does:* A grown-up cuts or tears strips for ridges. Try the usual designs. Tape short pieces across the edge every 2 centimetres, fold paper into small humps, or stick strips of corrugated cardboard across the edge. Test each design three times with the helper scoring the sound, and write the scores.  
   *Parent says:* Which design gave the loudest buzz? What do you think made it loud?  
   *Child mode:* Make a ridged edge. Test it three times. Your helper scores the sound.
-  - Ask: Which design was loudest, and why do you think so? (good: Closer or taller ridges make more bumps each second, so the buzz is louder.)
+  - Ask: Which design was loudest, and why do you think so? (good: Taller ridges make bigger bumps, so the buzz is louder. Closer ridges make more bumps each second, so the note is higher.)
 - **ch1s3 (10 min)**  
   *Parent does:* Try one creative idea. For example, change the spacing so the buzz has a higher note, make the ridges in two widths, or add stripes of different colours. Test three times and score the sound. Then compare your best design with the plain edge.  
   *Parent says:* Is the best design loud enough for a driver, but not so loud as to frighten? How would you decide?  
@@ -567,11 +569,11 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
 5. (order) Put these in the order they come at the start of a sleep cycle.  
    **Answer:** ['Light sleep', 'Deep sleep', 'REM sleep']. *Why:* A cycle starts with small quick waves, goes down to the big slow waves of deep sleep, and then climbs back up into REM sleep.
 6. (sort) Sort each one by the stage it belongs to.  
-   **Answer:** big slow brain waves → Deep sleep; eyes dart under the lids → REM sleep; most growth hormone is released → Deep sleep; most muscles cannot move → REM sleep; sleepwalking can happen → Deep sleep; the longest and most vivid dreams → REM sleep. *Why:* Deep sleep has the slow waves, the growth hormone and the sleepwalking. REM sleep has the darting eyes, the switched-off muscles and the vivid dreams.
+   **Answer:** big slow brain waves → Deep sleep; eyes dart under the lids → REM sleep; much growth hormone is released → Deep sleep; most muscles cannot move → REM sleep; sleepwalking can happen → Deep sleep; the longest and most vivid dreams → REM sleep. *Why:* Deep sleep has the slow waves, the growth hormone and the sleepwalking. REM sleep has the darting eyes, the switched-off muscles and the vivid dreams.
 7. (write) Pick one idea about why we dream. Say one finding that supports it, and one that does not.  
    **Answer:** Answers vary. A strong answer names an idea, such as memory sorting or practice for danger. It gives a finding that fits and says what the idea cannot explain, such as calm and ordinary dreams.. *Why:* Every idea about dreams fits some findings and leaves some out. Naming both sides is how scientists weigh an idea.
-8. (truefalse) Every cycle of a night holds the same amount of each stage.  
-   **Answer:** False. *Why:* False. Early cycles hold much deep sleep, and later ones hold more REM sleep.
+8. (truefalse) Dreams only happen in REM sleep.  
+   **Answer:** False. *Why:* False. People woken from other stages of sleep also report dreams. These dreams are usually shorter and plainer.
 9. (mcq) A sparrow dozes on a wire all night in a wind. What keeps her toes closed?  
    Options: A tendon that tightens when her legs bend / She grips with effort all night / Sparrows never sleep  
    **Answer:** A tendon that tightens when her legs bend. *Why:* A long tendon pulls the toes shut as the legs bend, so no effort is needed. Birds do sleep, and the grip needs no muscle work.
@@ -609,12 +611,12 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
    **Answer:** The first-minute mornings kept more, but seven mornings is only a hint. *Why:* The averages are 7.5 and 2, so the first-minute mornings kept more. Seven mornings cannot prove the cause. A low count says little about what was dreamt.
 9. (count) On three later mornings a child counted 5, 0 and 4 details. What is the average?  
    **Answer:** 3. *Why:* 5 + 0 + 4 = 9, and 9 ÷ 3 = 3. The 0 counts as a morning.
-10. (truefalse) Scientists have proved that the brain washes itself clean faster in sleep.  
-   **Answer:** False. *Why:* False. A 2013 study in mice said so, and a 2024 study found less clearing in sleep. The question is open again.
+10. (truefalse) A lucid dreamer in a laboratory showed they were dreaming by moving their eyes in a set pattern.  
+   **Answer:** True. *Why:* True. The eyes are free in REM sleep, so the signal reached the machine from inside the dream, and it was the first proof that dreamers can know they dream.
 11. (write) A friend says dreams tell what will happen tomorrow. What evidence would you ask for?  
    **Answer:** Answers vary. A good answer asks for dreams written down before the event. It also asks for a clear rule for what counts as a match, and many dreams, so that chance matches can be counted.. *Why:* A fair test writes the claim down beforehand and counts the misses as well as the hits.
-12. (count) A grown-up sleeps 8 hours. If a fifth of the sleep is REM sleep, how many minutes of REM sleep is that?  
-   **Answer:** 96. *Why:* 8 hours is 480 minutes, and 480 ÷ 5 = 96 minutes.
+12. (count) A wild elephant matriarch sleeps about 2 hours a day. How many hours of sleep is that in one week?  
+   **Answer:** 14. *Why:* 2 hours a day for 7 days is 2 × 7 = 14 hours.
 13. (draw) Draw a graph of one day. Show sleep pressure rising awake and falling asleep. Mark where the body clock says night.  
    **Answer:** Time across the page. A line rising steadily through the waking hours and falling during sleep. A shaded band for the clock's night.. *Why:* Sleep pressure and the body clock are two separate things. Pressure rises and falls with waking and sleep. The clock follows the day.
 14. (perspective) Do animals such as octopuses dream?  
@@ -625,7 +627,7 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
 ### Faulty claims and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A friend says everyone needs exactly eight hours of sleep. What is the best reply?  
    Options: He is right, since doctors say so / Nobody needs sleep / Need changes with age and between people, so ask a doctor  
-   **Answer:** Need changes with age and between people, so ask a doctor. *Why:* Children of nine need about nine to twelve hours. A few people with rare gene changes do well on six. Groups with no electric light sleep six to seven. One number does not fit.
+   **Answer:** Need changes with age and between people, so ask a doctor. *Why:* Children of nine usually sleep about nine to twelve hours, though children differ. A few people with rare gene changes do well on six. Groups with no electric light sleep six to seven. One number does not fit.
 2. (truefalse) A plant that folds her leaves at night has been proved asleep by the tests used for animals.  
    **Answer:** False. *Why:* False. Nobody has shown that a plant is harder to rouse at night. Many scientists call it a daily rhythm in plants.
 3. (mcq) Two scientists disagree about how people slept before electric light. Which would help most?  
@@ -639,15 +641,15 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
    **Answer:** ['Fix the counting rule', 'Alternate F and L mornings for seven mornings', 'Count the details each morning, with 0 for none', 'Compare the averages', 'Say what the test cannot tell']. *Why:* A rule comes first so that counting is steady. The mornings are then done in turn. Only after the numbers exist can they be compared, and the last step is honesty about limits.
 7. (match) Match each situation to what explains it.  
    **Answer:** Strong tea at 6 pm makes it hard to feel sleepy → caffeine sits where adenosine would fit; A traveller is wide awake at night in a new country → the body clock is still on home time; A tired driver is woken by a buzzing road edge → a microsleep; A bright screen close to the eyes late in the evening → melatonin comes later. *Why:* Each situation is a known way that the two sleepy causes, or their chemicals, can be thrown off.
-8. (odd) Which is the odd one out, and why? A dolphin, a duck, a seal in water, a horse.  
-   **Answer:** The horse. The other three sleep with half the brain at a time. A horse locks her leg joints and must lie down for REM sleep.. *Why:* A way of sleeping is tied to what the animal needs. The first three need to stay on watch, and the horse needs to stay standing.
+8. (odd) Which is the odd one out, and why? Berger's brain waves, Aserinsky's darting eyes, Jouvet's muscle switch-off, Freud's hidden wish.  
+   **Answer:** Freud's hidden wish. The other three were measured with machines. A hidden wish in a dream is hard to test.. *Why:* The first three are measurements that anyone can repeat in a laboratory. An idea that cannot be tested is weaker evidence, even when it is famous.
 9. (mcq) A night has 6 cycles of 90 minutes. Someone wakes after 4 hours 30 minutes. How many whole cycles fit?  
    Options: 4 cycles / 3 cycles / 2 cycles  
    **Answer:** 3 cycles. *Why:* 4 hours 30 minutes is 270 minutes, and 270 ÷ 90 = 3. Cycle lengths are averages, so the exact number varies.
 10. (write) Write one question about sleep that nobody can answer yet. How might a scientist begin to test it?  
    **Answer:** Answers vary. A good question is one that no experiment has settled, such as what dreams are for or whether a bare awareness remains in deep sleep. A good answer suggests a first measurement.. *Why:* Asking a question no one can answer is a real skill. A first step is to say what you would measure.
-11. (truefalse) A horse can sleep through the night standing, in every stage of sleep.  
-   **Answer:** False. *Why:* False. A horse can doze standing, but REM sleep switches the muscles off, so she must lie down for it.
+11. (truefalse) Only mammals show sleep rebound after being kept awake.  
+   **Answer:** False. *Why:* False. A fruit fly kept awake by gentle tapping rests much longer the next day, so the rebound mark is found far beyond mammals.
 12. (mcq) A study finds that people who dream about a task do better on it. What can we say?  
    Options: Dreaming caused the improvement / Dreams are useless / The two go together, but dreaming may not be the cause  
    **Answer:** The two go together, but dreaming may not be the cause. *Why:* Two things that go together may both be caused by a third, such as practice. A fair test would have to change dreaming and keep the rest the same.
@@ -655,7 +657,7 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
    **Answer:** A bird on a branch with bent legs, toes curled round the branch, and a long line labelled tendon running behind the leg to the toes.. *Why:* The tendon is stretched across the bent joint and pulls the toes shut, so the bird need not keep a muscle working.
 14. (perspective) Should the night be kept dark in cities for birds, insects and trees, even if bright lights help people feel safer?  
    **Answer:** Answers vary. A strong answer notes that light can be aimed and dimmed, and asks who decides, and whose sleep counts.. *Why:* Both views care about real harms. The lesson shows that darkness is part of the daily rhythm of many living beings, and not an empty gap.
-15. (count) In flight, a frigatebird sleeps about 40 minutes a day. On land, about 12 hours. How many times longer is that?  
+15. (count) A frigatebird sleeps about 40 minutes a day in flight, and 12 hours on land. How many times longer is that?  
    **Answer:** 18. *Why:* 12 hours is 720 minutes, and 720 ÷ 40 = 18 times.
 
 ## Videos
@@ -773,7 +775,7 @@ Clean, Strong and Happy (sci.health.L4): Topic-level song
 - [A notebook for the Dream Notebook](https://www.amazon.in/s?k=notebook+small+ruled) (material): The Fading Dream Test needs a notebook that stays by the bed for seven mornings. About ₹30 to ₹60 at any stationery shop. Used in e1, e2, p1. Staple five sheets of plain paper together, or use the back of an old notebook.
 - [Two pencils, a rubber and coloured pencils](https://www.amazon.in/s?k=colour+pencils+set) (material): For the notebook, the lists and the 24-hour wheels. About ₹40 to ₹100 for a small set. Used in e1, e2, a1, a4, p1. Use any pencil and shade with a crayon or a pen.
 - [Paper tape or masking tape](https://www.amazon.in/s?k=masking+tape) (material): For the ridges on the toy road. About ₹30 to ₹60 a roll. Used in ch1. Fold narrow strips of paper into small humps and glue them, or press thread along the edge with a little flour paste.
-- [A small toy car with free-rolling wheels](https://www.amazon.in/s?k=toy+car+pull+back+small) (material): For the rumble strip challenge, and for the 24-hour test of a toy car. About ₹100 to ₹200. Used in ch1, e2. Use a marble, a round torch cell or a small steel bowl on its side, any object that rolls.
+- [A small toy car with free-rolling wheels](https://www.amazon.in/s?k=toy+car+pull+back+small) (material): For the rumble strip challenge. About ₹100 to ₹200. Used in ch1, e2. Use a marble, a round torch cell or a small steel bowl on its side, any object that rolls.
 - [A corrugated cardboard box](https://www.amazon.in/s?k=corrugated+cardboard+sheets) (material): For the road and the ridges in the challenge. A delivery box costs nothing. Used in ch1. Use thick paper folded in two or three layers.
 - [A small torch](https://www.amazon.in/s?k=small+led+torch) (tool): For the dusk leaf check, with a grown-up. About ₹100 to ₹200. Used in a4. Use the torch on a phone, and never shine it in anyone's eyes.
 - [Printing of the 16 game cards and the worksheets](https://www.amazon.in/s?k=printer+paper+a4) (print): One page for the game cards and about six pages for three worksheets. About ₹2 to ₹10 a page at a print shop. Used in g1, ws-core, ws-stretch, ws-challenge. Write the 16 cards by hand on small pieces of paper, and copy worksheet items into a notebook.

@@ -412,7 +412,7 @@ Paati had already gone in to soak the rice for the morning.
 - **schedule:** day 1: Set up both tumblers, add one drop to each, and look at 1, 5, 15 and 30 minutes. Draw what you see. (42 min); day 2: Look again the next morning, or any time between 8 and 24 hours later. Draw what you see and write what I think, what I saw and why. (13 min)
 - **s1 (8 min) · grown-up needed**  
   *Parent does:* Put the two tumblers side by side on a steady table, away from a fan and out of the sun. Fill one to about 3 centimetres from the top with water that has stood in the room. Fill the other to the same level with warm tap water. A grown-up checks that the warm water is comfortable to touch and not hot. Wait one minute for the water to be still. Draw a table with three columns.  
-  *Parent says:* The two tumblers are the same except for the warmth of the water. Which one do you think will mix faster? Why?  
+  *Parent says:* The two tumblers are the same except for the temperature of the water. Which one do you think will mix faster? Why?  
   *Child mode:* Fill two tumblers to the same level. One has cool water and one has warm. Wait for the water to be still.
   - Note: Use plastic, never glass. The warm water must be only comfortably warm, as warm as a hot bath at most, never hot and never boiling. A grown-up pours it and checks it by touch. Keep the tumblers out of reach of young children. Wait until the water is still before adding colour.
 - **s2 (4 min)**  
@@ -455,7 +455,7 @@ Paati had already gone in to soak the rice for the morning.
   *Parent says:* Is the band different when it is slack? Is it warmer or cooler than before?  
   *Child mode:* Let the band go slack. Touch it to your wrist. Is it warmer or cooler?
   - Ask: Did the stretched band feel warmer or cooler than the slack one? (good: Warmer, though the difference is small.; The stretched band gave out heat.)
-  - Note: You may feel a faint warmth after stretching and a faint cool feeling as the band relaxes. Rubber is made of long tangled molecules. Stretching straightens them, which leaves them fewer arrangements and lower entropy. The lost entropy comes out as heat. If you feel no difference, try a wider band and stretch faster.
+  - Note: You may feel a faint heat after stretching and a faint cool feeling as the band relaxes. Rubber is made of long tangled molecules. Stretching straightens them, which leaves them fewer arrangements and lower entropy. The lost entropy comes out as heat. If you feel no difference, try a wider band and stretch faster.
 - **a1s3 (2 min)**  
   *Parent does:* Say what you think happens inside the rubber, in your own words. Ask your child to draw a tangled string and a straight string.  
   *Parent says:* A tangled string can be tangled in many ways and a straight string only in one. Which has more arrangements?  
