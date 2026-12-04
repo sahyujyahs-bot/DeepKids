@@ -462,51 +462,99 @@
      "items": [
       {
        "f": "1. A pond",
-       "b": "Swimmers can cross: duck, frog, rohu fish, snake."
+       "b": "Swimmers can cross: duck, frog, rohu fish, snake.",
+       "img": {
+        "src": "media/cards/animal-bodies-L2-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2. A dry, dusty road",
-       "b": "Walkers and sliders can cross: duck, frog, snake, crow, gecko, ant, you. Not the fish."
+       "b": "Walkers and sliders can cross: duck, frog, snake, crow, gecko, ant, you. Not the fish.",
+       "img": {
+        "src": "media/cards/animal-bodies-L2-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "3. A tall, smooth wall",
-       "b": "Climbers and fliers can get over: gecko, ant, crow, duck."
+       "b": "Climbers and fliers can get over: gecko, ant, crow, duck.",
+       "img": {
+        "src": "media/cards/animal-bodies-L2-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4. A wide river",
-       "b": "Swimmers and fliers can cross: duck, rohu fish, crow, snake, frog."
+       "b": "Swimmers and fliers can cross: duck, rohu fish, crow, snake, frog.",
+       "img": {
+        "src": "media/cards/animal-bodies-L2-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "5. A tiny crack in the wall",
-       "b": "Only very small bodies fit: ant, gecko."
+       "b": "Only very small bodies fit: ant, gecko.",
+       "img": {
+        "src": "media/cards/animal-bodies-L2-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "6. Up to a high branch",
-       "b": "Climbers and fliers can get there: crow, gecko, ant, snake, you."
+       "b": "Climbers and fliers can get there: crow, gecko, ant, snake, you.",
+       "img": {
+        "src": "media/cards/animal-bodies-L2-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "7. Down to the mud at the bottom of a pond",
-       "b": "Divers can get there: rohu fish, frog, snake."
+       "b": "Divers can get there: rohu fish, frog, snake.",
+       "img": {
+        "src": "media/cards/animal-bodies-L2-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "8. A ditch too wide to step over",
-       "b": "Jumpers and fliers can cross: frog, you, crow, duck."
+       "b": "Jumpers and fliers can cross: frog, you, crow, duck.",
+       "img": {
+        "src": "media/cards/animal-bodies-L2-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "9. High in the sky over the city",
-       "b": "Only fliers can go: crow, duck."
+       "b": "Only fliers can go: crow, duck.",
+       "img": {
+        "src": "media/cards/animal-bodies-L2-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "10. Upside down along a ceiling",
-       "b": "Only grippers can go: gecko, ant."
+       "b": "Only grippers can go: gecko, ant.",
+       "img": {
+        "src": "media/cards/animal-bodies-L2-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "11. The middle of a deep lake",
-       "b": "Strong swimmers can get there: rohu fish, duck."
+       "b": "Strong swimmers can get there: rohu fish, duck.",
+       "img": {
+        "src": "media/cards/animal-bodies-L2-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "12. Inside a narrow pipe",
-       "b": "Long thin bodies and tiny bodies fit: snake, ant, gecko."
+       "b": "Long thin bodies and tiny bodies fit: snake, ant, gecko.",
+       "img": {
+        "src": "media/cards/animal-bodies-L2-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
