@@ -1,14 +1,14 @@
 # Fields: how a magnet and the Earth pull without touching
 `sci.forces.fields.L4`
 
-**Summary.** A magnet lifts a steel clip through the air, through paper and even through your finger. The Earth pulls a dropped lime with nothing joined to it at all. How can one thing move another across a gap? In this lesson you hold a clip in mid-air on a thread, test what can and cannot get in the way, and meet the idea of a field. Then you follow fields outwards: to turtles who read the Earth's magnetism, to ripples of gravity that crossed 13 crore years of space, and to the question of what a field really is.
+**Summary.** A magnet lifts a steel clip through the air, through paper and even through your finger. The Earth pulls a dropped lime with nothing joined to it at all, so how can one thing move another across a gap? You hold a clip in mid-air on a thread, test what gets in the way, and meet the idea of a field. After that you meet turtles who read the Earth's magnetism, and ripples of gravity that crossed 13 crore light years. Last comes the question of what a field really is.
 
-**Intro.** *Hold a spoon over the floor and let go. Before it fell, what was touching the spoon to pull it down?* Most pushes and pulls need touch. You push a door with your hand, and a rope pulls a bucket. But nothing joins the falling spoon to the Earth, and nothing joins a steel clip to a magnet held above it. For hundreds of years this puzzled the best thinkers, and Isaac Newton himself called it absurd. The answer people built is called a field. Today you will test a magnet's pull across a gap, and then ask what fills that gap.
+**Intro.** *Hold a spoon over the floor and let go. Before it fell, what was touching the spoon to pull it down?* Most pushes and pulls need touch. You push a door with your hand, and a rope pulls a bucket. But nothing joins the falling spoon to the Earth, and nothing joins a steel clip to a magnet held above it. For hundreds of years this puzzled the best thinkers, and Isaac Newton himself called it absurd. The answer people built is called a field. Today you will test a magnet's pull across a gap, and then ask what fills that gap. If you have met magnet poles and field lines before, here you use them for a bigger question: does gravity work the same way?
 
 ## Learning outcomes
 0. I can name three forces that act across a gap: the magnetic force, the electric force and gravity.
 1. I can show that a magnet's pull grows weaker with distance, and that paper, cloth and my finger do not stop it.
-2. I can say what a field is: a map that tells, for each point in space, which way and how hard a thing placed there would be pulled.
+2. I can say what a field is. It is a map of the pull: for each point in space, it tells which way and how hard a thing placed there would be pulled.
 3. I can describe the Earth's magnetic field and its gravity field, and give a number for each.
 4. I can explain how we know that a change in a field takes time to travel.
 5. I can name living beings who sense magnetic or electric fields, and say what is still unknown about how they do it.
@@ -60,6 +60,7 @@
 - **Molecule**: Two or more atoms joined together, such as the two hydrogen atoms and one oxygen atom of water. *e.g.* The bacteria that follow the Earth's field make tiny chains of magnetic crystals.
 - **Radiation**: Energy that travels out from something, as light, radio waves or fast particles. *e.g.* Satellites that pass over the South Atlantic are hit by more radiation from space.
 - **Model**: A picture, a rule or a set of sums that we use to explain something and make predictions. *e.g.* A field line drawing is a model of the field. It helps us predict where a clip will go.
+- **Galaxy**: A huge family of billions of stars held together by gravity. Our own galaxy is called the Milky Way. *e.g.* On a very dark night, far from city lights, the pale band across the sky is our own galaxy seen from the inside.
 
 ## Explanations
 ### A magnet moves a steel clip without touching it · *defined*
@@ -72,7 +73,7 @@ Tie a steel paper clip to a thread and tape the thread to a table. Hold a magnet
 ### Three forces work across a gap: magnetic, electric and gravity · *defined*
 **Definition:** The magnetic force, the electric force and gravity all act without contact. Gravity is the attraction between any two things that have mass.
 
-The magnet is not alone. Rub a plastic comb on dry hair and hold the comb near scraps of paper. The scraps jump up to the comb before the comb touches them. That is the electric force. Now drop a lime. The Earth pulls the lime down, and no string joins them. That is gravity, the attraction between things that have mass. Mass is the amount of matter in a thing. So three forces of everyday life cross empty-looking space. A magnet attracts only a few materials, such as iron and steel. Gravity attracts everything.
+The magnet is not alone. Rub a plastic comb on dry hair and hold the comb near scraps of paper. The scraps jump up to the comb before the comb touches them. That is the electric force. Now drop a lime. The Earth pulls the lime down, and no string joins them. That is gravity. Mass is the amount of matter in a thing. So three forces of everyday life cross empty-looking space. A magnet attracts only a few materials, such as iron and steel. Gravity attracts everything.
 - e.g. A rubbed balloon sticks to a wall, held by the electric force.
 - e.g. The Earth's gravity holds the Moon, about 3,84,000 kilometres away.
 - e.g. The Sun's gravity holds the Earth from about 15 crore kilometres away.
@@ -89,13 +90,13 @@ Lift the magnet slowly away from the hanging clip. At some height the clip drops
 Slide a sheet of paper into the gap under the magnet. The clip stays up. Try cloth, a plastic lid, a leaf, your finger. The clip still stays up. Now slide in a steel lid or a steel spoon. Often the clip drops. Steel does not swallow the pull. It gathers the pull into itself and leads it away from the clip. Gravity is stricter still. Nobody has found any material that weakens gravity behind it. You weigh the same under a concrete roof, under water and in a deep mine, apart from tiny changes that come from the rock around you.
 - e.g. A magnet can move a steel pin at the bottom of a plastic tumbler of water.
 - e.g. Engineers wrap delicate instruments in a nickel and iron metal to guide magnetic pulls around them.
-- e.g. During a total solar eclipse the Moon stands between the Sun and us, and careful tests have found no drop in the Sun's pull on the Earth.
+- e.g. In a total solar eclipse the Moon stands between the Sun and us. Gravity meters used then have shown no sign that the Moon blocks the Sun's pull.
 ### Many languages named the magnet 'the stone that loves' · *defined*
 **Definition:** A lodestone is a natural rock that is a magnet. People in many lands knew lodestones more than two thousand years ago and explained their pull in different ways.
 
 People met this puzzle long ago, through a black rock called lodestone, which attracts iron. In Sanskrit one name for it is ayaskanta, which means 'beloved of iron'. An old Chinese name means 'loving stone'. The French word for a magnet, aimant, also means 'loving'. The Greek thinker Thales, about 600 BCE, is reported to have said that the stone has a soul, because the stone moves iron. In India, the Vaisheshika thinkers listed the needle's move towards the lodestone among things caused by adrishta. Adrishta means 'the unseen'. They were honest: they named the cause as not yet seen.
 - e.g. The Tamil word for a magnet, kaantham, comes from the same root as the Sanskrit name.
-- e.g. In China, Shen Kuo wrote in about 1088 CE that a needle rubbed with lodestone points south, and that it points a little away from true south.
+- e.g. In China, Shen Kuo wrote in about 1088 CE that a needle rubbed with lodestone points south. He also noticed that it points a little away from true south.
 - **Thales of Miletus, about 600 BCE, as reported later by Aristotle:** Whatever moves another thing by itself must be alive in some way. So the lodestone has a soul.
 - **The Vaisheshika school of India, in the Vaisheshika Sutra:** Some motions have causes we can see, like a hand throwing. The needle's motion towards the lodestone has a cause that is real but unseen.
 - **William Gilbert, in his book 'On the Magnet', in 1600:** Stop guessing and test. He shaped lodestone into a small ball, moved a compass needle over it, and showed that the whole Earth acts as one great magnet.
@@ -114,14 +115,14 @@ In 1687 Isaac Newton published a rule for gravity that matched falling apples, t
 - **René Descartes, in the 1640s:** Empty space cannot exist. Space is full of unseen matter that swirls like water, and these whirlpools carry the planets round. Every push is by touch.
 - **Gottfried Leibniz, about 1715:** A pull across nothing is a return to magic. A real explanation must show what passes between the two things.
 - **Isaac Newton, in the second edition of his 'Principia', 1713:** The rule describes how gravity acts, and it agrees with the sky. He had not found the cause, and he would not invent one.
-### A field is a map of the pull at every point in space · *idea*
+### A field is a map of the pull at every point in space · *defined*
 **Definition:** A field gives, for each point in space, the direction and the strength of the force that a small test thing would feel if placed there.
 
-Michael Faraday, a bookbinder's apprentice in London who became a great experimenter, offered a new picture in the 1830s and 1840s. A magnet changes the space around itself. At every point near the magnet, the space carries a direction and a strength. A clip placed at that point feels a pull that way, that hard. Faraday called this condition of space a field. So the magnet does not reach out to the far clip. The magnet makes a field, and the clip meets the field where the clip is. The word 'field' is used with confidence, yet science has no final answer to what a field is made of, or whether it is made of anything.
+Michael Faraday, a bookbinder's apprentice in London who became a great experimenter, offered a new picture in the 1830s and 1840s. A magnet changes the space around itself. At every point near the magnet, the space carries a direction and a strength. A clip placed at that point feels a pull that way, that hard. Faraday called this condition of space a field. So the magnet does not reach out to the far clip. The magnet makes a field, and the clip meets the field where the clip is. Physicists use the word 'field' with confidence. Yet science has no final answer to what a field is made of, or whether it is made of anything.
 - e.g. A weather map of wind is a field too: at each place there is a wind direction and a wind speed.
 - e.g. Around a bar magnet, the field at a spot 1 cm from an end is far stronger than at a spot 5 cm away.
 - **Michael Faraday, from the 1830s:** The field is a real state of space. He trusted this because he could see iron filings arrange themselves along curved lines, and because the curves made correct predictions.
-- **Many mathematicians of Faraday's time, such as George Airy:** The curved lines are a vague picture. Newton-style sums of pulls between distant points give exact answers and need no such thing in between.
+- **Many mathematicians of Faraday's time, such as Wilhelm Weber:** The curved lines are a vague picture. Newton-style sums of pulls between distant points give exact answers and need no such thing in between.
 ### Field lines are a drawing of the field, and the drawing has limits · *defined*
 **Definition:** A field line is a curve drawn so that, at every point on it, it runs along the direction of the field. Where the lines are drawn close together, the field is strong.
 
@@ -131,12 +132,12 @@ Scatter iron filings on a card over a magnet and tap the card. The filings line 
 ### The Earth has a magnetic field, made deep inside, and it slowly moves · *defined*
 **Definition:** The Earth acts as a huge, weak magnet. Its magnetic field is made by liquid iron moving in the outer core, and it reaches far out into space.
 
-A compass needle is a small magnet that is free to turn. Anywhere on Earth, the needle turns to line up with the Earth's magnetic field. This field is made about 3,000 kilometres under your feet, where liquid iron flows in the Earth's outer core. At the surface the field is weak, about a hundred times weaker than the field at the face of a fridge magnet. It is also restless. The north magnetic pole has been drifting from Canada towards Siberia by tens of kilometres a year. Old lava holds a record of the field. It shows that the field has flipped many times, north for south. The last full flip was about 7.8 lakh years ago.
+A compass needle is a small magnet that is free to turn. Anywhere on Earth, the needle turns to line up with the Earth's magnetic field. This field is made about 3,000 kilometres under your feet, where liquid iron flows in the Earth's outer core. At the surface the field is weak, about a hundred times weaker than the field at the face of a fridge magnet. It is also restless. The north magnetic pole has been drifting from Canada towards Siberia by tens of kilometres a year. Old lava holds a record of the field. It shows that the field has flipped many times, north for south. The last full flip was about 7.7 lakh years ago.
 - e.g. India has measured the Earth's magnetic field for over 180 years, first at Colaba in Mumbai and later at Alibag nearby.
 - e.g. The Earth's field turns aside most of the solar wind, a stream of charged particles from the Sun. Where particles do reach the air near the poles, the sky glows. These glows are called auroras.
 - e.g. In May 2024, during a strong solar storm, a red glow of this kind was photographed from Hanle in Ladakh.
 ### Turtles, birds and bacteria sense the Earth's magnetic field · *debated*
-**Definition:** Magnetoreception is the sensing of magnetic fields by a living being. Many animals and some bacteria have it. How most animals do it is still argued.
+**Definition:** Magnetoreception is the sensing of magnetic fields by a living being. Many animals and some bacteria have this sense. How most animals do it is still argued.
 
 People need a compass to sense the Earth's field. Many other beings sense the field with their own bodies. Young sea turtles, tested in tanks ringed with wire coils, change their swimming direction when the field around them is changed. Robins in a cage hop towards their travel direction, and turn when the field is turned. Some bacteria grow a chain of tiny magnetic crystals inside their one-celled bodies and swim along the field lines. For the bacteria the working is clear. For birds and turtles, scientists agree that they sense the field, and disagree on the sensor.
 - e.g. Salvatore Bellini in Italy described magnet-following bacteria in 1963, but his report was not widely published. Richard Blakemore found them again in 1975 and is usually given the credit.
@@ -149,7 +150,7 @@ People need a compass to sense the Earth's field. Many other beings sense the fi
 
 The field idea works for gravity too. Around the Earth, every point has a direction, towards the centre of the Earth, and a strength. A newton is the unit of force. Near the ground, the field pulls each kilogram with about 9.8 newtons. On the Moon's surface, the Moon's field pulls each kilogram with about 1.6 newtons. The Earth's field is slightly uneven, because rock is not spread evenly inside. Satellites have mapped these bumps and dips. The deepest dip on the whole planet lies in the Indian Ocean, south of Sri Lanka. There the sea surface sits about 100 metres lower than the average shape of the Earth.
 - e.g. You weigh very slightly less in Kanyakumari than in Delhi. This is partly because the spinning Earth bulges at the equator, and partly because of what lies below.
-- e.g. In 2023 Debanjan Pal and Attreyee Ghosh, at the Indian Institute of Science in Bengaluru, proposed that hot, light rock rising under the ocean floor causes the Indian Ocean dip.
+- e.g. In 2023 two scientists at the Indian Institute of Science in Bengaluru, Debanjan Pal and Attreyee Ghosh, proposed a cause. They say that hot, light rock rising under the ocean floor makes the Indian Ocean dip.
 - e.g. Geologists carry very exact gravity meters over the land to find dense ores and hidden hollows underground.
 ### A moving electric charge makes a magnetic field, so the two fields are linked · *defined*
 **Definition:** Electric fields and magnetic fields are linked. A flow of electric charge makes a magnetic field, and a changing magnetic field makes an electric field.
@@ -175,19 +176,19 @@ Newton's rule had gravity acting at once across any distance. The field picture 
 A field cannot be seen or held. We only ever see what a clip, a compass or a detector does. So is the field there when no clip is? Most physicists say yes, for two reasons. A field carries energy from place to place. And a ripple in it keeps travelling after its source has gone. Light from stars that died long ago still reaches us. A smaller group has shown that the sums can be done another way, with particles acting on each other directly across space and time. Both ways give the same answers to every test done so far.
 - e.g. Sunlight warms your arm. The energy left the Sun 8 minutes earlier, and in between it was nowhere except in the field.
 - e.g. A radio message sent to a spacecraft keeps travelling even if the transmitter is switched off a second later.
-- **James Clerk Maxwell and, later, Albert Einstein:** The field is as real as a stone. It holds energy, pushes on things, and takes time to change. Einstein wrote that the field became, for the modern physicist, as real as the chair he sat on.
+- **James Clerk Maxwell and, later, Albert Einstein:** The field is as real as a stone. It holds energy, pushes on things, and takes time to change. Einstein agreed, and treated the field as a real thing in its own right.
 - **John Wheeler and Richard Feynman, in papers of 1945 and 1949:** Electric charges can be described as acting on one another directly, with a delay, and no separate field at all. The field is then book-keeping for what charges do to charges.
 - **Philosophers of science who call themselves instrumentalists:** A theory is a tool for predicting what instruments will read. Asking whether the field is 'really there' goes beyond what any test can settle.
-### Einstein described gravity as the shape of space and time · *idea*
+### Einstein described gravity as the shape of space and time · *defined*
 **Definition:** In Einstein's general theory of relativity, mass bends space and time, and things move along the straightest paths they can in that bent space and time. Science has no final answer to what gravity is.
 
 In 1915 Albert Einstein gave gravity a field of a new kind. In his theory the field is the shape of space and time themselves. The Sun's mass bends the space and time around it. The Earth then follows the straightest path it can through that bent region, and the path closes into an orbit. The theory predicted that starlight passing near the Sun would bend by a certain small angle. In 1919, during a solar eclipse, teams led by Arthur Eddington and Frank Dyson measured the bend. Their result agreed with Einstein's number. Still, nobody knows why mass bends space and time, or what space and time are made of.
-- e.g. Clocks on navigation satellites run a little faster than clocks on the ground, because gravity is weaker up there. The satellites must correct for this, or your map position would drift by kilometres in a day.
+- e.g. Clocks on navigation satellites run a little faster than clocks on the ground, because gravity is weaker up there. Satellites must correct for this. Without the correction, your map position would drift by kilometres in a day.
 - e.g. A rubber sheet with a heavy ball in the middle is a common picture of this idea. The picture is flawed, because it uses real gravity to pull the ball down into the sheet.
 - **Isaac Newton's picture, still used to send spacecraft to the Moon and Mars:** Gravity is a force between masses. It is simple, and accurate enough for almost every engineering task.
 - **Albert Einstein's general relativity, 1915:** Gravity is the bending of space and time. A falling thing is not being pulled. It is following the straightest path available.
 - **Physicists working on quantum gravity, such as Abhay Ashtekar:** Space and time may themselves be built of tiny pieces. If so, the smooth bending in Einstein's theory is an average, as a smooth cloth is an average over its threads. No experiment has yet shown this.
-### In modern physics, particles themselves are ripples in fields · *idea*
+### In modern physics, particles themselves are ripples in fields · *debated*
 **Definition:** Quantum field theory describes each kind of particle as a ripple in a field that fills all of space. It is the most exactly tested theory in science, and what the fields are is not known.
 
 Physics in the last hundred years turned the old picture round. At first, the field was a helper that carried forces between solid particles. In today's best theory, called quantum field theory, the fields come first. There is one electron field, filling all of space. Each electron is a small ripple in it. This explains a strange fact: every electron ever measured is exactly like every other. In 2012, at the CERN laboratory near Geneva, physicists found a ripple in one more field, the Higgs field. Teams from India helped to build the detectors. What a field is, underneath, the theory does not say.
@@ -211,12 +212,12 @@ Once a field can be made and measured, it can be put to work. A maglev train has
 
 ## Mostly agreed
 - The Earth's magnetic field has been getting weaker for as long as it has been measured carefully. *How we know:* Records from observatories and ships since the 1840s show that the main part of the field has lost roughly a tenth of its strength. A weak patch over the South Atlantic is growing, and satellites passing through it are hit by more radiation. Whether this leads to a flip is not known.
-- Gravity pulls on light. *How we know:* In the 1919 eclipse measurements, stars seen close to the darkened Sun appeared shifted outward by about the amount Einstein predicted. Today astronomers photograph far galaxies whose light is bent into arcs and rings by nearer galaxies.
+- Heavy things bend the path of light that passes them. *How we know:* Astronomers photograph far galaxies whose light is bent into arcs and rings by a nearer, heavy galaxy. The shapes match what Einstein's theory says such a galaxy should do. The first test, in 1919, measured the small shift of stars seen near the Sun in an eclipse.
 - A magnetic field can turn the path of a moving charged particle, but it cannot speed that particle up or slow it down. *How we know:* In particle accelerators, including the Indus rings at Indore, magnets steer the beam round the ring. The speeding up is done by electric fields in separate sections.
-- Some rocks keep a record of the direction of the Earth's field at the time they cooled. *How we know:* Lava holds tiny magnetic grains that freeze in line with the field as the lava hardens. The stacked lava flows of the Deccan, and the striped sea floor on each side of the mid-ocean ridges, show the field pointing north in some layers and south in others.
+- The Moon's pull on the Earth is a little stronger on the near side than on the far side, and the difference lifts the sea. *How we know:* A harbour tide table for Mumbai lists two high tides a day, with times worked out from where the Moon is. The sums use the rule that gravity weakens with distance. The sea on the Moon's side is pulled a little harder than the Earth's middle, and the sea on the far side a little less. The Sun adds a smaller share.
 
 ## How we found out
-**William Gilbert, Isaac Newton, Hans Christian Ørsted, Michael Faraday, James Clerk Maxwell, Heinrich Hertz, Jagadish Chandra Bose, 1600 to 1895.** For most of history, people explained the lodestone's pull by a soul, a sympathy or an unseen cause. That fitted what they saw: the stone acted with nothing in between. In 1600 William Gilbert, in England, tested the stone with small needles and showed that the Earth itself is a magnet. In 1687 Newton's rule for gravity worked so well that most scientists accepted a pull across nothing, though Newton did not. In 1820 Hans Christian Ørsted saw an electric current turn a compass needle. Michael Faraday, who had left school at thirteen and knew little mathematics, then spent years mapping the space around magnets and wires. He argued that the space itself is changed, and called this a field. Many trained mathematicians thought his lines too vague. James Clerk Maxwell took them seriously and turned them into equations in 1865. The equations predicted waves, and in the 1880s Heinrich Hertz made them. In 1895 Jagadish Chandra Bose, in Kolkata, made very short waves and sent them through walls. After that, the field could no longer be treated as only a drawing.  
+**William Gilbert, Isaac Newton, Hans Christian Ørsted, Michael Faraday, James Clerk Maxwell, Heinrich Hertz, Jagadish Chandra Bose, 1600 to 1895.** For most of history, people explained the lodestone's pull by a soul, a sympathy or an unseen cause. That fitted what they saw: the stone acted with nothing in between. In 1600 William Gilbert, in England, tested the stone with small needles and showed that the Earth itself is a magnet. In 1687 Newton's rule for gravity worked so well that most scientists accepted a pull across nothing, though Newton did not. In 1820 Hans Christian Ørsted saw an electric current turn a compass needle. Michael Faraday, who had little schooling and knew little mathematics, then spent years mapping the space around magnets and wires. He argued that the space itself is changed, and called this a field. Many trained mathematicians thought his lines too vague. James Clerk Maxwell took them seriously and turned them into equations in 1865. The equations predicted waves, and in the 1880s Heinrich Hertz made them. In 1895 Jagadish Chandra Bose, in Kolkata, made very short waves and sent them through walls. After that, the field could no longer be treated as only a drawing.  
 *What people believed before:* A magnet or the Earth acts directly on a distant thing, at once, with nothing in the space between them.
 
 ## Challenging perspectives
@@ -224,7 +225,7 @@ Once a field can be made and measured, it can be put to work. A maglev train has
   For: He reported that small objects hung above his spinning, very cold disc lost up to about two per cent of their weight.  
   Against: Several laboratories, including a team funded by NASA, tried to repeat the test and found no change in weight. No accepted theory allows a gravity shield.
 - **Birds sense the Earth's field through a chemical step in the eye that depends on quantum physics.** (Klaus Schulten in 1978, and Henrik Mouritsen and Peter Hore in work published in 2021; *debated*)  
-  For: The molecule cryptochrome from a robin's eye responds to weak magnetic fields in the laboratory. Radio noise of certain frequencies confuses caged robins, which fits this idea and does not fit a simple crystal compass.  
+  For: The molecule cryptochrome, taken from a robin's eye, responds to weak magnetic fields in the laboratory. Radio noise of certain frequencies confuses caged robins. That fits this idea, and it does not fit a simple crystal compass.  
   Against: Nobody has yet followed the signal from this molecule to the bird's brain. The magnetic crystals found in animals may also play a part.
 - **Gravity is not a basic force. It arises from something deeper, in the way that heat arises from moving particles.** (Erik Verlinde in 2010, building on work by Ted Jacobson in 1995; *minority*)  
   For: Einstein's equations can be derived from ideas about heat and information. That would explain why gravity has resisted being joined to quantum physics.  
@@ -237,22 +238,22 @@ Once a field can be made and measured, it can be put to work. A maglev train has
 You have held a clip in the air with a magnet and learnt to describe the space around the magnet as a field. Now we ask what a field tells us about ourselves and the world.
 
 **Deep truth.** In Clip on a Leash, the clip strained towards the magnet across a gap of air. Paper, cloth and your own finger passed through that gap, and the clip stayed up. Take the clip away, and any clip you put at that spot is pulled the same way, just as hard. So each point of the gap already has a direction and a strength before anything is placed there. A space that looks empty can have a state of its own.  
-*Habit it breaks:* We call the space between things 'nothing' or 'a gap'. We speak as if only the things count, and the space between them is a blank that keeps them apart. The test shows that the space near a magnet can be described point by point, and that what happens to the clip depends on the state of the place where the clip is.  
+*Habit it breaks:* We call the space between things 'nothing' or 'a gap'. We speak as if only the things count, and the space between them is a blank that keeps them apart. In the test, the space near the magnet could be described point by point. What happened to the clip depended on the state of the place where the clip was.  
 *Evidence:* The clip stayed up when paper, cloth and a finger were slid through the gap. A clip placed at the same spot was pulled the same way every time. When the magnet was moved, the pull at that spot changed.
 
-- *who am i:* Your heart makes a magnetic field and your whole body makes a gravity field. Both spread out past your skin, growing weaker and never quite reaching zero. So the edge you call your skin is one edge among several. Part of what you are reaches the wall, the street and the Moon.
+- *who am i:* Your heart makes a magnetic field and your whole body makes a gravity field. Both spread out past your skin, growing weaker and never quite reaching zero. So your skin is one edge among several that you could name. In this sense a faint part of you reaches the wall, the street and the Moon.
 - *what is life:* A turtle, a robin and a bacterium each read the Earth's magnetic field with their own bodies. A shark reads the electric field of a hidden fish. Living beings do not sit in empty space. They are tuned to fields that fill it, and each kind of being reads a different part.
-- *what is this world:* The best theory we have says that an electron is a ripple in a field that fills all of space. If that is right, the clip, the magnet and the gap between them are made of the same fields. The world is then less like separate things set in emptiness, and more like one sheet of water with many ripples.
+- *what is this world:* The best theory we have says that an electron is a ripple in a field that fills all of space. If that is right, the clip, the magnet and the gap between them are made of the same fields. The world is then less like separate things set in emptiness. It is more like one sheet of water with many ripples.
 
-The puzzle began as a gap: how can one thing act on another that it does not touch? The answer physics found was that the gap is not a blank. A field is there, with a state at every point, and the clip meets the field where the clip is. Followed further, the same idea says the clip and the magnet are themselves patterns in fields. So the line between a thing and the space around it becomes hard to draw. Consciousness is the ground from which every field and every ripple arises, and the magnet, the gap and the one who watches are that ground in three forms. Most physicists do not take this last step, and their view is given below.
+The puzzle began as a gap: how can one thing act on another that it does not touch? The answer physics found was that the gap is not a blank. A field is there, with a state at every point, and the clip meets the field where the clip is. Followed further, the same idea says the clip and the magnet are themselves patterns in fields. So the line between a thing and the space around it becomes hard to draw. Some Upanishad teachers say that consciousness is the ground of everything. On that view every field and ripple arises from it, and the magnet, the gap and the one who watches are that ground in three forms. Most physicists do not take this last step, and their view is given below.
 
 - **Chandogya Upanishad, in the teaching of Uddalaka Aruni to his son Shvetaketu, the lesson of the salt in water:** Uddalaka asks his son to put salt in water and to bring it back the next day. The salt cannot be found. Yet the water tastes of salt at the top, in the middle and at the bottom. What cannot be seen, he says, can still be present everywhere. (The sage is speaking of the ground of all things, and not of a magnet. The lesson's science has the same shape in a small way. The field cannot be seen, and a test at any point finds it there.)
 - **Brihadaranyaka Upanishad, in the questions that Gargi Vachaknavi puts to Yajnavalkya:** Gargi, a woman philosopher at King Janaka's court, asks what each thing is woven upon, as cloth is woven on threads. Step by step she reaches space, and then asks what space itself is woven upon. (Physics has reached her question by its own road. It describes matter as ripples in fields that fill space, and it cannot yet say what the fields, or space, are made of.)
 - **Tao Te Ching, the chapter on the wheel, the pot and the room:** Thirty spokes meet at a hub, and the hole at the centre makes the wheel useful. Clay is shaped into a pot, and the hollow makes the pot useful. What is there gives a thing its form. What is not there gives a thing its use. (Laozi points to the gap as the working part. In the test, everything that mattered happened in the gap between the magnet and the clip.)
 - Science (settled): Changes in the electromagnetic field and in the gravity field take time to travel, and fields carry energy across space where no matter is present.
 - Science (open): In quantum field theory, every particle of matter is a ripple in a field that fills all of space. The theory is tested to great accuracy. What the fields themselves are is unknown.
-- Other view, Most working physicists, and philosophers who hold that only physical things exist: A field is a physical thing or a mathematical tool, described fully by its equations. Nothing in those equations mentions awareness, and nothing needs it. The feeling that a filled space points to a deeper unity is a human response to a beautiful theory, and it is not evidence.
-- Practice, What passes through this spot (3 min): Sit still and hold one hand out, palm up. Look at the air just above your palm. Breathe out slowly. Now name, one at a time, what is passing through that small space: light from the window, the pull of the Earth, the Earth's magnetic field, radio waves carrying calls. After each one, take one slow breath. At the end, close your hand gently, and open it again.
+- Other view, Most working physicists, and philosophers who hold that only physical things exist: A field is a physical thing or a mathematical tool, and its equations describe it fully. Nothing in those equations mentions awareness, and nothing needs it. The feeling that a filled space points to a deeper unity is a human response to a beautiful theory. It is not evidence.
+- Practice, What passes through this spot (3 min): Sit still and hold one hand out, palm up. Look at the air just above your palm. Breathe out slowly. Now name, one at a time, what is passing through that small space. Light from the window. The pull of the Earth. The Earth's magnetic field. Radio waves carrying calls. After each one, take one slow breath. At the end, close your hand gently, and open it again.
 - Ask: If the space around you has a state at every point, is there any place that is truly empty?
 - Ask: Your gravity field reaches the Moon. Does that make the Moon a little bit part of you, or you a little bit part of the Moon?
 - Ask: A clip, a compass, a turtle and a satellite each find the field in their own way. What do you think the field is when nobody and nothing is finding it?
@@ -325,7 +326,7 @@ The wave came, and the last one was gone.
 ## Games
 ### g1 · Pull Poker: a card game about the strength of the gravity field (20 min)
 - **rules:** Deal 5 place cards to each player. Hold them so others cannot see. Shuffle the 6 rule cards face down.; Round: turn over the top rule card. Each player puts one place card face down, then everyone turns them over together.; The card that fits the rule best wins the round, and its player scores 1. If two cards fit equally well, nobody scores that round.; Play 5 rounds. The 6th rule card is not used. The player with the most points wins. If there is a tie, those players share the win.; Everyone has the same 5 rounds to play, so nobody can get stuck. Cards played are out of the game.
-- **Printable cards: 24 place cards:** Surface of the Sun: roughly 274 newtons on each kilogram.; Cloud tops of Jupiter: about 24.8 newtons on each kilogram.; Cloud tops of Neptune: about 11.2 newtons on each kilogram.; Cloud tops of Saturn: about 10.4 newtons on each kilogram.; Standing on the ground in your street: about 9.8 newtons on each kilogram.; The Earth's pull 100 kilometres up: about 9.5 newtons on each kilogram.; Surface of Venus: about 8.9 newtons on each kilogram.; The space station, about 400 kilometres up: about 8.7 newtons on each kilogram.; The Earth's pull 1,000 kilometres up: about 7.3 newtons on each kilogram.; Surface of Mars: about 3.7 newtons on each kilogram.; The Earth's pull 5,000 kilometres up: about 3.1 newtons on each kilogram.; The Earth's pull as far above the ground as the Earth is wide on one side (6,371 kilometres up): about 2.45 newtons on each kilogram.; Surface of Io, a moon of Jupiter: about 1.8 newtons on each kilogram.; Surface of our Moon: about 1.6 newtons on each kilogram.; The Earth's pull 10,000 kilometres up: about 1.5 newtons on each kilogram.; Surface of Titan, a moon of Saturn: about 1.35 newtons on each kilogram.; The Earth's pull 12,742 kilometres up: about 1.1 newtons on each kilogram.; Surface of Pluto: about 0.62 newtons on each kilogram.; The Earth's pull where the GPS satellites fly (about 20,000 kilometres up): about 0.56 newtons on each kilogram.; Surface of Ceres, a small world in the asteroid belt: about 0.28 newtons on each kilogram.; The Earth's pull where television satellites hang (about 36,000 kilometres up): about 0.22 newtons on each kilogram.; Surface of Enceladus, a small moon of Saturn: about 0.11 newtons on each kilogram.; The Sun's pull on each kilogram at the Earth's distance: about 0.006 newtons.; The Earth's pull on each kilogram at the Moon's distance: about 0.0027 newtons.
+- **Printable cards: 24 place cards:** Surface of the Sun: roughly 274 newtons on each kilogram.; Cloud tops of Jupiter: about 24.8 newtons on each kilogram.; Cloud tops of Neptune: about 11.2 newtons on each kilogram.; Cloud tops of Saturn: about 10.4 newtons on each kilogram.; Standing on the ground in your street: about 9.8 newtons on each kilogram.; The Earth's pull 100 kilometres up: about 9.5 newtons on each kilogram.; Surface of Venus: about 8.9 newtons on each kilogram.; The space station, about 400 kilometres up: about 8.7 newtons on each kilogram.; The Earth's pull 1,000 kilometres up: about 7.3 newtons on each kilogram.; Surface of Mars: about 3.7 newtons on each kilogram.; The Earth's pull 5,000 kilometres up: about 3.1 newtons on each kilogram.; The Earth's pull 6,371 kilometres up, one Earth radius above the ground: about 2.45 newtons on each kilogram.; Surface of Io, a moon of Jupiter: about 1.8 newtons on each kilogram.; Surface of our Moon: about 1.6 newtons on each kilogram.; The Earth's pull 10,000 kilometres up: about 1.5 newtons on each kilogram.; Surface of Titan, a moon of Saturn: about 1.35 newtons on each kilogram.; The Earth's pull 12,742 kilometres up, one Earth width above the ground: about 1.1 newtons on each kilogram.; Surface of Pluto: about 0.62 newtons on each kilogram.; The Earth's pull where the GPS satellites fly (about 20,000 kilometres up): about 0.56 newtons on each kilogram.; Surface of Ceres, a small world in the asteroid belt: about 0.28 newtons on each kilogram.; The Earth's pull where television satellites hang (about 36,000 kilometres up): about 0.22 newtons on each kilogram.; Surface of Enceladus, a small moon of Saturn: about 0.11 newtons on each kilogram.; The Sun's pull on each kilogram at the Earth's distance: about 0.006 newtons.; The Earth's pull on each kilogram at the Moon's distance: about 0.0027 newtons.
 - **Printable cards: 6 rule cards:** The strongest pull wins.; The weakest pull wins.; The pull closest to 9.8 wins, the pull on the ground in your street.; The pull closest to 1.6 wins, the pull on the Moon.; The pull closest to 5 wins.; The pull closest to 0.5 wins.
 - **Printable score sheet: Score sheet, to copy by hand: one row for each of the 5 rounds, a column for each player:** Round 1 to 5: write the rule, then the winner's name.; Total: count each player's wins.
 - **g1s1 (5 min)**  
@@ -363,7 +364,7 @@ The wave came, and the last one was gone.
   *Parent says:* Guess the widest gap first. Then find it. What do you think is holding the clip up?  
   *Child mode:* Guess the widest gap. Lift the magnet very slowly until the clip drops. Measure the gap. Try three times.
   - Ask: What is between the magnet and the clip? (good: Only air.; Nothing that I can see or feel.)
-  - Note: A fridge magnet usually holds a clip across about 1 to 3 centimetres. A weak one may reach only half a centimetre. Stand the ruler upright beside the clip and read it from the side. Do not mind small differences between the three tries.
+  - Note: A strong fridge magnet or a round ferrite magnet may hold a clip across 1 to 3 centimetres. A thin bendy fridge magnet may reach only half a centimetre or less. Stand the ruler upright beside the clip and read it from the side. Do not mind small differences between the three tries.
 - **s3 (7 min)**  
   *Parent does:* Hold the magnet so the clip hangs with a gap of about 2 centimetres. If your widest gap was smaller, use two thirds of it. Slide paper, cloth, a plastic lid, a leaf and a finger into the gap, one at a time.  
   *Parent says:* Before each one, say what you think will happen to the clip. Then try it.  
@@ -376,7 +377,7 @@ The wave came, and the last one was gone.
   *Parent says:* Steel is different. Watch the clip closely.  
   *Child mode:* Slide a steel lid into the gap. Does the clip stay up, sag or drop? Write it down.
   - Ask: What happened with the steel? (good: With a weak magnet the clip usually drops.; With a strong magnet the clip may only sag.)
-  - Note: The result changes with the lid and the magnet. Both results are right. Steel pulls the magnet's field into itself, so less of it reaches the clip.
+  - Note: The result changes with the lid and the magnet. Both results are right. Steel pulls the magnet's field into itself, so less of it reaches the clip. A steel lid can also tug the magnet sideways and snap on to it, so hold the magnet firmly and keep your fingers clear.
 - **s5 (5 min)**  
   *Parent does:* Hold the magnet still, a gap of about half the widest gap above the clip. Slide the magnet sideways in steps of 1 centimetre. At each step note which way the thread leans and whether the clip stays up. Draw an arrow for each step.  
   *Parent says:* Each spot near the magnet pulls the clip a certain way and a certain hard. Draw an arrow for each spot.  
@@ -433,7 +434,7 @@ The wave came, and the last one was gone.
   *Child mode:* Visit eight spots. At each, draw an arrow for the needle. Include one next to steel.
   - Ask: Which arrows are different from the rest? (good: The ones near steel, where the needle often turns.)
   - Ask: What does that tell you? (good: The steel changes the field near it.; The field is a map, and a map can change from place to place.)
-  - Note: Away from steel, most arrows will line up, within a few degrees. Near large steel things the needle often swings. Both results are right.
+  - Note: Away from steel, most arrows should point roughly the same way, though a phone inside a building can be out by 10 or 20 degrees. Near large steel things the needle often swings. Both results are right.
 - **a1s3 (5 min)**  
   *Parent does:* Hold the phone up high, then low, in the same spot. Is the arrow the same?  
   *Parent says:* Does the field change a little in height, or not at all?  
@@ -448,7 +449,7 @@ The wave came, and the last one was gone.
   - Ask: Did the last box fall at the same moment as the first? (good: No. It fell later, after the boxes in between.)
   - Note: Use the slow-motion setting if the phone has one. If the boxes keep stopping, move them a little closer.
 - **a2s2 (10 min)**  
-  *Parent does:* Time the fall from the first push to the last box. Do it three times with 10 boxes, and three times with 20 boxes in a line.  
+  *Parent does:* Time the fall from the first push to the last box, with a stopwatch or by counting frames in the phone video. Do it three times with 10 boxes, and three times with 20 boxes in a line.  
   *Parent says:* Guess first. If the line is twice as long, how long will the news take?  
   *Child mode:* Time the row of 10 boxes three times. Then time 20 boxes three times.
   - Ask: What did doubling the line do to the time? (good: It usually made the time about twice as long.; The change takes time to travel.)
@@ -483,10 +484,10 @@ The wave came, and the last one was gone.
 - **record:** Make a table of 30 tries with the angle error in degrees. Work out the average.
 - **schedule:** day 1: Test 10 turns for one person in room 1 and write down the errors. (20 min); day 2: Test 10 more in a different room. (20 min); day 3: Test 10 more, then work out the average error and compare with 90 degrees. (20 min)
 - **p1s1 (20 min)**  
-  *Parent does:* Day 1. The child sits on a cushion with eyes covered. The helper turns the cushion slowly and stops it. The child points to where they think north is. The helper reads the compass and writes the error in degrees. Do 10 turns. Never let the child walk with their eyes covered.  
+  *Parent does:* Day 1. The child sits on a cushion with eyes covered. The helper turns the cushion gently round several times, in both directions, and stops it at a different place each time. The child points to where they think north is. The helper reads the compass and writes the error in degrees. Do 10 turns. Never let the child walk with their eyes covered.  
   *Parent says:* Where do you think north is? I will not tell you. Point first, then I check.  
   *Child mode:* Sit on the cushion with your eyes covered. Point to where you think north is. Do 10 turns.
-  - Note: The error is how far the arm is from north, from 0 to 180 degrees. If a person has no sense of north, the average error comes to about 90 degrees. Stay seated: nobody walks around blind. Keep steel almirahs and magnets away from the compass. If you miss a day, do it the next day. Any three days work.
+  - Note: The error is how far the arm is from north, from 0 to 180 degrees. If a person has no sense of north, the average error comes to about 90 degrees. Stay seated: nobody walks around blind. Do not tell the child where north is. If the child knows which wall faces north, the test only measures memory. Stop if the child feels dizzy. Keep steel almirahs and magnets away from the compass. If you miss a day, do it the next day. Any three days work.
   - Wait: Leave it until tomorrow
 - **p1s2 (20 min)**  
   *Parent does:* Day 2. Test 10 more turns in a different room.  
@@ -514,7 +515,7 @@ The wave came, and the last one was gone.
   *Parent says:* The clip hangs on a gap. When the magnet moves away, what happens to the pull?  
   *Child mode:* Tape the magnet to the lid. Hang the clip so the magnet holds it up with a gap.
   - Ask: What holds the clip up? (good: Only the pull of the magnet across a gap.)
-  - Note: The gap must be smaller than the distance at which the magnet loses the clip. The widest-gap test from the experiment tells you this.
+  - Note: The gap must be smaller than the distance at which the magnet loses the clip. The widest-gap test from the experiment tells you this. Keep small magnets from little ones. If one is swallowed, call 112 first. Keep magnets well away from phones, cards and anyone with a pacemaker.
 - **c1s2 (10 min)**  
   *Parent does:* Place a tin lid under the clip. Open the lid slowly, then fast. Does the clip fall and clatter?  
   *Parent says:* Does the clip fall at the same moment in every try? Try ten times.  
@@ -549,9 +550,9 @@ The wave came, and the last one was gone.
    **Answer:** The pull gets weaker as the gap grows. At some height it is smaller than the clip's weight, so the clip falls. The pull has not switched off.. *Why:* A strong answer says the pull gets smaller, and does not say it stops.
 8. (draw) Draw a clip on a thread under a magnet, with a gap between them. Add an arrow for the pull.  
    **Answer:** A magnet above, a clip hanging below on a thread, a clear gap, and an arrow pointing from the clip towards the magnet.. *Why:* The pull acts across the gap, so the arrow points from the clip towards the magnet.
-9. (mcq) Which of these is most likely to make the clip drop when slid into the gap?  
-   Options: A leaf / A sheet of paper / A steel lid  
-   **Answer:** A steel lid. *Why:* Steel gathers the pull and leads it away. Paper and a leaf let the pull pass through.
+9. (mcq) A mason hangs a thread with a weight beside a wall. Which force pulls the weight straight down?  
+   Options: The magnetic force / The electric force / Gravity  
+   **Answer:** Gravity. *Why:* Gravity pulls the weight towards the Earth's centre, which is straight down. The thread holds the weight up. Nothing magnetic or electric is acting.
 10. (truefalse) Gravity needs a rope or a string to pull a thing.  
    **Answer:** False. *Why:* False. Nothing joins the Earth to a falling lime. Gravity acts across the gap.
 11. (fill) The Earth pulls each kilogram with about ____ newtons.  
@@ -604,8 +605,8 @@ The wave came, and the last one was gone.
    **Answer:** A rule can predict well without us knowing why. *Why:* Newton's rule gave right answers, as in the finding of Neptune. Right answers do not prove that we know how the pull crosses space.
 2. (fill) At the Moon's distance, 60 times farther from the Earth's centre, the Earth's pull is ____ times weaker than on the ground.  
    **Answer:** ['3,600']. *Why:* 60 × 60 = 3,600, because the pull falls with the square of the distance.
-3. (truefalse) If the Sun vanished, the Earth would fly off in a straight line at once.  
-   **Answer:** False. *Why:* False. The change in the field takes about 8 minutes and 20 seconds to arrive. Until then the Earth goes on circling the empty spot.
+3. (truefalse) Gravity is the one force that has already been fitted into quantum field theory.  
+   **Answer:** False. *Why:* False. The magnetic, electric and other forces have been fitted into the theory. Gravity has not yet, and this is one of the biggest open problems in physics.
 4. (mcq) Gravitational waves and light from one crash reached us within 2 seconds, after 13 crore years. What does this show?  
    Options: Gravity acts at once / Gravity is much slower than light / Gravity's ripples travel at nearly the speed of light  
    **Answer:** Gravity's ripples travel at nearly the speed of light. *Why:* They set off together and arrived about 2 seconds apart after 13 crore years. So their speeds are almost the same.
@@ -649,9 +650,9 @@ The wave came, and the last one was gone.
 3. (mcq) A clip falls when you lift a magnet to 4 centimetres. What is true of the pull at 4 centimetres?  
    Options: The pull has stopped / The pull is the same as at 1 centimetre / The pull is still there but too small to hold the clip  
    **Answer:** The pull is still there but too small to hold the clip. *Why:* The pull gets smaller as the gap grows. At 4 centimetres it is smaller than the clip's weight, so the clip falls. It has not switched off.
-4. (mcq) A cloth slid between a magnet and a hanging clip changes nothing. What does that show?  
-   Options: Cloth is a magnet too / The pull passes through cloth / The clip was not held by the magnet  
-   **Answer:** The pull passes through cloth. *Why:* Most materials let a magnetic pull pass through. The clip stayed up, so the pull got through the cloth.
+4. (mcq) A magnet moves a steel pin lying at the bottom of a plastic tumbler of water, and nothing touches the pin. What does this show about the magnet's pull?  
+   Options: The water and the plastic are magnets too / The pull passes through plastic and water / The pull works only in air  
+   **Answer:** The pull passes through plastic and water. *Why:* Most materials let a magnetic pull pass through them, so the pin moved. Plastic and water are not magnets. The pull does not need air.
 5. (mcq) A steel spoon slid into the gap makes the clip drop. Which explanation fits best?  
    Options: Steel gathers the pull and leads it away from the clip / Steel makes the Earth pull harder / Steel is heavy and pulls the clip down  
    **Answer:** Steel gathers the pull and leads it away from the clip. *Why:* Iron and steel draw the magnetic pull into themselves and lead it away. The Earth's pull stays the same, and the spoon does not pull the clip down.
@@ -667,9 +668,9 @@ The wave came, and the last one was gone.
 9. (mcq) You go to twice the distance from the Earth's centre. How does the pull on you change?  
    Options: It becomes half / It stays the same / It becomes one quarter  
    **Answer:** It becomes one quarter. *Why:* Gravity weakens with the square of the distance. Twice as far gives one quarter. Half would be a simple halving, and that is not the rule.
-10. (mcq) The Sun vanishes this second. What does the Earth do for the next 8 minutes?  
-   Options: It flies off straight at once / It goes on round the empty spot, then flies off / It falls into the dark  
-   **Answer:** It goes on round the empty spot, then flies off. *Why:* A change in the field takes time to arrive, about 8 minutes and 20 seconds. The Earth goes on as before until the news of the change reaches it.
+10. (mcq) A radio station switches off at noon. A signal it sent a moment before is already on its way to your house. What does this show about fields?  
+   Options: The signal vanishes when the station switches off / A ripple in a field goes on travelling after its source stops / The signal can only travel through air  
+   **Answer:** A ripple in a field goes on travelling after its source stops. *Why:* A ripple in a field is a thing in its own right. Light from stars that died long ago still reaches us. The ripple needs no air and no source still switched on.
 11. (mcq) A baby turtle swims south when the field in her tank matches a place far north. What does this suggest?  
    Options: She senses the magnetic field and uses it / She can see the wire coils from afar / She cannot use the Earth's field  
    **Answer:** She senses the magnetic field and uses it. *Why:* The turtles changed direction when only the field was changed. So they sense the field. How they sense it is still not agreed.
@@ -680,20 +681,20 @@ The wave came, and the last one was gone.
 ## Applications
 - A fridge door stays shut because a strip of small magnets is built into its rubber seal. Close the door slowly. Just before it touches, you feel it pulled in across a thin gap. The rubber sits between the magnets and the steel, and the pull passes through it.
 - A phone compass is a sensor the size of a grain of rice that measures the Earth's magnetic field. A map app turns to face the way you walk by using it. It is confused near big steel things such as an almirah or a metal bridge, because steel bends the field.
-- Geologists carry very exact gravity meters over land to find hollows and dense ore underground, because the gravity field is a little stronger over dense rock. The Geological Survey of India uses this kind of survey among its tools.
-- A hospital MRI scanner puts the body in a field about 30,000 times stronger than the Earth's. This is why a person with a pacemaker, and anyone with a loose steel object, must be checked before going near it.
-- Fishers in Kerala and Tamil Nadu keep a compass on the boat. It works far from land because the Earth's field reaches over the sea. A steel tool box placed beside it can pull the needle off, so they keep it clear.
+- Geologists carry very exact gravity meters over the land. The pull is a little stronger over dense rock and a little weaker over a hollow. So the meter can find ore and caves underground. The Geological Survey of India uses surveys of this kind.
+- A hospital MRI scanner is a very strong magnet, and a person lies inside its field. This is why a person with a pacemaker, and anyone with a loose steel object, must be checked before going near it.
+- Some fishers in Kerala and Tamil Nadu keep a compass on the boat. It works far from land because the Earth's field reaches over the sea. A steel tool box placed beside it can pull the needle off, so they keep it clear.
 
 ## Spotted around us
 - Close the fridge door very slowly. Watch and feel for the moment when it is pulled shut across a thin gap. Notice that the rubber seal is between the magnet and the steel and does not stop the pull.
-- At a building site, watch a mason hold a thread with a small weight beside a wall. Notice that the thread hangs straight down, and the mason uses 'down' to check that the wall is upright.
+- At a building site, from a safe distance, watch a mason hold a thread with a small weight beside a wall. Notice that the thread hangs straight down, and the mason uses 'down' to check that the wall is upright.
 - Open the compass in a phone and walk slowly down your street. Notice that the needle points the same way for most of the walk, and swings when you pass a steel gate or a parked scooter.
 - Pull a woollen sweater over your head in dry air, in the dark if you can. Notice the small crackles and a hair rising towards the cloth. This is the electric force acting across a gap.
 - At night, watch the Moon from a window and notice that it stays near the Earth without anything holding it. Notice what you can and cannot say is holding it.
 
 ## Open questions
 - **What is a field made of, if anything?** Physicists can write the equations for every known field and predict results to many decimal places. The equations do not say what the field is. Some think fields are the bottom layer of nature. Others think something deeper lies below.
-- **How do birds and turtles sense the Earth's magnetic field?** There is good evidence that they do. There are two main ideas for the sensor, a light-driven molecule in the eye and magnetic crystals joined to nerves. Nobody has yet traced the full path from sensor to brain in any bird or turtle.
+- **How do birds and sea turtles sense the Earth's magnetic field in their bodies?** There is good evidence that they do. There are two main ideas for the sensor, a light-driven molecule in the eye and magnetic crystals joined to nerves. Nobody has yet traced the full path from sensor to brain in any bird or turtle.
 - **When will the Earth's magnetic field next flip, and what will happen to living beings who steer by it?** Flips in the rock record come at irregular gaps, from tens of thousands to millions of years. Models of the liquid core cannot yet predict the next one. Past flips do not line up clearly with die-offs of living beings.
 - **Can gravity be described as a quantum field, like the other forces?** Every attempt so far either gives nonsense answers at very small sizes or cannot yet be tested. String theory and loop quantum gravity are the best known attempts. No experiment has chosen between them.
 - **What causes the deep dip in the Earth's gravity field under the Indian Ocean?** A 2023 computer model from Bengaluru points to hot, light rock rising under the region. Other groups stress old, cold slabs of sea floor that sank long ago. More measurements of the deep rock are needed.
@@ -707,7 +708,7 @@ The wave came, and the last one was gone.
 ## Jokes
 - What did the paper clip say to the magnet? *'You hold me up without even touching me. Now that is real support.'*
 - Why did the baby turtle take a compass to the beach? *She trusted her own sense of direction, but she wanted a second opinion.*
-- Why did the dosa fall for the floor? *Gravity made it.*
+- Why did the dosa fall for the floor? *It could not resist the pull.*
 - Why did the Sun send its light so early? *It takes 8 minutes and 20 seconds to arrive, and the Sun hates being late.*
 - Why do magnets make bad secret keepers? *They always attract attention.*
 - What did the compass say when it got lost? *'I was not lost. I was just turning things over.'*
@@ -715,7 +716,7 @@ The wave came, and the last one was gone.
 - What did one magnet say to the other that was turned the wrong way? *'Turn around, I want to pull closer.'*
 
 ## Connected maths
-- The Earth pulls each kilogram with 9.8 newtons on the ground. Make a table for 1, 2, 3 and 4 times the distance from the Earth's centre. Each time the distance is multiplied by a number, divide the pull by that number times itself. What do you find? **At 1 time: 9.8. At 2 times: 9.8 ÷ 4 = 2.45. At 3 times: 9.8 ÷ 9 = about 1.09. At 4 times: 9.8 ÷ 16 = about 0.61.**. Doubling the distance divides the pull by 2 × 2 = 4. Trebling divides it by 3 × 3 = 9. Quadrupling divides it by 4 × 4 = 16. (queues `math.fractions.ratio-and-proportion.L4`)
+- Take 9.8 newtons as the Earth's pull on one kilogram at the ground. Make a table for 1, 2, 3 and 4 times the distance from the Earth's centre. Each time the distance is multiplied by a number, divide the pull by that number times itself. What do you find? **At 1 time: 9.8. At 2 times: 9.8 ÷ 4 = 2.45. At 3 times: 9.8 ÷ 9 = about 1.09. At 4 times: 9.8 ÷ 16 = about 0.61.**. Doubling the distance divides the pull by 2 × 2 = 4. Trebling divides it by 3 × 3 = 9. Quadrupling divides it by 4 × 4 = 16. (queues `math.fractions.ratio-and-proportion.L4`)
 - Light from the Moon takes about 1.3 seconds to reach us. Sunlight takes 500 seconds. About how many times farther away is the Sun than the Moon? Give your answer to the nearest hundred. **500 ÷ 1.3 = 384.6, so roughly 400 times farther.**. Light always travels at the same speed. So the time is in proportion to the distance, and the Sun is roughly 385 times farther away than the Moon. (queues `math.fractions.ratio-and-proportion.L4`)
 
 ## Song
@@ -729,16 +730,16 @@ Grip and Glide (sci.forces.L4): Topic-level song
 - [A box of steel paper clips](https://www.amazon.in/s?k=steel+paper+clips+box) (material): For the Clip on a Leash test. About ₹20 to ₹40. Check each one with a magnet, because some clips have a coating that is not steel. Used in e1, c1. A steel washer or a small steel nut also works.
 - [A squared paper pad](https://www.amazon.in/s?k=graph+paper+pad+A4) (material): For the torch patches in Thinning Out. About ₹30 to ₹60. Used in a3. Draw a grid of 2 centimetre squares on plain paper with a ruler.
 - [A small torch with a wide beam](https://www.amazon.in/s?k=small+led+torch) (tool): For the torch patches in Thinning Out. About ₹80 to ₹150. A phone torch works too. Used in a3. Use the phone torch. Never shine it into anyone's eyes.
-- [A set of dominoes or 20 empty matchboxes](https://www.amazon.in/s?k=dominoes+set) (material): For the row in The Late News. Dominoes cost about ₹100 to ₹200. Used in a2. Empty matchboxes stand on their narrow ends. Small blocks of wood or folded cards also work.
+- [A set of dominoes or 20 empty matchboxes](https://www.amazon.in/s?k=dominoes+set) (material): For the row in The Late News. Dominoes cost about ₹100 to ₹200. Used in a2. Empty matchboxes with no matches inside stand on their narrow ends. Small blocks of wood or folded cards also work.
 - [Printing of the game cards and score sheet]() (printing): For Pull Poker. About 2 pages at ₹2 to ₹5 each at any stationery shop. Used in g1, ws-core, ws-stretch, ws-challenge. Copy the 30 cards by hand on to cut-up cardboard from a cereal box.
 
 ## Warm-up
 - What is a push or a pull called? → A force.
-- A magnet picks up a steel pin without touching it. What kind of force is this? → A non-contact force, which acts across a gap.
+- Two magnets are held with the wrong ends facing. What do you feel? What is this called? → They push each other apart. This is called repelling.
 - Which kind of metal does a fridge magnet stick to: steel or copper? → Steel. A magnet attracts iron and steel.
 - What do you feel when you let go of a spoon? → The Earth pulls it down. This pull is gravity.
 - What does a compass needle line up with? → The Earth's magnetic field.
-- Which would a magnet pull harder: a clip 1 centimetre away or 4 centimetres away? → The one 1 centimetre away. The pull is stronger closer to the magnet.
+- What are the two ends of a magnet called, where its pull is strongest? → The poles.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, c1

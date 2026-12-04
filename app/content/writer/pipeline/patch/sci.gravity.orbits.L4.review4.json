@@ -1,0 +1,20 @@
+{
+ "unit": "sci.gravity.orbits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "A bean shoot grows up in the dark. How would you test whether gravity guides the shoot?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "In 2009 Jacques Laskar and Mickaël Gastineau ran the Solar System on computers. In 1 run out of every 100, Mercury's orbit went wild within 500 crore years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.definition",
+   "value": "Most scientists think the Moon formed from rock thrown into orbit when a planet-sized body struck the young Earth roughly 450 crore years ago. The details are argued."
+  }
+ ]
+}

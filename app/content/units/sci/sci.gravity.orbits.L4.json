@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Jump straight up. While both your feet are off the floor, what is holding you up?",
-  "text": "Nothing is. For that half second you are falling, and you feel light. An astronaut in the space station is in the same state, and stays in it for months. The Moon has been in it for more than 400 crore years. Today you will find out what turns a short fall into one that never ends. The answer is sideways speed.",
+  "text": "Nothing is. For that half second you are falling, and you feel light. An astronaut in the space station is in the same state, and stays in it for months. The Moon has been in it since long before life began on Earth. Today you will find out what turns a short fall into one that never ends. The answer is sideways speed.",
   "art": "A child in mid-jump with both feet off the floor, and far above, drawn small, an astronaut floating in the same pose."
  },
  "outcomes": [
@@ -25,9 +25,9 @@
    "concept": "'Down' means towards the centre of the Earth, so down is a different direction in different places",
    "status": "defined",
    "definition": "Gravity pulls every thing towards the centre of the Earth. 'Down' is the name for that direction at the place where you stand.",
-   "description": "Drop a key in Chennai and it falls down. Drop a key in Mexico, on the far side of the round Earth, and it also falls down. But the two keys move in nearly opposite directions. Each one is falling towards the centre of the Earth. So 'down' is not one direction in space. It is the direction to the Earth's centre from wherever you are. About 1,500 years ago, the astronomer Aryabhata gave a picture for this. He wrote that living beings cover the round Earth on all sides, as small blossoms cover the round head of a kadamba flower.",
+   "description": "Drop a key in Chennai and it falls down. Drop a key in Mexico, a long way round the other side of the Earth, and it also falls down. But the two keys move in roughly opposite directions. Each one is falling towards the centre of the Earth. So 'down' is not one direction in space. It is the direction to the Earth's centre from wherever you are. About 1,500 years ago, the astronomer Aryabhata gave a picture for this. He wrote that living beings cover the round Earth on all sides, as small blossoms cover the round head of a kadamba flower.",
    "examples": [
-    "A person in Kochi and a person in Quito, in Ecuador, stand with their feet pointing nearly towards each other, through the Earth.",
+    "A person in Kochi and a person in Quito, in Ecuador, stand with their feet pointing in roughly opposite directions, through the Earth.",
     "A plumb line, which is a weight on a string, hangs along 'down'. Builders in every country use it, and each line points to the Earth's centre."
    ],
    "perspectives": [],
@@ -46,7 +46,7 @@
    ],
    "perspectives": [
     {
-     "who": "Aristotle, about 350 BCE, and most scholars for the next 1,800 years",
+     "who": "Aristotle, about 350 BCE, and many scholars for centuries after",
      "explanation": "A thrown thing first moves by the force of the throw, in a straight line. Only when that force is used up does the thing begin to fall."
     },
     {
@@ -60,11 +60,11 @@
   {
    "concept": "Newton's mountain: throw fast enough and the ground curves away as fast as you fall",
    "status": "defined",
-   "definition": "An orbit is the path of a thing that moves sideways so fast that, while it falls, the curved surface below drops away by the same amount.",
+   "definition": "An orbit is the path of a thing that moves sideways so fast that the curved ground drops away as much as the thing falls.",
    "description": "Isaac Newton imagined a cannon on a very high mountain, firing level. A slow ball lands near the foot of the mountain. A faster ball lands farther away. But the Earth is round, so the ground far away curves downward. Along the Earth's surface, the ground drops about 5 metres for every 8 kilometres you travel. A ball also falls about 5 metres in one second. So suppose the ball travels 8 kilometres in that second. It falls 5 metres, the ground drops away 5 metres, and the ball is no nearer the ground than before. It keeps falling, and keeps missing. That speed, about 8 kilometres each second, is more than 28,000 kilometres per hour.",
    "examples": [
     "At 8 kilometres each second, you would cross from Chennai to Bengaluru in about 36 seconds.",
-    "The picture of the cannon on the mountain is in Newton's 'A Treatise of the System of the World', printed in 1728, the year after he died."
+    "The picture of the cannon on the mountain is in Newton's 'A Treatise of the System of the World'. It was printed in 1728, the year after he died."
    ],
    "perspectives": [],
    "one_view": "Every satellite launched since 1957 has confirmed this reasoning.",
@@ -89,9 +89,9 @@
    "concept": "Gravity at the space station is nearly nine-tenths as strong as on the ground",
    "status": "defined",
    "definition": "The Earth's gravity grows weaker with distance from the Earth's centre, but slowly. At 400 kilometres up, it still pulls each kilogram with about 8.7 newtons, against 9.8 newtons on the ground.",
-   "description": "Many people think that there is no gravity in space. Check with numbers. A newton is the unit of force. On the ground, the Earth pulls each kilogram with about 9.8 newtons. The ground is about 6,400 kilometres from the Earth's centre. The space station is only 400 kilometres higher. At that height, the pull on each kilogram is about 8.7 newtons. An astronaut whose weight is 600 newtons on the ground still has a weight of about 530 newtons up there. If gravity really stopped at that height, the station would fly off in a straight line and never come round again.",
+   "description": "Many people think that there is no gravity in space. Check with numbers. A newton is the unit of force. On the ground, the Earth pulls each kilogram with about 9.8 newtons. The ground is about 6,400 kilometres from the Earth's centre. The space station is only 400 kilometres higher. At that height, the pull on each kilogram is about 8.7 newtons. An astronaut whose weight is 600 newtons on the ground still has a weight of roughly 530 newtons up there. If gravity really stopped at that height, the station would fly off in a straight line and never come round again.",
    "examples": [
-    "If the station stood on top of a tower 400 kilometres tall, the astronauts would walk about on its floor feeling only a little lighter than at home.",
+    "Suppose the station stood on a tower 400 kilometres tall. The astronauts would walk about on its floor, feeling only a little lighter than at home.",
     "Even at the Moon's distance, the Earth's gravity has not ended. It is 3,600 times weaker than on the ground, and it is what holds the Moon."
    ],
    "perspectives": [],
@@ -124,7 +124,7 @@
   {
    "concept": "What months of free fall do to a body",
    "status": "defined",
-   "definition": "A body in free fall for a long time changes: bones and muscles lose strength, body fluid moves towards the head, and the sense of balance must relearn its job.",
+   "definition": "A body in free fall for a long time changes. Bones and muscles lose strength, body fluid moves towards the head, and the sense of balance must relearn its job.",
    "description": "A human body is built by its life on the ground. Bones stay thick because they carry weight every day. In free fall they carry none, and the body begins to take them apart. Astronauts lose about one hundredth of the bone in their hips and legs each month. So they exercise for about two hours every day, pulling against springs and straps. Blood and other fluid that gravity used to draw to the legs moves up, and faces puff. The spine stretches, and a person can grow a few centimetres taller. In the inner ear, small grains that tell the brain which way is down have nothing to press on. Many astronauts feel sick for the first days.",
    "examples": [
     "Sunita Williams lived on the station for about nine months, from June 2024 to March 2025.",
@@ -143,11 +143,11 @@
    "description": "On the ground, a root grows down and a shoot grows up, even in the dark. Plants sense gravity with tiny heavy grains of starch inside certain cells near the root tip. The grains settle on the lower side of each cell, and the root reads this and decides which way to grow. In free fall the grains do not settle. Seeds still sprout. The shoot grows towards light, and the roots wander and follow moisture. In January 2025, cowpea seeds sent up by the Indian Space Research Organisation sprouted in a small closed box in orbit within about four days.",
    "examples": [
     "Astronauts on the station have grown and eaten lettuce, radish and chillies.",
-    "Turn a potted bean seedling on its side at home. Within a day the stem bends upward again."
+    "Lay a pot with a bean seedling on the pot's side at home. Within a day the stem bends upward again."
    ],
    "perspectives": [],
    "one_view": "That plants sense gravity through settling grains is well supported. How the cell passes on the message is still being worked out.",
-   "art": "A sprouting cowpea seed floating in a small clear box, its root curling sideways and its shoot bending towards a lamp.",
+   "art": "A sprouting cowpea seed floating in a small clear box, with the root curling sideways and the shoot bending towards a lamp.",
    "context": "This card looks at free fall from the side of a plant, who also lives by the direction of gravity."
   },
   {
@@ -176,7 +176,7 @@
    "perspectives": [
     {
      "who": "Robert Hooke, in letters to Newton in 1679 and 1680",
-     "explanation": "Hooke proposed that a planet's path is a straight motion bent by a pull towards the Sun, and that the pull weakens as the square of the distance. He believed Newton owed him credit for the rule."
+     "explanation": "Hooke proposed that a planet's path is a straight motion bent by a pull towards the Sun. He said the pull weakens as the square of the distance. He believed Newton owed him credit for the rule."
     },
     {
      "who": "Isaac Newton and many later historians",
@@ -203,7 +203,7 @@
   {
    "concept": "Nilakantha of Kerala had five planets going round the Sun before Europe did",
    "status": "defined",
-   "definition": "In about 1500 CE, the Kerala astronomer Nilakantha Somayaji described Mercury, Venus, Mars, Jupiter and Saturn as going round the Sun, while the Sun went round the Earth.",
+   "definition": "In about 1500 CE, Nilakantha Somayaji of Kerala described five planets going round the Sun. In his plan, the Sun itself went round the Earth.",
    "description": "Who goes round whom? Most early models put the Earth at the centre, with everything circling it. In about 1500 CE, Nilakantha Somayaji worked at Trikkandiyur in Kerala. He was part of a school of astronomers and mathematicians begun by Madhava of Sangamagrama. From careful sums on where the planets appear, Nilakantha arrived at a new plan. In it the five planets seen by eye go round the Sun, and the Sun goes round the Earth. Tycho Brahe in Denmark proposed much the same plan about 80 years later. Copernicus, in 1543, had gone a step further and put the Sun at the centre.",
    "examples": [
     "Nilakantha's plan gave better positions for Mercury and Venus than the older Indian models did.",
@@ -242,7 +242,7 @@
    "definition": "The Moon's distance grows by about 3.8 centimetres each year. The same tug that pushes the Moon outward slows the Earth's spin.",
    "description": "The Moon's pull raises two bulges in the oceans, which we meet as tides. The spinning Earth drags these bulges a little ahead of the Moon. The bulges pull the Moon forward along its path, and that widens its orbit. The Moon pulls back on the bulges, and that slows the Earth's spin. Scientists fire laser pulses at mirrors left on the Moon and time the echo. The Moon is moving away by about 3.8 centimetres a year, about as fast as a fingernail grows. The day is lengthening by about 2 thousandths of a second each century.",
    "examples": [
-    "In 1963 John Wells counted daily growth lines in fossil corals about 40 crore years old. He found about 400 lines to a year, so the day then was about 22 hours long.",
+    "In 1963 John Wells counted daily growth lines in fossil corals about 40 crore years old. He found roughly 400 lines to a year, so the day then was about 22 hours long.",
     "The lander of Chandrayaan-3, which touched down near the Moon's south pole in August 2023, carries a small mirror array for laser ranging."
    ],
    "perspectives": [],
@@ -295,10 +295,10 @@
   {
    "concept": "Three bodies pulling on each other: a problem with no general formula",
    "status": "debated",
-   "definition": "The three-body problem asks how three bodies move under each other's gravity. Unlike the two-body case, it has no general exact formula, and tiny changes at the start can give very different futures.",
+   "definition": "The three-body problem asks how three bodies move under each other's gravity. Unlike the two-body case, it has no general exact formula. Tiny changes at the start can give very different futures.",
    "description": "For two bodies, such as one planet and the Sun, Newton's rule gives a neat ellipse for all time. Add a third body, and the neatness ends. In the 1880s the French mathematician Henri Poincaré showed that no simple formula can give the motion of three bodies in general. A tiny change at the start can grow into a huge change later. This is now called chaos. The Solar System has eight planets, all pulling on one another. Computers can follow them forward for crores of years. Beyond that, the answers depend on details too small to measure. So nobody can say for certain whether the planets' orbits will stay as they are.",
    "examples": [
-    "Computer runs by Jacques Laskar and Mickaël Gastineau in 2009 found that, in about 1 run in 100, Mercury's orbit went wild within 500 crore years.",
+    "In 2009 Jacques Laskar and Mickaël Gastineau ran the Solar System on computers. In 1 run out of every 100, Mercury's orbit went wild within 500 crore years.",
     "The Moon's own path is a three-body problem, with the Earth and the Sun. Working it out well enough to predict eclipses took astronomers centuries."
    ],
    "perspectives": [
@@ -343,7 +343,7 @@
   {
    "concept": "Where did the Moon come from? The giant impact and its problems",
    "status": "debated",
-   "definition": "Most scientists think the Moon formed from rock thrown into orbit when a planet-sized body struck the young Earth about 450 crore years ago. The details are argued.",
+   "definition": "Most scientists think the Moon formed from rock thrown into orbit when a planet-sized body struck the young Earth roughly 450 crore years ago. The details are argued.",
    "description": "How did the Earth come to have so large a Moon? In 1975 William Hartmann and Donald Davis proposed that a body about the size of Mars struck the young Earth. Molten rock was thrown into orbit, and it gathered into the Moon. This explains why the Moon has little iron and why its rocks were once melted. But there is a puzzle. Rocks brought back from the Moon match the Earth's rocks very closely in the kinds of oxygen atoms they hold. Other bodies, such as Mars, do not match the Earth like that. If much of the Moon came from the body that struck, its rocks should differ more.",
    "examples": [
     "Astronauts of the Apollo missions brought back 382 kilograms of Moon rock between 1969 and 1972. Scientists are still studying it.",
@@ -370,7 +370,7 @@
    "concept": "Living beings keep time by the Moon's orbit",
    "status": "defined",
    "definition": "The Moon's orbit sets the cycle of moonlight and the rhythm of the tides. Many living beings time their lives by one or both.",
-   "description": "The Moon's 27-day fall round the Earth, seen against the Sun, gives a cycle of about 29 and a half days from one full Moon to the next. Many beings live by this. On the Great Barrier Reef of Australia, corals of many kinds release their eggs together on a few nights after a full Moon each year. Crabs and shore snails feed by the tides, which follow the Moon. Some dung beetles roll their dung balls in a straight line by reading the pattern of moonlight in the sky. People across India count months and set festivals by the same cycle.",
+   "description": "The Moon takes about 27 days to go round the Earth against the stars. Seen against the Sun, the cycle from one full Moon to the next is about 29 and a half days. Many beings live by this. On the Great Barrier Reef of Australia, corals of many kinds release their eggs together on a few nights after a full Moon each year. Crabs and shore snails feed by the tides, which follow the Moon. Some dung beetles roll their dung balls in a straight line by reading the pattern of moonlight in the sky. People across India count months and set festivals by the same cycle.",
    "examples": [
     "The mass spawning of reef corals was first described by scientists in the early 1980s.",
     "Pongal follows the Sun's year. Deepavali, Eid, Buddha Purnima and Guru Nanak Jayanti follow the Moon."
@@ -392,7 +392,7 @@
   },
   {
    "text": "A spacecraft can gain speed without fuel by falling past a moving planet.",
-   "evidence": "The two Voyager spacecraft, launched in 1977, swung past Jupiter and Saturn and left faster than they arrived, taking a tiny amount of each planet's motion. India's Mars Orbiter Mission in 2013 built up speed with several timed engine burns at the low point of its loops round the Earth, where each burn adds the most."
+   "evidence": "The two Voyager spacecraft, launched in 1977, swung past Jupiter and Saturn. They left faster than they arrived, taking a tiny amount of each planet's motion. India's Mars Orbiter Mission, in 2013, built up speed with several engine burns. Each burn came at the low point of its loop round the Earth, where a burn adds the most."
   },
   {
    "text": "The Earth's shadow on the Moon during a lunar eclipse is always round, which shows the Earth is a ball.",
@@ -527,7 +527,7 @@
    "what_is_life": "Bones thin when they carry no weight, and a root wanders when starch grains inside the root's cells cannot settle. Living bodies are shaped by the steady push of the ground. Corals count the nights of the Moon's orbit. Life on Earth is tuned to a falling Moon and a pulling planet.",
    "what_is_this_world": "A lime dropping in a kitchen and the Moon crossing the sky obey one rule, and the Earth is itself falling round the Sun. Nothing in the sky is held up. Everything is falling round something else, and the paths fit together so well that they have lasted for hundreds of crores of years."
   },
-  "thread": "People once split the world in two: the ground, where things fall, and the heavens, where they do not. The two coins and Newton's sum removed that split. The Moon is falling, the space station is falling, and you are falling whenever your feet leave the floor. What looked like stillness in the sky is motion, balanced so exactly that it repeats. Consciousness is the ground from which all of this arises, and the faller, the path and the one who watches are that one ground. Many scientists do not take this last step, and their view is given below.",
+  "thread": "People once split the world in two: the ground, where things fall, and the heavens, where they do not. The two coins and Newton's sum removed that split. The Moon is falling, the space station is falling, and you are falling whenever your feet leave the floor. What looked like stillness in the sky is motion, balanced so exactly that it repeats. Some Upanishad teachers say that consciousness is the ground of everything. On that view the faller, the path and the one who watches are that one ground. Many scientists do not take this last step, and their view is given below.",
   "teachings": [
    {
     "source": "Kanada, Vaisheshika Sutra, the section on action",
@@ -541,7 +541,7 @@
    },
    {
     "source": "Rig Veda, a hymn to Varuna",
-    "teaching": "The poet asks where the stars that are seen at night go by day, and answers that Varuna's laws are never broken, and the Moon moves shining through the night by them.",
+    "teaching": "The poet asks where the stars that are seen at night go by day. The poet answers that Varuna's laws are never broken, and the Moon moves shining through the night by them.",
     "link": "The poet saw that the sky keeps to an order and gave that order a name. The lesson's science agrees that there is an order, and has found that the same order holds for a dropped coin."
    }
   ],
@@ -575,7 +575,7 @@
  "open_questions": [
   {
    "q": "How exactly did the Moon form?",
-   "why_open": "A giant collision is the leading idea, but the simple version does not explain why Moon rock matches Earth rock so closely. A vapour cloud, several smaller impacts and other versions are being tested against the rock samples and in computer models."
+   "why_open": "A giant collision is the leading idea. But the simple version does not explain why Moon rock matches Earth rock so closely. A vapour cloud, several smaller impacts and other versions are being tested against the rock samples and in computer models."
   },
   {
    "q": "Will the planets' orbits stay as they are for the rest of the Sun's life?",
@@ -947,7 +947,7 @@
      "qty": 6
     }
    ],
-   "safety": "Coins are small parts. Keep them away from little ones. Wear chappals so that no coin lands on a bare foot.",
+   "safety": "Coins are small parts. Keep them away from little ones, and call 112 first if anyone swallows one. Wear chappals so that no coin lands on a bare foot.",
    "schedule": [],
    "record": "Fill in the table. Draw the table, the two paths and the landing spots. Write what you heard.",
    "context": "In this test you knock two coins off a table with one flick. One moves fast and one moves slowly, and you listen for when each lands.",
@@ -969,7 +969,7 @@
     {
      "id": "s1",
      "mins": 6,
-     "do": "Lay the ruler flat along the table edge, about 2.5 centimetres back from it. Press the ruler's left end down with a fingertip so that it can swing like a door.",
+     "do": "Lay the ruler flat along the table edge, about one coin's width back from it. Press the ruler's left end down with a fingertip so that it can swing like a door.",
      "say": "The ruler will hit both coins at the same moment. One coin is near my finger and one is far.",
      "kid": "Lay the ruler along the edge. Press its left end down with one finger.",
      "adult": false,
@@ -978,7 +978,7 @@
     {
      "id": "s2",
      "mins": 4,
-     "do": "Place one coin 3 centimetres from the pinned end and the other 25 centimetres from it, right at the table edge. About 1 millimetre of each should hang over. Each coin must still rest on the table.",
+     "do": "Place one coin 3 centimetres from the pinned end and the other 25 centimetres from it, right at the table edge. About 1 millimetre of each should hang over. Each coin must still rest on the table. Slide the ruler forward so that its edge just touches the back of each coin.",
      "say": "Which coin do you think will move faster when the ruler swings? Why?",
      "kid": "Put one coin near your finger. Put one far away. Both touch the table edge.",
      "adult": false,
@@ -995,7 +995,7 @@
     {
      "id": "s3",
      "mins": 10,
-     "do": "Flick the ruler's right end forwards with a finger, gently. Listen as both coins land. Mark where each lands. Do three gentle flicks, then three medium and three hard.",
+     "do": "Flick the ruler's free right end towards the table edge with a finger, gently at first. The ruler swings out and pushes both coins off together. Listen as both coins land. Mark where each lands. Do three gentle flicks, then three medium and three hard.",
      "say": "Close your eyes and listen. Do you hear one thud or two?",
      "kid": "Flick the ruler. Listen with your eyes shut. Is it one thud or two? Try nine flicks.",
      "adult": false,
@@ -1013,7 +1013,7 @@
        ]
       }
      ],
-     "parent": "You should usually hear one thud, sometimes two very close thuds. If you often hear two clear thuds, make sure both coins really hang over the edge by a millimetre. Do not worry about a single odd try."
+     "parent": "You should usually hear one thud, sometimes two very close thuds. If you often hear two clear thuds, make sure both coins really hang over the edge by a millimetre. The coin near the pin starts moving a little later than the far coin, so a very close double thud is normal. Do not worry about a single odd try."
     },
     {
      "id": "s4",
@@ -1079,7 +1079,7 @@
      "qty": 1
     }
    ],
-   "safety": "Coins are small parts. Keep them away from little ones. Drop over a pillow and keep feet clear.",
+   "safety": "Coins are small parts. Keep them away from little ones, and call 112 first if anyone swallows one. Drop over a pillow and keep feet clear.",
    "schedule": [],
    "record": "Draw the band in three states: hanging, falling and lying. Write what the video showed.",
    "context": "In this test you film a falling scale made of a rubber band and a bag. You see that a falling weight does not pull on its band, as an astronaut does not press on a floor.",
@@ -1230,7 +1230,7 @@
        ]
       }
      ],
-     "parent": "You can add a small weight on a thread at each toothpick to show a plumb line. Aryabhata, about 1,500 years ago, compared living beings on the round Earth to blossoms on a kadamba flower."
+     "parent": "On the real Earth, Quito is not exactly opposite Kochi, but it is near enough for the orange. You can add a small weight on a thread at each toothpick to show a plumb line. Aryabhata, about 1,500 years ago, compared living beings on the round Earth to blossoms on a kadamba flower."
     },
     {
      "id": "a1s3",
@@ -1427,7 +1427,7 @@
    "title": "Which way is down? Sprouting roots decide",
    "days": 5,
    "mins": 60,
-   "context": "In this project you turn a cup of sprouting seeds on its side and watch the roots bend back to down. This is how plants sense gravity without a brain.",
+   "context": "In this project you turn a cup of sprouting seeds on its side and watch the roots bend back to down. Each root tip senses 'down' with heavy starch grains in its cells, and the root decides by how it grows.",
    "materials": [
     {
      "item": "2 tablespoons of moong or chana",
@@ -1518,7 +1518,7 @@
        ]
       }
      ],
-     "parent": "Check the paper stays damp, not soaking. If some seeds do not sprout in cool weather, give them one more day before day 3.",
+     "parent": "Check the paper stays damp, not soaking. Keep the seeds from little children, who could choke on them. If some seeds do not sprout in cool weather, give them one more day before day 3.",
      "wait": "Leave it for a day"
     },
     {
@@ -1561,7 +1561,7 @@
      "id": "p1s5",
      "mins": 10,
      "do": "Day 5. Measure and draw both cups again. Count how many roots turned.",
-     "say": "The roots have no brain, and they still decided where down is. What does that tell you about sensing?",
+     "say": "Roots have no brain. Each root tip senses down with heavy grains in its cells, and decides by how it grows. What does that tell you about sensing?",
      "kid": "Count how many roots turned. Write what you found.",
      "adult": false,
      "parent": "In orbit, roots follow moisture and light. Plants sense gravity with small heavy grains of starch in the root tip cells. How the cell turns this into growth is still being studied.",
@@ -1764,7 +1764,7 @@
        "b": "Pair 9"
       },
       {
-       "f": "On the ground: a root grows down and a shoot grows up, even in the dark.",
+       "f": "On the ground: seedlings in a pot laid on its side bend their shoots upward again within a day.",
        "b": "Pair 10"
       },
       {
@@ -1772,19 +1772,19 @@
        "b": "Pair 10"
       },
       {
-       "f": "On the ground: water from a hose held level curves down to the ground.",
+       "f": "On the ground: an apple dropped from a branch is 4.9 metres lower after one second.",
        "b": "Pair 11"
       },
       {
-       "f": "In the sky: the path of a satellite bends all the way round the Earth.",
+       "f": "In the sky: the Moon, 60 times as far from the Earth's centre, falls only about 1.4 millimetres in a second.",
        "b": "Pair 11"
       },
       {
-       "f": "On the ground: a thrown stone follows a small piece of a long oval round the Earth's centre.",
+       "f": "On the ground: a loop of thread round two pins and a pencil draws a stretched circle.",
        "b": "Pair 12"
       },
       {
-       "f": "In the sky: a comet follows a long, thin oval round the Sun.",
+       "f": "In the sky: the Moon's path is a stretched circle, nearer to us at one time of the month than at another.",
        "b": "Pair 12"
       }
      ]
@@ -2022,7 +2022,7 @@
      "a": [
       "530"
      ],
-     "why": "The pull is about 0.885 of the ground value. 600 × 0.885 is about 530 newtons.",
+     "why": "The pull is about 0.885 of the ground value. 600 × 0.885 is close to 530 newtons.",
      "outcome": 2
     },
     {
@@ -2170,15 +2170,15 @@
     },
     {
      "t": "mcq",
-     "p": "The Earth and the Moon both circle a balance point. Where is it?",
+     "p": "A lift starts to go down, and for a moment your stomach feels light. What is the best explanation?",
      "opts": [
-      "At the Moon",
-      "Inside the Earth, about 4,700 kilometres from its centre",
-      "Halfway between them"
+      "Gravity gets weaker for a moment",
+      "The floor pushes up on you a little less for a moment",
+      "Your weight is gone for good"
      ],
      "a": 1,
-     "why": "The Earth is 81 times as heavy as the Moon, so the point is close to the Earth's centre, inside the Earth.",
-     "outcome": 4
+     "why": "You feel your weight through the push of the floor. When the lift starts to fall away, the floor pushes a little less, so you feel lighter. Gravity itself has not changed.",
+     "outcome": 2
     }
    ]
   },
@@ -2206,15 +2206,10 @@
      "outcome": 1
     },
     {
-     "t": "mcq",
-     "p": "An apple falls 4,900 millimetres in a second. At the Moon, 60 times as far, how far does a thing fall?",
-     "opts": [
-      "About 82 millimetres",
-      "About 1.4 millimetres",
-      "About 14 millimetres"
-     ],
-     "a": 1,
-     "why": "The pull is 60 × 60 = 3,600 times weaker, so 4,900 ÷ 3,600 is about 1.4 millimetres.",
+     "t": "count",
+     "p": "The ground pull is 9.8 newtons on each kilogram. About how many newtons at 3 times the distance from the Earth's centre?",
+     "a": "1.1",
+     "why": "3 × 3 = 9, so the pull is 9 times weaker. 9.8 ÷ 9 is about 1.1 newtons.",
      "outcome": 3
     },
     {
@@ -2259,35 +2254,40 @@
     },
     {
      "t": "match",
-     "p": "Match each orbit to its time for one lap.",
+     "p": "Match each thing to what it shows about falling.",
      "pairs": [
       [
-       "the space station",
-       "about 93 minutes"
+       "a plumb line",
+       "hangs along 'down', towards the Earth's centre"
       ],
       [
-       "a television satellite",
-       "24 hours"
+       "slack bag straps in a jump",
+       "you and the bag are falling together"
       ],
       [
-       "the Moon",
-       "about 27 days"
+       "a candle flame in free fall",
+       "a dim blue ball, because hot gas no longer rises"
+      ],
+      [
+       "bones in orbit",
+       "thin out without the ground's push"
       ]
      ],
      "a": "as given",
-     "why": "The farther a thing is from the Earth's centre, the longer one lap takes.",
+     "why": "The line follows the pull. The straps and the flame show what happens when nothing pushes from below. The bones show what a body needs from the ground.",
      "outcome": 1
     },
     {
      "t": "order",
-     "p": "Put these in order of distance from the Earth's centre, nearest first.",
+     "p": "Put these in order, earliest first.",
      "a": [
-      "The space station",
-      "A television satellite",
-      "The Moon"
+      "Kepler shows that planets move on ellipses",
+      "Hooke writes to Newton about a pull that weakens with the square of the distance",
+      "Newton publishes his book",
+      "Du Châtelet's French translation is printed"
      ],
-     "why": "The station is about 400 kilometres up, the satellite about 36,000 kilometres up and the Moon about 3.84 lakh kilometres away.",
-     "outcome": 1
+     "why": "The years are 1609, 1679, 1687 and 1759.",
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2336,9 +2336,9 @@
     },
     {
      "t": "truefalse",
-     "p": "Astronauts' bones get stronger in free fall because they rest.",
-     "a": false,
-     "why": "False. Bones stay strong by carrying weight. In free fall they carry none, so astronauts lose about one hundredth of the bone in their hips and legs each month.",
+     "p": "In free fall, body fluid drifts towards an astronaut's head, so faces look puffy.",
+     "a": true,
+     "why": "True. On the ground gravity draws blood and other fluid down towards the legs. In free fall it no longer does, so more of it stays high.",
      "outcome": 5
     },
     {
@@ -2379,14 +2379,14 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Why does 60 × 60 matter in Newton's Moon test?",
+     "p": "A satellite is moved to 3 times its old distance from the Earth's centre. How does the pull on it change?",
      "opts": [
-      "The Moon takes 60 days to orbit",
-      "The pull falls with distance times itself, and 60 times as far",
-      "The Moon is 60 times as heavy"
+      "It becomes one ninth as strong",
+      "It becomes one third as strong",
+      "It becomes three times as strong"
      ],
-     "a": 1,
-     "why": "Newton's rule makes the pull fall with distance times distance. At 60 times the distance, the pull is 60 × 60 times weaker.",
+     "a": 0,
+     "why": "The pull weakens with distance times distance. At 3 times the distance it is 3 × 3 = 9 times weaker, as at the Moon it is 60 × 60 times weaker.",
      "outcome": 3
     },
     {
@@ -2426,10 +2426,10 @@
     },
     {
      "t": "write",
-     "p": "Design a short test to find out whether a seed senses gravity.",
+     "p": "A bean shoot grows up in the dark. How would you test whether gravity guides the shoot?",
      "lines": 3,
-     "a": "Sprout seeds in two clear cups. Turn one on its side. Watch whether the roots bend back to down in the turned cup. Keep the other cup upright for comparison.",
-     "why": "A strong answer changes one thing, keeps a comparison and says what to measure.",
+     "a": "Grow two pots of bean seedlings in the dark. Lay one pot on its side and keep the other upright. If the shoots in the side pot bend upward again with no light to guide them, they sense gravity. The upright pot is the comparison. Measure the bend each day.",
+     "why": "A strong answer removes light, changes one thing, keeps a comparison and says what to measure.",
      "outcome": 5
     },
     {
@@ -2568,7 +2568,7 @@
    "explain": "Half the distance gives a quarter of the drop: 5 ÷ 4 = 1.25. Double the distance gives four times the drop: 5 × 4 = 20.",
    "math_unit": "math.fractions.ratio-and-proportion.L4",
    "how": "e1",
-   "context": "This problem uses the drop of the ground that Newton's mountain depends on: the faster you throw, the farther you go, and the ground falls away more.",
+   "context": "This problem uses the drop of the ground that Newton's mountain depends on. The faster you throw, the farther you go, and the ground falls away more.",
    "why_maths": "The drop grows with the distance times itself, not with the distance. Seeing that pattern is how Newton worked out the speed that makes a thing keep missing the ground."
   },
   {
@@ -2582,10 +2582,10 @@
   }
  ],
  "applications": [
-  "The rooftop dishes that bring television in Chennai or Kochi all point at one spot in the sky and never move. They are aimed at a satellite about 36,000 kilometres up, which goes round once in 24 hours, in step with the turning Earth. Find a dish and notice that all the dishes in your street point the same way.",
+  "The rooftop dishes that bring television in Chennai or Kochi all point at one spot in the sky and never move. They are aimed at a satellite about 36,000 kilometres up, which goes round once in 24 hours, in step with the turning Earth. Look at the dishes in your street: those from the same company point the same way.",
   "ISRO launches its rockets from Sriharikota, on the east coast, and sends them eastwards. The spinning Earth already carries the launch site eastwards at several hundred metres each second. A rocket fired east starts with that sideways speed for free. Sideways speed is what an orbit needs most.",
-  "The India Meteorological Department uses weather satellites to watch cyclones form over the Bay of Bengal and the Arabian Sea. A satellite that hangs over one spot looks at the same sea all day, so fishing families get warnings in time.",
-  "Astronauts train for free fall in aircraft that fly a steep hill-shaped path. For about 20 seconds at a time everyone inside floats, because the plane and the people are falling together. Space agencies, including those of India, use this kind of training.",
+  "The India Meteorological Department uses weather satellites to watch cyclones form over the Bay of Bengal and the Arabian Sea. A satellite that hangs over one spot sees the same sea all day. That helps warnings reach fishing families in time.",
+  "Astronauts train for free fall in aircraft that fly a steep hill-shaped path. For about 20 seconds at a time everyone inside floats, because the plane and the people are falling together. Space agencies use this kind of training.",
   "A coastal calendar of tides tells fishers in Kerala and Tamil Nadu when the sea is high and low. The tides follow the Moon's path round the Earth. A boat owner uses the table to plan when to take the boat out of the harbour and when to bring it back."
  ],
  "spotted": [
@@ -2626,8 +2626,8 @@
    "a": "'I keep falling for you, but I always miss.'"
   },
   {
-   "j": "Why did the coin laugh when it flew off the table?",
-   "a": "It landed in a very funny way, and it was only dropping in."
+   "j": "Why did the two coins never argue?",
+   "a": "They always landed at the same time."
   },
   {
    "j": "How does an astronaut keep her bag from falling off her back?",

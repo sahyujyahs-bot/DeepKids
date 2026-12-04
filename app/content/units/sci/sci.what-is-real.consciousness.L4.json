@@ -808,7 +808,562 @@
    "Evelyn Glennie's descriptions of sensing music through vibration, and veena frets being set in wax"
   ],
   "flashcard_words": [
-   "Experience", "Subjective", "Objective", "Awareness", "Consciousness", "Sense organ", "Sensor", "Adaptation", "Thought experiment", "Inverted spectrum", "Colour vision", "Ultraviolet", "Other minds", "Inference", "Self-report", "Pain scale", "Brain scan", "Sentience", "Nervous system", "Hard problem", "Physicalism", "Theory", "Panpsychism", "Witness", "Identity", "Ship of Theseus", "Cell", "Nerve cell", "Memory", "Self", "Bacteria", "Mitochondria", "Split brain", "Machine"
+   "Experience",
+   "Subjective",
+   "Objective",
+   "Awareness",
+   "Consciousness",
+   "Sense organ",
+   "Sensor",
+   "Adaptation",
+   "Thought experiment",
+   "Inverted spectrum",
+   "Colour vision",
+   "Ultraviolet",
+   "Other minds",
+   "Inference",
+   "Self-report",
+   "Pain scale",
+   "Brain scan",
+   "Sentience",
+   "Nervous system",
+   "Hard problem",
+   "Physicalism",
+   "Theory",
+   "Panpsychism",
+   "Witness",
+   "Identity",
+   "Ship of Theseus",
+   "Cell",
+   "Nerve cell",
+   "Memory",
+   "Self",
+   "Bacteria",
+   "Mitochondria",
+   "Split brain",
+   "Machine"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Experience",
+   "meaning": "What it is like, from the inside, to see, hear, feel or think something. It belongs to the one who has it.",
+   "example": "The sourness of raw mango as you feel it, and the ache of a stubbed toe, are experiences.",
+   "art": "A child's face as she feels the cold of a steel tumbler, with a thought bubble."
+  },
+  {
+   "term": "Subjective",
+   "meaning": "Belonging to the one who has it, and not something others can check directly. Subjective experience is another name for experience.",
+   "example": "How cold the water feels to your hand is subjective.",
+   "art": "A hand in water with a thought bubble that only the hand's owner can see."
+  },
+  {
+   "term": "Objective",
+   "meaning": "A fact that anyone can check in the same way, such as the temperature of the water read from a thermometer.",
+   "example": "The weight of a mango on a scale is objective.",
+   "art": "A thermometer in a bowl read by two people with the same number."
+  },
+  {
+   "term": "Awareness",
+   "meaning": "Noticing something, or being conscious of it. Scientists use the word in several ways.",
+   "example": "You are aware of the sound of a fan when you stop and notice it.",
+   "art": "A child stopping with a finger to her ear."
+  },
+  {
+   "term": "Consciousness",
+   "meaning": "A word with several working meanings: being awake, being aware of something, and having experience at all. Science has no final definition of it.",
+   "example": "Doctors say a patient has lost consciousness when the patient cannot be woken.",
+   "art": "A sleeping child and an awake child side by side, each with a question mark."
+  },
+  {
+   "term": "Sense organ",
+   "meaning": "A part of the body, such as the eye, ear, skin or tongue, that picks up a change in the world and sends signals to the nervous system.",
+   "example": "Your skin is a sense organ for touch and warmth.",
+   "art": "A child with arrows from eye, ear, nose and skin going to the brain."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "Anything that picks up a change, such as light, heat or touch. Living beings and machines both have sensors.",
+   "example": "A phone's light sensor makes the screen brighter in sunlight.",
+   "art": "A phone screen and a leaf each with a small arrow pointing at the light."
+  },
+  {
+   "term": "Adaptation",
+   "meaning": "The way a sense organ responds less and less to something steady and more to a change.",
+   "example": "After a minute in cold water, your hand feels the cold less, and plain water feels warm.",
+   "art": "A hand in cold water with a falling line of the feeling, then in plain water with a rising line."
+  },
+  {
+   "term": "Thought experiment",
+   "meaning": "A test done in the mind, by imagining a situation and thinking about what must follow.",
+   "example": "Leibniz imagined walking inside a thinking machine as big as a flour mill.",
+   "art": "A child sitting with eyes closed and a picture of a mill drawn in a thought bubble."
+  },
+  {
+   "term": "Inverted spectrum",
+   "meaning": "A thought experiment in which what you see as red is what someone else sees as green, though both of you use the word red for the same things.",
+   "example": "No test of naming colours could tell whether the inverted spectrum is true.",
+   "art": "Two people looking at the same hibiscus, one seeing red and one seeing green in thought bubbles."
+  },
+  {
+   "term": "Colour vision",
+   "meaning": "The way eyes and brain tell colours apart, using sensors in the eye for different kinds of light.",
+   "example": "A few people have eyes that cannot tell certain reds from greens.",
+   "art": "An eye with three kinds of colour sensors shown in red, green and blue."
+  },
+  {
+   "term": "Ultraviolet",
+   "meaning": "A kind of light with waves shorter than violet, which our eyes cannot see but honeybees can.",
+   "example": "Many flowers have ultraviolet patterns that bees can see.",
+   "art": "A flower that looks plain to us and has a bright pattern when seen as a bee sees it."
+  },
+  {
+   "term": "Other minds",
+   "meaning": "The question of how anyone can know that other beings have experiences, when each of us has direct access only to our own.",
+   "example": "You have never felt a friend's toothache, yet you are sure when they wince.",
+   "art": "A child looking at a friend holding her cheek."
+  },
+  {
+   "term": "Inference",
+   "meaning": "A conclusion worked out from clues, not seen directly.",
+   "example": "If a friend winces and holds her cheek, you infer that she has a toothache.",
+   "art": "A child with a thought bubble that links a wince to a toothache."
+  },
+  {
+   "term": "Self-report",
+   "meaning": "A person's own statement of what they are experiencing.",
+   "example": "Saying 'my tooth hurts, about six out of ten' is a self-report.",
+   "art": "A child pointing at a face on a chart."
+  },
+  {
+   "term": "Pain scale",
+   "meaning": "A tool that turns a self-report into a number or a picture, so that others can act on it.",
+   "example": "A row of faces from smiling to crying is a pain scale for children.",
+   "art": "A row of five faces from smiling to crying."
+  },
+  {
+   "term": "Brain scan",
+   "meaning": "A picture of what the brain is doing, made by a machine that measures a small change such as blood flow.",
+   "example": "A scan can show which part of the brain is busy while a person imagines playing tennis.",
+   "art": "A head drawn with a coloured patch inside, and a scanner behind it."
+  },
+  {
+   "term": "Sentience",
+   "meaning": "The capacity to have experiences that feel good or bad, such as pain and pleasure.",
+   "example": "Scientists judge sentience in other animals from their bodies and their behaviour.",
+   "art": "A goat with a bandaged leg and a pain-relief dropper above her."
+  },
+  {
+   "term": "Nervous system",
+   "meaning": "The network of nerves and brain that senses, signals and controls a body.",
+   "example": "Your nervous system carries the signal from a pinched finger to your brain.",
+   "art": "A body outline with a brain, a spinal cord and branching nerves."
+  },
+  {
+   "term": "Hard problem",
+   "meaning": "The question of why and how the activity of a brain comes with experience at all, when the same activity could seem to go on without it.",
+   "example": "Nobody can yet explain why signals in the brain come with the redness of red.",
+   "art": "A brain with an arrow to a red flower and a question mark between them."
+  },
+  {
+   "term": "Physicalism",
+   "meaning": "The view that experience is a physical process in the brain and body and nothing over and above it.",
+   "example": "A physicalist says that experience is what brains do, as digesting is what stomachs do.",
+   "art": "A brain beside a stomach, each with a label saying what it does."
+  },
+  {
+   "term": "Theory",
+   "meaning": "An explanation that has been tested many times. Several theories of consciousness are still being tested against each other.",
+   "example": "The theory of gravity has passed many tests.",
+   "art": "A lab bench with several explanations on cards being tested."
+  },
+  {
+   "term": "Panpsychism",
+   "meaning": "The view that experience, in an extremely simple form, is a basic feature of all matter. It does not say that stones think.",
+   "example": "A panpsychist says that the smallest bits of matter may have a very simple kind of experience.",
+   "art": "Tiny dots with faint glows inside them, grouping into a brain."
+  },
+  {
+   "term": "Witness",
+   "meaning": "In some Indian philosophies, the awareness that watches thoughts, feelings and the body without being any of them.",
+   "example": "In Samkhya, thinking is done by nature, and consciousness only witnesses it.",
+   "art": "A calm figure watching clouds of thoughts drift by."
+  },
+  {
+   "term": "Identity",
+   "meaning": "What makes a thing, or a person, the same one at different times.",
+   "example": "The Kaveri is called the same river from year to year, though its water is always new.",
+   "art": "A river with its water changing and its name staying the same."
+  },
+  {
+   "term": "Ship of Theseus",
+   "meaning": "A puzzle about identity. If every plank of a ship is replaced one at a time, is it still the same ship?",
+   "example": "The ship of Theseus was kept in Athens, and rotten planks were replaced one by one.",
+   "art": "A ship with some new light planks and some old dark ones."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The tiny living unit that every body is built from. A human body has about 30 lakh crore.",
+   "example": "Skin, blood and nerves are all made of cells.",
+   "art": "A cell drawn as a round bag with a nucleus and tiny parts inside."
+  },
+  {
+   "term": "Nerve cell",
+   "meaning": "A cell that carries signals in the body. Nerve cells in the brain are linked in a huge network.",
+   "example": "A nerve cell carries the signal from your fingertip towards your brain.",
+   "art": "A branching nerve cell with long thin fibres."
+  },
+  {
+   "term": "Memory",
+   "meaning": "The way a brain keeps a trace of what happened, so that it can be used later.",
+   "example": "You remember the taste of mango from last summer.",
+   "art": "A child with a thought bubble showing a mango tree."
+  },
+  {
+   "term": "Self",
+   "meaning": "The one who feels like 'me'. Science and philosophy have no final account of what a self is.",
+   "example": "The self is whoever says 'I' when you speak.",
+   "art": "A child pointing at her own chest."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living beings, each a single cell, that live in soil, water and in our bodies. Many are helpful.",
+   "example": "The bacteria in your gut help to digest food.",
+   "art": "Tiny rod-shaped bacteria inside a gut outline."
+  },
+  {
+   "term": "Mitochondria",
+   "meaning": "Tiny parts inside nearly every cell, which release energy from food. They descend from bacteria that moved into larger cells long ago.",
+   "example": "Mitochondria carry a small set of their own genes.",
+   "art": "A cell with several small bean-shaped parts glowing inside."
+  },
+  {
+   "term": "Split brain",
+   "meaning": "A condition after an operation that cuts the band of nerves joining the two halves of the brain. The operation is done to stop severe seizures.",
+   "example": "In careful tests, the two halves of a split brain could act without each other knowing.",
+   "art": "A brain with its two halves separated by a thin gap."
+  },
+  {
+   "term": "Machine",
+   "meaning": "A made thing that does work or makes calculations, such as a computer or a robot.",
+   "example": "A calculator is a machine that adds numbers.",
+   "art": "A robot beside a calculator and a computer."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Three Bowls Test: can one bowl of water feel hot and cold at once?",
+   "mins": 41,
+   "days": 1,
+   "question": "One hand rests in cold water and the other in comfortably hot water for a minute. Then both hands go into the same bowl of plain water. How will the plain water feel to each hand? Can two people share a feeling by giving it a number?",
+   "predict": "Before you start, guess. When both hands go into the plain water, how will it feel to the hand that was in the cold bowl, and to the hand that was in the hot bowl? Say why you think so.",
+   "fair_test": "The same three bowls of water are used every time. The cold bowl, the plain bowl and the comfortably hot bowl are kept at the same temperatures throughout. Each hand stays in its first bowl for one full minute by the clock. Only the bowl each hand starts in changes. The plain bowl is the same water for both hands. For the sharing test, two people use the same plain bowl, and then swap hands to see if the numbers swap.",
+   "results_table": [
+    "Test",
+    "Left hand started in",
+    "Right hand started in",
+    "How the plain water felt to the left hand",
+    "How the plain water felt to the right hand",
+    "Minutes until the hands agreed"
+   ],
+   "materials": [
+    {
+     "item": "3 bowls of the same size, big enough for a hand",
+     "qty": 3
+    },
+    {
+     "item": "cold water from the fridge, or tap water with a few ice cubes",
+     "qty": 1
+    },
+    {
+     "item": "comfortably hot water, mixed by a grown-up from the hot tap and cold water, tested on the grown-up's own wrist",
+     "qty": 1
+    },
+    {
+     "item": "plain tap water that has stood in the room for an hour",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a towel",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a helper for the sharing test",
+     "qty": 1
+    }
+   ],
+   "record": "Write what the plain water felt like to each hand, using the words hot, warm, cool or cold. Write how many minutes the hands took to agree again. For the sharing test, write each person's number from 1 to 10 for the same plain water. Then write what I think, what I saw and why.",
+   "context": "In this experiment you put the same bowl of water to two of your own hands that have been in different places before. You find out that one bowl can feel hot to one hand and cold to the other, and then you test how far a number lets two people share a feeling.",
+   "setup": [
+    {
+     "art": "Three bowls in a row, the left bowl cold with ice, the middle one plain and the right bowl comfortably hot.",
+     "caption": "1. Set out three bowls in a row: cold on the left, plain in the middle and comfortably hot on the right."
+    },
+    {
+     "art": "A child with the left hand in the cold bowl and the right hand in the hot bowl, with a timer showing one minute.",
+     "caption": "2. Put one hand in the cold bowl and the other in the hot bowl for one full minute."
+    },
+    {
+     "art": "Both hands moving together into the plain bowl with a surprised face.",
+     "caption": "3. Put both hands into the plain bowl together. Say how each hand feels."
+    },
+    {
+     "art": "Two children each with a hand in the plain bowl, each holding a card with a number from 1 to 10.",
+     "caption": "4. For the sharing test, two people start from different bowls and each give the plain water a number."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "Set out three bowls on a table in a row. Put cold water from the fridge in the left bowl, adding two or three ice cubes if you have them. Put plain tap water, which has stood in the room for an hour, in the middle bowl. A grown-up mixes comfortably hot water from the hot tap and cold water in the right bowl, and tests it on the inside of their own wrist. It must feel hot but comfortable, as hot as a pleasant bath and never hotter. Put a towel beside the bowls.",
+     "say": "We have three bowls of water. Which one do you think will feel hottest and which coldest? Which do you think the middle one is?",
+     "kid": "Set out three bowls. Cold on the left, plain in the middle, comfortably hot on the right. A grown-up tests the hot one.",
+     "adult": true,
+     "parent": "The hot bowl is never boiling and never hotter than a comfortable bath. The grown-up tests it with their own wrist, not with the child's hand. If you have no hot tap water, use warm water from a bucket left in a warm room, and make the cold bowl colder with ice. In very hot weather the plain bowl may be near the hot bowl, so make the cold bowl very cold. Wipe up drips so nobody slips."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask your child to guess how the plain water will feel to each hand after a minute in the cold and hot bowls. Ask for the reason. Write the guess and the reason at the top of the page.",
+     "say": "If one hand has been in cold water and the other in hot, how do you think the plain water will feel to each? Why?",
+     "kid": "Guess how the plain water will feel to each hand. Write why you think so.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do you think the plain water will feel the same to both hands?",
+       "good": [
+        "No. Each hand will feel it differently.",
+        "The hand from the cold bowl will feel it warmer, and the other will feel it cooler."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. Write down every guess. Many children guess that the plain water will feel the same to both hands because it is the same water. The test will answer."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Put the left hand in the cold bowl and the right hand in the hot bowl. Start the timer and keep both hands there for one full minute. Talk about something else. If the cold water makes your hand ache, take it out. Then dry nothing and move on at once.",
+     "say": "How do the two hands feel now? Do you think they feel different?",
+     "kid": "Put your left hand in the cold bowl and your right hand in the hot bowl. Wait one full minute.",
+     "adult": false,
+     "parent": "One full minute gives a strong effect, and 20 seconds gives a weak one. Do not keep a hand in ice water for more than a minute. If a hand hurts or feels numb, take it out. The child may stop at any time. Do not dry the hands. Move straight to the plain bowl.",
+     "wait": "Wait 1 minute"
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Put both hands together into the plain bowl, at the same moment. Say out loud how the water feels to each hand, using the words hot, warm, cool or cold. Write both words. Keep both hands in the bowl and start the timer. Note how many minutes it takes for the two hands to agree. Write it down.",
+     "say": "Same bowl, both hands. What does the left hand say? What does the right hand say? Is that strange?",
+     "kid": "Put both hands into the plain bowl together. Say how each hand feels. Count the minutes until they agree.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The plain water has one temperature. Why do the two hands report two different feelings?",
+       "good": [
+        "Each hand tells how the water differs from where it was before.",
+        "Skin reports a change, and not the plain temperature."
+       ]
+      }
+     ],
+     "parent": "Expect the hand from the cold bowl to say 'warm' or 'hot', and the hand from the hot bowl to say 'cool' or 'cold'. After a minute or two in the plain bowl, the hands usually agree again. Some children feel a weaker effect. If the effect is weak, try again with a longer time in the outer bowls, and write what you found.",
+     "check": {
+      "t": "mcq",
+      "q": "The plain water feels hot to one hand and cold to the other. What does this show?",
+      "options": [
+       "Skin reports how things differ from before",
+       "The plain water has two temperatures at once",
+       "One of your hands is broken"
+      ],
+      "a": 0,
+      "why": "The water has one temperature. Skin sensors settle to what they were in, and then report the change, so the hand from the cold bowl feels warmth and the hand from the hot bowl feels cool. If you chose that the water has two temperatures, check it with a thermometer, if you have one."
+     }
+    },
+    {
+     "id": "s5",
+     "mins": 12,
+     "do": "Now try the sharing test. You and a helper each take a different start. You put your left hand in the cold bowl and your helper puts a left hand in the hot bowl, for a full minute. Then you both put the same hand into the plain bowl one after the other. Each person says a number from 1 to 10 for how hot the plain water feels, where 1 is very cold and 10 is very hot. Write both numbers. Dry off, wait a few minutes, then swap bowls and repeat. Write the new numbers.",
+     "say": "Same plain water, two people. Do you both give the same number? When we swap, do the numbers swap too?",
+     "kid": "Start from different bowls. Put a hand in the plain water. Each give the water a number from 1 to 10. Swap and repeat.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If you give the water 3 and your helper gives it 8, are you both right?",
+       "good": [
+        "Yes. Each number is true of that hand's feeling.",
+        "The numbers are honest, but they do not show that the feelings are the same."
+       ]
+      }
+     ],
+     "parent": "The two numbers should be far apart, one high and one low, and they should swap when you swap bowls. The numbers show that a number can share a rough feeling, but not whether two people have the same experience. Use the same plain bowl each time. If your helper is a younger child, a grown-up can help to read the numbers."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Write what I think, what I saw and why. Say what the test cannot tell us. It shows that a feeling depends on where the hand has been. It does not show what the plain water feels like to another person. Pour the water on a plant or down the sink and dry the bowls.",
+     "say": "What did the same water do to your two hands? What could a number never tell your friend about your feeling?",
+     "kid": "Write what I think, what I saw and why. Say what a number cannot tell someone about your feeling.",
+     "adult": false,
+     "parent": "The test cannot tell us what any other person experiences. It shows that even one person's two hands can disagree about one bowl of water. Ask: if your own hands can disagree, how would you check what a friend feels? Many people say you cannot check it directly, and share it in other ways.",
+     "think": "If your two hands cannot agree, what would it mean for your feeling and a friend's to be the same?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Glove Hand Test: can you feel a glove as your own hand?",
+   "mins": 30,
+   "days": 1,
+   "question": "A stuffed glove lies in front of you, and your real hand is hidden behind a screen. A helper strokes the glove and your hidden hand at the same time. Do you feel the glove as your own hand? Does it matter if the strokes are not in time?",
+   "predict": "Before you start, guess. After a minute of strokes in time, will the glove feel like your hand? Will it feel the same if the two strokes are out of time? Say why you think so.",
+   "fair_test": "The same glove, the same two brushes and the same place for the real hand are used in both runs. Each run lasts two minutes. In one run, the helper strokes the glove and the hidden hand in time with each other. In the other run, the strokes are out of time. The helper strokes the same fingers with the same speed. Only the timing changes. The order of the two runs is swapped for a second child or for a second try.",
+   "results_table": [
+    "Run",
+    "Strokes in time or out of time",
+    "How much the glove felt like my hand, 0 to 10"
+   ],
+   "materials": [
+    {
+     "item": "a cloth or kitchen glove stuffed with cotton wool or crumpled paper",
+     "qty": 1
+    },
+    {
+     "item": "two soft paintbrushes or two soft brushes of the same size",
+     "qty": 2
+    },
+    {
+     "item": "a book or a folded sheet of cardboard to use as a screen",
+     "qty": 1
+    },
+    {
+     "item": "a table, with a long sleeve or a cloth to cover the wrist of the glove",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a helper",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "For each run, write how much the glove felt like your own hand, from 0 for not at all to 10 for just like my hand. Then write what I think, what I saw and why. Write if you felt nothing, because that is a result too.",
+   "context": "In this experiment you trick your senses with a stuffed glove and two brushes. You find out how your brain works out what counts as your own body, and you learn that this feeling can be moved.",
+   "setup": [
+    {
+     "art": "A child at a table with the left hand behind a standing book and a stuffed glove in front, with a sleeve laid over its wrist.",
+     "caption": "1. Hide your left hand behind a screen. Put the stuffed glove in front of you, with a sleeve over its wrist."
+    },
+    {
+     "art": "A helper with two brushes stroking the glove and the hidden hand at the same time.",
+     "caption": "2. The helper strokes the glove and your hidden hand at the same time with two brushes."
+    },
+    {
+     "art": "The helper stroking the glove and the hidden hand at different times.",
+     "caption": "3. In a second run, the helper strokes them out of time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Sit at a table with your left arm resting on it. Put a book standing up, or a folded sheet of cardboard, so that it hides your left hand from your eyes. Place the stuffed glove on the table in front of you, in a place where your hand would be if you could see it, about 15 centimetres to the right of your real hand. Lay a sleeve or a cloth over the glove's wrist and over your arm, so that the glove looks joined to your arm.",
+     "say": "Your own left hand is behind the screen. The glove is where you can see it. Do you think the glove could ever feel like your hand?",
+     "kid": "Hide your left hand behind a screen. Put the glove in view. Cover the wrist with a sleeve.",
+     "adult": false,
+     "parent": "Use a glove that is about the size of your child's hand. If you have no glove, stuff a clean sock or make a hand from paper, though a glove works better. The screen must hide the real hand completely. Stay close, and stop the test at once if your child feels odd or does not like it. The test is gentle. Do not hit, pinch or threaten the glove."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask your child to guess whether the glove will feel like their hand, and why. Write the guess and the reason.",
+     "say": "Will the glove feel like part of you after a minute? Will it matter if the strokes are not in time?",
+     "kid": "Guess. Will the glove feel like your hand? Will timing matter?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think your brain uses to decide what is your own hand?",
+       "good": [
+        "What it sees, and what it feels, if they match.",
+        "Matching signals from the eyes and the skin."
+       ]
+      }
+     ],
+     "parent": "Do not say what happens. Some children say it will not work. Some say it will. Write the guesses, and let the test answer."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Run 1, in time. Your child watches the glove only, not the screen. The helper holds a brush in each hand. For two minutes, the helper strokes the glove's index finger and your hidden index finger at exactly the same moment, with the same speed, about once each second. After two minutes, ask your child how much the glove felt like their hand, from 0 to 10. Write the number. Then ask: did the touch feel as if it came from the glove?",
+     "say": "Watch the glove, not the screen. Where do you feel the touch? Does the glove feel a bit like your hand?",
+     "kid": "Watch the glove. The helper strokes the glove and your hidden hand together for two minutes. Then give a number from 0 to 10.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the touch seem to come from?",
+       "good": [
+        "From the glove, for some people.",
+        "The brain joined the seen touch and the felt touch into one."
+       ]
+      }
+     ],
+     "parent": "About 2 in 3 people feel some of the effect, which means the touch seems to come from the glove, or the glove feels like their hand. The effect can take a minute to start. Some people feel nothing, and that is also a result. If your child has no feeling, check that the strokes were at the same moment and the screen hid the hand.",
+     "wait": "Strokes for 2 minutes"
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Rest for a minute and let your hand move freely. Then do run 2, out of time. For two minutes, the helper strokes the glove and your hidden finger with the same speed, but not at the same moment, with a gap of about half a second between them. Give a number from 0 to 10. Write it.",
+     "say": "Now the touch on the glove and the touch on your hand do not match. Does the glove feel as much like your hand?",
+     "kid": "Rest. Then the helper strokes the glove and your hidden hand, but not at the same moment. Give a number.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the feeling stronger or weaker when the strokes do not match?",
+       "good": [
+        "Weaker. Matching signals build the feeling.",
+        "The brain uses the match in time."
+       ]
+      }
+     ],
+     "parent": "Most people feel a weaker effect, or none, when the strokes are out of time. This shows that matching in time is what builds the feeling. If your numbers are the same, try again with a bigger gap, such as a whole second.",
+     "check": {
+      "t": "mcq",
+      "q": "Which signals make the glove feel like your own hand?",
+      "options": [
+       "Seen touch and felt touch happening together",
+       "Only what you see",
+       "Only what you feel"
+      ],
+      "a": 0,
+      "why": "The brain builds the feeling of owning a hand from matching signals. When the strokes are in time, the seen touch and the felt touch match. If you chose only sight or only touch, remember that out of time the effect is weaker."
+     }
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "Write what I think, what I saw and why. Say what the test cannot tell us. It shows that the feeling of owning a hand can be moved. It does not show what a self is. Put the glove and brushes away.",
+     "say": "What happened when the strokes were in time? What does that say about how you know your hand is yours?",
+     "kid": "Write what I think, what I saw and why. Say what the feeling of 'my hand' depends on.",
+     "adult": false,
+     "parent": "The test cannot tell us who or what the self is. It shows that the sense of owning a body is something the brain works out. Ask: if your brain can be tricked about your hand, what else about 'me' does it work out? The test also does not say how many people feel the effect, only that you can feel it.",
+     "think": "If the feeling of my hand can be moved to a glove, what makes my hand mine?"
+    }
+   ]
+  }
+ ]
 }
