@@ -144,12 +144,57 @@
   ],
   "games": [
    {
+    "unit": "sci.food.healthy-food.L1",
+    "id": "g1",
+    "title": "Wet, Damp or Dry? A food sorting game",
+    "subject": "sci",
+    "score": 47.0,
+    "pictured": 21,
+    "pieces": 21
+   },
+   {
+    "unit": "sci.water.water-sources-and-uses.L1",
+    "id": "g1",
+    "title": "Water Jobs",
+    "subject": "sci",
+    "score": 47.0,
+    "pictured": 20,
+    "pieces": 20
+   },
+   {
+    "unit": "sci.plants.plant-parts.L1",
+    "id": "g1",
+    "title": "Six Parts, One Plant: a card-collecting game",
+    "subject": "sci",
+    "score": 46.16666666666667,
+    "pictured": 23,
+    "pieces": 24
+   },
+   {
+    "unit": "sci.animals.animals-around-us.L1",
+    "id": "g1",
+    "title": "Feed Us! A feeding card game",
+    "subject": "sci",
+    "score": 45.33333333333333,
+    "pictured": 22,
+    "pieces": 24
+   },
+   {
     "unit": "sci.what-is-life.signs-of-life.L1",
     "id": "g1",
     "title": "Mother and Baby: a matching game",
     "subject": "sci",
-    "score": 42.0,
-    "pictured": 15,
+    "score": 44.0,
+    "pictured": 17,
+    "pieces": 20
+   },
+   {
+    "unit": "sci.food.where-food-comes-from.L1",
+    "id": "g2",
+    "title": "Who Made My Food? a memory game",
+    "subject": "sci",
+    "score": 43.0,
+    "pictured": 20,
     "pieces": 20
    },
    {
@@ -162,6 +207,24 @@
     "pieces": 18
    },
    {
+    "unit": "sci.animals.birds.L1",
+    "id": "g1",
+    "title": "Bird or Not a Bird? Look for the feathers",
+    "subject": "sci",
+    "score": 39.0,
+    "pictured": 12,
+    "pieces": 12
+   },
+   {
+    "unit": "sci.seeds-and-life-cycles.seeds-and-germination.L1",
+    "id": "g1",
+    "title": "Whose Seed? A memory game",
+    "subject": "sci",
+    "score": 39.0,
+    "pictured": 16,
+    "pieces": 16
+   },
+   {
     "unit": "sci.body.body-parts.L1",
     "id": "g2",
     "title": "Move Like Me: animal body cards",
@@ -169,69 +232,6 @@
     "score": 37.0,
     "pictured": 10,
     "pieces": 10
-   },
-   {
-    "unit": "sci.plants.plant-parts.L1",
-    "id": "g1",
-    "title": "Six Parts, One Plant: a card-collecting game",
-    "subject": "sci",
-    "score": 37.0,
-    "pictured": 12,
-    "pieces": 24
-   },
-   {
-    "unit": "sci.animals.birds.L1",
-    "id": "g1",
-    "title": "Bird or Not a Bird? Look for the feathers",
-    "subject": "sci",
-    "score": 35.66666666666667,
-    "pictured": 10,
-    "pieces": 12
-   },
-   {
-    "unit": "sci.animals.animals-around-us.L1",
-    "id": "g1",
-    "title": "Feed Us! A feeding card game",
-    "subject": "sci",
-    "score": 35.333333333333336,
-    "pictured": 10,
-    "pieces": 24
-   },
-   {
-    "unit": "sci.food.where-food-comes-from.L1",
-    "id": "g2",
-    "title": "Who Made My Food? a memory game",
-    "subject": "sci",
-    "score": 33.0,
-    "pictured": 10,
-    "pieces": 20
-   },
-   {
-    "unit": "sci.water.water-sources-and-uses.L1",
-    "id": "g1",
-    "title": "Water Jobs",
-    "subject": "sci",
-    "score": 32.0,
-    "pictured": 5,
-    "pieces": 20
-   },
-   {
-    "unit": "sci.food.healthy-food.L1",
-    "id": "g1",
-    "title": "Wet, Damp or Dry? A food sorting game",
-    "subject": "sci",
-    "score": 31.761904761904763,
-    "pictured": 5,
-    "pieces": 21
-   },
-   {
-    "unit": "sci.seeds-and-life-cycles.seeds-and-germination.L1",
-    "id": "g1",
-    "title": "Whose Seed? A memory game",
-    "subject": "sci",
-    "score": 30.25,
-    "pictured": 9,
-    "pieces": 16
    }
   ]
  },
@@ -384,8 +384,17 @@
     "id": "g1",
     "title": "Backbone Detective: a yes-or-no question game",
     "subject": "sci",
-    "score": 46.0,
-    "pictured": 19,
+    "score": 47.0,
+    "pictured": 20,
+    "pieces": 20
+   },
+   {
+    "unit": "sci.materials.testing-materials.L2",
+    "id": "g1",
+    "title": "The Right Material for the Job",
+    "subject": "sci",
+    "score": 47.0,
+    "pictured": 20,
     "pieces": 20
    },
    {
@@ -402,9 +411,36 @@
     "id": "g1",
     "title": "Covering Snap",
     "subject": "sci",
-    "score": 42.172413793103445,
-    "pictured": 22,
+    "score": 42.86206896551724,
+    "pictured": 23,
     "pieces": 29
+   },
+   {
+    "unit": "sci.habitats.city-nature.L2",
+    "id": "g1",
+    "title": "Call Over the Traffic",
+    "subject": "sci",
+    "score": 41.0,
+    "pictured": 14,
+    "pieces": 20
+   },
+   {
+    "unit": "sci.day-night-seasons.seasons.L2",
+    "id": "g2",
+    "title": "Three Piles: a season sorting race",
+    "subject": "sci",
+    "score": 39.38095238095238,
+    "pictured": 13,
+    "pieces": 21
+   },
+   {
+    "unit": "sci.animals.animal-bodies.L2",
+    "id": "g1",
+    "title": "Message Relay: who can get there?",
+    "subject": "sci",
+    "score": 38.515151515151516,
+    "pictured": 19,
+    "pieces": 33
    },
    {
     "unit": "sci.classification.sorting-living-things.L2",
@@ -425,15 +461,6 @@
     "pieces": 24
    },
    {
-    "unit": "sci.habitats.city-nature.L2",
-    "id": "g1",
-    "title": "Call Over the Traffic",
-    "subject": "sci",
-    "score": 35.0,
-    "pictured": 8,
-    "pieces": 20
-   },
-   {
     "unit": "sci.habitats.habitats.L2",
     "id": "g2",
     "title": "Guess My Habitat: a yes-or-no game",
@@ -441,33 +468,6 @@
     "score": 35.0,
     "pictured": 8,
     "pieces": 8
-   },
-   {
-    "unit": "sci.materials.testing-materials.L2",
-    "id": "g1",
-    "title": "The Right Material for the Job",
-    "subject": "sci",
-    "score": 33.0,
-    "pictured": 6,
-    "pieces": 20
-   },
-   {
-    "unit": "sci.animals.animal-bodies.L2",
-    "id": "g1",
-    "title": "Message Relay: who can get there?",
-    "subject": "sci",
-    "score": 31.242424242424242,
-    "pictured": 7,
-    "pieces": 33
-   },
-   {
-    "unit": "sci.day-night-seasons.seasons.L2",
-    "id": "g2",
-    "title": "Three Piles: a season sorting race",
-    "subject": "sci",
-    "score": 30.80952380952381,
-    "pictured": 4,
-    "pieces": 21
    }
   ]
  },
@@ -616,12 +616,39 @@
   ],
   "games": [
    {
+    "unit": "sci.animals.animals-around-us.L3",
+    "id": "g2",
+    "title": "Day Shift, Night Shift",
+    "subject": "sci",
+    "score": 47.0,
+    "pictured": 27,
+    "pieces": 27
+   },
+   {
     "unit": "sci.animal-behaviour.animal-learning.L3",
     "id": "g1",
     "title": "How Did They Learn?",
     "subject": "sci",
     "score": 43.66666666666667,
     "pictured": 20,
+    "pieces": 24
+   },
+   {
+    "unit": "sci.day-night-seasons.rhythms-of-nature.L3",
+    "id": "g1",
+    "title": "Nature's Clock: who is awake now?",
+    "subject": "sci",
+    "score": 43.29629629629629,
+    "pictured": 22,
+    "pieces": 27
+   },
+   {
+    "unit": "sci.genetics.dna-and-rna.L3",
+    "id": "g2",
+    "title": "Seed and Plant Pairs: a memory game",
+    "subject": "sci",
+    "score": 43.0,
+    "pictured": 24,
     "pieces": 24
    },
    {
@@ -643,6 +670,15 @@
     "pieces": 38
    },
    {
+    "unit": "sci.ecology.interdependence.L3",
+    "id": "g1",
+    "title": "Partners: a memory game of who helps whom",
+    "subject": "sci",
+    "score": 40.5,
+    "pictured": 21,
+    "pieces": 24
+   },
+   {
     "unit": "sci.classification.sorting-living-things.L3",
     "id": "g2",
     "title": "Make a Group",
@@ -661,33 +697,6 @@
     "pieces": 20
    },
    {
-    "unit": "sci.animals.animals-around-us.L3",
-    "id": "g2",
-    "title": "Day Shift, Night Shift",
-    "subject": "sci",
-    "score": 38.85185185185185,
-    "pictured": 16,
-    "pieces": 27
-   },
-   {
-    "unit": "sci.day-night-seasons.rhythms-of-nature.L3",
-    "id": "g1",
-    "title": "Nature's Clock: who is awake now?",
-    "subject": "sci",
-    "score": 38.85185185185185,
-    "pictured": 16,
-    "pieces": 27
-   },
-   {
-    "unit": "sci.ecology.interdependence.L3",
-    "id": "g1",
-    "title": "Partners: a memory game of who helps whom",
-    "subject": "sci",
-    "score": 38.83333333333333,
-    "pictured": 19,
-    "pieces": 24
-   },
-   {
     "unit": "sci.animals.animal-minds.L3",
     "id": "g1",
     "title": "True or Tall Tale?",
@@ -695,15 +704,6 @@
     "score": 38.2,
     "pictured": 14,
     "pieces": 25
-   },
-   {
-    "unit": "sci.genetics.dna-and-rna.L3",
-    "id": "g2",
-    "title": "Seed and Plant Pairs: a memory game",
-    "subject": "sci",
-    "score": 37.16666666666667,
-    "pictured": 17,
-    "pieces": 24
    }
   ]
  },
@@ -852,12 +852,21 @@
   ],
   "games": [
    {
+    "unit": "sci.animals.animal-bodies.L4",
+    "id": "g1",
+    "title": "Part, Problem, Price: a card game",
+    "subject": "sci",
+    "score": 40.84615384615385,
+    "pictured": 18,
+    "pieces": 26
+   },
+   {
     "unit": "sci.plants.plant-variety.L4",
     "id": "g1",
     "title": "Plant Shields: a pairs game",
     "subject": "sci",
-    "score": 33.666666666666664,
-    "pictured": 9,
+    "score": 35.888888888888886,
+    "pictured": 12,
     "pieces": 27
    },
    {
@@ -895,15 +904,6 @@
     "score": 27.0,
     "pictured": 0,
     "pieces": 20
-   },
-   {
-    "unit": "sci.animals.animal-bodies.L4",
-    "id": "g1",
-    "title": "Part, Problem, Price: a card game",
-    "subject": "sci",
-    "score": 27.0,
-    "pictured": 0,
-    "pieces": 26
    },
    {
     "unit": "sci.animals.animal-life-cycles.L4",
@@ -1092,9 +1092,27 @@
     "id": "g1",
     "title": "Spore, Cone or Flower?",
     "subject": "sci",
-    "score": 41.81481481481481,
-    "pictured": 20,
+    "score": 44.77777777777778,
+    "pictured": 24,
     "pieces": 27
+   },
+   {
+    "unit": "sci.animals.invertebrates.L5",
+    "id": "g1",
+    "title": "Group Detective: which of the five groups?",
+    "subject": "sci",
+    "score": 42.0,
+    "pictured": 30,
+    "pieces": 40
+   },
+   {
+    "unit": "sci.body.digestion.L5",
+    "id": "g1",
+    "title": "Right Juice, Right Place: the food molecule cards",
+    "subject": "sci",
+    "score": 39.0,
+    "pictured": 15,
+    "pieces": 25
    },
    {
     "unit": "sci.animals.animal-life-cycles.L5",
@@ -1115,15 +1133,6 @@
     "pieces": 36
    },
    {
-    "unit": "sci.animals.invertebrates.L5",
-    "id": "g1",
-    "title": "Group Detective: which of the five groups?",
-    "subject": "sci",
-    "score": 27.0,
-    "pictured": 0,
-    "pieces": 40
-   },
-   {
     "unit": "sci.animals.vertebrate-groups.L5",
     "id": "g1",
     "title": "Sure or Surprised? Twenty true or false cards",
@@ -1140,15 +1149,6 @@
     "score": 27.0,
     "pictured": 0,
     "pieces": 31
-   },
-   {
-    "unit": "sci.body.digestion.L5",
-    "id": "g1",
-    "title": "Right Juice, Right Place: the food molecule cards",
-    "subject": "sci",
-    "score": 27.0,
-    "pictured": 0,
-    "pieces": 25
    },
    {
     "unit": "sci.body.energy-from-food.L5",
