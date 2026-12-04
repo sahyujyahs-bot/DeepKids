@@ -342,7 +342,13 @@
       "A basket with a cooking pot: Cooking",
       "A basket with a soap and bubbles: Washing",
       "A basket with a leaf: Plants",
-      "A basket with a crow: Animals"
+      {
+       "f": "A basket with a crow: Animals",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-g1-1-04.jpg",
+        "credit": "avocat, CC BY, via iNaturalist"
+       }
+      }
      ]
     }
    ],

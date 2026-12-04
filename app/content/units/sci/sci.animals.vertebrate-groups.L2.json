@@ -1028,7 +1028,11 @@
       },
       {
        "f": "Hen",
-       "b": "Bird. Feathers, lays eggs with hard shells."
+       "b": "Bird. Feathers, lays eggs with hard shells.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-g1-0-13.jpg",
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Duck",

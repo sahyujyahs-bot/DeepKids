@@ -452,7 +452,11 @@
       },
       {
        "f": "Indian pangolin",
-       "b": "Scales. A pangolin is a mammal with scales!"
+       "b": "Scales. A pangolin is a mammal with scales!",
+       "img": {
+        "src": "media/cards/animals-around-us-g1-0-13.jpg",
+        "credit": "U.S. Fish and Wildlife Service Headquarters, CC BY 2.0, via Wikimedia Commons"
+       }
       },
       {
        "f": "Crocodile",

@@ -343,7 +343,11 @@
       },
       {
        "f": "A flower",
-       "b": "Butterfly, who sips the nectar inside."
+       "b": "Butterfly, who sips the nectar inside.",
+       "img": {
+        "src": "media/cards/animals-around-us-g1-1-05.jpg",
+        "credit": "Parth Kansara, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A fly",
