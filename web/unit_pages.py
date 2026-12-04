@@ -62,7 +62,7 @@ def unit_picture(u):
 QUESTIONS = json.load(open(os.path.join(ROOT, 'app', 'content', 'seo', 'howandwhy.json')))
 for _q in QUESTIONS: _q['slug'] = re.sub(r'[^a-z0-9]+', '-', _q['q'].lower().replace("'", '')).strip('-')
 
-def page(title, desc, path, body, extra_ld='', app='/', image=None):
+def page(title, desc, path, body, extra_ld='', app='/', image=None, body_class='', keywords=''):
     """image: (absolute url, width, height, alt) for the share picture; the site icon when a page has none"""
     url = f'{SITE}{path}'
     img, iw, ih, ialt = image or (f'{SITE}/icons/icon-512.png', 512, 512, 'DeepKids Gurukul: the homeschooling app for Indian families')
@@ -75,7 +75,7 @@ def page(title, desc, path, body, extra_ld='', app='/', image=None):
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-<meta name="author" content="DeepKids">
+<meta name="author" content="DeepKids">{('<meta name="keywords" content="' + esc(keywords) + '">' + '<link rel="alternate" hreflang="en-IN" href="' + url + '">') if keywords else ''}
 <meta name="theme-color" content="#fcfcf8">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DeepKids Gurukul">
@@ -100,7 +100,7 @@ def page(title, desc, path, body, extra_ld='', app='/', image=None):
 <link rel="stylesheet" href="/learn/learn.css">
 {extra_ld}
 </head>
-<body>
+<body{(" class=" + chr(34) + body_class + chr(34)) if body_class else ""}>
 <div class="top"><a class="brand" href="/learn/"><img src="/icons/icon-192.png" alt="" width="30" height="30">DeepKids Gurukul</a><a class="btn sm" href="{app}">Open the app</a></div>
 <main>
 {body}

@@ -16,7 +16,12 @@ for L, P in made.items():
         for p in P[kind]:
             pdf = os.path.join(DIR, p['file'])
             pages = int(next(l for l in subprocess.check_output(['pdfinfo', pdf], text=True).splitlines() if l.startswith('Pages:')).split()[1])
-            want = [1, pages] if kind == 'worksheets' else [1, 2, pages]
+            rules = pages
+            if kind == 'games':  # the rules page is the first page headed "Rules"; a long photo-credit list can spill onto a last page of its own
+                for n in range(1, pages + 1):
+                    if '\nRules\n' in subprocess.check_output(['pdftotext', '-f', str(n), '-l', str(n), pdf, '-'], text=True):
+                        rules = n; break
+            want = [1, pages] if kind == 'worksheets' else [1, 2, rules]
             want = sorted(set(w for w in want if w <= pages))
             out = os.path.join(DIR, 'previews', os.path.dirname(p['file']).split('/')[-1])
             os.makedirs(out, exist_ok=True)
