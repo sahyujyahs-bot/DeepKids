@@ -766,19 +766,15 @@ document.addEventListener(
   true,
 );
 document.addEventListener(
-  "click",
+  "change",
   (e) => {
     const b = e.target.closest("[data-fxbought]");
     if (!b) return;
-    e.preventDefault();
-    e.stopPropagation();
-    const k = b.dataset.fxbought,
-      B = (S.bought = S.bought || {});
-    if (B[k]) delete B[k];
-    else B[k] = today;
+    const B = (S.bought = S.bought || {});
+    if (b.checked) B[b.dataset.fxbought] = today;
+    else delete B[b.dataset.fxbought];
     commit();
-    b.textContent = B[k] ? "✔ We have it: added to the plan" : "We bought it";
-    toast(B[k] ? "Added. The parts that use it are now in the plan." : "Removed from the plan.");
+    toast(b.checked ? "Ticked. The parts that use it are now in the plan." : "Unticked. Removed from the plan.");
   },
   true,
 );

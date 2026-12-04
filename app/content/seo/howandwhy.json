@@ -1,0 +1,375 @@
+[
+ {
+  "n": 1,
+  "q": "Why do we have to breathe?",
+  "unit": "sci.animals.animal-bodies.L3",
+  "concept": "Why animals need oxygen",
+  "exact": false
+ },
+ {
+  "n": 2,
+  "q": "How do our lungs work?",
+  "unit": "sci.animals.animal-bodies.L3",
+  "concept": "How lungs work",
+  "exact": true
+ },
+ {
+  "n": 3,
+  "q": "Why do earthworms come out when it rains?",
+  "unit": "sci.animals.animal-bodies.L3",
+  "concept": "Why do earthworms come out when it rains?",
+  "exact": true,
+  "open": "Why do earthworms crawl onto roads after rain?"
+ },
+ {
+  "n": 4,
+  "q": "How does a woodpecker's head survive all that hammering?",
+  "unit": "sci.animals.animal-bodies.L4",
+  "concept": "How does a woodpecker's head survive the hits?",
+  "exact": true,
+  "open": "How does a woodpecker's head survive thousands of knocks a day?"
+ },
+ {
+  "n": 5,
+  "q": "Why are baby birds' mouths so bright?",
+  "unit": "sci.animals.animal-babies.L2",
+  "concept": "Why are chick mouths so bright?",
+  "exact": true,
+  "open": "Why do chick mouths have the colours they do?"
+ },
+ {
+  "n": 6,
+  "q": "Why does a caterpillar change into a butterfly?",
+  "unit": "sci.animals.animal-life-cycles.L3",
+  "concept": "Metamorphosis: a body that rebuilds itself",
+  "exact": false
+ },
+ {
+  "n": 7,
+  "q": "Why is there no insect as big as a dog?",
+  "unit": "sci.animals.insects.L3",
+  "concept": "Why is no insect as big as a dog? Scientists give three answers",
+  "exact": true
+ },
+ {
+  "n": 8,
+  "q": "Why is a camel's fat all in one hump?",
+  "unit": "sci.habitats.adaptations.L2",
+  "concept": "Why is a camel's fat in one hump?",
+  "exact": true
+ },
+ {
+  "n": 9,
+  "q": "How does a bird know when it is time to fly away for winter?",
+  "unit": "sci.animal-behaviour.migration.L4",
+  "concept": "How does a bird know when to leave?",
+  "exact": true,
+  "open": "How does a young bird, who has never made the journey, know when to leave and when to stop?"
+ },
+ {
+  "n": 10,
+  "q": "Why do so many birds sing early in the morning?",
+  "unit": "sci.sound.sources-of-sound.L1",
+  "concept": "Why do so many birds sing in the early morning?",
+  "exact": true,
+  "open": "Why do so many birds sing most at dawn?"
+ },
+ {
+  "n": 11,
+  "q": "How did birds start to fly?",
+  "unit": "sci.forces.flight.L3",
+  "concept": "How did birds start to fly?",
+  "exact": true,
+  "open": "How did birds first start to fly?"
+ },
+ {
+  "n": 12,
+  "q": "Why are leaves green and not black?",
+  "unit": "sci.plants.plant-parts.L3",
+  "concept": "Why are leaves green and not black?",
+  "exact": true,
+  "open": "Why are leaves green and not black?"
+ },
+ {
+  "n": 13,
+  "q": "Why does a touch-me-not plant fold up when we touch it?",
+  "unit": "sci.plants.plant-senses.L2",
+  "concept": "Why does a touch-me-not fold?",
+  "exact": true,
+  "open": "Does a touch-me-not feel a touch, the way we feel one?"
+ },
+ {
+  "n": 14,
+  "q": "Do plants really need soil?",
+  "unit": "sci.plants.what-plants-need.L3",
+  "concept": "Do plants need soil?",
+  "exact": true
+ },
+ {
+  "n": 15,
+  "q": "How does a plant know it is in the dark?",
+  "unit": "sci.plants.what-plants-need.L3",
+  "concept": "How does a plant know they are in the dark, or the warm?",
+  "exact": true,
+  "open": "Exactly how does a plant feel warmth?"
+ },
+ {
+  "n": 16,
+  "q": "How tall can a tree grow?",
+  "unit": "sci.plants.water-transport.L3",
+  "concept": "How tall can a tree grow?",
+  "exact": true,
+  "open": "How tall could a tree ever grow?"
+ },
+ {
+  "n": 17,
+  "q": "How long can a seed wait before it grows?",
+  "unit": "sci.seeds-and-life-cycles.seeds-and-germination.L3",
+  "concept": "How long can a seed wait?",
+  "exact": true,
+  "open": "How long can a seed stay alive?"
+ },
+ {
+  "n": 18,
+  "q": "How does bamboo count the years before it flowers?",
+  "unit": "sci.seeds-and-life-cycles.plant-life-cycle.L3",
+  "concept": "How does bamboo count the years?",
+  "exact": true,
+  "open": "How does bamboo count about 48 years before they flower, and how do clumps far apart stay in step?"
+ },
+ {
+  "n": 19,
+  "q": "Why do leaves 'sleep' at night?",
+  "unit": "sci.day-night-seasons.rhythms-of-nature.L3",
+  "concept": "Why do leaves 'sleep' at night?",
+  "exact": true,
+  "open": "Why do some leaves droop or fold at night?"
+ },
+ {
+  "n": 20,
+  "q": "How many seasons does India really have?",
+  "unit": "sci.day-night-seasons.seasons.L2",
+  "concept": "How many seasons does India have?",
+  "exact": true,
+  "open": "What brings the monsoon: hot land, the moving rain belt, or both?"
+ },
+ {
+  "n": 21,
+  "q": "Why do we need food?",
+  "unit": "sci.basic-needs.basic-needs.L3",
+  "concept": "Why we need food",
+  "exact": true
+ },
+ {
+  "n": 22,
+  "q": "Why do we have two kidneys when one is enough?",
+  "unit": "sci.body.kidneys-and-waste.L4",
+  "concept": "Why do we have two kidneys when one is enough?",
+  "exact": true
+ },
+ {
+  "n": 23,
+  "q": "Why is our body temperature about 37 degrees?",
+  "unit": "sci.body.keeping-balance.L3",
+  "concept": "Why about 37 degrees?",
+  "exact": true,
+  "open": "Why did mammals end up at about 37 degrees, and birds at about 40?"
+ },
+ {
+  "n": 24,
+  "q": "Why do we sleep?",
+  "unit": "sci.health.exercise-and-rest.L3",
+  "concept": "Why do we sleep at all?",
+  "exact": true,
+  "open": "Why do animals need to sleep at all?"
+ },
+ {
+  "n": 25,
+  "q": "Is the five-second rule true?",
+  "unit": "sci.food.food-safety.L3",
+  "concept": "Is the five-second rule true?",
+  "exact": true
+ },
+ {
+  "n": 26,
+  "q": "Is a tomato a fruit or a vegetable?",
+  "unit": "sci.food.where-food-comes-from.L3",
+  "concept": "Is a tomato a fruit or a vegetable?",
+  "exact": true
+ },
+ {
+  "n": 27,
+  "q": "Why do we like different foods?",
+  "unit": "sci.me-and-others.me-and-others.L1",
+  "concept": "Why do we like different foods?",
+  "exact": true
+ },
+ {
+  "n": 28,
+  "q": "How many colours are in a rainbow?",
+  "unit": "sci.light.colour.L3",
+  "concept": "How many colours are in a rainbow?",
+  "exact": true
+ },
+ {
+  "n": 29,
+  "q": "Why do fireflies glow?",
+  "unit": "sci.light.living-light.L3",
+  "concept": "Why did fireflies start glowing?",
+  "exact": false
+ },
+ {
+  "n": 30,
+  "q": "Why do some mushrooms glow in the dark?",
+  "unit": "sci.light.living-light.L3",
+  "concept": "Why do mushrooms glow?",
+  "exact": true,
+  "open": "Why do most glowing mushrooms glow?"
+ },
+ {
+  "n": 31,
+  "q": "What is a shadow?",
+  "unit": "sci.light.shadows.L2",
+  "concept": "What a shadow is",
+  "exact": true
+ },
+ {
+  "n": 32,
+  "q": "Why does a thrown ball keep going?",
+  "unit": "sci.forces.push-and-pull.L3",
+  "concept": "Why does a thrown ball keep going?",
+  "exact": true
+ },
+ {
+  "n": 33,
+  "q": "How were giant stones raised long ago?",
+  "unit": "sci.forces.simple-machines.L3",
+  "concept": "How were giant stones raised long ago?",
+  "exact": true,
+  "open": "How did the builders of India's temples and stepwells, like those in Gujarat and Rajasthan, lift and place stones weighing many tonnes?"
+ },
+ {
+  "n": 34,
+  "q": "Can you jump into space?",
+  "unit": "sci.gravity.falling.L3",
+  "concept": "Can you jump into space? Escape speed",
+  "exact": true
+ },
+ {
+  "n": 35,
+  "q": "Where does a sound go when it fades?",
+  "unit": "sci.sound.sources-of-sound.L3",
+  "concept": "Where does a sound go when it fades?",
+  "exact": true
+ },
+ {
+  "n": 36,
+  "q": "How small is an atom?",
+  "unit": "sci.the-very-small.atoms.L3",
+  "concept": "How small is an atom?",
+  "exact": true
+ },
+ {
+  "n": 37,
+  "q": "Why are solids, liquids and gases so different?",
+  "unit": "sci.states.solids-liquids-gases.L2",
+  "concept": "Why are they so different? Tiny particles",
+  "exact": true
+ },
+ {
+  "n": 38,
+  "q": "Is glass really a very slow liquid?",
+  "unit": "sci.states.liquids-up-close.L3",
+  "concept": "Is glass a very slow liquid?",
+  "exact": true,
+  "open": "What exactly happens to the particles when a hot liquid slows down and becomes glass?"
+ },
+ {
+  "n": 39,
+  "q": "Why does the Moon change shape?",
+  "unit": "sci.sky.moon-phases.L3",
+  "concept": "Half of the Moon is always lit",
+  "exact": false
+ },
+ {
+  "n": 40,
+  "q": "How was the Moon made?",
+  "unit": "sci.sky.moon-phases.L3",
+  "concept": "How was the Moon made? The detective story",
+  "exact": true,
+  "open": "Exactly how was the Moon made?"
+ },
+ {
+  "n": 41,
+  "q": "Why does a shooting star glow?",
+  "unit": "sci.sky.moons-asteroids-comets.L3",
+  "concept": "Why a shooting star glows",
+  "exact": true
+ },
+ {
+  "n": 42,
+  "q": "Is Pluto a planet?",
+  "unit": "sci.sky.solar-system.L3",
+  "concept": "Is Pluto a planet?",
+  "exact": true
+ },
+ {
+  "n": 43,
+  "q": "Why do we count minutes in sixties?",
+  "unit": "sci.sky.history-of-astronomy.L3",
+  "concept": "Why do we count minutes in sixties?",
+  "exact": true,
+  "open": "Why did the Babylonians count in sixties?"
+ },
+ {
+  "n": 44,
+  "q": "Why does the monsoon come?",
+  "unit": "sci.weather.clouds-and-rain.L3",
+  "concept": "Why does the monsoon come? Scientists give more than one picture",
+  "exact": true
+ },
+ {
+  "n": 45,
+  "q": "Can animals tell the weather before we can?",
+  "unit": "sci.weather.forecasting.L3",
+  "concept": "Can animals forecast the weather?",
+  "exact": true,
+  "open": "Can animals really sense rain coming a day or more ahead?"
+ },
+ {
+  "n": 46,
+  "q": "Why should we save water if the Earth has so much?",
+  "unit": "sci.water.saving-water.L3",
+  "concept": "Why save water if the Earth has so much?",
+  "exact": true
+ },
+ {
+  "n": 47,
+  "q": "Where is 'away' when we throw things away?",
+  "unit": "sci.environment.caring.L3",
+  "concept": "Where is 'away'?",
+  "exact": true
+ },
+ {
+  "n": 48,
+  "q": "Do house plants really clean the air?",
+  "unit": "sci.environment.pollution.L3",
+  "concept": "Do house plants clean the air in a room?",
+  "exact": true
+ },
+ {
+  "n": 49,
+  "q": "Why do we practise making ten?",
+  "unit": "math.addition-subtraction.number-facts.L1",
+  "concept": "Why do we practise making ten?",
+  "exact": true
+ },
+ {
+  "n": 50,
+  "q": "Is zero a number? Why does 'none' count?",
+  "unit": "math.number-sense.zero.L1",
+  "concept": "Is none a number?",
+  "exact": true,
+  "open": "Was zero found or made?"
+ }
+]

@@ -215,6 +215,10 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
 for i, x in data['units'].items():
     if not x.get('pic'):
         x['pic'] = next((y['pic'] for j, y in data['units'].items() if y.get('pic') and j.rsplit('.', 1)[0] == i.rsplit('.', 1)[0]), '')
+# the curriculum's own links for each unit (what it builds on, where it goes deeper, what it connects to), only to units that exist
+for i, x in data['units'].items():
+    L = {k: [j for j in SUB.get(i, {}).get(src, []) if j in data['units'] and j != i] for k, src in (('pre', 'prerequisites'), ('deep', 'go_deep'), ('wide', 'go_wide'))}
+    if any(L.values()): x['links'] = {k: v for k, v in L.items() if v}
 # a class-plan topic with no unit at its own class links to the units its board chapters link to (so it gets their picture)
 CU = {i['k']: (i.get('c') or {}).get('units', []) for i in data['items']}
 STOP = {'where', 'from', 'came', 'what', 'with', 'their', 'that', 'this', 'world', 'stories'}
