@@ -132,9 +132,9 @@ def unit_page(u, siblings):
         share = (f'{SITE}{path}hero.webp', w, h, alt)
         hero = (f'<figure class="fig"><img class="hero" src="{path}hero.webp" alt="{esc(alt)}" width="{w}" height="{h}" fetchpriority="high">'
                 + (f'<figcaption class="note">Picture: {esc(credit)}</figcaption>' if credit else '') + '</figure>')
-    b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › {esc(subj_name)} › {esc(topic_name)}</p>',
-         f'<p class="eyebrow">{esc(subj_name)} · Class {u["level"]} · {esc(sub_name)}</p>', f'<h1>{esc(title)}</h1>',
-         f'<p class="lead">{esc(sm)}</p>', hero]
+    where = f'<a href="/class-{u["level"]}-science/">Class {u["level"]} science</a>' if subj == 'sci' else esc(subj_name)
+    b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › {where} › {esc(topic_name)}</p>',
+         f'<header class="chero"><p class="eyebrow">{esc(subj_name)} · Class {u["level"]} · {esc(sub_name)}</p><h1>{esc(title)}</h1><p class="lead">{esc(sm)}</p></header>', hero]
     outs = [o for o in u.get('outcomes') or [] if o]
     if outs:
         b.append('<section><h2>What your child will learn</h2><ul class="pts">' + ''.join(f'<li>{esc(o)}</li>' for o in outs[:3]) + '</ul>')
@@ -186,7 +186,7 @@ def unit_page(u, siblings):
     # the title Google shows is about 60 characters: the brand goes on only when it fits
     full = f'{title} (Class {u["level"]})'
     full += ' · DeepKids' if len(full) <= 49 else ''
-    return path, page(full, desc, path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}', share), out
+    return path, page(full, desc, path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}', share, body_class='mid'), out
 
 def build(pub):
     """Write web/public/learn/. Returns the list of page paths, for the sitemap."""
@@ -205,19 +205,22 @@ def build(pub):
         for src, name in files: shutil.copy(src, os.path.join(d, name))
         paths.append(path)
     # the hub: every lesson, by subject and topic
-    b = ['<p class="crumbs"><a href="/">DeepKids Gurukul</a> › Lessons</p>', '<h1>Lessons for curious children</h1>',
-         '<p class="lead">Previews of the lessons inside DeepKids Gurukul, the homeschooling app for Indian families. Each page shows a taste of the lesson and everything the app holds for it.</p>']
-    b.append('<div class="card"><h3><a href="/homeschool-science-curriculum-india/">Homeschool science curriculum, Classes 1 to 5</a></h3><p>Topics by class, matched to NCERT, Cambridge Primary and NIOS. '
-             + ' · '.join(f'<a href="/class-{c}-science/">Class {c}</a>' for c in range(1, 6)) + '</p></div>')
-    b.append('<div class="card"><h3><a href="/learn/howandwhy/">How and why: the questions children ask</a></h3><p>%d questions, answered plainly, with the different views shown side by side.</p></div>' % len(QUESTIONS))
+    nsci = sum(1 for u in units if u['id'].startswith('sci.'))
+    b = ['<p class="crumbs"><a href="/">DeepKids Gurukul</a> › Lessons</p>',
+         f'<header class="chero"><p class="eyebrow">Science and maths · Ages 6 to 10</p><h1>Lessons for curious children</h1>'
+         '<p class="lead">Previews of the lessons inside DeepKids Gurukul, the homeschooling app for Indian families. Each page shows a taste of the lesson and everything the app holds for it.</p>'
+         f'<div class="cstats"><div><b>{len(units)}</b><small>lessons</small></div><div><b>{nsci}</b><small>science</small></div><div><b>{len(units) - nsci}</b><small>maths</small></div><div><b>{len(QUESTIONS)}</b><small>how and why</small></div></div></header>']
+    b.append('<div class="cgrid2"><a class="classcard" href="/homeschool-science-curriculum-india/"><span class="num">1-5</span><span><b>Homeschool science curriculum, Classes 1 to 5</b><br><span class="note">Topics by class, matched to NCERT, Cambridge Primary and NIOS</span></span></a>'
+             '<a class="classcard" href="/learn/howandwhy/"><span class="num">?</span><span><b>How and why: the questions children ask</b><br><span class="note">%d questions, answered plainly, with the different views side by side</span></span></a></div>' % len(QUESTIONS))
+    b.append('<nav class="classnav" aria-label="Science by class">' + ''.join(f'<a href="/class-{c}-science/">Class {c} science</a>' for c in range(1, 6)) + '</nav>')
     for subj in sorted({u['id'].split('.')[0] for u in units}, key=lambda s: s != 'sci'):
-        b.append(f'<section class="topic"><h2>{esc(SUBJECT.get(subj, subj.capitalize()))}</h2>')
+        b.append(f'<section><h2>{esc(SUBJECT.get(subj, subj.capitalize()))}</h2><div class="tgrid">')
         topics = {}
         for u in units:
             if u['id'].startswith(subj + '.'): topics.setdefault(u['id'].split('.')[1], []).append(u)
         for t, us in topics.items():
-            b.append(f'<h3>{esc(nice(t))}</h3><ul>' + ''.join(f'<li><a href="/learn/{slug(u["id"])}/">{esc(u["title"])}</a> <span class="note">Class {u["level"]}</span></li>' for u in sorted(us, key=lambda x: (x['id'].split('.')[2], x['level']))) + '</ul>')
-        b.append('</section>')
+            b.append(f'<div class="tcard"><h3>{esc(nice(t))}</h3><ul class="lessons">' + ''.join(f'<li><a href="/learn/{slug(u["id"])}/">{esc(u["title"])}</a> <span class="note">Class {u["level"]}</span></li>' for u in sorted(us, key=lambda x: (x['id'].split('.')[2], x['level']))) + '</ul></div>')
+        b.append('</div></section>')
     hub_desc = 'Previews of the science and maths lessons inside DeepKids Gurukul, a homeschooling app for Indian families: big questions, activities, experiments and stories.'
     ld = json.dumps({'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', 'name': 'Lessons for curious children', 'description': hub_desc, 'url': SITE + '/learn/', 'inLanguage': 'en-IN',
@@ -228,5 +231,5 @@ def build(pub):
             {'@type': 'ListItem', 'position': 1, 'name': 'DeepKids Gurukul', 'item': SITE + '/'},
             {'@type': 'ListItem', 'position': 2, 'name': 'Lessons', 'item': SITE + '/learn/'}]}]}, ensure_ascii=False).replace('</', '<\\/')
     open(os.path.join(out, 'index.html'), 'w').write(page('Lessons: science and maths for curious children · DeepKids Gurukul', hub_desc, '/learn/', '\n'.join(b),
-        f'<script type="application/ld+json">{ld}</script>'))
+        f'<script type="application/ld+json">{ld}</script>', body_class='wide'))
     return paths

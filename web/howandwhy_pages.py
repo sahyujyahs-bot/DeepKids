@@ -57,7 +57,7 @@ def question_page(q, unit):
     body = desc_text if e.get('definition') else desc_text[len(lead):].strip()
     fig, share = picture(q, unit, path)
     b = [f'<p class="crumbs"><a href="/">Home</a> › <a href="/learn/">Learn</a> › <a href="{BASE}">How and why</a> › {esc(q["q"])}</p>',
-         f'<h1>{esc(q["q"])}</h1>', f'<p class="lead">{esc(lead)}</p>', fig]
+         f'<header class="chero"><p class="eyebrow">How and why</p><h1>{esc(q["q"])}</h1><p class="lead">{esc(lead)}</p></header>', fig]
     if body: b.append(f'<section><h2>The longer answer</h2><p>{esc(body)}</p></section>')
     exs = [x for x in e.get('examples') or [] if x]
     if exs: b.append('<section><h2>Look at it this way</h2><ul class="pts">' + ''.join(f'<li>{esc(x)}</li>' for x in exs[:3]) + '</ul></section>')
@@ -81,7 +81,7 @@ def question_page(q, unit):
          'mainEntity': {'@type': 'Question', 'name': q['q'], 'acceptedAnswer': {'@type': 'Answer', 'text': (lead + ' ' + body).strip(), 'url': SITE + path}}},
         {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(crumbs)]}]},
         ensure_ascii=False).replace('</', '<\\/')
-    return path, page(f'{q["q"]} · DeepKids Gurukul', cut(lead, 150), path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}', share)
+    return path, page(f'{q["q"]} · DeepKids Gurukul', cut(lead, 150), path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}', share, body_class='mid')
 
 def build(pub):
     """Write web/public/learn/howandwhy/. Returns the page paths, for the sitemap."""
@@ -98,8 +98,8 @@ def build(pub):
         os.makedirs(os.path.join(pub, path.strip('/')), exist_ok=True)
         open(os.path.join(pub, path.strip('/'), 'index.html'), 'w').write(doc)
         paths.append(path)
-    b = ['<p class="crumbs"><a href="/">Home</a> › <a href="/learn/">Learn</a> › How and why</p>', '<h1>How and why: the questions children ask</h1>',
-         '<p class="lead">Children ask big questions. Here are %d of them, answered plainly. Where scientists or traditions see it differently, you will see the different views side by side, and what nobody knows yet. Each answer leads to the lesson in DeepKids Gurukul that goes deeper.</p>' % len(QUESTIONS),
+    b = ['<p class="crumbs"><a href="/">Home</a> › <a href="/learn/">Learn</a> › How and why</p>', '<header class="chero"><p class="eyebrow">How and why</p><h1>How and why: the questions children ask</h1>',
+         '<p class="lead">Children ask big questions. Here are %d of them, answered plainly. Where scientists or traditions see it differently, you will see the different views side by side, and what nobody knows yet. Each answer leads to the lesson in DeepKids Gurukul that goes deeper.</p></header>' % len(QUESTIONS),
          '<ol class="qlist">' + ''.join(f'<li><a href="{BASE}{q["slug"]}/">{esc(q["q"])}</a></li>' for q in QUESTIONS) + '</ol>']
     ld = json.dumps({'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', 'name': 'How and why: the questions children ask', 'description': HUB_DESC, 'url': SITE + BASE, 'inLanguage': 'en-IN',
@@ -111,5 +111,5 @@ def build(pub):
             {'@type': 'ListItem', 'position': 2, 'name': 'Learn', 'item': SITE + '/learn/'},
             {'@type': 'ListItem', 'position': 3, 'name': 'How and why', 'item': SITE + BASE}]}]}, ensure_ascii=False).replace('</', '<\\/')
     share = (SITE + BASE + SUBJECT_PICTURE['sci'], 640, 640, 'Two children look closely at a seedling and a ladybird through a magnifying glass. A drawing made for DeepKids.')
-    open(os.path.join(out, 'index.html'), 'w').write(page('How and why: the questions children ask · DeepKids Gurukul', HUB_DESC, BASE, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', '/', share))
+    open(os.path.join(out, 'index.html'), 'w').write(page('How and why: the questions children ask · DeepKids Gurukul', HUB_DESC, BASE, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', '/', share, body_class='mid'))
     return paths
