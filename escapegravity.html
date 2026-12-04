@@ -1124,9 +1124,8 @@
 
   <div id="drag-hint"><span class="dh-star">✦</span>&nbsp;&nbsp;grab &amp; toss the illustrations&nbsp;&nbsp;<span class="dh-star r">✦</span></div>
 
-  <script src="cards.js?v=13"></script>
-  <script src="vendor/matter.min.js?v=0.19.0"></script>
   <script>
+    window.__egStartScene = function () {
 
     /* ── Main scene ───────────────────────────────────────────── */
     (function () {
@@ -1905,6 +1904,30 @@
         }
       }, 7000);
 
+    })();
+    };
+
+    /* Load the physics libraries after the page has painted. They used to be
+       blocking <script> tags, which held back first paint and cost a phone
+       about 2s of CPU before any text showed. The CSS teaser card above keeps
+       the hero moving until the real scene takes over. */
+    (function () {
+      function load(src, cb) {
+        var s = document.createElement('script');
+        s.src = src; s.onload = cb;
+        document.head.appendChild(s);
+      }
+      function go() {
+        load('cards.js?v=13', function () {
+          load('vendor/matter.min.js?v=0.19.0', window.__egStartScene);
+        });
+      }
+      function idle() {
+        if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 1200 });
+        else setTimeout(go, 200);
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', idle);
+      else idle();
     })();
 
     /* ── Title morph: hero centre → nav logo on scroll ───────
