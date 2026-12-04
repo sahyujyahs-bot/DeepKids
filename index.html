@@ -61,7 +61,7 @@
 
   <!-- The hero art is the largest thing on the first screen, so it is
        asked for in the head rather than discovered when the body parses. -->
-  <link rel="preload" href="hero-play.webp" as="image" type="image/webp" fetchpriority="high"/>
+  <link rel="preload" href="hero-play.webp" as="image" type="image/webp" imagesrcset="hero-play-800.webp 800w, hero-play.webp 1500w" imagesizes="(max-width: 800px) 100vw, 800px" fetchpriority="high"/>
   <link rel="preload" href="norwester.ttf" as="font" type="font/ttf" crossorigin/>
   <link rel="preload" href="fonts/futura-book.otf" as="font" type="font/opentype" crossorigin/>
 
@@ -538,7 +538,7 @@
            first and then fetch a second, purpose-drawn one after window
            load and swap it in — two hero downloads and a visible change
            of picture. object-fit:contain handles the shape difference. -->
-      <img id="hero-art" src="hero-play.webp" alt="Four children around a table playing EscapeGravity — one balancing on one leg, one holding a Force Card, a frisbee and the SCI. box on the table — drawn for DeepKids" width="1500" height="2100" fetchpriority="high" decoding="async"/>
+      <img id="hero-art" src="hero-play.webp" srcset="hero-play-800.webp 800w, hero-play.webp 1500w" sizes="(max-width: 800px) 100vw, 800px" alt="Four children around a table playing EscapeGravity — one balancing on one leg, one holding a Force Card, a frisbee and the SCI. box on the table — drawn for DeepKids" width="1500" height="2100" fetchpriority="high" decoding="async"/>
     </div>
     <!-- The ticker is the hero's last row, not a section below it, so the
          whole first screen ends exactly where the hero ends. -->
@@ -605,10 +605,10 @@
     </div>
     <div class="play-grid rv">
       <div class="play-col">
-        <div class="play-item"><img src="gallery-wa0000.webp" alt="Children at a DeepKids playtest, one taking their turn while the others watch" loading="lazy" decoding="async"></div>
-        <div class="play-item"><img src="gallery-wa0022.webp" alt="Paper boats folded by children floating in a puddle during a hands-on science challenge" loading="lazy" decoding="async"></div>
-        <div class="play-item"><img src="gallery-wa0023.webp" alt="Children and parents playing the EscapeGravity science board game together on the floor" loading="lazy" decoding="async"></div>
-        <div class="play-item"><img src="gallery-wa0031.webp" alt="A family playing EscapeGravity on a veranda table — a screen-free after-school activity" loading="lazy" decoding="async"></div>
+        <div class="play-item"><img src="gallery-wa0000-640.webp" width="640" height="480" alt="Children at a DeepKids playtest, one taking their turn while the others watch" loading="lazy" decoding="async"></div>
+        <div class="play-item"><img src="gallery-wa0022-640.webp" width="640" height="480" alt="Paper boats folded by children floating in a puddle during a hands-on science challenge" loading="lazy" decoding="async"></div>
+        <div class="play-item"><img src="gallery-wa0023-640.webp" width="480" height="640" alt="Children and parents playing the EscapeGravity science board game together on the floor" loading="lazy" decoding="async"></div>
+        <div class="play-item"><img src="gallery-wa0031-640.webp" width="480" height="640" alt="A family playing EscapeGravity on a veranda table — a screen-free after-school activity" loading="lazy" decoding="async"></div>
       </div>
       <div class="play-col">
         <div class="play-item play-vid">
@@ -677,7 +677,7 @@
     </div>
     <div class="pq-grid">
       <div class="pq-card rv">
-        <img class="pq-photo" src="gallery-wa0000.webp" alt="Children at a DeepKids playtest, one taking their turn while the others watch" loading="lazy" decoding="async">
+        <img class="pq-photo" src="gallery-wa0000-640.webp" width="640" height="480" alt="Children at a DeepKids playtest, one taking their turn while the others watch" loading="lazy" decoding="async">
         <div class="pq-body">
           <div class="pq-stars">★★★★★</div>
           <p>“Such a fun game — the kids enjoy the physical challenges so much they don't even realise how much they're learning.”</p>
@@ -685,7 +685,7 @@
         </div>
       </div>
       <div class="pq-card rv rv2">
-        <img class="pq-photo" src="gallery-wa0023.webp" alt="Children and parents playing the EscapeGravity science board game together on the floor" loading="lazy" decoding="async">
+        <img class="pq-photo" src="gallery-wa0023-640.webp" width="480" height="640" alt="Children and parents playing the EscapeGravity science board game together on the floor" loading="lazy" decoding="async">
         <div class="pq-body">
           <div class="pq-stars">★★★★★</div>
           <p>“Finally, screen-free engagement that's actually enriching. My daughter now explains gravity and air resistance to <em>me</em>.”</p>
@@ -693,7 +693,7 @@
         </div>
       </div>
       <div class="pq-card rv rv3">
-        <img class="pq-photo" src="review-kids-floor.webp" alt="Five children playing the EscapeGravity board game on the floor at home" loading="lazy" decoding="async" style="object-position:center 42%;">
+        <img class="pq-photo" src="review-kids-floor-640.webp" width="640" height="981" alt="Five children playing the EscapeGravity board game on the floor at home" loading="lazy" decoding="async" style="object-position:center 42%;">
         <div class="pq-body">
           <div class="pq-stars">★★★★★</div>
           <p>“He knows so much now about forces, the Earth, its atmosphere… When school gets to these topics, I'm sure he'll ace them.”</p>
@@ -811,6 +811,14 @@ var SHOTS = {
               {src:'sp-17.webp', alt:'Multicellularity And The First Plant \u2014 red and orange algae fanning out through a lit ocean', framed:true},
               {src:'sp-36.webp', alt:'Octopus \u2014 patterned arms curling across the page in blues and greens', framed:true}]
 };
+/* The strip shows each picture at most ~440px tall, so it gets an 800px copy;
+   the full-size file is still what the zoom view opens. */
+var HAS_800 = ["board-prototype", "Lightest_Items_Wins", "box-contents", "sci-box-photo", "sci-box-cards", "evo-open-nobg", "evo-cover", "evo-flat", "sp-23", "sp-17", "sp-36"];
+var HAS_640 = ["sci-brahmagupta-front","sci-noether-front","sci-brahmagupta-back","sci-noether-back"];
+function stripSrc(s){
+  var n = s.replace(/\.webp$/, '');
+  return HAS_800.indexOf(n) > -1 ? n + '-800.webp' : HAS_640.indexOf(n) > -1 ? n + '-640.webp' : s;
+}
 CATALOG.forEach(function(p){
   p.shots = SHOTS[p.sku] || [{ src: p.img }];
   var c = COPY[p.sku] || {};
@@ -872,7 +880,7 @@ document.addEventListener('click', function(e){
     var card = document.createElement('article');
     card.className = 'card rv' + (i ? ' rv' + Math.min(i + 1, 3) : '');
     var shots = p.shots.map(function(sh){
-      return '<span><img src="' + sh.src + '" alt="' + (sh.alt || p.name) + '"' + (sh.framed ? ' class="framed"' : '') +
+      return '<span><img src="' + stripSrc(sh.src) + '" alt="' + (sh.alt || p.name) + '"' + (sh.framed ? ' class="framed"' : '') +
              ' loading="lazy" decoding="async"/></span>';
     }).join('');
     var dots = p.shots.map(function(_, n){ return '<i' + (n ? '' : ' class="on"') + '></i>'; }).join('');
