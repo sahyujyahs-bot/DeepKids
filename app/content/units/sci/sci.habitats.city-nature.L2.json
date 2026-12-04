@@ -370,13 +370,17 @@
      "items": [
       {
        "f": "A bus goes past",
-       "b": "Make loud noise for 5 seconds."
+       "b": "Make loud noise for 5 seconds.",
+       "img": {
+        "src": "media/cards/city-nature-L2-g1-2-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A horn honks",
        "b": "Make loud noise for 2 seconds.",
        "img": {
-        "src": "media/cards/city-nature-g1-2-01.jpg",
+        "src": "media/cards/city-nature-L2-g1-2-01.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -390,21 +394,33 @@
       },
       {
        "f": "Early morning, empty road",
-       "b": "Make no noise for 5 seconds."
+       "b": "Make no noise for 5 seconds.",
+       "img": {
+        "src": "media/cards/city-nature-L2-g1-2-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lorry rumbles past",
-       "b": "Make loud, low noise for 6 seconds."
+       "b": "Make loud, low noise for 6 seconds.",
+       "img": {
+        "src": "media/cards/city-nature-L2-g1-2-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A scooter goes by",
-       "b": "Make loud noise for 3 seconds."
+       "b": "Make loud noise for 3 seconds.",
+       "img": {
+        "src": "media/cards/city-nature-L2-g1-2-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wedding band goes by",
        "b": "Make loud noise for 6 seconds.",
        "img": {
-        "src": "media/cards/city-nature-g1-2-07.jpg",
+        "src": "media/cards/city-nature-L2-g1-2-07.jpg",
         "credit": "drawn for DeepKids"
        }
       }

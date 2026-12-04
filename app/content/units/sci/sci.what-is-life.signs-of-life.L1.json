@@ -271,7 +271,11 @@
       },
       {
        "f": "Chick",
-       "b": "Young. Grows up to be a hen or a rooster."
+       "b": "Young. Grows up to be a hen or a rooster.",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cow",
@@ -301,7 +305,7 @@
        "f": "Tadpole",
        "b": "Young. Grows legs and becomes a frog.",
        "img": {
-        "src": "media/cards/signs-of-life-g1-0-05.jpg",
+        "src": "media/cards/signs-of-life-L1-g1-0-05.jpg",
         "credit": "drawn for DeepKids"
        }
       },

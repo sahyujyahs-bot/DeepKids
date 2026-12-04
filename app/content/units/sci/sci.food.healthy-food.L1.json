@@ -698,7 +698,7 @@
        "f": "Tomato",
        "b": "Wet. A tomato drips juice when you squeeze it.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-02.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-02.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -722,7 +722,7 @@
        "f": "Buttermilk",
        "b": "Wet. Buttermilk is mostly water, with a little curd.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-05.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-05.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -730,7 +730,7 @@
        "f": "Milk",
        "b": "Wet. Milk is mostly water.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-06.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-06.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -738,7 +738,7 @@
        "f": "Curd",
        "b": "Wet. Curd is mostly water, but the water is held inside a thick set, so it does not run.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-07.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-07.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -754,7 +754,7 @@
        "f": "Cooked rice",
        "b": "Damp. The grains took in water in the pot.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-09.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-09.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -762,7 +762,7 @@
        "f": "Idli",
        "b": "Damp. Idlis are steamed, and hold water inside.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-10.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-10.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -770,7 +770,7 @@
        "f": "Chapati",
        "b": "Damp. A fresh chapati holds some water, but less than rice.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-11.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-11.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -778,7 +778,7 @@
        "f": "Biscuit",
        "b": "Dry. A biscuit is baked until almost all the water is gone.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-12.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-12.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -786,7 +786,7 @@
        "f": "Roasted chana",
        "b": "Dry. Roasting drives out the water.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-13.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-13.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -794,7 +794,7 @@
        "f": "Murmura or pori",
        "b": "Dry. Puffed rice is crisp and dry.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-14.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-14.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -802,7 +802,7 @@
        "f": "Groundnuts",
        "b": "Dry. Groundnuts hold very little water.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-15.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-15.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -810,7 +810,7 @@
        "f": "Papad",
        "b": "Dry. Papad is dried in the sun before it is fried or roasted.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-16.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-16.jpg",
         "credit": "drawn for DeepKids"
        }
       },
@@ -818,7 +818,7 @@
        "f": "Dry rice grains",
        "b": "Dry. Raw rice grains are hard. They go soft only after cooking in water.",
        "img": {
-        "src": "media/cards/healthy-food-g1-0-17.jpg",
+        "src": "media/cards/healthy-food-L1-g1-0-17.jpg",
         "credit": "drawn for DeepKids"
        }
       }
@@ -831,21 +831,21 @@
       {
        "f": "A bowl labelled with three drops: 'Wet: runs or drips, mostly water'",
        "img": {
-        "src": "media/cards/healthy-food-g1-1-00.jpg",
+        "src": "media/cards/healthy-food-L1-g1-1-00.jpg",
         "credit": "drawn for DeepKids"
        }
       },
       {
        "f": "A bowl labelled with one drop: 'Damp: soft, with some water held inside'",
        "img": {
-        "src": "media/cards/healthy-food-g1-1-01.jpg",
+        "src": "media/cards/healthy-food-L1-g1-1-01.jpg",
         "credit": "drawn for DeepKids"
        }
       },
       {
        "f": "A bowl labelled with a cross: 'Dry: hard or crunchy, almost no water'",
        "img": {
-        "src": "media/cards/healthy-food-g1-1-02.jpg",
+        "src": "media/cards/healthy-food-L1-g1-1-02.jpg",
         "credit": "drawn for DeepKids"
        }
       }
