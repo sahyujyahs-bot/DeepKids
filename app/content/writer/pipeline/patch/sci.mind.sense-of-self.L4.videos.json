@@ -1,0 +1,38 @@
+{
+ "unit": "sci.mind.sense-of-self.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Cell membranes are way more complicated than you think",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "nsklF1w4eok",
+    "why": "To see a cell membrane as a living, two-layer skin with doors and pumps in it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "The Rubber Hand Illusion - Horizon: Is Seeing Believing?",
+    "channel": "BBC",
+    "mins": 3,
+    "youtube": "sxwn1w7MJvk",
+    "why": "To see the rubber hand trick and hear why the brain can feel a fake hand as its own."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How CRISPR Works as a Bacterial Immune System",
+    "channel": "The Explorer's Guide to Biology",
+    "mins": 3,
+    "youtube": "aX3fBMXYUTc",
+    "why": "To see how bacteria keep a record of past viruses and use it to defend themselves."
+   }
+  }
+ ]
+}

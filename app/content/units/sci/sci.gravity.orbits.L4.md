@@ -125,8 +125,8 @@ Is the Moon held by the same gravity that pulls an apple? Newton found a way to 
 ### An orbit is an oval, and the Moon's distance changes every month · *defined*
 **Definition:** An ellipse is a stretched circle, an oval of an exact kind. Orbits are ellipses. A thing in orbit moves fastest where it is nearest and slowest where it is farthest.
 
-For about 2,000 years, astronomers in Greece, India and the Arab world built their models of the sky from circles. Circles seemed the perfect shape for the heavens. In 1609 Johannes Kepler broke with this. He had the best measurements of Mars ever made, taken over twenty years by Tycho Brahe and his helpers, among them Tycho's sister Sophia Brahe. No circle fitted them. An oval called an ellipse did. The Moon's path is an ellipse too. At its nearest the Moon is about 3,63,000 kilometres away, and at its farthest about 4,06,000. When it is near, it moves faster and looks a little larger.
-- e.g. A full Moon at the near point looks about 14 per cent wider than a full Moon at the far point.
+For about 2,000 years, astronomers in Greece, India and the Arab world built their models of the sky from circles. Circles seemed the perfect shape for the heavens. In 1609 Johannes Kepler broke with this. He had the best measurements of Mars ever made, taken over twenty years by Tycho Brahe and his helpers. His sister Sophia Brahe is known to have helped with some of his observations. No circle fitted them. An oval called an ellipse did. The Moon's path is an ellipse too. At its nearest the Moon is about 3,63,000 kilometres away, and at its farthest about 4,06,000. When it is near, it moves faster and looks a little larger.
+- e.g. A full Moon at its very nearest can look up to about 14 per cent wider than a full Moon at its very farthest.
 - e.g. A comet on a long, thin ellipse spends years far from the Sun and only weeks rushing round close to it.
 ### Nilakantha of Kerala had five planets going round the Sun before Europe did · *defined*
 **Definition:** In about 1500 CE, Nilakantha Somayaji of Kerala described five planets going round the Sun. In his plan, the Sun itself went round the Earth.
@@ -289,7 +289,7 @@ Yalini looked at the little arc. 'So every jump is the beginning of going round.
 
 'How fast?' asked Aadhavan.
 
-'About eight kilometres every second, and you must be above the air. From here to Madurai in twenty seconds.'
+'About eight kilometres every second, and you must be above the air. From here to Madurai in under a minute.'
 
 Rukmani paatti folded a paper cone slowly. 'So you are telling me the Moon is jumping.'
 

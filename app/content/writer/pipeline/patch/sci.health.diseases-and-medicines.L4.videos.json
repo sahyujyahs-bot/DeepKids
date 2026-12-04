@@ -1,0 +1,38 @@
+{
+ "unit": "sci.health.diseases-and-medicines.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Dr. Dilip Mahalanabis and the discovery of ORS",
+    "channel": "The Hindu",
+    "mins": 4,
+    "youtube": "joV8ImC8kWc",
+    "why": "To hear how sugar, salt and water saved lives in the West Bengal refugee camps, and the Indian doctor behind it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "The accident that changed the world",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "CNbnLgetqHs",
+    "why": "To see how a mould that stopped bacteria growing became a medicine for the world."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "VACCINES | How do 'cold chains' work?",
+    "channel": "Médecins Sans Frontières/Doctors Without Borders",
+    "mins": 2,
+    "youtube": "FDXBOLW3UMI",
+    "why": "To see how vaccines are kept cold on their way from the factory to a child."
+   }
+  }
+ ]
+}

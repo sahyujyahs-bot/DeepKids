@@ -1,0 +1,38 @@
+{
+ "unit": "sci.mind.brain-habits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Habit Loop Explained (Cue, Routine, Reward)",
+    "channel": "Unmasking Us",
+    "mins": 4,
+    "youtube": "hl0_yzSen8k",
+    "why": "To see the habit loop drawn as a cue, a routine and a reward."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Dopamine Isn't Just a Happy Chemical",
+    "channel": "SciShow Psych",
+    "mins": 5,
+    "youtube": "OYGp9JHPrTU",
+    "why": "To hear that dopamine is about wanting and surprise, not only pleasure."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The Stroop Task: The Psych Test You Cannot Beat",
+    "channel": "SciShow Psych",
+    "mins": 8,
+    "youtube": "reUic5tyVwo",
+    "why": "To see the colour word test and why the word gets in the way of naming the ink."
+   }
+  }
+ ]
+}

@@ -2995,31 +2995,25 @@
  ],
  "videos": [
   {
-   "title": "How CRISPR works (to be found)",
-   "channel": "",
+   "title": "How CRISPR lets you edit DNA",
+   "channel": "TED-Ed",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see Cas9 carry a guide, find a match and cut, drawn as moving pictures.",
-   "check": "Video id still to find. A parent should preview it, and check that it does not suggest editing living beings at home."
+   "youtube": "6tw_JVz_IEc",
+   "why": "To see how the CRISPR tool carries a guide, finds a match in the DNA and cuts it."
   },
   {
-   "title": "The glowing jellyfish protein and the Nobel Prize (to be found)",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To meet the glowing jellyfish protein and the scientists behind it.",
-   "check": "Video id still to find. Check that it names Prasher, and not only the three prize winners."
+   "title": "How glow-in-the-dark jellyfish inspired a scientific revolution",
+   "channel": "Fig. 1 by University of California",
+   "mins": 4,
+   "youtube": "Z4vJ8rQCNgg",
+   "why": "To meet the glowing jellyfish protein and the scientists who turned it into a tool."
   },
   {
-   "title": "How a gene-edited treatment for sickle cell disease works (to be found)",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a patient's own cells are edited and returned.",
-   "check": "Video id still to find. A parent should preview it. Questions about a person's own condition are for their doctor."
+   "title": "New CRISPR-based sickle cell treatment, explained",
+   "channel": "STAT",
+   "mins": 2,
+   "youtube": "2sAGtqm3o1g",
+   "why": "To see how a patient's own cells can be edited and returned, as one new treatment for sickle cell disease."
   }
  ],
  "spotted": [

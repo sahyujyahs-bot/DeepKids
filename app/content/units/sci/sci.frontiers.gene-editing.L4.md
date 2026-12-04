@@ -676,9 +676,9 @@ Devaki ammal tore a square of paper, wrote nothing on it, and twisted seven seed
    **Answer:** Answers vary. A good question is one that no experiment has settled, such as what a gene drive would do to a food web. A good answer suggests a first thing to measure and who should be asked.. *Why:* Asking a question that nobody can answer is a real skill. A first step is to say what you would measure.
 
 ## Videos
-- **How CRISPR works (to be found)** (, 5 min) id `to find`: To see Cas9 carry a guide, find a match and cut, drawn as moving pictures. *Check:* Video id still to find. A parent should preview it, and check that it does not suggest editing living beings at home.
-- **The glowing jellyfish protein and the Nobel Prize (to be found)** (, 5 min) id `to find`: To meet the glowing jellyfish protein and the scientists behind it. *Check:* Video id still to find. Check that it names Prasher, and not only the three prize winners.
-- **How a gene-edited treatment for sickle cell disease works (to be found)** (, 5 min) id `to find`: To see how a patient's own cells are edited and returned. *Check:* Video id still to find. A parent should preview it. Questions about a person's own condition are for their doctor.
+- **How CRISPR lets you edit DNA** (TED-Ed, 5 min) id `6tw_JVz_IEc`: To see how the CRISPR tool carries a guide, finds a match in the DNA and cuts it. *Check:* 
+- **How glow-in-the-dark jellyfish inspired a scientific revolution** (Fig. 1 by University of California, 4 min) id `Z4vJ8rQCNgg`: To meet the glowing jellyfish protein and the scientists who turned it into a tool. *Check:* 
+- **New CRISPR-based sickle cell treatment, explained** (STAT, 2 min) id `2sAGtqm3o1g`: To see how a patient's own cells can be edited and returned, as one new treatment for sickle cell disease. *Check:* 
 
 ## Quiz
 1. (mcq) A farmer saves seed only from rice plants that stood up in a flood. What is she doing to the genes?  

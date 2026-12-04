@@ -2901,31 +2901,25 @@
  ],
  "videos": [
   {
-   "title": "How a habit forms: cue, routine, reward (to be found)",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the habit loop drawn as a cue, an action and a reward.",
-   "check": "Video id still to find. A parent should preview it. Check it does not say a habit takes exactly 21 days."
-  },
-  {
-   "title": "What dopamine really does (to be found)",
-   "channel": "",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear that dopamine is about wanting and surprise, and not just pleasure.",
-   "check": "Video id still to find. Check it does not call dopamine the pleasure chemical, and does not give health advice."
-  },
-  {
-   "title": "The Stroop effect explained (to be found)",
-   "channel": "",
+   "title": "The Habit Loop Explained (Cue, Routine, Reward)",
+   "channel": "Unmasking Us",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the colour word test and why the word gets in the way of naming the ink.",
-   "check": "Video id still to find. A parent should preview it."
+   "youtube": "hl0_yzSen8k",
+   "why": "To see the habit loop drawn as a cue, a routine and a reward."
+  },
+  {
+   "title": "Dopamine Isn't Just a Happy Chemical",
+   "channel": "SciShow Psych",
+   "mins": 5,
+   "youtube": "OYGp9JHPrTU",
+   "why": "To hear that dopamine is about wanting and surprise, not only pleasure."
+  },
+  {
+   "title": "The Stroop Task: The Psych Test You Cannot Beat",
+   "channel": "SciShow Psych",
+   "mins": 8,
+   "youtube": "reUic5tyVwo",
+   "why": "To see the colour word test and why the word gets in the way of naming the ink."
   }
  ],
  "spotted": [

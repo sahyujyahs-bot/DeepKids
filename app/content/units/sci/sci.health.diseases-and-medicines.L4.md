@@ -642,9 +642,9 @@ Meenakshi stopped walking. She counted on her fingers: the factory, the truck, t
    **Answer:** Answers vary. A good question is one that no experiment has settled, such as why some people fall seriously ill from a germ that others carry without trouble. A good answer suggests a first thing to measure.. *Why:* Asking a question that nobody can answer is a real skill. A first step is to say what you would measure.
 
 ## Videos
-- **How oral rehydration solution was discovered (to be found)** (, 5 min) id `to find`: To hear how sugar, salt and water saved lives in the West Bengal refugee camps. *Check:* Video id still to find. A parent should preview it, and check that it does not give a home recipe for ORS.
-- **How penicillin became a medicine (to be found)** (, 6 min) id `to find`: To see how a mould that stopped bacteria growing became a medicine for the world. *Check:* Video id still to find. Check that it names Florey, Chain, Heatley and the others and not only Fleming.
-- **Why vaccines must stay cold: the cold chain (to be found)** (, 4 min) id `to find`: To see how a vaccine travels from the factory to a child, always kept cold. *Check:* Video id still to find. A parent should preview it.
+- **Dr. Dilip Mahalanabis and the discovery of ORS** (The Hindu, 4 min) id `joV8ImC8kWc`: To hear how sugar, salt and water saved lives in the West Bengal refugee camps, and the Indian doctor behind it. *Check:* 
+- **The accident that changed the world** (TED-Ed, 5 min) id `CNbnLgetqHs`: To see how a mould that stopped bacteria growing became a medicine for the world. *Check:* 
+- **VACCINES | How do 'cold chains' work?** (Médecins Sans Frontières/Doctors Without Borders, 2 min) id `FDXBOLW3UMI`: To see how vaccines are kept cold on their way from the factory to a child. *Check:* 
 
 ## Quiz
 1. (mcq) Three children in a class are ill on Monday. When did the first one most likely catch the germ?  

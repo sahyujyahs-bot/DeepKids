@@ -2921,31 +2921,25 @@
  ],
  "videos": [
   {
-   "title": "How oral rehydration solution was discovered (to be found)",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear how sugar, salt and water saved lives in the West Bengal refugee camps.",
-   "check": "Video id still to find. A parent should preview it, and check that it does not give a home recipe for ORS."
-  },
-  {
-   "title": "How penicillin became a medicine (to be found)",
-   "channel": "",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a mould that stopped bacteria growing became a medicine for the world.",
-   "check": "Video id still to find. Check that it names Florey, Chain, Heatley and the others and not only Fleming."
-  },
-  {
-   "title": "Why vaccines must stay cold: the cold chain (to be found)",
-   "channel": "",
+   "title": "Dr. Dilip Mahalanabis and the discovery of ORS",
+   "channel": "The Hindu",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a vaccine travels from the factory to a child, always kept cold.",
-   "check": "Video id still to find. A parent should preview it."
+   "youtube": "joV8ImC8kWc",
+   "why": "To hear how sugar, salt and water saved lives in the West Bengal refugee camps, and the Indian doctor behind it."
+  },
+  {
+   "title": "The accident that changed the world",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "CNbnLgetqHs",
+   "why": "To see how a mould that stopped bacteria growing became a medicine for the world."
+  },
+  {
+   "title": "VACCINES | How do 'cold chains' work?",
+   "channel": "Médecins Sans Frontières/Doctors Without Borders",
+   "mins": 2,
+   "youtube": "FDXBOLW3UMI",
+   "why": "To see how vaccines are kept cold on their way from the factory to a child."
   }
  ],
  "spotted": [

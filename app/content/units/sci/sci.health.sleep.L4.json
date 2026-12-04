@@ -2865,31 +2865,25 @@
  ],
  "videos": [
   {
-   "title": "How dolphins sleep with half a brain (to be found)",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a dolphin sleeping with one eye open, and hear why half the brain stays awake.",
-   "check": "Video id still to find. When found, check it does not say that sleep is a switched-off brain."
+   "title": "How Do Dolphins Sleep?",
+   "channel": "Wild Matter",
+   "mins": 3,
+   "youtube": "pvodFFr_guU",
+   "why": "To see how a dolphin sleeps with one half of its brain awake, and hear why it needs to."
   },
   {
-   "title": "What happens in your brain during REM sleep (to be found)",
-   "channel": "",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the stages of a night's sleep drawn as brain waves, with REM sleep and its switched-off muscles.",
-   "check": "Video id still to find. A parent should preview it, and check it does not give sleep advice."
+   "title": "A walk through the stages of sleep",
+   "channel": "TED",
+   "mins": 5,
+   "youtube": "eM2VWspRpfk",
+   "why": "To see the stages of a night's sleep, including the dreaming stage, drawn as a walk through the night."
   },
   {
-   "title": "Michel Siffre's cave and the body clock (to be found)",
-   "channel": "",
+   "title": "The Cave Isolation Experiment | Michel Siffre (1962)",
+   "channel": "Psychology Exposed",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear how a person without clocks in a cave kept a rhythm of about a day.",
-   "check": "Video id still to find. Check it does not suggest that anyone try it at home."
+   "youtube": "nsRGPs8t7_c",
+   "why": "To hear how a man living in a cave with no clocks kept a rhythm of about a day."
   }
  ],
  "spotted": [

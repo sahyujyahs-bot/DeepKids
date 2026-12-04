@@ -664,9 +664,9 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
    **Answer:** Answers vary. A good question is one that no experiment has settled, such as what the immune system really detects or what a self is. A good answer suggests a first thing to measure.. *Why:* Asking a question nobody can answer is a real skill. A first step is to say what you would measure.
 
 ## Videos
-- **How a cell membrane works (to be found)** (, 5 min) id `to find`: To see a membrane drawn as a two-layer skin with channels and pumps. *Check:* Video id still to find. A parent should preview it, and check it does not call a membrane a wall.
-- **The rubber hand illusion (to be found)** (, 4 min) id `to find`: To see the rubber hand trick done, and hear why the brain feels a glove as its own. *Check:* Video id still to find. A parent should preview it, and check that nothing is done to hurt anyone.
-- **How bacteria defend against viruses (to be found)** (, 6 min) id `to find`: To see how bacteria tag their own DNA and keep a record of past viruses. *Check:* Video id still to find. Check it does not overstate how CRISPR is used in medicine.
+- **Cell membranes are way more complicated than you think** (TED-Ed, 5 min) id `nsklF1w4eok`: To see a cell membrane as a living, two-layer skin with doors and pumps in it. *Check:* 
+- **The Rubber Hand Illusion - Horizon: Is Seeing Believing?** (BBC, 3 min) id `sxwn1w7MJvk`: To see the rubber hand trick and hear why the brain can feel a fake hand as its own. *Check:* 
+- **How CRISPR Works as a Bacterial Immune System** (The Explorer's Guide to Biology, 3 min) id `aX3fBMXYUTc`: To see how bacteria keep a record of past viruses and use it to defend themselves. *Check:* 
 
 ## Quiz
 1. (mcq) A chemical makes a cell's membrane leaky to salts. What is likely to happen?  

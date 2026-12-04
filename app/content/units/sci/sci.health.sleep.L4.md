@@ -661,9 +661,9 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
    **Answer:** 18. *Why:* 12 hours is 720 minutes, and 720 ÷ 40 = 18 times.
 
 ## Videos
-- **How dolphins sleep with half a brain (to be found)** (, 5 min) id `to find`: To see a dolphin sleeping with one eye open, and hear why half the brain stays awake. *Check:* Video id still to find. When found, check it does not say that sleep is a switched-off brain.
-- **What happens in your brain during REM sleep (to be found)** (, 6 min) id `to find`: To see the stages of a night's sleep drawn as brain waves, with REM sleep and its switched-off muscles. *Check:* Video id still to find. A parent should preview it, and check it does not give sleep advice.
-- **Michel Siffre's cave and the body clock (to be found)** (, 5 min) id `to find`: To hear how a person without clocks in a cave kept a rhythm of about a day. *Check:* Video id still to find. Check it does not suggest that anyone try it at home.
+- **How Do Dolphins Sleep?** (Wild Matter, 3 min) id `pvodFFr_guU`: To see how a dolphin sleeps with one half of its brain awake, and hear why it needs to. *Check:* 
+- **A walk through the stages of sleep** (TED, 5 min) id `eM2VWspRpfk`: To see the stages of a night's sleep, including the dreaming stage, drawn as a walk through the night. *Check:* 
+- **The Cave Isolation Experiment | Michel Siffre (1962)** (Psychology Exposed, 5 min) id `nsRGPs8t7_c`: To hear how a man living in a cave with no clocks kept a rhythm of about a day. *Check:* 
 
 ## Quiz
 1. (mcq) An animal lies still for weeks in a burrow and cannot be woken within seconds. Why is this not called sleep?  

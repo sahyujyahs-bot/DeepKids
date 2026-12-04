@@ -2926,31 +2926,25 @@
  ],
  "videos": [
   {
-   "title": "How a cell membrane works (to be found)",
-   "channel": "",
+   "title": "Cell membranes are way more complicated than you think",
+   "channel": "TED-Ed",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a membrane drawn as a two-layer skin with channels and pumps.",
-   "check": "Video id still to find. A parent should preview it, and check it does not call a membrane a wall."
+   "youtube": "nsklF1w4eok",
+   "why": "To see a cell membrane as a living, two-layer skin with doors and pumps in it."
   },
   {
-   "title": "The rubber hand illusion (to be found)",
-   "channel": "",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the rubber hand trick done, and hear why the brain feels a glove as its own.",
-   "check": "Video id still to find. A parent should preview it, and check that nothing is done to hurt anyone."
+   "title": "The Rubber Hand Illusion - Horizon: Is Seeing Believing?",
+   "channel": "BBC",
+   "mins": 3,
+   "youtube": "sxwn1w7MJvk",
+   "why": "To see the rubber hand trick and hear why the brain can feel a fake hand as its own."
   },
   {
-   "title": "How bacteria defend against viruses (to be found)",
-   "channel": "",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how bacteria tag their own DNA and keep a record of past viruses.",
-   "check": "Video id still to find. Check it does not overstate how CRISPR is used in medicine."
+   "title": "How CRISPR Works as a Bacterial Immune System",
+   "channel": "The Explorer's Guide to Biology",
+   "mins": 3,
+   "youtube": "aX3fBMXYUTc",
+   "why": "To see how bacteria keep a record of past viruses and use it to defend themselves."
   }
  ],
  "spotted": [

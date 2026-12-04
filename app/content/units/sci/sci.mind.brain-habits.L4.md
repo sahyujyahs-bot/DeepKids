@@ -632,9 +632,9 @@ Rahmath aunty bit off her thread and did not answer.
    **Answer:** Answers vary. A good question is one that no experiment has settled, such as why one person takes 18 days and another 250. A good answer suggests a first thing to measure.. *Why:* Asking a question that nobody can answer is a real skill. A first step is to say what you would measure.
 
 ## Videos
-- **How a habit forms: cue, routine, reward (to be found)** (, 5 min) id `to find`: To see the habit loop drawn as a cue, an action and a reward. *Check:* Video id still to find. A parent should preview it. Check it does not say a habit takes exactly 21 days.
-- **What dopamine really does (to be found)** (, 6 min) id `to find`: To hear that dopamine is about wanting and surprise, and not just pleasure. *Check:* Video id still to find. Check it does not call dopamine the pleasure chemical, and does not give health advice.
-- **The Stroop effect explained (to be found)** (, 4 min) id `to find`: To see the colour word test and why the word gets in the way of naming the ink. *Check:* Video id still to find. A parent should preview it.
+- **The Habit Loop Explained (Cue, Routine, Reward)** (Unmasking Us, 4 min) id `hl0_yzSen8k`: To see the habit loop drawn as a cue, a routine and a reward. *Check:* 
+- **Dopamine Isn't Just a Happy Chemical** (SciShow Psych, 5 min) id `OYGp9JHPrTU`: To hear that dopamine is about wanting and surprise, not only pleasure. *Check:* 
+- **The Stroop Task: The Psych Test You Cannot Beat** (SciShow Psych, 8 min) id `reUic5tyVwo`: To see the colour word test and why the word gets in the way of naming the ink. *Check:* 
 
 ## Quiz
 1. (mcq) Rafi sits at the table and, without thinking, reaches for the biscuit tin. What is sitting at the table?  
