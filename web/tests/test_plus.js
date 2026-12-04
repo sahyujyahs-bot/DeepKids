@@ -142,7 +142,7 @@ async function setup(p) {
     await b.close();
   }
   { const b = await chromium.launch(), ctx = await b.newContext(), p = await ctx.newPage(); await p.goto('http://localhost:8788/'); await p.waitForTimeout(1500);
-    await p.click('#dkGuest'); await p.waitForTimeout(2500);
+    await p.click('[data-dk-start]'); await p.click('#dkGuest'); await p.waitForTimeout(2500);
     check('a first-time guest gets the 3 days from now', await p.evaluate(() => Math.abs(Date.now() - Number(localStorage.getItem('dk-guest-since'))) < 60000) && await p.evaluate(() => typeof S !== 'undefined')); await b.close(); }
   console.log(bad ? `plus: ${bad} problem(s)` : `plus: all ${ok} ok`); server.close(); process.exit(bad ? 1 : 0);
 })();

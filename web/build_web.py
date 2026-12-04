@@ -37,6 +37,10 @@ for a, b in WORDS:
 head = head.replace('<meta name="claude:viewport-fit-sides" content="cover">', '')
 
 
+# the public landing page: real text for search engines and first-time visitors; platform.js shows it to anyone not signed in
+LANDING = open(os.path.join(WEB, 'src/landing.html')).read()
+head = head.replace('<title>DeepKids Gurukul</title>', '<title>DeepKids Gurukul: the homeschooling app for Indian families</title>')
+
 app_hash = hashlib.sha256(script.encode()).hexdigest()[:10]
 data_hash = hashlib.sha256(DATA.encode()).hexdigest()[:10]
 # the sign-in layer is cached by this number too, so a change to it must change the number
@@ -118,10 +122,12 @@ index = f'''<!doctype html>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GYJLZ0FVJE"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","G-GYJLZ0FVJE",{{allow_google_signals:false,allow_ad_personalization_signals:false}})</script>
 {head}
+<script>try{{if(localStorage.getItem("dk-guest")||Object.keys(localStorage).some(function(k){{return/^sb-.*-auth-token$/.test(k)}}))document.documentElement.className="dk-in"}}catch(e){{}}</script>
 <style>html,body{{margin:0;background:var(--bg,#FFF6EC)}}#dkLoading{{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}}</style>
 </head>
 <body>
 <div id="dkLoading">DeepKids Gurukul is opening…</div>
+{LANDING}
 {body}
 <script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{data_hash}"</script>
 <script src="/config.js?v={build}"></script>
