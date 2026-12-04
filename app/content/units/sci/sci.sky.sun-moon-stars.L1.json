@@ -855,7 +855,7 @@
        "f": "The Sun, shining",
        "b": "DAY. When we can see the Sun, it is day where we are.",
        "img": {
-        "src": "media/cards/sun-moon-stars-g1-0-00.jpg",
+        "src": "media/cards/sun-moon-stars-L1-g1-0-00.jpg",
         "credit": "NASA/JPL-Caltech/GSFC/JAXA, public domain"
        }
       },
@@ -871,7 +871,7 @@
        "f": "A full Moon",
        "b": "NIGHT. A full Moon rises as the Sun sets, and shines all night with sunlight.",
        "img": {
-        "src": "media/cards/sun-moon-stars-g1-0-03.jpg",
+        "src": "media/cards/sun-moon-stars-L1-g1-0-03.jpg",
         "credit": "NASA, public domain"
        }
       },
@@ -887,7 +887,7 @@
        "f": "An owl hunting",
        "b": "NIGHT. Many owls hunt at night, with their big eyes and sharp ears.",
        "img": {
-        "src": "media/cards/sun-moon-stars-g1-0-06.jpg",
+        "src": "media/cards/sun-moon-stars-L1-g1-0-06.jpg",
         "credit": "white_cheeked_barbet, CC BY, via iNaturalist"
        }
       },

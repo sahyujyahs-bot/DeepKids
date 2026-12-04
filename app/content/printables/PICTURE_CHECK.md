@@ -1,0 +1,136 @@
+# Card pictures to check by eye
+Pictures that appear on cards with different names, so one may be wrong. Found by comparing the files; check each group.
+
+- simple-circuits L3: CONDUCTOR: aluminium foil. Wor; testing-materials L2: Foil
+- animals-around-us L2: Crow; signs-of-life L1: An ant; insects L2: Ant; invertebrates L3: Ant: 6 legs. 3 body parts. Fee; animals-around-us L1: Ant; animals-around-us L3: Crow
+- animals-around-us L2: Penguin; animal-learning L3: Pigeons fly down to a man who ; sorting-living-things L3: pigeon; animals-around-us L1: Pigeon; animals-around-us L3: Tailorbird
+- animals-around-us L2: Hen; vertebrate-groups L2: House gecko; foraging-and-survival L3: A house gecko waits beside the; vertebrate-groups L3: Purple frog; animals-around-us L1: Gecko; animals-around-us L3: Rock pigeon
+- animals-around-us L2: Cow; sorting-living-things L1: 🦎 Gecko; signs-of-life L1: Butterfly; sorting-living-things L3: Chilli (Tomato family); sorting-living-things L3: butterfly; symmetry-in-nature L3: butterfly; flight L3: Butterfly; sorting-living-things L2: 🦋 Butterfly; animal-bodies L3: Butterfly; invertebrates L3: Butterfly; animals-around-us L1: Butterfly
+- animals-around-us L2: Bat; animals-around-us L1: Spider; animals-around-us L3: Spider
+- animals-around-us L2: Squirrel; animals-around-us L3: Rat
+- animals-around-us L2: Fish; how-we-see L3: EYE: a fish's eye; where-food-comes-from L3: Big fish; animals-around-us L3: Fruit bat
+- animals-around-us L2: Snake; food-chains L3: Rat snake: eats rat, frog.; animals-around-us L3: Potter wasp
+- animals-around-us L2: Gecko; sorting-living-things L3: house lizard; animals-around-us L3: Palm squirrel
+- animals-around-us L2: Crocodile; vertebrate-groups L2: Mugger crocodile; family L3: Mugger crocodile hatchlings; fossils-and-extinction L2: A crocodile. Lived in rivers. ; animals-around-us L3: Black ant
+- animals-around-us L2: Snail; caring L1: Snail on the wet path; habitats L2: Snail; insects L2: Snail; sorting-living-things L3: snail; animals-around-us L3: Earthworm
+- animals-around-us L2: Ant; animal-bodies L2: Ant; animal-bodies L3: Crow; animal-bodies L3: How does an ant find food?
+- animals-around-us L2: Frog; seasons L3: Frog; rhythms-of-nature L3: Frogs starting to call in the ; animal-bodies L2: Frog; animal-bodies L3: Rohu fish
+- how-we-see L3: The Sun; food-chains L3: SUN: the start of everything. ; atoms L3: ☀️ The Sun; energy-around-us L3: SUN; energy-around-us L3: SUN; energy-around-us L3: SUN; energy-around-us L3: SUN; heat L3: The surface of the Sun; waves L3: Light from the Sun; what-is-light L3: The Sun
+- how-we-see L3: EYE: your eye; body-parts L3: PART: Eyes
+- how-we-see L3: EYE: a cat's eye; animal-learning L3: A cat runs to the kitchen at t; more-senses L3: ANIMAL: Cat; how-babies-grow L3: Cat: about 65 days; sorting-living-things L3: cat; inheritance L1: A cat and her kitten; five-senses L3: ANIMAL: Cat; hearing L3: A cat: MIDDLE, HIGH and VERY H; five-senses L1: A soft kitten; sleep L2: Cat
+- solar-system L3: EARTH. Width: 1 Earth. Distanc; push-and-pull L2: The Earth; push-and-pull L2: The Earth; atoms L3: 🌍 The Earth; atoms L3: How many cards; galaxies L3: The Earth; black-holes L3: The Earth; time L2: The Earth going once round the
+- sorting-living-things L1: 🐔 Hen; signs-of-life L1: Hen; animal-life-cycles L3: HEN: Hen laying an egg; heat L3: A hen's body; birds L1: Hen; sorting-living-things L3: Wheat (Grass family); where-food-comes-from L1: A hen; where-food-comes-from L3: Hen; where-food-comes-from L3: Sugarcane; sorting-living-things L2: 🐔 Hen; conservation L3: Hen (gives eggs)
+- sorting-living-things L1: 🦚 Peacock; food-chains L3: Parrot: eats mango, rice plant; me-and-others L3: a parrot in a cage; sorting-living-things L3: Ragi (Grass family); city-nature L2: Rose-ringed parakeet: Kee-ak! ; sorting-living-things L2: 🦜 Parrot; five-senses L3: ANIMAL: Parrot; sleep L2: Parrot
+- sorting-living-things L1: 🦋 Butterfly; sorting-living-things L3: Sugarcane (Grass family); sorting-living-things L2: 🐐 Goat
+- sorting-living-things L1: 🐜 Ant; food-chains L3: Tiger: eats chital deer.; sorting-living-things L3: Moong (Bean family); sorting-living-things L2: 🐅 Tiger; animals-around-us L3: Tiger: no fixed home. They res; animals-around-us L3: Tiger
+- sorting-living-things L1: 🕷️ Spider; sorting-living-things L3: Chana (Bean family); vertebrate-groups L2: Bat; questioning-evidence L3: Bats are blind.; city-nature L2: A fruit bat; sorting-living-things L2: 🦇 Fruit bat; animal-bodies L3: Bat; vertebrate-groups L3: House sparrow; vertebrate-groups L3: Bat; invertebrates L3: Bat; interdependence L3: Fruit bat; day-and-night L3: NIGHT: a bat catching moths
+- sorting-living-things L1: 🦀 Crab; sorting-living-things L3: Peanut (Bean family); invertebrates L3: Crab: 10 legs, two of them big
+- sorting-living-things L1: 🐍 Snake; sorting-living-things L3: Toor dal (Bean family); sorting-living-things L2: 🦎 Gecko
+- sorting-living-things L1: 🪱 Earthworm; sorting-living-things L2: 🐍 Rat snake; fossils-and-extinction L2: A small snake. Could hide in h
+- sorting-living-things L1: 🐸 Frog; sorting-living-things L3: Brinjal (Tomato family); sorting-living-things L2: 🐜 Ant; animal-bodies L3: Ant; caring L3: ant
+- sorting-living-things L1: 🐄 Cow; sorting-living-things L3: Potato (Tomato family); sorting-living-things L2: 🕷️ Spider
+- sorting-living-things L1: 🐘 Elephant; sorting-living-things L2: 🐌 Snail
+- push-and-pull L3: BONUS: a bird flapping their w; signs-of-life L1: A crow; rhythms-of-nature L3: Crows flying to roost; birds L1: Crow; city-nature L2: House crow: Kaa! Kaa!; waves L3: A crow flying home; body-parts L1: Flap your arms like a crow's w; animals-around-us L1: Crow; kinds-of-motion L2: A crow flying off the window g
+- static-and-charge L3: Square 8: a row of mango trees; signs-of-life L1: Mango tree; signs-of-life L3: A mango tree; plant-parts L3: Potato: has eyes that sprout i; seeds-and-germination L1: A mango tree; plant-life-cycle L3: Mango: Grown plant (a big mang; where-food-comes-from L1: A mango tree; where-food-comes-from L3: Fish; caring L3: a mango tree planted in a park; plant-parts L1: Mango tree: stem
+- changing-motion L3: A bamboo in a strong wind; using-materials L3: BAMBOO: strong, light, flexibl; stretching-springs L3: Green bamboo stick; natural-and-made L2: A bamboo pole
+- sun-moon-stars L1: A full Moon; moon-phases L3: MOON SHAPE: Full Moon. A compl; light-sources L2: The Moon in the night sky; sun-moon-stars L3: Jupiter
+- sun-moon-stars L1: An owl hunting; food-chains L3: Owl: eats rat, frog.; rhythms-of-nature L3: Owl hunting; habitats L3: Owl; city-nature L2: Spotted owlet: Chirurr-chirurr; sun-moon-stars L3: Mars; body-parts L1: Blink slowly like an owl.
+- sun-moon-stars L1: A bat flying; rhythms-of-nature L3: Fruit bats flying out; birds L1: Bat; flight L3: Bat; sleep L2: Bat
+- food-chains L3: Mango tree: a producer. Needs ; dna-and-rna L3: PLANT: a mango tree, with long; plant-life-cycle L3: Mango: Flower (a bunch of tiny; where-food-comes-from L3: Mango tree
+- food-chains L3: Pond algae: a producer. Needs ; water-habitats L3: Green threads of paasi, or alg
+- food-chains L3: Flowers: a producer. Needs the; sorting-waste L2: Old marigold garland
+- food-chains L3: Chital deer: eats grass, neem ; foraging-and-survival L3: A herd of chital lift their he; animals-around-us L3: Deer
+- food-chains L3: Honeybee: eats flowers (nectar; animal-learning L3: Honeybees go back to the flowe
+- food-chains L3: Crested serpent eagle: eats ra; animal-bodies L3: How does an eagle find food?
+- food-chains L3: CLEAN-UP Vulture: eats any dea; foraging-and-survival L3: Three vultures eat a cow who h
+- food-chains L3: CLEAN-UP Mushroom: eats any de; habitats L3: Mushroom; cycles-and-decomposers L3: Mushrooms pop up after rain. M; edge-of-life L3: A mushroom: I have no leaves a
+- food-chains L3: CLEAN-UP Earthworm: eats dead ; signs-of-life L3: An earthworm; habitats L3: Earthworm; invertebrates L3: Earthworm: no legs. A long bod; interdependence L3: Earthworm
+- seeds-and-germination L3: Rice grain with the husk (padd; dna-and-rna L3: SEED: a grain of paddy, rice s; plant-life-cycle L3: Rice: Seed (a grain of rice in; balanced-diet L3: Rice: 2 energy
+- animal-minds L3: Dogs can tell a happy human fa; animal-bodies L3: How does a dog find food?; conservation L3: Dog (guards the home)
+- local-environments L1: A tree; plant-variety L4: Plant: Turmeric, an undergroun; signs-of-life L3: A neem tree; seasons L3: Neem tree; plant-variety L3: Teak: tree. Uses: wood (doors ; sorting-living-things L3: neem tree; plant-variety L5: Neem: a big shady tree along m; caring L3: neem tree; water-cycle L3: PLANT (light green bead). Roll
+- local-environments L1: Squirrel; rhythms-of-nature L3: Squirrel running on a wall; habitats L2: Squirrel; city-nature L2: A palm squirrel; day-and-night L3: DAY: a squirrel running along ; animals-around-us L1: Squirrel; animals-around-us L3: Palm squirrel; animals-around-us L3: Pigeon
+- local-environments L1: Honeybee; signs-of-life L3: A honeybee; insects L2: Honeybee; city-nature L2: A honeybee; five-senses L3: ANIMAL: Honeybee; invertebrates L3: Honeybee; conservation L3: Honeybee (gives honey and poll; sleep L2: Honeybee
+- signs-of-life L1: Cow; questioning-evidence L3: Bulls charge at a red cloth be
+- signs-of-life L1: Baby elephant; animal-babies L2: Elephant calf
+- signs-of-life L1: Mango seedling; signs-of-life L3: An earthworm; cause-and-effect L2: Years later, a young mango tre
+- animal-learning L3: A newly hatched sea turtle cra; vertebrate-groups L2: Olive ridley turtle; family L3: Olive ridley turtle hatchlings; vertebrate-groups L3: Garden lizard; water-habitats L3: Sea turtle
+- plant-variety L4: Plant: Neem leaves and seeds; signs-of-life L3: A tulsi plant; water-sources-and-uses L1: A child watering a tulsi pot; plant-variety L3: Neem: tree. Uses: shade, datun; what-is-it-made-of L3: A potted tulsi plant; plant-variety L5: Tulsi: small purple flower spi; caring L3: potted tulsi
+- plant-variety L4: Plant: Chilli fruit; seeds-and-germination L1: A chilli plant; plant-life-cycle L3: Green chilli; plant-variety L3: Hibiscus: shrub. Uses: flowers; where-food-comes-from L3: Chilli; interdependence L3: Red chilli (the burn does not 
+- plant-variety L4: Plant: Tulsi leaves; plant-variety L3: Cotton: shrub. Uses: cloth; plant-variety L5: Deodar: a tall tree on the hil
+- plant-variety L4: Plant: Sarpagandha root; plant-variety L3: Lemon: shrub. Uses: fruit; plant-variety L5: Chilgoza pine: grows in Kinnau
+- plant-variety L4: Plant: Mustard seeds; plant-variety L3: Rice: herb (a grass). Uses: fo; plant-variety L5: Cycas: looks like a short palm
+- plant-variety L4: Plant: Rubber tree; plant-variety L3: Money plant: climber. Uses: de; plant-variety L5: Azolla: tiny floating plants t
+- plant-variety L4: Plant: Bael tree; plant-variety L3: Bitter gourd: climber. Uses: f; plant-variety L5: Tree fern: a fern as tall as a
+- plant-variety L4: Plant: Touch-me-not; plant-variety L3: Watermelon: creeper. Uses: fru; plant-variety L5: Sphagnum: a spongy pale-green 
+- more-senses L3: ANIMAL: Prawn; animal-bodies L3: Prawn
+- more-senses L3: ANIMAL: Python; animal-bodies L3: Python
+- seasons L3: Koel; seasons L2: Frogs croaking all night by th
+- seasons L3: Pintail duck; seasons L2: Gulmohar trees covered in red 
+- rhythms-of-nature L3: Lotus opening; plant-parts L3: Pitcher jug: a trap full of wa; air-around-us L3: A lotus stem; plant-life-cycle L3: Lotus flower (pink); biomimicry L3: Lotus leaf: tiny waxy bumps th; plant-variety L3: Coconut: tree (a palm). Uses: ; habitats L3: Lotus; plant-variety L5: Lotus: pink flowers on a villa; water-habitats L3: Lotus; plant-parts L1: Lotus: flower; day-and-night L3: DAY: a lotus flower opening in
+- rhythms-of-nature L3: Bees on flowers; invertebrates L3: Honeybee: 6 legs. 3 body parts
+- rhythms-of-nature L3: Sunbird drinking nectar; flight L3: Purple sunbird at a flower; interdependence L3: Sunbird; day-and-night L3: DAY: a sunbird sipping from a 
+- rhythms-of-nature L3: Gecko catching insects by a li; animal-bodies L2: Gecko; animal-bodies L3: Ganges river dolphin; invertebrates L3: Gecko; day-and-night L3: NIGHT: a gecko catching insect; animals-around-us L1: Gecko; animals-around-us L3: Owl
+- how-babies-grow L3: Camel: about 390 days; life-beyond-earth L3: A camel in the Thar Desert; habitats L3: Camel; questioning-evidence L3: Camels store water in their hu
+- habitats L2: Ghost crab; habitats L3: Crab; foraging-and-survival L3: A ghost crab on a Chennai beac
+- plant-parts L3: Ginger: knobbly, with rings, g; plant-parts L1: Mango tree: leaves; cycles-and-decomposers L3: a mango leaf
+- plant-parts L3: Cactus spine: sharp point on a; plant-parts L1: Brinjal plant: stem
+- plant-parts L3: Cactus pad: fat, green and jui; plant-parts L1: Brinjal plant: leaves
+- plant-parts L3: Banyan pillar: hangs down from; plant-parts L1: Brinjal plant: flower
+- plant-parts L3: Lotus plate: round, flat and f; thinking-and-memory L3: drumsticks; plant-parts L2: Drumstick; plant-parts L1: Lotus: leaves
+- plant-parts L3: Chembu: round, hairy, undergro; where-food-comes-from L1: A coconut palm; plant-variety L5: Coconut palm: has flowers, fru; plant-parts L1: Coconut palm: stem
+- asking-questions L1: An ant; asking-questions L3: How many legs does an ant have; sorting-living-things L3: ant; invertebrates L3: Ant; body-parts L1: Wiggle two fingers on your hea; animals-around-us L1: Ant; animals-around-us L3: Crow
+- sun-appears-to-move L2: The coconut tree's shadow is a; dna-and-rna L3: PLANT: a coconut palm, with lo; sorting-living-things L3: coconut tree
+- teeth L2: Biting a piece off a whole ban; atoms L3: 🍌 A banana; plant-life-cycle L3: Bunch of bananas; balanced-diet L3: Banana: 1 energy, 1 fibre; where-food-comes-from L1: Banana; compost-and-disposal L3: GREEN: banana peel; fair-tests L3: A test of which wrapping stops; basic-needs L1: A banana; elements L2: A banana
+- teeth L2: Biting a slice off a guava; plant-life-cycle L3: Guava; healthy-food L2: Guava
+- dna-and-rna L3: PLANT: moong, with long thin h; plant-life-cycle L3: Moong: Grown plant (a bushy mo
+- dna-and-rna L3: PLANT: a tomato plant, with ye; plant-life-cycle L3: Tomato flower (small, yellow, 
+- dna-and-rna L3: PLANT: a rice plant, with long; energy-around-us L3: RICE PLANT; plant-life-cycle L3: Rice: Grown plant (a rice plan
+- dna-and-rna L3: SEED: a small oval neem seed; interdependence L3: Neem fruit (the crow eats the 
+- animal-bodies L2: Duck; vertebrate-groups L2: Duck; animal-bodies L3: Cow; vertebrate-groups L3: Star tortoise
+- animal-bodies L2: Rohu fish; sorting-living-things L3: fish; animal-bodies L3: Earthworm
+- animal-bodies L2: Snake; animal-bodies L3: Frog
+- using-materials L3: WOOL: soft, warm, traps air, f; conservation L3: Sheep (gives wool); natural-and-made L2: A sheep's wool
+- water-sources-and-uses L1: A cow drinking from a trough; invertebrates L3: Cow; water-cycle L3: ANIMAL (red bead). Roll: 1, 2:; conservation L3: Bullock (pulls a cart or ploug
+- thinking-and-memory L3: curry leaves; asking-questions L3: Does a curry leaf plant grow t
+- thinking-and-memory L3: brinjals; plant-life-cycle L3: Brinjal
+- seeds-and-germination L1: A huge banyan tree; plant-variety L3: Rubber tree: tree. Uses: rubbe; plant-parts L2: Banyan; plant-parts L2: Banyan; plant-parts L2: Banyan; plant-parts L2: Banyan; plant-variety L5: Banyan: a huge tree with roots
+- healthy-food L1: Banana; where-food-comes-from L1: Milk; nutrients L3: Banana; healthy-food L2: Banana
+- sound-moves L1: Peacock; birds L1: Peacock; vertebrate-groups L2: Peacock; forecasting L3: Peacocks calling loudly in Jul; vertebrate-groups L3: Mugger crocodile
+- insects L2: Cockroach; feelings-and-wellbeing L3: A cockroach runs over your foo; animals-around-us L1: Cockroach; animals-around-us L3: Butterfly
+- biomimicry L3: Humpback whale: bumps on their; animal-bodies L3: Whale; migration L3: A humpback whale in the cold s
+- birds L1: Ostrich; questioning-evidence L3: Ostriches bury their heads in 
+- plant-variety L3: Mango: tree. Uses: fruit, shad; what-is-it-made-of L3: SOURCE: coconut palm; plant-variety L5: Coconut palm: grows along the 
+- plant-variety L3: Mehendi: shrub. Uses: colour f; plant-variety L5: Chir pine: a pine with long ne
+- plant-variety L3: Tulsi: shrub (a soft herb when; plant-variety L5: Khasi pine: the pine trees aro
+- plant-variety L3: Mint: herb. Uses: food, medici; plant-variety L5: Morpankhi: a garden shrub with
+- plant-variety L3: Wheat: herb (a grass). Uses: f; plant-variety L5: Maidenhair fern: dainty fan-sh
+- plant-variety L3: Bamboo: a giant grass (counts ; plant-variety L5: Boston fern: a bushy fern in a
+- plant-variety L3: Pepper: climber. Uses: spice; plant-variety L5: Dhekia: curled young fronds co
+- plant-variety L3: Pumpkin: creeper. Uses: food; plant-variety L5: Wall moss: green velvet on a w
+- plant-variety L3: Sweet potato: creeper. Uses: f; plant-variety L5: Marchantia: a flat, shiny gree
+- sorting-living-things L3: Cucumber (Gourd family); sorting-living-things L3: tortoise; sorting-living-things L2: 🐢 Star tortoise; invertebrates L3: Tortoise
+- sorting-living-things L3: mosquito; animals-around-us L1: Mosquito; animals-around-us L3: House gecko
+- vertebrate-groups L2: Sardine; vertebrate-groups L3: Rohu fish
+- vertebrate-groups L2: Rohu; where-food-comes-from L1: Fish; vertebrate-groups L3: Seahorse; invertebrates L3: Rohu fish
+- vertebrate-groups L2: Toad; vertebrate-groups L3: Indian bullfrog
+- vertebrate-groups L2: Purple frog; vertebrate-groups L3: Common toad
+- vertebrate-groups L2: Cobra; vertebrate-groups L3: Caecilian; invertebrates L3: Cobra
+- vertebrate-groups L2: River dolphin; vertebrate-groups L3: Emperor penguin; vertebrate-groups L3: Ganges river dolphin; water-habitats L3: Ganga river dolphin
+- vertebrate-groups L2: Pangolin; vertebrate-groups L3: Great hornbill
+- where-food-comes-from L1: Palak; where-food-comes-from L1: A palak plant; where-food-comes-from L3: Wheat plant; where-food-comes-from L3: Palak; healthy-food L2: Spinach or keerai
+- where-food-comes-from L1: Carrot; where-food-comes-from L3: Sugarcane
+- where-food-comes-from L1: Ragi; where-food-comes-from L3: Honeybee
+- where-food-comes-from L1: Honey bees; where-food-comes-from L3: Tea
+- feelings-and-wellbeing L3: You find a puppy under the sta; caring L3: a pet dog; hearing L3: A dog: MIDDLE and HIGH; body-parts L1: Wave your bottom like a dog wa
+- basic-needs L3: Raincoat; properties L3: EXAMPLE: A plastic raincoat (W
+- inheritance L1: Two curry leaves from one stal; sorting-waste L2: Curry leaves left on the plate; symmetry-in-nature L1: A curry leaf
+- houses-and-shelter L3: WALLS: Bamboo walls; properties L3: Bamboo: hard 3, flexible 3, tr
+- flight L3: House sparrow; invertebrates L3: Sparrow; body-parts L1: Hop on two feet like a sparrow; animals-around-us L3: House sparrow
+- flight L3: Housefly; five-senses L3: ANIMAL: Housefly
+- city-nature L2: Common myna: Chak-chak, keek-k; animals-around-us L3: Myna
+- foraging-and-survival L3: A flamingo sweeps her upside-d; animal-bodies L3: How does a flamingo find food?; water-habitats L3: Flamingos at Pulicat lake
+- animal-bodies L3: Sea turtle; body-parts L1: Swim with your arms like a tur
+- animal-bodies L3: How does an owl find food?; animals-around-us L3: Owl
+- properties L3: EXAMPLE: A rubber band (Elasti; sorting-materials L3: rubber band; stretching-springs L3: Rubber band; testing-materials L2: Rubber
+- properties L3: EXAMPLE: A glass bangle (Britt; sorting-materials L3: glass bangle
+- animals-around-us L1: Spider; animals-around-us L3: Fruit bat
