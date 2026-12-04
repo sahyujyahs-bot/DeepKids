@@ -1,0 +1,20 @@
+{
+ "unit": "sci.mind.brain-habits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "A slime mould is one giant cell that senses by touch and taste. It still learns to cross a harmless bitter bridge. What does that suggest?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.p",
+   "value": "Why is 'When I put my bag down, I will fill my bottle' a better plan than 'I will drink more water'?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Retest day. Time sheets A2 and B2, three times each. Take them in the order A2 then B2, then B2 then A2, then A2 then B2. This way tiredness does not favour one sheet. Write the times. Work out the cost of the words with the middle times. Compare with the first cost. Then ask your child what they think, what they saw and why."
+  }
+ ]
+}

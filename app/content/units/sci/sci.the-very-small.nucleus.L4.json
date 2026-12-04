@@ -14,7 +14,7 @@
  "outcomes": [
   "I can say what the nucleus is made of, and what an isotope is.",
   "I can explain what radioactivity is, and name the three kinds of radiation and what stops each.",
-  "I can tell how Marie Curie showed that the rays come from inside the atom.",
+  "I can tell what Marie Curie measured, and why it showed that the rays are made inside the atom.",
   "I can use a box of marked squares to show what a half-life is, and explain why nobody can predict one single nucleus.",
   "I can say where radiation is found in ordinary life, what it does to living cells, and why a dose is measured.",
   "I can explain fission and a chain reaction, and tell the part Lise Meitner played.",
@@ -40,7 +40,7 @@
    "concept": "Some nuclei are unstable and change by themselves, as Henri Becquerel found in a drawer",
    "status": "defined",
    "definition": "Radioactivity is the change of an unstable nucleus, by itself, into a different nucleus, with radiation given out. Radiation here means fast particles or rays that carry energy away.",
-   "description": "Most kinds of nucleus are stable. They last without any change. About 250 stable kinds are known. Several thousand other kinds are unstable. An unstable nucleus changes by itself and throws out a fast particle or a ray. This is radioactivity. It was found by accident. In February 1896, in Paris, Henri Becquerel wanted to test whether sunlight makes uranium crystals give out rays. The sky stayed cloudy. He put the crystals away in a dark drawer, on top of a wrapped photographic plate. Days later he developed the plate anyway. It showed a strong dark image of the crystals. The uranium had given out rays in the dark, with no sunlight at all.",
+   "description": "Most kinds of nucleus are stable. They last without any change. Roughly 250 stable kinds are known. Several thousand other kinds are unstable. An unstable nucleus changes by itself and throws out a fast particle or a ray. This is radioactivity. It was found by accident. In February 1896, in Paris, Henri Becquerel wanted to test whether sunlight makes uranium crystals give out rays. The sky stayed cloudy. He put the crystals away in a dark drawer, on top of a wrapped photographic plate. Days later he developed the plate anyway. It showed a strong dark image of the crystals. The uranium had given out rays in the dark, with no sunlight at all.",
    "examples": [
     "Carbon-12 is stable. Carbon-14 is unstable, and slowly changes into nitrogen.",
     "Uranium ore dug today is still giving out rays, though it has been in the ground since before the Earth had oceans."
@@ -57,7 +57,7 @@
    "description": "Marie Sklodowska Curie, a young Polish scientist in Paris, chose Becquerel's rays for her research. She used a very sensitive electric meter built by her husband Pierre and his brother. She tested uranium as metal, as powder, wet, dry, heated and mixed into other substances. The rays depended on one thing only: how much uranium was there. Nothing done to the uranium from outside changed them. So she reasoned that the rays must come from within the uranium atom. This was a bold claim in 1898, when many scientists still thought of atoms as plain, changeless balls. She named the effect radioactivity.",
    "examples": [
     "She found that an ore called pitchblende gave stronger rays than its uranium could explain, and guessed that it held unknown elements. With Pierre she found two: polonium, named for Poland, and radium.",
-    "To get one tenth of a gram of radium salt, she worked through tonnes of ore over about four years, stirring boiling vats in a leaking shed."
+    "To get one tenth of a gram of radium salt, she worked through tonnes of ore. It took about four years, and she stirred boiling vats in a leaking shed."
    ],
    "perspectives": [
     {
@@ -92,7 +92,7 @@
    "definition": "When a nucleus gives out an alpha or a beta particle, its number of protons changes, so the atom becomes a different element. This is called transmutation.",
    "description": "For centuries, alchemists tried to turn one element into another and failed. Chemists then decided it was impossible. In 1902, in Canada, Ernest Rutherford and Frederick Soddy found that nature does it all the time. A uranium-238 nucleus has 92 protons. It throws out an alpha particle, which carries away 2 protons. What remains has 90 protons, and 90 is thorium. The thorium is unstable too, and changes again. The chain runs through 14 steps and ends at lead-206, which is stable. So every bit of uranium ore holds a little of each element along the way, and slowly gathers lead.",
    "examples": [
-    "Harriet Brooks, a Canadian physicist working with Rutherford, was among the first to show that a radioactive element gives off a new, different substance. She is seldom named in the usual account.",
+    "Harriet Brooks, a Canadian physicist who worked with Rutherford, was among the first to show that a radioactive element gives off a new substance. She is seldom named in the usual account.",
     "Radon, a gas, is one step in uranium's chain. It seeps out of some rocks and soils."
    ],
    "perspectives": [],
@@ -104,7 +104,7 @@
    "concept": "Half-life: the time in which half of the nuclei change",
    "status": "defined",
    "definition": "The half-life of an isotope is the time it takes for half of its nuclei to change. Each isotope has its own half-life, from a fraction of a second to many times the age of the universe.",
-   "description": "Shake 64 paper squares in a box, each marked on one side, and tip them out. Remove those that land marked side up. About 32 are left. Shake again, and about 16 are left. Then 8, then 4. Each shake removes about half of whatever remains. Unstable nuclei follow the same rule. For each isotope there is a fixed time in which half of the nuclei change. This time is called the half-life. After one half-life, half remain. After two, a quarter. After three, an eighth. The half-life of carbon-14 is 5,730 years. That of uranium-238 is about 450 crore years, close to the age of the Earth.",
+   "description": "Shake 64 paper squares in a box, each marked on one side, and tip them out. Remove those that land marked side up. About 32 are left. Shake again, and about 16 are left. Then 8, then 4. Each shake removes about half of whatever remains. Unstable nuclei follow the same rule. For each isotope there is a fixed time in which half of the nuclei change. This time is called the half-life. After one half-life, half remain. After two, a quarter. After three, an eighth. The half-life of carbon-14 is 5,730 years. That of uranium-238 is roughly 450 crore years, close to the age of the Earth.",
    "examples": [
     "Iodine-131, used in treating the thyroid gland, has a half-life of 8 days. After 80 days, less than a thousandth of it remains.",
     "Technetium-99m, used in hospital scans, has a half-life of 6 hours, so most of it is gone from the body within two days."
@@ -143,11 +143,11 @@
   {
    "concept": "Beta decay seemed to lose energy, and the puzzle led to the neutrino",
    "status": "defined",
-   "definition": "In beta decay a neutron in the nucleus becomes a proton, and an electron and a neutrino fly out. A neutrino is a very light particle with no charge that passes through almost everything.",
+   "definition": "In beta decay a neutron in the nucleus becomes a proton. An electron and a neutrino fly out. A neutrino is a very light particle with no charge. It passes through almost everything.",
    "description": "In beta decay, a neutron in the nucleus turns into a proton, and an electron shoots out. Physicists measured the electrons' energies and found a problem. Each decay should release the same energy. Yet the electrons came out with all sorts of energies, usually less than the full amount. Was energy vanishing? Lise Meitner and Charles Ellis argued over the measurements through the 1920s, and Ellis's result held. In 1930 Wolfgang Pauli proposed a way out. An unseen, very light particle with no charge must carry off the rest. It was later named the neutrino. Nobody caught one until 1956, because a neutrino can pass through the whole Earth without touching anything.",
    "examples": [
     "About 6,500 crore neutrinos from the Sun pass through each square centimetre of your skin every second, by day and by night.",
-    "In 1965, a team from Mumbai, Osaka and Durham, working deep in the Kolar Gold Fields in Karnataka, was among the first in the world to detect neutrinos made by cosmic rays in the air."
+    "In 1965, a team from Mumbai, Osaka and Durham worked deep in the Kolar Gold Fields in Karnataka. They were among the first in the world to detect neutrinos made by cosmic rays in the air."
    ],
    "perspectives": [],
    "one_view": "The neutrino is well established. Its exact mass is still unknown and is listed with the open questions.",
@@ -158,10 +158,10 @@
    "concept": "Radiation is all around us and inside us, and always has been",
    "status": "defined",
    "definition": "Background radiation is the radiation that reaches every living being from natural sources: rocks and soil, the air, food, outer space and the body's own atoms.",
-   "description": "Radioactivity is not rare. Rocks and soil hold uranium and thorium. The air holds a little radon gas that seeps from the ground. Particles from outer space, called cosmic rays, rain down all the time. Food holds potassium, and a tiny share of all potassium is the unstable isotope potassium-40. So bananas, coconut water, potatoes and you are slightly radioactive. In a grown person's body, several thousand nuclei change every second. Life has lived with this from the start. The amount of radiation a body takes in is called a dose. It is measured in millisieverts. The world average from natural sources is about 2.4 millisieverts a year.",
+   "description": "Radioactivity is not rare. Rocks and soil hold uranium and thorium. The air holds a little radon gas that seeps from the ground. Particles from outer space, called cosmic rays, rain down all the time. Food holds potassium, and a tiny share of all potassium is the unstable isotope potassium-40. So bananas, coconut water, potatoes and you are slightly radioactive. In a grown person's body, several thousand nuclei change every second. Life has lived with this from the start. The amount of radiation a body takes in is called a dose. It is measured in millisieverts. The world average from natural sources is roughly 2.4 millisieverts a year.",
    "examples": [
     "On parts of the coast near Karunagappally in Kerala, the black beach sand is rich in thorium. People there receive several times the world average dose, and in a few spots far more.",
-    "A large study that followed tens of thousands of people in Karunagappally for years, published in 2009, found no rise in cancer linked to their higher natural dose.",
+    "A large study followed tens of thousands of people in Karunagappally for years. It was published in 2009. It found no rise in cancer linked to their higher natural dose.",
     "A chest X-ray gives about 0.1 millisievert or less."
    ],
    "perspectives": [],
@@ -173,10 +173,10 @@
    "concept": "What radiation does to living cells depends on the dose",
    "status": "defined",
    "definition": "Ionising radiation is radiation with enough energy to knock electrons out of atoms. In a living cell this can break molecules, including DNA. Cells repair most small damage. A very large dose at once makes a person seriously ill.",
-   "description": "Alpha, beta and gamma radiation carry enough energy to knock electrons out of the atoms they hit. This is why they are called ionising radiation. In a living cell, a hit can break a molecule. If the molecule is DNA, who carry the cell's instructions, the cell must repair them. Cells are good at this. They mend many thousands of breaks every day, from all causes. Trouble comes when the damage outruns repair. A very large dose in a short time, hundreds of times the yearly background, kills many cells at once and makes a person very ill. Smaller doses over a lifetime slightly raise the chance of cancer. This is why hospital workers stand behind shields, and why a dose is always measured.",
+   "description": "Alpha, beta and gamma radiation carry enough energy to knock electrons out of the atoms they hit. This is why they are called ionising radiation. In a living cell, a hit can break a molecule. If the molecule is DNA, which carries the cell's instructions, the cell must repair it. Cells are good at this. They mend many thousands of breaks every day, from all causes. Trouble comes when the damage outruns repair. A very large dose in a short time, hundreds of times the yearly background, kills many cells at once and makes a person very ill. Doses well below that, repeated over many years, raise the chance of cancer a little. The next card is about where that effect fades out. This is why hospital workers stand behind shields, and why a dose is always measured.",
    "examples": [
     "The same property is used to heal. In radiotherapy, beams of radiation are aimed at a tumour to kill its cells while sparing the tissue around it.",
-    "Some living beings withstand huge doses. The bacterium Deinococcus radiodurans survives thousands of times the dose that would kill a person, by rebuilding their shattered DNA."
+    "Some living beings withstand huge doses. The bacterium Deinococcus radiodurans survives thousands of times the dose that would kill a person, by rebuilding her shattered DNA."
    ],
    "perspectives": [],
    "one_view": "The effects of large doses are well known from medicine and from accidents. The effects of very small doses are argued in the next card.",
@@ -187,7 +187,7 @@
    "concept": "Is a very small dose harmful? Scientists disagree",
    "status": "debated",
    "definition": "For doses near the natural background, any effect on health is too small to measure directly. Scientists use different models to estimate it, and they do not agree.",
-   "description": "At high doses, more radiation plainly means more harm. What about tiny doses, such as an X-ray or living in Karunagappally? The harm, if any, is too small to pick out from all the other causes of illness. So scientists must reason from the high-dose evidence downward, and they do this in different ways. Most safety rules assume that risk falls in a straight line with dose, all the way to zero, so that no dose is entirely free of risk. Others think that below some level the body's repair deals with everything. A few think that tiny doses may even strengthen repair. The evidence does not yet decide.",
+   "description": "At high doses, more radiation plainly means more harm. What about tiny doses, such as an X-ray or living in Karunagappally? The harm, if any, is too small to pick out from all the other causes of illness. So scientists must reason from the high-dose evidence downward, and they do this in different ways. Most safety rules assume that risk falls in a straight line with dose, all the way to zero. So no dose is entirely free of risk. Others think that below some level the body's repair deals with everything. A few think that tiny doses may even strengthen repair. The evidence does not yet decide.",
    "examples": [
     "The largest body of evidence comes from the long study of people who survived the atomic bombs of 1945.",
     "In 2005 and 2006, the science academies of France and of the United States reviewed the same studies and came to different conclusions."
@@ -213,10 +213,10 @@
    "concept": "Unstable nuclei are clocks: dating old charcoal and the Earth itself",
    "status": "defined",
    "definition": "Because each isotope changes at a fixed half-life, the share that remains in a sample tells how old the sample is. Carbon-14 dates once-living things up to about 50,000 years old. Uranium and lead date rocks that are crores of years old.",
-   "description": "A living plant takes in carbon from the air, including a tiny, steady share of carbon-14. When the plant dies, no new carbon comes in. The carbon-14 changes away with a half-life of 5,730 years. So a piece of old wood or charcoal with half the usual carbon-14 died about 5,730 years ago. Willard Libby worked this out in 1949. For rocks, uranium does the same job over far longer times. In 1956 Clair Patterson measured uranium and lead in meteorites, which formed along with the planets. He found the Earth to be about 455 crore years old.",
+   "description": "A living plant takes in carbon from the air, including a tiny, steady share of carbon-14. When the plant dies, no new carbon comes in. The carbon-14 changes away with a half-life of 5,730 years. So a piece of old wood or charcoal with half the usual carbon-14 died about 5,730 years ago. Willard Libby worked this out in 1949. For rocks, uranium does the same job over far longer times. In 1956 Clair Patterson measured uranium and lead in meteorites, which formed along with the planets. He found the Earth to be roughly 455 crore years old.",
    "examples": [
     "At Keezhadi, near Madurai in Tamil Nadu, charcoal from the lower layers of an ancient town was dated by carbon-14 to about the 6th century BCE.",
-    "Tiny crystals called zircons from Western Australia are about 440 crore years old, the oldest known pieces of the Earth. A zircon about 424 crore years old was reported from Odisha in 2018."
+    "Tiny crystals called zircons from Western Australia are roughly 440 crore years old, the oldest known pieces of the Earth's crust."
    ],
    "perspectives": [],
    "one_view": "Radioactive dating is checked against tree rings, layered ice and several isotopes at once, and the methods agree.",
@@ -230,7 +230,7 @@
    "description": "The inside of the Earth is hot enough to melt rock. In the 1860s the physicist William Thomson, later Lord Kelvin, treated the Earth as a ball that began hot and had been cooling ever since. From how fast it loses heat, he worked out an age of some tens of millions of years. Geologists and Charles Darwin needed far longer, and could not answer his sums. Kelvin was missing one thing: radioactivity, which had not yet been found. Uranium, thorium and potassium in the rock give out heat as their nuclei change. That keeps the inside hot, and it has done so for hundreds of crores of years. This heat drives volcanoes and moves the continents.",
    "examples": [
     "India drifts north by a few centimetres a year and pushes up the Himalaya. The engine is slow-moving hot rock, kept hot in part by radioactivity.",
-    "In 2011 a detector in Japan counted neutrinos coming up from inside the Earth and found that radioactive change supplies roughly half of the Earth's heat flow."
+    "In 2011 a detector in Japan counted neutrinos coming up from inside the Earth. It found that radioactive change supplies roughly half of the Earth's heat flow."
    ],
    "perspectives": [],
    "one_view": "That radioactivity supplies a large share of the Earth's inner heat is agreed. The exact share is still being measured.",
@@ -239,7 +239,7 @@
   },
   {
    "concept": "The energy comes from mass: the pieces weigh less than the whole",
-   "status": "idea",
+   "status": "defined",
    "definition": "When a nucleus changes, the products have slightly less mass than the starting nucleus. The missing mass appears as energy, by Einstein's relation between mass and energy. Science has no final definition of what energy is.",
    "description": "Where does a nucleus get the energy to fling out a particle at thousands of kilometres a second? Weigh everything very exactly before and after. The products come to slightly less mass than the nucleus that made them. In 1905 Albert Einstein had shown that mass and energy can be exchanged, and that a tiny mass equals a huge energy. The missing mass has become the energy of the flying particles. The amounts are startling. When one kilogram of uranium-235 splits completely, about one gram of mass disappears. The energy released equals that from burning nearly 3,000 tonnes of coal. Energy is a number that physicists can track through every change. What energy is, underneath, they cannot yet say.",
    "examples": [
@@ -263,7 +263,7 @@
    "concept": "Fission: a heavy nucleus can split in two, as Lise Meitner worked out",
    "status": "defined",
    "definition": "Fission is the splitting of a heavy nucleus into two smaller nuclei, with a few neutrons and a large amount of energy released. It can happen when a neutron strikes a nucleus of uranium-235.",
-   "description": "In 1938, in Berlin, the chemists Otto Hahn and Fritz Strassmann fired neutrons at uranium. Among the products they found barium, an element with little more than half of uranium's protons. They could not explain it. Hahn wrote to Lise Meitner, the physicist who had led their team's physics for thirty years. She had just fled Germany, because she was of Jewish birth and the Nazi government had taken away her protections. With her nephew Otto Frisch, she saw the answer. The uranium nucleus had wobbled like a drop of water and split in two. She worked out the energy from the missing mass. Frisch named the process fission.",
+   "description": "In 1938, in Berlin, the chemists Otto Hahn and Fritz Strassmann fired neutrons at uranium. Among the products they found barium, an element with little more than half of uranium's protons. They could not explain it. Hahn wrote to Lise Meitner, the physicist who had been Hahn's partner for thirty years. She had just fled Germany, because she was of Jewish birth and the Nazi government had taken away her protections. With her nephew Otto Frisch, she saw the answer. The uranium nucleus had wobbled like a drop of water and split in two. She worked out the energy from the missing mass. Frisch named the process fission.",
    "examples": [
     "Ida Noddack, a German chemist, had suggested in 1934 that a nucleus struck by a neutron might break into several large pieces. Her paper was ignored.",
     "Hahn alone received the Nobel Prize for fission. Meitner was nominated many times and never chosen. Element 109 was named meitnerium in 1997."
@@ -297,13 +297,13 @@
    "context": "This card shows how the energy of fission is released steadily and used."
   },
   {
-   "concept": "Nature built a nuclear reactor about 200 crore years ago",
+   "concept": "Nature built a nuclear reactor roughly 200 crore years ago",
    "status": "defined",
-   "definition": "At Oklo in Gabon, in Africa, a rich seam of uranium ore sustained natural chain reactions about 200 crore years ago, on and off for hundreds of thousands of years.",
-   "description": "In 1972, workers at a French fuel plant noticed that uranium from the Oklo mine in Gabon had slightly too little uranium-235. The missing part had already been used. Scientists found the remains of at least a dozen natural reactors in the rock. About 200 crore years ago, natural uranium held a far larger share of uranium-235 than it does today, because uranium-235 has the shorter half-life. Groundwater soaked into the rich ore and slowed the neutrons, which helps them split more nuclei. A chain reaction began. The heat boiled the water away, and the reaction stopped. The rock cooled, water seeped back, and the reaction began again. This went on for hundreds of thousands of years.",
+   "definition": "At Oklo in Gabon, in Africa, a rich seam of uranium ore sustained natural chain reactions roughly 200 crore years ago. They went on and off for hundreds of thousands of years.",
+   "description": "In 1972, workers at a French fuel plant noticed that uranium from the Oklo mine in Gabon had slightly too little uranium-235. The missing part had already been used. Scientists found the remains of at least a dozen natural reactors in the rock. Roughly 200 crore years ago, natural uranium held a far larger share of uranium-235 than it does today, because uranium-235 has the shorter half-life. Groundwater soaked into the rich ore and slowed the neutrons, which helps them split more nuclei. A chain reaction began. The heat boiled the water away, and the reaction stopped. The rock cooled, water seeped back, and the reaction began again. This went on for hundreds of thousands of years.",
    "examples": [
-    "From gases trapped in the rock, scientists worked out that the Oklo reactors ran for about half an hour and then rested for about two and a half hours, again and again.",
-    "The waste from those reactions has moved only a few metres through the rock in 200 crore years, which interests people who plan how to bury reactor waste."
+    "From gases trapped in the rock, scientists worked out the rhythm of the Oklo reactors. They ran for about half an hour and then rested for about two and a half hours, again and again.",
+    "The waste from those reactions has moved only a few metres through the rock over 200 crore years. This interests people who plan how to bury reactor waste."
    ],
    "perspectives": [],
    "one_view": "The Oklo reactors are well studied and accepted.",
@@ -316,14 +316,14 @@
    "definition": "Nuclear energy can be released all at once in a weapon or steadily in a reactor. Reactors make electricity without smoke, and they leave radioactive waste and carry a small risk of serious accident. People disagree on whether the benefits outweigh the costs.",
    "description": "If a chain reaction is allowed to run away, the energy is released in an instant. In August 1945, two atomic bombs were dropped on the Japanese cities of Hiroshima and Nagasaki. By most estimates, between one and two lakh people had died by the end of that year. Reactors cannot explode like a bomb. But they can fail. At Chernobyl in 1986 and at Fukushima in 2011, reactors released radioactive material, and lakhs of people had to leave their homes. Used fuel also stays dangerously radioactive for tens of thousands of years and must be stored with great care. Against this, reactors give steady electricity with almost no smoke and none of the gases that are heating the planet.",
    "examples": [
-    "At Fukushima, the earthquake and tsunami killed about 18,000 people. Radiation from the damaged reactors has been officially linked to very few deaths. The stress of the hurried evacuation is thought to have cost about 2,000 lives.",
+    "At Fukushima, the earthquake and tsunami killed roughly 18,000 people. Radiation from the damaged reactors has been officially linked to very few deaths. The stress of the hurried evacuation is thought to have cost roughly 2,000 lives.",
     "In 2011 and 2012, fishing families at Idinthakarai in Tamil Nadu protested for many months against the Kudankulam reactors nearby. They feared for the sea and for their safety.",
     "Finland has dug a store for used fuel more than 400 metres down in solid rock."
    ],
    "perspectives": [
     {
      "who": "Supporters of nuclear power, such as the climate scientist James Hansen",
-     "explanation": "For each unit of electricity, nuclear power has caused far fewer deaths than coal, whose smoke kills lakhs of people every year. It works day and night on very little land. Turning away from it means burning more coal."
+     "explanation": "For the same amount of electricity, nuclear power has caused far fewer deaths than coal, whose smoke kills lakhs of people every year. It works day and night on very little land. Turning away from it means burning more coal."
     },
     {
      "who": "Opponents, such as the people's movement at Idinthakarai and many environmental groups",
@@ -341,9 +341,9 @@
    "concept": "Fusion: light nuclei join, and that is why the Sun shines",
    "status": "defined",
    "definition": "Fusion is the joining of light nuclei into a heavier one, with energy released. In the Sun, hydrogen nuclei fuse into helium.",
-   "description": "Fission splits the heaviest nuclei. The lightest nuclei release energy in the opposite way, by joining. This is fusion. In the core of the Sun, at about 1.5 crore degrees Celsius, hydrogen nuclei are pressed together into helium. The helium has a little less mass than the hydrogen that made it. Each second the Sun turns about 40 lakh tonnes of mass into light. It has done this for about 460 crore years and has used only a small part of its hydrogen. Nobody knew what stars were made of until 1925. That year Cecilia Payne, a young astronomer, showed from starlight that stars are almost entirely hydrogen and helium.",
+   "description": "Fission splits the heaviest nuclei. The lightest nuclei release energy in the opposite way, by joining. This is fusion. In the core of the Sun, at about 1.5 crore degrees Celsius, hydrogen nuclei are pressed together into helium. The helium has a little less mass than the hydrogen that made it. Each second the Sun turns about 40 lakh tonnes of mass into light. It has done this for roughly 460 crore years and has used only a small part of its hydrogen. Nobody knew what stars were made of until 1925. That year Cecilia Payne, a young astronomer, showed from starlight that stars are almost entirely hydrogen and helium.",
    "examples": [
-    "Henry Norris Russell, a leading astronomer, told Payne that her result could not be right, and she wrote in her thesis that it was probably not real. Four years later Russell reached the same result and was long given the credit.",
+    "Henry Norris Russell, a leading astronomer, told Payne that her result could not be right. She wrote in her thesis that it was probably not real. Four years later Russell reached the same result and was long given the credit.",
     "Even at the Sun's heat, two protons should not be able to get close enough to join. They manage it by the same quantum chance that lets an alpha particle leave a nucleus."
    ],
    "perspectives": [],
@@ -353,7 +353,7 @@
   },
   {
    "concept": "Fusion on Earth: nearly within reach, and still not a power station",
-   "status": "idea",
+   "status": "debated",
    "definition": "A fusion reactor would join forms of hydrogen to release energy, as the Sun does. Experiments have made fusion happen. None has yet produced more electricity than the whole machine uses.",
    "description": "Fusion fuel can be taken from sea water, and fusion leaves far less long-lived waste than fission. So people have tried for seventy years to build a fusion power station. It is very hard. The fuel must be heated beyond 10 crore degrees Celsius, hotter than the Sun's core, and no solid wall can hold that. One method holds the hot gas in a ring with strong magnetic fields. Another crushes a tiny pellet of fuel with laser beams. In December 2022, a laboratory in California got more energy out of a pellet than the lasers put into it, for the first time. But the lasers themselves drew about a hundred times more from the electric supply.",
    "examples": [
@@ -380,7 +380,7 @@
    "description": "Fusion gives out energy only up to a point. Joining nuclei lighter than iron releases energy. Joining nuclei heavier than iron uses energy up. So a star can build elements up to about iron in its core, and then the fusion fire fails. The heavier elements need a violent event that floods nuclei with neutrons. Such events include the explosion of a giant star and the collision of two dead stars. In 2017, astronomers watched such a collision and saw the glow of freshly made heavy elements. The uranium in the Earth was made in this way before the Sun was born. A reactor releases energy that was stored in a stellar catastrophe.",
    "examples": [
     "Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle set out in 1957 how the elements are built in stars. Margaret Burbidge was the first author.",
-    "The gold in a ring or a bangle was very probably made in the collision of two dead stars."
+    "Much of the gold in a ring or a bangle was probably made in collisions of dead stars."
    ],
    "perspectives": [],
    "one_view": "That heavy elements come from such events is agreed. Which kind of event made most of them is still argued.",
@@ -409,11 +409,11 @@
   },
   {
    "text": "Protons are held in the nucleus by a force far stronger than their electric repulsion, and it reaches only across a nucleus.",
-   "evidence": "Scattering experiments from the 1930s onward showed that the attraction between particles in a nucleus stops beyond about a million-millionth of a millimetre. This short reach is why very large nuclei, such as uranium, are unstable: protons on opposite sides repel each other and barely feel each other's attraction."
+   "evidence": "Scattering experiments from the 1930s onward showed that the pull inside a nucleus reaches only about a million-millionth of a millimetre. In a very large nucleus such as uranium, protons on opposite sides push each other away but barely feel each other's pull. That is why such nuclei are unstable."
   },
   {
    "text": "The share of carbon-14 in the air has not been perfectly steady, so carbon dates are corrected against tree rings.",
-   "evidence": "Counting the yearly rings of very old trees, and measuring carbon-14 in each ring, gives a correction curve that now reaches back about 14,000 years with tree rings and further with other records."
+   "evidence": "Counting the yearly rings of very old trees, and measuring carbon-14 in each ring, gives a correction curve. With tree rings the curve reaches back about 14,000 years. Other records take it further."
   },
   {
    "text": "Lead added to petrol polluted the whole planet, and removing it lowered the lead in people's blood.",
@@ -449,7 +449,7 @@
    "claim": "Each nucleus has a hidden cause that fixes the moment of its change.",
    "who": "Albert Einstein in the 1920s and 1930s, and David Bohm in 1952",
    "for": "Every other unpredictable thing we know, such as a tossed coin, has hidden causes. Bohm built a full theory of this kind that matches all results.",
-   "against": "Experiments based on John Bell's 1964 work rule out hidden causes that act only locally. What remains requires influences that link distant particles at once, which most physicists find harder to accept than chance.",
+   "against": "Experiments based on John Bell's 1964 work rule out hidden causes that act only locally. What remains needs influences that link distant particles at once. Most physicists find that harder to accept than chance.",
    "status": "minority",
    "context": "The half-life rule raises one of the deepest questions in physics: whether chance is real."
   }
@@ -545,19 +545,19 @@
   "context": "You have shaken a box of squares and found the rule that unstable nuclei follow. Now we ask what that rule tells us about ourselves and the world.",
   "deep_truth": {
    "truth": "In Half and Half Again, nobody could say which square would flip on the next shake. Yet about half went on every shake, in every family's box. A uranium nucleus is the same: no known measurement can tell when one will change. Crores of them together keep time well enough to date a rock. So a rule can be exact for a crowd and say nothing about any one member.",
-   "habit": "We expect a law of nature to tell us what each thing will do, and we take a rule about a group to be a rule about each member. The squares and the nuclei show a law that holds only for the many.",
+   "habit": "We expect a law of nature to tell us what each thing will do. We take a rule about a group to be a rule about each member. The squares and the nuclei show a law that holds only for the many.",
    "evidence": "The counts after each shake fell close to 64, 32, 16, 8 and 4 every time the box was run. The child's guesses about one chosen square were right only about half the time."
   },
   "three": {
    "who_am_i": "Several thousand nuclei change inside your body every second, and your cells mend the damage without telling you. Some of your carbon atoms are carbon-14, made high in the air by rays from space. You are not sealed off from the rocks or the stars. Their processes run through you all day.",
-   "what_is_life": "Life has always lived in a gentle rain of radiation, and learnt to repair what it breaks. The heat that moves continents and feeds volcanoes comes partly from unstable nuclei. That heat has renewed the Earth's surface for hundreds of crores of years, and the Sun's fusion has lit it. Without the restless nucleus there would be no living world to ask the question.",
-   "what_is_this_world": "The elements are not fixed for ever. Hydrogen becomes helium in the Sun. Uranium becomes lead in the ground. Gold was made when dead stars collided. The world is less like a set of permanent building blocks and more like one long process, in which each kind of matter is a stage."
+   "what_is_life": "Life has always lived in a gentle rain of radiation, and learnt to repair what it breaks. The heat that moves continents and feeds volcanoes comes partly from unstable nuclei. That heat has renewed the Earth's surface for hundreds of crores of years, and the Sun's fusion has lit it. Without the restless nucleus, the Earth and the Sun would be very different places.",
+   "what_is_this_world": "The elements are not fixed for ever. Hydrogen becomes helium in the Sun. Uranium becomes lead in the ground. Much of the gold was probably made when dead stars collided. The world is then less like a set of permanent building blocks. It is more like one long process, in which each kind of matter is a stage."
   },
-  "thread": "For a long time the atom stood for what never changes. Radioactivity showed that even an element is a passing form: uranium on its way to lead, hydrogen on its way to helium. The half-life rule adds something stranger. Each single change comes without a cause that anyone can find, and yet the whole keeps perfect time. So the steadiness of the world is made out of countless free events. Consciousness is the ground from which each of these events arises, and the stable rock, the changing nucleus and the one who counts are that ground. Most physicists do not take this last step, and their view is given below.",
+  "thread": "For a long time the atom stood for what never changes. Radioactivity showed that even an element is a passing form: uranium on its way to lead, hydrogen on its way to helium. The half-life rule adds something stranger. Each single change comes without a cause that anyone can find, and yet the whole keeps perfect time. So the steadiness of the world is made out of countless free events. Some Upanishad teachers say that consciousness is the ground from which each of these events arises. On that view the stable rock, the changing nucleus and the one who counts are that ground. Most physicists do not take this last step, and their view is given below.",
   "teachings": [
    {
     "source": "The Buddha, in the account of his last days, the Mahaparinibbana Sutta of the Pali Canon",
-    "teaching": "The Buddha's last words to his followers are given as a reminder that all things that are put together are bound to change and pass, and that they should keep on with care.",
+    "teaching": "The Buddha's last words to his followers are given as a reminder. All things that are put together are bound to change and pass, so they should keep on with care.",
     "link": "He was speaking of bodies, minds and lives. Physics has since found that the rule reaches further than anyone then knew. Even the nucleus of an atom, a thing put together from protons and neutrons, can come apart."
    },
    {
@@ -605,7 +605,7 @@
   },
   {
    "q": "How much do very small doses of radiation affect health?",
-   "why_open": "Any effect at doses near background is too small to measure directly against all other causes of illness. Different models give different estimates, and the largest studies cannot yet tell them apart."
+   "why_open": "Any effect at doses near background is too small to measure directly. Other causes of illness hide it. Different models give different estimates, and the largest studies cannot yet tell them apart."
   },
   {
    "q": "Can fusion be made into a practical source of electricity?",
@@ -843,7 +843,7 @@
   {
    "term": "Dose",
    "meaning": "The amount of radiation that a body takes in. It is measured in millisieverts.",
-   "example": "The world average dose from natural sources is about 2.4 millisieverts each year.",
+   "example": "The world average dose from natural sources is roughly 2.4 millisieverts each year.",
    "art": "A dial measuring a dose for a person."
   },
   {
@@ -1035,7 +1035,7 @@
     {
      "id": "s1",
      "mins": 12,
-     "do": "Cut 64 squares from stiff card, each about 2 centimetres wide. A grown-up uses the scissors. Draw a cross on one side of each square. Make one more square with a coloured dot on both sides. This is the spotter.",
+     "do": "Cut 64 squares from stiff card, each about 2 centimetres wide. A grown-up uses the scissors. Draw a cross on one side of each square. Make one more square for the spotter. Draw a cross on one side and a coloured dot on the other. Colour its edges so that you can pick it out.",
      "say": "Each square stands for a nucleus. A cross-up square stands for one that has changed.",
      "kid": "Ask a grown-up to cut the squares. Draw a cross on one side of each.",
      "adult": true,
@@ -1084,7 +1084,7 @@
     {
      "id": "s4",
      "mins": 6,
-     "do": "Put all the squares back, with the spotter square in the box. Before each of 10 shakes, write down whether the spotter will show a cross. After the shake, check. Count how many guesses were right.",
+     "do": "Put all the squares back, with the spotter square in the box. Do not remove any square in this part. Before each of 10 shakes, write down whether the spotter will show a cross. After each shake, tip the squares out and look only at the spotter. Check. Count how many guesses were right.",
      "say": "Can you tell what one square will do? Guess before each shake.",
      "kid": "Guess if the spotter square will show a cross. Then shake and check. Do it 10 times.",
      "adult": false,
@@ -1279,8 +1279,8 @@
     {
      "id": "a1s3",
      "mins": 4,
-     "do": "Take away two red balls and add them to a new pile of 4 red and 2 blue. Say what element this would be if you had 4 protons.",
-     "say": "If a nucleus lost two protons, what would happen to its name?",
+     "do": "Take two red balls and two blue balls out of the carbon-12 clump. That is what an alpha particle carries away. Count what is left: 4 red and 4 blue. A nucleus with 4 protons is beryllium.",
+     "say": "If a nucleus lost two protons, what would happen to its name? Carbon-12 does not really do this. The balls only show the idea.",
      "kid": "Take two red away. Say what happens to the element.",
      "adult": false,
      "think": "A nucleus that throws out an alpha particle loses 2 protons and 2 neutrons. What would it become?"
@@ -1493,7 +1493,7 @@
     {
      "id": "a4s2",
      "mins": 10,
-     "do": "Add a small spark for each natural source: the soil and rocks, a granite counter, bricks, a banana or coconut water, the air, and the sky above. Write how each one gets its radioactive atoms.",
+     "do": "Add a small spark for each natural source. These are the soil and rocks, a granite counter, bricks, a banana or coconut water, the air, and the sky above. Write how each one gets its radioactive atoms.",
      "say": "Which of these did you not expect? Why does a banana count?",
      "kid": "Mark the natural sources. Write one line on each. Which surprised you?",
      "adult": false,
@@ -1850,14 +1850,14 @@
   },
   {
    "t": "mcq",
-   "p": "One kind of radiation is stopped by a sheet of paper. Which one?",
+   "p": "One kind of radiation can pass through a hand and needs thick lead or concrete to weaken it. Which kind?",
    "opts": [
-    "Alpha particles",
     "Gamma rays",
+    "Alpha particles",
     "Beta particles"
    ],
    "a": 0,
-   "why": "Alpha particles are small, heavy clusters and are stopped by paper or skin. Beta needs thin aluminium, and gamma needs thick lead or concrete.",
+   "why": "Gamma rays are light of very high energy, so they pass through a hand. Alpha particles are stopped by paper or skin, and beta particles by thin aluminium.",
    "outcome": 1
   },
   {
@@ -1924,7 +1924,7 @@
    "t": "mcq",
    "p": "Why is a dose of radiation always measured?",
    "opts": [
-    "Radiation is always harmful at any dose",
+    "Radiation is always harmless",
     "The dose is the same for everybody",
     "Small damage is repaired, but a big dose can overwhelm repair"
    ],
@@ -2045,9 +2045,9 @@
     },
     {
      "t": "count",
-     "p": "A box has 64 squares, and half are removed each shake. How many are left after 4 shakes?",
-     "a": "4",
-     "why": "64 → 32 → 16 → 8 → 4.",
+     "p": "A sample holds 80 grams of a substance with a half-life of 2 days. How many grams are left after 6 days?",
+     "a": "10",
+     "why": "6 days is 3 half-lives. 80 → 40 → 20 → 10 grams.",
      "outcome": 3
     },
     {
@@ -2111,7 +2111,7 @@
       "They give the same"
      ],
      "a": 0,
-     "why": "The world average from natural sources is about 2.4 millisieverts a year. A chest X-ray gives about 0.1 millisievert or less.",
+     "why": "The world average from natural sources is roughly 2.4 millisieverts a year. A chest X-ray gives about 0.1 millisievert or less.",
      "outcome": 4
     },
     {
@@ -2512,9 +2512,9 @@
     },
     {
      "t": "count",
-     "p": "The half-life is 8 days. After how many days is less than 1 part in 1,000 left? Use 10 half-lives.",
-     "a": "80",
-     "why": "10 half-lives = 80 days. 2 multiplied by itself 10 times is 1,024, so about 1 part in 1,000 is left.",
+     "p": "An isotope has a half-life of 3 days. Start with 800 units. How many are left after 12 days?",
+     "a": "50",
+     "why": "12 days is 4 half-lives. 800 → 400 → 200 → 100 → 50.",
      "outcome": 3
     },
     {
@@ -2549,8 +2549,8 @@
  ],
  "maths": [
   {
-   "problem": "Iodine-131 has a half-life of 8 days. Make a table of how much is left after 8, 16, 24, 32, 40, 48 and 56 days, starting with 1. After how many days is less than one part in 100 left?",
-   "answer": "1/2, 1/4, 1/8, 1/16, 1/32, 1/64, 1/128. After 56 days, which is 7 half-lives, less than 1 part in 100 is left.",
+   "problem": "Iodine-131 has a half-life of 8 days. Make a table of how much is left after 8, 16, 24, 32, 40, 48 and 56 days, starting with 1. After how many days is less than one hundredth left?",
+   "answer": "1/2, 1/4, 1/8, 1/16, 1/32, 1/64, 1/128. After 56 days, which is 7 half-lives, less than one hundredth is left.",
    "explain": "Each half-life halves what is left. 1/64 is a little more than 1/100, and 1/128 is less. 7 × 8 = 56 days.",
    "math_unit": "math.fractions.fractions-of-a-whole.L4",
    "how": "e1",
@@ -2616,8 +2616,8 @@
    "a": "They make up everything."
   },
   {
-   "j": "What did the half-life say to the scientist?",
-   "a": "'Come back in a while, I will be half the problem.'"
+   "j": "Why do physicists like jokes about half-life?",
+   "a": "They never run out. After each telling, half is still left."
   },
   {
    "j": "Why did the paper square lose the race?",
@@ -2650,8 +2650,8 @@
    "a": "Radioactivity."
   },
   {
-   "q": "If half of 64 squares go, how many are left?",
-   "a": "32."
+   "q": "If you toss a coin, can you say for sure that it will land heads?",
+   "a": "No. You can only say that the chance is one half."
   },
   {
    "q": "Name two places natural radiation comes from.",

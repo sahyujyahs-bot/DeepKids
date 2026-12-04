@@ -26,6 +26,8 @@
 - **Dopamine**: A chemical that some brain cells release to pass a signal to other brain cells. It takes part in movement, learning and wanting. *e.g.* Dopamine cells fire more for a surprise treat than for one you expected.
 - **Messenger chemical**: A chemical that carries a signal from one nerve cell to the next across a tiny gap. *e.g.* Dopamine is a messenger chemical that crosses the gap between brain cells.
 - **Brain cell**: One of the cells in the brain that sends and receives signals. A human brain has about 86 billion of them. *e.g.* A single brain cell is tiny, and many thousands lie in a space the size of a grain of rice.
+- **Parkinson's disease**: An illness in which the brain cells that make dopamine die off, so movements become slow and shaky. *e.g.* A grown-up with Parkinson's disease may need a medicine that helps the brain make more dopamine.
+- **Electrode**: A thin wire or small metal disc that carries a tiny electric pulse into the body, or picks up tiny signals from it. *e.g.* Olds and Milner put a thin electrode into a rat's brain, and Libet put electrodes on the head.
 - **Prediction**: A guess about what will happen next, made by the brain before it happens. *e.g.* When a light comes on before the juice, a monkey predicts that juice is coming.
 - **Prediction error**: The gap between what was expected and what arrived. *e.g.* The sixth laddu of Deepavali is tasty, but less of a delight, because you expected it.
 - **Wanting**: The pull towards getting something. *e.g.* The smell from a bakery pulls you across the road.
@@ -35,6 +37,7 @@
 - **Variable reward**: A reward that comes only some of the time, at times you cannot predict. *e.g.* A message app shows a red dot. Most dots are dull and a few are exciting, and you cannot know which until you look.
 - **Self-control**: Choosing to wait or stop, even when you want something now. *e.g.* A child waits to open a present until the whole family is together.
 - **Trust**: Believing that someone will do what they promised. *e.g.* Children waited longer when a grown-up had kept a small promise earlier.
+- **Seizure**: A sudden burst of wild signals in the brain that can shake the body or stop a person responding for a short time. *e.g.* Doctors once cut the band joining the two halves of the brain in a few patients to stop severe seizures.
 - **Interpreter**: A system in the brain's language half that produces a ready explanation for what the body did, even when it cannot see the real cause. *e.g.* A patient was asked why he pointed at a shovel and answered at once that you need a shovel to clean a chicken shed.
 - **Split brain**: A brain whose two halves are no longer joined by the thick band of nerve fibres between them, which surgeons sometimes cut to stop severe seizures. *e.g.* Tests on patients with a split brain showed that each half can see something the other half does not know.
 - **Reason**: The explanation a person gives for why they did something. *e.g.* 'I like her smile' was a reason given for a photograph that the person had not chosen.
@@ -102,7 +105,7 @@ In the 1990s Wolfram Schultz recorded single dopamine cells in monkeys. He gave 
 ### Wanting and liking are separate in the brain, and dopamine mostly drives wanting · *debated*
 **Definition:** Liking is the pleasure when a reward arrives. Wanting is the pull towards getting it. Evidence suggests that dopamine drives wanting much more than liking.
 
-A rat who tastes something sweet licks their lips in a set way, and so does a human baby. Kent Berridge used this as a measure of liking. In the late 1980s he removed nearly all the dopamine from rats' brains. He expected the lip-licking to stop. The rats still licked their lips at sugar placed in the mouth. But they would not walk across the cage to get it. Liking was whole, and wanting was gone. With Terry Robinson he proposed in 1993 that the two can come apart. A person can want something more and more while liking it less and less.
+A rat who tastes something sweet licks their lips in a set way, and so does a human baby. Kent Berridge used this as a measure of liking. In the late 1980s he removed nearly all the dopamine from rats' brains. He expected the lip-licking to stop. The rats still licked their lips at sugar placed in the mouth. But they would not walk across the cage to get it. Liking was whole, and wanting was gone. With Terry Robinson he proposed in 1993 that the two can come apart. A person can want something harder and harder while liking it less and less.
 - e.g. You keep scrolling through videos, and when someone asks, you say you are not even enjoying them.
 - e.g. The smell from a bakery pulls you in strongly. The third bite is ordinary.
 - **Roy Wise, in the 1980s:** Dopamine is the brain's pleasure signal, and without dopamine nothing feels good. Wise later changed his view as new evidence came in.
@@ -112,19 +115,19 @@ A rat who tastes something sweet licks their lips in a set way, and so does a hu
 ### Why sweet things pull so hard: sugar was rare, and both the tongue and the gut report it · *defined*
 **Definition:** Sweet taste signals sugar, a quick fuel that was scarce for most of animal history. The brain's dopamine system responds to it strongly.
 
-For millions of years, sweetness meant ripe fruit or honey, and neither was easy to find. An animal who wanted sweet food and went looking for it had more fuel. So the wanting was passed down. Today a shop sells more sugar in one packet than a forest gave in weeks, and the old wanting still fires. There is a second signal that you cannot taste. In 2008 Ivan de Araujo studied mice who were unable to taste sweetness. They still came to prefer sugar water over plain water, and their dopamine still rose. The gut had told the brain that fuel had arrived.
+For millions of years, sweetness meant ripe fruit or honey, and neither was easy to find. An animal who wanted sweet food and went looking for it had more fuel. So the wanting was passed down. Today sugar is cheap and everywhere, and the old wanting still fires. There is a second signal that you cannot taste. In 2008 Ivan de Araujo studied mice who were unable to taste sweetness. They still came to prefer sugar water over plain water, and their dopamine still rose. The gut had told the brain that fuel had arrived.
 - e.g. Cats cannot taste sweetness at all. In 2005 Xia Li's team found that the gene for the sweet sensor is broken in cats, who eat meat.
 - e.g. Hummingbirds' ancestors had lost the sweet sensor. Maude Baldwin showed in 2014 that hummingbirds rebuilt sweet-sensing from a different sensor, and so can find nectar.
-- e.g. Mother's milk is sweet, and newborn mammals of many kinds turn towards a sweet taste on their first day.
+- e.g. Newborn babies show a pleased face at a sweet taste on their first day of life.
 ### Why screens are hard to put down: rewards that come at unpredictable times · *defined*
 **Definition:** An action that is rewarded only some of the time, with no pattern, is repeated more stubbornly than one rewarded every time.
 
 In the 1950s the psychologist B. F. Skinner gave pigeons grain for pecking a disc. Some pigeons got grain at every peck. Others got grain after an unpredictable number of pecks. The second group pecked faster and kept pecking long after the grain stopped. Remember that dopamine cells respond to surprise. A reward you cannot predict stays a surprise every time. Many apps are built this way. You pull down to refresh, and sometimes there is something new and often there is not. The designer Aza Raskin, who invented the endless scrolling page in 2006, later said publicly that he regretted what it did to people's time.
 - e.g. A message app shows a red dot. Most dots are dull, a few are exciting, and you cannot know which until you look.
 - e.g. A video app starts the next video by itself, so stopping takes a decision and continuing takes none.
-- e.g. Finding a mango on a tree works the same way: some branches have one and most do not. The searching habit was built for trees, long before screens.
+- e.g. Looking for a mango in a tree works the same way: some branches have one and most do not. The habit of searching on may be far older than screens.
 - **Former app designers such as Tristan Harris and Aza Raskin:** These products are engineered to capture attention, and a child's willpower is not a fair match for a team of engineers. The rules for design should change.
-- **Many technology companies:** People return to apps because the apps are useful and enjoyable. Tools to limit screen time are already built in, and families can choose how to use them.
+- **Makers of video and messaging apps, in their own public statements:** People return to apps because the apps are useful and enjoyable. Tools to limit screen time are already built in, and families can choose how to use them.
 ### Are sweets and screens 'addictive'? Scientists disagree, and the evidence is mixed · *debated*
 **Definition:** Addiction means continuing something despite serious harm, with loss of control. Whether heavy use of screens or sugar fits that word is disputed.
 
@@ -138,7 +141,7 @@ The words 'addicted to my phone' are everywhere. The evidence is less clear. In 
 **Definition:** When a habit is 'broken', the old link between cue and action stays in the brain. A new response is learned on top, and the old one can return when the old cue comes back.
 
 Mark Bouton studied rats who had learned to press a lever and then learned to stop. Moved back to the first cage, they started pressing again. The old habit was waiting for the old cue. So the strongest way to change a habit is to change the cue. Wendy Wood followed students who moved to a new university. Their habits of exercise, reading and television changed most when the place where they did the thing changed. A second tool is a plan in the form 'when this happens, I will do that'. Peter Gollwitzer showed in the 1990s that people with such plans followed through far more often.
-- e.g. A person who keeps the biscuit tin on a high shelf eats fewer biscuits than one who keeps the tin on the table. A few seconds of extra effort is enough to break the chain.
+- e.g. A person who keeps the biscuit tin on a high shelf tends to eat fewer biscuits than one who keeps the tin on the table. A few seconds of extra effort is enough to break the chain.
 - e.g. 'When I put my school bag down, I will fill my water bottle' works better than 'I will drink more water'.
 - e.g. In some schools in Bangladesh, bright footprints painted from the toilet to the handwashing tap were reported in 2016 to raise handwashing a great deal. The paint was the cue.
 ### The marshmallow test: is waiting a strength inside the child, or a sign of whom the child can trust? · *debated*
@@ -146,7 +149,7 @@ Mark Bouton studied rats who had learned to press a lever and then learned to st
 
 Around 1970 Walter Mischel tested children at a nursery school in California. Each child could eat one marshmallow now or have two if they waited about 15 minutes. Years later, those who had waited longer tended to do better at school. Self-control looked like a strength inside the child that shaped a life. Later studies changed the picture. In 2013 Celeste Kidd first had an adult either keep or break a small promise to each child. Children who met the reliable adult waited about 12 minutes. Children who met the unreliable adult waited about 3. Waiting made sense only if the promise could be trusted.
 - e.g. In 2018 Tyler Watts repeated the long-term study with about 900 children from many kinds of homes. Once family income and background were counted, the link between waiting and later success was much smaller.
-- e.g. In 2017 Bettina Lamm tested four-year-old children of Nso farming families in Cameroon. Far more of them waited than German children of the same age, and they did it calmly.
+- e.g. In 2017 Bettina Lamm tested four-year-old children of Nso farming families in Cameroon. Far more of them waited than German children of the same age, and most of them sat still.
 - **Walter Mischel:** Children who wait use tricks, such as looking away or singing. These tricks can be taught, and they help throughout life.
 - **Celeste Kidd and Tyler Watts:** A child who has learned that promised things often do not arrive is being sensible when they eat the treat now. The test partly measures the child's world.
 - **Bettina Lamm and researchers of culture:** How children are raised shapes waiting. A result from one nursery school in one country cannot stand for all children.
@@ -200,7 +203,7 @@ Patanjali's Yoga Sutras were put together roughly 1,600 to 2,000 years ago. They
 - Dopamine cells are found in the brains of all animals with backbones, and dopamine takes part in learning in insects as well. *How we know:* Studies across fish, frogs, birds and mammals find the same clusters of dopamine cells in the same deep part of the brain. In fruit flies, switching particular dopamine cells on or off changes what the fly learns to approach or avoid.
 
 ## How we found out
-**William James, Edward Thorndike, Ivan Pavlov, James Olds, Peter Milner, Kathleen Montagu, Arvid Carlsson, Wolfram Schultz, Kent Berridge, Ann Graybiel, 1890 to about 2000.** For centuries most thinkers in Europe held that people act because they decide to, and that a bad habit is a weakness of character. It fitted how acting feels from inside. In 1890 the American psychologist William James argued differently. He called habit the great flywheel of society, a wheel that keeps things turning the same way, and said that living creatures are bundles of habits. In 1898 Edward Thorndike timed cats escaping from boxes with latches. The cats did not have a sudden insight. Actions that were followed by escape and food slowly became quicker. Around the same years Ivan Pavlov in Russia showed that a dog's mouth waters at a sound that has come before food. In 1954 James Olds and Peter Milner found brain sites that rats would work to stimulate. In 1957 Kathleen Montagu and Arvid Carlsson showed dopamine at work in the brain. People assumed dopamine was pleasure. Wolfram Schultz's recordings in the 1990s, and Kent Berridge's rats who still liked sugar without dopamine, showed that dopamine reports surprise and drives wanting. Ann Graybiel's maze recordings showed where a habit is stored.  
+**William James, Edward Thorndike, Ivan Pavlov, James Olds, Peter Milner, Kathleen Montagu, Arvid Carlsson, Wolfram Schultz, Kent Berridge, Ann Graybiel, 1890 to about 2000.** For centuries most thinkers in Europe held that people act because they decide to, and that a bad habit is a weakness of character. It fitted how acting feels from inside. Indian teachers had already written about impressions that actions leave in the mind, called samskara, some 1,600 to 2,000 years ago. In 1890 the American psychologist William James argued differently. He called habit the great flywheel of society, a wheel that keeps things turning the same way, and said that living creatures are bundles of habits. In 1898 Edward Thorndike timed cats escaping from boxes with latches. The cats did not have a sudden insight. Actions that were followed by escape and food slowly became quicker. Around the same years Ivan Pavlov in Russia showed that a dog's mouth waters at a sound that has come before food. In 1954 James Olds and Peter Milner found brain sites that rats would work to stimulate. In 1957 Kathleen Montagu and Arvid Carlsson showed dopamine at work in the brain. People assumed dopamine was pleasure. Wolfram Schultz's recordings in the 1990s, and Kent Berridge's rats who still liked sugar without dopamine, showed that dopamine reports surprise and drives wanting. Ann Graybiel's maze recordings showed where a habit is stored.  
 *What people believed before:* Every action comes from a decision, and dopamine is the chemical of pleasure. The first was believable because acting feels like deciding. The second was believable because animals worked so hard for dopamine that pleasure seemed the only explanation.
 
 ## Challenging perspectives
@@ -225,7 +228,7 @@ You have timed a habit inside your own head and learned how habits and wanting a
 - *what is life:* A bee on a daily round, a street dog at the tea stall and a slime mould on a bridge all keep what worked and let go of what did not. Living beings carry their past forward in the way they act. To be alive is to be shaped by what you have done.
 - *what is this world:* A path across a field, the grooves on a stone step and the ruts of a cart road are habits of the ground, made by many feet. Rivers cut their beds the same way. The world keeps a record of what has happened in the shape of what happens next.
 
-The laboratory finds that repetition hands an action over from the planning part of the brain to a part that runs it alone. It also finds that the reasons we give are often made up after the act. Put together, these say that the feeling of a single 'me' in charge is a summary and not the full account. What you are is wider than the voice that explains you. Consciousness is the ground in which the chooser, the habit and the storyteller all arise, and none of them stands outside it. Many scientists stop before this last step, and their view is given below.
+The laboratory finds that repetition hands an action over from the planning part of the brain to a part that runs it alone. It also finds that the reasons we give are often made up after the act. Put together, these say that the feeling of a single 'me' in charge is a summary and not the full account. What you are is wider than the voice that explains you. Some Indian traditions go one step further. They say that awareness is the ground in which the chooser, the habit and the storyteller all arise. Many scientists stop before this last step, and their view is given below.
 
 - **Patanjali's Yoga Sutras:** Actions leave impressions in the mind, and impressions ripen into more actions of the same kind. Steady practice over a long time, together with letting go of the pull, changes the pattern. (Graybiel's recordings show a repeated action being packed into one stored piece, and Lally's study shows it taking weeks of steady repeats. The Sutras describe the same loop from the inside.)
 - **The Buddha's teaching on craving, given in his first discourse at Sarnath:** Dissatisfaction arises from craving, a thirst that reaches for more. When the thirst is seen clearly and let go, the dissatisfaction ends. (Berridge found that wanting can grow while liking stays flat or falls. The teaching and the experiment both separate the thirst from the enjoyment.)
@@ -275,7 +278,7 @@ She pointed her needle at the empty corner plot across the road. A thin bare lin
 
 'So my feet have a path like that,' said Bhuvana. 'Inside me.'
 
-'Four years of walking home to the blue gate. That is more than a thousand walks. Eight days cannot rub it out.'
+'Four years of walking home to the blue gate. That is close to a thousand walks. Eight days cannot rub it out.'
 
 Bhuvana looked at the slanting line. 'What if someone wanted people to stop using it?'
 
@@ -339,7 +342,7 @@ Rahmath aunty bit off her thread and did not answer.
 - **results table:** Try (1 to 3) | Sheet A, patches (seconds) | Sheet B, colour words (seconds) | Sheet C, unreadable script (seconds) | Slips on each sheet
 - **schedule:** day 1: Make sheets A, B and C. (20 min); day 2: Time each sheet three times, in the order given. (20 min); day 3: Practice 1: read sheet B along the route for the day. (5 min); day 4: Practice 2. (5 min); day 5: Practice 3. (5 min); day 6: Practice 4. (5 min); day 7: Practice 5, then make the fresh sheets A2 and B2. (15 min); day 8: Time A2 and B2 three times each, and compare. (20 min)
 - **s1 (20 min)**  
-  *Parent does:* Draw four rows of five boxes on each of three sheets, in all 20 boxes a sheet. Choose four pen colours your child tells apart easily. If red, blue, green and orange are hard to tell apart, choose four other colours and use their names instead. Sheet A: colour each box as follows. Row 1: blue, green, orange, red, orange. Row 2: green, orange, blue, red, blue. Row 3: orange, green, blue, red, blue. Row 4: orange, red, green, red, green. Sheet B: write each word in the ink shown. The word comes first and the ink second. Row 1: RED in blue, ORANGE in green, RED in orange, BLUE in red, GREEN in orange. Row 2: RED in green, GREEN in orange, ORANGE in blue, BLUE in red, RED in blue. Row 3: BLUE in orange, ORANGE in green, RED in blue, ORANGE in red, GREEN in blue. Row 4: BLUE in orange, GREEN in red, ORANGE in green, GREEN in red, BLUE in green. Sheet C: write a short word in the same ink in each box. Use a script your child cannot read, copied from a sign, a newspaper or a phone. If you cannot find one, write 20 made-up squiggles.  
+  *Parent does:* Draw four rows of five boxes on each of three sheets, in all 20 boxes a sheet. Choose four pen colours your child tells apart easily. If red, blue, green and orange are hard to tell apart, choose four other colours and use their names instead. Sheet A: colour each box as follows. Row 1: blue, green, orange, red, orange. Row 2: green, orange, blue, red, blue. Row 3: orange, green, blue, red, blue. Row 4: orange, red, green, red, green. Sheet B: write each word in the ink shown. The word comes first and the ink second. Row 1: RED in blue, ORANGE in green, RED in orange, BLUE in red, GREEN in orange. Row 2: RED in green, GREEN in orange, ORANGE in blue, BLUE in red, RED in blue. Row 3: BLUE in orange, ORANGE in green, RED in blue, ORANGE in red, GREEN in blue. Row 4: BLUE in orange, GREEN in red, ORANGE in green, GREEN in red, BLUE in green. Sheet C: write a short word in each box, in the same inks and the same order as sheet A. Use a script your child cannot read, copied from a sign, a newspaper or a phone. If you cannot find one, write 20 made-up squiggles.  
   *Parent says:* We will race through three sheets and name the colour of the ink each time. Which sheet do you think will be the slowest? Why do you think so?  
   *Child mode:* Make three sheets with 20 boxes each. Colour sheet A. Write the words on sheet B. Write unreadable shapes on sheet C.
   - Note: If your child reads in a language other than English, write the colour words in that language, and use that language for sheet B. The words must be words your child reads easily. Keep the four colours the same on all sheets. A child with a difference in colour vision should use colours they can tell apart. Do not show sheet B to your child before the test. If your child cannot read the words yet, sheet B will show only a small gap, and that is a real result.
@@ -351,7 +354,7 @@ Rahmath aunty bit off her thread and did not answer.
   - Ask: What happened on sheet C? (good: It was close to sheet A, because the child cannot read the shapes, so no word gets in the way.)
   - Note: Sheet B should usually take longer than sheet A, and sheet C should be near sheet A. Some children read slowly and show a small gap. A gap of a second or two is within timing error, so look at all three tries. If your child gets upset about slips, stop for a minute and remind them that slips are expected and are data.
 - **s3 (20 min)**  
-  *Parent does:* Practice days 1 to 4. Each day, at about the same time, your child reads sheet B once along a different route. Your child says the ink colour and not the word. Time it and write it in the notebook. Day 3, route 1: row by row, from right to left. Day 4, route 2: row by row, starting with the bottom row, left to right. Day 5, route 3: column by column, from the left, each column from top to bottom. Day 6, route 4: column by column, from the right, each column from bottom to top.  
+  *Parent does:* Practice runs 1 to 4 fall on days 3 to 6. Each day, at about the same time, your child reads sheet B once along a different route. Your child says the ink colour and not the word. Time it and write it in the notebook. Day 3, practice 1: row by row, from right to left. Day 4, practice 2: row by row, starting with the bottom row, left to right. Day 5, practice 3: column by column, from the left, each column from top to bottom. Day 6, practice 4: column by column, from the right, each column from bottom to top.  
   *Parent says:* Read the ink along a new route today. Can you beat yesterday's time?  
   *Child mode:* Name the ink of sheet B along today's route. Write your time.
   - Note: Different routes keep your child from learning the order of the colours by heart. If a day is missed, do it the next day. The retest comes after five practice days in all, so a missed day moves the retest by a day.
@@ -362,7 +365,7 @@ Rahmath aunty bit off her thread and did not answer.
   *Child mode:* Name the ink of sheet B backwards. Then make the two fresh sheets, A2 and B2.
   - Note: The fresh sheets use the same four colours in a new order, so that practice with the first sheet cannot help by memory.
 - **s5 (20 min)**  
-  *Parent does:* Retest day. Time sheet A2 and then B2, three times each, with A2 and B2 taken in the same order each time. Write the times. Work out the cost of the words with the middle times. Compare with the first cost. Then ask your child what they think, what they saw and why.  
+  *Parent does:* Retest day. Time sheets A2 and B2, three times each. Take them in the order A2 then B2, then B2 then A2, then A2 then B2. This way tiredness does not favour one sheet. Write the times. Work out the cost of the words with the middle times. Compare with the first cost. Then ask your child what they think, what they saw and why.  
   *Parent says:* Is the gap between the two sheets smaller than before? Why do you think so? What can this test not tell us?  
   *Child mode:* Time A2 and B2 three times each. Work out the new gap. Say what you think, what you saw and why.
   - Ask: Did practice change the gap? (good: Answers vary. A small shrink is common, and no change is also a real result.)
@@ -379,7 +382,7 @@ Rahmath aunty bit off her thread and did not answer.
   *Parent does:* Draw six small stars, all the same size, with the same pen, and one star about three times as big. Fold each into an envelope, or a paper pocket. Number them from 1 to 7. Put the big star in envelope 6. Put a small star in every other envelope. Draw a face scale from 0 to 5 for each of the two ratings.  
   *Parent says:* We will open seven envelopes, one at a time. What do you think will be inside? Tell me what you think, and why.  
   *Child mode:* Make seven envelopes. Put a big star in number 6 and a small star in the rest.
-  - Note: Keep envelope 6 hidden among the others so that your child does not know it is bigger. Do not tell your child about the big star. Do not smile more at one envelope than another.
+  - Note: Keep envelope 6 hidden among the others so that your child does not know it is bigger. Do not tell your child about the big star. Do not smile more at one envelope than another. If a plain paper star feels dull to your child, add a sticker or a small drawing inside each. Do not use sweets.
 - **s2 (12 min)**  
   *Parent does:* Your child opens the envelopes one at a time, in order. After each one, your child marks two things on the scale. The first is how pleased they were with what they found. The second is how much they want to open the next envelope. Write both numbers in the table. After envelope 7, no more are left, so only the first rating is asked.  
   *Parent says:* Open the envelope. How pleased were you, from 0 to 5? How much do you want the next one, from 0 to 5?  
@@ -463,7 +466,7 @@ Rahmath aunty bit off her thread and did not answer.
   *Child mode:* Draw three pairs of cards. Put each pair on the table.
   - Note: This is a play version of an experiment by Petter Johansson and Lars Hall. In their test with photographs of faces, about three in four swaps went unnoticed. With children and simple drawings, noticing may be more common. If your child notices, that is a good result. Ask how they noticed.
 - **a4s2 (8 min)**  
-  *Parent does:* Lay down the first pair. Your child points to the one they like best. Pick up the chosen card, and in doing so, secretly keep the other card in your hand. Put the other card face up in front of your child and ask 'Why did you choose this one?' Do this for all three pairs. Swap on two of them.  
+  *Parent does:* Lay down the first pair. Your child points to the one they like best. For a swap, pick up both cards. Keep the chosen card hidden in your hand, and slide the other card face up in front of your child. Ask 'Why did you choose this one?' For a pair with no swap, hand back the card they chose. Do this for all three pairs, and swap on two of them.  
   *Parent says:* You picked this one. Tell me why you like it.  
   *Child mode:* Point to the card you like best in each pair. Say why you picked it.
   - Ask: Did your child notice the swap? (good: Answers vary. Either result is useful.)
@@ -554,16 +557,16 @@ Rahmath aunty bit off her thread and did not answer.
 13. (mcq) Why are sheets A, B and C in the Colour Word Race made with the same four inks?  
    Options: So only the kind of item changes / So the sheets look the same / So the child can learn the order  
    **Answer:** So only the kind of item changes. *Why:* A fair test changes one thing. Here the kind of item changes, and the inks stay the same.
-14. (write) Explain why moving the cue is often stronger than trying harder. Use the idea that an old habit is not erased.  
-   **Answer:** The old link between cue and action stays in the brain. If the old cue comes back, so does the old action. A new cue starts a new link, so the old one is not called on.. *Why:* Studies of rats and students showed that the old habit returns with the old cue, so changing the cue is the strongest change.
+14. (write) Why is 'When I put my bag down, I will fill my bottle' a better plan than 'I will drink more water'?  
+   **Answer:** The first names a cue that already happens every day, and a small action. The second is a wish with no cue, so nothing starts it at a set moment.. *Why:* Peter Gollwitzer found that people with a plan tied to a cue followed through far more often than people with only a wish.
 15. (perspective) A friend says, 'I am addicted to my phone.' Is the evidence clear?  
    **Answer:** Answers vary. A strong answer says both can be true: the average link is small, and one child's trouble can still be real. A doctor can help with a worry about one person.. *Why:* Both views are fair. A large study speaks of averages, and a parent speaks of one child. Neither is a diagnosis.
 ### Reasons, surprises and screens (stretch) (stretch, 15 questions)
 1. (mcq) A shopper tastes two jams, picks one, and is handed the other. She says why she likes it. What does this show?  
    Options: People lie about jam / People can give reasons for a choice they did not make / People have no sense of taste  
    **Answer:** People can give reasons for a choice they did not make. *Why:* Most shoppers did not notice the swap and gave reasons. That suggests the reasons were built after the choice.
-2. (truefalse) A day without anything fun resets the brain's dopamine.  
-   **Answer:** False. *Why:* False. A 'dopamine fast' has no good evidence behind it. A family that is worried about a person's habits can ask a doctor.
+2. (truefalse) Cats cannot taste sweetness, though they can taste other things.  
+   **Answer:** True. *Why:* True. In cats the gene for the sweet sensor is broken. So a cat cares nothing for a sweet biscuit, and the sweet pull is not shared by every animal.
 3. (fill) Dopamine cells fire more when a reward is better than ____.  
    **Answer:** ['expected']. *Why:* Dopamine cells report prediction error. They fire more when a reward is better than predicted.
 4. (match) Match each experiment to what it showed.  
@@ -579,41 +582,41 @@ Rahmath aunty bit off her thread and did not answer.
    **Answer:** Liking is still there, and wanting has gone. *Why:* The licking shows that she still likes it. The refusal to walk shows wanting is gone.
 9. (count) A habit takes 66 days on average to form. How many whole weeks is that?  
    **Answer:** 9. *Why:* 9 × 7 = 63 days, with 3 days left over. So 66 days is 9 whole weeks and 3 days.
-10. (truefalse) In the Colour Word Race, sheet C is slow because the shapes are hard to name.  
-   **Answer:** False. *Why:* False. Sheet C is usually close to sheet A, because the child cannot read the shapes, so no word gets in the way.
+10. (truefalse) A person who is only learning to read finds the colour words on sheet B get in the way less than a fluent reader does.  
+   **Answer:** True. *Why:* True. The word reads itself only when reading has become a habit. A child still sounding out letters has less of a habit to fight.
 11. (write) Sheet A took 18 seconds, B took 27 and C took 19. What do the numbers show about the words?  
    **Answer:** The cost of the words is 27 − 18 = 9 seconds. Sheet C is close to sheet A, so the extra time on sheet B comes from reading the words, which is a habit.. *Why:* The three sheets differ only in the kind of item. The gap appears only when the item can be read.
 12. (draw) Draw a line graph of a dopamine cell's firing for the three steps of the monkey test.  
    **Answer:** Three short lines. A tall burst at the surprise juice. A tall burst at the light and none at the juice. A dip below the usual level at the time the juice should have come.. *Why:* The graph shows the cell reporting the gap between what is expected and what arrives.
 13. (perspective) Is the marshmallow test a measure of willpower?  
    **Answer:** Answers vary. A strong answer says both can be true, and asks about the child's home and the trust shown by the grown-ups.. *Why:* Each view rests on real studies. The second shows that waiting depends on trust as well as on the child.
-14. (mcq) Zara wants to stop scrolling on the bus. Which plan targets the cue best?  
-   Options: Put the phone in the bag's bottom pocket before leaving / Try hard not to look / Decide on the bus  
-   **Answer:** Put the phone in the bag's bottom pocket before leaving. *Why:* Changing the cue, by making the phone harder to reach, works better than trying harder in the moment.
+14. (mcq) A school paints bright footprints from the toilets to the handwashing tap. What do the footprints do?  
+   Options: They act as a cue that starts handwashing / They give a sweet reward for washing / They make children wash with more effort  
+   **Answer:** They act as a cue that starts handwashing. *Why:* The paint is a cue that sits where the action should start. A study in Bangladesh reported more handwashing. The footprints give no reward and take no effort.
 15. (write) Describe one small habit of yours and how you would move its cue. What do you expect to happen?  
    **Answer:** Answers vary. A good answer names the habit, a new place or time for the cue, and expects the old habit to return if the old cue returns.. *Why:* A prediction that names what you would see lets someone test it.
 ### Faulty claims and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A video says, 'Dopamine is released when we feel joy, so more dopamine means more joy.' What is wrong?  
    Options: Dopamine is never released / More dopamine always means less joy / Dopamine fits wanting and surprise better than joy  
    **Answer:** Dopamine fits wanting and surprise better than joy. *Why:* Rats and people can want more while liking less. Dopamine also rises with unpleasant surprises, so joy is not the right summary.
-2. (truefalse) A habit takes exactly 21 days to form.  
-   **Answer:** False. *Why:* False. The number came from a surgeon's remark about patients getting used to a new face. A study of habits found a huge spread between people.
+2. (truefalse) If you stop a habit for a few months, the old link in your brain is erased.  
+   **Answer:** False. *Why:* False. The old link stays. Put the old cue back and the old action can return, so a new habit is laid over the old one.
 3. (mcq) A magazine says screens are 'as addictive as drugs'. What is the best reply?  
    Options: Scientists disagree, so ask for the evidence / It is proved, so ban screens / It is proved false, so ignore it  
    **Answer:** Scientists disagree, so ask for the evidence. *Why:* The evidence is mixed. Large studies find small links, and the word addiction is disputed for screens. A doctor can advise on a real worry.
-4. (write) People invent reasons for choices they did not make. Why does that not mean every reason people give is false?  
-   **Answer:** The experiments used tricked or trivial choices. Many reasons are true. The finding is that we cannot always see what caused a choice, so a test is better than a confident voice.. *Why:* A careful claim says what was shown. It does not say more than the evidence supports.
+4. (write) The split-brain patient said, 'You need a shovel to clean out the chicken shed.' Was he lying? Why or why not?  
+   **Answer:** No. He did not know the real reason, because the half of his brain that speaks had not seen the snow. His speaking half made up an answer at once, and he believed it. That is the interpreter at work.. *Why:* The finding is that a made-up reason can feel true. This is different from telling a lie.
 5. (order) Put these steps for changing a habit with a new cue in a sensible order.  
    **Answer:** ['Notice the cue that starts the old habit', 'Choose a new action and a new cue', "Write 'When ..., I will ...'", 'Repeat in the new place for many days', 'Expect the old habit to return if the old cue comes back']. *Why:* First find the cue. Then plan a new loop and write it down. Repeat it, and be ready for the old link to wake when the old cue returns.
 6. (match) Match each researcher to what the work showed.  
    **Answer:** James Olds and Peter Milner → rats pressed a lever for pulses in dopamine paths; Wolfram Schultz → dopamine cells fire for surprise; Kent Berridge → wanting can go while liking stays; Celeste Kidd → children waited longer for a reliable adult; Phillippa Lally → habits took very different numbers of days. *Why:* Each study added one piece. Together they show that dopamine is about wanting, surprise and learning, and that habits and waiting depend on circumstances.
-7. (odd) Which is the odd one out, and why? Riding a cycle, tying a lace, reading a word, choosing a gift.  
-   **Answer:** Choosing a gift after an hour of thought, because it is a decision. The other three are habits that run on cues.. *Why:* A habit runs without a fresh decision, and a decision weighs the options.
-8. (mcq) A child's times for sheet B on five practice days are 30, 29, 29, 28 and 28 seconds. What can she say?  
+7. (odd) Which is the odd one out, and why? A bumblebee on her flower round, a crow at a crossing, a slime mould at a bitter bridge, a stone rolling downhill.  
+   **Answer:** The stone. The other three change what they do because of what happened before. A stone does not.. *Why:* A habit is learned from what has worked or proved harmless before, and a stone learns nothing.
+8. (mcq) A child's sheet A time stays near 20 seconds. Her times for sheet B on five practice days are 30, 29, 29, 28 and 28. What can she say?  
    Options: Practice has erased the reading habit / The gap shrank only a little, so reading stays strong / The times prove nothing at all  
    **Answer:** The gap shrank only a little, so reading stays strong. *Why:* A small shrink over five days fits a deep habit. It is not proof of anything big, since timing has error, but it is a real pattern.
-9. (write) A shop puts sweets by the counter. Is that like a friend offering you one? How is it different?  
-   **Answer:** Answers vary. The same: all use cues and rewards. Different: the shop and the game are designed to keep you coming, and a friend's offer is a single, open choice. A good answer says who decides and who gains.. *Why:* A designer can use how habits work, and so can a friend. The difference is purpose and choice.
+9. (write) A slime mould is one giant cell that senses by touch and taste. It still learns to cross a harmless bitter bridge. What does that suggest?  
+   **Answer:** Learning from what happened before does not need a brain. A single cell can change its action after repeated harmless experiences. Some scientists keep the word 'habit' for animals with brains, so the word is argued over.. *Why:* The finding extends the idea of habit to a living being with no neurons, while leaving room for a stricter meaning of the word.
 10. (truefalse) Dopamine is found only in the human brain.  
    **Answer:** False. *Why:* False. Dopamine cells are found in the brains of all animals with backbones, and dopamine takes part in learning in insects as well.
 11. (perspective) Does the brain start an action before you decide?  
@@ -713,7 +716,7 @@ Rahmath aunty bit off her thread and did not answer.
 
 ## Jokes
 - What did the basal ganglia say to the front of the brain? *'You go and rest. I have got the shoelaces.'*
-- Why did the dopamine cell go to the cinema? *It heard that there was a surprise ending.*
+- Why did the dopamine cell go to the cinema? *They heard that there was a surprise ending.*
 - What did the dopamine cell say when the laddu came exactly as expected? *'Nothing special. I will wait for the surprise.'*
 - How many habits does it take to change a light bulb? *None. The hand goes to the old switch anyway.*
 - Why did the pigeon peck all day? *She was waiting for the grain to turn up without warning, like a bus in Bengaluru.*
@@ -724,9 +727,9 @@ Rahmath aunty bit off her thread and did not answer.
 
 ## Connected maths
 - Four children took 20, 35, 60 and 125 days to make a new action automatic. These numbers are imagined. Find the mean and the middle value. Why do they differ? **The mean is 60 days. The middle value is 47.5 days. The 125 pulls the mean up.**. The total is 20 + 35 + 60 + 125 = 240, and 240 ÷ 4 = 60. The middle two values are 35 and 60, and the middle of those is 47.5. The slowest child is far above the others, so it drags the mean up more than the middle value. (queues `math.data.averages.L4`)
-- In the Colour Word Race, a child's times for sheet A were 20, 21 and 19 seconds. For sheet B they were 31, 29 and 40 seconds. Find the middle time for each sheet and the cost of the words. Then find how many times as long B took as A. **The middle times are 20 and 31 seconds. The cost of the words is 11 seconds. B took about 1.55 times as long as A.**. Put the times in order: 19, 20, 21 gives 20. Then 29, 31, 40 gives 31. 31 − 20 = 11. 31 ÷ 20 = 1.55. (queues `math.fractions.ratio-and-proportion.L4`)
+- In the Colour Word Race, a child's times for sheet A were 24, 20 and 22 seconds. For sheet B they were 33, 29 and 41 seconds. Find the middle time for each sheet and the cost of the words. Then find how many times as long B took as A. **The middle times are 22 and 33 seconds. The cost of the words is 11 seconds. B took 1.5 times as long as A.**. Put the times in order: 20, 22, 24 gives 22. Then 29, 33, 41 gives 33. 33 − 22 = 11. 33 ÷ 22 = 1.5. (queues `math.fractions.ratio-and-proportion.L4`)
 - About 4 in 10 of a person's daily actions are habits. A busy day holds 50 separate actions. About how many are habits, and how many are fresh decisions? **About 20 are habits, and about 30 are fresh decisions.**. 4 ÷ 10 = 0.4, and 0.4 × 50 = 20. The other 50 − 20 = 30. (queues `math.fractions.decimals-and-percentages.L4`)
-- A fast bowler's ball travels at 144 kilometres per hour, which is 40 metres each second. The pitch is about 20 metres long. How long does the ball take to cross it? Is that more or less than the half-second build-up that Libet's recordings showed before a movement? **The ball takes 0.5 seconds. That is the same as the build-up of about half a second.**. 144 kilometres is 144,000 metres, and 144,000 ÷ 3,600 = 40 metres each second. 20 ÷ 40 = 0.5 seconds. So a batter must begin the stroke at about the time the ball leaves the hand. (queues `math.time.speed.L4`)
+- A fast bowler's ball travels at 144 kilometres per hour, which is 40 metres each second. The pitch is about 20 metres long. How long does the ball take to cross it? Is that more or less than the half-second build-up that Libet's recordings showed before a movement? **The ball takes 0.5 seconds. That is the same as the build-up of about half a second.**. 144 kilometres is 144,000 metres, and 144,000 ÷ 3,600 = 40 metres each second. 20 ÷ 40 = 0.5 seconds. So a batter has only about half a second from the ball leaving the hand to the ball arriving, and must start the stroke well before there is time to think it through. (queues `math.time.speed.L4`)
 - A human brain has about 86 billion brain cells. Well under a million of them make dopamine. About how many brain cells are there for each dopamine cell, at least? **At least about 86,000 brain cells for each dopamine cell.**. 86,000,000,000 ÷ 1,000,000 = 86,000. Because fewer than a million make dopamine, the true number is larger than 86,000. (queues `math.number-sense.big-numbers.L4`)
 - Two groups of children were offered a second treat for waiting. The first group waited about 12 minutes on average, and the second group about 3. How many times longer was the first wait? Did either group wait a full 15 minutes? **The reliable group waited 4 times as long. A 15-minute wait is longer than both averages.**. 12 ÷ 3 = 4. The wait was 15 minutes, and both 12 and 3 are less than 15, so neither average group waited the whole time. (queues `math.multiplication.scaling.L4`)
 
@@ -751,10 +754,10 @@ Messages, Fast and Slow (sci.mind.L4): Topic-level song
 - What are the three parts of a habit? → A cue, an action and a reward.
 - Name something that is a cue for you every day. → Answers vary, such as a bell, a place, a time or the action just before.
 - What does 'automatic' mean for a habit? → It runs without stopping to decide each time.
-- True or false: every habit takes 21 days to form. → False. The time varies widely between people and actions.
+- In a habit loop, does the reward come before the action or after it? → After it. The reward comes at the end and tells the brain the action was worth storing.
 - What kind of chemical is dopamine? → A messenger chemical that some brain cells release to pass signals to other brain cells.
 - Which part of the brain runs learned routines? → The basal ganglia.
-- Which is stronger for changing a habit: trying harder, or changing the cue? → Changing the cue.
+- Name one living being, besides a person, who forms habits. → A bee, a crow, a street dog, a fruit fly or a slime mould.
 - In the Colour Word Race, what happens first: reading the word or naming the ink? → Reading the word. It gets in first.
 
 ## Plan

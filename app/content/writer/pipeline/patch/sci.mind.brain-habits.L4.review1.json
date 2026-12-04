@@ -1,0 +1,314 @@
+{
+ "unit": "sci.mind.brain-habits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Draw four rows of five boxes on each of three sheets, in all 20 boxes a sheet. Choose four pen colours your child tells apart easily. If red, blue, green and orange are hard to tell apart, choose four other colours and use their names instead. Sheet A: colour each box as follows. Row 1: blue, green, orange, red, orange. Row 2: green, orange, blue, red, blue. Row 3: orange, green, blue, red, blue. Row 4: orange, red, green, red, green. Sheet B: write each word in the ink shown. The word comes first and the ink second. Row 1: RED in blue, ORANGE in green, RED in orange, BLUE in red, GREEN in orange. Row 2: RED in green, GREEN in orange, ORANGE in blue, BLUE in red, RED in blue. Row 3: BLUE in orange, ORANGE in green, RED in blue, ORANGE in red, GREEN in blue. Row 4: BLUE in orange, GREEN in red, ORANGE in green, GREEN in red, BLUE in green. Sheet C: write a short word in each box, in the same inks and the same order as sheet A. Use a script your child cannot read, copied from a sign, a newspaper or a phone. If you cannot find one, write 20 made-up squiggles."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Practice runs 1 to 4 fall on days 3 to 6. Each day, at about the same time, your child reads sheet B once along a different route. Your child says the ink colour and not the word. Time it and write it in the notebook. Day 3, practice 1: row by row, from right to left. Day 4, practice 2: row by row, starting with the bottom row, left to right. Day 5, practice 3: column by column, from the left, each column from top to bottom. Day 6, practice 4: column by column, from the right, each column from bottom to top."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Retest day. Time sheets A2 and B2, three times each. Take them in the order A2 then B2, B2 then A2, and A2 then B2 again, so that tiredness does not favour one sheet. Write the times. Work out the cost of the words with the middle times. Compare with the first cost. Then ask your child what they think, what they saw and why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Keep envelope 6 hidden among the others so that your child does not know it is bigger. Do not tell your child about the big star. Do not smile more at one envelope than another. If a plain paper star feels dull to your child, add a sticker or a small drawing inside each. Do not use sweets."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.do",
+   "value": "Lay down the first pair. Your child points to the one they like best. For a swap, pick up both cards. Keep the chosen card hidden in your hand, and slide the other card face up in front of your child. Ask 'Why did you choose this one?' For a pair with no swap, hand back the card they chose. Do this for all three pairs, and swap on two of them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A rat who tastes something sweet licks their lips in a set way, and so does a human baby. Kent Berridge used this as a measure of liking. In the late 1980s he removed nearly all the dopamine from rats' brains. He expected the lip-licking to stop. The rats still licked their lips at sugar placed in the mouth. But they would not walk across the cage to get it. Liking was whole, and wanting was gone. With Terry Robinson he proposed in 1993 that the two can come apart. A person can want something harder and harder while liking it less and less."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "For millions of years, sweetness meant ripe fruit or honey, and neither was easy to find. An animal who wanted sweet food and went looking for it had more fuel. So the wanting was passed down. Today sugar is cheap and everywhere, and the old wanting still fires. There is a second signal that you cannot taste. In 2008 Ivan de Araujo studied mice who were unable to taste sweetness. They still came to prefer sugar water over plain water, and their dopamine still rose. The gut had told the brain that fuel had arrived."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "Newborn babies show a pleased face at a sweet taste on their first day of life."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.who",
+   "value": "Makers of video and messaging apps, in their own public statements"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "Looking for a mango in a tree works the same way: some branches have one and most do not. The habit of searching on may be far older than screens."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "A person who keeps the biscuit tin on a high shelf tends to eat fewer biscuits than one who keeps the tin on the table. A few seconds of extra effort is enough to break the chain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "In 2017 Bettina Lamm tested four-year-old children of Nso farming families in Cameroon. Far more of them waited than German children of the same age, and most of them sat still."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries most thinkers in Europe held that people act because they decide to, and that a bad habit is a weakness of character. It fitted how acting feels from inside. Indian teachers had already written about impressions that actions leave in the mind, called samskara, some 1,600 to 2,000 years ago. In 1890 the American psychologist William James argued differently. He called habit the great flywheel of society, a wheel that keeps things turning the same way, and said that living creatures are bundles of habits. In 1898 Edward Thorndike timed cats escaping from boxes with latches. The cats did not have a sudden insight. Actions that were followed by escape and food slowly became quicker. Around the same years Ivan Pavlov in Russia showed that a dog's mouth waters at a sound that has come before food. In 1954 James Olds and Peter Milner found brain sites that rats would work to stimulate. In 1957 Kathleen Montagu and Arvid Carlsson showed dopamine at work in the brain. People assumed dopamine was pleasure. Wolfram Schultz's recordings in the 1990s, and Kent Berridge's rats who still liked sugar without dopamine, showed that dopamine reports surprise and drives wanting. Ann Graybiel's maze recordings showed where a habit is stored."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The laboratory finds that repetition hands an action over from the planning part of the brain to a part that runs it alone. It also finds that the reasons we give are often made up after the act. Put together, these say that the feeling of a single 'me' in charge is a summary and not the full account. What you are is wider than the voice that explains you. Some Indian traditions go one step further. They say that awareness is the ground in which the chooser, the habit and the storyteller all arise. Many scientists stop before this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "story.text.11",
+   "value": "'Four years of walking home to the blue gate. That is close to a thousand walks. Eight days cannot rub it out.'"
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "In the Colour Word Race, a child's times for sheet A were 24, 20 and 22 seconds. For sheet B they were 33, 29 and 41 seconds. Find the middle time for each sheet and the cost of the words. Then find how many times as long B took as A."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.answer",
+   "value": "The middle times are 22 and 33 seconds. The cost of the words is 11 seconds. B took 1.5 times as long as A."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "Put the times in order: 20, 22, 24 gives 22. Then 29, 33, 41 gives 33. 33 − 22 = 11. 33 ÷ 22 = 1.5."
+  },
+  {
+   "op": "set",
+   "path": "maths.3.explain",
+   "value": "144 kilometres is 144,000 metres, and 144,000 ÷ 3,600 = 40 metres each second. 20 ÷ 40 = 0.5 seconds. So a batter has only about half a second from the ball leaving the hand to the ball arriving, and must start the stroke well before there is time to think it through."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "They heard that there was a surprise ending."
+  },
+  {
+   "op": "set",
+   "path": "warmup.2.q",
+   "value": "What does 'automatic' mean for a habit?"
+  },
+  {
+   "op": "set",
+   "path": "warmup.3.q",
+   "value": "In a habit loop, does the reward come before the action or after it?"
+  },
+  {
+   "op": "set",
+   "path": "warmup.3.a",
+   "value": "After it. The reward comes at the end and tells the brain the action was worth storing."
+  },
+  {
+   "op": "set",
+   "path": "warmup.6.q",
+   "value": "Name one living being, besides a person, who forms habits."
+  },
+  {
+   "op": "set",
+   "path": "warmup.6.a",
+   "value": "A bee, a crow, a street dog, a fruit fly or a slime mould."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.p",
+   "value": "Why is 'When I put my bag down, I will fill my water bottle' a better plan than 'I will drink more water'?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.a",
+   "value": "The first names a cue that already happens every day, and a small action. The second is a wish with no cue, so nothing starts it at a set moment."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.why",
+   "value": "Peter Gollwitzer found that people with a plan tied to a cue followed through far more often than people with only a wish."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "A child's sheet A time stays near 20 seconds. Her times for sheet B on five practice days are 30, 29, 29, 28 and 28. What can she say?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9",
+   "value": {
+    "t": "truefalse",
+    "p": "A person who is only learning to read finds the colour words on sheet B get in the way less than a fluent reader does.",
+    "a": true,
+    "why": "True. The word reads itself only when reading has become a habit. A child still sounding out letters has less of a habit to fight.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1",
+   "value": {
+    "t": "truefalse",
+    "p": "Cats cannot taste sweetness, though they can taste other things.",
+    "a": true,
+    "why": "True. In cats the gene for the sweet sensor is broken. So a cat cares nothing for a sweet biscuit, and the sweet pull is not shared by every animal.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "A school paints bright footprints from the toilets to the handwashing tap. What do the footprints do?",
+    "opts": [
+     "They act as a cue that starts handwashing",
+     "They give a sweet reward for washing",
+     "They make children wash with more effort"
+    ],
+    "a": 0,
+    "why": "The paint is a cue that sits where the action should start. A study in Bangladesh reported more handwashing. The footprints give no reward and take no effort.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6",
+   "value": {
+    "t": "odd",
+    "p": "Which is the odd one out, and why? A bumblebee on her flower round, a crow at a crossing, a slime mould at a bitter bridge, a stone rolling downhill.",
+    "a": "The stone. The other three change what they do because of what happened before. A stone does not.",
+    "why": "A habit is learned from what has worked or proved harmless before, and a stone learns nothing.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3",
+   "value": {
+    "t": "write",
+    "p": "The split-brain patient said, 'You need a shovel to clean out the chicken shed.' Was he lying? Why or why not?",
+    "lines": 3,
+    "a": "No. He did not know the real reason, because the half of his brain that speaks had not seen the snow. His speaking half made up an answer at once, and he believed it. That is the interpreter at work.",
+    "why": "The finding is that a made-up reason can feel true. This is different from telling a lie.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8",
+   "value": {
+    "t": "write",
+    "p": "A slime mould is a single cell with no brain, and still stops fearing a harmless bitter bridge. What does that suggest about habits and brains?",
+    "lines": 3,
+    "a": "Learning from what happened before does not need a brain. A single cell can change its action after repeated harmless experiences. Some scientists keep the word 'habit' for animals with brains, so the word is argued over.",
+    "why": "The finding extends the idea of habit to a living being with no neurons, while leaving room for a stricter meaning of the word.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1",
+   "value": {
+    "t": "truefalse",
+    "p": "If you stop a habit for a few months, the old link in your brain is erased.",
+    "a": false,
+    "why": "False. The old link stays. Put the old cue back and the old action can return, so a new habit is laid over the old one.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.1",
+   "value": [
+    "Crows in some cities drop hard nuts on roads at pedestrian crossings.",
+    true,
+    "They collect the cracked nuts when the signal stops the traffic."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.2",
+   "value": [
+    "Cats can taste sweetness as we do.",
+    false,
+    "The gene for the sweet sensor is broken in cats."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.5",
+   "value": [
+    "Libet asked people to flick a wrist and note when they felt the urge.",
+    true,
+    "Brain activity began about half a second before the movement."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.2",
+   "value": [
+    [
+     "A switch that was moved",
+     "The gate of an old house",
+     "A biscuit tin on the table",
+     "A word in a script you are learning slowly"
+    ],
+    "A word in a script you are learning slowly",
+    "The first three are cues that bring back an old habit, and the last is a fresh effort."
+   ]
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 10,
+   "item": {
+    "term": "Parkinson's disease",
+    "meaning": "An illness in which the brain cells that make dopamine die off, so movements become slow and shaky.",
+    "example": "A grown-up with Parkinson's disease may need a medicine that helps the brain make more dopamine.",
+    "art": "A grandparent's hand resting on a stick, with a doctor beside."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 11,
+   "item": {
+    "term": "Electrode",
+    "meaning": "A thin wire or small metal disc that carries a tiny electric pulse into the body, or picks up tiny signals from it.",
+    "example": "Olds and Milner put a thin electrode into a rat's brain, and Libet put electrodes on the head.",
+    "art": "A thin wire running from a small metal disc to a machine."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 21,
+   "item": {
+    "term": "Seizure",
+    "meaning": "A sudden burst of wild signals in the brain that can shake the body or stop a person responding for a short time.",
+    "example": "Doctors once cut the band joining the two halves of the brain in a few patients to stop severe seizures.",
+    "art": "A doctor sitting beside a child's bed with a glass of water."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Bangladesh footprints study: painted footprints used as the cue (reported 2016). Nso and German children waiting (Lamm): 'most sat still' to be checked. Cats cannot taste sweetness (gene broken, 2005)."
+  }
+ ]
+}

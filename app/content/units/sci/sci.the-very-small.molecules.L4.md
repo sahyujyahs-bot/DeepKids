@@ -66,12 +66,12 @@
 Everything you can touch is made of atoms, which are far too small to see. Atoms are seldom found alone. Most of them are joined to other atoms in small groups. Such a group is called a molecule. The smallest piece of water is a molecule made of three atoms: two of hydrogen and one of oxygen. Chemists write this as H2O. H stands for hydrogen, O for oxygen, and the small 2 says there are two hydrogens. Take a water molecule apart, and what you have is no longer water. You have hydrogen and oxygen, which are both gases.
 - e.g. Carbon dioxide, the gas you breathe out, is CO2: one carbon atom and two oxygen atoms.
 - e.g. Table sugar is C12H22O11: 12 carbon atoms, 22 hydrogen atoms and 11 oxygen atoms in every molecule, 45 atoms in all.
-### Molecules are so small that one drop of water holds a number with 21 digits · *defined*
-**Definition:** A single drop of water contains about 17 followed by 20 zeros of water molecules. A water molecule is about a third of a millionth of a millimetre across.
+### Molecules are so small that one drop of water holds a number with 22 digits · *defined*
+**Definition:** A single drop of water contains about 17 followed by 20 zeros of water molecules, which is a number with 22 digits.
 
 A water molecule is about a third of a millionth of a millimetre across. Numbers like that are hard to picture, so count instead. One drop of water from a dropper holds about 17 followed by 20 zeros of molecules. Here is a comparison that helps. Fill a tumbler with water. Now imagine filling tumblers with all the water of all the oceans. There are more molecules in your one tumbler than there would be tumblers of water in the oceans. About 1,500 times more. So a tumbler of water has far more molecules in it than the sea has tumblers.
 - e.g. If every person on Earth counted one molecule a second, counting the molecules in a single drop would take them thousands of years.
-- e.g. The smell of a jasmine flower reaches you when a few lakh molecules from the flower enter your nose.
+- e.g. The smell of a jasmine flower reaches you as molecules from the flower. Far fewer than are in a drop of water are enough for you to notice a strong smell.
 ### Atoms join by sharing electrons, and each kind of atom makes a set number of joins · *defined*
 **Definition:** A covalent bond is a join between two atoms made by a pair of electrons that the two atoms share. Hydrogen makes 1 bond, oxygen 2, nitrogen 3 and carbon 4.
 
@@ -82,7 +82,7 @@ An atom has a tiny centre with light particles called electrons around it. When 
 **Definition:** The three atoms of a water molecule form a bent shape with an angle of about 104 degrees. The oxygen end is slightly negative and the hydrogen end slightly positive. A molecule with such charged ends is called polar.
 
 You might build water as a straight line: H, O, H. The real molecule is bent, like a wide letter V, with oxygen at the point. The angle between the two arms is about 104 degrees. The shape matters because the sharing in each bond is unequal. Oxygen attracts the shared electrons more strongly than hydrogen does. Electrons carry negative electric charge. So the oxygen end of the molecule is slightly negative, and the end with the two hydrogens is slightly positive. If the molecule were straight, the two sides would cancel out. Because it is bent, the molecule has a positive end and a negative end.
-- e.g. On a dry day, a comb rubbed on dry hair can pull a thin stream of tap water sideways, because the charged comb attracts the charged ends of the water molecules. In damp weather this often fails.
+- e.g. On a dry day, a comb rubbed on dry hair can pull a thin stream of tap water sideways. The charged comb attracts the charged ends of the water molecules. In damp weather this often fails.
 - e.g. Carbon dioxide is a straight molecule. Its two sides cancel, and it has no charged ends.
 ### Water molecules hold on to each other, which is why water domes on a coin · *defined*
 **Definition:** The positive end of one water molecule attracts the negative end of the next. This attraction is called a hydrogen bond. At the surface it pulls the water inward like a stretched skin, an effect called surface tension.
@@ -99,8 +99,8 @@ Add a little soap to the water and the coin holds far fewer drops. A soap molecu
 ### Ice floats because its molecules lock into an open pattern · *defined*
 **Definition:** When water freezes, each molecule holds four neighbours in a fixed, open, six-sided pattern. The molecules sit farther apart than in liquid water, so ice is less dense than water and floats.
 
-Almost every substance shrinks when it freezes, and the solid sinks in the liquid. Water does the opposite. In liquid water, molecules tumble past one another and can crowd close. As water freezes, each molecule locks on to four neighbours at fixed angles, set by its bent shape. The pattern that results is full of six-sided hollows. The molecules now take up about one tenth more room. So ice is less dense than water, and floats. This matters a great deal to living beings. A lake in Ladakh freezes from the top down. The ice lid keeps the water below from freezing, and fish live through the winter beneath it.
-- e.g. Every snowflake has six arms, because the pattern of molecules in ice is six-sided.
+Almost every substance shrinks when it freezes, and the solid sinks in the liquid. Water does the opposite. In liquid water, molecules tumble past one another and can crowd close. As water freezes, each molecule locks on to four neighbours at fixed angles, set by its bent shape. The pattern that results is full of six-sided hollows. The molecules now take up about one tenth more room. So ice is less dense than water, and floats. This matters a great deal to living beings. A lake in Ladakh freezes from the top down. The ice lid keeps the water below from freezing, and fish live through the winter under the ice.
+- e.g. Snowflakes grow in six-sided shapes, because the pattern of molecules in ice is six-sided.
 - e.g. A full, capped bottle of water left in a freezer can split, because the water expands as it freezes. Leave space at the top.
 ### Not everything is made of molecules: salt, metals, diamond and argon · *defined*
 **Definition:** Many substances are not made of separate molecules. Salt is a regular stack of charged atoms. A metal is a stack of atoms that share their outer electrons widely. Diamond is one continuous network. Some gases are single atoms.
@@ -119,7 +119,7 @@ A molecule does not need two kinds of atom. The oxygen in the air is not single 
 
 Build two hydrogen molecules and one oxygen molecule in clay. Now pull every stick out and rejoin the balls as water. You can make exactly two water molecules, and no ball is left over. That is what happens when hydrogen burns. Bonds break, new bonds form, and the same atoms come out joined in a new way. In the 1780s in Paris, Antoine Lavoisier weighed everything before and after many reactions, in sealed vessels. The total never changed. His wife and partner in the work, Marie-Anne Paulze Lavoisier, kept the laboratory records, drew the apparatus and translated English chemistry for him.
 - e.g. The upper stage of India's LVM3 rocket burns hydrogen with oxygen. What comes out of the engine is steam.
-- e.g. A burning candle makes water. With a grown-up's help, hold a cold steel plate well above a flame for two seconds, and the plate mists over.
+- e.g. A burning candle makes water. Only a grown-up should try this: hold a cold steel plate well above the flame for two seconds, and the plate mists over. Children should never light candles.
 ### The same atoms, joined differently, make a different substance · *defined*
 **Definition:** Isomers are molecules that contain exactly the same atoms, joined in different arrangements. Isomers are different substances with different properties.
 
@@ -135,13 +135,13 @@ Hold up your two hands. They have the same parts, joined in the same order. Yet 
 ### A clay model tells some truths about a molecule and leaves others out · *defined*
 **Definition:** A model of a molecule shows chosen features, such as which atoms are joined and at what angles. It is not a small copy. Real atoms have no colour, bonds are not sticks, and real molecules never stop moving.
 
-Your clay water molecule is true in three ways. It has the right atoms, the right joins and nearly the right angle. It is untrue in others. Atoms have no colour. The colours are a code, begun in 1865 when the chemist August Wilhelm Hofmann built models from croquet balls: black for carbon, white for hydrogen, red for oxygen. A bond is not a stick. It is a region where shared electrons are likely to be. Atoms are not hard balls with gaps between. And a real molecule is never still. In steam, a water molecule flies at about 600 metres each second, spinning and bouncing off others, and its bonds stretch and bend all the time.
+Your clay water molecule is true in three ways. It has the right atoms, the right joins and nearly the right angle. It is untrue in others. Atoms have no colour. The colours are a code. It began in 1865, when the chemist August Wilhelm Hofmann built models from croquet balls: black for carbon, white for hydrogen, red for oxygen. A bond is not a stick. It is a region where shared electrons are likely to be. Atoms are not hard balls with gaps between. And a real molecule is never still. In steam, a water molecule flies at about 600 metres each second, spinning and bouncing off others, and its bonds stretch and bend all the time.
 - e.g. A ball-and-stick model shows the joins clearly. A space-filling model, with the balls pushed into one another, shows better how much room the molecule takes up. Chemists pick whichever answers their question.
 - e.g. A formula such as H2O is also a model. It shows what is in the molecule and nothing about its shape.
 - **Chemists who build and use models, from Hofmann in 1865 to today:** A model is a tool for thinking. It is judged by whether it helps predict what the substance will do, and several different models of one molecule can all be useful.
 - **The physicist and philosopher Ernst Mach, about 1900:** Pictures of tiny balls are a convenience and may mislead. He held that science should describe what can be measured and be wary of believing in its own drawings.
 ### What is a bond, and is water simply H2O? · *debated*
-**Definition:** Chemists use the idea of a bond every day, and they disagree about whether a bond is a real thing in nature or a helpful way of describing how electrons are spread. Liquid water is also more complicated than the formula H2O suggests.
+**Definition:** Chemists use the idea of a bond every day. They disagree about whether a bond is a real thing in nature or a helpful way of describing how electrons are spread. Liquid water is also more complicated than the formula H2O suggests.
 
 Nobody has trouble using bonds. But what is one? Quantum physics describes a molecule as several atomic centres inside one shared cloud of electrons. It does not mark off separate sticks. Chemists draw the sticks because the picture works so well. Liquid water raises a second puzzle. Now and then a hydrogen centre hops from one water molecule to its neighbour. For a moment one molecule has three hydrogens and another has only one. This happens again and again throughout a tumbler of water. So the hydrogens in your tumbler do not stay with one oxygen. The formula H2O is exact as an average. It does not describe each molecule at each moment.
 - e.g. Mix ordinary water with 'heavy water', whose hydrogens are a heavier kind. Very soon most molecules have one hydrogen of each kind. That could not happen unless hydrogens were swapping between molecules.
@@ -154,11 +154,11 @@ Nobody has trouble using bonds. But what is one? Quantum physics describes a mol
 
 Carbon is the great builder among atoms. It makes four bonds, and it is happy to bond to more carbon. So carbon atoms link into chains, branches and rings. One carbon with four hydrogens is methane, the gas from a gobar gas plant. Three carbons in a chain make propane and four make butane. These two are the gases in a cooking cylinder. Six carbons in a chain with oxygens attached make glucose. Join many thousands of small units end to end and you have a plastic such as polythene. More than 20 crore different substances are now on record. The great majority are built on a frame of carbon.
 - e.g. The fats in coconut oil are chains of mostly 12 to 14 carbon atoms, hung in threes on a small frame.
-- e.g. The chemist Asima Chatterjee, in Kolkata, spent her career working out the structures of molecules made by Indian medicinal plants. In 1944 she became the first woman to earn a Doctor of Science degree from an Indian university.
+- e.g. The chemist Asima Chatterjee worked in Kolkata. She spent her career finding the structures of molecules made by Indian medicinal plants. In 1944 she became the first woman to earn a Doctor of Science degree from an Indian university.
 ### The giant molecules of life: proteins and DNA · *defined*
 **Definition:** Living cells build very large molecules. A protein is a long chain of smaller units that folds into an exact shape. DNA are long paired chains that carry the cell's instructions.
 
-The molecules in a living cell can be enormous. Haemoglobin, the protein who carry oxygen in your blood, have more than 9,000 atoms each. A protein is a chain of small units called amino acids. The chain folds into a shape, and the shape lets the protein do their work. DNA are longer still. The DNA of the largest human chromosome, stretched out, would be about 8 centimetres long, though far too thin to see. In 1954, at the University of Madras, G. N. Ramachandran and Gopinath Kartha worked out the structure of collagen, the protein who give skin and tendons their strength. They showed that collagen is three chains wound together like a rope.
+The molecules in a living cell can be enormous. Haemoglobin, the protein who carries oxygen in your blood, has more than 9,000 atoms. A protein is a chain of small units called amino acids. The chain folds into a shape, and the shape lets proteins do their work. DNA are longer still. The DNA of the largest human chromosome, stretched out, would be about 8 centimetres long, though far too thin to see. In 1954, at the University of Madras, G. N. Ramachandran and Gopinath Kartha worked out the structure of collagen, the protein who gives skin and tendons their strength. They showed that collagen is three chains wound together like a rope.
 - e.g. In 1963 Ramachandran, with C. Ramakrishnan and V. Sasisekharan, drew a chart of which twists a protein chain can and cannot take. Scientists everywhere still use the Ramachandran plot to check protein structures.
 - e.g. About a quarter to a third of all the protein in your body is collagen.
 - **G. N. Ramachandran and Gopinath Kartha, Madras, 1954 and 1955:** Collagen is a triple helix, three chains coiled round one another, held by two hydrogen bonds for every three units.
@@ -176,7 +176,7 @@ A smell is molecules arriving. A jasmine flower lets go of several kinds of smal
 
 Nobody could see a molecule, so how do we know the shapes? From 1913, William Bragg and his son Lawrence Bragg developed a method. Shine X-rays through a crystal, and the rays scatter off the rows of atoms into a pattern of spots. From the spots, with long calculation, the positions of the atoms can be worked out. In 1929 Kathleen Lonsdale used the method to prove that a ring of six carbon atoms is flat. Dorothy Hodgkin found the structures of penicillin, of vitamin B12 and, after 35 years of work, of insulin. In 1952 Rosalind Franklin, with her student Raymond Gosling, took the X-ray picture that revealed the double coil of DNA.
 - e.g. Franklin's picture was shown to James Watson without her knowledge. He and Francis Crick used it to build their DNA model. She died in 1958, four years before the Nobel Prize for that work was given to three men.
-- e.g. In 2009 a team in Zurich used a very fine probe to feel a single flat molecule and drew a picture in which each of its five carbon rings can be seen.
+- e.g. In 2009 a team in Zurich used a very fine probe to feel a single flat molecule. Their picture shows each of its five carbon rings.
 ### For a hundred years, many scientists doubted that molecules were real · *defined*
 **Definition:** The idea of molecules was proposed in 1811 and widely accepted only after 1908, when measurements of jiggling specks in water allowed molecules to be counted.
 
@@ -189,8 +189,8 @@ In 1808 John Dalton in England revived the idea of atoms. He thought water was o
 ### Can a substance be fully worked out from its atoms? · *debated*
 **Definition:** Reductionism is the view that a whole can be fully explained by the laws of its parts. Emergence is the view that wholes have behaviour that must be studied in its own right. Scientists hold both views.
 
-A single water molecule is not wet. It has no temperature, no surface and no dome. Those belong only to very many molecules together. So here is a question. If you knew everything about hydrogen and oxygen atoms, could you work out, with pencil and paper, that water would dome on a coin and that ice would float? In 1929 the physicist Paul Dirac wrote that the laws needed for the whole of chemistry were now completely known. The only difficulty, he said, was that the equations are too hard to solve. In 1972 another physicist, Philip Anderson, answered with an article called 'More is different'. He argued that each level of size brings behaviour that cannot be guessed from the level below.
-- e.g. Even today, the largest computers cannot predict from quantum physics alone all the properties of liquid water, such as the exact temperature at which it is densest.
+A single water molecule is not wet. It has no temperature, no surface and no dome. Those belong only to very many molecules together. So here is a question. If you knew everything about hydrogen and oxygen atoms, could you work out, with pencil and paper, that water would dome on a coin? Could you work out that ice would float? In 1929 the physicist Paul Dirac wrote that the laws needed for the whole of chemistry were now completely known. The only difficulty, he said, was that the equations are too hard to solve. In 1972 another physicist, Philip Anderson, answered with an article called 'More is different'. He argued that each level of size brings behaviour that cannot be guessed from the level below.
+- e.g. Even today, the largest computers cannot predict all the properties of liquid water from quantum physics alone. One example is the exact temperature at which water is densest.
 - e.g. Since 2020, computer programs trained on known structures have become good at predicting how a protein chain will fold. They do it by learning patterns, and not by solving the equations of physics.
 - **Paul Dirac, 1929, and reductionists since:** There are no extra laws for chemistry. Everything a molecule or a liquid does follows from the physics of its electrons and atomic centres. What we lack is only the power to calculate.
 - **Philip Anderson, 1972:** Knowing the basic laws does not let you rebuild the world from them. At each level of size, new kinds of order appear, and understanding them takes new ideas and new experiments.
@@ -204,10 +204,10 @@ Molecules are not only an Earthly thing. In the cold clouds of gas and dust betw
 - **Researchers such as Laurette Piani, in a study of 2020:** The kind of dry-looking rock that built the inner planets holds more hydrogen than was thought, enough to supply several oceans. The Earth may have had its water from the start.
 
 ## Mostly agreed
-- Water is made of two gases and can be split back into them. *How we know:* In 1800 William Nicholson and Anthony Carlisle passed an electric current through water and collected hydrogen at one wire and oxygen at the other. The hydrogen took up twice the volume of the oxygen, as the formula H2O requires.
-- Water is densest at about 4 degrees Celsius, not at its freezing point. *How we know:* Careful measurements of volume against temperature show water shrinking as it cools to about 4 degrees and then expanding again. So the water at the bottom of a deep, cold lake stays at about 4 degrees.
+- Water is made of two gases and can be split back into them. *How we know:* In 1800 William Nicholson and Anthony Carlisle passed an electric current through water. They collected hydrogen at one wire and oxygen at the other. The hydrogen took up twice the volume of the oxygen, as the formula H2O needs.
+- Water is densest at about 4 degrees Celsius, not at its freezing point. *How we know:* Careful measurements of volume against temperature show that water shrinks as it cools to about 4 degrees. Then it expands again. So the water at the bottom of a deep, cold lake stays at about 4 degrees.
 - The molecules of a gas are far apart, and the molecules of a liquid touch. *How we know:* A litre of water boils into about 1,700 litres of steam at ordinary pressure. The number of molecules has not changed, so nearly all of the steam's volume is empty space between them.
-- Most of the molecules in a human body are water molecules. *How we know:* Water is about 60 per cent of an adult's weight. Because a water molecule is very small and light compared with a protein or a fat, about 99 of every 100 molecules in the body are water.
+- Most of the molecules in a human body are water molecules. *How we know:* Water is about 60 per cent of an adult's weight. A water molecule is very small and light compared with a protein or a fat. So about 99 of every 100 molecules in the body are water.
 
 ## How we found out
 **Henry Cavendish, Antoine Lavoisier, Marie-Anne Paulze Lavoisier, William Nicholson, Anthony Carlisle, John Dalton, Joseph Gay-Lussac, Amedeo Avogadro, 1781 to about 1860.** For more than two thousand years, people in India, Greece and China counted water among the basic elements. It fitted what they saw: water could be frozen, boiled and poured, and nothing anyone did would break it into something simpler. In 1781 Henry Cavendish, in London, burnt a light gas that he called inflammable air, and found dew inside the vessel. In 1783 Antoine Lavoisier, working with Marie-Anne Paulze Lavoisier, argued that the dew was the whole point. Water is a compound of two gases. He named the light one hydrogen, which means 'water-maker'. In 1800 William Nicholson and Anthony Carlisle used the newly invented electric battery to split water back into the two gases. John Dalton guessed in 1808 that one atom of each was joined. Joseph Gay-Lussac measured two volumes of hydrogen for each one of oxygen. In 1811 Amedeo Avogadro drew the right conclusion, H2O. Chemists did not accept it until about 1860.  
@@ -221,10 +221,10 @@ Molecules are not only an Earthly thing. In the cold clouds of gas and dust betw
   For: Water condensed in fine tubes was denser and thicker than ordinary water and boiled at a much higher temperature. Many laboratories confirmed the odd properties.  
   Against: Careful analysis in the early 1970s showed that the samples were ordinary water with dissolved impurities from the glass and from human sweat. Deryagin himself withdrew the claim.
 - **The nose identifies a molecule partly by how its bonds vibrate, not only by its shape.** (Luca Turin, from 1996, reviving an idea of Malcolm Dyson from the 1930s; *minority*)  
-  For: Some molecules with very different shapes but similar vibrations smell alike. Fruit flies in some tests could tell apart two molecules that differ only in having heavier hydrogen, which changes vibration and not shape.  
+  For: Some molecules with very different shapes but similar vibrations smell alike. In some tests, fruit flies could tell apart two molecules that differ only in having heavier hydrogen. That changes the vibration and not the shape.  
   Against: People in controlled tests mostly could not tell such pairs apart, and receptor studies in dishes found no vibration sensing.
 - **Most of the Earth's water was already inside the rock that formed the planet.** (Laurette Piani and colleagues, 2020; *debated*)  
-  For: Meteorites of the kind thought to have built the Earth contain enough hydrogen, with the right balance of ordinary and heavy hydrogen, to account for the oceans.  
+  For: Meteorites of the kind thought to have built the Earth contain enough hydrogen to account for the oceans. The balance of ordinary and heavy hydrogen is also right.  
   Against: Giant impacts on the young Earth may have driven much early water off. Many researchers still think later delivery by asteroids was needed.
 
 ## Roots
@@ -236,15 +236,15 @@ You have built molecules from clay and found that the same atoms can be joined i
 
 - *who am i:* Almost all the atoms in your body are of four kinds: hydrogen, oxygen, carbon and nitrogen. The same four kinds are in a coconut tree, a crow and a puddle. Your atoms are swapped for new ones all through your life. What stays, and what makes you this person, is how they are joined.
 - *what is life:* Sugar, the scent of jasmine, the collagen in your skin and the DNA in every cell are built from the same few kinds of atom. Life did not need special atoms. Living cells are the most skilled joiners of ordinary atoms that we know of.
-- *what is this world:* There are fewer than a hundred kinds of atom in nature, and more than 20 crore known substances. The variety of the world is not in its materials. It comes from the countless ways a few materials can be joined.
+- *what is this world:* There are fewer than a hundred kinds of atom in nature, yet over 20 crore known substances. The variety of the world is not in its materials. It comes from the countless ways a few materials can be joined.
 
-Hydrogen burns, oxygen feeds fire, and joined together they are water. The clay models showed why this is not a contradiction: a substance is its atoms in a particular arrangement, and change the arrangement and you have something else. So the question 'what is this?' is answered by pointing at a relation among parts. The same few kinds of atom, related one way, are a river, and related another way are the child watching the river. Consciousness is the ground from which the atoms and their joinings both arise, and the river and the child are that ground in two arrangements. Many scientists do not take this last step, and their view is given below.
+Hydrogen burns, oxygen feeds fire, and joined together they are water. The clay models showed why this is not a contradiction. A substance is its atoms in a particular arrangement, and change the arrangement and you have something else. So the question 'what is this?' is answered by pointing at a relation among parts. The same few kinds of atom, related one way, are a river, and related another way are the child watching the river. Some Upanishad teachers say that consciousness is the ground from which the atoms and their joinings both arise. On that view the river and the child are that ground in two arrangements. Many scientists do not take this last step, and their view is given below.
 
 - **Milinda Panha, 'The Questions of King Milinda', the dialogue on the chariot:** The monk Nagasena asks King Milinda if the chariot is the axle, or the wheels, or the pole, or the frame. The king says no to each. Nagasena then says that 'chariot' is a name used when the parts are put together in a certain way. (Nagasena was speaking about the self. The clay models make a similar point about a substance. 'Ethanol' is not found in any of its atoms. It is the name for those atoms joined in one particular way.)
 - **Umasvati, Tattvartha Sutra, the chapter on substances that are not living:** The Jain teacher Umasvati writes that atoms join into clusters because of two opposite qualities, called smooth and rough, when the partners differ enough in degree. The world we see is made of such clusters. (This old account says that joining needs a difference between the partners. Modern chemistry also traces bonding to a difference, in how strongly atoms attract electrons. The two accounts are far apart in detail, and they should not be read as the same theory.)
 - **Tiruvalluvar, Tirukkural, the chapter in praise of rain:** Valluvar writes that without water the world cannot go on, for anyone at all. (The lesson's science agrees in its own way. About 99 of every 100 molecules in a living body are water, and the work of every cell happens in water.)
 - Science (settled): Molecules containing identical atoms in different arrangements are different substances with different properties.
-- Science (debated): Whether every property of a substance can in principle be derived from the physics of its atoms, or whether new kinds of order appear at larger scales, is argued among scientists.
+- Science (debated): Scientists argue about two things. One is whether every property of a substance can in principle be worked out from the physics of its atoms. The other is whether new kinds of order appear at larger scales.
 - Other view, Reductionists, following Paul Dirac, and physicalists more widely: Arrangement is nothing over and above the atoms and the forces between them. Give the positions of the atoms and the laws of physics, and everything about the substance follows. There is no need to treat 'joining' as something extra, and no reason to see a ground of awareness behind it. A person is a very complicated arrangement, and that is all.
 - Practice, The same water (3 min): Pour a tumbler of water and hold it in both hands. Look at it without drinking. These molecules have been cloud, river, sea and rain many times. Some have been inside other living beings. Take one slow sip and feel the water go down. In a few minutes these molecules will be part of your blood. Breathe out slowly. A little water leaves with your breath, to become cloud again.
 - Ask: If you are the way your atoms are joined, and not the atoms themselves, where exactly is the 'way'?
@@ -293,15 +293,15 @@ Joel worked it out on the back of his hand. 'Five divided by two crore... that i
 
 'About two millionths of a millimetre. Now, why did it stop spreading? There was plenty of pond left.'
 
-Devika looked at her plate. The oil had rushed outward, and then it had stopped, though it had not run out of water to cover.
+Devika thought of the pond. The oil had rushed outward, and then it had stopped, though the pond had plenty of water left.
 
 'Because it could not get any thinner,' she said slowly. 'If oil is made of little pieces, then at the end there is only one layer of pieces. You cannot have half a layer.'
 
 'So the thickness of that layer is...'
 
-'The size of one piece.' Devika stared at the plate. 'I measured a molecule. With a plate.'
+'The size of one piece.' Devika stared at the plate. 'Franklin measured a molecule. With a teaspoon and a pond.'
 
-'Franklin could have, and did not think of it. Others did the sum a century later. Agnes Pockels then showed how such a layer behaves when you squeeze it. Her tin pan became an instrument that laboratories still use.'
+'He did, without knowing it. He never did the sum. Others did, a century later, and it gives only a rough size, because his pond was not a careful experiment. Agnes Pockels then showed how such a layer behaves when you squeeze it. Her tin pan became an instrument that laboratories still use.'
 
 Joel was quiet. Then he said, 'I still say it is washing up.'
 
@@ -309,7 +309,7 @@ Joel was quiet. Then he said, 'I still say it is washing up.'
 
 Devika picked up the uruli brush. The oil on the water had been there every night of her life.
 
-**For the parent:** A drop of oil spreads on water until the layer is one molecule thick, and then it stops, because a molecule cannot be spread thinner than itself. So the volume of the drop divided by the area it covers gives the size of a molecule, and a kitchen plate is enough to find it.
+**For the parent:** In Franklin's pond, the oil spread until the layer was one molecule thick, and then it stopped, because a molecule cannot be spread thinner than itself. So the volume of oil divided by the area it covers gives a rough size for a molecule. A kitchen plate cannot do this, because a drop of kitchen oil is far thicker than one molecule.
 
 - Ask: Joel said that washing up is not science. What would have to be added to washing up to make it science?
 - Ask: Agnes Pockels had no laboratory and no degree. What did she have?
@@ -343,7 +343,7 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 - **question:** How many drops of water can sit on a coin before the dome spills? What happens if the water has a little soap in it?
 - **predict:** Guess how many drops plain water will hold, and how many soapy water will hold. Say why you think so.
 - **fair test:** Use the same coin, the same dropper and the same height for every drop. Rinse and dry the coin between liquids. Try each liquid three times, because one try can be a fluke.
-- **safety:** Keep soapy water away from eyes and mouth, and do not drink it. Coins are small parts, so keep them away from little ones.
+- **safety:** Keep soapy water away from eyes and mouth, and do not drink it. Coins are small parts, so keep them away from little ones. If anyone swallows one, call 112 first.
 - **record:** Fill in the table. Draw the side view of the dome on the coin, with the rim of the coin drawn in.
 - **results table:** Liquid | Try 1: drops | Try 2: drops | Try 3: drops
 - **e1s1 (5 min)**  
@@ -378,7 +378,7 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 - **question:** With 2 carbon, 6 hydrogen and 1 oxygen balls, how many different molecules can you build? Every ball needs its right number of sticks.
 - **predict:** Guess how many different molecules you can build from the same 9 balls. Say why you think so.
 - **fair test:** Use exactly the same 9 balls in every build. Change only which ball is joined to which. Check every atom's sticks each time, because one stick too many or too few makes a wrong molecule.
-- **safety:** Toothpick pieces are sharp and small. Keep them, and the balls, away from little ones. A grown-up cuts the toothpicks and pushes the sharp ends well inside the balls. Do not taste or smell any real ethanol or ether.
+- **safety:** Toothpick pieces are sharp and small. Keep them, and the balls, away from little ones. If anyone swallows a piece, call 112 first. A grown-up cuts the toothpicks and pushes the sharp ends well inside the balls. Do not taste or smell any real ethanol or ether.
 - **record:** Draw each molecule you built. Write the name of the two that work.
 - **results table:** Build | How the atoms are joined (draw it) | Does every atom have its right number of sticks?
 - **e2s1 (5 min) · grown-up needed**  
@@ -451,7 +451,7 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
   *Parent does:* Day 1. Mark the cup 5 centimetres up. Fill it with water to the mark. Put the cup upright in the freezer, where it will not tip. Leave it overnight.  
   *Parent says:* Will the ice be at the line, above it or below it? Guess why.  
   *Child mode:* Mark the cup. Fill it to the mark. Put it in the freezer.
-  - Note: Use a cup that does not mind freezing. A plastic cup or a steel katori is fine. If your freezer is weak, wait one more day.
+  - Note: Use a cup that does not mind freezing. A plastic cup or a steel katori is fine. If your freezer is weak, wait one more day. No freezer? Skip this test and read about the pond instead.
   - Wait: Leave it overnight
 - **a3s2 (10 min)**  
   *Parent does:* Day 2. Take out the cup. Measure how high the ice stands. Float a piece of ice in a bowl of water. Compare.  
@@ -459,7 +459,7 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
   *Child mode:* Measure the ice. Float a piece in water. Write what you see.
   - Ask: Where is the top of the ice, compared with the mark? (good: Above it, by about a tenth of the height, 4 or 5 millimetres. Ice takes up more room.)
   - Ask: Does the ice float? (good: Yes. It is less dense than water.)
-  - Note: The bulge should be about one tenth. It may be uneven. Pond ice in Ladakh floats for the same reason, and fish live under it.
+  - Note: The bulge should be about one tenth. It may be uneven. Pond ice in cold places such as Ladakh floats for the same reason, and fish live under the ice.
   - Think: Almost every other substance shrinks when it freezes. What is different about water?
 ### a4 · Salt Cubes: look closely at a grain of salt (10 min)
 - **record:** Draw one grain of salt and one grain of sugar. Write how the shapes differ.
@@ -477,13 +477,13 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 - **record:** Make one card for each molecule: name, formula, a drawing, and where it is found at home.
 - **schedule:** day 1: Build hydrogen, oxygen, nitrogen and water. Make their cards. (20 min); day 2: Build carbon dioxide, methane and ammonia. Make their cards. (20 min); day 3: Build propane and the two shapes of butane. Make their cards. (20 min); day 4: Set out the museum and tell someone about each molecule. (20 min)
 - **p1s1 (20 min)**  
-  *Parent does:* Day 1. Build hydrogen (H2, 2 white balls joined by 1 stick), oxygen (O2, 2 red balls joined by 2 sticks), nitrogen (N2, 2 blue balls joined by 3 sticks) and water (H2O). Write a card for each.  
+  *Parent does:* Day 1. Build hydrogen (H2): 2 white balls joined by 1 stick. Build oxygen (O2): 2 red balls joined by 2 sticks. Build nitrogen (N2): 2 blue balls joined by 3 sticks. Build water (H2O). Write a card for each.  
   *Parent says:* Use the stick rule. Hydrogen 1, oxygen 2, nitrogen 3 and carbon 4. Check each ball.  
   *Child mode:* Build H2, O2, N2 and water. Check each ball's sticks. Write a card for each.
   - Note: A grown-up cuts the toothpicks and pushes the sharp ends in. Keep small balls and sticks away from little ones. If you miss a day, do the next set the day after.
   - Wait: Leave it until tomorrow
 - **p1s2 (20 min)**  
-  *Parent does:* Day 2. Build carbon dioxide (1 black ball joined by two sticks to each of 2 red balls), methane (CH4) and ammonia (1 blue ball with 3 white balls). Write a card for each.  
+  *Parent does:* Day 2. Build carbon dioxide: 1 black ball joined by two sticks to each of 2 red balls. Build methane (CH4) and ammonia (1 blue ball with 3 white balls). Write a card for each.  
   *Parent says:* Does the carbon in carbon dioxide have four sticks in all? Count them.  
   *Child mode:* Build carbon dioxide, methane and ammonia. Check each ball. Write cards.
   - Ask: How many sticks does the carbon in carbon dioxide have? (good: Four, two to each oxygen.)
@@ -496,7 +496,7 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
   - Note: Propane and butane are the gases in a cooking cylinder. Do not light anything. This is a model of the molecules only.
   - Wait: Leave it until tomorrow
 - **p1s4 (20 min)**  
-  *Parent does:* Day 4. Set out all ten models with their cards. Tell a grown-up, a friend or a sibling about each one.  
+  *Parent does:* Day 4. Set out all ten models with their cards. Tell a grown-up or a friend about each one.  
   *Parent says:* Which molecule was the hardest to build? Which is your favourite?  
   *Child mode:* Set out your museum. Tell someone about each molecule.
   - Note: Ask the child to say how each stick rule shows in the model. Praise a careful check, not a quick build.
@@ -508,13 +508,13 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 - **your turn:** Find the best holes for your cloth and show why they work. There is more than one good answer.
 - **constraints:** Use only things you can find at home.; The test must be done over a sink or a big bowl.; The cup must hold at least half a cup of water.; The cloth must be held on with a rubber band.
 - **general:** Choose a fine cloth, such as muslin or a tea strainer net, so the holes are small enough for the water's skin to span.; Test cloths from fine to coarse and stop at the coarsest that holds.
-- **creative:** Pierce a piece of plastic with a pin to make holes of a chosen size, and see how many pinholes you can make before it leaks.; Make a cup that pours only when tilted, using a cloth cover with holes.
+- **creative:** Ask a grown-up to pierce a piece of plastic with a pin to make holes of a chosen size. See how many pinholes you can make before it leaks.; Make a cup that pours only when tilted, using a cloth cover with holes.
 - **c1s1 (10 min)**  
   *Parent does:* Fill a cup half full. Cover it with the first cloth and fix it with a rubber band. Hold it over the sink and turn it over slowly. Does the water stay? Count to 10.  
   *Parent says:* Will the water stay or leak? Why?  
   *Child mode:* Cover the cup with the cloth. Turn it over above the sink. Count to 10.
   - Ask: Did the water stay in? (good: It depends on the cloth. A fine cloth often keeps the water in.)
-  - Note: Hold the cup with its mouth horizontal first, then turn it. Do not shake it. If water pours out at once, the holes are too large.
+  - Note: Hold the cup with its mouth horizontal first, then turn it. Do not shake it. If water pours out at once, the holes are too large. If every cloth leaks, fold a fine cloth into two or three layers, and try a shallower cup.
 - **c1s2 (15 min)**  
   *Parent does:* Try each cloth, from the finest to the coarsest. Write which ones hold the water and which do not. Find the coarsest one that holds.  
   *Parent says:* Which cloth holds the water? How big are its holes?  
@@ -529,9 +529,9 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 
 ## Worksheets
 ### Atoms, bonds and water (core) (core, 15 questions)
-1. (mcq) What does the small 2 in H2O mean?  
-   Options: There are two oxygen atoms / There are two hydrogen atoms / The water has been used twice  
-   **Answer:** There are two hydrogen atoms. *Why:* The number after a letter says how many atoms of that kind. H2O has two hydrogens.
+1. (mcq) In the formula CH4, what does the small 4 mean?  
+   Options: There are four carbon atoms / There are four hydrogen atoms / Carbon makes four sticks to each hydrogen  
+   **Answer:** There are four hydrogen atoms. *Why:* The small number after a letter says how many atoms of that kind. CH4 has one carbon and four hydrogens.
 2. (fill) Hydrogen makes ____ bond.  
    **Answer:** ['1']. *Why:* Each hydrogen atom makes one bond. Oxygen makes two, nitrogen three and carbon four.
 3. (count) How many atoms are in one molecule of carbon dioxide, CO2?  
@@ -549,19 +549,19 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 9. (mcq) A steel needle floats on water. What holds it up?  
    Options: The water's skin, from molecules pulling on each other / The needle is hollow / Air under the needle  
    **Answer:** The water's skin, from molecules pulling on each other. *Why:* Steel is far denser than water, but the skin of water can hold a light thing at its surface.
-10. (truefalse) When hydrogen burns, atoms are destroyed.  
-   **Answer:** False. *Why:* False. The atoms join in a new way to make water. None are made or lost.
+10. (truefalse) The oxygen in the air is made of pairs of oxygen atoms joined together.  
+   **Answer:** True. *Why:* True. A pair of oxygen atoms joined by a double bond is the molecule O2.
 11. (perspective) Is a clay model a true picture of a molecule?  
    **Answer:** Answers vary. No view is marked right, because the question of what a model shows is still discussed. A strong answer says what the model gets right and what it leaves out.. *Why:* Both views are held by real scientists. One is about usefulness and one is about reality.
-12. (odd) Which is the odd one out and why: H2O, CO2, CH4, NaCl?  
-   **Answer:** NaCl, because salt is a stack of charged atoms and not a separate molecule.. *Why:* The other three are molecules. NaCl is the formula of the pattern in salt.
+12. (odd) Which is the odd one out and why: O2, N2, O3, H2O?  
+   **Answer:** H2O, because it has two kinds of atom. The other three are each made of one kind.. *Why:* O2, N2 and O3 are made of one kind of atom. Water has hydrogen and oxygen.
 13. (order) Put these in order, from the fewest atoms in one molecule to the most.  
    **Answer:** ['Water, H2O', 'Methane, CH4', 'Ethanol, C2H6O', 'Glucose, C6H12O6']. *Why:* Water has 3 atoms, methane 5, ethanol 9 and glucose 24.
 14. (mcq) Why does ice float on water?  
    Options: Ice is made of lighter atoms / Air is trapped inside ice / Its molecules lock into an open pattern and take up more room  
    **Answer:** Its molecules lock into an open pattern and take up more room. *Why:* Frozen water takes up about one tenth more room, so ice is less dense than liquid water.
-15. (write) How do we know the shape of a molecule that no one can see?  
-   **Answer:** Scientists shine X-rays through a crystal. The X-rays scatter into a pattern of spots, and from the pattern they work out where each atom sits.. *Why:* A strong answer names X-rays, a crystal and the pattern of spots.
+15. (write) Franklin's teaspoon of oil spread over half an acre of pond, and then stopped. What does that suggest about the oil?  
+   **Answer:** The oil spread until it was one molecule thick, and could not be spread any thinner. The volume divided by the area then gives a rough size for one molecule.. *Why:* A strong answer says the layer stopped when it was one molecule thick.
 ### Numbers, shapes and surfaces (stretch) (stretch, 15 questions)
 1. (count) Table sugar is C12H22O11. How many atoms are in one molecule?  
    **Answer:** 45. *Why:* 12 + 22 + 11 = 45 atoms.
@@ -587,9 +587,9 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 11. (mcq) Why does pepper rush to the rim when you touch soapy water to the middle?  
    Options: The soap pulls the pepper / The pepper is lighter than water / Soap weakens the middle, and the strong rim pulls the pepper out  
    **Answer:** Soap weakens the middle, and the strong rim pulls the pepper out. *Why:* Soap breaks the skin where it lands. The skin that is still strong pulls the pepper away.
-12. (mcq) How did jiggling specks in water help to show that molecules are real?  
-   Options: The specks are made of molecules / Unseen molecules knock the specks about, so counting the jiggles counts molecules / Molecules glow in the dark  
-   **Answer:** Unseen molecules knock the specks about, so counting the jiggles counts molecules. *Why:* Einstein showed in 1905 how to use the jiggling to count molecules. Jean Perrin measured it in 1908.
+12. (mcq) Why did many scientists in 1900 still doubt that molecules were real?  
+   Options: Nobody had observed a molecule directly / Molecules were too heavy to weigh / The idea had been proved wrong in 1811  
+   **Answer:** Nobody had observed a molecule directly. *Why:* Chemistry worked without them, and nobody had observed one. Einstein's work of 1905 and Perrin's measurements of 1908 changed that.
 13. (truefalse) Rosalind Franklin's X-ray picture helped reveal the double coil of DNA.  
    **Answer:** True. *Why:* True. Her student Raymond Gosling took part. The picture was shown to others without her knowledge.
 14. (count) A molecule has 2 carbons (4 bonds each), 6 hydrogens (1 each), 1 oxygen (2). How many sticks?  
@@ -600,8 +600,8 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 1. (mcq) One water molecule has no temperature and no surface. Where does the dome on the coin come from?  
    Options: From each molecule's own skin / From very many molecules together / From the coin's shape  
    **Answer:** From very many molecules together. *Why:* Wetness, temperature and surface belong to very many molecules together. This is an example of emergence.
-2. (truefalse) New atoms are made when hydrogen and oxygen burn to make water.  
-   **Answer:** False. *Why:* False. The same atoms are rearranged. None are made.
+2. (truefalse) When water boils to steam, each molecule swells to many times its size.  
+   **Answer:** False. *Why:* False. A molecule keeps its size. One litre of water makes about 1,700 litres of steam because the molecules move far apart.
 3. (fill) The angle between the two arms of a water molecule is about ____ degrees.  
    **Answer:** ['104']. *Why:* The angle is about 104 degrees, so the molecule is bent.
 4. (mcq) A formula such as H2O is also a model. What does it show?  
@@ -690,10 +690,10 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 
 ## Open questions
 - **Why does life on Earth use left-handed amino acids and right-handed sugars?** Chemistry in a flask makes both hands equally. Proposals include a small early excess delivered by meteorites, the effect of polarised starlight, and pure chance that was then locked in. No experiment has settled it.
-- **Where did the Earth's water come from?** The balance of ordinary and heavy hydrogen in the oceans matches some asteroids and some of the Earth's own building rock, and matches few comets. Models of the young Earth cannot yet say how much early water survived.
-- **Is a chemical bond a real thing in nature, or a way of describing the electron cloud?** Quantum physics gives one shared cloud of electrons and no sharp sticks. Different mathematical ways of dividing the cloud into bonds give slightly different answers, and chemists do not agree on whether any one of them is the true one.
-- **Can the properties of liquid water be worked out completely from the physics of its molecules?** Water has dozens of unusual properties, and computer models built from quantum physics still fail to reproduce some of them exactly. It is not known whether better computing will close the gap or whether new ideas are needed.
-- **How does a smell sensor recognise a molecule?** Shape matching explains most findings, but not why some differently shaped molecules smell alike. The detailed structures of smell sensors with a molecule in place have only begun to be seen since 2021.
+- **How did the Earth get its water?** The balance of ordinary and heavy hydrogen in the oceans matches some asteroids and some of the Earth's own building rock, and matches few comets. Models of the young Earth cannot yet say how much early water survived.
+- **Is a chemical bond a real thing in nature, or a way of describing the electron cloud?** Quantum physics gives one shared cloud of electrons and no sharp sticks. Different mathematical ways of dividing the cloud into bonds give slightly different answers. Chemists do not agree on whether any one of them is the true one.
+- **Can the properties of liquid water be worked out completely from the physics of its molecules?** Water has dozens of unusual properties. Computer models built from quantum physics still fail to reproduce some of them exactly. It is not known whether better computing will close the gap or whether new ideas are needed.
+- **How does a smell sensor recognise a molecule?** Shape matching explains most findings. It does not explain why some differently shaped molecules smell alike. Only in the last few years have scientists begun to see the detailed structure of a smell sensor holding a molecule.
 
 ## Questions to ask kids
 - Two toys are made from exactly the same blocks, but one is a car and one is a house. What is different about them? How does this help you think about molecules?
@@ -704,7 +704,7 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
 ## Jokes
 - Why did the water molecule go to the doctor? *It had a bent shape and wanted to feel straight.*
 - What did one hydrogen say to the other? *'I have one bond to make with you, and I am keeping it.'*
-- Why can you never trust an atom? *They make up everything.*
+- Why did the clay oxygen look worried at the party? *It already had two bonds, and everyone wanted a third.*
 - Why did the soap molecule love the party? *It had a head for water and a tail for oil, so it fitted in anywhere.*
 - What did the clay carbon say to the clay hydrogens? *'Hold on, I have four hands.'*
 - Why did the ice cube float to the top? *It was feeling a little more spacious than everyone else.*
@@ -732,8 +732,8 @@ Inside the Very Small (sci.the-very-small.L4): Topic-level song
 ## Warm-up
 - What are the tiny pieces that everything is made of? → Atoms.
 - How many atoms are in one water molecule, and which kinds? → Three: two hydrogen and one oxygen.
-- What is the formula of water? → H2O.
-- How many bonds does hydrogen make? → One.
+- What does 'dissolve' mean? Give an example. → To mix into a liquid so that you can no longer see it, like sugar in tea.
+- What is an electron? → A very light particle with a negative charge that moves around the centre of an atom.
 - What happens when you add soap to water? → The water's skin gets weaker.
 - Does ice sink or float in water? → It floats.
 

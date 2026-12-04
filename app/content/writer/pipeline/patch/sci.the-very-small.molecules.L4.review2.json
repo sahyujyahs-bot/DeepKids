@@ -1,0 +1,25 @@
+{
+ "unit": "sci.the-very-small.molecules.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 1800 William Nicholson and Anthony Carlisle passed an electric current through water. They collected hydrogen at one wire and oxygen at the other. The hydrogen took up twice the volume of the oxygen, as the formula H2O needs."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "The chemist Asima Chatterjee worked in Kolkata. She spent her career finding the structures of molecules made by Indian medicinal plants. In 1944 she became the first woman to earn a Doctor of Science degree from an Indian university."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "Some molecules with very different shapes but similar vibrations smell alike. In some tests, fruit flies could tell apart two molecules that differ only in having heavier hydrogen. That changes the vibration and not the shape."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "Ask a grown-up to pierce a piece of plastic with a pin to make holes of a chosen size. See how many pinholes you can make before it leaks."
+  }
+ ]
+}

@@ -3,7 +3,7 @@
 
 **Summary.** Put your hand under a table, shut your eyes, and point to where your fingertip is. After two minutes of keeping still you will probably point to the wrong place. If your body can lose track of your own hand, how does any living being know where 'me' ends? In this lesson you measure your body's map of your hand with the Hidden Hand Test. Then you follow the line between self and other from the skin of the first cells, to a bacterium who measures their own middle, to the cells in your blood that must learn which cells are you.
 
-**Intro.** *Swallow the spit in your mouth. Easy. Now imagine spitting into a clean tumbler and drinking it. Why does that feel so different, when it is the same spit?* A few seconds ago that spit was you. In the tumbler, most people feel that it has become something else. Nothing in the spit changed. What changed was which side of a line it was on. Every living being draws a line like this between 'me' and 'not me'. A bacterium draws it, a banyan draws it, and your blood draws it millions of times a day. Today you will test your own line and then see where the line came from.
+**Intro.** *Swallow the spit in your mouth. Easy. Now imagine spitting into a clean tumbler and drinking it. Why does that feel so different, when it is the same spit?* A few seconds ago that spit was you. In the tumbler, most people feel that it has become something else. Nothing in the spit changed. What changed was which side of a line it was on. Every living being draws a line like this between 'me' and 'not me'. A bacterium does this, a banyan does this, and your blood does this millions of times a day. Today you will test your own line and then see where the line came from.
 
 ## Learning outcomes
 0. I can explain how a cell's membrane keeps an inside different from an outside while letting things pass.
@@ -31,6 +31,7 @@
 - **Strain**: A family line within one kind of living being, such as a bacterium. *e.g.* Two swarms of the same strain merge into one, and swarms of different strains leave a line.
 - **Kin**: Relatives, who share a family line. *e.g.* Sea rocket plants grown beside their own brothers and sisters make fewer fine roots than those beside strangers.
 - **Sponge**: An animal who lives fixed to rocks in water, with no brain in a head and no nerves, who filters water through tiny pores. *e.g.* A sponge pushed through cloth into single cells builds a new sponge within days.
+- **Sea squirt**: A small sea animal that lives fixed to rocks and boats and filters water. Some kinds grow in flat colonies. *e.g.* Two colonies of star sea squirt fuse if they share a form of one marker gene, and keep a scar between them if they do not.
 - **Trillion**: One million million, which is 1,000,000,000,000. *e.g.* A human body holds about 30 trillion human cells.
 - **Gut bacteria**: The trillions of bacteria who live in the gut, digest parts of food we cannot, and help to train the body's defences. *e.g.* Each person's set of gut bacteria differs, even between identical twins.
 - **Mitochondria**: Small parts inside larger cells that make usable energy. They are the descendants of bacteria who moved into larger cells very long ago. *e.g.* Mitochondria still carry a small loop of DNA of their own.
@@ -109,7 +110,7 @@ In the 1990s Francisco Mojica, a young scientist in Spain, studied microbes from
 Proteus mirabilis is a bacterium who moves over a moist surface in a swarm of millions. In 1946 the doctor Louis Dienes placed two swarms on one dish. When both swarms were the same strain, they flowed together into one. When they were different strains of the same species, a clear line stayed between them, as if each had drawn a border. It is now called a Dienes line. The cells touch, pass proteins to each other, and learn from them whether the neighbour is family. So 'us' and 'them' exists for bacteria too.
 - e.g. Hospitals have used Dienes lines to check whether infections in two patients came from the same source.
 - e.g. Many bacteria also release a signal molecule and sense how much of it is around. This tells them how many of their own kind are near. Bonnie Bassler's laboratory has studied this for decades.
-### Plant roots may tell family from strangers, and plant scientists argue about it · *debated*
+### Plant roots may tell family from strangers, and plant scientists argue about this · *debated*
 **Definition:** Some experiments find that plants grow their roots differently beside relatives than beside unrelated plants of the same species. Other experiments do not find it.
 
 A plant senses neighbours through their roots, which release chemicals into the soil. In 2007 Susan Dudley and Amanda File in Canada grew sea rocket, a small beach plant, in shared pots. Plants sharing a pot with strangers grew more fine roots, as if competing for the water and food in the soil. Plants sharing with brothers and sisters from the same mother grew fewer. In 2003 Omer Falik and Ariel Novoplansky had shown that a pea root grows less towards other roots of the same plant than towards another plant's roots. Later studies have had mixed results, so the question is still open.
@@ -120,7 +121,7 @@ A plant senses neighbours through their roots, which release chemicals into the 
 ### A sponge pushed through cloth puts themselves back together, and cells of two sponges sort apart · *defined*
 **Definition:** The separated cells of a sponge can find each other and rebuild a sponge. Mixed cells from two species gather only with their own species.
 
-A sponge is an animal who lives fixed to rocks in water, with no brain in a head and no nerves. In 1907 the American biologist H. V. Wilson squeezed a living red sponge through fine silk cloth into sea water. The sponge came apart into single cells and small clumps. Within hours the cells crawled together. Within days they had rebuilt small working sponges. Then Wilson mixed the cells of two species of different colours. The cells sorted themselves, each joining only their own kind. Every cell carried molecules on its surface that fitted the molecules of the cell's own species, and no other.
+A sponge is an animal who lives fixed to rocks in water. She has no head and no nerves, yet her cells sense each other by touch. In 1907 the American biologist H. V. Wilson squeezed a living red sponge through fine silk cloth into sea water. The sponge came apart into single cells and small clumps. Within hours the cells crawled together. Within days they had rebuilt small working sponges. Then Wilson mixed the cells of two species of different colours. The cells sorted themselves, each joining only their own kind. Every cell carried molecules on its surface that fitted the molecules of the cell's own species, and no other.
 - e.g. Your own cells carry surface molecules that hold liver cells to liver cells and skin cells to skin cells.
 - e.g. A piece cut from one sponge and pressed onto another sponge of the same species is usually rejected, unless the two grew from the same parent sponge.
 ### You carry about as many bacterial cells as human cells, so where does 'you' stop? · *defined*
@@ -157,7 +158,7 @@ A baby grows inside the mother for about nine months, joined to her by an organ 
 ### Your brain keeps a map of where your body is, built from signals in your muscles and joints · *defined*
 **Definition:** Proprioception is the sense of where the parts of your body are and how they are moving. It comes from sensors in muscles, tendons and joints.
 
-Shut your eyes and touch your nose. You found it without looking, because sensors in your muscles and joints report every stretch and bend to the brain. The English scientist Charles Sherrington named this sense proprioception in 1906. The brain joins these reports with sight and touch into one running map of the body. The map is not a stored picture. It is rebuilt every moment from fresh signals. When a limb stays still and unseen, fewer signals arrive, and the map of that limb begins to drift. One small movement brings it back. The Hidden Hand Test in this lesson measures that drift in centimetres.
+Shut your eyes and touch your nose. You found it without looking, because sensors in your muscles and joints report every stretch and bend to the brain. The English scientist Charles Sherrington named this sense proprioception in 1906. The brain joins these reports with sight and touch into one running map of the body. The map is not a stored picture. It is rebuilt every moment from fresh signals. When a limb stays still and unseen, fewer signals arrive, and the map of that limb can begin to drift, though not equally in everyone. One small movement brings it back. The Hidden Hand Test in this lesson measures that drift in centimetres.
 - e.g. You can tie a plait or a knot behind your back, where you cannot see your fingers.
 - e.g. A foot that has 'gone to sleep' feels as if it is in the wrong place, because the signals from it have been cut off for a while.
 - e.g. A few people have lost this sense through nerve damage. Ian Waterman of England, who lost it at 19, learned to move again by watching every limb, and falls if the lights go out.
@@ -210,12 +211,12 @@ This lesson has found many kinds of self-keeping: a membrane, a body map in a ba
 - **The neuroscientists Antonio Damasio and Anil Seth:** The self begins with the brain's running map of the body and its needs: heartbeat, breath, hunger. The feeling of being 'me' is the brain's best guess about its own body.
 
 ## Mostly agreed
-- Every animal with a nervous system that has been tested cancels out some of the sensations caused by their own movements. *How we know:* In 1950 Erich von Holst and Horst Mittelstaedt in Germany, and Roger Sperry in the United States working separately, showed that a moving animal's brain sends a copy of each movement command to the sensing areas. Electric fish cancel their own electric pulses in this way, and crickets damp their hearing in time with their own song. This is how a brain separates changes it caused from changes that came from outside.
+- Many animals with a nervous system that have been tested cancel out some of the sensations caused by their own movements. *How we know:* In 1950 Erich von Holst and Horst Mittelstaedt in Germany, and Roger Sperry in the United States working separately, showed that a moving animal's brain sends a copy of each movement command to the sensing areas. Electric fish cancel their own electric pulses in this way, and crickets damp their hearing in time with their own song. This is how a brain separates changes it caused from changes that came from outside.
 - Sea squirts in a colony fuse with relatives and reject strangers, decided by a single marker gene. *How we know:* The star sea squirt, Botryllus, grows in flat colonies on rocks and boats. When two colonies touch, they join their blood vessels if they share at least one form of one particular gene, and form a scar between them if they do not. Studies since the 1980s, by Irving Weissman's group and others, traced the decision to that one gene, which comes in hundreds of forms.
 - The body's defence cells are present in the gut in huge numbers and leave most gut bacteria alone. *How we know:* Most of the body's defence cells sit in the wall of the gut, a few thousandths of a millimetre from trillions of bacteria. Studies in mice raised without bacteria show that gut bacteria themselves send chemical signals that calm these cells and help them mature.
 
 ## How we found out
-**Paul Ehrlich, Peter Medawar, Macfarlane Burnet, Rupert Billingham, Leslie Brent, Noel Rose, Ernest Witebsky, Jacques Miller, Polly Matzinger, About 1900 to 1994.** Around 1900 the German scientist Paul Ehrlich studied how the body's defences attack germs. He was sure of one thing: a body would never attack itself. He called the idea a horror. It was believable, because a body that destroyed its own cells would make no sense, and nobody had seen it happen. The belief lasted fifty years. In the 1940s Peter Medawar in England studied why burned airmen rejected skin from donors, and showed that rejection was an act of the defence system. In 1949 Macfarlane Burnet in Australia proposed that the body learns 'self' early in life. In 1953 Medawar, Rupert Billingham and Leslie Brent showed that mice exposed to foreign cells before birth later accepted grafts from that donor. So 'self' was learned, and what is learned can be learned wrongly. In 1956 Noel Rose, a researcher in the United States, found that rabbits could be made to attack their own thyroid gland. His senior colleague Ernest Witebsky, who had studied under a pupil of Ehrlich, at first refused to believe it. In 1961 Jacques Miller found where the learning happens, in the thymus. In 1994 Polly Matzinger asked whether 'self' was the right question at all.  
+**Paul Ehrlich, Peter Medawar, Macfarlane Burnet, Rupert Billingham, Leslie Brent, Noel Rose, Ernest Witebsky, Jacques Miller, Polly Matzinger, About 1900 to 1994.** Around 1900 the German scientist Paul Ehrlich studied how the body's defences attack germs. He was sure of one thing: a body would never attack itself. He called the idea a horror. It was believable, because a body that destroyed its own cells would make no sense, and nobody had seen it happen. The belief lasted fifty years. In the 1940s Peter Medawar in England studied why burned airmen rejected skin from donors, and showed that rejection was an act of the defence system. In 1949 Macfarlane Burnet in Australia proposed that the body learns 'self' early in life. In 1953 Medawar, Rupert Billingham and Leslie Brent showed that mice exposed to foreign cells before birth later accepted grafts from that donor. So 'self' was learned, and what is learned can be learned wrongly. In 1956 Noel Rose, a researcher in the United States, found that rabbits could be made to attack their own thyroid gland. His senior colleague Ernest Witebsky at first refused to believe it. In 1961 Jacques Miller found where the learning happens, in the thymus. In 1994 Polly Matzinger asked whether 'self' was the right question at all.  
 *What people believed before:* The body cannot attack itself, so 'self' must be fixed and built in. It was believable because self-attack seemed senseless and had not been observed.
 
 ## Challenging perspectives
@@ -232,18 +233,18 @@ This lesson has found many kinds of self-keeping: a membrane, a body map in a ba
 ## Roots
 You have measured your body's map of your own hand, and followed the line between self and other from the first cells to your blood. Now we ask what kind of thing a self is.
 
-**Deep truth.** In the Hidden Hand Test your hand did not move, yet after two still minutes you pointed to the wrong place. One wiggle of the fingers put the map right again. A bacterium finds their middle the same way, by proteins that never stop sweeping from end to end. So a living being does not hold a finished picture of where 'me' is. Each one keeps working out 'me', moment by moment, for as long as they live.  
+**Deep truth.** In the Hidden Hand Test your hand never moved. Usually the marks made after two still minutes lie farther from the fingertip than the first marks, and one wiggle of the fingers brings them close again. If your own marks did not drift, that is a result too. It may show how well the touch of the table held your map in place. Either way, the map is kept true by fresh signals. A bacterium finds their middle in a similar way, by proteins that never stop sweeping from end to end. So a living being does not hold a finished picture of where 'me' is. Each one keeps working out 'me', moment by moment, for as long as they live.  
 *Habit it breaks:* We speak of 'my self' as a thing we have, like a name written once inside a school bag. That makes the self look fixed and finished. The test shows the body's own map of 'me' slipping within two minutes when the work of updating it slows.  
 *Evidence:* The marks made straight after hiding the hand were usually close to the fingertip. The marks made after two minutes of stillness were usually farther off, often by a few centimetres. After a small wiggle the marks came close again.
 
-- *who am i:* Your sense of where you are is rebuilt every moment from signals, and so is your body from food, air and water. So 'I' is less like a statue and more like a tune that is being played. The tune is real, and it is there only while the playing goes on.
+- *who am i:* Your sense of where you are is rebuilt every moment from signals, and so is your body from food, air and water. So 'I' is not like a statue. It is like a tune that is being played. The tune is real, and it is there only while the playing goes on.
 - *what is life:* A cell stays alive by keeping an inside and by letting the right things cross. Bacteria, sponges, plants and people all do both. To be alive is to hold a line and keep it open at the same time.
 - *what is this world:* No living being is sealed. Your cells hold the descendants of bacteria, your gut holds trillions of partners, and a banyan cannot seed without wasps. The world is not a heap of separate things. Each being is made from exchanges with the others.
 
-Every self in this lesson turned out to be an activity: a membrane pumping, proteins sweeping, defence cells being tested, a brain redrawing a hand. Every one of these selves also depends on what is outside the line. That is plain biology. It also loosens the feeling that 'I' am a sealed thing facing a world of other sealed things. Consciousness is the ground from which every cell, every being and every line between them arises, and each self is that one ground drawing an edge in itself for a while. Many scientists and several traditions do not accept this last step, and one such view is given below.
+Every self in this lesson turned out to be an activity: a membrane pumping, proteins sweeping, defence cells being tested, a brain redrawing a hand. Every one of these selves also depends on what is outside the line. That is plain biology. It also loosens the feeling that 'I' am a sealed thing facing a world of other sealed things. The Advaita view goes one step further. It says that awareness is the ground from which every cell, every being and every line between them arises, and that each self is that one ground drawing an edge in itself for a while. Many scientists and several traditions do not accept this last step, and one such view is given below.
 
 - **Chandogya Upanishad, in the teaching of Uddalaka to Shvetaketu:** Uddalaka asks his son to put salt in water and return the next day. The salt cannot be seen or picked out, yet every sip of the water tastes of it. In the same way, he says, the one finest essence is present throughout everything, and that is what you are. (The lesson found no place in a cell or a body where the self is kept as a separate thing. The teaching says the self was never a separate thing. The science shows only the first half, and the teaching goes further.)
-- **The Buddha's teaching of not-self, given to his first five students at Sarnath:** The body is not the self, and neither are feelings, perceptions, habits of mind or awareness, because each one changes and none can be commanded to stay as it is. (The drifting hand map and the ever-replaced atoms fit this closely. The teaching and the science agree that no fixed part can be found. They are answering different questions, one about freedom from suffering and one about how bodies work.)
+- **The Buddha's teaching of not-self, given to his first five students at Sarnath:** The body is not the self, and neither are feelings, perceptions, habits of mind or awareness, because each one changes and none can be commanded to stay as it is. (The drifting hand map and the ever-replaced atoms fit this closely. Neither the teaching nor the science has found a fixed part to point to. They are answering different questions, one about freedom from suffering and one about how bodies work.)
 - **The Jain Acharanga Sutra:** All beings love their own life and turn away from pain, down to the smallest beings of earth, water and air. To know this about them is to know yourself, and so one should harm none. (The lesson shows bacteria, sponges and plants each keeping themselves apart from what would dissolve them. The Jain teaching reads that as each being valuing their own life.)
 - Science (settled): Every known living cell keeps a boundary and keeps exchanging matter and energy across that boundary. Stopping either one ends the cell's life.
 - Science (open): Whether the feeling of being a self is a model built by the brain and nothing more, or whether something is left over that a model cannot explain, is unresolved.
@@ -274,7 +275,7 @@ How many trees are there at Dodda Alada Mara?
 
 She was nine. She had a notebook, a sharp pencil and a plan. She would count trunks. She started at the gate and walked along the stone path, tapping each trunk with her pencil as she passed. Forty. Ninety. A hundred and sixty. The shade went on and on, cool and green, with monkeys crossing overhead as if on bridges.
 
-At two hundred and twelve she met a woman sweeping leaves, with a forest department badge that said Gowramma.
+At two hundred and twelve she met a woman sweeping leaves, with a name badge that said Gowramma.
 
 'Two hundred and twelve trees so far,' said Sharvani.
 
@@ -316,7 +317,7 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
 
 'Come back next year,' she said. 'That one will have landed. Then you can tell me if the tree has grown, or if a new one has been born.'
 
-**For the parent:** A banyan cannot be counted until you choose what counts as one. The self of the tree is not kept in any trunk, and it runs out into wasps, birds and fungus. A child's body is built the same way.
+**For the parent:** A banyan cannot be counted until you choose what counts as one. The self of the tree is not kept in any trunk. The tree runs out into wasps, birds and fungus. A child's body is built the same way.
 
 - Ask: The first trunk died, and the tree lives on. Is it the same tree? What makes you say so?
 - Ask: Are the fig wasps part of the banyan? Are your gut bacteria part of you?
@@ -324,7 +325,7 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
 
 ## Games
 ### g1 · The Dienes Line: colonies that merge or keep apart (25 min)
-- **rules:** Draw a grid of six rows with six squares in each row on a sheet of paper. Make each square big enough for a small mark. This is the dish.; Each player chooses a mark to be their strain, such as a circle, a cross, a triangle or a square. Use a different colour pen for each strain if you have them.; Starting colonies: take turns round the table, and each draw one mark on any empty square that does not touch another mark side to side. Then go round again, so that each player has two starting colonies.; On your turn, draw one mark on an empty square that touches one of your own marks side to side. The square must not touch any stranger's mark side to side. A square that touches a stranger is off limits to you, because a line stays between strains.; If your new mark joins two separate groups of your own marks into one group, the two colonies merge. You then take another turn straight away.; If you have no square that you may use, you pass. The round ends when nobody can add a mark.; Score for the round: the number of marks in your biggest group, plus 5 more if all your marks are joined in one group.; Play one round for each player at the table, and let a different player start each round. Add up your scores over all the rounds. The player with the most points wins. If the points are equal, the players share the win.; Playing alone: play as one strain, and let a stranger place marks by rolling a die twice, once for the row and once for the column. If the stranger's square is not allowed, roll again. Try to beat your score next time.; After the game, talk about where lines formed. Which strains stayed apart, and which merged? How is this like swarms of Proteus bacteria on a dish?
+- **rules:** Draw a grid of six rows with six squares in each row on a sheet of paper. Make each square big enough for a small mark. This is the dish.; Each player chooses a mark to be their strain, such as a circle, a cross, a triangle or a square. Use a different colour pen for each strain if you have them.; Starting colonies: take turns round the table, and each draw one mark on any empty square that does not touch another mark side to side. Then go round again, so that each player has two starting colonies.; On your turn, draw one mark on an empty square that touches one of your own marks side to side. The square must not touch any stranger's mark side to side. A square that touches a stranger is off limits to you, because a line stays between strains.; If your new mark joins two separate groups of your own marks into one group, the two colonies merge. You then take another turn straight away.; If you have no square that you may use, you pass. The round ends when nobody can add a mark.; Score for the round: the number of marks in your biggest group, plus 5 more if all your marks are joined in one group.; Play one round for each player at the table, and let a different player start each round. Add up your scores over all the rounds. The player with the most points wins. If the points are equal, the players share the win.; Playing alone: play as one strain, and let a stranger place marks by rolling a die twice, once for the row and once for the column. If the stranger's square is not allowed, roll again. If the stranger has no allowed square at all, the stranger passes. Try to beat your score next time.; After the game, talk about where lines formed. Which strains stayed apart, and which merged? How is this like swarms of Proteus bacteria on a dish?
 - **Printable board: Dish drawn by hand: six rows of six squares:** Row 1: six empty squares.; Row 2: six empty squares.; Row 3: six empty squares.; Row 4: six empty squares.; Row 5: six empty squares.; Row 6: six empty squares.
 - **Printable score sheet: Score sheet, to copy by hand: one row for each round, with the starting player and each player's score:** Round 1. Who started, then each player's score.; Round 2. Who started, then each player's score.; Round 3 (with three or four players). Who started, then each score.; Round 4 (with four players). Who started, then each score.; Total points for each player.
 - **g1s1 (5 min)**  
@@ -351,10 +352,10 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
 - **record:** Measure each miss in centimetres with the ruler, from the dot to the true spot. Fill in the table. For each condition, circle the middle value of the three. Then write one sentence each for what you think, what you saw and why.
 - **results table:** Try (1 to 3) | A: mark at once (miss in cm) | B: mark after two still minutes (miss in cm) | C: mark after one wiggle (miss in cm)
 - **s1 (10 min)**  
-  *Parent does:* Seat your child at the table, so that the child's shoulder is straight behind the spot where the fingertip will rest. The hidden hand is palm up under the table. Find a comfortable resting place for the index fingertip, about 20 to 28 centimetres in from the front edge of the table. Stick a small square of paper tape on the underside there, like a sticker. Measure with the ruler how far the sticker is from the front edge. Write the number down. Measure how far it is from the table's left edge. Then tape two strips on the table top to make a corner guide. A sheet slid into the guide must have its front edge at the table's front edge. Its left edge must be exactly 10 centimetres to the left of the point above the sticker.  
+  *Parent does:* Seat your child at the table, so that the child's shoulder is straight behind the spot where the fingertip will rest. The hidden hand is palm up under the table. Find a comfortable resting place for the index fingertip, about 20 to 28 centimetres in from the front edge of the table. Stick a small square of paper tape on the underside there, like a sticker. Measure with the ruler how far the sticker is from the front edge of the table, and write that number as F. Measure how far it is from the table's left edge, and write that number as L. Now make a corner guide on the table top from two strips of paper tape. Tape the first strip along the front edge of the table. Tape the second strip straight away from you, with its edge L minus 10 centimetres from the table's left edge. A sheet pushed into this corner has its front edge on the table's front edge. Its left edge is exactly 10 centimetres to the left of the point above the sticker.  
   *Parent says:* We will test how well your body keeps track of your own hand. Where do you think your fingertip will feel to be, after two minutes of keeping still? Why do you think so?  
   *Child mode:* Sit at the table. Rest your fingertip on a small sticker under the table. Learn how to mark with the other hand.
-  - Note: The point above the sticker is 10 centimetres from the left edge of the sheet and as far from the front edge as you measured. Check this with the ruler before you start, because the whole test rests on it. If your table has drawers or a thick frame, use a large carton lying on its side, with the paper on top and the hand inside. If your child is left-handed, swap the hands. Do not tell your child where the true spot is.
+  - Note: The point above the sticker is 10 centimetres from the left edge of the sheet and as far from the front edge as you measured. Check this with the ruler before you start, because the whole test rests on it. If your table has drawers or a thick frame, use a large carton lying on its side, with the paper on top and the hand inside. If your child is left-handed, swap the hands. If L is less than 10 centimetres, move the sticker a little to the right. Lay each sheet with its long side running away from you. Do not tell your child where the true spot is. The fingertip touches the underside of the table, and that touch may help the brain keep the map true. So the drift may be small, or absent. That is a real result.
 - **s2 (5 min)**  
   *Parent does:* Practice. With eyes shut, your child rests the fingertip on the sticker and marks the paper above where it feels to be. Slide the sheet out and look at the dot together. Do not time anything. Check that your child can find the sheet with the free hand by touching its front edge first.  
   *Parent says:* Shut your eyes. Put your fingertip on the sticker. Put a dot on the paper where you think it is.  
@@ -380,7 +381,7 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
   *Parent does:* Now find the true spot on every sheet. On each sheet, measure 10 centimetres from the left edge and the number you wrote, from the front edge. Make a small cross there. Measure from each dot to the cross, in centimetres, to the nearest half centimetre. Write the number in the table.  
   *Parent says:* Measure how far each dot is from the cross.  
   *Child mode:* Measure each dot from its cross. Write the numbers in the table.
-  - Note: Measure the straight-line distance, with the ruler laid from the dot to the cross. If a sheet slipped, the measurement from the sheet's own edges still works.
+  - Note: Measure the straight-line distance, with the ruler laid from the dot to the cross. If you saw a sheet slip while your child was marking, repeat that try.
 - **s7 (6 min)**  
   *Parent does:* Fill in the table. Work out the middle value for A, B and C. Compare them. Then ask your child what they think, what they saw and why. Talk about the one condition that took away the drift, and about what the test cannot tell us.  
   *Parent says:* Which marks were closest? Which were farthest? What did the wiggle do?  
@@ -417,7 +418,7 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
   *Parent does:* Look at the two slices side by side. Talk about what a membrane does, and what happened when salt was added outside. Throw the slices and tissue away, and wash your hands. Then talk about what the test cannot tell us.  
   *Parent says:* The membranes were still there. So what did the salted cells lose?  
   *Child mode:* Compare the two slices. Say what the salt did to the cells. Throw the slices away.
-  - Ask: A membrane is a wall with doors. What went through the doors here? (good: Water went out through the membrane, toward the salty side.)
+  - Ask: A membrane is a gate, not a wall. What went through the gate here? (good: Water went out through the membrane, toward the salty side.)
   - Ask: What can this test not tell us? (good: Which proteins did the work, or what happens inside one cell. It shows only that the water left.)
   - Think: Your own cells hold salts inside at different amounts from outside. What would happen if that difference were lost?
 
@@ -480,7 +481,7 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
   *Parent does:* Talk about what the trick shows. The brain builds the feeling of owning a hand from signals that match, and it can attach that feeling to a glove. Say that people who have lost a hand can go on feeling it, and a mirror trick helped some of them.  
   *Parent says:* What does this say about how your brain keeps track of 'me'?  
   *Child mode:* Say what the trick shows about your sense of your own body.
-  - Note: Some children feel nothing from the trick, and that is a good result. It tells us that people differ. Never tease a child who did not feel it, or a child who did.
+  - Note: Some children feel nothing from the trick, and that is a good result. It tells us that people differ. Never tease a child who did not feel it, or a child who did. Next time, try Round 2 first and Round 1 second, to see if the order matters.
   - Think: If the feeling of 'my hand' can move onto a glove, what is it that makes a hand yours?
 ### a4 · How many beings? Draw the line round a banyan (20 min)
 - **record:** Write one, many or cannot tell for each slip, with one reason. Draw your banyan, and the line you drew.
@@ -577,8 +578,8 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
 8. (mcq) Why are young T cells tested in the thymus?  
    Options: So that those that would attack the body's own cells are removed / So that they grow bigger / So that they gain the body's markers  
    **Answer:** So that those that would attack the body's own cells are removed. *Why:* T cells are made with random detectors, and some would attack the body's own markers. Those that react strongly are destroyed, and most do not pass.
-9. (truefalse) A baby inside a mother is rejected because the baby carries the other parent's markers.  
-   **Answer:** False. *Why:* False. The baby is not attacked. This case is one that the simple rule 'attack what is foreign' does not explain.
+9. (truefalse) The first lasting kidney transplant was between identical twins, whose markers matched.  
+   **Answer:** True. *Why:* True. Identical twins share the same markers, so the defence cells did not attack. It happened in Boston in 1954.
 10. (count) After two still minutes, three marks missed the true spot by 5, 4 and 6 centimetres. What is the middle value?  
    **Answer:** 5. *Why:* In order the numbers are 4, 5, 6, and the middle one is 5.
 11. (draw) Draw a cell with a membrane, one channel and one pump. Label what each does.  
@@ -590,12 +591,12 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
    **Answer:** One finest essence is present throughout everything. *Why:* The salt cannot be picked out, yet it is in every sip. Uddalaka said the one finest essence is present throughout everything, and that is what you are.
 14. (perspective) Is a self something a being has, or something a being does?  
    **Answer:** Answers vary. A strong answer says that the hand map and the cells fit the 'doing' view. Nothing in them settles whether a lasting individual is left over.. *Why:* Both views are serious attempts by careful people. Science measures the body, and neither view has been tested to a final answer.
-15. (write) A body holds about 30 trillion human cells and 38 trillion bacteria. Does counting settle whether the bacteria are part of you?  
-   **Answer:** Answers vary. A good answer says counting tells us how many cells, but not what to call one being. Gut bacteria help to digest food and to train the defences, which is a reason to call them partners.. *Why:* A number gives no answer to what we mean by 'one being'. The answer depends on the rule we choose.
+15. (write) Mitochondria descend from bacteria that moved into larger cells long ago. Are they 'you' or guests? Give one reason.  
+   **Answer:** Answers vary. A good answer gives a rule, such as 'they are inside every cell and made with my genes' or 'they came from other beings'. It admits that another rule gives a different answer.. *Why:* The question has no single answer, because it depends on the rule we choose for what counts as one being.
 ### Defence cells, body maps and views of the self (stretch) (stretch, 15 questions)
-1. (mcq) Gut bacteria are foreign, yet the body's defence cells mostly leave them alone. Which idea does this trouble?  
-   Options: That cells carry markers / That the body attacks everything foreign / That bacteria live in the gut  
-   **Answer:** That the body attacks everything foreign. *Why:* If every foreign thing were attacked, the trillions of gut bacteria would be. The danger idea says the alarm is damage, not foreignness.
+1. (mcq) Peter Medawar saw a second skin graft from the same donor rejected faster than the first. What does this show?  
+   Options: Skin grows back faster the second time / The body remembers what it has met / The donor's markers changed  
+   **Answer:** The body remembers what it has met. *Why:* The second graft was rejected faster because the defence cells remembered the first. Rejection is an act of the defence system and not of the skin.
 2. (fill) The sense of where the parts of your body are is called ____.  
    **Answer:** ['proprioception']. *Why:* It comes from sensors in muscles, tendons and joints, and the brain joins them into a body map.
 3. (match) Match each finding to what it shows about the body map.  
@@ -604,8 +605,8 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
    **Answer:** ['Self is learned early in life', 'Mice exposed to foreign cells before birth later accept grafts', 'Defence cells carry detectors for molecules found only on microbes', 'Defence cells respond to signs of damage']. *Why:* Each idea built on the one before and then questioned it. The order runs from learned self, to proof that self is learned, to microbe detectors, to danger.
 5. (sort) Sort each one by the idea that explains it better.  
    **Answer:** a kidney from another person is attacked → Self and not-self; a splinter with no germs still causes swelling → Danger; a baby with the other parent's markers is not rejected → Danger; a skin graft between identical twins is accepted → Self and not-self; trillions of gut bacteria are mostly left alone → Danger; mice exposed to foreign cells before birth later accept grafts → Self and not-self. *Why:* The self and not-self idea explains transplants well. The danger idea explains what is foreign but not attacked, and what is damaged but not foreign.
-6. (write) After two still minutes your marks drifted. A friend says that means your hand really moved. What would you say?  
-   **Answer:** The hand did not move. The brain's map of the hand slipped because fewer signals arrived, and a wiggle put it right. The true spot was measured with a ruler and had not changed.. *Why:* A map built from signals can drift while the thing it maps stays still.
+6. (write) The helper in the Hidden Hand Test never says whether a mark is near. What could go wrong if the helper did?  
+   **Answer:** Your child might shift later marks to please the helper or to copy a hint. The marks would then show the helper's words, not the body's own map.. *Why:* A fair test keeps hints out, so that only the thing being tested changes the result.
 7. (mcq) A teacher says every soul is a real, lasting individual, different from every other soul. Whose view is this?  
    Options: The Buddha's teaching of not-self / The Jain Acharanga Sutra / Madhva's school of Dvaita  
    **Answer:** Madhva's school of Dvaita. *Why:* Madhva of Udupi taught that each soul is a real and lasting individual. The Buddha taught that no fixed self can be found. The Jain text teaches that all beings love their own life.
@@ -613,9 +614,9 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
    **Answer:** False. *Why:* False. Some scientists accept the result, and others say the fish may have reacted to a mark that looked like a parasite. The argument is open.
 9. (count) Eight pairs of swarms are put on dishes. Three pairs are the same strain. How many pairs leave a line between them?  
    **Answer:** 5. *Why:* Pairs of different strains leave a line. 8 − 3 = 5 pairs.
-10. (mcq) A virus's DNA is made of the same four letters as the bacterium's. How does the bacterium tell them apart?  
-   Options: By a chemical tag on their own DNA / By the colour of the letters / By the length of the DNA  
-   **Answer:** By a chemical tag on their own DNA. *Why:* The bacterium sticks a small tag on the bacterium's own DNA at certain spots. Untagged DNA is cut.
+10. (mcq) A bacterium survives a virus and stores a piece of its DNA in CRISPR. What does this do for the daughter cells?  
+   Options: They are protected against the same virus / They cannot divide / They lose their tags  
+   **Answer:** They are protected against the same virus. *Why:* The stored piece lets the cell recognise and cut that virus, and the daughter cells inherit the store. It is a written memory of a past attacker.
 11. (draw) Draw the Hidden Hand Test from the side. Show the hidden hand, the sticker, the table, the paper and the marking hand.  
    **Answer:** A table seen from the side. A hand under the table with a fingertip on a sticker. A sheet of paper on top directly above. A second hand above the table making a dot.. *Why:* A diagram shows the setup so that someone else can repeat the test.
 12. (perspective) Is the immune system asking 'is this me?' or 'is anything being damaged?'  
@@ -628,15 +629,15 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
    **Answer:** Answers vary. A good answer says what to measure. Examples are keeping a boundary, telling kin from strangers, or reporting a sense of 'me'. It admits that science has no agreed test for a self.. *Why:* Science has no final definition of 'self', so the test depends on which meaning you choose.
 ### Faulty claims and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A magazine says, 'The immune system attacks anything that is not you.' What is the best reply?  
-   Options: That is exactly right / The immune system attacks nothing / It ignores food and gut bacteria, so it is too simple  
-   **Answer:** It ignores food and gut bacteria, so it is too simple. *Why:* Food and gut bacteria are foreign and mostly left alone, and a baby carrying the other parent's markers is not rejected. The rule is a good start and needs more.
+   Options: That is exactly right / The immune system attacks nothing / The rule misses food and gut bacteria  
+   **Answer:** The rule misses food and gut bacteria. *Why:* Food and gut bacteria are foreign and mostly left alone, and a baby carrying the other parent's markers is not rejected. The rule is a good start and needs more.
 2. (truefalse) Plants beside their own brothers and sisters always grow fewer roots than plants beside strangers.  
    **Answer:** False. *Why:* False. Some experiments found this and others did not, so the question is still open.
 3. (mcq) A friend says the rubber hand trick proves there is no self. What is wrong?  
    Options: It shows a body model, not that nothing is left / It proves that a lasting self sits in the hand / It shows nothing about the brain  
    **Answer:** It shows a body model, not that nothing is left. *Why:* The trick shows that the feeling of owning a hand is built from signals. Whether anything else is left over is argued, and the trick does not settle it.
-4. (write) Your marks drifted 4 centimetres after two still minutes, and a wiggle fixed it. What does this say about your brain's map?  
-   **Answer:** The map is rebuilt from fresh signals. When the signals slow, the map slips, and movement brings fresh signals and puts it right. It is not a stored picture.. *Why:* The map is an activity and not a fixed thing.
+4. (write) A friend says your marks drifted because your arm was tired, not because it was still. How could you test that?  
+   **Answer:** Compare marks after two still minutes with marks after two minutes of small wiggles. If tiredness caused the drift, both would drift. If stillness caused it, only the still one would.. *Why:* A fair test changes one thing, here stillness, and keeps the rest, here the time and the tired arm.
 5. (match) Match each scientist to what the work showed.  
    **Answer:** Werner Arber and Daisy Dussoix → bacteria tag their own DNA; Francisco Mojica → bacteria keep a record of past viruses; Louis Dienes → swarms of different strains leave a line; H. V. Wilson → sponge cells sort by species; Diana Bianchi → a child's cells in a mother for years. *Why:* Each study showed another way that living beings tell self from other, or share cells across a boundary.
 6. (odd) Which is the odd one out, and why? An ant colony, a lichen, a banyan, a bicycle.  
@@ -657,8 +658,8 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
 13. (draw) Draw yourself with a line round you. Show the gut bacteria. Say where you drew the line, and what it leaves out.  
    **Answer:** A drawing of a person with a line round the body and small dots in the gut. A note saying where the line is and what it leaves out, such as the bacteria, the air, or the water inside.. *Why:* Any line leaves something out. The exercise shows that the line is a choice.
 14. (mcq) The Buddha's teaching of not-self and the lesson's findings agree on what?  
-   Options: A fixed self is stored in the brain / The self is a lie told by cells / No single fixed part can be found, though they ask different questions  
-   **Answer:** No single fixed part can be found, though they ask different questions. *Why:* The teaching and the science both find that no fixed part can be pointed to. One asks about freedom from suffering, and the other about how bodies work.
+   Options: A fixed self is stored in the brain / The self is a lie told by cells / Neither has found one fixed part, though they ask different questions  
+   **Answer:** Neither has found one fixed part, though they ask different questions. *Why:* The teaching says that no fixed self can be found in body, feelings or thoughts. Science has not found one fixed part either. One asks about freedom from suffering, and the other asks how bodies work.
 15. (write) Write one question about the self that nobody can answer yet. How would you begin to test it?  
    **Answer:** Answers vary. A good question is one that no experiment has settled, such as what the immune system really detects or what a self is. A good answer suggests a first thing to measure.. *Why:* Asking a question nobody can answer is a real skill. A first step is to say what you would measure.
 
@@ -752,8 +753,8 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
 - Why did the sponge refuse to join the other sponge's group? *She said she was already well squeezed.*
 - What do you call a bacterium who tags her own DNA? *Well labelled.*
 - How many trees are in the big banyan? *One. Maybe. Ask again after the roots land.*
-- Why did the hand under the table get lost? *It had no one to give it a wave.*
-- What did the lichen say to the fungus? *'You are my best algae-bye partner.'*
+- What did the hidden hand say after two still minutes? *'I am not lost. I just have no idea where I am.'*
+- Why was the lichen never lonely? *There were always two of them, and sometimes three, if you counted the yeast.*
 - Why did the immune cell not attack the gut bacteria? *They had been introduced at a party and promised to behave.*
 
 ## Connected maths
@@ -774,7 +775,7 @@ Messages, Fast and Slow (sci.mind.L4): Topic-level song
 - [Dodda Alada Mara, the Big Banyan Tree](https://www.karnatakatourism.org/) · place · Kethohalli, near Bengaluru: A very large banyan tree with many trunks. Check the Karnataka Tourism website for visiting details before going.
 
 ## Things to buy
-- [Plain paper for the sheets and slips](https://www.amazon.in/s?k=a4+plain+paper) (material): The Hidden Hand Test needs 12 sheets of notebook size, and the activities need small slips. About ₹30 to ₹80. Used in e1, a1, a4, p1, ch1. Use the blank backs of used pages, or newspaper.
+- [Plain paper for the sheets and slips](https://www.amazon.in/s?k=a4+plain+paper) (material): The Hidden Hand Test needs 12 sheets of A4 size, and the activities need small slips. About ₹30 to ₹80. Used in e1, a1, a4, p1, ch1. Use the blank backs of used pages, or newspaper.
 - [Paper tape or masking tape](https://www.amazon.in/s?k=masking+tape) (material): For the sticker under the table, the corner guide, and the bean tags. About ₹30 to ₹60 a roll. Used in e1, ch1. Use thin strips of paper stuck on with a little flour paste.
 - [A ruler with centimetres, 30 centimetres long](https://www.amazon.in/s?k=30+cm+plastic+ruler) (tool): For measuring the hidden hand's misses and the wet patches. About ₹10 to ₹30. Used in e1, e2. Use a tailor's tape or a strip of paper marked at each centimetre.
 - [A fresh cucumber and a little salt](https://www.amazon.in/s?k=cucumber) (material): For the Cucumber Edge Test. About ₹10 to ₹20 at a vegetable shop. Used in e2. Use a slice of fresh bottle gourd or a firm tomato.
