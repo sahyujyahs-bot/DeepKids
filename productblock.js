@@ -172,6 +172,20 @@
      gets native swiping for free, and the arrows, the thumbnails and
      the zoom all drive the same one piece of state — which slide the
      track is scrolled to. ──────────────────────────────────────── */
+  /* Smaller copies of the shots, so a phone is not sent a 1800px file for a
+     slot a third that wide. name -> [small width, full width]. */
+  var SMALL = {"board-prototype":[800,800],"Lightest_Items_Wins":[800,1400],"Physical_Challenge_Card_Top_Side":[800,1400],"box-contents":[800,1000],"evo-open-nobg":[800,1600],"evo-cover":[800,1800],"evo-flat":[800,1800],"sp-04":[800,1600],"sp-13":[800,1600],"sp-22":[800,1600],"sp-32":[800,1600],"sp-36":[800,1600],"sp-23":[800,1600],"sp-17":[800,1600],"sci-box-front":[800,1128],"sci-box-back":[800,1136],"sci-box-photo":[800,1400],"sci-box-cards":[800,1500]};
+  function smallOf(src) {
+    var n = String(src).replace(/\.webp$/, ''), s = SMALL[n];
+    return s ? { file: n + '-' + s[0] + '.webp', w: s[0], full: s[1] } : null;
+  }
+  function slideImg(src) {
+    var s = smallOf(src);
+    return s ? ' src="' + src + '" srcset="' + s.file + ' ' + s.w + 'w, ' + src + ' ' + s.full + 'w" sizes="(max-width: 900px) 100vw, 600px"'
+             : ' src="' + src + '"';
+  }
+  function thumbSrc(src) { var s = smallOf(src); return s ? s.file : src; }
+
   function gallery(mount, shots, badge) {
     var gal = typeof mount === 'string' ? document.querySelector(mount) : mount;
     if (!gal || !shots || !shots.length || gal.dataset.dkGal === '1') return;
@@ -198,7 +212,7 @@
     shots.forEach(function (sh, i) {
       var fig = document.createElement('figure');
       fig.className = 'buy-slide';
-      fig.innerHTML = '<img src="' + sh.src + '" alt="' + (sh.alt || '') + '" loading="'
+      fig.innerHTML = '<img' + slideImg(sh.src) + ' alt="' + (sh.alt || '') + '" loading="'
         + (i ? 'lazy' : 'eager') + '" decoding="async"/>';
       /* A swipe ends in a click too, so opening the zoom on any click
          would mean every swipe on a phone lands in the lightbox. */
@@ -209,7 +223,7 @@
       b.type = 'button';
       b.className = i ? '' : 'on';
       b.setAttribute('aria-label', sh.cap || ('Photo ' + (i + 1)));
-      b.innerHTML = '<img src="' + sh.src + '" alt="" loading="lazy" decoding="async"/>';
+      b.innerHTML = '<img src="' + thumbSrc(sh.src) + '" alt="" loading="lazy" decoding="async"/>';
       b.addEventListener('click', function () { go(i); });
       strip.appendChild(b);
     });
