@@ -642,7 +642,2255 @@
    "Tycho's comet of 1577 and the crystal shells."
   ],
   "flashcard_words": [
-   "gravity", "mass", "weight", "newton", "centre of the Earth", "plumb line", "sideways speed", "orbit", "satellite", "space station", "atmosphere", "free fall", "weightless", "astronaut", "inner ear", "ellipse", "barycentre", "tide", "laser", "fossil", "eclipse", "Lagrange point", "three-body problem", "chaos", "general relativity", "impact", "vapour", "coral", "spawning", "model", "meteor", "comet"
+   "gravity",
+   "mass",
+   "weight",
+   "newton",
+   "centre of the Earth",
+   "plumb line",
+   "sideways speed",
+   "orbit",
+   "satellite",
+   "space station",
+   "atmosphere",
+   "free fall",
+   "weightless",
+   "astronaut",
+   "inner ear",
+   "ellipse",
+   "barycentre",
+   "tide",
+   "laser",
+   "fossil",
+   "eclipse",
+   "Lagrange point",
+   "three-body problem",
+   "chaos",
+   "general relativity",
+   "impact",
+   "vapour",
+   "coral",
+   "spawning",
+   "model",
+   "meteor",
+   "comet"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Gravity",
+   "meaning": "The pull between any two things that have mass. The Earth's gravity pulls everything towards the Earth's centre. Science has no final answer yet on what gravity is.",
+   "example": "When you let go of a lime, gravity pulls it down to the floor.",
+   "art": "A lime falling from a hand to a kitchen floor."
+  },
+  {
+   "term": "Mass",
+   "meaning": "The amount of matter in a thing.",
+   "example": "A full water bottle has more mass than an empty one.",
+   "art": "A full and an empty bottle on a scale."
+  },
+  {
+   "term": "Weight",
+   "meaning": "The pull of gravity on a thing. You feel your weight when something pushes up on you, such as the floor.",
+   "example": "A school bag feels heavy on your shoulders because the straps hold it up against gravity.",
+   "art": "A child with a heavy school bag, with arrows for the pull down and the push up."
+  },
+  {
+   "term": "Newton",
+   "meaning": "The unit for counting the size of a force. The Earth pulls each kilogram with about 9.8 newtons.",
+   "example": "A 600 newton astronaut weighs about 60 kilograms' worth of pull on the ground.",
+   "art": "A spring scale reading 9.8 newtons with a 1 kilogram bag."
+  },
+  {
+   "term": "Centre of the Earth",
+   "meaning": "The middle of the round Earth, about 6,400 kilometres below your feet. Gravity pulls things towards it.",
+   "example": "A key dropped in Chennai and a key dropped in Mexico both fall towards the centre.",
+   "art": "A cut-open Earth with arrows pointing inwards from all sides."
+  },
+  {
+   "term": "Plumb line",
+   "meaning": "A weight on a string. The string hangs along the direction of gravity, which is the direction called down.",
+   "example": "A mason holds a plumb line against a wall to check that the wall is upright.",
+   "art": "A mason holding a weight on a thread beside a wall."
+  },
+  {
+   "term": "Sideways speed",
+   "meaning": "How fast a thing moves along, not up or down.",
+   "example": "A coin flicked off a table has a sideways speed while it also falls.",
+   "art": "A coin leaving a table edge with an arrow forwards and an arrow down."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The curved path of a thing that keeps falling round a bigger thing without landing.",
+   "example": "The Moon follows an orbit round the Earth, and one loop takes about 27 days.",
+   "art": "The Moon circling the Earth along a closed curved path."
+  },
+  {
+   "term": "Satellite",
+   "meaning": "A thing in orbit round a bigger thing. The Moon is a natural satellite of the Earth. Others are built by people.",
+   "example": "India's NavIC satellites orbit the Earth and send signals to the ground.",
+   "art": "A small satellite with panels above the curve of the Earth."
+  },
+  {
+   "term": "Space station",
+   "meaning": "A big spacecraft where astronauts live for months, going round the Earth about every 93 minutes.",
+   "example": "The space station flies about 400 kilometres up, roughly the distance from Chennai to Madurai.",
+   "art": "The space station with solar panels above the Earth."
+  },
+  {
+   "term": "Atmosphere",
+   "meaning": "The layer of air that wraps round the Earth. Nearly all of it lies within about 100 kilometres of the ground.",
+   "example": "A meteor glows because it rushes through the atmosphere and the air heats it.",
+   "art": "A thin blue band of air along the Earth's edge seen from space."
+  },
+  {
+   "term": "Free fall",
+   "meaning": "The state of a thing that only gravity acts on. In free fall nothing pushes up on you, so you feel no weight.",
+   "example": "For half a second in a long jump, you are in free fall, and a school bag's straps go slack.",
+   "art": "A girl in mid-jump above a sand pit with a bag on her back."
+  },
+  {
+   "term": "Weightless",
+   "meaning": "Feeling no weight, because nothing pushes on you. The word is used for free fall, but gravity still pulls on you.",
+   "example": "Astronauts on the space station feel weightless, though the Earth's pull on them is nearly as strong as on the ground.",
+   "art": "An astronaut floating beside a spoon in mid-air."
+  },
+  {
+   "term": "Astronaut",
+   "meaning": "A person who travels to space.",
+   "example": "Rakesh Sharma went up in 1984. Sunita Williams spent about nine months on the station from June 2024.",
+   "art": "An astronaut in a suit beside a station window."
+  },
+  {
+   "term": "Inner ear",
+   "meaning": "The small organ deep inside your head that helps you balance. Tiny grains in it press on hair-like sensors and tell your brain which way is down.",
+   "example": "In free fall the grains press on nothing, and many astronauts feel sick for a few days.",
+   "art": "A cutaway of an ear showing a coil and tiny grains."
+  },
+  {
+   "term": "Ellipse",
+   "meaning": "A stretched circle, an oval of an exact kind. Orbits are ellipses.",
+   "example": "You can draw an ellipse with a loop of thread round two pins.",
+   "art": "A stretched oval with two dots inside it."
+  },
+  {
+   "term": "Barycentre",
+   "meaning": "The balance point of two things that orbit each other. Both go round it.",
+   "example": "The Earth and the Moon both go round a point about 4,700 kilometres from the Earth's centre, inside the Earth.",
+   "art": "The Earth and the Moon, both circling a dot inside the Earth."
+  },
+  {
+   "term": "Tide",
+   "meaning": "The slow rise and fall of the sea each day, mostly caused by the Moon's pull.",
+   "example": "Fishers on the Kochi coast plan their trips by the tides.",
+   "art": "A beach with the sea at a high mark and a low mark."
+  },
+  {
+   "term": "Laser",
+   "meaning": "A very narrow, straight beam of light.",
+   "example": "Scientists fire laser beams at mirrors left on the Moon and time the echo to measure its distance.",
+   "art": "A thin beam of light travelling from the Earth to the Moon."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or marks of a living being from long ago, kept in rock.",
+   "example": "Fossil corals about 40 crore years old show daily growth lines that can be counted.",
+   "art": "A stone with ridged lines of a fossil coral."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "A time when one thing's shadow falls on another, such as the Earth's shadow on the Moon.",
+   "example": "In a lunar eclipse the Earth's round shadow crosses the Moon.",
+   "art": "A dark round shadow across the face of the Moon."
+  },
+  {
+   "term": "Lagrange point",
+   "meaning": "A place near two orbiting bodies where a small spacecraft can stay in step with them.",
+   "example": "India's Aditya-L1 sits near the first Lagrange point of the Sun and the Earth, about 15 lakh kilometres from the Earth.",
+   "art": "A small spacecraft on the line between the Sun and the Earth."
+  },
+  {
+   "term": "Three-body problem",
+   "meaning": "The puzzle of how three bodies move under each other's gravity. It has no general exact solution.",
+   "example": "The Moon, the Earth and the Sun together form a three-body problem.",
+   "art": "Three balls with arrows pulling on each other."
+  },
+  {
+   "term": "Chaos",
+   "meaning": "A state in which a tiny change at the start grows into a huge change later.",
+   "example": "A planet's orbit may be changed greatly by a very small difference in where it started.",
+   "art": "Two nearly equal paths that slowly drift far apart."
+  },
+  {
+   "term": "General relativity",
+   "meaning": "Einstein's theory of 1915. It says a mass bends space and time, and a thing in free fall follows the straightest path through the bend.",
+   "example": "It explains a small turning of Mercury's orbit that Newton's rule could not.",
+   "art": "A heavy ball bending a stretched grid, with a smaller ball circling."
+  },
+  {
+   "term": "Impact",
+   "meaning": "A hard collision, such as a rock striking a planet.",
+   "example": "Most scientists think the Moon formed after an impact on the young Earth.",
+   "art": "A big rock striking a young glowing Earth."
+  },
+  {
+   "term": "Vapour",
+   "meaning": "A thing that is a gas but is normally a liquid or solid, such as steam from water.",
+   "example": "Rock can be heated until it becomes vapour. This may have happened in the giant impact.",
+   "art": "A cloud of glowing rock vapour around a young Earth."
+  },
+  {
+   "term": "Coral",
+   "meaning": "A living being that makes a hard cup of stone and lives with many others of her kind on a reef.",
+   "example": "Corals on the Great Barrier Reef release their eggs after a full Moon.",
+   "art": "A reef of coloured corals under clear water."
+  },
+  {
+   "term": "Spawning",
+   "meaning": "Releasing eggs and sperm into the water, so that new beings can begin.",
+   "example": "On the reef, many kinds of coral spawn together on a few nights after the full Moon.",
+   "art": "Small pink dots rising from a reef at night."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny building block of all matter. Everything you can touch is made of atoms.",
+   "example": "Samples of Moon rock are made of atoms, and some of them are oxygen atoms.",
+   "art": "A tiny ball with a cloud around it."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very tiny piece of matter or energy, much smaller than a grain of sand.",
+   "example": "Quantum physicists describe an electron as a particle, or as a ripple.",
+   "art": "A cloud of dots of different sizes."
+  },
+  {
+   "term": "Quantum",
+   "meaning": "The word for the rules that govern the very small, such as atoms and particles.",
+   "example": "Physicists are looking for a quantum theory of gravity. Nobody has found it yet.",
+   "art": "A glowing speck with ripples around it."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very tiny particle with a negative electric charge. Every atom has electrons.",
+   "example": "Moving electrons carry the current in a wire.",
+   "art": "A small dot with a minus sign beside an atom."
+  },
+  {
+   "term": "Model",
+   "meaning": "A picture, a rule or a set of sums that we use to explain something and to make predictions.",
+   "example": "Newton's cannon on a mountain is a model that explains how an orbit works.",
+   "art": "A cannon on a mountain with three paths drawn."
+  },
+  {
+   "term": "Meteor",
+   "meaning": "A streak of light made when a small rock rushes into the air and burns.",
+   "example": "A shooting star is a meteor.",
+   "art": "A bright streak across a dark sky."
+  },
+  {
+   "term": "Comet",
+   "meaning": "A lump of ice and dust that goes round the Sun on a long, thin ellipse.",
+   "example": "A comet moves fastest when it is near the Sun and slowest when far away.",
+   "art": "A glowing head with a long tail curving round the Sun."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing grip between two things that touch, which slows things.",
+   "example": "A car needs its engine because friction and air keep slowing it.",
+   "art": "A car tyre pressing on a road."
+  },
+  {
+   "term": "Seed",
+   "meaning": "The small package from which a plant grows, holding a tiny plant and some food.",
+   "example": "A moong seed swells in water and sends out a root in about a day.",
+   "art": "A moong seed with a small white root."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Two Coins, One Thud: does a coin thrown sideways fall faster or slower?",
+   "mins": 30,
+   "days": 1,
+   "question": "One coin goes sideways off a table fast and the other drops almost straight down. Does one reach the floor before the other?",
+   "predict": "Guess whether you will hear one thud or two. Then guess what happens when you flick harder. Say why you think so.",
+   "fair_test": "Use two coins of the same kind and the same table. Change only the strength of the flick: gentle, medium and hard. Try each strength three times, because one try can be a fluke.",
+   "results_table": [
+    "Flick strength",
+    "Far coin lands (centimetres from the table)",
+    "Near coin lands (centimetres from the table)",
+    "One thud or two, in 3 tries"
+   ],
+   "materials": [
+    {
+     "item": "two coins of the same kind",
+     "qty": 2
+    },
+    {
+     "item": "a ruler about 30 centimetres long, plastic or wood or steel",
+     "qty": 1
+    },
+    {
+     "item": "a table with a straight edge, not glass",
+     "qty": 1
+    },
+    {
+     "item": "a hard floor such as tiles",
+     "qty": 1
+    },
+    {
+     "item": "a tape measure or a second ruler",
+     "qty": 1
+    },
+    {
+     "item": "small paper slips to mark where the coins land",
+     "qty": 6
+    }
+   ],
+   "safety": "Coins are small parts. Keep them away from little ones. Wear chappals so that no coin lands on a bare foot.",
+   "schedule": [],
+   "record": "Fill in the table. Draw the table, the two paths and the landing spots. Write what you heard.",
+   "context": "In this test you knock two coins off a table with one flick. One moves fast and one moves slowly, and you listen for when each lands.",
+   "setup": [
+    {
+     "art": "A ruler lying along a table edge with two coins at the edge in front of it, a thumb pinning the ruler's left end.",
+     "caption": "1. Pin the left end of the ruler. Put the coins against its front, one near the pin and one far from it."
+    },
+    {
+     "art": "A finger flicking the right end of the ruler forwards, and two coins flying off the table in different curves.",
+     "caption": "2. Flick the ruler's free end forwards. Both coins leave the table together."
+    },
+    {
+     "art": "Two paper slips on a tiled floor, one near the table and one far, with a tape measure between them.",
+     "caption": "3. Mark where each coin lands and measure."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Lay the ruler flat along the table edge, about 2.5 centimetres back from it. Press the ruler's left end down with a fingertip so that it can swing like a door.",
+     "say": "The ruler will hit both coins at the same moment. One coin is near my finger and one is far.",
+     "kid": "Lay the ruler along the edge. Press its left end down with one finger.",
+     "adult": false,
+     "parent": "The ruler must turn about the pinned end. Stand on the left of the table. Clear the floor of everything under the landing area."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Place one coin 3 centimetres from the pinned end and the other 25 centimetres from it, right at the table edge. About 1 millimetre of each should hang over. Each coin must still rest on the table.",
+     "say": "Which coin do you think will move faster when the ruler swings? Why?",
+     "kid": "Put one coin near your finger. Put one far away. Both touch the table edge.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which coin will go farther, the near one or the far one?",
+       "good": [
+        "The far one, because it is on the part of the ruler that moves faster."
+       ]
+      }
+     ],
+     "parent": "If a coin falls before the flick, its centre hung too far out. Slide it back a little."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Flick the ruler's right end forwards with a finger, gently. Listen as both coins land. Mark where each lands. Do three gentle flicks, then three medium and three hard.",
+     "say": "Close your eyes and listen. Do you hear one thud or two?",
+     "kid": "Flick the ruler. Listen with your eyes shut. Is it one thud or two? Try nine flicks.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did you hear?",
+       "good": [
+        "Usually one thud, with the two coins landing together."
+       ]
+      },
+      {
+       "q": "What changed when you flicked harder?",
+       "good": [
+        "The far coin landed farther away. The thud was still one."
+       ]
+      }
+     ],
+     "parent": "You should usually hear one thud, sometimes two very close thuds. If you often hear two clear thuds, make sure both coins really hang over the edge by a millimetre. Do not worry about a single odd try."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Measure the landing spots. Write them in the table.",
+     "say": "The far coin travelled a long way sideways. How long was it in the air compared with the near coin?",
+     "kid": "Measure each landing spot. Write the numbers in your table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the far coin take longer in the air?",
+       "good": [
+        "No. We heard one thud, so both landed together."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "Talk about what this test cannot tell us. Our ears cannot tell a gap smaller than about one fiftieth of a second. A feather and a coin would not give one thud.",
+     "say": "Our ears might miss a tiny gap. What could you use to check?",
+     "kid": "Say one thing this test cannot tell you. How could you check it?",
+     "adult": false,
+     "parent": "A phone video, stepped frame by frame, can check more closely. Air is the reason a feather would behave differently.",
+     "think": "If sideways speed does not change the time of the fall, what does it change? What would you use to check more exactly?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Falling Scale: does a hanging weight still stretch a rubber band while everything falls?",
+   "mins": 25,
+   "days": 1,
+   "question": "A bag of coins stretches a rubber band as it hangs. What happens to the stretch if the band, the bag and your hand all fall together?",
+   "predict": "Guess whether the band will stay stretched, get longer or go back to its short length while falling. Say why you think so.",
+   "fair_test": "Use the same band and the same bag each time. Change only the number of coins, from 4 to 8. Drop from the same height three times each, because one try can be a fluke.",
+   "results_table": [
+    "Coins in the bag",
+    "Band length while hanging (centimetres)",
+    "Band length while falling",
+    "Band length when lying on the pillow"
+   ],
+   "materials": [
+    {
+     "item": "a rubber band or a loop of thin elastic",
+     "qty": 1
+    },
+    {
+     "item": "a small cloth bag or a sock with 8 coins",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a pillow or a folded blanket",
+     "qty": 1
+    },
+    {
+     "item": "a phone to film with, or a friend with a phone",
+     "qty": 1
+    }
+   ],
+   "safety": "Coins are small parts. Keep them away from little ones. Drop over a pillow and keep feet clear.",
+   "schedule": [],
+   "record": "Draw the band in three states: hanging, falling and lying. Write what the video showed.",
+   "context": "In this test you film a falling scale made of a rubber band and a bag. You see that a falling weight does not pull on its band, as an astronaut does not press on a floor.",
+   "setup": [
+    {
+     "art": "A hand holding a rubber band with a cloth bag of coins hanging from it, with a ruler beside it showing the stretch.",
+     "caption": "1. Hold the band's top. Let the bag hang. Measure the stretch."
+    },
+    {
+     "art": "The same hand about 1 metre above a pillow, with the bag, band and hand about to be let go, and a phone filming from the side.",
+     "caption": "2. Let go of the top of the band so that the band and bag fall together."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Put 4 coins in the bag. Hold the band's top in your fingers and let the bag hang. Hold the ruler beside it. Write the band's length.",
+     "say": "The band is stretched because it holds the bag up. Remember how long it is.",
+     "kid": "Hang the bag from the band. Measure the band. Write the number.",
+     "adult": false,
+     "parent": "Use the band at its stretched length with no touching of the floor. A thin elastic loop works well."
+    },
+    {
+     "id": "e2s2",
+     "mins": 10,
+     "do": "Ask a helper to start filming from the side. Hold the band about 1 metre above the pillow and let go of it. Let the band and bag fall together. Do this three times.",
+     "say": "What do you think the band will do while it falls? Watch the video after.",
+     "kid": "Let go of the band. Watch it fall. Film it three times.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Did the band stay stretched while it fell?",
+       "good": [
+        "No. It went back to its short length while falling.",
+        "The bag did not pull on the band."
+       ]
+      }
+     ],
+     "parent": "Play the video frame by frame if you can, or in slow motion. Look for the frames in the middle of the fall. The band should look short and slack while falling, and stretch again on landing."
+    },
+    {
+     "id": "e2s3",
+     "mins": 5,
+     "do": "Put 8 coins in the bag. Check the stretch hanging, then drop it from the same height three times.",
+     "say": "The bag is heavier now. Will the band stay stretched in the fall?",
+     "kid": "Use 8 coins. Measure the stretch. Drop it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the band longer when hanging with 8 coins than with 4?",
+       "good": [
+        "Yes, a heavier bag stretches it more."
+       ]
+      },
+      {
+       "q": "What happened in the fall with 8 coins?",
+       "good": [
+        "The band again went short, though the bag is heavier."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s4",
+     "mins": 5,
+     "do": "Say how this is like an astronaut on a scale in the space station.",
+     "say": "The bag is the astronaut and the band is the scale. What does a scale read in free fall?",
+     "kid": "Say how the band is like a scale. What does a falling scale show?",
+     "adult": false,
+     "parent": "The pull of gravity on the bag did not change. What changed is that nothing now holds it up, so the band did not stretch. A real scale in free fall reads zero for the same reason.",
+     "think": "The bag's weight is the same all the time. So what changed in the fall?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Down Is the Centre: pins in an orange",
+   "mins": 20,
+   "days": 1,
+   "context": "This shows that 'down' is not one direction in space. It is the direction towards the centre of the Earth from where you stand.",
+   "materials": [
+    {
+     "item": "an orange or a round potato",
+     "qty": 1
+    },
+    {
+     "item": "8 toothpicks or short matchsticks, unlit",
+     "qty": 8
+    },
+    {
+     "item": "a marker pen",
+     "qty": 1
+    },
+    {
+     "item": "small paper flags",
+     "qty": 3
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make the orange Earth and place pins all round it."
+    }
+   ],
+   "record": "Draw the orange with the pins. Write where on the real Earth your family lives and where the opposite place is.",
+   "setup": [
+    {
+     "art": "An orange with eight toothpicks pushed straight in at different places all around it.",
+     "caption": "1. Push a toothpick straight into the orange at eight places."
+    },
+    {
+     "art": "A small paper flag at the top of two toothpicks on opposite sides of the orange.",
+     "caption": "2. Mark one place Kochi and the opposite side Quito with flags."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Make the orange the Earth. Push a toothpick straight in at each of eight spots all round it. Each one points to the middle.",
+     "say": "A toothpick is a person standing up. Which way is each person's head pointing?",
+     "kid": "Push eight toothpicks in. Each one points straight to the middle.",
+     "adult": false,
+     "parent": "A toothpick pushed in 'straight' goes towards the centre. The sharp end must not be pointing at a child's hand."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Pick one toothpick as 'Kochi'. Find the opposite one and call it 'Quito'. Ask where 'down' is for each. Draw an arrow for 'down' beside each.",
+     "say": "Where does a dropped coin go for the person at Kochi? Where does it go for the person at Quito?",
+     "kid": "Draw 'down' for Kochi. Draw 'down' for Quito. Are they the same direction?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is down the same direction for both?",
+       "good": [
+        "No. They point towards each other, through the middle of the Earth."
+       ]
+      },
+      {
+       "q": "What is 'down' really?",
+       "good": [
+        "Towards the middle of the Earth, wherever you stand."
+       ]
+      }
+     ],
+     "parent": "You can add a small weight on a thread at each toothpick to show a plumb line. Aryabhata, about 1,500 years ago, compared living beings on the round Earth to blossoms on a kadamba flower."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Ask: is there a direction that is 'up' for everyone at once?",
+     "say": "Imagine every person on the orange. Is there one 'up' that suits all of them?",
+     "kid": "Say whether there is one 'up' for everyone.",
+     "adult": false,
+     "think": "If 'down' changes from place to place, what stays the same for everyone?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Newton's Moon Sum: how thick is the Moon's fall?",
+   "mins": 20,
+   "days": 1,
+   "context": "Here you do Newton's sum with a calculator or on paper, and compare its answer to the thickness of a stack of coins.",
+   "materials": [
+    {
+     "item": "a calculator or paper and pencil",
+     "qty": 1
+    },
+    {
+     "item": "10 one-rupee coins",
+     "qty": 10
+    },
+    {
+     "item": "a ruler marked in millimetres",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Do the sum, then measure a stack of coins."
+    }
+   ],
+   "record": "Write the sum step by step. Write the thickness of one coin and the Moon's fall in one second.",
+   "setup": [
+    {
+     "art": "A page with Newton's sum written in four lines: 60 times 60, then 4,900 divided by 3,600.",
+     "caption": "1. Write the sum on a page."
+    },
+    {
+     "art": "A stack of ten coins beside a ruler with a finger on the 14 millimetre mark.",
+     "caption": "2. Measure a stack of 10 coins and divide by 10."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Newton found that the Moon is about 60 times as far from the Earth's centre as an apple on a tree. Work out 60 × 60. Then divide 4,900 by 3,600, because an apple falls about 4,900 millimetres in its first second.",
+     "say": "If gravity gets weaker with distance times distance, how many times weaker is it at the Moon?",
+     "kid": "Work out 60 × 60. Then divide 4,900 by 3,600. Write both answers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you get for 4,900 ÷ 3,600?",
+       "good": [
+        "About 1.4. So the Moon should fall about 1.4 millimetres each second."
+       ]
+      }
+     ],
+     "parent": "3,600 is the number of times weaker. 4,900 ÷ 3,600 is about 1.36, which rounds to 1.4."
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Stack 10 coins on edge. Measure the stack with the ruler in millimetres. Divide by 10 for one coin.",
+     "say": "How thick is one coin? Is it near the Moon's fall?",
+     "kid": "Measure a stack of 10 coins. Divide by 10. How thick is one coin?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How thick is one coin?",
+       "good": [
+        "About 1.4 to 1.5 millimetres, so about the Moon's fall each second."
+       ]
+      }
+     ],
+     "parent": "Coin thickness varies a little by make. The point is the size: the Moon's fall each second is no thicker than a coin."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Say why this sum showed Newton that the Moon falls by the same rule as an apple.",
+     "say": "The sum started with an apple and ended with the Moon. What does that tell you?",
+     "kid": "Say why the sum links an apple and the Moon.",
+     "adult": false,
+     "think": "Newton's numbers were rough at first, because the size of the Earth was not well known. What would you do if your first test only roughly fitted?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Draw an Ellipse: two pins and a loop of thread",
+   "mins": 20,
+   "days": 1,
+   "context": "Orbits are ellipses, which are stretched circles. This shows how to draw one and how its shape changes when the two pins move closer.",
+   "materials": [
+    {
+     "item": "a piece of thick cardboard",
+     "qty": 1
+    },
+    {
+     "item": "2 drawing pins",
+     "qty": 2
+    },
+    {
+     "item": "a loop of thread about 20 centimetres around",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and a sheet of paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw one wide ellipse and one nearly round one."
+    }
+   ],
+   "record": "Stick your two drawings in the notebook. Write which pins distance gave the rounder shape.",
+   "setup": [
+    {
+     "art": "A sheet of paper on cardboard with two drawing pins 8 centimetres apart and a loop of thread round them.",
+     "caption": "1. Pin the paper to the cardboard with two pins. Put the loop round both."
+    },
+    {
+     "art": "A pencil keeping the loop tight and moving round to draw an oval.",
+     "caption": "2. Keep the thread tight with the pencil and go all the way round."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Press two drawing pins into the cardboard through the paper, 8 centimetres apart. Put the thread loop round both. A grown-up helps with the pins.",
+     "say": "The two pins are where the Sun could be. Keep the thread tight with the pencil.",
+     "kid": "Ask a grown-up to press in two pins. Put the loop round them.",
+     "adult": true,
+     "parent": "Drawing pins have sharp points. A grown-up pushes them in and pushes them down flat at the end. A nail stub or two screws also work."
+    },
+    {
+     "id": "a3s2",
+     "mins": 7,
+     "do": "Put the pencil inside the loop and pull the thread tight. Slide the pencil all the way round, always keeping the thread tight. You draw an ellipse.",
+     "say": "What shape do you get? Is it a circle?",
+     "kid": "Keep the thread tight. Draw round both pins. What shape is it?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the shape a circle?",
+       "good": [
+        "No. It is a stretched circle, an ellipse."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Move the pins 2 centimetres apart. Draw again on a new sheet. Compare the two shapes.",
+     "say": "Which shape is rounder, the wide one or the close one?",
+     "kid": "Move the pins closer. Draw again. Which is rounder?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you notice when the pins are closer together?",
+       "good": [
+        "The ellipse is rounder. With the pins in one place, it would be a circle."
+       ]
+      },
+      {
+       "q": "How round is the Moon's orbit?",
+       "good": [
+        "Nearly round. It is a very slightly stretched circle."
+       ]
+      }
+     ],
+     "think": "Where on your ellipse would a thing in orbit move fastest, near a pin or far from it?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Which way is down? Sprouting roots decide",
+   "days": 5,
+   "mins": 60,
+   "context": "In this project you turn a cup of sprouting seeds on its side and watch the roots bend back to down. This is how plants sense gravity without a brain.",
+   "materials": [
+    {
+     "item": "2 tablespoons of moong or chana",
+     "qty": 1
+    },
+    {
+     "item": "2 clear plastic cups",
+     "qty": 2
+    },
+    {
+     "item": "paper towel or tissue",
+     "qty": 1
+    },
+    {
+     "item": "a plate or lid to cover a cup",
+     "qty": 1
+    },
+    {
+     "item": "a marker pen",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Soak the seeds in water in the evening."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Put six seeds in each cup against the wall with damp paper."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Check that roots have grown. Mark the root directions. Turn one cup on its side."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Look at the roots in the turned cup. Measure how they have bent."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Measure and draw both cups. If it is cool and the roots are short, wait one more day."
+    }
+   ],
+   "record": "Draw both cups each day. Write how many roots turned, and in which direction.",
+   "setup": [
+    {
+     "art": "Two clear cups with damp paper and six seeds pressed against the clear wall, one upright and one lying on its side.",
+     "caption": "1. Seeds are pressed against the cup wall with damp paper. One cup stands up and one lies on its side."
+    },
+    {
+     "art": "Close-up of a root that grew down, then bent back towards down after the cup was turned.",
+     "caption": "2. The roots in the turned cup bend back to point down."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "Day 1. In the evening, put 2 tablespoons of seeds in a bowl of water. Leave them overnight.",
+     "say": "Seeds are living beings. They drink water and wake up. Which way will their roots grow?",
+     "kid": "Soak the seeds overnight in water.",
+     "adult": false,
+     "parent": "In cool weather soak for about 12 hours. If the seeds do not swell, leave them a few hours more.",
+     "wait": "Leave the seeds overnight"
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Day 2. Line two cups with damp paper. Press six swollen seeds between the paper and the cup wall in each cup, in a ring. Cover each with a plate. Keep them damp and out of the sun.",
+     "say": "Seeds against the clear wall let us see roots grow. Why do we use two cups?",
+     "kid": "Line two cups with damp paper. Press six seeds against the wall. Cover them.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we keep one cup upright?",
+       "good": [
+        "So that we can compare. It is the fair test."
+       ]
+      }
+     ],
+     "parent": "Check the paper stays damp, not soaking. If some seeds do not sprout in cool weather, give them one more day before day 3.",
+     "wait": "Leave it for a day"
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Day 3. Look at the roots. They should be 0.5 to 2 centimetres long and pointing down. With the marker, draw a line on the cup along each root. Turn one cup on its side. Keep the other upright.",
+     "say": "Which way do the roots point now? What will happen when we turn a cup?",
+     "kid": "Mark each root's direction. Lay one cup on its side.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which way will the roots in the turned cup grow?",
+       "good": [
+        "Many will bend back towards the new down.",
+        "Some may keep going the old way."
+       ]
+      }
+     ],
+     "parent": "Keep the turned cup's paper damp. The seeds must not fall out. If there are no roots yet, wait one more day.",
+     "wait": "Leave it for a day"
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Day 4. Look at the roots in both cups. Measure with a ruler how far the roots have bent. Draw them.",
+     "say": "Roots do not have eyes. How do they know where down is? A small hint: tiny heavy grains inside them settle.",
+     "kid": "Draw the roots in both cups. Measure the bend.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the roots in the turned cup do?",
+       "good": [
+        "They bent so that the tips pointed down again."
+       ]
+      }
+     ],
+     "wait": "Leave it for a day"
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Day 5. Measure and draw both cups again. Count how many roots turned.",
+     "say": "The roots have no brain, and they still decided where down is. What does that tell you about sensing?",
+     "kid": "Count how many roots turned. Write what you found.",
+     "adult": false,
+     "parent": "In orbit, roots follow moisture and light. Plants sense gravity with small heavy grains of starch in the root tip cells. How the cell turns this into growth is still being studied.",
+     "think": "If a seed grew in the space station where nothing settles, what would the roots follow? What would you test?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "c1",
+   "title": "Hit the Bowl: land a coin in a target with the ruler launcher",
+   "mins": 35,
+   "context": "This is an engineering problem. A coin leaving a table takes about the same time to fall whatever its sideways speed. So its landing spot depends only on its sideways speed.",
+   "problem": "Use the ruler launcher from Two Coins, One Thud. Land a coin inside a ring of tape or a bowl on the floor, 60 centimetres from the table edge. Hit it 5 times out of 10.",
+   "constraints": [
+    "Use only the ruler, the coin and the table edge.",
+    "The flick must be the same each time, so you can only change where the coin sits.",
+    "The coin must start at the table edge.",
+    "Keep the landing area clear and wear chappals."
+   ],
+   "materials": [
+    "a ruler",
+    "a coin",
+    "a table with a straight edge",
+    "a ring of tape or a steel bowl for the target",
+    "a tape measure"
+   ],
+   "setup": [
+    {
+     "art": "A table with the ruler launcher and a steel bowl on the floor some distance from the table.",
+     "caption": "1. Set the launcher at the edge. Place the bowl on the floor."
+    },
+    {
+     "art": "A row of paper slips on the floor, each marked with a distance from the pinned end of the ruler.",
+     "caption": "2. Test the coin at 5, 10, 15, 20 and 25 centimetres from the pinned end and mark where it lands."
+    }
+   ],
+   "flow": [
+    {
+     "id": "c1s1",
+     "mins": 10,
+     "do": "Set the ruler as in the earlier test. Place one coin at 5 centimetres from the pinned end, flick with a steady flick, and mark where it lands. Do three flicks.",
+     "say": "A coin close to the pinned end goes slowly. Where do you think it will land?",
+     "kid": "Flick a coin placed 5 centimetres from the pin. Mark where it lands. Do three flicks.",
+     "adult": false,
+     "parent": "Practise a steady flick first. A very steady flick is the hardest part."
+    },
+    {
+     "id": "c1s2",
+     "mins": 10,
+     "do": "Repeat at 10, 15, 20 and 25 centimetres from the pinned end. Write the average landing distance for each.",
+     "say": "Look at your numbers. Is there a pattern?",
+     "kid": "Do 10, 15, 20 and 25 centimetres. Write the average landing distance of each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to the landing distance when the coin is twice as far from the pin?",
+       "good": [
+        "It lands about twice as far away.",
+        "The sideways speed is bigger, and the fall time is the same."
+       ]
+      }
+     ],
+     "parent": "The sideways speed should grow in proportion to the distance from the pinned end. Landing distance then grows in proportion too."
+    },
+    {
+     "id": "c1s3",
+     "mins": 10,
+     "do": "Use your numbers to pick the right spot for the target 60 centimetres away. Try ten shots.",
+     "say": "Which spot on the ruler should you use? How did you decide?",
+     "kid": "Pick the spot on the ruler. Try ten shots. Count the hits.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many hits in 10?",
+       "good": [
+        "Any number is fine. About 3 to 6 is good for a first try."
+       ]
+      }
+     ],
+     "think": "What made some shots miss? What would you change to hit more often?"
+    },
+    {
+     "id": "c1s4",
+     "mins": 5,
+     "do": "Change the target distance. Use your table to predict the spot without testing.",
+     "say": "Can you predict a new spot using your numbers?",
+     "kid": "Move the bowl. Pick a new spot from your numbers.",
+     "adult": false
+    }
+   ],
+   "general": [
+    "Make a table of landing distances for five spots on the ruler, then pick the spot nearest to the target distance.",
+    "Draw a graph of landing distance against distance from the pin and read off the spot."
+   ],
+   "creative": [
+    "Tape a strip of paper along the floor and mark it in 10 centimetre steps, so you can see each landing at once.",
+    "Make two launchers at different heights and compare how the landing distance changes."
+   ],
+   "your_turn": "Invent a way to make the flick more steady, or a way to hit a target that is farther away. There is more than one good answer."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Ground and Sky Pairs: a matching game of 24 cards",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "Each ground card has a partner in the sky that shows the same idea. You match them, and the back of the cards tells you if you are right.",
+   "setup": [
+    {
+     "art": "A table with 24 cards laid out face up in four rows of six, each with its question side showing.",
+     "caption": "1. Cut out the 24 cards. Lay them out with the front up."
+    },
+    {
+     "art": "A player turning over two cards to see the numbers on their backs.",
+     "caption": "2. Pick one ground card and one sky card. Turn them over to see if the numbers match."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 ground and sky cards, front and back",
+     "items": [
+      {
+       "f": "On the ground: your school bag's straps go slack while you are in mid-jump.",
+       "b": "Pair 1"
+      },
+      {
+       "f": "In the sky: an astronaut floats beside a spoon on the space station.",
+       "b": "Pair 1"
+      },
+      {
+       "f": "On the ground: a coin knocked sideways off a table lands as soon as a dropped coin.",
+       "b": "Pair 2"
+      },
+      {
+       "f": "In the sky: the Moon moves sideways at about 1 kilometre each second and still falls.",
+       "b": "Pair 2"
+      },
+      {
+       "f": "On the ground: a ball hit hard lands farther away than one hit gently.",
+       "b": "Pair 3"
+      },
+      {
+       "f": "In the sky: Newton's cannonball fired faster lands farther round the Earth.",
+       "b": "Pair 3"
+      },
+      {
+       "f": "On the ground: a plumb line hangs towards the Earth's centre.",
+       "b": "Pair 4"
+      },
+      {
+       "f": "In the sky: the Moon is pulled towards the Earth's centre all the time.",
+       "b": "Pair 4"
+      },
+      {
+       "f": "On the ground: a long jump ends after half a second because the ground gets in the way.",
+       "b": "Pair 5"
+      },
+      {
+       "f": "In the sky: the Moon's fall never ends because the ground curves away as fast as the Moon falls.",
+       "b": "Pair 5"
+      },
+      {
+       "f": "On the ground: a grown-up and a child whirling and holding hands both circle a point between them.",
+       "b": "Pair 6"
+      },
+      {
+       "f": "In the sky: the Earth swings in a small circle while the Moon goes round, about a point inside the Earth.",
+       "b": "Pair 6"
+      },
+      {
+       "f": "On the ground: a car needs its engine because friction and air slow it.",
+       "b": "Pair 7"
+      },
+      {
+       "f": "In the sky: a satellite high above the air needs no engine to keep going.",
+       "b": "Pair 7"
+      },
+      {
+       "f": "On the ground: a bathroom scale reads the push of the floor up on you.",
+       "b": "Pair 8"
+      },
+      {
+       "f": "In the sky: a scale on the space station reads zero, though gravity there is nearly nine-tenths as strong.",
+       "b": "Pair 8"
+      },
+      {
+       "f": "On the ground: a child's leg bones grow strong from walking, because the ground pushes back on every step.",
+       "b": "Pair 9"
+      },
+      {
+       "f": "In the sky: astronauts exercise for about two hours a day, because their bones weaken without that push.",
+       "b": "Pair 9"
+      },
+      {
+       "f": "On the ground: a root grows down and a shoot grows up, even in the dark.",
+       "b": "Pair 10"
+      },
+      {
+       "f": "In the sky: a cowpea seed in orbit sprouts and the roots follow moisture and light.",
+       "b": "Pair 10"
+      },
+      {
+       "f": "On the ground: water from a hose held level curves down to the ground.",
+       "b": "Pair 11"
+      },
+      {
+       "f": "In the sky: the path of a satellite bends all the way round the Earth.",
+       "b": "Pair 11"
+      },
+      {
+       "f": "On the ground: a thrown stone follows a small piece of a long oval round the Earth's centre.",
+       "b": "Pair 12"
+      },
+      {
+       "f": "In the sky: a comet follows a long, thin oval round the Sun.",
+       "b": "Pair 12"
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player and a column for pairs won",
+     "items": [
+      "Player name and pairs won, one row for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay all 24 cards face up in four rows of six, with the fronts showing. Each card begins 'On the ground' or 'In the sky'.",
+    "On your turn, pick one ground card and one sky card that you think show the same idea. Say why before you turn them over.",
+    "Turn the two cards over. If the backs show the same pair number, keep both cards and score one point. Either way, your turn then ends.",
+    "If the backs differ, put the cards back where they were, front up. Everyone has seen both numbers.",
+    "Every player has the same number of turns: 6 turns each for 2 players, 4 for 3 players and 3 for 4 players. Alone, take 12 turns and count your pairs. After the last turn, the player with the most pairs wins. If players tie, they share the win. In a second game, the player who sat last goes first, because later players see more numbers."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the cards and lay them out front up in four rows of six. Keep the backs unseen until a pair is chosen.",
+     "say": "Each ground card has a partner in the sky that shows the same idea. Read a few cards first.",
+     "kid": "Cut out the cards. Lay them out face up. Read them.",
+     "adult": false,
+     "parent": "For a child alone, play against the clock: find all 12 pairs and count wrong picks."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Take turns. Pick one ground card and one sky card, say why, and turn them over.",
+     "say": "Say why you think these two match before you turn them.",
+     "kid": "Pick a ground card and a sky card. Say why they match. Turn them over.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do these two cards show the same idea?",
+       "good": [
+        "A good reason names what is the same, such as no push from below or the ground curving away."
+       ]
+      }
+     ],
+     "parent": "When two cards are both worth pairing, let the child say why. The back decides the scoring, but the reasons are the learning."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the pairs. Then turn over every card left and read the pairs you missed. Choose one pair and explain how the ground card helps you understand the sky card.",
+     "say": "Which pair taught you the most? Why?",
+     "kid": "Count your pairs. Explain one pair in your own words.",
+     "adult": false,
+     "think": "The sky has no rules of its own. Which pair shows that best?"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Two coins leave a table edge together. One is flicked hard sideways and one is dropped. Which lands first?",
+   "opts": [
+    "The flicked coin",
+    "The dropped coin",
+    "They land together"
+   ],
+   "a": 2,
+   "why": "Sideways speed does not change how fast a thing falls. Both coins fall the same height in the same time, so they land together.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "You flick the coin harder. What changes about where it lands?",
+   "opts": [
+    "It lands later, because it travels farther",
+    "It lands farther away, at the same moment",
+    "It lands sooner, because it has more speed"
+   ],
+   "a": 1,
+   "why": "The fall takes the same time whatever the sideways speed. More sideways speed carries the coin farther in that time.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Newton's cannon fires level from a high mountain. Which ball lands farther round the Earth?",
+   "opts": [
+    "A faster ball",
+    "A heavier ball",
+    "A ball fired later in the day"
+   ],
+   "a": 0,
+   "why": "A faster ball goes farther sideways before it falls to the ground. A heavier ball falls just as fast, and the time of day does nothing.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A ball goes 8 kilometres in a second. The ground curves away 5 metres by then. Why does the ball never land?",
+   "opts": [
+    "Gravity stops above the air",
+    "It falls 5 metres while the ground drops away 5 metres",
+    "It is too light to fall"
+   ],
+   "a": 1,
+   "why": "The ball falls about 5 metres in one second, and the ground curves away by the same amount. So the ball is no nearer the ground, and it keeps missing.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why does an astronaut float inside the space station?",
+   "opts": [
+    "There is no gravity at 400 kilometres",
+    "The air inside holds her up",
+    "She and the station fall together, so nothing pushes her"
+   ],
+   "a": 2,
+   "why": "Gravity at that height is nearly nine-tenths as strong as on the ground. She floats because she and the station fall at the same rate, so nothing pushes up on her.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "An astronaut lets go of a spoon inside the station. What does it do, and why?",
+   "opts": [
+    "It stays beside the hand, since both fall together",
+    "It falls to the floor, as on the ground",
+    "It floats away, because there is no gravity"
+   ],
+   "a": 0,
+   "why": "The spoon and the station fall at the same rate, so the spoon does not move away from the hand. Gravity is still pulling on it.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Newton divided 4.9 metres by 3,600 and got about 1.4 millimetres. What was he testing?",
+   "opts": [
+    "How big the Earth is",
+    "Whether the Moon's fall fits the apple's fall, weakened by distance",
+    "How fast the Moon moves sideways"
+   ],
+   "a": 1,
+   "why": "The Moon is 60 times as far as the apple, so the pull should be 3,600 times weaker. The apple's fall divided by 3,600 matched the Moon's measured fall.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "The Earth's pull at the Moon is 3,600 times weaker than on the ground. Why 3,600?",
+   "opts": [
+    "The Moon is 3,600 kilometres up",
+    "The Moon weighs 3,600 times less than the Earth",
+    "The Moon is 60 times as far: 60 × 60 = 3,600"
+   ],
+   "a": 2,
+   "why": "The pull weakens with distance times distance. At 60 times the distance, it is 60 × 60 times weaker.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "An orbit is an ellipse. Where does a thing in orbit move fastest?",
+   "opts": [
+    "Where it is nearest to what it circles",
+    "Where it is farthest from what it circles",
+    "At the same speed everywhere"
+   ],
+   "a": 0,
+   "why": "A thing in orbit moves fastest where it is nearest, and slowest where it is farthest.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "The Earth and the Moon both go round a point 4,700 kilometres from the Earth's centre. What does this show?",
+   "opts": [
+    "The Moon is pulled but the Earth is not",
+    "The Moon pulls the Earth as hard as the Earth pulls it",
+    "The Moon is hiding inside the Earth"
+   ],
+   "a": 1,
+   "why": "The pull between them is equal on both. The Earth is much heavier, so the point lies close to the Earth's centre, but the Earth moves too.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why do astronauts exercise for about two hours every day?",
+   "opts": [
+    "To keep warm",
+    "To stay awake",
+    "Bones and muscles weaken when they carry no weight"
+   ],
+   "a": 2,
+   "why": "On the ground our bones stay strong by carrying weight. In free fall they carry none, so the body begins to take them apart.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Moon rocks match Earth rocks very closely in their oxygen atoms. Why does this trouble the giant impact idea?",
+   "opts": [
+    "The striking body should have left a different mix",
+    "The Moon should have much more iron",
+    "The Moon is too far away to study"
+   ],
+   "a": 0,
+   "why": "If much of the Moon came from the body that struck, its rocks should differ from Earth's. They match instead, so scientists still argue.",
+   "outcome": 6
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Falling sideways (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say how a sideways-moving thing falls, why astronauts float and what an orbit is.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A hose held level sprays water that lands on the ground. You open the tap more. What happens?",
+     "opts": [
+      "It lands farther, in about the same time",
+      "The water lands in the same place",
+      "The water takes longer to land"
+     ],
+     "a": 0,
+     "why": "More speed carries the water farther. The time to fall depends only on the height, so it stays about the same.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A thing that moves sideways fast enough does not fall at all.",
+     "a": false,
+     "why": "False. It falls just the same. It misses the ground only because the ground curves away as fast as it falls.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "An astronaut weighs 600 newtons on the ground. On the space station the pull on her is about ____ newtons.",
+     "a": [
+      "530"
+     ],
+     "why": "The pull is about 0.885 of the ground value. 600 × 0.885 is about 530 newtons.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by whether you would feel your weight.",
+     "cats": [
+      "You feel weight",
+      "You feel no weight"
+     ],
+     "items": [
+      [
+       "standing on the floor",
+       "You feel weight"
+      ],
+      [
+       "sitting on a chair",
+       "You feel weight"
+      ],
+      [
+       "in the air in the middle of a jump",
+       "You feel no weight"
+      ],
+      [
+       "floating inside the space station",
+       "You feel no weight"
+      ],
+      [
+       "lying on a bed",
+       "You feel weight"
+      ]
+     ],
+     "a": "as given",
+     "why": "You feel weight when something pushes up on you. In free fall nothing does, though gravity still pulls.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, the shortest time for one lap first.",
+     "a": [
+      "The space station",
+      "A television satellite",
+      "The Moon"
+     ],
+     "why": "The space station takes about 93 minutes, a television satellite 24 hours and the Moon about 27 days.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each number to what it measures.",
+     "pairs": [
+      [
+       "60",
+       "how many times farther the Moon is than an apple"
+      ],
+      [
+       "3,600",
+       "how many times weaker the pull is at the Moon"
+      ],
+      [
+       "1.4 millimetres",
+       "how far the Moon falls in one second"
+      ],
+      [
+       "4.9 metres",
+       "how far an apple falls in its first second"
+      ]
+     ],
+     "a": "as given",
+     "why": "60 × 60 = 3,600. An apple's 4.9 metres divided by 3,600 gives the Moon's 1.4 millimetres.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Someone says there is no gravity in space. Use one number to say why this is wrong.",
+     "lines": 3,
+     "a": "At 400 kilometres up, where the space station flies, gravity is still about 8.7 newtons on each kilogram, against 9.8 on the ground.",
+     "why": "A strong answer gives a number and says what gravity would do if it stopped: the station would fly off in a straight line.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw Newton's cannon on a mountain. Add three paths: lands close, lands far, goes all the way round.",
+     "a": "A mountain and a curved Earth, three ball paths of increasing length, and the last one making a closed loop round the Earth.",
+     "why": "Faster balls land farther. At about 8 kilometres each second the ball keeps missing the ground.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A bathroom scale on the space station reads zero. Why?",
+     "opts": [
+      "The scale cannot work in space",
+      "Gravity has stopped",
+      "Both fall together, so the person does not push on it"
+     ],
+     "a": 2,
+     "why": "A scale reads how hard something pushes on it. In free fall nobody pushes on the scale, though gravity is still pulling.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "The Moon's path round the Earth is a perfect circle.",
+     "a": false,
+     "why": "False. It is a slightly stretched circle, an ellipse. The Moon is about 3,63,000 kilometres away at its nearest and 4,06,000 at its farthest.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "An apple falls 490 centimetres in its first second. With a pull 100 times weaker, how many centimetres?",
+     "a": "4.9",
+     "why": "490 ÷ 100 = 4.9 centimetres.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Who discovered the law of gravity?",
+     "views": [
+      {
+       "who": "Robert Hooke, in letters of 1679 and 1680",
+       "says": "I suggested a pull that weakens with the square of the distance."
+      },
+      {
+       "who": "Isaac Newton, in his book of 1687",
+       "says": "I showed that such a pull gives the planets' ovals and matches the Moon's fall."
+      }
+     ],
+     "ask": "Whose part would you call the discovery? What would you give each person credit for?",
+     "a": "Answers vary. A strong answer separates guessing a rule from proving what follows from it, and gives a reason.",
+     "why": "Hooke offered the guess and Newton made it into a proof. Historians still weigh how to share the credit.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out, and why: an astronaut on the station, a jumper in mid-air, a person on a chair, the Moon.",
+     "a": "A person on a chair, because the chair pushes up on her. The others are in free fall.",
+     "why": "The other three are falling under gravity alone, so nothing pushes up on them.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A satellite 400 kilometres up needs a trace of fuel now and then. Why must a satellite fly above the air?",
+     "lines": 3,
+     "a": "Air slows it and heats it, so it would burn up or sink. Above the air nothing slows it.",
+     "why": "Air takes speed from a satellite, so it needs to be above nearly all of it.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "The Earth and the Moon both circle a balance point. Where is it?",
+     "opts": [
+      "At the Moon",
+      "Inside the Earth, about 4,700 kilometres from its centre",
+      "Halfway between them"
+     ],
+     "a": 1,
+     "why": "The Earth is 81 times as heavy as the Moon, so the point is close to the Earth's centre, inside the Earth.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Orbit numbers (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use the numbers of orbits: speeds, times and the sum that Newton did.",
+   "items": [
+    {
+     "t": "count",
+     "p": "At 8 kilometres each second, how many seconds does a thing take to cover the 400 kilometres from Chennai to Madurai?",
+     "a": "50",
+     "why": "400 ÷ 8 = 50 seconds.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "8 kilometres each second is ____ kilometres each hour.",
+     "a": [
+      "28,800"
+     ],
+     "why": "8 × 60 = 480 kilometres each minute. 480 × 60 = 28,800.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "An apple falls 4,900 millimetres in a second. At the Moon, 60 times as far, how far does a thing fall?",
+     "opts": [
+      "About 82 millimetres",
+      "About 1.4 millimetres",
+      "About 14 millimetres"
+     ],
+     "a": 1,
+     "why": "The pull is 60 × 60 = 3,600 times weaker, so 4,900 ÷ 3,600 is about 1.4 millimetres.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "At 400 kilometres up, gravity is about nine-tenths as strong as on the ground.",
+     "a": true,
+     "why": "True. It is about 8.7 newtons on each kilogram against 9.8 on the ground, and 8.7 ÷ 9.8 is about 0.89.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement into measured or still argued.",
+     "cats": [
+      "Measured",
+      "Still argued"
+     ],
+     "items": [
+      [
+       "the Moon moves away from us by about 3.8 centimetres a year",
+       "Measured"
+      ],
+      [
+       "the Earth and the Moon both go round a balance point",
+       "Measured"
+      ],
+      [
+       "exactly how the Moon formed",
+       "Still argued"
+      ],
+      [
+       "whether the planets' orbits will stay the same for crores of years",
+       "Still argued"
+      ],
+      [
+       "what gravity is",
+       "Still argued"
+      ]
+     ],
+     "a": "as given",
+     "why": "The Moon's drift and the balance point are measured. The Moon's birth, the far future of the planets and what gravity is are still argued.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each orbit to its time for one lap.",
+     "pairs": [
+      [
+       "the space station",
+       "about 93 minutes"
+      ],
+      [
+       "a television satellite",
+       "24 hours"
+      ],
+      [
+       "the Moon",
+       "about 27 days"
+      ]
+     ],
+     "a": "as given",
+     "why": "The farther a thing is from the Earth's centre, the longer one lap takes.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of distance from the Earth's centre, nearest first.",
+     "a": [
+      "The space station",
+      "A television satellite",
+      "The Moon"
+     ],
+     "why": "The station is about 400 kilometres up, the satellite about 36,000 kilometres up and the Moon about 3.84 lakh kilometres away.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Use the picture of a grown-up and child whirling hands. Why does the Earth move too?",
+     "lines": 3,
+     "a": "Both pull on each other equally, so both go round a point between them. The heavier one makes a small circle and the lighter one a big circle.",
+     "why": "A strong answer says the pull is equal on both, so the Earth moves too.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw an ellipse and mark where a comet on it would move fastest and slowest.",
+     "a": "A long oval with the Sun near one end, fastest near the Sun and slowest at the far end.",
+     "why": "A thing in orbit moves fastest where it is nearest what it circles.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Where did the Moon come from?",
+     "views": [
+      {
+       "who": "William Hartmann and Donald Davis, 1975",
+       "says": "A body the size of Mars struck the young Earth and threw rock into orbit."
+      },
+      {
+       "who": "Raluca Rufu and others, 2017",
+       "says": "Many smaller impacts could have made the Moon, and that would explain why its rocks match the Earth's."
+      }
+     ],
+     "ask": "Which idea would you want to test? What would you measure?",
+     "a": "Answers vary. No view is marked right, because scientists still argue. A strong answer names a measurement.",
+     "why": "Both ideas explain the Moon's lack of iron. They differ on why Earth and Moon rocks match so well.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A seed sprouts in orbit. Which way does the shoot grow?",
+     "opts": [
+      "Towards the light",
+      "Always down",
+      "Towards the Earth"
+     ],
+     "a": 0,
+     "why": "Without a clear down, the shoot grows towards light and the roots wander and follow moisture.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Astronauts' bones get stronger in free fall because they rest.",
+     "a": false,
+     "why": "False. Bones stay strong by carrying weight. In free fall they carry none, so astronauts lose about one hundredth of the bone in their hips and legs each month.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "When Newton first tried the Moon sum in the 1660s, the match was only rough. Why?",
+     "opts": [
+      "The Moon is too big",
+      "He used a poor figure for the Earth's size",
+      "Gravity was different then"
+     ],
+     "a": 1,
+     "why": "A better figure for the Earth's size made the answer fit closely. A rough first match can come from rough inputs.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "The Moon is 3,84,400 kilometres away. The Earth's centre is 6,371 kilometres below you. About how many times farther?",
+     "a": "60",
+     "why": "384,400 ÷ 6,371 is about 60.3, so about 60.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says astronauts float because they are weightless. What would you say?",
+     "lines": 3,
+     "a": "Astronauts do float, but gravity still pulls them. They float because they fall together with the station, so nothing pushes up on them.",
+     "why": "A strong answer separates the pull of gravity from the push you feel.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Newton, Einstein and the far future (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to weigh two pictures of gravity, use big numbers and think about what no one yet knows.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why does 60 × 60 matter in Newton's Moon test?",
+     "opts": [
+      "The Moon takes 60 days to orbit",
+      "The pull falls with distance times itself, and 60 times as far",
+      "The Moon is 60 times as heavy"
+     ],
+     "a": 1,
+     "why": "Newton's rule makes the pull fall with distance times distance. At 60 times the distance, the pull is 60 × 60 times weaker.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A satellite 400 kilometres up needs its engines running all the time to avoid falling.",
+     "a": false,
+     "why": "False. It is already falling round the Earth. A trace of air slows it slowly, so engines push it back up from time to time.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "If the Moon keeps moving away at 3.8 centimetres a year, after 10 crore years it would be about ____ kilometres farther.",
+     "a": [
+      "3,800"
+     ],
+     "why": "3.8 centimetres × 10 crore is 38 crore centimetres. That is 3,800 kilometres. The real rate is not steady, so this is only a guess.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Pluto and its moon Charon have a balance point between them, in space. What does this say?",
+     "opts": [
+      "Charon is heavier than Pluto",
+      "They do not pull on each other",
+      "They are closer in mass than the Earth and Moon"
+     ],
+     "a": 2,
+     "why": "The balance point lies nearer the heavier body. For the Earth and Moon it is inside the Earth. For Pluto and Charon it is between them.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is not in free fall: a falling coin, the space station, a ball thrown up, a book on a table?",
+     "a": "A book on a table, because the table pushes up on it.",
+     "why": "The others have only gravity acting on them. The table pushes up on the book.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Design a short test to find out whether a seed senses gravity.",
+     "lines": 3,
+     "a": "Sprout seeds in two clear cups. Turn one on its side. Watch whether the roots bend back to down in the turned cup. Keep the other cup upright for comparison.",
+     "why": "A strong answer changes one thing, keeps a comparison and says what to measure.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement into Newton's picture or Einstein's picture.",
+     "cats": [
+      "Newton's picture",
+      "Einstein's picture"
+     ],
+     "items": [
+      [
+       "The Moon is pulled off a straight line",
+       "Newton's picture"
+      ],
+      [
+       "The Moon follows the straightest path through bent space and time",
+       "Einstein's picture"
+      ],
+      [
+       "Gravity is a pull that weakens with the square of the distance",
+       "Newton's picture"
+      ],
+      [
+       "A mass bends the space and time around it",
+       "Einstein's picture"
+      ]
+     ],
+     "a": "as given",
+     "why": "Both pictures give right answers for the Moon. They explain gravity in different ways.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each person to what they did.",
+     "pairs": [
+      [
+       "Johannes Kepler",
+       "showed in 1609 that planets move on ellipses"
+      ],
+      [
+       "Émilie du Châtelet",
+       "translated Newton's book into French and added her own explanations"
+      ],
+      [
+       "Nilakantha Somayaji",
+       "described the five visible planets going round the Sun, in about 1500 CE"
+      ],
+      [
+       "Katherine Johnson",
+       "calculated early space flight paths by hand"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each added a step to the story of orbits.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Is the future of the Solar System already decided?",
+     "views": [
+      {
+       "who": "Pierre-Simon Laplace, about 1800",
+       "says": "If we knew every position and speed, we could work out the future of everything."
+      },
+      {
+       "who": "Henri Poincaré, about 1890, and Jacques Laskar, from 1989",
+       "says": "For three or more bodies, tiny changes grow, so no one can predict very far ahead."
+      }
+     ],
+     "ask": "Which view do you find more convincing? What would you want to know?",
+     "a": "Answers vary. No view is marked right. A strong answer uses the idea that tiny changes can grow.",
+     "why": "Laplace's view is about what would be possible with perfect knowledge. Poincaré and Laskar show that we can never have it, and that tiny changes grow.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "If we knew the start of the planets' orbits exactly, a computer could predict them for ever.",
+     "a": false,
+     "why": "False. Even a tiny difference in the start can grow, so beyond some crores of years the answers depend on details too small to measure.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "The Moon has no engine, yet a thrown ball stops. Explain the difference.",
+     "lines": 3,
+     "a": "The ball meets the ground and air, which stop it. The Moon is high above the air and nothing slows it, so it keeps falling round the Earth.",
+     "why": "A strong answer says what stops the ball and what the Moon does not meet.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "At its nearest point the Moon is about 3,63,000 kilometres away. What is it like there?",
+     "opts": [
+      "Smaller in the sky and moving faster",
+      "Larger in the sky and moving faster",
+      "Larger in the sky and moving slower"
+     ],
+     "a": 1,
+     "why": "A thing in orbit moves fastest where it is nearest. The Moon also looks a little larger there.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A lime falls 5 metres in a second. The Moon falls 1.4 millimetres. About how many times smaller is the Moon's fall?",
+     "a": "3,600",
+     "why": "5,000 millimetres ÷ 1.4 is about 3,571, which is about 3,600. That is the 60 × 60 of Newton's rule.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Plants sense gravity with heavy grains in their roots. In free fall the grains do not settle. What do roots follow?",
+     "opts": [
+      "The nearest wall",
+      "The astronauts' feet",
+      "Light and moisture"
+     ],
+     "a": 2,
+     "why": "Without settling grains there is no clear down. The shoot follows light and the roots wander and follow moisture.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A scientist says the Moon formed from many small impacts. What would you want to measure to test this?",
+     "lines": 3,
+     "a": "For example, compare atoms in Moon and Earth rocks, or run computer models of many impacts.",
+     "why": "A strong answer names something to measure and says what result would support or weaken the idea.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Over 8 kilometres, the ground curves away 5 metres. The drop grows by multiplying the distance by itself. How far does the ground drop over 4 kilometres, and over 16 kilometres?",
+   "answer": "Over 4 kilometres, 1.25 metres. Over 16 kilometres, 20 metres.",
+   "explain": "Half the distance gives a quarter of the drop: 5 ÷ 4 = 1.25. Double the distance gives four times the drop: 5 × 4 = 20.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem uses the drop of the ground that Newton's mountain depends on: the faster you throw, the farther you go, and the ground falls away more.",
+   "why_maths": "The drop grows with the distance times itself, not with the distance. Seeing that pattern is how Newton worked out the speed that makes a thing keep missing the ground."
+  },
+  {
+   "problem": "The space station goes once round the Earth in about 93 minutes. How many laps does it make in a day of 24 hours? Round to a whole number.",
+   "answer": "1,440 ÷ 93 is about 15.5, so about 15 or 16 laps, and the astronauts see about 16 sunrises.",
+   "explain": "24 hours is 24 × 60 = 1,440 minutes. Dividing by 93 minutes a lap gives about 15.5 laps.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "a2",
+   "context": "This problem uses the lap time of the space station from the cards on orbits.",
+   "why_maths": "Dividing a day by the time of one lap shows how a repeating motion fits into a day."
+  }
+ ],
+ "applications": [
+  "The rooftop dishes that bring television in Chennai or Kochi all point at one spot in the sky and never move. They are aimed at a satellite about 36,000 kilometres up, which goes round once in 24 hours, in step with the turning Earth. Find a dish and notice that all the dishes in your street point the same way.",
+  "ISRO launches its rockets from Sriharikota, on the east coast, and sends them eastwards. The spinning Earth already carries the launch site eastwards at several hundred metres each second. A rocket fired east starts with that sideways speed for free. Sideways speed is what an orbit needs most.",
+  "The India Meteorological Department uses weather satellites to watch cyclones form over the Bay of Bengal and the Arabian Sea. A satellite that hangs over one spot looks at the same sea all day, so fishing families get warnings in time.",
+  "Astronauts train for free fall in aircraft that fly a steep hill-shaped path. For about 20 seconds at a time everyone inside floats, because the plane and the people are falling together. Space agencies, including those of India, use this kind of training.",
+  "A coastal calendar of tides tells fishers in Kerala and Tamil Nadu when the sea is high and low. The tides follow the Moon's path round the Earth. A boat owner uses the table to plan when to take the boat out of the harbour and when to bring it back."
+ ],
+ "spotted": [
+  {
+   "text": "On a clear night, look at the Moon and find the same dark patches each time. Notice that you always see the same face, because the Moon turns exactly once for each trip round the Earth.",
+   "art": "A full Moon seen over rooftops with its dark patches circled."
+  },
+  {
+   "text": "Step into a lift that starts to go down. Notice the brief lightness in your stomach as the lift begins to fall away from you. The floor pushes up on you a little less for a moment.",
+   "art": "A child standing in a lift with a small arrow pointing down."
+  },
+  {
+   "text": "Hold a hose or a tap jet level and watch the water arc down. Notice that opening the tap more makes the jet go farther, and that the arc is part of an oval.",
+   "art": "A water jet leaving a tap in a curve towards a drain."
+  },
+  {
+   "text": "At a cricket match or a game of catch, watch the ball go up and come down. Notice that the arc is the same shape on the way up as on the way down, like a piece of a long oval.",
+   "art": "A cricket ball arcing across a playground sky with a dotted path."
+  },
+  {
+   "text": "In the sky just after sunset, look for a steady moving light that crosses the sky in a few minutes. It may be the space station. Notice that it does not blink like an aeroplane.",
+   "art": "A bright dot moving across a dusky sky above coconut palms."
+  }
+ ],
+ "ask_kids": [
+  "You jump off a low step with a heavy bag on your back. What does the bag feel like in the air? Why?",
+  "If the Moon is always falling towards the Earth, why has it never landed? What would have to change for it to land?",
+  "An astronaut and a rock fall together. Which one presses on the other? What does this tell you about weight?",
+  "Which is more surprising to you: that the Moon is falling, or that you are falling for half a second every time you jump?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the astronaut take a spoon into space?",
+   "a": "To check that it was falling in the right place."
+  },
+  {
+   "j": "What did the Moon say to the Earth?",
+   "a": "'I keep falling for you, but I always miss.'"
+  },
+  {
+   "j": "Why did the coin laugh when it flew off the table?",
+   "a": "It landed in a very funny way, and it was only dropping in."
+  },
+  {
+   "j": "How does an astronaut keep her bag from falling off her back?",
+   "a": "She does not. It is falling too."
+  },
+  {
+   "j": "Why are satellites bad at hide and seek?",
+   "a": "They go round and round, and you always find them in the same place."
+  },
+  {
+   "j": "What is the Moon's favourite kind of jump?",
+   "a": "The long one."
+  },
+  {
+   "j": "Why does the space station never get a flat tyre?",
+   "a": "It has no tyres, only a very long fall."
+  },
+  {
+   "j": "What did the ellipse say to the circle?",
+   "a": "'Why are you so round? Stretch a little.'"
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What happens to a lime when you let go of it?",
+   "a": "It falls, because gravity pulls it down."
+  },
+  {
+   "q": "What is a force that pulls things towards the Earth called?",
+   "a": "Gravity."
+  },
+  {
+   "q": "What is the Moon doing round the Earth: staying still or going round?",
+   "a": "Going round, in a path called an orbit, about once in 27 days."
+  },
+  {
+   "q": "Which falls faster, a heavy ball or a light ball, in a room with no air problem?",
+   "a": "They fall together. Both fall at the same rate."
+  },
+  {
+   "q": "What do you feel on your feet when you stand on the floor?",
+   "a": "The floor pushing up on you. That is how you feel your weight."
+  },
+  {
+   "q": "What is the unit we use for counting the size of a force?",
+   "a": "The newton."
+  }
+ ],
+ "warm": {
+  "words": [
+   "ORBIT",
+   "FALLS",
+   "FLOAT",
+   "EARTH",
+   "PLUMB"
+  ],
+  "quiz": [
+   [
+    "A thing thrown sideways takes longer to land than one dropped from the same height.",
+    false,
+    "Both take the same time. Sideways speed only carries the thing farther."
+   ],
+   [
+    "Gravity pulls on the Moon.",
+    true,
+    "The Earth's gravity holds the Moon in its orbit."
+   ],
+   [
+    "There is no gravity on the space station.",
+    false,
+    "Gravity there is nearly nine-tenths as strong as on the ground."
+   ],
+   [
+    "An orbit is a path of a thing that keeps falling and missing.",
+    true,
+    "The ground curves away as fast as the thing falls."
+   ],
+   [
+    "The Moon always shows the same face to the Earth.",
+    true,
+    "It turns once for each trip round the Earth."
+   ],
+   [
+    "A satellite needs air to keep going.",
+    false,
+    "Above the air nothing slows a satellite."
+   ],
+   [
+    "Plants have no way to sense which way is down.",
+    false,
+    "Roots and shoots sense gravity through heavy grains inside cells."
+   ],
+   [
+    "Down points the same way for everyone on the Earth.",
+    false,
+    "Down points towards the Earth's centre, so it is different in different places."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "buy": [
+  {
+   "id": "b-tape",
+   "item": "A tape measure of 2 or 3 metres",
+   "kind": "tool",
+   "why": "For measuring where the coins land in the two-coin test and the Hit the Bowl challenge. About ₹40 to ₹80.",
+   "url": "https://www.amazon.in/s?k=tailor+measuring+tape",
+   "used_in": [
+    "e1",
+    "c1"
+   ],
+   "plan": "A ruler laid end to end, or a string marked in 10 centimetre steps."
+  },
+  {
+   "id": "b-elastic",
+   "item": "A pack of rubber bands or a metre of thin round elastic",
+   "kind": "material",
+   "why": "For the Falling Scale test. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=rubber+bands+pack",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "A hair elastic or a stretchy hair band also works."
+  },
+  {
+   "id": "b-pins",
+   "item": "A packet of drawing pins and a piece of thick cardboard",
+   "kind": "material",
+   "why": "For drawing an ellipse. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=drawing+pins+box",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Two thin nails pushed into a thick cardboard box lid also work. A grown-up pushes them in."
+  },
+  {
+   "id": "b-calc",
+   "item": "A pocket calculator",
+   "kind": "tool",
+   "why": "For Newton's Moon Sum. About ₹150 to ₹250. The calculator in a phone works too.",
+   "url": "https://www.amazon.in/s?k=pocket+calculator",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Do the sum on paper by long division."
+  },
+  {
+   "id": "b-seeds",
+   "item": "Moong or chana seeds from a grocer",
+   "kind": "material",
+   "why": "For the sprouting project. About ₹10 for a small packet. Fresh seeds sprout most reliably.",
+   "url": "https://www.amazon.in/s?k=moong+sprouting+seeds",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use any whole pulse from the kitchen. Check that a few have sprouted before in your house."
+  },
+  {
+   "id": "b-cups",
+   "item": "4 clear plastic cups",
+   "kind": "material",
+   "why": "For the sprouting project, so that you can see the roots. About ₹30 for a pack.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+cups+pack",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "A cut clear plastic bottle also works."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing of the 24 game cards and the score sheet",
+   "kind": "printing",
+   "why": "For Ground and Sky Pairs. About 2 pages at ₹2 to ₹5 each at any stationery shop. Print on thin card.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand on cut-up cardboard from a cereal box, with the pair number on the back."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Why do astronauts float? Free fall explained",
+   "channel": "a science channel for schools",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 5,
+   "why": "To see that astronauts are falling with their spacecraft, and that gravity is still strong at their height.",
+   "check": "A person must find a short, accurate explainer on free fall and preview it."
+  },
+  {
+   "title": "Newton's cannonball: how an orbit works",
+   "channel": "a physics channel for schools",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 4,
+   "why": "To watch Newton's mountain picture animated, with faster and faster shots.",
+   "check": "A person must find an accurate animation of Newton's cannonball and preview it."
+  },
+  {
+   "title": "How the Moon formed: the giant impact idea",
+   "channel": "a space science channel",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 6,
+   "why": "To see the giant impact idea and hear what is still argued.",
+   "check": "A person must find a careful film on the Moon's origin that mentions the open problems, and preview it."
+  }
+ ],
+ "links": [],
+ "song": {
+  "topic_level": "sci.gravity.L4",
+  "title": "Gravity",
+  "note": "Topic-level song"
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "c1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "a3",
+   "c1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

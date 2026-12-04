@@ -678,7 +678,2210 @@
    "Fleischmann and Pons, 1989."
   ],
   "flashcard_words": [
-   "atom", "nucleus", "proton", "neutron", "electron", "element", "isotope", "stable", "unstable", "radioactivity", "radiation", "alpha particle", "beta particle", "gamma ray", "transmutation", "half-life", "chance", "neutrino", "cosmic rays", "background radiation", "dose", "millisievert", "ionising radiation", "DNA", "cell", "radiotherapy", "carbon dating", "energy", "mass", "fission", "chain reaction", "reactor", "control rod", "turbine", "radioactive waste", "fusion", "plasma", "ore", "X-ray"
+   "atom",
+   "nucleus",
+   "proton",
+   "neutron",
+   "electron",
+   "element",
+   "isotope",
+   "stable",
+   "unstable",
+   "radioactivity",
+   "radiation",
+   "alpha particle",
+   "beta particle",
+   "gamma ray",
+   "transmutation",
+   "half-life",
+   "chance",
+   "neutrino",
+   "cosmic rays",
+   "background radiation",
+   "dose",
+   "millisievert",
+   "ionising radiation",
+   "DNA",
+   "cell",
+   "radiotherapy",
+   "carbon dating",
+   "energy",
+   "mass",
+   "fission",
+   "chain reaction",
+   "reactor",
+   "control rod",
+   "turbine",
+   "radioactive waste",
+   "fusion",
+   "plasma",
+   "ore",
+   "X-ray"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Atom",
+   "meaning": "A tiny building block of all matter. Everything you can touch is made of atoms.",
+   "example": "A banana, a brick and your hand are all made of atoms.",
+   "art": "A tiny ball with a dense dot at its centre."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The tiny, heavy centre of an atom, made of protons and neutrons.",
+   "example": "The nucleus of an atom is about a hundred thousand times smaller than the whole atom.",
+   "art": "A large cloud with a tiny dot at the middle."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A particle in the nucleus with a positive electric charge. The number of protons decides which element an atom is.",
+   "example": "Six protons make carbon. Ninety-two make uranium.",
+   "art": "A red ball marked with a plus sign."
+  },
+  {
+   "term": "Neutron",
+   "meaning": "A particle in the nucleus with no electric charge.",
+   "example": "Carbon-12 has 6 neutrons, and carbon-14 has 8.",
+   "art": "A blue ball with no mark."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very light particle with a negative electric charge. Electrons move around the nucleus.",
+   "example": "A beta particle is a fast electron.",
+   "art": "A tiny dot with a minus sign beside a nucleus."
+  },
+  {
+   "term": "Element",
+   "meaning": "A kind of atom with a certain number of protons. Carbon, oxygen, gold and uranium are elements.",
+   "example": "Pure gold is made of atoms that all have 79 protons.",
+   "art": "Four labelled boxes: carbon, oxygen, gold and uranium."
+  },
+  {
+   "term": "Isotope",
+   "meaning": "One kind of atom of an element, with a certain number of neutrons. Isotopes of one element behave alike in chemistry.",
+   "example": "Carbon-12 and carbon-14 are isotopes of carbon.",
+   "art": "Two nuclei, one with 6 and one with 8 neutrons beside 6 protons."
+  },
+  {
+   "term": "Stable",
+   "meaning": "A nucleus that lasts without any change.",
+   "example": "Carbon-12 is stable.",
+   "art": "A nucleus drawn calm with a still outline."
+  },
+  {
+   "term": "Unstable",
+   "meaning": "A nucleus that changes by itself and gives out radiation.",
+   "example": "Carbon-14 is unstable and slowly turns into nitrogen.",
+   "art": "A nucleus drawn with small sparks."
+  },
+  {
+   "term": "Radioactivity",
+   "meaning": "The change of an unstable nucleus by itself into another nucleus, with radiation given out.",
+   "example": "Henri Becquerel found it in 1896 when uranium crystals darkened a plate in a drawer.",
+   "art": "A nucleus with a ray leaving it."
+  },
+  {
+   "term": "Radiation",
+   "meaning": "Fast particles or rays that carry energy away from something. It can come from the nucleus, the Sun or a torch.",
+   "example": "Sunlight is radiation. So are the rays that come from a nucleus that changes.",
+   "art": "A glowing source with arrows going out."
+  },
+  {
+   "term": "Alpha particle",
+   "meaning": "A small, heavy cluster of two protons and two neutrons that some nuclei throw out. Paper stops it.",
+   "example": "A sheet of paper or the dead outer layer of your skin stops an alpha particle.",
+   "art": "A small cluster of four balls leaving a nucleus."
+  },
+  {
+   "term": "Beta particle",
+   "meaning": "A fast electron thrown out by a nucleus. A thin sheet of aluminium stops it.",
+   "example": "In beta decay a neutron turns into a proton, and an electron flies out.",
+   "art": "A single dot with an arrow leaving a nucleus."
+  },
+  {
+   "term": "Gamma ray",
+   "meaning": "Light of very high energy given out by a nucleus. It needs thick lead or concrete to weaken it.",
+   "example": "Gamma rays pass through a hand, and doctors use them to see inside the body.",
+   "art": "A wavy ray passing through a hand."
+  },
+  {
+   "term": "Transmutation",
+   "meaning": "The change of one element into another, as when a uranium nucleus throws out an alpha particle and becomes thorium.",
+   "example": "Uranium-238 changes by 14 steps into lead-206.",
+   "art": "A chain of boxes from uranium to lead."
+  },
+  {
+   "term": "Half-life",
+   "meaning": "The time in which half of the unstable nuclei in a sample change. Each isotope has its own half-life.",
+   "example": "The half-life of iodine-131 is 8 days. After 8 days, half of it is left.",
+   "art": "A graph with a curve falling to half."
+  },
+  {
+   "term": "Chance",
+   "meaning": "How likely something is to happen, when you cannot say for sure whether it will.",
+   "example": "Each paper square has a chance of one half of landing marked side up.",
+   "art": "A square landing in a box with the chance 1 out of 2."
+  },
+  {
+   "term": "Neutrino",
+   "meaning": "A very light particle with no electric charge that passes through almost everything, even the whole Earth.",
+   "example": "About 6,500 crore neutrinos from the Sun pass through each square centimetre of your skin every second.",
+   "art": "A tiny dot passing straight through a person and the Earth."
+  },
+  {
+   "term": "Cosmic rays",
+   "meaning": "Fast particles from outer space that rain down on the Earth all the time.",
+   "example": "Cosmic rays make a tiny share of the carbon-14 in the air.",
+   "art": "Small arrows raining down on a child from a starry sky."
+  },
+  {
+   "term": "Background radiation",
+   "meaning": "The radiation that reaches every living being from natural sources such as rocks, air, food and space.",
+   "example": "A banana has a little potassium-40, so a banana is slightly radioactive.",
+   "art": "A child in a field with arrows from the ground, air and sky."
+  },
+  {
+   "term": "Dose",
+   "meaning": "The amount of radiation that a body takes in. It is measured in millisieverts.",
+   "example": "The world average dose from natural sources is about 2.4 millisieverts each year.",
+   "art": "A dial measuring a dose for a person."
+  },
+  {
+   "term": "Millisievert",
+   "meaning": "A unit for counting a dose of radiation.",
+   "example": "A chest X-ray gives about 0.1 millisievert or less.",
+   "art": "A small gauge with the unit marked on it."
+  },
+  {
+   "term": "Ionising radiation",
+   "meaning": "Radiation with enough energy to knock electrons out of atoms. It can damage molecules in a living cell.",
+   "example": "Alpha, beta and gamma radiation are all ionising radiation.",
+   "art": "A ray knocking an electron out of an atom."
+  },
+  {
+   "term": "DNA",
+   "meaning": "The long molecule inside a cell that holds the instructions for building and running a living being.",
+   "example": "A hit by radiation can break a strand of DNA, and cells usually mend it.",
+   "art": "A twisted ladder shape with one rung broken."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The tiny living unit of which every plant, animal and fungus is made.",
+   "example": "Your body has thousands of crores of cells, and each one mends damage to its DNA every day.",
+   "art": "A round cell with a nucleus at its centre."
+  },
+  {
+   "term": "Radiotherapy",
+   "meaning": "The treatment of a disease such as cancer with carefully aimed beams of radiation.",
+   "example": "A doctor aims a beam at a tumour to kill its cells while sparing the rest.",
+   "art": "A beam aimed at a small dot inside a body outline."
+  },
+  {
+   "term": "Carbon dating",
+   "meaning": "A way of finding how old a once-living thing is, by measuring how much carbon-14 is left in it.",
+   "example": "Charcoal from Keezhadi, near Madurai, was dated this way.",
+   "art": "A piece of charcoal with a gauge beside it."
+  },
+  {
+   "term": "Energy",
+   "meaning": "The word for what makes things move, heat or shine. Science has no final definition of it, only rules for calculating it.",
+   "example": "The energy given out when a nucleus changes can heat a power station's water.",
+   "art": "A glowing nucleus with arrows of heat."
+  },
+  {
+   "term": "Mass",
+   "meaning": "The amount of matter in a thing.",
+   "example": "The pieces left after a nucleus splits weigh a little less than the whole, and the missing mass becomes energy.",
+   "art": "Two balances, one holding the whole and one holding the pieces."
+  },
+  {
+   "term": "Fission",
+   "meaning": "The splitting of a heavy nucleus into two smaller nuclei, with a large release of energy.",
+   "example": "Lise Meitner and Otto Frisch worked out in 1938 that a uranium nucleus had split.",
+   "art": "A drop-shaped nucleus pulling apart into two."
+  },
+  {
+   "term": "Chain reaction",
+   "meaning": "A process in which the neutrons from one fission cause more fissions, which cause more.",
+   "example": "One split makes two or three neutrons, and each of them may cause another split.",
+   "art": "Arrows branching from one nucleus to two and then four."
+  },
+  {
+   "term": "Reactor",
+   "meaning": "A machine in which a chain reaction is held steady so that its heat can be used.",
+   "example": "The reactors at Kudankulam in Tamil Nadu make heat that boils water for electricity.",
+   "art": "A reactor building with steam rising."
+  },
+  {
+   "term": "Control rod",
+   "meaning": "A rod of a material that soaks up neutrons. Pushing it in slows the chain reaction.",
+   "example": "Engineers draw the rods out to speed the chain and slide them in to slow it.",
+   "art": "A hand lowering a rod into a reactor core."
+  },
+  {
+   "term": "Turbine",
+   "meaning": "A wheel with blades that is turned by steam or water. It turns a generator that makes electricity.",
+   "example": "In a nuclear or coal power station, steam turns the turbine.",
+   "art": "A bladed wheel with steam hitting it."
+  },
+  {
+   "term": "Radioactive waste",
+   "meaning": "Used fuel and other material left over from nuclear work, which stays radioactive for a long time.",
+   "example": "Finland has dug a store for used fuel more than 400 metres down in solid rock.",
+   "art": "A steel drum going down a long shaft in rock."
+  },
+  {
+   "term": "Fusion",
+   "meaning": "The joining of light nuclei into a heavier one, with energy released. The Sun shines by fusion.",
+   "example": "In the Sun's core, hydrogen nuclei join to make helium.",
+   "art": "Four small balls joining into a larger ball with a flash."
+  },
+  {
+   "term": "Plasma",
+   "meaning": "A gas so hot that its atoms have lost their electrons. A fusion machine holds this very hot gas inside magnetic fields.",
+   "example": "The Institute for Plasma Research in Gandhinagar studies this hot gas.",
+   "art": "A glowing ring of hot gas inside coils."
+  },
+  {
+   "term": "Ore",
+   "meaning": "A rock that holds a useful metal or element in large enough amounts to dig out.",
+   "example": "Pitchblende is an ore of uranium. Marie Curie worked through tonnes of it.",
+   "art": "A lump of dark ore with a hammer beside it."
+  },
+  {
+   "term": "X-ray",
+   "meaning": "A form of light of very high energy that passes through soft parts of the body and is stopped by bone.",
+   "example": "A chest X-ray gives a picture of your bones.",
+   "art": "A hand shown as bones on a screen."
+  },
+  {
+   "term": "Quantum",
+   "meaning": "The word for the rules that govern the very small, such as atoms and particles. In these rules some things happen only by chance.",
+   "example": "A trapped alpha particle has a small chance in each moment of turning up outside the nucleus.",
+   "art": "A tiny dot with a cloud of chance around it."
+  },
+  {
+   "term": "Electromagnetic wave",
+   "meaning": "A ripple of electric and magnetic fields that travels through space. Light and gamma rays are electromagnetic waves.",
+   "example": "A gamma ray and a ray of sunlight are the same kind of wave, with different energy.",
+   "art": "A wavy ray with two arrows crossing it."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each patch of a surface.",
+   "example": "The pressure in the core of the Sun squeezes hydrogen nuclei together.",
+   "art": "Arrows pressing in on a ball from all sides."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Half and Half Again: how fast does a crowd of paper squares disappear?",
+   "mins": 38,
+   "days": 1,
+   "question": "If you remove the squares that land marked side up, how many are left after each shake? Can you tell which one square will be removed next?",
+   "predict": "Guess how many of 64 squares will be left after the first shake, and after the second. Say why you think so.",
+   "fair_test": "Use the same squares, the same box and the same gentle shake every time. Run the whole test three times, because one run can be a fluke.",
+   "results_table": [
+    "Shake",
+    "Run 1: squares left",
+    "Run 2: squares left",
+    "Run 3: squares left"
+   ],
+   "materials": [
+    {
+     "item": "64 stiff paper squares about 2 centimetres wide, cut from card",
+     "qty": 64
+    },
+    {
+     "item": "1 extra square with a coloured dot",
+     "qty": 1
+    },
+    {
+     "item": "a pencil to mark one side of each square",
+     "qty": 1
+    },
+    {
+     "item": "a shoebox lid or a flat box",
+     "qty": 1
+    },
+    {
+     "item": "a tray or a table with a rim",
+     "qty": 1
+    },
+    {
+     "item": "scissors, for a grown-up to use",
+     "qty": 1
+    }
+   ],
+   "schedule": [],
+   "record": "Fill in the table for each run. Draw a graph with shakes across and squares left up. Count how often your guesses about the spotter square were right.",
+   "context": "In this test, paper squares stand for unstable nuclei. A marked-up square stands for a nucleus that has changed. Nothing radioactive is used, and nothing radioactive should ever be handled at home.",
+   "setup": [
+    {
+     "art": "Sixty-four small paper squares on a table, each with a pencil cross on one side, next to a shallow box.",
+     "caption": "1. Make 64 squares and mark one side of each with a cross."
+    },
+    {
+     "art": "A child tipping squares out of the box on to a tray, with some squares showing a cross and others blank.",
+     "caption": "2. Shake the box, tip the squares out and take away the ones that show a cross."
+    },
+    {
+     "art": "A table of counts: 64, 31, 17, 8, 4, 2 with a graph curve going down.",
+     "caption": "3. Count what is left and write it down. Then repeat."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 12,
+     "do": "Cut 64 squares from stiff card, each about 2 centimetres wide. A grown-up uses the scissors. Draw a cross on one side of each square. Make one more square with a coloured dot on both sides. This is the spotter.",
+     "say": "Each square stands for a nucleus. A cross-up square stands for one that has changed.",
+     "kid": "Ask a grown-up to cut the squares. Draw a cross on one side of each.",
+     "adult": true,
+     "parent": "Cut an A4 card into strips 2 centimetres wide, then cut each strip into 8 squares. Index cards or a cereal box also work. If the squares are too light and curl, use thicker card. The exact size does not matter, but all squares should be alike."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Write your guess for each shake in the first column of a table: after shake 1, 2, 3, 4 and 5. Then say why you chose those numbers.",
+     "say": "Out of 64, how many do you think will have a cross showing after one shake?",
+     "kid": "Guess how many squares will be left after each shake. Write your guesses.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many squares do you think will be left after one shake?",
+       "good": [
+        "About half, so about 32.",
+        "Any number with a reason is a good guess."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 15,
+     "do": "Put all 64 squares in the box. Shake gently and tip them out on to the tray. Remove every square that shows a cross. Count the rest. Write the number. Shake the rest again. Keep going until 4 or fewer are left, or you have done 6 shakes. Then do the whole run two more times.",
+     "say": "Each shake, half of the squares should go. Do they?",
+     "kid": "Shake the box. Tip the squares out. Take away the crosses. Count what is left.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you notice about the numbers after each shake?",
+       "good": [
+        "Each time about half are left. The numbers are near 64, 32, 16, 8 and 4."
+       ]
+      },
+      {
+       "q": "Were your three runs exactly the same?",
+       "good": [
+        "No. They were close but not the same. That scatter is part of the test."
+       ]
+      }
+     ],
+     "parent": "Counts should scatter around 32, 16, 8 and 4. A first count anywhere from about 26 to 38 is usual. If a square lands on its edge or on top of another, tap it flat and count it. If the squares do not land marked-side up about half the time, check that they are the same size and weight."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Put all the squares back, with the spotter square in the box. Before each of 10 shakes, write down whether the spotter will show a cross. After the shake, check. Count how many guesses were right.",
+     "say": "Can you tell what one square will do? Guess before each shake.",
+     "kid": "Guess if the spotter square will show a cross. Then shake and check. Do it 10 times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many of your 10 guesses were right?",
+       "good": [
+        "About 5. You cannot tell what one square will do."
+       ]
+      }
+     ],
+     "parent": "The spotter square is put back every time, so it takes part in every shake. Guesses should be right about half the time, whatever method the child uses."
+    },
+    {
+     "id": "s5",
+     "mins": 2,
+     "do": "Compare the squares to unstable nuclei. Say one way they are alike, and one way they are not.",
+     "say": "The crowd of squares keeps good time. What can you not know about a single square?",
+     "kid": "Say one way the squares are like nuclei. Say one way they are not.",
+     "adult": false,
+     "parent": "Scientists argue about whether the chance in a nucleus is basic to nature. Most think it is. Einstein and David Bohm thought there might be something hidden. Let the child say a view and a reason.",
+     "think": "You can say what the crowd will do, and nothing about one square. Is there a cause of a nucleus's change that we have not found, or is there no cause?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Shake Harder, Start Smaller: does the half-life change?",
+   "mins": 25,
+   "days": 1,
+   "question": "Does a harder shake, or a smaller crowd, change the fraction of squares that go each time?",
+   "predict": "Guess whether a harder shake will remove more than half, and whether a crowd of 16 loses a different share than a crowd of 64. Say why you think so.",
+   "fair_test": "Change one thing at a time. In setup A and B, only the shake changes: gentle or hard. In setup C, only the number of squares changes. Do each three times, because one try can be a fluke.",
+   "results_table": [
+    "Setup",
+    "Squares at the start",
+    "Squares left after shake 1 (3 tries)",
+    "Share left after shake 1"
+   ],
+   "materials": [
+    {
+     "item": "the 64 squares from the first test",
+     "qty": 64
+    },
+    {
+     "item": "a shoebox lid or a flat box",
+     "qty": 1
+    },
+    {
+     "item": "a tray or a table with a rim",
+     "qty": 1
+    }
+   ],
+   "schedule": [],
+   "record": "Fill in the table. Write the share left after shake 1 for each setup, as a fraction.",
+   "context": "Real half-lives do not change with heat, pressure or how many nuclei there are. This test checks the same thing with squares: does a harder shake or a smaller crowd change how many go?",
+   "setup": [
+    {
+     "art": "A child shaking a box gently and then hard, with the squares going from the box to a tray.",
+     "caption": "1. Shake gently once. Then shake hard once."
+    },
+    {
+     "art": "A small group of 16 squares beside a big group of 64 squares.",
+     "caption": "2. Try a smaller crowd of 16 squares."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 9,
+     "do": "Setup A: put 64 squares in the box. Shake gently, tip out, remove the crosses, count what is left. Do it 3 times, putting all squares back each time.",
+     "say": "Guess first. Will a gentle shake remove about half?",
+     "kid": "Shake gently. Remove the crosses. Count. Do it 3 times.",
+     "adult": false,
+     "parent": "Use a steady shake of about 3 seconds each time. Keep the box the same."
+    },
+    {
+     "id": "e2s2",
+     "mins": 8,
+     "do": "Setup B: use 64 squares again. This time shake hard for about 5 seconds, tip out, remove the crosses, count what is left. Do it 3 times.",
+     "say": "Will a harder shake remove more squares?",
+     "kid": "Shake hard. Remove the crosses. Count. Do it 3 times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the hard shake remove more than half?",
+       "good": [
+        "No. About half still went. Shaking harder does not change the share."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 8,
+     "do": "Setup C: use only 16 squares and a gentle shake. Tip out, remove the crosses, count what is left. Do it 3 times. Write the share left each time.",
+     "say": "Will a small crowd lose half too? Or something different?",
+     "kid": "Use 16 squares. Shake gently. Remove the crosses. Count. Do it 3 times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the share left about the same with 16 squares as with 64?",
+       "good": [
+        "Yes, about half, though the small crowd varies more from one try to the next."
+       ]
+      }
+     ],
+     "parent": "With only 16 squares the share scatters more. This is expected: a smaller crowd gives a less steady result."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Isotope Beads: build carbon-12 and carbon-14",
+   "mins": 20,
+   "days": 1,
+   "context": "Here you build models of two isotopes of carbon out of coloured balls and see what is the same and what is different.",
+   "materials": [
+    {
+     "item": "clay or dough in two colours, or red and blue beads",
+     "qty": 20
+    },
+    {
+     "item": "a plate for each model",
+     "qty": 2
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Build two nuclei and write their numbers."
+    }
+   ],
+   "record": "Draw the two nuclei. Write the number of protons, neutrons and the total for each.",
+   "setup": [
+    {
+     "art": "A plate with 6 red balls and 6 blue balls clumped together, labelled carbon-12.",
+     "caption": "1. Make a clump of 6 red and 6 blue balls. This is carbon-12."
+    },
+    {
+     "art": "A second plate with 6 red and 8 blue balls clumped together, labelled carbon-14.",
+     "caption": "2. Make a second clump of 6 red and 8 blue balls. This is carbon-14."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Make 6 red balls for protons and 6 blue balls for neutrons. Press them into a clump. This is a model of carbon-12.",
+     "say": "Red is a proton and blue is a neutron. How many of each in carbon-12?",
+     "kid": "Make 6 red and 6 blue balls. Press them into a clump. This is carbon-12.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many protons? How many neutrons?",
+       "good": [
+        "6 protons and 6 neutrons."
+       ]
+      }
+     ],
+     "parent": "The ball model is a picture. The real nucleus is about a hundred thousand times smaller than the atom, and scientists have drawn it in different ways over the years."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Make a second clump with the same 6 red balls and 8 blue balls. This is carbon-14. Say what is the same and what is different.",
+     "say": "Both are carbon. What decides that? What is different?",
+     "kid": "Make 6 red and 8 blue. This is carbon-14. What is different from carbon-12?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the same in the two clumps?",
+       "good": [
+        "The number of protons, 6. So both are carbon."
+       ]
+      },
+      {
+       "q": "What is different?",
+       "good": [
+        "The number of neutrons. Carbon-14 is heavier and is unstable."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Take away two red balls and add them to a new pile of 4 red and 2 blue. Say what element this would be if you had 4 protons.",
+     "say": "If a nucleus lost two protons, what would happen to its name?",
+     "kid": "Take two red away. Say what happens to the element.",
+     "adult": false,
+     "think": "A nucleus that throws out an alpha particle loses 2 protons and 2 neutrons. What would it become?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Walk the Chain: stepping stones from protactinium to lead",
+   "mins": 25,
+   "days": 1,
+   "context": "Here you walk the real chain of changes from uranium ore to lead. Each step is an alpha or a beta, and one element becomes another.",
+   "materials": [
+    {
+     "item": "13 sheets of paper or card",
+     "qty": 13
+    },
+    {
+     "item": "a marker",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Write 13 stones and walk the chain."
+    }
+   ],
+   "record": "Write the chain in order, with the protons and the mass of each stone.",
+   "setup": [
+    {
+     "art": "Thirteen sheets of paper on a floor in a line, each with an element name and two numbers.",
+     "caption": "1. Write one stone for each element in the chain."
+    },
+    {
+     "art": "A child stepping from one sheet to the next while reading out alpha or beta.",
+     "caption": "2. Step from stone to stone and say alpha or beta each time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 10,
+     "do": "Write these 13 stones, one on each sheet. Pa-234 (91, 234). U-234 (92, 234). Th-230 (90, 230). Ra-226 (88, 226). Rn-222 (86, 222). Po-218 (84, 218). Pb-214 (82, 214). Bi-214 (83, 214). Po-214 (84, 214). Pb-210 (82, 210). Bi-210 (83, 210). Po-210 (84, 210). Pb-206 (82, 206). Mix them up on the floor.",
+     "say": "The first number is the protons and the second is the mass. An alpha step loses 2 protons and 4 from the mass. A beta step gains 1 proton and keeps the mass.",
+     "kid": "Write 13 stones. Mix them up on the floor.",
+     "adult": false,
+     "parent": "The numbers are protons, then mass. Pa is protactinium, U is uranium, Th is thorium, Ra is radium, Rn is radon, Po is polonium, Pb is lead and Bi is bismuth. Radium and polonium are the two elements Marie Curie found. A few steps of this chain are fast and a few are very slow."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Start at Pa-234. Find the next stone: one that is 2 protons and 4 mass less (alpha) or 1 proton more with the same mass (beta). Step on it, and say alpha or beta. Keep going to lead.",
+     "say": "From this stone, which stone is an alpha step? Which is a beta step?",
+     "kid": "Start at Pa-234. Find the next stone. Step on it. Say alpha or beta.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How do you know that a step is an alpha?",
+       "good": [
+        "The protons drop by 2 and the mass drops by 4."
+       ]
+      },
+      {
+       "q": "How do you know that a step is a beta?",
+       "good": [
+        "The protons go up by 1 and the mass stays the same."
+       ]
+      }
+     ],
+     "parent": "From Pa-234 the next stone is U-234, a beta step. Then Th-230 (alpha), Ra-226 (alpha), Rn-222, Po-218, Pb-214 (all alpha), Bi-214, Po-214 (beta), Pb-210 (alpha), Bi-210, Po-210 (beta), Pb-206 (alpha)."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Count how many alpha steps and beta steps there are. Check that the first and last stones fit: how many protons were lost in all?",
+     "say": "Where does the chain end? Is lead stable?",
+     "kid": "Count the alpha steps and the beta steps. Where does the chain end?",
+     "adult": false,
+     "think": "Count the steps from Pa-234 to Pb-206. What does one element's journey tell you about 'changeless' atoms?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "How Old Is the Pile? Dating with squares",
+   "mins": 20,
+   "days": 1,
+   "context": "Here you work backwards from a count of squares to the number of shakes. Scientists date a rock the same way, from the share of an isotope left.",
+   "materials": [
+    {
+     "item": "the 64 squares from the first test",
+     "qty": 64
+    },
+    {
+     "item": "a shoebox lid",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "One person runs secret shakes. The other works out how many."
+    }
+   ],
+   "record": "Write each count and your guess for the number of shakes. Write the real number.",
+   "setup": [
+    {
+     "art": "A parent shaking a box in secret while a child looks away.",
+     "caption": "1. One person runs 1 to 5 shakes in secret."
+    },
+    {
+     "art": "A child looking at a small pile of squares and writing a guess.",
+     "caption": "2. The other person sees the squares left and guesses how many shakes there were."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 10,
+     "do": "The helper starts with 64 squares, and secretly runs between 1 and 5 shakes, removing crosses each time. Then the helper shows only the squares left. Count them. Work out how many shakes happened, by halving 64 until you reach the count.",
+     "say": "The helper took half away each time. How many halvings from 64 gives this number?",
+     "kid": "Count the squares. Halve 64 until you reach that number. How many halvings is it?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If 8 squares are left, how many shakes were there?",
+       "good": [
+        "3 shakes, because 64, 32, 16, 8."
+       ]
+      },
+      {
+       "q": "If 11 squares are left, what is your best guess?",
+       "good": [
+        "Between 2 and 3 shakes. The count scatters, so the guess is a range."
+       ]
+      }
+     ],
+     "parent": "The count after n shakes should be near 64 divided by 2, n times, but with scatter. When the number does not match a halving exactly, the child gives a range. That is how real dating works."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Swap places and play again. Try a surprising pile, such as far fewer than 16 squares after 2 shakes.",
+     "say": "If the count is odd, how sure can you be?",
+     "kid": "Swap places. Guess the number of shakes again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is your guess a range, and not an exact number?",
+       "good": [
+        "Because each shake removes about half but not exactly half."
+       ]
+      }
+     ],
+     "think": "Why does a dating result always come with a range, such as '5,000 years, give or take a few hundred'?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "The Home Radiation Map: where is natural radiation in a normal day?",
+   "mins": 15,
+   "days": 1,
+   "context": "Radiation is part of every day for every living being. This activity maps where it comes from, with no instrument and nothing to touch.",
+   "materials": [
+    {
+     "item": "a sheet of paper",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 4
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Draw the map and mark each natural source."
+    }
+   ],
+   "record": "Draw a map of a day and mark each natural source with a small spark.",
+   "setup": [
+    {
+     "art": "A child drawing a plan of a house and a street with small sparks near the soil, a banana and a stone counter.",
+     "caption": "1. Draw your home and street."
+    },
+    {
+     "art": "The same drawing with sparks near the bananas, the stone counter, the soil and the sky.",
+     "caption": "2. Add a small spark for each natural source."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 5,
+     "do": "Draw a plan of your home and the street outside. Do not touch anything radioactive. There is nothing radioactive to handle in this activity.",
+     "say": "Radiation is everywhere, and has been since before life began. Where might it come from?",
+     "kid": "Draw your home and street. Where might natural radiation come from?",
+     "adult": false,
+     "parent": "This is a drawing, not a measurement. Nobody needs any instrument or any special material."
+    },
+    {
+     "id": "a4s2",
+     "mins": 10,
+     "do": "Add a small spark for each natural source: the soil and rocks, a granite counter, bricks, a banana or coconut water, the air, and the sky above. Write how each one gets its radioactive atoms.",
+     "say": "Which of these did you not expect? Why does a banana count?",
+     "kid": "Mark the natural sources. Write one line on each. Which surprised you?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is a banana slightly radioactive?",
+       "good": [
+        "It holds potassium, and a tiny share of potassium is unstable potassium-40."
+       ]
+      },
+      {
+       "q": "Is this a danger?",
+       "good": [
+        "The dose is tiny. Life has always lived with natural radiation."
+       ]
+      }
+     ],
+     "parent": "Do not taste, sniff or pick up soil or sand for this. The map is only a drawing.",
+     "think": "We live inside a gentle rain of radiation. What do you think a body has learnt to do about it?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The Reactor Debate: four days to hear every side",
+   "days": 4,
+   "mins": 80,
+   "context": "In this project you collect facts and views about nuclear power. Then you hold a family debate in which each person takes the side they did not choose.",
+   "materials": [
+    {
+     "item": "paper and pencils",
+     "qty": 1
+    },
+    {
+     "item": "a notebook for the debate",
+     "qty": 1
+    },
+    {
+     "item": "a grown-up or friend to talk to each day",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "List what you think and what you want to know."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Ask three people what they think and why."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Find facts to check each claim."
+    },
+    {
+     "day": 4,
+     "mins": 20,
+     "what": "Hold the debate and write a short note on what changed."
+    }
+   ],
+   "record": "Keep a table with three columns: Claim, Who says it, and What fact checks it.",
+   "setup": [
+    {
+     "art": "A notebook with two columns headed for and against.",
+     "caption": "1. Make two columns for and against in a notebook."
+    },
+    {
+     "art": "Three people talking round a table with a child writing.",
+     "caption": "2. Talk to three people and write down what each says."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Day 1. Write down what you think about nuclear power. List 3 reasons for it and 3 worries against it. Write what you want to find out.",
+     "say": "Do you think a nuclear power station is a good idea? What worries you?",
+     "kid": "Write what you think. List 3 reasons for and 3 worries against.",
+     "adult": false,
+     "parent": "Do not suggest an answer. Fukushima and Chernobyl, the bombs of 1945 and the fishing families of Idinthakarai are all part of the story.",
+     "wait": "Leave it until tomorrow"
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Day 2. Ask three people, such as a family member, a teacher and a neighbour, what they think and why. Write down their reasons, not just their answers.",
+     "say": "Why do they think so? Ask two questions of each person.",
+     "kid": "Ask three people what they think. Write their reasons.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did anyone have a reason you had not thought of?",
+       "good": [
+        "Good answers name a new reason."
+       ]
+      }
+     ],
+     "parent": "If you cannot talk to three people, read a short article or listen to a radio piece. Missed a day? Do the next step the day after.",
+     "wait": "Leave it until tomorrow"
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Day 3. Pick the three strongest claims from your table. Find one fact for or against each, from a book, a library or a trusted website. Write the source.",
+     "say": "How could you check this claim? Where would you look?",
+     "kid": "Pick three claims. Find one fact for each. Write where you found it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which claim was the hardest to check?",
+       "good": [
+        "Any honest answer is fine."
+       ]
+      }
+     ],
+     "wait": "Leave it until tomorrow"
+    },
+    {
+     "id": "p1s4",
+     "mins": 20,
+     "do": "Day 4. Hold a family debate. Each person takes the side that they did not choose. Give each a minute to speak. Then write a note: did anyone change their mind, and why?",
+     "say": "Say the best thing a person on the other side could say.",
+     "kid": "Speak for the side you did not choose. Write if anything changed.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What was the strongest point on the other side?",
+       "good": [
+        "Any fair answer shows you listened."
+       ]
+      }
+     ],
+     "parent": "There is no right answer to the debate. The aim is to say each side fairly. Real people disagree, among them physicists, doctors and the fishing families of Tamil Nadu.",
+     "think": "Can a thing be good or bad, or only the way it is used? How would you decide?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "c1",
+   "title": "The Hospital's Choice: pick a tracer by its half-life",
+   "mins": 35,
+   "context": "A hospital needs a short-lived isotope for a scan. This is a design problem: use what you know about half-lives, with your squares as a model, to choose one.",
+   "problem": "A scan needs an isotope that lasts long enough to take pictures for several hours, and is almost gone from the body within about two days. Choose the best of four isotopes and show your reasoning.",
+   "constraints": [
+    "The four isotopes have half-lives of 6 hours, 8 days, 5,730 years and 450 crore years.",
+    "Use only squares, paper and a pencil.",
+    "One shake of the squares stands for one half-life.",
+    "Show how much is left at the end of 2 days."
+   ],
+   "materials": [
+    "the 64 squares",
+    "paper and a pencil",
+    "a shoebox lid"
+   ],
+   "setup": [
+    {
+     "art": "A table with four labelled cards, each with a half-life, and a pile of squares for each one.",
+     "caption": "1. Write the four half-lives on cards."
+    },
+    {
+     "art": "A child counting squares left after each shake for the 6 hour isotope.",
+     "caption": "2. Work out how many half-lives fit in two days for each isotope."
+    }
+   ],
+   "flow": [
+    {
+     "id": "c1s1",
+     "mins": 10,
+     "do": "Write the four half-lives on cards. Work out how many half-lives fit in 2 days, which is 48 hours, for each one.",
+     "say": "For 6 hours, how many half-lives fit in 48 hours? And for 8 days?",
+     "kid": "Work out how many half-lives fit in 48 hours for each isotope.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many half-lives of 6 hours fit in 48 hours?",
+       "good": [
+        "8. 48 ÷ 6 = 8."
+       ]
+      }
+     ],
+     "parent": "For the 8-day isotope, 48 hours is only a quarter of a half-life. The other two have half-lives far longer than 2 days."
+    },
+    {
+     "id": "c1s2",
+     "mins": 15,
+     "do": "Use squares to model each. For 6 hours, 64 squares and 8 shakes. For 8 days, show that after 2 days nearly all are left. Write how much is left of each at 2 days.",
+     "say": "What fraction of each isotope is left after 2 days?",
+     "kid": "Model each one with squares. Write how much is left after 2 days.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How much of the 6 hour isotope is left after 2 days?",
+       "good": [
+        "About one 256th, because 8 halvings of 64 leaves under 1."
+       ]
+      },
+      {
+       "q": "Which isotope would you choose?",
+       "good": [
+        "The 6 hour one, because it lasts a few hours and is nearly gone in 2 days."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c1s3",
+     "mins": 10,
+     "do": "Say what might go wrong with each of the other three choices. Say what else a doctor might want to know.",
+     "say": "What would happen with the other three isotopes?",
+     "kid": "Say why each of the other three would be a bad choice.",
+     "adult": false,
+     "parent": "Technetium-99m has a half-life of about 6 hours and is used in hospital scans. It is often made in a small machine at the hospital.",
+     "think": "A 6-hour isotope must be made close to the hospital and used quickly. What would you do to get it there in time?"
+    }
+   ],
+   "general": [
+    "Choose the isotope whose half-life is about a few hours, so a scan is possible and little remains after two days.",
+    "Use a table to show the fraction left after each half-life."
+   ],
+   "creative": [
+    "Model a different job, such as a smoke alarm that must last for years, and choose a half-life for it.",
+    "Draw a cartoon of a patient and a short-lived tracer to explain your choice to a younger child."
+   ],
+   "your_turn": "Pick another job for an isotope, such as dating a rock or a smoke alarm, and say what half-life it needs. There is more than one good answer."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Hold the Chain: a team game to keep a chain reaction steady",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "You work together to keep a chain reaction steady for 8 rounds, using control rods. If the chain dies out or runs away, the team loses.",
+   "setup": [
+    {
+     "art": "A table with 30 neutron tokens, a die, four rod cards and a strip showing safe, too few and too many.",
+     "caption": "1. Put out the tokens, the die and the four rod cards."
+    },
+    {
+     "art": "A player pushing a rod card forward while another rolls the die and moves tokens.",
+     "caption": "2. Choose the rods. Then roll one die for each neutron."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "4 rod cards",
+     "items": [
+      "No rods in. A neutron causes a split on a roll of 3, 4, 5 or 6.",
+      "One rod in. A neutron causes a split on a roll of 4, 5 or 6.",
+      "Two rods in. A neutron causes a split on a roll of 5 or 6.",
+      "Three rods in. A neutron causes a split only on a roll of 6."
+     ]
+    },
+    {
+     "kind": "tokens",
+     "title": "Reactor strip: 8 spaces",
+     "items": [
+      "0 neutrons: the chain has died out. The team loses.",
+      "2 neutrons: safe, but low.",
+      "4 neutrons: safe.",
+      "6 neutrons: safe.",
+      "8 neutrons: safe.",
+      "10 neutrons: safe, but high.",
+      "12 neutrons: safe, but very high.",
+      "14 or more neutrons: runaway chain. The team loses."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each of the 8 rounds",
+     "items": [
+      "Round 1 to 8: write the neutrons at the start, the rods chosen, the splits and the neutrons at the end."
+     ]
+    }
+   ],
+   "rules": [
+    "The team starts with 4 neutron tokens in the reactor. Use 30 small tokens in all, such as paper squares.",
+    "Each round, the team chooses a rod card and puts it in front of the reactor. The team can talk about the choice, but only one card is played.",
+    "Then roll the die once for each neutron in the reactor. A roll that matches the rod card is a split. Count the splits.",
+    "Each split sends out 2 new neutrons. Put 2 tokens in the reactor for each split. All the old neutrons are used up. The new neutrons start the next round.",
+    "After each round, check the reactor strip. If the count is 0, or 14 or more, the team loses.",
+    "If the reactor is safe after 8 rounds, the team wins. Alone, play the same way and count how many rounds you survive."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 3,
+     "do": "Set out the cards and 4 neutron tokens, and keep the rest as spares. Pick one person to roll the die and one to move the tokens.",
+     "say": "Each neutron may split a nucleus. Two new neutrons come from each split.",
+     "kid": "Take 4 tokens. Read the four rod cards.",
+     "adult": false,
+     "parent": "With one player, do all the jobs. Roles for 4 players: rod chooser, die roller, token mover and safety officer."
+    },
+    {
+     "id": "g1s2",
+     "mins": 18,
+     "do": "Play 8 rounds. Choose a rod card, roll one die for each neutron, count the splits, and put 2 neutrons in for each split. Check the strip.",
+     "say": "Too few neutrons and the chain stops. Too many and it runs away. What will you choose?",
+     "kid": "Choose a rod card. Roll the die for each neutron. Count the splits. Check the strip.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "When would you push the rods in?",
+       "good": [
+        "When there are many neutrons, to slow the chain."
+       ]
+      },
+      {
+       "q": "When would you pull them out?",
+       "good": [
+        "When there are few neutrons, so the chain does not die."
+       ]
+      }
+     ],
+     "parent": "Good play is to pull the rods out when the count is low and push them in when it is high. You cannot see ahead, so the dice may still surprise you."
+    },
+    {
+     "id": "g1s3",
+     "mins": 4,
+     "do": "Say how this is like a real reactor. Say one thing that a real reactor can do that the game cannot.",
+     "say": "What did the control rods do? Why does a real reactor have to be held steady?",
+     "kid": "Say what the rods did. Say why a real reactor must stay steady.",
+     "adult": false,
+     "think": "In a real reactor the chain is slow and steady. What would happen if the chain ran away?"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Carbon-12 and carbon-14 are both carbon. What is different between them?",
+   "opts": [
+    "The number of protons",
+    "The number of electrons only",
+    "The number of neutrons"
+   ],
+   "a": 2,
+   "why": "The number of protons decides the element, so both are carbon. They are isotopes with 6 and 8 neutrons.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "One kind of radiation is stopped by a sheet of paper. Which one?",
+   "opts": [
+    "Alpha particles",
+    "Gamma rays",
+    "Beta particles"
+   ],
+   "a": 0,
+   "why": "Alpha particles are small, heavy clusters and are stopped by paper or skin. Beta needs thin aluminium, and gamma needs thick lead or concrete.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "What is a beta particle?",
+   "opts": [
+    "A cluster of two protons and two neutrons",
+    "A fast electron",
+    "Light of very high energy"
+   ],
+   "a": 1,
+   "why": "A beta particle is a fast electron thrown out when a neutron turns into a proton. The cluster is alpha, and the light is gamma.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Marie Curie tried uranium as metal, powder, wet, dry and hot. Only the amount of uranium mattered. What did she conclude?",
+   "opts": [
+    "The rays come from the lab",
+    "The rays come from the air",
+    "The rays come from inside the atom"
+   ],
+   "a": 2,
+   "why": "Nothing done from outside changed the rays, so they must come from within the atom. This was a bold claim in 1898.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A box starts with 64 squares and about half are removed each shake. About how many are left after 3 shakes?",
+   "opts": [
+    "About 8",
+    "About 16",
+    "About 24"
+   ],
+   "a": 0,
+   "why": "64 halved is 32, then 16, then 8.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says, 'Half the squares flip each shake, so I can tell which square flips next.' What is wrong?",
+   "opts": [
+    "Nothing, a friend can always tell",
+    "The rule is about the crowd and says nothing about one square",
+    "The squares are too light"
+   ],
+   "a": 1,
+   "why": "The half-and-half rule holds for the crowd. For one square, each shake is a chance of one half, so you cannot tell.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a banana slightly radioactive?",
+   "opts": [
+    "A tiny share of the potassium in it is unstable",
+    "Bananas are grown near rocks",
+    "Bananas are heated by the Sun"
+   ],
+   "a": 0,
+   "why": "Potassium is in food, and a very small share of all potassium is the unstable isotope potassium-40.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a dose of radiation always measured?",
+   "opts": [
+    "Radiation is always harmful at any dose",
+    "The dose is the same for everybody",
+    "Small damage is repaired, but a big dose can overwhelm repair"
+   ],
+   "a": 2,
+   "why": "Cells mend many breaks every day. Trouble comes when the damage outruns repair, which a very large dose in a short time can cause.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "What keeps a chain reaction going?",
+   "opts": [
+    "Heat from the Sun",
+    "Neutrons from one fission causing more fissions",
+    "The control rods"
+   ],
+   "a": 1,
+   "why": "Each split lets go of two or three neutrons, and they can split more nuclei. The rods are what slow the chain.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "What do control rods do in a reactor?",
+   "opts": [
+    "Make more neutrons",
+    "Cool the water directly",
+    "Soak up neutrons to slow the chain"
+   ],
+   "a": 2,
+   "why": "The rods are made of a material that soaks up neutrons. Sliding them in slows the chain and drawing them out speeds it up.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why does the Sun shine?",
+   "opts": [
+    "Hydrogen nuclei join into helium and a little mass becomes light",
+    "It burns hydrogen like a fire",
+    "Uranium splits in its core"
+   ],
+   "a": 0,
+   "why": "The Sun shines by fusion. The helium has a little less mass than the hydrogen that made it, and the missing mass comes out as light and heat.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a fair statement about nuclear power?",
+   "opts": [
+    "It is simply safe and has no cost",
+    "Reactors give smokeless power, but leave waste and can fail",
+    "It is simply too dangerous to be used at all"
+   ],
+   "a": 1,
+   "why": "Reactors give steady electricity with almost no smoke, and they also leave long-lived waste and can fail. People disagree about whether the benefits outweigh the costs.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Nuclei and half-lives (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what a nucleus is made of, the three kinds of radiation, and how half-lives and chance work.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "How many protons does every atom of carbon have?",
+     "opts": [
+      "8",
+      "6",
+      "12"
+     ],
+     "a": 1,
+     "why": "The number of protons names the element. Six protons is always carbon.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The number of protons decides which ____ an atom is.",
+     "a": [
+      "element"
+     ],
+     "why": "Six protons is carbon and ninety-two is uranium.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each kind of radiation by what stops it.",
+     "cats": [
+      "Stopped by paper",
+      "Stopped by thin aluminium",
+      "Needs thick lead or concrete"
+     ],
+     "items": [
+      [
+       "alpha particle",
+       "Stopped by paper"
+      ],
+      [
+       "beta particle",
+       "Stopped by thin aluminium"
+      ],
+      [
+       "gamma ray",
+       "Needs thick lead or concrete"
+      ]
+     ],
+     "a": "as given",
+     "why": "Alpha is heavy and slow. Beta is a fast, light electron. Gamma is light of very high energy and passes through much more.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Radioactivity is rare in the natural world.",
+     "a": false,
+     "why": "False. Rocks, soil, air, food and your own body all hold unstable nuclei. Life has always lived with this.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A box has 64 squares, and half are removed each shake. How many are left after 4 shakes?",
+     "a": "4",
+     "why": "64 → 32 → 16 → 8 → 4.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of a chain reaction in order.",
+     "a": [
+      "A neutron hits a uranium nucleus",
+      "The nucleus splits and gives out energy",
+      "The split lets go of two or three neutrons",
+      "Those neutrons split more nuclei"
+     ],
+     "why": "A neutron starts the split. The split lets go of neutrons, which cause more splits.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each scientist to what they did.",
+     "pairs": [
+      [
+       "Henri Becquerel",
+       "found that uranium darkened a plate in a drawer"
+      ],
+      [
+       "Marie Curie",
+       "showed that the rays come from inside the atom"
+      ],
+      [
+       "Ernest Rutherford and Frederick Soddy",
+       "showed that one element turns into another"
+      ],
+      [
+       "Lise Meitner",
+       "explained that a uranium nucleus had split"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each step in the story added a piece of the idea.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why can nobody say which square flips next, though about half will?",
+     "lines": 3,
+     "a": "Each square has a chance of one half each shake, so one square cannot be predicted. For a big crowd the chances add up to a steady pattern.",
+     "why": "A strong answer separates one square from the crowd.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a carbon-12 nucleus with 6 protons and 6 neutrons in two colours.",
+     "a": "A cluster of 6 balls in one colour and 6 in another, with a key saying which is a proton and which a neutron.",
+     "why": "Carbon-12 has 6 protons and 6 neutrons.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which gives a person more radiation in a year, on average?",
+     "opts": [
+      "Natural sources such as rocks, air, food and space",
+      "A chest X-ray",
+      "They give the same"
+     ],
+     "a": 0,
+     "why": "The world average from natural sources is about 2.4 millisieverts a year. A chest X-ray gives about 0.1 millisievert or less.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Food treated with gamma rays becomes radioactive.",
+     "a": false,
+     "why": "False. The rays pass through and kill microbes. The food does not become radioactive.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Should we build more nuclear power stations?",
+     "views": [
+      {
+       "who": "James Hansen, a climate scientist",
+       "says": "Reactors make steady electricity without smoke, so they help to cut the gases that heat the planet."
+      },
+      {
+       "who": "The fishing families of Idinthakarai",
+       "says": "We fear for the sea and for our safety, and for what the reactors leave behind."
+      }
+     ],
+     "ask": "Which view do you find more convincing? What facts would you want first?",
+     "a": "Answers vary. No view is marked right, because people still disagree. A strong answer weighs a benefit against a cost with a reason.",
+     "why": "Both views use real concerns. Weighing smoke against waste and risk takes values as well as facts.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is not a kind of radiation: an alpha particle, a beta particle, a gamma ray or a Geiger counter?",
+     "a": "A Geiger counter, because it is a detector. The other three are radiation.",
+     "why": "A Geiger counter detects radiation by clicking. It is not radiation itself.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "What does fusion do?",
+     "opts": [
+      "Splits a heavy nucleus in two",
+      "Turns a neutron into a proton",
+      "Joins light nuclei into a heavier one"
+     ],
+     "a": 2,
+     "why": "Fusion joins light nuclei and gives out energy. The Sun shines by fusion. Splitting a heavy nucleus is fission.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Marie Curie found that pitchblende gave stronger rays than its uranium could explain. What did she guess, and what did she do?",
+     "lines": 3,
+     "a": "She guessed that it held other unknown elements. With Pierre she found polonium and radium.",
+     "why": "A strong answer links a puzzle in the measurements to a guess that could be tested.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Decay, dose and dating (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use half-lives, to compare doses and to weigh evidence about what small doses do.",
+   "items": [
+    {
+     "t": "count",
+     "p": "Iodine-131 has a half-life of 8 days. What fraction is left after 24 days? Give a fraction.",
+     "a": "1/8",
+     "why": "24 days is 3 half-lives. Half, then a quarter, then an eighth.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Technetium-99m has a half-life of 6 hours. After 24 hours, 1 part in ____ is left.",
+     "a": [
+      "16"
+     ],
+     "why": "24 hours is 4 half-lives. 2 × 2 × 2 × 2 = 16.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A piece of charcoal has one quarter of the usual carbon-14. The half-life is 5,730 years. About how old is it?",
+     "opts": [
+      "About 5,730 years",
+      "About 22,920 years",
+      "About 11,460 years"
+     ],
+     "a": 2,
+     "why": "One quarter is 2 half-lives. 2 × 5,730 = 11,460 years.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Heating a radioactive sample makes it change faster.",
+     "a": false,
+     "why": "False. Half-lives do not change with heat, pressure or chemistry. This is why they make good clocks.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each source of radiation as natural or made by people.",
+     "cats": [
+      "Natural",
+      "Made by people"
+     ],
+     "items": [
+      [
+       "radon from rock",
+       "Natural"
+      ],
+      [
+       "cosmic rays from space",
+       "Natural"
+      ],
+      [
+       "potassium in a banana",
+       "Natural"
+      ],
+      [
+       "a chest X-ray",
+       "Made by people"
+      ],
+      [
+       "a cancer treatment beam",
+       "Made by people"
+      ]
+     ],
+     "a": "as given",
+     "why": "Radon, cosmic rays and potassium are all around us. X-rays and treatment beams are made by machines.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each change to what it does.",
+     "pairs": [
+      [
+       "alpha decay",
+       "the nucleus loses 2 protons and 2 neutrons"
+      ],
+      [
+       "beta decay",
+       "a neutron becomes a proton and an electron flies out"
+      ],
+      [
+       "gamma ray",
+       "carries energy away as very high-energy light"
+      ],
+      [
+       "fission",
+       "a heavy nucleus splits in two"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each is a different kind of change of a nucleus.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these isotopes in order of half-life, from the shortest.",
+     "a": [
+      "Technetium-99m, 6 hours",
+      "Iodine-131, 8 days",
+      "Carbon-14, 5,730 years",
+      "Uranium-238, 450 crore years"
+     ],
+     "why": "The half-lives run from 6 hours to 450 crore years.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why would a hospital choose an isotope with a half-life of 6 hours and not 5,730 years?",
+     "lines": 3,
+     "a": "A 6 hour isotope lasts long enough for a scan and is nearly gone from the body in two days. One with a half-life of 5,730 years would stay in the body.",
+     "why": "A strong answer links the half-life to how long the isotope stays in the body.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph of squares left after each shake: 64, 32, 16, 8, 4.",
+     "a": "Shakes across and squares left up, five points falling in a smooth curve, each about half the one before.",
+     "why": "Each shake halves the crowd, so the curve falls steeply at first and flattens.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is a very small dose of radiation harmful?",
+     "views": [
+      {
+       "who": "The United States National Academy of Sciences, 2006",
+       "says": "Risk falls in a straight line with dose, so even a tiny dose carries some risk."
+      },
+      {
+       "who": "Researchers on hormesis, such as Edward Calabrese",
+       "says": "Below some level the body's repair copes, and tiny doses may even strengthen repair."
+      }
+     ],
+     "ask": "Which view would you test? What would you measure?",
+     "a": "Answers vary. No view is marked right, because scientists still disagree. A strong answer names a measurement.",
+     "why": "Both views reason downward from high-dose evidence. At tiny doses the effects are too small to measure directly.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A uranium nucleus has 92 protons. It throws out an alpha particle. How many protons does it have now?",
+     "opts": [
+      "91",
+      "90",
+      "94"
+     ],
+     "a": 1,
+     "why": "An alpha particle carries away 2 protons, so 92 − 2 = 90, which is thorium.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which gives more energy for each atom: burning coal or a change in a nucleus?",
+     "opts": [
+      "A change in a nucleus, by millions of times",
+      "Burning coal",
+      "They are about the same"
+     ],
+     "a": 0,
+     "why": "A coal fire rearranges electrons at the edge of atoms. A nuclear change rearranges the nucleus, where the forces are far stronger.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Marie Curie and Pierre Curie found polonium and radium in pitchblende.",
+     "a": true,
+     "why": "True. They found that pitchblende gave stronger rays than its uranium explained, and they separated two new elements.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A split gives 3 neutrons, and each causes a split. Round 1 has 1 split. How many in round 4?",
+     "a": "27",
+     "why": "Round 1: 1. Round 2: 3. Round 3: 9. Round 4: 27.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A reactor engineer and a fishing family both talk about safety. What would you want to know from each?",
+     "lines": 3,
+     "a": "From the engineer: how often reactors fail and what the waste plan is. From the family: what they fear for the sea and who will listen.",
+     "why": "A strong answer asks for facts and also for the concerns of the people affected.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Fair views and hard questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to weigh chance and order, credit and conscience, and what is still argued about nuclei.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Two uranium-238 nuclei are alike. One changes today and the other lasts 500 crore years. What does the box of squares show?",
+     "opts": [
+      "The chance for one is unknowable, but the crowd keeps exact time",
+      "Each nucleus has a timer",
+      "The nuclei can be told apart"
+     ],
+     "a": 0,
+     "why": "For one nucleus there is only a chance. For crores of nuclei the share that changes is very steady.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Einstein believed that the chance in a nucleus's change was basic to nature.",
+     "a": false,
+     "why": "False. Einstein thought there might be hidden causes. Most physicists since the 1920s think the chance is basic, and tests of Bell's idea support them.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "When 1 kilogram of uranium-235 splits completely, about ____ gram of mass disappears.",
+     "a": [
+      "1"
+     ],
+     "why": "The missing mass of about one gram becomes energy. It equals the energy of burning nearly 3,000 tonnes of coal.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why did Lise Meitner's work matter in 1938?",
+     "opts": [
+      "She built the first reactor",
+      "She found radium",
+      "She saw the nucleus had split and worked out the energy"
+     ],
+     "a": 2,
+     "why": "Meitner and Otto Frisch saw that the uranium nucleus had wobbled like a drop and split, and she worked out the energy.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is not a nuclear change: radioactive decay, fission, fusion or burning coal?",
+     "a": "Burning coal, because it rearranges electrons and not the nucleus.",
+     "why": "The other three change a nucleus. Burning coal is a chemical change.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Why can a high dose in one day make a person ill, while the same total over a year may not?",
+     "lines": 3,
+     "a": "Cells mend damage all the time. A high dose in a day can overwhelm the repair, but the same total spread out may be mended as it comes.",
+     "why": "A strong answer says the body's repair can keep up with small doses.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement into fission or fusion.",
+     "cats": [
+      "Fission",
+      "Fusion"
+     ],
+     "items": [
+      [
+       "joins light nuclei",
+       "Fusion"
+      ],
+      [
+       "splits a heavy nucleus",
+       "Fission"
+      ],
+      [
+       "powers the Sun",
+       "Fusion"
+      ],
+      [
+       "powers a reactor at Kudankulam",
+       "Fission"
+      ]
+     ],
+     "a": "as given",
+     "why": "A reactor splits uranium. The Sun joins hydrogen into helium.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each person to what they did.",
+     "pairs": [
+      [
+       "Harriet Brooks",
+       "helped to show that a radioactive element gives a new substance"
+      ],
+      [
+       "Ida Noddack",
+       "suggested in 1934 that a nucleus might break into big pieces"
+      ],
+      [
+       "Cecilia Payne",
+       "showed in 1925 that stars are mostly hydrogen and helium"
+      ],
+      [
+       "Leona Woods",
+       "built the neutron detectors for the first reactor"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each did important work that was ignored or credited to others for a time.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Where should used reactor fuel go?",
+     "views": [
+      {
+       "who": "Engineers who built the deep store in Finland",
+       "says": "Deep, solid rock has stayed stable for crores of years and can hold the waste safely."
+      },
+      {
+       "who": "People who question long storage",
+       "says": "No nation or language has lasted as long as the waste stays dangerous, and future people cannot agree to it."
+      }
+     ],
+     "ask": "Which view do you find more convincing? What would you want to know?",
+     "a": "Answers vary. No view is marked right, because people disagree. A strong answer uses a fact from each.",
+     "why": "Both views are real. One is about the rock and the other is about people across time.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "With only 8 squares, why does the count after one shake scatter more than with 64?",
+     "lines": 3,
+     "a": "A small crowd has fewer chances to average out, so a few lucky tips make a big difference to the share.",
+     "why": "A strong answer says the bigger the crowd, the steadier the share.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Fusion in stars releases energy when it makes elements heavier than iron.",
+     "a": false,
+     "why": "False. Joining nuclei lighter than iron releases energy. Beyond iron it takes energy, so heavier elements need violent events.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "The half-life is 8 days. After how many days is less than 1 part in 1,000 left? Use 10 half-lives.",
+     "a": "80",
+     "why": "10 half-lives = 80 days. 2 multiplied by itself 10 times is 1,024, so about 1 part in 1,000 is left.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why do hospital workers stand behind shields?",
+     "opts": [
+      "Radiation is always harmless",
+      "To keep their dose low, because radiation can damage cells",
+      "To stop the machine overheating"
+     ],
+     "a": 1,
+     "why": "A shield lowers the dose they take in. Small doses are usually mended, but the dose adds up over a working life.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw the Sun's core with hydrogen going in and helium and light coming out.",
+     "a": "Four small hydrogen nuclei joining into one helium nucleus, with rays of light leaving. A note says a little mass is lost.",
+     "why": "Fusion joins light nuclei. The helium has a little less mass, and the missing mass becomes light.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Lise Meitner refused to work on the bomb. Say what you would do in her place, and why.",
+     "lines": 3,
+     "a": "Answers vary. A strong answer gives a reason, names what is at stake, and says what would change the view.",
+     "why": "There is no single answer. A good one weighs duty to the truth, to others and to the people a discovery may harm.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Iodine-131 has a half-life of 8 days. Make a table of how much is left after 8, 16, 24, 32, 40, 48 and 56 days, starting with 1. After how many days is less than one part in 100 left?",
+   "answer": "1/2, 1/4, 1/8, 1/16, 1/32, 1/64, 1/128. After 56 days, which is 7 half-lives, less than 1 part in 100 is left.",
+   "explain": "Each half-life halves what is left. 1/64 is a little more than 1/100, and 1/128 is less. 7 × 8 = 56 days.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L4",
+   "how": "e1",
+   "context": "This problem uses the same halving as the paper squares in the first test.",
+   "why_maths": "Repeated halving is a pattern of fractions. You can only find how long a sample takes to fall below a certain share by following the pattern step by step."
+  },
+  {
+   "problem": "A piece of charcoal has one eighth of the carbon-14 that a living tree has. The half-life of carbon-14 is 5,730 years. How old is the charcoal?",
+   "answer": "3 half-lives, so 3 × 5,730 = 17,190 years.",
+   "explain": "One eighth is half of a half of a half. That is 3 halvings. Each halving takes 5,730 years.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L4",
+   "how": "a3",
+   "context": "This problem works backwards from what is left to the age, as in the How Old Is the Pile activity.",
+   "why_maths": "Counting how many halvings give a fraction tells how long has passed. Dating is repeated halving in reverse."
+  }
+ ],
+ "applications": [
+  "Hospitals use a short-lived isotope, technetium-99m, to see inside the body. A very small amount is given to a patient, and a camera outside the body follows its gamma rays. Its half-life is about 6 hours, so most of it is gone within two days. Ask a doctor or read a hospital leaflet to see which scans use it.",
+  "Cancer hospitals in India use machines with the isotope cobalt-60 to aim a beam of gamma rays at a tumour. The beam is shaped so that it spares the tissue around it. India builds its own machines of this kind.",
+  "Hospital workers who use X-ray machines wear a small badge that records the radiation they take in. Each month the badge is read, and their dose is kept far below the limit. A shield and a step back lower the dose too.",
+  "Carbon dating told archaeologists that charcoal from Keezhadi, near Madurai, is about 2,600 years old. A once-living thing stops taking in new carbon when it dies, so the share of carbon-14 left tells its age.",
+  "Many smoke alarms hold a speck of americium-241. Smoke blocks its alpha particles and sets off the alarm. Never open a smoke alarm. The speck is sealed inside for safety."
+ ],
+ "spotted": [
+  {
+   "text": "Look at the smoke alarm on a ceiling in a hospital, a hotel or a flat. Do not touch it or open it. Notice the small label. Many alarms hold a speck of a sealed radioactive isotope.",
+   "art": "A round smoke alarm on a ceiling with a small label."
+  },
+  {
+   "text": "Peel a banana and notice the soft fruit. It holds potassium. A tiny share of potassium is unstable, so a banana is very slightly radioactive. Notice that this is normal and harmless.",
+   "art": "A peeled banana beside a small spark drawn inside it."
+  },
+  {
+   "text": "Look for a granite counter or a brick wall in your home or school. Notice that rocks and bricks hold tiny amounts of uranium and thorium, as every rock does.",
+   "art": "A granite counter and a brick wall with a small spark drawn inside each."
+  },
+  {
+   "text": "At a hospital or X-ray centre, look for the sign with the three-bladed radiation symbol. Notice the lead shield or the lead apron.",
+   "art": "A door with the radiation sign and a lead apron on a hook."
+  },
+  {
+   "text": "On a bright day, feel the heat of sunlight on your hand. Never look at the Sun. Notice that this heat left the Sun 8 minutes ago, and began as fusion.",
+   "art": "A hand held in a patch of sunlight with a window frame."
+  }
+ ],
+ "ask_kids": [
+  "You watch one square in the box. Can you tell if it will flip on the next shake? What can you tell about the whole crowd?",
+  "Everything around you, including you, has tiny amounts of unstable atoms. Is that frightening, or normal? What makes you think so?",
+  "If a rule is perfect for a crowd and useless for one member, is it still a law of nature?",
+  "Marie Curie's work helped people with cancer and also harmed her own health. How would you decide if knowledge is good or bad?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the uranium atom go to the doctor?",
+   "a": "It was feeling a little unstable."
+  },
+  {
+   "j": "What did the proton say to the neutron?",
+   "a": "'You are so negative.' The neutron said, 'No, I am neutral.'"
+  },
+  {
+   "j": "Why can you never trust an atom?",
+   "a": "They make up everything."
+  },
+  {
+   "j": "What did the half-life say to the scientist?",
+   "a": "'Come back in a while, I will be half the problem.'"
+  },
+  {
+   "j": "Why did the paper square lose the race?",
+   "a": "It kept getting halved at every turn."
+  },
+  {
+   "j": "What did the banana say to the Geiger counter?",
+   "a": "'Click all you like, I am only a little radioactive.'"
+  },
+  {
+   "j": "Why is the Sun the best power station?",
+   "a": "It has been running for 460 crore years without a single power cut."
+  },
+  {
+   "j": "What is a nuclear reactor's favourite game?",
+   "a": "Hold the chain, with no rod left behind."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What are the two kinds of particle in the nucleus of an atom?",
+   "a": "Protons and neutrons."
+  },
+  {
+   "q": "What do we call atoms of one element that have different numbers of neutrons?",
+   "a": "Isotopes."
+  },
+  {
+   "q": "What do we call the change of an unstable nucleus, with rays given out?",
+   "a": "Radioactivity."
+  },
+  {
+   "q": "If half of 64 squares go, how many are left?",
+   "a": "32."
+  },
+  {
+   "q": "Name two places natural radiation comes from.",
+   "a": "Rocks and soil, the air, food, outer space and our own bodies."
+  },
+  {
+   "q": "What is the energy of the Sun made by?",
+   "a": "Fusion, the joining of hydrogen nuclei into helium."
+  }
+ ],
+ "warm": {
+  "words": [
+   "ATOMS",
+   "HALVE",
+   "SPLIT",
+   "CHAIN",
+   "RAYS"
+  ],
+  "quiz": [
+   [
+    "At the middle of every atom sits a tiny, heavy part.",
+    true,
+    "It is called the nucleus, and it holds protons and neutrons."
+   ],
+   [
+    "Radioactivity is found only in nuclear power stations.",
+    false,
+    "Rocks, soil, food and our own bodies all contain unstable nuclei."
+   ],
+   [
+    "After one half-life, half of the unstable nuclei have changed.",
+    true,
+    "After one half-life, half remain. After two, a quarter."
+   ],
+   [
+    "Heating a radioactive sample changes its half-life.",
+    false,
+    "Half-lives do not change with heat or pressure."
+   ],
+   [
+    "Fission joins light nuclei together.",
+    false,
+    "Fission splits a heavy nucleus. Fusion joins light nuclei."
+   ],
+   [
+    "The Sun shines by fusion.",
+    true,
+    "Hydrogen nuclei join into helium and give out light."
+   ],
+   [
+    "A Geiger counter gives out radiation.",
+    false,
+    "It detects radiation and clicks."
+   ],
+   [
+    "The rays from uranium depend only on how much uranium there is.",
+    true,
+    "Marie Curie found that heating, wetting or mixing it changed nothing."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "buy": [
+  {
+   "id": "b-card",
+   "item": "A pack of stiff white card or index cards",
+   "kind": "material",
+   "why": "For cutting the 64 squares for Half and Half Again. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=index+cards+white+pack",
+   "used_in": [
+    "e1",
+    "e2",
+    "a3",
+    "c1"
+   ],
+   "plan": "Thin card from a cereal box, cut into squares, also works."
+  },
+  {
+   "id": "b-scissors",
+   "item": "Child-safe scissors",
+   "kind": "tool",
+   "why": "For cutting the squares. A grown-up uses sharp scissors for thick card. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=kids+safety+scissors",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Ask a grown-up to cut a stack of paper with their scissors."
+  },
+  {
+   "id": "b-clay",
+   "item": "Coloured modelling clay or play dough",
+   "kind": "material",
+   "why": "For the Isotope Beads models. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=modelling+clay+colours+kids",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Coloured beads, or dough made with atta and food colour."
+  },
+  {
+   "id": "b-dice",
+   "item": "A six-sided die",
+   "kind": "material",
+   "why": "For the Hold the Chain game. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=dice+six+sided",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Use a die from a board game or a ludo set."
+  },
+  {
+   "id": "b-notebook",
+   "item": "A notebook for the debate",
+   "kind": "material",
+   "why": "For the four days of the Reactor Debate. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=notebook+ruled+kids",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Folded sheets of paper stapled together."
+  },
+  {
+   "id": "b-markers",
+   "item": "Coloured markers or pencils",
+   "kind": "material",
+   "why": "For marking the squares and drawing the maps. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=colour+pencils+set",
+   "used_in": [
+    "a1",
+    "a2",
+    "a4"
+   ],
+   "plan": "Any pencil and pen."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing of the game cards and score sheet",
+   "kind": "printing",
+   "why": "For Hold the Chain. About 2 pages at ₹2 to ₹5 each at any stationery shop.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the four rod cards by hand on cut-up cardboard."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Radioactivity and half-life explained",
+   "channel": "a physics channel for schools",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 6,
+   "why": "To see half-life shown as a curve falling by half each time, with no radioactive material in the room.",
+   "check": "A person must find an accurate, calm explainer on radioactivity and half-life and preview it."
+  },
+  {
+   "title": "Lise Meitner and the discovery of fission",
+   "channel": "a science history channel",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 7,
+   "why": "To hear the story of the walk in the snow and how credit was given.",
+   "check": "A person must find a careful film on Lise Meitner and preview it."
+  },
+  {
+   "title": "How the Sun shines: nuclear fusion",
+   "channel": "an astronomy channel for schools",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 5,
+   "why": "To see hydrogen joining into helium in the Sun's core.",
+   "check": "A person must find a short, accurate explainer on solar fusion and preview it."
+  }
+ ],
+ "links": [],
+ "song": {
+  "topic_level": "sci.the-very-small.L4",
+  "title": "Inside the Very Small",
+  "note": "Topic-level song"
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a4"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "e2",
+   "a3",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "a4",
+   "c1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

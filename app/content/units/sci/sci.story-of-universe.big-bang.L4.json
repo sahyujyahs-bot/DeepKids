@@ -688,7 +688,2310 @@
    "Weinberg's remark in The First Three Minutes"
   ],
   "flashcard_words": [
-   "Universe", "Billion", "Crore", "Galaxy", "Big Bang theory", "Expansion", "Light-year", "Speed", "Temperature", "Absolute zero", "Atom", "Nucleus", "Proton", "Neutron", "Electron", "Hydrogen", "Helium", "Deuterium", "Lithium", "Spectrum", "Photon", "Microwave", "Cosmic microwave background", "Satellite", "Sound wave", "Star", "Quasar", "Radio telescope", "Steady State theory", "Singularity", "Inflation", "Quantum physics", "Antimatter", "Neutrino", "Kalpa"
+   "Universe",
+   "Billion",
+   "Crore",
+   "Galaxy",
+   "Big Bang theory",
+   "Expansion",
+   "Light-year",
+   "Speed",
+   "Temperature",
+   "Absolute zero",
+   "Atom",
+   "Nucleus",
+   "Proton",
+   "Neutron",
+   "Electron",
+   "Hydrogen",
+   "Helium",
+   "Deuterium",
+   "Lithium",
+   "Spectrum",
+   "Photon",
+   "Microwave",
+   "Cosmic microwave background",
+   "Satellite",
+   "Sound wave",
+   "Star",
+   "Quasar",
+   "Radio telescope",
+   "Steady State theory",
+   "Singularity",
+   "Inflation",
+   "Quantum physics",
+   "Antimatter",
+   "Neutrino",
+   "Kalpa"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Universe",
+   "meaning": "Everything that exists: all of space and time, and all the matter and light in them. Science has no final definition of the whole.",
+   "example": "The Earth, the Sun, every galaxy and the space between them are all part of the universe.",
+   "art": "A tiny Earth inside a huge scatter of galaxies, with the words everything there is."
+  },
+  {
+   "term": "Billion",
+   "meaning": "A thousand million. A billion is a hundred crore.",
+   "example": "13.8 billion years is 1,380 crore years.",
+   "art": "A strip of ten blocks with each block labelled ten crore, adding up to one billion."
+  },
+  {
+   "term": "Crore",
+   "meaning": "A hundred lakh, or ten million. We write it as 1,00,00,000.",
+   "example": "A film that earns 50 crore rupees has earned 50 times ten million.",
+   "art": "A large pile of coins labelled one crore with a small pile labelled one lakh beside it."
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge family of stars, gas and dust held together by gravity.",
+   "example": "Our home galaxy is the Milky Way, with hundreds of thousands of crores of stars.",
+   "art": "A spiral of stars with an arrow marking where the Sun is."
+  },
+  {
+   "term": "Big Bang theory",
+   "meaning": "The tested history that the visible universe was once packed closely and very hot, and has been expanding and cooling for about 13.8 billion years.",
+   "example": "The Big Bang theory explains why far galaxies are moving apart and why a faint glow comes from every direction.",
+   "art": "A timeline from a hot orange glow on the left to dark space with galaxies on the right."
+  },
+  {
+   "term": "Expansion",
+   "meaning": "The growing of the distances between far-apart galaxies. It is not a blast from one place.",
+   "example": "The gap between two far galaxy groups is slowly widening, as dots on a balloon move apart when the balloon is blown up.",
+   "art": "Dots on a strip with the gaps between them growing."
+  },
+  {
+   "term": "Light-year",
+   "meaning": "The distance that light travels in one year, about 9.5 lakh crore kilometres.",
+   "example": "The nearest star after the Sun is about 4.2 light-years away.",
+   "art": "A beam of light crossing a dark sky between the Sun and a star."
+  },
+  {
+   "term": "Speed",
+   "meaning": "How far something moves in each second, minute or hour.",
+   "example": "A bus that covers 60 kilometres in 2 hours has a speed of 30 kilometres per hour.",
+   "art": "A bus and a clock with the sum 60 divided by 2."
+  },
+  {
+   "term": "Temperature",
+   "meaning": "A measure of how fast the tiny particles of something are moving, on average. Faster particles mean a higher temperature.",
+   "example": "Hot tea has a higher temperature than cool water, because its particles move faster.",
+   "art": "Two cups with fast and slow arrows on their particles."
+  },
+  {
+   "term": "Absolute zero",
+   "meaning": "The lowest temperature there can be, about minus 273 degrees Celsius. Today space is only about 2.7 degrees above it.",
+   "example": "A freezer is warm compared with absolute zero.",
+   "art": "A thermometer going down to a bottom line labelled the lowest possible."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The tiny building block of everything you can touch. It has a centre called a nucleus, with electrons around it.",
+   "example": "A single drop of water holds more than a thousand million million million atoms.",
+   "art": "A tiny dot of a nucleus with three smaller dots circling it."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The tiny centre of an atom, made of protons and neutrons.",
+   "example": "The nucleus of a hydrogen atom is a single proton.",
+   "art": "The centre of an atom with a bunch of protons and neutrons."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny particle in the nucleus of an atom. A hydrogen nucleus is one proton.",
+   "example": "Every hydrogen atom in your body has one proton in its centre.",
+   "art": "A single round particle marked with a plus sign."
+  },
+  {
+   "term": "Neutron",
+   "meaning": "A tiny particle in the nucleus of an atom, with no electric charge.",
+   "example": "A helium nucleus has two protons and two neutrons.",
+   "art": "Two plus-marked balls and two plain balls stuck together."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very light particle that moves around the nucleus of an atom. It carries a small negative electric charge.",
+   "example": "In the hot early universe, electrons flew loose until the atoms formed.",
+   "art": "A small dot circling a nucleus, and another dot flying free."
+  },
+  {
+   "term": "Hydrogen",
+   "meaning": "The lightest atom, with one proton and one electron. About three-quarters of the atoms in the universe are hydrogen, made in the first minutes.",
+   "example": "Water is made of hydrogen and oxygen, so the hydrogen in your tumbler is crores of years old.",
+   "art": "A water molecule with its two hydrogen atoms highlighted."
+  },
+  {
+   "term": "Helium",
+   "meaning": "The second lightest atom, with two protons and two neutrons in its nucleus. About one quarter of the universe's ordinary matter by weight is helium.",
+   "example": "A party balloon floats because it is filled with helium, which is lighter than air.",
+   "art": "A helium atom with its two protons, two neutrons and two electrons."
+  },
+  {
+   "term": "Deuterium",
+   "meaning": "A heavier kind of hydrogen whose nucleus has a proton and a neutron.",
+   "example": "About one hydrogen atom in 40,000 in old gas clouds is deuterium.",
+   "art": "A hydrogen nucleus with a proton and a neutron side by side."
+  },
+  {
+   "term": "Lithium",
+   "meaning": "The third lightest atom. The Big Bang sums predict about three times more of it than old stars are found to have.",
+   "example": "Lithium is a light metal used in the batteries of many phones.",
+   "art": "A lithium atom drawn as a small nucleus with three electrons."
+  },
+  {
+   "term": "Spectrum",
+   "meaning": "The colours that make up a beam of light, spread out into a band, like a rainbow. A star's spectrum has dark lines that tell what it is made of.",
+   "example": "A prism spreads sunlight into a spectrum of colours.",
+   "art": "A prism making a rainbow band with a few dark lines marked."
+  },
+  {
+   "term": "Photon",
+   "meaning": "The smallest packet of light.",
+   "example": "About 400 photons of the oldest light are in every cubic centimetre of space.",
+   "art": "A tiny wavy packet of light with an arrow showing its path."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "A kind of light with waves longer than visible light, which our eyes cannot see.",
+   "example": "The oldest light in the universe now arrives as microwaves.",
+   "art": "A wave of long wavelength beside a wave of visible light."
+  },
+  {
+   "term": "Cosmic microwave background",
+   "meaning": "The faint light left from the time the first atoms formed. It comes from every direction as microwaves.",
+   "example": "Penzias and Wilson found it as a faint hiss in a radio antenna.",
+   "art": "A sky with a faint glow all round it, labelled the oldest light."
+  },
+  {
+   "term": "Satellite",
+   "meaning": "A machine that goes round the Earth or another body, usually carrying instruments.",
+   "example": "COBE was a satellite that measured the oldest light.",
+   "art": "A satellite with panels going round a small Earth."
+  },
+  {
+   "term": "Sound wave",
+   "meaning": "A moving squeeze and stretch of the air or another material, which the ear hears as sound.",
+   "example": "A clap makes a sound wave that spreads outwards.",
+   "art": "A ripple of squeezed and stretched air spreading from a clap."
+  },
+  {
+   "term": "Star",
+   "meaning": "A huge ball of hot gas that makes its own light. The Sun is a star.",
+   "example": "Stars make the heavier atoms like carbon and oxygen deep inside themselves.",
+   "art": "A bright ball with rays and a smaller Earth beside it."
+  },
+  {
+   "term": "Quasar",
+   "meaning": "An extremely bright centre of a young galaxy, powered by a black hole. Quasars are much more common very far away, which means long ago.",
+   "example": "Quasars were found in 1963 by radio astronomers.",
+   "art": "A bright point of light at the centre of a faint galaxy."
+  },
+  {
+   "term": "Radio telescope",
+   "meaning": "A telescope that collects radio waves from space instead of visible light.",
+   "example": "The Ooty Radio Telescope in the Nilgiris is 530 metres long.",
+   "art": "A long curved dish lying along a hillside."
+  },
+  {
+   "term": "Steady State theory",
+   "meaning": "A rival idea from 1948 that the universe always looks the same, with new matter appearing in the gaps as the galaxies move apart. It had no beginning.",
+   "example": "The Steady State theory said the far universe should look just like the near universe.",
+   "art": "A universe that looks the same at every age, with new dots appearing in the gaps."
+  },
+  {
+   "term": "Singularity",
+   "meaning": "The point where the sums of a theory give endless numbers. It means the theory has stopped working there.",
+   "example": "Counting back, the Big Bang sums give an endless temperature, which is a singularity.",
+   "art": "A graph rising straight up off the top of the page."
+  },
+  {
+   "term": "Inflation",
+   "meaning": "A proposed burst of extremely fast growth in the first tiny fraction of a second. It has not been confirmed, and some of its founders now doubt it.",
+   "example": "Inflation would explain why opposite sides of the sky have the same temperature.",
+   "art": "A small patch growing very quickly into a huge space."
+  },
+  {
+   "term": "Quantum physics",
+   "meaning": "The physics of the very small, such as atoms and light. It has strange rules and has passed many tests.",
+   "example": "Quantum physics explains why atoms are stable and how a phone's chip works.",
+   "art": "An atom with a fuzzy cloud of an electron around it."
+  },
+  {
+   "term": "Antimatter",
+   "meaning": "Matter with the opposite electric charge from ordinary particles. When a particle meets its antiparticle, both turn into light.",
+   "example": "Nobody knows why there was a little more matter than antimatter in the early universe.",
+   "art": "Two matching particles meeting in a flash of light."
+  },
+  {
+   "term": "Neutrino",
+   "meaning": "A very light particle that passes through almost everything, including you. There are three kinds that we know of.",
+   "example": "Crores of crores of neutrinos from the Sun pass through your body every second.",
+   "art": "A tiny dot passing straight through a person."
+  },
+  {
+   "term": "Kalpa",
+   "meaning": "In old Indian reckoning, one day of Brahma, which lasts 432 crore years. It comes from a calendar system and not from a measurement.",
+   "example": "The kalpa is a counting of time in the Puranas.",
+   "art": "A great wheel of time with the number 432 crore years in its centre."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word scientists use for a number they can calculate, which stays the same through every change. Science has no final answer yet to what energy is.",
+   "example": "A moving cricket ball, a hot cup of tea and a stretched elastic all have energy, in different forms.",
+   "art": "A cricket ball, a hot cup and a stretched elastic band joined by the word energy."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The length of one wave of light, from one crest to the next. It sets the colour of visible light.",
+   "example": "Red light has a longer wavelength than blue light, and microwaves are longer still.",
+   "art": "A wavy line with one wave marked from crest to crest, in red and blue."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Stretching Band Clock: when were all the marks together?",
+   "mins": 43,
+   "days": 1,
+   "question": "If you stretch a band marked with dots, and you work out when all the dots would have been together, what time do you get? Is it the same for every dot, and is it the time the stretching really took?",
+   "predict": "Before you stretch, guess. Will the gaps between the marks stay the same, double, or something else when the band doubles in length? Will the marks farther from the holding point move farther? Say why you think so.",
+   "fair_test": "The same band is used for every mark. The stretching is slow and steady over the same count of 10 in each run. One person holds one mark at the start of the ruler and the other stretches. Only the mark that is measured changes. A second run is done with a different mark held still, to see if the answer depends on which mark is the 'home'.",
+   "results_table": [
+    "Mark",
+    "Distance from home before (cm)",
+    "Distance from home after (cm)",
+    "Speed (cm per second)",
+    "Distance after divided by speed (seconds)"
+   ],
+   "materials": [
+    {
+     "item": "a thick rubber band cut open into a strip, or a strip of flat elastic, at least 10 centimetres long",
+     "qty": 2
+    },
+    {
+     "item": "a permanent marker or a pen that marks on rubber or elastic",
+     "qty": 1
+    },
+    {
+     "item": "a 30 centimetre ruler with a zero at its end",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone that shows seconds",
+     "qty": 1
+    },
+    {
+     "item": "a helper to count the seconds aloud",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for the results table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for the marks at 2, 4 and 6 centimetres. Work out each speed by dividing the distance a mark moved by 10 seconds. Then divide each mark's distance after stretching by its speed. Then write what I think, what I saw and why.",
+   "context": "In this experiment you stretch a marked band and use only the marks to work out when they would all have been together. It is the same sum that astronomers do with far galaxies, to find the age of the universe. You find out what the sum can tell us and what it cannot.",
+   "setup": [
+    {
+     "art": "A band lying along a ruler with ink marks at 0, 2, 4 and 6 centimetres.",
+     "caption": "1. Lay the band along the ruler. Make four ink marks at 0, 2, 4 and 6 centimetres."
+    },
+    {
+     "art": "A hand holding the 0 mark at the start of the ruler and another hand pulling the far end of the band along the ruler.",
+     "caption": "2. Hold the 0 mark at the zero of the ruler. Pull the other end steadily along the ruler while a helper counts to 10."
+    },
+    {
+     "art": "The stretched band along the ruler with the marks now at 4, 8 and 12 centimetres.",
+     "caption": "3. Hold the band still. Read the new distance of each mark from the 0 mark."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "A grown-up cuts a rubber band open to make a strip at least 10 centimetres long. Or use flat pyjama elastic, about 12 centimetres long. Lay the strip along the ruler with one end at the zero. Make a clear ink mark at 0, 2, 4 and 6 centimetres. Let the ink dry for a minute. Make a second marked strip in the same way for the second run.",
+     "say": "Each mark is a galaxy. The mark at 0 is us. The others are far galaxies. What do you think will happen when the band is stretched?",
+     "kid": "Mark a band at 0, 2, 4 and 6 centimetres. Make a second one in the same way.",
+     "adult": true,
+     "parent": "Pyjama elastic is easier to mark and holds the ink better. If the rubber band slips, press the 0 mark under a thumb. Do not stretch a band near a face, and keep fingers and bands away from eyes. If a rubber band snaps in your hand, it should only sting."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask your child to guess before stretching what will happen to the gaps, and write the guess and the reason.",
+     "say": "If I stretch the band to double its length, what happens to the gap between the 2 mark and the 4 mark?",
+     "kid": "Guess. What happens to the gaps when the band is stretched to double? Which mark moves most?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If the whole band doubles, how far from the 0 mark will the 6 mark be?",
+       "good": [
+        "12 centimetres.",
+        "Twice as far as before."
+       ]
+      }
+     ],
+     "parent": "Do not say the answer. A common guess is that all the marks move the same amount. The stretching will show that the farther mark moves farther."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Hold the 0 mark at the zero of the ruler with a thumb. Ask your helper to count 1 to 10 aloud, one count each second. At the same time, pull the other end of the band steadily along the ruler. The band should be twice its first length at the count of 10. Keep the band still at 10. Read the new distance of each mark from the 0 mark and write them in the table.",
+     "say": "Pull slowly and steadily. We want the same speed all the way. Count aloud together. What are the new distances of the marks?",
+     "kid": "Hold the 0 mark. Pull the band to twice its length while your helper counts to 10. Read the new distances.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The marks were 2, 4 and 6 centimetres from the 0 mark. Where are they now?",
+       "good": [
+        "About 4, 8 and 12 centimetres.",
+        "Each one is about twice as far as before."
+       ]
+      }
+     ],
+     "parent": "Expect the marks near 4, 8 and 12 centimetres, though 1 centimetre off is normal. The key is that each one moves about twice as far as it was before. If your band stretched unevenly, try again more slowly with the elastic."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Work out the speed of each mark by dividing the distance it moved by 10 seconds. The 2 mark moved from 2 to 4, which is 2 centimetres. Then divide each mark's distance after stretching by its speed. Write the answers in the last column. Compare the three answers.",
+     "say": "The far mark moved farther and faster. What do you get when you divide each one's distance by its speed? Are the three answers the same?",
+     "kid": "Work out each speed. Divide each distance by its speed. Compare the three answers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you notice about the three answers?",
+       "good": [
+        "They are all close to the same number.",
+        "They are all about 20 seconds."
+       ]
+      }
+     ],
+     "parent": "Expected: speeds about 0.2, 0.4 and 0.6 centimetres each second. Dividing each mark's distance by its speed gives about 20 seconds for all three. This is the main result, that every mark gives the same answer, and that is how astronomers do it with far galaxies.",
+     "check": {
+      "t": "mcq",
+      "q": "A mark moves from 2 cm to 4 cm in 10 seconds. What is its speed?",
+      "options": [
+       "0.2 centimetres each second",
+       "2 centimetres each second",
+       "4 centimetres each second"
+      ],
+      "a": 0,
+      "why": "The mark moved 2 centimetres in 10 seconds, so 2 ÷ 10 = 0.2. If you chose 2, you forgot to divide by the time. Check which number is the distance moved."
+     }
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Now do the second run. Take the second band. This time hold the mark at 6 centimetres still at the zero of the ruler, and stretch the other end of the band the other way. The mark at 0 is now the far one. Measure the three distances from the held mark before and after, work out the three speeds and divide each distance by its speed.",
+     "say": "This time a different mark is home. Which mark moves the most now? Will the answer still be the same?",
+     "kid": "Hold the 6 mark still. Stretch the band the other way. Work out the distance divided by speed for the three marks.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is any mark the centre of the stretching?",
+       "good": [
+        "No. Whichever mark you hold, the others move away from it.",
+        "Every mark sees the others moving away."
+       ]
+      }
+     ],
+     "parent": "With the 6 mark held, the 0 mark moves the most and the 4 mark the least. The three answers should again be about 20 seconds. Every mark sees the others moving away, with the farther marks moving faster. That is why there is no centre."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Compare the 20 seconds with the 10 seconds that the stretching really took. Write what I think, what I saw and why. Say what the sum can tell us and what it cannot.",
+     "say": "The sum gave about 20 seconds. The stretching took 10. Which is the real time? What does the sum really tell us?",
+     "kid": "Write what I think, what I saw and why. Say why the answer was 20 seconds when the stretching took 10.",
+     "adult": false,
+     "parent": "The sum says how long ago the marks would have been together if they had always been moving apart at their present speed. Before the stretching began the marks were already apart, so the sum gives a longer time than the real stretching. The universe's age of 13.8 billion years is found with a careful sum that allows for changes in speed. The test cannot tell us what happened at the very start.",
+     "think": "Is a sum like this a clock, or only a count of how far our rules reach back?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Milky Fog Test: when does light stop getting through?",
+   "mins": 30,
+   "days": 1,
+   "question": "A torch shines through a tumbler of clear water, and then through the same water with milk stirred in. How much milk does it take before you cannot see a black cross through the tumbler? What happens when you thin the milk with clear water?",
+   "predict": "Before you add any milk, guess. How many teaspoons will it take before you cannot see the black cross? Will the beam of the torch show up better in clear water or in milky water? Say why you think so.",
+   "fair_test": "The same tumbler, the same amount of water, the same torch, the same card and the same distances are used every time. Only the amount of milk changes. The water is stirred and left for 5 seconds each time before you look. You look at the same place from the same distance each time. The test is done in a room made dim by closing the curtains, not in direct sunlight.",
+   "results_table": [
+    "Milk added in all (teaspoons)",
+    "Beam of the torch seen from the side",
+    "Black cross seen through the tumbler"
+   ],
+   "materials": [
+    {
+     "item": "a tall clear plastic tumbler or a clear plastic bottle with the top cut off by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "clean water, about 3 cups",
+     "qty": 1
+    },
+    {
+     "item": "a torch",
+     "qty": 1
+    },
+    {
+     "item": "a stiff white card or paper with a thick black cross drawn on it",
+     "qty": 1
+    },
+    {
+     "item": "milk, about half a cup",
+     "qty": 1
+    },
+    {
+     "item": "a teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "a dark corner or a room with the curtains drawn",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Write nothing, faint, clear or bright for the beam. Write sharp, fuzzy, faint or gone for the cross. Then draw what you saw with no milk and with a lot of milk. Then write what I think, what I saw and why.",
+   "context": "In this experiment you make a small fog out of milky water. You shine a torch through it and look at a black cross behind it. You find out how a fog hides what is behind it. It shows how the early universe could be a glowing fog that nothing could be seen through.",
+   "setup": [
+    {
+     "art": "A clear tumbler of water in front of a card with a black cross, in a dim room.",
+     "caption": "1. Fill the tumbler with clear water. Stand it in front of the card with the cross."
+    },
+    {
+     "art": "A torch shining sideways across the tumbler, and a clear beam in the milky water.",
+     "caption": "2. Shine the torch across the tumbler from the side, not at anyone's eyes."
+    },
+    {
+     "art": "The same tumbler getting cloudier with each teaspoon of milk, and the cross fading.",
+     "caption": "3. Add milk a little at a time. After each addition, look at the beam and at the cross."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Make the room dim by drawing the curtains. Put the card with the black cross against a wall. Stand the clear tumbler about 20 centimetres in front of the card. Fill it about three-quarters full with clean water. Hold the torch on one side of the tumbler, pointing across it, a few centimetres away. Look at the tumbler from the front.",
+     "say": "The tumbler of clear water is easy to see through. What do you think will happen to the cross when we add milk?",
+     "kid": "Dim the room. Fill the tumbler with clear water. Hold the torch beside it. Look at the black cross through the water.",
+     "adult": false,
+     "parent": "Never shine the torch into anyone's eyes. Use plastic, never glass. If the room cannot be made dim, do the test in a bathroom with the door closed or late in the evening. Do not use direct sunlight."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask your child to guess how many teaspoons of milk will hide the cross, and write the guess and the reason.",
+     "say": "How much milk will hide the cross? What will the beam of the torch look like?",
+     "kid": "Guess how many teaspoons of milk will hide the cross. Write why you think so.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might milk in water hide something behind it?",
+       "good": [
+        "The little bits of milk scatter the light in every direction.",
+        "The light bounces off the bits and cannot go straight."
+       ]
+      }
+     ],
+     "parent": "Do not say the answer. The milk is made of tiny drops of fat in water, and they scatter light in every direction, as fog does."
+    },
+    {
+     "id": "s3",
+     "mins": 14,
+     "do": "With the clear water, look at the beam from the side, and look at the cross through the water. Write what you see. Then add one quarter of a teaspoon of milk. Stir, wait 5 seconds, and look again. Do this again after one half teaspoon in all, one teaspoon in all, two teaspoons in all and three teaspoons in all. Each time write what the beam and the cross look like. Stop when the cross is gone.",
+     "say": "What changes each time you add milk? Can you still see the cross? Does the beam show more or less?",
+     "kid": "Add milk a little at a time. Stir, wait, look. Write what the beam and the cross look like each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the beam show up in milky water and not in clear water?",
+       "good": [
+        "There are little bits to scatter the light sideways into your eyes.",
+        "Clear water lets the light go straight through without scattering."
+       ]
+      }
+     ],
+     "parent": "With clear water the beam is hardly visible and the cross is sharp. With a quarter or half teaspoon the beam is faint and the cross is slightly fuzzy. At one teaspoon the beam is clear and the cross is fuzzy. By two or three teaspoons the cross is faint or gone. The numbers will vary with your milk and your tumbler. If nothing changes, use more milk. If the cross vanishes at the first quarter teaspoon, use a taller tumbler and less milk.",
+     "check": {
+      "t": "mcq",
+      "q": "The cross is no longer seen through the milky water. What has the milk done to the light?",
+      "options": [
+       "It has scattered it in all directions",
+       "It has made it brighter",
+       "It has made it slower"
+      ],
+      "a": 0,
+      "why": "Light bounces off the tiny bits of milk in every direction, so it cannot carry a clear picture of the cross to your eyes. If you chose brighter, look at the beam, which shows scattered light but hides the cross."
+     }
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Pour out half of the milky water into the sink and add clean water to fill the tumbler again. Stir. Look at the cross and the beam. Do this once more. Pour everything down the sink and rinse the tumbler. Do not drink anything. Write what I think, what I saw and why.",
+     "say": "What happened to the cross when we thinned the milky water? In the real universe, what do you think cleared the fog?",
+     "kid": "Pour out half and add clean water. Look again. Write what I think, what I saw and why.",
+     "adult": false,
+     "parent": "The cross comes back as the water thins. In the early universe, the fog cleared because electrons joined nuclei to make atoms as the universe cooled, not because it was thinned. Both turn a fog into see-through, but for different reasons. The test cannot tell us how hot the universe was. It shows only why a fog hides what is behind it.",
+     "think": "If the early universe was a fog, what do we see when we look as far away as we can?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Sort the Atoms: first minutes or stars?",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you sort the atoms in everyday things by where they came from. Most hydrogen came from the first minutes of the universe, and most other atoms were made inside stars. You also fill a grid to show how many atoms in a body are hydrogen.",
+   "materials": [
+    {
+     "item": "plain paper cut into 8 slips, or sticky notes",
+     "qty": 8
+    },
+    {
+     "item": "two sheets of paper labelled First minutes and Inside stars",
+     "qty": 2
+    },
+    {
+     "item": "coloured pencils or pens in two colours",
+     "qty": 2
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Sort eight atom slips into two piles, then colour a grid of 100 squares to show the atoms in a human body."
+    }
+   ],
+   "record": "Write the sorted slips on a page in two columns. Colour a grid of 100 small squares, one colour for hydrogen and one for all the others. Then write one sentence about what you found.",
+   "setup": [
+    {
+     "art": "Two labelled sheets on a table, First minutes and Inside stars, with eight slips in a pile.",
+     "caption": "1. Write one atom on each of eight slips and put them in a pile. Label two sheets."
+    },
+    {
+     "art": "A hand placing a slip that says hydrogen in the water you drank on the sheet labelled First minutes.",
+     "caption": "2. Put each slip on the sheet where you think its atom was made."
+    },
+    {
+     "art": "A grid of 100 small squares with 62 coloured one colour and 38 another.",
+     "caption": "3. Colour 62 squares for hydrogen. Colour 38 squares for all the other atoms."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Write these on eight slips, one on each. The hydrogen in the water you drank today. The carbon in sugar. The oxygen in the air. The calcium in your teeth. The iron in blood. The nitrogen in the air. The sodium in salt. The hydrogen in a tulsi leaf. Then lay out the two sheets.",
+     "say": "Some atoms are as old as the universe. Which ones do you think they are, and which were made in stars?",
+     "kid": "Write 8 slips. Lay out the two sheets. Guess where each atom came from.",
+     "adult": false,
+     "parent": "Hydrogen nuclei were formed in the first minutes. Carbon, oxygen, nitrogen, calcium, iron and sodium were made inside stars. Hydrogen atoms in every living thing, including a tulsi leaf, came from the first minutes."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Sort the slips. Put each on First minutes or Inside stars. Then check with the answer in the parent note, and say why stars are needed for the other atoms.",
+     "say": "Which atoms are older than every star? Which were made by stars?",
+     "kid": "Sort the slips. Put each on the sheet where you think it belongs.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which of these slips are the oldest?",
+       "good": [
+        "The two hydrogen slips.",
+        "Hydrogen came from the first minutes."
+       ]
+      }
+     ],
+     "parent": "The hydrogen slips go to First minutes. All six others go to Inside stars. Stars do not make hydrogen. They use it up.",
+     "check": {
+      "t": "mcq",
+      "q": "Which of these atoms was made inside a star?",
+      "options": [
+       "The calcium in your teeth",
+       "The hydrogen in the water you drank",
+       "None of them, because all atoms are as old as the universe"
+      ],
+      "a": 0,
+      "why": "Stars join hydrogen and helium into heavier atoms such as carbon, oxygen, calcium and iron. If you chose the hydrogen, remember that stars use hydrogen up. Only the lightest atoms are from the first minutes."
+     }
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Make a grid of 100 small squares, 10 across and 10 down. About 62 of every 100 atoms in a human body are hydrogen, so colour 62 squares in one colour. Colour the other 38 squares in a second colour, for the atoms made in stars. Say which colour is the most common.",
+     "say": "About how much of you is hydrogen from the first minutes? What does that tell you about what you are?",
+     "kid": "Draw a grid of 100 squares. Colour 62 for hydrogen and 38 for the rest.",
+     "adult": false,
+     "parent": "Hydrogen atoms are very light, so they make up only about a tenth of the weight of a body, though six in ten of its atoms. The other atoms in a body are mostly oxygen and carbon, from stars. The figure of 62 is about, not exact.",
+     "think": "If most of your atoms are as old as the universe, how old are you?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Headline Detectives: what was really measured?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you read four made-up headlines about the Big Bang. You decide what could have been measured behind each one, and what scientists would really say.",
+   "materials": [
+    {
+     "item": "the four headlines written on a sheet of paper or four slips",
+     "qty": 4
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "paper for writing calm headlines",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Read four headlines, say what each could be measuring, and rewrite each one as a calm, exact sentence."
+    }
+   ],
+   "record": "Write a table with four rows, one for each headline. Write what was measured, what the scientists would not say, and a calm headline.",
+   "setup": [
+    {
+     "art": "Four slips of paper in a row, each with one headline written on it.",
+     "caption": "1. Copy the four headlines onto four slips."
+    },
+    {
+     "art": "A child with a pencil writing next to each headline.",
+     "caption": "2. Beside each headline, write what you think was measured."
+    },
+    {
+     "art": "The four slips with a second slip of calm text beside each one.",
+     "caption": "3. Write a calm headline for each, saying what was measured and what was not."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Copy these four made-up headlines onto four slips. One: 'Giant early galaxies break the Big Bang'. Two: 'The universe is growing faster than scientists thought'. Three: 'Scientists find the very first moment of the universe'. Four: 'The Big Bang never happened, says a new study'.",
+     "say": "Which of these headlines do you think is the most true? What would you want to ask the scientists?",
+     "kid": "Copy the four headlines onto slips. Read each one. Which would you want to check first?",
+     "adult": false,
+     "parent": "These headlines are imagined, in the style of real ones. Each is a sharper version of a real story. Do not say which is right. Let your child choose."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "For each headline, ask three questions. What was measured? Does that put the whole Big Bang in doubt, or only a detail? What would the scientists not say? Write short answers.",
+     "say": "What could the telescope have measured? Does that change that the universe was hot and packed?",
+     "kid": "For each headline, write what was measured and what the scientists would not say.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A telescope finds a galaxy that looks very bright and grown-up when the universe was young. What does that put in doubt?",
+       "good": [
+        "How fast galaxies grew, which is a detail.",
+        "It does not put in doubt that the universe was once hot and packed."
+       ]
+      }
+     ],
+     "parent": "These headlines are imagined, in the style of real ones. One: telescopes have found early galaxies that look surprisingly grown up, which questions how fast galaxies grew. Two: two ways of measuring the expansion rate disagree by a small amount. Three: nobody has found the very first moment, and the theory's sums stop there. Four: no measurement says the early universe was not hot and packed."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Write a calm headline for each one, using plain words. Make each say what was measured and what was not. Read one aloud to a grown-up.",
+     "say": "Can you write a headline that is exact and still interesting?",
+     "kid": "Write a calm headline for each. Read one aloud.",
+     "adult": false,
+     "parent": "A calm headline can still be interesting. Ask: who gains if a headline is as shocking as possible?",
+     "think": "How would you find out what scientists really said about a new result?",
+     "check": {
+      "t": "mcq",
+      "q": "Which headline is the most exact?",
+      "options": [
+       "Telescope finds early galaxies that grew faster than expected",
+       "Big Bang broken by new telescope",
+       "Scientists now say the universe had no beginning"
+      ],
+      "a": 0,
+      "why": "The first says what was measured and leaves out claims the measurement cannot support. The others claim too much. If you chose the second, ask what was actually measured."
+     }
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Squeezed Air Gets Warm: a pump with the nozzle open and blocked",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you pump the same number of strokes with the nozzle of a pump open and then blocked with a thumb. You find out whether squeezed air gets warm, which is why the early universe, packed close together, was so hot.",
+   "materials": [
+    {
+     "item": "a cycle pump or a football pump",
+     "qty": 1
+    },
+    {
+     "item": "a clock",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Pump 40 strokes with the nozzle open and feel the barrel. Wait 5 minutes. Pump 40 strokes with the nozzle blocked and feel the barrel."
+    }
+   ],
+   "record": "Write a short table with two rows: nozzle open and nozzle blocked. Write how warm the barrel felt, from not warm to a little warm to warm.",
+   "setup": [
+    {
+     "art": "A child pumping a cycle pump with the nozzle open.",
+     "caption": "1. Pump 40 strokes with the nozzle open. Feel the barrel near its bottom."
+    },
+    {
+     "art": "A child with a thumb over the nozzle, pumping hard.",
+     "caption": "2. Wait 5 minutes. Then pump 40 strokes with your thumb over the nozzle."
+    },
+    {
+     "art": "A hand feeling the bottom of the pump barrel.",
+     "caption": "3. Feel the barrel again. Is it warmer than before?"
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Hold the pump upright on the floor. Pump 40 strokes at a steady pace with the nozzle open, so that air flows out easily. Count the strokes. Then feel the bottom of the barrel with your fingertips. Write how warm it feels.",
+     "say": "When we squeeze air, what do you think happens to its temperature? Try it, and see.",
+     "kid": "Pump 40 times with the nozzle open. Feel the barrel. Write how warm it is.",
+     "adult": false,
+     "parent": "With the nozzle open, the air is not squeezed much, so any warmth is mostly from the pump's seal rubbing. Use the same pace and the same pump for both rounds."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Put the pump aside for 5 minutes, so it cools to the room's temperature. Then pump 40 strokes at the same pace with your thumb over the nozzle. Count the strokes. Feel the bottom of the barrel again. Write how warm it feels.",
+     "say": "This time the air has nowhere to go. What do you think the barrel will feel like?",
+     "kid": "Wait 5 minutes. Put your thumb over the nozzle. Pump 40 times. Feel the barrel.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the barrel warmer with the nozzle blocked than with it open?",
+       "good": [
+        "Yes, a little warmer.",
+        "The squeezed air has heated up."
+       ]
+      }
+     ],
+     "parent": "You should feel the barrel a little warmer with the nozzle blocked, especially near the bottom. If you feel no difference, pump 60 strokes. The difference is small, because the pump is metal and spreads the heat. Some of the warmth is always from rubbing, which is why the open nozzle is the fair comparison.",
+     "check": {
+      "t": "mcq",
+      "q": "Which change in the pump makes the barrel warmer?",
+      "options": [
+       "Squeezing the air into a smaller space",
+       "Letting the air flow out freely",
+       "Pumping slower"
+      ],
+      "a": 0,
+      "why": "When air is squeezed into a smaller space, its molecules move faster and it gets warmer. If you chose letting the air flow out, remember that this is the open nozzle, and it stays cooler."
+     }
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Say how this connects to the universe. Squeezed air heats up, and when the universe was packed closely it was very hot. Ask your child to say it in their own words.",
+     "say": "If a gas heats up when it is squeezed, what must the packed early universe have been like?",
+     "kid": "Say in your own words why the early universe was hot.",
+     "adult": false,
+     "parent": "The pump shows a small warming from squeezing air. In the early universe, everything we can see was squeezed far more, so it was hotter than the centre of a star. The test cannot tell us the temperature at any time. It shows only the direction of the change.",
+     "think": "If squeezing makes things hotter, what does letting things spread out do?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A Tape of 1,380 Crore Years: from the start of the count to today",
+   "days": 5,
+   "mins": 110,
+   "context": "In this project you make a tape that is 138 centimetres long, so that 1 centimetre stands for 10 crore years. You add one part of the history each day. You find that the first minutes and the fog are too small to draw, and that all of human history is thinner than a pencil dot.",
+   "materials": [
+    {
+     "item": "a tailor's measuring tape of 150 centimetres or strips of paper taped together to 138 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "paper tape or masking tape",
+     "qty": 1
+    },
+    {
+     "item": "a pencil, a ruler and coloured pens",
+     "qty": 1
+    },
+    {
+     "item": "a phone calculator",
+     "qty": 1
+    },
+    {
+     "item": "a notebook for the record",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make the tape and mark today and the start. Work out where the Sun and Earth go."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Mark the first stars, the oldest galaxy seen by Webb, and the oldest clear life on Earth."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Work out the fog clearing and the first minutes. Make a zoom tape for the first 3.8 lakh years."
+    },
+    {
+     "day": 4,
+     "mins": 20,
+     "what": "Mark the end of the dinosaurs and our own species. Work out how thin they are on the tape."
+    },
+    {
+     "day": 5,
+     "mins": 25,
+     "what": "Mark the unknown at the start of the tape and write your own question about it. Show the tape to someone."
+    }
+   ],
+   "record": "Keep a table with four columns. They are the event, the time after the start in crore years, the distance from the left end in centimetres, and a note on whether it can be drawn. If you miss a day, do the next step when you can. The days need not be consecutive. Keep the tape rolled up in a safe place.",
+   "setup": [
+    {
+     "art": "A measuring tape laid along a wall with the left end labelled the start of the count and the right end labelled today.",
+     "caption": "1. Lay the tape along a wall or a table. Label the left end the start and the right end today."
+    },
+    {
+     "art": "A pencil mark at 92 centimetres on the tape with a small picture of the Earth.",
+     "caption": "2. Mark the Sun and Earth at 92 centimetres from the left end."
+    },
+    {
+     "art": "A second small tape zooming in on the first 40 centimetres, with the fog clearing marked near the end.",
+     "caption": "3. Make a zoom tape to show the first 3.8 lakh years."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Unroll the tape to 138 centimetres. If you are using paper strips, tape them end to end and mark the 138 centimetre point. Label the left end 'start of the count' and the right end 'today'. The universe is 1,380 crore years old, so 138 centimetres stand for 1,380 crore years, and 1 centimetre stands for 10 crore years. The Sun and Earth formed about 920 crore years after the start. Work out where they go, and mark it.",
+     "say": "If 1,380 crore years is 138 centimetres, how long is 1 centimetre? Where do you think the Earth goes?",
+     "kid": "Lay out the tape. Mark the start and today. Work out where the Earth goes and mark it.",
+     "adult": false,
+     "parent": "920 crore years ÷ 10 crore years in each centimetre gives 92 centimetres from the left. If your child finds this hard, use the calculator. The tape works with any measuring tape. If you have only a 100 centimetre ruler, make the scale 1 centimetre for 15 crore years and recompute every position."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "The first stars lit up about 10 to 20 crore years after the start. Work out where that is, and draw a short bracket. The oldest galaxy confirmed by the Webb telescope was seen less than 30 crore years after the start. Mark that. The oldest clear signs of life on Earth are about 350 crore years old. That is 350 crore years before today, so it is 35 centimetres from the right end. Mark it.",
+     "say": "Which of these marks will be close to the left end, and which will be nearer the middle?",
+     "kid": "Work out and mark the first stars, the Webb galaxy and the oldest clear life.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The first stars are about 1 to 2 centimetres from the left end. What does that say about when stars appeared?",
+       "good": [
+        "Very early, about the first hundredth of the tape.",
+        "Almost at the start, compared with the whole 1,380 crore years."
+       ]
+      }
+     ],
+     "parent": "10 to 20 crore years is 1 to 2 centimetres from the left. The Webb galaxy at under 30 crore years is under 3 centimetres. 350 crore years before today is 35 centimetres from the right, or 103 centimetres from the left."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "The first atoms formed about 3.8 lakh years after the start. On your tape, 1 centimetre stands for 10 crore years. Work out how far 3.8 lakh years is from the left end, in millimetres. Then make a zoom tape of 40 centimetres where 1 centimetre stands for 10,000 years. Mark the fog clearing at 38 centimetres. Work out how far away the first stars would be on the zoom tape.",
+     "say": "3.8 lakh years is a very small part of the tape. How small do you think it is?",
+     "kid": "Work out how far the fog clearing is from the left end. Make a zoom tape of 40 centimetres.",
+     "adult": false,
+     "parent": "3.8 lakh years ÷ 10 crore years in each centimetre is 0.0038 centimetres, which is 0.038 millimetres. On the zoom tape, 10 crore years is 10,000 centimetres, which is 100 metres, so the first stars would be 100 metres away. The first three minutes are far smaller still.",
+     "check": {
+      "t": "mcq",
+      "q": "The fog clears 3.8 lakh years after the start. On the main tape, about how far from the left end is that?",
+      "options": [
+       "Less than the width of a hair",
+       "About 1 centimetre",
+       "About 10 centimetres"
+      ],
+      "a": 0,
+      "why": "3.8 lakh years is 0.038 crore, so on a tape where 1 centimetre stands for 10 crore years, it is 0.0038 centimetres, or 0.038 millimetres. A hair is thicker. If you chose 1 centimetre, you used 10 crore years, not 3.8 lakh."
+     }
+    },
+    {
+     "id": "p1s4",
+     "mins": 20,
+     "do": "The dinosaurs died out about 6.6 crore years ago. Work out how far that is from the right end, in centimetres, and mark it. Our own species has lived for about 3 lakh years. Work out how many millimetres that is. A pencil dot is about half a millimetre across, so compare.",
+     "say": "How much of the tape do dinosaurs take, and how much do we take? What is thinner than a pencil dot?",
+     "kid": "Work out and mark the end of the dinosaurs. Work out how thin our own species' time is.",
+     "adult": false,
+     "parent": "6.6 crore years is 0.66 centimetres from the right end. 3 lakh years is 0.03 crore, so 0.003 centimetres, or 0.03 millimetres, which is much thinner than a pencil dot. All of recorded human history is thinner than that."
+    },
+    {
+     "id": "p1s5",
+     "mins": 25,
+     "do": "At the left end of the tape, write 'the sums stop working here' and draw a question mark. Then write three ideas about what came before the hot early universe, in your own words. One is a universe that shrank, bounced and began again. One is that ours is one of many universes. One is a time that begins smoothly, with no first moment. Write one question of your own. Show the tape to someone and tell them what it shows.",
+     "say": "What would you put at the very left end? Which of the three ideas would you most like to test?",
+     "kid": "Write the unknown at the left end. Write your own question. Show the tape to someone.",
+     "adult": false,
+     "parent": "No one knows which, if any, of the three ideas is right. Each is a serious proposal that has not been tested. Your child's own question is a good one. Ask: what would a telescope have to find to settle it?",
+     "think": "If the tape could be made 1,000 times longer, what would you write at its start?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The Secret Rava Clock: how long ago did it start?",
+   "mins": 40,
+   "context": "This is a design problem. A helper starts a steady stream of rava through a paper cone while you are not looking. You must work out how long ago it started, only from the pile and the flow rate. It is the sum astronomers do for the universe, with a clock you can test.",
+   "problem": "Work out how long ago a helper started a steady stream of rava running into a tumbler, to within 10 seconds. Use only what you can measure after you come back. There is more than one good answer.",
+   "constraints": [
+    "You may not watch the start or ask how long it has been.",
+    "You must work out the answer from measurements you make yourself.",
+    "The flow must be a steady stream, and the helper keeps the cone full enough.",
+    "Check your answer by asking the helper how long it really was."
+   ],
+   "materials": [
+    "a paper cone made from an A4 sheet, with a hole about 5 millimetres wide at the tip, made by a grown-up",
+    "rava or fine salt, about 2 cups",
+    "two straight-sided tumblers of the same size",
+    "a ruler with millimetres",
+    "a clock or phone timer",
+    "a helper",
+    "paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A paper cone held over a straight-sided tumbler, with rava running out in a thin stream.",
+     "caption": "1. Make a cone with a small hole at the tip. Hold it over a tumbler and fill it with rava."
+    },
+    {
+     "art": "A ruler measuring the depth of rava in the tumbler.",
+     "caption": "2. Measure how deep the rava is in the tumbler with a ruler."
+    },
+    {
+     "art": "A helper holding a clock while a child times the flow into a second tumbler.",
+     "caption": "3. Time the flow for 30 seconds into a second tumbler and measure its depth."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "A grown-up makes a cone from an A4 sheet, taped so it holds its shape, and cuts a hole of about 5 millimetres at the tip. Test it by filling it with rava over a tumbler. Let the rava run for 30 seconds into the tumbler, and measure how deep the rava is with the ruler. This is the speed of your clock in millimetres each second.",
+     "say": "How could you tell how long the rava has been running, if you came into the room late?",
+     "kid": "Make a cone with a small hole. Let rava run for 30 seconds. Measure the depth in the tumbler.",
+     "adult": true,
+     "parent": "A hole of about 5 millimetres and rava (semolina) or fine salt usually gives a steady flow of about 1 to 2 grams each second. Dry grains flow at a steady speed, unlike water, because the speed does not depend on how full the cone is. If the hole clogs, use a slightly bigger hole or tap the cone."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Ask the helper to send you out of the room. The helper fills the cone, starts the rava running into a fresh tumbler, and waits a secret time of 40 to 80 seconds. Then the helper calls you in. The moment you arrive, the helper slides a second tumbler under the cone and takes the first one away, so the first pile stops growing. After 30 seconds the helper takes the second tumbler away too. Measure the depth of both piles. Work out how fast the second one grew, and how long the first pile took to grow.",
+     "say": "You know how deep the first pile is, and how fast the rava piles up. How can you work out how long ago it started?",
+     "kid": "Come back when you are called. Measure the first pile. Measure the second pile, which grew for 30 seconds. Work out the time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which sum finds the time from the depth and the speed?",
+       "good": [
+        "Depth divided by speed.",
+        "The depth of the pile divided by how many millimetres it gains each second."
+       ]
+      }
+     ],
+     "parent": "Time since the start is the depth of the pile divided by the speed at which it deepens. If your first pile is 40 millimetres deep and the pile grows 0.7 millimetres each second, the time is about 57 seconds. The helper then reveals the real time. An error under 10 seconds is a good result."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Now the helper plays a trick. The helper starts the cone again, but for the first half of the secret time pinches the paper almost shut, so the rava runs slowly. Then the helper lets it run fully, and does the swap as before. Do the same sum with the same kind of measurements. Compare your answer with the real time.",
+     "say": "The helper changed the speed in secret. What will your sum give, if it thinks the speed was always the same?",
+     "kid": "Do the sum again, after the helper's trick. Compare your answer with the real time.",
+     "adult": false,
+     "parent": "With a trick like this, the sum gives a time shorter than the real one, because the speed at the end is faster than the average. This is the same point as in the Big Bang sum. Using today's expansion speed gives about 14 billion years, and allowing for the changes gives 13.8 billion years. The test cannot tell us how the speed changed. We need other evidence for that.",
+     "check": {
+      "t": "mcq",
+      "q": "The rava ran slowly at first, then faster. If you use the speed measured at the end, what does your sum give?",
+      "options": [
+       "Less than the real time",
+       "More than the real time",
+       "Exactly the real time"
+      ],
+      "a": 0,
+      "why": "The speed at the end is faster than the average, so you divide by a speed that is too big. That gives too small a time. This is why astronomers allow for changes in the expansion's speed."
+     }
+    },
+    {
+     "id": "ch1s4",
+     "mins": 8,
+     "do": "Compare the two answers and say which sum was the better clock. Write what you would do to improve it, such as measuring the speed at the start too, or a second clock to check the first.",
+     "say": "Which did you trust more, the first answer or the second? What could you do to trust it more?",
+     "kid": "Compare the two answers. Write how you could improve your clock.",
+     "adult": false,
+     "parent": "Ask: what would a scientist need to check how the universe's speed changed over time? The answer is to look at far galaxies, which show the speed in the past.",
+     "think": "Can any sum like this tell us more than how far back our rules reach?"
+    }
+   ],
+   "general": [
+    "Divide the depth of the pile by the speed at which the pile grows. This is the sum.",
+    "Time the flow for a longer period, so the error in your clock is a smaller part of the total.",
+    "Measure the speed several times and use the middle value."
+   ],
+   "creative": [
+    "Film the cone from the start with a phone and then count the frames.",
+    "Mark a second tumbler with lines at every 5 millimetres and watch for the level as you time the flow.",
+    "Run two cones at once, and use one as a check on the other.",
+    "Use a different grain, such as salt, and see if the speed changes."
+   ],
+   "your_turn": "Design your own way to work out how long ago a steady stream started. What would you change to make it work better? What would go wrong if the stream sped up or slowed down?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Before or After? A timeline game of the people who found the early universe",
+   "mins": 30,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a timeline game. Each card names a discovery, with its year on the back. You place cards in a row in the order they happened, and the year is checked when you place it. The first player to place all their cards wins the game.",
+   "setup": [
+    {
+     "art": "25 cards face down, each with a discovery on the front and the year on the back.",
+     "caption": "1. Cut out the 25 cards and shuffle them. The discovery side is the front."
+    },
+    {
+     "art": "Each player holding three cards, one card in the middle with its year showing, and the rest in a pile.",
+     "caption": "2. Deal 3 cards to each player. Turn one card over in the middle so its year shows."
+    },
+    {
+     "art": "A row of cards with years showing, and a player putting a card between two of them.",
+     "caption": "3. On your turn, place a card in the row where you think it belongs, then turn it over to check."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "25 discovery cards (the year is on the back of each)",
+     "items": [
+      {
+       "f": "Heinrich Olbers writes about why the night sky is dark, though there are so many stars.",
+       "b": "1823"
+      },
+      {
+       "f": "Henrietta Leavitt shows that a kind of pulsing star tells its true brightness by how slowly it pulses.",
+       "b": "1912"
+      },
+      {
+       "f": "Meghnad Saha in Kolkata works out how hot gas changes the dark lines in a star's light.",
+       "b": "1920"
+      },
+      {
+       "f": "Alexander Friedmann in Russia shows that Einstein's own equations describe a universe that must grow or shrink.",
+       "b": "1922"
+      },
+      {
+       "f": "Cecilia Payne, a student at Harvard, finds that stars are overwhelmingly hydrogen and helium.",
+       "b": "1925"
+      },
+      {
+       "f": "Georges Lemaître works out that the universe is expanding, and finds the rate.",
+       "b": "1927"
+      },
+      {
+       "f": "Edwin Hubble and Milton Humason publish measurements showing that far galaxies move apart.",
+       "b": "1929"
+      },
+      {
+       "f": "Georges Lemaître proposes that the universe began from one tightly packed state.",
+       "b": "1931"
+      },
+      {
+       "f": "Andrew McKellar measures that molecules between the stars are about 2.3 degrees above absolute zero.",
+       "b": "1941"
+      },
+      {
+       "f": "Ralph Alpher and George Gamow work out the hydrogen and helium that a hot beginning would make.",
+       "b": "1948"
+      },
+      {
+       "f": "Fred Hoyle, Hermann Bondi and Thomas Gold put forward the rival idea of a universe that always looks the same.",
+       "b": "1948"
+      },
+      {
+       "f": "Fred Hoyle uses the name Big Bang on the radio, to set it against his own idea.",
+       "b": "1949"
+      },
+      {
+       "f": "Walter Baade shows that galaxies are more than twice as far away as had been thought.",
+       "b": "1952"
+      },
+      {
+       "f": "Amal Kumar Raychaudhuri finds an equation that shows how gravity makes matter rush together.",
+       "b": "1955"
+      },
+      {
+       "f": "A team of four scientists, including Margaret Burbidge, explain how stars build the heavier atoms.",
+       "b": "1957"
+      },
+      {
+       "f": "Astronomers find quasars, extremely bright centres of young galaxies.",
+       "b": "1963"
+      },
+      {
+       "f": "Arno Penzias and Robert Wilson find a faint hiss that comes from every part of the sky.",
+       "b": "1964"
+      },
+      {
+       "f": "Roger Penrose proves that the sums of Einstein's theory must break down at the start.",
+       "b": "1965"
+      },
+      {
+       "f": "Govind Swarup's team begins to use the Ooty Radio Telescope, which they designed and built.",
+       "b": "1970"
+      },
+      {
+       "f": "Vijay Kapahi's analysis of radio sources points to a universe that has changed with time.",
+       "b": "1975"
+      },
+      {
+       "f": "Alan Guth proposes inflation, a very fast burst of growth in the first tiny fraction of a second.",
+       "b": "1981"
+      },
+      {
+       "f": "The COBE satellite finds ripples in the oldest light, of about one part in a lakh.",
+       "b": "1992"
+      },
+      {
+       "f": "Two large surveys find the sound pattern in the spacing of galaxies.",
+       "b": "2005"
+      },
+      {
+       "f": "The BICEP2 team announces a twist in the oldest light, which is later withdrawn.",
+       "b": "2014"
+      },
+      {
+       "f": "Astronomers confirm a galaxy seen by the Webb telescope as it was before the universe was 30 crore years old.",
+       "b": "2024"
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each game, with a column for each player to put a tick for winning",
+     "items": [
+      "Game 1. A tick for each winner.",
+      "Game 2. A tick for each winner.",
+      "Game 3, if there are 3 or 4 players. A tick for each winner.",
+      "Game 4, if there are 4 players. A tick for each winner.",
+      "Total ticks for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Each card shows a discovery on the front and its year on the back. A year with the letters CE is understood.",
+    "Shuffle the 25 cards. Deal 3 cards to each player and keep them hidden, with the discovery side towards you. Turn one card over in the middle of the table, so its year shows. This starts the row. Put the rest in a pile.",
+    "On your turn, pick one card from your hand. Place it in the row, before or after or between the cards already there, where you think its year belongs. The cards already in the row show their years.",
+    "Turn your card over to see its year. If it fits in order, it stays in the row with its year showing. If two cards have the same year, either order is right.",
+    "If you were wrong, take your card out and put it at the bottom of the pile. Draw the top card of the pile to take its place, if the pile is not empty.",
+    "When a player has no cards left, finish the round, so that everyone has had the same number of turns. Any player who has no cards left wins the game.",
+    "Play one game for each player, so every player starts once. The starting player moves round the table each game. Shuffle all 25 cards again for each game.",
+    "The player with the most wins at the end is the champion. If players are tied, they share it."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the cards and shuffle them. Read three of the cards together and say which you think came first. Check with the years on the back. Then deal 3 cards to each player.",
+     "say": "Which discovery do you think came first, and which last? What helps you guess?",
+     "kid": "Cut out the cards. Read three together. Say which came first. Deal 3 each.",
+     "adult": true,
+     "parent": "Cutting is for the grown-up. Keep the cards in an envelope for next time. The years are from a lesson that credits many people. If a card names someone you did not know, ask who they were."
+    },
+    {
+     "id": "g1s2",
+     "mins": 20,
+     "do": "Play the first game, then the others, taking a different starter each time. After each placement, say aloud why you chose that place.",
+     "say": "What clue in the card made you put it before or after the others? What would help you remember?",
+     "kid": "Take turns. Place a card in the row. Turn it over to check. Say why you chose the place.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might an important discovery be made decades before it is noticed?",
+       "good": [
+        "The person was not well known or the work was ignored.",
+        "Nobody was looking for it."
+       ]
+      }
+     ],
+     "parent": "Notice that the Steady State theory and the Big Bang were rivals in the same years. Many cards also name people who were overlooked, such as Cecilia Payne and Ralph Alpher."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the wins and say who is the champion. Then choose one card where the person was overlooked, and say what you think should have been done about it.",
+     "say": "Which card named someone who deserved more credit? How could science make sure good ideas are not missed?",
+     "kid": "Count the wins. Pick one card and say how its person could have been credited sooner.",
+     "adult": false,
+     "parent": "Credit can go to the first to think of an idea, the first to publish it or those who convince others. There is no single right answer, which is why astronomers voted in 2018 to call a law by two names. Ask which view your child finds the fairest.",
+     "think": "If you could add one more card to the game, whose discovery would it be?"
+    }
+   ]
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-band",
+   "item": "Wide flat pyjama elastic, 1 metre",
+   "kind": "material",
+   "why": "For the stretching band, which marks and stretches evenly. A metre costs about Rs 10 to 20 at a tailor's or haberdashery shop.",
+   "url": "https://www.amazon.in/s?k=flat+elastic+tape",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Cut open a wide rubber band from a pack of rubber bands. Any elastic from an old waistband works."
+  },
+  {
+   "id": "b-marker",
+   "item": "A permanent marker",
+   "kind": "tool",
+   "why": "For marking the band and for the cross card. A marker costs about Rs 20 to 40.",
+   "url": "https://www.amazon.in/s?k=permanent+marker",
+   "used_in": [
+    "e1",
+    "e2"
+   ],
+   "plan": "Use a dark ballpoint pen. It marks on elastic, though less strongly."
+  },
+  {
+   "id": "b-tumbler",
+   "item": "Clear plastic tumblers, a set",
+   "kind": "material",
+   "why": "For the milky fog test, where you must see through the water. A set costs about Rs 50 to 100.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+tumbler",
+   "used_in": [
+    "e2",
+    "ch1"
+   ],
+   "plan": "Cut the top off a clear plastic bottle. Never use glass."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small torch",
+   "kind": "tool",
+   "why": "For the milky fog test. A small torch costs about Rs 80 to 200.",
+   "url": "https://www.amazon.in/s?k=led+torch+small",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Use a phone's light with the screen switched off, held to the side. Never shine it into anyone's eyes."
+  },
+  {
+   "id": "b-pump",
+   "item": "A cycle pump or a football pump",
+   "kind": "tool",
+   "why": "For the squeezed-air activity. A hand pump costs about Rs 100 to 250.",
+   "url": "https://www.amazon.in/s?k=hand+air+pump",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Borrow a pump from a neighbour, a cycle shop or a school. Or skip this activity."
+  },
+  {
+   "id": "b-tape",
+   "item": "A tailor's measuring tape, 150 centimetres",
+   "kind": "tool",
+   "why": "For the long tape of 1,380 crore years. It costs about Rs 30 to 100.",
+   "url": "https://www.amazon.in/s?k=tailor+measuring+tape",
+   "used_in": [
+    "p1",
+    "e1"
+   ],
+   "plan": "Tape strips of paper end to end to make 138 centimetres, and mark it with a ruler."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and sheets",
+   "kind": "print",
+   "why": "For the 25 discovery cards and the worksheets. About 6 pages cost around Rs 10 to 30 at a print shop. A plain home printer works too.",
+   "url": "https://www.amazon.in/s?k=a4+paper+500+sheets",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the 25 cards by hand onto small pieces of paper, with the year on the back."
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A friend says the Big Bang was an explosion at one spot in empty space. What is wrong with that picture?",
+   "opts": [
+    "Space itself grew everywhere, with no outside and no single spot",
+    "It was too quiet to be an explosion",
+    "It happened at the centre of the Milky Way"
+   ],
+   "a": 0,
+   "why": "The theory says space expanded everywhere at once, so there was no empty room outside and no one place to point to. The name is a poor picture of it. If you chose the centre of our galaxy, remember that every place was part of it.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A cyclist 36 kilometres away is moving off steadily at 12 kilometres each hour. How long ago did she leave?",
+   "opts": [
+    "2 hours",
+    "24 hours",
+    "3 hours"
+   ],
+   "a": 2,
+   "why": "Distance divided by speed gives the time, so 36 ÷ 12 = 3. If you chose 24, you subtracted instead of dividing. If you chose 2, you divided by the wrong number.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Galaxy A is twice as far as galaxy B and moves away twice as fast. How do their distance-divided-by-speed times compare?",
+   "opts": [
+    "A's time is twice as long",
+    "They are the same",
+    "A's time is half as long"
+   ],
+   "a": 1,
+   "why": "Doubling both the distance and the speed leaves distance ÷ speed unchanged. This is why every far galaxy gives about the same age for the universe.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why was the early universe so hot?",
+   "opts": [
+    "Everything was squeezed close together, and squeezing a gas heats it",
+    "It was very close to the Sun",
+    "Stars were burning everywhere"
+   ],
+   "a": 0,
+   "why": "A gas that is squeezed into a smaller space gets hotter. There were no stars or Sun yet, so they cannot have been the cause.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "The part of the universe we can see doubles in width as it expands. What happens to its temperature?",
+   "opts": [
+    "It doubles",
+    "It falls to about half",
+    "It stays the same"
+   ],
+   "a": 1,
+   "why": "A bigger space is a cooler space. When the part we can see was a thousand times smaller across, it was about a thousand times hotter.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Old gas clouds are about one quarter helium. Why does this support a hot, closely packed start?",
+   "opts": [
+    "Stars have made all of the helium",
+    "Helium is lighter than air",
+    "Only the first minutes were hot enough to make that much helium"
+   ],
+   "a": 2,
+   "why": "Stars make some helium, but not nearly enough. The hot first minutes made about one quarter of it. If you chose the lighter-than-air fact, that is true but does not say where the helium came from.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "The oldest light comes from every direction in the sky. What does that suggest?",
+   "opts": [
+    "We sit at the centre of the universe",
+    "The early universe glowed everywhere",
+    "A bright star sits behind our telescopes"
+   ],
+   "a": 1,
+   "why": "A glow from all directions suggests the whole early universe was hot and bright, not one place. We are not at a special centre.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which is the best reason a correct idea may be ignored for many years?",
+   "opts": [
+    "Its finders were less well known than the doubters",
+    "Correct ideas are always accepted at once",
+    "Ideas lose value as they get older"
+   ],
+   "a": 0,
+   "why": "The history of science has many overlooked ideas, often from people who were young, women or from outside the main centres. A good idea needs evidence and also someone willing to listen.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "The Steady State theory said the far universe looks like the near one. How could that be tested?",
+   "opts": [
+    "Wait a billion years and look again",
+    "Weigh the Earth very exactly",
+    "Look at far galaxies, seen as they were long ago, and compare"
+   ],
+   "a": 2,
+   "why": "Looking far is looking back, so far galaxies show the universe's past. The far universe looks different from the near one, which went against the Steady State idea.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why was the Steady State theory good science, though it turned out wrong?",
+   "opts": [
+    "It was never taken seriously",
+    "It made a clear claim that observations could test",
+    "It could not be tested at all"
+   ],
+   "a": 1,
+   "why": "A good theory sticks its neck out. The Steady State said exactly what the far universe should look like, and the tests went against it. A theory that cannot be tested is the worse kind.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "When we count back with the Big Bang sums, they give an endless temperature at the start. What does this show?",
+   "opts": [
+    "The theory stops working there",
+    "The universe was infinitely hot",
+    "The universe began at that moment for certain"
+   ],
+   "a": 0,
+   "why": "Endless numbers are a sign that a theory has been pushed past where it works. The tested history begins a tiny fraction of a second after the count reaches zero.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question has no tested answer yet?",
+   "opts": [
+    "Was the early universe hotter than it is now?",
+    "Did the first atoms form after the first minutes?",
+    "Was there anything before the hot early universe?"
+   ],
+   "a": 2,
+   "why": "Both of the others are well tested. What came before the hot start is only ideas so far, such as a bounce or many universes, and none has been checked.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A headline says 'new telescope breaks the Big Bang'. What should you check first?",
+   "opts": [
+    "How large the headline is",
+    "What was actually measured, and what the scientists said",
+    "Whether the telescope was expensive"
+   ],
+   "a": 1,
+   "why": "A headline can claim much more than a measurement shows. Look for what was measured and what the scientists themselves said.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Two careful ways of measuring the expansion rate disagree. What does that most likely put in doubt?",
+   "opts": [
+    "Details of what the universe contains or how fast things happened",
+    "That the universe was ever hot",
+    "That galaxies are moving apart at all"
+   ],
+   "a": 0,
+   "why": "Scientists work out whether the measurements or the details of the picture must change. None of these results questions that the universe was once hot and closely packed.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Counting back and the hot early universe (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can do the counting-back sum and say why the early universe was hot. It also checks the kinds of evidence for a hot beginning.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A mark moves from 2 cm to 4 cm from home in 10 seconds. What is its speed, in centimetres each second?",
+     "a": "0.2",
+     "why": "The mark moved 2 centimetres in 10 seconds, so 2 ÷ 10 = 0.2 centimetres each second.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A mark is 12 cm from home and moving away at 0.6 cm each second. Distance divided by speed is ____ seconds.",
+     "a": [
+      "20"
+     ],
+     "why": "12 ÷ 0.6 = 20 seconds. This is how long ago the mark would have been at home, if it had always moved at that speed.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "The Big Bang happened at one place in the universe, and we could point to it.",
+     "a": false,
+     "why": "False. The theory says space expanded everywhere at once, so every place we can see was part of it.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into 'evidence for a hot beginning' or 'not evidence'.",
+     "cats": [
+      "Evidence",
+      "Not evidence"
+     ],
+     "items": [
+      [
+       "far galaxies moving apart",
+       "Evidence"
+      ],
+      [
+       "the amount of helium in old gas clouds",
+       "Evidence"
+      ],
+      [
+       "the faint glow coming from every direction",
+       "Evidence"
+      ],
+      [
+       "the colour of the Moon",
+       "Not evidence"
+      ],
+      [
+       "the number of days in a year",
+       "Not evidence"
+      ],
+      [
+       "the speed of a train",
+       "Not evidence"
+      ]
+     ],
+     "a": "as given",
+     "why": "The three kinds of evidence in the lesson all point to a hot, closely packed start. The Moon's colour, the year and a train say nothing about it.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each person to what they found or proposed.",
+     "pairs": [
+      [
+       "Georges Lemaître",
+       "the universe is expanding, and it may have begun from one packed state"
+      ],
+      [
+       "Cecilia Payne",
+       "stars are overwhelmingly hydrogen and helium"
+      ],
+      [
+       "Ralph Alpher",
+       "the first light should still fill the sky"
+      ],
+      [
+       "Meghnad Saha",
+       "an equation for how hot gas changes the dark lines in starlight"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each of these people did work that others later built on, and some were credited late. Good science often needs a few people who are not yet well known.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of temperature, hottest first.",
+     "a": [
+      "The universe at one second old",
+      "The universe at three minutes old",
+      "The universe when the first atoms formed",
+      "Space today"
+     ],
+     "why": "At one second the universe was about 1,000 crore degrees. At three minutes it was about 100 crore degrees, and at 3.8 lakh years it was about 3,000 degrees. Today it is about 2.7 degrees above absolute zero.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "The visible universe was once 1,000 times smaller and 1,000 times hotter. Space is 2.7 degrees today. How hot was it then?",
+     "a": "2700",
+     "why": "2.7 × 1,000 = 2,700 degrees, which is close to the 3,000 degrees at the time the first atoms formed.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'The universe was once the size of a grain of sand.' What do they mean, and what might mislead?",
+     "lines": 3,
+     "a": "They mean the part we can see today was once squeezed into a space that small. It might mislead if you think the whole universe was that small, because the whole may be endless.",
+     "why": "A strong answer says tiny means the visible part, and that the whole universe may have been endless then too.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a band marked at 0, 2, 4 and 6 centimetres, and the same band stretched to double. Write the new distances.",
+     "a": "A band with four marks at 0, 2, 4 and 6 centimetres. Below it the same band with its marks at 0, 4, 8 and 12 centimetres. The distances are written beside the marks.",
+     "why": "Doubling the band doubles every mark's distance from the 0 mark. The farther marks move farther.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why could nothing be seen through the early universe, before the first atoms formed?",
+     "opts": [
+      "Loose electrons scattered the light, like fog",
+      "There were no stars yet to shine",
+      "Space was completely empty"
+     ],
+     "a": 0,
+     "why": "Loose electrons knock light in every direction, so the young universe was a glowing fog. When electrons joined nuclei to make atoms, light could go straight. If you chose no stars, the glow was from the hot gas itself.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "In the 1950s, some astronomers favoured the Steady State theory and others the Big Bang theory.",
+     "views": [
+      {
+       "who": "A supporter of Steady State (an imagined view)",
+       "says": "A universe with no beginning leaves no mysterious first moment to explain, and the new matter needed is far too little to notice."
+      },
+      {
+       "who": "A supporter of the Big Bang (an imagined view)",
+       "says": "If the universe always looked the same, far and near should match. The far universe should look different if it had a history."
+      }
+     ],
+     "ask": "Which would you have backed in 1955, and why? Was the loser a waste of time?",
+     "a": "Answers vary. A strong answer says both made claims that could be tested, and that the tests later went against Steady State. A good theory that loses still teaches us what to look for.",
+     "why": "Steady State was good science because it could be tested, and the tests settled it. No answer is marked right, because in 1955 the tests were not yet done.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A theory that turns out wrong has been a waste of time for science.",
+     "a": false,
+     "why": "False. A theory that makes testable claims shows what to look for, and its failure teaches us something. The Steady State theory led to useful tests.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "When we count back to zero, the sums of the theory stop ____.",
+     "a": [
+      "working"
+     ],
+     "why": "Endless numbers are a sign that a theory has been pushed past where it can be used. The tested history starts a tiny fraction of a second after the count reaches zero.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "If one measurement does not fit one prediction, the whole Big Bang theory must be thrown away.",
+     "a": false,
+     "why": "False. Scientists first check whether the measurement or the details of the picture must change. The recent puzzles question details, not that the universe was once hot and packed.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Write one question about the very first moment of the universe that nobody can answer yet. Say how to start finding out.",
+     "lines": 3,
+     "a": "Answers vary. Good questions ask what came before the hot early universe, or what started the expansion. A good answer names something a telescope or a theory could check.",
+     "why": "A strong answer asks a question that tests cannot yet settle and says what could be tried next.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Distances, temperatures and big numbers (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet checks big numbers, the counting-back sum and the three kinds of evidence. It also asks you to think about credit and teaching.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "The counting-back sum gives about 14 billion years, but the careful answer is 13.8 billion. Why the small difference?",
+     "opts": [
+      "The galaxies are not really moving",
+      "The sum is wrong by about two per cent every time",
+      "The speed of expansion has not been perfectly steady"
+     ],
+     "a": 2,
+     "why": "The plain sum assumes that the speed never changed. The careful answer allows for the changes. A small difference tells us the speed changed only a little.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "13.8 billion years is the same as ____ crore years.",
+     "a": [
+      "1380"
+     ],
+     "why": "A billion is a hundred crore, so 13.8 billion = 13.8 × 100 = 1,380 crore.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "In 400 kilograms of old gas, helium is about 25 in every 100 by weight. How many kilograms are helium?",
+     "a": "100",
+     "why": "25 in every 100 is one quarter, and one quarter of 400 is 100 kilograms.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Stars made most of the helium in the universe.",
+     "a": false,
+     "why": "False. Stars do make some helium, but all the stars that ever shone could have made only a small part of it. Most of it came from the first minutes.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, earliest first.",
+     "a": [
+      "The first atoms form",
+      "The first stars light up",
+      "The Sun and Earth form",
+      "The oldest clear signs of life on Earth"
+     ],
+     "why": "The fog clears at 3.8 lakh years. The first stars light up at about 10 to 20 crore years. The Sun and Earth form at about 920 crore years, and life is clear about 350 crore years ago.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each kind of evidence to what it shows.",
+     "pairs": [
+      [
+       "Far galaxies moving apart",
+       "the universe has been expanding"
+      ],
+      [
+       "The amount of helium in old gas",
+       "the first minutes were hot enough to make atomic centres"
+      ],
+      [
+       "The faint glow from every direction",
+       "light that was set free when the first atoms formed"
+      ],
+      [
+       "Quasars far more common at great distances",
+       "the universe has changed with time"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each kind of evidence answers a different question. Together they give a stronger case than any one.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Lemaître's 1927 paper was in French and few read it. Suggest two ways to make sure good ideas are not missed.",
+     "lines": 3,
+     "a": "Answers vary. For example, journals could be read in many languages, or reviewers could look for work from people outside the main centres. Papers could also be shared widely.",
+     "why": "A strong answer names two ideas, such as translation, wider sharing or fairer credit, and says how each would help.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What would a Steady State universe predict about the faint radio sources, near and far?",
+     "opts": [
+      "They would look alike, near and far",
+      "The far ones would look younger",
+      "There would be no far ones"
+     ],
+     "a": 0,
+     "why": "The Steady State theory said the universe is the same at all times, so far and near should look alike. The far universe looks different, which went against it.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the universe at three times: small and hot, medium, and large and cool. Label each hot or cold.",
+     "a": "Three circles in a row. The small one is coloured orange and labelled hot. The medium one is labelled warm. The large one is labelled cool, with the word cold beside it and dots for galaxies.",
+     "why": "The universe expanded and cooled, so the early universe was small and hot and the late universe is big and cold.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "A teacher asks whether schools should say 'the Big Bang is the beginning of everything'.",
+     "views": [
+      {
+       "who": "A teacher who wants a short sentence (an imagined view)",
+       "says": "Children need a simple, clear story, and 'the beginning of everything' is easy to remember."
+      },
+      {
+       "who": "A scientist who wants it exact (an imagined view)",
+       "says": "The theory describes how the hot early universe changed. It does not describe a first instant, so 'the beginning of everything' claims too much."
+      }
+     ],
+     "ask": "Which would you use in a school book? What does each view leave out?",
+     "a": "Answers vary. A strong answer sees that a short sentence is easy but may hide that the first instant is not known. No view is marked right, because teachers and scientists often disagree about how much to simplify.",
+     "why": "The first view values being clear. The second values being exact about what is known. Good teaching tries to be both.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why do scientists keep trying to break the Big Bang theory?",
+     "opts": [
+      "Because they dislike it",
+      "A theory that survives hard tests deserves more trust",
+      "Because a theory should never be believed"
+     ],
+     "a": 1,
+     "why": "Testing a theory as hard as possible is how science grows. A theory that has passed many tests is trusted more, and not believed without question.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "A mark 3 cm from home is 9 cm away after 10 seconds of stretching. What is that distance divided by its speed?",
+     "a": "15",
+     "why": "The mark moved 6 centimetres in 10 seconds, which is 0.6 centimetres each second. Then 9 ÷ 0.6 = 15 seconds.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "One cubic centimetre of space holds about 400 photons of old light. A 200 cubic centimetre tumbler holds ____ photons.",
+     "a": [
+      "80000"
+     ],
+     "why": "400 × 200 = 80,000 photons.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "If the two ways of measuring the expansion rate agree one day, the Big Bang is proven true for ever.",
+     "a": false,
+     "why": "False. Science does not prove a theory for ever. It tests it, and a theory that passes many tests is trusted. New measurements can still change the details.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Someone predicted a find years before others made it, and the finders won the prize. Is that fair? Give a reason each way.",
+     "lines": 3,
+     "a": "Answers vary. One argument for fair is that the prize was for the measurement that proved it. One argument against is that the idea was first put forward by someone else, who deserves credit too.",
+     "why": "A strong answer gives a reason for each side and does not say that only one is right.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Sums, claims and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to use the counting-back sum and big numbers, to sort claims by what they predict, and to say how sure scientists are.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "The marks at 2, 4 and 6 cm all give 20 seconds, but the stretching took 10. Why is the sum longer?",
+     "opts": [
+      "The marks were already apart before the stretching began",
+      "The marks were stretched twice",
+      "The ruler was too short"
+     ],
+     "a": 0,
+     "why": "The sum counts back to when the marks would have been together if they had always moved at that speed. Because they started apart, the sum gives a longer time than the stretch took.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "On the band, the mark at 6 cm gave a different time from the mark at 2 cm.",
+     "a": false,
+     "why": "False. Each mark gave about the same time. The farther mark moved farther and faster, so the ratio was the same.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "4.6 billion years is ____ crore years.",
+     "a": [
+      "460"
+     ],
+     "why": "4.6 × 100 = 460 crore years. The Earth is about 460 crore years old.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "The Sun and Earth formed 460 crore years ago, and the universe is 1,380 crore years old. How old was the universe then?",
+     "a": "920",
+     "why": "1,380 − 460 = 920 crore years.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each claim into what the Steady State predicted and what the Big Bang predicted.",
+     "cats": [
+      "Steady State",
+      "Big Bang"
+     ],
+     "items": [
+      [
+       "far galaxies look just like near ones",
+       "Steady State"
+      ],
+      [
+       "new atoms appear in the widening gaps",
+       "Steady State"
+      ],
+      [
+       "the far universe looks younger than the near one",
+       "Big Bang"
+      ],
+      [
+       "a faint glow from a hot start fills the sky",
+       "Big Bang"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each theory made different claims about what we should see. The far universe and the faint glow went with the Big Bang.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Explain why endless numbers in a sum show that a theory has stopped working. Use an everyday example.",
+     "lines": 3,
+     "a": "A good example is a car's speed worked out as 5 metres in 0 seconds, which gives an endless speed. The sum cannot be used there. In the same way, the Big Bang sums give an endless temperature at the first instant, which means the theory cannot be used there.",
+     "why": "A strong answer gives a plain example where the numbers become endless and says what that means for the theory.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a band with marks at 0, 3 and 6 cm, stretched to triple over 10 seconds. Write the new distances and speeds.",
+     "a": "A band with marks at 0, 3 and 6 cm and then at 0, 9 and 18 cm. The speeds are 0.6 and 1.2 centimetres each second. Distance ÷ speed is 15 seconds for each.",
+     "why": "The marks move 6 and 12 centimetres in 10 seconds. 9 ÷ 0.6 = 15 and 18 ÷ 1.2 = 15, so each mark gives the same time.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Some astronomers say the two expansion-rate values signal new physics, and others say a measurement error has not been found.",
+     "views": [
+      {
+       "who": "An astronomer who suspects new physics (an imagined view)",
+       "says": "Two careful methods disagree by more than they should. The difference may be a clue to something we have not found."
+      },
+      {
+       "who": "An astronomer who suspects a hidden error (an imagined view)",
+       "says": "These measurements are very hard, and a small mistake in one step could explain the whole difference."
+      }
+     ],
+     "ask": "What would you want to know before you decided? Which new measurement would help?",
+     "a": "Answers vary. A strong answer says a third independent method would help, and that nobody yet knows. No view is marked right, because scientists still discuss it.",
+     "why": "Both views are reasonable. The disagreement is a real open question that more measurements may settle.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "At one second the universe was about 1,000 crore degrees. The Sun's centre is about 1.5 crore. How many times hotter?",
+     "opts": [
+      "About 7 times",
+      "About 70 times",
+      "About 700 times"
+     ],
+     "a": 2,
+     "why": "1,000 ÷ 1.5 is about 667, which is about 700. The young universe was hotter than any star.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Galaxies moving apart, helium in old gas, the oldest light, the brightness of Venus.",
+     "a": "The brightness of Venus, because it has nothing to do with the early universe. The other three are kinds of evidence for a hot beginning.",
+     "why": "Three separate kinds of evidence point to a hot, closely packed start. Venus belongs to our own Solar System.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which is a rival idea about what came before the hot early universe?",
+     "opts": [
+      "An earlier universe shrank, bounced and began to expand",
+      "The universe was a ball of fire in a larger room",
+      "Science has proved that there was nothing before"
+     ],
+     "a": 0,
+     "why": "Several mathematical ideas, such as a bounce, many universes or a time that begins smoothly, have been proposed. None has been tested yet.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A galaxy seen by the Webb telescope was less than 30 crore years after the start. About what per cent of 1,380 crore years is 30 crore?",
+     "a": "2",
+     "why": "30 ÷ 1,380 is about 0.02, which is about 2 per cent. That is a very early galaxy.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Recent puzzling measurements show that the universe was never hot and closely packed.",
+     "a": false,
+     "why": "False. The puzzles are about details, such as how fast the universe expands and how quickly galaxies grew. None questions that the universe was once hot and closely packed.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Why do three separate kinds of evidence make a stronger case than one kind alone?",
+     "lines": 3,
+     "a": "If one kind of evidence is wrong, the others still stand. Three kinds that agree are less likely to be a mistake. Each also tests a different part of the idea.",
+     "why": "A strong answer says that independent evidence can check each other, so a mistake in one does not break the case.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "What does 'the universe was once tiny' mean?",
+     "opts": [
+      "The whole universe was the size of a grain of sand",
+      "The visible part was squeezed small, and the whole may be endless",
+      "The universe was inside a larger empty room"
+     ],
+     "a": 1,
+     "why": "The theory is about the part we can see today. If the whole is endless, it was endless then too, and closely packed everywhere.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "applications": [
+  "A pressure cooker or a cycle pump is the squeezed-gas rule at home. Next time a grown-up uses a pump, feel the barrel after a few quick strokes and think of the early universe, packed close and very hot.",
+  "Old radio sets and TV antennas picked up some of the oldest light as a faint hiss between channels. Ask someone who remembers an old television without a signal, and think that a small part of the snow was the glow from the start.",
+  "Doctors, engineers and farmers also count backwards from what they measure. Ask one of them how they count back from what they see.",
+  "A road engineer works out when a bridge started to crack from the speed at which the crack is growing. Ask someone who looks after buildings how they decide how long a crack has been growing.",
+  "A phone's weather app is a count forwards from the state of the air today. Read a forecast and think that scientists also count forwards and backwards from the same kind of sums.",
+  "The Ooty Radio Telescope in the Nilgiris was built by a team led by Govind Swarup to look at the faint far universe. Look up a picture of it, and notice how long it is.",
+  "A newspaper's science page may report a new result about the early universe. Read it, and find what was measured, what the scientists said and what the headline claims."
+ ],
+ "spotted": [
+  {
+   "text": "Pump up a tyre or a football and feel the pump. Notice that the barrel gets warm when you squeeze air, and think of the packed early universe.",
+   "art": "A child pumping a football while holding the barrel."
+  },
+  {
+   "text": "Look at a foggy morning, or at steam on a mirror. Notice that you cannot see through the fog, and think of the early universe as a glowing fog.",
+   "art": "A foggy street with the far end of the road hidden."
+  },
+  {
+   "text": "Look at the white noise on an untuned old radio or television, if you can find one. Notice the hiss, and remember that a tiny part of the old noise was the oldest light.",
+   "art": "An old television screen showing snow and a radio dial beside it."
+  },
+  {
+   "text": "Drink a glass of water and think of the hydrogen atoms in it. Notice that these atoms are as old as the universe.",
+   "art": "A tumbler of water with two small hydrogen atoms drawn around each water molecule."
+  },
+  {
+   "text": "Watch a rubber band or a piece of elastic being stretched, such as a waistband. Notice that points on it move away from each other, and that the far ones move farther.",
+   "art": "A piece of elastic with dots on it being stretched between two hands."
+  },
+  {
+   "text": "Look at a cooling cup of tea, and think about how you could tell from its warmth how long ago it was poured. Notice what you would have to assume.",
+   "art": "A cup of tea with a faint wisp of steam and a clock."
+  }
+ ],
+ "ask_kids": [
+  "If you and the farthest galaxy were once part of the same glow, are you still part of it? What would you say?",
+  "A friend says there was a bang. What would you ask them to explain?",
+  "How would you check a newspaper headline about the universe before you believed it?",
+  "If a sum gives endless numbers, what could that tell you about the sum?",
+  "Why do you think some people liked the idea of a universe with no beginning, and others did not?",
+  "Whose work in this lesson do you think deserved more credit, and why?",
+  "What would you like to ask a scientist who looks at the oldest light?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the universe go to the doctor?",
+   "a": "It was feeling a little stretched!"
+  },
+  {
+   "j": "What did the hydrogen atom say to the oxygen atom?",
+   "a": "'I've been around since the first minutes. You are the newcomer from a star!'"
+  },
+  {
+   "j": "Why did the rubber band go to school?",
+   "a": "To learn how to stretch its mind."
+  },
+  {
+   "j": "Why is the universe like a cooling cup of tea?",
+   "a": "Both were hotter when they were smaller, and both get cooler as they spread out."
+  },
+  {
+   "j": "What did the astronomer say to the very old light?",
+   "a": "'You are late, but you are very welcome!'"
+  },
+  {
+   "j": "Why couldn't the early universe be seen through?",
+   "a": "It was in a fog about it."
+  },
+  {
+   "j": "What did one galaxy say to the other as the band stretched?",
+   "a": "'We are drifting apart, but it is not you, it is the space between us.'"
+  },
+  {
+   "j": "Why did the Big Bang theory never get lost?",
+   "a": "It always counted its steps backwards."
+  },
+  {
+   "j": "What do you call a very old hydrogen atom in your water bottle?",
+   "a": "A 1,380-crore-year-old drink!"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A band has marks at 3, 6 and 9 centimetres. It is stretched to triple its length over 10 seconds. Find each mark's new distance and speed, and the time given by distance divided by speed.",
+   "answer": "The new distances are 9, 18 and 27 centimetres. The speeds are 0.6, 1.2 and 1.8 centimetres each second. Each mark gives 15 seconds.",
+   "explain": "Tripling gives 3 × 3 = 9, 6 × 3 = 18 and 9 × 3 = 27. The marks move 6, 12 and 18 centimetres in 10 seconds, so the speeds are 0.6, 1.2 and 1.8. Then 9 ÷ 0.6 = 15, 18 ÷ 1.2 = 15 and 27 ÷ 1.8 = 15.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem extends the band experiment to a stretch of three times and shows that every mark gives the same time.",
+   "why_maths": "Distance divided by speed is the same for every mark when the stretching is even. This is why one galaxy's distance and speed can give the age of the whole universe."
+  },
+  {
+   "problem": "The Sun and Earth formed 460 crore years ago. The universe is 1,380 crore years old. Find the universe's age when they formed, and write it as a fraction of the universe's age today in its simplest form.",
+   "answer": "920 crore years, which is two-thirds of today's age.",
+   "explain": "1,380 − 460 = 920. The fraction is 920 ÷ 1,380 = 92 ÷ 138 = 46 ÷ 69 = 2 ÷ 3. So the universe was two-thirds of its present age.",
+   "math_unit": "math.number-sense.big-numbers.L4",
+   "how": "p1",
+   "context": "This problem uses crores to find how old the universe was when the Earth formed.",
+   "why_maths": "Crores let us write very long times in short numbers. A fraction in simplest form shows how the Earth's age compares with the universe's."
+  },
+  {
+   "problem": "When the part of the universe we can see was 1,100 times smaller across than now, it was about 1,100 times hotter. Space today is 2.7 degrees above absolute zero. Find the temperature then. Say how it compares with the surface of a cool red star at about 3,000 degrees.",
+   "answer": "About 2,970 degrees, very close to 3,000 degrees.",
+   "explain": "2.7 × 1,100 = 2,970. This is within 1 per cent of 3,000 degrees, which is the temperature at which the first atoms formed.",
+   "math_unit": "math.multiplication.scaling.L4",
+   "how": "a3",
+   "context": "This problem scales today's temperature to find the temperature when the first atoms formed.",
+   "why_maths": "When a space grows, its temperature falls in step. Multiplying by the same factor both ways is how astronomers connect the temperature now to the temperature then."
+  },
+  {
+   "problem": "Each cubic centimetre of space holds about 400 photons of the oldest light. A classroom is 6 metres long, 5 metres wide and 3 metres high. Find its volume in cubic metres and in cubic centimetres, and about how many photons are in it, in crores.",
+   "answer": "The volume is 90 cubic metres, which is 9 crore cubic centimetres. There are about 3,600 crore photons.",
+   "explain": "6 × 5 × 3 = 90 cubic metres. One cubic metre is 10 lakh cubic centimetres, so 90 cubic metres is 9,00,00,000, which is 9 crore. Then 9 crore × 400 = 3,600 crore.",
+   "math_unit": "math.length.kilometres-and-conversions.L4",
+   "how": "e2",
+   "context": "This problem scales a small count of photons up to the size of a classroom.",
+   "why_maths": "The oldest light is everywhere, and counting it in a room needs the volume and a change of units. It shows how a tiny count adds up in a large space."
+  },
+  {
+   "problem": "The ripples in the oldest light are about one part in 1,00,000. How many millimetres is that on a hill 50 metres high?",
+   "answer": "0.5 millimetres.",
+   "explain": "50 metres is 50,000 millimetres. 50,000 ÷ 1,00,000 = 0.5 millimetres.",
+   "math_unit": "math.measurement-basics.standard-units.L4",
+   "how": "e1",
+   "context": "This problem makes a tiny fraction into a size you can picture.",
+   "why_maths": "One part in a lakh is a very small fraction. Turning it into millimetres on a hill shows how small the ripples were, and why they were hard to find."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.story-of-universe.L4",
+  "title": "From One Hot Glow",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The Big Bang explained simply, found by searching 'Big Bang for kids'",
+   "channel": "to be found",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the picture of space growing everywhere at once, with no centre and no outside.",
+   "check": "Search for a short explainer that does not show an explosion in empty space, and preview it. No id has been checked yet."
+  },
+  {
+   "title": "The oldest light, found by searching 'cosmic microwave background explained'",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a faint hiss in a radio antenna turned out to be the glow left from the time the first atoms formed.",
+   "check": "Search for a short explainer on the cosmic microwave background and preview it. No id has been checked yet."
+  },
+  {
+   "title": "Cecilia Payne and what the stars are made of, found by searching 'Cecilia Payne story'",
+   "channel": "to be found",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To hear the story of the student who found that stars are mostly hydrogen and helium, and whose work was overlooked.",
+   "check": "Search for a short biography video and preview it. No id has been checked yet."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "How many crore years are in one billion years?",
+   "a": "100 crore years."
+  },
+  {
+   "q": "What is 13.8 billion years in crore years?",
+   "a": "1,380 crore years."
+  },
+  {
+   "q": "What does distance divided by speed give?",
+   "a": "The time the trip has taken, if the speed stayed the same."
+  },
+  {
+   "q": "What does a gas do when it is squeezed into a smaller space?",
+   "a": "It gets hotter."
+  },
+  {
+   "q": "What is the lowest temperature there can be?",
+   "a": "Absolute zero, about minus 273 degrees Celsius."
+  },
+  {
+   "q": "Is the Big Bang an explosion in empty space?",
+   "a": "No. Space itself expanded everywhere at once."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a3",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

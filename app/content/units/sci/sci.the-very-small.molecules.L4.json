@@ -3,7 +3,7 @@
  "title": "Molecules: how atoms join, and why the joining decides what a thing is",
  "level": 4,
  "summary": {
-  "text": "Hydrogen is a gas that burns, and oxygen is the gas that keeps a fire going. Join two atoms of hydrogen to one of oxygen and you get water, which puts fires out. How can that be? In this lesson you pile drops of water on a coin until the dome bursts, and build molecules from clay balls to explain what you saw. You find that the same set of atoms can be joined in two ways to make two different substances. Then you meet the people who learnt to see the shapes of molecules, and the arguments about what a molecule really is.",
+  "text": "Hydrogen burns and oxygen keeps a fire going, yet two atoms of hydrogen joined to one of oxygen make water, which puts fires out. How can that be? In this lesson you pile drops of water on a coin until the dome bursts, and build molecules from clay balls to explain what you saw. You find that the same set of atoms can be joined in two ways to make two different substances. Then you meet the people who learnt to see the shapes of molecules, and the arguments about what a molecule really is.",
   "art": "A coin with a tall, wobbling dome of water on it, a dropper above, and beside it three clay balls joined by two sticks in a bent shape."
  },
  "intro": {
@@ -664,7 +664,2316 @@
    "Structures of smell sensors with a molecule in place first seen from 2021."
   ],
   "flashcard_words": [
-   "atom", "molecule", "element", "compound", "formula", "hydrogen", "oxygen", "carbon", "nitrogen", "electron", "bond", "covalent bond", "double bond", "electric charge", "polar molecule", "hydrogen bond", "surface tension", "soap", "dense", "crystal", "ozone", "ultraviolet light", "chemical reaction", "isomer", "mirror-image molecule", "model", "methane", "polymer", "protein", "amino acid", "DNA", "collagen", "ethylene", "X-ray", "X-ray crystallography", "reductionism", "emergence", "heavy water"
+   "atom",
+   "molecule",
+   "element",
+   "compound",
+   "formula",
+   "hydrogen",
+   "oxygen",
+   "carbon",
+   "nitrogen",
+   "electron",
+   "bond",
+   "covalent bond",
+   "double bond",
+   "electric charge",
+   "polar molecule",
+   "hydrogen bond",
+   "surface tension",
+   "soap",
+   "dense",
+   "crystal",
+   "ozone",
+   "ultraviolet light",
+   "chemical reaction",
+   "isomer",
+   "mirror-image molecule",
+   "model",
+   "methane",
+   "polymer",
+   "protein",
+   "amino acid",
+   "DNA",
+   "collagen",
+   "ethylene",
+   "X-ray",
+   "X-ray crystallography",
+   "reductionism",
+   "emergence",
+   "heavy water"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Atom",
+   "meaning": "A tiny building block of all matter. Atoms are far too small to see.",
+   "example": "Everything you can touch, from a coin to a coconut, is made of atoms.",
+   "art": "A tiny ball with a small centre and a cloud around it."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of two or more atoms joined together, which moves about as one piece.",
+   "example": "A water molecule is three atoms joined: two hydrogens and one oxygen.",
+   "art": "Three balls joined in a bent shape."
+  },
+  {
+   "term": "Element",
+   "meaning": "A kind of atom, with its own number of protons. Hydrogen, oxygen, carbon and nitrogen are elements.",
+   "example": "Pure copper is made of one element only.",
+   "art": "Four boxes labelled with hydrogen, oxygen, carbon and nitrogen."
+  },
+  {
+   "term": "Compound",
+   "meaning": "A substance made of two or more kinds of atom joined together.",
+   "example": "Water is a compound of hydrogen and oxygen.",
+   "art": "A drop of water with a hydrogen and an oxygen symbol beside it."
+  },
+  {
+   "term": "Formula",
+   "meaning": "The letters and small numbers that tell which atoms are in a molecule and how many of each.",
+   "example": "The formula of water is H2O. The small 2 says there are two hydrogens.",
+   "art": "H2O written in large letters with the 2 circled."
+  },
+  {
+   "term": "Hydrogen",
+   "meaning": "The lightest atom. A gas made of hydrogen atoms burns easily.",
+   "example": "Two hydrogens join to oxygen in every molecule of water.",
+   "art": "A small white ball marked H."
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "An atom that makes two bonds. The oxygen in the air is a gas of pairs of oxygen atoms.",
+   "example": "You breathe in oxygen, and a fire needs it to keep burning.",
+   "art": "A red ball marked O."
+  },
+  {
+   "term": "Carbon",
+   "meaning": "An atom that makes four bonds and can join to other carbon atoms in chains and rings.",
+   "example": "Charcoal, diamond and the sugar in a mango all hold carbon.",
+   "art": "A black ball marked C with four sticks."
+  },
+  {
+   "term": "Nitrogen",
+   "meaning": "An atom that makes three bonds. About 78 of every 100 molecules in air are nitrogen.",
+   "example": "Air is mostly nitrogen, in pairs of atoms.",
+   "art": "A blue ball marked N with three sticks."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very light particle with a negative electric charge, found around the centre of an atom.",
+   "example": "Two atoms share a pair of electrons to make a bond.",
+   "art": "A tiny dot with a minus sign near a ball."
+  },
+  {
+   "term": "Bond",
+   "meaning": "A join between two atoms. The word covalent means that the join is made by sharing electrons.",
+   "example": "Each hydrogen atom makes one bond, oxygen two, nitrogen three and carbon four.",
+   "art": "Two balls joined by a short stick."
+  },
+  {
+   "term": "Covalent bond",
+   "meaning": "A join between two atoms made by a pair of electrons that the two atoms share.",
+   "example": "The two hydrogens in a water molecule are each joined to the oxygen by a covalent bond.",
+   "art": "Two balls with a shared cloud between them."
+  },
+  {
+   "term": "Double bond",
+   "meaning": "A join in which two pairs of electrons are shared, so two atoms are joined by two sticks.",
+   "example": "In carbon dioxide, each oxygen is joined to the carbon by a double bond.",
+   "art": "Two balls joined by two parallel sticks."
+  },
+  {
+   "term": "Electric charge",
+   "meaning": "A property that some tiny parts of things have. It can be positive or negative.",
+   "example": "The oxygen end of a water molecule is slightly negative.",
+   "art": "A ball with a plus sign on one side and a minus on the other."
+  },
+  {
+   "term": "Polar molecule",
+   "meaning": "A molecule with a slightly positive end and a slightly negative end.",
+   "example": "Water is a polar molecule because it is bent, so its two sides do not cancel.",
+   "art": "A bent water molecule with a plus on the hydrogen side and a minus on the oxygen side."
+  },
+  {
+   "term": "Hydrogen bond",
+   "meaning": "The pull between the positive hydrogen end of one water molecule and the negative oxygen end of the next.",
+   "example": "Hydrogen bonds hold water molecules to each other, which is why water is a liquid.",
+   "art": "Three water molecules joined by dotted lines."
+  },
+  {
+   "term": "Surface tension",
+   "meaning": "The pull of molecules on each other at the surface of a liquid, which makes the surface act like a stretched skin.",
+   "example": "Surface tension holds the dome of water on a coin.",
+   "art": "A dome of water on a coin with arrows pulling inwards."
+  },
+  {
+   "term": "Soap",
+   "meaning": "A substance whose molecules have a head that is attracted to water and a tail that is attracted to oil.",
+   "example": "Soap weakens the water's skin, and lifts oil away when you wash.",
+   "art": "A long soap molecule with a round head and a wavy tail."
+  },
+  {
+   "term": "Dense",
+   "meaning": "How much matter there is in a given space. A dense thing is heavy for its size.",
+   "example": "Ice is less dense than water, so it floats.",
+   "art": "Two boxes of the same size, one packed tight and one loose."
+  },
+  {
+   "term": "Crystal",
+   "meaning": "A solid whose atoms sit in a regular pattern, repeated in every direction.",
+   "example": "A grain of salt is a tiny crystal shaped like a cube.",
+   "art": "A cube made of tiny balls in neat rows."
+  },
+  {
+   "term": "Ozone",
+   "meaning": "A gas whose molecule is three oxygen atoms joined, written O3. A thin layer of it high in the air absorbs harmful sunlight.",
+   "example": "Ozone is made of the same atoms as the oxygen you breathe, yet it is a different substance.",
+   "art": "Three red balls joined in a bent shape."
+  },
+  {
+   "term": "Ultraviolet light",
+   "meaning": "Light of a colour beyond violet that our eyes cannot see. It can harm skin and eyes.",
+   "example": "Sunlight holds ultraviolet light, and a layer of ozone absorbs most of it.",
+   "art": "A band of sunlight with a stripe beyond violet."
+  },
+  {
+   "term": "Chemical reaction",
+   "meaning": "A change in which bonds break and new bonds form, so the same atoms end up joined in a new way.",
+   "example": "When hydrogen burns, the atoms join to make water.",
+   "art": "Two hydrogen molecules and one oxygen molecule turning into two water molecules."
+  },
+  {
+   "term": "Isomer",
+   "meaning": "One of two or more molecules that have exactly the same atoms, joined in different ways. Isomers are different substances.",
+   "example": "Ethanol and dimethyl ether are isomers, both made of 2 carbons, 6 hydrogens and 1 oxygen.",
+   "art": "Two clay models built from the same balls in different arrangements."
+  },
+  {
+   "term": "Mirror-image molecule",
+   "meaning": "One of a pair of molecules that are mirror images of each other, like a left and right hand.",
+   "example": "One form of carvone smells of spearmint and the mirror form smells of caraway.",
+   "art": "A left hand and a right hand facing each other."
+  },
+  {
+   "term": "Model",
+   "meaning": "A picture, a rule or a set of sums that we use to explain something and to make predictions.",
+   "example": "A clay ball-and-stick model shows which atoms are joined, and leaves out colour and motion.",
+   "art": "A clay model of water on a table."
+  },
+  {
+   "term": "Methane",
+   "meaning": "A molecule with one carbon joined to four hydrogens. It is the main gas in gobar gas.",
+   "example": "Methane is CH4. Gobar gas burns because it is mostly methane.",
+   "art": "One black ball with four white balls joined to it."
+  },
+  {
+   "term": "Polymer",
+   "meaning": "A very long molecule made of many small units joined end to end.",
+   "example": "Polythene is a polymer made of thousands of small units.",
+   "art": "A long chain of beads."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A long chain of amino acids that folds into an exact shape and does a job in a living cell.",
+   "example": "Haemoglobin is a protein who carries oxygen in your blood.",
+   "art": "A twisted chain of beads folded into a shape."
+  },
+  {
+   "term": "Amino acid",
+   "meaning": "One of the small units from which proteins are built.",
+   "example": "A protein is a chain of amino acids, joined like beads.",
+   "art": "A bead with a small hook on each side."
+  },
+  {
+   "term": "DNA",
+   "meaning": "The long molecule inside a cell that holds the instructions for building and running a living being.",
+   "example": "DNA are long paired chains. Rosalind Franklin took the X-ray picture that revealed their double coil.",
+   "art": "A twisted ladder."
+  },
+  {
+   "term": "Collagen",
+   "meaning": "A protein that gives skin and tendons their strength, made of three chains wound like a rope.",
+   "example": "G. N. Ramachandran and Gopinath Kartha worked out the structure of collagen at Madras in 1954.",
+   "art": "Three strands wound into a rope."
+  },
+  {
+   "term": "Ethylene",
+   "meaning": "A small gas molecule that a ripening banana gives off, which makes nearby fruit ripen faster.",
+   "example": "An unripe mango in a bag with a ripe banana usually ripens sooner.",
+   "art": "A banana with small arrows going out to a mango."
+  },
+  {
+   "term": "X-ray",
+   "meaning": "A form of light of very high energy that passes through soft things and is stopped by bone or crystals.",
+   "example": "X-rays are used to take a picture of a bone, and of the atoms in a crystal.",
+   "art": "A hand shown as bones on a screen."
+  },
+  {
+   "term": "X-ray crystallography",
+   "meaning": "A method of finding where the atoms sit in a crystal, from the pattern of spots that X-rays make after passing through it.",
+   "example": "Dorothy Hodgkin used it to find the structure of penicillin and insulin.",
+   "art": "X-rays passing through a crystal onto a spotted screen."
+  },
+  {
+   "term": "Reductionism",
+   "meaning": "The view that a whole can be fully explained by the laws of its parts.",
+   "example": "A reductionist says that water's behaviour follows from hydrogen and oxygen alone.",
+   "art": "A machine taken apart into small pieces."
+  },
+  {
+   "term": "Emergence",
+   "meaning": "The view that a whole can have behaviour that must be studied in its own right, and cannot be guessed from the parts alone.",
+   "example": "One water molecule is not wet. Wetness appears only with very many molecules.",
+   "art": "A single drop of water beside a river."
+  },
+  {
+   "term": "Heavy water",
+   "meaning": "Water whose hydrogens are a heavier kind of hydrogen.",
+   "example": "In a mix of heavy and ordinary water, hydrogens swap places so that most molecules soon hold one of each kind.",
+   "art": "Two glasses of water with different coloured dots."
+  },
+  {
+   "term": "Vibration",
+   "meaning": "A quick movement to and fro.",
+   "example": "Water molecules in steam vibrate and bounce about all the time.",
+   "art": "A ball moving quickly back and forth."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each patch of a surface.",
+   "example": "Air pressing on a drop of water on a coin helps to keep it rounded.",
+   "art": "Arrows pressing in on a drop of water."
+  },
+  {
+   "term": "Quantum",
+   "meaning": "The word for the rules that govern the very small, such as atoms and electrons.",
+   "example": "Quantum physics describes a molecule as a shared cloud of electrons.",
+   "art": "A cloud shape around several small dots."
+  },
+  {
+   "term": "Energy",
+   "meaning": "The word for what makes things move, heat or shine. Science has no final definition of it, only rules for calculating it.",
+   "example": "Burning hydrogen gives out energy as heat and light.",
+   "art": "A flame with small arrows going out."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Drops on a Coin: how many drops can a coin hold?",
+   "mins": 30,
+   "days": 1,
+   "question": "How many drops of water can sit on a coin before the dome spills? What happens if the water has a little soap in it?",
+   "predict": "Guess how many drops plain water will hold, and how many soapy water will hold. Say why you think so.",
+   "fair_test": "Use the same coin, the same dropper and the same height for every drop. Rinse and dry the coin between liquids. Try each liquid three times, because one try can be a fluke.",
+   "results_table": [
+    "Liquid",
+    "Try 1: drops",
+    "Try 2: drops",
+    "Try 3: drops"
+   ],
+   "materials": [
+    {
+     "item": "a clean, flat coin",
+     "qty": 1
+    },
+    {
+     "item": "a dropper, such as from a medicine bottle, or a thin straw to use as a pipette",
+     "qty": 1
+    },
+    {
+     "item": "two small cups",
+     "qty": 2
+    },
+    {
+     "item": "tap water",
+     "qty": 1
+    },
+    {
+     "item": "dish soap",
+     "qty": 1
+    },
+    {
+     "item": "a tray",
+     "qty": 1
+    },
+    {
+     "item": "a clean cloth or paper towel",
+     "qty": 1
+    }
+   ],
+   "safety": "Keep soapy water away from eyes and mouth, and do not drink it. Coins are small parts, so keep them away from little ones.",
+   "schedule": [],
+   "record": "Fill in the table. Draw the side view of the dome on the coin, with the rim of the coin drawn in.",
+   "context": "In this test you count how many drops of water a coin can hold. The dome that rises above the coin's rim is the skin of the water, and soap weakens it.",
+   "setup": [
+    {
+     "art": "A coin lying flat on a tray, with a dropper above it releasing one drop, and a cup of water beside it.",
+     "caption": "1. Lay the coin flat on a tray. Fill the dropper from the cup."
+    },
+    {
+     "art": "A side view of a tall dome of water bulging above a coin's rim.",
+     "caption": "2. Add drops one at a time. Count them until the dome spills."
+    },
+    {
+     "art": "A cup of water with a drop of soap, and the same coin held up and dried.",
+     "caption": "3. Mix a little soap into water. Rinse and dry the coin, then try again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 5,
+     "do": "Wash the coin with plain water and dry it with a clean cloth. Lay it flat on the tray. Put about half a cup of tap water in one cup. Put half a cup of tap water with 1 drop of dish soap in the other.",
+     "say": "Why do you think a clean coin matters? Guess how many drops it can hold.",
+     "kid": "Wash and dry the coin. Lay it flat on the tray. Mix the soapy water in a second cup.",
+     "adult": false,
+     "parent": "The tray must be level, and the coin must lie flat. Do the plain water tries first, because a trace of soap on the coin spoils the plain-water result. Label the two cups."
+    },
+    {
+     "id": "e1s2",
+     "mins": 8,
+     "do": "Fill the dropper with plain water. Hold it about 1 centimetre above the coin. Add one drop at a time and count each. Stop when the water spills over the rim. Write the number. Do it 3 times, drying the coin each time.",
+     "say": "Look at the dome from the side at eye level. What is holding the edge of the water up?",
+     "kid": "Add one drop at a time. Count each drop. Stop when the water spills. Do it 3 times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many drops did the coin hold?",
+       "good": [
+        "Usually many more than you guessed, often 20 or more. The number depends on your coin and dropper."
+       ]
+      },
+      {
+       "q": "What shape was the water?",
+       "good": [
+        "A dome, higher than the coin's rim."
+       ]
+      }
+     ],
+     "parent": "Counts depend on the coin and the dropper, so compare within your own results, not with other families. Hold the dropper at the same height each time. If the first drop slides off, the coin is not flat."
+    },
+    {
+     "id": "e1s3",
+     "mins": 8,
+     "do": "Wash the coin well with plain water and dry it. Now use the soapy water. Add one drop at a time and count. Stop when it spills. Do it 3 times.",
+     "say": "Will the soapy dome be taller or shorter? Guess first.",
+     "kid": "Use the soapy water. Add one drop at a time. Count. Do it 3 times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many drops did the soapy water hold, compared with plain water?",
+       "good": [
+        "Far fewer. The dome is flatter and spills sooner."
+       ]
+      }
+     ],
+     "parent": "If you want a third liquid, try a cooking oil that is liquid, such as sunflower or groundnut. Wash the coin with soap and rinse it very well afterwards."
+    },
+    {
+     "id": "e1s4",
+     "mins": 5,
+     "do": "Compare your numbers. Say what the test cannot tell us. A coin and a dropper are not the same in every home. How could you make the test fairer?",
+     "say": "What did soap change? What would you test next?",
+     "kid": "Say what soap did. Say one thing this test cannot tell you.",
+     "adult": false,
+     "parent": "The answer comes later, from the shape of the water molecule. Let the child say a guess first.",
+     "think": "Nothing joins the edge of the water to the coin, and yet the dome stays. What do you think is holding it?"
+    },
+    {
+     "id": "e1s5",
+     "mins": 4,
+     "do": "Pour the water down the sink. Rinse the cups and dry the coin.",
+     "say": "Clear up. Where does the soapy water go?",
+     "kid": "Tidy up. Pour the water down the sink.",
+     "adult": false
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Same Atoms, Two Molecules: build ethanol and dimethyl ether from clay",
+   "mins": 25,
+   "days": 1,
+   "question": "With 2 carbon, 6 hydrogen and 1 oxygen balls, how many different molecules can you build? Every ball needs its right number of sticks.",
+   "predict": "Guess how many different molecules you can build from the same 9 balls. Say why you think so.",
+   "fair_test": "Use exactly the same 9 balls in every build. Change only which ball is joined to which. Check every atom's sticks each time, because one stick too many or too few makes a wrong molecule.",
+   "results_table": [
+    "Build",
+    "How the atoms are joined (draw it)",
+    "Does every atom have its right number of sticks?"
+   ],
+   "materials": [
+    {
+     "item": "clay or dough balls in three colours: 2 black, 6 white and 1 red",
+     "qty": 9
+    },
+    {
+     "item": "toothpicks cut in half by a grown-up, or short matchstick-size pieces of coconut broom stick",
+     "qty": 16
+    },
+    {
+     "item": "a plate",
+     "qty": 1
+    }
+   ],
+   "safety": "Toothpick pieces are sharp and small. Keep them, and the balls, away from little ones. A grown-up cuts the toothpicks and pushes the sharp ends well inside the balls. Do not taste or smell any real ethanol or ether.",
+   "schedule": [],
+   "record": "Draw each molecule you built. Write the name of the two that work.",
+   "context": "In this test you build models of molecules from clay, using the rule that hydrogen makes 1 bond, oxygen 2 and carbon 4. You will find that the same atoms can be joined in two ways.",
+   "setup": [
+    {
+     "art": "A plate with 2 black clay balls, 6 white balls and 1 red ball, and a pile of short sticks.",
+     "caption": "1. Make 2 black balls for carbon, 6 white for hydrogen and 1 red for oxygen."
+    },
+    {
+     "art": "A clay model of water: one red ball with two white balls joined by sticks in a bent shape.",
+     "caption": "2. Practise by building water and methane first."
+    },
+    {
+     "art": "Two clay models side by side. One has two black balls joined to each other. The other has a red ball between two black balls.",
+     "caption": "3. Build the two ways to join all 9 balls."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Make the balls. Carbon is black and the biggest. Hydrogen is white and the smallest. Oxygen is red and in between. Learn the rule: each hydrogen gets 1 stick, each oxygen gets 2 and each carbon gets 4. Every stick must join two balls.",
+     "say": "The colours are a code that chemists use. What is the rule for sticks?",
+     "kid": "Make 2 black balls, 6 white balls and 1 red ball. Learn the stick rule.",
+     "adult": true,
+     "parent": "A grown-up cuts the toothpicks in half. Push the sharp ends in so they cannot prick anyone. The colours are a code begun by August Wilhelm Hofmann in 1865. Atoms have no colour."
+    },
+    {
+     "id": "e2s2",
+     "mins": 5,
+     "do": "Practise. Build water with 1 red ball and 2 white balls. Then build methane with 1 black ball and 4 white balls. Check each ball's sticks.",
+     "say": "Does every ball have its right number of sticks? Is water straight or bent?",
+     "kid": "Build water and methane. Count each ball's sticks.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many sticks does each atom of water have?",
+       "good": [
+        "Oxygen has 2 sticks, one to each hydrogen. Each hydrogen has 1."
+       ]
+      },
+      {
+       "q": "What shape is water?",
+       "good": [
+        "Bent, like a wide V, with an angle of about 104 degrees."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 8,
+     "do": "Now use all 9 balls: 2 black, 6 white, 1 red. Join them so that every ball has its right number of sticks. Draw what you built. Then take it apart and find a different way. Hint: try putting the red ball in a different place.",
+     "say": "Is there another way to join the same balls? Try the red ball at the end, and then in the middle.",
+     "kid": "Join all 9 balls. Draw it. Then take it apart and find a different way.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many different ways did you find?",
+       "good": [
+        "Two. In one, the two black balls are joined and the red ball is at the end with a white ball. In the other, the red ball is in the middle between the two black balls."
+       ]
+      }
+     ],
+     "parent": "The two ways are ethanol and dimethyl ether. In ethanol the carbons are joined and the oxygen is at the end, with a hydrogen on it. In dimethyl ether the oxygen sits in the middle with a carbon on each side. A ball with a stick left over, or too few sticks, means the molecule is wrong."
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "Check each model. Count the sticks on every ball. Write the names: ethanol and dimethyl ether.",
+     "say": "Which is the liquid in hand sanitiser? Which is the gas used in spray cans?",
+     "kid": "Check each ball's sticks. Write the two names.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the same in both molecules, and what is different?",
+       "good": [
+        "The atoms are the same: 2 carbon, 6 hydrogen and 1 oxygen. The joins are different."
+       ]
+      }
+     ],
+     "parent": "Ethanol is a liquid that boils at 78 degrees Celsius. Dimethyl ether is a gas that boils at about 24 degrees below zero. They are different substances. Do not taste or smell either."
+    },
+    {
+     "id": "e2s5",
+     "mins": 3,
+     "do": "Say what a clay model leaves out. Say one thing it shows truly.",
+     "say": "The model is not a small copy. What is wrong with it?",
+     "kid": "Say one thing the model shows and one thing it leaves out.",
+     "adult": false,
+     "parent": "Real atoms have no colour. Bonds are not sticks. Real molecules never stop moving. The model is true about which atoms are joined, and about the bond counts.",
+     "think": "The two models have the same list of atoms. If the list is the same, what makes them different?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Pepper Runs Away: touch a plate of water with soap",
+   "mins": 15,
+   "days": 1,
+   "context": "A pinch of pepper floats on the skin of water. A touch of soap breaks the skin where it lands and the pepper rushes to the rim.",
+   "materials": [
+    {
+     "item": "a steel plate or a wide shallow bowl",
+     "qty": 1
+    },
+    {
+     "item": "tap water",
+     "qty": 1
+    },
+    {
+     "item": "ground black pepper",
+     "qty": 1
+    },
+    {
+     "item": "dish soap",
+     "qty": 1
+    },
+    {
+     "item": "a toothpick or a fingertip",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Sprinkle pepper on water, touch with soap and watch."
+    }
+   ],
+   "record": "Draw the plate before and after. Draw arrows for the way the pepper moved.",
+   "setup": [
+    {
+     "art": "A plate of still water with a thin sprinkle of pepper floating on the surface.",
+     "caption": "1. Fill the plate with water. Sprinkle pepper evenly."
+    },
+    {
+     "art": "A soapy fingertip touching the middle of the water, and pepper rushing outward to the rim.",
+     "caption": "2. Touch the middle with a soapy finger. Watch the pepper."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Fill the plate with water about 1 centimetre deep. Wait for the water to be still. Sprinkle a very small pinch of pepper evenly on the surface. Do not smell the pepper.",
+     "say": "The pepper floats on the water's skin. Is it moving?",
+     "kid": "Fill the plate. Wait until the water is still. Sprinkle a little pepper on top.",
+     "adult": false,
+     "parent": "A thin sprinkle works better than a thick one. If the pepper sinks, use a smaller pinch from higher up."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Touch the middle of the water with a clean fingertip. Nothing should happen. Now put a tiny dot of dish soap on the same fingertip and touch the middle again.",
+     "say": "Guess first. What will the pepper do when the soap touches the water?",
+     "kid": "Touch the water with a clean finger. Then with a soapy finger. Watch.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the pepper do with the clean finger?",
+       "good": [
+        "Almost nothing."
+       ]
+      },
+      {
+       "q": "What did it do with the soapy finger?",
+       "good": [
+        "It rushed to the rim, away from the soap."
+       ]
+      }
+     ],
+     "parent": "Soap weakens the skin where it touches. The strong skin at the rim then pulls the pepper outward. Rinse the plate afterwards."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Try again with the same plate after rinsing and refilling. Does it work again?",
+     "say": "Why will the second try be harder? Where did the soap go?",
+     "kid": "Rinse the plate. Refill it. Try again. Is it the same?",
+     "adult": false,
+     "think": "The soap's tail does not like water. Where do you think the soap molecules gathered?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The Floating Clip: a steel clip on water",
+   "mins": 15,
+   "days": 1,
+   "context": "A steel clip is far denser than water, yet it can rest on the surface. The skin of water holds it up, until soap breaks the skin.",
+   "materials": [
+    {
+     "item": "a small steel paper clip",
+     "qty": 1
+    },
+    {
+     "item": "a bowl of water",
+     "qty": 1
+    },
+    {
+     "item": "a fork",
+     "qty": 1
+    },
+    {
+     "item": "a small square of tissue",
+     "qty": 1
+    },
+    {
+     "item": "dish soap",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Float a clip on water, then add soap."
+    }
+   ],
+   "record": "Draw the clip on the water from the side, with a dent in the surface.",
+   "setup": [
+    {
+     "art": "A paper clip lying on a small square of tissue that is just touching the water's surface.",
+     "caption": "1. Lay the clip on a small tissue on top of the water."
+    },
+    {
+     "art": "The tissue sinking away and the clip floating, with a small dent in the water surface under it.",
+     "caption": "2. The tissue sinks, and the clip stays on top."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Fill a bowl with water. Lay a small square of tissue gently on the water. Place a dry clip on the tissue. Push the tissue down with the tip of a fork until it sinks. The clip should stay up.",
+     "say": "Steel is heavier than water. Will the clip sink?",
+     "kid": "Lay a tissue on the water. Put the clip on it. Push the tissue under.",
+     "adult": false,
+     "parent": "It needs a gentle hand. Use a very dry clip. If it sinks, try again with a smaller clip or a fork to lower the clip itself. Look from the side."
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Look at the water round the clip from the side. Then touch a tiny dot of soap on the water far from the clip. Watch the clip.",
+     "say": "What do you see round the clip? What will the soap do?",
+     "kid": "Look from the side. Then touch soap to the water. Watch.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened to the clip when soap was added?",
+       "good": [
+        "It sank, or slid away. The soap weakens the water's skin."
+       ]
+      }
+     ],
+     "think": "The clip is far denser than water. What is holding it up?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Ice Takes More Room: mark the water, freeze it, look again",
+   "mins": 20,
+   "days": 2,
+   "context": "Ice floats because it takes up more room than the water that made it. This shows it with a marked cup and a freezer.",
+   "materials": [
+    {
+     "item": "a plastic cup with straight sides",
+     "qty": 1
+    },
+    {
+     "item": "water",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a marker pen",
+     "qty": 1
+    },
+    {
+     "item": "a freezer",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Fill a cup to a mark and put it in the freezer."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Measure the ice and float a piece in water."
+    }
+   ],
+   "record": "Write the height of water on day 1 and the height of ice on day 2. Draw the cup both times.",
+   "setup": [
+    {
+     "art": "A plastic cup with a line marked 5 centimetres up, filled with water to the line.",
+     "caption": "1. Fill the cup to the mark and note the height."
+    },
+    {
+     "art": "The same cup with a bulge of ice rising above the mark.",
+     "caption": "2. After freezing, the ice stands above the mark."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 10,
+     "do": "Day 1. Mark the cup 5 centimetres up. Fill it with water to the mark. Put the cup upright in the freezer, where it will not tip. Leave it overnight.",
+     "say": "Will the ice be at the line, above it or below it? Guess why.",
+     "kid": "Mark the cup. Fill it to the mark. Put it in the freezer.",
+     "adult": false,
+     "parent": "Use a cup that does not mind freezing. A plastic cup or a steel katori is fine. If your freezer is weak, wait one more day.",
+     "wait": "Leave it overnight"
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Day 2. Take out the cup. Measure how high the ice stands. Float a piece of ice in a bowl of water. Compare.",
+     "say": "Is the ice above or below the mark? Does it float?",
+     "kid": "Measure the ice. Float a piece in water. Write what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where is the top of the ice, compared with the mark?",
+       "good": [
+        "Above it, by about a tenth of the height, 4 or 5 millimetres. Ice takes up more room."
+       ]
+      },
+      {
+       "q": "Does the ice float?",
+       "good": [
+        "Yes. It is less dense than water."
+       ]
+      }
+     ],
+     "parent": "The bulge should be about one tenth. It may be uneven. Pond ice in Ladakh floats for the same reason, and fish live under it.",
+     "think": "Almost every other substance shrinks when it freezes. What is different about water?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Salt Cubes: look closely at a grain of salt",
+   "mins": 10,
+   "days": 1,
+   "context": "Salt is not made of separate molecules. It is a regular stack of charged atoms, and you can see the cubes with a magnifier.",
+   "materials": [
+    {
+     "item": "a magnifying glass or a phone camera with zoom",
+     "qty": 1
+    },
+    {
+     "item": "a pinch of coarse salt on a dark plate",
+     "qty": 1
+    },
+    {
+     "item": "a pinch of sugar on a dark plate",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Look at salt and sugar grains and draw them."
+    }
+   ],
+   "record": "Draw one grain of salt and one grain of sugar. Write how the shapes differ.",
+   "setup": [
+    {
+     "art": "A pinch of coarse salt on a dark plate with a magnifying glass above it.",
+     "caption": "1. Spread a pinch of salt on a dark plate."
+    },
+    {
+     "art": "A close drawing of a grain of salt as a small cube with flat sides.",
+     "caption": "2. Look closely at the grains and draw one."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 10,
+     "do": "Spread a pinch of coarse salt on a dark plate. Look at the grains with a magnifier, or zoom in with a phone camera. Do the same with sugar. Do not taste either. Draw one grain of each.",
+     "say": "Look at the shape of one grain. What do you notice about the edges?",
+     "kid": "Look at the salt. Draw one grain. Look at the sugar. Draw one grain.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What shape are most grains of salt?",
+       "good": [
+        "Small cubes, with flat faces and square corners."
+       ]
+      },
+      {
+       "q": "Why might a salt grain be cube-shaped?",
+       "good": [
+        "The atoms inside are stacked in a regular pattern, and the grain keeps that shape."
+       ]
+      }
+     ],
+     "parent": "This is a look and a drawing. Nothing is tasted. A grain that is not a perfect cube is normal.",
+     "think": "Salt does not break into separate salt molecules when it dissolves. What do you think happens to the stack?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The Molecule Museum: build ten molecules and make a card for each",
+   "days": 4,
+   "mins": 80,
+   "context": "In this project you build ten molecules from clay and check the bonds of each. Then you make a museum card for each, with its name, formula and where it is found at home.",
+   "materials": [
+    {
+     "item": "clay or dough balls in black, white, red and blue",
+     "qty": 40
+    },
+    {
+     "item": "toothpicks cut in half by a grown-up",
+     "qty": 40
+    },
+    {
+     "item": "cards or paper and a pen",
+     "qty": 10
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Build hydrogen, oxygen, nitrogen and water. Make their cards."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Build carbon dioxide, methane and ammonia. Make their cards."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Build propane and the two shapes of butane. Make their cards."
+    },
+    {
+     "day": 4,
+     "mins": 20,
+     "what": "Set out the museum and tell someone about each molecule."
+    }
+   ],
+   "record": "Make one card for each molecule: name, formula, a drawing, and where it is found at home.",
+   "setup": [
+    {
+     "art": "A tray of finished clay molecules with a small card in front of each one.",
+     "caption": "1. Build each molecule and write its card."
+    },
+    {
+     "art": "A child explaining the molecules to a grown-up in front of the tray.",
+     "caption": "2. On day 4, show the museum to someone."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Day 1. Build hydrogen (H2, 2 white balls joined by 1 stick), oxygen (O2, 2 red balls joined by 2 sticks), nitrogen (N2, 2 blue balls joined by 3 sticks) and water (H2O). Write a card for each.",
+     "say": "Use the stick rule. Hydrogen 1, oxygen 2, nitrogen 3 and carbon 4. Check each ball.",
+     "kid": "Build H2, O2, N2 and water. Check each ball's sticks. Write a card for each.",
+     "adult": false,
+     "parent": "A grown-up cuts the toothpicks and pushes the sharp ends in. Keep small balls and sticks away from little ones. If you miss a day, do the next set the day after.",
+     "wait": "Leave it until tomorrow"
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Day 2. Build carbon dioxide (1 black ball joined by two sticks to each of 2 red balls), methane (CH4) and ammonia (1 blue ball with 3 white balls). Write a card for each.",
+     "say": "Does the carbon in carbon dioxide have four sticks in all? Count them.",
+     "kid": "Build carbon dioxide, methane and ammonia. Check each ball. Write cards.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many sticks does the carbon in carbon dioxide have?",
+       "good": [
+        "Four, two to each oxygen."
+       ]
+      }
+     ],
+     "wait": "Leave it until tomorrow"
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Day 3. Build propane from 3 black balls in a row and 8 white balls. Then build two shapes of butane from 4 black and 10 white balls, one in a chain and one with a branch. Write a card for each.",
+     "say": "Butane has two shapes with the same atoms. Can you find both?",
+     "kid": "Build propane and two shapes of butane. Check each ball. Write cards.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the same about the two butanes, and what is different?",
+       "good": [
+        "Both use 4 black and 10 white balls. One is a chain and the other has a branch."
+       ]
+      }
+     ],
+     "parent": "Propane and butane are the gases in a cooking cylinder. Do not light anything. This is a model of the molecules only.",
+     "wait": "Leave it until tomorrow"
+    },
+    {
+     "id": "p1s4",
+     "mins": 20,
+     "do": "Day 4. Set out all ten models with their cards. Tell a grown-up, a friend or a sibling about each one.",
+     "say": "Which molecule was the hardest to build? Which is your favourite?",
+     "kid": "Set out your museum. Tell someone about each molecule.",
+     "adult": false,
+     "parent": "Ask the child to say how each stick rule shows in the model. Praise a careful check, not a quick build.",
+     "think": "You built ten molecules from four kinds of ball. What can a few kinds of atom make?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "c1",
+   "title": "The Water Sieve: find holes small enough to hold water",
+   "mins": 35,
+   "context": "This is a design problem. The skin of water can hold water in an upside-down cup, if the holes in the cover are small enough. Soap makes it leak.",
+   "problem": "Find a cloth or mesh with holes small enough to keep water in a cup turned upside down for 10 seconds. Then find the biggest holes that still work.",
+   "constraints": [
+    "Use only things you can find at home.",
+    "The test must be done over a sink or a big bowl.",
+    "The cup must hold at least half a cup of water.",
+    "The cloth must be held on with a rubber band."
+   ],
+   "materials": [
+    "a plastic cup",
+    "3 or 4 kinds of cloth or mesh, such as muslin, a tea strainer net, a tissue and a net bag",
+    "rubber bands",
+    "a sink or a big bowl",
+    "dish soap"
+   ],
+   "setup": [
+    {
+     "art": "A cup of water covered by a piece of cloth and held on with a rubber band.",
+     "caption": "1. Fill the cup. Cover it with cloth and hold it with a rubber band."
+    },
+    {
+     "art": "The cup turned over above a sink, with no water leaking through the cloth.",
+     "caption": "2. Turn the cup over above the sink. Does the water stay in?"
+    }
+   ],
+   "flow": [
+    {
+     "id": "c1s1",
+     "mins": 10,
+     "do": "Fill a cup half full. Cover it with the first cloth and fix it with a rubber band. Hold it over the sink and turn it over slowly. Does the water stay? Count to 10.",
+     "say": "Will the water stay or leak? Why?",
+     "kid": "Cover the cup with the cloth. Turn it over above the sink. Count to 10.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the water stay in?",
+       "good": [
+        "It depends on the cloth. A fine cloth often keeps the water in."
+       ]
+      }
+     ],
+     "parent": "Hold the cup with its mouth horizontal first, then turn it. Do not shake it. If water pours out at once, the holes are too large."
+    },
+    {
+     "id": "c1s2",
+     "mins": 15,
+     "do": "Try each cloth, from the finest to the coarsest. Write which ones hold the water and which do not. Find the coarsest one that holds.",
+     "say": "Which cloth holds the water? How big are its holes?",
+     "kid": "Try each cloth. Write which hold the water.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What decides whether the cloth holds?",
+       "good": [
+        "The size of the holes. Small holes let the water's skin stretch across them."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c1s3",
+     "mins": 10,
+     "do": "Add one drop of dish soap to the water in the cup. Try again with the cloth that held. What happens?",
+     "say": "Soap weakens the water's skin. What will happen?",
+     "kid": "Add a drop of soap. Try the best cloth again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the soap do?",
+       "good": [
+        "The water leaked. Soap weakens the skin that spanned the holes."
+       ]
+      }
+     ],
+     "think": "What other jobs could a skin of water do if you made holes the right size?"
+    }
+   ],
+   "general": [
+    "Choose a fine cloth, such as muslin or a tea strainer net, so the holes are small enough for the water's skin to span.",
+    "Test cloths from fine to coarse and stop at the coarsest that holds."
+   ],
+   "creative": [
+    "Pierce a piece of plastic with a pin to make holes of a chosen size, and see how many pinholes you can make before it leaks.",
+    "Make a cup that pours only when tilted, using a cloth cover with holes."
+   ],
+   "your_turn": "Find the best holes for your cloth and show why they work. There is more than one good answer."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Molecule Pairs: match each formula to its clue",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "Each formula card has a clue card that describes the same molecule or substance. You match them, and the back of the cards shows if you are right.",
+   "setup": [
+    {
+     "art": "A table with 24 cards laid out face up in four rows of six, formulas and clues mixed.",
+     "caption": "1. Cut out the 24 cards. Lay them out with the front up."
+    },
+    {
+     "art": "A player turning over two cards to see whether the numbers on the backs match.",
+     "caption": "2. Pick a formula card and a clue card that you think match. Turn them over."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 formula and clue cards, front and back",
+     "items": [
+      {
+       "f": "Formula: H2O",
+       "b": "Pair 1"
+      },
+      {
+       "f": "Clue: one oxygen joined to two hydrogens in a bent shape",
+       "b": "Pair 1"
+      },
+      {
+       "f": "Formula: CO2",
+       "b": "Pair 2"
+      },
+      {
+       "f": "Clue: the gas you breathe out, with two double bonds on one carbon",
+       "b": "Pair 2"
+      },
+      {
+       "f": "Formula: CH4",
+       "b": "Pair 3"
+      },
+      {
+       "f": "Clue: the main gas of gobar gas, four hydrogens on one carbon",
+       "b": "Pair 3"
+      },
+      {
+       "f": "Formula: NH3",
+       "b": "Pair 4"
+      },
+      {
+       "f": "Clue: one nitrogen with three hydrogens, each bond counted",
+       "b": "Pair 4"
+      },
+      {
+       "f": "Formula: O2",
+       "b": "Pair 5"
+      },
+      {
+       "f": "Clue: the gas in air that keeps a fire going, two atoms joined by a double bond",
+       "b": "Pair 5"
+      },
+      {
+       "f": "Formula: N2",
+       "b": "Pair 6"
+      },
+      {
+       "f": "Clue: about 78 of every 100 molecules in air, two atoms joined by three bonds",
+       "b": "Pair 6"
+      },
+      {
+       "f": "Formula: O3",
+       "b": "Pair 7"
+      },
+      {
+       "f": "Clue: three oxygen atoms with a sharp smell, which absorbs harmful sunlight high in the air",
+       "b": "Pair 7"
+      },
+      {
+       "f": "Formula: C3H8",
+       "b": "Pair 8"
+      },
+      {
+       "f": "Clue: three carbons in a chain, a gas in a cooking cylinder",
+       "b": "Pair 8"
+      },
+      {
+       "f": "Formula: C2H6O, oxygen at the end with a hydrogen on it",
+       "b": "Pair 9"
+      },
+      {
+       "f": "Clue: ethanol, a liquid that boils at 78 degrees",
+       "b": "Pair 9"
+      },
+      {
+       "f": "Formula: C2H6O, oxygen in the middle between two carbons",
+       "b": "Pair 10"
+      },
+      {
+       "f": "Clue: dimethyl ether, a gas used in spray cans",
+       "b": "Pair 10"
+      },
+      {
+       "f": "Formula: C6H12O6",
+       "b": "Pair 11"
+      },
+      {
+       "f": "Clue: glucose, the sugar in your blood, with the same atoms as fructose",
+       "b": "Pair 11"
+      },
+      {
+       "f": "Formula: NaCl",
+       "b": "Pair 12"
+      },
+      {
+       "f": "Clue: salt, which is a stack of charged atoms and not a molecule",
+       "b": "Pair 12"
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player and a column for pairs won",
+     "items": [
+      "Player name and pairs won, one row for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay all 24 cards face up in four rows of six. Each front begins 'Formula' or 'Clue'.",
+    "On your turn, pick one formula card and one clue card that you think match. Say why before you turn them over.",
+    "Turn the two cards over. If the backs show the same pair number, keep both cards and score one point. Either way, your turn then ends.",
+    "If the backs differ, put the cards back where they were, front up. Everyone has seen both numbers.",
+    "Every player has the same number of turns: 6 turns each for 2 players, 4 for 3 players and 3 for 4 players. Alone, take 12 turns and count your pairs. After the last turn, the player with the most pairs wins. If players tie, they share the win. In a second game, the player who sat last goes first."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the cards and lay them out front up in four rows of six. Keep the backs unseen until a pair is chosen.",
+     "say": "Each formula has a clue about the same substance. Read a few cards first.",
+     "kid": "Cut out the cards. Lay them out face up. Read them.",
+     "adult": false,
+     "parent": "Alone, play against the clock and count how many pairs you find in 12 turns."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Take turns. Pick one formula and one clue, say why, and turn them over.",
+     "say": "Say why you think these two match before you turn them.",
+     "kid": "Pick a formula and a clue. Say why they match. Turn them over.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do these two cards match?",
+       "good": [
+        "A good answer counts the atoms or the bonds, using the stick rule."
+       ]
+      },
+      {
+       "q": "Why might two formula cards look alike?",
+       "good": [
+        "Ethanol and dimethyl ether have the same atoms, joined in different ways."
+       ]
+      }
+     ],
+     "parent": "The two C2H6O cards are written so that the joins tell them apart. Let the child say how."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the pairs. Then turn over every card left and read the pairs you missed. Choose one pair and explain it in your own words.",
+     "say": "Which pair taught you the most? Why?",
+     "kid": "Count your pairs. Read the pairs you missed. Explain one in your own words.",
+     "adult": false,
+     "think": "Salt is not made of molecules. Which clue told you so?"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "What does the formula H2O tell you about one water molecule?",
+   "opts": [
+    "It has two hydrogen atoms and one oxygen atom",
+    "It has two oxygen atoms and one hydrogen atom",
+    "It has two atoms of water"
+   ],
+   "a": 0,
+   "why": "H stands for hydrogen and O for oxygen. The small 2 after H says there are two hydrogens.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "You hold a carbon ball in your clay kit. How many sticks does it need?",
+   "opts": [
+    "One",
+    "Two",
+    "Four"
+   ],
+   "a": 2,
+   "why": "Carbon makes four bonds. Hydrogen makes one, oxygen two and nitrogen three.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A friend builds water, with the oxygen ball joined to only one hydrogen. What is wrong?",
+   "opts": [
+    "Water has no oxygen",
+    "Oxygen makes two bonds, so it needs two hydrogens",
+    "Hydrogen makes two bonds"
+   ],
+   "a": 1,
+   "why": "Each oxygen must have two bonds, one to each hydrogen. With only one hydrogen the oxygen has a stick left over.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a dome of water rise above a coin's rim?",
+   "opts": [
+    "Water molecules pull each other, so the surface acts like a skin",
+    "Air pushes the water up",
+    "The coin is magnetic"
+   ],
+   "a": 0,
+   "why": "Each water molecule is held by its neighbours. At the surface the pull is sideways and inwards, which makes a skin.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a touch of soap flatten the dome?",
+   "opts": [
+    "Soap makes the water hotter",
+    "Soap is heavier than water",
+    "Soap gets between water molecules and weakens the skin"
+   ],
+   "a": 2,
+   "why": "A soap molecule has a head that likes water and a tail that does not. The tails crowd the surface and weaken the pull.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is not made of separate molecules?",
+   "opts": [
+    "A drop of water",
+    "A grain of salt",
+    "The gas you breathe out"
+   ],
+   "a": 1,
+   "why": "Salt is a regular stack of charged atoms, with no separate molecules. Water and carbon dioxide are made of molecules.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "When hydrogen burns to make water, what happens to the atoms?",
+   "opts": [
+    "They are destroyed",
+    "New atoms are made from the flame",
+    "They join in a new way, and none are made or lost"
+   ],
+   "a": 2,
+   "why": "A chemical reaction breaks bonds and makes new ones. The same atoms are there before and after.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Ethanol and dimethyl ether are made of the same atoms. Why are they different substances?",
+   "opts": [
+    "The atoms are joined in a different order",
+    "One has more atoms",
+    "They are different elements"
+   ],
+   "a": 0,
+   "why": "Each is 2 carbon, 6 hydrogen and 1 oxygen. The joins are different, and so are the properties.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Two models are both built from 2 carbon, 6 hydrogen and 1 oxygen. What must be true of both?",
+   "opts": [
+    "Both are the same shape",
+    "Each atom has its right number of bonds",
+    "Both are liquids"
+   ],
+   "a": 1,
+   "why": "Every atom must have the right number of sticks, or the molecule is not a real one. The joins can be different.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A clay model of water uses red and white balls. What does it leave out?",
+   "opts": [
+    "Which atoms are joined",
+    "How many atoms there are",
+    "Colour, constant motion, and that a bond is not a stick"
+   ],
+   "a": 2,
+   "why": "Real atoms have no colour, bonds are not sticks, and molecules never stop moving. The model is true about which atoms are joined.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "How do scientists find the shape of a molecule that no one can see?",
+   "opts": [
+    "X-rays through a crystal make spots that show atom positions",
+    "They look at it with a strong magnifying glass",
+    "They weigh it very exactly"
+   ],
+   "a": 0,
+   "why": "X-rays scatter off the atoms into a pattern of spots. From the spots, with long calculation, the positions can be worked out.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Many scientists doubted that molecules were real until about 1908. What changed their minds?",
+   "opts": [
+    "Nobody could see them, then someone could",
+    "Counting the jiggles of specks knocked by unseen molecules",
+    "A new kind of lamp"
+   ],
+   "a": 1,
+   "why": "Einstein showed in 1905 how jiggling specks could be used to count the unseen molecules, and Perrin measured it in 1908.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Atoms, bonds and water (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can read a formula, use the bond rule and explain why water forms a dome.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "What does the small 2 in H2O mean?",
+     "opts": [
+      "There are two oxygen atoms",
+      "There are two hydrogen atoms",
+      "The water has been used twice"
+     ],
+     "a": 1,
+     "why": "The number after a letter says how many atoms of that kind. H2O has two hydrogens.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Hydrogen makes ____ bond.",
+     "a": [
+      "1"
+     ],
+     "why": "Each hydrogen atom makes one bond. Oxygen makes two, nitrogen three and carbon four.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "How many atoms are in one molecule of carbon dioxide, CO2?",
+     "a": "3",
+     "why": "One carbon and two oxygens make 3 atoms.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Everything is made of molecules.",
+     "a": false,
+     "why": "False. Salt, metals and diamond are not made of separate molecules, and some gases are single atoms.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each substance into made of separate molecules or not.",
+     "cats": [
+      "Separate molecules",
+      "Not separate molecules"
+     ],
+     "items": [
+      [
+       "water",
+       "Separate molecules"
+      ],
+      [
+       "carbon dioxide",
+       "Separate molecules"
+      ],
+      [
+       "a grain of salt",
+       "Not separate molecules"
+      ],
+      [
+       "a copper vessel",
+       "Not separate molecules"
+      ],
+      [
+       "methane",
+       "Separate molecules"
+      ],
+      [
+       "helium in a balloon",
+       "Not separate molecules"
+      ]
+     ],
+     "a": "as given",
+     "why": "Water, carbon dioxide and methane are molecules. Salt and copper are stacks of atoms. Helium is single atoms.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each molecule to its formula.",
+     "pairs": [
+      [
+       "methane",
+       "CH4"
+      ],
+      [
+       "carbon dioxide",
+       "CO2"
+      ],
+      [
+       "oxygen in the air",
+       "O2"
+      ],
+      [
+       "ammonia",
+       "NH3"
+      ]
+     ],
+     "a": "as given",
+     "why": "Methane has one carbon and four hydrogens. Carbon dioxide has one carbon and two oxygens. Oxygen is a pair of atoms. Ammonia has one nitrogen and three hydrogens.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Soap is added to a dome of water on a coin. Use the words head and tail to say what happens.",
+     "lines": 3,
+     "a": "Soap molecules gather at the surface. The tails stick out and get between the water molecules. The pull between water molecules at the surface is weaker, so the dome falls.",
+     "why": "A strong answer says what each end of the soap molecule does and how that weakens the skin.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a clay model of water with balls and sticks. Show the angle.",
+     "a": "A red ball with two white balls joined by sticks in a bent shape like a wide V, with the angle marked near 104 degrees.",
+     "why": "Water is bent, with oxygen at the point of the V. Each hydrogen has one stick and the oxygen has two.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A steel needle floats on water. What holds it up?",
+     "opts": [
+      "The water's skin, from molecules pulling on each other",
+      "The needle is hollow",
+      "Air under the needle"
+     ],
+     "a": 0,
+     "why": "Steel is far denser than water, but the skin of water can hold a light thing at its surface.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "When hydrogen burns, atoms are destroyed.",
+     "a": false,
+     "why": "False. The atoms join in a new way to make water. None are made or lost.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Is a clay model a true picture of a molecule?",
+     "views": [
+      {
+       "who": "Chemists who build models, from August Wilhelm Hofmann in 1865 to today",
+       "says": "A model is true about which atoms are joined and the angles, and that is what we need."
+      },
+      {
+       "who": "Ernst Mach, about 1900",
+       "says": "A model is only a useful story. Atoms and molecules cannot be seen, so we should not say they are real."
+      }
+     ],
+     "ask": "Which view do you find more convincing? What could change your mind?",
+     "a": "Answers vary. No view is marked right, because the question of what a model shows is still discussed. A strong answer says what the model gets right and what it leaves out.",
+     "why": "Both views are held by real scientists. One is about usefulness and one is about reality.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out and why: H2O, CO2, CH4, NaCl?",
+     "a": "NaCl, because salt is a stack of charged atoms and not a separate molecule.",
+     "why": "The other three are molecules. NaCl is the formula of the pattern in salt.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from the fewest atoms in one molecule to the most.",
+     "a": [
+      "Water, H2O",
+      "Methane, CH4",
+      "Ethanol, C2H6O",
+      "Glucose, C6H12O6"
+     ],
+     "why": "Water has 3 atoms, methane 5, ethanol 9 and glucose 24.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why does ice float on water?",
+     "opts": [
+      "Ice is made of lighter atoms",
+      "Air is trapped inside ice",
+      "Its molecules lock into an open pattern and take up more room"
+     ],
+     "a": 2,
+     "why": "Frozen water takes up about one tenth more room, so ice is less dense than liquid water.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "How do we know the shape of a molecule that no one can see?",
+     "lines": 3,
+     "a": "Scientists shine X-rays through a crystal. The X-rays scatter into a pattern of spots, and from the pattern they work out where each atom sits.",
+     "why": "A strong answer names X-rays, a crystal and the pattern of spots.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Numbers, shapes and surfaces (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to count atoms and bonds, to explain water's surface, and to use the story of how molecules were found.",
+   "items": [
+    {
+     "t": "count",
+     "p": "Table sugar is C12H22O11. How many atoms are in one molecule?",
+     "a": "45",
+     "why": "12 + 22 + 11 = 45 atoms.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "In methane, CH4, the carbon makes ____ bonds.",
+     "a": [
+      "4"
+     ],
+     "why": "Carbon makes four bonds, one to each of the four hydrogens.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Hydrogen sulphide is a gas, and water is a liquid. Why?",
+     "opts": [
+      "Water's molecules hold each other by hydrogen bonds",
+      "Water is heavier",
+      "Water has more atoms"
+     ],
+     "a": 0,
+     "why": "Water molecules attract each other strongly, so they stay together as a liquid. Hydrogen sulphide molecules do not.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A water molecule is a straight line, H–O–H.",
+     "a": false,
+     "why": "False. It is bent, with an angle of about 104 degrees. If it were straight, its two ends would cancel and there would be no dome.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "One litre of water boils into about 1,700 litres of steam. How many litres of steam would 2 litres make?",
+     "a": "3,400",
+     "why": "2 × 1,700 = 3,400 litres.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each pair into isomers or not isomers.",
+     "cats": [
+      "Isomers",
+      "Not isomers"
+     ],
+     "items": [
+      [
+       "ethanol and dimethyl ether",
+       "Isomers"
+      ],
+      [
+       "glucose and fructose",
+       "Isomers"
+      ],
+      [
+       "oxygen O2 and ozone O3",
+       "Not isomers"
+      ],
+      [
+       "water and carbon dioxide",
+       "Not isomers"
+      ]
+     ],
+     "a": "as given",
+     "why": "Isomers have exactly the same atoms joined in different ways. Oxygen and ozone have different numbers of atoms, and water and carbon dioxide have different kinds.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each substance to how it is built.",
+     "pairs": [
+      [
+       "salt",
+       "a stack of charged atoms"
+      ],
+      [
+       "copper",
+       "atoms that share their outer electrons widely"
+      ],
+      [
+       "diamond",
+       "a network of carbon atoms, each bonded to four others"
+      ],
+      [
+       "argon",
+       "single atoms"
+      ]
+     ],
+     "a": "as given",
+     "why": "Not everything is made of separate molecules.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Hydrogen and oxygen make water. Explain why the weight before and after is the same.",
+     "lines": 3,
+     "a": "The same atoms are there before and after. Bonds break and new ones form, but no atom is made or lost, so the total weight is the same.",
+     "why": "A strong answer says no atom is made or lost.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw the two shapes of butane, C4H10: one in a straight chain and one with a branch.",
+     "a": "One drawing with four carbons in a row with hydrogens on each. One with three carbons in a row and a fourth carbon attached to the middle one, with hydrogens making ten in all.",
+     "why": "Both have 4 carbons and 10 hydrogens, with different joins.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is a chemical bond a real thing in nature?",
+     "views": [
+      {
+       "who": "Gilbert Lewis and Linus Pauling",
+       "says": "A bond is a real feature, a shared pair of electrons, and it explains millions of substances."
+      },
+      {
+       "who": "Charles Coulson, in the 1950s",
+       "says": "A molecule is a cloud of electrons with several centres. The bond is a helpful way of describing it, and not a separate thing."
+      }
+     ],
+     "ask": "Which view do you find more convincing? How could it matter?",
+     "a": "Answers vary. No view is marked right, because chemists still disagree. A strong answer says what each view explains.",
+     "why": "Both views work in practice. They differ on whether a bond is a thing in nature or a way of describing how electrons are spread.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why does pepper rush to the rim when you touch soapy water to the middle?",
+     "opts": [
+      "The soap pulls the pepper",
+      "The pepper is lighter than water",
+      "Soap weakens the middle, and the strong rim pulls the pepper out"
+     ],
+     "a": 2,
+     "why": "Soap breaks the skin where it lands. The skin that is still strong pulls the pepper away.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "How did jiggling specks in water help to show that molecules are real?",
+     "opts": [
+      "The specks are made of molecules",
+      "Unseen molecules knock the specks about, so counting the jiggles counts molecules",
+      "Molecules glow in the dark"
+     ],
+     "a": 1,
+     "why": "Einstein showed in 1905 how to use the jiggling to count molecules. Jean Perrin measured it in 1908.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Rosalind Franklin's X-ray picture helped reveal the double coil of DNA.",
+     "a": true,
+     "why": "True. Her student Raymond Gosling took part. The picture was shown to others without her knowledge.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "A molecule has 2 carbons (4 bonds each), 6 hydrogens (1 each), 1 oxygen (2). How many sticks?",
+     "a": "8",
+     "why": "2 × 4 = 8, plus 6, plus 2 is 16 bond-ends. Each stick has two ends, so 16 ÷ 2 = 8 sticks.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Name one thing a ball-and-stick model of ethanol shows truly and one thing it leaves out.",
+     "lines": 3,
+     "a": "It shows which atoms are joined and the number of bonds. It leaves out colour, that bonds are not sticks, and that the molecule is always moving.",
+     "why": "A strong answer gives one true thing and one thing left out.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Models, claims and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to weigh how models and formulas work, and to think about what chemists still argue about.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "One water molecule has no temperature and no surface. Where does the dome on the coin come from?",
+     "opts": [
+      "From each molecule's own skin",
+      "From very many molecules together",
+      "From the coin's shape"
+     ],
+     "a": 1,
+     "why": "Wetness, temperature and surface belong to very many molecules together. This is an example of emergence.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "New atoms are made when hydrogen and oxygen burn to make water.",
+     "a": false,
+     "why": "False. The same atoms are rearranged. None are made.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "The angle between the two arms of a water molecule is about ____ degrees.",
+     "a": [
+      "104"
+     ],
+     "why": "The angle is about 104 degrees, so the molecule is bent.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A formula such as H2O is also a model. What does it show?",
+     "opts": [
+      "Which atoms are in the molecule and how many",
+      "The shape of the molecule",
+      "How fast it moves"
+     ],
+     "a": 0,
+     "why": "A formula says what is in the molecule. It says nothing about its shape.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out: glucose, fructose, C6H12O6, water?",
+     "a": "Water, because glucose and fructose are both C6H12O6, but water is H2O.",
+     "why": "The other three have the same atoms. Water has different atoms.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Soap lifts oil off a plate. Say how, using head and tail.",
+     "lines": 3,
+     "a": "The tails of soap molecules bury themselves in the oil, and the heads stay in the water. Tiny droplets of oil wrapped in soap are carried away.",
+     "why": "A strong answer says what each end does.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each claim into well established or still argued.",
+     "cats": [
+      "Well established",
+      "Still argued"
+     ],
+     "items": [
+      [
+       "a water molecule is bent",
+       "Well established"
+      ],
+      [
+       "ice is less dense than water",
+       "Well established"
+      ],
+      [
+       "a bond is a real thing in nature",
+       "Still argued"
+      ],
+      [
+       "the Earth's water came from asteroids",
+       "Still argued"
+      ]
+     ],
+     "a": "as given",
+     "why": "The bent shape and the floating ice are measured. What a bond is and where the Earth's water came from are still argued.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each person to what they did.",
+     "pairs": [
+      [
+       "Agnes Pockels",
+       "studied the surface of water at her kitchen sink"
+      ],
+      [
+       "Marie-Anne Paulze Lavoisier",
+       "kept the laboratory records and drew the apparatus"
+      ],
+      [
+       "Dorothy Hodgkin",
+       "found the structures of penicillin, vitamin B12 and insulin"
+      ],
+      [
+       "G. N. Ramachandran",
+       "worked out the structure of collagen at Madras"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each added to our knowledge of molecules, and several were not given full credit at first.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Could we work out everything about water just from hydrogen and oxygen atoms?",
+     "views": [
+      {
+       "who": "Paul Dirac, 1929",
+       "says": "The laws needed for the whole of chemistry are known. Only the sums are too hard."
+      },
+      {
+       "who": "Philip Anderson, 1972",
+       "says": "More is different. Each level of size has behaviour that cannot be guessed from the level below."
+      }
+     ],
+     "ask": "Which view do you find more convincing? What would you want to know?",
+     "a": "Answers vary. No view is marked right, because scientists still hold both views. A strong answer uses an example such as wetness.",
+     "why": "Both are held by physicists. They disagree on whether the whole can be fully worked out from the parts.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'Same atoms means the same thing.' Use isomers to answer.",
+     "lines": 3,
+     "a": "Ethanol and dimethyl ether have the same atoms, 2 carbon, 6 hydrogen and 1 oxygen. One is a liquid and the other is a gas, because the joins differ.",
+     "why": "A strong answer gives the example and says the joins decide.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Heavy and ordinary water are mixed. Soon most molecules hold one hydrogen of each kind. So hydrogens swap molecules.",
+     "a": true,
+     "why": "True. This could not happen if each hydrogen stayed with one oxygen.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "How many atoms are in one molecule of butane, C4H10?",
+     "a": "14",
+     "why": "4 + 10 = 14 atoms.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Carvone has two mirror-image forms, one smelling of spearmint and one of caraway. What does this show?",
+     "opts": [
+      "The two forms have different atoms",
+      "The smell is only in the mind",
+      "Your nose can tell mirror-image molecules apart"
+     ],
+     "a": 2,
+     "why": "The atoms and joins are the same, but the molecule is handed, and sensors in your nose are handed too.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a model of carbon dioxide showing the two double bonds.",
+     "a": "A black ball in the middle with a red ball on each side, each joined by two parallel sticks.",
+     "why": "Carbon makes four bonds in all, two to each oxygen. Each oxygen makes two bonds.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Many people took part in finding the shape of DNA. Who should be named for a discovery? Give your reasons.",
+     "lines": 3,
+     "a": "Answers vary. A strong answer weighs those who took the picture, those who built the model and those who gave ideas, and gives a reason.",
+     "why": "There is no single answer. A good one asks who did what, and who was left out.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A molecule has 2 carbons (4 bonds each), 6 hydrogens (1 bond each) and 1 oxygen (2 bonds). Add up all the bond-ends and halve to find the number of sticks. Check the method on water and methane first.",
+   "answer": "Water: (2 + 1 + 1) ÷ 2 = 2 sticks. Methane: (4 + 1 + 1 + 1 + 1) ÷ 2 = 4 sticks. The molecule: (8 + 6 + 2) ÷ 2 = 8 sticks.",
+   "explain": "Every stick joins two balls, so each stick uses two bond-ends. Adding all the ends and halving gives the sticks.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e2",
+   "context": "This problem uses the stick rule from the clay build: hydrogen 1, oxygen 2, carbon 4.",
+   "why_maths": "Counting bond-ends and halving checks a molecule before you build it. It uses the same count of sticks that makes ethanol and dimethyl ether possible."
+  },
+  {
+   "problem": "Benjamin Franklin poured about 5 cubic centimetres of oil on a pond. It spread over about 2 crore square centimetres. How thick is the layer of oil, in centimetres?",
+   "answer": "5 ÷ 2,00,00,000 = 0.00000025 centimetres. That is 2.5 millionths of a millimetre.",
+   "explain": "The volume of a flat layer is its area times its thickness. So thickness equals volume divided by area. 5 ÷ 20,000,000 is 0.00000025.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the sum that later scientists made from Franklin's pond. It tells us the oil spread to a layer only a few molecules thick.",
+   "why_maths": "Dividing a volume by an area gives a thickness. This is how scientists first learnt how small molecules are."
+  }
+ ],
+ "applications": [
+  "Hand sanitiser and many cleaning gels use ethanol, the molecule you built from clay. Its molecules break the fat coat of many germs. Read the label on a bottle in your home and find the word ethanol or alcohol, and the percentage.",
+  "Soap and washing-up liquid work because their molecules have a head and a tail. In a Chennai kitchen, a little liquid soap lifts the oil from a plate of sambar. The tails grip the oil and the heads stay in the water.",
+  "A cooking cylinder holds propane and butane, two molecules you can build from clay. The two shapes of butane, one a chain and one with a branch, are both found in the gas. Never light a gas to look at it.",
+  "Gobar gas plants in villages make methane, CH4, from cattle dung. The same molecule burns in a stove. Ask a farmer or a school visit to a biogas plant how many hours a day the stove runs on one load.",
+  "Ripening fruit uses a small gas molecule, ethylene. A vendor who wants mangoes to ripen sooner may keep them with ripe fruit. Try one unripe mango in a paper bag with a ripe banana and another alone, and compare after two days."
+ ],
+ "spotted": [
+  {
+   "text": "Look at rain on a banana leaf or a lotus leaf. Notice that the water sits in round beads. The molecules in each bead pull on each other, so the surface acts like a skin.",
+   "art": "Round drops of rain on a big green leaf."
+  },
+  {
+   "text": "Fill a steel tumbler very full and look at the water from the side. Notice the dome above the rim. Count how many spoonfuls it takes before it spills.",
+   "art": "A steel tumbler with a dome of water bulging above its rim."
+  },
+  {
+   "text": "Watch a water strider, a small insect, on a pond or a puddle. Notice that her feet dent the surface without breaking it. If there is no pond, look at pictures.",
+   "art": "A water strider on a pond with small dents under her feet."
+  },
+  {
+   "text": "Look at an ice cube floating in a glass of water. Notice that most of it is under the water, and a little is above. This is because ice takes up more room than the water that froze.",
+   "art": "An ice cube floating in a glass with most of it below the surface."
+  },
+  {
+   "text": "Read the label on a soap bar, a hand wash or a washing-up liquid at home. Notice the long names. Many are the names of molecules with a head and a tail.",
+   "art": "A bottle of washing-up liquid with its label."
+  }
+ ],
+ "ask_kids": [
+  "Two toys are made from exactly the same blocks, but one is a car and one is a house. What is different about them? How does this help you think about molecules?",
+  "Why does a dome of water on a coin not spill, though nothing holds the edge?",
+  "A clay model leaves out colour and movement. What would you add to make it more true? What would you still leave out?",
+  "The atoms in your body are swapped for new ones over the years. What is it that stays you?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the water molecule go to the doctor?",
+   "a": "It had a bent shape and wanted to feel straight."
+  },
+  {
+   "j": "What did one hydrogen say to the other?",
+   "a": "'I have one bond to make with you, and I am keeping it.'"
+  },
+  {
+   "j": "Why can you never trust an atom?",
+   "a": "They make up everything."
+  },
+  {
+   "j": "Why did the soap molecule love the party?",
+   "a": "It had a head for water and a tail for oil, so it fitted in anywhere."
+  },
+  {
+   "j": "What did the clay carbon say to the clay hydrogens?",
+   "a": "'Hold on, I have four hands.'"
+  },
+  {
+   "j": "Why did the ice cube float to the top?",
+   "a": "It was feeling a little more spacious than everyone else."
+  },
+  {
+   "j": "What do you call two atoms joined by a double bond?",
+   "a": "A very close couple."
+  },
+  {
+   "j": "Why was the salt grain a cube?",
+   "a": "It always liked a well-stacked life."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What are the tiny pieces that everything is made of?",
+   "a": "Atoms."
+  },
+  {
+   "q": "How many atoms are in one water molecule, and which kinds?",
+   "a": "Three: two hydrogen and one oxygen."
+  },
+  {
+   "q": "What is the formula of water?",
+   "a": "H2O."
+  },
+  {
+   "q": "How many bonds does hydrogen make?",
+   "a": "One."
+  },
+  {
+   "q": "What happens when you add soap to water?",
+   "a": "The water's skin gets weaker."
+  },
+  {
+   "q": "Does ice sink or float in water?",
+   "a": "It floats."
+  }
+ ],
+ "warm": {
+  "words": [
+   "ATOMS",
+   "WATER",
+   "BONDS",
+   "CARBON",
+   "SOAPS"
+  ],
+  "quiz": [
+   [
+    "A molecule is a group of atoms joined together.",
+    true,
+    "The atoms move about as one piece."
+   ],
+   [
+    "Oxygen makes four bonds.",
+    false,
+    "Oxygen makes two bonds. Carbon makes four."
+   ],
+   [
+    "Water is made of hydrogen and oxygen.",
+    true,
+    "Two hydrogens are joined to one oxygen."
+   ],
+   [
+    "Salt is made of separate salt molecules.",
+    false,
+    "Salt is a stack of charged atoms."
+   ],
+   [
+    "Soap makes the water's skin stronger.",
+    false,
+    "Soap weakens the skin."
+   ],
+   [
+    "An ice cube sinks in a glass of water.",
+    false,
+    "Ice is less dense than water, so it floats."
+   ],
+   [
+    "The same atoms can be joined in only one way.",
+    false,
+    "Ethanol and dimethyl ether are two ways to join the same atoms."
+   ],
+   [
+    "A clay model of a molecule is a small copy of it.",
+    false,
+    "It shows which atoms are joined and leaves much out."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "buy": [
+  {
+   "id": "b-clay",
+   "item": "Modelling clay or play dough in four colours",
+   "kind": "material",
+   "why": "For the clay builds in Same Atoms, Two Molecules and the Molecule Museum. About ₹50 to ₹120.",
+   "url": "https://www.amazon.in/s?k=modelling+clay+colours+kids",
+   "used_in": [
+    "e2",
+    "p1"
+   ],
+   "plan": "Dough made with atta, salt, water and food colour."
+  },
+  {
+   "id": "b-toothpicks",
+   "item": "A box of toothpicks",
+   "kind": "material",
+   "why": "For the sticks in the clay models. A grown-up cuts them in half. About ₹10 to ₹20.",
+   "url": "https://www.amazon.in/s?k=toothpicks+box",
+   "used_in": [
+    "e2",
+    "p1"
+   ],
+   "plan": "Short pieces of coconut broom stick (eerkil)."
+  },
+  {
+   "id": "b-dropper",
+   "item": "A glass or plastic dropper",
+   "kind": "tool",
+   "why": "For Drops on a Coin. About ₹20 to ₹40. A medicine dropper is fine.",
+   "url": "https://www.amazon.in/s?k=plastic+dropper+pack",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A thin straw, with a finger over the top end, picks up and releases drops."
+  },
+  {
+   "id": "b-soap",
+   "item": "Dish soap or liquid soap",
+   "kind": "material",
+   "why": "For the soapy water in the coin test, the pepper plate and the clip. About ₹30 to ₹80.",
+   "url": "https://www.amazon.in/s?k=dishwash+liquid",
+   "used_in": [
+    "e1",
+    "a1",
+    "a2",
+    "c1"
+   ],
+   "plan": "Any liquid soap or a small piece of soap bar rubbed in the water."
+  },
+  {
+   "id": "b-lens",
+   "item": "A magnifying glass",
+   "kind": "tool",
+   "why": "For looking at salt grains and at the dome on a coin. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
+   "used_in": [
+    "a4"
+   ],
+   "plan": "Use the zoom on a phone camera."
+  },
+  {
+   "id": "b-muslin",
+   "item": "A small piece of muslin or net cloth",
+   "kind": "material",
+   "why": "For the Water Sieve challenge. About ₹20 to ₹50.",
+   "url": "https://www.amazon.in/s?k=muslin+cloth+pieces",
+   "used_in": [
+    "c1"
+   ],
+   "plan": "A tea strainer cloth, a thin handkerchief or a net bag."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing of the game cards and score sheet",
+   "kind": "printing",
+   "why": "For Molecule Pairs. About 2 pages at ₹2 to ₹5 each at any stationery shop.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the 24 cards by hand on cut-up cardboard from a cereal box, with the pair number on the back."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Why water is wet: the water molecule and surface tension",
+   "channel": "a chemistry channel for schools",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 5,
+   "why": "To see the water molecule's bent shape and how its pull gives the dome on a coin.",
+   "check": "A person must find an accurate explainer on water molecules and surface tension and preview it."
+  },
+  {
+   "title": "Same atoms, different molecules: isomers explained",
+   "channel": "a chemistry channel for schools",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 5,
+   "why": "To see two molecules with the same atoms but different shapes, such as ethanol and dimethyl ether.",
+   "check": "A person must find a short, accurate explainer on isomers and preview it."
+  },
+  {
+   "title": "How X-rays reveal the shape of molecules",
+   "channel": "a science channel",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 6,
+   "why": "To see how a crystal and X-rays give a pattern of spots, and the part played by Rosalind Franklin and Dorothy Hodgkin.",
+   "check": "A person must find a careful film on X-ray crystallography and preview it."
+  }
+ ],
+ "links": [],
+ "song": {
+  "topic_level": "sci.the-very-small.L4",
+  "title": "Inside the Very Small",
+  "note": "Topic-level song"
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "e2",
+   "story",
+   "big_questions",
+   "cards",
+   "g1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "e2",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "a2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a3",
+   "a4",
+   "c1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "e2",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
