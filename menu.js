@@ -27,6 +27,13 @@
       { label: 'The Game',          href: '/escapegravity#s2'           }
     ]},
     { label: 'SCI.',                   href: '/sci'       },
+    /* The app lives on its own address. The first row is the welcome page
+       on this site; the other three go straight into the app. */
+    { label: 'DeepKids Gurukul', href: '/gurukul', selfLabel: 'Welcome & log in', kids: [
+      { label: 'Gurukul - Learn',       href: 'https://app.deepkids.in/learn' },
+      { label: 'Gurukul - Curriculum',  href: 'https://app.deepkids.in/homeschool-science-curriculum-india' },
+      { label: 'Gurukul - Printables',  href: 'https://app.deepkids.in/printables' }
+    ]},
     { label: 'Evolution Picture Book', href: '/evolution' },
     { label: 'Blog',                   href: '/blog'      },
     { label: 'About',                  href: '/about'     },
@@ -149,7 +156,7 @@
 
     var self = document.createElement('a');
     self.href = item.href;
-    self.textContent = 'Overview';
+    self.textContent = item.selfLabel || 'Overview';
     if (onThis) { self.className = 'dkm-here'; self.setAttribute('aria-current', 'page'); }
     sub.appendChild(self);
 
