@@ -5,6 +5,7 @@ start of the story, then lists every part that is inside the app. The whole less
 Called by web/build_web.py.
 """
 import glob, html, json, os, shutil
+from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://app.deepkids.in'
@@ -42,22 +43,36 @@ slug = lambda uid: uid.lower().replace('.', '-')
 nice = lambda s: s.replace('-', ' ').capitalize()
 cut = lambda s, n: s if len(s) <= n else s[:n].rsplit(' ', 1)[0].rstrip('.,;: ') + '…'
 
-def page(title, desc, path, body, extra_ld='', app='/'):
+def page(title, desc, path, body, extra_ld='', app='/', image=None):
+    """image: (absolute url, width, height, alt) for the share picture; the site icon when a page has none"""
     url = f'{SITE}{path}'
+    img, iw, ih, ialt = image or (f'{SITE}/icons/icon-512.png', 512, 512, 'DeepKids Gurukul: the homeschooling app for Indian families')
     return f'''<!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="DeepKids">
+<meta name="theme-color" content="#fcfcf8">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DeepKids Gurukul">
+<meta property="og:locale" content="en_IN">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/icons/icon-512.png">
+<meta property="og:image" content="{img}">
+<meta property="og:image:width" content="{iw}">
+<meta property="og:image:height" content="{ih}">
+<meta property="og:image:alt" content="{esc(ialt)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{img}">
+<meta name="twitter:image:alt" content="{esc(ialt)}">
 <link rel="icon" href="/icons/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -91,15 +106,20 @@ def unit_page(u, siblings):
     path = f'/learn/{slug(uid)}/'
     hero = ''
     imgs = u.get('img') or {}
-    img = next((i for i in (imgs.get('summary'), imgs.get('intro')) if isinstance(i, dict) and i.get('src') and (i.get('credit') or i.get('drawn'))), None)
-    out = []
+    sect = next((n for n in ('summary', 'intro') if isinstance(imgs.get(n), dict) and imgs[n].get('src') and (imgs[n].get('credit') or imgs[n].get('drawn'))), None)
+    img = imgs[sect] if sect else None
+    out, share = [], None
     if img:
         src = os.path.join(ROOT, 'app', 'content', img['src'])
         if os.path.exists(src):
             out.append((src, 'hero.webp'))
-            art = ((u.get('summary') or {}).get('art') or [''])
-            alt = art[0] if isinstance(art, list) else art
-            hero = (f'<figure class="fig"><img class="hero" src="{path}hero.webp" alt="{esc(alt)}" width="760" height="428" fetchpriority="high">'
+            # a drawn picture is described by the words it was drawn from; a credited photo has no description, so the alt says what it is for and who took it
+            art = (u.get(sect) or {}).get('art') or ''
+            alt = (art[0] if isinstance(art, list) else art) if img.get('drawn') else ''
+            alt = alt or f'Photograph for the lesson {title}. Credit: {img.get("credit", "DeepKids")}'
+            w, h = Image.open(src).size
+            share = (f'{SITE}{path}hero.webp', w, h, alt)
+            hero = (f'<figure class="fig"><img class="hero" src="{path}hero.webp" alt="{esc(alt)}" width="{w}" height="{h}" fetchpriority="high">'
                     + (f'<figcaption class="note">Picture: {esc(img["credit"])}</figcaption>' if img.get('credit') else '') + '</figure>')
     b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › {esc(subj_name)} › {esc(topic_name)}</p>',
          f'<p class="eyebrow">{esc(subj_name)} · Level {u["level"]} · {esc(sub_name)}</p>', f'<h1>{esc(title)}</h1>',
@@ -142,13 +162,14 @@ def unit_page(u, siblings):
         b.append('<section class="levels"><h2>More on this topic</h2>' + ''.join(f'<a href="/learn/{slug(s["id"])}/">{esc(s["title"])} (Level {s["level"]})</a>' for s in others[:12]) + '</section>')
     ld = json.dumps({'@context': 'https://schema.org', '@graph': [
         {'@type': 'LearningResource', 'name': title, 'description': sm, 'url': SITE + path, 'inLanguage': 'en-IN', 'learningResourceType': 'lesson',
-         'teaches': outs[:3], 'educationalLevel': f'Level {u["level"]}', 'isAccessibleForFree': True,
+         'teaches': outs[:3], 'educationalLevel': f'Level {u["level"]}', 'isAccessibleForFree': True, 'about': topic_name, 'keywords': f'{subj_name}, {topic_name}, {sub_name}, homeschooling, India',
+         **({'image': share[0]} if share else {}), 'isPartOf': {'@type': 'CollectionPage', 'name': 'Lessons', 'url': SITE + '/learn/'},
          'provider': {'@type': 'Organization', 'name': 'DeepKids', 'url': 'https://www.deepkids.in/'}},
         {'@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Lessons', 'item': SITE + '/learn/'},
             {'@type': 'ListItem', 'position': 2, 'name': title, 'item': SITE + path}]}]}, ensure_ascii=False).replace('</', '<\\/')
     desc = cut(sm, 150)
-    return path, page(f'{title} (Level {u["level"]}) · DeepKids Gurukul', desc, path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}'), out
+    return path, page(f'{title} (Level {u["level"]}) · DeepKids Gurukul', desc, path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}', share), out
 
 def build(pub):
     """Write web/public/learn/. Returns the list of page paths, for the sitemap."""
@@ -177,6 +198,15 @@ def build(pub):
         for t, us in topics.items():
             b.append(f'<h3>{esc(nice(t))}</h3><ul>' + ''.join(f'<li><a href="/learn/{slug(u["id"])}/">{esc(u["title"])}</a> <span class="note">Level {u["level"]}</span></li>' for u in sorted(us, key=lambda x: (x['id'].split('.')[2], x['level']))) + '</ul>')
         b.append('</section>')
-    open(os.path.join(out, 'index.html'), 'w').write(page('Lessons: science and maths for curious children · DeepKids Gurukul',
-        'Previews of the science and maths lessons inside DeepKids Gurukul, a homeschooling app for Indian families: big questions, activities, experiments and stories.', '/learn/', '\n'.join(b)))
+    hub_desc = 'Previews of the science and maths lessons inside DeepKids Gurukul, a homeschooling app for Indian families: big questions, activities, experiments and stories.'
+    ld = json.dumps({'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', 'name': 'Lessons for curious children', 'description': hub_desc, 'url': SITE + '/learn/', 'inLanguage': 'en-IN',
+         'isPartOf': {'@type': 'WebSite', 'name': 'DeepKids Gurukul', 'url': SITE + '/'},
+         'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(units), 'itemListElement': [
+             {'@type': 'ListItem', 'position': i + 1, 'name': u['title'], 'url': f'{SITE}/learn/{slug(u["id"])}/'} for i, u in enumerate(units)]}},
+        {'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'DeepKids Gurukul', 'item': SITE + '/'},
+            {'@type': 'ListItem', 'position': 2, 'name': 'Lessons', 'item': SITE + '/learn/'}]}]}, ensure_ascii=False).replace('</', '<\\/')
+    open(os.path.join(out, 'index.html'), 'w').write(page('Lessons: science and maths for curious children · DeepKids Gurukul', hub_desc, '/learn/', '\n'.join(b),
+        f'<script type="application/ld+json">{ld}</script>'))
     return paths
