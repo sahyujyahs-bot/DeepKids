@@ -2894,31 +2894,25 @@
  ],
  "videos": [
   {
-   "title": "Why water is wet: the water molecule and surface tension",
-   "channel": "a chemistry channel for schools",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 5,
-   "why": "To see the water molecule's bent shape and how its pull gives the dome on a coin.",
-   "check": "A person must find an accurate explainer on water molecules and surface tension and preview it."
+   "title": "Surface Tension of Water Explained",
+   "channel": "Wayne Breslyn (Dr. B.)",
+   "mins": 4,
+   "youtube": "i2TguDlE680",
+   "why": "To see why water molecules hold on to each other, which gives the dome of water on a coin."
   },
   {
-   "title": "Same atoms, different molecules: isomers explained",
-   "channel": "a chemistry channel for schools",
-   "youtube": "",
-   "status": "find-id",
+   "title": "Same Atoms, Different Molecules: Isomers Explained in 3D",
+   "channel": "Fuse Labs",
    "mins": 5,
-   "why": "To see two molecules with the same atoms but different shapes, such as ethanol and dimethyl ether.",
-   "check": "A person must find a short, accurate explainer on isomers and preview it."
+   "youtube": "4SsGT520tCw",
+   "why": "To see two molecules made of the same atoms but joined in different shapes, so they are different substances."
   },
   {
-   "title": "How X-rays reveal the shape of molecules",
-   "channel": "a science channel",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 6,
-   "why": "To see how a crystal and X-rays give a pattern of spots, and the part played by Rosalind Franklin and Dorothy Hodgkin.",
-   "check": "A person must find a careful film on X-ray crystallography and preview it."
+   "title": "Rosalind Franklin: DNA's unsung hero",
+   "channel": "TED-Ed",
+   "mins": 4,
+   "youtube": "BIP0lYrdirI",
+   "why": "To hear how Rosalind Franklin's X-ray pictures helped show the shape of DNA."
   }
  ],
  "links": [],

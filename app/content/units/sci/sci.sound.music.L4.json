@@ -2797,31 +2797,25 @@
  ],
  "videos": [
   {
-   "title": "Overtones and timbre: why instruments sound different",
-   "channel": "a physics channel for schools",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 6,
-   "why": "To see how one note holds many overtones and how the mix gives each instrument its sound.",
-   "check": "A person must find an accurate explainer on overtones and timbre and preview it."
+   "title": "Why Do Instruments Sound Different? (w/ Visual Demonstrations!)",
+   "channel": "Audio University",
+   "mins": 3,
+   "youtube": "GLnrysQ1Erg",
+   "why": "To see how one note holds many overtones, and how the mix makes each instrument sound different."
   },
   {
-   "title": "Why the mridangam sings: the black patch",
-   "channel": "a science and music channel",
-   "youtube": "",
-   "status": "find-id",
+   "title": "Chat with Vinod Seetharaman: Optimum pitch and tuning of a Mrdangam - Part 3/6",
+   "channel": "Carnatic Traditions",
    "mins": 5,
-   "why": "To hear and see how the black patch makes a drum give a clear note, and C. V. Raman's work on it.",
-   "check": "A person must find a film on the mridangam's tuned skin and preview it."
+   "youtube": "nTA8APj6e4M",
+   "why": "To hear a Carnatic musician talk about the pitch and tuning of the mridangam, a drum with a tuned skin."
   },
   {
-   "title": "Resonance: why a string hums when you sing",
-   "channel": "a physics channel for schools",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 5,
-   "why": "To see resonance with strings and a voice.",
-   "check": "A person must find a short, accurate film on resonance and preview it."
+   "title": "Resonance and Natural Frequency Explained",
+   "channel": "ZPhysics",
+   "mins": 4,
+   "youtube": "talN8nFXzEo",
+   "why": "To see resonance, when a thing answers strongly to its own natural frequency, in a simple way."
   }
  ],
  "links": [],

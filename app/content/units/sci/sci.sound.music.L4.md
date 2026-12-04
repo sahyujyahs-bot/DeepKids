@@ -652,9 +652,9 @@ She hummed once more, and listened to the veena find what was already in her voi
    **Answer:** Loosen the skin, or use a bigger skin. Tighter and smaller give higher notes, and looser and bigger give lower ones.. *Why:* A strong answer links lower pitch to a looser or bigger skin.
 
 ## Videos
-- **Overtones and timbre: why instruments sound different** (a physics channel for schools, 6 min) id `to find`: To see how one note holds many overtones and how the mix gives each instrument its sound. *Check:* A person must find an accurate explainer on overtones and timbre and preview it.
-- **Why the mridangam sings: the black patch** (a science and music channel, 5 min) id `to find`: To hear and see how the black patch makes a drum give a clear note, and C. V. Raman's work on it. *Check:* A person must find a film on the mridangam's tuned skin and preview it.
-- **Resonance: why a string hums when you sing** (a physics channel for schools, 5 min) id `to find`: To see resonance with strings and a voice. *Check:* A person must find a short, accurate film on resonance and preview it.
+- **Why Do Instruments Sound Different? (w/ Visual Demonstrations!)** (Audio University, 3 min) id `GLnrysQ1Erg`: To see how one note holds many overtones, and how the mix makes each instrument sound different. *Check:* 
+- **Chat with Vinod Seetharaman: Optimum pitch and tuning of a Mrdangam - Part 3/6** (Carnatic Traditions, 5 min) id `nTA8APj6e4M`: To hear a Carnatic musician talk about the pitch and tuning of the mridangam, a drum with a tuned skin. *Check:* 
+- **Resonance and Natural Frequency Explained** (ZPhysics, 4 min) id `talN8nFXzEo`: To see resonance, when a thing answers strongly to its own natural frequency, in a simple way. *Check:* 
 
 ## Quiz
 1. (mcq) A veena string is pressed on a fret so that only half of it vibrates. What happens to the note?  

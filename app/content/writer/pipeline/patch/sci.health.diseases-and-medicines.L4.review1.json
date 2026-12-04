@@ -1,0 +1,259 @@
+{
+ "unit": "sci.health.diseases-and-medicines.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Make the dye. Stir a teaspoon of turmeric powder into half a cup of warm tap water for a minute. The water turns yellow and a little cloudy, because turmeric does not fully dissolve, so stir again before each dip of the brush. A grown-up cuts a sheet of white paper into six strips, about 3 centimetres wide and 15 centimetres long. Cover the table with newspaper. Lay the strips on the newspaper. Paint both sides of each strip with the dye, using a cotton ball or a soft brush. Leave the strips to dry flat overnight."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Turmeric stains cloth, skin and tables, so put newspaper down. Never use hot or boiling water. Never look straight at the Sun. Nothing in this test is tasted. On a balcony, use a ledge inside the railing, and let a grown-up put the strip out and bring it in."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.parent",
+   "value": "If the sunniest window is behind glass, the fading will be slower. If no direct sun reaches your home, use the brightest place you have and expect a smaller change. In a long cloudy spell the sun strip may stay yellow for the whole test. That is a result, so write it down and try again in a sunnier week. If it rains, bring the strip in and put it on an indoor sunny sill. In a hot, humid month, mould can appear in a day or two. Look at the damp tin each day without leaving it open. If white fuzz grows on the damp cloth or the strip, a grown-up keeps the tin closed, puts the whole tin in the bin, and everyone washes their hands. Nobody sniffs it. The test can go on without that strip."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "If cubes last longer than your time, compare how much is left after a fixed time, such as 45 minutes. Tip each cube on a plate and compare sizes. Let the tests run while you do something else. To save time, start the three new designs at the same moment as the first four, if you have enough ice. Plan on about two hours in all, most of it waiting."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Colour the cold strip. Day 1 is a quiet day, in blue. Day 2, orange, is a day when the child feels well and may pass the cold on. Day 3, red, is the first sneeze. Days 4 to 6 are red. Colour the chickenpox strip. Days 1 to 11 are quiet, blue. Days 12 and 13 are orange, for passing on without spots. Days 14 onwards are red, for spots."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.think",
+   "value": "Every line on the label is there to protect someone. Who would you thank?"
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Most people find eight or more: a long chemical name, a shorter brand name, a number followed by mg, a batch number, two dates, a line about storage, and sometimes a red line. Each one is there to prevent a known kind of harm. A medicine is a chemical, and it is also a chain of people and rules that brings the right chemical, still working, to the right person. Today you will test one link of that chain yourself."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.who",
+   "value": "Many school textbooks and films"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.who",
+   "value": "Research-based medicine companies, in their public statements"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.who",
+   "value": "The World Health Organization and India's health and animal husbandry ministries, who follow a One Health approach"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.who",
+   "value": "Wildlife conservation scientists who study disease"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "In the 1880s Robert Koch showed that a particular bacterium is found in every cholera patient. Max von Pettenkofer, a German pioneer of public health, did not accept that the germ alone was enough. In 1892, aged 73, he asked Koch's laboratory for a flask of live cholera bacteria and drank it. He had some diarrhoea and recovered. Koch's supporters said he was lucky, or had some protection from an earlier bout. Pettenkofer was wrong to doubt the germ. But he had a point that still stands. Many people meet a germ and do not fall ill. Food, clean water, crowding, rest and the body's past all help to decide. Drinking cholera germs was reckless, and nobody should ever try such a thing."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "We ended a cattle disease and a human disease, and their viruses now survive only in a few laboratories. Is it right to wipe out a kind of virus for ever?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.7.hint",
+   "value": "Think about who can truly say yes or no, and about humans and other animals who cannot."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a very long time, healers in Europe, West Asia and India mostly blamed epidemics on bad air given off by rotting matter. It was believable, because illness was worst in crowded, foul-smelling places. A few disagreed. In 1546 the Italian Girolamo Fracastoro wrote that tiny 'seeds' of disease pass between people. In the 1670s Antonie van Leeuwenhoek saw microbes through his lenses, but nobody linked them to illness. In 1854, during a cholera outbreak in Florence, Filippo Pacini saw comma-shaped bacteria in the guts of the dead and said they were the cause. He was ignored. In the 1860s Louis Pasteur in France showed that microbes spoil broth and wine and argued that they also cause disease. In 1876 the German country doctor Robert Koch proved it for one disease, anthrax, by growing the bacterium and giving the disease to healthy mice. In 1884, in Calcutta, he found the cholera bacterium that Pacini had drawn thirty years before. Max von Pettenkofer drank a flask of it in 1892 to argue that the germ alone was not enough. He was wrong about the germ and right that conditions matter."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Fading Strip Test you cut all the strips from one yellow paper. After some days, the strip in the sun was usually paler, and the strip in the dark box was still yellow. If your sun was weak, the difference may have been small, and that is a result too. Only light had touched the paler one. A tablet is made of molecules that light, heat and damp can break in the same way. So the name on a strip tells you what went in on the day of making. What is in the strip today depends on everything that has happened to it since."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The science here is plain chemistry: molecules break, so a medicine is never finished changing. The history says the same about discovery. A medicine such as penicillin or ORS was the work of dozens of hands, and one name was put on it. In both cases a label hides a history. Seeing that is a small step towards seeing the world as joined. Some Indian traditions of oneness go one step further. They say that awareness is the ground in which the germ, the host, the healer and the medicine all arise, and that healing is that one ground looking after itself. Many scientists would stop at the chemistry, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The lesson found that a medicine works only as part of a chain of people. Thiruvalluvar counted the nurse and the patient as parts of the medicine, about 1,500 to 2,000 years ago."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "Sugar, salt and water became one of the great medicines when measured exactly, which is why families use the packet. A tablet stored wrongly becomes useless. What makes something a medicine includes how it is prepared, kept and given."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "The story of ORS in the refugee camps was a story of families and volunteers giving cups of fluid through the night. Care by another person is part of how a medicine does its work."
+  },
+  {
+   "op": "set",
+   "path": "buy.0.plan",
+   "value": "If you have no turmeric, borrow a pinch from a neighbour. Food colours fade much less than turmeric, so they will not work for this test."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in the Nilgiri hills of Tamil Nadu. The people and the hamlet are imagined. What is real: vaccines must be kept cold from factory to child, vaccine vials carry a small heat-sensitive square that darkens if the vial gets too hot, village nurses carry vaccines on foot in boxes with ice packs, and many healers believe that strong sun weakens medicinal plants, and dry them in shade."
+  },
+  {
+   "op": "set",
+   "path": "story.text.8",
+   "value": "Maari did not look at the blue box. She looked at Meenakshi's knee, which had a scrape from the path. 'Ask a grown-up at home to wash that,' she said."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.opts.2",
+   "value": "Break a tablet open to look inside"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.a",
+   "value": "Tell a grown-up at once. Call 112, or a doctor. Do not try to treat it at home without advice."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "Which word names the living being that a germ enters and grows in?",
+    "opts": [
+     "Host",
+     "Dose",
+     "Batch"
+    ],
+    "a": 0,
+    "why": "The host is the being who is entered, such as a child with a cold. A dose is an amount of medicine, and a batch is a day's work in a factory.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7",
+   "value": {
+    "t": "write",
+    "p": "What does a red line on the back of an Indian medicine strip tell you? Why does it matter?",
+    "lines": 3,
+    "a": "It means the medicine should be used only on a doctor's prescription. It matters because medicines such as antibiotics can do harm, or stop working well, when they are taken without advice. The Red Line campaign of 2016 was meant to lower that risk.",
+    "why": "The red line is a cue printed on the strip. It asks a person to ask a doctor first.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13",
+   "value": {
+    "t": "truefalse",
+    "p": "A medicine that was real when it was made can become poor if it is stored badly.",
+    "a": true,
+    "why": "True. Heat, light and damp break the molecules, so a badly stored medicine may hold less of the chemical. Such a medicine is called substandard.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1",
+   "value": {
+    "t": "truefalse",
+    "p": "Smallpox is the only disease that has ever been ended for good.",
+    "a": false,
+    "why": "False. Rinderpest, a disease of cattle and buffalo, was declared ended in 2011. Smallpox in people was declared ended in 1980.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.3",
+   "value": {
+    "q": "What is the small square on a vaccine vial for?",
+    "a": "It darkens with heat. If it gets as dark as its ring, the vial has been too hot and is not used."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.4",
+   "value": {
+    "q": "What is the unbroken chain of cold boxes and fridges that keeps a vaccine cold called?",
+    "a": "The cold chain."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.7",
+   "value": {
+    "q": "What does eradication of a disease mean?",
+    "a": "The disease no longer occurs anywhere in the world."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.0",
+   "value": [
+    "Rinderpest, a disease of cattle, has been ended for good.",
+    true,
+    "The world was declared free of it in 2011."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.3",
+   "value": [
+    "A red line on an Indian medicine strip means it is for use on a doctor's prescription.",
+    true,
+    "The Red Line campaign of 2016 used it as a cue."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.4",
+   "value": [
+    "Kyasanur Forest Disease was first noticed when monkeys died in a forest.",
+    true,
+    "Ticks carry the virus, and the dying monkeys were the first warning."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.0",
+   "value": [
+    [
+     "Cholera",
+     "Malaria",
+     "Kala-azar",
+     "A sprain"
+    ],
+    "A sprain",
+    "The first three are infectious diseases, and a sprain cannot be passed on."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.2",
+   "value": [
+    [
+     "Pacini",
+     "Koch",
+     "Pettenkofer",
+     "Fleming"
+    ],
+    "Fleming",
+    "The first three worked on cholera, and Fleming noticed the mould that gave penicillin."
+   ]
+  }
+ ]
+}

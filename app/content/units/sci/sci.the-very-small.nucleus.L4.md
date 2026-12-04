@@ -635,9 +635,9 @@ She had seen, on a log in the snow, what no one else had seen. She had also seen
    **Answer:** Answers vary. A strong answer gives a reason, names what is at stake, and says what would change the view.. *Why:* There is no single answer. A good one weighs duty to the truth, to others and to the people a discovery may harm.
 
 ## Videos
-- **Radioactivity and half-life explained** (a physics channel for schools, 6 min) id `to find`: To see half-life shown as a curve falling by half each time, with no radioactive material in the room. *Check:* A person must find an accurate, calm explainer on radioactivity and half-life and preview it.
-- **Lise Meitner and the discovery of fission** (a science history channel, 7 min) id `to find`: To hear the story of the walk in the snow and how credit was given. *Check:* A person must find a careful film on Lise Meitner and preview it.
-- **How the Sun shines: nuclear fusion** (an astronomy channel for schools, 5 min) id `to find`: To see hydrogen joining into helium in the Sun's core. *Check:* A person must find a short, accurate explainer on solar fusion and preview it.
+- **Half life | Radioactivity | Physics | FuseSchool** (FuseSchool - Global Education, 5 min) id `IDkNlU7zKYU`: To see half-life explained as the time in which half of the unstable nuclei change. *Check:* 
+- **What Really Happened the First Time We Split a Heavy Atom in Half** (SciShow, 7 min) id `O2pyRDQgVjk`: To hear how scientists first split a heavy atom, and how Lise Meitner's work helped explain it. *Check:* 
+- **Nuclear fusion in the sun. The 4 steps from hydrogen to helium.** (Sky Bug, 6 min) id `XqGLec4Ms0M`: To see how the Sun joins hydrogen into helium in its core, in four steps. *Check:* 
 
 ## Quiz
 1. (mcq) Carbon-12 and carbon-14 are both carbon. What is different between them?  

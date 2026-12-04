@@ -3,7 +3,7 @@
 
 **Summary.** A strip of tablets says 'store in a cool, dry place, away from light' and carries an expiry date. Why would a tablet care where it sits? In this lesson you dye paper strips yellow with turmeric and leave them in sun, shade, damp and dark to see what light and water do to a molecule. You learn how a germ turns into an illness, why different germs need different medicines, and what every line on a medicine label is for. You also meet the people, many of them Indian and long uncredited, who found the medicines that families use today.
 
-**Intro.** *Find a strip of tablets or a syrup bottle at home and ask a grown-up to hold it for you. Without opening it, how many different pieces of information can you find printed on it?* Most people find eight or more: a long chemical name, a shorter brand name, a number followed by mg, a batch number, two dates, a line about storage, and sometimes a red line. Every one of them is there because someone, somewhere, was harmed when it was missing. A medicine is a chemical, and it is also a chain of people and rules that brings the right chemical, still working, to the right person. Today you will test one link of that chain yourself.
+**Intro.** *Find a strip of tablets or a syrup bottle at home and ask a grown-up to hold it for you. Without opening it, how many different pieces of information can you find printed on it?* Most people find eight or more: a long chemical name, a shorter brand name, a number followed by mg, a batch number, two dates, a line about storage, and sometimes a red line. Each one is there to prevent a known kind of harm. A medicine is a chemical, and it is also a chain of people and rules that brings the right chemical, still working, to the right person. Today you will test one link of that chain yourself.
 
 ## Learning outcomes
 0. I can explain what an infectious disease is and what happens in the days between catching a germ and feeling ill.
@@ -98,8 +98,8 @@ In cholera and other severe diarrhoea, the danger comes from losing water and sa
 - e.g. ORS packets from a chemist or health centre have the amounts measured exactly, which is why families are told to use the packet and the right amount of clean water.
 - e.g. The medical journal The Lancet wrote in 1978 that this discovery was possibly the most important medical advance of the century.
 - e.g. A person with severe diarrhoea or vomiting needs a doctor or health worker quickly, and in an emergency a call to 112.
-- **The usual account in many textbooks:** ORS was developed in the 1960s at research centres in Dhaka and Calcutta by teams including the Americans David Nalin and Richard Cash, with Bangladeshi colleagues such as Rafiqul Islam.
-- **Indian medical historians:** Dr Hemendra Nath Chatterjee of Calcutta treated cholera patients by mouth with a sugar and salt drink and published it in The Lancet in 1953. His work was largely ignored abroad. Dilip Mahalanabis proved it on a huge scale in 1971 and received India's Padma Vibhushan only after his death in 2022.
+- **The usual account in many textbooks:** ORS was developed in the 1960s at research centres in Dhaka and Calcutta. The teams included the Americans David Nalin and Richard Cash, and Bangladeshi colleagues such as Rafiqul Islam.
+- **Indian medical historians:** Dr Hemendra Nath Chatterjee of Calcutta treated cholera patients by mouth with a sugar and salt drink. He published it in The Lancet in 1953, and his work was largely ignored abroad. Dilip Mahalanabis proved it on a huge scale in 1971. He received India's Padma Vibhushan only after his death in 2022.
 ### Upendranath Brahmachari and kala-azar: a medicine made in a small Calcutta laboratory · *defined*
 **Definition:** Kala-azar is a serious disease caused by a parasite that the bite of a sandfly passes on. Urea stibamine, made by Upendranath Brahmachari around 1920, was the first widely successful medicine for it.
 
@@ -121,7 +121,7 @@ In 1969 the Chinese scientist Tu Youyou was asked to find a new malaria medicine
 In 1928 Alexander Fleming in London saw that a mould on a dish had stopped bacteria from growing nearby. He named the substance penicillin, could not purify it, and moved on. Eleven years later a team at Oxford took it up. Howard Florey led it. Ernst Chain worked out the chemistry. Norman Heatley built the equipment to extract the drug, using bedpans, milk churns and bathtubs. In 1943 a laboratory worker in the United States, Mary Hunt, brought in a mouldy melon from a market. That mould made many times more penicillin and became the ancestor of the world's supply. In 1945 Dorothy Hodgkin found the shape of the molecule.
 - e.g. The 1945 Nobel Prize went to Fleming, Florey and Chain. Heatley and Hunt were not included.
 - e.g. Six women hired to run the equipment at Oxford were known as the 'penicillin girls'. Their names were seldom printed.
-- **The popular story:** Fleming discovered penicillin by a lucky accident in 1928.
+- **Many school textbooks and films:** Fleming discovered penicillin by a lucky accident in 1928.
 - **Historians of medicine:** Fleming made an observation. The medicine was made by the Oxford team and by factory workers and laboratory staff in Britain and the United States. Without Heatley's equipment and Hunt's melon there would have been nothing to give a patient.
 ### Who gets a medicine made for them? Diseases of poor regions are studied least · *debated*
 **Definition:** Developing a new medicine takes about ten or more years and a great deal of money. Diseases that mainly affect poor people attract far less research than their numbers deserve.
@@ -130,11 +130,11 @@ Out of thousands of chemicals tested, about one becomes a medicine. Most of that
 - e.g. A patent is a legal right that lets only the inventor sell an invention for about 20 years.
 - e.g. India supplies a large share of the world's generic medicines and vaccines, which is why it is often called the pharmacy of the developing world.
 - e.g. Groups such as the Drugs for Neglected Diseases initiative, set up in 2003, develop medicines without aiming for profit.
-- **Medicine companies that hold patents:** Finding a medicine is costly and most attempts fail. Without patents and good prices, nobody would pay for the research, and there would be fewer new medicines for anyone.
+- **Research-based medicine companies, in their public statements:** Finding a medicine is costly and most attempts fail. Without patents and good prices, nobody would pay for the research, and there would be fewer new medicines for anyone.
 - **Yusuf Hamied, and groups such as Médecins Sans Frontières:** A medicine that people cannot afford saves nobody. Lives come before patents, and the same medicine can be made for a small part of the price.
 - **Public health researchers:** Both points hold. So governments and charities should pay for research on diseases that the market ignores.
 ### Every line on a medicine label has a job · *defined*
-**Definition:** A medicine label gives the name of the active chemical, the brand name, the strength, the batch number, the dates of making and expiry, the storage rule and any warnings.
+**Definition:** A medicine label tells you what is inside, how strong it is, which batch it came from, and when it was made and expires. It also gives the storage rule and any warnings.
 
 Look at a strip with a grown-up. The generic name is the name of the chemical that does the work, such as paracetamol. The brand name is what one company calls its product, so two strips with different brand names may hold the same medicine. The strength, such as 500 mg, says how much of the chemical is in one tablet. A milligram, mg, is a thousandth of a gram. The batch number lets a company call back every strip made on one day if a fault is found. 'Mfg' is the date of making and 'Exp' is the expiry date. In India, a red line down the back of a strip means the medicine must be given only on a doctor's prescription.
 - e.g. The same medicine comes as 250 mg and 500 mg tablets that look alike. Reading the strength prevents a double dose.
@@ -176,12 +176,12 @@ The same 2001 count that found about 1,400 kinds of germs in humans found that a
 - e.g. Rabies passes through the bite of an infected mammal, most often a dog, so vaccinating dogs protects dogs and people together.
 - e.g. Vets, doctors and forest staff in Kerala now work together to watch for viruses in bats, pigs and people.
 - e.g. Bird flu passes among wild birds, poultry and sometimes other animals, including humans.
-- **The One Health approach, adopted by the World Health Organization and India's health and animal husbandry ministries:** Human medicine, animal medicine and care of forests and water must be planned together, because germs do not respect the line between species.
-- **Critics within conservation:** One Health in practice still mostly protects humans. Other animals are treated as sources of risk, and their own health and their right to their forests get little attention or money.
+- **The World Health Organization and India's health and animal husbandry ministries, who follow a One Health approach:** Human medicine, animal medicine and care of forests and water must be planned together, because germs do not respect the line between species.
+- **Wildlife conservation scientists who study disease:** One Health in practice still mostly protects humans. Other animals are treated as sources of risk, and their own health and their right to their forests get little attention or money.
 ### Is the germ the whole cause? A scientist drank cholera germs to argue that it is not · *debated*
 **Definition:** Germ theory says specific germs cause specific diseases. Critics, then and now, add that a germ causes disease only in a host and in conditions that allow it.
 
-In the 1880s Robert Koch showed that a particular bacterium is found in every cholera patient. Max von Pettenkofer, a German pioneer of public health, did not accept that the germ alone was enough. In 1892, aged 73, he asked Koch's laboratory for a flask of live cholera bacteria and drank it. He had some diarrhoea and recovered. Koch's supporters said he was lucky, or had some protection from an earlier bout. Pettenkofer was wrong to doubt the germ. But he had a point that still stands. Many people meet a germ and do not fall ill. Food, clean water, crowding, rest and the body's past all help to decide.
+In the 1880s Robert Koch showed that a particular bacterium is found in every cholera patient. Max von Pettenkofer, a German pioneer of public health, did not accept that the germ alone was enough. In 1892, aged 73, he asked Koch's laboratory for a flask of live cholera bacteria and drank it. He had some diarrhoea and recovered. Koch's supporters said he was lucky, or had some protection from an earlier bout. Pettenkofer was wrong to doubt the germ. But he had a point that still stands. Many people meet a germ and do not fall ill. Food, clean water, crowding, rest and the body's past all help to decide. Drinking cholera germs was reckless, and nobody should ever try such a thing.
 - e.g. About a quarter of the world's people are thought to carry tuberculosis bacteria, and most never become ill with tuberculosis.
 - e.g. Deaths from tuberculosis in England fell for many decades before any medicine for it existed, as housing and food improved. The doctor Thomas McKeown pointed this out in the 1970s, and historians still argue over the causes.
 - **Louis Pasteur and Robert Koch:** Find the germ and you have found the cause. Remove the germ, by clean water, a vaccine or a medicine, and the disease goes.
@@ -213,7 +213,7 @@ It seems obvious what being ill means, until you look at the edges. In 1948 the 
 - Children's doses are worked out from body weight, and children are not treated as small grown-ups. *How we know:* Studies of how medicines move through the body show that babies and children absorb, break down and remove many medicines at different rates from grown-ups. For this reason medicine regulators require separate studies in children wherever possible, and labels give doses by weight or age.
 
 ## How we found out
-**Girolamo Fracastoro, Antonie van Leeuwenhoek, Filippo Pacini, Louis Pasteur, Robert Koch, Max von Pettenkofer, 1546 to 1892.** For about two thousand years, physicians in Europe, West Asia and India mostly held that epidemics came from bad air given off by rotting matter. It was believable, because illness was worst in crowded, foul-smelling places. A few disagreed. In 1546 the Italian Girolamo Fracastoro wrote that tiny 'seeds' of disease pass between people. In the 1670s Antonie van Leeuwenhoek saw microbes through his lenses, but nobody linked them to illness. In 1854, during a cholera outbreak in Florence, Filippo Pacini saw comma-shaped bacteria in the guts of the dead and said they were the cause. He was ignored. In the 1860s Louis Pasteur in France showed that microbes spoil broth and wine and argued that they also cause disease. In 1876 the German country doctor Robert Koch proved it for one disease, anthrax, by growing the bacterium and giving the disease to healthy mice. In 1884, in Calcutta, he found the cholera bacterium that Pacini had drawn thirty years before. Max von Pettenkofer drank a flask of it in 1892 to argue that the germ alone was not enough. He was wrong about the germ and right that conditions matter.  
+**Girolamo Fracastoro, Antonie van Leeuwenhoek, Filippo Pacini, Louis Pasteur, Robert Koch, Max von Pettenkofer, 1546 to 1892.** For a very long time, healers in Europe, West Asia and India mostly blamed epidemics on bad air given off by rotting matter. It was believable, because illness was worst in crowded, foul-smelling places. A few disagreed. In 1546 the Italian Girolamo Fracastoro wrote that tiny 'seeds' of disease pass between people. In the 1670s Antonie van Leeuwenhoek saw microbes through his lenses, but nobody linked them to illness. In 1854, during a cholera outbreak in Florence, Filippo Pacini saw comma-shaped bacteria in the guts of the dead and said they were the cause. He was ignored. In the 1860s Louis Pasteur in France showed that microbes spoil broth and wine and argued that they also cause disease. In 1876 the German country doctor Robert Koch proved it for one disease, anthrax, by growing the bacterium and giving the disease to healthy mice. In 1884, in Calcutta, he found the cholera bacterium that Pacini had drawn thirty years before. Max von Pettenkofer drank a flask of it in 1892 to argue that the germ alone was not enough. He was wrong about the germ and right that conditions matter.  
 *What people believed before:* Epidemics are caused by bad air from rotting matter. It was believable because disease and bad smells were found in the same places, and cleaning those places did reduce illness.
 
 ## Challenging perspectives
@@ -230,7 +230,7 @@ It seems obvious what being ill means, until you look at the edges. In 1948 the 
 ## Roots
 You have watched light break the colour of a turmeric strip, and learned how germs, bodies and medicines meet. Now we ask what a medicine really is.
 
-**Deep truth.** In the Fading Strip Test you cut all the strips from one yellow paper. After some days, the strip in the sun was pale and the strip in the dark box was still yellow. Only light had touched the pale one. A tablet is made of molecules that light, heat and damp can break in the same way. So the name on a strip tells you what went in on the day of making. What is in the strip today depends on everything that has happened to it since.  
+**Deep truth.** In the Fading Strip Test you cut all the strips from one yellow paper. After some days, the strip in the sun was usually paler, and the strip in the dark box was still yellow. If your sun was weak, the difference may have been small, and that is a result too. Only light had touched the paler one. A tablet is made of molecules that light, heat and damp can break in the same way. So the name on a strip tells you what went in on the day of making. What is in the strip today depends on everything that has happened to it since.  
 *Habit it breaks:* We treat a thing as being whatever its label says, as if the name fixed it for ever. That makes a tablet look finished and unchanging. The test shows two strips with the same name and the same start becoming different things because of their different days.  
 *Evidence:* Strips dyed from the same turmeric water were clearly paler after some days on a sunny sill than strips kept in a closed box. The strip kept damp usually showed blotches. Nothing was added to or taken from any strip.
 
@@ -238,11 +238,11 @@ You have watched light break the colour of a turmeric strip, and learned how ger
 - *what is life:* A germ multiplying, a body mending and a mould making penicillin are all living beings doing what keeps them going. An infection is two lives meeting in one place. To understand illness is to see that no life is lived alone.
 - *what is this world:* A medicine reaches a child only through a long chain: a plant or a mould, a scientist, a factory, a truck, a nurse. Break one link, and the tablet is only powder. Things in this world work through their connections, and a thing cut off from them is not the same thing.
 
-The science here is plain chemistry: molecules break, so a medicine is never finished changing. The history says the same about discovery. A medicine such as penicillin or ORS was the work of dozens of hands, and one name was put on it. In both cases a label hides a history. Seeing that is a small step towards seeing the world as joined. Consciousness is the ground in which the germ, the host, the healer and the medicine all arise, and healing is that one ground looking after itself. Many scientists would stop at the chemistry, and their view is given below.
+The science here is plain chemistry: molecules break, so a medicine is never finished changing. The history says the same about discovery. A medicine such as penicillin or ORS was the work of dozens of hands, and one name was put on it. In both cases a label hides a history. Seeing that is a small step towards seeing the world as joined. Some Indian traditions of oneness go one step further. They say that awareness is the ground in which the germ, the host, the healer and the medicine all arise, and that healing is that one ground looking after itself. Many scientists would stop at the chemistry, and their view is given below.
 
-- **Thirukkural, by Thiruvalluvar, in the chapter on medicine:** The healer should study the illness, find its root, find what will calm it, and only then act. Medicine has four parts: the one who is ill, the healer, the remedy and the one who nurses. (The lesson found that a medicine works only as part of a chain of people. Thiruvalluvar counted the nurse and the patient as parts of the medicine, about two thousand years ago.)
-- **Charaka Samhita, the founding text of Ayurveda, in its opening section on principles:** There is no substance in the world that cannot be a medicine, when it is used in the right way for the right purpose. The same substance used wrongly does harm. (Sugar, salt and water became one of the great medicines when mixed in the right amounts. A tablet stored wrongly becomes useless. What makes something a medicine includes how it is prepared, kept and given.)
-- **The Buddhist monastic rules, in the story of the Buddha and the sick monk:** The Buddha found a monk lying ill and uncared for, washed him with his own hands, and told the others that whoever wished to serve him should serve the sick. (The story of ORS in the refugee camps was a story of mothers and volunteers giving cups of fluid through the night. Care by another person is part of how a medicine does its work.)
+- **Thirukkural, by Thiruvalluvar, in the chapter on medicine:** The healer should study the illness, find its root, find what will calm it, and only then act. Medicine has four parts: the one who is ill, the healer, the remedy and the one who nurses. (The lesson found that a medicine works only as part of a chain of people. Thiruvalluvar counted the nurse and the patient as parts of the medicine, about 1,500 to 2,000 years ago.)
+- **Charaka Samhita, the founding text of Ayurveda, in its opening section on principles:** There is no substance in the world that cannot be a medicine, when it is used in the right way for the right purpose. The same substance used wrongly does harm. (Sugar, salt and water became one of the great medicines when measured exactly, which is why families use the packet. A tablet stored wrongly becomes useless. What makes something a medicine includes how it is prepared, kept and given.)
+- **The Buddhist monastic rules, in the story of the Buddha and the sick monk:** The Buddha found a monk lying ill and uncared for, washed him with his own hands, and told the others that whoever wished to serve him should serve the sick. (The story of ORS in the refugee camps was a story of families and volunteers giving cups of fluid through the night. Care by another person is part of how a medicine does its work.)
 - Science (settled): The active chemicals in medicines break down over time, faster with heat, light and moisture, and this can be measured exactly.
 - Science (open): Why two people who meet the same germ can have such different illnesses is only partly understood.
 - Other view, The biomedical view held by most pharmacologists, and the Charvaka school of ancient India: A medicine is a molecule that fits a target in a body or a germ, and that is the whole of it. The chain of people is how the molecule is delivered, and it is not part of what the molecule is. Talk of oneness adds nothing that a test could show. On this view the honest thing is to measure the dose and the result and to leave larger meanings out.
@@ -259,12 +259,12 @@ The science here is plain chemistry: molecules break, so a medicine is never fin
 - *deep:* Is a person who carries a germ and feels perfectly well ill or healthy? (hint: Decide what 'ill' has to include: a germ, a feeling, harm to the body, or risk to others.)
 - *big:* Fleming is remembered and Norman Heatley and Mary Hunt are not. Who decides who gets remembered for a discovery? (hint: Look at who gave the prizes, who wrote the newspapers and who had the time to tell the story.)
 - *big:* A medicine exists, and a family cannot afford it. Whose problem is that to solve: the family's, the maker's, the government's or everyone's? (hint: Weigh what the company says about the cost of research against what Yusuf Hamied said about lives.)
-- *big:* We ended a cattle disease and a human disease by making two viruses extinct. Is it right to wipe out a kind of virus for ever? (hint: Think about what was gained, and about whether we could ever know everything that was lost.)
-- *big:* Tu Youyou and her colleagues tried the new medicine on themselves first. Who should take the first dose of an untested medicine, and who should never be asked to? (hint: Think about who can truly say yes or no, and about animals and people who cannot.)
+- *big:* We ended a cattle disease and a human disease, and their viruses now survive only in a few laboratories. Is it right to wipe out a kind of virus for ever? (hint: Think about what was gained, and about whether we could ever know everything that was lost.)
+- *big:* Tu Youyou and her colleagues tried the new medicine on themselves first. Who should take the first dose of an untested medicine, and who should never be asked to? (hint: Think about who can truly say yes or no, and about humans and other animals who cannot.)
 - *deep:* Old physicians had the wrong theory of bad air and still cleaned up rubbish, which helped. Can a wrong idea lead to right action, and does that make it partly true? (hint: Separate what they saw from how they explained it.)
 
 ## Story: The Square That Darkens
-*A made-up story set in the Nilgiri hills of Tamil Nadu. The people and the hamlet are imagined. What is real: vaccines must be kept cold from factory to child, vaccine vials carry a small heat-sensitive square that darkens if the vial gets too hot, village nurses carry vaccines on foot in boxes with ice packs, and many healers dry medicinal plants in shade because strong sun weakens them.*
+*A made-up story set in the Nilgiri hills of Tamil Nadu. The people and the hamlet are imagined. What is real: vaccines must be kept cold from factory to child, vaccine vials carry a small heat-sensitive square that darkens if the vial gets too hot, village nurses carry vaccines on foot in boxes with ice packs, and many healers believe that strong sun weakens medicinal plants, and dry them in shade.*
 
 The blue box had a strap, four ice packs and nine small glass vials, and Sister Gracy carried it as if it were a sleeping baby.
 
@@ -282,7 +282,7 @@ Meenakshi walked. The path climbed through tea bushes and then through shola for
 
 At the edge of the hamlet an old woman sat on a flat rock, sorting leaves onto a bamboo tray. Sister Gracy greeted her as Maari paati and sat down beside her to catch her breath.
 
-Maari did not look at the blue box. She looked at Meenakshi's knee, which had a scrape from the path, and pressed a crushed leaf on it without asking.
+Maari did not look at the blue box. She looked at Meenakshi's knee, which had a scrape from the path. 'Ask a grown-up at home to wash that,' she said.
 
 'Paati, why is your tray under the tree?' said Meenakshi. Question fourteen. 'It would dry faster in the sun.'
 
@@ -350,12 +350,12 @@ Meenakshi stopped walking. She counted on her fingers: the factory, the truck, t
 - **question:** Strips of paper dyed with turmeric are kept in sun, in open shade, in a dark box and in damp air. Which place makes the yellow fade, and which does not?
 - **predict:** Before you set the strips out, guess. Which place will fade the yellow most, and which will fade it least? Say why you think so.
 - **fair test:** All the strips are cut from one sheet of white paper and dyed together with one batch of turmeric water, so that they start exactly alike. A fresh strip is kept in an envelope in a drawer as the reference. The only thing that changes is where a strip sits. One sits on a sunny ledge, one in open shade, one in a closed dark box, and one in a closed tin with a damp cloth. Every day, at the same time, the strips are laid side by side on white paper in the same light and compared with the fresh strip. Fading is quick in strong sun, and slower behind glass or in cloudy weather. So the test runs for at least five days and, in a dull week, for up to ten. One run is a hint. A second run, in another week, would show if the pattern holds.
-- **safety:** Turmeric stains cloth, skin and tables, so put newspaper down. Never use hot or boiling water. Never look straight at the Sun. Nothing in this test is tasted.
+- **safety:** Turmeric stains cloth, skin and tables, so put newspaper down. Never use hot or boiling water. Never look straight at the Sun. Nothing in this test is tasted. On a balcony, use a ledge inside the railing, and let a grown-up put the strip out and bring it in.
 - **record:** Fill in the table each day. Lay the strips side by side on white paper and rate each, from 5, as bright as the fresh strip, to 1, nearly white. Write any blotches or white fuzz. On the last day, write one sentence each for what you think, what you saw and why.
 - **results table:** Day (1 to 5, or more) | Sun strip (5 same as fresh, 1 nearly white) | Open shade strip | Dark box strip | Damp tin strip
 - **schedule:** day 1: A grown-up cuts six strips. Dye them with turmeric water and leave them to dry overnight. (20 min); day 2: Put one strip in each of four places and one in the envelope. Mark the day. (15 min); day 3: Look at all strips and fill in the table. (5 min); day 4: Look and fill in the table. (5 min); day 5: Look and fill in the table. (5 min); day 6: Look and fill in the table. (5 min); day 7: Final look. Compare the strips, and talk about the result. If the sun strip is not yet paler, go on to day 10. (15 min)
 - **s1 (20 min) · grown-up needed**  
-  *Parent does:* Make the dye. Stir a teaspoon of turmeric powder into half a cup of warm tap water for a minute. A grown-up cuts a sheet of white paper into six strips, about 3 centimetres wide and 15 centimetres long. Cover the table with newspaper. Lay the strips on the newspaper. Paint both sides of each strip with the dye, using a cotton ball or a soft brush. Leave the strips to dry flat overnight.  
+  *Parent does:* Make the dye. Stir a teaspoon of turmeric powder into half a cup of warm tap water for a minute. The water turns yellow and a little cloudy, because turmeric does not fully dissolve, so stir again before each dip of the brush. A grown-up cuts a sheet of white paper into six strips, about 3 centimetres wide and 15 centimetres long. Cover the table with newspaper. Lay the strips on the newspaper. Paint both sides of each strip with the dye, using a cotton ball or a soft brush. Leave the strips to dry flat overnight.  
   *Parent says:* Turmeric is a yellow molecule called curcumin. What do you think the sun will do to it? Why do you think so?  
   *Child mode:* Mix turmeric in warm water. Paint six strips. Leave them to dry flat.
   - Note: The grown-up cuts the strips and makes sure the water is warm and never hot. Turmeric stains, so use newspaper, and wear old clothes. If the strips are still damp in the morning, give them two more hours. Do not taste any of it.
@@ -364,7 +364,7 @@ Meenakshi stopped walking. She counted on her fingers: the factory, the truck, t
   *Parent does:* Put the strips in their places. Strip 1: on a sunny windowsill or balcony ledge, held down with tape or a peg, and brought in if it rains. Strip 2: in open shade, in a bright place out of direct sun, such as a balcony corner or a shelf in a bright room. Strip 3: in a closed tin or box in a cupboard, in the dark. Strip 4: lying on a saucer in a closed tin, beside a damp cloth that does not touch the strip. Strip 5: in an envelope, in a drawer, as the fresh reference. Keep the spare. Write the day on each.  
   *Parent says:* Where do you think each strip will end up the palest? Why?  
   *Child mode:* Put the strips in sun, shade, a dark box and a damp tin. Keep one in a drawer.
-  - Note: If the sunniest window is behind glass, the fading will be slower. If it rains, bring the strip in and put it on an indoor sunny sill. If white fuzz grows on the damp cloth or the strip, close the tin, throw it in the bin, and wash your hands. Do not sniff it. The test can go on without that strip.
+  - Note: If the sunniest window is behind glass, the fading will be slower. If no direct sun reaches your home, use the brightest place you have and expect a smaller change. In a long cloudy spell the sun strip may stay yellow for the whole test. That is a result, so write it down and try again in a sunnier week. If it rains, bring the strip in and put it on an indoor sunny sill. In a hot, humid month, mould can appear in a day or two. Look at the damp tin each day without leaving it open. If white fuzz grows on the damp cloth or the strip, a grown-up keeps the tin closed, puts the whole tin in the bin, and everyone washes their hands. Nobody sniffs it. The test can go on without that strip.
 - **s3 (20 min)**  
   *Parent does:* For four days, at the same time each day, take out all the strips. Lay them side by side on white paper in the same light, next to the fresh strip. Rate each strip from 5, as bright as the fresh one, to 1, nearly white. Write the numbers in the table. Note any blotches. Put the strips back in their places.  
   *Parent says:* Which strip has changed the most since yesterday? Which has not changed?  
@@ -426,7 +426,7 @@ Meenakshi stopped walking. She counted on her fingers: the factory, the truck, t
   *Parent says:* Which line on the real pack was easiest to find? Which was missing?  
   *Child mode:* Find the same lines on an empty pack. Say which surprised you.
   - Note: Nobody should give a medicine to a child except a grown-up. If your child wants to know about a medicine at home, they should ask a grown-up and not open the pack.
-  - Think: Every line on the label is there because someone, somewhere, was harmed when it was missing. Who would you thank?
+  - Think: Every line on the label is there to protect someone. Who would you thank?
 ### a2 · Mend the roof or mop the floor: cause and symptom (20 min)
 - **record:** Write how much water was on the tray after two minutes with no help, with mopping, and with mending. Draw the three trays.
 - **a2s1 (5 min) · grown-up needed**  
@@ -458,7 +458,7 @@ Meenakshi stopped walking. She counted on her fingers: the factory, the truck, t
   *Child mode:* Rule two strips. Number the boxes.
   - Note: These numbers are examples, since the quiet time differs from person to person. A cold takes about one to three days, and chickenpox about two weeks.
 - **a3s2 (7 min)**  
-  *Parent does:* Colour the cold strip. Days 1 and 2 are the quiet days, in blue. The child feels well and may pass the cold on in day 2. Day 3, red, is the first sneeze. Days 4 to 6 are red. Colour the chickenpox strip. Days 1 to 11 are quiet, blue. Days 12 and 13 are orange, for passing on without spots. Days 14 onwards are red, for spots.  
+  *Parent does:* Colour the cold strip. Day 1 is a quiet day, in blue. Day 2, orange, is a day when the child feels well and may pass the cold on. Day 3, red, is the first sneeze. Days 4 to 6 are red. Colour the chickenpox strip. Days 1 to 11 are quiet, blue. Days 12 and 13 are orange, for passing on without spots. Days 14 onwards are red, for spots.  
   *Parent says:* Who in a class could have caught a germ before anyone looks ill?  
   *Child mode:* Colour the quiet days blue. Colour the days of passing on without symptoms orange. Colour the ill days red.
   - Ask: Why can an illness spread through a class before anyone knows it has arrived? (good: A person can pass on a germ during the quiet days, while they still feel well.)
@@ -527,7 +527,7 @@ Meenakshi stopped walking. She counted on her fingers: the factory, the truck, t
   *Parent says:* Which design kept the ice longest? What do you think made the difference?  
   *Child mode:* Make three designs. Put in new ice. Check every 15 minutes.
   - Ask: Which design kept the ice longest, and why do you think so? (good: Layers of cloth or newspaper hold still air, which is a poor carrier of heat, so the cold stays in longer.)
-  - Note: If cubes last longer than your time, compare how much is left after a fixed time, such as 45 minutes. Tip each cube on a plate and compare sizes. Let the tests run while you do something else.
+  - Note: If cubes last longer than your time, compare how much is left after a fixed time, such as 45 minutes. Tip each cube on a plate and compare sizes. Let the tests run while you do something else. To save time, start the three new designs at the same moment as the first four, if you have enough ice. Plan on about two hours in all, most of it waiting.
 - **ch1s3 (15 min)**  
   *Parent does:* Try one creative idea. For example, stand a tin in a wet cloth in a breeze, or put a tin in a clay pot with wet sand around it. Test it with a new ice cube, and compare with your best usual design.  
   *Parent says:* Which design would you carry up a hill to a village? Why?  
@@ -537,9 +537,9 @@ Meenakshi stopped walking. She counted on her fingers: the factory, the truck, t
 
 ## Worksheets
 ### Germs, quiet days, medicines and labels (core) (core, 15 questions)
-1. (mcq) Which of these is infectious?  
-   Options: Typhoid / A sprain / Low iron  
-   **Answer:** Typhoid. *Why:* Typhoid is caused by bacteria who pass between bodies. A sprain and low iron are not caused by germs and cannot be passed on.
+1. (mcq) Which word names the living being that a germ enters and grows in?  
+   Options: Host / Dose / Batch  
+   **Answer:** Host. *Why:* The host is the being who is entered, such as a child with a cold. A dose is an amount of medicine, and a batch is a day's work in a factory.
 2. (truefalse) A person who feels well cannot pass on a germ.  
    **Answer:** False. *Why:* False. During the quiet days after catching a germ, a person may feel well and still pass the germ on.
 3. (fill) The time between a germ entering the body and the first sign of illness is the ____ period.  
@@ -553,8 +553,8 @@ Meenakshi stopped walking. She counted on her fingers: the factory, the truck, t
 7. (mcq) On a medicine strip, which line tells you how much medicine is in one tablet?  
    Options: The batch number / The strength, such as 500 mg / The brand name  
    **Answer:** The strength, such as 500 mg. *Why:* The strength gives the amount in one tablet. The same medicine can be made as 250 mg and 500 mg tablets that look alike.
-8. (write) Why do two strips with different brand names sometimes hold the same medicine?  
-   **Answer:** A brand name is one company's own name for its product. The generic name is the name of the chemical, and two companies may sell the same chemical under different brand names.. *Why:* Reading the generic name shows what is really inside.
+8. (write) What does a red line on the back of an Indian medicine strip tell you? Why does it matter?  
+   **Answer:** It means the medicine should be used only on a doctor's prescription. It matters because medicines such as antibiotics can do harm, or stop working well, when they are taken without advice. The Red Line campaign of 2016 was meant to lower that risk.. *Why:* The red line is a cue printed on the strip. It asks a person to ask a doctor first.
 9. (count) A tablet holds 500 milligrams. How many grams is that?  
    **Answer:** 0.5. *Why:* A milligram is a thousandth of a gram. 500 ÷ 1,000 = 0.5 grams.
 10. (draw) Draw the four places where strips were kept in the Fading Strip Test, and mark which one faded most.  
@@ -601,21 +601,21 @@ Meenakshi stopped walking. She counted on her fingers: the factory, the truck, t
    **Answer:** Children absorb and clear many medicines at different rates from grown-ups. *Why:* Children are not small grown-ups. Studies show that babies and children handle many medicines differently, so doses follow body weight and age.
 13. (count) A tablet holds 250 milligrams. How many such tablets hold 1 gram in all?  
    **Answer:** 4. *Why:* 1 gram is 1,000 milligrams, and 1,000 ÷ 250 = 4. This is only arithmetic. Doses are decided by a doctor.
-14. (truefalse) Paracetamol lowers a fever by killing the germ.  
-   **Answer:** False. *Why:* False. Paracetamol lowers the body's temperature setting for some hours. It does not touch any germ.
+14. (truefalse) A medicine that was real when it was made can become poor if it is stored badly.  
+   **Answer:** True. *Why:* True. Heat, light and damp break the molecules, so a badly stored medicine may hold less of the chemical. Such a medicine is called substandard.
 15. (write) Who decides whose name goes on a discovery? Give one reason it matters.  
    **Answer:** Answers vary. A good answer names prize committees, journals and the people who write histories. It says why it matters, such as being fair to those who did the work, and showing young people that many kinds of people can discover.. *Why:* Credit is a choice made by people, and it shapes who is remembered.
 ### Faulty claims and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A friend says, 'A medicine always attacks the germ.' What is wrong?  
    Options: Nothing, all medicines attack germs / Medicines never act on germs / Some medicines only ease symptoms or replace losses  
    **Answer:** Some medicines only ease symptoms or replace losses. *Why:* An antibiotic acts on bacteria, but a fever medicine eases a symptom, and oral rehydration solution replaces water and salts. Both kinds are real medicines.
-2. (truefalse) An antibiotic works against every kind of germ.  
-   **Answer:** False. *Why:* False. Antibiotics aim at bacteria. They do nothing against viruses, and fungi and parasites need medicines of their own.
+2. (truefalse) Smallpox is the only disease that has ever been ended for good.  
+   **Answer:** False. *Why:* False. Rinderpest, a disease of cattle and buffalo, was declared ended in 2011. Smallpox in people was declared ended in 1980.
 3. (mcq) A pack has no expiry date printed on it. What is the best thing to do?  
-   Options: Ask a grown-up to check with a chemist, and not use it / Use it, since it looks fine / Taste a little to check  
+   Options: Ask a grown-up to check with a chemist, and not use it / Use it, since it looks fine / Break a tablet open to look inside  
    **Answer:** Ask a grown-up to check with a chemist, and not use it. *Why:* A medicine with no date cannot be checked, and a tablet can look the same whether it is good or spoiled. A chemist or a doctor can advise.
 4. (write) What should you do if someone has swallowed a medicine by mistake?  
-   **Answer:** Tell a grown-up at once, and call a doctor or 112. Do not try to treat it at home without advice.. *Why:* Quick help from a doctor is the safe step. A child's first job is to tell a grown-up.
+   **Answer:** Tell a grown-up at once. Call 112, or a doctor. Do not try to treat it at home without advice.. *Why:* Quick help from a doctor is the safe step. A child's first job is to tell a grown-up.
 5. (match) Match each kind of medicine to what it aims at.  
    **Answer:** antibiotic → bacteria; antiviral → a virus; antifungal cream → a fungus; deworming tablet → worms in the gut. *Why:* Each is built to hit a part that the germ has and the host does not, so the medicine usually does nothing to the others.
 6. (order) Put these events in the story of penicillin in order.  
@@ -753,7 +753,7 @@ Clean, Strong and Happy (sci.health.L4): Topic-level song
 - [Khan Academy: infectious disease](https://www.khanacademy.org/) · website: Free lessons about germs and the body. Search for infectious disease inside the site.
 
 ## Things to buy
-- [Turmeric powder](https://www.amazon.in/s?k=turmeric+powder) (material): For dyeing the strips. About ₹10 to ₹30 for a small packet. Most kitchens have it. Used in e1. Use a few drops of yellow food colour in warm water. It also fades in strong sun, though more slowly.
+- [Turmeric powder](https://www.amazon.in/s?k=turmeric+powder) (material): For dyeing the strips. About ₹10 to ₹30 for a small packet. Most kitchens have it. Used in e1. If you have no turmeric, borrow a pinch from a neighbour. Food colours fade much less than turmeric, so they will not work for this test.
 - [White paper and newspaper](https://www.amazon.in/s?k=a4+plain+paper) (material): For the strips, the sheets and the table cover. About ₹30 for a small pad. Used in e1, a1, a3, a4, p1. Use clean blank sides of used pages, and old newspaper.
 - [Two steel tins with lids, and a small box](https://www.amazon.in/s?k=steel+container+with+lid) (material): For the dark box and the damp tin, and for the cold box challenge. Most kitchens have them. Used in e1, ch1. Use a plastic box with a lid, or a shoebox.
 - [A measuring jug with millilitre marks](https://www.amazon.in/s?k=measuring+jug+plastic) (tool): For the Spoon Test. About ₹60 to ₹150. Used in e2. Use a clean empty drink bottle that prints its volume, such as 200 millilitres.
@@ -767,11 +767,11 @@ Clean, Strong and Happy (sci.health.L4): Topic-level song
 - Name two kinds of germ. → Bacteria, viruses, fungi or parasites.
 - What is the quiet time between catching a germ and feeling ill called? → The incubation period.
 - True or false: an antibiotic works against a cold. → False. A cold is caused by a virus, and antibiotics aim at bacteria.
-- What does 'Exp' on a medicine strip mean? → The expiry date, the last date to which the maker guarantees full strength.
-- What is the cap or syringe that comes with a liquid medicine for? → To measure the right amount, since kitchen spoons vary in size.
+- What is the small square on a vaccine vial for? → It darkens with heat. If it gets as dark as its ring, the vial has been too hot and is not used.
+- What is the unbroken chain of cold boxes and fridges that keeps a vaccine cold called? → The cold chain.
 - What three things does ORS hold? → Clean water, sugar and salts, in measured amounts.
 - True or false: light, heat and damp can break the molecules of a medicine. → True. This is why medicines have storage rules.
-- Who should give a child a medicine? → A grown-up.
+- What does eradication of a disease mean? → The disease no longer occurs anywhere in the world.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, ch1

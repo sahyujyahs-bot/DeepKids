@@ -2775,31 +2775,25 @@
  ],
  "videos": [
   {
-   "title": "How magnets work: the magnetic field explained",
-   "channel": "a physics channel for schools",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 5,
-   "why": "To see field lines drawn around magnets and the way a compass follows them.",
-   "check": "A person must find and preview a short, accurate explainer on magnetic fields and field lines."
+   "title": "Magnets for Kids | What is a magnet, and how does it work?",
+   "channel": "Learn Bright",
+   "mins": 6,
+   "youtube": "7HHs98PBgk0",
+   "why": "To see what a magnet is and how its pull reaches things around it, explained for children."
   },
   {
-   "title": "Gravitational waves caught by LIGO, 2015",
-   "channel": "LIGO Laboratory",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 5,
-   "why": "To see how a ripple in the gravity field was caught and what it shows about the speed of change in a field.",
-   "check": "A person must find the official LIGO explainer and preview it."
+   "title": "LIGO: The First Observation of Gravitational Waves",
+   "channel": "LIGO Lab Caltech : MIT",
+   "mins": 4,
+   "youtube": "qI22gbZmYkQ",
+   "why": "To see how the LIGO detectors caught a ripple in space and gravity for the first time."
   },
   {
-   "title": "How sea turtles find their way using the Earth's magnetic field",
-   "channel": "a science channel for schools",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 5,
-   "why": "To see the tank tests with wire coils and hear what is still unknown about how turtles sense the field.",
-   "check": "A person must find a short, accurate film on magnetic orientation in sea turtles and preview it."
+   "title": "Turtle Travel Tips: How Magnets Can Help Us Navigate | Magnetoreception",
+   "channel": "SciShow Kids",
+   "mins": 4,
+   "youtube": "pCWUPC3fdvM",
+   "why": "To see how sea turtles may use the Earth's magnetic field to find their way across the ocean."
   }
  ],
  "links": [],

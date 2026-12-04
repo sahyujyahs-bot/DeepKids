@@ -632,9 +632,9 @@ Devika picked up the uruli brush. The oil on the water had been there every nigh
    **Answer:** Answers vary. A strong answer weighs those who took the picture, those who built the model and those who gave ideas, and gives a reason.. *Why:* There is no single answer. A good one asks who did what, and who was left out.
 
 ## Videos
-- **Why water is wet: the water molecule and surface tension** (a chemistry channel for schools, 5 min) id `to find`: To see the water molecule's bent shape and how its pull gives the dome on a coin. *Check:* A person must find an accurate explainer on water molecules and surface tension and preview it.
-- **Same atoms, different molecules: isomers explained** (a chemistry channel for schools, 5 min) id `to find`: To see two molecules with the same atoms but different shapes, such as ethanol and dimethyl ether. *Check:* A person must find a short, accurate explainer on isomers and preview it.
-- **How X-rays reveal the shape of molecules** (a science channel, 6 min) id `to find`: To see how a crystal and X-rays give a pattern of spots, and the part played by Rosalind Franklin and Dorothy Hodgkin. *Check:* A person must find a careful film on X-ray crystallography and preview it.
+- **Surface Tension of Water Explained** (Wayne Breslyn (Dr. B.), 4 min) id `i2TguDlE680`: To see why water molecules hold on to each other, which gives the dome of water on a coin. *Check:* 
+- **Same Atoms, Different Molecules: Isomers Explained in 3D** (Fuse Labs, 5 min) id `4SsGT520tCw`: To see two molecules made of the same atoms but joined in different shapes, so they are different substances. *Check:* 
+- **Rosalind Franklin: DNA's unsung hero** (TED-Ed, 4 min) id `BIP0lYrdirI`: To hear how Rosalind Franklin's X-ray pictures helped show the shape of DNA. *Check:* 
 
 ## Quiz
 1. (mcq) What does the formula H2O tell you about one water molecule?  

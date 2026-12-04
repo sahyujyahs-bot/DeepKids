@@ -2813,31 +2813,25 @@
  ],
  "videos": [
   {
-   "title": "Why do astronauts float? Free fall explained",
-   "channel": "a science channel for schools",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 5,
-   "why": "To see that astronauts are falling with their spacecraft, and that gravity is still strong at their height.",
-   "check": "A person must find a short, accurate explainer on free fall and preview it."
-  },
-  {
-   "title": "Newton's cannonball: how an orbit works",
-   "channel": "a physics channel for schools",
-   "youtube": "",
-   "status": "find-id",
+   "title": "Why Are Astronauts Weightless?",
+   "channel": "Veritasium",
    "mins": 4,
-   "why": "To watch Newton's mountain picture animated, with faster and faster shots.",
-   "check": "A person must find an accurate animation of Newton's cannonball and preview it."
+   "youtube": "iQOHRKKNNLQ",
+   "why": "To see why astronauts float: they are falling with their spacecraft, and gravity is still strong up there."
   },
   {
-   "title": "How the Moon formed: the giant impact idea",
-   "channel": "a space science channel",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 6,
-   "why": "To see the giant impact idea and hear what is still argued.",
-   "check": "A person must find a careful film on the Moon's origin that mentions the open problems, and preview it."
+   "title": "Gravity: Newton's cannonball",
+   "channel": "SimuBoard",
+   "mins": 2,
+   "youtube": "zQMXE6acLB0",
+   "why": "To watch Newton's cannonball idea shown as a simple simulation, with a faster shot going into orbit."
+  },
+  {
+   "title": "Is This How Earth's Moon Was Formed? | Science's Greatest Mysteries",
+   "channel": "BBC Earth Science",
+   "mins": 4,
+   "youtube": "MG6oUDl0GLk",
+   "why": "To see the giant impact idea for how the Moon formed, and hear that scientists still argue about parts of it."
   }
  ],
  "links": [],

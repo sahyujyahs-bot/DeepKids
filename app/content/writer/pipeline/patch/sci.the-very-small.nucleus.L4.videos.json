@@ -1,0 +1,38 @@
+{
+ "unit": "sci.the-very-small.nucleus.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Half life | Radioactivity | Physics | FuseSchool",
+    "channel": "FuseSchool - Global Education",
+    "mins": 5,
+    "youtube": "IDkNlU7zKYU",
+    "why": "To see half-life explained as the time in which half of the unstable nuclei change."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What Really Happened the First Time We Split a Heavy Atom in Half",
+    "channel": "SciShow",
+    "mins": 7,
+    "youtube": "O2pyRDQgVjk",
+    "why": "To hear how scientists first split a heavy atom, and how Lise Meitner's work helped explain it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Nuclear fusion in the sun. The 4 steps from hydrogen to helium.",
+    "channel": "Sky Bug",
+    "mins": 6,
+    "youtube": "XqGLec4Ms0M",
+    "why": "To see how the Sun joins hydrogen into helium in its core, in four steps."
+   }
+  }
+ ]
+}

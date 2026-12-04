@@ -636,9 +636,9 @@ The wave came, and the last one was gone.
    **Answer:** The Earth bulges a little at the equator. *Why:* The spinning Earth bulges at the equator, so Kanyakumari is a little farther from the centre. What lies below also matters.
 
 ## Videos
-- **How magnets work: the magnetic field explained** (a physics channel for schools, 5 min) id `to find`: To see field lines drawn around magnets and the way a compass follows them. *Check:* A person must find and preview a short, accurate explainer on magnetic fields and field lines.
-- **Gravitational waves caught by LIGO, 2015** (LIGO Laboratory, 5 min) id `to find`: To see how a ripple in the gravity field was caught and what it shows about the speed of change in a field. *Check:* A person must find the official LIGO explainer and preview it.
-- **How sea turtles find their way using the Earth's magnetic field** (a science channel for schools, 5 min) id `to find`: To see the tank tests with wire coils and hear what is still unknown about how turtles sense the field. *Check:* A person must find a short, accurate film on magnetic orientation in sea turtles and preview it.
+- **Magnets for Kids | What is a magnet, and how does it work?** (Learn Bright, 6 min) id `7HHs98PBgk0`: To see what a magnet is and how its pull reaches things around it, explained for children. *Check:* 
+- **LIGO: The First Observation of Gravitational Waves** (LIGO Lab Caltech : MIT, 4 min) id `qI22gbZmYkQ`: To see how the LIGO detectors caught a ripple in space and gravity for the first time. *Check:* 
+- **Turtle Travel Tips: How Magnets Can Help Us Navigate | Magnetoreception** (SciShow Kids, 4 min) id `pCWUPC3fdvM`: To see how sea turtles may use the Earth's magnetic field to find their way across the ocean. *Check:* 
 
 ## Quiz
 1. (mcq) A magnet lifts a pin across a 1 centimetre gap of air. Which describes this force?  

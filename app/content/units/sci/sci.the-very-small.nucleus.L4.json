@@ -2803,31 +2803,25 @@
  ],
  "videos": [
   {
-   "title": "Radioactivity and half-life explained",
-   "channel": "a physics channel for schools",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 6,
-   "why": "To see half-life shown as a curve falling by half each time, with no radioactive material in the room.",
-   "check": "A person must find an accurate, calm explainer on radioactivity and half-life and preview it."
-  },
-  {
-   "title": "Lise Meitner and the discovery of fission",
-   "channel": "a science history channel",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 7,
-   "why": "To hear the story of the walk in the snow and how credit was given.",
-   "check": "A person must find a careful film on Lise Meitner and preview it."
-  },
-  {
-   "title": "How the Sun shines: nuclear fusion",
-   "channel": "an astronomy channel for schools",
-   "youtube": "",
-   "status": "find-id",
+   "title": "Half life | Radioactivity | Physics | FuseSchool",
+   "channel": "FuseSchool - Global Education",
    "mins": 5,
-   "why": "To see hydrogen joining into helium in the Sun's core.",
-   "check": "A person must find a short, accurate explainer on solar fusion and preview it."
+   "youtube": "IDkNlU7zKYU",
+   "why": "To see half-life explained as the time in which half of the unstable nuclei change."
+  },
+  {
+   "title": "What Really Happened the First Time We Split a Heavy Atom in Half",
+   "channel": "SciShow",
+   "mins": 7,
+   "youtube": "O2pyRDQgVjk",
+   "why": "To hear how scientists first split a heavy atom, and how Lise Meitner's work helped explain it."
+  },
+  {
+   "title": "Nuclear fusion in the sun. The 4 steps from hydrogen to helium.",
+   "channel": "Sky Bug",
+   "mins": 6,
+   "youtube": "XqGLec4Ms0M",
+   "why": "To see how the Sun joins hydrogen into helium in its core, in four steps."
   }
  ],
  "links": [],

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.sound.music.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Why Do Instruments Sound Different? (w/ Visual Demonstrations!)",
+    "channel": "Audio University",
+    "mins": 3,
+    "youtube": "GLnrysQ1Erg",
+    "why": "To see how one note holds many overtones, and how the mix makes each instrument sound different."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Chat with Vinod Seetharaman: Optimum pitch and tuning of a Mrdangam - Part 3/6",
+    "channel": "Carnatic Traditions",
+    "mins": 5,
+    "youtube": "nTA8APj6e4M",
+    "why": "To hear a Carnatic musician talk about the pitch and tuning of the mridangam, a drum with a tuned skin."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Resonance and Natural Frequency Explained",
+    "channel": "ZPhysics",
+    "mins": 4,
+    "youtube": "talN8nFXzEo",
+    "why": "To see resonance, when a thing answers strongly to its own natural frequency, in a simple way."
+   }
+  }
+ ]
+}

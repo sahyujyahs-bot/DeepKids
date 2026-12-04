@@ -629,9 +629,9 @@ She ran.
    **Answer:** For example, compare atoms in Moon and Earth rocks, or run computer models of many impacts.. *Why:* A strong answer names something to measure and says what result would support or weaken the idea.
 
 ## Videos
-- **Why do astronauts float? Free fall explained** (a science channel for schools, 5 min) id `to find`: To see that astronauts are falling with their spacecraft, and that gravity is still strong at their height. *Check:* A person must find a short, accurate explainer on free fall and preview it.
-- **Newton's cannonball: how an orbit works** (a physics channel for schools, 4 min) id `to find`: To watch Newton's mountain picture animated, with faster and faster shots. *Check:* A person must find an accurate animation of Newton's cannonball and preview it.
-- **How the Moon formed: the giant impact idea** (a space science channel, 6 min) id `to find`: To see the giant impact idea and hear what is still argued. *Check:* A person must find a careful film on the Moon's origin that mentions the open problems, and preview it.
+- **Why Are Astronauts Weightless?** (Veritasium, 4 min) id `iQOHRKKNNLQ`: To see why astronauts float: they are falling with their spacecraft, and gravity is still strong up there. *Check:* 
+- **Gravity: Newton's cannonball** (SimuBoard, 2 min) id `zQMXE6acLB0`: To watch Newton's cannonball idea shown as a simple simulation, with a faster shot going into orbit. *Check:* 
+- **Is This How Earth's Moon Was Formed? | Science's Greatest Mysteries** (BBC Earth Science, 4 min) id `MG6oUDl0GLk`: To see the giant impact idea for how the Moon formed, and hear that scientists still argue about parts of it. *Check:* 
 
 ## Quiz
 1. (mcq) Two coins leave a table edge together. One is flicked hard sideways and one is dropped. Which lands first?  
