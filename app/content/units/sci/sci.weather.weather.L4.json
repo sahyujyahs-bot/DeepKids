@@ -1,0 +1,648 @@
+{
+ "id": "sci.weather.weather.L4",
+ "title": "Weather: temperature, humidity and air pressure, the three numbers that describe the air",
+ "level": 4,
+ "summary": {
+  "text": "On the same afternoon the thermometer reads 34 degrees in Jaipur and 34 degrees in Kochi, yet Kochi feels far hotter. Why? In this lesson you race three wet cloths to find out what the air does to drying. You meet the three numbers that describe the air: temperature, humidity and air pressure. Then you follow them to mountain tops, into cyclones, and to the limit of heat that a human body can bear.",
+  "art": "Two children on a phone call, one in a dry mountain town with a line of crisp dry clothes, one on a humid coast with dripping clothes, and the same thermometer reading beside each."
+ },
+ "intro": {
+  "hook": "Breathe out slowly onto the back of your hand. Now breathe out the same way onto a cold steel tumbler. Your hand stays dry, and the tumbler turns misty. Where was that water a second ago?",
+  "text": "The water was in your breath all along, as a gas you cannot see. The air in your room has water in it too, and it also has a temperature and a push. These three things change from hour to hour and from place to place, and together they make most of what we call weather. Today you will find out what each one is, and how one crowd of tiny moving particles gives all three.",
+  "art": "A child breathing onto a steel tumbler, with a small misty patch on the steel and a dry hand beside it."
+ },
+ "outcomes": [
+  "I can say what temperature measures: how fast the tiny particles of the air are moving, on average.",
+  "I can tell heat from temperature, and give an example of something very hot that carries little heat.",
+  "I can say what humidity is, and explain why hot air can have more water vapour in it than cold air.",
+  "I can run a fair test with wet cloths and explain why wet things dry slowly in humid air.",
+  "I can say what air pressure is, why it does not crush us, and why it falls as we climb a mountain.",
+  "I can explain why a hill town is cooler than the plain below it, using what happens to air when it spreads out.",
+  "I can explain how temperature, humidity and pressure work together to make a cloud.",
+  "I can name two questions about heat, humidity and forecasts that scientists still argue about."
+ ],
+ "explanations": [
+  {
+   "concept": "Weather is the state of the air here and now, and three numbers describe most of it",
+   "status": "defined",
+   "definition": "Weather is what the air is like at one place at one time. Temperature, humidity and air pressure are three measurements of that air.",
+   "description": "Air is a gas. A gas is made of very tiny particles called molecules, far too small to see, with empty gaps between them. In air, about 78 molecules in every 100 are nitrogen and about 21 are oxygen. The rest are other gases, and one of those is water. Temperature says how hot the air is. Humidity says how much water is in it as a gas. Air pressure says how hard the air pushes. Wind, cloud and rain all come from changes in these three. So the weather report on a phone is a report on one crowd of molecules.",
+   "examples": [
+    "A space the size of a sugar cube holds about 25 billion billion molecules of air.",
+    "A weather report for Chennai may say: 33 degrees Celsius, humidity 70 per cent, pressure 1008 hectopascals. Each number answers a different question about the same air.",
+    "Wind is the same crowd of molecules moving together in one direction."
+   ],
+   "perspectives": [],
+   "one_view": "That air is made of molecules, and what these three numbers measure, has been tested for more than a hundred years. The older views come in the next cards.",
+   "art": "A sugar-cube-sized box of air drawn large, full of tiny dots flying in all directions, with three labels: how fast, how much water, how hard a push.",
+   "context": "This card says what weather is and names the three measurements the lesson is about."
+  },
+  {
+   "concept": "Temperature tells how fast the molecules are moving",
+   "status": "defined",
+   "definition": "Temperature is a measure of how fast the molecules of a thing are moving, on average. Faster molecules mean a higher temperature.",
+   "description": "The molecules of the air in your room never stop. At room temperature they fly at about 500 metres each second, which is about 1,800 kilometres per hour. They do not blow you over, because they fly in every direction at once and bump into each other billions of times each second. When air is heated, its molecules fly faster. When air cools, they slow down. A thermometer in the air is hit by these molecules until the molecules of the thermometer jiggle as fast as the air does. Then the thermometer shows the air's temperature.",
+   "examples": [
+    "The smell of sambar takes many seconds to cross a room, though the molecules fly at 500 metres each second. Each molecule is knocked off course billions of times on the way.",
+    "On a 40 degree day in Nagpur the air molecules move only about 3 parts in 100 faster than on a 20 degree day. A small change in their speed is a big change for a body.",
+    "In a steel tumbler of hot rasam the molecules jiggle fast. They knock into the steel, and the steel's own particles jiggle faster, so the tumbler becomes hot."
+   ],
+   "perspectives": [
+    {
+     "who": "Antoine Lavoisier and most chemists of the 1780s, in France",
+     "explanation": "Heat is an invisible fluid called caloric. A hot thing has more caloric in it, and caloric flows from hot things to cold things. This idea explained why a hot spoon heats cold water, and it was taught for about 70 years."
+    },
+    {
+     "who": "Benjamin Thompson, called Count Rumford, at a cannon workshop in Munich in 1798",
+     "explanation": "Boring a cannon with a blunt drill gave out heat for as long as the drilling went on. A fluid stored in the metal would run out. So he argued that heat is a kind of motion. Later measurements by James Joule in the 1840s supported him."
+    }
+   ],
+   "art": "Two boxes of dots with motion trails: short trails marked 'cooler', long trails marked 'hotter', and a thermometer in each.",
+   "context": "This card explains what a temperature really measures, down at the size of molecules."
+  },
+  {
+   "concept": "Heat and temperature are two different things",
+   "status": "defined",
+   "definition": "Temperature says how fast the molecules move on average. Heat is the energy that passes from a hotter thing to a colder thing.",
+   "description": "A spark from a sparkler at Deepavali is at about 1,000 degrees Celsius or more. It can land on your arm and hardly hurt. A bucket of bath water at 60 degrees can scald you badly. The spark is far hotter, but it is a tiny speck with few molecules, so it has very little heat to give. The bucket has a huge number of molecules, all ready to pass energy to your skin. So temperature alone does not say how much heating a thing can do. You need to know how much of the thing there is as well.",
+   "examples": [
+    "The sea at Kovalam at 28 degrees holds far more heat than a cup of tea at 80 degrees, because there is so much more sea.",
+    "Heat passes by itself only one way, from the hotter thing to the colder one. Ice in buttermilk does not send 'cold' into the drink. Heat leaves the drink and goes into the ice.",
+    "Energy is a word scientists use for a number they can calculate, which stays the same through every change. Science has no final answer to what energy is."
+   ],
+   "perspectives": [],
+   "one_view": "Physicists agree on the difference between heat and temperature. In everyday speech 'hot' is used for both, which is where the muddle comes from.",
+   "art": "A tiny bright spark labelled '1,000 degrees, very little heat' beside a steaming bucket labelled '60 degrees, a lot of heat'.",
+   "context": "This card separates heat from temperature, because the two words are often used as if they meant the same."
+  },
+  {
+   "concept": "Temperature scales are agreements, but the coldest possible temperature is a fact",
+   "status": "defined",
+   "definition": "A temperature scale is an agreed set of numbers for hot and cold. On the Celsius scale water freezes at 0 degrees and boils at 100 degrees at sea level. Absolute zero, about minus 273 degrees Celsius, is the lowest temperature there can be.",
+   "description": "In 1742 the Swedish astronomer Anders Celsius made a scale with 100 steps between freezing and boiling water. His scale was upside down: water boiled at 0 and froze at 100. It was turned over soon after he died in 1744, and historians are not sure who did it first. So the numbers on a thermometer are a human choice. One thing is not a choice. Slow molecules give low temperatures, and there is a limit to how slow they can go. That limit is about minus 273 degrees Celsius. It is called absolute zero. Nothing has ever been cooled all the way to it.",
+   "examples": [
+    "A healthy human body stays near 37 degrees Celsius.",
+    "The highest air temperature recorded in India is 51 degrees, at Phalodi in Rajasthan, on 19 May 2016.",
+    "The lowest air temperature recorded on Earth is about minus 89 degrees, at Vostok station in Antarctica, in July 1983.",
+    "Scientists often use the Kelvin scale, which starts at absolute zero, so it has no minus numbers. Water freezes at about 273 kelvin."
+   ],
+   "perspectives": [],
+   "one_view": "Which numbers to use is an agreement, and absolute zero is measured. Nobody argues for a different lowest temperature.",
+   "art": "A tall thermometer with marks at minus 273 (absolute zero), minus 89 (Vostok), 0 (ice), 37 (body), 51 (Phalodi) and 100 (boiling water).",
+   "context": "This card shows which part of a temperature reading people chose, and which part nature fixed."
+  },
+  {
+   "concept": "Temperature belongs to a crowd of molecules, and one molecule has none",
+   "status": "defined",
+   "definition": "Temperature is an average over a very large number of molecules. A single molecule has a speed, but it does not have a temperature.",
+   "description": "Ask how tall a class is 'on average' and you get one number, though no child may be exactly that tall. Temperature is like that. It is a number about the whole crowd. This has a strange result. About 300 kilometres above the Earth, the few molecules of air fly so fast that the temperature there is more than 1,000 degrees Celsius. Yet a bare thermometer there would not show it, and an astronaut would not be burnt. The molecules are so few that they almost never hit anything. So a very high temperature can have almost no heat to give.",
+   "examples": [
+    "In your room, some air molecules are moving at 100 metres each second and some at 1,000, all at the same moment. The temperature is one number for all of them.",
+    "When a puddle dries, the fastest water molecules are the ones that escape. The slower ones stay behind, so the water left is cooler."
+   ],
+   "perspectives": [
+    {
+     "who": "Ludwig Boltzmann in Vienna and James Clerk Maxwell in Britain, in the 1860s and 1870s",
+     "explanation": "A gas is a crowd of molecules with many different speeds. Temperature, pressure and heat can all be worked out by counting and averaging over the crowd. Temperature is a summary. It is not an extra thing the gas has."
+    },
+    {
+     "who": "Ernst Mach and Wilhelm Ostwald, around 1900",
+     "explanation": "Nobody had seen an atom or a molecule. Science should stay with what can be measured, such as temperature and pressure, and should not explain them by invisible particles. After 1908, experiments on the jiggling of tiny grains in water convinced Ostwald that molecules are real."
+    }
+   ],
+   "art": "A crowd of dots with arrows of different lengths, and one bracket over all of them labelled 'one temperature'. Beside it a single dot with one arrow labelled 'a speed, but no temperature'.",
+   "context": "This card shows that temperature is an average, and what odd things follow from that."
+  },
+  {
+   "concept": "Humidity: the air always has water in it, as a gas you cannot see",
+   "status": "defined",
+   "definition": "Water vapour is water in the form of a gas. Humidity is the amount of water vapour in the air.",
+   "description": "Water has three forms: solid ice, liquid water and a gas called water vapour. Water vapour is single water molecules flying about among the nitrogen and oxygen molecules. You cannot see it. The white cloud over a boiling pot is tiny liquid drops, which have already formed again from the vapour. When wet clothes dry, the water does not vanish. Water molecules leave the cloth one by one and join the air. This change from liquid to gas is called evaporation. The air of an ordinary room has a surprising amount of water in it.",
+   "examples": [
+    "A bedroom 4 metres long, 3 metres wide and 3 metres high, at 30 degrees Celsius, can have up to about 1 litre of water in its air as vapour.",
+    "A wet floor in Madurai dries in minutes at noon in May. All of that water is now in the air.",
+    "Your breath carries water vapour out of your lungs all day, about one or two tumblers of water in a day."
+   ],
+   "perspectives": [],
+   "one_view": "That water vapour is an invisible gas mixed into the air is measured and agreed.",
+   "art": "A room cut open to show blue water molecules scattered among grey air molecules, with a one-litre bottle beside it marked 'this much water is in the air'.",
+   "context": "This card says what humidity is and where the water from a drying cloth goes."
+  },
+  {
+   "concept": "Hot air can have much more water vapour in it than cold air, and relative humidity says how near the limit it is",
+   "status": "defined",
+   "definition": "At each temperature there is a greatest amount of water vapour that a space can have. Relative humidity is the amount of vapour present, given as a percentage of that greatest amount.",
+   "description": "There is a limit to how much water can stay as vapour, and the limit rises quickly with temperature. In one cubic metre, which is a box one metre long, wide and high, the limit is about 9 grams of water at 10 degrees Celsius. It is about 17 grams at 20 degrees, 30 grams at 30 degrees and 51 grams at 40 degrees. So the limit nearly doubles for every 11 degrees of heating. A weather report gives relative humidity. '50 per cent' means the air has half the vapour it could have at that temperature. At 100 per cent no more water can evaporate into it.",
+   "examples": [
+    "Air at 30 degrees with 15 grams of vapour in each cubic metre is at 50 per cent. Cool the same air to 20 degrees, and the same 15 grams is now close to 90 per cent.",
+    "Kochi in July is often above 85 per cent. Jaisalmer on a May afternoon can be below 15 per cent.",
+    "That is why relative humidity is usually highest just before dawn, when the air is coolest, though no water has been added."
+   ],
+   "perspectives": [
+    {
+     "who": "Most school books and weather reports",
+     "explanation": "Hot air can 'hold' more water than cold air, the way a bigger sponge holds more. This picture is easy to remember and gives the right numbers."
+    },
+    {
+     "who": "John Dalton in Manchester, in about 1801, and atmospheric physicists such as Craig Bohren today",
+     "explanation": "The air does not hold the water at all. The limit would be almost the same in a box with no air in it. It depends on the temperature, because hotter water molecules escape from liquid more easily. 'Holding' is a handy phrase and not what happens."
+    }
+   ],
+   "art": "Four equal boxes marked 10, 20, 30 and 40 degrees, with 9, 17, 30 and 51 blue dots, and one box at 30 degrees half full marked '50 per cent'.",
+   "context": "This card explains the humidity percentage in a weather report, and questions the phrase 'air holds water'."
+  },
+  {
+   "concept": "Cool the air enough and the vapour turns back into drops: the dew point",
+   "status": "defined",
+   "definition": "The dew point is the temperature to which air must be cooled for its water vapour to start turning into liquid drops. This change from gas to liquid is called condensation.",
+   "description": "Take air at 30 degrees that has 17 grams of vapour in each cubic metre. Cool it. At 20 degrees, 17 grams is the limit. Cool it any further, and some vapour must turn back into liquid water. So 20 degrees is the dew point of that air. A steel tumbler of cold buttermilk is colder than the dew point of the room. The air touching it is cooled, and its vapour turns into drops on the steel. The tumbler is not leaking. The water came out of the air. Dew on grass, fog and clouds form in the same way.",
+   "examples": [
+    "Spectacles mist over when you step out of a cold shop into a humid Chennai street. The cold glass cools the air touching it below its dew point.",
+    "On a winter morning in Shimla you can see your breath. Your breath is cooled by the cold air until its vapour becomes tiny drops.",
+    "A high dew point, such as 26 degrees, means there is a lot of water in the air, whatever the temperature is. Forecasters often trust dew point more than relative humidity for that reason."
+   ],
+   "perspectives": [],
+   "one_view": "Condensation at the dew point is measured every day at weather stations, and scientists do not disagree about it.",
+   "art": "A cold steel tumbler with drops on the outside and arrows showing water molecules arriving from the air around.",
+   "context": "This card explains why cold things get wet on the outside, and prepares for how clouds form."
+  },
+  {
+   "concept": "Humid air is lighter than dry air",
+   "status": "defined",
+   "definition": "A box of humid air weighs slightly less than the same box of dry air at the same temperature and pressure, because a water molecule is lighter than the molecules it replaces.",
+   "description": "Humid air feels heavy, so most people guess that it weighs more. It weighs less. At the same temperature and pressure, a box of gas has the same number of molecules whatever the gas is. The Italian scientist Amedeo Avogadro proposed this in 1811. So when water molecules join the air, they take the places of nitrogen and oxygen molecules. A water molecule weighs 18 units. A nitrogen molecule weighs 28 and an oxygen molecule weighs 32. Each swap makes the box lighter. This is one reason why humid air rises and makes clouds.",
+   "examples": [
+    "At 30 degrees, fully humid air is lighter than dry air by about 1 part in 100. That small difference is enough to help air rise.",
+    "The 'heavy' feeling on a humid day comes from your body. Sweat cannot dry, so you cannot lose heat easily."
+   ],
+   "perspectives": [
+    {
+     "who": "Many cricket commentators and bowlers",
+     "explanation": "On humid, cloudy days the ball swings more in the air, because the damp air is heavier and grips the ball. Many players are sure they have felt this."
+    },
+    {
+     "who": "Rabindra Mehta, an Indian-born scientist at NASA who has studied the swinging cricket ball since the 1980s",
+     "explanation": "Humid air is slightly lighter, and wind-tunnel tests show that humidity has almost no direct effect on swing. If the ball does swing more on such days, the cause may be calmer air over the pitch on cloudy days, or the state of the ball. The question is not fully settled."
+    }
+   ],
+   "art": "A balance with a box of dry air on one side and a box of humid air on the other, the humid side slightly higher, with small molecule pictures marked 18, 28 and 32.",
+   "context": "This card corrects a common guess about humid air and shows how the idea is tested in cricket."
+  },
+  {
+   "concept": "Evaporation takes heat away, and that is how sweat cools a body",
+   "status": "defined",
+   "definition": "When a liquid evaporates, the fastest molecules leave, and they take heat with them. So the surface they leave is cooled.",
+   "description": "Wet the back of one hand and blow on both hands. The wet hand feels colder. The water molecules that escape are the fastest ones, and they carry heat away from your skin. A human body uses this all day. Sweat spreads on the skin and evaporates, and heat leaves with it. This only works if the sweat can evaporate. In dry air it evaporates quickly. In air near 100 per cent humidity it hardly evaporates at all, and sweat only drips. This is why the same temperature feels so different in dry and humid places.",
+   "examples": [
+    "A clay pot cools drinking water, because water seeps through the clay and evaporates from the outside. The pot cools water well in dry Delhi in May and poorly in humid Chennai.",
+    "Honeybees carry water into a hot hive and fan their wings over the drops. The hive is cooled by evaporation.",
+    "Dogs have few sweat glands, so they pant. Water evaporates from the tongue and the airways.",
+    "Many plants open tiny pores in their leaves and let water evaporate, and the leaf is cooled. In very dry air many plants close these pores to save water."
+   ],
+   "perspectives": [],
+   "one_view": "Cooling by evaporation is measured and agreed. How much heat and humidity a body can bear is argued over, and has its own card next.",
+   "art": "An arm with sweat drops: on the left, in dry air, arrows of vapour leaving and a 'cooler' label; on the right, in humid air, drops running down and no arrows.",
+   "context": "This card connects humidity to how hot a day feels, through sweat."
+  },
+  {
+   "concept": "How much heat and humidity can a human body bear? Scientists disagree on the number",
+   "status": "debated",
+   "definition": "The wet-bulb temperature is the reading of a thermometer whose bulb is wrapped in wet cloth and kept in moving air. It shows the lowest temperature that evaporation can cool a thing to in that air.",
+   "description": "In dry air a wet thermometer is cooled a lot by evaporation, so it reads far below the ordinary one. In very humid air the two read almost the same. A sweating body is like the wet thermometer. If the wet-bulb temperature climbs close to the temperature of the skin, which is about 35 degrees, sweating can no longer remove the body's heat. Then even a healthy person resting in the shade grows hotter and hotter. Where exactly the limit lies is still argued over. It matters greatly for India, where hot and humid spells are becoming more common along the coasts and the northern plains.",
+   "examples": [
+    "At 40 degrees and 20 per cent humidity the wet-bulb temperature is about 22 degrees. At 34 degrees and 90 per cent it is about 32.5 degrees, which is far more dangerous.",
+    "Weather stations at Jacobabad in Pakistan and on the coast of the Persian Gulf have reported wet-bulb readings above 35 degrees for an hour or two."
+   ],
+   "perspectives": [
+    {
+     "who": "Steven Sherwood and Matthew Huber, climate scientists, in 2010",
+     "explanation": "From the physics of heat flow, a wet-bulb temperature of 35 degrees for about six hours is the limit for any human, however fit, with shade, water and a fan."
+    },
+    {
+     "who": "Daniel Vecellio, Larry Kenney and their team at Pennsylvania State University, in 2022",
+     "explanation": "They tested young, healthy volunteers in a heated room. The volunteers' bodies began to overheat at wet-bulb temperatures of about 30 to 31 degrees in humid air, and at even lower readings in hot, dry air. So the real limit is well below 35."
+    },
+    {
+     "who": "Public health workers who study heat deaths in Indian cities",
+     "explanation": "No single number fits everyone. Old people, babies, people who work outdoors and people in tin-roofed homes are harmed at much lower readings. What matters is who you are, what work you must do and whether you can rest and drink."
+    }
+   ],
+   "art": "Two thermometers side by side, one with a wet cloth on its bulb, shown in dry air (readings far apart) and in humid air (readings close together).",
+   "context": "This card takes sweat and humidity to their limit and shows a real disagreement among scientists."
+  },
+  {
+   "concept": "Air has weight, and air pressure is the push of all the air above us",
+   "status": "defined",
+   "definition": "Air pressure is the force with which air pushes on each square centimetre of a surface. At sea level it is about the weight of 1 kilogram on every square centimetre.",
+   "description": "Air is light, but it is not weightless. The air in a small bedroom weighs about 43 kilograms, about as much as a twelve-year-old child. Above every place on Earth there is a column of air many kilometres high, and gravity pulls all of it down. The weight of that column presses on everything below. At sea level it presses with about 1 kilogram on each square centimetre, which is about the size of a fingernail. Down among the molecules, pressure is the patter of billions of molecules hitting a surface every moment. More molecules, or faster ones, give more pressure.",
+   "examples": [
+    "A page of a long notebook has about 620 square centimetres. The air presses on it with about 640 kilograms, as much as a very small car weighs.",
+    "A cycle tyre is hard because the air packed inside pushes outwards on the rubber with two or three times the pressure of the air outside.",
+    "Half of all the air lies below about 5.5 kilometres. The air thins out gradually and has no sharp top."
+   ],
+   "perspectives": [],
+   "one_view": "That air has weight and presses on everything has been measured since the 1640s. The older view is told in the next card.",
+   "art": "A child standing at the bottom of a tall see-through column of air reaching far up, with a fingernail-sized square on the shoulder marked '1 kilogram'.",
+   "context": "This card says what air pressure is and how large it is."
+  },
+  {
+   "concept": "The air pushes from every side, which is why we are not crushed and why a straw works",
+   "status": "defined",
+   "definition": "A gas pushes equally in all directions: down, up and sideways. A thing is squashed only when the push on one side is greater than the push on the other.",
+   "description": "With 640 kilograms on a notebook page, why can you lift the page? Because the air under the page pushes up just as hard as the air above pushes down. Your body is not crushed for the same reason. The air and liquids inside you push outwards as hard as the outside air pushes in. Now think of a drinking straw. You do not pull the buttermilk up. You take some air out of the straw, so the push inside the straw becomes smaller. The air pressing on the buttermilk in the tumbler then pushes the drink up the straw.",
+   "examples": [
+    "Fill a plastic tumbler to the brim with water, cover it with a postcard and turn it over above a sink. The air pushing up on the card is stronger than the weight of the water, so the card stays.",
+    "Pour hot water into a plastic bottle, pour it out, and screw the cap on at once. As the air inside cools, its pressure drops, and the outside air crushes the bottle. A grown-up does the pouring.",
+    "Because of this, no pump that works by sucking can lift water higher than about 10 metres. Well-diggers in Italy knew this limit before anyone could explain it."
+   ],
+   "perspectives": [
+    {
+     "who": "Aristotle, in Greece in the 4th century BCE, and European scholars for nearly 2,000 years after him",
+     "explanation": "Water rises in a pump or a straw because nature does not allow an empty space. This fitted what everyone saw: water always rushes in to fill a gap."
+    },
+    {
+     "who": "Evangelista Torricelli, in Florence, in a letter of 1644",
+     "explanation": "Nothing pulls the water up. We live at the bottom of a sea of air, and the weight of that air pushes the water up. It can push water up only about 10 metres, because that much water weighs as much as the whole column of air."
+    }
+   ],
+   "art": "A notebook page with equal arrows pushing down from above and up from below, and beside it a tumbler with a straw showing the outside air pushing the drink up.",
+   "context": "This card answers the question a sharp child asks next: if the air presses so hard, why do we not feel it?"
+  },
+  {
+   "concept": "A barometer measures air pressure, and India makes its own",
+   "status": "defined",
+   "definition": "A barometer is an instrument that measures air pressure. Weather reports give pressure in hectopascals, and the average at sea level is about 1013 hectopascals.",
+   "description": "In 1643 Torricelli filled a glass tube with mercury, a heavy liquid metal, and turned it upside down in a dish of mercury. The mercury did not all run out. It stood about 76 centimetres high, held up by the air pressing on the dish. When the air pressure changed, the height changed. That was the first barometer. Mercury is poisonous, so today's barometers use a small sealed metal box that is squeezed a little more or less as the pressure changes. Many phones have a tiny pressure sensor of this kind. It can sense the change in pressure when you climb one floor.",
+   "examples": [
+    "Air pressure of 1013 hectopascals holds up 76 centimetres of mercury, or about 10.3 metres of water. Mercury is about 13.6 times as heavy as water.",
+    "After independence, India bought most weather instruments from abroad. Anna Mani, a physicist born in Peermade in Kerala in 1918, led the team at the India Meteorological Department in Pune that designed and made about a hundred kinds of them in India.",
+    "A reading that falls by several hectopascals in a few hours is a warning that stormy weather may be coming."
+   ],
+   "perspectives": [],
+   "one_view": "How a barometer works is agreed. The card shows the instrument and the people who made it for India.",
+   "art": "A glass tube of mercury standing in a dish with a ruler showing 76 centimetres, beside a small round dial barometer and a phone.",
+   "context": "This card shows how air pressure is measured and who built India's instruments."
+  },
+  {
+   "concept": "The higher you climb, the less air is above you, so the pressure falls",
+   "status": "defined",
+   "definition": "Air pressure is greatest at sea level and falls as height increases, because less air lies above.",
+   "description": "On a hill there is less air above you than at the seaside, so the pressure is lower. At Ooty, about 2,240 metres up, it is about three-quarters of the pressure at the sea. At Leh, about 3,500 metres up, it is about two-thirds. On top of Mount Everest it is about one-third. Each breath there brings in only one-third as many oxygen molecules. Low pressure also changes cooking. Water boils when its vapour can push back against the air. With less air pushing down, water boils at a lower temperature, so food in an open pot cooks slowly.",
+   "examples": [
+    "In Leh, water boils at about 88 degrees Celsius. A pressure cooker raises the pressure inside the pot, so the water gets hotter and the dal cooks.",
+    "A sealed packet of chips carried from Chandigarh to Leh puffs up tight. The air inside still pushes as hard as before, and the air outside pushes less.",
+    "Your ears 'pop' on a ghat road. Air trapped behind the eardrum is at the old pressure, and a swallow lets it even out.",
+    "Bar-headed geese fly over the Himalayas twice a year. They have been tracked at more than 6,000 metres, where the air has less than half its sea-level pressure."
+   ],
+   "perspectives": [],
+   "one_view": "The fall of pressure with height is measured everywhere and agreed. It was first shown in 1648, as the discovery story in this lesson tells.",
+   "art": "A mountain side with four heights marked, sea level, Ooty, Leh and Everest, each with a column of air above it getting shorter, and a chips packet that is flat at the bottom and puffed at the top.",
+   "context": "This card shows how pressure changes with height, with examples from Indian hill towns."
+  },
+  {
+   "concept": "Air that spreads out cools, and that is why hill towns are cool",
+   "status": "defined",
+   "definition": "When air rises, the pressure around it falls, so it spreads out. Air that spreads out without being heated becomes cooler. Air that is squeezed becomes hotter.",
+   "description": "Pump up a cycle tyre and feel the bottom of the pump. It gets hot, because you squeezed the air. The opposite happens when air spreads out. Air that rises up a hillside moves into lower pressure, spreads out and cools. On average the air is about 6.5 degrees Celsius cooler for every kilometre you climb. Many people think mountains should be hotter, because they are nearer the Sun. But the Sun is about 15 crore kilometres away. Being 2 kilometres nearer changes nothing. The Sun heats the ground, the ground heats the air, and the air cools as it rises and spreads.",
+   "examples": [
+    "Ooty is about 1.8 kilometres higher than Coimbatore. 1.8 times 6.5 is about 12, and Ooty is usually about 12 degrees cooler.",
+    "Air let out of a cycle tyre feels cool on your finger. It was squeezed inside, and it spreads out as it leaves.",
+    "A passenger jet flies about 11 kilometres up, where the air outside is at about minus 55 degrees."
+   ],
+   "perspectives": [],
+   "one_view": "Cooling of rising air is measured by weather balloons every day. The misconception about being nearer the Sun is common, but no scientist holds it.",
+   "art": "A parcel of air drawn as a small circle at the foot of a hill and a larger, bluer circle higher up, with thermometers showing 30 degrees below and 18 degrees above.",
+   "context": "This card joins pressure to temperature and explains why high places are cold."
+  },
+  {
+   "concept": "Air flows from high pressure towards low pressure, and the turning Earth bends its path",
+   "status": "defined",
+   "definition": "A high is a region where the air pressure is greater than in the places around it. A low is a region where it is less. Wind is air moving from highs towards lows, bent by the turning of the Earth.",
+   "description": "Pressure at sea level is not the same everywhere. The differences are small, perhaps 1020 hectopascals in one place and 1000 in another. They are enough to move the air. In a low, air flows in and rises, and rising air makes cloud and rain. In a high, air sinks, and the sky is mostly clear. But the wind does not run straight from high to low. The Earth is turning under the moving air, so the path curves. North of the Equator, winds go round a low anticlockwise. A cyclone is a very deep low with winds racing round it.",
+   "examples": [
+    "In the centre of the cyclone that struck Odisha in October 1999, the pressure fell to about 912 hectopascals, by the weather department's estimate.",
+    "Over the Bay of Bengal, a low on the weather map in June often means heavy rain is on the way to the east coast.",
+    "South of the Equator, winds go round a low the other way, clockwise."
+   ],
+   "perspectives": [
+    {
+     "who": "George Hadley, an English lawyer, in 1735",
+     "explanation": "Air heated near the Equator rises, and cooler air flows in below. Because the Earth turns, these winds arrive slanted and not straight. His picture of the steady tropical winds was right in outline."
+    },
+    {
+     "who": "William Ferrel, a farmer's son and schoolteacher in the United States who taught himself mathematics, in 1856",
+     "explanation": "He showed with mathematics how the turning Earth bends every wind, whichever way it blows, and why winds circle round lows. The bending is named after Gaspard-Gustave de Coriolis, who had worked out the same mathematics for machines in 1835 and did not apply it to weather."
+    }
+   ],
+   "art": "A weather map of India with an 'H' and an 'L', arrows curving from the high and spiralling anticlockwise into the low, and clouds over the low.",
+   "context": "This card shows how pressure differences make wind and storms, and credits a self-taught scientist."
+  },
+  {
+   "concept": "The three numbers work together: how rising air makes a cloud",
+   "status": "defined",
+   "definition": "A cloud forms where rising air has cooled to its dew point. The height of a cloud's flat base can be worked out from the temperature and the dew point at the ground.",
+   "description": "Now put the three measurements together. The Sun heats the ground, and the ground heats the humid air above it. That air rises. Higher up the pressure is lower, so the air spreads out and cools, by about 1 degree for every 100 metres at first. Its water vapour stays the same, so its temperature drops towards its dew point. At the height where the two meet, vapour turns into tiny drops, and a cloud begins. That is why heaped clouds on a summer afternoon have flat bottoms, all at one height. The American weather scientist James Espy worked this out in the 1830s.",
+   "examples": [
+    "A rule of thumb: take the temperature at the ground, subtract the dew point, and multiply by 125. That gives the height of the cloud base in metres.",
+    "If it is 30 degrees with a dew point of 22, the difference is 8. 8 times 125 is 1,000, so the clouds begin about 1,000 metres up.",
+    "On a very humid monsoon day in Mangaluru the difference may be only 2 degrees, and the clouds hang about 250 metres above the ground."
+   ],
+   "perspectives": [],
+   "one_view": "The way rising air cools and forms cloud is measured and agreed. What happens to clouds as the Earth heats up is still an open question.",
+   "art": "A side view of the ground, a rising bubble of air growing larger as it goes up, and a flat-bottomed cloud starting at a dotted line marked '1,000 metres: temperature meets dew point'.",
+   "context": "This card joins temperature, humidity and pressure in one story: the making of a cloud."
+  },
+  {
+   "concept": "Bodies, plants and old calendars read the same air without instruments",
+   "status": "defined",
+   "definition": "Many materials and living beings change in a regular way when the humidity, temperature or pressure of the air changes. People have long read the weather from such changes.",
+   "description": "Instruments are only one way to read the air. A human hair grows about 2 parts in 100 longer in very humid air than in dry air. In 1783 the Swiss scientist Horace Bénédict de Saussure used a stretched hair to make a humidity meter. Wooden doors swell and stick in the monsoon for the same reason. People made calendars from such signs. The Tolkappiyam, an old Tamil book of grammar and poetry, speaks of six seasons in the year. In the 6th century CE, Varahamihira of Ujjain wrote in his Brihat Samhita about clouds, winds and signs of coming rain.",
+   "examples": [
+    "Salt in an open dish turns damp in the monsoon, because salt draws water vapour out of humid air.",
+    "Farmers in Kerala follow the njattuvela calendar, which divides the year by the Sun's place among the stars and says which weeks suit which planting.",
+    "Some people say their joints ache before rain. Pressure does fall before many storms, but careful studies of joint pain and weather have given mixed results."
+   ],
+   "perspectives": [
+    {
+     "who": "Fishers and farmers who forecast from the sky, the wind and the behaviour of birds and insects",
+     "explanation": "Signs handed down over many generations tell when rain is near. They are local, free and fitted to one coast or one valley."
+    },
+    {
+     "who": "Scientists who have tested such signs against rainfall records, in India and elsewhere",
+     "explanation": "Some signs do better than chance and some do not. Signs that follow humidity and pressure, such as a ring round the Moon or low-flying insects before rain, have a physical reason behind them. Many others have not been tested yet."
+    }
+   ],
+   "art": "A strip of everyday humidity signs: a long hair on a small frame with a pointer, a damp salt dish, a swollen wooden door and a page of an old calendar.",
+   "context": "This card shows how hair, salt, wood and old calendars respond to the same three measurements."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Air pressure at any place rises and falls a little twice every day, with peaks at about 10 in the morning and 10 at night.",
+   "evidence": "Barometers in the tropics show this regular rise and fall of about 2 to 3 hectopascals. It is a tide in the atmosphere, driven mostly by the Sun heating the air high up, and it was recorded at Indian weather stations in the 1800s."
+  },
+  {
+   "text": "Water vapour gives out heat when it turns back into liquid, and this heat is the fuel of thunderstorms and cyclones.",
+   "evidence": "Evaporating water takes in heat, as sweat shows. The same heat comes back out when the vapour condenses inside a cloud. Aircraft that fly into cyclones measure air that is several degrees hotter in the centre than outside it."
+  },
+  {
+   "text": "For each degree Celsius that air is heated, the limit of water vapour rises by about 7 parts in 100.",
+   "evidence": "This follows from a law worked out by Benoît Clapeyron in 1834 and Rudolf Clausius in 1850, and it matches laboratory measurements. Satellites show that the air over the oceans has gained water vapour as the oceans have heated."
+  },
+  {
+   "text": "The air near the ground is a very thin skin. Three-quarters of all the air lies below about 11 kilometres.",
+   "evidence": "Weather balloons and aircraft measure the pressure at each height. At 11 kilometres it is about one-quarter of the pressure at sea level. The Earth is about 12,700 kilometres across, so this layer is thinner, in proportion, than the skin of an apple."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Weather cannot be forecast more than about two weeks ahead, however good the instruments and computers become.",
+   "who": "Edward Lorenz, a weather scientist in the United States, in 1963 and 1969, and many forecasters since",
+   "for": "Lorenz found that a tiny difference in the starting numbers of a weather calculation grows until the two forecasts have nothing in common. We can never measure every puff of air, so the small errors must grow. Studies with the best models in 2019 again gave a limit of about two weeks for day-to-day weather.",
+   "against": "The limit is for the weather of one day in one place. Slower patterns, such as a hot ocean or the burst of the monsoon, can be forecast weeks or months ahead in terms of chances. Some researchers think the two-week limit could be stretched a little.",
+   "status": "debated",
+   "context": "This is a debate about how far the three measurements of today can tell us the weather of the future."
+  },
+  {
+   "claim": "A computer program that has only learned patterns from old weather records can forecast as well as one built on the laws of physics.",
+   "who": "Teams at Huawei and Google DeepMind in 2023, and the European weather centre, which began running such a system in 2025",
+   "for": "In tests, these learned systems matched or beat the best physics-based forecasts for several days ahead, including the tracks of cyclones. They run in minutes on one computer.",
+   "against": "Many meteorologists point out that the systems learned from records that physics-based models helped to make. They may do badly in weather that has never happened before, which matters as the climate changes. Nobody can yet say why such a system gives the answer it gives.",
+   "status": "debated",
+   "context": "This is a present-day argument about whether understanding the air is needed in order to predict it."
+  },
+  {
+   "claim": "A wet-bulb temperature of 35 degrees Celsius is the limit of human survival.",
+   "who": "Steven Sherwood and Matthew Huber, in 2010",
+   "for": "The human body must lose the heat it makes. If the air is so hot and humid that even a wet surface cannot be cooled below skin temperature, the body cannot lose that heat by any means.",
+   "against": "Tests on volunteers at Pennsylvania State University in 2022 found that bodies start to overheat at about 30 to 31 degrees wet-bulb. Health workers add that most people harmed in heat waves are harmed far below either number.",
+   "status": "debated",
+   "context": "The physics of evaporation is agreed. The number at which it fails a living body is not."
+  },
+  {
+   "claim": "Humans and other animals can feel falling air pressure in their bodies before a storm.",
+   "who": "Many people with joint pain, and some biologists who study birds",
+   "for": "In 2014 researchers in the United States reported that small tagged birds, golden-winged warblers, left their nesting area a day or more before a line of tornado storms arrived. The team suggested the birds heard very low sounds from the distant storms.",
+   "against": "That study followed only five birds. Large studies of human joint pain and weather have found small effects or none. A body's own sense of weather has been hard to pin down.",
+   "status": "minority",
+   "context": "This claim is common in every country. The evidence so far is thin, and it is a good example of an idea that needs better tests."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "One molecule has a speed but no temperature. A room of molecules has a temperature. How many molecules does it take before a temperature appears?",
+   "kind": "deep",
+   "hint": "Think about the average height of a class of forty, of three children, and of one child."
+  },
+  {
+   "q": "A thermometer says 34 degrees in Jaipur and in Kochi, and the two places feel completely different. Which tells the truth about the day: the thermometer or the body?",
+   "kind": "deep",
+   "hint": "Ask what question each one is answering. Then ask who the answer is for."
+  },
+  {
+   "q": "We live our whole lives under a push of one kilogram on every square centimetre and never notice it. What else might be pressing on us, or passing through us, that we have never noticed?",
+   "kind": "big",
+   "hint": "Think about how people found out about air pressure in the first place, and what had to change for them to notice."
+  },
+  {
+   "q": "The water you breathe out joins the air, and the air you breathe in was breathed out by trees, crows and other people. Where does your body end and the weather begin?",
+   "kind": "big",
+   "hint": "Follow one water molecule for a day and count how many beings and places it is part of."
+  },
+  {
+   "q": "Celsius chose his numbers, and others turned them upside down. If the numbers are a choice, in what sense is 'it is 30 degrees today' a fact?",
+   "kind": "deep",
+   "hint": "Separate what would change if we used another scale from what would stay the same."
+  },
+  {
+   "q": "A program that only learned from old records now forecasts cyclones well. Does it understand weather? Does a fisher who reads the sky understand it? What does 'understand' mean here?",
+   "kind": "big",
+   "hint": "Think about what each of them could do on a day unlike any day before."
+  },
+  {
+   "q": "People who work outdoors, and people in homes with tin roofs, are harmed by heat first. If scientists agree on a safe limit for heat and humidity, who should decide what a city does on a day above it?",
+   "kind": "big",
+   "hint": "List who is affected, who has a choice about going out, and who pays if work stops."
+  },
+  {
+   "q": "Aristotle's idea that nature does not allow an empty space explained pumps and straws for 2,000 years. It was wrong. Is any idea you were taught this year likely to last 2,000 years? How would you tell?",
+   "kind": "deep",
+   "hint": "Look at what finally broke the old idea: a number that it could not explain."
+  }
+ ],
+ "story": {
+  "title": "Twenty-Nine Degrees, Twice",
+  "mins": 8,
+  "read_aloud": true,
+  "note": "A made-up story. The children, the fish-seller and the homestay are imagined. What is real: Leh is about 3,500 metres above the sea and its air pressure is about two-thirds of the pressure at Kochi. Water boils at about 88 degrees in Leh. Clothes dry slowly in humid air. Studies of whether aching joints can sense coming rain have given mixed results.",
+  "text": [
+   "Ammu lived in Fort Kochi, in a lane that smelt of the sea. Stanzin lived in Leh, in Ladakh, where his aunt Angmo ran a homestay for trekkers. They were both nine. Their two schools had paired them as pen-friends, and every Sunday at four they spoke on the phone.",
+   "This Sunday their science teachers had set them the same task. 'Read the thermometer at four o'clock,' said Ammu. 'Ready? One, two, three.'",
+   "'Twenty-nine,' said Stanzin.",
+   "'Twenty-nine!' said Ammu. 'The same!' She wiped her neck with her sleeve. Her hair was stuck to her forehead. 'So you are also melting.'",
+   "'Melting?' said Stanzin. He was sitting in the sun in a sweater with the sleeves pushed up. 'It is a lovely day. My lips are cracked, though. Aunty makes me put ghee on them.'",
+   "Ammu looked at the washing line on the terrace. Her school shirt had hung there since Friday and was still damp. 'How long does a shirt take to dry in Leh?'",
+   "'One hour. Less, if there is wind.'",
+   "'That is not fair,' said Ammu. 'Same twenty-nine. I am going to ask Mariamma chechi.'",
+   "Mariamma chechi sold fish at the corner. She had read the sky over the harbour every morning for forty years. She listened to Ammu and laughed. 'Your thermometer asks the air only one question,' she said. 'How fast are you? It does not ask, how much water are you carrying? Here the air is so full of water that it will not take any more from your shirt. Or from your skin. In your friend's mountains the air is thirsty. It drinks the shirt dry, and his lips too.'",
+   "'Then the thermometer is wrong,' said Ammu.",
+   "'It is not wrong. It is one witness,' said Mariamma chechi. 'A judge calls more than one.' She pressed her knee. 'This knee is my second witness. It says rain by night.'",
+   "Ammu told Stanzin. He was quiet, and then he said, 'Aunty Angmo has a third witness.' He carried the phone to the kitchen.",
+   "Aunty Angmo was opening a pressure cooker. 'When I was a girl we cooked dal in an open pot,' she said. 'It boiled and boiled and stayed hard. We thought the mountain water was weak. Then a teacher brought a thermometer and put it in the boiling pot. Eighty-eight. In your Kochi it would say a hundred. Up here there is less air sitting on the pot, so the water gives up and boils early, before it is hot enough to cook. The cooker lid does the work of the missing air.'",
+   "'Less air?' said Ammu. 'How much less?'",
+   "'One-third less,' said Stanzin. 'Remember the banana chips you posted me? The packet came puffed up like a pillow. I thought you had sent me a balloon.'",
+   "Ammu laughed. Then she stopped. 'The air inside the packet was Kochi air,' she said slowly. 'It was still pushing like Kochi. And your air pushed back less.' She looked at her damp shirt, and at the tumbler of lime juice sweating on the step. 'So there are three questions. How fast is the air? How much water is in it? How hard does it push?'",
+   "'And one air answering all three,' said Aunty Angmo.",
+   "That night, rain drummed on the tiles in Fort Kochi. In the morning Ammu ran to the corner. 'Chechi, your knee was right!'",
+   "'This time,' said Mariamma chechi. 'My knee has been wrong also. I do not tell people about those days.' She pointed with her chin at the harbour office, where a white box stood on legs. 'They have a pressure-meter in there. Yesterday at noon the needle was falling. The needle and my knee were saying the same thing in two languages. Maybe. I have never tested my knee properly.'",
+   "'I could test it,' said Ammu. 'Every evening you tell me rain or no rain. I write it down. I write what the needle says. After the monsoon we count.'",
+   "Mariamma chechi wrapped two sardines in a leaf and handed them over. 'Then my knee has a judge too,' she said. 'Good. Start today.'",
+   "On Sunday at four, Ammu had a new question ready. 'Stanzin. If the air has three numbers, and your body feels all three mixed together, what number does your body say?'",
+   "Stanzin thought. 'My body does not say a number,' he said. 'It says ghee.'"
+  ],
+  "epiphany": "One reading can be the same in two places while the air is quite different, because a thermometer asks the air only one question. Ammu saw that temperature, humidity and pressure are three questions put to the same air, and that a body feels all three at once without giving any of them a number.",
+  "ask": [
+   "Ammu and Stanzin both read 29 degrees. What else would you measure before you said their afternoons were the same?",
+   "Mariamma chechi says her knee has been wrong on some days and she does not talk about those. Why does that matter when we judge whether a sign works?",
+   "A body feels the air without numbers. What does a number let you do that a feeling cannot? What does a feeling tell you that a number cannot?"
+  ],
+  "art": [
+   "A split picture: Ammu on a tiled terrace in Fort Kochi with damp clothes on a line, and Stanzin in the sun in Leh with bare brown mountains behind, both holding phones and thermometers that read 29.",
+   "Mariamma chechi at her fish stall pointing at the sky with one hand and pressing her knee with the other.",
+   "Aunty Angmo in a Ladakhi kitchen lifting the lid of a pressure cooker, with a puffed-up packet of banana chips on the shelf."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For nearly 2,000 years, scholars in Europe followed Aristotle and said that air has no weight worth speaking of, and that water rises in a pump because nature does not allow an empty space. It fitted what people saw. But well-diggers in Italy knew that no suction pump could lift water more than about 10 metres, and nobody could say why. In about 1640 CE, Gasparo Berti in Rome fixed a tall lead pipe full of water to a house wall. The water sank until it stood about 10 metres high. In 1643 Evangelista Torricelli, working with Vincenzo Viviani in Florence, tried mercury, which is much heavier. It stood only 76 centimetres high. Torricelli reasoned that the weight of the air was holding the liquid up. In 1648 Blaise Pascal asked his sister's husband, Florin Périer, to carry such a tube up the Puy de Dôme, a hill in France about 1,460 metres high. At the top the mercury stood about 8 centimetres lower. There was less air above the hilltop, so it pressed less. The old idea could not explain that number.",
+  "who": "Gasparo Berti, Evangelista Torricelli, Vincenzo Viviani, Blaise Pascal, Florin Périer",
+  "when": "About 1640 CE to 1648 CE",
+  "wrong_idea": "Air has no weight, and liquids rise in pumps and straws because nature will not allow an empty space."
+ },
+ "roots": {
+  "context": "You have raced wet cloths and met the three numbers that describe the air. Now we ask what the air tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Drying Race, three cloths held the same amount of water. The cloth under the steel vessel stayed wet, because the small pocket of air around it soon had all the vapour it could take. So the air decided the drying as much as the cloth did. Your sweat dries, or does not dry, in the same way. So how hot a day feels is made by a body and the air together, and neither one has it alone.",
+   "habit": "We say 'the cloth dried' and 'it is a hot day', as if drying belonged to the cloth and hotness belonged to the day. These ways of speaking hide the second partner. The test shows that drying and feeling hot both happen between a wet surface and the air around it.",
+   "evidence": "The cloth in open air dried first. The cloth under the upturned vessel was still wet at the end, though it was the same cloth, with the same water, in the same room at the same temperature. Only the air next to it was different."
+  },
+  "three": {
+   "who_am_i": "Your skin is always trading water and heat with the air, and each breath trades molecules with it. You feel the air's temperature, its water and its push as one feeling, with no gap between you and the air. So you are part of the weather of your room, and you change it by being there.",
+   "what_is_life": "Every living being must stay in balance with the air: a bee fanning water in the hive, a leaf opening and closing its pores, a goose breathing thin air over the Himalayas. Each does it in their own way. Staying alive means keeping up an exchange with the air, moment by moment.",
+   "what_is_this_world": "One crowd of molecules gives us temperature by its speed, humidity by its water and pressure by its push. Clouds, wind, dew and storms are that same crowd, rising, cooling and flowing. The world of weather is one thing seen through three measurements."
+  },
+  "thread": "The air seems like nothing, the empty part of a room. This lesson shows that it has weight, speed and water, and that it presses on you with a kilogram on every fingernail. You have never been outside it for a second. The cloth could not dry without the air, and your body cannot keep its temperature without it. Consciousness is the ground from which the air and the breather both arise, and in every breath that one ground is exchanging itself with itself. Many scientists would stop before this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Taittiriya Upanishad, the opening prayer",
+    "teaching": "The prayer bows to Vayu, the wind, and calls the wind the form of the highest reality that can be directly felt. Elsewhere the same Upanishad says that beings live by breath.",
+    "link": "The sages chose moving air as the nearest thing to the ground of everything that a person can feel on the skin. The lesson's science adds a detail they could not measure: that this air presses on us, carries water and trades molecules with every breath."
+   },
+   {
+    "source": "Anaximenes of Miletus, a Greek thinker of the 6th century BCE, as reported by later Greek writers",
+    "teaching": "Everything comes from air. When air thins out it becomes fire, and when it is pressed together it becomes wind, then cloud, then water, then earth and stone.",
+    "link": "He was wrong that stones are made of air. But he saw that thinning and pressing change what air does, and the lesson shows the same: air that spreads out cools and makes cloud, and air that is squeezed heats up."
+   },
+   {
+    "source": "Tolkappiyam, the section on the subject matter of poetry, an early Tamil work",
+    "teaching": "It teaches poets to match each feeling to a landscape, a season and a time of day: the hills, the forest, the fields, the seashore and the dry land each have their own. A poem about waiting belongs to the rainy season and the evening.",
+    "link": "The old Tamil poets treated the state of the air and the state of a person as belonging together. The lesson finds a plain physical side to that: what a day feels like is made between a body and the air."
+   }
+  ],
+  "science": [
+   {
+    "text": "One breath holds about ten thousand billion billion molecules. The winds mix the whole atmosphere within a few years. By the usual estimate, each breath you take contains some molecules that were breathed by almost any person, tree or animal that lived long ago.",
+    "status": "settled"
+   },
+   {
+    "text": "All of the oxygen in the air was put there by living beings: tiny water-dwelling bacteria first, and later algae and plants. So the air that makes the weather is partly the work of life. The word 'life' itself has no final definition in science.",
+    "status": "settled"
+   }
+  ],
+  "other_view": {
+   "who": "Most atmospheric scientists, speaking as scientists",
+   "view": "Air is nitrogen, oxygen, water and a few other gases, moving by the laws of physics. Those laws explain weather fully enough to forecast it. Nothing is gained, for science, by saying that the air and the breather share a ground. The feeling of being one with the air is a fact about human minds and not about the atmosphere."
+  },
+  "practice": {
+   "title": "Feel the three numbers",
+   "mins": 3,
+   "say": "Sit still and close your eyes. Breathe in slowly through your nose. Notice if the air feels cool or hot inside your nose. That is its temperature. Breathe out onto the back of your hand. Notice if the breath feels damp. That is its water. Now sit quietly and try to feel the air pressing on your arms and face from every side. You cannot, because it has pressed on you since you were born. Take three more breaths, and with each one say silently: this air was somewhere else a minute ago.",
+   "kid": "Close your eyes. Breathe in and feel if the air is cool or hot in your nose. Breathe out on your hand and feel the damp. Try to feel the air pushing on your skin from all sides. Take three slow breaths and think: this air was somewhere else a minute ago."
+  },
+  "ask": [
+   "If the air you breathe out is breathed in by the plant on the windowsill, at what moment does it stop being part of you?",
+   "You cannot feel air pressure because it never changes much for you. What else in your life might be so steady that you have never noticed it?",
+   "A hot day is made by the air and a body together. Is there anything you feel that is made by you alone?"
+  ],
+  "art": "A child sitting cross-legged by a window, with faint dotted paths of molecules passing between the child's breath, a potted tulsi plant, a crow on the sill and the clouds outside."
+ },
+ "open_questions": [
+  {
+   "q": "As the Earth heats up, will there be more low cloud or less?",
+   "why_open": "Low clouds shade the ground and cool it. Whether they spread or shrink as the air gets hotter depends on small differences in temperature, humidity and rising air that computer models cannot yet follow closely. Different models give different answers, and this is one of the largest uncertainties in forecasts of future climate."
+  },
+  {
+   "q": "What is the highest heat and humidity that a human body can survive, and for how long?",
+   "why_open": "Physics gives one estimate and tests on volunteers give a lower one. It would be wrong to test people at truly dangerous levels, so the limit for the old, the very young and people doing hard work is known only roughly."
+  },
+  {
+   "q": "Is there a fixed limit to how far ahead weather can be forecast?",
+   "why_open": "Lorenz's argument says small errors always grow. But nobody has proved exactly where the limit lies, and new forecasting systems that learn from records are still being tested."
+  },
+  {
+   "q": "Can any animal or person truly sense air pressure before a storm?",
+   "why_open": "There are many reports and a few small studies. Nobody has found the sense organ that would do it in most animals, and the larger human studies disagree with each other."
+  },
+  {
+   "q": "Exactly how does a cloud droplet begin?",
+   "why_open": "Vapour needs a tiny speck to condense on, such as dust, sea salt or a particle given off by plants. Which specks matter most, and how the first few molecules gather on them, is still being studied in large cloud chambers."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids writer brief: the five principles, the stance on oneness, and the rule to say where science runs out"
+  ],
+  "science": [
+   "India Meteorological Department: records of extreme temperatures and reports on the 1999 Odisha super cyclone",
+   "C. Donald Ahrens, Meteorology Today (textbook): temperature, humidity, dew point, pressure and cloud formation",
+   "Craig F. Bohren, Clouds in a Glass of Beer (1987): why 'air holds water' is a figure of speech",
+   "W. E. Knowles Middleton, The History of the Barometer (1964): Berti, Torricelli, Pascal and Périer",
+   "S. C. Sherwood and M. Huber, 'An adaptability limit to climate change due to heat stress', Proceedings of the National Academy of Sciences, 2010",
+   "D. J. Vecellio and others, 'Evaluating the 35 °C wet-bulb temperature adaptability threshold for young, healthy subjects', Journal of Applied Physiology, 2022",
+   "R. D. Mehta, 'An overview of cricket ball swing', Sports Engineering, 2005",
+   "E. N. Lorenz, 'Deterministic nonperiodic flow', Journal of the Atmospheric Sciences, 1963",
+   "Abha Sur, Dispersed Radiance (2011), and Indian Academy of Sciences biographical notes on Anna Mani"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. All sums were checked by hand: room of 36 cubic metres times 30 grams gives about 1 litre of vapour and times 1.2 kilograms gives about 43 kilograms of air. A long notebook page of about 620 square centimetres carries about 640 kilograms. Ooty minus Coimbatore is about 1.8 kilometres, giving about 12 degrees. Cloud base rule: 8 degrees times 125 gives 1,000 metres. The main investigation changes only the air around the cloth. On a very humid monsoon day the open cloth dries slowly too, so the backup is to use thinner cloth and less water (1 teaspoon) and to run it for longer. The covered cloth stays wet for hours in any season, so the difference always shows. The crushed-bottle example uses hot water and needs a grown-up.",
+  "main_investigation": "The Drying Race: three equal pieces of the same cotton cloth, each wetted with the same 2 teaspoons of water. One lies open on a plate, one lies on a plate under a large upturned steel vessel, and one hangs in moving air by a window. The child predicts the order of drying with a reason, checks all three by touch every 10 minutes for 40 to 60 minutes, and explains why the covered cloth stays wet.",
+  "verify": [
+   "Phalodi, Rajasthan: 51.0 degrees Celsius on 19 May 2016 as India's highest recorded air temperature",
+   "Vostok station: about minus 89.2 degrees Celsius in July 1983",
+   "Anders Celsius's 1742 scale ran from 0 at boiling to 100 at freezing, and was reversed after his death in 1744 by someone historians do not agree on",
+   "Count Rumford's cannon-boring report, Munich, 1798",
+   "Saturation vapour amounts: about 9, 17, 30 and 51 grams per cubic metre at 10, 20, 30 and 40 degrees Celsius",
+   "Wet-bulb examples: about 22 degrees at 40 degrees and 20 per cent, about 32.5 degrees at 34 degrees and 90 per cent",
+   "Vecellio and Kenney 2022: critical wet-bulb about 30 to 31 degrees in humid conditions",
+   "Reported wet-bulb readings above 35 degrees at Jacobabad and on the Persian Gulf coast (Raymond, Matthews and Horton, 2020)",
+   "Rabindra Mehta's finding that humidity has little direct effect on cricket ball swing",
+   "Florin Périer on the Puy de Dôme in 1648: mercury about 8 centimetres lower at the top, hill about 1,460 metres",
+   "Gasparo Berti's water barometer in Rome in about 1640",
+   "Anna Mani: born 1918 in Peermade, led instrument work at the India Meteorological Department, about a hundred instruments standardised",
+   "Pressure at Ooty about three-quarters and at Leh about two-thirds of sea level, water boiling at about 88 degrees in Leh",
+   "Bar-headed geese tracked above 6,000 metres",
+   "1999 Odisha super cyclone central pressure of about 912 hectopascals",
+   "William Ferrel 1856 and Coriolis 1835, George Hadley 1735",
+   "James Espy and the 125 metres per degree cloud-base rule",
+   "Saussure's hair hygrometer of 1783, and hair lengthening by about 2 parts in 100",
+   "The Tolkappiyam naming six seasons and matching landscapes to seasons and moods, Varahamihira's Brihat Samhita on signs of rain, and the njattuvela calendar of Kerala",
+   "Golden-winged warblers leaving before tornado storms (2014 study of five birds)",
+   "The Taittiriya Upanishad's opening prayer addressing Vayu as the directly felt form of Brahman",
+   "Machine-learning forecasts: Pangu-Weather and GraphCast in 2023, and the European centre's system in 2025",
+   "The twice-daily pressure tide of about 2 to 3 hectopascals in the tropics, peaking near 10 o'clock"
+  ],
+  "flashcard_words": [
+   "Weather", "Gas", "Molecule", "Nitrogen", "Oxygen", "Temperature", "Heat", "Energy", "Degree Celsius", "Absolute zero", "Kelvin", "Average", "Water vapour", "Humidity", "Evaporation", "Relative humidity", "Cubic metre", "Dew point", "Condensation", "Sweat", "Wet-bulb temperature", "Air pressure", "Square centimetre", "Barometer", "Mercury", "Hectopascal", "Sea level", "Pressure cooker", "High and low pressure", "Cyclone", "Coriolis bending", "Cloud base", "Hygrometer", "Forecast"
+  ]
+ }
+}

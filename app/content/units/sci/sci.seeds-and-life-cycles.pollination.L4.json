@@ -83,7 +83,7 @@
    "concept": "What a bee comes for: nectar and pollen",
    "status": "defined",
    "definition": "Nectar is sugary water that a flower makes. A pollinator is an animal who carries pollen from flower to flower.",
-   "description": "A bee does not visit a flower to pollinate. She comes for food. Nectar is her fuel, and honeybees turn it into honey. Pollen is the protein food for the young in the nest. A bee's body is covered in branched hairs, like tiny feathers, which pollen clings to. A flying bee also picks up a small positive electric charge, while a flower carries a small negative one, so pollen can jump across the gap to her. As she walks about feeding, she is dusted all over. At the next flower of the same kind, some of that dust rubs off on the stigma.",
+   "description": "A bee does not visit a flower to pollinate. She comes for food. Nectar is her fuel, and honeybees turn it into honey. Pollen is the protein food for the young in the nest. A bee's body is covered in branched hairs, like tiny feathers, which pollen clings to. A flying bee also picks up a small positive electric charge, while a flower carries a small negative one, so pollen may be pulled across the gap to her. As she walks about feeding, she is dusted all over. At the next flower of the same kind, some of that dust rubs off on the stigma.",
    "examples": [
     "By common estimates, bees make roughly 40 lakh flower visits to gather the nectar for one kilogram of honey.",
     "A bee tends to keep to one kind of flower on each trip. The Greek thinker Aristotle noted this about 350 BCE. For the flower it means the pollen is carried to the right species."
@@ -97,7 +97,7 @@
    "concept": "India has more than 700 kinds of bee, and most are not honeybees",
    "status": "defined",
    "definition": "A honeybee is a bee who lives in a large colony and stores honey. A solitary bee is a bee who makes a small nest alone.",
-   "description": "India has several kinds of honeybee. The rock bee hangs huge single combs from cliffs, tall trees and water tanks, and moves with the seasons. The Indian hive bee nests in hollows and has been kept in boxes and pots for a very long time. The dwarf bee builds a comb the size of a hand on a twig. Tiny stingless bees nest in walls and tree holes. The European honeybee was brought to India and settled in the 1960s. But most of India's bees, more than 700 kinds by current counts, store no honey and live alone. Carpenter bees, leafcutter bees and blue-banded bees are some of them.",
+   "description": "India has several kinds of honeybee. The rock bee hangs huge single combs from cliffs, tall trees and water tanks, and moves with the seasons. The Indian hive bee nests in hollows and has been kept in boxes and pots for a very long time. The dwarf bee builds a comb the size of a hand on a twig. Tiny stingless bees nest in walls and tree holes. The European honeybee was brought to India and became established in beekeeping from about the 1960s. But most of India's bees, more than 700 kinds by current counts, store no honey and live alone. Carpenter bees, leafcutter bees and blue-banded bees are some of them.",
    "examples": [
     "A big shiny black bee tunnelling into a dead branch or a bamboo pole is a carpenter bee.",
     "A neat half-circle cut from the edge of a rose leaf is the work of a leafcutter bee, lining her nest."
@@ -123,7 +123,7 @@
    "concept": "Buzz pollination: brinjal and tomato pollen comes out only when shaken",
    "status": "defined",
    "definition": "Buzz pollination is the shaking of pollen out of a flower by a bee who grips the flower and vibrates her flight muscles.",
-   "description": "The anthers of a brinjal or tomato flower are closed tubes with a tiny hole at the tip, like a salt shaker. Pollen cannot be licked or brushed out. A carpenter bee or a blue-banded bee lands, grips the tubes, and shivers her flight muscles without moving her wings. The flower vibrates a few hundred times each second. Pollen shoots out of the holes on to her belly. You can hear the sound as a short high buzz, different from the hum of flying. Honeybees do not do this. About 1 in every 15 kinds of flowering plant keeps the pollen locked in this way.",
+   "description": "The anthers of a brinjal or tomato flower are closed tubes with a tiny hole at the tip, like a salt shaker. Pollen cannot be licked or brushed out. A carpenter bee or a blue-banded bee lands, grips the tubes, and shivers her flight muscles without moving her wings. The flower vibrates a few hundred times each second. Pollen shoots out of the holes on to her belly. You can hear the sound as a short high buzz, different from the hum of flying. Honeybees do not do this. About 1 in every 12 to 15 kinds of flowering plant keeps the pollen locked in this way.",
    "examples": [
     "Watch brinjal or tomato flowers on a sunny morning and listen for a bee whose buzz suddenly rises in pitch for a second.",
     "Tomato growers with closed greenhouses buy boxes of bumblebees, who can buzz, or shake the flower stalks with a vibrating wand."
@@ -163,14 +163,14 @@
    "concept": "Cheats on both sides: nectar thieves and flowers that give nothing",
    "status": "debated",
    "definition": "A nectar robber is an animal who takes nectar through a hole bitten in the flower, without touching the anthers or stigma. A deceptive flower is one that attracts a pollinator and gives no reward.",
-   "description": "Where each side takes what they can, some take without paying. A carpenter bee is too big to enter a narrow tube flower. She bites a slit at the base and drinks through it. Smaller bees then use her slit. The flower loses nectar and gets no pollen moved. Flowers cheat too. About a third of all kinds of orchid offer no nectar at all. Some look like flowers that do. Some smell and look like a female insect, and males try to mate with them and carry off pollen. In the Western Ghats, the lantern flowers called Ceropegia trap small flies inside for about a day, dust them with pollen, and then let them go.",
+   "description": "Where each side takes what they can, some take without paying. A carpenter bee is too big to enter a narrow tube flower. She bites a slit at the base and drinks through it. Smaller bees then use her slit. The flower loses nectar and gets no pollen moved. Flowers cheat too. About a third of all kinds of orchid offer no nectar at all. Some look like flowers that do. Some smell and look like a female insect, and males try to mate with them and carry off pollen. In the Western Ghats, the lantern flowers called Ceropegia trap small flies inside for a time, often about a day, dust them with pollen, and then let them go.",
    "examples": [
     "Look at the base of long tube flowers in a garden. A small brown slit on the side is a robber's hole.",
     "The elephant foot yam's flower smells of rotting meat and gives off heat, drawing flies and beetles who are looking for a place to lay eggs."
    ],
    "perspectives": [
     {
-     "who": "Charles Darwin, in 1876, and many after him",
+     "who": "Charles Darwin, in the 1800s, and many after him",
      "explanation": "Robbing harms the plant. The nectar is spent and no pollen moves."
     },
     {
@@ -498,7 +498,7 @@
   "title": "Two White Days",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set on a small coffee farm in Kodagu, Karnataka. The people are imagined. What is real: robusta coffee flowers about a week or more after the first good summer rain, all bushes together, and the flowers last only two or three days. Robusta needs pollen from another bush. Studies in Kodagu by Smitha Krishnan, Virginie Boreux and colleagues found that rock bees are the main visitors and that they nest on tall trees in forest patches and sacred groves. Rock bees move with the seasons and return to the same trees. The Jenu Kuruba are a people of this region whose name means honey gatherers.",
+  "note": "A made-up story set on a small coffee farm in Kodagu, Karnataka. The people are imagined. What is real: robusta coffee flowers about a week or more after the first good summer rain, all bushes together, and the flowers last only a few days. Robusta needs pollen from another bush. Studies in Kodagu by Smitha Krishnan, Virginie Boreux and colleagues found that rock bees are the main visitors and that they nest on tall trees in forest patches and sacred groves. Rock bees move with the seasons and return to the same trees. The Jenu Kuruba are a people of this region whose name means honey gatherers.",
   "text": [
    "Nine days after the first rain of March, Poovi woke to a smell so sweet it seemed to have weight. She ran out in her nightdress. Every coffee bush on the slope had turned white overnight. The branches looked as if someone had laid snow along them, though Poovi, who was nine and had lived all her life in Kodagu, had never seen snow.",
    "'Two days,' said her aunt Chondamma, who ran the farm. 'Tomorrow evening they start to go brown. Whatever is going to happen has to happen now.'",
@@ -656,39 +656,14 @@
   "note": "Only the deep fields are written here. The hands-on parts are still to be written from these cards. The deep truth and roots refer to the main investigation by name, so that investigation must be written to match. Nothing here has been tried at home yet. The story is made up and its note says what is real.",
   "main_investigation": "The Tidy Bee Test: how many flowers can one load of pollen reach, and does a bee who cleans herself still pollinate? Needs two cotton buds (or two small balls of cotton wool tied to sticks) as bees, a spoon of haldi powder in a bottle cap as the anther, and clear sticky tape. Stick 16 short pieces of tape, sticky side up, in two rows of 8 on a sheet of white paper, held down at the ends with more tape. These are the stigmas. Bee A: dip in haldi once, then touch stigma 1, 2, 3 and so on along the first row, one gentle dab each. Bee B: dip in haldi once in the same way, then 'clean' her by tapping the stick ten times on the plate edge and brushing the cotton ten times with a dry finger or old toothbrush. Then dab along the second row. Guess beforehand, with a reason, how many stigmas each bee will mark. Count the stigmas with any yellow that you can see, and note where the yellow becomes faint. Expected result: bee A marks all 8, fading along the row. Bee B marks fewer and fainter, but still several (about 3 to 6), because haldi stays deep in the cotton. Repeat three times with fresh cotton, because one try can be a fluke. Optional comparison: a smooth 'bee' such as the back of a steel spoon carries far less. Backup: if bee B marks all 8 strongly, brush more firmly or use a longer row of 12. If haldi does not show on the tape, use white paper dabbed with a little water or oil. Haldi stains cloth, so cover the table with newspaper. After the result, say what the test leaves out: real bees move, comb in flight and visit thousands of flowers.",
   "verify": [
-   "Camerarius 1694",
-   "Water pollination in fewer than 2 in 100 flowering plant kinds",
-   "Rice, wheat and groundnut mostly self-pollinating. Papaya with separate pollen and fruit trees",
-   "A maize tassel shedding a few million grains, one silk per kernel",
-   "Vallisneria's floating pollen flowers and coiling stalk. Hydrilla. Sea grass pollen",
-   "Bees' branched hairs and electric charge. Clarke and colleagues 2013 on flowers' electric fields",
-   "Aristotle on bees keeping to one kind of flower, about 350 BCE",
-   "India's honeybee kinds, the European honeybee settled in the 1960s",
-   "Kurumba and Jenu Kuruba honey-gathering customs",
-   "Buzz pollination: tube anthers with pores in brinjal and tomato, a few hundred vibrations a second, honeybees not doing it, about 1 in 15 plant species, bumblebees and wands in greenhouses",
-   "Share of pollen reaching a stigma (now worded as 'a few in 100'; the 1 to 2 in 100 figure was not found). Bees packing pollen into leg baskets",
-   "Sprengel, Bronstein and Kimmerer views as summarised",
-   "Carpenter bees as nectar robbers. Darwin 1876. Maloof and Inouye 2000",
-   "About a third of orchids giving no reward. Ceropegia in the Western Ghats trapping flies for about a day. Elephant foot yam's smell and heat",
-   "Lantana colour change and Weiss 1991. Rangoon creeper",
-   "Von Frisch in the 1940s and Nobel Prize 1973. Wenner and Wells from 1967. The 2005 radar study. Dwarf bee dancing on the top of the comb. Brockmann's group at NCBS",
-   "Bees seeing ultraviolet and not red. Bird flowers having little scent",
-   "Priya Davidar on mistletoes and flowerpeckers in the Nilgiris. Tandon and colleagues 2003 on flame of the forest, the purple sunbird and the palm squirrel",
-   "Bats and mahua, wild banana, mangroves",
-   "Mango pollinated largely by flies, a thousand or more flowers per spray, fewer than 1 in 100 becoming fruit. Cocoa midges of about 2 mm. Rader and others 2016: a quarter to a half of crop flower visits by non-bees",
-   "Fig wasps: wings torn, males dying inside, each fig kind with their own wasp, about 75 million years. Renee Borges findings on fig scent. Herre on conflict (160 km in Namibia and a life of one to two days confirmed)",
-   "Oldest flower fossils about 130 million years, Darwin's 1879 letter, scorpionflies about 165 million years, beetle with cycad pollen in amber about 99 million years, oldest fossil bees about 100 million years, DNA estimates of 200 million years or more",
-   "Theophrastus on date palms about 300 BCE. 'At least 2,500 years'",
-   "Custard apple and pumpkin hand pollination",
-   "Basu and colleagues 2011. Hive numbers up by nearly half since 1961. European Union ban of 2018. IPBES 2016. Manu Saunders's caution",
-   "Geldmann and Gonzalez-Varo 2018. Uma Partap work. Himachal apple growers hiring bee boxes (Garibaldi 2013 600 fields, 41 systems, honeybees about 14 per cent confirmed)",
-   "Sichuan hand pollination with feather brushes. Miyako's soap bubbles 2020. Oil palm weevil introduced to Southeast Asia in 1981. Dave Goulson's view",
-   "Agreed cards: Krishnan and others 2012, lotus flower temperature (Seymour and Schultze-Motel 1996), caffeine and bee memory (Wright and others 2013, about three times)",
    "No record of the Einstein quotation",
-   "Faegri and van der Pijl 1966. Waser and others 1996. Ollerton and others 2009: about a third",
-   "Sprengel: head of a school near Berlin, the geranium in 1787, the 1793 book with about five hundred kinds, Goethe's objection, the reported loss of his post, death in 1816. Kölreuter 1761. Robert Brown and Darwin in 1841, and Darwin's praise",
    "Chandogya Upanishad chapter 6, the honey teaching. Dhammapada, chapter on flowers. Kimmerer's chapter on asters and goldenrod",
-   "Story facts: robusta flowering about nine days after rain and lasting two or three days, needing cross-pollination, rock bees arriving about January and flying two to three kilometres, many combs on one tall tree"
+   "Davidar and mistletoe buds opened by flowerpeckers or sunbirds (Davidar's Nilgiri mistletoe work exists; the exact finding was not found); Tandon 2003 confirmed",
+   "Fossil dates: scorpionflies about 165 million years, cycad-pollen beetle in amber about 99 million, oldest fossil bees about 100 million (consistent with sources, exact figures not confirmed); Darwin's 1879 letter date",
+   "Basu 2011 and hive numbers up by nearly half since 1961 (not found in searches); Uma Partap's Himalayan apple work (her Sichuan work confirmed, Himachal not)",
+   "Fig wasps: wings torn and males dying inside, and Renee Borges's fig-scent findings (not found; Herre 160 km, 75 million years confirmed)",
+   "Sprengel: the geranium in 1787, about five hundred kinds, Goethe's objection (book 1793, death 1816 and Kölreuter 1761 confirmed)",
+   "Story facts: rock bees arriving about January and flying two to three kilometres, many combs on one tree (not found; robusta self-incompatibility confirmed)"
   ],
   "flashcard_words": [
    "pollen",
@@ -2198,7 +2173,7 @@
      "p": "Is nectar robbing harm?",
      "views": [
       {
-       "who": "Charles Darwin, in 1876",
+       "who": "Charles Darwin, in the 1800s",
        "says": "Robbing harms the plant. The nectar is spent and no pollen moves."
       },
       {
@@ -2529,9 +2504,9 @@
    "why_maths": "Dividing a big number by a small one shows how much work a whole colony does for one jar."
   },
   {
-   "problem": "Out of every 100 grains that leave a flower, fewer than 2 reach a stigma. A flower sends out 5,000 grains. About how many reach a stigma, at most?",
-   "answer": "Fewer than 100 grains.",
-   "explain": "2 out of every 100 is 2 ÷ 100 = 0.02. 0.02 × 5,000 = 100. So at most about 100 grains, and fewer than that.",
+   "problem": "Suppose that out of every 100 grains that leave a flower, 3 reach a stigma. A flower sends out 5,000 grains. About how many reach a stigma?",
+   "answer": "Roughly 150 grains.",
+   "explain": "3 out of every 100 is 3 ÷ 100 = 0.03. 0.03 × 5,000 = 150. So about 150 grains. The 3 is an example, because field counts find only a few in 100.",
    "math_unit": "math.fractions.decimals-and-percentages.L4",
    "context": "This problem uses the loss of pollen that the Tidy Bee Test shows in a small way.",
    "why_maths": "A small share of a large number can still be a lot of grains, and a flower needs only a few."
@@ -2548,7 +2523,7 @@
  ],
  "applications": [
   "Look at tomato or brinjal flowers in a pot or a market garden. A yellow or purple flower with a cone in the middle holds its pollen locked until a buzzing bee shakes it. Indoor growers use a vibrating wand when no bee can come.",
-  "Coffee growers in Kodagu in Karnataka found more berries on branches that bees could reach than on branches bagged in fine net. Wild bees visiting the flowers during the two or three days of the coffee flowering raise the harvest.",
+  "Coffee growers in Kodagu in Karnataka found more berries on branches that bees could reach than on branches bagged in fine net. Wild bees visiting the flowers during the few days of the coffee flowering raise the harvest.",
   "Ask where the apples in a shop came from. Many Himachal orchards bring in hired boxes of honeybees for the few weeks when the trees flower.",
   "Almost every vanilla pod grown in India is pollinated by hand, one flower at a time, using a thin stick, in the way Edmond Albius found. If you see a pod of vanilla in a shop, think of the hand that pollinated the flower.",
   "Cotton seed for hybrid crops has often been pollinated by hand, flower by flower, by girls and women working for low pay. Look at a cotton shirt and think of the many hands behind it.",

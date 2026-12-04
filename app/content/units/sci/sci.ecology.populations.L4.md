@@ -3,7 +3,7 @@
 
 **Summary.** In 1859 a farmer in Australia set free about two dozen rabbits. Seventy years later there were several hundred crore. The same species is now endangered in Spain, where rabbits first lived. Why does one kind of animal multiply in one place and shrink in another? In this lesson you follow the rabbits, the fences and the viruses sent against them, and you test with dice why the deadliest virus did not win.
 
-**Intro.** *Think of a pair of rabbits in a field with plenty of grass and no fox, no eagle and no sickness. Guess how many rabbits could come from that one pair in three years. Say your number aloud, and say why you chose it.* Most people guess a few hundred. A female rabbit can have a litter of about five young every five or six weeks, and the young can breed at about four months. On paper, one pair can become thousands within three years. On real ground it never goes on like that for long, and the reasons why are what this lesson is about. One true story shows all of them. It begins on Christmas Day in 1859.
+**Intro.** *Think of a pair of rabbits in a field with plenty of grass and no fox, no eagle and no sickness. Guess how many rabbits could come from that one pair in three years. Say your number aloud, and say why you chose it.* Most people guess a few hundred. A female rabbit can have a litter of about five young every five or six weeks, and the young can breed as early as about four months. On paper, one pair can become thousands within three years. On real ground it never goes on like that for long, and the reasons why are what this lesson is about. One true story shows all of them. It begins on Christmas Day in 1859.
 
 ## Learning outcomes
 0. I can say what a population is, and name the four things that change its number.
@@ -97,7 +97,7 @@ Within a few years of 1859, Austin's estate was shooting thousands of rabbits a 
 ### Why there, and not at home? What was missing in Australia · *defined*
 **Definition:** A limiting factor is anything that holds a population's number down, such as too little food, enemies, disease or cold.
 
-In Spain, rabbits have lived for hundreds of thousands of years beside those who eat them. Lynx, foxes, eagles and about thirty other hunters feed on rabbits there. Their viruses and fleas travel with them. Winter stops the breeding. In Australia most of this was missing. Winters were mild, so does bred for most of the year. Farmers had cleared forest into pasture and shot the dingoes and eagles. The rabbits' own diseases had been left behind. Each of the things that removed rabbits at home was weaker or absent. Births stayed high, deaths fell, and the number grew.
+In Spain, rabbits have lived for hundreds of thousands of years beside those who eat them. Lynx, foxes, eagles and many other hunters, more than thirty kinds in all, feed on rabbits there. Their viruses and fleas travel with them. Winter stops the breeding. In Australia most of this was missing. Winters were mild, so does bred for most of the year. Farmers had cleared forest into pasture and shot the dingoes and eagles. The rabbits' own diseases had been left behind. Each of the things that removed rabbits at home was weaker or absent. Births stayed high, deaths fell, and the number grew.
 - e.g. Rabbits dug into soft soil, and also moved into the burrows of wombats and other diggers.
 - e.g. A long drought could still crash the number. After rain it bounced back within a year or two.
 - **Charles Elton, in his 1958 book on invasions, and many ecologists since:** A species that leaves their enemies behind is released from them and multiplies. This is called enemy release.
@@ -105,11 +105,11 @@ In Spain, rabbits have lived for hundreds of thousands of years beside those who
 ### What the rabbits did to the land and to others · *defined*
 **Definition:** When one population grows very large, the populations that share its food and space change too.
 
-Rabbits eat grass down to the soil, and they eat seedlings. In dry country, even one rabbit for every two football fields can stop some trees from ever growing back, because every seedling is eaten. With the plants gone, wind and rain carried soil away. Small native animals who ate the same plants or used the same burrows went hungry. The bilby and the burrowing bettong, both small diggers found only in Australia, vanished from most of their range. Sheep farmers lost pasture. So the rabbits' rise was a fall for many others.
+Rabbits eat grass down to the soil, and they eat seedlings. In dry country, even a few rabbits spread over a wide area can stop some trees from ever growing back, because every seedling is eaten. With the plants gone, wind and rain carried soil away. Small native animals who ate the same plants or used the same burrows are thought to have gone hungry, and the rabbits also fed the cats and foxes who hunt them. The bilby and the burrowing bettong, both small diggers found only in Australia, vanished from most of their range, with rabbits as one of several causes. Sheep farmers lost pasture. So the rabbits' rise was a fall for many others.
 - e.g. Foxes and cats, also brought by settlers, fed on the rabbits and grew in number. In droughts, when rabbits crashed, they turned to the small native animals.
 - e.g. Wedge-tailed eagles came to depend on rabbits for much of their food.
 - **Farmers and most conservation scientists in Australia:** The rabbit is the most costly animal ever brought to the country, for farms and for native species alike.
-- **Some Aboriginal communities of central Australia, as reported by the researcher Bruce Rose in 1995:** Rabbits have been a main food for several generations and are now thought of as belonging to the country. Many people there said they did not want the rabbits wiped out.
+- **Some Aboriginal communities of central Australia, as reported by the researcher Bruce Rose in 1995:** Rabbits are hunted and eaten, and are now thought of as belonging to the country. Many people there were glad to hunt them but said they did not want control programmes that wasted the animals.
 ### Fences, guns and poison: why killing many did not work · *defined*
 **Definition:** A population that breeds fast can replace heavy losses quickly, as long as the place can still feed and shelter the survivors.
 
@@ -131,17 +131,17 @@ Frank Fenner did something unusual. He kept samples of the first virus and of wi
 ### Why the deadliest virus lost · *debated*
 **Definition:** A virus who kills the host very fast has little time to be carried to a new host. A host is the living being a virus lives in.
 
-The myxoma virus cannot fly. A mosquito must bite a sick rabbit and then a healthy one. The deadliest virus killed a rabbit in under two weeks. A milder virus left the rabbit alive and sick for three or four weeks, with many more mosquito bites in that time. So the milder virus reached more rabbits and made more copies. The very mildest forms lost as well, because they made too little virus in the skin for a mosquito to pick up. The middle forms won. In 1982 Roy Anderson and Robert May wrote this out as mathematics.
+The myxoma virus cannot fly. A mosquito must bite a sick rabbit and then a healthy one. The deadliest virus killed a rabbit in under two weeks. A milder virus left the rabbit alive and sick for two and a half to four weeks, with many more mosquito bites in that time. So the milder virus reached more rabbits and made more copies. The very mildest forms lost as well, because they made too little virus in the skin for a mosquito to pick up. The middle forms won. In 1982 Roy Anderson and Robert May wrote this out as mathematics.
 - e.g. A cold virus that sent everyone straight to bed would meet fewer new people than one that lets them walk about sneezing.
 - e.g. A fire that burns a forest in a day has nothing left to spread to.
-- **Theobald Smith, an American scientist, in 1904, and many doctors after him:** Given time, every disease becomes gentle, because harming the host is bad for the germ.
+- **Theobald Smith, an American scientist, in the early 1900s, and many doctors after him:** Given time, every disease becomes gentle, because harming the host is bad for the germ.
 - **Roy Anderson and Robert May, in 1982:** A germ does not always become gentle. Each germ settles at whatever level spreads best. For some diseases that is a deadly level.
 - **Peter Kerr, Andrew Read and colleagues, in 2017:** From the 1990s some myxoma viruses in Australia became deadlier again, in a new way that shuts down the rabbit's defences. As the rabbits get tougher, so does the virus. The contest has not settled.
 ### A second virus, and where the number stands today · *defined*
 **Definition:** Controlling a fast-breeding population is never finished, because the survivors and their enemies keep changing.
 
-By the 1990s rabbits were again in the hundreds of crores in places. Scientists were testing a second virus, called calicivirus, on an island off South Australia. In 1995 the virus escaped to the mainland, probably carried by flies. In dry regions it killed more than nine rabbits in ten. Rare plants and small animals came back in places where they had not been seen for decades. Since then the rabbits have grown tougher against this virus as well. Australia today has perhaps 20 crore rabbits. That is far fewer than a century ago, and still far too many for the dry country to carry without damage.
-- e.g. In 1997 some farmers in New Zealand brought the second virus into their country secretly, against the law, and spread it themselves.
+By the 1990s rabbits had climbed back to tens of crores. Scientists were testing a second virus, called calicivirus, on an island off South Australia. In 1995 the virus escaped to the mainland, probably carried by flies. In the first months, in some dry regions, it killed up to nine rabbits in ten or more. Rare plants and small animals came back in places where they had not been seen for decades. Since then the rabbits have grown tougher against this virus as well. Australia today has perhaps 20 crore rabbits. That is far fewer than a century ago, and still far too many for the dry country to carry without damage.
+- e.g. In 1997 some farmers in New Zealand are reported to have brought the second virus into their country secretly, against the law, and spread it themselves.
 - e.g. Scientists now release new forms of the virus every few years, as the rabbits change.
 ### The same rabbit is too many in Australia and too few in Spain · *defined*
 **Definition:** Whether a population is 'too many' or 'too few' is a judgement about a species in a place, made from someone's point of view.
@@ -156,18 +156,18 @@ In 1952 a French doctor released the myxoma virus on his own estate to clear the
 A rabbit with myxoma virus takes one to two weeks to die, blind and swollen. Crores of rabbits have died this way. The rabbits did not choose to come to Australia. People brought them. But without control, the bilby and many plants would be gone for ever. No answer here is free of harm. Read each view and notice what each one puts first.
 - e.g. A farmer, a wildlife ranger and an animal doctor could all love animals and still disagree about this.
 - **Conservation scientists such as Brian Cooke in Australia:** The viruses saved native species that fences and guns could not. Doing nothing is also a choice, and it lets other animals die out.
-- **Animal welfare groups, and the philosopher Peter Singer:** The suffering of each rabbit counts. If numbers must come down, people owe the animals the least painful way, such as methods that stop breeding.
+- **Animal welfare groups, and thinkers on animal ethics such as the philosopher Peter Singer:** The suffering of each rabbit counts. If numbers must come down, people owe the animals the least painful way, such as methods that stop breeding.
 - **Jain teachers, and the Bishnoi people of Rajasthan:** Ahimsa means doing no harm to any living being. The Bishnoi have let blackbuck and chinkara graze their fields for about five hundred years, and accept the loss of some crop as their share.
 - **Emma Marris, a science writer, in 2011:** The old Australia cannot be brought back. People should ask which mix of species can thrive now, with the newcomers included, and stop fighting wars that cannot be won.
 ### Newcomers in India, and Indian species abroad · *defined*
 **Definition:** An invasive species is an introduced species whose number grows so large that it harms the species already living there.
 
-India has stories like the rabbit's. Lantana, a bush with small bright flowers, was brought from tropical America as a garden plant in about 1807. A study in 2020 found lantana growing across about four-tenths of India's tiger forests. Water hyacinth came to Bengal in the 1890s for the purple flowers, and choked rivers within decades. The seeds of a weed called parthenium are thought to have arrived mixed in imported wheat in the 1950s. India has sent newcomers abroad too. In 1872 a sugar planter took nine mongooses from Kolkata to Jamaica to kill rats. The mongooses ate the island's birds and lizards as well.
+India has stories like the rabbit's. Lantana, a bush with small bright flowers, was brought from tropical America as a garden plant in about 1807. A study in 2020 found lantana growing across about four-tenths of India's tiger forests. Water hyacinth came to Bengal around 1900 for the purple flowers, and choked rivers within decades. The seeds of a weed called parthenium are thought to have arrived mixed in imported wheat in the 1950s. India has sent newcomers abroad too. In 1872 a sugar planter took nine mongooses from Kolkata to Jamaica to kill rats. The mongooses ate the island's birds and lizards as well.
 - e.g. Chital deer were released on the Andaman Islands about a hundred years ago and have eaten the forest floor bare in places.
 - e.g. The giant African snail in many Indian gardens is reported to descend from a pair released in a Kolkata garden in 1847.
 - e.g. The common myna, loved in India, is counted among the most harmful introduced birds in Australia.
 - **Forest managers in much of India:** Lantana must be cut out, because it crowds out the grasses that deer and elephants eat.
-- **The Soliga people of the Biligiri Rangana hills in Karnataka, and craft workers trained there:** Lantana spread after their yearly small fires were banned. Since lantana is here, use the stems. They make furniture and life-sized elephants from it.
+- **The Soliga people of the Biligiri Rangana hills in Karnataka, and craft workers trained there:** Soliga elders say lantana spread after their yearly small fires were stopped. Since lantana is here, use the stems. They make furniture and life-sized elephants from it.
 ### Is 'invasive' a fair word? · *debated*
 **Definition:** Scientists disagree about whether species should be judged by where they came from or by what they do.
 
@@ -223,8 +223,8 @@ People long hoped that with enough facts, any population could be forecast. In 1
 ## Challenging perspectives
 - **A species brought to a new place will always multiply out of control.** (A common belief after famous cases such as the rabbit; *rejected*)  
   For: The rabbit, the cane toad, lantana and water hyacinth all did.  
-  Against: Mark Williamson's 'tens rule' of 1996 estimates that about one introduced species in ten settles. About one in ten of those becomes a problem. Tame rabbits lived in Australia for seventy years before 1859 without spreading.
-- **Germs always become gentle over time, so every new disease will fade.** (Theobald Smith in 1904, and still a common belief; *debated*)  
+  Against: Mark Williamson's 'tens rule' of 1996 estimates that roughly one introduced species in ten escapes into the wild, about one in ten of those settles, and about one in ten of those becomes a problem. Tame rabbits lived in Australia for seventy years before 1859 without spreading.
+- **Germs always become gentle over time, so every new disease will fade.** (Theobald Smith in the early 1900s, and still a common belief; *debated*)  
   For: The myxoma virus became milder within a few years. Many old human diseases are milder than when they first appeared.  
   Against: The myxoma virus stopped at a level that still kills most rabbits, and some forms have since become deadlier. Malaria is very old and still deadly. What spreads best is what lasts.
 - **Rabbits should now be accepted as part of Australia, and the killing should stop.** (Some animal ethicists, some rural communities, and writers who argue for 'novel ecosystems'; *minority*)  
@@ -232,7 +232,7 @@ People long hoped that with enough facts, any population could be forecast. In 1
   Against: Where rabbits are held very low, native plants and small animals return within years. Where control stops, they vanish again. Accepting rabbits means accepting those losses.
 - **People can now end an introduced species safely by changing their genes.** (Some genetic engineers, such as Kevin Esvelt, who also warns about the risks; *debated*)  
   For: A 'gene drive' is a changed gene that passes to nearly all young. In laboratory cages it has spread through mosquitoes and made a whole cage population die out.  
-  Against: A gene drive could cross borders and reach the species' homeland. A drive released against rabbits in Australia could reach Spain, where rabbits are endangered. Esvelt himself has said that a drive that spreads by itself should not be used for conservation.
+  Against: A gene drive could cross borders and reach the species' homeland. A drive released against rabbits in Australia could reach Spain, where rabbits are endangered. Esvelt and his colleagues have warned that a drive that spreads by itself could travel far beyond where it is released, and they argue for safer designs.
 
 ## Roots
 We have been learning why the number of rabbits rose and fell, and why the deadliest virus did not win. Now we ask what this tells us about ourselves and the world.
@@ -462,7 +462,7 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
   *Child mode:* Label two plates: rabbits and bilbies. Move beans to show what happened.
   - Note: Bilbies and burrowing bettongs vanished from most of their range. The number of rabbits rose, and the number of the small digging animals fell.
 - **a2s2 (12 min)**  
-  *Parent does:* Read the next five events one at a time. For each, relabel the plates and move beans. The events: (1) The vultures of India were poisoned by a cattle medicine, and their number fell by more than 99 in every 100. What happened to the street dogs who share the dead cattle? (2) In Mizoram the bamboo flowered and dropped a huge crop of fruit. What happened to the rats? (3) Then the fruit ran out. What happened to the rats? (4) Lantana spread across tiger forests. What happened to the grasses? (5) A virus killed most of the rabbits of Spain. What happened to the Iberian lynx, who eat almost nothing but rabbits?  
+  *Parent does:* Read the next five events one at a time. For each, relabel the plates and move beans. The events: (1) The vultures of India were poisoned by a cattle medicine, and the commonest kind fell by more than 99 in every 100. What happened to the street dogs who share the dead cattle? (2) In Mizoram the bamboo flowered and dropped a huge crop of fruit. What happened to the rats? (3) Then the fruit ran out. What happened to the rats? (4) Lantana spread across tiger forests. What happened to the grasses? (5) A virus killed most of the rabbits of Spain. What happened to the Iberian lynx, who eat almost nothing but rabbits?  
   *Parent says:* Which number goes up, and which goes down? What is the link between them?  
   *Child mode:* For each event, move beans on the plates and say why.
   - Ask: Is there an event where a rise for one is a rise for the other too? (good: Not in these six, but a flower and a bee can both rise together.; The bamboo rising helps rats rise at first.)
@@ -601,7 +601,7 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
    **Answer:** Answers vary. A strong answer notes that myxoma became milder at first and later some forms turned deadlier, so no single rule fits all.. *Why:* Scientists still argue, and the record supports each view in part.
 9. (count) A swarm holds 4 crore locusts per square kilometre. How many crore are in 5 square kilometres?  
    **Answer:** 20. *Why:* 4 × 5 = 20. So 20 crore locusts, if the swarm is as thick everywhere.
-10. (mcq) Why did India's vultures fall by more than 99 in every 100 by 2007?  
+10. (mcq) Why did India's commonest vultures fall by more than 99 in every 100 by 2007?  
    Options: The vultures ran out of dead animals to eat / The vultures were hunted for meat / A cattle medicine poisoned them through dead animals  
    **Answer:** A cattle medicine poisoned them through dead animals. *Why:* Vulture kidneys were destroyed by the medicine diclofenac. India banned it on animals in 2006.
 11. (sort) Sort each case: did bringing in another living being work well, or go wrong?  
@@ -700,7 +700,7 @@ Zuali thought about that. The bamboo was dying on every hill, and it was the bam
 - Vultures are bred at the Pinjore centre in Haryana and other centres. They are set free once the cattle medicine diclofenac is out of the dead animals they eat. Ask a vet or a forest guard whether vultures nest near you.
 - Forest staff count tigers about every four years using cameras that take pictures when an animal walks by. Each tiger has her own stripes, so the pictures show which tigers were seen. The count of about 3,700 tigers in 2022 is an estimate from a sample, because nobody can line up every tiger.
 - Health workers watch whether each sick person passes an illness to fewer than one other person. If so, the illness fades. The same number decides whether the virus in the Fierce and Mild Test spreads.
-- In the Biligiri Rangana hills of Karnataka, lantana spread after yearly fires were stopped. The Soliga people and craft workers now cut the stems and sell the furniture and elephant sculptures they make. Ask what else could be made from a plant that is spreading where you live.
+- In the Biligiri Rangana hills of Karnataka, the Soliga say lantana spread after their yearly fires were stopped. The Soliga people and craft workers now cut the stems and sell the furniture and elephant sculptures they make. Ask what else could be made from a plant that is spreading where you live.
 - As a safeguard against the next mautam, ginger and turmeric were encouraged in Mizoram, because rats are said to avoid them. Ask what crops in your own place a pest does not eat.
 - In Bengaluru, scientists released a small Mexican beetle in 1984 to eat the weed parthenium after testing the beetle on many crops. Ask where weeds spread near you and who clears them.
 
@@ -781,7 +781,7 @@ Everybody Eats (sci.ecology.L4): Topic-level song
 - M. A. Davis and others, 'Don't judge species on their origins', Nature, 2011, and the reply by D. Simberloff and 140 others
 - J. L. Oaks and others, 'Diclofenac residues as the cause of vulture population decline in Pakistan', Nature, 2004
 - E. Frank and A. Sudarshan, 'The social costs of keystone species collapse: evidence from the decline of vultures in India', American Economic Review, 2024
-- N. A. Mungi, Q. Qureshi and Y. V. Jhala, on the spread of lantana in India's tiger habitats, 2020
+- N. A. Mungi, Q. Qureshi and Y. V. Mungi, Qureshi and Jhala, on the spread of lantana in India's tiger habitats, 2020
 - D. H. Janzen, 'Why bamboos wait so long to flower', 1976
 - M. L. Anstey and others, 'Serotonin mediates behavioral gregarization underlying swarm formation in desert locusts', Science, 2009
 - Food and Agriculture Organization of the United Nations, Locust Watch

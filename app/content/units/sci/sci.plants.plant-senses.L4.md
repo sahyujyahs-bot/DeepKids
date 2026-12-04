@@ -88,9 +88,9 @@ In 1880 Charles Darwin and his son Francis grew canary grass seedlings beside a 
 
 What travels down from the tip? In 1928 Frits Went, a young Dutch scientist, cut the tips off oat seedlings and stood them on small blocks of jelly for an hour. Then he threw the tips away. He placed a jelly block on one side of a cut seedling, in the dark. The seedling bent away from the block, as if lit from that side. Something had soaked from the tips into the jelly. The substance came to be called auxin, from a Greek word for 'to grow'. When light falls from one side, more auxin gathers on the shady side. The cells there grow longer, and the shoot curves to the light.
 - e.g. Peter Boysen-Jensen in Denmark and Árpád Paál in Hungary did the experiments between 1910 and 1919 that led to this. Nikolai Cholodny in Ukraine reached the same idea as Went in the same years.
-- e.g. Auxin was first purified, in the 1930s, from human urine, because people pass out the auxin in the plants they eat.
+- e.g. Auxin was first purified, in the 1930s, from human urine, where there is plenty of auxin to collect.
 - **Went and Cholodny, in the late 1920s:** Light makes auxin move sideways to the shady side as it travels down.
-- **Some later plant scientists, from the 1970s:** In some plants they could not measure more auxin on the shady side. They suggested that light also makes growth-slowing chemicals on the bright side. The auxin account has held up for most plants tested, but the details still differ between species.
+- **Some later plant scientists, from the 1980s:** In some plants they could not measure more auxin on the shady side. They suggested that light also makes growth-slowing chemicals on the bright side. The auxin account has held up for most plants tested, but the details still differ between species.
 ### Plants bend to blue light, and they have about a dozen kinds of light sensor · *defined*
 **Definition:** A photoreceptor is a molecule that changes shape when light of a certain colour falls on it, and so starts a response.
 
@@ -156,7 +156,7 @@ The Venus flytrap grows in bogs in the United States and catches insects in leav
 ### A tendril feels a stick and coils round it · *defined*
 **Definition:** Thigmotropism is growth in answer to touch. A tendril is a thin, thread-like part that a climbing plant uses to hold on.
 
-Bitter gourd, ridge gourd, pumpkin and grape climb with tendrils. A young tendril sweeps slowly round in circles as it grows. When one side rubs against a stick, the cells on the touched side grow less and the cells on the far side grow more. The tendril curls towards the stick and wraps round it. Then the rest of the tendril twists into a spring, which pulls the plant close and gives a little in the wind. Charles Darwin tested passionflower tendrils. A loop of thread weighing only a milligram or two was enough to start the curl, and it began within half a minute.
+Bitter gourd, ridge gourd, pumpkin and grape climb with tendrils. A young tendril sweeps slowly round in circles as it grows. When one side rubs against a stick, the cells on the touched side grow less and the cells on the far side grow more. The tendril curls towards the stick and wraps round it. Then the rest of the tendril twists into a spring, which pulls the plant close and gives a little in the wind. Charles Darwin tested passionflower tendrils. A loop of thread weighing only a few milligrams was enough to start the curl, and it began within about a minute.
 - e.g. Darwin noticed that raindrops falling on a tendril did not make it coil. Only a rub or a steady press did.
 - e.g. In 2015 Yuya Fukano and Akira Yamawo in Japan reported a vine whose tendrils coil readily round other plants but avoid coiling round stems of the same plant.
 ### When a leaf is bitten, a wave of signal crosses the whole plant · *defined*
@@ -183,7 +183,7 @@ A moong shoot that grows two centimetres in a day lengthens by about one four-th
 
 A falling leaflet is very weak. If a pen dragged along paper, the rubbing would slow the leaf and spoil the record. Bose's answer was a pointer that vibrated at a steady rate, for example a hundred times a second. It only tapped the smoked glass, leaving a row of dots, and never dragged. The gaps between dots also gave the time. With this he measured how long a touch-me-not waits between a tiny electric shock and the first movement. It was about a tenth of a second. He measured how fast the signal runs along the stalk. He also showed that cold, tiredness and drugs slow a plant's response, as they slow a frog's muscle.
 - e.g. He recorded the telegraph plant, whose small side leaflets jerk up and down every few minutes without any touch.
-- e.g. Another instrument marked the temperature at which a heated plant gave a sudden spasm, close to 60 degrees Celsius.
+- e.g. Another instrument marked the temperature at which a heated plant gave a sudden spasm, around 60 degrees Celsius, by his reports.
 ### Was Bose right? What held up, what did not, and what is still argued · *debated*
 **Definition:** Bose claimed that plants have a system that carries excitation as animal nerves do. Scientists then and now have accepted parts of his work and rejected others.
 
@@ -219,7 +219,7 @@ Gardeners dip a cutting in rooting powder before planting. The powder holds a ma
 - e.g. In 2017 a team at Stanford University made a soft tube robot that 'grows' forward like a vine and can pass through rubble.
 
 ## Mostly agreed
-- East-facing sunflowers get more visits from bees. *How we know:* In 2016 Hagop Atamian, Stacey Harmer and colleagues turned some pots of grown sunflowers to face west. The east-facing flowers heated up faster in the morning sun and received about five times as many bee visits. When the west-facing flowers were heated with a small heater, their visits rose.
+- East-facing sunflowers get more visits from bees. *How we know:* In 2016 Hagop Atamian, Stacey Harmer and colleagues turned some pots of grown sunflowers to face west. The east-facing flowers heated up faster in the morning sun and received several times as many bee visits. When the west-facing flowers were heated with a small heater, their visits rose.
 - A plant that is touched or shaken often grows shorter and sturdier. *How we know:* In 1973 Mark Jaffe gave this a name, thigmomorphogenesis, after showing that seedlings rubbed gently for a few seconds a day grew noticeably shorter and thicker than untouched ones. In 1990 Janet Braam and Ronald Davis found genes that switch on within minutes of a touch.
 - Plants sense heat with one of their light sensors. *How we know:* In 2016 two teams, including those of Philip Wigge in Britain and Jorge Casal in Argentina, reported that phytochrome B, a red-light sensor, also changes with temperature. On hotter nights this sensor switches off sooner, and the plant grows longer stems. So one molecule reports both light and heat.
 
@@ -232,7 +232,7 @@ Gardeners dip a cutting in rooting powder before planting. The powder holds a ma
   For: Plants stay in one place, and most of what they do is too slow for us to notice. Aristotle gave plants the power to feed and grow, and gave sensing only to animals.  
   Against: Every card in this lesson is a case of a plant sensing a change and answering it, often within seconds or minutes. Time-lapse films make the behaviour plain.
 - **A touch-me-not folds in order to frighten off animals who would eat the leaves.** (Many botanists, as the most likely explanation; *debated*)  
-  For: Folded leaves look smaller and wilted, the thorny stem shows, and the sudden movement may shake off insects. In one 2011 study by Katherine Jensen and colleagues, plants in dim light, who can less afford to stop making food, reopened sooner. That suggests the plant weighs the risk against the cost.  
+  For: Folded leaves look smaller and wilted, the thorny stem shows, and the sudden movement may shake off insects. In one 2011 study by Elizabeth Jensen and colleagues, plants in dim light, who can less afford to stop making food, reopened sooner. That suggests the plant weighs the risk against the cost.  
   Against: Few field studies have counted whether folding really leads to fewer bites. Other ideas, such as shedding raindrops or saving water in strong wind, have not been ruled out.
 - **Bose was ignored only because he was Indian.** (Some popular accounts of his life; *debated*)  
   For: He worked under colonial rule, was paid less, and met open prejudice. His plant results were dismissed by men who had not repeated them.  
@@ -300,7 +300,7 @@ A touch-me-not was growing by the well. Thenmozhi crouched and ran a finger alon
 
 'She is not frightened,' said Anbu. 'Kayal akka, tell her. It is water.'
 
-'It is water,' Kayal agreed. 'There is a tiny joint at the bottom of each leaflet. When you touch the leaf, an electric signal runs down the stalk, faster than an ant walks. Salts rush out of the cells on one side of each joint. Water follows the salts. The cells go soft, and the leaf drops.'
+'It is water,' Kayal agreed. 'There is a tiny joint at the bottom of each leaflet. When you touch the leaf, an electric signal runs down the stalk, about as fast as an ant walks. Salts rush out of the cells on one side of each joint. Water follows the salts. The cells go soft, and the leaf drops.'
 
 'So, only water,' said Anbu. 'Nobody is frightened.'
 

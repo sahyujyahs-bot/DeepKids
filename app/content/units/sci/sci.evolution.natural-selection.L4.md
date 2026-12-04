@@ -292,7 +292,7 @@ A woman in a wide hat was walking along the bund with a cloth bag. It was Dr. Sh
 
 'Then your new rice is better than both,' said Ammini.
 
-Dr. Shahina shook her head. 'Better here, in salty mud. Take it up to a hill field where there is no salt at all. There the plant spends food on keeping out salt that never comes, and the plain hill rice does better. I cannot make a best rice. I can only make a rice for a place.'
+Dr. Shahina shook her head. 'Better here, in salty mud. Take it up to a hill field where there is no salt at all. There the plant may spend food on keeping out salt that never comes, and the plain hill rice often does better. I cannot make a best rice. I can only make a rice for a place.'
 
 Thresiamma laughed. 'Forty years I have been telling people. Do not ask which seed is best. Ask the field.'
 

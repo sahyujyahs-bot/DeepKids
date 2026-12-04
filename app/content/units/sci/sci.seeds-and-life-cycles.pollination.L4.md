@@ -87,13 +87,13 @@ Tape grass, called Vallisneria, grows rooted in the mud of ponds and slow rivers
 ### What a bee comes for: nectar and pollen · *defined*
 **Definition:** Nectar is sugary water that a flower makes. A pollinator is an animal who carries pollen from flower to flower.
 
-A bee does not visit a flower to pollinate. She comes for food. Nectar is her fuel, and honeybees turn it into honey. Pollen is the protein food for the young in the nest. A bee's body is covered in branched hairs, like tiny feathers, which pollen clings to. A flying bee also picks up a small positive electric charge, while a flower carries a small negative one, so pollen can jump across the gap to her. As she walks about feeding, she is dusted all over. At the next flower of the same kind, some of that dust rubs off on the stigma.
+A bee does not visit a flower to pollinate. She comes for food. Nectar is her fuel, and honeybees turn it into honey. Pollen is the protein food for the young in the nest. A bee's body is covered in branched hairs, like tiny feathers, which pollen clings to. A flying bee also picks up a small positive electric charge, while a flower carries a small negative one, so pollen may be pulled across the gap to her. As she walks about feeding, she is dusted all over. At the next flower of the same kind, some of that dust rubs off on the stigma.
 - e.g. By common estimates, bees make roughly 40 lakh flower visits to gather the nectar for one kilogram of honey.
 - e.g. A bee tends to keep to one kind of flower on each trip. The Greek thinker Aristotle noted this about 350 BCE. For the flower it means the pollen is carried to the right species.
 ### India has more than 700 kinds of bee, and most are not honeybees · *defined*
 **Definition:** A honeybee is a bee who lives in a large colony and stores honey. A solitary bee is a bee who makes a small nest alone.
 
-India has several kinds of honeybee. The rock bee hangs huge single combs from cliffs, tall trees and water tanks, and moves with the seasons. The Indian hive bee nests in hollows and has been kept in boxes and pots for a very long time. The dwarf bee builds a comb the size of a hand on a twig. Tiny stingless bees nest in walls and tree holes. The European honeybee was brought to India and settled in the 1960s. But most of India's bees, more than 700 kinds by current counts, store no honey and live alone. Carpenter bees, leafcutter bees and blue-banded bees are some of them.
+India has several kinds of honeybee. The rock bee hangs huge single combs from cliffs, tall trees and water tanks, and moves with the seasons. The Indian hive bee nests in hollows and has been kept in boxes and pots for a very long time. The dwarf bee builds a comb the size of a hand on a twig. Tiny stingless bees nest in walls and tree holes. The European honeybee was brought to India and became established in beekeeping from about the 1960s. But most of India's bees, more than 700 kinds by current counts, store no honey and live alone. Carpenter bees, leafcutter bees and blue-banded bees are some of them.
 - e.g. A big shiny black bee tunnelling into a dead branch or a bamboo pole is a carpenter bee.
 - e.g. A neat half-circle cut from the edge of a rose leaf is the work of a leafcutter bee, lining her nest.
 - **Beekeepers and honey traders:** Bees means honeybees. They can be kept, moved and counted, and they give honey and wax.
@@ -102,7 +102,7 @@ India has several kinds of honeybee. The rock bee hangs huge single combs from c
 ### Buzz pollination: brinjal and tomato pollen comes out only when shaken · *defined*
 **Definition:** Buzz pollination is the shaking of pollen out of a flower by a bee who grips the flower and vibrates her flight muscles.
 
-The anthers of a brinjal or tomato flower are closed tubes with a tiny hole at the tip, like a salt shaker. Pollen cannot be licked or brushed out. A carpenter bee or a blue-banded bee lands, grips the tubes, and shivers her flight muscles without moving her wings. The flower vibrates a few hundred times each second. Pollen shoots out of the holes on to her belly. You can hear the sound as a short high buzz, different from the hum of flying. Honeybees do not do this. About 1 in every 15 kinds of flowering plant keeps the pollen locked in this way.
+The anthers of a brinjal or tomato flower are closed tubes with a tiny hole at the tip, like a salt shaker. Pollen cannot be licked or brushed out. A carpenter bee or a blue-banded bee lands, grips the tubes, and shivers her flight muscles without moving her wings. The flower vibrates a few hundred times each second. Pollen shoots out of the holes on to her belly. You can hear the sound as a short high buzz, different from the hum of flying. Honeybees do not do this. About 1 in every 12 to 15 kinds of flowering plant keeps the pollen locked in this way.
 - e.g. Watch brinjal or tomato flowers on a sunny morning and listen for a bee whose buzz suddenly rises in pitch for a second.
 - e.g. Tomato growers with closed greenhouses buy boxes of bumblebees, who can buzz, or shake the flower stalks with a vibrating wand.
 ### Bee and flower want different things from the same pollen · *defined*
@@ -117,10 +117,10 @@ It is often said that bees and flowers help each other. Look closer. The plant n
 ### Cheats on both sides: nectar thieves and flowers that give nothing · *debated*
 **Definition:** A nectar robber is an animal who takes nectar through a hole bitten in the flower, without touching the anthers or stigma. A deceptive flower is one that attracts a pollinator and gives no reward.
 
-Where each side takes what they can, some take without paying. A carpenter bee is too big to enter a narrow tube flower. She bites a slit at the base and drinks through it. Smaller bees then use her slit. The flower loses nectar and gets no pollen moved. Flowers cheat too. About a third of all kinds of orchid offer no nectar at all. Some look like flowers that do. Some smell and look like a female insect, and males try to mate with them and carry off pollen. In the Western Ghats, the lantern flowers called Ceropegia trap small flies inside for about a day, dust them with pollen, and then let them go.
+Where each side takes what they can, some take without paying. A carpenter bee is too big to enter a narrow tube flower. She bites a slit at the base and drinks through it. Smaller bees then use her slit. The flower loses nectar and gets no pollen moved. Flowers cheat too. About a third of all kinds of orchid offer no nectar at all. Some look like flowers that do. Some smell and look like a female insect, and males try to mate with them and carry off pollen. In the Western Ghats, the lantern flowers called Ceropegia trap small flies inside for a time, often about a day, dust them with pollen, and then let them go.
 - e.g. Look at the base of long tube flowers in a garden. A small brown slit on the side is a robber's hole.
 - e.g. The elephant foot yam's flower smells of rotting meat and gives off heat, drawing flies and beetles who are looking for a place to lay eggs.
-- **Charles Darwin, in 1876, and many after him:** Robbing harms the plant. The nectar is spent and no pollen moves.
+- **Charles Darwin, in the 1800s, and many after him:** Robbing harms the plant. The nectar is spent and no pollen moves.
 - **Joan Maloof and David Inouye, who reviewed the studies in 2000:** In many of the cases measured, robbed flowers set as many seeds as others, and sometimes more. Robbers may brush the flower while biting, or make honest visitors fly further between flowers.
 ### A flower's signs: 'open', 'this way' and 'already visited' · *defined*
 **Definition:** A signal is something one living being produces that another senses and acts on. A flower's colour, scent, shape and pattern are signals to visitors.
@@ -268,7 +268,7 @@ We began by saying that bees and flowers need each other. Then we found that the
 - *deep:* Darwin looked at a flower's long tube and predicted an unknown moth. What does it mean that you can learn about one living being by studying a different one? (hint: Look at your own hand and ask what things in the world it tells you about.)
 
 ## Story: Two White Days
-*A made-up story set on a small coffee farm in Kodagu, Karnataka. The people are imagined. What is real: robusta coffee flowers about a week or more after the first good summer rain, all bushes together, and the flowers last only two or three days. Robusta needs pollen from another bush. Studies in Kodagu by Smitha Krishnan, Virginie Boreux and colleagues found that rock bees are the main visitors and that they nest on tall trees in forest patches and sacred groves. Rock bees move with the seasons and return to the same trees. The Jenu Kuruba are a people of this region whose name means honey gatherers.*
+*A made-up story set on a small coffee farm in Kodagu, Karnataka. The people are imagined. What is real: robusta coffee flowers about a week or more after the first good summer rain, all bushes together, and the flowers last only a few days. Robusta needs pollen from another bush. Studies in Kodagu by Smitha Krishnan, Virginie Boreux and colleagues found that rock bees are the main visitors and that they nest on tall trees in forest patches and sacred groves. Rock bees move with the seasons and return to the same trees. The Jenu Kuruba are a people of this region whose name means honey gatherers.*
 
 Nine days after the first rain of March, Poovi woke to a smell so sweet it seemed to have weight. She ran out in her nightdress. Every coffee bush on the slope had turned white overnight. The branches looked as if someone had laid snow along them, though Poovi, who was nine and had lived all her life in Kodagu, had never seen snow.
 
@@ -669,7 +669,7 @@ In the morning she said, 'Aunty, our coffee is not only on our farm.'
 
 ## Applications
 - Look at tomato or brinjal flowers in a pot or a market garden. A yellow or purple flower with a cone in the middle holds its pollen locked until a buzzing bee shakes it. Indoor growers use a vibrating wand when no bee can come.
-- Coffee growers in Kodagu in Karnataka found more berries on branches that bees could reach than on branches bagged in fine net. Wild bees visiting the flowers during the two or three days of the coffee flowering raise the harvest.
+- Coffee growers in Kodagu in Karnataka found more berries on branches that bees could reach than on branches bagged in fine net. Wild bees visiting the flowers during the few days of the coffee flowering raise the harvest.
 - Ask where the apples in a shop came from. Many Himachal orchards bring in hired boxes of honeybees for the few weeks when the trees flower.
 - Almost every vanilla pod grown in India is pollinated by hand, one flower at a time, using a thin stick, in the way Edmond Albius found. If you see a pod of vanilla in a shop, think of the hand that pollinated the flower.
 - Cotton seed for hybrid crops has often been pollinated by hand, flower by flower, by girls and women working for low pay. Look at a cotton shirt and think of the many hands behind it.
@@ -711,7 +711,7 @@ In the morning she said, 'Aunty, our coffee is not only on our farm.'
 
 ## Connected maths
 - Bees make about 40 lakh flower visits to gather the nectar for 1 kilogram of honey. How many visits for a 250 gram jar? If one bee makes 500 visits in a day, how many bee-days is that? **10 lakh visits, and 2,000 bee-days.**. 250 grams is a quarter of a kilogram, so 40 lakh ÷ 4 = 10 lakh visits, which is 10,00,000. 10,00,000 ÷ 500 = 2,000 bee-days. (queues `math.fractions.fractions-of-a-whole.L4`)
-- Out of every 100 grains that leave a flower, fewer than 2 reach a stigma. A flower sends out 5,000 grains. About how many reach a stigma, at most? **Fewer than 100 grains.**. 2 out of every 100 is 2 ÷ 100 = 0.02. 0.02 × 5,000 = 100. So at most about 100 grains, and fewer than that. (queues `math.fractions.decimals-and-percentages.L4`)
+- Suppose that out of every 100 grains that leave a flower, 3 reach a stigma. A flower sends out 5,000 grains. About how many reach a stigma? **Roughly 150 grains.**. 3 out of every 100 is 3 ÷ 100 = 0.03. 0.03 × 5,000 = 150. So about 150 grains. The 3 is an example, because field counts find only a few in 100. (queues `math.fractions.decimals-and-percentages.L4`)
 - Suppose bee A marks 8 of 8 flowers in each of three tries. Bee B marks 4, 5 and 3. Find the mean number marked by bee B. What fraction of bee A's 8 is that? **The mean is 4, which is half of 8.**. 4 + 5 + 3 = 12. 12 ÷ 3 = 4. 4 out of 8 is 1 out of 2. The numbers are an example and not a result. (queues `math.data.averages.L4`)
 
 ## Song

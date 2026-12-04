@@ -76,7 +76,7 @@ One crow is plainly one. Now look at Thimmamma Marrimanu, a banyan in Anantapur 
 ### Some living beings move between being one and being many · *defined*
 **Definition:** A slime mould is a living being whose single cells live apart when food is plentiful and join into one moving body when food runs out.
 
-In forest soil lives a slime mould named Dictyostelium. For most of their life, each one is a single cell, creeping about alone and eating bacteria. Each is an organism. When the food runs out, the cells send out a chemical call. As many as a lakh of them stream together and form one slug about two millimetres long. The slug crawls towards light as a single body. Then the slug rises into a thin stalk with a ball of spores on top. About a fifth of the cells form the stalk and die, and the rest are carried off as spores.
+In forest soil lives a slime mould named Dictyostelium. For most of their life, each one is a single cell, creeping about alone and eating bacteria. Each is an organism. When the food runs out, the cells send out a chemical call. As many as a lakh of them stream together and form one slug a millimetre or two long. The slug crawls towards light as a single body. Then the slug rises into a thin stalk with a ball of spores on top. About a fifth of the cells form the stalk and die, and the rest are carried off as spores.
 - e.g. The American biologist John Tyler Bonner filmed this in the 1940s, and went on studying slime moulds for about seventy years.
 - e.g. Your own body began as one cell and is now many lakh crore cells who cannot live apart.
 - **Biologists who study how bodies of many cells first arose:** The slime mould shows the step from one-celled life to many-celled bodies still happening today. The line between a crowd and a body can be crossed in a few hours.
@@ -110,7 +110,7 @@ Walk up a hill in the Western Ghats. Low down you find one set of trees. Higher 
 - e.g. A sharp edge: the line between a shola forest and the grassland beside it is often only a few steps wide.
 - e.g. A blur: walking from wet Kerala to dry Tamil Nadu across a pass, the trees change little by little over many kilometres.
 - **Frederic Clements, in 1916:** A plant community is like one great organism. It is born, grows, matures and has parts that belong together.
-- **Henry Gleason, in 1926:** Each species spreads wherever the conditions suit them. A community is whatever happens to overlap in one spot. His paper was ignored for about twenty years, and he left ecology for a time.
+- **Henry Gleason, in 1926:** Each species spreads wherever the conditions suit them. A community is whatever happens to overlap in one spot. His paper was largely ignored for years, and most ecologists came round to his side only decades later.
 - **Robert Whittaker, in the 1950s:** He measured trees all the way up mountain slopes in the United States. Mostly, each species rose and faded at a different height, as Gleason said. But some species do depend closely on others, so a few sharp groupings are real.
 ### An ecosystem: the community together with its non-living surroundings · *defined*
 **Definition:** An ecosystem is a community of living beings together with the non-living things around them, such as water, air, soil, light and heat, all acting on each other.
@@ -146,7 +146,7 @@ It is easy to think ecosystems are far away, in forests and seas. The ecologist 
 ### The biosphere: every place on Earth where life is found · *defined*
 **Definition:** The biosphere is the part of the Earth where living beings are found, together with all those living beings.
 
-The fifth level has only one member. In 1875 the Austrian geologist Eduard Suess needed a word for the zone of the Earth's surface where life dwells. He called it the biosphere, and used the word only once. In 1926 the Russian scientist Vladimir Vernadsky gave it its full meaning. He argued that living beings are not passengers on the planet. Taken together, they are a force that reshapes its rocks, air and water, as strong as volcanoes or rivers. The biosphere includes the air where birds fly, all the oceans, the soil, and rock far below ground.
+The fifth level has only one member. In 1875 the Austrian geologist Eduard Suess needed a word for the zone of the Earth's surface where life dwells. He called it the biosphere, and used the word only briefly. In 1926 the Russian scientist Vladimir Vernadsky gave it its full meaning. He argued that living beings are not passengers on the planet. Taken together, they are a force that reshapes its rocks, air and water, as strong as volcanoes or rivers. The biosphere includes the air where birds fly, all the oceans, the soil, and rock far below ground.
 - e.g. Limestone hills are built from the shells of sea animals who lived long ago.
 - e.g. Scientists also name the non-living layers: the atmosphere (air), the hydrosphere (water) and the lithosphere (rock). The biosphere runs through all three.
 ### The biosphere reaches into places with no sunlight at all · *defined*
@@ -165,7 +165,7 @@ In 2018 Yinon Bar-On, Rob Phillips and Ron Milo added up the best estimates for 
 ### Is an ecosystem a someone? Rivers as persons in law · *debated*
 **Definition:** Some countries and courts have given a river or a forest the rights of a person in law. People disagree about whether this is right and whether it works.
 
-The levels are a scientist's list. Many peoples have long treated a river, a mountain or a forest as a living someone. Some laws now do the same. In 2008 Ecuador wrote the rights of nature into its constitution. In March 2017 New Zealand's parliament made the Whanganui River a person in law, after the Māori people of the river had asked for this for about 140 years. That same month the High Court of Uttarakhand declared the Ganga and the Yamuna to be legal persons. India's Supreme Court put that order on hold a few months later.
+The levels are a scientist's list. Many peoples have long treated a river, a mountain or a forest as a living someone. Some laws now do the same. In 2008 Ecuador wrote the rights of nature into its constitution. In March 2017 New Zealand's parliament made the Whanganui River a person in law, after the Māori people of the river had asked for this for well over a century. That same month the High Court of Uttarakhand declared the Ganga and the Yamuna to be legal persons. India's Supreme Court put that order on hold a few months later.
 - e.g. A Māori saying of the Whanganui people is 'I am the river, and the river is me'.
 - e.g. Sacred groves, called kaavu in Kerala and devarakadu in Karnataka, have been protected as the home of a deity for centuries, and often hold trees found nowhere else nearby.
 - **The Whanganui iwi, the Māori people of the river:** The river is an ancestor and a living whole, from the mountains to the sea. The law has only caught up with what was always so.
@@ -221,7 +221,7 @@ The idea that a small thing sits inside a larger whole, and depends on it, is mu
 - **A plant community is one great organism.** (Frederic Clements, in 1916; *minority*)  
   For: A forest regrows after a fire in a regular order, a little as a wound heals. Some species cannot live without others.  
   Against: Whittaker's measurements showed most species spread along a slope independently. A community has no skin, no young of its own, and no single set of genes.
-- **Mangrove forests saved villages from the 2004 tsunami.** (K. Kathiresan and N. Rajendran, who surveyed 18 villages near Pichavaram in Tamil Nadu in 2005, and many conservation groups; *debated*)  
+- **Mangrove forests saved villages from the 2004 tsunami.** (K. Kathiresan and N. Rajendran, who surveyed villages on the Tamil Nadu coast in 2005, and many conservation groups; *debated*)  
   For: Villages behind thick mangroves had fewer deaths and less damage than villages on the open shore nearby.  
   Against: Alexander Kerr, Andrew Baird and others re-analysed the figures in 2006. They found that a village's height above the sea and distance from the shore explained most of the difference. Mangroves clearly weaken ordinary storm waves. Their effect on a great tsunami is less certain.
 - **People stand outside ecosystems, and nature is whatever is left when people are taken away.** (Many conservation planners of the 1900s, following the model of national parks in the United States; *debated*)  
