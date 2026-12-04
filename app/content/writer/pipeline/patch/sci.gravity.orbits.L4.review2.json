@@ -1,0 +1,45 @@
+{
+ "unit": "sci.gravity.orbits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.p",
+   "value": "The ground pull is 9.8 newtons on each kilogram. About how many newtons at 3 times the distance from the Earth's centre?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "A bean shoot grows up in a dark cupboard. Design a test to find out whether the shoot uses gravity to know which way is up."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.18.f",
+   "value": "On the ground: the root of a seedling grows down and the shoot grows up, even in a dark cupboard."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.art",
+   "value": "A sprouting cowpea seed floating in a small clear box, with the root curling sideways and the shoot bending towards a lamp."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Flick the ruler's free right end towards the table edge with a finger, gently at first. The ruler swings out and pushes both coins off together. Listen as both coins land. Mark where each lands. Do three gentle flicks, then three medium and three hard."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.why",
+   "value": "The line follows the pull. The straps and the flame show what happens when nothing pushes from below. The bones show what a body needs from the ground."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "A giant collision is the leading idea. But the simple version does not explain why Moon rock matches Earth rock so closely. A vapour cloud, several smaller impacts and other versions are being tested against the rock samples and in computer models."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "In about 1500 CE, Nilakantha Somayaji of Kerala described five planets going round the Sun. In his plan, the Sun itself went round the Earth."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "unit": "sci.sound.music.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.why",
+   "value": "Wide 'aa' strengthens overtones near 700 to 1,000 hertz. Round 'oo' strengthens overtones near 300 hertz. At 'mm' mostly the low part gets through the nose."
+  }
+ ]
+}

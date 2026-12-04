@@ -1,0 +1,15 @@
+{
+ "unit": "sci.ecology.populations.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "In the Biligiri Rangana hills of Karnataka, lantana spread after yearly fires were stopped. The Soliga people and craft workers now cut the stems and sell the furniture and elephant sculptures they make. Ask what else could be made from a plant that is spreading where you live."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.parent",
+   "value": "Expect Patch A to keep almost nothing each year. Expect about 13 seeds in Patch B, though one trial can give anything from about 6 to 20. Rats in the real forest stay few in the 47 empty years because there is little for them to eat. A real rat eats other things too, and your paper rats do not."
+  }
+ ]
+}

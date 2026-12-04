@@ -1,0 +1,281 @@
+{
+ "unit": "sci.the-very-small.molecules.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.concept",
+   "value": "Molecules are so small that one drop of water holds a number with 22 digits"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "A single drop of water contains about 17 followed by 20 zeros of water molecules, which is a number with 22 digits."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "The smell of a jasmine flower reaches you as molecules from the flower. Far fewer than are in a drop of water are enough for you to notice a strong smell."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.one_view",
+   "value": "Jean Perrin first measured the number of molecules in a known amount of a substance in 1908. Several different methods have confirmed it since."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "On a dry day, a comb rubbed on dry hair can pull a thin stream of tap water sideways. The charged comb attracts the charged ends of the water molecules. In damp weather this often fails."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Almost every substance shrinks when it freezes, and the solid sinks in the liquid. Water does the opposite. In liquid water, molecules tumble past one another and can crowd close. As water freezes, each molecule locks on to four neighbours at fixed angles, set by its bent shape. The pattern that results is full of six-sided hollows. The molecules now take up about one tenth more room. So ice is less dense than water, and floats. This matters a great deal to living beings. A lake in Ladakh freezes from the top down. The ice lid keeps the water below from freezing, and fish live through the winter under the ice."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "Snowflakes grow in six-sided shapes, because the pattern of molecules in ice is six-sided."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "A burning candle makes water. Only a grown-up should try this: hold a cold steel plate well above the flame for two seconds, and the plate mists over. Children should never light candles."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Your clay water molecule is true in three ways. It has the right atoms, the right joins and nearly the right angle. It is untrue in others. Atoms have no colour. The colours are a code. It began in 1865, when the chemist August Wilhelm Hofmann built models from croquet balls: black for carbon, white for hydrogen, red for oxygen. A bond is not a stick. It is a region where shared electrons are likely to be. Atoms are not hard balls with gaps between. And a real molecule is never still. In steam, a water molecule flies at about 600 metres each second, spinning and bouncing off others, and its bonds stretch and bend all the time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "Chemists use the idea of a bond every day. They disagree about whether a bond is a real thing in nature or a helpful way of describing how electrons are spread. Liquid water is also more complicated than the formula H2O suggests."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "The molecules in a living cell can be enormous. Haemoglobin, the protein who carries oxygen in your blood, has more than 9,000 atoms. A protein is a chain of small units called amino acids. The chain folds into a shape, and the shape lets proteins do their work. DNA are longer still. The DNA of the largest human chromosome, stretched out, would be about 8 centimetres long, though far too thin to see. In 1954, at the University of Madras, G. N. Ramachandran and Gopinath Kartha worked out the structure of collagen, the protein who gives skin and tendons their strength. They showed that collagen is three chains wound together like a rope."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "In 2009 a team in Zurich used a very fine probe to feel a single flat molecule. Their picture shows each of its five carbon rings."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "A single water molecule is not wet. It has no temperature, no surface and no dome. Those belong only to very many molecules together. So here is a question. If you knew everything about hydrogen and oxygen atoms, could you work out, with pencil and paper, that water would dome on a coin? Could you work out that ice would float? In 1929 the physicist Paul Dirac wrote that the laws needed for the whole of chemistry were now completely known. The only difficulty, he said, was that the equations are too hard to solve. In 1972 another physicist, Philip Anderson, answered with an article called 'More is different'. He argued that each level of size brings behaviour that cannot be guessed from the level below."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "Even today, the largest computers cannot predict all the properties of liquid water from quantum physics alone. One example is the exact temperature at which water is densest."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Water is about 60 per cent of an adult's weight. A water molecule is very small and light compared with a protein or a fat. So about 99 of every 100 molecules in the body are water."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.for",
+   "value": "Meteorites of the kind thought to have built the Earth contain enough hydrogen to account for the oceans. The balance of ordinary and heavy hydrogen is also right."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Hydrogen burns, oxygen feeds fire, and joined together they are water. The clay models showed why this is not a contradiction. A substance is its atoms in a particular arrangement, and change the arrangement and you have something else. So the question 'what is this?' is answered by pointing at a relation among parts. The same few kinds of atom, related one way, are a river, and related another way are the child watching the river. Some Upanishad teachers say that consciousness is the ground from which the atoms and their joinings both arise. On that view the river and the child are that ground in two arrangements. Many scientists do not take this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Scientists argue about two things. One is whether every property of a substance can in principle be worked out from the physics of its atoms. The other is whether new kinds of order appear at larger scales."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "There are fewer than a hundred kinds of atom in nature, yet over 20 crore known substances. The variety of the world is not in its materials. It comes from the countless ways a few materials can be joined."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.q",
+   "value": "How did the Earth get its water?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Quantum physics gives one shared cloud of electrons and no sharp sticks. Different mathematical ways of dividing the cloud into bonds give slightly different answers. Chemists do not agree on whether any one of them is the true one."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.4.why_open",
+   "value": "Shape matching explains most findings, but not why some differently shaped molecules smell alike. The detailed structures of smell sensors with a molecule in place have only begun to be seen in the last few years."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Keep soapy water away from eyes and mouth, and do not drink it. Coins are small parts, so keep them away from little ones. If anyone swallows one, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Toothpick pieces are sharp and small. Keep them, and the balls, away from little ones. If anyone swallows a piece, call 112 first. A grown-up cuts the toothpicks and pushes the sharp ends well inside the balls. Do not taste or smell any real ethanol or ether."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "Use a cup that does not mind freezing. A plastic cup or a steel katori is fine. If your freezer is weak, wait one more day. No freezer? Skip this test and read about the pond instead."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "The bulge should be about one tenth. It may be uneven. Pond ice in cold places such as Ladakh floats for the same reason, and fish live under the ice."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "Ask a grown-up to pierce a piece of plastic with a pin to make holes of a chosen size, and see how many pinholes you can make before it leaks."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "Hold the cup with its mouth horizontal first, then turn it. Do not shake it. If water pours out at once, the holes are too large. If every cloth leaks, fold a fine cloth into two or three layers, and try a shallower cup."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Day 1. Build hydrogen (H2): 2 white balls joined by 1 stick. Build oxygen (O2): 2 red balls joined by 2 sticks. Build nitrogen (N2): 2 blue balls joined by 3 sticks. Build water (H2O). Write a card for each."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Day 2. Build carbon dioxide: 1 black ball joined by two sticks to each of 2 red balls. Build methane (CH4) and ammonia (1 blue ball with 3 white balls). Write a card for each."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.3.do",
+   "value": "Day 4. Set out all ten models with their cards. Tell a grown-up or a friend about each one."
+  },
+  {
+   "op": "set",
+   "path": "story.text.14",
+   "value": "Devika thought of the pond. The oil had rushed outward, and then it had stopped, though the pond had plenty of water left."
+  },
+  {
+   "op": "set",
+   "path": "story.text.17",
+   "value": "'The size of one piece.' Devika stared at the plate. 'Franklin measured a molecule. With a teaspoon and a pond.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.18",
+   "value": "'He did, without knowing it. He never did the sum. Others did, a century later, and it gives only a rough size, because his pond was not a careful experiment. Agnes Pockels then showed how such a layer behaves when you squeeze it. Her tin pan became an instrument that laboratories still use.'"
+  },
+  {
+   "op": "set",
+   "path": "story.epiphany",
+   "value": "In Franklin's pond, the oil spread until the layer was one molecule thick, and then it stopped, because a molecule cannot be spread thinner than itself. So the volume of oil divided by the area it covers gives a rough size for a molecule. A kitchen plate cannot do this, because a drop of kitchen oil is far thicker than one molecule."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "In the formula CH4, what does the small 4 mean?",
+    "opts": [
+     "There are four carbon atoms",
+     "There are four hydrogen atoms",
+     "Carbon makes four sticks to each hydrogen"
+    ],
+    "a": 1,
+    "why": "The small number after a letter says how many atoms of that kind. CH4 has one carbon and four hydrogens.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9",
+   "value": {
+    "t": "truefalse",
+    "p": "The oxygen in the air is made of pairs of oxygen atoms joined together.",
+    "a": true,
+    "why": "True. A pair of oxygen atoms joined by a double bond is the molecule O2.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11",
+   "value": {
+    "t": "odd",
+    "p": "Which is the odd one out and why: O2, N2, O3, H2O?",
+    "a": "H2O, because it has two kinds of atom. The other three are each made of one kind.",
+    "why": "O2, N2 and O3 are made of one kind of atom. Water has hydrogen and oxygen.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14",
+   "value": {
+    "t": "write",
+    "p": "Franklin's teaspoon of oil spread over half an acre of pond, and then stopped. What does that suggest about the oil?",
+    "lines": 3,
+    "a": "The oil spread until it was one molecule thick, and could not be spread any thinner. The volume divided by the area then gives a rough size for one molecule.",
+    "why": "A strong answer says the layer stopped when it was one molecule thick.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "mcq",
+    "p": "Why did many scientists in 1900 still doubt that molecules were real?",
+    "opts": [
+     "Nobody had observed a molecule directly",
+     "Molecules were too heavy to weigh",
+     "The idea had been proved wrong in 1811"
+    ],
+    "a": 0,
+    "why": "Chemistry worked without them, and nobody had observed one. Einstein's work of 1905 and Perrin's measurements of 1908 changed that.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1",
+   "value": {
+    "t": "truefalse",
+    "p": "When water boils to steam, each molecule swells to many times its size.",
+    "a": false,
+    "why": "False. A molecule keeps its size. One litre of water makes about 1,700 litres of steam because the molecules move far apart.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.2",
+   "value": {
+    "q": "What does 'dissolve' mean? Give an example.",
+    "a": "To mix into a liquid so that you can no longer see it, like sugar in tea."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.3",
+   "value": {
+    "q": "What is an electron?",
+    "a": "A very light particle with a negative charge that moves around the centre of an atom."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why did the clay oxygen look worried at the party?",
+    "a": "It already had two bonds, and everyone wanted a third."
+   }
+  }
+ ]
+}

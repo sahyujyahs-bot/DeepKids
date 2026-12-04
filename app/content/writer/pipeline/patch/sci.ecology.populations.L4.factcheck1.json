@@ -1,0 +1,61 @@
+{
+ "unit": "sci.ecology.populations.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The European rabbit comes from Spain, Portugal and nearby lands. British settlers carried tame rabbits to Australia from 1788 onwards, for meat. Those rabbits stayed near the farms. Then a wealthy settler named Thomas Austin, who missed hunting, sent to England for wild ones. A batch of 24 rabbits, mostly wild-caught, reached his estate in Victoria on Christmas Day in 1859, and he set them free. In 2022 a team led by Joel Alves read the DNA of rabbits from across Australia. Most of them trace back to that one batch. The wild-caught rabbits knew how to live in the open. The tame ones had not."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A virus is a tiny packet of genes in a coat, who can make copies only inside a living cell. Science has no final definition of life, and viruses sit right at the edge of every definition. The myxoma virus lives in wild rabbits of South America and gives them only a small lump. In European rabbits the same virus is deadly. In the 1930s the Australian doctor Jean Macnamara saw this in a laboratory in the United States. She urged her government for years to try it. In 1950 scientists released the virus in the Murray valley. Mosquitoes carried the virus from rabbit to rabbit. Within a few years the rabbits fell from roughly 60 crore to roughly 10 crore, by the usual estimates."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "In the 1980s India had perhaps 4 to 5 crore vultures. In the 1990s Vibhu Prakash, counting birds at Keoladeo in Rajasthan, saw them vanishing. By 2007 the commonest kind had fallen by more than 99 in every 100. In 2004 a team working in Pakistan, led by Lindsay Oaks, found the cause. A pain medicine given to cattle, called diclofenac, stayed in the dead animals and destroyed the kidneys of vultures who fed on them. India banned its use on animals in 2006. Meanwhile dead cattle lay uneaten, and street dogs fed on them. Dogs increased by about 50 lakh, and so did dog bites and the disease called rabies."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "In the 1980s India had perhaps 4 to 5 crore vultures. In the 1990s Vibhu Prakash, counting birds at Keoladeo in Rajasthan, saw them vanishing. By 2007 the commonest kind had fallen by more than 99 in every 100. In 2004 a team working in Pakistan, led by Lindsay Oaks, found the cause. A pain medicine given to cattle, called diclofenac, stayed in the dead animals and destroyed the kidneys of vultures who fed on them. India banned its use on animals in 2006. Meanwhile dead cattle lay uneaten, and street dogs fed on them. Dogs increased by an estimated 50 lakh, and so did dog bites and the disease called rabies."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Spread at up to about 100 km a year, across about 4,000 km by the early 1900s. Estimate of up to about 1,000 crore in the 1920s",
+    "Rabbit breeding figures: 30-day pregnancy, pregnant again within a day, litters of about five, breeding at about four months, 20 to 30 young in a good year",
+    "Elephant pregnancy of about 22 months and one calf every four or five years. Olive ridley eggs per nest and the survival figure",
+    "Herodotus on hares and lionesses, about 430 BCE",
+    "Fibonacci 1202 CE and 377 pairs. Virahanka (about 7th century CE), Gopala and Hemachandra (12th century CE)",
+    "MacArthur and Wilson 1967. Stearns's criticism",
+    "About thirty hunters of rabbits in Spain. Colautti 2004 on enemy release",
+    "One rabbit per two football fields stopping tree regrowth. Bilby and burrowing bettong declines",
+    "Bruce Rose 1995 on Aboriginal views of rabbits",
+    "Survival times: under two weeks for the fierce virus, three to four weeks for middle forms",
+    "Anderson and May 1982. Theobald Smith 1904. Kerr, Read and colleagues 2017",
+    "Calicivirus escape in 1995 from an island off South Australia, kill rates above nine in ten in dry regions, illegal release in New Zealand in 1997, about 20 crore rabbits today",
+    "France 1952 release",
+    "House crow trapped in East Africa. Blackbuck on ranches in Argentina and the United States",
+    "Brian Cooke, Peter Singer and Emma Marris (2011) views as summarised. Bishnoi and about five hundred years",
+    "Lantana brought about 1807, and the 2020 study's four-tenths of tiger forests. Water hyacinth in Bengal in the 1890s. Parthenium with wheat in the 1950s",
+    "Nine mongooses from Kolkata to Jamaica in 1872. Chital in the Andamans. Giant African snail in Kolkata in 1847. Common myna in Australia",
+    "Soliga people, the fire ban and lantana craft, including lantana elephants",
+    "Davis and 18 others 2011, and the reply signed by 141 scientists. Crops that came from the Americas after 1500 CE",
+    "Cane toads: about a hundred from Hawaii in 1935, more than 20 crore now. Parthenium beetle released in Bengaluru in 1984 and the later sunflower reports. Prickly pear moth in the 1920s and the area cleared",
+    "Mautam: the elders' warning of 1958, ginger and turmeric and rat-tail payments in 2006. Janzen 1976",
+    "Story figures: rat litter size and breeding age, and the trap counts are imagined",
+    "Locusts: Simpson's back-leg finding, 4 crore locusts per square kilometre eating as much as 35,000 people, the 2019 to 2020 swarms, the Locust Warning Organisation since 1939",
+    "Vultures: the Pinjore breeding centre",
+    "May 1976. Rogers, Johnson and Munch 2022: 172 records and about a third. The worked example with 3.9",
+    "India's 2022 tiger count of about 3,700",
+    "Agreed cards: rabbits re-eating soft droppings, does absorbing unborn litters, mosquitoes carrying the virus on mouthparts",
+    "Williamson's tens rule 1996. Kevin Esvelt's statements on gene drives",
+    "Elton: the 1930 sentence on the balance of nature and the exact 1923 year of the bookshop visit (it was in Tromso, Norway)",
+    "Tattvartha Sutra line and its date range. The Tirukkural chapter on rain as paraphrased. The Pali Canon formula"
+   ]
+  }
+ ]
+}

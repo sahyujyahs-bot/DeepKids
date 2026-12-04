@@ -1,0 +1,10 @@
+{
+ "unit": "sci.space-time.space.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "Light travelled 50 crore years. Space stretched, so the galaxy is now 75 crore light-years away. 75 is how many times 50?"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{"unit": "sci.evolution.natural-selection.L4", "ops": [
+{"op":"set","path":"videos.0","value":{"title":"Evolution of the Peppered Moth by Natural Selection","channel":"Rachel Taylor","mins":3,"youtube":"Pop-xetGaBM","why":"To see how the pale and dark peppered moths on different bark show natural selection at work."}},
+{"op":"set","path":"videos.1","value":{"title":"Wallace, Darwin's Forgotten Frenemy","channel":"SciShow","mins":5,"youtube":"WJpZLwMIgk4","why":"To meet Alfred Russel Wallace and see how he and Darwin reached the same idea apart."}},
+{"op":"set","path":"videos.2","value":{"title":"Why are there so many different kinds of dogs?","channel":"TED-Ed","mins":5,"youtube":"ikxGwImO5sc","why":"To see how people have chosen parents for thousands of years, which is selection by people."}}
+]}

@@ -1,0 +1,25 @@
+{
+ "unit": "sci.mind.sense-of-self.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why was the lichen never lonely?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts.2",
+   "value": "The rule misses food and gut bacteria"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.p",
+   "value": "A bacterium survives a virus and stores a piece of its DNA in CRISPR. What does this do for the daughter cells?"
+  },
+  {
+   "op": "set",
+   "path": "story.epiphany",
+   "value": "A banyan cannot be counted until you choose what counts as one. The self of the tree is not kept in any trunk. The tree runs out into wasps, birds and fungus. A child's body is built the same way."
+  }
+ ]
+}

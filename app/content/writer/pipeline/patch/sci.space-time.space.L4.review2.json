@@ -1,0 +1,35 @@
+{
+ "unit": "sci.space-time.space.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.opts.1",
+   "value": "Far galaxies' light is stretched to longer waves"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "A galaxy's light travelled 50 crore years. Space stretched, so the galaxy is now 75 crore light-years away. 75 is how many times 50?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.1.hint",
+   "value": "Think about what the ant's triangle could tell her, and whether the triangle could tell her what the ball is sitting in."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Einstein's theory predicts this very small effect. Two tests found the Earth dragging space round by about the predicted amount. One used laser measurements of two mirror-covered satellites, reported in 2004. The other used a satellite carrying four very exact spinning balls, reported in 2011."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "Bolyai's geometry was ignored, and Lemaître's paper went unread. The same ideas became famous under other names. Who should get the credit for an idea: the first to think it, the first to publish it, or the one who convinces everybody?"
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Sit and look at something across the room. Now notice the space between you and it. Hold your two hands apart and bring them slowly together until they almost touch. Look at the thin space left between them. Breathe slowly three times. Notice that the space in your chest and the room's space are joined."
+  }
+ ]
+}

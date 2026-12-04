@@ -44,7 +44,7 @@
    "examples": [
     "During an eclipse the Sun is partly covered, but the part that shows is just as harmful to look at.",
     "Scientists watch the Sun with special instruments. The observatory at Kodaikanal in Tamil Nadu has taken pictures of the Sun for more than a hundred years.",
-    "India's spacecraft Aditya-L1 has watched the Sun since 2023. Nigar Shaji led the team that built it."
+    "India's spacecraft Aditya-L1 was launched in 2023 to watch the Sun from far out in space. Nigar Shaji was its project director."
    ],
    "perspectives": [],
    "one_view": "Eye doctors everywhere agree that looking at the Sun can harm the eye. There is no other honest view.",
@@ -93,7 +93,7 @@
    "perspectives": [
     {
      "who": "Aryabhata, an astronomer in India, in his book of 499 CE",
-     "explanation": "Aryabhata wrote that the Earth turns, and that the stars only seem to move, as the river bank seems to move to someone in a boat. Most astronomers of his time, in India and elsewhere, did not agree."
+     "explanation": "Aryabhata wrote that the Earth turns, and that the stars only seem to move, as the river bank seems to move to someone in a boat. Many later astronomers in India and elsewhere did not agree."
     },
     {
      "who": "Most sky watchers before about 1600, in India, Greece, China and the Arab world",
@@ -260,7 +260,7 @@
    "concept": "People in every land have watched the sky, and many who did so in India are named here",
    "status": "defined",
    "definition": "An astronomer is a person who studies the sky carefully. An observatory is a place built for watching the sky.",
-   "description": "Sky watching is among the oldest sciences, and it belongs to every people. In India, Aryabhata wrote in 499 CE that the Moon shines with the Sun's light. In about 1400 CE, Madhava and other scholars in Kerala found very exact sums for the paths of the Sun and Moon. In the early 1700s, King Sawai Jai Singh had huge stone instruments built at Jaipur, called the Jantar Mantar. Its great sundial is about 27 metres tall. Babylonians, Chinese, Maya, Greeks and Arabs kept careful records too. Each learned from others. The work goes on today.",
+   "description": "Sky watching is among the oldest sciences, and it belongs to every people. In India, Aryabhata wrote in 499 CE that the Moon shines with the Sun's light. In about 1400 CE, Madhava and other scholars in Kerala found very exact sums for the paths of the Sun and Moon. From the late 1720s to 1734, King Sawai Jai Singh had huge stone instruments built at Jaipur, called the Jantar Mantar. Its great sundial is about 27 metres tall. Babylonians, Chinese, Maya, Greeks and Arabs kept careful records too. Each learned from others. The work goes on today.",
    "examples": [
     "The scholar al-Biruni travelled in India between 1017 CE and 1030 CE and wrote a careful book about Indian astronomy for Arabic readers.",
     "Annapurni Subramaniam, an astronomer who studies stars, leads the Indian Institute of Astrophysics in Bengaluru.",
@@ -304,9 +304,9 @@
    "context": "A real open question. It shows that even a simple-sounding claim about the Moon needs careful testing."
   },
   {
-   "claim": "Aryabhata's sums treated the planets as going round the Sun, a thousand years before this was accepted in Europe.",
+   "claim": "Aryabhata's planet sums hint at a Sun-centred plan underneath, long before Europe accepted one.",
    "who": "The historian of mathematics B. L. van der Waerden, and a few others",
-   "for": "Some of the numbers in Aryabhata's planet tables work out neatly if the planets go round the Sun.",
+   "for": "Some of the numbers in Aryabhata's planet tables work out neatly if the planets are described from the Sun's point of view.",
    "against": "Aryabhata's own words describe the planets going round the Earth. Most historians, such as Kim Plofker, think the numbers can be explained without a Sun-centred plan. What is certain is that he wrote that the Earth turns.",
    "status": "minority",
    "context": "A debate among historians. It is here to show how to credit an Indian astronomer fairly: for what the evidence supports, and no more."
@@ -484,19 +484,14 @@
   "note": "Deep fields only. The main investigation is done indoors with dark paper, a pin, a torch and thin white paper. It works in any season, in any flat, by day or night, and needs no flame and no look at the Sun. Every card that mentions the Sun keeps to shadows and walls, and one card gives the rule plainly: never look at the Sun, with eyes or through anything. Astrology is described respectfully as a tradition, with the tests stated plainly. Scriptures are named generally and paraphrased, with no verse numbers. The calendar card carries one sentence saying nobody has a final answer to what time is. This lesson leaves the questions of what the Sun, Moon and stars are made of, and why the Moon has phases, to the other lessons on those subjects. Every fact in the verify list was written from memory and must be checked before any quiz item is built on it.",
   "main_investigation": "The Pinhole Stars Test. The child pricks about ten holes in a sheet of dark paper: some with a pin, and a few made wider with a pencil point. A grown-up holds a torch behind the sheet in a dark room, and the 'stars' shine. The child guesses what will happen to the stars when the room light is switched on, and says why. Then they test three rooms: dark, dim with the door open, and fully lit. In each they count how many stars they can still see from two steps away. Next they dim the stars by putting 1, 2 and then 3 sheets of thin white paper between the torch and the dark sheet, and count again in each room. They fill a small table. About 20 minutes. The child does not know beforehand which stars will last longest. The wide holes, like the bright planets, are the last to vanish. If the room cannot be made dark, do the test inside a cupboard or under a thick blanket. Pricking the holes is a step for a grown-up to help with.",
   "verify": [
-   "Aryabhata, 499 CE: Earth turns, boat and river bank picture, that most astronomers disagreed, and van der Waerden's claim with historians' replies. Moon shining with the Sun's light.",
-   "Madhava and the Kerala scholars about 1400 CE. Varahamihira about 1,500 years ago. Al-Biruni in India about 1017 to 1030 CE. Kim Plofker's view as summarised.",
-   "Jantar Mantar at Jaipur: Sawai Jai Singh, 1730s in one place and 'early 1700s' in another, great sundial about 27 metres. Make the two wordings agree or confirm the year.",
-   "Zero Shadow Day dates for Chennai and Bengaluru (about 24 April and about 18 August); none in Delhi, Jaipur and Chandigarh; sunrise exactly east near 21 March and 23 September.",
-   "Festival rules (Deepavali, Holi, Buddha Purnima, Guru Nanak Jayanti, Eid, Pongal, Makara Sankranti, Vishu, Tamil New Year, Bihu, Easter, Mid-Autumn Festival, Onam, Karthigai Deepam). Lunar year about 354 days and Eid moving about 11 days earlier; extra month every two and a half to three years; Babylonian 19-year rule by about 500 BCE; Meton 432 BCE.",
-   "The Tamil saying about sowing in Aadi. The kamal, reported for sailors from Arabia and the coasts of India. Highest tides near full and new Moon.",
-   "Hare in the Moon (Jataka tale and the Sanskrit name), rabbit in China, Japan and Korea, 'Shukra' and 'Velli' for Venus, 'maasa' and 'maadham' from an old word for the Moon.",
-   "Dacke and others 2013 on dung beetles; Emlen in the 1960s on buntings; Cajochen 2013 and Casiraghi 2021 on sleep and the full Moon; Falchi and others 2016 on one person in three; Moon moving away about 4 cm a year.",
-   "Katha, Mundaka and Shvetashvatara Upanishads sharing the teaching on the light by which the Sun shines; the Quran on new Moons; the Emu in the Sky of the Kamilaroi.",
-   "Turtle story facts: eggs hatching after about seven weeks is supported (45 to 50 days at Chennai hatcheries); thumb-length hatchlings, red torches and turtles returning after fifteen years or more were not confirmed.",
-   "Aditya-L1 watching the Sun since 2023 and Nigar Shaji as 'led the team' (reported as project director at launch, associate project director in 2025). Chandrayaan-3 landing 2023.",
-   "Milky Way with perhaps 100 billion to 400 billion stars. Few dark plains on the Moon's far side. Moon up for part of the day on most days; Venus before sunset.",
-   "Astronauts on the sunlit Moon find the stars hard to see: the Moon card, the worksheet item and the quiz item all say 'black because there is no air'; the quiz answer rests only on the black sky, not on the astronaut claim."
+   "Madhava and the Kerala scholars about 1400 CE; Varahamihira about 1,500 years ago; al-Biruni in India 1017 to 1030 CE (not found in searches; standard dates).",
+   "Festival rules (Deepavali, Holi, Buddha Purnima, Guru Nanak Jayanti, Eid, Pongal, Makara Sankranti, Vishu, Tamil New Year, Bihu, Easter, Mid-Autumn Festival, Onam, Karthigai Deepam); extra month every two and a half to three years; Babylonian 19-year rule by about 500 BCE; Meton 432 BCE. Standard, not searched this round.",
+   "The Tamil saying about sowing in Aadi; the kamal (reported); Njattuvela confirmed in outline only; highest tides near full and new Moon.",
+   "'Shukra' and 'Velli' for Venus; 'maasa' and 'maadham' from an old word for the Moon; rabbit in Korea (China, Japan and India confirmed).",
+   "Emlen in the 1960s on buntings; Cajochen 2013 and Casiraghi 2021 on sleep and the full Moon; Falchi 2016 and Dacke 2013 (named in the sources list).",
+   "Katha, Mundaka and Shvetashvatara Upanishads sharing the teaching on the light by which the Sun shines; the Quran on new Moons; the Emu in the Sky of the Kamilaroi. Named generally.",
+   "Turtle story: red torches and 'turtles returning after fifteen years or more' are worded as 'people say' or 'thought to'; 'thumb-length' hatchlings (about 4 cm per NOAA) not checked for Chennai.",
+   "Milky Way with perhaps 100 billion to 400 billion stars; few dark plains on the Moon's far side; Moon up for part of the day on most days; Venus before sunset. Standard."
   ],
   "flashcard_words": [
    "sky",

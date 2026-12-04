@@ -1,0 +1,226 @@
+{
+ "unit": "sci.frontiers.gene-editing.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "The same 100-letter strip is the original every time. The copier is changed in a chain: person 1 copies the original, person 2 copies person 1's copy, and the chain goes on. Each copy is made at the same steady speed, one row every 30 seconds. Then the chain is repeated at a hurried speed, one row every 15 seconds. Slips are counted by laying each copy beside the original, letter by letter. One chain is a hint, so do each chain twice if you have time."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.setup.1.caption",
+   "value": "2. Copy one row every 30 seconds."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.do",
+   "value": "Careful chain. Person 1 copies the original, one row every 30 seconds. Person 2 copies person 1's copy, one row every 30 seconds, without looking at the original. Person 1 then copies person 2's copy. Make 4 copies in all, passing them on. Lay each copy beside the original and circle every slip. Count and write the slips for each copy."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.kid",
+   "value": "Copy the strip, one row every 30 seconds. Pass the copy on. Count the slips."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Hurried chain. Start again from the original and make 4 new copies in a chain, but copy a row in 15 seconds. Count the slips for each copy against the original. Write them in the table."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.kid",
+   "value": "Copy faster, 15 seconds a row. Count the slips."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "The fragrance of basmati rice comes from a small gap in one gene. Kerala's Gandhakasala is a fragrant rice too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Natural mutations are rare, so breeders looked for a way to get more. In 1928 the American Lewis Stadler showed that X-rays cause mutations in barley and maize. Breeders began to expose seeds to X-rays or gamma rays and grow thousands of them. Most seedlings were worse, and a few were better. An international list now holds more than 3,000 crop varieties made this way. In India, the amber-grained wheat Sharbati Sonora was produced with gamma rays at the Indian Agricultural Research Institute in the 1960s. The Bhabha Atomic Research Centre in Mumbai has released dozens of such varieties of groundnut and pulses. These changes are random, and a single seed may carry hundreds or thousands of them. In most countries the resulting foods need no special approval or label."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.who",
+   "value": "Organic-farming and consumer groups, such as the Coalition for a GM-Free India"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Bacteria defend themselves against viruses with proteins that cut DNA at exact spots. Scientists learned to use these proteins as tools. In 1973 Stanley Cohen and Herbert Boyer in California cut a gene from one kind of bacterium and joined it into a small ring of DNA in another. The second bacterium read the new gene as if the gene were their own. The next year they did the same with a gene from a frog. This alarmed scientists themselves. In February 1975, about 140 of them met at Asilomar in California. They agreed on safety rules before going further, such as using weakened bacteria that cannot live outside a laboratory."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.who",
+   "value": "Medicine-access campaigners, such as Médecins Sans Frontières"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.2.who",
+   "value": "Food-rights campaigners in India, such as the Alliance for Sustainable and Holistic Agriculture"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The guide is a short strand of RNA, a chemical cousin of DNA, 20 letters long. Cas9 slides along the DNA, opening it a little at a time, and tests for a match. Why 20? With 4 letters to choose from, there are more than a lakh crore different 20-letter sequences. That is far more than the 300 crore letters of human DNA. So a well-chosen guide usually matches only one place. This is a simplified picture. Real Cas9 also needs a short extra signal next to the place, which this lesson leaves out. When Cas9 cuts, the cell hurries to rejoin the ends. The repair often drops or adds a letter, which switches the gene off. If scientists supply a new piece of DNA, the cell may copy that in. Sometimes Cas9 cuts at a place that matches nearly but not fully. This is called an off-target cut."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "Before edited cells are used in a patient, laboratories read their DNA to look for off-target cuts. No check is perfect."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "A transgenic or 'GM' plant carries a gene added from another species. A gene-edited plant has had some letters of the plant's own DNA changed, with nothing foreign left behind."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.3.who",
+   "value": "Social scientists who study inequality in health"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "A gene drive is a genetic change built so that nearly all of an animal's young inherit the change, in place of the usual half. It could spread through a wild population within some dozens of generations."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.3.explanation",
+   "value": "The mosquito is also infected by the malaria parasite, and may be harmed by it. A drive that made mosquitoes resist the parasite, without removing the mosquitoes, would harm fewer beings."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.3.who",
+   "value": "Adivasi communities, women seed keepers and farm labourers, who are seldom asked"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.3.explanation",
+   "value": "They, and future generations and the other species in the field, bear the results and are rarely at the table."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The science shows one script running through all life, which is why a gene can cross from a jellyfish to a fish. It also shows that a change made in one being can travel on to others and to their descendants. So the sense of being a separate kind, or a separate owner of one's genes, does not match what the letters show. Some Indian traditions of oneness go further. They say that awareness is the ground from which every living being arises, and they would read the shared script as one sign that life is of one family. Many scientists accept the shared script and see nothing more in it, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Life keeps rewriting itself, through mutation, through bees carrying pollen, through bacteria passing genes along. Living beings have been exchanging and changing instructions for as long as there has been life. Human editing is one more hand in a very old process. It is a hand that can aim, and so it must answer for where it aims."
+  },
+  {
+   "op": "set",
+   "path": "spotted.0.text",
+   "value": "At a vegetable market, line up a cabbage, a cauliflower and a broccoli. Notice what they share, such as leaves, buds and stems, and ask which part farmers made bigger in each."
+  },
+  {
+   "op": "set",
+   "path": "story.text.7",
+   "value": "'With that. Rice has about forty crore letters. There is one gene where, if I change a few letters, the plant holds on to its water better in a dry year. I send in a guide twenty letters long. It finds that one place and no other. A few seasons later, the seed is ready.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.8",
+   "value": "'A few seasons,' said Devaki ammal. 'My salt-water rice took my family two hundred years.'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "They heard the fish had a glowing personality."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "They had very high standards, about twenty letters of them."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "The letter could not find the right place to be, so the letter asked the guide."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8",
+   "value": {
+    "t": "count",
+    "p": "A farmer buys patented seed for ₹800 each season. How much does she spend on seed over 5 seasons?",
+    "a": "4000",
+    "why": "5 × 800 = 4,000 rupees. A farmer who saves seed of an ordinary variety pays this only once, which is why the question of who may save seed matters.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10",
+   "value": {
+    "t": "truefalse",
+    "p": "Gene editing as a tool was taken from a defence system that bacteria use against viruses.",
+    "a": true,
+    "why": "True. Bacteria keep pieces of the DNA of past viruses and use them to find and cut the same virus later. Scientists learned to give Cas9 any guide they chose.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7",
+   "value": {
+    "t": "truefalse",
+    "p": "Bangladesh approved Bt brinjal in 2013, and farmers there grow it.",
+    "a": true,
+    "why": "True. India held public hearings in 2010 and stopped the release, and Bangladesh went ahead. Neighbouring countries have made different choices about the same crop.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "mcq",
+    "p": "Why did scientists around the world condemn the 2018 edited twins?",
+    "opts": [
+     "Twins cannot be edited",
+     "The edits were incomplete, safer ways existed and the parents were not properly informed",
+     "The babies were born too early"
+    ],
+    "a": 1,
+    "why": "The edits were incomplete, the benefit was doubtful, safer ways to avoid HIV existed, and the parents had not been properly informed. Most experts say inheritable editing must wait.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14",
+   "value": {
+    "t": "mcq",
+    "p": "Why do doctors prefer insulin made by engineered bacteria or yeast to insulin from pig glands?",
+    "opts": [
+     "It is the human form, purer, and does not depend on animal glands",
+     "It is cheaper in every country",
+     "It has no protein in it"
+    ],
+    "a": 0,
+    "why": "Engineered insulin is the human form and is purer. Few people object to this use, though a few companies control the price, so insulin is still costly in many places.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "A shop says, 'Our rice is natural and unchanged by people.' What is wrong with that?",
+    "opts": [
+     "Nothing, rice grows wild by itself",
+     "Rice has no genes to change",
+     "Farmers changed rice by choosing parents for thousands of years"
+    ],
+    "a": 2,
+    "why": "Almost every crop has been changed by farmers who saved seed from the best plants. Choosing parents chooses genes, so rice grown today is not unchanged.",
+    "outcome": 0
+   }
+  }
+ ]
+}

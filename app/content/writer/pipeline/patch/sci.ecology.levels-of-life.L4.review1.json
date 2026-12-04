@@ -1,0 +1,114 @@
+{
+ "unit": "sci.ecology.levels-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The two tumblers are the same kind, with the same water, the same oil and the same place on the same windowsill. The main difference is that one has leafy stems. That tumbler also has a loose bag over the leaves, so that you can see the vapour. We use at least 8 stems, because one stem can behave differently from the others. Tumbler B has no stems, so any drop in B would have to come from somewhere else. The oil is on both, so that water cannot dry from the surface of either."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Pour one spoon of cooking oil gently on to the water in both tumblers. It forms a thin layer on top. Then tie a clear plastic bag loosely round the bundle of stems in tumbler A, just below the leaves. The bag should hang over the leaves without pressing them, and its mouth should stay well above the water. Do not tie it airtight. Do nothing to B."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Leaking World Test, the tumbler with leafy stems usually lost water though nothing was spilled, and the bag over the leaves turned wet inside, because the water had left as vapour. The tumbler looked like a small world of its own, and it was open on every side. A pond, a forest and a mangrove are open in the same way. Of all five levels, only the biosphere keeps nearly all of its water and atoms."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We name an ecosystem as if it were a box: 'the pond', 'the forest', 'my garden'. The name makes us picture a container with things inside. The test shows that a tumbler with a lid of oil usually could not hold its water once a living plant stood in the tumbler."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "After one day the water in the tumbler with stems had usually dropped below the mark, and drops had formed inside the bag. The tumbler without stems stayed at the mark."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Each landscape has its own land, season and hour, its own beings and things, and its own human feeling. The three are named together in the description of each landscape."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The second level gathers together everyone of one kind. A species is one kind of living being, though scientists have no single agreed rule for where one species ends. All the Asiatic lions of the Gir region in Gujarat are a population. They were counted as 674 in 2020 and 891 in 2025. A population has features that no single lion has. It has a number. It has a birth rate and a death rate. It has a mix of ages. It can grow or shrink while every lion simply lives a lion's life."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Chemosynthesis is the making of food using the energy in chemicals, with no light needed. Some bacteria do this."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "By some estimates, microbes living deep in rock and under the sea floor are a large share of all the bacteria on Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.who",
+   "value": "Journalists and scientists who judged Biosphere 2 in the early 1990s"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.2.explanation",
+   "value": "He asked people to widen the idea of community. It should take in soils, waters, plants and animals. People should see themselves as plain members of it and not its rulers."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of the 1800s, people who studied nature worked on one kind at a time. A botanist collected plants, a zoologist collected animals, and a geologist studied the rocks under both. This fitted how collections and museums were arranged, and it had filled the museums of the world with named species. In 1877 Karl Möbius, studying oyster beds off the German coast, found that the oysters' numbers could not be explained without the other species crowded on the bed. He named the living community. In 1926 Vladimir Vernadsky, in Russia, argued that life as a whole reshapes the planet. In 1935 Arthur Tansley, in England, used Roy Clapham's new word 'ecosystem' to join the living community to its water, soil and air. One of the first to study a whole ecosystem in that way was a young American, Raymond Lindeman. He spent several years measuring how the energy of sunlight passed through the plants, animals and mud of one small lake in Minnesota. Reviewers at first rejected his paper as too much theory. It was published in 1942, a few months after he died at the age of 27, and it became one of the most used papers in ecology."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.context",
+   "value": "In this experiment you set up a small world in a tumbler and leave it for a day. You find out whether a small world with a living plant in the tumbler keeps its water, or lets the water leave."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.parent",
+   "value": "A scientist who draws a line round a mangrove can say the line is 'not wrong, but useful'. The same is true here."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1",
+   "value": {
+    "text": "Find a damp corner outside, such as under a tap or beside a drain. Notice the moss, the insects and the soil. Ask which are living and which are not, and which ones depend on the others.",
+    "art": "A damp corner by a drain with green moss, a few small insects and wet soil."
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "A bucket of pond water on a sunny balcony holds algae, tiny worms, water and light. What is it?",
+    "opts": [
+     "Only a population",
+     "A small ecosystem",
+     "A biosphere"
+    ],
+    "a": 1,
+    "why": "It has a community of living beings and non-living water and light. An ecosystem can be any size, even a bucket.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.4.a",
+   "value": "Both answers are used. A lichen is one body, and also two or more species living together. Scientists use different rules for different questions."
+  },
+  {
+   "op": "set",
+   "path": "warmup.3.a",
+   "value": "False. Rain, wind, rivers and migrating birds carry things in and out."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.answer",
+   "value": "0.02 centimetres, which is 0.2 millimetres, about twice the thickness of a sheet of paper."
+  }
+ ]
+}

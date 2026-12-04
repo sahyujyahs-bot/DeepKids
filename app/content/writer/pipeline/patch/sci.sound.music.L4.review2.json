@@ -1,0 +1,88 @@
+{
+ "unit": "sci.sound.music.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "outcomes.2",
+   "value": "I can explain that one note holds a ladder of higher notes inside it, called overtones. How strong each overtone is gives each instrument its own sound."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "A vibrating string moves as a whole and also in halves, thirds, quarters and smaller parts, all at once. These give a ladder of frequencies at 2, 3, 4, 5 and higher whole-number times the lowest. The higher ones are called overtones or harmonics."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A plucked string does something hard to believe. While the whole string swings, its two halves also swing, twice as fast. Its three thirds swing three times as fast. All of this happens together. So a string sounding sa at 240 hertz also gives out 480, 720 and 960 hertz, and higher ones. These higher notes are called overtones. The ear does not hear a crowd. It joins them into one note and gives it the pitch of the lowest. Now look at the numbers. 480 is upper sa. 720 is pa above that. So pa and upper sa are already present inside sa."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Two small folds in your voice box vibrate when you sing. They make a buzz with a long ladder of overtones. That buzz then passes through your throat and mouth. Open your mouth wide for 'aa', and the space strengthens overtones in the range of 700 to 1,000 hertz. Round your lips for 'oo', and the strong region drops to near 300 hertz. Close your lips for 'mm', and the sound must leave through the nose, which lets mostly the low part through. The note from your throat did not change. The sacred syllable Om is often sounded as A, U, M. Sung on one note, it moves from the most open mouth shape to the closed one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "Two notes 20 to 40 hertz apart beat too fast to count, and the sound turns rough. Helmholtz argued that this roughness is what we call a clash."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "Building a scale from exact simple ratios never closes neatly. Twelve steps of 2 to 3 overshoot seven octaves by about one part in 74. Equal temperament spreads this error evenly. Just intonation keeps chosen ratios exact."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Go up from sa by the ratio 2 to 3, again and again, twelve times. You pass through twelve different notes and arrive very near a sa. But not exactly on it. One and a half multiplied by itself twelve times is close to 129.7. Seven octaves is 2 multiplied by itself seven times, which is 128. The two do not match, and no trick can make them. Every tuning must hide the gap somewhere. In 1584 the Ming prince Zhu Zaiyu worked out twelve exactly equal steps, each a little impure. Pianos, guitars and harmoniums use that. A singer with a tambura keeps pa at the exact 2 to 3."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "With sa at 240 hertz, the exact pa is 360 hertz. On a harmonium it is close to 359.6. The exact ga used in many ragas is 300. On a harmonium it is close to 302.4."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.a",
+   "value": "A harmonium has fixed, equal steps, so its ga is close to 302 when sa is 240. A singer may sing the exact 5 to 4 ratio, which is 300, or swing the note with gamaka."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.8.q",
+   "value": "Chanting Om slows the breath, and so does a slow prayer in Latin. Does that make the syllable less special, or does it show what all slow chanting has in common?"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In Half the String, half the length gave upper sa and two-thirds gave pa. Those two notes were already sounding faintly inside the full string. Upper sa was there at twice its frequency. Pa was there at three times it, which is the same pa, an octave higher. A string swings in halves and thirds while it swings whole. When you sang one note as 'aa', 'oo' and 'mm', the pitch stayed and the sound changed. Your mouth was letting different inner notes through. So what we hear as one note is many notes sounding together."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The notes found at one half and two-thirds of the string matched notes that could be heard inside the open string's sound. A phone app can show them too. One sung pitch turned into three different vowel sounds when only the mouth shape changed."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "It is one community. Octaves and the 2 to 3 ratio appear in the tuning of very many cultures. Some babies and some animals respond to smooth pairs in other studies, but those results are also disputed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.2.explanation",
+   "value": "One community is a small sample. Tsimane' music has little harmony, so the listeners may not have judged the pairs the way the test assumed. Octaves and 2 to 3 turn up in so many cultures that some shared base is likely."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "Sa is 200 hertz. Go up by 3 to 2 twice, then halve the answer. What hertz do you reach?"
+  },
+  {
+   "op": "set",
+   "path": "agreed.3",
+   "value": {
+    "text": "Sound can be felt through the body as well as heard through the ears.",
+    "evidence": "The percussionist Evelyn Glennie has been deaf since childhood. She often plays barefoot, to feel the vibrations of the drums and the floor through her feet and body. Brain studies have found that touch from vibration can switch on parts of the brain that other people use for hearing."
+   }
+  }
+ ]
+}

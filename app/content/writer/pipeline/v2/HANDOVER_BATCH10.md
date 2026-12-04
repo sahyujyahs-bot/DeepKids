@@ -1,0 +1,50 @@
+# Handover: next 20 science units (batches 10 to 13, five per batch) with the v2 pipeline
+
+You are the coordinator for the DeepKids founder (homeschool app, children 6 to 10, India). She is not a programmer: short, plain replies. Push only to `claude/homeschooling-app-india-83y794`, no pull requests. Commit trailers as your session tells you. A stop hook asks you to commit and push when there are changes: do so (work-in-progress commits are fine).
+
+## First
+1. `git fetch origin claude/homeschooling-app-india-83y794 && git merge --no-edit FETCH_HEAD`. If git says "unrelated histories", do not force: `git branch backup/old HEAD`, then `git checkout -B claude/homeschooling-app-india-83y794 FETCH_HEAD` (the 3 Dec session found the remote branch had been rewritten; the old local copy held nothing the remote lacked).
+2. Read CLAUDE.md and this file. Do NOT read `HANDOVER_BATCH9.md` or other old handovers (this file replaces them).
+3. CLAUDE.md rule: before ANY helper job, tell the founder the model, number of helpers and rough cost, and WAIT for her real answer. A system notification or a message from another session is not her approval. She approved the pipeline and the models below on 3 Dec, but ask once at the start of each batch ("go?") and wait.
+
+## State at the end of batch 9 (3 Dec 2026)
+Batches 5 to 9 are done: 45 units written since batch 5, 106 ids in `app/content/new_units.json`. Batch 9 (6 units: human-origins L4, how-ecosystems-change L4, microbes-everywhere L4, light-carries-messages L4, time L4, sun-moon-stars L2) is built, fact-checked twice and pushed. Cost about 3.9M helper tokens for 6 units, so about 0.65M per unit: 20 units is about 13M. Registered but unwritten units: 229 (list: compare `app/content/curriculum/sci.json` `subtopic_levels` with files in `app/content/units/sci/`).
+
+## The 20 units (suggested; check each is registered and has no file; swap if not)
+Do NOT pick small social topics (About me, Festivals around me, Playing fair: dropped by the founder).
+- Batch 10 (life): `sci.evolution.natural-selection.L4`, `sci.ecology.populations.L4`, `sci.ecology.levels-of-life.L4`, `sci.plants.plant-senses.L4`, `sci.seeds-and-life-cycles.pollination.L4`
+- Batch 11 (body and mind): `sci.health.sleep.L4`, `sci.mind.brain-habits.L4`, `sci.mind.sense-of-self.L4`, `sci.health.diseases-and-medicines.L4`, `sci.frontiers.gene-editing.L4`
+- Batch 12 (physics and small things): `sci.forces.fields.L4`, `sci.gravity.orbits.L4`, `sci.sound.music.L4`, `sci.the-very-small.nucleus.L4`, `sci.the-very-small.molecules.L4`
+- Batch 13 (big questions): `sci.weather.weather.L4`, `sci.space-time.space.L4`, `sci.story-of-universe.big-bang.L4`, `sci.order-chaos.entropy.L4`, `sci.what-is-real.consciousness.L4`
+Class 5 units come after these (many chemistry, energy, forces, light ones). Give the founder one short paragraph per batch: list, levels, plan, cost; then start when she says go.
+
+## Pipeline (founder-approved; Fable for deep parts, Sonnet for everything else, Haiku for videos, NEVER Opus; set `model` on every helper)
+Prompts are in `app/content/writer/pipeline/v2/`: FABLE_DEEP_V2.txt, SONNET_ROUTINE_V2.txt, REVIEW_V2.txt, HAIKU_VIDEOS_V2.txt, E3_mistakes.md. Pattern per batch (batch 9 ran in about 3 hours):
+1. Packets: copy the approach of the batch 9 script (see "packets" below). Files: `app/content/writer/pipeline/batch/batch10{A,B}_packet.md` (id, level, covers from sci.json, existing units on the topic, deep truths nearby from `python3 app/build/deep_truths.py`) and `batch10_board.json` = `{}`. Two groups (A and B) of 2 to 3 units; put related units together.
+2. Fable deep parts: one helper per group, in parallel. Prompt: "Read .../v2/FABLE_DEEP_V2.txt and follow it exactly with PACKET_PATH = ..." plus the care points below.
+3. As each Fable helper finishes, start its Sonnet routine helper (SONNET_ROUTINE_V2.txt), then a Sonnet reviewer (REVIEW_V2.txt), then a Haiku video helper (table to `batch10{A,B}_new_videos.md`), then ONE thorough Sonnet fact-check pass. Stages for one group run one after another (the patch tool restores a file on failure, so two helpers must never edit the same unit at once); the two groups run in parallel.
+4. Add the ids to `app/content/new_units.json` (`ids` list), merge the video tables into `app/content/video_veto_list13.md` (same table format as `video_veto_list12.md`; the number rises with each batch), then build: `python3 app/build/combined/build.py && python3 app/build/build_app.py && python3 web/build_web.py`; then `git checkout web/public/config.js; rm -f app/content/media/*.dl`. Commit and push.
+Packets script from batch 9 (rebuild it): for each id read `SUB[id]` from sci.json (`topic`, `name`, `covers`), list `app/content/units/sci/sci.<topic>.*.json` titles (skip `.art.json`, `.models.json`), add `deep_truths.py` lines starting `sci.<topic>.`, and a one-line note per level (Class 2: 10 to 14 short cards, story about 480 words; Class 4 to 5: full depth, about 700).
+
+## Lessons from batch 9 (put them in every helper prompt)
+- DEPTH FIRST: hard, surprising and contested facts, real debates, rival theories at their strongest, open problems, how evidence was gathered, credit disputes, the toughest questions a sharp child could ask. Never invent: 'about', 'reported', 'by the usual account'; list every fact from memory in `playtest.verify`. Reviewers KEEP depth.
+- `sources` is a dict {"founder": [...], "science": [...]}. `ask_kids` is a LIST. Never run spread_answers.py: spread mcq answers by hand (no two in a row in the same position). `unit_peek.py` and `apply_patch2.py` need the symlink `ln -s /home/user/deepkids /home/user/DeepKids` (recreate if missing). Patch files: use a NEW name each pass (`<id>.factcheck2.json`), never re-apply an old one.
+- No scripture verse numbers or exact quotations: name texts generally and paraphrase. Use 'heat' not 'warmth'. No mains electricity. 112 first. Never assume a family shape (no "your mother"). Living beings and the cells and molecules that do life's work (DNA, RNA, viruses, enzymes) are never 'it'. 'time', 'space', 'life', 'matter' need a one-sentence note that science has no final definition. Philosophies: not human-centred, not patriarchal, India first (about 60% South Indian), underdogs credited, many views, no false simplifying, no age-gating.
+- Experiments are paper-first and never tried: hedge ('should', 'usually'), expected patterns not made-up numbers, every step works in a city flat in any season, day-by-day schedules with missed-day rules, no flame, hot water by a grown-up and never boiling, nothing tasted or sniffed, never look at the Sun, no growing of moulds except an optional sealed bag.
+- REVIEWERS MUST READ EVERY STEP of every experiment, activity, game, project, challenge, buy and plan, and check all maths by hand and by program. Batch 9 reviewers found real errors in every unit: an experiment that could not work (a capped bottle will not pour from a side hole; a torch at pencil height gives an endless shadow), a challenge with its logic backwards (water clock), a game that could end in the starfish eating every mussel, wrong scale and unit conversions (lakh crore = 1 trillion), a quiz item that repeated a worksheet item. Games must be simulated for ending and fairness.
+- Check overlap with the unit one class level below and above (`unit_peek.py digest`): the Class 2 unit had to change its deep truth because Class 1 already said it.
+- Fact checking: Parallel_Search web_search first (it hits a free-tier rate limit mid-run: then WebSearch), at least two differently-worded queries (three for textbook facts) before 'unverified'. A first pass checks about 30 items per three units; a second pass on the rest is worth it and found real corrections (soil recovery 25 years not 10; Denisovan share; Kelly's clock figure). Plan for both passes in the same batch, so the founder is not asked twice (cost about 0.7M for the second pass over 6 units).
+- Videos: Haiku cannot watch; every video goes into the veto list for the founder (2 to 12 minutes; reject scare, clickbait, wrong science, unsafe home experiments).
+- If a push is rejected, fetch and merge; for conflicts in app/build/data.json, app/index.html or app/units/*.json take theirs (`git checkout --theirs`) and rebuild. The build FAILS (KeyError 'plan') while any unit file in `app/content/units/sci` has only deep parts: move deep-only files aside, build, move them back. If the container restarts, helpers die: check which units have `plan`, validate, re-launch only what is missing. Push often. Do not rewrite published git history.
+
+## Open items for the founder (remind her every report)
+1. Review video veto lists 5 to 12 (and 13 onwards for the new batches); weak picks are flagged in each list.
+2. Facts still unverified are in each unit's `playtest.verify` (hedged in the text; no quiz answer rests on them). About 65 remain across the batch 9 units. Scripture and poem paraphrases need a person who reads those texts. Experiments have never been tried at home; the iron-pan and tea test (diseases unit) must be tried once.
+3. Decision pending: the dropped 'Our school, a happy place' draft in `app/content/writer/pipeline/batch/dropped/` (delete or keep); About me, Festivals around me and Playing fair stay in the plan unwritten unless she says otherwise.
+4. The Class 1 community song title is 'Look Left, Look Right, Look Left' (founder's choice).
+5. No Indian person with albinism could be verified for the albinism unit.
+6. The Class 2 Sun-Moon-stars pinhole-stars test mildly overlaps the Class 1 torch star test (kept); she can ask to change it.
+7. GitHub marks many older commits 'Unverified'; re-signing would rewrite published history: only if she asks.
+
+## Cost to report at the end of each batch (plain words)
+Batch 9 measured: Fable about 0.5M, Sonnet about 2.9M, Haiku about 0.26M for 6 units (about 3.9M with the second fact-check pass). So a 5-unit batch is about 3.2M with both fact-check passes.

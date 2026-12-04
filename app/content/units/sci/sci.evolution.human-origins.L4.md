@@ -41,7 +41,7 @@
 - **melanin**: A dark pigment in skin, hair and eyes. Melanin shields the skin from strong sunlight. *e.g.* People whose families lived for a very long time near the equator usually have more melanin in their skin.
 - **vitamin D**: A substance the body needs to keep bones strong. Skin makes it when sunlight falls on it. *e.g.* Where sunlight is weak, paler skin makes vitamin D more easily.
 - **Neanderthal**: A kind of human who lived in Europe and western Asia until about 40,000 years ago. Neanderthals were cousins of our species and not our ancestors. *e.g.* Most people outside Africa carry about 1 to 2 of every 100 parts of their DNA from Neanderthals.
-- **Denisovan**: A kind of human who lived in eastern Asia. We know them from a finger bone, a few teeth and jaws, and their DNA. *e.g.* People of Papua New Guinea carry about 3 to 5 of every 100 parts of their DNA from Denisovans.
+- **Denisovan**: A kind of human who lived in eastern Asia. We know them from a finger bone, a few teeth and jaws, and their DNA. *e.g.* People of Papua New Guinea carry about 4 of every 100 parts of their DNA from Denisovans, in some studies.
 - **variety**: How many different kinds there are in a group. *e.g.* A bowl with eight kinds of seed has more variety than a bowl with two kinds.
 - **population**: All the members of one kind of living being living in one place or group. *e.g.* The people of one valley are a population. So are the bats under one bridge.
 - **migration**: A move of a whole group of living beings from one place to live in another. *e.g.* The people who walked from Africa to Asia were a migration, taking many generations.
@@ -108,7 +108,7 @@ Walking on two legs has costs. An upright walker is slower than a galloping babo
 **Definition:** Over the last 7 million years there were many kinds of hominin. Often several kinds lived at once, and most of them left no descendants.
 
 A famous drawing from 1965 shows a row of figures walking in a line, each a little taller and straighter, ending in a modern man. The drawing is wrong in its shape. The fossils do not show one line with one kind following another. They show a bush with many twigs. About 1.8 million years ago, near Lake Turkana in Kenya, at least three kinds of hominin lived in the same region. One kind had huge chewing teeth and a bony ridge on top of the skull. That kind lasted about a million years and then died out. No kind was 'on the way' to becoming us. Each fitted the life they lived.
-- e.g. The big-toothed hominins are called Paranthropus. Their back teeth were about four times the area of yours.
+- e.g. The big-toothed hominins are called Paranthropus. In the biggest-toothed kind, Paranthropus boisei, the back teeth could be as much as four times the area of yours.
 - e.g. Two kinds of early human, Homo habilis and Homo erectus, are found in the same Kenyan layers for about half a million years.
 - e.g. As late as about 60,000 years ago, at least four or five kinds of human were alive at once on different parts of the Earth.
 - **Scientists called 'splitters', such as Ian Tattersall:** They give a new species name to fossils that differ clearly in shape. On their count there were twenty or more kinds of hominin. They argue that lumping different fossils together hides how bushy the tree was.
@@ -158,7 +158,7 @@ Lightning and dry grass make wildfires with no help from anyone. So ash in the g
 
 A brain is costly. Your brain is about 2 of every 100 parts of your weight. Yet at rest your brain uses about 20 of every 100 parts of your energy. Where did early humans get that much energy? Richard Wrangham proposed an answer in 1999: cooking. Heat softens food and breaks it open, so a body takes in more energy from the same tuber or meat. The Brazilian scientist Suzana Herculano-Houzel worked out a sum in 2012. An ape with a brain as large as ours, eating only raw food, would need to feed for more than nine hours a day. The weak point is the evidence of fire. It is thin at the time when brains began to grow.
 - e.g. A chimpanzee spends about half of each day chewing. People who cook spend well under an hour.
-- e.g. In 2016 Katherine Zink and Daniel Lieberman measured chewing. Slicing meat and pounding roots with stone tools cut the chewing needed by about one sixth, with no fire at all.
+- e.g. In 2016 Katherine Zink and Daniel Lieberman measured chewing. Eating more meat, slicing it and pounding roots with stone tools cut the chews needed by about one sixth, with no fire at all.
 - e.g. The anthropologist Polly Wiessner listened to talk among the Ju/'hoan people of southern Africa. By day much of the talk was about work and complaints, and few stories were told. By firelight most talk was stories.
 - **Richard Wrangham and Suzana Herculano-Houzel:** Only cooking supplies enough energy, in few enough hours of eating, to run a brain as large as ours.
 - **Leslie Aiello and Peter Wheeler, in 1995, and many archaeologists since:** Meat, marrow and stone tools came first. Rich food let the gut shrink, and the energy saved went to the brain. Fire came later and added to a change already under way.
@@ -187,7 +187,7 @@ DNA is copied from parents to children, and now and then a letter changes in the
 A sharp flake cuts meat. A bead cuts nothing. A bead tells others who the wearer is, so it is a symbol. At Blombos Cave in South Africa, Christopher Henshilwood's team found sea-shell beads about 75,000 years old. They also found pieces of red ochre, a soft iron-rich rock, with criss-cross lines cut into them. They found shells that held a paint mixture about 1 lakh years old. Shell beads from Morocco may be about 1.4 lakh years old. The oldest known picture that tells a story is on the island of Sulawesi in Indonesia. A wild pig and three small human-like figures were painted there at least 51,200 years ago. The famous painted caves of France are younger, at about 36,000 years.
 - e.g. Bhimbetka in Madhya Pradesh has more than 700 rock shelters, many with paintings. V. S. Wakankar recognised them in 1957. The age of the oldest paintings is uncertain. About 10,000 years is often given, and some argue for much more.
 - e.g. The Edakkal caves in Wayanad, Kerala, have figures cut into the rock. Some may be several thousand years old.
-- e.g. At Patne in Maharashtra, pieces of ostrich eggshell with cut patterns were reported, about 25,000 years old. Ostriches lived in India then.
+- e.g. At Patne in Maharashtra, pieces of ostrich eggshell with cut patterns were reported. One radiocarbon date gives about 25,000 years, and about 29,000 once corrected. Ostriches lived in India then.
 - e.g. The Sulawesi date was reported in 2024 by a team including the Indonesian scientist Adhi Agus Oktaviana.
 - **Richard Klein, an American scientist, from the 1990s:** Art, fine tools and long-distance trade all become common about 50,000 years ago. Klein argued that a change in the brain at that time, perhaps a single change in DNA, made modern thinking possible.
 - **Sally McBrearty and Alison Brooks, in a paper of 2000:** They gathered the African evidence: beads, paint, bone tools and fishing, appearing one by one over 2 lakh years. There was no sudden start. The idea of a sudden start came from Europe, where modern people arrived late and with all these skills at once.
@@ -209,7 +209,7 @@ Nobody set out to walk round the world. A group grew, and some of the young adul
 - e.g. A jaw from Israel is about 1.8 lakh years old. So some groups left Africa early. By the DNA evidence, they left few or no descendants among people alive today.
 - e.g. At Madjedbebe in northern Australia, tools were dated to about 65,000 years. The study was done with the Mirarr people, who are the custodians of the site. Some scientists think the true age is nearer 50,000.
 - e.g. In Sri Lanka's rainforest caves, people about 45,000 years ago hunted monkeys and squirrels with small points of bone and stone.
-- e.g. Madagascar lies beside Africa. Yet it seems to have been settled late, largely by seafarers from Borneo, about 6,000 kilometres away.
+- e.g. Madagascar lies beside Africa. Yet it seems to have been settled late, about 1,200 years ago by one estimate, largely by seafarers from Borneo, thousands of kilometres away.
 - **Scientists who favour a 'coastal route', such as Stephen Oppenheimer:** People moved along the shores of Arabia, India and Southeast Asia, living on shellfish and fish. Coasts gave steady food and an easy path. The camps would now be under the sea, which has risen since. That would explain why the evidence is so hard to find.
 - **Scientists who favour inland routes, such as Michael Petraglia:** Old lake beds and river valleys in Arabia and India hold many stone tools from wetter times. People followed rivers, lakes and herds across the land. Both routes were probably used at different times.
 ### When did our species first reach India? Stone tools under volcanic ash started an argument · *debated*
@@ -227,7 +227,7 @@ At Jwalapuram, in the Kurnool district of Andhra Pradesh, a thick bed of ash lie
 **Definition:** When Homo sapiens spread out of Africa, at least three or four other kinds of human were living in Europe and Asia. All of them had disappeared as separate peoples by about 40,000 years ago.
 
 The travellers did not walk into empty lands. Neanderthals lived in Europe and western Asia. Denisovans lived in eastern Asia, and are known from a finger bone, a few teeth and jaws, and their DNA. On the island of Flores in Indonesia lived humans only about 1 metre tall. Our ancestors met some of these peoples and had children with them. Most people outside Africa carry about 1 to 2 of every 100 parts of their DNA from Neanderthals. People inside Africa carry a little too, brought by groups who walked back. Then the other humans vanish from the record. Why they ended, while our kind went on, is among the least settled questions in this whole subject.
-- e.g. People of Papua New Guinea and Aboriginal Australians carry more Denisovan DNA than anyone else, about 3 to 5 of every 100 parts of their DNA.
+- e.g. People of Papua New Guinea and Aboriginal Australians carry the most Denisovan DNA. It is about 4 of every 100 parts in some studies, and up to 5 in others.
 - e.g. A piece of Denisovan DNA helps many Tibetan people live well in thin mountain air.
 - e.g. The Denisovans were named in 2010 from the DNA of one finger bone found in a Siberian cave.
 - **Scientists who stress numbers, such as Chris Stringer:** Our species lived in larger, better-linked groups. Over thousands of years, slightly more surviving children in each generation was enough for our kind to replace the others. No war is needed to explain it.
@@ -665,7 +665,7 @@ She gave the stone back. Nilavu closed her fingers over the thick end once more.
    **Answer:** A cut-away with layers, an ash patch deep inside a cave, burnt bone and cracked stones in one patch, repeated layers of ash.. *Why:* The labels should say that the burning is in a patch and repeated, not spread over open ground.
 10. (perspective) Did cooking build our big brains?  
    **Answer:** Answers vary. A strong answer asks for dated hearths from the time brains began to grow.. *Why:* Both are ideas. The weak point of the first is thin evidence of fire when brains began to grow.
-11. (count) Slicing and pounding food cuts chewing time by one sixth. A chewing time of 6 hours becomes how many hours?  
+11. (count) Suppose slicing and pounding food cut chewing time by one sixth. A chewing time of 6 hours becomes how many hours?  
    **Answer:** 5. *Why:* One sixth of 6 is 1, and 6 − 1 = 5 hours.
 12. (truefalse) Neanderthals were our ancestors, and we came from them.  
    **Answer:** False. *Why:* False. Neanderthals were cousins. They share ancestors with us, and our species also had children with them.

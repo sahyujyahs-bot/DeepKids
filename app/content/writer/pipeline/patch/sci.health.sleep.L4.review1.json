@@ -1,0 +1,276 @@
+{
+ "unit": "sci.health.sleep.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.2",
+   "value": "A ground squirrel's long winter sleep in a cold burrow does not pass the test. Her body cools right down and she cannot be woken in seconds, so scientists call it a different state."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Write the four marks on a sheet. One, the animal stays still. Two, they need a louder sound or a stronger touch to respond. Three, they can be woken within seconds. Four, if kept awake, they sleep longer or deeper afterwards. Write these eight scenes, one on each card. A dog ignores a cycle bell but jumps up at a loud call. The dog also sleeps more the day after a night kept awake. A ground squirrel in a cold winter burrow, her body cooled right down, cannot be woken within seconds. A child lies still with eyes shut and answers at once to a whisper. A fruit fly kept awake by tapping all night rests much longer the next day. A passenger asleep on a bus wakes for one second at each bump and then sleeps on. An octopus is pale and still for a while, then flashes colours while her arms twitch. A cow stands chewing with eyes half shut and flicks an ear when a fly lands. A jellyfish pulses more slowly at night, and the card does not say if anyone has tested whether she can be woken."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "The answers. Sleep: the dog, the bus passenger, and the fruit fly, who shows the rebound mark. Not sleep: the ground squirrel, whose winter rest cannot be ended within seconds, so scientists call it a different state. Also not sleep: the child who answers a whisper, who is resting. Cannot tell yet: the octopus, the cow and the jellyfish, because one scene does not show all four marks. Scientists check with careful tests. The sorting is a way to practise the reasons, and children may defend a different pile if they give a reason."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Wake at the usual time. Do not set an earlier alarm, do not wake your child in the night, and do not ask your child to sleep less or more. If your child remembers a dream on fewer than 3 of the 7 mornings, carry on for seven more mornings in the same order, F first. Or do the Fading Picture Test (e2) instead, which does not depend on dreams. If a morning is missed because of travel, a sleepover or illness, skip it and use the same rule the next morning. You need at least 3 F mornings and 2 L mornings with a dream remembered to compare."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Make the Dream Notebook together on the evening before. Rule the page into a table with seven rows and four columns, as the results table shows. Write the counting rule at the top. A detail is any one of these that your child can name: a person or animal, a place, a thing, a colour, a sound, a feeling or an action. Count each detail once. Write F beside mornings 1, 3, 5 and 7, and L beside mornings 2, 4 and 6. Put the notebook and pencil on the floor beside the bed."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Lay out two trays with 12 things each. Tray A holds a spoon, a key, a comb, a pencil, a bangle and a button. It also holds a bar of soap, a clothes peg, a rubber, a steel cup, a piece of chalk and a rubber band. Tray B holds a lemon, a tea strainer, a small ball, a toy car, a bottle cap and a reel of thread. Add a hair clip, a sock, a small steel bowl, a ladle, a bookmark and a hand towel. Cover both. Toss a coin: heads means tray A is written at once, and tails means tray B is. Keep all small things away from any child under 5."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.say",
+   "value": "A dolphin's brain keeps one half asleep and the other half working, and usually swaps sides after an hour or two. You will swap hands. Do you think it will be easy or hard? Why?"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Set the ramp so that the car leaves it heading a little sideways. Let the car roll on to a plain edge of the road. A helper sits 1 metre away with eyes shut and scores the sound: 0 for none, 1 for faint, 2 for clear. Do this three times and write the scores."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "The plain edge should usually score 0 or 1. Keep the same ramp height and the same release point for every test. The car must be let go and not pushed. A toy car on card can sound faint. If every design scores 0, lay the road on a bare table or a baking tray so that the sound carries, and let the listener sit closer, about 50 centimetres, for all tests."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.ask.0.good.0",
+   "value": "Taller ridges make bigger bumps, so the buzz is louder. Closer ridges make more bumps each second, so the note is higher."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.your_turn",
+   "value": "Design your own warning for the edge of a road. Predict the score (0, 1 or 2) you think it will get, and how it will compare with a plain edge. Test it three times, and write what you found."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.9",
+   "value": "Sleepers with dream-stage signs. Cuttlefish: a cousin of the octopus, reported to show twitching and changing skin patterns in a sleep stage. Fewer studies exist than for the octopus."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.14",
+   "value": "Sleepers who surprised scientists. Zebra finch: a songbird who replays the pattern of his song in his brain while asleep."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.15",
+   "value": "Sleepers who surprised scientists. Little brown bat: sleeps about 20 hours in a day, many times longer than an elephant."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.concept",
+   "value": "Plants, flies and even bacteria keep a daily clock, run by genes inside single cells"
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "A tamarind tree folds their leaflets at dusk and opens them at dawn. Many children in India know the sight of folded tamarind leaflets in the evening."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.definition",
+   "value": "Deep sleep is the stage with large, slow brain waves, slow breathing and a slow heartbeat, in which the body releases much of its growth hormone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In deep sleep, millions of brain cells fall silent together and then become active together, about once every second or two. That is what makes the big slow wave. The heart slows, breathing is even, and the body's temperature falls by about half a degree to one degree Celsius through the night. Much of the day's growth hormone is released now. Sleepwalking happens mostly in this stage, and not during dreams as many people think. The body can move, but the part of the brain that plans and remembers is still in deep sleep."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "In 2000, Robert Stickgold had people play a falling-blocks game for hours. Many saw falling blocks as they fell asleep. So did people with memory loss, who could not recall playing at all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "For a long time many scientists doubted that anyone could know they were dreaming. How could it be shown? The answer used the one part of the body that is free in REM sleep, the eyes. In 1975, at Hull in England, Keith Hearne asked a practised lucid dreamer, Alan Worsley, for a signal. When he knew he was dreaming, he was to move his eyes left and right a set number of times. The machine showed the signal arriving in the middle of REM sleep. Stephen LaBerge in the United States showed the same thing a few years later, and became far better known for it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "Zebra finches, small songbirds, replay the pattern of their song in their brains while they sleep. Daniel Margoliash and Amish Dave reported this in 2000."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In 1964 Randy Gardner, a 17-year-old in California, stayed awake for about 11 days for a school science fair. The sleep scientist William Dement watched over him. Gardner grew moody and forgetful, and at times lost track of what he was saying. Afterwards he slept for about 14 hours, and recovered. He did not need to repay all the lost hours. Later studies found that a very tired brain takes microsleeps, which are blanks of a few seconds that the person does not notice. Record books later stopped accepting such attempts because of the risks, and nobody should try it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "A cuttlefish is a cousin of the octopus. Some scientists report that she also twitches and changes skin pattern in a sleep stage, though fewer studies exist."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.concept",
+   "value": "Sleep is risky, yet no animal has been shown to do without sleep. Why?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "Little brown bats sleep about 20 hours a day and wild elephants about 2. No theory yet explains the spread well."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.text",
+   "value": "The body clock shifts later during the teenage years, in many countries where it has been measured."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Need changes with age and differs between people. Children of nine usually sleep about nine to twelve hours, though children differ. A few people with rare gene changes do well on six. Records from groups living without electric light show six to seven hours. One number for everyone does not fit the measurements."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A dream fades because the sleeping brain stores new memories poorly. That is a plain finding about memory. It also means that a person is not the same as their record of themselves. Something was present for the dream, and something is present now, reading this. The Advaita view, taught from the Mandukya Upanishad, goes one step further. It says that awareness is the ground in which waking, dreaming and deep sleep all arise, and that the one who wakes is that same ground taking up a name again. Many scientists do not accept this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "buy.3.why",
+   "value": "For the rumble strip challenge. About ₹100 to ₹200."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.views.1.says",
+   "value": "The body clock shifts later in the teenage years in many countries measured, so an early start asks teenagers to learn at their body's night."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.items.2.0",
+   "value": "much growth hormone is released"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.why",
+   "value": "Children of nine usually sleep about nine to twelve hours, though children differ. A few people with rare gene changes do well on six. Groups with no electric light sleep six to seven. One number does not fit."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.p",
+   "value": "A frigatebird sleeps about 40 minutes a day in flight and about 12 hours on land. Using these numbers, how many times longer is that?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The main investigation runs over seven mornings and needs only a notebook and pencil kept beside the bed. It must allow for mornings with no dream remembered, which is a result and not a failure. Nothing in the unit gives sleep advice beyond asking a doctor. The sleepwalking and lost-sleep cards were kept factual and calm. No family is asked to try a long wake. The story is imagined and says so in its note."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7",
+   "value": {
+    "t": "truefalse",
+    "p": "Dreams only happen in REM sleep.",
+    "a": false,
+    "why": "False. People woken from other stages of sleep also report dreams. These dreams are usually shorter and plainer.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "count",
+    "p": "A wild elephant matriarch sleeps about 2 hours a day. How many hours of sleep is that in one week?",
+    "a": "14",
+    "why": "2 hours a day for 7 days is 2 × 7 = 14 hours.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9",
+   "value": {
+    "t": "truefalse",
+    "p": "A lucid dreamer in a laboratory showed they were dreaming by moving their eyes in a set pattern.",
+    "a": true,
+    "why": "True. The eyes are free in REM sleep, so the signal reached the machine from inside the dream, and it was the first proof that dreamers can know they dream.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10",
+   "value": {
+    "t": "truefalse",
+    "p": "Only mammals show sleep rebound after being kept awake.",
+    "a": false,
+    "why": "False. A fruit fly kept awake by gentle tapping rests much longer the next day, so the rebound mark is found far beyond mammals.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7",
+   "value": {
+    "t": "odd",
+    "p": "Which is the odd one out, and why? Berger's brain waves, Aserinsky's darting eyes, Jouvet's muscle switch-off, Freud's hidden wish.",
+    "a": "Freud's hidden wish. The other three were measured with machines. A hidden wish in a dream is hard to test.",
+    "why": "The first three are measurements that anyone can repeat in a laboratory. An idea that cannot be tested is weaker evidence, even when it is famous.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.3",
+   "value": [
+    "Sperm whales have been filmed sleeping upright in the sea.",
+    true,
+    "They hang still near the surface, like pillars."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.9",
+   "value": [
+    "Brain waves can be recorded through the skin of the head.",
+    true,
+    "Hans Berger first did this in 1924, and sleep clinics still do it."
+   ]
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 25,
+   "item": {
+    "term": "Ligament",
+    "meaning": "A tough band that joins one bone to another bone across a joint.",
+    "example": "Ligaments in a horse's legs help lock the joints, so she can doze standing up.",
+    "art": "A horse's leg with a band drawn across the joint."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 28,
+   "item": {
+    "term": "Anaesthetic",
+    "meaning": "A medicine given by a doctor before an operation, so that the person feels no pain and knows nothing of it.",
+    "example": "A person under an anaesthetic reports nothing, but their brain recordings differ from those of sleep.",
+    "art": "A doctor's hand beside a sleeping patient in a bed."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Cuttlefish: twitching and skin-pattern changes in a sleep stage (said to be reported in a few studies; not sure of the source). Ground squirrel in deep hibernation cannot be woken within seconds (body cooled right down)."
+  }
+ ]
+}

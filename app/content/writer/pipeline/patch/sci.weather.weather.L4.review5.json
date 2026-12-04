@@ -1,0 +1,19 @@
+{
+ "unit": "sci.weather.weather.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "Pressure never changes before rain",
+    "Careful studies have given mixed results",
+    "Joints do not change before rain"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 1
+  }
+ ]
+}

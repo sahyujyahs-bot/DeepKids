@@ -281,6 +281,14 @@ function renderSheetBody(top) {
   sheet.scrollTop = top ? 0 : y;
   requestAnimationFrame(initPads);
 }
+// replays the screen's entrance: cards rise in one after another, titles slide in, bars and stars fill
+function playEnter() {
+  const m = document.getElementById("main");
+  m.classList.remove("enter");
+  void m.offsetWidth;
+  m.classList.add("enter");
+  setTimeout(() => m.classList.remove("enter"), 1400);
+}
 const NAV = [
   ["today", "Today"],
   ["week", "Plan"],

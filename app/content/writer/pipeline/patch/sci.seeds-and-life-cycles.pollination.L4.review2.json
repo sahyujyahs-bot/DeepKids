@@ -1,0 +1,30 @@
+{
+ "unit": "sci.seeds-and-life-cycles.pollination.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "A farmer bags one coffee branch in net so bees cannot reach it, and leaves another open. Which result shows that bees add fruit?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "At the Indian Institute of Science in Bengaluru, Renee Borges's group studied fig scent. They found that a fig gives off a particular scent on the days when the flowers inside are ready. The wasps follow that scent."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In 2003 Rajesh Tandon and colleagues in Delhi studied the flame of the forest. It is pollinated by the purple sunbird. The three-striped palm squirrel also pollinates it, as the squirrel licks the nectar."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "A mango tree gets much of its pollen from flies. A fig needs a wasp smaller than a sesame seed. A brinjal gives its best fruit when a bee buzzes at the right pitch, and some wild bananas are visited by bats. Maize needs only the wind. None of these visitors comes in order to help the plant. Each comes for something of their own. How does a flower turn a hungry visitor into a carrier of pollen? It is one of the cleverest stories in nature, and people argued for two hundred years about what was really going on."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "In 1996 Nickolas Waser and colleagues showed that most flowers are visited by many kinds of animal. Most pollinators also visit many kinds of flower. In 2009 Jeff Ollerton's team tested the classic flower types on flowers from several continents. Many flowers were visited most by an animal group that the type did not predict."
+  }
+ ]
+}

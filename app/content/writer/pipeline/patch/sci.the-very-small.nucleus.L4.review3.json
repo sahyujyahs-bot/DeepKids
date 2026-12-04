@@ -1,0 +1,35 @@
+{
+ "unit": "sci.the-very-small.nucleus.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "The waste from those reactions has moved only a few metres through the rock over 200 crore years. This interests people who plan how to bury reactor waste."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "Iodine-131 has a half-life of 8 days. Make a table of how much is left after 8, 16, 24, 32, 40, 48 and 56 days, starting with 1. After how many days is less than one hundredth left?"
+  },
+  {
+   "op": "set",
+   "path": "maths.0.answer",
+   "value": "1/2, 1/4, 1/8, 1/16, 1/32, 1/64, 1/128. After 56 days, which is 7 half-lives, less than one hundredth is left."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "An isotope has a half-life of 3 days. Start with 800 units. How many are left after 12 days?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "In beta decay a neutron in the nucleus becomes a proton. An electron and a neutrino fly out. A neutrino is a very light particle with no charge. It passes through almost everything."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Scattering experiments from the 1930s onward showed that the pull inside a nucleus reaches only about a million-millionth of a millimetre. In a very large nucleus such as uranium, protons on opposite sides push each other away but barely feel each other's pull. That is why such nuclei are unstable."
+  }
+ ]
+}

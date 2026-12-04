@@ -77,7 +77,7 @@ A lighthouse lamp turns on a rocky coast. A sailor far out sees the flash and st
 
 Light through the air goes straight. It does not bend round a hill, a wall or the curve of the Earth. So people who signalled with light went up high. Soldiers on the Great Wall of China are said to have used fire on the towers at night. By day they used smoke, flags or gunshots, depending on the period. Each tower passed the warning to the next. A person standing on a beach sees the sea only out to about 5 kilometres, because the Earth curves away. From the top of a 50-metre tower the same person sees out to about 25 kilometres. Height buys distance. This is why lighthouses are tall and why signal fires were lit on hills.
 - e.g. Stand behind a door with a torch. A friend in the next room sees a glow on the wall but cannot read your flashes.
-- e.g. Many hill forts in India are reported to have passed warnings from fort to fort with fires and drums. The details differ from fort to fort and are not all well recorded.
+- e.g. Forts in India often stood on hills in chains, in sight of one another. Warnings are said to have passed between them by fire, smoke, drums or gunshots. The ways differ from place to place and are not all well recorded.
 - e.g. In France in 1794, Claude Chappe built a line of towers with wooden arms that could be set in many shapes. Each tower copied the one before it, watched through a telescope. Fog and night stopped the whole line.
 ### A code is an agreement about what each pattern means · *defined*
 **Definition:** A code is a list, shared by the sender and the receiver, that says which pattern of signals stands for which letter, number or idea.
@@ -202,7 +202,7 @@ A phone has no fibre plugged into it. The last few metres go by radio waves, fro
 
 Every link has some noise, which means unwanted flickers mixed into the signal. In 1948, Claude Shannon proved that noise sets a top rate for any link. To beat noise you can send brighter light. But glass misbehaves when the light in it is very bright. The streams begin to disturb one another, and the signal smears. So a single glass core has a ceiling. Many engineers think the best fibres are already close to it. Others are building ways round it. In 2023 a laboratory in Japan reported sending about 23 million billion bits each second through one special fibre. That fibre had many cores side by side.
 - e.g. A hollow fibre guides light through air in a thin glass tube. Light goes about one and a half times faster in it than in solid glass, and very bright light smears less.
-- e.g. The world's data traffic has grown by about a quarter to a third each year in recent years, by the usual estimates.
+- e.g. The world's internet traffic has grown by roughly a fifth to a third each year in recent years, by the usual estimates.
 - e.g. Laying more cables always works, but each ocean cable costs thousands of crores of rupees.
 - **Engineers who warn of a 'capacity crunch', such as David Richardson of Southampton:** Traffic keeps growing and a single core is near its ceiling. Unless new kinds of fibre are ready, the cost of each bit will stop falling.
 - **Engineers who expect steady progress:** Every earlier limit was passed by a new idea. Clearer glass, amplifiers, many wavelengths and cleverer signals each did it. Extra fibres in each cable, and extra cores in each fibre, can keep the growth going for decades.

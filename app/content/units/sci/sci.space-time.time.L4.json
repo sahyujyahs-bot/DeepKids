@@ -44,7 +44,7 @@
    "description": "A minute waiting for the dosa feels long. A minute of play feels short. The wall clock counts the same sixty seconds both times. So there are two things we call time. One is felt time, which changes with mood, fear, boredom and age. The other is clock time, which good clocks agree on. Living bodies also keep time without any clock. In 1729 the French scientist Jean-Jacques de Mairan kept a touch-me-not plant in a dark cupboard. The plant still opened their leaves each morning and folded them each evening. The plant was keeping time inside. People, fruit flies, fungi and many bacteria have such a body clock. A small group of genes switch each other on and off about once a day, and that sets the clock.",
    "examples": [
     "After a long flight across the world your body clock still runs on home time for some days. You are hungry and sleepy at odd hours.",
-    "People kept in caves without clocks, in tests in the 1960s, went on sleeping and waking in a rhythm of about 24 to 25 hours.",
+    "People kept in caves or bunkers without clocks, in tests in the 1960s, went on sleeping and waking in a rhythm close to a day. It was about 24 to 25 hours in those early tests. Later tests with the lamps controlled found about 24 hours and 10 minutes.",
     "Many people say that time seemed to slow during a fall or an accident. Tests suggest the memory of the moment is extra rich, and that this makes the moment seem longer afterwards."
    ],
    "perspectives": [
@@ -162,7 +162,7 @@
    "description": "Nobody noticed moving clocks running slow for thousands of years, because everything people rode was so slow compared with light. From its speed alone, a clock on a passenger plane would lose about one second in ninety thousand years. The International Space Station goes round the Earth at about 28,000 kilometres an hour. An astronaut who stays there for six months comes home about five thousandths of a second younger than if they had stayed on the ground. At three-fifths of light's speed, a clock ticks 4 times for every 5 ticks at home. At 99 per cent of light's speed, one year passes on board for every seven years at home.",
    "examples": [
     "Shubhanshu Shukla of India spent about 18 days on the Space Station in 2025. By the usual sum, his clock fell behind clocks on the ground by about half a thousandth of a second.",
-    "Rakesh Sharma, the first Indian in orbit, spent nearly eight days there in 1984. His gain was about a fifth of a thousandth of a second.",
+    "Rakesh Sharma, the first Indian in orbit, spent nearly eight days in orbit in 1984. By the same sum, his clock fell behind by about a fifth of a thousandth of a second.",
     "No spacecraft with people has gone faster than about 11 kilometres each second, which is less than one part in 25,000 of light's speed."
    ],
    "perspectives": [],
@@ -214,7 +214,7 @@
    "definition": "The twin puzzle asks who is younger when two twins meet again, if one of them flew fast to a star and back. Each twin sees the other's clock run slow on the way. The traveller is younger.",
    "description": "Two spacecraft pass each other. Each crew measures the other crew's clock as running slow. That sounds impossible, but while they keep moving apart they can never set the two clocks side by side to check. In 1911 the French physicist Paul Langevin asked what happens if one comes back. Take twins. One stays at home. The other flies to a star at three-fifths of light's speed and returns. Ten years pass at home, and eight on the ship. When they meet, the traveller really is two years younger. The twins are not equal partners. The traveller fired engines, turned round and changed direction. The twin at home did not. That difference decides whose clock shows less.",
    "examples": [
-    "Astronaut Scott Kelly spent 340 days on the Space Station in 2015 and 2016 while his twin brother Mark stayed on Earth. Scott came back about 9 thousandths of a second younger than he would otherwise have been, by the usual sum.",
+    "Astronaut Scott Kelly spent 340 days on the Space Station in 2015 and 2016 while his twin brother Mark stayed on Earth. By a simple sum Scott came back about 8 thousandths of a second younger than he would otherwise have been. Reports quote different figures.",
     "If neither spacecraft ever turns round, the question 'whose clock is really slow?' has no answer. Each crew is right by its own measurements."
    ],
    "perspectives": [
@@ -718,20 +718,14 @@
   "note": "Deep fields only. The main investigation is done with squared paper, a ruler, a pencil and a strip of paper or thread for measuring slants. It works in any flat in any season, with no flame and no sunlight. The cards on time, on spacetime and on mass each say in one plain sentence that science has no final definition of time, space or matter. 'Heat' is used where heat is meant. Scriptures are named generally and paraphrased, with no verse numbers. The Kakudmi and Urashima stories are marked as stories and not as evidence. Every fact in the verify list was written from memory and must be checked before any quiz item is built on it.",
   "main_investigation": "The Light Clock on Squared Paper. The child draws two mirrors 4 squares apart and a flash of light going straight up between them: one tick is 4 squares. The child then guesses what will happen to the length of the light's path if the clock slides sideways during a tick, and says why. They draw the clock sliding 1, 2, 3 and then 6 squares during one crossing, rule the slanted path each time, and measure each slant with a paper strip marked in squares. They fill a table of sideways slide against path length and find 4, about 4.1, about 4.5, exactly 5 and about 7.2 squares. Since light has one speed, a longer path means a longer tick. About 25 minutes. The child does not know beforehand how fast the path grows, and the growth is slow at first and then quick. Before this, a 3-minute 'guess a minute' test with eyes closed shows that felt time differs between people. If there is no squared paper, rule a grid of 1-centimetre squares on plain paper.",
   "verify": [
-   "Essen and Parry, first accurate caesium clock, England, 1955. 27 leap seconds 1972 to 2016. Day length growing by about 2 thousandths of a second per century. India's time kept at the National Physical Laboratory, New Delhi.",
-   "De Mairan's 1729 mimosa test. Cave tests of the 1960s with a rhythm of about 24 to 25 hours. Research on time seeming to slow in a fall.",
-   "Hall, Rosbash and Young, Nobel Prize 2017. Bergson 1889.",
-   "Newton's Principia 1687, Leibniz and Clarke 1715 and 1716, Augustine's Confessions book 11. Nyaya and Vaisheshika, Buddhist and Jain readings of time. Maitri Upanishad, Dogen's 'Being-Time', Nagarjuna's chapter on time, Rig Veda hymn, day of Brahma as 4.32 billion years, Jain wheel of time.",
-   "Michelson and Morley 1887, Lorentz 1904, Poincare 1905, Ives and Stilwell 1938, Langevin 1911, Minkowski 1908, Einstein's 1907 to 1915 work.",
-   "Shubhanshu Shukla (about 18 days) and Rakesh Sharma (nearly eight days) durations; the 'half a thousandth' and 'a fifth of a thousandth' sums rest on speed alone and were checked by arithmetic only. Fastest crewed speed of about 11 km each second.",
-   "Pound and Rebka 1959 (22.5 m tower), 1976 rocket clock, Jun Ye's team 2022, Katori's team at Tokyo Skytree 2020: standard but not searched this round.",
-   "GPS figures (about 20,200 km, minus 7 and plus 45 giving 38 millionths of a second a day) and NavIC (failed imported clocks about 2016 and 2017; Indian-made clock on the 2023 satellite). Crossover height of about 3,200 km.",
-   "Hawking and Hartle 1983, Penrose 2010, Eddington 1927, Boltzmann 1870s, Prigogine Nobel 1977, Godel 1949, Thorne 1988, Hawking 1992 and the 2009 party, Einstein's 1955 letter, Weyl, Price, Prior, Ellis, Novikov, Deutsch, Connes and Rovelli, DeWitt and Wheeler 1967.",
-   "Muon figures: made about 15 km up, about 660 m without slowing, about one a minute through a fingernail-sized patch; Rossi and Hall experiment locations in Colorado; CERN muon ring 1977.",
-   "Railway time in Britain in the 1840s; 1884 Washington meeting of 25 countries.",
-   "King Kakudmi in the Puranas; Urashima Taro.",
-   "Water clocks in ancient Egypt and India: bowls with a hole, wider-at-the-top Egyptian shape. Written as 'reported'.",
-   "Mysuru sundial about 23 minutes behind IST: worked out from longitude only (the Sun's own yearly drift moves it a little either way)."
+   "Water clocks in ancient India written as 'reported'; the bowl-with-hole design is documented in general, and a link to India in particular was not found. Egyptian shapes confirmed.",
+   "Bergson 1889; Nobel 2017 (Hall, Rosbash, Young); Newton 1687; Leibniz and Clarke 1715-16; Augustine's Confessions book 11. Standard, not searched this round.",
+   "Nyaya and Vaisheshika, Buddhist and Jain readings of time; Rig Veda hymn; day of Brahma as 4.32 billion years; Jain wheel of time. Named generally.",
+   "Michelson and Morley 1887, Lorentz 1904, Poincare 1905, Langevin 1911, Minkowski 1908, Einstein's 1907 to 1915 work (Ives and Stilwell 1938 confirmed).",
+   "Pound and Rebka 1959 (22.5 m tower) 1976 rocket clock 10,000 km, Jun Ye's team 2022 and Katori's team at Tokyo Skytree 2020: standard, not searched this round.",
+   "Eddington naming 'time's arrow' in 1927 (the 1927 Gifford Lectures are confirmed, the coinage was not); Boltzmann 1870s, Prigogine Nobel 1977, Godel 1949, Thorne 1988, Penrose 2010 and Hartle-Hawking 1983 (the last two confirmed in outline only), Einstein's 1955 letter, Weyl, Price, Prior, Ellis, Novikov, Deutsch, Connes and Rovelli, DeWitt and Wheeler 1967.",
+   "Muon: 'about one a minute through a fingernail-sized patch' and 'made about 15 km up' are standard figures; Rossi and Hall in Colorado confirmed (Echo Lake and Denver), 1977 CERN ring confirmed by its factor of about 29.",
+   "Dogen's date and Nagarjuna's chapter on time confirmed; Nagarjuna's dating 'about the 2nd century CE' and Urashima Taro / King Kakudmi retellings not searched."
   ],
   "flashcard_words": [
    "clock",

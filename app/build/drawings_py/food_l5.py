@@ -1,0 +1,56 @@
+"""Code-drawn diagrams for sci.food.is-my-food-pure.L5: python3 app/build/drawings_py/food_l5.py <out dir>"""
+import math, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from insects_l3 import wrap, el, circ, dot, line, poly, text, g, arrow, INK
+from gut_l4 import glass, bowl, RED, URI, lens
+from home_l1 import WAT
+YL, MILK, BL = '#f2c81e', '#fbfbf2', '#4aa3df'
+def heap(x, y, w, h, f, n=0):
+    return f'<path class="o" d="M{x - w},{y} Q{x - w * .4},{y - h * 1.3} {x},{y - h} Q{x + w * .4},{y - h * 1.3} {x + w},{y}Z" fill="{f}"/>'
+def packet(x, y, s=1, f='#fffdf5', label=''):
+    return g(f'<path class="o" d="M-80,-120 L80,-120 L72,130 L-72,130Z" fill="{f}"/><path d="M-80,-120 l12,-14 l136,0 l12,14" fill="{f}" stroke="{INK}" stroke-width="4"/>' + label, x, y, s)
+def warn(x, y, s=1): return g('<path class="o" d="M0,-60 L60,45 L-60,45Z" fill="#f2c81e"/>' + text(0, 28, '!', 't'), x, y, s)
+def mango(x, y, s, f): return g(el(0, 0, 70, 90, f, 20) + '<path d="M10,-85 q25,-20 40,-5" fill="none" stroke="#3d7a2a" stroke-width="8"/>', x, y, s)
+o = {}
+o['term.0'] = wrap(packet(400, 330, 1.6, '#e8f4ff', text(0, 20, 'PURE', 't')) + text(400, 80, '?', 't').replace('26px', '60px'))
+o['term.2'] = wrap(g('<path class="o" d="M0,0 L130,-30 L140,0 Q60,50 0,30Z" fill="#c9ced8"/>' + heap(75, -20, 55, 30, '#fff'), 230, 340, 1.3) + heap(580, 440, 70, 40, '#f4f4f4') + text(580, 490, 'chalk dust', 's') + text(230, 480, 'sugar', 's'))
+o['term.3'] = wrap(g('<path class="o" d="M-70,-30 Q-10,-80 70,-30 L50,40 L-50,40Z" fill="#8fd3f4"/>', 270, 190, 1.2, -20) + '<path d="M330,230 Q350,300 380,360" fill="none" stroke="%s" stroke-width="12"/>' % WAT + '<path class="o" d="M330,370 L560,370 L545,540 L345,540Z" fill="#c9ced8"/>' + '<rect x="350" y="430" width="190" height="100" fill="#fbfbf2"/>' + text(440, 590, 'water poured into milk', 's'))
+o['term.4'] = wrap('<ellipse class="o" cx="400" cy="380" rx="230" ry="60" fill="#c9ced8"/><ellipse cx="400" cy="372" rx="200" ry="40" fill="#fbfbf2"/>' + '<ellipse class="o" cx="400" cy="350" rx="130" ry="26" fill="#f8e6a8"/>' + g('<path class="o" d="M0,0 L120,-20 L130,12 L10,40Z" fill="#c9ced8"/>', 450, 200, 1) + text(400, 520, 'cream floats on top', 's'))
+o['term.5'] = wrap(heap(210, 420, 150, 130, '#fffdf5') + heap(590, 420, 150, 130, '#fffdf5') + ''.join(el(150 + k * 30, 380 + (k % 2) * 14, 24, 5, '#e8e0c8', 15) for k in range(5)) + ''.join(el(520 + k * 30, 380 + (k % 2) * 14, 24, 9, '#e8e0c8', 15) for k in range(5)) + text(210, 480, 'basmati: slim', 's') + text(590, 480, 'basmati: thicker', 's'))
+o['term.7'] = wrap('<rect class="o" x="150" y="440" width="500" height="50" rx="10" fill="#8f8f98"/><rect class="o" x="250" y="250" width="300" height="190" rx="20" fill="#cfd8dc"/>' + '<ellipse class="o" cx="400" cy="250" rx="110" ry="24" fill="#c9ced8"/>' + heap(400, 250, 90, 90, '#d6403a') + '<path class="o" d="M520,170 l90,0 l30,30 l-30,30 l-90,0Z" fill="#fff6a0"/>' + text(570, 210, 'Rs', 's') + text(400, 540, 'powder weighed, price fixed', 's')[:0])
+o['term.8'] = wrap(packet(400, 320, 1.8, '#fffdf5', text(0, -50, 'NAME', 's') + text(0, -10, 'Address', 's') + text(0, 30, 'Contents:', 's') + line([(-50, 50), (50, 50)], 3) + line([(-50, 75), (40, 75)], 3)))
+fx = [('field', '#9bd16a'), ('sack', '#d8b070'), ('mill', '#c9ced8'), ('packet', '#fffdf5'), ('shop', '#f2a030'), ('kitchen', '#f4c9a0')]
+o['term.9'] = wrap(''.join(f'<rect class="o" x="{25 + k * 125}" y="230" width="110" height="140" rx="12" fill="{c}"/>' + text(80 + k * 125, 410, n, 's') + (arrow(138 + k * 125, 300, 148 + k * 125, 300) if k < 5 else '') for k, (n, c) in enumerate(fx)) + text(400, 130, 'From field to kitchen', 't'))
+o['term.13'] = wrap(g('<path class="o" d="M0,0 L120,-20 L130,12 L10,40Z" fill="#c9ced8"/>' + heap(70, -20, 60, 30, '#8f8f98'), 400, 380, 1.5) + warn(400, 190, 1.6))
+o['term.17'] = wrap(heap(210, 430, 160, 130, '#ffe800') + heap(590, 430, 160, 130, '#d8a030') + text(210, 490, 'bright yellow: lead chromate', 's') + text(590, 490, 'natural turmeric: paler', 's'))
+o['term.21'] = wrap(packet(300, 320, 1.4, '#fffdf5', text(0, 0, 'SALT', 't')) + g('<path class="o" d="M0,-60 Q50,10 0,50 Q-50,10 0,-60Z" fill="#7b5ea7"/>', 580, 320, 1.4) + text(580, 470, 'iodine', 's') + text(300, 530, 'salt', 's'))
+o['term.22'] = wrap(packet(400, 330, 1.6, '#fffdf5', text(0, -30, 'SALT', 't') + text(0, 30, 'iodised', 's') + '<rect class="o" x="-40" y="50" width="80" height="40" fill="#3a6fd8"/>' + text(0, 80, '+F', 's').replace('class="s"', 'class="s" fill="#fff"')))
+o['term.29'] = wrap(glass(400, 330, 1.8, '#9bd8f4', .85) + el(400, 450, 30, 22, '#8f8f98') + el(400, 240, 60, 14, '#5fae4a', 10) + text(400, 570, 'a stone sinks, a leaf floats', 's'))
+o['term.30'] = wrap(''.join(glass(150 + k * 250, 330, 1.2, '#cfe9f7', .8) + (heap(150 + k * 250, 410, 40 - k * 18, 20, '#fff') if k < 2 else '') for k in range(3)) + arrow(250, 330, 300, 330) + arrow(500, 330, 550, 330) + text(150, 480, 'sugar in', 's') + text(400, 480, 'dissolving', 's') + text(650, 480, 'gone: clear water', 's'))
+o['term.31'] = wrap(glass(400, 330, 1.8, '#d8e4d0', .85) + '<rect x="364" y="395" width="72" height="18" fill="#f4f4f4"/>' + text(400, 570, 'cloudy water, white layer settling', 's'))
+o['term.32'] = wrap(glass(400, 330, 1.8, '#9bd8f4', .85) + ''.join(el(360 + k * 40, 210 + (k % 2) * 8, 26, 10, '#5fae4a', 10 - k * 8) for k in range(3)) + text(400, 570, 'leaves floating on top', 's'))
+o['term.33'] = wrap(heap(400, 480, 220, 150, '#8a6a2a') + ''.join(dot(300 + k * 30, 450 - (k % 3) * 8, 5, '#555') for k in range(6)) + g('<path class="o n" d="M-50,0 L-50,-70 Q0,-130 50,-70 L50,0" style="stroke-width:26;stroke:#d6403a" fill="none"/><rect x="-62" y="-12" width="24" height="30" fill="#c9ced8" stroke="#1f2440" stroke-width="4"/><rect x="38" y="-12" width="24" height="30" fill="#c9ced8" stroke="#1f2440" stroke-width="4"/>', 400, 230, 1.5) + text(400, 570, 'a magnet pulls out iron specks', 's'))
+o['term.38'] = wrap('<path class="o" d="M330,150 L470,150 L470,500 Q470,540 430,540 L370,540 Q330,540 330,500Z" fill="#e8f6ff"/>' + ''.join(circ(350 + (k * 37) % 110, 180 + (k * 53) % 80, 14 + k % 3 * 6, '#fff') for k in range(14)) + '<rect x="334" y="270" width="132" height="266" fill="#eef8ff" opacity=".6"/>' + text(400, 590, 'shaken: thick white foam', 's'))
+o['term.39'] = wrap('<rect class="o" x="300" y="230" width="200" height="300" rx="24" fill="#eef8ff"/><rect x="304" y="330" width="192" height="196" rx="20" fill="#fbfbf2"/>' + '<rect class="o" x="385" y="60" width="30" height="330" fill="#cfeedd"/><ellipse class="o" cx="400" cy="420" rx="40" ry="44" fill="#cfeedd"/>' + ''.join(line([(385, 90 + k * 30), (400, 90 + k * 30)], 3) for k in range(9)) + text(400, 580, 'lactometer floating in milk', 's'))
+o['term.40'] = wrap('<rect class="o" x="330" y="60" width="140" height="400" fill="#fffdf5"/>' + '<rect x="330" y="350" width="140" height="110" fill="#8fd3f4" opacity=".6"/>' + circ(400, 420, 14, '#1f2440') + ''.join(f'<rect x="333" y="{y}" width="134" height="26" fill="{c}"/>' for y, c in ((300, '#d6403a'), (240, '#f2c81e'), (180, '#3a8fd8'))) + '<rect class="o" x="250" y="470" width="300" height="70" fill="#8fd3f4"/>' + text(400, 590, 'a dot splits into coloured bands', 's'))
+o['term.56'] = wrap(heap(400, 460, 260, 200, '#d8b070') + ''.join(circ(340 + (k * 41) % 120, 360 + (k * 23) % 60, 16 + k % 3 * 5, '#5a8a4a') for k in range(6)) + text(400, 530, 'grain with a green mould patch', 's'))
+o['term.58'] = wrap(mango(170, 300, 1.2, '#7cc04a') + mango(400, 300, 1.2, '#f2c81e') + mango(630, 300, 1.2, '#f08a3a') + text(170, 460, 'green', 's') + text(400, 460, 'yellow', 's') + text(630, 460, 'deep orange', 's'))
+o['term.60'] = wrap(heap(210, 450, 140, 110, '#d8a030') + heap(590, 450, 140, 110, '#e8c060') + ''.join(g('<path class="o" d="M-18,-14 L18,-14 L0,16Z" fill="#c8901a"/>', 150 + k * 28, 390 + (k % 2) * 10) for k in range(4)) + ''.join(circ(530 + k * 28, 390 + (k % 2) * 10, 14, '#d8b050') for k in range(4)) + text(210, 500, 'wedge-shaped', 's') + text(590, 500, 'round', 's'))
+o['term.63'] = wrap(packet(400, 320, 1.5, '#fffdf5') + '<rect class="o" x="300" y="380" width="200" height="40" fill="#fff"/>' + ''.join(text(310 + k * 14, 408, str((k * 7) % 10), 's', 'start').replace('21px', '15px') for k in range(14)) + text(400, 100, '14-digit licence number', 't')[:0] + text(400, 560, 'fourteen digits', 's'))
+o['expl.1'] = wrap('<rect class="o" x="100" y="200" width="200" height="300" rx="20" fill="#c9ced8"/><rect x="108" y="260" width="184" height="236" fill="#fbfbf2"/>' + text(200, 400, '100 L', 't') + g('<path class="o" d="M-50,-40 L50,-40 L40,60 L-40,60Z" fill="#8fd3f4"/>' + text(0, 20, '25 L', 's'), 400, 220, 1.2, -30) + '<rect class="o" x="500" y="440" width="100" height="40" fill="#9bd16a"/><rect class="o" x="620" y="380" width="100" height="100" fill="#9bd16a"/><rect class="o" x="620" y="330" width="100" height="50" fill="#9bd16a"/>' + text(550, 520, 'before', 's') + text(670, 520, 'after: more money', 's')[:0] + text(670, 520, 'after', 's'))
+o['expl.14'] = wrap('<rect class="o" x="260" y="230" width="280" height="300" rx="26" fill="#eef8ff"/><rect x="264" y="320" width="272" height="206" rx="22" fill="#fbfbf2"/>' + '<rect class="o" x="385" y="50" width="30" height="320" fill="#cfeedd"/><ellipse class="o" cx="400" cy="400" rx="40" ry="44" fill="#cfeedd"/>' + text(480, 120, 'normal', 's', 'start') + ''.join(g('<path class="o" d="M-40,-30 L40,-30 L30,40 L-30,40Z" fill="#d8b070"/>' + text(0, 20, t, 's').replace('21px', '16px'), x, 180, .6) for x, t in ((100, 'water'), (180, 'sugar'), (660, 'starch'))) + text(400, 580, 'lactometer reads normal', 's')[:0])
+tum = ''
+for k in range(100):
+    x, y = 120 + (k % 20) * 28, 160 + (k // 20) * 34
+    tum += f'<rect x="{x}" y="{y}" width="20" height="26" rx="3" fill="{"#d6403a" if k < 68 else "#fbfbf2"}" stroke="{INK}" stroke-width="2"/>'
+tum2 = ''
+for k in range(100):
+    x, y = 120 + (k % 20) * 28, 160 + (k // 20) * 34
+    tum2 += f'<rect x="{x}" y="{y}" width="20" height="26" rx="3" fill="{"#d6403a" if k < 3 else "#fbfbf2"}" stroke="{INK}" stroke-width="2"/>'
+o['expl.17'] = wrap(tum.replace('y="', 'y="-70" data="', 0) + text(400, 120, '68 of 100 did not meet the standard', 's') + tum2.replace('y="1', 'y="3').replace('y="2', 'y="3')[:0] + g(tum2, 0, 0)[:0] + f'<g transform="translate(0 270) scale(1)">{tum2}</g>'.replace('translate(0 270)', 'translate(0 230)') + text(400, 430, 'only a few were unsafe', 's')[:0])
+o['summary'] = wrap(glass(240, 320, 1.6, '#f2e87a', .7) + heap(240, 470, 38, 14, '#f4e8a0') + glass(560, 320, 1.6, '#ffd60a', .8) + text(240, 520, 'pale: settles, mostly clear', 's') + text(560, 520, 'bright: dyed all through', 's'))
+o['story.2'] = wrap(glass(150, 320, 1.4, '#f4f0b8', .8) + heap(150, 440, 40, 12, '#f4e8a0') + glass(400, 320, 1.4, '#ffc800', .8) + glass(650, 320, 1.4, '#d8e8d0', .8) + '<rect x="612" y="395" width="76" height="40" fill="#e8c000"/>' + text(150, 520, 'pale', 's') + text(400, 520, 'bright all through', 's') + text(650, 520, 'heavy yellow layer', 's'))
+if __name__ == '__main__':
+    os.makedirs(sys.argv[1], exist_ok=True)
+    for k, v in o.items(): open(os.path.join(sys.argv[1], k + '.svg'), 'w').write(v)
+    print(len(o), 'drawn')

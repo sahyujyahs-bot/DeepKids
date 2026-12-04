@@ -4340,6 +4340,18 @@ function playerView() {
    <div class="row"><button class="btn soft" data-act="pstep" data-d="-1" ${P.i === 0 ? "disabled" : ""} aria-label="Previous step">${icon("back")}</button><button class="btn green wide" data-act="pdone">${x.ok ? "Next" : "Done! Next step"}${icon("next")}</button></div></section>`;
   return h;
 }
+// whether a chapter is in the family's plan, and the buttons that say so (or add it)
+function chapterPlanRow(u) {
+  const inPlan = everyUnit().some((z) => z.k === u.k) && plannedUnits(u.subj).some((z) => z.k === u.k),
+    // a DeepKids-track topic is in the plan through its units, which are what Today schedules
+    viaUnits =
+      !inPlan &&
+      u.board === "combined" &&
+      (u.c?.units || []).some((x) => plannedUnits(u.subj).some((z) => z.k === "unit|" + x.id));
+  return `<div class="row">${inPlan ? `<span class="pill completed" style="align-self:center">✓ ${isNextUp(u) ? "Next up" : "In the plan · no. " + qPos(u)} in ${SUBJ[u.subj]}</span>${isNextUp(u) ? "" : `<button class="btn sm" data-act="qnext" data-s="${u.subj}" data-k="${u.k}">Do this next</button>`}<button class="btn line sm" data-act="gotab" data-tab="week" data-seg="next" data-qs="${u.subj}">See the queue</button>` : viaUnits ? `<span class="pill completed" style="align-self:center">✓ In your plan, through its units</span><button class="btn line sm" data-act="gotab" data-tab="week" data-seg="next" data-qs="${u.subj}">See the queue</button>` : u.board === "unit" && !dkUnitOpen(u.c?.unit) ? `<span class="xs muted">🔒 On the DeepKids track</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to the plan")}</div>`;
+}
+const chapterLogRow = (u) =>
+  `<button class="btn line sm self-start" data-act="logk" data-k="${u.k}">Log a session today</button>${rank[statusOf(u.k)] < 2 ? `<button class="link xs self-start" data-act="status" data-k="${u.k}" data-s="completed">Already knows this? Mark it done</button>` : ""}`;
 function chapterPage() {
   const u = unitBy(ui.sheet.k);
   if (!u) return "";
@@ -4391,16 +4403,10 @@ function chapterPage() {
               plans: "Lesson plans",
               ...(resourcesFor(u).length ? { res: "Free resources" } : {}),
             };
-  const t = tabs[ui.ctab[u.k]] ? ui.ctab[u.k] : "overview",
-    inPlan = everyUnit().some((z) => z.k === u.k) && plannedUnits(u.subj).some((z) => z.k === u.k),
-    // a DeepKids-track topic is in the plan through its units, which are what Today schedules
-    viaUnits =
-      !inPlan &&
-      u.board === "combined" &&
-      (c?.units || []).some((x) => plannedUnits(u.subj).some((z) => z.k === "unit|" + x.id));
+  const t = tabs[ui.ctab[u.k]] ? ui.ctab[u.k] : "overview";
   let h = `<section class="chero ${subjClass(u.subj)}"><span class="eyebrow">${u.board === "gen" ? "DeepKids track · Level " + u.level : esc(u.book)}</span><h1>${esc(u.title)}</h1><span class="sticker ${cs} self-start">${STATUS[cs]}${cs === "learning" && done(u.k) ? ` · Part ${done(u.k)} of ${sessionsFor(u)}` : ""}</span><p>${c?.p ? `${c.p.days.length} parts · about ${c.p.day_mins} minutes each` : `${fmtHours(hoursFor(u))} hours in all · ${sessionsFor(u)} lesson days at ${fmtHours(hpdOf(u.subj))} h a day`}</p>${sblob(u.subj, "happy", "mascot sway")}</section>
    ${u.board === "gen" && !u.gen.reviewed ? `<p class="note">Written by Claude when a parent searched for it. Not yet reviewed by DeepKids.</p>` : ""}
-   <div class="row">${inPlan ? `<span class="pill completed" style="align-self:center">✓ ${isNextUp(u) ? "Next up" : "In the plan · no. " + qPos(u)} in ${SUBJ[u.subj]}</span>${isNextUp(u) ? "" : `<button class="btn sm" data-act="qnext" data-s="${u.subj}" data-k="${u.k}">Do this next</button>`}<button class="btn line sm" data-act="gotab" data-tab="week" data-seg="next" data-qs="${u.subj}">See the queue</button>` : viaUnits ? `<span class="pill completed" style="align-self:center">✓ In your plan, through its units</span><button class="btn line sm" data-act="gotab" data-tab="week" data-seg="next" data-qs="${u.subj}">See the queue</button>` : u.board === "unit" && !dkUnitOpen(u.c?.unit) ? `<span class="xs muted">🔒 On the DeepKids track</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to the plan")}</div>
+   ${chapterPlanRow(u)}
    
    ${
      Object.keys(tabs).length > 1
@@ -4424,7 +4430,7 @@ function chapterPage() {
       h += `<section class="card ${subjClass(u.subj)}"><span class="eyebrow">What to learn</span>${x.learn.map((l, i) => `<div class="idea"><span class="k">${i + 1}</span><p>${esc(l)}</p></div>`).join("")}</section>`;
     if (m === "books" && c?.x?.cur)
       h += `<section class="card" style="gap:0"><span class="eyebrow" style="margin-bottom:6px">Curated resources</span>${c.x.cur.map(([w, src, url, how]) => `<a class="res" href="${esc(url)}" target="_blank" rel="noopener"><span class="xs muted">${esc(src)} ↗</span><b>${esc(w)}</b></a>`).join("")}</section>`;
-    h += `<button class="btn line sm self-start" data-act="logk" data-k="${u.k}">Log a session today</button>${rank[cs] < 2 ? `<button class="link xs self-start" data-act="status" data-k="${u.k}" data-s="completed">Already knows this? Mark it done</button>` : ""}`;
+    h += chapterLogRow(u);
   }
   if (t === "plans") h += plansTab(u);
   if (c?.p) h += packTab(u, t) + combTab(u, t);
@@ -4474,11 +4480,138 @@ function chapterPage() {
     h += `<section class="card" style="gap:0">${[`${u.book}${chNo(u) ? ", " + chNo(u) : ""}`, ...(c.links || []), ...(c.read || [])].map((r) => `<div class="res"><b>${esc(r)}</b></div>`).join("")}</section>`;
   return h;
 }
+/* A board-track chapter with a daily plan (NCERT, NIOS, Cambridge) is one path, not a row of tabs: a short summary, the
+   parts in order with the next one open, then the extras. ui.ctab holds where the family is: "" the path, "p3" part 3, or
+   one of the extras (CHAPTER_MORE) */
+const boardPath = (u) => !!u?.c?.p && ["ncert", "cambridge", "nios"].includes(u.board);
+const CHAPTER_MORE = {
+  ws: "Worksheets",
+  lab: "Experiments and activities",
+  voices: "Other views",
+  vid: "Videos to watch together",
+  res: "More from other sites",
+};
+const partMins = (d) => d.steps.reduce((a, s) => a + s.mins, 0);
+// the first sentence of a text, and the rest of it
+const sentenceSplit = (t) => {
+  const m = /^(.{30,240}?[.!?])\s+([\s\S]*)$/.exec(String(t || ""));
+  return m ? [m[1], m[2]] : [String(t || ""), ""];
+};
+const chapterBack = (u, label) =>
+  `<button class="link cpback" data-act="ctab" data-k="${u.k}" data-t="">‹ ${esc(label)}</button>`;
+function chapterPathView(u) {
+  setSheetTitle(u.title);
+  const t = ui.ctab[u.k] || "";
+  if (/^p\d+$/.test(t)) return pathPart(u, +t.slice(1));
+  if (CHAPTER_MORE[t]) return pathMore(u, t);
+  return pathHome(u);
+}
+// how many parts are done, and which one is next
+function pathProgress(u) {
+  const n = u.c.p.days.length,
+    finished = rank[statusOf(u.k)] >= 2,
+    cur = finished ? n + 1 : Math.min(done(u.k) + 1, n);
+  return { n, finished, cur };
+}
+function pathHome(u) {
+  const P = u.c.p,
+    { n, finished, cur } = pathProgress(u),
+    [lead, rest] = sentenceSplit(P.summary),
+    goals = (P.goals || []).map((g) => g.replace(/^By the end your child can\s*/i, "")),
+    more =
+      (rest ? `<p class="sm">${esc(rest)}</p>` : "") +
+      (goals.length ? `<span class="eyebrow">Your child will learn to</span>${pkList(goals)}` : "") +
+      (P.words?.length
+        ? `<span class="eyebrow">Key words</span><div class="kv">${P.words.map(([w, m]) => `<span>${esc(w)}</span><b>${esc(m)}</b>`).join("")}</div>`
+        : "") +
+      (P.check?.length
+        ? `<span class="eyebrow">End-of-chapter check</span><ol class="sm">${P.check.map((c) => `<li>${esc(c.q)}</li>`).join("")}</ol>`
+        : ""),
+    V = u.c.vids || [],
+    T = u.c.tvids || [],
+    M = u.c.more || [],
+    U = u.c.units || [],
+    shelf = shelfFor(u),
+    extras = [
+      [
+        "📝",
+        "Worksheets",
+        `${(P.worksheets || []).length} to print or do on screen`,
+        "ws",
+        (P.worksheets || []).length,
+      ],
+      [
+        "🧪",
+        "Activities",
+        `${(P.experiments || []).length + (P.activities || []).length} to try`,
+        "lab",
+        (P.experiments || []).length + (P.activities || []).length,
+      ],
+      ["▶️", "Videos", `${V.length + T.length} to watch together`, "vid", V.length + T.length],
+      ["🗣️", "Other views", `${(P.voices || []).length} to read`, "voices", (P.voices || []).length],
+      [
+        "🔗",
+        "More from other sites",
+        `${resourcesFor(u).length + M.length} links`,
+        "res",
+        resourcesFor(u).length + M.length,
+      ],
+    ].filter((x) => x[4]),
+    node = (d) => {
+      const st = finished || d.n < cur ? "done" : d.n === cur ? "now" : "later";
+      return st === "now"
+        ? `<div class="cpn now" data-n="${d.n}"><b>Part ${d.n} · ${esc(d.title)}</b><small>${partMins(d)} min · next</small><p>${esc(d.goal)}</p><button class="btn big" data-act="ctab" data-k="${u.k}" data-t="p${d.n}">Start Part ${d.n}</button></div>`
+        : `<button class="cpn ${st}" data-n="${st === "done" ? "✓" : d.n}" data-act="ctab" data-k="${u.k}" data-t="p${d.n}"><b>${esc(d.title)}</b><small>Part ${d.n} · ${partMins(d)} min${st === "done" ? " · done" : ""}</small></button>`;
+    };
+  return `<div class="cp ${subjClass(u.subj)}"><header><span class="cpsub"><span class="cpchip">${SUBJ[u.subj]}</span>${esc(u.book)}</span><h1>${esc(u.title)}</h1>
+   <p class="cpabout">${esc(lead)}</p>${more ? `<details class="cpread"><summary>Read more</summary>${more}</details>` : ""}</header>
+   <section><h2>Your path · about ${P.day_mins} minutes a day</h2><div class="cpbar" role="img" aria-label="${finished ? n : cur - 1} of ${n} parts done">${P.days.map((d) => `<i class="${finished || d.n < cur ? "on" : ""}"></i>`).join("")}</div>
+   <div class="cppath">${P.days.map(node).join("")}<div class="cpn end" data-n="★"><b>Chapter done</b><small>${finished ? "Well done!" : `After all ${n} parts`}</small></div></div></section>
+   ${extras.length ? `<section><h2>Go further</h2><div class="cpextras">${extras.map(([e, t, sub, tab]) => `<button class="cpcard" data-act="ctab" data-k="${u.k}" data-t="${tab}"><span>${e}</span><b>${t}</b><small>${sub}</small></button>`).join("")}</div></section>` : ""}
+   ${shelf.length ? `<section class="card"><span class="eyebrow">From your shelf</span>${shelf.map((i) => `<div class="sm"><b>${esc(i.name)}</b>${i.note ? ` · <span class="muted">${esc(i.note)}</span>` : ""}</div>`).join("")}</section>` : ""}
+   ${U.length ? `<section class="card"><span class="eyebrow">Units: go deeper</span>${fxUnitBtns(U)}</section>` : ""}
+   ${topicOverview(u, true)}
+   <section class="cpend">${chapterPlanRow(u)}${chapterLogRow(u)}</section></div>`;
+}
+// one part: what we need, then its steps in order with the first sentence of each and the rest one tap away
+function pathPart(u, n) {
+  const d = pkDay(u, n),
+    { n: total, finished, cur } = pathProgress(u),
+    step = (s) => {
+      const [, lab] = PKIND[s.kind] || ["", "Step"],
+        [lead, rest] = sentenceSplit(s.do),
+        ref = s.ref ? pkRef(u, s.ref) : "";
+      return `<div class="cps"><span class="cpk">${lab} <em>${s.mins} min</em></span><h3>${esc(s.title)}</h3><p>${esc(lead.replace(/\bDay (\d+)\b/g, "Part $1"))}</p>${rest || ref ? `<details class="cpread"><summary>Show the full steps</summary>${fmtPts(rest)}${ref}</details>` : ""}</div>`;
+    };
+  return `<div class="cp ${subjClass(u.subj)}">${chapterBack(u, `All ${total} parts`)}<header><span class="cpsub"><span class="cpchip">Part ${d.n} of ${total}</span>${partMins(d)} minutes</span><h1>${esc(d.title)}</h1><p class="cpabout">${esc(d.goal)}</p></header>
+   ${d.need?.length ? `<div class="cpneed">${d.need.map((x) => `<span>${esc(x)}</span>`).join("")}</div>` : ""}
+   ${(d.prep || []).map((q) => `<p class="sm muted">Get ready (${esc(q.when)}): ${esc(q.task)}</p>`).join("")}
+   <div class="cpsteps">${d.steps.map(step).join("")}</div>
+   ${
+     d.n === cur
+       ? `<div class="cpfoot"><button class="btn big" data-act="partdone" data-k="${u.k}" data-n="${d.n}">✓ Done with Part ${d.n}</button></div>`
+       : `<p class="sm muted">${finished || d.n < cur ? "✓ Done" : `Comes after Part ${cur}`}</p>`
+   }</div>`;
+}
+// an extra: worksheets, activities, other views, videos or links from other sites
+function pathMore(u, t) {
+  const V = u.c.vids || [],
+    T = u.c.tvids || [],
+    M = u.c.more || [],
+    body =
+      t === "vid"
+        ? (V.length ? chapterVideos(V) : "") + (T.length ? topicVideos(T, !!V.length) : "")
+        : t === "res"
+          ? resTab(u) + (M.length ? moreFromOtherSites(M) : "")
+          : packTab(u, t);
+  return `<div class="cp ${subjClass(u.subj)}">${chapterBack(u, u.title)}<header><h1>${CHAPTER_MORE[t]}</h1></header>${body}</div>`;
+}
 // A topic page has two parts, said plainly: the topic's own lesson (short parts that cover the whole topic) first, then
 // the units that go deeper into single ideas
 function chapterView() {
   const u = unitBy(ui.sheet.k);
   if (u?.live) return liveView(u.live);
+  if (boardPath(u)) return chapterPathView(u);
   const U = u?.c?.units || [],
     M = u?.c?.more || [],
     V = u?.c?.vids || [],
@@ -4657,6 +4790,16 @@ Object.assign(ACT, {
     sfx(b.dataset.s === "mastered" ? "win" : "tick");
     toast(`Marked: ${b.textContent.trim()}`);
     commit();
+  },
+  partdone(b, e, a, k) {
+    const u = unitBy(k);
+    if (!u) return;
+    logSession(u, "free");
+    sfx("win");
+    toast(`Part ${b.dataset.n} done`);
+    ui.ctab[k] = "";
+    commit();
+    renderSheet(true);
   },
   logk(b, e, a, k) {
     const u = unitBy(k);
@@ -18255,6 +18398,9 @@ const aiError = (e, hint = "") =>
    AI spend. Settings → Plan and subscription is where a family sees its plan, pays, cancels and reads its payments. */
 const rupees = (paise) => "₹" + (paise / 100).toLocaleString("en-IN");
 const dayOf = (t) => fmt(iso(new Date(t)));
+const planName = (months) => (months === 1 ? "Monthly" : months === 12 ? "Yearly" : months + " months");
+// what a subscription costs, in a few words: "₹299 a month"
+const priceSay = (sub) => (sub.inr ? `${rupees(sub.inr * 100)} ${sub.months === 12 ? "a year" : "a month"}` : "");
 // the family's plan in a line: the free week, a subscription that renews, one that ends, or none
 function planSay(P) {
   const sub = P.subscription,
@@ -18263,8 +18409,10 @@ function planSay(P) {
     live = sub && ["active", "authenticated", "pending"].includes(sub.status);
   if (live && sub.cancel_at_period_end)
     return `Ends ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
-  if (live && sub.status === "active")
-    return `Renews ${dayOf(sub.current_end)}${sub.inr ? ` · ${rupees(sub.inr * 100)} ${sub.months === 12 ? "a year" : "a month"}` : ""}`;
+  if (live && sub.status === "active") return `Renews ${dayOf(sub.current_end)}${sub.inr ? ` · ${priceSay(sub)}` : ""}`;
+  // a plan switched to: it waits for the day the old one ends
+  if (live && sub.status === "authenticated" && sub.current_end)
+    return `${planName(sub.months)} starts ${dayOf(sub.current_end)}${sub.inr ? ` · ${priceSay(sub)}` : ""}`;
   if (live && days > 0)
     return `Free week ends ${dayOf(P.trial)}, then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
   if (P.until && new Date(P.until) > now) return `Member until ${dayOf(P.until)}`;
@@ -18284,12 +18432,19 @@ function billingView() {
     live = sub && ["active", "authenticated", "pending"].includes(sub.status),
     ending = live && sub.cancel_at_period_end,
     busy = ui.bill?.busy,
-    plans = P.prices
-      .map(
-        (p) =>
-          `<div class="row" style="justify-content:space-between"><span class="sm"><b>${p.months === 1 ? "Monthly" : p.months === 12 ? "Yearly" : p.months + " months"}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round((p.inr * 100) / p.months))} a month)</span>` : ""}</span><button class="btn sm" data-act="subscribe" data-m="${p.months}" ${busy ? "disabled" : ""}>${ending ? "Resume" : "Subscribe"}</button></div>`,
-      )
-      .join("");
+    planRow = (p, act, label) =>
+      `<div class="row" style="justify-content:space-between"><span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round((p.inr * 100) / p.months))} a month)</span>` : ""}</span><button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${label}</button></div>`,
+    plans = P.prices.map((p) => planRow(p, "subscribe", ending ? "Resume" : "Subscribe")).join(""),
+    longer = live && !ending ? P.prices.filter((p) => p.months > sub.months) : [],
+    switches = longer.map((p) => planRow(p, "switchplan", `Switch to ${planName(p.months).toLowerCase()}`)).join(""),
+    // a subscription started now is charged only when the free time ends; today Razorpay takes ₹5 to set up auto-pay and gives it back
+    free = Math.max(Date.parse(P.trial) || 0, Date.parse(P.until) || 0),
+    chargeNote =
+      !live || ending
+        ? free > Date.now() + 30 * 60000
+          ? `<p class="sm">₹5 now sets up auto-pay and is refunded. The full price is charged on ${dayOf(free)}, when your free time ends.</p>`
+          : ""
+        : "";
   const hist = (P.history || [])
     .map(
       (h) =>
@@ -18298,8 +18453,9 @@ function billingView() {
     .join("");
   return `<section class="card"><span class="eyebrow">Your plan</span><b class="h4">${esc(planSay(P))}</b>
     ${live && !ending ? `<button class="btn line sm self-start" data-act="cancelsub" ${busy ? "disabled" : ""}>Cancel subscription</button>` : ""}
-    ${live && !ending ? "" : `<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
-    <p class="xs muted">${live && !ending ? "It renews by itself until you cancel here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) until you cancel here, any time. In the free week you are charged only when it ends."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
+    ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free week"} ends. Until then you keep your current plan.</p>` : ""}
+    ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
+    <p class="xs muted">${live && !ending ? "It renews by itself until you cancel here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) until you cancel here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
   <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
 }
@@ -18878,6 +19034,9 @@ Object.assign(ACT, {
   },
   subscribe(b, e, a, k) {
     billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m));
+  },
+  switchplan(b, e, a, k) {
+    billingDo(() => window.DK_PLATFORM.switchPlan(+b.dataset.m));
   },
   cancelsub(b, e, a, k) {
     if (!confirm("Cancel your subscription? You keep everything you paid for until the period ends.")) return;
@@ -20011,6 +20170,14 @@ function renderSheetBody(top) {
   sheet.scrollTop = top ? 0 : y;
   requestAnimationFrame(initPads);
 }
+// replays the screen's entrance: cards rise in one after another, titles slide in, bars and stars fill
+function playEnter() {
+  const m = document.getElementById("main");
+  m.classList.remove("enter");
+  void m.offsetWidth;
+  m.classList.add("enter");
+  setTimeout(() => m.classList.remove("enter"), 1400);
+}
 const NAV = [
   ["today", "Today"],
   ["week", "Plan"],
@@ -20827,11 +20994,7 @@ document.getElementById("nav").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-tab]");
   if (!b) return;
   fxClose(); // on a big screen a unit sits beside this bar: choosing a section leaves the unit
-  const m = document.getElementById("main");
-  m.classList.remove("enter");
-  void m.offsetWidth;
-  m.classList.add("enter");
-  setTimeout(() => m.classList.remove("enter"), 700);
+  playEnter();
   if (tab !== b.dataset.tab) navPush();
   tab = b.dataset.tab;
   sfx("tap");
@@ -21380,4 +21543,5 @@ document.addEventListener("visibilitychange", trackVisibleTime);
 boot().then(() => {
   newUnitsFromLink();
   loadReady();
+  playEnter();
 });

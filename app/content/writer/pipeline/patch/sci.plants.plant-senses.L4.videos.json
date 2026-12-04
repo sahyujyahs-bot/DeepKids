@@ -1,0 +1,5 @@
+{"unit": "sci.plants.plant-senses.L4", "ops": [
+{"op":"set","path":"videos.0","value":{"title":"Phototropism Explained","channel":"Science Sauce","mins":4,"youtube":"HmHvWDeTt7Y","why":"To see how a shoot bends toward light, and why the bending happens."}},
+{"op":"set","path":"videos.1","value":{"title":"Why Do Touch-Me-Not (Mimosa Pudica) Leaves Close When Touched?","channel":"ScienceABC II","mins":4,"youtube":"sAXh1XYG8Bg","why":"To see why a touch-me-not folds its leaves within a second of being touched."}},
+{"op":"set","path":"videos.2","value":{"title":"Jagadish Chandra Bose | Pioneer of Wireless Science & Plant Intelligence","channel":"ParthivCore","mins":6,"youtube":"xrdfiuccvAU","why":"To hear how J. C. Bose, an Indian scientist, studied plant responses with his own instruments."}}
+]}
