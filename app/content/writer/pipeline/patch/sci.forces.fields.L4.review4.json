@@ -1,0 +1,10 @@
+{
+ "unit": "sci.forces.fields.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Most pushes and pulls need touch. You push a door with your hand, and a rope pulls a bucket. But nothing joins the falling spoon to the Earth, and nothing joins a steel clip to a magnet held above it. For hundreds of years this puzzled the best thinkers, and Isaac Newton himself called it absurd. The answer people built is called a field. Today you will test a magnet's pull across a gap, and then ask what fills that gap. If you have met magnet poles and field lines before, here you use them for a bigger question: does gravity work the same way?"
+  }
+ ]
+}

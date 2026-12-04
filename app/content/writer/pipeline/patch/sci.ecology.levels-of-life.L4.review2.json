@@ -1,0 +1,25 @@
+{
+ "unit": "sci.ecology.levels-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "One crow sits on a wire. Is the crow one living being, one of the town's crows, a neighbour of the mynas and the neem tree, a part of the town's air and water, or a part of all life on Earth? The crow is all five at once. In this lesson you learn the five levels that ecologists use: organism, population, community, ecosystem and biosphere. You find out who thought of each, and where each one's edges are hard to find. You also test whether a small world on a windowsill keeps its water to itself."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.context",
+   "value": "In this experiment you set up a small world in a tumbler and leave it for a day. You find out whether a tumbler with a living plant in the water keeps its water, or lets the water leave."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Long before the word 'ecosystem', Tamil poets of the Sangam age sorted the land into five tinai. Kurinji is the mountains. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neythal is the seashore. Paalai is the dry wasteland. Each is named after a flower that grows there. The old grammar book called the Tolkappiyam lists what belongs to each one. It names the trees, the birds, the animals, the water sources, the food, the work people do, the season and the time of day. A poet who named a bird had told the listener the whole landscape."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "In 2018 Yinon Bar-On, Rob Phillips and Ron Milo added up the best estimates for every group of living beings. Of all the weight of life on Earth, plants are about 82 parts in 100. Bacteria are about 13. All animals together are less than half of 1 part. All eight hundred crore humans are about one part in ten thousand. Now look only at mammals, the animals with hair who feed their young on milk. About 60 parts in 100 of all the mammal weight are farm animals such as cattle and pigs. About 36 are humans. About 4 are every wild mammal, from mice to whales."
+  }
+ ]
+}

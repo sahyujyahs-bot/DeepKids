@@ -251,7 +251,7 @@
        "f": "Ant",
        "b": "Eats sugar, crumbs, sweet fruit and dead insects.",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-00.jpg",
+        "src": "media/cards/animals-around-us-L1-g1-0-00.jpg",
         "credit": "stli_, CC BY, via iNaturalist"
        }
       },
@@ -259,7 +259,7 @@
        "f": "Crow",
        "b": "Eats almost anything: rice, fruit, insects and scraps.",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-01.jpg",
+        "src": "media/cards/animals-around-us-L1-g1-0-01.jpg",
         "credit": "avocat, CC BY, via iNaturalist"
        }
       },
@@ -267,7 +267,7 @@
        "f": "Pigeon",
        "b": "Eats grains and seeds.",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-02.jpg",
+        "src": "media/cards/animals-around-us-L1-g1-0-02.jpg",
         "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
        }
       },
@@ -275,7 +275,7 @@
        "f": "Gecko",
        "b": "Eats moths, mosquitoes and other small insects.",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-03.jpg",
+        "src": "media/cards/animals-around-us-L1-g1-0-03.jpg",
         "credit": "R K, CC BY, via iNaturalist"
        }
       },
@@ -283,7 +283,7 @@
        "f": "Cow",
        "b": "Eats grass, hay and vegetable peels.",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-04.jpg",
+        "src": "media/cards/animals-around-us-L1-g1-0-04.jpg",
         "credit": "Ashwin Srinivasan, CC BY, via iNaturalist"
        }
       },
@@ -291,7 +291,7 @@
        "f": "Butterfly",
        "b": "Sips sweet juice called nectar from flowers.",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-05.jpg",
+        "src": "media/cards/animals-around-us-L1-g1-0-05.jpg",
         "credit": "Ramesh Shenai, CC BY, via iNaturalist"
        }
       },
@@ -299,7 +299,7 @@
        "f": "Spider",
        "b": "Eats flies and other insects caught in the web.",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-06.jpg",
+        "src": "media/cards/animals-around-us-L1-g1-0-06.jpg",
         "credit": "kumarkv, CC BY, via iNaturalist"
        }
       },
@@ -315,11 +315,19 @@
      "items": [
       {
        "f": "A grain of sugar",
-       "b": "Ant, crow, and you."
+       "b": "Ant, crow, and you.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball of rice",
-       "b": "Crow, pigeon, ant, and you."
+       "b": "Crow, pigeon, ant, and you.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A moth",
@@ -339,11 +347,19 @@
       },
       {
        "f": "A bundle of grass",
-       "b": "Cow."
+       "b": "Cow.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A flower",
-       "b": "Butterfly, who sips the nectar inside."
+       "b": "Butterfly, who sips the nectar inside.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-05.jpg",
+        "credit": "Parth Kansara, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A fly",
@@ -355,23 +371,43 @@
       },
       {
        "f": "Wheat and bajra grains",
-       "b": "Pigeon. You eat them too, ground into flour."
+       "b": "Pigeon. You eat them too, ground into flour.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A banana peel",
-       "b": "Cow, crow and ants."
+       "b": "Cow, crow and ants.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A biscuit crumb",
-       "b": "Ant, crow, and you."
+       "b": "Ant, crow, and you.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cup of milk",
-       "b": "You. A calf drinks milk from her mother."
+       "b": "You. A calf drinks milk from her mother.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A piece of mango",
-       "b": "You, the crow and the ants."
+       "b": "You, the crow and the ants.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dead beetle",
@@ -379,15 +415,27 @@
       },
       {
        "f": "A plate of dosa",
-       "b": "You and the crow."
+       "b": "You and the crow.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vegetable peels",
-       "b": "Cow and crow."
+       "b": "Cow and crow.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of dal",
-       "b": "You and the crow."
+       "b": "You and the crow.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -477,7 +525,7 @@
        "f": "Ant",
        "b": "Hide: near a kitchen corner or a crack in the floor. Why: Ants live in cracks, close to crumbs.",
        "img": {
-        "src": "media/cards/animals-around-us-g2-0-00.jpg",
+        "src": "media/cards/animals-around-us-L1-g2-0-00.jpg",
         "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
        }
       },
@@ -485,7 +533,7 @@
        "f": "Gecko",
        "b": "Hide: behind a photo frame or a cupboard. Why: Geckos hide in dark gaps in the day.",
        "img": {
-        "src": "media/cards/animals-around-us-g2-0-01.jpg",
+        "src": "media/cards/animals-around-us-L1-g2-0-01.jpg",
         "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
        }
       },
@@ -493,7 +541,7 @@
        "f": "Spider",
        "b": "Hide: in a corner of a room, where your child can reach. Why: Spiders make webs in quiet corners where insects fly in.",
        "img": {
-        "src": "media/cards/animals-around-us-g2-0-02.jpg",
+        "src": "media/cards/animals-around-us-L1-g2-0-02.jpg",
         "credit": "Ram Dayal Vaishnav, CC BY, via iNaturalist"
        }
       },
@@ -505,7 +553,7 @@
        "f": "Mosquito",
        "b": "Hide: near a bucket or a plant pot saucer. Why: Mosquitoes lay eggs in still water.",
        "img": {
-        "src": "media/cards/animals-around-us-g2-0-04.jpg",
+        "src": "media/cards/animals-around-us-L1-g2-0-04.jpg",
         "credit": "Rodolfo Salinas Villarreal, CC BY, via iNaturalist"
        }
       },
@@ -513,7 +561,7 @@
        "f": "Cockroach",
        "b": "Hide: under the kitchen sink. Why: Cockroaches like dark, damp places near food.",
        "img": {
-        "src": "media/cards/animals-around-us-g2-0-05.jpg",
+        "src": "media/cards/animals-around-us-L1-g2-0-05.jpg",
         "credit": "sunnyjosef, CC BY, via iNaturalist"
        }
       },
@@ -537,7 +585,7 @@
        "f": "Squirrel",
        "b": "Hide: near a window with a tree outside. Why: Squirrels make nests of grass high in trees.",
        "img": {
-        "src": "media/cards/animals-around-us-g2-0-08.jpg",
+        "src": "media/cards/animals-around-us-L1-g2-0-08.jpg",
         "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
        }
       },

@@ -1,0 +1,289 @@
+{
+ "unit": "sci.forces.fields.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A magnet lifts a steel clip through the air, through paper and even through your finger. The Earth pulls a dropped lime with nothing joined to it at all, so how can one thing move another across a gap? You hold a clip in mid-air on a thread, test what gets in the way, and meet the idea of a field. After that you meet turtles who read the Earth's magnetism, and ripples of gravity that crossed 13 crore light years. Last comes the question of what a field really is."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.2",
+   "value": "I can say what a field is. It is a map of the pull: for each point in space, it tells which way and how hard a thing placed there would be pulled."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "The magnet is not alone. Rub a plastic comb on dry hair and hold the comb near scraps of paper. The scraps jump up to the comb before the comb touches them. That is the electric force. Now drop a lime. The Earth pulls the lime down, and no string joins them. That is gravity. Mass is the amount of matter in a thing. So three forces of everyday life cross empty-looking space. A magnet attracts only a few materials, such as iron and steel. Gravity attracts everything."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.context",
+   "value": "This card tests what can get in the way of a pull, and what does and does not get in the way hints at what carries the pull across the gap."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "In a total solar eclipse the Moon stands between the Sun and us. Gravity meters used then have shown no sign that the Moon blocks the Sun's pull."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.1",
+   "value": "In China, Shen Kuo wrote in about 1088 CE that a needle rubbed with lodestone points south. He also noticed that it points a little away from true south."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Michael Faraday, a bookbinder's apprentice in London who became a great experimenter, offered a new picture in the 1830s and 1840s. A magnet changes the space around itself. At every point near the magnet, the space carries a direction and a strength. A clip placed at that point feels a pull that way, that hard. Faraday called this condition of space a field. So the magnet does not reach out to the far clip. The magnet makes a field, and the clip meets the field where the clip is. Physicists use the word 'field' with confidence. Yet science has no final answer to what a field is made of, or whether it is made of anything."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.status",
+   "value": "defined"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.status",
+   "value": "defined"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.status",
+   "value": "debated"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A compass needle is a small magnet that is free to turn. Anywhere on Earth, the needle turns to line up with the Earth's magnetic field. This field is made about 3,000 kilometres under your feet, where liquid iron flows in the Earth's outer core. At the surface the field is weak, about a hundred times weaker than the field at the face of a fridge magnet. It is also restless. The north magnetic pole has been drifting from Canada towards Siberia by tens of kilometres a year. Old lava holds a record of the field. It shows that the field has flipped many times, north for south. The last full flip was about 7.7 lakh years ago."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In 2023 two scientists at the Indian Institute of Science in Bengaluru, Debanjan Pal and Attreyee Ghosh, proposed a cause. They say that hot, light rock rising under the ocean floor makes the Indian Ocean dip."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.who",
+   "value": "Many mathematicians of Faraday's time, such as Wilhelm Weber"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, people explained the lodestone's pull by a soul, a sympathy or an unseen cause. That fitted what they saw: the stone acted with nothing in between. In 1600 William Gilbert, in England, tested the stone with small needles and showed that the Earth itself is a magnet. In 1687 Newton's rule for gravity worked so well that most scientists accepted a pull across nothing, though Newton did not. In 1820 Hans Christian Ørsted saw an electric current turn a compass needle. Michael Faraday, who had little schooling and knew little mathematics, then spent years mapping the space around magnets and wires. He argued that the space itself is changed, and called this a field. Many trained mathematicians thought his lines too vague. James Clerk Maxwell took them seriously and turned them into equations in 1865. The equations predicted waves, and in the 1880s Heinrich Hertz made them. In 1895 Jagadish Chandra Bose, in Kolkata, made very short waves and sent them through walls. After that, the field could no longer be treated as only a drawing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.explanation",
+   "value": "The field is as real as a stone. It holds energy, pushes on things, and takes time to change. Einstein agreed, and treated the field as a real thing in its own right."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1",
+   "value": {
+    "text": "Heavy things bend the path of light that passes them.",
+    "evidence": "Astronomers photograph far galaxies whose light is bent into arcs and rings by a nearer, heavy galaxy. The shapes match what Einstein's theory says such a galaxy should do. The first test, in 1919, measured the small shift of stars seen near the Sun in an eclipse."
+   }
+  },
+  {
+   "op": "set",
+   "path": "agreed.3",
+   "value": {
+    "text": "The Moon's pull on the Earth is a little stronger on the near side than on the far side, and the difference lifts the sea.",
+    "evidence": "A harbour tide table for Mumbai lists two high tides a day, with times worked out from where the Moon is. The sums use the rule that gravity weakens with distance. The sea on the Moon's side is pulled a little harder than the Earth's middle, and the sea on the far side a little less. The Sun adds a smaller share."
+   }
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We call the space between things 'nothing' or 'a gap'. We speak as if only the things count, and the space between them is a blank that keeps them apart. In the test, the space near the magnet could be described point by point. What happened to the clip depended on the state of the place where the clip was."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The puzzle began as a gap: how can one thing act on another that it does not touch? The answer physics found was that the gap is not a blank. A field is there, with a state at every point, and the clip meets the field where the clip is. Followed further, the same idea says the clip and the magnet are themselves patterns in fields. So the line between a thing and the space around it becomes hard to draw. Some Upanishad teachers say that consciousness is the ground of everything. On that view every field and ripple arises from it, and the magnet, the gap and the one who watches are that ground in three forms. Most physicists do not take this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit still and hold one hand out, palm up. Look at the air just above your palm. Breathe out slowly. Now name, one at a time, what is passing through that small space. Light from the window. The pull of the Earth. The Earth's magnetic field. Radio waves carrying calls. After each one, take one slow breath. At the end, close your hand gently, and open it again."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "The best theory we have says that an electron is a ripple in a field that fills all of space. If that is right, the clip, the magnet and the gap between them are made of the same fields. The world is then less like separate things set in emptiness. It is more like one sheet of water with many ripples."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your heart makes a magnetic field and your whole body makes a gravity field. Both spread out past your skin, growing weaker and never quite reaching zero. So your skin is one edge among several that you could name. In this sense a faint part of you reaches the wall, the street and the Moon."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.context",
+   "value": "This shows that a change at one end takes time to reach the other, and that is how fields work. The news of a change travels and does not arrive at once."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.context",
+   "value": "Here you see why a pull weakens with distance. The same push or light is spread over a bigger area, and a bigger area means less on each part."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.context",
+   "value": "This problem uses the torch patch from the thinning-out activity: twice as far gives a patch four times bigger. So each square gets a quarter of the light."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "Take 9.8 newtons as the Earth's pull on one kilogram at the ground. Make a table for 1, 2, 3 and 4 times the distance from the Earth's centre. Each time the distance is multiplied by a number, divide the pull by that number times itself. What do you find?"
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Geologists carry very exact gravity meters over the land. The pull is a little stronger over dense rock and a little weaker over a hollow. So the meter can find ore and caves underground. The Geological Survey of India uses surveys of this kind."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Some fishers in Kerala and Tamil Nadu keep a compass on the boat. It works far from land because the Earth's field reaches over the sea. A steel tool box placed beside it can pull the needle off, so they keep it clear."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "At a building site, from a safe distance, watch a mason hold a thread with a small weight beside a wall. Notice that the thread hangs straight down, and the mason uses 'down' to check that the wall is upright."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.parent",
+   "value": "A strong fridge magnet or a round ferrite magnet may hold a clip across 1 to 3 centimetres. A thin bendy fridge magnet may reach only half a centimetre or less. Stand the ruler upright beside the clip and read it from the side. Do not mind small differences between the three tries."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "The result changes with the lid and the magnet. Both results are right. Steel pulls the magnet's field into itself, so less of it reaches the clip. A steel lid can also tug the magnet sideways and snap on to it, so hold the magnet firmly and keep your fingers clear."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "Away from steel, most arrows should point roughly the same way, though a phone inside a building can be out by 10 or 20 degrees. Near large steel things the needle often swings. Both results are right."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Time the fall from the first push to the last box, with a stopwatch or by counting frames in the phone video. Do it three times with 10 boxes, and three times with 20 boxes in a line."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Day 1. The child sits on a cushion with eyes covered. The helper turns the cushion gently round several times, in both directions, and stops it at a different place each time. The child points to where they think north is. The helper reads the compass and writes the error in degrees. Do 10 turns. Never let the child walk with their eyes covered."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "The error is how far the arm is from north, from 0 to 180 degrees. If a person has no sense of north, the average error comes to about 90 degrees. Stay seated: nobody walks around blind. Do not tell the child where north is. If the child knows which wall faces north, the test only measures memory. Stop if the child feels dizzy. Keep steel almirahs and magnets away from the compass. If you miss a day, do it the next day. Any three days work."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "The gap must be smaller than the distance at which the magnet loses the clip. The widest-gap test from the experiment tells you this. Small magnets are swallowing dangers: keep them from little ones, and call 112 first if one is swallowed. Keep magnets away from phones and bank cards."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.11",
+   "value": "The Earth's pull 6,371 kilometres up, one Earth radius above the ground: about 2.45 newtons on each kilogram."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.16",
+   "value": "The Earth's pull 12,742 kilometres up, one Earth width above the ground: about 1.1 newtons on each kilogram."
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "A magnet moves a steel pin lying at the bottom of a plastic tumbler of water, and nothing touches the pin. What does this show about the magnet's pull?",
+    "opts": [
+     "The water and the plastic are magnets too",
+     "The pull passes through plastic and water",
+     "The pull works only in air"
+    ],
+    "a": 1,
+    "why": "Most materials let a magnetic pull pass through them, so the pin moved. Plastic and water are not magnets. The pull does not need air.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A radio station switches off at noon. A signal it sent a moment before is already on its way to your house. What does this show about fields?",
+    "opts": [
+     "The signal vanishes when the station switches off",
+     "A ripple in a field goes on travelling after its source stops",
+     "The signal can only travel through air"
+    ],
+    "a": 1,
+    "why": "A ripple in a field is a thing in its own right. Light from stars that died long ago still reaches us. The ripple needs no air and no source still switched on.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8",
+   "value": {
+    "t": "mcq",
+    "p": "A mason hangs a thread with a weight beside a wall. Which force pulls the weight straight down?",
+    "opts": [
+     "The magnetic force",
+     "The electric force",
+     "Gravity"
+    ],
+    "a": 2,
+    "why": "Gravity pulls the weight towards the Earth's centre, which is straight down. The thread holds the weight up. Nothing magnetic or electric is acting.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2",
+   "value": {
+    "t": "truefalse",
+    "p": "Gravity is the one force that has already been fitted into quantum field theory.",
+    "a": false,
+    "why": "False. The magnetic, electric and other forces have been fitted into the theory. Gravity has not yet, and this is one of the biggest open problems in physics.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.1",
+   "value": {
+    "q": "Two magnets are held with the wrong ends facing. What do you feel? What is this called?",
+    "a": "They push each other apart. This is called repelling."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.5",
+   "value": {
+    "q": "What are the two ends of a magnet called, where its pull is strongest?",
+    "a": "The poles."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why did the dosa fall for the floor?",
+    "a": "It could not resist the pull."
+   }
+  },
+  {
+   "op": "set",
+   "path": "buy.5.plan",
+   "value": "Empty matchboxes with no matches inside stand on their narrow ends. Small blocks of wood or folded cards also work."
+  }
+ ]
+}

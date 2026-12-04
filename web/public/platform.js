@@ -74,7 +74,7 @@
       ${ready?`<button id="dkGoogle" class="dkgo">${GOOGLE}</button>`:`<p class="err">This site isn't connected to its database yet. Fill in web/public/config.js (see web/SETUP.md).</p>`}
       ${guestOver()?"":`<button id="dkGuest" class="dkguest">Continue without signing in</button>`}
       ${msg?`<p class="err">${msg}</p>`:""}
-      <small>We use your Google account only to sign you in. Your family's plans, progress and photos are private to you. Without signing in, your plan stays on this device only. By continuing you agree to the <a href="/terms.html" target="_blank" rel="noopener">Terms</a> and the <a href="/privacy.html" target="_blank" rel="noopener">Privacy page</a>.</small></div>
+      <small>We use your Google account only to sign you in. Your family's plans, progress and photos are private to you. Without signing in, your plan stays on this device only. By continuing you agree to the <a href="/terms" target="_blank" rel="noopener">Terms</a> and the <a href="/privacy" target="_blank" rel="noopener">Privacy page</a>.</small></div>
       <div class="show"><div class="swipe">${FEATS.map(([n,t,d,pts,tag])=>`<div class="slide"><div class="pic p-${n}">${n==="intro-iam"?`<div class="iamstage"><span class="iamfig"><img class="iamf on" src="/media/ui/iam.webp" alt=""><img class="iamf" data-f="glance" src="/media/ui/iam-glance.webp" alt=""><img class="iamf" data-f="read" src="/media/ui/iam-read.webp" alt=""><img class="iamblink" src="/media/ui/iam-blink.webp" alt=""></span></div>`:`<img src="/media/ui/${n}.jpg" alt="">`}${MOVE[n]||""}</div><div><b>${t}</b><p>${d}</p></div><div class="pts">${pts.map(([l,x])=>`<div><i>${l}</i>${x}</div>`).join("")}</div>${tag?`<span class="tag">${tag}</span>`:""}</div>`).join("")}</div>
       <div class="dots">${FEATS.map((f,i)=>`<i${i?"":' class="on"'}></i>`).join("")}</div></div></div></div>`;
     iamLife();
@@ -196,7 +196,7 @@
   function install(){Object.assign(caps,{db:makeDb(),user:makeUser(),sample:(AI===true||(AI&&plusOn()))?makeSample():null,assets:makeAssets(),request:makeRequest(),chats:makeChats(),downloads});
     window.claude=Object.freeze({use:async name=>caps[name]||null});
     window.DK_PLATFORM={name:"web",edits:makeEdits(),signOut:async()=>{await sb.auth.signOut();location.reload()},user:()=>session?.user||null,plus:()=>({...plus,on:plusOn(),member:memberOn()})};
-    if(plus.payments)Object.assign(window.DK_PLATFORM,{upgrade,subscribe,cancelSubscription,refreshPlus:plusStatus})}
+    if(plus.payments)Object.assign(window.DK_PLATFORM,{upgrade,subscribe,switchPlan,cancelSubscription,refreshPlus:plusStatus})}
 
   /* ---------- without signing in: the family's plan stays on this phone; no database, photos or AI ---------- */
   function installGuest(){Object.assign(caps,{db:null,user:null,sample:null,assets:null,request:null,chats:null,downloads});
@@ -221,8 +221,8 @@
   function razorpay(){return rzpLoad=rzpLoad||(window.Razorpay?Promise.resolve():load("https://checkout.razorpay.com/v1/checkout.js").catch(e=>{rzpLoad=null;throw e}))}
   /* Membership is a subscription that renews by itself (card or UPI AutoPay), like Netflix. Starting one in the free week charges
      nothing until the week ends. months = the plan; true when the family ends up subscribed. */
-  async function subscribe(months){
-    const ord=await fn("plus",{action:"subscribe",months});
+  async function subscribe(months,action="subscribe"){
+    const ord=await fn("plus",{action,months});
     await razorpay();
     /* the app's sheet is a modal dialog that would sit above Razorpay's window; close it (the app restores its state) */
     document.querySelectorAll("dialog[open]").forEach(d=>d.close());
@@ -232,6 +232,8 @@
         modal:{ondismiss:()=>fin(false)},
         handler:async r=>{try{await fn("plus",{action:"subscribe_verify",...r});await plusStatus();fin(!!plus.subscription&&plus.subscription.status!=="created")}catch(e){fin(false)}}});
       rzp.open()})}
+  /* from one plan to another (monthly to yearly): the new one starts the day the current period ends, and is paid for like a new subscription */
+  const switchPlan=months=>subscribe(months,"switch");
   async function cancelSubscription(){await fn("plus",{action:"cancel"});await plusStatus();return true}
   /* AI credits: a one-off pack; true when the family has credits */
   async function upgrade(){
@@ -249,7 +251,7 @@
     document.body.innerHTML=`<style>${css}.dkg .plan{justify-content:space-between}.dkg .plan small{font-weight:500;color:#5d5670}.dkg .out{background:none;border:0;color:#5d5670;text-decoration:underline;font-size:15px}</style><div class="dkg"><div class="box" style="text-align:center"><h1>Your free week is over</h1><p>Thank you for trying DeepKids Gurukul. To carry on, choose a plan. Everything your family did is saved and waits for you.</p>
       ${plus.prices.map((p,i)=>`<button class="plan" data-i="${i}"><span>${per(p)}${monthly(p)}</span><span>${inr(p.inr)}</span></button>`).join("")}
       ${plus.payments?"":`<p>Payments are not open yet. Please try again soon.</p>`}<p id="dkPayMsg" style="color:#c8402f"></p>
-      <p style="font-size:13px">Renews automatically (card or UPI AutoPay) until you cancel. You can cancel any time in Settings, then Plan and subscription. AI help (IAm, checking photos) is an extra you top up as you need it. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>
+      <p style="font-size:13px">Renews automatically (card or UPI AutoPay) until you cancel. You can cancel any time in Settings, then Plan and subscription. AI help (IAm, checking photos) is an extra you top up as you need it. <a href="/terms" target="_blank" rel="noopener">Terms</a> · <a href="/privacy" target="_blank" rel="noopener">Privacy</a></p>
       <button class="out" id="dkOut">Log out</button></div></div>`;
     $("#dkOut").onclick=async()=>{await sb.auth.signOut();location.reload()};
     document.querySelectorAll(".plan").forEach(b=>b.onclick=async()=>{b.disabled=true;let ok=false;
@@ -266,10 +268,17 @@
 
   /* ---------- load the app ---------- */
   function load(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=()=>rej(new Error("load "+src));document.head.appendChild(s)})}
+  // a lesson page links here as /?unit=<id>: keep the unit on this device (the Google sign-in drops the address) so Today can offer it
+  function keepLessonLink(){try{const q=new URLSearchParams(location.search),u=q.get("unit");if(!u)return;
+    if(/^[a-z0-9.-]{3,80}$/i.test(u))localStorage.setItem("dk-from-unit",u);
+    q.delete("unit");history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash)}catch(e){}}
   async function boot(){
+    keepLessonLink();
     // the content is the big download: start it now, while signing in happens. Its version changes only when the
     // lessons change, so after the first visit it comes from the phone's cache
-    const content=fetch("/data.json?v="+(window.DK_DATAV||window.DK_BUILD||"")).then(r=>{if(!r.ok)throw new Error("load data");return r.json()}).then(d=>{window.DK_DATA=d});content.catch(()=>{});
+    const v="?v="+(window.DK_DATAV||window.DK_BUILD||""),getJSON=u=>fetch(u+v).then(r=>{if(!r.ok)throw new Error("load data");return r.json()});
+    // the content comes in parts (the host refuses a file over 25 MB): data.json, and the lesson list in data-items-<n>.json
+    const content=Promise.all([getJSON("/data.json"),...Array.from({length:window.DK_ITEMPARTS||0},(_,n)=>getJSON("/data-items-"+n+".json"))]).then(([d,...parts])=>{d.items=parts.flat();window.DK_DATA=d});content.catch(()=>{});
     if(T){sb=T.supabase;session=T.session;uid=session.user.id}
     else{let wantGuest=false;try{wantGuest=localStorage.getItem("dk-guest")==="1"}catch(e){}
       if(ready){sb=window.supabase.createClient(C.supabaseUrl,C.supabaseAnonKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:"pkce"}});

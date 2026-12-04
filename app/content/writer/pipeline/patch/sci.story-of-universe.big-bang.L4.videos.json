@@ -1,0 +1,38 @@
+{
+ "unit": "sci.story-of-universe.big-bang.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The beginning of the universe, for beginners - Tom Whyntie",
+    "channel": "TED-Ed",
+    "mins": 4,
+    "youtube": "DmUiCweDic4",
+    "why": "To see the picture of space growing everywhere at once, with no centre and no outside, explained for beginners."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What is the Cosmic Microwave Background?",
+    "channel": "Fermilab",
+    "mins": 8,
+    "youtube": "AYFDN2DSVgc",
+    "why": "To hear how the faint glow left from the early universe was found, and what it tells us about its young days."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Great Minds of Astronomy: Cecilia Payne-Gaposchkin",
+    "channel": "SciShow Space",
+    "mins": 6,
+    "youtube": "I_qF-jTY2zY",
+    "why": "To hear the story of the student who found that stars are mostly hydrogen and helium, and whose work was doubted at first."
+   }
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "unit": "sci.forces.fields.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Your heart beats because electric charge moves through its muscle. Moving charge makes a magnetic field, so your heart has one. It is hundreds of thousands of times weaker than the Earth's field, and doctors can still measure it with very sensitive instruments. Sharks and rays go further. Around their snouts are small jelly-filled pores. With these they sense the faint electric field of a fish hidden under sand. Bumblebees can tell the electric field of a flower. A bee who has just visited leaves the flower's field changed, and the next bee can sense that."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "Brahmagupta worked at Bhillamala, in what is now Rajasthan. Scholars still argue about where Bhaskara the second was born. Many place his home near Patan in Maharashtra, some say Beed, and some older books name places in Karnataka."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Once a field can be made and measured, it can be put to work. A maglev train has no wheels on the track. Magnetic fields hold the train a small gap above the guideway, so there is no rolling friction. The maglev line in Shanghai has carried passengers at up to 431 kilometres per hour, until its speed was lowered in 2021. A hospital MRI scanner puts the body in a field about 30,000 times stronger than the Earth's. The hydrogen nuclei in the body's water line up with the field, and the machine reads their signals to draw the soft parts inside. A phone holds a sensor the size of a grain of rice that measures the Earth's field and turns the map to face the right way."
+  },
+  {
+   "op": "set",
+   "path": "terms.35.example",
+   "value": "The maglev line in Shanghai has carried passengers at up to 431 kilometres per hour, until its speed was lowered in 2021."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "Salvatore Bellini in Italy described magnet-following bacteria in 1963, but his reports went only to a few Italian universities and were not printed in a journal until 2009. Richard Blakemore found them again in 1975 and is usually given the credit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In 2023 two scientists at the Indian Institute of Science in Bengaluru, Debanjan Pal and Attreyee Ghosh, proposed a cause. Their computer models suggest that hot, light rock rising from deep under Africa and spreading beneath the Indian Ocean helps make the dip."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.who",
+   "value": "Eugene Podkletnov, in reports from 1992 and the mid-1990s"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Vaisheshika Sutra lists the movement of the needle towards the lodestone among effects of adrishta (the unseen).",
+    "Brahmagupta (628 CE) on the Earth's nature to attract, and Bhaskara II (about 1150 CE) on its power of attraction: paraphrases of Sanskrit texts, secondary sources agree."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "unit": "sci.forces.fields.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "A hospital MRI scanner is a very strong magnet, and a person lies inside its field. This is why a person with a pacemaker, and anyone with a loose steel object, must be checked before going near it."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "The gap must be smaller than the distance at which the magnet loses the clip. The widest-gap test from the experiment tells you this. Keep small magnets from little ones. If one is swallowed, call 112 first. Keep magnets well away from phones, cards and anyone with a pacemaker."
+  }
+ ]
+}

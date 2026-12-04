@@ -1,0 +1,51 @@
+{
+ "unit": "sci.forces.fields.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "Magnetoreception is the sensing of magnetic fields by a living being. Many animals and some bacteria have this sense. How most animals do it is still argued."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.q",
+   "value": "How do birds and sea turtles sense the Earth's magnetic field in their bodies?"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "The gap must be smaller than the distance at which the magnet loses the clip. The widest-gap test from the experiment tells you this. Small magnets are swallowing dangers: keep them from little ones, and call 112 first if one is swallowed. Keep magnets well away from phones, cards and anyone with a pacemaker."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "The molecule cryptochrome, taken from a robin's eye, responds to weak magnetic fields in the laboratory. Radio noise of certain frequencies confuses caged robins. That fits this idea, and it does not fit a simple crystal compass."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Clocks on navigation satellites run a little faster than clocks on the ground, because gravity is weaker up there. Satellites must correct for this. Without the correction, your map position would drift by kilometres in a day."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "A field is a physical thing or a mathematical tool, and its equations describe it fully. Nothing in those equations mentions awareness, and nothing needs it. The feeling that a filled space points to a deeper unity is a human response to a beautiful theory. It is not evidence."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.context",
+   "value": "This card tests which things can get in the way of a pull. What does and does not get in the way hints at what carries the pull."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Galaxy",
+    "meaning": "A huge family of billions of stars held together by gravity. Our own galaxy is called the Milky Way.",
+    "example": "On a very dark night, far from city lights, the pale band across the sky is our own galaxy seen from the inside.",
+    "art": "A pale band of stars across a dark sky, with a small hut under it."
+   }
+  }
+ ]
+}

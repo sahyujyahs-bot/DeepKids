@@ -1,0 +1,19 @@
+{
+ "unit": "sci.order-chaos.entropy.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "A black hole with the mass of the Sun would have somewhere between a billion billion and a hundred billion billion times the entropy of the Sun itself, depending on how the Sun's entropy is estimated."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Nagarjuna's 'Examination of Time' chapter and his rough date",
+    "The Buddha's last words as usually reported, the Tirukkural's chapter on impermanence, the Unmai Vilakkam on Nataraja's symbols, and the five acts",
+    "Not re-checked online (from memory, well documented): Loschmidt 1876 and Boltzmann 1877; Mach's and Ostwald's doubts; Clausius 1850 and 1865; Bose's 1924 rejection and Einstein's translation; Chennai desalination energy figure; the 2002 bead experiment; Eddington 1927; Lambert; Shannon, Jaynes and the von Neumann story; Schrodinger, Prigogine, England; infrared and visible photon ratio; human body 100 watts; Maxwell's demon 1867, Szilard, Brillouin, Landauer, Bennett; Toyabe and Sano and the 2012 Landauer measurement; Earman and Norton; Albert 2000; Penrose 1979, Carroll and Chen 2004, Barbour and others 2014; Carnot 1824 and power-station efficiency; the Nataraja statue at CERN in 2004; Poincare and Zermelo; Gough 1805; salt cooling water; Dyson 1979 and Krauss and Starkman 2000; the Ehrenfests' 1907 model; Russell 1903 essay; Boltzmann's gravestone and death in 1906 (formula on gravestone widely reported)."
+   ]
+  }
+ ]
+}

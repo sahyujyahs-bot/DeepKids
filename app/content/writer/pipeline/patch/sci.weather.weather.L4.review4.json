@@ -1,0 +1,15 @@
+{
+ "unit": "sci.weather.weather.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Now put the three measurements together. The Sun heats the ground, and the ground heats the humid air above it. That air rises. Higher up the pressure is lower, so the air spreads out and cools. Rising air with no cloud in it cools by about 1 degree for every 100 metres. That is faster than the 6.5 degrees per kilometre on the hill-town card. That number averages the real sky, where drops give back heat and some air sinks. Its water vapour stays the same, so its temperature drops towards its dew point. At the height where the two meet, vapour turns into tiny drops, and a cloud begins. That is why heaped clouds on a summer afternoon have flat bottoms, all at one height. The American weather scientist James Espy worked this out in the 1830s."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "Air has 9 grams of vapour per cubic metre. The limit is 9 at 10 degrees, 17 at 20. Dew point: ____."
+  }
+ ]
+}

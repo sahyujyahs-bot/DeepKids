@@ -1,0 +1,42 @@
+{
+ "unit": "sci.the-very-small.nucleus.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.17",
+   "value": "They published their explanation a few weeks later. Within a year, the war had begun, and scientists on both sides were racing to build a bomb. Frisch joined the work, first in Britain and then in America. Later Meitner was invited too. Her answer, as it is remembered, was short. 'I will have nothing to do with a bomb.'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "If a chain reaction is allowed to run away, the energy is released in an instant. In August 1945, two atomic bombs were dropped on the Japanese cities of Hiroshima and Nagasaki. By most estimates, between about 1.1 and 2.1 lakh people had died by the end of that year. Reactors cannot explode like a bomb. But they can fail. At Chernobyl in 1986 and at Fukushima in 2011, reactors released radioactive material, and lakhs of people had to leave their homes. Used fuel also stays dangerously radioactive for tens of thousands of years and must be stored with great care. Against this, reactors give steady electricity with almost no smoke and none of the gases that are heating the planet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "The earthquake and tsunami that led to the Fukushima accident left roughly 18,000 people dead or missing. Radiation from the damaged reactors has been officially linked to very few deaths. The stress of the hurried evacuation is thought to have cost roughly 2,000 lives."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "Some living beings withstand huge doses. The bacterium Deinococcus radiodurans survives about a thousand times the dose that would kill a person, by rebuilding her shattered DNA."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "At Oklo in Gabon, in Africa, a rich seam of uranium ore sustained natural chain reactions roughly 200 crore years ago. They went on and off for something like a hundred thousand years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "Apsara, at Trombay near Mumbai, started in 1956 and is usually called the first research reactor in Asia. Today the largest Indian reactors are at Kudankulam in Tamil Nadu."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Buddha's last words in the Mahaparinibbana Sutta (paraphrased). Commentarial explanation of the word pudgala."
+   ]
+  }
+ ]
+}

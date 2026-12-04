@@ -1,0 +1,38 @@
+{
+ "unit": "sci.weather.weather.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What is Evaporation",
+    "channel": "Little School",
+    "mins": 4,
+    "youtube": "uV9WDCCaKpk",
+    "why": "To see water leave a wet surface as vapour, the idea behind the Drying Race."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Up, Up & Away: Crash Course Kids #16.2",
+    "channel": "Crash Course Kids",
+    "mins": 4,
+    "youtube": "P-G0YkfgdbA",
+    "why": "To see why air pushes in every direction and what air pressure does as you climb."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "What Are Clouds Made Of?",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "DigBbR3FeP8",
+    "why": "To see how warm air carries water vapour up, cools, and turns into the tiny drops of a cloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "unit": "sci.evolution.human-origins.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "The big-toothed hominins are called Paranthropus. In the biggest-toothed kind, Paranthropus boisei, the back teeth could be as much as four times the area of yours."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "In 2016 Katherine Zink and Daniel Lieberman measured chewing. They worked out that eating more meat, and slicing meat and pounding roots with stone tools, cut the number of chews needed by about one sixth, with no fire at all."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "Suppose slicing and pounding food cut chewing time by one sixth. A chewing time of 6 hours becomes how many hours?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.3",
+   "value": "Madagascar lies beside Africa. Yet it seems to have been settled late, about 1,200 years ago by one estimate, largely by seafarers from Borneo, thousands of kilometres away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "People of Papua New Guinea and Aboriginal Australians carry more Denisovan DNA than anyone else, about 4 of every 100 parts of their DNA in some studies and up to 5 in others."
+  },
+  {
+   "op": "set",
+   "path": "terms.26.example",
+   "value": "People of Papua New Guinea carry about 4 of every 100 parts of their DNA from Denisovans, in some studies."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "At Patne in Maharashtra, pieces of ostrich eggshell with cut patterns were reported. One radiocarbon date gives about 25,000 years, and about 29,000 once corrected. Ostriches lived in India then."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not confirmed online, kept hedged or rounded in the text: Edakkal carving ages ('some may be several thousand years old'); Bhimbetka painting ages (text says uncertain); the Americas 'at least 15,000 years' and New Zealand about 750 years; Madagascar 'about 1,200 years ago by one estimate'.",
+    "Hedged, not settled: Cheddar Man's dark skin is a probability from DNA, and the spread of pale skin in Europe 'mostly in the last 8,000 years' is the usual account; chimpanzee DNA variety 'about twice' holds for central chimpanzees against humans in one genome study, other studies differ; Sri Lankan Homo sapiens bones put at about 38,000 years (some dates are younger); Denisovan share in Papuans is 1 to 5 percent depending on the study; Paranthropus tooth area is 'as much as four times' for the biggest-toothed kind; Zink and Lieberman one sixth is their estimate for meat plus processing.",
+    "Paraphrases to check by a person: the Rig Veda creation hymn, the Purananuru poem by Kaniyan Pungundranar, the ubuntu saying."
+   ]
+  }
+ ]
+}

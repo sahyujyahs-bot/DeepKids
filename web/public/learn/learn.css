@@ -1,0 +1,47 @@
+/* Public preview pages (/learn/...): the app's notebook look, one stylesheet for all of them */
+:root { --bg: #fcfcf8; --surface: #fff; --sunk: #f1f2f6; --ink: #1f2440; --muted: #646985; --rule: #dce0ea; --margin: #d7372b; --sun: #e8a317; --aqua: #0f6e6b; --peri: #5b4bb7; --night: #1e1436; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 "Mukta", system-ui, sans-serif; }
+a { color: var(--aqua); }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; max-width: 760px; margin: 0 auto; padding: 12px 18px; }
+.top .brand { font-weight: 700; color: var(--ink); text-decoration: none; display: flex; align-items: center; gap: 8px; }
+.top .brand img { width: 30px; height: 30px; }
+.btn { display: inline-block; padding: 11px 22px; border-radius: 999px; background: var(--margin); color: #fff; font-weight: 700; text-decoration: none; }
+.btn.sm { padding: 7px 16px; font-size: 15px; }
+main { max-width: 760px; margin: 0 auto; padding: 0 18px 56px; }
+.crumbs { font-size: 14px; color: var(--muted); margin: 6px 0 14px; }
+.crumbs a { color: var(--muted); }
+h1 { font: 400 clamp(28px, 6vw, 40px)/1.15 "Rozha One", Georgia, serif; margin: 0 0 8px; }
+h2 { font-size: 21px; margin: 0 0 8px; }
+h3 { font-size: 17px; margin: 0 0 2px; }
+.eyebrow { font-size: 14px; font-weight: 600; color: var(--muted); }
+.lead { font-size: 19px; }
+.hero { width: 100%; height: auto; border-radius: 16px; margin: 10px 0 4px; display: block; }
+section { margin-top: 30px; }
+.card { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 14px 18px; margin-top: 10px; }
+.card p { margin: 4px 0; }
+ul.pts { margin: 6px 0; padding-left: 22px; }
+.more { color: var(--muted); font-size: 15px; margin-top: 8px; }
+.story { border-left: 3px solid var(--margin); padding-left: 16px; margin-top: 8px; }
+.story p { margin: 8px 0; }
+.fade { position: relative; }
+.fade::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 70px; background: linear-gradient(transparent, var(--bg)); }
+.note { font-size: 14px; color: var(--muted); }
+.inside { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+.inside li { display: flex; gap: 10px; align-items: baseline; background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 9px 14px; }
+.inside .n { margin-left: auto; color: var(--muted); font-size: 14px; white-space: nowrap; }
+.inside li.shown { border-color: var(--aqua); }
+.cta { background: var(--night); color: #fff; border-radius: 18px; padding: 22px 20px; margin-top: 34px; text-align: center; }
+.cta h2 { color: #fff; }
+.cta p { margin: 6px 0 14px; color: #d9d4ea; }
+.levels a { display: inline-block; margin: 4px 8px 0 0; }
+.foot { margin-top: 40px; font-size: 14px; color: var(--muted); }
+.topic h2 { margin-top: 26px; }
+.topic ul { margin: 6px 0; padding-left: 22px; }
+.fig { margin: 10px 0 4px; }
+.fig .hero { margin: 0 0 4px; }
+.views { display: grid; gap: 10px; }
+@media (min-width: 640px) { .views { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); } }
+.open { border-left: 3px solid var(--sun); padding-left: 14px; }
+.qlist { padding-left: 24px; }
+.qlist li { margin: 6px 0; }

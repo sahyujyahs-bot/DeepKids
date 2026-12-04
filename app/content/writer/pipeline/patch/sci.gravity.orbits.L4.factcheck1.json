@@ -1,0 +1,30 @@
+{
+ "unit": "sci.gravity.orbits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.16",
+   "value": "'About eight kilometres every second, and you must be above the air. From here to Madurai in under a minute.'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "For about 2,000 years, astronomers in Greece, India and the Arab world built their models of the sky from circles. Circles seemed the perfect shape for the heavens. In 1609 Johannes Kepler broke with this. He had the best measurements of Mars ever made, taken over twenty years by Tycho Brahe and his helpers. His sister Sophia Brahe is known to have helped with some of his observations. No circle fitted them. An oval called an ellipse did. The Moon's path is an ellipse too. At its nearest the Moon is about 3,63,000 kilometres away, and at its farthest about 4,06,000. When it is near, it moves faster and looks a little larger."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "A full Moon at its very nearest can look up to about 14 per cent wider than a full Moon at its very farthest."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Aryabhata's comparison of beings on the round Earth with blossoms on a kadamba flower (Aryabhatiya, Gola section).",
+    "Kanada's statement that falling results from heaviness when conjunction is absent.",
+    "The Rig Veda hymn to Varuna that asks where the stars go by day (paraphrased, no verse number given).",
+    "Tao Te Ching line on returning (paraphrased)."
+   ]
+  }
+ ]
+}
