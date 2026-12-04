@@ -1,0 +1,15 @@
+{
+ "unit": "sci.forces.fields.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "Salvatore Bellini in Italy described magnet-following bacteria in 1963. His reports reached only a few Italian universities and were not printed until 2009. Richard Blakemore found them again in 1975 and is usually given the credit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In 2023 Debanjan Pal and Attreyee Ghosh of the Indian Institute of Science in Bengaluru proposed a cause. Their models say hot, light rock rises from deep under Africa and spreads under the Indian Ocean. This helps make the dip."
+  }
+ ]
+}

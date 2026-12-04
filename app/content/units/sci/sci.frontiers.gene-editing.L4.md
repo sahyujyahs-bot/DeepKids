@@ -66,7 +66,7 @@
 
 DNA is written with four chemical letters, which we call A, T, G and C. A rice plant has about 40 crore letters in one set of DNA. A human has about 300 crore. Cells read genes to build proteins, the molecules that do most of the work in a body. Change the letters of a gene, and the protein may change, and with the protein a trait such as colour, height or the ability to resist a disease. Most traits depend on many genes and also on food, weather and care. Scientists do not all agree on exactly what counts as one gene, so 'gene' is a working word without one final definition.
 - e.g. A change of one single letter in one gene is the difference between typical red blood cells and the curved cells of sickle cell disease.
-- e.g. The fragrance of basmati and of Kerala's Gandhakasala rice comes from a small gap in one gene.
+- e.g. The fragrance of basmati rice comes from a small gap in one gene. Kerala's Gandhakasala is a fragrant rice too.
 - e.g. Two mango trees with identical genes grow differently in Ratnagiri and in Salem, because soil and weather also shape a living being.
 ### Genes change by themselves in every generation · *defined*
 **Definition:** A mutation is a change in the letters of DNA. Mutations happen naturally when cells copy DNA, and from sunlight, heat and chemicals.
@@ -87,11 +87,11 @@ About 9,000 years ago, farmers in southern Mexico grew a wild grass called teosi
 ### Since the 1920s breeders have scrambled genes with radiation and chemicals, and nobody labels those foods · *defined*
 **Definition:** Mutation breeding means exposing seeds to radiation or to certain chemicals to cause many random mutations at once, and then picking out any useful plants.
 
-Natural mutations are rare, so breeders looked for a way to get more. In 1928 the American Lewis Stadler showed that X-rays cause mutations in barley and maize. Breeders began to expose seeds to X-rays or gamma rays and grow thousands of them. Most seedlings were worse, and a few were better. An international list now holds more than 3,000 crop varieties made this way. In India, the amber-grained wheat Sharbati Sonora was produced with gamma rays at the Indian Agricultural Research Institute in the 1960s. The Bhabha Atomic Research Centre in Mumbai has released dozens of such varieties of groundnut and pulses. These changes are random and number in the thousands in each seed. In most countries the resulting foods need no special approval or label.
+Natural mutations are rare, so breeders looked for a way to get more. In 1928 the American Lewis Stadler showed that X-rays cause mutations in barley and maize. Breeders began to expose seeds to X-rays or gamma rays and grow thousands of them. Most seedlings were worse, and a few were better. An international list now holds more than 3,000 crop varieties made this way. In India, the amber-grained wheat Sharbati Sonora was produced with gamma rays at the Indian Agricultural Research Institute in the 1960s. The Bhabha Atomic Research Centre in Mumbai has released dozens of such varieties of groundnut and pulses. These changes are random, and a single seed may carry hundreds or thousands of them. In most countries the resulting foods need no special approval or label.
 - e.g. The deep red grapefruits sold in many countries descend from buds treated with radiation in Texas.
 - e.g. The seeds are not radioactive. Radiation breaks the DNA and passes on, as a stone breaks a window without staying in the glass.
 - **Scientists who favour gene editing:** It makes little sense to regulate one planned change strictly and thousands of random changes not at all. The rules should look at the plant produced and not at the method.
-- **Groups cautious about new methods:** Mutation breeding has a record of about a hundred years of use. Newer tools have a short record and should earn trust in the same way, over time.
+- **Organic-farming and consumer groups, such as the Coalition for a GM-Free India:** Mutation breeding has a record of about a hundred years of use. Newer tools have a short record and should earn trust in the same way, over time.
 ### Nature moves genes between species too: a soil bacterium and the sweet potato · *defined*
 **Definition:** Some bacteria naturally insert pieces of their own DNA into the DNA of plants. Genes also pass between species of bacteria, and sometimes into animals.
 
@@ -102,7 +102,7 @@ For a long time biologists thought a gene could only pass from parent to young. 
 ### Genetic engineering began in 1973, when two scientists moved a gene from one bacterium to another · *defined*
 **Definition:** Genetic engineering means cutting a chosen gene out of one living being's DNA and joining it into another's, so that the second can make something new.
 
-Bacteria defend themselves against viruses with proteins that cut DNA at exact spots. Scientists learned to use these proteins as tools. In 1973 Stanley Cohen and Herbert Boyer in California cut a gene from one kind of bacterium and joined it into a small ring of DNA in another. The second bacterium read the new gene as if it were their own. The next year they did the same with a gene from a frog. This alarmed scientists themselves. In February 1975, about 140 of them met at Asilomar in California. They agreed on safety rules before going further, such as using weakened bacteria that cannot live outside a laboratory.
+Bacteria defend themselves against viruses with proteins that cut DNA at exact spots. Scientists learned to use these proteins as tools. In 1973 Stanley Cohen and Herbert Boyer in California cut a gene from one kind of bacterium and joined it into a small ring of DNA in another. The second bacterium read the new gene as if the gene were their own. The next year they did the same with a gene from a frog. This alarmed scientists themselves. In February 1975, about 140 of them met at Asilomar in California. They agreed on safety rules before going further, such as using weakened bacteria that cannot live outside a laboratory.
 - e.g. The first gene-altered plants, tobacco and petunia, were made in 1983 by several teams, including Mary-Dell Chilton's.
 - e.g. Critics note that the Asilomar meeting was nearly all scientists. Farmers, patients and the public were not in the room.
 ### Engineered microbes make medicines: the insulin story · *defined*
@@ -112,7 +112,7 @@ Insulin is a protein that lets the body use sugar. People with one kind of diabe
 - e.g. Most hard cheese in the world is set with an enzyme made by engineered microbes. Before this the enzyme came from the stomachs of calves.
 - e.g. The microbes stay in the factory tank. The insulin is purified, and the medicine contains no bacteria.
 - **Doctors and patients' groups:** Engineered insulin is purer, is the human form, and does not depend on animal glands. Few people object to this use.
-- **Groups campaigning on medicine prices:** The method is cheap, yet insulin stays costly in many countries because a few companies control it. A technology can work well and still not reach those who need it.
+- **Medicine-access campaigners, such as Médecins Sans Frontières:** The method is cheap, yet insulin stays costly in many countries because a few companies control it. A technology can work well and still not reach those who need it.
 ### The green glow of a jellyfish became a lamp for seeing inside living cells · *defined*
 **Definition:** Green fluorescent protein, or GFP, is a protein from a jellyfish that glows green under blue or ultraviolet light. Its gene can be joined to another gene, so that the glow shows where and when that gene is used.
 
@@ -120,7 +120,7 @@ In 1962 the Japanese scientist Osamu Shimomura purified the glowing protein of a
 - e.g. Scientists join the GFP gene to a gene they are studying. Wherever the cell uses that gene, the cell lights up, so they can watch a nerve grow or a cancer cell move.
 - e.g. No electricity is involved. The protein takes in blue light and gives out green light.
 ### Glowing fish: zebrafish from India's rivers, a jellyfish gene, and an argument about pets · *debated*
-**Definition:** A glowing zebrafish is a zebrafish whose DNA carries a gene for a fluorescent protein from a jellyfish or a sea anemone, so that the fish glows under blue light.
+**Definition:** A glowing zebrafish carries a gene from a jellyfish or a sea anemone. The gene makes a protein that glows, so the fish glows under blue light.
 
 Zebrafish are small striped fish native to rivers and paddy fields of India, Bangladesh and Nepal. Their eggs are see-through, so laboratories everywhere study them. In 1999 Zhiyuan Gong and his team in Singapore added the GFP gene to zebrafish eggs. The fish glowed green, and so did their young. Gong's aim was a fish who would light up when the water held a pollutant, as a living warning lamp. A company saw another use. From 2003 glowing zebrafish were sold in the United States as pets, the first gene-altered animals sold to the public. The fish seem as healthy as other zebrafish. Still, what would the fish choose?
 - e.g. The glow is inherited, so the company breeds the fish in the ordinary way. Buyers are forbidden by contract to breed and sell them.
@@ -141,7 +141,7 @@ Such crops are often called 'pest-proof'. 'Pest' is only our name for an animal 
 
 Cotton farmers in Maharashtra, Gujarat, Telangana and Tamil Nadu took up Bt cotton faster than almost any crop in history. In the first years, studies found fewer sprays against bollworms and higher harvests. Then things changed. By about 2015 the pink bollworm had become resistant to the Bt proteins across much of India. Other insects that Bt does not affect, such as whiteflies, multiplied. Spraying rose again. The seed is a hybrid, so its saved seed does not grow true, and farmers must buy it afresh each year. Researchers who look at the same twenty years still disagree about whether farmers gained overall.
 - e.g. A 2012 study by Jonas Kathage and Matin Qaim followed farm households for several years and reported harvests about a quarter higher and better incomes.
-- e.g. A 2020 review by Keshav Kranthi, former head of India's cotton research institute, and Glenn Stone found that by 2018 farmers were spending more on insect sprays than before Bt cotton arrived.
+- e.g. In 2020, Keshav Kranthi and Glenn Stone reviewed the records. Kranthi once led India's cotton research institute. They found that by 2018 farmers spent more on insect sprays than before Bt cotton arrived.
 - **Matin Qaim and many agricultural economists:** Bt cotton raised harvests and incomes and cut the use of the most poisonous sprays for about a decade. Its later troubles came from poor management, such as not planting the non-Bt border rows that slow resistance.
 - **Keshav Kranthi and Glenn Stone:** Much of the rise in harvests came from more fertiliser and irrigation in the same years. The benefit against bollworms was real and short. Farmers were left with costlier seed and more spraying.
 - **Farmers' unions and seed-sovereignty groups:** Whatever the harvest, farmers became dependent on bought seed each year and lost their own cotton varieties, including the native desi cottons that suited dry land.
@@ -154,7 +154,7 @@ Brinjal has grown in India for thousands of years, in more than two thousand loc
 - e.g. Too little vitamin A harms the eyesight of very many children in poor regions. Critics of golden rice say that greens, papaya, eggs and vitamin drops already solve this where families can get them.
 - **Ingo Potrykus, a maker of golden rice, and many scientists:** Safe crops that could prevent blindness and poisoning by sprays have been delayed for twenty years by fear. The delay itself has harmed children and farmers.
 - **Jairam Ramesh in 2010, and scientists such as Pushpa Bhargava:** The safety tests had been done by the company that would sell the seed. India is brinjal's home, and gene flow to local kinds could not be undone. Waiting for independent tests was the careful choice.
-- **Food-rights groups:** Hunger and poor diets come from poverty. A varied plate and fair wages address the cause, and one altered grain does not.
+- **Food-rights campaigners in India, such as the Alliance for Sustainable and Holistic Agriculture:** Hunger and poor diets come from poverty. A varied plate and fair wages address the cause, and one altered grain does not.
 ### CRISPR: a defence system of bacteria turned into a tool for editing any DNA · *defined*
 **Definition:** CRISPR-Cas9 is a tool taken from bacteria. A protein called Cas9 carries a short guide and cuts DNA at the place whose letters match the guide.
 
@@ -167,12 +167,12 @@ Bacteria keep short copies of the DNA of viruses that attacked them, and use the
 ### How Cas9 finds one place among billions of letters, and what happens after the cut · *defined*
 **Definition:** Cas9 carries a guide of about 20 letters and cuts the DNA where those 20 letters match. The cell then repairs the cut, and the repair makes the change.
 
-The guide is a short strand of RNA, a chemical cousin of DNA, 20 letters long. Cas9 slides along the DNA, opening it a little at a time, and tests for a match. Why 20? With 4 letters to choose from, there are more than a lakh crore different 20-letter sequences. That is far more than the 300 crore letters of human DNA. So a well-chosen guide usually matches only one place. When Cas9 cuts, the cell hurries to rejoin the ends. The repair often drops or adds a letter, which switches the gene off. If scientists supply a new piece of DNA, the cell may copy that in. Sometimes Cas9 cuts at a place that matches nearly but not fully. This is called an off-target cut.
+The guide is a short strand of RNA, a chemical cousin of DNA, 20 letters long. Cas9 slides along the DNA, opening it a little at a time, and tests for a match. Why 20? With 4 letters to choose from, there are more than a lakh crore different 20-letter sequences. That is far more than the 300 crore letters of human DNA. So a well-chosen guide usually matches only one place. This is a simplified picture. Real Cas9 also needs a short extra signal next to the place, which this lesson leaves out. When Cas9 cuts, the cell hurries to rejoin the ends. The repair often drops or adds a letter, which switches the gene off. If scientists supply a new piece of DNA, the cell may copy that in. Sometimes Cas9 cuts at a place that matches nearly but not fully. This is called an off-target cut.
 - e.g. In the Guide Length Test, a guide of 2 letters matches many places on a strip of 240 letters, and a guide of 5 letters usually matches one or none.
 - e.g. In 2016 David Liu's laboratory, with Alexis Komor, made a 'base editor' that changes a single letter without cutting through both strands of the DNA.
-- e.g. Before any edited cells are used in a patient, laboratories read their DNA to look for off-target cuts.
+- e.g. Before edited cells are used in a patient, laboratories read their DNA to look for off-target cuts. No check is perfect.
 ### Edited or genetically modified? The difference, and why countries write different rules · *debated*
-**Definition:** A transgenic or 'GM' plant carries a gene added from another species. A gene-edited plant has had letters of its own DNA changed, with nothing foreign left behind.
+**Definition:** A transgenic or 'GM' plant carries a gene added from another species. A gene-edited plant has had some letters of the plant's own DNA changed, with nothing foreign left behind.
 
 Bt cotton holds a gene from a bacterium. A gene-edited rice has only had a few of its own letters changed or removed, as a natural mutation might do. Should the law treat them alike? Countries disagree. In 2018 Europe's highest court ruled that edited crops fall under the strict GM rules. Japan and the United States regulate them lightly. In 2022 India exempted edited plants that carry no foreign DNA from the GM rules. In May 2025 India announced its first two gene-edited rice varieties, developed at public institutes in Hyderabad and Delhi. The government said they give more grain and need less water. Critics asked for the safety data to be made public.
 - e.g. A tomato edited to hold more of a calming natural substance has been sold in Japan since 2021.
@@ -198,9 +198,9 @@ Editing a patient's blood cells affects one person, who has agreed to it. Editin
 - **Most scientific academies, in statements from 2015 onwards:** Inheritable editing is not yet safe enough and should not be done now. It might be considered one day for serious diseases, if safety is proved and society broadly agrees.
 - **Disability-rights writers such as Rosemarie Garland-Thomson, and many deaf people and people with dwarfism:** Who decides which bodies need correcting? Many lives that others call defective are good lives. Editing them out would tell people living now that they should not exist.
 - **Philosophers such as Julian Savulescu:** If parents can safely spare a child a serious disease, they have a duty to do so. Refusing a safe treatment is also a choice with victims.
-- **People worried about fairness:** If only rich families can buy edits, inequality could be written into DNA and inherited.
+- **Social scientists who study inequality in health:** If only rich families can buy edits, inequality could be written into DNA and inherited.
 ### Gene drives: an edit designed to spread through a whole wild species · *debated*
-**Definition:** A gene drive is a genetic change built so that nearly all of an animal's young inherit it, in place of the usual half. It could spread through a wild population within some dozens of generations.
+**Definition:** A gene drive is a genetic change built so that nearly all of an animal's young inherit the change, in place of the usual half. It could spread through a wild population within some dozens of generations.
 
 Usually a gene from one parent reaches about half the young. In 2003 Austin Burt in London proposed building genes that copy themselves onto the partner chromosome, so that nearly all the young inherit them. With CRISPR this became possible. In 2014 Kevin Esvelt described how, and in the same paper he urged that no such animal be released without public discussion first. The main target is the mosquito who carries malaria, a disease that kills about six lakh people a year, most of them African children. In 2018 Andrea Crisanti's team released a drive into cages of mosquitoes. Within about a dozen generations the caged mosquitoes laid no eggs. No gene drive has been released in the wild.
 - e.g. A released drive would not stop at a village boundary or a national border. Mosquitoes fly, and so one country's decision becomes everyone's.
@@ -208,7 +208,7 @@ Usually a gene from one parent reaches about half the young. In 2003 Austin Burt
 - **Target Malaria, a research group working in several African countries:** Nets and medicines have stalled, and children are dying now. Removing a few of the roughly 3,500 kinds of mosquito would save lakhs of lives a year. The work is done with African scientists and village meetings.
 - **Kevin Esvelt, who invented the method:** A drive is a decision for a whole shared ecosystem. Scientists have no right to make it alone, and every step should be public before it is taken.
 - **The African Centre for Biodiversity and several conservation groups:** Villagers cannot truly consent to something this new, and a species has its own place in the living world. A mistake could not be called back.
-- **A view from the mosquito's side:** The mosquito is also infected by the malaria parasite and gains nothing from carrying the parasite. A drive that made mosquitoes resist the parasite, without removing the mosquitoes, would harm fewer beings.
+- **A view from the mosquito's side:** The mosquito is also infected by the malaria parasite, and may be harmed by it. A drive that made mosquitoes resist the parasite, without removing the mosquitoes, would harm fewer beings.
 ### Editing farm animals and pigs for organs: what is gained, and what the animals bear · *debated*
 **Definition:** Gene editing is being used to make farm animals resist disease or tolerate heat, and to make pigs whose organs a human body may accept.
 
@@ -228,7 +228,7 @@ A farmer who saves seed owns the next crop. A patented seed must be bought each 
 - **Seed and biotechnology companies:** Developing a new variety costs a great deal. Without patents nobody would invest, and farmers would have fewer choices.
 - **Vandana Shiva and seed-sovereignty movements:** Seed is a commons built by farmers over thousands of years. To patent a small change to it is to take what was freely given, and it makes farmers into customers.
 - **Scientists at public institutes, such as those who made India's edited rice:** The tools are not the problem. If public institutes do the work and release the seed without royalty, editing can serve small farmers.
-- **People who are seldom asked:** Adivasi communities, women seed keepers, farm labourers, future generations and the other species in the field bear the results and are rarely at the table.
+- **Adivasi communities, women seed keepers and farm labourers, who are seldom asked:** They, and future generations and the other species in the field, bear the results and are rarely at the table.
 
 ## Mostly agreed
 - Eating the DNA of a gene-altered food does not put that DNA into your own cells. *How we know:* Every meal contains the DNA of whatever was eaten, whether rice, fish or brinjal, amounting to about a gram a day. Digestion breaks nearly all of it into single letters before anything is absorbed. Decades of feeding studies have found no gene from food, altered or not, taking up work in the eater's DNA.
@@ -258,10 +258,10 @@ You have tested how an editing tool finds one place in a long line of letters, a
 *Evidence:* The same paper guide was slid along both strips and matched wherever its letters lined up. The count of matches depended only on the length of the guide. The name written at the top of the strip made no difference.
 
 - *who am i:* Your DNA uses the same four letters as a rice plant, a zebrafish and a soil bacterium, and many of your genes have close matches in theirs. You are one reading of a script that every living being shares. So when you ask who you are, part of the answer is written in a language you did not invent and do not own.
-- *what is life:* Life keeps rewriting itself, through mutation, through bees carrying pollen, through bacteria passing genes along. Living beings have been exchanging and changing instructions for as long as there has been life. Human editing is one more hand in a very old process, and the first that can foresee and choose.
+- *what is life:* Life keeps rewriting itself, through mutation, through bees carrying pollen, through bacteria passing genes along. Living beings have been exchanging and changing instructions for as long as there has been life. Human editing is one more hand in a very old process. It is a hand that can aim, and so it must answer for where it aims.
 - *what is this world:* A change to one being's genes can pass into a field, a river and the generations after. The world is joined closely enough that an edit in one place does not stay there. So the power to edit comes with the question of who else is touched by it.
 
-The science shows one script running through all life, which is why a gene can cross from a jellyfish to a fish. It also shows that a change made in one being can travel on to others and to their descendants. So the sense of being a separate kind, or a separate owner of one's genes, does not match what the letters show. Consciousness is the ground from which every living being arises, and the shared script is one sign in the material world that life is of one family. Many scientists accept the shared script and see nothing more in it, and their view is given below.
+The science shows one script running through all life, which is why a gene can cross from a jellyfish to a fish. It also shows that a change made in one being can travel on to others and to their descendants. So the sense of being a separate kind, or a separate owner of one's genes, does not match what the letters show. Some Indian traditions of oneness go further. They say that awareness is the ground from which every living being arises, and they would read the shared script as one sign that life is of one family. Many scientists accept the shared script and see nothing more in it, and their view is given below.
 
 - **Isha Upanishad, in its opening teaching:** All that moves in this moving world is filled with one presence. Enjoy what is given by letting go, and do not grasp at what belongs to another. (The lesson finds the same letters in every living being and then asks who may own a seed. The teaching joins the same two points: what is shared by all cannot be simply seized by one.)
 - **Tattvartha Sutra of Umasvati, a Jain text accepted by all Jain traditions:** Living beings exist to support one another. Each life is bound up with the lives of others, and to harm another is to harm that web. (A gene drive released in one village could reach a whole species and the birds and bats who eat them. The science of the lesson shows how real that web of support is.)
@@ -304,9 +304,9 @@ A young woman in a cotton sari stopped at the table and picked up the white brin
 
 Thangam had learned about this. 'With the protein that cuts?'
 
-'With that. Rice has about forty crore letters. There is one gene where, if I change a few letters, the plant holds on to its water better in a dry year. I send in a guide twenty letters long. It finds that one place and no other. The next season, the seed is ready.'
+'With that. Rice has about forty crore letters. There is one gene where, if I change a few letters, the plant holds on to its water better in a dry year. I send in a guide twenty letters long. It finds that one place and no other. A few seasons later, the seed is ready.'
 
-'One season,' said Devaki ammal. 'My salt-water rice took my family two hundred years.'
+'A few seasons,' said Devaki ammal. 'My salt-water rice took my family two hundred years.'
 
 'And the sea is rising faster than that, chitti. The farmers at Kuttanad cannot wait two hundred years.'
 
@@ -409,7 +409,7 @@ Devaki ammal tore a square of paper, wrote nothing on it, and twisted seven seed
 ### e2 · The Copying Chain: how do changes pile up? (30 min)
 - **question:** When a strip of letters is copied again and again, how many slips appear, and does hurrying change the number?
 - **predict:** Before you start, guess. How many slips will a careful copy of 100 letters have, and how many will a hurried copy have? Say why you think so.
-- **fair test:** The same 100-letter strip is the original every time. The copier is changed in a chain: person 1 copies the original, person 2 copies person 1's copy, and the chain goes on. Each copy is made at the same steady speed, one row a minute. Then the chain is repeated at a hurried speed, half a minute a row. Slips are counted by laying each copy beside the original, letter by letter. One chain is a hint, so do each chain twice if you have time.
+- **fair test:** The same 100-letter strip is the original every time. The copier is changed in a chain: person 1 copies the original, person 2 copies person 1's copy, and the chain goes on. Each copy is made at the same steady speed, one row every 30 seconds. Then the chain is repeated at a hurried speed, one row every 15 seconds. Slips are counted by laying each copy beside the original, letter by letter. One chain is a hint, so do each chain twice if you have time.
 - **record:** Fill in the table for the careful chain and the hurried chain. Draw a graph of slips against the copy number for each chain. Then write one sentence each for what you think, what you saw and why.
 - **results table:** Copy (1 to 4) | Slips against the original, careful copying | Slips against the original, hurried copying
 - **s1 (8 min)**  
@@ -418,14 +418,14 @@ Devaki ammal tore a square of paper, wrote nothing on it, and twisted seven seed
   *Child mode:* Write the original strip of 100 letters.
   - Note: This takes about 6 to 8 minutes. Use a ruler to keep the rows tidy.
 - **s2 (10 min)**  
-  *Parent does:* Careful chain. Person 1 copies the original, one row a minute. Person 2 copies person 1's copy, one row a minute, without looking at the original. Person 1 then copies person 2's copy. Make 4 copies in all, passing them on. Lay each copy beside the original and circle every slip. Count and write the slips for each copy.  
+  *Parent does:* Careful chain. Person 1 copies the original, one row every 30 seconds. Person 2 copies person 1's copy, one row every 30 seconds, without looking at the original. Person 1 then copies person 2's copy. Make 4 copies in all, passing them on. Lay each copy beside the original and circle every slip. Count and write the slips for each copy.  
   *Parent says:* Copy carefully. We will count the slips.  
-  *Child mode:* Copy the strip, one row a minute. Pass the copy on. Count the slips.
+  *Child mode:* Copy the strip, one row every 30 seconds. Pass the copy on. Count the slips.
   - Ask: Did the number of slips grow along the chain? (good: Usually yes, because a slip in one copy is copied into the next, and new slips are added.)
 - **s3 (7 min)**  
-  *Parent does:* Hurried chain. Start again from the original and make 4 new copies in a chain, but copy a row in half a minute. Count the slips for each copy against the original. Write them in the table.  
+  *Parent does:* Hurried chain. Start again from the original and make 4 new copies in a chain, but copy a row in 15 seconds. Count the slips for each copy against the original. Write them in the table.  
   *Parent says:* Hurry this time. Do you think there will be more slips?  
-  *Child mode:* Copy faster, half a minute a row. Count the slips.
+  *Child mode:* Copy faster, 15 seconds a row. Count the slips.
   - Ask: Did hurrying make more slips? (good: Usually yes, but a few people copy very accurately even when they hurry.)
 - **s4 (5 min)**  
   *Parent does:* Draw a graph with the copy number across and the slips up, with two lines. Talk about what the chain shows. Real cells copy DNA with far fewer slips, and also have proofreading. A human baby is still born with a few dozen changes that neither parent has.  
@@ -589,12 +589,12 @@ Devaki ammal tore a square of paper, wrote nothing on it, and twisted seven seed
    **Answer:** To carry a guide and cut DNA where the letters match. *Why:* Cas9 slides along DNA with a guide, and cuts where the guide matches. The cell then repairs the cut.
 8. (write) Name one benefit and one problem of Bt cotton for farmers in India.  
    **Answer:** A benefit: fewer sprays against bollworms and higher harvests in the first years. A problem: the pink bollworm became resistant, other insects multiplied, and farmers must buy seed each year.. *Why:* Studies disagree about whether farmers gained overall, so both sides matter.
-9. (count) A 3-letter guide matches 4 places. Each added letter cuts matches to a quarter. How many places for 4 letters?  
-   **Answer:** 1. *Why:* 4 ÷ 4 = 1. So about one place.
+9. (count) A farmer buys patented seed for ₹800 each season. How much does she spend on seed over 5 seasons?  
+   **Answer:** 4000. *Why:* 5 × 800 = 4,000 rupees. A farmer who saves seed of an ordinary variety pays this only once, which is why the question of who may save seed matters.
 10. (draw) Draw a strip of 12 letters. Circle the match of a 3-letter guide, and show where Cas9 would cut.  
    **Answer:** A row of 12 letters. A 3-letter guide circled where it matches in order. A short line or scissors in the middle of the circled match.. *Why:* A guide matches a short run of letters, and the cut is made at the match.
-11. (truefalse) An edit made in a patient's blood cells is passed on to the patient's children.  
-   **Answer:** False. *Why:* False. A somatic edit ends with one person. Only a germline edit is inherited.
+11. (truefalse) Gene editing as a tool was taken from a defence system that bacteria use against viruses.  
+   **Answer:** True. *Why:* True. Bacteria keep pieces of the DNA of past viruses and use them to find and cut the same virus later. Scientists learned to give Cas9 any guide they chose.
 12. (mcq) Which people were mostly absent from the 1975 Asilomar meeting on safety rules?  
    Options: Scientists / Farmers, patients and the public / Doctors only  
    **Answer:** Farmers, patients and the public. *Why:* About 140 people met, nearly all scientists. Critics note that farmers, patients and the public were not in the room.
@@ -621,28 +621,28 @@ Devaki ammal tore a square of paper, wrote nothing on it, and twisted seven seed
 7. (mcq) What did India's 2001 farmers' rights law allow?  
    Options: Only buying seed each season / Selling any seed under any brand / Saving, sharing and exchanging seed, but not selling by brand  
    **Answer:** Saving, sharing and exchanging seed, but not selling by brand. *Why:* The law lets farmers keep their seed traditions, with limits on selling a registered variety under its brand.
-8. (truefalse) Studies agree that Bt cotton left every Indian farmer better off.  
-   **Answer:** False. *Why:* False. A 2012 study reported higher harvests and incomes, and a 2020 review found farmers spending more on sprays than before. Researchers still disagree.
+8. (truefalse) Bangladesh approved Bt brinjal in 2013, and farmers there grow it.  
+   **Answer:** True. *Why:* True. India held public hearings in 2010 and stopped the release, and Bangladesh went ahead. Neighbouring countries have made different choices about the same crop.
 9. (count) A strip has 240 places. A 2-letter guide should match about 1 in 16. About how many matches?  
    **Answer:** 15. *Why:* 240 ÷ 16 = 15. The Guide Length Test gives numbers near 15, with some luck either way.
 10. (draw) Draw how GFP lights a cell: a gene joined to GFP, the cell using the gene, and a green glow.  
    **Answer:** A cell with a gene joined to a GFP gene. An arrow to the cell using the gene. Green glow where the gene is used.. *Why:* The glow marks where and when the studied gene is used.
 11. (perspective) Should edited crops be regulated like gene-altered crops with added genes?  
    **Answer:** Answers vary. A strong answer weighs whether the method or the result should be judged, and asks who tests safety and who is left out. Critics asked for safety data to be made public.. *Why:* Both views are serious. Countries disagree, and it is hard to tell a small edit from a natural mutation by testing.
-12. (mcq) Why do most experts say inheritable human editing must not be done now?  
-   Options: It is always impossible / The person cannot consent, the change passes on, and safer ways exist / It is too cheap  
-   **Answer:** The person cannot consent, the change passes on, and safer ways exist. *Why:* An embryo cannot agree, and a mistake would pass to all descendants. Some experts want a fixed ban, and others want strict rules, and they disagree.
+12. (mcq) Why did scientists around the world condemn the 2018 edited twins?  
+   Options: Twins cannot be edited / The edits were flawed and the parents were not told enough / The babies were born too early  
+   **Answer:** The edits were flawed and the parents were not told enough. *Why:* The edits were incomplete, the benefit was doubtful, safer ways to avoid HIV existed, and the parents had not been properly informed. Most experts say inheritable editing must wait.
 13. (truefalse) Eating the DNA of a gene-altered food puts that DNA into your own cells.  
    **Answer:** False. *Why:* False. Digestion breaks nearly all DNA into single letters before anything is absorbed, whether it came from rice, fish or brinjal.
 14. (write) Why is an off-target cut a worry? How could a laboratory check?  
    **Answer:** A cut at a nearly matching place could spoil a gene that was fine. A laboratory can read the DNA of edited cells and look for cuts at other places.. *Why:* Careful checking is how scientists find mistakes before cells are used in a patient.
-15. (mcq) A baby is born with a few dozen new mutations that neither parent has. What does this tell us?  
-   Options: Genes change by themselves in every generation / Genes never change in nature / Babies are edited before birth  
-   **Answer:** Genes change by themselves in every generation. *Why:* Copying DNA is very accurate and not perfect. Most of the changes do nothing noticeable.
+15. (mcq) Why do doctors prefer insulin made by engineered bacteria or yeast to insulin from pig glands?  
+   Options: It is the human form, and it is purer / It is cheaper in every country / It has no protein in it  
+   **Answer:** It is the human form, and it is purer. *Why:* Engineered insulin is the human form and is purer. Few people object to this use, though a few companies control the price, so insulin is still costly in many places.
 ### Faulty claims and open questions (challenge) (challenge, 15 questions)
-1. (mcq) A video says, 'Nature never changes genes. Only scientists do.' What is wrong?  
-   Options: Nothing, it is true / Scientists never change genes / Mutations and gene transfers happen naturally all the time  
-   **Answer:** Mutations and gene transfers happen naturally all the time. *Why:* Mutations arise in every generation, and bacteria such as Agrobacterium move genes into plants without help. People add speed and aim.
+1. (mcq) A shop says, 'Our rice is natural and unchanged by people.' What is wrong with that?  
+   Options: Nothing, rice grows wild by itself / Rice has no genes to change / Farmers changed rice by choosing parents for thousands of years  
+   **Answer:** Farmers changed rice by choosing parents for thousands of years. *Why:* Almost every crop has been changed by farmers who saved seed from the best plants. Choosing parents chooses genes, so rice grown today is not unchanged.
 2. (truefalse) Sweet potatoes carry bacterial genes that scientists put there.  
    **Answer:** False. *Why:* False. Nearly 300 kinds of cultivated sweet potato carry genes from Agrobacterium, put there thousands of years ago with no human help.
 3. (mcq) A magazine says, 'Bt cotton has been a complete success in India.' Which evidence would worry you?  
@@ -734,7 +734,7 @@ Devaki ammal tore a square of paper, wrote nothing on it, and twisted seven seed
 - Scientists use GFP to watch how nerves grow or how a cancer cell moves, by making the cell glow where a gene is used.
 
 ## Spotted around us
-- At a vegetable market, line up a cabbage, a cauliflower and a broccoli. Notice that all three have the same smell of green, and ask which part farmers made bigger in each.
+- At a vegetable market, line up a cabbage, a cauliflower and a broccoli. Notice what they share, such as leaves, buds and stems, and ask which part farmers made bigger in each.
 - Look at bags of rice in a shop. Notice how many kinds are sold, with different names, colours and sizes of grain. Notice any old local kinds, such as Pokkali or Gandhakasala.
 - Look at a bunch of bananas. Notice that there are no seeds, and ask a grown-up why. Wild bananas are full of hard seeds.
 - Look at brinjals at a market. Notice how many shapes and colours there are, such as long purple, round green, white and striped.
@@ -759,14 +759,14 @@ Devaki ammal tore a square of paper, wrote nothing on it, and twisted seven seed
 - What would you never want to change in a living being, even if you could?
 
 ## Jokes
-- Why did the jellyfish gene move into the fish? *It heard the fish had a glowing personality.*
+- Why did the jellyfish gene move into the fish? *They heard the fish had a glowing personality.*
 - What did Cas9 say to the DNA? *'I'll cut you some slack, but only at the right letters.'*
-- Why did the guide cut only one place? *It had very high standards, about twenty letters of them.*
+- Why did the guide cut only one place? *They had very high standards, about twenty letters of them.*
 - Why did the farmer save only the fattest cabbage seed? *She wanted her plants to have a bigger head start.*
 - What did the brinjal say to the seed keeper? *'You are the one who always goes the extra mile to keep my kind alive.'*
 - Why did the caterpillar refuse to eat the Bt cotton? *It had a very good reason: its stomach could not stand the protein.*
 - What did the zebrafish say under the blue light? *'I am a real glow-getter.'*
-- Why did the DNA letter get lost? *It could not find the right place to be, so it asked the guide.*
+- Why did the DNA letter get lost? *The letter could not find the right place to be, so the letter asked the guide.*
 - What did the sweet potato say about the soil bacterium? *'You can stay. You moved your genes in a thousand years ago and I never even noticed.'*
 
 ## Connected maths

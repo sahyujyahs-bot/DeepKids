@@ -70,11 +70,11 @@
   {
    "concept": "On a flat surface, three rules about straight lines always hold",
    "status": "defined",
-   "definition": "On a flat surface, the shortest path between two points is a straight line, two straight lines that start side by side never meet, and the three corners of any triangle add up to two square corners, which is 180 degrees.",
+   "definition": "On a flat surface, three rules hold. The shortest path between two points is a straight line. Two straight lines that start side by side never meet. The three corners of any triangle add up to two square corners, which is 180 degrees.",
    "description": "A straight line is the shortest path between two points. Stretch a thread tight between two pins and you get one. Lines that run side by side and never meet are called parallel, like the two rails of a railway track. A square corner is the corner of a book or a door, and it measures 90 degrees. Now draw any triangle on paper, tear off its three corners, and put the three points together. They always make a straight edge, which is two square corners. About 300 BCE, in Alexandria in Egypt, Euclid built the whole of geometry on rules like these.",
    "examples": [
     "A long thin triangle and a short fat triangle both give exactly 180 degrees.",
-    "The Sulba Sutras of India, such as Baudhayana's, written perhaps between 800 and 500 BCE, give rules for laying out exact squares and square corners with a stretched rope. 'Sulba' means rope or cord.",
+    "The Sulba Sutras of India, such as Baudhayana's, were written perhaps between 800 and 500 BCE. They give rules for laying out exact squares and square corners with a stretched rope. 'Sulba' means rope or cord.",
     "Carpenters and masons still mark straight lines by snapping a chalked string."
    ],
    "perspectives": [],
@@ -89,7 +89,7 @@
    "description": "Stretch a thread tight between two points on a ball. That is the shortest path on the surface, so it is the ball's own straight line. Now start two such lines side by side at the middle of the ball, both pointing to the top. They are parallel at the start. Follow them, and they meet at the top. Next, make a triangle. Go from the top down to the middle band, a quarter of the way round the band, and back up to the top. Every corner is a square corner. Three square corners make 270 degrees. On paper that is impossible.",
    "examples": [
     "On the Earth, the lines running north from the Equator through Kochi and through Kolkata start out parallel. They meet at the North Pole.",
-    "A triangle from the North Pole to two points on the Equator a quarter of the way round the Earth has three square corners and three sides of about 10,000 kilometres each.",
+    "Take the North Pole and two points on the Equator, a quarter of the way round the Earth from each other. They make a triangle with three square corners. Each side is about 10,000 kilometres long.",
     "In January 2021 an Air India crew of four women pilots, led by Captain Zoya Aggarwal, flew from San Francisco to Bengaluru over the North Pole. On a flat map this looks like a long way round. On the globe it is close to the straightest path."
    ],
    "perspectives": [],
@@ -125,7 +125,7 @@
    "definition": "Triangulation is a way of measuring large distances by building a chain of triangles and measuring their corners. Over large distances the sums must allow for the curve of the Earth.",
    "description": "In 1802 surveyors measured a base line about 12 kilometres long near St Thomas Mount in Chennai. From that one line they built triangle after triangle, northwards across India, measuring only the corners. This Great Trigonometrical Survey took most of the century. The triangles were so large that their corners added up to more than 180 degrees, and the surveyors had to correct every one for the Earth's curve. Even their hanging weights did not point truly down near the Himalayas, because the mass of the mountains pulled the weights slightly sideways. From these triangles the height of the world's highest peak was first worked out.",
    "examples": [
-    "By the usual account it was Radhanath Sikdar, a mathematician from Bengal working for the Survey, who in about 1852 worked out that 'Peak XV' was the highest mountain known. The peak was later named after George Everest, a British head of the Survey.",
+    "By the usual account, Radhanath Sikdar worked out in about 1852 that 'Peak XV' was the highest mountain known. He was a mathematician from Bengal who worked for the Survey. The peak was later named after George Everest, a British head of the Survey.",
     "Sikdar had to correct for the bending of light in the air and for the curve of the Earth across more than 150 kilometres.",
     "Hundreds of Indian flag-carriers, instrument-bearers and calculators did the work of the Survey. Most of their names were not recorded."
    ],
@@ -141,7 +141,7 @@
    "description": "For about 2,000 years after Euclid, mathematicians tried to prove that parallel lines must stay the same distance apart. They failed. Around 1830 two men, working separately, saw why. János Bolyai, a young army officer in Hungary, and Nikolai Lobachevsky, a professor in Kazan in Russia, each built a complete geometry in which parallel lines spread apart. It had no contradictions. So Euclid's rule was not the only possible one. In 1854 the German mathematician Bernhard Riemann went further. He showed how any space, with any number of dimensions, could be curved. He added that the true shape of our own space can be found only by measuring.",
    "examples": [
     "The frilly edge of a kale or lettuce leaf, and of some corals, is a saddle-like surface. There is more edge than a flat sheet has room for, so the edge ruffles.",
-    "In 1997 the Latvian mathematician Daina Taimina, working in the United States, crocheted the first lasting models of this surface out of wool, so that students could hold one and fold straight lines on it.",
+    "In 1997 the Latvian mathematician Daina Taimina crocheted the first lasting models of this surface out of wool. She worked in the United States. Students could hold one and fold straight lines on it.",
     "Gauss had reached similar ideas earlier and kept them private. When Bolyai's father sent him the son's work, Gauss replied that he could not praise it, because he had thought of it himself. János Bolyai never published again."
    ],
    "perspectives": [],
@@ -216,7 +216,7 @@
   {
    "concept": "Test two: space can ripple, and the ripples have been caught",
    "status": "defined",
-   "definition": "A gravitational wave is a ripple in the shape of space and time that spreads outwards at the speed of light when very large masses speed up or collide. As it passes, it stretches and squeezes distances by a very tiny amount.",
+   "definition": "A gravitational wave is a ripple in the shape of space and time. It spreads outwards at the speed of light when very large masses speed up or collide. As it passes, it stretches and squeezes distances by a very tiny amount.",
    "description": "If space can bend, a violent event should send ripples through it. Einstein predicted this in 1916 and doubted that anyone would ever detect them. On 14 September 2015, two giant instruments in the United States, called LIGO, caught one. Each has two arms 4 kilometres long, set in an L shape, with laser light running up and down them. A passing ripple made one arm a little longer and the other a little shorter, by a length hundreds of times smaller than a proton, the tiny particle at the centre of a hydrogen atom. The ripple came from two black holes that had spiralled together about 130 crore years ago.",
    "examples": [
     "In 1970 C. V. Vishveshwara, a physicist from Bengaluru, calculated how a black hole 'rings' like a struck bell after it is disturbed. The 2015 signal ended with exactly such a ringing.",
@@ -232,7 +232,7 @@
    "concept": "The universe is stretching: far galaxies are getting farther apart",
    "status": "defined",
    "definition": "The expansion of the universe means that the distances between far-apart galaxies are growing. The farther apart two galaxies are, the faster the distance between them grows.",
-   "description": "A galaxy is a huge family of stars. Light is a wave, and the length of the wave sets its colour. From 1912 the American astronomer Vesto Slipher found that the light of most galaxies arrives with its waves stretched longer, towards the red. In 1927 the Belgian priest and physicist Georges Lemaître put this together with Einstein's theory. He concluded that the universe is expanding, and he worked out the rate. Few people read his paper, which was in French. In 1929 Edwin Hubble, with his assistant Milton Humason, published better measurements and the rule became famous under Hubble's name. In 2018 astronomers voted to call it the Hubble-Lemaître law.",
+   "description": "A galaxy is a huge family of stars. Light is a wave, and the length of the wave sets its colour. From 1912 the American astronomer Vesto Slipher found that the light of most galaxies arrives with its waves stretched longer, towards the red. In 1927 the Belgian priest and physicist Georges Lemaître put this together with Einstein's theory. He concluded that the universe is expanding, and he worked out the rate. Few people read his paper, which was in French. In 1929 Edwin Hubble published better measurements, using many speeds measured by Slipher and by his assistant Milton Humason. The rule became famous under Hubble's name. In 2018 astronomers voted to call it the Hubble-Lemaître law.",
    "examples": [
     "At today's rate, a very long stretch of empty space grows by about 7 parts in 100 in a hundred crore years.",
     "The distances to galaxies were measured with a method found by Henrietta Leavitt in 1912. She showed that a certain kind of pulsing star tells you its true brightness by how slowly it pulses.",
@@ -307,7 +307,7 @@
    "definition": "Space as a whole could be flat, curved like a ball or curved like a saddle. Measurements show that the part we can see is flat to better than one part in a hundred.",
    "description": "Astronomers have done the ant's triangle test on the universe. The oldest light in the sky has a pattern of slightly hotter and cooler patches. Physics gives the true size of a typical patch, and the distance the light has travelled is known. That makes a long thin triangle with us at one corner. If space were curved like a ball, the patches would look larger than they should. If it were saddle-shaped, they would look smaller. They look just the size that flat space gives. But we have measured only the part we can see. A small enough piece of a huge ball looks flat too.",
    "examples": [
-    "In 1998 a telescope called BOOMERanG hung under a balloon circling Antarctica gave the first sharp answer that space is close to flat. The Planck satellite sharpened it in 2013 and 2018.",
+    "A telescope called BOOMERanG hung under a balloon that circled Antarctica in 1998 and 1999. Its results, published in 2000, gave the first sharp answer that space is close to flat. The Planck satellite sharpened it in 2013 and 2018.",
     "Flat space could still be finite. In a video game, a spaceship that leaves the right edge of the screen comes back on the left. Space might join up with itself like that."
    ],
    "perspectives": [
@@ -361,7 +361,7 @@
    "description": "The question in this lesson is old in India, and the answers differed. The Vaisheshika school, whose founding text is credited to the sage Kanada, listed nine basic kinds of real thing. Two of them concern space: akasha, an all-filling substance, and dik, direction, by which we say east, west, near and far. The Jains held that space is a substance whose one work is to give room, and that beyond the world lies endless space where nothing can move. Many Buddhist thinkers answered that space is not a thing at all. It is only the absence of anything in the way.",
    "examples": [
     "The Jain view has two more substances beside space: one that lets things move and one that lets them rest. Outside the world these are missing, which is why nothing can travel there.",
-    "The Buddhist answer is close to Leibniz's, more than a thousand years before him. The Jain and Vaisheshika answers are closer to Newton's."
+    "The Buddhist answer, that space is not a thing, is in the spirit of Leibniz's, and it came more than a thousand years before him. The Jain and Vaisheshika answers are closer to Newton's."
    ],
    "perspectives": [
     {
@@ -410,7 +410,7 @@
   },
   {
    "text": "A spinning mass drags the space around it slowly round with it.",
-   "evidence": "Einstein's theory predicts this very small effect. Laser measurements of two mirror-covered satellites, reported in 2004, and a satellite carrying four very exact spinning balls, reported in 2011, both found the Earth dragging space round by about the predicted amount."
+   "evidence": "Einstein's theory predicts this very small effect. Two tests found the Earth dragging space round by about the predicted amount. One used laser measurements of two mirror-covered satellites, reported in 2004. The other used a satellite carrying four very exact spinning balls, reported in 2011."
   },
   {
    "text": "Pairs of dead stars that orbit each other slowly spiral together, at exactly the rate expected if they are losing energy as ripples in space.",
@@ -456,7 +456,7 @@
   {
    "q": "The ant found the curve of her ball without leaving it. Is there anything about the world that could never be found out from inside it?",
    "kind": "deep",
-   "hint": "Think about what the ant's triangle could tell her, and whether it could tell her what the ball is sitting in."
+   "hint": "Think about what the ant's triangle could tell her, and whether the triangle could tell her what the ball is sitting in."
   },
   {
    "q": "A planet goes 'as straight as it can' and still moves in a circle. So what does 'straight' really mean?",
@@ -479,7 +479,7 @@
    "hint": "List what all the maps must agree on for any of the four to find the same flower."
   },
   {
-   "q": "Bolyai's geometry was ignored and Lemaître's paper went unread, while the same ideas became famous under other names. Who should get the credit for an idea: the first to think it, the first to publish it, or the one who convinces everybody?",
+   "q": "Bolyai's geometry was ignored, and Lemaître's paper went unread. The same ideas became famous under other names. Who should get the credit for an idea: the first to think it, the first to publish it, or the one who convinces everybody?",
    "kind": "big",
    "hint": "Think about what each of those three people added that the others did not."
   },
@@ -495,7 +495,7 @@
   "read_aloud": true,
   "note": "A made-up story set in Manamadurai in Tamil Nadu, a town known for its potters. The people are imagined. What is real: on a ball, a triangle can have three square corners. A small patch of a large ball is nearly flat. Measurements of the oldest light show that the part of space we can see is flat as far as anyone can tell. The picture of the space inside a pot comes from Gaudapada's verses on the Mandukya Upanishad. Worker ants are female.",
   "text": [
-   "Ponni akka's wheel stood under a neem tree in Manamadurai, and beside it stood the biggest pot Thenmozhi had ever seen. It was as round as a full moon and as high as her chest. It was for storing paddy, and it had been drying for three days.",
+   "Ponni akka's wheel stood under a neem tree in Manamadurai, and next to the wheel stood the biggest pot Thenmozhi had ever seen. It was as round as a full moon and as high as her chest. It was for storing paddy, and it had been drying for three days.",
    "Thenmozhi was nine. So was her friend Irfan, who had brought his geometry box, because they were supposed to be doing homework. The homework said: draw three triangles and show that the corners add up to two square corners.",
    "Irfan had drawn his on a slab of flat clay with a nail. He checked each one with the corner of his set square. 'Done,' he said. 'It is always the same. It is a law.'",
    "An ant was walking up the side of the big pot. Thenmozhi watched her go. 'Akka,' she said, 'does the ant know the pot is round?'",
@@ -528,7 +528,7 @@
    "What triangle would you need to draw to find out the shape of the space you live in, and why is it so hard to draw one big enough?"
   ],
   "art": [
-   "A very large round clay pot under a neem tree with a red-thread triangle marked on it from the top to the widest part, and a girl holding a set square against one corner.",
+   "A very large round clay pot with a red-thread triangle marked on it from the top to the widest part, standing under a neem tree, and a girl holding a set square against one corner.",
    "A boy sitting on the ground beside a flat clay slab with three small triangles scratched on it, staring at the pot.",
    "A single ant walking along the rim of the pot against the evening sky."
   ]
@@ -551,7 +551,7 @@
    "what_is_life": "Every living being finds a way through space: an ant by counting steps, a bee by dancing a direction, a root by growing towards water. Each one meets the same space in their own way. Life is partly this skill of knowing where one is among others.",
    "what_is_this_world": "The world is not a set of separate things placed in an empty box. The space between things has a shape, the things give it that shape, and the shape guides the things. Far galaxies drift apart because the distances themselves grow. The 'between' is as much a part of the world as the stars are."
   },
-  "thread": "We began by treating space as the nothing between things. The lesson showed that this nothing can be curved, can ripple when black holes collide and can stretch over billions of years. Things tell space what shape to take, and space tells things how to move, so neither can be described without the other. Consciousness is the ground from which space and the things in it both arise, and the pot-maker's picture says the same of selves: one space, only seeming to be walled off. Physics does not make this last claim, and many physicists reject it, as the other view below explains.",
+  "thread": "We began by treating space as the nothing between things. The lesson showed that this nothing can be curved, can ripple when black holes collide and can stretch over billions of years. Things tell space what shape to take, and space tells things how to move, so neither can be described without the other. Some traditions go one step further. They say that one ground, which they call consciousness, is what space and the things in it both arise from. The pot-maker's picture says the same of selves: one space, only seeming to be walled off. Physics does not make this last claim, and many physicists reject it, as the other view below explains.",
   "teachings": [
    {
     "source": "Gaudapada's verses on the Mandukya Upanishad, the chapter on non-duality, about the 6th or 7th century CE",
@@ -587,7 +587,7 @@
    "title": "The space between",
    "mins": 3,
    "say": "Sit facing your child, about two arm-lengths apart. Say: Look at me. Now, without moving your eyes, notice the space between us. We usually look at things and never at the space. Hold up one hand each and bring the two hands slowly together until they almost touch. Stop there. Is the space between our hands yours or mine? Breathe in and out slowly three times, noticing that the same space is inside the room, inside your chest and between us.",
-   "kid": "Sit and look at something across the room. Now notice the space between you and it. Hold your two hands apart and bring them slowly together until they almost touch. Look at the thin space left between them. Breathe slowly three times. Notice that the space in your chest and the space in the room are joined."
+   "kid": "Sit and look at something across the room. Now notice the space between you and it. Hold your two hands apart and bring them slowly together until they almost touch. Look at the thin space left between them. Breathe slowly three times. Notice that the space in your chest and the room's space are joined."
   },
   "ask": [
    "The space inside a pot and the space outside were never apart. Is there anything about you that is like the pot's wall, and anything that is like the space?",
@@ -607,7 +607,7 @@
   },
   {
    "q": "Why does space have three dimensions that we can move in?",
-   "why_open": "Planets can keep steady orbits only in three dimensions, so we could not live in a space of four. That explains why we are in such a space and does not explain why it exists. Some theories need extra hidden dimensions, and searches for them have found nothing so far."
+   "why_open": "By the usual laws, planets could not keep steady orbits in a space of four dimensions, so people like us could probably not live there. That explains why we are in such a space and does not explain why it exists. Some theories need extra hidden dimensions, and searches for them have found nothing so far."
   },
   {
    "q": "Why do two careful ways of measuring the expansion rate give different answers?",
@@ -1086,7 +1086,7 @@
     {
      "id": "s5",
      "mins": 12,
-     "do": "Now make smaller triangles, keeping the top corner the same. Walk down both lines from the top dot. Mark the points half the quarter string down, and a quarter of the quarter string down. For each pair of points, pull a thread tight between them. Compare the two bottom corners with your half corner tool. A flat triangle with a square corner at the top and two equal sides has two bottom corners that each fit the half corner exactly. Write if each corner is bigger than the half corner or the same.",
+     "do": "Now make smaller triangles, keeping the top corner the same. Walk down both lines from the top dot. Mark the points half the quarter string down, and a quarter of the quarter string down. For each pair of points, pull a thread tight between them. Compare the two bottom corners with your half corner tool. On flat paper, a triangle with a square corner at the top and two equal sides has two bottom corners. Each fits the half corner exactly. Write if each corner is bigger than the half corner or the same.",
      "say": "As the triangles get smaller, what do you think will happen to the corners? Will they still be bigger than flat?",
      "kid": "Mark smaller triangles from the same top dot. Compare their bottom corners with the half corner tool.",
      "adult": false,
@@ -1208,7 +1208,7 @@
     {
      "id": "s4",
      "mins": 12,
-     "do": "Round 2. The band has stretched to 12 centimetres. Everything on the band has moved with the stretch, so the ant is now at the same fraction of the way, which is half. On the 12 centimetre bar, mark her at 6 centimetres. Then she walks 3 more centimetres. Mark her new place at 9 centimetres. Round 3. The band is now 18 centimetres. Multiply her place by 18 and divide by 12, or use 3 out of 4 of the way. Mark her at 13.5 centimetres. She walks 3 more. Mark her at 16.5 centimetres.",
+     "do": "Round 2. The band has stretched to 12 centimetres. Everything on the band has moved with the stretch. So the ant is still at the same fraction of the way, which is half. On the 12 centimetre bar, mark her at 6 centimetres. Then she walks 3 more centimetres. Mark her new place at 9 centimetres. Round 3. The band is now 18 centimetres. Multiply her place by 18 and divide by 12, or use 3 out of 4 of the way. Mark her at 13.5 centimetres. She walks 3 more. Mark her at 16.5 centimetres.",
      "say": "Where is the ant on each new bar, before her walk and after it? Does she keep getting closer to the flag?",
      "kid": "On each longer bar, mark the ant at the same fraction of the way. Then add her 3 centimetre walk. Write each place in the table.",
      "adult": false,
@@ -1255,7 +1255,7 @@
     {
      "id": "s6",
      "mins": 5,
-     "do": "Write what I think, what I saw and why. Say what this test cannot tell us. The universe does not stretch in jumps and does not have a ruler, and the real stretching is much gentler at first. Say how it links to light travelling for 1,380 crore years from a place that is now 4,600 crore light-years away.",
+     "do": "Write what I think, what I saw and why. Say what this test cannot tell us. The universe does not stretch in jumps and does not have a ruler, and the real stretching is much gentler at first. Say how it links to light that travelled for 1,380 crore years. It came from a place that is now 4,600 crore light-years away.",
      "say": "How is the ant like a beam of light that sets out towards us? What does the drawing leave out?",
      "kid": "Write what I think, what I saw and why. Say one thing the drawing leaves out.",
      "adult": false,
@@ -1328,16 +1328,16 @@
     {
      "id": "a1s1",
      "mins": 8,
-     "do": "Draw round the plate on a sheet of paper three times to make three circles. A grown-up cuts them out. Fold one circle in half, then in half again, then in half a third time, and open it. The creases cut the circle into 8 equal wedges. Lay a thread all the way round the edge of the unfolded circle. Pinch the thread where it meets itself, and measure its length with a ruler.",
+     "do": "Draw round the plate on three sheets of paper to make three circles. A grown-up cuts them out. Fold each circle in half, then in half again, then in half a third time, and open it. The creases cut each circle into 8 equal wedges. Lay a thread all the way round the edge of the first circle. Pinch the thread where it meets itself, and measure its length with a ruler.",
      "say": "A circle drawn round a plate is the same everywhere. How long do you think its edge is, compared with the distance across it?",
-     "kid": "Draw 3 circles. Cut them out. Fold one into 8 wedges. Measure the edge of the flat circle with thread.",
+     "kid": "Draw 3 circles. Cut them out. Fold each into 8 wedges. Measure the edge of the first circle with thread.",
      "adult": true,
-     "parent": "A circle 20 centimetres across has an edge about 63 centimetres long, which is about 3 times the distance across, and a little more. Cutting is for the grown-up. Keep the offcuts, because you need two spare wedges."
+     "parent": "A circle 20 centimetres across has an edge about 63 centimetres long, which is about 3 times the distance across, and a little more. Cutting is for the grown-up. Keep the first circle flat, to compare with the others."
     },
     {
      "id": "a1s2",
      "mins": 10,
-     "do": "Make the cap. Cut along the two creases of one wedge, and take the wedge out. Pull the two cut edges together until they touch, and tape them. You have a shallow cone like a paper hat. Lay a thread round its edge and measure it. Write the length. Then try pressing the cap flat on the table.",
+     "do": "Make the cap. Take the second circle. Cut along the two creases of one wedge, and take the wedge out. Keep that wedge for the saddle. Pull the two cut edges together until they touch, and tape them. You have a shallow cone like a paper hat. Lay a thread round its edge and measure it. Write the length. Then try pressing the cap flat on the table.",
      "say": "The cap has 7 of the 8 wedges. What do you think will happen to its edge?",
      "kid": "Cut out one wedge. Tape the cut edges together. Measure the edge with thread. Try to press the cap flat.",
      "adult": true,
@@ -1355,9 +1355,9 @@
     {
      "id": "a1s3",
      "mins": 10,
-     "do": "Make the saddle. Take a second circle and cut along one crease from the edge to the middle. Take a spare wedge cut from the third circle, and tape its two sides into the slit, so that the circle now has 9 wedges. The paper will ruffle up and down. Lay a thread round its edge and measure it. Write the length.",
+     "do": "Make the saddle. Take the third circle and cut along one crease from the edge to the middle. Take the wedge you kept from the cap, and tape its two sides into the slit. The circle now has 9 wedges. The paper will ruffle up and down. Lay a thread round its edge and measure it. Write the length.",
      "say": "This one has an extra wedge. What do you think will happen to its edge? Will the paper lie flat?",
-     "kid": "Cut a slit in a second circle. Tape in one extra wedge. Measure the edge with thread.",
+     "kid": "Cut a slit in the third circle. Tape in the wedge from the cap. Measure the edge with thread.",
      "adult": true,
      "ask": [
       {
@@ -1373,11 +1373,11 @@
     {
      "id": "a1s4",
      "mins": 5,
-     "do": "Fill in the table. Say which edge is shortest and which is longest. Then say which of the three could have a triangle whose corners add up to more than two square corners, and which less.",
+     "do": "Fill in the table. Say which edge is shortest and which is longest. Then say which of the three could have a triangle with corners adding up to more than two square corners. Say which could have less.",
      "say": "What is different about the edges? Which of these is like a ball, and which is like a saddle?",
      "kid": "Fill in the table. Which edge is shortest? Which is longest?",
      "adult": false,
-     "parent": "This is a second way for a creature to find out its world is curved. She can measure the edge of a circle and compare it with the distance across. Ask: if an ant walked a circle of radius 10 centimetres and found an edge of 55 centimetres, what would she know?",
+     "parent": "This is a second way for a creature to find out its world is curved. She can measure the edge of a circle and compare it with the distance across. Ask: if an ant walked a circle of radius 10 centimetres and found an edge of 50 centimetres, what would she know?",
      "think": "What would a fly on the cap and a fly on the saddle each find when they measured their triangles?",
      "check": {
       "t": "mcq",
@@ -1657,7 +1657,7 @@
     {
      "id": "p1s1",
      "mins": 12,
-     "do": "Fold one corner of a sheet of paper over to the opposite long edge, so that the fold goes from corner to corner. The folded part is a triangle. Tear off the leftover strip, and you have a square. Fold the square along its diagonal. You now have a triangle with one square corner and two corners of 45 degrees. Tape a 20 centimetre thread to the corner at the end of the long edge, nearest the square corner. Tie a key to the other end of the thread.",
+     "do": "Fold one corner of a sheet of paper over to the opposite long edge. The fold goes from corner to corner, and the folded part is a triangle. Tear off the leftover strip, and you have a square. Fold the square along its diagonal. You now have a triangle with one square corner and two corners of 45 degrees. Tape a 20 centimetre thread to one of the two 45 degree corners. Tie a key to the other end of the thread. This corner is the top of your tool.",
      "say": "This triangle has three corners. One is a square corner. What do you think the other two are, if the two short sides are the same length?",
      "kid": "Fold a square from your paper. Fold it in half along its diagonal. Tape on a thread with a key.",
      "adult": false,
@@ -1666,7 +1666,7 @@
     {
      "id": "p1s2",
      "mins": 18,
-     "do": "Measure your eye height with the tape against a wall, standing in your bare feet or the shoes you will use each time. Write it. Choose a doorway. Hold the tool so that the thread hangs along the short side that is closest to you. Put the long edge up to your eye, and sight along it to the top of the door. Walk towards or away from the door until the top of the door is exactly on the long edge. Measure the distance from your feet to the door. Work out the height above your eye, which is that distance, then add your eye height.",
+     "do": "Stand against a wall in your bare feet, or in the shoes you will use each time. Measure your eye height with the tape, and write it. Choose a doorway. Put the long edge up to your eye, with the corner that carries the thread pointing up and away from you. The thread should hang along the short side that stands upright. Sight along the long edge to the top of the door. Walk towards or away from the door until the top of the door is exactly on the long edge. Measure the distance from your feet to the door. Work out the height above your eye, which is that distance, then add your eye height.",
      "say": "The tool points at 45 degrees. If you stand 1 metre from a door, how much higher than your eye does the sight line reach?",
      "kid": "Measure your eye height. Sight along the long edge to the top of the door. Walk until it lines up. Measure how far you stand.",
      "adult": false,
@@ -1704,7 +1704,7 @@
     {
      "id": "p1s4",
      "mins": 25,
-     "do": "On day 3, ask a grown-up to measure with the tape the heights that can be reached safely from the floor, such as the cupboard and the window. For each one, write your answer, the tape's answer and the difference. Look at the biggest error and think what caused it.",
+     "do": "On day 3, ask a grown-up to measure with the tape the heights that can be reached safely from the floor. The cupboard and the window are two. For each one, write your answer, the tape's answer and the difference. Look at the biggest error and think what caused it.",
      "say": "How close were you? Which was the biggest error, and what do you think caused it?",
      "kid": "Compare your heights with the tape's. Write the difference for each. Say what caused the biggest error.",
      "adult": false,
@@ -1791,7 +1791,7 @@
     {
      "id": "ch1s3",
      "mins": 12,
-     "do": "Try another way, and count again. You might use many small squares of sticky note, strips that run from the top down to the middle band, or patches of a different shape. Compare the number of pieces with the number of gaps and creases for each way. Write a table.",
+     "do": "Try another way, and count again. You might use many small squares of sticky note. You might use strips that run from the top down to the middle band. You might try patches of a different shape. Compare the number of pieces with the number of gaps and creases for each way. Write a table.",
      "say": "Which way used the fewest pieces? Which fitted the best? Could you get both?",
      "kid": "Try a second way. Count the pieces, the gaps and the creases. Fill in a table.",
      "adult": false,
@@ -1873,8 +1873,8 @@
        "b": "Ball. Lines that get closer as they go on show a ball-like surface."
       },
       {
-       "f": "A very large triangle has corners that add up to 200 degrees.",
-       "b": "Flat. A corner sum that stays at 180 for every triangle means flat."
+       "f": "A circle of radius 30 centimetres has an edge of about 188 centimetres.",
+       "b": "Flat. 188 is what flat paper gives for that radius, because the edge is about 6.3 times the radius."
       },
       {
        "f": "A circle of radius 20 centimetres has an edge of 110 centimetres. Flat paper would give 126.",
@@ -1921,12 +1921,12 @@
        "b": "Saddle. 60 + 40 + 20 = 120, which is less than 180."
       },
       {
-       "f": "A big triangle has corners that add up to 180 degrees, as far as the ant can measure.",
-       "b": "Flat. A corner sum of 180 in a large triangle means flat."
+       "f": "A triangle as big as her whole world has corners that add up to 180 degrees, however finely she measures.",
+       "b": "Flat. A corner sum of 180 in the biggest triangle she can draw means flat."
       },
       {
-       "f": "Two lines start side by side. They stay the same distance apart for as far as she can measure.",
-       "b": "Flat. Lines that start parallel and stay parallel mean a flat surface."
+       "f": "Two lines start side by side. However far she walks along both, to the far edge of her whole world, they stay the same distance apart.",
+       "b": "Flat. Lines that start parallel and stay parallel across her whole world mean a flat surface."
       },
       {
        "f": "A circle of radius 10 centimetres has an edge of 63 centimetres.",
@@ -1949,8 +1949,8 @@
        "b": "Flat. A corner sum that stays at 180 for every triangle means flat."
       },
       {
-       "f": "Two railway rails keep exactly the same gap along 50 kilometres of track.",
-       "b": "Flat. A gap that does not change along a long distance suggests a flat surface."
+       "f": "Two railway rails keep the same gap along 50 kilometres of track, as far as anyone can measure.",
+       "b": "Too small to tell. On the round Earth, rails that start parallel would come together by less than the width of a hair in 50 kilometres, so nobody could see it."
       },
       {
        "f": "A big triangle has corners of 120, 30 and 30 degrees.",
@@ -2348,18 +2348,18 @@
     },
     {
      "t": "truefalse",
-     "p": "On a ball, two straight lines that start side by side always stay the same distance apart.",
-     "a": false,
-     "why": "False. On a ball they come together and meet. The rule that parallel lines never meet belongs to flat surfaces.",
+     "p": "On a ball, the straightest path between two points is part of a circle that cuts the ball into two equal halves.",
+     "a": true,
+     "why": "True. Such a circle is called a great circle. A thread pulled tight between two points on a ball follows one.",
      "outcome": 1
     },
     {
      "t": "fill",
-     "p": "An ant's triangle has corners of 105, 95 and 90 degrees. They add up to ____ degrees.",
+     "p": "An ant's triangle has corners of 80, 50 and 40 degrees. They add up to ____ degrees.",
      "a": [
-      "290"
+      "170"
      ],
-     "why": "105 + 95 + 90 = 290. That is more than 180, so her world is curved like a ball.",
+     "why": "80 + 50 + 40 = 170. That is less than 180, so her world is curved like a saddle and not like a ball.",
      "outcome": 1
     },
     {
@@ -2490,14 +2490,14 @@
     },
     {
      "t": "mcq",
-     "p": "Which two things are being pulled apart by the expansion of the universe?",
+     "p": "Which is the best sign that the universe is expanding?",
      "opts": [
-      "Two atoms in a grain of salt",
-      "Two galaxy groups crores of light-years apart",
-      "The Earth and the Moon"
+      "Far galaxies look fainter than near ones",
+      "Far galaxies' light is stretched to longer waves",
+      "Far galaxies twinkle more than near ones"
      ],
      "a": 1,
-     "why": "Atoms are held by electric forces, and the Earth and Moon by gravity. Both holds are far stronger than the gentle expansion. Only across huge gaps does the expansion win.",
+     "why": "Slipher, Lemaître and Hubble found that the waves of light from far galaxies are stretched towards the red, and more for farther galaxies. Faint light and twinkling say nothing about stretching, because far things look faint whatever they do.",
      "outcome": 5
     },
     {
@@ -2573,7 +2573,7 @@
       "About 9 lakh kilometres"
      ],
      "a": 0,
-     "why": "3 lakh × 3 crore = 9 lakh crore. If you chose 9 crore or 9 lakh, you added instead of multiplying the two big numbers.",
+     "why": "3 lakh is 300,000 and 3 crore is 30,000,000. Multiplying gives 9 followed by 12 zeros, which is 9 lakh crore. The other two answers have far too few zeros.",
      "outcome": 6
     },
     {
@@ -2756,18 +2756,18 @@
     },
     {
      "t": "fill",
-     "p": "Light has travelled for 20 crore years. If space had not stretched, the galaxy would be ____ crore light-years away.",
+     "p": "Light from a galaxy travelled for 8 crore years. If space had not stretched, how many crore light-years away was the galaxy?",
      "a": [
-      "20"
+      "8"
      ],
-     "why": "A light-year is the distance light covers in a year. So light that has travelled 20 crore years has covered 20 crore light-years. Stretching makes the real distance now larger.",
+     "why": "A light-year is the distance light covers in a year. So light that has travelled 8 crore years has covered 8 crore light-years. Stretching makes the real distance now larger.",
      "outcome": 6
     },
     {
      "t": "count",
-     "p": "A source is 4,600 crore light-years away, but its light is 1,380 crore years old. About how many times larger is 4,600?",
-     "a": "3",
-     "why": "4,600 ÷ 1,380 = 3.3, so the source is more than three times farther than the light's travel.",
+     "p": "Light travelled 50 crore years. Space stretched, so the galaxy is now 75 crore light-years away. 75 is how many times 50?",
+     "a": "1.5",
+     "why": "75 ÷ 50 = 1.5. The galaxy is now one and a half times farther than the light's travel, because space stretched while the light was on its way.",
      "outcome": 6
     },
     {
@@ -2984,8 +2984,8 @@
    "a": "A very well-rounded triangle."
   },
   {
-   "j": "Why did the ant refuse to leave the ball?",
-   "a": "She said it was too round to walk away from."
+   "j": "Why did the ant on the ball never get lost?",
+   "a": "Walk straight for long enough, and every road leads home."
   },
   {
    "j": "Why did the universe never fit into its old clothes?",
@@ -2996,8 +2996,8 @@
    "a": "'I am not going round you, I am just going straight along the curve!'"
   },
   {
-   "j": "Why did the light-year look so tired?",
-   "a": "It had come such a long way."
+   "j": "Why can't you use a light-year to say how long you slept?",
+   "a": "It measures how far, not how long!"
   },
   {
    "j": "What did one galaxy say to the other?",

@@ -1,0 +1,25 @@
+{
+ "unit": "sci.frontiers.gene-editing.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.opts.1",
+   "value": "The edits were flawed and the parents were not told enough"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.opts.0",
+   "value": "It is the human form, and it is purer"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "In 2020, Keshav Kranthi and Glenn Stone reviewed the records. Kranthi once led India's cotton research institute. They found that by 2018 farmers spent more on insect sprays than before Bt cotton arrived."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "A glowing zebrafish carries a gene from a jellyfish or a sea anemone. The gene makes a protein that glows, so the fish glows under blue light."
+  }
+ ]
+}

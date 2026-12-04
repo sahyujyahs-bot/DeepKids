@@ -50,7 +50,7 @@
 - **General relativity**: Einstein's theory of 1915 that says mass bends space and time, and gravity is that bending. *e.g.* Starlight passing near the Sun is bent a small angle, as the theory said it would be.
 - **Quantum field theory**: Our best theory of tiny particles. It says each kind of particle is a ripple in a field. *e.g.* In it, every electron is a ripple in the one electron field that fills all of space.
 - **Electron**: A very tiny particle with a negative electric charge. Electrons are found in every atom. *e.g.* The electrons moving in a wire are what carry an electric current.
-- **Maglev**: A train that floats above its track on magnetic fields, so no wheels rub on the rail. *e.g.* The maglev line in Shanghai has carried passengers at up to 431 kilometres per hour.
+- **Maglev**: A train that floats above its track on magnetic fields, so no wheels rub on the rail. *e.g.* The maglev line in Shanghai has carried passengers at up to 431 kilometres per hour, until its speed was lowered in 2021.
 - **MRI scanner**: A hospital machine that uses a strong magnetic field to draw pictures of the soft parts inside a body. *e.g.* It puts you in a field about 30,000 times stronger than the Earth's.
 - **Orbit**: The curved path a thing follows round something that pulls it, such as the Moon round the Earth. *e.g.* The Moon takes about a month to go once round the Earth.
 - **Solar eclipse**: A time when the Moon moves between the Sun and the Earth and hides the Sun for a while. *e.g.* In 1919 astronomers measured starlight bending near the Sun during an eclipse.
@@ -104,7 +104,7 @@ People met this puzzle long ago, through a black rock called lodestone, which at
 **Definition:** Indian astronomers wrote that things fall because the Earth attracts them, many centuries before Newton gave the rule for how strong the attraction is.
 
 Why does a lime fall? For a long time the usual answer in Europe was that heavy things seek their natural place, the centre of the world. In India, Brahmagupta wrote in 628 CE that bodies fall towards the Earth because it is in the nature of the Earth to attract them. He compared this with water, whose nature is to flow. In about 1150 CE, Bhaskara the second wrote that the Earth has a power of attraction, and draws heavy things in the sky towards itself. Neither gave a rule for how the pull changes with distance. Neither linked the falling lime to the Moon. Newton did both, in 1687.
-- e.g. Brahmagupta worked at Bhillamala, in what is now Rajasthan. Bhaskara the second is linked with the region where Karnataka and Maharashtra meet.
+- e.g. Brahmagupta worked at Bhillamala, in what is now Rajasthan. Scholars still argue about where Bhaskara the second was born. Many place his home near Patan in Maharashtra, some say Beed, and some older books name places in Karnataka.
 - **Writers who say that India discovered gravity before Newton:** The idea that the Earth attracts is clearly stated, about a thousand years before Newton, and deserves credit.
 - **Historians of science such as those who study Brahmagupta's and Bhaskara's texts:** The credit is real, and so is the limit. Saying that the Earth attracts is one step. A rule with numbers, which also explains the Moon and the planets, is another step, and that step was Newton's.
 ### Newton gave the rule for gravity and admitted he could not say how it crosses space · *defined*
@@ -140,7 +140,7 @@ A compass needle is a small magnet that is free to turn. Anywhere on Earth, the 
 **Definition:** Magnetoreception is the sensing of magnetic fields by a living being. Many animals and some bacteria have this sense. How most animals do it is still argued.
 
 People need a compass to sense the Earth's field. Many other beings sense the field with their own bodies. Young sea turtles, tested in tanks ringed with wire coils, change their swimming direction when the field around them is changed. Robins in a cage hop towards their travel direction, and turn when the field is turned. Some bacteria grow a chain of tiny magnetic crystals inside their one-celled bodies and swim along the field lines. For the bacteria the working is clear. For birds and turtles, scientists agree that they sense the field, and disagree on the sensor.
-- e.g. Salvatore Bellini in Italy described magnet-following bacteria in 1963, but his report was not widely published. Richard Blakemore found them again in 1975 and is usually given the credit.
+- e.g. Salvatore Bellini in Italy described magnet-following bacteria in 1963. His reports reached only a few Italian universities and were not printed until 2009. Richard Blakemore found them again in 1975 and is usually given the credit.
 - e.g. Roswitha and Wolfgang Wiltschko showed in 1972 that robins read the tilt of the field lines, not which end is north.
 - **Klaus Schulten in 1978, and later Thorsten Ritz and Henrik Mouritsen:** The sensor is in the bird's eye. Light starts a chemical step in a molecule called cryptochrome, and the Earth's field changes how that step ends. The bird may see the field as a faint pattern.
 - **Joseph Kirschvink and others who study magnetic crystals in animals:** The sensor is made of tiny crystals of magnetite, the same mineral as lodestone, joined to nerve cells. A crystal twists in the field and pulls on the cell.
@@ -150,7 +150,7 @@ People need a compass to sense the Earth's field. Many other beings sense the fi
 
 The field idea works for gravity too. Around the Earth, every point has a direction, towards the centre of the Earth, and a strength. A newton is the unit of force. Near the ground, the field pulls each kilogram with about 9.8 newtons. On the Moon's surface, the Moon's field pulls each kilogram with about 1.6 newtons. The Earth's field is slightly uneven, because rock is not spread evenly inside. Satellites have mapped these bumps and dips. The deepest dip on the whole planet lies in the Indian Ocean, south of Sri Lanka. There the sea surface sits about 100 metres lower than the average shape of the Earth.
 - e.g. You weigh very slightly less in Kanyakumari than in Delhi. This is partly because the spinning Earth bulges at the equator, and partly because of what lies below.
-- e.g. In 2023 two scientists at the Indian Institute of Science in Bengaluru, Debanjan Pal and Attreyee Ghosh, proposed a cause. They say that hot, light rock rising under the ocean floor makes the Indian Ocean dip.
+- e.g. In 2023 Debanjan Pal and Attreyee Ghosh of the Indian Institute of Science in Bengaluru proposed a cause. Their models say hot, light rock rises from deep under Africa and spreads under the Indian Ocean. This helps make the dip.
 - e.g. Geologists carry very exact gravity meters over the land to find dense ores and hidden hollows underground.
 ### A moving electric charge makes a magnetic field, so the two fields are linked · *defined*
 **Definition:** Electric fields and magnetic fields are linked. A flow of electric charge makes a magnetic field, and a changing magnetic field makes an electric field.
@@ -199,14 +199,14 @@ Physics in the last hundred years turned the old picture round. At first, the fi
 ### Living bodies make fields, and some animals hunt by them · *defined*
 **Definition:** Every living body makes weak electric and magnetic fields, because charged particles move in nerves and muscles. Some animals sense the electric fields of others.
 
-Your heart beats because electric charge moves through its muscle. Moving charge makes a magnetic field, so your heart has one. It is about ten lakh times weaker than the Earth's field, and doctors can still measure it with very sensitive instruments. Sharks and rays go further. Around their snouts are small jelly-filled pores. With these they sense the faint electric field of a fish hidden under sand. Bumblebees can tell the electric field of a flower. A bee who has just visited leaves the flower's field changed, and the next bee can sense that.
+Your heart beats because electric charge moves through its muscle. Moving charge makes a magnetic field, so your heart has one. It is hundreds of thousands of times weaker than the Earth's field, and doctors can still measure it with very sensitive instruments. Sharks and rays go further. Around their snouts are small jelly-filled pores. With these they sense the faint electric field of a fish hidden under sand. Bumblebees can tell the electric field of a flower. A bee who has just visited leaves the flower's field changed, and the next bee can sense that.
 - e.g. Gerhard Baule and Richard McFee first measured the magnetic field of a human heart in 1963.
 - e.g. Daniel Robert's group at Bristol reported the bumblebee result in 2013.
 - e.g. You also have a gravity field. You pull the Earth up towards you exactly as hard as the Earth pulls you down.
 ### Engineers use fields to lift trains, look inside bodies and find the way · *defined*
 **Definition:** Many machines work by making or measuring a field: maglev trains, hospital scanners, compasses in phones and gravity surveys.
 
-Once a field can be made and measured, it can be put to work. A maglev train has no wheels on the track. Magnetic fields hold the train a small gap above the guideway, so there is no rolling friction. The maglev line in Shanghai has carried passengers at up to 431 kilometres per hour. A hospital MRI scanner puts the body in a field about 30,000 times stronger than the Earth's. The hydrogen nuclei in the body's water line up with the field, and the machine reads their signals to draw the soft parts inside. A phone holds a sensor the size of a grain of rice that measures the Earth's field and turns the map to face the right way.
+Once a field can be made and measured, it can be put to work. A maglev train has no wheels on the track. Magnetic fields hold the train a small gap above the guideway, so there is no rolling friction. The maglev line in Shanghai has carried passengers at up to 431 kilometres per hour, until its speed was lowered in 2021. A hospital MRI scanner puts the body in a field about 30,000 times stronger than the Earth's. The hydrogen nuclei in the body's water line up with the field, and the machine reads their signals to draw the soft parts inside. A phone holds a sensor the size of a grain of rice that measures the Earth's field and turns the map to face the right way.
 - e.g. Ships once carried a compass in a bowl of oil, hung so that it stayed level in the waves.
 - e.g. Two satellites called GRACE flew one behind the other and measured the changing gap between them. From this, scientists mapped the Earth's gravity field and saw groundwater falling under north India.
 
@@ -221,7 +221,7 @@ Once a field can be made and measured, it can be put to work. A maglev train has
 *What people believed before:* A magnet or the Earth acts directly on a distant thing, at once, with nothing in the space between them.
 
 ## Challenging perspectives
-- **A spinning disc of a special cold material can weaken gravity above it.** (Eugene Podkletnov, in reports from 1992 and 1996; *rejected*)  
+- **A spinning disc of a special cold material can weaken gravity above it.** (Eugene Podkletnov, in reports from 1992 and the mid-1990s; *rejected*)  
   For: He reported that small objects hung above his spinning, very cold disc lost up to about two per cent of their weight.  
   Against: Several laboratories, including a team funded by NASA, tried to repeat the test and found no change in weight. No accepted theory allows a gravity shield.
 - **Birds sense the Earth's field through a chemical step in the eye that depends on quantum physics.** (Klaus Schulten in 1978, and Henrik Mouritsen and Peter Hore in work published in 2021; *debated*)  

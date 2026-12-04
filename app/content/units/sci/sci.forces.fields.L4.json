@@ -113,7 +113,7 @@
    "definition": "Indian astronomers wrote that things fall because the Earth attracts them, many centuries before Newton gave the rule for how strong the attraction is.",
    "description": "Why does a lime fall? For a long time the usual answer in Europe was that heavy things seek their natural place, the centre of the world. In India, Brahmagupta wrote in 628 CE that bodies fall towards the Earth because it is in the nature of the Earth to attract them. He compared this with water, whose nature is to flow. In about 1150 CE, Bhaskara the second wrote that the Earth has a power of attraction, and draws heavy things in the sky towards itself. Neither gave a rule for how the pull changes with distance. Neither linked the falling lime to the Moon. Newton did both, in 1687.",
    "examples": [
-    "Brahmagupta worked at Bhillamala, in what is now Rajasthan. Bhaskara the second is linked with the region where Karnataka and Maharashtra meet."
+    "Brahmagupta worked at Bhillamala, in what is now Rajasthan. Scholars still argue about where Bhaskara the second was born. Many place his home near Patan in Maharashtra, some say Beed, and some older books name places in Karnataka."
    ],
    "perspectives": [
     {
@@ -210,7 +210,7 @@
    "definition": "Magnetoreception is the sensing of magnetic fields by a living being. Many animals and some bacteria have this sense. How most animals do it is still argued.",
    "description": "People need a compass to sense the Earth's field. Many other beings sense the field with their own bodies. Young sea turtles, tested in tanks ringed with wire coils, change their swimming direction when the field around them is changed. Robins in a cage hop towards their travel direction, and turn when the field is turned. Some bacteria grow a chain of tiny magnetic crystals inside their one-celled bodies and swim along the field lines. For the bacteria the working is clear. For birds and turtles, scientists agree that they sense the field, and disagree on the sensor.",
    "examples": [
-    "Salvatore Bellini in Italy described magnet-following bacteria in 1963, but his report was not widely published. Richard Blakemore found them again in 1975 and is usually given the credit.",
+    "Salvatore Bellini in Italy described magnet-following bacteria in 1963. His reports reached only a few Italian universities and were not printed until 2009. Richard Blakemore found them again in 1975 and is usually given the credit.",
     "Roswitha and Wolfgang Wiltschko showed in 1972 that robins read the tilt of the field lines, not which end is north."
    ],
    "perspectives": [
@@ -237,7 +237,7 @@
    "description": "The field idea works for gravity too. Around the Earth, every point has a direction, towards the centre of the Earth, and a strength. A newton is the unit of force. Near the ground, the field pulls each kilogram with about 9.8 newtons. On the Moon's surface, the Moon's field pulls each kilogram with about 1.6 newtons. The Earth's field is slightly uneven, because rock is not spread evenly inside. Satellites have mapped these bumps and dips. The deepest dip on the whole planet lies in the Indian Ocean, south of Sri Lanka. There the sea surface sits about 100 metres lower than the average shape of the Earth.",
    "examples": [
     "You weigh very slightly less in Kanyakumari than in Delhi. This is partly because the spinning Earth bulges at the equator, and partly because of what lies below.",
-    "In 2023 two scientists at the Indian Institute of Science in Bengaluru, Debanjan Pal and Attreyee Ghosh, proposed a cause. They say that hot, light rock rising under the ocean floor makes the Indian Ocean dip.",
+    "In 2023 Debanjan Pal and Attreyee Ghosh of the Indian Institute of Science in Bengaluru proposed a cause. Their models say hot, light rock rises from deep under Africa and spreads under the Indian Ocean. This helps make the dip.",
     "Geologists carry very exact gravity meters over the land to find dense ores and hidden hollows underground."
    ],
    "perspectives": [],
@@ -365,7 +365,7 @@
    "concept": "Living bodies make fields, and some animals hunt by them",
    "status": "defined",
    "definition": "Every living body makes weak electric and magnetic fields, because charged particles move in nerves and muscles. Some animals sense the electric fields of others.",
-   "description": "Your heart beats because electric charge moves through its muscle. Moving charge makes a magnetic field, so your heart has one. It is about ten lakh times weaker than the Earth's field, and doctors can still measure it with very sensitive instruments. Sharks and rays go further. Around their snouts are small jelly-filled pores. With these they sense the faint electric field of a fish hidden under sand. Bumblebees can tell the electric field of a flower. A bee who has just visited leaves the flower's field changed, and the next bee can sense that.",
+   "description": "Your heart beats because electric charge moves through its muscle. Moving charge makes a magnetic field, so your heart has one. It is hundreds of thousands of times weaker than the Earth's field, and doctors can still measure it with very sensitive instruments. Sharks and rays go further. Around their snouts are small jelly-filled pores. With these they sense the faint electric field of a fish hidden under sand. Bumblebees can tell the electric field of a flower. A bee who has just visited leaves the flower's field changed, and the next bee can sense that.",
    "examples": [
     "Gerhard Baule and Richard McFee first measured the magnetic field of a human heart in 1963.",
     "Daniel Robert's group at Bristol reported the bumblebee result in 2013.",
@@ -380,7 +380,7 @@
    "concept": "Engineers use fields to lift trains, look inside bodies and find the way",
    "status": "defined",
    "definition": "Many machines work by making or measuring a field: maglev trains, hospital scanners, compasses in phones and gravity surveys.",
-   "description": "Once a field can be made and measured, it can be put to work. A maglev train has no wheels on the track. Magnetic fields hold the train a small gap above the guideway, so there is no rolling friction. The maglev line in Shanghai has carried passengers at up to 431 kilometres per hour. A hospital MRI scanner puts the body in a field about 30,000 times stronger than the Earth's. The hydrogen nuclei in the body's water line up with the field, and the machine reads their signals to draw the soft parts inside. A phone holds a sensor the size of a grain of rice that measures the Earth's field and turns the map to face the right way.",
+   "description": "Once a field can be made and measured, it can be put to work. A maglev train has no wheels on the track. Magnetic fields hold the train a small gap above the guideway, so there is no rolling friction. The maglev line in Shanghai has carried passengers at up to 431 kilometres per hour, until its speed was lowered in 2021. A hospital MRI scanner puts the body in a field about 30,000 times stronger than the Earth's. The hydrogen nuclei in the body's water line up with the field, and the machine reads their signals to draw the soft parts inside. A phone holds a sensor the size of a grain of rice that measures the Earth's field and turns the map to face the right way.",
    "examples": [
     "Ships once carried a compass in a bowl of oil, hung so that it stayed level in the waves.",
     "Two satellites called GRACE flew one behind the other and measured the changing gap between them. From this, scientists mapped the Earth's gravity field and saw groundwater falling under north India."
@@ -412,7 +412,7 @@
  "challenging": [
   {
    "claim": "A spinning disc of a special cold material can weaken gravity above it.",
-   "who": "Eugene Podkletnov, in reports from 1992 and 1996",
+   "who": "Eugene Podkletnov, in reports from 1992 and the mid-1990s",
    "for": "He reported that small objects hung above his spinning, very cold disc lost up to about two per cent of their weight.",
    "against": "Several laboratories, including a team funded by NASA, tried to repeat the test and found no change in weight. No accepted theory allows a gravity shield.",
    "status": "rejected",
@@ -634,23 +634,7 @@
   "main_investigation": "Clip on a Leash: hold a threaded steel clip in mid-air with a magnet, measure the widest gap that still holds it, then test what you can slide through the gap without the clip falling.",
   "verify": [
    "Vaisheshika Sutra lists the movement of the needle towards the lodestone among effects of adrishta (the unseen).",
-   "An old Chinese name for lodestone means 'loving stone', and Sanskrit ayaskanta means 'beloved of iron'.",
-   "Brahmagupta (628 CE) wrote that bodies fall because it is the Earth's nature to attract, as it is water's nature to flow. Bhaskara II (about 1150 CE) wrote of the Earth's power of attraction. Places linked with each.",
-   "Newton's letter to Bentley calls action at a distance through a vacuum an absurdity (paraphrased here).",
-   "Shen Kuo, about 1088 CE, described the south-pointing needle and its small offset from true south.",
-   "Salvatore Bellini described magnetotactic bacteria in 1963, before Blakemore in 1975.",
-   "The Indian Ocean geoid low is about 100 metres (often given as 106 metres). Pal and Ghosh, IISc, 2023.",
-   "Magnetic observatory at Colaba from the 1840s, moved to Alibag in the early 1900s.",
-   "Red aurora photographed from Hanle, Ladakh, in May 2024.",
-   "GW170817: about 13 crore light years away, gamma rays about 1.7 seconds after the gravitational waves.",
-   "LIGO-India site in Hingoli district, Maharashtra.",
-   "Shanghai maglev top passenger speed of 431 kilometres per hour.",
-   "Heart's magnetic field first measured by Baule and McFee in 1963, about a millionth of the Earth's field.",
-   "The Earth's main field has weakened by roughly a tenth since the 1840s.",
-   "The Einstein remark comparing the field's reality to a chair (paraphrased from 'The Evolution of Physics', 1938).",
-   "GRACE satellites showed groundwater loss under north India.",
-   "Podkletnov's reports of 1992 and 1996 and the failed replications.",
-   "Volunteers in Chennai run an olive ridley hatchery on the Besant Nagar stretch of beach."
+   "Brahmagupta (628 CE) on the Earth's nature to attract, and Bhaskara II (about 1150 CE) on its power of attraction: paraphrases of Sanskrit texts, secondary sources agree."
   ],
   "flashcard_words": [
    "force",
@@ -907,7 +891,7 @@
   {
    "term": "Maglev",
    "meaning": "A train that floats above its track on magnetic fields, so no wheels rub on the rail.",
-   "example": "The maglev line in Shanghai has carried passengers at up to 431 kilometres per hour.",
+   "example": "The maglev line in Shanghai has carried passengers at up to 431 kilometres per hour, until its speed was lowered in 2021.",
    "art": "A sleek train hovering a finger-width over a guideway."
   },
   {
