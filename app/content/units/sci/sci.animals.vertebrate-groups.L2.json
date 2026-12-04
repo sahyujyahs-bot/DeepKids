@@ -926,7 +926,7 @@
        "f": "Sardine",
        "b": "Fish. Fins, gills and scales.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-00.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-00.jpg",
         "credit": "Pranav Chandra Bose, CC BY, via iNaturalist"
        }
       },
@@ -950,7 +950,7 @@
        "f": "Rohu",
        "b": "Fish. Fins, gills and scales.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-03.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-03.jpg",
         "credit": "Rejoice Gassah, CC BY, via iNaturalist"
        }
       },
@@ -958,7 +958,7 @@
        "f": "Frog",
        "b": "Amphibian. Smooth damp skin, and starts life as a tadpole.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-04.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-04.jpg",
         "credit": "Haneesh K M, CC0, via iNaturalist"
        }
       },
@@ -966,7 +966,7 @@
        "f": "Toad",
        "b": "Amphibian. Damp, bumpy skin with no scales.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-05.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-05.jpg",
         "credit": "Siya ul haque, CC BY, via iNaturalist"
        }
       },
@@ -974,7 +974,7 @@
        "f": "Purple frog",
        "b": "Amphibian. Lives underground in the Western Ghats.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-06.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-06.jpg",
         "credit": "rajesh rocky, CC BY, via iNaturalist"
        }
       },
@@ -982,7 +982,7 @@
        "f": "House gecko",
        "b": "Reptile. Dry scales, lays eggs.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-07.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-07.jpg",
         "credit": "R K, CC BY, via iNaturalist"
        }
       },
@@ -990,7 +990,7 @@
        "f": "Cobra",
        "b": "Reptile. Dry scales, no legs, lays eggs.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-08.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-08.jpg",
         "credit": "Chayant Gonsalves, CC BY, via iNaturalist"
        }
       },
@@ -1006,7 +1006,7 @@
        "f": "Olive ridley turtle",
        "b": "Reptile. A shell and dry scales, lays eggs on a beach.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-10.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-10.jpg",
         "credit": "Sundar Lakshmanan, CC BY, via iNaturalist"
        }
       },
@@ -1014,7 +1014,7 @@
        "f": "Crow",
        "b": "Bird. Feathers and a beak.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-11.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-11.jpg",
         "credit": "avocat, CC BY, via iNaturalist"
        }
       },
@@ -1022,19 +1022,23 @@
        "f": "Peacock",
        "b": "Bird. Feathers and a beak, and can fly up into trees.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-12.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-12.jpg",
         "credit": "Parth Kansara, CC BY, via iNaturalist"
        }
       },
       {
        "f": "Hen",
-       "b": "Bird. Feathers, lays eggs with hard shells."
+       "b": "Bird. Feathers, lays eggs with hard shells.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L2-g1-0-13.jpg",
+        "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Duck",
        "b": "Bird. Feathers, and swims with webbed feet.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-14.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-14.jpg",
         "credit": "sunnyjosef, CC BY, via iNaturalist"
        }
       },
@@ -1042,7 +1046,7 @@
        "f": "Cow",
        "b": "Mammal. Hair, and feeds her calf milk.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-15.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-15.jpg",
         "credit": "Ashwin Srinivasan, CC BY, via iNaturalist"
        }
       },
@@ -1050,7 +1054,7 @@
        "f": "Bat",
        "b": "Mammal. Fur, and feeds her baby milk.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-16.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-16.jpg",
         "credit": "Tejas M, CC BY, via iNaturalist"
        }
       },
@@ -1058,7 +1062,7 @@
        "f": "River dolphin",
        "b": "Mammal. Breathes air and feeds her baby milk.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-17.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-17.jpg",
         "credit": "Fábio Olmos, CC BY, via iNaturalist"
        }
       },
@@ -1066,7 +1070,7 @@
        "f": "Pangolin",
        "b": "Mammal. Scales, but some hair too, and feeds her baby milk.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-18.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-18.jpg",
         "credit": "Shedron Mukhumo, CC BY, via iNaturalist"
        }
       },
@@ -1074,7 +1078,7 @@
        "f": "Elephant",
        "b": "Mammal. Hair, and feeds her calf milk.",
        "img": {
-        "src": "media/cards/vertebrate-groups-g1-0-19.jpg",
+        "src": "media/cards/vertebrate-groups-L2-g1-0-19.jpg",
         "credit": "Morten Ross, CC BY, via iNaturalist"
        }
       }

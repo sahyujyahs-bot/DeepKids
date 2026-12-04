@@ -437,10 +437,34 @@
      "kind": "board",
      "title": "A clock board split into four parts: dawn, day, dusk and night",
      "items": [
-      "DAWN: the first light",
-      "DAY: bright sunshine",
-      "DUSK: the Sun is setting",
-      "NIGHT: dark"
+      {
+       "f": "DAWN: the first light",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "DAY: bright sunshine",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "DUSK: the Sun is setting",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "NIGHT: dark",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
@@ -497,7 +521,11 @@
       },
       {
        "f": "Bean leaves held flat",
-       "b": "DAY. Bean leaves are held out flat in the day."
+       "b": "DAY. Bean leaves are held out flat in the day.",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L3-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Squirrel running on a wall",
@@ -581,7 +609,11 @@
       },
       {
        "f": "Bean leaves hanging down",
-       "b": "NIGHT. Bean leaves droop at night."
+       "b": "NIGHT. Bean leaves droop at night.",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L3-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Small songbirds migrating high in the sky",

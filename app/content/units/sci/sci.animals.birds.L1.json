@@ -335,7 +335,11 @@
       },
       {
        "f": "Paper kite",
-       "b": "Not a bird. A paper kite flies, but was never alive."
+       "b": "Not a bird. A paper kite flies, but was never alive.",
+       "img": {
+        "src": "media/cards/birds-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Black kite (the brown bird circling over the city)",
@@ -355,7 +359,11 @@
       },
       {
        "f": "Aeroplane",
-       "b": "Not a bird. An aeroplane flies, but has no feathers and is a machine."
+       "b": "Not a bird. An aeroplane flies, but has no feathers and is a machine.",
+       "img": {
+        "src": "media/cards/birds-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

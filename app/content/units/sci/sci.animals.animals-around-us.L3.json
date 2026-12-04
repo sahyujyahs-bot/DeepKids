@@ -569,35 +569,35 @@
       {
        "f": "Crow",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-00.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-00.jpg",
         "credit": "avocat, CC BY, via iNaturalist"
        }
       },
       {
        "f": "Baya weaver bird",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-01.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-01.jpg",
         "credit": "Ram Dayal Vaishnav, CC BY, via iNaturalist"
        }
       },
       {
        "f": "Tailorbird",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-02.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-02.jpg",
         "credit": "Pearson Scott Foresman, Public domain, via Wikimedia Commons"
        }
       },
       {
        "f": "Rock pigeon",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-03.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-03.jpg",
         "credit": "Trougnouf, CC BY 4.0, via Wikimedia Commons"
        }
       },
       {
        "f": "Honey bee",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-04.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-04.jpg",
         "credit": "John Severns (Severnjc), Public domain, via Wikimedia Commons"
        }
       },
@@ -605,7 +605,7 @@
       {
        "f": "Spider",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-06.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-06.jpg",
         "credit": "Vijay Barve, CC0, via iNaturalist"
        }
       },
@@ -619,35 +619,35 @@
       {
        "f": "Indian grey hornbill",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-08.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-08.jpg",
         "credit": "Jagdish Singh Negi, CC BY, via iNaturalist"
        }
       },
       {
        "f": "Rat",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-09.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-09.jpg",
         "credit": "Ansil B.R., CC BY, via iNaturalist"
        }
       },
       {
        "f": "Fruit bat",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-10.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-10.jpg",
         "credit": "Tejas M, CC BY, via iNaturalist"
        }
       },
       {
        "f": "Potter wasp",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-11.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-11.jpg",
         "credit": "Hopeland, CC BY, via iNaturalist"
        }
       },
       {
        "f": "Palm squirrel",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-12.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-12.jpg",
         "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
        }
       },
@@ -661,14 +661,14 @@
       {
        "f": "Black ant",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-14.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-14.jpg",
         "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
        }
       },
       {
        "f": "Earthworm",
        "img": {
-        "src": "media/cards/animals-around-us-g1-0-15.jpg",
+        "src": "media/cards/animals-around-us-L3-g1-0-15.jpg",
         "credit": "renjus box, CC BY, via iNaturalist"
        }
       }
@@ -875,7 +875,7 @@
        "f": "Crow",
        "b": "SUN: a day animal",
        "img": {
-        "src": "media/cards/animals-around-us-g2-0-00.jpg",
+        "src": "media/cards/animals-around-us-L3-g2-0-00.jpg",
         "credit": "avocat, CC BY, via iNaturalist"
        }
       },
@@ -883,7 +883,7 @@
        "f": "Owl",
        "b": "MOON: a night animal",
        "img": {
-        "src": "media/cards/animals-around-us-g2-0-01.jpg",
+        "src": "media/cards/animals-around-us-L3-g2-0-01.jpg",
         "credit": "Parth Kansara, CC BY, via iNaturalist"
        }
       },
@@ -891,7 +891,7 @@
        "f": "Fruit bat",
        "b": "MOON: a night animal",
        "img": {
-        "src": "media/cards/animals-around-us-g2-0-02.jpg",
+        "src": "media/cards/animals-around-us-L3-g2-0-02.jpg",
         "credit": "Tejas M, CC BY, via iNaturalist"
        }
       },
@@ -907,7 +907,7 @@
        "f": "House gecko",
        "b": "MOON: a night animal",
        "img": {
-        "src": "media/cards/animals-around-us-g2-0-04.jpg",
+        "src": "media/cards/animals-around-us-L3-g2-0-04.jpg",
         "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
        }
       },
@@ -915,29 +915,41 @@
        "f": "Butterfly",
        "b": "SUN: a day animal",
        "img": {
-        "src": "media/cards/animals-around-us-g2-0-05.jpg",
+        "src": "media/cards/animals-around-us-L3-g2-0-05.jpg",
         "credit": "Devin, CC BY, via iNaturalist"
        }
       },
       {
        "f": "Mosquito",
-       "b": "SUNSET LINE: many mosquitoes are busiest at dawn and dusk. Some kinds bite by day and some at night."
+       "b": "SUNSET LINE: many mosquitoes are busiest at dawn and dusk. Some kinds bite by day and some at night.",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-06.jpg",
+        "credit": "renjus box, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Firefly",
-       "b": "MOON: a night animal"
+       "b": "MOON: a night animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-07.jpg",
+        "credit": "Teja Yantrapalli, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Pigeon",
        "b": "SUN: a day animal",
        "img": {
-        "src": "media/cards/animals-around-us-g2-0-08.jpg",
+        "src": "media/cards/animals-around-us-L3-g2-0-08.jpg",
         "credit": "Trougnouf, CC BY 4.0, via Wikimedia Commons"
        }
       },
       {
        "f": "Cockroach",
-       "b": "MOON: a night animal"
+       "b": "MOON: a night animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-09.jpg",
+        "credit": "Boson, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Honey bee",
@@ -949,7 +961,11 @@
       },
       {
        "f": "Jackal",
-       "b": "MOON: a night animal"
+       "b": "MOON: a night animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-11.jpg",
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Myna",
@@ -961,7 +977,11 @@
       },
       {
        "f": "Moth",
-       "b": "MOON: a night animal"
+       "b": "MOON: a night animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-13.jpg",
+        "credit": "Jaya Rakesh, CC0, via iNaturalist"
+       }
       },
       {
        "f": "Frog",
@@ -1013,11 +1033,19 @@
       },
       {
        "f": "Rooster",
-       "b": "SUN: a day animal"
+       "b": "SUN: a day animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-20.jpg",
+        "credit": "Mohit Girotra, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Bulbul",
-       "b": "SUN: a day animal"
+       "b": "SUN: a day animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-21.jpg",
+        "credit": "Julie Mount, CC0, via iNaturalist"
+       }
       },
       {
        "f": "Rat",
@@ -1029,7 +1057,11 @@
       },
       {
        "f": "Night heron",
-       "b": "MOON: a night animal"
+       "b": "MOON: a night animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-23.jpg",
+        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+       }
       }
      ]
     },
@@ -1037,9 +1069,27 @@
      "kind": "board",
      "title": "Three signs for the floor",
      "items": [
-      "SUN: day animals (diurnal)",
-      "MOON: night animals (nocturnal)",
-      "SUNSET LINE: dawn and dusk animals (crepuscular)"
+      {
+       "f": "SUN: day animals (diurnal)",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "MOON: night animals (nocturnal)",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "SUNSET LINE: dawn and dusk animals (crepuscular)",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],
