@@ -104,7 +104,7 @@ def page(title, desc, path, body, extra_ld='', app='/', image=None, body_class='
 <div class="top"><a class="brand" href="/learn/"><img src="/icons/icon-192.png" alt="" width="30" height="30">DeepKids Gurukul</a><a class="btn sm" href="{app}">Open the app</a></div>
 <main>
 {body}
-<p class="foot"><a href="/learn/">Lessons</a> · <a href="/learn/homeschool-science-curriculum-india/">Curriculum</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+<p class="foot"><a href="/learn/">Lessons</a> · <a href="/homeschool-science-curriculum-india/">Curriculum</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
 </main>
 </body>
 </html>
@@ -207,7 +207,7 @@ def build(pub):
     # the hub: every lesson, by subject and topic
     b = ['<p class="crumbs"><a href="/">DeepKids Gurukul</a> › Lessons</p>', '<h1>Lessons for curious children</h1>',
          '<p class="lead">Previews of the lessons inside DeepKids Gurukul, the homeschooling app for Indian families. Each page shows a taste of the lesson and everything the app holds for it.</p>']
-    b.append('<div class="card"><h3><a href="/learn/homeschool-science-curriculum-india/">Homeschool science curriculum, Classes 1 to 5</a></h3><p>Topics by class, matched to NCERT, Cambridge Primary and NIOS. '
+    b.append('<div class="card"><h3><a href="/homeschool-science-curriculum-india/">Homeschool science curriculum, Classes 1 to 5</a></h3><p>Topics by class, matched to NCERT, Cambridge Primary and NIOS. '
              + ' · '.join(f'<a href="/learn/class-{c}-science/">Class {c}</a>' for c in range(1, 6)) + '</p></div>')
     b.append('<div class="card"><h3><a href="/learn/howandwhy/">How and why: the questions children ask</a></h3><p>%d questions, answered plainly, with the different views shown side by side.</p></div>' % len(QUESTIONS))
     for subj in sorted({u['id'].split('.')[0] for u in units}, key=lambda s: s != 'sci'):

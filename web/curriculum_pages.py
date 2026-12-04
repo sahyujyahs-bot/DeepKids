@@ -1,4 +1,4 @@
-"""The curriculum page /learn/homeschool-science-curriculum-india/ and one hub per class, /learn/class-<n>-science/.
+"""The curriculum page /homeschool-science-curriculum-india/ and one hub per class, /learn/class-<n>-science/.
 
 The hubs list every written science lesson at that class and show which NCERT, Cambridge and NIOS chapters each topic
 covers (from the combined plan in app/build/data.json). Called by web/build_web.py after unit_pages.build.
@@ -6,7 +6,7 @@ covers (from the combined plan in app/build/data.json). Called by web/build_web.
 import glob, json, os
 from unit_pages import ROOT, SITE, esc, slug, nice, cut, page
 
-CURRICULUM = '/learn/homeschool-science-curriculum-india/'
+CURRICULUM = '/homeschool-science-curriculum-india/'
 BOARDS = {'ncert': 'NCERT', 'cambridge': 'Cambridge Primary', 'nios': 'NIOS'}
 CLASSES = (1, 2, 3, 4, 5)
 hub_path = lambda c: f'/learn/class-{c}-science/'
