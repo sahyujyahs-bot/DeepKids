@@ -100,7 +100,7 @@
    "concept": "Nature moves genes between species too: a soil bacterium and the sweet potato",
    "status": "defined",
    "definition": "Some bacteria naturally insert pieces of their own DNA into the DNA of plants. Genes also pass between species of bacteria, and sometimes into animals.",
-   "description": "For a long time biologists thought a gene could only pass from parent to young. Then a soil bacterium, Agrobacterium, showed otherwise. These bacteria enter a wound in a plant and make the plant grow a lump. In 1977 Mary-Dell Chilton and her team in the United States proved how. The bacterium cuts out a piece of their own DNA and stitches it into the plant's DNA. In 2015 Tina Kyndt in Belgium read the DNA of nearly 300 kinds of cultivated sweet potato. Every one carried genes from Agrobacterium, put there thousands of years ago with no human help. People had been eating a naturally gene-altered crop all along.",
+   "description": "For a long time biologists thought a gene could only pass from parent to young. Then a soil bacterium, Agrobacterium, showed otherwise. These bacteria enter a wound in a plant and make the plant grow a lump. In 1977 Mary-Dell Chilton and her team in the United States proved how. The bacterium cuts out a piece of their own DNA and stitches it into the plant's DNA. In 2015 Tina Kyndt in Belgium read the DNA of nearly 300 kinds of cultivated sweet potato. Every one carried genes from Agrobacterium, put there long ago with no human help. People had been eating a naturally gene-altered crop all along.",
    "examples": [
     "Scientists learned to remove the bacterium's lump-making genes and put a chosen gene in their place. Agrobacterium became the main tool for adding genes to plants.",
     "Bacteria pass genes to unrelated bacteria so often that the family tree of bacteria looks partly like a net.",
@@ -165,7 +165,7 @@
    "concept": "Glowing fish: zebrafish from India's rivers, a jellyfish gene, and an argument about pets",
    "status": "debated",
    "definition": "A glowing zebrafish carries a gene from a jellyfish or a sea anemone. The gene makes a protein that glows, so the fish glows under blue light.",
-   "description": "Zebrafish are small striped fish native to rivers and paddy fields of India, Bangladesh and Nepal. Their eggs are see-through, so laboratories everywhere study them. In 1999 Zhiyuan Gong and his team in Singapore added the GFP gene to zebrafish eggs. The fish glowed green, and so did their young. Gong's aim was a fish who would light up when the water held a pollutant, as a living warning lamp. A company saw another use. From 2003 glowing zebrafish were sold in the United States as pets, the first gene-altered animals sold to the public. The fish seem as healthy as other zebrafish. Still, what would the fish choose?",
+   "description": "Zebrafish are small striped fish native to rivers and paddy fields of India, Bangladesh and Nepal. Their eggs are see-through, so laboratories everywhere study them. In 1999 Zhiyuan Gong and his team in Singapore added the GFP gene to zebrafish eggs. The fish glowed green, and so did their young. Gong's aim was a fish who would light up when the water held a pollutant, as a living warning lamp. A company saw another use. Around 2003 and 2004 glowing zebrafish went on sale as pets, among the first gene-altered animals sold to the public. The fish seem as healthy as other zebrafish. Still, what would the fish choose?",
    "examples": [
     "The glow is inherited, so the company breeds the fish in the ordinary way. Buyers are forbidden by contract to breed and sell them.",
     "Several countries do not allow the sale of gene-altered pet fish. In 2022 glowing zebrafish were reported living wild in streams in Brazil after escaping from fish farms."
@@ -216,7 +216,7 @@
    "description": "Cotton farmers in Maharashtra, Gujarat, Telangana and Tamil Nadu took up Bt cotton faster than almost any crop in history. In the first years, studies found fewer sprays against bollworms and higher harvests. Then things changed. By about 2015 the pink bollworm had become resistant to the Bt proteins across much of India. Other insects that Bt does not affect, such as whiteflies, multiplied. Spraying rose again. The seed is a hybrid, so its saved seed does not grow true, and farmers must buy it afresh each year. Researchers who look at the same twenty years still disagree about whether farmers gained overall.",
    "examples": [
     "A 2012 study by Jonas Kathage and Matin Qaim followed farm households for several years and reported harvests about a quarter higher and better incomes.",
-    "In 2020, Keshav Kranthi and Glenn Stone reviewed the records. Kranthi once led India's cotton research institute. They found that by 2018 farmers spent more on insect sprays than before Bt cotton arrived."
+    "In 2020, Keshav Kranthi and Glenn Stone reviewed the records. Kranthi once led India's cotton research institute. They found that farmers now spend more on insect sprays than before Bt cotton arrived."
    ],
    "perspectives": [
     {
@@ -239,7 +239,7 @@
    "concept": "Bt brinjal, mustard and golden rice: three food crops stalled between hope and doubt",
    "status": "debated",
    "definition": "Several gene-altered food crops have been developed for South Asia and held back by public debate, court cases and government decisions.",
-   "description": "Brinjal has grown in India for thousands of years, in more than two thousand local kinds. A Bt brinjal was ready by 2009. The environment minister, Jairam Ramesh, held public hearings in seven cities. In February 2010 he stopped its release until more independent safety studies were done. Bangladesh approved Bt brinjal in 2013, and farmers there grow it. A gene-altered mustard made by Deepak Pental's team at Delhi University was cleared for release in 2022. In 2024 two Supreme Court judges disagreed about it and the case went to a larger bench, so its future is still undecided. Golden rice carries genes that make the grain produce the yellow substance our bodies turn into vitamin A. It was first made in 2000, and is still not grown at scale anywhere.",
+   "description": "Brinjal has grown in India for thousands of years, in more than two thousand local kinds. A Bt brinjal was ready by 2009. The environment minister, Jairam Ramesh, held public hearings in seven cities. In February 2010 he stopped its release until more independent safety studies were done. Bangladesh approved Bt brinjal in 2013, and farmers there grow it. A gene-altered mustard made by Deepak Pental's team at Delhi University was cleared for release in 2022. In 2024 two Supreme Court judges disagreed about it and the case went to a larger bench, so its future is still undecided. Golden rice carries genes that make the grain produce the yellow substance our bodies turn into vitamin A. It was first made in 2000, and is still not grown at scale anywhere. A court in the Philippines, where it had been approved, ordered a stop to its commercial planting in 2024.",
    "examples": [
     "Studies in Bangladesh reported that farmers of Bt brinjal sprayed far less insecticide and earned more.",
     "At the 2010 hearings, farmers of Mattu Gulla, a brinjal grown only around one village near Udupi, feared that their own variety could be lost or mixed.",
@@ -386,7 +386,7 @@
    "concept": "Gene drives: an edit designed to spread through a whole wild species",
    "status": "debated",
    "definition": "A gene drive is a genetic change built so that nearly all of an animal's young inherit the change, in place of the usual half. It could spread through a wild population within some dozens of generations.",
-   "description": "Usually a gene from one parent reaches about half the young. In 2003 Austin Burt in London proposed building genes that copy themselves onto the partner chromosome, so that nearly all the young inherit them. With CRISPR this became possible. In 2014 Kevin Esvelt described how, and in the same paper he urged that no such animal be released without public discussion first. The main target is the mosquito who carries malaria, a disease that kills about six lakh people a year, most of them African children. In 2018 Andrea Crisanti's team released a drive into cages of mosquitoes. Within about a dozen generations the caged mosquitoes laid no eggs. No gene drive has been released in the wild.",
+   "description": "Usually a gene from one parent reaches about half the young. In 2003 Austin Burt in London proposed building genes that copy themselves onto the partner chromosome, so that nearly all the young inherit them. With CRISPR this became possible. In 2014 Kevin Esvelt described how, and in the same paper he urged that no such animal be released without public discussion first. The main target is the mosquito who carries malaria, a disease that kills about six lakh people a year, most of them African children. In 2018 Andrea Crisanti's team released a drive into cages of mosquitoes. Within seven to eleven generations the caged mosquitoes laid no eggs. As far as is publicly known, no gene drive has been released in the wild.",
    "examples": [
     "A released drive would not stop at a village boundary or a national border. Mosquitoes fly, and so one country's decision becomes everyone's.",
     "Bats, fish, dragonflies and birds eat mosquitoes, and some flowers are pollinated by them. What happens to these beings if one mosquito species vanishes has been studied only a little."
@@ -446,7 +446,7 @@
    "concept": "Who owns a seed, who decides, and who is left out?",
    "status": "debated",
    "definition": "Gene-altered seeds and gene-editing tools are covered by patents. Decisions about them are made by companies, scientists, governments and courts, and the people most affected often have the least say.",
-   "description": "A farmer who saves seed owns the next crop. A patented seed must be bought each season, and the owner sets the price. India took an unusual path. Its Protection of Plant Varieties and Farmers' Rights Act of 2001 says farmers may save, sow, exchange and share seed of any variety, as long as they do not sell it under the brand. In 2019 a soft-drink company sued potato farmers in Gujarat for growing its registered potato. After protests the company withdrew the cases, and in 2021 the plant-variety authority cancelled the company's registration. Courts later set that cancellation aside, and the Supreme Court has said that farmers who are sued can use the protection in the law. Ownership of knowledge is also at stake. In 1997 India's science council had a United States patent on using turmeric to heal wounds struck down, by showing old Indian texts that described it.",
+   "description": "A farmer who saves seed owns the next crop. A patented seed must be bought each season, and the owner sets the price. India took an unusual path. Its Protection of Plant Varieties and Farmers' Rights Act of 2001 says farmers may save, sow, exchange and share seed of any variety, as long as they do not sell it under the brand. In 2019 a soft-drink company sued potato farmers in Gujarat for growing its registered potato. After protests the company withdrew the cases, and in 2021 the plant-variety authority cancelled the company's registration. Courts later set that cancellation aside, and the Supreme Court has said that farmers who are sued can use the protection in the law. Ownership of knowledge is also at stake. In 1997 India's science council had a United States patent on using turmeric to heal wounds struck down. It showed old Indian texts that described the use.",
    "examples": [
     "A gene that lets rice survive about two weeks under flood water was found in an old farmers' rice of Odisha. Breeders moved it into popular varieties by ordinary crossing, and lakhs of farmers now grow them.",
     "Public hearings on Bt brinjal in 2010 drew thousands of farmers, scientists and consumers. It was a rare case of a technology being debated in the open before the decision."
@@ -492,15 +492,15 @@
    "claim": "Gene-altered foods now on sale are as safe to eat as other foods.",
    "who": "The United States National Academies of Sciences in a 2016 review, the World Health Organization, and most food-safety agencies",
    "for": "The 2016 review examined about 900 studies and twenty years of health records in countries that eat these foods and countries that do not. It found no pattern of harm to health.",
-   "against": "Critics, including a group of about 300 scientists who signed a statement in 2015, say that long-term feeding studies are few and that many tests are paid for by the seed companies. Safety of eating also says nothing about effects on farms, insects and seed ownership, which need separate study.",
+   "against": "Critics, including about 300 scientists who signed a statement in 2015, say that long-term feeding studies are few. They add that many tests are paid for by the seed companies. Safety of eating also says nothing about effects on farms, insects and seed ownership, which need separate study.",
    "status": "accepted",
    "context": "Most scientific bodies accept this. It is listed here because the objections are about who does the testing, and that is a fair question."
   },
   {
    "claim": "Inheritable gene editing of humans should be banned for ever, everywhere.",
-   "who": "A group of scientists and ethicists including Eric Lander, Françoise Baylis and Emmanuelle Charpentier called in 2019 for a worldwide pause, and some campaigners want a permanent ban",
+   "who": "A group of scientists and ethicists, including Eric Lander, Françoise Baylis and Emmanuelle Charpentier, called in 2019 for a worldwide pause. Some campaigners want a permanent ban.",
    "for": "The person changed cannot consent, mistakes pass to all descendants, and the practice could slide from preventing disease to choosing traits.",
-   "against": "Other scientists, such as George Church and Jennifer Doudna, did not sign that call and preferred other ways, such as strict rules and shared international standards. Some argue that for a few families it may one day be the only way to have a healthy child, and that clear rules work better than a ban that could push the work into secrecy.",
+   "against": "Other scientists, such as Jennifer Doudna, did not sign that call. Many argued that strict rules and shared international standards would work better than a pause. Some say that for a few families it may one day be the only way to have a healthy child. They add that clear rules work better than a ban, which could push the work into secrecy.",
    "status": "debated",
    "context": "Experts who agree that it must not be done now still disagree on whether the door should be locked or only closed."
   },
@@ -2402,7 +2402,7 @@
      "t": "truefalse",
      "p": "Sweet potatoes carry bacterial genes that scientists put there.",
      "a": false,
-     "why": "False. Nearly 300 kinds of cultivated sweet potato carry genes from Agrobacterium, put there thousands of years ago with no human help.",
+     "why": "False. Nearly 300 kinds of cultivated sweet potato carry genes from Agrobacterium, put there long ago with no human help.",
      "outcome": 2
     },
     {
