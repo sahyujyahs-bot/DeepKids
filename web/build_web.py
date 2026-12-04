@@ -3,7 +3,7 @@
     python3 web/build_web.py
 
 Reads app/build/template.html (the app after all UI patches) and app/build/data.json (all content),
-and writes web/public/: index.html, app.js, data.json, data-items.json, platform.js, sw.js, manifest, icons, _headers.
+and writes web/public/: index.html, app.js, data.json, platform.js, sw.js, manifest, icons, _headers.
 web/public/config.js is written once with empty values; fill it in (see web/SETUP.md) and it is never overwritten.
 """
 import hashlib, json, os, re, shutil
@@ -37,7 +37,7 @@ for a, b in WORDS:
 head = head.replace('<meta name="claude:viewport-fit-sides" content="cover">', '')
 
 
-# the public landing page: real text for search engines and first-time visitors; platform.js shows it to anyone not signed in
+# the welcome screen is drawn by script, so the same words also sit in the page as plain text for crawlers that don't run script
 LANDING = open(os.path.join(WEB, 'src/landing.html')).read()
 head = head.replace('<title>DeepKids Gurukul</title>', '<title>DeepKids Gurukul: the homeschooling app for Indian families</title>')
 
@@ -49,14 +49,21 @@ build = app_hash + data_hash[:4] + plat_hash
 
 os.makedirs(os.path.join(PUB, 'icons'), exist_ok=True)
 open(os.path.join(PUB, 'app.js'), 'w').write(script)
-# The site host refuses any single file over 25 MiB, and the content passed that. So the activity library (`items`, the
-# biggest part) is its own file, data-items.json; the sign-in layer (platform.js) loads both and joins them again.
-content = json.loads(DATA)
-items = content.pop('items')
-for name, part in (('data.json', content), ('data-items.json', {'items': items})):
-    text = json.dumps(part, ensure_ascii=False, separators=(',', ':'))
-    assert len(text.encode()) < 20 * 1024 * 1024, name + ' is close to the 25 MiB limit of the site host'
-    open(os.path.join(PUB, name), 'w').write(text)  # plain JSON: the browser reads it about three times faster than the same thing as script
+# The site host refuses any file over 25 MB and the content is now about that size, so the lesson list (`items`, the bulk)
+# goes in parts of about 6 MB (data-items-<n>.json) and data.json keeps the rest; platform.js joins them back
+for f in os.listdir(PUB):
+    if re.fullmatch(r'data-items-\d+\.json', f): os.remove(os.path.join(PUB, f))
+_d = json.loads(DATA)
+_items, _d['items'] = _d['items'], []
+_parts, _cur, _size = [], [], 0
+for it in _items:
+    _j = json.dumps(it, separators=(',', ':'), ensure_ascii=False)
+    if _cur and _size + len(_j) > 6_000_000: _parts.append(_cur); _cur, _size = [], 0
+    _cur.append(it); _size += len(_j)
+if _cur: _parts.append(_cur)
+for n, part in enumerate(_parts):
+    open(os.path.join(PUB, f'data-items-{n}.json'), 'w').write(json.dumps(part, separators=(',', ':'), ensure_ascii=False))
+open(os.path.join(PUB, 'data.json'), 'w').write(json.dumps(_d, separators=(',', ':'), ensure_ascii=False))  # plain JSON: the browser reads it about three times faster than the same thing as script
 shutil.copy(os.path.join(WEB, 'src/platform.js'), os.path.join(PUB, 'platform.js'))
 shutil.copy(os.path.join(ROOT, 'app/content/welcome.json'), os.path.join(PUB, 'welcome.json'))  # the sign-in page's slides: the same list the app uses
 shutil.copy(os.path.join(WEB, 'src/about.html'), os.path.join(PUB, 'about.html'))  # a public page that says what the app is, for search engines and people
@@ -129,14 +136,13 @@ index = f'''<!doctype html>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GYJLZ0FVJE"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","G-GYJLZ0FVJE",{{allow_google_signals:false,allow_ad_personalization_signals:false}})</script>
 {head}
-<script>try{{if(localStorage.getItem("dk-guest")||Object.keys(localStorage).some(function(k){{return/^sb-.*-auth-token$/.test(k)}}))document.documentElement.className="dk-in"}}catch(e){{}}</script>
 <style>html,body{{margin:0;background:var(--bg,#FFF6EC)}}#dkLoading{{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}}</style>
 </head>
 <body>
 <div id="dkLoading">DeepKids Gurukul is opening…</div>
 {LANDING}
 {body}
-<script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{data_hash}"</script>
+<script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{data_hash}";window.DK_ITEMPARTS={len(_parts)}</script>
 <script src="/config.js?v={build}"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
 <script src="/platform.js?v={build}"></script>
@@ -192,13 +198,11 @@ open(os.path.join(PUB, '_headers'), 'w').write('''/*
   Cache-Control: no-cache
 /app.js
   Cache-Control: public, max-age=31536000, immutable
-/data.json
-  Cache-Control: public, max-age=31536000, immutable
-/data-items.json
+/data*.json
   Cache-Control: public, max-age=31536000, immutable
 /platform.js
   Cache-Control: public, max-age=31536000, immutable
 /vendor/*
   Cache-Control: public, max-age=31536000, immutable
 ''')
-print('built web/public', build, f'app.js {len(script)//1024} KB, data.json + data-items.json {len(DATA)//1024} KB')
+print('built web/public', build, f'app.js {len(script)//1024} KB, data.json {len(DATA)//1024} KB')

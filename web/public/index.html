@@ -8240,100 +8240,23 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   }
 }
 </style>
-<script>try{if(localStorage.getItem("dk-guest")||Object.keys(localStorage).some(function(k){return/^sb-.*-auth-token$/.test(k)}))document.documentElement.className="dk-in"}catch(e){}</script>
 <style>html,body{margin:0;background:var(--bg,#FFF6EC)}#dkLoading{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}</style>
 </head>
 <body>
 <div id="dkLoading">DeepKids Gurukul is opening…</div>
-<style>
-  #dkLanding { position: fixed; inset: 0; z-index: 100000; overflow: auto; background: #FFF6EC; color: #1F2440; font: 17px/1.6 system-ui, sans-serif; }
-  #dkLanding * { box-sizing: border-box; }
-  #dkLanding .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
-  #dkLanding header { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
-  #dkLanding .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; }
-  #dkLanding .brand img { width: 36px; height: 36px; }
-  #dkLanding .hero { display: grid; gap: 24px; align-items: center; padding: 20px 0 40px; }
-  #dkLanding h1 { font-size: clamp(30px, 6vw, 52px); line-height: 1.1; margin: 0 0 12px; }
-  #dkLanding h2 { font-size: clamp(22px, 3.6vw, 30px); line-height: 1.2; margin: 0 0 12px; }
-  #dkLanding h3 { font-size: 18px; margin: 0 0 4px; }
-  #dkLanding p { margin: 6px 0; }
-  #dkLanding .lead { font-size: 19px; color: #3b3f5c; }
-  #dkLanding .muted { color: #5b5f7a; font-size: 15px; }
-  #dkLanding .hero img { width: 100%; max-width: 420px; height: auto; margin: 0 auto; display: block; }
-  #dkLanding .cta { display: inline-block; margin-top: 14px; padding: 13px 26px; border: 0; border-radius: 999px; background: #c8402f; color: #fff; font: 700 17px system-ui, sans-serif; text-decoration: none; cursor: pointer; }
-  #dkLanding .cta.small { margin: 0; padding: 9px 18px; font-size: 15px; }
-  #dkLanding section { padding: 32px 0; }
-  #dkLanding .band { background: #fff; }
-  #dkLanding .grid { display: grid; gap: 16px; }
-  #dkLanding .card { background: #FFF6EC; border-radius: 16px; padding: 16px 18px; }
-  #dkLanding .band .card { border: 1px solid #f0e2d0; }
-  #dkLanding a { color: #c8402f; }
-  #dkLanding a.cta { color: #fff; }
-  #dkLanding footer { padding: 28px 0 48px; }
-  @media (min-width: 760px) {
-    #dkLanding .hero { grid-template-columns: 1.2fr 1fr; padding: 40px 0 56px; }
-    #dkLanding .grid.two { grid-template-columns: 1fr 1fr; }
-    #dkLanding .grid.four { grid-template-columns: repeat(4, 1fr); }
-  }
-  html.dk-in #dkLanding { display: none; }
-  html:not(.dk-in) #dkLoading { display: none; }
-</style>
-<div id="dkLanding" role="main">
-  <div class="wrap">
-    <header>
-      <span class="brand"><img src="/icons/icon-192.png" alt="" width="36" height="36">DeepKids Gurukul</span>
-      <button class="cta small" data-dk-start>Open the app</button>
-    </header>
-
-    <div class="hero">
-      <div>
-        <h1>The homeschooling app for Indian families</h1>
-        <p class="lead">DeepKids Gurukul plans each day, guides you through every lesson, and keeps track of what your child has learned. For children aged 6 to 10, following NCERT, Cambridge or NIOS, or our own DeepKids track.</p>
-        <button class="cta" data-dk-start>Start free</button>
-        <p class="muted">Works in your phone or computer browser. Try it without signing in.</p>
-      </div>
-      <img src="/media/ui/iam.webp" alt="IAm, the friendly guide of DeepKids, reading a book" width="420" height="420" fetchpriority="high">
-    </div>
-  </div>
-
-  <section class="band">
-    <div class="wrap">
-      <h2>Everything ready, every day</h2>
-      <div class="grid four">
-        <div class="card"><h3>A plan for every day</h3><p>Today shows what to do and when: lessons, projects, classes and outings. It moves with your family's timetable.</p></div>
-        <div class="card"><h3>A guide for the parent</h3><p>Each lesson says what to have ready, what to do and what to ask. No teaching experience needed.</p></div>
-        <div class="card"><h3>Progress you can see</h3><p>Everything counts: lessons, cooking, sport, art and games. Get a record of what was learned, ready for school.</p></div>
-        <div class="card"><h3>Works without AI</h3><p>Every feature works for every family. AI help, including IAm the guide, is an optional extra.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2>Two ways to learn</h2>
-      <div class="grid two">
-        <div class="card"><h3>Board track</h3><p>Follow your chosen book chapter by chapter: NCERT, Cambridge Primary or NIOS. Every chapter comes with extra activities, questions and games.</p></div>
-        <div class="card"><h3>DeepKids track</h3><p>Our own curriculum, with no textbook. We don't decide a child is too young for an idea: gravity, the brain and the atom are all there, told truthfully, with the different ways people think about them and questions that let a child form their own view.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap">
-      <h2>Who it is for</h2>
-      <p>Parents who homeschool or after-school children aged 6 to 10 (about Class 1 to Class 5) anywhere in India, in any city or town. Maths, English, Hindi and Science, with Science the most complete today.</p>
-      <p>Your family's plans, progress and photos are private to you. Read the <a href="/privacy.html">privacy page</a>.</p>
-      <button class="cta" data-dk-start>Open DeepKids Gurukul</button>
-    </div>
-  </section>
-
-  <footer>
-    <div class="wrap muted">
-      <a href="/about.html">About</a> · <a href="/faq.html">Common questions</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a>
-      <p>© DeepKids · app.deepkids.in</p>
-    </div>
-  </footer>
-</div>
+<noscript>
+<h1>DeepKids Gurukul: the homeschooling app for Indian families</h1>
+<p>DeepKids Gurukul plans each day, guides you through every lesson, and keeps track of what your child has learned. For Indian families with children aged 6 to 10, following NCERT, Cambridge or NIOS, or the DeepKids track. Every feature works without AI.</p>
+<h2>Learning that goes deep</h2>
+<p>Board track: your NCERT, Cambridge or NIOS book, made deeper. DeepKids track: our own curriculum, with every big idea told truthfully and every side of the debate.</p>
+<h2>A plan that adapts to your family</h2>
+<p>Year, month, week and day, planned in minutes. It follows your child's interests and your life.</p>
+<h2>Know what your child has learned</h2>
+<p>Lessons, cooking, sport, art, games and kits all count. A transcript and home test scores, ready for school.</p>
+<h2>Everything ready, every day</h2>
+<p>Lessons, worksheets, experiments, videos and printables, with every day laid out and ready to start.</p>
+<p><a href="/about.html">About</a> · <a href="/faq.html">Common questions</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+</noscript>
 
 
 
@@ -8348,9 +8271,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"><div class="shead"><div class="wrap"><button class="iconbtn" id="sheetClose" aria-label="Close"></button><h3 id="sheetTitle"></h3><span id="sheetExtra"></span></div></div><div class="sbody"><div class="wrap" id="sheetBody"></div></div></dialog>
 <dialog class="mini" id="pick"><div class="col"><h2 class="fs6">What did you explore?</h2><p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p><div id="pickList" class="col"></div><div class="row" style="justify-content:flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div></div></dialog>
 
-<script>window.DK_BUILD="2bee8db4480a871087";window.DK_APPV="2bee8db448";window.DK_DATAV="0a876bd28d"</script>
-<script src="/config.js?v=2bee8db4480a871087"></script>
+<script>window.DK_BUILD="2bee8db4480a8784ae";window.DK_APPV="2bee8db448";window.DK_DATAV="0a876bd28d";window.DK_ITEMPARTS=3</script>
+<script src="/config.js?v=2bee8db4480a8784ae"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=2bee8db4480a871087"></script>
+<script src="/platform.js?v=2bee8db4480a8784ae"></script>
 </body>
 </html>

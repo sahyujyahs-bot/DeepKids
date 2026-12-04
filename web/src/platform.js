@@ -271,8 +271,9 @@
   async function boot(){
     // the content is the big download: start it now, while signing in happens. Its version changes only when the
     // lessons change, so after the first visit it comes from the phone's cache
-    const part=n=>fetch("/"+n+"?v="+(window.DK_DATAV||window.DK_BUILD||"")).then(r=>{if(!r.ok)throw new Error("load data");return r.json()});
-    const content=Promise.all([part("data.json"),part("data-items.json")]).then(([d,i])=>{window.DK_DATA=Object.assign(d,i)});content.catch(()=>{});
+    const v="?v="+(window.DK_DATAV||window.DK_BUILD||""),getJSON=u=>fetch(u+v).then(r=>{if(!r.ok)throw new Error("load data");return r.json()});
+    // the content comes in parts (the host refuses a file over 25 MB): data.json, and the lesson list in data-items-<n>.json
+    const content=Promise.all([getJSON("/data.json"),...Array.from({length:window.DK_ITEMPARTS||0},(_,n)=>getJSON("/data-items-"+n+".json"))]).then(([d,...parts])=>{d.items=parts.flat();window.DK_DATA=d});content.catch(()=>{});
     if(T){sb=T.supabase;session=T.session;uid=session.user.id}
     else{let wantGuest=false;try{wantGuest=localStorage.getItem("dk-guest")==="1"}catch(e){}
       if(ready){sb=window.supabase.createClient(C.supabaseUrl,C.supabaseAnonKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:"pkce"}});
@@ -281,14 +282,9 @@
         uid=session.user.id;if(location.search.includes("code="))history.replaceState(null,"",location.pathname);
         sb.auth.onAuthStateChange((ev,s)=>{if(ev==="SIGNED_OUT")location.reload();if(s)session=s})}
       else if(wantGuest&&!guestOver()){GUEST=true;guestSince()}
-      else{const msg=guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free week.":new URLSearchParams(location.search).get("error_description")||"";
-        // a first-time visitor reads the landing page; the sign-in screen opens from its buttons, or at once when there is a message to show
-        const land=document.getElementById("dkLanding");
-        if(!land||msg||location.search.includes("code="))return signInScreen(msg);
-        document.documentElement.classList.remove("dk-in");
-        land.querySelectorAll("[data-dk-start]").forEach(x=>x.onclick=()=>signInScreen(""));return}}
+      else return signInScreen(guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free week.":new URLSearchParams(location.search).get("error_description")||"")}
     if(GUEST)installGuest();else{await plusStatus();if(plus.loaded&&!memberOn())await paywall();install()}await startSW();
     const wait=document.getElementById("dkLoading");if(wait)wait.textContent="Getting your lessons ready…";
-    await content;await load("/app.js?v="+(window.DK_APPV||window.DK_BUILD||""));wait?.remove();document.getElementById("dkLanding")?.remove()}
+    await content;await load("/app.js?v="+(window.DK_APPV||window.DK_BUILD||""));wait?.remove()}
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
 })();
