@@ -138,7 +138,7 @@ If space is bent near the Sun, then light from a star passing close to the Sun s
 
 If space can bend, a violent event should send ripples through it. Einstein predicted this in 1916 and doubted that anyone would ever detect them. On 14 September 2015, two giant instruments in the United States, called LIGO, caught one. Each has two arms 4 kilometres long, set in an L shape, with laser light running up and down them. A passing ripple made one arm a little longer and the other a little shorter, by a length hundreds of times smaller than a proton, the tiny particle at the centre of a hydrogen atom. The ripple came from two black holes that had spiralled together about 130 crore years ago.
 - e.g. In 1970 C. V. Vishveshwara, a physicist from Bengaluru, calculated how a black hole 'rings' like a struck bell after it is disturbed. The 2015 signal ended with exactly such a ringing.
-- e.g. Sanjeev Dhurandhar and his students in Pune worked out, from the late 1980s, ways to pick such a faint signal out of noise. For years many physicists thought the search was hopeless.
+- e.g. Sanjeev Dhurandhar and his students in Pune worked out, from about 1990, ways to pick such a faint signal out of noise. For years many physicists thought the search was hopeless.
 - e.g. A third detector, LIGO-India, is being built in Hingoli district in Maharashtra. It will help to pinpoint where in the sky each ripple comes from.
 ### The universe is stretching: far galaxies are getting farther apart · *defined*
 **Definition:** The expansion of the universe means that the distances between far-apart galaxies are growing. The farther apart two galaxies are, the faster the distance between them grows.
@@ -146,7 +146,7 @@ If space can bend, a violent event should send ripples through it. Einstein pred
 A galaxy is a huge family of stars. Light is a wave, and the length of the wave sets its colour. From 1912 the American astronomer Vesto Slipher found that the light of most galaxies arrives with its waves stretched longer, towards the red. In 1927 the Belgian priest and physicist Georges Lemaître put this together with Einstein's theory. He concluded that the universe is expanding, and he worked out the rate. Few people read his paper, which was in French. In 1929 Edwin Hubble published better measurements, using speeds that came mostly from Vesto Slipher, with a few new ones from his colleague Milton Humason. The rule became famous under Hubble's name. In 2018 astronomers voted to call it the Hubble-Lemaître law.
 - e.g. At today's rate, a very long stretch of empty space grows by about 7 parts in 100 in a hundred crore years.
 - e.g. The distances to galaxies were measured with a method found by Henrietta Leavitt in 1912. She showed that a certain kind of pulsing star tells you its true brightness by how slowly it pulses.
-- e.g. Milton Humason left school at fourteen and first worked at the observatory driving mules and cleaning floors. He became one of its finest observers.
+- e.g. Milton Humason left school young, at about fourteen by most accounts. He first worked on the mountain with the mule trains that carried supplies, and later as a cleaner at the observatory. He became one of its finest observers.
 ### Is space itself stretching, or are galaxies simply moving apart? And why you are not stretching · *defined*
 **Definition:** Things held together by their own forces, such as atoms, people, planets and galaxies, do not grow as the universe expands. Only the distances between far-apart groups of galaxies grow.
 

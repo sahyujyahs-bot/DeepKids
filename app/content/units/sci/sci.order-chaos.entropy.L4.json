@@ -94,7 +94,7 @@
    "concept": "How you count depends on whether the things can be told apart: Satyendra Nath Bose's discovery",
    "status": "defined",
    "definition": "If two particles are truly identical, swapping them does not give a new arrangement. Counting arrangements for identical particles gives different answers from counting them for things that can be told apart.",
-   "description": "With two coins we counted four rows: HH, HT, TH and TT. That is right if you can tell the coins apart, so that 'first heads, second tails' differs from 'first tails, second heads'. In 1924 Satyendra Nath Bose, a physicist at Dhaka University, was working on particles of light. He counted them as if two particles that had been swapped were still the very same arrangement. That gives three cases and not four. His new counting gave exactly the measured glow of hot bodies, which older counting could not. A journal turned his paper down. He posted it to Albert Einstein, who translated it into German himself and had it published.",
+   "description": "With two coins we counted four rows: HH, HT, TH and TT. That is right if you can tell the coins apart, so that 'first heads, second tails' differs from 'first tails, second heads'. In 1924 Satyendra Nath Bose, a physicist at Dhaka University, was working on particles of light. He counted them as if two particles that had been swapped were still the very same arrangement. That gives three cases and not four. His new counting gave exactly the measured glow of hot bodies, which older counting could not. By most accounts a journal turned his paper down or never replied. He posted it to Albert Einstein, who translated it into German himself and had it published.",
    "examples": [
     "A whole family of particles is now named 'bosons' after Bose.",
     "The lesson is wider than light. Entropy depends on what counts as 'the same arrangement', and that depends on what can be told apart."
@@ -108,7 +108,7 @@
    "concept": "Entropy is a number for how many hidden arrangements look the same from outside",
    "status": "defined",
    "definition": "The entropy of a thing is a measure of the number of different arrangements of its particles that would all look the same to us. More arrangements means higher entropy.",
-   "description": "From outside, a tumbler of water looks like one thing in one state. Inside, its molecules could be arranged in a gigantic number of ways and it would look exactly the same. Entropy is the measure of that hidden number. Ludwig Boltzmann worked this out in Vienna in 1877. When he did, many leading scientists doubted that atoms and molecules existed at all, and they attacked his work. He died in 1906, shortly before new experiments settled the matter in his favour. The formula that ties entropy to the number of arrangements is carved on his gravestone. The word itself had been invented in 1865 by Rudolf Clausius.",
+   "description": "From outside, a tumbler of water looks like one thing in one state. Inside, its molecules could be arranged in a gigantic number of ways and it would look exactly the same. Entropy is the measure of that hidden number. Ludwig Boltzmann worked this out in Vienna in 1877. When he did, many leading scientists doubted that atoms and molecules existed at all, and they attacked his work. He died in 1906, shortly before new experiments settled the matter in his favour. The formula that ties entropy to the number of arrangements, in the form Max Planck later gave it, is carved on his gravestone. The word itself had been invented in 1865 by Rudolf Clausius.",
    "examples": [
     "'All heads' is a low-entropy state of a row of coins: one arrangement fits the description. 'About half heads' is a high-entropy state: very many arrangements fit.",
     "Ice has lower entropy than the same water melted. In ice each molecule is held in place. In liquid water the molecules can be in far more positions.",
@@ -125,7 +125,7 @@
     },
     {
      "who": "Ernst Mach and Wilhelm Ostwald, around 1900",
-     "explanation": "Atoms have never been seen and should not be used in physics. Science should deal in what can be measured, such as heat. Ostwald changed his mind after 1908."
+     "explanation": "Atoms have never been seen and should not be used in physics. Science should deal in what can be measured, such as heat. Ostwald came round later, after Jean Perrin's experiments of about 1908."
     }
    ],
    "art": "A plain tumbler of water on the left, and on the right many small copies of the same tumbler, each with its molecules drawn in a different arrangement, joined by a bracket labelled 'all look the same from outside'.",
@@ -138,7 +138,7 @@
    "description": "Put a drop of ink in still water. The molecules are knocked about in every direction, with no aim. After each knock, the ink molecules are in a new arrangement. Almost every possible arrangement has the ink spread evenly through the water. Hardly any has all the ink in one corner. So as the arrangements keep changing, the ink is nearly certain to be found spread out. No force pulls the ink apart. To get the ink back, you must do work from outside: boil off the water and catch it, for example. That takes fuel, and it heats the kitchen.",
    "examples": [
     "For 10 ink molecules, the chance that all are in the left half of the tumbler at one moment is 1 in 1,024. For 100 it is 1 in a number written as 1 followed by 30 zeros. A drop has far more than 100.",
-    "Getting salt back out of sea water takes work. Chennai's plants at Minjur and Nemmeli turn sea water into drinking water, and they use about 3 to 4 units of electricity for every 1,000 litres.",
+    "Getting salt back out of sea water takes work. Chennai's plants at Minjur and Nemmeli turn sea water into drinking water, and they use a few units of electricity for every 1,000 litres. Reverse-osmosis plants are often quoted at about 2 to 4.",
     "Sorting a bin of mixed waste into paper, plastic and food takes hours of someone's labour. Mixing it took no effort at all."
    ],
    "perspectives": [],
@@ -167,7 +167,7 @@
    "definition": "The second law of thermodynamics says that in any change, the total entropy of everything involved stays the same or rises. Thermodynamics is the science of heat and energy.",
    "description": "Mixing and cooling are two cases of one rule. Count everything that takes part in a change, and the total entropy afterwards is never less than before. This is called the second law of thermodynamics. It is one of the best-tested laws in science. It is also an unusual kind of law. It does not say that a fall in entropy is impossible. It says such a fall is so unlikely, for anything big enough to see, that it will not happen. For very small things over very short times, entropy can dip, and this has been seen.",
    "examples": [
-    "In 2002 a team in Australia, including Edith Sevick and Denis Evans, watched tiny plastic beads in water. Over fractions of a second, a bead was sometimes pushed by the water molecules in the 'wrong' direction, against the law. Over two seconds or more, this almost never happened.",
+    "In 2002 a team in Australia, including Edith Sevick and Denis Evans, watched tiny plastic beads in water. Over fractions of a second, a bead was sometimes pushed by the water molecules in the 'wrong' direction, against the law. Over longer times, of the order of a couple of seconds, this almost never happened.",
     "The astronomer Arthur Eddington said in 1927 that if your theory disagrees with the second law, there is no hope for your theory."
    ],
    "perspectives": [
@@ -658,7 +658,7 @@
   "verify": [
    "Nagarjuna's 'Examination of Time' chapter and his rough date",
    "The Buddha's last words as usually reported, the Tirukkural's chapter on impermanence, the Unmai Vilakkam on Nataraja's symbols, and the five acts",
-   "Not re-checked online (from memory, well documented): Loschmidt 1876 and Boltzmann 1877; Mach's and Ostwald's doubts; Clausius 1850 and 1865; Bose's 1924 rejection and Einstein's translation; Chennai desalination energy figure; the 2002 bead experiment; Eddington 1927; Lambert; Shannon, Jaynes and the von Neumann story; Schrodinger, Prigogine, England; infrared and visible photon ratio; human body 100 watts; Maxwell's demon 1867, Szilard, Brillouin, Landauer, Bennett; Toyabe and Sano and the 2012 Landauer measurement; Earman and Norton; Albert 2000; Penrose 1979, Carroll and Chen 2004, Barbour and others 2014; Carnot 1824 and power-station efficiency; the Nataraja statue at CERN in 2004; Poincare and Zermelo; Gough 1805; salt cooling water; Dyson 1979 and Krauss and Starkman 2000; the Ehrenfests' 1907 model; Russell 1903 essay; Boltzmann's gravestone and death in 1906 (formula on gravestone widely reported)."
+   "Fact-check pass 2: Bose's rejection by a journal is reported but undocumented (one account says he never heard back), so the text says 'by most accounts'; the Chennai desalination energy figure was not found in any source and is now 'a few units' with a general 2 to 4 range; the 2002 bead experiment's exact time scale was not found (the authors' own wording and a 2002 comment dispute 'violation'), so the text says 'a couple of seconds'; the gravestone formula is Planck's form, not Boltzmann's own, and the text says so. Still unverified by search, textbook-standard: Carnot 1824, Clausius 1850 and 1865, Loschmidt 1876, Zermelo 1896, Gough 1805, the Ehrenfests 1907, Krauss and Starkman 2000, Russell 1903, the Nataraja statue at CERN 2004, the 2010 Toyabe and Sano result, and Szilard 1929 and Brillouin 1951 (the demon history was confirmed only for 1867, 1929 and 1982 and the 2012 Landauer measurement)."
   ],
   "flashcard_words": [
    "Irreversible",

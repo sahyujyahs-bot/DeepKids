@@ -202,7 +202,7 @@
    "concept": "Looking far is looking back, and the far universe looks younger: the observation that tested the rival theory",
    "status": "defined",
    "definition": "Because light takes time to travel, we see distant parts of the universe as they were long ago. Observations show that the universe long ago was different from the universe now.",
-   "description": "If the universe has a history, the far universe, seen as it was long ago, should look different from the near universe. If the universe has always been the same, far and near should look alike. This was a clean test. In the late 1950s Martin Ryle in England counted faint radio sources and found too many far ones. From 1970, Govind Swarup's team used the Ooty Radio Telescope in the Nilgiris, which they had designed and built in India. They measured the sizes of hundreds of faint radio sources as the Moon passed in front of them. Vijay Kapahi's analysis in 1975 pointed the same way: the universe has changed with time.",
+   "description": "If the universe has a history, the far universe, seen as it was long ago, should look different from the near universe. If the universe has always been the same, far and near should look alike. This was a clean test. From the late 1950s into the early 1960s Martin Ryle's group in England counted faint radio sources and found too many far ones. From 1970, Govind Swarup's team used the Ooty Radio Telescope in the Nilgiris, which they had designed and built in India. They measured the sizes of hundreds of faint radio sources as the Moon passed in front of them. Vijay Kapahi's analysis in 1975 pointed the same way: the universe has changed with time.",
    "examples": [
     "Quasars are extremely bright centres of young galaxies. They were found in 1963, and they are far more common at great distances, which means long ago, than nearby.",
     "The James Webb telescope shows that the earliest galaxies were small, lumpy and poor in heavy atoms, as young galaxies should be.",
@@ -267,7 +267,7 @@
    "definition": "Inflation is the proposal that, in the first tiny fraction of a second, space doubled in size again and again, many dozens of times. It was put forward to explain three puzzles that the plain Big Bang theory leaves open.",
    "description": "The plain theory has three puzzles. Opposite sides of the sky have the same temperature to one part in a lakh, yet in the plain history they were never close enough to even out. Space is flat, which needs a very exact balance at the start. And something had to make the first ripples. Around 1980 Alexei Starobinsky in Russia, Alan Guth in the United States and Katsuhiko Sato in Japan each proposed an answer. A brief burst of enormous growth would have stretched one small, even patch to more than the size of all we see. It would have flattened space, and it would have blown tiny quantum jitters up into the ripples.",
    "examples": [
-    "In March 2014 a team with a telescope at the South Pole, called BICEP2, announced a twisting pattern in the old light that would have been strong evidence for inflation. Within a year, data from the Planck satellite showed that dust in our own galaxy could make the whole pattern. The claim was withdrawn.",
+    "In March 2014 a team with a telescope at the South Pole, called BICEP2, announced a twisting pattern in the old light that would have been strong evidence for inflation. Within a year, data from the Planck satellite showed that dust in our own galaxy could make the whole pattern. In 2015 a joint analysis with the Planck data found no clear sign of the twist from the beginning of time, so the claim was not confirmed.",
     "Inflation predicted that the ripples should be very slightly stronger on large scales than on small ones. That small tilt has been measured, and supporters count it as a success."
    ],
    "perspectives": [
@@ -653,7 +653,7 @@
    "Nasadiya Sukta's content as paraphrased, a kalpa as 432 crore years, Jain and Aristotelian views of an uncreated universe, the Buddha's unanswered questions and the poisoned arrow discourse",
    "The Paripadal poem describing elements arising in sequence",
    "Chandogya Upanishad: Uddalaka's teaching that being alone existed at first",
-   "Not re-checked online (from memory, well documented): the first age estimates of the 1930s; oldest-star ages; Alpher, Bethe and Gamow 1948 and the Bethe-name story and Alpher's feelings; Saha's 1920 equation (the text gives no location); Alpher and Herman's 5 degrees and the Dicke group; COBE dates and Mather's talk; the 'fifty octaves' estimate and the Peebles and Yu, Sunyaev and Zeldovich 1970 prediction; the two 2005 surveys (SDSS and 2dF); Ryle's counts; Narlikar's birth; Hartle and Hawking, Bojowald, Ashtekar, Steinhardt and Turok dates; the 33-physicist reply letter; Penrose's rings; Sakharov 1967; banana positron rate; Boyle, Finn and Turok 2018; lithium problem; Hubble tension values; dark-energy hints; Olbers 1823, neutrinos 1989, supernova time dilation 1996, warmer background in distant clouds; Zwicky 1929; Weinberg's remark; Lemaitre's reported reaction to the 1951 address."
+   "Fact-check pass 2 left these as reported or hedged: the 'fifty octaves' figure (sources give about 47 to 50, shifted from sound waves about 450,000 light-years long); Saha's 1920 equation (location not stated); the 1951 Lemaitre reaction to the Pope's address (reported, details disputed); Penrose's rings (disputed by other teams); the Hubble tension values (about 73 against 67) and the 2024 and 2025 dark-energy hints; the lithium gap (about a factor of 3 to 4); the warmer background in distant clouds; Weinberg's remark paraphrased."
   ],
   "flashcard_words": [
    "Universe",
@@ -1867,7 +1867,7 @@
        "b": "2005"
       },
       {
-       "f": "The BICEP2 team announces a twist in the oldest light, which is later withdrawn.",
+       "f": "The BICEP2 team announces a twist in the oldest light, which is later explained as mostly dust.",
        "b": "2014"
       },
       {
