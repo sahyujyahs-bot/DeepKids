@@ -682,9 +682,9 @@ Paati had already gone in to soak the rice for the morning.
    **Answer:** Some heat must pass to something colder and cannot be used. *Why:* An engine works only when heat flows from hot to cold. Some always goes out into the cold surroundings, so a share of the heat is waste. This is why every power station has a cooling tower or a river.
 
 ## Videos
-- **What is entropy? found by searching 'entropy explained for kids'** (to be found, 5 min) id `to find`: To see why mixed arrangements are far more common than neat ones, with coins or marbles. *Check:* Search for a short explainer on entropy that counts arrangements and does not say only 'messy'. Preview it. No id has been checked yet.
-- **Ink spreading in water, found by searching 'ink drop in water time lapse'** (to be found, 3 min) id `to find`: To watch a drop of colour spread slowly and see that it never gathers back. *Check:* Search for a short time-lapse of food colouring in water and preview it. No id has been checked yet.
-- **Maxwell's demon, found by searching 'Maxwell demon explained'** (to be found, 5 min) id `to find`: To follow the old puzzle about sorting molecules and how information and heat solved it. *Check:* Search for a short explainer and preview it. Make sure it says the demon does not break the second law. No id has been checked yet.
+- **What is entropy? - Jeff Phillips** (TED-Ed, 5 min) id `YM-uykVfq_E`: To see why mixed arrangements are far more common than neat ones, and why that makes some changes one-way. *Check:* 
+- **Diffusion | #aumsum #kids #science #education #children** (It's AumSum Time, 4 min) id `T7rbEJrlyvk`: To watch colour spread slowly through water and see how the spreading happens without anyone stirring it. *Check:* 
+- **Maxwell's Demon: A Thought Experiment #phybrary #physics** (Phybrary, 4 min) id `RTFjoL1evsg`: To follow the old puzzle of a tiny sorter that seems to undo the spreading of heat, and why it does not. *Check:* 
 
 ## Quiz
 1. (mcq) A film of two carrom coins colliding looks fine backwards, but a film of milk unmixing from tea does not. Why?  

@@ -111,7 +111,7 @@
    "concept": "A bacterium marks their own DNA, and cuts any DNA that lacks the mark",
    "status": "defined",
    "definition": "Many bacteria tag their own DNA with small chemical marks. Proteins called restriction enzymes cut DNA that does not carry the tag, such as the DNA of an invading virus.",
-   "description": "DNA is the long molecule that carries a living being's instructions. Viruses who attack bacteria inject their own DNA into the cell. All DNA is made of the same four chemical letters, so how can a bacterium tell whose is whose? In the early 1960s, in Geneva, Werner Arber and his student Daisy Dussoix worked out the answer. The bacterium has one enzyme that goes along their own DNA and sticks a small tag at certain spots. A second enzyme cuts DNA at those same spots if the tag is missing. The bacterium's own DNA is tagged and safe. A virus's DNA is untagged, and is cut to pieces.",
+   "description": "DNA is the long molecule that carries a living being's instructions. Viruses who attack bacteria inject their own DNA into the cell. All DNA is made of the same four chemical letters, so how can a bacterium tell whose is whose? In the early 1960s, in Geneva, Werner Arber and his student Daisy Dussoix found where to look for the answer, and later work filled in the rest. The bacterium has one enzyme that goes along their own DNA and sticks a small tag at certain spots. A second enzyme cuts DNA at those same spots if the tag is missing. The bacterium's own DNA is tagged and safe. A virus's DNA is untagged, and is cut to pieces.",
    "examples": [
     "It works like a library that stamps each of its own books. A book with no stamp is known at once to have come from outside.",
     "Scientists later borrowed these cutting enzymes as tools for cutting DNA at chosen places.",
@@ -330,7 +330,7 @@
    "description": "Counting individuals seems easy until you try. An ant colony may hold lakhs of ants. Most of them are sisters who never have young, and the colony finds food, builds and defends as one. William Morton Wheeler called a colony a 'superorganism' in 1911. A lichen, the crusty growth on rocks and tree bark, was taken for a single plant-like being until 1867. In that year Simon Schwendener said a lichen is a fungus and an alga living as one, and many experts rejected the idea for years. In 2016 Toby Spribille found a third partner, a yeast, in many lichens. Is a lichen one being or three?",
    "examples": [
     "A banyan drops roots from the branches, and the roots thicken into new trunks. One old banyan can look like a whole grove.",
-    "A grove of quaking aspen trees in Utah, in the United States, is one plant joined by roots, with about 47,000 trunks.",
+    "A grove of quaking aspen trees in Utah, in the United States, is one plant joined by roots, with an estimated 47,000 trunks.",
     "A Portuguese man-of-war looks like one jellyfish and is a colony of joined animals, each doing one job."
    ],
    "perspectives": [
@@ -1558,7 +1558,7 @@
     {
      "id": "a4s1",
      "mins": 5,
-     "do": "Write these six cases, one to a slip. An ant colony with lakhs of ants. A banyan with hundreds of trunks joined by branches. A lichen on a tree, made of a fungus and an alga, and sometimes a yeast. A grove of aspen trees joined by roots, with about 47,000 trunks. A Portuguese man-of-war, a colony of joined animals who each do one job. A person with trillions of bacteria in the gut.",
+     "do": "Write these six cases, one to a slip. An ant colony with lakhs of ants. A banyan with hundreds of trunks joined by branches. A lichen on a tree, made of a fungus and an alga, and sometimes a yeast. A grove of aspen trees joined by roots, with an estimated 47,000 trunks. A Portuguese man-of-war, a colony of joined animals who each do one job. A person with trillions of bacteria in the gut.",
      "say": "Is each of these one being, or many? How would you decide?",
      "kid": "Write the six slips.",
      "adult": false,
@@ -2748,7 +2748,7 @@
    [
     "A grove of aspen trees in Utah can be one plant joined by roots.",
     true,
-    "It has about 47,000 trunks."
+    "It has an estimated 47,000 trunks."
    ]
   ],
   "odd": [

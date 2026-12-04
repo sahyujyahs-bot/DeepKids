@@ -637,9 +637,9 @@ Stanzin thought. 'My body does not say a number,' he said. 'It says ghee.'
    **Answer:** About 4 degrees. *Why:* 3,000 ÷ 125 = 24, which is the gap. 28 − 24 = 4 degrees. If you chose 24, you gave the gap and not the dew point.
 
 ## Videos
-- **Why wet things dry: evaporation, found by searching 'evaporation for kids'** (to be found, 4 min) id `to find`: To see water molecules leave a wet surface as vapour, which is the idea behind the Drying Race. *Check:* Search for a short evaporation video from a science teaching channel and preview it. No id has been checked yet.
-- **What is air pressure? Found by searching 'air pressure experiments for kids'** (to be found, 4 min) id `to find`: To see the card on the tumbler and the straw trick done by someone else, and to see why air pushes in every direction. *Check:* Search for a short video of the card and tumbler trick and preview it. No id has been checked yet.
-- **How a cloud forms, found by searching 'how clouds form for kids'** (to be found, 3 min) id `to find`: To follow rising warm air cooling to its dew point and turning vapour into the tiny drops of a cloud. *Check:* Search for a short cloud-formation video and preview it. No id has been checked yet.
+- **What is Evaporation** (Little School, 4 min) id `uV9WDCCaKpk`: To see water leave a wet surface as vapour, the idea behind the Drying Race. *Check:* 
+- **Up, Up & Away: Crash Course Kids #16.2** (Crash Course Kids, 4 min) id `P-G0YkfgdbA`: To see why air pushes in every direction and what air pressure does as you climb. *Check:* 
+- **What Are Clouds Made Of?** (SciShow Kids, 4 min) id `DigBbR3FeP8`: To see how warm air carries water vapour up, cools, and turns into the tiny drops of a cloud. *Check:* 
 
 ## Quiz
 1. (mcq) One tumbler of water is at 20 degrees and another at 60. How do the molecules in the hot one move?  

@@ -653,9 +653,9 @@ The wind moved in the eucalyptus. Nobody on the step had an answer, so they fini
    **Answer:** The visible part was squeezed small, and the whole may be endless. *Why:* The theory is about the part we can see today. If the whole is endless, it was endless then too, and closely packed everywhere.
 
 ## Videos
-- **The Big Bang explained simply, found by searching 'Big Bang for kids'** (to be found, 4 min) id `to find`: To see the picture of space growing everywhere at once, with no centre and no outside. *Check:* Search for a short explainer that does not show an explosion in empty space, and preview it. No id has been checked yet.
-- **The oldest light, found by searching 'cosmic microwave background explained'** (to be found, 5 min) id `to find`: To see how a faint hiss in a radio antenna turned out to be the glow left from the time the first atoms formed. *Check:* Search for a short explainer on the cosmic microwave background and preview it. No id has been checked yet.
-- **Cecilia Payne and what the stars are made of, found by searching 'Cecilia Payne story'** (to be found, 4 min) id `to find`: To hear the story of the student who found that stars are mostly hydrogen and helium, and whose work was overlooked. *Check:* Search for a short biography video and preview it. No id has been checked yet.
+- **The beginning of the universe, for beginners - Tom Whyntie** (TED-Ed, 4 min) id `DmUiCweDic4`: To see the picture of space growing everywhere at once, with no centre and no outside, explained for beginners. *Check:* 
+- **What is the Cosmic Microwave Background?** (Fermilab, 8 min) id `AYFDN2DSVgc`: To hear how the faint glow left from the early universe was found, and what it tells us about its young days. *Check:* 
+- **Great Minds of Astronomy: Cecilia Payne-Gaposchkin** (SciShow Space, 6 min) id `I_qF-jTY2zY`: To hear the story of the student who found that stars are mostly hydrogen and helium, and whose work was doubted at first. *Check:* 
 
 ## Quiz
 1. (mcq) A friend says the Big Bang was an explosion at one spot in empty space. What is wrong with that picture?  

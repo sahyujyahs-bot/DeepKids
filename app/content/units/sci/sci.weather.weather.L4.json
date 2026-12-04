@@ -2894,31 +2894,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Why wet things dry: evaporation, found by searching 'evaporation for kids'",
-   "channel": "to be found",
+   "title": "What is Evaporation",
+   "channel": "Little School",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see water molecules leave a wet surface as vapour, which is the idea behind the Drying Race.",
-   "check": "Search for a short evaporation video from a science teaching channel and preview it. No id has been checked yet."
+   "youtube": "uV9WDCCaKpk",
+   "why": "To see water leave a wet surface as vapour, the idea behind the Drying Race."
   },
   {
-   "title": "What is air pressure? Found by searching 'air pressure experiments for kids'",
-   "channel": "to be found",
+   "title": "Up, Up & Away: Crash Course Kids #16.2",
+   "channel": "Crash Course Kids",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the card on the tumbler and the straw trick done by someone else, and to see why air pushes in every direction.",
-   "check": "Search for a short video of the card and tumbler trick and preview it. No id has been checked yet."
+   "youtube": "P-G0YkfgdbA",
+   "why": "To see why air pushes in every direction and what air pressure does as you climb."
   },
   {
-   "title": "How a cloud forms, found by searching 'how clouds form for kids'",
-   "channel": "to be found",
-   "mins": 3,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To follow rising warm air cooling to its dew point and turning vapour into the tiny drops of a cloud.",
-   "check": "Search for a short cloud-formation video and preview it. No id has been checked yet."
+   "title": "What Are Clouds Made Of?",
+   "channel": "SciShow Kids",
+   "mins": 4,
+   "youtube": "DigBbR3FeP8",
+   "why": "To see how warm air carries water vapour up, cools, and turns into the tiny drops of a cloud."
   }
  ],
  "warmup": [

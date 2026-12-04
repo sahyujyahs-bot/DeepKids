@@ -2763,31 +2763,25 @@
  "links": [],
  "videos": [
   {
-   "title": "What is entropy? found by searching 'entropy explained for kids'",
-   "channel": "to be found",
+   "title": "What is entropy? - Jeff Phillips",
+   "channel": "TED-Ed",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why mixed arrangements are far more common than neat ones, with coins or marbles.",
-   "check": "Search for a short explainer on entropy that counts arrangements and does not say only 'messy'. Preview it. No id has been checked yet."
+   "youtube": "YM-uykVfq_E",
+   "why": "To see why mixed arrangements are far more common than neat ones, and why that makes some changes one-way."
   },
   {
-   "title": "Ink spreading in water, found by searching 'ink drop in water time lapse'",
-   "channel": "to be found",
-   "mins": 3,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch a drop of colour spread slowly and see that it never gathers back.",
-   "check": "Search for a short time-lapse of food colouring in water and preview it. No id has been checked yet."
+   "title": "Diffusion | #aumsum #kids #science #education #children",
+   "channel": "It's AumSum Time",
+   "mins": 4,
+   "youtube": "T7rbEJrlyvk",
+   "why": "To watch colour spread slowly through water and see how the spreading happens without anyone stirring it."
   },
   {
-   "title": "Maxwell's demon, found by searching 'Maxwell demon explained'",
-   "channel": "to be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To follow the old puzzle about sorting molecules and how information and heat solved it.",
-   "check": "Search for a short explainer and preview it. Make sure it says the demon does not break the second law. No id has been checked yet."
+   "title": "Maxwell's Demon: A Thought Experiment #phybrary #physics",
+   "channel": "Phybrary",
+   "mins": 4,
+   "youtube": "RTFjoL1evsg",
+   "why": "To follow the old puzzle of a tiny sorter that seems to undo the spreading of heat, and why it does not."
   }
  ],
  "warmup": [

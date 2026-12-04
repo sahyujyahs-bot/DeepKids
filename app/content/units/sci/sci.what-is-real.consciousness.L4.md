@@ -692,9 +692,9 @@ Nila put her hand flat on the old bowl, the way Abdul did, and plucked the lowes
    **Answer:** Answers vary. A good question asks whether a being has experience. A good clue would be a behaviour or a brain measurement that could be compared across beings.. *Why:* A strong answer asks a question that cannot yet be settled and says what kind of evidence might help.
 
 ## Videos
-- **Is your red the same as my red? found by searching 'inverted spectrum for kids'** (to be found, 4 min) id `to find`: To hear the puzzle of whether two people's experiences of a colour could differ. *Check:* Search for a short explainer that gives both sides. Preview it. No id has been checked yet.
-- **The rubber hand illusion, found by searching 'rubber hand illusion explained'** (to be found, 3 min) id `to find`: To watch the glove hand test done by scientists and to see how the brain works out what is your own hand. *Check:* Search for a short video of the rubber hand illusion that does not frighten the volunteer. Preview it. No id has been checked yet.
-- **The ship of Theseus, found by searching 'ship of Theseus for kids'** (to be found, 4 min) id `to find`: To follow the puzzle of the ship whose planks were all replaced, and to hear several answers. *Check:* Search for a short animated explainer. Preview it. No id has been checked yet.
+- **Is Your Red The Same as My Red?** (Vsauce, 10 min) id `evQsOFQju08`: To hear the puzzle of whether two people could see the same colour differently, and why nobody can check it directly. *Check:* 
+- **The Rubber Hand Illusion - Horizon: Is Seeing Believing? - BBC** (BBC, 3 min) id `sxwn1w7MJvk`: To see the rubber hand test done on a volunteer, and how the brain works out which hand is its own. *Check:* 
+- **PHILOSOPHY - Metaphysics: Ship of Theseus [HD]** (Wireless Philosophy, 8 min) id `dYAoiLhOuao`: To follow the puzzle of a ship whose planks are all replaced, and to hear several answers to whether it is still the same ship. *Check:* 
 
 ## Quiz
 1. (mcq) A thermometer in water gives a reading. What extra do you have when your hand is in the same water?  

@@ -2894,31 +2894,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The Big Bang explained simply, found by searching 'Big Bang for kids'",
-   "channel": "to be found",
+   "title": "The beginning of the universe, for beginners - Tom Whyntie",
+   "channel": "TED-Ed",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the picture of space growing everywhere at once, with no centre and no outside.",
-   "check": "Search for a short explainer that does not show an explosion in empty space, and preview it. No id has been checked yet."
+   "youtube": "DmUiCweDic4",
+   "why": "To see the picture of space growing everywhere at once, with no centre and no outside, explained for beginners."
   },
   {
-   "title": "The oldest light, found by searching 'cosmic microwave background explained'",
-   "channel": "to be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a faint hiss in a radio antenna turned out to be the glow left from the time the first atoms formed.",
-   "check": "Search for a short explainer on the cosmic microwave background and preview it. No id has been checked yet."
+   "title": "What is the Cosmic Microwave Background?",
+   "channel": "Fermilab",
+   "mins": 8,
+   "youtube": "AYFDN2DSVgc",
+   "why": "To hear how the faint glow left from the early universe was found, and what it tells us about its young days."
   },
   {
-   "title": "Cecilia Payne and what the stars are made of, found by searching 'Cecilia Payne story'",
-   "channel": "to be found",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear the story of the student who found that stars are mostly hydrogen and helium, and whose work was overlooked.",
-   "check": "Search for a short biography video and preview it. No id has been checked yet."
+   "title": "Great Minds of Astronomy: Cecilia Payne-Gaposchkin",
+   "channel": "SciShow Space",
+   "mins": 6,
+   "youtube": "I_qF-jTY2zY",
+   "why": "To hear the story of the student who found that stars are mostly hydrogen and helium, and whose work was doubted at first."
   }
  ],
  "warmup": [

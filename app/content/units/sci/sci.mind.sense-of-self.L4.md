@@ -94,7 +94,7 @@ E. coli is a bacterium shaped like a short rod, about 2 thousandths of a millime
 ### A bacterium marks their own DNA, and cuts any DNA that lacks the mark · *defined*
 **Definition:** Many bacteria tag their own DNA with small chemical marks. Proteins called restriction enzymes cut DNA that does not carry the tag, such as the DNA of an invading virus.
 
-DNA is the long molecule that carries a living being's instructions. Viruses who attack bacteria inject their own DNA into the cell. All DNA is made of the same four chemical letters, so how can a bacterium tell whose is whose? In the early 1960s, in Geneva, Werner Arber and his student Daisy Dussoix worked out the answer. The bacterium has one enzyme that goes along their own DNA and sticks a small tag at certain spots. A second enzyme cuts DNA at those same spots if the tag is missing. The bacterium's own DNA is tagged and safe. A virus's DNA is untagged, and is cut to pieces.
+DNA is the long molecule that carries a living being's instructions. Viruses who attack bacteria inject their own DNA into the cell. All DNA is made of the same four chemical letters, so how can a bacterium tell whose is whose? In the early 1960s, in Geneva, Werner Arber and his student Daisy Dussoix found where to look for the answer, and later work filled in the rest. The bacterium has one enzyme that goes along their own DNA and sticks a small tag at certain spots. A second enzyme cuts DNA at those same spots if the tag is missing. The bacterium's own DNA is tagged and safe. A virus's DNA is untagged, and is cut to pieces.
 - e.g. It works like a library that stamps each of its own books. A book with no stamp is known at once to have come from outside.
 - e.g. Scientists later borrowed these cutting enzymes as tools for cutting DNA at chosen places.
 - e.g. Werner Arber shared a Nobel Prize in 1978. Daisy Dussoix, who did much of the early work, did not.
@@ -183,7 +183,7 @@ In 1970 Gordon Gallup put a dab of red dye on the eyebrows of chimpanzees while 
 
 Counting individuals seems easy until you try. An ant colony may hold lakhs of ants. Most of them are sisters who never have young, and the colony finds food, builds and defends as one. William Morton Wheeler called a colony a 'superorganism' in 1911. A lichen, the crusty growth on rocks and tree bark, was taken for a single plant-like being until 1867. In that year Simon Schwendener said a lichen is a fungus and an alga living as one, and many experts rejected the idea for years. In 2016 Toby Spribille found a third partner, a yeast, in many lichens. Is a lichen one being or three?
 - e.g. A banyan drops roots from the branches, and the roots thicken into new trunks. One old banyan can look like a whole grove.
-- e.g. A grove of quaking aspen trees in Utah, in the United States, is one plant joined by roots, with about 47,000 trunks.
+- e.g. A grove of quaking aspen trees in Utah, in the United States, is one plant joined by roots, with an estimated 47,000 trunks.
 - e.g. A Portuguese man-of-war looks like one jellyfish and is a colony of joined animals, each doing one job.
 - **Biologists who count by DNA:** One fertilised egg or seed gives one individual, however many trunks or bodies it later has.
 - **Biologists who count by working together:** Whatever feeds, defends and reproduces as a unit is the individual. By this rule a colony or a lichen is one being.
@@ -486,7 +486,7 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
 ### a4 · How many beings? Draw the line round a banyan (20 min)
 - **record:** Write one, many or cannot tell for each slip, with one reason. Draw your banyan, and the line you drew.
 - **a4s1 (5 min)**  
-  *Parent does:* Write these six cases, one to a slip. An ant colony with lakhs of ants. A banyan with hundreds of trunks joined by branches. A lichen on a tree, made of a fungus and an alga, and sometimes a yeast. A grove of aspen trees joined by roots, with about 47,000 trunks. A Portuguese man-of-war, a colony of joined animals who each do one job. A person with trillions of bacteria in the gut.  
+  *Parent does:* Write these six cases, one to a slip. An ant colony with lakhs of ants. A banyan with hundreds of trunks joined by branches. A lichen on a tree, made of a fungus and an alga, and sometimes a yeast. A grove of aspen trees joined by roots, with an estimated 47,000 trunks. A Portuguese man-of-war, a colony of joined animals who each do one job. A person with trillions of bacteria in the gut.  
   *Parent says:* Is each of these one being, or many? How would you decide?  
   *Child mode:* Write the six slips.
   - Note: The case list has no single right answer. Biologists still disagree on some, such as the lichen and the aspen grove.

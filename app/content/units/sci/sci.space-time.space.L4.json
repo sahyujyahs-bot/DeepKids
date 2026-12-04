@@ -3059,31 +3059,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Triangles on a sphere, found by searching 'triangles on a sphere angles'",
-   "channel": "to be found",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a triangle drawn on a ball with three square corners, and to see why its corners add up to more than 180 degrees.",
-   "check": "Search for a short video showing a triangle on a globe with three right angles and preview it. No id has been checked yet."
-  },
-  {
-   "title": "How gravitational waves were first caught, found by searching 'LIGO first detection explained'",
-   "channel": "to be found",
+   "title": "On a Sphere, a Triangle Can Have Three Right Angles",
+   "channel": "Lemma",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the two long arms and the laser light, and how a tiny change in length was caught in 2015.",
-   "check": "Search for a short explainer of the 2015 detection from LIGO or a science teaching channel and preview it. No id has been checked yet."
+   "youtube": "ou3squx7PRc",
+   "why": "To see a triangle drawn on a ball with three square corners, and why its angles add up to more than 180 degrees."
   },
   {
-   "title": "The expanding universe, found by searching 'expanding universe raisin bread explained'",
-   "channel": "to be found",
+   "title": "LIGO: The First Observation of Gravitational Waves",
+   "channel": "LIGO Lab Caltech : MIT",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why every far galaxy seems to move away from every other, and why there is no centre.",
-   "check": "Search for a short expansion video that does not claim the universe expands into a known outside, and preview it. No id has been checked yet."
+   "youtube": "qI22gbZmYkQ",
+   "why": "To hear from the LIGO team how a tiny stretch and squeeze of space was caught in 2015."
+  },
+  {
+   "title": "Is the Universe Expanding?",
+   "channel": "SciShow Space",
+   "mins": 4,
+   "youtube": "t9276Lk_Ipg",
+   "why": "To see why far galaxies seem to move away from each other, and why that does not need a centre."
   }
  ],
  "warmup": [

@@ -3138,31 +3138,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Is your red the same as my red? found by searching 'inverted spectrum for kids'",
-   "channel": "to be found",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear the puzzle of whether two people's experiences of a colour could differ.",
-   "check": "Search for a short explainer that gives both sides. Preview it. No id has been checked yet."
+   "title": "Is Your Red The Same as My Red?",
+   "channel": "Vsauce",
+   "mins": 10,
+   "youtube": "evQsOFQju08",
+   "why": "To hear the puzzle of whether two people could see the same colour differently, and why nobody can check it directly."
   },
   {
-   "title": "The rubber hand illusion, found by searching 'rubber hand illusion explained'",
-   "channel": "to be found",
+   "title": "The Rubber Hand Illusion - Horizon: Is Seeing Believing? - BBC",
+   "channel": "BBC",
    "mins": 3,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch the glove hand test done by scientists and to see how the brain works out what is your own hand.",
-   "check": "Search for a short video of the rubber hand illusion that does not frighten the volunteer. Preview it. No id has been checked yet."
+   "youtube": "sxwn1w7MJvk",
+   "why": "To see the rubber hand test done on a volunteer, and how the brain works out which hand is its own."
   },
   {
-   "title": "The ship of Theseus, found by searching 'ship of Theseus for kids'",
-   "channel": "to be found",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To follow the puzzle of the ship whose planks were all replaced, and to hear several answers.",
-   "check": "Search for a short animated explainer. Preview it. No id has been checked yet."
+   "title": "PHILOSOPHY - Metaphysics: Ship of Theseus [HD]",
+   "channel": "Wireless Philosophy",
+   "mins": 8,
+   "youtube": "dYAoiLhOuao",
+   "why": "To follow the puzzle of a ship whose planks are all replaced, and to hear several answers to whether it is still the same ship."
   }
  ],
  "warmup": [

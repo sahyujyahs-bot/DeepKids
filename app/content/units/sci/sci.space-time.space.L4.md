@@ -664,9 +664,9 @@ The ant reached the rim of the pot, walked once round it, and started down the o
    **Answer:** No tested theory says what space is made of. *Why:* Space has been measured very well. But stage, relations and bendable thing are still different ideas, and no tested theory says what space is built from.
 
 ## Videos
-- **Triangles on a sphere, found by searching 'triangles on a sphere angles'** (to be found, 4 min) id `to find`: To see a triangle drawn on a ball with three square corners, and to see why its corners add up to more than 180 degrees. *Check:* Search for a short video showing a triangle on a globe with three right angles and preview it. No id has been checked yet.
-- **How gravitational waves were first caught, found by searching 'LIGO first detection explained'** (to be found, 5 min) id `to find`: To see the two long arms and the laser light, and how a tiny change in length was caught in 2015. *Check:* Search for a short explainer of the 2015 detection from LIGO or a science teaching channel and preview it. No id has been checked yet.
-- **The expanding universe, found by searching 'expanding universe raisin bread explained'** (to be found, 4 min) id `to find`: To see why every far galaxy seems to move away from every other, and why there is no centre. *Check:* Search for a short expansion video that does not claim the universe expands into a known outside, and preview it. No id has been checked yet.
+- **On a Sphere, a Triangle Can Have Three Right Angles** (Lemma, 5 min) id `ou3squx7PRc`: To see a triangle drawn on a ball with three square corners, and why its angles add up to more than 180 degrees. *Check:* 
+- **LIGO: The First Observation of Gravitational Waves** (LIGO Lab Caltech : MIT, 4 min) id `qI22gbZmYkQ`: To hear from the LIGO team how a tiny stretch and squeeze of space was caught in 2015. *Check:* 
+- **Is the Universe Expanding?** (SciShow Space, 4 min) id `t9276Lk_Ipg`: To see why far galaxies seem to move away from each other, and why that does not need a centre. *Check:* 
 
 ## Quiz
 1. (mcq) Which statement about the word 'space' is true?  

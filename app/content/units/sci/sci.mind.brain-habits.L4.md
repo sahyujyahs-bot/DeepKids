@@ -57,14 +57,14 @@
 ### A habit is an action that a cue sets off, without a decision · *defined*
 **Definition:** A habit is something you do in a set way when a certain cue appears, without stopping to choose. A cue is the signal that starts it: a place, a time, a feeling or the action just before.
 
-Think of this morning. Did you decide which hand would hold the toothbrush, or which shoe to put on first? Those actions ran when their cue arrived. The cue for brushing was standing at the sink. The cue for the second shoe was finishing the first. Wendy Wood, a psychologist in the United States, gave students diaries and a buzzer. Each time it buzzed, they wrote what they were doing and what they were thinking about. About four actions in ten were done in the same place every day while the mind was on something else.
+Think of this morning. Did you decide which hand would hold the toothbrush, or which shoe to put on first? Those actions ran when their cue arrived. The cue for brushing was standing at the sink. The cue for the second shoe was finishing the first. Wendy Wood, a psychologist in the United States, gave students diaries and a buzzer. Each time it buzzed, they wrote what they were doing and what they were thinking about. About four actions in ten were things they did almost every day in the same place, and during these the mind was often on something else.
 - e.g. You reach for the light switch in a room where the switch was moved months ago.
 - e.g. A cricketer taps the bat twice on the crease before every ball, without planning to.
 - e.g. You say 'hello' when you pick up a phone, even if you already know who is calling.
 ### Every habit has three parts: a cue, an action and a reward · *defined*
 **Definition:** In a habit, a cue sets off an action, and a reward at the end tells the brain that the action was worth storing.
 
-In the 1990s Ann Graybiel studied rats learning a T-shaped maze. A click sounded, a gate opened, and chocolate waited down one arm. She recorded cells deep in the brain in a group of clusters called the basal ganglia. On the first days these cells were busy all along the run. After many days they were busy only at the click and again at the chocolate. In between they were quiet. The brain had packed the whole run into one piece. Graybiel called this chunking. The click was the cue, the run was the action, and the chocolate was the reward.
+In the 1990s Ann Graybiel studied rats learning a T-shaped maze. A click sounded, a gate opened, and chocolate waited down one arm. She recorded cells deep in the brain in a group of clusters called the basal ganglia. On the first days these cells were busy all along the run. After many days they were busiest at the start of the run and again at the chocolate, and much quieter in between. The brain had packed the whole run into one piece. Graybiel called this chunking. The click was the cue, the run was the action, and the chocolate was the reward.
 - e.g. Cue: the school bell. Action: packing the bag in the same order. Reward: being first out of the door.
 - e.g. Cue: a phone buzz. Action: picking it up. Reward: something new to look at.
 - e.g. Cue: feeling bored. Action: opening the snack tin. Reward: a sweet taste.
@@ -132,8 +132,8 @@ In the 1950s the psychologist B. F. Skinner gave pigeons grain for pecking a dis
 **Definition:** Addiction means continuing something despite serious harm, with loss of control. Whether heavy use of screens or sugar fits that word is disputed.
 
 The words 'addicted to my phone' are everywhere. The evidence is less clear. In 2019 the World Health Organization added 'gaming disorder' to its list of health conditions, for the small number of players whose gaming seriously damages daily life for a year or more. Other researchers warned that this labels a normal hobby as an illness. Studies of screen time and children's well-being also disagree. Popular advice about a 'dopamine fast', meaning a day without fun to reset the brain, has no good evidence behind it. A family that is worried about one person's habits can ask a doctor.
-- e.g. In 2019 Amy Orben and Andrew Przybylski analysed data on about 350,000 young people. The link between screen use and lower well-being was real but very small, about the same size as the link with eating potatoes.
-- e.g. Rats given sugar for only a few hours each day will binge on it, as Nicole Avena reported in 2008. Critics say this shows the effect of being kept hungry between times as much as the effect of sugar.
+- e.g. In 2019 Amy Orben and Andrew Przybylski analysed data on more than 350,000 young people. The link between screen use and lower well-being was real but very small, about the same size as the link with eating potatoes.
+- e.g. Rats given sugar water for 12 hours a day, after 12 hours with no food, will binge on it, as Nicole Avena reported in 2008. Critics say this shows the effect of being kept hungry between times as much as the effect of sugar.
 - **Jonathan Haidt and Jean Twenge, psychologists in the United States:** Sadness and worry among teenagers rose in several countries after about 2012, when smartphones became common. Phones are the most likely cause, and children should get them later.
 - **Amy Orben, Andrew Przybylski and Candice Odgers:** The measured links are small, and timing alone does not prove a cause. What a child does on a screen, and what else is going on in their life, matters more than the hours.
 - **The World Health Organization:** A small number of people are seriously harmed by gaming, and naming the condition helps them get care.
@@ -198,7 +198,7 @@ Patanjali's Yoga Sutras were put together roughly 1,600 to 2,000 years ago. They
 - **Neuroscientists:** These accounts match the outline of habit learning well. Words such as samskara do not map neatly onto brain cells, and the old texts should be read as careful observation, not as brain science.
 
 ## Mostly agreed
-- Stress pushes behaviour towards old habits and away from fresh choices. *How we know:* In 2009 Lars Schwabe and Oliver Wolf in Germany trained people to choose drinks they liked, then fed them one drink until they no longer wanted it. People who had been put under stress beforehand kept choosing the unwanted drink out of habit. Calm people switched. Recordings in rats point the same way.
+- Stress pushes behaviour towards old habits and away from fresh choices. *How we know:* In 2009 Lars Schwabe and Oliver Wolf in Germany trained people to choose foods they liked, then fed them one food until they no longer wanted it. People who had been put under stress beforehand kept choosing the unwanted food out of habit. Calm people switched. Recordings in rats point the same way.
 - A habit can run even when the person no longer wants the reward. *How we know:* In 2011 David Neal and Wendy Wood gave cinema-goers fresh or week-old popcorn. People who rarely ate popcorn at films ate little of the stale kind. People with a strong cinema popcorn habit ate as much stale popcorn as fresh, though they said they disliked it. In a meeting room instead of a cinema, the same people ate little.
 - Dopamine cells are found in the brains of all animals with backbones, and dopamine takes part in learning in insects as well. *How we know:* Studies across fish, frogs, birds and mammals find the same clusters of dopamine cells in the same deep part of the brain. In fruit flies, switching particular dopamine cells on or off changes what the fly learns to approach or avoid.
 
@@ -660,7 +660,7 @@ Rahmath aunty bit off her thread and did not answer.
    **Answer:** A reward you cannot predict stays a surprise every time. *Why:* Pigeons rewarded at unpredictable times pecked faster and longer than pigeons rewarded every time. A reward you cannot predict keeps the signal strong.
 8. (mcq) Which statement about 'phone addiction' fits the evidence best?  
    Options: Scientists disagree, and one large study found a very small link / Every child with a phone is addicted / A day without fun resets the brain  
-   **Answer:** Scientists disagree, and one large study found a very small link. *Why:* The evidence is mixed. A study of the data of 350,000 young people found a real but very small link. A 'dopamine fast' has no good evidence. A family that is worried can ask a doctor.
+   **Answer:** Scientists disagree, and one large study found a very small link. *Why:* The evidence is mixed. A study of the data of more than 350,000 young people found a real but very small link. A 'dopamine fast' has no good evidence. A family that is worried can ask a doctor.
 9. (mcq) Tara picks a blue pen and says 'blue is calming'. How could a scientist test if that reason caused her choice?  
    Options: Ask her again until she repeats the reason / Trust her, since she said it so firmly / Move the pens and see if her choice changes  
    **Answer:** Move the pens and see if her choice changes. *Why:* A reason that causes a choice should still hold when one thing changes. Repeating or trusting a confident voice does not test anything.
