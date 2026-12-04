@@ -485,7 +485,13 @@
      "kind": "cards",
      "title": "20 cards: 10 foods and 10 makers",
      "items": [
-      "Milk",
+      {
+       "f": "Milk",
+       "img": {
+        "src": "media/cards/where-food-comes-from-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A cow",
        "img": {
@@ -493,7 +499,13 @@
         "credit": "Ashwin Srinivasan, CC BY, via iNaturalist"
        }
       },
-      "Egg",
+      {
+       "f": "Egg",
+       "img": {
+        "src": "media/cards/where-food-comes-from-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A hen",
        "img": {
@@ -501,7 +513,13 @@
         "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
        }
       },
-      "Honey",
+      {
+       "f": "Honey",
+       "img": {
+        "src": "media/cards/where-food-comes-from-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "Honey bees",
        "img": {
@@ -509,7 +527,13 @@
         "credit": "Harshad Sharma, CC BY, via iNaturalist"
        }
       },
-      "Rice",
+      {
+       "f": "Rice",
+       "img": {
+        "src": "media/cards/where-food-comes-from-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A rice plant",
        "img": {
@@ -517,7 +541,13 @@
         "credit": "Aditya Rao, CC BY, via iNaturalist"
        }
       },
-      "Coconut",
+      {
+       "f": "Coconut",
+       "img": {
+        "src": "media/cards/where-food-comes-from-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A coconut palm",
        "img": {
@@ -525,7 +555,13 @@
         "credit": "Анна Митрошенкова, CC BY, via iNaturalist"
        }
       },
-      "Peanuts",
+      {
+       "f": "Peanuts",
+       "img": {
+        "src": "media/cards/where-food-comes-from-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A peanut plant",
        "img": {
@@ -533,7 +569,13 @@
         "credit": "Agnes, CC BY, via iNaturalist"
        }
       },
-      "Jaggery",
+      {
+       "f": "Jaggery",
+       "img": {
+        "src": "media/cards/where-food-comes-from-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "Sugarcane",
        "img": {
@@ -541,7 +583,13 @@
         "credit": "Guillaume Delaitre, CC BY, via iNaturalist"
        }
       },
-      "Palak",
+      {
+       "f": "Palak",
+       "img": {
+        "src": "media/cards/where-food-comes-from-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A palak plant",
        "img": {
@@ -549,7 +597,13 @@
         "credit": "Tanzil Rahman Tonoy, CC0, via iNaturalist"
        }
       },
-      "Banana",
+      {
+       "f": "Banana",
+       "img": {
+        "src": "media/cards/where-food-comes-from-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A banana plant",
        "img": {
@@ -557,7 +611,13 @@
         "credit": "Patricia Rose, CC BY, via iNaturalist"
        }
       },
-      "Mango",
+      {
+       "f": "Mango",
+       "img": {
+        "src": "media/cards/where-food-comes-from-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A mango tree",
        "img": {

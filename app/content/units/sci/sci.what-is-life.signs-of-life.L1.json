@@ -299,7 +299,11 @@
       },
       {
        "f": "Tadpole",
-       "b": "Young. Grows legs and becomes a frog."
+       "b": "Young. Grows legs and becomes a frog.",
+       "img": {
+        "src": "media/cards/signs-of-life-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Butterfly",

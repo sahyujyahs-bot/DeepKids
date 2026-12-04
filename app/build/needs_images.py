@@ -10,7 +10,7 @@ picks = json.load(open(os.path.join(APP, 'build', 'printables_picks.json')))
 def missing():
     for cls, v in picks.items():
         for c in v['games']:
-            u = json.load(open(os.path.join(APP, 'units', c['unit'] + '.json')))
+            u = json.load(open(os.path.join(APP, 'content', 'units', c['unit'].split('.')[0], c['unit'] + '.json')))
             g = next(x for x in u['games'] if x['id'] == c['id'])
             cards = [(pn, i, it) for pn, p in enumerate(g['printables']) for i, it in enumerate(p['items'])]
             no = [(pn, i, it if isinstance(it, str) else it.get('f', '')) for pn, i, it in cards

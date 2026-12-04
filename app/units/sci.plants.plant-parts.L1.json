@@ -314,11 +314,19 @@
       },
       {
        "f": "Mango tree: fruit",
-       "b": "Fruit. The mango holds the seed and keeps the seed safe."
+       "b": "Fruit. The mango holds the seed and keeps the seed safe.",
+       "img": {
+        "src": "media/cards/plant-parts-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mango tree: seed",
-       "b": "Seed. The big stone inside the mango holds the seed. Put the stone in soil, and a new mango tree can grow."
+       "b": "Seed. The big stone inside the mango holds the seed. Put the stone in soil, and a new mango tree can grow.",
+       "img": {
+        "src": "media/cards/plant-parts-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Brinjal plant: roots",
@@ -362,7 +370,11 @@
       },
       {
        "f": "Brinjal plant: seeds",
-       "b": "Seeds. Tiny flat seeds inside the brinjal. Each one can grow into a new plant."
+       "b": "Seeds. Tiny flat seeds inside the brinjal. Each one can grow into a new plant.",
+       "img": {
+        "src": "media/cards/plant-parts-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lotus: roots",
@@ -374,7 +386,11 @@
       },
       {
        "f": "Lotus: stem",
-       "b": "Stem. Lotus stems grow along the mud under the water. People cook them and call them lotus root, but they are stems."
+       "b": "Stem. Lotus stems grow along the mud under the water. People cook them and call them lotus root, but they are stems.",
+       "img": {
+        "src": "media/cards/plant-parts-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lotus: leaves",
@@ -394,11 +410,19 @@
       },
       {
        "f": "Lotus: fruit",
-       "b": "Fruit. The lotus fruit is a flat seed head with many holes. Each hole holds one seed."
+       "b": "Fruit. The lotus fruit is a flat seed head with many holes. Each hole holds one seed.",
+       "img": {
+        "src": "media/cards/plant-parts-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lotus: seeds",
-       "b": "Seeds. Lotus seeds have a hard coat. Some stay alive for hundreds of years."
+       "b": "Seeds. Lotus seeds have a hard coat. Some stay alive for hundreds of years.",
+       "img": {
+        "src": "media/cards/plant-parts-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut palm: roots",
@@ -438,7 +462,11 @@
       },
       {
        "f": "Coconut palm: seed",
-       "b": "Seed. Inside the hard shell is the seed: the white coconut and the coconut water. A new palm can grow from it."
+       "b": "Seed. Inside the hard shell is the seed: the white coconut and the coconut water. A new palm can grow from it.",
+       "img": {
+        "src": "media/cards/plant-parts-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

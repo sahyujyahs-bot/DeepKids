@@ -234,7 +234,13 @@
      "kind": "cards",
      "title": "16 cards to cut out. Each card has its name on it.",
      "items": [
-      "A mango stone",
+      {
+       "f": "A mango stone",
+       "img": {
+        "src": "media/cards/seeds-and-germination-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A mango tree",
        "img": {
@@ -256,7 +262,13 @@
         "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
        }
       },
-      "A chana seed",
+      {
+       "f": "A chana seed",
+       "img": {
+        "src": "media/cards/seeds-and-germination-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A chana plant",
        "img": {
@@ -264,7 +276,13 @@
         "credit": "Nico Hernandez, CC BY, via iNaturalist"
        }
       },
-      "A tamarind seed",
+      {
+       "f": "A tamarind seed",
+       "img": {
+        "src": "media/cards/seeds-and-germination-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A tamarind tree",
        "img": {
@@ -272,7 +290,13 @@
         "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist"
        }
       },
-      "A pumpkin seed",
+      {
+       "f": "A pumpkin seed",
+       "img": {
+        "src": "media/cards/seeds-and-germination-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A pumpkin plant",
        "img": {
@@ -280,7 +304,13 @@
         "credit": "Shami Narayanan, CC BY, via iNaturalist"
        }
       },
-      "A sunflower seed",
+      {
+       "f": "A sunflower seed",
+       "img": {
+        "src": "media/cards/seeds-and-germination-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A sunflower",
        "img": {
@@ -288,7 +318,13 @@
         "credit": "Manav Dhamani, CC BY, via iNaturalist"
        }
       },
-      "A tiny banyan seed",
+      {
+       "f": "A tiny banyan seed",
+       "img": {
+        "src": "media/cards/seeds-and-germination-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A huge banyan tree",
        "img": {
@@ -296,7 +332,13 @@
         "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist"
        }
       },
-      "A chilli seed",
+      {
+       "f": "A chilli seed",
+       "img": {
+        "src": "media/cards/seeds-and-germination-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       {
        "f": "A chilli plant",
        "img": {
