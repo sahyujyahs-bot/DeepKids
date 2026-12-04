@@ -1,0 +1,20 @@
+{
+ "unit": "sci.weather.weather.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Barometers in the tropics show this regular rise and fall, about 2 to 3 hectopascals from the low point to the high point. It is a tide in the atmosphere, driven mostly by the Sun heating the air high up. It was recorded at weather stations in the tropics in the 1800s."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not re-checked online (textbook figures, calculated here): saturation vapour of about 9, 17, 30 and 51 grams per cubic metre and the wet-bulb examples were recomputed from standard formulas and agree; Ooty and Leh pressure ratios agree with the standard atmosphere.",
+    "Not re-checked online: Count Rumford's cannon-boring report, Munich, 1798; William Ferrel 1856, Coriolis 1835, George Hadley 1735; Saussure's hair hygrometer of 1783 and hair lengthening by about 2 parts in 100; bar-headed geese tracked above 6,000 metres; water boiling at about 88 degrees in Leh; Pangu-Weather and GraphCast in 2023 (the ECMWF 2025 system was confirmed); that James Espy first stated the cloud-base rule (the 125 metres per degree figure itself was confirmed).",
+    "The Tolkappiyam naming six seasons and matching landscapes to seasons and moods, Varahamihira's Brihat Samhita on signs of rain, and the njattuvela calendar of Kerala",
+    "The Taittiriya Upanishad's opening prayer addressing Vayu as the directly felt form of Brahman"
+   ]
+  }
+ ]
+}

@@ -188,7 +188,7 @@ Entropy rises because the present state has fewer arrangements than the states i
 
 Ink spreads out, so you might think high entropy always means 'spread evenly'. Gravity changes this. When a vast gas cloud falls together under its own gravity, it heats up and pours light out into space in all directions. That light carries off far more entropy than the gas loses by gathering. So for a star-sized cloud, clumping is the direction of higher entropy. The end of this road is a black hole, a place where gravity is so strong that light cannot leave. In 1972 Jacob Bekenstein, a student born in Mexico, proposed that a black hole has entropy, in proportion to the area of its surface.
 - e.g. Stephen Hawking at first argued strongly against Bekenstein. In 1974, trying to prove him wrong, Hawking found that black holes do have a temperature and do give off faint rays. Bekenstein had been right.
-- e.g. A black hole with the mass of the Sun would have about a hundred billion billion times the entropy of the Sun itself.
+- e.g. A black hole with the mass of the Sun would have somewhere between a billion billion and a hundred billion billion times the entropy of the Sun itself, depending on how the Sun's entropy is estimated.
 - e.g. By most estimates, the giant black holes at the centres of galaxies hold far more entropy than all the stars, gas and light in the universe put together.
 ### No engine can turn all of its heat into useful work · *defined*
 **Definition:** A heat engine is a machine that turns heat into motion. The second law sets a limit: some of the heat must always be passed on to something colder and cannot be used.

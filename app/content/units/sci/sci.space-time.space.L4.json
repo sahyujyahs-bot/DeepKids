@@ -232,7 +232,7 @@
    "concept": "The universe is stretching: far galaxies are getting farther apart",
    "status": "defined",
    "definition": "The expansion of the universe means that the distances between far-apart galaxies are growing. The farther apart two galaxies are, the faster the distance between them grows.",
-   "description": "A galaxy is a huge family of stars. Light is a wave, and the length of the wave sets its colour. From 1912 the American astronomer Vesto Slipher found that the light of most galaxies arrives with its waves stretched longer, towards the red. In 1927 the Belgian priest and physicist Georges Lemaître put this together with Einstein's theory. He concluded that the universe is expanding, and he worked out the rate. Few people read his paper, which was in French. In 1929 Edwin Hubble published better measurements, using many speeds measured by Slipher and by his assistant Milton Humason. The rule became famous under Hubble's name. In 2018 astronomers voted to call it the Hubble-Lemaître law.",
+   "description": "A galaxy is a huge family of stars. Light is a wave, and the length of the wave sets its colour. From 1912 the American astronomer Vesto Slipher found that the light of most galaxies arrives with its waves stretched longer, towards the red. In 1927 the Belgian priest and physicist Georges Lemaître put this together with Einstein's theory. He concluded that the universe is expanding, and he worked out the rate. Few people read his paper, which was in French. In 1929 Edwin Hubble published better measurements, using speeds that came mostly from Vesto Slipher, with a few new ones from his colleague Milton Humason. The rule became famous under Hubble's name. In 2018 astronomers voted to call it the Hubble-Lemaître law.",
    "examples": [
     "At today's rate, a very long stretch of empty space grows by about 7 parts in 100 in a hundred crore years.",
     "The distances to galaxies were measured with a method found by Henrietta Leavitt in 1912. She showed that a certain kind of pulsing star tells you its true brightness by how slowly it pulses.",
@@ -307,7 +307,7 @@
    "definition": "Space as a whole could be flat, curved like a ball or curved like a saddle. Measurements show that the part we can see is flat to better than one part in a hundred.",
    "description": "Astronomers have done the ant's triangle test on the universe. The oldest light in the sky has a pattern of slightly hotter and cooler patches. Physics gives the true size of a typical patch, and the distance the light has travelled is known. That makes a long thin triangle with us at one corner. If space were curved like a ball, the patches would look larger than they should. If it were saddle-shaped, they would look smaller. They look just the size that flat space gives. But we have measured only the part we can see. A small enough piece of a huge ball looks flat too.",
    "examples": [
-    "A telescope called BOOMERanG hung under a balloon that circled Antarctica in 1998 and 1999. Its results, published in 2000, gave the first sharp answer that space is close to flat. The Planck satellite sharpened it in 2013 and 2018.",
+    "A telescope called BOOMERanG hung under a balloon that circled Antarctica for ten days, from late December 1998 into January 1999. Its results, published in 2000, gave the first sharp answer that space is close to flat. The Planck satellite sharpened it in 2013 and 2018.",
     "Flat space could still be finite. In a video game, a spaceship that leaves the right edge of the screen comes back on the left. Space might join up with itself like that."
    ],
    "perspectives": [
@@ -647,30 +647,7 @@
    "Vasubandhu's Abhidharmakosha reporting the Sautrantika view that space is a mere absence of obstruction",
    "Gaudapada's pot-space picture in his verses on the Mandukya Upanishad, and his rough date",
    "Baudhayana Sulba Sutra dating of about 800 to 500 BCE",
-   "The January 2021 Air India San Francisco to Bengaluru flight over the North Pole, crewed by four women pilots led by Captain Zoya Aggarwal",
-   "Great Trigonometrical Survey base line near St Thomas Mount, Chennai, in 1802, about 12 kilometres long",
-   "Radhanath Sikdar's role in computing the height of Peak XV in about 1852",
-   "Gauss's 1827 theorem, his triangle of hilltops and Breitenberger's 1984 study",
-   "Bolyai 1832 and Lobachevsky 1829 publications, and Gauss's reply to Bolyai's father",
-   "Daina Taimina's first crocheted hyperbolic plane in 1997",
-   "Newton's 1693 letter calling action across empty space absurd",
-   "1919 eclipse: 29 May, Eddington at Príncipe, Crommelin and Davidson at Sobral, Dyson as organiser",
-   "Radio measurements of light bending agreeing with Einstein to better than one part in a thousand",
-   "Le Verrier's 1859 proposal of the planet Vulcan",
-   "First gravitational wave: 14 September 2015, black holes about 1.3 billion light-years away, arm-length change hundreds of times smaller than a proton",
-   "Sanjeev Dhurandhar's signal-search work from the late 1980s, and the LIGO-India site in Hingoli district",
-   "Vesto Slipher from 1912, Lemaître 1927, Hubble and Humason 1929, the 2018 vote for the name Hubble-Lemaître law",
-   "Milton Humason leaving school at fourteen and working as a mule driver and janitor",
-   "Andromeda at about 25 lakh light-years approaching at about 110 kilometres each second",
-   "BOOMERanG 1998 balloon flight over Antarctica and the Planck flatness figure",
-   "Cornish, Spergel and Starkman's circles-in-the-sky searches finding none",
-   "Abhay Ashtekar born in Maharashtra and his 1986 variables, Van Raamsdonk 2010",
-   "Desert ant stilts experiment 2006, grid cells 2005, place cells 1971, Nobel Prize 2014",
-   "Kant 1781 and Helmholtz 1870 on geometry and experience",
-   "First gravitational lens found in 1979, frame-dragging results of 2004 and 2011, Hulse and Taylor 1974",
-   "The 2017 gravitational wave and light arriving within two seconds after about 13 crore years",
-   "Expansion-rate values of about 73 and about 67, and Wendy Freedman's value in between",
-   "2024 and 2025 survey hints that dark energy may be changing"
+   "Not re-checked online (from memory, well documented): Zoya Aggarwal's January 2021 polar flight; St Thomas Mount base line 1802; Gauss 1827 and Breitenberger 1984; Bolyai 1832 and Lobachevsky 1829; Newton's 1693 letter; 1919 eclipse details; radio light-bending precision; Le Verrier 1859; first gravitational wave details and Dhurandhar and the Hingoli site; Humason's early jobs; Andromeda figures; circles-in-the-sky searches; Van Raamsdonk 2010; ant stilts 2006, grid cells 2005, place cells 1971; Kant 1781 and Helmholtz 1870; lens 1979, frame dragging 2004 and 2011, Hulse and Taylor 1974; the 2017 wave and light arrival; Hubble tension values and Freedman; 2024 and 2025 dark-energy hints."
   ],
   "flashcard_words": [
    "Space",

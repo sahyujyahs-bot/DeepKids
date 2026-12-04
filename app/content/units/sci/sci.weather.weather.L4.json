@@ -379,7 +379,7 @@
  "agreed": [
   {
    "text": "Air pressure at any place rises and falls a little twice every day, with peaks at about 10 in the morning and 10 at night.",
-   "evidence": "Barometers in the tropics show this regular rise and fall of about 2 to 3 hectopascals. It is a tide in the atmosphere, driven mostly by the Sun heating the air high up. It was recorded at weather stations in the tropics in the 1800s."
+   "evidence": "Barometers in the tropics show this regular rise and fall, about 2 to 3 hectopascals from the low point to the high point. It is a tide in the atmosphere, driven mostly by the Sun heating the air high up. It was recorded at weather stations in the tropics in the 1800s."
   },
   {
    "text": "Water vapour gives out heat when it turns back into liquid, and this heat is the fuel of thunderstorms and cyclones.",
@@ -617,29 +617,10 @@
   "note": "Deep fields only. All sums were checked by hand: room of 36 cubic metres times 30 grams gives about 1 litre of vapour and times 1.2 kilograms gives about 43 kilograms of air. A long notebook page of about 620 square centimetres carries about 640 kilograms. Ooty minus Coimbatore is about 1.8 kilometres, giving about 12 degrees. Cloud base rule: 8 degrees times 125 gives 1,000 metres. The main investigation changes only the air around the cloth. On a very humid monsoon day the open cloth dries slowly too, so the backup is to use thinner cloth and less water (1 teaspoon) and to run it for longer. The covered cloth stays wet for hours in any season, so the difference always shows. The crushed-bottle example uses hot water and needs a grown-up.",
   "main_investigation": "The Drying Race: three equal pieces of the same cotton cloth, each wetted with the same 2 teaspoons of water. One lies open on a plate, one lies on a plate under a large upturned steel vessel, and one hangs in moving air by a window. The child predicts the order of drying with a reason, checks all three by touch every 10 minutes for 40 to 60 minutes, and explains why the covered cloth stays wet.",
   "verify": [
-   "Phalodi, Rajasthan: 51.0 degrees Celsius on 19 May 2016 as India's highest recorded air temperature",
-   "Vostok station: about minus 89.2 degrees Celsius in July 1983",
-   "Anders Celsius's 1742 scale ran from 0 at boiling to 100 at freezing, and was reversed after his death in 1744 by someone historians do not agree on",
-   "Count Rumford's cannon-boring report, Munich, 1798",
-   "Saturation vapour amounts: about 9, 17, 30 and 51 grams per cubic metre at 10, 20, 30 and 40 degrees Celsius",
-   "Wet-bulb examples: about 22 degrees at 40 degrees and 20 per cent, about 32.5 degrees at 34 degrees and 90 per cent",
-   "Vecellio and Kenney 2022: critical wet-bulb about 30 to 31 degrees in humid conditions",
-   "Reported wet-bulb readings above 35 degrees at Jacobabad and on the Persian Gulf coast (Raymond, Matthews and Horton, 2020)",
-   "Rabindra Mehta's finding that humidity has little direct effect on cricket ball swing",
-   "Florin Périer on the Puy de Dôme in 1648: mercury about 8 centimetres lower at the top, hill about 1,460 metres",
-   "Gasparo Berti's water barometer in Rome in about 1640",
-   "Anna Mani: born 1918 in Peermade, led instrument work at the India Meteorological Department, about a hundred instruments standardised",
-   "Pressure at Ooty about three-quarters and at Leh about two-thirds of sea level, water boiling at about 88 degrees in Leh",
-   "Bar-headed geese tracked above 6,000 metres",
-   "1999 Odisha super cyclone central pressure of about 912 hectopascals",
-   "William Ferrel 1856 and Coriolis 1835, George Hadley 1735",
-   "James Espy and the 125 metres per degree cloud-base rule",
-   "Saussure's hair hygrometer of 1783, and hair lengthening by about 2 parts in 100",
+   "Not re-checked online (textbook figures, calculated here): saturation vapour of about 9, 17, 30 and 51 grams per cubic metre and the wet-bulb examples were recomputed from standard formulas and agree; Ooty and Leh pressure ratios agree with the standard atmosphere.",
+   "Not re-checked online: Count Rumford's cannon-boring report, Munich, 1798; William Ferrel 1856, Coriolis 1835, George Hadley 1735; Saussure's hair hygrometer of 1783 and hair lengthening by about 2 parts in 100; bar-headed geese tracked above 6,000 metres; water boiling at about 88 degrees in Leh; Pangu-Weather and GraphCast in 2023 (the ECMWF 2025 system was confirmed); that James Espy first stated the cloud-base rule (the 125 metres per degree figure itself was confirmed).",
    "The Tolkappiyam naming six seasons and matching landscapes to seasons and moods, Varahamihira's Brihat Samhita on signs of rain, and the njattuvela calendar of Kerala",
-   "Golden-winged warblers leaving before tornado storms (2014 study of five birds)",
-   "The Taittiriya Upanishad's opening prayer addressing Vayu as the directly felt form of Brahman",
-   "Machine-learning forecasts: Pangu-Weather and GraphCast in 2023, and the European centre's system in 2025",
-   "The twice-daily pressure tide of about 2 to 3 hectopascals in the tropics, peaking near 10 o'clock"
+   "The Taittiriya Upanishad's opening prayer addressing Vayu as the directly felt form of Brahman"
   ],
   "flashcard_words": [
    "Weather",
