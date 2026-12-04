@@ -88,17 +88,18 @@ FAQ = [
     ('Is any of it free?', 'Every lesson has a free preview here, and the printable worksheets and games are free PDFs. The full lessons and day plans are in the app, free for the first week.'),
 ]
 
-def curriculum_page(by_class, plan):
+def curriculum_page(by_class, plan, soon):
     n_lessons = sum(len(us) for t in by_class.values() for us in t.values())
+    n_soon = sum(len(v) for c in soon.values() for v in c.values())
     title = 'Homeschool Science Curriculum for India, Classes 1 to 5'
     desc = cut(f'A homeschool science curriculum for India, Class 1 to 5: {n_lessons} lessons by class, matched to NCERT, Cambridge Primary and NIOS, with sample lessons and free printables.', 158)
     b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › Curriculum</p>', '<h1>Homeschool science curriculum for India, Classes 1 to 5</h1>',
-         f'<p class="lead">{n_lessons} science lessons for children aged 6 to 10, organised by class. Each topic lists the NCERT, Cambridge Primary and NIOS chapters it covers, so you can homeschool without a textbook and still be ready for any board.</p>',
+         f'<p class="lead">{n_lessons} science lessons are ready now for children aged 6 to 10, organised by class, and {n_soon} more are planned. Each topic lists the NCERT, Cambridge Primary and NIOS chapters it covers, so you can homeschool without a textbook and still be ready for any board.</p>',
          '<section><h2>Choose a class</h2>']
     for c in CLASSES:
         tops = [r['title'] for r in plan[str(c)]]
         lessons = sum(len(us) for us in by_class[c].values())
-        b.append(f'<div class="card"><h3><a href="{hub_path(c)}">Class {c} science</a></h3><p class="note">{lessons} lessons · {len(tops)} topics, including {esc("; ".join(tops[:4]))}</p>'
+        b.append(f'<div class="card"><h3><a href="{hub_path(c)}">Class {c} science</a></h3><p class="note">{lessons} lessons ready, {sum(len(v) for v in soon[c].values())} planned · {len(tops)} topics, including {esc("; ".join(tops[:4]))}</p>'
                  f'<p class="note">Covers {covers(plan, c)}. '
                  f'<a href="/printables/class-{c}/">Free printables</a></p></div>')
     b.append('</section>')
@@ -129,7 +130,7 @@ def build(pub):
     by_class, plan, soon = load()
     paths = [CURRICULUM]
     os.makedirs(os.path.join(pub, CURRICULUM.strip('/')), exist_ok=True)
-    open(os.path.join(pub, CURRICULUM.strip('/'), 'index.html'), 'w').write(curriculum_page(by_class, plan))
+    open(os.path.join(pub, CURRICULUM.strip('/'), 'index.html'), 'w').write(curriculum_page(by_class, plan, soon))
     for c in CLASSES:
         path, doc = class_page(c, by_class[c], plan, soon)
         os.makedirs(os.path.join(pub, path.strip('/')), exist_ok=True)
