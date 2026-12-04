@@ -564,31 +564,59 @@
      "items": [
       {
        "f": "Starch in idli",
-       "b": "Mouth. Amylase in saliva starts to cut starch. The small intestine finishes the job, and the starch ends as glucose."
+       "b": "Mouth. Amylase in saliva starts to cut starch. The small intestine finishes the job, and the starch ends as glucose.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Starch in a boiled potato",
-       "b": "Mouth. Amylase in saliva starts to cut starch. Amylase from the pancreas does most of the cutting in the small intestine."
+       "b": "Mouth. Amylase in saliva starts to cut starch. Amylase from the pancreas does most of the cutting in the small intestine.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Starch in ragi mudde",
-       "b": "Mouth. Amylase in saliva starts on it, then amylase from the pancreas. It ends as glucose."
+       "b": "Mouth. Amylase in saliva starts on it, then amylase from the pancreas. It ends as glucose.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Starch in a wheat roti",
-       "b": "Mouth. Amylase in saliva starts on it. Chewing well gives the amylase more surface to work on."
+       "b": "Mouth. Amylase in saliva starts on it. Chewing well gives the amylase more surface to work on.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Protein in toor dal",
-       "b": "Stomach. Pepsin, working in acid, cuts the protein into shorter chains. Proteases in the small intestine finish, giving amino acids."
+       "b": "Stomach. Pepsin, working in acid, cuts the protein into shorter chains. Proteases in the small intestine finish, giving amino acids.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Protein in a boiled egg",
-       "b": "Stomach. Pepsin starts on it. Proteases from the pancreas finish in the small intestine."
+       "b": "Stomach. Pepsin starts on it. Proteases from the pancreas finish in the small intestine.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Protein in paneer",
-       "b": "Stomach. Pepsin starts on it, and it ends as amino acids in the small intestine."
+       "b": "Stomach. Pepsin starts on it, and it ends as amino acids in the small intestine.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Protein in fish curry",
@@ -596,27 +624,51 @@
       },
       {
        "f": "Fat in ghee",
-       "b": "Small intestine. Bile breaks the fat into tiny droplets, and lipase from the pancreas cuts it."
+       "b": "Small intestine. Bile breaks the fat into tiny droplets, and lipase from the pancreas cuts it.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fat in coconut",
-       "b": "Small intestine. Bile first, then lipase. Fat is not cut in the mouth or the stomach to any great extent."
+       "b": "Small intestine. Bile first, then lipase. Fat is not cut in the mouth or the stomach to any great extent.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fat in groundnuts",
-       "b": "Small intestine. Bile breaks it into droplets, and lipase cuts it. The pieces pass into lymph vessels."
+       "b": "Small intestine. Bile breaks it into droplets, and lipase cuts it. The pieces pass into lymph vessels.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Oil in a fried bajji",
-       "b": "Small intestine. Bile and lipase work on it. A fatty meal stays longer in the stomach first."
+       "b": "Small intestine. Bile and lipase work on it. A fatty meal stays longer in the stomach first.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk sugar (lactose) in a tumbler of milk",
-       "b": "Small intestine. Lactase on the villi cuts it in two. With little lactase, it passes on, and bacteria in the large intestine ferment it."
+       "b": "Small intestine. Lactase on the villi cuts it in two. With little lactase, it passes on, and bacteria in the large intestine ferment it.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Table sugar in a laddu",
-       "b": "Small intestine. An enzyme on the villi cuts it into two small sugars, which are absorbed at once."
+       "b": "Small intestine. An enzyme on the villi cuts it into two small sugars, which are absorbed at once.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fibre in rajma skins",
@@ -628,11 +680,19 @@
       },
       {
        "f": "Fibre in cabbage leaves",
-       "b": "Large intestine. No human enzyme cuts it. Gut bacteria ferment the fibre."
+       "b": "Large intestine. No human enzyme cuts it. Gut bacteria ferment the fibre.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fibre in guava",
-       "b": "Large intestine. No human enzyme cuts it. Gut bacteria ferment it, and the cells of the large intestine use the acids they make."
+       "b": "Large intestine. No human enzyme cuts it. Gut bacteria ferment it, and the cells of the large intestine use the acids they make.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water in rasam",

@@ -463,7 +463,11 @@
       },
       {
        "f": "Rice: grows in wet fields from Thanjavur to Assam",
-       "b": "Flower group. Each grain of rice is a fruit with one seed."
+       "b": "Flower group. Each grain of rice is a fruit with one seed.",
+       "img": {
+        "src": "media/cards/plant-variety-L5-g1-0-02.jpg",
+        "credit": "Aditya Rao, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Lotus: pink flowers on a village pond",
@@ -491,7 +495,11 @@
       },
       {
        "f": "Lawn grass: the grass in a building garden",
-       "b": "Flower group. Leave grass uncut, and the grass grows small flower heads."
+       "b": "Flower group. Leave grass uncut, and the grass grows small flower heads.",
+       "img": {
+        "src": "media/cards/plant-variety-L5-g1-0-06.jpg",
+        "credit": "Haneesh K M, CC0, via iNaturalist"
+       }
       },
       {
        "f": "Jasmine (malli): white flowers worn in the hair",
@@ -535,7 +543,11 @@
       },
       {
        "f": "Christmas tree (Araucaria): a tall tree with flat layers of branches in a building garden",
-       "b": "Cone group. A conifer, though the tree comes from islands far away."
+       "b": "Cone group. A conifer, though the tree comes from islands far away.",
+       "img": {
+        "src": "media/cards/plant-variety-L5-g1-0-12.jpg",
+        "credit": "Donna Belder, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Morpankhi: a garden shrub with flat, fan-like sprays of scale leaves",
@@ -563,7 +575,11 @@
       },
       {
        "f": "Ladder fern: grows in cracks of old buildings and near drains in cities",
-       "b": "Spore group. A fern with brown spore lines along the edges of the leaflets."
+       "b": "Spore group. A fern with brown spore lines along the edges of the leaflets.",
+       "img": {
+        "src": "media/cards/plant-variety-L5-g1-0-16.jpg",
+        "credit": "renjus box, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Boston fern: a bushy fern in a hanging pot",

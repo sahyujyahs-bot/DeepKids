@@ -586,35 +586,67 @@
      "items": [
       {
        "f": "Camel: a big hump of fat on her back.",
-       "b": "Problem: food can be scarce for weeks, and fat all over her body would trap heat. Price: the hump is heavy to carry, and it flops when food is short."
+       "b": "Problem: food can be scarce for weeks, and fat all over her body would trap heat. Price: the hump is heavy to carry, and it flops when food is short.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-00.jpg",
+        "credit": "Tejas M, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Camel: wide, soft pads under her feet.",
-       "b": "Problem: sinking into loose sand. The wide pad shares her weight over more sand. Price: the pad slips on wet clay."
+       "b": "Problem: sinking into loose sand. The wide pad shares her weight over more sand. Price: the pad slips on wet clay.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-01.jpg",
+        "credit": "Tejas M, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Camel: her body temperature goes up to about 41 degrees by day.",
-       "b": "Problem: sweating wastes scarce water. A hotter body needs less sweating. Price: it works best in dry air with cool nights, where she can cool down again."
+       "b": "Problem: sweating wastes scarce water. A hotter body needs less sweating. Price: it works best in dry air with cool nights, where she can cool down again.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-02.jpg",
+        "credit": "Tejas M, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Camel: double eyelashes and nostrils that can close.",
-       "b": "Problem: blowing sand in her eyes and nose. Price: with the nostrils closed she cannot breathe or smell, so she can only close them for a short time."
+       "b": "Problem: blowing sand in her eyes and nose. Price: with the nostrils closed she cannot breathe or smell, so she can only close them for a short time.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-03.jpg",
+        "credit": "Tejas M, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Woodpecker: two toes forward, two toes back, and a stiff tail.",
-       "b": "Problem: clinging to a straight trunk without falling backwards. Price: she is clumsy on the ground, and her tail feathers wear against rough bark."
+       "b": "Problem: clinging to a straight trunk without falling backwards. Price: she is clumsy on the ground, and her tail feathers wear against rough bark.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-04.jpg",
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Woodpecker: a chisel beak and strong neck muscles.",
-       "b": "Problem: opening hard wood to reach food inside. Price: hammering uses a lot of energy, so she must find plenty of insects every day."
+       "b": "Problem: opening hard wood to reach food inside. Price: hammering uses a lot of energy, so she must find plenty of insects every day.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-05.jpg",
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Woodpecker: a long, sticky tongue that curls round her skull.",
-       "b": "Problem: reaching insects deep in narrow tunnels. Price: she depends on insects in wood, and goes hungry if the trees die."
+       "b": "Problem: reaching insects deep in narrow tunnels. Price: she depends on insects in wood, and goes hungry if the trees die.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-06.jpg",
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Woodpecker: a nest hole chiselled into a tree.",
-       "b": "Problem: a dry, safe place for the eggs. Price: she needs big, old or dead trees, so she cannot live where there are none."
+       "b": "Problem: a dry, safe place for the eggs. Price: she needs big, old or dead trees, so she cannot live where there are none.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-07.jpg",
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Octopus: a body with no bones.",
@@ -634,39 +666,75 @@
       },
       {
        "f": "Giraffe: a very long neck.",
-       "b": "Problem: reaching leaves high up in trees. Price: she needs a very strong heart to push blood up to her head, and it is hard for her to drink."
+       "b": "Problem: reaching leaves high up in trees. Price: she needs a very strong heart to push blood up to her head, and it is hard for her to drink.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-12.jpg",
+        "credit": "martin ingemansson, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "House gecko: tiny hairs on her toes.",
-       "b": "Problem: walking up walls and across the ceiling. Price: dust and water on the hairs make her sticky grip weaker."
+       "b": "Problem: walking up walls and across the ceiling. Price: dust and water on the hairs make her sticky grip weaker.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-13.jpg",
+        "credit": "Barbara Terhal, CC0, via iNaturalist"
+       }
       },
       {
        "f": "Elephant: big, thin ears.",
-       "b": "Problem: cooling down in the heat, because blood in thin ears loses heat to the air. Price: thin ears tear easily."
+       "b": "Problem: cooling down in the heat, because blood in thin ears loses heat to the air. Price: thin ears tear easily.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-14.jpg",
+        "credit": "Morten Ross, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Buffalo: a stomach with four rooms.",
-       "b": "Problem: digesting tough grass, with help from microbes. Price: it is slow, and she must spend hours chewing her cud."
+       "b": "Problem: digesting tough grass, with help from microbes. Price: it is slow, and she must spend hours chewing her cud.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-15.jpg",
+        "credit": "Subhadra Devi, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Snake: no legs and a very bendy backbone.",
-       "b": "Problem: slipping into burrows, cracks and grass. Price: she cannot carry anything, and she must swallow her food whole."
+       "b": "Problem: slipping into burrows, cracks and grass. Price: she cannot carry anything, and she must swallow her food whole.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-16.jpg",
+        "credit": "Surabhi Srivastava, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Bat: wings of skin stretched over long fingers.",
-       "b": "Problem: catching insects in the air at night. Price: she walks very badly on the ground."
+       "b": "Problem: catching insects in the air at night. Price: she walks very badly on the ground.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-17.jpg",
+        "credit": "Tejas M, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Kingfisher: a long, straight beak and a head-first dive.",
-       "b": "Problem: spearing fish under the water. Price: she needs clear water to see the fish, and goes hungry in muddy water."
+       "b": "Problem: spearing fish under the water. Price: she needs clear water to see the fish, and goes hungry in muddy water.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-18.jpg",
+        "credit": "egorbirder, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Crow: a strong beak that suits many foods.",
-       "b": "Problem: finding food in a city where it changes every day. Price: she is not the best at any one food. A sunbird sips nectar better, and an eagle tears meat better."
+       "b": "Problem: finding food in a city where it changes every day. Price: she is not the best at any one food. A sunbird sips nectar better, and an eagle tears meat better.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-19.jpg",
+        "credit": "avocat, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Sunbird: a thin, curved beak.",
-       "b": "Problem: sipping nectar from deep flowers. Price: she depends on flowers with the right shape, and has trouble when there are none."
+       "b": "Problem: sipping nectar from deep flowers. Price: she depends on flowers with the right shape, and has trouble when there are none.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-20.jpg",
+        "credit": "Shiva Shenoy, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Human: an upright back and two legs.",
@@ -678,7 +746,11 @@
       },
       {
        "f": "Peacock: a long, bright tail.",
-       "b": "Problem: attracting a peahen. Price: the tail is heavy and easy for hunters to see, so it makes flying and hiding harder."
+       "b": "Problem: attracting a peahen. Price: the tail is heavy and easy for hunters to see, so it makes flying and hiding harder.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-23.jpg",
+        "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+       }
       }
      ]
     },
