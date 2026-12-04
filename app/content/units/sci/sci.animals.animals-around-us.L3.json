@@ -921,11 +921,19 @@
       },
       {
        "f": "Mosquito",
-       "b": "SUNSET LINE: many mosquitoes are busiest at dawn and dusk. Some kinds bite by day and some at night."
+       "b": "SUNSET LINE: many mosquitoes are busiest at dawn and dusk. Some kinds bite by day and some at night.",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-06.jpg",
+        "credit": "renjus box, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Firefly",
-       "b": "MOON: a night animal"
+       "b": "MOON: a night animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-07.jpg",
+        "credit": "Teja Yantrapalli, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Pigeon",
@@ -937,7 +945,11 @@
       },
       {
        "f": "Cockroach",
-       "b": "MOON: a night animal"
+       "b": "MOON: a night animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-09.jpg",
+        "credit": "Boson, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Honey bee",
@@ -949,7 +961,11 @@
       },
       {
        "f": "Jackal",
-       "b": "MOON: a night animal"
+       "b": "MOON: a night animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-11.jpg",
+        "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Myna",
@@ -961,7 +977,11 @@
       },
       {
        "f": "Moth",
-       "b": "MOON: a night animal"
+       "b": "MOON: a night animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-13.jpg",
+        "credit": "Jaya Rakesh, CC0, via iNaturalist"
+       }
       },
       {
        "f": "Frog",
@@ -1013,11 +1033,19 @@
       },
       {
        "f": "Rooster",
-       "b": "SUN: a day animal"
+       "b": "SUN: a day animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-20.jpg",
+        "credit": "Mohit Girotra, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Bulbul",
-       "b": "SUN: a day animal"
+       "b": "SUN: a day animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-21.jpg",
+        "credit": "Julie Mount, CC0, via iNaturalist"
+       }
       },
       {
        "f": "Rat",
@@ -1029,7 +1057,11 @@
       },
       {
        "f": "Night heron",
-       "b": "MOON: a night animal"
+       "b": "MOON: a night animal",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-0-23.jpg",
+        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+       }
       }
      ]
     },
@@ -1037,9 +1069,27 @@
      "kind": "board",
      "title": "Three signs for the floor",
      "items": [
-      "SUN: day animals (diurnal)",
-      "MOON: night animals (nocturnal)",
-      "SUNSET LINE: dawn and dusk animals (crepuscular)"
+      {
+       "f": "SUN: day animals (diurnal)",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "MOON: night animals (nocturnal)",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "SUNSET LINE: dawn and dusk animals (crepuscular)",
+       "img": {
+        "src": "media/cards/animals-around-us-L3-g2-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],
