@@ -6528,6 +6528,44 @@ header.top #backTop {
 .fxlearn li::marker {
   color: var(--margin);
 }
+/* Required, Recommended, Optional: the same three colours wherever a part is named */
+.fxtier {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font: 700 var(--fs-1) / 1.5 var(--body);
+  font-style: normal;
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+.fxtier[data-t="req"] {
+  background: var(--peri);
+  border-color: var(--peri);
+  color: #fff;
+}
+.fxtier[data-t="rec"] {
+  background: color-mix(in srgb, var(--sun) 25%, #fff);
+  border-color: var(--sun);
+  color: var(--ink);
+}
+.fxway {
+  margin: 16px 0;
+  padding: 14px 16px;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.fxway h2 {
+  font: 400 var(--fs-6) var(--poster);
+}
+.fxway ul {
+  margin: 8px 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  font: 500 var(--fs-3) / 1.4 var(--body);
+}
 /* Library: a big picture on the left, a short title and line, the board chapter as a small tag, and a round + to add */
 .pagetop {
   margin-top: 8px;
