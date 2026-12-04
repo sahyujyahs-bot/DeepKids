@@ -85,7 +85,7 @@ def page(title, desc, path, body, extra_ld='', app='/', image=None):
 <div class="top"><a class="brand" href="/learn/"><img src="/icons/icon-192.png" alt="" width="30" height="30">DeepKids Gurukul</a><a class="btn sm" href="{app}">Open the app</a></div>
 <main>
 {body}
-<p class="foot"><a href="/about.html">About</a> · <a href="/faq.html">Common questions</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+<p class="foot"><a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
 </main>
 </body>
 </html>

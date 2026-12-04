@@ -68,6 +68,7 @@ shutil.copy(os.path.join(WEB, 'src/platform.js'), os.path.join(PUB, 'platform.js
 shutil.copy(os.path.join(ROOT, 'app/content/welcome.json'), os.path.join(PUB, 'welcome.json'))  # the sign-in page's slides: the same list the app uses
 shutil.copy(os.path.join(WEB, 'src/about.html'), os.path.join(PUB, 'about.html'))  # a public page that says what the app is, for search engines and people
 shutil.copy(os.path.join(WEB, 'src/faq.html'), os.path.join(PUB, 'faq.html'))  # the questions parents ask, answered in plain text
+shutil.copy(os.path.join(WEB, 'src/404.html'), os.path.join(PUB, '404.html'))  # a real 'not found' page: without one the host answers every unknown address with the app's home page
 shutil.copy(os.path.join(WEB, 'src/llms.txt'), os.path.join(PUB, 'llms.txt'))  # a plain summary of the site for AI tools
 shutil.copy(os.path.join(WEB, 'src/privacy.html'), os.path.join(PUB, 'privacy.html'))  # linked from Google sign-in's consent screen
 shutil.copy(os.path.join(WEB, 'src/terms.html'), os.path.join(PUB, 'terms.html'))  # the rules for using the app, linked beside the privacy page
@@ -166,7 +167,7 @@ open(os.path.join(PUB, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitem
 # a public preview page for every unit (web/unit_pages.py) and a hub at /learn/; all of them go in the sitemap
 sys.path.insert(0, WEB)
 import unit_pages
-SITEMAP = ['/', '/about.html', '/faq.html', '/privacy.html'] + unit_pages.build(PUB)
+SITEMAP = ['/', '/about', '/faq', '/privacy', '/terms'] + unit_pages.build(PUB)
 open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://app.deepkids.in{u}</loc></url>' for u in SITEMAP) + '</urlset>\n')
 open(os.path.join(PUB, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, indent=1))
 

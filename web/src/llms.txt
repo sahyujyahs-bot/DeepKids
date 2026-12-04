@@ -4,10 +4,10 @@
 
 ## Pages
 
-- [About DeepKids Gurukul](https://app.deepkids.in/about.html): what the app is, what it does, and who it is for.
-- [Common questions](https://app.deepkids.in/faq.html): boards, ages, subjects, AI, privacy, and trying it without signing in.
+- [About DeepKids Gurukul](https://app.deepkids.in/about): what the app is, what it does, and who it is for.
+- [Common questions](https://app.deepkids.in/faq): boards, ages, subjects, AI, privacy, and trying it without signing in.
 - [The app](https://app.deepkids.in/): open DeepKids Gurukul.
-- [Privacy](https://app.deepkids.in/privacy.html): what the app keeps and why.
+- [Privacy](https://app.deepkids.in/privacy): what the app keeps and why.
 
 ## Facts
 
