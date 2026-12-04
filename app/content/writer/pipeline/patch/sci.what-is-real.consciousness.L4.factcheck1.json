@@ -1,0 +1,31 @@
+{
+ "unit": "sci.what-is-real.consciousness.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.2.who",
+   "value": "The neuroscientist Naotsugu Tsuchiya and co-workers, in studies reported from 2023 onward"
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Most physicists calculate that the brain is far too hot and wet for delicate quantum states to last long enough to matter. In 2021 an experiment in Italy, with Catalina Curceanu among its leaders, found no sign of one simple version of the physics the theory needs. In physics an 'observer' means anything that measures, such as a detector, and not a mind."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "When you say 'I', it sounds like one thing. Count the cells, and it is a crowd. By an estimate published in 2016, a typical adult has about 30 lakh crore human cells and about 38 lakh crore bacteria, most of them in the gut. These bacteria help to digest food, make some vitamins and train the body's defences. There is more. Inside almost every one of your own cells are tiny power stations called mitochondria. In 1967 the American biologist Lynn Margulis argued that they are descended from bacteria that moved into larger cells very long ago. Her paper was turned down by many journals, by one account about fifteen, before one printed it. She was right."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not re-checked online as scripture: Dharmakirti's 'Proof of Other Mind-streams' and Ratnakirti's reply, with their rough dates; Umasvati's Tattvartha Sutra on beings with one to five senses, and the Tolkappiyam's sorting of beings by one to six senses",
+    "Shankara's birthplace and date, Samkhya Karika's date and its many purushas, the five heaps, the Nyaya view of consciousness as a quality of the self, and the Charvaka fermentation comparison",
+    "Milindapanha: the chariot and the lamp, and King Milinda's date and region; the Nyaya argument from seeing and touching one object",
+    "Brihadaranyaka Upanishad: Yajnavalkya and Ushasta. Zhuangzi: the fish on the Hao bridge. The Discourse on the Characteristic of Not-Self in the Samyutta Nikaya",
+    "Not re-checked online (from memory, well documented): Nagel 1974; Block 1995; Locke 1689 and 1694; Jordan 2010; Dharmakirti aside; Mill 1865 and Wittgenstein 1953; Wong and Baker 1983; Jill Lawson 1985; Owen 2006; New York Declaration 2024 and Cambridge Declaration 2012 signer names; bumblebee play (Chittka laboratory, 2022) and shaken honeybees (Bateson 2011); Happy the elephant 2006, Gallup 1970, Horowitz 2017; Gagliano 2014 and Taiz 2019; Bose's instrument magnification (Bose's own 1920 account gives 10,000 times); Chalmers 1994, Leibniz 1714, McGinn 1989; Crick and Koch 1990, Baars 1988, Seth 2021, Dennett 1991, Tononi 2004; Melloni-led 2023 experiments, the Koch and Chalmers bet, the September 2023 letter; Russell, Eddington, James, Strawson, Goff; Plutarch and Hobbes; cell turnover figures and Sender and Milo 2021 (330 billion a day) and Frisen 2005; eye lens; Reid 1785, Wearing 1985, Parfit 1984, Olson; Margulis 1967; Sperry and Gazzaniga, Pinto 2017; Turing 1950, Searle 1980, 2022 engineer's claim, Butlin and Long 2023; Weiskrantz 1974, Botvinick and Cohen 1998, Libet 1983, Schurger 2012; Birch 2021 review and the 2022 Act; Frankish 2016, Kastrup, Penrose and Hameroff; Merker 2007; Glennie and veena frets set in wax."
+   ]
+  }
+ ]
+}

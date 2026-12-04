@@ -1,0 +1,80 @@
+{
+ "unit": "sci.the-very-small.nucleus.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "Tiny crystals called zircons from Western Australia are roughly 440 crore years old, the oldest known pieces of the Earth's crust."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.concept",
+   "value": "Nature built a nuclear reactor roughly 200 crore years ago"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "At Oklo in Gabon, in Africa, a rich seam of uranium ore sustained natural chain reactions roughly 200 crore years ago. They went on and off for hundreds of thousands of years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "In 1972, workers at a French fuel plant noticed that uranium from the Oklo mine in Gabon had slightly too little uranium-235. The missing part had already been used. Scientists found the remains of at least a dozen natural reactors in the rock. Roughly 200 crore years ago, natural uranium held a far larger share of uranium-235 than it does today, because uranium-235 has the shorter half-life. Groundwater soaked into the rich ore and slowed the neutrons, which helps them split more nuclei. A chain reaction began. The heat boiled the water away, and the reaction stopped. The rock cooled, water seeped back, and the reaction began again. This went on for hundreds of thousands of years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Fission splits the heaviest nuclei. The lightest nuclei release energy in the opposite way, by joining. This is fusion. In the core of the Sun, at about 1.5 crore degrees Celsius, hydrogen nuclei are pressed together into helium. The helium has a little less mass than the hydrogen that made it. Each second the Sun turns about 40 lakh tonnes of mass into light. It has done this for roughly 460 crore years and has used only a small part of its hydrogen. Nobody knew what stars were made of until 1925. That year Cecilia Payne, a young astronomer, showed from starlight that stars are almost entirely hydrogen and helium."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "At Fukushima, the earthquake and tsunami killed roughly 18,000 people. Radiation from the damaged reactors has been officially linked to very few deaths. The stress of the hurried evacuation is thought to have cost roughly 2,000 lives."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Radioactivity is not rare. Rocks and soil hold uranium and thorium. The air holds a little radon gas that seeps from the ground. Particles from outer space, called cosmic rays, rain down all the time. Food holds potassium, and a tiny share of all potassium is the unstable isotope potassium-40. So bananas, coconut water, potatoes and you are slightly radioactive. In a grown person's body, several thousand nuclei change every second. Life has lived with this from the start. The amount of radiation a body takes in is called a dose. It is measured in millisieverts. The world average from natural sources is roughly 2.4 millisieverts a year."
+  },
+  {
+   "op": "set",
+   "path": "terms.20.example",
+   "value": "The world average dose from natural sources is roughly 2.4 millisieverts each year."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.why",
+   "value": "The world average from natural sources is roughly 2.4 millisieverts a year. A chest X-ray gives about 0.1 millisievert or less."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Counting the yearly rings of very old trees, and measuring carbon-14 in each ring, gives a correction curve. With tree rings the curve reaches back about 14,000 years. Other records take it further."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Cut 64 squares from stiff card, each about 2 centimetres wide. A grown-up uses the scissors. Draw a cross on one side of each square. Make one more square for the spotter. Draw a cross on one side and a coloured dot on the other. Colour its edges so that you can pick it out."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "An isotope has a half-life of 3 days. From 800 units, how many are left after 12 days?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Any effect at doses near background is too small to measure directly. Other causes of illness hide it. Different models give different estimates, and the largest studies cannot yet tell them apart."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Experiments based on John Bell's 1964 work rule out hidden causes that act only locally. What remains needs influences that link distant particles at once. Most physicists find that harder to accept than chance."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "Harriet Brooks, a Canadian physicist who worked with Rutherford, was among the first to show that a radioactive element gives off a new substance. She is seldom named in the usual account."
+  }
+ ]
+}

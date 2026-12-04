@@ -1,0 +1,304 @@
+{
+ "unit": "sci.gravity.orbits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "People once split the world in two: the ground, where things fall, and the heavens, where they do not. The two coins and Newton's sum removed that split. The Moon is falling, the space station is falling, and you are falling whenever your feet leave the floor. What looked like stillness in the sky is motion, balanced so exactly that it repeats. Some Upanishad teachers say that consciousness is the ground of everything. On that view the faller, the path and the one who watches are that one ground. Many scientists do not take this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Drop a key in Chennai and it falls down. Drop a key in Mexico, a long way round the other side of the Earth, and it also falls down. But the two keys move in roughly opposite directions. Each one is falling towards the centre of the Earth. So 'down' is not one direction in space. It is the direction to the Earth's centre from wherever you are. About 1,500 years ago, the astronomer Aryabhata gave a picture for this. He wrote that living beings cover the round Earth on all sides, as small blossoms cover the round head of a kadamba flower."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "A person in Kochi and a person in Quito, in Ecuador, stand with their feet pointing in roughly opposite directions, through the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.who",
+   "value": "Aristotle, about 350 BCE, and many scholars for centuries after"
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "An orbit is the path of a thing that moves sideways so fast that the curved ground drops away as much as the thing falls."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "The picture of the cannon on the mountain is in Newton's 'A Treatise of the System of the World'. It was printed in 1728, the year after he died."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "Suppose the station stood on a tower 400 kilometres tall. The astronauts would walk about on its floor, feeling only a little lighter than at home."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "A body in free fall for a long time changes. Bones and muscles lose strength, body fluid moves towards the head, and the sense of balance must relearn its job."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "Lay a pot with a bean seedling on the pot's side at home. Within a day the stem bends upward again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "Hooke proposed that a planet's path is a straight motion bent by a pull towards the Sun. He said the pull weakens as the square of the distance. He believed Newton owed him credit for the rule."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "In about 1500 CE, the Kerala astronomer Nilakantha Somayaji described five planets going round the Sun, while the Sun went round the Earth. The five were Mercury, Venus, Mars, Jupiter and Saturn."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "The Moon takes about 27 days to go round the Earth against the stars. Seen against the Sun, the cycle from one full Moon to the next is about 29 and a half days. Many beings live by this. On the Great Barrier Reef of Australia, corals of many kinds release their eggs together on a few nights after a full Moon each year. Crabs and shore snails feed by the tides, which follow the Moon. Some dung beetles roll their dung balls in a straight line by reading the pattern of moonlight in the sky. People across India count months and set festivals by the same cycle."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "The two Voyager spacecraft, launched in 1977, swung past Jupiter and Saturn. They left faster than they arrived, taking a tiny amount of each planet's motion. India's Mars Orbiter Mission, in 2013, built up speed with several engine burns. Each burn came at the low point of its loop round the Earth, where a burn adds the most."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "The poet asks where the stars that are seen at night go by day. The poet answers that Varuna's laws are never broken, and the Moon moves shining through the night by them."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.context",
+   "value": "This problem uses the drop of the ground that Newton's mountain depends on. The faster you throw, the farther you go, and the ground falls away more."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.context",
+   "value": "In this project you turn a cup of sprouting seeds on its side and watch the roots bend back to down. Each root tip senses 'down' with heavy starch grains in its cells, and the root decides by how it grows."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.4.say",
+   "value": "Roots have no brain. Each root tip senses down with heavy grains in its cells, and decides by how it grows. What does that tell you about sensing?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "Check the paper stays damp, not soaking. Keep the seeds from little children, who could choke on them. If some seeds do not sprout in cool weather, give them one more day before day 3."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Coins are small parts. Keep them away from little ones, and call 112 first if anyone swallows one. Wear chappals so that no coin lands on a bare foot."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Coins are small parts. Keep them away from little ones, and call 112 first if anyone swallows one. Drop over a pillow and keep feet clear."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Lay the ruler flat along the table edge, about one coin's width back from it. Press the ruler's left end down with a fingertip so that it can swing like a door."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Place one coin 3 centimetres from the pinned end and the other 25 centimetres from it, right at the table edge. About 1 millimetre of each should hang over. Each coin must still rest on the table. Slide the ruler forward so that its edge just touches the back of each coin."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Flick the ruler's free right end towards the table edge with a finger, gently at first, so that the ruler swings out and pushes both coins off together. Listen as both coins land. Mark where each lands. Do three gentle flicks, then three medium and three hard."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "You should usually hear one thud, sometimes two very close thuds. If you often hear two clear thuds, make sure both coins really hang over the edge by a millimetre. The coin near the pin starts moving a little later than the far coin, so a very close double thud is normal. Do not worry about a single odd try."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "On the real Earth, Quito is not exactly opposite Kochi, but it is near enough for the orange. You can add a small weight on a thread at each toothpick to show a plumb line. Aryabhata, about 1,500 years ago, compared living beings on the round Earth to blossoms on a kadamba flower."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.18",
+   "value": {
+    "f": "On the ground: a seedling grows its root down and its shoot up, even in a dark cupboard.",
+    "b": "Pair 10"
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.20",
+   "value": {
+    "f": "On the ground: an apple dropped from a branch is 4.9 metres lower after one second.",
+    "b": "Pair 11"
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.21",
+   "value": {
+    "f": "In the sky: the Moon, 60 times as far from the Earth's centre, falls only about 1.4 millimetres in a second.",
+    "b": "Pair 11"
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.22",
+   "value": {
+    "f": "On the ground: a loop of thread round two pins and a pencil draws a stretched circle.",
+    "b": "Pair 12"
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.23",
+   "value": {
+    "f": "In the sky: the Moon's path is a stretched circle, nearer to us at one time of the month than at another.",
+    "b": "Pair 12"
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14",
+   "value": {
+    "t": "mcq",
+    "p": "A lift starts to go down, and for a moment your stomach feels light. What is the best explanation?",
+    "opts": [
+     "Gravity gets weaker for a moment",
+     "The floor pushes up on you a little less for a moment",
+     "Your weight is gone for good"
+    ],
+    "a": 1,
+    "why": "You feel your weight through the push of the floor. When the lift starts to fall away, the floor pushes a little less, so you feel lighter. Gravity itself has not changed.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2",
+   "value": {
+    "t": "count",
+    "p": "The Earth pulls each kilogram with 9.8 newtons at the ground. At 3 times the distance from the Earth's centre, about how many newtons pull each kilogram?",
+    "a": "1.1",
+    "why": "3 × 3 = 9, so the pull is 9 times weaker. 9.8 ÷ 9 is about 1.1 newtons.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5",
+   "value": {
+    "t": "match",
+    "p": "Match each thing to what it shows about falling.",
+    "pairs": [
+     [
+      "a plumb line",
+      "hangs along 'down', towards the Earth's centre"
+     ],
+     [
+      "slack bag straps in a jump",
+      "you and the bag are falling together"
+     ],
+     [
+      "a candle flame in free fall",
+      "a dim blue ball, because hot gas no longer rises"
+     ],
+     [
+      "bones in orbit",
+      "thin out without the ground's push"
+     ]
+    ],
+    "a": "as given",
+    "why": "Each one shows a way that weight and falling change what we see: the line follows the pull, the straps and the flame show what happens with no push from below, and the bones show what a body needs.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6",
+   "value": {
+    "t": "order",
+    "p": "Put these in order, earliest first.",
+    "a": [
+     "Kepler shows that planets move on ellipses",
+     "Hooke writes to Newton about a pull that weakens with the square of the distance",
+     "Newton publishes his book",
+     "Du Châtelet's French translation is printed"
+    ],
+    "why": "The years are 1609, 1679, 1687 and 1759.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "truefalse",
+    "p": "In free fall, body fluid drifts towards an astronaut's head, so faces look puffy.",
+    "a": true,
+    "why": "True. On the ground gravity draws blood and other fluid down towards the legs. In free fall it no longer does, so more of it stays high.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "A satellite is moved to 3 times its old distance from the Earth's centre. How does the pull on it change?",
+    "opts": [
+     "It becomes one ninth as strong",
+     "It becomes one third as strong",
+     "It becomes three times as strong"
+    ],
+    "a": 0,
+    "why": "The pull weakens with distance times distance. At 3 times the distance it is 3 × 3 = 9 times weaker, as at the Moon it is 60 × 60 times weaker.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5",
+   "value": {
+    "t": "write",
+    "p": "A bean shoot grows up in a dark cupboard, where there is no light to follow. Design a test to find out whether it uses gravity to know which way is up.",
+    "lines": 3,
+    "a": "Grow two pots of bean seedlings in the dark. Lay one pot on its side and keep the other upright. If the shoots in the side pot bend upward again with no light to guide them, they sense gravity. The upright pot is the comparison. Measure the bend each day.",
+    "why": "A strong answer removes light, changes one thing, keeps a comparison and says what to measure.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "The rooftop dishes that bring television in Chennai or Kochi all point at one spot in the sky and never move. They are aimed at a satellite about 36,000 kilometres up, which goes round once in 24 hours, in step with the turning Earth. Look at the dishes in your street: those from the same company point the same way."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "The India Meteorological Department uses weather satellites to watch cyclones form over the Bay of Bengal and the Arabian Sea. A satellite that hangs over one spot sees the same sea all day. That helps warnings reach fishing families in time."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "Astronauts train for free fall in aircraft that fly a steep hill-shaped path. For about 20 seconds at a time everyone inside floats, because the plane and the people are falling together. Space agencies use this kind of training."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why did the two coins never argue?",
+    "a": "They always landed at the same time."
+   }
+  }
+ ]
+}

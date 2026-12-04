@@ -268,10 +268,17 @@
 
   /* ---------- load the app ---------- */
   function load(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=()=>rej(new Error("load "+src));document.head.appendChild(s)})}
+  // a lesson page links here as /?unit=<id>: keep the unit on this device (the Google sign-in drops the address) so Today can offer it
+  function keepLessonLink(){try{const q=new URLSearchParams(location.search),u=q.get("unit");if(!u)return;
+    if(/^[a-z0-9.-]{3,80}$/i.test(u))localStorage.setItem("dk-from-unit",u);
+    q.delete("unit");history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash)}catch(e){}}
   async function boot(){
+    keepLessonLink();
     // the content is the big download: start it now, while signing in happens. Its version changes only when the
     // lessons change, so after the first visit it comes from the phone's cache
-    const content=fetch("/data.json?v="+(window.DK_DATAV||window.DK_BUILD||"")).then(r=>{if(!r.ok)throw new Error("load data");return r.json()}).then(d=>{window.DK_DATA=d});content.catch(()=>{});
+    const v="?v="+(window.DK_DATAV||window.DK_BUILD||""),getJSON=u=>fetch(u+v).then(r=>{if(!r.ok)throw new Error("load data");return r.json()});
+    // the content comes in parts (the host refuses a file over 25 MB): data.json, and the lesson list in data-items-<n>.json
+    const content=Promise.all([getJSON("/data.json"),...Array.from({length:window.DK_ITEMPARTS||0},(_,n)=>getJSON("/data-items-"+n+".json"))]).then(([d,...parts])=>{d.items=parts.flat();window.DK_DATA=d});content.catch(()=>{});
     if(T){sb=T.supabase;session=T.session;uid=session.user.id}
     else{let wantGuest=false;try{wantGuest=localStorage.getItem("dk-guest")==="1"}catch(e){}
       if(ready){sb=window.supabase.createClient(C.supabaseUrl,C.supabaseAnonKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:"pkce"}});

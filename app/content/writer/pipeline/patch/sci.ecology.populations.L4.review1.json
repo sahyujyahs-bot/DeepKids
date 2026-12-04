@@ -1,0 +1,508 @@
+{
+ "unit": "sci.ecology.populations.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.1",
+   "value": {
+    "id": "e2",
+    "title": "The Bamboo Year Test: does a plant keep more seeds by dropping them all in one year?",
+    "mins": 35,
+    "days": 1,
+    "question": "Two bamboo patches make the same number of seeds in four years. Patch A drops 6 seeds every year. Patch B drops all 24 in year 4. Three rats live beside each patch. Which patch has more seeds left that no rat has eaten?",
+    "predict": "Before you start, guess. Will one patch keep more seeds, or will they keep the same number? Say why you think so.",
+    "fair_test": "Both patches make 24 seeds in all. They have the same 3 rats, the same die and the same rules. The only thing that differs is when the seeds fall. You do three trials, because dice can give a fluke.",
+    "results_table": [
+     "Trial",
+     "Patch A seeds left, year 1",
+     "Year 2",
+     "Year 3",
+     "Year 4",
+     "Patch A seeds left in all",
+     "Patch B seeds left"
+    ],
+    "materials": [
+     {
+      "item": "24 dry beans of one kind for the bamboo seeds",
+      "qty": 24
+     },
+     {
+      "item": "a die",
+      "qty": 1
+     },
+     {
+      "item": "6 small paper squares with R written on them, for the rats",
+      "qty": 6
+     },
+     {
+      "item": "two plates, one for each patch",
+      "qty": 2
+     },
+     {
+      "item": "paper and a pencil for the results table",
+      "qty": 1
+     }
+    ],
+    "record": "Fill in the table for three trials. Add up the seeds left for each patch. Then write three sentences: what I think, what I saw, why.",
+    "context": "Some bamboos drop seed only once in about 48 years. This test asks whether waiting and dropping everything at once helps the plant, using beans, paper rats and a die.",
+    "setup": [
+     {
+      "art": "Two plates labelled A and B, each with three paper rats standing beside it, and a pile of 24 beans.",
+      "caption": "1. Set out plates A and B with 3 paper rats beside each. The 24 beans are the bamboo seeds."
+     },
+     {
+      "art": "Six beans on plate A, a hand rolling a die, and a paper rat taking beans away.",
+      "caption": "2. Patch A: put 6 beans on plate A. Each rat rolls the die and eats that many beans. The beans still on the plate are the seeds left. Do this for four years."
+     },
+     {
+      "art": "An empty plate B for three years, then a plate with 24 beans in year 4 and the rats rolling.",
+      "caption": "3. Patch B: nothing falls in years 1 to 3. In year 4, put all 24 beans on plate B. The same three rats roll in the same way."
+     },
+     {
+      "art": "A results table with three trials filled in, and two small heaps of leftover beans.",
+      "caption": "4. Count the seeds left for each patch. Do three trials in all."
+     }
+    ],
+    "flow": [
+     {
+      "id": "s1",
+      "mins": 5,
+      "do": "Count out 24 beans. These are the bamboo seeds. Set out two plates, A and B. Stand 3 paper rats beside each plate. Draw the results table on a page and put a bowl beside you for seeds that are left over.",
+      "say": "Two bamboo patches will make the same number of seeds. Patch A drops a few every year. Patch B waits three years and then drops everything at once. Rats live beside both. Which patch will keep more seeds?",
+      "kid": "Count out 24 beans. Set out two plates and six paper rats. Draw the results table.",
+      "adult": false,
+      "parent": "Rats are paper squares with R on them. Any small things of one kind will do, such as buttons. A rat's roll is how many seeds she eats in a year."
+     },
+     {
+      "id": "s2",
+      "mins": 3,
+      "do": "Ask for the guess and the reason, and write both at the top of the page.",
+      "say": "Which patch will keep more seeds that no rat eats? Why do you think so?",
+      "kid": "Write which patch you think will keep more seeds, and why.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "Which patch do you think will keep more seeds that no rat eats?",
+        "good": [
+         "Patch B, because the rats cannot eat so many seeds at once.",
+         "Patch A, because it has seeds in every year.",
+         "They will keep the same, because both make 24 seeds. I am not sure."
+        ]
+       }
+      ],
+      "parent": "Do not say who is right. The dice will answer."
+     },
+     {
+      "id": "s3",
+      "mins": 5,
+      "do": "Practise one year of Patch A. Put 6 beans on plate A. One rat at a time rolls the die and takes that many beans from the plate. If fewer beans are left than the die shows, the rat takes what is left. Count the beans still on the plate. Then put all the beans back in the pile.",
+      "say": "One roll is how many seeds that rat eats this year. Three rats roll. About how many seeds will they eat in all?",
+      "kid": "Practise one year of Patch A. Put 6 beans on the plate. Each rat rolls and takes that many beans. Count what is left.",
+      "adult": false,
+      "parent": "A rat eats about 3 or 4 seeds a year on average, so three rats eat about 10. Patch A drops only 6 a year. Say that out loud, and ask what it means for the seeds.",
+      "check": {
+       "t": "mcq",
+       "q": "Three rats eat about 10 seeds a year. Patch A drops 6 seeds in a year. About how many are left?",
+       "options": [
+        "About 4",
+        "Almost none, because the rats can eat more than 6",
+        "About 10"
+       ],
+       "a": 1,
+       "why": "Three rats eat about 10 or 11 seeds, which is more than the 6 that fall. So nearly every seed is eaten. If you chose 4, you may have thought the rats eat very little. Each rat eats 1 to 6 seeds, so three rats eat about 10."
+      }
+     },
+     {
+      "id": "s4",
+      "mins": 12,
+      "do": "Do trial 1. Patch A: for each of the four years, put 6 beans on plate A, let the three rats roll one after another, and write the seeds left in the table. Put the leftover beans in the bowl. Patch B: put all 24 beans on plate B, let the three rats roll one after another, and write the seeds left. Then put all 24 beans back in a pile and do trials 2 and 3 in the same way.",
+      "say": "In patch B, three years go by with nothing. Why do you think the rats stay few in those years?",
+      "kid": "Do trial 1 for Patch A (four years) and Patch B (one big year). Write the numbers. Then do trials 2 and 3.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "What do you notice about the seeds left in patch A, year after year?",
+        "good": [
+         "There are hardly any, because the rats eat all of the few seeds.",
+         "Almost every seed is eaten."
+        ]
+       }
+      ],
+      "parent": "Expect Patch A to keep almost nothing in each year, and about 13 seeds in Patch B, though one trial can give anything from about 6 to 20. Rats in the real forest stay few in the 47 empty years because there is little for them to eat. A real rat eats other things too, and your paper rats do not."
+     },
+     {
+      "id": "s5",
+      "mins": 5,
+      "do": "Try Patch B again, but with 8 paper rats beside the plate, as if the rats had bred during a feast. Do it three times and write the seeds left each time.",
+      "say": "Now the rats have bred. What will happen to the seeds this time?",
+      "kid": "Do Patch B again with 8 rats. Do it three times and write the seeds left.",
+      "adult": false,
+      "parent": "With 8 rats, the rats eat about 28 seeds on average, which is more than 24. So usually 0 to 3 seeds are left. In the story, the bamboo shoots were already up by the time the rats had bred. The seeds must sprout first."
+     },
+     {
+      "id": "s6",
+      "mins": 5,
+      "do": "Add up the seeds left for Patch A and for Patch B across the three trials. Write what I think, what I saw and why. Put the beans back in the packet.",
+      "say": "Which patch kept more seeds? What do you think the bamboo gained by waiting?",
+      "kid": "Add up the seeds left for each patch. Write what you think, what you saw and why.",
+      "adult": false,
+      "parent": "What this test cannot tell us: real rats also eat other food, and birds, insects and pigs eat bamboo seed too. The ecologist Daniel Janzen put forward this idea in 1976, but some scientists think the long wait may have other reasons. What else would you test? You could change the number of rats or the number of seeds each year.",
+      "think": "Why might a bamboo that drops all its seed together every 48 years keep more young plants than one that drops a few every year?"
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.mins",
+   "value": 48
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials",
+   "value": [
+    {
+     "item": "a die",
+     "qty": 1
+    },
+    {
+     "item": "40 pale beans or buttons for the rabbits",
+     "qty": 40
+    },
+    {
+     "item": "a large plate for the healthy rabbits and a bowl for the rabbits who are gone",
+     "qty": 2
+    },
+    {
+     "item": "four small plates or saucers for the sick rabbits",
+     "qty": 4
+    },
+    {
+     "item": "6 red and 30 blue paper slips, about 2 centimetres on a side",
+     "qty": 36
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "paper for the results table",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.0",
+   "value": {
+    "art": "A large plate with 36 pale beans, and four beans set apart on two red slips and two blue slips.",
+    "caption": "1. Put 36 pale beans on the large plate. Put 2 beans on red slips and 2 beans on blue slips. These are the sick rabbits."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.2",
+   "value": {
+    "art": "Four small plates labelled Red, Blue 3, Blue 2 and Blue 1, with beans on coloured slips, and a bowl for rabbits who are gone.",
+    "caption": "3. After everyone has rolled, red rabbits go to the bowl. Blue rabbits move one plate along, from Blue 3 to Blue 2 to Blue 1 and then to the bowl. New sick rabbits join Red or Blue 3."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0",
+   "value": {
+    "id": "s1",
+    "mins": 8,
+    "do": "Cut 6 red and 30 blue paper slips, about 2 centimetres on a side, or write R and B on plain slips. Put 36 pale beans on the large plate. These are the healthy rabbits. Put 2 beans on red slips and 2 beans on blue slips. These are the 4 sick rabbits. Set out four small plates and label them Red, Blue 3, Blue 2 and Blue 1. The number tells how many more rolls a rabbit on that plate has. Put the 2 red sick rabbits on Red and the 2 blue sick rabbits on Blue 3. Keep a bowl for rabbits who are gone.",
+    "say": "Today the beans are rabbits. Two sick rabbits have the fierce virus, who kills fast, and two have the mild virus, who takes longer. Which virus do you think will reach more rabbits?",
+    "kid": "Make the red and blue slips. Put 36 pale beans on the large plate. Set out the four small plates and put the sick rabbits on them.",
+    "adult": false,
+    "parent": "No special things are needed. If you have no red and blue pens, write R and B in pencil. When a rabbit is gone, keep her slip to use again for the next new sick rabbit."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Practise one round. Roll the die once for each rabbit on the Red, Blue 3, Blue 2 and Blue 1 plates. On a 4, 5 or 6, take one healthy bean, put it on a slip of the same colour as the rabbit who rolled, and set it to the side as a new sick rabbit. New sick rabbits do not roll in this round. When everyone has rolled, do this in order. Move every rabbit on Red to the bowl, because the fierce virus kills after one round. Move every rabbit on Blue 1 to the bowl. Move Blue 2 to Blue 1, and Blue 3 to Blue 2. Last, put the new red rabbits on Red and the new blue rabbits on Blue 3."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.kid",
+   "value": "Practise one round. Roll for each sick rabbit. Then move the rabbits along the plates and add the new ones."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Reset the plates: 36 healthy beans, 2 sick rabbits on Red, 2 on Blue 3 and nothing on the others. Play game 1 for up to 8 rounds in the same way as the practice round. After each round, write the new red, the new blue, the red sick, the blue sick and the healthy left. Stop if no sick or no healthy rabbits are left."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.kid",
+   "value": "Play game 1. Roll, move the rabbits along the plates, add the new sick rabbits, and write the numbers."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.ask.0.q",
+   "value": "What is happening to the red rabbits as the rounds go on?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.ask.0.good",
+   "value": [
+    "There are fewer red rabbits each round.",
+    "Red rabbits keep leaving, so the red virus runs out of rabbits to travel in."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.mins",
+   "value": 12
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.mins",
+   "value": 15
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.mins",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.mins",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Play games 2 and 3 in the same way. Write a new table for each game, or draw lines to split one table into three."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "For each game, add up how many rabbits caught each virus, counting the first two of each colour. Add the three games together. Write what I think, what I saw and why. Then put the beans and slips away."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.5",
+   "value": "If the number is now above the grass limit, the extra rabbits die of hunger. So the number of rabbits becomes the grass limit. Write that number."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Mark some items, mix them back in, take a handful and see what share of it is marked. Then scale up from that share."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Forest staff count tigers about every four years using cameras that take pictures when an animal walks by. Each tiger has her own stripes, so the pictures show which tigers were seen. The count of about 3,700 tigers in 2022 is an estimate from a sample, because nobody can line up every tiger."
+  },
+  {
+   "op": "set",
+   "path": "buy.1.why",
+   "value": "The rabbits in the Fierce and Mild Test, the seeds in the Bamboo Year Test and the items in the counting challenge. About ₹40 to ₹60."
+  },
+  {
+   "op": "set",
+   "path": "buy.1.used_in",
+   "value": [
+    "e1",
+    "e2",
+    "a1",
+    "a2",
+    "ch1"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "buy.2.why",
+   "value": "To colour the slips for the two viruses. About ₹10 each."
+  },
+  {
+   "op": "set",
+   "path": "buy.2.used_in",
+   "value": [
+    "e1"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "buy.3.why",
+   "value": "For the number patterns and the counting challenge. About ₹100 to ₹250."
+  },
+  {
+   "op": "set",
+   "path": "buy.3.used_in",
+   "value": [
+    "a1",
+    "a3",
+    "ch1"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "buy",
+   "value": [
+    {
+     "id": "b-die",
+     "item": "A die",
+     "kind": "tool",
+     "why": "For the Fierce and Mild Test and for Hold the Line. About ₹10 to ₹20 at a toy or stationery shop.",
+     "url": "https://www.amazon.in/s?k=dice+6+sided",
+     "used_in": [
+      "e1",
+      "g1"
+     ],
+     "plan": "Cut six paper slips numbered 1 to 6, fold them, and draw one from a bowl each time, putting it back."
+    },
+    {
+     "id": "b-beans",
+     "item": "A packet of white beans or white chana, about 250 grams",
+     "kind": "material",
+     "why": "The rabbits in the Fierce and Mild Test and the beans in the Bean Census. About ₹40 to ₹60.",
+     "url": "https://www.amazon.in/s?k=white+lobia+beans",
+     "used_in": [
+      "e1",
+      "e2",
+      "a1",
+      "a2",
+      "ch1"
+     ],
+     "plan": "Any dry beans or large lentils of one kind will do. Buttons also work for the Fierce and Mild Test."
+    },
+    {
+     "id": "b-pens",
+     "item": "A red pen and a blue pen",
+     "kind": "tool",
+     "why": "To mark the slips for the two viruses and the dots on the beans. About ₹10 each.",
+     "url": "https://www.amazon.in/s?k=red+blue+pen",
+     "used_in": [
+      "e1",
+      "e2"
+     ],
+     "plan": "Use two different marks, such as a circle and a cross, if you have only one pen."
+    },
+    {
+     "id": "b-calc",
+     "item": "A basic calculator",
+     "kind": "tool",
+     "why": "For the estimates and the number patterns. About ₹100 to ₹250.",
+     "url": "https://www.amazon.in/s?k=basic+calculator",
+     "used_in": [
+      "e2",
+      "a1",
+      "a3",
+      "ch1"
+     ],
+     "plan": "The calculator on a phone does the same job."
+    },
+    {
+     "id": "b-paper",
+     "item": "Squared paper or a notebook with squared pages",
+     "kind": "material",
+     "why": "For the timeline, the graphs and the tray of squares. About ₹30 to ₹60.",
+     "url": "https://www.amazon.in/s?k=squared+notebook",
+     "used_in": [
+      "a3",
+      "p1",
+      "ch1"
+     ],
+     "plan": "Rule squares on plain paper with a pencil and a ruler."
+    },
+    {
+     "id": "b-print",
+     "item": "Printing of the control cards and the score sheet for Hold the Line",
+     "kind": "print",
+     "why": "One page for the 8 control cards and one for the score sheet. About ₹5 to ₹10 a page at a print shop.",
+     "url": "https://www.amazon.in/s?k=printer+paper+a4",
+     "used_in": [
+      "g1"
+     ],
+     "plan": "Copy the cards by hand on 8 pieces of paper."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "In the 1980s India had perhaps 4 crore vultures. In the 1990s Vibhu Prakash, counting birds at Keoladeo in Rajasthan, saw them vanishing. By 2007 the commonest kind had fallen by more than 99 in every 100. In 2004 a team working in Pakistan, led by Lindsay Oaks, found the cause. A pain medicine given to cattle, called diclofenac, stayed in the dead animals and destroyed the kidneys of vultures who fed on them. India banned its use on animals in 2006. Meanwhile dead cattle lay uneaten, and street dogs fed on them. Dogs increased by about 50 lakh, and so did dog bites and the disease called rabies."
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "A spray kills nearly all the spiders in a field. What is likely to happen to the aphids that spiders eat?",
+    "opts": [
+     "Aphids stay the same, because spiders are small",
+     "Aphids rise, because fewer hunters are left",
+     "Aphids fall, because the spiders were their friends"
+    ],
+    "a": 1,
+    "why": "Spiders were holding the aphids' number down. With the hunters gone, more aphids live and the number rises. This is the same link as vultures and dogs, in a new place.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.opts",
+   "value": [
+    "Rabbits at home have fewer young",
+    "Hunters, cold and disease remove most of the young",
+    "Does stop breeding when the grass is long"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "Austin wanted the rabbits for hunting and, like most people of his time, had no way to know what they would do in a land without winter."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why did the virus quit the job of making rabbits sick too fast?",
+    "a": "They kept running out of customers."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "Why are rabbits so good at maths?",
+    "a": "Because they are always multiplying."
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.say",
+   "value": "Rabbits rose across Australia. What happened to the number of bilbies, who share some of the same food and burrows? Why?"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Fierce and Mild Test the fierce markers usually died out within a few rounds, while the mild markers spread across the board. Fenner's yearly tests found the deadliest grade of virus replaced by middle grades within about four years."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Fierce and Mild Test, the fierce virus killed each rabbit after one round and usually had no rabbit left to travel from. The mild virus left each rabbit alive for three rounds and reached many more. In Australia the same thing happened within a few years of 1950. So the virus who destroyed the host fastest did not last. The viruses and rabbits alive today descend from those who did not finish each other off."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "Everything comes to be because other things are there, and ends when they are gone. Nothing comes to be by itself alone."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "When the rain fails, hunger troubles the whole wide world, even though the sea rings it. Without rain, not even grass grows."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a very long time, people who wrote about nature held that it keeps a balance. Each kind of animal stays at about the same number, year after year. It fitted what most people saw. The sparrows and the deer of one's own village seemed to be there in about the same numbers every year. In 1923 a young English zoologist named Charles Elton was on his way back from the Arctic. In a bookshop in Norway he bought a book about Norwegian mammals that he could hardly read. With a dictionary he made out an account of 'lemming years'. Every three or four years, these small animals swarmed in huge numbers and then nearly vanished. Elton wondered if the same happened elsewhere. He turned to the records of the Hudson's Bay Company, which had bought furs from trappers in Canada, many of them from Cree, Dene and other First Nations, since the 1700s. The yearly fur counts rose and fell in waves about ten years long. In 1930 Elton wrote that the balance of nature does not exist and perhaps never has. Ecologists still argue about what drives the waves."
+  }
+ ]
+}

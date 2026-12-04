@@ -1,0 +1,10 @@
+{
+ "unit": "sci.sound.music.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Most drums give a thud, because their vibration patterns do not fit together. The mridangam is different. On its right-hand skin is a black circle. It is built up in thin layers from a paste of cooked rice and a fine black powder of ground stone or iron ore. The patch loads the middle of the skin with weight. That shifts the skin's vibration patterns until their frequencies stand close to 1, 2, 3, 4 and 5 times the lowest. So the drum sounds a real note, and the player tunes it to the singer's sa. C. V. Raman measured this in 1920 and again in 1934. The method itself is far older. Generations of makers arrived at it by hand and ear."
+  }
+ ]
+}

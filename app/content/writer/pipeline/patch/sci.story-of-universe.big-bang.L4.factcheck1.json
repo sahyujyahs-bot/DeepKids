@@ -1,0 +1,15 @@
+{
+ "unit": "sci.story-of-universe.big-bang.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Nasadiya Sukta's content as paraphrased, a kalpa as 432 crore years, Jain and Aristotelian views of an uncreated universe, the Buddha's unanswered questions and the poisoned arrow discourse",
+    "The Paripadal poem describing elements arising in sequence",
+    "Chandogya Upanishad: Uddalaka's teaching that being alone existed at first",
+    "Not re-checked online (from memory, well documented): the first age estimates of the 1930s; oldest-star ages; Alpher, Bethe and Gamow 1948 and the Bethe-name story and Alpher's feelings; Saha's 1920 equation (the text gives no location); Alpher and Herman's 5 degrees and the Dicke group; COBE dates and Mather's talk; the 'fifty octaves' estimate and the Peebles and Yu, Sunyaev and Zeldovich 1970 prediction; the two 2005 surveys (SDSS and 2dF); Ryle's counts; Narlikar's birth; Hartle and Hawking, Bojowald, Ashtekar, Steinhardt and Turok dates; the 33-physicist reply letter; Penrose's rings; Sakharov 1967; banana positron rate; Boyle, Finn and Turok 2018; lithium problem; Hubble tension values; dark-energy hints; Olbers 1823, neutrinos 1989, supernova time dilation 1996, warmer background in distant clouds; Zwicky 1929; Weinberg's remark; Lemaitre's reported reaction to the 1951 address."
+   ]
+  }
+ ]
+}

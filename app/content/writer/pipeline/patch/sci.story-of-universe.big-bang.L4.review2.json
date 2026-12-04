@@ -1,0 +1,35 @@
+{
+ "unit": "sci.story-of-universe.big-bang.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Now do the second run. Take the second band and turn it round. Its 6 mark goes at the zero of the ruler, and its 0 mark lies at 6 centimetres. Hold the 6 mark still. Pull the end that carries the 0 mark along the ruler, to double the length in 10 counts as before. The mark at 0 is now the far one. Measure the three distances from the held mark, before and after. Work out the three speeds. Divide each distance by its speed."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.p",
+   "value": "Draw a band with marks at 0, 3 and 6 cm. Stretch it to triple in 10 seconds. Write the new distances and speeds."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "The Webb telescope saw a galaxy under 30 crore years after the start. What per cent of 1,380 crore is 30 crore?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Laboratories have measured small differences between matter and antimatter. They are far too small to explain it. Experiments on neutrinos and other particles may find a larger difference, or the answer may lie in physics not yet imagined."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.2",
+   "value": "In 1941 the Canadian astronomer Andrew McKellar measured the temperature of molecules in the space between stars. It was about 2.3 degrees above absolute zero. Nobody, including McKellar, saw what it meant."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A hot piece of iron glows with a particular mix of colours that depends only on its temperature. If the old light really came from a hot, even fog, it should have exactly that kind of mix. In 1989 a satellite called COBE was launched to check. John Mather showed the first results to a hall of astronomers in January 1990. The measured points lay so exactly on the predicted curve that the audience stood up and clapped. In 1992 the same satellite found something else. The glow is not perfectly even. Some patches are hotter than others by about one part in a lakh."
+  }
+ ]
+}

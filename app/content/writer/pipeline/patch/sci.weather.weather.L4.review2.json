@@ -1,0 +1,110 @@
+{
+ "unit": "sci.weather.weather.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "Nobody had seen an atom or a molecule. Science should stay with what can be measured, such as temperature and pressure. It should not explain them by invisible particles. After 1908, experiments on the jiggling of tiny grains in water convinced Ostwald that molecules are real."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "A bedroom is 4 metres long, 3 wide and 3 high. At 30 degrees Celsius, its air can have up to about 1 litre of water in it as vapour."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "Humid air is slightly lighter, and wind-tunnel tests show that humidity has almost no direct effect on swing. If the ball does swing more on such days, the cause may be something else. It may be calmer air over the pitch on cloudy days, or the state of the ball. The question is not fully settled."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.explanation",
+   "value": "Heat flow follows fixed physics. At a wet-bulb temperature of 35 degrees for about six hours, no human can stay safe. This holds however fit they are, even with shade, water and a fan."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.explanation",
+   "value": "They tested young, healthy volunteers in a heated room. The volunteers' bodies began to overheat at wet-bulb temperatures of about 30 to 31 degrees in humid air. In hot, dry air they overheated at even lower readings. So the real limit is well below 35."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "He showed with mathematics how the turning Earth bends every wind, whichever way it blows. This is why winds circle round lows. The bending is named after Gaspard-Gustave de Coriolis. In 1835 Coriolis had worked out the same mathematics for machines, but he did not apply it to weather."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Barometers in the tropics show this regular rise and fall of about 2 to 3 hectopascals. It is a tide in the atmosphere, driven mostly by the Sun heating the air high up. It was recorded at weather stations in the tropics in the 1800s."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "This follows from a law worked out by Benoît Clapeyron in 1834 and Rudolf Clausius in 1850. It matches laboratory measurements. Satellites show that the air over the oceans has gained water vapour as the oceans have heated."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "The human body must lose the heat it makes. Suppose the air is so hot and humid that even a wet surface cannot be cooled below skin temperature. Then the body cannot lose that heat by any means."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Tests on volunteers at Pennsylvania State University in 2022 found that bodies start to overheat at about 30 to 31 degrees wet-bulb. Health workers add that most people hurt in heat waves are harmed far below either number."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The cloth in moving air dried first. The cloth under the upturned vessel was still wet at the end. It was the same cloth, with the same water, in the same room at the same temperature. Only the air next to it was different."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The sages chose moving air as the nearest thing to the ground of everything that a person can feel on the skin. The lesson's science adds a detail they could not measure. This air presses on us, carries water and trades molecules with every breath."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "He was wrong that stones are made of air. But he saw that thinning and pressing change what air does. The lesson shows the same. Air that spreads out cools and makes cloud, and air that is squeezed heats up."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "Low clouds shade the ground and cool it. Whether they spread or shrink as the air gets hotter depends on small differences in temperature, humidity and rising air. Computer models cannot yet follow these closely. Different models give different answers. This is one of the largest uncertainties in forecasts of future climate."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Physics gives one estimate and tests on volunteers give a lower one. It would be wrong to test people at truly dangerous levels. So the limit for the old, the very young and people doing hard work is known only roughly."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The air seems like nothing, the empty part of a room. This lesson shows that it has weight, speed and water, and that it presses on you with a kilogram on every fingernail. You have never been outside it for a second. The cloth could not dry without the air, and your body cannot keep its temperature without it. Some old traditions go one step further. They say that one ground, which they call consciousness, is what the air and the breather both arise from. Every breath, they say, is that one ground exchanging itself with itself. Many scientists would not take this step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "On most days the fridge-cold tumbler shows mist in a few minutes and the ice-cold one shows it sooner and heavier. The room-temperature tumbler should stay dry. On a very humid day, such as a monsoon day in Kochi, it may mist a little too. Tap water can be cooler than the air's dew point. It will still mist less than the others. On a very dry day, or in an air-conditioned room, the fridge-cold tumbler may stay dry for 15 minutes. Then carry the three tumblers into the bathroom, after a grown-up has run a hot shower there for a few minutes with the door shut. Look again, because the air there holds much more vapour. If you cannot do that, use the backup, breathing gently onto the cold steel, which always shows mist because your breath is full of water vapour. The tumblers must not stand near a fan or an open window."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Wet all three squares one after another with exactly 2 level teaspoons of water each. Rub the water with a fingertip so the whole square is damp. Lay cloth A flat on the first plate. Lay cloth B flat on the second plate and turn the vessel upside down over it at once. Lay cloth C flat on the third plate by the window. Write the start time. If the air by the window is dead still, fan cloth C with a folded newspaper. Do this for about one minute in every five. Fan from the side, so that no wind reaches cloth A."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.kid",
+   "value": "Look at the three squares. Check that they match. Put a plate on the table. Put a second plate 1 metre away. Put a third plate by the window."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2.p",
+   "value": "Air at 20 degrees holds at most 17 grams of vapour per cubic metre. With 8.5 grams, humidity is ____ per cent."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "Air has 9 grams of vapour per cubic metre. The limit is 9 at 10 degrees, 17 at 20. Dew point: ____ degrees."
+  }
+ ]
+}

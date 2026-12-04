@@ -1,0 +1,56 @@
+{
+ "unit": "sci.sound.music.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "A grown woman's speaking voice vibrates roughly 200 times each second, a grown man's roughly 120 and a child's roughly 250 to 300."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.why",
+   "value": "Usual speaking pitches are roughly 120, 200 and 250 to 300 hertz. A mosquito's wings beat several hundred times each second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Two small folds in your voice box vibrate when you sing. They make a buzz with a long ladder of overtones. That buzz then passes through your throat and mouth. Open your mouth wide for 'aa', and the space strengthens overtones in the range of 700 to 900 hertz. Round your lips for 'oo', and the strong region drops to near 300 hertz. Close your lips for 'mm', and the sound must leave through the nose, which lets mostly the low part through. The note from your throat did not change. The sacred syllable Om is often sounded as A, U, M. Sung on one note, it moves from the most open mouth shape to the closed one."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.why",
+   "value": "Wide 'aa' strengthens overtones near 700 to 900 hertz. Round 'oo' strengthens overtones near 300 hertz. At 'mm' mostly the low part gets through the nose."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Most drums give a thud, because their vibration patterns do not fit together. The mridangam is different. On its right-hand skin is a black circle, built up in thin layers from a paste of cooked rice and a fine black powder of ground stone or iron ore. The patch loads the middle of the skin with weight. That shifts the skin's vibration patterns until their frequencies stand close to 1, 2, 3, 4 and 5 times the lowest. So the drum sounds a real note, and the player tunes it to the singer's sa. C. V. Raman measured this in 1920 and again in 1934. The method itself is far older. Generations of makers arrived at it by hand and ear."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "Many of the families who make mridangams in Tamil Nadu are Dalit Christians. For a long time, concert notes named the player and never the maker. T. M. Krishna's book of 2020 tells the makers' history."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "The percussionist Evelyn Glennie has been deaf since childhood. She often plays barefoot, to feel the vibrations of the drums and the floor through her feet and body. Brain studies of deaf people suggest that touch from vibration can switch on parts of the brain that other people use for hearing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "All India Radio kept the harmonium out of its classical broadcasts from 1940 for about thirty years. One reason was that its fixed, equal steps cannot glide or match the drone exactly."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Natya Shastra date range, the 22 srutis and the two-veena demonstration.",
+    "Lüshi Chunqiu, about 239 BCE, and the rule of cutting pipes by thirds.",
+    "Sangita Ratnakara is 13th century CE and discusses struck and unstruck sound.",
+    "Mandukya Upanishad's reading of A, U, M and the fourth. Rumi's reed flute opening.",
+    "Jairazbhoy and Stone 1963 (confirmed in print). Venkatamakhin's 72 melakartas (17th century) and Alain Daniélou's ratio lists: for a reader of Indian music history."
+   ]
+  }
+ ]
+}

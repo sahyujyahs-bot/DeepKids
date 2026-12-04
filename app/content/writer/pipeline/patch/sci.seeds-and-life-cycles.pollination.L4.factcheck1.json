@@ -1,0 +1,68 @@
+{
+ "unit": "sci.seeds-and-life-cycles.pollination.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "It is often said that bees and flowers help each other. Look closer. The plant needs pollen to reach another flower. The bee wants to take pollen home and feed it to her young. A bee is very good at this. Every few flowers she combs her body with her legs and packs the pollen into baskets on her back legs. Packed pollen is lost to the plant. Only the grains she misses, in places her legs cannot reach, can pollinate. Where it has been measured, often only a few grains in every 100 that leave a flower ever land on a stigma. So flowers have ways to protect pollen. Nectar is cheaper to make, and many flowers pay in nectar and hide the pollen."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Tidy Bee Test the cleaned cotton bee still marked several sticky stigmas in the row, fewer and fainter than the uncleaned bee. Field counts find that often only a few pollen grains in 100 reach a stigma."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "Alfred Russel Wallace backed Darwin's prediction in 1867 and said the moth would be a hawkmoth. The moth was first seen drinking from the orchid only in the 1990s."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.why",
+   "value": "The moth was found in 1903, and seen drinking from the orchid in the 1990s. The prediction was tested by a later discovery."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Camerarius 1694",
+    "Water pollination in fewer than 2 in 100 flowering plant kinds",
+    "Rice, wheat and groundnut mostly self-pollinating. Papaya with separate pollen and fruit trees",
+    "A maize tassel shedding a few million grains, one silk per kernel",
+    "Vallisneria's floating pollen flowers and coiling stalk. Hydrilla. Sea grass pollen",
+    "Bees' branched hairs and electric charge. Clarke and colleagues 2013 on flowers' electric fields",
+    "About 40 lakh flower visits per kilogram of honey",
+    "Aristotle on bees keeping to one kind of flower, about 350 BCE",
+    "India's honeybee kinds, the European honeybee settled in the 1960s",
+    "Kurumba and Jenu Kuruba honey-gathering customs",
+    "Buzz pollination: tube anthers with pores in brinjal and tomato, a few hundred vibrations a second, honeybees not doing it, about 1 in 15 plant species, bumblebees and wands in greenhouses",
+    "Share of pollen reaching a stigma (now worded as 'a few in 100'; the 1 to 2 in 100 figure was not found). Bees packing pollen into leg baskets",
+    "Sprengel, Bronstein and Kimmerer views as summarised",
+    "Carpenter bees as nectar robbers. Darwin 1876. Maloof and Inouye 2000",
+    "About a third of orchids giving no reward. Ceropegia in the Western Ghats trapping flies for about a day. Elephant foot yam's smell and heat",
+    "Lantana colour change and Weiss 1991. Rangoon creeper",
+    "Von Frisch in the 1940s and Nobel Prize 1973. Wenner and Wells from 1967. The 2005 radar study. Dwarf bee dancing on the top of the comb. Brockmann's group at NCBS",
+    "Bees seeing ultraviolet and not red. Bird flowers having little scent",
+    "Priya Davidar on mistletoes and flowerpeckers in the Nilgiris. Tandon and colleagues 2003 on flame of the forest, the purple sunbird and the palm squirrel",
+    "Bats and mahua, wild banana, mangroves",
+    "Darwin 1862 and the Madagascar orchid tube of about 30 cm, Wallace 1867; the exact year the moth was first seen feeding (worded as the 1990s; 1992 not confirmed)",
+    "Mango pollinated largely by flies, a thousand or more flowers per spray, fewer than 1 in 100 becoming fruit. Cocoa midges of about 2 mm. Rader and others 2016: a quarter to a half of crop flower visits by non-bees",
+    "Fig wasps: under 2 mm, wings torn, males dying inside, each fig kind with their own wasp, about 75 million years, 160 km in Namibia, a life of a day or two. Renee Borges's findings on fig scent. Herre on conflict",
+    "Oldest flower fossils about 130 million years, Darwin's 1879 letter, scorpionflies about 165 million years, beetle with cycad pollen in amber about 99 million years, oldest fossil bees about 100 million years, DNA estimates of 200 million years or more",
+    "Theophrastus on date palms about 300 BCE. 'At least 2,500 years'",
+    "Edmond Albius: 1841, Réunion, aged twelve, enslaved, freed 1848, died 1880, his method",
+    "Custard apple and pumpkin hand pollination",
+    "Klein and others 2007: about three-quarters of crop kinds, about one-third of food by weight",
+    "Basu and colleagues 2011. Hive numbers up by nearly half since 1961. European Union ban of 2018. IPBES 2016. Manu Saunders's caution",
+    "Garibaldi and others 2013: 600 fields, 41 crop systems, honeybees raising fruit set in about one in seven. Geldmann and González-Varo 2018. Uma Partap's work. Himachal apple growers hiring bee boxes",
+    "Sichuan hand pollination with feather brushes. Miyako's soap bubbles 2020. Oil palm weevil introduced to Southeast Asia in 1981. Dave Goulson's view",
+    "Agreed cards: Krishnan and others 2012, lotus flower temperature (Seymour and Schultze-Motel 1996), caffeine and bee memory (Wright and others 2013, about three times)",
+    "No record of the Einstein quotation",
+    "Faegri and van der Pijl 1966. Waser and others 1996. Ollerton and others 2009: about a third",
+    "Sprengel: head of a school near Berlin, the geranium in 1787, the 1793 book with about five hundred kinds, Goethe's objection, the reported loss of his post, death in 1816. Kölreuter 1761. Robert Brown and Darwin in 1841, and Darwin's praise",
+    "Chandogya Upanishad chapter 6, the honey teaching. Dhammapada, chapter on flowers. Kimmerer's chapter on asters and goldenrod",
+    "Story facts: robusta flowering about nine days after rain and lasting two or three days, needing cross-pollination, rock bees arriving about January and flying two to three kilometres, many combs on one tall tree"
+   ]
+  }
+ ]
+}

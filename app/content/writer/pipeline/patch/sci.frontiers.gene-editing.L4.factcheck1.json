@@ -1,0 +1,37 @@
+{
+ "unit": "sci.frontiers.gene-editing.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Brinjal has grown in India for thousands of years, in more than two thousand local kinds. A Bt brinjal was ready by 2009. The environment minister, Jairam Ramesh, held public hearings in seven cities. In February 2010 he stopped its release until more independent safety studies were done. Bangladesh approved Bt brinjal in 2013, and farmers there grow it. A gene-altered mustard made by Deepak Pental's team at Delhi University was cleared for release in 2022. In 2024 two Supreme Court judges disagreed about it and the case went to a larger bench, so its future is still undecided. Golden rice carries genes that make the grain produce the yellow substance our bodies turn into vitamin A. It was first made in 2000, and is still not grown at scale anywhere."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "A farmer who saves seed owns the next crop. A patented seed must be bought each season, and the owner sets the price. India took an unusual path. Its Protection of Plant Varieties and Farmers' Rights Act of 2001 says farmers may save, sow, exchange and share seed of any variety, as long as they do not sell it under the brand. In 2019 a soft-drink company sued potato farmers in Gujarat for growing its registered potato. After protests the company withdrew the cases, and in 2021 the plant-variety authority cancelled the company's registration. Courts later set that cancellation aside, and the Supreme Court has said that farmers who are sued can use the protection in the law. Ownership of knowledge is also at stake. In 1997 India's science council had a United States patent on using turmeric to heal wounds struck down, by showing old Indian texts that described it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Natural mutations are rare, so breeders looked for a way to get more. In 1928 the American Lewis Stadler showed that X-rays cause mutations in barley and maize. Breeders began to expose seeds to X-rays or gamma rays and grow thousands of them. Most seedlings were worse, and a few were better. An international list now holds more than 3,000 crop varieties made this way. In India, the amber-grained wheat Sharbati Sonora was produced with gamma rays at the Indian Agricultural Research Institute in the 1960s. The Bhabha Atomic Research Centre in Mumbai has released dozens of such varieties of groundnut and pulses. These changes are random, and a single seed may carry many of them, in some cases hundreds or more. In most countries the resulting foods need no special approval or label."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.who",
+   "value": "Kevin Esvelt, who described the CRISPR version of the method"
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Other scientists, such as George Church and Jennifer Doudna, did not sign that call and preferred other ways, such as strict rules and shared international standards. Some argue that for a few families it may one day be the only way to have a healthy child, and that clear rules work better than a ban that could push the work into secrecy."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Isha Upanishad's opening teaching. Tattvartha Sutra: living beings support one another. The Haudenosaunee seventh-generation teaching, by the usual account."
+   ]
+  }
+ ]
+}

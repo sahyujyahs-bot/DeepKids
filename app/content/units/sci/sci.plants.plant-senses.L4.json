@@ -1,0 +1,2953 @@
+{
+ "id": "sci.plants.plant-senses.L4",
+ "title": "How plants sense and respond: light, gravity, touch and damage, and the instruments of J. C. Bose",
+ "level": 4,
+ "summary": {
+  "text": "A touch-me-not folds in a second when you brush the leaves, a moong shoot leans to a window over a day, and a tamarind tree shuts their leaves every evening, even in a dark room. How does a plant, with no eyes, ears or nerves like ours, find out what is happening? In this lesson you test which colour of light a shoot follows and learn how plants sense gravity, touch and injury. You also meet Jagadish Chandra Bose, who built machines in Kolkata to record what plants do.",
+  "art": "A touch-me-not with half the leaves folded, a seedling bending to a window, and a brass instrument with a fine lever touching a leaf."
+ },
+ "intro": {
+  "hook": "Stand a potted plant, such as a money plant or tulsi, beside a window for two days. Do not touch the plant. Then look at the stems from the side. Which way are they leaning? Now ask yourself: how did they find out where the window was?",
+  "text": "A plant cannot turn their head to look. Yet the stems lean to the light, the roots go down into the dark, and a climbing gourd finds the pole. A plant is sensing many things at once and answering each one. Plant scientists have spent about 150 years working out how. Some of what they found is settled. Some of it is still argued over hotly, including the biggest question of all: is a plant only reacting, or is somebody there?",
+  "art": "A tumbler of moong sprouts on a windowsill, all leaning the same way towards the glass."
+ },
+ "outcomes": [
+  "I can name at least six things a plant senses, and say how the plant responds to each.",
+  "I can tell a growing response from a quick movement, with an example of each.",
+  "I can explain how a shoot bends to light: where the sensing happens, what carries the message, and which colour of light matters.",
+  "I can explain how a root senses which way is down.",
+  "I can describe how a touch-me-not folds and how a Venus flytrap counts touches.",
+  "I can describe what happens inside a plant when a leaf is bitten.",
+  "I can say what J. C. Bose's crescograph and resonant recorder did, and why he needed to build them.",
+  "I can give both sides of the argument about whether plants have something like nerves and feelings."
+ ],
+ "explanations": [
+  {
+   "concept": "Plants sense many things, and answer each one",
+   "status": "defined",
+   "definition": "A stimulus is a change that a living being can sense. A response is what the living being does about it.",
+   "description": "Plants sense, decide and act. Plant scientists list at least fifteen kinds of thing a plant senses. These include the direction of light, its colour, the length of the night, gravity, touch, wind, heat and cold, water, salt, minerals in the soil, chemicals in the air, and injury. A plant has no single sense organ like an eye. The sensors are molecules inside ordinary cells, spread over the whole body. The response is usually a change in how the plant grows, or a movement, or a new chemical made in the leaves.",
+   "examples": [
+    "Stimulus: light from one side. Response: the shoot bends that way.",
+    "Stimulus: a touch on a touch-me-not. Response: the leaves fold within a second or two.",
+    "Stimulus: a caterpillar's bite. Response: the leaves make bitter chemicals within minutes."
+   ],
+   "perspectives": [
+    {
+     "who": "Plant scientists such as Anthony Trewavas, Stefano Mancuso and Monica Gagliano",
+     "explanation": "A plant weighs up many signals together and chooses between responses. That is behaviour, and it deserves the words we use for animals: sensing, deciding, remembering."
+    },
+    {
+     "who": "Plant scientists such as Lincoln Taiz",
+     "explanation": "These are automatic responses, built in over a long history. Words like 'decide' are only a manner of speaking, and may mislead."
+    }
+   ],
+   "art": "A plant in the centre with small arrows pointing in from icons all round: a sun, a moon, a downward arrow, a hand, wind lines, a water drop, a caterpillar.",
+   "context": "This card says what sensing and responding mean, and lists what plants are known to sense."
+  },
+  {
+   "concept": "Two ways to respond: by growing, and by quick movement",
+   "status": "defined",
+   "definition": "A tropism is a response in which a plant part grows towards or away from a stimulus. A nastic movement is a quick movement that goes the same way whatever side the stimulus comes from.",
+   "description": "Most plant responses are made by growing. A shoot bends to light because one side grows faster than the other. This takes hours, and the bend stays. A few responses are quick. A touch-me-not folds in one or two seconds. A Venus flytrap shuts in about a tenth of a second. These movements are made by water rushing out of some cells and into others, so that a joint goes limp or snaps over. They can be undone. The touch-me-not opens again in a few minutes.",
+   "examples": [
+    "Growing responses: a shoot to light, a root downwards, a tendril round a stick.",
+    "Quick movements: touch-me-not leaves folding, tamarind leaves closing at dusk, a flytrap snapping.",
+    "The sensitive plant's names say what they do: thottavadi in Malayalam, thotta-sinungi in Tamil, lajjabati in Bengali, chhui-mui in Hindi."
+   ],
+   "perspectives": [],
+   "one_view": "These two kinds of response are defined by how they are made, by growth or by water moving, and botanists agree on the difference.",
+   "art": "Left: a seedling bending slowly with a clock showing hours. Right: a touch-me-not leaf folding with a clock showing one second.",
+   "context": "This card sorts plant responses into slow ones made by growing and quick ones made by moving water."
+  },
+  {
+   "concept": "The tip senses the light, and a part lower down does the bending",
+   "status": "defined",
+   "definition": "Phototropism is growth towards light. In a grass seedling the light is sensed at the tip, and the bending happens lower down.",
+   "description": "In 1880 Charles Darwin and his son Francis grew canary grass seedlings beside a lamp. The shoots bent to the lamp. Then they tried covering parts. When they put a tiny cap of blackened glass or foil over the very tip, the shoot stayed straight. When they covered the lower part and left the tip bare, the shoot bent as usual. Yet the bend itself always formed lower down, below the tip. So the tip finds out where the light is, and something must travel down the shoot to tell the lower part to bend.",
+   "examples": [
+    "A shoot with a clear glass cap still bent. So the weight of the cap was not the reason.",
+    "A shoot with the tip cut off did not bend at all."
+   ],
+   "perspectives": [],
+   "one_view": "The experiment has been repeated in schools and laboratories for more than a century with the same result in grass seedlings. In other plants the sensing is spread further down the stem.",
+   "art": "Four grass seedlings beside a lamp: one bare and bending, one with a dark cap on the tip and straight, one with a clear cap and bending, one with a dark collar round the base and bending.",
+   "context": "This card tells of the experiment that showed sensing and bending happen in different parts of a shoot."
+  },
+  {
+   "concept": "Auxin: the messenger that makes the shady side grow faster",
+   "status": "defined",
+   "definition": "Auxin is a plant hormone that makes shoot cells grow longer. A hormone is a chemical made in one part of a living body that carries a message to another part.",
+   "description": "What travels down from the tip? In 1928 Frits Went, a young Dutch scientist, cut the tips off oat seedlings and stood them on small blocks of jelly for an hour. Then he threw the tips away. He placed a jelly block on one side of a cut seedling, in the dark. The seedling bent away from the block, as if lit from that side. Something had soaked from the tips into the jelly. The substance came to be called auxin, from a Greek word for 'to grow'. When light falls from one side, more auxin gathers on the shady side. The cells there grow longer, and the shoot curves to the light.",
+   "examples": [
+    "Peter Boysen-Jensen in Denmark and Árpád Paál in Hungary did the experiments between 1910 and 1919 that led to this. Nikolai Cholodny in Ukraine reached the same idea as Went in the same years.",
+    "Auxin was first purified, in the 1930s, from human urine, where there is plenty of auxin to collect."
+   ],
+   "perspectives": [
+    {
+     "who": "Went and Cholodny, in the late 1920s",
+     "explanation": "Light makes auxin move sideways to the shady side as it travels down."
+    },
+    {
+     "who": "Some later plant scientists, from the 1980s",
+     "explanation": "In some plants they could not measure more auxin on the shady side. They suggested that light also makes growth-slowing chemicals on the bright side. The auxin account has held up for most plants tested, but the details still differ between species."
+    }
+   ],
+   "art": "A seedling shown in close-up, lit from the right, with many small dots (auxin) gathered on the left side and the cells there drawn longer.",
+   "context": "This card names the messenger that carries the tip's news of light down the shoot."
+  },
+  {
+   "concept": "Plants bend to blue light, and they have about a dozen kinds of light sensor",
+   "status": "defined",
+   "definition": "A photoreceptor is a molecule that changes shape when light of a certain colour falls on it, and so starts a response.",
+   "description": "Sunlight is a mix of colours. A shoot does not bend to all of them. Shine red light from one side and the shoot grows straight up. Shine blue light and the shoot bends. In the 1990s, scientists in the laboratory of Winslow Briggs in California found the sensors for this. They are proteins named phototropins, and they answer only to blue. Plants have other sensors for other jobs. Phytochromes read red light. Cryptochromes read blue light for timing. Another sensor reads ultraviolet. The small weed thale cress has about a dozen kinds of photoreceptor. Your own eyes work with four or five.",
+   "examples": [
+    "Blue light from one side: the shoot bends. Red light from one side: the shoot does not bend, though leaves use red light well for making food.",
+    "A seed of lettuce or of many weeds sprouts after a flash of red light and stays asleep after a flash of deeper 'far-red' light."
+   ],
+   "perspectives": [],
+   "one_view": "The sensors have been found, named and their genes read. The count of 'about a dozen' is for one well-studied plant.",
+   "art": "A seedling between two lamps, a blue one on the left and a red one on the right, bending clearly towards the blue.",
+   "context": "This card shows that a plant senses different colours of light with different sensors, each for a different job."
+  },
+  {
+   "concept": "A plant can tell that neighbours are near, before they cast any shade",
+   "status": "defined",
+   "definition": "Shade avoidance is the faster upward growth of a plant that senses other plants close by.",
+   "description": "A green leaf soaks up red light and lets far-red light bounce off or pass through. Far-red is a deep red at the edge of what people can see. So the light near other plants has less red light in it, and a bigger share of far-red, than open sunlight. Phytochrome, one of the red sensors, measures this balance. In 1990 Carlos Ballaré and colleagues in Argentina showed that seedlings respond to far-red light bounced sideways off neighbours. At that stage the seedlings are still standing in full sun. They start to grow taller and thinner at once. The plant is reading a sign of shade that has not yet arrived.",
+   "examples": [
+    "Ragi or mustard sown too thickly grows tall, thin and weak, because every seedling senses the crowd.",
+    "Farmers and breeders have chosen wheat and rice plants that respond less to neighbours, so that the plants can be grown close together without falling over."
+   ],
+   "perspectives": [],
+   "one_view": "The experiment and the sensor are well established. How to describe it, as foresight or as a built-in rule, belongs to the wider debate in the first card.",
+   "art": "Two seedlings in full sun, one alone and short, the other beside a taller green plant and stretching upward, with wavy arrows of deep red light bouncing from the neighbour's leaf.",
+   "context": "This card shows how a plant uses the colour of light to sense other plants nearby."
+  },
+  {
+   "concept": "Plants measure the length of the night",
+   "status": "defined",
+   "definition": "Photoperiodism is the response of a plant to the length of day and night, which tells the plant the season.",
+   "description": "How does a plant know when to flower? In 1920 Wightman Garner and Harry Allard, in the United States, had a tobacco plant that would not flower in summer. They moved plants into a dark shed each afternoon to shorten the day, and the plants flowered. Later work showed that the plant really measures the unbroken dark. A flash of light in the middle of the night undoes it. The leaves do the sensing. They send a signal up to the growing tip, where flowers form. In the 1930s the Soviet scientist Mikhail Chailakhyan named this unseen signal florigen. The signal was found to be a small protein only in 2007.",
+   "examples": [
+    "Many old kinds of rice in South India flower only when nights grow long, after the monsoon.",
+    "Flower growers light chrysanthemum fields at night to hold back flowering until the season when prices are best.",
+    "The kurinji of the Nilgiris flowers once in twelve years. Nobody knows how these plants count the years."
+   ],
+   "perspectives": [],
+   "one_view": "Night-length measuring has been shown in hundreds of species, and the signal protein has been identified.",
+   "art": "A chrysanthemum plant beside a clock and a moon, with an arrow travelling from a leaf up to a bud at the tip.",
+   "context": "This card explains how a plant senses the season from the length of the night."
+  },
+  {
+   "concept": "Plants keep time with a clock inside them",
+   "status": "defined",
+   "definition": "A circadian clock is a timekeeper inside living cells that runs on a cycle of about 24 hours, even without light or dark to set it.",
+   "description": "A tamarind tree folds their small leaflets together at dusk and opens them at dawn. About 325 BCE a Greek ship's officer named Androsthenes wrote this down on an island in the Persian Gulf. It is the oldest record we have of a plant's daily movement. Are the leaves simply answering the sunset? In 1729 a French scientist, Jean-Jacques de Mairan, shut a touch-me-not in a dark cupboard. The leaves went on opening in the morning and closing in the evening, day after day, with no light to tell them. The plant keeps time from inside. Each cell holds a set of genes that switch each other on and off in a loop that takes about a day.",
+   "examples": [
+    "The rain tree is called thoongu moonji maram, 'sleepy-face tree', in Tamil, because the leaves droop shut at dusk.",
+    "Young sunflowers turn east before dawn, ahead of the Sun, as Stacey Harmer's team showed in 2016.",
+    "The same kind of clock in your cells makes you sleepy at night and gives you jet lag after a long flight."
+   ],
+   "perspectives": [],
+   "one_view": "The inner clock is found in plants, animals, fungi and some bacteria, and its genes are known.",
+   "art": "A touch-me-not inside a dark cupboard with the door ajar, leaves open, and a small clock on the shelf showing morning.",
+   "context": "This card shows that a plant's daily movements are run by a clock inside the plant."
+  },
+  {
+   "concept": "Roots grow down and shoots grow up, even on a spinning wheel",
+   "status": "defined",
+   "definition": "Gravitropism is growth in answer to gravity. Roots grow the way gravity pulls, and shoots grow the opposite way. Physicists can describe exactly how gravity acts, but have no final account of what gravity is.",
+   "description": "Lay a sprouted bean sideways in the dark. Within a day the root has turned down and the shoot has turned up. No light is involved. In 1806 an English gardener and scientist, Thomas Andrew Knight, wanted to prove that gravity was the cause. He fixed sprouting beans round the rim of a wheel and let a stream turn it fast, day and night. Spinning throws things outward, as you feel on a merry-go-round. On the wheel, every root grew outward and every shoot grew inward, towards the hub. The seedlings had treated the outward fling of the wheel as 'down'.",
+   "examples": [
+    "A potted plant knocked over sideways grows a bend in the stem and stands the tip up again within a few days.",
+    "On the International Space Station, where things float, roots grow in wandering directions unless a light is placed to guide the shoot."
+   ],
+   "perspectives": [],
+   "one_view": "Knight's result has been repeated many times and no other explanation fits it.",
+   "art": "A water wheel with sprouting beans fixed round the rim, every root pointing outward and every shoot pointing in to the hub.",
+   "context": "This card shows that plants sense gravity, and how that was first proved."
+  },
+  {
+   "concept": "Tiny grains of starch fall inside root cells and mark which way is down",
+   "status": "defined",
+   "definition": "A statolith is a heavy grain inside a cell that sinks to the lowest side and so shows the direction of gravity.",
+   "description": "How can a cell know down from up? The very tip of a root wears a root cap, a thimble of cells that protects it. In 1900 two scientists, Gottlieb Haberlandt in Austria and Bohumil Němec in Prague, each noticed that the cells in the middle of the cap hold heavy grains of starch. The grains sink to the bottom of each cell, like sand in a tilted jar. Tilt the root, and within minutes the grains settle on the new lowest side. Roots with the cap removed lose their sense of direction until a new cap grows. In 2023 teams in Japan and China found proteins that ride on the grains and mark the lowest side of the cell.",
+   "examples": [
+    "Thale cress plants bred to make no starch still sense gravity, but slowly and weakly.",
+    "Your inner ear senses tilt in a similar way, with tiny heavy crystals resting on sensitive hairs."
+   ],
+   "perspectives": [
+    {
+     "who": "Haberlandt and Němec in 1900, and most plant scientists today",
+     "explanation": "The falling starch grains are the sensor."
+    },
+    {
+     "who": "Scientists such as Randy Wayne and Mark Staves, in the 1990s",
+     "explanation": "The whole living content of a cell presses on the lower wall, and the cell senses that pressure. Starch grains only add weight. This would explain why plants without starch still respond a little."
+    }
+   ],
+   "art": "A root tip magnified to show cells, each with a cluster of dark grains resting on the cell's lower side. A second, tilted root shows the grains resettled.",
+   "context": "This card explains how a root cell senses the direction of gravity."
+  },
+  {
+   "concept": "A root tip senses water, hard objects, salt and other roots",
+   "status": "defined",
+   "definition": "Hydrotropism is the growth of roots towards wetter soil.",
+   "description": "Gravity is only one of the things a root attends to. A root grows towards damp soil and away from dry soil. In 2017 Daniela Dietrich and colleagues showed that this sensing happens a little behind the tip, in the zone where the root is lengthening, and does not need the root cap. A root that meets a stone bends, slides along it and turns down again at the edge. Roots also sense salt, minerals and the roots of other plants. All of this is weighed against gravity. A root will grow sideways, or even upward, to reach water.",
+   "examples": [
+    "Roots of a peepal or banyan seedling on a wall follow a leaking pipe for metres.",
+    "In the last paragraph of his 1880 book, Charles Darwin wrote that the tip of a root takes in many signals and directs the parts behind it. He compared this to the brain of an animal, which sits at the front end of the body."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin in 1880, and František Baluška and Stefano Mancuso today",
+     "explanation": "The root tip is a command centre. It gathers many kinds of information and settles on one direction."
+    },
+    {
+     "who": "Many plant scientists",
+     "explanation": "Each cell responds to what reaches it, and the root's path is the sum. No centre is needed, and 'brain' is the wrong picture."
+    }
+   ],
+   "art": "A root growing down, bending sideways round a stone, then curving towards a patch of darker, wet soil.",
+   "context": "This card shows that roots sense several things besides gravity and balance them."
+  },
+  {
+   "concept": "How a touch-me-not folds: water leaves a joint, and an electric signal spreads",
+   "status": "defined",
+   "definition": "A pulvinus is a swollen joint at the base of a leaf or leaflet. The leaf moves when cells on one side of the pulvinus lose water.",
+   "description": "At the base of every leaflet and every leaf stalk of a touch-me-not is a small swelling, the pulvinus. Its cells are normally plump with water, and they hold the leaf out. A touch sets off a tiny electric signal. Charged particles of potassium and chloride rush out of the cells on one side of the joint, and water follows them out. Those cells go limp in about a second, and the leaf drops. The electric signal runs along the stalk at about two to three centimetres each second. That is why the leaflets close in a row, pair after pair.",
+   "examples": [
+    "Touch gently at the tip of one leaf and only a few leaflets close. Pinch harder, or shake the stalk, and the signal can travel to other leaves.",
+    "The leaves open again after a few minutes, as the cells pump the particles back in and water returns."
+   ],
+   "perspectives": [],
+   "one_view": "The steps have been measured with fine electrodes and are agreed. Why the plant folds, and what the plant experiences, are separate questions.",
+   "art": "A touch-me-not leaf with a magnified circle on the joint at its base, showing plump cells on top and shrunken cells below, and drops of water moving out.",
+   "context": "This card explains the mechanism of the touch-me-not's quick folding."
+  },
+  {
+   "concept": "A Venus flytrap counts touches",
+   "status": "defined",
+   "definition": "An action potential is a brief electric pulse that travels across cells. Animal nerves and some plant cells both produce them.",
+   "description": "The Venus flytrap grows in bogs in the United States and catches insects in leaves that shut like a book. Each half of the trap has three or four stiff hairs. One touch on a hair does nothing. A second touch within about half a minute snaps the trap shut. A raindrop touches once. A walking fly touches twice. In 1873 the English doctor John Burdon-Sanderson, at Darwin's request, laid wires on a trap and recorded an electric pulse at each touch. It was the first electric pulse of this kind recorded from a plant. In 2016 Rainer Hedrich's team in Germany showed that the trap goes on counting. After about five touches from the struggling insect, the trap starts making digestive juices.",
+   "examples": [
+    "The trap closes in about a tenth of a second, among the fastest movements made by any plant.",
+    "In 2018 Ken Yokawa and colleagues tested ether and other drugs that put people to sleep for operations. These drugs stop the flytrap and the touch-me-not from responding. The plants respond again when the drug wears off."
+   ],
+   "perspectives": [
+    {
+     "who": "Rainer Hedrich and colleagues",
+     "explanation": "The plant counts and remembers for a short time. Each pulse leaves a little more calcium in the cells, and the response starts when enough has built up."
+    },
+    {
+     "who": "Scientists wary of the word 'count'",
+     "explanation": "A bucket that tips when the second cup of water is poured in is not counting. The trap adds up a chemical, and a threshold is crossed."
+    }
+   ],
+   "art": "An open Venus flytrap with a fly stepping on the hairs, and above it the numbers 1 and 2 with a small lightning mark at each.",
+   "context": "This card shows a plant that responds only to the second touch, and the electric pulse behind it."
+  },
+  {
+   "concept": "A tendril feels a stick and coils round it",
+   "status": "defined",
+   "definition": "Thigmotropism is growth in answer to touch. A tendril is a thin, thread-like part that a climbing plant uses to hold on.",
+   "description": "Bitter gourd, ridge gourd, pumpkin and grape climb with tendrils. A young tendril sweeps slowly round in circles as it grows. When one side rubs against a stick, the cells on the touched side grow less and the cells on the far side grow more. The tendril curls towards the stick and wraps round it. Then the rest of the tendril twists into a spring, which pulls the plant close and gives a little in the wind. Charles Darwin tested passionflower tendrils. A loop of thread weighing only a few milligrams was enough to start the curl, and it began within about a minute.",
+   "examples": [
+    "Darwin noticed that raindrops falling on a tendril did not make it coil. Only a rub or a steady press did.",
+    "In 2015 Yuya Fukano and Akira Yamawo in Japan reported a vine whose tendrils coil readily round other plants but avoid coiling round stems of the same plant."
+   ],
+   "perspectives": [],
+   "one_view": "Tendril coiling is easy to see and has been measured for 150 years. How a tendril tells a rub from a raindrop is only partly understood, and is in the open questions.",
+   "art": "A bitter gourd vine with one tendril reaching in a circle, one just touching a stick, and one wound tightly with a spring-shaped coil behind it.",
+   "context": "This card shows a slow response to touch that lets climbing plants hold on."
+  },
+  {
+   "concept": "When a leaf is bitten, a wave of signal crosses the whole plant",
+   "status": "defined",
+   "definition": "A wound signal is a message that spreads from an injured part of a plant to the uninjured parts, which then prepare their defences.",
+   "description": "A plant cannot run from a caterpillar. In 2018 Masatsugu Toyota and Simon Gilroy, working in the United States, bred thale cress plants whose cells glow under a special lamp when calcium rises inside them. Then they let a caterpillar bite one leaf, and filmed. A wave of light spread from the bite, down the leaf stalk and out into the other leaves, at about one millimetre each second. Within a couple of minutes, far leaves were switching on defence. They make a hormone named jasmonic acid, and then bitter or poisonous chemicals. The wave is set off by glutamate, a small molecule spilled from torn cells. Animal nerves use glutamate to signal too.",
+   "examples": [
+    "In 2014 Heidi Appel and Rex Cocroft played recordings of caterpillar chewing to plants through tiny vibrators. Those plants later made more defence chemicals than plants played wind or insect song.",
+    "Tomato leaves bitten by a caterpillar make a substance that upsets the caterpillar's digestion."
+   ],
+   "perspectives": [],
+   "one_view": "The films and measurements are published and have been repeated. What the plant experiences during the wave is a separate question, taken up in a later card.",
+   "art": "A small rosette plant in the dark with a caterpillar on one leaf, and a glowing green wave spreading from the bite along the veins into the other leaves.",
+   "context": "This card shows how a plant senses damage and warns their own other leaves."
+  },
+  {
+   "concept": "Jagadish Chandra Bose asked whether plants respond as animals do",
+   "status": "defined",
+   "definition": "Jagadish Chandra Bose was an Indian physicist and plant scientist who, from about 1900, measured the responses of plants with instruments he designed.",
+   "description": "Bose was born in 1858 in Bengal, in a town now in Bangladesh. He taught physics at Presidency College in Kolkata. Indian professors were then paid far less than British ones. Bose is reported to have refused his whole salary for three years in protest, until he was paid equally. In 1895 he sent and received very short radio waves across a hall and through walls, among the first people anywhere to do so. Then he turned to a question that few physicists would touch. When a plant is touched, heated, cut or poisoned, does anything happen inside like what happens in an animal's muscle and nerve? To find out, he needed to measure movements and electric changes too small and too quick for anyone to see.",
+   "examples": [
+    "His instruments were built in Kolkata by local craftsmen, working to his drawings.",
+    "Abala Bose, an educator who started schools for girls, travelled with him and helped to found the Bose Institute in 1917."
+   ],
+   "perspectives": [],
+   "one_view": "These are facts of his life from records of the time. Where an account is reported and not certain, the card says so.",
+   "art": "A man in a laboratory in early 1900s Kolkata, beside a table of brass instruments and a potted touch-me-not, with a craftsman filing a small part at a bench.",
+   "context": "This card introduces J. C. Bose and the question that led him to build instruments for plants."
+  },
+  {
+   "concept": "The crescograph made a plant's growth visible within seconds",
+   "status": "defined",
+   "definition": "The crescograph is an instrument, invented by J. C. Bose, that magnifies the growth of a plant about ten thousand times and draws the growth as a line.",
+   "description": "A moong shoot that grows two centimetres in a day lengthens by about one four-thousandth of a millimetre each second. No eye can see that. To test whether a chemical speeds or slows growth, scientists had to wait days. Bose joined the plant's tip by a thread to a light lever. The far end of that lever moved a second lever. Together they magnified the movement about 10,000 times. The last tip traced a line of dots on a plate of smoked glass. Now growth showed within seconds. He could add a drop of something to the water, or heat the air, and watch the line steepen or flatten almost at once.",
+   "examples": [
+    "With 10,000 times magnification, a real growth of one thousandth of a millimetre moves the pointer one centimetre.",
+    "He recorded growth stopping under a poison and starting again when the poison was washed out.",
+    "A later version, using a magnet and a beam of light, is said to have magnified up to a crore times."
+   ],
+   "perspectives": [],
+   "one_view": "The instrument survives at the Bose Institute in Kolkata and its working is not in dispute.",
+   "art": "A plant with a thread from the shoot tip to a system of two fine levers, the second lever's point marking a dotted rising line on a dark glass plate.",
+   "context": "This card explains what the crescograph did and why it mattered."
+  },
+  {
+   "concept": "The resonant recorder timed a touch-me-not's response to a hundredth of a second",
+   "status": "defined",
+   "definition": "The resonant recorder is an instrument, invented by J. C. Bose, in which a vibrating pointer taps a moving plate, so that a leaf's movement is recorded without drag and with exact timing.",
+   "description": "A falling leaflet is very weak. If a pen dragged along paper, the rubbing would slow the leaf and spoil the record. Bose's answer was a pointer that vibrated at a steady rate, for example a hundred times a second. It only tapped the smoked glass, leaving a row of dots, and never dragged. The gaps between dots also gave the time. With this he measured how long a touch-me-not waits between a tiny electric shock and the first movement. It was about a tenth of a second. He measured how fast the signal runs along the stalk. He also showed that cold, tiredness and drugs slow a plant's response, as they slow a frog's muscle.",
+   "examples": [
+    "He recorded the telegraph plant, whose small side leaflets jerk up and down every few minutes without any touch.",
+    "Another instrument marked the temperature at which a heated plant gave a sudden spasm, around 60 degrees Celsius, by his reports."
+   ],
+   "perspectives": [],
+   "one_view": "How the recorder works and what it measured are documented in his books of 1913 and later. What the measurements mean is argued in the next card.",
+   "art": "A touch-me-not leaf linked by a thread to a vibrating wire pointer that taps a row of dots on to a sliding dark glass plate.",
+   "context": "This card explains how Bose recorded quick plant movements without disturbing them."
+  },
+  {
+   "concept": "Was Bose right? What held up, what did not, and what is still argued",
+   "status": "debated",
+   "definition": "Bose claimed that plants have a system that carries excitation as animal nerves do. Scientists then and now have accepted parts of his work and rejected others.",
+   "description": "In 1901 Bose showed his results in London. Some leading physiologists objected strongly. The best known was John Burdon-Sanderson, the same man who had recorded the flytrap's pulse. They did not accept that plants in general carry electric signals, and a paper Bose had sent to the Royal Society is reported to have been held back. He published his work in books. For decades afterwards, most Western textbooks left him out. Today his main finding is accepted. Plants do carry electric signals over long distances. Other claims of his have not lasted.",
+   "examples": [
+    "Held up: electric signals travel through ordinary plants, and plants respond to drugs and fatigue.",
+    "Not held up: his idea that water rises in a stem because living cells pump in pulses. Water is pulled up from the leaves.",
+    "Still argued: whether these signals mean that a plant feels."
+   ],
+   "perspectives": [
+    {
+     "who": "J. C. Bose, in his books from 1902 to 1926",
+     "explanation": "The plant has a nervous mechanism. Living things, plant and animal, share one way of responding, and he saw this as a sign of a unity running through all of nature."
+    },
+    {
+     "who": "John Burdon-Sanderson, Augustus Waller and other physiologists in London, in 1901",
+     "explanation": "Electric responses belong to special tissues, such as animal nerve and the flytrap. A physicist's records from ordinary plants could be mere physical effects in wet tissue."
+    },
+    {
+     "who": "Later reviewers such as Virginia Shepherd in 2005 and P. N. Tandon in 2019",
+     "explanation": "On electric signalling, Bose was decades ahead and was treated unfairly. On some matters he reached further than his evidence. Both things are true."
+    }
+   ],
+   "art": "A lecture hall in 1901 with a man demonstrating an instrument attached to a plant, some listeners leaning in and others with arms folded.",
+   "context": "This card weighs how Bose's claims were received and how they look today."
+  },
+  {
+   "concept": "Do plants have something like nerves?",
+   "status": "debated",
+   "definition": "Plants carry electric and chemical signals over long distances, but have no nerve cells. Scientists disagree about whether the likeness to an animal's nervous system is deep or only on the surface.",
+   "description": "An animal's nerve carries pulses at up to about 100 metres each second. A plant's pulses travel a few millimetres or centimetres each second, mostly along the phloem, the tubes that carry sugar. Plants make many of the same small molecules that animal nerves signal with, including glutamate. Drugs that put animals to sleep still a touch-me-not. Is this the same kind of system built from different parts, or only a likeness? In 2006 a group of scientists proposed a new field named 'plant neurobiology'. The next year 36 plant scientists signed a letter saying the name was misleading.",
+   "examples": [
+    "A sponge is an animal with no nerve cells at all, yet a sponge senses touch and closes their pores.",
+    "A single-celled Paramecium backs away from an obstacle using an electric pulse across the cell's skin."
+   ],
+   "perspectives": [
+    {
+     "who": "Eric Brenner, Stefano Mancuso, František Baluška and others, in 2006",
+     "explanation": "Plants take in information, carry it electrically and chemically, and act on it as a whole. Study them with the questions we ask of nervous systems."
+    },
+    {
+     "who": "Amedeo Alpi and 35 other plant scientists, in 2007",
+     "explanation": "Plants have no nerve cells and no organ like a brain. Their signals travel another way, so borrowing nerve words adds confusion and no knowledge."
+    },
+    {
+     "who": "Biologists who study the earliest animals",
+     "explanation": "Electric signalling is far older than nerves. Nerves are one way of doing it, and plants have another. Neither is a lesser copy of the other."
+    }
+   ],
+   "art": "Side by side, an outline of a person with nerves drawn in yellow and an outline of a plant with the sugar tubes drawn in yellow, with a small pulse mark travelling along each.",
+   "context": "This card gives the argument about whether a plant's signalling should be compared to a nervous system."
+  },
+  {
+   "concept": "Plants respond to some sounds, and make sounds too",
+   "status": "debated",
+   "definition": "Sound is a vibration travelling through air, water or solid things. Some experiments show plants responding to particular vibrations.",
+   "description": "A vibration is a kind of touch, so perhaps it is not strange that plants respond to some. The chewing recordings in an earlier card are one case. In 2019 a team led by Lilach Hadany in Israel played the hum of a flying bee to evening primrose flowers. Within three minutes the flowers' nectar was sweeter. In 2023 the same group put microphones near tomato and tobacco plants in a quiet box. Plants that were dry or had a cut stem gave off clicks, roughly 10 to 35 an hour depending on the plant, too high for human ears. Well-watered plants gave almost none.",
+   "examples": [
+    "The clicks are thought to come from air bubbles forming and bursting in the water tubes of a thirsty stem.",
+    "A bat, a moth or a mouse a few metres away could hear clicks of that pitch."
+   ],
+   "perspectives": [
+    {
+     "who": "Lilach Hadany and colleagues",
+     "explanation": "Plants may be listening for pollinators, and other beings may be listening to plants. This could be a whole hidden layer of signals."
+    },
+    {
+     "who": "Other plant scientists",
+     "explanation": "The clicks are a side effect of drying, like a creaking door. The nectar result needs repeating by other laboratories. Nobody has yet shown that any plant or animal uses the clicks."
+    }
+   ],
+   "art": "A drooping tomato plant in a box with a small microphone beside it, and short sharp sound marks coming from the stem.",
+   "context": "This card reports new and unsettled findings about plants and sound."
+  },
+  {
+   "concept": "People use what plants sense: in farms, in space and in robots",
+   "status": "defined",
+   "definition": "Knowing what a plant senses lets people steer how the plant grows, and gives engineers ideas for machines.",
+   "description": "Gardeners dip a cutting in rooting powder before planting. The powder holds a man-made auxin, which tells the cut stem to grow roots. Growers who raise vegetables indoors use lamps that give mostly red and blue light, the colours plants use and sense most. On the International Space Station, lettuce has been grown under such lamps since 2014, with the light set above so that the shoots know which way to grow. Engineers copy plants too. In Italy, Barbara Mazzolai's team built a robot root. It grows at the tip by adding material, senses water and hard objects, and steers through soil as a root does.",
+   "examples": [
+    "A weedkiller named 2,4-D is a man-made auxin. In large amounts it makes broad-leaved weeds grow themselves to death, while grasses such as wheat are harmed far less. Its effects on health and on other living beings are argued over.",
+    "In 2017 a team at Stanford University made a soft tube robot that 'grows' forward like a vine and can pass through rubble."
+   ],
+   "perspectives": [],
+   "one_view": "These uses exist and work. The arguments about weedkillers are about safety and are not about how plants sense.",
+   "art": "Three small scenes: a hand dipping a stem cutting into powder, lettuce under red and blue lamps inside a spacecraft, and a robot root tip bending round a stone in soil.",
+   "context": "This card shows how knowledge of plant senses is put to use."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "East-facing sunflowers get more visits from bees.",
+   "evidence": "In 2016 Hagop Atamian, Stacey Harmer and colleagues turned some pots of grown sunflowers to face west. The east-facing flowers heated up faster in the morning sun and received several times as many bee visits. When the west-facing flowers were heated with a small heater, their visits rose."
+  },
+  {
+   "text": "A plant that is touched or shaken often grows shorter and sturdier.",
+   "evidence": "In 1973 Mark Jaffe gave this a name, thigmomorphogenesis, after showing that seedlings rubbed gently for a few seconds a day grew noticeably shorter and thicker than untouched ones. In 1990 Janet Braam and Ronald Davis found genes that switch on within minutes of a touch."
+  },
+  {
+   "text": "Plants sense heat with one of their light sensors.",
+   "evidence": "In 2016 two teams, including those of Philip Wigge in Britain and Jorge Casal in Argentina, reported that phytochrome B, a red-light sensor, also changes with temperature. On hotter nights this sensor switches off sooner, and the plant grows longer stems. So one molecule reports both light and heat."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Plants are passive. They grow, but they do not behave.",
+   "who": "A view going back to Aristotle, about 350 BCE, and held by most European botanists until the late 1800s",
+   "for": "Plants stay in one place, and most of what they do is too slow for us to notice. Aristotle gave plants the power to feed and grow, and gave sensing only to animals.",
+   "against": "Every card in this lesson is a case of a plant sensing a change and answering it, often within seconds or minutes. Time-lapse films make the behaviour plain.",
+   "status": "rejected",
+   "context": "The old picture of plants as living things that only grow. It lasted two thousand years and still shapes how people speak about plants."
+  },
+  {
+   "claim": "A touch-me-not folds in order to frighten off animals who would eat the leaves.",
+   "who": "Many botanists, as the most likely explanation",
+   "for": "Folded leaves look smaller and wilted, the thorny stem shows, and the sudden movement may shake off insects. In one 2011 study by Elizabeth Jensen and colleagues, plants in dim light, who can less afford to stop making food, reopened sooner. That suggests the plant weighs the risk against the cost.",
+   "against": "Few field studies have counted whether folding really leads to fewer bites. Other ideas, such as shedding raindrops or saving water in strong wind, have not been ruled out.",
+   "status": "debated",
+   "context": "A reasonable explanation that is often stated as fact. The evidence is thinner than most books suggest."
+  },
+  {
+   "claim": "Bose was ignored only because he was Indian.",
+   "who": "Some popular accounts of his life",
+   "for": "He worked under colonial rule, was paid less, and met open prejudice. His plant results were dismissed by men who had not repeated them.",
+   "against": "His radio work was praised and published in London. Some of the resistance was to a physicist entering physiology, and some of his claims went further than his evidence. Historians such as Subrata Dasgupta describe both prejudice and real scientific disagreement.",
+   "status": "debated",
+   "context": "A claim about why a scientist's work was sidelined. The honest answer has more than one cause."
+  },
+  {
+   "claim": "Because plants carry electric signals and respond to anaesthetics, plants feel pain.",
+   "who": "Some writers on plant intelligence. Bose himself spoke of plants' feelings",
+   "for": "Plants are living beings who sense injury and respond to it with their whole body. The same drugs that remove feeling in animals stop plant responses.",
+   "against": "Anaesthetics also stop single cells and bacteria from responding, so their effect does not prove feeling. Science has no instrument that detects inner experience in anyone. So the claim cannot at present be tested for plants, and neither can its denial.",
+   "status": "debated",
+   "context": "A question at the edge of what science can test. It is here because it is the question children ask first."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The shoot bent to blue light and ignored red light that looked just as bright to you. Does the shoot sense the same light that you see?",
+   "kind": "deep",
+   "hint": "Think about what each of you would say is 'there' in the red-lit box."
+  },
+  {
+   "q": "A Venus flytrap acts on the second touch and not the first. Is that counting, remembering, or neither?",
+   "kind": "deep",
+   "hint": "Decide what you would need to see before you would call something counting in a small child."
+  },
+  {
+   "q": "Scientists can describe every step by which a touch-me-not folds. They can also describe every step by which your hand jumps back from a hot pan. Does describing the steps tell us whether anything is felt?",
+   "kind": "deep",
+   "hint": "Ask what the description of your hand leaves out, and whether it is left out for the plant too."
+  },
+  {
+   "q": "A plant has no single place where all the signals come together, as far as anyone has found. Can there be a 'someone' with no centre?",
+   "kind": "deep",
+   "hint": "Think of a flock of birds turning together, or an ant colony choosing a nest."
+  },
+  {
+   "q": "Bose built instruments because plants respond too slightly and too slowly for our eyes. What else might be happening around you that is too slow, too fast or too small for you to notice?",
+   "kind": "big",
+   "hint": "Think of things that only show up in time-lapse or slow-motion films."
+  },
+  {
+   "q": "People must eat plants to live. If plants sense injury, does that change how people should treat them?",
+   "kind": "big",
+   "hint": "Think about the difference between using and wasting, and about how different traditions have answered."
+  },
+  {
+   "q": "Experts dismissed Bose's results without repeating his experiments. How should a scientist respond to a result that seems impossible?",
+   "kind": "big",
+   "hint": "List what it would cost to check, and what it would cost to be wrong either way."
+  },
+  {
+   "q": "A plant senses at least fifteen kinds of thing, and you sense many kinds too, but they are not the same list. Is there a world as it really is, apart from what any living being senses?",
+   "kind": "deep",
+   "hint": "Try to describe a ripe mango without using anything that a sense tells you."
+  }
+ ],
+ "story": {
+  "title": "Do Not Wake the Tamarind",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a village near Sholavandan in Madurai district, Tamil Nadu, where betel vines are grown. The people are imagined. What is real: tamarind leaflets fold at dusk, and the Greek officer Androsthenes recorded this about 325 BCE. De Mairan's cupboard experiment was done in 1729. A touch-me-not folds when water leaves the cells of a joint, and an electric signal runs along the stalk. Ether stops the folding for a time. A gourd tendril coils round what it rubs against. In many Indian homes people are told not to pluck leaves or flowers after sunset. Nobody has a way to measure what a plant experiences.",
+  "text": [
+   "The lamp had just been lit when Thenmozhi, who was nine, reached up for a sprig of curry leaves.",
+   "'Leave them,' said Pechiamma paatti from the step. 'The plants are asleep. We do not pluck after dark.'",
+   "Thenmozhi's cousin Anbu, who was eleven and knew everything, snorted. 'Plants do not sleep, paatti. That is only something people say.'",
+   "Their older cousin Kayal was home from college in Madurai, where she studied plants. She was shelling groundnuts and did not look up. 'Before you decide, go and look at the tamarind.'",
+   "They went to the edge of the betel garden. In the last grey light the big tamarind looked thinner than at noon. Thenmozhi pulled down a twig. Every feathery leaf had shut, the small leaflets pressed together in pairs like hands.",
+   "'A Greek sailor wrote that down two thousand three hundred years ago,' said Kayal, coming up behind them. 'He thought it worth telling his king.'",
+   "'They close because the light goes,' said Anbu. 'That is not sleeping. That is like a door swinging shut.'",
+   "'A Frenchman thought the same,' said Kayal. 'So he shut a touch-me-not in a dark cupboard for days. No sunrise, no sunset. The leaves still opened every morning and closed every evening. The plant was keeping time from inside. You do the same. That is why you get sleepy at nine even with the lamp on.'",
+   "Anbu had no answer to that, which was rare.",
+   "A touch-me-not was growing by the well. Thenmozhi crouched and ran a finger along one leaf. The leaflets folded, pair after pair, and the whole stalk sank. 'She is frightened,' said Thenmozhi.",
+   "'She is not frightened,' said Anbu. 'Kayal akka, tell her. It is water.'",
+   "'It is water,' Kayal agreed. 'There is a tiny joint at the bottom of each leaflet. When you touch the leaf, an electric signal runs down the stalk, about as fast as an ant walks. Salts rush out of the cells on one side of each joint. Water follows the salts. The cells go soft, and the leaf drops.'",
+   "'So, only water,' said Anbu. 'Nobody is frightened.'",
+   "Paatti had come slowly down from the step with the lamp. 'Thenmozhi. Yesterday you touched the hot dosa pan.'",
+   "'I pulled my hand away fast.'",
+   "'Kayal, tell them how.'",
+   "Kayal smiled a little. 'A signal ran up a nerve in your arm. It crossed over in your backbone. Another signal ran down to a muscle, and salts moved in the muscle's cells. The muscle pulled. All of that happened before you even knew it was hot.'",
+   "'Only salts and signals,' said paatti. 'So nobody was hurt?'",
+   "'I was hurt!' said Thenmozhi. 'It still stings.'",
+   "'Then knowing how a thing works does not tell you whether somebody felt it,' said paatti. 'I learned to leave the plants alone at night from my grandmother, and I never needed a college to tell me why.'",
+   "'But paatti,' said Kayal gently, 'that goes both ways. I can show you the signal in the touch-me-not. I cannot show you a feeling. I cannot show you Thenmozhi's either. I only believe her because she says so, and because I am built like her. The plant is not built like us, and does not say anything. A man in Kolkata named Bose made machines to let plants write their own lines on glass. He believed they felt. Other scientists read the same lines and said they proved nothing of the kind. A hundred years later we are still arguing.'",
+   "'Give a touch-me-not ether, the stuff that made people sleep for operations, and the leaves will not fold when touched,' she added. 'Take the ether away and the leaves fold again. The same ether puts you to sleep. What that means, nobody knows.'",
+   "Thenmozhi looked at the folded leaf. Then she looked along the fence, where a bitter gourd vine had sent out a thin green tendril that morning. It had been waving in the air at breakfast. Now it was wound three times round the wire.",
+   "'That one found the wire by touching,' she said. 'In the dark. With no eyes.'",
+   "She stood up and did not take the curry leaves. On the way back she passed under the tamarind, and without quite meaning to, she walked more softly."
+  ],
+  "epiphany": "Explaining the steps of a response, in a plant or in a person, does not settle whether anything is felt. We accept each other's feelings because we are alike and can say so, and a plant is neither like us nor able to say.",
+  "ask": [
+   "Anbu says the touch-me-not is 'only water'. Paatti says knowing how something works does not tell you whether it is felt. Who do you agree with more, and why?",
+   "Kayal says she believes Thenmozhi's pain because Thenmozhi says so and is built like her. Is that a good enough reason? What about a baby, or a dog?",
+   "Why do you think Thenmozhi walked more softly under the tamarind?",
+   "What experiment would you want to do to find out more, even if it could not settle the question?"
+  ],
+  "art": [
+   "A girl reaching for a curry leaf sprig at dusk while an old woman on a doorstep lifts a hand to stop her, a small oil lamp beside her.",
+   "A close view of a tamarind twig at dusk with every pair of leaflets pressed shut.",
+   "A touch-me-not by a stone well, half the leaves folded, with a child's finger just lifted away.",
+   "An old woman holding a lamp, a college student and two children standing in a ring in a dark garden.",
+   "A bitter gourd tendril wound three times round a fence wire."
+  ]
+ },
+ "how_we_found_out": {
+  "context": "How did people find out that a plant senses light in one place and bends in another? This card tells the true story, and the older idea that fitted what people saw.",
+  "story": "Until the late 1800s, most botanists explained a shoot's bend to light very simply. Light acts directly on the stem. The lit side is slowed or dried by the light, the shaded side grows on, and so the stem curves. It fitted what anyone could see, since the light falls on the stem and the stem is what bends. In 1880 Charles Darwin, then 71, and his son Francis published experiments with caps and collars on grass seedlings. They concluded that the tip senses the light and sends an influence down to the part that bends. The leading plant scientist of Europe, Julius Sachs in Germany, was scornful of the idea. But others followed the clue. Between 1910 and 1919, Peter Boysen-Jensen in Denmark and Árpád Paál in Hungary showed that the influence could pass through a slice of jelly and not through a sheet of mica, a thin mineral. So it had to be a chemical. In 1928 Frits Went in the Netherlands caught the chemical in jelly blocks. It came to be called auxin. He is reported to have done much of the work at night, around his army service.",
+  "who": "Charles Darwin and Francis Darwin, Julius Sachs, Peter Boysen-Jensen, Árpád Paál, Frits Went, Nikolai Cholodny",
+  "when": "1880 to 1928",
+  "wrong_idea": "Light bends a stem by acting directly on the part that bends. It was believable because the light falls on the stem and the stem is what curves.",
+  "art": "An elderly man and a younger man at a table of potted grass seedlings beside an oil lamp, one of them fitting a tiny cap on a seedling with tweezers."
+ },
+ "roots": {
+  "context": "We have been learning how a plant senses light, gravity, touch and injury. Now we ask what this tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Colour Window Test, the red window and the blue window looked about equally bright to you. The moong shoots usually bent to the blue window and grew straight up, or leaned only a little, beside the red one. Yet leaves use red light to make food, and another sensor in the same shoot reads red light to judge shade. So a plant has no one sense called 'sensing light'. Each sensor answers one narrow question, and your own eyes work the same way.",
+   "habit": "We say 'the plant senses light' and 'I see the light', as if light were one thing and sensing it were one act. That habit makes us think a sense simply shows what is there. The test shows a shoot standing in bright red light and behaving, for bending, as if in the dark.",
+   "evidence": "In the Colour Window Test the shoots behind blue film usually leaned to the window within a day or two, and the shoots behind red film mostly grew upright. The films were over the same size of window, facing the same sky."
+  },
+  "three": {
+   "who_am_i": "You sense the world through sensors too, and each of yours also answers a narrow question. Your eyes have no sensor for ultraviolet, which a bee sees, or for the far-red that a seedling reads. So what you call 'what is there' is the part of the world your body asks about. Knowing this, you can hold your own view more lightly.",
+   "what_is_life": "Every living being tested so far senses their surroundings and answers. A root does it, a flytrap does it and you do it. The parts are different, and the electric pulses and many of the small molecules are shared. Sensing and responding look like something life does everywhere, in every body it has.",
+   "what_is_this_world": "The same sunlight is 'which way is the sky?' to a shoot, 'is a neighbour near?' to a leaf, 'what season is it?' to a bud, and 'what colour is that?' to you. One world is being read in many ways at once. No single reading is the whole of it."
+  },
+  "thread": "A moong shoot and a child stood at the same window in the same light. The shoot found blue and bent. The child found red and blue and saw two colours of equal brightness. Neither was wrong, and neither had the whole of the light. Bose's instruments showed that a plant answers a touch with the same kind of electric pulse an animal uses. So the differences between us and plants are real, and under them is a shared way of meeting the world. Consciousness is the ground from which the shoot, the child and the light all arise, and each sense is that one ground meeting itself from a different side. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The Mahabharata, Shanti Parva, the dialogue of the sages Bhrigu and Bharadvaja",
+    "teaching": "Bharadvaja asks whether trees are alive. Bhrigu answers that trees wither in heat, so they feel touch. A creeper winds round a tree and finds the way, so they see. They take in good and bad smells, drink through their roots, and know pleasure and pain. So trees have life and are not without awareness.",
+    "link": "Bhrigu reasons from what plants do to what plants sense, which is the method of this lesson. The science has confirmed the responses he lists. Whether they come with pleasure and pain is exactly what scientists still cannot test."
+   },
+   {
+    "source": "The Acharanga Sutra, the oldest of the Jain scriptures, in its first book",
+    "teaching": "As a person is born, grows, has awareness, falls sick when cut and needs food, so does a plant. One who understands this will not harm plants carelessly.",
+    "link": "The teaching draws a line of likeness between the plant's body and ours. Bose's records of plants slowed by cold, tired by repeated shocks and stilled by drugs gave that likeness numbers. The ethical step is the teaching's own."
+   },
+   {
+    "source": "J. C. Bose, his lecture at the Royal Institution in London, May 1901",
+    "teaching": "He ended by saying that in the records of living and non-living things he saw one thing at work. This reminded him of what his ancestors on the banks of the Ganga had declared thirty centuries before. Those who see the One in all the changing forms of this universe hold the eternal truth.",
+    "link": "Here a scientist says plainly where his science pointed him. His listeners could accept his measurements and still decline his conclusion, and many did."
+   }
+  ],
+  "science": [
+   {
+    "text": "Plants sense light of several colours, gravity, touch and injury with known sensor molecules, and carry electric signals between their parts.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether any of this is accompanied by experience in the plant is not something science can currently measure.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Lincoln Taiz and seven other plant scientists, writing in 2019, and Aristotle long before them",
+   "view": "Taiz and colleagues argue that feeling needs a brain of a certain complexity, which plants lack, and that plants have had no need for it since they cannot flee. On this view a plant's responses are real and remarkable, but nobody is home. Aristotle likewise gave plants the power to feed and grow and denied them sensation."
+  },
+  "practice": {
+   "title": "One narrow question",
+   "mins": 3,
+   "say": "Sit near a window and close your eyes. For three slow breaths, ask only one question: where is the light coming from? Feel it on your eyelids and turn your face until it is strongest. That is the shoot's question. Now for three breaths ask only: which way is down? Feel your weight on the floor. That is the root's question. Now open your eyes and notice how many questions your body starts asking at once.",
+   "kid": "Sit by a window and close your eyes. For three breaths, find where the light is strongest on your face. For three more breaths, feel which way is down. Then open your eyes and notice how much more you sense at once."
+  },
+  "ask": [
+   "What do you think the room is like for the plant on your windowsill?",
+   "If each of your senses answers only one narrow question, what questions might nobody on Earth be asking?",
+   "Can two beings who sense different things still be said to live in the same world?"
+  ],
+  "art": "A child with closed eyes and a potted seedling side by side at a window, both turned a little towards the light."
+ },
+ "open_questions": [
+  {
+   "q": "Does a plant experience anything?",
+   "why_open": "Plants sense and respond with electric and chemical signals. Science has no instrument that detects experience, in plants or in anyone, so both 'yes' and 'no' are at present beyond testing."
+  },
+  {
+   "q": "How does a plant put many signals together into one response?",
+   "why_open": "A root weighs gravity, water, touch and salt and takes one path. No central place where the signals meet has been found. Whether one exists, or the weighing is spread through every cell, is not known."
+  },
+  {
+   "q": "How does a tendril tell a stick from a raindrop?",
+   "why_open": "Both press on the tendril. Tendrils respond to a rub and ignore a tap. Touch-sensitive channels have been found in plant cells, but how they tell kinds of touch apart is not worked out."
+  },
+  {
+   "q": "How does the kurinji count twelve years?",
+   "why_open": "Day length can tell a plant the season, but not which year. No clock that counts years has been found in any plant, and an experiment would take decades."
+  },
+  {
+   "q": "Do any living beings listen to the clicks of thirsty plants?",
+   "why_open": "The clicks were recorded in 2023. Whether moths, bats or other plants respond to them has not yet been shown."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Curriculum entry sci.plants.plant-senses.L4 (covers: plants respond to touch, gravity, light and damage, and J. C. Bose's instruments that recorded plant responses), from the batch 10A packet",
+   "DeepKids stance: plants sense, decide and act, stated as fact with the other view given fairly. Living beings are never 'it'"
+  ],
+  "science": [
+   "Charles Darwin and Francis Darwin, 'The Power of Movement in Plants', 1880. Charles Darwin, 'The Movements and Habits of Climbing Plants', 1875",
+   "F. W. Went, 'Wuchsstoff und Wachstum', 1928",
+   "E. Huala and others, on the phototropin gene, Science, 1997",
+   "C. L. Ballaré, A. L. Scopel and R. A. Sánchez, 'Far-red radiation reflected from adjacent leaves: an early signal of competition in plant canopies', Science, 1990",
+   "W. W. Garner and H. A. Allard, on day length and flowering, 1920",
+   "M. Toyota and others, 'Glutamate triggers long-distance, calcium-based plant defense signaling', Science, 2018",
+   "J. Böhm and others, 'The Venus flytrap Dionaea muscipula counts prey-induced action potentials to induce sodium uptake', Current Biology, 2016",
+   "K. Yokawa and others, 'Anaesthetics stop diverse plant organ movements', Annals of Botany, 2018",
+   "H. M. Appel and R. B. Cocroft, 'Plants respond to leaf vibrations caused by insect herbivore chewing', Oecologia, 2014",
+   "I. Khait and others, 'Sounds emitted by plants under stress are airborne and informative', Cell, 2023",
+   "J. C. Bose, 'Response in the Living and Non-Living', 1902, 'Researches on Irritability of Plants', 1913, and 'The Nervous Mechanism of Plants', 1926",
+   "V. A. Shepherd, 'From semi-conductors to the rhythms of sensitive plants: the research of J. C. Bose', 2005",
+   "P. N. Tandon, 'Jagdish Chandra Bose and plant neurobiology', Indian Journal of Medical Research, 2019",
+   "E. D. Brenner and others, 'Plant neurobiology: an integrated view of plant signaling', 2006, and A. Alpi and 35 others, 'Plant neurobiology: no brain, no gain?', 2007",
+   "L. Taiz and others, 'Plants neither possess nor require consciousness', Trends in Plant Science, 2019",
+   "D. Dietrich and others, 'Root hydrotropism is controlled via a cortex-specific growth mechanism', Nature Plants, 2017"
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The hands-on parts are still to be written from these cards. The deep truth and roots refer to the main investigation by name, so that investigation must be written to match. Nothing here has been tried at home yet. The story is made up and its note says what is real.",
+  "main_investigation": "The Colour Window Test: which colour of light does a moong shoot bend towards? Lead time: soak moong overnight and sprout on damp cotton in three small cups for 3 to 4 days in dim light, until the shoots are 3 to 5 cm tall and upright. Needs three cardboard boxes that close (shoe boxes or grocery cartons) and coloured transparent film sold as cellophane or gelatin paper at stationery shops, one red sheet and one blue sheet, about 10 rupees each. Cut a window the size of a matchbox in one side of each box at the height of the shoots. Tape two layers of red film over one window, two layers of blue film over the second, and leave the third open or covered with clear plastic. Put one cup in each box with the window facing the same bright daylight (a windowsill, no lamp needed). Close the lids. Guess, with a reason, what each cup will look like. Open after 24 hours and again after 48 hours. Draw the shoots from the side. Expected result: shoots behind the blue and the clear windows lean clearly to the window. Shoots behind the red window stand upright or lean only slightly. Use at least 8 shoots per cup, because single seedlings vary. Backup: if the red-window shoots also lean strongly, the red film is letting blue light through, so add a third layer or a different red film. If nothing has bent in 48 hours, the light is too dim, so move the boxes to a brighter sill. After the result, say what the test cannot tell us: it shows which colour guides bending, and nothing about what the plant experiences.",
+  "verify": [
+   "Bose: instruments built by Kolkata craftsmen; Abala Bose helping to found the Bose Institute (salary protest and Institute 1917 confirmed)",
+   "Bose's closing words at the Royal Institution in May 1901, as paraphrased",
+   "Rooting powder as man-made auxin. Space station lettuce since 2014 under red and blue lamps. Mazzolai's robot root. 2,4-D. Stanford vine robot 2017",
+   "Julius Sachs's scorn for the Darwins. Went doing army service by day. Darwin aged 71 in 1880",
+   "Mahabharata, Shanti Parva, Bhrigu and Bharadvaja on trees, as paraphrased. Acharanga Sutra, first book, on plants, as paraphrased",
+   "Atamian 2016 east-facing bee visits (text now says 'several times'; the 'five times' figure was not confirmed)",
+   "Story: betel at Sholavandan and the custom of not plucking after sunset (folk custom, story marked as made up)"
+  ],
+  "flashcard_words": [
+   "stimulus",
+   "response",
+   "sensor",
+   "tropism",
+   "phototropism",
+   "hormone",
+   "auxin",
+   "photoreceptor",
+   "far-red light",
+   "ultraviolet",
+   "shade",
+   "photoperiodism",
+   "season",
+   "circadian clock",
+   "gravity",
+   "gravitropism",
+   "root cap",
+   "statolith",
+   "starch",
+   "hydrotropism",
+   "pulvinus",
+   "action potential",
+   "tendril",
+   "thigmotropism",
+   "wound signal",
+   "calcium",
+   "glutamate",
+   "defence chemical",
+   "crescograph",
+   "magnify",
+   "lever",
+   "resonant recorder",
+   "vibrate",
+   "nerve",
+   "phloem",
+   "anaesthetic",
+   "nectar",
+   "protein",
+   "cell"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Stimulus",
+   "meaning": "A change that a living being can sense.",
+   "example": "Light from one side is a stimulus for a moong shoot.",
+   "art": "A shoot with an arrow of light coming from one side."
+  },
+  {
+   "term": "Response",
+   "meaning": "What a living being does about a stimulus.",
+   "example": "The shoot bending towards the light is the response.",
+   "art": "A shoot leaning towards a window."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A part, often a molecule inside a cell, that notices a change.",
+   "example": "A plant has sensors for light, gravity and touch spread through her body.",
+   "art": "A cell with small dots marked as sensors."
+  },
+  {
+   "term": "Tropism",
+   "meaning": "A response in which a plant part grows towards or away from a stimulus.",
+   "example": "A root growing down is a tropism.",
+   "art": "A plant with arrows showing the shoot growing up and the root growing down."
+  },
+  {
+   "term": "Phototropism",
+   "meaning": "Growth towards light.",
+   "example": "A moong shoot leaning to a window shows phototropism.",
+   "art": "A row of shoots all leaning towards a window."
+  },
+  {
+   "term": "Hormone",
+   "meaning": "A chemical made in one part of a living body that carries a message to another part.",
+   "example": "Auxin is a hormone that tells shoot cells to grow longer.",
+   "art": "A small arrow carrying drops from the shoot tip down the stem."
+  },
+  {
+   "term": "Auxin",
+   "meaning": "A plant hormone that makes shoot cells grow longer.",
+   "example": "More auxin on the shady side makes that side grow faster, so the shoot bends to the light.",
+   "art": "A shoot with dots of auxin gathered on the shady side."
+  },
+  {
+   "term": "Photoreceptor",
+   "meaning": "A molecule that changes shape when light of a certain colour falls on it, and so starts a response.",
+   "example": "Phototropin is a photoreceptor that answers to blue light.",
+   "art": "A small molecule changing shape when a blue beam hits it."
+  },
+  {
+   "term": "Far-red light",
+   "meaning": "A deep red light at the edge of what people can see. Green leaves let much of it bounce away.",
+   "example": "A seedling reads far-red light bouncing off the leaves of a neighbour.",
+   "art": "A leaf with red and darker-red arrows bouncing off it."
+  },
+  {
+   "term": "Ultraviolet",
+   "meaning": "Light that is just beyond blue, which people cannot see. It is part of sunlight.",
+   "example": "A bee can see ultraviolet patterns on flowers that our eyes miss.",
+   "art": "A flower showing a hidden pattern that appears under ultraviolet."
+  },
+  {
+   "term": "Shade",
+   "meaning": "The place where an object blocks the light.",
+   "example": "A seedling under a big tree grows in shade.",
+   "art": "A small seedling in the shadow of a banyan."
+  },
+  {
+   "term": "Photoperiodism",
+   "meaning": "The response of a plant to the length of day and night, which tells the plant the season.",
+   "example": "Some rice kinds flower only when the nights grow long.",
+   "art": "A rice field with short and long nights drawn on a calendar."
+  },
+  {
+   "term": "Season",
+   "meaning": "One of the parts of the year, each with its own weather.",
+   "example": "The monsoon is a season in India.",
+   "art": "A circle showing four or six seasons of the year."
+  },
+  {
+   "term": "Circadian clock",
+   "meaning": "A timekeeper inside living cells that runs on a cycle of about 24 hours, even without light or dark to set it.",
+   "example": "A touch-me-not in a dark cupboard still opens in the morning and closes in the evening.",
+   "art": "A leaf with a small clock showing a day cycle."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that brings things down towards the Earth. Science has no final definition of gravity, only a working definition that lets us predict how things fall.",
+   "example": "A dropped pencil falls because of gravity.",
+   "art": "A pencil falling towards the floor."
+  },
+  {
+   "term": "Gravitropism",
+   "meaning": "Growth in answer to gravity. Roots grow the way gravity pulls and shoots grow the other way.",
+   "example": "A bean laid sideways turns the root down.",
+   "art": "A sprouted bean lying sideways with the root curving down."
+  },
+  {
+   "term": "Root cap",
+   "meaning": "A thimble of cells that covers and protects the very tip of a root.",
+   "example": "The root cap holds the grains that tell the root which way is down.",
+   "art": "The tip of a root with a thimble of cells on it."
+  },
+  {
+   "term": "Statolith",
+   "meaning": "A heavy grain inside a cell that sinks to the lowest side and so shows the direction of gravity.",
+   "example": "Starch grains in a root cap act as statoliths.",
+   "art": "A cell with heavy grains settled on the bottom."
+  },
+  {
+   "term": "Starch",
+   "meaning": "A store of food in plants, made of sugar, found as small grains in cells.",
+   "example": "A potato is full of starch.",
+   "art": "A cell packed with small round grains."
+  },
+  {
+   "term": "Hydrotropism",
+   "meaning": "The growth of roots towards wetter soil.",
+   "example": "A root grows towards a damp patch of soil.",
+   "art": "A root bending towards a wet patch."
+  },
+  {
+   "term": "Pulvinus",
+   "meaning": "A swollen joint at the base of a leaf or leaflet. The leaf moves when cells on one side of it lose water.",
+   "example": "A touch-me-not has a pulvinus at the base of every leaflet.",
+   "art": "A leaf stalk with a small bulge at the base."
+  },
+  {
+   "term": "Action potential",
+   "meaning": "A brief electric pulse that travels across cells. Animal nerves and some plant cells both make them.",
+   "example": "A Venus flytrap makes an action potential each time a hair is touched.",
+   "art": "A small wave drawn travelling along a line of cells."
+  },
+  {
+   "term": "Tendril",
+   "meaning": "A thin, thread-like part that a climbing plant uses to hold on.",
+   "example": "A bitter gourd climbs a pandal with tendrils.",
+   "art": "A tendril coiling round a stick."
+  },
+  {
+   "term": "Thigmotropism",
+   "meaning": "Growth in answer to touch.",
+   "example": "A tendril curling round a stick is thigmotropism.",
+   "art": "A tendril wound round a wire."
+  },
+  {
+   "term": "Wound signal",
+   "meaning": "A message that spreads from an injured part of a plant to the uninjured parts, which then prepare their defences.",
+   "example": "A bite on one leaf warns the others in minutes.",
+   "art": "A leaf with a bite mark and arrows going to other leaves."
+  },
+  {
+   "term": "Calcium",
+   "meaning": "A mineral that cells use, among other things, to carry signals inside them.",
+   "example": "A rise in calcium makes the cell glow in the thale cress plants that scientists made.",
+   "art": "A leaf with a glowing wave spreading out from a bite."
+  },
+  {
+   "term": "Glutamate",
+   "meaning": "A small molecule that cells use to send signals. Animal nerves use this molecule, and so does a plant that is hurt.",
+   "example": "Torn cells in a bitten leaf spill glutamate, which starts the wave.",
+   "art": "A torn leaf cell with small dots spilling out."
+  },
+  {
+   "term": "Defence chemical",
+   "meaning": "A chemical made by a plant that is bitter or poisonous to those who would eat the plant.",
+   "example": "Tomato leaves bitten by a caterpillar make a defence chemical.",
+   "art": "A leaf with a bitter-faced caterpillar turning away."
+  },
+  {
+   "term": "Crescograph",
+   "meaning": "An instrument invented by J. C. Bose that magnifies a plant's growth about ten thousand times and draws the growth as a line.",
+   "example": "The crescograph showed a plant's growth within seconds.",
+   "art": "A brass instrument with levers and a plant."
+  },
+  {
+   "term": "Magnify",
+   "meaning": "To make something look or move bigger.",
+   "example": "A magnifying glass magnifies a small print.",
+   "art": "A magnifying glass over a small leaf."
+  },
+  {
+   "term": "Lever",
+   "meaning": "A stiff bar that turns about a point, so that a small move at one end makes a bigger move at the other.",
+   "example": "A see-saw is a lever.",
+   "art": "A long ruler balanced on a pencil with a small and a big arrow at its ends."
+  },
+  {
+   "term": "Resonant recorder",
+   "meaning": "An instrument invented by J. C. Bose in which a vibrating pointer taps a moving plate, so that a leaf's movement is recorded without drag and with exact timing.",
+   "example": "It recorded the delay between a touch and the first movement of a leaf.",
+   "art": "A vibrating pointer tapping dots on smoked glass."
+  },
+  {
+   "term": "Vibrate",
+   "meaning": "To shake back and forth very fast.",
+   "example": "A guitar string vibrates when you pluck it.",
+   "art": "A string drawn blurred as it shakes."
+  },
+  {
+   "term": "Nerve",
+   "meaning": "A thread-like part of an animal's body that carries signals between the brain and other parts.",
+   "example": "A nerve in your arm carries a signal from your hand to your brain.",
+   "art": "A line running from a hand to a brain."
+  },
+  {
+   "term": "Phloem",
+   "meaning": "The tubes in a plant that carry sugar from the leaves to other parts.",
+   "example": "Signals in a plant travel mostly along the phloem.",
+   "art": "A stem cut open showing narrow tubes."
+  },
+  {
+   "term": "Anaesthetic",
+   "meaning": "A drug that stops sensing so that a person can have an operation without pain.",
+   "example": "Ether is an anaesthetic. It also stops a touch-me-not from folding.",
+   "art": "A bottle with a label and a leaf that has not folded."
+  },
+  {
+   "term": "Nectar",
+   "meaning": "The sweet liquid in flowers that bees and birds drink.",
+   "example": "Evening primrose flowers made sweeter nectar after hearing a bee's hum.",
+   "art": "A bee at a flower with a drop of nectar."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A kind of large molecule that does most of the jobs inside cells, such as sensing light.",
+   "example": "Phototropin is a protein that senses blue light.",
+   "art": "A folded ribbon shape inside a cell."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The smallest living unit. A plant is made of many cells.",
+   "example": "A leaf is made of many thousands of cells.",
+   "art": "A box-shaped plant cell with a round centre."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "A push spread over an area.",
+   "example": "The whole living content of a cell presses on the lowest wall of the cell, which a few scientists think the cell senses.",
+   "art": "A cell with arrows pressing on its lower wall."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very small piece of something, too small to see.",
+   "example": "Charged particles of potassium rush out of the cells in a touch-me-not's joint.",
+   "art": "A joint with tiny dots leaving the cells."
+  },
+  {
+   "term": "Time",
+   "meaning": "What clocks measure. Science has no final definition of time, and a working meaning is all that we have.",
+   "example": "A tamarind keeps a day's time by a clock inside her cells.",
+   "art": "A leaf with a small clock face beside it."
+  },
+  {
+   "term": "Space",
+   "meaning": "The wide region beyond the Earth's air where the planets and stars are. Science has no final definition of space either, only working definitions.",
+   "example": "Lettuce has been grown on the International Space Station.",
+   "art": "The Earth with a bright space station above it."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Colour Window Test: which colour of light does a moong shoot bend towards?",
+   "mins": 95,
+   "days": 7,
+   "question": "Three boxes each have a window of a different colour. A cup of moong shoots stands inside each box. Which colour of light do the shoots bend towards?",
+   "predict": "Before the test, guess what each cup of shoots will look like after a day. Say why you think so.",
+   "fair_test": "All three boxes are the same, all three windows are the same size and at the same height, and all three face the same bright daylight. The only thing that differs is the window: red film, blue film or clear plastic. Every cup is grown from the same bag of moong, at the same time. Each cup holds 12 seeds, so that at least 8 shoots are left to watch, because one shoot can behave differently from the others.",
+   "results_table": [
+    "Window",
+    "Shoots in the cup",
+    "Shoots leaning clearly to the window after 24 hours",
+    "Shoots leaning clearly to the window after 48 hours",
+    "Notes and drawing"
+   ],
+   "materials": [
+    {
+     "item": "whole dry moong, about 3 tablespoons",
+     "qty": 1
+    },
+    {
+     "item": "3 small cups or katoris",
+     "qty": 3
+    },
+    {
+     "item": "cotton wool or soft kitchen tissue",
+     "qty": 1
+    },
+    {
+     "item": "3 cardboard boxes with lids, such as shoe boxes or small cartons",
+     "qty": 3
+    },
+    {
+     "item": "1 sheet of red and 1 sheet of blue transparent film, sold as cellophane or gelatin paper at stationery shops",
+     "qty": 2
+    },
+    {
+     "item": "a piece of clear plastic from a bag",
+     "qty": 1
+    },
+    {
+     "item": "scissors and sticky tape",
+     "qty": 1
+    },
+    {
+     "item": "a plate to cover the cups",
+     "qty": 1
+    },
+    {
+     "item": "a ruler, paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table at 24 hours and at 48 hours. Draw the shoots from the side in each cup, with the window on the right. Then write three sentences: what I think, what I saw, why.",
+   "context": "In this experiment you grow moong shoots in the dark and then give them light through a red, a blue or a clear window. You find out which colour of light a shoot follows, which shows that a plant senses colours and not only brightness. Plan ahead: the sprouts need about 4 days in the dark before the boxes go on the sill, so the whole test takes 7 days from the evening you soak the seeds.",
+   "safety": "A grown-up cuts the windows in the boxes with scissors. Never look at the Sun, and never point a window at the Sun.",
+   "setup": [
+    {
+     "art": "A steel bowl of moong soaking in water in the evening.",
+     "caption": "1. Day 1: soak the moong overnight."
+    },
+    {
+     "art": "Three small cups of damp cotton with sprouting moong, under a plate in a dark cupboard.",
+     "caption": "2. Days 2 to 4: sprout the moong on damp cotton in the dark, in three cups."
+    },
+    {
+     "art": "Three boxes with a small window each, one covered with red film, one with blue film and one with clear plastic.",
+     "caption": "3. Day 4: cut a matchbox-sized window in each box and cover it with the films."
+    },
+    {
+     "art": "Three boxes side by side on a bright windowsill with the windows facing outwards.",
+     "caption": "4. Day 5: put one cup in each box, close the lids and stand them side by side."
+    },
+    {
+     "art": "A child drawing shoots seen from the side, all leaning one way in one box and upright in another.",
+     "caption": "5. Days 6 and 7: open each box, draw the shoots from the side, and close the lid."
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Soak the moong in the evening."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Drain the moong and set 12 seeds on damp cotton in each of three cups. Keep them in the dark."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Rinse the seeds gently and put them back in the dark."
+    },
+    {
+     "day": 4,
+     "mins": 25,
+     "what": "Rinse the seeds. A grown-up cuts a window in each box and the films are taped on."
+    },
+    {
+     "day": 5,
+     "mins": 12,
+     "what": "Check that the shoots are 3 to 5 centimetres tall. Guess. Put a cup in each box and set the boxes on a bright windowsill."
+    },
+    {
+     "day": 6,
+     "mins": 10,
+     "what": "After 24 hours, open each box, draw the shoots and fill in the table."
+    },
+    {
+     "day": 7,
+     "mins": 18,
+     "what": "After 48 hours, open each box again, draw the shoots, fill in the table and talk about what you saw."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 10,
+     "do": "In the evening, put about 3 tablespoons of whole dry moong in a bowl. Cover the seeds with water by about two finger-widths. Leave them for 8 to 10 hours.",
+     "say": "Seeds are alive and they are asleep. What do you think wakes them? Where will the shoot come from?",
+     "kid": "Put the moong in a bowl and cover it with water. Leave it overnight.",
+     "adult": false,
+     "parent": "Plan ahead. The sprouts need about 4 days in the dark before the test, so this test runs for 7 days from the evening you soak the seeds. Use whole moong, not split dal, because split dal will not sprout. In cool weather, soak for 12 hours.",
+     "wait": "Leave the seeds in water overnight"
+    },
+    {
+     "id": "s2",
+     "mins": 15,
+     "do": "Drain the seeds. Put a layer of damp cotton wool or soft tissue in each of three cups. Press 12 seeds on to the damp cotton in each cup. Write R, B and C on the cups for red, blue and clear. Cover them with a plate and keep them in a dark cupboard or drawer.",
+     "say": "We are growing three cups from the same bag of seeds, at the same time. Why does it matter that they start alike?",
+     "kid": "Put 12 seeds on damp cotton in each of three cups. Cover and keep in the dark.",
+     "adult": false,
+     "parent": "The cotton should be damp, not dripping. Keep the cups at room temperature. If it is very cold, keep the cups in the warmest cupboard of the home. Never use heat.",
+     "wait": "Leave the cups in the dark for a day"
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Rinse each cup gently with a spoonful of water and tip out any extra water. Cover the cups and put them back in the dark.",
+     "say": "Moong shoots grown in the dark are pale. What do you think they will do when we give them light?",
+     "kid": "Rinse the seeds with a spoon of water. Put them back in the dark.",
+     "adult": false,
+     "parent": "If you forget to rinse for a day, rinse twice the next day. If any cup grows white fuzz or turns slimy, throw that cup away, wash your hands, and start again with a fresh soak. Do not taste or sniff the sprouts.",
+     "wait": "Leave the cups in the dark for another day"
+    },
+    {
+     "id": "s4",
+     "mins": 25,
+     "do": "Rinse the seeds again. Now make the three boxes. Stand a cup in a box and mark on the outside of the box the height of the middle of the shoots. A grown-up cuts a window about the size of a matchbox in one side at that height. Do the same on the other two boxes, with windows of the same size at the same height. Tape two layers of red film over one window. Tape two layers of blue film over the second. Tape a piece of clear plastic over the third. Check inside that no light leaks anywhere else.",
+     "say": "The three boxes are the same, except for the colour over the window. What do you think each box will let through?",
+     "kid": "Rinse the seeds. Mark the height of the shoots on each box. A grown-up cuts the windows. Tape on the films.",
+     "adult": true,
+     "parent": "If the shoots are still short, add a book under the cup to bring it up to window height. If the boxes leak light, tape over the gaps. Check the films by holding each up to the window. Red film should look red and blue film should look blue. Two layers keep the other colours out. If you cannot find red and blue film, use a red and a blue plastic folder or bright sweet wrappers taped in layers."
+    },
+    {
+     "id": "s5",
+     "mins": 12,
+     "do": "Look at the shoots. They should be 3 to 5 centimetres tall and standing upright. If they are shorter, rinse them and wait one or two more days. Then ask for the guess and the reason, and write both. Put one cup in each box. Close the lids. Stand the three boxes side by side on a bright windowsill or beside a bright window. The three windows must face the same way, and face out. Write the time.",
+     "say": "What will each cup look like after a day? Why do you think so?",
+     "kid": "Check that the shoots are tall. Write your guess and your reason. Put a cup in each box. Close the lids. Set the boxes by a window.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which window will the shoots lean towards, if any?",
+       "good": [
+        "Blue.",
+        "Clear, since it lets all the colours through.",
+        "Red, since red is bright."
+       ]
+      }
+     ],
+     "parent": "No lamp is needed. Do not put the boxes in hot direct sun, since the boxes can get warm and the shoots can wilt. If the boxes feel warm to the hand, move them back from the glass. Never look at the Sun through the films. Do not say who is right.",
+     "wait": "Leave the boxes closed for 24 hours"
+    },
+    {
+     "id": "s6",
+     "mins": 10,
+     "do": "After 24 hours, open one box at a time. Look at the shoots from the side. Count how many lean clearly towards the window. Draw them quickly, then close the lid again. Do the other two boxes. Write the numbers in the table.",
+     "say": "Look at the three cups. Are they the same, or different? Which window did the shoots follow?",
+     "kid": "Open one box. Count the shoots that lean to the window. Draw them. Close the lid. Do the other two boxes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The red window and the blue window looked about equally bright to you. What does that tell us about the shoots?",
+       "good": [
+        "The shoots do not respond to brightness alone.",
+        "They respond to the colour of the light."
+       ]
+      }
+     ],
+     "parent": "Usually most of the shoots behind the clear and the blue windows lean clearly towards the window, and few lean behind the red window. If the red-window shoots also lean strongly, the red film is letting blue light through, so add a third layer or use a darker red film. If none of the shoots have bent, the light is too dim, so move the boxes to a brighter sill and wait another day. If you miss the 24-hour check, check at 30 hours.",
+     "check": {
+      "t": "mcq",
+      "q": "The shoots behind the blue window leaned in and the shoots behind the red window stayed upright. What does this show?",
+      "options": [
+       "The shoots sense colour, and blue is the colour that makes them bend.",
+       "The shoots like blue paper.",
+       "Red windows are darker than blue ones."
+      ],
+      "a": 0,
+      "why": "Both windows were the same size and faced the same sky. So the colour must have made the difference. If you chose the third, remember that to your own eyes the two windows looked about equally bright."
+     }
+    },
+    {
+     "id": "s7",
+     "mins": 18,
+     "do": "After 48 hours, open each box again and look. Count the shoots that lean clearly, draw them and write the numbers. Then talk about what you saw. Write what I think, what I saw and why. Put the sprouts in the compost or plant them in a pot, and wash the cups.",
+     "say": "What do the shoots behind each window look like now? Which colour guides the bending? What do you think is sensing the light?",
+     "kid": "Open each box. Count and draw the shoots. Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "What this test cannot tell us: it shows which colour guides bending, and nothing about what the plant experiences. We only tested moong, and our films are not pure colours. What else would you test? You could try other colours such as green, or other seedlings, or turn one box round in the middle of the test.",
+     "think": "Leaves use red light to make food, but the shoot did not bend to red. Why might a plant need to sense a colour differently for different jobs?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Plant Pairs: a matching game of stimulus and response",
+   "mins": 20,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "In this matching game you turn over cards to find pairs, where each pair is something a plant senses and what the plant does in answer. You find out how many kinds of stimulus plants answer.",
+   "setup": [
+    {
+     "art": "Twenty-four cards laid face down in four rows of six on a table.",
+     "caption": "1. Make the 24 cards. Shuffle them and lay them face down in four rows of six."
+    },
+    {
+     "art": "A hand turning over two cards that show a touch cue and a fold answer.",
+     "caption": "2. On your turn, turn over two cards. If they make a pair, keep them."
+    },
+    {
+     "art": "Two players with piles of pairs and a few cards still face down.",
+     "caption": "3. Play until all cards are taken. The most pairs wins."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 cards: 12 pairs, each a cue and its answer",
+     "items": [
+      "Pair 1, the cue. Light shines on a moong shoot from the left.",
+      "Pair 1, the answer. The shoot bends towards the light.",
+      "Pair 2, the cue. A bean root lies sideways in the dark.",
+      "Pair 2, the answer. The root turns down.",
+      "Pair 3, the cue. A tendril rubs against a stick.",
+      "Pair 3, the answer. The tendril curls round the stick.",
+      "Pair 4, the cue. A leaflet of a touch-me-not is touched.",
+      "Pair 4, the answer. The leaflets fold in a second or two.",
+      "Pair 5, the cue. A fly touches two hairs of a flytrap within half a minute.",
+      "Pair 5, the answer. The trap snaps shut.",
+      "Pair 6, the cue. A caterpillar bites one leaf.",
+      "Pair 6, the answer. Leaves far from the bite make bitter chemicals.",
+      "Pair 7, the cue. A neighbour's leaves bounce far-red light on to a seedling.",
+      "Pair 7, the answer. The seedling grows taller and thinner.",
+      "Pair 8, the cue. The nights grow long after the monsoon.",
+      "Pair 8, the answer. Some old rice kinds begin to flower.",
+      "Pair 9, the cue. Dusk falls on a tamarind tree.",
+      "Pair 9, the answer. The tamarind folds their leaflets, even in a dark room.",
+      "Pair 10, the cue. The soil is damp on one side of a root.",
+      "Pair 10, the answer. The root grows towards the wet side.",
+      "Pair 11, the cue. A root meets a stone.",
+      "Pair 11, the answer. The root slides along the stone and turns down at the edge.",
+      "Pair 12, the cue. Only red light shines on a moong shoot from the side.",
+      "Pair 12, the answer. The shoot grows straight up."
+     ]
+    }
+   ],
+   "rules": [
+    "Write each cue and each answer on its own card, 24 cards in all. Give a cue and its answer the same small number in the corner of the front, so that a grown-up can check a pair. Keep the backs plain.",
+    "Shuffle the cards. Lay them face down in four rows of six.",
+    "Take turns. On your turn, turn over any two cards and read them aloud.",
+    "If a cue and its answer are a pair, say in one sentence why they belong together. If the others agree, you keep the pair and have another turn.",
+    "If they are not a pair, turn them face down again in the same places. The next player has a turn.",
+    "Pay attention to where each card is. You will need the places when the cards you saw come up again.",
+    "The game ends when all the cards have been taken. The player with the most pairs wins. If the pairs are equal, the players share the win.",
+    "Playing alone: turn over cards until you have found all 12 pairs, and count your turns. Try to beat your own count next time.",
+    "Talk about two pairs at the end. Which was the quickest response? Which was the slowest?"
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 8,
+     "do": "Write each cue and each answer on its own card, 24 cards in all. Make them the same size and plain on the back. Shuffle them and lay them face down in four rows of six.",
+     "say": "This game has twelve things a plant senses, and twelve things the plant does about them. Can you match them?",
+     "kid": "Make 24 cards. Shuffle them. Lay them face down in rows.",
+     "adult": false,
+     "parent": "Write the cue or the answer on the front of each card and the small matching number in the corner. The cue is always the thing that happens to the plant. The answer is what the plant does."
+    },
+    {
+     "id": "g1s2",
+     "mins": 10,
+     "do": "Take turns. Turn over two cards, read both aloud, and say whether they make a pair. If they do, say in one sentence why. Keep the pair and have another turn. If not, turn them face down.",
+     "say": "Do these two go together? What does the plant sense? What does the plant do in answer?",
+     "kid": "Turn over two cards. If they are a pair, say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which pair shows the plant sensing colour?",
+       "good": [
+        "Only red light from the side and the shoot growing straight up, because red does not make it bend.",
+        "Light from the left and the shoot bending, since blue makes the shoot bend."
+       ]
+      }
+     ],
+     "parent": "Responses can be fast, such as the touch-me-not folding, or slow, such as a shoot bending. Ask your child which pairs show quick movements and which show growing responses."
+    },
+    {
+     "id": "g1s3",
+     "mins": 2,
+     "do": "Count the pairs. Look at the answers in your piles. Ask which responses are quick and which are slow.",
+     "say": "Which of these responses did you find the most surprising? Why?",
+     "kid": "Count your pairs. Say which pair surprised you the most.",
+     "adult": false,
+     "parent": "In a computer run of players with a good memory, a game takes about 30 turns in all, so about 10 minutes. The pairs were chosen from the lesson, and scientists have tested every one.",
+     "think": "Which stimulus on the cards do you think a plant senses without our noticing in our own garden?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Be a plant: act out what plants sense and do",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you act out eight things a plant senses, with your own body as the plant. You find out how many different questions a plant answers at once, and which answers are quick and which are slow.",
+   "materials": [
+    {
+     "item": "an open space about two metres wide",
+     "qty": 1
+    },
+    {
+     "item": "a chair or a wall for the 'stick'",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "A parent reads eight stimuli and you act out the plant's response to each one."
+    }
+   ],
+   "record": "Draw eight small stick figures, one for each response. Mark each one 'quick' or 'slow'.",
+   "setup": [
+    {
+     "art": "A child standing in a room with her arms up as a plant and a parent reading from a list.",
+     "caption": "1. Stand like a young plant, with your feet as roots and your arms as leaves."
+    },
+    {
+     "art": "A child leaning towards a window with her arms in the same direction.",
+     "caption": "2. When the parent calls a stimulus, show what a plant does."
+    },
+    {
+     "art": "A page with eight stick figures in different positions and the words quick and slow.",
+     "caption": "3. After the eight stimuli, draw your eight responses."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 4,
+     "do": "Ask your child to stand like a young plant. Feet are the roots, the body is the stem and the arms are the leaves. Read the first four stimuli, one at a time. Light comes only from the left window: lean slowly towards it. Someone brushes your leaf: fold your hands in a second. A neighbour stands close: stretch taller and thinner. Night is coming: close your arms like leaflets.",
+     "say": "You are a young plant. Light comes only from the left. What do you do? How fast?",
+     "kid": "Stand like a plant. Do what the parent says. Show a quick or a slow movement.",
+     "adult": false,
+     "parent": "Do not tell your child the answers. If they are unsure, ask what the plant would gain from the movement. For the brush, a real touch-me-not folds in one or two seconds, so be quick. For the light, a real shoot takes hours, so be slow."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Read the next four stimuli. Your root is lying sideways: curve your arm down. A stick is close to your tendril: wrap your arm round the chair back. A caterpillar bites a leaf: send the message along your arm, then to the other arm and your back, and make a bitter face. Water is on the right in the soil: lean your roots, your feet, towards the right.",
+     "say": "What do you do when a caterpillar bites? How does the news travel to the other leaves?",
+     "kid": "Do the next four. Show how you answer each one.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which of the eight responses were quick, and which were slow?",
+       "good": [
+        "The brush, the bite and maybe the stick were quick or fast.",
+        "The light, the root and the water were slow."
+       ]
+      }
+     ],
+     "parent": "The wound signal travels at about one millimetre each second, so the whole plant gets the message within a couple of minutes. Ask your child whether the plant uses a message or a movement."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Draw eight small stick figures, one for each response, and mark each one 'quick' or 'slow'. Then ask: which responses are made by growing, and which are quick movements made by water moving?",
+     "say": "Which responses were made by growing, and which were quick movements?",
+     "kid": "Draw your eight responses. Mark each quick or slow.",
+     "adult": false,
+     "parent": "Growing responses: the lean to light, the stretch away from a neighbour, the root turning, the tendril and the root turning towards water. Quick movements: the touch-me-not fold and the dusk closing, which is a slower movement made by water in a joint. The wound signal is a chemical and electric message.",
+     "think": "Which of these eight things do you think a plant senses that people never notice?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Why a shoot bends: a paper model of one side growing faster",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you make a paper strip model of a shoot with two sides. You find out that a shoot bends towards the light when the shady side grows longer than the lit side.",
+   "materials": [
+    {
+     "item": "2 strips of paper, each 2 centimetres wide, one 20 centimetres long and one 17 centimetres long",
+     "qty": 2
+    },
+    {
+     "item": "sticky tape",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "scissors",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Cut two strips, join them at both ends and see which way the pair curves."
+    }
+   ],
+   "record": "Draw the model and write which side is the shady side, which is the lit side, and which way the shoot bends.",
+   "setup": [
+    {
+     "art": "Two paper strips side by side, one clearly longer than the other.",
+     "caption": "1. Cut two strips, one 20 centimetres and one 17 centimetres long."
+    },
+    {
+     "art": "The two strips taped together at each end, forming a curve like a bow.",
+     "caption": "2. Tape the ends together. The longer strip makes the curve bulge out."
+    },
+    {
+     "art": "An arrow showing light coming from the side of the shorter strip.",
+     "caption": "3. Label the shorter strip 'lit side' and the longer strip 'shady side'."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "A grown-up or child cuts two strips of paper 2 centimetres wide, one 20 centimetres long and one 17 centimetres long. Lay them side by side. Tape the left ends together and then the right ends together, so that the longer strip has to bulge.",
+     "say": "The two strips are the two sides of a shoot. What will happen when we tape the ends together?",
+     "kid": "Cut the two strips. Tape both ends together.",
+     "adult": true,
+     "parent": "Use scissors with a grown-up. A strip cut from the side of a sheet of printer paper is good enough. The joined strips will make a curve like a bow, with the longer strip on the outside of the curve."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Look at the curve. Write 'shady side' on the longer strip and 'lit side' on the shorter strip. Draw an arrow for light coming from the lit side. Ask which side has grown longer, and which way the shoot has bent.",
+     "say": "Which side is longer? Which way is the shoot leaning? Which side was in the shade?",
+     "kid": "Write 'shady' on the long strip and 'lit' on the short strip. Draw an arrow for the light.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which side must grow faster for the shoot to bend towards the light?",
+       "good": [
+        "The shady side, so it is longer.",
+        "Not the lit side."
+       ]
+      }
+     ],
+     "parent": "In a real shoot, more auxin gathers on the shady side and the cells there grow longer. The shoot curves towards the light because the shady side is longer. The model shows the bend, and does not show the auxin.",
+     "check": {
+      "t": "mcq",
+      "q": "A shoot bends towards a window on its left. Which side of the shoot grew faster?",
+      "options": [
+       "The right side, away from the window",
+       "The left side, facing the window",
+       "Both sides the same"
+      ],
+      "a": 0,
+      "why": "The shady side is the side away from the light, and it grows longer. The shoot curves towards the light because the long side is on the outside of the curve. The same growth on both sides would give a straight shoot."
+     }
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Hold the model up beside a real shoot, a stem or a tendril if you have one. Ask your child to say in a sentence how a shoot bends to light.",
+     "say": "How would you explain to a friend how a shoot bends to light?",
+     "kid": "Say in one sentence how a shoot bends to light. Write it under your drawing.",
+     "adult": false,
+     "parent": "Ask where the plant senses the light. In grass seedlings the sensing is at the tip, and the bending happens lower down. A messenger called auxin travels down from the tip.",
+     "think": "If the lit side grew faster, which way would the shoot bend?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "A sensing walk: ask each plant six questions",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you walk past three plants and ask each of them six questions about what it might be sensing. You find out how many things a plant is probably answering at the same time.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "three plants near your home, such as a potted plant, a roadside tree and a weed",
+     "qty": 3
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Choose three plants and fill in six rows of notes for each."
+    }
+   ],
+   "record": "A table with three plants across and six questions down. A note in each box.",
+   "setup": [
+    {
+     "art": "A child at a window with a notebook and a pot plant on the sill.",
+     "caption": "1. Choose three plants you can look at closely."
+    },
+    {
+     "art": "A table with six rows of questions and three columns for the plants.",
+     "caption": "2. Ask each plant the same six questions."
+    },
+    {
+     "art": "A page with notes and a star beside the most surprising answer.",
+     "caption": "3. Star the answer that surprised you most."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Choose three plants near you: a potted plant, a tree on the street and a weed at the edge of a path. Draw a table with the plants across and these six questions down: Where is the light coming from? Which way is she growing? Is anything touching her? Is there water near her roots? Are other plants crowding her? Has anything bitten her?",
+     "say": "What do you think each plant is sensing right now?",
+     "kid": "Choose three plants. Draw a table with six questions.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which of the six questions will be easiest to answer?",
+       "good": [
+        "Where the light comes from.",
+        "Which way she is growing."
+       ]
+      }
+     ],
+     "parent": "Keep your child back from any plant that looks thorny or that you do not know. Do not pick or pull the plants. If you see a touch-me-not, you may touch one leaf tip gently with a pencil, and not with fingers."
+    },
+    {
+     "id": "a3s2",
+     "mins": 12,
+     "do": "Look at each plant and write a short note for each question. For the light, note which way the stem or leaves lean. For touch, look for wind, a wall or a stick. For crowding, look for other plants close by. For bites, look for holes in the leaves. Where you cannot tell, write 'not sure'.",
+     "say": "Does this plant lean? Is she crowded? Does she have bite marks? What do you think she is doing about it?",
+     "kid": "Look at each plant. Write a note for each question.",
+     "adult": false,
+     "parent": "A leaning pot plant is answering light. Holes in leaves may be from insects, and the plant may be making bitter chemicals. Tall, thin plants close together may be answering their neighbours' shade."
+    },
+    {
+     "id": "a3s3",
+     "mins": 3,
+     "do": "Put a star by the most surprising answer. Ask your child what the plants might say if they could answer in words. Ask what questions the plants might be asking that we cannot see.",
+     "say": "Which answer surprised you? What else do you think each plant senses?",
+     "kid": "Put a star by the answer that surprised you most.",
+     "adult": false,
+     "parent": "A plant has no eyes or ears like ours. She has sensors for light, colour, gravity, touch and water spread through her body.",
+     "think": "If each plant senses at least fifteen kinds of thing, how many do you think you sense in one day?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Lie down and get up: a potted plant lying sideways",
+   "days": 5,
+   "mins": 50,
+   "context": "In this project you lay one potted plant sideways and keep another upright. You find out whether a plant can tell which way is up, and how long the plant takes to answer.",
+   "materials": [
+    {
+     "item": "2 young potted plants of the same kind with soft green stems, such as tulsi, coleus or a small money plant",
+     "qty": 2
+    },
+    {
+     "item": "a cloth and string to tie over the soil",
+     "qty": 1
+    },
+    {
+     "item": "a tray",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for tracing",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Trace both plants. Lay one pot on its side with the soil held in by a cloth."
+    },
+    {
+     "day": 2,
+     "mins": 8,
+     "what": "Trace both plants and note any bend."
+    },
+    {
+     "day": 3,
+     "mins": 8,
+     "what": "Trace both plants and note any bend."
+    },
+    {
+     "day": 4,
+     "mins": 8,
+     "what": "Trace both plants and note any bend."
+    },
+    {
+     "day": 5,
+     "mins": 11,
+     "what": "Trace both plants. Compare the traces and talk about what you saw."
+    }
+   ],
+   "record": "A strip of paper for each day with the plant traced on the paper. At the end, lay the strips side by side.",
+   "setup": [
+    {
+     "art": "Two potted plants, one standing and one lying on its side in a tray, with a cloth tied over the soil.",
+     "caption": "1. Choose two plants of the same kind. Lay one pot on its side in a tray."
+    },
+    {
+     "art": "A child holding a sheet behind a stem and tracing the outline with a pencil.",
+     "caption": "2. Each day, hold a sheet of paper behind the plant and trace the stem and tip."
+    },
+    {
+     "art": "Five traces lined up side by side showing a stem tip curving up in the lying plant.",
+     "caption": "3. On the last day, line up the traces and compare."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose two young potted plants of the same kind, placed side by side in a bright place. Hold a sheet of paper behind each one and trace the outline of the stem and tip with a pencil. Write the day and 'upright' or 'sideways' on each tracing. A grown-up ties a cloth over the soil of one pot, and lays that pot on its side in a tray. Leave the other pot upright.",
+     "say": "One plant will lie on her side. The other will stand. What do you think the lying plant will do? Why do you think so?",
+     "kid": "Trace each plant. Lay one pot on its side with a cloth over the soil.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which way do you think the tip of the lying plant will turn?",
+       "good": [
+        "Up, away from the floor.",
+        "I am not sure."
+       ]
+      }
+     ],
+     "parent": "A grown-up lays the pot down, because the pot is heavy and the soil can spill. Both pots must stand in the same bright place. If the upright plant also leans towards the window, that part of the lean is an answer to light and not to gravity. Compare the sideways plant with the upright one."
+    },
+    {
+     "id": "p1s2",
+     "mins": 24,
+     "do": "On days 2, 3 and 4, trace both plants again at the same time. Note whether the stem tip of the lying plant has started to curve upwards. Water the upright plant as usual. Water the lying plant by spooning a little water through the cloth, and let any extra run into the tray. Keep the cloth on the soil. If you miss a day, trace on the next day. You need at least 3 tracings.",
+     "say": "Has the tip of the lying plant begun to turn? Which way? How is that different from the upright plant?",
+     "kid": "Trace both plants. Note any bend in the lying plant.",
+     "adult": false,
+     "parent": "Usually a bend begins just below the stem tip within two to four days. It is slower in cold weather. If a day is missed, just trace on the next day. Do not turn the pot while it is lying down."
+    },
+    {
+     "id": "p1s3",
+     "mins": 11,
+     "do": "On day 5, trace both plants for the last time. Lay all the strips side by side. Look at how the tip of the lying plant has moved over the days. Ask your child how the plant could tell which way was up. Then return both pots to their upright places.",
+     "say": "How did the plant know which way is up? What do you think senses gravity?",
+     "kid": "Lay the traces side by side. Say what you notice.",
+     "adult": false,
+     "parent": "If there is no bend after 5 days, leave the pot lying for a few more days, or try again with a younger plant. A plant senses gravity with heavy starch grains that sink inside certain cells. The cells there tell the stem which way to grow. Plants without starch still respond a little, slowly and weakly.",
+     "think": "If you took the plant to the International Space Station, where things float, which way do you think the roots would grow?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Make a movement bigger: build a magnifier for a tiny plant movement",
+   "mins": 35,
+   "context": "In this design problem you build a pointer that turns a very small movement into a big one, as J. C. Bose did with his crescograph. You find out how a lever can make a tiny growth easy to see.",
+   "problem": "Build a device that turns a movement of 1 millimetre into one of at least 1 centimetre. Then a plant's tiny growth could be seen. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home, such as a ruler, straws, pencils, thread, card and tape.",
+    "Your device must work on a movement of 1 millimetre, which you make with a stack of 10 sheets of paper.",
+    "Measure how far the pointer moves each time. Do at least three tries.",
+    "Write down how many times bigger your device makes the movement."
+   ],
+   "materials": [
+    "a 30 centimetre ruler or a long stiff strip of card",
+    "a pencil and an eraser",
+    "a drinking straw and thread",
+    "10 sheets of printer paper, which is about 1 millimetre thick",
+    "tape, a small mirror and a torch (optional)",
+    "a measuring ruler with millimetres, paper and pencil"
+   ],
+   "setup": [
+    {
+     "art": "A ruler taped flat to a table at one end like a hinge, with a stack of paper under it near the taped end.",
+     "caption": "1. Tape one end of a ruler to the table so it can swing up like a hinge. Slide a stack of 10 sheets under the ruler, 2 centimetres from the taped end."
+    },
+    {
+     "art": "A drinking straw taped to the free end of the ruler as a pointer, with a card behind it marked in millimetres.",
+     "caption": "2. Tape a straw to the free end as a pointer. Hold a marked card beside it."
+    },
+    {
+     "art": "A table with three tries and a column for how many times bigger.",
+     "caption": "3. Measure how far the pointer end rises each time. Slide the stack closer to the hinge and try again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Make the simple lever. Tape one end of a 30 centimetre ruler flat to the table, so that the ruler can swing up like a door on a hinge. Tape a straw to the free end, so that the straw sticks out past the end as a pointer. Stand a card with a millimetre scale upright beside the pointer. Slide a stack of 10 sheets of printer paper, about 1 millimetre thick, under the ruler 2 centimetres from the taped end. See how far the pointer end rises.",
+     "say": "A tiny lift near the hinge. A big lift at the far end. How big do you think it will be?",
+     "kid": "Make the lever with the ruler and the straw. Slide the paper stack under the ruler near the taped end.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the far end rise more than the stack lifts the ruler?",
+       "good": [
+        "The far end is much farther from the hinge, so the same turn makes a bigger move there.",
+        "It is the same turn, but the far end covers more distance."
+       ]
+      }
+     ],
+     "parent": "The ruler's far end is about 15 times as far from the hinge as the stack is, so a 1 millimetre lift should raise the far end by about 15 millimetres. The straw on the end moves a little more. Slide the stack closer to the hinge for more. If the move is too big or too small, slide the stack."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Try the usual solutions. Slide the stack closer to the hinge and try again. Use a longer ruler. Add a long straw to make the pointer even longer. Measure the rise at the pointer's end and write how many times bigger it is than 1 millimetre. Try three times with each change.",
+     "say": "If we slide the stack closer to the hinge, will the rise at the far end get bigger or smaller?",
+     "kid": "Try a longer pointer or a different place for the stack. Measure three times each.",
+     "adult": false,
+     "parent": "The magnification is the distance from the hinge to the far end, divided by the distance from the hinge to the stack. With the far end 28 centimetres from the hinge and the stack 2 centimetres from it, that is 14 times.",
+     "check": {
+      "t": "mcq",
+      "q": "A ruler's far end is 24 centimetres from the hinge and the stack is 2 centimetres from it. How many times bigger is the rise at the far end?",
+      "options": [
+       "12 times",
+       "22 times",
+       "2 times"
+      ],
+      "a": 0,
+      "why": "The magnification is the far distance divided by the near distance. 24 ÷ 2 = 12. The sum 22 comes from taking one distance away from the other, and 2 is only the stack's distance."
+     }
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a creative solution. Chain two levers, so that the rising end of the first lever pushes up the second lever near its hinge. Or tape a small mirror to the free end of the ruler and shine a torch on the mirror. The spot of light on a far wall moves a long way for a tiny tilt. Or wrap a thread round a pencil so that the pencil turns as the thread moves. Measure how much bigger the move is.",
+     "say": "What if the first lever pushed a second lever? How much bigger would the move be?",
+     "kid": "Try two levers in a row, or a mirror and a torch.",
+     "adult": false,
+     "parent": "Two levers each 10 times bigger make a magnification of 100 times. Bose built a lever machine like this. He joined the plant's tip to a thread, then a light lever, then a second lever, and the pointer traced a line on smoked glass. A later version used a magnet and a beam of light. Make sure the torch beam is never pointed at anyone's eyes.",
+     "think": "Which design would you use to see a moong shoot grow? Why?"
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Write down your best design, how many times bigger it makes a movement, and how you measured it. Ask what you would change to get 100 times.",
+     "say": "Which of your designs made the movement biggest? What would you change next?",
+     "kid": "Write down your best design and how much bigger it made the movement.",
+     "adult": false,
+     "parent": "Bose joined a plant's tip by a thread to a light lever, and the far end of that lever moved a second lever. The result was a magnification of about 10,000 times. The instrument survives at the Bose Institute in Kolkata."
+    }
+   ],
+   "general": [
+    "A simple lever with a long arm and a short arm, with a straw pointer on the long arm.",
+    "Slide the paper stack closer to the hinge to raise the magnification.",
+    "Use a longer ruler or a longer pointer."
+   ],
+   "creative": [
+    "Chain two levers so the magnifications multiply.",
+    "Use a mirror and a torch so that a tiny tilt moves a spot of light across a room.",
+    "Wrap a thread round a pencil so that a small pull turns the pencil and its pointer."
+   ],
+   "your_turn": "Design your own device that magnifies a tiny movement. Predict how many times bigger it will make a 1 millimetre movement, test it three times, and write what you found."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "What plants sense and how they answer (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks three things. Can you pair a stimulus with a response? Can you tell growing responses from quick movements? Can you say how a shoot and a root answer light and gravity?",
+   "items": [
+    {
+     "t": "match",
+     "p": "Match each stimulus to the plant's response.",
+     "pairs": [
+      [
+       "Light from one side",
+       "The shoot bends towards it"
+      ],
+      [
+       "A touch on a touch-me-not leaf",
+       "The leaflets fold within seconds"
+      ],
+      [
+       "A caterpillar's bite",
+       "Bitter chemicals made in the leaves"
+      ],
+      [
+       "A root turned sideways",
+       "The root turns down"
+      ]
+     ],
+     "a": "as given",
+     "why": "A stimulus is a change the plant senses. The response is what the plant does in answer.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each response: is it made by growing, or is it a quick movement?",
+     "cats": [
+      "Growing response",
+      "Quick movement"
+     ],
+     "items": [
+      [
+       "A shoot bends to a window",
+       "Growing response"
+      ],
+      [
+       "A tendril coils round a stick",
+       "Growing response"
+      ],
+      [
+       "A touch-me-not folds",
+       "Quick movement"
+      ],
+      [
+       "A Venus flytrap snaps shut",
+       "Quick movement"
+      ],
+      [
+       "A root turns down",
+       "Growing response"
+      ]
+     ],
+     "a": "as given",
+     "why": "Growing responses are made by cells growing longer on one side, so the bend stays. Quick movements are made by water moving in and out of cells and can be undone.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which colour of light makes a moong shoot bend the most?",
+     "opts": [
+      "Blue",
+      "Red",
+      "Green"
+     ],
+     "a": 0,
+     "why": "Sensors called phototropins answer to blue light. Red light from one side leaves the shoot growing straight up.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A shoot bends because the sunny side grows faster than the shady side.",
+     "a": false,
+     "why": "The shady side grows faster, because more auxin gathers there. The longer side ends up on the outside of the curve, so the shoot leans to the light.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "The shady side of a shoot grows faster because more ____ gathers on that side.",
+     "a": [
+      "auxin"
+     ],
+     "why": "Auxin is a plant hormone that makes shoot cells grow longer.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A potted plant is knocked over sideways. After a few days, what does the stem tip do?",
+     "opts": [
+      "Stays sideways",
+      "Curves upwards",
+      "Curves downwards"
+     ],
+     "a": 1,
+     "why": "The stem senses gravity and grows the opposite way. Roots grow the way gravity pulls.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for a leaf that has been bitten by a caterpillar.",
+     "a": [
+      "The bite tears cells, which spill glutamate",
+      "A wave of calcium spreads from the bite",
+      "Far leaves begin to make a hormone",
+      "Far leaves make bitter chemicals"
+     ],
+     "why": "The tear sets off the wave, the wave carries the news, and the leaves far away prepare their defences.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Name three things a plant senses, and say what the plant does about each one.",
+     "a": "A good answer gives three pairs such as: light, and the shoot bends to it. Touch, and a tendril coils. Gravity, and the root grows down. A bite, and the leaves make bitter chemicals.",
+     "why": "Plants sense at least fifteen kinds of thing, each with its own sensor.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a shoot bending to a window on its left. Mark the shady side and the side that grows faster.",
+     "a": "A shoot leaning left, with an arrow of light from the left. The right side is marked as the shady side and as the side that grows faster.",
+     "why": "The side away from the light grows faster, and the shoot curves towards the light.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "When a plant bends to the light, is she deciding?",
+     "views": [
+      {
+       "who": "Plant scientists such as Stefano Mancuso and Monica Gagliano",
+       "says": "A plant weighs many signals together and chooses between responses. That is behaviour, and we can use words like sensing and deciding."
+      },
+      {
+       "who": "Plant scientists such as Lincoln Taiz",
+       "says": "These are automatic responses built in over a long history. 'Decide' is only a manner of speaking, and it may mislead."
+      }
+     ],
+     "ask": "Which view do you find stronger? What would you need to know to be sure?",
+     "a": "Answers vary. A strong answer picks a view and says what test would change their mind, such as whether the plant can choose between two signals.",
+     "why": "Scientists use these words differently, and it is an open argument.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Rice beside a bright street light flowers later than rice far from it. What do the plants sense?",
+     "opts": [
+      "The sound of passing traffic",
+      "The shape of the street light",
+      "How long the night stays dark"
+     ],
+     "a": 2,
+     "why": "Many rice kinds flower as the nights grow long, so they measure the unbroken dark. A light that shines at night can break the dark and delay flowering. Neither traffic noise nor the shape of a lamp is a signal the plant uses for this.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A Venus flytrap shuts at the first touch of one hair.",
+     "a": false,
+     "why": "The trap waits for a second touch within about half a minute. A raindrop touches once, but a walking fly touches twice.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A touch-me-not signal travels 2.5 centimetres each second along a stalk 10 centimetres long. How many seconds does it take?",
+     "a": "4",
+     "why": "10 ÷ 2.5 = 4. That is why the leaflets close one pair after another, and not all at once.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out? Direction of light, gravity, length of night, the day of the week.",
+     "a": "The day of the week, because plants do not sense it. The others are things plants really sense.",
+     "why": "Plants sense the length of night, which tells the season.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A pen dragged along paper is the best way to record a tiny leaf movement.",
+     "a": false,
+     "why": "A dragging pen slows a weak leaf and spoils the record. Bose used a vibrating pointer that only tapped.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Colours, clocks and cells (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet checks that you can explain how plants read colours, neighbours and time, and how a root and a tendril sense their world.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A seedling in full sun grows taller and thinner when a neighbour stands close. What did the seedling sense?",
+     "opts": [
+      "Far-red light bounced off the neighbour's leaves",
+      "Shade falling on her",
+      "The neighbour's roots only"
+     ],
+     "a": 0,
+     "why": "Green leaves let far-red light bounce away. A seedling reads this before any shade arrives, and grows tall to stay above.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Leaves use red light well to make food, so a shoot must bend towards red light.",
+     "a": false,
+     "why": "The sensor that makes shoots bend answers to blue light. Plants have different sensors for different jobs.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why might a plant need more than one kind of light sensor?",
+     "a": "A good answer says light has many colours and each tells something different. Blue gives the direction, red gives shade and seed waking, and ultraviolet has another job.",
+     "why": "A thale cress plant has about a dozen photoreceptors, and each answers a narrow question.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Seedlings on a spinning wheel grew roots outward. What does this show?",
+     "opts": [
+      "Light came from the centre",
+      "They sensed the outward fling as down",
+      "The wheel was warm"
+     ],
+     "a": 1,
+     "why": "The spin threw things outward, like a merry-go-round. The seedlings treated that fling as gravity.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each root part to its job.",
+     "pairs": [
+      [
+       "Root cap",
+       "Protects the tip and holds the starch grains"
+      ],
+      [
+       "Starch grain",
+       "Sinks to the lowest side of a cell"
+      ],
+      [
+       "The zone just behind the tip",
+       "Senses damp soil"
+      ],
+      [
+       "A root meeting a stone",
+       "Slides along it and turns down at the edge"
+      ]
+     ],
+     "a": "as given",
+     "why": "A root weighs many signals together: gravity, water, touch and stones.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each response by how fast it happens.",
+     "cats": [
+      "Within seconds",
+      "Within hours or days"
+     ],
+     "items": [
+      [
+       "A touch-me-not folds",
+       "Within seconds"
+      ],
+      [
+       "A flytrap snaps",
+       "Within seconds"
+      ],
+      [
+       "A shoot bends to a window",
+       "Within hours or days"
+      ],
+      [
+       "A root turns down",
+       "Within hours or days"
+      ]
+     ],
+     "a": "as given",
+     "why": "Quick movements are made by water moving. Growing responses take hours.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A wound signal moves 1 mm a second along a 3 cm stalk. How many seconds to cross?",
+     "a": "30",
+     "why": "3 centimetres is 30 millimetres. At 1 millimetre a second, that is 30 seconds.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "A touch-me-not folds in about a second or two and opens again after a few ____.",
+     "a": [
+      "minutes",
+      "minute"
+     ],
+     "why": "The cells pump the particles back in and water returns.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for a bending shoot.",
+     "a": [
+      "Light falls from one side",
+      "The tip senses the light",
+      "Auxin gathers on the shady side",
+      "Cells on the shady side grow longer",
+      "The shoot curves to the light"
+     ],
+     "why": "The tip senses, a messenger travels down, and growth does the bending.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Do plants have something like nerves?",
+     "views": [
+      {
+       "who": "Eric Brenner, Stefano Mancuso and others, in 2006",
+       "says": "Plants take in information, carry it electrically and chemically, and act on it as a whole. We should study them with the questions we ask of nervous systems."
+      },
+      {
+       "who": "Amedeo Alpi and 35 other plant scientists, in 2007",
+       "says": "Plants do not make nerve cells or the junctions between them, and do not have a brain. Borrowing those words adds confusion and no knowledge."
+      },
+      {
+       "who": "Biologists who study the earliest animals",
+       "says": "Electric signalling is far older than nerves. Nerves are one way of doing it, and plants have another."
+      }
+     ],
+     "ask": "Which view would help a young scientist the most? Why?",
+     "a": "Answers vary. A strong answer picks a view and names a gain and a cost, such as clearer questions against a risk of confusing words.",
+     "why": "The argument is about words and about how deep the likeness goes.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a tendril coil round a stick but ignore a raindrop?",
+     "opts": [
+      "A tendril cannot feel water",
+      "A tendril only coils round wood",
+      "A steady rub, not a brief tap"
+     ],
+     "a": 2,
+     "why": "How a tendril tells a rub from a tap is still not fully worked out. Darwin found that raindrops did not make a tendril coil, but a loop of thread did.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Bose's resonant recorder used a vibrating pointer that tapped smoked glass, so the leaf was not slowed by drag.",
+     "a": true,
+     "why": "The gaps between the dots also gave the time. With this he measured how long a touch-me-not waits before the first movement.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw how a calcium wave spreads from a bitten leaf along the stalk to the other leaves.",
+     "a": "A bitten leaf with a bright spot, a wave going down the stalk, and the other leaves with smaller glowing spots.",
+     "why": "A wound signal spreads from the injury to the rest of the plant.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A leaf waits about a tenth of a second before moving after a shock. Why did Bose need an instrument?",
+     "a": "A good answer says a tenth of a second is too short for the eye or a stopwatch to time. The leaf is also too weak to move a dragging pen.",
+     "why": "His instruments measured what the eye could not.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A touch-me-not folding, a flytrap snapping, a tendril coiling, tamarind leaflets closing.",
+     "a": "A tendril coiling, because it is a growing response. The others are quick movements made by water in joints or cells.",
+     "why": "A tendril grows and curls, while the others move quickly and can be undone.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Evidence, doubt and feelings (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet pushes you to weigh evidence and doubt in the story of Bose, in the touch-me-not and in the question of whether plants feel.",
+   "items": [
+    {
+     "t": "perspective",
+     "p": "Why does a touch-me-not fold when touched?",
+     "views": [
+      {
+       "who": "Many botanists",
+       "says": "Folding frightens off animals who would eat the leaves. The leaves look smaller, and the sudden movement shakes off insects."
+      },
+      {
+       "who": "Scientists who want field tests",
+       "says": "Few field studies have counted whether folding really leads to fewer bites, so the idea is unproven."
+      },
+      {
+       "who": "Other researchers",
+       "says": "Folding may shed raindrops or save water in strong wind. These ideas have not been ruled out."
+      }
+     ],
+     "ask": "Which test would you do to find out? What would you count?",
+     "a": "Answers vary. A strong answer proposes counting bites on folding plants and on plants held open, and keeping other things the same.",
+     "why": "The evidence is thinner than most books say, and several explanations remain possible.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Was Bose ignored only because he was Indian?",
+     "views": [
+      {
+       "who": "Some popular accounts of his life",
+       "says": "He worked under colonial rule, was paid less and met open prejudice, so his results were dismissed."
+      },
+      {
+       "who": "Historians such as Subrata Dasgupta",
+       "says": "There was prejudice, and there was also real scientific disagreement. A physicist entering physiology met resistance, and some of his claims went beyond his evidence."
+      },
+      {
+       "who": "Later reviewers",
+       "says": "On electric signalling he was decades ahead and was treated unfairly. On some matters he reached further than his evidence."
+      }
+     ],
+     "ask": "Which account best fits the facts? What would you want to check?",
+     "a": "Answers vary. A strong answer notes that both prejudice and real disagreements can be true at once and says which facts it would check.",
+     "why": "A claim about why a scientist was sidelined often has more than one cause.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Anaesthetics stop plants and also single cells from responding. Does this show plants feel? Give one reason for and one against.",
+     "a": "A good answer gives for: the same drugs that remove feeling in animals stop plant responses. Against: they also stop single cells and bacteria, so they do not prove feeling.",
+     "why": "Science has no instrument that detects inner experience, so neither the claim nor its denial can be tested yet.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A bite on one leaf makes a calcium wave. Far leaves start defences within minutes. What does this show?",
+     "opts": [
+      "A bite on one leaf warns the rest of the plant",
+      "Only the bitten leaf responds",
+      "Leaves defend themselves before any bite"
+     ],
+     "a": 0,
+     "why": "The wave travels at about a millimetre a second. The warning reaches far leaves in time to prepare.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A shoot grows 20 millimetres in a day (86,400 seconds). Magnified 10,000 times, how fast does the pointer move?",
+     "a": "About 2.3 millimetres per second",
+     "why": "20 ÷ 86,400 is about 0.00023 millimetres per second. Times 10,000 is about 2.3. You can see that move within seconds.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each light sensor to what it does.",
+     "pairs": [
+      [
+       "Phototropin",
+       "Makes a shoot bend towards blue light"
+      ],
+      [
+       "Phytochrome",
+       "Reads red and far-red light, for shade and seed waking"
+      ],
+      [
+       "Cryptochrome",
+       "Reads blue light for timing"
+      ],
+      [
+       "An ultraviolet sensor",
+       "Reads ultraviolet light"
+      ]
+     ],
+     "a": "as given",
+     "why": "A plant has about a dozen kinds of light sensor, each for its own narrow question.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Some scientists could not measure more auxin on the shady side in some plants. What did they suggest?",
+     "opts": [
+      "Auxin does not exist",
+      "Light also makes growth-slowing chemicals on the bright side",
+      "Shoots do not bend to light"
+     ],
+     "a": 1,
+     "why": "The auxin account has held up for most plants, but the doubt shows that science stays open.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A plant can sense things only if she has nerve cells.",
+     "a": false,
+     "why": "Plants sense light, gravity, touch and injury with sensors in their cells. A sponge is an animal without nerve cells, and the sponge senses touch too.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Some experts dismissed Bose's results without repeating them. What should a scientist do with a result that seems impossible?",
+     "a": "A good answer says to check the method, repeat the experiment, ask others to repeat it, and weigh the cost of being wrong in either direction.",
+     "why": "Repeating a test is how doubt becomes knowledge.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement by the view it supports.",
+     "cats": [
+      "Plants have something like nerves",
+      "Plants have no nerve cells and the name misleads"
+     ],
+     "items": [
+      [
+       "Plants carry electric and chemical signals and act as a whole",
+       "Plants have something like nerves"
+      ],
+      [
+       "Plants do not make nerve cells or junctions, and the nerve words do not fit",
+       "Plants have no nerve cells and the name misleads"
+      ],
+      [
+       "Study plants with the questions we ask of nervous systems",
+       "Plants have something like nerves"
+      ],
+      [
+       "Borrowing those words adds confusion and no knowledge",
+       "Plants have no nerve cells and the name misleads"
+      ]
+     ],
+     "a": "as given",
+     "why": "Both views accept that plants send signals. They differ on how deep the likeness goes.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a root growing down, meeting a stone, sliding along it and turning down again at the edge.",
+     "a": "A root going down, bending sideways along a stone, then turning down again at the stone's edge.",
+     "why": "A root weighs gravity against touch and takes a path.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why do the leaflets of a touch-me-not close in a row, pair after pair?",
+     "opts": [
+      "An electric signal runs along the stalk",
+      "Each leaflet is touched separately",
+      "The leaflets are tied together"
+     ],
+     "a": 0,
+     "why": "The signal runs along the stalk, so the nearest pair gets the message first and the far pair last.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Blue light from one side makes a shoot bend. Red light from one side leaves a shoot growing ____.",
+     "a": [
+      "straight up",
+      "upright",
+      "straight"
+     ],
+     "why": "Red light looks bright to us, but the sensor that makes a shoot bend does not answer to it.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "How could someone test whether a plant feels anything, and what part could not be tested?",
+     "a": "A good answer says we can test responses and signals, but nobody has an instrument that detects inner experience in a plant or in another person.",
+     "why": "This is the edge of what science can currently test.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A caterpillar's bite, spilled glutamate, a calcium wave, a shoot bending to a window.",
+     "a": "A shoot bending to a window, because it is a response to light. The others are steps in the wound signal.",
+     "why": "The wound signal begins with the bite and spreads by glutamate and calcium.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A touch-me-not is moved to a dark cupboard, and the leaves still close at dusk. What does this suggest?",
+   "opts": [
+    "The plant can see through the cupboard",
+    "The plant has a clock inside that keeps time",
+    "The leaves only close when touched"
+   ],
+   "a": 1,
+   "why": "De Mairan found in 1729 that a plant in the dark went on opening and closing each day. The clock runs inside every cell.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is a stimulus, not a response?",
+   "opts": [
+    "Bitter chemicals made in the leaf",
+    "A shoot leaning to a window",
+    "A caterpillar's bite"
+   ],
+   "a": 2,
+   "why": "A stimulus is a change that a plant senses. The chemicals and the lean are what the plant does about a change.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which response is made by growing, not by water moving?",
+   "opts": [
+    "A shoot bending to a window over a day",
+    "A touch-me-not folding in a second",
+    "A flytrap snapping shut"
+   ],
+   "a": 0,
+   "why": "A bend takes hours, and the bend stays. Folding and snapping are made by water rushing in and out of cells.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a touch-me-not open again but a bent shoot stays bent?",
+   "opts": [
+    "Touch-me-not leaves are made of different stuff",
+    "Shoots cannot move at all",
+    "Folding is made by water moving, and bending is made by growth"
+   ],
+   "a": 2,
+   "why": "Water can flow back, so a fold can be undone within a few minutes. Cells that have grown longer stay longer.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Red light looks as bright as blue. It shines on a moong shoot from the side. What does the shoot do?",
+   "opts": [
+    "Bend towards the red light",
+    "Grow straight up",
+    "Bend away from the red light"
+   ],
+   "a": 1,
+   "why": "Sensors for bending answer to blue light. Red does not make a shoot bend.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A foil cap on a grass seedling's tip stopped the shoot from bending. What does this suggest?",
+   "opts": [
+    "The tip senses the light",
+    "The cap was too heavy",
+    "The lower part senses the light"
+   ],
+   "a": 0,
+   "why": "A clear cap let the shoot bend, so weight was not the cause. The tip senses, and the lower part bends.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A bean root lies sideways in the dark. After a day, which way has the tip turned?",
+   "opts": [
+    "Up",
+    "Still sideways",
+    "Down"
+   ],
+   "a": 2,
+   "why": "Roots grow the way gravity pulls, with no light needed.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "How does a root cap cell tell which way is down?",
+   "opts": [
+    "Heavy starch grains sink to the lowest side of the cell",
+    "The cell senses light from above",
+    "The cell smells the deep soil"
+   ],
+   "a": 0,
+   "why": "Tilt the root and the grains settle on the new lowest side within minutes.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "What happens at the joint of a leaflet when a touch-me-not folds?",
+   "opts": [
+    "The cells grow much longer",
+    "Water leaves cells on one side, so the joint goes limp",
+    "The leaf makes bitter chemicals"
+   ],
+   "a": 1,
+   "why": "Particles rush out of the cells and water follows, so the cells go limp in about a second.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A flytrap snaps only on a second touch within half a minute. Why is that useful?",
+   "opts": [
+    "The trap is too slow to close at once",
+    "The trap cannot feel a first touch",
+    "A raindrop touches once, but a walking fly touches twice"
+   ],
+   "a": 2,
+   "why": "The trap counts touches, so it does not waste effort on a raindrop.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A caterpillar bites one leaf. What happens in leaves far away within a couple of minutes?",
+   "opts": [
+    "They get a signal and begin to switch on defences",
+    "Nothing, since only the bitten leaf responds",
+    "They fall off at once"
+   ],
+   "a": 0,
+   "why": "A wave of calcium spreads from the bite, and the far leaves make hormones and bitter chemicals.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "What spreads from a bite along a thale cress leaf as a glowing wave?",
+   "opts": [
+    "Heat from the bite",
+    "A rise in calcium inside cells",
+    "Light from outside"
+   ],
+   "a": 1,
+   "why": "The scientists bred plants whose cells glow when calcium rises. The wave moves at about a millimetre a second.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why did Bose build a crescograph?",
+   "opts": [
+    "Plants grow too fast to see",
+    "He wanted plants to grow faster",
+    "Growth is too small to see, so he magnified growth"
+   ],
+   "a": 2,
+   "why": "A moong shoot lengthens by about one four-thousandth of a millimetre each second. The instrument made it show within seconds.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Scientists agree plants carry electric signals. What is still argued?",
+   "opts": [
+    "Whether this means plants feel something",
+    "Whether plants carry any signals",
+    "Whether plants have eyes"
+   ],
+   "a": 0,
+   "why": "Plants do carry electric signals. Science has no instrument that detects inner experience in any being.",
+   "outcome": 7
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A moong shoot's growth of 0.002 millimetres moves a pointer through a lever that magnifies 10,000 times. How far does the pointer move, in millimetres and in centimetres?",
+   "answer": "20 millimetres, which is 2 centimetres.",
+   "explain": "0.002 × 10,000 = 20 millimetres. 20 millimetres ÷ 10 = 2 centimetres. A growth no eye can see now moves a pointer by a thumb's width.",
+   "math_unit": "math.multiplication.scaling.L4",
+   "how": "ch1",
+   "context": "This problem uses the magnification of Bose's crescograph, the same idea you used to make a bigger movement with a lever.",
+   "why_maths": "Multiplying a tiny number by a big one shows how a magnifier makes the unseen easy to see."
+  },
+  {
+   "problem": "Signals in an animal nerve can reach 100 metres a second. A touch-me-not signal moves about 2.5 centimetres a second. How many times faster is the nerve?",
+   "answer": "4,000 times.",
+   "explain": "100 metres is 10,000 centimetres. 10,000 ÷ 2.5 = 4,000. So the nerve is about 4,000 times faster, and yet both are electric signals.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem compares the speed of a nerve with the speed of a plant signal.",
+   "why_maths": "A ratio of two speeds shows how different two systems are, once both are in the same units."
+  },
+  {
+   "problem": "Suppose 9 of 12 shoots lean clearly behind the blue window and 3 of 12 behind the red window. Write each as a fraction in simplest form and as a percentage.",
+   "answer": "Blue: 3 out of 4, which is 75 out of every 100. Red: 1 out of 4, which is 25 out of every 100.",
+   "explain": "9 ÷ 12 = 3 ÷ 4, which is 75 out of 100. 3 ÷ 12 = 1 ÷ 4, which is 25 out of 100. Blue is three times as many as red.",
+   "math_unit": "math.fractions.decimals-and-percentages.L4",
+   "how": "e1",
+   "context": "This problem shows how to turn counts from the Colour Window Test into fractions and percentages. The numbers are an example and not a result.",
+   "why_maths": "A fraction or percentage lets you compare cups of the same size, and makes a pattern easy to see."
+  }
+ ],
+ "applications": [
+  "Gardeners and nurseries dip cuttings in rooting powder, which holds a man-made auxin. The auxin tells the cut stem to grow roots. Ask at a plant shop which cuttings they root this way.",
+  "Indoor vegetable farms light their leaves with red and blue lamps, the colours plants use and sense most. Look for a farm or a shop display with a pink-purple glow.",
+  "Bitter gourd, ridge gourd and snake gourd are grown on pandals in Indian villages. The tendrils of the plant find the wire or the bamboo and coil round it, with no tying. Look at a pandal and find a coiled tendril.",
+  "Farmers and gardeners thin out crowded seedlings of ragi, mustard and vegetables. Crowded seedlings sense their neighbours and grow tall, thin and weak, so a space between plants makes sturdier ones.",
+  "Ask a flower seller why chrysanthemums are sold in certain months. Growers can steer when the plants flower by lighting the field at night, because the plants measure unbroken dark.",
+  "The Bose Institute in Kolkata, founded in 1917, still keeps some of J. C. Bose's instruments. A visitor can see the crescograph and read about how his craftsmen built it.",
+  "Engineers have built robot roots that grow from the tip and sense water and hard objects, and soft tube robots that grow forward like a vine. Both copy what plants do."
+ ],
+ "spotted": [
+  {
+   "text": "Look at a plant on a windowsill. Notice which way the leaves and stems lean. Turn the pot round, and look again after a day or two. Notice how the plant turns back to the window.",
+   "art": "A potted plant on a sill with the leaves leaning towards the glass."
+  },
+  {
+   "text": "At dusk, look at a tamarind tree or a rain tree if you can find one. Notice whether the small leaflets have folded together. A rain tree is called 'sleepy-face tree' in Tamil.",
+   "art": "A tamarind branch at dusk with its feathery leaflets folded shut."
+  },
+  {
+   "text": "If a touch-me-not grows near you, touch one leaf tip gently with a pencil. Notice how fast the leaflets fold, and how long they take to open again. Never pick the plant, and watch out for thorns.",
+   "art": "A touch-me-not with a row of leaflets folded in sequence from the touched tip."
+  },
+  {
+   "text": "Look at a gourd or pea climbing on a fence or pandal. Find a tendril and look at where it has coiled round a wire or stem. Notice that the coil goes round and that the tendril has twisted into a spring.",
+   "art": "A bitter gourd tendril wound round a bamboo with a spring-like coil."
+  },
+  {
+   "text": "Look at a peepal or banyan seedling growing in a wall or by a pipe. Notice which way the roots go and what they do when they meet a wall, a stone or a leak.",
+   "art": "A peepal seedling on an old wall with roots following a crack."
+  },
+  {
+   "text": "Look at moong, methi or other sprouts in a bowl near a window. Notice which way the pale shoots lean, and whether the ones at the back lean more than those at the front.",
+   "art": "A bowl of sprouts on a sill with the shoots all bent towards the window."
+  }
+ ],
+ "ask_kids": [
+  "Two windows look equally bright to you, but a shoot follows only one. What might the shoot be sensing that your eyes do not tell you?",
+  "If a tamarind folds her leaves every evening, even in a dark room, what do you think keeps her time?",
+  "Think of something that is too slow, too fast or too small for you to see. How could you make it visible, as Bose did?",
+  "If you could ask a plant one question and get a true answer, what would you ask?",
+  "Which of your own senses would you most like to have a second kind of, and why?"
+ ],
+ "jokes": [
+  {
+   "j": "Why is the touch-me-not terrible at playing tag?",
+   "a": "She is out the moment anyone touches her."
+  },
+  {
+   "j": "What did the moong shoot say to the window?",
+   "a": "'I do not know what you do for a living, but I am following you.'"
+  },
+  {
+   "j": "Why did the root refuse to look up?",
+   "a": "Because it had been told that 'down' is where the action is."
+  },
+  {
+   "j": "What did the tendril say to the stick?",
+   "a": "'I am wrapped up in you.'"
+  },
+  {
+   "j": "Why was the Venus flytrap a good counter?",
+   "a": "She never did anything until the second touch."
+  },
+  {
+   "j": "Why do tamarind trees never need an alarm clock?",
+   "a": "Because they have a clock inside and a very punctual sunset."
+  },
+  {
+   "j": "What did the shoot do when the red window said 'follow me'?",
+   "a": "Nothing. She was waiting for blue."
+  },
+  {
+   "j": "Why did the plant lean away from the room?",
+   "a": "She was keen to see the outdoors."
+  },
+  {
+   "j": "What did the caterpillar say when the leaf made a bitter chemical?",
+   "a": "'That is not what I ordered!'"
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-moong",
+   "item": "A packet of whole dry moong (100 grams)",
+   "kind": "material",
+   "why": "For the Colour Window Test. About ₹15 to ₹25.",
+   "url": "https://www.amazon.in/s?k=whole+green+moong",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Any fresh whole green gram will do. Split dal will not sprout."
+  },
+  {
+   "id": "b-film",
+   "item": "One red and one blue sheet of transparent colour film, sold as cellophane or gelatin paper",
+   "kind": "material",
+   "why": "For the red and blue windows. About ₹10 to ₹20 a sheet at a stationery shop.",
+   "url": "https://www.amazon.in/s?k=cellophane+sheets+red+blue",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use coloured transparent plastic folders, or bright sweet wrappers taped in layers. Check that each looks clearly red or blue."
+  },
+  {
+   "id": "b-boxes",
+   "item": "Three cardboard boxes with lids",
+   "kind": "material",
+   "why": "For the three light boxes. Shoe boxes or grocery cartons are free from a shop.",
+   "url": "https://www.amazon.in/s?k=small+cardboard+boxes",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Cover any open box with a book or a piece of card to make a lid."
+  },
+  {
+   "id": "b-cotton",
+   "item": "Cotton wool or soft kitchen tissue",
+   "kind": "material",
+   "why": "For the damp bed of the sprouts. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=cotton+wool+roll",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A clean cloth or soft paper tissue works too."
+  },
+  {
+   "id": "b-tape",
+   "item": "Paper masking tape and clear sticky tape",
+   "kind": "material",
+   "why": "For taping the films and joining the paper strips. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=paper+masking+tape+1+inch",
+   "used_in": [
+    "e1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "A little glue and strips of paper do the same job."
+  },
+  {
+   "id": "b-straws",
+   "item": "A pack of drinking straws",
+   "kind": "material",
+   "why": "For the pointers in the lever challenge. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=paper+straws",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "A thin strip of card or a long thin stick can be the pointer."
+  },
+  {
+   "id": "b-plants",
+   "item": "Two small plants of the same kind, such as tulsi",
+   "kind": "material",
+   "why": "For the sideways plant project. About ₹20 to ₹40 each at a plant shop.",
+   "url": "https://www.amazon.in/s?k=tulsi+plant",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use any two young plants of the same kind that you already have at home."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing of the 24 cards for Plant Pairs",
+   "kind": "print",
+   "why": "One page for the 24 cards. About ₹5 to ₹10 at a print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Write the 24 cards by hand on small pieces of paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a stimulus?",
+   "a": "A change that a living being can sense."
+  },
+  {
+   "q": "Name two things a plant senses.",
+   "a": "Any two, such as light, gravity, touch, water, heat or injury."
+  },
+  {
+   "q": "True or false: a shoot bends to light because the sunny side grows faster.",
+   "a": "False. The shady side grows faster."
+  },
+  {
+   "q": "Which way does a root grow, and what senses it?",
+   "a": "Down. Heavy starch grains sinking inside root cap cells show which way is down."
+  },
+  {
+   "q": "How fast does a touch-me-not fold?",
+   "a": "In about one or two seconds."
+  },
+  {
+   "q": "Who built the crescograph, and what did it do?",
+   "a": "J. C. Bose. His crescograph magnified a plant's growth about 10,000 times and drew the growth as a line."
+  },
+  {
+   "q": "True or false: scientists have proved that plants feel pain.",
+   "a": "False. Plants carry electric signals, but science has no instrument that detects feeling in a plant or in anyone."
+  }
+ ],
+ "warm": {
+  "words": [
+   "LIGHT",
+   "SHOOT",
+   "TOUCH",
+   "ROOTS",
+   "BLUES"
+  ],
+  "quiz": [
+   [
+    "Plants sense only light.",
+    false,
+    "Plants sense light, gravity, touch, water, heat and injury."
+   ],
+   [
+    "A shoot bends because the shady side grows faster.",
+    true,
+    "More auxin gathers on the shady side."
+   ],
+   [
+    "A touch-me-not folds by growing.",
+    false,
+    "It folds by water leaving cells in a joint."
+   ],
+   [
+    "A root can sense which way is down with starch grains.",
+    true,
+    "Heavy grains sink to the lowest side of a cell."
+   ],
+   [
+    "A shoot bends to red light from one side.",
+    false,
+    "Blue light makes it bend. Red does not."
+   ],
+   [
+    "A Venus flytrap closes at the first touch.",
+    false,
+    "It waits for a second touch within about half a minute."
+   ],
+   [
+    "A bitten leaf can warn leaves far away.",
+    true,
+    "A wave of calcium spreads from the bite."
+   ],
+   [
+    "Bose built instruments to measure plant movements and growth.",
+    true,
+    "His crescograph magnified growth about 10,000 times."
+   ],
+   [
+    "Plants have nerve cells like animals.",
+    false,
+    "Plants send electric and chemical signals without using nerve cells."
+   ],
+   [
+    "A tamarind folds her leaves at dusk even in a dark room.",
+    true,
+    "A clock inside the plant keeps the time."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Light",
+     "Gravity",
+     "Touch",
+     "Sadness"
+    ],
+    "Sadness",
+    "The first three are things a plant senses. Whether a plant feels sad is an open question."
+   ],
+   [
+    [
+     "Root",
+     "Shoot",
+     "Tendril",
+     "Magnet"
+    ],
+    "Magnet",
+    "The first three are parts of a plant."
+   ],
+   [
+    [
+     "Auxin",
+     "Glutamate",
+     "Calcium",
+     "Wood"
+    ],
+    "Wood",
+    "The other three are signal molecules or ions."
+   ],
+   [
+    [
+     "Crescograph",
+     "Lever",
+     "Resonant recorder",
+     "Stove"
+    ],
+    "Stove",
+    "The first three are about Bose's instruments."
+   ],
+   [
+    [
+     "Blue",
+     "Red",
+     "Far-red",
+     "Heavy"
+    ],
+    "Heavy",
+    "The other three are colours of light."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "song": {
+  "topic_level": "sci.plants.L4",
+  "title": "Plants of India",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Phototropism Explained",
+   "channel": "Science Sauce",
+   "mins": 4,
+   "youtube": "HmHvWDeTt7Y",
+   "why": "To see how a shoot bends toward light, and why the bending happens."
+  },
+  {
+   "title": "Why Do Touch-Me-Not (Mimosa Pudica) Leaves Close When Touched?",
+   "channel": "ScienceABC II",
+   "mins": 4,
+   "youtube": "sAXh1XYG8Bg",
+   "why": "To see why a touch-me-not folds its leaves within a second of being touched."
+  },
+  {
+   "title": "Jagadish Chandra Bose | Pioneer of Wireless Science & Plant Intelligence",
+   "channel": "ParthivCore",
+   "mins": 6,
+   "youtube": "xrdfiuccvAU",
+   "why": "To hear how J. C. Bose, an Indian scientist, studied plant responses with his own instruments."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "a2",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1",
+   "a1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+{"unit": "sci.seeds-and-life-cycles.pollination.L4", "ops": [
+{"op":"set","path":"videos.0","value":{"title":"This Vibrating Bumblebee Unlocks a Flower's Hidden Treasure","channel":"Deep Look","mins":4,"youtube":"SZrTndD1H10","why":"To see a bumblebee buzz a flower so that pollen shakes loose, the way some flowers need."}},
+{"op":"set","path":"videos.1","value":{"title":"Are there really dead wasps in figs? - Carolyn Beans","channel":"TED-Ed","mins":5,"youtube":"WRfZf43dnj8","why":"To learn how a fig and its fig wasp need each other to make seeds."}},
+{"op":"set","path":"videos.2","value":{"title":"The Story of Vanilla! Edmond Albius a Black Man Invented Hand Pollination","channel":"KidsBlackHistory","mins":5,"youtube":"7N3cW24NVuc","why":"To hear how Edmond Albius, a young boy, found a way to pollinate vanilla flowers by hand."}}
+]}

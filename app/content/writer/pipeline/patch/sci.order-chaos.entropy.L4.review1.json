@@ -1,0 +1,172 @@
+{
+ "unit": "sci.order-chaos.entropy.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "The sides or back of a working fridge can feel warm. That is the heat taken from the food, plus the extra heat from running the machine."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.2.explanation",
+   "value": "In his 'Examination of Time' he argues that past, present and future cannot be found as things standing by themselves. Each has meaning only in relation to the others. On his view, time has no being of its own. It depends on the changes we measure it by."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "A black hole with the mass of the Sun would have about a hundred billion billion times the entropy of the Sun itself."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Rubber is made of long tangled molecules. Stretching straightens them, which leaves them fewer arrangements. The lost entropy comes out as heat, which you can feel by stretching a wide band quickly and touching it to the inside of your wrist. John Gough reported this in 1805, long before the reason was understood."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Every ordered thing that keeps itself going, from a flame to a forest, does so by passing entropy to its surroundings. No living being can be described fully without the flow of energy that joins that being to the Sun and to the cold night sky."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "Russell wrote that the Sun and the solar system will one day run down. He said that a sound view of life has to be built with that in mind. On this view entropy is plain statistics. The universe is running down, nothing underlies it, and whatever meaning there is must be made by living beings during the time they have."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.parent",
+   "value": "A thin white rim of tiny crystals often shows first at the edge, where the water is shallowest. The plain plate should show nothing left, or only a faint ring from minerals in the tap water. This is the control. It shows that the crystals come from the salt and not from the plate."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.3.check.q",
+   "value": "Where does the extra entropy go when neat salt crystals grow from salt water?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.5.kid",
+   "value": "Write what I think, what I saw and why. Say where the extra entropy went."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.4.parent",
+   "value": "Salt crystals are cubes, though many join in clumps. They look neat even though they formed by chance, because the tiny particles settle into a repeating pattern. If the plate is still wet, look again later and write the date. The test cannot show the tiny particles themselves. Ask: where has the extra entropy gone?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "With six coins, the row may go back to all heads within 40 rolls. That happens in about 1 run in 3, and twice in about 1 run in 8. It can only come after the row has first fallen to three heads or fewer. It is allowed and it is useful, because it shows that going back is not forbidden. If a roll is not a clear number, roll again."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.parent",
+   "value": "Both tumblers should look nearly evenly tinted. The cool one may still have a slightly darker area at the bottom. If the colour is still uneven after a day, that is allowed and you can write it down. Small currents in the water, which the heavier colour sets going, help the spreading. Jostling alone would take many days to spread a drop across a tumbler. If you move or bump the tumblers, the colour will mix faster, so keep them steady."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.do",
+   "value": "Write what I think, what I saw and why. Then say what the test cannot tell us. It shows that colour mixes by itself and is faster in warm water. It does not show why, and it cannot tell the jostling of molecules from small currents in the water. Say how the coins could help to explain it. Pour the coloured water down the sink."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The sunlight that grew the rice, the hand that drew the kolam, the ants that carried it off and the heat that rose into the morning air are stages of one flow. No stage could happen without the one before. Entropy is the measure of that flow, and it ties every ordered thing to its surroundings: nothing keeps its order alone. The lesson also showed that the direction of the flow needs no push, only a beginning. Some traditions go one step further. They say that consciousness is the ground in which the whole flow arises, the making and the unmaking alike. That is not a finding of physics, and the other view below rejects it."
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.p",
+   "value": "On the leading idea, why can you remember yesterday but not tomorrow?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In 2010 a team in Japan, led by Shoichi Toyabe and Masaki Sano, watched a tiny bead. They used what they knew of its position to make it climb. Information was turned into energy, as the theory says."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "A living being stays highly organised by taking in useful energy, such as food or sunlight. It gives out heat and waste, which raises the entropy of the surroundings."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the early 1800s most scientists thought heat was an invisible fluid that was never used up. They thought a clever enough engine might turn all of it into work. It fitted the engines of the time, which were so wasteful that nobody could see a limit. In 1824 Sadi Carnot, a French engineer in his twenties, showed that an engine works only by letting heat fall from hot to cold. He also showed that there is a best possible engine, and that even it must waste some. Few read his small book, and he died young. In 1850 Rudolf Clausius in Germany turned Carnot's insight into a law: heat does not by itself pass from cold to hot. William Thomson in Scotland soon did the same. In 1865 Clausius named the quantity that measures this 'entropy'. In 1877 Ludwig Boltzmann explained it by counting arrangements of atoms. In 1907 Paul Ehrenfest and Tatyana Ehrenfest-Afanasyeva, a Russian mathematician, invented a simple game of numbered balls moved between two boxes. It showed how reversible steps give one-way drift. The coin and die test in this lesson is their game."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Power stations, scooter engines and pressure cookers all lose some heat that cannot be used. From a step away, look at the exhaust pipe of a scooter, and never touch it. Or look at the cooling tower of a power station. Notice the waste heat leaving."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "What did the coin say after four heads in a row?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "'I am not lucky. I am just one of the sixteen!'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "What did the ant say about the scattered kolam?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "'There is no mess. That is my dinner!'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "Why will you never see a shuffled pack in the same order twice?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "There are more orders than anyone has ever dealt with!"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "How do you unmix a cup of tea?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "You do not. You drink it and start a new mix!"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "Six fair coins are tossed and land HHHHHH. A friend says the coins must be unfair. What is the best reply?",
+    "opts": [
+     "A fair coin cannot give six heads in a row",
+     "HHHHHH is as likely as any one row, so it proves nothing",
+     "Six heads means the next toss must be tails"
+    ],
+    "a": 1,
+    "why": "Each particular row of six has the same chance, 1 in 64, however neat it looks. One neat row cannot show that a coin is unfair. We look at neat rows only because we notice them.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10",
+   "value": {
+    "t": "mcq",
+    "p": "A thick rubber band is stretched fast and touched to the wrist. It feels warm. Why?",
+    "opts": [
+     "Stretching leaves the molecules fewer arrangements, so entropy leaves as heat",
+     "The air around the band is hotter",
+     "Rubber makes heat out of nothing"
+    ],
+    "a": 0,
+    "why": "Stretching straightens the long tangled molecules, which leaves them fewer arrangements. The lost entropy comes out as heat. Rubber does not make heat from nothing, and the air round it is no hotter.",
+    "outcome": 2
+   }
+  }
+ ]
+}

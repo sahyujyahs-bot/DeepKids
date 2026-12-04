@@ -1,0 +1,45 @@
+{
+ "unit": "sci.gravity.orbits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "A bean shoot grows up in a dark cupboard. How could you test whether the shoot uses gravity to find which way is up?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "The three-body problem asks how three bodies move under each other's gravity. Unlike the two-body case, it has no general exact formula. Tiny changes at the start can give very different futures."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Many people think that there is no gravity in space. Check with numbers. A newton is the unit of force. On the ground, the Earth pulls each kilogram with about 9.8 newtons. The ground is about 6,400 kilometres from the Earth's centre. The space station is only 400 kilometres higher. At that height, the pull on each kilogram is about 8.7 newtons. An astronaut whose weight is 600 newtons on the ground still has a weight of roughly 530 newtons up there. If gravity really stopped at that height, the station would fly off in a straight line and never come round again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In 1963 John Wells counted daily growth lines in fossil corals about 40 crore years old. He found roughly 400 lines to a year, so the day then was about 22 hours long."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "Computer runs by Jacques Laskar and Mickaël Gastineau in 2009 found that, in 1 run out of every 100, Mercury's orbit went wild within 500 crore years."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2.why",
+   "value": "The pull is about 0.885 of the ground value. 600 × 0.885 is close to 530 newtons."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Nothing is. For that half second you are falling, and you feel light. An astronaut in the space station is in the same state, and stays in it for months. The Moon has been in it since long before life began on Earth. Today you will find out what turns a short fall into one that never ends. The answer is sideways speed."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.18.f",
+   "value": "On the ground: seedlings in a pot laid on its side bend their shoots upward again within a day."
+  }
+ ]
+}

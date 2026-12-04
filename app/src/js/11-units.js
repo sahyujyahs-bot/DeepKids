@@ -1059,6 +1059,7 @@ function fxProgress(id) {
 async function fxOpen(id, straightIn, from) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
+  if (id === lessonLinkId()) lessonLinkDone();
   track("Unit: " + DATA.units[id].title, { unit_id: id });
   let u;
   try {

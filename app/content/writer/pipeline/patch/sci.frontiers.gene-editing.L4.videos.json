@@ -1,0 +1,38 @@
+{
+ "unit": "sci.frontiers.gene-editing.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How CRISPR lets you edit DNA",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "6tw_JVz_IEc",
+    "why": "To see how the CRISPR tool carries a guide, finds a match in the DNA and cuts it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How glow-in-the-dark jellyfish inspired a scientific revolution",
+    "channel": "Fig. 1 by University of California",
+    "mins": 4,
+    "youtube": "Z4vJ8rQCNgg",
+    "why": "To meet the glowing jellyfish protein and the scientists who turned it into a tool."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "New CRISPR-based sickle cell treatment, explained",
+    "channel": "STAT",
+    "mins": 2,
+    "youtube": "2sAGtqm3o1g",
+    "why": "To see how a patient's own cells can be edited and returned, as one new treatment for sickle cell disease."
+   }
+  }
+ ]
+}

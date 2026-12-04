@@ -1,0 +1,51 @@
+{
+ "unit": "sci.evolution.natural-selection.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "In 1848 nearly every peppered moth near Manchester, in England, was pale. Fifty years later nearly every one was dark, and today most are pale again. No moth changed colour in their own life, so what changed? In this lesson you hunt paper moths on two backgrounds and watch a group change over generations. You also learn how people tested the idea for 150 years, and how Charles Darwin and Alfred Russel Wallace both worked it out."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.0",
+   "value": "I can name the three things natural selection needs: differences between members, features passed on to young, and too many young for all to live."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "Natural selection is what happens when members of a species differ, and the differences are inherited. Some differences help their owners leave more young. Those differences become more common in each generation."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 2016 a second team studied Heliconius butterflies of South America. They reported in the same issue of the journal Nature that cortex switches the yellow wing bands on and off. So moths and butterflies use one gene for wing colour, though their family lines split more than a hundred million years ago."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Long before anyone wrote about natural selection, farmers were selecting. Each harvest, a farmer keeps seed from the plants she likes best. Over thousands of years this made new forms. Indian farmers shaped many thousands of kinds of rice: tall ones for flood fields, quick ones for short rains, scented ones for feasts. One wild plant of the sea cliffs of Europe became cabbage, cauliflower and knol khol. Darwin kept pigeons and questioned breeders for years. He reasoned that people can change a species by choosing the parents. So life and death in the wild can do the same, more slowly and with nobody choosing."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Two Barks Test the hunter usually caught the dark moths first on newspaper, and the newsprint moths first on the dark cloth. Near Liverpool, dark peppered moths fell from more than 90 in every 100 to fewer than 10 after the air was cleaned."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "A river is fished for years and only big fish are kept. Now the fish there grow up smaller. Why?",
+    "opts": [
+     "Each fish chose to stay small",
+     "Small fish were left alive and had young",
+     "The river got colder"
+    ],
+    "a": 1,
+    "why": "Keeping only the big fish leaves the small ones to have young, and size is partly inherited, so the group shifts. The change is in who had young, not in what any one fish wanted. Nothing in the story points to cold.",
+    "outcome": 5
+   }
+  }
+ ]
+}

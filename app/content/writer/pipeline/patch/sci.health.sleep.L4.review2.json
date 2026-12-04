@@ -1,0 +1,25 @@
+{
+ "unit": "sci.health.sleep.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.p",
+   "value": "A frigatebird sleeps about 40 minutes a day in flight, and 12 hours on land. How many times longer is that?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.ask.0.good.0",
+   "value": "Answers vary. A good answer names a family that holds an odd animal."
+  },
+  {
+   "op": "set",
+   "path": "story.text.26",
+   "value": "Ammini opened her mouth and shut it again. Already the school corridor was fading. The water was gone. She could remember that there had been something she needed to tell the dolphin, and not what the thing was."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "REM sleep is a stage of sleep. REM is short for rapid eye movement. In this stage the brain is very busy, the eyes dart under the lids, and most muscles cannot move."
+  }
+ ]
+}

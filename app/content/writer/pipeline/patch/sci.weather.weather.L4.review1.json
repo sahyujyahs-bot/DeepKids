@@ -1,0 +1,439 @@
+{
+ "unit": "sci.weather.weather.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A spark from a sparkler at Deepavali is at about 1,000 degrees Celsius or more. A bucket of bath water at 60 degrees can scald you badly. The spark is far hotter, but it is a tiny speck with few molecules, so it has very little heat to give. (Sparks can still burn, so never touch one.) The bucket has a huge number of molecules, all ready to pass energy to your skin. So temperature alone does not say how much heating a thing can do. You need to know how much of the thing there is as well."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.pairs.2.0",
+   "value": "A spark with almost no heat at 1,000 degrees"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "There is a limit to how much water can stay as vapour, and the limit rises quickly with temperature. In one cubic metre, which is a box one metre long, wide and high, the limit is about 9 grams of water at 10 degrees Celsius. It is about 17 grams at 20 degrees, 30 grams at 30 degrees and 51 grams at 40 degrees. So the limit grows to nearly double for every 10 degrees of heating. A weather report gives relative humidity. '50 per cent' means the air has half the vapour it could have at that temperature. At 100 per cent no more water can evaporate into it."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.why",
+   "value": "Warmer air can hold more vapour. The limit is about 9, 17, 30 and 51 grams at 10, 20, 30 and 40 degrees. It grows to nearly double for each 10 degrees of heating."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "At 30 degrees, fully humid air is lighter than dry air by about 1 or 2 parts in 100. That small difference is enough to help air rise."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "Take two boxes of air of the same size, at the same temperature and pressure. The box of humid air weighs a little less, because a water molecule is lighter than the molecules it replaces."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.who",
+   "value": "Rabindra Mehta, a scientist at NASA who has studied the swinging cricket ball since the 1980s"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "After independence, India bought most weather instruments from abroad. Anna Mani was a physicist, born in Peermade in Kerala in 1918. She led a team at the India Meteorological Department in Pune. The team designed and made about a hundred kinds of instrument in India."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "In the monsoon months, a low over the Bay of Bengal on the weather map often brings heavy rain to Odisha and Bengal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Now put the three measurements together. The Sun heats the ground, and the ground heats the humid air above it. That air rises. Higher up the pressure is lower, so the air spreads out and cools. Rising air with no cloud in it cools by about 1 degree for every 100 metres. That is faster than the 6.5 degrees per kilometre of the hill-town card, which is an average for the real sky. In the real sky, vapour turning into drops gives back heat, and some air is sinking as well. Its water vapour stays the same, so its temperature drops towards its dew point. At the height where the two meet, vapour turns into tiny drops, and a cloud begins. That is why heaped clouds on a summer afternoon have flat bottoms, all at one height. The American weather scientist James Espy worked this out in the 1830s."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Barometers in the tropics show this regular rise and fall of about 2 to 3 hectopascals. It is a tide in the atmosphere, driven mostly by the Sun heating the air high up, and it was recorded at weather stations in the tropics in the 1800s."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For nearly 2,000 years, scholars in Europe followed Aristotle. They said that air has no weight worth speaking of. They said that water rises in a pump because nature does not allow an empty space. It fitted what people saw. But well-diggers in Italy knew that no suction pump could lift water more than about 10 metres, and nobody could say why. In about 1640 CE, Gasparo Berti in Rome fixed a tall lead pipe full of water to a house wall. The water sank until it stood about 10 metres high. In 1643 Evangelista Torricelli, working with Vincenzo Viviani in Florence, tried mercury, which is much heavier. It stood only 76 centimetres high. Torricelli reasoned that the weight of the air was holding the liquid up. In 1648 Blaise Pascal asked his brother-in-law, Florin Périer, to carry such a tube up the Puy de Dôme, a hill in France. The climb from the town below was about 1,000 metres. At the top the mercury stood about 8 centimetres lower than at the bottom. There was less air above the hilltop, so it pressed less. The old idea could not explain that number."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.for",
+   "value": "In 2015 researchers in the United States reported on five tagged golden-winged warblers, which are small birds. The birds left their nesting area a day or more before a line of tornado storms arrived in 2014. The team suggested that the birds heard very low sounds from the distant storms."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "That study followed only those five birds. Large studies of human joint pain and weather have found small effects or none. A body's own sense of weather has been hard to pin down."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The air seems like nothing, the empty part of a room. This lesson shows that it has weight, speed and water, and that it presses on you with a kilogram on every fingernail. You have never been outside it for a second. The cloth could not dry without the air, and your body cannot keep its temperature without it. Some old traditions go one step further. They say that one ground, which they call consciousness, is what the air and the breather both arise from, and that every breath is that one ground exchanging itself with itself. Many scientists would not take this step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "It teaches poets to match each feeling to a landscape, a season and a time of day. The hills, the forest, the fields, the seashore and the dry land each have their own. A poem about waiting belongs to the rainy season and the evening."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Every living being must stay in balance with the air. A bee fans water in the hive. A leaf opens and closes its pores. A goose breathes thin air over the Himalayas. Each does it in their own way. Staying alive means keeping up an exchange with the air, moment by moment."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The cloth in moving air dried first. The cloth under the upturned vessel was still wet at the end, though it was the same cloth, with the same water, in the same room at the same temperature. Only the air next to it was different."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.question",
+   "value": "Three cloths are the same and hold the same water. All three lie flat on plates. One is in still air in the room, one is under an upturned steel vessel, and one is in moving air. Which cloth dries first, and why?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The three cloths are cut from the same piece of cotton and are the same size. Each gets exactly 2 teaspoons of water from the same spoon. Each lies flat on its own plate of the same kind, so each cloth shows the same side to the air. The three plates sit in the same room, about 1 metre apart and away from direct sunlight, and all start at the same moment. Only the air around the cloth changes. Cloth A is in still air in the open. Cloth B is in a small closed pocket of air under the vessel. Cloth C is in moving air, from a breeze at an open window or from gentle fanning with a folded newspaper. The covered cloth is checked just twice, because lifting the vessel lets other air in. Cloths A and C are checked every 10 minutes by touch with a clean dry fingertip, using the same four marks each time."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.results_table.1",
+   "value": "Cloth A: in still air"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "A grown-up cuts three squares of about 20 centimetres from the same old cotton cloth. Put one plate on a table in the middle of a room, away from direct sunlight. Put the second plate on the same table, about 1 metre away, ready for the vessel. Put the third plate by an open window, about 1 metre from the other two, where the air moves. Check that the vessel's mouth is wider than a cloth square."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.kid",
+   "value": "Look at the three squares. Check that they match. Put a plate on the table, a second plate about 1 metre away, and a third plate by the window."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Wet all three squares one after another with exactly 2 level teaspoons of water each. Rub the water with a fingertip so the whole square is damp. Lay cloth A flat on the first plate. Lay cloth B flat on the second plate and turn the vessel upside down over it at once. Lay cloth C flat on the third plate by the window. Write the start time. If the air by the window is dead still, fan cloth C with a folded newspaper for about one minute in every five. Fan from the side, so that no wind reaches cloth A."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.kid",
+   "value": "Wet each cloth with 2 teaspoons. Put cloth A open on a plate. Cover cloth B with the vessel. Put cloth C by the window. Write the start time."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Level means the water is flush with the rim of the spoon. Do the three cloths one straight after another so they start together. A very humid monsoon day slows all three cloths. In still air, cloth A often takes an hour or more to dry, so it may still be damp at 60 minutes. That is allowed, because only the order matters. Carry on to 90 minutes, or use thinner cloth and 1 teaspoon next time."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "At 10 minutes, touch cloth A and cloth C with a clean dry fingertip. Write 3, 2, 1 or 0 for each. Do not lift the vessel. At 20 minutes, do the same again. If your child is bored, ask them to draw what they think is in the air under the vessel."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.say",
+   "value": "Is the cloth in still air drier than the cloth in moving air yet, or the other way round? What do you think the air under the vessel looks like now?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.ask.0.q",
+   "value": "The cloth in moving air and the cloth in still air are the same size and have the same water. Why might one be drier?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "At 30 minutes, touch cloth A and cloth C and write the marks. Now lift the vessel for no more than 5 seconds. Touch cloth B and write its mark. Then put the vessel straight back. At 40 minutes touch cloth A and cloth C again."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "Expect cloth C to feel drier than cloth A at each check, and cloth B to feel wet at 30 minutes. A cool room or a humid day slows all three. Cloth A can still be damp at 40 minutes, and even at 60. That is normal. If cloth C is not drier than cloth A, the air by the window is too still. Fan it more, or move the plate nearer the window next time."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "Many families will see that cloth C dried first, cloth A was still damp or only just dry, and cloth B stayed wet. If the vessel is cool, you may see a mist or small drops on its inside. If you see none, the result still counts. The test cannot tell us how much water vapour was in each pocket of air, only that the closed pocket stopped taking water. It also cannot tell us how hot a day would feel to a body. Ask: what else could you change, for example the room, the cloth or the time of day?"
+  },
+  {
+   "op": "set",
+   "path": "buy.3.why",
+   "value": "To hang the cloth by a window in the drying diary. A packet of 12 costs about Rs 30 to 60."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.ask.0.good.1",
+   "value": "Coloured water inside would show its colour on the outside."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.parent",
+   "value": "Some children say the water 'leaks' or 'sweats through the steel'. Write that idea down and let the test check it. The water level drops too little to see, so the last step uses strong cold tea as a better test."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Stand each tumbler on its own dry tissue. Write the start time. Every 3 minutes, look closely at the outside of each tumbler and write dry, mist, tiny drops or running drops. Rub a finger down one side of the coldest tumbler to see a clear stripe."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.say",
+   "value": "Which tumbler changed first? Is the outside of the room-temperature tumbler still dry?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.check.q",
+   "value": "The ice-cold tumbler has drops on its outside, and the tumbler has no hole in it. Where did the drops come from?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "On most days the fridge-cold tumbler shows mist in a few minutes and the ice-cold one shows it sooner and heavier. The room-temperature tumbler should stay dry. On a very humid day, such as a monsoon day in Kochi, it may mist a little too, because tap water can be cooler than the air's dew point. It will still mist less than the others. On a very dry day, or in an air-conditioned room, the fridge-cold tumbler may stay dry for 15 minutes. Then carry the three tumblers into the bathroom after a grown-up has run a hot shower there for a few minutes with the door shut, and look again, because the air there holds much more vapour. If you cannot do that, use the backup, breathing gently onto the cold steel, which always shows mist because your breath is full of water vapour. The tumblers must not stand near a fan or an open window."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "Wipe one stripe of drops off the ice-cold tumbler with your finger. Stir a spoonful of strong cold tea into that tumbler. Watch the stripe mist over again, and dab the new drops with a white tissue. Then pour the water down the sink. Write what I think, what I saw and why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.say",
+   "value": "Is the white tissue brown like the tea, or still white? What would change if the day were more humid? What would we expect if the room were cold?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.kid",
+   "value": "Wipe one stripe clear. Stir a spoon of cold tea into the tumbler. Watch the stripe fog again and dab it with white tissue. Write what I think, what I saw and why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.parent",
+   "value": "The tissue stays white, so the drops are not the tea, and the water did not come through the steel. The test cannot tell us the exact dew point of the room, because we have no thermometer in the water. It does show that colder surfaces get drops sooner. Ask: what could you measure to find the temperature at which the mist starts?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.parent",
+   "value": "Hill towns are cooler because rising air spreads out as the pressure falls, not because they are farther from the Sun. Most weather apps show pressure adjusted to the sea, so the two towns may show nearly the same number. That is how the app reports it, and not a mistake. Only a station reading would show Ooty about a quarter lower. A gap that does not match the rule is a result, not a mistake. Ask what could explain it."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.19.f",
+   "value": "Leh in June. Temperature at the ground: 25 degrees. Dew point: 1 degree."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2.p",
+   "value": "Air at 20 degrees holds at most 17 grams of vapour per cubic metre. With 8.5 grams, its relative humidity is ____ per cent."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "At 30 degrees the limit is 30 grams per cubic metre. The air holds 25.5 grams. What is the relative humidity?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "Air has 9 grams of vapour per cubic metre. The limit is 9 at 10 degrees and 17 at 20. Dew point: ____ degrees."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "Why does tea at 80 degrees cool in a 25 degree room, while the room hardly warms? Use the word heat."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "Ravi dries one cloth by the window at noon, another at dusk, to test moving air. What is wrong?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "Mercury is 13.6 times as heavy as water. Air holds up 76 centimetres of it. A water barometer would stand ____ metres."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "Draw a heaped cloud with a flat bottom. Mark where vapour turns into drops. Write the rule for the base height."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.p",
+   "value": "Each cubic metre of air at 20 degrees can hold 17 grams of vapour. How many grams can 100 cubic metres hold?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.p",
+   "value": "Day A has a dew point of 28, day B of 10. Both are 30 degrees. Which has the lower cloud base?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why is the air on a hilltop so chilled out?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "It has plenty of room to spread out."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "Hang a wet cloth in an open room, and put a second wet cloth in a closed plastic bag. Notice which stays damp, and think about the little pocket of air. Take the cloth out of the bag and dry it by the end of the day."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.art",
+   "value": "A wet cloth hanging in an open room beside a closed plastic bag with a second wet cloth inside, shown in a cut-away."
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "The most heat and humidity a person can survive",
+    "Whether water boils at a lower temperature on a mountain",
+    "Whether the air has any weight at all"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Tiny drops of water, such as mist or dew",
+    "Nothing, because no water was added",
+    "Drier air, because the vapour leaves"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "Two cloths are too few for a test",
+    "The two cloths got different amounts of water",
+    "The red and white cloths cannot sit side by side"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.mins",
+   "value": 27
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials",
+   "value": [
+    {
+     "item": "steel tumblers of the same size, or similar plastic tumblers",
+     "qty": 3
+    },
+    {
+     "item": "water from the tap, left in the room for an hour",
+     "qty": 1
+    },
+    {
+     "item": "cold water that has been in the fridge for at least an hour",
+     "qty": 1
+    },
+    {
+     "item": "ice cubes, or the coldest water your fridge can give",
+     "qty": 1
+    },
+    {
+     "item": "dry tissue or paper napkins, one for each tumbler",
+     "qty": 3
+    },
+    {
+     "item": "a white tissue and a spoonful of strong cold tea, for the last step",
+     "qty": 1
+    },
+    {
+     "item": "a clock or a phone timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.mins",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials",
+   "value": [
+    {
+     "item": "an old thin cotton cloth, such as a worn handkerchief or dupatta, cut into 3 squares of about 20 centimetres each by a grown-up",
+     "qty": 3
+    },
+    {
+     "item": "a teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "a cup of tap water",
+     "qty": 1
+    },
+    {
+     "item": "3 flat plates or trays of the same kind",
+     "qty": 3
+    },
+    {
+     "item": "a large steel pot or patila with a mouth wider than the cloth, or a large plastic basin, to turn upside down over a plate",
+     "qty": 1
+    },
+    {
+     "item": "a clock or a phone timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a folded newspaper to use as a fan, only if the air by the window is completely still",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.0",
+   "value": {
+    "art": "Three plates about a metre apart, each with an equal square of cotton cloth lying flat, and a steel pot upside down beside the second plate, ready to cover it.",
+    "caption": "1. Cut or fold three equal squares of the same cloth. Set out three plates before you wet anything."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.2",
+   "value": {
+    "art": "The steel pot upside down over one plate, the open cloth on a second plate on the table, and the third cloth on a plate beside an open window.",
+    "caption": "3. Cover cloth B with the vessel. Leave cloth A open. Put cloth C where air moves. Start the clock."
+   }
+  }
+ ]
+}
