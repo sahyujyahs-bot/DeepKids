@@ -49,7 +49,21 @@ build = app_hash + data_hash[:4] + plat_hash
 
 os.makedirs(os.path.join(PUB, 'icons'), exist_ok=True)
 open(os.path.join(PUB, 'app.js'), 'w').write(script)
-open(os.path.join(PUB, 'data.json'), 'w').write(DATA)  # plain JSON: the browser reads it about three times faster than the same thing as script
+# The site host refuses any file over 25 MB and the content is now about that size, so the lesson list (`items`, the bulk)
+# goes in parts of about 6 MB (data-items-<n>.json) and data.json keeps the rest; platform.js joins them back
+for f in os.listdir(PUB):
+    if re.fullmatch(r'data-items-\d+\.json', f): os.remove(os.path.join(PUB, f))
+_d = json.loads(DATA)
+_items, _d['items'] = _d['items'], []
+_parts, _cur, _size = [], [], 0
+for it in _items:
+    _j = json.dumps(it, separators=(',', ':'), ensure_ascii=False)
+    if _cur and _size + len(_j) > 6_000_000: _parts.append(_cur); _cur, _size = [], 0
+    _cur.append(it); _size += len(_j)
+if _cur: _parts.append(_cur)
+for n, part in enumerate(_parts):
+    open(os.path.join(PUB, f'data-items-{n}.json'), 'w').write(json.dumps(part, separators=(',', ':'), ensure_ascii=False))
+open(os.path.join(PUB, 'data.json'), 'w').write(json.dumps(_d, separators=(',', ':'), ensure_ascii=False))  # plain JSON: the browser reads it about three times faster than the same thing as script
 shutil.copy(os.path.join(WEB, 'src/platform.js'), os.path.join(PUB, 'platform.js'))
 shutil.copy(os.path.join(ROOT, 'app/content/welcome.json'), os.path.join(PUB, 'welcome.json'))  # the sign-in page's slides: the same list the app uses
 shutil.copy(os.path.join(WEB, 'src/about.html'), os.path.join(PUB, 'about.html'))  # a public page that says what the app is, for search engines and people
@@ -129,7 +143,7 @@ index = f'''<!doctype html>
 <div id="dkLoading">DeepKids Gurukul is opening…</div>
 {LANDING}
 {body}
-<script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{data_hash}"</script>
+<script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{data_hash}";window.DK_ITEMPARTS={len(_parts)}</script>
 <script src="/config.js?v={build}"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
 <script src="/platform.js?v={build}"></script>
@@ -185,7 +199,7 @@ open(os.path.join(PUB, '_headers'), 'w').write('''/*
   Cache-Control: no-cache
 /app.js
   Cache-Control: public, max-age=31536000, immutable
-/data.json
+/data*.json
   Cache-Control: public, max-age=31536000, immutable
 /platform.js
   Cache-Control: public, max-age=31536000, immutable
