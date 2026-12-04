@@ -4,15 +4,17 @@ const { chromium } = require("playwright");
 const fs = require("fs"),
   path = require("path");
 const [URL, OUT] = process.argv.slice(2);
-const WRAP = (src) => `<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;700&display=swap">
+const WRAP = (
+  src,
+) => `<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;700&display=swap">
 <style>*{box-sizing:border-box}body{margin:0;width:1920px;height:1080px;background:#1E1436;overflow:hidden;font-family:Mukta,sans-serif}
-.win{position:absolute;left:269px;top:34px;width:1382px;height:900px;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 10px 40px #0009}
+.win{position:absolute;left:281px;top:28px;width:1357px;height:884px;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 10px 40px #0009}
 .bar{height:36px;background:#e9ebf2;display:flex;align-items:center;gap:8px;padding:0 14px}.bar i{width:11px;height:11px;border-radius:50%;background:#c3c8d8}
 .bar span{margin:0 auto;background:#fff;border-radius:99px;font-size:15px;padding:2px 60px;color:#646985}
-iframe{border:0;width:1280px;height:800px;transform:scale(1.0797);transform-origin:0 0;display:block}
+iframe{border:0;width:1280px;height:800px;transform:scale(1.06);transform-origin:0 0;display:block}
 #ring{position:absolute;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;border:5px solid #E8A317;box-shadow:0 0 0 10px #e8a31733;left:-100px;top:-100px;transition:left .7s ease,top .7s ease,transform .15s;pointer-events:none}
 #ring.p{transform:scale(.7)}
-#cap{position:absolute;left:260px;right:260px;bottom:46px;background:#1e1436e6;border:1px solid #ffffff22;color:#fff;border-radius:16px;padding:16px 26px;font:600 34px/1.3 Mukta;text-align:center;transition:opacity .4s}
+#cap{position:absolute;left:260px;right:260px;bottom:22px;background:#1e1436e6;border:1px solid #ffffff22;color:#fff;border-radius:16px;padding:16px 26px;font:600 34px/1.3 Mukta;text-align:center;transition:opacity .4s}
 #card{position:absolute;inset:0;background:#1E1436;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .6s}
 #card h1{font:400 96px 'Rozha One',serif;margin:0}#card p{font:600 38px Mukta;margin:0;color:#e9e4f5}#card small{font:500 26px Mukta;color:#b9b0d6}
 </style><div class="win"><div class="bar"><i></i><i></i><i></i><span>app.deepkids.in</span></div><iframe id="app" src="${src}"></iframe></div>
@@ -66,11 +68,14 @@ iframe{border:0;width:1280px;height:800px;transform:scale(1.0797);transform-orig
     await el.scrollIntoViewIfNeeded().catch(() => {});
     const bb = await el.boundingBox();
     if (!bb) return;
-    await p.evaluate(([x, y]) => {
-      const r = document.getElementById("ring");
-      r.style.left = x + "px";
-      r.style.top = y + "px";
-    }, [bb.x + bb.width / 2, bb.y + bb.height / 2]);
+    await p.evaluate(
+      ([x, y]) => {
+        const r = document.getElementById("ring");
+        r.style.left = x + "px";
+        r.style.top = y + "px";
+      },
+      [bb.x + bb.width / 2, bb.y + bb.height / 2],
+    );
     await wait(0.9);
     await p.evaluate(() => document.getElementById("ring").classList.add("p"));
     await wait(0.15);
@@ -101,7 +106,9 @@ iframe{border:0;width:1280px;height:800px;transform:scale(1.0797);transform-orig
   for (let i = 0; i < 8; i++) {
     await f.evaluate(() => {
       for (let i = 0; i < 12; i++) {
-        const c = [...document.querySelectorAll('[data-oblvl$=":3"]')].find((x) => x.getAttribute("aria-pressed") !== "true");
+        const c = [...document.querySelectorAll('[data-oblvl$=":3"]')].find(
+          (x) => x.getAttribute("aria-pressed") !== "true",
+        );
         if (!c) break;
         c.click();
       }
@@ -120,9 +127,13 @@ iframe{border:0;width:1280px;height:800px;transform:scale(1.0797);transform-orig
   await park();
   // 3. Today
   await wait(2);
-  await cap("Today is the day. The glowing item is what comes next. Tap it to start, and tap the tick when you finish.");
+  await cap(
+    "Today is the day. The glowing item is what comes next. Tap it to start, and tap the tick when you finish.",
+  );
   await wait(6);
-  await cap("Want something else? Type any topic here: volcanoes, fractions, Akbar. We write the lesson if we don't have it.");
+  await cap(
+    "Want something else? Type any topic here: volcanoes, fractions, Akbar. We write the lesson if we don't have it.",
+  );
   await tap(".findbar input", false);
   await wait(6);
   await cap("Want maths before science? Hold the dots and drag the lesson up or down.");
@@ -145,12 +156,22 @@ iframe{border:0;width:1280px;height:800px;transform:scale(1.0797);transform-orig
   await wait(2);
   await f.evaluate(() => document.querySelector(".fxpage").scrollTo(0, 200));
   await wait(5);
-  await f.evaluate(() => document.querySelector(".fxway")?.scrollIntoView({ block: "start" }));
-  await cap("You don't have to do everything. Required is the core: Learn, one experiment, one activity and the check.");
+  await f.evaluate(() => {
+    document.querySelector(".fxway")?.scrollIntoView({ block: "start" });
+    document.querySelector(".fxpage").scrollBy(0, -150);
+  });
+  await cap(
+    "You don't have to do everything. Required is the core: Learn, one experiment, one activity and the check.",
+  );
   await wait(7);
-  await cap("Recommended is the deepest thinking: Roots, Think questions and terms. Optional is for interest and mood.");
+  await cap(
+    "Recommended is the deepest thinking: Roots, Think questions and terms. Optional is for interest and mood.",
+  );
   await wait(7);
-  await f.evaluate(() => document.querySelector(".fxgroup")?.scrollIntoView({ block: "start" }));
+  await f.evaluate(() => {
+    document.querySelector(".fxgroup")?.scrollIntoView({ block: "start" });
+    document.querySelector(".fxpage").scrollBy(0, -150);
+  });
   await cap("Every part carries its tag. Doing the whole unit gives more ways to meet the same ideas.");
   await wait(7);
   await f.evaluate(() => document.querySelector('[data-fx="close"]')?.click());
