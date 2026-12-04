@@ -45,3 +45,11 @@ ul.pts { margin: 6px 0; padding-left: 22px; }
 .open { border-left: 3px solid var(--sun); padding-left: 14px; }
 .qlist { padding-left: 24px; }
 .qlist li { margin: 6px 0; }
+.lessons { list-style: none; padding-left: 0; }
+.lessons li { margin: 8px 0; }
+.chips span { display: inline-block; font-size: 13px; line-height: 1.4; background: var(--sunk); color: var(--muted); border-radius: 999px; padding: 1px 10px; margin: 3px 6px 0 0; }
+.cover { display: grid; gap: 10px; margin-top: 10px; }
+.cover .row { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 10px 14px; }
+.cover .row span { color: var(--muted); font-size: 15px; margin-left: 6px; }
+.cover .bar { height: 8px; background: var(--sunk); border-radius: 999px; overflow: hidden; margin-top: 6px; }
+.cover .bar i { display: block; height: 100%; background: var(--aqua); }
