@@ -49,13 +49,13 @@ def class_nav(current=None):
 def class_page(c, topics, plan, soon):
     path = hub_path(c)
     lessons = sum(len(us) for us in topics.values())
-    title = f'Class {c} Science for Homeschool in India: topics and lessons'
-    desc = cut(f'Class {c} science for homeschooling families in India: {lessons} lessons in {len(topics)} topics, matched to NCERT, Cambridge Primary and NIOS chapters. Preview any lesson.', 158)
+    title = f'Class {c} Science Homeschool Curriculum India: topics and lessons'
+    desc = cut(f'Class {c} science homeschool curriculum for India: {lessons} lessons in {len(topics)} topics, matched to NCERT, Cambridge Primary and NIOS chapters. Preview any lesson.', 158)
     b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › <a href="{CURRICULUM}">Curriculum</a> › Class {c} science</p>',
-         f'<h1>Class {c} science for homeschoolers in India</h1>',
+         f'<h1>Class {c} science homeschool curriculum for India</h1>',
          f'<p class="lead">{lessons} lessons. Each lesson has a story, activities, experiments and big questions to talk over, planned into days in the app. '
          f'The topics cover {covers(plan, c)}, so your child is ready for any board, with or without a textbook.</p>']
-    b.append('<section><h2>How Class %d science matches the boards</h2><p class="note">Each topic below lists the chapters it covers.</p>' % c
+    b.append('<section><h2>Class %d science curriculum: topics and the textbook chapters they cover</h2><p class="note">Each topic below lists the NCERT, Cambridge or NIOS chapters it covers.</p>' % c
              + ''.join(f'<div class="card"><h3>{esc(r["title"])}</h3>{board_lines(r)}</div>' for r in plan[str(c)] if r['boards']) + '</section>')
     b.append(f'<section class="topic"><h2>All Class {c} science lessons</h2><p class="note">Open any lesson for a free preview.</p>')
     for t, us in sorted(topics.items()):
