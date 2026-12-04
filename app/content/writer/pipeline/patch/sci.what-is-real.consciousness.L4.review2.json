@@ -1,0 +1,65 @@
+{
+ "unit": "sci.what-is-real.consciousness.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "The evidence is strong for mammals and birds and suggestive for many other animals. Where there is a realistic chance that an animal can suffer, ignoring that chance is irresponsible when deciding how to treat the animal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.2.explanation",
+   "value": "There may be a perfectly natural answer that human minds are not built to grasp, just as a dog cannot grasp arithmetic. He does not say experience is magic. He says we may be the wrong kind of animal to understand experience."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The lesson began with a hand in water and ended with the question of what a self is. In both, a thing we took to be simple and separate turned out to be a meeting. A feeling is made between a body and the world. A self is made of cells that come and go, memories that change and a crowd of other beings. Some traditions use the word consciousness for something else: the ground from which all of this arises. That is not the same as the private feeling of being aware, and the two should be kept apart. In Advaita Vedanta, for example, that ground is what everything arises from, down to the particles. The private awareness of a child or a bee is one of the forms of that ground. Most scientists do not accept that claim, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "terms.11.art",
+   "value": "A flower that looks plain to us and has a bright pattern when seen as a bee sees the flower."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.22.f",
+   "value": "What does this show? A cow calls and searches for her calf when the calf is taken away."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.30.b",
+   "value": "A sign of feeling. Changes that pain relief reverses support the view that the fish feels pain. They cannot prove it."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "Do not touch, poke, block, feed or frighten any being. If you watch a plant, watch what the plant does over five minutes and notice which way the leaves face. A touch-me-not plant may fold up if a leaf is touched very lightly with a fingertip just once. The leaves will open again after a few minutes. Do not touch it again and again. Never harm a being to test it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "Plants sense, signal and respond in remarkable ways by their own means. In their judgement, experience needs a certain level of brain organisation, so plants neither have it nor need it. They say the learning results need repeating."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.explanation",
+   "value": "Plants learn, remember and choose. These are marks of a mind in animals, and there is no good reason to rule out experience in plants just because their way of sensing and deciding is not a brain's."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.kid",
+   "value": "Left hand in the cold bowl. Right hand in the hot bowl. Wait one full minute."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.opts.0",
+   "value": "Tiny bits may have simple experience; a table is a crowd"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.opts.1",
+   "value": "Build a second ship from all the old planks"
+  }
+ ]
+}

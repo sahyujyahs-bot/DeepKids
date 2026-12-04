@@ -682,7 +682,7 @@ Stanzin thought. 'My body does not say a number,' he said. 'It says ghee.'
    Options: The most heat and humidity a person can survive / Whether water boils at a lower temperature on a mountain / Whether the air has any weight at all  
    **Answer:** The most heat and humidity a person can survive. *Why:* The other two are well tested and agreed. The limit of survivable heat and humidity depends on the person and the day, and scientists have given different numbers.
 14. (mcq) Some people say their joints ache before rain. Why do scientists not simply agree that it is true?  
-   Options: Careful studies have given mixed results / Pressure never changes before rain / Joints do not change before rain  
+   Options: Pressure never changes before rain / Careful studies have given mixed results / Joints do not change before rain  
    **Answer:** Careful studies have given mixed results. *Why:* Pressure often does fall before storms, so the idea is not silly. But the studies that checked joint pain against the weather did not agree. A claim that is not yet tested well enough stays open.
 
 ## Applications

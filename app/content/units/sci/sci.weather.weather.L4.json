@@ -2164,11 +2164,11 @@
    "t": "mcq",
    "p": "Some people say their joints ache before rain. Why do scientists not simply agree that it is true?",
    "opts": [
-    "Careful studies have given mixed results",
     "Pressure never changes before rain",
+    "Careful studies have given mixed results",
     "Joints do not change before rain"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Pressure often does fall before storms, so the idea is not silly. But the studies that checked joint pain against the weather did not agree. A claim that is not yet tested well enough stays open.",
    "outcome": 7
   }

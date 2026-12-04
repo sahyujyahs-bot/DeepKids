@@ -335,8 +335,8 @@
    "definition": "There is no agreed single reason why sleep exists. Several strong theories compete.",
    "description": "A sleeping animal cannot eat, cannot guard young and may be eaten. If sleep had no vital use, living beings without it should have won out long ago. Yet sleep has been found in nearly every animal tested with care, down to jellyfish, who have a net of nerves and no brain in a head. So sleep must do something that being awake cannot. The rival answers are below. They may all be partly right, and sleep may have begun for one reason and picked up others over hundreds of millions of years.",
    "examples": [
-    "In 2017 three students in California, Ravi Nath, Claire Bedbrook and Michael Abrams, showed that upside-down jellyfish pass the tests for sleep.",
-    "Little brown bats in laboratory studies sleep about 20 hours a day and wild elephants about 2. No theory yet explains the spread well."
+    "In 2017 a team at Caltech in California, led by the young scientists Ravi Nath, Claire Bedbrook and Michael Abrams, showed that upside-down jellyfish pass the tests for sleep.",
+    "In a warm laboratory, little brown bats slept about 20 hours a day, though less when the room was cooler. Wild elephants sleep about 2. No theory yet explains the spread well."
    ],
    "perspectives": [
     {
@@ -408,7 +408,7 @@
   {
    "claim": "Before lamps were cheap, people naturally slept in two parts, with a wakeful hour or two in the middle of the night.",
    "who": "The historian Roger Ekirch, in 2001, and the scientist Thomas Wehr, in 1992",
-   "for": "Ekirch found hundreds of mentions of a 'first sleep' and 'second sleep' in old European diaries, court records and books. Wehr kept volunteers in 14 hours of darkness each night for a month, and their sleep split into two parts.",
+   "for": "Ekirch found hundreds of mentions of a 'first sleep' and 'second sleep' in old European diaries, court records and books. Wehr kept volunteers in 14 hours of darkness each night for four weeks, and their sleep tended to split into two parts.",
    "against": "In 2015 Jerome Siegel's team tracked three groups who live without electric light: the Hadza of Tanzania, the San of Namibia and the Tsimane of Bolivia. They slept in one stretch of about six to seven hours and rarely woke for long. So two-part sleep may belong to long winter nights far from the equator, and not to all humans.",
    "status": "debated",
    "context": "A historian and a field scientist disagree about how people slept before electric light. It shows that even 'natural sleep' is hard to pin down."
@@ -1795,7 +1795,7 @@
       "Sleepers who surprised scientists. Upside-down jellyfish: has a net of nerves and no brain in a head, and still passes the tests for sleep.",
       "Sleepers who surprised scientists. Fruit fly: after a night of gentle tapping, she needs a far longer rest the next day.",
       "Sleepers who surprised scientists. Zebra finch: a songbird who replays the pattern of his song in his brain while asleep.",
-      "Sleepers who surprised scientists. Little brown bat: sleeps about 20 hours in a day, many times longer than an elephant."
+      "Sleepers who surprised scientists. Little brown bat: in a warm laboratory, sleeps about 20 hours in a day, many times longer than an elephant."
      ]
     },
     {
@@ -2782,7 +2782,7 @@
    "why_maths": "Adding a flight time and then subtracting a time-zone gap shows exactly how far apart the body clock and the clock on the wall are."
   },
   {
-   "problem": "A brown bat sleeps about 20 hours in a day, and an elephant about 2. What fraction of the day does each sleep? How many times longer does the bat sleep?",
+   "problem": "In one warm laboratory, a little brown bat slept about 20 hours in a day. A wild elephant sleeps about 2. What fraction of the day does each sleep? How many times longer does the bat sleep?",
    "answer": "The bat sleeps 5/6 of the day, and the elephant 1/12. The bat sleeps 10 times longer.",
    "explain": "20 ÷ 24 = 5/6. 2 ÷ 24 = 1/12. 20 ÷ 2 = 10.",
    "math_unit": "math.fractions.ratio-and-proportion.L4",
