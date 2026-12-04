@@ -194,7 +194,7 @@
    "concept": "A clay model tells some truths about a molecule and leaves others out",
    "status": "defined",
    "definition": "A model of a molecule shows chosen features, such as which atoms are joined and at what angles. It is not a small copy. Real atoms have no colour, bonds are not sticks, and real molecules never stop moving.",
-   "description": "Your clay water molecule is true in three ways. It has the right atoms, the right joins and nearly the right angle. It is untrue in others. Atoms have no colour. The colours are a code. It began in 1865, when the chemist August Wilhelm Hofmann built models from croquet balls: black for carbon, white for hydrogen, red for oxygen. A bond is not a stick. It is a region where shared electrons are likely to be. Atoms are not hard balls with gaps between. And a real molecule is never still. In steam, a water molecule flies at about 600 metres each second, spinning and bouncing off others, and its bonds stretch and bend all the time.",
+   "description": "Your clay water molecule is true in three ways. It has the right atoms, the right joins and nearly the right angle. It is untrue in others. Atoms have no colour. The colours are a code. It began in 1865, when the chemist August Wilhelm Hofmann built models from croquet balls: black for carbon, white for hydrogen, red for oxygen. A bond is not a stick. It is a region where shared electrons are likely to be. Atoms are not hard balls with gaps between. And a real molecule is never still. In steam, a water molecule flies at about 650 metres each second, spinning and bouncing off others, and its bonds stretch and bend all the time.",
    "examples": [
     "A ball-and-stick model shows the joins clearly. A space-filling model, with the balls pushed into one another, shows better how much room the molecule takes up. Chemists pick whichever answers their question.",
     "A formula such as H2O is also a model. It shows what is in the molecule and nothing about its shape."
@@ -268,7 +268,7 @@
     },
     {
      "who": "Alexander Rich and Francis Crick, Cambridge, 1955",
-     "explanation": "They accepted the triple helix and argued that some atoms in the Madras version sat too close together. They published a version with one hydrogen bond for every three units. For years many textbooks credited their version. Later work found extra links through water molecules, which partly supports the Madras view."
+     "explanation": "They accepted the triple helix and argued that some atoms in the Madras version sat too close together. They published a version with one hydrogen bond for every three units. For years many textbooks credited their version. Later work found extra links through water molecules, which some scientists see as partly supporting the Madras view."
     }
    ],
    "art": "Three coloured strands wound together like a coir rope, with a magnified inset showing the atoms of each strand.",
@@ -362,7 +362,7 @@
    "concept": "Molecules in space, and the argument over where the Earth's water came from",
    "status": "debated",
    "definition": "More than 300 kinds of molecule have been detected in space, including water. Scientists disagree about how the Earth got its water.",
-   "description": "Molecules are not only an Earthly thing. In the cold clouds of gas and dust between the stars, astronomers have detected more than 300 kinds, including water, alcohol and simple sugars. They find them by the radio waves each molecule gives out as it spins. In 2009, instruments on India's Chandrayaan-1 spacecraft found signs of water molecules on the Moon. So where did the Earth's oceans come from? The young Earth formed hot, close to the Sun, where water could hardly gather. One view holds that icy bodies from farther out brought the water later. Another holds that the rock which built the Earth already had enough water locked inside.",
+   "description": "Molecules are not only an Earthly thing. In the cold clouds of gas and dust between the stars, astronomers have detected more than 300 kinds, including water, alcohol and simple sugars. They find them by the radio waves each molecule gives out as it spins. In 2009, instruments on India's Chandrayaan-1 spacecraft, among them NASA's Moon Mineralogy Mapper, found signs of water molecules on the Moon. So where did the Earth's oceans come from? The young Earth formed hot, close to the Sun, where water could hardly gather. One view holds that icy bodies from farther out brought the water later. Another holds that the rock which built the Earth already had enough water locked inside.",
    "examples": [
     "Glycine, the smallest amino acid, was detected in the gas around a comet by the Rosetta spacecraft in 2016.",
     "Some of the water molecules in your tumbler are older than the Sun. They formed in the cloud from which the Solar System was made."
@@ -630,38 +630,8 @@
   "note": "Deep fields only. The cards assume two hands-on parts in the core path. The main investigation counts how many drops a clean coin holds before the dome spills, for plain water and for water with a little dish soap, three tries each, with cooking oil as an optional third liquid. Plain water reliably holds far more drops than soapy water on any coin, though the exact counts change with the coin and the dropper, so the later writer should compare within one family's results and not give target numbers. The coin must be rinsed and dried between liquids, since a trace of soap spoils the plain-water run. The second part is the clay build, with dough or clay balls in three colours and toothpicks or broom-stick pieces. The deep truth rests on building the two molecules of 2 carbons, 6 hydrogens and 1 oxygen, so that build must be in the core path. Small balls and toothpicks need care near under-fives. The candle and steel plate example needs a grown-up. The rubbed-comb water stream fails in humid weather and is given only as an example. Numbers checked by hand: one drop of 0.05 gram is 0.05 ÷ 18 × 6.02 × 10 to the power 23 = 1.7 × 10 to the power 21 molecules. A 250 millilitre tumbler holds about 8.4 × 10 to the power 24 molecules, and the oceans hold about 5.3 × 10 to the power 21 tumblers, a ratio of about 1,500. A teaspoon of 5 cubic centimetres over half an acre, about 2 crore square centimetres, gives 2.5 millionths of a millimetre. 20 crore = 200 million.",
   "main_investigation": "Drops on a Coin: count how many drops of plain water and of soapy water a coin can hold before the dome spills, then explain the difference with clay models of water and of a soap molecule.",
   "verify": [
-   "Water molecule about a third of a millionth of a millimetre across. Bond angle about 104 degrees.",
-   "Hydrogen sulphide boils at about 60 degrees below zero Celsius.",
-   "Hydrogen bonds in liquid water last about a millionth of a millionth of a second.",
-   "Ice takes up about one tenth more room than the water that froze. Water is densest at about 4 degrees Celsius.",
-   "Air is about 78 per cent nitrogen, 21 per cent oxygen and about 1 per cent argon.",
-   "Ethanol boils at 78 degrees Celsius and dimethyl ether at about 24 degrees below zero. Dimethyl ether is used as a spray-can propellant.",
-   "Carvone: one mirror form smells of spearmint, the other of caraway. Pasteur's 1848 sorting of crystals by hand.",
-   "Murchison meteorite, 1969, and a small excess of left-handed amino acids.",
-   "Hofmann's croquet-ball models of 1865 and his colours.",
-   "Water molecules in steam move at about 600 metres each second.",
-   "Coulson's remark that a chemical bond is not a real thing (paraphrased).",
-   "More than 20 crore substances on record.",
-   "Asima Chatterjee: first woman Doctor of Science from an Indian university, 1944.",
-   "Haemoglobin has more than 9,000 atoms. DNA of the largest human chromosome is about 8 centimetres long.",
-   "Ramachandran and Kartha 1954 and 1955, Rich and Crick 1955, and later support from water-mediated links. Collagen as a quarter to a third of body protein.",
-   "About 400 kinds of smell sensor in people, about twice as many in dogs, about 2,000 genes in African elephants. Buck and Axel 1991.",
-   "Ethylene ripening. Airborne warning molecules between plants.",
-   "Braggs 1913. Lonsdale 1929. Hodgkin: penicillin, vitamin B12, and insulin after about 35 years. Franklin and Gosling's 1952 picture shown to Watson without her knowledge. She died in 1958.",
-   "Zurich 2009 image of a five-ring molecule.",
-   "Dalton's HO in 1808. Avogadro 1811. Cannizzaro at Karlsruhe 1860 and the 'scales fell from my eyes' remark (Lothar Meyer). Einstein 1905, Perrin 1908, Ostwald's change of mind.",
    "Prashastapada's date (about the 6th century CE) and the dvyanuka. Tattvartha Sutra on smooth and rough qualities.",
-   "Dirac 1929 and Anderson 1972 (paraphrased).",
-   "More than 300 molecules detected in space. Chandrayaan-1 and water on the Moon, 2009. Rosetta and glycine, 2016. Piani 2020.",
-   "Nicholson and Carlisle 1800. A litre of water gives about 1,700 litres of steam. About 99 of every 100 molecules in the body are water.",
-   "Benveniste 1988 and the journal's investigation. Polywater and Deryagin's withdrawal.",
-   "Turin 1996 and Dyson, and the fruit fly and human tests.",
-   "Agnes Pockels: Brunswick, about 1880 onward, tin trough, button balance, 1891 letter to Rayleigh printed in Nature.",
-   "Franklin's teaspoon of oil on a London pond calming about half an acre.",
-   "LVM3 upper stage burns hydrogen and oxygen.",
-   "Cavendish 1781, Lavoisier 1783, Gay-Lussac's two-to-one volumes.",
-   "Milinda Panha chariot dialogue. Tirukkural's chapter on rain (paraphrased).",
-   "Structures of smell sensors with a molecule in place first seen from 2021."
+   "Milinda Panha chariot dialogue. Tirukkural's chapter on rain (paraphrased)."
   ],
   "flashcard_words": [
    "atom",

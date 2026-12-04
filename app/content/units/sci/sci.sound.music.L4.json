@@ -28,7 +28,7 @@
    "definition": "A note is a sound made by a steady, regular vibration. Its frequency is the number of vibrations in one second, measured in hertz. A higher frequency is heard as a higher pitch.",
    "description": "A vibration is a quick movement to and fro. When a thing vibrates in a steady, regular way, we hear a note with a clear pitch. That means we can say how high or low it is. When it shakes in an irregular way, as a dropped steel plate does, we hear noise. The number of vibrations in each second is called the frequency. It is counted in hertz. A string that goes to and fro 240 times in a second has a frequency of 240 hertz. Make it vibrate faster and the pitch rises. People can hear from about 20 hertz up to about 20,000 hertz when they are young.",
    "examples": [
-    "A grown woman's speaking voice vibrates roughly 200 times each second, a grown man's roughly 120 and a child's roughly 300.",
+    "A grown woman's speaking voice vibrates roughly 200 times each second, a grown man's roughly 120 and a child's roughly 250 to 300.",
     "A mosquito's whine is the pitch of her wings, which beat several hundred times each second."
    ],
    "perspectives": [],
@@ -158,7 +158,7 @@
    "concept": "Your mouth shapes one note into 'aa', 'oo' and 'mm' by choosing which overtones get through",
    "status": "defined",
    "definition": "The voice box makes a buzz rich in overtones. The throat, mouth and nose strengthen some overtones and weaken others. Each vowel is a different pattern of strengthened overtones.",
-   "description": "Two small folds in your voice box vibrate when you sing. They make a buzz with a long ladder of overtones. That buzz then passes through your throat and mouth. Open your mouth wide for 'aa', and the space strengthens overtones in the range of 700 to 1,000 hertz. Round your lips for 'oo', and the strong region drops to near 300 hertz. Close your lips for 'mm', and the sound must leave through the nose, which lets mostly the low part through. The note from your throat did not change. The sacred syllable Om is often sounded as A, U, M. Sung on one note, it moves from the most open mouth shape to the closed one.",
+   "description": "Two small folds in your voice box vibrate when you sing. They make a buzz with a long ladder of overtones. That buzz then passes through your throat and mouth. Open your mouth wide for 'aa', and the space strengthens overtones in the range of 700 to 900 hertz. Round your lips for 'oo', and the strong region drops to near 300 hertz. Close your lips for 'mm', and the sound must leave through the nose, which lets mostly the low part through. The note from your throat did not change. The sacred syllable Om is often sounded as A, U, M. Sung on one note, it moves from the most open mouth shape to the closed one.",
    "examples": [
     "Throat singers of Tuva and Mongolia shape the mouth so finely that one overtone rings out as a separate whistle above the low note.",
     "A baby's babbling moves through 'aa', 'oo' and 'mm' sounds early, because these need only the jaw and lips."
@@ -249,9 +249,9 @@
    "concept": "The black patch on a mridangam makes the drum sing a clear note",
    "status": "defined",
    "definition": "The mridangam and the tabla have a patch of dense paste at the centre of the skin. The extra weight shifts the skin's vibration patterns so that their frequencies become simple multiples, as on a string.",
-   "description": "Most drums give a thud, because their vibration patterns do not fit together. The mridangam is different. On its right-hand skin is a black circle, built up in thin layers from a paste of cooked rice and fine stone powder. The patch loads the middle of the skin with weight. That shifts the skin's vibration patterns until their frequencies stand close to 1, 2, 3, 4 and 5 times the lowest. So the drum sounds a real note, and the player tunes it to the singer's sa. C. V. Raman measured this in 1920 and again in 1934. The method itself is far older. Generations of makers arrived at it by hand and ear.",
+   "description": "Most drums give a thud, because their vibration patterns do not fit together. The mridangam is different. On its right-hand skin is a black circle. It is built up in thin layers from a paste of cooked rice and a fine black powder of ground stone or iron ore. The patch loads the middle of the skin with weight. That shifts the skin's vibration patterns until their frequencies stand close to 1, 2, 3, 4 and 5 times the lowest. So the drum sounds a real note, and the player tunes it to the singer's sa. C. V. Raman measured this in 1920 and again in 1934. The method itself is far older. Generations of makers arrived at it by hand and ear.",
    "examples": [
-    "Many of the families who make mridangams in Tamil Nadu are Dalit Christians. For a long time, concert notes named the player and never the maker. T. M. Krishna's book of 2020 records the makers' names and methods.",
+    "Many of the families who make mridangams in Tamil Nadu are Dalit Christians. For a long time, concert notes named the player and never the maker. T. M. Krishna's book of 2020 tells the makers' history.",
     "The tabla's patch is made in a similar way and has the same effect."
    ],
    "perspectives": [],
@@ -280,7 +280,7 @@
    "description": "Go up from sa by the ratio 2 to 3, again and again, twelve times. You pass through twelve different notes and arrive very near a sa. But not exactly on it. One and a half multiplied by itself twelve times is close to 129.7. Seven octaves is 2 multiplied by itself seven times, which is 128. The two do not match, and no trick can make them. Every tuning must hide the gap somewhere. In 1584 the Ming prince Zhu Zaiyu worked out twelve exactly equal steps, each a little impure. Pianos, guitars and harmoniums use that. A singer with a tambura keeps pa at the exact 2 to 3.",
    "examples": [
     "With sa at 240 hertz, the exact pa is 360 hertz. On a harmonium it is close to 359.6. The exact ga used in many ragas is 300. On a harmonium it is close to 302.4.",
-    "All India Radio kept the harmonium out of its classical broadcasts from 1940 to 1971. One reason was that its fixed, equal steps cannot glide or match the drone exactly."
+    "All India Radio kept the harmonium out of its classical broadcasts from 1940 for about thirty years. One reason was that its fixed, equal steps cannot glide or match the drone exactly."
    ],
    "perspectives": [
     {
@@ -425,7 +425,7 @@
   },
   {
    "text": "Sound can be felt through the body as well as heard through the ears.",
-   "evidence": "The percussionist Evelyn Glennie has been deaf since childhood. She often plays barefoot, to feel the vibrations of the drums and the floor through her feet and body. Brain studies have found that touch from vibration can switch on parts of the brain that other people use for hearing."
+   "evidence": "The percussionist Evelyn Glennie has been deaf since childhood. She often plays barefoot, to feel the vibrations of the drums and the floor through her feet and body. Brain studies of deaf people suggest that touch from vibration can switch on parts of the brain that other people use for hearing."
   }
  ],
  "challenging": [
@@ -664,33 +664,11 @@
   "note": "Deep fields only. The cards assume a main investigation with one long rubber band or strong thread stretched along a 30 cm ruler over two pencils, and a third pencil slid underneath as a movable bridge, to find where upper sa, pa and ma sit. A child matches by singing sa, pa and upper sa against the plucked part, so a grown-up or a free drone app helps. The later writer should give a backup where the child marks 'sounds like the same note, higher' only. The light-touch harmonic in the overtone card works on a real string instrument and usually not on a rubber band, so it is given as an example and not as a home step. The deep truth also leans on the short 'aa, oo, mm on one note' activity from the intro. Numbers checked by hand: 240 × 2 = 480, 240 × 3 ÷ 2 = 360, 240 × 4 ÷ 3 = 320, 240 × 5 ÷ 4 = 300. 1.5 to the power 12 = 129.75 and 2 to the power 7 = 128, ratio about 1.0136, or one part in 74. Equal-tempered fifth 240 × 1.4983 = 359.6, third 240 × 1.26 = 302.4.",
   "main_investigation": "Half the String: stretch one rubber band along a ruler over two pencils, slide a third pencil under it, and measure where the plucked part gives upper sa, pa and ma.",
   "verify": [
-   "Typical speaking frequencies: women about 200 hertz, men about 120, children about 300.",
-   "Round-skin overtone ratios 1.59 and 2.14.",
-   "Rhesus monkey octave study (Wright and others, 2000).",
    "Natya Shastra date range, the 22 srutis and the two-veena demonstration.",
    "Lüshi Chunqiu, about 239 BCE, and the rule of cutting pipes by thirds.",
-   "The Pythagoras hammer story comes from Nicomachus, about 100 CE, and Vincenzo Galilei's 1589 test.",
-   "Mersenne 1636 and Sauveur 1701 on overtones.",
-   "Vowel regions of about 700 to 1,000 hertz for 'aa' and about 300 for 'oo'. Gunnar Fant, 1960.",
-   "Bernardi 2001: about six breaths a minute for both mantra and rosary.",
-   "Humming raises nasal nitric oxide (Weitzberg and Lundberg, 2002).",
-   "The viral 'NASA recorded the Sun chanting Om' claim is false, and solar oscillations are sped up many thousands of times to be heard.",
-   "A = 440 hertz agreed at an international meeting in 1939.",
-   "Raman's 1921 work on the tambura and veena bridge, and 1920 and 1934 work on the mridangam and tabla.",
-   "Mridangam patch made of cooked rice and fine stone powder. Many makers are Dalit Christians, as recorded in T. M. Krishna's 2020 book.",
-   "Zhu Zaiyu, 1584, and Simon Stevin on equal temperament.",
-   "All India Radio's harmonium ban from 1940 to 1971.",
    "Sangita Ratnakara is 13th century CE and discusses struck and unstruck sound.",
-   "Jairazbhoy and Stone, 1963. Venkatamakhin's 72 melakartas in the 17th century. Alain Daniélou's ratio lists.",
-   "Balkwill and Thompson, 1999: joy and sadness recognised, peace less well.",
-   "McDermott 2016 and the Tsimane'.",
-   "Bulgarian close-interval singing and paired gamelan tuning.",
-   "Hermit thrush (2014) and humpback song spread (2011).",
-   "Musical columns at the Vittala temple, Hampi (16th century) and Nellaiappar temple, Tirunelveli. Tapping at Hampi is now barred.",
-   "Vulture-bone flute from Hohle Fels, about 40,000 years old. Jiahu crane-bone flutes about 8,000 years old.",
-   "Speed of sound 331 metres per second at 0 degrees Celsius and about 349 at 30.",
-   "Békésy's work on the inner ear. The missing lowest vibration effect.",
-   "Mandukya Upanishad's reading of A, U, M and the fourth. Rumi's reed flute opening."
+   "Mandukya Upanishad's reading of A, U, M and the fourth. Rumi's reed flute opening.",
+   "Jairazbhoy and Stone 1963 (confirmed in print). Venkatamakhin's 72 melakartas (17th century) and Alain Daniélou's ratio lists: for a reader of Indian music history."
   ],
   "flashcard_words": [
    "vibration",
@@ -2107,7 +2085,7 @@
       "A child's voice",
       "A mosquito's whine"
      ],
-     "why": "Usual speaking pitches are roughly 120, 200 and 300 hertz. A mosquito's wings beat several hundred times each second.",
+     "why": "Usual speaking pitches are roughly 120, 200 and 250 to 300 hertz. A mosquito's wings beat several hundred times each second.",
      "outcome": 0
     },
     {
@@ -2490,7 +2468,7 @@
      "t": "draw",
      "p": "Draw the mouth shape for 'aa', 'oo' and 'mm'. Write which gets through: higher or lower overtones.",
      "a": "Three faces: wide open, rounded and closed, each with a note on which overtones are strengthened.",
-     "why": "Wide 'aa' strengthens overtones near 700 to 1,000 hertz. Round 'oo' strengthens overtones near 300 hertz. At 'mm' mostly the low part gets through the nose.",
+     "why": "Wide 'aa' strengthens overtones near 700 to 900 hertz. Round 'oo' strengthens overtones near 300 hertz. At 'mm' mostly the low part gets through the nose.",
      "outcome": 3
     },
     {

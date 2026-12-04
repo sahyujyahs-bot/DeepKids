@@ -84,7 +84,7 @@
    "concept": "Dopamine is a messenger chemical made by a small group of brain cells",
    "status": "defined",
    "definition": "Dopamine is a chemical that some brain cells release to pass a signal to other brain cells. It takes part in movement, learning and wanting.",
-   "description": "Brain cells pass signals across tiny gaps using chemicals. Dopamine is one of these. The cells that make dopamine sit in two small clusters deep in the middle of the brain. A human brain has about 86 billion nerve cells, and well under a million of them make dopamine. Yet their branches reach across large parts of the brain. Until the 1950s scientists thought dopamine was only a step in making another chemical. In 1957 Kathleen Montagu in England reported dopamine in the human brain. In the same years Arvid Carlsson in Sweden showed that dopamine carries signals of its own. Carlsson won a Nobel Prize in 2000.",
+   "description": "Brain cells pass signals across tiny gaps using chemicals. Dopamine is one of these. The cells that make dopamine sit in two small clusters deep in the middle of the brain. A human brain has about 86 billion nerve cells, and well under a million of them make dopamine. Yet their branches reach across large parts of the brain. Until the 1950s scientists thought dopamine was only a step in making another chemical. In 1957 Katharine Montagu in England reported dopamine in the human brain. In the same years Arvid Carlsson in Sweden showed that dopamine carries signals of its own. Carlsson won a Nobel Prize in 2000.",
    "examples": [
     "When the dopamine cells that serve movement die off, a person's movements become slow and shaky. This is Parkinson's disease, and its main medicine helps the brain make more dopamine.",
     "Bees, fruit flies and worms use dopamine in learning too. Plants such as bananas also make dopamine, and use the chemical in other ways."
@@ -236,7 +236,7 @@
    "examples": [
     "A person who keeps the biscuit tin on a high shelf tends to eat fewer biscuits than one who keeps the tin on the table. A few seconds of extra effort is enough to break the chain.",
     "'When I put my school bag down, I will fill my water bottle' works better than 'I will drink more water'.",
-    "In some schools in Bangladesh, bright footprints painted from the toilet to the handwashing tap were reported in 2016 to raise handwashing a great deal. The paint was the cue."
+    "In a small study at two schools in Bangladesh, bright paths and footprints painted from the toilet to the handwashing tap were reported in 2016 to raise handwashing with soap a great deal. The paint was the cue."
    ],
    "perspectives": [],
    "one_view": "That old habits persist and return with their cues has been shown in many animals, including humans.",
@@ -250,7 +250,7 @@
    "description": "Around 1970 Walter Mischel tested children at a nursery school in California. Each child could eat one marshmallow now or have two if they waited about 15 minutes. Years later, those who had waited longer tended to do better at school. Self-control looked like a strength inside the child that shaped a life. Later studies changed the picture. In 2013 Celeste Kidd first had an adult either keep or break a small promise to each child. Children who met the reliable adult waited about 12 minutes. Children who met the unreliable adult waited about 3. Waiting made sense only if the promise could be trusted.",
    "examples": [
     "In 2018 Tyler Watts repeated the long-term study with about 900 children from many kinds of homes. Once family income and background were counted, the link between waiting and later success was much smaller.",
-    "In 2017 Bettina Lamm tested four-year-old children of Nso farming families in Cameroon. Far more of them waited than German children of the same age, and most of them sat still."
+    "In 2017 Bettina Lamm tested four-year-old children of Nso farming families in Cameroon. Far more of them waited than German children of the same age, and the Nso children mostly waited calmly and still."
    ],
    "perspectives": [
     {
@@ -520,8 +520,8 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For centuries most thinkers in Europe held that people act because they decide to, and that a bad habit is a weakness of character. It fitted how acting feels from inside. Indian teachers had already written about impressions that actions leave in the mind, called samskara, some 1,600 to 2,000 years ago. In 1890 the American psychologist William James argued differently. He called habit the great flywheel of society, a wheel that keeps things turning the same way, and said that living creatures are bundles of habits. In 1898 Edward Thorndike timed cats escaping from boxes with latches. The cats did not have a sudden insight. Actions that were followed by escape and food slowly became quicker. Around the same years Ivan Pavlov in Russia showed that a dog's mouth waters at a sound that has come before food. In 1954 James Olds and Peter Milner found brain sites that rats would work to stimulate. In 1957 Kathleen Montagu and Arvid Carlsson showed dopamine at work in the brain. People assumed dopamine was pleasure. Wolfram Schultz's recordings in the 1990s, and Kent Berridge's rats who still liked sugar without dopamine, showed that dopamine reports surprise and drives wanting. Ann Graybiel's maze recordings showed where a habit is stored.",
-  "who": "William James, Edward Thorndike, Ivan Pavlov, James Olds, Peter Milner, Kathleen Montagu, Arvid Carlsson, Wolfram Schultz, Kent Berridge, Ann Graybiel",
+  "story": "For centuries most thinkers in Europe held that people act because they decide to, and that a bad habit is a weakness of character. It fitted how acting feels from inside. Indian teachers had already written about impressions that actions leave in the mind, called samskara, some 1,600 to 2,000 years ago. In 1890 the American psychologist William James argued differently. He called habit the great flywheel of society, a wheel that keeps things turning the same way, and said that living creatures are bundles of habits. In 1898 Edward Thorndike timed cats escaping from boxes with latches. The cats did not have a sudden insight. Actions that were followed by escape and food slowly became quicker. Around the same years Ivan Pavlov in Russia showed that a dog's mouth waters at a sound that has come before food. In 1954 James Olds and Peter Milner found brain sites that rats would work to stimulate. In 1957 Katharine Montagu and Arvid Carlsson showed dopamine at work in the brain. People assumed dopamine was pleasure. Wolfram Schultz's recordings in the 1990s, and Kent Berridge's rats who still liked sugar without dopamine, showed that dopamine reports surprise and drives wanting. Ann Graybiel's maze recordings showed where a habit is stored.",
+  "who": "William James, Edward Thorndike, Ivan Pavlov, James Olds, Peter Milner, Katharine Montagu, Arvid Carlsson, Wolfram Schultz, Kent Berridge, Ann Graybiel",
   "when": "1890 to about 2000",
   "wrong_idea": "Every action comes from a decision, and dopamine is the chemical of pleasure. The first was believable because acting feels like deciding. The second was believable because animals worked so hard for dopamine that pleasure seemed the only explanation."
  },
@@ -628,36 +628,8 @@
   "note": "Deep fields only. The main investigation is the Stroop effect, first reported by John Ridley Stroop in 1935, which is one of the most reliable effects in psychology and works with sketch pens or crayons and paper. It should be run in the language the child reads most easily, with a third sheet in a script the child cannot read as the comparison. A child who has colour vision differences can use colours they tell apart easily. The cards on screens and sugar avoid alarm and give no health advice beyond asking a doctor. The story is imagined and says so.",
   "main_investigation": "The Colour Word Race: time naming the ink colour of 20 plain colour patches, then of 20 colour words written in a different colour, then of 20 words in a script the child cannot read. Three timed tries of each sheet, and then five days of practice to see if the new habit grows.",
   "verify": [
-   "Wood, Quinn and Kashy 2002: about four in ten (reported 43 to 45 percent) of daily actions habitual.",
-   "Graybiel's T-maze recordings: basal ganglia activity high at start and end after learning.",
-   "Brenda Milner's 1962 mirror-drawing test of H.M. over three days.",
-   "Lally 2009 (published 2010): 96 people, average 66 days, range 18 to 254, missing one day mattered little.",
-   "Maxwell Maltz 1960 and the '21 days' origin.",
-   "About 86 billion neurons in a human brain, and well under a million dopamine-making cells.",
-   "Kathleen Montagu reported dopamine in human brain in 1957. Carlsson's work 1957 to 1958, Nobel 2000.",
-   "Bananas contain dopamine.",
-   "Olds and Milner 1954, in Canada (McGill). Lever-press rates of thousands an hour. 1960s human self-stimulation reports described as urge more than joy.",
-   "Schultz's juice and light recordings, 1990s. Sutton and Barto's earlier learning rule.",
-   "Berridge's dopamine-depleted rats (late 1980s) still showed liking. Berridge and Robinson 1993. Roy Wise later revised his pleasure view.",
-   "De Araujo 2008: mice unable to taste sweet still preferred sugar. Xia Li 2005: cats' sweet receptor gene broken. Baldwin 2014: hummingbirds.",
-   "Skinner's variable rewards with pigeons. Aza Raskin invented infinite scroll in 2006 and said he regretted its effects.",
-   "WHO 'gaming disorder' adopted in 2019.",
-   "Orben and Przybylski 2019: about 350,000 young people, effect similar in size to eating potatoes.",
-   "Avena 2008 sugar bingeing in rats.",
-   "Haidt and Twenge's claim about changes after about 2012.",
-   "Bouton on return of extinguished habits with context. Wood's transfer-student study. Gollwitzer's if-then plans.",
-   "Bangladesh school footprints handwashing study, reported 2016 (Dreibelbis and others).",
-   "Mischel's marshmallow studies around 1970 (wait about 15 minutes). Kidd 2013: about 12 minutes against about 3. Watts 2018: about 900 children. Lamm 2017: Nso children in Cameroon and German children.",
-   "Gazzaniga and LeDoux's chicken-foot and snow-scene test in the 1970s, and the patient's shovel explanation. Sperry's Nobel 1981. Pinto 2017.",
-   "Johansson and Hall 2005: about three in four swaps unnoticed. The jam version. Nisbett and Wilson 1977.",
-   "Libet 1983 timings: about half a second and about a fifth of a second. Schurger 2012. Libet's 'veto' view.",
-   "Sapolsky's 'Determined', 2023. Wegner 2002.",
-   "Chittka laboratory work on bumblebee fixed rounds. Dussutour 2016 slime mould, about five days. Crows dropping nuts at crossings.",
    "Yoga Sutras dated roughly 1,600 to 2,000 years ago. Samskara, abhyasa and vairagya as described. Judson Brewer's mindfulness and craving reports.",
-   "Bhagavad Gita, chapter on meditation: Arjuna compares the mind to the wind, and Krishna names practice and letting go.",
-   "William James 1890 'flywheel' phrase. Thorndike 1898. Schwabe and Wolf 2009. Neal and Wood 2011 stale popcorn. Baumeister 1998 and Hagger 2016 (23 laboratories). Veronika Job's finding.",
-   "Dopamine's role in learning in fruit flies and bees.",
-   "Bangladesh footprints study: painted footprints used as the cue (reported 2016). Nso and German children waiting (Lamm): 'most sat still' to be checked. Cats cannot taste sweetness (gene broken, 2005)."
+   "Bhagavad Gita, chapter on meditation: Arjuna compares the mind to the wind, and Krishna names practice and letting go."
   ],
   "flashcard_words": [
    "habit",
@@ -1671,7 +1643,7 @@
      "say": "Did you do it today? Did you have to remember, or did your hand do it?",
      "kid": "Tick if you did it. Rate it from 1 to 5.",
      "adult": false,
-     "parent": "In a large study of 96 people, missing a single day made almost no difference to how a habit formed. Say this to your child if they miss a day. The same study found that the time to feel automatic varied hugely, from about 18 days to well over 200. Ten days is not long enough for most habits to become automatic, so a rating of 1 to 3 on day 10 is normal. If a day is missed, write a cross and keep going.",
+     "parent": "In a large study of 96 people, missing a single day made almost no difference to how a habit formed. Say this to your child if they miss a day. The same study found that the time to feel automatic varied hugely, from about 18 days to about 254 (the longest was an estimate from the study's model). Ten days is not long enough for most habits to become automatic, so a rating of 1 to 3 on day 10 is normal. If a day is missed, write a cross and keep going.",
      "wait": "Do this for eight more days"
     },
     {
@@ -2949,7 +2921,7 @@
   }
  ],
  "applications": [
-  "In 2016, a study of schools in Bangladesh used painted footprints that led to the handwashing tap, as a cue. The study found that more children washed their hands.",
+  "In 2016, a small study of two schools in Bangladesh used painted paths and footprints that led to the handwashing tap, as a cue. The study found that more children washed their hands.",
   "Teachers use fixed routines at the start of a class, such as the same greeting and first task. Settling down then needs little effort.",
   "Shops place sweets by the till and at the eye height of children, because cues near the point of purchase set off the habit of reaching.",
   "Cricketers, singers and dancers practise one movement many times so that it runs without thought, such as a Carnatic singer's daily scales.",

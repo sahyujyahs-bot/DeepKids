@@ -125,7 +125,7 @@ Radioactivity is not rare. Rocks and soil hold uranium and thorium. The air hold
 
 Alpha, beta and gamma radiation carry enough energy to knock electrons out of the atoms they hit. This is why they are called ionising radiation. In a living cell, a hit can break a molecule. If the molecule is DNA, which carries the cell's instructions, the cell must repair it. Cells are good at this. They mend many thousands of breaks every day, from all causes. Trouble comes when the damage outruns repair. A very large dose in a short time, hundreds of times the yearly background, kills many cells at once and makes a person very ill. Doses well below that, repeated over many years, raise the chance of cancer a little. The next card is about where that effect fades out. This is why hospital workers stand behind shields, and why a dose is always measured.
 - e.g. The same property is used to heal. In radiotherapy, beams of radiation are aimed at a tumour to kill its cells while sparing the tissue around it.
-- e.g. Some living beings withstand huge doses. The bacterium Deinococcus radiodurans survives thousands of times the dose that would kill a person, by rebuilding her shattered DNA.
+- e.g. Some living beings withstand huge doses. The bacterium Deinococcus radiodurans survives about a thousand times the dose that would kill a person, by rebuilding her shattered DNA.
 ### Is a very small dose harmful? Scientists disagree · *debated*
 **Definition:** For doses near the natural background, any effect on health is too small to measure directly. Scientists use different models to estimate it, and they do not agree.
 
@@ -168,10 +168,10 @@ In 1938, in Berlin, the chemists Otto Hahn and Fritz Strassmann fired neutrons a
 
 When a uranium-235 nucleus splits, it lets go of two or three neutrons. If one of them splits another nucleus, and one from that splits another, the process keeps itself going. This is a chain reaction. In a nuclear reactor, engineers hold the chain exactly steady. Rods of a material that soaks up neutrons are slid in to slow the chain, and drawn out to speed it up. The fuel gets hot. The heat boils water, the steam turns a turbine, and the turbine drives a generator. From the steam onward, a nuclear power station works like a coal one. It burns nothing and gives out no smoke.
 - e.g. The first reactor ran in Chicago in December 1942, under Enrico Fermi. Leona Woods, aged 23, built its neutron detectors and was the only woman on the team.
-- e.g. Apsara, at Trombay near Mumbai, started in 1956 and was the first research reactor in Asia. Today the largest Indian reactors are at Kudankulam in Tamil Nadu.
+- e.g. Apsara, at Trombay near Mumbai, started in 1956 and is usually called the first research reactor in Asia. Today the largest Indian reactors are at Kudankulam in Tamil Nadu.
 - e.g. India's long-term plan, laid out by Homi Bhabha in the 1950s, aims to use thorium from the beach sands of Kerala, Tamil Nadu and Odisha.
 ### Nature built a nuclear reactor roughly 200 crore years ago · *defined*
-**Definition:** At Oklo in Gabon, in Africa, a rich seam of uranium ore sustained natural chain reactions roughly 200 crore years ago. They went on and off for hundreds of thousands of years.
+**Definition:** At Oklo in Gabon, in Africa, a rich seam of uranium ore sustained natural chain reactions roughly 200 crore years ago. They went on and off for something like a hundred thousand years.
 
 In 1972, workers at a French fuel plant noticed that uranium from the Oklo mine in Gabon had slightly too little uranium-235. The missing part had already been used. Scientists found the remains of at least a dozen natural reactors in the rock. Roughly 200 crore years ago, natural uranium held a far larger share of uranium-235 than it does today, because uranium-235 has the shorter half-life. Groundwater soaked into the rich ore and slowed the neutrons, which helps them split more nuclei. A chain reaction began. The heat boiled the water away, and the reaction stopped. The rock cooled, water seeped back, and the reaction began again. This went on for hundreds of thousands of years.
 - e.g. From gases trapped in the rock, scientists worked out the rhythm of the Oklo reactors. They ran for about half an hour and then rested for about two and a half hours, again and again.
@@ -179,8 +179,8 @@ In 1972, workers at a French fuel plant noticed that uranium from the Oklo mine 
 ### Bombs, accidents and waste: is nuclear power wise? · *debated*
 **Definition:** Nuclear energy can be released all at once in a weapon or steadily in a reactor. Reactors make electricity without smoke, and they leave radioactive waste and carry a small risk of serious accident. People disagree on whether the benefits outweigh the costs.
 
-If a chain reaction is allowed to run away, the energy is released in an instant. In August 1945, two atomic bombs were dropped on the Japanese cities of Hiroshima and Nagasaki. By most estimates, between one and two lakh people had died by the end of that year. Reactors cannot explode like a bomb. But they can fail. At Chernobyl in 1986 and at Fukushima in 2011, reactors released radioactive material, and lakhs of people had to leave their homes. Used fuel also stays dangerously radioactive for tens of thousands of years and must be stored with great care. Against this, reactors give steady electricity with almost no smoke and none of the gases that are heating the planet.
-- e.g. At Fukushima, the earthquake and tsunami killed roughly 18,000 people. Radiation from the damaged reactors has been officially linked to very few deaths. The stress of the hurried evacuation is thought to have cost roughly 2,000 lives.
+If a chain reaction is allowed to run away, the energy is released in an instant. In August 1945, two atomic bombs were dropped on the Japanese cities of Hiroshima and Nagasaki. By most estimates, between about 1.1 and 2.1 lakh people had died by the end of that year. Reactors cannot explode like a bomb. But they can fail. At Chernobyl in 1986 and at Fukushima in 2011, reactors released radioactive material, and lakhs of people had to leave their homes. Used fuel also stays dangerously radioactive for tens of thousands of years and must be stored with great care. Against this, reactors give steady electricity with almost no smoke and none of the gases that are heating the planet.
+- e.g. The earthquake and tsunami that led to the Fukushima accident left roughly 18,000 people dead or missing. Radiation from the damaged reactors has been officially linked to very few deaths. The stress of the hurried evacuation is thought to have cost roughly 2,000 lives.
 - e.g. In 2011 and 2012, fishing families at Idinthakarai in Tamil Nadu protested for many months against the Kudankulam reactors nearby. They feared for the sea and for their safety.
 - e.g. Finland has dug a store for used fuel more than 400 metres down in solid rock.
 - **Supporters of nuclear power, such as the climate scientist James Hansen:** For the same amount of electricity, nuclear power has caused far fewer deaths than coal, whose smoke kills lakhs of people every year. It works day and night on very little land. Turning away from it means burning more coal.
@@ -308,7 +308,7 @@ Neither spoke for a little while. A nucleus could split. Chemists had been looki
 
 'I know,' she said.
 
-They published their explanation a few weeks later. Within a year, the war had begun, and scientists on both sides were racing to build a bomb. Frisch joined the work in Britain and America. Meitner was invited too. Her answer was short. 'I will have nothing to do with a bomb.'
+They published their explanation a few weeks later. Within a year, the war had begun, and scientists on both sides were racing to build a bomb. Frisch joined the work, first in Britain and then in America. Later Meitner was invited too. Her answer, as it is remembered, was short. 'I will have nothing to do with a bomb.'
 
 After the war, the Nobel Prize for the discovery went to Otto Hahn alone. Meitner did not make a public complaint. She told friends that Hahn had fully deserved it, and also that she and Frisch had added something that was not small.
 

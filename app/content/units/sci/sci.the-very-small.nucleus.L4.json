@@ -176,7 +176,7 @@
    "description": "Alpha, beta and gamma radiation carry enough energy to knock electrons out of the atoms they hit. This is why they are called ionising radiation. In a living cell, a hit can break a molecule. If the molecule is DNA, which carries the cell's instructions, the cell must repair it. Cells are good at this. They mend many thousands of breaks every day, from all causes. Trouble comes when the damage outruns repair. A very large dose in a short time, hundreds of times the yearly background, kills many cells at once and makes a person very ill. Doses well below that, repeated over many years, raise the chance of cancer a little. The next card is about where that effect fades out. This is why hospital workers stand behind shields, and why a dose is always measured.",
    "examples": [
     "The same property is used to heal. In radiotherapy, beams of radiation are aimed at a tumour to kill its cells while sparing the tissue around it.",
-    "Some living beings withstand huge doses. The bacterium Deinococcus radiodurans survives thousands of times the dose that would kill a person, by rebuilding her shattered DNA."
+    "Some living beings withstand huge doses. The bacterium Deinococcus radiodurans survives about a thousand times the dose that would kill a person, by rebuilding her shattered DNA."
    ],
    "perspectives": [],
    "one_view": "The effects of large doses are well known from medicine and from accidents. The effects of very small doses are argued in the next card.",
@@ -288,7 +288,7 @@
    "description": "When a uranium-235 nucleus splits, it lets go of two or three neutrons. If one of them splits another nucleus, and one from that splits another, the process keeps itself going. This is a chain reaction. In a nuclear reactor, engineers hold the chain exactly steady. Rods of a material that soaks up neutrons are slid in to slow the chain, and drawn out to speed it up. The fuel gets hot. The heat boils water, the steam turns a turbine, and the turbine drives a generator. From the steam onward, a nuclear power station works like a coal one. It burns nothing and gives out no smoke.",
    "examples": [
     "The first reactor ran in Chicago in December 1942, under Enrico Fermi. Leona Woods, aged 23, built its neutron detectors and was the only woman on the team.",
-    "Apsara, at Trombay near Mumbai, started in 1956 and was the first research reactor in Asia. Today the largest Indian reactors are at Kudankulam in Tamil Nadu.",
+    "Apsara, at Trombay near Mumbai, started in 1956 and is usually called the first research reactor in Asia. Today the largest Indian reactors are at Kudankulam in Tamil Nadu.",
     "India's long-term plan, laid out by Homi Bhabha in the 1950s, aims to use thorium from the beach sands of Kerala, Tamil Nadu and Odisha."
    ],
    "perspectives": [],
@@ -299,7 +299,7 @@
   {
    "concept": "Nature built a nuclear reactor roughly 200 crore years ago",
    "status": "defined",
-   "definition": "At Oklo in Gabon, in Africa, a rich seam of uranium ore sustained natural chain reactions roughly 200 crore years ago. They went on and off for hundreds of thousands of years.",
+   "definition": "At Oklo in Gabon, in Africa, a rich seam of uranium ore sustained natural chain reactions roughly 200 crore years ago. They went on and off for something like a hundred thousand years.",
    "description": "In 1972, workers at a French fuel plant noticed that uranium from the Oklo mine in Gabon had slightly too little uranium-235. The missing part had already been used. Scientists found the remains of at least a dozen natural reactors in the rock. Roughly 200 crore years ago, natural uranium held a far larger share of uranium-235 than it does today, because uranium-235 has the shorter half-life. Groundwater soaked into the rich ore and slowed the neutrons, which helps them split more nuclei. A chain reaction began. The heat boiled the water away, and the reaction stopped. The rock cooled, water seeped back, and the reaction began again. This went on for hundreds of thousands of years.",
    "examples": [
     "From gases trapped in the rock, scientists worked out the rhythm of the Oklo reactors. They ran for about half an hour and then rested for about two and a half hours, again and again.",
@@ -314,9 +314,9 @@
    "concept": "Bombs, accidents and waste: is nuclear power wise?",
    "status": "debated",
    "definition": "Nuclear energy can be released all at once in a weapon or steadily in a reactor. Reactors make electricity without smoke, and they leave radioactive waste and carry a small risk of serious accident. People disagree on whether the benefits outweigh the costs.",
-   "description": "If a chain reaction is allowed to run away, the energy is released in an instant. In August 1945, two atomic bombs were dropped on the Japanese cities of Hiroshima and Nagasaki. By most estimates, between one and two lakh people had died by the end of that year. Reactors cannot explode like a bomb. But they can fail. At Chernobyl in 1986 and at Fukushima in 2011, reactors released radioactive material, and lakhs of people had to leave their homes. Used fuel also stays dangerously radioactive for tens of thousands of years and must be stored with great care. Against this, reactors give steady electricity with almost no smoke and none of the gases that are heating the planet.",
+   "description": "If a chain reaction is allowed to run away, the energy is released in an instant. In August 1945, two atomic bombs were dropped on the Japanese cities of Hiroshima and Nagasaki. By most estimates, between about 1.1 and 2.1 lakh people had died by the end of that year. Reactors cannot explode like a bomb. But they can fail. At Chernobyl in 1986 and at Fukushima in 2011, reactors released radioactive material, and lakhs of people had to leave their homes. Used fuel also stays dangerously radioactive for tens of thousands of years and must be stored with great care. Against this, reactors give steady electricity with almost no smoke and none of the gases that are heating the planet.",
    "examples": [
-    "At Fukushima, the earthquake and tsunami killed roughly 18,000 people. Radiation from the damaged reactors has been officially linked to very few deaths. The stress of the hurried evacuation is thought to have cost roughly 2,000 lives.",
+    "The earthquake and tsunami that led to the Fukushima accident left roughly 18,000 people dead or missing. Radiation from the damaged reactors has been officially linked to very few deaths. The stress of the hurried evacuation is thought to have cost roughly 2,000 lives.",
     "In 2011 and 2012, fishing families at Idinthakarai in Tamil Nadu protested for many months against the Kudankulam reactors nearby. They feared for the sea and for their safety.",
     "Finland has dug a store for used fuel more than 400 metres down in solid rock."
    ],
@@ -519,7 +519,7 @@
    "Neither spoke for a little while. A nucleus could split. Chemists had been looking at the evidence for four years and calling it something else, and so had she.",
    "'Each uranium atom gives millions of times what a burning atom of coal gives,' said Frisch. 'Aunt Lise, if this could be made to spread from atom to atom...'",
    "'I know,' she said.",
-   "They published their explanation a few weeks later. Within a year, the war had begun, and scientists on both sides were racing to build a bomb. Frisch joined the work in Britain and America. Meitner was invited too. Her answer was short. 'I will have nothing to do with a bomb.'",
+   "They published their explanation a few weeks later. Within a year, the war had begun, and scientists on both sides were racing to build a bomb. Frisch joined the work, first in Britain and then in America. Later Meitner was invited too. Her answer, as it is remembered, was short. 'I will have nothing to do with a bomb.'",
    "After the war, the Nobel Prize for the discovery went to Otto Hahn alone. Meitner did not make a public complaint. She told friends that Hahn had fully deserved it, and also that she and Frisch had added something that was not small.",
    "She had seen, on a log in the snow, what no one else had seen. She had also seen what it could be used for, and made her own choice about that. The first was physics. The second was something each scientist has to work out alone."
   ],
@@ -647,35 +647,7 @@
   "note": "Deep fields only. No radioactive material is used anywhere, and the later writer must not add any activity with ore, old luminous watches, lantern mantles or smoke-alarm parts. The cards assume a main investigation with 64 small paper squares, each marked on one side, shaken in a box and tipped out. Squares showing the mark are removed and the rest counted, for five or six shakes, and the whole run is done three times. Counts will scatter around 32, 16, 8 and 4, and the scatter is part of the lesson. Stiff paper squares of about 2 cm land flat reliably. Numbers checked by hand: 450 crore = 4.5 billion, 455 crore = 4.55 billion, 200 crore = 2 billion, 1.5 crore degrees = 15 million, 10 crore degrees = 100 million, 40 lakh tonnes = 4 million tonnes, 6,500 crore = 6.5 × 10 to the power 10. Ten half-lives of 8 days is 80 days and leaves 1 part in 1,024. One kilogram of uranium-235 fully split gives about 8 × 10 to the power 13 joules, and coal at about 3 × 10 to the power 7 joules a kilogram gives about 2,700 tonnes.",
   "main_investigation": "Half and Half Again: shake 64 marked paper squares in a box, remove those that land marked side up, count what is left after each shake, and try to predict what one chosen square will do.",
   "verify": [
-   "About 250 stable kinds of nucleus and several thousand unstable kinds known.",
-   "Becquerel's drawer, late February to 1 March 1896.",
-   "Marie Curie: meter built by Pierre and Jacques Curie. Polonium and radium in 1898. About a tenth of a gram of radium salt from tonnes of ore by 1902. The 1903 nomination that omitted her, and the warning from a Swedish mathematician (Magnus Mittag-Leffler). Notebooks kept in lead-lined boxes.",
-   "Rutherford named alpha and beta in 1899. Villard found gamma in 1900.",
-   "Uranium-238 to lead-206 in 14 steps. Harriet Brooks's contribution.",
-   "Half-lives: carbon-14 5,730 years, uranium-238 about 450 crore years, iodine-131 8 days, technetium-99m 6 hours.",
-   "Gamow's 1928 account of alpha particles escaping.",
-   "Meitner and Ellis on beta energies. Pauli 1930. First detection 1956. Kolar Gold Fields 1965 with teams from Mumbai, Osaka and Durham.",
-   "About 6,500 crore solar neutrinos per square centimetre each second.",
-   "World average natural dose about 2.4 millisieverts a year. Chest X-ray about 0.1 millisievert or less. Several thousand decays a second in an adult body.",
-   "Karunagappally study, 2009: no excess cancer found.",
-   "Deinococcus radiodurans surviving thousands of times a human lethal dose.",
-   "French Academy 2005 and United States National Academy 2006 reports.",
-   "Libby 1949. Keezhadi charcoal dated to about the 6th century BCE. Patterson 1956, 455 crore years. Jack Hills zircons about 440 crore years. Odisha zircon about 424 crore years, reported 2018.",
-   "Kelvin's age for the Earth of tens of millions of years. KamLAND 2011: about half of Earth's heat flow from radioactivity.",
-   "Hahn and Strassmann 1938. Meitner's flight in July 1938. The Kungälv walk. Ida Noddack 1934. Hahn's Nobel (1944 prize). Meitnerium named 1997. Her words refusing bomb work.",
-   "Chicago reactor, December 1942, and Leona Woods. Apsara 1956, first research reactor in Asia. Kudankulam's units as India's largest.",
-   "Oklo: found 1972, about 200 crore years old, cycle of about half an hour on and two and a half hours off (Meshik 2004).",
-   "Hiroshima and Nagasaki death estimates by the end of 1945. Fukushima: about 18,000 tsunami deaths, about 2,000 evacuation-related deaths, very few deaths officially linked to radiation.",
-   "Idinthakarai protests of 2011 and 2012. Finland's deep store at more than 400 metres.",
-   "James Hansen's support for nuclear power. Joseph Rotblat left the bomb project in 1944 and shared the 1995 Nobel Peace Prize.",
-   "Sun's core about 1.5 crore degrees Celsius, about 40 lakh tonnes of mass each second, age about 460 crore years. Cecilia Payne 1925 and Russell's response.",
-   "December 2022 result in California: about 3.15 megajoules out for 2.05 megajoules of laser light, with the lasers drawing about 300 megajoules.",
-   "ITER's partners include India, and its outer vessel was made in Gujarat. Daniel Jassby's criticisms.",
-   "2017 collision of dead stars and heavy elements. Burbidge and others, 1957.",
-   "India's cobalt-60 cancer machines. Lasalgaon onion irradiation plant. Americium-241 in smoke alarms.",
-   "Joliot-Curies 1934. Elements up to 118. Leaded petrol phased out in India by 2000.",
-   "The Buddha's last words in the Mahaparinibbana Sutta (paraphrased). Commentarial explanation of the word pudgala.",
-   "Fleischmann and Pons, 1989."
+   "The Buddha's last words in the Mahaparinibbana Sutta (paraphrased). Commentarial explanation of the word pudgala."
   ],
   "flashcard_words": [
    "atom",
