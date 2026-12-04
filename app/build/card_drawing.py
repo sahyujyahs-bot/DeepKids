@@ -9,7 +9,7 @@ APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 uid, gid, pn, it, src = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), sys.argv[5]
 f = os.path.join(APP, 'content', 'units', uid.split('.')[0], uid + '.json'); u = json.load(open(f))
 p = next(g for g in u['games'] if g['id'] == gid)['printables'][pn]
-name = f"{uid.split('.')[-2]}-{gid}-{pn}-{it:02d}.jpg"
+name = f"{uid.split('.')[-2]}-{uid.split('.')[-1]}-{gid}-{pn}-{it:02d}.jpg"   # the level is in the name: two levels of one topic must never share a file
 picture.save(src, os.path.join(APP, 'content', 'media', 'cards', name))
 item = p['items'][it]
 item = item if isinstance(item, dict) else {'f': item}

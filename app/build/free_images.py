@@ -174,7 +174,7 @@ def main(a):
         uid, gid, pn, it, title = a[1], a[2], int(a[3]), int(a[4]), a[5]
         f = unit_file(uid); u = json.load(open(f))
         p = next(g for g in u['games'] if g['id'] == gid)['printables'][pn]
-        name = f"{uid.split('.')[-2]}-{gid}-{pn}-{it:02d}.jpg"
+        name = f"{uid.split('.')[-2]}-{uid.split('.')[-1]}-{gid}-{pn}-{it:02d}.jpg"   # the level is in the name: two levels of one topic must never share a file
         x = fetch(title, os.path.join(APP, 'content', 'media', 'cards', name))
         item = p['items'][it]
         item = item if isinstance(item, dict) else {'f': item}
