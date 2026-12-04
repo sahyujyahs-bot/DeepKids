@@ -17,8 +17,14 @@ def load():
     for f in sorted(glob.glob(os.path.join(ROOT, 'app', 'units', 'sci.*.json'))):
         u = json.load(open(f))
         by_class[u['level']].setdefault(u['id'].split('.')[1], []).append(u)
-    plan = json.load(open(os.path.join(ROOT, 'app', 'build', 'data.json')))['combined']['sci']
-    return by_class, plan
+    data = json.load(open(os.path.join(ROOT, 'app', 'build', 'data.json')))
+    written = {u['id'] for us in by_class.values() for t in us.values() for u in t}
+    soon = {c: {} for c in CLASSES}   # the ladder's planned lessons that have no unit file yet: topic name -> titles
+    for t in data['ladder']['sci']:
+        for c, us in t['levels']:
+            for uid, title, _ in us:
+                if uid not in written: soon[c].setdefault(t['name'], []).append(title)
+    return by_class, data['combined']['sci'], soon
 
 def board_lines(rung):
     """One line per board that has chapters in this topic: 'NCERT: Chapter 3 Plants, Chapter 4 ...'"""
@@ -40,7 +46,7 @@ def class_nav(current=None):
     return '<section class="levels"><h2>Other classes</h2>' + ''.join(
         f'<a href="{hub_path(c)}">Class {c} science</a>' for c in CLASSES if c != current) + f'<a href="{CURRICULUM}">The whole curriculum</a></section>'
 
-def class_page(c, topics, plan):
+def class_page(c, topics, plan, soon):
     path = hub_path(c)
     lessons = sum(len(us) for us in topics.values())
     title = f'Class {c} Science for Homeschool in India: topics and lessons'
@@ -55,6 +61,11 @@ def class_page(c, topics, plan):
     for t, us in sorted(topics.items()):
         b.append(f'<h3>{esc(nice(t))}</h3><ul>' + ''.join(f'<li><a href="/learn/{slug(u["id"])}/">{esc(u["title"])}</a></li>' for u in sorted(us, key=lambda u: u['id'])) + '</ul>')
     b.append('</section>')
+    if soon[c]:
+        b.append(f'<section class="topic"><h2>Coming soon for Class {c}</h2><p class="note">{sum(len(v) for v in soon[c].values())} more lessons are planned for this class and are being written.</p>')
+        for t, titles in sorted(soon[c].items()):
+            b.append(f'<h3>{esc(t)}</h3><ul>' + ''.join(f'<li>{esc(x)}</li>' for x in titles) + '</ul>')
+        b.append('</section>')
     b.append(f'<section><h2>Free printables</h2><p><a href="/printables/class-{c}/">Class {c} worksheets and card games</a>, with answers, as free PDFs.</p></section>')
     b.append(f'<div class="cta"><h2>Teach Class {c} science with a plan for every day</h2><p>Try the full lessons free for a week.</p><a class="btn" href="/">Open DeepKids Gurukul</a></div>')
     b.append(class_nav(c))
@@ -115,12 +126,12 @@ def curriculum_page(by_class, plan):
 
 def build(pub):
     """Write the curriculum page and the class hubs under web/public/learn/. Returns the page paths, for the sitemap."""
-    by_class, plan = load()
+    by_class, plan, soon = load()
     paths = [CURRICULUM]
     os.makedirs(os.path.join(pub, CURRICULUM.strip('/')), exist_ok=True)
     open(os.path.join(pub, CURRICULUM.strip('/'), 'index.html'), 'w').write(curriculum_page(by_class, plan))
     for c in CLASSES:
-        path, doc = class_page(c, by_class[c], plan)
+        path, doc = class_page(c, by_class[c], plan, soon)
         os.makedirs(os.path.join(pub, path.strip('/')), exist_ok=True)
         open(os.path.join(pub, path.strip('/'), 'index.html'), 'w').write(doc)
         paths.append(path)
