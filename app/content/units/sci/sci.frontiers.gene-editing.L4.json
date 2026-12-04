@@ -78,7 +78,7 @@
    "concept": "Since the 1920s breeders have scrambled genes with radiation and chemicals, and nobody labels those foods",
    "status": "defined",
    "definition": "Mutation breeding means exposing seeds to radiation or to certain chemicals to cause many random mutations at once, and then picking out any useful plants.",
-   "description": "Natural mutations are rare, so breeders looked for a way to get more. In 1928 the American Lewis Stadler showed that X-rays cause mutations in barley and maize. Breeders began to expose seeds to X-rays or gamma rays and grow thousands of them. Most seedlings were worse, and a few were better. An international list now holds more than 3,000 crop varieties made this way. In India, the amber-grained wheat Sharbati Sonora was produced with gamma rays at the Indian Agricultural Research Institute in the 1960s. The Bhabha Atomic Research Centre in Mumbai has released dozens of such varieties of groundnut and pulses. These changes are random, and a single seed may carry hundreds or thousands of them. In most countries the resulting foods need no special approval or label.",
+   "description": "Natural mutations are rare, so breeders looked for a way to get more. In 1928 the American Lewis Stadler showed that X-rays cause mutations in barley and maize. Breeders began to expose seeds to X-rays or gamma rays and grow thousands of them. Most seedlings were worse, and a few were better. An international list now holds more than 3,000 crop varieties made this way. In India, the amber-grained wheat Sharbati Sonora was produced with gamma rays at the Indian Agricultural Research Institute in the 1960s. The Bhabha Atomic Research Centre in Mumbai has released dozens of such varieties of groundnut and pulses. These changes are random, and a single seed may carry many of them, in some cases hundreds or more. In most countries the resulting foods need no special approval or label.",
    "examples": [
     "The deep red grapefruits sold in many countries descend from buds treated with radiation in Texas.",
     "The seeds are not radioactive. Radiation breaks the DNA and passes on, as a stone breaks a window without staying in the glass."
@@ -239,7 +239,7 @@
    "concept": "Bt brinjal, mustard and golden rice: three food crops stalled between hope and doubt",
    "status": "debated",
    "definition": "Several gene-altered food crops have been developed for South Asia and held back by public debate, court cases and government decisions.",
-   "description": "Brinjal has grown in India for thousands of years, in more than two thousand local kinds. A Bt brinjal was ready by 2009. The environment minister, Jairam Ramesh, held public hearings in seven cities. In February 2010 he stopped its release until more independent safety studies were done. Bangladesh approved Bt brinjal in 2013, and farmers there grow it. A gene-altered mustard made by Deepak Pental's team at Delhi University was cleared in 2022 and is still before the Supreme Court. Golden rice carries genes that make the grain produce the yellow substance our bodies turn into vitamin A. It was first made in 2000, and is still not grown at scale anywhere.",
+   "description": "Brinjal has grown in India for thousands of years, in more than two thousand local kinds. A Bt brinjal was ready by 2009. The environment minister, Jairam Ramesh, held public hearings in seven cities. In February 2010 he stopped its release until more independent safety studies were done. Bangladesh approved Bt brinjal in 2013, and farmers there grow it. A gene-altered mustard made by Deepak Pental's team at Delhi University was cleared for release in 2022. In 2024 two Supreme Court judges disagreed about it and the case went to a larger bench, so its future is still undecided. Golden rice carries genes that make the grain produce the yellow substance our bodies turn into vitamin A. It was first made in 2000, and is still not grown at scale anywhere.",
    "examples": [
     "Studies in Bangladesh reported that farmers of Bt brinjal sprayed far less insecticide and earned more.",
     "At the 2010 hearings, farmers of Mattu Gulla, a brinjal grown only around one village near Udupi, feared that their own variety could be lost or mixed.",
@@ -397,7 +397,7 @@
      "explanation": "Nets and medicines have stalled, and children are dying now. Removing a few of the roughly 3,500 kinds of mosquito would save lakhs of lives a year. The work is done with African scientists and village meetings."
     },
     {
-     "who": "Kevin Esvelt, who invented the method",
+     "who": "Kevin Esvelt, who described the CRISPR version of the method",
      "explanation": "A drive is a decision for a whole shared ecosystem. Scientists have no right to make it alone, and every step should be public before it is taken."
     },
     {
@@ -446,7 +446,7 @@
    "concept": "Who owns a seed, who decides, and who is left out?",
    "status": "debated",
    "definition": "Gene-altered seeds and gene-editing tools are covered by patents. Decisions about them are made by companies, scientists, governments and courts, and the people most affected often have the least say.",
-   "description": "A farmer who saves seed owns the next crop. A patented seed must be bought each season, and the owner sets the price. India took an unusual path. Its Protection of Plant Varieties and Farmers' Rights Act of 2001 says farmers may save, sow, exchange and share seed of any variety, as long as they do not sell it under the brand. In 2019 a soft-drink company sued potato farmers in Gujarat for growing its registered potato. After protests the company withdrew the cases, and in 2021 the registration was cancelled. Ownership of knowledge is also at stake. In 1997 India's science council had a United States patent on using turmeric to heal wounds struck down, by showing old Indian texts that described it.",
+   "description": "A farmer who saves seed owns the next crop. A patented seed must be bought each season, and the owner sets the price. India took an unusual path. Its Protection of Plant Varieties and Farmers' Rights Act of 2001 says farmers may save, sow, exchange and share seed of any variety, as long as they do not sell it under the brand. In 2019 a soft-drink company sued potato farmers in Gujarat for growing its registered potato. After protests the company withdrew the cases, and in 2021 the plant-variety authority cancelled the company's registration. Courts later set that cancellation aside, and the Supreme Court has said that farmers who are sued can use the protection in the law. Ownership of knowledge is also at stake. In 1997 India's science council had a United States patent on using turmeric to heal wounds struck down, by showing old Indian texts that described it.",
    "examples": [
     "A gene that lets rice survive about two weeks under flood water was found in an old farmers' rice of Odisha. Breeders moved it into popular varieties by ordinary crossing, and lakhs of farmers now grow them.",
     "Public hearings on Bt brinjal in 2010 drew thousands of farmers, scientists and consumers. It was a rare case of a technology being debated in the open before the decision."
@@ -500,7 +500,7 @@
    "claim": "Inheritable gene editing of humans should be banned for ever, everywhere.",
    "who": "A group of scientists and ethicists including Eric Lander, Françoise Baylis and Emmanuelle Charpentier called in 2019 for a worldwide pause, and some campaigners want a permanent ban",
    "for": "The person changed cannot consent, mistakes pass to all descendants, and the practice could slide from preventing disease to choosing traits.",
-   "against": "Other scientists, such as George Church and Jennifer Doudna, opposed a fixed ban. They argue that for a few families it may one day be the only way to have a healthy child, and that strict rules work better than a ban that pushes the work into secrecy.",
+   "against": "Other scientists, such as George Church and Jennifer Doudna, did not sign that call and preferred other ways, such as strict rules and shared international standards. Some argue that for a few families it may one day be the only way to have a healthy child, and that clear rules work better than a ban that could push the work into secrecy.",
    "status": "debated",
    "context": "Experts who agree that it must not be done now still disagree on whether the door should be locked or only closed."
   },
@@ -719,45 +719,7 @@
   "note": "Deep fields only. The main investigation is done on paper with a pencil, a ruler, a die or four paper chits marked A, T, G and C, and two long strips of squared paper. It models how guide length decides how many places match. The child should find that each extra letter in the guide cuts the matches to about a quarter. Random strips vary, so the write-up must say 'about' and use both strips. The two strips are named 'rice' and 'fish' on purpose, because the deep truth depends on the same guide working on both. Every contested topic gives hopes and worries and says who decides and who is left out. Sickle cell disease is described factually and without alarm, with a line sending questions to a doctor. The outcome of the first pig kidney patients is left out so as not to frighten. Recent facts from 2023 to 2025 are flagged for checking. The story is imagined and says so.",
   "main_investigation": "The Guide Length Test: write two random strips of 240 DNA letters, one named 'rice' and one named 'fish'. Slide paper guides of 2, 3, 4 and 5 letters along each strip and count the matching places. Graph matches against guide length, then work out why real guides have about 20 letters.",
   "verify": [
-   "Rice has about 40 crore (about 400 million) DNA letters and humans about 300 crore in one set.",
-   "Sickle cell disease comes from a single-letter change. Fragrance in basmati and some other rices comes from a small deletion in one gene. Gandhakasala as a fragrant Kerala rice.",
-   "A human baby carries a few dozen new mutations.",
-   "Adult milk digestion spread within the last 10,000 years.",
-   "Teosinte to maize in southern Mexico about 9,000 years ago. Cabbage, cauliflower, broccoli and knol-khol from one wild species.",
-   "Pokkali rice of Kerala tolerates salt water.",
-   "Lewis Stadler 1928. More than 3,000 mutant varieties on the international list. Sharbati Sonora by gamma rays at IARI in the 1960s. BARC groundnut and pulse varieties. Red grapefruit from irradiation in Texas.",
-   "Chilton 1977. Kyndt 2015, nearly 300 sweet potato kinds. About 8 percent of human DNA from old viruses.",
-   "Cohen and Boyer 1973, frog gene 1974. Asilomar, February 1975, about 140 people. First gene-altered plants 1983.",
-   "Insulin from animal glands from 1922. Human insulin made in bacteria 1978, on sale 1982.",
-   "Shantha Biotechnics, Hyderabad, 1997 hepatitis B vaccine from yeast, and the fall in price.",
-   "Most hard cheese is set with enzyme from engineered microbes.",
-   "Shimomura 1962 and hundreds of thousands of jellyfish. Prasher copied the GFP gene in 1992, lost funding, shared the gene, later drove a courtesy bus. Chalfie 1994. Nobel 2008, and the winners paid for Prasher to attend.",
-   "Zebrafish native to India, Bangladesh and Nepal. Gong's team in Singapore, 1999, with a pollution-detecting aim. Sold as pets in the United States from 2003. Glowing zebrafish reported wild in Brazil in 2022.",
-   "Bt sprays in use since the 1930s. Bt cotton and maize on sale 1996. Bt protein needs matching docking points in the insect gut.",
-   "Dennis Gonsalves and virus-resistant papaya in Hawaii in the 1990s.",
-   "Bt cotton approved in India in 2002 and on more than nine-tenths of cotton land. Pink bollworm resistance widespread by about 2015. Kathage and Qaim 2012 (about a quarter higher harvest). Kranthi and Stone 2020. Kranthi as former head of the Central Institute for Cotton Research.",
-   "Bt brinjal: hearings in seven cities, moratorium February 2010, Jairam Ramesh. More than two thousand brinjal kinds in India. Bangladesh approval 2013. Mattu Gulla of Udupi. Pushpa Bhargava's position.",
-   "GM mustard by Deepak Pental's team, cleared 2022, before the Supreme Court.",
-   "Golden rice first made in 2000 by Potrykus and Beyer, and not grown at scale.",
-   "Mojica's work. Jinek, Chylinski, Doudna and Charpentier, June 2012. Zhang and Church, early 2013. Nobel Chemistry 2020. Šikšnys's paper turned away without review and published later in 2012. The patent dispute.",
-   "Guide length 20 letters. 4 to the power 20 is about 1.1 lakh crore. Base editor 2016, David Liu and Alexis Komor.",
-   "European court ruling 2018. India's 2022 exemption for edited plants without foreign DNA. India's two gene-edited rice varieties announced in May 2025, from institutes in Hyderabad and Delhi. Japan's edited tomato on sale since 2021.",
-   "First CRISPR medicine approved in Britain and the United States in late 2023. Victoria Gray treated in 2019. Price about 2.2 million dollars. Edited cells make fetal haemoglobin.",
-   "Sickle cell disease common among Adivasi communities of central India and in parts of the Nilgiris. CSIR institute in Delhi working on low-cost therapy.",
-   "Baby KJ in Philadelphia, reported 2025, editor made in about six months.",
-   "He Jiankui, November 2018, twin girls, three-year sentence. India's research guidelines do not allow inheritable editing.",
-   "Rosemarie Garland-Thomson and Julian Savulescu's positions.",
-   "Austin Burt 2003. Esvelt 2014 and his call for public discussion. Crisanti's team 2018 cage result within about a dozen generations. No wild release so far. Malaria deaths about six lakh a year. About 3,500 kinds of mosquito.",
-   "Hornless cattle and the stray bacterial DNA found in 2019. Pigs edited to resist a piglet virus. Slick-coat cattle.",
-   "First gene-edited pig kidneys transplanted into living patients in the United States in 2024, pigs with dozens of edits.",
-   "PPV and FR Act 2001 farmers' rights. The 2019 potato cases in Gujarat withdrawn, and the registration cancelled in 2021. Turmeric patent struck down in 1997 after a challenge by CSIR.",
-   "Flood-tolerance (Sub1) gene from an old Odisha farmers' rice (FR13A), moved by ordinary crossing, survival about two weeks under water.",
-   "About a gram of DNA eaten per day.",
-   "Tabashnik's resistance tracking and refuges.",
-   "National Academies 2016 review of about 900 studies. The 2015 statement by about 300 scientists. The 2019 call for a pause by Lander, Baylis, Charpentier and others, and the disagreement of Church and Doudna.",
-   "Mendel 1866, ignored for 34 years. Avery, MacLeod and McCarty 1944. Arber and Dussoix in the 1960s.",
-   "Isha Upanishad's opening teaching. Tattvartha Sutra: living beings support one another. The Haudenosaunee seventh-generation teaching, by the usual account.",
-   "Seed festivals are held in Wayanad."
+   "Isha Upanishad's opening teaching. Tattvartha Sutra: living beings support one another. The Haudenosaunee seventh-generation teaching, by the usual account."
   ],
   "flashcard_words": [
    "DNA",

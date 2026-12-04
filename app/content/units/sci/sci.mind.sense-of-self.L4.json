@@ -301,7 +301,7 @@
    "concept": "Who recognises themselves in a mirror, and is a mirror a fair test?",
    "status": "debated",
    "definition": "In the mirror test, an animal is marked in a place they can see only in a mirror. If they use the mirror to inspect the mark on their own body, they are said to recognise themselves.",
-   "description": "In 1970 Gordon Gallup put a dab of red dye on the eyebrows of sleeping chimpanzees. On waking and seeing a mirror, the chimpanzees touched the mark on their own faces. Since then the test has been passed by other great apes, by dolphins, and in 2006 by an Asian elephant named Happy, who touched a white cross on her head with her trunk. In 2008 magpies passed. In 2019 Masanori Kohda in Japan reported that a small fish, the cleaner wrasse, scraped a mark off their throat after seeing it in a mirror. Many scientists found that hard to accept, and the argument about what the test measures began again.",
+   "description": "In 1970 Gordon Gallup put a dab of red dye on the eyebrows of chimpanzees while they were under anaesthetic. On waking and seeing a mirror, the chimpanzees touched the mark on their own faces. Since then the test has been passed by other great apes, by dolphins, and in 2006 by an Asian elephant named Happy, who touched a white cross on her head with her trunk. In 2008 magpies passed. In 2019 Masanori Kohda in Japan reported that a small fish, the cleaner wrasse, scraped a mark off their throat after seeing it in a mirror. Many scientists found that hard to accept, and the argument about what the test measures began again.",
    "examples": [
     "Dogs do not pass the mirror test. In 2017 Alexandra Horowitz built a smell version, and dogs spent longer sniffing their own scent when it had been altered.",
     "Human children usually pass the mirror test at about 18 months to two years, though this varies between cultures."
@@ -426,7 +426,7 @@
   },
   {
    "text": "The body's defence cells are present in the gut in huge numbers and leave most gut bacteria alone.",
-   "evidence": "Most of the body's defence cells sit in the wall of the gut, a few thousandths of a millimetre from trillions of bacteria. Studies in mice raised without bacteria show that gut bacteria themselves send chemical signals that calm these cells and help them mature."
+   "evidence": "A large share of the body's defence cells, by some counts most, sit in the wall of the gut, only a thin layer of cells away from trillions of bacteria. Studies in mice raised without bacteria show that gut bacteria themselves send chemical signals that calm these cells and help them mature."
   }
  ],
  "challenging": [
@@ -506,7 +506,7 @@
   "title": "How Many Trees Is the Big Banyan?",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set at Dodda Alada Mara, the Big Banyan Tree near Bengaluru, Karnataka. The tree is real, is said to be about 400 years old and covers about three acres. By the usual account the original main trunk was lost to disease around the year 2000, so the tree now looks like many trees. The people in the story are imagined. What is real: a banyan's hanging roots become trunks, each banyan fig is pollinated by tiny fig wasps who grow up inside the figs, and birds and bats carry the seeds.",
+  "note": "A made-up story set at Dodda Alada Mara, the Big Banyan Tree near Bengaluru, Karnataka. The tree is real, is said to be about 400 years old and covers about three acres. By the usual account the original main trunk was lost some years ago, by some accounts to disease, so the tree now looks like many trees held up by hanging roots. The people in the story are imagined. What is real: a banyan's hanging roots become trunks, each banyan fig is pollinated by tiny fig wasps who grow up inside the figs, and birds and bats carry the seeds.",
   "text": [
    "The class had been given one question for the trip, and Sharvani thought it was the easiest question in the world.",
    "How many trees are there at Dodda Alada Mara?",
@@ -654,42 +654,8 @@
   "note": "Deep fields only. The main investigation needs a table, a sheet of paper taped to the table top, a pencil, a ruler and a timer. The hidden hand rests palm-up under the table and the other hand marks the paper above where the fingertip is felt to be, with eyes shut. The drift after stillness is a known effect but is not equally large in everyone, so the write-up must say 'usually', use three tries of each condition, and treat 'no drift' as a real result to discuss. The cards on defence cells stay brief so as not to repeat the lessons on the immune system. Nothing here gives medical advice. The banyan story is imagined and says so.",
   "main_investigation": "The Hidden Hand Test: with one hand hidden under a table and eyes shut, mark on paper above where the fingertip feels to be, straight after placing the hand, after two minutes of keeping still, and after one small wiggle. Measure each miss in centimetres, three tries each.",
   "verify": [
-   "Cell membrane thickness about 5 to 10 nanometres.",
-   "Potassium high inside and sodium high outside cells. The sodium and potassium pump uses about a fifth to a third of resting energy. Jens Christian Skou, 1957, crab nerves.",
-   "Life at least 3.5 billion years old.",
-   "Szostak's growing and dividing fatty bubbles. Deamer's meteorite fatty molecules (1980s). Russell and Lane's vent idea.",
    "The Rig Veda's hymn of creation ends in doubt about whether anyone knows.",
-   "E. coli about 2 micrometres long. Raskin and de Boer 1999 filmed Min proteins moving end to end, about once a minute. Division accuracy within a few hundredths of cell length. 'Min' from minicell.",
-   "Pamela Lyon's work on thinking in bacteria.",
-   "Arber and Dussoix, Geneva, early 1960s. Arber's Nobel 1978, not shared by Dussoix.",
-   "Mojica: salt-marsh microbes in the 1990s, database match 2003, paper rejected several times, published 2005. Barrangou and Horvath 2007, yoghurt bacteria. New pieces added at the newest end.",
-   "Louis Dienes 1946, Proteus mirabilis. Dienes lines used to compare hospital infections. Bonnie Bassler's work on bacterial signalling.",
-   "Dudley and File 2007 sea rocket. Falik and Novoplansky 2003 peas. Mixed later results and Hans de Kroon's criticism.",
-   "H. V. Wilson 1907, red sponge through silk cloth, and sorting of two species.",
-   "Sender, Fuchs and Milo 2016: about 30 trillion human cells and 38 trillion bacteria, about 200 grams. The older ten-to-one figure from a 1970s estimate.",
-   "Gilbert, Sapp and Tauber 2012.",
-   "More than nine in ten T cells fail the thymus test. Jacques Miller 1961.",
-   "First lasting kidney transplant, Boston 1954, identical twins. Medawar's second-graft finding in the 1940s.",
-   "Burnet 1949. Janeway 1989. Matzinger 1994, and that she worked at other jobs before science. Thomas Pradeu's view.",
-   "Bianchi 1996: son's cells found 27 years after birth.",
-   "Sherrington named proprioception in 1906. Ian Waterman lost the sense at 19.",
-   "Proprioceptive drift of a still, unseen hand, and its correction by movement.",
-   "Botvinick and Cohen 1998 rubber hand. Ramachandran's mirror box in the 1990s, and that he grew up in Tamil Nadu.",
-   "An octopus has more nerve cells in the arms than in the central brain.",
-   "Gallup 1970. The elephant Happy, 2006. Magpies 2008. Kohda's cleaner wrasse 2019 and 2022. Horowitz's dog smell test 2017. Children pass at about 18 months to two years.",
-   "Wheeler's 'superorganism', 1911. Schwendener 1867 and the long rejection. Spribille 2016 yeast partner.",
-   "The Utah aspen grove ('Pando') with about 47,000 trunks.",
-   "Maturana and Varela, about 1972.",
-   "Hume 1739. Madhva, 13th century CE, Udupi. Metzinger 2003.",
-   "Von Holst and Mittelstaedt 1950, and Sperry 1950. Crickets and electric fish cancel their own signals.",
-   "Botryllus fusion decided by one gene with hundreds of forms (Weissman's group).",
-   "Most of the body's defence cells are in the gut wall.",
-   "Ehrlich's 'horror' of self-attack, about 1900. Medawar, Billingham and Brent 1953. Rose and Witebsky 1956, and Witebsky's first disbelief.",
-   "Dodda Alada Mara near Bengaluru: said to be about 400 years old, about three acres, main trunk lost to disease around 2000.",
-   "Each banyan fig is pollinated by fig wasps who develop inside the figs.",
-   "Chandogya Upanishad: the salt in water teaching of Uddalaka to Shvetaketu. The Buddha's not-self discourse to the first five students at Sarnath. Acharanga Sutra on all beings loving life.",
-   "Plutarch and the Ship of Theseus, about 100 CE.",
-   "Hidden Hand Test: proprioceptive drift of a still, unseen hand, which may be small when the fingertip touches the table. Dodda Alada Mara: managed by whom is not stated in the story. Ehrlich 'pupil' link for Witebsky removed."
+   "Chandogya Upanishad: the salt in water teaching of Uddalaka to Shvetaketu. The Buddha's not-self discourse to the first five students at Sarnath. Acharanga Sutra on all beings loving life."
   ],
   "flashcard_words": [
    "self",
@@ -741,7 +707,7 @@
   {
    "term": "Cell",
    "meaning": "The smallest living unit. Every living being is made of one cell or of many cells.",
-   "example": "A bacterium is a single cell, and your body has about 30 trillion of them.",
+   "example": "A bacterium is a single cell, and your body has about 30 trillion human cells.",
    "art": "A single round cell with a thin skin, dotted inside."
   },
   {

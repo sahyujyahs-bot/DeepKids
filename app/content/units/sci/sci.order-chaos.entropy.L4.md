@@ -122,7 +122,7 @@ Mixing and cooling are two cases of one rule. Count everything that takes part i
 - e.g. In 2002 a team in Australia, including Edith Sevick and Denis Evans, watched tiny plastic beads in water. Over fractions of a second, a bead was sometimes pushed by the water molecules in the 'wrong' direction, against the law. Over two seconds or more, this almost never happened.
 - e.g. The astronomer Arthur Eddington said in 1927 that if your theory disagrees with the second law, there is no hope for your theory.
 - **Rudolf Clausius and William Thomson, later Lord Kelvin, in the 1850s:** The second law is an exact law of nature, like the law that energy is never lost. Heat never flows by itself from cold to hot.
-- **James Clerk Maxwell, in a letter of 1870:** The second law has the same kind of truth as the statement that if you throw a tumbler of water into the sea, you cannot get the same tumbler of water out again. It is a matter of numbers, and not an absolute ban.
+- **James Clerk Maxwell, in a letter of 1870:** The second law has the same kind of truth as a simple fact. If you throw a tumbler of water into the sea, you cannot get the same tumbler of water out again. It is a matter of numbers, and not an absolute ban.
 ### Is entropy 'disorder'? The word helps a little and misleads a lot · *debated*
 **Definition:** Entropy is often described as disorder or messiness. This matches some cases and gives the wrong answer in others, and scientists disagree about the best plain word for it.
 
@@ -136,11 +136,11 @@ This lesson's short name says things 'get messier', and a messy room is a fair f
 **Definition:** The entropy of one thing can be lowered if the entropy of its surroundings is raised by at least as much. The total still does not fall.
 
 The second law is about the total. It does not stop entropy from falling in one place. A fridge makes its inside cold and turns water into neat crystals of ice. To do that it pumps heat out through its back and sides, and it gives out more heat than it took from the food. The kitchen ends up with more entropy than the ice lost. When you tidy a shelf of books, the shelf becomes more ordered. Your muscles burned food to do it, your body gave out heat, and you breathed out carbon dioxide and water vapour. The room's air gained more entropy than the shelf lost.
-- e.g. The sides or back of a working fridge feel hot. That is the heat taken from the food, plus the extra heat from running the machine.
+- e.g. The sides or back of a working fridge can feel warm. That is the heat taken from the food, plus the extra heat from running the machine.
 - e.g. A resting human body gives out heat at about the rate of a bright old-style light bulb, roughly 100 watts.
 - e.g. A steel plant turns rough ore into smooth sheets. It pours out far more heat and gas than the order it puts into the steel.
 ### Living beings keep their order by passing entropy to their surroundings · *defined*
-**Definition:** A living being stays highly organised by taking in energy in a useful form, such as food or sunlight, and giving out heat and waste, which raises the entropy of the surroundings.
+**Definition:** A living being stays highly organised by taking in useful energy, such as food or sunlight. It gives out heat and waste, which raises the entropy of the surroundings.
 
 A living body is one of the most organised things known. A dead leaf crumbles, but a living leaf mends itself, grows and keeps its shape for months. Living beings do not break the second law. They take in energy in a concentrated form. A plant takes in sunlight. An animal eats plants or other animals. They use that energy to build and repair themselves, and they give it out again as heat, spread thinly. In 1944 the physicist Erwin Schrödinger put it this way: an organism stays alive by continually drawing order from its surroundings. Science has no final definition of the word 'life'.
 - e.g. A banana plant builds huge, exact leaves from air, water and a little soil. The plant pays for this with sunlight, and gives off heat and water vapour all day.
@@ -159,7 +159,7 @@ The Earth is not getting steadily hotter from sunshine, because it sends as much
 **Definition:** Maxwell's demon is an imagined tiny being that watches molecules and opens a small door to let only fast ones pass one way. If the demon could do this for free, heat would flow from cold to hot and the second law would fail.
 
 In 1867 James Clerk Maxwell imagined a box of air divided by a wall with a tiny door. A being small enough to see molecules opens the door only for fast molecules going right and slow ones going left. Soon the right side is hot and the left is cold, with no work done. Physicists argued about this being for more than a century. The answer most accept came in two steps. In 1961 Rolf Landauer showed that erasing information always gives out a little heat. In 1982 Charles Bennett showed that the demon must keep a record of each molecule and, sooner or later, wipe that record clean. The wiping gives out at least as much entropy as the sorting removed.
-- e.g. In 2010 a team in Japan led by Shoichi Toyabe and Masaki Sano used information about a tiny bead's position to make the bead climb, turning information into energy as the theory says.
+- e.g. In 2010 a team in Japan, led by Shoichi Toyabe and Masaki Sano, watched a tiny bead. They used what they knew of its position to make it climb. Information was turned into energy, as the theory says.
 - e.g. In 2012 a team in France measured the tiny heat given out when one bit of information is erased, and found Landauer's amount.
 - e.g. This is one reason why computers and phones get hot, though today's machines give out far more heat than Landauer's lowest limit.
 - **Leo Szilard in 1929 and Léon Brillouin in 1951:** The demon is beaten at the moment of measuring. To find out where a molecule is, the demon must shine light on it or otherwise disturb it, and that costs entropy.
@@ -173,7 +173,7 @@ You remember yesterday and not tomorrow. You can break an egg and cannot unbreak
 - e.g. A burnt matchstick tells you a flame happened earlier. Nothing in the room today tells you, in the same way, about a flame tomorrow.
 - **Ludwig Boltzmann, and many physicists today such as Sean Carroll:** The direction of time is nothing more than the direction of rising entropy. If entropy were not changing, there would be no difference between past and future, and no memories.
 - **The physicists Lee Smolin and George Ellis, and many philosophers:** The passing of time is real and basic. It is not just a matter of counting arrangements. Entropy rides on the flow of time and does not create it.
-- **Nagarjuna, the Buddhist philosopher of South India, in about the 2nd century CE:** In his 'Examination of Time' he argues that past, present and future cannot be found as things standing by themselves. Each has meaning only in relation to the others. Time is real as a relation among changes and is not a thing apart from them.
+- **Nagarjuna, the Buddhist philosopher of South India, in about the 2nd century CE:** In his 'Examination of Time' he argues that past, present and future cannot be found as things standing by themselves. Each has meaning only in relation to the others. On his view, time has no being of its own. It depends on the changes we measure it by.
 ### The deepest puzzle: why did the universe start with such low entropy? · *idea*
 **Definition:** The Past Hypothesis is the assumption that the universe began in a state of very low entropy. Entropy has been rising ever since, and nobody knows why it began so low.
 
@@ -188,7 +188,7 @@ Entropy rises because the present state has fewer arrangements than the states i
 
 Ink spreads out, so you might think high entropy always means 'spread evenly'. Gravity changes this. When a vast gas cloud falls together under its own gravity, it heats up and pours light out into space in all directions. That light carries off far more entropy than the gas loses by gathering. So for a star-sized cloud, clumping is the direction of higher entropy. The end of this road is a black hole, a place where gravity is so strong that light cannot leave. In 1972 Jacob Bekenstein, a student born in Mexico, proposed that a black hole has entropy, in proportion to the area of its surface.
 - e.g. Stephen Hawking at first argued strongly against Bekenstein. In 1974, trying to prove him wrong, Hawking found that black holes do have a temperature and do give off faint rays. Bekenstein had been right.
-- e.g. A black hole with the mass of the Sun would have about a billion billion times the entropy of the Sun itself.
+- e.g. A black hole with the mass of the Sun would have about a hundred billion billion times the entropy of the Sun itself.
 - e.g. By most estimates, the giant black holes at the centres of galaxies hold far more entropy than all the stars, gas and light in the universe put together.
 ### No engine can turn all of its heat into useful work · *defined*
 **Definition:** A heat engine is a machine that turns heat into motion. The second law sets a limit: some of the heat must always be passed on to something colder and cannot be used.
@@ -210,12 +210,12 @@ That things run down was noticed everywhere, and people built whole ways of livi
 
 ## Mostly agreed
 - In a small enough system, any arrangement, however unlikely, will come round again if you wait long enough. *How we know:* Henri Poincaré proved this as mathematics in 1890. In 1896 Ernst Zermelo used it against Boltzmann: if the neat state must return, entropy cannot always rise. Boltzmann replied that for a real gas the waiting time is unimaginably longer than the age of the universe. With six coins the return happens within minutes, as the lesson's test can show.
-- Stretching a rubber band lowers its entropy, and the band gets hotter as you stretch it. *How we know:* Rubber is made of long tangled molecules. Stretching straightens them, which leaves them fewer arrangements. The lost entropy comes out as heat, which you can feel by stretching a wide band quickly and touching it to your lip. John Gough reported this in 1805, long before the reason was understood.
+- Stretching a rubber band lowers its entropy, and the band gets hotter as you stretch it. *How we know:* Rubber is made of long tangled molecules. Stretching straightens them, which leaves them fewer arrangements. The lost entropy comes out as heat, which you can feel by stretching a wide band quickly and touching it to the inside of your wrist. John Gough reported this in 1805, long before the reason was understood.
 - Sending or storing a message has a measurable entropy, and this sets the limit on how small a file can be squeezed. *How we know:* Claude Shannon worked this out in 1948. Every method of squeezing files on a phone, and every mobile and satellite link, is designed against Shannon's limit. By a story often told, the mathematician John von Neumann advised Shannon to call his measure 'entropy' partly because nobody really knows what entropy is.
 - When table salt dissolves in water, the water gets slightly colder, and the salt dissolves anyway. *How we know:* Dissolving salt takes in a little heat, so on energy alone it should not happen. It happens because the salt's particles have far more arrangements when spread through the water. This shows that a change is driven by the rise in total entropy, and not simply by things 'rolling downhill' in energy.
 
 ## How we found out
-**Sadi Carnot, Rudolf Clausius, William Thomson (Lord Kelvin), James Clerk Maxwell, Ludwig Boltzmann, Josef Loschmidt, Tatyana Ehrenfest-Afanasyeva, Paul Ehrenfest, 1824 to 1907.** In the early 1800s most scientists thought heat was an invisible fluid that was never used up, and that a clever enough engine might turn all of it into work. It fitted the engines of the time, which were so wasteful that nobody could see a limit. In 1824 Sadi Carnot, a French engineer in his twenties, showed that an engine works only by letting heat fall from hot to cold, and that there is a best possible engine which still must waste some. Few read his small book, and he died young. In 1850 Rudolf Clausius in Germany, and soon after William Thomson in Scotland, turned Carnot's insight into a law: heat does not by itself pass from cold to hot. In 1865 Clausius named the quantity that measures this 'entropy'. In 1877 Ludwig Boltzmann explained it by counting arrangements of atoms. In 1907 Paul Ehrenfest and Tatyana Ehrenfest-Afanasyeva, a Russian mathematician, invented a simple game of numbered balls moved between two boxes, which showed how reversible steps give one-way drift. The coin and die test in this lesson is their game.  
+**Sadi Carnot, Rudolf Clausius, William Thomson (Lord Kelvin), James Clerk Maxwell, Ludwig Boltzmann, Josef Loschmidt, Tatyana Ehrenfest-Afanasyeva, Paul Ehrenfest, 1824 to 1907.** In the early 1800s most scientists thought heat was an invisible fluid that was never used up. They thought a clever enough engine might turn all of it into work. It fitted the engines of the time, which were so wasteful that nobody could see a limit. In 1824 Sadi Carnot, a French engineer in his twenties, showed that an engine works only by letting heat fall from hot to cold. He also showed that there is a best possible engine, and that even it must waste some. Few read his small book, and he died young. In 1850 Rudolf Clausius in Germany turned Carnot's insight into a law: heat does not by itself pass from cold to hot. William Thomson in Scotland soon did the same. In 1865 Clausius named the quantity that measures this 'entropy'. In 1877 Ludwig Boltzmann explained it by counting arrangements of atoms. In 1907 Paul Ehrenfest and Tatyana Ehrenfest-Afanasyeva, a Russian mathematician, invented a simple game of numbered balls moved between two boxes. It showed how reversible steps give one-way drift. The coin and die test in this lesson is their game.  
 *What people believed before:* Heat is a fluid that is never used up, and a good enough engine could turn all of its heat into useful work.
 
 ## Challenging perspectives
@@ -243,14 +243,14 @@ You have watched a neat row of coins drift into a mixed one. Now we ask what ent
 - *what is life:* Every living being does the same work. Each takes in concentrated energy, builds and mends their own order, and gives heat back to the surroundings. A banyan, a sparrow and a child are alike in this. Life does not go against the running-down of the world. It is one of the ways the running-down happens.
 - *what is this world:* The world is not a pile of things slowly decaying. It is one long flow from a low-entropy beginning, and stars, rain, forests and thoughts are shapes that the flow takes on its way. Making and unmaking are parts of the same movement.
 
-The sunlight that grew the rice, the hand that drew the kolam, the ants that carried it off and the heat that rose into the morning air are stages of one flow, and no stage could happen without the one before. Entropy is the measure of that flow, and it ties every ordered thing to its surroundings: nothing keeps its order alone. The lesson also showed that the direction of the flow needs no push, only a beginning. Consciousness is the ground in which the whole flow arises, the making and the unmaking alike. That is not a finding of physics, and the other view below rejects it.
+The sunlight that grew the rice, the hand that drew the kolam, the ants that carried it off and the heat that rose into the morning air are stages of one flow. No stage could happen without the one before. Entropy is the measure of that flow, and it ties every ordered thing to its surroundings: nothing keeps its order alone. The lesson also showed that the direction of the flow needs no push, only a beginning. Some traditions go one step further. They say that consciousness is the ground in which the whole flow arises, the making and the unmaking alike. That is not a finding of physics, and the other view below rejects it.
 
 - **The Buddha's last teaching, as told in the Mahaparinibbana Sutta of the Pali Canon:** All things that are put together are bound to come apart. Work towards your freedom with care. (The Buddha drew a lesson for living from a fact everyone can see. The second law gives that fact a reason: there are vastly more ways for a made thing to be apart than to be together. The physics does not say what to do about it, and the teaching does.)
 - **Tiruvalluvar's Tirukkural, the chapter on impermanence:** It is poor understanding to take what does not last for something lasting. Wealth, the body and the day itself are passing even as we count them. (The Tamil poet asks the reader to see things as they are. The lesson's counting shows why nothing built of many parts can hold one arrangement for ever, unless energy is spent to keep it.)
 - **The Tamil Shaiva teaching on Nataraja, as explained in works such as the Unmai Vilakkam:** The dancer's drum stands for creation, the raised hand for protection, the fire for dissolution, and all are one dance. The dissolving is as much the dancer's act as the creating. (Science finds that order and its running-down are not enemies. A star, a storm or a living being forms because energy is spreading, and helps it to spread. The image and the physics both refuse to split making from unmaking.)
-- Science (settled): Every ordered thing that lasts, from a flame to a forest, does so by passing entropy to its surroundings. No living being can be described fully without the flow of energy that joins that being to the Sun and to the cold night sky.
+- Science (settled): Every ordered thing that keeps itself going, from a flame to a forest, does so by passing entropy to its surroundings. No living being can be described fully without the flow of energy that joins that being to the Sun and to the cold night sky.
 - Science (open): The direction of time that we experience may come entirely from the low entropy of the early universe. Why it was low is not known.
-- Other view, The philosopher Bertrand Russell, writing in 1903, and many physicists since: Russell wrote that all the work of the ages and all human achievement are destined to end in the vast death of the solar system, and that a sound view of life must be built on accepting this. On this view entropy is plain statistics. The universe is running down, nothing underlies it, and whatever meaning there is must be made by living beings for the short time they have.
+- Other view, The philosopher Bertrand Russell, writing in 1903, and many physicists since: Russell wrote that the Sun and the solar system will one day run down. He said that a sound view of life has to be built with that in mind. On this view entropy is plain statistics. The universe is running down, nothing underlies it, and whatever meaning there is must be made by living beings during the time they have.
 - Practice, Heat leaving, order staying (3 min): Hold your palm a finger-width from your cheek without touching. Feel the heat. That heat is leaving you every second and spreading into the room, and it will never come back. Now put your hand on your chest and feel your breath. Each breath brings in what you need to stay as you are. Sit for five slow breaths. On each breath in, think: taking in. On each breath out, think: giving away. Then look at one thing in the room that somebody made, and ask yourself what was spent to make it.
 - Ask: If you are a pattern that holds its shape while everything in it changes, what is the 'you' that stays?
 - Ask: The kolam is gone by evening and the ants are fed. Did the kolam end, or did it turn into something else?
@@ -377,7 +377,7 @@ Paati had already gone in to soak the rice for the morning.
   *Parent says:* Which coin did the die choose? How many heads are there now? Is the row more mixed or more neat?  
   *Child mode:* Roll the die. Turn over the coin with that number. Write the count of heads. Do this 40 times.
   - Ask: After a few rolls, the heads count fell from 6. Did the die try to make it fall? (good: No. The die only picks a coin by chance.; It fell because there are many more mixed rows than neat ones.)
-  - Note: With six coins, the row may well go back to all heads once or twice within 40 rolls. That happens in about 1 run in 3 after it has first fallen to three heads or fewer. It is allowed and it is useful, because it shows that going back is not forbidden. If a roll is not a clear number, roll again.
+  - Note: With six coins, the row may go back to all heads within 40 rolls. That happens in about 1 run in 3, and twice in about 1 run in 8. It can only come after the row has first fallen to three heads or fewer. It is allowed and it is useful, because it shows that going back is not forbidden. If a roll is not a clear number, roll again.
 - **s4 (8 min)**  
   *Parent does:* Draw a line graph on squared paper. Put the roll number across, from 0 to 40, and the number of heads up, from 0 to 6. Put a dot for each roll and join the dots. Mark where the count went down first, and where it wobbled. Write how many times it went back to 6.  
   *Parent says:* Look at the line. Where does it spend most of its time? Did it ever go back to the top?  
@@ -434,9 +434,9 @@ Paati had already gone in to soak the rice for the morning.
   *Parent says:* The colour has had a night to spread. How does each tumbler look now? Is any colour left in a drop?  
   *Child mode:* Look at both tumblers. Draw what you see. Is the colour even?
   - Ask: Is there a drop or a thread of colour left in either tumbler? (good: No, the colour is spread right through.; It has mixed, and it did not go back.)
-  - Note: Both tumblers should look nearly evenly tinted. The cool one may still have a slightly darker area at the bottom. If the colour is still uneven after a day, that is allowed and you can write it down. If you move or bump the tumblers, the colour will mix faster, so keep them steady.
+  - Note: Both tumblers should look nearly evenly tinted. The cool one may still have a slightly darker area at the bottom. If the colour is still uneven after a day, that is allowed and you can write it down. Small currents in the water, which the heavier colour sets going, help the spreading. Jostling alone would take many days to spread a drop across a tumbler. If you move or bump the tumblers, the colour will mix faster, so keep them steady.
 - **s5 (5 min)**  
-  *Parent does:* Write what I think, what I saw and why. Then say what the test cannot tell us. It shows that colour mixes by itself and is faster in warm water. It does not show why. Say how the coins could help to explain it. Pour the coloured water down the sink.  
+  *Parent does:* Write what I think, what I saw and why. Then say what the test cannot tell us. It shows that colour mixes by itself and is faster in warm water. It does not show why, and it cannot tell the jostling of molecules from small currents in the water. Say how the coins could help to explain it. Pour the coloured water down the sink.  
   *Parent says:* Did the colour ever gather back into a drop? What would that have looked like? How could a row of coins help to explain it?  
   *Child mode:* Write what I think, what I saw and why. Say how the coin test is like the ink drop.
   - Note: The ink drop is the coin test with a huge number of coins. Nearly all the arrangements of the colour bits are spread out, so the colour is nearly certain to end up spread. Going back is not forbidden, but with so many particles it is too unlikely ever to be seen. The test cannot show any single molecule. Ask: how could you make the colour gather back? Would that take work from outside?
@@ -524,24 +524,24 @@ Paati had already gone in to soak the rice for the morning.
   *Parent says:* Where has the water gone, if nobody has poured it away? What is left behind?  
   *Child mode:* Look again. Draw the water's edge and any white rim. Write where the water went.
   - Ask: Where has the missing water gone? (good: Into the air, as water vapour.; The water evaporated, and the salt stayed behind.)
-  - Note: A thin white rim of tiny crystals often shows first at the edge, where the water is shallowest. The plain plate should show nothing left. This is the control. It shows that the crystals come from the salt and not from the plate.
+  - Note: A thin white rim of tiny crystals often shows first at the edge, where the water is shallowest. The plain plate should show nothing left, or only a faint ring from minerals in the tap water. This is the control. It shows that the crystals come from the salt and not from the plate.
   - Wait: Wait one day
 - **p1s4 (5 min)**  
   *Parent does:* On day 4, look again. Draw any crystals. Write their shape in words. Compare the salt plate with the plain plate.  
   *Parent says:* What shape are the crystals? Is each one neat or messy? How are they arranged?  
   *Child mode:* Look again. Draw any crystals. Write their shape.
   - Note: By day 4, in a warm, dry place, you may see neat, sharp-edged crystals along the rim, some like tiny cubes. In a humid place there may be only a rim. If the plate is still wet, carry on. The expected result is that the salt plate has crystals and the plain plate has nothing.
-  - Check: Where does the extra disorder go when neat salt crystals grow from salt water? → **Into the air, carried by the water vapour that leaves**
+  - Check: Where does the extra entropy go when neat salt crystals grow from salt water? → **Into the air, carried by the water vapour that leaves**
   - Wait: Wait one day
 - **p1s5 (15 min)**  
   *Parent does:* On day 5, look at the crystals with a magnifier. If you have no magnifier, hold a clear plastic bottle full of water just above the plate and look through it. Draw three crystals as exactly as you can. Count their sides. Write how they are alike and how they are different.  
   *Parent says:* Do the crystals have sharp edges? Are they the same as each other, or all different? Is that order or mess?  
   *Child mode:* Look at the crystals with a magnifier. Draw three of them. Count their sides.
-  - Note: Salt crystals are cubes, though many join in clumps. They look neat even though they formed by chance, because the tiny particles settle into a repeating pattern. If the plate is still wet, look again later and write the date. The test cannot show the tiny particles themselves. Ask: where has the water's disorder gone?
+  - Note: Salt crystals are cubes, though many join in clumps. They look neat even though they formed by chance, because the tiny particles settle into a repeating pattern. If the plate is still wet, look again later and write the date. The test cannot show the tiny particles themselves. Ask: where has the extra entropy gone?
 - **p1s6 (5 min)**  
   *Parent does:* Write what I think, what I saw and why. Say what the test cannot tell us. Say where the entropy went. Scrape the salt into the bin, wash the plates and pour any water down the sink.  
   *Parent says:* The crystals are neat. Did the water pay for that? How could you tell?  
-  *Child mode:* Write what I think, what I saw and why. Say where the water's disorder went.
+  *Child mode:* Write what I think, what I saw and why. Say where the extra entropy went.
   - Note: The test shows crystals forming and water leaving. It does not show the entropy leaving, which we know from the theory. If the salt plate is still wet, wait up to 10 days. Ask: could the crystals form in a closed box?
   - Think: Is a neat crystal a break in the rule that things get messier, or part of it?
 
@@ -633,9 +633,9 @@ Paati had already gone in to soak the rice for the morning.
    **Answer:** A forwards strip with milk spreading into tea, and a backwards strip with milk gathering into a lump. The backwards strip looks wrong. It breaks no rule for single molecules. It is only extremely unlikely.. *Why:* The reversed film looks wrong because it shows a very rare arrangement. No single step breaks a rule.
 10. (perspective) Is the direction of time nothing but rising entropy?  
    **Answer:** Answers vary. A strong answer says that rising entropy explains why we remember the past, but whether time itself is more than that is an open question. No view is marked right.. *Why:* The first view explains the direction of time. The second asks whether time itself is basic. Scientists do not agree.
-11. (mcq) In the 1900s, scientists found that Maxwell's demon cannot beat the second law. Why not?  
-   Options: The demon cannot see molecules / Wiping the record gives out at least as much entropy / Molecules move too slowly to be sorted  
-   **Answer:** Wiping the record gives out at least as much entropy. *Why:* The demon has to remember each molecule and then wipe its memory clean, and the wiping gives out heat. So the total entropy does not fall.
+11. (mcq) A thick rubber band is stretched fast and touched to the wrist. It feels warm. Why?  
+   Options: Stretching leaves the molecules fewer arrangements, so entropy leaves as heat / The air around the band is hotter / Rubber makes heat out of nothing  
+   **Answer:** Stretching leaves the molecules fewer arrangements, so entropy leaves as heat. *Why:* Stretching straightens the long tangled molecules, which leaves them fewer arrangements. The lost entropy comes out as heat. Rubber does not make heat from nothing, and the air round it is no hotter.
 12. (count) Five slips can be put in order in how many ways? Use 5 × 4 × 3 × 2 × 1.  
    **Answer:** 120. *Why:* 5 × 4 = 20, 20 × 3 = 60, 60 × 2 = 120, and 120 × 1 = 120 ways.
 13. (truefalse) A working fridge's back or sides can feel warm.  
@@ -645,9 +645,9 @@ Paati had already gone in to soak the rice for the morning.
 15. (write) Why do phones and computers get warm when they work hard? Say what this has to do with information.  
    **Answer:** Doing work and wiping records gives out heat. Landauer showed that erasing even one bit of information must give out a small amount of heat. Real computers give out far more than this smallest amount.. *Why:* A strong answer links erasing information to heat and says that real machines waste more than the lowest limit.
 ### Fine print, history and the deepest puzzle (challenge) (challenge, 15 questions)
-1. (mcq) A hundred coins could all land heads by chance. Why do we never see it?  
-   Options: The coins would refuse / Only 1 row in a number with 30 zeros is all heads / It is forbidden by a law of coins  
-   **Answer:** Only 1 row in a number with 30 zeros is all heads. *Why:* Nothing forbids it. But all heads is only 1 row among about 1 followed by 30 zeros of rows, so it is far too rare to be seen.
+1. (mcq) Six fair coins are tossed and land HHHHHH. A friend says the coins must be unfair. What is the best reply?  
+   Options: A fair coin cannot give six heads in a row / HHHHHH is as likely as any one row, so it proves nothing / Six heads means the next toss must be tails  
+   **Answer:** HHHHHH is as likely as any one row, so it proves nothing. *Why:* Each particular row of six has the same chance, 1 in 64, however neat it looks. One neat row cannot show that a coin is unfair. We look at neat rows only because we notice them.
 2. (truefalse) If a film of the universe showed milk jumping out of tea, some rule for single molecules would be broken.  
    **Answer:** False. *Why:* False. No single step breaks a rule. The film shows a very rare arrangement, not an impossible move.
 3. (fill) A pack of 52 cards can be put in order in about 8 followed by ____ zeros of ways.  
@@ -672,7 +672,7 @@ Paati had already gone in to soak the rice for the morning.
    **Answer:** By counting alone, a low-entropy start is the least likely thing. *Why:* Counting says that a state with few arrangements is the least likely. Yet the universe began in such a state, and nobody knows why.
 12. (odd) Which is the odd one out and why? Tea cooling, ink spreading, smoke spreading, a swing with no friction.  
    **Answer:** The swing with no friction, because it could run backwards and look just as sensible. The other three change in one direction by themselves.. *Why:* A swing without friction could run either way, as a planet's orbit can. Cooling, spreading ink and spreading smoke all go one way.
-13. (mcq) A hundred coins have 1 followed by 30 zeros of rows. Shaken once a second for the universe's age, what share do you try?  
+13. (mcq) 100 coins have 1 followed by 30 zeros of rows. Shaken each second for the universe's age, what share do you try?  
    Options: About 1 in 3 / About 1 in 3 million million / About 1 in 3,000  
    **Answer:** About 1 in 3 million million. *Why:* The universe is about 4 followed by 17 zeros of seconds old. That is about 1 in 3 followed by 12 zeros of the rows, so you would try only a tiny share.
 14. (write) The Past Hypothesis says the universe began with very low entropy. Why do one-way changes 'live off that beginning'?  
@@ -720,7 +720,7 @@ Paati had already gone in to soak the rice for the morning.
 11. (mcq) A banyan tree builds huge, exact leaf patterns. How does that fit the second law?  
    Options: It takes in sunlight and gives off spread-out heat and water vapour / Plants are exempt from the second law / The banyan makes entropy fall in total  
    **Answer:** It takes in sunlight and gives off spread-out heat and water vapour. *Why:* Living beings pay for their order with concentrated energy such as sunlight, and they give out spread-out heat. The total entropy of tree and surroundings still rises.
-12. (mcq) Why can you remember yesterday but not tomorrow?  
+12. (mcq) On the leading idea, why can you remember yesterday but not tomorrow?  
    Options: The rules for single particles run only forwards / Making a record raises entropy, so records are of the lower-entropy past / Memory makes entropy fall  
    **Answer:** Making a record raises entropy, so records are of the lower-entropy past. *Why:* The one-way direction of time comes from entropy, not from the rules for single particles, which work both ways. A footprint records the foot that came before it.
 13. (mcq) Which question about entropy is still unanswered?  
@@ -732,7 +732,7 @@ Paati had already gone in to soak the rice for the morning.
 
 ## Applications
 - A fridge, a cooler and an air conditioner all make cold by pumping heat out and warming the room. Look at the grille at the back or the outside unit and notice the warm air that comes out, without touching it.
-- Power stations, scooter engines and pressure cookers all lose some heat that cannot be used. Look at the exhaust pipe of a scooter or the cooling tower of a power station and notice the waste heat leaving.
+- Power stations, scooter engines and pressure cookers all lose some heat that cannot be used. From a step away, look at the exhaust pipe of a scooter, and never touch it. Or look at the cooling tower of a power station. Notice the waste heat leaving.
 - Desalination plants at Chennai turn sea water into drinking water. Find out where the nearest plant is, and notice that unmixing salt from water needs a great deal of electricity.
 - Phones and laptops get warm when they work hard, because wiping and moving information gives out heat. Feel your phone after a long video call, and notice where it is warmest.
 - Compressed files and photos are made smaller using a limit worked out by Claude Shannon in 1948. Ask a grown-up to compress a folder on a phone, and think that the limit has an entropy in it.
@@ -766,12 +766,12 @@ Paati had already gone in to soak the rice for the morning.
 ## Jokes
 - Why did the egg refuse to go back together? *It said it was feeling a little scrambled!*
 - What did the milk say to the tea? *'I will mix with you, but I will not unmix!'*
-- Why are coins good at being fair? *Because they never take sides, they just flip over it.*
+- What did the coin say after four heads in a row? *'I am not lucky. I am just one of the sixteen!'*
 - Why did the fridge look so warm at the back? *It was giving all the heat to the kitchen!*
 - What did the neat row of coins say to the die? *'Go easy on me. I am the only one of my kind!'*
-- Why did the ant carry flour from the kolam? *She did not want it to get lost in the crowd.*
-- Why did the number five get so many shuffles? *It was trying to find a good place in the row.*
-- What is a scientist's favourite kind of mixing? *One that nobody can undo, because it saves a lot of work!*
+- What did the ant say about the scattered kolam? *'There is no mess. That is my dinner!'*
+- Why will you never see a shuffled pack in the same order twice? *There are more orders than anyone has ever dealt with!*
+- How do you unmix a cup of tea? *You do not. You drink it and start a new mix!*
 - Why did the second law never go on holiday? *Because the total never goes down, so it is always working overtime.*
 
 ## Connected maths
