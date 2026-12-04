@@ -1,0 +1,679 @@
+{
+ "id": "sci.space-time.space.L4",
+ "title": "What is space? How space bends, and how the universe stretches",
+ "level": 4,
+ "summary": {
+  "text": "Two ants set off side by side and walk perfectly straight, never turning left or right. Can they ever bump into each other? On a flat floor they cannot, but on a ball they must. In this lesson you draw straight lines and triangles on a ball and find that the rules of flat paper break. Then you follow the same idea out to the real space we live in, which bends near stars and has been stretching for billions of years.",
+  "art": "Two ants walking side by side up a large ball along two lines that start parallel at the middle band and meet at the top."
+ },
+ "intro": {
+  "hook": "Hold your two pointing fingers side by side, pointing straight ahead. If each finger travelled straight ahead for ever, would they ever touch? Are you sure? How could you check?",
+  "text": "Most people say no at once. That answer is right for a flat sheet of paper. It is wrong for the surface of a ball, and the Earth is a ball. So the answer depends on the shape of the space you are in. Today you will test the rules of straight lines on a ball. Then you will see how scientists tested the shape of space itself, and what they found.",
+  "art": "A child holding two fingers forward, with dotted lines running from the fingers across a floor and then over the curve of a globe."
+ },
+ "outcomes": [
+  "I can say three different ideas of what space is, and say that science has no final definition of it.",
+  "I can show that on a ball, straight lines that start side by side meet, and a triangle's corners add up to more than two square corners.",
+  "I can explain how a creature living on a surface could find out that the surface is curved without leaving it.",
+  "I can explain Einstein's idea that gravity is the bending of space and time, and say what is wrong with the rubber-sheet picture.",
+  "I can describe two tests that showed space really bends: starlight passing the Sun, and ripples from colliding black holes.",
+  "I can explain what it means that space is stretching, what stretches and what does not.",
+  "I can explain why the farthest things we can see are about 4,600 crore light-years away, though the universe is 1,380 crore years old.",
+  "I can name questions about space that nobody can yet answer, such as its overall shape and what it is made of."
+ ],
+ "explanations": [
+  {
+   "concept": "We find our way in space with three directions and a ruler",
+   "status": "defined",
+   "definition": "Space is where things are and where they move. Any place in space can be given by three measurements, which is why space is said to have three dimensions.",
+   "description": "To tell a friend where a lizard is on the wall, you need two numbers: how far along and how far up. To say where a fly is in the room, you need a third number: how far out from the wall. No fourth number is needed. A dimension is a direction you can measure along, and every place in a room needs three. Distance is how much space lies between two places, and we measure it with a ruler, a tape or a beam of light. All of this works so well that we rarely ask what space itself is.",
+   "examples": [
+    "A train seat needs one number along the track. A place on a chessboard needs two. A flat in a tall building needs three: the street, the building and the floor.",
+    "Distances in space are huge, so astronomers use the light-year, the distance light travels in one year. It is about 9.5 lakh crore kilometres.",
+    "The nearest star after the Sun is about 4.2 light-years away. Its light left about four years ago."
+   ],
+   "perspectives": [],
+   "one_view": "That three measurements fix a place is everyday practice and is agreed. What space is comes next, and that is not agreed.",
+   "art": "A room corner with three arrows along the floor edge, the other floor edge and the wall edge, and a fly whose place is marked by three dotted lines.",
+   "context": "This card says how we measure where things are, before asking what space is."
+  },
+  {
+   "concept": "What is space? A stage, a set of relations, or a thing that can bend",
+   "status": "debated",
+   "definition": "Scientists use 'space' to mean what rulers and light beams measure between things. Science has no final definition of what space is.",
+   "description": "Take everything out of a room: the cot, the air, even the light. Is the room's space still there? People who thought hard about this gave different answers. One answer says space is like a stage that would be there even with no actors. Another says space is only a way of speaking about how far things are from each other, so with no things there is no space. A third says space is itself a kind of thing, which can bend, ripple and stretch. The third answer has passed many tests. But it does not say what space is made of.",
+   "examples": [
+    "Isaac Newton asked us to think of a bucket of water spinning alone in empty space. The water would still climb the sides. He said this shows the bucket is turning compared with space itself.",
+    "Ernst Mach answered in 1883 that the bucket is turning compared with all the distant stars. Take the stars away, and nobody knows what the water would do."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, in England, in his 'Principia' of 1687",
+     "explanation": "Space is absolute. It is the same everywhere and for ever, and it is not changed by anything in it. Things move through it as actors move on a stage."
+    },
+    {
+     "who": "Gottfried Leibniz, in Germany, in letters written in 1715 and 1716",
+     "explanation": "Space is not a thing. It is the order of things beside each other, as a family tree is the order of relatives. Without things, the word 'space' would mean nothing."
+    },
+    {
+     "who": "Jain thinkers, as set out in Umasvati's Tattvartha Sutra, written roughly between the 2nd and 5th centuries CE",
+     "explanation": "Space, called akasha, is one of six real and everlasting substances. Its work is to give room to all the others. It has two parts: the space of the world, where things can be, and endless space beyond, where there is nothing at all."
+    },
+    {
+     "who": "Albert Einstein, in Germany, in 1915",
+     "explanation": "Space and time together form something that has a shape. Matter and energy change that shape, and the shape guides how matter and light move."
+    }
+   ],
+   "art": "Three small panels: an empty stage with curtains, a web of threads joining a few balls with nothing else drawn, and a soft grid that dips under a heavy ball.",
+   "context": "This card gives the main rival ideas of what space is and says honestly that the question is open."
+  },
+  {
+   "concept": "On a flat surface, three rules about straight lines always hold",
+   "status": "defined",
+   "definition": "On a flat surface, the shortest path between two points is a straight line, two straight lines that start side by side never meet, and the three corners of any triangle add up to two square corners, which is 180 degrees.",
+   "description": "A straight line is the shortest path between two points. Stretch a thread tight between two pins and you get one. Lines that run side by side and never meet are called parallel, like the two rails of a railway track. A square corner is the corner of a book or a door, and it measures 90 degrees. Now draw any triangle on paper, tear off its three corners, and put the three points together. They always make a straight edge, which is two square corners. About 300 BCE, in Alexandria in Egypt, Euclid built the whole of geometry on rules like these.",
+   "examples": [
+    "A long thin triangle and a short fat triangle both give exactly 180 degrees.",
+    "The Sulba Sutras of India, such as Baudhayana's, written perhaps between 800 and 500 BCE, give rules for laying out exact squares and square corners with a stretched rope. 'Sulba' means rope or cord.",
+    "Carpenters and masons still mark straight lines by snapping a chalked string."
+   ],
+   "perspectives": [],
+   "one_view": "On a truly flat surface these rules have been proved and no one disputes them. The surprise is that not every surface is flat, as the next card shows.",
+   "art": "A paper triangle with its three corners torn off and placed point to point along a ruler, making a straight edge.",
+   "context": "This card states the flat-paper rules, so that the next card can break them."
+  },
+  {
+   "concept": "On a ball, straight lines meet and triangles have corners that add up to more than 180 degrees",
+   "status": "defined",
+   "definition": "On the surface of a ball, the straightest possible path is part of a great circle, a circle that cuts the ball into two equal halves. Any two great circles meet, and the corners of a triangle made from them add up to more than 180 degrees.",
+   "description": "Stretch a thread tight between two points on a ball. That is the shortest path on the surface, so it is the ball's own straight line. Now start two such lines side by side at the middle of the ball, both pointing to the top. They are parallel at the start. Follow them, and they meet at the top. Next, make a triangle. Go from the top down to the middle band, a quarter of the way round the band, and back up to the top. Every corner is a square corner. Three square corners make 270 degrees. On paper that is impossible.",
+   "examples": [
+    "On the Earth, the lines running north from the Equator through Kochi and through Kolkata start out parallel. They meet at the North Pole.",
+    "A triangle from the North Pole to two points on the Equator a quarter of the way round the Earth has three square corners and three sides of about 10,000 kilometres each.",
+    "In January 2021 an Air India crew of four women pilots, led by Captain Zoya Aggarwal, flew from San Francisco to Bengaluru over the North Pole. On a flat map this looks like a long way round. On the globe it is close to the straightest path."
+   ],
+   "perspectives": [],
+   "one_view": "The geometry of a ball's surface has been used by sailors and astronomers for more than a thousand years, and no one disputes it.",
+   "art": "A globe with a large triangle drawn from the North Pole to two points on the Equator, each corner marked with a small square-corner sign, and the total '270 degrees'.",
+   "context": "This card shows that the rules of straight lines depend on the shape of the surface."
+  },
+  {
+   "concept": "A creature on a surface can discover its curve without ever leaving it",
+   "status": "defined",
+   "definition": "Curvature is how much a surface or a space differs from flat. It can be found from measurements made entirely inside the surface, such as the corners of a large triangle.",
+   "description": "Think of an ant who lives on a huge ball and can never jump off or look down from above. Can she find out that her world is curved? Yes. She can walk out a large triangle, measure its three corners and add them. If they come to more than 180 degrees, her world is curved like a ball. The German mathematician Carl Friedrich Gauss proved in 1827 that this always works. One thing makes it hard. A small triangle on a big ball is almost flat, and its extra angle is tiny. So the ant needs a very big triangle or a very fine measure.",
+   "examples": [
+    "A triangle on the Earth with sides of 100 kilometres has corners that add up to only about six-thousandths of a degree more than 180. That is why the ground looks flat to us.",
+    "A sheet of paper rolled into a tube is still flat in this sense. Triangles drawn on it still add up to 180 degrees, and it unrolls without tearing. The peel of an orange cannot be pressed flat without tearing, which shows a ball is truly curved."
+   ],
+   "perspectives": [
+    {
+     "who": "A story often told about Carl Friedrich Gauss in the 1820s",
+     "explanation": "While mapping the kingdom of Hanover, Gauss measured a triangle between three hilltops, with sides up to about 100 kilometres, to test whether space itself is flat. He found no curve that he could detect."
+    },
+    {
+     "who": "Historians of mathematics such as Ernst Breitenberger, writing in 1984",
+     "explanation": "Gauss did measure that triangle, but as part of ordinary map-making. Nothing he wrote says it was a test of space. The story was probably shaped later, though Gauss did believe that the geometry of space is a matter for measurement."
+    }
+   ],
+   "art": "An ant on a giant ball laying out a triangle with thread and holding a paper square-corner against one corner of it.",
+   "context": "This card explains how a curve can be measured from the inside, which is the only way we can ever measure our own space."
+  },
+  {
+   "concept": "Surveyors' triangles on the curved Earth measured India and its highest mountain",
+   "status": "defined",
+   "definition": "Triangulation is a way of measuring large distances by building a chain of triangles and measuring their corners. Over large distances the sums must allow for the curve of the Earth.",
+   "description": "In 1802 surveyors measured a base line about 12 kilometres long near St Thomas Mount in Chennai. From that one line they built triangle after triangle, northwards across India, measuring only the corners. This Great Trigonometrical Survey took most of the century. The triangles were so large that their corners added up to more than 180 degrees, and the surveyors had to correct every one for the Earth's curve. Even their hanging weights did not point truly down near the Himalayas, because the mass of the mountains pulled the weights slightly sideways. From these triangles the height of the world's highest peak was first worked out.",
+   "examples": [
+    "By the usual account it was Radhanath Sikdar, a mathematician from Bengal working for the Survey, who in about 1852 worked out that 'Peak XV' was the highest mountain known. The peak was later named after George Everest, a British head of the Survey.",
+    "Sikdar had to correct for the bending of light in the air and for the curve of the Earth across more than 150 kilometres.",
+    "Hundreds of Indian flag-carriers, instrument-bearers and calculators did the work of the Survey. Most of their names were not recorded."
+   ],
+   "perspectives": [],
+   "one_view": "That large survey triangles on the Earth exceed 180 degrees is measured fact. Exactly how much of the Everest calculation was Sikdar's is argued by historians, so the card says 'by the usual account'.",
+   "art": "A map of India with a chain of triangles running from Chennai up to the Himalayas, and a small figure at a desk covered in sums.",
+   "context": "This card shows curved-surface geometry at work in India, and credits the people who did it."
+  },
+  {
+   "concept": "There is a third kind of surface, curved like a saddle, where triangles add up to less than 180 degrees",
+   "status": "defined",
+   "definition": "A surface can be flat, curved like a ball, or curved like a saddle. On a saddle-like surface, lines that start parallel spread apart, and a triangle's corners add up to less than 180 degrees.",
+   "description": "For about 2,000 years after Euclid, mathematicians tried to prove that parallel lines must stay the same distance apart. They failed. Around 1830 two men, working separately, saw why. János Bolyai, a young army officer in Hungary, and Nikolai Lobachevsky, a professor in Kazan in Russia, each built a complete geometry in which parallel lines spread apart. It had no contradictions. So Euclid's rule was not the only possible one. In 1854 the German mathematician Bernhard Riemann went further. He showed how any space, with any number of dimensions, could be curved. He added that the true shape of our own space can be found only by measuring.",
+   "examples": [
+    "The frilly edge of a kale or lettuce leaf, and of some corals, is a saddle-like surface. There is more edge than a flat sheet has room for, so the edge ruffles.",
+    "In 1997 the Latvian mathematician Daina Taimina, working in the United States, crocheted the first lasting models of this surface out of wool, so that students could hold one and fold straight lines on it.",
+    "Gauss had reached similar ideas earlier and kept them private. When Bolyai's father sent him the son's work, Gauss replied that he could not praise it, because he had thought of it himself. János Bolyai never published again."
+   ],
+   "perspectives": [],
+   "one_view": "That these three geometries are all free of contradiction is proved mathematics. Which one fits our space is a question of measurement, taken up in a later card.",
+   "art": "Three surfaces in a row, a flat sheet, a ball and a saddle, each with a triangle drawn on it and the labels 'exactly 180', 'more than 180' and 'less than 180'.",
+   "context": "This card completes the set of possible shapes and credits the people who found the third one."
+  },
+  {
+   "concept": "Einstein's idea: gravity is the bending of space and time",
+   "status": "defined",
+   "definition": "In Einstein's general theory of relativity, of 1915, mass and energy bend space and time around them. Freely falling things and light follow the straightest paths there are in that bent space and time.",
+   "description": "Newton said gravity is a pull between any two masses. It worked superbly, but he could not say how the pull crosses empty space. Einstein gave a new answer. A mass such as the Sun changes the shape of space and time around it. A planet is not being pulled. It is going as straight as it can, as the ants on the ball did, and the bent shape turns its path into an orbit. A person in a falling lift feels no weight at all, and that was Einstein's clue. Science has no final definition of time or of matter either, only ways of measuring them.",
+   "examples": [
+    "Throw a ball across a room. Its curved path is the straightest path it can take through space and time bent by the Earth.",
+    "Astronauts on the space station float because they are falling freely around the Earth all the time. Gravity up there is still about nine-tenths as strong as on the ground.",
+    "The physicist John Wheeler summed it up: matter tells space and time how to curve, and curved space and time tell matter how to move."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, in 1687 and in a letter of 1693",
+     "explanation": "Every mass attracts every other mass with a force that weakens with distance. His law predicts orbits and tides very exactly. Newton himself wrote that a force acting across empty space with nothing in between seemed absurd to him, and that he would not guess at its cause."
+    },
+    {
+     "who": "Albert Einstein, in 1915, with mathematics he learned from his friend Marcel Grossmann",
+     "explanation": "There is no force of gravity acting across a gap. There is only the shape of space and time. Where Newton's law and Einstein's theory give different numbers, every test so far has agreed with Einstein."
+    },
+    {
+     "who": "Physicists working on quantum gravity today",
+     "explanation": "Einstein's theory cannot be the last word. It does not fit together with quantum physics, the theory of very small things, and it breaks down at the centre of a black hole. A deeper theory is still being looked for."
+    }
+   ],
+   "art": "The Sun sitting in a gently dipped grid, with a planet following a curved path round it and a small label on the planet: 'I am going straight'.",
+   "context": "This card gives Einstein's explanation of gravity, built on the curved-surface ideas from the earlier cards."
+  },
+  {
+   "concept": "The rubber-sheet picture of bent space helps, and it also misleads",
+   "status": "defined",
+   "definition": "The rubber-sheet model shows a heavy ball making a dip in a stretched sheet, with smaller balls rolling round the dip. It is an aid for the imagination and not a true picture of bent space and time.",
+   "description": "You may have seen this picture: a heavy ball on a stretched sheet, and marbles circling the dip. It gives the feeling of Einstein's idea, but it has three faults. First, the marbles roll into the dip only because the real Earth pulls them down. So the model uses gravity to explain gravity. Second, the sheet is a flat surface bent in a third direction. Real space is not bent 'into' anything that we know of. Third, the sheet bends only space. Near the Earth, almost all of what we feel as gravity comes from the bending of time: clocks lower down run slightly slower.",
+   "examples": [
+    "A clock on the floor runs slower than a clock on a table by a very tiny amount, and the best clocks can now measure it. That difference in time, from place to place, is what makes a dropped mango fall.",
+    "A better small picture is the two ants on the ball. Nothing pulls them, and no outside dip is needed. The shape of their surface is enough."
+   ],
+   "perspectives": [],
+   "one_view": "Physicists agree about the faults of the rubber-sheet picture. It is still used because nobody has found a simple picture that is right in every way.",
+   "art": "A rubber sheet with a heavy ball and a circling marble, with three small warning tags: 'what pulls the marble down?', 'bent into what?' and 'where is time?'.",
+   "context": "This card checks a famous picture for errors, so that you do not learn a false simplification."
+  },
+  {
+   "concept": "Test one: starlight bends as it passes the Sun",
+   "status": "defined",
+   "definition": "Light passing a large mass follows the bent space and time around it, so its path curves. Light that grazes the edge of the Sun is turned by about 1.75 arcseconds.",
+   "description": "If space is bent near the Sun, then light from a star passing close to the Sun should bend, and the star should appear slightly out of place. Stars near the Sun can be seen only during a total eclipse, when the Moon covers the Sun. On 29 May 1919, two British teams photographed such an eclipse. Arthur Eddington went to the island of Príncipe, off West Africa. Andrew Crommelin and Charles Davidson went to Sobral in Brazil. The stars were out of place by about the amount Einstein had predicted, which is twice what Newton's ideas would give. The shift is extremely small.",
+   "examples": [
+    "An arcsecond is one part in 3,600 of a degree. A shift of 1.75 arcseconds is the width of a one-rupee coin seen from about two and a half kilometres away.",
+    "Einstein's theory also explained an old puzzle. The oval orbit of Mercury slowly swings round a little faster than Newton's law allows. The extra swing is so slight that one full extra turn would take about 30 lakh years.",
+    "Before Einstein, the French astronomer Urbain Le Verrier guessed in 1859 that an unseen planet, which was named Vulcan, was tugging Mercury. Nobody ever found it."
+   ],
+   "perspectives": [
+    {
+     "who": "Arthur Eddington and Frank Dyson, reporting in London in November 1919",
+     "explanation": "The photographs agree with Einstein and not with Newton. Space near the Sun is bent."
+    },
+    {
+     "who": "Some astronomers at the time, and later historians who re-examined the photographic plates",
+     "explanation": "The 1919 photographs were few and some were blurred, and Eddington already believed Einstein. The result was fair but not strong. Radio telescopes have since measured the bending to better than one part in a thousand, and it matches Einstein."
+    }
+   ],
+   "art": "The dark disc of an eclipsed Sun with a star beside it, a solid line showing the star's light bending past the Sun to a telescope, and a dotted line to where the star seems to be.",
+   "context": "This card gives the first famous test of bent space, with its real doubts."
+  },
+  {
+   "concept": "Test two: space can ripple, and the ripples have been caught",
+   "status": "defined",
+   "definition": "A gravitational wave is a ripple in the shape of space and time that spreads outwards at the speed of light when very large masses speed up or collide. As it passes, it stretches and squeezes distances by a very tiny amount.",
+   "description": "If space can bend, a violent event should send ripples through it. Einstein predicted this in 1916 and doubted that anyone would ever detect them. On 14 September 2015, two giant instruments in the United States, called LIGO, caught one. Each has two arms 4 kilometres long, set in an L shape, with laser light running up and down them. A passing ripple made one arm a little longer and the other a little shorter, by a length hundreds of times smaller than a proton, the tiny particle at the centre of a hydrogen atom. The ripple came from two black holes that had spiralled together about 130 crore years ago.",
+   "examples": [
+    "In 1970 C. V. Vishveshwara, a physicist from Bengaluru, calculated how a black hole 'rings' like a struck bell after it is disturbed. The 2015 signal ended with exactly such a ringing.",
+    "Sanjeev Dhurandhar and his students in Pune worked out, from the late 1980s, ways to pick such a faint signal out of noise. For years many physicists thought the search was hopeless.",
+    "A third detector, LIGO-India, is being built in Hingoli district in Maharashtra. It will help to pinpoint where in the sky each ripple comes from."
+   ],
+   "perspectives": [],
+   "one_view": "Hundreds of such ripples have now been recorded by detectors in three countries, and their shapes match Einstein's theory. No rival explanation is held by working physicists.",
+   "art": "Two black holes spiralling together with ripples spreading out, and far away an L-shaped building with a laser beam in each arm.",
+   "context": "This card gives the most direct evidence that space is a thing that can move, and names the Indian scientists who made it possible."
+  },
+  {
+   "concept": "The universe is stretching: far galaxies are getting farther apart",
+   "status": "defined",
+   "definition": "The expansion of the universe means that the distances between far-apart galaxies are growing. The farther apart two galaxies are, the faster the distance between them grows.",
+   "description": "A galaxy is a huge family of stars. Light is a wave, and the length of the wave sets its colour. From 1912 the American astronomer Vesto Slipher found that the light of most galaxies arrives with its waves stretched longer, towards the red. In 1927 the Belgian priest and physicist Georges Lemaître put this together with Einstein's theory. He concluded that the universe is expanding, and he worked out the rate. Few people read his paper, which was in French. In 1929 Edwin Hubble, with his assistant Milton Humason, published better measurements and the rule became famous under Hubble's name. In 2018 astronomers voted to call it the Hubble-Lemaître law.",
+   "examples": [
+    "At today's rate, a very long stretch of empty space grows by about 7 parts in 100 in a hundred crore years.",
+    "The distances to galaxies were measured with a method found by Henrietta Leavitt in 1912. She showed that a certain kind of pulsing star tells you its true brightness by how slowly it pulses.",
+    "Milton Humason left school at fourteen and first worked at the observatory driving mules and cleaning floors. He became one of its finest observers."
+   ],
+   "perspectives": [],
+   "one_view": "That far galaxies are moving apart has been measured in several separate ways and is agreed. How best to describe it is argued in the next card.",
+   "art": "A row of galaxies at increasing distances, each with a longer arrow pointing away, and a light wave below that is drawn tighter at the near end and stretched at the far end.",
+   "context": "This card tells what was found about far galaxies and who found it."
+  },
+  {
+   "concept": "Is space itself stretching, or are galaxies simply moving apart? And why you are not stretching",
+   "status": "defined",
+   "definition": "Things held together by their own forces, such as atoms, people, planets and galaxies, do not grow as the universe expands. Only the distances between far-apart groups of galaxies grow.",
+   "description": "Most books say that space itself stretches and carries the galaxies apart, like raisins in rising dough. This picture explains why very distant galaxies can separate faster than light travels: nothing is racing through space. But it leads to a wrong guess, that everything is swelling. Your room is not growing. Atoms are held by electric forces, and the Earth, the Sun's family and our galaxy are held by gravity. These holds are far stronger than the gentle expansion. Even the nearest large galaxy, Andromeda, is moving towards us. Only across gaps of many millions of light-years does the expansion win.",
+   "examples": [
+    "Andromeda is about 25 lakh light-years away and is approaching our galaxy at about 110 kilometres each second.",
+    "Light crossing the expanding universe has its waves stretched on the way. Light that set out as visible light from the earliest galaxies reaches us as invisible infrared rays."
+   ],
+   "perspectives": [
+    {
+     "who": "Most textbooks, and cosmologists such as Tamara Davis and Charles Lineweaver, in 2004",
+     "explanation": "Space itself expands. The galaxies sit still in space while the space between them grows. This picture gives right answers about the stretching of light and about galaxies separating faster than light."
+    },
+    {
+     "who": "Emory Bunn and David Hogg in 2009, and John Peacock in 2008",
+     "explanation": "Saying 'space stretches' makes people imagine a force that tugs on everything, and there is no such force. It is just as correct to say that the galaxies are moving apart and their light is stretched by that motion. The mathematics is the same, and the two pictures are two ways of describing it."
+    }
+   ],
+   "art": "A loaf of raisin bread rising, with the raisins the same size before and after and only the gaps between them larger.",
+   "context": "This card says exactly what grows in an expanding universe, and shows that scientists argue about the best words for it."
+  },
+  {
+   "concept": "The universe is not expanding into anything that we know of",
+   "status": "idea",
+   "definition": "In Einstein's theory, an expanding space needs no outside to expand into and no edge. Expansion means only that distances measured inside the space grow.",
+   "description": "A balloon swells into the air of the room. So people ask what the universe swells into. The mathematics does not need any outside. Remember the ant on the ball, who measured her curved world without leaving it. In the same way, 'expanding' is something measured from inside: yesterday's distances between far galaxies were smaller than today's. That is all the word claims. If space goes on for ever, it was endless yesterday too, and every distance in it has grown. An endless thing can still stretch. Whether anything lies 'outside' our space is not known, and no measurement has reached it.",
+   "examples": [
+    "Think of the whole numbers 1, 2, 3 and so on, for ever. Double every one, and you get 2, 4, 6 and so on. The gaps have all doubled, and the list did not need any extra room.",
+    "There is no centre either. From any galaxy, all the far galaxies are seen moving away."
+   ],
+   "perspectives": [
+    {
+     "who": "Most cosmologists, following Einstein's theory",
+     "explanation": "Asking what is outside space may be like asking what is north of the North Pole. The question sounds sensible, but the words stop having a meaning there."
+    },
+    {
+     "who": "Physicists who study ideas of many universes, such as Andrei Linde",
+     "explanation": "Our expanding region may be one bubble among very many in a larger space that we cannot see. This comes out of some theories of the early universe. Nobody has found a way to test it yet."
+    }
+   ],
+   "art": "A number line with dots at 1, 2, 3, 4 and below it the same dots moved to 2, 4, 6, 8, both lines running off the page at each end.",
+   "context": "This card answers the question every child asks about expansion, and says what is unknown."
+  },
+  {
+   "concept": "We can see things that are now about 4,600 crore light-years away, in a universe 1,380 crore years old",
+   "status": "defined",
+   "definition": "The observable universe is the part of the universe from which light has had time to reach us. Its edge is now about 4,600 crore light-years away in every direction.",
+   "description": "The universe has been expanding for about 1,380 crore years, which is 13.8 billion years. Light travels one light-year in a year. So you might expect that the farthest thing we could see is 1,380 crore light-years away. The real figure is more than three times larger. While the oldest light was travelling towards us, the space behind it went on stretching. The places that sent out that light are now about 4,600 crore light-years away. We see them only as they were long ago. What they look like today, nobody can see. Beyond that distance there is surely more universe, whose light has not yet arrived.",
+   "examples": [
+    "An ant walks along a rubber band towards your finger while you keep stretching the band. When she arrives, the place she started from is much farther away than the distance she actually walked.",
+    "The observable universe is about 9,300 crore light-years across. It holds, by rough count, some lakhs of crores of galaxies."
+   ],
+   "perspectives": [],
+   "one_view": "The size of the observable universe follows from the measured expansion and is agreed to within a few parts in a hundred. What lies beyond it cannot be observed.",
+   "art": "A circle with the Earth at its centre labelled 'what we can see', a small ant on a stretching rubber band below, and beyond the circle a faded continuation marked 'light not yet arrived'.",
+   "context": "This card deals with a number that looks like a mistake and shows why it is right."
+  },
+  {
+   "concept": "The overall shape of space: flat as far as anyone can measure, and nobody knows the whole",
+   "status": "debated",
+   "definition": "Space as a whole could be flat, curved like a ball or curved like a saddle. Measurements show that the part we can see is flat to better than one part in a hundred.",
+   "description": "Astronomers have done the ant's triangle test on the universe. The oldest light in the sky has a pattern of slightly hotter and cooler patches. Physics gives the true size of a typical patch, and the distance the light has travelled is known. That makes a long thin triangle with us at one corner. If space were curved like a ball, the patches would look larger than they should. If it were saddle-shaped, they would look smaller. They look just the size that flat space gives. But we have measured only the part we can see. A small enough piece of a huge ball looks flat too.",
+   "examples": [
+    "In 1998 a telescope called BOOMERanG hung under a balloon circling Antarctica gave the first sharp answer that space is close to flat. The Planck satellite sharpened it in 2013 and 2018.",
+    "Flat space could still be finite. In a video game, a spaceship that leaves the right edge of the screen comes back on the left. Space might join up with itself like that."
+   ],
+   "perspectives": [
+    {
+     "who": "The Planck satellite team, in 2018, combining several kinds of measurement",
+     "explanation": "Space is flat to within about half a part in a hundred. Nothing in the data calls for any curve."
+    },
+    {
+     "who": "Eleonora Di Valentino, Alessandro Melchiorri and Joseph Silk, in 2019",
+     "explanation": "Taken alone, the Planck satellite's measurements slightly favour a universe curved like a ball and closed on itself. Most cosmologists think this is a chance wobble in the data, but it has not been explained away fully."
+    },
+    {
+     "who": "Astronomers who look for a universe that joins up with itself, such as Neil Cornish, David Spergel and Glenn Starkman",
+     "explanation": "If space were finite and smaller than the part we can see, the oldest light would show matching circles in opposite parts of the sky. Searches since 2004 have found none. So if space does join up, it does so on a scale larger than we can see."
+    }
+   ],
+   "art": "Three views of the same spotted sky with spots drawn big, medium and small, labelled 'ball-shaped', 'flat' and 'saddle-shaped', with a tick on the middle one and a question mark above all three.",
+   "context": "This card tells how the shape of our space was measured and where the measuring runs out."
+  },
+  {
+   "concept": "What is space made of? Three untested ideas",
+   "status": "idea",
+   "definition": "Quantum gravity is the name for the theory, not yet found, that would join Einstein's theory of bent space and time with quantum physics. Several candidates say that space is not smooth or not basic.",
+   "description": "Water looks smooth, but it is made of molecules. Could space be like that? Einstein's theory treats space as perfectly smooth. Quantum physics, which rules the very small, suggests nothing is perfectly smooth. Physicists expect the two to clash at a length called the Planck length. It is about a millionth of a billionth of a billionth of a billionth of a centimetre. No instrument can look at anything so small, or anywhere near it. So there are ideas and no tests yet. Every one of these ideas says that the space we move through is built from something that is not space.",
+   "examples": [
+    "In 1986 Abhay Ashtekar, a physicist born in Maharashtra, rewrote Einstein's equations in a new form. From it grew loop quantum gravity, in which space is woven from tiny loops, and areas and volumes come in smallest possible steps.",
+    "String theory says the basic things are tiny vibrating strings, and needs more dimensions of space than the three we see, curled up too small to notice.",
+    "Mark Van Raamsdonk proposed in 2010 that space is stitched together by a link between particles called entanglement. Remove the links, and space would fall apart."
+   ],
+   "perspectives": [
+    {
+     "who": "Abhay Ashtekar, Carlo Rovelli and Lee Smolin, on loop quantum gravity",
+     "explanation": "Space is made of grains. There is a smallest possible area and a smallest possible volume, as there is a smallest possible amount of water, one molecule."
+    },
+    {
+     "who": "String theorists, such as Ashoke Sen of India and Edward Witten",
+     "explanation": "Space and gravity both arise from the vibrations of strings. The theory joins gravity with the other forces in one mathematical frame, though it has made no prediction that has been tested."
+    },
+    {
+     "who": "Critics of both, such as the physicist Sabine Hossenfelder",
+     "explanation": "After forty years neither approach has been checked against an experiment. Beautiful mathematics is not evidence, and the search may need new ideas or new kinds of measurement."
+    }
+   ],
+   "art": "A magnifying glass over a smooth grid of space, showing inside the glass a woven mesh of tiny linked loops with a question mark.",
+   "context": "This card takes the question 'what is space?' to the edge of today's physics and says plainly that nothing here is tested."
+  },
+  {
+   "concept": "Old Indian thinkers disagreed about space, as physicists do now",
+   "status": "idea",
+   "definition": "Indian schools of thought used words such as akasha and dik for space, and gave different accounts of what space is.",
+   "description": "The question in this lesson is old in India, and the answers differed. The Vaisheshika school, whose founding text is credited to the sage Kanada, listed nine basic kinds of real thing. Two of them concern space: akasha, an all-filling substance, and dik, direction, by which we say east, west, near and far. The Jains held that space is a substance whose one work is to give room, and that beyond the world lies endless space where nothing can move. Many Buddhist thinkers answered that space is not a thing at all. It is only the absence of anything in the way.",
+   "examples": [
+    "The Jain view has two more substances beside space: one that lets things move and one that lets them rest. Outside the world these are missing, which is why nothing can travel there.",
+    "The Buddhist answer is close to Leibniz's, more than a thousand years before him. The Jain and Vaisheshika answers are closer to Newton's."
+   ],
+   "perspectives": [
+    {
+     "who": "The Vaisheshika school, in the Vaisheshika Sutra credited to Kanada",
+     "explanation": "Space is real and is a substance. Direction is a separate real thing, one and all-reaching, and it is what makes 'here' different from 'there'."
+    },
+    {
+     "who": "Buddhist philosophers of the Sautrantika school, as reported in Vasubandhu's Abhidharmakosha of about the 4th or 5th century CE",
+     "explanation": "Space is only a name for the lack of anything that blocks. A lack is not a thing, so space is not among the real things of the world."
+    },
+    {
+     "who": "Gaudapada, an early teacher of Advaita Vedanta, in his verses on the Mandukya Upanishad",
+     "explanation": "Space is one and undivided. A pot seems to enclose a separate space, but when the pot breaks, nothing has to rejoin. He uses this as a picture of how the one consciousness only seems divided into many selves."
+    }
+   ],
+   "art": "Three clay pots in a row: one with the space inside coloured as a substance, one with the inside left as blank paper, and one broken, with the same sky colour inside and outside.",
+   "context": "This card sets India's old debates about space beside the modern ones and shows that they ask the same question."
+  },
+  {
+   "concept": "Living beings build their own maps of space",
+   "status": "defined",
+   "definition": "Animals, including humans, find their way using inner maps made by the nervous system or by other means. Different beings measure space in different ways.",
+   "description": "The space of physics is one matter, and the space a living being finds their way in is another. A desert ant in the Sahara walks a winding path to find food and then runs home in a straight line. In 2006 scientists glued tiny stilts to some ants' legs for the walk home. Those ants ran too far. Ants with shortened legs stopped too soon. The ants had been counting their steps. Honeybees tell hive-mates where flowers are by a dance that gives the direction and the distance. In the brains of rats, and of humans, special cells fire in a grid pattern as the animal moves about.",
+   "examples": [
+    "May-Britt Moser and Edvard Moser found the grid cells in Norway in 2005. With John O'Keefe, who had found 'place cells' in 1971, they received a Nobel Prize in 2014.",
+    "A bat maps a dark cave by the echoes of the bat's own calls. A plant's root grows towards water and away from light. Whether any of them experiences space as we do, nobody knows."
+   ],
+   "perspectives": [
+    {
+     "who": "Immanuel Kant, in Germany, in 1781",
+     "explanation": "Space is not something we learn from the world. It is the form in which our minds arrange everything we sense. We can never step outside it to see what things are like apart from it."
+    },
+    {
+     "who": "Hermann von Helmholtz, a German scientist, in 1870",
+     "explanation": "If we lived in a curved space, our senses would get used to it, and curved geometry would feel natural. So the geometry we find obvious is a habit learned from experience, and could be otherwise."
+    }
+   ],
+   "art": "A desert ant on tiny stilts running past a nest hole, a honeybee dancing in a figure of eight, and a rat walking over a floor marked with a honeycomb pattern of dots.",
+   "context": "This card turns from the space of physics to the space that living beings map for themselves."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A large mass can act as a lens, bending the light of a galaxy behind it into arcs or a full ring.",
+   "evidence": "The first case was found in 1979, when two matching images of one very distant bright object were seen on either side of a nearer galaxy. Thousands of arcs and rings have since been photographed, and astronomers use them to see galaxies too faint to see directly."
+  },
+  {
+   "text": "A spinning mass drags the space around it slowly round with it.",
+   "evidence": "Einstein's theory predicts this very small effect. Laser measurements of two mirror-covered satellites, reported in 2004, and a satellite carrying four very exact spinning balls, reported in 2011, both found the Earth dragging space round by about the predicted amount."
+  },
+  {
+   "text": "Pairs of dead stars that orbit each other slowly spiral together, at exactly the rate expected if they are losing energy as ripples in space.",
+   "evidence": "Russell Hulse and Joseph Taylor found the first such pair in 1974. Over decades its orbit shrank by a few metres a year, matching Einstein's prediction closely. This was strong evidence for gravitational waves forty years before one was caught directly."
+  },
+  {
+   "text": "The expansion of the universe is not slowing down. For about the last 500 crore years it has been speeding up.",
+   "evidence": "In 1998 two teams measuring exploding stars in far galaxies found them fainter, and so farther away, than a slowing universe would allow. Later measurements of the oldest light and of the spacing of galaxies agree. The cause is not known."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Gravity does not come from bent space at all. The law of gravity simply changes where the pull is very weak.",
+   "who": "Mordehai Milgrom, in Israel, since 1983, and Jacob Bekenstein, who built a fuller version in 2004",
+   "for": "Stars at the edges of galaxies go round faster than Einstein's theory allows for the matter we can see. A changed law of gravity predicts those speeds well, galaxy by galaxy, without adding any unseen matter.",
+   "against": "The changed law does poorly for clusters of galaxies and for the pattern in the oldest light. In 2017 a gravitational wave and light from the same collision arrived within two seconds of each other after 13 crore years, which ruled out several versions.",
+   "status": "minority",
+   "context": "This is a serious rival to part of Einstein's picture. Most astronomers prefer unseen 'dark matter', which also has never been caught."
+  },
+  {
+   "claim": "Space is not a real thing. It is only our name for how far apart things are.",
+   "who": "Gottfried Leibniz in 1716, Ernst Mach in 1883, and in a modern form the physicist Julian Barbour",
+   "for": "Nobody has ever measured space itself. Every measurement compares one thing with another: a ruler with a table, a light beam with a clock. A theory should speak only of what can be compared.",
+   "against": "Gravitational waves carry energy across regions with nothing in them, and they moved the mirrors of LIGO. It is hard to see how a mere name could do that. Defenders reply that the waves are changes in relations between things.",
+   "status": "debated",
+   "context": "This is the oldest debate about space. Einstein's theory changed it and did not end it."
+  },
+  {
+   "claim": "The universe is expanding at one agreed rate.",
+   "who": "Two groups of astronomers who measure the rate in different ways",
+   "for": "Teams led by Adam Riess measure distances to nearby galaxies step by step, and find a rate of about 73 in the usual units. The Planck satellite team works forwards from the oldest light and predicts about 67. Each group has checked its own work for years.",
+   "against": "The two numbers should be the same and are not. Wendy Freedman's team, using different stars, gets a value in between. Either one method has a hidden error, or something is missing from our picture of the universe.",
+   "status": "debated",
+   "context": "The fact of expansion is agreed. Its exact rate is one of the sharpest open arguments in astronomy today."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Take everything out of the universe: every star, every atom, all light. Is there still space? Could there be 'somewhere' with nothing in it?",
+   "kind": "deep",
+   "hint": "Try to say how you would check, and what you would check it with."
+  },
+  {
+   "q": "The ant found the curve of her ball without leaving it. Is there anything about the world that could never be found out from inside it?",
+   "kind": "deep",
+   "hint": "Think about what the ant's triangle could tell her, and whether it could tell her what the ball is sitting in."
+  },
+  {
+   "q": "A planet goes 'as straight as it can' and still moves in a circle. So what does 'straight' really mean?",
+   "kind": "deep",
+   "hint": "Go back to the thread pulled tight on the ball. What made that path the straight one?"
+  },
+  {
+   "q": "Space looks flat in the part we can see. The ground also looks flat from where you stand. What should we say about the shape of the whole, when we can measure only a part?",
+   "kind": "big",
+   "hint": "Think about how people first became sure that the Earth is round, and what they had to measure."
+  },
+  {
+   "q": "The parts of the universe whose light will never reach us can never affect us in any way. Are they real in the same way that your street is real?",
+   "kind": "big",
+   "hint": "Ask what you mean by 'real' for a place you have never been to on Earth. Science has no final definition of the word."
+  },
+  {
+   "q": "A bee, a bat, a desert ant and you each build a different map of the same garden. Is there one true space that all four maps are about?",
+   "kind": "big",
+   "hint": "List what all the maps must agree on for any of the four to find the same flower."
+  },
+  {
+   "q": "Bolyai's geometry was ignored and Lemaître's paper went unread, while the same ideas became famous under other names. Who should get the credit for an idea: the first to think it, the first to publish it, or the one who convinces everybody?",
+   "kind": "big",
+   "hint": "Think about what each of those three people added that the others did not."
+  },
+  {
+   "q": "If space is made of tiny grains too small for any instrument to see, could we ever know it? What would count as evidence?",
+   "kind": "deep",
+   "hint": "Nobody had seen a molecule in 1900, yet scientists became sure of them. Find out what convinced them."
+  }
+ ],
+ "story": {
+  "title": "The Ant on Ponni Akka's Pot",
+  "mins": 8,
+  "read_aloud": true,
+  "note": "A made-up story set in Manamadurai in Tamil Nadu, a town known for its potters. The people are imagined. What is real: on a ball, a triangle can have three square corners. A small patch of a large ball is nearly flat. Measurements of the oldest light show that the part of space we can see is flat as far as anyone can tell. The picture of the space inside a pot comes from Gaudapada's verses on the Mandukya Upanishad. Worker ants are female.",
+  "text": [
+   "Ponni akka's wheel stood under a neem tree in Manamadurai, and beside it stood the biggest pot Thenmozhi had ever seen. It was as round as a full moon and as high as her chest. It was for storing paddy, and it had been drying for three days.",
+   "Thenmozhi was nine. So was her friend Irfan, who had brought his geometry box, because they were supposed to be doing homework. The homework said: draw three triangles and show that the corners add up to two square corners.",
+   "Irfan had drawn his on a slab of flat clay with a nail. He checked each one with the corner of his set square. 'Done,' he said. 'It is always the same. It is a law.'",
+   "An ant was walking up the side of the big pot. Thenmozhi watched her go. 'Akka,' she said, 'does the ant know the pot is round?'",
+   "'Ask her,' said Ponni akka, without looking up from her wheel.",
+   "'She cannot see the whole pot. She is too small. To her it must look like a flat floor, going on and on.'",
+   "'Then she could find out the way you find out anything,' said Ponni akka. 'By measuring.' She dipped a thread in red ochre and held it out. 'Pull this tight between two points on my pot. That is the straightest road an ant can walk there.'",
+   "Thenmozhi made a dot at the very top of the pot. She pulled the red thread tight down to the widest part and pressed it, and it left a fine red line. She walked a quarter of the way round the pot and pulled a second line down from the same dot. Then she joined the two bottom ends along the widest part.",
+   "'A triangle,' she said. 'A fat one.'",
+   "'Measure the corners,' said Irfan, and passed her the set square.",
+   "She held it against the bottom left corner. It fitted. A square corner. She tried the bottom right. A square corner again. She tried the top, and stood still.",
+   "'Three square corners,' she said.",
+   "'That is not possible,' said Irfan. He measured all three himself, twice. Then he sat down on the ground. 'It is a law,' he said, less loudly.",
+   "'On my slab it is a law,' said Ponni akka. 'On my pot there is another law. The clay is the same. The shape is different.' She stopped the wheel. 'If your ant were clever, she would draw a big triangle and measure it. If she got more than two square corners, she would know she lives on a pot. She would never have to fly off and look.'",
+   "'What if she drew a tiny triangle?' asked Thenmozhi. She drew one no bigger than her thumbnail, near the top. The set square would not go in, so she looked closely. The little triangle looked just like Irfan's on the slab.",
+   "'A small piece of a big pot is nearly flat,' said Ponni akka. 'That is why your ant is fooled. That is also why I can press a flat stamp on a round pot, if the stamp is small.'",
+   "Thenmozhi looked up through the neem leaves. 'Akka. Are we ants? Is the sky a slab or a pot?'",
+   "Ponni akka laughed. 'My mother used to say something else about pots. She said a potter does not make the space inside. The space was already there. I only put a wall of clay around a little of it, and people say, the space in the pot. Break the pot, and where does that space go? It goes nowhere. It was never apart.' She wiped her hands. 'As for the sky, ask Selvi.'",
+   "Selvi was Ponni akka's daughter, home from her college in Madurai, where she studied physics. She came out with her tea and listened.",
+   "'People have done the ant's test on the sky,' she said. 'They used the oldest light there is, and a triangle so long that light took almost the whole age of the universe to run down its sides. The corners came out as on Irfan's slab. Flat.'",
+   "'So it is a slab,' said Irfan, sitting up.",
+   "'Or a pot so big that all we can see is the thumbnail,' said Selvi. 'Nobody can tell which. And near every star the slab has a small dent. That much we have measured.'",
+   "The ant reached the rim of the pot, walked once round it, and started down the other side.",
+   "'She is going straight,' said Thenmozhi. 'She thinks she is going straight. And she is. And she will come back to where she started.' She frowned. 'If I walked straight for long enough, would I?'",
+   "'On the Earth, yes,' said Selvi. 'In the sky, that is your homework.'"
+  ],
+  "epiphany": "A rule that never fails on a flat slab fails on a pot, and the only way to know which one you live on is to measure a triangle big enough. Thenmozhi saw that 'straight' and 'flat' are things you test from the inside, and that a test on a small patch cannot speak for the whole.",
+  "ask": [
+   "Irfan said the triangle rule is a law. Was he wrong, or was his law true only somewhere?",
+   "Ponni akka's mother said the space in the pot was never apart from the space outside. Selvi says a star makes a dent in space. Are they talking about the same thing?",
+   "What triangle would you need to draw to find out the shape of the space you live in, and why is it so hard to draw one big enough?"
+  ],
+  "art": [
+   "A very large round clay pot under a neem tree with a red-thread triangle marked on it from the top to the widest part, and a girl holding a set square against one corner.",
+   "A boy sitting on the ground beside a flat clay slab with three small triangles scratched on it, staring at the pot.",
+   "A single ant walking along the rim of the pot against the evening sky."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For more than 2,000 years after Euclid, about 300 BCE, nearly every thinker took it as certain that space is flat and can never change. It fitted everything a carpenter or a surveyor could measure. In about 1830 CE, János Bolyai and Nikolai Lobachevsky separately showed that a curved geometry has no contradictions, and in 1854 Bernhard Riemann said that the shape of real space must be settled by measurement. In 1915 Albert Einstein, helped with the mathematics by Marcel Grossmann, proposed that mass bends space and time, and that this bending is gravity. The 1919 eclipse photographs supported him. Einstein himself then assumed the universe as a whole stands still. Alexander Friedmann in Russia in 1922, and Georges Lemaître in Belgium in 1927, showed that his own equations say space should stretch or shrink. Einstein rejected their conclusion at first. The measurements of Vesto Slipher, Henrietta Leavitt, Milton Humason and Edwin Hubble showed by 1929 that far galaxies are moving apart. Einstein accepted it soon after.",
+  "who": "Euclid, János Bolyai, Nikolai Lobachevsky, Bernhard Riemann, Albert Einstein, Marcel Grossmann, Alexander Friedmann, Georges Lemaître, Vesto Slipher, Henrietta Leavitt, Milton Humason, Edwin Hubble",
+  "when": "About 300 BCE to 1929 CE",
+  "wrong_idea": "Space is flat everywhere, is not affected by anything in it, and stays the same size for ever."
+ },
+ "roots": {
+  "context": "You have drawn straight lines on a ball and seen them meet. Now we ask what the bending and stretching of space tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "On the ball, your two lines both went straight ahead, side by side. Nothing pushed them towards each other, yet they met at the top. The curve of the surface was enough to bring them together. Einstein described gravity in this way: a falling mango and the Earth each go as straight as they can through bent space and time. So what we call a pull between two things can be the shape of what lies between them.",
+   "habit": "We think of space as nothing, an empty gap that keeps things apart, and of gravity as a kind of invisible rope by which one thing drags another. That way of thinking makes each thing separate, with emptiness in between. The ball test shows two paths joined by the shape of the surface they share.",
+   "evidence": "Two threads pulled tight on the ball, both starting at square corners to the middle band, crossed at the top. The triangle they made had three square corners, 270 degrees, which is impossible on flat paper."
+  },
+  "three": {
+   "who_am_i": "Your body bends space and time by a very tiny amount, as every mass does, and the Earth's bending holds you to the floor. Your brain also builds its own map of space, with cells that fire as you move. So you are shaped by space, you shape it a little, and you carry a map of it inside you.",
+   "what_is_life": "Every living being finds a way through space: an ant by counting steps, a bee by dancing a direction, a root by growing towards water. Each one meets the same space in their own way. Life is partly this skill of knowing where one is among others.",
+   "what_is_this_world": "The world is not a set of separate things placed in an empty box. The space between things has a shape, the things give it that shape, and the shape guides the things. Far galaxies drift apart because the distances themselves grow. The 'between' is as much a part of the world as the stars are."
+  },
+  "thread": "We began by treating space as the nothing between things. The lesson showed that this nothing can be curved, can ripple when black holes collide and can stretch over billions of years. Things tell space what shape to take, and space tells things how to move, so neither can be described without the other. Consciousness is the ground from which space and the things in it both arise, and the pot-maker's picture says the same of selves: one space, only seeming to be walled off. Physics does not make this last claim, and many physicists reject it, as the other view below explains.",
+  "teachings": [
+   {
+    "source": "Gaudapada's verses on the Mandukya Upanishad, the chapter on non-duality, about the 6th or 7th century CE",
+    "teaching": "The space inside a pot is not a piece cut off from space. When the pot is made, no space is made, and when the pot breaks, the space inside does not have to travel to rejoin the rest. In the same way, he says, the many selves are not pieces cut from the one Self.",
+    "link": "This is a teaching about the self and not about physics. The lesson offers a small echo of it: the walls of a room or a pot do not divide space, and Einstein's space is one connected thing whose shape is shared by everything in it."
+   },
+   {
+    "source": "Tao Te Ching, credited to Laozi, the passage on the wheel, the pot and the room",
+    "teaching": "Thirty spokes meet at a hub, and the wheel is useful because of the empty hole at the centre. Clay is shaped into a pot, and the pot is useful because of the emptiness inside. So what is there gives us something to hold, and what is not there gives us the use.",
+    "link": "The old Chinese teaching treats emptiness as something that does work. The lesson's science agrees in its own way: the space between the Sun and a planet is what carries the planet round."
+   },
+   {
+    "source": "Umasvati's Tattvartha Sutra, the chapter on the substances that are not living",
+    "teaching": "Space is one substance, and its work is to give room to all the others: to living beings, to matter, and to the conditions for moving and resting.",
+    "link": "The Jain teachers held that space is real and does something, at a time when many others called it nothing. Gravitational waves, which moved real mirrors in 2015, are evidence that space is at least real enough to push things."
+   }
+  ],
+  "science": [
+   {
+    "text": "Mass and energy shape space and time, and that shape guides how mass and energy move. Neither can be worked out without the other. This has been confirmed by starlight, by orbits, by clocks and by gravitational waves.",
+    "status": "settled"
+   },
+   {
+    "text": "Several theories of quantum gravity suggest that space is built from links or grains that are not themselves in space. If so, the separateness of 'here' and 'there' would not be basic.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "Many physicists, and philosophers in the tradition of Leibniz and Mach",
+   "view": "Bent space is a precise piece of mathematics for predicting where things go. It says nothing about selves or oneness. Some go further and hold that space is not a thing at all, only a set of relations, so it cannot be a shared 'ground' of anything. On this view the pot-space picture is a fine poem about people and tells us nothing about the universe."
+  },
+  "practice": {
+   "title": "The space between",
+   "mins": 3,
+   "say": "Sit facing your child, about two arm-lengths apart. Say: Look at me. Now, without moving your eyes, notice the space between us. We usually look at things and never at the space. Hold up one hand each and bring the two hands slowly together until they almost touch. Stop there. Is the space between our hands yours or mine? Breathe in and out slowly three times, noticing that the same space is inside the room, inside your chest and between us.",
+   "kid": "Sit and look at something across the room. Now notice the space between you and it. Hold your two hands apart and bring them slowly together until they almost touch. Look at the thin space left between them. Breathe slowly three times. Notice that the space in your chest and the space in the room are joined."
+  },
+  "ask": [
+   "The space inside a pot and the space outside were never apart. Is there anything about you that is like the pot's wall, and anything that is like the space?",
+   "The two straight lines on the ball met without anything pushing them. Have you ever come close to someone without either of you deciding to?",
+   "If the space between two things has a shape that both of them make, are they really two separate things?"
+  ],
+  "art": "A cut-away clay pot with the same soft blue inside and outside, and through its open mouth a glimpse of stars on a gently curved grid."
+ },
+ "open_questions": [
+  {
+   "q": "Is space endless, or does it close up on itself?",
+   "why_open": "Measurements show that the part we can see is flat to better than one part in a hundred, which fits an endless space. It also fits a finite space that is much larger than the part we can see, or one that joins up with itself. Light from farther away has not reached us, so we cannot measure beyond."
+  },
+  {
+   "q": "What is space made of, if it is made of anything?",
+   "why_open": "Loop quantum gravity, string theory and other approaches give different answers. All of them concern lengths far smaller than any instrument can reach, and none has yet made a prediction that an experiment has confirmed."
+  },
+  {
+   "q": "Why does space have three dimensions that we can move in?",
+   "why_open": "Planets can keep steady orbits only in three dimensions, so we could not live in a space of four. That explains why we are in such a space and does not explain why it exists. Some theories need extra hidden dimensions, and searches for them have found nothing so far."
+  },
+  {
+   "q": "Why do two careful ways of measuring the expansion rate give different answers?",
+   "why_open": "Measurements of nearby galaxies give about 73 in the usual units, and the oldest light predicts about 67. Years of checking have not removed the gap. It may be an undiscovered error, or it may point to something missing in our picture of the universe."
+  },
+  {
+   "q": "What is making the expansion speed up?",
+   "why_open": "The cause has the name 'dark energy', which is only a label. It might be an energy that empty space itself has, or a sign that Einstein's theory needs changing over very large distances. Surveys in 2024 and 2025 reported hints that its strength may be changing, and these are not yet confirmed."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids writer brief: the five principles, the stance on oneness, and the note on 'space' as a word science has not settled"
+  ],
+  "science": [
+   "Kip S. Thorne, Black Holes and Time Warps (1994): Einstein's theory, its tests and gravitational waves",
+   "LIGO Scientific Collaboration and Virgo Collaboration, 'Observation of gravitational waves from a binary black hole merger', Physical Review Letters, 2016",
+   "C. V. Vishveshwara, 'Scattering of gravitational radiation by a Schwarzschild black-hole', Nature, 1970",
+   "Planck Collaboration, 'Planck 2018 results. VI. Cosmological parameters', Astronomy and Astrophysics, 2020",
+   "E. Di Valentino, A. Melchiorri and J. Silk, 'Planck evidence for a closed Universe and a possible crisis for cosmology', Nature Astronomy, 2019",
+   "T. M. Davis and C. H. Lineweaver, 'Expanding confusion', Publications of the Astronomical Society of Australia, 2004",
+   "E. F. Bunn and D. W. Hogg, 'The kinematic origin of the cosmological redshift', American Journal of Physics, 2009",
+   "Jeremy Gray, Ideas of Space: Euclidean, Non-Euclidean and Relativistic (1989)",
+   "E. Breitenberger, 'Gauss's geodesy and the axiom of parallels', Archive for History of Exact Sciences, 1984",
+   "John Keay, The Great Arc (2000): the Great Trigonometrical Survey of India",
+   "M. Wittlinger, R. Wehner and H. Wolf, 'The ant odometer: stepping on stilts and stumps', Science, 2006",
+   "Daniel Kennefick, No Shadow of a Doubt (2019): the 1919 eclipse expeditions"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Numbers checked by hand: one light-year is about 9.46 lakh crore kilometres. 13.8 billion years is 1,380 crore years. 46 billion light-years is 4,600 crore, and 93 billion is 9,300 crore. 1.3 billion years is 130 crore, 130 million is 13 crore and 2.5 million light-years is 25 lakh. Mercury's extra swing of 43 arcseconds a century gives one full turn in about 30 lakh years. 1.75 arcseconds is a coin 2.2 centimetres wide at about 2.6 kilometres. An expansion rate of about 70 in the usual units is about 7 parts in 100 per billion years. A 100-kilometre triangle on the Earth has an excess of about 22 arcseconds, about 0.006 of a degree. The main investigation works with any smooth ball about the size of a football or larger, or a round pot. A smaller ball works but is fiddly. Thread must be pulled tight to make the straightest line. The paper square-corner is torn from the corner of any sheet.",
+  "main_investigation": "Triangles on a Ball: the child first tears the corners off three paper triangles and finds that they always make a straight edge. Then, on a ball, the child marks straight lines with tight thread and a sketch pen, starts two lines side by side at the middle band and follows them to see if they meet, and builds a triangle from the top to the middle band a quarter-turn wide. The child predicts the corner sum, tests each corner with a paper square-corner, then repeats with smaller and smaller triangles to see the ball's surface act more and more like flat paper.",
+  "verify": [
+   "Leibniz's letters to Samuel Clarke, 1715 to 1716, and Mach's reply to Newton's bucket in 1883",
+   "Umasvati's Tattvartha Sutra: six substances, space giving room, space of the world and space beyond, dated roughly 2nd to 5th century CE",
+   "Vaisheshika's nine substances including akasha and dik",
+   "Vasubandhu's Abhidharmakosha reporting the Sautrantika view that space is a mere absence of obstruction",
+   "Gaudapada's pot-space picture in his verses on the Mandukya Upanishad, and his rough date",
+   "Baudhayana Sulba Sutra dating of about 800 to 500 BCE",
+   "The January 2021 Air India San Francisco to Bengaluru flight over the North Pole, crewed by four women pilots led by Captain Zoya Aggarwal",
+   "Great Trigonometrical Survey base line near St Thomas Mount, Chennai, in 1802, about 12 kilometres long",
+   "Radhanath Sikdar's role in computing the height of Peak XV in about 1852",
+   "Gauss's 1827 theorem, his triangle of hilltops and Breitenberger's 1984 study",
+   "Bolyai 1832 and Lobachevsky 1829 publications, and Gauss's reply to Bolyai's father",
+   "Daina Taimina's first crocheted hyperbolic plane in 1997",
+   "Newton's 1693 letter calling action across empty space absurd",
+   "1919 eclipse: 29 May, Eddington at Príncipe, Crommelin and Davidson at Sobral, Dyson as organiser",
+   "Radio measurements of light bending agreeing with Einstein to better than one part in a thousand",
+   "Le Verrier's 1859 proposal of the planet Vulcan",
+   "First gravitational wave: 14 September 2015, black holes about 1.3 billion light-years away, arm-length change hundreds of times smaller than a proton",
+   "Sanjeev Dhurandhar's signal-search work from the late 1980s, and the LIGO-India site in Hingoli district",
+   "Vesto Slipher from 1912, Lemaître 1927, Hubble and Humason 1929, the 2018 vote for the name Hubble-Lemaître law",
+   "Milton Humason leaving school at fourteen and working as a mule driver and janitor",
+   "Andromeda at about 25 lakh light-years approaching at about 110 kilometres each second",
+   "BOOMERanG 1998 balloon flight over Antarctica and the Planck flatness figure",
+   "Cornish, Spergel and Starkman's circles-in-the-sky searches finding none",
+   "Abhay Ashtekar born in Maharashtra and his 1986 variables, Van Raamsdonk 2010",
+   "Desert ant stilts experiment 2006, grid cells 2005, place cells 1971, Nobel Prize 2014",
+   "Kant 1781 and Helmholtz 1870 on geometry and experience",
+   "First gravitational lens found in 1979, frame-dragging results of 2004 and 2011, Hulse and Taylor 1974",
+   "The 2017 gravitational wave and light arriving within two seconds after about 13 crore years",
+   "Expansion-rate values of about 73 and about 67, and Wendy Freedman's value in between",
+   "2024 and 2025 survey hints that dark energy may be changing"
+  ],
+  "flashcard_words": [
+   "Space", "Dimension", "Distance", "Light-year", "Straight line", "Parallel lines", "Square corner", "Degree", "Triangle", "Great circle", "Equator", "North Pole", "Curvature", "Flat", "Saddle shape", "Geometry", "Triangulation", "Mass", "Gravity", "Orbit", "General relativity", "Eclipse", "Arcsecond", "Black hole", "Gravitational wave", "Laser", "Proton", "Galaxy", "Wavelength", "Expansion of the universe", "Observable universe", "Quantum gravity", "Planck length", "Akasha", "Grid cell"
+  ]
+ }
+}

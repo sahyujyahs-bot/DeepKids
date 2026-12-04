@@ -1,0 +1,538 @@
+{
+ "id": "sci.health.diseases-and-medicines.L4",
+ "title": "Diseases and medicines: how an infection begins, how a medicine reaches the person who needs it, and how to use medicines safely",
+ "level": 4,
+ "summary": {
+  "text": "A strip of tablets says 'store in a cool, dry place, away from light' and carries an expiry date. Why would a tablet care where it sits? In this lesson you dye paper strips yellow with turmeric and leave them in sun, shade, damp and dark to see what light and water do to a molecule. You learn how a germ turns into an illness, why different germs need different medicines, and what every line on a medicine label is for. You also meet the people, many of them Indian and long uncredited, who found the medicines that families use today.",
+  "art": "A sunny windowsill with a yellow paper strip fading in the light, and a closed steel box beside it holding a bright yellow strip."
+ },
+ "intro": {
+  "hook": "Find a strip of tablets or a syrup bottle at home and ask a grown-up to hold it for you. Without opening it, how many different pieces of information can you find printed on it?",
+  "text": "Most people find eight or more: a long chemical name, a shorter brand name, a number followed by mg, a batch number, two dates, a line about storage, and sometimes a red line. Every one of them is there because someone, somewhere, was harmed when it was missing. A medicine is a chemical, and it is also a chain of people and rules that brings the right chemical, still working, to the right person. Today you will test one link of that chain yourself.",
+  "art": "A grown-up's hand holding a strip of tablets while a child points at the small print on the back."
+ },
+ "outcomes": [
+  "I can explain what an infectious disease is and what happens in the days between catching a germ and feeling ill.",
+  "I can name four kinds of germ and say why each needs a different kind of medicine.",
+  "I can tell a medicine that removes a cause from one that eases a symptom, and give an example of each.",
+  "I can read a medicine label: the name, the strength, the dates, the storage line and the red line.",
+  "I can run the Fading Strip Test and explain why medicines have an expiry date and a storage rule.",
+  "I can give five rules for using medicines safely and the reason behind each one.",
+  "I can tell the story of one medicine and name a person whose part in it was left out for years."
+ ],
+ "explanations": [
+  {
+   "concept": "An infectious disease is caused by a living germ who grows inside another living being",
+   "status": "defined",
+   "definition": "An infectious disease is an illness caused by a germ, a tiny living being or a virus, who enters a body, multiplies there and can pass to another body.",
+   "description": "A scraped knee and a cold are both troubles of the body, but only one can be passed on. A cold is infectious. It begins when a virus enters the nose and starts to multiply in the cells there. The being who is entered is called the host. Germs are a small minority among microbes. In 2001 a team in Edinburgh counted the kinds of microbes and parasites known to make humans ill and found about 1,400. Soil and sea hold millions of kinds who never trouble anyone. Many illnesses are not infectious at all, such as a broken bone or an illness from too little iron.",
+   "examples": [
+    "Infectious: a cold, chickenpox, malaria, ringworm, typhoid.",
+    "Not infectious: a sprain, asthma, a toothache from a cracked tooth, low iron.",
+    "Plants and other animals have infectious diseases too. Coconut palms in Kerala suffer from root wilt, and cattle can catch foot-and-mouth disease."
+   ],
+   "perspectives": [],
+   "one_view": "This is the working definition used by doctors and scientists everywhere. Whether the germ alone is the cause is argued in a later card.",
+   "art": "Two children side by side, one with a bandaged knee and one sneezing, with a small arrow from the sneeze towards a third child.",
+   "context": "This card says what makes a disease infectious, so that the rest of the lesson can ask how such diseases are met with medicines."
+  },
+  {
+   "concept": "Between catching a germ and feeling ill there is a quiet time, while the germs multiply",
+   "status": "defined",
+   "definition": "The incubation period is the time from a germ entering the body to the first sign of illness.",
+   "description": "A few germs do not make anyone feel ill. They must first multiply. Suppose one bacterium divides every 30 minutes. After 5 hours there are about a thousand, and after 10 hours about a million. During this time the person feels well. The quiet time is different for each disease. For a cold it is about one to three days. For chickenpox it is about two weeks. Some people never feel ill at all, and yet carry the germ and can pass it on. This is why an illness can spread through a class before anyone knows it has arrived.",
+   "examples": [
+    "A child visits a cousin on Sunday and starts sneezing on Tuesday. The cold was caught on Sunday.",
+    "With chickenpox, a child can pass the virus on for a day or two before the first spot appears.",
+    "A mango with one bruise looks fine for two days and is soft all through on the fourth. The mould was growing from the first day."
+   ],
+   "perspectives": [],
+   "one_view": "Incubation periods are measured by tracing when people met the germ and when they fell ill, and are well established for common diseases.",
+   "art": "A calendar strip of seven days with a tiny dot on day one doubling each day, and a sneezing face appearing only on day three.",
+   "context": "This card explains the hidden first days of an infection, which is why germs spread before anyone feels ill."
+  },
+  {
+   "concept": "Whose idea is the cough? Some signs of illness help the body, and some help the germ",
+   "status": "debated",
+   "definition": "A symptom is a sign of illness that the ill person feels or shows. Some symptoms are the body's defences, some are damage done by the germ, and some may help the germ to spread.",
+   "description": "When you have a cold, the virus does not make your nose run directly. Your own body sends extra fluid to wash the virus out. A cough clears the airways. But a cough also throws virus into the air, which carries the germ to the next person. So is the cough your body's defence, or the germ's way of travelling? In the 1980s the American biologist Paul Ewald argued that each symptom must be examined separately. This matters for medicines. A medicine that stops a symptom may be easing your suffering, or switching off a defence, and doctors weigh this for each illness.",
+   "examples": [
+    "Cholera bacteria release a substance that makes the gut pour out water. The flood carries huge numbers of the bacteria out of the body and into water that others may drink.",
+    "Sneezing in a cold clears the nose and also sprays virus over a metre or more.",
+    "Feeling tired and wanting to lie down may save energy for the body's defences. It also keeps an ill person at home, away from others."
+   ],
+   "perspectives": [
+    {"who": "Paul Ewald and biologists who study how germs and hosts change together", "explanation": "Ask of every symptom who benefits. Some are defences, some are damage, and some are the germ steering the host."},
+    {"who": "Many practising doctors", "explanation": "For most everyday illnesses nobody has tested which symptoms help. The practical aim is that the ill person is comfortable and safe, and a doctor decides case by case."}
+   ],
+   "art": "A coughing child with two arrows from the cough: one arrow sweeping germs out of the chest, the other carrying germs towards another person.",
+   "context": "This card looks closely at the signs of an illness and asks which ones belong to the body's defence."
+  },
+  {
+   "concept": "Four kinds of germ need four kinds of medicine",
+   "status": "defined",
+   "definition": "Bacteria, viruses, fungi and parasites are built differently. A medicine against one kind works by attacking a part that the kind has and the host does not, so it usually does nothing to the other kinds.",
+   "description": "A medicine against a germ must harm the germ and spare the host. Bacteria have cell walls and protein-making machines unlike ours, so antibiotics can aim at those. Viruses are far smaller and multiply inside our own cells, using our own machinery. That leaves few places to aim, so there are fewer antiviral medicines and none for the common cold. Fungi, such as the one who causes ringworm, have cells much like ours, which makes safe antifungal medicines hard to design. Parasites are larger beings such as the malaria parasite or worms, and each needs a medicine of their own. This is why a doctor must first find out which kind of germ is there.",
+   "examples": [
+    "An antibiotic does nothing against a cold or the flu, because both are caused by viruses.",
+    "The medicine given to children on India's National Deworming Day acts on worms in the gut and not on bacteria.",
+    "In 1947 a team led by the Indian-born scientist Yellapragada Subbarow in the United States produced a medicine against the worms that cause filaria, a disease of swollen limbs. That medicine is still used in India."
+   ],
+   "perspectives": [],
+   "one_view": "The match between the kind of germ and the kind of medicine is agreed and is the basis of prescribing everywhere.",
+   "art": "Four doors, each with a different germ drawn on it, and four different keys, each fitting only one door.",
+   "context": "This card explains why there is no single 'germ medicine', and why the kind of germ decides the medicine."
+  },
+  {
+   "concept": "Some medicines remove the cause, and others ease the illness while the body does the rest",
+   "status": "defined",
+   "definition": "A medicine may act on the germ itself, or on a symptom such as fever, pain or loss of water. Both kinds are real medicines with different jobs.",
+   "description": "Think of a house with a leaking roof in the rain. One person mends the roof. Another mops the floor so that nobody slips. Both help, in different ways. An antibiotic for typhoid acts on the bacteria, which is like mending the roof. A fever medicine such as paracetamol does not touch any germ. It lowers the body's temperature setting for some hours so that the person can rest and drink. For most colds and many fevers caused by viruses there is no medicine that acts on the cause. The body's own defences clear the virus in some days, and the medicines only ease the wait.",
+   "examples": [
+    "A cough syrup may soothe the throat. It does not shorten the cold.",
+    "A cream for ringworm acts on the fungus, so the cause is removed and the itch then stops.",
+    "Because a fever medicine hides the fever without ending the infection, a fever that keeps returning needs a doctor."
+   ],
+   "perspectives": [],
+   "one_view": "The difference between treating a cause and easing a symptom is agreed. Which one a person needs is for a doctor to decide.",
+   "art": "A house in the rain with one figure mending a roof tile and another mopping the floor inside.",
+   "context": "This card separates two jobs that medicines do, so that 'the medicine worked' is not taken to mean 'the germ is gone'."
+  },
+  {
+   "concept": "The medicine that is sugar, salt and water: how oral rehydration solution was found in Bengal",
+   "status": "defined",
+   "definition": "Oral rehydration solution, or ORS, is clean water with measured amounts of sugar and salts. It replaces the water and salts a body loses in severe diarrhoea.",
+   "description": "In cholera and other severe diarrhoea, the danger comes from losing water and salts faster than they can be replaced. Until the 1960s the only treatment was salt water dripped into a vein, which needs a hospital. Then scientists learned something about the gut wall. It takes in salt and sugar together, as a pair, and water follows them. This still works during cholera. In 1971, war sent millions of refugees into camps in West Bengal, and cholera broke out. The drip bottles ran out. Dr Dilip Mahalanabis had his team mix sugar and salt in drums of water and teach families to give it by the cup. In his camps, deaths among cholera patients fell from about 30 in 100 to under 4 in 100.",
+   "examples": [
+    "ORS packets from a chemist or health centre have the amounts measured exactly, which is why families are told to use the packet and the right amount of clean water.",
+    "The medical journal The Lancet wrote in 1978 that this discovery was possibly the most important medical advance of the century.",
+    "A person with severe diarrhoea or vomiting needs a doctor or health worker quickly, and in an emergency a call to 112."
+   ],
+   "perspectives": [
+    {"who": "The usual account in many textbooks", "explanation": "ORS was developed in the 1960s at research centres in Dhaka and Calcutta by teams including the Americans David Nalin and Richard Cash, with Bangladeshi colleagues such as Rafiqul Islam."},
+    {"who": "Indian medical historians", "explanation": "Dr Hemendra Nath Chatterjee of Calcutta treated cholera patients by mouth with a sugar and salt drink and published it in The Lancet in 1953. His work was largely ignored abroad. Dilip Mahalanabis proved it on a huge scale in 1971 and received India's Padma Vibhushan only after his death in 2022."}
+   ],
+   "art": "A camp tent with a large drum of water, a woman stirring it, and families holding cups, with rows of mats behind.",
+   "context": "This card tells how one of the world's most life-saving medicines was found, and who was slow to be credited."
+  },
+  {
+   "concept": "Upendranath Brahmachari and kala-azar: a medicine made in a small Calcutta laboratory",
+   "status": "defined",
+   "definition": "Kala-azar is a serious disease caused by a parasite that the bite of a sandfly passes on. Urea stibamine, made by Upendranath Brahmachari around 1920, was the first widely successful medicine for it.",
+   "description": "A hundred years ago kala-azar emptied villages in Assam, Bengal and Bihar. The name means 'black fever'. The parasite lives inside the body's own defence cells, and without treatment most patients died. The medicines of the time were harsh and often failed. Dr Upendranath Brahmachari worked at the Campbell Medical School in Calcutta, by his own account in a small room with poor equipment. Around 1920 he made a new compound of the metal antimony, called urea stibamine, which the body could bear far better. Within a few years it was in use across eastern India, and death rates in treated patients fell steeply. He was put forward for the Nobel Prize in 1929 and did not receive it.",
+   "examples": [
+    "Kala-azar still occurs in parts of Bihar, Jharkhand, West Bengal and Uttar Pradesh, and India has a programme to end it.",
+    "Sandflies are much smaller than mosquitoes and rest in cracks in mud walls, so better housing is part of the cure."
+   ],
+   "perspectives": [],
+   "one_view": "Brahmachari's discovery and its effect are well recorded. Why the prize went elsewhere is not known, and historians only guess.",
+   "art": "A doctor in a small plain room with a few flasks on a wooden table and a kerosene lamp, with a village in the window behind.",
+   "context": "This card credits an Indian scientist whose medicine saved lakhs of lives and who is missing from most textbooks."
+  },
+  {
+   "concept": "Tu Youyou read a 1,600-year-old book, kept the heat away, and found a malaria medicine",
+   "status": "defined",
+   "definition": "Artemisinin is a malaria medicine from the sweet wormwood plant. Tu Youyou's team in China found it in the early 1970s by following a clue in an ancient Chinese text.",
+   "description": "In 1969 the Chinese scientist Tu Youyou was asked to find a new malaria medicine. Her team tested hundreds of traditional herbal recipes. An extract of sweet wormwood sometimes worked and sometimes did nothing. She went back to a handbook by the physician Ge Hong, written about 340 CE. The book said to soak the plant in cold water, wring it out and drink the juice. Her team had been boiling it. She guessed that heat was destroying the part that worked. In 1971 they used a cold method, and the extract cleared the parasites from mice and monkeys. She and two colleagues took it themselves first to check safety. She received a Nobel Prize in 2015.",
+   "examples": [
+    "Artemisinin medicines are now the main treatment for the most dangerous kind of malaria around the world.",
+    "The same lesson holds in a kitchen: boiling destroys some of the vitamin C in lemon juice."
+   ],
+   "perspectives": [
+    {"who": "People who value traditional medicine", "explanation": "Old texts hold real knowledge gathered over centuries by healers. This discovery shows what careful reading of them can give."},
+    {"who": "Scientists who urge caution", "explanation": "Of the hundreds of recipes tested, almost all failed. The old book gave a clue, and laboratory testing was still needed to find the one that worked and the dose that was safe."},
+    {"who": "Tu Youyou herself", "explanation": "She called artemisinin a gift from traditional Chinese medicine to the world, and also insisted that every step be tested by modern methods."}
+   ],
+   "art": "A woman scientist holding an open old book in one hand and a sprig of a feathery green plant in the other, with a cold flask on the bench.",
+   "context": "This card shows an old remedy becoming a tested medicine, and that heat can destroy a medicine, which the Fading Strip Test explores."
+  },
+  {
+   "concept": "Penicillin needed many hands, and the best-known name did only the first step",
+   "status": "defined",
+   "definition": "Penicillin, the first widely used antibiotic, was noticed in 1928 and turned into a usable medicine between 1939 and 1945 by a large group of people.",
+   "description": "In 1928 Alexander Fleming in London saw that a mould on a dish had stopped bacteria from growing nearby. He named the substance penicillin, could not purify it, and moved on. Eleven years later a team at Oxford took it up. Howard Florey led it. Ernst Chain worked out the chemistry. Norman Heatley built the equipment to extract the drug, using bedpans, milk churns and bathtubs. In 1943 a laboratory worker in the United States, Mary Hunt, brought in a mouldy melon from a market. That mould made many times more penicillin and became the ancestor of the world's supply. In 1945 Dorothy Hodgkin found the shape of the molecule.",
+   "examples": [
+    "The 1945 Nobel Prize went to Fleming, Florey and Chain. Heatley and Hunt were not included.",
+    "Six women hired to run the equipment at Oxford were known as the 'penicillin girls'. Their names were seldom printed."
+   ],
+   "perspectives": [
+    {"who": "The popular story", "explanation": "Fleming discovered penicillin by a lucky accident in 1928."},
+    {"who": "Historians of medicine", "explanation": "Fleming made an observation. The medicine was made by the Oxford team and by factory workers and laboratory staff in Britain and the United States. Without Heatley's equipment and Hunt's melon there would have been nothing to give a patient."}
+   ],
+   "art": "A long table with a line of people passing a flask along: a man at a dish of mould, a team with milk churns, a woman holding a melon, and a nurse at the end.",
+   "context": "This card shows that a medicine is the work of many people, most of whom are left out when the story is told."
+  },
+  {
+   "concept": "Who gets a medicine made for them? Diseases of poor regions are studied least",
+   "status": "debated",
+   "definition": "Developing a new medicine takes about ten or more years and a great deal of money. Diseases that mainly affect poor people attract far less research than their numbers deserve.",
+   "description": "Out of thousands of chemicals tested, about one becomes a medicine. Most of that work is paid for by companies, and companies earn back the cost by selling the medicine. So where few people can pay, few medicines are made. A count published in 2002 found that of 1,393 new medicines approved between 1975 and 1999, only 16 were for tropical diseases and tuberculosis. India plays a special part in this story. Indian companies make low-cost copies, called generics, of medicines whose patents have ended or do not apply. In 2001 the company Cipla, led by Yusuf Hamied, offered a year's HIV medicines for about 350 dollars. The price elsewhere was over 10,000 dollars.",
+   "examples": [
+    "A patent is a legal right that lets only the inventor sell an invention for about 20 years.",
+    "India supplies a large share of the world's generic medicines and vaccines, which is why it is often called the pharmacy of the developing world.",
+    "Groups such as the Drugs for Neglected Diseases initiative, set up in 2003, develop medicines without aiming for profit."
+   ],
+   "perspectives": [
+    {"who": "Medicine companies that hold patents", "explanation": "Finding a medicine is costly and most attempts fail. Without patents and good prices, nobody would pay for the research, and there would be fewer new medicines for anyone."},
+    {"who": "Yusuf Hamied, and groups such as Médecins Sans Frontières", "explanation": "A medicine that people cannot afford saves nobody. Lives come before patents, and the same medicine can be made for a small part of the price."},
+    {"who": "Public health researchers", "explanation": "Both points hold. So governments and charities should pay for research on diseases that the market ignores."}
+   ],
+   "art": "Two shelves: one crowded with medicine boxes under a sign showing coins, the other nearly empty under a map of villages.",
+   "context": "This card asks who decides which diseases get medicines, and shows India's part in making medicines affordable."
+  },
+  {
+   "concept": "Every line on a medicine label has a job",
+   "status": "defined",
+   "definition": "A medicine label gives the name of the active chemical, the brand name, the strength, the batch number, the dates of making and expiry, the storage rule and any warnings.",
+   "description": "Look at a strip with a grown-up. The generic name is the name of the chemical that does the work, such as paracetamol. The brand name is what one company calls its product, so two strips with different brand names may hold the same medicine. The strength, such as 500 mg, says how much of the chemical is in one tablet. A milligram, mg, is a thousandth of a gram. The batch number lets a company call back every strip made on one day if a fault is found. 'Mfg' is the date of making and 'Exp' is the expiry date. In India, a red line down the back of a strip means the medicine must be given only on a doctor's prescription.",
+   "examples": [
+    "The same medicine comes as 250 mg and 500 mg tablets that look alike. Reading the strength prevents a double dose.",
+    "The letters Rx on a pack mean 'prescription only'.",
+    "India's health ministry began the Red Line campaign in 2016 so that people would not take antibiotics without a prescription."
+   ],
+   "perspectives": [],
+   "one_view": "Label rules are set by law, in India under the Drugs and Cosmetics Rules. The details differ a little between countries.",
+   "art": "The back of a tablet strip drawn large, with arrows naming the generic name, brand name, 500 mg, batch number, Mfg date, Exp date, storage line and a red line.",
+   "context": "This card teaches how to read a medicine label, which is the first step in using any medicine safely."
+  },
+  {
+   "concept": "Why medicines expire: light, heat and damp break the molecules",
+   "status": "defined",
+   "definition": "A medicine's active chemical slowly changes into other chemicals. Heat, light and moisture speed this up. The expiry date is the last date to which the maker guarantees full strength and safety when stored as the label says.",
+   "description": "A medicine is made of molecules, and molecules can break. Light carries energy that snaps certain chemical bonds. Heat makes every chemical change go faster. Water lets a tablet's ingredients react with each other. Makers test this. They keep samples in warm, humid chambers for months, measure how much of the medicine is left, and set the date from the results. This is also why packaging looks the way it does. Brown bottles block much of the light. Foil strips keep out damp. A small sachet in a bottle soaks up moisture. The shelf above a stove and a steamy bathroom are poor places for medicines.",
+   "examples": [
+    "Many vaccines and insulin must stay between 2 and 8 degrees Celsius from the factory to the patient. This unbroken chain of cold boxes and fridges is called the cold chain.",
+    "Vaccine vials carry a small square that darkens with heat. If the square is as dark as the ring around it, the vial has been too hot and is not used.",
+    "A turmeric stain on a cotton cloth fades when the cloth is dried in strong sun, because light breaks the yellow molecule, curcumin."
+   ],
+   "perspectives": [
+    {"who": "Medicine regulators and the makers", "explanation": "The date is the limit of what has been tested and guaranteed. After that date the strength may be lower, and nobody has checked. The rule at home is not to use a medicine after its expiry date."},
+    {"who": "Researchers who studied stored stocks, such as a long-running programme of the United States military", "explanation": "Many tablets kept in ideal storage were found to hold their strength for years past the date. They argue that dates are often set too cautiously and good medicine is thrown away. This applies to sealed stocks in controlled stores, and not to a strip in a hot kitchen."}
+   ],
+   "art": "A tablet drawn as a chain of beads, with a sunbeam, a flame and a water drop each snapping a link, and beside it a brown bottle and a foil strip.",
+   "context": "This card explains the science behind the expiry date and the storage line, which the Fading Strip Test lets you see."
+  },
+  {
+   "concept": "Rules for using medicines safely, with the reason for each",
+   "status": "defined",
+   "definition": "Safe use means the right medicine, for the right person, in the right amount, at the right time, given by a grown-up and stored out of children's reach.",
+   "description": "Each rule exists because of a known way of going wrong. A grown-up gives the medicine, because doses for children are worked out from body weight. A medicine is only for the person it was prescribed for, because another person may have a different illness or an allergy. Liquid medicine is measured with the cap or syringe that came with it, because kitchen spoons vary a great deal in size. Nobody calls a medicine a sweet, because a small child may then eat a handful. Medicines stay in their own packs, so the name and date are never lost. And the doctor is told about every other medicine being taken, because some medicines change how others act.",
+   "examples": [
+    "Studies of home spoons have found 'teaspoons' holding anything from about 2.5 to more than 7 millilitres.",
+    "Leftover antibiotic from last year is not for this year's fever. The illness may be different, and the leftover amount is not a full course.",
+    "If someone has swallowed a medicine by mistake or taken too much, tell a grown-up at once and call a doctor or 112."
+   ],
+   "perspectives": [],
+   "one_view": "These rules are the same in the guidance of doctors, pharmacists and health agencies across the world.",
+   "art": "A high shelf with a closed medicine box, a grown-up measuring syrup in a marked cap at eye level, and a kitchen spoon crossed out beside it.",
+   "context": "This card gives the safety rules and the reason for each, so that they make sense and are not just orders."
+  },
+  {
+   "concept": "A medicine can be fake or poorly made, and the system that checks them can fail",
+   "status": "defined",
+   "definition": "A falsified medicine is a deliberate fake. A substandard medicine is a real one that was badly made or badly stored. Both may contain too little of the active chemical, none of it, or something harmful.",
+   "description": "A tablet looks the same whether it holds the right chemical or chalk. In 2017 the World Health Organization estimated that about one in ten medical products in low- and middle-income countries is substandard or falsified. Checking is the job of government drug inspectors and testing laboratories. One person who took this on was Dora Akunyili, a pharmacist who led Nigeria's medicine agency from 2001. Her sister had died after being given fake insulin. Akunyili closed markets that sold fakes and survived an attack on her life. Families can do their part too. Buy from a licensed chemist, ask for a bill, check that the pack is sealed, and read the dates.",
+   "examples": [
+    "Many medicine packs in India now carry a code that can be scanned to check the maker and batch.",
+    "Since 2022, health agencies in several countries have recalled cough syrups that were found to contain an industrial chemical that should never be in medicine. The recalls led to stricter testing rules."
+   ],
+   "perspectives": [],
+   "one_view": "That fake and poor-quality medicines exist is measured by testing samples. The exact share is uncertain, because only a small part of what is sold is ever tested.",
+   "art": "Two identical-looking tablet strips side by side, one with a tick and a bill beside it, the other with a question mark and no bill.",
+   "context": "This card explains why where you buy a medicine matters, and credits a woman who fought fake medicines."
+  },
+  {
+   "concept": "Some infectious diseases have been ended for good, and only certain diseases can be",
+   "status": "defined",
+   "definition": "Eradication means that a disease no longer occurs anywhere in the world. So far it has been achieved for two diseases: smallpox in humans and rinderpest in cattle.",
+   "description": "Smallpox killed people for thousands of years. A worldwide vaccination campaign ended it, and the World Health Organization declared the world free of it in 1980. India's last case was in 1975. Rinderpest, a disease of cattle and buffalo that once ruined herds across Asia and Africa, was declared ended in 2011. Why these two? Each virus lived in only a narrow range of hosts, each illness was easy to recognise, and each had a good vaccine. A disease whose germ also lives in wild animals or in soil cannot be ended this way. Polio is close. India's last case was a two-year-old girl in Howrah in January 2011.",
+   "examples": [
+    "In India's smallpox campaign, thousands of health workers went house to house, and rewards were offered for reporting a case.",
+    "Guinea worm disease, which spreads through drinking water, was ended in India by 2000 with water filters and safe wells, without any medicine or vaccine.",
+    "Malaria is much harder to end, because the parasite spends part of life inside mosquitoes."
+   ],
+   "perspectives": [],
+   "one_view": "The dates and the reasons are well documented. Whether polio or malaria can be fully ended is still being argued by health planners.",
+   "art": "A world map with two crossed-out symbols, one for smallpox and one for a cattle disease, and a health worker at a village doorway giving drops to a small child.",
+   "context": "This card shows the greatest success against infectious disease, and explains why it cannot be repeated for every germ."
+  },
+  {
+   "concept": "Germs cross between animals, including humans, in both directions",
+   "status": "defined",
+   "definition": "Many infectious diseases are shared between humans and other animals. The health of people, other animals and the places they live is linked, an approach called One Health.",
+   "description": "The same 2001 count that found about 1,400 kinds of germs in humans found that about six in ten are shared with other animals. Germs move both ways. Mountain gorillas catch colds and coughs from humans, so visitors must keep several metres away and wear masks. In 1957, in the forests of Shivamogga district in Karnataka, villagers reported that monkeys were dying. Soon people who went into the forest fell ill too. Scientists traced it to a virus carried by ticks, now called Kyasanur Forest Disease. The dying monkeys had been the first warning. When forests are cut and animals are crowded together, such crossings become more likely.",
+   "examples": [
+    "Rabies passes through the bite of an infected mammal, most often a dog, so vaccinating dogs protects dogs and people together.",
+    "Vets, doctors and forest staff in Kerala now work together to watch for viruses in bats, pigs and people.",
+    "Bird flu passes among wild birds, poultry and sometimes other animals, including humans."
+   ],
+   "perspectives": [
+    {"who": "The One Health approach, adopted by the World Health Organization and India's health and animal husbandry ministries", "explanation": "Human medicine, animal medicine and care of forests and water must be planned together, because germs do not respect the line between species."},
+    {"who": "Critics within conservation", "explanation": "One Health in practice still mostly protects humans. Other animals are treated as sources of risk, and their own health and their right to their forests get little attention or money."}
+   ],
+   "art": "A forest edge in the Western Ghats with a monkey, a tick on a leaf, a villager collecting firewood and a vet and a doctor talking together.",
+   "context": "This card places human illness among the illnesses of all animals, with an example from Karnataka."
+  },
+  {
+   "concept": "Is the germ the whole cause? A scientist drank cholera germs to argue that it is not",
+   "status": "debated",
+   "definition": "Germ theory says specific germs cause specific diseases. Critics, then and now, add that a germ causes disease only in a host and in conditions that allow it.",
+   "description": "In the 1880s Robert Koch showed that a particular bacterium is found in every cholera patient. Max von Pettenkofer, a German pioneer of public health, did not accept that the germ alone was enough. In 1892, aged 73, he asked Koch's laboratory for a flask of live cholera bacteria and drank it. He had some diarrhoea and recovered. Koch's supporters said he was lucky, or had some protection from an earlier bout. Pettenkofer was wrong to doubt the germ. But he had a point that still stands. Many people meet a germ and do not fall ill. Food, clean water, crowding, rest and the body's past all help to decide.",
+   "examples": [
+    "About a quarter of the world's people are thought to carry tuberculosis bacteria, and most never become ill with tuberculosis.",
+    "Deaths from tuberculosis in England fell for many decades before any medicine for it existed, as housing and food improved. The doctor Thomas McKeown pointed this out in the 1970s, and historians still argue over the causes."
+   ],
+   "perspectives": [
+    {"who": "Louis Pasteur and Robert Koch", "explanation": "Find the germ and you have found the cause. Remove the germ, by clean water, a vaccine or a medicine, and the disease goes."},
+    {"who": "Max von Pettenkofer and Rudolf Virchow", "explanation": "The germ is a seed, and the seed needs soil. Poverty, bad water and crowding are causes of disease as truly as the germ, and medicine alone will not end them."},
+    {"who": "Most scientists today", "explanation": "Both are right. A disease needs the germ, a host who can be infected and conditions that bring them together."}
+   ],
+   "art": "An elderly man in an old-fashioned coat lifting a small flask to his lips, with a worried assistant behind him.",
+   "context": "This card tells of a famous argument about cause, and shows that a wrong side of a debate can still hold a true point."
+  },
+  {
+   "concept": "Before germs were seen: bad air, the balance of the body, and old Indian ideas about catching illness",
+   "status": "defined",
+   "definition": "Before microscopes showed germs, healers explained epidemics by spoiled air, water and seasons, and explained illness in one person by an imbalance inside the body.",
+   "description": "For two thousand years, most physicians in Europe, West Asia and India held that epidemics came from bad air rising from rotting matter. It fitted what they saw, because disease was worst where the smell was worst. The Charaka Samhita, a founding text of Ayurveda, says that when many people fall ill together the cause is something they share: spoiled air, water, land or season. The Sushruta Samhita lists certain illnesses, including some fevers and skin and eye diseases, as passing from person to person through touch, shared breath, shared meals and shared clothes and beds. Ibn Sina, writing in Persia about 1025 CE, also described illness spreading by contact. None of them had seen a germ.",
+   "examples": [
+    "The word malaria comes from Italian words meaning 'bad air'.",
+    "Clearing rubbish and draining swamps to remove bad smells did reduce disease, so the wrong theory led to some right actions.",
+    "Siddha medicine in Tamil Nadu, Ayurveda and Unani all teach that the season, the food and the person's own make-up shape an illness."
+   ],
+   "perspectives": [
+    {"who": "Ayurveda, Siddha and Unani physicians", "explanation": "Illness arises when the body's balance is upset by wrong food, season or habit. Treat the whole person, and not only the sign of illness."},
+    {"who": "Germ theory, since the 1860s", "explanation": "Specific germs cause specific diseases, and they can be seen, grown and tested. This gave vaccines and antibiotics, which the older ideas could not."},
+    {"who": "Historians of medicine", "explanation": "The old physicians watched carefully and got the routes of spread largely right. They lacked the microscope, not the intelligence."}
+   ],
+   "art": "A physician of long ago seated on a mat examining a patient's wrist, with a palm-leaf manuscript open beside them and a window showing a village pond.",
+   "context": "This card shows how people understood infection before germs could be seen, with India's own texts first."
+  },
+  {
+   "concept": "What counts as 'health' or 'disease'? Science has no final definition of either word",
+   "status": "idea",
+   "definition": "Doctors use 'disease' for a condition that harms the body or mind in a recognisable way. Science has no final definition of 'health' or 'disease', and the line between them has moved many times.",
+   "description": "It seems obvious what being ill means, until you look at the edges. In 1948 the World Health Organization defined health as complete physical, mental and social well-being, and not merely the absence of disease. Critics point out that by this rule almost nobody is ever healthy. A person may carry a germ and feel perfectly well. A person may feel unwell and no test finds a cause. Conditions have been added to the list of diseases and taken off it as understanding and attitudes changed. So 'disease' is partly a fact about bodies and partly a line that people draw. This is a place to think for yourself.",
+   "examples": [
+    "A person who wears spectacles sees poorly without them. Few people would call that person ill.",
+    "Carrying one copy of the sickle cell gene causes no illness in most people and gives some protection against malaria. Is that a disorder or an advantage?"
+   ],
+   "perspectives": [
+    {"who": "The philosopher Christopher Boorse, in the 1970s", "explanation": "Disease is a body part working below what is normal for that species and age. It can be decided by biology alone."},
+    {"who": "Disability scholars and many sociologists", "explanation": "What counts as disease depends on what a society expects of people. A body that differs is not always a body that is ill."},
+    {"who": "The Thirukkural, in the chapter on medicine", "explanation": "Thiruvalluvar ties illness to how a person lives, especially to eating more or less than the body can use. On this view health is a way of living, more than a state one has."}
+   ],
+   "art": "A long line drawn across the page with 'well' at one end and 'ill' at the other, and several people standing at different points along it.",
+   "context": "This card admits that the two main words of the lesson are not settled, and invites the reader to question them."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Koch was not the first to see the cholera bacterium. Filippo Pacini of Florence described it thirty years earlier.",
+   "evidence": "In 1854 Pacini examined the gut lining of people who had died in a cholera outbreak in Florence, saw comma-shaped bacteria under his microscope and published a description. His work was ignored. In 1884 Robert Koch, working in Calcutta, found the same bacterium and was credited. In 1965 the bacterium's official name was changed to include Pacini's."
+  },
+  {
+   "text": "The gut absorbs sodium and glucose together through a single carrier in the gut wall, and water follows.",
+   "evidence": "Robert Crane proposed this linked transport in 1960. Experiments on gut tissue and, later, the identification of the carrier protein confirmed it. This is the mechanism that makes oral rehydration solution work, and it is why the amounts of sugar and salt must be in the right proportion."
+  },
+  {
+   "text": "Children's doses are worked out from body weight, and children are not treated as small grown-ups.",
+   "evidence": "Studies of how medicines move through the body show that babies and children absorb, break down and remove many medicines at different rates from grown-ups. For this reason medicine regulators require separate studies in children wherever possible, and labels give doses by weight or age."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Better food, housing and water did more to defeat infectious diseases than medicines and vaccines did.",
+   "who": "Thomas McKeown, a British doctor, in the 1970s",
+   "for": "Death rates from tuberculosis, measles and several other infections in England and Wales fell steeply through the 1800s and early 1900s, before effective medicines or vaccines for them existed.",
+   "against": "Historians such as Simon Szreter showed that McKeown underrated planned public health work, such as sewers, clean water and isolation hospitals. In the countries where smallpox, polio and measles vaccines arrived, cases fell sharply right afterwards.",
+   "status": "debated",
+   "context": "A serious argument about what really protects people. It matters for deciding where a country should spend its health money."
+  },
+  {
+   "claim": "Expiry dates on medicines are set too early, and safe medicines are being thrown away.",
+   "who": "Researchers who analysed the United States military's stored medicines, including Lee Cantrell in 2012",
+   "for": "Tests on sealed stocks, some decades old, found that most still held nearly all of their labelled strength.",
+   "against": "Those stocks were kept in ideal conditions. Liquids, some antibiotics and insulin lose strength sooner, and a household cannot test a tablet. Regulators hold that the date is the only guarantee an ordinary user has.",
+   "status": "debated",
+   "context": "This is argued among experts who manage large stocks. It does not change the rule at home, which is not to use a medicine past its date."
+  },
+  {
+   "claim": "Diseases come from bad air, and germs are only a result of illness and not the cause.",
+   "who": "Most physicians before the 1860s, and Antoine Béchamp in France, who opposed Pasteur",
+   "for": "Disease was worst in foul-smelling places. Healthy people often carry germs without illness, which seemed to show the germ was not the cause.",
+   "against": "Koch and others grew a single kind of germ, gave it to a healthy animal and produced the same disease, again and again. Vaccines and antibiotics that target the germ prevent and cure the disease.",
+   "status": "rejected",
+   "context": "The older view was reasonable for its time and is now set aside. The part of it about living conditions survives inside modern public health."
+  }
+ ],
+ "big_questions": [
+  {"q": "Many people meet the same germ and only some fall ill. So what is the cause of the illness: the germ, the person, or the conditions?", "kind": "deep", "hint": "Think about a seed. Ask what makes a plant: the seed, the soil or the rain."},
+  {"q": "The yellow strip in the sun and the yellow strip in the box began as the same paper. After the test, are they still the same thing?", "kind": "deep", "hint": "Ask what makes a thing what it is: its name, its look, or what it can do."},
+  {"q": "A cough clears your lungs and also carries the virus to the next person. Is the cough yours or the virus's?", "kind": "deep", "hint": "Consider that both you and the virus have been shaped by millions of years of living with each other."},
+  {"q": "Is a person who carries a germ and feels perfectly well ill or healthy?", "kind": "deep", "hint": "Decide what 'ill' has to include: a germ, a feeling, harm to the body, or risk to others."},
+  {"q": "Fleming is remembered and Norman Heatley and Mary Hunt are not. Who decides who gets remembered for a discovery?", "kind": "big", "hint": "Look at who gave the prizes, who wrote the newspapers and who had the time to tell the story."},
+  {"q": "A medicine exists, and a family cannot afford it. Whose problem is that to solve: the family's, the maker's, the government's or everyone's?", "kind": "big", "hint": "Weigh what the company says about the cost of research against what Yusuf Hamied said about lives."},
+  {"q": "We ended a cattle disease and a human disease by making two viruses extinct. Is it right to wipe out a kind of virus for ever?", "kind": "big", "hint": "Think about what was gained, and about whether we could ever know everything that was lost."},
+  {"q": "Tu Youyou and her colleagues tried the new medicine on themselves first. Who should take the first dose of an untested medicine, and who should never be asked to?", "kind": "big", "hint": "Think about who can truly say yes or no, and about animals and people who cannot."},
+  {"q": "Old physicians had the wrong theory of bad air and still cleaned up rubbish, which helped. Can a wrong idea lead to right action, and does that make it partly true?", "kind": "deep", "hint": "Separate what they saw from how they explained it."}
+ ],
+ "story": {
+  "title": "The Square That Darkens",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in the Nilgiri hills of Tamil Nadu. The people and the hamlet are imagined. What is real: vaccines must be kept cold from factory to child, vaccine vials carry a small heat-sensitive square that darkens if the vial gets too hot, village nurses carry vaccines on foot in boxes with ice packs, and many healers dry medicinal plants in shade because strong sun weakens them.",
+  "text": [
+   "The blue box had a strap, four ice packs and nine small glass vials, and Sister Gracy carried it as if it were a sleeping baby.",
+   "Meenakshi was nine and had been allowed to walk with her as far as the upper hamlet, because it was Saturday and because she had promised not to ask more than a hundred questions.",
+   "She was on question twelve. 'Why can't we go slower? My legs are shorter than yours.'",
+   "'Because of this.' Sister Gracy stopped on the path, unclipped the lid and held up a vial for two seconds. On its label was a purple circle with a small pale square inside. 'That square is a watchman. Heat makes it go dark. If the square turns as dark as the circle around it, the vaccine inside has been cooked, and I must not use it. The ice gives us until about noon.' She shut the lid. 'So we walk.'",
+   "Meenakshi walked. The path climbed through tea bushes and then through shola forest where the air was cold and green.",
+   "'Is the vaccine alive?' Question thirteen.",
+   "'Not in the way you mean. But it can spoil, like milk. It was made in a factory in Hyderabad, eleven weeks ago. A cold truck brought it to Coimbatore. A cold van brought it to Ooty. A jeep with an ice box brought it to our health centre yesterday. Every one of those people kept it cold. If any one of them had left it in the sun for an afternoon, I would be carrying nine bottles of nothing.'",
+   "At the edge of the hamlet an old woman sat on a flat rock, sorting leaves onto a bamboo tray. Sister Gracy greeted her as Maari paati and sat down beside her to catch her breath.",
+   "Maari did not look at the blue box. She looked at Meenakshi's knee, which had a scrape from the path, and pressed a crushed leaf on it without asking.",
+   "'Paati, why is your tray under the tree?' said Meenakshi. Question fourteen. 'It would dry faster in the sun.'",
+   "'Faster and weaker,' said Maari. 'Sun steals the strength. My mother dried in shade, and her mother. Root, you can sun. Leaf, never. And you pick before the heat of the day, and you use it before the next rains. After that it is only hay.'",
+   "Meenakshi looked at the tray, then at the blue box, then at Sister Gracy.",
+   "'She has a square too,' she said. 'Only it is not printed. It is in her head.'",
+   "Sister Gracy laughed. 'Thirty years I have been climbing up here with my ice, telling people about keeping medicines cool and dry and in date. And every time, Maari paati nods as if I were a child telling her that water is wet.'",
+   "'Your ice is good,' said Maari kindly. 'For your medicine. Mine never needed a truck.'",
+   "'Yours cannot stop measles,' said Sister Gracy, just as kindly.",
+   "'No,' Maari agreed. 'That is why I send the babies to you.' She picked up the next leaf.",
+   "They gave the vaccines in the shade of the school veranda. Meenakshi's job was to hold the lid shut between vials. Seven babies, a great deal of crying, and one little boy who did not cry at all and stared at the purple circle as if it were a sweet. Each time, Sister Gracy looked at the square before she broke the seal. Each time it was still pale.",
+   "On the way down, the box was light and the ice packs sloshed.",
+   "'Sister,' said Meenakshi. This was question fifty-one. 'When the baby did not get measles, next year, what will have stopped it? The stuff in the bottle?'",
+   "'Yes.'",
+   "'But the stuff would be nothing if the truck driver had stopped for a long lunch in the sun. So was it the truck driver? Or the person who invented the square? Or the ice?'",
+   "'Or the baby's own body, which does all the real learning,' said Sister Gracy. 'The vaccine only shows it a picture.'",
+   "Meenakshi stopped walking. She counted on her fingers: the factory, the truck, the van, the jeep, the ice, the square, the nurse, the mother who carried the baby up the path, the baby. Behind them, the people who found out how to make it at all, and before them, someone like Maari paati's mother's mother, who first noticed that strength can be stolen by the sun.",
+   "'That is not a medicine,' she said. 'That is a queue.'",
+   "'It is both,' said Sister Gracy. 'Now walk. The square is still watching.'"
+  ],
+  "epiphany": "A medicine is a chemical and also a chain of hands, each of whom must keep it from heat, light and time. Old healers and new nurses guard the same fact, in different languages.",
+  "ask": [
+   "Meenakshi said, 'That is not a medicine. That is a queue.' What did she mean? Do you agree?",
+   "Maari paati and Sister Gracy both knew that sun weakens a medicine. How did each of them come to know it?",
+   "If one person in the chain had left the box in the sun, who would have known? What does the square do about that?"
+  ],
+  "art": [
+   "A nurse with a blue box on a strap and a girl walking up a narrow path through tea bushes towards a forested ridge.",
+   "An old woman on a flat rock sorting leaves on a bamboo tray in the shade of a tree, with the blue box resting beside her and the girl looking from one to the other."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about two thousand years, physicians in Europe, West Asia and India mostly held that epidemics came from bad air given off by rotting matter. It was believable, because illness was worst in crowded, foul-smelling places. A few disagreed. In 1546 the Italian Girolamo Fracastoro wrote that tiny 'seeds' of disease pass between people. In the 1670s Antonie van Leeuwenhoek saw microbes through his lenses, but nobody linked them to illness. In 1854, during a cholera outbreak in Florence, Filippo Pacini saw comma-shaped bacteria in the guts of the dead and said they were the cause. He was ignored. In the 1860s Louis Pasteur in France showed that microbes spoil broth and wine and argued that they also cause disease. In 1876 the German country doctor Robert Koch proved it for one disease, anthrax, by growing the bacterium and giving the disease to healthy mice. In 1884, in Calcutta, he found the cholera bacterium that Pacini had drawn thirty years before. Max von Pettenkofer drank a flask of it in 1892 to argue that the germ alone was not enough. He was wrong about the germ and right that conditions matter.",
+  "who": "Girolamo Fracastoro, Antonie van Leeuwenhoek, Filippo Pacini, Louis Pasteur, Robert Koch, Max von Pettenkofer",
+  "when": "1546 to 1892",
+  "wrong_idea": "Epidemics are caused by bad air from rotting matter. It was believable because disease and bad smells were found in the same places, and cleaning those places did reduce illness."
+ },
+ "roots": {
+  "context": "You have watched light break the colour of a turmeric strip, and learned how germs, bodies and medicines meet. Now we ask what a medicine really is.",
+  "deep_truth": {
+   "truth": "In the Fading Strip Test you cut all the strips from one yellow paper. After some days, the strip in the sun was pale and the strip in the dark box was still yellow. Only light had touched the pale one. A tablet is made of molecules that light, heat and damp can break in the same way. So the name on a strip tells you what went in on the day of making. What is in the strip today depends on everything that has happened to it since.",
+   "habit": "We treat a thing as being whatever its label says, as if the name fixed it for ever. That makes a tablet look finished and unchanging. The test shows two strips with the same name and the same start becoming different things because of their different days.",
+   "evidence": "Strips dyed from the same turmeric water were clearly paler after some days on a sunny sill than strips kept in a closed box. The strip kept damp usually showed blotches. Nothing was added to or taken from any strip."
+  },
+  "three": {
+   "who_am_i": "You also carry a name that was given on one day, and you have been changing ever since. Sunlight, food, illnesses you recovered from and people you met have all left marks. You are your name and also your whole history, the way the strip is.",
+   "what_is_life": "A germ multiplying, a body mending and a mould making penicillin are all living beings doing what keeps them going. An infection is two lives meeting in one place. To understand illness is to see that no life is lived alone.",
+   "what_is_this_world": "A medicine reaches a child only through a long chain: a plant or a mould, a scientist, a factory, a truck, a nurse. Break one link, and the tablet is only powder. Things in this world work through their connections, and a thing cut off from them is not the same thing."
+  },
+  "thread": "The science here is plain chemistry: molecules break, so a medicine is never finished changing. The history says the same about discovery. A medicine such as penicillin or ORS was the work of dozens of hands, and one name was put on it. In both cases a label hides a history. Seeing that is a small step towards seeing the world as joined. Consciousness is the ground in which the germ, the host, the healer and the medicine all arise, and healing is that one ground looking after itself. Many scientists would stop at the chemistry, and their view is given below.",
+  "teachings": [
+   {"source": "Thirukkural, by Thiruvalluvar, in the chapter on medicine", "teaching": "The healer should study the illness, find its root, find what will calm it, and only then act. Medicine has four parts: the one who is ill, the healer, the remedy and the one who nurses.", "link": "The lesson found that a medicine works only as part of a chain of people. Thiruvalluvar counted the nurse and the patient as parts of the medicine, about two thousand years ago."},
+   {"source": "Charaka Samhita, the founding text of Ayurveda, in its opening section on principles", "teaching": "There is no substance in the world that cannot be a medicine, when it is used in the right way for the right purpose. The same substance used wrongly does harm.", "link": "Sugar, salt and water became one of the great medicines when mixed in the right amounts. A tablet stored wrongly becomes useless. What makes something a medicine includes how it is prepared, kept and given."},
+   {"source": "The Buddhist monastic rules, in the story of the Buddha and the sick monk", "teaching": "The Buddha found a monk lying ill and uncared for, washed him with his own hands, and told the others that whoever wished to serve him should serve the sick.", "link": "The story of ORS in the refugee camps was a story of mothers and volunteers giving cups of fluid through the night. Care by another person is part of how a medicine does its work."}
+  ],
+  "science": [
+   {"text": "The active chemicals in medicines break down over time, faster with heat, light and moisture, and this can be measured exactly.", "status": "settled"},
+   {"text": "Why two people who meet the same germ can have such different illnesses is only partly understood.", "status": "open"}
+  ],
+  "other_view": {
+   "who": "The biomedical view held by most pharmacologists, and the Charvaka school of ancient India",
+   "view": "A medicine is a molecule that fits a target in a body or a germ, and that is the whole of it. The chain of people is how the molecule is delivered, and it is not part of what the molecule is. Talk of oneness adds nothing that a test could show. On this view the honest thing is to measure the dose and the result and to leave larger meanings out."
+  },
+  "practice": {
+   "title": "The chain in my hand",
+   "mins": 3,
+   "say": "Hold something ordinary that helps your body, such as a tumbler of drinking water. Sit quietly and look at it. Now go backwards, one step at a time. Who filled it? Where did that water come from before the tap or the pot? Who laid the pipe or dug the well? Where was the water before that? Go back five steps. Then take one slow sip and notice that all of them are in it.",
+   "kid": "Hold a tumbler of water. Ask, 'Who filled this?' Then, 'Where was the water before that?' Go back five steps in your mind. Then take one slow sip."
+  },
+  "ask": [
+   "Is a tablet that has lost its strength still a medicine?",
+   "When a child gets well, who or what did the healing?",
+   "Can you think of anything that works all by itself, with no chain behind it?",
+   "You have the same name as last year. Are you the same?"
+  ],
+  "art": "A child's hands holding a steel tumbler of water, with a faint line of small figures stretching back behind it: a well, a pipe layer, a cloud, a river."
+ },
+ "open_questions": [
+  {"q": "Why do some people fall seriously ill from a germ that others carry without any trouble?", "why_open": "Genes, age, food, earlier infections, the dose of germs and the body's own microbes all play a part. For most diseases nobody can yet predict from these who will fall ill."},
+  {"q": "Which symptoms of common illnesses help recovery, and which only cause discomfort or help the germ?", "why_open": "Few symptoms have been tested by comparing people whose symptom was treated with people whose symptom was left. For fever in particular, studies give mixed results."},
+  {"q": "Can a fair way be found to pay for medicines for diseases that mostly affect poor people?", "why_open": "Patents reward research and raise prices. Several other ways of paying have been tried on a small scale, and governments do not agree on which to adopt."},
+  {"q": "Can polio and malaria be ended everywhere, as smallpox was?", "why_open": "Polio is down to very few cases but keeps returning where vaccination is interrupted. Malaria involves mosquitoes and a parasite that changes, and experts disagree on whether ending it is realistic."},
+  {"q": "What is health?", "why_open": "Science has no final definition. The line between a difference and a disease depends partly on biology and partly on what a society expects of a body."}
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy: India first, underdogs credited, germs and viruses as living beings and never 'it', many views, no false simplifying, oneness."
+  ],
+  "science": [
+   "Taylor L., Latham S. and Woolhouse M., 'Risk factors for human disease emergence', Philosophical Transactions of the Royal Society B, 2001.",
+   "Mahalanabis D. and others, 'Oral fluid therapy of cholera among Bangladesh refugees', Johns Hopkins Medical Journal, 1973.",
+   "Chatterjee H. N., 'Control of vomiting in cholera and oral replacement of fluid', The Lancet, 1953.",
+   "Brahmachari U. N., 'A Treatise on Kala-azar', 1928.",
+   "Tu Youyou, 'The discovery of artemisinin (qinghaosu) and gifts from Chinese medicine', Nature Medicine, 2011.",
+   "Trouiller P. and others, 'Drug development for neglected diseases: a deficient market and a public-health policy failure', The Lancet, 2002.",
+   "World Health Organization, 'A study on the public health and socioeconomic impact of substandard and falsified medical products', 2017.",
+   "Cantrell L. and others, 'Stability of active ingredients in long-expired prescription medications', Archives of Internal Medicine, 2012.",
+   "Work T. and Trapido H., 'Kyasanur Forest Disease: a new virus disease in India', Indian Journal of Medical Sciences, 1957.",
+   "Ewald P., 'Evolution of Infectious Disease', Oxford University Press, 1994.",
+   "McKeown T., 'The Role of Medicine', 1976. Szreter S., Social History of Medicine, 1988."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation uses turmeric powder, water, plain white paper, a closed box or tin, and a windowsill that gets sun. No real medicine is handled by the child at any point. The label-reading activity must be done with a grown-up holding the pack. Fading is quick in strong sun and slower through glass or in cloudy weather, so the test should run for three to five days with a daily look, and say so. Turmeric stains cloth and tables, so a newspaper goes underneath. The cards give no medical advice beyond asking a doctor or health worker and calling 112 in an emergency, and no home recipe for ORS is given, only the packet. The cough syrup recalls are mentioned without numbers or countries to avoid alarm. The story is imagined and says so.",
+  "main_investigation": "The Fading Strip Test: dye strips of white paper with turmeric water, dry them, and keep one on a sunny sill, one in a closed dark box, one in shade in the open, and one in a closed tin with a damp cloth. Compare the colours each day for three to five days against a fresh strip.",
+  "verify": [
+   "Taylor, Latham and Woolhouse 2001: about 1,400 (1,415) kinds of human disease-causing organisms, about six in ten shared with other animals.",
+   "Incubation: cold about one to three days, chickenpox about two weeks, and chickenpox passing on a day or two before the spots.",
+   "Kerala coconut root wilt disease.",
+   "Paul Ewald's argument about symptoms, 1980s. Cholera toxin makes the gut pour out water.",
+   "Subbarow's team produced diethylcarbamazine (Hetrazan) for filaria in 1947, and it is still used in India.",
+   "National Deworming Day in India.",
+   "Dilip Mahalanabis, 1971, refugee camps in West Bengal (Bangaon): deaths fell from about 30 percent to under 4 percent. Padma Vibhushan given after his death in 2022.",
+   "Hemendra Nath Chatterjee's 1953 Lancet paper. Nalin, Cash and Rafiqul Islam in Dhaka in the 1960s. The Lancet's 1978 remark.",
+   "Brahmachari: urea stibamine about 1920, Campbell Medical School, small room with poor equipment by his own account, Nobel nomination 1929.",
+   "Kala-azar parasite lives inside the body's defence cells and is passed on by sandflies. Present-day states affected.",
+   "Tu Youyou: task given 1969, Ge Hong's handbook about 340 CE with cold soaking, cold extraction success in 1971, team took it themselves first, Nobel 2015.",
+   "Fleming 1928. Florey, Chain and Heatley at Oxford from 1939. Heatley's use of bedpans, milk churns and bathtubs. Mary Hunt's melon, 1943. Dorothy Hodgkin 1945. Nobel 1945 to Fleming, Florey and Chain. The six 'penicillin girls'.",
+   "Trouiller 2002: 16 of 1,393 new medicines for tropical diseases and tuberculosis, 1975 to 1999.",
+   "Cipla and Yusuf Hamied, 2001: about 350 dollars a year against more than 10,000. DNDi set up in 2003.",
+   "Red line on Indian prescription medicine strips, and the Red Line campaign of 2016. Rx meaning.",
+   "Cold chain range 2 to 8 degrees Celsius. Vaccine vial monitor square that darkens with heat.",
+   "Curcumin is broken down by light.",
+   "United States military shelf-life programme and Cantrell 2012.",
+   "Home teaspoons measured from about 2.5 to more than 7 millilitres.",
+   "WHO 2017: about one in ten medical products in low- and middle-income countries substandard or falsified.",
+   "Dora Akunyili led Nigeria's medicine agency from 2001, her sister died after fake insulin, and she survived an attack.",
+   "Scannable codes on many Indian medicine packs. Cough syrup recalls since 2022.",
+   "Smallpox declared ended 1980, India's last case 1975. Rinderpest declared ended 2011. India's last polio case January 2011, a two-year-old girl in Howrah. Guinea worm ended in India by 2000.",
+   "Mountain gorilla visitor distance and mask rules.",
+   "Kyasanur Forest Disease, 1957, Shivamogga district, monkey deaths as first sign, spread by ticks.",
+   "Pettenkofer drank cholera bacteria in 1892, aged 73, and had mild diarrhoea.",
+   "About a quarter of the world's people carry tuberculosis bacteria.",
+   "McKeown's thesis (1970s) and Szreter's reply.",
+   "Charaka Samhita on epidemics from shared air, water, land and season, and its line that no substance is not a medicine. Sushruta Samhita's list of illnesses passing by touch, breath, shared meals, clothes and beds.",
+   "Ibn Sina, about 1025 CE, on contact spread. Fracastoro 1546.",
+   "WHO's 1948 definition of health. Christopher Boorse's definition, 1970s.",
+   "Thirukkural's chapter on medicine: over-eating and under-eating as causes, diagnosis before treatment, and the four parts of medicine.",
+   "The Buddha and the sick monk, in the monastic rules.",
+   "Pacini 1854, Koch in Calcutta 1884, bacterium's name amended 1965. Koch and anthrax 1876.",
+   "Robert Crane 1960, linked sodium and glucose transport.",
+   "One sickle cell gene copy gives some protection against malaria."
+  ],
+  "flashcard_words": ["infectious disease", "germ", "host", "microbe", "bacteria", "virus", "fungus", "parasite", "incubation period", "symptom", "antibiotic", "antiviral", "medicine", "dose", "oral rehydration solution", "cholera", "kala-azar", "malaria", "generic name", "brand name", "strength", "milligram", "batch number", "expiry date", "prescription", "patent", "molecule", "cold chain", "falsified medicine", "eradication", "vaccine", "One Health", "germ theory", "epidemic", "health", "disease"]
+ }
+}

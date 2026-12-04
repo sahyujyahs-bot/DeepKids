@@ -1,0 +1,513 @@
+{
+ "id": "sci.mind.brain-habits.L4",
+ "title": "Habits, rewards and the storytelling brain: why we repeat things, why we want more, and why our reasons are often made up afterwards",
+ "level": 4,
+ "summary": {
+  "text": "Try to say the colour of the ink when the word RED is written in blue. The word reads itself before you can stop it. Who did that, if you did not choose it? In this lesson you time the Colour Word Race and find a habit at work inside your own head. You learn how repeating builds a habit, how a brain chemical called dopamine makes us want more of sweets and screens, and why the reasons we give for what we do are often stories told afterwards.",
+  "art": "A child pointing at the word RED written in blue ink, with a stopwatch beside the page and a puzzled face."
+ },
+ "intro": {
+  "hook": "Fold your arms. Now fold them the other way, with the other arm on top. Why does one way feel like you and the other feel like wearing someone else's arms?",
+  "text": "Nobody taught you which arm goes on top. You did it one way a few times, long ago, and your body kept that way. A habit is an action you do without deciding. You have thousands of them, and they run a large part of your day. Today you will catch one of your own habits by timing it, and then ask how habits are built, what keeps them going, and who is in charge when a habit acts.",
+  "art": "Two drawings of the same child with arms folded, one looking comfortable and one looking awkward."
+ },
+ "outcomes": [
+  "I can say what a habit is, and name the cue, the action and the reward in one of my own habits.",
+  "I can explain how repeating an action makes it run without deciding.",
+  "I can say what dopamine signals, and why 'the pleasure chemical' is not the full story.",
+  "I can explain why sweets and scrolling screens pull so strongly, and what scientists still argue about.",
+  "I can describe two experiments showing that people invent reasons for what they did.",
+  "I can run the Colour Word Race fairly, and say what my times show.",
+  "I can change the cue for one small habit and record what happens."
+ ],
+ "explanations": [
+  {
+   "concept": "A habit is an action that a cue sets off, without a decision",
+   "status": "defined",
+   "definition": "A habit is something you do in a set way when a certain cue appears, without stopping to choose. A cue is the signal that starts it: a place, a time, a feeling or the action just before.",
+   "description": "Think of this morning. Did you decide which hand would hold the toothbrush, or which shoe to put on first? Those actions ran when their cue arrived. The cue for brushing was standing at the sink. The cue for the second shoe was finishing the first. Wendy Wood, a psychologist in the United States, gave students diaries and a buzzer. Each time it buzzed, they wrote what they were doing and what they were thinking about. About four actions in ten were done in the same place every day while the mind was on something else.",
+   "examples": [
+    "You reach for the light switch in a room where the switch was moved months ago.",
+    "A cricketer taps the bat twice on the crease before every ball, without planning to.",
+    "You say 'hello' when you pick up a phone, even if you already know who is calling."
+   ],
+   "perspectives": [],
+   "one_view": "This is the working definition habit researchers share. What habits mean for choice comes in later cards.",
+   "art": "A child at a sink, toothbrush already in hand, with a thought bubble showing a cricket match instead of brushing.",
+   "context": "This card says what a habit is and how much of an ordinary day runs on habits."
+  },
+  {
+   "concept": "Every habit has three parts: a cue, an action and a reward",
+   "status": "defined",
+   "definition": "In a habit, a cue sets off an action, and a reward at the end tells the brain that the action was worth storing.",
+   "description": "In the 1990s Ann Graybiel studied rats learning a T-shaped maze. A click sounded, a gate opened, and chocolate waited down one arm. She recorded cells deep in the brain in a group of clusters called the basal ganglia. On the first days these cells were busy all along the run. After many days they were busy only at the click and again at the chocolate. In between they were quiet. The brain had packed the whole run into one piece. Graybiel called this chunking. The click was the cue, the run was the action, and the chocolate was the reward.",
+   "examples": [
+    "Cue: the school bell. Action: packing the bag in the same order. Reward: being first out of the door.",
+    "Cue: a phone buzz. Action: picking it up. Reward: something new to look at.",
+    "Cue: feeling bored. Action: opening the snack tin. Reward: a sweet taste."
+   ],
+   "perspectives": [],
+   "one_view": "The three-part pattern has been recorded directly in rats' brains and fits human habits well.",
+   "art": "A T-shaped maze with a rat at the start, a bell at the gate and chocolate at one end, and a brain-activity bar that is high only at the start and the end.",
+   "context": "This card gives the three parts of a habit, found by recording the brain cells of rats learning a maze."
+  },
+  {
+   "concept": "Repeating moves an action from the deciding part of the brain to a part that runs it by itself",
+   "status": "defined",
+   "definition": "With repetition, control of an action shifts from the front of the brain, which plans, to the basal ganglia, which run learned routines.",
+   "description": "The first time you tied a shoelace, you watched every loop. The front part of your brain, which plans and pays attention, did the work, and it was slow. Each repeat strengthened the links between the brain cells involved. After hundreds of repeats, the basal ganglia could run the whole knot. The front of the brain was free for other things. Habits use a separate memory system. In 1962 Brenda Milner tested a man known as H.M., who could form no new memories of events. Over three days he got better and better at a tricky mirror-drawing task. Each day he said he had never seen it before.",
+   "examples": [
+    "A new cyclist thinks 'pedal, balance, steer'. A practised cyclist thinks about where to go.",
+    "A person who has typed for years cannot always say where the letter B is on the keyboard, though their finger finds it at once.",
+    "Reading is a habit of this kind. You once sounded out each letter, and now a word reads itself."
+   ],
+   "perspectives": [],
+   "one_view": "The shift between brain systems has been seen in recordings, in scans and in patients such as H.M.",
+   "art": "A side view of a brain with an arrow from the front to a small glowing cluster deep in the middle, and beside it a child tying a shoelace without looking.",
+   "context": "This card explains what repeating does inside the brain, and why a skill can run without you remembering how you learned it."
+  },
+  {
+   "concept": "How long does a habit take to form? Not 21 days",
+   "status": "defined",
+   "definition": "The time for a new action to become automatic varies widely between people and actions. In the best-known study, the middle value was about two months.",
+   "description": "Many books say a habit takes 21 days. That number comes from Maxwell Maltz, a surgeon who wrote in 1960 that his patients took at least about 21 days to get used to a changed face. He was not measuring habits. In 2009 Phillippa Lally in London asked 96 people to choose one new daily action, such as eating a fruit with lunch. Each day they rated how automatic it felt. On average it took 66 days to level off. The quickest person took 18 days and the slowest was heading for 254. Missing one day made almost no difference.",
+   "examples": [
+    "Drinking a glass of water after breakfast became automatic much faster than doing 50 sit-ups after morning coffee.",
+    "A habit tied to a fixed cue, such as 'after I put my plate in the sink', formed faster than one tied to a clock time."
+   ],
+   "perspectives": [],
+   "one_view": "Lally's is one careful study of 96 people. Its exact numbers may shift with more research, but nothing supports a fixed 21 days.",
+   "art": "A wall calendar with 21 circled and crossed out, and a long curve rising slowly over 66 squares.",
+   "context": "This card corrects a popular number and shows what was really measured."
+  },
+  {
+   "concept": "Dopamine is a messenger chemical made by a small group of brain cells",
+   "status": "defined",
+   "definition": "Dopamine is a chemical that some brain cells release to pass a signal to other brain cells. It takes part in movement, learning and wanting.",
+   "description": "Brain cells pass signals across tiny gaps using chemicals. Dopamine is one of these. The cells that make dopamine sit in two small clusters deep in the middle of the brain. A human brain has about 86 billion nerve cells, and well under a million of them make dopamine. Yet their branches reach across large parts of the brain. Until the 1950s scientists thought dopamine was only a step in making another chemical. In 1957 Kathleen Montagu in England reported dopamine in the human brain. In the same years Arvid Carlsson in Sweden showed that dopamine carries signals of its own. Carlsson won a Nobel Prize in 2000.",
+   "examples": [
+    "When the dopamine cells that serve movement die off, a person's movements become slow and shaky. This is Parkinson's disease, and its main medicine helps the brain make more dopamine.",
+    "Bees, fruit flies and worms use dopamine in learning too. Plants such as bananas also make dopamine, and use the chemical in other ways."
+   ],
+   "perspectives": [],
+   "one_view": "That dopamine is a signalling chemical made by a small set of cells is measured and agreed. What the signal means is the subject of the next three cards.",
+   "art": "A brain with two small dots deep in the centre and long thin branches spreading out from them like the roots of a banyan.",
+   "context": "This card says what dopamine is and where it is made, before asking what it does."
+  },
+  {
+   "concept": "In 1954, rats pressed a lever thousands of times to switch on one spot in the brain",
+   "status": "defined",
+   "definition": "Electrical stimulation of certain brain areas makes an animal work hard to get the stimulation again.",
+   "description": "In 1954, in Canada, James Olds and Peter Milner put a thin wire into the brains of rats. A lever let each rat send a tiny pulse of electricity down the wire. When the wire sat in certain places, the rats pressed again and again, by some reports up to thousands of times an hour. Some ignored food to keep pressing. Newspapers called the spot the brain's 'pleasure centre'. Later work showed that the spots lay along the paths of the dopamine cells. So for about thirty years most scientists held that dopamine was pleasure. Look closely at what the experiment measured. It showed that the rats wanted the pulse. Nobody had asked if they enjoyed it.",
+   "examples": [
+    "In the 1960s some doctors tried similar wires in human patients. The patients pressed the button often. Several said the feeling was an urge or an itch more than a joy."
+   ],
+   "perspectives": [
+    {"who": "James Olds, and most scientists from the 1950s to the 1980s", "explanation": "An animal works for what feels good. The rats worked very hard, so the spot must produce strong pleasure."},
+    {"who": "Kent Berridge and later critics", "explanation": "Pressing a lever shows wanting. To find out about pleasure you need a separate measure, and when one was found, the story changed."},
+    {"who": "People who speak for laboratory animals", "explanation": "The rats had no say in the experiment. What we learned came at a cost to them, and that cost should be named when the result is told."}
+   ],
+   "art": "A rat pressing a small lever again and again, with an untouched dish of food beside them.",
+   "context": "This card tells of the experiment that started the idea of dopamine as a 'pleasure chemical', and what it did and did not show."
+  },
+  {
+   "concept": "Dopamine cells signal surprise: 'that was better than I expected'",
+   "status": "defined",
+   "definition": "Dopamine cells fire more when a reward is better than predicted, stay level when it is as predicted, and fire less when it is worse.",
+   "description": "In the 1990s Wolfram Schultz recorded single dopamine cells in monkeys. He gave a drop of fruit juice without warning, and the cells fired a burst. Then he switched on a light just before each drop. After many rounds the cells fired at the light, and no longer at the juice. The juice was now expected. Finally he showed the light and gave no juice. At the moment the juice should have come, the cells went quieter than normal. So the cells were reporting the gap between what was expected and what arrived. This gap is called a prediction error, and it is a signal for learning.",
+   "examples": [
+    "The first laddu of Deepavali is a delight. The sixth is fine. The laddu is the same, and what changed is that you expected it.",
+    "Computer scientists Richard Sutton and Andrew Barto had written a learning rule based on prediction errors before Schultz's recordings. Game-playing computer programs use that rule today.",
+    "A surprise holiday announced at assembly feels better than a holiday printed in the calendar."
+   ],
+   "perspectives": [],
+   "one_view": "The prediction-error pattern has been recorded many times. Scientists now find that different dopamine cells also carry other signals, so this is a main job and not the only one.",
+   "art": "Three small graphs of spikes: a burst at a juice drop, a burst at a light with none at the juice, and a dip where the juice should have been.",
+   "context": "This card shows what dopamine cells actually report, using one of the clearest experiments in brain science."
+  },
+  {
+   "concept": "Wanting and liking are separate in the brain, and dopamine mostly drives wanting",
+   "status": "debated",
+   "definition": "Liking is the pleasure when a reward arrives. Wanting is the pull towards getting it. Evidence suggests that dopamine drives wanting much more than liking.",
+   "description": "A rat who tastes something sweet licks their lips in a set way, and so does a human baby. Kent Berridge used this as a measure of liking. In the late 1980s he removed nearly all the dopamine from rats' brains. He expected the lip-licking to stop. The rats still licked their lips at sugar placed in the mouth. But they would not walk across the cage to get it. Liking was whole, and wanting was gone. With Terry Robinson he proposed in 1993 that the two can come apart. A person can want something more and more while liking it less and less.",
+   "examples": [
+    "You keep scrolling through videos, and when someone asks, you say you are not even enjoying them.",
+    "The smell from a bakery pulls you in strongly. The third bite is ordinary."
+   ],
+   "perspectives": [
+    {"who": "Roy Wise, in the 1980s", "explanation": "Dopamine is the brain's pleasure signal, and without dopamine nothing feels good. Wise later changed his view as new evidence came in."},
+    {"who": "Kent Berridge and Terry Robinson, since 1993", "explanation": "Dopamine makes cues stand out and pull at us. Pleasure itself depends on other chemicals and on small 'hot spots' elsewhere in the brain."},
+    {"who": "Wolfram Schultz and learning scientists", "explanation": "Dopamine is a teaching signal about prediction. Wanting is what a learned prediction feels like from inside."},
+    {"who": "The Buddha, in his teaching on craving", "explanation": "Thirst for more is separate from enjoyment, and it is the thirst that leaves us unsatisfied. This teaching is about 2,500 years old and reads much like Berridge's finding, though it was reached by watching the mind and not by experiment."}
+   ],
+   "art": "Two rats: one licking their lips happily at sugar placed in the mouth, the other sitting still with sugar across the cage and no move to fetch it.",
+   "context": "This card corrects the phrase 'pleasure chemical' and shows how wanting can grow while enjoyment does not."
+  },
+  {
+   "concept": "Why sweet things pull so hard: sugar was rare, and both the tongue and the gut report it",
+   "status": "defined",
+   "definition": "Sweet taste signals sugar, a quick fuel that was scarce for most of animal history. The brain's dopamine system responds to it strongly.",
+   "description": "For millions of years, sweetness meant ripe fruit or honey, and neither was easy to find. An animal who wanted sweet food and went looking for it had more fuel. So the wanting was passed down. Today a shop sells more sugar in one packet than a forest gave in weeks, and the old wanting still fires. There is a second signal that you cannot taste. In 2008 Ivan de Araujo studied mice who were unable to taste sweetness. They still came to prefer sugar water over plain water, and their dopamine still rose. The gut had told the brain that fuel had arrived.",
+   "examples": [
+    "Cats cannot taste sweetness at all. In 2005 Xia Li's team found that the gene for the sweet sensor is broken in cats, who eat meat.",
+    "Hummingbirds' ancestors had lost the sweet sensor. Maude Baldwin showed in 2014 that hummingbirds rebuilt sweet-sensing from a different sensor, and so can find nectar.",
+    "Mother's milk is sweet, and newborn mammals of many kinds turn towards a sweet taste on their first day."
+   ],
+   "perspectives": [],
+   "one_view": "That sugar strongly engages the reward system is well measured. Whether that should be called addiction is argued in a later card.",
+   "art": "A forest scene with one ripe jamun tree far off, beside a shop shelf crowded with packets of sweets.",
+   "context": "This card explains the pull of sweets from the history of animals, and shows that other animals taste a different world."
+  },
+  {
+   "concept": "Why screens are hard to put down: rewards that come at unpredictable times",
+   "status": "defined",
+   "definition": "An action that is rewarded only some of the time, with no pattern, is repeated more stubbornly than one rewarded every time.",
+   "description": "In the 1950s the psychologist B. F. Skinner gave pigeons grain for pecking a disc. Some pigeons got grain at every peck. Others got grain after an unpredictable number of pecks. The second group pecked faster and kept pecking long after the grain stopped. Remember that dopamine cells respond to surprise. A reward you cannot predict stays a surprise every time. Many apps are built this way. You pull down to refresh, and sometimes there is something new and often there is not. The designer Aza Raskin, who invented the endless scrolling page in 2006, later said publicly that he regretted what it did to people's time.",
+   "examples": [
+    "A message app shows a red dot. Most dots are dull, a few are exciting, and you cannot know which until you look.",
+    "A video app starts the next video by itself, so stopping takes a decision and continuing takes none.",
+    "Finding a mango on a tree works the same way: some branches have one and most do not. The searching habit was built for trees, long before screens."
+   ],
+   "perspectives": [
+    {"who": "Former app designers such as Tristan Harris and Aza Raskin", "explanation": "These products are engineered to capture attention, and a child's willpower is not a fair match for a team of engineers. The rules for design should change."},
+    {"who": "Many technology companies", "explanation": "People return to apps because the apps are useful and enjoyable. Tools to limit screen time are already built in, and families can choose how to use them."}
+   ],
+   "art": "A pigeon pecking a disc beside a hand pulling down on a phone screen, both with the same question mark above them.",
+   "context": "This card explains the design trick behind scrolling and notifications, using an experiment with pigeons."
+  },
+  {
+   "concept": "Are sweets and screens 'addictive'? Scientists disagree, and the evidence is mixed",
+   "status": "debated",
+   "definition": "Addiction means continuing something despite serious harm, with loss of control. Whether heavy use of screens or sugar fits that word is disputed.",
+   "description": "The words 'addicted to my phone' are everywhere. The evidence is less clear. In 2019 the World Health Organization added 'gaming disorder' to its list of health conditions, for the small number of players whose gaming seriously damages daily life for a year or more. Other researchers warned that this labels a normal hobby as an illness. Studies of screen time and children's well-being also disagree. Popular advice about a 'dopamine fast', meaning a day without fun to reset the brain, has no good evidence behind it. A family that is worried about one person's habits can ask a doctor.",
+   "examples": [
+    "In 2019 Amy Orben and Andrew Przybylski analysed data on about 350,000 young people. The link between screen use and lower well-being was real but very small, about the same size as the link with eating potatoes.",
+    "Rats given sugar for only a few hours each day will binge on it, as Nicole Avena reported in 2008. Critics say this shows the effect of being kept hungry between times as much as the effect of sugar."
+   ],
+   "perspectives": [
+    {"who": "Jonathan Haidt and Jean Twenge, psychologists in the United States", "explanation": "Sadness and worry among teenagers rose in several countries after about 2012, when smartphones became common. Phones are the most likely cause, and children should get them later."},
+    {"who": "Amy Orben, Andrew Przybylski and Candice Odgers", "explanation": "The measured links are small, and timing alone does not prove a cause. What a child does on a screen, and what else is going on in their life, matters more than the hours."},
+    {"who": "The World Health Organization", "explanation": "A small number of people are seriously harmed by gaming, and naming the condition helps them get care."}
+   ],
+   "art": "A balance scale with a phone on one pan and a stack of research papers on each side, tilting only slightly.",
+   "context": "This card sets out a live argument among scientists, so that a strong word is not taken as settled."
+  },
+  {
+   "concept": "An old habit is not erased. A new one is laid over it, and the cue is the easiest part to change",
+   "status": "defined",
+   "definition": "When a habit is 'broken', the old link between cue and action stays in the brain. A new response is learned on top, and the old one can return when the old cue comes back.",
+   "description": "Mark Bouton studied rats who had learned to press a lever and then learned to stop. Moved back to the first cage, they started pressing again. The old habit was waiting for the old cue. So the strongest way to change a habit is to change the cue. Wendy Wood followed students who moved to a new university. Their habits of exercise, reading and television changed most when the place where they did the thing changed. A second tool is a plan in the form 'when this happens, I will do that'. Peter Gollwitzer showed in the 1990s that people with such plans followed through far more often.",
+   "examples": [
+    "A person who keeps the biscuit tin on a high shelf eats fewer biscuits than one who keeps the tin on the table. A few seconds of extra effort is enough to break the chain.",
+    "'When I put my school bag down, I will fill my water bottle' works better than 'I will drink more water'.",
+    "In some schools in Bangladesh, bright footprints painted from the toilet to the handwashing tap were reported in 2016 to raise handwashing a great deal. The paint was the cue."
+   ],
+   "perspectives": [],
+   "one_view": "That old habits persist and return with their cues has been shown in many animals, including humans.",
+   "art": "A field with an old worn path fading under new grass and a fresh path beside it, both leading from the same gate.",
+   "context": "This card says what really happens when a habit changes, and gives the two tools with the best evidence."
+  },
+  {
+   "concept": "The marshmallow test: is waiting a strength inside the child, or a sign of whom the child can trust?",
+   "status": "debated",
+   "definition": "The marshmallow test offers a child one treat now or two treats after a wait alone. What the waiting time tells us is disputed.",
+   "description": "Around 1970 Walter Mischel tested children at a nursery school in California. Each child could eat one marshmallow now or have two if they waited about 15 minutes. Years later, those who had waited longer tended to do better at school. Self-control looked like a strength inside the child that shaped a life. Later studies changed the picture. In 2013 Celeste Kidd first had an adult either keep or break a small promise to each child. Children who met the reliable adult waited about 12 minutes. Children who met the unreliable adult waited about 3. Waiting made sense only if the promise could be trusted.",
+   "examples": [
+    "In 2018 Tyler Watts repeated the long-term study with about 900 children from many kinds of homes. Once family income and background were counted, the link between waiting and later success was much smaller.",
+    "In 2017 Bettina Lamm tested four-year-old children of Nso farming families in Cameroon. Far more of them waited than German children of the same age, and they did it calmly."
+   ],
+   "perspectives": [
+    {"who": "Walter Mischel", "explanation": "Children who wait use tricks, such as looking away or singing. These tricks can be taught, and they help throughout life."},
+    {"who": "Celeste Kidd and Tyler Watts", "explanation": "A child who has learned that promised things often do not arrive is being sensible when they eat the treat now. The test partly measures the child's world."},
+    {"who": "Bettina Lamm and researchers of culture", "explanation": "How children are raised shapes waiting. A result from one nursery school in one country cannot stand for all children."}
+   ],
+   "art": "Two children at two tables, each with a marshmallow: behind one, an adult returning with the promised crayons, and behind the other, an adult returning empty-handed.",
+   "context": "This card follows a famous experiment through fifty years of rechecking, and shows how a tidy conclusion became a debate."
+  },
+  {
+   "concept": "The storytelling brain: one half of the brain explains what the other half did, and gets it wrong",
+   "status": "defined",
+   "definition": "The brain's language system produces a ready explanation for the body's actions, even when it has no access to the real cause.",
+   "description": "The two halves of the brain are joined by a thick band of nerve fibres. In a few patients, surgeons cut that band to stop severe seizures. Michael Gazzaniga and Joseph LeDoux tested one such patient in the 1970s. They showed a snow scene to the right half of his brain only, and a chicken's foot to the left half only. His left hand, steered by the right half, pointed to a picture of a shovel. Speech is in the left half, which had not seen the snow. Asked why he chose a shovel, he answered at once: 'You need a shovel to clean out the chicken shed.' He was not lying. Gazzaniga called this system the interpreter.",
+   "examples": [
+    "A person walks into a room, forgets why, and a moment later 'remembers' a reason that may not be the first one.",
+    "Roger Sperry, who began the split-brain studies with Gazzaniga, shared a Nobel Prize in 1981."
+   ],
+   "perspectives": [
+    {"who": "Michael Gazzaniga", "explanation": "The interpreter runs in everyone all the time. The sense of one single 'me' in charge is a story the interpreter tells about a brain made of many parts working at once."},
+    {"who": "Critics such as Yair Pinto, who retested split-brain patients in 2017", "explanation": "The patients behave as one person in most ways. A handful of unusual patients should not be stretched into a theory of every mind."}
+   ],
+   "art": "A head seen from above with the two halves of the brain: one half sees snow and guides a hand to a shovel, the other sees a chicken's foot and holds a speech bubble about a chicken shed.",
+   "context": "This card shows the brain inventing a reason after the act, in an experiment where the real cause is known."
+  },
+  {
+   "concept": "People defend choices they never made: the swapped-photo experiment",
+   "status": "defined",
+   "definition": "When people are secretly given the option they did not choose, most fail to notice, and then explain why they 'chose' it.",
+   "description": "Does the interpreter work in everyone, or only after an operation? In 2005 Petter Johansson and Lars Hall in Sweden showed people two photographs of faces and asked which they found more pleasant. Using a card trick, they then handed over the other photograph, the one the person had not picked, and asked for reasons. About three in four swaps went unnoticed. People gave confident reasons: 'I like her smile', 'he looks kind'. The smile belonged to the face they had turned down. Back in 1977, Richard Nisbett and Timothy Wilson had gathered many such findings and concluded that people often cannot see the causes of their own behaviour.",
+   "examples": [
+    "In a market version of the test, shoppers tasted two jams, chose one, and were handed the other. Most did not notice the swap.",
+    "Ask someone why they bought a certain soap. The answer is rarely 'because the packet was at eye level', though shop studies find that shelf height changes sales."
+   ],
+   "perspectives": [],
+   "one_view": "The swapped-choice finding has been repeated with faces, tastes and opinions. It does not mean every reason is invented. It means that feeling sure is not proof.",
+   "art": "Two face photographs on a table, a hand sliding one under the other, and a person smiling and explaining with a speech bubble.",
+   "context": "This card shows that healthy people also make up reasons, and that being sure of a reason does not make it the real one."
+  },
+  {
+   "concept": "Does the brain start an action before 'you' decide? Libet's experiment and the argument about free will",
+   "status": "debated",
+   "definition": "Brain activity that leads to a movement can be detected before the person reports deciding to move. What this means for choice is disputed, and 'free will' has no agreed definition in science.",
+   "description": "In 1983 Benjamin Libet asked people to flick a wrist whenever they felt like it, and to note where a fast clock hand stood when they first felt the urge. Electrodes on the head showed a slow build-up of brain activity about half a second before the movement. The people reported deciding only about a fifth of a second before. So the brain seemed to begin first. Many concluded that conscious choice is a story told afterwards. In 2012 Aaron Schurger offered another reading. The build-up may be ordinary background ripples in the brain. The movement happens when a ripple crosses a threshold, and the ripple before it is only visible afterwards.",
+   "examples": [
+    "A batter facing a fast bowler must begin the stroke before there is time to think it through. Afterwards it feels like a decision.",
+    "Libet himself thought people keep a 'veto', a last instant in which a started action can be stopped."
+   ],
+   "perspectives": [
+    {"who": "Robert Sapolsky, in his 2023 book 'Determined'", "explanation": "Every choice has causes: genes, upbringing, the last meal, the last minute. There is no gap in the chain where a free chooser could stand."},
+    {"who": "Daniel Dennett and other philosophers", "explanation": "Freedom means acting from your own reasons and being able to learn from results. That kind of freedom is real, even in a world of causes."},
+    {"who": "Aaron Schurger and Uri Maoz", "explanation": "Flicking a wrist for no reason tells us little about real decisions, such as whether to tell the truth. The experiment has been asked to carry more than it can."},
+    {"who": "The Bhagavad Gita, in the chapter on meditation", "explanation": "Arjuna says the mind is as hard to hold as the wind. Krishna agrees and says the mind can still be trained, by steady practice and by letting go. The text holds both that the mind runs by itself and that it can be shaped."}
+   ],
+   "art": "A wrist flicking beside a fast clock face, with a slow wave on a graph beginning well before the mark that says 'I decided'.",
+   "context": "This card presents a famous experiment about choosing, the strongest objections to it, and the open question behind it."
+  },
+  {
+   "concept": "Bees, crows and a single-celled slime mould form habits too",
+   "status": "defined",
+   "definition": "Many living beings repeat what has worked, respond to cues, and stop responding to things that turn out harmless.",
+   "description": "A bumblebee who has found good flowers visits them in the same order each day. Scientists in Lars Chittka's laboratory in London mapped these fixed rounds. A honeybee keeps to one kind of flower for many trips, though other kinds are open. Dopamine takes part in learning in bees and in fruit flies. The pattern reaches beyond animals. In 2016 Audrey Dussutour in France put a bitter but harmless substance on a bridge that a slime mould had to cross to reach food. A slime mould is a single giant cell. At first the slime mould hung back. Over about five days they learned to cross at normal speed.",
+   "examples": [
+    "A street dog arrives at the tea stall at the hour when the stall keeper usually throws out the biscuit crumbs.",
+    "Crows in several cities drop hard nuts on roads at pedestrian crossings, and collect them when the signal stops the traffic.",
+    "Cows walk to the milking place at the same hour without being called."
+   ],
+   "perspectives": [
+    {"who": "Audrey Dussutour and scientists who study learning in cells", "explanation": "Learning from experience does not need neurons. A single cell can change what they do because of what happened before."},
+    {"who": "Scientists who use a stricter definition", "explanation": "Getting used to a bitter taste is the plainest kind of learning. They would keep the word 'habit' for cue-and-reward learning of the kind seen in animals with brains."}
+   ],
+   "art": "A bumblebee's flight path joining six flowers in a fixed loop, and below it a yellow slime mould stretching across a small bridge.",
+   "context": "This card shows that building habits is something living beings of many kinds do."
+  },
+  {
+   "concept": "Samskara and abhyasa: an old Indian account of how actions leave grooves in the mind",
+   "status": "idea",
+   "definition": "In the Yoga tradition, every action and thought leaves an impression called a samskara. Impressions gather into tendencies, and tendencies lead to more of the same action.",
+   "description": "Patanjali's Yoga Sutras were put together roughly 1,600 to 2,000 years ago. They describe a loop. An action leaves an impression in the mind. Many like impressions become a leaning, and the leaning makes the same action more likely. The Sutras name two tools for changing the loop. Abhyasa is steady practice over a long time, without a break. Vairagya is letting go of the pull. This is close to what the laboratory found: repetition builds the path, and a pull keeps it in use. The Sutras came from people watching their own minds, not from experiments. Science cannot yet say what a 'mind' finally is, and has no final definition of the word.",
+   "examples": [
+    "A singer of Carnatic music practises the same scales every morning for years. Musicians call this sadhakam, and its aim is that the voice finds the note without searching.",
+    "In mindfulness practice, a person watches an urge rise, peak and fall without acting on it. Judson Brewer has reported that this helped some people with strong cravings."
+   ],
+   "perspectives": [
+    {"who": "Patanjali's Yoga Sutras", "explanation": "Impressions can be weakened by laying down opposite ones and by watching the mind steadily. The aim is freedom from being pushed about by old grooves."},
+    {"who": "The Buddha's teaching on craving", "explanation": "Feeling leads to craving, and craving to grasping. The chain can be cut at the moment between the feeling and the craving, by clear attention."},
+    {"who": "Aristotle, in the Nicomachean Ethics", "explanation": "We become what we repeatedly do. A person becomes a builder by building and becomes fair by doing fair things."},
+    {"who": "Neuroscientists", "explanation": "These accounts match the outline of habit learning well. Words such as samskara do not map neatly onto brain cells, and the old texts should be read as careful observation, not as brain science."}
+   ],
+   "art": "A cart track worn into a red earth road, with a second faint track beginning beside it.",
+   "context": "This card sets a very old Indian account of habit beside the laboratory one, and says honestly how they differ."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Stress pushes behaviour towards old habits and away from fresh choices.",
+   "evidence": "In 2009 Lars Schwabe and Oliver Wolf in Germany trained people to choose drinks they liked, then fed them one drink until they no longer wanted it. People who had been put under stress beforehand kept choosing the unwanted drink out of habit. Calm people switched. Recordings in rats point the same way."
+  },
+  {
+   "text": "A habit can run even when the person no longer wants the reward.",
+   "evidence": "In 2011 David Neal and Wendy Wood gave cinema-goers fresh or week-old popcorn. People who rarely ate popcorn at films ate little of the stale kind. People with a strong cinema popcorn habit ate as much stale popcorn as fresh, though they said they disliked it. In a meeting room instead of a cinema, the same people ate little."
+  },
+  {
+   "text": "Dopamine cells are found in the brains of all animals with backbones, and dopamine takes part in learning in insects as well.",
+   "evidence": "Studies across fish, frogs, birds and mammals find the same clusters of dopamine cells in the same deep part of the brain. In fruit flies, switching particular dopamine cells on or off changes what the fly learns to approach or avoid."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Willpower is like a muscle that gets used up, so each act of self-control leaves less for the next.",
+   "who": "Roy Baumeister, in 1998",
+   "for": "In his study, people who had to resist fresh biscuits and eat radishes gave up sooner on a hard puzzle afterwards. Hundreds of later studies reported similar effects.",
+   "against": "In 2016 a planned repeat of the experiment in 23 laboratories, led by Martin Hagger, found almost no effect. Veronika Job found that people who believe willpower is unlimited do not show the drop.",
+   "status": "debated",
+   "context": "This idea was in textbooks for years and then failed a large recheck. It shows why one famous experiment is never enough."
+  },
+  {
+   "claim": "Conscious will is an illusion: the feeling of deciding is produced after the brain has already started the action.",
+   "who": "Daniel Wegner, in his 2002 book, building on Benjamin Libet",
+   "for": "Libet's timing, the split-brain interpreter and the swapped-photo test all show the feeling of choosing coming apart from the real cause.",
+   "against": "These experiments use trivial or tricked choices. Long, reasoned decisions, such as planning a week of study, change behaviour in ways that can be measured. Schurger's rereading of Libet removes the main timing evidence.",
+   "status": "minority",
+   "context": "A strong claim that some scientists hold and most do not. It is given so that the argument can be weighed and not just heard about."
+  },
+  {
+   "claim": "Dopamine is the brain's pleasure chemical.",
+   "who": "A common saying in magazines and videos, following early scientists such as James Olds",
+   "for": "Rewards raise dopamine, and animals work hard to stimulate dopamine paths.",
+   "against": "Animals with almost no dopamine still show pleasure at sweet tastes. Dopamine also rises with surprises that are unpleasant and important. The signal fits prediction and wanting far better than pleasure.",
+   "status": "rejected",
+   "context": "This phrase is still everywhere. The research behind it moved on about thirty years ago."
+  }
+ ],
+ "big_questions": [
+  {"q": "In the Colour Word Race, the word read itself though you tried not to read it. Was that you reading, or something in you that is not you?", "kind": "deep", "hint": "Think about who learned to read in the first place, and whether that learner has gone away."},
+  {"q": "If the reasons you give for your choices are sometimes invented afterwards, how could you ever find out your real reasons?", "kind": "deep", "hint": "Ask what a scientist would do: change one thing in the situation and see if the choice changes."},
+  {"q": "You want another sweet, and you also want to stop wanting sweets. Which of those two wants is the real you?", "kind": "deep", "hint": "Notice which want arrives by itself and which one you have to think about. Then ask whether that settles it."},
+  {"q": "A habit you built at five still runs today. Is the five-year-old you still making some of your choices?", "kind": "deep", "hint": "Compare a habit with a path worn across a field by people who have long since moved away."},
+  {"q": "If every action has causes, such as cues, rewards and old habits, is it fair to praise or blame anyone?", "kind": "big", "hint": "Think about whether praise and blame are themselves cues and rewards that change what people do next."},
+  {"q": "App makers hire engineers to build habits in millions of people. Is that the same as a shopkeeper arranging sweets by the counter, or different?", "kind": "big", "hint": "Compare how much each one knows about you, and how easily you can walk away."},
+  {"q": "The child who ate the marshmallow at once may have learned that promises get broken. Whose habit needs changing: the child's, or the grown-ups'?", "kind": "big", "hint": "Look at what happened in Celeste Kidd's experiment when the adult kept the promise."},
+  {"q": "A bee, a street dog and a slime mould all repeat what worked before. Does that make habit a kind of thinking, or the opposite of thinking?", "kind": "deep", "hint": "Ask what thinking is for, and whether a habit is a thought that has already been done once."},
+  {"q": "A city has habits too: where people walk, when shops open, which side of the stairs people climb. Who decided them?", "kind": "big", "hint": "Look for a worn path across a patch of ground near you and ask who planned it."}
+ ],
+ "story": {
+  "title": "The Lane That Bhuvana's Feet Remembered",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Mysuru, Karnataka. The people and the lanes are imagined. What is real: habits are set off by cues such as places, an old habit stays in the brain after a new one is learned, people give confident reasons that came after the act, and paths worn across open ground by many feet are found in every town.",
+  "text": [
+   "Bhuvana was nine, and for the third time that week she was standing outside the wrong house.",
+   "It was her old house. Her family had moved eight days ago, two lanes away, to a house with a guava tree. She knew this perfectly well. Yet here she was at the blue gate in Kumbara Lane with her school bag on her back, looking at somebody else's washing on the line.",
+   "'Third time,' said a voice. Rahmath aunty, who mended shoes and umbrellas at the corner, had not looked up from the sandal on her knee. 'Monday, Wednesday, and now.'",
+   "Bhuvana went hot in the face. 'I came on purpose,' she said. 'I wanted to see if the jasmine creeper is flowering.'",
+   "'Did you?' said Rahmath aunty. 'When did you decide that? At the school gate, or just now, when I spoke?'",
+   "Bhuvana opened her mouth. She thought back. At the school gate she had been arguing with her friend Nethra about a cricket score. At the banyan tree she had been thinking about dosa. She had not thought about jasmine at all until she needed something to say.",
+   "'Just now,' she admitted.",
+   "'Then the jasmine did not bring you. Your feet brought you, and your tongue made up the jasmine to cover for them.' Rahmath aunty pulled a thread tight. 'Do not look so cross. Everybody's tongue does that. Mine does. Look there.'",
+   "She pointed her needle at the empty corner plot across the road. A thin bare line of earth ran slantwise through the weeds, from one corner to the other.",
+   "'Thirty years I have sat here. When I came, that plot was all grass. One person cut across to save twenty steps. The grass bent. The next person saw bent grass and followed. Now it is a road for half the lane. Ask anyone why they walk there. They will say, because it is the path. Nobody chose it. Everybody made it.'",
+   "'So my feet have a path like that,' said Bhuvana. 'Inside me.'",
+   "'Four years of walking home to the blue gate. That is more than a thousand walks. Eight days cannot rub it out.'",
+   "Bhuvana looked at the slanting line. 'What if someone wanted people to stop using it?'",
+   "'The municipality put up a board once. No Entry. People walked round the board. The path does not read.' Rahmath aunty smiled. 'Then one monsoon a water pipe burst at this end, and there was mud to the ankle for two months. People went round by the road. By Deepavali the grass had grown over half of it.'",
+   "'So you cannot tell a path to stop,' said Bhuvana slowly. 'You have to change where it starts.'",
+   "The next day she tried something. She left school by the back gate, the one near the water tank, which she never used. Nothing looked familiar. There was no banyan tree to turn at, so her feet had no instructions, and she had to think at every corner. It was slow. She found the guava tree on the first try.",
+   "She did the same the next day, and the next. In the second week she noticed that she had stopped thinking at the corners. Her feet turned by themselves at the tailor's shop. A new line was being worn.",
+   "On a Saturday she walked past Rahmath aunty's corner on an errand for milk, and stopped. 'It worked,' she said. 'I do not come to the blue gate any more.'",
+   "'Good,' said Rahmath aunty. 'Now look at the plot.'",
+   "The rains had come and gone. The half of the old path that had grown over was green. But the green there was a slightly different green, shorter and paler, and Bhuvana could still see exactly where the line had been.",
+   "'It is still there,' she said.",
+   "'It will be there for years. Let the mud come on the new road, and people will find the old one in a day.'",
+   "Bhuvana stood with the milk can, thinking. The path in the plot had been made by a hundred people who never met. The path in her had been made by a girl of five, six, seven and eight, walking home. That girl had not known she was building anything.",
+   "'Aunty,' she said. 'What am I wearing into the ground today that I will be walking on when I am twenty?'",
+   "Rahmath aunty bit off her thread and did not answer."
+  ],
+  "epiphany": "A habit is a path worn by your own earlier walking. You cannot order it to vanish, but you can start from a different gate, and the self who walks today is laying the path for the self who walks later.",
+  "ask": [
+   "Bhuvana said she came to see the jasmine. Was she lying? What would you call it?",
+   "Nobody chose the path across the plot, and everybody made it. Can you find something like that in your home or your street?",
+   "What are you wearing into the ground today that you will be walking on when you are twenty?"
+  ],
+  "art": [
+   "A girl with a school bag standing puzzled at a blue gate, while a woman mending a sandal at the corner watches without looking up.",
+   "An empty corner plot seen from above, with one bare slanting path and, in fainter green, the ghost of an older path beside it."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For centuries most thinkers in Europe held that people act because they decide to, and that a bad habit is a weakness of character. It fitted how acting feels from inside. In 1890 the American psychologist William James argued differently. He called habit the great flywheel of society, a wheel that keeps things turning the same way, and said that living creatures are bundles of habits. In 1898 Edward Thorndike timed cats escaping from boxes with latches. The cats did not have a sudden insight. Actions that were followed by escape and food slowly became quicker. Around the same years Ivan Pavlov in Russia showed that a dog's mouth waters at a sound that has come before food. In 1954 James Olds and Peter Milner found brain sites that rats would work to stimulate. In 1957 Kathleen Montagu and Arvid Carlsson showed dopamine at work in the brain. People assumed dopamine was pleasure. Wolfram Schultz's recordings in the 1990s, and Kent Berridge's rats who still liked sugar without dopamine, showed that dopamine reports surprise and drives wanting. Ann Graybiel's maze recordings showed where a habit is stored.",
+  "who": "William James, Edward Thorndike, Ivan Pavlov, James Olds, Peter Milner, Kathleen Montagu, Arvid Carlsson, Wolfram Schultz, Kent Berridge, Ann Graybiel",
+  "when": "1890 to about 2000",
+  "wrong_idea": "Every action comes from a decision, and dopamine is the chemical of pleasure. The first was believable because acting feels like deciding. The second was believable because animals worked so hard for dopamine that pleasure seemed the only explanation."
+ },
+ "roots": {
+  "context": "You have timed a habit inside your own head and learned how habits and wanting are built. Now we ask what that says about who is acting when you act.",
+  "deep_truth": {
+   "truth": "In the Colour Word Race you tried to name the ink, and the word read itself first. You did not choose to read it. Yet years ago you chose, letter by letter, to learn to read. So something you once did by choice now happens without your choosing. The choices you repeat today are building the person who will act without choosing later.",
+   "habit": "We divide what we do into two boxes, 'I decided' and 'it just happened'. That makes them look like two different kinds of thing. The race shows one action, reading, that began in the first box and now sits in the second.",
+   "evidence": "Naming the ink of colour words written in a different colour took longer, with more slips, than naming plain colour patches. With words in a script the child cannot read, the slowing disappeared. So the delay came from the reading habit, which nobody switched on."
+  },
+  "three": {
+   "who_am_i": "Much of what you do each day was set up by a younger you who repeated something. So 'I' is not only the one deciding at this moment. 'I' also includes everything your earlier choices have built, and you are building more of it now.",
+   "what_is_life": "A bee on a daily round, a street dog at the tea stall and a slime mould on a bridge all keep what worked and let go of what did not. Living beings carry their past forward in the way they act. To be alive is to be shaped by what you have done.",
+   "what_is_this_world": "A path across a field, the grooves on a stone step and the ruts of a cart road are habits of the ground, made by many feet. Rivers cut their beds the same way. The world keeps a record of what has happened in the shape of what happens next."
+  },
+  "thread": "The laboratory finds that repetition hands an action over from the planning part of the brain to a part that runs it alone. It also finds that the reasons we give are often made up after the act. Put together, these say that the feeling of a single 'me' in charge is a summary and not the full account. What you are is wider than the voice that explains you. Consciousness is the ground in which the chooser, the habit and the storyteller all arise, and none of them stands outside it. Many scientists stop before this last step, and their view is given below.",
+  "teachings": [
+   {"source": "Patanjali's Yoga Sutras", "teaching": "Actions leave impressions in the mind, and impressions ripen into more actions of the same kind. Steady practice over a long time, together with letting go of the pull, changes the pattern.", "link": "Graybiel's recordings show a repeated action being packed into one stored piece, and Lally's study shows it taking weeks of steady repeats. The Sutras describe the same loop from the inside."},
+   {"source": "The Buddha's teaching on craving, given in his first discourse at Sarnath", "teaching": "Dissatisfaction arises from craving, a thirst that reaches for more. When the thirst is seen clearly and let go, the dissatisfaction ends.", "link": "Berridge found that wanting can grow while liking stays flat or falls. The teaching and the experiment both separate the thirst from the enjoyment."},
+   {"source": "Bhagavad Gita, in the chapter on meditation", "teaching": "Arjuna says the mind is restless and as hard to control as the wind. Krishna answers that the mind can be brought to steadiness by practice and by letting go.", "link": "The lesson shows both halves. A habit runs without asking, as the wind blows. And changing the cue and repeating a new action does, over weeks, change what runs."}
+  ],
+  "science": [
+   {"text": "With repetition, control of an action passes from brain areas that plan to areas that run stored routines, and the action then needs no decision.", "status": "settled"},
+   {"text": "Whether conscious choice causes our actions, or mostly explains them afterwards, is argued among neuroscientists and philosophers.", "status": "debated"}
+  ],
+  "other_view": {
+   "who": "Robert Sapolsky, and the hard determinists before him",
+   "view": "Every choice, including the choice to change a habit, is fully caused by what came before: genes, childhood, culture and the state of the brain a second ago. There is no chooser beyond those causes, and there is no deeper ground to look for. On this view the kind response is to stop blaming people and to change the conditions that shape them."
+  },
+  "practice": {
+   "title": "Watch one urge",
+   "mins": 3,
+   "say": "Sit still with your hands on your knees. Soon you will feel an urge: to scratch, to shift, to look round. Do not obey it yet, and do not fight it. Just watch it for ten slow breaths. Notice where in the body it is. Notice if it grows, stays or fades. After ten breaths, scratch or move if you still want to. Then tell me what the urge did while you watched.",
+   "kid": "Sit still. Wait for an urge to scratch or move. Do not do it yet. Watch the urge for ten slow breaths. Does it grow, stay or fade? Then move if you still want to."
+  },
+  "ask": [
+   "When the word read itself, who was reading?",
+   "Can you find one thing you do every day that you never decided to start?",
+   "If you watch an urge and it fades, where did it go?",
+   "Which of your habits would you like the twenty-year-old you to thank you for?"
+  ],
+  "art": "A child sitting cross-legged and still, with a small ripple drawn near one shoulder to show an urge rising and fading."
+ },
+ "open_questions": [
+  {"q": "Does conscious choice start our actions, or does the brain start them and tell us afterwards?", "why_open": "Timing experiments such as Libet's can be read in more than one way, and they test only trivial movements. No experiment yet captures a real, weighed decision from start to finish."},
+  {"q": "What exactly do dopamine cells signal?", "why_open": "Prediction error fits many recordings. Yet some dopamine cells also respond to new things, to threats and to movement. Scientists are still sorting out how many kinds of dopamine signal there are."},
+  {"q": "Do screens harm children's well-being, and if so, which uses and how much?", "why_open": "Most studies only compare groups at one time, which cannot prove a cause. Experiments that take phones away give mixed results, and what a child does on a screen differs enormously."},
+  {"q": "Why does a habit take 18 days for one person and 250 for another?", "why_open": "Only a few studies have tracked habits forming day by day. The roles of the action, the cue, sleep, stress and the person are not yet separated."},
+  {"q": "What is a 'self', if the brain's storyteller can be wrong about why the body acted?", "why_open": "Science has no final definition of the self. Some researchers treat the self as a model the brain builds, and others think that leaves out the one who experiences the model."}
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy: thinking as a basic process shared by living beings, consciousness as the ground, many views, no age-gating."
+  ],
+  "science": [
+   "Wood W., Quinn J. and Kashy D., 'Habits in everyday life: thought, emotion, and action', Journal of Personality and Social Psychology, 2002.",
+   "Graybiel A., 'Habits, rituals, and the evaluative brain', Annual Review of Neuroscience, 2008.",
+   "Lally P. and others, 'How are habits formed: modelling habit formation in the real world', European Journal of Social Psychology, 2010.",
+   "Schultz W., Dayan P. and Montague P. R., 'A neural substrate of prediction and reward', Science, 1997.",
+   "Berridge K. and Robinson T., 'What is the role of dopamine in reward', Brain Research Reviews, 1998.",
+   "Kidd C., Palmeri H. and Aslin R., 'Rational snacking', Cognition, 2013. Watts T., Duncan G. and Quan H., Psychological Science, 2018. Lamm B. and others, Child Development, 2017.",
+   "Gazzaniga M., 'The Social Brain', Basic Books, 1985.",
+   "Johansson P., Hall L. and others, 'Failure to detect mismatches between intention and outcome in a simple decision task', Science, 2005.",
+   "Libet B. and others, Brain, 1983. Schurger A., Sitt J. and Dehaene S., PNAS, 2012.",
+   "Orben A. and Przybylski A., 'The association between adolescent well-being and digital technology use', Nature Human Behaviour, 2019.",
+   "Boisseau R., Vogel D. and Dussutour A., 'Habituation in non-neural organisms: evidence from slime moulds', Proceedings of the Royal Society B, 2016.",
+   "Stroop J. R., 'Studies of interference in serial verbal reactions', Journal of Experimental Psychology, 1935."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation is the Stroop effect, first reported by John Ridley Stroop in 1935, which is one of the most reliable effects in psychology and works with sketch pens or crayons and paper. It should be run in the language the child reads most easily, with a third sheet in a script the child cannot read as the comparison. A child who has colour vision differences can use colours they tell apart easily. The cards on screens and sugar avoid alarm and give no health advice beyond asking a doctor. The story is imagined and says so.",
+  "main_investigation": "The Colour Word Race: time naming the ink colour of 20 plain colour patches, then of 20 colour words written in a different colour, then of 20 words in a script the child cannot read. Three timed tries of each sheet, and then five days of practice to see if the new habit grows.",
+  "verify": [
+   "Wood, Quinn and Kashy 2002: about four in ten (reported 43 to 45 percent) of daily actions habitual.",
+   "Graybiel's T-maze recordings: basal ganglia activity high at start and end after learning.",
+   "Brenda Milner's 1962 mirror-drawing test of H.M. over three days.",
+   "Lally 2009 (published 2010): 96 people, average 66 days, range 18 to 254, missing one day mattered little.",
+   "Maxwell Maltz 1960 and the '21 days' origin.",
+   "About 86 billion neurons in a human brain, and well under a million dopamine-making cells.",
+   "Kathleen Montagu reported dopamine in human brain in 1957. Carlsson's work 1957 to 1958, Nobel 2000.",
+   "Bananas contain dopamine.",
+   "Olds and Milner 1954, in Canada (McGill). Lever-press rates of thousands an hour. 1960s human self-stimulation reports described as urge more than joy.",
+   "Schultz's juice and light recordings, 1990s. Sutton and Barto's earlier learning rule.",
+   "Berridge's dopamine-depleted rats (late 1980s) still showed liking. Berridge and Robinson 1993. Roy Wise later revised his pleasure view.",
+   "De Araujo 2008: mice unable to taste sweet still preferred sugar. Xia Li 2005: cats' sweet receptor gene broken. Baldwin 2014: hummingbirds.",
+   "Skinner's variable rewards with pigeons. Aza Raskin invented infinite scroll in 2006 and said he regretted its effects.",
+   "WHO 'gaming disorder' adopted in 2019.",
+   "Orben and Przybylski 2019: about 350,000 young people, effect similar in size to eating potatoes.",
+   "Avena 2008 sugar bingeing in rats.",
+   "Haidt and Twenge's claim about changes after about 2012.",
+   "Bouton on return of extinguished habits with context. Wood's transfer-student study. Gollwitzer's if-then plans.",
+   "Bangladesh school footprints handwashing study, reported 2016 (Dreibelbis and others).",
+   "Mischel's marshmallow studies around 1970 (wait about 15 minutes). Kidd 2013: about 12 minutes against about 3. Watts 2018: about 900 children. Lamm 2017: Nso children in Cameroon and German children.",
+   "Gazzaniga and LeDoux's chicken-foot and snow-scene test in the 1970s, and the patient's shovel explanation. Sperry's Nobel 1981. Pinto 2017.",
+   "Johansson and Hall 2005: about three in four swaps unnoticed. The jam version. Nisbett and Wilson 1977.",
+   "Libet 1983 timings: about half a second and about a fifth of a second. Schurger 2012. Libet's 'veto' view.",
+   "Sapolsky's 'Determined', 2023. Wegner 2002.",
+   "Chittka laboratory work on bumblebee fixed rounds. Dussutour 2016 slime mould, about five days. Crows dropping nuts at crossings.",
+   "Yoga Sutras dated roughly 1,600 to 2,000 years ago. Samskara, abhyasa and vairagya as described. Judson Brewer's mindfulness and craving reports.",
+   "Bhagavad Gita, chapter on meditation: Arjuna compares the mind to the wind, and Krishna names practice and letting go.",
+   "William James 1890 'flywheel' phrase. Thorndike 1898. Schwabe and Wolf 2009. Neal and Wood 2011 stale popcorn. Baumeister 1998 and Hagger 2016 (23 laboratories). Veronika Job's finding.",
+   "Dopamine's role in learning in fruit flies and bees."
+  ],
+  "flashcard_words": ["habit", "cue", "action", "reward", "routine", "basal ganglia", "chunking", "automatic", "dopamine", "messenger chemical", "brain cell", "prediction", "prediction error", "wanting", "liking", "craving", "addiction", "variable reward", "self-control", "trust", "interpreter", "split brain", "reason", "free will", "decision", "urge", "samskara", "abhyasa", "mind", "self", "threshold", "slime mould", "experiment", "evidence"]
+ }
+}

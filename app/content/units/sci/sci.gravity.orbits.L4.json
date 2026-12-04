@@ -1,0 +1,648 @@
+{
+ "id": "sci.gravity.orbits.L4",
+ "title": "Orbits: why the Moon falls and never lands, and why astronauts float",
+ "level": 4,
+ "summary": {
+  "text": "The Earth's gravity pulls on the Moon every second, so why has the Moon not fallen on us? And why do astronauts float, when gravity at their height is almost as strong as on the ground? In this lesson you knock one coin sideways while another drops, and listen for when each one lands. That one test leads to Newton's mountain, to the Moon's fall of 1.4 millimetres each second, and to astronauts who are falling all day. Then you meet what is still argued: where the Moon came from, and whether anyone can work out the far future of the planets.",
+  "art": "Two coins leaving a table edge at the same moment, one dropping straight down and one flying out in a curve, with a child kneeling to listen."
+ },
+ "intro": {
+  "hook": "Jump straight up. While both your feet are off the floor, what is holding you up?",
+  "text": "Nothing is. For that half second you are falling, and you feel light. An astronaut in the space station is in the same state, and stays in it for months. The Moon has been in it for more than 400 crore years. Today you will find out what turns a short fall into one that never ends. The answer is sideways speed.",
+  "art": "A child in mid-jump with both feet off the floor, and far above, drawn small, an astronaut floating in the same pose."
+ },
+ "outcomes": [
+  "I can show with two coins that a thing moving sideways falls just as fast as a thing dropped straight down.",
+  "I can explain, using Newton's mountain, how enough sideways speed makes a fall go all the way round the Earth.",
+  "I can say why astronauts float: they and their spacecraft fall together, though gravity there is nearly nine-tenths as strong as on the ground.",
+  "I can explain how Newton tested that the Moon falls by the same rule as an apple, using the numbers 60, 3,600 and 1.4 millimetres.",
+  "I can say what an orbit's shape is, and that the Earth and the Moon both go round a shared balance point.",
+  "I can describe what months of floating do to a human body and to a sprouting seed.",
+  "I can give two ideas about where the Moon came from, and the evidence for and against each."
+ ],
+ "explanations": [
+  {
+   "concept": "'Down' means towards the centre of the Earth, so down is a different direction in different places",
+   "status": "defined",
+   "definition": "Gravity pulls every thing towards the centre of the Earth. 'Down' is the name for that direction at the place where you stand.",
+   "description": "Drop a key in Chennai and it falls down. Drop a key in Mexico, on the far side of the round Earth, and it also falls down. But the two keys move in nearly opposite directions. Each one is falling towards the centre of the Earth. So 'down' is not one direction in space. It is the direction to the Earth's centre from wherever you are. About 1,500 years ago, the astronomer Aryabhata gave a picture for this. He wrote that living beings cover the round Earth on all sides, as small blossoms cover the round head of a kadamba flower.",
+   "examples": [
+    "A person in Kochi and a person in Quito, in Ecuador, stand with their feet pointing nearly towards each other, through the Earth.",
+    "A plumb line, which is a weight on a string, hangs along 'down'. Builders in every country use it, and each line points to the Earth's centre."
+   ],
+   "perspectives": [],
+   "one_view": "The direction of gravity is measured everywhere on Earth and is agreed. It differs very slightly from the exact centre because the Earth spins and is not evenly dense.",
+   "art": "A round Earth with small people standing all the way round it, each with a dropped key and an arrow pointing to the centre.",
+   "context": "This card fixes what 'falling' means before the lesson uses the word for the Moon."
+  },
+  {
+   "concept": "A thing thrown sideways falls just as fast as a thing dropped",
+   "status": "defined",
+   "definition": "The sideways motion of a thing and its falling motion do not disturb each other. Gravity makes it fall the same distance in the same time, whatever its sideways speed.",
+   "description": "Put one coin at the edge of a table and knock a second coin off sideways at the same moment. One drops straight down. The other flies out and lands far away. Listen. You hear one thud, because they land together. Knock harder, and the flying coin lands farther off, yet still at the same moment. Sideways speed does not hold a thing up, not even a little. In its first second of falling, any thing near the ground drops about 5 metres, if air does not get in the way. A bullet fired level and a bullet dropped from the same height would hit level ground together.",
+   "examples": [
+    "A ball rolled fast off a table and a ball nudged gently off the same table take the same time to reach the floor.",
+    "Water from a hose held level curves down. Open the tap more and the water goes farther before it lands, but it is falling at the same rate all the way."
+   ],
+   "perspectives": [
+    {
+     "who": "Aristotle, about 350 BCE, and most scholars for the next 1,800 years",
+     "explanation": "A thrown thing first moves by the force of the throw, in a straight line. Only when that force is used up does the thing begin to fall."
+    },
+    {
+     "who": "Galileo Galilei, in his book 'Two New Sciences', 1638",
+     "explanation": "Both motions go on together from the first moment. A steady sideways motion added to a quickening fall gives the curved path that we see."
+    }
+   ],
+   "art": "A side view of a table with two coin paths, one straight down and one curving out, with dotted level lines showing that both coins are at the same height at each moment.",
+   "context": "This card gives the one fact that the whole idea of an orbit is built on."
+  },
+  {
+   "concept": "Newton's mountain: throw fast enough and the ground curves away as fast as you fall",
+   "status": "defined",
+   "definition": "An orbit is the path of a thing that moves sideways so fast that, while it falls, the curved surface below drops away by the same amount.",
+   "description": "Isaac Newton imagined a cannon on a very high mountain, firing level. A slow ball lands near the foot of the mountain. A faster ball lands farther away. But the Earth is round, so the ground far away curves downward. Along the Earth's surface, the ground drops about 5 metres for every 8 kilometres you travel. A ball also falls about 5 metres in one second. So suppose the ball travels 8 kilometres in that second. It falls 5 metres, the ground drops away 5 metres, and the ball is no nearer the ground than before. It keeps falling, and keeps missing. That speed, about 8 kilometres each second, is more than 28,000 kilometres per hour.",
+   "examples": [
+    "At 8 kilometres each second, you would cross from Chennai to Bengaluru in about 36 seconds.",
+    "The picture of the cannon on the mountain is in Newton's 'A Treatise of the System of the World', printed in 1728, the year after he died."
+   ],
+   "perspectives": [],
+   "one_view": "Every satellite launched since 1957 has confirmed this reasoning.",
+   "art": "A small round Earth with a mountain at the top and five cannonball paths, each longer than the last, the fifth going all the way round.",
+   "context": "This card joins the two-coin fact to the round Earth and reaches the idea of an orbit."
+  },
+  {
+   "concept": "Why a satellite must be above the air, and how near that is",
+   "status": "defined",
+   "definition": "A satellite is a thing in orbit round a bigger thing. A satellite of the Earth must fly above nearly all the air, because air would slow it and burn it up.",
+   "description": "Newton's ball could not really orbit at the height of a mountain. At 8 kilometres each second, the air would heat the ball until it glowed and broke apart, as a meteor does. So spacecraft are lifted above nearly all the air first, and only then given their sideways speed. The space station flies about 400 kilometres up. That sounds far. But it is roughly the distance from Chennai to Madurai. If a road went straight up, a car at highway speed would reach the station's height in about four hours. Space is close. What is hard is the sideways speed.",
+   "examples": [
+    "A rocket spends most of its fuel on going sideways fast enough. Only a small part goes on climbing.",
+    "From the station's height, an astronaut can see only a small cap of the Earth at once, about a thirtieth of the whole surface."
+   ],
+   "perspectives": [],
+   "one_view": "These are engineering facts on which every space agency works.",
+   "art": "A cut-away of the Earth's edge with a thin blue skin of air and the space station just above it, drawn to scale so the gap looks small.",
+   "context": "This card corrects the common picture that satellites are very far away."
+  },
+  {
+   "concept": "Gravity at the space station is nearly nine-tenths as strong as on the ground",
+   "status": "defined",
+   "definition": "The Earth's gravity grows weaker with distance from the Earth's centre, but slowly. At 400 kilometres up, it still pulls each kilogram with about 8.7 newtons, against 9.8 newtons on the ground.",
+   "description": "Many people think that there is no gravity in space. Check with numbers. A newton is the unit of force. On the ground, the Earth pulls each kilogram with about 9.8 newtons. The ground is about 6,400 kilometres from the Earth's centre. The space station is only 400 kilometres higher. At that height, the pull on each kilogram is about 8.7 newtons. An astronaut whose weight is 600 newtons on the ground still has a weight of about 530 newtons up there. If gravity really stopped at that height, the station would fly off in a straight line and never come round again.",
+   "examples": [
+    "If the station stood on top of a tower 400 kilometres tall, the astronauts would walk about on its floor feeling only a little lighter than at home.",
+    "Even at the Moon's distance, the Earth's gravity has not ended. It is 3,600 times weaker than on the ground, and it is what holds the Moon."
+   ],
+   "perspectives": [],
+   "one_view": "The strength of gravity at each height is measured and agreed.",
+   "art": "A tall thin tower from the ground to the height of the space station, with a person on a weighing scale at the bottom reading 600 and a person on a scale at the top reading 530.",
+   "context": "This card removes the idea that astronauts float because gravity is missing."
+  },
+  {
+   "concept": "Astronauts float because they and their spacecraft are falling together",
+   "status": "defined",
+   "definition": "Free fall is the state of a thing that only gravity acts on. In free fall a person feels no weight, because nothing pushes up on them. The person still has weight, which is the pull of gravity on them.",
+   "description": "You feel your weight through the push of the floor on your feet. Jump off a low step with a loaded school bag on your back. While you are in the air, the straps go slack on your shoulders. The bag has not lost its weight. You and the bag are falling together, so the bag cannot press on you. The space station is falling round the Earth all the time. The astronauts inside fall with it, at the same rate. So the floor does not push on their feet, and a spoon let go stays beside the hand. Scientists call this state free fall. 'Zero gravity' is a wrong name for it.",
+   "examples": [
+    "Each second the station falls about 4 metres towards the Earth and travels more than 7 kilometres sideways.",
+    "Aircraft that fly a steep hill-shaped path give the people inside about 20 seconds of free fall at a time. Space agencies use them for training."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton's picture",
+     "explanation": "Gravity is a force pulling the astronaut down. The astronaut floats in the cabin because the cabin is pulled down in exactly the same way."
+    },
+    {
+     "who": "Albert Einstein, from 1907, in what he called the happiest thought of his life",
+     "explanation": "A person in free fall feels no force at all. So free fall is the natural, undisturbed state. It is the person standing on the ground who is being pushed, by the floor, off the path they would otherwise follow."
+    }
+   ],
+   "art": "An astronaut, a spoon and a ball of water all floating inside a cabin, with small equal arrows on each and on the cabin wall, all pointing towards the Earth below.",
+   "context": "This card answers the lesson's second question: floating is falling, with nothing to land on."
+  },
+  {
+   "concept": "What months of free fall do to a body",
+   "status": "defined",
+   "definition": "A body in free fall for a long time changes: bones and muscles lose strength, body fluid moves towards the head, and the sense of balance must relearn its job.",
+   "description": "A human body is built by its life on the ground. Bones stay thick because they carry weight every day. In free fall they carry none, and the body begins to take them apart. Astronauts lose about one hundredth of the bone in their hips and legs each month. So they exercise for about two hours every day, pulling against springs and straps. Blood and other fluid that gravity used to draw to the legs moves up, and faces puff. The spine stretches, and a person can grow a few centimetres taller. In the inner ear, small grains that tell the brain which way is down have nothing to press on. Many astronauts feel sick for the first days.",
+   "examples": [
+    "Sunita Williams lived on the station for about nine months, from June 2024 to March 2025.",
+    "Shubhanshu Shukla flew to the station in June 2025. Rakesh Sharma, in 1984, was the first Indian citizen in orbit.",
+    "A candle flame in free fall is a dim blue ball, because hot gas no longer rises."
+   ],
+   "perspectives": [],
+   "one_view": "These effects are measured on every long flight. How a body would cope with a journey of years is not yet known.",
+   "art": "An astronaut exercising on a machine with elastic straps holding her down, beside a small round blue candle flame in a box.",
+   "context": "This card shows that the body treats weight as something to be used, and changes when weight is not felt."
+  },
+  {
+   "concept": "A seed in orbit still sprouts, and shows how plants sense which way is down",
+   "status": "defined",
+   "definition": "Plants sense gravity. In free fall they still sprout and grow, and their roots take direction from light, moisture and touch.",
+   "description": "On the ground, a root grows down and a shoot grows up, even in the dark. Plants sense gravity with tiny heavy grains of starch inside certain cells near the root tip. The grains settle on the lower side of each cell, and the root reads this and decides which way to grow. In free fall the grains do not settle. Seeds still sprout. The shoot grows towards light, and the roots wander and follow moisture. In January 2025, cowpea seeds sent up by the Indian Space Research Organisation sprouted in a small closed box in orbit within about four days.",
+   "examples": [
+    "Astronauts on the station have grown and eaten lettuce, radish and chillies.",
+    "Turn a potted bean seedling on its side at home. Within a day the stem bends upward again."
+   ],
+   "perspectives": [],
+   "one_view": "That plants sense gravity through settling grains is well supported. How the cell passes on the message is still being worked out.",
+   "art": "A sprouting cowpea seed floating in a small clear box, its root curling sideways and its shoot bending towards a lamp.",
+   "context": "This card looks at free fall from the side of a plant, who also lives by the direction of gravity."
+  },
+  {
+   "concept": "The Moon is falling too: about 1.4 millimetres each second",
+   "status": "defined",
+   "definition": "The Moon moves sideways at about 1 kilometre each second. In each second the Earth's gravity pulls it about 1.4 millimetres away from the straight line it would otherwise follow.",
+   "description": "The Moon is about 3,84,000 kilometres away. It moves sideways at about 1 kilometre each second. If no force acted on it, the Moon would go straight on and leave us. The Earth's gravity bends its path. In each second, the Moon ends about 1.4 millimetres nearer the Earth than the straight line would have taken it. That is the Moon's fall. It is tiny. But second after second it bends the path into a closed loop round the Earth. One loop takes about 27 days. The Moon has been falling like this for more than 400 crore years.",
+   "examples": [
+    "1.4 millimetres is about the thickness of a one-rupee coin.",
+    "In the same second in which the Moon falls 1.4 millimetres, a dropped lime near the ground falls about 5 metres."
+   ],
+   "perspectives": [],
+   "one_view": "The Moon's distance and speed are measured to within centimetres, and the size of its fall follows from them.",
+   "art": "A long straight dotted line past the Earth, and the Moon's real curved path dipping a tiny marked distance below the line.",
+   "context": "This card gives the Moon's fall as a real number, ready for Newton's test."
+  },
+  {
+   "concept": "Newton's Moon test: the same gravity that pulls an apple holds the Moon",
+   "status": "defined",
+   "definition": "Newton proposed that gravity grows weaker with the square of the distance from the Earth's centre. At 60 times the distance, the pull is 60 × 60 = 3,600 times weaker. The Moon's fall matches this.",
+   "description": "Is the Moon held by the same gravity that pulls an apple? Newton found a way to check. The Moon is about 60 times as far from the Earth's centre as an apple on a tree. Suppose gravity weakens as the distance times itself. Then at the Moon it should be 60 × 60 times weaker, which is 3,600 times. An apple falls about 4.9 metres in its first second. Divide 4.9 metres by 3,600. The answer is about 1.4 millimetres. That is the Moon's measured fall in one second. Two falls, one in an orchard and one in the sky, fitted one rule.",
+   "examples": [
+    "4.9 metres is 4,900 millimetres. 4,900 ÷ 3,600 is about 1.36.",
+    "When Newton first tried this sum in the 1660s, he had a poor figure for the Earth's size, and the match was only rough. With a better figure it came out closely."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert Hooke, in letters to Newton in 1679 and 1680",
+     "explanation": "Hooke proposed that a planet's path is a straight motion bent by a pull towards the Sun, and that the pull weakens as the square of the distance. He believed Newton owed him credit for the rule."
+    },
+    {
+     "who": "Isaac Newton and many later historians",
+     "explanation": "Hooke guessed the rule and could not prove what it leads to. Newton showed mathematically that this rule gives the orbits that astronomers observe. Newton removed nearly every mention of Hooke from his book, and historians still argue over how much Hooke was owed."
+    }
+   ],
+   "art": "An apple falling from a tree with '4.9 metres' beside it, the Moon far off with '1.4 millimetres' beside it, and '÷ 3,600' written between.",
+   "context": "This card shows the calculation that joined the sky and the ground under one rule."
+  },
+  {
+   "concept": "An orbit is an oval, and the Moon's distance changes every month",
+   "status": "defined",
+   "definition": "An ellipse is a stretched circle, an oval of an exact kind. Orbits are ellipses. A thing in orbit moves fastest where it is nearest and slowest where it is farthest.",
+   "description": "For about 2,000 years, astronomers in Greece, India and the Arab world built their models of the sky from circles. Circles seemed the perfect shape for the heavens. In 1609 Johannes Kepler broke with this. He had the best measurements of Mars ever made, taken over twenty years by Tycho Brahe and his helpers, among them Tycho's sister Sophia Brahe. No circle fitted them. An oval called an ellipse did. The Moon's path is an ellipse too. At its nearest the Moon is about 3,63,000 kilometres away, and at its farthest about 4,06,000. When it is near, it moves faster and looks a little larger.",
+   "examples": [
+    "A full Moon at the near point looks about 14 per cent wider than a full Moon at the far point.",
+    "A comet on a long, thin ellipse spends years far from the Sun and only weeks rushing round close to it."
+   ],
+   "perspectives": [],
+   "one_view": "That orbits are ellipses is measured for every planet, moon and satellite. Small extra wobbles come from the pulls of other bodies.",
+   "art": "An ellipse with the Earth off-centre inside it, the Moon drawn large and fast at the near end and small and slow at the far end.",
+   "context": "This card corrects the picture of an orbit as a circle."
+  },
+  {
+   "concept": "Nilakantha of Kerala had five planets going round the Sun before Europe did",
+   "status": "defined",
+   "definition": "In about 1500 CE, the Kerala astronomer Nilakantha Somayaji described Mercury, Venus, Mars, Jupiter and Saturn as going round the Sun, while the Sun went round the Earth.",
+   "description": "Who goes round whom? Most early models put the Earth at the centre, with everything circling it. In about 1500 CE, Nilakantha Somayaji worked at Trikkandiyur in Kerala. He was part of a school of astronomers and mathematicians begun by Madhava of Sangamagrama. From careful sums on where the planets appear, Nilakantha arrived at a new plan. In it the five planets seen by eye go round the Sun, and the Sun goes round the Earth. Tycho Brahe in Denmark proposed much the same plan about 80 years later. Copernicus, in 1543, had gone a step further and put the Sun at the centre.",
+   "examples": [
+    "Nilakantha's plan gave better positions for Mercury and Venus than the older Indian models did.",
+    "His work is in the Tantrasangraha and in his commentary on Aryabhata's book."
+   ],
+   "perspectives": [
+    {
+     "who": "K. Ramasubramanian, M. D. Srinivas and M. S. Sriram, in a paper of 1994",
+     "explanation": "Nilakantha's revision was a real change of picture, in which the planets go round the Sun. It deserves a place beside Tycho's model in the history of astronomy."
+    },
+    {
+     "who": "Historians who read the texts more cautiously",
+     "explanation": "Nilakantha changed the method of calculating. How far he meant it as a statement about what truly moves round what is harder to prove from the verses."
+    }
+   ],
+   "art": "A palm-leaf diagram with the Earth at the centre, the Sun circling it, and five small planets circling the Sun.",
+   "context": "This card credits a Kerala astronomer in the long argument over what goes round what."
+  },
+  {
+   "concept": "The Earth and the Moon both go round a shared balance point",
+   "status": "defined",
+   "definition": "The barycentre is the balance point of two bodies that orbit each other. Both bodies go round it. For the Earth and the Moon it lies inside the Earth, about 4,700 kilometres from the centre.",
+   "description": "The lesson has said that the Moon goes round the Earth. That is a useful short way to say it, and it is not exact. The Moon pulls the Earth just as hard as the Earth pulls the Moon. So the Earth moves as well. Picture a grown-up and a small child holding hands and whirling. The child makes a wide circle. The grown-up makes a small one. Both circle a point between them. The Earth has 81 times the Moon's mass, so the point is close to the Earth. It lies about 1,700 kilometres below the Earth's surface. The Earth swings round that point once a month.",
+   "examples": [
+    "Pluto and its largest moon, Charon, are closer in mass. Their balance point lies in the space between them.",
+    "Astronomers find planets round other stars by watching a star wobble round its balance point."
+   ],
+   "perspectives": [],
+   "one_view": "The balance point and the Earth's monthly wobble are measured facts.",
+   "art": "The Earth and the Moon joined by a line with a cross marked inside the Earth near its edge, and a small circle showing the Earth's own wobble round the cross.",
+   "context": "This card looks again at 'the Moon goes round the Earth' and gives the fuller statement."
+  },
+  {
+   "concept": "The Moon is slowly moving away, and the Earth's day is growing longer",
+   "status": "defined",
+   "definition": "The Moon's distance grows by about 3.8 centimetres each year. The same tug that pushes the Moon outward slows the Earth's spin.",
+   "description": "The Moon's pull raises two bulges in the oceans, which we meet as tides. The spinning Earth drags these bulges a little ahead of the Moon. The bulges pull the Moon forward along its path, and that widens its orbit. The Moon pulls back on the bulges, and that slows the Earth's spin. Scientists fire laser pulses at mirrors left on the Moon and time the echo. The Moon is moving away by about 3.8 centimetres a year, about as fast as a fingernail grows. The day is lengthening by about 2 thousandths of a second each century.",
+   "examples": [
+    "In 1963 John Wells counted daily growth lines in fossil corals about 40 crore years old. He found about 400 lines to a year, so the day then was about 22 hours long.",
+    "The lander of Chandrayaan-3, which touched down near the Moon's south pole in August 2023, carries a small mirror array for laser ranging."
+   ],
+   "perspectives": [],
+   "one_view": "The laser measurements and the coral counts agree on the direction of the change. The exact rate in the far past is still studied.",
+   "art": "A laser beam from an observatory on the Earth to a small mirror on the Moon, with a ruler in the corner marked 3.8 cm.",
+   "context": "This card shows that an orbit can change slowly, and that falling does not always bring a thing closer."
+  },
+  {
+   "concept": "A bigger orbit takes longer, by a fixed pattern",
+   "status": "defined",
+   "definition": "The farther a satellite is from the Earth's centre, the slower it moves and the longer one orbit takes. Kepler found the exact pattern in 1619.",
+   "description": "Far from the Earth, gravity is weaker, so a slower sideways speed is enough to keep missing the ground. The path is also longer. So high satellites take much longer to go round. The space station, about 400 kilometres up, goes round in about 93 minutes. A satellite about 36,000 kilometres up takes 24 hours. The Earth turns once in the same time, so such a satellite seems to hang over one spot. Television dishes on rooftops point at satellites like these. The Moon, far higher still, takes about 27 days.",
+   "examples": [
+    "The astronauts on the station see about 16 sunrises every 24 hours.",
+    "India's NavIC navigation satellites are in 24-hour orbits, so they stay in view over India."
+   ],
+   "perspectives": [],
+   "one_view": "Kepler's pattern is confirmed by every satellite, and Newton's rule explains it.",
+   "art": "The Earth with three orbits drawn to show increasing size, labelled 93 minutes, 24 hours and 27 days.",
+   "context": "This card gives the rule that links the size of an orbit to the time it takes."
+  },
+  {
+   "concept": "An orbit needs no engine, but a low one slowly decays",
+   "status": "defined",
+   "definition": "Above the air, nothing slows a satellite, so it keeps orbiting with engines off. At a few hundred kilometres there is still a trace of air, which slowly lowers the orbit.",
+   "description": "A car needs its engine all the time, because friction and air keep slowing it. A satellite well above the air meets nothing that slows it. So it needs no push to keep going. The Moon has no engine. But at 400 kilometres there is still a very thin trace of air. It takes a little speed from the space station on every lap. The station sinks by about 2 kilometres a month, and visiting spacecraft push it back up. A satellite that is not pushed back up sinks faster and faster, and most of it burns up in the thicker air.",
+   "examples": [
+    "The American space station Skylab came down in July 1979. Most of it burnt up, and pieces fell on a thinly peopled part of Western Australia.",
+    "A satellite 36,000 kilometres up meets almost no air, and can stay in orbit for lakhs of years."
+   ],
+   "perspectives": [],
+   "one_view": "The decay of low orbits is tracked daily by space agencies.",
+   "art": "The space station on a slightly spiralling path that sinks, with a small cargo craft docked and firing to lift it.",
+   "context": "This card answers why satellites do not need fuel to stay up, and why some come down anyway."
+  },
+  {
+   "concept": "Where two pulls balance: Aditya-L1 and the Lagrange points",
+   "status": "defined",
+   "definition": "A Lagrange point is a place near two orbiting bodies where a small spacecraft can keep step with them. The first Lagrange point of the Sun and the Earth is about 15 lakh kilometres from the Earth, towards the Sun.",
+   "description": "A spacecraft nearer the Sun than the Earth should go round the Sun faster than the Earth does, and drift ahead. But at one spot on the line to the Sun, the Earth's pull back cancels just enough of the Sun's pull. A spacecraft there goes round the Sun in exactly one year, in step with the Earth. Joseph-Louis Lagrange worked out such points in 1772. India's Sun-watching spacecraft, Aditya-L1, reached this spot in January 2024. It is about 15 lakh kilometres away, four times as far as the Moon. From there the Sun is never hidden by the Earth.",
+   "examples": [
+    "The project director of Aditya-L1 was Nigar Shaji, an engineer from Sengottai in Tamil Nadu.",
+    "The James Webb Space Telescope sits near the second such point, 15 lakh kilometres away on the side facing away from the Sun."
+   ],
+   "perspectives": [],
+   "one_view": "Lagrange points follow from Newton's rule and are used by many spacecraft.",
+   "art": "The Sun, the Earth and a small spacecraft on the line between them, with the Moon's orbit drawn small around the Earth for scale.",
+   "context": "This card shows an orbit that depends on two pulls at once, and an Indian mission that uses it."
+  },
+  {
+   "concept": "Three bodies pulling on each other: a problem with no general formula",
+   "status": "debated",
+   "definition": "The three-body problem asks how three bodies move under each other's gravity. Unlike the two-body case, it has no general exact formula, and tiny changes at the start can give very different futures.",
+   "description": "For two bodies, such as one planet and the Sun, Newton's rule gives a neat ellipse for all time. Add a third body, and the neatness ends. In the 1880s the French mathematician Henri Poincaré showed that no simple formula can give the motion of three bodies in general. A tiny change at the start can grow into a huge change later. This is now called chaos. The Solar System has eight planets, all pulling on one another. Computers can follow them forward for crores of years. Beyond that, the answers depend on details too small to measure. So nobody can say for certain whether the planets' orbits will stay as they are.",
+   "examples": [
+    "Computer runs by Jacques Laskar and Mickaël Gastineau in 2009 found that, in about 1 run in 100, Mercury's orbit went wild within 500 crore years.",
+    "The Moon's own path is a three-body problem, with the Earth and the Sun. Working it out well enough to predict eclipses took astronomers centuries."
+   ],
+   "perspectives": [
+    {
+     "who": "Pierre-Simon Laplace, about 1800",
+     "explanation": "Newton's rule fixes the future completely. With the positions and speeds of all bodies at one moment, a mind that was vast enough could work out all that will ever happen."
+    },
+    {
+     "who": "Henri Poincaré, about 1890, and Jacques Laskar from 1989",
+     "explanation": "The rule may fix the future, but we can never measure the present finely enough to work it out. For the planets, prediction fades after some crores of years."
+    }
+   ],
+   "art": "Three stars with tangled, looping paths around one another, beside a tidy single ellipse for two bodies.",
+   "context": "This card shows where the clear rule for orbits stops giving clear answers."
+  },
+  {
+   "concept": "Einstein's picture: an orbit is the straightest path through bent space and time",
+   "status": "idea",
+   "definition": "In Einstein's general relativity, a mass bends the space and time around it, and a thing in free fall follows the straightest path available. Science has no final answer to what gravity is.",
+   "description": "Newton's rule says how strongly gravity pulls. Newton did not say what gravity is. In 1915 Albert Einstein gave a different picture. The Earth's mass bends space and time nearby. The Moon is not pulled off a straight line. It travels as straight as it can through bent space and time, and that straightest path comes round in a loop. Einstein's picture explained a small puzzle that Newton's rule could not. The oval of Mercury's orbit slowly turns, a little faster than Newton's rule allows. Einstein's sums gave the exact extra amount. Still, nobody knows why mass bends space and time. Gravity is one of the words science uses every day without a final definition.",
+   "examples": [
+    "For spacecraft going to the Moon, Newton's rule is accurate enough. For the clocks on navigation satellites, engineers must use Einstein's.",
+    "An ant walking 'straight ahead' on a ball ends up going round it."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, 1687",
+     "explanation": "Gravity is a force between masses, acting along the line that joins them. He gave the rule and made no claim about the cause."
+    },
+    {
+     "who": "Albert Einstein, 1915",
+     "explanation": "Gravity is the shape of space and time. Free fall is motion with no force at all."
+    },
+    {
+     "who": "Physicists who study quantum gravity today",
+     "explanation": "Einstein's picture and quantum physics do not fit together. A deeper theory is needed, and none has yet been confirmed by experiment."
+    }
+   ],
+   "art": "A curved grid around the Earth with the Moon rolling along one of the curved grid lines.",
+   "context": "This card gives the second great picture of an orbit and says plainly that the nature of gravity is open."
+  },
+  {
+   "concept": "Where did the Moon come from? The giant impact and its problems",
+   "status": "debated",
+   "definition": "Most scientists think the Moon formed from rock thrown into orbit when a planet-sized body struck the young Earth about 450 crore years ago. The details are argued.",
+   "description": "How did the Earth come to have so large a Moon? In 1975 William Hartmann and Donald Davis proposed that a body about the size of Mars struck the young Earth. Molten rock was thrown into orbit, and it gathered into the Moon. This explains why the Moon has little iron and why its rocks were once melted. But there is a puzzle. Rocks brought back from the Moon match the Earth's rocks very closely in the kinds of oxygen atoms they hold. Other bodies, such as Mars, do not match the Earth like that. If much of the Moon came from the body that struck, its rocks should differ more.",
+   "examples": [
+    "Astronauts of the Apollo missions brought back 382 kilograms of Moon rock between 1969 and 1972. Scientists are still studying it.",
+    "Chandrayaan-3's rover measured sulphur and other elements in the soil near the Moon's south pole in 2023."
+   ],
+   "perspectives": [
+    {
+     "who": "William Hartmann and Donald Davis, 1975, and Alastair Cameron and William Ward, 1976",
+     "explanation": "One slanting blow from a Mars-sized body threw up a ring of rock, mostly from the body that struck, and the ring became the Moon."
+    },
+    {
+     "who": "Simon Lock and Sarah Stewart, 2018",
+     "explanation": "The blow was far more violent. It turned the Earth into a huge spinning cloud of rock vapour, and the Moon formed inside that cloud. That would mix the material thoroughly and explain the close match."
+    },
+    {
+     "who": "Researchers such as Raluca Rufu, in 2017",
+     "explanation": "There may have been many smaller blows, each making a small moon, and these later joined into one."
+    }
+   ],
+   "art": "A glowing young Earth struck by a smaller body, with a spray of molten rock curving into orbit.",
+   "context": "This card shows that even the origin of the nearest orbiting body is not settled."
+  },
+  {
+   "concept": "Living beings keep time by the Moon's orbit",
+   "status": "defined",
+   "definition": "The Moon's orbit sets the cycle of moonlight and the rhythm of the tides. Many living beings time their lives by one or both.",
+   "description": "The Moon's 27-day fall round the Earth, seen against the Sun, gives a cycle of about 29 and a half days from one full Moon to the next. Many beings live by this. On the Great Barrier Reef of Australia, corals of many kinds release their eggs together on a few nights after a full Moon each year. Crabs and shore snails feed by the tides, which follow the Moon. Some dung beetles roll their dung balls in a straight line by reading the pattern of moonlight in the sky. People across India count months and set festivals by the same cycle.",
+   "examples": [
+    "The mass spawning of reef corals was first described by scientists in the early 1980s.",
+    "Pongal follows the Sun's year. Deepavali, Eid, Buddha Purnima and Guru Nanak Jayanti follow the Moon."
+   ],
+   "perspectives": [],
+   "one_view": "That these beings follow the Moon is well recorded. How a coral senses the night of the month is still being studied.",
+   "art": "A coral reef at night under a nearly full Moon, with clouds of tiny pink egg bundles rising through the water.",
+   "context": "This card shows the Moon's orbit as a clock that much of life reads."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The same side of the Moon always faces the Earth.",
+   "evidence": "The Earth's pull raised a bulge in the Moon's rock long ago and slowed the Moon's spin until it turned exactly once for each orbit. Nobody saw the far side until a Soviet spacecraft photographed it in 1959. In 2019 China's Chang'e 4 became the first craft to land there."
+  },
+  {
+   "text": "People calculated every early space flight by hand before trusting machines.",
+   "evidence": "Katherine Johnson, a mathematician at NASA, worked out launch and landing paths in the early 1960s. Before his 1962 flight, the astronaut John Glenn asked that she check the new computer's numbers herself."
+  },
+  {
+   "text": "A spacecraft can gain speed without fuel by falling past a moving planet.",
+   "evidence": "The two Voyager spacecraft, launched in 1977, swung past Jupiter and Saturn and left faster than they arrived, taking a tiny amount of each planet's motion. India's Mars Orbiter Mission in 2013 built up speed with several timed engine burns at the low point of its loops round the Earth, where each burn adds the most."
+  },
+  {
+   "text": "The Earth's shadow on the Moon during a lunar eclipse is always round, which shows the Earth is a ball.",
+   "evidence": "Aristotle gave this argument about 350 BCE. Aryabhata, in 499 CE, explained eclipses by the shadows of the Earth and the Moon and calculated their timing."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The Moon formed inside a huge cloud of vaporised rock, not from a ring of splashed rock.",
+   "who": "Simon Lock and Sarah Stewart, 2018",
+   "for": "It explains why Moon rock and Earth rock match so closely, which the simple one-blow picture struggles to do.",
+   "against": "It needs a far more violent collision and a faster-spinning early Earth, and then a way to slow that spin later. Not all researchers accept that those steps work.",
+   "status": "debated",
+   "context": "This is a live argument about the best-known orbit of all."
+  },
+  {
+   "claim": "Gravity follows a different rule at very small accelerations, so there is no need for unseen 'dark matter' to explain how stars orbit in galaxies.",
+   "who": "Mordehai Milgrom, from 1983",
+   "for": "Stars at the edges of galaxies orbit faster than Newton's rule allows for the matter we can see. Milgrom's changed rule predicts their speeds well from the visible matter alone.",
+   "against": "The changed rule does poorly for clusters of galaxies and for the pattern in the oldest light of the universe. Most astronomers prefer unseen matter, though no particle of it has been caught.",
+   "status": "minority",
+   "context": "Orbits were how gravity's rule was found, and orbits in galaxies are now how that rule is being questioned."
+  },
+  {
+   "claim": "The crystal spheres: the Moon and planets are carried round on clear solid shells, so they do not need to fall.",
+   "who": "Aristotle and later astronomers in Europe and the Arab world, until about 1600",
+   "for": "It explained why the Moon neither falls nor flies away, and matched the steady turning of the sky.",
+   "against": "In 1577 Tycho Brahe measured a comet's path and found that it passed through the places where the shells should be. Kepler's ellipses and Newton's rule then explained the motions with no shells.",
+   "status": "rejected",
+   "context": "This old view is here because it was a reasonable answer to the same question this lesson asks."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The Moon falls towards the Earth every second and is getting farther away every year. So what does 'falling' mean?",
+   "kind": "deep",
+   "hint": "Compare the Moon's real path with the straight line it would follow if the Earth vanished."
+  },
+  {
+   "q": "An astronaut has weight but feels none. You feel your weight only when a floor pushes on you. Is weight something you have, or something done to you?",
+   "kind": "deep",
+   "hint": "Think about the slack bag straps during a jump. Ask which force a weighing scale really reads."
+  },
+  {
+   "q": "Newton says the Moon is pulled off a straight line. Einstein says the Moon is going as straight as it can. Both give right answers. Can they both be true?",
+   "kind": "deep",
+   "hint": "Ask what 'straight' means on a curved surface, such as an ant's path on a ball."
+  },
+  {
+   "q": "'Down' is a different direction for a child in Kochi and a child in Quito. Is there any direction that is 'up' for everyone?",
+   "kind": "big",
+   "hint": "Try to point to it, and then imagine the Earth six hours later."
+  },
+  {
+   "q": "Your bones grow strong because the ground pushes back on you every day. How much of you is made by the place you live in?",
+   "kind": "big",
+   "hint": "List what would change in a body raised wholly in free fall, and what would stay."
+  },
+  {
+   "q": "If nobody can calculate where the planets will be after some crores of years, is the future of the Solar System already decided or not?",
+   "kind": "big",
+   "hint": "Separate two things: what the rule fixes, and what anyone could ever work out."
+  },
+  {
+   "q": "Hooke guessed the rule and Newton proved what follows from it. Who discovered the law of gravity?",
+   "kind": "big",
+   "hint": "Think about what you count as discovering: the first idea, the proof, or making others believe it."
+  },
+  {
+   "q": "The space station needs no engine to stay up, and the Moon has never had one. So why does a thrown ball stop?",
+   "kind": "deep",
+   "hint": "Ask what a ball on the ground meets that a satellite does not."
+  }
+ ],
+ "story": {
+  "title": "The Longest Jump",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set on a school ground in Tirunelveli, Tamil Nadu. The people are imagined. What is real: bag straps go slack while you are in the air, a thrown or jumping body follows a small piece of a long oval round the Earth's centre, and that oval would close into an orbit if the ground and the air were not in the way and the speed were great enough. The old belief in clear shells that carry the Moon was held by many astronomers until about 1600.",
+  "text": [
+   "The long-jump pit behind the school in Tirunelveli was raked smooth, and the sand was still cool. Yalini, who was nine, had jumped two metres and ninety centimetres. She wanted three.",
+   "'Again,' said Selvi teacher, who coached the juniors. 'And this time wear your school bag.'",
+   "Yalini stared. Her bag had four books and a full water bottle in it. 'I will jump shorter!'",
+   "'You will. I do not want distance. I want you to notice your shoulders.'",
+   "Yalini ran, hit the board and flew. In the air something odd happened. The straps went loose. The bag, which had been dragging on her shoulders all the way down the runway, seemed to weigh nothing. Then her heels hit the sand and the bag thumped down on her back.",
+   "'It let go of me,' she said, getting up. 'In the air, it let go.'",
+   "Her cousin Aadhavan, who was seven, was sitting on the grass with a tumbler of sundal. 'Like astronauts,' he said. 'In space there is no gravity, so things float.'",
+   "'Was there no gravity over my sand pit?' asked Selvi teacher. 'Yalini came down. Something brought her down.'",
+   "Aadhavan frowned at his sundal.",
+   "'The bag did not stop being heavy,' said Selvi teacher. 'You and the bag were falling together. A thing can only press on you if you are not falling as fast as it is.'",
+   "Old Rukmani paatti, who had sold sundal at this gate since before Selvi teacher was a student here, had been listening. 'Then explain the Moon to me,' she said. 'My grandmother told me the Moon is fixed in the sky's own clear dome, and the dome turns. That is why it never drops. If the Moon were falling like this child, it would have landed on Tirunelveli long ago.'",
+   "'That is a fair question, paatti,' said Selvi teacher. 'Clever people believed in that dome for two thousand years, for the very reason you give.' She picked up a stick and drew in the sand: the take-off board, and a low curve to the place where Yalini's heels had landed.",
+   "'This is your jump. Three metres. Suppose you ran twice as fast.' She drew a longer curve. 'Ten times as fast.' A longer one still. 'Now here is a thing most people never notice. This curve is not the whole shape. It is the top of a very long, thin oval. The rest of the oval would run down through the ground, round the middle of the Earth and back up to the board. You only ever travel the top bit, because the sand gets in your way.'",
+   "Yalini looked at the little arc. 'So every jump is the beginning of going round.'",
+   "'Every jump, every thrown ball, every drop of water from that tap. Now make the jumper so fast that the oval grows wider than the Earth itself.' Selvi teacher drew a big circle for the Earth, and a loop that passed clear of it all the way round. 'She falls the whole way. But the ground curves away under her as fast as she falls. The sand never gets in her way.'",
+   "'How fast?' asked Aadhavan.",
+   "'About eight kilometres every second, and you must be above the air. From here to Madurai in twenty seconds.'",
+   "Rukmani paatti folded a paper cone slowly. 'So you are telling me the Moon is jumping.'",
+   "'The Moon has been in the air for more than four hundred crore years, paatti. It falls towards us every second. It keeps missing.'",
+   "'And the astronauts?' said Aadhavan.",
+   "'They are inside a very long jump. Their bags have let go of their shoulders, and their floor has let go of their feet. For months.'",
+   "Yalini took off the bag and walked back down the runway. At the far end she turned and looked at the pit, and at the pale morning Moon above the neem tree. She had always thought that she jumped and the Moon stayed up. Now the two looked like one kind of thing. Her jump lasted half a second because the Earth got in its way. The Moon's had never been stopped.",
+   "She ran."
+  ],
+  "epiphany": "Yalini's jump and the Moon's orbit are the same kind of motion: a fall along an oval round the Earth's centre. Her oval is cut short by the ground after half a second. The Moon's oval is wide enough to miss the Earth altogether.",
+  "ask": [
+   "Rukmani paatti's dome explained why the Moon does not drop. What does the jumping picture explain that the dome cannot?",
+   "During Yalini's jump, the bag 'let go' of her shoulders. Had anything about the bag changed? What had changed?",
+   "If the ground and the air were not in the way, where would a ball go after you threw it gently? Draw what you think."
+  ],
+  "art": [
+   "A girl in mid long-jump over a sand pit with a school bag on her back, the straps lifted clear of her shoulders.",
+   "A drawing scratched in sand: a small arc for the jump as the top of a long thin oval that dips through a circle marked Earth.",
+   "A pale morning Moon above a neem tree, and a girl at the end of a runway looking up at it."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about two thousand years, most astronomers held that the sky follows its own rules. On the ground, heavy things fall. In the sky, the Moon and planets were thought to be carried round on clear turning shells. It fitted what people saw: the Moon neither fell nor wandered off. In 1577 Tycho Brahe tracked a comet and found that it passed straight through where the shells should be. His measurements of Mars, kept for twenty years, let Johannes Kepler show in 1609 that the planets move on ellipses. But what holds them? In 1679 Robert Hooke wrote to Isaac Newton suggesting a pull towards the Sun that weakens with the square of the distance. Newton proved that such a pull gives Kepler's ellipses, and showed that the Moon's fall matches a falling apple's. Edmond Halley urged him to publish, and paid for the printing in 1687. Émilie du Châtelet later translated the book into French and added her own explanations. Her translation, printed in 1759, is still the standard one in France.",
+  "who": "Tycho Brahe, Sophia Brahe, Johannes Kepler, Robert Hooke, Isaac Newton, Edmond Halley, Émilie du Châtelet",
+  "when": "1577 to 1759",
+  "wrong_idea": "The sky has its own rules. Things in the heavens are carried on turning shells and do not fall as things on the ground do."
+ },
+ "roots": {
+  "context": "You have heard two coins land together and followed that fact out to the Moon. Now we ask what an orbit tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In Two Coins, One Thud, the flicked coin flew out across the floor and the dropped coin fell straight down. They landed together, so each fell the same height in the same time. The Moon falls like the flicked coin, about 1.4 millimetres every second. Yet the Moon is 3.8 centimetres farther from us each year. So a thing can fall all the time and come no closer.",
+   "habit": "We use 'falling' to mean 'getting nearer the ground', and 'staying up' to mean 'not falling'. That makes falling and staying up look like opposites. The coins show that falling is one motion and going sideways is another, and that a thing can do both at once.",
+   "evidence": "However hard the coin was flicked, both coins made one thud. The flicked coin fell just as far as the dropped coin while travelling away from it. The Moon's measured fall in one second and its measured drift outward each year are both real."
+  },
+  "three": {
+   "who_am_i": "Each time you jump, you are in the same state as an astronaut and the Moon, for half a second. Your body knows free fall already. The heaviness you feel the rest of the day is the ground pushing on you. So part of what you take to be yourself, your weight, is a meeting between you and the Earth.",
+   "what_is_life": "Bones thin when they carry no weight, and a root wanders when starch grains inside the root's cells cannot settle. Living bodies are shaped by the steady push of the ground. Corals count the nights of the Moon's orbit. Life on Earth is tuned to a falling Moon and a pulling planet.",
+   "what_is_this_world": "A lime dropping in a kitchen and the Moon crossing the sky obey one rule, and the Earth is itself falling round the Sun. Nothing in the sky is held up. Everything is falling round something else, and the paths fit together so well that they have lasted for hundreds of crores of years."
+  },
+  "thread": "People once split the world in two: the ground, where things fall, and the heavens, where they do not. The two coins and Newton's sum removed that split. The Moon is falling, the space station is falling, and you are falling whenever your feet leave the floor. What looked like stillness in the sky is motion, balanced so exactly that it repeats. Consciousness is the ground from which all of this arises, and the faller, the path and the one who watches are that one ground. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Kanada, Vaisheshika Sutra, the section on action",
+    "teaching": "Kanada wrote that when a thing is no longer joined to what holds it, it falls, because of its heaviness.",
+    "link": "This is the lesson's starting point, said more than two thousand years ago: a thing falls when nothing holds it. Kanada did not apply it to the Moon. Newton's step was to see that the Moon also is held by nothing, and is falling."
+   },
+   {
+    "source": "Tao Te Ching, the short chapter that begins with returning",
+    "teaching": "Returning is the way the Tao moves. Yielding is the way the Tao works.",
+    "link": "Laozi was speaking of how all things come about, and not of the Moon. An orbit gives a picture of his words: the Moon yields to the pull at every moment, and by yielding it returns."
+   },
+   {
+    "source": "Rig Veda, a hymn to Varuna",
+    "teaching": "The poet asks where the stars that are seen at night go by day, and answers that Varuna's laws are never broken, and the Moon moves shining through the night by them.",
+    "link": "The poet saw that the sky keeps to an order and gave that order a name. The lesson's science agrees that there is an order, and has found that the same order holds for a dropped coin."
+   }
+  ],
+  "science": [
+   {
+    "text": "One rule of gravity describes a falling coin, the Moon, the planets and stars in distant galaxies, to great accuracy.",
+    "status": "settled"
+   },
+   {
+    "text": "What gravity is, and why mass bends space and time, has no agreed answer.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalists, including most astronomers, and the Charvaka thinkers of old India",
+   "view": "The Moon orbits because of mass, distance and speed, and for no other reason. The order in the sky needs no ground of awareness behind it. People find meaning in orbits because human brains look for pattern, and the pattern would be there with nobody to see it."
+  },
+  "practice": {
+   "title": "Feel the floor push",
+   "mins": 3,
+   "say": "Stand with your feet a little apart and close your eyes. Notice the floor pressing up on the soles of your feet. That push is all you have ever felt of your weight. Take three slow breaths and stay with it. Now jump once, gently, and notice the moment when the push is gone. Land softly and feel the push come back. Stand still for three more breaths.",
+   "kid": "Stand still and shut your eyes. Feel the floor pushing up on your feet. Breathe slowly three times. Jump once, softly, and notice the moment when nothing pushes on you."
+  },
+  "ask": [
+   "If you had lived your whole life in free fall, what would the word 'down' mean to you?",
+   "The Earth is falling round the Sun right now, and you are falling with it. Why do you not feel it?",
+   "If everything in the sky is falling round something else, is anything at all standing still?"
+  ],
+  "art": "A child in mid-jump at the bottom of the page and the Moon at the top, each with the same small curved arrow, drawn in the notebook and night sky style."
+ },
+ "open_questions": [
+  {
+   "q": "How exactly did the Moon form?",
+   "why_open": "A giant collision is the leading idea, but the simple version does not explain why Moon rock matches Earth rock so closely. A vapour cloud, several smaller impacts and other versions are being tested against the rock samples and in computer models."
+  },
+  {
+   "q": "Will the planets' orbits stay as they are for the rest of the Sun's life?",
+   "why_open": "The planets pull on each other, and their motion is chaotic over long times. Computer runs mostly keep the Solar System stable, but a few show Mercury's orbit going wild. The answer depends on details too fine to measure."
+  },
+  {
+   "q": "What is gravity?",
+   "why_open": "Newton's rule and Einstein's theory describe how it acts with great accuracy. Neither says why mass has this effect, and Einstein's theory has not been joined to quantum physics."
+  },
+  {
+   "q": "Can people stay healthy through years of free fall, as on a trip to Mars and back?",
+   "why_open": "The longest single stays in orbit have been a little over a year. Bone loss, eye changes and radiation are known problems, and it is not yet known how well exercise and medicines can hold them off for longer."
+  },
+  {
+   "q": "Why do stars at the edges of galaxies orbit faster than the visible matter can explain?",
+   "why_open": "Most astronomers think unseen matter adds to the pull, but no particle of it has been found. A smaller group thinks the rule of gravity changes for very weak pulls. Neither side has settled it."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Founder's brief for this lesson: the Moon falls around the Earth, and astronauts float because they are falling, not because they are weightless."
+  ],
+  "science": [
+   "Isaac Newton, Philosophiae Naturalis Principia Mathematica, 1687, and A Treatise of the System of the World, 1728.",
+   "Galileo Galilei, Two New Sciences, 1638.",
+   "Johannes Kepler, Astronomia Nova, 1609, and Harmonices Mundi, 1619.",
+   "K. Ramasubramanian, M. D. Srinivas and M. S. Sriram, Modification of the earlier Indian planetary theory by the Kerala astronomers, Current Science, 1994.",
+   "W. K. Hartmann and D. R. Davis, Satellite-sized planetesimals and lunar origin, Icarus, 1975.",
+   "S. J. Lock, S. T. Stewart and others, The origin of the Moon within a terrestrial synestia, Journal of Geophysical Research: Planets, 2018.",
+   "J. Laskar and M. Gastineau, Existence of collisional trajectories of Mercury, Mars and Venus with the Earth, Nature, 2009.",
+   "J. W. Wells, Coral growth and geochronometry, Nature, 1963.",
+   "J. O. Dickey and others, Lunar laser ranging: a continuing legacy of the Apollo program, Science, 1994.",
+   "Indian Space Research Organisation, mission pages for Aditya-L1, Chandrayaan-3 and the CROPS payload on POEM-4."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The cards assume a main investigation in which a ruler flick knocks one coin sideways off a table edge while a second coin drops straight down, repeated with gentle and hard flicks, with the child listening for one thud or two. It works on any hard floor. If two thuds are heard, the coins did not leave together, so the later writer should give the ruler-pivot set-up and three tries per flick strength. The bag-strap jump is from a low step only. Numbers checked by hand: drop of the Earth's surface over 8 km is 8 × 8 ÷ (2 × 6,371) km, about 5 m. 4,900 mm ÷ 3,600 = 1.36 mm. Moon's fall from speed 1.02 km/s and distance 3,84,400 km is 1.36 mm in one second. 9.8 × (6,371 ÷ 6,771) squared = 8.7. 600 N × 0.885 = 531 N. 15 lakh km = 1.5 million km, and 15 ÷ 3.84 is about 4. 450 crore years = 4.5 billion. 40 crore years = 400 million.",
+  "main_investigation": "Two Coins, One Thud: knock one coin sideways off a table at the moment another drops straight down, with gentle, medium and hard flicks, and listen for whether they land together.",
+  "verify": [
+   "Aryabhata's comparison of beings on the round Earth with blossoms on a kadamba flower (Aryabhatiya, Gola section).",
+   "Newton's cannon picture is in 'A Treatise of the System of the World', printed 1728.",
+   "Straight-line distance from Chennai to Madurai is roughly 400 to 430 kilometres.",
+   "An astronaut at 400 km sees roughly a thirtieth of the Earth's surface at once.",
+   "Bone loss of about 1 per cent a month in hips and legs, and about 2 hours of daily exercise on the station.",
+   "Sunita Williams: June 2024 to March 2025. Shubhanshu Shukla: June 2025.",
+   "ISRO's CROPS cowpea seeds sprouted in orbit within about four days in January 2025.",
+   "Sophia Brahe helped with Tycho Brahe's observations.",
+   "Full Moon at nearest point looks about 14 per cent wider than at farthest.",
+   "Nilakantha Somayaji, Tantrasangraha, about 1500 CE, at Trikkandiyur. The 1994 paper's reading and the more cautious reading.",
+   "Earth to Moon mass ratio of 81 and barycentre about 4,700 km from the Earth's centre.",
+   "Wells 1963: about 400 daily growth lines a year in corals about 40 crore years old.",
+   "Chandrayaan-3 lander carries a laser retroreflector array. The rover measured sulphur.",
+   "Space station period of about 93 minutes, and sinking of about 2 km a month.",
+   "Skylab fell in July 1979 with pieces in Western Australia.",
+   "Aditya-L1 reached its orbit at L1 in January 2024. Nigar Shaji, from Sengottai, was project director.",
+   "Laskar and Gastineau 2009: about 1 in 100 runs with Mercury unstable within about 500 crore years.",
+   "Rufu and others, 2017, multiple-impact origin of the Moon. Apollo samples total 382 kilograms.",
+   "Katherine Johnson and John Glenn's request in 1962.",
+   "Mars Orbiter Mission's orbit-raising burns at the low point of its Earth orbits.",
+   "Kanada's statement that falling results from heaviness when conjunction is absent.",
+   "The Rig Veda hymn to Varuna that asks where the stars go by day (paraphrased, no verse number given).",
+   "Tao Te Ching line on returning (paraphrased).",
+   "Du Châtelet's French Principia printed 1759 and still the standard French translation.",
+   "Tycho's comet of 1577 and the crystal shells."
+  ],
+  "flashcard_words": [
+   "gravity", "mass", "weight", "newton", "centre of the Earth", "plumb line", "sideways speed", "orbit", "satellite", "space station", "atmosphere", "free fall", "weightless", "astronaut", "inner ear", "ellipse", "barycentre", "tide", "laser", "fossil", "eclipse", "Lagrange point", "three-body problem", "chaos", "general relativity", "impact", "vapour", "coral", "spawning", "model", "meteor", "comet"
+  ]
+ }
+}
