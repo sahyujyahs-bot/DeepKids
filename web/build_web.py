@@ -37,7 +37,7 @@ for a, b in WORDS:
 head = head.replace('<meta name="claude:viewport-fit-sides" content="cover">', '')
 
 
-# the public landing page: real text for search engines and first-time visitors; platform.js shows it to anyone not signed in
+# the welcome screen is drawn by script, so the same words also sit in the page as plain text for crawlers that don't run script
 LANDING = open(os.path.join(WEB, 'src/landing.html')).read()
 head = head.replace('<title>DeepKids Gurukul</title>', '<title>DeepKids Gurukul: the homeschooling app for Indian families</title>')
 
@@ -136,7 +136,6 @@ index = f'''<!doctype html>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GYJLZ0FVJE"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","G-GYJLZ0FVJE",{{allow_google_signals:false,allow_ad_personalization_signals:false}})</script>
 {head}
-<script>try{{if(localStorage.getItem("dk-guest")||Object.keys(localStorage).some(function(k){{return/^sb-.*-auth-token$/.test(k)}}))document.documentElement.className="dk-in"}}catch(e){{}}</script>
 <style>html,body{{margin:0;background:var(--bg,#FFF6EC)}}#dkLoading{{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}}</style>
 </head>
 <body>

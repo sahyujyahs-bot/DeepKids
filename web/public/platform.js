@@ -282,14 +282,9 @@
         uid=session.user.id;if(location.search.includes("code="))history.replaceState(null,"",location.pathname);
         sb.auth.onAuthStateChange((ev,s)=>{if(ev==="SIGNED_OUT")location.reload();if(s)session=s})}
       else if(wantGuest&&!guestOver()){GUEST=true;guestSince()}
-      else{const msg=guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free week.":new URLSearchParams(location.search).get("error_description")||"";
-        // a first-time visitor reads the landing page; the sign-in screen opens from its buttons, or at once when there is a message to show
-        const land=document.getElementById("dkLanding");
-        if(!land||msg||location.search.includes("code="))return signInScreen(msg);
-        document.documentElement.classList.remove("dk-in");
-        land.querySelectorAll("[data-dk-start]").forEach(x=>x.onclick=()=>signInScreen(""));return}}
+      else return signInScreen(guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free week.":new URLSearchParams(location.search).get("error_description")||"")}
     if(GUEST)installGuest();else{await plusStatus();if(plus.loaded&&!memberOn())await paywall();install()}await startSW();
     const wait=document.getElementById("dkLoading");if(wait)wait.textContent="Getting your lessons ready…";
-    await content;await load("/app.js?v="+(window.DK_APPV||window.DK_BUILD||""));wait?.remove();document.getElementById("dkLanding")?.remove()}
+    await content;await load("/app.js?v="+(window.DK_APPV||window.DK_BUILD||""));wait?.remove()}
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
 })();
