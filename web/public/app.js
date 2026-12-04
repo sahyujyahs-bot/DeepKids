@@ -8952,7 +8952,7 @@ const fxShuffle = (L, seed) => {
 function fxWsItem(it, key) {
   const o = it.opts || it.options,
     lines = (n) => '<div class="line"></div>'.repeat(n);
-  if (it.t === "mcq" || it.t === "odd")
+  if ((it.t === "mcq" || it.t === "odd") && o)
     return `<div class="opts">${o.map((x) => `<span>${esc(x)}</span>`).join("")}</div>`;
   if (it.t === "truefalse") return `<div class="opts"><span>True</span><span>False</span></div>`;
   if (it.t === "fill" || it.t === "count") return it.p.includes("__") ? "" : lines(1);
@@ -8970,7 +8970,7 @@ function fxWsItem(it, key) {
     return `<div class="match">${it.pairs.map((x, i) => `<div class="w">${esc(x[0])}</div><div class="dot"></div><div></div><div class="m">${esc(R[i])}</div>`).join("")}</div>`;
   }
   if (it.t === "order")
-    return `<div class="order">${fxShuffle(it.items, key)
+    return `<div class="order">${fxShuffle(it.items || it.a, key)
       .map((x) => `<div><i></i>${esc(x)}</div>`)
       .join("")}</div>`;
   if (it.t === "perspective")
@@ -8980,10 +8980,12 @@ function fxWsItem(it, key) {
   if (it.t === "draw" || it.t === "label") return `<div class="box"></div>`;
   return lines(it.lines || 3);
 }
+/* the answer to a pick-one question: the option it points to, or (an odd-one-out with no options) the answer as written */
+const fxWsPick = (it) => (typeof it.a === "number" ? (it.opts || it.options)[it.a] : it.a);
 /* a worksheet question's answer as one line of text, by question type */
 const FX_WS_ANSWER = {
-  mcq: (it) => (it.opts || it.options)[it.a],
-  odd: (it) => (it.opts || it.options)[it.a],
+  mcq: (it) => fxWsPick(it),
+  odd: (it) => fxWsPick(it),
   truefalse: (it) => (it.a ? "True" : "False"),
   sort: (it) =>
     it.cats
@@ -8996,7 +8998,7 @@ const FX_WS_ANSWER = {
       )
       .join(". "),
   match: (it) => it.pairs.map((p) => p.join(" → ")).join("; "),
-  order: (it) => it.a.join(" → "),
+  order: (it) => (Array.isArray(it.a) ? it.a : it.items).join(" → "),
   forces: (it) => it.a.map((f) => f.name + " " + f.dir).join(", "),
 };
 function fxWsAnswer(it) {
