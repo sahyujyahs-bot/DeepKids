@@ -208,7 +208,7 @@ def build(pub):
     b = ['<p class="crumbs"><a href="/">DeepKids Gurukul</a> › Lessons</p>', '<h1>Lessons for curious children</h1>',
          '<p class="lead">Previews of the lessons inside DeepKids Gurukul, the homeschooling app for Indian families. Each page shows a taste of the lesson and everything the app holds for it.</p>']
     b.append('<div class="card"><h3><a href="/homeschool-science-curriculum-india/">Homeschool science curriculum, Classes 1 to 5</a></h3><p>Topics by class, matched to NCERT, Cambridge Primary and NIOS. '
-             + ' · '.join(f'<a href="/learn/class-{c}-science/">Class {c}</a>' for c in range(1, 6)) + '</p></div>')
+             + ' · '.join(f'<a href="/class-{c}-science/">Class {c}</a>' for c in range(1, 6)) + '</p></div>')
     b.append('<div class="card"><h3><a href="/learn/howandwhy/">How and why: the questions children ask</a></h3><p>%d questions, answered plainly, with the different views shown side by side.</p></div>' % len(QUESTIONS))
     for subj in sorted({u['id'].split('.')[0] for u in units}, key=lambda s: s != 'sci'):
         b.append(f'<section class="topic"><h2>{esc(SUBJECT.get(subj, subj.capitalize()))}</h2>')
