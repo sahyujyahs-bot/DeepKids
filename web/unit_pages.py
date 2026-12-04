@@ -4,7 +4,7 @@ A preview shows the title, summary, what the child learns, two big questions, on
 start of the story, then lists every part that is inside the app. The whole lesson stays in the app.
 Called by web/build_web.py.
 """
-import glob, html, json, os, shutil
+import glob, html, json, os, re, shutil
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -42,6 +42,25 @@ esc = lambda s: html.escape(str(s), quote=True)
 slug = lambda uid: uid.lower().replace('.', '-')
 nice = lambda s: s.replace('-', ' ').capitalize()
 cut = lambda s, n: s if len(s) <= n else s[:n].rsplit(' ', 1)[0].rstrip('.,;: ') + '…'
+
+def unit_picture(u):
+    """The unit's own share picture as (file, width, height, alt, credit), or None when it has no credited or drawn one"""
+    imgs = u.get('img') or {}
+    sect = next((n for n in ('summary', 'intro') if isinstance(imgs.get(n), dict) and imgs[n].get('src') and (imgs[n].get('credit') or imgs[n].get('drawn'))), None)
+    if not sect: return None
+    img = imgs[sect]
+    src = os.path.join(ROOT, 'app', 'content', img['src'])
+    if not os.path.exists(src): return None
+    # a drawn picture is described by the words it was drawn from; a credited photo has no description, so the alt says what it is for and who took it
+    art = (u.get(sect) or {}).get('art') or ''
+    alt = (art[0] if isinstance(art, list) else art) if img.get('drawn') else ''
+    alt = alt or f'Photograph for the lesson {u["title"]}. Credit: {img.get("credit", "DeepKids")}'
+    w, h = Image.open(src).size
+    return src, w, h, alt, img.get('credit')
+
+# the "How and why" questions: each leads to one unit (app/content/seo/howandwhy.json)
+QUESTIONS = json.load(open(os.path.join(ROOT, 'app', 'content', 'seo', 'howandwhy.json')))
+for _q in QUESTIONS: _q['slug'] = re.sub(r'[^a-z0-9]+', '-', _q['q'].lower().replace("'", '')).strip('-')
 
 def page(title, desc, path, body, extra_ld='', app='/', image=None):
     """image: (absolute url, width, height, alt) for the share picture; the site icon when a page has none"""
@@ -85,7 +104,7 @@ def page(title, desc, path, body, extra_ld='', app='/', image=None):
 <div class="top"><a class="brand" href="/learn/"><img src="/icons/icon-192.png" alt="" width="30" height="30">DeepKids Gurukul</a><a class="btn sm" href="{app}">Open the app</a></div>
 <main>
 {body}
-<p class="foot"><a href="/about.html">About</a> · <a href="/faq.html">Common questions</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+<p class="foot"><a href="/learn/">Lessons</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about.html">About</a> · <a href="/faq.html">Common questions</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
 </main>
 </body>
 </html>
@@ -105,22 +124,14 @@ def unit_page(u, siblings):
     title = u['title']; sm = (u.get('summary') or {}).get('text') or ''
     path = f'/learn/{slug(uid)}/'
     hero = ''
-    imgs = u.get('img') or {}
-    sect = next((n for n in ('summary', 'intro') if isinstance(imgs.get(n), dict) and imgs[n].get('src') and (imgs[n].get('credit') or imgs[n].get('drawn'))), None)
-    img = imgs[sect] if sect else None
     out, share = [], None
-    if img:
-        src = os.path.join(ROOT, 'app', 'content', img['src'])
-        if os.path.exists(src):
-            out.append((src, 'hero.webp'))
-            # a drawn picture is described by the words it was drawn from; a credited photo has no description, so the alt says what it is for and who took it
-            art = (u.get(sect) or {}).get('art') or ''
-            alt = (art[0] if isinstance(art, list) else art) if img.get('drawn') else ''
-            alt = alt or f'Photograph for the lesson {title}. Credit: {img.get("credit", "DeepKids")}'
-            w, h = Image.open(src).size
-            share = (f'{SITE}{path}hero.webp', w, h, alt)
-            hero = (f'<figure class="fig"><img class="hero" src="{path}hero.webp" alt="{esc(alt)}" width="{w}" height="{h}" fetchpriority="high">'
-                    + (f'<figcaption class="note">Picture: {esc(img["credit"])}</figcaption>' if img.get('credit') else '') + '</figure>')
+    pic = unit_picture(u)
+    if pic:
+        src, w, h, alt, credit = pic
+        out.append((src, 'hero.webp'))
+        share = (f'{SITE}{path}hero.webp', w, h, alt)
+        hero = (f'<figure class="fig"><img class="hero" src="{path}hero.webp" alt="{esc(alt)}" width="{w}" height="{h}" fetchpriority="high">'
+                + (f'<figcaption class="note">Picture: {esc(credit)}</figcaption>' if credit else '') + '</figure>')
     b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › {esc(subj_name)} › {esc(topic_name)}</p>',
          f'<p class="eyebrow">{esc(subj_name)} · Level {u["level"]} · {esc(sub_name)}</p>', f'<h1>{esc(title)}</h1>',
          f'<p class="lead">{esc(sm)}</p>', hero]
@@ -157,6 +168,9 @@ def unit_page(u, siblings):
         rows.append(f'<li{" class=shown" if key in shown else ""}><span><b>{esc(name)}</b><br><span class="note">{esc(what)}</span></span><span class="n">{esc(n) if n else ""}</span></li>')
     b.append(f'<section><h2>Everything inside the lesson</h2><p class="note">A preview is above. The full lesson is in the app: every part below, planned into days for you.</p><ul class="inside">{"".join(rows)}</ul></section>')
     b.append(f'<div class="cta"><h2>Do the whole lesson in DeepKids Gurukul</h2><p>A plan for every day, a guide for the parent, and progress you can see. Try it without signing in.</p><a class="btn" href="/?unit={uid}">Continue this lesson in the app</a></div>')
+    qs_here = [q for q in QUESTIONS if q['unit'] == uid]
+    if qs_here:
+        b.append('<section class="levels"><h2>How and why: questions this lesson answers</h2>' + ''.join(f'<a href="/learn/howandwhy/{q["slug"]}/">{esc(q["q"])}</a>' for q in qs_here) + '</section>')
     others = [s for s in siblings if s['id'] != uid]
     if others:
         b.append('<section class="levels"><h2>More on this topic</h2>' + ''.join(f'<a href="/learn/{slug(s["id"])}/">{esc(s["title"])} (Level {s["level"]})</a>' for s in others[:12]) + '</section>')
@@ -190,6 +204,7 @@ def build(pub):
     # the hub: every lesson, by subject and topic
     b = ['<p class="crumbs"><a href="/">DeepKids Gurukul</a> › Lessons</p>', '<h1>Lessons for curious children</h1>',
          '<p class="lead">Previews of the lessons inside DeepKids Gurukul, the homeschooling app for Indian families. Each page shows a taste of the lesson and everything the app holds for it.</p>']
+    b.append('<div class="card"><h3><a href="/learn/howandwhy/">How and why: the questions children ask</a></h3><p>%d questions, answered plainly, with the different views shown side by side.</p></div>' % len(QUESTIONS))
     for subj in sorted({u['id'].split('.')[0] for u in units}, key=lambda s: s != 'sci'):
         b.append(f'<section class="topic"><h2>{esc(SUBJECT.get(subj, subj.capitalize()))}</h2>')
         topics = {}
