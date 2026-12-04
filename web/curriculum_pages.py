@@ -38,7 +38,7 @@ def lesson_tags(plan, c):
     return tags
 
 def tag_chips(tags):
-    return ''.join(f'<span>{BOARDS[b]}: {esc(", ".join(refs))}</span>' for b, refs in ((b, tags[b]) for b in BOARDS if b in tags))
+    return ''.join(f'<span class="{b}">{BOARDS[b]}: {esc(", ".join(refs))}</span>' for b, refs in ((b, tags[b]) for b in BOARDS if b in tags))
 
 def coverage(plan, c, written):
     """Per board with chapters at this class: (name, chapters, chapters with at least one written lesson)"""
@@ -52,8 +52,8 @@ def coverage(plan, c, written):
     return out
 
 def coverage_widget(rows, c):
-    return (f'<section><h2>Chapters covered at Class {c}</h2><p class="note">How many chapters each board has for Class {c} science, and how many of them our lessons cover.</p><div class="cover">'
-            + ''.join(f'<div class="row"><b>{name}</b> <span>{done} of {n} chapters covered</span><div class="bar"><i style="width:{100 * done // n}%"></i></div></div>' for name, n, done in rows)
+    return (f'<section><h2>Chapters covered at Class {c}</h2><p class="note">How many chapters each board has for Class {c} science, and how many our lessons cover.</p><div class="cover">'
+            + ''.join(f'<div class="row {name.split()[0].lower()}"><b class="big">{done}/{n}</b><span>{name} chapters covered</span><div class="bar"><i style="width:{100 * done // n}%"></i></div></div>' for name, n, done in rows)
             + '</div></section>')
 
 def chapter_count(plan, c, board):
@@ -64,6 +64,10 @@ def covers(plan, c):
     parts = [f'{n} {BOARDS[b]}' for b in BOARDS if (n := chapter_count(plan, c, b))]
     return ', '.join(parts[:-1]) + (' and ' if len(parts) > 1 else '') + parts[-1] + ' chapters'
 
+def class_pills(current):
+    return '<nav class="classnav" aria-label="Classes">' + ''.join(
+        f'<a href="{hub_path(c)}"' + (' aria-current="page"' if c == current else '') + f'>Class {c}</a>' for c in CLASSES) + '</nav>'
+
 def class_nav(current=None):
     return '<section class="levels"><h2>Other classes</h2>' + ''.join(
         f'<a href="{hub_path(c)}">Class {c} science</a>' for c in CLASSES if c != current) + f'<a href="{CURRICULUM}">The whole curriculum</a></section>'
@@ -73,22 +77,26 @@ def class_page(c, topics, plan, soon, written_all):
     lessons = sum(len(us) for us in topics.values())
     title = f'Class {c} Science Homeschool Curriculum India: topics and lessons'
     desc = cut(f'Class {c} science homeschool curriculum for India: {lessons} lessons in {len(topics)} topics, matched to NCERT, Cambridge Primary and NIOS chapters. Preview any lesson.', 158)
-    b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › <a href="{CURRICULUM}">Curriculum</a> › Class {c} science</p>',
-         f'<h1>Class {c} science homeschool curriculum for India</h1>',
-         f'<p class="lead">{lessons} lessons. Each lesson has a story, activities, experiments and big questions to talk over, planned into days in the app. '
-         f'The topics cover {covers(plan, c)}, so your child is ready for any board, with or without a textbook.</p>']
+    nsoon = sum(len(v) for v in soon[c].values())
+    cov = coverage(plan, c, {u['id'] for us in written_all.values() for t in us.values() for u in t})
+    b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › <a href="{CURRICULUM}">Curriculum</a> › Class {c} science</p>', class_pills(c),
+         f'<header class="chero"><p class="eyebrow">Science · Class {c}</p><h1>Class {c} science homeschool curriculum for India</h1>'
+         f'<p class="lead">Each lesson has a story, activities, experiments and big questions to talk over, planned into days in the app. '
+         f'The topics cover {covers(plan, c)}, so your child is ready for any board, with or without a textbook.</p>'
+         f'<div class="cstats"><div><b>{lessons}</b><small>lessons ready</small></div>' + (f'<div><b>{nsoon}</b><small>coming soon</small></div>' if nsoon else '')
+         + f'<div><b>{len(cov)}</b><small>{"board" if len(cov) == 1 else "boards"} matched</small></div></div></header>']
     tags = lesson_tags(plan, c)
-    b.append(coverage_widget(coverage(plan, c, {u['id'] for us in written_all.values() for t in us.values() for u in t}), c))
-    b.append(f'<section class="topic"><h2>Class {c} science curriculum: every lesson, with the textbook chapters it covers</h2><p class="note">Open any lesson for a free preview. The tags show the NCERT, Cambridge or NIOS chapters the lesson covers.</p>')
+    b.append(coverage_widget(cov, c))
+    b.append(f'<section><h2>Every Class {c} science lesson, with the textbook chapters it covers</h2><p class="note">Open any lesson for a free preview. The coloured tags show the NCERT, Cambridge or NIOS chapters the lesson covers.</p>')
     for t, us in sorted(topics.items()):
-        b.append(f'<h3>{esc(nice(t))}</h3><ul class="lessons">' + ''.join(
-            f'<li><a href="/learn/{slug(u["id"])}/">{esc(u["title"])}</a><div class="chips">{tag_chips(tags.get(u["id"], {}))}</div></li>' for u in sorted(us, key=lambda u: u['id'])) + '</ul>')
+        b.append(f'<div class="tcard"><h3>{esc(nice(t))}</h3><ul class="lessons">' + ''.join(
+            f'<li><a href="/learn/{slug(u["id"])}/">{esc(u["title"])}</a><div class="chips">{tag_chips(tags.get(u["id"], {}))}</div></li>' for u in sorted(us, key=lambda u: u['id'])) + '</ul></div>')
     b.append('</section>')
     if soon[c]:
-        b.append(f'<section class="topic"><h2>Coming soon for Class {c}</h2><p class="note">{sum(len(v) for v in soon[c].values())} more lessons are planned for this class and are being written.</p>')
+        b.append(f'<details class="soon"><summary>Coming soon: {nsoon} more Class {c} lessons are being written</summary>')
         for t, titles in sorted(soon[c].items()):
             b.append(f'<h3>{esc(t)}</h3><ul>' + ''.join(f'<li>{esc(x)}</li>' for x in titles) + '</ul>')
-        b.append('</section>')
+        b.append('</details>')
     b.append(f'<section><h2>Free printables</h2><p><a href="/printables/class-{c}/">Class {c} worksheets and card games</a>, with answers, as free PDFs.</p></section>')
     b.append(f'<div class="cta"><h2>Teach your child Class {c} science, with a plan for every day</h2><p>Try the full lessons free for a week.</p><a class="btn" href="/">Open DeepKids Gurukul</a></div>')
     b.append(class_nav(c))
@@ -116,15 +124,14 @@ def curriculum_page(by_class, plan, soon):
     n_soon = sum(len(v) for c in soon.values() for v in c.values())
     title = 'Homeschool Science Curriculum for India, Classes 1 to 5'
     desc = cut(f'A homeschool science curriculum for India, Class 1 to 5: {n_lessons} lessons by class, matched to NCERT, Cambridge Primary and NIOS, with sample lessons and free printables.', 158)
-    b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › Curriculum</p>', '<h1>Homeschool science curriculum for India, Classes 1 to 5</h1>',
-         f'<p class="lead">{n_lessons} science lessons are ready now for children aged 6 to 10, organised by class, and {n_soon} more are planned. Each topic lists the NCERT, Cambridge Primary and NIOS chapters it covers, so you can homeschool without a textbook and still be ready for any board.</p>',
+    b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › Curriculum</p>', '<header class="chero"><p class="eyebrow">Science · Classes 1 to 5 · Ages 6 to 10</p><h1>Homeschool science curriculum for India, Classes 1 to 5</h1>',
+         f'<p class="lead">{n_lessons} science lessons are ready now, organised by class, and {n_soon} more are planned. Each topic lists the NCERT, Cambridge Primary and NIOS chapters it covers, so you can homeschool without a textbook and still be ready for any board.</p>' + f'<div class="cstats"><div><b>{n_lessons}</b><small>lessons ready</small></div><div><b>{n_soon}</b><small>coming soon</small></div><div><b>3</b><small>boards matched</small></div></div></header>',
          '<section><h2>Choose a class</h2>']
     for c in CLASSES:
         tops = [r['title'] for r in plan[str(c)]]
         lessons = sum(len(us) for us in by_class[c].values())
-        b.append(f'<div class="card"><h3><a href="{hub_path(c)}">Class {c} science</a></h3><p class="note">{lessons} lessons ready, {sum(len(v) for v in soon[c].values())} planned · {len(tops)} topics, including {esc("; ".join(tops[:4]))}</p>'
-                 f'<p class="note">Covers {covers(plan, c)}. '
-                 f'<a href="/printables/class-{c}/">Free printables</a></p></div>')
+        b.append(f'<a class="classcard" href="{hub_path(c)}"><span class="num">{c}</span><span><b>Class {c} science</b><br><span class="note">{lessons} lessons ready{f", {n} planned" if (n := sum(len(v) for v in soon[c].values())) else ""} · {len(tops)} topics, including {esc("; ".join(tops[:3]))}</span>'
+                 f'<br><span class="note">Covers {covers(plan, c)}</span></span></a>')
     b.append('</section>')
     b.append('<section><h2>How it works</h2><ul class="pts">'
              '<li><b>Topics by class.</b> Each topic climbs from Class 1 to Class 5, so the same idea is met again, deeper, as your child grows.</li>'
