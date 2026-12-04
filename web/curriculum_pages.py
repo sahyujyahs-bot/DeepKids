@@ -1,0 +1,127 @@
+"""The curriculum page /learn/homeschool-science-curriculum-india/ and one hub per class, /learn/class-<n>-science/.
+
+The hubs list every written science lesson at that class and show which NCERT, Cambridge and NIOS chapters each topic
+covers (from the combined plan in app/build/data.json). Called by web/build_web.py after unit_pages.build.
+"""
+import glob, json, os
+from unit_pages import ROOT, SITE, esc, slug, nice, cut, page
+
+CURRICULUM = '/learn/homeschool-science-curriculum-india/'
+BOARDS = {'ncert': 'NCERT', 'cambridge': 'Cambridge Primary', 'nios': 'NIOS'}
+CLASSES = (1, 2, 3, 4, 5)
+hub_path = lambda c: f'/learn/class-{c}-science/'
+
+def load():
+    """(units written for science, by class and topic id; the combined plan's topics by class)"""
+    by_class = {c: {} for c in CLASSES}
+    for f in sorted(glob.glob(os.path.join(ROOT, 'app', 'units', 'sci.*.json'))):
+        u = json.load(open(f))
+        by_class[u['level']].setdefault(u['id'].split('.')[1], []).append(u)
+    plan = json.load(open(os.path.join(ROOT, 'app', 'build', 'data.json')))['combined']['sci']
+    return by_class, plan
+
+def board_lines(rung):
+    """One line per board that has chapters in this topic: 'NCERT: Chapter 3 Plants, Chapter 4 ...'"""
+    out = []
+    for b, name in BOARDS.items():
+        refs = [f'{x["ref"]} {x["title"]}' for x in rung['boards'] if x['b'] == b]
+        if refs: out.append(f'<p class="note"><b>{name}:</b> {esc("; ".join(refs))}</p>')
+    return ''.join(out)
+
+def chapter_count(plan, c, board):
+    return len({(x['ref'], x['title']) for r in plan[str(c)] for x in r['boards'] if x['b'] == board})
+
+def covers(plan, c):
+    """'10 NCERT, 28 Cambridge Primary and 0 NIOS chapters' without the boards that have none at this class"""
+    parts = [f'{n} {BOARDS[b]}' for b in BOARDS if (n := chapter_count(plan, c, b))]
+    return ', '.join(parts[:-1]) + (' and ' if len(parts) > 1 else '') + parts[-1] + ' chapters'
+
+def class_nav(current=None):
+    return '<section class="levels"><h2>Other classes</h2>' + ''.join(
+        f'<a href="{hub_path(c)}">Class {c} science</a>' for c in CLASSES if c != current) + f'<a href="{CURRICULUM}">The whole curriculum</a></section>'
+
+def class_page(c, topics, plan):
+    path = hub_path(c)
+    lessons = sum(len(us) for us in topics.values())
+    title = f'Class {c} Science for Homeschool in India: topics and lessons'
+    desc = cut(f'Class {c} science for homeschooling families in India: {lessons} lessons in {len(topics)} topics, matched to NCERT, Cambridge Primary and NIOS chapters. Preview any lesson.', 158)
+    b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › <a href="{CURRICULUM}">Curriculum</a> › Class {c} science</p>',
+         f'<h1>Class {c} science for homeschoolers in India</h1>',
+         f'<p class="lead">{lessons} lessons. Each lesson has a story, activities, experiments and big questions to talk over, planned into days in the app. '
+         f'The topics cover {covers(plan, c)}, so your child is ready for any board, with or without a textbook.</p>']
+    b.append('<section><h2>How Class %d science matches the boards</h2><p class="note">Each topic below lists the chapters it covers.</p>' % c
+             + ''.join(f'<div class="card"><h3>{esc(r["title"])}</h3>{board_lines(r)}</div>' for r in plan[str(c)] if r['boards']) + '</section>')
+    b.append(f'<section class="topic"><h2>All Class {c} science lessons</h2><p class="note">Open any lesson for a free preview.</p>')
+    for t, us in sorted(topics.items()):
+        b.append(f'<h3>{esc(nice(t))}</h3><ul>' + ''.join(f'<li><a href="/learn/{slug(u["id"])}/">{esc(u["title"])}</a></li>' for u in sorted(us, key=lambda u: u['id'])) + '</ul>')
+    b.append('</section>')
+    b.append(f'<section><h2>Free printables</h2><p><a href="/printables/class-{c}/">Class {c} worksheets and card games</a>, with answers, as free PDFs.</p></section>')
+    b.append(f'<div class="cta"><h2>Teach Class {c} science with a plan for every day</h2><p>Try the full lessons free for a week.</p><a class="btn" href="/">Open DeepKids Gurukul</a></div>')
+    b.append(class_nav(c))
+    ld = json.dumps({'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', 'name': title, 'description': desc, 'url': SITE + path, 'inLanguage': 'en-IN', 'educationalLevel': f'Class {c}', 'about': 'Science',
+         'isPartOf': {'@type': 'CollectionPage', 'name': 'Homeschool science curriculum for India', 'url': SITE + CURRICULUM},
+         'mainEntity': {'@type': 'ItemList', 'numberOfItems': lessons, 'itemListElement': [
+             {'@type': 'ListItem', 'position': i + 1, 'name': u['title'], 'url': f'{SITE}/learn/{slug(u["id"])}/'} for i, u in enumerate(u for us in topics.values() for u in us)]}},
+        {'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Lessons', 'item': SITE + '/learn/'},
+            {'@type': 'ListItem', 'position': 2, 'name': 'Curriculum', 'item': SITE + CURRICULUM},
+            {'@type': 'ListItem', 'position': 3, 'name': f'Class {c} science', 'item': SITE + path}]}]}, ensure_ascii=False).replace('</', '<\\/')
+    keys = f'class {c} science, class {c} science homeschool, class {c} science NCERT, class {c} science Cambridge, class {c} science NIOS, homeschool science India'
+    return path, page(title, desc, path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys)
+
+FAQ = [
+    ('Which classes does the science curriculum cover?', 'Class 1 to Class 5, for children aged about 6 to 10. Each class has its own page with every lesson and the board chapters it covers.'),
+    ('Does it follow NCERT?', 'Each topic lists the NCERT, Cambridge Primary and NIOS chapters it covers, where that board has one. You can follow a board chapter by chapter in the app, or use the DeepKids track, which needs no textbook.'),
+    ('Do we need a textbook?', 'No. The DeepKids track is a full syllabus on its own, with a plan for each day and a guide for the parent.'),
+    ('Is any of it free?', 'Every lesson has a free preview here, and the printable worksheets and games are free PDFs. The full lessons and day plans are in the app, free for the first week.'),
+]
+
+def curriculum_page(by_class, plan):
+    n_lessons = sum(len(us) for t in by_class.values() for us in t.values())
+    title = 'Homeschool Science Curriculum for India, Classes 1 to 5'
+    desc = cut(f'A homeschool science curriculum for India, Class 1 to 5: {n_lessons} lessons by class, matched to NCERT, Cambridge Primary and NIOS, with sample lessons and free printables.', 158)
+    b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › Curriculum</p>', '<h1>Homeschool science curriculum for India, Classes 1 to 5</h1>',
+         f'<p class="lead">{n_lessons} science lessons for children aged 6 to 10, organised by class. Each topic lists the NCERT, Cambridge Primary and NIOS chapters it covers, so you can homeschool without a textbook and still be ready for any board.</p>',
+         '<section><h2>Choose a class</h2>']
+    for c in CLASSES:
+        tops = [r['title'] for r in plan[str(c)]]
+        lessons = sum(len(us) for us in by_class[c].values())
+        b.append(f'<div class="card"><h3><a href="{hub_path(c)}">Class {c} science</a></h3><p class="note">{lessons} lessons · {len(tops)} topics, including {esc("; ".join(tops[:4]))}</p>'
+                 f'<p class="note">Covers {covers(plan, c)}. '
+                 f'<a href="/printables/class-{c}/">Free printables</a></p></div>')
+    b.append('</section>')
+    b.append('<section><h2>How it works</h2><ul class="pts">'
+             '<li><b>Topics by class.</b> Each topic climbs from Class 1 to Class 5, so the same idea is met again, deeper, as your child grows.</li>'
+             '<li><b>Matched to the boards.</b> Each topic lists the NCERT, Cambridge Primary and NIOS chapters it covers. In the app you can also follow a board chapter by chapter.</li>'
+             '<li><b>Every idea told truthfully.</b> No idea is held back for being too advanced, and where people see something differently, the lesson shows the views side by side.</li>'
+             '<li><b>Hands-on.</b> Each lesson has a story, activities, experiments and questions to talk over.</li></ul></section>')
+    samples = [us[0] for c in CLASSES for us in [sorted((u for t in by_class[c].values() for u in t), key=lambda u: u['id'])[:1]] if us]
+    b.append('<section class="levels"><h2>Sample lessons</h2>' + ''.join(f'<a href="/learn/{slug(u["id"])}/">{esc(u["title"])} (Class {u["level"]})</a>' for u in samples) + f'<a href="/learn/">All lessons</a></section>')
+    b.append('<section><h2>Free printables</h2><p>Worksheets with answer pages and card games to cut out, for every class: <a href="/printables/">free printable science worksheets and games</a>.</p></section>')
+    b.append('<section><h2>Questions parents ask</h2>' + ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in FAQ) + '</section>')
+    b.append('<div class="cta"><h2>Start with a plan for every day</h2><p>Try DeepKids Gurukul free for a week.</p><a class="btn" href="/">Open the app</a></div>')
+    ld = json.dumps({'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', 'name': title, 'description': desc, 'url': SITE + CURRICULUM, 'inLanguage': 'en-IN', 'about': 'Science',
+         'isPartOf': {'@type': 'WebSite', 'name': 'DeepKids Gurukul', 'url': SITE + '/'},
+         'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(CLASSES), 'itemListElement': [
+             {'@type': 'ListItem', 'position': i + 1, 'name': f'Class {c} science', 'url': SITE + hub_path(c)} for i, c in enumerate(CLASSES)]}},
+        {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ]},
+        {'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Lessons', 'item': SITE + '/learn/'},
+            {'@type': 'ListItem', 'position': 2, 'name': 'Curriculum', 'item': SITE + CURRICULUM}]}]}, ensure_ascii=False).replace('</', '<\\/')
+    keys = 'homeschool science curriculum India, homeschool science curriculum class 1 to 5, NCERT science homeschool, Cambridge primary science homeschool, NIOS science homeschool'
+    return page(title + ' · DeepKids Gurukul', desc, CURRICULUM, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys)
+
+def build(pub):
+    """Write the curriculum page and the class hubs under web/public/learn/. Returns the page paths, for the sitemap."""
+    by_class, plan = load()
+    paths = [CURRICULUM]
+    os.makedirs(os.path.join(pub, CURRICULUM.strip('/')), exist_ok=True)
+    open(os.path.join(pub, CURRICULUM.strip('/'), 'index.html'), 'w').write(curriculum_page(by_class, plan))
+    for c in CLASSES:
+        path, doc = class_page(c, by_class[c], plan)
+        os.makedirs(os.path.join(pub, path.strip('/')), exist_ok=True)
+        open(os.path.join(pub, path.strip('/'), 'index.html'), 'w').write(doc)
+        paths.append(path)
+    return paths

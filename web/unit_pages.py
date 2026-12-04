@@ -104,7 +104,7 @@ def page(title, desc, path, body, extra_ld='', app='/', image=None, body_class='
 <div class="top"><a class="brand" href="/learn/"><img src="/icons/icon-192.png" alt="" width="30" height="30">DeepKids Gurukul</a><a class="btn sm" href="{app}">Open the app</a></div>
 <main>
 {body}
-<p class="foot"><a href="/learn/">Lessons</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+<p class="foot"><a href="/learn/">Lessons</a> · <a href="/learn/homeschool-science-curriculum-india/">Curriculum</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
 </main>
 </body>
 </html>
@@ -133,7 +133,7 @@ def unit_page(u, siblings):
         hero = (f'<figure class="fig"><img class="hero" src="{path}hero.webp" alt="{esc(alt)}" width="{w}" height="{h}" fetchpriority="high">'
                 + (f'<figcaption class="note">Picture: {esc(credit)}</figcaption>' if credit else '') + '</figure>')
     b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › {esc(subj_name)} › {esc(topic_name)}</p>',
-         f'<p class="eyebrow">{esc(subj_name)} · Level {u["level"]} · {esc(sub_name)}</p>', f'<h1>{esc(title)}</h1>',
+         f'<p class="eyebrow">{esc(subj_name)} · Class {u["level"]} · {esc(sub_name)}</p>', f'<h1>{esc(title)}</h1>',
          f'<p class="lead">{esc(sm)}</p>', hero]
     outs = [o for o in u.get('outcomes') or [] if o]
     if outs:
@@ -173,10 +173,10 @@ def unit_page(u, siblings):
         b.append('<section class="levels"><h2>How and why: questions this lesson answers</h2>' + ''.join(f'<a href="/learn/howandwhy/{q["slug"]}/">{esc(q["q"])}</a>' for q in qs_here) + '</section>')
     others = [s for s in siblings if s['id'] != uid]
     if others:
-        b.append('<section class="levels"><h2>More on this topic</h2>' + ''.join(f'<a href="/learn/{slug(s["id"])}/">{esc(s["title"])} (Level {s["level"]})</a>' for s in others[:12]) + '</section>')
+        b.append('<section class="levels"><h2>More on this topic</h2>' + ''.join(f'<a href="/learn/{slug(s["id"])}/">{esc(s["title"])} (Class {s["level"]})</a>' for s in others[:12]) + '</section>')
     ld = json.dumps({'@context': 'https://schema.org', '@graph': [
         {'@type': 'LearningResource', 'name': title, 'description': sm, 'url': SITE + path, 'inLanguage': 'en-IN', 'learningResourceType': 'lesson',
-         'teaches': outs[:3], 'educationalLevel': f'Level {u["level"]}', 'isAccessibleForFree': True, 'about': topic_name, 'keywords': f'{subj_name}, {topic_name}, {sub_name}, homeschooling, India',
+         'teaches': outs[:3], 'educationalLevel': f'Class {u["level"]}', 'isAccessibleForFree': True, 'about': topic_name, 'keywords': f'{subj_name}, {topic_name}, {sub_name}, homeschooling, India',
          **({'image': share[0]} if share else {}), 'isPartOf': {'@type': 'CollectionPage', 'name': 'Lessons', 'url': SITE + '/learn/'},
          'provider': {'@type': 'Organization', 'name': 'DeepKids', 'url': 'https://www.deepkids.in/'}},
         {'@type': 'BreadcrumbList', 'itemListElement': [
@@ -184,7 +184,7 @@ def unit_page(u, siblings):
             {'@type': 'ListItem', 'position': 2, 'name': title, 'item': SITE + path}]}]}, ensure_ascii=False).replace('</', '<\\/')
     desc = cut(sm, 150)
     # the title Google shows is about 60 characters: the brand goes on only when it fits
-    full = f'{title} (Level {u["level"]})'
+    full = f'{title} (Class {u["level"]})'
     full += ' · DeepKids' if len(full) <= 49 else ''
     return path, page(full, desc, path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}', share), out
 
@@ -207,6 +207,8 @@ def build(pub):
     # the hub: every lesson, by subject and topic
     b = ['<p class="crumbs"><a href="/">DeepKids Gurukul</a> › Lessons</p>', '<h1>Lessons for curious children</h1>',
          '<p class="lead">Previews of the lessons inside DeepKids Gurukul, the homeschooling app for Indian families. Each page shows a taste of the lesson and everything the app holds for it.</p>']
+    b.append('<div class="card"><h3><a href="/learn/homeschool-science-curriculum-india/">Homeschool science curriculum, Classes 1 to 5</a></h3><p>Topics by class, matched to NCERT, Cambridge Primary and NIOS. '
+             + ' · '.join(f'<a href="/learn/class-{c}-science/">Class {c}</a>' for c in range(1, 6)) + '</p></div>')
     b.append('<div class="card"><h3><a href="/learn/howandwhy/">How and why: the questions children ask</a></h3><p>%d questions, answered plainly, with the different views shown side by side.</p></div>' % len(QUESTIONS))
     for subj in sorted({u['id'].split('.')[0] for u in units}, key=lambda s: s != 'sci'):
         b.append(f'<section class="topic"><h2>{esc(SUBJECT.get(subj, subj.capitalize()))}</h2>')
@@ -214,7 +216,7 @@ def build(pub):
         for u in units:
             if u['id'].startswith(subj + '.'): topics.setdefault(u['id'].split('.')[1], []).append(u)
         for t, us in topics.items():
-            b.append(f'<h3>{esc(nice(t))}</h3><ul>' + ''.join(f'<li><a href="/learn/{slug(u["id"])}/">{esc(u["title"])}</a> <span class="note">Level {u["level"]}</span></li>' for u in sorted(us, key=lambda x: (x['id'].split('.')[2], x['level']))) + '</ul>')
+            b.append(f'<h3>{esc(nice(t))}</h3><ul>' + ''.join(f'<li><a href="/learn/{slug(u["id"])}/">{esc(u["title"])}</a> <span class="note">Class {u["level"]}</span></li>' for u in sorted(us, key=lambda x: (x['id'].split('.')[2], x['level']))) + '</ul>')
         b.append('</section>')
     hub_desc = 'Previews of the science and maths lessons inside DeepKids Gurukul, a homeschooling app for Indian families: big questions, activities, experiments and stories.'
     ld = json.dumps({'@context': 'https://schema.org', '@graph': [
