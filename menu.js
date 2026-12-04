@@ -27,9 +27,8 @@
       { label: 'The Game',          href: '/escapegravity#s2'           }
     ]},
     { label: 'SCI.',                   href: '/sci'       },
-    /* The app lives on its own address. The first row is the welcome page
-       on this site; the other three go straight into the app. */
-    { label: 'DeepKids Gurukul', href: '/gurukul', selfLabel: 'Welcome & log in', kids: [
+    /* The app lives on its own address, so every row here goes straight to it. */
+    { label: 'DeepKids Gurukul', href: 'https://app.deepkids.in', selfLabel: 'Gurukul - Home', kids: [
       { label: 'Gurukul - Learn',       href: 'https://app.deepkids.in/learn' },
       { label: 'Gurukul - Curriculum',  href: 'https://app.deepkids.in/homeschool-science-curriculum-india' },
       { label: 'Gurukul - Printables',  href: 'https://app.deepkids.in/printables' }

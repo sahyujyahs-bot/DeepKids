@@ -8,3 +8,6 @@
 # as deepkids.in/#s2 and the like. A hash never reaches the server, so
 # those cannot be redirected — but the named sections below can.
 /escapegravity/  /escapegravity           301
+
+# The Gurukul app lives at app.deepkids.in; this keeps a link to /gurukul working.
+/gurukul   https://app.deepkids.in   301
