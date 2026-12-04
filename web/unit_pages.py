@@ -183,7 +183,10 @@ def unit_page(u, siblings):
             {'@type': 'ListItem', 'position': 1, 'name': 'Lessons', 'item': SITE + '/learn/'},
             {'@type': 'ListItem', 'position': 2, 'name': title, 'item': SITE + path}]}]}, ensure_ascii=False).replace('</', '<\\/')
     desc = cut(sm, 150)
-    return path, page(f'{title} (Level {u["level"]}) · DeepKids Gurukul', desc, path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}', share), out
+    # the title Google shows is about 60 characters: the brand goes on only when it fits
+    full = f'{title} (Level {u["level"]})'
+    full += ' · DeepKids' if len(full) <= 49 else ''
+    return path, page(full, desc, path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}', share), out
 
 def build(pub):
     """Write web/public/learn/. Returns the list of page paths, for the sitemap."""
