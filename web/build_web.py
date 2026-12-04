@@ -3,7 +3,7 @@
     python3 web/build_web.py
 
 Reads app/build/template.html (the app after all UI patches) and app/build/data.json (all content),
-and writes web/public/: index.html, app.js, data.json, platform.js, sw.js, manifest, icons, _headers.
+and writes web/public/: index.html, app.js, data.json, data-items.json, platform.js, sw.js, manifest, icons, _headers.
 web/public/config.js is written once with empty values; fill it in (see web/SETUP.md) and it is never overwritten.
 """
 import hashlib, json, os, re, shutil
@@ -49,7 +49,14 @@ build = app_hash + data_hash[:4] + plat_hash
 
 os.makedirs(os.path.join(PUB, 'icons'), exist_ok=True)
 open(os.path.join(PUB, 'app.js'), 'w').write(script)
-open(os.path.join(PUB, 'data.json'), 'w').write(DATA)  # plain JSON: the browser reads it about three times faster than the same thing as script
+# The site host refuses any single file over 25 MiB, and the content passed that. So the activity library (`items`, the
+# biggest part) is its own file, data-items.json; the sign-in layer (platform.js) loads both and joins them again.
+content = json.loads(DATA)
+items = content.pop('items')
+for name, part in (('data.json', content), ('data-items.json', {'items': items})):
+    text = json.dumps(part, ensure_ascii=False, separators=(',', ':'))
+    assert len(text.encode()) < 20 * 1024 * 1024, name + ' is close to the 25 MiB limit of the site host'
+    open(os.path.join(PUB, name), 'w').write(text)  # plain JSON: the browser reads it about three times faster than the same thing as script
 shutil.copy(os.path.join(WEB, 'src/platform.js'), os.path.join(PUB, 'platform.js'))
 shutil.copy(os.path.join(ROOT, 'app/content/welcome.json'), os.path.join(PUB, 'welcome.json'))  # the sign-in page's slides: the same list the app uses
 shutil.copy(os.path.join(WEB, 'src/about.html'), os.path.join(PUB, 'about.html'))  # a public page that says what the app is, for search engines and people
@@ -187,9 +194,11 @@ open(os.path.join(PUB, '_headers'), 'w').write('''/*
   Cache-Control: public, max-age=31536000, immutable
 /data.json
   Cache-Control: public, max-age=31536000, immutable
+/data-items.json
+  Cache-Control: public, max-age=31536000, immutable
 /platform.js
   Cache-Control: public, max-age=31536000, immutable
 /vendor/*
   Cache-Control: public, max-age=31536000, immutable
 ''')
-print('built web/public', build, f'app.js {len(script)//1024} KB, data.json {len(DATA)//1024} KB')
+print('built web/public', build, f'app.js {len(script)//1024} KB, data.json + data-items.json {len(DATA)//1024} KB')
