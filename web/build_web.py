@@ -6,7 +6,7 @@ Reads app/build/template.html (the app after all UI patches) and app/build/data.
 and writes web/public/: index.html, app.js, data.json, platform.js, sw.js, manifest, icons, _headers.
 web/public/config.js is written once with empty values; fill it in (see web/SETUP.md) and it is never overwritten.
 """
-import hashlib, json, os, re, shutil
+import hashlib, json, os, re, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WEB = os.path.join(ROOT, 'web')
@@ -163,7 +163,11 @@ manifest = {
     ],
 }
 open(os.path.join(PUB, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: https://app.deepkids.in/sitemap.xml\n')
-open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://app.deepkids.in/</loc></url><url><loc>https://app.deepkids.in/about.html</loc></url><url><loc>https://app.deepkids.in/faq.html</loc></url><url><loc>https://app.deepkids.in/privacy.html</loc></url></urlset>\n')
+# a public preview page for every unit (web/unit_pages.py) and a hub at /learn/; all of them go in the sitemap
+sys.path.insert(0, WEB)
+import unit_pages
+SITEMAP = ['/', '/about.html', '/faq.html', '/privacy.html'] + unit_pages.build(PUB)
+open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://app.deepkids.in{u}</loc></url>' for u in SITEMAP) + '</urlset>\n')
 open(os.path.join(PUB, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, indent=1))
 
 # Icons: every icon, the tab icon included, shows all of IAm (iam.webp, seated with the book), centred with room

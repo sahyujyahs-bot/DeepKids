@@ -716,7 +716,7 @@ function viewToday() {
   if (paceNudgeDue())
     h += `<button class="nudge" data-act="pacenudge">${youBlob("", "happy", 'width="36" height="36"')}<span>Your plan uses the standard settings. Choose your days, hours and classes</span>${icon("next")}</button>`;
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
-  h += findBar() + readyCard();
+  h += lessonLinkCard() + findBar() + readyCard();
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
   h += `<div class="todaygrid">${firstWeekCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}`;
   if (lessonsDone || !real.length)
@@ -726,6 +726,26 @@ function viewToday() {
   window.FXANIMED = 1;
   h += `<button class="morebtn" data-act="moresheet">${icon("grid")}<span>More for today</span><span class="xs muted">quiz, photos, jokes, games, your reading</span></button></div>`;
   return h;
+}
+/* A visitor who came from a lesson page on the website (/learn/...) gets that lesson on top of Today until they open it or close the card */
+const lessonLinkId = () => {
+  try {
+    const id = localStorage.getItem("dk-from-unit");
+    return id && DATA.units?.[id] ? id : "";
+  } catch (e) {
+    return "";
+  }
+};
+function lessonLinkDone() {
+  try {
+    localStorage.removeItem("dk-from-unit");
+  } catch (e) {}
+}
+function lessonLinkCard() {
+  const id = lessonLinkId();
+  if (!id) return "";
+  const started = fxUnitSt("unit|" + id) !== "none";
+  return `<section class="sec fxlink"><button class="fxcont" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt=""><span><span class="xs muted">${started ? "Continue this lesson" : "From the lesson you were reading"}</span><b>${esc(DATA.units[id].title)}</b><span class="btn sm">${started ? "Continue" : "Start this lesson"}</span></span></button><button class="iconbtn fxlinkx" data-act="lessonlinkx" aria-label="Close">${icon("close")}</button></section>`;
 }
 function fxTodayTop(animate) {
   const units = Object.keys(DATA.units || {}).map((id) => ({
@@ -754,6 +774,10 @@ function fxTodayTop(animate) {
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  lessonlinkx() {
+    lessonLinkDone();
+    render();
+  },
   ffind() {
     sfx("tap");
     if (ui.fq) {

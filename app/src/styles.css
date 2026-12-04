@@ -6541,6 +6541,14 @@ header.top #backTop {
   border-radius: var(--r-card);
   box-shadow: var(--shadow);
 }
+.fxlink {
+  position: relative;
+}
+.fxlinkx {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+}
 .fxempty {
   overflow: hidden;
   background: #fff;
