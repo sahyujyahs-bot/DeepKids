@@ -42,5 +42,9 @@
  "term.5": {
   "src": "media/img/sci.health.safe-at-home.L2/term.5.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.health.safe-at-home.L2/summary.webp",
+  "drawn": true
  }
 }

@@ -142,5 +142,9 @@
  "setup.p1.2": {
   "src": "media/img/sci.sound.vibration.L5/setup.p1.2.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.sound.vibration.L5/summary.webp",
+  "drawn": true
  }
 }

@@ -106,5 +106,9 @@
  "setup.p1.3": {
   "src": "media/img/sci.light.transparent-opaque.L4/setup.p1.3.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.light.transparent-opaque.L4/summary.webp",
+  "drawn": true
  }
 }

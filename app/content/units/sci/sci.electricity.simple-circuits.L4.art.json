@@ -158,5 +158,9 @@
  "term.5": {
   "src": "media/img/sci.electricity.simple-circuits.L4/term.5.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.electricity.simple-circuits.L4/summary.webp",
+  "drawn": true
  }
 }

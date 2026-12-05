@@ -14,5 +14,9 @@
  "intro": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/intro.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.electricity.conductors-and-insulators.L4/summary.webp",
+  "drawn": true
  }
 }

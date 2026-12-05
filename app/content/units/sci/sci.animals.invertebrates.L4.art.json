@@ -206,5 +206,9 @@
  "term.5": {
   "src": "media/img/sci.animals.invertebrates.L4/term.5.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.animals.invertebrates.L4/summary.webp",
+  "drawn": true
  }
 }

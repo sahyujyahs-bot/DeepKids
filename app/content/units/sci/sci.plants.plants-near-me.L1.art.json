@@ -74,5 +74,9 @@
  "8": {
   "src": "media/img/sci.plants.plants-near-me.L1/8.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.plants.plants-near-me.L1/summary.webp",
+  "drawn": true
  }
 }
