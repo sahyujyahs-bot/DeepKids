@@ -222,5 +222,9 @@
  "setup.p2.2": {
   "src": "media/img/sci.forces.flight.L4/setup.p2.2.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.forces.flight.L4/summary.webp",
+  "credit": "Jon Sullivan · Public domain · Wikimedia Commons"
  }
 }
