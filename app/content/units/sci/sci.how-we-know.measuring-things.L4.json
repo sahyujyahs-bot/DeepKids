@@ -187,7 +187,7 @@
     "A letter is weighed in grams at the post office, and a lorry in tonnes at a weighbridge. A tonne is 1,000 kilograms."
    ],
    "perspectives": [],
-   "one_view": "How balances work is agreed.",
+   "one_view": "There is only one view because anyone can check it: a level beam means the two sides match.",
    "art": "A two-pan balance with tomatoes on one pan and a one-kilogram iron weight on the other, the beam level, beside a digital kitchen scale showing 1000 g.",
    "context": "This card shows that a balance works by matching."
   },
@@ -346,7 +346,7 @@
   },
   {
    "term": "Units from nature",
-   "concept": "Since 2019, every unit is set by a constant of nature.",
+   "concept": "Since 2019, constants of nature set every standard.",
    "status": "defined",
    "definition": "Since 2019 every standard unit has been defined from a constant of nature. A constant of nature is a number that is found to be the same everywhere and at all times.",
    "description": "Units need a fixed starting point, and that point has changed. From 1889 the kilogram was a real object: a small cylinder of metal locked in a vault near Paris. Every country had a copy. India's is copy number 57, kept in New Delhi.\n\nThere was a weakness. Over a hundred years the cylinder and its copies drifted apart by about 50 millionths of a gram, and nobody could say which had changed. An object can be scratched, lose atoms or be lost.\n\nSo in 2019 the countries of the world agreed to define the kilogram from a fixed number of nature called the Planck constant. The metre was already tied to the speed of light, and the second to the caesium atom.\n\nNow any laboratory with the right equipment can make the units afresh.",

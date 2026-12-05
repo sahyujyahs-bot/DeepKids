@@ -338,7 +338,7 @@ So asking for 'the length of the coast' is not enough. You must also say how fin
 - **Benoit Mandelbrot, in 1967, in a paper titled 'How long is the coast of Britain?':** He showed that shapes like coasts keep their roughness however closely you look. He later named such shapes fractals and gave a number for how rough each one is.
 - **Surveyors and governments:** For law and planning one number is needed. So they agree on a map scale and a method, and state it. The number is then a fair answer to a clearly stated question.
 ### Units from nature · *defined*
-**In short:** Since 2019, every unit is set by a constant of nature.
+**In short:** Since 2019, constants of nature set every standard.
 
 **Definition:** Since 2019 every standard unit has been defined from a constant of nature. A constant of nature is a number that is found to be the same everywhere and at all times.
 
