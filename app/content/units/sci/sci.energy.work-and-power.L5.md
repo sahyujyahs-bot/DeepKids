@@ -1,7 +1,7 @@
 # Work and power: when a force does work, when it does none, and how fast the work gets done
 `sci.energy.work-and-power.L5`
 
-**Summary.** Hold a full water bottle straight out at arm's length for one minute. Your arm aches, and yet in science you have done no work on the bottle, so why is that? In this lesson you lift a one-kilogram bottle slowly, then quickly, and find that the gain is the same but the watts are not. You find out what scientists mean by work and how it differs from energy. Then you read the watts on the appliances at home and see what one unit on the electricity bill really is.
+**Summary.** Hold a full water bottle straight out at arm's length for one minute. Your arm aches, yet in science you have done no work on the bottle. In this lesson you lift a one-kilogram bottle slowly, then quickly: the bottle gets the same energy both times, but the quick lift takes more power, which is how fast work is done, measured in watts. You find out what scientists mean by work, and how it differs from energy. Then you read the watts on the appliances at home and see what one unit on the electricity bill really is.
 
 **Intro.** *Push hard against a wall for ten seconds. Now push a chair across the floor for ten seconds. Both made you try. In which one did you do work?* In everyday talk, both were work, and so is homework. In science the word is kept for one narrow thing: a force making something move. The chair moved, so you did work on the chair. The wall did not move, so you did none on the wall, however hard you pushed. That narrow meaning lets us count work as a number, and compare a child, a pump and a ceiling fan with the same ruler. Today you will measure your own work and how fast you can do it.
 
