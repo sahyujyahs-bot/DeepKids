@@ -22,10 +22,10 @@
  ],
  "explanations": [
   {
-   "concept": "A family is the group who take care of each other every day",
+   "concept": "A family is the people who care for each other every day.",
    "status": "idea",
    "definition": "A family is a group who take care of each other over a long time. It is the first group a child belongs to.",
-   "description": "Someone feeds you. Someone holds your hand on the road. Someone listens when you are sad. You do things for them too. The ones who do this for each other, day after day, are a family. Most children are born into a family or are brought into one very soon. Scientists who study people have no one fixed meaning for the word. They use it for the group who care for each other. Who is in your family?",
+   "description": "Start with your own day. Someone feeds you. Someone holds your hand on the road. Someone listens when you are sad.\n\nYou do things for them too. The ones who do this for each other, day after day, are a family. Most children are born into a family or are brought into one very soon.\n\nScientists who study people have no one fixed meaning for the word. They use it for the group who care for each other. Who is in your family?",
    "examples": [
     "A family can be two people. A family can be twenty.",
     "The person who packs your tiffin is caring for you. When you carry the plates, you are caring for them."
@@ -41,13 +41,14 @@
     }
    ],
    "art": "A circle of different hands, big and small, old and young, each holding the wrist of the next.",
-   "context": "This card says what a family is, in the plainest way, before we look at the many kinds."
+   "context": "This card says what a family is, in the plainest way, before we look at the many kinds.",
+   "term": "A family"
   },
   {
-   "concept": "Families come in many shapes, and every shape is a real family",
+   "concept": "Families come in many shapes, and every shape is a real family.",
    "status": "defined",
    "definition": "The shape of a family is who is in it. There are many shapes, and none is the correct one.",
-   "description": "Some children live with a mother and a father. Some live with one parent. Some live with grandparents, or with an aunt and uncle. In some families an older sister or brother looks after the little ones. Some children were adopted, which means a family chose them and brought them home. Some have a step-parent, who joined the family later. Some have two mothers or two fathers. Some live with many relatives in one big house. Each of these is a family, because in each one people care for each other.",
+   "description": "Now that we know what a family is, look at who can be in one.\n\nSome children live with a mother and a father. Some live with one parent. Some live with grandparents, or with an aunt and uncle. In some families an older sister or brother looks after the little ones.\n\nSome children were adopted, which means a family chose them and brought them home. Some have a step-parent, who joined the family later. Some have two mothers or two fathers. Some live with many relatives in one big house.\n\nEach of these is a family, because in each one people care for each other.",
    "examples": [
     "Meenu lives with her ammamma and her uncle. That is her family.",
     "A boy lives with his father during school days and his mother in the holidays. He has a family in two homes.",
@@ -56,13 +57,14 @@
    "perspectives": [],
    "one_view": "That children grow up well in many shapes of family is seen all over the world and is agreed.",
    "art": "Six small houses in a row, each with a different family at the door: one parent and a child, grandparents and two children, two mothers and a baby, a big joint family, an older sister with a small brother, a father with twins.",
-   "context": "This card shows the many shapes a family can have, so every child can find their own."
+   "context": "This card shows the many shapes a family can have, so every child can find their own.",
+   "term": "Shapes of family"
   },
   {
-   "concept": "A human child needs care for many years",
+   "concept": "A human child needs care for many years.",
    "status": "defined",
    "definition": "Human babies are born needing more help, for longer, than the babies of most other animals.",
-   "description": "A baby elephant, called a calf, stands up within about an hour of being born. A baby chick walks and pecks on the first day. Most children walk at about one year old and talk at about two. You still cannot cook your own food or cross a big road alone. One reason is that a human brain keeps growing for years after birth, and there is so much to learn. So for many years a child needs others. That is one reason people live in families. Being small and needing help is how every person begins.",
+   "description": "Why do people live in families at all? Look at how animals begin.\n\nA baby elephant, called a calf, stands up within about an hour of being born. A baby chick walks and pecks on the first day. Most children walk at about one year old and talk at about two.\n\nYou still cannot cook your own food or cross a big road alone. One reason is that a human brain keeps growing for years after birth, and there is so much to learn.\n\nSo for many years a child needs others. Being small and needing help is how every person begins.",
    "examples": [
     "A puppy opens her eyes at about two weeks. You could see on your first day, but you could not hold up your own head.",
     "Many children learn to tie a shoelace at about five to seven years old. It takes many more years to learn to earn a living."
@@ -70,13 +72,14 @@
    "perspectives": [],
    "one_view": "How slowly human children grow compared with other animals has been measured and is agreed.",
    "art": "A newborn calf standing on shaky legs beside their mother, next to a human baby of the same age lying on a mat and looking up.",
-   "context": "This card explains why human children need a family at all: we grow slowly."
+   "context": "This card explains why human children need a family at all: we grow slowly.",
+   "term": "Growing up slowly"
   },
   {
-   "concept": "A child is raised by many carers, not by one",
+   "concept": "A child is raised by many carers, not by one.",
    "status": "defined",
    "definition": "In people, a child is cared for by several carers, and not by the mother alone.",
-   "description": "Count the ones who have fed you, carried you or taught you. It might be a mother, a father, a grandparent, an older sister or brother, an aunt, an uncle, a neighbour or a teacher. Every child has different ones. No one person could do it all. A scientist named Sarah Hrdy studied how people and other apes raise their young. She found that in most communities studied, children are raised by many helpers and not by the mother alone. Fathers cook and comfort. Grandmothers and grandfathers feed and tell stories. Big children carry small ones. Caring is everyone's work.",
+   "description": "If a child needs care for so long, who gives it? Count the ones who have fed you, carried you or taught you.\n\nIt might be a mother, a father, a grandparent, an older sister or brother, an aunt, an uncle, a neighbour or a teacher. Every child has different ones. No one person could do it all.\n\nA scientist named Sarah Hrdy studied how people and other apes raise their young. She found that in most communities studied, children are raised by many helpers and not by the mother alone.\n\nFathers cook and comfort. Grandmothers and grandfathers feed and tell stories. Big children carry small ones. Caring is everyone's work.",
    "examples": [
     "A father who rocks a baby to sleep is doing family work. So is a brother who feeds the baby dal.",
     "A neighbour who keeps you till your mother comes home is one of your helpers."
@@ -96,13 +99,14 @@
     }
    ],
    "art": "A baby in the middle with five pairs of hands around: one feeding, one bathing, one rocking, one holding a picture book, one waving a rattle.",
-   "context": "This card shows that raising a child is shared by many carers of every age, women and men, girls and boys."
+   "context": "This card shows that raising a child is shared by many carers of every age, women and men, girls and boys.",
+   "term": "Many carers"
   },
   {
-   "concept": "Care goes both ways: I am cared for, and I care",
+   "concept": "Everyone in a family gives care and gets care, even the youngest.",
    "status": "defined",
    "definition": "In a family, every member gives care and gets care, the youngest too.",
-   "description": "You are small, and you still give. You fetch spectacles for someone who cannot find theirs. You make a baby or a friend laugh. You water the plant. You tell someone at home about your day, and they feel happy. You say 'I am sorry' after a fight. All of these are care. Grown-ups need care too. They get tired, sad and sick, like you. In a family the care goes round and round. Nobody only gives. Nobody only takes.",
+   "description": "We have seen many people care for a child. Now turn it round: you care too.\n\nYou are small, and you still give. You fetch spectacles for someone who cannot find theirs. You make a baby or a friend laugh. You water the plant. You tell someone at home about your day, and they feel happy. You say 'I am sorry' after a fight.\n\nAll of these are care. Grown-ups need care too. They get tired, sad and sick, like you.\n\nIn a family the care goes round and round. Nobody only gives. Nobody only takes.",
    "examples": [
     "A child who sits quietly beside a sick parent is caring for them.",
     "A grandmother teaches a boy to make chapati dough. Later he makes it for her."
@@ -110,13 +114,14 @@
    "perspectives": [],
    "one_view": "Children can check this for themselves on their own family map.",
    "art": "A small girl holding an umbrella over a tall grandfather, who is carrying her school bag.",
-   "context": "This card shows that even a six-year-old is a carer in the family, and not only someone who is cared for."
+   "context": "This card shows that even a six-year-old is a carer in the family, and not only someone who is cared for.",
+   "term": "Care goes both ways"
   },
   {
-   "concept": "Each person in a family has a word, and every language has its own words",
+   "concept": "Each family member has a word, and every language has its own words.",
    "status": "defined",
    "definition": "A kinship word is the word we use for a family member, such as 'mother' or 'older sister'.",
-   "description": "What do you call the person who looks after you like a mother? In Tamil, Malayalam, Kannada and Telugu, many children say Amma. In Marathi it is Aai. In Bengali and Hindi it is Ma. Father is Appa in Tamil and Kannada, and Achan in Malayalam. It is Nanna in Telugu, and Baba in Bengali and Marathi. In Hindi it is Papa or Pitaji, and in Assamese it is Deuta. The words are different. Each word points to the same kind of person: the one who cares for you.",
+   "description": "Everyone in a family has a name, and also a word for who they are to you. What do you call the person who looks after you like a mother?\n\nIn Tamil, Malayalam, Kannada and Telugu, many children say Amma. In Marathi it is Aai. In Bengali and Hindi it is Ma.\n\nFather is Appa in Tamil and Kannada, and Achan in Malayalam. It is Nanna in Telugu, and Baba in Bengali and Marathi. In Hindi it is Papa or Pitaji, and in Assamese it is Deuta.\n\nThe words are different. Each word points to the same kind of person: the one who cares for you.",
    "examples": [
     "Grandmother is Paatti in Tamil, Ajji in Kannada, Aaji in Marathi and Aita in Assamese.",
     "Grandfather is Thatha in Tamil, Ajja in Kannada and Ajoba in Marathi.",
@@ -125,17 +130,16 @@
    "perspectives": [],
    "one_view": "These are the everyday words of each language. Families may use others, and all are correct.",
    "art": "A mother figure in the centre with speech bubbles around her from children in different clothes: Amma, Aai, Ma.",
-   "context": "This card gives the words for mother, father and grandparents in several Indian languages."
+   "context": "This card gives the words for mother, father and grandparents in several Indian languages.",
+   "term": "Family words"
   },
   {
-   "concept": "Some languages have separate words for older and younger, and for the mother's side and the father's side",
+   "concept": "Some languages have a word that says who is older.",
    "status": "defined",
-   "definition": "Many Indian languages use different words for an older and a younger sister or brother, and for relatives on the mother's side and the father's side.",
-   "description": "In English, 'sister' is one word. In Tamil and Kannada, an older sister is Akka and a younger one is Thangai or Tangi. In Malayalam an older sister is Chechi. In Telugu a younger sister is Chelli. In Hindi, your mother's mother is Nani and your father's mother is Dadi. In Telugu they are Ammamma and Nanamma. English says 'grandmother' for both. Here is a funny one. 'Dada' means older brother in Bengali and Marathi. In Hindi, 'Dada' means your father's father.",
+   "definition": "Many Indian languages use different words for an older and a younger sister or brother.",
+   "description": "Some languages tell us more than English does about who is who.\n\nIn English, 'sister' is one word. In Tamil and Kannada, an older sister is Akka and a younger one is Thangai or Tangi. In Malayalam an older sister is Chechi. In Telugu a younger sister is Chelli.\n\nThe word itself tells you who is older. Try it at home: what do you call your older brother or sister, and what do they call you?",
    "examples": [
-    "Older brother: Anna in Tamil, Kannada and Telugu, Chettan in Malayalam, Bhaiya in Hindi.",
-    "Mother's brother is Mama in Tamil, Hindi, Marathi, Bengali and many more languages.",
-    "English uses 'aunt' for four people. Hindi has Mausi, Bua, Chachi and Mami."
+    "Older brother: Anna in Tamil, Kannada and Telugu, Chettan in Malayalam, Bhaiya in Hindi."
    ],
    "perspectives": [
     {
@@ -147,14 +151,30 @@
      "explanation": "They call an aunt by her name, or use one word for all their relatives. They feel the care matters more than the exact word."
     }
    ],
-   "art": "Two grandmothers on either side of a child, one labelled Nani and Ammamma, the other labelled Dadi and Nanamma, with the English word 'grandmother' under both.",
-   "context": "This card shows how languages sort family members in different ways, with words a child can try."
+   "art": "An older sister and a younger sister side by side, labelled Akka and Thangai, with the English word 'sister' under both.",
+   "context": "This card shows how languages tell an older from a younger sister or brother.",
+   "term": "Older and younger"
   },
   {
-   "concept": "What is the same in every family, and what is different",
+   "concept": "Some languages have one word for the mother's side and another for the father's.",
+   "status": "defined",
+   "definition": "Many Indian languages use different words for relatives on the mother's side and the father's side.",
+   "description": "The same sorting works for grandparents, uncles and aunts.\n\nIn Hindi, your mother's mother is Nani and your father's mother is Dadi. In Telugu they are Ammamma and Nanamma. English says 'grandmother' for both.\n\nHere is a funny one. 'Dada' means older brother in Bengali and Marathi. In Hindi, 'Dada' means your father's father.\n\nSo a word can mean different people in different languages. That is why it helps to ask each family what they call each other.",
+   "examples": [
+    "Mother's brother is Mama in Tamil, Hindi, Marathi, Bengali and many more languages.",
+    "English uses 'aunt' for four people. Hindi has Mausi, Bua, Chachi and Mami."
+   ],
+   "perspectives": [],
+   "art": "Two grandmothers on either side of a child, one labelled Nani and Ammamma, the other labelled Dadi and Nanamma, with the English word 'grandmother' under both.",
+   "context": "This card shows how languages tell the mother's side from the father's side, with words a child can try.",
+   "one_view": "These are the everyday words of each language. Families may use others, and all are correct.",
+   "term": "Mother's side, father's side"
+  },
+  {
+   "concept": "All families care and eat and sleep. What they do each day can be very different.",
    "status": "defined",
    "definition": "All families feed, shelter, teach and care. Families differ in size, food, language, customs and rules.",
-   "description": "Every family eats. Every family sleeps under some roof. Families everywhere teach their children, and families everywhere have fights and make up. These are the same. But one family eats idli and another eats poha. One is two people and another is fifteen. Even the rules differ. Among the Khasi people of Meghalaya, the family name comes from the mother, and the youngest daughter keeps the family home. In the past, the Nair families of Kerala also traced their family through the mother. In many other parts of India, the name comes from the father. Different does not mean wrong.",
+   "description": "After all these words, ask what every family shares, and what makes each one its own.\n\nEvery family eats. Every family sleeps under some roof. Families everywhere teach their children, and families everywhere have fights and make up. These are the same.\n\nBut one family eats idli and another eats poha. One is two people and another is fifteen. Even the rules differ.\n\nAmong the Khasi people of Meghalaya, the family name comes from the mother, and the youngest daughter keeps the family home. In the past, the Nair families of Kerala also traced their family through the mother. In many other parts of India, the name comes from the father.\n\nDifferent does not mean wrong.",
    "examples": [
     "In one home shoes stay outside the door. In another they stay on a rack inside.",
     "One family talks all through dinner. Another eats quietly and talks after."
@@ -162,13 +182,14 @@
    "perspectives": [],
    "one_view": "These are things a child can see by visiting a friend's home.",
    "art": "Two homes side by side at dinner time: a family of three eating idli at a table, and a family of ten eating rice and fish on the floor, both with someone serving and someone laughing.",
-   "context": "This card helps a child sort what all families share from what makes each family its own."
+   "context": "This card helps a child sort what all families share from what makes each family its own.",
+   "term": "Same and different"
   },
   {
-   "concept": "A family is made by caring, and not only by birth",
+   "concept": "A person can be family by birth, by choosing, or by years of care.",
    "status": "defined",
    "definition": "A person can be family through birth, through adoption, through marriage, or through years of care.",
-   "description": "Some family members are joined to you by birth. Others are joined by choosing. An adopted child and their parents are fully a family. A step-brother is a brother. A foster family cares for a child for a time. And some people become family slowly. A neighbour you call Paatti. A teacher who looks out for you. Your mother's best friend, whom you call aunty. Nobody is born into these. They are grown, by caring again and again.",
+   "description": "So far, the people we named were joined to us by birth. But that is not the only way.\n\nSome family members are joined to you by birth. Others are joined by choosing. An adopted child and their parents are fully a family. A step-brother is a brother. A foster family cares for a child for a time.\n\nAnd some people become family slowly. A neighbour you call Paatti. A teacher who looks out for you. Your mother's best friend, whom you call aunty.\n\nNobody is born into these. They are grown, by caring again and again.",
    "examples": [
     "A koel lays her egg in a crow's nest. The crow parents feed the koel chick along with their own.",
     "Many children call a kind neighbour Akka, Didi or Chechi, though she is not their sister by birth."
@@ -176,13 +197,14 @@
    "perspectives": [],
    "one_view": "That adopted, step and foster families are real families is agreed by those who study children.",
    "art": "A neighbour grandmother at her doorway handing a plate of murukku to a child from the next house, both smiling.",
-   "context": "This card shows that family can be chosen and grown, and not only given at birth."
+   "context": "This card shows that family can be chosen and grown, and not only given at birth.",
+   "term": "Family by caring"
   },
   {
-   "concept": "An animal or a plant at home can be family too",
+   "concept": "A pet or a plant you look after can feel like family.",
    "status": "idea",
    "definition": "Many people count the animals and plants they live with and care for as part of the family.",
-   "description": "Do you have a dog, a cat, a cow or a goat at home? You feed them. They wait for you. Many dogs seem to know the sound of each person's steps. When a dog and their person look into each other's eyes, both have more of a body chemical linked to feeling close. Scientists in Japan measured this in 2015. A plant can be cared for too. You water the tulsi or the curry leaf plant each day, and the plant gives leaves, shade and scent. Is the dog family? Is the plant? Families answer this differently.",
+   "description": "If family can be chosen, can it include a pet or a plant? Do you have a dog, a cat, a cow or a goat at home?\n\nYou feed them. They wait for you. Many dogs seem to know the sound of each person's steps.\n\nWhen a dog and their person look into each other's eyes, both have more of a body chemical linked to feeling close. Scientists in Japan measured this in 2015.\n\nA plant can be cared for too. You water the tulsi or the curry leaf plant each day, and the plant gives leaves, shade and scent.\n\nIs the dog family? Is the plant? Families answer this differently.",
    "examples": [
     "A cow who has lived with a family for ten years is called by her own name.",
     "A street dog fed by a whole lane belongs to the lane's family."
@@ -198,13 +220,14 @@
     }
    ],
    "art": "A family sitting on a doorstep in the evening: a child leaning on a brown dog, a cat on the wall, and a tulsi plant in a pot beside them.",
-   "context": "This card asks if family stops at people, and lets the child decide."
+   "context": "This card asks if family stops at people, and lets the child decide.",
+   "term": "Pets and plants"
   },
   {
-   "concept": "Other animals have families too",
+   "concept": "Many animals live in families too.",
    "status": "defined",
    "definition": "Many animals live in groups who feed, guard and teach their young together.",
-   "description": "An elephant family is led by the oldest female, often a grandmother. She remembers where the water is in a dry year. The aunts and big sisters help to guard every calf. A hornbill mother seals herself inside a tree hollow with her eggs. The father brings her food through a small slit, many times a day, for weeks. In a pack of dholes, the wild dogs of Indian forests, the grown-ups bring food back for all the pups. People are animals, and our way of living in families is one of many.",
+   "description": "We asked if animals can join our family. Now look at the families animals make for themselves.\n\nAn elephant family is led by the oldest female, often a grandmother. She remembers where the water is in a dry year. The aunts and big sisters help to guard every calf.\n\nA hornbill mother seals herself inside a tree hollow with her eggs. The father brings her food through a small slit, many times a day, for weeks.\n\nIn a pack of dholes, the wild dogs of Indian forests, the grown-ups bring food back for all the pups.\n\nPeople are animals, and our way of living in families is one of many.",
    "examples": [
     "A father emperor penguin holds the egg on his feet for about two months in the freezing cold.",
     "A mother hen calls her chicks to food and spreads her wings over them in the rain."
@@ -212,13 +235,14 @@
    "perspectives": [],
    "one_view": "These family lives of animals have been watched for many years by field scientists and are agreed.",
    "art": "An elephant herd walking in a line with a calf in the middle, an old female in front, and a hornbill passing a fruit into a slit in a tree trunk above them.",
-   "context": "This card shows that families are found among many animals, and not only among people."
+   "context": "This card shows that families are found among many animals, and not only among people.",
+   "term": "Animal families"
   },
   {
-   "concept": "Families change, and they go on",
+   "concept": "Families change as people are born, grow up, move away and die, and they go on.",
    "status": "defined",
    "definition": "A family does not stay the same. Members are born, grow up, move away, join and die.",
-   "description": "A baby is born, and now you are an older sister or brother. An aunt gets married and moves to another town. A new person joins through marriage. A grandparent grows very old and dies. Parents may begin to live apart. Each change can bring big feelings, happy or sad. A family is still a family after a change. A person who is far away or who has died is still part of your family's story. You can still say their name and remember what they did for you.",
+   "description": "Every family we have met so far is changing as we speak.\n\nA baby is born, and now you are an older sister or brother. An aunt gets married and moves to another town. A new person joins through marriage. A grandparent grows very old and dies. Parents may begin to live apart.\n\nEach change can bring big feelings, happy or sad. A family is still a family after a change.\n\nA person who is far away or who has died is still part of your family's story. You can still say their name and remember what they did for you.",
    "examples": [
     "A father works in another country and calls every Sunday. He is in the family.",
     "A child cooks with a grandmother's old ladle. She has died, and her care is still in the kitchen."
@@ -226,13 +250,14 @@
    "perspectives": [],
    "one_view": "Every family goes through changes like these, and a child can see it in their own.",
    "art": "The same family doorway drawn three times over the years: first with a baby, then with a schoolchild and a new aunt, then with a framed photo of a grandfather on the wall.",
-   "context": "This card helps a child understand that changes in a family are part of every family's life."
+   "context": "This card helps a child understand that changes in a family are part of every family's life.",
+   "term": "Families change"
   },
   {
-   "concept": "I belong to bigger families too",
+   "concept": "You belong to bigger families too: street, school, country and all living beings.",
    "status": "defined",
    "definition": "A person belongs to many groups at once: a home, a street, a school, a town, a country, and all living beings.",
-   "description": "Your home family is your first group. Around it are bigger ones. Your street, where neighbours know you. Your school, where teachers and friends care for you. Your town or village. India. Then all the people on Earth. Scientists have found that all people alive today are relatives, with the same ancestors very long ago. And they have found that all living beings are relatives too, from a banyan tree to a crow to you. How far does your family go? You decide where to draw the line.",
+   "description": "Last, step back from the home and ask how far a family can reach. Your home family is your first group. Around it are bigger ones.\n\nYour street, where neighbours know you. Your school, where teachers and friends care for you. Your town or village. India. Then all the people on Earth.\n\nScientists have found that all people alive today are relatives, with the same ancestors very long ago. And they have found that all living beings are relatives too, from a banyan tree to a crow to you.\n\nHow far does your family go? You decide where to draw the line.",
    "examples": [
     "When the street floods, neighbours share food and help each other, like one family.",
     "You and a mango tree share ancestors who lived a very, very long time ago."
@@ -248,7 +273,8 @@
     }
    ],
    "art": "Rings like a ripple in a pond: a child at the centre, then a home, a street, a school, a map of India, the Earth, and a ring of animals and trees.",
-   "context": "This card widens the idea of family from the home to all living beings, and leaves the child to think how far it goes."
+   "context": "This card widens the idea of family from the home to all living beings, and leaves the child to think how far it goes.",
+   "term": "Bigger families"
   }
  ],
  "agreed": [

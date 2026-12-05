@@ -46,94 +46,212 @@
 - **Fungus**: A living being such as a mushroom or a mould, which grows in thin threads in soil or on wood. *e.g.* White fungus threads in the soil under a tree, like very fine cotton.
 
 ## Explanations
-### A family is the group who take care of each other every day · *idea*
+### A family · *idea*
+**In short:** A family is the people who care for each other every day.
+
 **Definition:** A family is a group who take care of each other over a long time. It is the first group a child belongs to.
 
-Someone feeds you. Someone holds your hand on the road. Someone listens when you are sad. You do things for them too. The ones who do this for each other, day after day, are a family. Most children are born into a family or are brought into one very soon. Scientists who study people have no one fixed meaning for the word. They use it for the group who care for each other. Who is in your family?
+Start with your own day. Someone feeds you. Someone holds your hand on the road. Someone listens when you are sad.
+
+You do things for them too. The ones who do this for each other, day after day, are a family. Most children are born into a family or are brought into one very soon.
+
+Scientists who study people have no one fixed meaning for the word. They use it for the group who care for each other. Who is in your family?
 - e.g. A family can be two people. A family can be twenty.
 - e.g. The person who packs your tiffin is caring for you. When you carry the plates, you are caring for them.
 - **The Census of India, which counts everyone in the country:** It counts households. A household is the people who live in one home and eat from one kitchen. This is easy to count, but it leaves out a grandmother in the village or a father working in another city.
 - **Children who are asked who their family is:** They name the ones they love and the ones who look after them. That often includes a pet, a neighbour or a friend.
-### Families come in many shapes, and every shape is a real family · *defined*
+### Shapes of family · *defined*
+**In short:** Families come in many shapes, and every shape is a real family.
+
 **Definition:** The shape of a family is who is in it. There are many shapes, and none is the correct one.
 
-Some children live with a mother and a father. Some live with one parent. Some live with grandparents, or with an aunt and uncle. In some families an older sister or brother looks after the little ones. Some children were adopted, which means a family chose them and brought them home. Some have a step-parent, who joined the family later. Some have two mothers or two fathers. Some live with many relatives in one big house. Each of these is a family, because in each one people care for each other.
+Now that we know what a family is, look at who can be in one.
+
+Some children live with a mother and a father. Some live with one parent. Some live with grandparents, or with an aunt and uncle. In some families an older sister or brother looks after the little ones.
+
+Some children were adopted, which means a family chose them and brought them home. Some have a step-parent, who joined the family later. Some have two mothers or two fathers. Some live with many relatives in one big house.
+
+Each of these is a family, because in each one people care for each other.
 - e.g. Meenu lives with her ammamma and her uncle. That is her family.
 - e.g. A boy lives with his father during school days and his mother in the holidays. He has a family in two homes.
 - e.g. Some children live in a children's home, where grown-ups and other children are their family.
-### A human child needs care for many years · *defined*
+### Growing up slowly · *defined*
+**In short:** A human child needs care for many years.
+
 **Definition:** Human babies are born needing more help, for longer, than the babies of most other animals.
 
-A baby elephant, called a calf, stands up within about an hour of being born. A baby chick walks and pecks on the first day. Most children walk at about one year old and talk at about two. You still cannot cook your own food or cross a big road alone. One reason is that a human brain keeps growing for years after birth, and there is so much to learn. So for many years a child needs others. That is one reason people live in families. Being small and needing help is how every person begins.
+Why do people live in families at all? Look at how animals begin.
+
+A baby elephant, called a calf, stands up within about an hour of being born. A baby chick walks and pecks on the first day. Most children walk at about one year old and talk at about two.
+
+You still cannot cook your own food or cross a big road alone. One reason is that a human brain keeps growing for years after birth, and there is so much to learn.
+
+So for many years a child needs others. Being small and needing help is how every person begins.
 - e.g. A puppy opens her eyes at about two weeks. You could see on your first day, but you could not hold up your own head.
 - e.g. Many children learn to tie a shoelace at about five to seven years old. It takes many more years to learn to earn a living.
-### A child is raised by many carers, not by one · *defined*
+### Many carers · *defined*
+**In short:** A child is raised by many carers, not by one.
+
 **Definition:** In people, a child is cared for by several carers, and not by the mother alone.
 
-Count the ones who have fed you, carried you or taught you. It might be a mother, a father, a grandparent, an older sister or brother, an aunt, an uncle, a neighbour or a teacher. Every child has different ones. No one person could do it all. A scientist named Sarah Hrdy studied how people and other apes raise their young. She found that in most communities studied, children are raised by many helpers and not by the mother alone. Fathers cook and comfort. Grandmothers and grandfathers feed and tell stories. Big children carry small ones. Caring is everyone's work.
+If a child needs care for so long, who gives it? Count the ones who have fed you, carried you or taught you.
+
+It might be a mother, a father, a grandparent, an older sister or brother, an aunt, an uncle, a neighbour or a teacher. Every child has different ones. No one person could do it all.
+
+A scientist named Sarah Hrdy studied how people and other apes raise their young. She found that in most communities studied, children are raised by many helpers and not by the mother alone.
+
+Fathers cook and comfort. Grandmothers and grandfathers feed and tell stories. Big children carry small ones. Caring is everyone's work.
 - e.g. A father who rocks a baby to sleep is doing family work. So is a brother who feeds the baby dal.
 - e.g. A neighbour who keeps you till your mother comes home is one of your helpers.
 - **Sarah Blaffer Hrdy, a scientist who studies people and other apes, in 2009:** She argues that a human mother has always needed help to raise a child. She also argues that children with many carers learn to understand many kinds of people.
 - **Kristen Hawkes, who lived with the Hadza people of Tanzania in the 1980s and 1990s:** She saw grandmothers digging up roots every day to feed their grandchildren. She thinks grandmothers are one reason people live so long.
 - **Older textbooks on the human family:** They said the usual family is a mother who cares and a father who brings food. Many scientists now think this is only one of many ways.
-### Care goes both ways: I am cared for, and I care · *defined*
+### Care goes both ways · *defined*
+**In short:** Everyone in a family gives care and gets care, even the youngest.
+
 **Definition:** In a family, every member gives care and gets care, the youngest too.
 
-You are small, and you still give. You fetch spectacles for someone who cannot find theirs. You make a baby or a friend laugh. You water the plant. You tell someone at home about your day, and they feel happy. You say 'I am sorry' after a fight. All of these are care. Grown-ups need care too. They get tired, sad and sick, like you. In a family the care goes round and round. Nobody only gives. Nobody only takes.
+We have seen many people care for a child. Now turn it round: you care too.
+
+You are small, and you still give. You fetch spectacles for someone who cannot find theirs. You make a baby or a friend laugh. You water the plant. You tell someone at home about your day, and they feel happy. You say 'I am sorry' after a fight.
+
+All of these are care. Grown-ups need care too. They get tired, sad and sick, like you.
+
+In a family the care goes round and round. Nobody only gives. Nobody only takes.
 - e.g. A child who sits quietly beside a sick parent is caring for them.
 - e.g. A grandmother teaches a boy to make chapati dough. Later he makes it for her.
-### Each person in a family has a word, and every language has its own words · *defined*
+### Family words · *defined*
+**In short:** Each family member has a word, and every language has its own words.
+
 **Definition:** A kinship word is the word we use for a family member, such as 'mother' or 'older sister'.
 
-What do you call the person who looks after you like a mother? In Tamil, Malayalam, Kannada and Telugu, many children say Amma. In Marathi it is Aai. In Bengali and Hindi it is Ma. Father is Appa in Tamil and Kannada, and Achan in Malayalam. It is Nanna in Telugu, and Baba in Bengali and Marathi. In Hindi it is Papa or Pitaji, and in Assamese it is Deuta. The words are different. Each word points to the same kind of person: the one who cares for you.
+Everyone in a family has a name, and also a word for who they are to you. What do you call the person who looks after you like a mother?
+
+In Tamil, Malayalam, Kannada and Telugu, many children say Amma. In Marathi it is Aai. In Bengali and Hindi it is Ma.
+
+Father is Appa in Tamil and Kannada, and Achan in Malayalam. It is Nanna in Telugu, and Baba in Bengali and Marathi. In Hindi it is Papa or Pitaji, and in Assamese it is Deuta.
+
+The words are different. Each word points to the same kind of person: the one who cares for you.
 - e.g. Grandmother is Paatti in Tamil, Ajji in Kannada, Aaji in Marathi and Aita in Assamese.
 - e.g. Grandfather is Thatha in Tamil, Ajja in Kannada and Ajoba in Marathi.
 - e.g. Families who speak the same language may still use different words. Ask at home.
-### Some languages have separate words for older and younger, and for the mother's side and the father's side · *defined*
-**Definition:** Many Indian languages use different words for an older and a younger sister or brother, and for relatives on the mother's side and the father's side.
+### Older and younger · *defined*
+**In short:** Some languages have a word that says who is older.
 
-In English, 'sister' is one word. In Tamil and Kannada, an older sister is Akka and a younger one is Thangai or Tangi. In Malayalam an older sister is Chechi. In Telugu a younger sister is Chelli. In Hindi, your mother's mother is Nani and your father's mother is Dadi. In Telugu they are Ammamma and Nanamma. English says 'grandmother' for both. Here is a funny one. 'Dada' means older brother in Bengali and Marathi. In Hindi, 'Dada' means your father's father.
+**Definition:** Many Indian languages use different words for an older and a younger sister or brother.
+
+Some languages tell us more than English does about who is who.
+
+In English, 'sister' is one word. In Tamil and Kannada, an older sister is Akka and a younger one is Thangai or Tangi. In Malayalam an older sister is Chechi. In Telugu a younger sister is Chelli.
+
+The word itself tells you who is older. Try it at home: what do you call your older brother or sister, and what do they call you?
 - e.g. Older brother: Anna in Tamil, Kannada and Telugu, Chettan in Malayalam, Bhaiya in Hindi.
-- e.g. Mother's brother is Mama in Tamil, Hindi, Marathi, Bengali and many more languages.
-- e.g. English uses 'aunt' for four people. Hindi has Mausi, Bua, Chachi and Mami.
 - **Some linguists, who study how languages work:** Some linguists think a language has more words for what its speakers need to tell apart. Many words for older and younger relatives, and for each side of the family, may show that these matter in daily life. Other linguists say words alone cannot prove how people feel.
 - **Families who use one warm word for everyone:** They call an aunt by her name, or use one word for all their relatives. They feel the care matters more than the exact word.
-### What is the same in every family, and what is different · *defined*
+### Mother's side, father's side · *defined*
+**In short:** Some languages have one word for the mother's side and another for the father's.
+
+**Definition:** Many Indian languages use different words for relatives on the mother's side and the father's side.
+
+The same sorting works for grandparents, uncles and aunts.
+
+In Hindi, your mother's mother is Nani and your father's mother is Dadi. In Telugu they are Ammamma and Nanamma. English says 'grandmother' for both.
+
+Here is a funny one. 'Dada' means older brother in Bengali and Marathi. In Hindi, 'Dada' means your father's father.
+
+So a word can mean different people in different languages. That is why it helps to ask each family what they call each other.
+- e.g. Mother's brother is Mama in Tamil, Hindi, Marathi, Bengali and many more languages.
+- e.g. English uses 'aunt' for four people. Hindi has Mausi, Bua, Chachi and Mami.
+### Same and different · *defined*
+**In short:** All families care and eat and sleep. What they do each day can be very different.
+
 **Definition:** All families feed, shelter, teach and care. Families differ in size, food, language, customs and rules.
 
-Every family eats. Every family sleeps under some roof. Families everywhere teach their children, and families everywhere have fights and make up. These are the same. But one family eats idli and another eats poha. One is two people and another is fifteen. Even the rules differ. Among the Khasi people of Meghalaya, the family name comes from the mother, and the youngest daughter keeps the family home. In the past, the Nair families of Kerala also traced their family through the mother. In many other parts of India, the name comes from the father. Different does not mean wrong.
+After all these words, ask what every family shares, and what makes each one its own.
+
+Every family eats. Every family sleeps under some roof. Families everywhere teach their children, and families everywhere have fights and make up. These are the same.
+
+But one family eats idli and another eats poha. One is two people and another is fifteen. Even the rules differ.
+
+Among the Khasi people of Meghalaya, the family name comes from the mother, and the youngest daughter keeps the family home. In the past, the Nair families of Kerala also traced their family through the mother. In many other parts of India, the name comes from the father.
+
+Different does not mean wrong.
 - e.g. In one home shoes stay outside the door. In another they stay on a rack inside.
 - e.g. One family talks all through dinner. Another eats quietly and talks after.
-### A family is made by caring, and not only by birth · *defined*
+### Family by caring · *defined*
+**In short:** A person can be family by birth, by choosing, or by years of care.
+
 **Definition:** A person can be family through birth, through adoption, through marriage, or through years of care.
 
-Some family members are joined to you by birth. Others are joined by choosing. An adopted child and their parents are fully a family. A step-brother is a brother. A foster family cares for a child for a time. And some people become family slowly. A neighbour you call Paatti. A teacher who looks out for you. Your mother's best friend, whom you call aunty. Nobody is born into these. They are grown, by caring again and again.
+So far, the people we named were joined to us by birth. But that is not the only way.
+
+Some family members are joined to you by birth. Others are joined by choosing. An adopted child and their parents are fully a family. A step-brother is a brother. A foster family cares for a child for a time.
+
+And some people become family slowly. A neighbour you call Paatti. A teacher who looks out for you. Your mother's best friend, whom you call aunty.
+
+Nobody is born into these. They are grown, by caring again and again.
 - e.g. A koel lays her egg in a crow's nest. The crow parents feed the koel chick along with their own.
 - e.g. Many children call a kind neighbour Akka, Didi or Chechi, though she is not their sister by birth.
-### An animal or a plant at home can be family too · *idea*
+### Pets and plants · *idea*
+**In short:** A pet or a plant you look after can feel like family.
+
 **Definition:** Many people count the animals and plants they live with and care for as part of the family.
 
-Do you have a dog, a cat, a cow or a goat at home? You feed them. They wait for you. Many dogs seem to know the sound of each person's steps. When a dog and their person look into each other's eyes, both have more of a body chemical linked to feeling close. Scientists in Japan measured this in 2015. A plant can be cared for too. You water the tulsi or the curry leaf plant each day, and the plant gives leaves, shade and scent. Is the dog family? Is the plant? Families answer this differently.
+If family can be chosen, can it include a pet or a plant? Do you have a dog, a cat, a cow or a goat at home?
+
+You feed them. They wait for you. Many dogs seem to know the sound of each person's steps.
+
+When a dog and their person look into each other's eyes, both have more of a body chemical linked to feeling close. Scientists in Japan measured this in 2015.
+
+A plant can be cared for too. You water the tulsi or the curry leaf plant each day, and the plant gives leaves, shade and scent.
+
+Is the dog family? Is the plant? Families answer this differently.
 - e.g. A cow who has lived with a family for ten years is called by her own name.
 - e.g. A street dog fed by a whole lane belongs to the lane's family.
 - **Many families in India and across the world:** The dog, the cow or the cat is one of us. They are named, fed first, and wept for when they die.
 - **Some people, and many official forms:** Family means people only. Animals are loved, but the word is kept for humans.
-### Other animals have families too · *defined*
+### Animal families · *defined*
+**In short:** Many animals live in families too.
+
 **Definition:** Many animals live in groups who feed, guard and teach their young together.
 
-An elephant family is led by the oldest female, often a grandmother. She remembers where the water is in a dry year. The aunts and big sisters help to guard every calf. A hornbill mother seals herself inside a tree hollow with her eggs. The father brings her food through a small slit, many times a day, for weeks. In a pack of dholes, the wild dogs of Indian forests, the grown-ups bring food back for all the pups. People are animals, and our way of living in families is one of many.
+We asked if animals can join our family. Now look at the families animals make for themselves.
+
+An elephant family is led by the oldest female, often a grandmother. She remembers where the water is in a dry year. The aunts and big sisters help to guard every calf.
+
+A hornbill mother seals herself inside a tree hollow with her eggs. The father brings her food through a small slit, many times a day, for weeks.
+
+In a pack of dholes, the wild dogs of Indian forests, the grown-ups bring food back for all the pups.
+
+People are animals, and our way of living in families is one of many.
 - e.g. A father emperor penguin holds the egg on his feet for about two months in the freezing cold.
 - e.g. A mother hen calls her chicks to food and spreads her wings over them in the rain.
-### Families change, and they go on · *defined*
+### Families change · *defined*
+**In short:** Families change as people are born, grow up, move away and die, and they go on.
+
 **Definition:** A family does not stay the same. Members are born, grow up, move away, join and die.
 
-A baby is born, and now you are an older sister or brother. An aunt gets married and moves to another town. A new person joins through marriage. A grandparent grows very old and dies. Parents may begin to live apart. Each change can bring big feelings, happy or sad. A family is still a family after a change. A person who is far away or who has died is still part of your family's story. You can still say their name and remember what they did for you.
+Every family we have met so far is changing as we speak.
+
+A baby is born, and now you are an older sister or brother. An aunt gets married and moves to another town. A new person joins through marriage. A grandparent grows very old and dies. Parents may begin to live apart.
+
+Each change can bring big feelings, happy or sad. A family is still a family after a change.
+
+A person who is far away or who has died is still part of your family's story. You can still say their name and remember what they did for you.
 - e.g. A father works in another country and calls every Sunday. He is in the family.
 - e.g. A child cooks with a grandmother's old ladle. She has died, and her care is still in the kitchen.
-### I belong to bigger families too · *defined*
+### Bigger families · *defined*
+**In short:** You belong to bigger families too: street, school, country and all living beings.
+
 **Definition:** A person belongs to many groups at once: a home, a street, a school, a town, a country, and all living beings.
 
-Your home family is your first group. Around it are bigger ones. Your street, where neighbours know you. Your school, where teachers and friends care for you. Your town or village. India. Then all the people on Earth. Scientists have found that all people alive today are relatives, with the same ancestors very long ago. And they have found that all living beings are relatives too, from a banyan tree to a crow to you. How far does your family go? You decide where to draw the line.
+Last, step back from the home and ask how far a family can reach. Your home family is your first group. Around it are bigger ones.
+
+Your street, where neighbours know you. Your school, where teachers and friends care for you. Your town or village. India. Then all the people on Earth.
+
+Scientists have found that all people alive today are relatives, with the same ancestors very long ago. And they have found that all living beings are relatives too, from a banyan tree to a crow to you.
+
+How far does your family go? You decide where to draw the line.
 - e.g. When the street floods, neighbours share food and help each other, like one family.
 - e.g. You and a mango tree share ancestors who lived a very, very long time ago.
 - **Kaniyan Pungundranar, a Tamil poet, in Purananuru poem 192, about 2,000 years ago:** He wrote that every town is his town, and everyone is his kin.
