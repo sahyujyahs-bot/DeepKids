@@ -22,10 +22,11 @@
  ],
  "explanations": [
   {
-   "concept": "People get around in many ways",
+   "term": "Ways of travelling",
+   "concept": "Transport is any way of carrying people or things from place to place.",
    "status": "defined",
    "definition": "Transport means any way of carrying people or things from one place to another.",
-   "description": "You get around every day. You walk to the door. You may ride on a cycle, in an auto, on a bus or on a train. In some places people travel by boat, and in some by bullock cart. Lorries carry things, such as rice, bricks and milk. All of these are kinds of transport. Walking is the oldest kind. Every other trip still begins and ends with a walk.",
+   "description": "Start with your own day. You walk to the door, and then perhaps ride a cycle, an auto, a bus or a train.\n\nLook at how many ways there are. Some places have boats, and some have bullock carts. Lorries carry things, such as rice, bricks and milk.\n\nAll of these are kinds of transport. Walking is the oldest kind. Every other trip still begins and ends with a walk.",
    "examples": [
     "In Chennai and Mumbai, local trains carry people to work and school all day.",
     "In Kochi, a ferry carries people across the water between Fort Kochi and Vypin.",
@@ -39,10 +40,11 @@
    "context": "This card names the ways people and things travel, and gives the word transport."
   },
   {
-   "concept": "Each way of travelling suits a different job",
+   "term": "Choosing how to go",
+   "concept": "No one kind of transport is best for every trip.",
    "status": "defined",
    "definition": "The best transport for a trip depends on three things. One is how far the trip is. Another is how many people or things must go. The last is whether the way is land or water.",
-   "description": "A child walks one kilometre in about 15 to 20 minutes. That suits a short trip and costs nothing. A cycle goes about three times as fast with the same legs. A city bus carries about 50 people at once. A local train carries more than a thousand. A lorry carries heavy loads that no person could lift. A boat suits a place where the water is the road. A bullock cart suits a narrow field track. No one kind is the best for every trip.",
+   "description": "Now that we know the ways, how do we choose? The answer depends on the trip.\n\nPicture a walk of one kilometre. A child takes about 15 to 20 minutes. That suits a short trip and costs nothing. A cycle goes about three times as fast with the same legs.\n\nNow think of many people. A city bus carries about 50 people at once. A local train carries more than a thousand. A lorry carries heavy loads that no person could lift.\n\nA boat suits a place where the water is the road. A bullock cart suits a narrow field track. Each does its own job well.",
    "examples": [
     "For a trip to a shop 200 metres away, walking is quicker than waiting for a bus.",
     "One bus with 50 people takes about the road space of three cars.",
@@ -67,10 +69,11 @@
    "context": "This card shows that each kind of transport is good for some trips and poor for others."
   },
   {
-   "concept": "Something must push or pull every traveller",
+   "term": "Force: a push or a pull",
+   "concept": "Nothing moves until something pushes or pulls it.",
    "status": "defined",
    "definition": "Nothing starts to move by itself. A push or a pull, called a force, is needed.",
-   "description": "When you walk, your leg muscles push on the ground. On a cycle, your legs push the pedals. A bullock cart moves because two bullocks pull, using their own muscles. A bus, an auto and a lorry have an engine. An engine burns fuel, such as diesel or gas, and turns the wheels. Some trains and autos use electricity in place of fuel. A sailing boat is pushed by the wind. Your muscles need fuel too. Their fuel is your food.",
+   "description": "Next, what makes each of these go? Feel it first. When you walk, your leg muscles push on the ground. On a cycle, your legs push the pedals.\n\nThat push or pull is called a force, and every traveller needs one. A bullock cart moves because two bullocks pull, using their own muscles. A sailing boat is pushed by the wind.\n\nA bus, an auto and a lorry have an engine. An engine burns fuel, such as diesel or gas, and turns the wheels. Some trains and autos use electricity in place of fuel.\n\nYour muscles need fuel too. Their fuel is your food.",
    "examples": [
     "Stop pedalling a cycle on flat ground, and the cycle slows down and stops.",
     "An engine that burns fuel gives out smoke. Legs and cycles give out none.",
@@ -83,10 +86,11 @@
    "context": "This card asks what makes each kind of transport go, and gives the word force."
   },
   {
-   "concept": "A road is shared by many kinds of movers",
+   "term": "Traffic and vehicles",
+   "concept": "A road is shared by walkers, animals and vehicles.",
    "status": "defined",
    "definition": "Traffic means all the people, animals and vehicles moving along a road. A vehicle is a thing made to carry people or loads, such as a cycle, a bus or a lorry.",
-   "description": "Look at one Indian road for one minute. You may see walkers, cycles, scooters, autos, cars, buses, lorries, a cart, a cow and a dog. They are big and small, fast and slow, and they all use the same strip of ground. Many roads have a raised path at the side for walkers, called a footpath. In India, vehicles keep to the left side of the road. A very large number of people in India make their daily trips on foot or by cycle. The road is theirs as much as anyone's.",
+   "description": "Now put all these travellers on one road. Look at an Indian road for one minute. You may see walkers, cycles, scooters, autos, cars, buses, lorries, a cart, a cow and a dog.\n\nThey are big and small, fast and slow, and they all use the same strip of ground. Many roads have a raised path at the side for walkers, called a footpath.\n\nIn India, vehicles keep to the left side of the road. A very large number of people in India make their daily trips on foot or by cycle. The road is theirs as much as anyone's.",
    "examples": [
     "A person who walks is called a pedestrian.",
     "A cycle track is a lane kept only for cycles.",
@@ -111,14 +115,12 @@
    "context": "This card shows who uses a road, and gives the words traffic, vehicle, pedestrian and footpath."
   },
   {
-   "concept": "A moving thing cannot stop at once",
+   "term": "Keeping on moving",
+   "concept": "A moving thing keeps going until something slows it.",
    "status": "defined",
-   "definition": "A moving body keeps moving until something slows it down. The room a mover needs to stop is called the stopping distance. More speed needs more room.",
-   "description": "Walk fast and try to stop exactly on a line. Your feet go a little past the line. First your eyes or ears must tell your brain. Then your brain must tell your legs. That takes a moment. Then your legs must slow your whole body. A bus is far heavier and faster than you, so a bus needs far more room. A car going at 50 kilometres per hour needs about 25 metres to stop. That is about as long as two buses standing nose to tail. So a driver who sees you may still be unable to stop in time. This is why nobody should step into a road suddenly.",
+   "definition": "A moving body keeps moving until something slows it down.",
+   "description": "We saw that a push starts a movement. What happens when the push ends? Try it. Roll a ball across the floor. It keeps going after your hand lets go, and then it slows and stops.\n\nPeople have given different answers about why. Some thought a thing stops by itself. Others thought the push leaves a drive inside it. Science today says a moving thing would go on for ever, if nothing slowed it.\n\nWhat slows the ball? The rough floor and the air. What slows a vehicle? Its brakes, the rough ground and the air.\n\nSo a mover cannot stop at once. The next card counts how much room it needs.",
    "examples": [
-    "On a wet road, wheels slide, and every vehicle needs even more room to stop.",
-    "A fast train needs about a kilometre to stop. That is why nobody should ever walk on railway tracks.",
-    "A cyclist who brakes hard still rolls forward a few metres.",
     "A ball rolled across the floor keeps going after your hand lets go."
    ],
    "perspectives": [
@@ -136,13 +138,30 @@
     }
    ],
    "art": "A child, a cyclist, a car and a bus each trying to stop at one line, with a bar on the ground showing how far past the line each one goes.",
-   "context": "This card explains stopping distance, the idea behind most road rules."
+   "context": "This card shows that a moving thing keeps going until something slows it."
   },
   {
-   "concept": "Keeping safe as a walker",
+   "term": "Stopping distance",
+   "concept": "The room a mover needs to stop grows with its speed.",
+   "status": "defined",
+   "definition": "The room a mover needs to stop is called the stopping distance. More speed needs more room.",
+   "description": "Now we can ask how much room a mover needs. Walk fast and try to stop exactly on a line. Your feet go a little past it.\n\nFirst your eyes or ears must tell your brain. Then your brain must tell your legs. That takes a moment. Then your legs must slow your whole body.\n\nScientists call this room the stopping distance. A bus is far heavier and faster than you, so a bus needs far more room. A car going at 50 kilometres per hour needs about 25 metres to stop. That is about as long as two buses standing nose to tail.\n\nSo a driver who sees you may still be unable to stop in time. This is why nobody should step into a road suddenly.",
+   "examples": [
+    "On a wet road, wheels slide, and every vehicle needs even more room to stop.",
+    "A fast train needs about a kilometre to stop. That is why nobody should ever walk on railway tracks.",
+    "A cyclist who brakes hard still rolls forward a few metres."
+   ],
+   "art": "A child, a cyclist, a car and a bus each trying to stop at one line, with a bar on the ground showing how far past the line each one goes.",
+   "context": "This card explains stopping distance, the idea behind most road rules.",
+   "perspectives": [],
+   "one_view": "How far a vehicle goes before it stops is measured on roads and agreed by road-safety bodies. The old views about why things keep moving are in the card before."
+  },
+  {
+   "term": "Walking safely",
+   "concept": "A walker stays where drivers expect walkers and leaves room to stop.",
    "status": "defined",
    "definition": "A walker keeps safe by staying where drivers expect walkers, and by leaving vehicles room to stop.",
-   "description": "Walking is a good and proper way to travel. Use the footpath where there is one. Where there is none, walk at the edge of the road on the right-hand side. Then you face the vehicles that pass closest to you, and you can see them coming. Walk one behind the other. Near a road, hold the hand of the grown-up who is with you. Stop at every edge before you step down. A road is no place for games, because a ball rolls out faster than a driver can stop. When a walker is hurt, the cause is most often a vehicle's speed or a missing footpath.",
+   "description": "Now we know vehicles cannot stop at once, so how should a walker keep safe? Walking is a good and proper way to travel. Use the footpath where there is one.\n\nWhere there is none, walk at the edge of the road on the right-hand side. Then you face the vehicles that pass closest to you, and you can see them coming. Walk one behind the other.\n\nNear a road, hold the hand of the grown-up who is with you. Stop at every edge before you step down. A road is no place for games, because a ball rolls out faster than a driver can stop.\n\nWhen a walker is hurt, the cause is most often a vehicle's speed or a missing footpath.",
    "examples": [
     "A vehicle that is backing out cannot see a small person behind. Stay away from the back of any vehicle with its engine running.",
     "Between two parked cars, you cannot see the road and the road cannot see you.",
@@ -155,10 +174,11 @@
    "context": "This card gives the few habits that keep a walker safe, with the reason for each."
   },
   {
-   "concept": "Traffic lights: red, amber and green",
+   "term": "Traffic lights",
+   "concept": "Red means stop, green means go, and amber means be ready to stop.",
    "status": "defined",
    "definition": "A traffic signal is a set of coloured lamps that tells road users whose turn it is to go.",
-   "description": "Red means stop and wait behind the line. Green means go, if the way is clear. Amber is a deep yellow, and comes on between them. Amber means the lamp is about to turn red. Stop, unless you are already too close to the line to stop safely. Amber is there because of stopping distance. Without amber, a bus near the line would have no room to stop. Many signals have a small figure for walkers. A red standing figure means wait. A green walking figure means cross, after you have looked.",
+   "description": "Walkers and drivers also need to take turns. Traffic lights do that with three lamps.\n\nRed means stop and wait behind the line. Green means go, if the way is clear. Amber is a deep yellow, and comes on between them. It means the lamp is about to turn red. Stop, unless you are already too close to the line to stop safely.\n\nAmber is there because of stopping distance. Without amber, a bus near the line would have no room to stop.\n\nMany signals have a small figure for walkers. A red standing figure means wait. A green walking figure means cross, after you have looked.",
    "examples": [
     "On Indian signals red is the top lamp and green is the bottom one.",
     "Some signals count down the seconds, so that everyone knows how long the wait is.",
@@ -183,10 +203,11 @@
    "context": "This card says what each lamp of a traffic signal means, and why amber exists."
   },
   {
-   "concept": "The zebra crossing, and how to cross a road",
+   "term": "Zebra crossing",
+   "concept": "Stop, look right, left and right again, then cross straight.",
    "status": "defined",
    "definition": "A zebra crossing is a band of broad white stripes painted across a road. It marks a place for people to walk across, and drivers must slow down and let them.",
-   "description": "Here is how to cross. Stop at the edge. Look right, then left, then right again. In India vehicles keep left, so the ones nearest to you come from your right. Listen as well. Wait until the vehicles have stopped. Then walk straight across, still looking. Do not run, because a runner can trip. Hold the hand of the grown-up who is with you. Some drivers do not stop at a zebra crossing, so wait until you see the vehicles stop. Where there is no crossing, choose a place where you can see far along the road both ways.",
+   "description": "Walkers have a marked place to cross: the zebra crossing. Some drivers do not stop at one, so wait until you see the vehicles stop.\n\nNow the steps. Stop at the edge. Look right, then left, then right again. In India vehicles keep left, so the ones nearest to you come from your right. Listen as well.\n\nWait until the vehicles have stopped. Then walk straight across, still looking. Do not run, because a runner can trip. Hold the hand of the grown-up who is with you.\n\nWhere there is no crossing, choose a place where you can see far along the road both ways.",
    "examples": [
     "The broad stripes show up from far away, even in dim light.",
     "At a signal, cross only when the green walking figure shows.",
@@ -199,10 +220,11 @@
    "context": "This card says what a zebra crossing is and gives the steps for crossing any road."
   },
   {
-   "concept": "Road signs speak in shapes, colours and pictures",
+   "term": "Road signs",
+   "concept": "A sign gives its message by shape, colour and picture.",
    "status": "defined",
    "definition": "A road sign is a board that gives a message to road users through its shape, its colour and a picture.",
-   "description": "A driver has about one second to read a sign. So signs use shapes and pictures in place of long words. In India, a sign in a red circle gives an order, such as a speed limit. A sign in a red triangle warns of something ahead. A blue board gives helpful news, such as a hospital nearby. The stop sign has eight sides, and that shape is called an octagon. No other sign has this shape, so drivers know the stop sign even when dust covers the word. The school-ahead sign is a red triangle with a picture of a schoolchild. The sign tells drivers to slow down, because children are near.",
+   "description": "Drivers need messages too, and they read them from signs. A driver has about one second to read a sign. So signs use shapes and pictures in place of long words.\n\nIn India, a sign in a red circle gives an order, such as a speed limit. A sign in a red triangle warns of something ahead. A blue board gives helpful news, such as a hospital nearby.\n\nThe stop sign has eight sides, and that shape is called an octagon. No other sign has this shape, so drivers know the stop sign even when dust covers the word.\n\nThe school-ahead sign is a red triangle with a picture of a schoolchild. It tells drivers to slow down, because children are near.",
    "examples": [
     "A picture of a horn with a line through it means no horn. You see this sign near hospitals.",
     "A picture of a bump warns of a speed breaker ahead.",
@@ -223,10 +245,11 @@
    "context": "This card shows how a sign gives its message, and teaches the stop sign and the school-ahead sign."
   },
   {
-   "concept": "A road rule works because everyone shares it",
+   "term": "Road rules",
+   "concept": "A rule works because everyone shares it.",
    "status": "defined",
    "definition": "A road rule is an agreement that tells every road user what the others will do.",
-   "description": "In India, vehicles keep to the left side of the road. In many countries, such as France and the United States of America, they keep to the right. Both ways work well, and neither side is the better one. What matters is that everyone on one road chooses the same side. Then two streams of vehicles pass each other and never meet. A rule lets you know what a stranger will do next. That is how thousands of people who have never met can share one road.",
+   "description": "Signs and lights are rules written down. Why do rules help? Think of the side of the road.\n\nIn India, vehicles keep to the left. In many countries, such as France and the United States of America, they keep to the right. Both ways work well, and neither side is the better one.\n\nWhat matters is that everyone on one road chooses the same side. Then two streams of vehicles pass each other and never meet.\n\nA rule lets you know what a stranger will do next. That is how thousands of people who have never met can share one road.",
    "examples": [
     "Japan, Sri Lanka and Kenya keep left, as India does.",
     "On 3 September 1967, Sweden changed from keeping left to keeping right. The whole country changed on the same morning, because a rule kept by only some people is dangerous.",
@@ -251,10 +274,11 @@
    "context": "This card explains why a rule such as keeping left makes a shared road safe."
   },
   {
-   "concept": "Keeping safe as a passenger",
+   "term": "Passengers",
+   "concept": "A passenger must be held, because the body keeps moving when the vehicle stops.",
    "status": "defined",
    "definition": "A passenger is a person who rides in a vehicle and does not drive it.",
-   "description": "A passenger is moving as fast as the vehicle. If the vehicle stops suddenly, the passenger's body keeps moving forward. So a passenger must be held. In a car, a seat belt holds you. On a scooter or motorbike, a helmet that fits, with the strap done up, guards your head. On a bus, sit down or hold a rail. Wait until a bus or train has stopped fully before you get on or off. Keep your head and hands inside. On a boat, sit still, and wear a life jacket if there is one.",
+   "description": "Now think of riding. A passenger moves as fast as the vehicle. If the vehicle stops suddenly, the passenger's body keeps moving forward, just as the ball kept rolling. So a passenger must be held.\n\nIn a car, a seat belt holds you. On a scooter or motorbike, a helmet that fits, with the strap done up, guards your head. On a bus, sit down or hold a rail.\n\nWait until a bus or train has stopped fully before you get on or off. Keep your head and hands inside. On a boat, sit still, and wear a life jacket if there is one.",
    "examples": [
     "At a bus stop, stand back from the edge of the road until the bus has stopped.",
     "Get out of a car or an auto on the footpath side.",
@@ -267,10 +291,11 @@
    "context": "This card gives the safe habits for riding in a bus, car, auto, train or boat, and the reason behind them."
   },
   {
-   "concept": "The helpers of the road",
+   "term": "Road helpers",
+   "concept": "Many people work to keep travel moving and safe.",
    "status": "defined",
    "definition": "Road helpers are the people whose work keeps travel moving and safe.",
-   "description": "A bus driver watches the road, three mirrors and about 50 passengers, for many hours a day. A conductor gives tickets, helps people find their stop, and signals to the driver when everyone is safely on. Traffic police officers stand at junctions in heat, rain and smoke, and guide the traffic with their hands. Train drivers, boat pilots and the keepers of railway gates do the same careful work. Other helpers are seldom seen. They sweep the roads, mend the signals at night and paint the white lines. People who deliver things by cycle carry much of a town's food and post.",
+   "description": "Behind every safe trip are people at work. A bus driver watches the road, three mirrors and about 50 passengers, for many hours a day. A conductor gives tickets, helps people find their stop, and signals to the driver when everyone is safely on.\n\nTraffic police officers stand at junctions in heat, rain and smoke, and guide the traffic with their hands. Train drivers, boat pilots and the keepers of railway gates do the same careful work.\n\nOther helpers are seldom seen. They sweep the roads, mend the signals at night and paint the white lines. People who deliver things by cycle carry much of a town's food and post.",
    "examples": [
     "M. Vasanthakumari of Kanyakumari began driving a Tamil Nadu government bus in 1993, and is widely described as one of the first women bus drivers in Asia.",
     "Surekha Yadav of Maharashtra became a train driver in 1988, and is widely described as India's first woman to do so.",
@@ -283,10 +308,11 @@
    "context": "This card names the people who keep travel safe, including the ones we seldom notice."
   },
   {
-   "concept": "112 is the number for an emergency",
+   "term": "Emergency number 112",
+   "concept": "In an emergency, tell a grown-up, or call 112 and say what, where and who.",
    "status": "defined",
    "definition": "112 is India's emergency telephone number. A call to 112 can bring the police, an ambulance or the fire service.",
-   "description": "An emergency is a time when someone needs help at once. Someone is badly hurt, or there is a crash or a fire, or a person is in danger. First tell the nearest grown-up. If there is no grown-up to tell, you can call 112 yourself from any phone. The call is free. Say what has happened. Say where you are, and name something big nearby, such as a temple, a school or a shop. Say your name. Stay on the phone and answer the questions. Stay away from the road while you call. Never call 112 for fun, because someone in real need may then have to wait.",
+   "description": "Sometimes even careful travellers meet trouble. An emergency is a time when someone needs help at once. Someone is badly hurt, or there is a crash or a fire, or a person is in danger.\n\nFirst tell the nearest grown-up. If there is no grown-up to tell, you can call 112 yourself from any phone. The call is free.\n\nSay what has happened. Say where you are, and name something big nearby, such as a temple, a school or a shop. Say your name. Stay on the phone and answer the questions.\n\nStay away from the road while you call. Never call 112 for fun, because someone in real need may then have to wait.",
    "examples": [
     "A good message: 'A scooter has fallen and a man is hurt. We are outside the post office on Market Road. My name is Divya.'",
     "A lost toy, a power cut or a late bus is not an emergency.",
@@ -298,10 +324,11 @@
    "context": "This card says what an emergency is, and how to call 112 and what to say."
   },
   {
-   "concept": "Whom is a road for? People do not agree",
+   "term": "Whom a road is for",
+   "concept": "People disagree about whom a street should be built for first.",
    "status": "debated",
    "definition": "People disagree about which road users a street should be built for first.",
-   "description": "For most of history, roads were used by walkers, carts and animals. Motor cars are only about 140 years old. In the last hundred years, many cities rebuilt their roads so that motor vehicles could go fast. Footpaths became narrow, and crossings became few. Today some cities are changing roads back. The people who plan roads hold different views, and each view has good reasons.",
+   "description": "Last, we ask who a road is for. Walkers, cyclists, buses and carts all share the street, but the street itself is built by choice.\n\nFor most of history, roads were used by walkers, carts and animals. Motor cars are only about 140 years old. In the last hundred years, many cities rebuilt their roads so that motor vehicles could go fast. Footpaths became narrow, and crossings became few.\n\nToday some cities are changing roads back. The people who plan roads hold different views, and each view has good reasons.",
    "examples": [
     "In 2019, Pondy Bazaar in Chennai was rebuilt with wide footpaths and benches for walkers.",
     "On Raahgiri Day in Gurugram, which began in 2013, some roads are closed to motor vehicles so that people can walk, cycle and play.",

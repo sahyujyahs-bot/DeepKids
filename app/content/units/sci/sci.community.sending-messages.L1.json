@@ -141,7 +141,7 @@
   },
   {
    "term": "PIN code",
-   "concept": "A PIN code sends a letter to the right post office, like 600001 for Chennai.",
+   "concept": "A PIN code sends a letter to the right post office, with six digits.",
    "status": "defined",
    "definition": "A PIN code is a six-digit number that tells which post office serves an address.",
    "description": "On the last card, workers sorted letters by this number. Here is what it is.\n\nLook at any address in India. At the end sits a six-digit number. Machines and people read it faster than they can read a long address.\n\nThe first digit tells the part of India. The other digits narrow it down, until the number points to one post office. The examples below show who made it and how the first digit works.",

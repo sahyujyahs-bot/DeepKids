@@ -135,7 +135,7 @@ At the far end, a postperson walks or cycles to the right door with the letter. 
 - **People who study how homing pigeons find their way:** A homing pigeon carried far from the loft finds the way back. People have tied small notes to pigeons for a very long time, and police in Odisha kept a pigeon post for many years. How pigeons find the way is still being studied.
 - **India Post's postpersons:** A postperson knows the lanes, the houses and often the people. An address on paper is not always enough, and the postperson's knowledge finishes the journey.
 ### PIN code · *defined*
-**In short:** A PIN code sends a letter to the right post office, like 600001 for Chennai.
+**In short:** A PIN code sends a letter to the right post office, with six digits.
 
 **Definition:** A PIN code is a six-digit number that tells which post office serves an address.
 

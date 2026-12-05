@@ -48,19 +48,33 @@
 - **Junction**: A place where two or more roads meet. *e.g.* Many buses and autos wait at the junction near the market.
 
 ## Explanations
-### People get around in many ways · *defined*
+### Ways of travelling · *defined*
+**In short:** Transport is any way of carrying people or things from place to place.
+
 **Definition:** Transport means any way of carrying people or things from one place to another.
 
-You get around every day. You walk to the door. You may ride on a cycle, in an auto, on a bus or on a train. In some places people travel by boat, and in some by bullock cart. Lorries carry things, such as rice, bricks and milk. All of these are kinds of transport. Walking is the oldest kind. Every other trip still begins and ends with a walk.
+Start with your own day. You walk to the door, and then perhaps ride a cycle, an auto, a bus or a train.
+
+Look at how many ways there are. Some places have boats, and some have bullock carts. Lorries carry things, such as rice, bricks and milk.
+
+All of these are kinds of transport. Walking is the oldest kind. Every other trip still begins and ends with a walk.
 - e.g. In Chennai and Mumbai, local trains carry people to work and school all day.
 - e.g. In Kochi, a ferry carries people across the water between Fort Kochi and Vypin.
 - e.g. Near Mandya in Karnataka, bullock carts carry cut sugarcane from the fields.
 - e.g. On Dal Lake in Srinagar, a long boat called a shikara is the school bus for some children.
 - e.g. A person on a cycle brings milk cans, gas cylinders or parcels to many homes.
-### Each way of travelling suits a different job · *defined*
+### Choosing how to go · *defined*
+**In short:** No one kind of transport is best for every trip.
+
 **Definition:** The best transport for a trip depends on three things. One is how far the trip is. Another is how many people or things must go. The last is whether the way is land or water.
 
-A child walks one kilometre in about 15 to 20 minutes. That suits a short trip and costs nothing. A cycle goes about three times as fast with the same legs. A city bus carries about 50 people at once. A local train carries more than a thousand. A lorry carries heavy loads that no person could lift. A boat suits a place where the water is the road. A bullock cart suits a narrow field track. No one kind is the best for every trip.
+Now that we know the ways, how do we choose? The answer depends on the trip.
+
+Picture a walk of one kilometre. A child takes about 15 to 20 minutes. That suits a short trip and costs nothing. A cycle goes about three times as fast with the same legs.
+
+Now think of many people. A city bus carries about 50 people at once. A local train carries more than a thousand. A lorry carries heavy loads that no person could lift.
+
+A boat suits a place where the water is the road. A bullock cart suits a narrow field track. Each does its own job well.
 - e.g. For a trip to a shop 200 metres away, walking is quicker than waiting for a bus.
 - e.g. One bus with 50 people takes about the road space of three cars.
 - e.g. In the backwaters of Alappuzha in Kerala, many homes can be reached only by boat.
@@ -68,18 +82,32 @@ A child walks one kilometre in about 15 to 20 minutes. That suits a short trip a
 - **City planners who count road space:** A road is narrow, so the best transport is the one that moves the most people in the least space. By that count, walking, cycling, buses and trains come first.
 - **People who use wheelchairs, and the groups that speak for them:** The best transport is one you can get into. A bus with a low floor and a ramp is transport for everyone. A bus with three tall steps is transport for only some.
 - **Farmers who keep bullocks in many Indian villages:** A cart needs no fuel from a pump. The bullocks eat straw from the same field, and their dung goes back to feed the soil. For a short, slow, heavy trip, the cart still does the job well.
-### Something must push or pull every traveller · *defined*
+### Force: a push or a pull · *defined*
+**In short:** Nothing moves until something pushes or pulls it.
+
 **Definition:** Nothing starts to move by itself. A push or a pull, called a force, is needed.
 
-When you walk, your leg muscles push on the ground. On a cycle, your legs push the pedals. A bullock cart moves because two bullocks pull, using their own muscles. A bus, an auto and a lorry have an engine. An engine burns fuel, such as diesel or gas, and turns the wheels. Some trains and autos use electricity in place of fuel. A sailing boat is pushed by the wind. Your muscles need fuel too. Their fuel is your food.
+Next, what makes each of these go? Feel it first. When you walk, your leg muscles push on the ground. On a cycle, your legs push the pedals.
+
+That push or pull is called a force, and every traveller needs one. A bullock cart moves because two bullocks pull, using their own muscles. A sailing boat is pushed by the wind.
+
+A bus, an auto and a lorry have an engine. An engine burns fuel, such as diesel or gas, and turns the wheels. Some trains and autos use electricity in place of fuel.
+
+Your muscles need fuel too. Their fuel is your food.
 - e.g. Stop pedalling a cycle on flat ground, and the cycle slows down and stops.
 - e.g. An engine that burns fuel gives out smoke. Legs and cycles give out none.
 - e.g. Fishing boats with sails still work on the coast of Tamil Nadu and Odisha.
 - e.g. A river's flow carries a raft downstream with nobody pushing.
-### A road is shared by many kinds of movers · *defined*
+### Traffic and vehicles · *defined*
+**In short:** A road is shared by walkers, animals and vehicles.
+
 **Definition:** Traffic means all the people, animals and vehicles moving along a road. A vehicle is a thing made to carry people or loads, such as a cycle, a bus or a lorry.
 
-Look at one Indian road for one minute. You may see walkers, cycles, scooters, autos, cars, buses, lorries, a cart, a cow and a dog. They are big and small, fast and slow, and they all use the same strip of ground. Many roads have a raised path at the side for walkers, called a footpath. In India, vehicles keep to the left side of the road. A very large number of people in India make their daily trips on foot or by cycle. The road is theirs as much as anyone's.
+Now put all these travellers on one road. Look at an Indian road for one minute. You may see walkers, cycles, scooters, autos, cars, buses, lorries, a cart, a cow and a dog.
+
+They are big and small, fast and slow, and they all use the same strip of ground. Many roads have a raised path at the side for walkers, called a footpath.
+
+In India, vehicles keep to the left side of the road. A very large number of people in India make their daily trips on foot or by cycle. The road is theirs as much as anyone's.
 - e.g. A person who walks is called a pedestrian.
 - e.g. A cycle track is a lane kept only for cycles.
 - e.g. A bus lane lets buses full of people pass the queue of cars.
@@ -87,29 +115,65 @@ Look at one Indian road for one minute. You may see walkers, cycles, scooters, a
 - **A person walking with a child or a load:** The road is the way home. What matters is shade, an even footpath with no holes, and a safe place to cross that is not far away.
 - **A lorry driver, sitting high in the cabin:** From the high seat, the driver cannot see a small person standing close to the front or the left side of the lorry. A lorry also needs a wide space to turn. So a driver hopes that walkers will stay well back.
 - **People who study street dogs and cattle in Indian towns:** To a cow or a dog, a road is a place to rest, to find food and to meet others. An animal reads the movement of vehicles, and knows nothing of lamps and painted lines. So the people on the road must slow down and leave room.
-### A moving thing cannot stop at once · *defined*
-**Definition:** A moving body keeps moving until something slows it down. The room a mover needs to stop is called the stopping distance. More speed needs more room.
+### Keeping on moving · *defined*
+**In short:** A moving thing keeps going until something slows it.
 
-Walk fast and try to stop exactly on a line. Your feet go a little past the line. First your eyes or ears must tell your brain. Then your brain must tell your legs. That takes a moment. Then your legs must slow your whole body. A bus is far heavier and faster than you, so a bus needs far more room. A car going at 50 kilometres per hour needs about 25 metres to stop. That is about as long as two buses standing nose to tail. So a driver who sees you may still be unable to stop in time. This is why nobody should step into a road suddenly.
-- e.g. On a wet road, wheels slide, and every vehicle needs even more room to stop.
-- e.g. A fast train needs about a kilometre to stop. That is why nobody should ever walk on railway tracks.
-- e.g. A cyclist who brakes hard still rolls forward a few metres.
+**Definition:** A moving body keeps moving until something slows it down.
+
+We saw that a push starts a movement. What happens when the push ends? Try it. Roll a ball across the floor. It keeps going after your hand lets go, and then it slows and stops.
+
+People have given different answers about why. Some thought a thing stops by itself. Others thought the push leaves a drive inside it. Science today says a moving thing would go on for ever, if nothing slowed it.
+
+What slows the ball? The rough floor and the air. What slows a vehicle? Its brakes, the rough ground and the air.
+
+So a mover cannot stop at once. The next card counts how much room it needs.
 - e.g. A ball rolled across the floor keeps going after your hand lets go.
 - **Aristotle, a thinker of ancient Greece, about 350 BCE:** A moving thing stops by itself as soon as the push ends. This fitted what people saw every day: a cart stops when the bullocks stop pulling.
 - **The Vaisheshika school of ancient India, which followed the thinker Kanada:** A thing that has been pushed carries 'vega', a drive to keep going. The thing moves on until something else, such as the ground, uses up that drive.
 - **Galileo Galilei and Isaac Newton, in the 1600s:** A moving body would keep moving for ever in a straight line if nothing slowed it. Brakes, rough ground and air are what stop a vehicle. This is the view science uses today, and brakes are designed with it.
-### Keeping safe as a walker · *defined*
+### Stopping distance · *defined*
+**In short:** The room a mover needs to stop grows with its speed.
+
+**Definition:** The room a mover needs to stop is called the stopping distance. More speed needs more room.
+
+Now we can ask how much room a mover needs. Walk fast and try to stop exactly on a line. Your feet go a little past it.
+
+First your eyes or ears must tell your brain. Then your brain must tell your legs. That takes a moment. Then your legs must slow your whole body.
+
+Scientists call this room the stopping distance. A bus is far heavier and faster than you, so a bus needs far more room. A car going at 50 kilometres per hour needs about 25 metres to stop. That is about as long as two buses standing nose to tail.
+
+So a driver who sees you may still be unable to stop in time. This is why nobody should step into a road suddenly.
+- e.g. On a wet road, wheels slide, and every vehicle needs even more room to stop.
+- e.g. A fast train needs about a kilometre to stop. That is why nobody should ever walk on railway tracks.
+- e.g. A cyclist who brakes hard still rolls forward a few metres.
+### Walking safely · *defined*
+**In short:** A walker stays where drivers expect walkers and leaves room to stop.
+
 **Definition:** A walker keeps safe by staying where drivers expect walkers, and by leaving vehicles room to stop.
 
-Walking is a good and proper way to travel. Use the footpath where there is one. Where there is none, walk at the edge of the road on the right-hand side. Then you face the vehicles that pass closest to you, and you can see them coming. Walk one behind the other. Near a road, hold the hand of the grown-up who is with you. Stop at every edge before you step down. A road is no place for games, because a ball rolls out faster than a driver can stop. When a walker is hurt, the cause is most often a vehicle's speed or a missing footpath.
+Now we know vehicles cannot stop at once, so how should a walker keep safe? Walking is a good and proper way to travel. Use the footpath where there is one.
+
+Where there is none, walk at the edge of the road on the right-hand side. Then you face the vehicles that pass closest to you, and you can see them coming. Walk one behind the other.
+
+Near a road, hold the hand of the grown-up who is with you. Stop at every edge before you step down. A road is no place for games, because a ball rolls out faster than a driver can stop.
+
+When a walker is hurt, the cause is most often a vehicle's speed or a missing footpath.
 - e.g. A vehicle that is backing out cannot see a small person behind. Stay away from the back of any vehicle with its engine running.
 - e.g. Between two parked cars, you cannot see the road and the road cannot see you.
 - e.g. Music in your ears hides the sound of an engine.
 - e.g. At a gate where vehicles come out, stop and look, even on the footpath.
-### Traffic lights: red, amber and green · *defined*
+### Traffic lights · *defined*
+**In short:** Red means stop, green means go, and amber means be ready to stop.
+
 **Definition:** A traffic signal is a set of coloured lamps that tells road users whose turn it is to go.
 
-Red means stop and wait behind the line. Green means go, if the way is clear. Amber is a deep yellow, and comes on between them. Amber means the lamp is about to turn red. Stop, unless you are already too close to the line to stop safely. Amber is there because of stopping distance. Without amber, a bus near the line would have no room to stop. Many signals have a small figure for walkers. A red standing figure means wait. A green walking figure means cross, after you have looked.
+Walkers and drivers also need to take turns. Traffic lights do that with three lamps.
+
+Red means stop and wait behind the line. Green means go, if the way is clear. Amber is a deep yellow, and comes on between them. It means the lamp is about to turn red. Stop, unless you are already too close to the line to stop safely.
+
+Amber is there because of stopping distance. Without amber, a bus near the line would have no room to stop.
+
+Many signals have a small figure for walkers. A red standing figure means wait. A green walking figure means cross, after you have looked.
 - e.g. On Indian signals red is the top lamp and green is the bottom one.
 - e.g. Some signals count down the seconds, so that everyone knows how long the wait is.
 - e.g. At a railway level crossing, a red lamp and a closed gate mean that a train is coming.
@@ -117,28 +181,52 @@ Red means stop and wait behind the line. Green means go, if the way is clear. Am
 - **People whose eyes do not tell red from green, who are more often boys and men:** They read the place of the lamp and not its colour. The top lamp is stop and the bottom lamp is go. That is one reason the order is never changed.
 - **Scientists who study light:** Air, dust and mist scatter red light less than other colours. So a red lamp can be seen from far away. This is one reason red was chosen for the most important message.
 - **Railway workers of the 1800s:** The colours came from the railways, which had signals long before motor cars. On early railways red meant danger, and the other colours changed over the years until green came to mean go.
-### The zebra crossing, and how to cross a road · *defined*
+### Zebra crossing · *defined*
+**In short:** Stop, look right, left and right again, then cross straight.
+
 **Definition:** A zebra crossing is a band of broad white stripes painted across a road. It marks a place for people to walk across, and drivers must slow down and let them.
 
-Here is how to cross. Stop at the edge. Look right, then left, then right again. In India vehicles keep left, so the ones nearest to you come from your right. Listen as well. Wait until the vehicles have stopped. Then walk straight across, still looking. Do not run, because a runner can trip. Hold the hand of the grown-up who is with you. Some drivers do not stop at a zebra crossing, so wait until you see the vehicles stop. Where there is no crossing, choose a place where you can see far along the road both ways.
+Walkers have a marked place to cross: the zebra crossing. Some drivers do not stop at one, so wait until you see the vehicles stop.
+
+Now the steps. Stop at the edge. Look right, then left, then right again. In India vehicles keep left, so the ones nearest to you come from your right. Listen as well.
+
+Wait until the vehicles have stopped. Then walk straight across, still looking. Do not run, because a runner can trip. Hold the hand of the grown-up who is with you.
+
+Where there is no crossing, choose a place where you can see far along the road both ways.
 - e.g. The broad stripes show up from far away, even in dim light.
 - e.g. At a signal, cross only when the green walking figure shows.
 - e.g. Never cross just in front of or just behind a stopped bus. The driver cannot see you, and other drivers cannot see you past the bus.
 - e.g. A foot overbridge or a subway takes walkers over or under a wide, fast road.
-### Road signs speak in shapes, colours and pictures · *defined*
+### Road signs · *defined*
+**In short:** A sign gives its message by shape, colour and picture.
+
 **Definition:** A road sign is a board that gives a message to road users through its shape, its colour and a picture.
 
-A driver has about one second to read a sign. So signs use shapes and pictures in place of long words. In India, a sign in a red circle gives an order, such as a speed limit. A sign in a red triangle warns of something ahead. A blue board gives helpful news, such as a hospital nearby. The stop sign has eight sides, and that shape is called an octagon. No other sign has this shape, so drivers know the stop sign even when dust covers the word. The school-ahead sign is a red triangle with a picture of a schoolchild. The sign tells drivers to slow down, because children are near.
+Drivers need messages too, and they read them from signs. A driver has about one second to read a sign. So signs use shapes and pictures in place of long words.
+
+In India, a sign in a red circle gives an order, such as a speed limit. A sign in a red triangle warns of something ahead. A blue board gives helpful news, such as a hospital nearby.
+
+The stop sign has eight sides, and that shape is called an octagon. No other sign has this shape, so drivers know the stop sign even when dust covers the word.
+
+The school-ahead sign is a red triangle with a picture of a schoolchild. It tells drivers to slow down, because children are near.
 - e.g. A picture of a horn with a line through it means no horn. You see this sign near hospitals.
 - e.g. A picture of a bump warns of a speed breaker ahead.
 - e.g. On forest roads near Mudumalai and Bandipur, signs warn that elephants and deer may cross.
 - e.g. India has many languages and scripts. A picture can be read by a driver from any state.
 - **The countries that signed the Vienna Convention on Road Signs and Signals in 1968:** They agreed to use mostly the same shapes and colours. A lorry driver who crosses a border can then read the signs without learning a new language.
 - **Blind people, and the groups that speak for them:** A painted sign says nothing to a person who cannot see. A crossing also needs signals that beep, and bumpy tiles on the footpath that a foot or a cane can feel.
-### A road rule works because everyone shares it · *defined*
+### Road rules · *defined*
+**In short:** A rule works because everyone shares it.
+
 **Definition:** A road rule is an agreement that tells every road user what the others will do.
 
-In India, vehicles keep to the left side of the road. In many countries, such as France and the United States of America, they keep to the right. Both ways work well, and neither side is the better one. What matters is that everyone on one road chooses the same side. Then two streams of vehicles pass each other and never meet. A rule lets you know what a stranger will do next. That is how thousands of people who have never met can share one road.
+Signs and lights are rules written down. Why do rules help? Think of the side of the road.
+
+In India, vehicles keep to the left. In many countries, such as France and the United States of America, they keep to the right. Both ways work well, and neither side is the better one.
+
+What matters is that everyone on one road chooses the same side. Then two streams of vehicles pass each other and never meet.
+
+A rule lets you know what a stranger will do next. That is how thousands of people who have never met can share one road.
 - e.g. Japan, Sri Lanka and Kenya keep left, as India does.
 - e.g. On 3 September 1967, Sweden changed from keeping left to keeping right. The whole country changed on the same morning, because a rule kept by only some people is dangerous.
 - e.g. A queue at a bus stop is a rule too. Everyone knows whose turn comes next.
@@ -146,33 +234,59 @@ In India, vehicles keep to the left side of the road. In many countries, such as
 - **Iain Couzin and Nigel Franks, who studied army ants in Panama and wrote about them in 2003:** Army ants on a busy trail form lanes. Ants going out keep to the two sides, and ants carrying food home keep to the middle. No ant gives orders. Each ant turns a little away from those she meets, and the lanes appear.
 - **Thomas Hobbes, an English thinker, in his book 'Leviathan' of 1651:** People keep rules mainly because they fear punishment. On this view, roads are safe because of fines and the police.
 - **Drivers and walkers at a busy Indian junction:** Written rules are only half of it. People also agree from moment to moment, with a look, a wave of the hand, a nod or a short horn. Road users are talking to each other all the time.
-### Keeping safe as a passenger · *defined*
+### Passengers · *defined*
+**In short:** A passenger must be held, because the body keeps moving when the vehicle stops.
+
 **Definition:** A passenger is a person who rides in a vehicle and does not drive it.
 
-A passenger is moving as fast as the vehicle. If the vehicle stops suddenly, the passenger's body keeps moving forward. So a passenger must be held. In a car, a seat belt holds you. On a scooter or motorbike, a helmet that fits, with the strap done up, guards your head. On a bus, sit down or hold a rail. Wait until a bus or train has stopped fully before you get on or off. Keep your head and hands inside. On a boat, sit still, and wear a life jacket if there is one.
+Now think of riding. A passenger moves as fast as the vehicle. If the vehicle stops suddenly, the passenger's body keeps moving forward, just as the ball kept rolling. So a passenger must be held.
+
+In a car, a seat belt holds you. On a scooter or motorbike, a helmet that fits, with the strap done up, guards your head. On a bus, sit down or hold a rail.
+
+Wait until a bus or train has stopped fully before you get on or off. Keep your head and hands inside. On a boat, sit still, and wear a life jacket if there is one.
 - e.g. At a bus stop, stand back from the edge of the road until the bus has stopped.
 - e.g. Get out of a car or an auto on the footpath side.
 - e.g. After you get off a bus, wait until the bus has left before you cross. Then you can see the road.
 - e.g. On a railway platform, stand behind the yellow line. Use the foot overbridge to change platforms.
-### The helpers of the road · *defined*
+### Road helpers · *defined*
+**In short:** Many people work to keep travel moving and safe.
+
 **Definition:** Road helpers are the people whose work keeps travel moving and safe.
 
-A bus driver watches the road, three mirrors and about 50 passengers, for many hours a day. A conductor gives tickets, helps people find their stop, and signals to the driver when everyone is safely on. Traffic police officers stand at junctions in heat, rain and smoke, and guide the traffic with their hands. Train drivers, boat pilots and the keepers of railway gates do the same careful work. Other helpers are seldom seen. They sweep the roads, mend the signals at night and paint the white lines. People who deliver things by cycle carry much of a town's food and post.
+Behind every safe trip are people at work. A bus driver watches the road, three mirrors and about 50 passengers, for many hours a day. A conductor gives tickets, helps people find their stop, and signals to the driver when everyone is safely on.
+
+Traffic police officers stand at junctions in heat, rain and smoke, and guide the traffic with their hands. Train drivers, boat pilots and the keepers of railway gates do the same careful work.
+
+Other helpers are seldom seen. They sweep the roads, mend the signals at night and paint the white lines. People who deliver things by cycle carry much of a town's food and post.
 - e.g. M. Vasanthakumari of Kanyakumari began driving a Tamil Nadu government bus in 1993, and is widely described as one of the first women bus drivers in Asia.
 - e.g. Surekha Yadav of Maharashtra became a train driver in 1988, and is widely described as India's first woman to do so.
 - e.g. A conductor's whistle or bell tells the driver when to stop and when to go.
 - e.g. A tired driver reacts more slowly. Rest breaks for drivers are part of road safety.
-### 112 is the number for an emergency · *defined*
+### Emergency number 112 · *defined*
+**In short:** In an emergency, tell a grown-up, or call 112 and say what, where and who.
+
 **Definition:** 112 is India's emergency telephone number. A call to 112 can bring the police, an ambulance or the fire service.
 
-An emergency is a time when someone needs help at once. Someone is badly hurt, or there is a crash or a fire, or a person is in danger. First tell the nearest grown-up. If there is no grown-up to tell, you can call 112 yourself from any phone. The call is free. Say what has happened. Say where you are, and name something big nearby, such as a temple, a school or a shop. Say your name. Stay on the phone and answer the questions. Stay away from the road while you call. Never call 112 for fun, because someone in real need may then have to wait.
+Sometimes even careful travellers meet trouble. An emergency is a time when someone needs help at once. Someone is badly hurt, or there is a crash or a fire, or a person is in danger.
+
+First tell the nearest grown-up. If there is no grown-up to tell, you can call 112 yourself from any phone. The call is free.
+
+Say what has happened. Say where you are, and name something big nearby, such as a temple, a school or a shop. Say your name. Stay on the phone and answer the questions.
+
+Stay away from the road while you call. Never call 112 for fun, because someone in real need may then have to wait.
 - e.g. A good message: 'A scooter has fallen and a man is hurt. We are outside the post office on Market Road. My name is Divya.'
 - e.g. A lost toy, a power cut or a late bus is not an emergency.
 - e.g. Learn the name of your street and one landmark near your home.
-### Whom is a road for? People do not agree · *debated*
+### Whom a road is for · *debated*
+**In short:** People disagree about whom a street should be built for first.
+
 **Definition:** People disagree about which road users a street should be built for first.
 
-For most of history, roads were used by walkers, carts and animals. Motor cars are only about 140 years old. In the last hundred years, many cities rebuilt their roads so that motor vehicles could go fast. Footpaths became narrow, and crossings became few. Today some cities are changing roads back. The people who plan roads hold different views, and each view has good reasons.
+Last, we ask who a road is for. Walkers, cyclists, buses and carts all share the street, but the street itself is built by choice.
+
+For most of history, roads were used by walkers, carts and animals. Motor cars are only about 140 years old. In the last hundred years, many cities rebuilt their roads so that motor vehicles could go fast. Footpaths became narrow, and crossings became few.
+
+Today some cities are changing roads back. The people who plan roads hold different views, and each view has good reasons.
 - e.g. In 2019, Pondy Bazaar in Chennai was rebuilt with wide footpaths and benches for walkers.
 - e.g. On Raahgiri Day in Gurugram, which began in 2013, some roads are closed to motor vehicles so that people can walk, cycle and play.
 - e.g. In many places, a speed limit of 30 kilometres per hour is set near schools.

@@ -303,14 +303,14 @@ Time on a screen also affects the body. To look at something near, small muscles
 
 Eye doctors suggest the 20-20-20 habit. Every 20 minutes, look at something 20 feet away, which is about 6 metres, for 20 seconds.
 
-Bright screens late at night also matter. Your body reads bright light as daytime and holds back its sleep signal.
+Bright screens late at night add to this. Your body reads bright light as daytime and holds back its sleep signal.
 - e.g. Look out of the window at the farthest tree or tower you can see. That rests the eye muscles.
 - e.g. In a small study in 2015, the scientist Anne-Marie Chang asked adults to read on a bright screen before bed. They took about 10 minutes longer to fall asleep than when they read a paper book.
 - e.g. Keep the phone at arm's length, and out of the bedroom at night.
 - **The Indian Academy of Pediatrics, the children's doctors of India, in guidelines of 2021:** They advise less than 2 hours of screen time a day for children of 5 to 10 years. They say play outdoors, sleep and family time should come first.
 - **Eye researchers such as Pei-Chang Wu in Taiwan:** They find that time outdoors in daylight protects children's eyes from becoming short-sighted, and that the missing daylight may matter more than the screen itself.
 ### Is screen time bad? · *debated*
-**In short:** Scientists agree sleep and play matter, but disagree about screens.
+**In short:** Scientists agree sleep and play are important, but disagree about screens.
 
 **Definition:** Scientists agree that sleep, play and time with people matter for children. They disagree about how much harm screens themselves do.
 
@@ -318,7 +318,7 @@ You may have heard that screens are bad for children. The evidence is mixed.
 
 Some scientists find that children who use screens a lot are a little less happy. Others look at the same numbers and find the link is very small. It is also hard to know which comes first. Does the phone make a child sad, or does a sad child pick up the phone more?
 
-What a child does on the screen matters too. A video call with a grandparent is not the same as two hours of videos alone.
+What a child does on the screen counts too. A video call with a grandparent is not the same as two hours of videos alone.
 
 Even the word 'time' hides a puzzle. Physicists have no final answer about what time itself is. Here 'screen time' only means hours counted on a clock, and a clock cannot tell what the child did in those hours.
 - e.g. One hour spent drawing on a tablet with a cousin, and one hour scrolling alone, both count as 'one hour of screen time'.
