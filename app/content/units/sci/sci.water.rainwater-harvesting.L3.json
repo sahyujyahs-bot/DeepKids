@@ -39,11 +39,28 @@
    "context": "This card says what rainwater harvesting is and names its two forms: storing and sinking."
   },
   {
-   "term": "The monsoon",
+   "term": "Rain on a roof",
    "concept": "Most of India's rain comes in a few months, so it must be kept.",
    "status": "defined",
-   "definition": "The monsoon is a wind that changes direction with the season and brings most of India's rain. Most of India receives it from June to September.",
+   "definition": "Rainfall is measured as the depth of water the rain would leave on flat ground if none ran off or soaked in, in millimetres. The area that collects rain is called the catchment.",
    "description": "Why must rain be kept at all? Because it does not come evenly through the year.\n\nIn much of India it rains for about four months and hardly at all for eight. About three-quarters of the country's yearly rain arrives with the south-west monsoon, from June to September. Tamil Nadu is different. It gets most of its rain from October to December, when the winds turn round.\n\nEven inside the rainy months, the rain comes in bursts. In many places, most of a year's rain falls in about a hundred hours of heavy showers. A year has 8,760 hours.\n\nSo the puzzle of water in India is a puzzle of timing. The rain of a hundred hours has to last the other 8,660.",
+   "examples": [
+    "Jaisalmer, in the Thar desert, gets only about 200 millimetres a year. The same roof there still receives about 20,000 litres. At 20 litres a day for each of four people, that is drinking and cooking water for about eight months.",
+    "Mawsynram, in Meghalaya, gets about 11,800 millimetres a year, among the highest in the world.",
+    "A heavy shower of 20 millimetres puts 2,000 litres on a 100 square metre roof in an afternoon.",
+    "A rain gauge is a straight-sided jar with a scale. It measures the depth of rain in millimetres."
+   ],
+   "perspectives": [],
+   "one_view": "This is a measurement and a multiplication, and there is one answer.",
+   "art": "A flat square one metre wide with a thin layer of water one millimetre deep pouring into a one-litre bottle, and beside it a roof marked 100 square metres with '1,400 mm' of rain above and '1,40,000 litres' below.",
+   "context": "This card gives the sum for how much rain falls on a roof, with real numbers from three Indian places."
+  },
+  {
+   "term": "The monsoon",
+   "concept": "One millimetre of rain on one square metre is one litre.",
+   "status": "defined",
+   "definition": "The monsoon is a wind that changes direction with the season and brings most of India's rain. Most of India receives it from June to September.",
+   "description": "Now we know when the rain comes, let us count how much of it lands on a roof.\n\nPicture a flat square, one metre on each side. If one millimetre of rain falls on it, the square holds exactly one litre. So litres of rain equal the area in square metres times the rain in millimetres.\n\nTry it. A roof of 100 square metres is about the size of a small flat. Chennai gets about 1,400 millimetres of rain in a year. So 100 times 1,400 is 1,40,000 litres falling on that one roof each year.\n\nSome splashes away or dries off. About four-fifths can be caught, which is more than a lakh litres.",
    "examples": [
     "A dry river bed in May and the same river in flood in August are one river at two times of the year.",
     "Farmers sow by the monsoon. A delay of two weeks can change a whole harvest.",
@@ -66,23 +83,6 @@
    ],
    "art": "A calendar strip of twelve months with tall blue rain bars over June to September for most of India, and a second strip for Tamil Nadu with tall bars over October to December.",
    "context": "This card explains why India needs to store rain: nearly all of it comes in a short season."
-  },
-  {
-   "term": "Rain on a roof",
-   "concept": "One millimetre of rain on one square metre is one litre.",
-   "status": "defined",
-   "definition": "Rainfall is measured as the depth of water the rain would leave on flat ground if none ran off or soaked in, in millimetres. The area that collects rain is called the catchment.",
-   "description": "Now we know when the rain comes, let us count how much of it lands on a roof.\n\nPicture a flat square, one metre on each side. If one millimetre of rain falls on it, the square holds exactly one litre. So litres of rain equal the area in square metres times the rain in millimetres.\n\nTry it. A roof of 100 square metres is about the size of a small flat. Chennai gets about 1,400 millimetres of rain in a year. So 100 times 1,400 is 1,40,000 litres falling on that one roof each year.\n\nSome splashes away or dries off. About four-fifths can be caught, which is more than a lakh litres.",
-   "examples": [
-    "Jaisalmer, in the Thar desert, gets only about 200 millimetres a year. The same roof there still receives about 20,000 litres. At 20 litres a day for each of four people, that is drinking and cooking water for about eight months.",
-    "Mawsynram, in Meghalaya, gets about 11,800 millimetres a year, among the highest in the world.",
-    "A heavy shower of 20 millimetres puts 2,000 litres on a 100 square metre roof in an afternoon.",
-    "A rain gauge is a straight-sided jar with a scale. It measures the depth of rain in millimetres."
-   ],
-   "perspectives": [],
-   "one_view": "This is a measurement and a multiplication, and there is one answer.",
-   "art": "A flat square one metre wide with a thin layer of water one millimetre deep pouring into a one-litre bottle, and beside it a roof marked 100 square metres with '1,400 mm' of rain above and '1,40,000 litres' below.",
-   "context": "This card gives the sum for how much rain falls on a roof, with real numbers from three Indian places."
   },
   {
    "term": "Run-off and soaking in",
@@ -223,7 +223,7 @@
    "concept": "India takes out more groundwater than the rain puts back.",
    "status": "defined",
    "definition": "A borewell is a narrow, deep hole drilled by machine to reach groundwater, with a pump to lift it.",
-   "description": "Wells show the water table, and people have learned to dig far below it.\n\nA dug well reaches down perhaps 10 or 20 metres. A borewell can go down 300. Since the 1960s, India has drilled crores of them.\n\nNow the number. Today India pumps roughly 250 cubic kilometres of groundwater a year. One cubic kilometre is a block of water a kilometre long, a kilometre wide and a kilometre deep, which is a thousand billion litres. That is about a quarter of all the groundwater pumped in the world. It is more than China and the United States together.\n\nMost of it waters crops. In many districts, more is pumped out each year than the rain puts back. So the water table falls, wells are drilled deeper, and shallow wells and village ponds go dry.\n\nRainwater harvesting puts water back. It works only if less is taken out than goes in.",
+   "description": "Wells show the water table. Now machines reach far below it.\n\nA dug well goes down perhaps 10 or 20 metres. A borewell can go down 300. Since the 1960s, India has drilled crores of them.\n\nToday India pumps roughly 250 cubic kilometres of groundwater a year. A cubic kilometre is a block of water a kilometre long, wide and deep: a thousand billion litres. That is about a quarter of all the groundwater pumped in the world, more than China and the United States together.\n\nMost of it waters crops. In many districts, more is pumped out each year than the rain puts back. So the water table falls, wells are drilled deeper, and shallow wells and village ponds go dry.\n\nHarvesting puts water back. It works only if less is taken out than goes in.",
    "examples": [
     "In 2009 scientists used two satellites that weigh the Earth from space. They found that Punjab, Haryana, Rajasthan and Delhi had lost more than 100 cubic kilometres of groundwater in six years.",
     "Growing one kilogram of rice with pumped water can use about 3,000 to 5,000 litres.",
@@ -244,11 +244,36 @@
    "context": "This card gives the size of India's groundwater pumping and why harvesting alone is not enough."
   },
   {
-   "term": "The oldest records",
+   "term": "Hills and ice",
    "concept": "India has caught rain for thousands of years.",
    "status": "defined",
-   "definition": "A reservoir is a large store of water made by people. An inscription is writing cut into stone or metal to last.",
+   "definition": "In hills, harvesting means slowing water as it runs downhill. In cold deserts, it means keeping winter water frozen until it is needed in spring.",
    "description": "We have seen why and how rain is caught. Now look at how long India has done it. Catching rain is among India's oldest sciences.\n\nDholavira, a Harappan city in the salt desert of Kutch, flourished from about 3000 BCE to 1500 BCE. Its people built dams across two seasonal streams and led the water into at least 16 reservoirs, some cut into solid rock.\n\nAt Girnar in Gujarat, a rock inscription of the ruler Rudradaman, from about 150 CE, tells the story of a lake called Sudarshana. It was built about 450 years earlier under Chandragupta Maurya. It was improved under Ashoka, broken by a storm and repaired by Rudradaman, who records that he did not tax the people for it.\n\nThe lake was repaired again about 300 years later. People looked after it for some 800 years.",
+   "examples": [
+    "A bamboo system can take about 20 litres a minute at the top and deliver it as a few dozen drops a minute at each plant.",
+    "An ice stupa is a tall cone, so little of its surface faces the sun, and it melts slowly through spring when fields need water.",
+    "In the Apatani valley of Arunachal Pradesh, rice and fish are raised together in fields fed by one shared set of channels.",
+    "The word 'zabo' means holding back water."
+   ],
+   "perspectives": [
+    {
+     "who": "The hill communities who built these systems",
+     "explanation": "Each system is a set of shared rules as much as a set of channels. The rules say who keeps the forest, who cleans the ponds and whose field gets water first."
+    },
+    {
+     "who": "Scientists who study glaciers, such as Marcus Nüsser's group in 2019",
+     "explanation": "They measured Ladakh's artificial ice stores and found them useful for a village in spring. But the stores are too small to replace the shrinking natural glaciers that feed them. They warned against calling ice stupas a cure for climate change."
+    }
+   ],
+   "art": "Three scenes: split-bamboo channels branching along a slope with drops falling at the roots of vines, a hillside with forest, ponds, a cattle yard and rice terraces in order from top to bottom, and a tall ice cone in a brown mountain valley.",
+   "context": "This card shows how hill and mountain peoples of India catch and slow water, each in a way that fits their land."
+  },
+  {
+   "term": "The oldest records",
+   "concept": "A stepwell has stairs down to water that rises and falls.",
+   "status": "defined",
+   "definition": "A reservoir is a large store of water made by people. An inscription is writing cut into stone or metal to last.",
+   "description": "Now to the first great kind of old water work. In a dry land, the water table sinks far down in summer and rises after the rains. How do you reach water whose level keeps changing?\n\nBuilders in Gujarat and Rajasthan answered with the stepwell. They dug a deep trench down to the groundwater and lined it with stone steps and pillared halls, level below level.\n\nIn the monsoon the water rises and covers the lower steps. In summer people walk down to it. Deep in the earth the air is cool, so a stepwell was also a place to rest.\n\nRani ki Vav, in Patan, Gujarat, was built about 1063 CE by Queen Udayamati. It goes down seven levels.",
    "examples": [
     "Kautilya's Arthashastra, book 2, chapter 5, tells the keeper of the storehouse to set out a bowl of fixed width as a rain gauge. Chapter 24 lists how much rain different regions receive.",
     "Varahamihira's Brihat Samhita, written in the 6th century CE, has a chapter on finding underground water from signs such as termite mounds and certain trees.",
@@ -270,10 +295,10 @@
   },
   {
    "term": "Stepwells",
-   "concept": "A stepwell has stairs down to water that rises and falls.",
+   "concept": "A johad is an earth wall that makes rain soak in and fills wells.",
    "status": "defined",
    "definition": "A stepwell is a well with long flights of steps leading down to the water, so that people can reach it whatever its level. It is called a vav in Gujarat and a baoli or bawdi in North India.",
-   "description": "Now to the first great kind of old water work. In a dry land, the water table sinks far down in summer and rises after the rains. How do you reach water whose level keeps changing?\n\nBuilders in Gujarat and Rajasthan answered with the stepwell. They dug a deep trench down to the groundwater and lined it with stone steps and pillared halls, level below level.\n\nIn the monsoon the water rises and covers the lower steps. In summer people walk down to it. Deep in the earth the air is cool, so a stepwell was also a place to rest.\n\nRani ki Vav, in Patan, Gujarat, was built about 1063 CE by Queen Udayamati. It goes down seven levels.",
+   "description": "Stepwells reached the water. Johads put water back.\n\nIn the 1980s the Alwar district of Rajasthan was drying. Wells were empty, and men had left the villages to find work. In 1985 a young man, Rajendra Singh, came to the village of Gopalpura wanting to help. An old farmer, Mangu Lal Meena, told him to stop talking and dig. He showed him where the village's old johads had stood.\n\nSo a johad is a bank of earth across the path of the rain. It makes a pond in the monsoon, and the pond slowly soaks away into the ground.\n\nThe villagers rebuilt theirs by hand. Wells filled. Over fifteen years, villages across Alwar built thousands. The Arvari, a river dry for decades, began to flow all year.",
    "examples": [
     "Chand Baori, at Abhaneri in Rajasthan, built about the 9th century CE, has about 3,500 narrow steps on 13 levels.",
     "The Adalaj stepwell near Ahmedabad was completed in 1499 CE under Queen Rudabai.",
@@ -295,10 +320,10 @@
   },
   {
    "term": "Johads",
-   "concept": "A johad is an earth wall that makes rain soak in and fills wells.",
+   "concept": "Tanks are wide, shallow lakes built in chains and kept by the village.",
    "status": "defined",
    "definition": "A johad is a curved wall of earth built across a slope or a small stream. It holds monsoon run-off long enough for it to soak into the ground.",
-   "description": "Stepwells reached the water. Johads put water back.\n\nIn the 1980s the Alwar district of Rajasthan was drying. Wells were empty, and men had left the villages to find work. In 1985 a young man, Rajendra Singh, came to the village of Gopalpura wanting to help. An old farmer, Mangu Lal Meena, told him to stop talking and dig. He showed him where the village's old johads had stood.\n\nSo a johad is a bank of earth across the path of the rain. It makes a pond in the monsoon, and the pond slowly soaks away into the ground.\n\nThe villagers rebuilt theirs by hand. Wells filled. Over fifteen years, villages across Alwar built thousands. The Arvari, a river dry for decades, began to flow all year.",
+   "description": "Johads are small. In South India the same idea grew into chains of lakes.\n\nMuch of South India has hard rock below and rain in one short season. People there built tanks. They raised a low earth wall across the slope, and the run-off spread behind it into a broad lake. A stone sluice lets water out to the paddy fields below. A stone spillway lets extra water pass safely on.\n\nThe tanks were built in chains. The overflow of the highest tank fills the next one down, and then the next. So the water goes all down the slope, until hardly a drop reaches the sea unused.\n\nTamil Nadu alone has about 39,000 tanks. Stone inscriptions at Uttaramerur, from about 920 CE, record a village committee chosen each year to look after the tank.",
    "examples": [
     "Many women joined in the digging and gained most. They no longer walked hours each day for water.",
     "In 1999 about 70 villages formed the Arvari River Parliament to agree on rules, such as growing no sugarcane, which is a thirsty crop.",
@@ -320,10 +345,10 @@
   },
   {
    "term": "Chains of tanks",
-   "concept": "Tanks are wide, shallow lakes built in chains and kept by the village.",
+   "concept": "Desert people catch a storm in a tank and gather damp from the sand.",
    "status": "defined",
    "definition": "A tank is a wide, shallow lake made by building a long earth wall across a gentle slope to hold monsoon run-off. It is called an eri in Tamil, a kere in Kannada and a cheruvu in Telugu.",
-   "description": "Johads are small. In South India the same idea grew into chains of lakes.\n\nMuch of South India has hard rock below and rain in one short season. People there built tanks. They raised a low earth wall across the slope, and the run-off spread behind it into a broad lake. A stone sluice lets water out to the paddy fields below. A stone spillway lets extra water pass safely on.\n\nThe tanks were built in chains. The overflow of the highest tank fills the next one down, and then the next. So the water goes all down the slope, until hardly a drop reaches the sea unused.\n\nTamil Nadu alone has about 39,000 tanks. Stone inscriptions at Uttaramerur, from about 920 CE, record a village committee chosen each year to look after the tank.",
+   "description": "From the south we go to the Thar desert, the driest ground. It gets very little rain, and the groundwater is often deep and salty. People there found two answers.\n\nThe first is the kund. A circle of ground is cleaned and plastered so that it slopes gently inward, like a saucer. At the centre is a covered tank under the ground. One good storm fills it, and the cover keeps the water cool, dark and clean for a year.\n\nThe second is stranger. In some places a hard layer of gypsum lies under the sand. Rain that sinks in cannot pass it. The damp stays in the sand above, sweet and separate from the salty water below.\n\nA narrow well, the kuin, gathers this damp, a few pots a day.",
    "examples": [
     "The silt dug out of a tank bed each summer was spread on fields as manure, which also kept the tank deep.",
     "Ramappa lake in Telangana was built under the Kakatiya rulers in the 13th century CE and still waters fields.",
@@ -345,10 +370,10 @@
   },
   {
    "term": "Kund and kuin",
-   "concept": "Desert people catch a storm in a tank and gather damp from the sand.",
+   "concept": "In hills, slow the water down. In cold deserts, freeze it for spring.",
    "status": "defined",
    "definition": "A kund, or tanka, is a covered underground tank with a clean, sloping catchment around it. A kuin is a very narrow well that collects moisture trapped in sand above a layer that water cannot pass.",
-   "description": "From the south we go to the Thar desert, the driest ground. It gets very little rain, and the groundwater is often deep and salty. People there found two answers.\n\nThe first is the kund. A circle of ground is cleaned and plastered so that it slopes gently inward, like a saucer. At the centre is a covered tank under the ground. One good storm fills it, and the cover keeps the water cool, dark and clean for a year.\n\nThe second is stranger. In some places a hard layer of gypsum lies under the sand. Rain that sinks in cannot pass it. The damp stays in the sand above, sweet and separate from the salty water below.\n\nA narrow well, the kuin, gathers this damp, a few pots a day.",
+   "description": "Now to the hills, where the problem is different. On a steep hillside, rain is gone in minutes.\n\nIn Meghalaya, Khasi and Jaintia farmers split bamboo into channels and lead spring water for hundreds of metres along the slope. At each fork the flow divides, until it reaches every plant as a slow drip.\n\nIn Kikruma, a village in Nagaland, the Chakhesang people built the zabo. Forest is kept on the hilltop. Ponds below it catch the run-off. The water then passes through cattle yards and reaches the rice terraces carrying manure.\n\nIn Ladakh, it hardly rains. The engineer Chewang Norphel began in the late 1980s to freeze stream water on shaded slopes in winter. In 2013 Sonam Wangchuk began building cones of ice called ice stupas.",
    "examples": [
     "A kuin is so narrow that the digger works with a short tool, in a space barely wider than their shoulders.",
     "Desert families name three kinds of water. Palar pani is rain, patali pani is deep groundwater, and rejani pani is the damp held in the sand between.",
@@ -367,31 +392,6 @@
    ],
    "art": "A cut-away of a saucer-shaped plastered ground sloping to a domed, covered underground tank, and beside it a very narrow well going down through sand to a white gypsum layer with drops beading on the well's sides.",
    "context": "This card explains two desert methods, one for rain and one for hidden moisture, and credits the people who recorded them."
-  },
-  {
-   "term": "Hills and ice",
-   "concept": "In hills, slow the water down. In cold deserts, freeze it for spring.",
-   "status": "defined",
-   "definition": "In hills, harvesting means slowing water as it runs downhill. In cold deserts, it means keeping winter water frozen until it is needed in spring.",
-   "description": "Now to the hills, where the problem is different. On a steep hillside, rain is gone in minutes.\n\nIn Meghalaya, Khasi and Jaintia farmers split bamboo into channels and lead spring water for hundreds of metres along the slope. At each fork the flow divides, until it reaches every plant as a slow drip.\n\nIn Kikruma, a village in Nagaland, the Chakhesang people built the zabo. Forest is kept on the hilltop. Ponds below it catch the run-off. The water then passes through cattle yards and reaches the rice terraces carrying manure.\n\nIn Ladakh, it hardly rains. The engineer Chewang Norphel began in the late 1980s to freeze stream water on shaded slopes in winter. In 2013 Sonam Wangchuk began building cones of ice called ice stupas.",
-   "examples": [
-    "A bamboo system can take about 20 litres a minute at the top and deliver it as a few dozen drops a minute at each plant.",
-    "An ice stupa is a tall cone, so little of its surface faces the sun, and it melts slowly through spring when fields need water.",
-    "In the Apatani valley of Arunachal Pradesh, rice and fish are raised together in fields fed by one shared set of channels.",
-    "The word 'zabo' means holding back water."
-   ],
-   "perspectives": [
-    {
-     "who": "The hill communities who built these systems",
-     "explanation": "Each system is a set of shared rules as much as a set of channels. The rules say who keeps the forest, who cleans the ponds and whose field gets water first."
-    },
-    {
-     "who": "Scientists who study glaciers, such as Marcus Nüsser's group in 2019",
-     "explanation": "They measured Ladakh's artificial ice stores and found them useful for a village in spring. But the stores are too small to replace the shrinking natural glaciers that feed them. They warned against calling ice stupas a cure for climate change."
-    }
-   ],
-   "art": "Three scenes: split-bamboo channels branching along a slope with drops falling at the roots of vines, a hillside with forest, ponds, a cattle yard and rice terraces in order from top to bottom, and a tall ice cone in a brown mountain valley.",
-   "context": "This card shows how hill and mountain peoples of India catch and slow water, each in a way that fits their land."
   },
   {
    "term": "The commons",

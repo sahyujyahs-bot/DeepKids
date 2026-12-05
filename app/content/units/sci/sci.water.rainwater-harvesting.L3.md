@@ -66,26 +66,50 @@
 - **mulch**: A cover of dry leaves or straw laid on top of soil. *e.g.* A layer of dry leaves on a pot keeps the soil damp for longer.
 
 ## Explanations
-### Rainwater harvesting is catching rain where it falls, before it runs away · *defined*
+### Rainwater harvesting · *defined*
+**In short:** Catch rain where it falls, before it runs away.
+
 **Definition:** Rainwater harvesting means collecting rain close to where it lands, and either storing it for use or helping it sink into the ground.
 
-A farmer harvests a crop by gathering it before it spoils. Rain can be gathered too. Left alone, most rain that lands on roofs and roads runs off to a drain, a river and the sea within hours. Rainwater harvesting means stopping it on the way. There are two things to do with caught rain. You can keep it in a tank and use it. Or you can lead it into the ground, where it tops up the water that wells draw on. Both have the same aim. The rain that falls here should serve the living beings who live here.
+Let us begin with a picture you know. A farmer harvests a crop by gathering it before it spoils. Rain can be gathered too.
+
+Left alone, most rain that lands on roofs and roads runs off to a drain, a river and the sea within hours. Rainwater harvesting means stopping it on the way.
+
+There are two things to do with caught rain. You can keep it in a tank and use it. Or you can lead it into the ground, where it tops up the water that wells draw on.
+
+Both have the same aim. The rain that falls here should serve the living beings who live here.
 - e.g. A bucket under the corner of a roof is the smallest rainwater harvester.
 - e.g. A village pond that fills in the monsoon is harvesting rain from all the land that slopes towards it.
 - e.g. A pit filled with gravel under a roof pipe sends rain into the ground.
 - e.g. Soil kept covered with plants catches rain on every leaf and lets it soak in slowly.
-### One millimetre of rain on one square metre is one litre · *defined*
+### Rain on a roof · *defined*
+**In short:** Most of India's rain comes in a few months, so it must be kept.
+
 **Definition:** Rainfall is measured as the depth of water the rain would leave on flat ground if none ran off or soaked in, in millimetres. The area that collects rain is called the catchment.
 
-How much water lands on a roof? There is an easy sum. Picture a flat square, one metre on each side. If one millimetre of rain falls on it, the square holds exactly one litre. So litres of rain equal the area in square metres times the rain in millimetres. A roof of 100 square metres is about the size of a small flat. Chennai gets about 1,400 millimetres of rain in a year. So 100 times 1,400 is 1,40,000 litres falling on that one roof each year. Some splashes away or dries off. About four-fifths can be caught, which is more than a lakh litres.
+Why must rain be kept at all? Because it does not come evenly through the year.
+
+In much of India it rains for about four months and hardly at all for eight. About three-quarters of the country's yearly rain arrives with the south-west monsoon, from June to September. Tamil Nadu is different. It gets most of its rain from October to December, when the winds turn round.
+
+Even inside the rainy months, the rain comes in bursts. In many places, most of a year's rain falls in about a hundred hours of heavy showers. A year has 8,760 hours.
+
+So the puzzle of water in India is a puzzle of timing. The rain of a hundred hours has to last the other 8,660.
 - e.g. Jaisalmer, in the Thar desert, gets only about 200 millimetres a year. The same roof there still receives about 20,000 litres. At 20 litres a day for each of four people, that is drinking and cooking water for about eight months.
 - e.g. Mawsynram, in Meghalaya, gets about 11,800 millimetres a year, among the highest in the world.
 - e.g. A heavy shower of 20 millimetres puts 2,000 litres on a 100 square metre roof in an afternoon.
 - e.g. A rain gauge is a straight-sided jar with a scale. It measures the depth of rain in millimetres.
-### Most of India's rain falls in a few months, so it must be kept for the rest · *defined*
+### The monsoon · *defined*
+**In short:** One millimetre of rain on one square metre is one litre.
+
 **Definition:** The monsoon is a wind that changes direction with the season and brings most of India's rain. Most of India receives it from June to September.
 
-In much of India it rains for about four months and hardly at all for eight. About three-quarters of the country's yearly rain arrives with the south-west monsoon, from June to September. Tamil Nadu is different. It gets most of its rain from October to December, when the winds turn round. Even inside the rainy months, the rain comes in bursts. In many places, most of a year's rain falls in about a hundred hours of heavy showers. A year has 8,760 hours. So the puzzle of water in India is a puzzle of timing. The rain of a hundred hours has to last the other 8,660.
+Now we know when the rain comes, let us count how much of it lands on a roof.
+
+Picture a flat square, one metre on each side. If one millimetre of rain falls on it, the square holds exactly one litre. So litres of rain equal the area in square metres times the rain in millimetres.
+
+Try it. A roof of 100 square metres is about the size of a small flat. Chennai gets about 1,400 millimetres of rain in a year. So 100 times 1,400 is 1,40,000 litres falling on that one roof each year.
+
+Some splashes away or dries off. About four-fifths can be caught, which is more than a lakh litres.
 - e.g. A dry river bed in May and the same river in flood in August are one river at two times of the year.
 - e.g. Farmers sow by the monsoon. A delay of two weeks can change a whole harvest.
 - e.g. The Thar desert may get its entire year's rain in a handful of storms.
@@ -93,26 +117,50 @@ In much of India it rains for about four months and hardly at all for eight. Abo
 - **Weather scientists at the India Meteorological Department:** The monsoon is driven by the land heating faster than the sea in summer. It is measured by thousands of rain gauges and by satellites, and it differs a great deal from year to year.
 - **Thiruvalluvar, in Thirukkural, chapter 2, 'The glory of rain', verse 20:** Without water, life in the world cannot go on for anyone. And without rain, water does not flow. He places rain second only to the opening chapter, as what everything else rests on.
 - **Anupam Mishra, an Indian writer on water, in the 1990s:** He wrote that the people of the Thar never thought of their land as short of water. They counted the rain as it came, drop by drop, and built their lives around keeping every one. Scarcity, he argued, lies partly in how a society treats its rain.
-### The same city can flood and run dry, because hard ground makes rain run fast · *defined*
+### Run-off and soaking in · *defined*
+**In short:** Rain either runs off hard ground or soaks into soft ground.
+
 **Definition:** Run-off is rain that flows away over the surface. Infiltration is rain soaking down into the ground.
 
-Rain that lands has two roads. It can run off over the surface, or it can soak in. On soil with plants, most of a gentle rain soaks in. On concrete, tar and tiles, almost all of it runs off, fast. A city is mostly hard surface. So in a big storm the water rushes to the low places all at once and floods them. Two days later it has reached the sea. Very little has gone into the ground. When summer comes, the wells are empty. In December 2015 Chennai was flooded. In June 2019 its four main lakes were nearly dry. The yearly rain had not changed much. The ground had.
+That sum showed how much rain arrives. Now ask where it goes when it lands.
+
+It has two roads. It can run off over the surface, or it can soak in. Scientists call the second infiltration. On soil with plants, most of a gentle rain soaks in. On concrete, tar and tiles, almost all of it runs off, fast.
+
+A city is mostly hard surface. So in a big storm the water rushes to the low places all at once and floods them. Two days later it has reached the sea. Very little has gone into the ground.
+
+When summer comes, the wells are empty. In December 2015 Chennai was flooded. In June 2019 its four main lakes were nearly dry. The yearly rain had not changed much. The ground had.
 - e.g. Chennai's Pallikaranai marsh, which once soaked up flood water like a sponge, has shrunk from about 5,000 hectares to roughly 600 as buildings spread over it. A hectare is a square with sides of 100 metres.
 - e.g. A paved courtyard sheds a shower in minutes. A garden of the same size is still damp the next day.
 - e.g. A sloping field with bare soil loses rain and soil together. Low ridges built across the slope slow both.
 - e.g. A lake bed built over with houses is still the lowest ground, and the water still goes there.
-### A rooftop system has five parts: roof, gutter, first-flush, filter and tank · *defined*
+### A rooftop system · *defined*
+**In short:** Roof, gutter, first-flush, filter and tank carry rain to a store.
+
 **Definition:** A rooftop rainwater system is a set of parts that leads rain from a roof to a store. The gutter is the channel along the roof's edge. The first-flush is a device that throws away the first, dirtiest water.
 
-Follow one raindrop through a house that harvests rain. It lands on the roof, which is the catchment. It runs down to the gutter, a channel along the edge, and into a down-pipe. Then comes a clever part. The first rain after a dry spell washes dust, leaves and bird droppings off the roof. A side pipe called a first-flush catches that first dirty water and lets it go. The cleaner water that follows passes through a filter of gravel, sand or mesh. Then it goes to a covered tank, or to a pit that leads it into the ground. A cover keeps out sunlight, mosquitoes and dirt.
+Now let us follow one raindrop through a house that harvests rain.
+
+It lands on the roof, which is the catchment. It runs down to the gutter, a channel along the edge, and into a down-pipe.
+
+Then comes a clever part. The first rain after a dry spell washes dust, leaves and bird droppings off the roof. A side pipe called a first-flush catches that first dirty water and lets it go.
+
+The cleaner water that follows passes through a filter of gravel, sand or mesh. Then it goes to a covered tank, or to a pit that leads it into the ground. A cover keeps out sunlight, mosquitoes and dirt.
 - e.g. A tank kept dark grows no green algae, because algae need light.
 - e.g. A mesh over the top of the down-pipe stops leaves from blocking it.
 - e.g. The roof is swept before the monsoon, the way a plate is washed before food.
 - e.g. A sloping tin roof and a flat concrete terrace both work. A thatched roof gives water that is coloured by the straw.
-### Is rainwater safe to drink? It depends, and scientists disagree on how careful to be · *debated*
+### Safe to drink? · *debated*
+**In short:** Clean rain is usually good to drink, but scientists argue how careful to be.
+
 **Definition:** Safe drinking water is water with nothing in it, living or non-living, at a level that harms health.
 
-A raindrop begins very clean. It forms from water that rose into the air as a gas and left salt and dirt behind. On the way down it picks things up. It dissolves a little gas from the air, which makes all rain very slightly sour. Over cities it gathers smoke and dust. On the roof it meets bird droppings. So stored rain is usually filtered and boiled before drinking. Many families in the Thar and in the hill towns of Mizoram have drunk stored rain for generations. In 2022 scientists reported that rain everywhere now carries tiny traces of long-lasting factory chemicals. How much that matters is argued over.
+Stored rain brings a question: can we drink it?
+
+A raindrop begins very clean. It forms from water that rose into the air as a gas and left salt and dirt behind. On the way down it picks things up. It dissolves a little gas from the air, which makes all rain very slightly sour. Over cities it gathers smoke and dust. On the roof it meets bird droppings.
+
+So stored rain is usually filtered and boiled before drinking. Many families in the Thar and in the hill towns of Mizoram have drunk stored rain for generations.
+
+In 2022 scientists reported that rain everywhere now carries tiny traces of long-lasting factory chemicals. How much that matters is argued over.
 - e.g. Rainwater has very little dissolved salt, so soap lathers in it at once and clothes wash well.
 - e.g. Rain caught from the open sky in a clean vessel, without touching a roof, is cleaner than roof water.
 - e.g. Underground tanks in Rajasthan are cleaned and lime-washed before the rains.
@@ -121,108 +169,200 @@ A raindrop begins very clean. It forms from water that rose into the air as a ga
 - **Ian Cousins and colleagues at Stockholm University, in 2022:** They gathered measurements of a group of factory chemicals called PFAS in rain around the world, even in Antarctica and Tibet. The levels were above the strictest new health limits set in the United States. They argued that by those limits, rain is no longer safe to drink untreated anywhere.
 - **Other water scientists who answered them:** The strictest limits are set far below any level known to cause illness, and river and well water carry the same chemicals. For a family with salty or dirty well water, well-kept rainwater is still the safer drink.
 - **Families of the Thar desert, as recorded by Anupam Mishra:** They call rain 'palar pani' and prize it above all other water for drinking. The catchment around a tank is kept so clean that nobody walks on it with shoes.
-### Two choices for caught rain: store it in a tank, or sink it into the ground · *defined*
+### Store or sink · *defined*
+**In short:** Keep caught rain in a tank, or lead it into the ground.
+
 **Definition:** Storage means keeping harvested rain in a tank for direct use. Recharge means leading it into the ground to add to the water there.
 
-Once rain is caught, there is a choice. A tank gives water you can count and use at once. But a tank big enough for eight dry months is costly and takes space. The ground is a far bigger tank, and it is free. Rain led into a pit sinks down and joins the water that wells and hand pumps draw on. It loses nothing to the sun on the way. But it does not stay under your house. It spreads to your neighbours too, and it cannot be had back without a well. Dry places with little rain mostly store. Wetter places with good soil mostly recharge. Many homes do both.
+A rooftop system ends in a tank or a pit. Which is better? Let us compare them.
+
+A tank gives water you can count and use at once. But a tank big enough for eight dry months is costly and takes space.
+
+The ground is a far bigger tank, and it is free. Rain led into a pit sinks down and joins the water that wells and hand pumps draw on. Sinking rain like this is called recharge. It loses nothing to the sun on the way. But it does not stay under your house. It spreads to your neighbours too, and it cannot be had back without a well.
+
+Dry places with little rain mostly store. Wetter places with good soil mostly recharge. Many homes do both.
 - e.g. In Jaisalmer, where every drop is needed for drinking, rain goes into covered underground tanks.
 - e.g. In Chennai, where wells are common, most roof water is led into recharge wells.
 - e.g. An open tank in a hot, dry place can lose more than a metre of depth in a year to the sun and wind. A covered or underground store loses almost nothing.
 - e.g. A house can fill a small tank first and send the overflow into the ground.
 - **Engineers who design for single homes:** Store first. Water in your own tank is certain. Water sent into the ground may be pumped out by someone else or flow away below.
 - **Groundwater scientists and groups such as the Rain Centre in Chennai, founded by Sekhar Raghavan in 2002:** Recharge first. A whole street recharging together lifts the water under everyone. No family could afford a tank as large as the ground beneath the street.
-### Why sinking rain refills wells: the water table rises · *defined*
+### The water table · *defined*
+**In short:** Rain sunk into the ground lifts the water in wells.
+
 **Definition:** Groundwater is water held in the gaps between grains of soil and in cracks in rock. The water table is the level below which the gaps are full of water. A layer that holds and passes water is called an aquifer.
 
-Under the ground there is no lake. There is soil and rock with small gaps, and below a certain depth the gaps are full of water. The top of that wet zone is called the water table. A well is a hole dug down past the water table, and water seeps in from the sides until it stands at that level. Now pour rain into the ground. It trickles down and fills more gaps, so the water table rises. The water in every well nearby rises with it. Pump out more than the rain puts in, and the water table falls and wells go dry. A well shows you the level of something you cannot see.
+We said sunk rain joins the water below. What is down there?
+
+Under the ground there is no lake. There is soil and rock with small gaps, and below a certain depth the gaps are full of water. The top of that wet zone is called the water table.
+
+A well is a hole dug down past the water table. Water seeps in from the sides until it stands at that level.
+
+Now pour rain into the ground. It trickles down and fills more gaps, so the water table rises. The water in every well nearby rises with it. Pump out more than the rain puts in, and the water table falls and wells go dry.
+
+A well shows you the level of something you cannot see.
 - e.g. In 2003 Tamil Nadu made rainwater harvesting compulsory for every building. Surveys in Chennai in the years after found the water in many wells standing several metres higher.
 - e.g. In Bengaluru, families of the Mannu Vaddar community, traditional well-diggers, have dug thousands of recharge wells with the group Biome since about 2015.
 - e.g. Water in the ground moves slowly: perhaps a metre a day through coarse sand, and only a few centimetres a year through clay.
 - e.g. The Qur'an, chapter 23, verse 18, speaks of water sent down from the sky in measure and lodged in the earth.
 - **Groundwater scientists:** An aquifer is a slow, shared store. Water added in one place spreads sideways, so recharge helps a neighbourhood, and pumping harms a neighbourhood.
 - **Indian law, as it has stood since British rule:** Whoever owns the land may pump as much as they like from under it. Many water experts, such as those who wrote India's 2016 draft water law, say this treats a shared store as private and should change. The question is not settled.
-### Some ground drinks rain quickly and some hardly at all: sand, clay and hard rock · *defined*
+### Sand, clay and rock · *defined*
+**In short:** Water sinks fast through sand, and hardly at all through clay or rock.
+
 **Definition:** Permeable ground has connected gaps that let water pass through. Impermeable ground, such as clay or solid rock, lets almost none through.
 
-Pour a cup of water on sand and it is gone in seconds. Pour it on wet clay and it sits there. Sand grains are large, with wide gaps between them that join up. Clay grains are tiny flat flakes that pack tight, and water can barely squeeze past. Solid rock, such as the granite under Bengaluru and Hyderabad, has no gaps except its cracks. So recharge works well in sandy ground and river plains, and poorly where clay or solid rock lies near the top. A good recharge pit is dug down through any clay to a layer that lets water in. The same clay that blocks recharge is used to line ponds, to hold water in.
+So rain can lift the water table. But does it sink in the same way everywhere? No.
+
+Pour a cup of water on sand and it is gone in seconds. Pour it on wet clay and it sits there. Sand grains are large, with wide gaps between them that join up. Clay grains are tiny flat flakes that pack tight, and water can barely squeeze past.
+
+Solid rock, such as the granite under Bengaluru and Hyderabad, has no gaps except its cracks.
+
+So recharge works well in sandy ground and river plains, and poorly where clay or solid rock lies near the top. A good recharge pit is dug down through any clay to a layer that lets water in. The same clay that blocks recharge is used to line ponds, to hold water in.
 - e.g. The plains of the Ganga are deep sand and silt, and hold very large amounts of groundwater.
 - e.g. In the hard rock of the Deccan, a borewell finds water only if it happens to cross a crack.
 - e.g. A village pond often has a clay bed, which is why it holds water for months.
 - e.g. Potters choose clay because it holds water. Builders choose sand and gravel for drains because they do not.
-### India pumps more groundwater than any other country, faster than rain puts it back · *defined*
+### Borewells and pumping · *defined*
+**In short:** India takes out more groundwater than the rain puts back.
+
 **Definition:** A borewell is a narrow, deep hole drilled by machine to reach groundwater, with a pump to lift it.
 
-A dug well reaches down perhaps 10 or 20 metres. A borewell can go down 300. Since the 1960s, India has drilled crores of them. Today India pumps roughly 250 cubic kilometres of groundwater a year. One cubic kilometre is a block of water a kilometre long, a kilometre wide and a kilometre deep, which is a thousand billion litres. That is about a quarter of all the groundwater pumped in the world. It is more than China and the United States together. Most of it waters crops. In many districts, more is pumped out each year than the rain puts back. So the water table falls, wells are drilled deeper, and shallow wells and village ponds go dry. Rainwater harvesting puts water back. It works only if less is taken out than goes in.
+Wells show the water table. Now machines reach far below it.
+
+A dug well goes down perhaps 10 or 20 metres. A borewell can go down 300. Since the 1960s, India has drilled crores of them.
+
+Today India pumps roughly 250 cubic kilometres of groundwater a year. A cubic kilometre is a block of water a kilometre long, wide and deep: a thousand billion litres. That is about a quarter of all the groundwater pumped in the world, more than China and the United States together.
+
+Most of it waters crops. In many districts, more is pumped out each year than the rain puts back. So the water table falls, wells are drilled deeper, and shallow wells and village ponds go dry.
+
+Harvesting puts water back. It works only if less is taken out than goes in.
 - e.g. In 2009 scientists used two satellites that weigh the Earth from space. They found that Punjab, Haryana, Rajasthan and Delhi had lost more than 100 cubic kilometres of groundwater in six years.
 - e.g. Growing one kilogram of rice with pumped water can use about 3,000 to 5,000 litres.
 - e.g. In parts of Punjab the water table has been falling by about half a metre or more each year.
 - e.g. Deep water is often very old. Some of it fell as rain thousands of years ago and will not come back in our lifetimes.
 - **Farmers who depend on borewells:** A borewell lets a small farmer water crops whenever needed, without waiting for a canal or the rain. It is one reason India grows enough grain to feed itself.
 - **Groundwater scientists such as Tushaar Shah and Himanshu Kulkarni:** Free or cheap electricity for pumps encourages over-pumping. They ask for villages to measure their own rain and groundwater and agree together which crops the water can support.
-### Stepwells: stairs that go down to meet the water · *defined*
-**Definition:** A stepwell is a well with long flights of steps leading down to the water, so that people can reach it whatever its level. It is called a vav in Gujarat and a baoli or bawdi in North India.
+### Hills and ice · *defined*
+**In short:** India has caught rain for thousands of years.
 
-In a dry land, the water table sinks far down in summer and rises after the rains. How do you reach water whose level keeps changing? Builders in Gujarat and Rajasthan answered with the stepwell. They dug a deep trench down to the groundwater and lined it with stone steps and pillared halls, level below level. In the monsoon the water rises and covers the lower steps. In summer people walk down to it. Deep in the earth the air is cool, so a stepwell was also a place to rest. Rani ki Vav, in Patan, Gujarat, was built about 1063 CE by Queen Udayamati. It goes down seven levels.
-- e.g. Chand Baori, at Abhaneri in Rajasthan, built about the 9th century CE, has about 3,500 narrow steps on 13 levels.
-- e.g. The Adalaj stepwell near Ahmedabad was completed in 1499 CE under Queen Rudabai.
-- e.g. Rani ki Vav lay buried in river silt for centuries. It was dug out in the 20th century and is shown on the 100 rupee note.
-- e.g. Agrasen ki Baoli stands among the office towers of central Delhi.
-- **Historians of architecture, such as Morna Livingston and Jutta Jain-Neubauer:** Stepwells were water works, meeting halls and places of worship in one. Many were paid for by queens, traders' wives and other women, as public gifts.
-- **Water engineers today:** A stepwell stores little rain itself. It gives access to groundwater. It worked only while the water table stayed within reach. Many stepwells are dry now because borewells nearby have pulled the water table far below the lowest step.
-### Johads: earth walls that brought a river back · *defined*
-**Definition:** A johad is a curved wall of earth built across a slope or a small stream. It holds monsoon run-off long enough for it to soak into the ground.
-
-In the 1980s the Alwar district of Rajasthan was drying. Wells were empty, and men had left the villages to find work. In 1985 a young man, Rajendra Singh, came to the village of Gopalpura wanting to help. An old farmer, Mangu Lal Meena, told him to stop talking and dig. He showed him where the village's old johads had stood. A johad is a curved earth wall across the path of the rain. It makes a pond in the monsoon, and the pond slowly soaks away into the ground. The villagers rebuilt theirs by hand. Wells filled. Over fifteen years, villages across Alwar built thousands. The Arvari, a river dry for decades, began to flow all year.
-- e.g. Many women joined in the digging and gained most. They no longer walked hours each day for water.
-- e.g. In 1999 about 70 villages formed the Arvari River Parliament to agree on rules, such as growing no sugarcane, which is a thirsty crop.
-- e.g. Rajendra Singh's group, Tarun Bharat Sangh, received the Ramon Magsaysay Award in 2001 and the Stockholm Water Prize in 2015.
-- e.g. A johad's site is chosen by reading the land: where the rain runs, and where the rock below has cracks.
-- **The villagers of Alwar and Tarun Bharat Sangh:** The knowledge came from village elders, the labour from villagers and the rules from their own assembly. They say water works that people build and own themselves are the ones that last.
-- **Rajasthan's irrigation engineers, in a dispute in 2001:** They declared one village-built dam in Alwar illegal and unsafe, because it was built without approved designs on a stream the state controlled. The dam was allowed to stay after public protest. The question of who has the right to hold back a stream remained.
-### Eris and keres: chains of tanks across South India · *defined*
-**Definition:** A tank is a wide, shallow lake made by building a long earth wall across a gentle slope to hold monsoon run-off. It is called an eri in Tamil, a kere in Kannada and a cheruvu in Telugu.
-
-Much of South India has hard rock below and rain in one short season. People there built tanks. A long, low earth wall across a gentle slope holds the run-off as a broad lake. A stone sluice lets water out to the paddy fields below. A stone spillway lets extra water pass safely on. The tanks were built in chains. The overflow of the highest tank fills the next one down, and then the next. So the water goes all down the slope, until hardly a drop reaches the sea unused. Tamil Nadu alone has about 39,000 tanks. Stone inscriptions at Uttaramerur, from about 920 CE, record a village committee chosen each year to look after the tank.
-- e.g. The silt dug out of a tank bed each summer was spread on fields as manure, which also kept the tank deep.
-- e.g. Ramappa lake in Telangana was built under the Kakatiya rulers in the 13th century CE and still waters fields.
-- e.g. Bengaluru once had hundreds of linked lakes. Many now lie under bus stands, stadiums and housing.
-- e.g. Tank water also soaks down and keeps nearby wells full.
-- **Writers at the Centre for Science and Environment, in the 1997 book 'Dying Wisdom' edited by Anil Agarwal and Sunita Narain:** Villages managed tanks themselves for a thousand years. When the British government took over the tanks and taxed the land, village care collapsed. Reviving community control is the way forward.
-- **David Mosse, a British anthropologist, in his 2003 book 'The Rule of Water':** From records and years of fieldwork in Tamil Nadu, he found that tanks were mostly controlled by local chiefs and dominant castes. Dalits often did the digging and were kept away from the water. He warns against remembering the old system as more equal than it was.
-### Desert ways: the kund that catches a storm and the kuin that gathers hidden damp · *defined*
-**Definition:** A kund, or tanka, is a covered underground tank with a clean, sloping catchment around it. A kuin is a very narrow well that collects moisture trapped in sand above a layer that water cannot pass.
-
-The Thar desert gets very little rain, and the groundwater is often deep and salty. People there found two answers. The first is the kund. A circle of ground is cleaned and plastered so that it slopes gently inward, like a saucer. At the centre is a covered tank under the ground. One good storm fills it, and the cover keeps the water cool, dark and clean for a year. The second is stranger. In some places a hard layer of gypsum lies under the sand. Rain that sinks in cannot pass it. The damp stays in the sand above, sweet and separate from the salty water below. A narrow well, the kuin, gathers this damp, a few pots a day.
-- e.g. A kuin is so narrow that the digger works with a short tool, in a space barely wider than their shoulders.
-- e.g. Desert families name three kinds of water. Palar pani is rain, patali pani is deep groundwater, and rejani pani is the damp held in the sand between.
-- e.g. Gadisar lake at Jaisalmer was built in 1367 CE and supplied the town for hundreds of years.
-- e.g. A khadin is a desert field with an earth wall at its lower end. Run-off collects there, soaks in, and a crop is grown on the damp soil.
-- **Anupam Mishra, in his 1995 book 'Rajasthan ki Rajat Boondein':** He recorded these methods from the people who build them and named their communities. He argued that this is exact science, worked out without laboratories. He said engineers had ignored it because it was not written in their language.
-- **Government water engineers:** A kund or kuin gives a family drinking water and no more. For farming and towns, they say, the desert needs canals and pipelines. The Indira Gandhi Canal now brings Himalayan river water into the Thar. Critics answer that the canal has also brought water-logging and salty soil.
-### Hill and mountain ways: bamboo pipes, the zabo, and towers of ice · *defined*
 **Definition:** In hills, harvesting means slowing water as it runs downhill. In cold deserts, it means keeping winter water frozen until it is needed in spring.
 
-On a steep hillside, rain is gone in minutes. In Meghalaya, Khasi and Jaintia farmers split bamboo into channels and lead spring water for hundreds of metres along the slope. At each fork the flow divides, until it reaches every plant as a slow drip. In Kikruma, a village in Nagaland, the Chakhesang people built the zabo. Forest is kept on the hilltop. Ponds below it catch the run-off. The water then passes through cattle yards and reaches the rice terraces carrying manure. In Ladakh, where it hardly rains, the engineer Chewang Norphel began in the late 1980s to freeze stream water on shaded slopes in winter. In 2013 Sonam Wangchuk began building cones of ice called ice stupas.
+We have seen why and how rain is caught. Now look at how long India has done it. Catching rain is among India's oldest sciences.
+
+Dholavira, a Harappan city in the salt desert of Kutch, flourished from about 3000 BCE to 1500 BCE. Its people built dams across two seasonal streams and led the water into at least 16 reservoirs, some cut into solid rock.
+
+At Girnar in Gujarat, a rock inscription of the ruler Rudradaman, from about 150 CE, tells the story of a lake called Sudarshana. It was built about 450 years earlier under Chandragupta Maurya. It was improved under Ashoka, broken by a storm and repaired by Rudradaman, who records that he did not tax the people for it.
+
+The lake was repaired again about 300 years later. People looked after it for some 800 years.
 - e.g. A bamboo system can take about 20 litres a minute at the top and deliver it as a few dozen drops a minute at each plant.
 - e.g. An ice stupa is a tall cone, so little of its surface faces the sun, and it melts slowly through spring when fields need water.
 - e.g. In the Apatani valley of Arunachal Pradesh, rice and fish are raised together in fields fed by one shared set of channels.
 - e.g. The word 'zabo' means holding back water.
 - **The hill communities who built these systems:** Each system is a set of shared rules as much as a set of channels. The rules say who keeps the forest, who cleans the ponds and whose field gets water first.
 - **Scientists who study glaciers, such as Marcus Nüsser's group in 2019:** They measured Ladakh's artificial ice stores and found them useful for a village in spring. But the stores are too small to replace the shrinking natural glaciers that feed them. They warned against calling ice stupas a cure for climate change.
-### The oldest records: Dholavira's reservoirs, a lake repaired for 800 years, and a rain gauge · *defined*
+### The oldest records · *defined*
+**In short:** A stepwell has stairs down to water that rises and falls.
+
 **Definition:** A reservoir is a large store of water made by people. An inscription is writing cut into stone or metal to last.
 
-Catching rain is among India's oldest sciences. Dholavira, a Harappan city in the salt desert of Kutch, flourished from about 3000 BCE to 1500 BCE. Its people built dams across two seasonal streams and led the water into at least 16 reservoirs, some cut into solid rock. At Girnar in Gujarat, a rock inscription of the ruler Rudradaman, from about 150 CE, tells the story of a lake called Sudarshana. It was built about 450 years earlier under Chandragupta Maurya. It was improved under Ashoka, broken by a storm and repaired by Rudradaman, who records that he did not tax the people for it. The lake was repaired again about 300 years later. People looked after it for some 800 years.
+Now to the first great kind of old water work. In a dry land, the water table sinks far down in summer and rises after the rains. How do you reach water whose level keeps changing?
+
+Builders in Gujarat and Rajasthan answered with the stepwell. They dug a deep trench down to the groundwater and lined it with stone steps and pillared halls, level below level.
+
+In the monsoon the water rises and covers the lower steps. In summer people walk down to it. Deep in the earth the air is cool, so a stepwell was also a place to rest.
+
+Rani ki Vav, in Patan, Gujarat, was built about 1063 CE by Queen Udayamati. It goes down seven levels.
 - e.g. Kautilya's Arthashastra, book 2, chapter 5, tells the keeper of the storehouse to set out a bowl of fixed width as a rain gauge. Chapter 24 lists how much rain different regions receive.
 - e.g. Varahamihira's Brihat Samhita, written in the 6th century CE, has a chapter on finding underground water from signs such as termite mounds and certain trees.
 - e.g. The Rig Veda, book 7, hymn 49, names waters that come from the sky, waters that are dug for and waters that rise by themselves.
 - e.g. Dholavira was added to the United Nations' list of world heritage sites in 2021.
 - **Archaeologists such as R. S. Bisht, who excavated Dholavira from 1990:** The reservoirs take up about a tenth of the city's area. A city in a salt desert put that much of its land and labour into water, which shows how central harvesting was.
 - **Scientists who tested Varahamihira's signs, such as E. A. V. Prasad in the 1980s:** Some signs hold up. Termites need damp soil and their mounds are often found above shallow groundwater or along cracks in rock. Other signs have not been confirmed. The old text is a set of field observations worth testing, and not a guarantee.
-### Why were old systems abandoned, and who was kept away from them? · *debated*
+### Stepwells · *defined*
+**In short:** A johad is an earth wall that makes rain soak in and fills wells.
+
+**Definition:** A stepwell is a well with long flights of steps leading down to the water, so that people can reach it whatever its level. It is called a vav in Gujarat and a baoli or bawdi in North India.
+
+Stepwells reached the water. Johads put water back.
+
+In the 1980s the Alwar district of Rajasthan was drying. Wells were empty, and men had left the villages to find work. In 1985 a young man, Rajendra Singh, came to the village of Gopalpura wanting to help. An old farmer, Mangu Lal Meena, told him to stop talking and dig. He showed him where the village's old johads had stood.
+
+So a johad is a bank of earth across the path of the rain. It makes a pond in the monsoon, and the pond slowly soaks away into the ground.
+
+The villagers rebuilt theirs by hand. Wells filled. Over fifteen years, villages across Alwar built thousands. The Arvari, a river dry for decades, began to flow all year.
+- e.g. Chand Baori, at Abhaneri in Rajasthan, built about the 9th century CE, has about 3,500 narrow steps on 13 levels.
+- e.g. The Adalaj stepwell near Ahmedabad was completed in 1499 CE under Queen Rudabai.
+- e.g. Rani ki Vav lay buried in river silt for centuries. It was dug out in the 20th century and is shown on the 100 rupee note.
+- e.g. Agrasen ki Baoli stands among the office towers of central Delhi.
+- **Historians of architecture, such as Morna Livingston and Jutta Jain-Neubauer:** Stepwells were water works, meeting halls and places of worship in one. Many were paid for by queens, traders' wives and other women, as public gifts.
+- **Water engineers today:** A stepwell stores little rain itself. It gives access to groundwater. It worked only while the water table stayed within reach. Many stepwells are dry now because borewells nearby have pulled the water table far below the lowest step.
+### Johads · *defined*
+**In short:** Tanks are wide, shallow lakes built in chains and kept by the village.
+
+**Definition:** A johad is a curved wall of earth built across a slope or a small stream. It holds monsoon run-off long enough for it to soak into the ground.
+
+Johads are small. In South India the same idea grew into chains of lakes.
+
+Much of South India has hard rock below and rain in one short season. People there built tanks. They raised a low earth wall across the slope, and the run-off spread behind it into a broad lake. A stone sluice lets water out to the paddy fields below. A stone spillway lets extra water pass safely on.
+
+The tanks were built in chains. The overflow of the highest tank fills the next one down, and then the next. So the water goes all down the slope, until hardly a drop reaches the sea unused.
+
+Tamil Nadu alone has about 39,000 tanks. Stone inscriptions at Uttaramerur, from about 920 CE, record a village committee chosen each year to look after the tank.
+- e.g. Many women joined in the digging and gained most. They no longer walked hours each day for water.
+- e.g. In 1999 about 70 villages formed the Arvari River Parliament to agree on rules, such as growing no sugarcane, which is a thirsty crop.
+- e.g. Rajendra Singh's group, Tarun Bharat Sangh, received the Ramon Magsaysay Award in 2001 and the Stockholm Water Prize in 2015.
+- e.g. A johad's site is chosen by reading the land: where the rain runs, and where the rock below has cracks.
+- **The villagers of Alwar and Tarun Bharat Sangh:** The knowledge came from village elders, the labour from villagers and the rules from their own assembly. They say water works that people build and own themselves are the ones that last.
+- **Rajasthan's irrigation engineers, in a dispute in 2001:** They declared one village-built dam in Alwar illegal and unsafe, because it was built without approved designs on a stream the state controlled. The dam was allowed to stay after public protest. The question of who has the right to hold back a stream remained.
+### Chains of tanks · *defined*
+**In short:** Desert people catch a storm in a tank and gather damp from the sand.
+
+**Definition:** A tank is a wide, shallow lake made by building a long earth wall across a gentle slope to hold monsoon run-off. It is called an eri in Tamil, a kere in Kannada and a cheruvu in Telugu.
+
+From the south we go to the Thar desert, the driest ground. It gets very little rain, and the groundwater is often deep and salty. People there found two answers.
+
+The first is the kund. A circle of ground is cleaned and plastered so that it slopes gently inward, like a saucer. At the centre is a covered tank under the ground. One good storm fills it, and the cover keeps the water cool, dark and clean for a year.
+
+The second is stranger. In some places a hard layer of gypsum lies under the sand. Rain that sinks in cannot pass it. The damp stays in the sand above, sweet and separate from the salty water below.
+
+A narrow well, the kuin, gathers this damp, a few pots a day.
+- e.g. The silt dug out of a tank bed each summer was spread on fields as manure, which also kept the tank deep.
+- e.g. Ramappa lake in Telangana was built under the Kakatiya rulers in the 13th century CE and still waters fields.
+- e.g. Bengaluru once had hundreds of linked lakes. Many now lie under bus stands, stadiums and housing.
+- e.g. Tank water also soaks down and keeps nearby wells full.
+- **Writers at the Centre for Science and Environment, in the 1997 book 'Dying Wisdom' edited by Anil Agarwal and Sunita Narain:** Villages managed tanks themselves for a thousand years. When the British government took over the tanks and taxed the land, village care collapsed. Reviving community control is the way forward.
+- **David Mosse, a British anthropologist, in his 2003 book 'The Rule of Water':** From records and years of fieldwork in Tamil Nadu, he found that tanks were mostly controlled by local chiefs and dominant castes. Dalits often did the digging and were kept away from the water. He warns against remembering the old system as more equal than it was.
+### Kund and kuin · *defined*
+**In short:** In hills, slow the water down. In cold deserts, freeze it for spring.
+
+**Definition:** A kund, or tanka, is a covered underground tank with a clean, sloping catchment around it. A kuin is a very narrow well that collects moisture trapped in sand above a layer that water cannot pass.
+
+Now to the hills, where the problem is different. On a steep hillside, rain is gone in minutes.
+
+In Meghalaya, Khasi and Jaintia farmers split bamboo into channels and lead spring water for hundreds of metres along the slope. At each fork the flow divides, until it reaches every plant as a slow drip.
+
+In Kikruma, a village in Nagaland, the Chakhesang people built the zabo. Forest is kept on the hilltop. Ponds below it catch the run-off. The water then passes through cattle yards and reaches the rice terraces carrying manure.
+
+In Ladakh, it hardly rains. The engineer Chewang Norphel began in the late 1980s to freeze stream water on shaded slopes in winter. In 2013 Sonam Wangchuk began building cones of ice called ice stupas.
+- e.g. A kuin is so narrow that the digger works with a short tool, in a space barely wider than their shoulders.
+- e.g. Desert families name three kinds of water. Palar pani is rain, patali pani is deep groundwater, and rejani pani is the damp held in the sand between.
+- e.g. Gadisar lake at Jaisalmer was built in 1367 CE and supplied the town for hundreds of years.
+- e.g. A khadin is a desert field with an earth wall at its lower end. Run-off collects there, soaks in, and a crop is grown on the damp soil.
+- **Anupam Mishra, in his 1995 book 'Rajasthan ki Rajat Boondein':** He recorded these methods from the people who build them and named their communities. He argued that this is exact science, worked out without laboratories. He said engineers had ignored it because it was not written in their language.
+- **Government water engineers:** A kund or kuin gives a family drinking water and no more. For farming and towns, they say, the desert needs canals and pipelines. The Indira Gandhi Canal now brings Himalayan river water into the Thar. Critics answer that the canal has also brought water-logging and salty soil.
+### The commons · *debated*
+**In short:** Old water works fell into neglect, and some shut people out.
+
 **Definition:** A commons is something shared by a community, such as a tank, a well or a grazing ground. Who may use a commons, and who must maintain it, are decided by that society's rules.
 
-India has lakhs of old tanks, stepwells and ponds. Many are silted, built over or full of rubbish. Why? Piped water and borewells arrived, and they seemed to need no shared work. Under British rule, the government took over many tanks, and villages stopped repairing what was no longer theirs. Cities grew over lake beds. There is a harder truth too. The old systems were often not open to all. In many places Dalits were forbidden to draw water from the common tank. On 20 March 1927, at Mahad in Maharashtra, B. R. Ambedkar led thousands of people to drink from the Chavdar tank, to claim that right.
+The old works we have seen were shared by whole villages. Today many lie ruined. Why?
+
+India has lakhs of old tanks, stepwells and ponds. Many are silted, built over or full of rubbish. Shared water like this is called a commons.
+
+Piped water and borewells arrived, and they seemed to need no shared work. Under British rule, the government took over many tanks, and villages stopped repairing what was no longer theirs. Cities grew over lake beds.
+
+There is a harder truth too. The old systems were often not open to all. In many places Dalits were forbidden to draw water from the common tank. On 20 March 1927, at Mahad in Maharashtra, B. R. Ambedkar led thousands of people to drink from the Chavdar tank, to claim that right.
 - e.g. In Telangana, a programme begun in 2015 has dug the silt out of thousands of old tanks.
 - e.g. Jodhpur's Toorji ka Jhalra stepwell was cleared of decades of rubbish by volunteers and is in use as a public place again.
 - e.g. A tank with houses built on its bed floods those houses in every heavy monsoon.
@@ -230,10 +370,16 @@ India has lakhs of old tanks, stepwells and ponds. Many are silted, built over o
 - **Anupam Mishra, and Anil Agarwal and Sunita Narain of the Centre for Science and Environment:** The old systems fitted each landscape exactly and were kept up by the people who used them. Their neglect is a loss of knowledge. They can be revived to work beside modern supply.
 - **B. R. Ambedkar, and scholars such as David Mosse:** Water in the old village was a tool of caste. A revival that brings back the tank must not bring back the rules about who may touch it. Piped water to every home, whatever its other faults, does not ask a person's caste.
 - **City water engineers:** A city of a crore people cannot live on tanks and wells alone. It needs large reservoirs and pipelines too. Old water bodies are most useful for recharge and flood control.
-### Does catching rain upstream take water from people downstream? Small works and big dams · *debated*
+### Upstream and downstream · *debated*
+**In short:** Catching rain upstream can leave less for people downstream.
+
 **Definition:** A river basin is all the land whose rain drains to one river. Upstream means nearer the river's source. Downstream means nearer its mouth.
 
-Rain caught in one village is rain that does not run on to the next. So is harvesting only moving water from one group of people to another? Scientists argue about this. In a wet region, most rain rushes to the sea in floods that nobody can use, and catching some of it harms no one. In a dry river basin where every drop is already used, a thousand new ponds upstream may mean an emptier dam downstream. There is a second argument. Should a country store water in a few giant dams or in lakhs of small works? Big dams hold water through years of drought. They also drown forests and villages.
+Think of one river with villages along it. Rain caught in one village is rain that does not run on to the next. So is harvesting only moving water from one group of people to another? Scientists argue about this.
+
+In a wet region, most rain rushes to the sea in floods that nobody can use, and catching some of it harms no one. In a dry river basin where every drop is already used, a thousand new ponds upstream may mean an emptier dam downstream.
+
+There is a second argument. Should a country store water in a few giant dams or in lakhs of small works? Big dams hold water through years of drought. They also drown forests and villages.
 - e.g. The Arvari flowed again after johads were built upstream, which suggests that slowed water can feed a river in the dry months.
 - e.g. The Sardar Sarovar dam on the Narmada supplies water to dry parts of Gujarat. Its lake displaced lakhs of people, many of them Adivasis.
 - e.g. A shallow pond loses a larger share of its water to the sun than a deep reservoir does.
@@ -242,20 +388,36 @@ Rain caught in one village is rain that does not run on to the next. So is harve
 - **Rajendra Singh, and researchers such as Tushaar Shah:** Small works put water into the ground, where it does not evaporate and where millions of small farmers can reach it. In Saurashtra and Alwar, wells and dry-season flows improved after people built thousands of check dams.
 - **Medha Patkar and the Narmada Bachao Andolan, since 1985:** The costs of big dams fall on those who are moved, and the benefits go elsewhere. They ask that the people who lose their land be asked first and settled fairly, and that smaller alternatives be tried.
 - **Engineers at India's Central Water Commission:** Only large reservoirs can carry water from a good year into a bad one and supply big cities. Small tanks often dry up in exactly the drought years when they are needed most.
-### Other living beings harvest rain too: beetles, lizards, elephants, beavers and forests · *defined*
+### Sponge landscapes · *defined*
+**In short:** Many living beings catch rain, and forests do it best.
+
 **Definition:** A sponge landscape is land whose plants, soil and wet ground soak up rain and release it slowly.
 
-People did not invent rainwater harvesting. In the Namib desert of Africa, a beetle climbs a dune at dawn and stands head-down in the fog. Drops gather on the beetle's back and roll to the mouth. The thorny devil, a lizard of the Australian desert, has skin grooved with tiny channels. Water that touches any part of the body is drawn along the grooves to the mouth. Elephants dig wells in dry river beds with their feet and trunks, and many other animals drink there after them. Beavers build dams of sticks that raise the water table across a whole valley. A forest does it on the largest scale. Leaves, roots and deep leaf litter slow the rain and feed streams all year.
+We began with people, but people did not invent rainwater harvesting.
+
+In the Namib desert of Africa, a beetle climbs a dune at dawn and stands head-down in the fog. Drops gather on the beetle's back and roll to the mouth. The thorny devil, a lizard of the Australian desert, has skin grooved with tiny channels. Water that touches any part of the body is drawn along the grooves to the mouth.
+
+Elephants dig wells in dry river beds with their feet and trunks, and many other animals drink there after them. Beavers build dams of sticks that raise the water table across a whole valley.
+
+A forest does it on the largest scale, as a sponge landscape. Leaves, roots and deep leaf litter slow the rain and feed streams all year.
 - e.g. The shola forests and grasslands on top of the Western Ghats soak up the monsoon. They release it slowly into the rivers of Kerala, Tamil Nadu and Karnataka.
 - e.g. On a large tree, rain runs along the branches and down the trunk, and reaches the soil right at the roots.
 - e.g. A desert rhubarb plant, studied in 2009, has grooved leaves that channel light rain to its root. It collects many times the water its neighbours get.
 - e.g. Engineers have copied the beetle and the lizard to design fog-catching nets and surfaces that move water without pumps.
 - **Ecologists:** Beavers, elephants and forests are 'ecosystem engineers'. An ecosystem is a place with all the living beings in it, and the water, soil and air they share. They reshape how water moves, and many other beings depend on what they build. Protecting them is water management.
 - **Robert Jackson and colleagues, in 2005:** Trees also drink. Their study of tree plantations around the world found that planting fast-growing trees on grassland usually reduced the flow in nearby streams. A natural forest and a plantation are not the same, and 'more trees' does not always mean more water.
-### Harvesting today: laws, recharge wells and 'sponge cities' · *defined*
+### Sponge cities · *defined*
+**In short:** New cities copy the old idea: slow the water down.
+
 **Definition:** A sponge city is a city designed to soak up most rain where it falls. It uses parks, ponds, rooftop gardens and paving that lets water through.
 
-The old idea is being built into new cities. Tamil Nadu has required every building to harvest rain since 2003. Bengaluru requires it for larger plots. Singapore, an island with no large river, collects rain from about two-thirds of its land. In China, the landscape designer Yu Kongjian argued that cities should stop fighting water with concrete drains. From about 2013 China began building 'sponge cities', with wetland parks, ponds and paving that lets water through. The aim is to soak up most of a storm where it lands. Engineers still test how well this works in the very heaviest rain. The idea is the one that built the johad and the eri: slow the water down.
+The old idea is being built into new cities.
+
+Tamil Nadu has required every building to harvest rain since 2003. Bengaluru requires it for larger plots. Singapore, an island with no large river, collects rain from about two-thirds of its land.
+
+In China, the landscape designer Yu Kongjian argued that cities should stop fighting water with concrete drains. From about 2013 China began building 'sponge cities', with wetland parks, ponds and paving that lets water through. The city then acts like a sponge landscape.
+
+Engineers still test how well this works in the very heaviest rain. The idea is the one that built the johad and the eri: slow the water down.
 - e.g. Paving blocks with gaps between them let rain through to the soil. A car park laid this way floods less.
 - e.g. A rooftop garden holds part of a shower in its soil and releases it over hours.
 - e.g. A school with a large roof and playground can harvest lakhs of litres in a year.
