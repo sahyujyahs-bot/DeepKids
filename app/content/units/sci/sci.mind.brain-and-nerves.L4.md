@@ -71,157 +71,301 @@
 - **Life**: Nobody has a final definition of life. We call a being alive when they keep themselves going and respond to their surroundings. *e.g.* A slime mould, an octopus and a tree are all alive.
 
 ## Explanations
-### A nerve cell is a living cell shaped to carry messages over a distance · *defined*
+### Neuron and nerve · *defined*
+**In short:** A neuron is a cell shaped to carry messages a long way.
+
 **Definition:** A neuron, or nerve cell, is a cell with short branches that receive messages and one long fibre, called an axon, that sends them on. A nerve is a bundle of many axons.
 
-Your body is built of tiny living units called cells. Most cells are roundish and far too small to see. A neuron is different. The main part, the cell body, is tiny, but one fibre grows out of it and can run a very long way. The longest neurons in your body start near the bottom of your back and end in your big toe. In a grown-up, that single cell is about one metre long. A nerve is thousands of these fibres side by side, wrapped together like the wires inside a cable. The one you bump at your 'funny bone' is a nerve.
+Let us start from what you already know: your body is built of tiny living units called cells. Most cells are roundish and far too small to see.
+
+A neuron, or nerve cell, is different. Its main part, the cell body, is tiny, but one fibre grows out of it and can run a very long way. The longest neurons in your body start near the bottom of your back and end in your big toe. In a grown-up, that single cell is about one metre long.
+
+A nerve is thousands of these fibres side by side, wrapped together like the wires inside a cable. The one you bump at your 'funny bone' is a nerve.
 - e.g. The short branches that receive messages are called dendrites, from the Greek word for tree, because they look like a tree's branches.
 - e.g. In a giraffe, one nerve runs from the brain down the neck, loops near the heart and climbs back to the voice box. The journey is several metres long.
 - e.g. The white threads you may see in a piece of raw chicken or mutton are nerves, each one a bundle of many fibres.
-### The message is a small electrical pulse made by charged particles crossing the cell's skin · *defined*
+### Nerve impulse · *defined*
+**In short:** A nerve message is a tiny electric pulse made by ions crossing the cell's skin.
+
 **Definition:** A nerve impulse is a brief electrical pulse that travels along an axon. The pulse is made by charged particles, called ions, moving in and out through the cell's skin.
 
-When salt dissolves in water, the salt splits into tiny particles that carry an electric charge. These are called ions. Your body fluids are salty, and a resting neuron keeps one kind of ion mostly outside its skin and another kind mostly inside. When the neuron is triggered, tiny gates in the skin open at one spot. Ions rush through, and the charge at that spot flips for about a thousandth of a second. This opens the gates next door, then the gates after that. The opening runs all down the fibre, like a row of dominoes that set themselves up again. Each pulse is about one-tenth of a volt. A pencil cell gives 1.5 volts.
+Now that we know the cell, what does it carry? A tiny electrical pulse. To see how it is made, start with salt.
+
+When salt dissolves in water, it splits into tiny particles that carry an electric charge. These are called ions. Your body fluids are salty, and a resting neuron keeps one kind of ion mostly outside its skin and another kind mostly inside.
+
+When the neuron is triggered, tiny gates in the skin open at one spot. Ions rush through, and the charge at that spot flips for about a thousandth of a second. This opens the gates next door, then the gates after that. The opening runs all down the fibre, like a row of dominoes that set themselves up again.
+
+Each pulse is about one-tenth of a volt. A pencil cell gives 1.5 volts.
 - e.g. Every pulse in a given neuron is the same size. A stronger touch is signalled by more pulses each second, not by bigger ones.
 - e.g. In the 1780s in Bologna, Luigi Galvani found that a frog's leg muscle twitched when touched with metals. Some accounts say his wife and fellow worker, Lucia Galeazzi Galvani, took part in the work.
 - e.g. In the 1940s and 1950s Alan Hodgkin and Andrew Huxley measured the ion flow in a squid's giant nerve fibre. The fibre is thick enough to hold a fine wire.
 - **Luigi Galvani, in 1791:** Animals make their own electricity inside nerves and muscles. He called this animal electricity.
 - **Alessandro Volta, in the 1790s:** The electricity came from the two different metals touching the wet frog, and the leg was only a detector. To prove it he stacked metal discs and built the first battery in 1800. Later work showed both men were partly right: metals do make a current, and nerves do make their own pulses.
-### Nerve messages travel at between about 1 and 100 metres each second · *defined*
-**Definition:** The speed of a nerve impulse depends on the fibre. Thick fibres wrapped in a fatty layer called myelin carry pulses at up to about 100 metres per second. Thin bare fibres carry them at about 1 metre per second.
+### Nerve speed · *defined*
+**In short:** Nerve messages travel at about 1 to 100 metres each second.
 
-In 1850 Hermann von Helmholtz measured the speed in a frog's nerve and found about 27 metres per second. People were surprised, because they had thought nerves acted instantly. The fastest human fibres reach about 100 metres per second, which is 360 kilometres per hour. Those fibres are wrapped in myelin, made by helper cells. The pulse jumps from gap to gap in the wrapping. The slowest fibres have no wrapping. Both kinds carry news of pain. Stub your toe and you feel a sharp first pain almost at once. A dull, spreading ache arrives a second or so later. The same injury sent two messages, at two speeds.
+**Definition:** A nerve impulse travels at about 1 metre per second in thin fibres. In thick fibres with a fatty wrapping, it reaches about 100 metres per second.
+
+A pulse runs along the fibre, but how fast? Before 1850 people thought nerves acted instantly. Then Hermann von Helmholtz measured the speed in a frog's nerve and found about 27 metres per second, as fast as a car on a highway. People were surprised.
+
+The fastest human fibres reach about 100 metres per second, which is 360 kilometres per hour. The slowest fibres manage only about 1 metre per second, a slow walking pace.
+
+So the speed depends on the fibre, thick and fast or thin and slow. The next card tells why.
 - e.g. From toe to brain in a child is about 1.3 metres. At 100 metres per second that takes about one-hundredth of a second. At 1 metre per second, more than a second.
 - e.g. Electricity in a copper wire travels millions of times faster than a nerve pulse, because nothing has to open and close along a wire.
+### Myelin · *defined*
+**In short:** Myelin is a fatty wrapping that makes a nerve fibre faster.
+
+**Definition:** Myelin is a fatty layer wrapped round some nerve fibres by helper cells. It lets a pulse jump from gap to gap, so the pulse travels faster.
+
+Why are some fibres fast and others slow? The answer is a wrapping. The fastest fibres are covered in a fatty layer called myelin, which helper cells make. The wrapping has small gaps, and the pulse leaps from gap to gap instead of creeping along. That is how it reaches about 100 metres per second.
+
+The slowest fibres have no wrapping. Both kinds carry news of pain. Stub your toe and you feel a sharp first pain almost at once. A dull, spreading ache arrives a second or so later. The same injury sent two messages, at two speeds.
 - e.g. Myelin goes on being added to nerve fibres all through childhood and into a person's twenties.
-### Between one nerve cell and the next is a tiny gap, crossed by a chemical · *defined*
+### Synapse · *defined*
+**In short:** A tiny gap lies between nerve cells, and a chemical crosses it.
+
 **Definition:** A synapse is the place where one neuron passes a message to another cell. At most synapses the electrical pulse stops. A chemical called a neurotransmitter crosses a very narrow gap and starts a new pulse on the other side.
 
-Neurons do not join up like water pipes. The end of one fibre stops just short of the next cell. The gap is far too narrow to see with an ordinary microscope. When a pulse reaches the end, tiny packets of chemical burst open into the gap. The chemical drifts across and fits into matching sockets on the next cell, and that cell fires a pulse of its own. Then the chemical is cleared away. This step takes about a thousandth of a second, so a path with many synapses is slower than a path with few. A synapse also lets a cell add up many inputs before firing.
+A pulse runs to the end of a fibre. What happens next? Neurons do not join up like water pipes. The end of one fibre stops just short of the next cell. This meeting place is called a synapse. The gap is far too narrow to see with an ordinary microscope.
+
+When the pulse arrives, tiny packets of chemical burst open into the gap. This chemical messenger, a neurotransmitter, drifts across and fits into matching sockets on the next cell. That cell fires a pulse of its own. Then the chemical is cleared away.
+
+This step takes about a thousandth of a second, so a path with many synapses is slower than a path with few. A synapse also lets a cell add up many inputs before firing.
 - e.g. In 1921 Otto Loewi kept two frog hearts beating in salt solution. He slowed one by its nerve, moved its fluid to the second heart, and the second heart slowed too. A chemical had carried the message.
 - e.g. The medicine a dentist injects blocks the ion gates in nerve fibres, so no pain message leaves the tooth for an hour or two.
 - e.g. A single neuron in the brain may have thousands of synapses on it.
 - **Camillo Golgi, an Italian doctor, who invented the stain that first showed whole neurons in 1873:** The nervous system is one continuous net, with every fibre fused to the next.
 - **Santiago Ramón y Cajal, a Spanish doctor, using Golgi's own stain from 1887:** Each neuron is a separate cell, and the cells only touch. The two men shared the Nobel Prize in 1906 and argued against each other in their prize lectures. Electron microscopes in the 1950s showed the gap and settled the matter for Cajal.
 - **John Eccles and Henry Dale, in the argument of the 1930s to 1950s nicknamed 'soup against sparks':** Dale held that chemicals cross the gap. Eccles held that electricity jumps across, until his own experiment in 1951 persuaded him otherwise. Later a few purely electrical synapses were found as well, so both kinds exist.
-### The nervous system does three jobs: sensing, working things out and acting · *defined*
+### Sensing and acting · *defined*
+**In short:** The nervous system senses, works things out and then acts.
+
 **Definition:** Sensory neurons carry messages from sensors to the spinal cord and brain. Motor neurons carry messages out to muscles and glands. Between them, in the brain and spinal cord, are neurons that link the two.
 
-Your body has many kinds of sensor: for light, sound, touch, heat, cold, pain, stretch, balance and many chemicals. Each sensor turns something that happens into nerve pulses. The pulses travel inward along sensory neurons. Most arrive at the spinal cord, a rope of nerve tissue as thick as your finger that runs inside your backbone up to your brain. The brain and spinal cord together are called the central nervous system. There, linking neurons compare the news with other news and with memory. Then pulses travel outward along motor neurons to muscles, which act. All the nerves outside the brain and spinal cord are called the peripheral nervous system.
+Now we can follow a whole message through the body. Your body has many kinds of sensor: for light, sound, touch, heat, cold, pain, stretch, balance and many chemicals. Each sensor turns something that happens into nerve pulses.
+
+The pulses travel inward along sensory neurons. Most arrive at the spinal cord, a rope of nerve tissue as thick as your finger that runs inside your backbone up to your brain. The brain and spinal cord together are called the central nervous system.
+
+There, linking neurons compare the news with other news and with memory. Then pulses travel outward along motor neurons to muscles, which act. All the nerves outside the brain and spinal cord are called the peripheral nervous system.
 - e.g. You see a mosquito land on your arm (sensing), judge where she is (working out), and your other hand swings (acting).
 - e.g. Sensors in your muscles tell your brain where your arm is, which is how you can touch your nose with your eyes shut.
 - e.g. Motor neurons also reach glands. The thought of a sour lemon can set your salivary glands working.
-### A reflex is a fast answer that does not wait for the brain to decide · *defined*
+### Reflex · *defined*
+**In short:** A reflex is a fast answer that skips the brain's deciding.
+
 **Definition:** A reflex is a quick, automatic response to a signal. The message goes in along a sensory neuron and crosses over in the spinal cord or the base of the brain. Then the message comes straight out to a muscle. This short path is called a reflex arc.
 
-Your finger brushes a hot tawa. Before you know anything, your arm has pulled back. Here is the path. Heat sensors in the skin fire. Pulses run up the arm to the spinal cord. There, one or two synapses pass the message straight to motor neurons, and your arm muscles pull. At the same time a copy of the message sets off up the cord to the brain. That copy has farther to go. It also has more synapses to cross. So you feel the pain after your hand has already moved. The short path saves a fraction of a second, and with a burn every fraction matters.
+Messages can take a short path or a long one. Your finger brushes a hot tawa. Before you know anything, your arm has pulled back. Here is the path.
+
+Heat sensors in the skin fire. Pulses run up the arm to the spinal cord. There, one or two synapses pass the message straight to motor neurons, and your arm muscles pull. That quick, automatic pull is a reflex.
+
+At the same time a copy of the message sets off up the cord to the brain. That copy has farther to go, with extra synapses to cross. So you feel the pain after your hand has already moved. The short path saves a fraction of a second, and with a burn every fraction matters.
 - e.g. When a doctor taps just below your kneecap, your lower leg kicks. This reflex crosses a single synapse.
 - e.g. Something flies at your face, and your eyelids shut in about a tenth of a second.
 - e.g. Step from a dark room into sunlight, and the dark opening of each eye, the pupil, shrinks by reflex to let in less light.
 - **Charles Sherrington, an English physiologist, in his book of 1906:** Reflexes are the basic units of the nervous system, and they never work alone. The whole system joins them into one smooth action, which he called integration.
 - **Ivan Sechenov, a Russian physiologist, in 1863:** He argued that every act, including thought, is at root a reflex set off by something outside. Most scientists now think this goes too far, because brains are active and make predictions even when nothing arrives from outside.
-### The brain can hold back a reflex, and new reflexes can be learned · *defined*
+### Held and learnt reflexes · *defined*
+**In short:** The brain can hold a reflex back, and practice can teach new ones.
+
 **Definition:** Messages from the brain can strengthen or weaken a reflex. A conditioned reflex is one that a body has learnt by experience.
 
-A reflex is fast, but the brain still has a say. Suppose you are carrying a hot steel tumbler of milk past a crawling baby. The heat says 'drop it'. Messages coming down from your brain hold the reflex back for a few seconds, and you put the tumbler down safely. Reflexes can also be learnt. In St Petersburg around 1900, Ivan Pavlov sounded a signal each time he fed his dogs. After many repeats, the dogs' mouths watered at the signal alone. Their bodies had joined a new signal to an old response. You have many learnt reflexes of this kind.
+A reflex is fast, but the brain still has a say. Suppose you are carrying a hot steel tumbler of milk past a crawling baby. The heat says 'drop it'. Messages coming down from your brain hold the reflex back for a few seconds, and you put the tumbler down safely.
+
+Reflexes can also be learnt. In St Petersburg around 1900, Ivan Pavlov sounded a signal each time he fed his dogs. After many repeats, the dogs' mouths watered at the signal alone. Their bodies had joined a new signal to an old response. Scientists call this a conditioned reflex.
+
+You have many learnt reflexes of this kind.
 - e.g. Your mouth may water at the sound of a pressure cooker whistle or the smell of tadka before any food reaches you.
 - e.g. A learner on a bicycle thinks about every wobble. After months of practice the corrections happen without thought.
 - e.g. A goalkeeper trains for years so that the dive begins before she has time to think the word 'dive'.
-### Reaction time is the wait between a signal and your answer to it · *defined*
+### Reaction time · *defined*
+**In short:** Reaction time is how long you take to answer a signal.
+
 **Definition:** Reaction time is the time from the moment a signal reaches your sensors to the moment your body begins to respond on purpose.
 
-When you catch a dropped ruler, the message takes a long path. Light enters your eye. Sensor cells fire. Pulses run to the back of your brain, where sight is worked on. Other parts of the brain judge that the ruler is moving and choose to grip. Pulses run down the spinal cord and out along your arm. The finger muscles shorten. For most people all of this takes about one-fifth of a second. A ruler falls faster and faster, so the distance fallen tells you the time. A fall of 5 centimetres takes 0.10 seconds. A fall of 10 centimetres takes 0.14 seconds, 15 centimetres takes 0.17, 20 takes 0.20, and 30 takes 0.25.
+A reflex skips the brain. A choice does not. Catch a ruler dropped by a friend, and the message takes a long path. Light enters your eye and sensor cells fire. Pulses run to the back of your brain, where sight is worked on. Other parts of the brain judge that the ruler is moving and choose to grip. Pulses run down the spinal cord and out along your arm.
+
+For most people all of this takes about one-fifth of a second. That wait is your reaction time.
+
+You can measure it with the ruler. A ruler falls faster and faster, so the distance fallen tells you the time. A fall of 5 centimetres takes 0.10 seconds. A fall of 10 centimetres takes 0.14 seconds, 15 centimetres takes 0.17, 20 takes 0.20, and 30 takes 0.25.
 - e.g. In sprint races, a runner who leaves the blocks less than one-tenth of a second after the gun is judged to have started falsely. No human reacts that fast.
 - e.g. A reflex such as a blink is quicker than a reaction, because the reflex path skips the judging and choosing.
 - e.g. Your own times will vary from try to try, which is why you take several tries and find the middle value.
-### The kind of signal, what you expect, tiredness and practice all change reaction time · *defined*
+### What changes reaction time · *defined*
+**In short:** Your reaction time changes with the signal, what you expect, tiredness and practice.
+
 **Definition:** Reaction time is not one fixed number for a person. Reaction time changes with the sense used, the number of choices, attention, tiredness and practice.
 
-Most people react a little faster to a sound or a touch than to a sight. The eye's sensor cells take longer to turn light into pulses than the ear's take with sound. Knowing what is coming helps: you are quicker when you expect the drop. Choice slows you. Pressing one button for one light is quick. Choosing among four buttons for four lights takes much longer, because the brain must sort before acting. Tiredness and doing two things at once slow everyone. Practice at one task shortens the time for that task. Reaction time also changes across a life, and differs between people. This says nothing about how well anyone thinks.
+So your time is not one fixed number. Try the ruler test in different ways, and it changes.
+
+Most people react a little faster to a sound or a touch than to a sight. The eye's sensor cells take longer to turn light into pulses than the ear's take with sound.
+
+Knowing what is coming helps: you are quicker when you expect the drop. Choice slows you. Pressing one button for one light is quick. Choosing among four buttons for four lights takes much longer, because the brain must sort before acting.
+
+Tiredness and doing two things at once slow everyone. Practice at one task shortens the time for that task. Reaction time also changes across a life, and differs between people. This says nothing about how well anyone thinks.
 - e.g. A driver reading a phone message reacts far more slowly to a child stepping into the road.
 - e.g. After a poor night's sleep, most people's ruler catches come out longer.
 - e.g. A carrom player, a tabla player and a typist are each very quick at their own task and ordinary at the others.
-### In sport and on the road, reacting is too slow, so the brain predicts · *defined*
+### Predicting ahead · *defined*
+**In short:** Some events are too fast to react to, so the brain predicts.
+
 **Definition:** When events happen faster than reaction time allows, a skilled brain uses early clues to predict what will happen and starts the movement in advance.
 
-A fast bowler sends the ball at about 140 kilometres per hour, which is about 39 metres each second. The ball covers the 18 metres or so to the batter in under half a second. The batter needs about a fifth of a second just to react. The swing takes longer. If she waited to see where the ball was going, the ball would be past her. Studies of skilled batters, such as one by Michael Land and Peter McLeod in 2000, show what they do instead. They read the bowler's arm and the first part of the flight, then look ahead to where the ball will bounce.
+Reaction time has a limit, and a sum shows it. A fast bowler sends the ball at about 140 kilometres per hour, which is about 39 metres each second. The ball covers the 18 metres or so to the batter in under half a second.
+
+The batter needs about a fifth of a second just to react. The swing takes longer. If she waited to see where the ball was going, the ball would be past her.
+
+Studies of skilled batters, such as one by Michael Land and Peter McLeod in 2000, show what they do instead. They read the bowler's arm and the first part of the flight, then look ahead to where the ball will bounce. Early clues let the brain predict.
 - e.g. A scooter at 36 kilometres per hour covers 10 metres each second. If the rider takes one second to notice and reach the brake, the scooter travels 10 metres before the braking even starts.
 - e.g. Road engineers place warning signs well before a bend or a school, to give drivers reaction time.
 - e.g. When you catch a ball, your hand goes to where the ball will be, not to where you last saw the ball.
 - **Sports scientists such as Bruce Abernethy, who studied racket and bat sports:** Experts are not much quicker than beginners on plain reaction tests. Their advantage is in reading early clues from the opponent's body.
 - **Neuroscientists who study prediction, such as Karl Friston and Anil Seth:** Prediction is not special to sport. The brain is guessing ahead all the time, in seeing, hearing and moving, and uses the senses mainly to correct the guesses. This is a leading idea, and how far it explains the whole brain is still argued.
-### The human brain has about 86 billion neurons, and uses about one-fifth of the body's energy at rest · *defined*
-**Definition:** The brain is the large mass of nerve tissue inside the skull. An adult human brain weighs about 1.3 kilograms and holds about 86 billion neurons, with about as many helper cells.
+### Parts of the brain · *defined*
+**In short:** The brain has three main parts.
 
-For decades books said the brain has 100 billion neurons, though nobody had counted. In 2009 the Brazilian scientist Suzana Herculano-Houzel and her team found a way. They dissolved brains into a liquid in which each cell's centre stayed whole, then counted the centres in a measured drop. The answer was about 86 billion. The brain has three main parts. The cerebrum is the large wrinkled part on top, used in sensing, moving, speaking and thinking. The cerebellum is at the back, low down, and smooths and times movements. The brainstem joins the brain to the spinal cord and keeps breathing and heartbeat going.
+**Definition:** The brain is the large mass of nerve tissue inside the skull. Its three main parts are the cerebrum, the cerebellum and the brainstem.
+
+We have followed messages to the brain many times. Now let us look at the brain itself. It sits inside your skull and has three main parts.
+
+The cerebrum is the large wrinkled part on top. It is used in sensing, moving, speaking and thinking.
+
+The cerebellum is at the back, low down. It smooths and times movements.
+
+The brainstem joins the brain to the spinal cord and keeps breathing and heartbeat going.
 - e.g. The cerebellum is small but holds most of the brain's neurons, about 69 billion of them.
+### Counting neurons · *defined*
+**In short:** The brain has about 86 billion neurons and uses a fifth of the body's energy at rest.
+
+**Definition:** An adult human brain weighs about 1.3 kilograms and holds about 86 billion neurons, with about as many helper cells.
+
+How many neurons fill those parts? For decades books said the brain has 100 billion neurons, though nobody had counted. In 2009 the Brazilian scientist Suzana Herculano-Houzel and her team found a way.
+
+They dissolved brains into a liquid in which each cell's centre stayed whole. Then they counted the centres in a measured drop. The answer was about 86 billion.
+
+The brain is small, yet it uses a large share of the energy your body spends at rest.
 - e.g. The brain is about 2 parts in every 100 of your body's weight. It uses about 20 parts in every 100 of the energy your resting body spends.
 - e.g. The helper cells, called glia, feed neurons, make the myelin wrapping and clear away waste.
-### Different parts of the brain do different work, and no part works alone · *defined*
+### Regions of the brain · *defined*
+**In short:** Different parts of the brain do different jobs, but none works alone.
+
 **Definition:** Some regions of the brain are needed for particular tasks, such as seeing or speaking. Every real task uses many regions working together across both halves.
 
-In 1861 the French doctor Paul Broca examined the brain of a patient who seemed to understand speech but could say only one syllable. A region on the left side, towards the front, was damaged. That region is needed for producing speech in most people. Sight is worked on at the back of the brain. A strip across the top controls movement, and the left half of the brain moves the right side of the body. So the brain does have a map. But pictures of working brains show that even reading one word uses many regions on both sides, linked by a thick bridge of fibres.
+Can we say which part does what? Partly. In 1861 the French doctor Paul Broca examined the brain of a patient who seemed to understand speech but could say only one syllable. A region on the left side, towards the front, was damaged. That region is needed for producing speech in most people.
+
+Sight is worked on at the back of the brain. A strip across the top controls movement, and the left half of the brain moves the right side of the body. So the brain does have a map.
+
+But pictures of working brains show that even reading one word uses many regions on both sides, linked by a thick bridge of fibres.
 - e.g. A hard knock on the back of the head can make a person 'see stars', because the seeing region is there.
 - e.g. The brain itself has no pain sensors. Surgeons can operate on it while the patient is awake and talking, which helps them avoid the speech regions.
 - e.g. You do not use only a tenth of your brain. Scans show activity all through the brain over a day, even in sleep.
 - **Roger Sperry and Michael Gazzaniga, in studies from the 1960s:** In a few patients the bridge between the two halves had been cut to treat severe seizures. Tests showed that the left half is usually better with speech and the right half with shapes and faces. Sperry shared a Nobel Prize for this in 1981.
 - **Jared Nielsen, Jeffrey Anderson and their team at the University of Utah, in 2013:** Popular books turned Sperry's findings into the claim that each person is 'left-brained' or 'right-brained'. The Utah team scanned more than a thousand people and found no sign of this. People use both halves about equally.
-### The brain changes with use, all through life · *defined*
+### Neuroplasticity · *defined*
+**In short:** Practice rebuilds the brain, all through life.
+
 **Definition:** Neuroplasticity is the ability of the brain to change its connections in response to what a person does and learns. Even the size of some regions can change.
 
-Each time you practise something, the synapses along the paths you use grow stronger, and unused ones weaken. In 2000 Eleanor Maguire and her team in London scanned the brains of the city's taxi drivers, who must learn thousands of streets by heart. A region used for finding the way was larger in the drivers than in other people, and larger still in those who had driven longest. In the 1960s Marian Diamond had shown something similar in rats. Rats raised with toys and companions grew a thicker outer brain layer than rats raised alone in bare cages. So a brain is never a finished thing. What you do with it rebuilds it.
+The map of the brain is not fixed. Each time you practise something, the synapses along the paths you use grow stronger, and unused ones weaken. Scientists call this neuroplasticity.
+
+In 2000 Eleanor Maguire and her team in London scanned the brains of the city's taxi drivers, who must learn thousands of streets by heart. A region used for finding the way was larger in the drivers than in other people, and larger still in those who had driven longest.
+
+In the 1960s Marian Diamond had shown something similar in rats. Rats raised with toys and companions grew a thicker outer brain layer than rats raised alone in bare cages.
+
+So a brain is never a finished thing. What you do with it rebuilds it.
 - e.g. Learning to read changes the brain: a region that responds to written words develops only in people who learn to read.
 - e.g. Vilayanur Ramachandran is a neuroscientist born in Tamil Nadu. In the 1990s he found that some people who had lost an arm still felt pain in the missing hand. Watching the other hand in a mirror could ease the pain. The brain's map of the body had been redrawn.
 - e.g. After a stroke damages one region, practice can sometimes train nearby regions to take over part of the lost work.
-### A bigger brain is not a cleverer brain, and brains cannot be ranked · *defined*
+### Brain size · *defined*
+**In short:** A bigger brain is not a cleverer brain.
+
 **Definition:** Brain size depends largely on body size. Among humans, differences in brain size do not tell us how well a person thinks, and among species there is no single scale of cleverness.
 
-A sperm whale's brain weighs about 8 kilograms and an elephant's about 5, against about 1.3 for a human. A crow's brain is the size of a walnut. Yet crows make and use tools and solve puzzles in several steps, because birds pack their neurons very densely. In the 1800s some European scientists measured skulls and claimed the results proved that men were cleverer than women and Europeans cleverer than others. Their methods were biased and their conclusions were wrong. Around 1900 the statistician Alice Lee measured the heads of living scientists and found no link between skull size and achievement. Each brain fits the life of its owner.
+Does a larger brain mean a cleverer one? Look at the numbers. A sperm whale's brain weighs about 8 kilograms and an elephant's about 5, against about 1.3 for a human. A crow's brain is the size of a walnut. Yet crows make and use tools and solve puzzles in several steps, because birds pack their neurons very densely.
+
+In the 1800s some European scientists measured skulls and claimed the results proved that men were cleverer than women and Europeans cleverer than others. Their methods were biased and their conclusions were wrong.
+
+Around 1900 the statistician Alice Lee measured the heads of living scientists and found no link between skull size and achievement. Each brain fits the life of its owner.
 - e.g. Albert Einstein's brain weighed about 1,230 grams, a little less than the average.
 - e.g. A honeybee's brain has about a million neurons, and a bee can learn colours, routes and even simple counting.
 - e.g. Men's brains are a little larger on average because men's bodies are larger on average. Large studies find no difference in overall thinking ability between the sexes.
 - **Paul Broca and other skull-measurers of the 1800s:** They held that brain size showed mental ability, and ranked sexes and peoples by it. Their methods were shaped by what they already believed.
 - **Alice Lee in 1901, and Gina Rippon, a British neuroscientist writing in 2019:** Size tells us about body size, not ability. Rippon adds that the average differences between men's and women's brains are small and overlap a great deal, and that lives shape brains. Experience also shapes them.
-### Nervous systems come in many shapes: octopus, jellyfish and honeybee · *defined*
+### Many nervous systems · *defined*
+**In short:** Nervous systems come in many shapes, from octopus to jellyfish to bee.
+
 **Definition:** Animals have evolved very different arrangements of neurons. Some have one large brain, some have many small centres, and some have a net with no centre.
 
-An octopus has about 500 million neurons, and about two-thirds of them are in the eight arms. Each arm can work out how to explore a crack while the brain attends to something else. A jellyfish has no brain in a head. Their neurons form a net spread through the body. In 2023 a team in Denmark and Germany reported that tiny box jellyfish learnt to stay away from obstacles they had bumped into. An earthworm has a cord of nerve tissue along the body with a small swelling in each segment. Sensing, deciding and remembering do not need one particular layout.
+So brains cannot be ranked by size. They also come in many shapes. An octopus has about 500 million neurons, and about two-thirds of them are in the eight arms. Each arm can work out how to explore a crack while the brain attends to something else.
+
+A jellyfish has no brain in a head. Their neurons form a net spread through the body. In 2023 a team in Denmark and Germany reported that tiny box jellyfish learnt to stay away from obstacles they had bumped into.
+
+An earthworm has a cord of nerve tissue along the body with a small swelling in each segment. Sensing, deciding and remembering do not need one particular layout.
 - e.g. A cut-off octopus arm still pulls away from a pinch for some time, because the arm's own neurons run the response.
 - e.g. A starfish has a ring of nerves round the mouth and a nerve along each arm, and moves as one body.
 - e.g. Insects such as bees and ants have a brain in the head and smaller nerve centres along the body that run the legs and wings.
-### Messages without nerves: plants, slime moulds and single cells also sense and respond · *debated*
+### Signals without nerves · *debated*
+**In short:** Plants, slime moulds and single cells also sense and respond.
+
 **Definition:** Living beings with no neurons carry electrical and chemical signals too, and some change their behaviour with experience. Scientists disagree about whether to call this thinking.
 
-Thinking is a basic process of life: sensing, sending signals, comparing and choosing. Neurons are one kind of equipment for the work. Touch a touch-me-not plant, and an electrical signal runs along the leaf and the leaflets fold. In the early 1900s in Kolkata, Jagadish Chandra Bose built instruments fine enough to record such signals in plants. A Venus flytrap shuts only after two touches within about half a minute, so the plant keeps count. A slime mould, who is a single giant cell, can find the shortest path through a maze to food. Many scientists describe all this as automatic responses and reserve 'thinking' for animals with brains.
+If layouts differ so much, do living beings need nerves at all? Thinking is a basic process of life: sensing, sending signals, comparing and choosing. Neurons are one kind of equipment for the work.
+
+Touch a touch-me-not plant, and an electrical signal runs along the leaf and the leaflets fold. In the early 1900s in Kolkata, Jagadish Chandra Bose built instruments fine enough to record such signals in plants.
+
+A Venus flytrap shuts only after two touches within about half a minute, so the plant keeps count. A slime mould, who is a single giant cell, can find the shortest path through a maze to food.
+
+Many scientists describe all this as automatic responses and reserve 'thinking' for animals with brains.
 - e.g. In 2018 Masatsugu Toyota, Simon Gilroy and their team filmed a signal spreading from a bitten leaf to far leaves. The signal reached distant leaves within about two minutes. The chemical that carried it also carries messages at many of our own synapses.
 - e.g. In 2014 Monica Gagliano reported that touch-me-not plants dropped gently many times stopped folding their leaves, and still held back weeks later. Some researchers question her methods.
 - e.g. In 2000 Toshiyuki Nakagaki showed a slime mould shrinking their body to the shortest route between two food sources in a maze.
 - **Jagadish Chandra Bose, and today Stefano Mancuso, František Baluška and Monica Gagliano:** Plants sense, signal, remember and choose. The same ion flows and some of the same chemicals are at work as in animals. Plants have a kind of intelligence spread through the whole body.
 - **Lincoln Taiz and co-authors, plant scientists, in 2019:** Plant signals are real but far slower and less organised than nerve signals. Plants have nothing like a brain, and in their view there is no evidence that plants have experiences. They consider the word 'neurobiology' misleading for plants.
-### Heart or head? The old argument about where the mind lives · *defined*
+### Heart or head · *defined*
+**In short:** People once placed the mind in the heart. Later they found the brain.
+
 **Definition:** Many ancient cultures placed thought and feeling in the heart. Injuries and experiments later showed that the brain is the main organ of sensing, moving and thinking. The heart and gut have nerve networks too.
 
-When you are frightened, your heart pounds. When you are sad, your chest feels heavy. Nothing seems to happen in your head. So placing the mind in the heart was a reasonable reading of experience. Egyptian embalmers usually pulled the brain out through the nose and threw it away. They treated the heart with care. In Greece, Aristotle taught that the heart thinks and the brain cools the blood. The Charaka Samhita, an old Indian book of medicine, describes the heart as the seat of consciousness. Other Greek doctors, the school of Hippocrates among them, argued for the brain. They had seen that head injuries change speech, movement and thought.
+So far the brain has been the star. People did not always think so. When you are frightened, your heart pounds. When you are sad, your chest feels heavy. Nothing seems to happen in your head. So placing the mind in the heart was a reasonable reading of experience.
+
+Egyptian embalmers usually pulled the brain out through the nose and threw it away. They treated the heart with care. In Greece, Aristotle taught that the heart thinks and the brain cools the blood. The Charaka Samhita, an old Indian book of medicine, describes the heart as the seat of consciousness.
+
+Other Greek doctors, the school of Hippocrates among them, argued for the brain. They had seen that head injuries change speech, movement and thought.
 - e.g. About 1,800 years ago the doctor Galen cut a nerve in the neck of a squealing pig. The squeal stopped while the pig went on breathing. The voice was controlled through nerves from the brain.
 - e.g. We still say 'learn it by heart' and 'manasu' with a hand on the chest, long after the science changed.
 - e.g. The oldest known writing that mentions the brain is an Egyptian medical papyrus, a copy from about 1600 BCE, describing head wounds.
 - **Aristotle in Greece and the Charaka Samhita in India:** The heart is the centre of feeling and awareness. It is warm, it moves, and it answers every emotion at once.
 - **The Hippocratic doctors of Greece, and some Indian medical writers such as the author of the Bhela Samhita:** The brain, or the head, is where sensing and thinking happen. The Greek doctors pointed to the effects of head injuries.
 - **Michael Gershon, an American scientist, in 1998, on the gut:** The gut wall holds at least a hundred million neurons, by some counts hundreds of millions, that can run digestion without the brain. The heart has a small nerve network of its own. The gut, heart and brain signal to each other all day. So the old view was not foolish: feeling does involve the whole body.
-### What is consciousness? Science has no final answer · *idea*
+### Consciousness · *idea*
+**In short:** Science has no final answer on what consciousness is.
+
 **Definition:** Consciousness is the inner experience of being aware, and science has no agreed definition of it and cannot yet say why brains come with it.
 
-You know what it is like to taste a ripe mango or to feel a stubbed toe. That inner side is what most scientists mean by the word. They can show which brain regions are busy during each experience. In 1995 the philosopher David Chalmers pointed out the gap. Explaining what the brain does is hard. Explaining why the doing comes with an experience is harder, and nobody has managed it. Consciousness is the ground that everything arises from, bodies and brains included. Most neuroscientists think instead that brains produce it. What do you think, and how would you test it?
+Heart or head, one question is left: what is it like to be aware? You know what it is like to taste a ripe mango or to feel a stubbed toe. That inner side is what most scientists mean by consciousness. They can show which brain regions are busy during each experience.
+
+In 1995 the philosopher David Chalmers pointed out the gap. Explaining what the brain does is hard. Explaining why the doing comes with an experience is harder, and nobody has managed it.
+
+Some teachers say consciousness is the ground that everything arises from, bodies and brains included. Most neuroscientists think instead that brains produce it. What do you think, and how would you test it?
 - e.g. Under a general anaesthetic, experience stops and later returns. How the medicines switch experience off is only partly understood.
 - e.g. You are not aware of most of what your nervous system does: keeping balance, timing breaths, steering a spoon to your mouth.
 - e.g. Nobody can yet say for sure whether a bee, an octopus or a computer program has any inner experience, because there is no agreed test.
 - **Most neuroscientists, for example Anil Seth in Britain:** Experience is something living brains do, tied closely to how a brain predicts and regulates the body. Explain those processes well enough and the mystery will shrink.
 - **Giulio Tononi and Christof Koch, with their integrated information theory:** Any system whose parts share information in a tightly joined way has some degree of experience. On this view experience could be widespread in nature. In 2023 more than a hundred researchers signed a letter calling the theory unscientific, and others defended it.
 - **The Upanishads and the Advaita teachers of India:** Consciousness is not made by the body. It is what everything, the body included, appears in. The brain shapes what a person experiences but does not create the experiencing.
-### Engineers now read and send nerve signals · *defined*
+### Reading nerve signals · *defined*
+**In short:** Engineers now read nerve signals and send them too.
+
 **Definition:** Because nerve messages are electrical, instruments can detect them from outside the body, and small devices can send signals into nerves.
 
-In 1924 the German doctor Hans Berger put metal discs on a person's head and recorded faint rhythms of electricity from the brain beneath. His method, called EEG, is used today to study sleep and to find the source of seizures. A cochlear implant helps some people who are deaf. A small microphone picks up sound, and a row of tiny wires placed in the inner ear sends matching pulses straight to the hearing nerve. Some artificial hands read the electrical signals of the muscles left in the arm, and open or close in answer. Since 2004, people who cannot move have steered a computer pointer using signals read from their brains.
+Last, we put the electrical pulses to use. Because nerve messages are electrical, instruments can detect them from outside the body.
+
+In 1924 the German doctor Hans Berger put metal discs on a person's head and recorded faint rhythms of electricity from the brain beneath. His method, called EEG, is used today to study sleep and to find the source of seizures.
+
+A cochlear implant helps some people who are deaf. A small microphone picks up sound, and a row of tiny wires placed in the inner ear sends matching pulses straight to the hearing nerve.
+
+Some artificial hands read the electrical signals of the muscles left in the arm, and open or close in answer. Since 2004, people who cannot move have steered a computer pointer using signals read from their brains.
 - e.g. A heart tracing, called an ECG, uses the same idea as EEG: the heart's muscle also works by electrical pulses.
 - e.g. A pacemaker sends small timed pulses to keep a heart beating steadily.
 - e.g. Many Deaf people use sign languages, which are full languages, and some choose not to have an implant. Both are good ways to live.

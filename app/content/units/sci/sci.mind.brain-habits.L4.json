@@ -42,7 +42,7 @@
    "concept": "Every habit has three parts: a cue, an action and a reward.",
    "status": "defined",
    "definition": "In a habit, a cue sets off an action, and a reward at the end tells the brain that the action was worth storing.",
-   "description": "Now that we can spot a cue, let us see what comes after it.\n\nPicture a rat in a T-shaped maze in the 1990s, in the laboratory of Ann Graybiel. A click sounded, a gate opened, and chocolate waited down one arm. The click was the cue, the run was the action, and the chocolate was the reward.\n\nEvery habit has these three parts. A phone buzzes, you pick it up, and you get something new to look at.\n\nThe reward is what tells the brain that the action was worth storing.",
+   "description": "Now that we can spot a cue, let us see what comes after it.\n\nPicture a rat in a T-shaped maze in the 1990s, in the laboratory of Ann Graybiel. A click sounded, a gate opened, and chocolate waited down one arm. The click was the cue, the run was the action, and the chocolate was the reward.\n\nEvery habit has these three parts. A phone buzzes, you pick it up, and you get something new to look at.\n\nWithout the reward, the brain has little reason to keep the habit.",
    "examples": [
     "Cue: a phone buzz. Action: picking it up. Reward: something new to look at.",
     "Cue: feeling bored. Action: opening the snack tin. Reward: a sweet taste."
@@ -100,7 +100,7 @@
    "concept": "It took about two months on average, and it varied a lot. It is not 21 days.",
    "status": "defined",
    "definition": "The time for a new action to become automatic varies widely between people and actions. In the best-known study, the middle value was about two months.",
-   "description": "Once we know how a habit is built, how long does it take? Many books say 21 days.\n\nThat number comes from Maxwell Maltz, a surgeon who wrote in 1960 that his patients took at least about 21 days to get used to a changed face. He was not measuring habits.\n\nIn 2009 Phillippa Lally in London asked 96 people to choose one new daily action, such as eating a fruit with lunch. Each day they rated how automatic it felt. On average it took 66 days to level off. The quickest person took 18 days and the slowest was heading for 254.\n\nMissing one day made almost no difference.",
+   "description": "Once we know how a habit is built, how long does it take? Many books say 21 days.\n\nThat number comes from Maxwell Maltz, a surgeon. In 1960 he wrote that his patients took at least about 21 days to get used to a changed face. He was not measuring habits.\n\nIn 2009 Phillippa Lally in London asked 96 people to choose one new daily action, such as eating a fruit with lunch. Each day they rated how automatic it felt. On average it took 66 days to level off. The quickest person took 18 days and the slowest was heading for 254.\n\nMissing one day made almost no difference.",
    "examples": [
     "Drinking a glass of water after breakfast became automatic much faster than doing 50 sit-ups after morning coffee.",
     "A habit tied to a fixed cue, such as 'after I put my plate in the sink', formed faster than one tied to a clock time."
@@ -243,7 +243,7 @@
    "concept": "Scientists disagree about whether sweets and screens are truly addictive.",
    "status": "debated",
    "definition": "Addiction means continuing something despite serious harm, with loss of control. Whether heavy use of screens or sugar fits that word is disputed.",
-   "description": "If sweets and screens pull this hard, are we addicted to them? The phrase 'addicted to my phone' is everywhere, but the evidence is less clear.\n\nIn 2019 the World Health Organization added 'gaming disorder' to its list of health conditions, for the small number of players whose gaming seriously damages daily life for a year or more. Other researchers warned that this labels a normal hobby as an illness.\n\nStudies of screen time and children's well-being also disagree. Popular advice about a 'dopamine fast', meaning a day without fun to reset the brain, has no good evidence behind it.\n\nA family that is worried about one person's habits can ask a doctor.",
+   "description": "If sweets and screens pull this hard, are we addicted to them? The phrase 'addicted to my phone' is everywhere, but the evidence is less clear.\n\nIn 2019 the World Health Organization added 'gaming disorder' to its list of health conditions. It is for the small number of players whose gaming seriously damages daily life for a year or more. Other researchers warned that this labels a normal hobby as an illness.\n\nStudies of screen time and children's well-being also disagree. Popular advice about a 'dopamine fast', meaning a day without fun to reset the brain, has no good evidence behind it.\n\nA family that is worried about one person's habits can ask a doctor.",
    "examples": [
     "In 2019 Amy Orben and Andrew Przybylski analysed data on more than 350,000 young people. The link between screen use and lower well-being was real but very small, about the same size as the link with eating potatoes.",
     "Rats given sugar water for 12 hours a day, after 12 hours with no food, will binge on it, as Nicole Avena reported in 2008. Critics say this shows the effect of being kept hungry between times as much as the effect of sugar."
@@ -274,7 +274,7 @@
    "examples": [
     "A person who keeps the biscuit tin on a high shelf tends to eat fewer biscuits than one who keeps the tin on the table. A few seconds of extra effort is enough to break the chain.",
     "'When I put my school bag down, I will fill my water bottle' works better than 'I will drink more water'.",
-    "In a small study at two schools in Bangladesh, bright paths and footprints painted from the toilet to the handwashing tap were reported in 2016 to raise handwashing with soap a great deal. The paint was the cue."
+    "A small study at two schools in Bangladesh painted bright paths and footprints from the toilet to the handwashing tap. In 2016 it was reported to raise handwashing with soap a great deal. The paint was the cue."
    ],
    "perspectives": [],
    "one_view": "That old habits persist and return with their cues has been shown in many animals, including humans.",
@@ -351,7 +351,7 @@
    "concept": "Brain activity starts before we say we decided. What that means is argued.",
    "status": "debated",
    "definition": "Brain activity that leads to a movement can be detected before the person reports deciding to move. What this means for choice is disputed, and 'free will' has no agreed definition in science.",
-   "description": "If we cannot always see why we act, when do we decide? One famous experiment asked this.\n\nIn 1983 Benjamin Libet asked people to flick a wrist whenever they felt like it, and to note where a fast clock hand stood when they first felt the urge. Electrodes on the head showed a slow build-up of brain activity about half a second before the movement. The people reported deciding only about a fifth of a second before.\n\nSo the brain seemed to begin first. Many concluded that conscious choice is a story told afterwards.\n\nIn 2012 Aaron Schurger offered another reading. The build-up may be ordinary background ripples in the brain. The movement happens when a ripple crosses a threshold, and the ripple before it is only visible afterwards.",
+   "description": "If we cannot always see why we act, when do we decide? One famous experiment asked this.\n\nIn 1983 Benjamin Libet asked people to flick a wrist whenever they felt like it. They also noted where a fast clock hand stood when they first felt the urge. Electrodes on the head showed a slow build-up of brain activity about half a second before the movement. The people reported deciding only about a fifth of a second before.\n\nSo the brain seemed to begin first. Many concluded that conscious choice is a story told afterwards.\n\nIn 2012 Aaron Schurger offered another reading. The build-up may be ordinary background ripples in the brain. The movement happens when a ripple crosses a threshold, and the ripple before it is only visible afterwards.",
    "examples": [
     "A batter facing a fast bowler must begin the stroke before there is time to think it through. Afterwards it feels like a decision.",
     "Libet himself thought people keep a 'veto', a last instant in which a started action can be stopped."
