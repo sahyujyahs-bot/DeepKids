@@ -22,10 +22,11 @@
  ],
  "explanations": [
   {
-   "concept": "We measure when a guess is not good enough",
+   "term": "Why we measure",
+   "concept": "We measure when a guess is not good enough.",
    "status": "defined",
    "definition": "Measuring is finding out how much there is of something, as a number, so that different people can agree on it.",
-   "description": "For many things a guess will do. You do not measure how far to step over a puddle. But think of the times a guess is not enough. A shopkeeper sells you rice, and both of you want to know it is one full kilogram. A nurse gives a baby medicine, and a little too much could harm. A train leaves at 6.15, not 'in the early evening'. A tailor cuts cloth that cannot be un-cut. In each case two people must agree, or a mistake would cost money, health or time. That is when people measure. Measuring turns 'a lot' and 'a little' into numbers that can be checked.",
+   "description": "Let us start with something you do every day. Often a guess is enough, and nobody measures how far to step over a puddle.\n\nNow think of the times a guess fails. A shopkeeper sells you rice, and you both want one full kilogram. A nurse gives a baby medicine, and a little too much could harm. A train leaves at 6.15, not 'in the early evening'. A tailor cuts cloth that cannot be un-cut.\n\nIn each case two people must agree, or a mistake would cost money, health or time. That is when people measure. Measuring turns 'a lot' and 'a little' into numbers that can be checked.\n\nThe rest of this lesson shows how people learned to do it well.",
    "examples": [
     "Buying goods: 2 kilograms of onions, half a litre of milk, 3 metres of cloth, 5 litres of petrol.",
     "Telling time: the school bell, a bus timetable, how long to boil an egg.",
@@ -39,10 +40,11 @@
    "context": "This card gives the everyday reasons for measuring, before any units or instruments."
   },
   {
-   "concept": "Measuring is comparing with a unit and counting",
+   "term": "Units and counting",
+   "concept": "To measure, count how many units fit.",
    "status": "defined",
    "definition": "A unit is a fixed amount that we choose to compare other amounts with. A measurement is a number together with its unit.",
-   "description": "To measure a table you pick something to compare it with, such as one hand span. That chosen amount is called a unit. Then you count how many units fit. If nine fit, the table is nine hand spans wide. Every measurement works this way, however clever the instrument. A ruler is a strip with the unit already marked many times, so that the counting is done for you. This means a measurement always has two parts: a number and a unit. '5' alone says nothing. Five what? Five centimetres is the width of a matchbox. Five kilometres is an hour's walk.",
+   "description": "Now that we know why we measure, let us see how. Picture measuring a table with your hand span.\n\nYou pick something to compare the table with, such as one hand span. Then you count how many fit. If nine fit, the table is nine hand spans wide.\n\nThe chosen amount has a name: a unit. A ruler is a strip with the unit already marked many times, so the counting is done for you. Every measurement, however clever the instrument, works this way.\n\nSo every measurement needs both a number and a unit. '5' alone says nothing. Five what? Five centimetres is the width of a matchbox. Five kilometres is an hour's walk.",
    "examples": [
     "'The medicine dose is 5' could mean 5 drops or 5 spoonfuls. The unit decides.",
     "A recipe that says 'add 2 of salt' cannot be followed.",
@@ -54,10 +56,11 @@
    "context": "This card says what measuring is, and why a number without a unit means nothing."
   },
   {
-   "concept": "Body units came first, and they differ from person to person",
+   "term": "Body units",
+   "concept": "The first units came from the body, and bodies differ.",
    "status": "defined",
    "definition": "A body unit is a unit taken from part of the body, such as a finger width, a hand span, a forearm or a foot.",
-   "description": "The first units were always at hand, because they were the hand. People measured cloth by the forearm, from the elbow to the tip of the middle finger. They measured a field by paces and a horse by hand widths. These units are quick, free and always with you. Their fault is plain. A tall weaver's forearm is longer than a short weaver's. Sell cloth by your own arm, and every sale is an argument. Body units work inside one family. They fail between strangers.",
+   "description": "Units have to come from somewhere. The first ones were always at hand, because they were the hand.\n\nPeople measured cloth by the forearm, from the elbow to the tip of the middle finger. They measured a field by paces and a horse by hand widths. These units are quick, free and always with you.\n\nTheir fault is plain. A tall weaver's forearm is longer than a short weaver's. Sell cloth by your own arm, and every sale becomes an argument.\n\nSo body units work inside one family. They fail between strangers.",
    "examples": [
     "A flower seller in Madurai still sells jasmine strings by the muzham, the length of the forearm.",
     "The words foot and hand span are still in daily use, though few people measure with their feet.",
@@ -77,10 +80,11 @@
    "context": "This card shows where units began and why body units were not enough."
   },
   {
-   "concept": "Standard units are much older than the metre: the Harappan weights",
+   "term": "Standard units",
+   "concept": "A standard unit is copied for everyone, so all mean the same.",
    "status": "defined",
    "definition": "A standard unit is a unit that many people agree to keep exactly the same, by copying it from one shared example.",
-   "description": "The cure for quarrelling over units is to make one unit and copy it for everyone. The cities of the Harappan people, who lived along the Indus and in Gujarat about 4,500 years ago, already did this. Archaeologists have found hundreds of small stone cubes there. They are weights for a balance. The smallest common one is a little under one gram. The next ones are 2, 4, 8, 16, 32 and 64 times as heavy, each double the one before. The same weights turn up in cities about a thousand kilometres or more apart. Somebody was making sure that a trader in one city and a trader in another meant the same thing by one weight.",
+   "description": "The cure for quarrelling over units is to make one unit and copy it for everyone. Our oldest proof comes from the Harappan people.\n\nThey lived along the Indus and in Gujarat about 4,500 years ago. Archaeologists have found hundreds of small stone cubes in their cities. These are weights for a balance.\n\nThe smallest common one is a little under one gram. The next ones are 2, 4, 8, 16, 32 and 64 times as heavy, each double the one before.\n\nThe same weights turn up in cities about a thousand kilometres or more apart. Somebody was making sure that a trader in one city and a trader in another meant the same thing by one weight.",
    "examples": [
     "At Lothal in Gujarat a piece of an ivory scale was found. Its marks are about 1.7 millimetres apart, very fine divisions for a scale of that age.",
     "Harappan bricks have the same proportions in city after city: the thickness, width and length are as 1 to 2 to 4.",
@@ -100,10 +104,11 @@
    "context": "This card shows that people in India made standard units thousands of years before the metric system."
   },
   {
-   "concept": "The metric system: one set of units for the whole world",
+   "term": "The metric system",
+   "concept": "One set of units, built on tens, now used across the world.",
    "status": "defined",
    "definition": "The metric system is a set of units built on the metre, the kilogram and the second. Larger and smaller units are made by multiplying or dividing by ten. Its modern form is called the International System of Units, or SI.",
-   "description": "Until about 200 years ago every region had its own units. In the 1790s scientists in France designed a new system meant 'for all people, for all time'. They did not base it on a king's foot. They based the metre on the size of the Earth: one ten-millionth of the distance from the North Pole to the equator. They made every larger and smaller unit by tens, so that sums would be easy. Country after country joined. India passed a law in 1956, and in the years after it the old seer, tola and gaz slowly left the shops. Today scientists in every country, and nearly all shops, use the same units.",
+   "description": "Standard units worked within a city. The next dream was one set for everyone.\n\nUntil about 200 years ago every region had its own units. In the 1790s scientists in France designed a new system meant 'for all people, for all time'. They did not base it on a king's foot. They based the metre on the size of the Earth: one ten-millionth of the distance from the North Pole to the equator.\n\nThey made every larger and smaller unit by tens, so that sums would be easy. Country after country joined.\n\nIndia passed a law in 1956, and in the years after it the old seer, tola and gaz slowly left the shops. Today scientists in every country, and nearly all shops, use the same units.",
    "examples": [
     "Before the change, a seer of rice was a little less than one kilogram, and its size was not exactly the same in every province.",
     "A doctor in Kochi and a doctor in Brazil both write a dose in milligrams and mean the same amount.",
@@ -123,10 +128,11 @@
    "context": "This card tells how the world came to share one system of units, and when India joined."
   },
   {
-   "concept": "Kilo, centi and milli: one unit made big or small by tens",
+   "term": "Kilo, centi and milli",
+   "concept": "Kilo, centi and milli change a unit's size by tens.",
    "status": "defined",
    "definition": "A prefix is a short word put in front of a unit to make it larger or smaller. Kilo means one thousand, centi means one hundredth and milli means one thousandth.",
-   "description": "In the metric system you do not need a new name for every size. You take one unit and put a prefix in front of it. Kilo means a thousand. So a kilometre is 1,000 metres and a kilogram is 1,000 grams. Centi means a hundredth. So 100 centimetres make one metre. Milli means a thousandth. So 1,000 millimetres make one metre, and 1,000 millilitres make one litre. Learn the three prefixes once, and they work for the metre, the gram and the litre alike. Changing from one size to another is only a matter of moving by tens.",
+   "description": "The metric system makes its sizes by tens. Here is the trick that makes this easy.\n\nYou do not need a new name for every size. You take one unit and put a small word in front of it. Kilo makes the unit a thousand times bigger. So a kilometre is 1,000 metres and a kilogram is 1,000 grams.\n\nCenti makes it a hundred times smaller, so 100 centimetres make one metre. Milli makes it a thousand times smaller, so 1,000 millimetres make one metre, and 1,000 millilitres make one litre.\n\nLearn the three once, and they work for the metre, the gram and the litre alike. Changing from one size to another is only a matter of moving by tens.",
    "examples": [
     "Your height may be 130 centimetres. That is 1.3 metres, or 1,300 millimetres.",
     "A 500 millilitre packet of milk is half a litre.",
@@ -139,10 +145,11 @@
    "context": "This card explains the three prefixes that make sense of most labels on packets and rulers."
   },
   {
-   "concept": "Length: the metre and its instruments",
+   "term": "Length and the metre",
+   "concept": "Length is counted in metres, with the instrument that suits the job.",
    "status": "defined",
    "definition": "Length is how long something is from end to end. Its standard unit is the metre.",
-   "description": "A metre is about the distance from the floor to the handle of a door. For small things we use centimetres and millimetres. For journeys we use kilometres. Each size of job has its own instrument. A 15 centimetre ruler suits a line in a notebook. A tailor's soft tape goes round a waist, which a stiff ruler cannot do. A steel tape that rolls into a case measures a room. A car counts kilometres by counting the turns of its wheels. The modern metre is no longer tied to the Earth. Since 1983 it has been defined as the distance light travels in a tiny, exactly stated fraction of a second.",
+   "description": "Now we can use those prefixes on the first unit, the metre. Picture the distance from the floor to the handle of a door. That is about one metre.\n\nFor small things we use centimetres and millimetres. For journeys we use kilometres.\n\nEach size of job has its own instrument. A 15 centimetre ruler suits a line in a notebook. A tailor's soft tape goes round a waist, which a stiff ruler cannot do. A steel tape that rolls into a case measures a room. A car counts kilometres by counting the turns of its wheels.\n\nThe modern metre is no longer tied to the Earth. Since 1983 it has been defined as the distance light travels in a tiny, exactly stated fraction of a second.",
    "examples": [
     "The thickness of a fingernail is about 1 millimetre. The width of a finger is about 1 centimetre.",
     "A cricket pitch is 20.12 metres long.",
@@ -155,26 +162,41 @@
    "context": "This card covers the unit of length and which instrument fits which job."
   },
   {
-   "concept": "Mass: the kilogram, and what a balance really does",
+   "term": "Mass and the kilogram",
+   "concept": "Mass is how much matter a thing holds, counted in kilograms.",
    "status": "defined",
-   "definition": "Mass is the amount of matter in something. Its standard unit is the kilogram. A balance finds a mass by comparing it with known masses.",
-   "description": "A one-litre bottle of water has a mass of about one kilogram. Small masses are given in grams: a paper clip is about one gram. The oldest instrument is the two-pan balance. You put the vegetables on one pan and metal weights on the other. When the beam is level, the two sides match. A balance never tells you a mass directly. It only says 'these two are equal'. A digital kitchen scale works differently. It measures how hard the thing presses down, and shows the answer in grams. What matter finally is, scientists cannot yet say. The mass of everyday things turns out to come mostly from energy held inside the centres of atoms.",
+   "definition": "Mass is the amount of matter in something. Its standard unit is the kilogram.",
+   "description": "From length we turn to how much stuff there is. Lift a one-litre bottle of water: its mass is about one kilogram.\n\nSmall masses are given in grams. A paper clip is about one gram. For big loads we use the tonne.\n\nWhat matter finally is, scientists cannot yet say. The mass of everyday things turns out to come mostly from energy held inside the centres of atoms.",
    "examples": [
     "A newborn baby is usually about 3 kilograms.",
     "A cooking gas cylinder holds 14.2 kilograms of gas.",
-    "Gold is still often spoken of in tolas. One tola is about 11.7 grams. Jewellers' bills today are in grams.",
+    "Gold is still often spoken of in tolas. One tola is about 11.7 grams. Jewellers' bills today are in grams."
+   ],
+   "perspectives": [],
+   "one_view": "The unit of mass is agreed. The open question of what matter is belongs to another lesson and is listed among the open questions.",
+   "art": "A one-litre bottle of water beside a paper clip, marked '1 kilogram' and '1 gram'.",
+   "context": "This card covers the unit of mass."
+  },
+  {
+   "term": "Balances and scales",
+   "concept": "A balance only tells you that two things are equal.",
+   "status": "defined",
+   "definition": "A balance finds a mass by comparing it with known masses.",
+   "description": "Now, how do we find a mass? The oldest instrument is the two-pan balance. You put the vegetables on one pan and metal weights on the other.\n\nWhen the beam is level, the two sides match. A balance never tells you a mass directly. It only says 'these two are equal'.\n\nA digital kitchen scale works differently. It measures how hard the thing presses down, and shows the answer in grams.",
+   "examples": [
     "A letter is weighed in grams at the post office, and a lorry in tonnes at a weighbridge. A tonne is 1,000 kilograms."
    ],
    "perspectives": [],
-   "one_view": "The unit of mass and how balances work are agreed. The open question of what matter is belongs to another lesson and is listed among the open questions.",
+   "one_view": "How balances work is agreed.",
    "art": "A two-pan balance with tomatoes on one pan and a one-kilogram iron weight on the other, the beam level, beside a digital kitchen scale showing 1000 g.",
-   "context": "This card covers the unit of mass and shows that a balance works by matching."
+   "context": "This card shows that a balance works by matching."
   },
   {
-   "concept": "Volume: litres and millilitres, and how to measure a stone",
+   "term": "Volume",
+   "concept": "Volume is the space a thing takes up. A litre is its everyday unit.",
    "status": "defined",
    "definition": "Volume is the amount of space something takes up. For liquids the usual units are the litre and the millilitre.",
-   "description": "A litre is the space inside a cube that is 10 centimetres along each edge. A millilitre is the space inside a cube one centimetre along each edge. One teaspoon holds about 5 millilitres. Liquids are measured in a jug or a narrow tube with marks on the side, called a measuring cylinder. The makers of the metric system tied its units together neatly: one litre of water has a mass of one kilogram. What about the volume of a stone, which has no neat edges? Lower the stone into a measuring jug of water. The water level rises. The rise is exactly the volume of the stone.",
+   "description": "Length and mass are done. Now think of the space a thing takes up, such as the milk in a glass.\n\nA litre is the space inside a cube that is 10 centimetres along each edge. A millilitre is the space inside a cube one centimetre along each edge. One teaspoon holds about 5 millilitres.\n\nLiquids are measured in a jug or a narrow tube with marks on the side, called a measuring cylinder. The makers of the metric system tied the units together neatly: one litre of water has a mass of one kilogram.\n\nWhat about the volume of a stone, which has no neat edges? Lower the stone into a measuring jug of water. The water level rises. The rise is exactly the volume of the stone.",
    "examples": [
     "A milk packet is 500 millilitres. A bucket holds about 15 litres.",
     "The cap of a cough syrup bottle is marked at 5 and 10 millilitres, because a kitchen spoon is not a reliable measure for medicine.",
@@ -187,13 +209,13 @@
    "context": "This card covers the units of volume and a way to measure the volume of an odd-shaped thing."
   },
   {
-   "concept": "Time: the second, and clocks from a sinking bowl to an atom",
+   "term": "Clocks",
+   "concept": "A clock is a steady beat that we can count.",
    "status": "defined",
-   "definition": "The standard unit of time is the second. A clock is anything that repeats in a steady way and can be counted.",
-   "description": "To measure time you need something that repeats steadily: a swing, a drip, a shadow going round. Old India used a copper bowl with a small hole, floated on water. The bowl filled slowly and sank in exactly one ghati, which is 24 minutes. Sixty ghatis made a day and a night. We divide an hour into 60 minutes because the people of ancient Babylon, more than 3,500 years ago, counted in sixties. Today the second is defined by an atom. A caesium atom gives off waves that repeat 9,192,631,770 times in one second, and atomic clocks count them. Clocks measure time very well. What time itself is has no agreed answer in science.",
+   "definition": "A clock is anything that repeats in a steady way and can be counted.",
+   "description": "Now think of time. To measure it you need a steady beat to count: a swing, a drip, a shadow going round.\n\nOld India used a copper bowl with a small hole, floated on water. The bowl filled slowly and sank in exactly one ghati, which is 24 minutes. Sixty ghatis made a day and a night.\n\nWe divide an hour into 60 minutes because the people of ancient Babylon, more than 3,500 years ago, counted in sixties.",
    "examples": [
     "At the Jantar Mantar in Jaipur, built about 1730 CE, a sundial 27 metres tall throws a shadow that moves about one millimetre every second. It can be read to about two seconds.",
-    "India's official time is kept by atomic clocks at the National Physical Laboratory in New Delhi.",
     "Your pulse is a rough clock, beating about 70 to 110 times a minute when a child sits quietly.",
     "The Chinese pilgrim Yijing wrote in the 7th century CE about the monks at Nalanda. They kept the hours with a sinking bowl and struck a drum each time the bowl went down."
    ],
@@ -201,7 +223,22 @@
     {
      "who": "The Surya Siddhanta, an Indian text on astronomy, chapter 13",
      "explanation": "It describes the copper bowl with a hole that sinks about sixty times in a day and a night. It treats time as something counted by the turning of the sky."
-    },
+    }
+   ],
+   "one_view": "That steady beats can be counted as clocks, from sinking bowls to atoms, is plain and agreed.",
+   "art": "A copper bowl half sunk in a basin of water on the left and the great triangular sundial at Jaipur on the right.",
+   "context": "This card covers clocks and India's old ways of keeping time."
+  },
+  {
+   "term": "The second",
+   "concept": "The second is now set by the beat of an atom.",
+   "status": "defined",
+   "definition": "The standard unit of time is the second.",
+   "description": "Clocks have grown steadier over the centuries. Today the second is defined by an atom.\n\nA caesium atom gives off waves that repeat 9,192,631,770 times in one second, and atomic clocks count them.\n\nClocks measure time very well. What time itself is has no agreed answer in science.",
+   "examples": [
+    "India's official time is kept by atomic clocks at the National Physical Laboratory in New Delhi."
+   ],
+   "perspectives": [
     {
      "who": "Isaac Newton, in 1687",
      "explanation": "He held that time flows evenly by itself, the same everywhere, whether or not any clock is counting."
@@ -211,14 +248,15 @@
      "explanation": "They showed that clocks moving at different speeds, or at different heights, run at different rates. So there is no single time for everyone. Some physicists, such as Carlo Rovelli, think time may not be a basic part of nature at all."
     }
    ],
-   "art": "A copper bowl half sunk in a basin of water on the left, the great triangular sundial at Jaipur in the middle and a small box labelled 'atomic clock' on the right.",
-   "context": "This card covers the unit of time, India's old clocks, and the fact that nobody can yet say what time is."
+   "art": "A small box labelled 'atomic clock' beside a dial showing one second.",
+   "context": "This card covers the unit of time and the fact that nobody can yet say what time is."
   },
   {
-   "concept": "Temperature: degrees Celsius, and a scale that people chose",
+   "term": "Temperature",
+   "concept": "Temperature is how hot or cold something is, on a scale people chose.",
    "status": "defined",
    "definition": "Temperature tells how hot or cold something is. The everyday unit is the degree Celsius, on a scale where water freezes at 0 and boils at 100.",
-   "description": "A thermometer measures temperature. On the Celsius scale, ice melts at 0 degrees and water boils at 100 degrees at sea level. These two marks were chosen by people. When the Swedish scientist Anders Celsius made his scale in 1742, he put 100 at freezing and 0 at boiling. It was turned the other way round after his death. Fever thermometers in India often show another scale, called Fahrenheit, on which a healthy body is about 98.6 degrees. That is the same warmth as about 37 degrees Celsius. One temperature can have two numbers, and nothing about the body has changed.",
+   "description": "The last of the basic measures is how hot or cold something is. A thermometer measures it.\n\nOn the Celsius scale, two marks were fixed: where ice melts and where water boils at sea level. People chose those marks. When the Swedish scientist Anders Celsius made his scale in 1742, he put 100 at freezing and 0 at boiling. It was turned the other way round after his death.\n\nFever thermometers in India often show another scale, called Fahrenheit, on which a healthy body is about 98.6 degrees. That is the same warmth as about 37 degrees Celsius.\n\nOne temperature can have two numbers, and nothing about the body has changed.",
    "examples": [
     "A fever thermometer covers only about 35 to 42 degrees Celsius, in small steps, because that is all a body needs.",
     "A laboratory thermometer covers about minus 10 to 110 degrees Celsius, in larger steps.",
@@ -231,10 +269,11 @@
    "context": "This card covers the unit of temperature and shows that the numbers on a scale were chosen by people."
   },
   {
-   "concept": "Choosing an instrument: how much can it measure, and how finely?",
+   "term": "Range and smallest step",
+   "concept": "Pick an instrument that reaches your thing and reads finely enough.",
    "status": "defined",
    "definition": "The range of an instrument is the smallest and largest amount it can measure. Its smallest division is the smallest step marked on it.",
-   "description": "Before you measure, ask two questions about the instrument. First, what is its range? A bathroom scale can weigh a person but not a lorry. Second, what is its smallest division? A bathroom scale shows steps of 100 grams, so it cannot weigh a letter of 20 grams. A kitchen scale shows steps of 1 gram, and it can. Pick an instrument whose range covers your thing and whose smallest step is much smaller than your thing. There is also a trick for things too small for your instrument. Measure many of them together and divide.",
+   "description": "We have units. Next comes the question of which instrument to pick. Ask two things about it.\n\nFirst, what is its range, the most and least it can measure? A bathroom scale can weigh a person but not a lorry.\n\nSecond, what is its smallest division, the smallest step marked on it? A bathroom scale shows steps of 100 grams, so it cannot weigh a letter of 20 grams. A kitchen scale shows steps of 1 gram, and it can.\n\nPick an instrument whose range covers your thing and whose smallest step is much smaller than your thing.\n\nThere is also a trick for things too small for your instrument. Measure many of them together and divide.",
    "examples": [
     "One sheet of paper is too thin for a ruler. A pile of 100 sheets is about 1 centimetre thick. So one sheet is about one-hundredth of a centimetre, which is one-tenth of a millimetre.",
     "To find the mass of one grain of rice on a kitchen scale, weigh 100 grains and divide by one hundred.",
@@ -246,10 +285,11 @@
    "context": "This card teaches how to pick the right instrument, and a way to measure something too small for it."
   },
   {
-   "concept": "Reading an instrument: start at zero and look straight on",
+   "term": "Reading an instrument",
+   "concept": "Start at zero and look straight on.",
    "status": "defined",
    "definition": "A reading is the number you take from an instrument. To read correctly, the instrument must start from zero and your eye must be directly in line with the mark.",
-   "description": "Three habits prevent most wrong readings. First, check the zero. On many rulers the zero mark is a little way in from the end, so line up the mark and not the end. A kitchen scale must show 0 before you put anything on it. Second, look straight on. If you read a ruler or a jug from one side, the mark seems to shift. Bring your eye level with the mark. Third, in a jug or tube, water curves up a little at the edges. Read the flat bottom of the curve, with the jug standing on a level table.",
+   "description": "With the right instrument chosen, we must read it with care. Three habits prevent most wrong readings.\n\nFirst, check the zero. On many rulers the zero mark is a little way in from the end, so line up the mark and not the end. A kitchen scale must show 0 before you put anything on it.\n\nSecond, look straight on. If you read a ruler or a jug from one side, the mark seems to shift. Bring your eye level with the mark.\n\nThird, in a jug or tube, water curves up a little at the edges. Read the flat bottom of the curve, with the jug standing on a level table.",
    "examples": [
     "Hold a pencil upright a little in front of a ruler and look with one eye, then the other. The pencil seems to jump along the ruler.",
     "Two children read the same jug as 240 and 260 millilitres because one looked from above and one from below.",
@@ -261,10 +301,11 @@
    "context": "This card gives the three habits for reading a ruler, a scale and a jug correctly."
   },
   {
-   "concept": "Estimating: a sensible guess before you measure",
+   "term": "Estimating",
+   "concept": "Guess first, using sizes you already know.",
    "status": "defined",
    "definition": "An estimate is a careful guess at an amount, made by comparing it with something whose size you already know.",
-   "description": "Good measurers guess first. An estimate before you measure does two jobs. It helps you pick the right instrument. It also catches mistakes: if you guess 'about one metre' and your tape says 10, you look again. To estimate well you need a few sizes that you carry with you. Your finger is about 1 centimetre wide. A door is about 2 metres high. A teaspoon holds 5 millilitres. A full one-litre bottle has a mass of 1 kilogram. With these, most everyday things can be guessed to within about a quarter of their true size.",
+   "description": "There is one more habit that goes before measuring: guess first.\n\nAn estimate before you measure does two jobs. It helps you pick the right instrument. It also catches mistakes: if you guess 'about one metre' and your tape says 10, you look again.\n\nTo estimate well you need a few sizes that you carry with you. Your finger is about 1 centimetre wide. A door is about 2 metres high. A teaspoon holds 5 millilitres. A full one-litre bottle has a mass of 1 kilogram.\n\nWith these, most everyday things can be guessed to within about a quarter of their true size.",
    "examples": [
     "A vegetable seller can put very nearly one kilogram of tomatoes on the pan by feel before the balance checks it.",
     "A cook adds salt 'by eye' and gets close to the same amount each day.",
@@ -276,10 +317,11 @@
    "context": "This card shows why a guess comes before a measurement, and gives sizes to carry in your head."
   },
   {
-   "concept": "Some things have no single true length: India's coast",
+   "term": "Measuring a coast",
+   "concept": "A wiggly edge gets longer when you measure it in finer steps.",
    "status": "defined",
    "definition": "The measured length of a very wiggly line, such as a coast, depends on the size of the step used to measure it. A smaller step follows more bends and gives a longer answer.",
-   "description": "For many years India's coast was listed as about 7,516 kilometres. A few years ago the government measured again and gave about 11,098 kilometres. The sea had not moved. The new survey used maps showing far more detail, so the measuring line went in and out of many more bays and creeks. A coast is jagged at every size. Measure it with steps of 100 kilometres and you skip most of the bends. Measure with steps of one kilometre and you follow more. Measure round every rock and the number rises again. So asking for 'the length of the coast' is not enough. You must also say how fine the measuring was.",
+   "description": "So far, a measurement has given one answer. Now meet a thing that does not.\n\nFor many years India's coast was listed as about 7,516 kilometres. A few years ago the government measured again and gave about 11,098 kilometres. The sea had not moved. The new survey used maps showing far more detail, so the measuring line went in and out of many more bays and creeks.\n\nA coast is jagged at every size. Measure it with steps of 100 kilometres and you skip most of the bends. Measure with steps of one kilometre and you follow more. Measure round every rock and the number rises again.\n\nSo asking for 'the length of the coast' is not enough. You must also say how fine the measuring was.",
    "examples": [
     "Lay a thread loosely along the edge of a torn chapati, then measure the same edge with a stiff ruler in straight steps. The thread gives the longer answer.",
     "The length of a smooth thing, such as the edge of a steel plate, hardly changes when you use a finer ruler. The puzzle belongs to jagged things.",
@@ -303,10 +345,11 @@
    "context": "This card pushes against the belief that every thing has one true size waiting to be read."
   },
   {
-   "concept": "Units now rest on nature's constants: the kilogram left its vault in 2019",
+   "term": "Units from nature",
+   "concept": "Since 2019, every unit is set by a constant of nature.",
    "status": "defined",
    "definition": "Since 2019 every standard unit has been defined from a constant of nature. A constant of nature is a number that is found to be the same everywhere and at all times.",
-   "description": "From 1889 the kilogram was a real object: a small cylinder of metal locked in a vault near Paris. Every country had a copy. India's is copy number 57, kept in New Delhi. There was a weakness. Over a hundred years the cylinder and its copies drifted apart by about 50 millionths of a gram, and nobody could say which had changed. An object can be scratched, lose atoms or be lost. So in 2019 the countries of the world agreed to define the kilogram from a fixed number of nature called the Planck constant. The metre was already tied to the speed of light, and the second to the caesium atom. Now any laboratory with the right equipment can make the units afresh.",
+   "description": "Units need a fixed starting point, and that point has changed. From 1889 the kilogram was a real object: a small cylinder of metal locked in a vault near Paris. Every country had a copy. India's is copy number 57, kept in New Delhi.\n\nThere was a weakness. Over a hundred years the cylinder and its copies drifted apart by about 50 millionths of a gram, and nobody could say which had changed. An object can be scratched, lose atoms or be lost.\n\nSo in 2019 the countries of the world agreed to define the kilogram from a fixed number of nature called the Planck constant. The metre was already tied to the speed of light, and the second to the caesium atom.\n\nNow any laboratory with the right equipment can make the units afresh.",
    "examples": [
     "A shopkeeper's one-kilogram weight is checked against an inspector's weight. That is checked against a state laboratory's, and that against the national one. This chain of checks ties your kilogram of rice to the world's kilogram.",
     "In India, weights and scales used for selling must carry an inspector's stamp, under the Legal Metrology Act of 2009."
@@ -317,10 +360,11 @@
    "context": "This card tells how the units stopped depending on objects, and how a shop's weight is linked to the world's."
   },
   {
-   "concept": "Mixing up units can be costly",
+   "term": "Unit errors",
+   "concept": "Right numbers with the wrong unit give a wrong answer.",
    "status": "defined",
    "definition": "A unit error is a mistake where a number is used with the wrong unit, or with no unit at all. The numbers can be right while the answer is wrong.",
-   "description": "In September 1999 a spacecraft called Mars Climate Orbiter reached Mars after a journey of about nine months. It flew too low and was lost in the planet's air. The cause was found within weeks. One team had sent numbers for the pushes of the craft's small engines in an old American unit. The other team's computer read the same numbers as metric units. Nobody had checked the unit. The spacecraft had cost about 125 million dollars. The numbers were all correct. Only the units were missing.",
+   "description": "If units are the base of measuring, losing track of them is costly. In September 1999 a spacecraft called Mars Climate Orbiter reached Mars after a journey of about nine months. It flew too low and was lost in the planet's air.\n\nThe cause was found within weeks. One team had sent numbers for the pushes of the craft's small engines in an old American unit. The other team's computer read the same numbers as metric units. Nobody had checked the unit.\n\nThe spacecraft had cost about 125 million dollars. The numbers were all correct. Only the units were missing.",
    "examples": [
     "In 1983 a passenger aeroplane in Canada ran out of fuel in mid-air. The fuel had been worked out in pounds when the new aircraft needed kilograms. The pilots glided it to a safe landing on an old airfield at Gimli.",
     "A parent told 'give 5' of a medicine may give 5 millilitres or 5 spoonfuls. Doctors now ask that doses for children be written in millilitres only.",
@@ -332,14 +376,28 @@
    "context": "This card shows, with real events, why the unit matters as much as the number."
   },
   {
-   "concept": "Measuring what you cannot reach: the Earth and Mount Everest",
+   "term": "Indirect measurement",
+   "concept": "We can work out a size we cannot reach by measuring angles and shadows.",
    "status": "defined",
    "definition": "An indirect measurement finds a size by measuring other things that can be reached, such as angles and shadows, and calculating.",
-   "description": "Nobody has stretched a tape round the Earth or stood a ruler beside Everest. Such sizes are worked out. About 240 BCE, Eratosthenes looked after the great library at Alexandria. He heard that at noon on midsummer day the Sun shone straight down a well in Syene. In Alexandria, on the same day, a pillar threw a short shadow. From the angle of that shadow and the distance between the two towns, he worked out the distance round the Earth. His answer was close to the true value of about 40,000 kilometres, though nobody is sure how long his unit, the stadion, was. In 1852 Radhanath Sikdar, a mathematician from Bengal working for the Survey of India, calculated from far-off angles that a Himalayan peak was the world's highest. It was later named Mount Everest, after a British surveyor.",
+   "description": "Some sizes cannot be reached with a tape. Nobody has stretched a tape round the Earth.\n\nAbout 240 BCE, Eratosthenes looked after the great library at Alexandria. He heard that at noon on midsummer day the Sun shone straight down a well in Syene. In Alexandria, on the same day, a pillar threw a short shadow.\n\nFrom the angle of that shadow and the distance between the two towns, he worked out the distance round the Earth. His answer was close to the true value of about 40,000 kilometres, though nobody is sure how long his unit, the stadion, was.",
    "examples": [
-    "The height first announced for the peak was 29,002 feet, about 8,840 metres. The figure agreed by Nepal and China in 2020 is 8,848.86 metres.",
     "You can find how tall a tree stands by measuring the shadow of the tree and the shadow of a metre stick at the same moment.",
     "Aryabhata, in 499 CE, gave the Earth's width as 1,050 yojanas. Scholars do not agree on the length of his yojana, so they do not agree on how close he came."
+   ],
+   "perspectives": [],
+   "one_view": "That angles and shadows can give sizes nobody can reach is agreed. Only the length of the old unit is in doubt.",
+   "art": "A well with sunlight going straight down on one side, a pillar with a short shadow on the other, and a curved line of the Earth joining them with the angle marked.",
+   "context": "This card shows how people measured the Earth, which is far too large to reach."
+  },
+  {
+   "term": "Measuring Everest",
+   "concept": "Far-off angles gave the height of the highest peak.",
+   "status": "defined",
+   "definition": "Surveyors can find the height of a peak by measuring angles to it from places far away, and calculating.",
+   "description": "The same idea reaches mountains. Nobody has stood a ruler beside Everest.\n\nIn 1852 Radhanath Sikdar, a mathematician from Bengal working for the Survey of India, calculated from far-off angles that a Himalayan peak was the world's highest. It was later named Mount Everest, after a British surveyor.",
+   "examples": [
+    "The height first announced for the peak was 29,002 feet, about 8,840 metres. The figure agreed by Nepal and China in 2020 is 8,848.86 metres."
    ],
    "perspectives": [
     {
@@ -351,14 +409,15 @@
      "explanation": "They point out that the calculation was the work of a team over several years. The records do not show clearly how much of the final result was Sikdar's alone."
     }
    ],
-   "art": "A well with sunlight going straight down on one side, a pillar with a short shadow on the other, and a curved line of the Earth joining them with the angle marked.",
-   "context": "This card shows how people measured things far too large to reach, and names the Indian mathematician behind Everest's height."
+   "art": "A mountain peak with lines of sight to it from two far-off hills, the angles marked.",
+   "context": "This card names the Indian mathematician behind Everest's height."
   },
   {
-   "concept": "Other living beings measure too",
+   "term": "Living beings measure",
+   "concept": "Ants, plants and our own bodies keep count too.",
    "status": "defined",
    "definition": "Many living beings sense amounts such as distance, length of night and number of touches, and act on them.",
-   "description": "Measuring did not begin with people. A desert ant in the Sahara walks a winding path to find food and then runs home in a straight line. How do they know the distance? In 2006 scientists glued tiny stilts to some ants' legs after the ants reached the food. With longer legs and longer steps, those ants ran too far and passed their nest. Ants whose legs were made shorter stopped too soon. The ants had been keeping count of their steps. Plants measure as well. Many flower only when the nights reach a certain length. A Venus flytrap shuts only after two touches on the hairs inside within about twenty seconds.",
+   "description": "Measuring did not begin with people. Take desert ants in the Sahara. They walk a winding path to find food and then run home in a straight line. How do they know the distance?\n\nIn 2006 scientists glued tiny stilts to some ants' legs after the ants reached the food. With longer legs and longer steps, those ants ran too far and passed their nest. Ants whose legs were made shorter stopped too soon. The ants had been keeping count of their steps.\n\nPlants measure as well. Many flower only when the nights reach a certain length. A Venus flytrap shuts only after two touches on the hairs inside within about twenty seconds.",
    "examples": [
     "Chrysanthemum plants flower when the nights grow long. Growers keep lamps on at night to hold them back until the flowers are wanted.",
     "A rice plant of a traditional variety senses the shortening days and flowers at the right week of the season.",
@@ -382,10 +441,11 @@
    "context": "This card shows that ants and plants measure, with the experiment that proved it for ants."
   },
   {
-   "concept": "Everyday measuring in India: what to read on a packet and at a pump",
+   "term": "Measuring in India",
+   "concept": "Read the packet, the pump and the scale before you pay.",
    "status": "defined",
    "definition": "The law in India requires that goods sold by measure are measured with checked instruments, and that packets state how much they hold.",
-   "description": "You can use this lesson every time you shop. Every packet must print its net quantity, which is how much is inside without the wrapping: 500 g, 1 L, 200 mL. A petrol pump must show zero before it starts and shows the litres as they flow. A shop's scale must carry an inspector's seal. Alongside the metric units, older ones live on. Height is spoken in feet and inches. Cloth is sometimes sold by the yard. Land is sold by the cent in Kerala and Tamil Nadu, the guntha in Maharashtra and the bigha in the north. Knowing which unit is being used, and asking when you are not sure, is part of measuring well.",
+   "description": "Now we bring the lesson home. You can use it every time you shop.\n\nEvery packet must print its net quantity, which is how much is inside without the wrapping: 500 g, 1 L, 200 mL. A petrol pump must show zero before it starts and shows the litres as they flow. A shop's scale must carry an inspector's seal.\n\nAlongside the metric units, older ones live on. Height is spoken in feet and inches. Cloth is sometimes sold by the yard. Land is sold by the cent in Kerala and Tamil Nadu, the guntha in Maharashtra and the bigha in the north.\n\nKnowing which unit is being used, and asking when you are not sure, is part of measuring well.",
    "examples": [
     "A biscuit packet may look large and hold only 60 grams. Compare the price for each 100 grams, not the size of the packet.",
     "A clinic card records a child's height in centimetres and weight in kilograms at every visit, to see how the child is growing.",
@@ -398,10 +458,11 @@
    "context": "This card brings the units into the market, the clinic and the street."
   },
   {
-   "concept": "Can everything be measured?",
+   "term": "Limits of measuring",
+   "concept": "Not everything that matters can be given a number.",
    "status": "debated",
    "definition": "People disagree about whether everything real can be given a number, and about what is lost when something is turned into a number.",
-   "description": "Measuring is so useful that it is easy to think that only what is measured is real. A doctor asks, 'How bad is the pain, from 0 to 10?' You say 6. Your friend with the same injury says 3. Has the doctor measured pain? There is no unit of pain to compare with and no instrument. The same trouble comes up with happiness, cleverness, beauty and kindness. Some scientists say that these will be measured one day, as temperature finally was. Others say that some things are known in other ways, by watching, by listening and by living with them. Science itself began as careful thinking about nature. Measuring is one of its tools.",
+   "description": "We began by asking when a guess is not good enough. Now ask the opposite: when is a number not enough?\n\nMeasuring is so useful that it is easy to think that only what is measured is real. A doctor asks, 'How bad is the pain, from 0 to 10?' You say 6. Your friend with the same injury says 3. Has the doctor measured pain? There is no unit of pain to compare with and no instrument.\n\nThe same trouble comes up with happiness, cleverness, beauty and kindness. Some scientists say that these will be measured one day, as temperature finally was. Others say that some things are known in other ways, by watching, by listening and by living with them.\n\nScience itself began as careful thinking about nature. Measuring is one of its tools.",
    "examples": [
     "Before thermometers, hot and cold were only feelings. It took about 200 years of work to make temperature a number that everyone agreed on.",
     "A school mark turns a term of learning into one number. Ask what the number shows and what it leaves out.",

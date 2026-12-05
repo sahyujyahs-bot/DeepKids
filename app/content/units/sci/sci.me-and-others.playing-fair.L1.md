@@ -48,202 +48,366 @@
 - **definition**: A definition is a sentence that says exactly what a word means. For some words, such as play, scientists have no agreed one. *e.g.* A dictionary gives a definition of 'rule'. For 'play', scientists use five working tests instead.
 
 ## Explanations
-### A game is play with rules that every player agrees to keep · *defined*
+### Game and rules · *defined*
+**In short:** A game is play with rules that everyone agrees to keep.
+
 **Definition:** A game is a kind of play that has rules. A rule is a sentence that says what a player may do, must do or must not do. All the players know the rules and agree to keep them.
 
-Think of kannamoochi, which is the Tamil name for hide and seek. One child is the seeker. She must shut her eyes and count to twenty. The others must hide before she finishes. Those are rules. Nobody can see a rule or pick it up. A rule lives in what the players say and do. If the seeker peeps through her fingers, the hiding is spoiled for everyone. Most games also have a goal, which is the thing the players are trying to do. The seeker's goal is to find everyone. The rules say how she is allowed to reach that goal.
+Start with something you already do every day: play. Add rules, and play becomes a game.
+
+Picture kannamoochi, the Tamil name for hide and seek. One child is the seeker. She must shut her eyes and count to twenty. The others must hide before she finishes. Those are rules. Nobody can see a rule or pick it up. A rule lives in what the players say and do.
+
+If the seeker peeps through her fingers, the hiding is spoiled for everyone.
+
+Most games also have a goal, which is the thing the players are trying to do. The seeker's goal is to find everyone. The rules say how she is allowed to reach that goal.
 - e.g. In carrom, the rule says you flick the striker with a finger. You may not push a coin into the pocket with your hand.
 - e.g. In the seed game with ten seeds, the rule says you take one seed or two on your turn. Taking three is against the rule.
 - e.g. In kho-kho, the chaser may run in only one direction along the line of sitting players.
 - e.g. Building a tower of blocks alone is play. It becomes a game when you add a rule, such as 'we take turns and the one who makes it fall loses'.
 - **Johan Huizinga, a Dutch historian, in his book 'Homo Ludens' of 1938:** He wrote that a game makes a small world of its own. It has its own place, such as a chalk square or a board. It has its own time, with a start and an end. Inside that world the rules are the only law, and the players follow them by choice.
 - **Ludwig Wittgenstein, a philosopher, in 'Philosophical Investigations', sections 66 and 67, published in 1953:** He asked his readers to look at board games, card games, ball games and a child throwing a ball at a wall. He found no single thing that all of them share. Some have winners and some do not. Some need skill and some need luck. He said games are like the members of a family, who look alike in different ways. So the word 'game' may have no exact definition at all.
-### The same seeds become a different game when the rule changes · *defined*
+### Rules make the game · *defined*
+**In short:** The rules make the game, not the things you play with.
+
 **Definition:** The things you play with do not decide the game. The rules decide the game.
 
-Take a handful of tamarind seeds. With one set of rules they are pallanguzhi, a game from Tamil Nadu. In pallanguzhi the seeds sit in a board with 14 small pits, and you drop them into the pits one by one. With another rule the same seeds become 'odd or even'. You hide some seeds in your fist, and your friend guesses if the number is odd or even. With a third rule you toss one seed up and pick another from the floor before you catch it. The seeds did not change. The rule changed, so the game changed. This also works the other way. You can keep the rules and change the things. Pallanguzhi can be played with shells, pebbles or beans.
+Now that we know what a rule is, see how much power it has. Take a handful of tamarind seeds.
+
+With one set of rules they are pallanguzhi, a game from Tamil Nadu. The seeds sit in a board with 14 small pits, and you drop them into the pits one by one. With another rule the same seeds become 'odd or even'. You hide some seeds in your fist, and your friend guesses if the number is odd or even. With a third rule you toss one seed up and pick another from the floor before you catch it.
+
+The seeds did not change. The rule changed, so the game changed.
+
+It works the other way too. You can keep the rules and change the things. Pallanguzhi can be played with shells, pebbles or beans.
 - e.g. One ball can be used for football, where only the feet may touch it, and for catch, where only the hands do.
 - e.g. One pack of playing cards is used for hundreds of different games.
 - e.g. Some chess players can play with their eyes covered. They keep the whole board in their heads and say each move aloud. They have no pieces to touch, and it is still chess.
 - **Bernard Suits, a philosopher, in his book 'The Grasshopper' of 1978:** He noticed that game rules make things harder on purpose. The easy way to get a football into the goal is to carry it there in your hands. The rule forbids that, and the fun comes from the rule. He said that playing a game means choosing to get past obstacles that you did not need to have.
 - **Mathematicians who study games, beginning with John von Neumann in 1928:** For them a game is its rules and nothing more: who the players are, which moves each may make, and what each gets at the end. The board and the pieces are only a way to remember where the game has reached.
-### Players make the rules, and players can change them if everyone agrees · *defined*
+### Who makes the rules · *defined*
+**In short:** Players make the rules. They can change a rule if everyone agrees first.
+
 **Definition:** Game rules are made by people. They can be changed when all the players agree to the change before they play.
 
-In one lane, children playing hide and seek count to 20. In the next lane they count to 50. In one home, nobody may hide inside the house. In another home that is allowed. Neither is wrong. Each group agreed on its own rule. You can change a rule too. Say the new rule aloud before the game starts, and ask if everyone agrees. Changing a rule in the middle, without asking, is different. It usually helps the one who changed it, and the others feel cheated. When teams from far-away places play a match, they need the same rules. So a group of people writes one rule book for everyone. Kabaddi, kho-kho and cricket each have a written rule book.
+If rules make the game, who makes the rules? The players do.
+
+In one lane, children playing hide and seek count to 20. In the next lane they count to 50. In one home, nobody may hide inside the house. In another home that is allowed. Neither is wrong. Each group agreed on its own rule.
+
+You can change a rule too. Say the new rule aloud before the game starts, and ask if everyone agrees. Changing a rule in the middle, without asking, is different. It usually helps the one who changed it, and the others feel tricked.
+
+When teams from far-away places play a match, they need the same rules. So a group of people writes one rule book for everyone. Kabaddi, kho-kho and cricket each have a written rule book.
 - e.g. Before a game of ludo, a family agrees: 'You need a six to bring a token out.' Another family agrees that any number will do.
 - e.g. Two friends agree that in their race the younger one starts three steps ahead.
 - e.g. In a kabaddi match played to the written rules, each side has seven players on the court.
 - **Jean Piaget, a Swiss scientist, in 'The Moral Judgment of the Child', 1932:** He sat on the ground with boys in Geneva and Neuchâtel, played marbles with them and asked where the rules came from. The younger boys said the rules had always been there and could never be changed, though they often broke them. Boys of about ten said the rules were an agreement between players, and that a new rule was fine if everyone accepted it.
 - **Iona Opie and Peter Opie, in 'Children's Games in Street and Playground', 1969:** They collected games from thousands of children across Britain. They found that children teach games to other children, with no grown-up and no rule book. The same game had slightly different rules from one town to the next. The children of each town were sure that theirs were the right ones.
 - **Janet Lever in 1976 and Carol Gilligan in 1982, researchers in the United States:** Piaget had judged the girls he watched to be less interested in rules than the boys. Lever watched children of about ten at play. She saw that when a quarrel began, the girls often stopped the game, while the boys argued about the rule and went on. Gilligan said the girls were not weaker at rules. They were putting the friendship ahead of the game. So the same playground can be read in two ways.
-### Cheating is breaking a rule in secret while the others keep it · *defined*
+### Cheating · *defined*
+**In short:** Cheating is breaking a rule in secret while the others keep it.
+
 **Definition:** To cheat is to break a rule on purpose, and hide it, so that you get ahead of players who are keeping the rule.
 
-A girl playing ludo rolls a three. She moves her token four squares while nobody is looking. She has cheated. Look at what the cheat needs. She needs the other players to go on keeping the rule. If everyone moved as many squares as they liked, moving four would win her nothing. So a cheat uses the other players' honesty. When they find out, they stop trusting her, and often they stop playing with her. A mistake is different from cheating. If you forget a rule, you can say 'sorry, I forgot' and put the token back. Breaking a rule openly is different again. A child who kicks over the board has not cheated. That child has ended the game.
+Rules only work when players keep them. Now see what happens when one player does not.
+
+A girl playing ludo rolls a three. She moves her token four squares while nobody is looking. She has cheated.
+
+Look at what the cheat needs. She needs the other players to go on keeping the rule. If everyone moved as many squares as they liked, moving four would win her nothing. So a cheat uses the other players' honesty. When they find out, they stop trusting her, and often they stop playing with her.
+
+Two things are not cheating. A mistake is different: if you forget a rule, you can say 'sorry, I forgot' and put the token back. Breaking a rule openly is different again. A child who kicks over the board has not cheated. That child has ended the game.
 - e.g. Peeping through your fingers while you count in hide and seek is cheating.
 - e.g. Saying 'I was not out!' when you know the ball touched you is cheating.
 - e.g. Miscounting your squares by accident, and going back when someone points it out, is a mistake.
 - **Johan Huizinga, in 'Homo Ludens', 1938:** He wrote that players are often angrier with the spoilsport than with the cheat. The cheat still pretends to play, so the little world of the game stays standing. The spoilsport walks out or kicks the board, and the world of the game is gone.
 - **The Mahabharata, Sabha Parva, the story of the game of dice:** King Yudhishthira plays dice against Shakuni, who is known to play with tricks. Yudhishthira loses his kingdom, his brothers and himself, and then stakes his wife Draupadi and loses again. Draupadi stands in the hall and asks a question about the rules: can a man who has already lost himself bet anyone else? The elders cannot answer her. The epic shows a game that was unfair from the start, and a woman who was the one to question its rules.
 - **Marc Bekoff, an American scientist who studies dogs, coyotes and wolves at play:** He saw that a young coyote who invites another to play and then bites hard is avoided afterwards. The others stop accepting that coyote's invitations. So cheating at play costs other animals their playmates too.
-### Indoor games fit in a room, and outdoor games need open space · *defined*
+### Indoor and outdoor games · *defined*
+**In short:** Indoor games fit in a room. Outdoor games need open space.
+
 **Definition:** An indoor game can be played inside a room. An outdoor game needs open space, such as a playground, a lane, a courtyard or a terrace.
 
-Carrom, chess, ludo, pallanguzhi and five stones are indoor games. You sit, and you use your fingers, your eyes and your memory. They need little room, and rain does not stop them. Kabaddi, kho-kho, cricket, football and tag are outdoor games. You run, jump, throw and dodge. Your heart beats faster and you breathe harder, because your muscles are asking for more air and food. Both kinds make you think. A carrom player plans her shot. A kho-kho runner plans which way to turn. The two groups are not walled off from each other. Hopscotch can be chalked in a corridor, and five stones can be played on a doorstep.
+Games also differ in where we play them.
+
+Carrom, chess, ludo, pallanguzhi and five stones are indoor games. You sit, and you use your fingers, your eyes and your memory. They need little room, and rain does not stop them.
+
+Kabaddi, kho-kho, cricket, football and tag are outdoor games. You run, jump, throw and dodge. Your heart beats faster and you breathe harder, because your muscles are asking for more air and food.
+
+Both kinds make you think. A carrom player plans her shot. A kho-kho runner plans which way to turn. The two groups are not walled off from each other. Hopscotch can be chalked in a corridor, and five stones can be played on a doorstep.
 - e.g. Antakshari is an indoor singing game. Each player sings a song that starts with the last sound of the song before.
 - e.g. Lagori, also called seven stones, is an outdoor game. One team knocks down a pile of seven flat stones with a ball and tries to build it again before being hit.
 - e.g. On a rainy day in Kochi, a game of statues in the front room gives the whole body a run, though it is indoors.
 - **School syllabuses in India, such as the ICSE Class 1 syllabus:** They sort games by place: indoor or outdoor. This is a handy way to choose a game for the room, the weather and the number of players you have.
 - **Sports scientists, who study how bodies move:** They sort games by what the body does: active games that make the heart beat fast, and sitting games. By this sorting, kabaddi played on a mat inside a hall is still an active game. A quiet word game played under a tree is still a sitting game. The place matters less than the movement.
-### One game has many names across India · *defined*
+### One game, many names · *defined*
+**In short:** One game can have many names across India.
+
 **Definition:** Children in every part of India play games. Many of the same games are played in different places under different names, with small changes in the rules.
 
-Hop on one foot through chalk squares and you are playing a game with many names. It is nondi or paandi in Tamil Nadu, kunte bille in Karnataka, and tokkudu billa in Telugu. In Bengal it is ekka dokka, and in the north it is kith-kith or stapu. The pile of seven stones is lagori in Karnataka, pittu in the north and satodiyu in Gujarat. Other games belong to one region. Aadu puli aattam, the game of goats and tigers, is a board game from South India with 3 tigers and 15 goats. Kumir danga is a tag game from Bengal, where one child is the crocodile in the 'water'. Yubi lakpi from Manipur is played with a coconut that the players try to carry to the goal.
+Children in every part of India play, and one game often has many names.
+
+Hop on one foot through chalk squares. It is nondi or paandi in Tamil Nadu, kunte bille in Karnataka, and tokkudu billa in Telugu. In Bengal it is ekka dokka, and in the north it is kith-kith or stapu. The pile of seven stones is lagori in Karnataka, pittu in the north and satodiyu in Gujarat.
+
+Other games belong to one region. Aadu puli aattam, the game of goats and tigers, is a board game from South India with 3 tigers and 15 goats. Kumir danga is a tag game from Bengal, where one child is the crocodile in the 'water'. Yubi lakpi from Manipur is played with a coconut that the players try to carry to the goal.
 - e.g. Five stones is played sitting on the floor. You toss one stone up, pick another from the floor and catch the first stone before it lands.
 - e.g. Gilli danda is played with a short stick and a long stick. In Kerala a game of the same kind is called kuttiyum kolum.
 - e.g. Kabaddi needs no ball, no bat and no board. It needs only a line on the ground and two teams.
 - e.g. Pallanguzhi belongs to a family of pit-and-seed games played across Africa and Asia. In Ghana a game of this family is called oware.
 - **Children on each street, as Iona and Peter Opie found in Britain in 1969:** Each group of children is sure that the name and the rules they use are the real ones. Children in the next town are just as sure about theirs.
 - **Historians of games:** They ask if a game was invented once and carried from place to place, or invented many times by different children. For hopscotch, tag and hide and seek, nobody knows. No record tells us who played them first.
-### Some very old games from India are now played around the world · *defined*
+### Old games of India · *defined*
+**In short:** Some very old games from India are played all over the world.
+
 **Definition:** Chess, ludo, and snakes and ladders all grew from games first played in India. Dice have been found in Indian cities that are more than 4,000 years old.
 
-People who dug up the old cities of Harappa, Mohenjo-daro and Lothal found small cubes with dots on each face. They are dice, made about 4,500 years ago. So people here were playing games then. Chess grew from an Indian game called chaturanga, played by about the 6th century CE. Its pieces were the four parts of an army: foot soldiers, horses, elephants and chariots. Ludo grew from pachisi, played on a cloth board shaped like a plus sign, with cowrie shells thrown as dice. Snakes and ladders grew from gyan chaupar. On those old boards each ladder stood for a good deed and each snake for a harmful one. Travellers and traders carried all three games to other countries.
+Some of these games are very old, and some have travelled the whole world.
+
+People who dug up the old cities of Harappa, Mohenjo-daro and Lothal found small cubes with dots on each face. They are dice, made about 4,500 years ago. So people here were playing games then.
+
+Chess grew from an Indian game called chaturanga, played by about the 6th century CE. Its pieces were the four parts of an army: foot soldiers, horses, elephants and chariots. Ludo grew from pachisi, played on a cloth board shaped like a plus sign, with cowrie shells thrown as dice. Snakes and ladders grew from gyan chaupar. On those old boards each ladder stood for a good deed and each snake for a harmful one.
+
+Travellers and traders carried all three games to other countries.
 - e.g. From India, chaturanga went to Persia, then to the Arab world, and then to Europe, changing a little at each step.
 - e.g. A board game called Ludo, based on pachisi, was registered in England in 1896.
 - e.g. The oldest gyan chaupar boards that still exist were painted in the 1700s. The game may be much older, but no older board has been found.
 - **The Brahmajala Sutta, the first discourse of the Digha Nikaya, a Buddhist text more than 2,000 years old:** It gives one of the oldest lists of games anywhere. It names board games with eight or ten rows of squares, and the same games played in the mind with no board. It also names hopping games, dice, hitting a short stick with a long one, and guessing letters drawn in the air. The text says the Buddha did not spend his time on these. For us it is a record that people in India played them.
 - **Most historians of chess, following H. J. R. Murray's 'A History of Chess', 1913:** They trace chess to chaturanga in north India. They point to the Sanskrit names of the pieces and to the path the game took through Persia.
 - **A smaller group of historians:** They argue that chess may have begun in China or in Central Asia, or grew up along the trade routes between them and India. The earliest writings are few, so the question is not fully closed.
-### Some games are won by luck, some by skill, and most by both · *defined*
+### Luck and skill · *defined*
+**In short:** Luck is chance. Skill grows with practice. Most games use both.
+
 **Definition:** Luck is what happens by chance, such as the number a dice shows. Skill is what you get better at with practice. A game can depend on luck, on skill, or on a mix of the two.
 
-In snakes and ladders you make no choices. The dice decides every move. A child playing for the first time has the same chance as a player of fifty years. That is a game of luck. In chess there are no dice at all. Every move is a choice, and the player who plans better usually wins. That is a game of skill. Most games sit in between. In ludo the dice gives the number, but you choose which token to move. In carrom your aim matters most, but a coin can still bounce in an odd way. This shows what a win can mean. If you win a game of luck, you were lucky. If you win a game of skill, you played well today.
+Now ask what decides who wins. Take snakes and ladders. You make no choices. The dice decides every move. A child playing for the first time has the same chance as a player of fifty years. That is a game of luck.
+
+In chess there are no dice at all. Every move is a choice, and the player who plans better usually wins. That is a game of skill.
+
+Most games sit in between. In ludo the dice gives the number, but you choose which token to move. In carrom your aim matters most, but a coin can still bounce in an odd way.
+
+This shows what a win can mean. If you win a game of luck, you were lucky. If you win a game of skill, you played well today.
 - e.g. Tossing a coin to see who starts is pure luck. Each side has an equal chance.
 - e.g. In five stones, the same child gets better week by week. That shows skill.
 - e.g. In a card game, the cards you are dealt are luck. How you play them is skill.
 - **The makers of gyan chaupar boards in India:** They made a game with no choices on purpose. Nobody can stay on top by being clever, and a fall down a snake can come to anyone. The board was a picture of how a life goes up and down.
 - **The Mahabharata, Vana Parva, the story of Nala:** King Rituparna looks at a tree and tells how many leaves and fruits hang on the tree without counting them all. He says this skill and the skill of dice are one knowledge, and he teaches it to Nala. So an old Indian story treats dice as something that can be understood with numbers, and not only as fate.
 - **Blaise Pascal and Pierre de Fermat, French mathematicians, in letters of 1654:** A friend asked them how to share the prize of a dice game that had to stop early. Working it out, they began the maths of chance, which is now called probability. So luck itself follows patterns that can be counted.
-### Taking turns gives every player a go · *defined*
+### Taking turns · *defined*
+**In short:** Taking turns shares the playing time among everyone.
+
 **Definition:** Taking turns means one player acts while the others wait, and then the next player acts. The turn goes round until everyone has had a go.
 
-Two children cannot both flick the carrom striker at once. So the rule says: you, then me, then you. A turn rule shares out the playing time. Without one, the fastest or the strongest child takes every go, and the rest only watch. You were taking turns long before you played your first game. When two people talk, one speaks and the other listens, and then they swap. People who study talking have timed this. The gap between one speaker and the next is usually about a fifth of a second. That is shorter than a blink. To be that quick, the listener must guess when the speaker is about to stop.
+Whatever decides the winner, the players must share the playing. Two children cannot both flick the carrom striker at once. So the rule says: you, then me, then you.
+
+A turn rule shares out the playing time. Without one, the fastest or the strongest child takes every go, and the rest only watch.
+
+You were taking turns long before you played your first game. When two people talk, one speaks and the other listens, and then they swap. People who study talking have timed this. The gap between one speaker and the next is usually about a fifth of a second. That is shorter than a blink. To be that quick, the listener must guess when the speaker is about to stop.
 - e.g. On a swing, a turn can be counted: twenty swings each, and then the next child.
 - e.g. In a board game the turn goes round the circle, usually to the left or to the right, and it never skips a player.
 - e.g. In kabaddi the two teams take turns to send a raider across the line.
 - **Mary Catherine Bateson, an American scientist, in 1975:** She filmed mothers with babies about two months old. The baby cooed, the mother answered, and the baby waited and cooed again. She called it a 'proto-conversation', which means a first kind of talking. Babies take turns before they know a single word.
 - **Tanya Stivers and a team of language scientists, in 2009:** They timed the gaps between speakers in ten languages from different parts of the world. In all ten, people mostly avoided talking over each other, and most gaps were close to a fifth of a second.
 - **Daniel Takahashi, Asif Ghazanfar and their team, who study marmoset monkeys, in 2013:** Marmosets are small monkeys from Brazil. When two marmosets cannot see each other, they call back and forth. Each one waits about five seconds after the other finishes before calling. They do not call over each other. Turn-taking is found in other animals and is not a human invention.
-### Waiting for a turn is easier when you trust that your turn will come · *defined*
+### Waiting for your turn · *defined*
+**In short:** Waiting is easier when you trust that your turn will come.
+
 **Definition:** Waiting is hard work for the body and the mind. Children can wait longer when the people around them keep their word.
 
-Waiting for your turn can feel bad. Your hands want to grab and your legs want to go. In 2013 a scientist named Celeste Kidd tested what makes waiting easier. Each child of three to five years was promised better art materials by a grown-up. For half the children, the grown-up kept the promise. For the other half, the grown-up came back with nothing. Then every child was given one marshmallow, a soft sweet, and was told: wait, and you will get two. Children who had met the promise-keeper waited about 12 minutes. Children who had met the promise-breaker waited about 3 minutes. So waiting depends a lot on trust. A turn rule that everyone keeps makes waiting easier for all.
+Taking turns means waiting, and waiting can feel bad. Your hands want to grab and your legs want to go.
+
+In 2013 a scientist named Celeste Kidd tested what makes waiting easier. Each child of three to five years was promised better art materials by a grown-up. For half the children, the grown-up kept the promise. For the other half, the grown-up came back with nothing.
+
+Then every child was given one marshmallow, a soft sweet, and was told: wait, and you will get two. Children who had met the promise-keeper waited about 12 minutes. Children who had met the promise-breaker waited about 3 minutes.
+
+So waiting depends a lot on trust. A turn rule that everyone keeps makes waiting easier for all.
 - e.g. When turns on the swing are counted aloud, the waiting child can hear her turn coming nearer.
 - e.g. A child who was skipped last time finds it harder to wait this time.
 - e.g. Singing, counting or watching the other player's move makes a wait feel shorter.
 - **Walter Mischel and his team at Stanford University, in studies from 1970 to 1972:** They ran the first marshmallow tests. Children who covered their eyes, sang or thought of something else waited longer than children who stared at the sweet. They saw waiting as a skill inside the child that can be practised.
 - **Celeste Kidd, Holly Palmeri and Richard Aslin, at the University of Rochester, in 2013:** They showed that the same child waits or does not wait depending on how reliable the grown-up has been. A child who grabs the sweet may be making a sensible choice in a world where promises are broken. They saw waiting as something between the child and the people around the child.
-### 'Fair' has more than one meaning, and people do not agree on one · *debated*
+### Fair · *debated*
+**In short:** 'Fair' has more than one meaning, and people do not agree on one.
+
 **Definition:** A game or a sharing is called fair when no player is treated worse than another without a good reason. People disagree about what counts as a good reason.
 
-Three ideas of fair are common. The first is 'the same for everyone': each child gets two laddus. The second is 'more for the one who needs more': the child who missed lunch gets an extra laddu. The third is 'more for the one who did more': the child who helped to roll the laddus gets an extra one. Each idea sounds fair. They can give three different answers for the same plate of laddus. Games mostly use the first idea. Everyone follows the same rules and gets the same number of turns. But think of a race between a child of six and a child of ten. Starting from the same line is 'the same for everyone'. Giving the younger child a head start is 'more for the one who needs more'. Which race is the fair one?
+Games lean on a big word: fair.
+
+Three ideas of fair are common. The first is 'the same for everyone': each child gets two laddus. The second is 'more for the one who needs more': the child who missed lunch gets an extra laddu. The third is 'more for the one who did more': the child who helped to roll the laddus gets an extra one. Each idea sounds fair, yet they give three answers for one plate.
+
+Games mostly use the first idea: the same rules and the same number of turns.
+
+Think of a race between a child of six and a child of ten. Starting from the same line is 'the same for everyone'. Giving the younger child a head start is 'more for the one who needs more'. Which race is the fair one?
 - e.g. A coin toss to decide who goes first gives both players the same chance.
 - e.g. In a family game of cricket, the smallest child is allowed three misses before she is out.
 - e.g. Two children share one dosa. One cuts it, and the other chooses a piece first. The cutter then tries hard to make the pieces equal.
 - **Amartya Sen, an Indian economist, in 'The Idea of Justice', 2009:** He tells of three children and one flute. Anne says she should have it because she is the only one who can play it. Bob says he should have it because he has no toys at all. Carla says she should have it because she made it. Sen says each child has a strong reason, and no single rule shows that the other two are wrong.
 - **Aristotle, a Greek philosopher, in the 'Nicomachean Ethics', book 5, about 340 BCE:** He held that fair shares are in proportion. People who did the same should get the same, and people who did more should get more.
 - **John Rawls, an American philosopher, in 'A Theory of Justice', 1971:** He said a rule is fair if you would agree to it before you knew which player you were going to be. The dosa rule works this way. The child who cuts does not know which piece she will get, so she cuts evenly.
-### Children all over the world mind getting less, but minding getting more depends on where they grow up · *defined*
+### Fairness around the world · *defined*
+**In short:** All children mind getting less. Minding getting more depends on where they grow up.
+
 **Definition:** In every place scientists have tested, children come to refuse a share that is smaller than another child's. Refusing a share that is bigger than another child's appears later, and only in some places.
 
-In 2015 a team led by Peter Blake and Katherine McAuliffe tested hundreds of pairs of children aged 4 to 15. The children lived in seven countries: India, Uganda, Senegal, Peru, Mexico, Canada and the United States. Two children sat at a machine with two trays of sweets. One child had a handle. She could accept the trays, or she could reject them, and then nobody got any sweets. Sometimes her tray had 1 sweet and the other child's had 4. In all seven countries, children learned to reject that. They chose nothing for both over less for themselves. Sometimes her tray had 4 and the other child's had 1. Only older children in three of the countries rejected that. So one part of fairness shows up everywhere. Another part seems to be learned from the people around us.
+Is fair felt the same everywhere?
+
+In 2015 a team led by Peter Blake and Katherine McAuliffe tested hundreds of pairs of children aged 4 to 15. They lived in seven countries: India, Uganda, Senegal, Peru, Mexico, Canada and the United States.
+
+Two children sat at a machine with two trays of sweets. One child had a handle. She could accept the trays, or reject them so nobody got any sweets.
+
+Sometimes her tray had 1 sweet and the other child's had 4. In all seven countries, children learned to reject that. They chose nothing for both over less for themselves. Sometimes her tray had 4 and the other child's had 1. Only older children in three of the countries rejected that.
+
+So one part of fairness shows up everywhere. Another part seems learned.
 - e.g. A child of five who gets the smaller half of a chikki says 'That's not fair!' at once.
 - e.g. The same child may say nothing when she is the one who gets the bigger half.
 - e.g. An older child sometimes gives back the extra, saying 'We should have the same.'
 - **Ernst Fehr, Helen Bernhard and Bettina Rockenbach, in a study of Swiss children published in 2008:** They let children of 3 to 8 choose how to share sweets with another child. Most children of 3 and 4 chose what was best for themselves. By 7 and 8, many more chose equal shares. They concluded that the wish for equal shares grows strongly between those ages.
 - **Peter Blake, Katherine McAuliffe and their team, in the seven-country study of 2015:** They agree that fairness grows with age. They add that it does not grow the same way everywhere. Giving up your own extra share appeared in only three of their seven countries. They do not yet know which habits of each place make the difference.
 - **Christina Starmans, Mark Sheskin and Paul Bloom, in a paper of 2017:** They argue that children and grown-ups do not really want equal shares. They want fair shares. When one child has done more of the work, even young children often give that child more. So the three meanings of fair are already at work in childhood.
-### Every win needs someone who lost, so winners and losers both keep the game going · *defined*
+### Winning and losing · *defined*
+**In short:** A game needs a loser as well as a winner, and both can be kind.
+
 **Definition:** In a game with a winner, somebody else has not won. Winning kindly and losing kindly are the ways players treat each other so that both want to play again.
 
-You cannot win hide and seek alone. To win, you need another player who tried and did not win this time. So the one who lost has given you something: a real game. Losing can sting. Your face may feel hot and your chest tight. Those feelings are real, and they pass. A kind loser says 'Well played' and may ask for another round. A kind winner is glad without teasing, and thanks the other player. A winner who boasts and a loser who throws the pieces do the same harm. They make the other player not want to come back. A scientist named Jaak Panksepp saw this in young rats who play-wrestle. When the stronger rat pinned the weaker one every time, the weaker rat stopped wanting to play.
+Most games end with a winner, and so with someone who did not win.
+
+You cannot win hide and seek alone. To win, you need another player who tried and did not win this time. So the one who lost has given you something: a real game.
+
+Losing can sting. Your face may feel hot and your chest tight. Those feelings pass. A kind loser says 'Well played' and may ask for another round. A kind winner is glad without teasing, and says thanks.
+
+A winner who boasts and a loser who throws the pieces do the same harm. They make the other player not want to return. A scientist named Jaak Panksepp saw this in young rats who play-wrestle. When the stronger rat pinned the weaker one every time, the weaker rat stopped wanting to play.
 - e.g. After a kabaddi match, the two teams line up and shake hands.
 - e.g. A girl who wins at carrom says, 'That last shot of yours was good. Shall we play again?'
 - e.g. A boy who loses at ludo takes three slow breaths, and then helps to set the tokens out for the next game.
 - **The Bhagavad Gita, chapter 2, verse 38:** On the field of battle, Krishna tells Arjuna to treat pleasure and pain, gain and loss, and victory and defeat alike, and then to act. Many readers take from this that a person should do the thing well and hold the result lightly.
 - **Jaak Panksepp, in 'Affective Neuroscience', 1998, and Sergio Pellis and Vivien Pellis, in 'The Playful Brain', 2009:** These scientists watched rats play-wrestle. Panksepp reported that the stronger rat must let the weaker one win some of the time, about 3 rounds in 10. If not, the weaker one stops joining in. The Pellises showed that rats hold back and leave openings for the partner. In rats, as in children, play lasts only while both sides get something.
 - **Many coaches and players of competitive sport:** They say that trying your hardest to win is itself a way of respecting the other player. Going easy on purpose can feel like an insult. For them, kindness comes after the game, in the handshake, and not during it.
-### In some games everyone wins or loses together · *defined*
+### Playing together · *defined*
+**In short:** In a cooperative game, all players are on one side against a problem.
+
 **Definition:** In a competitive game the players try to beat each other. In a cooperative game all the players are on one side and try to beat a problem together.
 
-Try to keep a balloon in the air with a friend, and count the taps. If the balloon touches the floor, you both lose. If you reach fifty taps, you both win. Nobody is beaten by anybody. This is a cooperative game. 'Cooperate' means to work together. Many games mix the two kinds. In kabaddi you compete against the other team, and you cooperate with your own team. A raider who is caught by seven hands is caught by seven players acting as one. Even two players who compete are cooperating in one way. They both keep the rules so that the game can happen.
+So far the players have been trying to beat each other. Not every game works that way.
+
+Try to keep a balloon in the air with a friend, and count the taps. If the balloon touches the floor, you both lose. If you reach fifty taps, you both win. Nobody is beaten by anybody. This is a cooperative game. 'Cooperate' means to work together.
+
+Many games mix the two kinds. In kabaddi you compete against the other team, and you cooperate with your own team. A raider who is caught by seven hands is caught by seven players acting as one.
+
+Even two players who compete are cooperating in one way. They both keep the rules so that the game can happen.
 - e.g. Two children turn a long skipping rope so that a third can jump. The three of them count the jumps together.
 - e.g. A family builds one tall tower of steel tumblers, each adding one in turn, to see how high it can go.
 - e.g. In lagori, the team that rebuilds the pile of seven stones wins or loses as a team.
 - **Terry Orlick, a Canadian sports scientist, in 'The Cooperative Sports and Games Book', 1978, and a study of 1981:** He gave one group of five-year-olds cooperative games for several weeks. Another group played ordinary games. Afterwards the children from the cooperative group shared sweets with other children more willingly.
 - **John Tauer and Judith Harackiewicz, American researchers, in 2004:** They asked people to shoot basketballs in three ways: one against one, as partners, and as teams against other teams. People enjoyed it most, and often scored best, when they cooperated inside a team that was competing with another team. So competing and cooperating can work together.
-### Safety rules protect the players' bodies · *defined*
+### Safety rules · *defined*
+**In short:** Safety rules keep the players' bodies from harm.
+
 **Definition:** A safety rule is a rule that keeps players from getting hurt. Playing safely means keeping those rules and looking out for the other players.
 
-Game rules say how to win. Safety rules say how to keep every body whole. Here are four that work for almost any game. First, look at the place. Wet floors, stairs, roads and sharp corners are not for running games. This protects your head, knees and teeth. Second, agree on a stop word. When anyone says 'Stop', every player stops at once. This protects whoever is hurt or scared. Third, in a chasing game you touch and never push. This protects backs and wrists. Fourth, drink water and rest in the shade on a hot day, because a hot, dry body tires fast and gets a headache. If someone is hurt, the game stops and a child fetches a grown-up. A game that hurts someone has stopped being play for that player.
+Game rules say how to win. Safety rules say how to keep every body whole. Here are four that work for almost any game.
+
+First, look at the place. Wet floors, stairs, roads and sharp corners are not for running games. This protects your head, knees and teeth.
+
+Second, agree on a stop word. When anyone says 'Stop', every player stops at once. This protects whoever is hurt or scared.
+
+Third, in a chasing game you touch and never push. This protects backs and wrists.
+
+Fourth, drink water and rest in the shade on a hot day, because a hot, dry body tires fast and gets a headache.
+
+If someone is hurt, the game stops and a child fetches a grown-up. A game that hurts someone has stopped being play for that player.
 - e.g. Before kho-kho on a terrace, the players check that the floor is dry and agree that nobody runs near the wall at the edge.
 - e.g. In cricket in the lane, the rule 'no hard hits towards the road' protects the players and the people passing by.
 - e.g. Small pieces such as carrom coins and marbles are kept away from babies, who may put them in their mouths.
 - **Torbjørn Soligard and a team of sports doctors in Norway, in a study published in 2008:** They followed about 1,900 girls aged 13 to 17 who played football. Half the clubs did a 20-minute warm-up of running, balancing and jumping exercises before playing. Those clubs had about one third fewer injuries. Getting the body ready is a safety rule that was measured.
 - **Marc Bekoff, who studies dogs, wolves and coyotes at play:** He points out that other animals keep safety rules too. Playing dogs hold back their bites. If one bites too hard, the other yelps and play stops for a moment. The biter often bows as if to say sorry, and then play goes on.
-### Is a little risk in play good for children? Scientists disagree · *debated*
+### Risky play · *debated*
+**In short:** Is a little risk in play good for children? Scientists disagree.
+
 **Definition:** Risky play is exciting play in which a child could get hurt a little, such as climbing high, going fast or play-wrestling. Scientists disagree about how much of it children should have.
 
-Climbing a guava tree is fun partly because you might slip. Some scientists say this kind of play teaches things that safe play cannot. A child who has climbed and wobbled learns how high is too high for her. Other scientists and doctors count the broken arms. Falls are a common reason for children's visits to hospital. They ask for softer ground, lower frames and a grown-up nearby. Both sides want children to be well. They disagree about where the line should be. One way to think about it is to tell a risk from a hazard. A risk is a danger that the child can see and choose, such as the height of a branch. A hazard is a danger the child cannot see, such as a rotten branch. Grown-ups can remove hazards and still leave some risks.
+Is a little risk good for children? Scientists disagree.
+
+Climbing a guava tree is fun partly because you might slip. Some scientists say this kind of play teaches things that safe play cannot. A child who has climbed and wobbled learns how high is too high for her.
+
+Other scientists and doctors count the broken arms. Falls are a common reason for children's visits to hospital. They ask for softer ground, lower frames and a grown-up nearby. Both sides want children well. They disagree about where the line is.
+
+Tell a risk from a hazard. A risk is a danger the child can see and choose, such as the height of a branch. A hazard is a danger the child cannot see, such as a rotten branch. Grown-ups can remove hazards and still leave some risks.
 - e.g. Jumping from the second step is a risk a child can see and judge.
 - e.g. A loose slab on a wall is a hazard, because the child cannot tell that it will move.
 - e.g. Play-wrestling on a mattress, with a stop word, keeps the thrill and removes the hard floor.
 - **Ellen Beate Hansen Sandseter, a Norwegian researcher, in studies from 2007 to 2011:** She watched children in play schools and found that they seek out heights, speed and rough play again and again. With Leif Kennair she argued that this is how children lose their fear step by step and learn to judge danger. Children who are kept from all risk may stay more fearful.
 - **Mariana Brussoni and her team in Canada, in a review of 2015:** They read 21 studies on risky outdoor play. Taken together, the studies found more benefits than harms, such as more activity and better social skills. They also said that many of the studies were small and that better ones are needed.
 - **Doctors and groups who work to prevent children's injuries:** They point to hospital records, where falls from heights cause many broken bones and some serious head injuries. They hold that a lower climbing frame and a soft surface cost a child very little fun and can prevent a lasting injury.
-### Other animals play, and their play has rules too · *defined*
+### Animals at play · *defined*
+**In short:** Other animals play, and their play has rules too.
+
 **Definition:** Many animals play, including dogs, rats, monkeys, crows and elephants. Their play has signals and rules that keep it friendly.
 
-Watch two dogs before they play. One drops her front legs flat and keeps her back end up in the air. This is called a play bow. It is a signal that means 'What I do next is play. I am not attacking.' After the bow, the dogs chase, wrestle and nip softly. If one bites too hard, the game stops. Often the biter bows again, and play goes on. A big dog who plays with a small dog holds back her strength. She may even roll onto her back so that the small dog can be on top for a while. Then they swap. So dogs ask before they play, keep their bites gentle, say sorry and take turns. Those are rules, and nobody wrote them down.
+Games with rules are not only for people. Watch two dogs before they play. One drops her front legs flat and keeps her back end up in the air. This is called a play bow. It is a signal that means 'What I do next is play. I am not attacking.'
+
+After the bow, the dogs chase, wrestle and nip softly. If one bites too hard, the game stops. Often the biter bows again, and play goes on.
+
+A big dog who plays with a small dog holds back her strength. She may even roll onto her back so that the small dog can be on top for a while. Then they swap.
+
+So dogs ask before they play, keep their bites gentle, say sorry and take turns. Those are rules, and nobody wrote them down.
 - e.g. Two street dogs in a lane: one bows, the other bows back, and both dash off in a chase.
 - e.g. Young rhesus monkeys on a temple wall wrestle with their mouths open and relaxed, which is their play face.
 - e.g. Rats who are tickled make happy chirps that are too high for human ears to hear. A special microphone picks them up.
 - **Marc Bekoff, in a study of the play bow published in 1995, and with Jessica Pierce in 'Wild Justice', 2009:** He filmed dogs, wolves and coyotes at play and studied the films bit by bit. Bows came most often just before or just after a move that could be mistaken for a real attack. One example is a bite with a head shake. He says the animals follow rules of fair play: ask first, be honest, hold back, and admit when you go too far.
 - **Annika Reinhold, Michael Brecht and their team in Berlin, in 2019:** They taught rats to play hide and seek with a person in a big room. The rats learned both jobs in a week or two. When hiding they stayed silent. When they found the person, or were found, they jumped and chirped. Their only reward was a tickle and another round of play. The rats kept the rules of each job.
 - **Scientists who are careful about reading minds from behaviour:** They agree about what the animals do. They say we cannot be sure that a dog thinks of the bow as a rule in the way a child thinks of a rule. The dog cannot tell us in words, so they prefer to say 'signal' and 'pattern' and leave the question open.
-### Do other animals feel 'that's not fair'? The tests are still argued over · *debated*
+### Animals and fairness · *debated*
+**In short:** Some animals protest at unequal pay. Scientists argue about why.
+
 **Definition:** Some animals protest when a partner gets a better reward for the same work. Scientists disagree about what the protest means.
 
-Some animals seem to notice when they are treated worse than a partner. In 2003, Sarah Brosnan and Frans de Waal tested this with capuchin monkeys, who are small monkeys from South America. Two female monkeys sat side by side. Each gave the scientist a small stone and was paid with a slice of cucumber. Both were content. Then one monkey was paid with a grape, which capuchins like far more. Her partner, still paid in cucumber, began to refuse. Sometimes she threw the cucumber back out of the cage. Some scientists read this differently. They say the monkey may simply be upset that a grape is in sight and she cannot have it. On that reading she is not comparing herself with her partner.
+If animals keep rules of play, do they also mind being treated unfairly? Some seem to.
+
+In 2003, Sarah Brosnan and Frans de Waal tested this with capuchin monkeys, who are small monkeys from South America. Two female monkeys sat side by side. Each gave the scientist a small stone and was paid with a slice of cucumber. Both were content.
+
+Then one monkey was paid with a grape, which capuchins like far more. Her partner, still paid in cucumber, began to refuse. Sometimes she threw the cucumber back out of the cage.
+
+Some scientists read this differently. They say the monkey may simply be upset that a grape is in sight and she cannot have it. On that reading she is not comparing herself with her partner.
 - e.g. A dog who watches another dog get a treat for 'shake hands', and gets nothing for the same trick, soon stops offering a paw.
 - e.g. A capuchin monkey who was happy with cucumber a minute ago refuses it once her neighbour is getting grapes.
 - **Sarah Brosnan and Frans de Waal, in 'Monkeys reject unequal pay', 2003:** They say the monkeys compare their own pay with a partner's and protest at getting less for the same work. They see this as an early form of the sense of fairness, shared by animals who live and work in groups.
 - **Juliane Bräuer, Josep Call and Michael Tomasello, in tests with chimpanzees and other apes from 2006:** They ran similar tests and did not find the same protest. They suggest the animals react to seeing a better food that they hoped for and did not get, whoever else is there. A true test, they say, must separate 'I got less than her' from 'I got less than I hoped'.
 - **Friederike Range and her team in Vienna, in a study of dogs in 2009:** They asked pairs of dogs to give a paw. A dog who got nothing while the partner was rewarded stopped giving the paw sooner than a dog who got nothing while alone. That points to the partner mattering. The dogs did not seem to mind a partner getting tastier food than theirs, so the picture is mixed.
-### What is play? Science has no final definition · *debated*
+### What is play? · *debated*
+**In short:** Science has no final answer to what play is.
+
 **Definition:** Play is a word everyone uses and nobody has defined exactly. Scientists use five working tests to decide if an animal is playing, and they argue about where play stops.
 
-You know play when you see it. Saying exactly what it is turns out to be hard. A scientist named Gordon Burghardt wrote five tests in 2005. First, the action is not needed for staying alive right now. Second, it is done for its own sake, and not to win a reward. Third, it looks like a serious action but is changed, for example a bite that does not hurt. Fourth, it is done again and again. Fifth, it happens when the animal is fed, safe and relaxed. These tests are a working definition. They let scientists agree on what to count. But a list of tests only describes what play looks like from outside. Where do the tests stop? What do you think?
+We have used the word play all along. What is it, exactly? You know play when you see it. Saying exactly what it is turns out to be hard.
+
+A scientist named Gordon Burghardt wrote five tests in 2005. First, the action is not needed for staying alive right now. Second, it is done for its own sake, and not to win a reward. Third, it looks like a serious action but is changed, for example a bite that does not hurt. Fourth, it is done again and again. Fifth, it happens when the animal is fed, safe and relaxed.
+
+These tests are a working definition. They let scientists agree on what to count. But a list of tests only describes what play looks like from outside. Where do the tests stop? What do you think?
 - e.g. A kitten pounces on a dry leaf. She is not hungry, and she does it again and again.
 - e.g. A crow slides down a sloping tin roof, flies back to the top and slides again.
 - e.g. A child who puts a blanket over two chairs and 'cooks' under it is not hungry and not in a hurry. She does it again tomorrow, for its own sake. That passes the same tests.
 - **Gordon Burghardt, in 'The Genesis of Animal Play', 2005:** He says play can be found with his five tests in many kinds of animals, including some with very different bodies from ours. He holds that play has appeared many times in the history of life.
 - **Scientists who study how minds work from the outside:** They accept the five tests as a way to count. They add that the tests describe what play looks like from outside, and cannot show what it is like from inside. So two scientists can follow the same tests and still disagree about which animals are really playing.
-### Octopuses and bumblebees may play too, but nobody can tell if they feel fun · *debated*
+### Octopuses and bees · *debated*
+**In short:** Octopuses and bumblebees may play, but nobody can tell if it feels like fun.
+
 **Definition:** Play has been reported in animals very different from us, such as octopuses and bumblebees. Scientists agree on what these animals did, and argue about what it means.
 
-With the five tests, play has been reported in turtles, fish and octopuses. In 2022, bumblebees were added. Each bee rolled small wooden balls, though she got no food for doing it. Rolling a ball is not a bee's usual work. Does a bee feel fun? Nobody can yet measure that. What do you think, and what would you test?
+Now use the five tests on animals very unlike us.
+
+With the tests, play has been reported in turtles, fish and octopuses. In 2022, bumblebees were added. Each bee rolled small wooden balls, though she got no food for doing it. Rolling a ball is not a bee's usual work.
+
+Does a bee feel fun? Nobody can yet measure that. What do you think, and what would you test?
 - e.g. At the Seattle Aquarium in the 1990s, two octopuses squirted water at a floating bottle. The bottle circled the tank and came back to them, many times over.
 - e.g. A bumblebee walks past food to roll a small wooden ball, and rolls it again and again.
 - **Samadi Galpayage Dona, Lars Chittka and their team in London, in 'Do bumble bees play?', 2022:** They watched 45 bumblebees who could walk past wooden balls to reach food. The bees went out of their way to roll the balls, some of them more than a hundred times. Younger bees rolled more than older ones, as young mammals play more than old ones. The team says this meets the tests for play.
 - **Scientists who want stronger proof:** They accept that the bees rolled the balls. They ask whether rolling could be practice for handling flowers, or a habit with no feeling in it. They note that a list of five tests describes what play looks like from outside and cannot show what it is like from inside.
 - **Jennifer Mather and Roland Anderson, who studied octopuses in 1999:** They reported the octopuses and the floating bottle. An octopus is a relative of snails and clams, and her ancestors parted from ours more than 50 crore years ago. If she plays, then play is either very old or has been invented more than once.
-### Why do animals, including us, play at all? Nobody is sure · *idea*
+### Why play? · *idea*
+**In short:** Nobody is sure why animals, including us, play.
+
 **Definition:** Play uses up energy and can lead to injuries, yet young animals of many kinds do it every day. Scientists have several ideas about why, and no single one is accepted.
 
-A playing puppy burns food and may get hurt. A playing fawn makes noise that a leopard could hear. If play gave nothing back, animals who played less would do better. Yet play is found all over the animal world. So scientists think play must give something important. Here science runs out. There are at least four ideas about what play gives. It may be practice for grown-up skills. It may be training for surprises, such as slipping or being knocked over. It may be needed for the growing brain to learn how to get along with others. Or play may simply feel good, with no further purpose needed, as music does. More than one of these could be true at once. Which idea would you test first, and how?
+Last, the biggest question: why play at all? A playing puppy burns food and may get hurt. A playing fawn makes noise that a leopard could hear. If play gave nothing back, animals who played less would do better. Yet play is found all over the animal world. So scientists think play must give something important.
+
+Here science runs out. There are at least four ideas about what play gives. It may be practice for grown-up skills. It may be training for surprises, such as slipping or being knocked over. It may be needed for the growing brain to learn how to get along with others. Or play may simply feel good, with no further purpose needed, as music does.
+
+More than one of these could be true at once. Which idea would you test first, and how?
 - e.g. A kitten who stalks a ball of wool uses the same moves that a grown cat uses to hunt.
 - e.g. Playing lambs and puppies twist and tumble on purpose, and put themselves off balance.
 - e.g. Grown-up dogs, otters, crows and people go on playing, long after they have learned their grown-up skills.
