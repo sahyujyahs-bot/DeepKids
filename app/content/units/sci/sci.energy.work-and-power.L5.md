@@ -89,6 +89,23 @@ To find how much work was done, multiply the force by the distance the thing mov
 - e.g. A 30-kilogram child climbing one floor of stairs, about 3 metres up: 300 newtons × 3 metres = 900 joules.
 - e.g. Pushing a chair 4 metres across a floor with a steady push of 20 newtons: 20 × 4 = 80 joules.
 - e.g. A pump lifting 1,000 litres of water to a tank 9 metres up: 10,000 newtons × 9 metres = 90,000 joules.
+### Work puts energy into a thing: 10 joules of work gives the bottle 10 joules of energy · *defined*
+**Definition:** Energy is what lets a thing move, heat up or change. When work is done on a thing, the thing gains that much energy. Energy is counted in joules too.
+
+Lift a bottle from the floor onto a table one metre high. You do 10 joules of work on it. What changed? The bottle looks the same, but it is higher, and now it can fall. Knock it off, and it speeds up and lands with a thud. We call what the bottle gained energy. The work you did went into the bottle as 10 joules of energy, stored because it is raised. The same happens elsewhere. Push a cycle from rest, and the cycle gains energy of movement. So work is how you put energy into a thing.
+- e.g. Winding a toy car's spring is work done on the spring. The spring stores it and then drives the car.
+- e.g. Pulling a swing back and up is work done on the swing. Let go, and the swing turns the stored energy into movement.
+- e.g. A pump does work lifting water to a rooftop tank. Hours later the stored energy pushes water out of your tap.
+### Work and energy are different: a thing has energy, and work is energy handed over by a force · *defined*
+**Definition:** Energy is something a thing has. Work is something that happens: energy handed from one thing to another by a force that moves something.
+
+People often mix up work and energy, because both are counted in joules. A raised bottle has energy, and so do a rolling ball and a laddu. Work is not something a thing has. Work is the handing over. When you lift a bottle, your body hands energy to the bottle, and the amount handed over is the work. Money gives a rough picture. Energy is the money in your purse. Work is a payment.
+- e.g. A stretched rubber band has energy. When the band flings a paper pellet, the band does work on the pellet.
+- e.g. A full overhead tank has energy because of its height. No work is being done while the water sits there.
+- e.g. A laddu has a great deal of energy. The laddu does no work on anything while it lies on a plate.
+- e.g. We say 'the bottle has 10 joules of energy', but never 'the bottle has 10 joules of work'.
+- **Many school textbooks:** Energy is defined as 'the ability to do work'. This is a useful first idea, because it ties the two words together and is easy to remember.
+- **Physics teachers such as Robert Lehrman, who wrote on this in 1973:** The definition is not fully true. The air in a room has a great deal of heat energy, yet almost none of that energy can be made to do work. So some energy has no ability to do work. They prefer to say that energy is a quantity that stays the same in total, and that work is one way it moves.
 ### If nothing moves, no work is done, however hard the push · *defined*
 **Definition:** When a force acts on a thing and the thing does not move, the distance is zero, so the work done on that thing is zero.
 
@@ -116,27 +133,10 @@ A porter at Chennai Central lifts a suitcase onto her head. Her upward push move
 ### A force that points against the movement takes energy away, as friction and brakes do · *defined*
 **Definition:** When a force acts against the direction in which a thing is moving, the force takes energy out of the movement. Friction is such a force, and the energy it takes becomes heat.
 
-Slide a book across the floor and let go. The book slows and stops. Friction, the rubbing force between the book and the floor, pushed backward while the book moved forward. A force against the movement takes energy away from the moving thing. Scientists call this negative work. The energy is not lost. It becomes heat in the book and the floor. Brakes use this on purpose. A cycle's brake blocks rub the wheel rim, take the energy of the moving cycle, and turn it to heat.
+Work hands energy to a thing when the force points the way the thing moves. A force that points against the movement does the opposite: it takes energy out. Slide a book across the floor and let go. The book slows and stops. Friction, the rubbing force between the book and the floor, pushed backward while the book moved forward. Scientists call this negative work. The energy is not lost. It becomes heat in the book and the floor. Brakes use this on purpose. A cycle's brake blocks rub the wheel rim, take the energy of the moving cycle, and turn it to heat.
 - e.g. Rub your palms together hard twenty times. The work you do against friction heats your skin.
 - e.g. After a long downhill ride, a cycle's wheel rims near the brake blocks are hot. Do not touch them to check.
 - e.g. When you lower a bottle slowly from a table to the floor, your hand pushes up while the bottle moves down. Your hand takes energy out of the bottle's fall.
-### Work and energy are different: a thing has energy, and work is energy being handed over by a force · *defined*
-**Definition:** Energy is a quantity that a thing or a system has. Work is one way that energy passes from one thing to another: by a force moving something. Both are measured in joules.
-
-People often mix up work and energy, because both are counted in joules. They are not the same. Energy is something a thing has. A raised bottle has energy, and so do a rolling ball and a laddu. Work is not something a thing has. Work is something that happens. It is energy passing from one thing to another through a force that moves something. When you lift a bottle, energy from your body passes to the bottle. The amount passed is the work. Money gives a rough picture. Energy is like the money in your purse. Work is like a payment.
-- e.g. A stretched rubber band has energy. When the band flings a paper pellet, the band does work on the pellet.
-- e.g. A full overhead tank has energy because of its height. No work is being done while the water sits there.
-- e.g. A laddu has a great deal of energy. The laddu does no work on anything while it lies on a plate.
-- e.g. We say 'the bottle has 10 joules of energy', but never 'the bottle has 10 joules of work'.
-- **Many school textbooks:** Energy is defined as 'the ability to do work'. This is a useful first idea, because it ties the two words together and is easy to remember.
-- **Physics teachers such as Robert Lehrman, who wrote on this in 1973:** The definition is not fully true. The air in a room has a great deal of heat energy, yet almost none of that energy can be made to do work. So some energy has no ability to do work. They prefer to say that energy is a quantity that stays the same in total, and that work is one way it moves.
-### The work done on a thing shows up as energy the thing has gained · *defined*
-**Definition:** When work is done on a thing, the thing gains that much energy. The energy may be stored because of height or stretch, or may appear as movement or heat.
-
-Do 10 joules of work lifting a bottle onto a table, and the bottle now has 10 joules more energy than it had on the floor. That energy is stored because of the bottle's height. Knock the bottle off, and the energy comes back as movement on the way down. Do work pushing a cycle from rest, and the cycle gains energy of movement. Do work against friction, and the gain is heat. So work is how you put energy into a thing, and the thing's energy tells you how much work was put in.
-- e.g. Winding a toy car's spring is work done on the spring. The spring stores it and then drives the car.
-- e.g. Pulling a swing back and up is work done on the swing. Let go, and the swing turns the stored energy into movement.
-- e.g. A pump does work lifting water to a rooftop tank. Hours later the stored energy pushes water out of your tap.
 ### Energy can be counted exactly, but nobody can say what energy is · *idea*
 **Definition:** Energy is a number that scientists can calculate for any situation and that keeps the same total through every change. Science has no final account of what energy is.
 

@@ -92,6 +92,45 @@
    "context": "This card turns work into a number you can calculate."
   },
   {
+   "concept": "Work puts energy into a thing: 10 joules of work gives the bottle 10 joules of energy",
+   "status": "defined",
+   "definition": "Energy is what lets a thing move, heat up or change. When work is done on a thing, the thing gains that much energy. Energy is counted in joules too.",
+   "description": "Lift a bottle from the floor onto a table one metre high. You do 10 joules of work on it. What changed? The bottle looks the same, but it is higher, and now it can fall. Knock it off, and it speeds up and lands with a thud. We call what the bottle gained energy. The work you did went into the bottle as 10 joules of energy, stored because it is raised. The same happens elsewhere. Push a cycle from rest, and the cycle gains energy of movement. So work is how you put energy into a thing.",
+   "examples": [
+    "Winding a toy car's spring is work done on the spring. The spring stores it and then drives the car.",
+    "Pulling a swing back and up is work done on the swing. Let go, and the swing turns the stored energy into movement.",
+    "A pump does work lifting water to a rooftop tank. Hours later the stored energy pushes water out of your tap."
+   ],
+   "perspectives": [],
+   "one_view": "That the work done on a thing equals the energy it gains has been tested in countless measurements and is agreed.",
+   "art": "Three small panels: a bottle raised to a table, a cycle pushed into motion, and two palms rubbed together, each marked with the kind of energy gained.",
+   "context": "This card joins work to energy: the work done on a thing is the energy it gains."
+  },
+  {
+   "concept": "Work and energy are different: a thing has energy, and work is energy handed over by a force",
+   "status": "defined",
+   "definition": "Energy is something a thing has. Work is something that happens: energy handed from one thing to another by a force that moves something.",
+   "description": "People often mix up work and energy, because both are counted in joules. A raised bottle has energy, and so do a rolling ball and a laddu. Work is not something a thing has. Work is the handing over. When you lift a bottle, your body hands energy to the bottle, and the amount handed over is the work. Money gives a rough picture. Energy is the money in your purse. Work is a payment.",
+   "examples": [
+    "A stretched rubber band has energy. When the band flings a paper pellet, the band does work on the pellet.",
+    "A full overhead tank has energy because of its height. No work is being done while the water sits there.",
+    "A laddu has a great deal of energy. The laddu does no work on anything while it lies on a plate.",
+    "We say 'the bottle has 10 joules of energy', but never 'the bottle has 10 joules of work'."
+   ],
+   "perspectives": [
+    {
+     "who": "Many school textbooks",
+     "explanation": "Energy is defined as 'the ability to do work'. This is a useful first idea, because it ties the two words together and is easy to remember."
+    },
+    {
+     "who": "Physics teachers such as Robert Lehrman, who wrote on this in 1973",
+     "explanation": "The definition is not fully true. The air in a room has a great deal of heat energy, yet almost none of that energy can be made to do work. So some energy has no ability to do work. They prefer to say that energy is a quantity that stays the same in total, and that work is one way it moves."
+    }
+   ],
+   "art": "A purse marked 'energy: what a thing has' beside two hands passing coins marked 'work: energy handed over by a force'.",
+   "context": "This card tells work and energy apart, which the board asks for, and points out a weak spot in the usual definition."
+  },
+  {
    "concept": "If nothing moves, no work is done, however hard the push",
    "status": "defined",
    "definition": "When a force acts on a thing and the thing does not move, the distance is zero, so the work done on that thing is zero.",
@@ -149,7 +188,7 @@
    "concept": "A force that points against the movement takes energy away, as friction and brakes do",
    "status": "defined",
    "definition": "When a force acts against the direction in which a thing is moving, the force takes energy out of the movement. Friction is such a force, and the energy it takes becomes heat.",
-   "description": "Slide a book across the floor and let go. The book slows and stops. Friction, the rubbing force between the book and the floor, pushed backward while the book moved forward. A force against the movement takes energy away from the moving thing. Scientists call this negative work. The energy is not lost. It becomes heat in the book and the floor. Brakes use this on purpose. A cycle's brake blocks rub the wheel rim, take the energy of the moving cycle, and turn it to heat.",
+   "description": "Work hands energy to a thing when the force points the way the thing moves. A force that points against the movement does the opposite: it takes energy out. Slide a book across the floor and let go. The book slows and stops. Friction, the rubbing force between the book and the floor, pushed backward while the book moved forward. Scientists call this negative work. The energy is not lost. It becomes heat in the book and the floor. Brakes use this on purpose. A cycle's brake blocks rub the wheel rim, take the energy of the moving cycle, and turn it to heat.",
    "examples": [
     "Rub your palms together hard twenty times. The work you do against friction heats your skin.",
     "After a long downhill ride, a cycle's wheel rims near the brake blocks are hot. Do not touch them to check.",
@@ -159,45 +198,6 @@
    "one_view": "That friction turns the energy of movement into heat has been measured many times, and physicists agree on it.",
    "art": "A book sliding on a floor with a forward movement arrow and a backward friction arrow, and small heat waves rising where book and floor touch.",
    "context": "This card shows what happens when a force works against a movement."
-  },
-  {
-   "concept": "Work and energy are different: a thing has energy, and work is energy being handed over by a force",
-   "status": "defined",
-   "definition": "Energy is a quantity that a thing or a system has. Work is one way that energy passes from one thing to another: by a force moving something. Both are measured in joules.",
-   "description": "People often mix up work and energy, because both are counted in joules. They are not the same. Energy is something a thing has. A raised bottle has energy, and so do a rolling ball and a laddu. Work is not something a thing has. Work is something that happens. It is energy passing from one thing to another through a force that moves something. When you lift a bottle, energy from your body passes to the bottle. The amount passed is the work. Money gives a rough picture. Energy is like the money in your purse. Work is like a payment.",
-   "examples": [
-    "A stretched rubber band has energy. When the band flings a paper pellet, the band does work on the pellet.",
-    "A full overhead tank has energy because of its height. No work is being done while the water sits there.",
-    "A laddu has a great deal of energy. The laddu does no work on anything while it lies on a plate.",
-    "We say 'the bottle has 10 joules of energy', but never 'the bottle has 10 joules of work'."
-   ],
-   "perspectives": [
-    {
-     "who": "Many school textbooks",
-     "explanation": "Energy is defined as 'the ability to do work'. This is a useful first idea, because it ties the two words together and is easy to remember."
-    },
-    {
-     "who": "Physics teachers such as Robert Lehrman, who wrote on this in 1973",
-     "explanation": "The definition is not fully true. The air in a room has a great deal of heat energy, yet almost none of that energy can be made to do work. So some energy has no ability to do work. They prefer to say that energy is a quantity that stays the same in total, and that work is one way it moves."
-    }
-   ],
-   "art": "A purse marked 'energy: what a thing has' beside two hands passing coins marked 'work: energy handed over by a force'.",
-   "context": "This card tells work and energy apart, which the board asks for, and points out a weak spot in the usual definition."
-  },
-  {
-   "concept": "The work done on a thing shows up as energy the thing has gained",
-   "status": "defined",
-   "definition": "When work is done on a thing, the thing gains that much energy. The energy may be stored because of height or stretch, or may appear as movement or heat.",
-   "description": "Do 10 joules of work lifting a bottle onto a table, and the bottle now has 10 joules more energy than it had on the floor. That energy is stored because of the bottle's height. Knock the bottle off, and the energy comes back as movement on the way down. Do work pushing a cycle from rest, and the cycle gains energy of movement. Do work against friction, and the gain is heat. So work is how you put energy into a thing, and the thing's energy tells you how much work was put in.",
-   "examples": [
-    "Winding a toy car's spring is work done on the spring. The spring stores it and then drives the car.",
-    "Pulling a swing back and up is work done on the swing. Let go, and the swing turns the stored energy into movement.",
-    "A pump does work lifting water to a rooftop tank. Hours later the stored energy pushes water out of your tap."
-   ],
-   "perspectives": [],
-   "one_view": "That the work done on a thing equals the energy it gains has been tested in countless measurements and is agreed.",
-   "art": "Three small panels: a bottle raised to a table, a cycle pushed into motion, and two palms rubbed together, each marked with the kind of energy gained.",
-   "context": "This card joins work to energy: one is the handing over, the other is what has been gained."
   },
   {
    "concept": "Energy can be counted exactly, but nobody can say what energy is",
