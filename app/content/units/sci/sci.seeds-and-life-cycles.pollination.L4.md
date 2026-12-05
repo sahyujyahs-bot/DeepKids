@@ -289,7 +289,7 @@ Bees get the credit, but other insects work too. Watch a mango tree in flower.
 
 The tiny flowers have open, shallow nectar that any short tongue can reach. Most visitors are flies, such as house flies, blowflies and hoverflies, with ants, wasps and a few bees.
 
-One mango flower spray may hold a thousand or more flowers, and fewer than 1 in 100 becomes a mango.
+One mango flower spray may hold a thousand or more flowers, and fewer than one flower in a hundred becomes a mango.
 
 Cocoa, the tree chocolate comes from, has flowers so small and twisted that only a biting midge about two millimetres long can pollinate them.
 
