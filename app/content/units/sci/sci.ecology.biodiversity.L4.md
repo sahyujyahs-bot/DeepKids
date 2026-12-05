@@ -66,31 +66,81 @@
 - **Ecology**: The study of how living beings live together and depend on each other and on their place. *e.g.* An ecologist counts which birds visit a fig tree and when.
 
 ## Explanations
-### Biodiversity is the variety of living beings in a place · *defined*
+### Species · *defined*
+**In short:** A species is one kind of living being.
+
+**Definition:** A species is one kind of living being, such as the banyan or the myna.
+
+Let us begin with something you can see for yourself.
+
+Stand under one big banyan tree. You will find the tree, and also ants, a squirrel, mynas, a spider, moss on the bark and fig wasps too small to notice. Each is a different kind of living being.
+
+A kind of living being is called a species. The banyan is one species and the myna is another.
+
+Now count. The tree, ants, squirrel, mynas, spider, moss and fig wasps make seven species, even if the ants number thousands.
+
+So a place is described by its species, and the next step is to count them.
+- e.g. A handful of forest soil can hold thousands of species of bacteria and fungi. That is far more kinds than the animals you can see in the whole forest.
+### Biodiversity · *defined*
+**In short:** Biodiversity means how many different kinds of living beings a place has.
+
 **Definition:** Biodiversity is the variety of life in a place: how many different kinds of living beings there are, and how different they are from each other.
 
-Stand under one big banyan tree. You will find the tree, and also ants, a squirrel, mynas, a spider, moss on the bark and fig wasps too small to notice. Each is a different kind of living being. A kind of living being is called a species. The banyan is one species and the myna is another. Biodiversity is the word for this variety. A place with many species has high biodiversity. A wheat field sprayed to remove everything but wheat has low biodiversity, even though the field holds lakhs of wheat plants. So biodiversity is about how many kinds there are. It is a different count from how many living beings there are. Science has no single agreed definition of life, so at the edges, such as viruses, people argue about what to count.
+Now that we can name a species, we can say what biodiversity is.
+
+Picture a wheat field sprayed to remove everything but wheat. It holds lakhs of wheat plants, yet only one species. Picture the banyan again, with many species in one spot.
+
+Biodiversity is the word for this variety. A place with many species has high biodiversity. The sprayed field has low biodiversity, however many plants it holds.
+
+So biodiversity is about how many kinds there are. It is a different count from how many living beings there are.
+
+Science has no single agreed definition of life, so at the edges, such as viruses, people argue about what to count.
 - e.g. A pond with 3 kinds of fish, 2 kinds of frogs, dragonflies, water snails, lotus and algae has more biodiversity. A fish-farm tank with 5,000 rohu has less.
 - e.g. The word is short for 'biological diversity'. By the usual account, Walter Rosen coined it in 1985 for a meeting held in 1986. A book edited by the biologist Edward O. Wilson in 1988 made it well known.
-- e.g. A handful of forest soil can hold thousands of species of bacteria and fungi. That is far more kinds than the animals you can see in the whole forest.
-### Variety exists at three levels: inside one species, between species, and between places · *defined*
+### Three levels of variety · *defined*
+**In short:** Variety can be inside one species, between species, or between places.
+
 **Definition:** Genetic diversity is the variety within one species. Species diversity is the variety of species. Ecosystem diversity is the variety of living places, such as forests, grasslands and reefs.
 
-Think of mangoes. Alphonso, Banganapalli, Neelam, Langra and Imam Pasand are all one species, the mango. They differ in taste, colour and season, because their genes differ a little. Genes are the instructions inside every living cell. This is variety within a species. Next, a mango orchard may also hold neem, tamarind and jamun trees. That is variety of species. Last, India has rainforest, desert, snow mountain, mangrove swamp and coral reef. Each is an ecosystem, which means a place together with all the living beings in it and the way they depend on each other. That is variety of places. Biodiversity means all three levels together.
+Biodiversity has more than one layer, and mangoes show them well.
+
+Alphonso, Banganapalli, Neelam, Langra and Imam Pasand are all one species, the mango. They differ in taste, colour and season, because their genes differ a little. Genes are the instructions inside every living cell. This is variety within a species.
+
+Next, a mango orchard may also hold neem, tamarind and jamun trees. That is variety of species.
+
+Last, India has rainforest, desert, snow mountain, mangrove swamp and coral reef. Each is an ecosystem, which means a place together with all the living beings in it and the way they depend on each other. That is variety of places.
+
+Biodiversity means all three levels together.
 - e.g. India is reported to grow more than a thousand named varieties of mango.
 - e.g. All dogs, from a street dog in Chennai to a Mudhol hound in Karnataka, are one species with great variety inside it.
 - e.g. Two forests with the same list of species can still differ. One may be a mix of old and young patches, and the other all one age.
-### Two counts are needed: how many kinds, and how evenly they are spread · *defined*
+### Richness and evenness · *defined*
+**In short:** Count the kinds, and also whether each kind has a fair share.
+
 **Definition:** Species richness is the number of species in a place. Evenness says whether the species are present in similar numbers, or whether one species makes up almost everything.
 
-Picture two balconies, each with 20 plants. On the first there are 5 tulsi, 5 hibiscus, 5 curry leaf and 5 jasmine. On the second there are 17 money plants, 1 tulsi, 1 hibiscus and 1 jasmine. Both balconies have 20 plants and 4 species. Yet the first feels more varied. Pick two plants with your eyes closed. On the first balcony they will usually be different species. On the second they will usually both be money plants. Scientists call this evenness. A place can lose biodiversity while the list of species stays the same, if one species takes over and the others become rare.
+Counting kinds is only half the story. Two balconies show the other half.
+
+Each balcony has 20 plants. On the first there are 5 tulsi, 5 hibiscus, 5 curry leaf and 5 jasmine. On the second there are 17 money plants, 1 tulsi, 1 hibiscus and 1 jasmine. Both have 4 species, and that number is called species richness. Yet the first feels more varied.
+
+Pick two plants with your eyes closed. On the first balcony they will usually be different species. On the second they will usually both be money plants. Scientists call this evenness.
+
+So a place can lose biodiversity while the list of species stays the same, if one species takes over and the others become rare.
 - e.g. A lake choked with water hyacinth may still hold a few plants of every earlier species, but the hyacinth is nearly everything you see.
 - e.g. On the first balcony, the chance that two plants picked at random are different is about 8 in 10. On the second it is under 3 in 10.
 - e.g. A count of birds from one window, done for 10 minutes on five mornings, gives both numbers: how many kinds, and how many of each.
-### Nobody knows how many species there are, and here is how people have tried to estimate it · *idea*
+### How many species exist · *idea*
+**In short:** Nobody knows how many species there are, only careful guesses.
+
 **Definition:** About 20 lakh species have been named. The true number on Earth is unknown, and estimates differ very widely.
 
-Scientists have named about 20 lakh species so far. How many are still unnamed? In 1982 the American insect scientist Terry Erwin tried to find out. In Panama he blew insect-killing fog into the tops of 19 trees of one species and collected everything that fell. He found about 1,200 species of beetles. He guessed how many of them lived only on that kind of tree, and multiplied by the number of tropical tree species. His answer was about 3 crore species of insects and their relatives. Many scientists thought his guesses were too high. A study in 2011 led by Camilo Mora estimated about 87 lakh species, not counting bacteria. Nobody knows.
+Once we can count the species on a balcony, we can ask a bigger question: how many are there on Earth?
+
+Scientists have named about 20 lakh species so far. How many are still unnamed? In 1982 the American insect scientist Terry Erwin tried to find out. In Panama he blew insect-killing fog into the tops of 19 trees of one species and collected everything that fell. He found about 1,200 species of beetles.
+
+He guessed how many lived only on that kind of tree, and multiplied by the number of tropical tree species. His answer was about 3 crore species of insects and their relatives.
+
+Many scientists thought his guesses were too high. A study in 2011 led by Camilo Mora estimated about 87 lakh species, not counting bacteria. Nobody knows.
 - e.g. The Zoological Survey of India lists about one lakh species of animals recorded in India so far.
 - e.g. Nearly half of all named species are insects.
 - e.g. Erwin's method killed the insects he counted. Many scientists today use camera traps, sound recorders and traces of DNA left in water or soil, which harm no one.
@@ -98,161 +148,337 @@ Scientists have named about 20 lakh species so far. How many are still unnamed? 
 - **Terry Erwin, 1982:** The tree-tops of the tropics hold far more insects than anyone has named. A bold estimate, even a rough one, shows how little we know.
 - **Nigel Stork and other insect scientists who checked Erwin's sums:** Fewer beetles are tied to one kind of tree than Erwin assumed. With better figures, by some later estimates the total comes out nearer 50 to 60 lakh insect species.
 - **Camilo Mora and his team, 2011:** In well-studied groups, the numbers of big groups and small groups follow a pattern. Stretching that pattern to all life gives about 87 lakh species. Critics answer that the pattern may not hold for the least known groups.
-### India is a megadiverse country · *defined*
+### Megadiverse countries · *defined*
+**In short:** India is one of 17 countries that hold most of the world's species.
+
 **Definition:** A megadiverse country is one of the 17 countries that together hold most of the world's species. India is one of them.
 
-In the late 1990s, a group of scientists led by Russell Mittermeier listed the 17 countries that hold the largest share of the world's species. They called them megadiverse, which means very rich in variety. India is on the list. India covers about 2.4 of every 100 parts of the world's land. Yet India holds about 7 or 8 of every 100 species recorded so far. India is also home to about 1 in 6 of all the people in the world. So in India, more than almost anywhere, a great many people and a great many other species live side by side.
+Now let us look at our own country.
+
+In the late 1990s, a group of scientists led by Russell Mittermeier listed the 17 countries that hold the largest share of the world's species. They called them megadiverse, which means very rich in variety. India is on the list.
+
+Here are the numbers. India covers about 2.4 of every 100 parts of the world's land. Yet India holds about 7 or 8 of every 100 species recorded so far.
+
+India is also home to about 1 in 6 of all the people in the world. So in India, more than almost anywhere, a great many people and a great many other species live side by side.
 - e.g. India is the only country where lions and tigers both live in the wild.
 - e.g. India has about 1,300 recorded species of birds, more than one in ten of the world's bird species.
 - e.g. Brazil, Indonesia, Madagascar, China, Mexico and Australia are among the other megadiverse countries.
-### Why do warm lands hold more kinds? India has many kinds of place, and scientists argue about the rest · *debated*
+### Why warm lands are richer · *debated*
+**In short:** Warm wet lands hold more kinds, and scientists argue about why.
+
 **Definition:** Across the Earth, there are more species near the Equator and fewer towards the poles. Scientists have several rival explanations for this pattern.
 
-Part of India's richness is easy to explain. India has many different kinds of place. There are Himalayan snow, the Thar desert, wet forests in the Western Ghats and the North-east, long coasts, mangroves and coral islands. Each suits different species. But there is a wider pattern that is harder. All over the world, warm wet lands near the Equator hold many more species than cold lands. A patch of rainforest the size of two football fields can hold more kinds of trees than grow wild in a whole cold country. Scientists have noticed this for over two hundred years. They still do not agree on the cause.
+Part of India's richness is easy to explain. India has many different kinds of place. There are Himalayan snow, the Thar desert, wet forests in the Western Ghats and the North-east, long coasts, mangroves and coral islands. Each suits different species.
+
+But there is a wider pattern that is harder. All over the world, warm wet lands near the Equator hold many more species than cold lands.
+
+Picture a patch of rainforest the size of two football fields. It can hold more kinds of trees than grow wild in a whole cold country.
+
+Scientists have noticed this for over two hundred years. They still do not agree on the cause.
 - e.g. India joined Asia after drifting north as an island for crores of years. So India has species from old southern lands, species that arrived from Asia and Africa, and species that arose here.
 - e.g. The sea shows the same pattern: coral reefs in warm water hold far more species than cold seas.
 - e.g. Some groups break the rule. Penguins and seals have more species in cold waters.
 - **Scientists who favour the energy explanation, such as David Currie:** Warm wet places get more sunlight and rain, so plants make more food. More food can support more living beings, and so more species can each keep a large enough population.
 - **Alfred Russel Wallace in the 1870s, and those who favour the time explanation:** Ice sheets have scraped the cold lands clean again and again. The tropics have stayed green for much longer, so species there have had more time to build up.
 - **Scientists who favour the speed explanation, such as Klaus Rohde:** In warm places generations are shorter and changes in genes may arise faster. So new species form faster in the tropics.
-### Four biodiversity hotspots touch India · *defined*
+### Endemic species · *defined*
+**In short:** An endemic species lives in one region and nowhere else.
+
+**Definition:** A species found in one region and nowhere else is called endemic to that region.
+
+Some of the richest places hold a special kind of species.
+
+Think of a frog that lives on one range of hills and has never been found anywhere else on Earth. If those hills are cleared, that frog is gone from the whole world.
+
+We say the frog is endemic to those hills. India has many such species, in the Western Ghats and on the Nicobar Islands.
+
+Where many endemic species live in one place, protecting that place saves the most. The next card shows how scientists used this idea.
+- e.g. Many of the frogs, fishes and plants of the Western Ghats live nowhere else on Earth.
+- e.g. The Nicobar megapode, a bird who buries eggs in a mound of warm soil and rotting leaves, lives only on the Nicobar Islands.
+### Biodiversity hotspots · *defined*
+**In short:** A hotspot is a very rich region that has already lost most of its natural cover.
+
 **Definition:** A biodiversity hotspot is a region with two things. It has at least 1,500 kinds of plants found nowhere else. It has also lost at least 70 of every 100 parts of its natural cover.
 
-In 1988 the British scientist Norman Myers asked where protection would save the most species. He marked regions that are very rich in species found nowhere else, and that have lost most of their forest. He called them hotspots. Today 36 are listed in the world. Four touch India. The Himalaya is one. The Western Ghats, together with Sri Lanka, is another. The North-east is part of the Indo-Burma hotspot. The Nicobar Islands are part of the Sundaland hotspot. A species found in one region and nowhere else is called endemic to that region. Notice that the word 'hotspot' carries bad news too: it means much has already been lost.
-- e.g. Many of the frogs, fishes and plants of the Western Ghats live nowhere else on Earth.
+Endemic species help us decide where protection matters most.
+
+In 1988 the British scientist Norman Myers asked where protection would save the most species. He marked regions that are very rich in endemic species, and that have lost most of their forest. He called them hotspots.
+
+Today 36 are listed in the world. Four touch India. The Himalaya is one. The Western Ghats, together with Sri Lanka, is another. The North-east is part of the Indo-Burma hotspot. The Nicobar Islands are part of the Sundaland hotspot.
+
+Notice that the word 'hotspot' carries bad news too: it means much has already been lost.
 - e.g. The hoolock gibbon, India's only ape other than humans, lives in the forests of the North-east.
-- e.g. The Nicobar megapode, a bird who buries eggs in a mound of warm soil and rotting leaves, lives only on the Nicobar Islands.
 - **Norman Myers and the group Conservation International:** Money and effort are limited. Spending them on hotspots protects the largest number of species for each rupee.
 - **Peter Kareiva and Michelle Marvier, in a paper of 2003:** Hotspots count plants and ignore much else. Grasslands, deserts and cold seas have fewer species, but they hold great herds, clean rivers and species just as much in need. They called these places 'coldspots' and argued that they should not be forgotten.
 - **Scientists who study India's grasslands, such as M. D. Madhusudan and Abi Tamim Vanak:** India's open grasslands and scrub have long been marked on official maps as 'wasteland'. They are old natural places with their own species, such as the great Indian bustard and the Indian wolf, and no hotspot covers them.
-### Each species does work that others depend on: what happened when India's vultures died · *defined*
+### Ecosystem services · *defined*
+**In short:** Each species does useful work for others, and losing it hurts.
+
 **Definition:** Ecosystem service is a name for the useful work that living beings do for each other and for a place. Cleaning, pollinating and spreading seeds are examples.
 
-Until the 1990s India had crores of vultures. They ate dead cattle within hours and left clean bones. Then vultures began to die very fast. Vibhu Prakash of the Bombay Natural History Society recorded the collapse at Keoladeo National Park in Rajasthan. In about fifteen years, more than 95 of every 100 vultures of three species were gone. In 2004 a team led by Lindsay Oaks found the cause in Pakistan. It was diclofenac, a pain medicine given to cattle. A vulture who ate from a treated carcass died of kidney failure. India banned the medicine for animals in 2006. By then carcasses lay rotting, and by many reports feral dogs had increased.
+Now we ask what each species does.
+
+Until the 1990s India had crores of vultures. They ate dead cattle within hours and left clean bones. Cleaning is a job living beings do for a place: an ecosystem service.
+
+Then vultures began to die very fast. Vibhu Prakash of the Bombay Natural History Society recorded it at Keoladeo National Park in Rajasthan. In about fifteen years, more than 95 of every 100 vultures of three species were gone.
+
+In 2004 a team led by Lindsay Oaks found the cause in Pakistan. It was diclofenac, a pain medicine given to cattle. A vulture who ate from a treated carcass died of kidney failure. India banned the medicine for animals in 2006. By then carcasses lay rotting, and by many reports feral dogs had increased.
 - e.g. A study published in 2024 by Eyal Frank and Anant Sudarshan estimated that human deaths rose in the districts where vultures were lost. The authors point to dirtier water and a larger number of dogs carrying rabies. Other scientists are still checking how firm the figure is.
 - e.g. The Parsi community, who by custom leave their dead for vultures, had to change an old practice in Mumbai.
 - e.g. Vultures are now bred in centres such as Pinjore in Haryana and released. Their numbers remain a small part of what they were.
-### Some species hold up many others · *defined*
+### Keystone species · *defined*
+**In short:** Some species hold up a whole community, far beyond their numbers.
+
 **Definition:** A keystone species is one whose loss changes a whole community of living beings far more than its numbers would suggest.
 
-In 1966 the American scientist Robert Paine tried something on a rocky shore. For some years he removed one species of starfish from a stretch of rock and left the next stretch alone. The starfish ate mussels. Without the starfish, mussels spread over the rock and crowded out the others. By his account the number of species on the cleared rock fell from 15 to 8. Paine named such a species a keystone, after the top stone that holds an arch together. In Indian forests, wild fig trees are often named as keystones. Different fig trees fruit at different times, so some figs are ripe in every month, when little else is.
+Some species matter far more than their numbers show.
+
+In 1966 the American scientist Robert Paine tried something on a rocky shore. For some years he removed one species of starfish from a stretch of rock and left the next stretch alone. The starfish ate mussels. Without the starfish, mussels spread over the rock and crowded out the others. By his account the number of species on the cleared rock fell from 15 to 8.
+
+Paine named such a species a keystone, after the top stone that holds an arch together.
+
+In Indian forests, wild fig trees are often named as keystones. Different fig trees fruit at different times, so some figs are ripe in every month, when little else is.
 - e.g. Hornbills in the Western Ghats and the North-east eat figs and other fruit and drop the seeds far away. Many forest trees depend on them to travel.
 - e.g. In Arunachal Pradesh, the scientist Aparajita Datta works with Nyishi families who once hunted hornbills and now guard hornbill nests.
 - e.g. Elephants push over small trees and open paths, and their dung carries seeds. A forest with elephants has a different shape from one without.
 - **Robert Paine, 1966 and 1969:** A few species matter much more than others. Find them and protect them, and the rest of the community holds.
 - **Scientists such as L. Scott Mills, who reviewed the idea in 1993:** The word is used loosely. Which species is a 'keystone' changes from place to place and year to year, and it can only be known by careful tests. Calling one species the key may lead people to neglect the rest.
-### Variety inside one crop is a safeguard against a bad year · *defined*
+### Variety within a crop · *defined*
+**In short:** Many varieties of one crop protect families in a bad year.
+
 **Definition:** When a crop has many varieties with different genes, a disease, flood or drought that destroys one variety usually leaves others standing.
 
-In the 1840s, most poor families in Ireland lived on potatoes, and nearly all the potatoes were of one variety. A disease called blight arrived. Because the plants were all alike, the blight could kill them all. About ten lakh people died of hunger and illness, and many more left the country. Unfair rule and food being sent abroad made the hunger far worse. Farmers in India long grew many varieties of rice side by side. Some stand in deep flood water. Some bear salt. Some ripen fast before a drought. In a bad year one variety may fail, and another feeds the family.
+Variety inside one species is not only pretty. It can feed people.
+
+In the 1840s, most poor families in Ireland lived on potatoes, and nearly all the potatoes were of one variety. A disease called blight arrived. Because the plants were all alike, the blight could kill them all. About ten lakh people died of hunger and illness, and many more left the country. Unfair rule and food being sent abroad made the hunger far worse.
+
+Farmers in India long grew many varieties of rice side by side. Some stand in deep flood water. Some bear salt. Some ripen fast before a drought.
+
+In a bad year one variety may fail, and another feeds the family.
 - e.g. Pokkali rice, grown near Kochi in Kerala, stands tall in salty, flooded fields where most rice dies.
 - e.g. The scientist Debal Deb keeps more than a thousand old rice varieties alive on a small farm in Odisha, by growing each one every year.
 - e.g. The rice scientist R. H. Richharia is reported to have collected many thousands of varieties from farmers in central India in the 1970s.
 - **M. S. Swaminathan and the scientists of India's Green Revolution in the 1960s:** A few new high-yield varieties of wheat and rice gave much more grain from the same field. India had faced famine, and these varieties fed crores of people. That came first.
 - **R. H. Richharia, Debal Deb and many farmers' groups:** As farmers switched to a few varieties, thousands of old ones went out of use. Each held an answer to some flood, drought or disease. Yield and safety should be built together, from the old varieties.
 - **Swaminathan himself, in his later writing:** From the late 1960s he warned that farming with only a few varieties and heavy use of chemicals could harm soil and water. He called for an 'evergreen revolution' that keeps variety.
-### Does more variety always make a place steadier? Scientists have argued about this for sixty years · *debated*
+### Variety and steadiness · *debated*
+**In short:** More species does not always mean steadier. It depends on what you measure.
+
 **Definition:** The diversity-stability question asks whether a community with more species changes less from year to year and recovers faster from harm.
 
-It seems obvious that a forest with many species is steadier than a field of one crop. In 1958 the British scientist Charles Elton said so. Then in 1972 the physicist Robert May tested the idea with mathematics. In his sums, a community with more species, joined by more links between them, was more likely to fall apart. Scientists were startled. In the 1980s David Tilman set out hundreds of grass plots in Minnesota in the United States, with different numbers of species. A severe drought came in 1988. The plots with more species lost less growth. Yet inside those plots, single species swung up and down more. So the answer depends on what you measure.
+Does more variety also make a place steadier? It seems obvious that a forest with many species should be steadier than a field of one crop.
+
+In 1958 the British scientist Charles Elton said so. Then in 1972 the physicist Robert May tested the idea with mathematics. In his sums, a community with more species, joined by more links between them, was more likely to fall apart. Scientists were startled.
+
+In the 1980s David Tilman set out hundreds of grass plots in Minnesota in the United States, with different numbers of species. A severe drought came in 1988. The plots with more species lost less growth. Yet inside those plots, single species swung up and down more.
+
+So the answer depends on what you measure.
 - e.g. In Tilman's plots, the total green growth was steadier with more species, while the amount of any one species was less steady.
 - e.g. A tea estate of one kind of bush can be steady for decades, as long as people weed, spray and prune. The steadiness comes from human work.
 - e.g. Some species-poor places are very steady by nature, such as a mangrove edge with only a few kinds of trees.
 - **Paul Ehrlich and Anne Ehrlich, who gave the 'rivet' picture in 1981:** Species are like the rivets that hold an aeroplane's wing. You can pop out a few and still fly. Nobody knows which rivet will be one too many, so it is foolish to lose any.
 - **Brian Walker, the Australian scientist, in 1992:** Many species do the same job. Some of them are spare, like extra drivers on a bus. Protect the jobs first, and make sure each job has more than one species doing it.
 - **Robert May, 1972:** Nothing in mathematics makes a complex system steady simply because it is complex. If real forests are steady, the cause is the special way their links are arranged. That arrangement is what should be studied.
-### Endangered means at high risk of dying out, and the Red List says how the risk is judged · *defined*
+### Endangered and the Red List · *defined*
+**In short:** Endangered means at high risk of dying out. The Red List sorts the risk.
+
 **Definition:** An endangered species is one at high risk of extinction, which means dying out completely. The Red List of the International Union for Conservation of Nature sorts species by how great the risk is.
 
-A species is extinct when the last member has died. Before that, a species can be in more or less danger. Since 1964 a world body called the IUCN has kept a list, the Red List. Scientists look at how many members of the species are left, how fast the number is falling, and how small the area they live in is. Then they place the species on a scale. The steps are: least concern, near threatened, vulnerable, endangered, critically endangered, extinct in the wild, and extinct. More than one and a half lakh species have been checked so far. More than a quarter of those are in one of the three threatened steps.
+Variety can be lost, so we need a way to say how much danger a species is in.
+
+A species is extinct when the last member has died. Before that, a species can be in more or less danger. Since 1964 a world body called the IUCN has kept a list, the Red List.
+
+Scientists look at how many members of the species are left, how fast the number is falling, and how small the area they live in is. Then they place the species on a scale.
+
+The steps are: least concern, near threatened, vulnerable, endangered, critically endangered, extinct in the wild, and extinct.
+
+More than one and a half lakh species have been checked so far. More than a quarter of those are in one of the three threatened steps: vulnerable, endangered or critically endangered.
 - e.g. The house crow is of least concern. The tiger is endangered. The great Indian bustard is critically endangered.
 - e.g. Most of the world's species have never been checked at all. Insects, fungi and sea animals are the least studied.
 - e.g. A species can move down the scale. The one-horned rhinoceros moved from endangered to vulnerable as numbers grew.
-### Endangered animals of India, and where each one lives · *defined*
+### Endangered animals of India · *defined*
+**In short:** Many of India's best-known animals are threatened, each in its own home.
+
 **Definition:** India has several hundred animal species listed as threatened. A few of the best known are given here with their homes.
 
-The tiger lives in forests from the Western Ghats to the Sundarbans. India holds more than 3,000, which is most of the wild tigers in the world. The Asiatic lion lives only in and around Gir in Gujarat, and numbers under a thousand. The great Indian bustard, a tall bird of open grassland, is down to roughly 150 birds or fewer, mostly in Rajasthan. The gharial, a fish-eating crocodile with a long thin snout, lives mainly in the Chambal river. The lion-tailed macaque and the Nilgiri tahr live only in the Western Ghats. The snow leopard and the red panda live in the Himalaya. The Ganges river dolphin, who is nearly blind and finds fish by sound, is India's national aquatic animal.
+Now let us meet some of the beings on the Red List, each in its home.
+
+The tiger lives in forests from the Western Ghats to the Sundarbans. India holds more than 3,000, which is most of the wild tigers in the world. The Asiatic lion lives only in and around Gir in Gujarat, and numbers under a thousand.
+
+The great Indian bustard, a tall bird of open grassland, is down to roughly 150 birds or fewer, mostly in Rajasthan. The gharial, a fish-eating crocodile with a long thin snout, lives mainly in the Chambal river.
+
+The lion-tailed macaque and the Nilgiri tahr live only in the Western Ghats. The snow leopard and the red panda live in the Himalaya. The Ganges river dolphin, who is nearly blind and finds fish by sound, is India's national aquatic animal.
 - e.g. Olive ridley turtles come ashore in lakhs on a few beaches in Odisha to lay eggs. They are listed as vulnerable.
 - e.g. Many threatened species are small and seldom noticed. They include the purple frog of Kerala, many freshwater fish of the Western Ghats, and trees such as red sanders in Andhra Pradesh.
 - e.g. The great Indian bustard flies low and heavy and often does not see overhead power wires in time. This is now a main cause of death.
-### The main reason species decline is the loss of their home, and four other causes add to it · *defined*
+### Habitat loss · *defined*
+**In short:** Losing their home is the biggest reason species decline.
+
 **Definition:** Habitat loss is the shrinking, breaking up or spoiling of the place a species needs to live. It is the leading cause of decline for most threatened species.
 
-A habitat is the kind of place a species needs. When forest is cleared, grassland ploughed or a wetland filled, the species there have nowhere to go. A home can also be cut into pieces by roads and canals. Then animals cannot reach mates, food or water. Four other causes add to this. One is taking too many, by hunting or fishing. One is pollution, such as poison in water. One is an invasive species, which means a species brought from elsewhere who spreads and crowds out others. The last is the changing climate. Most of these come from many people needing land, food and energy. Often the people who clear a forest do not live anywhere near it.
-- e.g. Lantana is a garden shrub brought to India from the Americas in the 1800s. It now covers the floor of many forests, and deer and elephants find less to eat.
+Why are so many species in danger? The biggest reason is the simplest: they lose their homes.
+
+A habitat is the kind of place a species needs. When forest is cleared, grassland ploughed or a wetland filled, the species there have nowhere to go.
+
+A home can also be cut into pieces by roads and canals. Then animals cannot reach mates, food or water.
 - e.g. A tiger needs a large area with enough deer. A forest cut by a busy highway may hold fewer tigers than its size suggests.
+### Other causes of decline · *defined*
+**In short:** Four more causes: taking too many, pollution, invaders and climate.
+
+**Definition:** Besides habitat loss, species decline from taking too many by hunting or fishing, from pollution, from invasive species and from the changing climate.
+
+Habitat loss is not alone. Four other causes add to it.
+
+One is taking too many, by hunting or fishing. One is pollution, such as poison in water. One is an invasive species, which means a species brought from elsewhere who spreads and crowds out others. The last is the changing climate.
+
+Most of these come from many people needing land, food and energy. Often the people who clear a forest do not live anywhere near it.
+- e.g. Lantana is a garden shrub brought to India from the Americas in the 1800s. It now covers the floor of many forests, and deer and elephants find less to eat.
 - e.g. The diclofenac that killed vultures was pollution of an unusual kind: a medicine, used for a good reason, that reached a species nobody had thought of.
 - **Scientists who compile the Red List:** For most threatened land species, farming, logging and building are the largest pressures, ahead of hunting and climate.
 - **Writers such as Ramachandra Guha and Madhav Gadgil:** It is unfair to blame poor villagers who gather firewood. Far more forest has gone to mines, dams, plantations and city demand. The question is always who uses how much.
-### Extinct means none are left: what India has lost, and the argument about a 'sixth mass extinction' · *debated*
+### Extinction · *debated*
+**In short:** Extinct means none are left. Scientists argue about how fast it is happening.
+
 **Definition:** Extinction is the death of the last member of a species. Scientists agree that species are being lost faster than usual. They disagree about how much faster, and whether to call it a mass extinction.
 
-The cheetah once ran on India's grasslands. The last ones known in India were shot in the 1940s, and in 1952 the cheetah was declared extinct in India. The pink-headed duck of the eastern wetlands has not been seen for certain since the middle of the 1900s. Across the world, about 900 species are recorded as extinct since the year 1500 CE. The true number is surely higher, because most species were never named. Many scientists estimate that species are now dying out a hundred to a thousand times faster than the usual slow rate seen in fossils. Some call this the start of a sixth mass extinction. Others think that name goes too far.
+What happens when the dangers win? A species goes extinct.
+
+The cheetah once ran on India's grasslands. The last ones known in India were shot in the 1940s, and in 1952 the cheetah was declared extinct in India. The pink-headed duck of the eastern wetlands has not been seen for certain since the middle of the 1900s.
+
+Across the world, about 900 species are recorded as extinct since the year 1500 CE. The true number is surely higher, because most species were never named.
+
+Many scientists estimate that species are now dying out a hundred to a thousand times faster than the usual slow rate seen in fossils. Some call this the start of a sixth mass extinction. Others think that name goes too far.
 - e.g. In 2022, cheetahs from Namibia in Africa were brought to Kuno National Park in Madhya Pradesh. Scientists disagree about whether this was wise.
 - e.g. Each generation takes the nature they grew up with as normal. The fisheries scientist Daniel Pauly named this 'shifting baselines' in 1995. A grandparent's 'few birds' may be a child's 'many'.
 - e.g. It is very hard to prove that a species is gone. Jerdon's courser, a night bird of Andhra Pradesh, was thought extinct for many decades and was seen again in 1986.
 - **Stuart Pimm, Gerardo Ceballos, Paul Ehrlich and others:** The rate of loss is far above normal and rising. Populations of very many species are shrinking even where the species is not yet gone. This is a mass extinction in its early stage.
 - **Anthony Barnosky and his team, in a study of 2011:** A mass extinction in the fossil record means losing about three-quarters of all species. We have lost only a small part of that so far. If losses continue at today's rate, we could reach that level in a few hundred to a few thousand years. There is still time to prevent it.
 - **Critics such as the ecologist Chris Thomas:** The estimates rest on shaky sums, and in many regions the number of species has risen, because people carry species to new places. Losses are real and sad, but 'mass extinction' is not yet a fair description.
-### Some species have come back, and counting them honestly was half the battle · *defined*
+### Recovery and honest counting · *defined*
+**In short:** Species can come back, but only if we count them honestly.
+
 **Definition:** A species recovers when protection lets the numbers rise. To know whether this is happening, the count must be one that can be checked.
 
-India began Project Tiger in 1973. For thirty years, tigers were counted by their pugmarks, which are paw prints. Forest staff said they could tell each tiger by the print. The scientist K. Ullas Karanth showed that this was unreliable, and used hidden cameras, since every tiger's stripes are different. Few officials listened. Then in 2004 and 2005 it was found that Sariska Tiger Reserve in Rajasthan had no tigers left, though the lists still showed some. A task force led by Sunita Narain reported on the failure. From 2006 India counted by camera. The first camera-based estimate was about 1,400 tigers. The estimate for 2022 was about 3,700.
+There is good news too, and it depends on counting.
+
+India began Project Tiger in 1973. For thirty years, tigers were counted by their pugmarks, which are paw prints. Forest staff said they could tell each tiger by the print. The scientist K. Ullas Karanth showed that this was unreliable, and used hidden cameras, since every tiger's stripes are different. Few officials listened.
+
+Then in 2004 and 2005 it was found that Sariska Tiger Reserve in Rajasthan had no tigers left, though the lists still showed some. A task force led by Sunita Narain reported on the failure.
+
+From 2006 India counted by camera. The first camera-based estimate was about 1,400 tigers. The estimate for 2022 was about 3,700.
 - e.g. The one-horned rhinoceros was down to very few in Kaziranga, Assam, in the early 1900s. Kaziranga now holds more than 2,000.
 - e.g. Asiatic lions were reported to number only a few dozen around 1900. The count has risen in most surveys since.
 - e.g. Scientists such as Ullas Karanth still question parts of the official tiger estimate. The camera pictures themselves are not published in full for others to check.
 - **India's National Tiger Conservation Authority and the Wildlife Institute of India:** The count now uses thousands of cameras and is among the largest wildlife surveys in the world. The rise in tigers is real and shows that protection works.
 - **K. Ullas Karanth and Arjun Gopalaswamy:** The method of scaling up from sampled forests to the whole country has weaknesses, and the raw data should be open. A number that cannot be checked by others is not yet science.
-### Communities in India protected living beings long before there were laws · *defined*
-**Definition:** Community conservation is the care of forests, animals and waters by the people who live among them, through custom, belief and shared rules.
+### Sacred groves · *defined*
+**In short:** Villages have long left patches of forest uncut, in the name of a deity.
 
-All over India there are patches of forest that villages have left uncut for generations, in the name of a deity or an ancestor. They are called sacred groves. In Kerala they are kavu, in Tamil Nadu kovil kaadu, in Karnataka devarakadu, in Maharashtra devrai, in Meghalaya law kyntang. There are many thousands. Some hold trees and frogs found nowhere nearby. The Bishnoi of Rajasthan have followed rules against cutting green trees and killing animals since about 1485 CE, when Guru Jambheshwar taught them. Bishnoi history tells that in 1730, Amrita Devi and 362 others died holding khejri trees to stop a king's men from felling them. The Apatani of Arunachal Pradesh grow rice and fish together in one flooded field and tend the forests above.
-- e.g. In the 1970s, village women in Uttarakhand, led by Gaura Devi, stood between the trees and the axes. This was the Chipko movement. Chandi Prasad Bhatt and Sunderlal Bahuguna took its message across India.
-- e.g. In the 1970s and 1980s, a people's science group, teachers, scientists and poets such as Sugathakumari campaigned in Kerala. They stopped a dam that would have drowned the rainforest of Silent Valley. The valley became a national park.
+**Definition:** A sacred grove is a patch of forest that a village leaves uncut for generations, in the name of a deity or an ancestor.
+
+People cared for living beings long before any government made a law.
+
+All over India there are patches of forest that villages have left uncut for generations. They are called sacred groves. In Kerala they are kavu, in Tamil Nadu kovil kaadu, in Karnataka devarakadu, in Maharashtra devrai, in Meghalaya law kyntang.
+
+There are many thousands. Some hold trees and frogs found nowhere nearby.
+
+Groves are a quiet kind of protection, kept by belief rather than by law.
 - e.g. The scientists Madhav Gadgil and V. D. Vartak studied the sacred groves of the Western Ghats in the 1970s and showed how many rare species they held.
 - **Madhav Gadgil and many who study community forests:** People who depend on a forest and have a say over it have often looked after it well. Their rules, though given in the language of belief, worked as protection.
 - **Scientists who have re-surveyed groves, such as those working in the Western Ghats and Meghalaya:** Many groves have shrunk or been cut as beliefs fade, temples are rebuilt in concrete and land prices rise. Custom alone does not always hold, and many groves are too small to keep large animals.
+### Community conservation · *defined*
+**In short:** Communities in India protected living beings long before there were laws.
+
+**Definition:** Community conservation is the care of forests, animals and waters by the people who live among them, through custom, belief and shared rules.
+
+Groves are one way. Whole communities have also guarded forests, animals and waters.
+
+The Bishnoi of Rajasthan have followed rules against cutting green trees and killing animals since about 1485 CE, when Guru Jambheshwar taught them. Bishnoi history tells that in 1730, Amrita Devi and 362 others died holding khejri trees to stop a king's men from felling them.
+
+The Apatani of Arunachal Pradesh grow rice and fish together in one flooded field and tend the forests above.
+
+Later, people's movements did the same. Chipko and Silent Valley, below, are two.
+- e.g. In the 1970s, village women in Uttarakhand, led by Gaura Devi, stood between the trees and the axes. This was the Chipko movement. Chandi Prasad Bhatt and Sunderlal Bahuguna took its message across India.
+- e.g. In the 1970s and 1980s, a people's science group, teachers, scientists and poets such as Sugathakumari campaigned in Kerala. They stopped a dam that would have drowned the rainforest of Silent Valley. The valley became a national park.
 ### Laws and protected areas · *defined*
+**In short:** Laws set land aside for wildlife, but many species live outside it.
+
 **Definition:** A protected area is land or sea set aside by law for wildlife, such as a national park, a wildlife sanctuary or a tiger reserve.
 
-In 1972 India passed the Wild Life (Protection) Act. It bans the hunting of listed animals and allows the government to set up national parks and sanctuaries. Project Tiger followed in 1973. Today India has more than a hundred national parks and several hundred sanctuaries. Together they cover about 5 of every 100 parts of the land. In 2002 India passed the Biological Diversity Act. Under it, a village or town can write a People's Biodiversity Register, which is a record of the local species and the local knowledge about them. Many species live mostly outside protected areas, on farms, in village tanks and in cities. So laws alone cannot do the whole job.
+Besides old customs, India now has laws.
+
+In 1972 India passed the Wild Life (Protection) Act. It bans the hunting of listed animals and allows the government to set up national parks and sanctuaries. Project Tiger followed in 1973.
+
+Today India has more than a hundred national parks and several hundred sanctuaries. Together they cover about 5 of every 100 parts of the land.
+
+In 2002 India passed the Biological Diversity Act. Under it, a village or town can write a People's Biodiversity Register, which is a record of the local species and the local knowledge about them.
+
+Many species live mostly outside protected areas, on farms, in village tanks and in cities. So laws alone cannot do the whole job.
 - e.g. Most of India's wild elephants spend much of their time outside protected areas, moving through farms and plantations.
 - e.g. The Kani people of Kerala shared their knowledge of a forest plant called arogyapacha with scientists in the 1980s. A medicine was made, and a share of the earnings went to a Kani trust. It is often named as an early case of sharing benefits with knowledge holders.
 - e.g. In 2011 a panel led by Madhav Gadgil advised protecting most of the Western Ghats in graded zones. A second panel led by K. Kasturirangan advised protecting a smaller part. The states and the people of the Ghats are still arguing about it.
-### Fences or neighbours? The argument about people inside protected forests · *debated*
+### People in protected forests · *debated*
+**In short:** Should families live inside protected forests? Two views, both for wildlife.
+
 **Definition:** Fortress conservation keeps people out of protected areas. Community conservation keeps people in, with rights and responsibility. Both aim to protect wildlife.
 
-When a forest becomes a tiger reserve, what should happen to the families who have lived in it for generations? One view says wild animals such as tigers need space with no people at all. Villages should be moved out, with fair payment. Another view says these families are part of the forest and know it best. Moving them is unjust, and it removes the forest's guards. In 2006 India passed the Forest Rights Act, which recognises the rights of forest-dwelling families. In 2011 the Soliga people of the Biligiri Rangaswamy Temple Tiger Reserve in Karnataka won community rights over their forest. Tiger counts there were reported to rise in the years after.
+Protected areas raise a hard question about people.
+
+When a forest becomes a tiger reserve, what should happen to the families who have lived in it for generations? One view says wild animals such as tigers need space with no people at all. Villages should be moved out, with fair payment. Another view says these families are part of the forest and know it best. Moving them is unjust, and it removes the forest's guards.
+
+In 2006 India passed the Forest Rights Act, which recognises the rights of forest-dwelling families. In 2011 the Soliga people of the Biligiri Rangaswamy Temple Tiger Reserve in Karnataka won community rights over their forest. Tiger counts there were reported to rise in the years after.
 - e.g. In Nagarahole in Karnataka, some families chose to move out and received land. Others said they were pushed, and some have asked to return.
 - e.g. Where villages were moved out of parts of Bhadra in Karnataka, studies reported that wildlife came back to the old fields.
 - e.g. People living beside reserves lose crops, cattle and sometimes lives to elephants, leopards and tigers. Their patience is a large part of why India still has these animals.
 - **Valmik Thapar, K. Ullas Karanth and others who study tigers:** A breeding tigress needs quiet forest with plenty of deer. Even light use by many people and cattle lowers the number of deer. A small part of India should be kept free of people, and families who move should be treated generously.
 - **Ramachandra Guha, in an essay of 1989, and forest-rights groups such as Kalpavriksh:** The idea of wilderness without people was brought from America, where native peoples were removed to make parks. In India it has pushed out the poor while tourists and roads came in. People with secure rights protect forests better than guards do.
 - **Scientists who compare many sites, such as Ghazala Shahabuddin:** Neither rule works everywhere. The result depends on the place, the species, how many people there are and whether they have a real say. Each forest needs its own answer, found with the people who live there.
-### Spare or share? The argument about farms and wild land · *debated*
+### Land sparing and sharing · *debated*
+**In short:** Farm hard and leave land wild, or farm gently and share the land?
+
 **Definition:** Land sparing means farming some land very intensely so that other land can be left wild. Land sharing means farming gently, so that wildlife can live on the farms themselves.
 
-People must grow food, and farms take more land than anything else people do. How should farms and wildlife fit together? One answer is to grow as much as possible on each field, and leave large forests untouched. The other is to farm in ways that birds, bees and frogs can live with: trees among the crops, hedges, little or no spray. Such farms give less food per field, so more fields are needed. In 2011 Ben Phalan and his team counted birds and trees in northern India and in Ghana, on farms of both kinds and in forest. Most species did best with sparing. Other scientists replied that the real world is not so simple.
+A second argument is about farms. People must grow food, and farms take more land than anything else people do. How should farms and wildlife fit together?
+
+One answer is to grow as much as possible on each field, and leave large forests untouched. The other is to farm in ways that birds, bees and frogs can live with: trees among the crops, hedges, little or no spray. Such farms give less food per field, so more fields are needed.
+
+In 2011 Ben Phalan and his team counted birds and trees in northern India and in Ghana, on farms of both kinds and in forest. Most species did best with sparing. Other scientists replied that the real world is not so simple.
 - e.g. Coffee in Kodagu, Karnataka, is often grown under tall native shade trees. Such estates are reported to hold many forest birds. That is sharing.
 - e.g. In 2016 the biologist Edward O. Wilson proposed setting aside half the Earth for other species. That is sparing on the largest scale.
 - e.g. A paddy field with frogs, egrets, dragonflies and fish is both a farm and a wetland.
 - **Ben Phalan, Andrew Balmford and their team, 2011:** Many forest species cannot live on any farm, however gentle. High yields on a smaller area, with the saved land truly protected, keep the most species alive.
 - **Ivette Perfecto and John Vandermeer, who study coffee and cocoa farms:** Animals must cross farmland to move between forests. Gentle farms let them cross, and harsh farms stop them. Also, higher yields often lead people to clear more forest, because farming then pays better.
 - **Critics of the Half-Earth idea, such as Bram Büscher and Robert Fletcher:** Setting aside half the Earth would fall hardest on poor rural people, who have done least harm. The harm comes mostly from the heavy use of things by the rich, and that is what should change.
-### Whom is biodiversity for? Use to people, or each being's own right · *idea*
+### Use or own worth · *idea*
+**In short:** Is nature worth protecting for what it gives us, or for itself?
+
 **Definition:** Instrumental value is the worth of a species for what it gives to others, such as food or clean water. Intrinsic value is the worth of a living being in and for themselves.
 
-Why protect a frog nobody has heard of? One answer points to use. Wild species pollinate crops, clean water, hold soil and give medicines. Count these gifts, and protecting nature pays. The other answer says a living being matters whether or not anyone gains. The Bishnoi protect the blackbuck because the blackbuck is alive, and for no other reason. Both answers have a weak side. If use is the reason, a species of no use may be let go. If each being's own worth is the reason, it is hard to choose when a wind farm would give clean energy and also kill bustards. Science can describe what will happen. It cannot settle which worth counts more.
+Behind every argument lies a plainer question: why protect at all?
+
+Why protect a frog nobody has heard of? One answer points to use. Wild species pollinate crops, clean water, hold soil and give medicines. Count these gifts, and protecting nature pays. The other answer says a living being matters whether or not anyone gains. The Bishnoi protect the blackbuck because the blackbuck is alive, and for no other reason.
+
+Both answers have a weak side. If use is the reason, a species of no use may be let go. If each being's own worth is the reason, it is hard to choose when a wind farm would give clean energy and also kill bustards.
+
+Science can describe what will happen. It cannot settle which worth counts more.
 - e.g. In 2021 India's Supreme Court asked for power lines in the great Indian bustard's home to go underground. Solar and wind companies said this would slow clean energy. In 2024 the Court eased the order and set up a group of experts.
 - e.g. The neem and the turmeric plant give people medicines. The purple frog gives people nothing that anyone has found.
 - e.g. Many traditions in India hold that every living being has a self. In such a view, asking 'what use is the frog?' is like asking what use a neighbour is.
 - **Robert Costanza and others who put a money value on nature's services, from 1997:** Governments listen to costs and benefits. Showing that a mangrove saves more in storm damage than a shrimp pond earns is the surest way to save the mangrove.
 - **Arne Naess, the Norwegian philosopher who founded 'deep ecology' in 1973, and the Bishnoi long before him:** Every living being has a right to live and flourish, whether or not people gain. Putting a price on nature treats fellow beings as goods.
 - **Peter Kareiva and Michelle Marvier, who argued for a 'new conservation' in 2012, and Michael Soulé, who answered them in 2013:** Kareiva and Marvier said protection will succeed only if it helps people, above all poor people. Soulé replied that this gives up the central aim, which is to protect other species for their own sake.
-### People build things to keep variety: animal crossings, seed banks and new ways of counting · *defined*
+### Conservation engineering · *defined*
+**In short:** People can design roads, banks and tools to keep variety alive.
+
 **Definition:** Conservation engineering is the design of structures and tools that let people and other species live side by side.
 
-Some harm can be designed away. Where National Highway 44 passes through the forests near Pench Tiger Reserve in central India, engineers raised long stretches of the road on pillars. Animals walk underneath. Cameras have recorded tigers, leopards, deer and many others using these crossings. Seeds can be kept for the future as well. India's National Gene Bank in New Delhi stores seeds of several lakh samples of crops in the cold. A vault built in 2008 inside a frozen mountain on Svalbard, in Norway, keeps spare copies from many countries. Scientists can also now find which fish live in a river by collecting a bottle of water and reading the traces of DNA in it.
+Some harm can be designed away. Where National Highway 44 passes through the forests near Pench Tiger Reserve in central India, engineers raised long stretches of the road on pillars. Animals walk underneath. Cameras have recorded tigers, leopards, deer and many others using these crossings.
+
+Seeds can be kept for the future as well. India's National Gene Bank in New Delhi stores seeds of several lakh samples of crops in the cold. A vault built in 2008 inside a frozen mountain on Svalbard, in Norway, keeps spare copies from many countries.
+
+Scientists can also now find which fish live in a river by collecting a bottle of water and reading the traces of DNA in it.
+
+So the banyan, the myna and the frog we began with can be kept, if people choose to.
 - e.g. Rope bridges tied between tree-tops let lion-tailed macaques and squirrels cross roads in the Anamalai hills of Tamil Nadu.
 - e.g. Diclofenac for cattle was replaced with meloxicam, a medicine that tests showed does not kill vultures. Changing one chemical removed the main cause.
 - e.g. A seed kept cold stays alive but stops changing. Seeds grown in fields each year keep adjusting to new weather and diseases. Many scientists say both are needed.

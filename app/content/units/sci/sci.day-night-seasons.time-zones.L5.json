@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "A ball has no corners, so the Earth's spin gives us the places to start from",
+   "term": "Poles and the axis",
+   "concept": "The Earth spins on a line called its axis, and the two ends of that line are the poles.",
    "status": "defined",
    "definition": "The Earth spins about an imaginary line called its axis. The two points where the axis meets the surface are the North Pole and the South Pole. They are the natural starting points for finding places on the Earth.",
-   "description": "To say where something is, you need a fixed place to measure from. A flat page has edges. A ball has none. But the Earth is a spinning ball, and a spinning ball has two special points that only turn on the spot. Push a knitting needle through an orange and spin it. The needle is the axis. Where the needle goes in and comes out are the two poles. Every other point on the orange travels in a circle. The Earth's poles are found in the same way, by its spin, and nobody had to choose them.",
+   "description": "To say where anything is, we need a place to measure from. A flat page has edges. A ball has none.\n\nPush a knitting needle through an orange and spin it. The needle is the axis. Every point on the orange travels in a circle, except the two points where the needle goes in and comes out. Those two only turn on the spot.\n\nThe Earth is a spinning ball too. Its two still points are the North Pole and the South Pole. Nobody had to choose them, because the spin fixes them.\n\nIn this lesson we start from the poles and build a net of lines that can name any place.",
    "examples": [
     "A spinning top has an axis too. The tip and the top of the stem hardly move while the rim whirls round.",
     "The North Pole lies in the frozen Arctic Ocean. The South Pole lies on the ice of Antarctica.",
@@ -38,10 +39,11 @@
    "context": "This card shows why the poles are the natural starting points for finding places on a round Earth."
   },
   {
-   "concept": "The equator is the circle halfway between the poles, and it divides the Earth into a Northern and a Southern half",
+   "term": "Equator and hemispheres",
+   "concept": "The equator is the circle halfway between the poles. It splits the Earth into two halves.",
    "status": "defined",
    "definition": "The equator is the imaginary circle round the Earth that is the same distance from both poles. It divides the Earth into the Northern Hemisphere and the Southern Hemisphere. A hemisphere is half of a ball.",
-   "description": "Once you have two poles, one circle follows at once: the circle exactly halfway between them. That is the equator. It runs round the widest part of the Earth and is about 40,000 kilometres long. The half of the Earth from the equator to the North Pole is the Northern Hemisphere. The other half is the Southern Hemisphere. All of India lies in the Northern Hemisphere. The equator is not painted on the ground or the sea. It is a line in our minds and on our maps, placed where the Earth's spin puts it.",
+   "description": "With two poles, one more circle follows at once.\n\nPicture the orange again. Run a string round its widest part, exactly halfway between the two ends of the needle. On the Earth that string is the equator. It is about 40,000 kilometres long.\n\nThe half from the equator up to the North Pole is the Northern Hemisphere. The other half is the Southern Hemisphere. All of India lies in the Northern Hemisphere.\n\nThe equator is not painted on the ground or the sea. It is a line on our maps and in our minds, placed where the Earth's spin puts it. Our first number for a place is measured from it.",
    "examples": [
     "The equator passes through countries such as Ecuador, Kenya and Indonesia, and south of Sri Lanka across the Indian Ocean.",
     "A point on the equator is carried round by the Earth's spin at about 1,670 kilometres per hour. A point at a pole only turns on the spot.",
@@ -53,10 +55,11 @@
    "context": "This card places the equator and the two hemispheres, which latitude is measured from."
   },
   {
-   "concept": "Latitude tells how far north or south a place is, and its lines run east to west",
+   "term": "Latitude",
+   "concept": "Latitude says how far north or south a place is, as an angle from the equator.",
    "status": "defined",
    "definition": "Latitude is the angle of a place north or south of the equator, measured in degrees. The equator is 0 degrees and each pole is 90 degrees. A line of latitude joins all places with the same latitude. It is a circle running east to west, parallel to the equator.",
-   "description": "A degree is a small turn: 360 degrees make one full circle. Imagine standing at the centre of the Earth, pointing at the equator. Now raise your arm towards the North Pole. The angle you have raised your arm is the latitude of the place you point at. Raise it 13 degrees and you point at Chennai. Raise it 90 degrees and you point at the North Pole. All places at 13 degrees North lie on one circle round the Earth. These circles get smaller towards the poles, and they never meet. For that reason they are also called parallels.",
+   "description": "Now we can give a place its first number.\n\nA degree is a small turn: 360 degrees make one full circle. Imagine standing at the centre of the Earth, pointing at the equator. Now raise your arm towards the North Pole. How far you raise it is the latitude of the place you point at.\n\nRaise it 13 degrees and you point at Chennai. Raise it 90 degrees and you point at the North Pole. All places at 13 degrees North lie on one circle round the Earth.\n\nThese circles get smaller towards the poles, and they never meet. For that reason they are also called parallels.",
    "examples": [
     "Kanyakumari is at about 8 degrees North, and Chennai and Bengaluru at about 13. Mumbai is at about 19, Delhi at about 29 and Srinagar at about 34.",
     "One degree of latitude is about 111 kilometres on the ground. So Delhi is about 16 times 111, or roughly 1,800 kilometres, farther north than Chennai.",
@@ -68,10 +71,11 @@
    "context": "This card explains what latitude measures and which way its lines run."
   },
   {
-   "concept": "Four special lines of latitude are set by the Sun: the two Tropics and the two polar circles",
+   "term": "Tropics and polar circles",
+   "concept": "The Sun sets four special lines of latitude. The Tropic of Cancer crosses India.",
    "status": "defined",
    "definition": "The Tropic of Cancer, at about 23 and a half degrees North, is the farthest north that the Sun can be directly overhead. The Tropic of Capricorn is the same distance south. Between them, the Sun passes directly overhead at noon on some days of the year.",
-   "description": "The Earth's axis leans by about 23 and a half degrees. Because of the lean, the place where the midday Sun stands straight overhead moves north and south through the year. Its northern limit is the Tropic of Cancer, reached about 21 June. Its southern limit is the Tropic of Capricorn, reached about 21 December. The Tropic of Cancer crosses the middle of India. It passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Everything in India south of that line gets an overhead Sun on two days each year.",
+   "description": "Four lines of latitude are set by the Sun, not by choice.\n\nThe Earth's axis leans by about 23 and a half degrees. Because of the lean, the place where the midday Sun stands straight overhead moves north and south through the year.\n\nIts northern limit is the Tropic of Cancer, reached about 21 June. Its southern limit is the Tropic of Capricorn, reached about 21 December.\n\nThe Tropic of Cancer crosses the middle of India. It passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Everything in India south of that line gets an overhead Sun on two days each year.",
    "examples": [
     "On a 'zero shadow day', a straight pole throws almost no shadow at local noon. Chennai and Bengaluru have one in about late April and another in about mid August.",
     "Delhi and Srinagar lie north of the Tropic of Cancer, so the Sun is never straight overhead there.",
@@ -91,10 +95,11 @@
    "context": "This card names the special lines of latitude and shows where the Tropic of Cancer crosses India."
   },
   {
-   "concept": "You can read your latitude from the sky: the height of the Pole Star",
+   "term": "Pole Star and latitude",
+   "concept": "The height of the Pole Star above the horizon tells you your latitude.",
    "status": "defined",
    "definition": "In the Northern Hemisphere, the angle of the Pole Star above the horizon is almost exactly equal to the latitude of the watcher.",
-   "description": "The Pole Star, called Dhruva in India, sits almost straight above the North Pole. Stand at the North Pole and it is overhead, 90 degrees up. Stand on the equator and it lies on the horizon, 0 degrees up. In between, its height in degrees matches your latitude. From Srinagar the Pole Star is about 34 degrees up, a third of the way to the top of the sky. From Kanyakumari it is only about 8 degrees up, low in the northern haze. So a traveller going north can watch the Pole Star climb, night by night, and know how far north they have come.",
+   "description": "Latitude can also be read straight from the night sky.\n\nThe Pole Star, called Dhruva in India, sits almost straight above the North Pole. Stand at the North Pole and it is overhead, 90 degrees up. Stand on the equator and it lies on the horizon, 0 degrees up.\n\nIn between, its height in degrees matches your latitude. From Srinagar the Pole Star is about 34 degrees up, a third of the way to the top of the sky. From Kanyakumari it is only about 8 degrees up, low in the northern haze.\n\nSo a traveller going north can watch the Pole Star climb, night by night, and know how far north they have come.",
    "examples": [
     "Sailors of the Indian Ocean used a kamal: a small wooden card on a knotted string. Held at arm's length with a knot in the teeth, the card measured the Pole Star's height above the horizon.",
     "South of the equator the Pole Star cannot be seen at all, and sailors there used other stars, such as the Southern Cross.",
@@ -114,10 +119,11 @@
    "context": "This card shows how latitude can be measured from the night sky without any map."
   },
   {
-   "concept": "Longitude tells how far east or west a place is, and its lines run from pole to pole",
+   "term": "Longitude",
+   "concept": "Longitude says how far east or west a place is. Its lines run from pole to pole.",
    "status": "defined",
    "definition": "Longitude is the angle of a place east or west of a chosen starting line, measured in degrees. A line of longitude, also called a meridian, is a half circle running north to south from one pole to the other.",
-   "description": "Latitude alone is not enough. Chennai and Bengaluru share nearly the same latitude, and they are about 290 kilometres apart. We need a second number that says how far round the Earth a place is. Draw lines from the North Pole straight down to the South Pole, like the lines between the segments of an orange. These are lines of longitude. They are all the same length, and they all meet at both poles. If one line is drawn for each degree, there are 360 of them. They are counted from a starting line as 0 to 180 degrees East and 0 to 180 degrees West.",
+   "description": "Latitude alone is not enough. Chennai and Bengaluru share nearly the same latitude, yet they are about 290 kilometres apart. We need a second number.\n\nLook at the lines between the segments of an orange. Each one runs from the top to the bottom. On the Earth these are lines of longitude. They are all the same length, and they all meet at both poles.\n\nIf one line is drawn for each degree, there are 360 of them. They are counted from a starting line, as 0 to 180 degrees East and 0 to 180 degrees West.\n\nWhich line to start from is the next question.",
    "examples": [
     "At the equator, two lines of longitude one degree apart are about 111 kilometres from each other.",
     "At Chennai they are about 108 kilometres apart, at Srinagar only about 92, and at the poles they touch.",
@@ -129,10 +135,11 @@
    "context": "This card explains what longitude measures and why its lines meet at the poles."
   },
   {
-   "concept": "The Prime Meridian at 0 degrees passes through Greenwich and divides the Earth into Eastern and Western halves",
+   "term": "The Prime Meridian",
+   "concept": "The Prime Meridian is the 0 degree line of longitude. It runs through Greenwich.",
    "status": "defined",
    "definition": "The Prime Meridian is the line of longitude numbered 0 degrees. It passes through Greenwich, a part of London in England. Together with the 180 degree line on the opposite side of the Earth, it divides the Earth into the Eastern Hemisphere and the Western Hemisphere.",
-   "description": "Longitude must be counted from some line. Today the whole world counts from the line through an old observatory at Greenwich. An observatory is a building for watching the sky. That line is 0 degrees, the Prime Meridian. Go east from it and the numbers rise through 80 degrees East at Chennai up to 180. Go west and they rise through 74 degrees West at New York up to 180. The lines of 180 East and 180 West are the same line, in the middle of the Pacific Ocean. All of India lies in the Eastern Hemisphere.",
+   "description": "Longitude must be counted from some line. Today the whole world counts from the line through an old observatory at Greenwich. An observatory is a building for watching the sky.\n\nThat line is 0 degrees. Go east from it, and the numbers rise through 80 degrees East at Chennai up to 180. Go west, and they rise through 74 degrees West at New York up to 180.\n\nThe lines of 180 East and 180 West are the same line, in the middle of the Pacific Ocean. Together with the 0 degree line, they split the Earth into an eastern half and a western half.\n\nAll of India lies in the Eastern Hemisphere.",
    "examples": [
     "India stretches from about 68 degrees East in Kutch, Gujarat, to about 97 degrees East in Arunachal Pradesh.",
     "At Greenwich, a metal strip set in the ground marks the old 0 degree line, and visitors stand with one foot on each side.",
@@ -144,10 +151,11 @@
    "context": "This card places the 0 degree line and the Eastern and Western Hemispheres."
   },
   {
-   "concept": "The starting line for longitude is a human choice, and Ujjain, Paris and other places have been used",
+   "term": "A human starting line",
+   "concept": "Nothing in nature marks where longitude starts. People chose Greenwich in 1884.",
    "status": "defined",
    "definition": "The Earth's spin fixes the poles and the equator, but nothing in nature marks a first line of longitude. People have used many starting lines. In 1884, a meeting of about 25 countries agreed to use the line through Greenwich.",
-   "description": "The equator belongs to the Earth. The Prime Meridian belongs to us. A spinning ball looks the same all the way round, so any line from pole to pole could be number 0. Indian astronomers counted from a line through Ujjain. The Greek astronomer Ptolemy, about 150 CE, counted from islands in the Atlantic Ocean. French maps counted from Paris. By the 1800s, ships carried maps with a dozen different zeros, and that was dangerous. In October 1884, delegates from about 25 countries met in Washington, in the United States, and voted for Greenwich. Most of the world's sea charts already used it.",
+   "description": "That raises a question: why Greenwich?\n\nThe equator belongs to the Earth. The Prime Meridian belongs to us. A spinning ball looks the same all the way round, so any line from pole to pole could be number 0.\n\nIndian astronomers counted from a line through Ujjain. The Greek astronomer Ptolemy, about 150 CE, counted from islands in the Atlantic Ocean. French maps counted from Paris.\n\nBy the 1800s, ships carried maps with a dozen different zeros, and that was dangerous. In October 1884, delegates from about 25 countries met in Washington, in the United States, and voted for Greenwich. Most of the world's sea charts already used it.",
    "examples": [
     "Old Indian astronomy texts such as the Surya Siddhanta count longitude from a line through Ujjain. It runs down to a point on the equator that they called Lanka.",
     "France did not vote for Greenwich in 1884. French law kept time by Paris until 1911.",
@@ -171,14 +179,13 @@
    "context": "This card shows that the place where longitude starts was decided by people, and tells how."
   },
   {
-   "concept": "Latitude and longitude together give every place an address of two numbers",
+   "term": "Coordinates",
+   "concept": "Latitude and longitude together give every place an address of two numbers.",
    "status": "defined",
    "definition": "The latitude and longitude of a place, taken together, are called its coordinates. One pair of numbers fits exactly one point on the Earth.",
-   "description": "The lines of latitude and longitude cross to make a net over the whole globe, called a grid. To find a place, go along the equator to its longitude and then north or south to its latitude. Chennai is at about 13 degrees North, 80 degrees East. No other place on Earth has those two numbers. A degree is too big for finding a house, since it is about 111 kilometres. So each degree is cut into 60 parts called minutes, and each minute into 60 seconds. One second of latitude is only about 31 metres. A phone map uses decimals to do the same.",
+   "description": "Now we put the two numbers together.\n\nThe lines of latitude and longitude cross to make a net over the whole globe, called a grid. To find a place, go along the equator to its longitude, then north or south to its latitude.\n\nChennai is at about 13 degrees North, 80 degrees East. No other place on Earth has those two numbers.\n\nThat pair is the place's address. The grid gives one to every spot on Earth.",
    "examples": [
-    "Latitude is always said first. 13 North, 80 East is Chennai. 80 North, 13 East is a point in the frozen Arctic.",
-    "One minute of latitude is about 1.85 kilometres. Sailors call this distance a nautical mile.",
-    "A phone shows a place as two decimal numbers, such as 13.08, 80.27. A positive first number means north and a positive second number means east."
+    "Latitude is always said first. 13 North, 80 East is Chennai. 80 North, 13 East is a point in the frozen Arctic."
    ],
    "perspectives": [
     {
@@ -194,14 +201,43 @@
    "context": "This card puts the two numbers together into an address for any place on Earth."
   },
   {
-   "concept": "The Earth turns 360 degrees in 24 hours, so the Sun's noon moves west by one degree every 4 minutes",
+   "term": "Minutes and seconds",
+   "concept": "A degree is cut into 60 minutes, and a minute into 60 seconds, to name small places.",
    "status": "defined",
-   "definition": "The Earth turns once, through 360 degrees, in 24 hours. That is 15 degrees every hour and 1 degree every 4 minutes. Local noon, the moment the Sun is highest in the sky, comes 4 minutes later for each degree of longitude you go west.",
-   "description": "The Earth spins towards the east. So places in the east meet the Sun first. Do the sum. A day has 24 hours, which is 1,440 minutes. Divide 1,440 minutes by 360 degrees, and you get exactly 4 minutes for each degree. Local noon is the moment when the Sun is highest and shadows are shortest. When it is local noon on one line of longitude, it is local noon everywhere on that line, from north to south. One degree to the west, noon comes 4 minutes later. Fifteen degrees to the west, it comes one hour later.",
+   "definition": "A minute is one sixtieth of a degree, and a second is one sixtieth of a minute. These small steps let us name a place exactly.",
+   "description": "A degree is too big for finding a house, since it is about 111 kilometres on the ground.\n\nSo each degree is cut into 60 parts called minutes, and each minute into 60 seconds. An hour is cut up in just the same way.\n\nOne second of latitude is only about 31 metres. That is small enough to point to a building.\n\nA phone map does the same job with decimals instead of minutes and seconds.",
+   "examples": [
+    "One minute of latitude is about 1.85 kilometres. Sailors call this distance a nautical mile.",
+    "A phone shows a place as two decimal numbers, such as 13.08, 80.27. A positive first number means north and a positive second number means east."
+   ],
+   "perspectives": [],
+   "art": "A short stretch of coast on a map with one degree split into 60 minutes, and one minute split into 60 seconds.",
+   "context": "This card shows how a degree is cut small enough to name a building.",
+   "one_view": "Minutes and seconds are agreed ways of cutting a degree into smaller parts, so there is one view of them."
+  },
+  {
+   "term": "Local noon",
+   "concept": "Local noon is when the Sun is highest at a place. It comes first in the east.",
+   "status": "defined",
+   "definition": "Local noon is the moment the Sun is highest in the sky at a place, and shadows are shortest.",
+   "description": "Longitude is also a number about time, because the Earth turns under the Sun.\n\nThe Earth spins towards the east. So places in the east meet the Sun first, and places in the west meet it later.\n\nWatch a stick in the ground through the day. Its shadow is shortest when the Sun is highest. That moment is local noon.\n\nWhen it is local noon on one line of longitude, it is local noon everywhere on that line, from north to south.",
+   "examples": [
+    "Places on the same line of longitude, such as Kanyakumari and Delhi nearly are, have their local noon at almost the same moment."
+   ],
+   "perspectives": [],
+   "one_view": "Local noon is the moment the Sun is highest, which anyone can watch, so there is one view of it.",
+   "art": "A stick in the ground at three times of day with the shortest shadow in the middle, beside a globe with the eastern side in sunlight first.",
+   "context": "This card explains local noon and why the Sun reaches it in the east first."
+  },
+  {
+   "term": "Four minutes a degree",
+   "concept": "Going west, the Sun's noon comes 4 minutes later for every degree.",
+   "status": "defined",
+   "definition": "The Earth turns once, through 360 degrees, in 24 hours. That is 15 degrees every hour and 1 degree every 4 minutes. Local noon comes 4 minutes later for each degree of longitude you go west.",
+   "description": "Now we count how much later noon comes as we go west.\n\nA day has 24 hours, which is 1,440 minutes. In that time the Earth makes one full turn of 360 degrees. Divide 1,440 minutes by 360 degrees, and you get exactly 4 minutes for each degree.\n\nSo one degree to the west, noon comes 4 minutes later. Fifteen degrees to the west, it comes one hour later.\n\nThis sum lets us turn any gap in longitude into a gap in time.",
    "examples": [
     "Kolkata is about 15 and a half degrees east of Mumbai. So the Sun is highest over Kolkata about 62 minutes before it is highest over Mumbai.",
-    "Dibrugarh in Assam is about 26 degrees east of Dwarka in Gujarat. 26 times 4 is 104, so Dibrugarh's noon comes about 1 hour and 44 minutes before Dwarka's.",
-    "Places on the same line of longitude, such as Kanyakumari and Delhi nearly are, have their local noon at almost the same moment."
+    "Dibrugarh in Assam is about 26 degrees east of Dwarka in Gujarat. 26 times 4 is 104, so Dibrugarh's noon comes about 1 hour and 44 minutes before Dwarka's."
    ],
    "perspectives": [],
    "one_view": "The 4 minutes come from sharing the 1,440 minutes of a day among the 360 degrees of one turn. So the number is exact, and there is one view.",
@@ -209,10 +245,11 @@
    "context": "This card works out the link between degrees of longitude and minutes of time."
   },
   {
-   "concept": "So longitude can be found by comparing two clocks",
+   "term": "Finding longitude with clocks",
+   "concept": "Compare your local noon with the clock at home, and the gap tells your longitude.",
    "status": "defined",
    "definition": "The difference in longitude between two places equals the difference between their local times, at 4 minutes for each degree. To find your longitude, compare your own local noon with the time at a known place at the same moment.",
-   "description": "Suppose you carry a watch set to the time at home. You travel for weeks. One day, when the Sun is at its highest, your watch says 1 o'clock. Your local noon is one hour later than noon at home. One hour is 15 degrees. So you are 15 degrees west of home. The whole difficulty is knowing the time at home when you are far away. Before good clocks, astronomers used an eclipse of the Moon, which everyone on the night side of the Earth sees at the same moment. Two watchers each noted their own local time of the eclipse and compared later.",
+   "description": "The 4 minutes rule gives a way to find longitude.\n\nSuppose you carry a watch set to the time at home, and you travel for weeks. One day, when the Sun is at its highest, your watch says 1 o'clock. Your local noon is one hour later than noon at home.\n\nOne hour is 15 degrees. So you are 15 degrees west of home.\n\nThe whole difficulty is knowing the time at home when you are far away. Before good clocks, astronomers used an eclipse of the Moon, which everyone on the night side of the Earth sees at the same moment. Two watchers each noted their own local time of the eclipse and compared later.",
    "examples": [
     "The Greek astronomer Hipparchus, about 150 BCE, suggested using eclipses of the Moon to find longitude.",
     "The Surya Siddhanta teaches the same way: compare the local time of an eclipse with the time worked out for the Ujjain line.",
@@ -224,14 +261,15 @@
    "context": "This card shows why finding longitude is the same problem as knowing the time somewhere else."
   },
   {
-   "concept": "Every town once kept its own time, until railways and the telegraph made that impossible",
+   "term": "Local time and standard time",
+   "concept": "Each town once kept its own Sun time. Railways needed one shared time.",
    "status": "defined",
    "definition": "Local time is the time set by the Sun at one place. Standard time is one agreed time used across a whole region, whatever the Sun is doing at each place in it.",
-   "description": "For most of history, each town set its clock by its own Sun. When the Sun was highest, it was 12. Nobody minded that the next town was a few minutes different, because nobody could travel or send a message fast enough to notice. Then came trains and the telegraph, which sends messages along a wire almost at once. A railway timetable is useless if every station keeps a different time, and two trains can meet on one track. So each railway chose one time for all its stations. In India there were for many years three main times: Madras time, Bombay time and Calcutta time.",
+   "description": "Longitude brings a new problem: whose clock do we follow?\n\nFor most of history, each town set its clock by its own Sun. When the Sun was highest, it was 12. Nobody minded that the next town was a few minutes different, because nobody could travel or send a message fast enough to notice.\n\nThen came trains and the telegraph, which sends messages along a wire almost at once. A railway timetable is useless if every station keeps a different time, and two trains can meet on one track.\n\nSo each railway chose one time for all its stations. A time shared like this is a standard time. In India there were for many years three main times: Madras time, Bombay time and Calcutta time.",
    "examples": [
     "Calcutta time was about 5 hours 53 minutes ahead of Greenwich and Bombay time about 4 hours 51 minutes ahead. The two cities' clocks were more than an hour apart.",
     "Indian railways used Madras time, set at the Madras Observatory, because Madras lies roughly midway between Bombay and Calcutta in longitude.",
-    "In the United States and Canada, the railways changed to shared time zones on one day, 18 November 1883."
+    "In the United States and Canada, the railways changed to shared standard times for whole regions on one day, 18 November 1883."
    ],
    "perspectives": [
     {
@@ -247,10 +285,11 @@
    "context": "This card explains why people gave up each town's own Sun time for a shared clock."
   },
   {
-   "concept": "Time zones divide the world into bands, and the world's time is counted from Greenwich",
+   "term": "Time zones and UTC",
+   "concept": "The world is cut into 24 time zones, one hour apart, counted from Greenwich.",
    "status": "defined",
    "definition": "A time zone is a region where all clocks show the same time. In the basic plan there are 24 zones, each 15 degrees of longitude wide and one hour apart. All are counted from the time at the 0 degree line, now called Coordinated Universal Time, or UTC.",
-   "description": "Since the Sun's time shifts one hour for every 15 degrees, the plan is simple. Cut the Earth into 24 bands, each 15 degrees wide. Give each band one time, an hour later than its neighbour to the west. Start counting from the band centred on Greenwich. Zones to the east are ahead of Greenwich, and zones to the west are behind. On a real map the borders are not straight. They bend to follow the edges of countries and states, so that one city is not cut in two. Some countries have also chosen times that are half an hour or three quarters of an hour off the plan.",
+   "description": "Standard time for one railway grew into a plan for the whole world.\n\nThe Sun's time shifts one hour for every 15 degrees, so the plan is simple. Cut the Earth into 24 bands, each 15 degrees wide. Give each band one time, an hour later than its neighbour to the west.\n\nStart counting from the band centred on Greenwich. Zones to the east are ahead of Greenwich, and zones to the west are behind. Each zone's clock is a number of hours from Greenwich time, called UTC.\n\nOn a real map the borders are not straight. They bend to follow the edges of countries and states, so that one city is not cut in two. Some countries have also chosen times that are half an hour or three quarters of an hour off the plan.",
    "examples": [
     "When it is noon at Greenwich, it is 5.30 in the evening in India and 9 at night in Japan. In New York it is 7 in the morning.",
     "Nepal keeps a time 5 hours 45 minutes ahead of UTC, a quarter of an hour ahead of India.",
@@ -262,10 +301,11 @@
    "context": "This card explains the worldwide plan of time zones and where the counting starts."
   },
   {
-   "concept": "India keeps one time, set by the line of 82 and a half degrees East close to Mirzapur",
+   "term": "Indian Standard Time",
+   "concept": "India uses one time for all, set by the line at 82 and a half degrees East.",
    "status": "defined",
    "definition": "Indian Standard Time, or IST, is the local time of the line of longitude 82 and a half degrees East. This line passes close to Mirzapur in Uttar Pradesh. Some schoolbooks name Prayagraj, once called Allahabad, which lies a little to the west of it. IST is 5 hours 30 minutes ahead of UTC, and the whole country uses it.",
-   "description": "India spans about 29 degrees of longitude. The line of 82 and a half degrees East runs roughly through the middle. So its time was chosen for everyone. Check the sum. 82 and a half degrees times 4 minutes is 330 minutes, which is 5 hours 30 minutes. That is why India is five and a half hours ahead of Greenwich, and not a whole number of hours. With one time, a train leaving Chennai and a flight landing in Guwahati use the same clock. So do a television programme, a school examination and a bank. Indian Standard Time began in 1906.",
+   "description": "How did India choose its one time?\n\nIndia spans about 29 degrees of longitude. The line of 82 and a half degrees East runs roughly through the middle, so its time was chosen for everyone.\n\nCheck the sum. 82 and a half degrees times 4 minutes is 330 minutes, which is 5 hours 30 minutes. That is why India is five and a half hours ahead of Greenwich, and not a whole number of hours.\n\nWith one time, a train leaving Chennai and a flight landing in Guwahati use the same clock. So do a television programme, a school examination and a bank. Indian Standard Time began in 1906.",
    "examples": [
     "In Mumbai, the Sun is highest at about 12.38 by the clock on average, because Mumbai is nearly 10 degrees west of the IST line.",
     "In Dibrugarh, the Sun is highest at about 11.10 by the clock on average.",
@@ -285,10 +325,11 @@
    "context": "This card explains where India's one time comes from and works out why it is five and a half hours ahead."
   },
   {
-   "concept": "One time for a wide country has a cost, and scientists debate whether India should have two time zones",
+   "term": "One time for a wide country",
+   "concept": "One time for all India has a cost, and scientists debate two time zones.",
    "status": "debated",
    "definition": "Between India's eastern and western ends, the Sun rises and sets nearly two hours apart, while the clock is the same. Some scientists propose two time zones for India. Others, and the government so far, prefer to keep one.",
-   "description": "India is 29 degrees wide. 29 times 4 minutes is 116 minutes. So the Sun rises in eastern Arunachal Pradesh nearly two hours before it rises in western Gujarat. In the Northeast, summer daylight starts before 4.30 in the morning by the clock, when offices and schools are closed. By the time they close in the evening, it is long dark, and lamps burn. Many tea gardens in Assam are reported to run on 'bagan time', one hour ahead of IST, to use the morning light. In the late 2010s, scientists at the National Physical Laboratory proposed two time zones for the country, one hour apart.",
+   "description": "One time for all India is handy. It also has a cost.\n\nIndia is 29 degrees wide, and 29 times 4 minutes is 116 minutes. So the Sun rises in eastern Arunachal Pradesh nearly two hours before it rises in western Gujarat.\n\nIn the Northeast, summer daylight starts before 4.30 in the morning by the clock, when offices and schools are closed. By the time they close in the evening, it is long dark, and lamps burn.\n\nMany tea gardens in Assam are reported to run on 'bagan time', one hour ahead of IST, to use the morning light. In the late 2010s, scientists at the National Physical Laboratory proposed two time zones for the country, one hour apart.",
    "examples": [
     "Under that proposal, the second zone would cover the northeastern states and the Andaman and Nicobar Islands. The dividing line would lie near the narrow strip of land that joins Assam to West Bengal.",
     "A different proposal would keep one zone and move all of India's clocks forward by half an hour.",
@@ -312,10 +353,11 @@
    "context": "This card sets out the costs of India's one time and the debate about changing it."
   },
   {
-   "concept": "A time zone is a decision, and countries have decided very differently",
+   "term": "Time zones are choices",
+   "concept": "Every country decides its own clock time, and can change it by law.",
    "status": "defined",
    "definition": "The Sun fixes local time. Each country chooses its own standard time or times, and can change them by law.",
-   "description": "Look at how other wide countries have answered the same question. China is wide enough for five time zones by the Sun, and it uses one, the time of Beijing in the east. Russia is wider still and uses eleven. The United States uses several. None of these is the correct answer. Each is a choice between two goods. One good is living by your own Sun. The other is sharing a clock with everyone in your country. A choice like this can also be changed. Countries move their clocks by law from time to time, and the Sun takes no notice.",
+   "description": "India's choice is not the only one. Other wide countries have answered the same question differently.\n\nChina is wide enough for five time zones by the Sun, and it uses one, the time of Beijing in the east. Russia is wider still and uses eleven. The United States uses several.\n\nNone of these is the correct answer. Each is a choice between two goods. One good is living by your own Sun. The other is sharing a clock with everyone in your country.\n\nA choice like this can also be changed. Countries move their clocks by law from time to time, and the Sun takes no notice.",
    "examples": [
     "In Xinjiang, in the far west of China, the Sun can rise as late as 10 in the morning by Beijing time. Many people there also use an unofficial local time two hours behind.",
     "Many countries far from the equator move their clocks forward one hour each summer. India does not.",
@@ -335,10 +377,11 @@
    "context": "This card compares how different countries have chosen their time zones."
   },
   {
-   "concept": "The International Date Line, near 180 degrees, is where each new date begins",
+   "term": "International Date Line",
+   "concept": "Going round the world must change the date somewhere. That place is the Date Line.",
    "status": "defined",
    "definition": "The International Date Line is an imaginary line from pole to pole. It runs mostly along the 180 degree line of longitude in the Pacific Ocean. Going west across it moves the date forward one day. Going east across it moves the date back one day.",
-   "description": "Travel east, and you must put your clock forward one hour for each time zone. Go all the way round the world, and you have put it forward 24 times. That is a whole day. Yet you were away for the same number of days as people who stayed home. To put this right, there must be one line somewhere on the Earth where the date itself jumps. That line was placed opposite Greenwich, where almost nobody lives. The line is not straight. It zigzags so that no country has two dates at once.",
+   "description": "One more puzzle follows from clocks changing with longitude.\n\nTravel east, and you must put your clock forward one hour for each time zone. Go all the way round the world, and you have put it forward 24 times. That is a whole day. Yet you were away for the same number of days as people who stayed home.\n\nTo put this right, there must be one line somewhere on the Earth where the date itself jumps. That line was placed opposite Greenwich, where almost nobody lives.\n\nThe line is not straight. It zigzags so that no country has two dates at once.",
    "examples": [
     "In 1522, eighteen sailors completed the first voyage round the world, begun under Ferdinand Magellan. They had kept a careful count of days, and they found their date was one day behind the date on shore.",
     "The island country of Kiribati once lay on both sides of the line. In 1995 Kiribati moved the line eastward, so that the whole country shares one date.",
@@ -350,10 +393,11 @@
    "context": "This card explains why the date must change somewhere, and where that place is."
   },
   {
-   "concept": "Today, satellites and very exact clocks find latitude and longitude, and time is still the key",
+   "term": "Satellite navigation",
+   "concept": "Phones find a place by timing signals from satellites, so time is still the key.",
    "status": "defined",
    "definition": "A satellite navigation system is a set of satellites. Each carries a very exact clock and sends out time signals. A receiver on the ground works out its latitude and longitude from tiny differences in when the signals arrive.",
-   "description": "A satellite is a machine that circles the Earth high above the air. A phone finds its place by listening to several of them. Each satellite keeps announcing its own position and the exact time. The signal travels at the speed of light, so a signal from a satellite that is farther away arrives a tiny bit later. From these delays, the phone works out its distance from each satellite. Four or more distances fix one point, to within a few metres. So longitude is still found by comparing clocks, as the old navigators did it. Only now the clocks are in the sky.",
+   "description": "Now we can see how the old idea works today.\n\nA satellite is a machine that circles the Earth high above the air. A phone finds its place by listening to several of them. Each satellite keeps announcing its own position and the exact time.\n\nThe signal travels at the speed of light, so a signal from a satellite that is farther away arrives a tiny bit later. From these delays, the phone works out its distance from each satellite.\n\nFour or more distances fix one point, to within a few metres. So longitude is still found by comparing clocks, as the old navigators did it. Only now the clocks are in the sky.",
    "examples": [
     "The best known system is the Global Positioning System, or GPS, run by the United States.",
     "India has built its own system, called NavIC. Its satellites cover India and about 1,500 kilometres around.",
@@ -373,14 +417,13 @@
    "context": "This card shows how positions are found today, and that the method still rests on time."
   },
   {
-   "concept": "The grid is not perfectly fixed: the Earth is slightly flattened, and the ground itself drifts",
+   "term": "A flattened Earth",
+   "concept": "The Earth bulges at the equator, so it is not a perfect ball.",
    "status": "defined",
-   "definition": "The Earth is not a perfect ball. It bulges slightly at the equator and is slightly flattened at the poles. The land also moves slowly, so the latitude and longitude of a place change by a few centimetres each year.",
-   "description": "We have treated the Earth as a perfect ball that stands still under its grid. Neither is quite true. The Earth's spin makes it bulge at the equator. The distance from the centre to the equator is about 21 kilometres more than from the centre to a pole. So a degree of latitude is a little longer near the poles than near the equator. And the ground moves. The piece of the Earth's outer shell that carries India drifts to the northeast by about 5 centimetres each year. So the coordinates of your home today are slightly different from those on the day you were born.",
+   "definition": "The Earth is not a perfect ball. It bulges slightly at the equator and is slightly flattened at the poles.",
+   "description": "Until now we have treated the Earth as a perfect ball under its grid. Look closer, and the grid is not perfectly fixed.\n\nThe Earth's spin makes it bulge at the equator. The distance from the centre to the equator is about 21 kilometres more than from the centre to a pole.\n\nSo a degree of latitude is a little longer near the poles than near the equator.",
    "examples": [
-    "One degree of latitude is 110.6 kilometres long at the equator and 111.7 kilometres long near the poles.",
-    "In ten years, India moves about half a metre across the grid.",
-    "The poles themselves wander by a few metres in small loops, as the Earth wobbles slightly on its axis."
+    "One degree of latitude is 110.6 kilometres long at the equator and 111.7 kilometres long near the poles."
    ],
    "perspectives": [
     {
@@ -392,16 +435,45 @@
      "explanation": "From his family's land surveys of France, Cassini held the opposite: that the Earth is stretched towards the poles, like a lemon. To settle it, France sent one team to measure a degree of latitude near the equator in South America in 1735. It sent another to the far north of Europe in 1736. The northern degree was longer. Newton was right."
     }
    ],
-   "art": "The Earth drawn with its bulge at the equator made larger so that it can be seen, beside a small map of India with an arrow pointing northeast labelled about 5 centimetres a year.",
-   "context": "This card shows that the Earth's shape and the moving ground make the grid slightly less fixed than it looks."
+   "art": "The Earth drawn with its bulge at the equator made larger so that it can be seen.",
+   "context": "This card shows that the Earth's shape makes the grid slightly less regular than it looks."
   },
   {
-   "concept": "The world's clock now runs on atoms, because the Earth's spin is not perfectly steady",
+   "term": "Drifting ground",
+   "concept": "The ground moves slowly, so a place's coordinates change a little each year.",
+   "status": "defined",
+   "definition": "The land moves slowly, so the latitude and longitude of a place change by a few centimetres each year.",
+   "description": "The grid has a second weakness: the ground under it moves.\n\nThe piece of the Earth's outer shell that carries India drifts to the northeast by about 5 centimetres each year. Every house on it goes along.\n\nSo the coordinates of your home today are slightly different from those on the day you were born.",
+   "examples": [
+    "In ten years, India moves about half a metre across the grid.",
+    "The poles themselves wander by a few metres in small loops, as the Earth wobbles slightly on its axis."
+   ],
+   "perspectives": [],
+   "art": "A small map of India with an arrow pointing northeast labelled about 5 centimetres a year.",
+   "context": "This card shows that the moving ground makes the grid slightly less fixed than it looks.",
+   "one_view": "The drift of the ground is measured and agreed, so there is one view of it."
+  },
+  {
+   "term": "Atomic clocks",
+   "concept": "Atomic clocks count the vibrations of atoms. They are steadier than the Earth's spin.",
    "status": "defined",
    "definition": "An atomic clock counts the very regular vibrations of atoms. The world's official time, UTC, has been kept by atomic clocks since the 1960s, because they are steadier than the turning of the Earth.",
-   "description": "For thousands of years, the turning Earth was the master clock. One turn was one day, and every other clock was set by it. Then people built clocks that count the vibrations of atoms of a metal called caesium. Such a clock would not gain or lose a second in millions of years. With clocks this good, scientists could see that the Earth itself is a slightly unsteady clock. Tides, winds and movements deep inside the Earth speed up and slow down its spin by thousandths of a second. Over a long time, the pull of the Moon is making the day longer.",
+   "description": "Time zones count from the Earth's turn, so how steady is that turn?\n\nFor thousands of years, the turning Earth was the master clock. One turn was one day, and every other clock was set by it.\n\nThen people built clocks that count the vibrations of atoms of a metal called caesium. Such a clock would not gain or lose a second in millions of years.\n\nWith clocks this good, scientists could see that the Earth itself is a slightly unsteady clock. Tides, winds and movements deep inside the Earth speed up and slow down its spin by thousandths of a second. Over a long time, the pull of the Moon is making the day longer.",
    "examples": [
-    "The day grows longer by about 2 thousandths of a second every hundred years.",
+    "The day grows longer by about 2 thousandths of a second every hundred years."
+   ],
+   "perspectives": [],
+   "art": "On one side the turning Earth with a slightly wobbly clock hand, on the other a box labelled atomic clock with a perfectly even ticking line.",
+   "context": "This card explains what sets the world's time today and why the Earth's own spin is no longer the standard.",
+   "one_view": "The vibrations of atoms are counted and measured, and the slow lengthening of the day is measured too, so there is one view of both."
+  },
+  {
+   "term": "Leap seconds",
+   "concept": "A leap second is an extra second added to keep atomic clocks in step with the Earth.",
+   "status": "defined",
+   "definition": "A leap second is one extra second added to UTC now and then, so that the atomic clocks stay in step with the turning Earth.",
+   "description": "Atomic clocks tick evenly, but the Earth's day does not. So the two slowly drift apart.\n\nImagine a steady runner and a runner who slows a little. After a while the steady one is ahead. A referee could hold the steady one back for one second to bring them level.\n\nA leap second does this for the world's clocks. Computers dislike it, and engineers want time to flow evenly. Astronomers worry the other way. Without leap seconds, noon by the clock slowly drifts from the Sun's noon.",
+   "examples": [
     "Since 1972, an extra 'leap second' has been added to UTC 27 times, to keep the atomic clocks in step with the turning Earth.",
     "In 2022, the world's measurement scientists voted to stop adding leap seconds by 2035. On 15 October 2026 they chose an earlier date: no leap seconds will be added from 20 May 2027."
    ],
@@ -415,14 +487,15 @@
      "explanation": "If leap seconds stop, clock time will slowly drift away from the Sun. After some thousands of years, noon by the clock would come visibly before or after the Sun's noon. They ask if a civilisation should cut its clock loose from the Earth's turning."
     }
    ],
-   "art": "On one side the turning Earth with a slightly wobbly clock hand, on the other a box labelled atomic clock with a perfectly even ticking line, and a small '+1 second' marked between them.",
-   "context": "This card explains what sets the world's time today and why the Earth's own spin is no longer the standard."
+   "art": "An even ticking line with a small '+1 second' step marked on it, beside the slightly wobbly turning Earth.",
+   "context": "This card explains leap seconds and why people disagree about ending them."
   },
   {
-   "concept": "Other beings find their place on the Earth without numbers, and how they do it is partly unknown",
+   "term": "Animals finding place",
+   "concept": "Animals find their place without numbers, and how they do it is partly unknown.",
    "status": "debated",
    "definition": "Many animals travel thousands of kilometres and return to the same spot. Scientists have evidence that some of them sense the Earth's magnetic field to tell where they are. How they sense it, and how they tell east from west, is still argued.",
-   "description": "In most winters, lakhs of olive ridley sea turtles come ashore at Gahirmatha and Rushikulya in Odisha to lay their eggs. Many are returning to the coast where they themselves hatched, after years in the open ocean. They carry no map. The Earth acts as a huge, weak magnet, and its magnetic field differs slightly from place to place. In tests with young loggerhead turtles, a related kind, scientists changed the magnetic field around the swimming hatchlings. The turtles changed direction as if they had been moved to another part of the ocean. They seem to carry a magnetic map.",
+   "description": "People solved place with numbers and clocks. Other living beings solve it in their own ways.\n\nIn most winters, lakhs of olive ridley sea turtles come ashore at Gahirmatha and Rushikulya in Odisha to lay their eggs. Many are returning to the coast where they themselves hatched, after years in the open ocean. They carry no map.\n\nThe Earth acts as a huge, weak magnet, and its magnetic field differs slightly from place to place. In tests with young loggerhead turtles, a related kind, scientists changed the magnetic field around the swimming hatchlings. The turtles changed direction as if they had been moved to another part of the ocean.\n\nThey seem to carry a magnetic map.",
    "examples": [
     "Amur falcons rest in Nagaland each autumn. They fly from Siberia and northern China to southern Africa, many thousands of kilometres, and cross the Arabian Sea on the way.",
     "The angle at which the magnetic field dips into the ground changes steadily from the equator to the poles. An animal who senses this angle would have something like latitude.",
@@ -442,10 +515,11 @@
    "context": "This card shows that other animals solve the problem of place in their own ways, which we only partly understand."
   },
   {
-   "concept": "Sun time, clock time and body time are three different things, and science has no final definition of time",
+   "term": "Three kinds of time",
+   "concept": "Sun time, clock time and body time differ, and nobody can yet say what time is.",
    "status": "idea",
    "definition": "Sun time is set by where the Sun stands in your sky. Clock time is what a country has agreed. Body time is the daily rhythm that living beings keep inside themselves. What time itself is, science cannot yet say.",
-   "description": "This lesson has used the word time in three ways. Sun time changes with every step east or west. Clock time is the same for a whole country, and it jumps at a border. Body time is kept by your own cells. That is why a person who flies across many time zones is sleepy at noon for some days. All three are ways of counting something. But what is being counted? Physicists use time in every sum, and clocks measure it very exactly. Yet no one has an agreed definition of what time is. What would you say it is?",
+   "description": "Let us close the loop. We began by asking where we are, and time turned out to be part of the answer.\n\nThis lesson has used the word time in three ways. Sun time changes with every step east or west. Clock time is the same for a whole country, and it jumps at a border. Body time is kept by your own cells.\n\nThat is why a person who flies across many time zones is sleepy at noon for some days.\n\nAll three are ways of counting something. But what is being counted? Physicists use time in every sum, and clocks measure it very exactly. Yet no one has an agreed definition of what time is. What would you say it is?",
    "examples": [
     "A hoolock gibbon in an Assam forest sings at first light. A gibbon keeps Sun time and has never seen a clock.",
     "In winter, a person who flies from Delhi to London sets the watch back by five and a half hours. They lose none of their life.",
