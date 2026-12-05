@@ -22,10 +22,11 @@
  ],
  "explanations": [
   {
-   "concept": "People of different ages eat different food, because their bodies are at different points in life",
+   "term": "Food follows the body",
+   "concept": "The food a person eats follows what their body can do at that age.",
    "status": "defined",
    "definition": "A person's body at their age decides what they can eat and need to eat. Four things matter: its teeth, its stomach, how fast it is growing and how well it is working.",
-   "description": "Look round at a family meal. The baby is on someone's lap with a bowl of mashed rice. You have idli, sambar and a crunchy bit of carrot. An old person may take the idli soaked soft. Nobody chose these foods at random. A body changes all through life. It starts tiny and toothless. It grows fast for years. It stays one size for a long time. Then it slowly wears. At each point the body can chew, hold and use different things. Food follows the body.",
+   "description": "Look round at a family meal. The baby is on someone's lap with a bowl of mashed rice. You have idli, sambar and a crunchy bit of carrot. An old person may take the idli soaked soft.\n\nNobody chose these foods at random. A body changes all through life. It starts tiny and toothless. It grows fast for years. It stays one size for a long time. Then it slowly wears.\n\nAt each point the body can chew, hold and use different things. So food follows the body.\n\nIn this lesson we walk along that table, from the youngest to the oldest, and ask why each plate looks as it does.",
    "examples": [
     "A puppy drinks milk, a young dog chews bones, and a very old dog is often given softened food.",
     "A caterpillar eats leaves all day. After becoming a butterfly, the same being only sips sweet liquid from flowers.",
@@ -37,10 +38,11 @@
    "context": "This card states the puzzle of the whole lesson: one family, many kinds of food."
   },
   {
-   "concept": "A new baby has no teeth and a stomach about the size of a marble",
+   "term": "The newborn's stomach",
+   "concept": "A new baby's stomach is tiny, so the baby needs small drinks of milk again and again.",
    "status": "defined",
    "definition": "A newborn's stomach holds about one teaspoon of milk on the first day. Within two weeks it holds about as much as a hen's egg.",
-   "description": "A new baby cannot chew, because no teeth have come up yet. A new baby cannot sit, and can only suck and swallow. And the stomach is tiny. On the first day it holds about one teaspoon. In about ten days it holds about as much as a hen's egg. A stomach that small empties fast. So a new baby feeds 8 to 12 times in a day and night. The food has to be liquid, easy to use, and ready at any hour. Milk is all of these.",
+   "description": "Let us begin at the start of the table, with the newest person. A new baby cannot chew, because no teeth have come up yet. A new baby cannot sit, and can only suck and swallow.\n\nNow picture a marble. On the first day the stomach is about that small, and holds one teaspoon. In about ten days it holds about as much as a hen's egg.\n\nA stomach that small empties fast. So a new baby feeds 8 to 12 times in a day and night.\n\nThe food has to be liquid, easy to use, and ready at any hour. Milk is all of these.",
    "examples": [
     "A new baby wakes at night to feed, because a teaspoon of milk does not last long.",
     "A new calf stands and drinks from the mother within about an hour of being born.",
@@ -52,10 +54,11 @@
    "context": "This card explains why a new baby's food must be liquid and given many times a day."
   },
   {
-   "concept": "Mother's milk is made inside the mother's body, from her own food and blood",
+   "term": "Mother's milk",
+   "concept": "Milk is made in the mother's body from the food she eats.",
    "status": "defined",
    "definition": "Milk is a liquid food that a mother's body makes for her baby. Human milk is mostly water, with sugar, fat and body-building matter mixed in.",
-   "description": "The mother eats rice, dal, greens and fish or eggs. Her body breaks the food down and her blood carries it round. In her breasts, small groups of cells take what they need from the blood and make milk. They are like tiny kitchens. Out of ten spoons of human milk, almost nine are water. The rest is a sugar called lactose, some fat and some body-building matter. So a baby who drinks only mother's milk gets food and water together. That is why doctors say a young baby needs no other drink.",
+   "description": "So what is this milk that suits a newborn so well? Think of the mother's own meal: rice, dal, greens, fish or eggs. Her body breaks the food down and her blood carries it round.\n\nIn her breasts, small groups of cells take what they need from the blood and make milk. They are like tiny kitchens.\n\nNow count. Out of ten spoons of human milk, almost nine are water. The rest is a sugar called lactose, some fat and some body-building matter.\n\nSo a baby who drinks only mother's milk gets food and water together. That is why doctors say a young baby needs no other drink.",
    "examples": [
     "The more a baby drinks, the more milk the mother's body makes. The baby's sucking is the order sent to the kitchen.",
     "A mother feeding a baby needs extra food and water herself, about one extra meal's worth a day.",
@@ -67,13 +70,13 @@
    "context": "This card says what milk is and where it comes from."
   },
   {
-   "concept": "The first milk is thick and yellow, and milk keeps changing as the baby grows",
+   "term": "Colostrum",
+   "concept": "The first milk is thick and yellow, and there is only a little of it.",
    "status": "defined",
    "definition": "Colostrum is the thick yellowish milk made in the first few days after birth. It comes in small amounts and is rich in protection against germs.",
-   "description": "For the first two or three days the mother's body makes a special milk. It is thick and yellow, and there is very little of it. Its name is colostrum. A teaspoon at a time is exactly what the marble-sized stomach can hold. After a few days the milk becomes thinner, whiter and plentiful. It goes on changing. The milk at the start of a feed is watery and quenches thirst. The milk at the end of a feed has more fat and fills the baby up.",
+   "description": "Milk is not the same on every day. Let us look at the very first milk.\n\nFor the first two or three days the mother's body makes a special milk. It is thick and yellow, and there is very little of it. Its name is colostrum.\n\nA teaspoon at a time is exactly what the marble-sized stomach can hold. It is also rich in protection against germs, as we shall see in the next card.\n\nFamilies have treated this first milk in different ways. The views below show how health workers and old customs differ, and how the custom has been changing.",
    "examples": [
-    "A cow, a goat and a buffalo also make colostrum for the first days. In Karnataka and Maharashtra people steam it into a sweet called ginnu or kharvas.",
-    "Milk made for a baby born too early has more body-building matter than milk made for a baby born on time."
+    "A cow, a goat and a buffalo also make colostrum for the first days. In Karnataka and Maharashtra people steam it into a sweet called ginnu or kharvas."
    ],
    "perspectives": [
     {
@@ -89,14 +92,29 @@
      "explanation": "In other communities the first milk was always given and prized. Customs about the first food have never been one single thing across India."
     }
    ],
-   "art": "Two small steel cups side by side, one with a little thick yellow milk and one filled with thinner white milk, labelled day 1 and day 10.",
-   "context": "This card shows that milk is not one fixed food, and tells of a custom that changed when people learned what the first milk holds."
+   "art": "One small steel cup holding a little thick yellow milk, labelled day 1, beside a newborn.",
+   "context": "This card tells of the first milk, and of a custom that changed when people learned what it holds."
   },
   {
-   "concept": "Mother's milk carries protection, and food for friendly bacteria",
+   "term": "Milk changes as the baby grows",
+   "concept": "After the first days milk turns thinner and plentiful, and it changes within each feed.",
+   "status": "defined",
+   "definition": "Human milk changes over the first days, and also within each feed. Early milk is thin and watery, and later milk has more fat.",
+   "description": "After colostrum, the milk keeps changing. Think of a cup of milk filling slowly through one feed.\n\nAfter a few days the milk becomes thinner, whiter and plentiful. The baby's stomach is growing, so there is room for more.\n\nWithin a single feed the milk changes too. The milk at the start is watery and quenches thirst. The milk at the end has more fat and fills the baby up.\n\nSo a baby who feeds well drinks both a drink and a meal. Milk is a food made for the baby's age, not one fixed thing.",
+   "examples": [
+    "Milk made for a baby born too early has more body-building matter than milk made for a baby born on time."
+   ],
+   "perspectives": [],
+   "one_view": "How milk changes over days and within a feed has been measured, and it is not argued over.",
+   "art": "A steel cup filling during one feed, with thin watery milk at the top and creamy milk at the bottom, beside a baby at day 10.",
+   "context": "This card shows that milk is not one fixed food, and changes as the baby grows."
+  },
+  {
+   "term": "Protection in milk",
+   "concept": "Milk guards a baby against germs and feeds the friendly bacteria in the baby's gut.",
    "status": "defined",
    "definition": "Human milk has antibodies, which are germ-fighters made by the mother's body. It also has special sugars. The baby cannot digest these sugars, but they feed helpful bacteria in the baby's gut.",
-   "description": "A new baby's body has not yet learned to fight germs. The mother's body has. She makes germ-fighters called antibodies, and some of them pass into her milk. They line the baby's mouth and gut and catch germs there. Milk holds another surprise. It has about 200 kinds of special sugars that the baby cannot use at all. They are food for friendly bacteria. Bacteria are living beings too small to see. These ones settle in the baby's gut and crowd out harmful ones. So the mother feeds her baby, and also the baby's tiny partners.",
+   "description": "Milk does more than fill a stomach. A new baby's body has not yet learned to fight germs. The mother's body has.\n\nShe makes germ-fighters called antibodies, and some pass into her milk. They line the baby's mouth and gut and catch germs there.\n\nMilk holds another surprise. It has about 200 kinds of special sugars that the baby cannot use at all. They are food for friendly bacteria. Bacteria are living beings too small to see.\n\nThese ones settle in the baby's gut and crowd out harmful ones. So the mother feeds her baby, and also the baby's tiny partners.",
    "examples": [
     "If a mother catches a cold, her body makes antibodies against that cold, and they appear in her milk within days.",
     "The special sugars are the third largest part of the solid matter in human milk, after lactose and fat."
@@ -115,10 +133,11 @@
    "context": "This card shows that milk does more than fill a stomach."
   },
   {
-   "concept": "Every mammal makes milk, and each kind of milk fits that animal's baby",
+   "term": "Milk of other mammals",
+   "concept": "Every mammal mother makes milk, and each milk suits her own baby.",
    "status": "defined",
    "definition": "A mammal is an animal whose mothers make milk for their young. Humans, cows, bats, whales and mice are all mammals.",
-   "description": "A cow makes milk for her calf. A whale makes milk for her calf under the sea. A bat makes milk hanging upside down. Animals who do this are called mammals, and humans are mammals. But the milks are not alike. A hooded seal pup lives on ice and must grow fat fast. The mother's milk is more than half fat, and she feeds the pup for only about four days. A human baby grows slowly for years. Human milk is thin and sweet, with little fat. Each mother's milk suits the way her own baby lives.",
+   "description": "Human mothers are not the only ones who make milk. A cow makes milk for her calf. A whale makes milk for her calf under the sea. A bat makes milk hanging upside down.\n\nAnimals who do this are called mammals, and humans are mammals.\n\nBut the milks are not alike. A hooded seal pup lives on ice and must grow fat fast. Its mother's milk is more than half fat, and she feeds the pup for only about four days.\n\nA human baby grows slowly for years. Human milk is thin and sweet, with little fat.\n\nEach mother's milk suits the way her own baby lives.",
    "examples": [
     "A blue whale calf drinks very rich milk and gains about 90 kilograms in a day.",
     "A platypus mother has no nipples. Milk seeps out of her skin and the young lap it from her fur.",
@@ -139,10 +158,11 @@
    "context": "This card places human milk among the milks of other animals, and shows that fathers feed babies too in some species."
   },
   {
-   "concept": "When a mother's milk is not there, babies are fed in other ways",
+   "term": "When milk is not there",
+   "concept": "A baby can be fed another mother's milk, or formula, when the mother's own milk is not there.",
    "status": "defined",
    "definition": "A baby who cannot have their own mother's milk can be fed another mother's milk. Or the baby can have infant formula, a milk powder made to be close to human milk.",
-   "description": "Some mothers are ill. Some make too little milk. Some babies have lost their mother or have been adopted. Some mothers decide another way suits them and their work. These babies still need milk. For thousands of years another woman would feed the baby. Today there are milk banks, where mothers give spare milk for babies in hospital. There is also formula, a powder made mostly from cow's milk that is changed to suit babies. It must be mixed with clean, boiled water. Plain cow's milk is not right for a young baby, because cow's milk is made for a calf.",
+   "description": "Back to our own babies. Not every baby can have the mother's own milk. Some mothers are ill. Some make too little milk. Some babies have lost their mother or have been adopted. Some mothers decide another way suits them and their work.\n\nThese babies still need milk.\n\nFor thousands of years another woman would feed the baby. Today there are milk banks, where mothers give spare milk for babies in hospital.\n\nThere is also formula, a powder made mostly from cow's milk that is changed to suit babies. It must be mixed with clean, boiled water.\n\nPlain cow's milk is not right for a young baby, because cow's milk is made for a calf.",
    "examples": [
     "Asia's first human milk bank was started in 1989 by Dr Armida Fernandez at Sion Hospital in Mumbai.",
     "A baby fed by a father, a grandparent or an older relative with a bottle or a small cup is being cared for just as much."
@@ -165,10 +185,11 @@
    "context": "This card shows that there is more than one honest way to feed a baby, and what each needs to be safe."
   },
   {
-   "concept": "At about six months a baby is ready for the first soft foods",
+   "term": "Ready for first foods",
+   "concept": "At about six months a baby can sit up and needs more iron, so first foods begin.",
    "status": "defined",
    "definition": "At around six months most babies can sit with support, hold the head steady and swallow soft food. They also begin to need more iron than milk alone gives.",
-   "description": "Why six months, and not six days? Three things change. First, the baby can now sit up with a little help and hold the head steady. Second, a young baby's tongue pushes out anything solid, and by about six months this stops. Third, a baby is born with a store of iron. Iron is something the blood needs, and food supplies it. Mother's milk has only a little. The store runs low at about six months. So the baby needs food that brings iron, such as ragi, dal, egg or greens. Milk continues alongside.",
+   "description": "Milk is enough for a while, but not for ever. Why six months, and not six days? Three things change.\n\nFirst, the baby can now sit up with a little help and hold the head steady. Second, a young baby's tongue pushes out anything solid, and by about six months this stops.\n\nThird, a baby is born with a store of iron. Iron is something the blood needs, and food supplies it. Mother's milk has only a little. The store runs low at about six months.\n\nSo the baby needs food that brings iron, such as ragi, dal, egg or greens. Milk continues alongside.",
    "examples": [
     "A baby who is ready often watches other people's food closely and reaches out a hand.",
     "The first tooth usually appears at about six months too, though first foods do not need chewing."
@@ -191,10 +212,11 @@
    "context": "This card gives the three body changes that make six months the usual time for first foods."
   },
   {
-   "concept": "First foods are soft, mashed and local: ragi, rice, dal and banana",
+   "term": "First foods",
+   "concept": "A first food is soft, rich and made from what grows near the family.",
    "status": "defined",
    "definition": "A first food is a soft, smooth food given to a baby in small amounts alongside milk. Every region uses its own grains and fruits.",
-   "description": "A first food has to be soft enough to swallow without chewing. It also has to be rich, because the stomach is still small. Across India, families worked this out long ago with whatever grew nearby. In Karnataka and Tamil Nadu babies get ragi porridge. Ragi is a small dark millet, rich in iron and in calcium for bones. In Kerala there is porridge made from dried banana powder. In many homes it is rice and dal cooked very soft with a little ghee. One new food is tried at a time, so the family can see how the baby reacts to each one.",
+   "description": "Now that the baby is ready, what goes into the first bowl? It has to be soft enough to swallow without chewing. It also has to be rich, because the stomach is still small.\n\nAcross India, families worked this out long ago with whatever grew nearby. In Karnataka and Tamil Nadu babies get ragi porridge. Ragi is a small dark millet, rich in iron and in calcium for bones.\n\nIn Kerala there is porridge made from dried banana powder. In many homes it is rice and dal cooked very soft with a little ghee.\n\nOne new food is tried at a time, so the family can see how the baby reacts to each one.",
    "examples": [
     "Khichdi, rice and moong dal cooked soft together, is a first food from Gujarat to Bengal.",
     "In Japan the first food is okayu, a thin rice porridge. In East Africa it is uji, a porridge of millet or maize.",
@@ -206,10 +228,11 @@
    "context": "This card shows what first foods are, with examples from many parts of India and beyond."
   },
   {
-   "concept": "Spoon-fed mash or the baby's own hands? Parents and scientists compare two ways",
+   "term": "Spoon or hands",
+   "concept": "Babies can be spoon-fed mash, or can feed themselves soft pieces, and both ways are used.",
    "status": "debated",
    "definition": "In spoon feeding an adult gives the baby smooth food. In baby-led feeding the baby picks up soft pieces and feeds themselves from the start.",
-   "description": "Most babies in the world are fed mashed food from a spoon or from a parent's fingers. In the early 2000s Gill Rapley, a health worker in England, described another way. Put soft finger-sized pieces in front of the baby, such as steamed carrot or ripe banana. Let the baby pick them up and decide how much to eat. Some parents love this. Others fear choking, or fear the baby eats too little. Which way is better? The careful tests so far show less difference than either side expected.",
+   "description": "Once the bowl is chosen, there is a question of how it reaches the baby. Most babies in the world are fed mashed food from a spoon or from a parent's fingers.\n\nIn the early 2000s Gill Rapley, a health worker in England, described another way. Put soft finger-sized pieces in front of the baby, such as steamed carrot or ripe banana. Let the baby pick them up and decide how much to eat.\n\nSome parents love this. Others fear choking, or fear the baby eats too little.\n\nWhich way is better? The careful tests so far show less difference than either side expected.",
    "examples": [
     "A soft piece is safe when you can squash it between your finger and thumb.",
     "Whole nuts, whole grapes, popcorn and hard raw pieces are never given to babies in either way, because they can block the throat. Small children get grapes cut small, and whole nuts and popcorn only after about four years of age.",
@@ -233,10 +256,11 @@
    "context": "This card gives a present-day debate about how to give first foods, with what a careful trial found."
   },
   {
-   "concept": "Doctors once said to keep peanuts away from babies, and then the advice turned round",
+   "term": "Allergy and early peanut",
+   "concept": "Peanut foods given early in a smooth form can protect babies from peanut allergy.",
    "status": "defined",
    "definition": "A food allergy is the body's germ-fighting system attacking a harmless food by mistake. Giving peanut foods early, in a safe form, lowers the chance of peanut allergy.",
-   "description": "Some children's bodies treat a harmless food, such as peanut, as an enemy. This is called an allergy, and it can be dangerous. Around the year 2000, doctors in several countries told parents to keep peanuts away from babies. Peanut allergy went up, not down. A doctor in London, Gideon Lack, noticed that children in Israel ate a peanut snack from babyhood and had ten times less peanut allergy. He ran a trial. Babies who ate smooth peanut food early had far less allergy at age five. In 2015 the advice was reversed.",
+   "description": "Sooner or later a baby meets foods that some bodies cannot take. Some children's bodies treat a harmless food, such as peanut, as an enemy. This is called an allergy, and it can be dangerous.\n\nAround the year 2000, doctors in several countries told parents to keep peanuts away from babies. Peanut allergy went up, not down.\n\nA doctor in London, Gideon Lack, noticed that children in Israel ate a peanut snack from babyhood and had ten times less peanut allergy. He ran a trial. Babies who ate smooth peanut food early had far less allergy at age five.\n\nIn 2015 the advice was reversed.",
    "examples": [
     "In India, groundnut chutney thinned with water and powdered roasted groundnut in porridge are old ways of giving this food safely to small children.",
     "A baby is given peanut only as a smooth paste or fine powder mixed into food, never as whole or broken nuts.",
@@ -256,10 +280,11 @@
    "context": "This card shows medical advice about babies' food being tested, found wrong and changed."
   },
   {
-   "concept": "Teeth arrive one by one, and food gets harder as they come",
+   "term": "Teeth and harder food",
+   "concept": "Teeth come in slowly, and each new set lets a child eat harder food.",
    "status": "defined",
    "definition": "Children grow 20 milk teeth between about six months and three years. From about six years these fall out, and bigger teeth grow in until there are 32 in all.",
-   "description": "The first tooth cuts through the gum at about six months. By about three years a child has 20 milk teeth. Now food can have lumps, then pieces, then a crunch. At about six years the milk teeth start to wobble and fall, and bigger teeth grow in. You may have a gap right now. Front teeth are sharp and cut food. Back teeth are broad and grind it. Chewing breaks food small and mixes it with spit, so the stomach has less work to do. A wobbly tooth is a sign that your food is about to change again.",
+   "description": "The baby grows, and the mouth changes. The first tooth cuts through the gum at about six months. By about three years a child has 20 milk teeth.\n\nNow food can have lumps, then pieces, then a crunch.\n\nAt about six years the milk teeth start to wobble and fall, and bigger teeth grow in. You may have a gap right now.\n\nFront teeth are sharp and cut food. Back teeth are broad and grind it. Chewing breaks food small and mixes it with spit, so the stomach has less work to do.\n\nA wobbly tooth is a sign that your food is about to change again.",
    "examples": [
     "With a gap in front, biting into a guava is hard, so you bite with the side teeth.",
     "An elephant grows six sets of grinding teeth, one after another, over a lifetime. When the last set wears down, eating becomes hard.",
@@ -271,10 +296,11 @@
    "context": "This card links what a child can eat to the teeth the child has."
   },
   {
-   "concept": "A growing child is building a new body out of food",
+   "term": "Growing",
+   "concept": "A child grows by building new bone and muscle out of food.",
    "status": "defined",
    "definition": "Growth is the body adding new bone, muscle, skin and blood. All the material for it comes from food and drink.",
-   "description": "A baby weighs about three times as much at the first birthday as at birth. After that, a child gets about five or six centimetres taller every year. Where does the new body come from? You do not swell like a balloon. Every bit of new bone and muscle is made from what you ate. The dal, the egg, the curd and the greens become you. That is why a child needs a lot of food for a small body. A child also has a small stomach still. So children do best with three meals and two small snacks.",
+   "description": "With teeth, a child can eat almost anything. Where does all that food go? Think of a doorframe with pencil marks.\n\nA baby weighs about three times as much at the first birthday as at birth. After that, a child gets about five or six centimetres taller every year.\n\nYou do not swell like a balloon. Every bit of new bone and muscle is made from what you ate. The dal, the egg, the curd and the greens become you.\n\nThat is why a child needs a lot of food for a small body. A child also has a small stomach still. So children do best with three meals and two small snacks.",
    "examples": [
     "Measure your height against a door frame today and again on your next birthday. The gap was built from about a thousand meals.",
     "Your shoes from last year no longer fit. The longer foot is made of food.",
@@ -294,10 +320,11 @@
    "context": "This card explains why children eat so much for their size."
   },
   {
-   "concept": "Grown-ups have stopped getting taller, but their bodies are rebuilt all the time",
+   "term": "Repair in grown-ups",
+   "concept": "A grown-up body keeps wearing and mending, and food supplies the spare parts.",
    "status": "defined",
    "definition": "An adult body replaces worn parts continually. The lining of the gut is renewed every few days, and red blood cells last about four months.",
-   "description": "Your parents are not getting taller. So why do they eat? One reason is energy for the day's work. The other is repair. A body is always wearing and always mending. The soft lining inside the gut is rubbed away and made new every few days. The red cells in the blood last about 120 days. Skin flakes off and new skin comes up from below. So a grown-up is not the same stuff as last year, though the shape is the same. Food supplies the spare parts.",
+   "description": "Growing stops, but eating does not. Your parents are not getting taller. So why do they eat?\n\nOne reason is energy for the day's work. The other is repair. A body is always wearing and always mending.\n\nThe soft lining inside the gut is rubbed away and made new every few days. The red cells in the blood last about 120 days. Skin flakes off and new skin comes up from below.\n\nSo a grown-up is not the same stuff as last year, though the shape is the same. Food supplies the spare parts.",
    "examples": [
     "A scratch on your knee is covered by new skin in about a week.",
     "Hair grows about one centimetre a month, and nails grow all through life.",
@@ -309,10 +336,11 @@
    "context": "This card explains why a body that has finished growing still needs building food."
   },
   {
-   "concept": "Most adult mammals cannot digest milk, and many people cannot either",
+   "term": "Milk sugar in grown-ups",
+   "concept": "After early childhood most bodies make much less of the helper that breaks down milk sugar.",
    "status": "defined",
    "definition": "Lactose is the sugar in milk. Babies make a helper called lactase to break it down. In most mammals and in about two-thirds of adult humans, the body makes much less lactase after early childhood.",
-   "description": "Milk is baby food. A calf stops drinking milk and eats grass. A kitten grows up and the body stops making the helper that breaks down milk sugar. The same happens in most people. About two out of three grown-ups in the world get a rumbling, gassy stomach from a big glass of milk. In some groups of people who kept cattle for thousands of years, a change arose that keeps the helper working all through life. In India this is more common in the north and west than in the south and east.",
+   "description": "Milk was the first food on our table, so what happens to it later? Milk is baby food. A calf stops drinking milk and eats grass. A kitten grows up and the body stops making the helper that breaks down milk sugar.\n\nThe same happens in most people. About two out of three grown-ups in the world get a rumbling, gassy stomach from a big glass of milk.\n\nIn some groups of people who kept cattle for thousands of years, a change arose that keeps the helper working all through life.\n\nIn India this is more common in the north and west than in the south and east.",
    "examples": [
     "Curd, buttermilk and paneer are easier on the stomach. Bacteria have already eaten much of the milk sugar in curd.",
     "Much of East Asia has little milk in its traditional cooking, and most adults there do not digest it well.",
@@ -332,10 +360,11 @@
    "context": "This card shows that milk is a food for one stage of life, and that people differ in how long they can use it."
   },
   {
-   "concept": "In old age chewing, tasting and feeling thirsty all become weaker",
+   "term": "Old age and eating",
+   "concept": "With age chewing, taste and thirst all become weaker, so soft moist foods suit.",
    "status": "defined",
    "definition": "With age many people lose teeth, make less saliva, taste and smell less sharply, and feel less hunger and thirst than before.",
-   "description": "An old body has worked for seventy or eighty years. Teeth may have worn down or fallen out. The mouth makes less spit, so dry food is hard to swallow. Smell and taste grow fainter, so food seems dull. The stomach empties more slowly, so hunger comes late. An old person may also not feel thirsty even when the body needs water. That is why soft, moist foods suit many old people: kanji, idli soaked in sambar, curd rice, khichdi, ragi mudde, soft cooked vegetables. And that is why a glass of water is offered without waiting to be asked.",
+   "description": "We now reach the far end of the table. An old body has worked for seventy or eighty years. Teeth may have worn down or fallen out. The mouth makes less spit, so dry food is hard to swallow.\n\nSmell and taste grow fainter, so food seems dull. The stomach empties more slowly, so hunger comes late. An old person may also not feel thirsty even when the body needs water.\n\nThat is why soft, moist foods suit many old people: kanji, idli soaked in sambar, curd rice, khichdi, ragi mudde, soft cooked vegetables.\n\nAnd that is why a glass of water is offered without waiting to be asked.",
    "examples": [
     "Kanji is rice cooked in lots of water until soft. Old people eat it from Kerala to Odisha. In Odisha, cooked rice left in water overnight, until it turns a little sour, is called pakhala.",
     "Many old people add more salt, pickle or chilli than before, because food tastes fainter to them.",
@@ -347,10 +376,11 @@
    "context": "This card gives the body changes behind soft food for the old."
   },
   {
-   "concept": "Soft food for an old person must still be rich food",
+   "term": "Soft but rich",
+   "concept": "Food for old people may be soft, but it must still carry plenty of body-building food.",
    "status": "debated",
    "definition": "Old people eat smaller amounts, yet their muscles need as much body-building food as before, and possibly more. How much more is debated.",
-   "description": "It is easy to think an old person needs little food. They move less and eat less. But muscles shrink with age unless they are fed and used. A fall is then more likely, and a broken bone heals slowly. So each small bowl has to carry a lot: dal in the kanji, an egg, curd, ground nuts, greens cooked soft. Soft does not mean thin. Scientists agree on that much. They do not agree on how much body-building food an old person needs.",
+   "description": "Soft food is the right shape, but is it enough? It is easy to think an old person needs little food. They move less and eat less.\n\nBut muscles shrink with age unless they are fed and used. A fall is then more likely, and a broken bone heals slowly.\n\nSo each small bowl has to carry a lot: dal in the kanji, an egg, curd, ground nuts, greens cooked soft.\n\nSoft does not mean thin. Scientists agree on that much. They do not agree on how much body-building food an old person needs.",
    "examples": [
     "Sattu, roasted gram flour stirred into water or buttermilk, is a drink from Bihar that packs body-building food into a glass.",
     "Ragi malt with milk or buttermilk does the same in Karnataka."
@@ -373,10 +403,11 @@
    "context": "This card pushes against the idea that old people need little, and shows where scientists disagree."
   },
   {
-   "concept": "Why do human grandmothers live so long? One answer is: to feed grandchildren",
+   "term": "The grandmother idea",
+   "concept": "One idea says grandmothers lived long because they fed their grandchildren.",
    "status": "debated",
    "definition": "The grandmother hypothesis tries to say why women live for many years after they stop having babies. In the past, grandmothers who gathered food helped more grandchildren survive.",
-   "description": "In most animals, females have young until near the end of life. Human women stop in their late forties and may live forty years more. Why? In the 1990s Kristen Hawkes studied the Hadza people of Tanzania, who gather wild food. She saw that grandmothers spent long hours digging up deep roots and gave them to their grandchildren. Children with a hard-working grandmother grew better. Her idea is that long life after childbearing spread because grandmothers fed the young. So old people may be the reason there was enough food for children at all.",
+   "description": "Old people are often fed by the young. But the story may also run the other way. In most animals, females have young until near the end of life. Human women stop in their late forties and may live forty years more. Why?\n\nIn the 1990s Kristen Hawkes studied the Hadza people of Tanzania, who gather wild food. She saw that grandmothers spent long hours digging up deep roots and gave them to their grandchildren.\n\nChildren with a hard-working grandmother grew better.\n\nHer idea is that long life after childbearing spread because grandmothers fed the young. So old people may be the reason there was enough food for children at all.",
    "examples": [
     "Orca whales are one of the few other animals whose females live long after their last calf. Old orca grandmothers lead the family to salmon in years when fish are scarce.",
     "Among elephants, the oldest female leads the herd to water and food she remembers from decades before.",
@@ -400,10 +431,11 @@
    "context": "This card turns the usual picture round: old people are fed by the young, and they may also be why the young were fed."
   },
   {
-   "concept": "A sick body often wants light food, and scientists ask if it should be given more or less",
+   "term": "Food when sick",
+   "concept": "A sick body often wants light food, and scientists still argue whether it should eat more or less.",
    "status": "debated",
    "definition": "During illness most people and other animals lose their appetite. Whether this loss helps the body fight, or harms it, depends on the illness and is still being studied.",
-   "description": "When you have a fever, you do not want biryani. You want something light: kanji, rasam rice, khichdi, curd rice, a banana, tender coconut water. Families across India cook these for the sick, and they are easy to digest. But here is a puzzle. Fighting germs takes extra energy. So why does a sick body turn food away? Dogs, cows and birds do the same when ill. Some scientists think the lost appetite is part of the body's own plan. Others think a sick person should be coaxed to eat. Everyone agrees on one thing: a sick person must keep drinking.",
+   "description": "Any person at any age can fall ill, so we turn to the sick. When you have a fever, you do not want biryani. You want something light: kanji, rasam rice, khichdi, curd rice, a banana, tender coconut water.\n\nFamilies across India cook these for the sick, and they are easy to digest.\n\nBut here is a puzzle. Fighting germs takes extra energy. So why does a sick body turn food away? Dogs, cows and birds do the same when ill.\n\nSome scientists think the lost appetite is part of the body's own plan. Others think a sick person should be coaxed to eat.\n\nEveryone agrees on one thing: a sick person must keep drinking.",
    "examples": [
     "Pepper rasam in Tamil Nadu, pej or rice water in Maharashtra and Goa, and dal ka paani in the north are all given to the sick.",
     "A dog who is unwell often refuses food for a day and rests in a quiet corner."
@@ -430,10 +462,11 @@
    "context": "This card names foods for the sick and shows that the reason a sick body refuses food is still argued over."
   },
   {
-   "concept": "Water with a little sugar and salt saves the lives of people with bad loose motions",
+   "term": "ORS",
+   "concept": "A drink of clean water with a little sugar and salt can save a child with loose motions.",
    "status": "defined",
    "definition": "Oral rehydration solution, or ORS, is clean water with measured sugar and salt. The sugar helps the gut take in the salt and water that the body has lost.",
-   "description": "With bad loose motions, a body loses water and salt very fast. This can kill a small child in a day. Plain water is not enough, because a sick gut lets it run through. Here is the clever part. The wall of the gut has tiny doors that carry sugar and salt in together. Water follows them. So a drink with the right mix of sugar and salt gets water into the body even when the gut is ill. Chemist shops sell ORS packets. At home, mix six level teaspoons of sugar and half a level teaspoon of salt in one litre of clean water.",
+   "description": "Drinking matters most of all when the stomach is upset. With bad loose motions, a body loses water and salt very fast. This can kill a small child in a day.\n\nPlain water is not enough, because a sick gut lets it run through. Here is the clever part. The wall of the gut has tiny doors that carry sugar and salt in together. Water follows them.\n\nSo a drink with the right mix of sugar and salt gets water into the body even when the gut is ill.\n\nChemist shops sell ORS packets. At home, mix six level teaspoons of sugar and half a level teaspoon of salt in one litre of clean water.",
    "examples": [
     "Rice kanji with a pinch of salt, salted buttermilk and tender coconut water are home drinks that work in a similar way.",
     "ORS is thought to have saved the lives of tens of millions of children since the 1970s."
@@ -452,13 +485,13 @@
    "context": "This card gives the one food for the sick that every family should know how to make, and credits the Indian doctors behind it."
   },
   {
-   "concept": "Why do bodies grow old at all? Nobody knows for certain",
+   "term": "Why we age",
+   "concept": "Nobody yet knows for certain why bodies grow old.",
    "status": "idea",
    "definition": "Ageing is the slow loss of the body's power to repair itself. Scientists have several explanations for why it happens and no agreed one.",
-   "description": "A body can mend a cut and rebuild its gut lining every few days. So why can it not keep mending for ever? This sounds like a question with a known answer, and it has none. Some scientists say small damage simply piles up faster than repair. Others say bodies are built to spend their strength on having young, and little is kept for later. And some living beings do not seem to age. A tiny water animal called a hydra, kept for years in a laboratory, showed no sign of growing old. Two words here need care. In this lesson 'life' means the years from birth to death, and 'time' means calendar days and years. Science cannot yet say exactly what life or time is. They are good words to question.",
+   "description": "We end where the table ended, with the oldest person, and a last question. A body can mend a cut and rebuild its gut lining every few days. So why can it not keep mending for ever?\n\nThis sounds like a question with a known answer, and it has none. Some scientists say small damage simply piles up faster than repair. Others say bodies are built to spend their strength on having young, and little is kept for later.\n\nAnd some living beings do not seem to age. A tiny water animal called a hydra, kept for years in a laboratory, showed no sign of growing old.",
    "examples": [
     "A Greenland shark can live for perhaps three or four hundred years, longer than any other animal with a backbone that we know of.",
-    "A mouse is old at two years and an elephant at sixty, though both are built of the same kinds of cells.",
     "A banyan tree in Howrah, near Kolkata, is more than 250 years old and still spreading."
    ],
    "perspectives": [
@@ -477,6 +510,20 @@
    ],
    "art": "A mouse, an elephant, a Greenland shark and a tiny hydra on a line, each with a number of years above, and a question mark over the hydra.",
    "context": "This card says honestly that science has not settled why bodies age, which is the reason old people need different food at all."
+  },
+  {
+   "term": "Life and time",
+   "concept": "Even the words life and time are good words to question.",
+   "status": "idea",
+   "definition": "In this lesson 'life' means the years from birth to death, and 'time' means calendar days and years.",
+   "description": "One last thing about those years. The numbers in the last card are counted in calendar years, so two words need care.\n\nIn this lesson 'life' means the years from birth to death. 'Time' means calendar days and years. A mouse counts about two of them in its life, and an elephant about sixty.\n\nBut science cannot yet say exactly what life or time is. They are good words to question, as the whole table of eaters, from baby to grandmother, has shown.",
+   "examples": [
+    "A mouse is old at two years and an elephant at sixty, though both are built of the same kinds of cells."
+   ],
+   "perspectives": [],
+   "art": "A single clock face beside a small seedling, a mouse and an elephant, each with a question mark.",
+   "context": "This card closes the lesson by naming two words the lesson uses, and leaves them open as questions.",
+   "one_view": "This lesson uses 'life' and 'time' in the everyday way, and science has not settled what they are."
   }
  ],
  "agreed": [
