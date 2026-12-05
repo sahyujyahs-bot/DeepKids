@@ -98,7 +98,7 @@
    "concept": "A passing siren keeps one steady high note, then drops once as it passes.",
    "status": "defined",
    "definition": "For a source moving straight towards or away from a listener at a steady speed, the pitch heard is steady. The pitch changes only while the direction between source and listener is changing, which is at the moment of passing.",
-   "description": "Now think about what you hear as the ambulance comes, passes and leaves. Many people say the siren rises while it comes and falls while it goes. That is not what happens.\n\nWhile the ambulance drives straight towards you at a steady speed, you hear one steady note, higher than the true one. While it drives straight away, you hear one steady note, lower than the true one. The whole change happens in the moment of passing.\n\nTake a 1,000 hertz siren coming at 72 kilometres per hour. You hear a steady 1,062 hertz until it passes, and then a steady 945. If it passes a few metres to one side, the change spreads over a second or two and you hear a smooth slide down.\n\nWhat does rise and then fall is the loudness, because the siren gets nearer and then farther. Loudness and pitch are separate things.",
+   "description": "Think about what you hear as the ambulance comes, passes and leaves. Many people say the siren rises while it comes and falls while it goes. That is not what happens.\n\nWhile the ambulance drives straight towards you at a steady speed, you hear one steady note, higher than the true one. Driving straight away, it gives one steady note, lower than the true one. The whole change happens in the moment of passing.\n\nFor a 1,000 hertz siren at 72 kilometres per hour, you hear a steady 1,062 hertz, then a steady 945. Passing a few metres to one side spreads the change over a second or two, as a smooth slide down.\n\nWhat does rise and then fall is the loudness, because the siren gets nearer and then farther. Loudness and pitch are separate things.",
    "examples": [
     "The driver and the patient travel with the siren. No waves bunch up for them, and they hear the true note all the way.",
     "If you stand far to the side of a long straight road, the slide down in pitch is slow and gentle. If the vehicle nearly brushes past you, the drop is sudden.",
@@ -107,7 +107,7 @@
    "perspectives": [],
    "one_view": "Recordings of passing sirens show exactly this pattern, and the sums predict it.",
    "art": "A graph-like strip with a flat high line, a short downward slope in the middle marked 'passing', and a flat low line, drawn above a road with an ambulance at three positions.",
-   "context": "This card corrects the common belief that the pitch climbs as a vehicle approaches, and separates pitch from loudness."
+   "context": "This card corrects the belief that the pitch climbs as a vehicle approaches. A 1,000 hertz siren at 72 kilometres per hour stays steady at 1,062, then 945."
   },
   {
    "term": "A moving listener",
@@ -279,7 +279,7 @@
    "term": "Weather radar",
    "concept": "A weather radar uses echoes from raindrops to show where rain falls and how the wind moves.",
    "status": "defined",
-   "definition": "A weather radar is a Doppler radar whose echoes come from raindrops, so it shows both where rain falls and how fast the wind moves the drops.",
+   "definition": "A weather radar is a Doppler radar whose echoes come from raindrops. It shows where rain falls and how fast the wind moves the drops.",
    "description": "Now use echoes from rain instead of from a ball. A weather radar sends its waves at raindrops and listens to what comes back.\n\nThe radar shows where rain is falling and how fast the wind is carrying the drops towards or away from the dish.",
    "examples": [
     "The India Meteorological Department runs Doppler weather radars at many places, including Chennai, Kolkata and Visakhapatnam. Forecasters use them to follow cyclones coming in from the Bay of Bengal.",

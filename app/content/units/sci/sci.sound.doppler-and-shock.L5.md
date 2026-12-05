@@ -58,168 +58,330 @@
 - **Energy**: A number scientists work out for anything that can make a change happen, such as a moving ball, a hot pan or a lump of sugar. Science can count energy and has no final answer to what energy is. *e.g.* A rolling ball has energy. It can push a second ball and make that ball roll too.
 
 ## Explanations
-### The pitch you hear is the number of sound waves reaching your ear each second · *defined*
+### Pitch and frequency · *defined*
+**In short:** Pitch is how many waves reach your ear each second.
+
 **Definition:** Frequency is the number of waves that pass a point each second. It is measured in hertz. Pitch is how high or low a sound seems to a listener, and it follows the frequency of the waves arriving at the ear.
 
-A sound is a train of squeezes travelling through the air. Each squeeze is a place where the air is pressed a little tighter than usual. One squeeze and the gap after it make one wave. If 440 waves reach your eardrum each second, your eardrum is pushed in and out 440 times a second. You hear the note that musicians tune to. If more waves arrive each second, you hear a higher note. If fewer arrive, you hear a lower note. Notice where the counting happens. It happens at your ear. So anything that changes how often waves arrive at your ear changes the pitch you hear. This is true even if the thing making the sound does exactly what it did before.
+Start with what your ear does when it hears a note. A sound is a train of squeezes travelling through the air. Each squeeze is a place where the air is pressed a little tighter than usual.
+
+One squeeze and the gap after it make one wave. Picture 440 waves reaching your eardrum each second. Your eardrum is pushed in and out 440 times a second, and you hear the note that musicians tune to. More waves each second give a higher note. Fewer give a lower note.
+
+Notice where the counting happens: at your ear. So anything that changes how often waves arrive changes the pitch you hear. This is true even if the thing making the sound does exactly what it did before.
 - e.g. A mosquito's whine is often between 400 and 600 wing beats a second, so that many waves reach you each second.
 - e.g. People with good hearing can hear from about 20 waves a second up to about 20,000.
 - e.g. The lessons on volume and pitch and on vibration explain how sounds are made high or low at the source.
-### Sound leaves a moving thing at the speed the air allows, not faster · *defined*
+### Speed of sound · *defined*
+**In short:** The speed of sound comes from the air, not from the thing making the sound.
+
 **Definition:** The speed of sound is set by the material the sound travels through and by its temperature. In air at 20 degrees Celsius it is about 343 metres per second. The speed does not depend on how fast the source is moving.
 
-Throw a ball forward from a moving cycle and the ball goes faster than if you threw it standing still. The cycle's speed is added. It is natural to think sound does the same. It does not. A sound wave is a squeeze passed from one bit of air to the next. Once the squeeze has left the horn, only the air decides how fast it is handed on. So the sound from a speeding train's horn and the sound from a parked train's horn cross the air at the same speed. In air at 20 degrees Celsius that is about 343 metres per second, or about 1,235 kilometres per hour. This one fact is what makes the Doppler effect happen.
+Now we know the count at the ear matters, so ask how fast the waves travel. Throw a ball forward from a moving cycle and it goes faster than if you threw it standing still. The cycle's speed is added. It is natural to think sound does the same. It does not.
+
+A sound wave is a squeeze passed from one bit of air to the next. Once the squeeze has left the horn, only the air decides how fast it is handed on. So the horn of a speeding train and the horn of a parked train send sound across the air at the same speed.
+
+On a day at 20 degrees Celsius that speed is about 343 metres each second, or about 1,235 kilometres per hour. The next cards depend on this one fact.
 - e.g. On a 35 degree afternoon in Chennai, sound travels at about 352 metres per second. On a 0 degree night in Leh it travels at about 331 metres per second.
 - e.g. Sound travels about four times faster in water than in air, and faster still in steel.
 - **Thinkers of the Nyaya and Vaisheshika schools of India, more than a thousand years ago:** They taught that a sound does not fly from the drum to the ear like an arrow. It spreads the way ripples spread on water, each ripple giving rise to the next one further out, until one reaches the ear. This is close to the modern picture of a wave handed on by the air.
 - **Physicists since Isaac Newton and Pierre-Simon Laplace:** They worked out the speed of sound from the springiness and the weight of air. Newton's first sum, in 1687, came out too low. Laplace corrected it more than a century later by allowing for the air heating slightly as it is squeezed.
-### A moving source squeezes its waves together in front and stretches them out behind · *defined*
+### The Doppler effect · *defined*
+**In short:** A moving source crowds its waves ahead and stretches them behind, so the pitch changes.
+
 **Definition:** Wavelength is the distance from one wave to the next. When a source moves, the wavelength is shorter ahead of the source and longer behind it.
 
-Picture a horn that sends out one squeeze, then another a moment later. If the horn stays still, the squeezes spread out as evenly spaced rings. Now let the horn move forward. It sends out the first squeeze. Before sending the second, it has moved a little way after the first. So the second squeeze starts closer to the first than it would have. Ahead of the horn, every wave is a little too close to the one before. Behind the horn the opposite happens. Each new squeeze starts a little further from the last one going that way. All the waves still travel at the same speed. So a listener in front gets them more often, and a listener behind gets them less often.
+Now put a moving source into the picture. Imagine a horn that sends out one squeeze, then another a moment later. If the horn stays still, the squeezes spread out as evenly spaced rings.
+
+Now let the horn move forward. It sends out the first squeeze. Before sending the second, it has moved a little way after the first. So the second squeeze starts closer to the first. Ahead of the horn, every wave is a little too close to the one before. Behind the horn, each new squeeze starts a little further from the last.
+
+All the waves still travel at the same speed. So a listener in front gets them more often, and a listener behind gets them less often. This change in the pitch you hear is called the Doppler effect.
 - e.g. Tap a finger steadily in shallow water while sliding the finger slowly along. The rings bunch up ahead and spread out behind.
 - e.g. A duck paddling across a still pond makes the same pattern: close ripples at the chest and wide ripples at the tail.
 - e.g. A person on a moving raft who drops a pebble into the lake every second sees the same thing in the rings.
-### How big is the change? An ambulance at 72 kilometres per hour shifts its note by about two harmonium keys · *defined*
+### Size of the shift · *defined*
+**In short:** A siren passing at 72 kilometres per hour changes its note by about two harmonium keys.
+
 **Definition:** To find the frequency of an approaching source, multiply the true frequency by the speed of sound. Then divide by the speed of sound minus the source's speed. For a source going away, the two speeds are added instead.
 
-Take a siren that makes 1,000 waves a second. Standing still, its waves are 34.3 centimetres apart, because sound covers 343 metres in a second and 1,000 waves share that distance. Now the ambulance drives at 20 metres per second, which is 72 kilometres per hour. Between one wave and the next it moves forward 2 centimetres. In front, the waves are 32.3 centimetres apart. Behind, they are 36.3 centimetres apart. A listener in front receives 343 divided by 0.323, which is about 1,062 waves a second. A listener behind receives 945 waves a second, to the nearest whole number. On a harmonium, counting black and white keys, those two notes are about two keys apart. That is about the step from Pa down to Ma.
+Now put numbers on the crowding. Take a siren that makes 1,000 waves a second. Standing still, its waves are 34.3 centimetres apart, because sound covers 343 metres in a second and 1,000 waves share that distance.
+
+Now the ambulance drives at 20 metres per second, which is 72 kilometres per hour. Between one wave and the next it moves forward 2 centimetres. In front, the waves are 32.3 centimetres apart. Behind, they are 36.3 centimetres apart.
+
+A listener in front receives 343 divided by 0.323, which is about 1,062 waves a second. A listener behind receives 945, to the nearest whole number. On a harmonium, counting black and white keys, those two notes are about two keys apart. That is about the step from Pa down to Ma.
 - e.g. At a walking speed of 1.5 metres per second the change is less than half of one percent. That is too small for most people to notice, which is why a walking friend's voice seems not to change.
 - e.g. A train passing at 90 kilometres per hour gives a drop of between two and three keys.
 - e.g. The faster the source, the bigger the drop. So the size of the drop tells you the speed.
-### The siren never changes: the note is high and steady while it comes, and drops as it passes · *defined*
+### Steady note, then a drop · *defined*
+**In short:** A passing siren keeps one steady high note, then drops once as it passes.
+
 **Definition:** For a source moving straight towards or away from a listener at a steady speed, the pitch heard is steady. The pitch changes only while the direction between source and listener is changing, which is at the moment of passing.
 
-Many people describe the sound of a passing siren as rising while it comes and falling while it goes. That is not what happens. While the ambulance drives straight towards you at a steady speed, you hear one steady note, higher than the true one. While it drives straight away, you hear one steady note, lower than the true one. The whole change happens in the moment of passing. If the ambulance passes a few metres to one side, the change is spread over a second or two and you hear a smooth slide down. What does rise and then fall is the loudness, because the siren gets nearer and then farther. Loudness and pitch are separate things, and it is easy to mix them up.
+Think about what you hear as the ambulance comes, passes and leaves. Many people say the siren rises while it comes and falls while it goes. That is not what happens.
+
+While the ambulance drives straight towards you at a steady speed, you hear one steady note, higher than the true one. Driving straight away, it gives one steady note, lower than the true one. The whole change happens in the moment of passing.
+
+For a 1,000 hertz siren at 72 kilometres per hour, you hear a steady 1,062 hertz, then a steady 945. Passing a few metres to one side spreads the change over a second or two, as a smooth slide down.
+
+What does rise and then fall is the loudness, because the siren gets nearer and then farther. Loudness and pitch are separate things.
 - e.g. The driver and the patient travel with the siren. No waves bunch up for them, and they hear the true note all the way.
 - e.g. If you stand far to the side of a long straight road, the slide down in pitch is slow and gentle. If the vehicle nearly brushes past you, the drop is sudden.
 - e.g. A source moving in a circle around you stays at the same distance, and you hear no change at all.
-### A moving listener hears a shift too, and for sound it matters who is moving through the air · *defined*
+### A moving listener · *defined*
+**In short:** A moving listener hears a shift too, and for sound it matters who moves through the air.
+
 **Definition:** When a listener moves towards a still source, the listener meets the waves more often and hears a higher pitch. Moving away, the listener meets them less often and hears a lower pitch.
 
-Sit in a train that passes a level-crossing bell. The bell stands still, and its waves are evenly spaced in the air. But you are rushing into them, so you meet them more often and the bell sounds higher. After you pass, the waves have to catch you up, and the bell sounds lower. Here is a surprise. The sums for a moving listener and a moving source are slightly different. A 1,000 hertz bell heard from a train at 20 metres per second sounds like 1,058. A 1,000 hertz siren coming at you at the same speed sounds like 1,062. For sound, the air is a third player. The answer depends on how each of you moves through the air.
+So far the listener stood still. Now let the listener move. Sit in a train that passes a level-crossing bell. The bell stands still, and its waves are evenly spaced in the air. But you are rushing into them, so you meet them more often and the bell sounds higher. After you pass, the waves have to catch you up, and the bell sounds lower.
+
+Here is a surprise. The sums for a moving listener and a moving source are slightly different. A 1,000 hertz bell heard from a train at 20 metres per second sounds like 1,058. A 1,000 hertz siren coming at you at the same speed sounds like 1,062.
+
+For sound, the air is a third player. The answer depends on how each of you moves through the air.
 - e.g. If you and a siren ride in the same vehicle, you move together through the air and hear the true note.
 - e.g. A steady wind blowing from a still siren towards a still listener changes no pitch, because the count of waves arriving each second stays the same.
 - e.g. A source moving towards you at nearly the speed of sound gives an enormous rise in pitch. A listener moving towards a still source at that speed hears the pitch only double.
-### The Doppler effect happens to every kind of wave, and for light it changes the colour · *defined*
+### The shift in light · *defined*
+**In short:** Light shifts too: towards blue when its source comes closer, towards red when it moves away.
+
 **Definition:** Light is a wave, and its frequency decides its colour. Blue light has a higher frequency than red light. Light from a source moving towards the watcher is shifted towards blue, and light from a source moving away is shifted towards red. These are called blueshift and redshift.
 
-Nothing in the crowding of waves depends on the waves being sound. Ripples do it, and so does light. For light, the frequency you receive sets the colour you see. So a lamp rushing towards you should look a little bluer, and one rushing away a little redder. Christian Doppler said this in 1842. He then went too far. He thought the different colours of stars were caused by their motion. He was wrong about that, because the shift is tiny unless the speed is enormous. Light travels at roughly 300,000 kilometres per second. A star moving away at 30 kilometres per second, which is fast for a star, changes colour by only one part in 10,000. No eye can see that.
+Nothing in the crowding of waves depends on the waves being sound. Ripples do it, and so does light. For light, the frequency you receive sets the colour you see. So a lamp rushing towards you should look a little bluer, and one rushing away a little redder.
+
+Christian Doppler said this in 1842. He then went too far. He thought the different colours of stars were caused by their motion. He was wrong about that, because the shift is tiny unless the speed is enormous.
+
+Light travels at roughly 300,000 kilometres per second. A star moving away at 30 kilometres per second, which is fast for a star, changes colour by only one part in 10,000. No eye can see that.
 - e.g. A star's colour comes mainly from how hot its surface is. Red stars are cooler and blue-white stars are hotter.
 - e.g. A car's tail lamps do not look redder as the car drives away. The car would need to move at a large part of the speed of light for that.
 - e.g. Radio waves are light that eyes cannot see, and they are shifted in the same way.
 - **Christian Doppler, a physicist working in Prague, in 1842:** He worked out that the frequency of any wave must change when the source or the watcher moves. He was right about that. He used it to explain the colours of double stars, and there he was mistaken.
 - **Christophorus Buys Ballot, a Dutch scientist, in 1845:** He tested the idea with sound and found Doppler right. But he argued that it could not explain star colours. A shifted star would have invisible light moved into the visible range to replace what moved out, so the overall colour would hardly change. He was right too.
-### For light, there is no air to decide who is moving: only the motion between source and watcher counts · *defined*
+### Relative motion · *defined*
+**In short:** For light there is no air, so only the motion between source and watcher counts.
+
 **Definition:** In empty space, the Doppler shift of light depends only on relative motion. Relative motion means how fast the distance between the source and the watcher is changing.
 
-For sound, a moving siren and a moving listener gave slightly different answers, because the air was a third player. Light crosses empty space and needs no material to carry it. So there is no third player. In 1905 Albert Einstein built his theory of relativity on this. For light, the question 'which of us is really moving?' has no answer. A star and the Earth are moving apart, and that is all that can be said. Both a watcher on Earth and a watcher near the star would see the other's light shifted by the same amount. Einstein's theory adds one more thing. A moving clock runs slow as seen by the watcher, and this changes the shift a little at very high speeds.
+For sound, a moving siren and a moving listener gave slightly different answers, because the air was a third player. Light crosses empty space and needs no material to carry it. So there is no third player.
+
+In 1905 Albert Einstein built his theory of relativity on this. For light, the question 'which of us is really moving?' has no answer. A star and the Earth are moving apart, and that is all that can be said. A watcher on Earth and a watcher near the star would each see the other's light shifted by the same amount.
+
+Einstein's theory adds one more thing. A moving clock runs slow as seen by the watcher, and this changes the shift a little at very high speeds.
 - e.g. Two spacecraft drifting apart in deep space each see the other's lamp slightly reddened. Neither can claim to be the one standing still.
 - e.g. At 30 kilometres per second the extra effect from the slow-running clock is far too small to matter. Near the speed of light it becomes large.
 - **Physicists before 1905, including Hendrik Lorentz:** They believed light was carried by an invisible material filling all space, called the ether, much as air carries sound. On that view the ether would decide who was really moving. Careful experiments, most famously by Albert Michelson and Edward Morley in 1887, found no sign of it.
 - **Albert Einstein, in 1905:** He dropped the ether and took as his starting point that light's speed is the same for every steadily moving watcher. From this it follows that only relative motion matters for light.
-### Dark lines in starlight act as fixed marks, so a tiny shift can be measured and a star's speed read off · *defined*
+### Dark lines in starlight · *defined*
+**In short:** Dark lines in starlight are fixed marks, so a tiny shift can show a star's speed.
+
 **Definition:** A spectrum is light spread out into its colours in order. A star's spectrum is crossed by dark lines at exact positions, made by the kinds of atom in the star's outer layers. If all the lines sit a little towards the red or the blue of their usual places, the star is moving away or towards us.
 
-If the colour change is too small to see, how do astronomers measure it? They use marks. Spread a star's light into a rainbow and you find thin dark lines across it. Each kind of atom takes out light at its own exact frequencies, the same in a laboratory on Earth and in a star. Hydrogen's lines form a pattern as easy to recognise as a barcode. If the whole barcode is found shifted slightly towards the red, the star is moving away. The size of the shift gives the speed. The French physicist Hippolyte Fizeau pointed out in 1848 that the lines would shift. In 1868 the English astronomer William Huggins made the first attempt to measure the shift for the bright star Sirius.
+The colour change is too small to see, so how do astronomers measure it? They use marks.
+
+Spread a star's light into a rainbow, called a spectrum, and you find thin dark lines across it. Each kind of atom takes out light at its own exact frequencies, the same in a laboratory on Earth and in a star. Hydrogen's lines form a pattern as easy to recognise as a barcode.
+
+If the whole barcode is found shifted slightly towards the red, the star is moving away. The size of the shift gives the speed.
+
+The French physicist Hippolyte Fizeau pointed out in 1848 that the lines would shift. In 1868 the English astronomer William Huggins made the first attempt to measure the shift for the bright star Sirius.
 - e.g. The Sun spins. Light from the edge turning towards us is slightly blueshifted, and light from the edge turning away is slightly redshifted.
 - e.g. Margaret Huggins worked alongside William Huggins for decades and was a pioneer in photographing spectra.
 - e.g. The Giant Metrewave Radio Telescope near Pune maps hydrogen gas in distant galaxies by the Doppler shift of a radio wave that hydrogen gives out.
-### Almost every galaxy shows a redshift, and the farther galaxies show more · *defined*
+### Galaxy redshift · *defined*
+**In short:** Almost every galaxy is redshifted, and the farther galaxies are redshifted more.
+
 **Definition:** The redshift of a galaxy grows in step with its distance. Astronomers explain this by the expansion of the universe. The space between galaxies is stretching, and light crossing it is stretched too.
 
-From 1912 the American astronomer Vesto Slipher measured the spectra of faint spiral patches in the sky, which we now know are galaxies. Most were redshifted, some by a great deal. To make sense of this, someone had to know how far away they were. Henrietta Leavitt had found, in 1912, a kind of star whose rate of pulsing reveals its true brightness. That gave astronomers a ruler. With it, Georges Lemaître in 1927 and Edwin Hubble in 1929 showed that the farther a galaxy is, the greater its redshift. The accepted explanation is not that galaxies are flying through space like sirens. Space itself is stretching, and the light is stretched on the way.
+Now use the dark lines on whole galaxies. From 1912 the American astronomer Vesto Slipher measured the spectra of faint spiral patches in the sky, which we now know are galaxies. Most were redshifted, some by a great deal.
+
+To make sense of this, someone had to know how far away they were. Henrietta Leavitt had found, in 1912, a kind of star whose rate of pulsing reveals its true brightness. That gave astronomers a ruler.
+
+With it, Georges Lemaître in 1927 and Edwin Hubble in 1929 showed that the farther a galaxy is, the greater its redshift. The accepted explanation is not that galaxies are flying through space like sirens. Space itself is stretching, and the light is stretched on the way.
 - e.g. The Andromeda galaxy, our large neighbour, is blueshifted. Andromeda and our galaxy are falling towards each other faster than space stretches between them.
 - e.g. Light from the most distant galaxies seen so far set out as ultraviolet and visible light and arrives as infrared, stretched more than ten times.
 - **Astronomers describing a nearby galaxy:** For close galaxies, treating the redshift as an ordinary Doppler shift gives the right speed. It is a handy way to speak.
 - **Cosmologists, who study the universe as a whole:** For distant galaxies the Doppler picture breaks down. The galaxy is not moving through its own bit of space. The light's wavelength has grown because all of space has grown while the light was travelling.
-### What is space? Science measures how distances grow and cannot yet say what space is · *idea*
-The word space has been used in the last card. We use it for the room that things move through, and for the distances between them. Astronomers measure very exactly how those distances grow. But science has no final answer to what space is. Is it a real something that can stretch, or only a way of counting how far apart things are? Confusion here is how science grows. What do you think a stretching space would be, and what would you test?
+### What is space? · *idea*
+**In short:** Science measures how space grows but cannot yet say what space is.
+
+The last card used the word space. We use it for the room that things move through, and for the distances between them.
+
+Astronomers measure very exactly how those distances grow. But science has no final answer to what space is. Is it a real something that can stretch, or only a way of counting how far apart things are?
+
+Confusion here is how science grows. What do you think a stretching space would be, and what would you test?
 - e.g. Draw two dots on a stretchy cloth and pull the cloth. The dots move apart, and the cloth between them is the space you can see.
 - e.g. Nobody can touch, weigh or bottle the space between two galaxies, yet its growth can be measured from the shift of light.
 - **Many physicists, following Albert Einstein's theory of gravity:** Space and time together make something that can bend and stretch. The stretching of space between galaxies fits the measured redshifts. What this something is made of is not known.
 - **Gottfried Leibniz, a German thinker writing in the early 1700s:** Space is not a thing at all. It is only the way we describe how far apart things are, and without things there would be no space.
-### How fast is the universe expanding? Two careful ways of measuring disagree · *debated*
-The redshift of each galaxy can be measured very exactly. The hard part is the distance. One group of methods builds a ladder outward from nearby stars, using stars of known brightness and exploding stars. These give an expansion rate of about 73 in the units astronomers use. A second method starts from the oldest light in the universe and uses the standard theory to work out what the rate should be today. That gives about 67. Each number is claimed to be good to within one or two units. They ought to agree and they do not. The gap is called the Hubble tension. Either one of the measurements has a hidden error, or something is missing from the theory.
+### The Hubble tension · *debated*
+**In short:** Two careful ways of measuring how fast the universe expands do not agree.
+
+Back to the stretching of space: how fast is it happening? The redshift of each galaxy can be measured very exactly. The hard part is the distance.
+
+One group of methods builds a ladder outward from nearby stars, using stars of known brightness and exploding stars. These give an expansion rate of about 73 in the units astronomers use.
+
+A second method starts from the oldest light in the universe and uses the standard theory to work out what the rate should be today. That gives about 67. Each number is claimed to be good to within one or two units.
+
+They ought to agree and they do not. The gap is called the Hubble tension. Either one of the measurements has a hidden error, or something is missing from the theory.
 - e.g. The unit is kilometres per second for each megaparsec of distance. A megaparsec is about 3.26 million light years.
 - e.g. A number of 70 means a galaxy 100 megaparsecs away moves off at about 7,000 kilometres per second.
 - **Adam Riess and his team, measuring with stars and exploding stars:** They have checked their ladder of distances many times, including with the James Webb Space Telescope, and keep getting about 73. They think the gap is real and points to new physics.
 - **Wendy Freedman and her team:** Using different kinds of star as rulers, they have found values nearer 70, between the two camps. Freedman has argued that hidden errors in the distance ladder may still explain part of the gap.
 - **Cosmologists working from the oldest light, measured by the Planck satellite:** Their value of about 67 rests on the standard theory of the universe. If the tension is real, something must be added to that theory, such as an unknown form of energy in the early universe.
-### Radar reads speed by bouncing radio waves off a moving thing · *defined*
+### Radar and speed guns · *defined*
+**In short:** Radar reads speed by bouncing radio waves off a moving thing.
+
 **Definition:** A Doppler radar sends out radio waves of a known frequency and measures the frequency of the echo. The change in frequency gives the speed of the thing that reflected the waves, towards or away from the radar.
 
-You do not need the moving thing to make waves of its own. Send waves at it and listen to the echo. A ball coming towards the radar meets the waves more often than a still ball would. Then the ball sends them back as a moving source, crowded again. So the echo is shifted twice. The speed gun behind the bowler's arm at a cricket match works this way, and so do the speed guns used by traffic police. The change is less than one part in a million, but electronics can measure it easily. A weather radar does the same with raindrops. The radar shows where rain is falling and how fast the wind is carrying the drops towards or away from the dish.
+Now turn the effect into a tool. You do not need the moving thing to make waves of its own. Send waves at it and listen to the echo. A machine that does this is a radar.
+
+A ball coming towards the radar meets the waves more often than a still ball would. Then the ball sends them back as a moving source, crowded again. So the echo is shifted twice.
+
+The speed gun behind the bowler's arm at a cricket match works this way, and so do the speed guns used by traffic police. The change is less than one part in a million, but electronics can measure it easily.
+- e.g. A Doppler radar measures only motion towards or away from itself. A ball moving straight across the beam shows no shift.
+### Weather radar · *defined*
+**In short:** A weather radar uses echoes from raindrops to show where rain falls and how the wind moves.
+
+**Definition:** A weather radar is a Doppler radar whose echoes come from raindrops. It shows where rain falls and how fast the wind moves the drops.
+
+Now use echoes from rain instead of from a ball. A weather radar sends its waves at raindrops and listens to what comes back.
+
+The radar shows where rain is falling and how fast the wind is carrying the drops towards or away from the dish.
 - e.g. The India Meteorological Department runs Doppler weather radars at many places, including Chennai, Kolkata and Visakhapatnam. Forecasters use them to follow cyclones coming in from the Bay of Bengal.
 - e.g. Inside a cyclone, rain on one side of the centre moves towards the radar and rain on the other side moves away. On the screen this shows as two patches of opposite colour side by side.
-- e.g. A Doppler radar measures only motion towards or away from itself. A ball moving straight across the beam shows no shift.
-### Doctors use the Doppler shift of ultrasound to hear blood moving · *defined*
+### Doppler ultrasound · *defined*
+**In short:** Doctors use the Doppler shift of ultrasound to hear blood moving.
+
 **Definition:** Ultrasound is sound with a frequency too high for people to hear, above about 20,000 hertz. A Doppler ultrasound scanner sends ultrasound into the body and measures the shift in the echoes from moving blood cells.
 
-Blood cells are small moving things, and they reflect sound. A scanner sends ultrasound of a few million waves a second through the skin. Echoes from still tissue come back unchanged. Echoes from red blood cells moving in a vessel come back slightly shifted. The shift is usually a few hundred or a few thousand hertz, which happens to fall in the range people hear. So the machine can simply play the shift through a speaker. The whooshing sound in a clinic is this difference. A doctor can tell how fast blood is flowing, which way, and where a vessel is narrowed. The same method lets a health worker hear the heartbeat of a baby before birth.
+Radar uses radio waves. The same trick works with sound inside the body. Blood cells are small moving things, and they reflect sound.
+
+A scanner sends ultrasound of a few million waves a second through the skin. Echoes from still tissue come back unchanged. Echoes from red blood cells moving in a vessel come back slightly shifted.
+
+The shift is usually a few hundred or a few thousand hertz, which happens to fall in the range people hear. So the machine can simply play the shift through a speaker. The whooshing sound in a clinic is this difference.
+
+A doctor can tell how fast blood is flowing, which way, and where a vessel is narrowed. The same method lets a health worker hear the heartbeat of a baby before birth.
 - e.g. On a colour scan, blood moving towards the probe is usually shown in red and blood moving away in blue. The colours show direction and have nothing to do with oxygen.
 - e.g. The Japanese physicist Shigeo Satomura is credited with the first medical use of Doppler ultrasound, in the 1950s.
-### Some bats lower their own voice as they fly, so that the echo comes back at the pitch they hear best · *defined*
+### Bats and the echo · *defined*
+**In short:** Some bats lower their call as they fly, so the echo returns at the pitch they hear best.
+
 **Definition:** Doppler shift compensation is the lowering of a flying bat's call so that the echo, raised by the bat's own motion, returns at a fixed pitch.
 
-Many bats find insects by calling and listening to the echoes. Horseshoe bats, who live across India, call on one long steady note far above human hearing. Their ears are tuned very sharply to one narrow band of pitch. Here is the difficulty. A flying bat is a moving source and a moving listener at once. So the echo from a wall or a leaf comes back higher than the call. The faster the bat flies, the further the echo would slide out of the band they hear best. The bats solve this themselves. As they speed up, they lower the pitch of their call by just the right amount. The echo then returns exactly on the best band. Against that steady background, the flutter of a moth's wings stands out as a quick wobble in pitch.
+Bats use echoes too. Many find insects by calling and listening to the echoes. Horseshoe bats, who live across India, call on one long steady note far above human hearing. Their ears are tuned very sharply to one narrow band of pitch.
+
+Here is the difficulty. A flying bat is a moving source and a moving listener at once. So the echo from a wall or a leaf comes back higher than the call. The faster the bat flies, the further the echo would slide out of the band they hear best.
+
+The bats solve this themselves. As they speed up, they lower the pitch of their call by just the right amount. The echo then returns exactly on the best band. Against that steady background, a moth's wing flutter stands out as a quick wobble in pitch.
 - e.g. The German biologist Hans-Ulrich Schnitzler reported this behaviour in horseshoe bats in 1968. It is called Doppler shift compensation.
 - e.g. Leaf-nosed bats, also found in India, do a similar thing.
 - e.g. A beating moth wing moves towards the bat and then away many times a second, so each beat puts a tiny Doppler flicker on the echo.
 - **Bat researchers:** They describe compensation as a feedback loop: the bat hears the echo, compares the pitch with the preferred one, and adjusts the next call. The loop works within a fraction of a second.
 - **Another way of saying the same thing:** The bat knows their own speed by ear and corrects for it in flight. A horseshoe bat was doing in the dark, long ago, what a radar engineer learnt to do in the 1900s. Some scientists prefer to avoid the word 'knows' for an animal. The behaviour is the same whichever word is used.
-### Space agencies track a spacecraft's speed by the Doppler shift of its radio signal · *defined*
+### Tracking spacecraft · *defined*
+**In short:** Space agencies find a spacecraft's speed from the Doppler shift of its radio signal.
+
 **Definition:** Doppler tracking is finding the speed of a spacecraft towards or away from the Earth from the shift in the frequency of its radio signal.
 
-A spacecraft millions of kilometres away cannot be seen. Its radio signal can be heard. Ground stations know the exact frequency the spacecraft transmits. If the signal arrives a little low, the spacecraft is moving away. If a little high, it is coming closer. The method can detect changes in speed of less than a millimetre per second. Every space agency uses it, including the Indian Space Research Organisation, which tracks its deep-space missions from large dish antennas at Byalalu near Bengaluru. The idea began with the first satellite. In 1957 two American scientists, William Guier and George Weiffenbach, listened to the beeps of the Soviet satellite Sputnik. From the Doppler shift alone, they worked out its whole orbit.
+Radio waves cross space, so the same trick can follow a spacecraft. A spacecraft millions of kilometres away cannot be seen. Its radio signal can be heard. Ground stations know the exact frequency the spacecraft transmits. If the signal arrives a little low, the spacecraft is moving away. If a little high, it is coming closer.
+
+The method can detect changes in speed of less than a millimetre per second. Every space agency uses it, including the Indian Space Research Organisation, which tracks its deep-space missions from large dish antennas at Byalalu near Bengaluru.
+
+The idea began with the first satellite. In 1957 two American scientists, William Guier and George Weiffenbach, listened to the beeps of the Soviet satellite Sputnik. From the Doppler shift alone, they worked out its whole orbit.
 - e.g. The Chandrayaan-3 lander, which reached the Moon in 2023, carried an instrument called a laser Doppler velocimeter. It bounced laser light off the ground below to measure the lander's speed during the descent.
 - e.g. Turning Guier and Weiffenbach's idea around gave the first satellite navigation system: if you know the satellite's orbit, its Doppler shift tells you where you are.
-### As a source nears the speed of sound, the waves in front pile up, and engineers count speed in Mach numbers · *defined*
+### Waves piling up · *defined*
+**In short:** As a source nears the speed of sound, the waves in front of it pile up.
+
+**Definition:** When a source moves at exactly the speed of sound, it keeps up with its own waves. Every squeeze it makes sits on top of the one before, right at its nose.
+
+Now go back to the crowding of waves in front of a moving source. At 20 metres per second the waves in front were 2 centimetres closer than normal. At 170 metres per second, half the speed of sound, they are at half their normal spacing.
+
+Keep speeding up. As the source climbs towards 343 metres per second, the spacing in front shrinks towards nothing. At that speed there is no gap left: each new squeeze lands right on the one before.
+- e.g. Tap ripples in shallow water and move your finger at exactly the speed the ripples travel. The rings all touch at the front.
+### Mach number · *defined*
+**In short:** The Mach number is a speed counted in speeds of sound.
+
 **Definition:** The Mach number of a moving thing is its speed divided by the speed of sound in the air around it. Mach 1 is exactly the speed of sound. A speed above Mach 1 is called supersonic.
 
-Go back to the crowding of waves in front of a moving source. At 20 metres per second the waves in front were 2 centimetres closer than normal. At 170 metres per second, half the speed of sound, they are at half their normal spacing. As the source's speed climbs towards 343 metres per second, the spacing in front shrinks towards nothing. At exactly the speed of sound, the source keeps up with its own waves. Every squeeze it makes sits on top of the one before, right at its nose. Aircraft engineers measure speed against the speed of sound for this reason. The air high up is very cold, so sound is slower there. At 11 kilometres up, Mach 1 is only about 1,060 kilometres per hour.
+We need a simple way to say how close a speed is to the speed of sound. Engineers divide the speed of the moving thing by the speed of sound in the air around it. A jet at 170 metres per second, where sound goes at 343, is at about Mach 0.5.
+
+Aircraft engineers measure speed this way for a good reason. The air high up is very cold, so sound is slower there. At 11 kilometres up, Mach 1 is only about 1,060 kilometres per hour.
+
+So Mach numbers stay useful at every height.
 - e.g. A passenger jet cruises at about Mach 0.8, a little below the speed of sound.
 - e.g. The number is named after the Austrian physicist Ernst Mach, who with Peter Salcher photographed the waves around a flying bullet in 1887.
-- e.g. Tap ripples in shallow water and move your finger at exactly the speed the ripples travel. The rings all touch at the front.
-### Faster than sound, the waves cannot get ahead, and they overlap along a cone · *defined*
+### Shock wave and Mach cone · *defined*
+**In short:** Faster than sound, the waves cannot get ahead, and they overlap along a cone.
+
 **Definition:** A shock wave is a very thin surface across which the pressure of the air jumps suddenly. A source moving faster than sound drags a cone-shaped shock wave behind it, called a Mach cone.
 
-Now let the source go faster than its own sound. Each squeeze still spreads out as a growing ball. But the source has already left the ball behind before the ball has grown far. Draw the balls made at one moment, two moments and three moments ago. They are of different sizes, and their edges all touch along two straight lines sloping back from the source. In three dimensions that shape is a cone, with the source at the tip. Along the cone, the edges of countless squeezes lie on top of each other and add up. The result is a sudden step in pressure. Ahead of the cone the air has no warning that anything is coming. The faster the source, the narrower the cone.
+Now let the source go faster than its own sound. Each squeeze still spreads out as a growing ball. But the source has already left the ball behind before the ball has grown far.
+
+Draw the balls made at one moment, two moments and three moments ago. They are of different sizes, and their edges all touch along two straight lines sloping back from the source. In three dimensions that shape is a cone, with the source at the tip.
+
+Along the cone, the edges of countless squeezes lie on top of each other and add up. The result is a sudden step in pressure. Ahead of the cone the air has no warning that anything is coming. The faster the source, the narrower the cone.
 - e.g. At Mach 2, each side of the cone makes an angle of 30 degrees with the line of flight.
 - e.g. A boat moving faster than water waves makes the same shape on the surface: a V-shaped wake.
 - e.g. Move your finger through shallow water faster than the ripples travel and a V appears, with the finger at the point.
-### A sonic boom is the cone sweeping past you, and it follows the plane for the whole supersonic flight · *defined*
+### Sonic boom · *defined*
+**In short:** A sonic boom is the cone sweeping past you, all along the flight.
+
 **Definition:** A sonic boom is the sound heard when the shock waves from a supersonic object pass a listener. It is heard along the whole path of the flight, not only at the place where the plane first went faster than sound.
 
-Many people think a plane makes one loud bang at the moment of 'breaking the sound barrier' and then flies on quietly. That is not so. The cone exists for as long as the plane is supersonic, and the plane drags it across the land like the wake behind a boat. Each person on the ground hears a boom at the moment the cone's edge reaches them. People further along the route hear theirs later. The strip of ground swept by the cone is called the boom carpet, and under a high-flying jet it can be tens of kilometres wide. The pilot hears no boom at all, because the pilot travels at the tip of the cone.
+Next, what does a person on the ground hear? Many people think a plane makes one loud bang the moment it goes faster than sound, and then flies on quietly. That is not so.
+
+The cone exists for as long as the plane is supersonic, and the plane drags it across the land like the wake behind a boat. Each person on the ground hears a boom at the moment the cone's edge reaches them. People further along the route hear theirs later.
+
+The strip of ground swept by the cone is called the boom carpet, and under a high-flying jet it can be tens of kilometres wide. The pilot hears no boom at all, because the pilot travels at the tip of the cone.
 - e.g. The pressure step in a typical boom from a high jet is only about one part in a thousand of ordinary air pressure. Because it arrives all at once, it can still rattle windows.
 - e.g. A boom is often heard as a double thump. One shock wave comes from the nose and one from the tail, a fraction of a second apart.
 - e.g. Very loud sounds can harm hearing. The lesson on noise and our ears explains how to protect them.
-### A supersonic thing arrives before its own sound · *defined*
+### Arriving before its sound · *defined*
+**In short:** A supersonic thing arrives before its own sound.
+
 **Definition:** Because the sound of a supersonic object is confined inside the cone behind the object, a listener hears nothing until after the object has passed.
 
-Stand under the path of a supersonic jet and you would see it pass overhead in complete silence. The sound it made on the way to you is still behind it, inside the cone. Only after the jet has gone by does the edge of the cone reach you. Then the boom comes, followed by the ordinary roar of the engines. The same is true of anything faster than sound. A rifle bullet passes before the crack is heard. The tip of a long whip, in the hands of a skilled performer, can briefly travel faster than sound. The crack of the whip is a small sonic boom. A large meteor entering the air is far faster than sound and can send a strong shock wave to the ground.
+The cone has a strange result. Stand under the path of a supersonic jet and you would see it pass overhead in complete silence. The sound it made on the way to you is still behind it, inside the cone.
+
+Only after the jet has gone by does the edge of the cone reach you. Then the boom comes, followed by the ordinary roar of the engines.
+
+The same is true of anything faster than sound. A rifle bullet passes before the crack is heard. The tip of a long whip, in the hands of a skilled performer, can briefly travel faster than sound. The crack of the whip is a small sonic boom. A large meteor entering the air is far faster than sound and can send a strong shock wave to the ground.
 - e.g. In 2013 a meteor broke up high over Chelyabinsk in Russia. People saw the bright streak and went to their windows. The shock wave arrived a minute or more later and broke a great deal of glass.
 - e.g. A cricket ball at 150 kilometres per hour is nowhere near the speed of sound, which is about 1,235.
 - e.g. Rockets launched from Sriharikota pass the speed of sound within about a minute of lift-off.
-### The 'sound barrier' was never a wall · *defined*
+### The sound barrier · *defined*
+**In short:** The 'sound barrier' was never a wall.
+
 **Definition:** The sound barrier is a name from the 1940s. It meant the sharp rise in air resistance, and the loss of control, that aircraft met as they neared the speed of sound.
 
-In the 1940s, fast propeller planes that dived close to the speed of sound shook violently, and some broke up. Shock waves were forming on their wings and upsetting the flow of air. Newspapers began to write of a 'sound barrier', and some engineers wondered if a piloted plane could ever pass it. Others pointed out that bullets had been doing so for a long time. The answer was to shape aircraft differently: thin wings, a pointed nose and a tail that could be moved as one piece. In October 1947 the American pilot Chuck Yeager flew the rocket-powered Bell X-1 past Mach 1. In 1953 Jacqueline Cochran became the first woman to do so. There was no wall, only a design problem.
+Now we can see where the old phrase 'sound barrier' came from. In the 1940s, fast propeller planes that dived close to the speed of sound shook violently, and some broke up. Shock waves were forming on their wings and upsetting the flow of air.
+
+Newspapers began to write of a 'sound barrier', and some engineers wondered if a piloted plane could ever pass it. Others pointed out that bullets had been doing so for a long time.
+
+The answer was to shape aircraft differently: thin wings, a pointed nose and a tail that could be moved as one piece. In October 1947 the American pilot Chuck Yeager flew the rocket-powered Bell X-1 past Mach 1. In 1953 Jacqueline Cochran became the first woman to do so. There was no wall, only a design problem.
 - e.g. Photographs sometimes show a white cloud shaped like a cone around a fast jet. This is water vapour turning to mist where the air pressure drops suddenly. It can appear below the speed of sound and is not the shock wave itself.
 - e.g. Fighter aircraft built in India, such as the Tejas, fly faster than sound.
-### Who has to hear the boom? Rules, complaints and quieter designs · *defined*
+### Who hears the boom? · *defined*
+**In short:** Who gains and who pays when something flies faster than sound?
+
 **Definition:** Many countries restrict supersonic flight by civil aircraft over land, because the sonic boom reaches everyone under the flight path.
 
-A person who flies supersonic gains time. Everyone under the boom carpet gets the noise and gains nothing. That is why many countries do not allow civil aircraft to fly supersonic over land. The Concorde was a passenger jet that flew at about Mach 2 from 1976 to 2003. Over land it kept below the speed of sound, and it went supersonic only out over the ocean. Military jets are usually told to go supersonic only at great height or over the sea. Engineers are now working on the shape of the boom itself. A long, slender nose can spread the shock waves out so they do not merge into one sharp step. NASA's X-59 research aircraft, which first flew in 2025, is built to test if the boom can be reduced to a soft thump.
+A person who flies supersonic gains time. Everyone under the boom carpet gets the noise and gains nothing. That is why many countries do not allow civil aircraft to fly supersonic over land.
+
+The Concorde was a passenger jet that flew at about Mach 2 from 1976 to 2003. Over land it kept below the speed of sound, and it went supersonic only out over the ocean. Military jets are usually told to go supersonic only at great height or over the sea.
+
+Engineers are now working on the shape of the boom itself. A long, slender nose can spread the shock waves out so they do not merge into one sharp step. NASA's X-59 research aircraft, which first flew in 2025, is built to test if the boom can be reduced to a soft thump.
 - e.g. In May 2020 a loud boom startled people across Bengaluru. The defence authorities said afterwards that it came from a test aircraft on a routine supersonic flight.
 - e.g. Sudden loud noise disturbs birds and other animals as well as people, and they have no way of knowing what it is.
 - **Companies building new supersonic passenger aircraft:** If the boom can be made no louder than a car door closing, they say the ban over land has no reason to continue. Long journeys could then take half the time.
 - **Community noise groups and many environmental scientists:** They point out that even a soft thump would be heard by millions of people many times a day. Supersonic aircraft also burn much more fuel for each passenger.
-### The same cone appears whenever anything outruns the waves it makes, even with light in water · *defined*
+### Cherenkov light · *defined*
+**In short:** The same cone appears whenever anything outruns its waves, even light in water.
+
 **Definition:** Whenever a source moves through a material faster than waves travel in that material, the waves overlap along a cone or a V behind the source.
 
-The cone is not special to sound. It appears whenever a source moves faster than the waves it makes. A boat's V-shaped wake is one case. Light gives another. Nothing can travel faster than light does in empty space. But light slows down inside water, to about three-quarters of its top speed. A fast particle with electric charge, shot out by a radioactive atom, can travel through water faster than light does there. The particle then drags a cone of light behind it, just as a jet drags a cone of sound. The light is a blue glow, named after the Soviet physicist Pavel Cherenkov, who studied it in 1934. It can be seen in the water of pool-type nuclear research reactors.
+We end with the cone in a surprising place. It is not special to sound, and a boat's V-shaped wake is one case. Light gives another. Nothing can travel faster than light does in empty space. But light slows down inside water, to about three-quarters of its top speed.
+
+A fast particle with electric charge, shot out by a radioactive atom, can travel through water faster than light does there. The particle then drags a cone of light behind it, just as a jet drags a cone of sound.
+
+The light is a blue glow, named after the Soviet physicist Pavel Cherenkov, who studied it in 1934. It can be seen in the water of pool-type nuclear research reactors. So the pattern that began with crowded waves ahead of a siren ends in a glowing pool.
 - e.g. India's first nuclear reactor, Apsara, which started in 1956 at Trombay near Mumbai, was of the pool type, with its core under several metres of water.
 - e.g. Observatories that study particles from space catch flashes of this light made high in the air. The gamma-ray telescopes at Hanle in Ladakh are an example.
 

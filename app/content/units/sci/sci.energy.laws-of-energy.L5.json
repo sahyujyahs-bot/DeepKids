@@ -23,13 +23,27 @@
  ],
  "explanations": [
   {
-   "concept": "The first law: energy changes form and moves about, and the total stays the same",
+   "term": "Energy and the joule",
+   "concept": "We count energy in joules. Lifting a lemon one metre takes about one joule.",
+   "status": "defined",
+   "definition": "Energy is counted in joules. One joule is about the energy needed to lift a lemon one metre.",
+   "description": "This lesson follows energy as it changes and moves about. To follow it, we first need a way to count it.\n\nPicture lifting a lemon from the floor up to a table one metre high. That small lift needs a small amount of energy.\n\nScientists count energy in a unit called the joule. A lemon lifted one metre is a good picture of one joule.\n\nBigger things hold many joules. Your own body gets its energy from food and passes most of it on as movement and heat. Next we use joules to add up energy before and after something happens.",
+   "examples": [
+    "A banana holds about 100 kilocalories of energy, which is about 4 lakh joules. Your body passes most of it on as movement and heat."
+   ],
+   "perspectives": [],
+   "one_view": "The joule is an agreed international unit, so there is one view to give.",
+   "art": "A lemon on the floor and the same lemon on a table one metre up, with an arrow marked 'about 1 joule'.",
+   "context": "This card gives the joule, the unit that every count in this lesson uses."
+  },
+  {
+   "term": "The first law",
+   "concept": "Energy is never made or lost. It changes form or moves, and the total stays the same.",
    "status": "defined",
    "definition": "The first law of thermodynamics says that energy is never made and never destroyed. It only changes form or moves from one place to another. Energy is measured in joules.",
-   "description": "Thermodynamics is the science of heat, work and energy. Its first law is about a total. Energy is counted in joules. One joule is about the energy needed to lift a lemon one metre. Whenever anything happens, add up the joules before and the joules after. The two totals are always equal. Take a petrol engine. Out of every 100 joules in the fuel it burns, about 25 to 30 become movement of the vehicle. The other 70 or so become heat in the engine and the exhaust. Nothing was lost. The count is 100 going in and 100 coming out.",
+   "description": "Now that we can count energy in joules, we can ask what happens to the count when something happens.\n\nThermodynamics is the science of heat, work and energy. Its first law is about a total. Add up the joules before anything happens, and add them up after. The two totals are always equal.\n\nTake a petrol engine. Out of every 100 joules in the fuel it burns, about 25 to 30 become movement of the vehicle. The other 70 or so become heat in the engine and the exhaust.\n\nNothing was lost. The count is 100 going in and 100 coming out. When energy seems to vanish, look for where it went.",
    "examples": [
     "A ball dropped on the floor bounces lower each time. The missing energy of movement is now a little heat in the ball and the floor, and a little sound.",
-    "A banana holds about 100 kilocalories of energy, which is about 4 lakh joules. Your body passes most of it on as movement and heat.",
     "A phone that feels hot after a long video call has turned some of its battery's energy into heat instead of light and sound."
    ],
    "perspectives": [],
@@ -38,10 +52,11 @@
    "context": "This card states the first law of energy and shows the count for a petrol engine."
   },
   {
-   "concept": "Heat is a form of energy: a falling weight can heat water",
+   "term": "Heat from work",
+   "concept": "Work can turn into heat. A falling weight can warm water.",
    "status": "defined",
    "definition": "Heat is energy on the move from a hotter thing to a colder one. A fixed amount of work always turns into the same amount of heat.",
-   "description": "For a long time heat was not counted as energy. In the 1840s James Joule, a brewer's son in Manchester, England, tested the idea. He hung a weight on a string. As the weight fell, the string turned a paddle inside a closed tub of water. The churning heated the water by a tiny amount. Joule measured it with very fine thermometers. The same fall always gave the same heating. Twice the fall gave twice the heating. So movement was turning into heat at a fixed rate. Heat had to be counted in the energy total. The unit of energy is named the joule after him.",
+   "description": "The first law says energy changes form. One change that people once doubted is movement turning into heat.\n\nFor a long time heat was not counted as energy. In the 1840s James Joule, a brewer's son in Manchester, England, tested the idea.\n\nPicture his tub. A weight hung on a string. As the weight fell, the string turned a paddle inside a closed tub of water. The churning heated the water by a tiny amount. Joule measured it with very fine thermometers.\n\nThe same fall always gave the same heating. Twice the fall gave twice the heating. So movement was turning into heat at a fixed rate. Heat had to be counted in the energy total. The unit of energy is named the joule after him.",
    "examples": [
     "Rub your palms together quickly for ten seconds. The work of your arms becomes heat in your skin.",
     "A cycle pump gets hot near the nozzle after many strokes, as the work of squeezing the air becomes heat.",
@@ -65,25 +80,40 @@
    "context": "This card shows how people learned that heat belongs in the energy count."
   },
   {
-   "concept": "Temperature tells how hard the particles are jiggling. Heat is the energy that moves between things",
+   "term": "Temperature",
+   "concept": "Temperature tells how hard the tiny particles in a thing are jiggling.",
    "status": "defined",
-   "definition": "Temperature measures the average energy of movement of a thing's particles. Heat is the energy that passes from one thing to another because their temperatures differ.",
-   "description": "Everything is made of tiny particles, called atoms and molecules, that never stop moving. In a hot thing they jiggle hard. In a cold thing they jiggle less. Temperature is a measure of how hard the particles jiggle on average. Heat is something else. Heat is the energy that passes from one thing to another because one is hotter. So a thing does not 'contain heat' the way a pot contains water. It has energy inside, and heat is the name for that energy while it crosses over. A bucket of bath water at 40 degrees Celsius has far more energy inside than a cup of tea at 90 degrees. The bucket has many more particles.",
+   "definition": "Temperature measures the average energy of movement of a thing's particles.",
+   "description": "Joule's water got warmer. What does it mean for water to be warmer? Look at what water is made of.\n\nEverything is made of tiny particles, called atoms and molecules, that never stop moving. In a hot thing they jiggle hard. In a cold thing they jiggle less.\n\nThe number we read on a thermometer follows the jiggling. A cup of tea at 90 degrees Celsius has its particles jiggling harder than a bucket of bath water at 40 degrees.\n\nTemperature says how hard the particles jiggle, but not how much energy a thing holds. The next card shows why.",
+   "examples": [
+    "The air in a room at 30 degrees Celsius has molecules moving at about 500 metres each second, faster than a jet plane. They bump into each other all the time."
+   ],
+   "perspectives": [],
+   "one_view": "The particle picture of temperature has been confirmed in many ways since about 1900, so there is one view to give.",
+   "art": "Two boxes of dots: one with dots moving fast with long motion lines marked 'hot', one with dots moving slowly with short lines marked 'cold'.",
+   "context": "This card says what temperature means in terms of moving particles."
+  },
+  {
+   "term": "Heat",
+   "concept": "Heat is energy on its way from a hotter thing to a colder one.",
+   "status": "defined",
+   "definition": "Heat is the energy that passes from one thing to another because their temperatures differ.",
+   "description": "Temperature tells how hard particles jiggle. Heat is a different thing, and people often mix the two up.\n\nHeat is not a stuff stored inside a thing. It is energy that crosses over from the hotter thing to the colder one. So a thing does not 'contain heat' the way a pot contains water. It has energy inside, and we call it heat only while it crosses over.\n\nNow compare. A bucket of bath water at 40 degrees Celsius has far more energy inside than a cup of tea at 90 degrees. The bucket has many more particles.\n\nSo a high temperature does not always mean a lot of energy. Count the particles too.",
    "examples": [
     "A spark from a sparkler is at a very high temperature. It holds so little energy that it does not burn your skin as a spoonful of hot water would.",
-    "The air in a room at 30 degrees Celsius has molecules moving at about 500 metres each second, faster than a jet plane. They bump into each other all the time.",
     "A large lake cools very slowly on a cold night, because so much energy is spread among so many particles."
    ],
    "perspectives": [],
    "one_view": "The particle picture of temperature has been confirmed in many ways since about 1900, so there is one view to give.",
    "art": "Two boxes of dots: one with dots moving fast with long motion lines marked 'hot', one with dots moving slowly with short lines marked 'cold'.",
-   "context": "This card says what temperature and heat each mean in terms of moving particles."
+   "context": "This card says what heat means, and how it differs from temperature."
   },
   {
-   "concept": "Things that touch end up at the same temperature: the 'zeroth' law",
+   "term": "Thermal equilibrium",
+   "concept": "Things that touch end up at the same temperature. A thermometer relies on this.",
    "status": "defined",
    "definition": "Two things left in contact reach the same temperature and then stay there. This state is called thermal equilibrium. The zeroth law adds that if two things are each at the same temperature as a third, they are at the same temperature as each other.",
-   "description": "Put a hot steel spoon in a tumbler of cold water. The spoon cools and the water heats up. After a while they are at the same temperature, and then nothing more changes. This is called thermal equilibrium. 'Thermal' means to do with heat, and 'equilibrium' means balance. It sounds too plain to be a law. But every thermometer depends on it. A thermometer shows only its own temperature. We trust it because it has come to the same temperature as the thing it touches. Physicists saw that the other laws rest on this one. By then the first, second and third laws had their names. So in the 1930s this one was named the zeroth law.",
+   "description": "Heat flows when two things are at different temperatures. Now ask where it stops.\n\nPut a hot steel spoon in a tumbler of cold water. The spoon cools and the water heats up. After a while they are at the same temperature, and then nothing more changes.\n\nWe call this thermal equilibrium. 'Thermal' means to do with heat, and 'equilibrium' means balance.\n\nIt sounds too plain to be a law. But every thermometer depends on it. A thermometer shows only its own temperature. We trust it because it has come to the same temperature as the thing it touches.\n\nPhysicists saw that the other laws rest on this one. Other laws of heat already had the names first, second and third. So in the 1930s this one was named the zeroth law.",
    "examples": [
     "A fever thermometer must stay under the tongue for a minute or so, because it needs time to reach the temperature of the mouth.",
     "Steel tumblers and wooden spoons left overnight in the same kitchen are at the same temperature by morning, though the steel feels colder to the hand.",
@@ -95,10 +125,11 @@
    "context": "This card gives the zeroth law, which is the reason a thermometer can be trusted."
   },
   {
-   "concept": "The second law: by itself, heat flows only from hot to cold",
+   "term": "The second law",
+   "concept": "The second law sets the direction of heat: on its own, it never climbs from cold to hot.",
    "status": "defined",
    "definition": "The second law of thermodynamics says that heat does not pass by itself from a colder thing to a hotter thing.",
-   "description": "The first law would allow a cup of cool tea to take energy from the room and get hot. The energy total would stay the same. But this never happens. Heat flows by itself only one way, from hot to cold. Rudolf Clausius, a German physicist, stated this in 1850 as a law of its own. The particles show how it happens. Where hot meets cold, hard-jiggling particles strike gentler ones. In most collisions the faster particle slows and the slower one speeds up. So the energy of movement gets shared out until both sides jiggle equally. The first law says how much energy there is. The second law says which way it will go.",
+   "description": "We have seen heat flow from hot to cold. The first law would allow the opposite, so something else must set the direction.\n\nThe first law would allow a cup of cool tea to take energy from the room and get hot. The energy total would stay the same. But this never happens. Heat flows by itself only one way, from hot to cold.\n\nRudolf Clausius, a German physicist, stated this in 1850 as a law of its own.\n\nThe particles show how it happens. Where hot meets cold, hard-jiggling particles strike gentler ones. In most collisions the faster particle slows and the slower one speeds up. So the energy of movement gets shared out until both sides jiggle equally.\n\nThe first law says how much energy there is. The second law says which way it will go.",
    "examples": [
     "An ice cube in your hand does not send 'cold' into the hand. Heat leaves your hand and enters the ice.",
     "A hot dosa tawa taken off the stove heats the air around it and cools, and never the other way round.",
@@ -110,10 +141,11 @@
    "context": "This card states the second law and shows the particle collisions behind it."
   },
   {
-   "concept": "There are far more mixed-up arrangements than neat ones, so shaking leads to a mix",
+   "term": "Counting the ways",
+   "concept": "There are far more mixed arrangements than neat ones, so shaking leads to a mix.",
    "status": "defined",
    "definition": "When things are free to rearrange at random, they are found most often in the kind of arrangement that can be made in the most ways.",
-   "description": "Lay 10 coins in a tray, all heads up. Shake the tray and look. You nearly always find a mix, such as 6 heads and 4 tails. Why does a shake not give all heads again? No rule forbids it. Count the ways. Each coin can land in 2 ways, so 10 coins can land in 1,024 different ways. Only 1 of those ways is all heads. But 252 of them are five heads and five tails, and hundreds more are close to that. A shake picks one way at random. A mix comes up because mixes are almost all there is. The coins do not prefer a mix. There are simply more mixes to land on.",
+   "description": "Why does heat spread out and never gather? The answer is counting, and coins show it best.\n\nLay 10 coins in a tray, all heads up. Shake the tray and look. You nearly always find a mix, such as 6 heads and 4 tails. Why does a shake not give all heads again? No rule forbids it.\n\nCount the ways. Each coin can land in 2 ways, so 10 coins can land in 1,024 different ways. Only 1 of those ways is all heads. But 252 of them are five heads and five tails, and hundreds more are close to that.\n\nA shake picks one way at random. A mix comes up because mixes are almost all there is. The coins do not prefer a mix. There are simply more mixes to land on.",
    "examples": [
     "Two coins give all heads about 1 time in 4. Ten coins give all heads about 1 time in 1,024. Twenty coins give all heads about 1 time in 10 lakh.",
     "A new pack of playing cards is in order. One good shuffle mixes it, and no amount of further shuffling is likely to sort it again.",
@@ -125,10 +157,11 @@
    "context": "This card uses coins to show why random shaking leads from a neat arrangement to a mixed one."
   },
   {
-   "concept": "Entropy is a number for how many ways the particles and their energy can be arranged",
+   "term": "Entropy",
+   "concept": "Entropy counts the ways energy can be arranged. Left alone, it goes up.",
    "status": "defined",
    "definition": "Entropy is a measure of the number of arrangements of particles and energy that all look the same from outside. The second law says the total entropy of a thing and its surroundings never goes down by itself.",
-   "description": "Hot tea in a cool room is like the tray with all heads up. The energy is gathered in one small place. There are few ways to arrange the particles' energy so that it all sits in the cup. There are enormously many more ways to share it among all the particles of the room. The particles jostle at random, like coins being shaken. So the energy ends up shared. Physicists have a number for the count of ways. It is called entropy. Rudolf Clausius invented the word in 1865. Ludwig Boltzmann, an Austrian physicist, showed in the 1870s that entropy counts arrangements. The second law can be said this way: left alone, entropy goes up.",
+   "description": "Go back to the hot tea. It is like the tray with all heads up.\n\nThe energy is gathered in one small place. There are few ways to arrange the particles' energy so that it all sits in the cup. There are enormously many more ways to share it among all the particles of the room. The particles jostle at random, like coins being shaken. So the energy ends up shared.\n\nPhysicists have a number for the count of ways. It is called entropy. Rudolf Clausius invented the word in 1865. Ludwig Boltzmann, an Austrian physicist, showed in the 1870s that entropy counts arrangements.\n\nNow the second law can be said another way: left alone, entropy goes up.",
    "examples": [
     "A tumbler of water holds millions of billions of billions of molecules, so the number of ways to share energy among them is beyond imagining.",
     "A hot cup in a cool room is a low-entropy state. The same cup and room at one temperature is a high-entropy state with the same total energy.",
@@ -152,10 +185,11 @@
    "context": "This card names entropy and explains it as a count of arrangements."
   },
   {
-   "concept": "'Spreading out' and 'disorder' are helpful pictures of entropy, and both have limits",
+   "term": "Disorder and spreading out",
+   "concept": "'Disorder' and 'spreading out' help, but do not judge entropy by how tidy things look.",
    "status": "defined",
    "definition": "Entropy is exactly a count of arrangements. 'Disorder' and 'spreading out' are everyday pictures of it that work in many cases and mislead in some.",
-   "description": "Books often say entropy is disorder, or that it is energy spreading out. These pictures help, and they are simplifications. Shake oil and water together and leave them. They separate into two tidy layers by themselves. That looks like order growing. Yet the total entropy has gone up. The count of ways for all the water molecules and the heat is larger when the layers have formed. Salt water left to dry grows neat cubes of salt. Again the total goes up, because heat and water vapour have spread into the air. So do not judge entropy by how tidy something looks. The real meaning is the count of ways, taken over everything involved.",
+   "description": "We have said entropy counts ways. Books often say it is disorder, or that it is energy spreading out. These pictures help, and they are simplifications.\n\nTry oil and water. Shake them together and leave them. They separate into two tidy layers by themselves. That looks like order growing. Yet the total entropy has gone up. The count of ways for all the water molecules and the heat is larger when the layers have formed.\n\nSalt water left to dry grows neat cubes of salt. Again the total goes up, because heat and water vapour have spread into the air.\n\nSo do not judge entropy by how tidy something looks. The real meaning is the count of ways, taken over everything involved.",
    "examples": [
     "Frost makes orderly feathery patterns on a cold window, while the heat given out by the freezing water spreads into the air.",
     "A messy desk and a tidy desk have almost the same entropy. Entropy is about arrangements of atoms and energy, and not about where the pencils are.",
@@ -179,10 +213,11 @@
    "context": "This card says plainly where the pictures of 'disorder' and 'spreading out' are simplifications."
   },
   {
-   "concept": "The second law is a law of chance: 'never' means 'so unlikely that you will not see it'",
+   "term": "The second law and chance",
+   "concept": "'Never' means so unlikely that you will not see it.",
    "status": "defined",
    "definition": "The second law holds because orderly arrangements are very rare among all the possible ones. With large numbers of particles, a fall in entropy is not impossible. It is too unlikely ever to be seen.",
-   "description": "The second law differs from the first. The first law has no exceptions at all. The second law is about what is likely. With 2 coins, a shake gives all heads quite often. With 100 coins, the chance is about 1 in a number with 30 zeros. You could shake once a second for the whole age of the universe and not expect to see it. A cup of tea has vastly more particles than 100. So the chance of the tea heating up by itself is not zero, but it is unimaginably small. For big things, 'never' is the honest word. For a handful of molecules, entropy does go down now and then, for a moment.",
+   "description": "Counting ways also tells us how firm the second law is.\n\nThe first law has no exceptions at all. The second law is about what is likely.\n\nTake coins again. With 2 coins, a shake gives all heads quite often. With 100 coins, the chance is about 1 in a number with 30 zeros. You could shake once a second for the whole age of the universe and not expect to see it.\n\nA cup of tea has vastly more particles than 100. So the chance of the tea heating up by itself is not zero, but it is unimaginably small.\n\nFor big things, 'never' is the honest word. For a handful of molecules, entropy does go down now and then, for a moment.",
    "examples": [
     "All the air in your room could, by chance, collect in one corner. The chance is so small that it would not be expected even once in many lifetimes of the universe.",
     "Under a microscope, a grain of pollen in water is seen to jiggle about. Now and then it is kicked by the water molecules in a way that briefly gathers energy instead of spreading it.",
@@ -195,10 +230,11 @@
    "context": "This card shows that the second law rests on chance, and why it is still safe to rely on for anything large."
   },
   {
-   "concept": "An engine needs a hot place and a cold place, and must always throw some heat away",
+   "term": "Heat engines",
+   "concept": "An engine needs a hot place and a cold place, and must throw some heat away.",
    "status": "defined",
    "definition": "A heat engine turns heat into work by letting heat flow from a hot place to a cold place. Only part of the heat can become work. The rest must pass to the cold place.",
-   "description": "A heat engine is a machine that turns heat into movement. Steam engines, car engines and power station turbines are heat engines. In 1824 a young French engineer, Sadi Carnot, worked out what they share. An engine takes heat from something hot, turns part of it into work, and gives the rest to something cold. It cannot turn all the heat into work. The cold place is needed, just as a water wheel needs a lower place for the water to fall to. The hotter the hot side and the colder the cold side, the bigger the share that can become work. No cleverness can beat this limit, because it comes from the second law.",
+   "description": "The second law has a big use: it limits every engine.\n\nSteam engines, car engines and power station turbines all turn heat into movement. We call such a machine a heat engine.\n\nIn 1824 a young French engineer, Sadi Carnot, worked out what they share. An engine takes heat from something hot, turns part of it into work, and gives the rest to something cold. It cannot turn all the heat into work.\n\nThe cold place is needed, just as a water wheel needs a lower place for the water to fall to. The hotter the hot side and the colder the cold side, the bigger the share that can become work.\n\nNo cleverness can beat this limit, because it comes from the second law.",
    "examples": [
     "A power station makes steam at about 550 degrees Celsius, and cools it with water at about 30. Even a perfect station could turn at most about 63 parts out of every 100 of its heat into work. Real ones manage 35 to 40.",
     "A car's radiator and exhaust are not design faults. They are the cold side that every heat engine must have.",
@@ -210,10 +246,11 @@
    "context": "This card explains why every engine wastes some heat, however well it is built."
   },
   {
-   "concept": "Energy that has spread out is all still there, but it can do less",
+   "term": "Useful energy",
+   "concept": "Energy that has spread out is all still there, but it can do less.",
    "status": "defined",
    "definition": "Energy gathered at a high temperature, or stored in fuel, food or a raised weight, can be made to do work. The same energy spread out as lukewarm heat can do very little.",
-   "description": "If energy is never destroyed, why are we told to save it? Because energy comes in useful and less useful states. The energy in a litre of petrol is gathered tightly. It can drive a car for many kilometres. After the drive, exactly the same number of joules exists as slightly warmer air, road and brakes. No energy is missing. But nobody can gather that thin heat and drive home on it. What we use up is the gathered state, and not the energy. The entropy has gone up. So 'saving energy' really means not spreading out gathered energy sooner than we must.",
+   "description": "The first law says energy is never destroyed. So why are we told to save it? Because energy comes in useful and less useful states.\n\nThe energy in a litre of petrol is gathered tightly. It can drive a car for many kilometres.\n\nAfter the drive, exactly the same number of joules exists as slightly warmer air, road and brakes. No energy is missing. But nobody can gather that thin heat and drive home on it.\n\nWhat we use up is the gathered state, and not the energy. The entropy has gone up. So 'saving energy' really means not spreading out gathered energy sooner than we must.",
    "examples": [
     "The Indian Ocean holds an enormous amount of heat energy, yet a ship cannot run on it. There is no place much colder nearby for the heat to flow to.",
     "A charged phone battery and a flat one that is slightly warm may hold nearly the same energy, but only the first can light the screen.",
@@ -225,10 +262,11 @@
    "context": "This card answers a fair question: if energy is conserved, what do we use up?"
   },
   {
-   "concept": "A fridge moves heat from a cold place to a hotter place, and pays for it with work",
+   "term": "The fridge",
+   "concept": "A fridge moves heat from cold to hot, and pays for it with work.",
    "status": "defined",
    "definition": "A refrigerator uses work to carry heat out of its cold inside and release it, together with the work, into the room.",
-   "description": "A fridge seems to break the second law. Heat goes from the cold inside to the warmer kitchen. But the law says heat does not do this by itself. A fridge has help. A motor pumps a special fluid round a loop of pipes. Inside the fridge the fluid turns to gas, and to do so it takes in heat from the food. At the back, the motor squeezes the gas until it is hotter than the kitchen air. Now heat flows out of the pipes into the room, from hot to cold as usual. The room receives the heat taken from the food and also the motor's work. An air conditioner does the same for a whole room.",
+   "description": "We said heat does not go from cold to hot by itself. A fridge seems to break that rule.\n\nHeat goes from the cold inside to the warmer kitchen. But the law says heat does not do this by itself. A fridge has help.\n\nA motor pumps a special fluid round a loop of pipes. Inside the fridge the fluid turns to gas, and to do so it takes in heat from the food. At the back, the motor squeezes the gas until it is hotter than the kitchen air.\n\nNow heat flows out of the pipes into the room, from hot to cold as usual. The room receives the heat taken from the food and also the motor's work.\n\nAn air conditioner does the same for a whole room.",
    "examples": [
     "The grille or the side panels of a fridge feel hot when the motor has been running.",
     "A fridge left running with its door open in a closed room makes the room hotter. All the motor's work ends up as heat in the room.",
@@ -240,10 +278,11 @@
    "context": "This card shows how a fridge makes its inside cold without breaking the second law."
   },
   {
-   "concept": "A clay pot cools water with no electricity, because the fastest water particles leave",
+   "term": "Evaporative cooling",
+   "concept": "A clay pot cools water with no electricity, because the fastest water particles leave.",
    "status": "defined",
    "definition": "Evaporative cooling happens when the fastest molecules in a liquid escape as vapour. The liquid left behind has less energy, so it is colder.",
-   "description": "Water kept in an unglazed clay pot is cooler than the air around it. How, with no motor? Baked clay is full of tiny holes. A little water seeps through to the outside of the pot and wets it. There the water evaporates, which means it turns into vapour and drifts off. The molecules that escape are the fastest ones. They carry their energy away with them. The water left behind has less energy for each molecule, so it is colder. No law is broken. Heat has left with the vapour, and the total entropy has gone up. On a dry, hot day a pot can cool water by several degrees. On a damp day it works poorly.",
+   "description": "A fridge cools with a motor. Here is cooling with no motor at all.\n\nWater kept in an unglazed clay pot is cooler than the air around it. Baked clay is full of tiny holes. A little water seeps through to the outside of the pot and wets it.\n\nThere the water evaporates, which means it turns into vapour and drifts off. The molecules that escape are the fastest ones. They carry their energy away with them. The water left behind has less energy for each molecule, so it is colder.\n\nNo law is broken. Heat has left with the vapour, and the total entropy has gone up.\n\nOn a dry, hot day a pot can cool water by several degrees. On a damp day it works poorly.",
    "examples": [
     "You feel a chill when you step out of a bath, as water evaporates from your skin.",
     "Sweat cools your body in the same way, and it works less well in the sticky air before the monsoon.",
@@ -255,10 +294,11 @@
    "context": "This card explains how a clay pot, used across India for thousands of years, cools water within the laws of energy."
   },
   {
-   "concept": "A machine that runs for ever by itself has been tried for about 900 years, and none has worked",
+   "term": "Perpetual motion",
+   "concept": "No machine has run for ever by itself, in about 900 years of trying.",
    "status": "defined",
    "definition": "A perpetual motion machine is a machine meant to keep running for ever with no supply of energy. A second kind is meant to turn evenly spread heat fully into work. The first kind would break the first law, and the second kind the second law.",
-   "description": "People have long dreamed of a wheel that turns for ever with nothing driving it. In about 1150 CE the Indian mathematician Bhaskara II described a wheel with curved spokes partly filled with mercury. He expected the wheel to stay heavier on one side and keep turning. A wheel like that does not keep turning. Hundreds of designs have followed, with weights, magnets and floats. Not one has worked. Some would need energy from nothing. Others would need all the thin heat of the air to turn into work. Could the laws be wrong? In science, one working machine would be enough to show it. After centuries of honest attempts, there is none.",
+   "description": "The laws we have met say what no machine can do. People have long tried to prove them wrong.\n\nPeople have long dreamed of a wheel that turns for ever with nothing driving it. In about 1150 CE the Indian mathematician Bhaskara II described a wheel with curved spokes partly filled with mercury. He expected the wheel to stay heavier on one side and keep turning.\n\nA wheel like that does not keep turning. Hundreds of designs have followed, with weights, magnets and floats. Not one has worked.\n\nSome would need energy from nothing. Others would need all the thin heat of the air to turn into work.\n\nCould the laws be wrong? In science, one working machine would be enough to show it. After centuries of honest attempts, there is none.",
    "examples": [
     "In 1775 the Royal Academy of Sciences in Paris announced that it would no longer examine machines claiming perpetual motion.",
     "A playground swing given one push and then left alone always comes to rest, as friction and air turn its energy of movement into spread-out heat.",
@@ -278,10 +318,28 @@
    "context": "This card tells why no machine can run for ever by itself, and treats the people who tried with fairness."
   },
   {
-   "concept": "Living beings stay ordered by taking in gathered energy and giving out spread-out heat",
+   "term": "Earth's energy balance",
+   "concept": "The Earth sends back as much energy as the Sun sends, but more spread out.",
+   "status": "defined",
+   "definition": "The Earth receives energy from the Sun as visible light. It sends nearly the same amount back to space as infrared heat rays, which carry the same energy in a more spread-out form.",
+   "description": "Now the biggest example of gathered energy spreading out: sunlight arriving on Earth.\n\nIf the Earth kept the Sun's energy, the ground would get hotter every day. Instead the Earth sends away almost exactly as much energy as arrives. So what does the Earth gain from the Sun?\n\nSunlight arrives as light from a very hot source. It comes in a small number of energetic packets. The Earth sends the energy out as invisible heat rays, called infrared, from a much cooler surface. The same energy now leaves in about twenty times as many weaker packets.\n\nIt is far more spread out. In between, that flow drives winds, rain, rivers, forests and every living being.",
+   "examples": [
+    "On a clear night in the Thar desert, the ground cools quickly as heat rays leave for the dark sky.",
+    "A cloudy night stays warmer, because clouds send some of those heat rays back down.",
+    "When gases such as carbon dioxide slow the escape of the heat rays, the Earth heats up until the outflow matches the inflow again.",
+    "Travellers' reports from about 250 years ago describe shallow clay pans of water set out in open fields in northern and eastern India. On clear still nights a thin layer of ice formed by morning, as the water lost heat to the dark sky."
+   ],
+   "perspectives": [],
+   "one_view": "Satellites measure the sunlight arriving and the heat rays leaving, so there is one view to give.",
+   "art": "The Earth with a few thick yellow arrows arriving from the Sun on one side and many thin red arrows leaving into dark space on the other.",
+   "context": "This card follows the energy of sunlight in and out of the Earth and shows what the Earth actually uses."
+  },
+  {
+   "term": "Life and entropy",
+   "concept": "Living beings stay ordered by taking in gathered energy and giving out heat.",
    "status": "defined",
    "definition": "A living being is an open system: energy and matter flow in and out. Living order is paid for by a larger rise in entropy in the surroundings, so the second law is kept.",
-   "description": "A seed grows into a tree with millions of ordered cells. A child grows too. Does life break the second law? It does not. The law says total entropy rises when you count everything involved. A living being is never alone in that count. A neem tree takes in sunlight, which is gathered energy. They use part of it to build leaves and wood. They pour the rest out as heat and water vapour. You take in food and give out heat with every breath. The order built inside is always smaller than the spreading-out caused outside. The same is true of the long history of life on Earth. Sunlight has paid for all of it.",
+   "description": "The flow of energy through the Earth is what living beings use. Does life break the second law? Look at a seed.\n\nA seed grows into a tree with millions of ordered cells. A child grows too. The law says total entropy rises when you count everything involved. A living being is never alone in that count.\n\nA neem tree takes in sunlight, which is gathered energy. They use part of it to build leaves and wood. They pour the rest out as heat and water vapour. You take in food and give out heat with every breath.\n\nThe order built inside is always smaller than the spreading-out caused outside. The same is true of the long history of life on Earth. Sunlight has paid for all of it.",
    "examples": [
     "A hen sitting on her eggs gives them heat for about three weeks, and the food she eats pays for it.",
     "Put your hand near your mouth and breathe out. The heat you feel is spread-out energy leaving a living body.",
@@ -305,10 +363,11 @@
    "context": "This card shows that living order and the second law fit together, because energy flows through every living being."
   },
   {
-   "concept": "The second law does not rule out evolution, because the Earth is an open system",
+   "term": "Evolution and entropy",
+   "concept": "The second law does not rule out evolution, because the Earth takes in sunlight.",
    "status": "defined",
    "definition": "Evolution is the slow change of living beings over many generations. It does not break the second law, because the Earth takes in gathered sunlight and sends out spread-out heat.",
-   "description": "People sometimes say that the second law makes evolution impossible, because evolution builds richer forms of life from simpler ones. The law does not say that. It says that total entropy rises when everything involved is counted. Order can grow in one place when energy flows through it, as in a tree, a fridge or a child. Every day the Earth takes in gathered sunlight and sends out spread-out heat. That flow pays for all the order that living beings have built over all the generations. Evolution is explained by living beings who differ from each other and by which of them leave young. The second law neither adds to that explanation nor takes away from it.",
+   "description": "Life builds order, and so does evolution. People sometimes say the second law makes evolution impossible.\n\nTheir reason is that evolution builds richer forms of life from simpler ones. The law does not say that. It says that total entropy rises when everything involved is counted.\n\nOrder can grow in one place when energy flows through it, as in a tree, a fridge or a child. Every day the Earth takes in gathered sunlight and sends out spread-out heat. That flow pays for all the order that living beings have built over all the generations.\n\nEvolution is explained by living beings who differ from each other and by which of them leave young. The second law neither adds to that explanation nor takes away from it.",
    "examples": [
     "A seed grows into a tree with millions of ordered cells, and nobody says that breaks the second law. The same sunlight pays for the slow growth of a lineage over generations.",
     "A fridge in a hot kitchen makes ordered ice cubes while the kitchen warms. The order is paid for by the larger spreading of heat."
@@ -319,41 +378,42 @@
    "context": "This card answers a common claim that the second law rules out evolution, and shows that it does not."
   },
   {
-   "concept": "The Earth gives back as much energy as the Sun sends, but more spread out",
+   "term": "Absolute zero",
+   "concept": "There is a coldest possible temperature: about minus 273 degrees Celsius.",
    "status": "defined",
-   "definition": "The Earth receives energy from the Sun as visible light. It sends nearly the same amount back to space as infrared heat rays, which carry the same energy in a more spread-out form.",
-   "description": "If the Earth kept the Sun's energy, the ground would get hotter every day. Instead the Earth sends away almost exactly as much energy as arrives. So what does the Earth gain from the Sun? Sunlight arrives as light from a very hot source. It comes in a small number of energetic packets. The Earth sends the energy out as invisible heat rays, called infrared, from a much cooler surface. The same energy now leaves in about twenty times as many weaker packets. It is far more spread out. The Earth takes in gathered energy and returns it in a spread-out form. In between, that flow drives winds, rain, rivers, forests and every living being.",
+   "definition": "Absolute zero is the lowest possible temperature, minus 273.15 degrees Celsius.",
+   "description": "Temperature is how hard particles jiggle. So ask how cold things can get.\n\nNobody knows of a limit to how hot a thing can be. But there is a limit to cold. Take energy away and the particles jiggle less. A point comes where no more energy can be taken out. That temperature is absolute zero.\n\nIt is minus 273.15 degrees Celsius.\n\nIn about 1700 the French scientist Guillaume Amontons noticed that trapped air pushes less as it cools, in a steady way. He reasoned that the push would vanish at some lowest temperature.",
    "examples": [
-    "On a clear night in the Thar desert, the ground cools quickly as heat rays leave for the dark sky.",
-    "A cloudy night stays warmer, because clouds send some of those heat rays back down.",
-    "When gases such as carbon dioxide slow the escape of the heat rays, the Earth heats up until the outflow matches the inflow again.",
-    "Travellers' reports from about 250 years ago describe shallow clay pans of water set out in open fields in northern and eastern India. On clear still nights a thin layer of ice formed by morning, as the water lost heat to the dark sky."
-   ],
-   "perspectives": [],
-   "one_view": "Satellites measure the sunlight arriving and the heat rays leaving, so there is one view to give.",
-   "art": "The Earth with a few thick yellow arrows arriving from the Sun on one side and many thin red arrows leaving into dark space on the other.",
-   "context": "This card follows the energy of sunlight in and out of the Earth and shows what the Earth actually uses."
-  },
-  {
-   "concept": "Absolute zero is the coldest possible temperature: about minus 273 degrees Celsius",
-   "status": "defined",
-   "definition": "Absolute zero is the lowest possible temperature, minus 273.15 degrees Celsius. The kelvin scale starts there, so absolute zero is 0 kelvin and ice melts at 273.15 kelvin.",
-   "description": "Nobody knows of a limit to how hot a thing can be. But there is a limit to cold. Temperature measures how hard particles jiggle. Take energy away and they jiggle less. A point comes where no more energy can be taken out. That temperature is absolute zero. It is minus 273.15 degrees Celsius. In about 1700 the French scientist Guillaume Amontons noticed that trapped air pushes less as it cools, in a steady way. He reasoned that the push would vanish at some lowest temperature. In 1848 William Thomson, later called Lord Kelvin, built a temperature scale that starts at this point. On the kelvin scale, a room at 27 degrees Celsius is at just over 300 kelvin.",
-   "examples": [
-    "The coldest air temperature recorded on Earth, in Antarctica, is about minus 89 degrees Celsius, which is close to 184 kelvin.",
-    "The space between the galaxies is at about 2.7 kelvin, or about minus 270 degrees Celsius.",
-    "Helium becomes liquid only at about 4 kelvin. Heike Kamerlingh Onnes first managed this in the Netherlands in 1908."
+    "The coldest air temperature recorded on Earth, in Antarctica, is about minus 89 degrees Celsius, still far above absolute zero.",
+    "The space between the galaxies is at about minus 270 degrees Celsius, only a few degrees above absolute zero."
    ],
    "perspectives": [],
    "one_view": "The value of absolute zero is measured and agreed across the world, so there is one view to give.",
-   "art": "A tall thermometer with two scales side by side, Celsius and kelvin, marked at boiling water, a room, melting ice, Antarctica's record and the bottom at 0 kelvin.",
-   "context": "This card gives absolute zero and the kelvin scale that starts from it."
+   "art": "A tall thermometer in degrees Celsius marked at boiling water, a room, melting ice, Antarctica's record and the very bottom at minus 273.15.",
+   "context": "This card gives absolute zero, the coldest possible temperature."
   },
   {
-   "concept": "The third law: you can come as close to absolute zero as you like, but never reach it",
+   "term": "The kelvin scale",
+   "concept": "The kelvin scale starts at absolute zero. Add 273 to a Celsius number to get kelvin.",
+   "status": "defined",
+   "definition": "The kelvin scale starts at absolute zero, so absolute zero is 0 kelvin and ice melts at 273.15 kelvin.",
+   "description": "Absolute zero is minus 273.15 degrees Celsius, an awkward place to start counting. A scale that begins at zero would be tidier.\n\nIn 1848 William Thomson, later called Lord Kelvin, built one. Its steps are the same size as Celsius degrees, but it starts at absolute zero. Its unit is the kelvin.\n\nTo change a Celsius number to kelvin, add 273.15. A room at 27 degrees Celsius is at just over 300 kelvin.\n\nScientists use kelvin for very cold things, where Celsius would give a long run of minus signs.",
+   "examples": [
+    "The Antarctic record of about minus 89 degrees Celsius is close to 184 kelvin.",
+    "The space between the galaxies is at about 2.7 kelvin.",
+    "Helium becomes liquid only at about 4 kelvin. Heike Kamerlingh Onnes first managed this in the Netherlands in 1908."
+   ],
+   "perspectives": [],
+   "one_view": "The kelvin is an agreed international scale, so there is one view to give.",
+   "art": "A tall thermometer with two scales side by side, Celsius and kelvin, marked at boiling water, a room, melting ice and the bottom at 0 kelvin.",
+   "context": "This card gives the kelvin scale that starts from absolute zero."
+  },
+  {
+   "term": "The third law",
+   "concept": "You can come as close to absolute zero as you like, but never reach it.",
    "status": "defined",
    "definition": "The third law of thermodynamics says that no process can cool anything to absolute zero in a limited number of steps.",
-   "description": "To cool a thing, you must make its heat flow to something colder still. Nothing is colder than absolute zero. So each cooling step can remove only a part of the energy that remains. Another step removes a part of what is left. The steps never end. Walther Nernst, a German chemist, stated this in the early 1900s. Laboratories have cooled small clouds of atoms to within a billionth of a degree of absolute zero. At such temperatures matter does strange things. Books often say that at absolute zero all motion stops. That is a simplification. Quantum physics says that particles keep a small leftover motion that can never be removed.",
+   "description": "We know the coldest temperature there is. Can anything be cooled all the way to it?\n\nTo cool a thing, you must make its heat flow to something colder still. Nothing is colder than absolute zero. So each cooling step can remove only a part of the energy that remains. Another step removes a part of what is left. The steps never end.\n\nWalther Nernst, a German chemist, stated this in the early 1900s. Laboratories have cooled small clouds of atoms to within a billionth of a degree of absolute zero. At such temperatures matter does strange things.\n\nBooks often say that at absolute zero all motion stops. That is a simplification. The physics of the very small, called quantum physics, says that particles keep a small leftover motion that can never be removed.",
    "examples": [
     "In 1924 Satyendra Nath Bose, then teaching in Dhaka, sent Albert Einstein a new way of counting particles of light. Einstein extended it and predicted that very cold atoms would merge into one shared state.",
     "In 1995 teams in the United States made this state, now called a Bose-Einstein condensate, by cooling atoms to less than a millionth of a kelvin.",
@@ -365,10 +425,11 @@
    "context": "This card gives the third law and corrects the common statement that all motion stops at absolute zero."
   },
   {
-   "concept": "Maxwell's demon: could a tiny gatekeeper sort fast particles from slow ones and beat the second law?",
+   "term": "Maxwell's demon",
+   "concept": "Could a tiny gatekeeper beat the second law? No, because handling information costs heat.",
    "status": "defined",
    "definition": "Maxwell's demon is an imagined tiny being who sorts fast and slow molecules through a door. It does not beat the second law. Handling the information about each molecule produces entropy itself.",
-   "description": "In 1867 James Clerk Maxwell imagined a challenge to the second law. Take a box of air with a wall down the middle and a tiny door. A tiny being watches the molecules. The being lets fast ones pass to the right and slow ones to the left. Soon the right side is hot and the left side is cold, with no work done. Heat has gone the wrong way. Physicists argued over this for more than a hundred years. The answer lies in the being's memory. To sort, the being must record what each molecule is doing. The record must later be wiped to make room. Wiping information always gives off heat. That heat is at least as much as the sorting gained.",
+   "description": "Now a famous puzzle that tests the second law.\n\nIn 1867 James Clerk Maxwell imagined a box of air with a wall down the middle and a tiny door. A tiny being watches the molecules. The being lets fast ones pass to the right and slow ones to the left.\n\nSoon the right side is hot and the left side is cold, with no work done. Heat has gone the wrong way. Physicists argued over this for more than a hundred years.\n\nThe answer lies in the being's memory. To sort, the being must record what each molecule is doing. The record must later be wiped to make room. Wiping information always gives off heat. That heat is at least as much as the sorting gained.",
    "examples": [
     "A computer chip gives off heat when it erases stored information, though today's chips give off far more than this smallest amount.",
     "Since about 2010, laboratories have built tiny working versions of the demon with single particles. In the results so far, the heat cost of handling the information has matched the gain."
@@ -391,10 +452,11 @@
    "context": "This card presents the most famous challenge to the second law and how it tied heat to information."
   },
   {
-   "concept": "Why does time seem to run one way? The second law is the main law that tells past from future",
+   "term": "The arrow of time",
+   "concept": "The second law is the main law that tells past from future.",
    "status": "idea",
    "definition": "The 'arrow of time' is the difference between past and future. In physics it is linked to the rise of entropy, and its final cause is not known.",
-   "description": "Film two carrom coins bouncing off each other and play the film backward. Nothing looks wrong. The laws for particles work equally well in both directions. Now film an egg breaking and play it backward. Everyone laughs. The main law that marks the difference is the second law. The future is the direction in which entropy is higher. But this leads to a harder question. Entropy can rise today only because it was lower yesterday, and lower still before that. So the universe must have started in a state of extremely low entropy. Why did it? Nobody knows. What do you think 'before' and 'after' would mean if nothing ever got mixed?",
+   "description": "The second law says which way heat goes. It also hints at something deeper: which way time goes.\n\nFilm two carrom coins bouncing off each other and play the film backward. Nothing looks wrong. The laws for particles work equally well in both directions. Now film an egg breaking and play it backward. Everyone laughs.\n\nThe main law that marks the difference is the second law. The future is the direction in which entropy is higher.\n\nBut this leads to a harder question. Entropy can rise today only because it was lower yesterday, and lower still before that. So the universe must have started in a state of extremely low entropy. Why did it? Nobody knows.\n\nWhat do you think 'before' and 'after' would mean if nothing ever got mixed?",
    "examples": [
     "You can remember yesterday and not tomorrow. Many physicists think that this too follows from entropy rising, though the link is not fully worked out.",
     "A film of the planets circling the Sun looks just as possible when run backward, because almost no energy is being spread out."
@@ -417,36 +479,11 @@
    "context": "This card connects the second law to the direction of time and says what is not known."
   },
   {
-   "concept": "What is energy, really? Science can count it but cannot say what it is",
-   "status": "idea",
-   "definition": "Energy is a number that physicists can calculate for any situation and that stays the same through every change. What that number is a measure of, at bottom, is not known.",
-   "description": "This whole lesson has counted energy. So what is energy? Here science has less to say than people expect. Energy is not a material. You cannot hold a piece of it. It is a number worked out from speeds, heights, temperatures and other measurements. The surprising fact is that this number never changes in total. The physicist Richard Feynman said plainly, in his Lectures on Physics, that nobody knows what energy is. The mathematician Emmy Noether found one deep clue. Energy is conserved because the laws of nature are the same from one moment to the next. That tells us why the count holds. It does not tell us what is being counted. What do you think it is?",
-   "examples": [
-    "Kinetic energy, heat, light and the energy stored in food are all worked out with different formulas. Yet they can all be added into one total.",
-    "Einstein showed in 1905 that mass itself is a very concentrated form of energy, so even a still stone holds an enormous amount."
-   ],
-   "perspectives": [
-    {
-     "who": "Richard Feynman, in the 1960s",
-     "explanation": "Feynman compared energy to counting a child's building blocks. Wherever the blocks are hidden, the count comes out the same. But with energy there are no blocks. There is only the count."
-    },
-    {
-     "who": "Physicists who follow Emmy Noether's work of about 1915",
-     "explanation": "For them energy is the quantity that is conserved because the laws do not change with time. Energy is defined by that role, and asking what it is beyond the role may be the wrong question."
-    },
-    {
-     "who": "Wilhelm Ostwald and the 'energeticists' of the 1890s",
-     "explanation": "Ostwald held that energy is the one real substance of the world, and that matter is only a form energy takes. Most physicists of his time disagreed, and the question of which is more basic has never been fully closed."
-    }
-   ],
-   "art": "A child counting building blocks into a box, with the last few blocks drawn only as dotted outlines and a question mark where the blocks should be.",
-   "context": "This card admits that energy, the main word of the lesson, has no final definition in science."
-  },
-  {
-   "concept": "Will the whole universe run down? Scientists have a likely answer and real disagreements",
+   "term": "The heat death",
+   "concept": "The universe may one day run down to one even temperature, but scientists disagree.",
    "status": "debated",
    "definition": "The 'heat death' is the idea that the universe will, in the very far future, reach one even temperature. All energy would be spread out, with nothing left that can drive change.",
-   "description": "If entropy always rises, where does it end? In the 1850s Lord Kelvin and Hermann von Helmholtz followed the second law to its limit. One day, they reasoned, all the gathered energy in the universe will be spread out. Everything will be at one temperature. No engine could run, and nothing more could happen. This is called the heat death. If it comes, it is unimaginably far off. Stars will go on shining for a time many thousands of times longer than the universe has existed so far. But is the argument right? The universe is expanding, and gravity complicates the counting. Scientists do not all agree on the end.",
+   "description": "If entropy always rises, where does it end? Follow the second law to its limit.\n\nIn the 1850s Lord Kelvin and Hermann von Helmholtz did just that. One day, they reasoned, all the gathered energy in the universe will be spread out. Everything will be at one temperature. No engine could run, and nothing more could happen. This is called the heat death.\n\nIf it comes, it is unimaginably far off. Stars will go on shining for a time many thousands of times longer than the universe has existed so far.\n\nBut is the argument right? The universe is expanding, and gravity complicates the counting. Scientists do not all agree on the end.",
    "examples": [
     "The Sun is expected to shine steadily for about another five thousand million years.",
     "In 1998 astronomers found that the expansion of the universe is speeding up, which most take as pointing towards a cold, thin, dark future."
@@ -471,6 +508,33 @@
    ],
    "art": "A timeline from a bright young universe full of stars to a dim, thin, far future, ending in a fork with three question-marked branches.",
    "context": "This card follows the second law to the far future of the universe and gives four views of what happens."
+  },
+  {
+   "term": "What energy is",
+   "concept": "Science can count energy, but cannot say what it is.",
+   "status": "idea",
+   "definition": "Energy is a number that physicists can calculate for any situation and that stays the same through every change. What that number is a measure of, at bottom, is not known.",
+   "description": "We began this lesson by counting energy in joules. So what is energy? Here science has less to say than people expect.\n\nEnergy is not a material. You cannot hold a piece of it. It is a number worked out from speeds, heights, temperatures and other measurements. The surprising fact is that this number never changes in total.\n\nThe physicist Richard Feynman said plainly, in his Lectures on Physics, that nobody knows what energy is.\n\nThe mathematician Emmy Noether found one deep clue. Energy is conserved because the laws of nature are the same from one moment to the next. That tells us why the count holds. It does not tell us what is being counted.\n\nWhat do you think it is?",
+   "examples": [
+    "Kinetic energy, heat, light and the energy stored in food are all worked out with different formulas. Yet they can all be added into one total.",
+    "Einstein showed in 1905 that mass itself is a very concentrated form of energy, so even a still stone holds an enormous amount."
+   ],
+   "perspectives": [
+    {
+     "who": "Richard Feynman, in the 1960s",
+     "explanation": "Feynman compared energy to counting a child's building blocks. Wherever the blocks are hidden, the count comes out the same. But with energy there are no blocks. There is only the count."
+    },
+    {
+     "who": "Physicists who follow Emmy Noether's work of about 1915",
+     "explanation": "For them energy is the quantity that is conserved because the laws do not change with time. Energy is defined by that role, and asking what it is beyond the role may be the wrong question."
+    },
+    {
+     "who": "Wilhelm Ostwald and the 'energeticists' of the 1890s",
+     "explanation": "Ostwald held that energy is the one real substance of the world, and that matter is only a form energy takes. Most physicists of his time disagreed, and the question of which is more basic has never been fully closed."
+    }
+   ],
+   "art": "A child counting building blocks into a box, with the last few blocks drawn only as dotted outlines and a question mark where the blocks should be.",
+   "context": "This card admits that energy, the main word of the lesson, has no final definition in science."
   }
  ],
  "agreed": [
