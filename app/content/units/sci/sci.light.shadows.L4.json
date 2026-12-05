@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "A shadow is the place that light could not reach, because light travels in straight lines",
+   "term": "What a shadow is",
+   "concept": "A shadow is the dark space where an object blocks the light.",
    "status": "defined",
    "definition": "A shadow is a region that gets less light than the places around it, because an object stands between it and the light source.",
-   "description": "Light leaves a lamp in straight lines. When an object that light cannot pass through stands in the way, the light stops there. It does not bend round to fill the space behind. That unlit space is the shadow. The patch you see on the floor is only the end of the shadow. The whole shadow is the dark space between the object and the floor. Wave your hand through it and your hand goes dark. Draw a straight line from the lamp past the top of the object, and it lands on the tip of the shadow. Every other idea in this lesson comes from that one line.",
+   "description": "Think of a lamp in a dark room. Its light leaves in straight lines, and it does not bend round corners.\n\nNow put something in front of it that light cannot pass through. The light that reaches it stops there. It does not curve round to fill the space behind. That unlit space is the shadow.\n\nThe patch you see on the floor is only the end of the shadow. The whole shadow is the dark space between the object and the floor. Wave your hand through it and your hand goes dark.\n\nHere is the line to remember. Draw a straight line from the lamp past the top of the object, and it lands on the tip of the shadow. Every other idea in this lesson comes from that one line.",
    "examples": [
     "Hold a ruler from a torch bulb to the tip of a pencil's shadow. The ruler touches the top of the pencil on the way.",
     "Blow a little talcum powder into a torch beam in a dark room. You can see the dark space behind your hand, not only the patch on the wall.",
@@ -38,10 +39,11 @@
    "context": "This card says what a shadow is and gives the one straight line that the rest of the lesson uses."
   },
   {
-   "concept": "A low light makes a long shadow, and a high light makes a short one",
+   "term": "Light height and shadow length",
+   "concept": "A low light makes a long shadow. A high light makes a short one.",
    "status": "defined",
    "definition": "The length of a shadow on the ground depends on two things. One is the height of the object. The other is how high the light is above the ground, measured as an angle.",
-   "description": "Stand a 10 centimetre pencil upright. Hold a torch far to one side and change only how high it is. When the light comes down steeply, the line past the pencil's tip hits the table close by. When the light comes in low, the same line runs a long way before it touches the table. We measure how high a light is as an angle. Zero degrees means level with the table. Ninety degrees means straight overhead. At 45 degrees, halfway up, the shadow is exactly as long as the pencil is tall.",
+   "description": "We know the tip of a shadow sits on a straight line from the lamp. So moving the lamp must move the tip.\n\nTry it. Stand a 10 centimetre pencil upright on a table. Hold a torch far to one side and change only how high it is. When the light comes down steeply, the line past the tip hits the table close by. When the light comes in low, the same line runs a long way before it touches the table.\n\nWe measure how high a light is as an angle. Zero degrees means level with the table. Ninety degrees means straight overhead.\n\nHalfway, at 45 degrees, the shadow is exactly as long as the pencil is tall. Lower than that, the shadow is longer. Higher, it is shorter.",
    "examples": [
     "Light at 60 degrees: the 10 centimetre pencil has a shadow of about 6 centimetres.",
     "Light at 45 degrees: the shadow is 10 centimetres, the same as the pencil.",
@@ -54,10 +56,11 @@
    "context": "This card gives the main rule of the lesson, with real lengths for a 10 centimetre pencil."
   },
   {
-   "concept": "Shadows are long and point west in the morning, short at midday, and long and point east in the evening",
+   "term": "Shadows through the day",
+   "concept": "Shadows are long in the morning, short at midday and long again in the evening.",
    "status": "defined",
    "definition": "Outdoors, the Sun is low in the east in the morning, highest around midday and low in the west in the evening. So shadows shrink through the morning, grow through the afternoon and swing from the west side to the east side.",
-   "description": "The Sun is the torch for every shadow outdoors. In the early morning the Sun is low in the east. Its light comes in at a low angle, so shadows are long. A shadow always points away from its light, so morning shadows point towards the west. As the Sun climbs, shadows shrink. Around midday the Sun is at its highest and shadows are at their shortest. In the afternoon the Sun goes down towards the west. Shadows grow again and now point towards the east. So morning and evening shadows point in opposite directions.",
+   "description": "The Sun is the torch for every shadow outdoors, so the pencil rule now works on a grand scale.\n\nIn the early morning the Sun is low in the east. Its light comes in at a low angle, so shadows are long. A shadow always points away from its light, so morning shadows point towards the west.\n\nAs the Sun climbs, shadows shrink. Around midday the Sun is at its highest and shadows are at their shortest.\n\nIn the afternoon the Sun goes down towards the west. Shadows grow again and now point towards the east. So morning and evening shadows point in opposite directions.",
    "examples": [
     "At about 7 in the morning in Coimbatore, a child 120 centimetres tall can have a shadow longer than a car.",
     "A coconut tree's shadow falls across the lane on one side at breakfast time and on the other side at tea time.",
@@ -77,10 +80,11 @@
    "context": "This card applies the low-light rule to the Sun, and gives the daily pattern of length and direction."
   },
   {
-   "concept": "The shortest shadow of the day marks the Sun's own noon, which is rarely 12 on the clock",
+   "term": "Local noon",
+   "concept": "The shortest shadow of the day marks the Sun's own noon, not the clock's.",
    "status": "defined",
    "definition": "Local noon is the moment the Sun is highest in the sky at your place. The shadow of an upright stick is shortest then, and it lies along the north-south line.",
-   "description": "Mark the tip of a stick's shadow every 15 minutes around midday. The marks come closer to the stick, then move away again. The closest mark is local noon, the Sun's own midday at your place. Your clock will probably not say 12:00. All of India uses one clock time, set for a line on the map that runs near Mirzapur in Uttar Pradesh. But the Sun reaches places in the east first. So local noon comes early in the east of India and late in the west. At that moment the shortest shadow lies exactly north-south.",
+   "description": "Since shadows shrink and then grow, there must be one moment when the shadow is shortest.\n\nTry to catch it. Mark the tip of a stick's shadow every 15 minutes around midday. The marks come closer to the stick, then move away again. The closest mark is local noon, the Sun's own midday at your place. That shortest shadow points along the north-south line.\n\nYour clock will probably not say 12:00. All of India uses one clock time, set for a line on the map that runs near Mirzapur in Uttar Pradesh. But the Sun reaches places in the east first. So local noon comes early in the east of India and late in the west.",
    "examples": [
     "In Dibrugarh in Assam, the shortest shadow comes at about 11:10 on the clock, on average.",
     "In Dwarka in Gujarat, it comes at about 12:55 on average. That is about an hour and three-quarters after Dibrugarh.",
@@ -100,10 +104,11 @@
    "context": "This card shows how to find the Sun's own midday with a stick, and why the clock disagrees with it."
   },
   {
-   "concept": "Two shadows of equal length, one before noon and one after, point out true east and west",
+   "term": "Finding east and west",
+   "concept": "Two shadows of equal length, one before noon and one after, show true east and west.",
    "status": "defined",
    "definition": "Draw a circle on the ground round a stick. Mark where the shadow tip touches the circle once in the morning and once in the afternoon. The line joining the two marks runs east-west.",
-   "description": "The Sun's path in the sky is the same shape on both sides of local noon. So a morning shadow and an afternoon shadow of the same length lean by the same amount, on opposite sides of north. Draw a circle on the ground with the stick at the centre. In the morning the shadow tip is outside the circle. As the shadow shrinks, the tip crosses the circle. Mark that spot. In the afternoon the growing shadow crosses the circle again. Mark that too. Join the two marks, and you have an east-west line with no compass. A line across it through the stick is north-south.",
+   "description": "Now that we know the shortest shadow lies north-south, we can find the other directions too, with no compass.\n\nThe Sun's path in the sky is the same shape on both sides of local noon. So a morning shadow and an afternoon shadow of the same length lean by the same amount, on opposite sides of north.\n\nHere is the trick. Draw a circle on the ground with the stick at the centre. In the morning the shadow tip is outside the circle. As the shadow shrinks, the tip crosses the circle. Mark that spot. In the afternoon the growing shadow crosses the circle again. Mark that too.\n\nJoin the two marks and you have an east-west line. A line across it through the stick is north-south.",
    "examples": [
     "The Katyayana Shulba Sutra, an old Indian text on measuring and building, describes this circle method for laying out an altar that faces true east.",
     "A magnetic compass in India can point a little away from true north. The shadow method does not have that error.",
@@ -115,10 +120,11 @@
    "context": "This card turns a shadow into a compass, using a method written down in ancient India."
   },
   {
-   "concept": "The midday shadow changes with the season, and in South India it even changes sides",
+   "term": "Shadows through the year",
+   "concept": "The midday shadow changes with the season, and in South India it can change sides.",
    "status": "defined",
    "definition": "The height of the midday Sun changes through the year, so the length of the midday shadow changes too. It is longest in December and shortest near the months when the Sun passes overhead.",
-   "description": "The Earth's axis, the line it spins round, is tilted. Because of the tilt, the midday Sun is higher in some months and lower in others. In December the midday Sun over India is at its lowest, so midday shadows are at their longest. Delhi's are longer than Chennai's, because Delhi is farther north. From about late April to the middle of August, the midday Sun over Chennai is a little to the north of straight overhead. In those months the midday shadow in Chennai points south. For the rest of the year it points north. In Delhi the midday shadow points north on every day of the year.",
+   "description": "A day's shadows follow the Sun. A year's shadows follow it too, because the Sun's midday height slowly changes.\n\nThe Earth's axis, the line it spins round, is tilted. Because of the tilt, the midday Sun is higher in some months and lower in others. In December the midday Sun over India is at its lowest, so midday shadows are at their longest.\n\nPlaces also differ by latitude, which is how far north of the Earth's middle a place lies. Delhi's shadows are longer than Chennai's, because Delhi is farther north.\n\nFrom about late April to the middle of August, the midday Sun over Chennai is a little north of straight overhead. In those months the midday shadow in Chennai points south. For the rest of the year it points north. In Delhi it points north every day.",
    "examples": [
     "Chennai, midday in late December: a 1 metre stick has a shadow of about 74 centimetres.",
     "Delhi, the same day: the same stick has a shadow of about 1.3 metres.",
@@ -130,10 +136,11 @@
    "context": "This card adds the year to the day: the same stick at the same hour has different shadows in different months."
   },
   {
-   "concept": "On two days a year, in places between the tropics, an upright stick has no shadow at local noon",
+   "term": "Zero shadow day",
+   "concept": "On two days a year, a stick between the tropics has no shadow at local noon.",
    "status": "defined",
    "definition": "A zero shadow day is a day when the Sun passes exactly overhead at local noon. The shadow of an upright object then falls straight under it.",
-   "description": "When the light is at 90 degrees, straight overhead, the shadow rule gives a length of zero. The Sun can be straight overhead only in a belt round the middle of the Earth. The belt lies between two lines, the Tropic of Cancer and the Tropic of Capricorn. The Tropic of Cancer crosses India through eight states, from Gujarat to Mizoram. Every place south of it has two zero shadow days a year, one as the overhead Sun moves north and one as it comes back. Places north of it, such as Delhi and Srinagar, never have one. The shadow is still there on that day. It is hidden under the object.",
+   "description": "The shadow rule gives a surprise at the top of the scale. At 90 degrees, with the light straight overhead, the shadow's length comes out as zero.\n\nCan the Sun ever be straight overhead? Only in a belt round the middle of the Earth. The belt lies between two lines, the Tropic of Cancer and the Tropic of Capricorn. The Tropic of Cancer crosses India through eight states, from Gujarat to Mizoram.\n\nEvery place south of it has two zero shadow days a year, one as the overhead Sun moves north and one as it comes back. Places north of it, such as Delhi and Srinagar, never have one.\n\nThe shadow is still there on that day. It is hidden under the object.",
    "examples": [
     "Bengaluru and Chennai have their zero shadow days close to 24 April and 18 August.",
     "Mumbai has them about the middle of May and late in July.",
@@ -145,10 +152,11 @@
    "context": "This card takes the high-light rule to its end: a light straight overhead gives a shadow of no length."
   },
   {
-   "concept": "With a nearby lamp, moving the object towards the lamp makes its shadow bigger",
+   "term": "Lamp distance and shadow size",
+   "concept": "Move an object towards a nearby lamp and its shadow grows.",
    "status": "defined",
    "definition": "With a small, nearby light, the size of a shadow on a wall depends on two distances. One is how far the object is from the lamp. The other is how far the wall is from the lamp.",
-   "description": "Light from a torch spreads out as it travels. An object close to the torch blocks a wide share of that spreading light, so its shadow on the wall is large. Move the object towards the wall and it blocks a smaller share, so the shadow shrinks. There is a sum for it. Divide the distance from torch to wall by the distance from torch to object. The shadow is that many times as big as the object. Moving the torch works the same way, because what matters is the two distances. A puppeteer uses this rule all evening.",
+   "description": "So far the light was far away or high up. Now bring the lamp close.\n\nLight from a torch spreads out as it travels. An object close to the torch blocks a wide share of that spreading light, so its shadow on the wall is large. Move the object towards the wall and it blocks a smaller share, so the shadow shrinks.\n\nThere is a sum for it. Divide the distance from torch to wall by the distance from torch to object. The shadow is that many times as big as the object. Moving the torch works the same way, because what matters is the two distances.\n\nA puppeteer uses this rule all evening.",
    "examples": [
     "Torch 100 centimetres from the wall, a 10 centimetre paper bird 50 centimetres from the torch: the shadow is 20 centimetres.",
     "The same bird 25 centimetres from the torch: the shadow is 40 centimetres.",
@@ -161,10 +169,11 @@
    "context": "This card shows how the position of an object and a lamp change the size of a shadow, with a sum to predict it."
   },
   {
-   "concept": "Sunlight arrives almost parallel, so a shadow made by the Sun keeps the size of the object",
+   "term": "Parallel sunlight",
+   "concept": "Sunlight arrives almost parallel, so the Sun's shadow keeps the size of the object.",
    "status": "defined",
    "definition": "Rays from a very distant source are nearly parallel. So the width of a shadow they make does not grow as the object moves away from the ground.",
-   "description": "Hold your hand near a torch and its shadow is huge. Hold your hand up in sunlight and its shadow stays hand-sized, however high you lift it. The difference is distance. The Sun is about 15 crore kilometres away. Put that into the sum for shadow size. The distance from the Sun to the ground and the distance from the Sun to your hand are almost the same number. So the answer is almost exactly 1. From that far away, the rays spread very little by the time they reach your terrace. We can treat them as parallel, like the bars of a window grille.",
+   "description": "Our new sum raises a puzzle. Hold your hand near a torch and its shadow is huge. Hold your hand up in sunlight and its shadow stays hand-sized, however high you lift it.\n\nThe difference is distance. The Sun is about 15 crore kilometres away. Put that into the sum. The distance from the Sun to the ground and the distance from the Sun to your hand are almost the same number. So the answer is almost exactly 1.\n\nFrom that far away, the rays spread very little by the time they reach your terrace. We can treat them as parallel, like the bars of a window grille.",
    "examples": [
     "A kite's shadow on a field is about as wide as the kite, at any height.",
     "The shadow of an aeroplane on the ground is about as wide as the aeroplane, though the edges are very blurred.",
@@ -176,10 +185,11 @@
    "context": "This card explains why the nearby-lamp rule does not make giant shadows outdoors."
   },
   {
-   "concept": "A wide light makes a shadow with a dark middle and a fuzzy edge",
+   "term": "Umbra and penumbra",
+   "concept": "A wide light makes a shadow with a dark middle and a fuzzy edge.",
    "status": "defined",
    "definition": "The umbra is the part of a shadow that no part of the light source can reach. The penumbra is the paler rim that only part of the light source can reach.",
-   "description": "A real lamp is not a single point. A tube light is long, and the Sun is a disc. Think of an ant walking out of a shadow. In the dark middle, the object hides the whole lamp from the ant. Scientists call this part the umbra. At the rim, the ant can see a slice of the lamp past the object, so some light arrives. This paler rim is the penumbra. The farther the object is from the surface, the wider the fuzzy rim grows. For shadows made by the Sun, the rim widens by about 1 centimetre for every metre between the object and the ground.",
+   "description": "Our sums treated the lamp as one tiny point. A real lamp is wider. A tube light is long, and the Sun is a disc.\n\nThink of an ant walking out of a shadow. In the dark middle, the object hides the whole lamp from the ant. Scientists call this part the umbra. At the rim, the ant can see a slice of the lamp past the object, so some light arrives. This paler rim is the penumbra.\n\nThe farther the object is from the surface, the wider the fuzzy rim grows. For shadows made by the Sun, the rim widens by about 1 centimetre for every metre between the object and the ground.",
    "examples": [
     "Hold a pencil 1 centimetre above paper in sunlight: a crisp shadow. Lift it to 50 centimetres: a soft grey smudge.",
     "Your feet have a sharp shadow and your head has a blurred one, because your head is farther from the ground.",
@@ -191,10 +201,11 @@
    "context": "This card explains why some shadows are sharp and others are blurred, and names the two parts of a shadow."
   },
   {
-   "concept": "A shadow is not black, because other light fills it in",
+   "term": "Light inside a shadow",
+   "concept": "A shadow is not black, because other light fills it in.",
    "status": "defined",
    "definition": "An object blocks only the light coming straight from one source. Light from other sources, and light bounced off the sky, walls and ground, still reaches the shadow.",
-   "description": "You can read a book in the shade of a tree. So light must be reaching the page. The tree blocks the direct light of the Sun. The whole sky is still shining on you, because air scatters sunlight in all directions. Walls and the ground bounce light in too. That is why shade is dimmer but not dark. Each lamp makes its own shadow of an object. With two lamps you get two shadows, and each one is lit by the other lamp. If the two lamps have different colours, the shadows are coloured.",
+   "description": "We said a shadow is where light is blocked, but the blocking is never total.\n\nYou can read a book in the shade of a tree. So light must be reaching the page. The tree blocks the direct light of the Sun. The whole sky is still shining on you, because air scatters sunlight in all directions. Walls and the ground bounce light in too. That is why shade is dimmer but not dark.\n\nEach lamp makes its own shadow of an object. With two lamps you get two shadows, and each one is lit by the other lamp. If the two lamps have different colours, the shadows are coloured.",
    "examples": [
     "On a clear day, a shadow on white paper looks slightly blue beside the sunlit part, because it is lit by the blue sky.",
     "Shine a red torch and a green torch at a pencil. One shadow is green and the other is red.",
@@ -206,10 +217,11 @@
    "context": "This card corrects the idea that a shadow has no light in it."
   },
   {
-   "concept": "A shadow can be read backwards to find the light that made it",
+   "term": "Reading a shadow backwards",
+   "concept": "From a shadow you can work out where the light is.",
    "status": "defined",
    "definition": "To infer is to work out something you did not see from the evidence you can see. From a shadow's direction, length, sharpness and number, you can infer where the light is, how high it is and how many lights there are.",
-   "description": "Until now we started with the lamp and predicted the shadow. A shadow detective starts with the shadow. The shadow points away from the light, so the light is on the opposite side. A shadow as long as the object is tall means the light is 45 degrees up. A shadow twice as long means about 27 degrees. Two shadows mean two lamps. A sharp edge means a small or distant lamp, and a soft edge means a wide lamp or a cloudy sky. Outdoors, direction and length together tell you roughly the time of day.",
+   "description": "Until now we started with the lamp and predicted the shadow. A shadow detective starts with the shadow.\n\nThe shadow points away from the light, so the light is on the opposite side. A shadow as long as the object is tall means the light is 45 degrees up. A shadow twice as long means about 27 degrees.\n\nTwo shadows mean two lamps. A sharp edge means a small or distant lamp, and a soft edge means a wide lamp or a cloudy sky.\n\nOutdoors, direction and length together tell you roughly the time of day.",
    "examples": [
     "In a photograph, long shadows pointing towards the west mean it was taken in the early morning.",
     "Footballers under four floodlight towers each have four shadows, like the arms of a plus sign.",
@@ -222,10 +234,11 @@
    "context": "This card teaches the child to infer the conditions from a shadow, using the earlier rules in reverse."
   },
   {
-   "concept": "A stick and its shadow can measure the height of a tree or a building",
+   "term": "Measuring height by shadow",
+   "concept": "A stick and its shadow can measure a tree or a building.",
    "status": "defined",
    "definition": "At the same place and moment, every upright object has the same ratio of height to shadow length. So one known height gives all the others.",
-   "description": "Sunlight comes in at one angle for everything in your street at one moment. So if a 1 metre stick has a shadow half its height, every upright thing nearby has a shadow half its height. Measure the stick's shadow. Measure the tree's shadow along the ground. Then use the same ratio. You never have to climb. The method needs flat ground, and the two measurements must be made within a few minutes of each other, because the Sun keeps moving.",
+   "description": "Parallel sunlight gives us a clever use. It comes in at one angle for everything in your street at one moment.\n\nSo if a 1 metre stick has a shadow half its height, every upright thing nearby has a shadow half its height. Measure the stick's shadow. Measure the tree's shadow along the ground. Then use the same ratio. You never have to climb.\n\nThe method needs flat ground. The two measurements must be made within a few minutes of each other, because the Sun keeps moving.",
    "examples": [
     "A 1 metre stick has a 50 centimetre shadow. A neem tree's shadow is 6 metres. The tree is about 12 metres tall.",
     "A child 120 centimetres tall has a shadow of 240 centimetres. A lamp post's shadow is 10 metres. The post is about 5 metres tall.",
@@ -237,10 +250,11 @@
    "context": "This card uses the parallel-sunlight rule to measure something too tall to reach."
   },
   {
-   "concept": "A sundial uses a moving shadow as a clock",
+   "term": "The sundial",
+   "concept": "A sundial uses a moving shadow as a clock.",
    "status": "defined",
    "definition": "A sundial is an instrument that tells the time from the position of a shadow thrown by a fixed pointer, called a gnomon.",
-   "description": "The Sun appears to cross the sky at a steady 15 degrees each hour. So a shadow can serve as a clock hand. An upright stick is a poor clock, because its shadow tip crawls slowly near noon and races near sunset. Dial makers found a fix. They tilt the gnomon to point at the spot in the sky that the whole sky seems to turn round. The Pole Star sits close to that spot. The tilt equals the latitude of the town. Then the shadow moves evenly, hour after hour. A sundial shows Sun time. Clocks and sundials both measure time, though science has no agreed definition of what time is.",
+   "description": "A moving shadow can tell the time. The Sun appears to cross the sky at a steady 15 degrees each hour, so a shadow can serve as a clock hand.\n\nAn upright stick is a poor clock, because its shadow tip crawls slowly near noon and races near sunset.\n\nDial makers found a fix. They tilt the pointer, called the gnomon, to aim at the spot the whole sky seems to turn round. The Pole Star sits close to that spot. The tilt equals the latitude of the town. Then the shadow moves evenly, hour after hour.\n\nA sundial shows Sun time. Clocks and sundials both measure time, though science has no agreed definition of what time is.",
    "examples": [
     "The Samrat Yantra at Jantar Mantar in Jaipur, finished about 1734, is a stone sundial about 27 metres tall. Its sloping wall is tilted at about 27 degrees, which is Jaipur's latitude.",
     "Its shadow moves about the width of a hand each minute, so time can be read to within a few seconds.",
@@ -260,10 +274,11 @@
    "context": "This card shows how a shadow became a clock, and names the largest stone sundial in the world."
   },
   {
-   "concept": "Two sticks in two towns have different shadows at the same moment, and that measured the Earth",
+   "term": "Measuring the Earth",
+   "concept": "Two sticks in two towns have different shadows, and that measured the Earth.",
    "status": "defined",
    "definition": "The Earth's surface is curved. So upright sticks in different places lean at different angles to the Sun's rays. The difference in their shadows gives the size of the Earth.",
-   "description": "About 240 BCE, Eratosthenes was the chief librarian at Alexandria in Egypt. He had heard that at midday in midsummer the Sun shone to the bottom of a well at Syene, a town to the south. A stick there had no shadow. At the same moment in Alexandria, a stick had a short shadow. The Sun's rays met it at about 7 degrees from upright. Seven degrees is about one-fiftieth of a full circle. So, he reasoned, the distance between the towns is one-fiftieth of the way round the Earth. He multiplied that distance by fifty.",
+   "description": "A zero shadow day started a famous story. About 240 BCE, Eratosthenes was the chief librarian at Alexandria in Egypt. He heard that at midday in midsummer the Sun shone to the bottom of a well at Syene, a town to the south. A stick there had no shadow.\n\nAt the same moment in Alexandria, a stick had a short shadow. The Sun's rays met it at about 7 degrees from upright. Seven degrees is about one-fiftieth of a full circle.\n\nSo, he reasoned, the distance between the towns is one-fiftieth of the way round the Earth. He multiplied that distance by fifty.",
    "examples": [
     "His answer was 250,000 stadia. A stadion was a Greek measure of length, and we are not sure which stadion he used. On the likeliest values his answer was within about 15 per cent of today's 40,000 kilometres.",
     "On a zero shadow day in Bengaluru, a 1 metre stick in Bhopal still has a midday shadow of about 18 centimetres. Schools in different towns can repeat his sum together."
@@ -286,10 +301,11 @@
    "context": "This card tells how a difference between two shadows gave the size of the Earth, and why the data once fitted a flat Earth too."
   },
   {
-   "concept": "Night is the Earth's own shadow, and a lunar eclipse shows that shadow's round edge",
+   "term": "Night and lunar eclipse",
+   "concept": "Night is the Earth's own shadow, and a lunar eclipse shows its round edge.",
    "status": "defined",
    "definition": "A lunar eclipse happens when the Moon passes through the Earth's shadow, so that sunlight no longer reaches the Moon directly.",
-   "description": "The Earth is an object in sunlight, so it has a shadow too. The dark middle of that shadow stretches about 14 lakh kilometres into space. Every evening the turning Earth carries you into this shadow. That is night. Usually you cannot see the shadow, because it falls on empty space. A few times in most years the full Moon passes through it. This is a lunar eclipse, and it is safe to watch with bare eyes. The edge of the Earth's shadow on the Moon is always a curve. Only a ball throws a round shadow from every side.",
+   "description": "Everything in sunlight has a shadow, so the Earth must have one too.\n\nThe dark middle of that shadow stretches about 14 lakh kilometres into space. Every evening the turning Earth carries you into it. That is night.\n\nUsually you cannot see the shadow, because it falls on empty space. A few times in most years the full Moon passes through it. This is a lunar eclipse, and it is safe to watch with bare eyes.\n\nThe edge of the Earth's shadow on the Moon is always a curve. Only a ball throws a round shadow from every side.",
    "examples": [
     "At the Moon's distance, the dark part of the Earth's shadow is about 9,000 kilometres wide. The Moon is about 3,500 kilometres wide, so the whole Moon fits inside.",
     "The eclipsed Moon turns a dull red. Sunlight bent through the Earth's air, from all the sunrises and sunsets round the Earth at that moment, falls on the Moon.",
@@ -313,10 +329,11 @@
    "context": "This card shows that night and lunar eclipses are both the Earth's shadow, and what that shadow told people about the Earth's shape."
   },
   {
-   "concept": "A solar eclipse is the Moon's shadow crossing the Earth, and it must be watched only through proper filters",
+   "term": "Solar eclipse",
+   "concept": "A solar eclipse is the Moon's shadow crossing the Earth. Watch it only through proper filters.",
    "status": "defined",
    "definition": "A solar eclipse happens when the Moon passes between the Sun and the Earth, so that the Moon's shadow falls on part of the Earth.",
-   "description": "The Sun is about four hundred times as wide as the Moon. The Sun is also about four hundred times as far away. So the two look almost the same size in our sky, and the Moon can just cover the Sun. The dark middle of the Moon's shadow reaches the Earth as a spot at most a few hundred kilometres wide. People inside that spot see a total eclipse. The spot sweeps across the land faster than 1,500 kilometres per hour. People in the much wider penumbra see a partial eclipse, with a bite out of the Sun.",
+   "description": "The Moon has a shadow too, and sometimes it falls on us.\n\nThe Sun is about four hundred times as wide as the Moon. The Sun is also about four hundred times as far away. So the two look almost the same size in our sky, and the Moon can just cover the Sun.\n\nThe dark middle of the Moon's shadow reaches the Earth as a spot at most a few hundred kilometres wide. People inside that spot see a total eclipse. The spot sweeps across the land faster than 1,500 kilometres per hour.\n\nPeople in the much wider penumbra see a partial eclipse, with a bite out of the Sun.",
    "examples": [
     "The Sun can burn the back of the eye in seconds, and the eye feels no pain while it happens. This is true on every day, with or without an eclipse.",
     "A solar eclipse is watched only through proper solar filters made and tested for looking at the Sun. Sunglasses, X-ray film, smoked glass and a bowl of water are not safe.",
@@ -328,10 +345,11 @@
    "context": "This card explains a solar eclipse as a shadow and gives the only safe ways to watch one."
   },
   {
-   "concept": "Shadows make pictures of things we cannot see directly, from bones to far planets",
+   "term": "Shadow pictures",
+   "concept": "Shadows can make pictures of things we cannot see, from bones to far planets.",
    "status": "defined",
    "definition": "A shadow picture records where rays were blocked. It can be made with any rays that travel in straight lines and are stopped by some materials more than others.",
-   "description": "X-rays are a kind of light our eyes cannot see. They pass through skin and muscle easily. Bone blocks more of them. Put a hand between an X-ray lamp and a plate that X-rays darken, and the bones leave a pale shadow on the plate. An X-ray picture is a shadow. Astronomers use shadows too. A planet going round a distant star is far too small and dim to see. When the planet crosses in front of the star, the planet blocks a little of the starlight that reaches us. The star dims slightly, on a regular beat.",
+   "description": "A shadow records where light was blocked, and that works with rays we cannot see too.\n\nX-rays are a kind of light our eyes cannot see. They pass through skin and muscle easily. Bone blocks more of them. Put a hand between an X-ray lamp and a plate that X-rays darken, and the bones leave a pale shadow on the plate. An X-ray picture is a shadow.\n\nAstronomers use shadows too. A planet going round a distant star is far too small and dim to see. When the planet crosses in front of the star, it blocks a little of the starlight that reaches us. The star dims slightly, on a regular beat.",
    "examples": [
     "In December 1895 Wilhelm Röntgen made an X-ray shadow of the hand of his wife, Anna Bertha Röntgen. Her bones and her ring showed clearly.",
     "A planet the size of Jupiter dims a star like our Sun by about 1 per cent. A planet the size of the Earth dims it by less than one hundredth of 1 per cent.",
@@ -343,10 +361,11 @@
    "context": "This card shows two ways that a missing bit of light gives knowledge that direct looking cannot."
   },
   {
-   "concept": "Builders and engineers plan where shadows will fall",
+   "term": "Planning shade",
+   "concept": "Builders and engineers plan where shadows will fall.",
    "status": "defined",
    "definition": "Shading design means shaping a building or placing objects so that shadows fall where they are wanted at the hours and seasons they are wanted.",
-   "description": "The Sun's height at each hour and season is known for every town. So an engineer can draw tomorrow's shadows today. A chajja is the ledge that sticks out above a window in many Indian houses. A ledge of the right depth blocks the high Sun of the hot months. The low Sun of the cold months passes under it and comes into the room. A jaali is a stone or brick screen full of holes. It breaks sunlight into many small patches, which brings in less heat and still lets air through. People who lay out solar panels do the opposite. They space the rows so that no row shades the next, even in December.",
+   "description": "Once shadows can be predicted, they can be designed.\n\nThe Sun's height at each hour and season is known for every town. So an engineer can draw tomorrow's shadows today.\n\nA chajja is the ledge that sticks out above a window in many Indian houses. A ledge of the right depth blocks the high Sun of the hot months. The low Sun of the cold months passes under it and comes into the room.\n\nA jaali is a stone or brick screen full of holes. It breaks sunlight into many small patches, which brings in less heat and still lets air through.\n\nPeople who lay out solar panels do the opposite. They space the rows so that no row shades the next, even in December.",
    "examples": [
     "A south window in Delhi has a ledge about half as deep as the window is tall. At midday in June the ledge shades the whole window. At midday in December most of the window is sunlit.",
     "Thick-walled houses round a courtyard in Chettinad in Tamil Nadu keep one side of the courtyard in shade at every hour.",
@@ -358,10 +377,11 @@
    "context": "This card shows the shadow rules in use in houses and solar farms."
   },
   {
-   "concept": "Other living beings sense shadows and act on them",
+   "term": "Living beings and shadows",
+   "concept": "Other living beings sense shadows and act on them.",
    "status": "defined",
    "definition": "Many living beings have sensors that detect a drop in light or a change in its colour. They change what they do when a shadow falls on them.",
-   "description": "A shadow is news for many beings. A barnacle is a small sea animal who lives fixed to a rock and sweeps the water for food with feathery legs. When a shadow passes over, the barnacle pulls the legs in at once. The shadow may be a hungry fish. A plant senses the shade of other plants in a finer way. Leaves soak up red light and let a deeper red, called far-red, pass through. A seedling senses that mixture and can tell leaf shade from the shade of a wall. Under leaf shade many seedlings decide to grow taller and reach for open light.",
+   "description": "People are not the only ones who read shadows.\n\nA barnacle is a small sea animal who lives fixed to a rock and sweeps the water for food with feathery legs. When a shadow passes over, the barnacle pulls the legs in at once. The shadow may be a hungry fish.\n\nA plant senses the shade of other plants in a finer way. Leaves soak up red light and let a deeper red, called far-red, pass through. A seedling senses that mixture and can tell leaf shade from the shade of a wall. Under leaf shade many seedlings decide to grow taller and reach for open light.",
    "examples": [
     "A garden lizard moves between sun and shade through the day and keeps their body near the temperature at which they work best.",
     "On a hot afternoon, cows, dogs and crows gather in the shade of a banyan tree, and shift as the shade shifts.",
@@ -381,10 +401,11 @@
    "context": "This card looks at shadows from the side of barnacles, plants and lizards, who use them as information."
   },
   {
-   "concept": "Is a shadow a thing? Thinkers have not agreed",
+   "term": "What is a shadow?",
+   "concept": "Is a shadow a thing? Thinkers have not agreed.",
    "status": "idea",
    "definition": "A shadow has a shape, a size, a place and a speed, yet it is made of no material and carries no energy. People disagree about whether to count it as a thing or as a lack of a thing.",
-   "description": "You can point at a shadow, measure it and watch it move. But you cannot pick it up, and it weighs nothing. Here is a test of how strange a shadow is. Sweep a torch beam quickly across a far wall, with your hand in the beam. The shadow of your hand crosses the wall much faster than your hand moves. Across a far enough surface, such as the Moon, a shadow could cross faster than light travels. This breaks no law of physics. Nothing travels along with the shadow. Each part of the wall simply goes dark in turn. So what is the shadow? What do you think, and how would you argue it?",
+   "description": "We began with one straight line and ended up measuring the Earth. So what is this shadow we keep measuring?\n\nYou can point at a shadow, measure it and watch it move. But you cannot pick it up, and it weighs nothing.\n\nHere is a test of how strange a shadow is. Sweep a torch beam quickly across a far wall, with your hand in the beam. The shadow of your hand crosses the wall much faster than your hand moves. Across a far enough surface, such as the Moon, a shadow could cross faster than light travels.\n\nThis breaks no law of physics. Nothing travels along with the shadow. Each part of the wall simply goes dark in turn.\n\nSo what is the shadow? What do you think, and how would you argue it?",
    "examples": [
     "A shadow can pass straight through another shadow, and neither is changed.",
     "A shadow cannot push a feather, though the light beside it can warm your hand.",

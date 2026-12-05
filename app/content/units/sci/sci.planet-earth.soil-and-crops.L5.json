@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "A farmer reads soil by feel: sand is gritty, silt is smooth like flour, and clay is sticky",
+   "term": "Soil texture",
+   "concept": "Soil is a mix of sand, silt and clay, and you can tell them by feel.",
    "status": "defined",
    "definition": "Soil texture is the mix of grain sizes in a soil. Sand grains are the largest, from 2 millimetres down to 0.05 millimetres. Silt grains are smaller. Clay grains are smaller than 0.002 millimetres. Loam is a soil with a balance of all three.",
-   "description": "Wet a pinch of soil and rub it between your thumb and finger. Sand feels gritty, and you can see single grains. Silt feels smooth, like wet atta. Clay feels sticky and can be pressed into a long ribbon. The size of the grains decides how a soil treats water. Water runs fast through the big gaps in sand, so sandy soil dries quickly. Water moves slowly through clay, so clay stays wet and can choke roots of air. Loam holds water and still lets air in. Most crops grow best in loam, which is why farmers prize it.",
+   "description": "This lesson is about soil and the crops that grow in it, so we start with what soil is made of.\n\nWet a pinch of soil and rub it between your thumb and finger. Sand feels gritty, and you can see single grains. Silt feels smooth, like wet atta. Clay feels sticky and can be pressed into a long ribbon.\n\nThe size of the grains decides how a soil treats water. Water runs fast through the big gaps in sand, so sandy soil dries quickly. Water moves slowly through clay, so clay stays wet and can choke roots by keeping air out.\n\nLoam is the mix with a bit of each. It holds water and still lets air in. Most crops grow best in loam, which is why farmers prize it.",
    "examples": [
     "A clay grain is so small that 1,000 of them in a row would be no longer than the largest sand grain.",
     "Potters choose clay soil, because the tiny flat grains slide and hold a shape.",
@@ -46,10 +47,11 @@
    "context": "This card gives the words for soil texture, which every later card on crops and erosion uses."
   },
   {
-   "concept": "India's soils differ because the rock below and the rain above differ",
+   "term": "India's main soils",
+   "concept": "India's soils differ because the rock below and the rain above differ.",
    "status": "defined",
    "definition": "Alluvial soil is laid down by rivers. Black soil forms from dark lava rock. Red soil forms from old hard rocks and is coloured by iron. Laterite forms where heavy rain washes most minerals out.",
-   "description": "Soil is made from the rock of a place, by the weather of that place. So India has several great soils. Alluvial soil fills the plains of the Ganga and Brahmaputra and the deltas of the Kaveri, Krishna and Godavari. It is deep and fertile. Black soil covers much of Maharashtra, western Madhya Pradesh, Gujarat and northern Karnataka. It formed from lava, holds water for weeks, and cracks wide when dry. Red soil covers much of Tamil Nadu, southern Karnataka, Andhra Pradesh and Odisha. Laterite lies on the rainy hills of Kerala, coastal Karnataka and the Northeast. Desert soil in Rajasthan is sandy, and mountain soils change with the height.",
+   "description": "Now we know what soil is made of, we can ask where it comes from. Soil is made from the rock of a place, by the weather of that place.\n\nPicture a map of India. Alluvial soil fills the plains of the Ganga and Brahmaputra and the deltas of the Kaveri, Krishna and Godavari. It is deep and fertile. Black soil covers much of Maharashtra, western Madhya Pradesh, Gujarat and northern Karnataka. It formed from lava, holds water for weeks, and cracks wide when dry.\n\nRed soil covers much of Tamil Nadu, southern Karnataka, Andhra Pradesh and Odisha. Laterite lies on the rainy hills of Kerala, coastal Karnataka and the Northeast. Desert soil in Rajasthan is sandy, and mountain soils change with the height. So the farmer in each place starts with a different soil.",
    "examples": [
     "The black soil's lava poured out about 66 million years ago, in the eruptions that built the Deccan plateau.",
     "Laterite is soft when cut and hardens in air, so in Kerala and Goa it is cut into building blocks. Francis Buchanan gave it the name in 1807, from the Latin word for brick.",
@@ -73,10 +75,11 @@
    "context": "This card names India's main soils and says where each lies and why."
   },
   {
-   "concept": "Each crop needs her own soil, rainfall and temperature",
+   "term": "Crops and their needs",
+   "concept": "Each crop grows well only where the soil, rain and warmth suit her.",
    "status": "defined",
    "definition": "A crop is a plant grown in large numbers by people. Each crop grows well only within a certain range of temperature, water and soil.",
-   "description": "A farmer cannot grow anything anywhere. Rice needs heat, about 25 degrees Celsius or more, and a lot of water, so rice suits rainy deltas with clayey soil that holds a pool. Wheat needs a cool growing season and bright sun when ripening, and does well with about 50 to 75 centimetres of rain. Cotton needs about seven months without frost and loves black soil. Tea needs heavy rain through the year on sloping land where water drains away. Ragi and bajra manage with little rain on thin red or sandy soils. Match the crop to the place, and less has to be added.",
+   "description": "With the soils in mind, we can ask which crop grows where. A farmer cannot grow anything anywhere.\n\nPlants that people grow in large numbers are called crops, and each has a range that suits her. Rice needs heat, about 25 degrees Celsius or more, and a lot of water. So rice suits rainy deltas with clayey soil that holds a pool. Wheat needs a cool growing season and bright sun when ripening, and does well with about 50 to 75 centimetres of rain. Cotton needs about seven months without frost and loves black soil.\n\nTea needs heavy rain through the year on sloping land where water drains away. Ragi and bajra manage with little rain on thin red or sandy soils. Match the crop to the place, and less has to be added.",
    "examples": [
     "Tea grows on the hill slopes of Assam, Darjeeling, the Nilgiris and Munnar.",
     "Coffee grows in the shade of taller trees in Kodagu and Chikkamagaluru in Karnataka, and in Wayanad in Kerala.",
@@ -97,10 +100,11 @@
    "context": "This card links crops to the soils and climates of the card before."
   },
   {
-   "concept": "Crops are sorted by what people do with them: food, cash, plantation and horticulture crops",
+   "term": "Four kinds of crop",
+   "concept": "People sort crops by use: food, cash, plantation and horticulture.",
    "status": "defined",
    "definition": "Food crops are grown mainly to be eaten as daily staples. Cash crops are grown mainly to be sold. Plantation crops are grown on large estates and picked for many years. Horticulture crops are fruits, vegetables, flowers and spices.",
-   "description": "Food crops include rice, wheat, millets such as ragi and jowar, and pulses such as tur and chana. Cash crops include cotton, jute, sugarcane, tobacco and oilseeds such as groundnut and mustard. Plantation crops include tea, coffee, rubber and coconut. One planting of these is harvested for many years. Horticulture crops include mango, banana, tomato, onion, marigold, pepper and cardamom. The sorting is done by people, for people's purposes. The plants do not fall into groups by themselves, and some crops fit two groups.",
+   "description": "Now that we have met many crops, we need a way to sort them. India's school books and crop reports use four groups.\n\nPicture four baskets. In the first, food crops include rice, wheat, millets such as ragi and jowar, and pulses such as tur and chana. In the second, cash crops include cotton, jute, sugarcane, tobacco and oilseeds such as groundnut and mustard. In the third, plantation crops include tea, coffee, rubber and coconut. One planting of these is harvested for many years. In the fourth, horticulture crops include mango, banana, tomato, onion, marigold, pepper and cardamom.\n\nThe sorting is done by people, for people's purposes. The plants do not fall into groups by themselves, and some crops fit two groups.",
    "examples": [
     "Coconut is a plantation crop in a large Kerala estate and a food crop in the backyard beside a house.",
     "Sugarcane is sold to a mill for money, and it is also food.",
@@ -120,10 +124,11 @@
    "context": "This card gives the four groups of crops used in India's school books and crop reports."
   },
   {
-   "concept": "India has three crop seasons: kharif with the monsoon, rabi in the cool months, and zaid in between",
+   "term": "Crop seasons",
+   "concept": "India has three crop seasons: kharif, rabi and zaid.",
    "status": "defined",
    "definition": "Kharif crops are sown as the monsoon arrives, about June and July, and harvested about September and October. Rabi crops are sown about October to December and harvested about March and April. Zaid crops grow in the short hot season between, about March to June.",
-   "description": "Crops follow the sky. Kharif crops need heat and a lot of water, so they are sown with the first monsoon rain. Rice, maize, jowar, bajra, cotton, groundnut and soybean are kharif crops. Rabi crops like cool, dry weather and use the moisture the monsoon left in the soil. Wheat, barley, chana, peas and mustard are rabi crops. Zaid crops are quick growers, such as watermelon, muskmelon, cucumber and fodder, and they need irrigation. The words kharif and rabi come from Arabic, where they mean autumn and spring, the times of harvest.",
+   "description": "Crops can also be sorted by time, because crops follow the sky.\n\nKharif crops need heat and a lot of water, so they are sown with the first monsoon rain. Rice, maize, jowar, bajra, cotton, groundnut and soybean are kharif crops. Rabi crops like cool, dry weather and use the moisture the monsoon left in the soil. Wheat, barley, chana, peas and mustard are rabi crops.\n\nZaid crops are quick growers, such as watermelon, muskmelon, cucumber and fodder for animals, and they need watering by farmers. The words kharif and rabi come from Arabic, where they mean autumn and spring, the times of harvest.\n\nThese three names are used across the whole country, but the dates shift from region to region, as the examples show.",
    "examples": [
     "Much of Tamil Nadu gets its main rain from October to December, so its farming calendar differs. The long samba rice crop is sown about August and harvested around January.",
     "In Kerala, the first paddy crop is called virippu and the second mundakan.",
@@ -143,10 +148,11 @@
    "context": "This card gives the three crop seasons and shows that the calendar shifts from region to region."
   },
   {
-   "concept": "Harvest festivals fall where the crop seasons end",
+   "term": "Harvest festivals",
+   "concept": "Harvest festivals fall where the crop seasons end.",
    "status": "defined",
    "definition": "A harvest festival is a celebration held when a main crop of the region has been gathered.",
-   "description": "Look at a calendar of Indian festivals beside a calendar of crops, and they match. In the middle of January, the samba rice is in, and Tamil Nadu celebrates Pongal. In the same week come Magh Bihu in Assam, Makar Sankranti across many states and Lohri in Punjab. In the middle of April, the wheat is ripe, and Punjab celebrates Baisakhi. Onam in Kerala comes in August or September, after the first paddy harvest. Nuakhai in western Odisha welcomes the new rice. Wangala, the festival of the Garo people of Meghalaya, follows their harvest. The festivals differ, and the reason is shared: the food for the coming year is safe.",
+   "description": "The seasons give the farming year its shape, and the festival year follows it. Look at a calendar of Indian festivals beside a calendar of crops, and they match.\n\nIn the middle of January, the samba rice is in, and Tamil Nadu celebrates Pongal. In the same week come Magh Bihu in Assam, Makar Sankranti across many states and Lohri in Punjab. In the middle of April, the wheat is ripe, and Punjab celebrates Baisakhi.\n\nOnam in Kerala comes in August or September, after the first paddy harvest. Nuakhai in western Odisha welcomes the new rice. Wangala, the festival of the Garo people of Meghalaya, follows their harvest. The festivals differ, and the reason is shared: the food for the coming year is safe.",
    "examples": [
     "At Pongal, new rice is boiled with milk and jaggery until the pot flows over.",
     "At Magh Bihu, people in Assam build a feast house of straw and bamboo from the harvested fields.",
@@ -166,10 +172,11 @@
    "context": "This card shows how the crop seasons shape the festival year."
   },
   {
-   "concept": "Growing a crop is a fixed order of jobs, from preparing the field to storing the grain",
+   "term": "The farming year",
+   "concept": "Growing a crop is a fixed order of jobs, from the field to the grain bin.",
    "status": "defined",
    "definition": "The main jobs of crop growing come in this order. First comes preparing the soil. Then come sowing, adding manure or fertiliser, irrigating, weeding and protecting the crop. Last come harvesting, threshing and winnowing, and storing.",
-   "description": "Each job prepares for the next, so the order cannot be shuffled. The soil is loosened before seeds go in, because a root cannot enter a hard crust. Seeds are sown before the crop can be fed and watered. Other plants are removed while the crop is young, before they shade it. The crop is guarded while the grain fills. It is harvested when ripe and dry, then threshed to free the grain, winnowed to clean it, and stored. A farmer who misses the right week for one job pays for it in every job after.",
+   "description": "So far we have seen where and when crops grow. Now we follow what a farmer does. Each job prepares for the next, so the order cannot be shuffled.\n\nPicture a path through a field with signposts. First the soil is loosened before seeds go in, because a root cannot enter a hard crust. Seeds are sown before the crop can be fed and watered. Other plants are removed while the crop is young, before they shade it. The crop is guarded while the grain fills.\n\nAt the end it is harvested when ripe and dry, threshed (beaten to free the grain), winnowed (cleaned with wind) and stored. A farmer who misses the right week for one job pays for it in every job after.",
    "examples": [
     "Tiruvalluvar listed the jobs about 2,000 years ago in the Tirukkural, kural 1038. He said that manuring does more good than ploughing. After weeding, he said, guarding the crop does more good than watering.",
     "For cotton, picking replaces threshing: the white bolls are picked by hand over several weeks.",
@@ -181,10 +188,11 @@
    "context": "This card lists the jobs of the farming year in order. The next cards take them one at a time."
   },
   {
-   "concept": "Preparing the field: tilling loosens soil, and a squeezed lump tells the farmer when to start",
+   "term": "Preparing the field",
+   "concept": "Tilling loosens the soil, and a squeezed lump tells the farmer when to start.",
    "status": "defined",
    "definition": "Tilling, or ploughing, is breaking and turning the top layer of soil. Tilth is the crumbly condition of soil that is ready for seed.",
-   "description": "Tilling opens the soil so that air, water and roots can enter. It also buries the remains of the last crop. The timing matters. Before tilling, a farmer digs a lump from a hand's depth and squeezes it. If the lump breaks into crumbs, the soil holds the right moisture, and the field is ready. If it stays a sticky ball or smears like paste, the field is too wet, and farmers call it raw. Ploughing raw soil presses it into hard clods. If the lump is dust that will not hold together, the field is too dry, and the farmer waits for rain.",
+   "description": "The first job is preparing the field. Tilling opens the soil so that air, water and roots can enter. It also buries the remains of the last crop.\n\nThe timing matters, so a farmer tests the soil. Dig a lump from a hand's depth and squeeze it. If the lump breaks into crumbs, the soil holds the right moisture, and the field is ready. If it stays a sticky ball or smears like paste, the field is too wet, and farmers call it raw. Ploughing raw soil presses it into hard clods. If the lump is dust that will not hold together, the field is too dry, and the farmer waits for rain.\n\nA field in the crumbly state is said to have good tilth.",
    "examples": [
     "After ploughing, a flat wooden plank is dragged across the field to break clods and level the surface, so that water spreads evenly.",
     "Black soil is ploughed in the short time after the first rains, when it is neither rock-hard nor sticky.",
@@ -204,10 +212,11 @@
    "context": "This card covers the first job, preparing the soil, and the farmer's squeeze test for the right day to till."
   },
   {
-   "concept": "To plough or not to plough: farmers and scientists disagree",
+   "term": "To plough or not",
+   "concept": "Some farmers plough and some do not, and the best choice depends on soil, crop and rain.",
    "status": "debated",
    "definition": "No-till farming is sowing seed into unploughed soil through the remains of the last crop.",
-   "description": "People have ploughed for thousands of years, and it works. But ploughing also has costs. Loose bare soil is easily carried off by rain and wind. Turning the soil breaks up the threads of fungi and the burrows of earthworms. It lets the dark, rich part of the soil, the humus, break down faster. So some farmers now leave the stubble standing and cut a thin slot for each row of seed. Others find that without the plough, other plants take over the field and the soil packs hard. The answer seems to depend on the soil, the crop and the rain.",
+   "description": "Ploughing is the oldest way to prepare a field, and not everyone agrees it is best. People have ploughed for thousands of years, and it works.\n\nBut ploughing also has costs. Loose bare soil is easily carried off by rain and wind. Turning the soil breaks up the threads of fungi and the burrows of earthworms. It lets humus, the dark, rich part of the soil, break down faster. So some farmers now leave the stubble, the cut stalks of the last crop, standing and cut a thin slot for each row of seed. This is called no-till farming.\n\nOthers find that without the plough, other plants take over the field and the soil packs hard. The answer seems to depend on the soil, the crop and the rain.",
    "examples": [
     "In Punjab and Haryana, a machine called the Happy Seeder sows wheat straight into rice stubble, so the stubble need not be burnt.",
     "In the 1930s, ploughed grassland in the middle of the United States dried and blew away in huge dust storms, an event called the Dust Bowl."
@@ -230,10 +239,11 @@
    "context": "This card presents an open debate about the oldest job in farming."
   },
   {
-   "concept": "Choosing and treating seed: good seeds are picked out and coated to protect them",
+   "term": "Choosing and treating seed",
+   "concept": "Good seeds are picked out, then coated to protect them.",
    "status": "defined",
    "definition": "Seed treatment is coating or soaking seeds before sowing, with a chemical or with helpful microbes, to protect them from disease and help them sprout evenly.",
-   "description": "A crop can be no better than its seed. First the farmer picks out full, heavy seeds. Then the seeds are treated. Soil holds fungi and bacteria who can rot a seed before the shoot comes up. A thin coat of fungicide, a chemical that stops fungi, protects the seed for the first weeks. Many farmers now use bio-fertilisers and other helpful microbes as the coat. Rhizobium bacteria are put on pulse seeds, and they later fix nitrogen in the roots. A fungus called Trichoderma guards the young root from other fungi. Treated seeds sprout together, so the crop grows evenly. Chemically treated seed is poisonous to eat, and children never handle it.",
+   "description": "Next the farmer chooses what to sow. A crop can be no better than its seed. First the farmer picks out full, heavy seeds.\n\nThen the seeds are treated. Soil holds fungi and bacteria who can rot a seed before the shoot comes up. A thin coat of fungicide, a chemical that stops fungi, protects the seed for the first weeks. Many farmers now use bio-fertilisers and other helpful microbes as the coat. Rhizobium bacteria are put on pulse seeds. Later they fix nitrogen in the roots, which turns nitrogen from the air into food the plant can use. A fungus called Trichoderma guards the young root from other fungi.\n\nTreated seeds sprout together, so the crop grows evenly. Chemically treated seed is poisonous to eat, and children never handle it.",
    "examples": [
     "To pick good paddy seed, farmers in Tamil Nadu and many other places pour the seed into salt water. Light, empty seeds float and are skimmed off. Heavy seeds sink and are kept.",
     "Treated seed sold in packets is often dyed a bright colour, as a warning that it is not food.",
@@ -253,10 +263,11 @@
    "context": "This card covers seed selection and seed treatment, which come just before sowing."
   },
   {
-   "concept": "Sowing: each seed needs the right depth and enough room",
+   "term": "Sowing",
+   "concept": "Each seed needs the right depth and enough room.",
    "status": "defined",
    "definition": "Sowing is placing seeds in the soil. A seed drill is a tool that drops seeds in rows at an even depth and spacing.",
-   "description": "A seed sown too deep uses up the food stored inside her before the shoot reaches the light. A seed left on top dries out or is eaten by birds. Seeds sown too close fight each other for light, water and minerals. So sowing means placing each seed at the right depth, with the right gap. Scattering seed by hand, called broadcasting, is quick but uneven. A seed drill drops seeds through tubes into furrows and covers them. Some crops, such as paddy, ragi, tomato and chilli, are raised in a nursery and then transplanted with a proper gap.",
+   "description": "With good seed in hand, we sow. Picture three seeds. One is sown too deep and uses up the food stored inside her before the shoot reaches the light. One is left on top and dries out or is eaten by birds. The third is placed at the right depth, and grows strong.\n\nSeeds sown too close also fight each other for light, water and minerals. So sowing means placing each seed at the right depth, with the right gap.\n\nScattering seed by hand, called broadcasting, is quick but uneven. A seed drill drops seeds through tubes into furrows, the small grooves in the soil, and covers them. Some crops, such as paddy, ragi, tomato and chilli, are raised in a nursery and then transplanted with a proper gap.",
    "examples": [
     "A small seed such as mustard is sown about 2 centimetres deep. A large seed such as groundnut goes about 5 centimetres deep.",
     "Farmers in Karnataka and the Telugu states have long used a bamboo seed drill pulled by bullocks. It is a koorige in Kannada and a gorru in Telugu.",
@@ -268,10 +279,11 @@
    "context": "This card covers sowing, the second job of the farming year."
   },
   {
-   "concept": "Manure feeds the soil's living community, and fertiliser feeds the plant directly",
+   "term": "Manure and fertiliser",
+   "concept": "Manure feeds the soil's living community. Fertiliser feeds the plant directly.",
    "status": "defined",
    "definition": "Manure is rotted dung and plant remains. Fertiliser is a factory-made salt that supplies particular minerals, mainly nitrogen, phosphorus and potassium.",
-   "description": "Every harvest carries minerals away from the field inside the grain. Something must put them back. Manure does it slowly. Soil microbes and worms eat the manure, and their droppings release minerals over months. Manure also adds humus, which makes soil crumbly and helps it hold water. Fertiliser does it fast. The salts dissolve in soil water and reach the roots within days. Fertiliser adds no humus. Too much of it washes into ponds and rivers, where it feeds a thick growth of algae. Most Indian farmers use some of both.",
+   "description": "Once the seed is in, the crop must be fed. Every harvest carries minerals away from the field inside the grain. Something must put them back.\n\nManure does it slowly. Soil microbes and worms eat the manure, and their droppings release minerals over months. Manure also adds humus, which makes soil crumbly and helps it hold water.\n\nFertiliser does it fast. The salts dissolve in soil water and reach the roots within days. Fertiliser adds no humus. Too much of it washes into ponds and rivers, where it feeds a thick growth of algae. Most Indian farmers use some of both.",
    "examples": [
     "Green manure is a crop such as dhaincha or sunn hemp, grown only to be ploughed back into the field while still green.",
     "Vermicompost is manure made by earthworms from kitchen and farm waste.",
@@ -295,10 +307,11 @@
    "context": "This card covers the third job, adding manure and fertiliser, and how the two differ."
   },
   {
-   "concept": "Irrigation: giving a crop water at the right time, from wells, canals, tanks or drip pipes",
+   "term": "Irrigation",
+   "concept": "Irrigation gives a crop water at the right time, from canals, wells, tanks or pipes.",
    "status": "defined",
    "definition": "Irrigation is supplying water to crops by human effort, when rain alone is not enough or does not come at the right time.",
-   "description": "A crop needs water most at certain times: when sprouting, when flowering and when the grain is filling. Rain does not keep to that timetable. So farmers store and move water. A canal brings river water to fields. A well or tube well lifts groundwater. A tank stores monsoon rain for the dry months. Flooding a whole field is the oldest way and wastes the most water. A sprinkler throws water like rain. Drip irrigation sends water through thin pipes and lets it out drop by drop at each plant's roots, which saves a large part of the water.",
+   "description": "A fed crop also needs water. A crop needs water most at certain times: when sprouting, when flowering and when the grain is filling. Rain does not keep to that timetable. So farmers store and move water.\n\nA canal brings river water to fields. A well or tube well lifts groundwater. A tank stores monsoon rain for the dry months.\n\nHow the water is given matters as much. Flooding a whole field is the oldest way and wastes the most water. A sprinkler throws water like rain. Drip irrigation sends water through thin pipes and lets it out drop by drop at each plant's roots, which saves a large part of the water.",
    "examples": [
     "The Kallanai, or Grand Anicut, is a stone weir across the Kaveri in Tamil Nadu. It is credited to the Chola king Karikala, about 2,000 years ago. It still sends water into the delta's canals.",
     "South India has many thousands of old tanks, called eri in Tamil and kere in Kannada, built to hold rain for the fields below.",
@@ -318,10 +331,11 @@
    "context": "This card covers irrigation, the fourth job of the farming year."
   },
   {
-   "concept": "Weeding: a 'weed' is the farmer's word for a plant growing where the crop was meant to grow",
+   "term": "Weeding",
+   "concept": "A weed is a plant growing where the crop was meant to grow.",
    "status": "defined",
    "definition": "A weed is any plant that grows in a field without being sown, and competes with the crop for light, water and minerals. Weeding is removing such plants.",
-   "description": "The soil of a field holds thousands of seeds of other plants, waiting. When the farmer waters and manures the crop, these plants grow too, often faster than the crop. If they are left, the harvest can fall by a third or more. So they are pulled by hand, cut with a hoe, or buried by a tool run between the rows. Some farmers spray chemicals called herbicides. The word 'weed' describes a plant's place and not the plant's kind. The same plant can be unwanted in one field and sown on purpose in the next.",
+   "description": "As the crop grows, so do others. The soil of a field holds thousands of seeds of other plants, waiting. When the farmer waters and manures the crop, these plants grow too, often faster than the crop.\n\nIf they are left, the harvest can fall by a third or more. So they are pulled by hand, cut with a hoe, or buried by a tool run between the rows. Some farmers spray chemicals called herbicides.\n\nNow the name. The word 'weed' describes a plant's place and not the plant's kind. The same plant can be unwanted in one field and sown on purpose in the next.",
    "examples": [
     "Bathua comes up by herself in wheat fields of North India, and people cook her leaves as a green.",
     "Many greens sold in Tamil Nadu markets, such as ponnanganni and kuppaikeerai, also grow unsown at field edges.",
@@ -341,10 +355,11 @@
    "context": "This card covers weeding, and questions the label 'weed' while teaching what farmers mean by it."
   },
   {
-   "concept": "Protecting the crop: insects, fungi, birds and rats also eat it, and farmers have many ways to share less",
+   "term": "Protecting the crop",
+   "concept": "Many beings eat a crop, and farmers have many ways to share less.",
    "status": "defined",
    "definition": "Crop protection is everything done to keep a crop from being eaten or diseased. A pesticide is a poison used to kill living beings who damage crops. Farmers call those beings pests.",
-   "description": "A field of one crop is a feast for any being who eats that crop. Caterpillars, aphids, fungi, rats and birds all come. Farmers have many answers. They change the crop each season, so that the eaters of one crop do not build up. They grow two crops mixed. They welcome spiders, ladybird beetles, owls and frogs, who eat the eaters. They spray neem. They also spray pesticides, which work fast and can harm bees, fish, birds and people. Pesticides are handled only by trained grown-ups wearing gloves, a mask and full clothing. Children never touch, open or smell them. If someone swallows or breathes a pesticide, a grown-up calls 112 at once.",
+   "description": "A crop that has grown well becomes food for others. A field of one crop is a feast for any being who eats that crop. Caterpillars, aphids, fungi, rats and birds all come.\n\nFarmers have many answers. They change the crop each season, so that the eaters of one crop do not build up. They grow two crops mixed. They welcome spiders, ladybird beetles, owls and frogs, who eat the eaters. They spray neem.\n\nThey also spray pesticides, which work fast and can harm bees, fish, birds and people. Pesticides are handled only by trained grown-ups wearing gloves, a mask and full clothing. Children never touch, open or smell them. If someone swallows or breathes a pesticide, a grown-up calls 112 at once.",
    "examples": [
     "Marigold planted around tomato draws certain caterpillar moths away from the tomato plants.",
     "A T-shaped stick in a field gives owls and drongos a perch from which to hunt.",
@@ -368,10 +383,11 @@
    "context": "This card covers crop protection, including why farm chemicals are never for children to handle."
   },
   {
-   "concept": "Harvesting, threshing, winnowing and storing: the last jobs decide how much of the crop is kept",
+   "term": "Harvest and storage",
+   "concept": "The last jobs of harvesting, threshing, winnowing and storing decide how much grain is kept.",
    "status": "defined",
    "definition": "Harvesting is cutting or picking the ripe crop. Threshing separates grain from stalks. Winnowing uses wind to remove the light husk. Storage keeps the dry grain safe.",
-   "description": "A crop is harvested when the grain is hard and the plant has turned dry and golden. Cut too early, and the grain is soft and shrivels. Cut too late, and the grain falls to the ground. After cutting comes threshing, by beating, by the feet of bullocks or by machine. Winnowing follows. Then the grain is dried in the sun until a grain cracks between the teeth. Only dry grain is stored, in bins, sacks or silos, away from damp, insects and rats. A part of the best grain is kept apart as seed, and the farming year can begin again.",
+   "description": "At last the crop is ready, and the final jobs decide how much is kept. A crop is harvested when the grain is hard and the plant has turned dry and golden. Cut too early, and the grain is soft and shrivels. Cut too late, and the grain falls to the ground.\n\nAfter cutting comes threshing, by beating, by the feet of bullocks or by machine. Winnowing follows. Then the grain is dried in the sun until a grain cracks between the teeth.\n\nOnly dry grain is stored, in bins, sacks or silos, away from damp, insects and rats. A part of the best grain is kept apart as seed, and the farming year can begin again.",
    "examples": [
     "A combine harvester cuts, threshes and winnows in one machine as it drives across the field.",
     "Dried neem leaves are mixed into stored grain in many Indian homes to keep insects away.",
@@ -383,10 +399,11 @@
    "context": "This card completes the list of jobs in the farming year."
   },
   {
-   "concept": "Soil erosion: moving water and wind carry away the topsoil far faster than it forms",
+   "term": "Soil erosion",
+   "concept": "Water and wind carry topsoil away far faster than it forms.",
    "status": "defined",
    "definition": "Soil erosion is the removal of the top layer of soil by rain, running water or wind. Topsoil is the dark upper layer, usually about a hand's length deep, where most roots and soil life are found.",
-   "description": "A raindrop hits bare soil hard enough to knock grains loose. Running water then carries them downhill. At first the water takes a thin, even sheet of soil, which nobody notices. Next it cuts finger-wide channels called rills. Over years the rills deepen into gullies too wide to cross. In dry places, wind lifts loose soil and carries it away as dust. What is lost is the topsoil, the most fertile part. A layer of soil one centimetre thick can take a few hundred years to form. A single heavy storm can remove that much from a bare slope.",
+   "description": "All these jobs need the soil to stay put, so now we ask how it is lost. Picture a heavy storm on a bare slope. A raindrop hits bare soil hard enough to knock grains loose. Running water then carries them downhill.\n\nAt first the water takes a thin, even sheet of soil, which nobody notices. Next it cuts finger-wide channels called rills. Over years the rills deepen into gullies too wide to cross. In dry places, wind lifts loose soil and carries it away as dust.\n\nThis loss is soil erosion. What is lost is the topsoil, the most fertile part. A layer of soil one centimetre thick can take a few hundred years to form. A single heavy storm can remove that much from a bare slope.",
    "examples": [
     "The ravines along the Chambal river in Madhya Pradesh, Rajasthan and Uttar Pradesh are gullies cut over centuries, some of them many metres deep.",
     "In the Thar desert, wind moves sand dunes onto fields and roads.",
@@ -406,10 +423,11 @@
    "context": "This card explains what soil erosion is and how fast it works compared with soil forming."
   },
   {
-   "concept": "Keeping soil in place: cover it, hold it with roots, and slow the water down",
+   "term": "Keeping soil in place",
+   "concept": "Cover the soil, hold it with roots, and slow the water down.",
    "status": "defined",
    "definition": "Soil conservation is the set of methods that keep soil from being carried away. Contour ploughing is ploughing across a slope, along lines of equal height. A terrace is a flat step cut into a hillside. A bund is a low earth wall.",
-   "description": "Every method of soil conservation does one of three things. Some cover the soil, so that raindrops strike leaves or straw and not bare ground. Cover crops and mulch do this. Some bind the soil with roots. Grass strips and trees do this. Some slow the water, so that it soaks in and drops its load. Ploughing across the slope makes each furrow a tiny dam. Terraces turn a steep hill into a staircase of flat fields. Bunds and small check dams stop water in the gullies. In windy places, rows of trees called shelter belts slow the wind.",
+   "description": "If erosion is the loss, soil conservation is the answer. Every method does one of three things.\n\nSome cover the soil, so that raindrops strike leaves or straw and not bare ground. Cover crops and mulch do this. Some bind the soil with roots. Grass strips and trees do this. Some slow the water, so that it soaks in and drops its load.\n\nPloughing across the slope makes each furrow a tiny dam. Terraces turn a steep hill into a staircase of flat fields. Bunds and small check dams stop water in the gullies. In windy places, rows of trees called shelter belts slow the wind.",
    "examples": [
     "Terraced fields climb the hills of Uttarakhand, Sikkim, Nagaland and the Nilgiris.",
     "Vetiver, a grass native to India and called khus in Hindi, has roots that go down two metres or more. Farmers in Karnataka grow vetiver in hedges across slopes.",
@@ -429,10 +447,11 @@
    "context": "This card gives the methods that prevent erosion, and the one idea behind them."
   },
   {
-   "concept": "Shifting cultivation, called jhum: damage to forest soil, or old wisdom?",
+   "term": "Shifting cultivation",
+   "concept": "Jhum farmers rest each patch for years, and people disagree on whether it harms the soil.",
    "status": "debated",
    "definition": "Shifting cultivation is clearing a patch of forest, burning the cut plants, and farming the patch for a year or two. Then the patch is left to regrow for many years while another patch is farmed.",
-   "description": "Many hill communities of Northeast India, central India and other parts of the world farm in this way. In the Northeast it is called jhum. The ash feeds the soil. Many crops are sown mixed together: rice, maize, millets, beans, pumpkins, chillies. After a year or two the patch is left, and the forest grows back and rebuilds the soil. For about a hundred years, governments called this wasteful and tried to stop it. Research since the 1970s tells a more careful story.",
+   "description": "Here is one very old way of farming that people still argue about. Many hill communities of Northeast India, central India and other parts of the world farm in this way. In the Northeast it is called jhum.\n\nPicture a forest hill. A patch is cleared and burnt, and the ash feeds the soil. Many crops are sown mixed together: rice, maize, millets, beans, pumpkins, chillies. After a year or two the patch is left, and the forest grows back and rebuilds the soil.\n\nFor about a hundred years, governments called this wasteful and tried to stop it. Research since the 1970s tells a more careful story. Read the views below.",
    "examples": [
     "A single jhum field in Nagaland or Mizoram may hold twenty or more kinds of crops growing together.",
     "In Nagaland, farmers keep alder trees standing in jhum fields. Bacteria in the alder's roots add nitrogen to the soil."
@@ -455,10 +474,11 @@
    "context": "This card presents a debate about a kind of farming practised by many Adivasi and hill communities."
   },
   {
-   "concept": "Is soil alive? A handful holds billions of living beings, and 'life' has no final definition",
+   "term": "Is soil alive?",
+   "concept": "A handful of soil holds billions of living beings, and science has no final definition of life.",
    "status": "idea",
    "definition": "Soil is a mixture of rock grains, humus, water, air and living beings. Biologists have no single agreed definition of life.",
-   "description": "The rock grains in soil are not alive. But a teaspoon of fertile soil holds billions of bacteria, metres of fungal threads, and many tiny animals. Together they breathe. They digest. They build crumbs and channels, and the soil changes when they die. Soil with all of them removed is only rock powder, and crops fail in it. So is soil a thing with living beings in it, or is soil itself a living body? Science uses working definitions of life, and soil sits at the edge of them. What would you want to measure before you decided?",
+   "description": "We end where we began, with a handful of soil. The rock grains in it are not alive.\n\nBut a teaspoon of fertile soil holds billions of bacteria, metres of fungal threads, and many tiny animals. Together they breathe. They digest. They build crumbs and channels, and the soil changes when they die. Soil with all of them removed is only rock powder, and crops fail in it.\n\nSo is soil a thing with living beings in it, or is soil itself a living body? Science uses working definitions of life, and soil sits at the edge of them. What would you want to measure before you decided?",
    "examples": [
     "A sealed jar of moist garden soil uses up oxygen and gives out carbon dioxide, as a breathing animal does.",
     "Soil that has been heated enough to kill its microbes grows weaker plants, even when the same minerals are added back.",
