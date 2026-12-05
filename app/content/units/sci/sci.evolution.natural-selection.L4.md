@@ -50,160 +50,300 @@
 - **Survival of the fittest**: A phrase coined by Herbert Spencer in 1864. In biology, fit means suited to the place, so that a living being leaves more young there. It does not mean strongest. *e.g.* Dark moths were fit on sooty bark and unfit on clean bark. They were the same moths, so fit is about the place.
 
 ## Explanations
-### Members of one species are never all alike · *defined*
+### Variation · *defined*
+**In short:** Members of one kind are never all alike.
+
 **Definition:** Variation means the differences between members of the same species.
 
-A species is one kind of living being, such as the peppered moth, the house crow or the neem tree. Scientists have no single agreed way to say exactly where one species ends and the next begins, but the word works well for everyday use. Look closely at any species and you find differences. Most peppered moths are white with black speckles, like pepper on rice. A few are dark all over. Some are in between. These differences are called variation. Without variation, nothing in this lesson could happen.
+Let us begin with something you can see for yourself. A species is one kind of living being, such as the peppered moth, the house crow or the neem tree. Scientists have no single agreed way to say exactly where one species ends and the next begins, but the word works well for everyday use.
+
+Now look closely at one species. Most peppered moths are white with black speckles, like pepper on rice. A few are dark all over. Some are in between.
+
+These differences are called variation. It is the first of three facts we will gather. Without variation, nothing in this lesson could happen.
 - e.g. Ten street dogs in one lane differ in size, coat, ear shape and boldness.
 - e.g. Shell a pod of peas or a handful of groundnuts. No two seeds are the same size.
 - e.g. On one hibiscus bush, some flowers have slightly longer petals than others.
-### Many features pass from parents to their young · *defined*
+### Inheritance · *defined*
+**In short:** Young get many features from their parents.
+
 **Definition:** A feature is inherited when young get it from their parents through genes. Genes are the instructions, made of DNA, that are copied into every cell.
 
-Dark peppered moths mostly have dark young. Pale ones mostly have pale young. The colour is written in the moth's genes, and genes are copied from parent to egg. Not every feature passes on. A moth who loses a piece of wing to a bird does not lay eggs that hatch into moths with torn wings. Only what is in the genes is handed down. This is the second thing natural selection needs.
+The moths differ. The next question is whether those differences pass to the young. Picture dark moths and their eggs. Dark moths mostly have dark young. Pale ones mostly have pale young.
+
+The colour is written in the moth's genes, and genes are copied from parent to egg. Not every feature passes on. A moth who loses a piece of wing to a bird does not lay eggs that hatch into moths with torn wings. Only what is in the genes is handed down.
+
+This is the second of our three facts.
 - e.g. Breeders in England in the early 1900s crossed dark and pale peppered moths and counted the young. Dark behaved as one inherited feature.
 - e.g. A dog whose tail is cut short still has puppies with full tails.
 - e.g. A person who builds strong arms by carrying water does not have babies with stronger arms because of it.
 - **Jean-Baptiste Lamarck, a French naturalist, in 1809:** Lamarck held that changes a body gains during life are passed to the young. It was a careful idea for its time, and Darwin partly accepted it. Tests since then have not found it for features like a torn wing or a strong arm.
 - **Scientists who study epigenetics, since the 1990s:** Some marks that sit on DNA and switch genes on or off can pass to the next generation or two. In plants this is well shown. How much it matters over many generations is still argued.
-### Far more young are born than can live · *defined*
+### Too many young · *defined*
+**In short:** Far more young are born than can live.
+
 **Definition:** Every species makes more young than the place can feed, so most young die before they have young of their own.
 
-One female peppered moth can lay about 2,000 eggs. If every egg became a moth and every pair did the same, the land would be buried in moths within a few years. The land is not buried. So nearly all of them must die young. Charles Darwin did this sum for elephants, the slowest breeders he knew. By his own count, one pair would have about fifteen million living descendants after five hundred years. He later corrected the sum, but the point held. This is the third thing natural selection needs.
+The third fact is about numbers. Think of one female peppered moth. She can lay about 2,000 eggs. Suppose every egg became a moth and every pair did the same. The land would be buried in moths within a few years.
+
+The land is not buried, so nearly all of them must die young. Charles Darwin did this sum for elephants, the slowest breeders he knew. By his own count, one pair would have about fifteen million living descendants after five hundred years. He later corrected the sum, but the point held.
+
+This is the third fact.
 - e.g. A neem tree drops thousands of seeds a year. A lane does not fill with neem trees.
 - e.g. A female house fly can lay several hundred eggs in her short life.
 - e.g. Suppose the number of crows in your town is about the same as last year. Then each pair raised only about two young who lived to take their place.
 - **Thomas Malthus, an English writer, in 1798:** Malthus wrote that people multiply faster than their food can. Both Darwin and Wallace said that reading Malthus gave them the missing piece. Many later writers have argued that Malthus was wrong about people, who can change how they grow food.
 - **Charles Darwin, in 1859, on the word 'struggle':** Darwin used 'struggle for existence' in a wide sense. A seedling at the edge of a desert struggles against drought, and no neighbour fights it. Many young die from cold, drought, disease or being eaten, and not from a fight between two neighbours.
-### Natural selection: put the three together and the group must change · *defined*
+### Natural selection · *defined*
+**In short:** Put the three facts together and a group must change.
+
 **Definition:** Natural selection is what happens when members of a species differ, and the differences are inherited. Some differences help their owners leave more young. Those differences become more common in each generation.
 
-Now join the three cards. The moths differ. The differences pass to their young. Most young die. If death were pure luck, the mix of colours would stay about the same. But suppose birds find one colour more easily. Then moths of the other colour live a little longer and lay more eggs. Their colour passes on. In the next generation that colour is a little more common. Nobody plans this and no moth has to try. It follows from the three facts, as surely as a sum.
+Now join the three facts. The moths differ. The differences pass to their young. Most young die.
+
+If death were pure luck, the mix of colours would stay about the same. But suppose birds find one colour more easily. Then moths of the other colour live a little longer and lay more eggs. Their colour passes on. So in the next generation, the next step from parents to young, that colour is a little more common.
+
+Nobody plans this and no moth has to try. It follows from the three facts, as surely as a sum. The examples below put numbers on it.
 - e.g. 100 moths: 50 pale and 50 dark. Birds eat 30 dark and 10 pale. Now 40 pale and 20 dark are left to lay eggs. The next generation is two-thirds pale.
 - e.g. In a dry year, grass plants with deeper roots set more seed, so the next year's field has more deep-rooted plants.
 - **Charles Darwin and Alfred Russel Wallace, in 1858:** Selection is the main reason living beings fit the places they live in.
 - **Motoo Kimura, a Japanese biologist, in 1968:** Many changes in DNA neither help nor harm. They spread or vanish by chance alone. So a great deal of the change between species is not selection at all. Most biologists now accept that both happen.
-### The peppered moth: from pale to dark in about fifty years · *defined*
+### The peppered moth's change · *defined*
+**In short:** Dark moths went from rare to nearly all in fifty years.
+
 **Definition:** Between 1848 and about 1895, peppered moths near English factory towns changed from nearly all pale to nearly all dark.
 
-Moth collecting was a popular hobby in England in the 1800s. Collectors kept dated specimens, so we have a record. The first dark peppered moth on record was caught in Manchester in 1848. Collectors prized such a moth because dark ones were so rare. By about 1895, around 98 of every 100 peppered moths in Manchester were dark. A peppered moth lives one year. So the change took fewer than fifty generations. In the countryside far from the factories, the moths stayed pale.
+Now we need a real case. Moth collecting was a popular hobby in England in the 1800s. Collectors kept dated specimens, moths pinned in boxes, so we have a record.
+
+The first dark peppered moth on record was caught in Manchester in 1848. Collectors prized such a moth because dark ones were so rare. By about 1895, around 98 of every 100 peppered moths in Manchester were dark.
+
+A peppered moth lives one year. So the change took fewer than fifty generations. In the countryside far from the factories, the moths stayed pale.
 - e.g. Manchester was the centre of England's cotton mills, which burned coal all day. Much of the cotton they spun had been grown in India.
 - e.g. More than 70 other kinds of moth in Britain also became darker in the factory regions during the same years.
-### Why dark? Soot changed the trees, and birds hunt by sight · *defined*
+### Camouflage · *defined*
+**In short:** A moth that matches the tree is hidden from birds.
+
 **Definition:** Camouflage is a colour or pattern that makes a living being hard to see against their background.
 
-Peppered moths fly at night and rest on trees by day. Clean bark is often covered in lichens, which are pale, crusty living beings made of a fungus and tiny algae living together. A speckled moth on lichen is very hard to see. Coal smoke did two things. Its gases killed the lichens, and its soot blackened the bark. Now a pale moth stood out, and a dark moth was hidden. In 1896 the English moth expert J. W. Tutt suggested that birds were eating the moths they could see. The change in the trees had changed which moth was hidden.
+The record shows what happened. Now we ask why. Peppered moths fly at night and rest on trees by day. Clean bark is often covered in lichens, which are pale, crusty living beings made of a fungus and tiny algae living together. A speckled moth on lichen is very hard to see.
+
+That hiding is called camouflage. Coal smoke did two things. Its gases killed the lichens, and its soot blackened the bark. Now a pale moth stood out, and a dark moth was hidden.
+
+In 1896 the English moth expert J. W. Tutt suggested that birds were eating the moths they could see. The change in the trees had changed which moth was hidden.
 - e.g. A green grasshopper on dry brown grass is easy to spot. The same grasshopper on wet green grass is not.
 - e.g. A garden lizard on a tree trunk is often noticed only when the lizard moves.
 - **J. W. Tutt, in 1896:** Birds remove the moths that show up against the bark. That is enough to explain the change.
-- **Some biologists of the early 1900s, such as J. W. Heslop Harrison:** Soot and chemicals on the leaves that caterpillars ate turned the moths dark directly. Other scientists could not repeat his experiments. Breeding also showed that the dark colour was inherited, whatever the caterpillars ate.
-### How strong was the selection? J. B. S. Haldane did the sum · *defined*
+- **Some biologists of the early 1900s, such as J. W. Heslop Harrison:** Soot and chemicals on the leaves that caterpillars ate turned the moths dark. Other scientists could not repeat his experiments. Breeding also showed that the dark colour was inherited, whatever the caterpillars ate.
+### How strong selection is · *defined*
+**In short:** How fast a feature spreads shows how strong selection was.
+
 **Definition:** The strength of selection can be worked out from how fast a feature spreads through a group.
 
-In 1924 the biologist J. B. S. Haldane asked a new kind of question. How much better must a dark moth survive, for dark to go from very rare to nearly all in about fifty years? He worked it out with algebra. His answer was large. By one of his sums, for every three dark moths that lived to lay eggs, only about two pale moths did. Before this, many biologists thought selection was always too weak to notice. Haldane later moved to India in 1957, became an Indian citizen, and worked in Kolkata and Bhubaneswar.
+We know dark moths won. How big was their edge? In 1924 the biologist J. B. S. Haldane asked a new kind of question. How much better must a dark moth survive, for dark to go from very rare to nearly all in about fifty years?
+
+He worked it out with algebra. His answer was large. By one of his sums, for every three dark moths that lived to lay eggs, only about two pale moths did. Before this, many biologists thought selection was always too weak to notice.
+
+Haldane later moved to India in 1957, became an Indian citizen, and worked in Kolkata and Bhubaneswar.
 - e.g. A small edge adds up. If one colour leaves just 1 extra young in every 100, that colour can still take over a group in about a thousand generations or more.
 - e.g. The moths' edge was about 50 extra in every 100, so it took only about fifty generations.
-### Testing the idea: Bernard Kettlewell's two woods · *defined*
+### Kettlewell's two woods · *defined*
+**In short:** Marked moths were eaten just as the idea predicted.
+
 **Definition:** A prediction is what must happen if an idea is true. A test checks the prediction.
 
-Tutt's idea made a prediction. In a sooty wood, pale moths should be eaten more. In a clean wood, dark moths should be eaten more. In the 1950s Bernard Kettlewell, an English doctor turned moth scientist, tested it. He bred moths, put a dot of paint under each wing and released them. Then he caught as many as he could in traps over the next nights. In a sooty wood near Birmingham in 1953, he got back about 27 of every 100 dark moths and about 13 of every 100 pale ones. In a clean wood in Dorset in 1955, the numbers were the other way round.
+A sum is not yet a test. Did the birds really do it? Tutt's idea made a prediction. In a sooty wood, pale moths should be eaten more. In a clean wood, dark moths should be eaten more.
+
+In the 1950s Bernard Kettlewell, an English doctor turned moth scientist, tested it. He bred moths, put a dot of paint under each wing and released them. Then he caught as many as he could in traps over the next nights.
+
+In a sooty wood near Birmingham in 1953, he got back about 27 of every 100 dark moths and about 13 of every 100 pale ones. In a clean wood in Dorset in 1955, the numbers were the other way round.
 - e.g. The scientist Niko Tinbergen filmed robins and other birds taking the moths from the trunks, and taking the easy-to-see ones first.
 - e.g. The same test in two opposite woods mattered. One wood alone could have been a fluke.
-### The doubts about the moth test, and how they were checked · *defined*
+### Checking the test · *defined*
+**In short:** A better, repeated test gave the same answer.
+
 **Definition:** A result is trusted more when other people repeat the test in a better way and get the same answer.
 
-From the 1980s, some scientists pointed out weak spots. Kettlewell released moths by day, in large numbers, and they often settled low on trunks. Wild peppered moths mostly rest higher up, under branches. In 2002 a writer, Judith Hooper, suggested he might have faked results. No evidence of faking was found. The scientist Michael Majerus decided to redo the test properly. From 2001 to 2007 he released 4,864 moths on a rural site near Cambridge, a few each night, letting them choose their own resting places. Then he watched birds through binoculars. Birds ate noticeably more of the dark moths there, where the trees are now clean.
+Good scientists check even famous tests. From the 1980s, some pointed out weak spots. Kettlewell released moths by day, in large numbers, and they often settled low on trunks. Wild peppered moths mostly rest higher up, under branches.
+
+In 2002 a writer, Judith Hooper, suggested he might have faked results. No evidence of faking was found.
+
+The scientist Michael Majerus decided to redo the test properly. From 2001 to 2007 he released 4,864 moths on a rural site near Cambridge, a few each night, letting them choose their own resting places. Then he watched birds through binoculars. Birds ate noticeably more of the dark moths there, where the trees are now clean.
 - e.g. Majerus died in 2009. Four colleagues finished the sums and published them in 2012.
 - e.g. It remains one of the largest experiments ever done on birds hunting moths.
 - **Critics such as the biologists Theodore Sargent and Jerry Coyne, in the 1990s:** The textbook photographs showed dead moths pinned to trunks, and the test did not copy how moths really rest. Coyne wrote that the famous example needed doing again. After Majerus's results, he accepted it.
 - **Michael Majerus, in 2007:** The weak spots were real, so the right answer was a better experiment. With the faults removed, birds still took more of the moths that showed.
-### Cleaner air, paler moths: the change ran backwards · *defined*
+### Selection can run backwards · *defined*
+**In short:** When the place changes back, the group can change back.
+
 **Definition:** Natural selection follows the surroundings. When the surroundings change back, the group can change back.
 
-In 1956 Britain passed the Clean Air Act, which cut coal smoke. Slowly the soot washed off and the lichens returned. The moths followed. At one much-studied place near Liverpool, more than 90 of every 100 peppered moths were dark in 1959. By the early 2000s, fewer than 10 of every 100 were. Dark had been the helpful colour for a century, and then it became the harmful one. So 'better' had never meant better in every place. It had meant better on those trees, in those years.
+If soot caused the change, clean air should undo it. In 1956 Britain passed the Clean Air Act, which cut coal smoke. Slowly the soot washed off and the lichens returned.
+
+The moths followed. At one much-studied place near Liverpool, more than 90 of every 100 peppered moths were dark in 1959. By the early 2000s, fewer than 10 of every 100 were.
+
+Dark had been the helpful colour for a century, and then it became the harmful one. So 'better' had never meant better in every place. It had meant better on those trees, in those years.
 - e.g. The same reversal was recorded in the United States, around Detroit, after its clean-air laws.
 - e.g. A thick coat helps a dog in Ladakh and troubles a dog in Chennai. Neither coat is the better one everywhere.
 - **Many people, in everyday talk:** Evolution is a climb towards better and higher forms. This picture is very common in books and cartoons.
 - **Most biologists today:** Selection has no direction of its own. It fits a group to the place they live in now, and it can undo its own work when the place changes.
-### Where the first dark moth came from: a change in DNA that came before the soot · *defined*
+### Mutation · *defined*
+**In short:** A mutation is a chance change in DNA.
+
 **Definition:** A mutation is a change in DNA that can be passed on. A mutation happens by chance, and not because the living being needs it.
 
-Soot did not make moths dark. So where did the dark colour come from? In 2016 a team in Liverpool led by Ilik Saccheri found the answer in the moths' DNA. In dark moths, an extra stretch of DNA about 22,000 letters long sits inside a gene called cortex. This stretch is a 'jumping gene', a piece of DNA who can copy themselves into a new place. From the DNA around the spot, the team worked out that the jump happened in about 1819. That was about thirty years before anyone caught a dark moth, and the jump happened in one single moth.
+We still have to ask where the dark colour came from. Soot did not make moths dark, so the colour must have been there already.
+
+Recall that genes are made of DNA, which is written in four kinds of letters. Sometimes a copy of DNA comes out changed, and that can be passed on. The copying slips at random. What the moth needs plays no part.
+
+In 1952 Esther Lederberg and Joshua Lederberg showed this with bacteria, tiny living beings of one cell. Some could survive a drug before any drug was added.
 - e.g. In 1952 Esther Lederberg and Joshua Lederberg pressed a velvet pad on a dish of bacteria. They stamped copies onto new dishes. Some bacteria could survive a drug, and they were already there before the drug was added.
-- e.g. A dark moth born in the year 1500 CE would probably have been eaten sooner than a pale moth, because the bark was pale. The same mutation was a handicap then.
 - **Evolutionary biologists since Darwin and Wallace:** Mutations arrive by chance. Selection only sorts the ones that are already there.
 - **John Cairns in 1988, and scientists who followed him:** Starving bacteria seemed to produce useful mutations more often than chance allows. Later work showed that stressed bacteria raise their rate of all mutations, harmful ones too. So a living cell can change how often the dice are thrown, though not which number comes up. How to describe this is still discussed.
-### Selection by people: farmers and breeders did it first · *defined*
+### The dark moth's jumping gene · *defined*
+**In short:** One jump in one moth's DNA made the dark colour.
+
+**Definition:** A jumping gene is a stretch of DNA that can copy itself into a new place in the DNA.
+
+Now we can find the first dark moth's mutation. In 2016 a team in Liverpool led by Ilik Saccheri looked in the moths' DNA. In dark moths, an extra stretch of DNA about 22,000 letters long sits inside a gene called cortex. This stretch is a 'jumping gene'.
+
+From the DNA around the spot, the team worked out that the jump happened in about 1819. That was about thirty years before anyone caught a dark moth, and the jump happened in one single moth.
+
+So the change came before the soot. When the bark was pale, the new colour was a handicap, as the example shows.
+- e.g. A dark moth born in the year 1500 CE would probably have been eaten sooner than a pale moth, because the bark was pale. The same mutation was a handicap then.
+### Selection by people · *defined*
+**In short:** People chose parents long before Darwin named the idea.
+
 **Definition:** Artificial selection is selection where people choose which plants or animals become the parents of the next generation.
 
-Long before anyone wrote about natural selection, farmers were selecting. Each harvest, a farmer keeps seed from the plants she likes best. Over thousands of years this made new forms. Indian farmers shaped many thousands of kinds of rice: tall ones for flood fields, quick ones for short rains, scented ones for feasts. One wild plant of the sea cliffs of Europe became cabbage, cauliflower and knol khol. Darwin kept pigeons and questioned breeders for years. He reasoned that people can change a species by choosing the parents. So life and death in the wild can do the same, more slowly and with nobody choosing.
+Selection did not wait for Darwin to name it. Long before anyone wrote about natural selection, farmers were selecting. Each harvest, a farmer keeps seed from the plants she likes best. Over thousands of years this made new forms.
+
+Indian farmers shaped many thousands of kinds of rice: tall ones for flood fields, quick ones for short rains, scented ones for feasts. One wild plant of the sea cliffs of Europe became cabbage, cauliflower and knol khol.
+
+Darwin kept pigeons and questioned breeders for years. He reasoned that people can change a species by choosing the parents. So life and death in the wild can do the same, more slowly and with nobody choosing.
 - e.g. The Rajapalayam, Chippiparai and Kombai dogs of Tamil Nadu and the Mudhol hound of Karnataka were each bred by local people for a job.
 - e.g. The seed-keeper Debal Deb grows more than a thousand old kinds of rice each year on a small farm in Odisha, to keep them alive.
 - e.g. Wild bananas are full of hard seeds. People chose plants with fewer seeds until the fruit had none.
 - **Farmers and herders across the world, for about ten thousand years:** Keep the best for seed. This is practical knowledge, passed on by doing, and most of it was never written down.
 - **Charles Darwin, in 1859:** The breeders' work is an experiment already done. It shows that a species can be changed a great deal by selection alone.
-### Charles Darwin: twenty years of collecting evidence · *defined*
+### Charles Darwin · *defined*
+**In short:** Darwin held his idea back for twenty years to gather proof.
+
 **Definition:** Charles Darwin was an English naturalist who worked out natural selection in about 1838 and published it in 1859.
 
-From 1831 to 1836 Darwin sailed round the world on a survey ship, the Beagle, collecting animals, plants and fossils. Back home he puzzled over what he had seen. In 1838 he read Malthus and the idea came together. Then he waited. He knew the idea would upset many people, and he wanted the evidence to be overwhelming. He spent eight years on barnacles alone. He bred pigeons. He wrote to hundreds of gardeners, farmers and travellers. By 1858 he had told only a few friends, and his big book was half written.
+Now to the people who found the idea. From 1831 to 1836 Darwin sailed round the world on a survey ship, the Beagle, collecting animals, plants and fossils. Fossils are remains of living beings kept in rock. Back home he puzzled over what he had seen. In 1838 he read Malthus and the idea came together.
+
+Then he waited. He knew the idea would upset many people, and he wanted the evidence to be overwhelming. He spent eight years on barnacles alone. He bred pigeons. He wrote to hundreds of gardeners, farmers and travellers.
+
+By 1858 he had told only a few friends, and his big book was half written.
 - e.g. On the Galápagos Islands he collected small birds from different islands. The bird expert John Gould later showed they were closely related species with different beaks.
 - e.g. Darwin's wife Emma Darwin read and corrected his drafts, and their children helped with his experiments on plants and worms.
-### Alfred Russel Wallace: the same idea, from the other side of the world · *defined*
+### Alfred Russel Wallace · *defined*
+**In short:** Wallace found the same idea by himself in 1858.
+
 **Definition:** Alfred Russel Wallace was a Welsh-born naturalist who worked out natural selection by himself in 1858, in the islands that are now Indonesia.
 
-Wallace had no family money. He paid his way by collecting birds and insects for sale. From 1854 he spent eight years in the islands of Southeast Asia and gathered more than 125,000 specimens. Much of the finding was done by local helpers. The best known is Ali, a young man from Sarawak. In February 1858 Wallace lay ill with fever. He thought about Malthus, and about why some animals live and some die. The answer came to him in an hour or two. He wrote it out and posted it to the one man he thought would care, Charles Darwin.
+In 1858 Darwin's quiet work was overtaken. Wallace had no family money. He paid his way by collecting birds and insects for sale. From 1854 he spent eight years in the islands of Southeast Asia and gathered more than 125,000 specimens. Much of the finding was done by local helpers. The best known is Ali, a young man from Sarawak.
+
+In February 1858 Wallace lay ill with fever. He thought about Malthus, and about why some animals live and some die. The answer came to him in an hour or two.
+
+He wrote it out and posted it to the one man he thought would care, Charles Darwin.
 - e.g. Ali collected many of Wallace's birds, including a bird of paradise new to science. Wallace wrote kindly of him and named him in his book.
 - e.g. On 1 July 1858, papers by both men were read aloud at a science meeting in London. Neither man was there. Wallace was still in the islands and did not know.
 - **Darwin's friends Charles Lyell and Joseph Hooker, who arranged the meeting:** Reading both papers together was fair to both. Darwin had the idea first and could prove it with dated letters. Wallace was named as an equal.
 - **Some later historians:** Wallace was not asked before his private letter was made public. He had less money and no powerful friends. The arrangement protected Darwin first.
 - **Alfred Russel Wallace himself:** He said he was pleased with how it was handled. He always called the idea Darwin's, and later titled his own book 'Darwinism'.
-### Who thought of it first? Older ideas about how living beings fit their places · *debated*
+### Earlier thinkers · *debated*
+**In short:** Others had parts of the idea before Darwin and Wallace.
+
 **Definition:** Several people wrote down parts of the idea of natural selection before Darwin and Wallace. Historians disagree about how much credit each should get.
 
-Darwin and Wallace were not the first to notice that living beings struggle and that some forms last while others vanish. What they added was the full argument and a mountain of evidence. Read the earlier voices and decide for yourself how close each came.
+So who thought of it first? Darwin and Wallace were not the first to notice that living beings struggle and that some forms last while others vanish. What they added was the full argument and a mountain of evidence.
+
+Read the earlier voices below and decide for yourself how close each came.
 - e.g. A group of animals can be seen to fit their place by anyone. Explaining how the fit came about is the hard part.
 - **Empedocles, a Greek thinker in Sicily, about 450 BCE:** He imagined that body parts first joined at random, and only the combinations that could live and breed lasted. It was a guess with no evidence, but it has the shape of selection.
 - **Al-Jahiz, a writer in Basra, in his Book of Animals, 9th century CE:** He described animals struggling to find food, to avoid being eaten and to breed. Some historians see an early idea of selection here. Others say he described nature's struggle without saying that species change.
 - **William Charles Wells in 1813, and Patrick Matthew in 1831, both in Britain:** Each stated the principle in a few pages, Wells about human skin colour and Matthew in a book on timber for ships. Darwin later admitted Matthew had got there first. Neither followed the idea up.
 - **Many religious traditions, and thinkers such as William Paley in 1802:** Each kind of living being was made to fit their place, and the fit shows the care of a maker. Many people hold this view today. Many others hold both that the world has a source and that selection is how living beings change.
-- **J. B. S. Haldane, writing in India in the 1950s:** He is reported to have pointed out that the ten avatars of Vishnu in the Puranas run from a fish to a tortoise, then a boar, then forms closer to human. He found the order striking. The stories are about Vishnu's forms. They do not say that one species changes into another.
-### The peacock's tail: selection by who gets chosen as a mate · *debated*
+- **J. B. S. Haldane, writing in India in the 1950s:** He is reported to have pointed out the ten avatars of Vishnu in the Puranas. They run from a fish to a tortoise, then a boar, then forms closer to human. He found the order striking. The stories are about Vishnu's forms. They do not say that one species changes into another.
+### Sexual selection · *debated*
+**In short:** Being chosen as a mate can build a feature.
+
 **Definition:** Sexual selection is selection for features that help win a mate, even when they do not help in staying alive.
 
-A peacock's train makes him slow and easy for a leopard to see. Natural selection should have removed it. This worried Darwin. In 1871 he offered an answer. Peahens choose, and over many generations their choices built the train. A male who is not chosen leaves no young, however long he lives. Wallace disagreed with his friend. He doubted that a bird could judge beauty so finely. He thought bright colours showed health, or helped birds know their own species. The two argued by letter for years, and scientists are still testing both ideas.
+Selection can seem to fail. A peacock's train makes him slow and easy for a leopard to see, so natural selection should have removed it. This worried Darwin.
+
+In 1871 he offered an answer. Peahens choose, and over many generations their choices built the train. A male who is not chosen leaves no young, however long he lives. Choosing a mate for a feature is called sexual selection.
+
+Wallace disagreed with his friend. He doubted that a bird could judge beauty so finely. He thought bright colours showed health, or helped birds know their own species. The two argued by letter for years, and scientists are still testing both ideas.
 - e.g. In 1991 Marion Petrie reported from an English park that peacocks with more eyespots in the train won more mates.
 - e.g. A seven-year study in Japan, published in 2008, found no sign that peahens preferred the longer or fancier trains.
 - **Charles Darwin, in 1871:** Female animals have taste, and their choosing is a force as real as hunger or cold. Many scientists of his time, nearly all men, found it hard to accept that females' choices shaped males.
 - **Alfred Russel Wallace, in 1889:** A showy feature must be a sign of something useful, such as strength or health. Otherwise ordinary natural selection would remove it.
 - **Amotz Zahavi, an Israeli biologist, in 1975:** The train works because it is a burden. Only a truly healthy male can carry it and still escape, so it cannot be faked.
-### Who does selection act on: one animal, a gene, or a whole group? · *debated*
+### What selection acts on · *debated*
+**In short:** Scientists argue whether selection acts on animals, genes or groups.
+
 **Definition:** Scientists disagree about whether natural selection works only on single living beings, or also on genes and on whole groups.
 
-A worker honeybee who stings a bear dies, because her sting tears out. She has no young of her own in any case. How can selection keep a feature that kills its owner and is never passed on by her? Darwin called the worker insects a special difficulty for his idea. His answer was that selection can act on the whole family. The hive that is well defended has a queen who lays more eggs, and those eggs carry the same genes as the worker who died. Since then scientists have argued hard about what exactly is being selected.
+One more puzzle: what does selection choose between? A worker honeybee who stings a bear dies, because her sting tears out. She has no young of her own in any case. How can selection keep a feature that kills its owner and is never passed on by her?
+
+Darwin called the worker insects a special difficulty for his idea. His answer was that selection can act on the whole family. The hive that is well defended has a queen who lays more eggs, and those eggs carry the same genes as the worker who died.
+
+Since then scientists have argued hard about what exactly is being selected.
 - e.g. Haldane is reported to have joked that he would give his life for two brothers or eight cousins. A brother shares about half his genes, and a cousin about an eighth.
 - e.g. A langur who gives an alarm call may draw the leopard's eye, yet the calling goes on in every troop.
 - **W. D. Hamilton in 1964, and Richard Dawkins in 1976:** Follow the gene. A gene for helping relatives spreads, because relatives carry copies of the same gene.
 - **David Sloan Wilson and E. O. Wilson, in 2007:** Groups whose members cooperate do better than groups whose members do not. So selection also acts between groups.
 - **Peter Kropotkin, a Russian naturalist, in 1902:** After years watching animals in Siberia, he wrote that helping one another is as much a part of surviving as competing is. He thought British writers saw only the fight.
-### Natural selection is happening now, and you can count it · *defined*
+### Selection you can count · *defined*
+**In short:** Selection can be counted within one human lifetime.
+
 **Definition:** Natural selection can be measured within a human lifetime when the pressure is strong or the generations are short.
 
-Selection does not belong only to the past. In Gorongosa in Mozambique, a war from 1977 to 1992 was paid for partly with ivory. About nine in ten elephants were killed for their tusks. Before the war, about 18 of every 100 female elephants there had no tusks. Among the females who survived, about half had none. Tusklessness is inherited, so more of their daughters are tuskless too. In a laboratory in the United States, Richard Lenski has kept twelve flasks of gut bacteria going since 1988, through more than 75,000 generations. After about 31,000 generations, the bacteria in one flask became able to feed on a chemical their ancestors could not use.
-- e.g. When a medicine kills most bacteria, the few who can withstand the medicine are left to multiply. This is why doctors ask people not to take antibiotics they do not need.
+Selection is not only about the past. You can count it. In Gorongosa in Mozambique, a war from 1977 to 1992 was paid for partly with ivory. About nine in ten elephants were killed for their tusks, the long teeth that stick out of an elephant's mouth.
+
+Before the war, about 18 of every 100 female elephants there had no tusks. Among the females who survived, about half had none. Tusklessness is inherited, so more of their daughters are tuskless too.
+
+Being without tusks had become a way to survive.
 - e.g. In Sri Lanka, fewer than one male elephant in ten has tusks. Many scientists think centuries of taking tuskers is one reason.
-### What natural selection cannot do · *defined*
+### Selection in a flask · *defined*
+**In short:** Bacteria change fast because their generations are short.
+
+**Definition:** Natural selection can be seen in a laboratory when the generations are short.
+
+Elephants breed slowly. Bacteria are tiny living beings made of one cell, and they breed very fast. So selection shows sooner in them.
+
+In a laboratory in the United States, Richard Lenski has kept twelve flasks of gut bacteria going since 1988, through more than 75,000 generations. After about 31,000 generations, the bacteria in one flask became able to feed on a chemical their ancestors could not use.
+
+The same speed matters in medicine, as the example below shows.
+- e.g. When a medicine kills most bacteria, the few who can withstand the medicine are left to multiply. This is why doctors ask people not to take antibiotics they do not need.
+### What selection cannot do · *defined*
+**In short:** Selection has limits. It cannot plan ahead.
+
 **Definition:** Natural selection can only work on variation that is already there, and only for the present. It cannot plan ahead.
 
-Selection is powerful, and it has limits. It cannot make a feature because a species needs one. If no moth in the group happens to be dark, soot simply means fewer moths. It cannot look ahead. A feature that will be useful in a hundred years is not kept for that reason. It cannot start again from nothing. It can only alter the body that is already there. This is why bodies carry odd leftovers and awkward routes. And it can be too slow. When a place changes faster than a species breeds, the species may die out.
+After so many cases, it helps to say what selection is not. Selection is powerful, and it has limits. It cannot make a feature because a species needs one. If no moth in the group happens to be dark, soot simply means fewer moths.
+
+It cannot look ahead. A feature that will be useful in a hundred years is not kept for that reason.
+
+It cannot start again from nothing. It can only alter the body that is already there. This is why bodies carry odd leftovers and awkward routes.
+
+And it can be too slow. When a place changes faster than a species breeds, the species may die out.
 - e.g. The nerve to a giraffe's voice box runs from the head down the long neck, loops under a vessel near the heart and goes back up. A straight path would be a few centimetres. The loop is left over from fish ancestors.
 - e.g. Whales have small hip bones deep inside their bodies, left from ancestors who walked.
 - e.g. A great Indian bustard lays one egg at a time and raises only about one chick a year. Selection cannot fit so slow a breeder to power lines that appeared in a few decades.
-### Engineers borrow selection to design things · *defined*
+### Selection in design · *defined*
+**In short:** People borrow the steps of selection to design things.
+
 **Definition:** An evolutionary algorithm is a way of designing. A computer makes many different designs, tests them, keeps the best and copies them with small random changes, again and again.
 
-Selection needs only three things: variety, copying and a test that some pass better than others. A computer can supply all three. In 2006 the American space agency NASA flew a small antenna on its ST5 spacecraft. No person had drawn its shape. A computer began with random bent wires, tested each for signal strength, kept the best, copied them with small changes, and repeated this many thousands of times. The winner looked like a twisted paper clip. It worked better than the engineers' own design. People use the same method for aircraft parts, timetables and new medicines.
+Let us close the loop. Selection needs only three things: variety, copying and a test that some pass better than others. A computer can supply all three.
+
+In 2006 the American space agency NASA flew a small antenna on its ST5 spacecraft. No person had drawn its shape. A computer began with random bent wires, tested each for signal strength, kept the best, and copied them with small changes. It repeated this many thousands of times.
+
+The winner looked like a twisted paper clip. It worked better than the engineers' own design. People use the same method for aircraft parts, timetables and new medicines.
 - e.g. Plant breeders at India's farm research stations still select by hand, crossing rice or ragi plants and keeping the best seedlings each season.
-- e.g. Frances Arnold won a Nobel Prize in 2018 for 'directed evolution'. She makes many changed copies of an enzyme, a molecule who speeds up a chemical change in cells, and keeps those that do a new job best.
+- e.g. Frances Arnold won a Nobel Prize in 2018 for 'directed evolution'. She makes many changed copies of an enzyme and keeps those that do a new job best. An enzyme is a molecule who speeds up a chemical change in cells.
 
 ## Mostly agreed
 - Peppered moths also choose where to rest, and the choice suits their own colour. *How we know:* In experiments in the 1950s and again in later decades, moths given striped black and white surfaces settled more often on the shade nearer their own. How a moth senses their own colour is not known. One suggestion is that the moth compares the scales round the eyes with the surface.
