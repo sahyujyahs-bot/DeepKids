@@ -55,118 +55,264 @@
 - **Safety valve**: A part on a pressure cooker that lets steam out before the pressure gets too high. *e.g.* When the cooker gets too full of steam, the safety valve lets some out.
 
 ## Explanations
-### Your body is living and soft, and it mends small hurts by itself · *defined*
+### Injury and mending · *defined*
+**In short:** Your body is soft, and it mends small hurts by itself.
+
 **Definition:** A hurt to the body is called an injury. The body can mend many small injuries without help.
 
-Your skin is soft, and so is everything under it. A hard knock, a sharp edge or strong heat can hurt it. A hurt to the body is called an injury. Your body starts to mend a small injury at once. Blood dries into a hard cover called a scab, and new skin grows under the scab. A scraped knee is usually smooth again in a week or two. Big injuries need a doctor or a nurse. Safety habits are ways of keeping injuries few and small.
+Let us begin with you. Your skin is soft, and so is everything under it. A hard knock, a sharp edge or strong heat can hurt it.
+
+Think of a scraped knee. Your body starts to mend at once. Blood dries into a hard cover called a scab, and new skin grows under the scab.
+
+A small scrape is usually smooth again in a week or two. Big injuries need a doctor or a nurse.
+
+Safety habits are ways of keeping injuries few and small. The next cards show how, one danger at a time.
 - e.g. Your own body makes a scab. Leave it alone, and it falls off when the new skin is ready.
 - e.g. A house gecko who loses their tail grows a new one over some weeks.
 - e.g. A neem tree with a cut branch grows new bark over the cut, a little more each year.
 - **Doctors and nurses:** Clean a small cut with clean water, cover it, and let the body do the mending. Their work is to help the body mend, and to do what the body cannot do alone.
 - **Botanists, who study how trees close their wounds:** A tree cannot walk away from harm. They close off a wound and grow new wood around it. Mending is something every living being does, each in their own way.
-### A sharp edge cuts because it is very thin · *defined*
+### Sharp edges · *defined*
+**In short:** A sharp edge is very thin, so a small push can cut.
+
 **Definition:** A sharp edge or point is very thin. A small push on it presses on a tiny spot of skin, and that can cut.
 
-Press your palm with the round back of a spoon. Now press, very gently, with the tip of a sharpened pencil. The push is the same, but the pencil tip puts all of the push on one tiny spot. This is how a knife, a blade, a needle or broken glass cuts skin so easily. Sharp tools are useful. They cut vegetables, cloth and paper. They are tools for grown-ups, or for you with a grown-up beside you. If something breaks, stand still and call a grown-up. Leave the pieces where they are.
+Now to the first danger. Press your palm with the round back of a spoon. Then press, very gently, with the tip of a sharpened pencil.
+
+The push is the same, but the pencil tip puts all of it on one tiny spot. This is how a knife, a blade, a needle or broken glass cuts skin so easily.
+
+Sharp tools are useful. They cut vegetables, cloth and paper. They are tools for grown-ups, or for you with a grown-up beside you.
+
+If something breaks, stand still and call a grown-up. Leave the pieces where they are.
 - e.g. Carry child's scissors closed, with the points down, and walk.
 - e.g. Pass scissors with the handle towards the other person.
 - e.g. A thorn, a fish bone and a cat's claw are sharp for the same reason: each ends in a very thin point.
-### Heat moves from a hot thing into your skin, and your eyes cannot see heat · *defined*
+### Heat and burns · *defined*
+**In short:** Heat moves into your skin from a hot thing, and your eyes cannot see heat.
+
 **Definition:** A burn is an injury caused when too much heat goes into the skin.
 
-Heat always moves from a hotter thing to a cooler thing. When hot milk touches your skin, heat rushes into the skin and can injure it. This injury is called a burn. Your eyes cannot see heat. A hot steel tumbler looks just like a cold one. A tawa stays hot long after the flame is off. Steam, hot oil, hot dal and an iron can all burn. So near the stove, stay an arm's length away. Ask, 'Is it hot?' If skin gets burnt, hold it under cool running water and call a grown-up.
+The next danger is one you cannot see. Heat always moves from a hotter thing to a cooler thing. When hot milk touches your skin, heat rushes in and can injure it.
+
+Your eyes cannot see heat. A hot steel tumbler looks just like a cold one. A tawa stays hot long after the flame is off.
+
+Steam, hot oil, hot dal and an iron can all burn. So near the stove, stay an arm's length away.
+
+Ask, 'Is it hot?'
+
+If skin gets burnt, hold it under cool running water and call a grown-up.
 - e.g. The handle of a pan on the stove is turned inward, so that nobody knocks the pan.
 - e.g. Tea, coffee and rasam are carried by a grown-up, and never over anyone's head.
 - e.g. Lamps, agarbattis and crackers are for grown-ups to light. You watch from a few steps back.
 - **Pit vipers, a family of snakes that live in India's hills and forests:** A pit viper has two small pits on the face that sense heat from a little way off. They can find a mouse in the dark by the heat of the mouse's body. Human skin senses heat too, but mostly when the hot thing is already near.
 - **Cooks in homes and kitchens across India:** A careful cook does not trust the look of a vessel. They use a cloth or tongs every time. The habit is to treat every vessel on the stove as hot.
-### Things fall down, and so can you: heavy things, high places and stairs · *defined*
+### Gravity and falls · *defined*
+**In short:** The Earth pulls everything down, so things fall and so can you.
+
 **Definition:** Gravity is the pull of the Earth that brings everything down towards the ground.
 
-Let go of a ball, and the ball goes down. The Earth pulls everything towards the ground. This pull is called gravity. Scientists can measure gravity very exactly, and they are still working out what gravity finally is. A thing that falls from high up arrives fast and hits hard. A heavy thing hits harder. So heavy things are kept on low shelves. We do not climb shelves, or pull a tablecloth to see what is on top. At a window or on a balcony, both feet stay on the floor. On stairs, hold the railing and take one step at a time.
+Burns come from heat, and falls come from a pull. Let go of a ball, and the ball goes down. The Earth pulls everything towards the ground.
+
+Scientists can measure gravity very exactly, and they are still working out what gravity finally is.
+
+A thing that falls from high up arrives fast and hits hard. A heavy thing hits harder. So heavy things are kept on low shelves.
+
+We do not climb shelves, or pull a tablecloth to see what is on top. At a window or on a balcony, both feet stay on the floor. On stairs, hold the railing and take one step at a time.
 - e.g. A tall bookshelf can tip over if someone climbs the shelves like a ladder.
 - e.g. A grinding stone, a pressure cooker and a full water pot are kept low, where they have nowhere to fall.
 - e.g. Toys left on a step can make the next person trip, so steps are kept clear.
 - e.g. A coconut tree drops coconuts and heavy leaves. People do not sit or park right under one.
 - **Isaac Newton, in England, in 1687:** He found the rule for how strongly gravity pulls, and the rule works for a falling pot and for the Moon. He later wrote that he had not found what causes the pull, and that he would not guess.
 - **Albert Einstein, in 1915:** He described gravity in a new way, as a bending of space and time. Both descriptions predict a falling pot very well. Why there is gravity at all is still an open question.
-### Medicines and cleaners can look like sweets and drinks, so only a grown-up gives them · *defined*
+### Medicines and poisons · *defined*
+**In short:** Medicines and cleaners can look like sweets and drinks, so only a grown-up gives them.
+
 **Definition:** A medicine helps the body only when the right person takes the right amount. A poison is anything that harms the body when it gets inside.
 
-A tablet can look like a sweet. A syrup can look like juice. A floor cleaner can look like a cool drink. Your eyes cannot tell them apart. A medicine helps when the right person takes the right amount at the right time. The same medicine can make another person ill. So medicines come only from the grown-up who cares for you. Cleaners, mosquito coils and kerosene are opened only by grown-ups. If you find a tablet or a bottle, do not taste. Bring a grown-up to look.
+Some dangers hide inside things that look harmless. A tablet can look like a sweet. A syrup can look like juice. A floor cleaner can look like a cool drink. Your eyes cannot tell them apart.
+
+A medicine helps when the right person takes the right amount at the right time. The same medicine can make another person ill.
+
+So medicines come only from the grown-up who cares for you. Cleaners, mosquito coils and kerosene are opened only by grown-ups.
+
+If you find a tablet or a bottle, do not taste. Bring a grown-up to look.
 - e.g. A medicine made for a grown-up can be far too much for a child's smaller body.
 - e.g. Drink from a bottle only when a grown-up you trust has told you what is inside.
 - e.g. If someone swallows a wrong thing, tell a grown-up at once. Telling quickly is the most helpful thing you can do.
 - **The Charaka Samhita, an old Indian book of medicine:** The book teaches that a strong poison can become a good medicine when used properly. A good medicine can act as a poison when used badly. Knowing the thing and the amount is what matters.
 - **Paracelsus, a doctor in Europe about 500 years ago:** He wrote that the amount decides whether a thing acts as a poison. Even salt or water can harm in a very large amount.
-### Water makes floors slippery, and deep water needs a grown-up within arm's reach · *defined*
+### Slippery floors · *defined*
+**In short:** Water makes a smooth floor slippery, because it weakens the grip of your foot.
+
 **Definition:** Friction is the grip between two surfaces that touch. Water between a foot and a smooth floor makes the grip much smaller.
 
-Your foot grips the floor. This grip is called friction. A thin layer of water gets between your foot and a smooth floor, and the grip becomes much smaller. So we walk slowly on a wet bathroom floor, and we wipe up spills. Deep water needs another habit. Your body needs air every minute, and water can cover the nose and mouth. A bucket, a tub, a tank, a pond, a river and the sea are all deep enough to cover a small child's face. Near any of them, a grown-up stays within arm's reach.
+Back to falls. Your foot grips the floor, and this grip is called friction.
+
+A thin layer of water gets between your foot and a smooth floor. Now the grip becomes much smaller, and your foot can slide.
+
+So we walk slowly on a wet bathroom floor, and we wipe up spills.
+
+Oil and soapy water work in the same way, so they get the same care.
+- e.g. Oil, soapy water and a banana peel make the grip smaller in the same way that water does.
+### Deep water · *defined*
+**In short:** Deep water can cover a child's face, so a grown-up stays within arm's reach.
+
+**Definition:** Deep water is water deep enough to cover a child's nose and mouth.
+
+Water has a second danger, and it is a deeper one. Your body needs air every minute, and water can cover the nose and mouth.
+
+A bucket, a tub, a tank, a pond, a river and the sea are all deep enough to cover a small child's face.
+
+So near any of them, a grown-up stays within arm's reach. The examples show where this matters.
 - e.g. A full bucket is covered or emptied when the bath is over.
 - e.g. At a beach, a lake or a well, you stand where your grown-up says.
-- e.g. Oil, soapy water and a banana peel make the grip smaller in the same way that water does.
-### On the road, a moving vehicle cannot stop at once, and a driver cannot always see you · *defined*
+### Stopping distance · *defined*
+**In short:** A vehicle cannot stop at once, and a driver cannot always see you.
+
 **Definition:** A vehicle keeps moving for some distance after the driver presses the brake.
 
-A bus is heavy and fast. When the driver presses the brake, the bus still rolls on before stopping. A driver sitting high up may not see a small child close to the front or the back. So you help the driver. Walk on the footpath, holding a grown-up's hand. Cross at a zebra crossing, or where your grown-up chooses. Stop. Look both ways, then look each way again, and listen. Traffic can come from either side, so check both. Wait until every wheel has stopped.
-- e.g. A ball that rolls onto the road stays there until a grown-up fetches the ball.
+Now we step out onto the road. A bus is heavy and fast. When the driver presses the brake, the bus still rolls on before stopping.
+
+A driver sitting high up may not see a small child close to the front or the back.
+
+So a walker cannot count on the driver to stop in time. Keep away from the back of a car or lorry with the engine running, because the driver may be about to reverse.
+
+We help the driver by being easy to see and easy to wait for.
 - e.g. Keep away from the back of a car or lorry with the engine running. The driver may be about to reverse.
+### Crossing the road · *defined*
+**In short:** Cross where a grown-up chooses, look both ways, and wait until every wheel has stopped.
+
+**Definition:** A zebra crossing is the marked place on a road where vehicles are meant to stop for walkers.
+
+Since a vehicle cannot stop at once, you cross with care. Walk on the footpath, holding a grown-up's hand.
+
+Cross at a zebra crossing, or where your grown-up chooses. Stop. Look both ways, then look each way again, and listen.
+
+Traffic can come from either side, so check both. Wait until every wheel has stopped.
+
+The examples show more habits that keep a walker or rider safe.
+- e.g. A ball that rolls onto the road stays there until a grown-up fetches the ball.
 - e.g. On a two-wheeler every rider wears a helmet, and in a car every rider wears a seat belt.
 - **A cow or a street dog on the road:** Other animals use the road too, and nobody has taught them traffic rules. They judge by sound, movement and habit. Drivers look out for every being, and walkers give animals room.
 - **Road engineers:** Engineers do not rely on people being careful all the time. They add footpaths, railings, signals and speed breakers near schools, so that one mistake does less harm.
-### If you cannot see your grown-up in a crowd, stay where you are and ask a safe helper · *defined*
+### Being lost · *defined*
+**In short:** If you cannot see your grown-up in a crowd, stay where you are and ask a safe helper.
+
 **Definition:** Being lost means that you and your grown-up cannot find each other for a while. It ends sooner when one of you stays in one place.
 
-At a mela, a railway station or a big shop, people move like water. You can lose sight of your grown-up in a moment. This happens to many children, and it is nobody's fault. Your grown-up will come back to the place where they last saw you. If you stay there, the search ends sooner. If you both walk about, you can keep missing each other. So stop. Stay. Look for a safe helper: a person working at a counter, a guard or police officer in uniform, or a grown-up with children. Say, 'I cannot find my grown-up. Please help me.'
+Crowds bring another kind of trouble. At a mela, a railway station or a big shop, people move like water. You can lose sight of your grown-up in a moment.
+
+This happens to many children, and it is nobody's fault. Your grown-up will come back to the place where they last saw you.
+
+If you stay there, the search ends sooner. If you both walk about, you can keep missing each other.
+
+So stop. Stay. Look for a safe helper: a person working at a counter, a guard or police officer in uniform, or a grown-up with children. Say, 'I cannot find my grown-up. Please help me.'
 - e.g. Before going into a crowd, choose a meeting spot together, such as the ticket counter or the big clock.
 - e.g. Learn your full name and one grown-up's phone number by heart. A helper can use them to call.
 - e.g. Wait with the helper right there, in the open, where your grown-up can find you.
 - **Search teams who look for lost walkers in forests and hills:** Search teams teach children one rule: stay in one place. A person who stays put is usually found much sooner than a person who keeps moving.
 - **A chick who cannot see the mother hen:** A chick left alone stands and peeps loudly, and the hen follows the sound. Staying and calling is a very old way of being found.
-### A trusted grown-up listens, helps, and never asks you to keep a secret that worries you · *idea*
-A trusted grown-up is a grown-up who cares for you and keeps you safe. They listen when you talk. They help, and they do not blame. It may be a parent, a grandparent, an aunt or uncle, a teacher, a neighbour or another person who looks after you. Every home is different. With the grown-up who cares for you, choose three to five trusted grown-ups. You can tell them anything: a hurt, a broken cup, a worry, or something that felt wrong. You are never in trouble for telling. If the first one is busy or does not understand, tell the next one.
+### Trusted grown-ups · *idea*
+**In short:** A trusted grown-up listens, helps, and never asks you to keep a secret that worries you.
+
+Being lost showed us why we need helpers. Now we look at the helpers closest to you. A trusted grown-up is a grown-up who cares for you and keeps you safe. They listen when you talk. They help, and they do not blame.
+
+It may be a parent, a grandparent, an aunt or uncle, a teacher, a neighbour or another person who looks after you. Every home is different.
+
+With the grown-up who cares for you, choose three to five trusted grown-ups.
+
+You can tell them anything: a hurt, a broken cup, a worry, or something that felt wrong. You are never in trouble for telling. If the first one is busy or does not understand, tell the next one.
 - e.g. A happy surprise, such as a birthday gift, is fine to keep for a few days. A secret that makes you worried is one to tell.
 - e.g. Your body belongs to you. If any touch or game makes you feel uneasy, you can say no, move away and tell a trusted grown-up.
 - e.g. Telling is how grown-ups learn that help is needed. It is different from telling tales to get someone scolded.
 - **Childline India, in its guidance for parents and carers:** Their advice to grown-ups is to believe a child who tells them, to get help, and to call 1098. The grown-up's part is to listen calmly and then to act.
 - **Teachers of body safety in Indian schools:** Many teach a 'safe circle': a small group of grown-ups chosen ahead of time. A child who has a safe circle already knows whom to tell.
-### Your body gives an alarm signal when something seems wrong · *defined*
+### Fear as an alarm · *defined*
+**In short:** Your body gives an alarm signal when something seems wrong.
+
 **Definition:** Fear is the body's alarm. The heart beats faster and the muscles get ready to move.
 
-Sometimes a heart thumps, a tummy feels tight, or hands feel cold. The body wants to move away. This is the body's alarm, and every animal has one. The alarm is fast. It can ring before there has been time to think. Sometimes it rings for a harmless thing, such as a dark room or a loud cracker. Sometimes it rings because something really is wrong. You do not have to work out which by yourself. When the alarm rings, move towards a trusted grown-up and tell them. Feeling scared is nothing to be ashamed of.
+Telling a trusted grown-up often begins with a feeling. Sometimes a heart thumps, a tummy feels tight, or hands feel cold. The body wants to move away.
+
+This is the body's alarm, and every animal has one. The alarm is fast. It can ring before there has been time to think.
+
+Sometimes it rings for a harmless thing, such as a dark room or a loud cracker. Sometimes it rings because something really is wrong.
+
+You do not have to work out which by yourself. When the alarm rings, move towards a trusted grown-up and tell them. Feeling scared is nothing to be ashamed of.
 - e.g. A squirrel who hears a sudden noise stops still, looks, and then runs up the tree.
 - e.g. A touch-me-not plant folds their leaves when touched, and opens them again when the touch has passed.
 - e.g. A slow breath in and a longer breath out tells the body that the alarm can quieten.
 - **Doctors who study the body's alarm:** The alarm is a quick message from the brain to the heart, the lungs and the muscles. It helps an animal get away from danger. It can also ring too often, and a calm grown-up helps it to settle.
 - **The Buddha, in the Dhammapada, chapter 2:** This chapter praises being awake and attentive as the way to live well. Calm attention is different from being afraid all the time.
-### 112 is the number to call when someone is badly hurt or in danger · *defined*
+### Emergencies and 112 · *defined*
+**In short:** In an emergency, call out for a grown-up, and if none can help, call 112.
+
 **Definition:** An emergency is a time when someone needs help at once. In India the emergency number is 112.
 
-An emergency is when someone is badly hurt, very ill or in danger, and help is needed at once. First call out for a grown-up near you. If no grown-up can help, call 112 from any phone. The call is free. 112 can send the police, an ambulance or the fire service. Say your name. Say where you are, or name a big thing near you, such as a school, a temple or a shop. Say what has happened. Then stay on the phone and answer the questions. There is also 1098, called Childline. In many places this is a free helpline for children who need help or someone to talk to.
+Sometimes an alarm is right, and help is needed at once. An emergency is when someone is badly hurt, very ill or in danger.
+
+First call out for a grown-up near you. If no grown-up can help, call 112 from any phone. The call is free.
+
+112 can send the police, an ambulance or the fire service. Say your name. Say where you are, or name a big thing near you, such as a school, a temple or a shop. Say what has happened.
+
+Then stay on the phone and answer the questions.
 - e.g. Smoke filling a room, a person who has fallen and cannot get up, and a person who will not wake up are emergencies.
 - e.g. A lost pencil, a quarrel and a small scrape are for a grown-up at home or at school.
+### Childline 1098 · *defined*
+**In short:** 1098 is Childline, a helpline for children who need help or someone to talk to.
+
+**Definition:** Childline is a helpline for children, reached on 1098.
+
+112 is for danger. Some troubles are not a danger at this moment, yet a child still needs help or someone to talk to.
+
+There is also 1098, called Childline. In many places this is a free helpline for children.
+
+A trusted grown-up can help you call it. Calling is a way of asking for help, and asking for help is always allowed.
 - e.g. 112 is never for a game. A false call can keep helpers away from someone who needs them.
-### Public places are shared, so your habits change other people's safety · *defined*
+### Safe public places · *defined*
+**In short:** Public places are shared, so your habits change other people's safety.
+
 **Definition:** A public place is a place that many people share, such as a road, a bus, a shop, a park, a hospital or a railway station.
 
-In a shared place, what one person does reaches others. A peel dropped on the steps can make the next person slip. A child running in a shop can knock into someone carrying a baby. So in public places we keep habits that are kind. We stand in the queue. We walk, and keep our voices soft. We let people get off a bus or a lift before we get on. We put peels and wrappers in the bin. We give a seat to someone who needs it more. We let street dogs, cows and birds be. Each habit keeps someone safe whom you may never meet.
+Everything so far kept you safe. Now we turn to keeping others safe too. In a shared place, what one person does reaches others.
+
+A peel dropped on the steps can make the next person slip. A child running in a shop can knock into someone carrying a baby.
+
+So in public places we keep habits that are kind. We stand in the queue. We walk, and keep our voices soft. We let people get off a bus or a lift before we get on.
+
+We put peels and wrappers in the bin. We give a seat to someone who needs it more. We let street dogs, cows and birds be. Each habit keeps someone safe whom you may never meet.
 - e.g. In a hospital or a library, a soft voice helps people rest and think.
 - e.g. Covering a cough with your elbow keeps germs from reaching the people near you.
 - e.g. Saying 'excuse me', 'please' and 'thank you' tells the people around you what you are about to do.
 - **Umasvati, in the Tattvartha Sutra, verse 5.21, a Jain text more than 1,500 years old:** Living beings exist by helping one another. No being lives by their own effort alone.
 - **A herd of Asian elephants:** When a herd senses danger, the grown elephants often gather round the calves. Each elephant's place in the ring helps to keep the others safe.
-### Everyone makes mistakes, so engineers build safety into things · *defined*
+### Safety by design · *defined*
+**In short:** Everyone makes mistakes, so engineers build safety into things.
+
 **Definition:** A safety design is a change to a thing or a place that protects people even when someone makes a mistake.
 
-People forget, hurry and trip. This is true of children and of grown-ups. So people who design things do not rely on care alone. They change the thing. Children's scissors have round tips. Many medicine bottles have caps that are hard for small hands to open. Stairs have railings, and balconies have grills. A pressure cooker has a safety valve, which lets steam out before the pressure gets too high. When an accident happens, the most useful question is 'What can we change?' The question 'Whose fault was it?' mends nothing.
+Habits depend on people remembering them. People forget, hurry and trip. This is true of children and of grown-ups.
+
+So people who design things do not rely on care alone. They change the thing. Children's scissors have round tips. Many medicine bottles have caps that are hard for small hands to open.
+
+Stairs have railings, and balconies have grills. A pressure cooker has a safety valve, which lets steam out before the pressure gets too high.
+
+When an accident happens, the most useful question is 'What can we change?' The question 'Whose fault was it?' mends nothing.
 - e.g. A speed breaker near a school slows every vehicle, including those whose drivers are in a hurry.
 - e.g. A helmet and a seat belt spread a hard knock over a wider part of the body.
 - e.g. A lid on a water tank and a mesh over a well keep children and other animals from falling in.
 - **Sweden's road planners, with their 'Vision Zero' plan of 1997:** They began from the fact that people will always make mistakes on roads. So they design roads and speeds in such a way that a mistake need not cost a life.
 - **Henri Breault, a children's doctor in Canada, in 1967:** He saw many children made ill by medicines they had found at home. He helped to bring in a cap that must be pressed and turned together.
-### How much risk should a child meet? People who study children disagree · *debated*
-No habit can take away every risk. Climbing, cycling and cutting vegetables each carry a small risk, and each also teaches the body a skill. Some people say children should be kept away from every risk that can be avoided. Others say children need small, chosen risks, with a grown-up near, to learn what their bodies can do. Both sides want children to be safe. They disagree about the best way. Which risks do you think are worth taking, and who should decide?
+### Risk and growing · *debated*
+**In short:** How much risk should a child meet? People who study children disagree.
+
+We began with injuries that mend, and with habits that keep them small. Now one last question. No habit can take away every risk.
+
+Climbing, cycling and cutting vegetables each carry a small risk, and each also teaches the body a skill.
+
+Some people say children should be kept away from every risk that can be avoided. Others say children need small, chosen risks, with a grown-up near, to learn what their bodies can do.
+
+Both sides want children to be safe. They disagree about the best way. Which risks do you think are worth taking, and who should decide?
 - e.g. Learning to cycle usually brings a few scraped knees and a skill for life.
 - e.g. Learning to use a peeler, beside a grown-up, comes before learning to use a knife.
 - **Ellen Sandseter, a researcher in Norway, since 2007:** She studied children's play at heights, at speed and with tools. She found that children look for such play. She argues that it helps them judge danger and feel less fearful later.
