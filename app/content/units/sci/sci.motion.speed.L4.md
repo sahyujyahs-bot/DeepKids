@@ -62,10 +62,18 @@
 - **Entanglement**: A link between two particles made together, so that measuring one tells you what the other will show, however far apart they are. It cannot be used to send a message. *e.g.* Two entangled photons are sent to two cities. Each city sees a random list of ups and downs, and the lists match perfectly when the cities compare them by phone.
 
 ## Explanations
-### Speed is the distance covered in each second, minute or hour · *defined*
+### Speed · *defined*
+**In short:** Speed tells how far something goes in each second, minute or hour.
+
 **Definition:** Speed is the distance something covers divided by the time it takes.
 
-Speed tells you how fast something goes. To find it, you need two measurements. One is how far it went, and the other is how long that took. Divide the distance by the time, and you get the speed. A toy car that covers 200 centimetres in 4 seconds covers 50 centimetres in each second. We write that as 50 centimetres per second. The word 'per' means 'in each'. There are two fair ways to compare movers. Give them the same distance, and the one who takes less time is faster. Or give them the same time, and the one who goes farther is faster. But did the toy car really go 50 centimetres in every single second?
+Start with something you can picture. A toy car rolls across the floor. Two things can be measured: how far it went, and how long that took.
+
+The car covers 200 centimetres in 4 seconds. Share that distance over the time, and it covers 50 centimetres in each second. We write that as 50 centimetres per second. The word 'per' means 'in each'. That number is the car's speed.
+
+Speed lets us compare movers fairly. Give them the same distance, and the one who takes less time is faster. Or give them the same time, and the one who goes farther is faster.
+
+But did the toy car really go 50 centimetres in every single second?
 - e.g. A child walks 4 kilometres in 1 hour. Her speed is 4 kilometres per hour.
 - e.g. A garden snail covers about 1 millimetre each second, so a 30 centimetre ruler takes them about 5 minutes.
 - e.g. A bus that goes 90 kilometres in 3 hours has a speed of 30 kilometres per hour.
@@ -73,52 +81,138 @@ Speed tells you how fast something goes. To find it, you need two measurements. 
 - **School science books, following Galileo Galilei's book 'Two New Sciences' of 1638:** Speed is distance divided by time. A bigger number means a faster mover.
 - **Runners, and people giving directions in any Indian city:** It is often more useful to turn the sum over and say time for each distance. A runner speaks of 6 minutes for each kilometre. A neighbour says 'the market is ten minutes away'. Here a smaller number means faster. Both ways carry the same information.
 - **The Vaisheshika school of India, in Prashastapada's commentary of about the 6th century:** These thinkers described 'vega' as a quality that a moving thing carries inside it, which keeps the thing going after the hand lets go. On this view, speed belongs to the thing. Physics today keeps part of this idea under the name momentum, which is a thing's mass times its speed. Mass is how much stuff a thing is made of. Physics also says that the number for speed still depends on who measures it.
-### Average speed over a whole trip, and speed at one moment · *defined*
-**Definition:** Average speed is the whole distance divided by the whole time. The speed at one moment is how fast something is going just then.
+### Average speed · *defined*
+**In short:** Average speed is the one steady speed that would cover the whole trip in the same time.
 
-In the toy car test, the car took longer over the second metre than over the first. So the car did not have one speed. It was a little slower at every moment, because the floor and the air rubbed against it. When you divided 200 centimetres by the whole time, you found the average speed. That is the one steady speed that would have covered the same track in the same time. The needle of a scooter's speedometer shows something else, which is the speed at this moment. To get close to the speed at a moment, measure a very short piece of the trip. The shorter the piece, the closer you get. Yet each of these speeds still hides a question: measured against what?
+**Definition:** Average speed is the whole distance divided by the whole time.
+
+Back to the toy car. In the test, it took longer over the second metre than over the first. So the car did not have one speed. It was a little slower at every moment, because the floor and the air rubbed against it.
+
+When you divided 200 centimetres by the whole time, you found the average speed. That is the one steady speed that would have covered the same track in the same time.
+
+We use it for whole trips, such as the train below, where the time standing at stations counts too.
+
+But the needle of a scooter's speedometer shows something else. What is it?
 - e.g. A train from Chennai to Coimbatore covers about 500 kilometres in about 6 hours. Its average speed is about 83 kilometres per hour, though the train stood still at each station.
+### Speed at one moment · *defined*
+**In short:** A speedometer shows how fast you go right now, not the average.
+
+**Definition:** The speed at one moment is how fast something is going just then.
+
+The average hides the ups and downs of a trip. Think of a scooter. Its speedometer needle rises and falls all the way, because the scooter speeds up and slows down.
+
+The needle shows the speed at this moment. To get close to that speed, measure a very short piece of the trip. The shorter the piece, the closer you get.
+
+This is how a cricket ball's speed is found on television. Yet each of these speeds still hides a question: measured against what?
 - e.g. A cricket ball's speed on television is measured over a tiny part of its flight, just after the ball leaves the bowler's hand.
 - e.g. On the way to school an autorickshaw may show 0, then 30, then 12 on its meter. The average for the trip is a different number again.
 - **Bhaskara II, an astronomer of the Deccan, in his book Siddhanta Shiromani, about the year 1150 CE:** Bhaskara saw that a planet does not move at the same speed all day. An average for the whole day is wrong for any one moment. So he measured the planet's motion over a very short time. He called the result 'tatkalika gati', which means the motion at that very time.
 - **Zeno of Elea, a Greek thinker of about 450 BCE, as told by Aristotle in his book Physics:** Freeze a flying arrow at one instant, like a photograph. In the photograph the arrow is not travelling anywhere, because one instant has no length. So Zeno asked: if the arrow goes nowhere in every instant, how does it ever move at all?
 - **Isaac Newton in England and Gottfried Leibniz in Germany, mathematicians of the 1600s, and those who came after them:** Newton and Leibniz found a way to answer Zeno with numbers. Take a car that is speeding up and, right now, is going 10 metres per second. Measure its average speed over the next whole second, and you get 11. Over the next tenth of a second, you get 10.1. Over the next hundredth of a second, you get 10.01. The shorter the time, the closer the average gets to 10. So 10 is the car's speed at that moment. Most mathematicians say this answers Zeno. Some philosophers say it only tells us how to calculate the speed. They say it still does not explain what moving at one instant means.
-### Every speed is measured against something, so one mover has many speeds · *defined*
+### Relative speed · *defined*
+**In short:** Every speed is measured against something, so one mover has many speeds.
+
 **Definition:** A speed is always stated against a reference point. Change the reference point, and the same mover has a different speed.
 
-Walk down the aisle of a moving train. Measured against the seats, you go at about 4 kilometres per hour. Measured against the platform, you go at the train's speed plus your own, perhaps 104 kilometres per hour. Both numbers are correct. Each needs the words 'compared with' to be complete. Now sit still on the floor. Compared with the floor, your speed is zero. But the floor is on the Earth, which is itself moving. You feel none of that motion, because everything around you moves along with you. So sitting still is also a kind of moving, and every speed still comes from the same sum.
+Every speed so far has quietly been measured against something, such as the floor or the road. Picture walking down the aisle of a moving train.
+
+Measured against the seats, you go at about 4 kilometres per hour. Measured against the platform, you go at the train's speed plus your own, perhaps 104 kilometres per hour. Both numbers are correct. Each needs the words 'compared with' to be complete.
+
+So we always ask: compared with what? And what if you sit perfectly still?
 - e.g. Two buses side by side at the same speed: a passenger in one sees the other bus as standing still.
 - e.g. A ball tossed straight up in a moving train comes straight back to the hand, though someone on the platform sees it travel forward in a curve.
 - e.g. At a station, the train beside yours starts to move, and for a moment you cannot tell which train is moving.
+- **Everyday life: buses, races and road signs:** In daily life we treat the ground as if it is standing still, and we measure every speed against it. A bus doing 60 kilometres per hour means 60 compared with the road. This works so well that nobody bothers to say 'compared with the road'.
+- **Galileo Galilei, in his 'Dialogue' of 1632:** Shut yourself in a cabin of a ship that sails smoothly. Drip water, throw a ball, watch a butterfly. No test inside the cabin can tell you if the ship is moving or at rest. So steady motion and rest cannot be told apart from inside.
+### The moving Earth · *defined*
+**In short:** Even when you sit still, the Earth carries you along.
+
+**Definition:** Sitting still means a speed of zero compared with the floor, but the floor is on the Earth, which is itself moving.
+
+Now sit still on the floor. Compared with the floor, your speed is zero. But the floor is on the Earth, and the Earth is moving. You feel none of that motion, because everything around you moves along with you.
+
+The Earth turns once a day, and it also goes round the Sun. Both carry you. So sitting still is also a kind of moving.
+
+The numbers are in the examples below. Every one of them still comes from the same sum of distance and time. Does that sum work for every mover?
 - e.g. The Earth turns once a day. In Chennai that carries you eastward at about 1,600 kilometres per hour. In Srinagar, which is nearer the pole and goes round a smaller circle, it is about 1,400.
 - e.g. The Earth also goes round the Sun at more than one lakh kilometres per hour, and you sit still on the floor through all of it.
-- **Everyday life: buses, races and road signs:** In daily life we treat the ground as if it is standing still, and we measure every speed against it. A bus doing 60 kilometres per hour means 60 compared with the road. This works so well that nobody bothers to say 'compared with the road'.
 - **Aryabhata, in the Aryabhatiya, Gola section, verse 9, written in 499 CE:** A person in a boat going forward sees the unmoving things on the bank as going backward. In the same way, he wrote, the unmoving stars seem to move west because the Earth turns. Most astronomers of his time, in India and elsewhere, disagreed and held that the Earth stands still.
-- **Galileo Galilei, in his 'Dialogue' of 1632:** Shut yourself in a cabin of a ship that sails smoothly. Drip water, throw a ball, watch a butterfly. No test inside the cabin can tell you if the ship is moving or at rest. So steady motion and rest cannot be told apart from inside.
 - **Astronomers who study the oldest light in the universe, since George Smoot's team in 1977:** This faint glow comes from every direction and is slightly warmer on one side of the sky. That shows our Sun moving at about 370 kilometres each second compared with the glow. Some call this the nearest thing to a reference point for the whole universe. Others answer that it is one more thing to compare with, and no law of nature prefers it.
-### Distance divided by time works for everything: sound, thunder and the drifting ground of India · *defined*
+### Sound and thunder · *defined*
+**In short:** The same sum works for sound: count the seconds from flash to thunder.
+
 **Definition:** Any speed, however great or small, is found in the same way: a measured distance divided by a measured time.
 
-The same sum works for every mover, fast or slow. Sound travels through air at about 340 metres each second, a little faster on a hot day. Light is so much faster that a lightning flash reaches you almost at once. So count the seconds from the flash to the thunder. Every 3 seconds means the lightning was about 1 kilometre away. The land of India is moving too. India rides on a plate of rock that pushes north-east at about 5 centimetres a year. In a child's lifetime that cannot be seen. In a million years it adds up to 50 kilometres, and the push has raised the Himalayas. Which living beings go fastest of all?
+The same sum works for every mover, fast or slow. Sound travels through air at about 340 metres each second, a little faster on a hot day.
+
+Light is so much faster that a lightning flash reaches you almost at once. So you can use the flash as a starting signal. Count the seconds from the flash to the thunder. Every 3 seconds means the lightning was about 1 kilometre away.
+
+Now try the opposite end, with something far slower than a snail.
 - e.g. At a cricket ground, you see the bat hit the ball before you hear the crack from the far stand.
+### The drifting land · *defined*
+**In short:** Even the ground moves, about 5 centimetres a year.
+
+**Definition:** A very slow speed is found in the same way as a fast one: a measured distance divided by a measured time.
+
+The land of India is moving too. India rides on a plate of rock that pushes north-east at about 5 centimetres a year.
+
+In a child's lifetime that cannot be seen. But a small speed keeps adding up. In a million years it adds up to 50 kilometres, and the push has raised the Himalayas.
+
+So the same sum covers a continent and a toy car. Now back to living things: which of them go fastest of all?
 - e.g. Satellites measure the distance between two points on different plates year after year, and find it changing by a few centimetres.
-### Living beings move at speeds that fit their bodies, and who is fastest depends on the ruler · *defined*
+### Speeds of living beings · *defined*
+**In short:** Each living being has its own speed, and who is fastest depends on the ruler.
+
 **Definition:** Each kind of living being has its own usual and top speeds, measured in the same way as any other speed.
 
-A garden snail glides at about 1 millimetre each second. A cheetah in the wild has been measured at 93 kilometres per hour, and she can keep that up for only a few seconds. A shaheen falcon, the peregrine of the Indian hills, dives at more than 300 kilometres per hour. The biggest animals are not the fastest. An elephant and a blue whale are both slower than animals of middle size. Measured in kilometres per hour, the falcon wins. Measured against the mover's own length, a tiny bacterium can win. So how do all these speeds, and the ones in the sky, fit in one line?
+Now look at living beings. A garden snail glides at about 1 millimetre each second. A cheetah in the wild has been measured at 93 kilometres per hour, and she can keep that up for only a few seconds.
+
+A shaheen falcon, the peregrine of the Indian hills, dives at more than 300 kilometres per hour. The biggest animals are not the fastest. An elephant and a blue whale are both slower than animals of middle size.
+
+Measured in kilometres per hour, the falcon wins. Measured against the mover's own length, a bacterium, a living thing of one tiny cell, can win.
+
+Not every mover runs or swims. What of plants?
 - e.g. A bacterium such as E. coli swims about 10 of their own body lengths each second, turning towards food and away from harm.
 - e.g. A human sprinter at full speed covers about 6 body lengths each second.
-- e.g. Your fingernails grow about 3 millimetres in a month, which is a speed too.
-- e.g. Speeds run inside bodies too. The fastest nerve signals in you travel at about 100 metres each second, and the slowest at about 1. That is why you feel the knock of a stubbed toe first and the ache a moment later.
-- e.g. Plants move as well. A bamboo shoot can rise several centimetres in a day, and a root tip feels their way round a stone.
 - **Myriam Hirt and her team in Germany, 2017:** They compared about 470 kinds of animals and found one pattern for runners, swimmers and fliers. Top speed rises with body size, then falls again. Their explanation is that a big body needs a long time to speed up, and the quick energy in the muscles runs out first.
 - **Biologists who measure speed in body lengths:** Kilometres per hour suit an animal of our size. Measured by the mover's own length, some bacteria cover 50 or more body lengths each second and beat a cheetah, who manages about 20. On this view, which being is fastest depends on the ruler you pick.
-- **Jagadish Chandra Bose in Kolkata, with his crescograph of the 1910s:** Bose built an instrument that magnified a plant's growth ten thousand times, so that the growth could be watched from second to second. Plants move all the time and respond to what happens to them. Their movements only seem absent to watchers who live at our pace.
-### Messages inside living things travel at very different speeds: nerves, plant signals, diffusion and gene switches · *defined*
-**Definition:** Every living body sends messages. Nerve signals are fast, plant signals are slower, spreading molecules are slower still, and gene switches are the slowest, taking minutes or hours.
+### Slow movers · *defined*
+**In short:** Fingernails and plants move too, only very slowly.
 
-A nerve signal in you can travel at about 100 metres each second. It is an electrical wave that runs along the nerve, like a wave going round a stadium. The ions, which are tiny charged pieces, shift only a little. Many cells have no nerves, including bacteria and plant cells. They pass messages by diffusion, which is the slow spreading of molecules, and by gene switches. A gene switch turns a gene on, and making the new protein takes minutes or hours. So living things sense, decide and answer at many different speeds. Which of these would you call thinking?
+**Definition:** Plants, and parts of our own bodies such as fingernails, move at speeds that are real but slow.
+
+Look at your hand. Your fingernails are moving outwards, so slowly that you cannot watch it. Plants move too, and most people never notice.
+
+A speed can be tiny and still be a speed. It is found with the same sum as any other: how far, in how long.
+
+Jagadish Chandra Bose built a machine to make this slow movement visible. The examples below give the numbers.
+- e.g. Your fingernails grow about 3 millimetres in a month, which is a speed too.
+- e.g. Plants move as well. A bamboo shoot can rise several centimetres in a day, and a root tip feels their way round a stone.
+- **Jagadish Chandra Bose in Kolkata, with his crescograph of the 1910s:** Bose built an instrument that magnified a plant's growth ten thousand times, so that the growth could be watched from second to second. Plants move all the time and respond to what happens to them. Their movements only seem absent to watchers who live at our pace.
+### Nerve signals · *defined*
+**In short:** A nerve signal runs along a nerve at about 100 metres each second.
+
+**Definition:** A nerve signal is an electrical wave that runs along a nerve, the fastest kind of message in a living body.
+
+Speeds run inside bodies too. Stub your toe, and you feel the knock first and the ache a moment later. Nerve signals do not all go at one speed.
+
+A nerve signal in you can travel at about 100 metres each second. It is an electrical wave that runs along the nerve, like a wave going round a stadium. The ions, which are tiny charged pieces, shift only a little.
+
+So the message travels far, though nothing travels far. But many cells have no nerves at all.
 - e.g. Fast nerve fibres carry signals at up to about 120 metres each second. Slow pain fibres carry them at about 1 metre each second.
+- e.g. Speeds run inside bodies too. The fastest nerve signals in you travel at about 100 metres each second, and the slowest at about 1. That is why you feel the knock of a stubbed toe first and the ache a moment later.
+### Messages without nerves · *defined*
+**In short:** Plants and tiny cells send messages too, only more slowly than nerves.
+
+**Definition:** Plant signals are slower than nerves, spreading molecules are slower still, and gene switches are the slowest, taking minutes or hours.
+
+Bacteria and plant cells sense and answer without nerves. They pass messages in other ways. Plants use electrical signals and chemical messengers called hormones.
+
+One way for cells is diffusion, which is the slow spreading of molecules, like a drop of ink spreading in water. Cells are measured in micrometres, and one micrometre is a thousandth of a millimetre.
+
+Another is the gene switch. A gene is a cell's instruction for making a protein, which is a tiny working part. A gene switch turns a gene on, and making the new protein takes minutes or hours.
+
+Which of these would you call thinking?
 - e.g. The touch-me-not plant passes the signal that folds her leaves at a few centimetres each second.
 - e.g. A small molecule spreads across one animal cell, about 10 micrometres wide, in about a hundredth to a tenth of a second.
 - e.g. The same spreading would take half a day or more to cover 1 centimetre of watery tissue. That is why big bodies need nerves and blood.
@@ -127,95 +221,209 @@ A nerve signal in you can travel at about 100 metres each second. It is an elect
 - e.g. A swimming bacterium moves about 20 to 30 micrometres each second, which is about 10 to 15 of her own body lengths each second.
 - **Jagadish Chandra Bose, in Plant Response, 1906:** Bose measured how fast the leaf-folding signal travels in the touch-me-not plant and compared it with nerve signals in animals. He saw one kind of messaging running through plants and animals at different speeds.
 - **Many plant and cell scientists today:** Plants and single cells sense, remember and answer without a brain, using chemical and electrical signals at the speeds their bodies allow. Some scientists prefer the word signalling, and keep the word thinking for nerves.
-### A ladder of speeds from a walker to a spacecraft, each as a part of the speed of light · *defined*
-**Definition:** Speeds can be put in one line, from slowest to fastest, and each can be written as a fraction of the speed of light, which is 299,792 kilometres each second.
+### The speed of light · *defined*
+**In short:** Light goes 299,792 kilometres each second, the fastest speed we know.
 
-Put the speeds in one line, and a pattern appears. A walker goes about 5 kilometres per hour, a car about 100 and a jet about 900. Sound in air goes about 340 metres each second. The Earth's spin carries you at the equator about 1,670 kilometres per hour, which is 0.46 kilometres each second. To escape the Earth, a rocket needs 11.2 kilometres each second. The Earth goes round the Sun at 29.8. The fastest spacecraft, the Parker Solar Probe, reaches about 190 at its fastest. Light goes 299,792. Even the Earth round the Sun is only about 1 part in 10,000 of that. What is this light that leaves everything behind?
-- e.g. The Moon goes round the Earth at about 1 kilometre each second. The International Space Station goes round at about 7.7 kilometres each second, and circles the Earth about 16 times a day.
-- e.g. A spacecraft must reach nearly 8 kilometres each second sideways to stay in orbit close to the Earth.
-- e.g. The Earth goes round the Sun at about 30 kilometres each second. The Sun carries us round the centre of our galaxy at about 230 kilometres each second.
-- e.g. As parts of light's speed, a walker is about 1 part in 200 million, a car about 1 in 10 million, a jet about 1 in 1.2 million and sound about 1 in 900,000. The Earth's spin is about 1 in 650,000, escaping the Earth about 1 in 27,000 and the space station about 1 in 39,000.
-- e.g. The Earth round the Sun is about 1 part in 10,000. The Sun round the galaxy is about 1 in 1,300, and the Parker Solar Probe at its fastest is about 1 in 1,600.
-### Light is the fastest thing we know, and 'light' includes light we cannot see · *defined*
-**Definition:** Light in empty space always travels at 299,792 kilometres per second. Visible light is one small part of a family of waves called electromagnetic waves, which all travel at this speed in empty space.
+**Definition:** Light in empty space always travels at 299,792 kilometres per second.
 
-Light crosses empty space at 299,792 kilometres each second. Our eyes see only a small part of a large family of waves, called electromagnetic waves. The family holds radio waves, microwaves, X-rays and the light we see. They differ in how long each wave is, and radio waves are longer than light waves. In empty space all of them travel at light's speed. So a radio wave is light that our eyes cannot see. That is why a phone call can travel at the speed of light. But does light's speed behave like other speeds?
+We have met slow speeds and fast ones. Now the fastest. Switch on a torch, and the beam seems to reach the wall at once. It does not. It is only very fast.
+
+Light crosses empty space at 299,792 kilometres each second. It is the same sum as before, with a very long distance covered in one second.
+
+That is why we can use it to measure the sky. Our eyes see only a small part of light's family, though. What is the rest?
 - e.g. Light could go round the Earth more than 7 times in one second.
 - e.g. Moonlight is about 1.3 seconds old when it reaches your eyes.
 - e.g. Light from the Sun takes a little over 8 minutes to reach your window.
+### Electromagnetic waves · *defined*
+**In short:** Radio waves, X-rays and visible light are one family, and all go at light's speed.
+
+**Definition:** Visible light is one small part of a family of waves called electromagnetic waves, which all travel at the speed of light in empty space.
+
+Our eyes see only a small part of a large family of waves, called electromagnetic waves. The family holds radio waves, microwaves, X-rays and the light we see. They differ in how long each wave is, and radio waves are longer than light waves.
+
+In empty space all of them travel at light's speed. So a radio wave is light that our eyes cannot see.
+
+That is why a phone call can travel at the speed of light. The examples follow one call on its way.
+
+Now let us put light on a ladder with all the other speeds.
 - e.g. A phone turns your voice into a pattern and sends it as radio waves to the nearest tower. From there the call travels on through glass fibre, microwave links or a satellite. In glass fibre the call is pulses of light, which move at about two-thirds of light's speed in glass.
 - e.g. A phone call through a satellite high above the Earth, about 36,000 kilometres up, has a small pause, because the signal travels up and down at the speed of light and no faster.
-### Light's speed is the same for everyone, which breaks the rule that speeds add up · *defined*
+### Speeds as parts of light · *defined*
+**In short:** Beside light, every speed on Earth is a tiny part.
+
+**Definition:** Speeds can be put in one line, from slowest to fastest, and each can be written as a fraction of the speed of light.
+
+Put the speeds in one line, and write each as a part of light's speed. A walker goes about 5 kilometres per hour, a car about 100 kilometres per hour and a jet about 900 kilometres per hour. Sound in air goes about 340 metres each second.
+
+The Earth's spin carries you at the equator about 1,670 kilometres per hour, which is 0.46 kilometres each second.
+
+A part such as '1 part in 200 million' means that light is 200 million times faster. Every speed on Earth is a tiny part of light's speed. What about speeds in the sky?
+- e.g. As parts of light's speed, a walker is about 1 part in 200 million, a car about 1 in 10 million, a jet about 1 in 1.2 million and sound about 1 in 900,000.
+- e.g. The Earth's spin is about 1 in 650,000 of light's speed.
+### Speeds in the sky · *defined*
+**In short:** In the sky, speeds are large, yet light is still far above them.
+
+**Definition:** In space, speeds run from the Moon's slow circling up to the fastest spacecraft, and each is still a small part of light's speed.
+
+Now leave the Earth. To escape the Earth, a rocket needs 11.2 kilometres each second. 
+
+The fastest spacecraft, the Parker Solar Probe, reaches about 190 kilometres each second at its fastest. Light goes 299,792.
+
+So light stands alone at the top of the ladder. But does its speed behave like every other speed?
+- e.g. The Moon goes round the Earth at about 1 kilometre each second. The International Space Station goes round at about 7.7 kilometres each second, and circles the Earth about 16 times a day.
+- e.g. A spacecraft must reach nearly 8 kilometres each second sideways to stay in orbit close to the Earth.
+- e.g. The Earth goes round the Sun at about 30 kilometres each second. The Sun carries us round the centre of our galaxy at about 230 kilometres each second.
+- e.g. Escaping the Earth is about 1 part in 27,000 of light's speed and the space station about 1 in 39,000.
+- e.g. The Earth round the Sun is about 1 part in 10,000. The Sun round the galaxy is about 1 in 1,300, and the Parker Solar Probe at its fastest is about 1 in 1,600.
+### Same speed for everyone · *defined*
+**In short:** Everyone who measures light gets the same speed, so speeds do not simply add up.
+
 **Definition:** Everyone who measures light's speed in empty space gets the same number, even if they are moving towards the lamp or away from it.
 
-Throw a ball forward from a moving train. The train's speed and the ball's speed add up, so a person on the platform sees the ball go faster. Light does not follow this rule. Switch on a torch at the front of the train. The person on the train and the person on the platform both measure the same speed for the light. This sounds wrong, but it has been tested again and again. In 1887, Albert Michelson and Edward Morley looked for a change in the speed of light as the Earth moved through space. They found none. So what must be true, if everyone measures the same speed for light?
+Remember the train. Throw a ball forward from a moving train. The train's speed and the ball's speed add up, so a person on the platform sees the ball go faster.
+
+Light does not follow this rule. Switch on a torch at the front of the train. The person on the train and the person on the platform both measure the same speed for the light.
+
+This sounds wrong, but it has been tested again and again. In 1887, Albert Michelson and Edward Morley looked for a change in the speed of light as the Earth moved through space. They found none.
+
+So what must be true, if everyone measures the same speed for light?
 - e.g. A ball thrown at 20 kilometres per hour from a train going at 80 is seen by someone on the platform to go at 100. A torch on that same train is seen by the same person to shine at light's speed, not at light's speed plus 80.
 - e.g. Michelson and Morley sent beams of light in different directions. If the Earth's motion had added to or taken away from light's speed, one beam would have come back a little before the other. They came back together.
-### If light's speed is the same for everyone, then time and length are not · *defined*
+### Time and length change · *defined*
+**In short:** If light's speed is the same for everyone, time and length are not.
+
 **Definition:** Moving clocks tick more slowly than still ones, and lengths change, as seen by someone who is not moving along with them. Every test so far agrees.
 
-In 1905, Albert Einstein asked what must be true if everyone measures the same speed for light. His answer was strange. Time and length cannot be the same for everyone. A clock that moves past you ticks a little more slowly than your own. The faster it moves, the bigger the difference. At everyday speeds the difference is far too small to notice, which is why nobody saw it for so long. Why can nothing with mass match light's speed?
+The last card left a puzzle. In 1905, Albert Einstein asked what must be true if everyone measures the same speed for light. His answer was strange: time and length cannot be the same for everyone.
+
+Picture a clock on a fast spaceship that flies past you. It ticks a little more slowly than your own clock. The faster it moves, the bigger the difference.
+
+At everyday speeds the difference is far too small to notice, which is why nobody saw it for so long. We use it today in satellite navigation.
+
+So how fast can a thing with mass go?
 - e.g. Satellite navigation systems correct for this difference between fast clocks and slow clocks every day.
 - **Isaac Newton, in the Principia of 1687:** Time flows at the same rate for everyone, everywhere. Speeds simply add. This view predicts the motion of balls, trains and planets very well, and it fails only when things move extremely fast.
-- **Albert Einstein, in 1905:** There is no ether and no single time for everyone. The speed of light is the same for all, and time and length are what differ between watchers. Every test so far agrees with this.
+- **Albert Einstein, in 1905:** There is no ether, the invisible substance once guessed to carry light, and no single time for everyone. The speed of light is the same for all, and time and length are what differ between watchers. Every test so far agrees with this.
 - **Augustine of Hippo in his Confessions, book 11, and physicists such as Carlo Rovelli and Lee Smolin:** Nobody has a final definition of time. Scientists use a working one: time is what clocks measure, and with it they predict the motion of everything above. Augustine wrote that he knew what time was until someone asked him to explain it. Rovelli argues that time is not basic and appears only when many things change together. Smolin argues that time is the most real thing there is. No experiment can yet decide. What do you think time is?
-### Nothing with mass can reach the speed of light, and the Large Hadron Collider shows how close it gets · *defined*
+### Mass and the limit · *defined*
+**In short:** Anything with mass can never reach the speed of light.
+
 **Definition:** Anything with mass always travels slower than light. The nearer it gets to light's speed, the more energy it needs to speed up, without end.
 
-Mass is how much stuff something is made of. The more mass something has, the harder it is to speed up. Light has no mass. Measurements find it to be zero, or too small to measure. Energy is what makes things move, heat up or glow. A thing with mass needs more and more energy to go faster and faster, and the energy needed grows without end as it nears light's speed. The examples below show how close the biggest machine on Earth gets. It uses protons, which are particles, tiny pieces of matter inside atoms. Atoms are the tiny building blocks of everything. So what makes light different from all of them?
+Time and length bend near light's speed. Now ask what happens to a thing with mass. Mass is how much stuff something is made of. The more mass something has, the harder it is to speed up.
+
+Light has no mass. Measurements find it to be zero, or too small to measure.
+
+Energy is what makes things move, heat up or glow. A thing with mass needs ever more energy to go faster and faster, and the energy needed grows without end as it nears light's speed.
+
+How close can a machine get?
 - e.g. You, a car and a rocket all have mass, so none of them can ever reach the speed of light.
-- e.g. The Large Hadron Collider in Switzerland pushes protons to more than 99.999999 percent of light's speed, and the protons never reach 100 percent.
 - **Albert Einstein, whose theory of 1905 sets the limit:** A particle with mass would need endless energy to reach the speed of light, so only things with no mass can travel at exactly that speed.
 - **Richard Feynman, in his Lectures on Physics, volume 1, chapter 4:** Physicists calculate a number called energy that stays the same when things change, and it works. Feynman wrote that in physics today we have no knowledge of what energy is. So we use the word for a number that works, and nobody has a final definition.
 - **Particle physicists, who study the smallest pieces of matter:** Most of the mass of an everyday thing comes from the energy that holds the tiny pieces inside protons and neutrons together, not from the pieces. What matter and mass finally are remains an open question.
-### Why does light have this one speed? Nobody knows · *idea*
+### The Large Hadron Collider · *defined*
+**In short:** The biggest machine on Earth gets protons very close to light's speed, but never to it.
+
+**Definition:** The Large Hadron Collider is a machine that speeds up protons, tiny pieces of matter inside atoms, to nearly the speed of light.
+
+Picture a racer who gets closer to the finish line with every lap but never crosses it. The biggest machine on Earth does this with protons. A proton is a particle, a tiny piece of matter inside an atom. Atoms are the tiny building blocks of everything.
+
+The machine gives each proton ever more energy. Each proton gets closer and closer to light's speed, but it never arrives.
+
+So what makes light different from all of them?
+- e.g. The Large Hadron Collider in Switzerland pushes protons to more than 99.999999 percent of light's speed, and the protons never reach 100 percent.
+### Why one speed? · *idea*
+**In short:** Nobody knows why light has this one speed.
+
 **Definition:** Science can say what light's speed does. It cannot yet say why the speed is this number, or why light has no mass.
 
-In Einstein's theory, anything with no mass must always travel at exactly the speed of light in empty space. It can never be slowed down or stopped. Light has no mass, so it keeps this one speed. That is the part we can say. Here is where science runs out. Nobody knows why light has no mass. Nobody knows why the speed has this number, 299,792 kilometres each second. Einstein started from the speed as a fact, and every test since then agrees with him. What would you wonder about, and what would you test?
+The last card asked what makes light different. Here is the part we can say. In Einstein's theory, anything with no mass must always travel at exactly the speed of light in empty space. It can never be slowed down or stopped. Light has no mass, so it keeps this one speed.
+
+Here is where science runs out. Nobody knows why light has no mass. Nobody knows why the speed has this number, 299,792 kilometres each second.
+
+Einstein started from the speed as a fact, and every test since then agrees with him. What would you wonder about, and what would you test?
 - e.g. A torch beam, a radio wave and a ray of sunlight all have no mass, and all travel at exactly this one speed in empty space.
 - **Albert Einstein, in 1905:** He began from the speed of light as a fact of nature. He did not explain why it has this value, and every test since agrees with what he built on it.
 - **Some physicists today:** They suspect the answer lies in what space and time are made of, which is not yet known. No accepted theory explains the number or why there is a limit.
-### Can anything go faster than light? · *debated*
+### Faster than light? · *debated*
+**In short:** The speed limit passes every test, but people keep testing it.
+
 **Definition:** The limit says nothing with mass can be pushed up to the speed of light. Scientists still argue about what else might get past it.
 
-That limit has passed every test so far, and people keep testing it. In 2011 a team in Italy reported tiny particles called neutrinos arriving a little sooner than light would. Physicists did not cheer. They checked. In 2012 the team found a loose cable in their timing equipment, and the early arrival vanished. Still, some questions about the limit are open. Very distant galaxies are getting farther from us faster than light could travel. This does not break the limit, because the galaxies are not racing through space. The space between us and them is stretching. So is empty space really empty?
+That limit has passed every test so far, and people keep testing it.
+
+In 2011 a team in Italy reported tiny particles called neutrinos arriving a little sooner than light would. Physicists did not cheer. They checked. In 2012 the team found a loose cable in their timing equipment, and the early arrival vanished.
+
+Some questions are still open. Very distant galaxies, which are huge groups of stars, are getting farther from us faster than light could travel. This does not break the limit, because the galaxies are not racing through space. The space between us and them is stretching.
+
+Can light itself send a message that arrives at once?
 - e.g. A torch beam swept across the Moon can make a spot of light that crosses the surface faster than light. No thing and no message travels along with the spot, so the limit holds.
 - e.g. In water, light slows to about three-quarters of its top speed, and fast particles can overtake it there. They give off a blue glow, seen in the water around nuclear reactors.
 - **Most physicists, following Albert Einstein:** The limit has passed every test for more than a hundred years. A particle with mass would need endless energy to reach it.
 - **E. C. George Sudarshan, born in Kerala, with Olexa-Myron Bilaniuk and V. K. Deshpande, in 1962:** Einstein's sums forbid crossing the speed of light. They do not forbid particles that have always been faster than light and can never slow down to it. Such particles were later named tachyons. Nobody has found one, and most physicists doubt that they exist.
 - **Cosmologists, who study the universe as a whole:** The limit is about motion through space. Space itself can stretch at any rate. So there are galaxies whose light, sent out today, will never reach us.
-### Entangled photons seem to answer at once, but they cannot carry a message · *debated*
+### Entangled photons · *debated*
+**In short:** Entangled photons seem to answer at once, but they cannot carry a message.
+
 **Definition:** Two photons can be linked so that measuring one tells you what the other will show, however far apart they are. No message travels this way, so light's speed limit still holds.
 
-Two photons are made together in a special way, and then sent far apart. Measure one, and the result looks random, say up or down. Measure the other, and it always gives the matching result. Taken alone, each list of results tells you nothing. The match shows only when the two watchers compare their lists, and they must do that by phone or post, at light's speed or slower. So no message gets across faster than light. Even the word instant is hard to use here. Two watchers moving differently disagree about which of two far-apart measurements came first. Scientists still argue about what the link really is.
+Light has a stranger trick. A photon is a tiny packet of light. Two photons are made together in a special way, then sent far apart. Photons linked like this are called entangled.
+
+Measure one, and the result looks random, say up or down. Measure the other, and it always gives the matching result. Taken alone, each list of results tells you nothing.
+
+The match shows only when the two watchers compare their lists, and they must do that by phone or post, at light's speed or slower. So no message gets across faster than light.
+
+Even the word instant is hard to use here. Two watchers moving differently disagree about which of two far-apart measurements came first. Scientists still argue about what the link really is.
 - e.g. In 2017 a Chinese satellite called Micius sent entangled photons to two ground stations about 1,200 kilometres apart.
 - e.g. In 2022 the Nobel Prize in Physics went to Alain Aspect, John Clauser and Anton Zeilinger for their experiments with entangled photons.
 - e.g. In 2013 a team in China found that if anything passes between entangled photons, it would have to go at least 10,000 times faster than light. Nothing that carries a message can do this.
 - **Albert Einstein, Boris Podolsky and Nathan Rosen, in 1935:** They said a complete theory should not allow a link like this. Einstein later called it spooky action at a distance. They thought the photons must have agreed their answers beforehand, in some hidden way.
 - **John Bell, in 1964, and the experimenters who followed him:** Bell found a way to test the question. Experiments by Clauser, Aspect, Zeilinger and others have shown again and again that the photons did not simply agree their answers in advance. The link is real.
 - **Most physicists today:** The link is real and still cannot send a message, because each result alone is random. Relativity and quantum physics both hold. What the link means is still debated, and several different pictures of it are still argued.
-### Is time a basic part of the world, or does it come from something deeper? · *idea*
+### Where does time come from? · *idea*
+**In short:** Time may be basic, or it may come from something deeper.
+
 **Definition:** Nobody knows whether time is basic or comes from something deeper. Einstein's theory says mass and energy bend space and time, and it does not say they make them.
 
-Entangled photons raise a question. If the link needs no time to cross the distance, does it work outside time? Not necessarily. The theory does not say that. It says only that no order of cause and effect can be found between the two results. Photons do have energy, but no mass. In Einstein's theory, mass and energy bend space and time, and do not make them. Gravitational waves, first detected in 2015, travel through empty space with no mass in it. Some physicists think space and even time may come from entanglement. Others look to mass, energy or the way we see a blur of tiny things. Nobody knows yet. Which would you test first?
+Entangled photons raise a question about time. If the link needs no time to cross the distance, does it work outside time? Not necessarily. The theory does not say that. It says only that no order of cause and effect can be found between the two results.
+
+In Einstein's theory, mass and energy bend space and time, and do not make them. Photons do have energy, but no mass. Gravitational waves, which are ripples in space and time, first detected in 2015, travel through empty space with no mass in it.
+
+Some physicists think space and even time may come from entanglement. Others look to mass, energy or the way we see a blur of tiny things. Nobody knows yet. Which would you test first?
 - e.g. In 2013 a team in Italy led by Ekaterina Moreva used entangled photons to show how a clock and the rest of the world can be linked so that time appears from the link.
 - e.g. Gravitational waves from two black holes crashing were first detected in 2015. They carry the bending of space and time across empty space.
 - **Isaac Newton, in the Principia of 1687:** Time flows evenly for everyone, by its own nature, whether or not anything happens. In this picture time is basic and comes first.
 - **Albert Einstein, in 1905 and 1915:** Time and space join into one thing, called spacetime. Mass and energy bend it, and this bending is what we feel as gravity. Time is part of the world, but it is not the same for everyone.
 - **Don Page and William Wootters, in 1983:** Time may appear from the link, called entanglement, between a clock and the rest of the world. In a universe with only the whole picture, there may be no time at all until a part is picked as the clock.
 - **Carlo Rovelli, with Alain Connes, from 1994:** Time may appear because we only ever see a blurred picture of a huge number of tiny things. It is the blur, and not the tiny things, that seems to flow.
-### Is empty space really empty? The ether that was guessed to carry light · *idea*
+### The ether · *idea*
+**In short:** Is empty space really empty? People once guessed an invisible ether carried light.
+
 **Definition:** The ether was a still, invisible substance, the same everywhere, that was guessed to carry light. Today space itself is said to have physical properties.
 
-Sound needs air to travel through, so people asked what carries light across empty space. Between 1892 and 1904 Hendrik Lorentz worked on an answer: an ether, a still, invisible substance, the same everywhere. In 1887 Michelson and Morley had looked for an 'ether wind' and found no sign of one. In 1905 Einstein showed the ether was not needed. In 1920, in a lecture at Leiden called 'Ether and the Theory of Relativity', he said that in general relativity space itself has physical properties. Does empty space hold anything else?
+If time may not be basic, what about space? Is empty space really empty? Sound needs air to travel through, so people asked what carries light across empty space.
+
+In 1887 Michelson and Morley looked for an 'ether wind' and found no sign of one. Between 1892 and 1904 Hendrik Lorentz worked on an answer: an ether, an invisible substance that stays still and is the same everywhere.
+
+In 1905 Einstein showed the ether was not needed. In 1920 Einstein gave a lecture at Leiden called 'Ether and the Theory of Relativity'. He said that space itself has physical properties in general relativity, his theory of gravity.
+
+Does empty space hold anything else?
 - e.g. Michelson and Morley measured light's speed in different directions as the Earth moved. A wind of ether would have changed it, and they found no change.
 - **Hendrik Lorentz and George FitzGerald, between 1889 and 1904:** Space is filled with a still, unseen 'ether' that carries light. Things that move through it shrink a little along their path, and that hides the change in light's speed. Their sums give the same answers as Einstein's. Most physicists dropped the ether because nothing has ever detected it.
 - **Albert Einstein, in his lecture 'Ether and the Theory of Relativity', Leiden, 1920:** In general relativity, space itself has physical properties. So there is an ether in that sense, but one with no state of motion.
 - **Newton, Leibniz and Einstein, on what space is:** Newton treated space as an empty stage. Leibniz said it is only the relations between things. Einstein treated it as something that bends. Many physicists think a theory joining gravity and quantum physics may show that space is not basic. What space finally is remains open.
-### Could the ether and dark matter be the same? Probably not, but nobody has proved it · *idea*
+### Ether and dark matter · *idea*
+**In short:** The ether and dark matter are probably different, but nobody has proved it.
+
 **Definition:** Dark matter is an unseen kind of matter, guessed because galaxies behave as if they have extra pull. No dark matter particle has been found directly.
 
-Dark matter is a guess at unseen stuff that adds extra pull, by gravity, to galaxies. Gravity is the pull that makes things fall and keeps the Moon going round the Earth. The two ideas were guessed to answer different questions. The ether was meant to explain how light travels, and dark matter to explain why galaxies hold together. Their properties clash. The ether was smooth, at rest and carried light. Dark matter clumps in huge clouds around galaxies, moves, pulls by gravity and does not carry light. Still, both are guesses at hidden stuff. There is no evidence either way, and asking is how science works.
+Now meet a second guess at hidden stuff. Astronomers guess at unseen stuff that adds extra pull, by gravity, to galaxies. They call it dark matter. Gravity is the pull that makes things fall and keeps the Moon going round the Earth.
+
+Could dark matter be the ether in disguise? The two ideas were guessed to answer different questions. The ether was meant to explain how light travels, and dark matter to explain why galaxies hold together.
+
+Their properties clash. The ether was smooth, at rest and carried light. Dark matter clumps in huge clouds around galaxies, moves, pulls by gravity and does not carry light.
+
+Still, both are guesses at hidden stuff. There is no evidence either way, and asking is how science works.
 - e.g. Fritz Zwicky saw in 1933 that galaxies in the Coma cluster moved too fast for the matter we can see.
 - e.g. From 1970 onward, Vera Rubin and Kent Ford found that the outer stars of galaxies orbit too fast.
 - e.g. Gravitational lensing, the bending of light by mass, and the Bullet Cluster of 2006 show extra mass that is separate from the ordinary glowing gas.
@@ -224,22 +432,43 @@ Dark matter is a guess at unseen stuff that adds extra pull, by gravity, to gala
 - **Most astronomers:** An unseen kind of matter, called dark matter, adds extra pull. Decades of searching have not caught a particle of it.
 - **Mordehai Milgrom, in 1983, with his idea called MOND:** There may be no hidden stuff at all. Gravity itself may change at very small accelerations, which are very small changes of speed in each second.
 - **Physicists who study empty space today:** What Lorentz and Einstein glimpsed, that empty space might not be empty, is still alive in physics. Space has fields and energy. Nobody has proved that this has anything to do with dark matter, and nobody has proved that it has not.
-### Guesses about hidden things sometimes turn out right and sometimes wrong · *defined*
+### Guesses about hidden things · *defined*
+**In short:** Guesses about hidden things sometimes turn out right and sometimes wrong.
+
 **Definition:** Scientists often guess at a hidden cause. The history of science holds right guesses and wrong ones.
 
-A puzzle that old ideas cannot explain makes scientists guess at something hidden. Sometimes the guess is right, and sometimes it is wrong. The four cases below show both. Which kind of guess is dark matter? Nobody knows yet, and other peoples also asked what fills space.
+The ether and dark matter are both guesses at hidden things. A puzzle that old ideas cannot explain makes scientists guess at something hidden. Sometimes the guess is right, and sometimes it is wrong.
+
+The four cases below show both. Which kind of guess is dark matter? Nobody knows yet. In other lands too, people asked what fills space.
 - e.g. Neptune: predicted from the odd path of Uranus in 1846, and then found.
 - e.g. The neutrino: guessed by Wolfgang Pauli in 1930 and found in 1956.
 - e.g. Vulcan: a planet that Urbain Le Verrier guessed in 1859 to explain Mercury's odd orbit. Einstein's new theory of gravity explained the orbit in 1915 with no hidden planet.
 - e.g. The ether: guessed to carry light, then found to be unnecessary.
-### Ākāśa: more than the sky, the space that old Indian thinkers said sound and all beings come from · *idea*
+### Ākāśa · *idea*
+**In short:** Ākāśa is the space that old Indian thinkers said sound and all beings come from.
+
 **Definition:** In everyday speech ākāśa means the sky. In the old Indian philosophies it means something wider: all-pervading space, one of the five basic elements, the thing that sound is a sign of and that beings arise from.
 
-In everyday Hindi, ākāśa or ākāsh means the sky. In the old Indian philosophies it means something wider: space that is everywhere, one of the five basic elements, with earth, water, fire and air. Thinkers asked what sound travels in and what things arise from, and ākāśa was their answer. English translators often called it ether, after the Greek word for the fifth element. That is a translation habit, and it is not the physicists' ether, which was a different idea. The Vaisheshika school said ākāśa is one and everywhere, and that sound points to it. The Upanishads say that beings arise from ākāśa and go back into it. Ākāśa was formed with no experiments of the kind used for the ether or dark matter. Some modern writers compare it to the quantum vacuum. Nothing shows that anyone anticipated dark matter. It is an interesting parallel in role, not evidence. What would you want to test?
+The last card ended with what fills space. Old Indian thinkers asked this too. In everyday Hindi, ākāśa or ākāsh means the sky. In the old Indian philosophies it means something wider: space that is everywhere, one of the five basic elements, with earth, water, fire and air.
+
+Thinkers asked what sound travels in and what things arise from, and ākāśa was their answer. The Vaisheshika school said ākāśa is one and everywhere, and that sound points to it. The Upanishads say that beings arise from ākāśa and go back into it.
+
+How does this compare with the physicists' ether?
 - e.g. Put your ear to a long railing while someone taps the far end. The sound of the tap, which the Vaisheshika thinkers took as the sign of ākāśa, reaches you through the metal.
 - **The Vaisheshika school: Kanada's Vaisheshika Sutra, and Prashastapada's commentary of about the 6th century:** The sutra 2.1.27 says that ākāśa is known by a mark, which the commentators explain as sound. Sound is a quality, and a quality needs something it belongs to, so these thinkers reasoned that sound belongs to ākāśa. Prashastapada treats sound as a quality of ākāśa and says ākāśa is one and all-pervading.
 - **Taittiriya Upanishad, 2.1:** From the Self, the text says, space (ākāśa) came, and from space came air. Fire, water and earth follow in turn.
 - **Chandogya Upanishad, 1.9.1:** All these beings arise from ākāśa alone, and they go back into ākāśa. The text calls ākāśa their final resting place.
+### Ākāśa and the ether · *idea*
+**In short:** Ākāśa is not the physicists' ether, and it was not tested like dark matter.
+
+**Definition:** English translators often called ākāśa the ether, but it is a different idea from the physicists' ether.
+
+English translators often called ākāśa ether, after the Greek word for the fifth element. That is a translation habit, and it is not the physicists' ether, which was a different idea.
+
+Ākāśa was formed with no experiments of the kind used for the ether or dark matter. Some modern writers compare it to the quantum vacuum. Nothing shows that anyone anticipated dark matter. It is an interesting parallel in role, not evidence.
+
+What would you want to test?
+- e.g. English translators of the old texts wrote 'ether' where the texts say ākāśa.
 - **Some modern writers:** They compare ākāśa to the ether or to the quantum vacuum, which physics describes as empty space that still has fields and energy. Nothing shows that anyone anticipated dark matter, so this is a parallel in role and not evidence.
 
 ## Mostly agreed
