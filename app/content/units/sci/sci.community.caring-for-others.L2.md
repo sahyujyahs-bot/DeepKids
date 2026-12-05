@@ -74,174 +74,352 @@
 - **evolution**: Evolution is the slow change of living things over many, many generations, as those who do well in their surroundings leave more young. *e.g.* Over millions of years, the ancestors of whales, who once walked on land, became animals of the sea.
 
 ## Explanations
-### Every person needs help, as a baby, when hurt or ill, and often in old age · *defined*
+### Needing help · *defined*
+**In short:** Everyone needs help at some time in life.
+
 **Definition:** To need help is to be unable to do something alone that one needs to do. Every person is in this position as a baby, when ill or hurt, and usually in old age.
 
-When you were a baby, you could not feed yourself, walk or keep yourself clean. Someone did all of it for you. Last time you had a fever, someone brought you water. If you break an arm, someone will button your shirt. And if you live to be old, you may need a hand on the stairs. So needing help is not a rare thing that happens to a few unlucky people. It is part of every human life. Some people need a certain kind of help for a short time, and some for all their lives.
+This lesson is about helping and caring, so let us begin with who needs help.
+
+Think back. When you were a baby, you could not feed yourself, walk or keep yourself clean. Someone did all of it for you. Last time you had a fever, someone brought you water.
+
+If you break an arm, someone will button your shirt. If you live to be old, you may need a hand on the stairs.
+
+So needing help is not a rare thing that happens to a few unlucky people. It is part of every human life. Some people need a certain kind of help for a short time, and some for all their lives.
 - e.g. A person carrying a sleeping child and two bags needs a door held open.
 - e.g. A visitor from another state who cannot read the bus board needs someone to read it.
 - e.g. A newborn calf is licked dry and nudged to stand by the mother.
 - **Eva Feder Kittay, a philosopher and the mother of a disabled daughter, in her book of 1999:** Everyone is 'some mother's child'. Every person alive was once kept alive by someone else's work. She argues that needing others is the normal human state, and standing alone is the short exception.
 - **The usual picture in stories and advertisements:** The ideal person is strong and needs nobody, and people who need help are a separate group. This picture is common, and it leaves out everyone's babyhood, illnesses and old age.
-### Bodies and minds come in many kinds, and about one person in six lives with a disability · *defined*
+### Disability · *defined*
+**In short:** A disability is a lasting difference in how a body or mind works. One person in six has one.
+
 **Definition:** A disability is a lasting difference in how a person's body, senses or mind work. It makes some everyday activities hard in the world as it is built.
 
-Some people cannot see, or see only a little. Some cannot hear. Some cannot walk, or have lost a hand or a leg. Some learn, speak or understand people in a different way. Some were born so, and others became so after an illness or an accident. In 2022 the World Health Organization reported that roughly 130 crore people live with a disability that matters in daily life. That is one in every six people on Earth. India's 2011 census counted 2.68 crore. Many people who study this think the true number in India is far higher.
+Some needs last a lifetime. Let us look at one kind: disability.
+
+Some people cannot see, or see only a little. Some cannot hear. Some cannot walk, or have lost a hand or a leg. Some learn, speak or understand people in a different way. Some were born so, and others became so after an illness or an accident.
+
+Now the numbers. In 2022 the World Health Organization reported that roughly 130 crore people live with a disability that matters in daily life. That is one in every six people on Earth.
+
+India's 2011 census counted 2.68 crore. Many people who study this think the true number in India is far higher.
 - e.g. Wearing spectacles is so common that nobody calls it a disability, though without them many people could not read a board.
 - e.g. Avani Lekhara of Jaipur, who uses a wheelchair, won gold medals in shooting at the Paralympic Games of 2021 and 2024.
 - e.g. Not every disability can be seen. A person may look like everyone else and still find loud noise or a crowd very hard to bear.
-### Which word is right: disabled, differently abled or divyang? People disagree · *debated*
+### Words for disability · *debated*
+**In short:** There is no one right word, so use the word the person uses.
+
 **Definition:** Several words are used in India for people with disabilities. The people described do not all prefer the same one.
 
-Words matter, because a word shows how you see a person. Old words such as 'handicapped' or 'lame' are hurtful, so we avoid them. Your school book may say 'differently abled'. The Government of India has used 'divyang', meaning 'one with a divine body part', since 2016. India's law says 'persons with disabilities'. Many people say plainly 'disabled person'. Others say 'person with a disability', which puts the person first. Which is right? The people themselves do not agree. So the best rule is the simplest one. Use the person's name. If you need a word, use the word that person uses.
+Now that we can talk about disability, which words should we use? Words matter, because a word shows how you see a person.
+
+Old words such as 'handicapped' or 'lame' are hurtful, so we avoid them. Your school book may say 'differently abled'. The Government of India has used 'divyang', meaning 'one with a divine body part', since 2016. India's law says 'persons with disabilities'.
+
+Many people say plainly 'disabled person'. Others say 'person with a disability', which puts the person first.
+
+Which is right? The people themselves do not agree. So the best rule is the simplest one. Use the person's name. If you need a word, use the word that person uses.
 - e.g. Many people who use sign language write Deaf with a capital D, to show they belong to a community with its own language.
 - e.g. A person who uses a wheelchair is a 'wheelchair user'. The chair is how that person gets about.
 - **Those who prefer 'differently abled' or 'divyang':** These words look at what a person can do. They were chosen to be kind and to replace words that were used as insults.
 - **Many disabled people's groups in India, including the National Platform for the Rights of the Disabled, in 2016:** They objected to 'divyang'. They said a sweet word changes nothing about the missing ramps and the missing jobs. It also suggests that disabled people are special beings, when they want to be treated as ordinary citizens.
 - **Mike Oliver and other writers of the social model in Britain, and many disabled activists:** They say 'disabled' is a plain fact and nothing to hide. Many add that they are disabled by buildings and attitudes, and the word reminds everyone of that.
 - **The United Nations agreement of 2006, India's law of 2016, and People First groups started by people with learning disabilities:** They say 'person with a disability' puts the person first and the disability second. A person is never only a disability. Many families and many self-advocacy groups prefer these words, and some people are happy with both.
-### Is the problem in the person's body, or in the way the world is built? · *debated*
+### The wheelchair · *defined*
+**In short:** The wheelchair was made better and better by the people who used it.
+
+**Definition:** A wheelchair is a chair on wheels that a person moves by turning large hand rims, by a motor, or with a push from someone else.
+
+Many people who cannot walk far get about in a wheelchair. Where did it come from?
+
+First, a wheel rolls, and rolling takes far less push than dragging. Put a chair on wheels and a person who cannot walk can travel.
+
+A stone carving from China, made about 1,500 years ago, shows a wheeled chair. In 1655 CE Stephan Farffler, a watchmaker in Germany who could not use his legs, built himself a chair that he drove with hand cranks.
+
+In 1933 Herbert Everest, an American engineer who had broken his back, built a light steel chair with his friend Harry Jennings. It folded to fit in a car.
+
+The people who needed the tool kept making it better.
+- e.g. The big wheel of a wheelchair has a second, smaller ring fixed to it. The user pushes this ring, so the hands stay clean.
+- e.g. Sports wheelchairs for basketball and tennis have wheels that lean inward, which lets them turn sharply without tipping.
+### Ramp · *defined*
+**In short:** A ramp swaps one hard lift for a long, easy push.
+
+**Definition:** A ramp is a sloping surface that joins a lower level to a higher one. The longer and gentler the slope, the smaller the push needed to go up it.
+
+A wheelchair rolls easily on a flat floor, but a step stops it. Here is how a ramp solves that.
+
+To get a wheelchair up a step, you must lift the whole weight of the chair and the person straight up. That may be 80 kilograms.
+
+A ramp is different. You never lift it all at once. You push the chair along a slope, and the ramp carries most of the weight. You travel further, but each moment is easy.
+
+Make the ramp longer for the same height, and the push gets smaller still. So a ramp gives you an easy push in exchange for a longer path. That is why workers, buses and builders use ramps.
+- e.g. Workers roll heavy drums up a plank into a lorry. They could not lift the drums straight up.
+- e.g. A road up to Ooty or Darjeeling winds back and forth. That makes the road longer and the climb gentle enough for a bus.
+- e.g. The builders of the great temple at Thanjavur, about 1,000 years ago, are thought to have hauled an 80-tonne capstone up a very long earth ramp.
+### The slope of a ramp · *defined*
+**In short:** A wheelchair ramp may rise 1 for every 12 along.
+
+**Definition:** India's building guidelines say a wheelchair ramp should have a slope of 1 in 12 or gentler. That means at least 12 centimetres of length for every 1 centimetre of height.
+
+If longer is easier, how long must a wheelchair ramp be? We need a number.
+
+People tested it. A person turning the wheels with their own arms tires fast on a steep slope, and the chair can tip backwards.
+
+So India's guidelines give a number: 1 in 12. Take a doorway 30 centimetres above the road. The ramp must be at least 12 times that long, which is 360 centimetres. That is about the length of a small car.
+
+A steep ramp squeezed into a small space looks like help. For someone alone in a wheelchair, it can be as useless as stairs. A good ramp also has a handrail, a rough surface and a flat place to rest.
+- e.g. Two ordinary steps are about 30 centimetres high. Measure 360 centimetres on your floor to see how much room a proper ramp needs.
+- e.g. Many ramps outside shops are much steeper than 1 in 12. Try pushing a loaded trolley up one.
+### Medical and social views · *debated*
+**In short:** A 'cannot' may sit in the building and not in the person.
+
 **Definition:** The medical view says a disability is a fault in a body that medicine should mend. The social view says people are disabled by steps, attitudes and rules that were made without them in mind.
 
-Picture a woman who uses a wheelchair, at a shop with one step. She cannot enter. Why not? One answer: because her legs do not work. Another answer: because the shop has a step. Put a ramp there and she goes in like anyone else. Her legs are the same as before. In the 1970s disabled people in Britain said this clearly for the first time. They said, 'Our bodies are different. What shuts us out is how things are built.' Both views hold some truth, and people still argue about how much.
+Now we can ask where a problem really sits. Picture a woman who uses a wheelchair, at a shop with one step. She cannot enter. Why not?
+
+One answer: because her legs do not work. Another answer: because the shop has a step. Put a ramp there and she goes in like anyone else. Her legs are the same as before.
+
+In the 1970s disabled people in Britain said this clearly for the first time. They said, 'Our bodies are different. What shuts us out is how things are built.'
+
+Both views hold some truth, and people still argue about how much.
 - e.g. In a village where almost everyone knows some sign language, a deaf person can talk with anyone.
 - e.g. A left-handed child with right-handed scissors struggles. With left-handed scissors the trouble is gone.
 - e.g. If every door handle were two metres high, most adults would be 'disabled' and tall basketball players would not.
 - **Doctors, in the medical view:** Many conditions bring pain or illness that no ramp can remove. Medicine has given people eye operations, hearing aids, vaccines against polio and artificial limbs. Treating the body is real help.
 - **The Union of the Physically Impaired Against Segregation, Britain, 1976, and Mike Oliver, a wheelchair user who named the 'social model' in 1983:** A body's difference is one thing. Being shut out is another, and it is done by society. Change the buildings, the buses and the attitudes, and most of the disability goes.
 - **Tom Shakespeare, a disabled scholar, in 2006:** Both are true together. Some difficulties come from the body and some from the world. A good society removes the barriers and also offers the medicine, and lets the person choose.
-### A ramp turns one hard lift into a long, gentle push · *defined*
-**Definition:** A ramp is a sloping surface that joins a lower level to a higher one. The longer and gentler the slope, the smaller the push needed to go up it.
+### Universal design · *defined*
+**In short:** A ramp made for wheelchairs helps almost everyone.
 
-To get a wheelchair up a step, you must lift the whole weight of the chair and the person straight up. That may be 80 kilograms. On a ramp you never lift it all at once. You push it along a slope, and the ramp carries most of the weight. You travel further, but each moment is easy. Make the ramp longer for the same height, and the push gets smaller still. A ramp gives you an easy push in exchange for a longer path.
-- e.g. Workers roll heavy drums up a plank into a lorry. They could not lift the drums straight up.
-- e.g. A road up to Ooty or Darjeeling winds back and forth. That makes the road longer and the climb gentle enough for a bus.
-- e.g. The builders of the great temple at Thanjavur, about 1,000 years ago, are thought to have hauled an 80-tonne capstone up a very long earth ramp.
-### A wheelchair ramp must rise no more than 1 for every 12 along · *defined*
-**Definition:** India's building guidelines say a wheelchair ramp should have a slope of 1 in 12 or gentler. That means at least 12 centimetres of length for every 1 centimetre of height.
-
-How gentle is gentle enough? People tested it. A person turning the wheels with their own arms tires fast on a steep slope, and the chair can tip backwards. So India's guidelines give a number: 1 in 12. If a doorway is 30 centimetres above the road, the ramp must be at least 360 centimetres long. That is about the length of a small car. A steep ramp squeezed into a small space looks like help. For someone alone in a wheelchair, it can be as useless as stairs. A good ramp also has a handrail, a rough surface and a flat place to rest.
-- e.g. Two ordinary steps are about 30 centimetres high. Measure 360 centimetres on your floor to see how much room a proper ramp needs.
-- e.g. Many ramps outside shops are much steeper than 1 in 12. Try pushing a loaded trolley up one.
-### The wheelchair was improved again and again by the people who used it · *defined*
-**Definition:** A wheelchair is a chair on wheels that a person moves by turning large hand rims, by a motor, or with a push from someone else.
-
-A wheel rolls, and rolling takes far less push than dragging. Put a chair on wheels and a person who cannot walk can travel. A stone carving from China, made about 1,500 years ago, shows a wheeled chair. In 1655 CE Stephan Farffler, a watchmaker in Germany who could not use his legs, built himself a chair that he drove with hand cranks. In 1933 Herbert Everest, an American engineer who had broken his back, built a light steel chair with his friend Harry Jennings. It folded to fit in a car. The people who needed the tool kept making it better.
-- e.g. The big wheel of a wheelchair has a second, smaller ring fixed to it. The user pushes this ring, so the hands stay clean.
-- e.g. Sports wheelchairs for basketball and tennis have wheels that lean inward, which lets them turn sharply without tipping.
-### A ramp made for wheelchairs helps almost everyone · *defined*
 **Definition:** Universal design means making buildings and things so that as many people as possible can use them from the start, without special arrangements.
 
-In the early 1970s students who used wheelchairs in Berkeley, a city in the USA, asked the city for slopes at the edges of its footpaths. The city cut them. Their leader was Ed Roberts. Then something happened that nobody had planned. Parents with prams used the slopes. So did people pulling suitcases, workers with handcarts, cyclists and old people with sticks. A change made for a few turned out to help most. Ronald Mace, an architect who used a wheelchair, gave this approach a name in the 1980s: universal design. Design for the person with the most difficulty, and it works for everyone.
+Ramps were made for wheelchairs, yet look at who uses them.
+
+In the early 1970s students who used wheelchairs in Berkeley, a city in the USA, asked the city for slopes at the edges of its footpaths. The city cut them. Their leader was Ed Roberts.
+
+Then something happened that nobody had planned. Parents with prams used the slopes. So did people pulling suitcases, workers with handcarts, cyclists and old people with sticks. A change made for a few turned out to help most.
+
+Ronald Mace, an architect who used a wheelchair, gave this approach a name in the 1980s: universal design. Design for the person with the most difficulty, and it works for everyone.
 - e.g. At a railway station, count who uses the ramp or the lift in ten minutes. Most will not be in wheelchairs.
 - e.g. Words printed at the bottom of a video were made for deaf viewers. Now people use them in noisy buses and to learn languages.
 - e.g. A lever door handle, made for hands that cannot grip a round knob, can be opened with an elbow when your hands are full.
 - **Ronald Mace and designers who follow him:** Planning for everyone at the start costs little. Adding a ramp afterwards costs much more and often gives a poor ramp at the back door.
 - **Some disabled writers, such as Aimi Hamraie in 2017:** Saying 'it helps everyone' can push disabled people out of the picture again. A ramp is owed to wheelchair users as a right, even if no one else ever used it.
-### Braille lets fingers read, and it was invented by a blind boy of fifteen · *defined*
+### Braille · *defined*
+**In short:** Braille lets fingers read. A blind boy of fifteen invented it.
+
 **Definition:** Braille is a way of writing with raised dots that are read by touch. Each letter is a pattern of up to six dots in a cell small enough to fit under one fingertip.
 
-Run a finger over a strip of tablets from the chemist. You may feel small bumps. That is Braille, a way of writing for people who cannot see. Each letter is a pattern of raised dots in a small block, two dots wide and three dots high. Six dots can make 63 different patterns. That is enough for letters, numbers and music. Louis Braille of France lost his sight as a small child. In 1824, when he was fifteen, he worked out this system. Bharati Braille, agreed in 1951, uses the same six dots for the languages of India.
+Some people cannot see, so they read in other ways. Run a finger over a strip of tablets from the chemist. You may feel small bumps. That is Braille, a way of writing for people who cannot see.
+
+Each letter is a pattern of raised dots in a small block, two dots wide and three dots high. Six dots can make 63 different patterns. That is enough for letters, numbers and music.
+
+Louis Braille of France lost his sight as a small child. In 1824, when he was fifteen, he worked out this system. Bharati Braille, agreed in 1951, uses the same six dots for the languages of India.
 - e.g. Lift buttons, medicine boxes and some ATM keys in India carry Braille.
+### Cane, notes and tiles · *defined*
+**In short:** Canes, notes and tiles let a blind person find the way by touch.
+
+**Definition:** A white cane is a long light stick swept along the ground to find steps, poles and holes ahead. Tactile tiles are bumpy tiles that feet and canes can feel.
+
+Braille is for reading. A blind person also needs to move about and spend money, and touch helps here too.
+
+A cane held out in front finds the way for a walker. On station platforms, yellow bumpy tiles speak to feet and canes. Lines mean 'go on' and dots mean 'stop, edge ahead'. Indian bank notes carry raised marks that tell one value from another.
+
+In each case, someone turned a sign that eyes read into one that touch can read.
 - e.g. Indian bank notes have raised marks near the edge, a different shape for each value, so that they can be told apart by touch.
 - e.g. A white cane swept ahead along the ground tells a blind walker about steps, poles and holes.
 - e.g. The yellow bumpy tiles on station platforms were invented by Seiichi Miyake in Japan in 1965. Feet and canes read them: lines mean 'go on' and dots mean 'stop, edge ahead'.
-### A sign language is a full language made with the hands, face and body · *defined*
+### Sign language · *defined*
+**In short:** A sign language is a full language, made with hands, face and body.
+
 **Definition:** A sign language uses shapes and movements of the hands, together with the face and body, in place of spoken sounds. It has its own words and its own grammar.
 
-Many deaf people talk with their hands. For a long time, hearing people thought signing was only pointing and acting, a poor copy of speech. In 1960 William Stokoe studied American Sign Language closely. He showed that signs are built from parts, the way spoken words are built from sounds. A sign language can tell jokes, make poems and argue about anything. It is not the same everywhere. Indian Sign Language is different from American. Some deaf people also use a hearing aid, a small machine worn at the ear that makes sounds louder.
+Now we turn to people who cannot hear. Many deaf people talk with their hands.
+
+For a long time, hearing people thought signing was only pointing and acting, a poor copy of speech. In 1960 William Stokoe studied American Sign Language closely. He showed that signs are built from parts, the way spoken words are built from sounds.
+
+So a sign language can tell jokes, make poems and argue about anything. It is not the same everywhere. Indian Sign Language is different from American.
+
+Some deaf people also use a hearing aid, a small machine worn at the ear that makes sounds louder.
 - e.g. In Nicaragua in the 1980s, deaf children brought together in new schools made a new sign language among themselves within a few years. No adult taught it to them.
 - e.g. India set up a national centre for Indian Sign Language in New Delhi in 2015, and it has published a dictionary of thousands of signs.
 - e.g. Babies who see sign language from birth 'babble' with their hands.
 - **William Stokoe, and scientists of language after him:** Sign languages are complete human languages. The brain handles them in the same areas that handle speech.
 - **Teachers at a meeting in Milan, Italy, in 1880:** They voted that deaf children should be taught only to speak and read lips, and signing was banned in many schools for about a hundred years. Almost all the voters could hear. Deaf adults today call this a great wrong that kept language from children.
-### Is deafness something to be fixed? Deaf people and doctors do not all agree · *debated*
+### Cochlear implant · *debated*
+**In short:** Doctors and Deaf people do not all agree that deafness should be fixed.
+
 **Definition:** A cochlear implant is a device placed inside the ear by surgery that sends sound signals straight to the hearing nerve. Whether deaf children should receive one is debated within the Deaf community.
 
-Doctors can now put a small device inside the ear of a deaf child. With training, many such children learn to hear speech and to speak. To most hearing people this looks like a plain good. Many Deaf adults see it differently. They say, 'We are not broken. We have a language and a community. Why must our children be changed to fit yours?' Others in the same community welcome the device. Many families now choose both: the implant, and sign language as well.
+A hearing aid only makes sounds louder. Doctors can now do more: they can operate on a deaf child so that a small device sits inside the ear. With training, many such children learn to hear speech and to speak.
+
+To most hearing people this looks like a plain good. Many Deaf adults see it differently. They say, 'We are not broken. We have a language and a community. Why must our children be changed to fit yours?'
+
+Others in the same community welcome the device. Many families now choose both: the implant, and sign language as well.
 - e.g. A child with an implant hears something, but not what a hearing child hears, and needs years of practice.
 - e.g. Some Deaf parents are glad when their baby is born deaf, because the child will share their language.
 - **Ear doctors and many parents:** Nine in ten deaf children are born to hearing parents who do not know sign language. An implant given early lets the child share the family's speech and attend any school.
 - **The National Association of the Deaf in the USA, in 1991:** It called implants in children an experiment done without the child's consent, and a threat to Deaf culture. In 2000 the Association softened this. It accepted families' choice and urged that sign language be taught too.
 - **Scientists who study how children learn language:** What harms a child is having no full language at all in the first years. A child who gets rich language early, signed or spoken or both, does well.
-### The Jaipur Foot: a leg designed for the way people in India really live · *defined*
+### The Jaipur Foot · *defined*
+**In short:** The Jaipur Foot is a cheap artificial leg made for how people in India live.
+
 **Definition:** The Jaipur Foot is an artificial foot and lower leg made of rubber, wood and plastic. It was developed in Jaipur in 1968. The wearer can squat, sit cross-legged and walk barefoot on rough ground.
 
-An artificial leg replaces a leg lost to an accident or illness. The ones made abroad in the 1960s were costly and stiff. They were built to be worn with shoes on flat floors. But people in India sit on the floor, squat, walk barefoot and work in wet fields. In Jaipur a master craftsman named Ram Chandra Sharma, who had only a few years of schooling, had an idea. He thought of making a foot from rubber, as a cycle tyre is mended. He and Dr P. K. Sethi built it in 1968. It bends like a real foot and costs very little. Lakhs of people now walk on it.
+Aids can also replace a lost limb. An artificial leg takes the place of a leg lost to an accident or illness.
+
+The ones made abroad in the 1960s were costly and stiff. They were built to be worn with shoes on flat floors. But people in India sit on the floor, squat, walk barefoot and work in wet fields.
+
+In Jaipur a master craftsman named Ram Chandra Sharma, who had only a few years of schooling, had an idea. He thought of making a foot from rubber, as a cycle tyre is mended. He and Dr P. K. Sethi built it in 1968.
+
+It bends like a real foot and costs very little. Lakhs of people now walk on it.
 - e.g. The dancer Sudha Chandran lost a leg after an accident in 1981 and returned to the Bharatanatyam stage wearing a Jaipur Foot.
 - e.g. A charity started in Jaipur in 1975 fits the limb free of charge, and it has been sent to people in many countries hurt by wars.
 - e.g. Arunima Sinha climbed Mount Everest in 2013 on an artificial leg.
-### When one sense is missing, the brain puts that area to other work · *defined*
+### The brain changes its work · *defined*
+**In short:** When one sense is missing, the brain puts that area to other work.
+
 **Definition:** The brain can change how it uses its parts. In people blind from early life, the area that usually handles sight becomes active during touch and hearing.
 
-At the back of your head is a part of the brain that handles what your eyes see. What does that part do in a person who was born blind? It does not sit idle. In 1996 Norihiro Sadato and his team took pictures of the working brain of blind people as they read Braille. The 'seeing' part was busy, working on touch. Some blind people make sharp clicks with the tongue and listen to the echoes. In this way they can tell where a wall, a tree or a parked car is. So a blind person's world is built differently. It is a full world all the same.
+We have seen aids for people who cannot see or hear. Now ask what happens inside the head.
+
+At the back of your head is a part of the brain that handles what your eyes see. What does that part do in a person who was born blind? It does not sit idle.
+
+In 1996 Norihiro Sadato and his team took pictures of the working brain of blind people as they read Braille. The 'seeing' part was busy, working on touch.
+
+Some blind people make sharp clicks with the tongue and listen to the echoes. In this way they can tell where a wall, a tree or a parked car is. So a blind person's world is built differently. It is a full world all the same.
 - e.g. Bats and dolphins find their way by echoes all the time.
 - e.g. Some studies find that many deaf people notice movement at the edge of their sight more quickly than hearing people do.
 - e.g. Close your eyes while someone taps a steel tumbler in different corners of the room. You can already point to the sound.
 - **Lore Thaler and colleagues in Canada, in 2011:** They recorded the clicks and echoes used by two blind men and played them back while taking pictures of the brain. The echoes switched on the area normally used for sight. The men were, in a real sense, seeing with sound.
 - **Blind writers such as Georgina Kleege:** Stories of blind people with amazing powers of hearing are a trap. Most blind people simply pay careful attention with ordinary ears, as anyone could learn to do.
-### Growing old changes the eyes, ears, bones and balance, and old people hold what a family knows · *defined*
+### Ageing · *defined*
+**In short:** With age the eyes, ears, bones and balance change, and the person stays the same.
+
 **Definition:** Ageing brings slow changes: the eye's lens stiffens, high sounds are lost, bones become lighter and break more easily, and balance and walking slow down.
 
-After about forty, the clear lens inside the eye gets stiff. Close things blur, and people hold the newspaper at arm's length. Later the ears lose high, soft sounds, so speech in a noisy room is hard to follow. Bones get lighter and break more easily. Balance is less sure, so a wet floor is a real danger. None of this changes who the person is. India has more than 10 crore people over sixty. They carry recipes, songs, cures, family stories and the memory of how things were done.
+Everyone who lives long enough meets the changes of old age. Think of a grandparent.
+
+After about forty, the clear lens inside the eye gets stiff. Close things blur, and people hold the newspaper at arm's length.
+
+Later the ears lose high, soft sounds, so speech in a noisy room is hard to follow. Bones get lighter and break more easily. Balance is less sure, so a wet floor is a real danger.
+
+None of this changes who the person is. The examples show simple ways to help.
 - e.g. Speak a little slower and face an old person when you talk. Shouting does not help, because it bends the sounds.
 - e.g. A handrail, a light left on at night and a mat that does not slip prevent many falls.
+### Elders · *defined*
+**In short:** Elders carry what a family knows, and they are a strength for the young.
+
+**Definition:** An elder is an older person. Elders carry what a family and a village know.
+
+Old age brings changes, but it also brings something to give.
+
+India has more than 10 crore people over sixty. They carry recipes, songs, cures, family stories and the memory of how things were done.
+
+So elders are not only people to be helped. They are people to ask. Many old texts say that caring for them is part of learning, and doctors find that staying useful keeps them healthy.
 - e.g. Ask an old person how a festival was kept when they were small. You will hear things written in no book.
 - **Taittiriya Upanishad 1.11:** A teacher's parting words to students include: treat your mother as divine, your father as divine, your teacher as divine and your guest as divine. Care for elders is given as a duty that comes with learning.
 - **Thiruvalluvar, Thirukkural chapter 45, 'Seeking the help of the great', written about 1,500 to 2,000 years ago:** The poet treats the wise and experienced as a treasure that a sensible person seeks out and keeps close. Elders here are a source of strength for the young, more than a burden to be carried.
 - **Doctors who study ageing:** Old people who stay useful and connected stay healthier. Being cut off from others harms an old body about as much as a serious illness does.
-### A sick person needs rest, water, food and company, and care must not spread the illness · *defined*
+### Caring for the sick · *defined*
+**In short:** A sick person needs rest, water, food and company, and care must not spread the illness.
+
 **Definition:** Caring for a sick person means meeting the needs the person cannot meet alone for a while, and stopping germs from passing to others.
 
-A sick body is busy. It is fighting germs or mending an injury, and has little strength left for other things. So others bring water, light food and medicine at the right time. They keep the room quiet and aired. Company matters as well. Sitting with someone and holding a hand has been shown to make pain and fear smaller. Some illnesses pass from person to person. So wash your hands with soap after helping. The sick person can cover a cough and use a separate towel. Caring and keeping safe go together.
+Sooner or later every person is sick, so we ask how to care for someone who is.
+
+A sick body is busy. It is fighting germs or mending an injury, and has little strength left for other things. So others bring water, light food and medicine at the right time. They keep the room quiet and aired.
+
+Company matters as well. Sitting with someone and holding a hand has been shown to make pain and fear smaller.
+
+Some illnesses pass from person to person. So wash your hands with soap after helping. The sick person can cover a cough and use a separate towel. Caring and keeping safe go together.
 - e.g. A child can fetch water, read a story aloud, and keep the noise down.
 - e.g. A drawing or a phone call reaches a sick person in hospital when a visit is not allowed.
 - e.g. A person with a long illness is still the same person. They want to hear the news and be asked their opinion.
 - **The Buddha, in the Vinaya, Mahavagga 8.26:** The Buddha found a monk lying ill and dirty, left alone by the others. He washed the monk with his own hands, with Ananda's help. Then he told the community: whoever would look after me should look after the sick.
 - **James Coan and colleagues in the USA, in 2006:** They took pictures of the brain of women who expected a small electric shock. When a woman held her husband's hand, the parts of her brain that react to danger were much quieter. A stranger's hand helped a little.
 - **Nurses, following Florence Nightingale's 'Notes on Nursing' of 1859:** Fresh air, clean water, light, quiet and cleanliness do much of the healing. Nightingale also warned visitors against chatter that tires the patient. A good nurse watches what the sick person needs.
-### To offer help well: ask first, listen, and do what the person says · *defined*
+### Offering help · *defined*
+**In short:** Ask first, listen, and do what the person says.
+
 **Definition:** Help is good help when the person helped stays in charge. That means asking before acting, waiting for the answer, and accepting a 'no'.
 
-Imagine someone grabbing your school bag and pulling you along because they thought you were slow. That is how it feels to be 'helped' without being asked. So the first rule is simple. Ask, 'Would you like some help?' Then wait. If the answer is yes, ask, 'How shall I do it?' The person knows their own body best. If the answer is no, say 'all right' and mean it. Talk to the person, and never over their head to whoever is with them.
+Now we know who needs help and what help can be. How do we offer it well?
+
+Imagine someone grabbing your school bag and pulling you along because they thought you were slow. That is how it feels to be 'helped' without being asked.
+
+So the first rule is simple. Ask, 'Would you like some help?' Then wait. If the answer is yes, ask, 'How shall I do it?' The person knows their own body best.
+
+If the answer is no, say 'all right' and mean it. Talk to the person, and never over their head to whoever is with them.
 - e.g. Do not push a wheelchair or lean on it unless asked. To the user, the chair is part of their own space.
 - e.g. To guide a blind person, offer your elbow and let them hold it. Never pull them by the hand or the cane.
 - e.g. With a deaf person, stand where your face is in the light and speak normally, or write it down.
 - e.g. A guide dog in harness is working. Do not pet or feed them without asking the person.
 - **Disabled people's organisations worldwide:** Their slogan since the 1990s is 'Nothing about us without us'. It was spread by activists in South Africa and by James Charlton's book of 1998. Decisions about a person's life must be made with that person.
 - **Some families and carers:** Sometimes there is no time to ask, as when someone is about to fall. And some people cannot say what they want in words. Then the carer must act, and watch closely for what the person shows by face and body.
-### Dignity: help is a right that people are owed, and pity gets in the way · *defined*
+### Dignity · *defined*
+**In short:** Help is a right people are owed, and pity gets in the way.
+
 **Definition:** Dignity is the worth every person has simply by being a person. To respect it is to treat someone as an equal who decides for themselves.
 
-There are two ways of thinking about help. In the first, a kind person gives and a poor thing receives. The giver feels good, and the other must be grateful. In the second, every person has the same right to enter a school, catch a bus and earn a living. If a step is in the way, the step must go, and nobody needs to say thank you for it. India's law took the second way in 2016. It says schools, offices, buses and websites must be usable by disabled people.
+Asking first shows respect. Let us look at the idea underneath it.
+
+There are two ways of thinking about help. In the first, a kind person gives and a poor thing receives. The giver feels good, and the other must be grateful.
+
+In the second, every person has the same right to enter a school, catch a bus and earn a living. If a step is in the way, the step must go, and nobody needs to say thank you for it.
+
+India's law took the second way in 2016. It says schools, offices, buses and websites must be usable by disabled people.
 - e.g. 'Poor thing' said about someone in their hearing is not kindness. Asking 'What are you reading?' is.
 - e.g. A ramp at the front door says 'you belong here'. A ramp at the back beside the dustbins says something else.
 - e.g. Javed Abidi, a wheelchair user, led the campaign in the 1990s that won India's first disability law and had disabled people counted in the census.
 - **The tradition of seva and daan, found in every religion in India:** Serving those in need is among the highest acts, and millions are fed, housed and treated because of it. At its best the one who serves is taught to see the other as their equal or their better.
 - **The disability rights movement, and the United Nations agreement of 2006:** Charity depends on someone's mood and can be taken away. A right cannot. Disabled people are citizens who are owed access, and should not have to wait for gifts.
 - **An honest look at old law books, such as the Manusmriti, 9.201:** This text bars people born blind or deaf, and others, from a share of family property, though it says they must be fed and clothed. Some old texts also explain disability as the fruit of deeds in a past life. Disabled people today reject that idea as blame laid on the person.
-### Old bones show that people cared for the sick and hurt tens of thousands of years ago · *defined*
+### Care in the past · *defined*
+**In short:** People have cared for the sick and hurt for tens of thousands of years.
+
 **Definition:** Skeletons of ancient people sometimes show serious injuries or conditions that had healed or lasted for years, which suggests that others fed and protected the person.
 
-How long have people looked after each other? Bones can tell us. In a cave at Shanidar in Iraq lay the skeleton of a Neanderthal man. He lived about 45,000 years ago. Neanderthals were a kind of human who no longer exist. One arm was withered and useless. He had been hit hard on the head, was probably blind in one eye and partly deaf, and walked with a limp. Yet the bones show that he lived for many years after these injuries. He could hardly have hunted. Most likely someone shared food with him for years.
+Is caring a new idea? How long have people looked after each other? Bones can tell us.
+
+In a cave at Shanidar in Iraq lay the skeleton of a Neanderthal man. He lived about 45,000 years ago. Neanderthals were a kind of human who no longer exist.
+
+One of his arms was withered and useless. He had been hit hard on the head, was probably blind in one eye and partly deaf, and walked with a limp.
+
+Yet the bones show that he lived for many years after these injuries. He could hardly have hunted. Most likely someone shared food with him for years.
 - e.g. At Man Bac in Vietnam, Lorna Tilley studied a young man buried about 4,000 years ago. His bones show he could not move his arms or legs from boyhood, and he lived about ten years more. Others must have fed, washed and turned him every day.
 - e.g. In 2011 Tilley and her colleague Marc Oxenham set out a careful way to read such bones. It is now called the bioarchaeology of care.
 - **Erik Trinkaus, who studied the Shanidar bones, and Lorna Tilley:** A person so badly hurt could not have lived alone. The healed bones are direct evidence of help given over years, and so of care.
 - **Katherine Dettwyler, an anthropologist, in 1991:** Bones show that a person survived. They cannot show kindness. The person may have done useful work in other ways, or been treated badly. We should not read our own feelings into a skeleton.
-### Other animals care for their hurt and sick too · *defined*
+### Animals who care · *defined*
+**In short:** Other animals care for their hurt and sick too.
+
 **Definition:** Many animals have been seen to rescue, feed, clean or stay beside an injured or trapped member of their group.
 
-Humans are not the only animals who help. In Africa, Matabele ants raid termite nests, and some ants lose legs in the fight. Their nestmates carry them home. There the others lick the wounds, which stops infection. Most of the carried ants live to raid again. Elephants stand around a fallen herd member and try to lift them with their tusks. In a laboratory, a rat will work to open a cage and free another rat who is trapped inside. The rat keeps working even when chocolate is on offer in a second cage. Caring runs wide through the animal world.
+Humans are not the only animals who help. Look at what scientists have seen.
+
+In Africa, Matabele ants raid termite nests, and some ants lose legs in the fight. Their nestmates carry them home. There the others lick the wounds, which stops infection. Most of the carried ants live to raid again.
+
+Elephants stand around a fallen herd member and try to lift them with their tusks.
+
+In a laboratory, a rat will work to open a cage and free another rat who is trapped inside. The rat keeps working even when chocolate is on offer in a second cage. Caring runs wide through the animal world.
 - e.g. Vampire bats who have fed share blood with a hungry roost-mate, who would otherwise starve within about three days.
 - e.g. Dolphins have been seen holding a sick dolphin up at the surface so that they can breathe.
 - e.g. Crows gather noisily around a dead or injured crow.
 - **Erik Frank, who studied Matabele ants in 2017 and 2023:** Injured ants call for help with a chemical signal. Badly hurt ants do not call and refuse rescue. The helpers treat wounds with a substance from their own bodies that kills germs.
 - **Inbal Ben-Ami Bartal, Jean Decety and Peggy Mason, in 2011:** Rats freed trapped companions and often shared the chocolate afterwards. The team concluded that rats feel another's distress and act to end it.
 - **Alan Silberberg and colleagues, in 2014:** They argued that the rats opened the cage because they wanted company. Some scientists also say ant rescue is a built-in habit that makes the colony stronger, with no feeling needed. This doubt has been raised about humans too.
-### Animals need our care, and the same rule holds: notice what they need, and do not force · *defined*
+### Caring for animals · *defined*
+**In short:** Animals need our care. Notice what they need, and do not force them.
+
 **Definition:** Caring for animals means giving them water, food, shelter and safety where we can, causing them no needless pain or fear, and leaving wild animals free.
 
-The animals around you feel thirst, hunger, pain and fear. In the hot months a street dog, a cow, a squirrel and a sparrow may all be short of water. A bowl kept filled in the shade is real help. So is slowing down for animals on the road, and keeping loud crackers away from them. Do not tease, chase or throw things. And think of the rule for helping people. Ask first. An animal answers with the body. A dog who turns away, tucks the tail or shows teeth is saying no.
+If animals care for each other, we can care for them too.
+
+The animals around you feel thirst, hunger, pain and fear. In the hot months a street dog, a cow, a squirrel and a sparrow may all be short of water. A bowl kept filled in the shade is real help.
+
+So is slowing down for animals on the road, and keeping loud crackers away from them. Do not tease, chase or throw things.
+
+And think of the rule for helping people. Ask first. An animal answers with the body. A dog who turns away, tucks the tail or shows teeth is saying no.
 - e.g. Put out a shallow clay dish of water on a balcony or wall. Put a stone in it so that bees and small birds can drink safely.
 - e.g. A baby bird on the ground is usually being watched by the parents. Leave the bird alone unless a cat is near.
 - e.g. Kite strings coated with glass cut thousands of birds every Sankranti. Plain cotton string does far less harm.
@@ -250,20 +428,36 @@ The animals around you feel thirst, hunger, pain and fear. In the hot months a s
 - **Thiruvalluvar, Thirukkural 315:** What use is knowledge to a person who does not treat another being's pain as their own? The verse makes fellow-feeling the test of whether someone has really learned anything.
 - **India's Constitution, Article 51A(g), and the law of 1960 against cruelty to animals:** Every citizen has a duty to have compassion for living creatures. In the 1950s the dancer Rukmini Devi Arundale pressed Parliament for the law against cruelty. She then led the board that the law created.
 - **Scientists who study wildlife:** Feeding wild animals such as monkeys can harm them. They lose their fear, fight over food and fall ill. For wild beings, care usually means protecting their homes and keeping our distance.
-### Do other animals feel pain as we do? Most scientists now say many do, and argue about which · *debated*
+### Do animals feel pain? · *debated*
+**In short:** Many animals feel pain, and scientists argue about which.
+
 **Definition:** Pain is an unpleasant inner feeling that usually comes with harm to the body. A feeling cannot be seen from outside. So scientists use behaviour and the body's wiring as evidence for pain in other animals.
 
-You cannot step inside another person's pain. You believe in it because they cry out and pull away, and because their body is built like yours. The same test can be used for other animals. Dogs, cows, birds and fish all have nerves that carry signals of harm. They guard a hurt part. They learn to avoid what hurt them, and they act normally again when given a painkiller. Animals feel. In 2012, and again in 2024, large groups of scientists signed statements saying the evidence for this is strong. The argument now is about fish, insects and crabs.
+We ask animals what they need, so we must ask what they feel.
+
+You cannot step inside another person's pain. You believe in it because they cry out and pull away, and because their body is built like yours.
+
+The same test can be used for other animals. Dogs, cows, birds and fish all have nerves that carry signals of harm. They guard a hurt part. They learn to avoid what hurt them, and they act normally again when given a painkiller.
+
+Animals feel. In 2012, and again in 2024, large groups of scientists signed statements saying the evidence for this is strong. The argument now is about fish, insects and crabs.
 - e.g. A dog with a thorn in the paw limps, licks the place and whimpers when it is touched.
 - e.g. Hermit crabs given a small shock inside their shell often leave it, but they are slower to leave a shell they like better. That looks like weighing things up, and less like a jerk.
 - **Lynne Sneddon, who studied trout from 2003:** Trout have pain nerves in the face. When something that stings was put on their lips, they rubbed their lips on the gravel and stopped feeding. A painkiller brought them back to normal. Fish feel pain.
 - **Brian Key, a brain scientist, in 2016:** Fish lack the folded outer layer of the brain that produces the feeling of pain in humans. Their reactions may happen without any inner hurt.
 - **The New York Declaration on Animal Consciousness, signed by hundreds of scientists in 2024:** There is strong support for inner experience in mammals and birds, and a real possibility of it in fish, insects, crabs and octopuses. When there is a real possibility, it is wrong to ignore it.
 - **Jain teaching, in the Acharanga Sutra, book 1:** All beings wish to live and none wishes to suffer. So no being should be harmed. Jains count beings with one sense, such as plants, among those who feel. Science has no test that settles where feeling stops.
-### Caring is real work, most of it is done by women without pay, and carers need care too · *defined*
+### Care work · *defined*
+**In short:** Caring is real work, most of it is unpaid and done by women, and carers need care too.
+
 **Definition:** Care work is the daily labour of feeding, washing, lifting, watching over and comforting those who cannot do these things alone.
 
-Someone gets up at night for the baby. Someone cooks for the grandfather, washes his clothes and remembers his medicine. This is work. It needs skill, strength and patience. India's government measured it in 2019. On an average day women spent about five hours on unpaid work at home. Men spent about an hour and a half. Nothing in the body makes it so. A boy can spoon kanji as well as a girl. A person who cares for others day after day gets tired too. Sharing the work is care for the carer.
+We began with the fact that everyone needs help. So who gives it?
+
+Someone gets up at night for the baby. Someone cooks for the grandfather, washes his clothes and remembers his medicine. This is work. It needs skill, strength and patience.
+
+India's government measured it in 2019. On an average day women spent about five hours on unpaid work at home. Men spent about an hour and a half.
+
+Nothing in the body makes it so. A boy can spoon kanji as well as a girl. A person who cares for others day after day gets tired too. Sharing the work is care for the carer.
 - e.g. Find out who in your home gives the medicines, and who takes an old or sick relative to the doctor.
 - e.g. A child can take over one small job for a week, such as filling the water bottles, and see how much time it takes.
 - e.g. Nurses, ayahs and hospital attendants do this work for a living, and it is among the lower-paid work in India.
