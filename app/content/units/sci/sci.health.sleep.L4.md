@@ -789,7 +789,7 @@ She turned to a clean page and wrote quickly, before the rest went: Corridor. Wa
    **Answer:** 18. *Why:* 12 hours is 720 minutes, and 720 ÷ 40 = 18 times.
 
 ## Videos
-- **How Do Dolphins Sleep?** (Wild Matter, 3 min) id `pvodFFr_guU`: To see how a dolphin sleeps with one half of its brain awake, and hear why it needs to. *Check:* 
+- **How Do Dolphins Sleep?** (Wild Matter, 3 min) id `pvodFFr_guU`: To see how dolphins sleep with one half of their brain awake, and hear why they need to. *Check:* 
 - **A walk through the stages of sleep** (TED, 5 min) id `eM2VWspRpfk`: To see the stages of a night's sleep, including the dreaming stage, drawn as a walk through the night. *Check:* 
 - **The Cave Isolation Experiment | Michel Siffre (1962)** (Psychology Exposed, 5 min) id `nsRGPs8t7_c`: To hear how a man living in a cave with no clocks kept a rhythm of about a day. *Check:* 
 

@@ -766,7 +766,7 @@ Gowramma leaned on her broom. Above them one of the brown ropes turned a little 
    **Answer:** False. *Why:* False. Some scientists accept the result, and others say the fish may have reacted to a mark that looked like a parasite. The argument is open.
 9. (count) Eight pairs of swarms are put on dishes. Three pairs are the same strain. How many pairs leave a line between them?  
    **Answer:** 5. *Why:* Pairs of different strains leave a line. 8 − 3 = 5 pairs.
-10. (mcq) A bacterium survives a virus and stores a piece of its DNA in CRISPR. What does this do for the daughter cells?  
+10. (mcq) A bacterium survives a virus and stores a piece of the virus's DNA in CRISPR. What does this do for the daughter cells?  
    Options: They are protected against the same virus / They cannot divide / They lose their tags  
    **Answer:** They are protected against the same virus. *Why:* The stored piece lets the cell recognise and cut that virus, and the daughter cells inherit the store. It is a written memory of a past attacker.
 11. (draw) Draw the Hidden Hand Test from the side. Show the hidden hand, the sticker, the table, the paper and the marking hand.  

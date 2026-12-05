@@ -2281,7 +2281,7 @@
     },
     {
      "t": "mcq",
-     "p": "A bacterium survives a virus and stores a piece of its DNA in CRISPR. What does this do for the daughter cells?",
+     "p": "A bacterium survives a virus and stores a piece of the virus's DNA in CRISPR. What does this do for the daughter cells?",
      "opts": [
       "They are protected against the same virus",
       "They cannot divide",
