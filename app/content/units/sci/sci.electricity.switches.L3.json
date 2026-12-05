@@ -56,7 +56,7 @@
    "concept": "A volt measures how hard a source pushes current. The wall socket pushes 150 times harder than one AA cell.",
    "status": "defined",
    "definition": "The volt is the unit for how hard a source pushes electric current. An AA cell pushes with 1.5 volts. The mains supply in Indian homes pushes with roughly 230 volts.",
-   "description": "A loop needs something to push the current round. In a torch, that is the cell.\n\nSome pushes are gentler than others. Scientists measure the push in a unit called the volt. One AA cell pushes with 1.5 volts. The mains supply in Indian homes, which comes through the wall socket, pushes with roughly 230 volts.\n\nDivide 230 by 1.5 and you get 150, near enough. The mains pushes about 150 times harder than the cell in your switch.\n\nThat gap is why every test in this lesson uses small cells only.",
+   "description": "A loop needs something to push the current round. In a torch, that is the cell.\n\nSome pushes are gentler than others. Scientists measure the push in a unit called the volt. One AA cell pushes with 1.5 volts. The mains supply in Indian homes, which comes through the wall socket, pushes with roughly 230 volts.\n\nDivide 230 by 1.5 and you get 150, near enough. The mains pushes 150 times harder than the cell in your switch.\n\nThat gap is why every test in this lesson uses small cells only.",
    "examples": [
     "Two AA cells in a row give 3 volts. That is still far below anything harmful."
    ],
@@ -231,7 +231,7 @@
    "concept": "The mains can harm a body, so keep hands away from sockets and switches.",
    "status": "defined",
    "definition": "The volt is the unit for how hard a source pushes electric current. An AA cell pushes with 1.5 volts. The mains supply in Indian homes pushes with roughly 230 volts.",
-   "description": "We have said the mains pushes about 150 times harder than a cell. Here is what that means for you.\n\nThe gentle push of one cell cannot drive a harmful current through dry skin. The push of the mains can drive a current through a human body that stops the heart.\n\nSo keep to these rules. Never put a finger, a pin, foil or a wire into a wall socket. Never open a wall switch or a plug.\n\nWet hands make it worse, because water with salts in it carries current.",
+   "description": "We have said the mains pushes 150 times harder than a cell. Here is what that means for you.\n\nThe gentle push of one cell cannot drive a harmful current through dry skin. The push of the mains can drive a current through a human body that stops the heart.\n\nSo keep to these rules. Never put a finger, a pin, foil or a wire into a wall socket. Never open a wall switch or a plug.\n\nWet hands make it worse, because water with salts in it carries current.",
    "examples": [
     "The thick wires on tall towers outside towns carry many thousands of volts. That is why nobody may climb the towers or fly a kite near the wires."
    ],

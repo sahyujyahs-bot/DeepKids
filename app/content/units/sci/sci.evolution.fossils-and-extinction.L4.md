@@ -70,166 +70,334 @@
 - **Anthropocene**: A name some scientists propose for the time in which people have changed the whole planet. Others say it is not an official age. *e.g.* Concrete, plastic and billions of chickens are signs that some scientists point to.
 
 ## Explanations
-### A fossil is any trace of ancient life kept in rock, amber or ice · *defined*
+### What a fossil is · *defined*
+**In short:** A fossil is a trace of ancient life kept in rock, amber or ice.
+
 **Definition:** A fossil is the remains or the trace of a living being from long ago, preserved in the Earth. Most scientists use the word for remains older than about 10,000 years.
 
-A fossil can be part of a body, such as a bone, a tooth, a shell or a leaf. It can also be a trace that a living being left behind, such as a footprint, a burrow or a dropping. Scientists who study fossils are called palaeontologists. Body fossils tell them what an animal or plant was built like. Trace fossils tell them what a living animal did. A line of footprints can show roughly how fast a dinosaur walked and whether a herd moved together. No skeleton can show that. Fossils are found on every continent, on mountain tops and under the sea floor.
+Start with a word you may already know. Picture a bone, a shell or a leaf that has lain in the ground for ages.
+
+Scientists call such things fossils. A fossil can be part of a body, such as a bone, a tooth, a shell or a leaf. It can also be a trace left behind, such as a footprint, a burrow or a dropping. People who study fossils are called palaeontologists.
+
+Body fossils tell them what an animal or plant was built like. Trace fossils tell them what a living animal did. A line of footprints can show roughly how fast a dinosaur walked and whether a herd moved together. No skeleton can show that.
+
+Fossils are found on every continent, on mountain tops and under the sea floor.
 - e.g. At Thiruvakkarai near Villupuram in Tamil Nadu, whole tree trunks many millions of years old lie on the ground, turned to stone.
 - e.g. Coal is made of fossil plants. Pieces of coal sometimes split to show the print of a leaf.
 - e.g. The word 'fossil' comes from a Latin word meaning 'dug up'.
-### How a bone turns to stone: burial, water and minerals · *defined*
+### How a bone turns to stone · *defined*
+**In short:** Buried in mud, a bone slowly fills with minerals and becomes stone.
+
 **Definition:** Permineralisation is the slow filling of the tiny spaces in a buried bone, shell or piece of wood. Minerals carried in water fill them, until the remains are stone.
 
-An animal dies beside a river. A flood covers the body with mud before scavengers can scatter the bones. The soft parts rot away. More mud piles on top, year after year, and the lower layers are pressed into rock. Bone looks solid but is full of tiny spaces. Water seeps through the ground, carrying dissolved minerals, as tea carries dissolved sugar. In the spaces of the bone the minerals come out of the water as tiny crystals. Over thousands and millions of years the spaces fill. Often the bone material itself is slowly replaced. What remains has the bone's exact shape, down to marks you need a microscope to see.
+Now we know what a fossil is. So how does a bone become one?
+
+Picture an animal that dies beside a river. A flood covers the body with mud before scavengers can scatter the bones. The soft parts rot away. More mud piles on top, year after year, and the lower layers are pressed into rock.
+
+Bone looks solid but is full of tiny spaces. Water seeps through the ground, carrying dissolved minerals, as tea carries dissolved sugar. In the spaces the minerals come out of the water as tiny crystals. This slow filling is called permineralisation.
+
+Over thousands and millions of years the spaces fill. Often the bone material itself is slowly replaced. What remains has the bone's exact shape, down to marks you need a microscope to see.
 - e.g. Fossil wood from Thiruvakkarai shows growth rings and bark, though every part is now stone.
 - e.g. A fossil bone is much heavier than a fresh bone of the same size, because the spaces are full of mineral.
 - e.g. In a hard-water area, the white crust inside a kettle or on a tap is a small version of this. It is minerals left behind by water.
-### Moulds, casts, footprints, amber and ice: other ways to become a fossil · *defined*
-**Definition:** A mould is a hollow in rock in the shape of a body that has dissolved away. A cast forms when the hollow fills with new mineral. Whole small bodies can also be preserved in amber, which is hardened tree resin, or frozen in ice.
+### Moulds, casts and footprints · *defined*
+**In short:** A hollow left by a body is a mould. Minerals fill it to make a cast.
 
-A shell is buried in mud, and the mud hardens. Later, water dissolves the shell and leaves a shell-shaped hollow, the mould. If minerals fill the hollow, they make a stone copy, the cast. Footprints work the same way: a foot presses into wet mud, the mud dries, and the next flood fills the print with sand. Resin oozing from a tree can trap an insect and harden into amber, keeping even the hairs on the legs. In the frozen ground of Siberia, people have found woolly mammoths with skin, hair and stomach contents. Even droppings can turn to stone, and they show what an animal ate.
-- e.g. Fossil droppings are called coprolites. Mary Anning noticed that certain stones lay inside the skeletons of sea reptiles and held fish bones and scales. The geologist William Buckland explained them in print in 1829.
-- e.g. In 2015 the Chinese palaeontologist Lida Xing found a piece of amber in a market in Myanmar. It held part of a small dinosaur's tail, covered in feathers. The study came out in 2016.
+**Definition:** A mould is a hollow in rock in the shape of a body that has dissolved away. A cast forms when the hollow fills with new mineral.
+
+Filling the spaces of a bone is one way to make a fossil. Here is a way that keeps only the shape.
+
+A shell is buried in mud, and the mud hardens. Later, water dissolves the shell and leaves a shell-shaped hollow. This hollow is the mould. If minerals fill the hollow, they make a stone copy, the cast.
+
+Footprints work in a similar way. A foot presses into wet mud, the mud dries, and the next flood fills the print with sand. Even droppings can turn to stone, and they show what an animal ate.
+- e.g. Fossil droppings are called coprolites. Mary Anning, whom we meet later in this lesson, noticed that certain stones lay inside the skeletons of sea reptiles and held fish bones and scales. The geologist William Buckland explained them in print in 1829.
 - e.g. Dinosaur footprints have been found in the rocks of Jaisalmer district in Rajasthan.
+### Amber and ice · *defined*
+**In short:** Amber and ice can keep a whole small body, hair and all.
+
+**Definition:** Whole small bodies can be preserved in amber, which is hardened tree resin, or frozen in ice.
+
+Moulds and casts keep only a shape. Some fossils keep much more.
+
+Resin is the sticky juice that oozes from a tree. It can trap an insect and harden into amber, keeping even the hairs on the legs.
+
+Ice does the same job for bigger animals. In the frozen ground of Siberia, people have found woolly mammoths with skin, hair and stomach contents.
+- e.g. In 2015 the Chinese palaeontologist Lida Xing found a piece of amber in a market in Myanmar. It held part of a small dinosaur's tail, covered in feathers. The study came out in 2016.
 - **Palaeontologists who study amber from Myanmar, such as Lida Xing:** This amber, about 99 million years old, has given views of feathers, insects and flowers that no rock fossil can match.
 - **The Society of Vertebrate Paleontology, in a letter of 2020:** Much of this amber is dug in a region of armed conflict, and its sale may pay for violence. The society asked journals to stop publishing studies of amber bought there after 2017. Scientists still disagree about what is right.
-### Almost nobody becomes a fossil, so the rocks hold only a small sample of past life · *defined*
+### Why fossils are rare · *defined*
+**In short:** Almost no body becomes a fossil, so the rocks hold only a small sample.
+
 **Definition:** Fossilisation is rare. It usually needs hard body parts, quick burial and little oxygen. So the fossil record is a small and uneven sample of the life of the past.
 
-Think of a crow who dies in a park. Within days, ants, beetles, dogs and bacteria have taken the body apart. Within months only a few bones and feathers are left. This is how nature recycles, and it is what happens to nearly every body. To become a fossil, a body must be buried quickly, usually under water, in mud with little oxygen. Hard parts last best. So the record is full of sea shells and has few forest animals. Soft-bodied animals such as jellyfish and worms hardly appear. Scientists think that only a tiny share of all the species that ever lived have left any fossil that people have found.
+All these ways need many things to go right. So you might guess that few bodies become fossils. That is true.
+
+Think of a crow who dies in a park. Within days, ants, beetles, dogs and bacteria have taken the body apart. Within months only a few bones and feathers are left. This is how nature recycles, and it is what happens to nearly every body.
+
+To become a fossil, a body must be buried quickly, usually under water, in mud with little oxygen. Hard parts last best. So the record is full of sea shells and has few forest animals. Soft-bodied animals such as jellyfish and worms hardly appear.
+
+Scientists think that only a tiny share of all the species that ever lived have left any fossil that people have found.
 - e.g. A whole dinosaur skeleton is a rare prize. Many kinds of dinosaur are known from a single bone or a few teeth.
 - e.g. At a few special places, such as the Burgess Shale in Canada, fine mud buried soft animals very fast. Their outlines and even their guts were kept.
 - e.g. A missing fossil does not prove that an animal was missing. It may mean only that nobody like that was buried in the right mud.
 - **Charles Darwin, in 'On the Origin of Species', 1859:** He compared the fossil record to a history book of which only a few pages remain, with only a few lines on each page. Gaps are what we should expect.
 - **Niles Eldredge and Stephen Jay Gould, in 1972:** Not every gap is a missing page. In many well-studied rock sequences a species stays the same for a very long time and is then replaced quite suddenly. They argued that this pattern is real and shows how new species arise. How common this pattern is remains debated.
-### Layers of rock lie in order: the lower layer is the older one · *defined*
+### Layers of rock · *defined*
+**In short:** Lower rock layers are older. Each layer has its own fossils.
+
 **Definition:** Sedimentary rock forms in layers as mud, sand and shells settle. In layers that have not been overturned, each layer is older than the one above. Fossils found in a layer lived when that layer formed.
 
-Stack newspapers in a corner day after day. The bottom paper is the oldest. Mud settling on a sea floor works the same way. In 1669 Niels Steno, a Danish doctor working in Italy, set this out as a rule. Around 1800 an English canal surveyor, William Smith, noticed something more. Each layer he cut through had its own kinds of fossil shells, always in the same order, wherever he dug. So a fossil could tell him which layer he was in. He used this to draw the first geological map of a whole country in 1815. Some fossils are so useful for matching layers that they are called index fossils.
+Where do fossils lie? Not scattered at random. They lie in layers, and the layers have an order.
+
+Stack newspapers in a corner day after day. The bottom paper is the oldest. Mud settling on a sea floor works the same way. In 1669 Niels Steno, a Danish doctor working in Italy, set this out as a rule.
+
+Around 1800 an English canal surveyor, William Smith, noticed something more. Each layer he cut through had its own kinds of fossil shells, always in the same order, wherever he dug. So a fossil could tell him which layer he was in.
+
+He used this to draw the first geological map of a whole country in 1815. Fossils so useful for matching layers are called index fossils.
 - e.g. Ammonites, coiled sea animals related to squid, changed their shell patterns quickly over time, so each layer has its own kinds. They are classic index fossils.
 - e.g. Around Ariyalur in Tamil Nadu, limestone quarries cut through layers of an ancient sea floor, rich in ammonites and other shells.
 - e.g. Road cuttings in hilly country often show layers as stripes, sometimes tilted or folded by the slow movement of the Earth's crust.
-### Putting years on rocks: clocks made of atoms · *defined*
+### Atomic clocks · *defined*
+**In short:** Atoms change at a steady rate. We read that rate like a clock.
+
 **Definition:** Radiometric dating finds the age of certain rocks by measuring how much of an unstable kind of atom has changed into another kind. The change happens at a steady, known rate.
 
-Everything is made of tiny particles called atoms. A few kinds of atom are unstable. Sooner or later each one changes into a different kind. Nobody can say when a single atom will change. In a large crowd of them, half will have changed after a fixed time, called the half-life. One kind of potassium atom changes into argon with a half-life of about 1.3 billion years. Volcanic ash contains potassium. When the ash cools, the clock starts. A scientist measures how much potassium is left and how much argon has formed, and works out the age. Fossils lying between two ash layers must be of an age between the two.
+Layers tell us which rock came first, but not how many years ago. For years we need a clock.
+
+Everything is made of tiny particles called atoms. A few kinds of atom are unstable. Sooner or later each one changes into a different kind. Nobody can say when a single atom will change. In a large crowd of them, half will have changed after a fixed time, called the half-life.
+
+One kind of potassium atom changes into argon with a half-life of about 1.3 billion years. Volcanic ash contains potassium. When the ash cools, the clock starts.
+
+A scientist measures how much potassium is left and how much argon has formed, and works out the age. Fossils lying between two ash layers must be of an age between the two.
 - e.g. If half of the unstable atoms have changed, one half-life has passed. If three-quarters have changed, two half-lives have passed.
 - e.g. In 1956 the American scientist Clair Patterson used a uranium clock on meteorites and found the age of the Earth: about 4.5 billion years.
 - e.g. Different clocks, based on different atoms and run in different laboratories, give matching ages for the same rock. That agreement is why scientists trust them.
-### Deep time in plain terms: three great eras of large, visible life · *defined*
+### Extinction · *defined*
+**In short:** A kind of living being is extinct when none is left alive anywhere.
+
+**Definition:** A species is extinct when no individual of that species is left alive anywhere. By most estimates, about 99 in every 100 species that ever lived are extinct.
+
+With order and years in hand, we can see a pattern. Many fossils belong to kinds that no longer live.
+
+Until about 1800, many scholars in Europe believed that no kind of animal could vanish completely. Strange fossil bones were said to belong to animals still living in unexplored lands.
+
+In 1796 Georges Cuvier compared the bones of living Indian and African elephants with fossil bones from Siberia and North America. The fossil animals, the mammoth and the mastodon, were clearly different kinds. Animals so huge could hardly be hiding. Cuvier concluded that whole species had died out.
+
+Extinction is an ordinary part of the history of life. Species usually last for a few million years. A few times, very many have died together in a short time. This is called a mass extinction.
+- e.g. The dodo was a large flightless pigeon of Mauritius. The last sure sighting was in 1662, and none were left by about 1690. That was within a hundred years of sailors arriving with dogs, pigs and rats.
+- e.g. The cheetah was declared extinct in India in 1952. In 2022 cheetahs from Africa were brought to Kuno in Madhya Pradesh.
+- e.g. In 1938 Marjorie Courtenay-Latimer, a museum curator in South Africa, noticed a strange blue fish in a fisherman's catch. The fish was a coelacanth, of a group known only from fossils and thought to have died out with the dinosaurs.
+- **Thomas Jefferson, who became President of the USA, in the 1780s and 1790s:** He held that nature would never let any link in the chain of living beings be lost. He expected explorers to find living mastodons in the American West. They did not.
+- **Georges Cuvier, in 1796 and after:** The bones prove that species have vanished. He thought sudden catastrophes were the cause. For a century most geologists preferred slow, steady change, and the evidence of the 1980s brought catastrophes back.
+### Deep time and three eras · *defined*
+**In short:** Life's story is split into three eras: old life, middle life and recent life.
+
 **Definition:** Geologists divide the last 540 million years or so into three eras. The Paleozoic means 'old life', the Mesozoic 'middle life' and the Cenozoic 'recent life'.
 
-The Earth is about 4.5 billion years old. For most of that time, living beings were single cells. The Paleozoic era ran from about 540 million years ago to about 250 million years ago. In it came fish, the first forests, insects and the first four-legged animals on land. The Mesozoic era ran from about 250 million years ago to 66 million years ago. This was the time of the great reptiles, among them the dinosaurs, who first appeared about 230 million years ago. The first birds, the first mammals and the first flowers also belong to the Mesozoic. The Cenozoic era runs from 66 million years ago to today. In it, mammals and birds spread into many forms.
+Extinctions mark the big turns in the story of life. Now we need a map of that story.
+
+The Earth is about 4.5 billion years old. For most of that time, living beings were single cells.
+
+The Paleozoic era ran from about 540 million years ago to about 250 million years ago. In it came fish, the first forests, insects and the first four-legged animals on land.
+
+The Mesozoic era ran from about 250 million years ago to 66 million years ago. This was the time of the great reptiles, among them the dinosaurs, who first appeared about 230 million years ago. The first birds, the first mammals and the first flowers also belong to the Mesozoic.
+
+The Cenozoic era runs from 66 million years ago to today. In it, mammals and birds spread into many forms.
 - e.g. Squeeze the Earth's whole history into one day of 24 hours. The first dinosaurs appear at about a quarter to eleven at night.
-- e.g. On the same clock, the great dying that ended the Mesozoic comes at about 11.39 at night.
+- e.g. On the same clock, the mass extinction, the great dying, that ended the Mesozoic comes at about 11.39 at night.
 - e.g. On the same clock, our own species, about 3 lakh years old, arrives in the last six seconds before midnight.
 - **Geologists of the International Commission on Stratigraphy:** The eras are divided at great changes in the fossils, mostly mass extinctions. The dates are fixed by atomic clocks and are revised as measurements improve.
 - **The Puranas of India:** These texts count time in vast cycles, with a single 'day of Brahma' reckoned at 4.32 billion years. The count comes from a system of thought and not from rocks, yet very few other old traditions imagined time on this scale.
-### Mary Anning read the cliffs of Lyme Regis, and others took the credit · *defined*
+### Mary Anning · *defined*
+**In short:** Mary Anning found great fossils, and others took the credit.
+
 **Definition:** Mary Anning, who lived from 1799 to 1847, was an English fossil collector and palaeontologist. She found and correctly understood some of the first great sea reptile fossils known to science.
 
-Mary Anning grew up poor in Lyme Regis, a town on the south coast of England where the sea cliffs crumble in winter storms. Her father, a carpenter, taught her to find fossils to sell to visitors. He died when she was eleven and left the family in debt. In 1811 and 1812 her brother Joseph found a huge skull, and Mary found and dug out the rest. This was the first ichthyosaur skeleton to be studied by scientists. In 1823 she found the first complete plesiosaur, and in 1828 the first pterosaur found in Britain. She taught herself anatomy by cutting up fish and cuttlefish. Scientists visited her for her knowledge, and many then wrote papers that did not name her.
+Fossils do not find themselves. Meet a woman who found some of the most famous.
+
+Mary Anning grew up poor in Lyme Regis, a town on the south coast of England where the sea cliffs crumble in winter storms. Her father, a carpenter, taught her to find fossils to sell to visitors. He died when she was eleven and left the family in debt.
+
+In 1811 and 1812 her brother Joseph found a huge skull, and Mary found and dug out the rest. This was the first ichthyosaur skeleton to be studied by scientists. In 1823 she found the first complete plesiosaur, and in 1828 the first pterosaur found in Britain.
+
+She taught herself anatomy by cutting up fish and cuttlefish. Scientists visited her for her knowledge, and many then wrote papers that did not name her.
 - e.g. As a woman, she could not join the Geological Society of London or even attend its meetings. The society did not admit women until the 1900s.
 - e.g. Her work was dangerous. In 1833 a landslide just missed her and killed her dog, Tray.
 - e.g. Her friend Elizabeth Philpot, also a collector, found that the dried ink in fossil relatives of squid could be ground and used to draw. In 2022 a statue of Mary Anning was put up in Lyme Regis after a campaign begun by a schoolgirl, Evie Swire.
 - **Georges Cuvier, the leading anatomist of France, in 1823 and 1824:** He doubted her plesiosaur. The neck had far more bones than he thought any reptile could have, and he suspected a fake made from two animals. Geologists examined the fossil and found it real, and Cuvier later accepted this.
 - **The gentlemen geologists of her time, such as William Buckland and Henry De la Beche:** Several respected her and helped raise money for her. Yet they followed the custom of their class, in which the buyer of a fossil, not the finder, was named in print.
 - **Historians of science today, such as Hugh Torrens:** Her class, her sex and her religion together kept her out. Her family were Dissenters, outside the official church. She was a scientist in everything but title, and the finds that made others famous were hers.
-### What a dinosaur is: a land reptile with legs held straight under the body · *defined*
+### What a dinosaur is · *defined*
+**In short:** A dinosaur is a land reptile that stands with its legs straight under its body.
+
 **Definition:** Dinosaurs are a group of reptiles who share a common ancestor and certain features of the skeleton. The best known feature is a hip that lets the legs stand straight under the body.
 
-A lizard's legs stick out sideways, so a lizard's belly swings close to the ground. A dinosaur's legs go straight down, like the legs of a table. This let dinosaurs walk and run for long distances, and grow very large. The name was made up in 1842 by the English anatomist Richard Owen, from Greek words meaning 'fearfully great lizard'. Not every big ancient reptile was a dinosaur. Mary Anning's ichthyosaurs and plesiosaurs were sea reptiles. Her pterosaur was a flying reptile. All three belong to other branches. Dinosaurs lived on land, and one branch of them took to the air as birds.
+Anning's finds were huge ancient reptiles, but none of them was a dinosaur. So what is a dinosaur?
+
+A lizard's legs stick out sideways, so a lizard's belly swings close to the ground. A dinosaur's legs go straight down, like the legs of a table. This let dinosaurs walk and run for long distances, and grow very large.
+
+The name was made up in 1842 by the English anatomist Richard Owen, from Greek words meaning 'fearfully great lizard'.
+
+Mary Anning's ichthyosaurs and plesiosaurs were sea reptiles. Her pterosaur was a flying reptile. All three belong to other branches. Dinosaurs lived on land, and one branch of them took to the air as birds.
 - e.g. The largest dinosaurs, long-necked plant-eaters such as Patagotitan of Argentina, were more than 30 metres long.
 - e.g. Many dinosaurs were small. Some feathered ones were about the size of a pigeon.
 - e.g. The smallest dinosaur alive today is the bee hummingbird of Cuba, who weighs about 2 grams.
-### India's dinosaurs and fossil sites · *defined*
+### India's dinosaurs · *defined*
+**In short:** India has dinosaur bones, nests and eggs, found by many people over 200 years.
+
 **Definition:** India has fossils from every era, including dinosaur bones, nests and eggs, sea animals from vanished seas, and mammals of the Himalayan foothills.
 
-William Sleeman, an officer of the East India Company, found some of the first dinosaur bones known from Asia. They came from near Jabalpur, in about 1828. In the years around 1960, a team from the Indian Statistical Institute in Kolkata dug up a long-necked plant-eater in what is now Telangana. They named the dinosaur Barapasaurus tagorei, 'big-legged lizard', in honour of Rabindranath Tagore. At Rahioli near Balasinor in Gujarat, geologists in the 1980s found one of the largest dinosaur nesting grounds known, with thousands of eggs. From the same rocks came Rajasaurus narmadensis, a meat-eater with a horn on the head, named in 2003. Geological Survey of India geologists collected the bones, among them Suresh Srivastava.
+Now to dinosaurs closer to home. India holds many of them.
+
+William Sleeman, an officer of the East India Company, found some of the first dinosaur bones known from Asia. They came from near Jabalpur, in about 1828.
+
+In the years around 1960, a team from the Indian Statistical Institute in Kolkata dug up a long-necked plant-eater in what is now Telangana. They named the dinosaur Barapasaurus tagorei, 'big-legged lizard', in honour of Rabindranath Tagore.
+
+At Rahioli near Balasinor in Gujarat, geologists in the 1980s found one of the largest dinosaur nesting grounds known, with thousands of eggs. From the same rocks came Rajasaurus narmadensis, a meat-eater with a horn on the head, named in 2003. Geological Survey of India geologists collected the bones, among them Suresh Srivastava.
 - e.g. At a site in Gujarat, a fossil snake about 3.5 metres long was found coiled in a nest. Beside her lay a dinosaur hatchling just out of the egg. Dhananjay Mohabey found the fossil, and the snake was named Sanajeh in 2010.
 - e.g. In the 1830s Hugh Falconer and Proby Cautley dug in the Siwalik hills, at the foot of the Himalayas. They found a giant tortoise and Sivatherium, a huge relative of the giraffe.
 - e.g. Birbal Sahni, who studied India's fossil plants, founded an institute for that science in Lucknow in 1946.
-### The same fossils on far-apart lands show that the continents were once joined · *defined*
+### Gondwana and moving continents · *defined*
+**In short:** Matching fossils on far-apart lands show that the continents were once joined.
+
 **Definition:** Fossils of the same land plants and animals are found in India, Africa, South America, Australia and Antarctica. These lands were once joined in a single southern continent, called Gondwana.
 
-Glossopteris was a tree with tongue-shaped leaves who lived more than 250 million years ago. Leaf fossils of Glossopteris are common in the coalfields of eastern India. The same leaves are found in southern Africa, South America, Australia and Antarctica. The seeds were too heavy to cross oceans. In 1912 the German scientist Alfred Wegener used this and similar evidence to argue that the continents had once been joined and had drifted apart. Most geologists rejected the idea for fifty years, because nobody could say what moved the continents. The sea-floor studies of the 1950s and 1960s proved him right. India broke away and drifted north as an island for tens of millions of years.
+Fossils from India tell a bigger story: India has not always been where it is now.
+
+Glossopteris was a tree with tongue-shaped leaves who lived more than 250 million years ago. Its leaf fossils are common in the coalfields of eastern India. The same leaves are found in southern Africa, South America, Australia and Antarctica. The seeds were too heavy to cross oceans.
+
+In 1912 the German scientist Alfred Wegener used this and similar evidence to argue that the continents had once been joined and had drifted apart. Most geologists rejected the idea for fifty years, because nobody could say what moved the continents.
+
+The sea-floor studies of the 1950s and 1960s proved him right. India broke away and drifted north as an island for tens of millions of years.
 - e.g. The name Gondwana comes from a region of central India, the land of the Gond people, where rocks of this age were first studied.
 - e.g. High in the Himalayas, in places such as Spiti, the rocks hold ammonites and other sea shells. The rock was once sea floor, pushed up when India met Asia.
 - e.g. Black, coiled ammonite stones from the Gandaki river in Nepal are called shaligrams, and many Hindu families hold them sacred.
 - **Geologists before the 1960s, such as Harold Jeffreys in Britain:** Rock is far too stiff for continents to plough through. The matching fossils were explained by land bridges that had since sunk. No trace of such bridges was ever found.
 - **Alfred Wegener, and the South African geologist Alexander du Toit:** The fit of the coastlines, the matching rocks and the matching fossils all point to one joined land. Du Toit gathered much of the southern evidence in the 1920s and 1930s.
-### Feathers in stone: the fossils that joined birds to dinosaurs · *defined*
+### Feathered dinosaurs · *defined*
+**In short:** Fossils with feathers link dinosaurs to birds.
+
 **Definition:** Fossils found since 1861, and above all since 1996, show small meat-eating dinosaurs with feathers. They are a series of in-between forms linking dinosaurs to birds.
 
-In 1861 quarry workers in Germany split a slab of limestone and found Archaeopteryx. The animal had the feathers and wings of a bird, with the teeth, clawed fingers and long bony tail of a small dinosaur. The English biologist Thomas Huxley said that birds had descended from dinosaurs. Few agreed. In the 1960s the American John Ostrom studied Deinonychus, a swift, clawed dinosaur whose wrist and hand were built like a bird's, and revived the idea. Then, in 1996, a farmer named Li Yumin found a small dinosaur in Liaoning in north-east China. A fringe of fine fuzz ran down the back. Scientists named the animal Sinosauropteryx. Many more feathered dinosaurs have been found there since.
+Dinosaurs were not all scaly giants. Some wore feathers.
+
+In 1861 quarry workers in Germany split a slab of limestone and found Archaeopteryx. The animal had the feathers and wings of a bird, with the teeth, clawed fingers and long bony tail of a small dinosaur. The English biologist Thomas Huxley said that birds had descended from dinosaurs. Few agreed.
+
+In the 1960s the American John Ostrom studied Deinonychus, a swift, clawed dinosaur whose wrist and hand were built like a bird's, and revived the idea.
+
+Then, in 1996, a farmer named Li Yumin found a small dinosaur in Liaoning in north-east China. A fringe of fine fuzz ran down the back. Scientists named the animal Sinosauropteryx. Many more feathered dinosaurs have been found there since.
 - e.g. The Chinese palaeontologist Xu Xing has named dozens of new dinosaurs, many of them feathered.
 - e.g. Some feathered dinosaurs could not fly at all. Feathers seem to have come first for keeping in heat and for display, and were used for flight only later.
 - e.g. Even large relatives of Tyrannosaurus have been found with a coat of fine feathers.
-### A bird is a living dinosaur · *defined*
+### Birds are dinosaurs · *defined*
+**In short:** Birds are a branch of the dinosaur family, so dinosaurs are still alive.
+
 **Definition:** Birds descend from small feathered meat-eating dinosaurs. In the way biologists name groups, descendants belong to the group of their ancestors, so birds are dinosaurs.
 
-Look at what a crow shares with a small meat-eating dinosaur such as Velociraptor. Both have feathers. Both have hollow bones. Both have a wishbone, the forked bone you find in a chicken's chest. Both have a hand built on three main fingers, which in the crow are joined inside the wing. Both lay hard-shelled eggs in a nest and sit on them. Both walk on scaly, three-toed feet. Biologists name a group by descent: your grandmother's grandchildren are part of her family whatever they look like. By that rule, birds are a branch of the dinosaurs. The ones who died out are now called non-bird dinosaurs.
+If feathered dinosaurs came before birds, a surprising idea follows.
+
+Look at what a crow shares with a small meat-eating dinosaur such as Velociraptor. Both have feathers. Both have hollow bones. Both have a wishbone, the forked bone you find in a chicken's chest. Both have a hand built on three main fingers, which in the crow are joined inside the wing. Both lay hard-shelled eggs in a nest and sit on them. Both walk on scaly, three-toed feet.
+
+Biologists name a group by descent: your grandmother's grandchildren are part of her family whatever they look like. By that rule, birds are a branch of the dinosaurs. The ones who died out are now called non-bird dinosaurs.
 - e.g. A dinosaur from Mongolia was named 'egg thief' in the 1920s, because bones lay beside a nest of eggs. Later fossils showed that this kind of dinosaur sat on their own nests, like a brooding hen.
 - e.g. A small dinosaur fossil from China, named Mei long, was found curled up asleep with the head tucked under one arm, as ducks sleep.
 - e.g. There are about 11,000 kinds of bird alive today, and about 6,500 kinds of mammal. Counted that way, we still live in a time of dinosaurs.
 - **Nearly all palaeontologists, following Huxley, Ostrom and the Chinese finds:** Many features of the skeleton, together with feathers, eggs and sleeping pose, link birds to one group of meat-eating dinosaurs. No other explanation fits so many facts.
 - **Alan Feduccia, an American bird scientist:** For decades he has argued that birds arose from earlier tree-living reptiles. He says the feathered 'dinosaurs' are really early birds who could not fly. Very few scientists now agree, but his challenges pushed others to test their evidence harder.
 - **Most people, and most children's dinosaur books:** 'Dinosaur' is used for the big extinct animals only. That is a different way of naming, by look and not by descent. Neither use is wrong, as long as we know which one we mean.
-### What fossils can and cannot tell us about colour and behaviour · *defined*
+### Colour and behaviour · *defined*
+**In short:** Some fossils show a few colours and habits. Most stay unknown.
+
 **Definition:** A few very fine fossils keep microscopic colour packets from feathers, and some sites keep nests and tracks. From these, scientists can work out a few colours and behaviours. Most remain unknown.
 
-For most of the last two centuries, every colour in a dinosaur painting was a guess. In 2008 the Danish scientist Jakob Vinther showed that tiny packets in fossil feathers were colour packets. In living birds, the shape of such a packet goes with the colour: sausage shapes for black, round ones for reddish-brown. In 2010 an international team found that Sinosauropteryx had a reddish-brown tail with pale rings. Behaviour is read from traces. In 1978, in Montana in the USA, a rock-shop owner named Marion Brandvold found the tiny bones of baby dinosaurs. Nearby were nests with worn-toothed young still in them, so the parents probably brought food.
+So how much can fossils tell us about how these animals looked and lived?
+
+For most of the last two centuries, every colour in a dinosaur painting was a guess. In 2008 the Danish scientist Jakob Vinther showed that tiny packets in fossil feathers were colour packets. In living birds, the shape of such a packet goes with the colour: sausage shapes for black, round ones for reddish-brown.
+
+In 2010 an international team found that Sinosauropteryx had a reddish-brown tail with pale rings.
+
+Behaviour is read from traces. In 1978, in Montana in the USA, a rock-shop owner named Marion Brandvold found the tiny bones of baby dinosaurs. Nearby were nests with worn-toothed young still in them, so the parents probably brought food.
 - e.g. The nesting dinosaur from Montana was named Maiasaura, 'good mother lizard', by Jack Horner and Bob Makela.
 - e.g. Skin colours without feathers, the sounds dinosaurs made, and most of how they lived are still unknown.
 - e.g. Pictures in older books show dinosaurs as scaly, grey and dragging their tails. Trackways show no tail marks, so the tails were held up.
 - **Jakob Vinther and other researchers on fossil colour:** The colour packets survive and can be matched to living birds, so a few dinosaurs can now be painted from evidence.
 - **Cautious palaeontologists, such as Maria McNamara in Ireland:** Heat and pressure (the squeezing weight of the rock above) during burial change the shape of the packets. Other colours, such as yellows and greens, come from materials that do not survive. So even the best fossil gives only part of the picture.
-### Extinction means every member of a kind has died · *defined*
-**Definition:** A species is extinct when no individual of that species is left alive anywhere. By most estimates, about 99 in every 100 species that ever lived are extinct.
+### The asteroid evidence · *defined*
+**In short:** A huge asteroid hit the Earth 66 million years ago, and left clues.
 
-Until about 1800, many scholars in Europe believed that no kind of animal could vanish completely. Strange fossil bones were said to belong to animals still living in unexplored lands. In 1796 Georges Cuvier compared the bones of living Indian and African elephants with fossil bones from Siberia and North America. The fossil animals, the mammoth and the mastodon, were clearly different kinds. Animals so huge could hardly be hiding. Cuvier concluded that whole species had died out. Extinction is an ordinary part of the history of life. Species usually last for a few million years. A few times, very many have died together in a short time. This is called a mass extinction.
-- e.g. The dodo was a large flightless pigeon of Mauritius. The last sure sighting was in 1662, and none were left by about 1690. That was within a hundred years of sailors arriving with dogs, pigs and rats.
-- e.g. The cheetah was declared extinct in India in 1952. In 2022 cheetahs from Africa were brought to Kuno in Madhya Pradesh.
-- e.g. In 1938 Marjorie Courtenay-Latimer, a museum curator in South Africa, noticed a strange blue fish in a fisherman's catch. The fish was a coelacanth, of a group known only from fossils and thought to have died out with the dinosaurs.
-- **Thomas Jefferson, who became President of the USA, in the 1780s and 1790s:** He held that nature would never let any link in the chain of living beings be lost. He expected explorers to find living mastodons in the American West. They did not.
-- **Georges Cuvier, in 1796 and after:** The bones prove that species have vanished. He thought sudden catastrophes were the cause. For a century most geologists preferred slow, steady change, and the evidence of the 1980s brought catastrophes back.
-### Sixty-six million years ago: the evidence for an asteroid · *defined*
 **Definition:** About 66 million years ago an asteroid about 10 kilometres wide struck the Earth where Mexico is today. The crater, a thin worldwide layer of rare metal and other signs are the evidence.
 
-At the top of the Mesozoic rocks, all round the world, lies a thin layer of clay. Below it are dinosaur fossils. Above it there are none except birds. In 1980 a team in the USA reported that the clay was rich in iridium, a metal rare on the Earth's surface and common in asteroids. The team was Luis Alvarez, his son Walter Alvarez, Frank Asaro and Helen Michel. They proposed that an asteroid had struck. The crater was found later, buried under the coast of Mexico at Chicxulub, about 180 kilometres across. Dust and soot may have darkened the sky for months or years. Plants need sunlight to make food, so many plants failed, and then plant-eaters and meat-eaters starved.
+Now to the biggest turn in the story. It came 66 million years ago, at the top of the Mesozoic rocks.
+
+All round the world lies a thin layer of clay. Below it are dinosaur fossils. Above it there are none except birds.
+
+In 1980 a team in the USA reported that the clay was rich in iridium, a metal rare on the Earth's surface and common in asteroids. The team was Luis Alvarez, his son Walter Alvarez, Frank Asaro and Helen Michel. They proposed that an asteroid had struck.
+
+The crater was found later, buried under the coast of Mexico at Chicxulub, about 180 kilometres across. Dust and soot may have darkened the sky for months or years. Plants need sunlight to make food, so many plants failed, and then plant-eaters and meat-eaters starved.
 - e.g. The crater had been detected in 1978 by Glen Penfield and Antonio Camargo, geologists searching for oil. Their report was little noticed until 1991.
 - e.g. The clay layer also holds grains of quartz with a pattern of cracks that only a violent shock can make.
 - e.g. About three-quarters of all species of animals and plants died out, in the sea and on land.
-### The Deccan Traps: India's giant lava flows of the same time · *defined*
+### The Deccan Traps · *defined*
+**In short:** India's giant lava flows erupted at the same time as the asteroid.
+
 **Definition:** The Deccan Traps are a huge pile of hardened lava flows covering much of western and central India. They erupted mostly within about a million years, around 66 million years ago.
 
-Lava is rock so hot that it flows. Most of Maharashtra and parts of Gujarat, Madhya Pradesh and Karnataka stand on layer upon layer of dark lava rock called basalt. In the Western Ghats the pile is more than 2 kilometres thick. Today the flows cover about 5 lakh square kilometres, and they were once wider. The lava did not come from one cone-shaped volcano. It poured from long cracks in the ground, flow after flow. With the lava came enormous amounts of gas. Some of the gases cool the air for a few years, and others heat it for thousands of years. Such swings would have stressed living beings across the world.
+The asteroid is not the only big event of that time. India has another, under its own feet.
+
+Lava is rock so hot that it flows. Most of Maharashtra and parts of Gujarat, Madhya Pradesh and Karnataka stand on layer upon layer of dark lava rock called basalt. In the Western Ghats the pile is more than 2 kilometres thick. Today the flows cover about 5 lakh square kilometres, and they were once wider.
+
+The lava did not come from one cone-shaped volcano. It poured from long cracks in the ground, flow after flow.
+
+With the lava came enormous amounts of gas. Some of the gases cool the air for a few years, and others heat it for thousands of years. Such swings would have stressed living beings across the world.
 - e.g. 'Trap' comes from a Scandinavian word for stairs. The flat-topped, stepped hills round Mahabaleshwar and Lonavala show the separate flows.
 - e.g. The caves of Ajanta and Ellora were carved into Deccan basalt.
 - e.g. The black soil of the Deccan, good for cotton, formed from this lava rock as it weathered.
-### Asteroid, volcanoes or both? How much each did is debated · *debated*
+### Asteroid or volcanoes? · *debated*
+**In short:** Scientists still argue how much the asteroid and the volcanoes each did.
+
 **Definition:** Scientists agree that an asteroid struck and that the Deccan volcanoes erupted near the same time. They disagree about how much of the extinction each one caused.
 
-The trouble is timing. The extinction, the asteroid and the main eruptions all fall within a few hundred thousand years, 66 million years ago. Atomic clocks at that distance cannot separate events much closer together than some tens of thousands of years. Two teams dated the Deccan lavas in 2019 with different methods. One found that the eruptions came in pulses, the first well before the extinction. The other found that about three-quarters of the lava came after it. Sea-floor mud, which records ancient temperatures, has been read both ways. The question is a real one about how the living world breaks. It may break by one sudden blow, by long strain, or by a blow that lands on a world already strained.
+So which one ended the age of the non-bird dinosaurs? The trouble is timing.
+
+The extinction, the asteroid and the main eruptions all fall within a few hundred thousand years, 66 million years ago. Atomic clocks at that distance cannot separate events much closer together than some tens of thousands of years.
+
+Two teams dated the Deccan lavas in 2019 with different methods. One found that the eruptions came in pulses, the first well before the extinction. The other found that about three-quarters of the lava came after it. Sea-floor mud, which records ancient temperatures, has been read both ways.
+
+The question is a real one about how the living world breaks. It may break by one sudden blow, by long strain, or by a blow that lands on a world already strained.
 - e.g. About 252 million years ago, an even greater mass extinction is linked to giant lava flows in Siberia, with no asteroid known. So volcanoes alone can do it.
 - e.g. No other mass extinction is firmly linked to an asteroid, though several large craters are known.
 - **Pincelli Hull and a large team in 2020, and an earlier panel of 41 scientists led by Peter Schulte in 2010:** The fossils of tiny sea creatures change suddenly, exactly at the asteroid layer. The climate effects of the eruptions were over or small by then. The asteroid was the main cause.
 - **Gerta Keller of Princeton University and Vincent Courtillot of Paris, with co-workers in India:** Sea life was already under strain before the impact, and the largest Deccan eruptions fall at the extinction. The volcanoes were the main cause, and the asteroid at most added to the damage.
 - **Mark Richards, Paul Renne and co-workers, in 2015:** The shock of the impact may have shaken the Deccan volcanoes into much stronger eruptions. If so, the two causes were linked.
-### Who came through, and why? Mostly small animals, and nobody is sure of the reasons · *idea*
+### Who came through · *idea*
+**In short:** Mostly small animals came through. Nobody is sure why.
+
 **Definition:** Some groups survived the extinction of 66 million years ago, among them certain birds, mammals, crocodiles, turtles, frogs and insects. Scientists have ideas about why, and none is proved.
 
-No land animal much heavier than a large dog seems to have survived. Small animals need less food, and many could shelter in burrows or water. Animals who fed on seeds, insects or rotting matter could go on eating when green plants failed. Seeds stay good in the soil for years. Among the many kinds of bird then living, most died out. In 2018 Daniel Field and his team proposed that the world's forests were destroyed, and that only ground-living birds survived. Others stress that the surviving birds had beaks with no teeth and could crack seeds. Luck surely played a part too. Why ammonites vanished while their relative the nautilus survived is not known.
+After such a blow, some beings lived on. Who were they?
+
+No land animal much heavier than a large dog seems to have survived. Small animals need less food, and many could shelter in burrows or water. Animals who fed on seeds, insects or rotting matter could go on eating when green plants failed. Seeds stay good in the soil for years.
+
+Among the many kinds of bird then living, most died out. In 2018 Daniel Field and his team proposed that the world's forests were destroyed, and that only ground-living birds survived. Others stress that the surviving birds had beaks with no teeth and could crack seeds.
+
+Luck surely played a part too. Why ammonites vanished while their relative the nautilus survived is not known.
 - e.g. Crocodiles can go for many months without food, and lived in rivers fed by rotting matter.
 - e.g. The mammals who survived were mostly small, about the size of a rat or a shrew, and many probably burrowed.
 - e.g. Fossil pollen and spores show a 'fern spike' just above the asteroid layer: ferns, who spread quickly over bare ground, covered the land for a time.
 - **Daniel Field and co-workers, in 2018:** Fossil pollen shows forests collapsing worldwide. The bird lines that survived trace back to ground-dwellers. Tree-dwelling birds appeared again later through evolution (the slow change of living beings over many generations).
 - **Derek Larson and co-workers, in 2016:** Small toothed bird-like dinosaurs lasted right up to the end and then vanished, while toothless seed-eaters came through. Diet was what counted.
 - **Stephen Jay Gould and others who stress chance:** The features that helped were not built for surviving an asteroid. Survivors were lucky to have them. Run the history again and a different set might come through.
-### The fossils of our own time: what will remain of us? · *idea*
+### Fossils of our time · *idea*
+**In short:** Our own time will leave fossils too: plastic, concrete and chicken bones.
+
 **Definition:** Things made by people, such as concrete, plastic and bricks, are being buried now. So are the bones of the animals people raise. They may become the fossils of the future. Whether this marks a new age of the Earth is debated.
 
-Fossils are still forming. Every river carries mud to the sea, and whatever lies in that mud may be kept. For our time that includes plastic, glass, concrete and metal. The geologist Jan Zalasiewicz calls such objects technofossils. In 2018 Carys Bennett and her team pointed to another marker. More than 20 billion chickens are alive at any moment, far more than any wild bird. Their bones are buried in rubbish heaps across the world. Some scientists proposed naming a new age, the Anthropocene, for the time in which people have changed the planet. In 2024 a committee of geologists voted against making this an official age.
+The last step brings fossils to the present. Fossils are still forming, and we are making them.
+
+Every river carries mud to the sea, and whatever lies in that mud may be kept. For our time that includes plastic, glass, concrete and metal. The geologist Jan Zalasiewicz calls such objects technofossils.
+
+In 2018 Carys Bennett and her team pointed to another marker. More than 20 billion chickens are alive at any moment, far more than any wild bird. Their bones are buried in rubbish heaps across the world.
+
+Some scientists proposed naming a new age, the Anthropocene, for the time in which people have changed the planet. In 2024 a committee of geologists voted against making this an official age.
 - e.g. A brick is fired clay and can last as long as natural rock. The bricks of Harappa are over 4,000 years old and still hard.
 - e.g. A plastic bottle buried in river mud may leave a bottle-shaped mould in the rock long after the plastic has broken down.
 - e.g. The bones of the broiler chicken are very unlike those of the wild red junglefowl of South and South-east Asia. Chickens descend from the junglefowl. A future palaeontologist would notice the change.

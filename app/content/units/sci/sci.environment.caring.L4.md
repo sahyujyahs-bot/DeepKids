@@ -168,13 +168,13 @@ The week was chosen because the rains have reached most of India by then. Why th
 - e.g. Forest departments give away saplings of neem, pongam, jamun and other trees during the week.
 - e.g. Other countries have tree days too. Kenya's Green Belt Movement, begun by Wangari Maathai in 1977, paid village women a small sum for each sapling that lived.
 ### Why plant in the rains · *defined*
-**In short:** A moved sapling loses water faster than its torn roots can drink.
+**In short:** A moved sapling loses water faster than their torn roots can drink.
 
 **Definition:** Transpiration is the loss of water as vapour from a plant's leaves. A plant stays firm only if the roots take in water as fast as the leaves lose it.
 
 Why does the rain matter so much to a sapling? Start with how a plant drinks.
 
-A plant drinks through fine roots, thinner than a thread. Its leaves lose water to the air all day, through tiny openings. This loss is called transpiration.
+A plant drinks through fine roots, thinner than a thread. Their leaves lose water to the air all day, through tiny openings. This loss is called transpiration.
 
 When a sapling is lifted from a nursery bag and put into a pit, many fine roots tear. The leaves go on losing water, but the roots can now take in less. That is why a moved sapling droops.
 
@@ -196,7 +196,7 @@ A sapling planted in July must live through the first dry season, the first summ
 
 Foresters call this the survival rate. If 100 saplings are planted and 40 are alive after three years, the survival rate is 40 out of 100.
 
-Each living sapling needed someone, or something, to give it water and guard it for those three years. A banner that says '100 trees planted' reports only the first day.
+Each living sapling needed someone, or something, to give them water and guard them for those three years. A banner that says '100 trees planted' reports only the first day.
 - e.g. School A plants 100 saplings and 20 live. School B plants 30 and 24 live. School B has grown more trees with fewer saplings.
 - e.g. A tree guard of bamboo or thorn branches keeps goats and cows from eating the young leaves.
 - e.g. A sapling planted beside a tap, a wash place or a low dip in the ground often gets water without anyone carrying it.
@@ -233,7 +233,7 @@ About half the weight of dry wood is carbon that came out of the air. So a growi
 - e.g. Cars, power stations and fires add carbon dioxide to the air, and extra carbon dioxide traps more of the Sun's heat. This is one reason people want more trees.
 - e.g. An old, large tree already holds a great store of carbon. A sapling holds almost none yet.
 ### Native and introduced trees · *defined*
-**In short:** A local tree feeds and shelters more of its neighbours.
+**In short:** A local tree feeds and shelters more neighbours.
 
 **Definition:** A native plant is one that has grown in a region for a very long time without being brought there by people. An introduced plant was carried in from another region.
 
@@ -348,7 +348,7 @@ It is also wrong to blame families with little money for litter. A household tha
 - **Bezwada Wilson and the Safai Karmachari Andolan, a movement of sanitation workers:** No person should have to clean drains or sewers by hand. This work has killed many workers, and it continues because of caste. Machines and fair jobs must replace it.
 - **The municipal corporations of large Indian cities, such as Pune and Bengaluru:** Cities employ large numbers of workers and run collection vans on tight budgets. They ask residents to sort waste and pay user fees so that the service can improve.
 ### People copy what they see · *defined*
-**In short:** People copy what they see, so a clean place tends to stay clean.
+**In short:** People copy what they see: by a clean wall, about 1 in 3 litter; by a scribbled wall, 2 in 3.
 
 **Definition:** A social norm is what people in a place take to be the usual and accepted way to behave. People read the norm from what they see around them. In a 2008 study, about one cyclist in three dropped a flyer by a clean wall. By a scribbled wall, about two in three did.
 

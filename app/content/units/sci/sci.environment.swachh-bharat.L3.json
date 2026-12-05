@@ -22,10 +22,11 @@
  ],
  "explanations": [
   {
-   "concept": "Clean means harmful things are kept away from mouths, water and soil. It is different from tidy",
+   "term": "Clean and tidy",
+   "concept": "Clean means harmful things stay away from mouths, water and soil. Neat is not the same.",
    "status": "defined",
    "definition": "In science, a clean place is one where germs and harmful waste cannot easily reach people, other living beings, water or food. A tidy place is one that looks neat.",
-   "description": "A swept room looks clean. A glass of clear water looks clean. Looks can mislead. Germs are living beings too small to see, and some of them cause illness. A spoonful of pond water can look clear and still hold millions of germs. So scientists ask a different question from 'does it look neat?'. They ask whether anything harmful can travel from here to a mouth, to drinking water, to food or to the soil. A tidy lane with an open drain beside the hand pump is not clean. A muddy garden with a covered compost pit is.",
+   "description": "This lesson is about a clean India, so first we must say what 'clean' means.\n\nPicture a swept room or a glass of clear water. Both look clean, but looks can mislead. Germs are living beings too small to see, and some of them cause illness. A spoonful of pond water can look clear and still hold millions of germs.\n\nSo scientists ask a different question from 'does it look neat?'. They ask whether anything harmful can travel from here to a mouth, to drinking water, to food or to the soil.\n\nA tidy lane with an open drain beside the hand pump is not clean. A muddy garden with a covered pit where peels turn to soil is.",
    "examples": [
     "A shining white plate wiped with a dirty cloth carries more germs than before.",
     "A forest floor is covered in fallen leaves and is not dirty. The leaves are food for the soil.",
@@ -50,10 +51,11 @@
    "context": "This card says what 'clean' means in science and why looking neat is not the test."
   },
   {
-   "concept": "What is in India's dustbins: about half is food and plant waste",
+   "term": "Wet and dry waste",
+   "concept": "About half of India's rubbish is wet waste that rots. Most of the rest is dry.",
    "status": "defined",
    "definition": "Solid waste is everything solid that people throw away. Wet waste is the part that came from plants and animals and will rot. Dry waste is the part that will not rot quickly, such as paper, plastic, glass and metal.",
-   "description": "India's towns and cities throw away about 1.6 lakh tonnes of solid waste every day. That is roughly a third of a kilogram for each town-dweller, each day. What is it made of? About half is wet waste: peels, leftover food, tea leaves, flowers, garden clippings. Wet waste rots, and rotting is useful in the right place. The rest is mostly dry waste: paper, cardboard, plastic, glass, metal and cloth. A small part is harmful waste, such as used bandages, nappies, batteries and old medicines. So most of what we call rubbish is either food for soil or material for a factory.",
+   "description": "Now that we know what clean means, let us look at what we throw away.\n\nPicture one family's bin: peels, leftover food, tea leaves, a milk packet, old paper. All of it is solid waste. The part that rots is wet waste, and the rest is mostly dry waste.\n\nIndia's towns and cities throw away about 1.6 lakh tonnes of solid waste every day. That is roughly a third of a kilogram for each town-dweller, each day. About half is wet waste: peels, leftover food, tea leaves, flowers, garden clippings. Most of the rest is dry waste: paper, cardboard, plastic, glass, metal and cloth. A small part is harmful waste, such as used bandages, nappies, batteries and old medicines.\n\nSo most of what we call rubbish is either food for soil or material for a factory.",
    "examples": [
     "A banana peel, an eggshell and used tea leaves are wet waste.",
     "A milk packet, a newspaper and a steel-wool scrubber are dry waste.",
@@ -66,34 +68,11 @@
    "context": "This card gives the size and the make-up of India's waste, so the later cards on sorting make sense."
   },
   {
-   "concept": "Three bins: wet, dry and harmful. Mixing them spoils all three",
-   "status": "defined",
-   "definition": "Segregation means keeping different kinds of waste apart from the moment they are thrown away.",
-   "description": "Tip leftover sambar onto a newspaper. Now the paper is soggy and smelly, and no paper mill will take it. The sambar is full of ink and cannot go to compost. Two useful things have become one useless thing. That is why India's rules, made in 2016, ask every home to keep three kinds of waste apart. Many towns use a green bin for wet waste and a blue bin for dry waste, rinsed and dry. Harmful waste, such as nappies, sanitary pads, bandages, blades and batteries, is wrapped and kept in a third bin. The colour of that bin differs from town to town, so ask your collector. Sorting takes a few seconds at home. Un-mixing a truckload later is nearly impossible.",
-   "examples": [
-    "A curd cup rinsed with a splash of water can be recycled. A curd cup with curd in it spoils the whole sack.",
-    "Broken glass and blades are wrapped in paper and marked, because a person will handle the bag.",
-    "Coconut shells and bones rot very slowly, so many towns ask for them in dry waste.",
-    "Old phones, chargers and bulbs are 'e-waste' and go to special collection points."
-   ],
-   "perspectives": [
-    {
-     "who": "Waste workers' groups, such as SWaCH in Pune and Hasiru Dala in Bengaluru",
-     "explanation": "Sorting at home is the single act that most changes a waste worker's day. Clean, dry material earns them money. Mixed waste cuts their hands and makes them ill."
-    },
-    {
-     "who": "Some city engineers and companies",
-     "explanation": "People will never sort reliably. So cities should collect mixed waste and use machines to separate it or burn it. Critics reply that machines sort wet Indian waste poorly. They add that burning it gives little electricity and dirty smoke."
-    }
-   ],
-   "art": "A green bin with peels, a blue bin with a rinsed bottle and folded paper, and a small red bin with a wrapped packet marked with a cross, and beside them one bin with everything mixed and dripping.",
-   "context": "This card explains the three-bin rule and the reason for it."
-  },
-  {
-   "concept": "Wet waste becomes compost, with the help of countless small living beings",
+   "term": "Compost",
+   "concept": "With air, tiny living beings turn a peel into soil in a few months.",
    "status": "defined",
    "definition": "Compost is the dark, crumbly, soil-like material left when living beings have eaten plant and food waste, with air. These beings are bacteria, fungi and earthworms.",
-   "description": "A peel left in a pot of soil does not vanish. Someone eats it. Bacteria and fungi, who are living beings mostly too small to see, feed on the peel. Earthworms, ants and beetles join in. They need three things: food, air and a little dampness. As they feed they give off warmth, and a big heap can get hotter inside than a summer afternoon. In two to three months the peels have become compost, dark and crumbly, smelling like earth after rain. Plants grow well in it. Nothing was thrown away. What the peel was made of went from a plant, to you, to the soil, and is ready for a plant again.",
+   "description": "Wet waste is about half of our bins, so what happens to it matters. Think of a peel left in a pot of soil. It does not vanish. Someone eats it.\n\nBacteria and fungi, who are living beings mostly too small to see, feed on the peel. Earthworms, ants and beetles join in. They need three things: food, air and a little dampness. As they feed they give off warmth, and a big heap can get hotter inside than a summer afternoon.\n\nIn two to three months the peels have become compost, dark and crumbly, smelling like earth after rain. Plants grow well in it. Nothing was thrown away. What the peel was made of went from a plant, to you, to the soil, and is ready for a plant again.",
    "examples": [
     "A home composter can be a clay pot with holes, layered with dry leaves to let air in.",
     "A heap that smells bad has too little air. Stirring it or adding dry leaves fixes this.",
@@ -118,10 +97,11 @@
    "context": "This card explains what compost is and who makes it."
   },
   {
-   "concept": "The same peel in a dump, with no air, makes a gas that burns and warms the Earth",
+   "term": "Methane from dumps",
+   "concept": "The same peel with no air makes a gas that burns and warms the Earth.",
    "status": "defined",
    "definition": "Methane is a gas made when wet waste rots without air. It burns easily, and in the air it traps heat.",
-   "description": "Now bury the same peel deep in a mountain of mixed rubbish. No air reaches it. Different bacteria take over, ones who live without air. They work slowly, and they give off a gas called methane. Methane has no smell and burns easily. Dumps catch fire from inside and smoulder for days. Methane that escapes also traps heat around the Earth, far more strongly than the same amount of the gas we breathe out. So one peel has two futures. With air, in a compost pot, the peel becomes soil in three months. Without air, in a dump, the peel becomes a fire risk and a warming gas.",
+   "description": "Now bury the same peel deep in a mountain of mixed rubbish. No air reaches it.\n\nDifferent bacteria take over, ones who live without air. They work slowly, and they give off a gas called methane. Methane has no smell and burns easily. Dumps catch fire from inside and smoulder for days.\n\nMethane that escapes also traps heat around the Earth, far more strongly than the same amount of the gas we breathe out.\n\nSo one peel has two futures. With air, in a compost pot, the peel becomes soil in three months. Without air, in a dump, the peel becomes a fire risk and a warming gas.",
    "examples": [
     "The Ghazipur dump in Delhi, begun in 1984, had grown to about 65 metres high by 2019. That is nearly as tall as the Qutub Minar.",
     "Dark, bad-smelling liquid drains out of dumps and can seep into the water under the ground.",
@@ -134,10 +114,11 @@
    "context": "This card shows why sending wet waste to a dump is harmful, by following one peel down two paths."
   },
   {
-   "concept": "Dry waste is recycled by people: India's waste pickers",
+   "term": "Recycling and waste pickers",
+   "concept": "Most recycling of dry waste in India starts with a person: the waste picker.",
    "status": "defined",
    "definition": "Recycling is turning used material into new things. A waste picker is a person who earns a living by collecting, sorting and selling used material.",
-   "description": "A plastic bottle does not walk to a factory. In India, most recycling begins with a person. Waste pickers collect bottles, paper, metal and cardboard from bins, streets and dumps. They sort them by hand into dozens of kinds and sell them to dealers, who sell them to factories. Estimates of their number run from about 15 lakh to 40 lakh. Many are women, and many are Dalits. They save cities a great deal of money and keep mountains of material out of dumps. For years most had no gloves, no fixed pay and no thanks. Some have now formed their own groups and won identity cards and contracts.",
+   "description": "Dry waste does not rot, so it needs a different road. A plastic bottle does not walk to a factory.\n\nIn India, most recycling begins with a person. Waste pickers collect bottles, paper, metal and cardboard from bins, streets and dumps. They sort them by hand into dozens of kinds and sell them to dealers, who sell them to factories.\n\nEstimates of their number run from about 15 lakh to 40 lakh. Many are women, and many are Dalits, people from communities long kept at the bottom of the caste order. They save cities a great deal of money and keep mountains of material out of dumps.\n\nFor years most had no gloves, no fixed pay and no thanks. Some have now formed their own groups and won identity cards and contracts.",
    "examples": [
     "In Pune, the waste pickers' own cooperative, SWaCH, has collected sorted waste door to door for the city since 2008.",
     "In Bengaluru, waste pickers were given city identity cards from 2011, after a campaign by the group Hasiru Dala.",
@@ -158,10 +139,36 @@
    "context": "This card shows that recycling in India depends on waste pickers, and what they ask for."
   },
   {
-   "concept": "Germs from toilet waste reach mouths by a few known paths",
+   "term": "Three bins",
+   "concept": "Keep wet, dry and harmful waste apart. Mixed waste spoils all three.",
+   "status": "defined",
+   "definition": "Segregation means keeping different kinds of waste apart from the moment they are thrown away.",
+   "description": "Pickers earn from clean, dry material, and that depends on how we throw things away.\n\nTip leftover sambar onto a newspaper. Now the paper is soggy and smelly, and no paper mill will take it. The sambar is full of ink and cannot go to compost. Two useful things have become one useless thing.\n\nThat is why India's rules, made in 2016, ask every home to keep three kinds of waste apart. Many towns use a green bin for wet waste and a blue bin for dry waste, rinsed and dry. Harmful waste, such as nappies, sanitary pads, bandages, blades and batteries, is wrapped and kept in a third bin. Its colour differs from town to town, so ask your collector.\n\nSorting takes a few seconds at home. Un-mixing a truckload later is nearly impossible.",
+   "examples": [
+    "A curd cup rinsed with a splash of water can be recycled. A curd cup with curd in it spoils the whole sack.",
+    "Broken glass and blades are wrapped in paper and marked, because a person will handle the bag.",
+    "Coconut shells and bones rot very slowly, so many towns ask for them in dry waste.",
+    "Old phones, chargers and bulbs are 'e-waste' and go to special collection points."
+   ],
+   "perspectives": [
+    {
+     "who": "Waste workers' groups, such as SWaCH in Pune and Hasiru Dala in Bengaluru",
+     "explanation": "Sorting at home is the single act that most changes a waste worker's day. Clean, dry material earns them money. Mixed waste cuts their hands and makes them ill."
+    },
+    {
+     "who": "Some city engineers and companies",
+     "explanation": "People will never sort reliably. So cities should collect mixed waste and use machines to separate it or burn it. Critics reply that machines sort wet Indian waste poorly. They add that burning it gives little electricity and dirty smoke."
+    }
+   ],
+   "art": "A green bin with peels, a blue bin with a rinsed bottle and folded paper, and a small red bin with a wrapped packet marked with a cross, and beside them one bin with everything mixed and dripping.",
+   "context": "This card explains the three-bin rule and the reason for it."
+  },
+  {
+   "term": "How toilet germs travel",
+   "concept": "Germs from toilet waste reach mouths by a few known paths. Each can be blocked.",
    "status": "defined",
    "definition": "Faeces is the solid waste a body passes out. Germs in faeces can reach another person's mouth through fingers, flies, fields, water and food.",
-   "description": "Faeces, which many families call potty, carries very large numbers of germs. Most are harmless inside the gut, and some cause diarrhoea, cholera and typhoid. If faeces is left in the open, the germs travel. Fingers carry them. Flies land on the faeces and then on food. Rain washes them into wells and rivers. Feet carry them from fields. In 1958 two engineers, Edmund Wagner and Joseph Lanoix, drew all these paths in one picture for the World Health Organization. It shows where to block each path. A toilet blocks the first step. Washing hands with soap blocks fingers. Covering food blocks flies. Safe water blocks the rest.",
+   "description": "So far we looked at kitchen and shop waste. Another kind needs even more care: what a body passes out.\n\nFaeces, which many families call potty, carries very large numbers of germs. Most are harmless inside the gut, and some cause diarrhoea, cholera and typhoid. Faeces left in the open is called open defecation, and then the germs travel.\n\nFingers carry them. Flies land on the faeces and then on food. Rain washes them into wells and rivers. Feet carry them from fields.\n\nIn 1958 two engineers, Edmund Wagner and Joseph Lanoix, drew all these paths in one picture for the World Health Organization. It shows where to block each path. A toilet blocks the first step. Washing hands with soap blocks fingers. Covering food blocks flies. Safe water blocks the rest.",
    "examples": [
     "One fly can carry germs on the hairs of the legs from a heap to a plate in seconds.",
     "A well downhill from an open field can be spoilt by one heavy shower.",
@@ -174,10 +181,11 @@
    "context": "This card explains how illness travels from toilet waste to people, which is the reason toilets and handwashing matter."
   },
   {
-   "concept": "How a twin-pit toilet makes waste safe without a sewer",
+   "term": "The twin-pit toilet",
+   "concept": "A twin-pit toilet makes waste safe in the ground, with no sewer.",
    "status": "defined",
    "definition": "A twin-pit toilet is a toilet joined to two pits in the ground, used one at a time. In the resting pit, the waste slowly turns into safe, dry manure.",
-   "description": "Most Indian villages have no sewer pipes. The twin-pit toilet was designed for them. The pan slopes steeply, so one mug of water flushes it. A bend in the pipe holds a little water, which keeps smell and flies from coming up. The pipe leads to one of two pits lined with bricks that have gaps between them. Water soaks away into the soil, and the soil filters it. When the first pit fills, after a few years, the pipe is turned to the second pit. The first is left to rest. In about a year or two, soil bacteria turn the contents into dry, crumbly manure with no smell and no harmful germs.",
+   "description": "A toilet blocks the first step, but the waste must still go somewhere safe.\n\nMost Indian villages have no sewers, which are big underground pipes that carry used water away. The twin-pit toilet was designed for them. Its pan slopes steeply, so one mug of water flushes it. A bend in the pipe holds a little water, which keeps smell and flies from coming up.\n\nThe pipe leads to one of two pits lined with bricks that have gaps between them. Water soaks away into the soil, and the soil filters it. When the first pit fills, after a few years, the pipe is turned to the second pit. The first is left to rest.\n\nIn about a year or two, soil bacteria turn the contents into dry, crumbly manure with no smell and no harmful germs.",
    "examples": [
     "A flush toilet with a tank uses about ten litres each time. A pour-flush pan needs about one and a half to two.",
     "The pits are dug away from wells and hand pumps, so that soaked-away water is well filtered first.",
@@ -198,10 +206,11 @@
    "context": "This card explains the design of the toilet most used in Swachh Bharat, and why owning one is not the same as using it."
   },
   {
-   "concept": "Covered drains and home toilets were built in the Harappan cities over 4,000 years ago",
+   "term": "Harappan drains",
+   "concept": "Cities here had covered drains and home toilets over 4,000 years ago.",
    "status": "defined",
    "definition": "The Harappan civilisation was a group of cities in the north-west of the Indian subcontinent, at its height from about 2600 BCE to 1900 BCE.",
-   "description": "Planned sanitation in this land is very old. At Mohenjo-daro, Harappa, Lothal and Dholavira, from about 2600 BCE, many houses had a bathing floor of tightly fitted bricks. Some had a toilet. Waste water ran through a pipe in the wall into a drain along the street. The street drains were built of baked brick and covered with slabs. They sloped gently so that water kept moving. At some corners there were pits where solids settled and could be dug out. Few other cities in the world had anything like this at that time. Nobody knows who cleaned the drains, or how those workers were treated.",
+   "description": "Safe toilets and drains are not new in this land. Planned sanitation here is very old.\n\nAt Mohenjo-daro, Harappa, Lothal and Dholavira, from about 2600 BCE, many houses had a bathing floor of tightly fitted bricks. Some had a toilet. Waste water ran through a pipe in the wall into a drain along the street.\n\nThe street drains were built of baked brick and covered with slabs. They sloped gently so that water kept moving. At some corners there were pits where solids settled and could be dug out.\n\nFew other cities in the world had anything like this at that time. Nobody knows who cleaned the drains, or how those workers were treated.",
    "examples": [
     "Lothal, in Gujarat, had brick drains leading from houses to the street.",
     "Dholavira, in Kutch, had large stone drains to carry storm water to its reservoirs.",
@@ -222,62 +231,11 @@
    "context": "This card shows that planned drains and toilets are an ancient achievement of this land, and says what we do not know about them."
   },
   {
-   "concept": "Spitting sends germs and stains into shared places",
-   "status": "defined",
-   "definition": "Saliva is the liquid in the mouth. Sputum is the thicker liquid coughed up from the chest. Both can carry germs.",
-   "description": "Spit looks like water. It carries whatever germs are living in a person's mouth, nose and chest. When someone with a chest illness coughs or spits, tiny drops fly into the air and can be breathed in by people nearby. Tuberculosis, called TB, spreads this way, mostly through coughing. India has more TB patients than any other country. Spit on a floor is also trodden through and touched by small children and by other animals. Spit mixed with paan or gutkha does one more thing. It is slightly acid and it stains. Red streaks on walls and stairs are hard to remove, and over years they can eat into steel.",
-   "examples": [
-    "On Kolkata's Howrah Bridge, the steel bases of the hangers were found to be thinning from years of gutkha spit, and were given protective covers.",
-    "Indian Railways spends crores of rupees and a great deal of water every year on washing spit stains from stations and coaches.",
-    "During the 2020 pandemic, spitting in public was made a punishable offence across India.",
-    "A person who needs to spit can use a wash basin, a toilet or a tissue that goes in a bin."
-   ],
-   "perspectives": [
-    {
-     "who": "Doctors who study tuberculosis",
-     "explanation": "TB spreads mainly through the air when a sick person coughs, and much less from spit on the ground. They support no-spitting rules for general hygiene, and say that finding and treating patients early prevents far more TB."
-    },
-    {
-     "who": "The Buddhist monastic rules, in the Vinaya Pitaka, Sekhiya rules 74 and 75",
-     "explanation": "A monk or nun who is not ill is told not to pass waste or spit onto growing plants or into water. The rule is about 2,400 years old, and it protects water and crops that other beings depend on."
-    },
-    {
-     "who": "Researchers who study habits",
-     "explanation": "Fines seldom work when nobody enforces them. People spit less where spittoons and basins are provided, where walls are clean to begin with, and where others around them do not spit."
-    }
-   ],
-   "art": "A railway platform with a clean wall and a wash basin, a person bending to spit into the basin, and in a faded inset the same wall streaked red with a child's hand reaching towards it.",
-   "context": "This card explains what is in spit, how it harms people and structures, and what helps people stop."
-  },
-  {
-   "concept": "Litter invites more litter, and one person's small act becomes everyone's problem",
-   "status": "defined",
-   "definition": "Litter is waste left in a shared place. A shared place is one that belongs to everyone and so is easily cared for by no one.",
-   "description": "Why does a person who would never throw a wrapper on the floor at home throw one on the road? One wrapper seems to make no difference. And a road is nobody's and everybody's. In 1990 the American researcher Robert Cialdini tested this. People found a paper slip on their car. In a car park already covered in litter, far more of them dropped the slip on the ground than in a clean car park. Litter tells the next person 'this is what people do here'. A clean street sends the opposite message. So the first wrapper matters most, and so does the first person who picks one up.",
-   "examples": [
-    "A corner where one bag of rubbish is dumped at night often has ten bags by the weekend.",
-    "In 2008, researchers in the Netherlands tested a lane. People littered about twice as often when the walls were scribbled on as when the same walls were clean.",
-    "In Mumbai's floods of 26 July 2005, plastic bags blocked storm drains and made the flooding worse.",
-    "Some towns paint rangoli or plant flowers on old dumping corners, and the dumping stops."
-   ],
-   "perspectives": [
-    {
-     "who": "Garrett Hardin, an American ecologist, in 1968",
-     "explanation": "He called this the 'tragedy of the commons'. Each person gains a little by misusing a shared thing, and the cost is spread over everyone. He believed only private ownership or strict government control could prevent ruin."
-    },
-    {
-     "who": "Elinor Ostrom, an American scholar, who won the Nobel Prize in economics in 2009",
-     "explanation": "She studied forests, fisheries and water channels around the world, including in Nepal. She found many communities that cared for shared things very well for centuries, with their own rules, their own watchers and fair shares. The tragedy is not certain."
-    }
-   ],
-   "art": "Two views of the same street corner: one clean with a single person holding a wrapper and looking for a bin, one already littered with the same person dropping the wrapper.",
-   "context": "This card explains why people litter in shared places, with the experiments that tested it and two views on the cure."
-  },
-  {
-   "concept": "Street drains lead to rivers, and most of India's waste water reaches them untreated",
+   "term": "Drains, sewage and rivers",
+   "concept": "Drains lead to rivers, and most of India's used water reaches them untreated.",
    "status": "defined",
    "definition": "Sewage is the used water from toilets, kitchens and bathrooms. A sewage treatment plant cleans the sewage before the water is let into a river or the sea.",
-   "description": "A wrapper dropped in a gutter does not stay there. The next rain carries it to a bigger drain, then to a stream, then to a river and at last to the sea. The used water from homes takes the same road. In a treatment plant, bacteria in large tanks eat most of the waste in the water before it is let go. India's towns and cities make about 72,000 million litres of sewage a day. Less than one-third of it is treated. The rest flows into rivers and lakes as it is. People downstream bathe in that river, water crops with it and often drink from it. So do fish, birds and dolphins.",
+   "description": "Whatever leaves a house by a drain, old or new, goes somewhere.\n\nThink of a wrapper dropped in a gutter. It does not stay there. The next rain carries it to a bigger drain, then to a stream, then to a river and at last to the sea.\n\nThe used water from homes takes the same road. We call it sewage. In a treatment plant, bacteria in large tanks eat most of the waste in the water before it is let go.\n\nIndia's towns and cities make about 72,000 million litres of sewage a day. Less than one-third of it is treated. The rest flows into rivers and lakes as it is.\n\nPeople downstream bathe in that river, water crops with it and often drink from it. So do fish, birds and dolphins.",
    "examples": [
     "The Ganga passes about a hundred towns and cities, each adding waste water to what the last one sent down.",
     "The Namami Gange programme, begun in 2014, builds treatment plants and stops drains from emptying straight into the river.",
@@ -306,10 +264,65 @@
    "context": "This card follows waste water from the home to the river, and asks whether a river is a thing or a someone."
   },
   {
-   "concept": "The Swachh Bharat Mission: toilets for every home, and cleaner towns",
+   "term": "Spit and germs",
+   "concept": "Spit carries germs and stains into shared places.",
+   "status": "defined",
+   "definition": "Saliva is the liquid in the mouth. Sputum is the thicker liquid coughed up from the chest. Both can carry germs.",
+   "description": "Germs also leave the body by the mouth, so spit is the next path to know.\n\nSpit looks like water, but it carries whatever germs are living in a person's mouth, nose and chest. When someone with a chest illness coughs or spits, tiny drops fly into the air and can be breathed in by people nearby. Tuberculosis, called TB, spreads this way, mostly through coughing. India has more TB patients than any other country.\n\nSpit on a floor is also trodden through and touched by small children and by other animals.\n\nSpit mixed with paan or gutkha does one more thing. It is slightly acid and it stains. Red streaks on walls and stairs are hard to remove, and over years they can eat into steel.",
+   "examples": [
+    "On Kolkata's Howrah Bridge, the steel bases of the hangers were found to be thinning from years of gutkha spit, and were given protective covers.",
+    "Indian Railways spends crores of rupees and a great deal of water every year on washing spit stains from stations and coaches.",
+    "During the 2020 pandemic, spitting in public was made a punishable offence across India.",
+    "A person who needs to spit can use a wash basin, a toilet or a tissue that goes in a bin."
+   ],
+   "perspectives": [
+    {
+     "who": "Doctors who study tuberculosis",
+     "explanation": "TB spreads mainly through the air when a sick person coughs, and much less from spit on the ground. They support no-spitting rules for general hygiene, and say that finding and treating patients early prevents far more TB."
+    },
+    {
+     "who": "The Buddhist monastic rules, in the Vinaya Pitaka, Sekhiya rules 74 and 75",
+     "explanation": "A monk or nun who is not ill is told not to pass waste or spit onto growing plants or into water. The rule is about 2,400 years old, and it protects water and crops that other beings depend on."
+    },
+    {
+     "who": "Researchers who study habits",
+     "explanation": "Fines seldom work when nobody enforces them. People spit less where spittoons and basins are provided, where walls are clean to begin with, and where others around them do not spit."
+    }
+   ],
+   "art": "A railway platform with a clean wall and a wash basin, a person bending to spit into the basin, and in a faded inset the same wall streaked red with a child's hand reaching towards it.",
+   "context": "This card explains what is in spit, how it harms people and structures, and what helps people stop."
+  },
+  {
+   "term": "Litter and shared places",
+   "concept": "Litter invites more litter. One small act becomes everyone's problem.",
+   "status": "defined",
+   "definition": "Litter is waste left in a shared place. A shared place is one that belongs to everyone and so is easily cared for by no one.",
+   "description": "Spit and wrappers have one thing in common: they are left in places that belong to everyone.\n\nWhy does a person who would never throw a wrapper on the floor at home throw one on the road? One wrapper seems to make no difference. And a road is nobody's and everybody's.\n\nIn 1990 the American researcher Robert Cialdini tested this. People found a paper slip on their car. In a car park already covered in litter, far more of them dropped the slip on the ground than in a clean car park.\n\nLitter tells the next person 'this is what people do here'. A clean street sends the opposite message. So the first wrapper matters most, and so does the first person who picks one up.",
+   "examples": [
+    "A corner where one bag of rubbish is dumped at night often has ten bags by the weekend.",
+    "In 2008, researchers in the Netherlands tested a lane. People littered about twice as often when the walls were scribbled on as when the same walls were clean.",
+    "In Mumbai's floods of 26 July 2005, plastic bags blocked storm drains and made the flooding worse.",
+    "Some towns paint rangoli or plant flowers on old dumping corners, and the dumping stops."
+   ],
+   "perspectives": [
+    {
+     "who": "Garrett Hardin, an American ecologist, in 1968",
+     "explanation": "He called this the 'tragedy of the commons'. Each person gains a little by misusing a shared thing, and the cost is spread over everyone. He believed only private ownership or strict government control could prevent ruin."
+    },
+    {
+     "who": "Elinor Ostrom, an American scholar, who won the Nobel Prize in economics in 2009",
+     "explanation": "She studied forests, fisheries and water channels around the world, including in Nepal. She found many communities that cared for shared things very well for centuries, with their own rules, their own watchers and fair shares. The tragedy is not certain."
+    }
+   ],
+   "art": "Two views of the same street corner: one clean with a single person holding a wrapper and looking for a bin, one already littered with the same person dropping the wrapper.",
+   "context": "This card explains why people litter in shared places, with the experiments that tested it and two views on the cure."
+  },
+  {
+   "term": "The Swachh Bharat Mission",
+   "concept": "Swachh Bharat is India's mission for toilets in every home and cleaner towns.",
    "status": "defined",
    "definition": "The Swachh Bharat Mission is a Government of India programme that began on 2 October 2014. It aims to end defecation in the open and to manage waste in every village and town.",
-   "description": "On 2 October 2014, Mahatma Gandhi's birthday, the Government of India began the Swachh Bharat Mission. 'Swachh Bharat' means 'Clean India'. Its first aim was that nobody should have to defecate in the open by 2 October 2019. The government gave families money to build toilets, and reports that more than ten crore home toilets were built in villages. Its second aim is clean towns: door-to-door collection, sorted waste, and no more rubbish mountains. Each year a survey ranks cities on cleanliness. It was not India's first such programme. Earlier ones began in 1986 and 1999. This one was far larger, and it made cleanliness something the whole country talked about.",
+   "description": "Toilets, bins and clean streets are a great deal to ask of every home and town. So India made it one national mission.\n\nThe date was chosen to be Mahatma Gandhi's birthday. 'Swachh Bharat' means 'Clean India'. Its first aim was that nobody should have to defecate in the open by 2 October 2019. The government gave families money to build toilets, and reports that more than ten crore home toilets were built in villages.\n\nIts second aim is clean towns: door-to-door collection, sorted waste, and no more rubbish mountains. Each year a survey ranks cities on cleanliness.\n\nIt was not India's first such programme. Earlier ones began in 1986 and 1999. This one was far larger, and it made cleanliness something the whole country talked about.",
    "examples": [
     "The mission's sign is Gandhi's round spectacles, with 'Swachh' on one lens and 'Bharat' on the other.",
     "A village where nobody defecates in the open is called 'open defecation free', or ODF.",
@@ -322,10 +335,11 @@
    "context": "This card says what the Swachh Bharat Mission is, when it began and what it set out to do."
   },
   {
-   "concept": "Did Swachh Bharat work? The counts disagree",
+   "term": "Did it work?",
+   "concept": "Swachh Bharat changed a lot, but the counts disagree on how much.",
    "status": "debated",
    "definition": "To judge a programme, people compare what was measured before and after. Different ways of measuring can give different answers.",
-   "description": "In October 2019 the government declared rural India open defecation free. It had counted toilets, village by village. Independent researchers counted something else: what people actually do. In 2018 a team revisited villages in Bihar, Madhya Pradesh, Rajasthan and Uttar Pradesh. Open defecation there had fallen a great deal, from about 70 percent of people to about 44 percent. That is a big change in four years, and it is not zero. About one in four people who owned a toilet still went in the open. A national health survey in 2019 to 2021 found about one household in five without a toilet in use. So both things are true. Very much changed, and the work is unfinished.",
+   "description": "Did the mission reach its aims? That depends on what is counted.\n\nIn October 2019 the government declared rural India open defecation free. It had counted toilets, village by village. Independent researchers counted something else: what people actually do.\n\nIn 2018 a team revisited villages in Bihar, Madhya Pradesh, Rajasthan and Uttar Pradesh. Open defecation there had fallen a great deal, from about 70 percent of people to about 44 percent. That is a big change in four years, and it is not zero. About one in four people who owned a toilet still went in the open.\n\nA national health survey in 2019 to 2021 found about one household in five without a toilet in use. So both things are true. Very much changed, and the work is unfinished.",
    "examples": [
     "A toilet with no water nearby, or with a pit the family fears to empty, often becomes a store room.",
     "A 2024 study linked the mission to tens of thousands fewer deaths of babies each year.",
@@ -350,10 +364,11 @@
    "context": "This card gives the evidence on both sides of a real argument about how much the mission achieved."
   },
   {
-   "concept": "Who cleans India? Sanitation workers, an old injustice, and two views of it",
+   "term": "Sanitation workers",
+   "concept": "A clean India is cleaned by people, and their work has been unfair for centuries.",
    "status": "debated",
    "definition": "A sanitation worker is a person whose job is to clean streets, drains, toilets, sewers or septic tanks. Manual scavenging means cleaning human waste by hand.",
-   "description": "Every clean street was cleaned by someone. Every sewer was unblocked by someone. In India, for many centuries, this work was forced on certain castes, the people now called Dalits, and their children were given no other choice. Cleaning human waste by hand was banned by law in 1993 and again in 2013. It still happens. Workers still go down into sewers and septic tanks without safety gear. By the government's own count, more than 300 died doing so in five recent years. A clean India has to mean safe machines, fair pay and respect for these workers. It also means the work is no longer tied to birth.",
+   "description": "Behind every toilet, drain and sewer in this lesson stands a worker. Every clean street was cleaned by someone.\n\nIn India, for many centuries, this work was forced on certain castes, the people now called Dalits, and their children were given no other choice.\n\nCleaning human waste by hand was banned by law in 1993 and again in 2013. It still happens. Workers still go down into sewers and septic tanks, which are underground tanks that hold a house's toilet waste, without safety gear. By the government's own count, more than 300 died doing so in five recent years.\n\nA clean India has to mean safe machines, fair pay and respect for these workers. It also means the work is no longer tied to birth.",
    "examples": [
     "Bezwada Wilson, born into a family of manual scavengers in Karnataka, leads the Safai Karmachari Andolan and won the Ramon Magsaysay Award in 2016.",
     "In 2018 engineers in Kerala built 'Bandicoot', a robot that goes down a manhole and clears blocked sewers, so that no person has to.",
@@ -378,10 +393,11 @@
    "context": "This card names the people who do India's cleaning, tells the truth about caste and danger in that work, and gives Gandhi's and Ambedkar's differing views."
   },
   {
-   "concept": "Places that did it: Indore, Ambikapur, Alappuzha and Mawlynnong",
+   "term": "Places that did it",
+   "concept": "Four places show that a place can send almost nothing to a dump.",
    "status": "defined",
    "definition": "A zero-landfill place sends almost nothing to a dump. Its wet waste is composted or turned to gas, and its dry waste is sold for recycling.",
-   "description": "Four places in India show that it can be done, each in a different way. Indore, in Madhya Pradesh, has been ranked India's cleanest city every year from 2017 to 2023. Every home hands over sorted waste to a truck each morning. A plant turns the city's wet waste into gas that runs its buses. Ambikapur, in Chhattisgarh, is cleaned by women's groups who sort waste into many kinds and sell it. Alappuzha, in Kerala, closed its dump and composts in each neighbourhood. Mawlynnong, a Khasi village in Meghalaya, has had bamboo dustbins on every path for years, and every family sweeps the lanes.",
+   "description": "Can a whole place be kept clean? Four places in India show that it can, each in a different way.\n\nIndore, in Madhya Pradesh, has been ranked India's cleanest city every year from 2017 to 2023. Every home hands over sorted waste to a truck each morning. A plant turns the city's wet waste into gas that runs its buses.\n\nAmbikapur, in Chhattisgarh, is cleaned by women's groups who sort waste into many kinds and sell it. Alappuzha, in Kerala, closed its dump and composts in each neighbourhood.\n\nMawlynnong, a Khasi village in Meghalaya, has had bamboo dustbins on every path for years, and every family sweeps the lanes.",
    "examples": [
     "Indore's gas plant, opened in 2022, takes in roughly 550 tonnes of wet waste a day.",
     "Ambikapur opened a 'Garbage Café' in 2019, where a kilogram of plastic waste buys a full meal.",
@@ -402,10 +418,11 @@
    "context": "This card gives four real Indian examples of clean places and shows there is more than one way to get there."
   },
   {
-   "concept": "Other living beings clean India too, and losing them costs lives",
+   "term": "Other living cleaners",
+   "concept": "Vultures, crows, ants and bacteria clean India too, and losing them costs lives.",
    "status": "defined",
    "definition": "A scavenger is an animal who eats dead animals or leftover food. Scavengers and decomposers together clear away what would otherwise pile up and rot.",
-   "description": "Long before any mission, India had cleaners. Vultures stripped a dead cow to the bones in under an hour. Crows, kites, ants, dung beetles and bacteria took what was left. In the 1990s India's vultures began to die. The scientist Vibhu Prakash, of the Bombay Natural History Society, recorded the crash. More than 95 in every 100 were lost in about fifteen years. In 2004 a team led by Lindsay Oaks found the cause. A pain medicine given to cattle, called diclofenac, poisoned vultures who ate the dead cattle. With the vultures gone, dead animals lay rotting, stray dogs grew in number, and rabies spread. India banned the medicine for animals in 2006.",
+   "description": "People are not the only cleaners. Other living beings have done this work far longer.\n\nLong before any mission, India had cleaners. Vultures stripped a dead cow to the bones in under an hour. Crows, kites, ants, dung beetles and bacteria took what was left.\n\nIn the 1990s India's vultures began to die. The scientist Vibhu Prakash, of the Bombay Natural History Society, recorded the crash. More than 95 in every 100 were lost in about fifteen years.\n\nIn 2004 a team led by Lindsay Oaks found the cause. A pain medicine given to cattle, called diclofenac, poisoned vultures who ate the dead cattle.\n\nWith the vultures gone, dead animals lay rotting, stray dogs grew in number, and rabies spread. India banned the medicine for animals in 2006.",
    "examples": [
     "A 2024 study estimated that the loss of vultures led to about one lakh extra human deaths a year in India between 2000 and 2005.",
     "Black kites circle above markets and dumps in most Indian cities and pick up scraps.",
@@ -426,10 +443,11 @@
    "context": "This card shows that other animals do much of India's cleaning, and what happened when vultures were lost."
   },
   {
-   "concept": "The cleanest waste is the waste never made: refuse and reuse come before recycle",
+   "term": "Refuse and reuse",
+   "concept": "The cleanest waste is never made. Refuse and reuse come before recycling.",
    "status": "debated",
    "definition": "To refuse is to not take a thing you do not need. To reuse is to use a thing again as it is. Both come before recycling, which needs fuel or electricity, water and work.",
-   "description": "Sorting helps. Making less helps more. Every wrapper not taken is one that nobody has to collect, sort or bury. India has old habits that do this. Food is served on a banana leaf or a plate of stitched sal leaves, and the plate goes to a cow or the compost heap. Tea comes in a clay kulhad. Lunch travels in a steel tiffin for thirty years. Milk came in a returned bottle. On 1 July 2022 India banned a list of throw-away plastic items, such as straws, plastic cutlery and thin carry bags. People disagree on how well bans work, and on what should replace plastic.",
+   "description": "So far we dealt with waste after it was made. Sorting helps. Making less helps more.\n\nEvery wrapper not taken is one that nobody has to collect, sort or bury. India has old habits that do this. Food is served on a banana leaf or a plate of stitched sal leaves, and the plate goes to a cow or the compost heap. Tea comes in a clay kulhad. Lunch travels in a steel tiffin for thirty years. Milk came in a returned bottle.\n\nOn 1 July 2022 India banned a list of throw-away plastic items, such as straws, plastic cutlery and thin carry bags. People disagree on how well bans work, and on what should replace plastic.",
    "examples": [
     "A steel bottle refilled every day for a year replaces hundreds of plastic bottles.",
     "At many weddings and temple feasts in South India, meals are still served on banana leaves.",
@@ -454,10 +472,11 @@
    "context": "This card explains why making less waste beats recycling, shows Indian ways of doing it, and gives the argument about bans."
   },
   {
-   "concept": "Small actions and big systems: a clean-up helps, and it is not enough alone",
+   "term": "Small actions, big systems",
+   "concept": "A clean-up helps, but a clean India needs people and rules together.",
    "status": "debated",
    "definition": "A small action is something one person or family can do. A system is the set of rules, services and designs that shape what everyone does.",
-   "description": "In October 2015 a lawyer named Afroz Shah and his 84-year-old neighbour began picking rubbish off Versova beach in Mumbai. People joined them, weekend after weekend. In under two years, volunteers removed more than 50 lakh kilograms of waste. In 2018 olive ridley turtle hatchlings were seen on Versova for the first time in about twenty years. That is what small actions can do. But the sea brought new plastic with every tide, because factories kept making it and drains kept carrying it. So a clean India needs both. People must carry their wrapper to a bin, sort, compost and not spit. Cities must collect, and companies must make less throw-away packing.",
+   "description": "Now we come back to the question we began with: how much can one person do?\n\nIn October 2015 a lawyer named Afroz Shah and his 84-year-old neighbour began picking rubbish off Versova beach in Mumbai. People joined them, weekend after weekend. In under two years, volunteers removed more than 50 lakh kilograms of waste. In 2018 olive ridley turtle hatchlings were seen on Versova for the first time in about twenty years.\n\nThat is what small actions can do. But the sea brought new plastic with every tide, because factories kept making it and drains kept carrying it.\n\nSo a clean India needs both. People must carry their wrapper to a bin, sort, compost and not spit. Cities must collect, and companies must make less throw-away packing.",
    "examples": [
     "Small actions a child can take: keep a wrapper in your pocket until you find a bin, rinse and sort, and carry your own bottle.",
     "A street that sweeps together once a month also learns who its neighbours are.",
