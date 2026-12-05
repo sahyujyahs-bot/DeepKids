@@ -97,7 +97,7 @@
    "definition": "When a force acts on a thing and the thing does not move, the distance is zero, so the work done on that thing is zero.",
    "description": "Push a wall with all your strength. The force is large. The wall moves zero metres. Any number multiplied by zero is zero, so the work done on the wall is zero joules. The same is true when you hold a heavy bucket still, or sit on a chair. A child's weight presses on the chair with roughly 300 newtons all day, and no work is done, because nothing moves. No force also means no work. A ball rolling freely across a very smooth floor moves a long way, but nobody is pushing it along, so nobody is doing work on it.",
    "examples": [
-    "A pillar pushes up on a roof with a huge force for a hundred years, but the roof never moves, so the pillar does no work on it.",
+    "A pillar pushes up on a roof with a huge force for a hundred years. The roof never moves, so the pillar does no work on it.",
     "A bus stuck in mud: six people push and the bus stays put, so they do no work on the bus.",
     "A book lying on a shelf is pressed up by the shelf with a steady force, and no work is done.",
     "The moment the stuck bus starts to roll, the same push begins to do work."
