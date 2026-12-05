@@ -44,116 +44,204 @@
 - **Check**: To check is to find out if something is true, by looking for yourself or asking someone you trust. *e.g.* You check a note by going to look, or by asking a trusted grown-up.
 
 ## Explanations
-### A message is something one being sends to another to tell them something · *defined*
+### Message, sender and receiver · *defined*
+**In short:** A message is something one being sends to another. The sender sends it and the receiver gets it.
+
 **Definition:** A message is words, a picture, a sound or a sign that goes from a sender to a receiver.
 
-When you wave to a friend, you send a message. It says 'hello'. You are the sender. Your friend is the receiver. The wave is the message. A message can be spoken words, written words, a drawing, a ring of a bell or a look on a face. Every message has these three parts: someone who sends, something that is sent, and someone who gets it.
+Let us start with something you do every day. When you wave to a friend, you send a message. It says 'hello'.
+
+Picture it. You are the sender. Your friend is the receiver. The wave is the message.
+
+A message can be spoken words, written words, a drawing, a ring of a bell or a look on a face. Every message has the same three parts: someone who sends, something that is sent, and someone who gets it.
+
+We will use these three words all through this lesson.
 - e.g. The school bell rings. The message is 'class is starting'.
 - e.g. A red traffic light. The message is 'stop'.
 - e.g. A friend frowns and turns away. The message may be 'I am upset'.
 - e.g. A person who cannot hear may send messages with hand signs. Indian Sign Language is a full language made of signs.
-### Messages reach you in person, on paper, by phone and on screens · *defined*
+### Ways a message travels · *defined*
+**In short:** Messages reach you in person, on paper, by phone and on screens.
+
 **Definition:** A message travels by voice and body, by paper, by phone or through a screen.
 
-Some messages come in person. Someone stands near you and speaks or signs. Some come on paper: a letter, a note in your bag, a poster on a wall. Some come by phone, as a call or as a text. Some come on a screen: a video, an advertisement, a chat in a game. A message in person lets you see the sender. The other three can come from someone you cannot see.
+Now that we know what a message is, let us ask how it reaches you.
+
+Some messages come in person. Someone stands near you and speaks or signs. Some come on paper: a letter, a note in your bag, a poster on a wall. Some come by phone, as a call or as a text. Some come on a screen: a video, an advertisement, a chat in a game.
+
+A message in person lets you see the sender. The other three can come from someone you cannot see. Remember this, because it matters later.
 - e.g. A postwoman or postman brings letters to your door. India has about one and a half lakh post offices.
 - e.g. A note from school in your diary is a message on paper.
 - e.g. A voice message on a grown-up's phone can be played again and again.
 - e.g. A box that pops up in a game and says 'Click here!' is a message too.
-### Other living beings send messages too · *defined*
+### Messages in nature · *defined*
+**In short:** Animals and plants send messages too.
+
 **Definition:** Animals and plants send messages with sounds, smells, colours and movements.
 
-People are not the only senders. A dog wags her tail or tucks her tail under. An ant lays a trail of smell, and her sisters follow it to food. A honeybee who has found flowers comes home and dances. Her dance tells the other bees which way to fly and how far. A plant whose leaves are being eaten gives off a smell that other plants nearby can sense.
+People are not the only senders. Look at the living beings around you.
+
+A dog wags her tail or tucks her tail under. An ant lays a trail of smell, and her sisters follow it to food. A honeybee who has found flowers comes home and dances. Her dance tells the other bees which way to fly and how far.
+
+A plant whose leaves are being eaten gives off a smell that other plants nearby can sense. So messages are part of all life, not only human life.
 - e.g. A crow who spots a cat calls loudly, and other crows come.
 - e.g. A cat with flat ears and a swishing tail is saying 'stay back'.
 - e.g. A ripe fruit turns from green to yellow or red. The colour tells birds the fruit is ready.
 - **Karl von Frisch, an Austrian scientist who studied honeybees in the 1940s:** He watched marked bees for years. He worked out that the direction of the dance shows the direction of the flowers, and the length of the dance shows the distance.
 - **Some scientists who study animal behaviour:** They say a bee's dance is a built-in action and not a message the bee means to send. Bees decide where to fly after watching a dance, so the dance does the work of a message either way.
-### A message can be true, a mistake, or false on purpose · *defined*
+### True, mistaken and false · *defined*
+**In short:** A message can be true, a mistake, or false on purpose.
+
 **Definition:** A true message matches what is real. A mistaken message is wrong by accident. A false message is made wrong on purpose, to trick someone.
 
-A friend says, 'School is closed tomorrow.' It may be true. Your friend may have heard wrongly, which is a mistake. Or someone may have said it as a trick. The words sound the same all three times. So you cannot tell by hearing them. Using a message to trick someone is called misusing it. Most messages you get are true and kind. A few are not.
+Now we know how messages travel. Next question: can we always believe one?
+
+A friend says, 'School is closed tomorrow.' It may be true. Your friend may have heard wrongly, which is a mistake. Or someone may have said it as a trick. The words sound the same all three times, so you cannot tell by hearing them.
+
+Using a message to trick someone is called misusing it. Most messages you get are true and kind. A few are not.
 - e.g. A note says 'Free sweets at the back gate.' You cannot know if it is true by reading it.
 - e.g. A caller says 'You have won a prize.' Real prizes do not ask you to come alone.
 - e.g. A friend passes on news they heard from another friend. Each time, a little may change by mistake.
 - **Tom Flower, a scientist who watched birds called fork-tailed drongos in the Kalahari Desert of Africa:** A drongo calls out a warning when a hawk comes, and other animals run and hide. Sometimes a drongo gives the warning call when there is no hawk. The others drop their food and run, and the drongo eats it. So false messages are found among other animals too.
 - **Thiruvalluvar, in the Thirukkural, verse 423:** This Tamil poet wrote that whatever you hear, and whoever says it, wisdom is to find out what is true in it.
-### A message can be kind or unkind · *defined*
+### Kind and unkind messages · *defined*
+**In short:** A message can be kind or unkind. An unkind message is never your fault.
+
 **Definition:** An unkind message is one made to hurt, tease or frighten the person who gets it.
 
-Words can feel like a hug or like a push. 'You draw well' feels good. 'Nobody likes you' hurts. An unkind message tells you about the sender's mood. It does not tell you the truth about you. If you get an unkind message, you did nothing wrong. Do not send one back. Show or tell a grown-up you trust. If you sent one, you can say sorry and make it right.
+A message can be wrong in another way. It can hurt.
+
+Words can feel like a hug or like a push. 'You draw well' feels good. 'Nobody likes you' hurts. An unkind message tells you about the sender's mood. It does not tell you the truth about you.
+
+If you get an unkind message, you did nothing wrong. Do not send one back. Show or tell a grown-up you trust. If you sent one, you can say sorry and make it right.
 - e.g. A note with a mean drawing of you is left on your desk. Keep the note and show a grown-up.
 - e.g. Someone in a game chat calls you a rude name. Stop playing and tell.
 - e.g. A friend says 'I will not be your friend unless you give me your eraser.' That is an unkind message too.
-### The name on a message does not prove who sent it · *defined*
-**Definition:** The sender chooses every part of a message, and the name is one of those parts. So anyone can put any name.
+### A trusted grown-up · *defined*
+**In short:** A trusted grown-up is a grown-up you choose, and you choose more than one.
 
-A note ends with 'From your teacher'. Did your teacher write it? The words cannot tell you. Anyone with a pencil can write those words. On the phone, a voice can say 'I am a friend of your teacher'. On a screen, a picture of a child may have been put there by a grown-up. So you check in another way. You ask a grown-up you trust, who can find out.
-- e.g. Write a note and sign it 'From the Moon'. The note now says the Moon wrote it.
-- e.g. A person at the gate says, 'Your grown-up sent me to fetch you.' You do not go. You check with a trusted grown-up first.
-- e.g. Some families choose a secret check-word. A person who was really sent would know the word.
-### Your body sends you a message too: the odd feeling · *defined*
-**Definition:** The odd feeling is your body's alarm: a tight tummy, a fast heart or a wish to move away.
-
-Sometimes a message makes your tummy feel tight. Your heart may beat faster. You may want to step back. This is your body's alarm. Your body noticed something before your thoughts did. The alarm is not always right. A kind new person can set it off. A tricky message can feel nice. So you do not have to work out what the feeling means. You only have to tell a grown-up you trust.
-- e.g. A message says 'Do not tell anyone.' Your tummy tightens. Tell.
-- e.g. A caller asks where you live. You feel unsure. Give the phone to a grown-up.
-- e.g. A message feels fine, but it asks you to go somewhere. Tell anyway.
-- **Scientists who study the body:** When something seems unsafe, the body gets ready to move. The heart speeds up and the tummy slows down. This happens in less than a second, before a person has thought it through.
-- **Scientists who study how people decide:** They find that quick feelings are sometimes wrong. A feeling is a good reason to stop and ask, and a poor way to decide alone. That is why this lesson pairs the feeling with telling.
-### Three kinds of message always get told: go somewhere, keep a secret, give something · *defined*
-**Definition:** If a message asks you to go somewhere, to keep a secret or to give something, you stop. Then you tell a trusted grown-up before you do anything.
-
-You do not have to decide if a message is true. Use this rule. Does the message ask you to go somewhere? Does it ask you to keep a secret from your grown-ups? Does it ask you to give something, such as a photo, your address, a number from a phone or a thing from home? If the answer is yes to any one, stop. Do not answer. Tell a grown-up you trust. You never go anywhere because of a message alone.
-- e.g. 'Come to the park gate after school.' That is go somewhere. Tell first.
-- e.g. 'This is our secret.' That is keep a secret. Tell.
-- e.g. 'Tell me the code that just came on the phone.' That is give something. Hand the phone to a grown-up.
-- e.g. The rule is the same if the message comes from someone you know.
-### A surprise is told soon. A secret that feels odd is told now · *defined*
-**Definition:** A surprise is something happy that everyone will know soon. An unsafe secret is one you are told never to tell, or one that gives you the odd feeling.
-
-A birthday present is a surprise. It is kept for a few days. Then everyone finds out and is glad. An unsafe secret is different. Someone says 'never tell anyone'. Or the secret makes your tummy tight. That kind is always told to a grown-up you trust. This is true if you promised not to tell. It is true if the person said you would be in trouble. You will not be in trouble for telling.
-- e.g. You helped make a card for a friend. You keep it quiet until tomorrow. That is a surprise.
-- e.g. Someone gives you a sweet and says 'Do not tell that I talked to you.' That is an unsafe secret. Tell.
-- e.g. A message says 'Delete this after reading.' Show it to a grown-up before anything else.
-### A trusted grown-up is any grown-up you trust, and you choose more than one · *defined*
 **Definition:** A trusted grown-up is a grown-up who listens to you, keeps you safe and never asks you to keep secrets from others who care for you.
 
-A trusted grown-up may live with you. They may be a teacher, a neighbour, a school helper or a friend's parent. You choose. Hold up one hand. Choose one grown-up for each finger. Try to pick some at home, some at school and some near where you live. Then if one is away or busy, you have others. Tell them they are on your hand. If five is hard to find, two or three is a good start. You can add more later.
+We have said 'tell a grown-up you trust' again and again. Who is that?
+
+A trusted grown-up may live with you. They may be a teacher, a neighbour, a school helper or a friend's parent. You choose.
+
+Hold up one hand. Choose one grown-up for each finger. Try to pick some at home, some at school and some near where you live. Then if one is away or busy, you have others. Tell them they are on your hand.
+
+If five is hard to find, two or three is a good start. You can add more later.
 - e.g. A trusted grown-up listens right to the end.
 - e.g. A trusted grown-up says 'Thank you for telling me.'
 - e.g. A trusted grown-up does not say 'Keep this from the others.'
-### Keep telling until someone helps, and you are never to blame · *defined*
-**Definition:** If the first grown-up does not listen or does not believe you, you tell the next one, and the next, until one helps.
+### Advertisements · *defined*
+**In short:** An advertisement is a message from someone who wants you to buy.
 
-Grown-ups are sometimes busy. Sometimes they do not understand the first time. That does not mean you were wrong to tell. Go to the next grown-up on your hand. Say it again. Keep going until someone helps. Telling about an odd message is not telling tales. And hear this clearly. If you answered a message, clicked on it or believed it, you did nothing bad. The person who misused the message did. You can still tell, even days later.
-- e.g. 'I am cooking, tell me later.' You tell another grown-up now, and this one again later.
-- e.g. 'I am sure it is nothing.' You may still tell someone else.
-- e.g. You already replied to the message. Tell anyway. A grown-up will know what to do.
-### 112 is the number to call when someone is in danger · *defined*
-**Definition:** 112 is India's emergency number. A call to 112 is free from any phone and reaches people whose job is to help.
-
-Most of the time you tell a trusted grown-up. But what if someone is in danger right now, and no trusted grown-up is near? Then you call 112. It works from any phone, and the call costs nothing. Say your name. Say where you are. Say what is wrong. Stay on the phone. There is also Childline, 1098. It is a free number for any child who needs help, at any time of day or night. These numbers are for real need, not for play.
-- e.g. Practise saying the three things: 'My name is … I am at … This is what is wrong …'
-- e.g. Learn the name of your street and one thing near your home, such as a temple, a shop or a bus stop.
-- e.g. Write 112 and 1098 on a card and keep it where everyone at home can see it.
-### An advertisement is a message from someone who wants you to buy · *defined*
 **Definition:** An advertisement is a message made by a seller to make people want a thing.
 
-Not every tricky message comes from a stranger. Some come from sellers. An advertisement shows a toy looking bigger and brighter than it is. A game says 'Click to win a prize!' The sender wants you to click, to buy or to keep watching. That does not make the message false. It means the sender chose only the good parts to show. Ask a grown-up before you click on anything that pops up.
+Not every tricky message comes from a stranger. Some come from sellers.
+
+Picture a packet with a huge, juicy fruit on it. Inside is a small sweet. An advertisement shows a toy looking bigger and brighter than it is. A game says 'Click to win a prize!' The sender wants you to click, to buy or to keep watching.
+
+That does not make the message false. It means the sender chose only the good parts to show. Ask a grown-up before you click on anything that pops up.
 - e.g. A packet shows a huge, juicy fruit. Inside is a small sweet with fruit flavour.
 - e.g. A video stops and a box says 'Tap here for free coins.'
 - e.g. A poster says 'Best school bag in the world.' Who decided that?
 - **Companies that make advertisements for toys and snacks:** They say advertisements tell people about useful things, and that buyers know a seller is speaking.
 - **Researchers who study children and screens:** They find that young children often cannot tell an advertisement from a programme. Some countries limit advertisements aimed at children for this reason.
-### People invented seals, signatures and passwords to show who really sent a message · *defined*
+### The name on a message · *defined*
+**In short:** The name on a message does not prove who sent it.
+
+**Definition:** The sender chooses every part of a message, and the name is one of those parts. So anyone can put any name.
+
+Messages often carry a name. Can we trust it?
+
+A note ends with 'From your teacher'. Did your teacher write it? The words cannot tell you. Anyone with a pencil can write those words. On the phone, a voice can say 'I am a friend of your teacher'. On a screen, a picture of a child may have been put there by a grown-up.
+
+So you check in another way. You ask a grown-up you trust, who can find out.
+- e.g. Write a note and sign it 'From the Moon'. The note now says the Moon wrote it.
+- e.g. A person at the gate says, 'Your grown-up sent me to fetch you.' You do not go. You check with a trusted grown-up first.
+- e.g. Some families choose a secret check-word. A person who was really sent would know the word.
+### Seals, signatures and passwords · *defined*
+**In short:** People invented seals, signatures and passwords to show who really sent a message.
+
 **Definition:** A seal, a signature and a password are marks or secrets that are hard for anyone but the true sender to make.
 
-The problem of the false name is very old. So people invented ways to check. About 4,500 years ago, people in the Harappan cities carved small stone seals. Pressed into wet clay, a seal left a picture that marked whose goods these were. Later, people signed their names in their own handwriting. Today a phone or a bank uses a password, which is a secret word or number. Each of these can still be copied or stolen. So checking with a trusted person still matters.
+The problem of the false name is very old, so people invented ways to check.
+
+About 4,500 years ago, people in the Harappan cities carved small stone seals. Pressed into wet clay, a seal left a picture that marked whose goods these were. Later, people signed their names in their own handwriting.
+
+Today a phone or a bank uses a password, which is a secret word or number. Each of these can still be copied or stolen. So checking with a trusted person still matters.
 - e.g. At Lothal in Gujarat, diggers found lumps of clay with seal prints that had once been pressed onto bundles of goods.
 - e.g. A postmark is an ink stamp that shows where and when a letter was posted.
 - e.g. A password works only while it stays secret. That is why you never tell one to a caller.
 - **Archaeologists who study the Harappan seals:** Most think the seals marked ownership and trade goods. Nobody can yet read the signs carved on them, so nobody is sure what they say.
+### The odd feeling · *defined*
+**In short:** Your body sends you a message too: the odd feeling.
+
+**Definition:** The odd feeling is your body's alarm: a tight tummy, a fast heart or a wish to move away.
+
+Checking names helps. But your body can help too.
+
+Sometimes a message makes your tummy feel tight. Your heart may beat faster. You may want to step back. This is your body's alarm. Your body noticed something before your thoughts did.
+
+The alarm is not always right. A kind new person can set it off. A tricky message can feel nice. So you do not have to work out what the feeling means. You only have to tell a grown-up you trust.
+- e.g. A message says 'Do not tell anyone.' Your tummy tightens. Tell.
+- e.g. A caller asks where you live. You feel unsure. Give the phone to a grown-up.
+- e.g. A message feels fine, but it asks you to go somewhere. Tell anyway.
+- **Scientists who study the body:** When something seems unsafe, the body gets ready to move. The heart speeds up and the tummy slows down. This happens in less than a second, before a person has thought it through.
+- **Scientists who study how people decide:** They find that quick feelings are sometimes wrong. A feeling is a good reason to stop and ask, and a poor way to decide alone. That is why this lesson pairs the feeling with telling.
+### The tell rule · *defined*
+**In short:** A message that asks for a trip, a secret or a gift gets told to a grown-up first.
+
+**Definition:** If a message asks you to go somewhere, to keep a secret or to give something, you stop. Then you tell a trusted grown-up before you do anything.
+
+Now we put it together into one rule you can use every time.
+
+You do not have to decide if a message is true. Ask three questions. Does the message ask you to go somewhere? Does it ask you to keep a secret from your grown-ups? Does it ask you to give something, such as a photo, your address, a number from a phone or a thing from home?
+
+If the answer is yes to any one, stop. Do not answer. Tell a grown-up you trust. You never go anywhere because of a message alone.
+- e.g. 'Come to the park gate after school.' That is go somewhere. Tell first.
+- e.g. 'This is our secret.' That is keep a secret. Tell.
+- e.g. 'Tell me the code that just came on the phone.' That is give something. Hand the phone to a grown-up.
+- e.g. The rule is the same if the message comes from someone you know.
+### Surprise or secret · *defined*
+**In short:** A surprise is told soon. A secret that feels odd is told now.
+
+**Definition:** A surprise is something happy that everyone will know soon. An unsafe secret is one you are told never to tell, or one that gives you the odd feeling.
+
+The tell rule mentions secrets. But some secrets are happy ones. How do we tell them apart?
+
+A birthday present is a surprise. It is kept for a few days. Then everyone finds out and is glad.
+
+An unsafe secret is different. Someone says 'never tell anyone'. Or the secret makes your tummy tight. That kind is always told to a grown-up you trust. This is true if you promised not to tell. It is true if the person said you would be in trouble. You will not be in trouble for telling.
+- e.g. You helped make a card for a friend. You keep it quiet until tomorrow. That is a surprise.
+- e.g. Someone gives you a sweet and says 'Do not tell that I talked to you.' That is an unsafe secret. Tell.
+- e.g. A message says 'Delete this after reading.' Show it to a grown-up before anything else.
+### Keep telling · *defined*
+**In short:** Keep telling until someone helps. You are never to blame.
+
+**Definition:** If the first grown-up does not listen or does not believe you, you tell the next one, and the next, until one helps.
+
+What if the first grown-up does not listen?
+
+Grown-ups are sometimes busy. Sometimes they do not understand the first time. That does not mean you were wrong to tell. Go to the next grown-up on your hand. Say it again. Keep going until someone helps. Telling about an odd message is not telling tales.
+
+And hear this clearly. If you answered a message, clicked on it or believed it, you did nothing bad. The person who misused the message did. You can still tell, even days later.
+- e.g. 'I am cooking, tell me later.' You tell another grown-up now, and this one again later.
+- e.g. 'I am sure it is nothing.' You may still tell someone else.
+- e.g. You already replied to the message. Tell anyway. A grown-up will know what to do.
+### 112 and Childline · *defined*
+**In short:** 112 is the number to call when someone is in danger.
+
+**Definition:** 112 is India's emergency number. A call to 112 is free from any phone and reaches people whose job is to help.
+
+Most of the time you tell a trusted grown-up. But what if someone is in danger right now, and no trusted grown-up is near?
+
+Then you call 112. It works from any phone, and the call costs nothing. Say your name. Say where you are. Say what is wrong. Stay on the phone.
+
+There is also Childline, 1098. It is a free number for any child who needs help, at any time of day or night. These numbers are for real need, not for play.
+- e.g. Practise saying the three things: 'My name is … I am at … This is what is wrong …'
+- e.g. Learn the name of your street and one thing near your home, such as a temple, a shop or a bus stop.
+- e.g. Write 112 and 1098 on a card and keep it where everyone at home can see it.
 
 ## Mostly agreed
 - People, grown-ups included, are poor at spotting a false statement by watching or listening. *How we know:* In 2006 Charles Bond and Bella DePaulo put together the results of about two hundred studies in which people judged if a speaker was lying. People were right about 54 times out of 100. Guessing by tossing a coin gives 50 out of 100.

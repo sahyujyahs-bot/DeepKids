@@ -63,55 +63,128 @@
 - **Prana**: Prana is a Sanskrit word for breath and also for the life in a living being. *e.g.* In India, thinkers used one word, prana, for breath and for life.
 
 ## Explanations
-### Breathing is air going into you and coming out of you · *defined*
+### Breathing · *defined*
+**In short:** Breathing is air going in and coming out.
+
 **Definition:** Breathing is taking air into the lungs and pushing it out again.
 
-Air is all around you, though you cannot see it. When you breathe in, air goes through your nose, down a tube in your throat, and into your lungs. Your lungs are two soft bags inside your chest. They fill up like slow balloons, so your chest and tummy get bigger. When you breathe out, the air leaves and your chest gets smaller again. In and out together make one breath.
+This lesson is about breath and stretch, so we begin with breath itself.
+
+Air is all around you, though you cannot see it. Put your hand on your tummy and breathe slowly. You feel your chest and tummy grow bigger and then smaller.
+
+Here is what happens. The air goes through your nose, down a tube in your throat, and into your lungs. Your lungs are two soft bags inside your chest. They fill up like slow balloons. When you breathe out, the air leaves and your chest gets smaller again.
+
+In and out together make one breath. Every card after this one builds on it.
 - e.g. Hold your palm near your nose. You feel warm air touch your hand each time you breathe out.
 - e.g. Breathe out on a steel plate or a mirror. A patch of mist shows the air that came out of you.
 - e.g. Lie down with a paper boat on your tummy. The boat rides up when you breathe in and down when you breathe out.
-### You take about 20 breaths every minute, which adds up to over 20,000 every day · *defined*
+### Breaths in a minute · *defined*
+**In short:** You take about 20 breaths every minute, over 20,000 every day.
+
 **Definition:** A child of six at rest takes about 20 breaths each minute. A grown-up at rest takes about 12 to 20.
 
-Ask a grown-up to time one minute while you sit still. Count each time your tummy rises. Most six-year-olds count about 20. Now think of a whole day. Twenty breaths a minute comes to more than 20,000 breaths between one morning and the next. You did not plan even one of them. Smaller bodies breathe faster. A new baby takes about 40 breaths a minute, and a grown-up takes fewer than you.
+Now that we know what one breath is, let us count them.
+
+Ask a grown-up to time one minute while you sit still. Count each time your tummy rises. Most six-year-olds count about 20.
+
+Now think of a whole day. Twenty breaths a minute comes to more than 20,000 breaths between one morning and the next. You did not plan even one of them.
+
+Smaller bodies breathe faster. A new baby takes about 40 breaths a minute, and a grown-up takes fewer than you. Counting like this is how a doctor checks that your breathing is well.
 - e.g. A sleeping baby's tummy goes up and down about twice as fast as yours.
 - e.g. A resting dog takes about 15 to 30 breaths a minute, close to your own count.
 - e.g. A mouse takes more than 100 breaths a minute. An elephant at rest takes about 4 to 12.
-### Your body breathes by itself, and you can also breathe on purpose · *defined*
+### Automatic and chosen breath · *defined*
+**In short:** Your body breathes by itself, and you can also breathe on purpose.
+
 **Definition:** Breathing is automatic, which means it happens without your choosing. It can also be done by choice for a short time.
 
-You breathe when you sleep. You breathe when you forget all about it. A small part at the bottom of your brain sends the signal for every breath. But you can also step in. You can breathe fast, breathe slowly, or hold your breath. Try to do that with your heartbeat. You cannot tell your heart to stop for a moment. Breath is one of the few things inside you that works both ways. And when you hold your breath too long, your body takes over again.
+We just counted breaths you never planned. So who is doing the breathing?
+
+You breathe when you sleep. You breathe when you forget all about it. A small part at the bottom of your brain sends the signal for every breath. That is what automatic means.
+
+But you can also step in. You can breathe fast, breathe slowly, or hold your breath. Try to do that with your heartbeat. You cannot tell your heart to stop for a moment.
+
+Breath is one of the few things inside you that works both ways. When you hold your breath too long, your body takes over again.
 - e.g. Hold your breath and count. After some seconds the wish to breathe grows too strong to refuse.
 - e.g. You blink without thinking, and you can also blink on purpose. Blinking works both ways too.
 - e.g. A singer in a Carnatic concert plans every breath for a long line of song. The same singer does not plan a single breath while asleep.
 - **Doctors who study breathing:** A group of nerve cells low in the brain keeps the rhythm of breathing going. Other parts of the brain, the ones you use for choosing, can change the rhythm for a while. So two parts of you share one job.
 - **Yoga teachers, following Patanjali's Yoga Sutras, written about 2,000 years ago:** Breath is the one thing inside the body that a person can easily reach by choice. So yoga uses the breath as a way to reach what cannot be reached directly, such as a restless mind.
 - **Scientists who study dolphins and whales:** A dolphin lives in water and must come up to breathe air. Many scientists think dolphins choose every breath. Dolphins rest one half of the brain at a time, and this may be why.
-### A flat muscle under your lungs does most of the work of breathing · *defined*
+### The diaphragm · *defined*
+**In short:** A flat muscle under your lungs does most of the work of breathing.
+
 **Definition:** The diaphragm is a flat muscle that lies under the lungs. When it moves down, air is drawn into the lungs.
 
-A muscle is a part of the body that can pull. Under your lungs lies a flat muscle shaped like an upturned bowl. Its name is the diaphragm, said 'dye-a-fram'. When the diaphragm pulls down, your lungs get more room and air comes in. Your tummy gets pushed out of the way, so it rises. When the diaphragm lets go, it goes back up and the air leaves. That is why your tummy moves when you breathe, though no air goes into your tummy.
+We know breath goes in and out. Now let us ask what pulls it in.
+
+Put a hand on your tummy and breathe in. Your tummy rises, though no air goes into your tummy. Something under your lungs is moving.
+
+A muscle is a part of the body that can pull. Under your lungs lies a flat muscle shaped like an upturned bowl. Its name is the diaphragm, said 'dye-a-fram'.
+
+When the diaphragm pulls down, your lungs get more room and air comes in. Your tummy is pushed out of the way, so it rises. When the diaphragm lets go, it goes back up and the air leaves.
 - e.g. A hiccup is the diaphragm pulling down suddenly when you did not ask.
 - e.g. Babies breathe mostly with the tummy. Watch a sleeping baby and you see the tummy rise, not the chest.
 - e.g. After running, the muscles between your ribs and in your neck help too, so your chest and shoulders lift.
-### Your nose warms, wets and cleans the air before it reaches your lungs · *defined*
+### The nose as a filter · *defined*
+**In short:** Your nose warms, wets and cleans the air before it reaches your lungs.
+
 **Definition:** The nose is the body's air filter. Hairs and a sticky wet lining catch dust, and the air is warmed and dampened on the way in.
 
-The inside of your nose is wet and warm. Small hairs stand near the opening. Further in, a sticky wet layer called mucus coats the walls. Dust and smoke stick to the hairs and the mucus. Cold air warms up as it passes, and dry air picks up water. So the air that reaches your lungs is cleaner, warmer and wetter than the air outside. Your mouth can also take in air, and that helps when you run hard. But the mouth does not clean the air as well.
+The diaphragm pulls air in. But which way does the air come, and what does it carry?
+
+Blow your nose after a dusty bus ride. The tissue turns grey. That dust was caught on the way in.
+
+The inside of your nose is wet and warm. Small hairs stand near the opening. Further in, a sticky wet layer called mucus coats the walls. Dust and smoke stick to the hairs and the mucus.
+
+Cold air warms up as it passes, and dry air picks up water. So the air that reaches your lungs is cleaner, warmer and wetter than the air outside. Your mouth can also take in air, and that helps when you run hard. But the mouth does not clean the air as well.
 - e.g. After a dusty bus ride, the inside of your nose is grey when you blow it. That dust did not reach your lungs.
 - e.g. On a cold morning in Shimla or Ooty, the air feels sharp in your nose and softer in your chest.
 - e.g. A camel can close the nostrils to keep desert sand out.
-### Your heart beats a little faster as you breathe in, and a little slower as you breathe out · *defined*
+### Oxygen and plants · *defined*
+**In short:** The air you breathe out is used by plants, and the air you breathe in was made by them.
+
+**Definition:** Animals take a gas called oxygen from the air and give out a gas called carbon dioxide. Plants and tiny green beings in the sea take in carbon dioxide and give out oxygen.
+
+We have followed the air into the lungs. Now let us ask what the body takes from it.
+
+Air is a mix of gases you cannot see. One of them is called oxygen. Your body takes some oxygen from every in-breath. It uses the oxygen to get energy out of your food.
+
+Your out-breath carries a waste gas called carbon dioxide. Here is the surprise. The tulsi on the balcony and the neem by the road take in that carbon dioxide. They use it, with sunlight and water, to build their bodies. And they give out oxygen.
+
+About half the oxygen in the air comes from tiny green beings floating in the sea.
+- e.g. The air in your lungs now was in the room a moment ago, and will be outside the window soon.
+- e.g. A fish breathes the oxygen that is mixed into water, using gills. An earthworm breathes through their damp skin.
+- e.g. A leaf breathes through thousands of tiny openings, mostly on the underside, too small to see.
+- **Scientists, since Joseph Priestley's test of 1771:** Priestley found that a mouse in a sealed jar soon grew weak. A sprig of mint in the jar kept the air fit for the mouse. Later scientists named the gases and showed how animals and plants pass them back and forth.
+- **Thich Nhat Hanh, a Buddhist teacher from Vietnam, in his talks on 'interbeing':** When you breathe, the tree is in you and you are in the tree. He asked people to notice that no clear edge can be found where the breather ends and the air begins.
+### Breath and heartbeat · *defined*
+**In short:** Your heart beats a little faster as you breathe in, and slower as you breathe out.
+
 **Definition:** In a healthy body the heartbeat speeds up slightly during each in-breath and slows slightly during each out-breath.
 
-Your heart is a muscle in your chest that pushes blood round your body. You can feel each push as a tap on your wrist or neck. This tap is called your pulse. Now breathe in slowly for four counts and out slowly for six. A grown-up who feels your pulse can notice a change. The taps come a little closer together on the in-breath. They spread out on the out-breath. This happens in every healthy child, and it is stronger in children than in grown-ups. So a long, slow out-breath gives the heart a small rest.
+Breath brings oxygen to the body. Let us see how it is tied to the heart.
+
+Your heart is a muscle in your chest that pushes blood round your body. You can feel each push as a tap on your wrist or neck. This tap is called your pulse.
+
+Now breathe in slowly for four counts and out slowly for six. A grown-up who feels your pulse can notice a change. The taps come a little closer together on the in-breath. They spread out on the out-breath.
+
+This happens in every healthy child, and it is stronger in children than in grown-ups. So a long, slow out-breath gives the heart a small rest.
 - e.g. The German doctor Carl Ludwig first recorded this in 1847, in a dog whose pulse he traced on paper.
 - e.g. Dogs and horses show the same pattern, often more strongly than people do.
 - e.g. A sigh is one long out-breath. Many people sigh without planning to after something hard is over.
-### Slow breathing often makes people feel calmer, and scientists are still working out why · *debated*
+### Slow breathing and calm · *debated*
+**In short:** Slow breathing often makes people feel calmer, and nobody is sure why.
+
 **Definition:** Many studies find that breathing slowly, about six breaths a minute for a grown-up, leaves people feeling calmer. The reason is not settled.
 
-Try five slow breaths when you feel cross or jumpy. Breathe out as if you are cooling hot kanji on a spoon. Many people feel quieter afterwards. Their heartbeat is a little slower and their shoulders drop. Tests on thousands of people have found the same. But why does it work? Scientists have several ideas and they do not agree. It also does not work for everyone, every time. That is worth knowing, so you do not feel you have done it wrong.
+A slow out-breath eases the heart. So what does slow breathing do for how we feel?
+
+Try five slow breaths when you feel cross or jumpy. Breathe out as if you are cooling hot kanji on a spoon. Many people feel quieter afterwards. Their heartbeat is a little slower and their shoulders drop.
+
+Tests on thousands of people have found the same. But why does it work? Scientists have several ideas and they do not agree.
+
+It also does not work for everyone, every time. That is worth knowing, so you do not feel you have done it wrong.
 - e.g. A review of many studies in 2018 was led by Andrea Zaccaro in Italy. It found that slow breathing went with feeling at ease, and also with feeling alert.
 - e.g. Freedivers breathe slowly and stay quiet before they go under, because a calm body uses up its air more slowly. The clam divers of Vembanad lake in Kerala also work on one held breath.
 - **Patanjali, Yoga Sutras 1.34, about 2,000 years ago:** The mind becomes steady by breathing out fully and holding the breath gently. Patanjali lists this as one of several ways to calm the mind, and does not say it is the only one.
@@ -119,107 +192,184 @@ Try five slow breaths when you feel cross or jumpy. Breathe out as if you are co
 - **Kevin Yackle, Mark Krasnow and their team in California, in 2017:** In mice they found a small group of nerve cells inside the breathing centre of the brain. These cells pass news of the breathing rhythm to the part of the brain that makes a mouse alert. Slow breath, less alarm. This was shown in mice, and people have not been tested in the same way.
 - **Doctors who study the vagus nerve:** A long nerve called the vagus runs from the brain to the heart, lungs and stomach. A long out-breath makes this nerve slow the heart. A slower heart may then tell the brain that all is well.
 - **Psychologists who study attention:** Counting breaths gives the mind one small job. While it does that job, it stops going over the thing that upset it. On this view any quiet task that holds your attention could help, and breath is simply always at hand.
-### A stretch gently pulls a muscle longer for a little while · *defined*
+### Stretching · *defined*
+**In short:** A stretch gently pulls a muscle longer for a little while.
+
 **Definition:** To stretch is to move a part of the body so that a muscle is pulled gently towards its full length and held there.
 
-Muscles are the parts that move you. Each muscle is tied to bones at both ends. When a muscle pulls, it gets shorter and fatter, and a bone moves. Bend your arm and feel the bump above your elbow. That muscle has got shorter. Now reach your arm straight up as high as you can. The muscles along your side are pulled long. That is a stretch. A muscle that has sat short for a long time feels tight, and a stretch feels good to it.
+We have looked at breath. Now we turn to the other half of this lesson, the stretch.
+
+Muscles are the parts that move you. Each muscle is tied to bones at both ends. When a muscle pulls, it gets shorter and fatter, and a bone moves. Bend your arm and feel the bump above your elbow. That muscle has got shorter.
+
+Now reach your arm straight up as high as you can. The muscles along your side are pulled long. That is a stretch.
+
+A muscle that has sat short for a long time feels tight, and a stretch feels good to it.
 - e.g. After a long car ride your legs feel stiff, and you want to stretch them the moment you get out.
 - e.g. Reach both arms up after waking and you feel a pull from your hips to your fingertips.
 - e.g. Sit with your legs straight and reach for your toes. The pull is at the back of your legs.
-### Sensors inside your muscles tell you where your body is, even with your eyes shut · *defined*
+### Body sensors · *defined*
+**In short:** Sensors inside your muscles tell you where your body is, even with your eyes shut.
+
 **Definition:** Muscles and joints hold tiny sensors that report how long each muscle is and how hard it is pulling. This sense of body position is called proprioception.
 
-Close your eyes and touch your nose with one finger. You found it without looking. How? Inside every muscle are tiny sensors that feel how long the muscle is. More sensors sit where the muscle joins the bone. They send messages to your brain all day. So you know where your arms and legs are without seeing them. When you stretch, these sensors send the feeling of pull. Your body has thousands of kinds of sensors, far more than the five that people usually count.
+When you stretch, you feel the pull. How does your body know?
+
+Close your eyes and touch your nose with one finger. You found it without looking.
+
+Inside every muscle are tiny sensors that feel how long the muscle is. More sensors sit where the muscle joins the bone. They send messages to your brain all day. So you know where your arms and legs are without seeing them.
+
+When you stretch, these sensors send the feeling of pull. Your body has thousands of kinds of sensors, far more than the five that people usually count.
 - e.g. You can clap your hands behind your back, though you cannot see them there.
 - e.g. Stand on one leg with your eyes shut. It is harder, because your eyes were helping your muscle sensors.
 - e.g. A cat walking along a wall places the back paws exactly where the front paws stepped, without looking back.
 - **Charles Sherrington, an English scientist, in 1906:** He gave this sense the name proprioception, which means 'feeling one's own self'. He showed that the body senses itself as well as the outside world.
 - **Yoga and kalaripayattu teachers:** Kalaripayattu is a fighting art from Kerala. Its teachers, like yoga teachers, train students to notice exactly where each limb is. They treat this noticing as a skill that grows with practice, like reading.
-### A good stretch feels like a gentle pull, and pain means stop · *defined*
+### Stretching safely · *defined*
+**In short:** A good stretch is a gentle pull. Pain means stop.
+
 **Definition:** A safe stretch is slow, is held without bouncing, and gives a mild pull. Sharp pain is the body's signal to ease off.
 
-Reach slowly until you feel a gentle pull. Stop there. Keep breathing. Stay for about three slow breaths, and then come back slowly. If you feel a sharp pain, a burning or a pinch, you have gone too far. Come back a little. Pain is a message from your body, and it is worth listening to. Warm muscles stretch more easily than cold ones. So walk about or play for a few minutes before you stretch.
+Now that we know the sensors report the pull, we can use them to stretch well.
+
+Reach slowly until you feel a gentle pull. Stop there. Keep breathing. Stay for about three slow breaths, and then come back slowly.
+
+If you feel a sharp pain, a burning or a pinch, you have gone too far. Come back a little. Pain is a message from your body, and it is worth listening to.
+
+Warm muscles stretch more easily than cold ones. So walk about or play for a few minutes before you stretch.
 - e.g. A stretch done after playing reaches further than the same stretch done just after waking.
 - e.g. Bouncing in a stretch makes the muscle sensors tighten the muscle again. So bouncing does not help you reach further, and it can hurt.
 - e.g. Each body is different. One child folds flat over her legs, another reaches his knees, and both are stretching well.
 - **Patanjali, Yoga Sutras 2.46, about 2,000 years ago:** A posture should be steady and comfortable. Patanjali gives no list of difficult shapes. On his view, a pose that hurts or wobbles is not yet a pose.
 - **Doctors who treat sports injuries:** A muscle pulled too hard or too fast can tear. They advise slow stretches held for about 15 to 30 seconds for grown-ups, and less for young children, who are usually bendy already.
-### If you stretch every day you can reach further, and scientists argue about why · *debated*
+### Stretching every day · *debated*
+**In short:** Stretch every day and you reach further. Scientists argue about why.
+
 **Definition:** Regular stretching increases how far a person can reach. Whether the muscle becomes longer, or the person simply gets used to the feeling, is not settled.
 
-Touch your toes every day for three weeks and you will reach further. Almost everyone does. For a long time people thought the reason was plain: the muscle had grown longer. Then scientists measured the muscle itself, and many found something odd. The muscle was about as stiff as before. What had changed was the point where the person said 'enough'. So is your muscle longer, or are you braver about the pull? Both ideas have evidence.
+One safe stretch is simple. What happens if you do it day after day?
+
+Touch your toes every day for three weeks and you will reach further. Almost everyone does.
+
+For a long time people thought the reason was plain: the muscle had grown longer. Then scientists measured the muscle itself, and many found something odd. The muscle was about as stiff as before. What had changed was the point where the person said 'enough'.
+
+So is your muscle longer, or are you braver about the pull? Both ideas have evidence.
 - e.g. In your own test with a ruler, you may reach a few centimetres further after three gentle stretches. Ten minutes is too short for a muscle to grow.
 - e.g. Dancers and gymnasts who train for years do show longer muscle fibres in some studies.
 - **Cynthia Weppler and Peter Magnusson, in a review of 2010:** In studies lasting a few weeks, the muscle pulls back just as hard as before. People reach further because they can bear a stronger feeling of stretch. The change is in the sensing, and not in the length.
 - **Scientists who study long training, such as Anthony Blazevich in Australia:** Over many months of hard stretching, pictures taken with sound waves show the muscle fibres getting longer. So the muscle does change, but slowly, and only with a lot of stretching.
 - **Yoga teachers:** Reaching further is not the aim. The aim is to be steady, to breathe easily and to notice the body. On this view the question of length misses the point of the practice.
-### Dogs, cats and many other animals stretch after resting, and nobody taught them · *defined*
+### Animal stretches · *defined*
+**In short:** Dogs, cats and many other animals stretch after resting, and nobody taught them.
+
 **Definition:** Many animals with backbones stretch and yawn after sleep or long stillness. Scientists call this waking stretch pandiculation.
 
-Watch a street dog wake up. The front legs go forward, the chest goes down, and the back makes a long slope. A cat arches up like a bridge. A hen stretches one wing and one leg on the same side. A baby stretches before birth, inside the mother. Nobody taught any of them. Animals, including us, are born knowing how to stretch. After long stillness, muscles sit short and blood moves slowly. The stretch wakes the muscle sensors and gets everything ready to move.
+People are not the only ones who stretch. Look at other animals.
+
+Watch a street dog wake up. The front legs go forward, the chest goes down, and the back makes a long slope. A cat arches up like a bridge. A hen stretches one wing and one leg on the same side.
+
+A baby stretches before birth, inside the mother. Nobody taught any of them. Animals, including us, are born knowing how to stretch.
+
+After long stillness, muscles sit short and blood moves slowly. The stretch wakes the muscle sensors and gets everything ready to move.
 - e.g. The yoga pose called 'the dog facing down' has the same shape as a dog's waking stretch.
 - e.g. A crow on a wire stretches one wing down past the foot, and then the other.
 - e.g. You often stretch your arms without planning to when you wake up or stand up from a long sit.
 - **Scientists who study animal behaviour:** The waking stretch is built in. It resets the muscles after rest so the animal is ready to run or climb at once. An animal who wakes up stiff may be caught.
 - **The makers of yoga postures, as recorded in the Gheranda Samhita, a yoga book of about 1700 CE:** This book describes 32 postures and names many after other beings: the cobra, the tree, the peacock, the frog, the camel, the lion, the fish. The names record whom people watched and learned from.
-### Why do we yawn? Nobody is sure · *debated*
+### Yawning · *debated*
+**In short:** Why do we yawn? Nobody is sure.
+
 **Definition:** A yawn is a long, deep in-breath with the mouth wide open, followed by a shorter out-breath. Its purpose is not known.
 
-A yawn stretches the jaw, the face and the chest. People long believed that we yawn to pull in more air when the body runs short. It sounds right. But in 1987 the American scientist Robert Provine tested it. He gave people air with extra oxygen, the part of air our bodies use. They yawned just as often. So that idea did not pass the test. Scientists have other ideas now, and none is agreed. Yawns also spread. Seeing a yawn, or even reading about one, can make you yawn.
+A waking stretch often comes with a yawn, so let us look at yawning.
+
+A yawn stretches the jaw, the face and the chest. People long believed that we yawn to pull in more air when the body runs short. It sounds right.
+
+But in 1987 the American scientist Robert Provine tested it. He gave people air with extra oxygen. They yawned just as often. So that idea did not pass the test.
+
+Scientists have other ideas now, and none is agreed. Yawns also spread. Seeing a yawn, or even reading about one, can make you yawn.
 - e.g. Fish, snakes, birds, dogs and people all yawn.
 - e.g. Dogs sometimes yawn after a person they know yawns. Ramiro Joly-Mascheroni and his team in London showed this in 2008.
 - e.g. You may have yawned while this card was read to you.
 - **Andrew Gallup, an American scientist, since 2007:** A yawn cools the brain. The big in-breath and the stretched jaw bring cooler blood to the head. People yawn less with a cold pack held to the forehead, and animals with bigger brains yawn for longer.
 - **Scientists who see the yawn as a wake-up stretch:** A yawn is a stretch for the face and chest. It comes when the body is changing from rest to action or from action to rest, and it helps the change along.
 - **Scientists who study animals living in groups:** A yawn that spreads puts a whole group into the same mood at the same time, sleepy together or alert together. That may be why yawns pass most easily between friends and family.
-### Yoga began in India, and its poses are named after trees, animals and mountains · *defined*
+### Yoga · *defined*
+**In short:** Yoga began in India, and its poses are named after trees, animals and mountains.
+
 **Definition:** Yoga is a practice from India that joins steady postures, called asanas, with attention to the breath and the mind.
 
-In yoga you hold your body in a shape, breathe quietly and pay attention. Each shape is called an asana. Stand on one leg with your hands joined above your head, and you are a tree: Vrikshasana. Lie on your tummy and lift your chest, and you are a cobra: Bhujangasana. Go on hands and knees and arch your back, and you are a cat: Marjariasana. Yoga is very old. Patanjali's Yoga Sutras were written about 2,000 years ago. They speak mostly about the mind and say little about poses.
+Stretching and breathing together bring us to yoga.
+
+In yoga you hold your body in a shape, breathe quietly and pay attention. Each shape is called an asana.
+
+Stand on one leg with your hands joined above your head, and you are a tree: Vrikshasana. Lie on your tummy and lift your chest, and you are a cobra: Bhujangasana. Go on hands and knees and arch your back, and you are a cat: Marjariasana.
+
+Yoga is very old. Patanjali's Yoga Sutras were written about 2,000 years ago. They speak mostly about the mind and say little about poses.
 - e.g. Tadasana, the mountain: stand tall and still with your feet together. It looks like doing nothing, and it takes attention.
 - e.g. Baddha Konasana, often called the butterfly: sit with the soles of your feet together and let your knees move like wings.
 - e.g. The Hatha Yoga Pradipika, from about the 15th century CE, describes 15 postures. The Gheranda Samhita, about 1700 CE, describes 32.
 - **Mark Singleton, a historian, in his book 'Yoga Body', 2010:** Many standing and flowing poses done in yoga classes today took their present form in the early 1900s. Teachers such as T. Krishnamacharya in Mysuru, in the 1930s, mixed older yoga with wrestlers' exercises and gymnastics of that time.
 - **Jason Birch, a scholar of Sanskrit, in 2018:** He studied yoga manuscripts from the 1600s and 1700s CE that few had read. They describe well over a hundred postures, some of them moving and standing. So some of what looks new has older roots in India than had been thought.
 - **Yoga teachers in the line of Patanjali:** The age of a pose matters less than what it is for. Postures are one of eight parts of yoga. The others include how you treat other beings, how you breathe and how you steady your mind.
-### Kabaddi is a game played on one breath, and India has many games that stretch and bend the body · *defined*
+### Games for breath and bend · *defined*
+**In short:** Kabaddi is played on one breath, and India has many games that bend the body.
+
 **Definition:** In traditional kabaddi a raider crosses into the other team's half and must keep chanting 'kabaddi' on a single out-breath until back home.
 
-In kabaddi one player, the raider, runs into the other team's half. The raider tries to touch someone and get back. In the old way of playing, the raider chants 'kabaddi, kabaddi, kabaddi' without taking a new breath. If the chant stops, the raid is over. So the game is a test of breath as well as of speed. Try it. Most children manage about six to ten 'kabaddis'. India has many more such games, and other countries have their own.
+Yoga is one Indian way to use breath and stretch. Games are another.
+
+In kabaddi one player, the raider, runs into the other team's half. The raider tries to touch someone and get back.
+
+In the old way of playing, the raider chants 'kabaddi, kabaddi, kabaddi' without taking a new breath. If the chant stops, the raid is over. So the game is a test of breath as well as of speed.
+
+Try it. Most children manage about six to ten 'kabaddis'. India has many more such games, and other countries have their own.
 - e.g. Kho-kho and langdi, played across Maharashtra and beyond, need quick bends, lunges and hops on one leg.
 - e.g. Mallakhamb, from Maharashtra, is yoga and wrestling moves done on a tall wooden pole or a hanging rope.
 - e.g. Surya Namaskar is a chain of twelve poses done with the breath. The Raja of Aundh, Bhawanrao Pant Pratinidhi, made it widely known in the 1920s.
 - e.g. In China, people of every age practise tai chi and qigong in parks at dawn: slow movements matched to slow breaths.
 - e.g. Thang-ta from Manipur and kalaripayattu from Kerala are old fighting arts. Both train the body with stretches, leg swings and slow, steady breathing.
-### Your body needs both moving and resting, and rest is not the same as doing nothing · *defined*
+### Moving and resting · *defined*
+**In short:** Your body needs both moving and resting. Rest is not doing nothing.
+
 **Definition:** A healthy body moves a lot each day and also rests. During rest the heart, lungs and brain keep working, and muscles mend.
 
-After a game of catch your breath is fast and your face is warm. Sit down, and in a few minutes your breath is slow again. Your body swings between these two all day. Both are needed. When you move, muscles and bones are asked to work, and they grow stronger. When you rest, the small wear from that work is mended. Even at rest your heart beats and your lungs fill. Slow breathing and gentle stretching sit in between. You are awake and working, and quiet at the same time.
+We have breathed, stretched and played. Now we bring it together with rest.
+
+After a game of catch your breath is fast and your face is warm. Sit down, and in a few minutes your breath is slow again. Your body swings between these two all day.
+
+Both are needed. When you move, muscles and bones are asked to work, and they grow stronger. When you rest, the small wear from that work is mended. Even at rest your heart beats and your lungs fill.
+
+Slow breathing and gentle stretching sit in between. You are awake and working, and quiet at the same time.
 - e.g. The World Health Organization advises that children from 5 to 17 years move energetically for about 60 minutes a day in total.
 - e.g. A lioness rests or sleeps for most of the day, and then runs at full speed for a short hunt.
 - e.g. Many bats sleep hanging upside down for most of the day, and then fly through the night.
 - **Doctors and the World Health Organization, in guidelines of 2020:** Children today sit too long. More movement of any kind, including play, cycling and walking to school, helps the heart, bones, sleep and mood.
 - **Teachers of yoga's resting pose, Shavasana:** Lying completely still while staying awake is a skill, and is listed as a posture in the Hatha Yoga Pradipika. On this view rest is something you practise, the way you practise a stretch.
-### The air you breathe out is used by plants, and the air you breathe in was made by them · *defined*
-**Definition:** Animals take a gas called oxygen from the air and give out a gas called carbon dioxide. Plants and tiny green beings in the sea take in carbon dioxide and give out oxygen.
+### Breathing in other animals · *defined*
+**In short:** Some animals hold their breath for hours, and some never use lungs.
 
-Air is a mix of gases you cannot see. One of them is oxygen. Your body takes some oxygen from every in-breath. It uses the oxygen to get energy out of your food. Your out-breath carries a waste gas called carbon dioxide. Here is the surprise. The tulsi on the balcony and the neem by the road take in that carbon dioxide. They use it, with sunlight and water, to build their bodies. And they give out oxygen. About half the oxygen in the air comes from tiny green beings floating in the sea.
-- e.g. The air in your lungs now was in the room a moment ago, and will be outside the window soon.
-- e.g. A fish breathes the oxygen that is mixed into water, using gills. An earthworm breathes through their damp skin.
-- e.g. A leaf breathes through thousands of tiny openings, mostly on the underside, too small to see.
-- **Scientists, since Joseph Priestley's test of 1771:** Priestley found that a mouse in a sealed jar soon grew weak. A sprig of mint in the jar kept the air fit for the mouse. Later scientists named the gases and showed how animals and plants pass them back and forth.
-- **Thich Nhat Hanh, a Buddhist teacher from Vietnam, in his talks on 'interbeing':** When you breathe, the tree is in you and you are in the tree. He asked people to notice that no clear edge can be found where the breather ends and the air begins.
-### Some animals hold their breath for hours, and some never breathe with lungs at all · *defined*
 **Definition:** Every animal needs to exchange gases with the surroundings, but bodies do this in different ways: lungs, gills, skin or tiny air tubes.
 
-You can hold your breath for perhaps half a minute. A sea turtle resting under water can stay down for hours. A Cuvier's beaked whale was once timed staying under for more than three hours. These animals have lungs like yours, and their bodies are built to make one breath last. Other animals do it another way. An ant has no lungs. Air goes in through small holes along the sides of the body and travels down tiny tubes. A frog breathes with lungs and also through the skin.
+Now let us see how other animals breathe, so we see our own way as one among many.
+
+You can hold your breath for perhaps half a minute. A sea turtle resting under water can stay down for hours. A Cuvier's beaked whale was once timed staying under for more than three hours. These animals have lungs like yours, and their bodies are built to make one breath last.
+
+Other animals do it another way. An ant has no lungs. Air goes in through small holes along the sides of the body and travels down tiny tubes. A frog breathes with lungs and also through the skin.
 - e.g. The Bajau people of Indonesia and nearby seas dive for fish on one breath, some for a few minutes, and have done so for many generations.
 - e.g. A bar-headed goose flies over the Himalayas, where the air is so thin that a person would struggle to walk.
 - e.g. A dolphin sleeping at the surface comes up for each breath with half the brain awake.
-### Prana: the old Indian idea that breath carries life · *idea*
+### Prana · *idea*
+**In short:** Prana is the old Indian idea that breath carries life.
+
 **Definition:** Prana is a Sanskrit word that means both breath and the force of life. Many old traditions used one word for breath and for life or spirit.
 
-A living body breathes. When breathing stops for good, life ends. People everywhere noticed this long ago. In India, thinkers used the word prana for the breath and also for the life in a being. The Chandogya Upanishad tells a story. The eye, the ear, the mind and the breath argue about who is the most important. Each leaves the body for a year. The body manages without sight, without hearing, without thinking. When the breath starts to leave, all the others are pulled out with it. So they agree that breath comes first.
+We end where we began, with breath. Why has it mattered so much to people?
+
+A living body breathes. When breathing stops for good, life ends. People everywhere noticed this long ago. In India, thinkers used the word prana for the breath and also for the life in a being.
+
+The Chandogya Upanishad tells a story. The eye, the ear, the mind and the breath argue about who is the most important. Each leaves the body for a year. The body manages without sight, without hearing, without thinking.
+
+When the breath starts to leave, all the others are pulled out with it. So they agree that breath comes first.
 - e.g. Chinese qi, Greek pneuma, Hebrew ruach and Latin spiritus each mean breath or wind, and also spirit.
 - e.g. The Zhuangzi is a Chinese book from about the 4th century BCE. Its chapter 6 says that the wise breathe from their heels, while most people breathe from their throats.
 - **Chandogya Upanishad 5.1, and Prashna Upanishad, second question:** Prana is the chief of the powers in the body, the one the others depend on. In these texts prana is more than air. It is the life that moves in every being.
