@@ -23,13 +23,27 @@
  ],
  "explanations": [
   {
-   "concept": "A catching illness is caused by germs who pass from one body to another",
+   "term": "Microbes and germs",
+   "concept": "Most microbes are harmless. A few make us ill, and those are germs.",
    "status": "defined",
-   "definition": "An infectious disease is an illness caused by germs who can pass from one living body to another. A germ is a microbe who makes a body ill.",
-   "description": "Microbes are living beings too small to see with your eyes alone, such as bacteria and viruses. Most microbes do you no harm, and many help you. A small share can make a person ill, and we call those germs. When germs settle in a body and multiply there, doctors call this an infection. A cold, flu, measles, cholera and malaria are infectious. They are called 'catching' illnesses. Asthma, diabetes and a broken arm are not catching, because no germ causes them. So the first question about any illness is this: can the cause travel?",
+   "definition": "A microbe is a living being too small to see with your eyes alone, such as a bacterium or a virus. A germ is a microbe who makes a body ill.",
+   "description": "Start with a question: why does one child's cold reach the whole class? To answer it, we first meet the smallest living beings.\n\nThink of the curd your family sets at home. Its sour taste comes from living beings that your eyes cannot see. They are called microbes, and bacteria and viruses are two kinds.\n\nMost microbes do you no harm, and many help you. Only a small share can make a person ill. Those are the ones we call germs.\n\nSo a germ is a few troublemakers among a huge crowd of harmless neighbours. Next we see what germs do once they settle in a body.",
+   "examples": [
+    "Curd is full of living bacteria who do not make you ill. They are microbes, and they are not germs."
+   ],
+   "perspectives": [],
+   "art": "A drop of curd with tiny shapes drawn around it, and a few red-ringed ones among the harmless ones.",
+   "context": "This card names microbes and germs, which every later card uses.",
+   "one_view": "That tiny living beings exist, and that only a small share of them make people ill, is shown by microscopes and is not disputed."
+  },
+  {
+   "term": "Catching illnesses",
+   "concept": "A catching illness is one whose cause can travel from one body to another.",
+   "status": "defined",
+   "definition": "An infectious disease is an illness caused by germs who can pass from one living body to another.",
+   "description": "Now that we know what a germ is, we can sort illnesses into two kinds.\n\nWhen germs settle in a body and multiply there, doctors call this an infection. A cold, flu, measles, cholera and malaria are infectious. People call them 'catching' illnesses.\n\nAsthma, diabetes and a broken arm are not catching, because no germ causes them. So the first question about any illness is this: can the cause travel?\n\nThe rest of this lesson follows how germs travel, and how we can stop them.",
    "examples": [
     "A cold passes round a class in a week. A child's asthma never passes to the child sitting beside them.",
-    "Curd is full of living bacteria who do not make you ill. They are microbes, and they are not germs.",
     "Tooth decay is partly catching: the mouth bacteria who make acid can pass from one mouth to another on a shared spoon."
    ],
    "perspectives": [
@@ -46,44 +60,47 @@
      "explanation": "Illness comes from bad air that rises from rotting things and dirty water. This fitted what people saw, because illness really was commoner near bad smells. The idea led to cleaner streets and drains, which did reduce illness, though the reason was different."
     }
    ],
-   "art": "Two children side by side: tiny dots pass from one child's cough to the other, while a plaster cast on an arm has a cross through the passing arrow.",
-   "context": "This card says what a catching illness is, and separates germs from the many microbes who do no harm."
+   "art": "Two children side by side: one sneezing with a cold, the other using an asthma inhaler, with an arrow passing only from the first.",
+   "context": "This card sorts illnesses into catching and not catching."
   },
   {
-   "concept": "A germ needs three things: a way out, a path across and a way in",
+   "term": "The chain of infection",
+   "concept": "A germ needs a way out, a path across and a way in.",
    "status": "defined",
    "definition": "For an illness to spread, germs must leave one body, cross the gap between, and enter another body that they are able to live in. Health workers call this the chain of infection.",
-   "description": "Think of a cold virus living in the cells of someone's nose. The viruses cannot stay there for ever, because the body's defences clear them in a week or two. To carry on, some must reach a new nose. First they need a way out, such as a sneeze. Next they need a path across, such as a drop in the air or a wet hand. Last they need a way in, such as a nose, a mouth or an eye. Skin with no cut is a very good wall, so germs mostly enter through the openings of the body.",
+   "description": "Now we know what a germ is, so let us follow one cold virus on a journey.\n\nThink of a cold virus living in the cells of someone's nose. The virus cannot stay there for ever, because the body's defences clear the viruses in a week or two. To carry on, some must reach a new nose.\n\nThe journey has three steps. First a way out, such as a sneeze. Next a path across, such as a drop in the air or a wet hand. Last a way in, such as a nose, a mouth or an eye.\n\nSkin with no cut is a very good wall, so germs mostly enter through the openings of the body. The next four cards take the common paths one at a time.",
    "examples": [
     "Way out: a sneeze. Path: a drop in the air. Way in: the next person's breath.",
     "Way out: the toilet. Path: unwashed hands, then food. Way in: the mouth.",
     "Way out: blood taken by a mosquito. Path: the mosquito's flight. Way in: the next bite."
    ],
-   "one_view": "The need for a way out, a path and a way in follows from what a germ is. Health workers of every school use this chain.",
+   "perspectives": [],
    "art": "Three links of a chain labelled 'way out', 'path across' and 'way in', drawn between two outline figures.",
    "context": "This card gives the three steps every germ must complete, which the rest of the lesson uses.",
-   "perspectives": []
+   "one_view": "The need for a way out, a path and a way in follows from what a germ is. Health workers of every school use this chain."
   },
   {
-   "concept": "Route one is the air: drops and tiny specks from breathing, talking, coughing and sneezing",
+   "term": "Spread through the air",
+   "concept": "Germs can ride on tiny drops of breath.",
    "status": "defined",
    "definition": "In airborne spread, germs ride on drops of water that leave the nose and mouth, and another person breathes them in.",
-   "description": "Your nose, throat and lungs are wet inside. Each breath out tears off tiny drops of that wetness. A cough or a sneeze sends out many thousands of drops in one burst. The big drops are heavy and usually fall to the ground within a metre or two. The smallest ones are lighter than dust. They dry into specks and can float in a closed room for minutes or even hours. Colds, flu, measles, chickenpox and tuberculosis all use this route. Singing and shouting send out more drops than quiet talk does.",
+   "description": "The first path across is the air. Think back to the way out: a breath, a cough or a sneeze.\n\nYour nose, throat and lungs are wet inside. Each breath out tears off tiny drops of that wetness. A cough or a sneeze sends out many thousands in one burst.\n\nThe big drops are heavy and usually fall to the ground within a metre or two. The smallest are lighter than dust. They dry into specks and can float in a closed room for minutes or even hours.\n\nColds, flu, measles, chickenpox and tuberculosis all use this route. Singing and shouting send out more drops than quiet talk does.",
    "examples": [
     "On a cold morning in Ooty or Shimla you can see your breath as a white cloud. The drops are there in every season, and only the cold makes them show.",
     "Dust dancing in a sunbeam shows how long a small light speck can stay up in still air.",
     "Measles viruses can stay in the air of a room for up to about two hours after an ill person has left."
    ],
-   "one_view": "That drops leave the mouth and carry germs is measured with cameras and air samplers. How far the small ones matter was argued over, and that argument has its own card below.",
+   "perspectives": [],
    "art": "A side view of a sneeze: large drops curving down to the floor within two metres, and a mist of tiny specks drifting across the whole room.",
    "context": "This card describes the air route and the difference between heavy drops that fall and tiny specks that float.",
-   "perspectives": []
+   "one_view": "That drops leave the mouth and carry germs is measured with cameras and air samplers. How far the small ones matter was argued over, and that argument has its own card below."
   },
   {
-   "concept": "Route two is touch: germs carried on hands and on the things hands touch",
+   "term": "Spread by touch",
+   "concept": "Hands carry germs from one thing to another.",
    "status": "defined",
    "definition": "In contact spread, germs move by touch, either straight from one person to another or by way of an object such as a door handle.",
-   "description": "A hand that wipes a runny nose picks up germs. That hand then touches a tap, a pencil or another hand, and leaves some behind. The next person's fingers pick them up. The germs still have to get in, and fingers help them, because people touch their own faces very often. In one study in Australia in 2015, medical students were filmed in class. They touched their faces about 23 times an hour, and nearly half of those touches were to the mouth, nose or eyes. Different germs last for different times on a surface, from a few minutes to several days.",
+   "description": "The second path across is touch, and it starts with the hands.\n\nA hand that wipes a runny nose picks up germs. That hand then touches a tap, a pencil or another hand, and leaves some behind. The next person's fingers pick them up.\n\nThe germs still have to get in, and fingers help, because people touch their own faces very often. In one study in Australia in 2015, medical students were filmed in class. They touched their faces about 23 times an hour, and nearly half of those touches were to the mouth, nose or eyes.\n\nDifferent germs last for different times on a surface, from a few minutes to several days.",
    "examples": [
     "A shared pencil, the handle of a water jug, a lift button and a phone screen are touched by many hands in a day.",
     "Scabies mites and head lice pass by direct touch, head to head or skin to skin.",
@@ -103,10 +120,11 @@
    "context": "This card describes the touch route and why touching your own face is the last step."
   },
   {
-   "concept": "Route three is water and food that carry germs from the gut",
+   "term": "Spread by water and food",
+   "concept": "Germs from the gut can travel in dirty water and food.",
    "status": "defined",
    "definition": "In water-borne and food-borne spread, germs who live in the gut leave the body in stools. They reach water or food and are swallowed by the next person.",
-   "description": "The gut is the long tube that food passes through. Some germs live there, such as the bacteria who cause cholera and typhoid. They leave the body in stools. If stools reach a well, a river or a leaking pipe, the germs can spread through drinking water to a whole neighbourhood at once. Unwashed hands and flies can carry the same germs to food. So the protections for this route are toilets, closed drains, clean piped water and covered food. Boiling water kills these germs. Cooking food well and eating food while still hot does the same.",
+   "description": "The third path across is water and food.\n\nThe gut is the long tube that food passes through. Some germs live there, such as the bacteria who cause cholera and typhoid. When the body empties its gut, these germs leave with the waste.\n\nIf that waste reaches a well, a river or a leaking pipe, the germs can spread through drinking water to a whole neighbourhood at once. Unwashed hands and flies can carry the same germs to food.\n\nSo the protections for this route are toilets, closed drains, clean piped water and covered food. Boiling water kills these germs. Cooking food well and eating food while still hot does the same.",
    "examples": [
     "After a flood, drinking water often mixes with drain water, so health workers ask families to boil water or use chlorine tablets.",
     "A fly who walks on waste and then on uncovered food can carry gut germs on their feet.",
@@ -126,10 +144,11 @@
    "context": "This card describes how gut germs reach many people at once through water and food."
   },
   {
-   "concept": "Route four is another animal who carries the germs: mosquitoes, ticks, fleas and dogs",
+   "term": "Spread by animals",
+   "concept": "Some germs travel inside a biting animal.",
    "status": "defined",
    "definition": "In vector-borne spread, a living carrier called a vector takes germs from one body and puts them into another, usually by biting.",
-   "description": "Some germs cannot survive in air or water. They travel inside another animal. A female Anopheles mosquito needs a meal of blood to make her eggs. If she drinks from a person with malaria, she takes in malaria parasites with the blood. The parasites grow inside her for about ten days or more. When she bites again, they pass into the next person with her saliva. Dengue viruses travel the same way in Aedes mosquitoes, who bite mostly by day. The mosquito is not attacking anyone. She is feeding, and the parasites are using her journey.",
+   "description": "The fourth path across is a living carrier. Some germs cannot survive in air or water, so they travel inside another animal.\n\nMeet the female Anopheles mosquito. She needs a meal of blood to make her eggs. If she drinks from a person with malaria, she takes in malaria parasites with the blood.\n\nThe parasites grow inside her for about ten days or more. When she bites again, they pass into the next person with her saliva. Dengue viruses travel the same way in Aedes mosquitoes, who bite mostly by day.\n\nThe mosquito is not attacking anyone. She is feeding, and the parasites are using her journey.",
    "examples": [
     "Aedes mosquitoes lay eggs in clean standing water: a flowerpot tray, an old tyre, an uncovered tank. Emptying these once a week breaks their life cycle.",
     "Plague bacteria travel from rats to people in the bites of fleas.",
@@ -149,42 +168,58 @@
    "context": "This card describes germs who travel inside another animal, and credits the people who found the mosquito's part."
   },
   {
-   "concept": "Germs differ in the routes they use, so the right protection depends on the germ",
+   "term": "Different germs, different routes",
+   "concept": "Each germ has its own routes, so protection must match the germ.",
    "status": "defined",
    "definition": "A germ can spread only by the routes that suit the way the germ lives. Protection works when it blocks the route that this germ really uses.",
-   "description": "Malaria parasites live in blood and in mosquitoes. You cannot catch malaria by sitting beside a patient, hugging them or sharing their plate. Cholera bacteria live in the gut and in water. A mask does nothing against them, and clean water does everything. A cold virus lives in the nose. A mosquito net will not stop a cold. So before choosing a protection, health workers first ask which route the germ takes. Knowing the route also removes needless fear. Many illnesses that people once feared to go near are hard or impossible to catch by ordinary touch. Medicines match the germ too. Antibiotics work on bacteria and do nothing against viruses, so a doctor does not give them for a cold or for flu.",
+   "description": "We have met four routes, but no germ uses all of them.\n\nMalaria parasites live in blood and in mosquitoes. You cannot catch malaria by sitting beside a patient, hugging them or sharing their plate. Cholera bacteria live in the gut and in water. Covering the face does nothing against them, and clean water does everything. A cold virus lives in the nose. A mosquito net will not stop a cold.\n\nSo before choosing a protection, health workers first ask which route the germ takes. Knowing the route also removes needless fear. Many illnesses that people once feared to go near are hard or impossible to catch by ordinary touch.\n\nMedicines match the germ too. Antibiotics work on bacteria and do nothing against viruses, so a doctor does not give them for a cold or for flu.",
    "examples": [
     "HIV does not pass by touch, hugs, shared food, coughs or mosquito bites.",
     "Leprosy bacteria pass only after long, close contact, most people's bodies stop them, and medicines cure the illness.",
     "Tetanus bacteria enter from soil through a deep cut. Tetanus never passes from person to person at all."
    ],
-   "one_view": "Which route each well-studied germ uses has been worked out by tracing cases, and is not in dispute for the examples here.",
+   "perspectives": [],
    "art": "A table of four germs against four protections, with one tick in each row: net for malaria, boiled water for cholera, mask for flu, soap for stomach germs.",
    "context": "This card shows that no single protection fits every illness, and that knowing the route removes needless fear.",
-   "perspectives": []
+   "one_view": "Which route each well-studied germ uses has been worked out by tracing cases, and is not in dispute for the examples here."
   },
   {
-   "concept": "Germs can leave a body before the person feels ill",
+   "term": "Incubation period",
+   "concept": "Germs can pass from a person who feels well.",
    "status": "defined",
    "definition": "The incubation period is the time between germs entering a body and the first signs of illness. With many illnesses, a person can pass germs on during part of this time.",
-   "description": "When germs get in, they are few. They need time to multiply before the body notices and reacts. For a cold this takes about one to three days. For flu, about two days. For chickenpox, about two weeks. During this quiet time the person feels well, goes to school and plays. With flu, a person can pass viruses on from about a day before the first shiver. With chickenpox, from a day or two before the first spot. Some people carry germs and pass them on without ever feeling ill. So nobody can know for sure that they are not carrying something.",
+   "description": "Routes are not the whole story, because timing matters too.\n\nWhen germs get in, they are few. They need time to multiply before the body notices and reacts. During this quiet time the person feels well, goes to school and plays.\n\nThe time differs. For a cold it is about one to three days. For flu, about two days. For chickenpox, about two weeks.\n\nWith flu, a person can pass viruses on from about a day before the first shiver. With chickenpox, from a day or two before the first spot. Some people carry germs and pass them on without ever feeling ill. So nobody can know for sure that they are not carrying something.",
    "examples": [
     "A child spends Saturday at a birthday party feeling fine and wakes on Sunday with flu. Friends from the party may fall ill on Monday or Tuesday.",
     "During COVID-19, many infections came from people who had no signs yet. That is why masks were asked of everyone, and not only of people who felt ill.",
     "Polio viruses often spread through people who feel well, which is one reason every child was given the drops."
    ],
-   "one_view": "Incubation periods are measured by recording when people met and when they fell ill, and the figures here are the usual ranges.",
+   "perspectives": [],
    "art": "A calendar strip of seven days: the first three days show a smiling child with a faint dotted cloud, the fourth day shows the same child in bed.",
    "context": "This card explains the quiet days between catching germs and feeling ill, when spreading can already happen.",
-   "perspectives": []
+   "one_view": "Incubation periods are measured by recording when people met and when they fell ill, and the figures here are the usual ranges."
   },
   {
-   "concept": "One ill person can lead to many, because the numbers double",
+   "term": "Growing by doubling",
+   "concept": "If each ill person infects two more, the numbers double again and again.",
    "status": "defined",
-   "definition": "If each ill person passes the germs to more than one new person, the number of ill people grows faster and faster. If each passes them to fewer than one, the illness dies away.",
-   "description": "Suppose each person with an illness passes the germs to two others. One becomes 2, then 4, then 8, then 16. After ten such steps there are 1,024 new cases from that single person. Now suppose each person passes the germs to only one other. The number stays level. If two ill people pass them to only one person between them, each step is half the size of the last, and the illness fades out. Health workers call this average the reproduction number. Their whole aim is to push the number below one. Nobody needs to stop every germ to end an outbreak.",
+   "definition": "If each ill person passes the germs to more than one new person, the number of ill people grows faster and faster.",
+   "description": "Timing matters because every new case becomes the start of a new chain. Let us count what happens.\n\nSuppose each person with an illness passes the germs to two others. One becomes 2, then 4, then 8, then 16.\n\nAfter ten such steps there are 1,024 new cases from that single person. So one ill person can lead to many, and the count climbs faster with every step.",
    "examples": [
-    "An old Indian tale tells of rice on a chessboard: 1 grain on the first square, 2 on the next, 4 on the next. Long before the last square, the kingdom has no rice left.",
+    "An old Indian tale tells of rice on a chessboard: 1 grain on the first square, 2 on the next, 4 on the next. Long before the last square, the kingdom has no rice left."
+   ],
+   "perspectives": [],
+   "art": "A chessboard with grains of rice doubling from one square to the next.",
+   "context": "This card shows how fast an illness can grow when each person passes it to two others.",
+   "one_view": "That the count doubles at each step is plain arithmetic from 1 to 2 to 4 to 8."
+  },
+  {
+   "term": "Reproduction number",
+   "concept": "The reproduction number is how many people one ill person infects. Below one, an illness fades.",
+   "status": "defined",
+   "definition": "The reproduction number is the average number of new people that one ill person infects. If it is below one, the illness dies away.",
+   "description": "Doubling is only one possibility. What if each ill person passes the germs to just one other? The number of ill people stays level.\n\nNow suppose two ill people pass them to only one person between them. Each step is half the size of the last, and the illness fades out.\n\nHealth workers give this average a name: the reproduction number. In the doubling case it is 2, and here it is one half. Their whole aim is to push the number below one.\n\nNobody needs to stop every germ to end an outbreak.",
+   "examples": [
     "Measles is among the most catching illnesses known. Where nobody is protected, one person may pass measles to about 12 to 18 others.",
     "For seasonal flu, each person passes the viruses to between one and two others on average. So small changes in habits can tip the number below one."
    ],
@@ -198,29 +233,44 @@
      "explanation": "The average hides a great deal. In many outbreaks most ill people pass the germs to nobody, and a few pass them to very many, often in one crowded, closed room. So the place and the moment can matter more than the person."
     }
    ],
-   "art": "A branching tree of dots: 1, 2, 4, 8, 16, beside a second short tree that shrinks from 8 to 4 to 2 to 1.",
-   "context": "This card shows with numbers why an illness can grow very fast, and why a small cut in spreading is enough to end it."
+   "art": "Three rows of figures: one ill person passing to two, to one, and to half of one, with the last row fading out.",
+   "context": "This card names the average that health workers try to push below one."
   },
   {
-   "concept": "Break any one link and that chain stops, and several weak barriers add up",
+   "term": "Blocking a link",
+   "concept": "Every protection blocks one link of the chain.",
    "status": "defined",
-   "definition": "Each protection blocks one link of the chain: the way out, the path across or the way in. No single protection is perfect, and several used together stop most germs.",
-   "description": "A cough into the elbow blocks the way out. Soap, clean water, a net and fresh air block the path across. Keeping fingers away from the face blocks the way in. A vaccine prepares the body, so germs who get in cannot settle. Each of these has gaps. A mask leaks at the edges, and hands get washed too late. In 1990 James Reason, a British psychologist who studied accidents, drew safety as slices of cheese with holes. One slice lets some things through. Stack several slices and the holes rarely line up. In 2020 the Australian virologist Ian Mackay redrew this picture for the spread of viruses.",
+   "definition": "Each protection blocks one link of the chain: the way out, the path across or the way in.",
+   "description": "Now we know the chain and how fast it can grow, so we can ask how to cut it.\n\nTake the links one by one. A cough into the elbow blocks the way out. Soap, clean water, a net and fresh air block the path across. Keeping fingers away from the face blocks the way in.\n\nA vaccine prepares the body, so germs who get in cannot settle. A later card shows how this works.\n\nBreak any one link and that chain stops. That is why a family can choose the protection that fits the germ.",
    "examples": [
-    "A hospital ward for tuberculosis uses open windows, masks, medicines and space between beds together.",
-    "Against dengue a family can empty standing water, use nets or screens, and wear long sleeves at dusk and dawn.",
     "Staying home for the first days of a fever cuts every route at once, and is rest for the ill person too."
    ],
-   "one_view": "That imperfect barriers multiply their effect is plain arithmetic and is used in every field of safety.",
-   "art": "Four slices of holed cheese in a row labelled soap, mask, fresh air and vaccine, with dots stopped at different slices and only one dot passing all four.",
-   "context": "This card joins each protection to the link it blocks and explains why several partial protections are used together.",
-   "perspectives": []
+   "perspectives": [],
+   "art": "A chain of three links, each with a small shield: an elbow, a bar of soap and a hand held away from the face.",
+   "context": "This card connects each protection to the link of the chain it blocks.",
+   "one_view": "That a protection works by blocking one link follows from the chain itself, which health workers of every school use."
   },
   {
-   "concept": "Washing hands with soap: what the evidence shows",
+   "term": "Layers of protection",
+   "concept": "No protection is perfect, but several together stop most germs.",
+   "status": "defined",
+   "definition": "No single protection is perfect, and several used together stop most germs.",
+   "description": "Each protection has gaps. Hands get washed too late, and a cover on the nose and mouth leaks at the edges.\n\nPicture slices of cheese with holes. One slice lets some things through. Stack several slices and the holes rarely line up.\n\nIn 1990 James Reason, a British psychologist who studied accidents, drew safety in this way. In 2020 the Australian virologist Ian Mackay redrew this picture for the spread of viruses.\n\nSo if one barrier stops half the germs and a second stops half of what is left, together they stop three in four. Safety comes from layers, not from one perfect shield.",
+   "examples": [
+    "A hospital ward for tuberculosis uses open windows, masks, medicines and space between beds together.",
+    "Against dengue a family can empty standing water, use nets or screens, and wear long sleeves at dusk and dawn."
+   ],
+   "perspectives": [],
+   "art": "Slices of cheese with holes lined up in a row, and a germ stopped by the third slice.",
+   "context": "This card shows why several weak barriers add up.",
+   "one_view": "That imperfect barriers multiply their effect is plain arithmetic and is used in every field of safety."
+  },
+  {
+   "term": "Washing hands with soap",
+   "concept": "Soap and water at key moments cut stomach and chest infections.",
    "status": "defined",
    "definition": "Washing hands with soap and water at key moments lowers the number of stomach and chest infections in a household. This has been measured in careful trials.",
-   "description": "In 1847, in a hospital in Vienna, Ignaz Semmelweis asked doctors to wash their hands in a chlorine solution before helping mothers give birth. Deaths from fever in his ward fell to a small part of what they had been. Most senior doctors rejected his finding, and he died before it was accepted. In the early 2000s Stephen Luby and a team of local health workers ran a trial in poor neighbourhoods of Karachi. Some households were given soap and weekly encouragement, and others were not. Young children in the soap households had about half as much diarrhoea and pneumonia. The key moments are before eating or cooking, after the toilet, and after coughing into your hands.",
+   "description": "Hands carry germs along the touch route, so let us see how well washing them works.\n\nIn 1847, in a hospital in Vienna, Ignaz Semmelweis asked doctors to wash their hands in a chlorine solution before helping mothers give birth. Deaths from fever in his ward fell to a small part of what they had been. Most senior doctors rejected his finding, and he died before it was accepted.\n\nIn the early 2000s Stephen Luby and a team of local health workers ran a trial in poor neighbourhoods of Karachi. Some households were given soap and weekly encouragement, and others were not. Young children in the soap households had about half as much diarrhoea and pneumonia.\n\nThe key moments are before eating or cooking, after the toilet, and after coughing into your hands.",
    "examples": [
     "Rubbing all parts of the hands with soap for about 20 seconds, then rinsing, removes far more germs than a quick rinse with water.",
     "Surgeons scrub hands and forearms for several minutes before an operation.",
@@ -244,25 +294,27 @@
    "context": "This card gives the trials that showed handwashing works, and the reasons some families cannot do it easily."
   },
   {
-   "concept": "A mask is a filter: a mesh of fibres that catches drops",
+   "term": "Masks",
+   "concept": "A mask is a filter that catches drops.",
    "status": "defined",
    "definition": "A mask is a layer of fine fibres worn over the nose and mouth. The fibres catch drops going out and coming in, and how well a mask works depends on the material and the fit.",
-   "description": "Hold a cotton cloth up to the light and you see threads crossing with tiny gaps. A drop that flies at the cloth usually hits a thread and sticks. A mask catches the most when worn by the person who is coughing, because drops are biggest just as they leave the mouth. In the air they shrink as they dry and become harder to catch. A loose mask lets air slip round the edges. The filter of an N95 mask has very fine plastic fibres with an electric charge that pulls small specks onto them. The name means that the filter stops at least 95 out of 100 test specks.",
+   "description": "Another way to block the way out and the way in is to cover the nose and mouth.\n\nHold a cotton cloth up to the light and you see threads crossing with tiny gaps. A drop that flies at the cloth usually hits a thread and sticks.\n\nA mask catches the most when worn by the person who is coughing, because drops are biggest just as they leave the mouth. In the air they shrink as they dry and become harder to catch. A loose mask lets air slip round the edges.\n\nThe filter of an N95 mask has very fine plastic fibres with an electric charge that pulls small specks onto them. The name means that the filter stops at least 95 out of 100 test specks.",
    "examples": [
     "In the plague outbreak of 1910 and 1911 in north-east China, the doctor Wu Lien-teh, born in Penang, designed a thick mask of cotton and gauze. He asked doctors, nurses and workers to wear one.",
     "The charged filter cloth used in N95 masks was developed in the 1990s by Peter Tsai, a scientist born in Taiwan.",
     "A surgeon's mask was first meant to protect the patient's open wound from the surgeon's breath."
    ],
-   "one_view": "That fibre filters catch drops is measured in laboratories and is not disputed. How much masks help a whole town is disputed, and the next card gives that argument.",
+   "perspectives": [],
    "art": "A magnified view of crossing cloth fibres with drops stuck on them, beside a face with one well-fitted mask and one mask gaping at the sides.",
    "context": "This card explains how a mask works as a filter, and why material and fit matter.",
-   "perspectives": []
+   "one_view": "That fibre filters catch drops is measured in laboratories and is not disputed. How much masks help a whole town is disputed, and the next card gives that argument."
   },
   {
-   "concept": "How much do masks help a whole town? Scientists still argue",
+   "term": "Do masks help a town?",
+   "concept": "Masks filter well in a lab, but trials in towns give mixed answers.",
    "status": "debated",
    "definition": "Laboratory tests show that masks filter drops. Trials in real communities have given smaller and less certain results, and scientists disagree about what those trials mean.",
-   "description": "A test on a machine is tidy. A town is not. People wear masks loosely, take them off to eat and talk, and reuse them for days. To find the real effect, researchers compare whole groups who are asked to wear masks with groups who are not. Such trials are hard to run and few have been done. Their results range from a modest benefit to no clear benefit. Some scientists read this as weak evidence for masks. Others say the trials tested the advice to wear a mask, and many people in them did not follow the advice. Both groups agree that better trials are needed.",
+   "description": "The lab shows what a filter does. A whole town is a different test.\n\nA test on a machine is tidy, but a town is not. People wear masks loosely, take them off to eat and talk, and reuse them for days.\n\nTo find the real effect, researchers compare whole groups who are asked to wear masks with groups who are not. Such trials are hard to run and few have been done. Their results range from a modest benefit to no clear benefit.\n\nSome scientists read this as weak evidence for masks. Others say the trials tested the advice to wear a mask, and many people in them did not follow the advice. Both groups agree that better trials are needed.",
    "examples": [
     "A person with a cough who wears a mask on a crowded bus is where laboratory evidence is strongest. The filter sits right at the source.",
     "Masks have costs too. They hide faces, which makes lip-reading and reading feelings harder, and thrown-away masks become litter."
@@ -285,10 +337,27 @@
    "context": "This card gives the open argument about masks in real communities, with the evidence each side uses."
   },
   {
-   "concept": "Big drops or floating specks? The argument about how far breath carries germs",
+   "term": "Ventilation",
+   "concept": "Fresh air thins out floating germs.",
+   "status": "defined",
+   "definition": "Ventilation means replacing the air in a room with outside air. The more outside air comes in, the fewer floating germs each breath contains.",
+   "description": "Floating specks build up indoors, so now we look at a protection that works on the air itself.\n\nPut one drop of ink in a tumbler of water, and the water turns blue. Put one drop in a full bucket, and you can hardly see the colour. Fresh air does to germs what the bucket does to ink.\n\nIn a closed, crowded room, floating specks build up with every breath. With windows open on two sides, moving air carries them out and brings clean air in. Outdoors, the supply of clean air is almost without limit.\n\nIn the 1950s William Wells and Richard Riley piped air from a tuberculosis ward to guinea pigs kept on the roof. Some guinea pigs caught tuberculosis from the air alone.",
+   "examples": [
+    "Older Indian houses with a courtyard, facing windows and stone jali screens let air move through every room.",
+    "In her 'Notes on Nursing' of 1859, Florence Nightingale told nurses to keep the air a patient breathes as fresh as the air outside.",
+    "A crowded classroom with shut windows feels stuffy by afternoon. That stuffy feeling is the breathed-out air building up."
+   ],
+   "perspectives": [],
+   "art": "Two rooms: one sealed with a thick haze of specks round the people, one with windows open on both sides and arrows of air carrying the specks out.",
+   "context": "This card explains why open windows and outdoor space lower the chance of breathing in germs.",
+   "one_view": "That outside air dilutes whatever floats in a room is basic physics, and the tuberculosis studies showed that germs are among the things diluted."
+  },
+  {
+   "term": "Drops or floating specks?",
+   "concept": "Scientists argue how far breath carries germs, and the advice has changed.",
    "status": "debated",
    "definition": "For many years most health bodies taught that chest germs travel mainly in big drops that fall within a metre or two. Since 2020 many scientists have shown that small floating specks matter much more than was thought.",
-   "description": "The answer decides what protects people. If germs ride only in heavy drops, then keeping a metre apart and washing hands are enough. If germs also ride in specks that float, then a closed room is risky even at a distance, and open windows matter. Early in the COVID-19 pandemic, the first view was the official one. Scientists who study particles in air disagreed, and reports of spread in choirs and restaurants supported them. Within about a year, the official advice changed to include floating specks. How much each path matters for each illness is still being measured.",
+   "description": "Fresh air matters most if germs can float. That raises a recent argument.\n\nThe answer decides what protects people. If germs ride only in heavy drops, then keeping a metre apart and washing hands are enough. If germs also ride in specks that float, then a closed room is risky even at a distance, and open windows matter.\n\nEarly in the COVID-19 pandemic, the first view was the official one. Scientists who study particles in air disagreed, and reports of spread in choirs and restaurants supported them.\n\nWithin about a year, the official advice changed to include floating specks. How much each path matters for each illness is still being measured.",
    "examples": [
     "At a choir practice in the USA in March 2020, one person with mild signs sang with about 60 others for two and a half hours. Most of the singers there became ill, by test or by their signs.",
     "Smoke from an agarbatti shows the idea: a visible stream rises close by, yet the smell reaches every corner of a closed room."
@@ -311,29 +380,13 @@
    "context": "This card describes a recent argument among scientists about the air route, and how the official view changed."
   },
   {
-   "concept": "Fresh air thins out germs: windows, fans and the outdoors",
+   "term": "Vaccines",
+   "concept": "A vaccine teaches the body to fight a germ before the germ arrives.",
    "status": "defined",
-   "definition": "Ventilation means replacing the air in a room with outside air. The more outside air comes in, the fewer floating germs each breath contains.",
-   "description": "Put one drop of ink in a tumbler of water, and the water turns blue. Put one drop in a full bucket, and you can hardly see the colour. Fresh air does to germs what the bucket does to ink. In a closed, crowded room, floating specks build up with every breath. With windows open on two sides, moving air carries them out and brings clean air in. Outdoors, the supply of clean air is almost without limit. In the 1950s William Wells and Richard Riley piped air from a tuberculosis ward to guinea pigs kept on the roof. Some guinea pigs caught tuberculosis from the air alone.",
+   "definition": "A vaccine prepares the body's defences against one germ before the germ arrives.",
+   "description": "Every protection so far blocks a link. A vaccine works differently, on the body itself.\n\nThink of a practice drill before a real fire. A vaccine shows the body a harmless part or a weakened form of a germ. The body's defences learn the shape and remember.\n\nIf the real germ comes later, the defences answer fast, because they remember. The next card shows why a vaccine helps more than the person who gets it.",
    "examples": [
-    "Older Indian houses with a courtyard, facing windows and stone jali screens let air move through every room.",
-    "In her 'Notes on Nursing' of 1859, Florence Nightingale told nurses to keep the air a patient breathes as fresh as the air outside.",
-    "A crowded classroom with shut windows feels stuffy by afternoon. That stuffy feeling is the breathed-out air building up."
-   ],
-   "one_view": "That outside air dilutes whatever floats in a room is basic physics, and the tuberculosis studies showed that germs are among the things diluted.",
-   "art": "Two rooms: one sealed with a thick haze of specks round the people, one with windows open on both sides and arrows of air carrying the specks out.",
-   "context": "This card explains why open windows and outdoor space lower the chance of breathing in germs.",
-   "perspectives": []
-  },
-  {
-   "concept": "A vaccine protects one person and also slows the chain for everyone",
-   "status": "defined",
-   "definition": "A vaccine prepares the body's defences against one germ before the germ arrives. When enough people are protected, the germ finds too few new bodies, and the people who are not protected become safer too.",
-   "description": "A vaccine shows the body a harmless part or a weakened form of a germ. The body's defences learn the shape and remember. If the real germ comes later, the defences answer fast. In a town where most people are protected, a germ runs into protected bodies and the chain breaks. This shelters newborn babies and people too ill to be vaccinated. Smallpox was ended this way. Health workers found each case and vaccinated everyone around that person. India's last case was in 1975, and the world was declared free of smallpox in 1980.",
-   "examples": [
-    "In Mumbai in 1897, Waldemar Haffkine made a vaccine against plague and tested the first dose on himself.",
-    "India's Pulse Polio drives, begun in 1995, gave drops to crores of children on the same days, with health workers going from door to door. India's last case of wild polio was in 2011.",
-    "Measles spreads so easily that about 95 people in every 100 must be protected to stop the chain."
+    "In Mumbai in 1897, Waldemar Haffkine made a vaccine against plague and tested the first dose on himself."
    ],
    "perspectives": [
     {
@@ -343,7 +396,22 @@
     {
      "who": "Parents and doctors who ask about side effects",
      "explanation": "Side effects are real. Most are mild, such as a sore arm or a day of fever. Serious ones are rare, and they do happen. The oral polio drops, in rare cases, caused polio themselves, which is one reason India now also gives an injected polio vaccine. Honest numbers help families decide."
-    },
+    }
+   ],
+   "art": "A child receiving a vaccine, with a small shield glowing on the arm.",
+   "context": "This card explains how a vaccine prepares the body."
+  },
+  {
+   "term": "Protecting a whole town",
+   "concept": "When most people are protected, the chain breaks for everyone.",
+   "status": "defined",
+   "definition": "When enough people are protected, the germ finds too few new bodies, and the people who are not protected become safer too.",
+   "description": "A vaccine protects one body. Now picture a whole town of protected bodies.\n\nIn a town where most people are protected, a germ runs into protected bodies and the chain breaks. This shelters newborn babies and people too ill to be vaccinated.\n\nSmallpox was ended this way. Health workers found each case and vaccinated everyone around that person. India's last case was in 1975, and the world was declared free of smallpox in 1980.",
+   "examples": [
+    "India's Pulse Polio drives, begun in 1995, gave drops to crores of children on the same days, with health workers going from door to door. India's last case of wild polio was in 2011.",
+    "Measles spreads so easily that about 95 people in every 100 must be protected to stop the chain."
+   ],
+   "perspectives": [
     {
      "who": "Historians of medicine, such as those who studied India's smallpox campaign",
      "explanation": "In the last push against smallpox, some people were vaccinated by force. The disease ended, and the force left distrust that later campaigns had to repair. How to weigh one person's choice against a town's safety is a question of fairness that science alone cannot settle."
@@ -353,14 +421,15 @@
      "explanation": "Their reasons differ: fear of side effects, a belief or faith, a bad time at a clinic, or a clinic that is far away. Doctors answer that the diseases are the larger risk, and that babies who cannot be vaccinated depend on the people around them. Both sides ask for open talk in which nobody is shamed."
     }
    ],
-   "art": "A crowd of figures, most carrying a small shield, with a germ's path bouncing off the shields and failing to reach an unshielded baby in the middle.",
-   "context": "This card explains how vaccines slow spread for a whole community, with the benefits, the side effects and the fairness questions."
+   "art": "A town of houses where most figures glow with shields and a germ stops at the edge.",
+   "context": "This card shows why many protected people shelter the rest."
   },
   {
-   "concept": "The germ is only part of the story: food, housing and health decide who falls ill",
+   "term": "Germs and how we live",
+   "concept": "Whether we fall ill depends on the germ and on how we live.",
    "status": "defined",
    "definition": "Meeting a germ does not always lead to illness. Whether a person falls ill depends also on the number of germs, the body's condition, and living conditions such as food, crowding and clean water.",
-   "description": "In 1892 the German doctor Max von Pettenkofer swallowed a drink full of cholera bacteria to show that germs alone do not cause disease. He had only a mild upset. He was wrong to think the bacteria were harmless, and right that something else matters too. About a quarter of all people are thought to carry tuberculosis bacteria quietly, and most never fall ill. Those who do are more often underfed or living in crowded rooms. In a trial in Jharkhand published in 2023, Anurag Bhargava, Madhavi Bhargava and their team gave extra food to families of tuberculosis patients. New cases in those families fell by about 40 in every 100.",
+   "description": "So far the germ has been the star, but meeting one is not the whole story.\n\nIn 1892 the German doctor Max von Pettenkofer swallowed a drink full of cholera bacteria to show that germs alone do not cause disease. He had only a mild upset. He was wrong to think the bacteria were harmless, and right that something else matters too.\n\nAbout a quarter of all people are thought to carry tuberculosis bacteria quietly, and most never fall ill. Those who do are more often underfed or living in crowded rooms.\n\nIn a trial in Jharkhand published in 2023, Anurag Bhargava, Madhavi Bhargava and their team gave extra food to families of tuberculosis patients. New cases in those families fell by about 40 in every 100.",
    "examples": [
     "A well-fed, rested body usually clears a cold in a week. The same cold can last longer in a child who is short of food or sleep.",
     "Tuberculosis deaths in Europe fell for many years as housing and food improved, long before medicines for tuberculosis existed.",
@@ -380,10 +449,11 @@
    "context": "This card shows that the same germ makes some people ill and not others, and why food and housing are part of prevention."
   },
   {
-   "concept": "Other animals and plants also act to slow the spread of illness",
+   "term": "How other beings defend",
+   "concept": "Ants, bees and plants also act to slow the spread of illness.",
    "status": "defined",
    "definition": "Living beings of many kinds sense infection among their own group and change what they do, which slows the spread. Biologists call this social immunity in animals who live together.",
-   "description": "People did not invent hygiene. Ants live in crowded nests where one infection could reach everyone. Sylvia Cremer's research group in Austria studied garden ants whose bodies carried fungus spores. Nestmates groomed the spores off them, and the ants changed who met whom inside the nest. Honeybee workers smell brood who are diseased, uncap those cells and carry the sick young out of the hive. Plants act too. A leaf under attack can let the cells round the infected spot die, which walls the germs in. Each of these beings senses a danger and decides what to do about the danger.",
+   "description": "People are not the only ones who face germs, and people did not invent hygiene.\n\nAnts live in crowded nests where one infection could reach everyone. Sylvia Cremer's research group in Austria studied garden ants whose bodies carried fungus spores. Nestmates groomed the spores off them, and the ants changed who met whom inside the nest.\n\nHoneybee workers smell brood who are diseased, uncap those cells and carry the sick young out of the hive. Plants act too. A leaf under attack can let the cells round the infected spot die, which walls the germs in.\n\nEach of these beings senses a danger and decides what to do about the danger.",
    "examples": [
     "Beekeepers call some colonies 'hygienic', because their workers find and remove diseased brood quickly.",
     "Mandrills, monkeys of Central Africa, have been seen to groom a groupmate less while that monkey carries gut parasites.",
@@ -403,10 +473,11 @@
    "context": "This card shows that ants, bees, monkeys and plants also break chains of infection."
   },
   {
-   "concept": "Catching an illness is nobody's fault, and blame helps germs spread",
+   "term": "No blame",
+   "concept": "Catching an illness is nobody's fault, and blame makes spread worse.",
    "status": "defined",
    "definition": "Germs pass between people who cannot see them, often before anyone feels ill. Blaming or shunning an ill person or group does not stop spread, and makes people hide illness.",
-   "description": "For centuries people with leprosy, tuberculosis and later HIV were driven away from their families and villages. The fear was understandable, because nobody knew the routes. Now the routes are known, and all three illnesses can be treated. Blame still does harm. A person who expects to be shamed hides a cough and avoids the clinic, so the chain goes on unseen. In 2015 the World Health Organization asked scientists to stop naming new diseases after places, peoples or animals, because such names had brought insult and harm. An illness begins somewhere by chance and could have begun anywhere.",
+   "description": "Last, a word about people. Germs travel by routes, not by anyone's fault.\n\nFor centuries people with leprosy, tuberculosis and later HIV were driven away from their families and villages. The fear was understandable, because nobody knew the routes. Now the routes are known, and all three illnesses can be treated.\n\nBlame still does harm. A person who expects to be shamed hides a cough and avoids the clinic, so the chain goes on unseen.\n\nIn 2015 the World Health Organization asked scientists to stop naming new diseases after places, peoples or animals, because such names had brought insult and harm. An illness begins somewhere by chance and could have begun anywhere.",
    "examples": [
     "In the early 1900s Mary Mallon, a cook in New York, carried typhoid bacteria and felt well. She was kept apart on an island for more than 20 years. Few other carriers are known to have been held for so long. People still argue about whether she was treated fairly.",
     "The word 'quarantine' comes from the Italian for forty. In the plague years of the 1300s CE, port cities such as Dubrovnik and Venice made ships wait for thirty days and then forty.",
@@ -426,10 +497,11 @@
    "context": "This card explains why blame is both unfair and harmful, and raises the hard question of keeping people apart."
   },
   {
-   "concept": "Why do colds and flu come in seasons? Nobody is sure",
+   "term": "Seasons of illness",
+   "concept": "Colds and flu rise in some seasons, and nobody is sure why.",
    "status": "debated",
    "definition": "Colds and flu rise at certain times of year, and the times differ from place to place. Scientists have several explanations and have not agreed on one.",
-   "description": "In cool countries flu peaks in winter. In much of India flu peaks in the monsoon, and in the north there is often a second rise in winter. The viruses are around all year, so something else must change. One idea is that rain and cold push people indoors, close together, with windows shut. Another is that flu viruses last longer in air of certain dampness. A third is that cold, dry air weakens the defences inside the nose. A fourth points to less sunlight and so less vitamin D in the body. Each idea has some evidence. Probably several act together, and the mix may differ between Chennai and Shimla.",
+   "description": "Remember the cold that passes round a class? Colds and flu also come in seasons, and this last puzzle is still open.\n\nIn cool countries flu peaks in winter. In much of India flu peaks in the monsoon, and in the north there is often a second rise in winter. The viruses are around all year, so something else must change.\n\nOne idea is that rain and cold push people indoors, close together, with windows shut. Another is that flu viruses last longer in air of certain dampness. A third is that cold, dry air weakens the defences inside the nose. A fourth points to less sunlight and so less vitamin D in the body.\n\nEach idea has some evidence. Probably several act together, and the mix may differ between Chennai and Shimla.",
    "examples": [
     "Schools reopening after a long holiday are often followed by a rise in colds, whatever the weather.",
     "In 2022 Benjamin Bleier and a team in Boston reported that cooling the nose by a few degrees weakened one of its defences against viruses."

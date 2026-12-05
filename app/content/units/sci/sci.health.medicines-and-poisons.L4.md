@@ -61,185 +61,399 @@
 - **Pressure**: A push on a surface or on the inside of something, spread over its area. *e.g.* Divers who breathe pure oxygen under high pressure can come to harm.
 
 ## Explanations
-### A medicine helps a living body, and a poison harms one · *defined*
+### Medicine and poison · *defined*
+**In short:** A medicine helps a living body, and a poison harms one.
+
 **Definition:** A medicine is a substance taken to prevent, ease or cure an illness. A poison is a substance that harms a living body when it gets inside or on it.
 
-When you have a fever, a grown-up may give you a syrup that brings the fever down. The syrup is a medicine. A substance is any kind of material: salt, water, sugar and the fever syrup are all substances. A poison is a substance that harms a living body. Rat poison, kerosene and the sap of the oleander bush are poisons to people. It is easy to think these are two separate kinds of things, kept on two separate shelves. The rest of this lesson shows why that picture is too simple. The same substance can sit on both shelves.
+This lesson starts with two words you already know.
+
+When you have a fever, a grown-up may give you a syrup that brings the fever down. The syrup is a medicine. A substance is any kind of material: salt, water, sugar and the fever syrup are all substances.
+
+Rat poison, kerosene and the sap of the oleander bush harm people, so they are poisons.
+
+It is easy to think these are two separate kinds of things, kept on two separate shelves. The rest of this lesson shows why that picture is too simple. The same substance can sit on both shelves.
 - e.g. Chlorine is added to city drinking water in tiny amounts to kill germs. Chlorine gas in the air is dangerous to breathe.
 - e.g. The science of poisons is called toxicology. The science of medicines is called pharmacology. In most colleges the two are taught side by side.
 - e.g. The old Greek word 'pharmakon' could mean both a remedy and a poison.
-### The amount taken is called the dose · *defined*
+### Dose · *defined*
+**In short:** The dose is how much you take at one time.
+
 **Definition:** A dose is the measured amount of a substance that enters a body at one time.
 
-A doctor does not say 'take some medicine'. A doctor says how much, how often and for how many days. The amount taken at one time is the dose. Doses are measured in small units. A milligram is one thousandth of a gram, and a gram is about the weight of a paper clip. A millilitre is one thousandth of a litre, and a teaspoon holds about five of them. Many medicines act in doses of a few milligrams, an amount of powder too small to pick up in your fingers. That is why tablets are made in factories, where machines weigh each dose, and why syrups come with a marked cup.
+To talk about harm and help, we first need a way to say how much.
+
+A doctor does not say 'take some medicine'. A doctor says how much, how often and for how many days. That 'how much' has a name: the dose.
+
+Doses are measured in small units. A gram is about the weight of a paper clip, and a milligram is one thousandth of a gram. A millilitre is one thousandth of a litre, and a teaspoon holds about five of them.
+
+Many medicines act in doses of a few milligrams, an amount of powder too small to pick up in your fingers. That is why tablets are made in factories, where machines weigh each dose, and why syrups come with a marked cup.
 - e.g. A kitchen teaspoon is not a measuring spoon. Spoons in one home can differ by half or more, so doctors ask that only the cup or dropper that came with the medicine is used.
 - e.g. The strength printed on a strip, such as '500 mg', is the amount of medicine in each tablet.
 - e.g. A whole tablet is mostly harmless filler, such as starch, which holds the tiny dose of medicine in a size a person can handle.
-### The dose makes the poison: even water and salt can harm in a large enough amount · *defined*
+### Dose and poison · *defined*
+**In short:** Too much of almost anything can harm.
+
 **Definition:** Almost any substance harms a body if the dose is large enough, and almost any poison is harmless if the dose is small enough.
 
-Your body needs salt. Nerves and muscles cannot work without it. Yet a very large amount of salt eaten at once can kill a person. Water is needed even more. Yet people who drank many litres within an hour or two, in contests, have died, because the water thinned the salt in their blood too far. This is very rare. On the other side, a pear seed holds a trace of a substance that gives off cyanide, a strong poison. One seed swallowed by accident does no harm, because the amount is so tiny. That is no reason to chew seeds. So harm depends on the amount. Toxicologists sum this up in five words: the dose makes the poison.
+Now that we can name a dose, we can ask what a dose does.
+
+Your body needs salt. Nerves and muscles cannot work without it. Yet a very large amount of salt eaten at once can kill a person.
+
+Water is needed even more. Yet people who drank many litres within an hour or two, in contests, have died, because the water thinned the salt in their blood too far. This is very rare.
+
+On the other side, a pear seed holds a trace of a substance that gives off cyanide, a strong poison. One seed swallowed by accident does no harm, because the amount is so tiny. That is no reason to chew seeds.
+
+Toxicologists sum this up in five words: the dose makes the poison.
 - e.g. Vitamin A is needed for eyesight. In very large doses, taken over weeks, vitamin A harms the liver and bones.
 - e.g. Oxygen keeps you alive. Divers who breathe pure oxygen under high pressure can have fits.
 - e.g. Iron tablets given for weak blood are helpful at the dose a doctor sets. A small child who swallows a handful, thinking they are sweets, can be badly harmed.
 - **The Charaka Samhita, a founding text of Ayurveda, put together about 2,000 years ago, by the usual dating:** The text teaches that even a strong poison can become an excellent medicine when given in the proper way. A medicine wrongly used acts as a poison.
 - **Paracelsus, a Swiss-German physician, writing about 1538:** He used mercury and other strong substances, and he defended this. He wrote that all things are poison, and that the dose alone decides whether a thing is a poison. Toxicology books usually begin with him.
 - **Toxicologists today:** The rule is a good first rule but has limits. Timing, the way in, and the kind of body also decide. And for a few substances, such as lead, no dose has been found that is safe.
-### Too little does nothing, the right amount helps, and too much harms · *defined*
+### The safe range · *defined*
+**In short:** Too little does nothing, the right amount helps, and too much harms.
+
 **Definition:** For every medicine there is a range of doses that helps without serious harm. Below it the medicine does nothing useful, and above it the medicine becomes a poison.
 
-Picture a line of doses from small to large. At the small end, a medicine does nothing you can notice. Further along, the medicine begins to help. Further still, harm begins. The stretch between 'helps' and 'harms' is the safe range. For some medicines the safe range is wide, and a small mistake does no damage. For others it is narrow, and the dose that helps is close to the dose that harms. Doctors measure the blood of patients on such medicines to keep the amount right. This is why 'a little extra to be sure' is a dangerous idea. Extra medicine moves a person along the line towards harm.
+If the dose decides the harm, then doses must run from 'nothing' to 'harm'.
+
+Picture a line of doses from small to large. At the small end, a medicine does nothing you can notice. Further along, it begins to help. Further still, harm begins. The stretch between 'helps' and 'harms' is the safe range.
+
+For some medicines the safe range is wide, and a small mistake does no damage. For others it is narrow, and the dose that helps is close to the dose that harms. Doctors measure the blood of patients on such medicines to keep the amount right.
+
+This is why 'a little extra to be sure' is a dangerous idea. Extra medicine moves a person along the line towards harm.
 - e.g. A common fever medicine is safe at the dose on the label, and harms the liver when much more is taken. The harm may not show for a day or two, so the person feels fine at first.
 - e.g. A heart medicine made from the foxglove plant has a narrow safe range. Doctors adjust the dose for each patient.
 - e.g. In your seed test, a pinch of salt did not stop the seeds, and two spoonfuls did. Somewhere between lies the dose where harm begins.
-### The same dose acts differently in different bodies · *defined*
+### Clearing away · *defined*
+**In short:** The body changes medicines and passes them out, so the amount in you falls.
+
+**Definition:** The liver changes medicines and poisons into forms the body can remove, and the kidneys pass them out in urine.
+
+A dose does not stay in the body. This matters for how we keep inside the safe range.
+
+A medicine does not stay in you for ever. As blood passes through the liver, the liver changes the medicine, bit by bit, into other substances. The kidneys filter these out into urine.
+
+So the amount in the blood rises after a dose and then falls. A doctor spaces the doses so that the amount stays inside the safe range: the next dose arrives as the last one fades.
+
+If a dose is taken too soon, the new dose piles on top of the old, and the amount can climb into the harmful zone. This is why 'take it again, it has not worked yet' is risky. Many medicines need an hour or so before they act.
+- e.g. A person whose liver or kidneys are weak clears medicines slowly, so the doctor lowers the dose.
+- e.g. The label says how many hours to leave between doses. A grown-up who gives a medicine often writes the time down, so that two carers do not each give a dose.
+### Half-life · *defined*
+**In short:** The half-life is the time the body takes to clear half of a dose.
+
+**Definition:** The time taken to clear half of a dose is called the half-life.
+
+Clearing takes time, and we can put a number on that time.
+
+Picture 100 small pieces of a medicine in the blood. After some hours, 50 are left. After the same number of hours again, 25 are left. Each wait, the amount halves.
+
+Scientists call the time for the amount to halve the half-life. Different medicines have very different half-lives.
+
+Doctors use the half-life to decide how often a medicine is taken. A short one means several doses a day, and a long one means a single dose.
+- e.g. Some medicines are cleared in a few hours and are taken several times a day. Others last a day or more and are taken once.
+### The route in · *defined*
+**In short:** How a substance gets into the body changes what it does.
+
+**Definition:** The route is the way a substance enters a body. The same substance can be harmless by one route and dangerous by another.
+
+Clearing starts once a substance is inside. So how does a substance get in?
+
+A substance must reach the blood to act on the whole body. There are several ways in. Each way in is a route.
+
+Something swallowed meets the acid of the stomach and then passes through the liver, which changes many substances before they go further. Something breathed in crosses the thin walls of the lungs and reaches the blood within seconds. Something put on the skin mostly stays out, though a few substances soak through. Something injected goes straight in.
+
+So the route changes the dose that arrives, and how fast. That is why some medicines come as syrup, some as a spray to breathe and some as an injection.
+- e.g. Insulin, a medicine for diabetes, must be injected. If it were swallowed, the stomach would digest it like food.
+- e.g. Smoke from a coal or wood fire in a closed room holds a gas called carbon monoxide. Breathed in, the gas takes the place of oxygen in the blood. This is why a room with a fire needs an open window.
+- e.g. The fumes from mixing two cleaning liquids can harm the lungs within minutes, though neither liquid was swallowed.
+### Bodies differ · *defined*
+**In short:** The same dose can act differently in different bodies.
+
 **Definition:** How a dose acts depends on the body that receives it: the body's size, age, species, and the body's own chemistry.
 
-A spoon of salt in a tumbler of water is very salty. The same spoon in a bucket is hardly noticed. In the same way, a dose that suits an adult is far too much for a small child. A child has less body for the dose to spread through. But a child is not simply a small adult. A young child's liver and kidneys handle some medicines more slowly and some faster. So a child's dose is worked out by a doctor from the child's weight and age, and never by guessing. Species differ too. Chocolate is a treat for people and a poison for dogs. One pain medicine that is safe for people kills cats.
+Even by the same route, the same dose does not act the same in every body.
+
+A spoon of salt in a tumbler of water is very salty. The same spoon in a bucket is hardly noticed. In the same way, a dose that suits an adult is far too much for a small child. A child has less body for the dose to spread through.
+
+But a child is not simply a small adult. A young child's liver and kidneys handle some medicines more slowly and some faster. So a doctor works out a child's dose from the child's weight and age, and never by guessing.
+
+Species differ too. Chocolate is a treat for people and a poison for dogs. One pain medicine that is safe for people kills cats.
 - e.g. Diclofenac is a pain medicine that is safe for cattle and people at the right dose. It killed crores of India's vultures, who fed on the bodies of treated cattle.
 - e.g. For a few people, a trace of peanut or a single bee sting sets off a dangerous reaction called an allergy. For them, a dose that others never notice is too much.
 - e.g. People differ in the genes that build the liver's medicine-handling tools. The same tablet may act strongly in one person and weakly in another.
 - e.g. Onions and grapes, which people eat safely, can harm dogs.
-### The way in matters: swallowed, breathed, on the skin or into the blood · *defined*
-**Definition:** The route is the way a substance enters a body. The same substance can be harmless by one route and dangerous by another.
+### Poisons that build up · *defined*
+**In short:** Some poisons pile up slowly, from a tiny dose every day.
 
-A substance must reach the blood to act on the whole body. There are several ways in. Something swallowed meets the acid of the stomach and then passes through the liver, which changes many substances before they go further. Something breathed in crosses the thin walls of the lungs and reaches the blood within seconds. Something put on the skin mostly stays out, though a few substances soak through. Something injected goes straight in. So the route changes the dose that arrives, and how fast. That is why some medicines come as syrup, some as a spray to breathe and some as an injection.
-- e.g. Insulin, a medicine for diabetes, must be injected. If it were swallowed, the stomach would digest it like food.
-- e.g. Smoke from a coal or wood fire in a closed room holds a gas called carbon monoxide. Breathed in, the gas takes the place of oxygen in the blood. This is why a room with a fire needs an open window.
-- e.g. The fumes from mixing two cleaning liquids can harm the lungs within minutes, though neither liquid was swallowed.
-### The body clears a medicine away, which is why doses are spaced · *defined*
-**Definition:** The liver changes medicines and poisons into forms the body can remove, and the kidneys pass them out in urine. The time taken to clear half of a dose is called the half-life.
-
-A medicine does not stay in you for ever. As blood passes through the liver, the liver changes the medicine, bit by bit, into other substances. The kidneys filter these out into urine. So the amount in the blood rises after a dose and then falls. A doctor spaces the doses so that the amount stays inside the safe range: the next dose arrives as the last one fades. If a dose is taken too soon, the new dose piles on top of the old, and the amount can climb into the harmful zone. This is why 'take it again, it has not worked yet' is risky. Many medicines need an hour or so before they act.
-- e.g. Some medicines are cleared in a few hours and are taken several times a day. Others last a day or more and are taken once.
-- e.g. A person whose liver or kidneys are weak clears medicines slowly, so the doctor lowers the dose.
-- e.g. The label says how many hours to leave between doses. A grown-up who gives a medicine often writes the time down, so that two carers do not each give a dose.
-### Some poisons build up: a tiny dose every day for years · *defined*
 **Definition:** A cumulative poison is one that the body removes very slowly, so that small daily doses add up over months or years.
 
-Not every poisoning is sudden. The body clears some substances so slowly that small daily amounts pile up. Lead is one. Lead from old paint, some factory waste and some coloured powders can enter a child bit by bit and harm the growing brain. In the early 1980s, the skin doctor K. C. Saha in Kolkata saw villagers with dark spots and hard patches on their skin. He traced them to arsenic, a poison that occurs naturally in some rocks, in water from deep hand-pumps. The chemist Dipankar Chakraborti then tested tens of thousands of water samples from wells across West Bengal. The water looked and tasted clean. The harm came from drinking it for years.
+Sometimes the body clears a substance so slowly that it cannot keep up.
+
+Not every poisoning is sudden. Lead is one that piles up. Lead from old paint, some factory waste and some coloured powders can enter a child bit by bit and harm the growing brain.
+
+In the early 1980s, the skin doctor K. C. Saha in Kolkata saw villagers with dark spots and hard patches on their skin. He traced them to arsenic, a poison that occurs naturally in some rocks, in water from deep hand-pumps. The chemist Dipankar Chakraborti then tested tens of thousands of water samples from wells across West Bengal.
+
+The water looked and tasted clean. The harm came from drinking it for years.
 - e.g. The World Health Organization says no level of lead in the blood is known to be safe for children.
 - e.g. Khesari dal, a hardy pulse, is harmless as a small part of meals. In past famines, families who had little else ate it as their main food for months, and many were left with weak legs. India restricted its sale for decades.
 - e.g. Mercury from factory waste can build up in fish, and then in the people and birds who eat the fish.
-### Every medicine has side effects, and a doctor weighs help against harm · *defined*
+### Side effects · *defined*
+**In short:** Every medicine has side effects, so a doctor weighs help against harm.
+
 **Definition:** A side effect is an effect of a medicine other than the one it was taken for. All medicines that act on the body have some.
 
-A medicine travels in the blood to the whole body, and so it acts in more places than the one that is ill. A medicine for a runny nose may make a person sleepy. A strong pain medicine may upset the stomach. These unwanted effects are called side effects. No medicine that does anything is free of them. So a doctor weighs two things. How much will this help? How likely, and how bad, is the harm? For a mild cold that will pass by itself, even a small risk may not be worth taking. For a dangerous illness, a medicine with strong side effects may still be the right choice.
+We now know a medicine must suit the dose and the body. There is one more cost to weigh.
+
+A medicine travels in the blood to the whole body, and so it acts in more places than the one that is ill. A medicine for a runny nose may make a person sleepy. A strong pain medicine may upset the stomach.
+
+No medicine that does anything is free of such effects. So a doctor weighs two things. How much will this help? How likely, and how bad, is the harm?
+
+For a mild cold that will pass by itself, even a small risk may not be worth taking. For a dangerous illness, a medicine with strong side effects may still be the right choice.
 - e.g. The folded paper inside a medicine box lists the known side effects, from common to very rare.
 - e.g. Medicines for cancer often cause hair loss and sickness, and are used because the illness is far more dangerous.
 - e.g. Sometimes the best choice is no medicine: rest, water and time. Most colds end this way.
-### Some of the deadliest poisons have become medicines · *defined*
+### Poisons as medicines · *defined*
+**In short:** A very strong poison, in a tiny measured dose, can be a medicine.
+
 **Definition:** A substance that acts very strongly on the body can be a poison in an ordinary amount and a medicine in a very small, measured amount.
 
-A poison is dangerous because a little of it changes something important in the body. That same strength can be put to use. A bacterium who grows in badly preserved food makes botulinum toxin, the most powerful poison known. An amount too small to see can stop a person's breathing muscles. Doctors inject far tinier, measured doses to relax muscles that are locked in painful cramp. Hunters in South America tipped their arrows with curare, a plant poison that stops muscles. Since the 1940s surgeons have used medicines based on curare to keep a patient's muscles still during an operation. Each of these is safe only in trained hands.
+Side effects show that a strong effect cuts both ways. Sometimes that strength is exactly what is needed.
+
+A poison is dangerous because a little of it changes something important in the body. Bacteria are tiny living cells. One kind, who grows in badly preserved food, makes botulinum toxin, the most powerful poison known. An amount too small to see can stop a person's breathing muscles. Doctors inject far tinier, measured doses to relax muscles that are locked in painful cramp.
+
+Hunters in South America tipped their arrows with curare, a plant poison that stops muscles. Since the 1940s surgeons have used medicines based on curare to keep a patient's muscles still during an operation. Each of these is safe only in trained hands.
 - e.g. Warfarin stops blood from clotting. It was sold as a rat poison from the late 1940s. In small measured doses it has protected many people from dangerous clots.
 - e.g. A medicine for high blood pressure was designed in the 1970s by copying a substance in the venom of a Brazilian pit viper.
 - e.g. Arsenic is a famous poison. In the 1970s Zhang Tingdong in Harbin, China, studied a compound of arsenic after reports of its use in a local remedy. It is now a standard treatment for one kind of blood cancer.
-### Many medicines began as a plant's own defence, and healers found them long before chemists did · *defined*
+### Medicines from plants · *defined*
+**In short:** Many medicines began as a plant's own defence, and healers found them first.
+
 **Definition:** Plants make strong chemicals to protect themselves from being eaten. People in many lands learnt to use some of these, in small doses, as medicines.
 
-A plant cannot run from a caterpillar. Many plants defend themselves with chemicals that upset the body of an animal who eats them. In a small dose, some of these chemicals do something useful in a human body. Healers found many of them by long experience. Ayurvedic texts describe the root of sarpagandha for calming the mind. In 1949 the Mumbai heart doctor Rustom Jal Vakil reported careful tests showing that it lowered high blood pressure, and a medicine was made from it. In China in the early 1970s, Tu Youyou searched old remedy books for a cure for malaria. A handbook written about 1,700 years ago gave her the clue to prepare a wormwood plant with cold water. The medicine she found has saved lakhs of lives.
+Many of the poisons turned into medicines first came from plants.
+
+A plant cannot run from a caterpillar. Many plants defend themselves with chemicals that upset the body of an animal who eats them. In a small dose, some of these chemicals do something useful in a human body.
+
+Healers found many of them by long experience. Ayurvedic texts describe the root of sarpagandha for calming the mind. In 1949 the Mumbai heart doctor Rustom Jal Vakil reported careful tests showing that it lowered high blood pressure, and a medicine was made from it.
+
+In China in the early 1970s, Tu Youyou searched old remedy books for a cure for malaria. A handbook written about 1,700 years ago gave her the clue to prepare a wormwood plant with cold water. The medicine she found has saved lakhs of lives.
 - e.g. Willow bark was chewed for pain in many old cultures. A medicine based on its active substance, aspirin, was made at the Bayer company in 1897. The chemist Felix Hoffmann is usually credited. His colleague Arthur Eichengrün later said the work was done under his direction, and some historians agree.
 - e.g. The pink periwinkle grows by roadsides all over India. It is called nithyakalyani in Tamil and sadabahar in Hindi. In the 1950s and 1960s a medicine made from this plant greatly raised the number of children who survive a kind of blood cancer. Never eat the plant: the leaves are poisonous.
 - e.g. Quinine, from the bark of the cinchona tree of the Andes mountains, was the main medicine for malaria for about three hundred years.
 - **Drug companies and many chemists:** A plant remedy holds many chemicals in amounts that vary from plant to plant. Finding the one active chemical, and making it pure, gives a dose that can be measured exactly.
 - **Many Ayurvedic, Siddha and Chinese practitioners:** A remedy is made of several plants prepared together, and they act together. Pulling out one chemical loses the balance that makes the whole remedy safe.
 - **Indian scientists and officials who fought 'biopiracy', such as R. A. Mashelkar:** In 1995 a patent was granted in the United States on the use of turmeric to heal wounds. India's council for scientific research challenged it with old Indian texts, and the patent was cancelled in 1997. Knowledge that communities built over centuries should be credited and should not be claimed by others.
-### The safe dose is found by testing, and people disagree about testing on animals · *debated*
+### Testing a new medicine · *debated*
+**In short:** The safe dose is found by testing, and people disagree about animal tests.
+
 **Definition:** Before a new medicine is given to people, its harmful dose is measured in the laboratory, by law usually including tests on animals. Whether this is right, and how well it works, is argued.
 
-How does anyone know the safe range of a new medicine? It is tested in steps. First come cells grown in dishes, then animals such as mice and rats, then a few healthy adult volunteers, then patients. The need for this was learnt painfully. In the late 1950s a medicine called thalidomide was sold in many countries to pregnant women for sickness. It had seemed harmless in rats. Thousands of babies were born with short or missing limbs. In the United States, the reviewer Frances Oldham Kelsey had refused to approve it, because she judged the safety evidence too thin. After that, most countries demanded more testing, including on pregnant animals of more than one species.
+So how does anyone find the safe range of a new medicine? It is tested in steps.
+
+First come cells grown in dishes, then animals such as mice and rats, then a few healthy adult volunteers, then patients.
+
+The need for this was learnt painfully. In the late 1950s a medicine called thalidomide was sold in many countries to pregnant women for sickness. It had seemed harmless in rats. Thousands of babies were born with short or missing limbs.
+
+In the United States, the reviewer Frances Oldham Kelsey had refused to approve it, because she judged the safety evidence too thin. After that, most countries demanded more testing, including on pregnant animals of more than one species.
 - e.g. In 1927 J. W. Trevan devised a test that finds the dose which kills half of a group of animals. It was used for decades and is now replaced, in most places, by tests that use far fewer animals.
 - e.g. India banned the testing of cosmetics on animals in 2014.
 - e.g. Engineers now build 'organs on chips': tiny channels lined with living human cells, which may predict some harms better than a mouse can.
 - **Most medicine regulators and many medical scientists:** A whole living body can show harms that cells in a dish cannot, such as damage to an unborn baby. Until better methods are proven, animal tests protect people. The thalidomide babies show the cost of testing too little.
 - **Peter Singer, in his book of 1975, and animal-protection groups:** A mouse or a monkey can suffer as we can. Causing suffering to one being for the benefit of another needs a far stronger reason than convenience. Many tests are repeated needlessly.
 - **William Russell and Rex Burch, in 1959, and scientists who build new test methods:** They proposed three aims: replace animals where possible, use fewer animals, and make tests cause less pain. Animals also often fail to predict what happens in people, as thalidomide in rats showed. So better methods would help both.
-### Antibiotics act on bacteria and do nothing to viruses · *defined*
-**Definition:** An antibiotic is a medicine that kills bacteria or stops them multiplying. Antibiotics have no effect on viruses, who cause colds, influenza and many other illnesses.
+### Antibiotics · *defined*
+**In short:** Antibiotics act on bacteria and do nothing to viruses.
 
-Bacteria are tiny living cells. An antibiotic harms a part that bacterial cells have and human cells lack, such as the bacterial cell wall. So the dose that kills the bacteria leaves the person unharmed. A virus is far smaller and has none of those parts. A virus multiplies inside a person's own cells. So an antibiotic taken for a cold does no good, and still brings side effects. There is a further cost. Each time antibiotics are used, a few bacteria who happen to resist them survive and multiply. Over years, whole kinds of bacteria become resistant, and the medicine stops working for everyone. Alexander Fleming, who noticed penicillin in 1928, gave this warning in 1945.
-- e.g. A grown-up can show you the back of a strip of antibiotic tablets in India, and you need not touch it. Since 2016 many carry a red line, which means: only with a doctor's prescription.
+**Definition:** An antibiotic is a medicine that kills bacteria or stops them multiplying. It has no effect on viruses, who cause colds, influenza and many other illnesses.
+
+Now we look at medicines for illnesses caused by germs. Two kinds of germs matter here.
+
+Bacteria are tiny living cells. An antibiotic harms a part that bacterial cells have and human cells lack, such as the bacterial cell wall. So the dose that kills the bacteria leaves the person unharmed.
+
+A virus is far smaller and has none of those parts. A virus multiplies inside a person's own cells.
+
+So an antibiotic taken for a cold does no good, and still brings side effects.
 - e.g. Penicillin became a usable medicine through the work of Howard Florey, Ernst Chain and Norman Heatley in Oxford around 1940. Heatley, who built the equipment, is often left out of the story.
 - e.g. The Indian biochemist Yellapragada Subbarow led an American laboratory. There, in the 1940s, one of the first antibiotics that acts against many kinds of bacteria was found.
+### Resistance · *defined*
+**In short:** Using antibiotics too often makes bacteria resistant, and the medicine stops working.
+
+**Definition:** Resistance is when a kind of bacteria is no longer harmed by an antibiotic.
+
+Antibiotics carry one more cost, and it falls on everyone.
+
+Each time antibiotics are used, a few bacteria who happen to resist them survive and multiply. Over years, whole kinds of bacteria become resistant, and the medicine stops working for everyone.
+
+Alexander Fleming, who noticed penicillin in 1928, gave this warning in 1945.
+
+This is why antibiotics are used only when needed, and why many strips now carry a red line.
+- e.g. A grown-up can show you the back of a strip of antibiotic tablets in India, and you need not touch it. Since 2016 many carry a red line, which means: only with a doctor's prescription.
 - e.g. In 2012, doctors from across India met in Chennai and wrote a plan, the Chennai Declaration, to slow the spread of resistance.
-### A vaccine is a small, safe lesson for the body's defences · *defined*
+### Vaccines · *defined*
+**In short:** A vaccine is a small, safe lesson for the body's defences.
+
 **Definition:** A vaccine contains a weakened or killed germ, or a harmless part of one. It teaches the body to recognise that germ, so that the body can fight the real one quickly.
 
-Your body learns to fight a germ by meeting that germ. A vaccine lets the body learn without the danger of the illness. Here the dose idea returns in a new form. A whole, living smallpox virus could kill. A weakened relative, or a harmless piece, gives the lesson without the disease. Long before modern vaccines, people in India, China, Africa and Turkey protected children against smallpox by scratching in a little matter from a mild case. In 1796 the English doctor Edward Jenner tested a safer method, using the milder cowpox. Smallpox was declared gone from the whole world in 1980. India has had no new polio case since January 2011.
+Antibiotics cannot stop viruses, but another kind of medicine works before the illness starts.
+
+Your body learns to fight a germ by meeting that germ. A vaccine lets the body learn without the danger of the illness. Here the dose idea returns in a new form. A whole, living smallpox virus could kill. A weakened relative, or a harmless piece, gives the lesson without the disease.
+
+Long before modern vaccines, people in India, China, Africa and Turkey protected children against smallpox by scratching in a little matter from a mild case. In 1796 the English doctor Edward Jenner tested a safer method, using the milder cowpox.
+
+Smallpox was declared gone from the whole world in 1980. India has had no new polio case since January 2011.
 - e.g. Most side effects of vaccines are mild and short: a sore arm, or a day of fever.
 - e.g. Serious side effects are rare, and they are real. Very rarely, the live polio drops themselves caused paralysis. This is one reason many countries have moved to an injected polio vaccine made from killed virus.
 - e.g. In 1998 a paper claimed that one childhood vaccine caused autism. It was later found to be dishonest and was withdrawn. Studies of lakhs of children in several countries found no such link.
 - **The World Health Organization and nearly all children's doctors:** Vaccines have prevented crores of deaths. For each vaccine in the standard list, the risk from the disease is far greater than the risk from the vaccine.
 - **Parents and carers who hesitate:** A parent is asked to give something to a healthy child, and even a rare harm weighs heavily. Trust has sometimes been damaged by rushed campaigns and by officials who did not explain or listen. These worries deserve honest answers, with the numbers.
 - **Historians of medicine:** The older scratching method was described in Bengal by a British writer in 1767 and was known in China centuries earlier. In Boston in 1721, an enslaved African man named Onesimus taught it to his owner. Historians disagree about how old the practice was in India. The usual story that begins with Jenner leaves these people out.
-### India has several systems of medicine, and each must answer the same question: how do we know it works? · *debated*
+### Systems of medicine · *debated*
+**In short:** India has many systems of medicine, old and new.
+
 **Definition:** India officially recognises modern medicine. It also recognises older systems: Ayurveda, Siddha, Unani, Sowa-Rigpa, yoga and naturopathy, and homeopathy. They differ in their ideas of the body and in how far their remedies have been tested.
 
-Many Indian families use more than one kind of medicine. Ayurveda grew in India over more than 2,000 years. Siddha grew in the Tamil country and uses many minerals as well as plants. Unani came from Greek and Arab medicine. Sowa-Rigpa is the Tibetan system, practised in Ladakh and Sikkim. Homeopathy was begun in Germany in 1796. Home remedies, such as ginger for a sore throat, are passed on in every family. A fair test of any remedy, old or new, gives it to some patients and not to others, chosen by chance, and compares them. By such tests some traditional remedies work, some do not, and most have never been tested.
+Vaccines belong to modern medicine, but many families use other kinds of medicine too.
+
+Ayurveda grew in India over more than 2,000 years. Siddha grew in the Tamil country and uses many minerals as well as plants. Unani came from Greek and Arab medicine. Sowa-Rigpa is the Tibetan system, practised in Ladakh and Sikkim.
+
+Homeopathy was begun in Germany in 1796. Home remedies, such as ginger for a sore throat, are passed on in every family.
+
+Many Indian families use more than one kind. So we need a fair way to ask of each of them: does it work?
+- e.g. Honey is a common home remedy for coughs. Doctors warn that it must never be given to a baby under one year old.
+- **Practitioners of Ayurveda, Siddha and Unani:** These systems treat the whole person, with diet and habits as well as remedies, and they hold centuries of careful observation. A trial designed for one pure chemical does not fit a treatment that is adjusted for each patient.
+- **Homeopaths, and the scientific reviews of homeopathy:** Homeopaths hold that a substance diluted many times over still carries a healing effect, and many patients report feeling better. Large reviews, such as one by Australia's medical research council in 2015, found no reliable evidence that it works for any health condition. Chemists add that at the usual dilutions not one molecule of the starting substance is left.
+### A fair test · *debated*
+**In short:** A fair test compares patients chosen by chance, and any remedy can face one.
+
+**Definition:** A fair test gives a remedy to some patients and not to others, chosen by chance, and compares them.
+
+Whatever the system, the question is the same: how do we know a remedy works?
+
+Imagine two groups of patients. Chance decides who goes in which group. One group gets the remedy and the other does not. Then we compare how they do.
+
+By such tests some traditional remedies work, some do not, and most have never been tested. The same fair test applies to old remedies and new ones.
+
+Oral rehydration, turmeric and shop-bought Ayurvedic products show what such evidence can tell us.
 - e.g. Oral rehydration solution was proved in the field by Dilip Mahalanabis among refugees near Kolkata in 1971. It has saved crores of children with diarrhoea. An earlier report of a similar mixture, by Hemendra Nath Chatterjee of Kolkata in 1953, was largely overlooked.
 - e.g. Turmeric has clear effects on cells in a dish. Trials in people have mostly been small or unclear, partly because the body takes in very little of its active substance.
 - e.g. In 2004 Robert Saper tested Ayurvedic products sold in shops in Boston, in the United States. About one in five contained lead, mercury or arsenic. Practitioners replied that correctly prepared mineral medicines are safe. Doctors advise buying from trusted makers and telling your doctor about every remedy you take.
-- e.g. Honey is a common home remedy for coughs. Doctors warn that it must never be given to a baby under one year old.
-- **Practitioners of Ayurveda, Siddha and Unani:** These systems treat the whole person, with diet and habits as well as remedies, and they hold centuries of careful observation. A trial designed for one pure chemical does not fit a treatment that is adjusted for each patient.
 - **Doctors and scientists who ask for trials, such as the group around the journal Indian Journal of Medical Ethics:** Long use shows that a remedy is not quickly harmful. It cannot show that the remedy works, because most illnesses get better by themselves. Every system, modern medicine included, should be held to the same tests.
 - **Scientists who work between the systems, such as Ashok Vaidya:** Traditional use is a valuable guide to what to test first. Start from the remedy that healers already use on people, and work back to find out how and whether it acts.
-- **Homeopaths, and the scientific reviews of homeopathy:** Homeopaths hold that a substance diluted many times over still carries a healing effect, and many patients report feeling better. Large reviews, such as one by Australia's medical research council in 2015, found no reliable evidence that it works for any health condition. Chemists add that at the usual dilutions not one molecule of the starting substance is left.
-### Nobody can tell a medicine or a poison by looking, smelling or tasting, so a child never takes or tests one alone · *defined*
+### The safety rule · *defined*
+**In short:** A child takes a medicine only from a trusted grown-up, and never tests an unknown thing.
+
 **Definition:** The safety rule: a child takes a medicine only when a trusted grown-up gives it, and never tastes or tests an unknown substance.
 
-Many tablets are small, round and brightly coloured, like sweets. Many syrups are sweet. Camphor tablets look like sugar or peppermints. Kerosene in a soft-drink bottle looks like a drink. Your senses cannot tell you what a substance is, or what dose is in it. Tasting to find out is itself the danger, because one mouthful may be the harmful dose. So the rule has no exceptions. You take a medicine only when a grown-up who cares for you gives it to you. You never take a medicine meant for someone else. You never taste a tablet, liquid, berry, seed or powder to see what it is. If you are unsure, you ask.
+All this shows why we cannot judge a dose or a body by eye.
+
+Many tablets are small, round and brightly coloured, like sweets. Many syrups are sweet. Camphor tablets look like sugar or peppermints. Kerosene in a soft-drink bottle looks like a drink. Your senses cannot tell you what a substance is, or what dose is in it.
+
+Tasting to find out is itself the danger, because one mouthful may be the harmful dose. So the rule has no exceptions.
+
+You take a medicine only when a grown-up who cares for you gives it to you. You never take a medicine meant for someone else. You never taste a tablet, liquid, berry, seed or powder to see what it is. If you are unsure, you ask.
 - e.g. A grown-up can read a medicine strip with you, and you need not touch it. It shows the name of the medicine, the strength of each tablet, and the expiry date after which it should not be used. A red line means it is sold only with a doctor's prescription.
 - e.g. A medicine prescribed for one person in the home is chosen for that person's body and illness. It is not for anyone else, even with the same symptoms.
 - e.g. Calling a medicine 'a sweet' to persuade a small child to take it teaches the child that tablets are sweets. Doctors ask families to call medicine by its name.
-### Poisons are kept in most homes, and three habits keep them safe · *defined*
+### Household poisons · *defined*
+**In short:** Many homes hold useful things that can harm, and three habits keep them safe.
+
 **Definition:** A household poison is a useful product that can harm a body. It harms if swallowed, breathed in, or splashed on skin or eyes. Examples are a cleaning liquid, kerosene, an insect killer and a medicine.
 
-Most homes hold substances that are useful and also harmful. Toilet cleaner, bleach, floor cleaner, kerosene, mosquito-repellent liquid, rat poison, mothballs, camphor, paint thinner and every medicine belong on this list. Three habits prevent nearly all accidents. First, keep them up and away: on a high shelf or in a closed cupboard, out of the reach of small children. Second, keep them in their own containers, with the label on. Never pour kerosene or a cleaner into a drink bottle. Third, never mix two cleaning products. Bleach mixed with an acid toilet cleaner gives off chlorine, a gas that burns the lungs. Many products carry a warning picture. Learn to spot it.
+The rule matters most at home, where useful and harmful things sit side by side.
+
+Toilet cleaner, bleach, floor cleaner, kerosene, mosquito-repellent liquid, rat poison, mothballs, camphor, paint thinner and every medicine belong on this list.
+
+Three habits prevent nearly all accidents. First, keep them up and away: on a high shelf or in a closed cupboard, out of the reach of small children. Second, keep them in their own containers, with the label on. Never pour kerosene or a cleaner into a drink bottle.
+
+Third, never mix two cleaning products. Bleach mixed with an acid toilet cleaner gives off chlorine, a gas that burns the lungs. Many products carry a warning picture. Learn to spot it.
 - e.g. Doctors in India report that kerosene kept in old soft-drink bottles is a common cause of poisoning in small children.
 - e.g. Even a small amount of camphor, swallowed by a young child, can cause fits.
 - e.g. Old and expired medicines should be cleared out by a grown-up. A chemist's shop can advise how to dispose of them.
-### Poisonous plants of India: look, and do not touch or taste · *defined*
+### Poisonous plants · *defined*
+**In short:** Look at poisonous plants, and do not touch or taste them.
+
 **Definition:** Some common Indian plants carry strong poisons in their sap, leaves or seeds. They are safe to look at and unsafe to chew, taste or rub on skin.
 
-Some of the prettiest plants on Indian roadsides defend themselves with poison. The oleander, called arali in Tamil and kaner in Hindi, has pink, white or yellow flowers. Every part acts on the heart. Datura has white trumpet flowers and spiky fruit. The glossy red-and-black seeds of the gunja or kundumani vine were once used by goldsmiths as weights, and hold a strong poison inside. The castor plant gives a useful oil, yet the seed itself is poisonous. The flame lily, which is the state flower of Tamil Nadu, is poisonous in every part. None of these harms a person who only looks. The rule for any plant you do not know as food is simple: look, and do not put any part in your mouth.
+The same care applies outside the house.
+
+Some of the prettiest plants on Indian roadsides defend themselves with poison. The oleander, called arali in Tamil and kaner in Hindi, has pink, white or yellow flowers. Every part acts on the heart. Datura has white trumpet flowers and spiky fruit.
+
+The glossy red-and-black seeds of the gunja or kundumani vine were once used by goldsmiths as weights, and hold a strong poison inside. The castor plant gives a useful oil, yet the seed itself is poisonous. The flame lily, which is the state flower of Tamil Nadu, is poisonous in every part.
+
+None of these harms a person who only looks. The rule for any plant you do not know as food is simple: look, and do not put any part in your mouth.
 - e.g. Some foods are poisonous until cooked properly. Raw or half-cooked rajma can cause vomiting, so the beans are soaked and boiled hard. Tapioca root, called kappa in Kerala, is peeled and boiled to remove a substance that gives off cyanide.
 - e.g. A potato that has turned green in the light holds more of a natural poison in the skin. Cooks cut the green part away or throw the potato out.
 - e.g. Parthenium, a weed with small white flowers that has spread across India, gives many people an itchy skin rash.
 - e.g. Wash your hands after handling garden plants, and never use a twig from an unknown shrub to stir or skewer food.
 - **Gardeners, temple-keepers and city planners:** Oleander is hardy, flowers all year and is offered in worship. Planted where small children do not play unwatched, it harms nobody.
 - **Siddha and Ayurvedic practitioners:** Several of these plants are used as medicines after long purifying steps and in tiny measured doses, by trained practitioners only. The texts themselves list them as poisons.
-### Venom is injected, and poison is eaten or touched: the snakes, scorpions and toads of India · *defined*
+### Venom and poison · *defined*
+**In short:** Venom is injected, and poison is eaten or touched.
+
 **Definition:** Venom is a poison that an animal delivers by biting or stinging. A poisonous animal, by contrast, harms those who eat or touch them.
 
-A cobra is venomous: the venom is pushed in through hollow teeth. A toad is poisonous: glands in the skin ooze a bitter substance that sickens an animal who bites the toad. India has roughly 300 kinds of snakes by the usual count, and most are harmless to people. Four cause most serious bites: the spectacled cobra, the common krait, Russell's viper and the saw-scaled viper. A snake makes venom to catch food such as rats, and bites a person only when stepped on, grabbed or cornered. Snakes eat the rats who eat stored grain, so farmers gain from them. The rule is the same as for plants. Look from a distance. Never touch, even a snake who seems dead.
+Animals can harm too, and the word we use depends on how.
+
+A cobra is venomous: the venom is pushed in through hollow teeth. A toad is poisonous: glands in the skin ooze a bitter substance that sickens an animal who bites the toad.
+
+India has roughly 300 kinds of snakes by the usual count, and most are harmless to people. Four cause most serious bites: the spectacled cobra, the common krait, Russell's viper and the saw-scaled viper.
+
+A snake makes venom to catch food such as rats, and bites a person only when stepped on, grabbed or cornered. Snakes eat the rats who eat stored grain, so farmers gain from them. The rule is the same as for plants. Look from a distance. Never touch, even a snake who seems dead.
 - e.g. A large study of deaths across India, the Million Death Study, estimated about 58,000 snakebite deaths a year from 2000 to 2019. Other estimates are lower. Most of them live in villages far from a hospital. With quick hospital care, most bitten people recover, which is why the steps below matter.
 - e.g. The only cure for a venomous bite is antivenom. It is made by giving a horse small, rising doses of venom, which harm the horse little. The defensive substances that the horse's blood makes are then collected. The French doctor Albert Calmette developed the method in the 1890s.
 - e.g. Near Chennai, a cooperative of the Irula people, founded in 1978, catches snakes, collects venom for India's antivenom makers and releases the snakes again.
 - e.g. In Maharashtra in the 1980s, the village doctor Himmatrao Bawaskar worked out a treatment for the sting of the Indian red scorpion. It sharply cut the number of deaths.
 - **Makers of India's antivenom:** One antivenom, made against the venoms of the four main snakes, is sent to hospitals across the country and has saved very many lives.
 - **Kartik Sunagar and his team at the Indian Institute of Science, Bengaluru, in studies from 2019:** The venom of one species differs from region to region, and India has other dangerous snakes beyond the four. Tests showed that the standard antivenom works poorly against some of these venoms. Region-wise antivenoms are needed.
-### What to do if someone swallows something harmful or is bitten · *defined*
+### If someone is harmed · *defined*
+**In short:** Tell a grown-up, call 112, and get to a doctor fast.
+
 **Definition:** The emergency steps: tell a grown-up at once, call 112, and get the person to a doctor or the nearest hospital.
 
-If you think someone has swallowed a medicine by mistake, a cleaning liquid, kerosene, a plant or anything unknown, do three things. Tell a grown-up straight away, even if you are afraid of being scolded. Call 112, the one number for any emergency in India. Get the person to a doctor or the nearest hospital, and take the bottle, strip or plant along, so that the doctor knows what was swallowed. Do not try to make the person vomit, and do not give anything to eat or drink, unless a doctor tells you to. For a snakebite the steps are: keep the person still, get to a hospital, and call 112. Speed and calm matter most.
+If a harmful thing does get in, speed and calm matter most.
+
+If you think someone has swallowed a medicine by mistake, a cleaning liquid, kerosene, a plant or anything unknown, do three things. Tell a grown-up straight away, even if you are afraid of being scolded. Call 112, the one number for any emergency in India.
+
+Get the person to a doctor or the nearest hospital, and take the bottle, strip or plant along, so that the doctor knows what was swallowed. Do not try to make the person vomit, and do not give anything to eat or drink, unless a doctor tells you to.
+
+For a snakebite the steps are: keep the person still, get to a hospital, and call 112.
 - e.g. A person may look well for hours after swallowing too much of some medicines. They still need a doctor at once.
 - e.g. Keeping a bitten person still slows the spread of venom. Carry the person if you can.
 - e.g. Home cures and prayers comfort many families, and they do not stop venom. Only antivenom, given in a hospital, does. The sooner the person arrives, the better it works.
 - e.g. Practise now: who would you tell, and where is the nearest hospital to your home?
-### Other animals use medicines and poisons too · *defined*
+### Animals use them too · *defined*
+**In short:** Other animals use medicines and poisons too.
+
 **Definition:** Many animals choose particular plants when ill, or borrow poisons from plants for their own defence. The study of this is called zoopharmacognosy.
 
-People are not the only animals who know about doses. In 1987, in Tanzania, the scientist Michael Huffman and the tracker and healer Mohamedi Seifu Kalunde watched a sick chimpanzee. She chewed the bitter inside of a shrub that chimpanzees normally avoid, and by the next day she had recovered. People of the region use the same plant for stomach troubles. In India, the caterpillar of the plain tiger butterfly feeds on erukku, the milkweed whose sap is poisonous. The caterpillar stores some of the poison, and the grown butterfly can keep some of the poison. A bird who eats one may be sickened and may learn to leave the orange wings alone. The slow loris of North-east India is one of the very few venomous mammals.
+People are not the only living beings who know about doses.
+
+In 1987, in Tanzania, the scientist Michael Huffman and the tracker and healer Mohamedi Seifu Kalunde watched a sick chimpanzee. She chewed the bitter inside of a shrub that chimpanzees normally avoid, and by the next day she had recovered. People of the region use the same plant for stomach troubles.
+
+In India, the caterpillar of the plain tiger butterfly feeds on erukku, the milkweed whose sap is poisonous. The caterpillar stores some of the poison, and the grown butterfly can keep some of the poison. A bird who eats one may be sickened and may learn to leave the orange wings alone.
+
+The slow loris of North-east India is one of the very few venomous mammals.
 - e.g. In 2024 scientists reported a wild orangutan in Indonesia, named Rakus. He chewed the leaves of a healing vine and pressed the paste on a wound on his face. The wound closed within days, and a month later only a faint scar was left.
 - e.g. Dogs and cats sometimes eat grass and then vomit. Whether they do this as a remedy is not settled.
 - e.g. Several harmless Indian butterflies have wings that copy the plain tiger's pattern, and birds often avoid them too.
 - **Michael Huffman and others who study animal self-medication:** Animals pick specific plants, in small amounts, when ill, and the young seem to learn this from their elders. This is a kind of medicine.
 - **More cautious scientists:** It is hard to show that the animal was ill, that the plant cured them, and that they chose it for that reason. Many reports rest on a few sightings. More careful tests are needed before calling it medicine.
-### Is a tiny dose of a harmful thing ever good, and is any dose truly safe? Scientists disagree · *debated*
+### Is any dose safe? · *debated*
+**In short:** Scientists disagree on whether any dose is truly safe.
+
 **Definition:** A threshold is a dose below which a substance causes no harm. Whether every poison has a threshold, and whether very small doses can even help, is argued among toxicologists.
 
-The rule 'the dose makes the poison' suggests that below some dose there is no harm at all. For many substances this seems true, because the body's repair work keeps up. But some substances can damage DNA, the instructions inside cells. For these, many regulators assume that even the smallest dose carries a very small risk. They assume the risk rises in a straight line with the dose. Other scientists think that small doses of some harmful things switch on the body's defences and leave the body stronger. They call this hormesis. Behind the argument lies a harder question. The words 'poison' and 'safe' have no sharp scientific definition. They are judgements about how much risk is acceptable, and people judge differently.
+We began with two shelves, medicine and poison. Where exactly does 'safe' end?
+
+The rule 'the dose makes the poison' suggests that below some dose there is no harm at all. For many substances this seems true, because the body's repair work keeps up.
+
+But some substances can damage DNA, the instructions inside cells. For these, many regulators assume that even the smallest dose carries a very small risk. They assume the risk rises in a straight line with the dose.
+
+Other scientists think that small doses of some harmful things switch on the body's defences and leave the body stronger. They call this hormesis.
+
+Behind the argument lies a harder question. The words 'poison' and 'safe' have no sharp scientific definition. They are judgements about how much risk is acceptable, and people judge differently.
 - e.g. Exercise harms muscle a little, and the body's repair leaves the muscle stronger. Supporters of hormesis offer this as an everyday case.
 - e.g. For lead, careful studies of children have found harm to learning at lower and lower levels, with no safe level found yet.
 - e.g. Very weak effects cannot be measured directly, because the test would need lakhs of animals or people. So the answer at tiny doses is partly an assumption.
