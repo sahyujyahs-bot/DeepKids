@@ -56,167 +56,343 @@
 - **Life**: Scientists have no final, agreed definition of life. We say a being is alive when she grows, takes in food and makes new beings like her. The edges, such as viruses, are still argued about. *e.g.* A seed looks still, yet she has a tiny plant inside who can wake up and grow.
 
 ## Explanations
-### A plant stays in one place, so the seeds do the travelling · *defined*
+### Seed dispersal · *defined*
+**In short:** A plant cannot walk, so the seed does the travelling.
+
 **Definition:** Seed dispersal is the moving of seeds away from the parent plant to new places.
 
-A mango tree cannot walk to a better spot. The tree's roots hold them in one place for life. But a seed is small, and is not yet rooted. So the seed is the one time in a plant's life when they can move. Scientists call this move seed dispersal. 'Disperse' means to spread out. Every new plant you see in a crack, on a roof or on a far island began with a seed who travelled.
+In this lesson we start with a plant's big problem. A mango tree cannot walk to a better spot, because the roots hold the tree in one place for life.
+
+But a seed is small and not yet rooted. So the seed is the one time in a plant's life when they can move.
+
+Scientists call this move seed dispersal. 'Disperse' means to spread out. Think of the tomato that comes up in a flowerpot, or the grass in a roof gutter. Each began as a seed who travelled.
+
+Next we ask why seeds should move at all.
 - e.g. A tomato plant comes up in a flowerpot where nobody sowed tomato.
 - e.g. Grass grows in the gutter of a roof three floors up.
 - e.g. A coconut palm stands alone on a sandbank in the sea.
-### A seedling who grows under the parent has to share light, water and room · *defined*
+### Crowding · *defined*
+**In short:** Seedlings too close together share too little light and water.
+
 **Definition:** Plants growing close together compete: each takes light, water and food from the soil that the others also need.
 
-Picture twenty moong seeds sown in one small cup. All twenty sprout. Within two weeks they are thin and tangled, and they lean over each other to reach the light. Now picture three seeds in the same cup. Each has room. Under a big tree, life is harder still. The parent's leaves take most of the light. The parent's roots take most of the water. A seedling who lands a little way off meets less crowding.
+The first reason to move away is room. A seedling is a young plant that has just sprouted.
+
+Picture twenty moong seeds sown in one small cup. All twenty sprout. Within two weeks they are thin and tangled, and they lean over each other to reach the light. Now picture three seeds in the same cup. Each has room.
+
+Under a big tree, life is harder still. The parent's leaves take most of the light. The parent's roots take most of the water.
+
+A seedling who lands a little way off meets less crowding.
 - e.g. Under a thick mango tree the ground is often bare, because little light gets through.
 - e.g. Farmers pull out some seedlings from a crowded row so that the rest grow strong. This is called thinning.
 - e.g. In a paddy nursery, seedlings are grown close and then moved apart into the field by hand.
-### A second reason to move away: the parent's enemies gather near the parent · *debated*
+### Enemies near the parent · *debated*
+**In short:** Pests of one kind of tree gather near that tree, so seeds who travel may escape them.
+
 **Definition:** The idea of Daniel Janzen and Joseph Connell is this. The insects and fungi who feed on one kind of tree are most common close to adult trees of that kind.
 
-A big tree has lived in one spot for many years. The insects and fungi who eat that kind of tree have found the tree and settled around. A seed who falls right below lands among them. A seed who travels far may land where few of those eaters live. In 1970 Daniel Janzen, and in 1971 Joseph Connell, each suggested this. They said it also explains why a rainforest has so many kinds of trees mixed together.
+Crowding is one reason to leave. Here is a second, which scientists are still testing.
+
+Picture a big tree that has stood in one spot for many years. The insects and fungi who eat that kind of tree have found the tree and settled around. A seed who falls right below lands among them. A seed who travels far may land where few of those eaters live.
+
+Daniel Janzen suggested this in 1970, and Joseph Connell in 1971. They said it also explains why a rainforest has so many kinds of trees mixed together.
 - e.g. In some forests, seedlings close to a parent tree of the same kind die more often than seedlings farther away.
 - e.g. A farmer who grows the same crop in the same field year after year often sees more disease. Changing the crop helps.
 - **Daniel Janzen in 1970 and Joseph Connell in 1971:** They said seeds and seedlings near their own parent are eaten or infected more. So young trees survive best away from adults of their own kind, and no one kind can take over a forest.
 - **Ecologists who have tested the idea in many forests since:** Many tests support it, mostly in wet tropical forests. Other tests find a weak effect or none. How much it shapes a forest, compared with light and water, is not settled.
-### A fruit is the seed's container, and the fruit's shape decides how the seed travels · *defined*
+### Fruit · *defined*
+**In short:** A fruit is the travelling case for seeds, and its shape shows the journey.
+
 **Definition:** A fruit is the part of a plant that grows from a flower and holds the seeds. A pod, a nut, a burr and a mango are all fruits.
 
-In the kitchen, 'fruit' means something sweet. In science, a fruit is any part that grows from a flower and holds seeds. A drumstick is a fruit. A bhindi is a fruit. A coconut is a fruit. The seed is the young plant inside. The fruit is the travelling case. Look at a fruit's shape and you can often guess the journey. Light and fluffy fruits go by wind. Hollow, waterproof ones float on water. Juicy ones are eaten by animals. Hooked ones catch in fur.
+Before we follow the journeys, we need to name what travels. Often it is a fruit, and not only a bare seed.
+
+In the kitchen, 'fruit' means something sweet. Science uses the word more widely. A drumstick is a fruit. A bhindi is a fruit. A coconut is a fruit. The seed is the young plant inside, and the fruit is the travelling case.
+
+Now a trick. Look at a fruit's shape and you can often guess the journey. Light and fluffy fruits go by wind. Hollow, waterproof ones float on water. Juicy ones are eaten by animals. Hooked ones catch in fur.
+
+The next cards follow each shape in turn.
 - e.g. Cut a tomato across. The red flesh is the fruit, and the small flat seeds sit in jelly inside.
 - e.g. A pea pod is a fruit. Each pea is a seed.
 - e.g. A whole round coriander 'seed' from the spice box is really a dry fruit with two seeds inside.
-### Wind carries seeds that have a parachute of hairs · *defined*
+### Parachute seeds · *defined*
+**In short:** Fluffy hairs let a seed fall slowly, so the wind carries them far.
+
 **Definition:** A parachute seed has a tuft of fine hairs that catches the air, so the seed falls slowly and the wind can carry them sideways.
 
-Drop a mustard seed and a pinch of cotton wool from the same height. The mustard seed lands at once. The cotton wool drifts down slowly. A seed who falls slowly stays in the air longer, so even a light breeze has time to push them far. Many plants give each seed a tuft of silky hairs. When the dry fruit splits, the seeds float out one by one.
+Let us start with wind, the first carrier.
+
+Drop a mustard seed and a pinch of cotton wool from the same height. The mustard seed lands at once. The cotton wool drifts down slowly.
+
+A seed who falls slowly stays in the air longer, so even a light breeze has time to push them far. Many plants give each seed a tuft of silky hairs, like a tiny parachute.
+
+When the dry fruit splits, the seeds float out one by one. The examples below are plants you may have seen.
 - e.g. Erukku, also called aak, grows on roadsides all over India. The pod splits, and flat brown seeds drift out on white silk.
 - e.g. The silk cotton tree, called ilavu in Tamil and semal in Hindi, bursts their pods in the hot months and fills the air with floss.
 - e.g. Cotton seeds are wrapped in long white hairs. People spin those hairs into thread.
 - e.g. The small roadside daisy called tridax has seeds with a ring of bristles.
-### Wind also carries seeds and fruits that have wings · *defined*
+### Winged seeds · *defined*
+**In short:** A thin wing makes a seed spin or glide, so the fall is slow.
+
 **Definition:** A winged seed or fruit has a thin, papery flap that makes it spin or glide as it falls.
 
-A drumstick pod is as long as your arm. When the pod dries, it splits into three strips. Inside are round seeds, and each seed has three papery wings. The wind lifts them out. The sal tree of central and eastern India makes a fruit with five wings. When the fruit falls, the wings make it spin like a top. Spinning slows the fall, and the wind does the rest.
+Wind has a second trick besides hairs: wings.
+
+Picture a drumstick pod as long as your arm. When the pod dries, it splits into three strips. Inside are round seeds, and each seed has three papery wings. The wind lifts them out.
+
+The sal tree of central and eastern India makes a fruit with five wings. When the fruit falls, the wings make it spin like a top. Spinning slows the fall, and the wind does the rest.
+
+You can test a wing with a strip of paper, as the examples show.
 - e.g. Sal fruits fall at the start of the monsoon, around June. The seeds must sprout within about a week, so they need wet ground at once.
 - e.g. In the forests of Southeast Asia, a climbing plant called alsomitra has a seed with a wing about as wide as your hand. The seed glides in wide circles without spinning.
 - e.g. Tear a strip of paper, fold one end and drop it. A wing shape falls more slowly than a ball of the same paper.
-### Water carries fruits that float · *defined*
+### Floating fruits · *defined*
+**In short:** Some fruits are built like boats, so water carries them.
+
 **Definition:** A floating fruit has air spaces or light fibres inside and a coat that keeps water out.
 
-A coconut is built like a boat. The outer skin is smooth and waterproof. Under it is a thick layer of brown fibres full of air, called the husk. Inside the hard shell are the seed and sweet water. A coconut who falls on a beach can be lifted by a high tide and float away. Tests show a coconut can float in the sea for about three to four months and still sprout.
+Wind is one carrier. Water is another, and it needs a fruit that floats.
+
+A coconut is built like a boat. The outer skin is smooth and waterproof. Under it is a thick layer of brown fibres full of air, called the husk. Inside the hard shell are the seed and sweet water.
+
+A coconut who falls on a beach can be lifted by a high tide and float away. Tests show a coconut can float in the sea for about three to four months and still sprout.
+
+Mangrove seedlings use water too, as the examples show.
 - e.g. In the mangrove forests of Pichavaram in Tamil Nadu and the Sundarbans in Bengal, some trees let their seeds sprout while still on the branch. The long green seedling drops into the water, floats, and takes root in mud elsewhere.
 - e.g. Drop spice-box seeds into a tumbler of water. Many whole coriander fruits float, and moong sinks.
 - e.g. People twist coconut husk fibre into coir rope. Alappuzha in Kerala is known for it.
-### Did coconuts cross the oceans by floating, or did people carry them? · *debated*
+### Coconuts: sea or boat? · *debated*
+**In short:** Did coconuts float across oceans, or did people carry them? Scientists disagree.
+
 **Definition:** Coconut palms grow on warm coasts all round the world. Scientists disagree about how much of that spread was by sea and how much by boat.
 
-Coconuts float well. So for a long time people thought the sea alone had spread them from coast to coast. In 2011 a team led by Bee Gunn compared the DNA of more than 1,300 coconuts from around the world. DNA is the molecule in every cell that carries the instructions passed from parent to young. The coconuts fell into two families. One began around the islands of Southeast Asia. The other began around southern India, Sri Lanka and nearby islands. The pattern of mixing follows old sailing routes.
+The coconut raises a puzzle. If coconuts float so well, did the sea alone spread them from coast to coast?
+
+For a long time people thought so. Then in 2011 a team led by Bee Gunn compared the DNA of more than 1,300 coconuts from around the world. DNA is the molecule in every cell that carries the instructions passed from parent to young.
+
+The coconuts fell into two families. One began around the islands of Southeast Asia. The other began around southern India, Sri Lanka and nearby islands.
+
+The pattern of mixing follows old sailing routes. Read the two views below.
 - e.g. Coconuts on the east coast of Africa are related to Indian ones, along the old trade routes of Arab and Indian sailors.
 - e.g. A coconut gives food, drink, oil, rope and a cup, so it was a perfect thing to carry on a long sea trip.
 - **Botanists who study floating, following tests in the 1900s:** A coconut can float for months and still sprout. Palms do come up alone on empty beaches. So the sea can and does carry them between nearby coasts.
 - **Bee Gunn, Luc Baudouin and Kenneth Olsen in 2011:** The DNA shows two home regions and a spread that matches human voyages. So people in boats probably carried coconuts over much of the long distance, over thousands of years.
-### Animals carry seeds inside them when they eat juicy fruits · *defined*
+### Seeds inside animals · *defined*
+**In short:** An animal eats the sweet flesh and drops the seed somewhere else.
+
 **Definition:** A juicy fruit has soft, sweet flesh around a hard seed. An animal eats the flesh, and the seed is dropped, spat out or passed out in droppings somewhere else.
 
-A ber fruit is sweet flesh around one hard stone. A bird or a monkey eats the flesh. The stone is too hard to digest. So the stone is spat out, or goes through the animal's gut and comes out in droppings far away, with a little manure. The peepal and the banyan make small figs full of tiny seeds. Birds eat the figs and drop the seeds wherever they perch. That is how a peepal comes to grow in a crack high on a wall.
+Now to animals, who carry seeds in two ways. The first is inside them.
+
+Picture a ber fruit: sweet flesh around one hard stone. A bird or a monkey eats the flesh. The stone is too hard to digest. So the stone is spat out, or goes through the animal's gut and comes out in droppings far away, with a little manure.
+
+The peepal and the banyan make small figs full of tiny seeds. Birds eat the figs and drop the seeds wherever they perch.
+
+That is how a peepal comes to grow in a crack high on a wall.
 - e.g. Ber grows wild in dry parts of India. Birds, monkeys, jackals and people all eat the fruits.
 - e.g. A mango has a big stone. Large fruit bats carry small mangoes away to eat, and drop the stone.
 - e.g. Tomato and chilli seedlings often come up beside drains, from seeds that passed through people.
-### A ripe fruit's colour and sweetness are signals to the animals who carry seeds · *defined*
+### Ripening and colour · *defined*
+**In short:** A fruit turns sweet and bright when its seeds are ready, to call the carrier.
+
 **Definition:** Ripening is the change a fruit makes when the seeds are ready: it softens, turns sweet and often changes colour.
 
-A raw ber is green, hard and sour. Green hides the fruit among the leaves. Sour keeps mouths away. The seed inside is not yet ready to travel. When the seed is ready, the tree changes the fruit. It turns yellow and then red-brown. It turns soft and sweet. Now a bird can spot the fruit from far off. Birds see red and yellow very well against green. So the colour says 'ready', and the sweetness is the payment for the ride.
+Why is a fruit sweet at all? The answer is in how a fruit changes.
+
+A raw ber is green, hard and sour. Green hides the fruit among the leaves. Sour keeps mouths away. The seed inside is not yet ready to travel.
+
+When the seed is ready, the tree changes the fruit. It turns yellow and then red-brown. It turns soft and sweet. Now a bird can spot the fruit from far off. Birds see red and yellow very well against green.
+
+So the colour says 'ready', and the sweetness is the payment for the ride.
 - e.g. Chillies, tomatoes and kovai fruits all go from green to red.
 - e.g. Many fruits eaten by animals at night, such as jackfruit and mango, are dull in colour and strong in smell. A nose finds them in the dark.
 - e.g. A raw banana is starchy. A ripe banana is sweet, because the starch has changed to sugar.
 - **Scientists who study fruits and their eaters, such as Kim Valenta and Omer Nevo in 2018:** They compared fruits in forests with different seed carriers. Fruits carried by birds tended to be red or black. Fruits carried by mammals who rely on smell tended to be green or brown and scented. So the fruits seem fitted to the senses of their carriers.
 - **Other botanists:** They point out that related plants have similar fruit colours wherever they grow. So a fruit's colour may come partly from the plant's family history, and from the need to shield the fruit from strong sunlight.
-### Large animals carry large seeds far, so a forest needs its hornbills, bats and elephants · *defined*
+### Big seeds, big carriers · *defined*
+**In short:** Big seeds need big animals to carry them, such as hornbills, bats and elephants.
+
 **Definition:** A big seed needs a carrier with a big mouth. Hornbills, large fruit bats and elephants carry seeds that small birds cannot swallow.
 
-A sparrow cannot swallow a seed the size of a marble. A great hornbill can. Hornbills in the Western Ghats and the Northeast swallow large fruits whole and fly long distances. They drop the seeds far from the parent tree. An elephant eats fruits as big as a cricket ball. The seeds take more than a day to pass through an elephant, and by then the elephant has walked several kilometres. If these large animals vanish, the big-seeded trees lose their carriers.
+Small birds carry small seeds. What carries a big one?
+
+A sparrow cannot swallow a seed the size of a marble. A great hornbill can. Hornbills in the Western Ghats and the Northeast swallow large fruits whole and fly long distances. They drop the seeds far from the parent tree.
+
+An elephant eats fruits as big as a cricket ball. The seeds take more than a day to pass through an elephant, and by then the elephant has walked several kilometres.
+
+If these large animals vanish, the big-seeded trees lose their carriers.
 - e.g. In Arunachal Pradesh, the scientist Aparajita Datta followed hornbills and counted the seeds under their nest and roost trees. She found seeds of dozens of kinds of forest trees.
 - e.g. Nyishi villagers near Pakke in Arunachal Pradesh now guard hornbill nests in their forests.
 - e.g. In Buxa in West Bengal, Nitin Sekar and Raman Sukumar followed the fruits of the chalta tree, which elephants eat.
-### Hooks and burrs: seeds that ride on the outside of animals · *defined*
+### Hooks and burrs · *defined*
+**In short:** Hooked fruits ride on the outside of animals and clothes.
+
 **Definition:** A burr is a fruit covered in tiny hooks or spines that catch in fur, feathers and cloth.
 
-Some fruits offer no food at all. They hitch a ride. A burr is covered with tiny hooks. When a dog, a goat or a child brushes past, the hooks catch in fur or socks. The burr is carried along until it is rubbed or picked off, somewhere else. The animal gets nothing, and may be annoyed. Look closely at a burr with a magnifying glass, and you can see each hook curved like a fishing hook.
+Animals carry seeds in a second way: on the outside.
+
+Some fruits offer no food at all. They hitch a ride. When a dog, a goat or a child brushes past a burr, the hooks catch in fur or socks. The burr is carried along until it is rubbed or picked off, somewhere else.
+
+The animal gets nothing, and may be annoyed.
+
+Look closely at a burr with a magnifying glass, and you can see each hook curved like a fishing hook.
 - e.g. Nayuruvi, called apamarga or chirchita in the North, has a long spike of small fruits that point backward and stick to clothes.
 - e.g. Cocklebur fruits are oval and covered with hooked spines.
 - e.g. The sharp seeds of spear grass and love grass work into socks after a walk through a field.
 - **George de Mestral, a Swiss engineer, in 1941:** After a walk he found burrs stuck to his dog's fur and looked at them under a microscope. He saw the hooks catching in loops of hair. He copied this with two strips of cloth, one of hooks and one of loops, and called it Velcro.
-### Ants carry seeds that come with a food parcel · *defined*
+### Ants and food parcels · *defined*
+**In short:** Ants carry a seed home for the oily lump, and leave the seed behind.
+
 **Definition:** Some seeds have a small, oily lump on one end. Ants carry the seed home, eat the lump and leave the seed.
 
-Look at a picture of a castor seed. Never put a castor seed in your mouth, because castor seeds are poisonous. At one end is a small pale knob. The knob is rich in oil, and ants want it. A worker ant picks up the whole seed by the knob and carries the seed to her nest. There the ants eat the knob. The seed is left unharmed in the nest's rubbish heap, which is rich, damp and hidden from seed-eating birds. It is a good place to sprout. Scientists count about 11,000 kinds of plants whose seeds ants carry.
+Even the smallest animals carry seeds. Look at a picture of a castor seed. Never put a castor seed in your mouth, because castor seeds are poisonous.
+
+At one end is a small pale knob. The knob is rich in oil, and ants want it. A worker ant picks up the whole seed by the knob and carries the seed to her nest. There the ants eat the knob.
+
+The seed is left unharmed in the nest's rubbish heap, which is rich, damp and hidden from seed-eating birds. It is a good place to sprout.
+
+Scientists count about 11,000 kinds of plants whose seeds ants carry.
 - e.g. A castor seed first gets thrown from a bursting fruit. Then ants carry the seed a second time.
 - e.g. Ants also drag away rice grains and dropped seeds from a kitchen floor, and some of those sprout near the nest.
-### Some plants throw their own seeds from pods that burst · *defined*
+### Bursting pods · *defined*
+**In short:** A tight pod snaps open and throws its own seeds.
+
 **Definition:** A bursting pod is a dry or swollen fruit whose walls are under strain. When the pod splits, the walls snap and fling the seeds out.
 
-Think of a bent ruler held down with one finger. Let go, and the ruler flicks. A ripe balsam pod works in this way. The walls of the pod are stretched tight as it swells. At a light touch, the seams give way. The walls curl inward in a snap and throw the seeds a metre or more. Balsam is called kasi thumbai in Tamil and gulmehendi in Hindi. Children all over India press the fat green pods to feel them pop.
+Not every plant needs a carrier. Some throw their own seeds.
+
+Think of a bent ruler held down with one finger. Let go, and the ruler flicks. A ripe balsam pod works in this way. The walls of the pod are stretched tight as it swells. At a light touch, the seams give way. The walls curl inward in a snap and throw the seeds a metre or more.
+
+Balsam is called kasi thumbai in Tamil and gulmehendi in Hindi. Children all over India press the fat green pods to feel them pop.
 - e.g. Ripe castor fruits dry on the plant and split with a crack, throwing the seeds some metres.
 - e.g. The dry brown pods of the 'cracker plant' pop open when they get wet. Children drop them in water or wet them with a drop of water.
 - e.g. Dry pods of peas and beans twist as they split, and flick the seeds out.
-### A plant senses when the seeds are ready, and times the send-off · *debated*
+### Timing the send-off · *debated*
+**In short:** A plant waits until the seeds are ready, then sends them off.
+
 **Definition:** Plants sense light, touch, dryness and chemicals, and change what they do in response.
 
-A plant does not send seeds off at any time. An unripe balsam pod will not burst, however you press it. A raw mango stays green and sour while the seed inside is still growing. A drumstick pod stays shut until it is dry, and then opens on a dry, breezy day when wings fly best. Plants feel, remember and decide. The plant senses the state of the seeds and the weather, and acts at a fitting moment. Some scientists call this an automatic response.
+Look again at the pods. A plant does not send seeds off at any time.
+
+An unripe balsam pod will not burst, however you press it. A raw mango stays green and sour while the seed inside is still growing. A drumstick pod stays shut until it is dry, and then opens on a dry, breezy day when wings fly best.
+
+So the plant senses the state of the seeds and the weather, and acts at a fitting moment. Some scientists call this an automatic response. Others say plants feel, remember and decide. The views below differ.
 - e.g. Many pods open only in dry air and stay shut in rain, when wet wings and hairs would not fly.
 - e.g. The pods of the cracker plant do the opposite and wait for rain, which also wets the ground for the seeds.
 - **The Tolkappiyam, the oldest Tamil book of grammar, in its section called Marabiyal:** It sorts living beings by their senses and says that plants have the sense of touch. So plants were counted among beings who sense, about two thousand years ago.
 - **Plant scientists such as Monica Gagliano and Anthony Trewavas:** They argue from experiments that plants learn, remember and choose between options, and that 'intelligence' is a fair word for it.
 - **Plant scientists such as Lincoln Taiz:** They accept that plants sense and respond in complex ways. They say words like 'decide' and 'know' should be kept for animals with brains, and that plant responses can be explained by chemistry alone.
-### People are seed carriers too, and have carried food plants across oceans · *defined*
+### People as carriers · *defined*
+**In short:** People carry seeds too, and have moved food plants across oceans.
+
 **Definition:** People move seeds on purpose when they farm, trade and garden, and by accident on shoes, clothes, wheels and in grain.
 
-Think of a plate of food with chilli, tomato, potato and groundnut. Not one of these plants grew in India 600 years ago. All four come from the Americas. Sailors and traders brought their seeds across the ocean after about 1500 CE. Before chilli arrived, cooks in India made food hot with black pepper, a plant of the Kerala hills. Seeds have gone the other way too. Mango, grown in India for about 4,000 years, now grows in Africa and the Americas.
+People are carriers too, and the widest travellers of all.
+
+Think of a plate of food with chilli, tomato, potato and groundnut. Not one of these plants grew in India 600 years ago. All four come from the Americas. Sailors and traders brought their seeds across the ocean after about 1500 CE.
+
+Before chilli arrived, cooks in India made food hot with black pepper, a plant of the Kerala hills.
+
+Seeds have gone the other way too. Mango, grown in India for about 4,000 years, now grows in Africa and the Americas.
 - e.g. Cashew, papaya, guava and pineapple also came to India from the Americas.
 - e.g. Cotton seeds have been sown by farmers in the Indian subcontinent for more than 4,000 years.
 - e.g. Saalumarada Thimmakka of Karnataka planted and raised three hundred and eighty-five banyan trees along a road near her village, carrying water to them for years.
-### Some plants travel with people uninvited, and whether to call them 'weeds' is argued · *debated*
-**Definition:** An introduced plant is one that people brought to a place where that kind did not grow before. 'Weed' is a name people give to a plant growing where they do not want them.
+### Uninvited travellers · *defined*
+**In short:** Some plants travel with people by accident and then spread widely.
 
-A small plant with white flowers, called parthenium, now grows along roads all over India. People first noticed them near Pune in the 1950s. The seeds are thought to have come mixed in shiploads of wheat. Lantana, with pink and yellow flowers, was brought as a garden plant about 200 years ago. Birds eat lantana berries and have carried the seeds into forests. Both plants now crowd out other plants in many places. Chilli was also brought from outside, and nobody calls chilli a weed. Lantana berries are poisonous to people, and parthenium can make skin itch, so look at both and never taste or handle them.
+**Definition:** An introduced plant is one that people brought to a place where that kind did not grow before.
+
+People carry seeds by accident too, and some plants arrive uninvited.
+
+A small plant with white flowers, called parthenium, now grows along roads all over India. People first noticed them near Pune in the 1950s. The seeds are thought to have come mixed in shiploads of wheat.
+
+Lantana, with pink and yellow flowers, was brought as a garden plant about 200 years ago. Birds eat lantana berries and have carried the seeds into forests.
+
+Be careful. Lantana berries are poisonous to people, and parthenium can make skin itch, so look at both and never taste or handle them.
 - e.g. Parthenium pollen makes some people sneeze and itch.
-- e.g. Butterflies drink from lantana flowers, and bulbuls eat the berries.
 - e.g. Seeds stick in the mud on shoes and tyres, and travel from one town to another.
+### Weeds and labels · *debated*
+**In short:** 'Weed' is a name for how people feel about a plant, and people disagree about this.
+
+**Definition:** 'Weed' is a name people give to a plant growing where they do not want them.
+
+The last card named two plants that spread widely. Do they deserve a bad name?
+
+Both plants now crowd out other plants in many places. But chilli was also brought from outside, and nobody calls chilli a weed.
+
+So what is a weed? It is a label for how people feel about a plant in a place. The same lantana is a pest to a forest officer and a source of furniture to a craftsperson.
+
+Read the three views below.
+- e.g. Butterflies drink from lantana flowers, and bulbuls eat the berries.
 - **Many forest officers and ecologists in India:** They find that thick lantana leaves little room or light for grasses and tree seedlings, so deer and elephants find less to eat. They work to remove it from forests.
 - **Other ecologists, and the Soliga people of the BR Hills in Karnataka:** They say lantana is now too widespread to remove everywhere, and that many birds and insects use it. Soliga craftspeople make furniture from lantana stems. They ask where removal is worth the work.
 - **Scientists who question the labels, such as Mark Davis in 2011:** He and others wrote that a plant should be judged by what they do in a place, and not by where their ancestors came from. 'Native' and 'foreign' have no sharp line, since every plant arrived from somewhere once.
-### Most seeds land close by, and the few who go far change the map · *defined*
+### Rare long journeys · *defined*
+**In short:** Most seeds land close by, but the few who go far start plants in new places.
+
 **Definition:** Most seeds of any plant land near the parent. A very small share travel a long way, and these are the ones who start plants in new places.
 
-In 1883 the volcano on the island of Krakatau in Indonesia blew apart. Hot ash covered what was left, and people who visited found no living plants. The nearest green land was about 40 kilometres away over the sea. Three years later the botanist Melchior Treub visited. He found ferns, and plants on the shore whose seeds had come by sea and by wind. In about fifty years, forest covered the islands again. Every one of those plants began with a seed or a spore who made a rare, long trip.
+So far each card showed one way to travel. Now ask how far seeds really go.
+
+In 1883 the volcano on the island of Krakatau in Indonesia blew apart. Hot ash covered what was left, and people who visited found no living plants. The nearest green land was about 40 kilometres away over the sea.
+
+Three years later the botanist Melchior Treub visited. He found ferns, and plants on the shore whose seeds had come by sea and by wind. In about fifty years, forest covered the islands again.
+
+Every one of those plants began with a seed, or a spore (the tiny dust-like grain that ferns use), who made a rare, long trip.
 - e.g. Under a neem tree, most fallen fruits lie within a few steps of the trunk.
 - e.g. A seed stuck in mud on a duck's foot may cross a whole district before the mud dries and falls off.
 - e.g. A bare sandbank in the sea gets its first plants from seeds that floated in, flew in or came with birds. Coconut palms line the coral islands of Lakshadweep, for example.
-### One plant often uses more than one way, and our five boxes are only labels · *defined*
+### Many ways at once · *defined*
+**In short:** One seed can use several ways, so our five boxes are only labels.
+
 **Definition:** The five ways of travelling are groups that people made for sorting. A real seed may use two or three of them in one journey.
 
-It is handy to sort seeds into five boxes: wind, water, animals, bursting and people. Real seeds do not stay in one box. A castor seed is thrown by a bursting fruit and then carried by an ant. A coconut floats on the sea and also rides in boats. A ber stone passes through a jackal and is then washed downhill by rain. A cotton seed's hairs can catch the wind, float on water and tangle in fur. So ask of each seed: what could carry them, first and next?
+We have met five ways to travel: wind, water, animals, bursting and people. They are handy boxes for sorting. But real seeds do not stay in one box.
+
+A castor seed is thrown by a bursting fruit and then carried by an ant. A coconut floats on the sea and also rides in boats. A ber stone passes through a jackal and is then washed downhill by rain.
+
+A cotton seed's hairs can catch the wind, float on water and tangle in fur.
+
+So ask of each seed: what could carry them, first and next?
 - e.g. A jackfruit is too heavy for wind or water. The fruit falls, splits and is eaten by monkeys, deer and people, who carry off the seeds.
 - e.g. Grass seeds blow in the wind, stick to socks and pass through cows.
 - e.g. A tomato seed can travel in a bird, in a drain and in a seed packet.
-### Engineers copy travelling seeds · *defined*
+### Copying seeds · *defined*
+**In short:** Engineers copy the shapes of travelling seeds.
+
 **Definition:** Copying a design from living beings to solve a human problem is called biomimicry.
 
-Seeds solved travel problems long before people did, so engineers study them. The burr gave us the hook-and-loop fastener on shoes and bags. In the early 1900s, the Austrian builder Igo Etrich shaped a glider's wing like the gliding seed of the alsomitra plant. In 2021 a team led by John Rogers in the United States made tiny winged devices, smaller than an ant, shaped like spinning seeds. Dropped from the air, they could spread out and measure air pollution.
+Seeds solved travel problems long before people did, so engineers study them.
+
+The burr gave us the hook-and-loop fastener on shoes and bags. In the early 1900s, the Austrian builder Igo Etrich shaped a glider's wing like the gliding seed of the alsomitra plant.
+
+In 2021 a team led by John Rogers in the United States made tiny winged devices, smaller than an ant, shaped like spinning seeds. Dropped from the air, they could spread out and measure air pollution.
 - e.g. Seed balls are marbles of clay and compost with seeds inside. People throw them onto bare land before the rains. The Japanese farmer Masanobu Fukuoka made them widely known.
 - e.g. A parachute for a person works like a tuft of seed hairs: a large surface that catches air and slows the fall.
-### When you plant a seed, you are the last carrier · *defined*
+### Planting a seed · *defined*
+**In short:** You can be the last carrier: set a seed in soil with water and light.
+
 **Definition:** To plant a seed is to place them in soil at the right depth, with water and light, so that they can grow.
 
-A seed's journey ends where they are set down. You can be the one who chooses the spot. Fill a pot or a cut bottle with soil, and make a hole in the bottom so extra water can drain. Make a small dip about as deep as two of the seeds stacked up. A seed planted too deep runs out of stored food before reaching the light. Drop the seed in, cover lightly and water gently. Keep the pot where light falls for part of the day.
+Now we come back to you. A seed's journey ends where they are set down, and you can choose the spot.
+
+Fill a pot or a cut bottle with soil, and make a hole in the bottom so extra water can drain. Make a small dip about as deep as two of the seeds stacked up. A seed planted too deep runs out of stored food before reaching the light.
+
+Drop the seed in, cover lightly and water gently. Keep the pot where light falls for part of the day.
 - e.g. Methi and mustard seeds from the kitchen sprout in a few days.
 - e.g. Press a whole coriander fruit gently so that it splits in two, and sow both halves.
 - e.g. A washed mango stone or ber stone sprouts slowly. It may take some weeks.
 - e.g. A big tree needs open ground. Ask where a seedling can stay for many years before you plant them out.
-### The banyan seed in the Chandogya Upanishad: a great tree from something too small to see · *idea*
+### The banyan seed · *idea*
+**In short:** A huge tree comes from a seed too small to see into.
+
 **Definition:** A seed holds a tiny young plant, called an embryo, and the instructions for building the whole tree.
 
-A banyan can shade a whole village square. A banyan seed is smaller than a mustard seed. How does so much come from so little? An old Indian text asked this about 2,500 years ago. Science gives part of the answer. Inside the seed is an embryo, with cells that carry the tree's instructions in their DNA. The tree's wood is built later, from air, water and sunlight. Why a seed is alive at all, and what life is, science cannot yet fully say. It has no final definition of life.
+Last, return to the very start: a tiny seed and a great tree. A banyan can shade a whole village square. A banyan seed is smaller than a mustard seed. How does so much come from so little? An old Indian text asked this about 2,500 years ago.
+
+Science gives part of the answer. Inside the seed is an embryo, with cells that carry the tree's instructions in their DNA. The tree's wood is built later, from air, water and sunlight.
+
+Why a seed is alive at all, and what life is, science cannot yet fully say. It has no final definition of life.
 - e.g. The Great Banyan in the botanic garden at Howrah, near Kolkata, spreads wider than a football field.
 - e.g. Cut a soaked chana in half. With a magnifying glass you can see the tiny embryo at one end.
 - **Chandogya Upanishad 6.12:** The teacher Uddalaka asks his son Shvetaketu to break open a banyan fruit and then one of the tiny seeds. 'What do you see inside?' 'Nothing.' The father says the great tree stands on that finest part, which cannot be seen. He says the same finest part is the self of everything.

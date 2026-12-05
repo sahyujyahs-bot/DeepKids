@@ -60,10 +60,18 @@
 - **Lakh and crore**: A lakh is 1,00,000, which is one hundred thousand. A crore is 1,00,00,000, which is ten million. *e.g.* 15 lakh waste pickers means 1.5 million people.
 
 ## Explanations
-### The 5Rs are five steps to cut down waste, and they come in an order · *defined*
+### The 5Rs · *defined*
+**In short:** Five steps keep things out of the bin. We try them in order.
+
 **Definition:** The 5Rs of waste management are Refuse, Reduce, Reuse, Repurpose and Recycle. Each is a step that cuts down waste. They are listed from the step that saves the most to the step that saves the least.
 
-Waste is whatever we have finished with and put in a bin. Every thing in the bin was once made, from materials that were dug, grown or pumped, using energy and water. The 5Rs are five chances to keep a thing out of the bin. Refuse comes first: the thing is never made for you. Reduce: fewer things are made. Reuse: the thing is used again as it is. Repurpose: the thing gets a new job. Recycle: the thing is broken down into material for something new. Each step down the list keeps less of the work that went into the thing. So we try the steps in order.
+This lesson is about waste, the things we finish with and put in a bin. Every one of them was once made, from material that was dug, grown or pumped, using energy and water.
+
+Picture a staircase going down. Each step is a new chance to keep a thing out of the bin.
+
+The five steps are the 5Rs. Refuse: the thing is never made for you. Reduce: fewer things are made. Reuse: the thing is used again as it is. Repurpose: the thing gets a new job. Recycle: the thing is broken down into material for something new.
+
+Each step down keeps less of the work that went into the thing. So we try the steps in order, and the next cards take them one at a time.
 - e.g. A shop offers a thin plastic bag for one pencil. Saying 'no, thank you' is Refuse. Nothing more needs to happen.
 - e.g. If you took the bag, you could carry things in it ten more times, which is Reuse. Sending it for recycling comes last.
 - e.g. Gary Anderson, a student in the United States, drew the three chasing arrows of the recycling sign in 1970 for a design contest.
@@ -71,97 +79,213 @@ Waste is whatever we have finished with and put in a bin. Every thing in the bin
 - **The '3Rs' taught worldwide since the 1970s:** Three Rs: Reduce, Reuse, Recycle. Refusing counts as reducing, and repurposing counts as reusing. The shorter list is easier to remember.
 - **Bea Johnson, in her 2013 book 'Zero Waste Home':** Five Rs with a different fifth: Refuse, Reduce, Reuse, Recycle, Rot. Rot means composting food and garden waste. Other lists add Repair and Rethink.
 - **Wangari Maathai of Kenya, who won the Nobel Peace Prize in 2004:** She added the Japanese word mottainai to the three Rs. It expresses regret when something useful is wasted, and respect for the thing and for those who made it.
-### Refuse: say no to what you do not need, so that it never becomes waste · *defined*
+### Refuse · *defined*
+**In short:** Say no to what you do not need, so it never becomes waste.
+
 **Definition:** To refuse is to not accept a thing you do not need. It is the first of the 5Rs.
 
-Many things reach us without our asking. A straw arrives in the drink. A pamphlet is pushed into a hand. A parcel comes wrapped in three layers. Each will be waste within minutes. Refusing happens before the thing is yours. It needs no bin, no sorting, no lorry and no factory. It also sends a message back along the chain. A shopkeeper who hears 'no bag, please' fifty times a day orders fewer bags, and the factory makes fewer. Refusing is only for what you truly do not need. Nobody should refuse a medicine or a thing that keeps food safe.
+The first step comes before the thing is even yours.
+
+Think of how many things arrive without our asking. A straw comes in the drink. A pamphlet is pushed into a hand. A parcel comes wrapped in three layers. Each will be waste within minutes.
+
+Refusing needs no bin, no sorting, no lorry and no factory. It also sends a message back along the chain. A shopkeeper who hears 'no bag, please' fifty times a day orders fewer bags, and the factory makes fewer.
+
+Refuse only what you truly do not need. Nobody should refuse a medicine or a thing that keeps food safe.
 - e.g. Saying 'no straw, please' when ordering tender coconut water or a juice, if you can drink without one.
 - e.g. Carrying your own steel tumbler to a function and refusing the throw-away cup.
 - e.g. Asking for the bill by message and refusing the printed slip.
-### Reduce: use less of the things you do need · *defined*
+### Reduce · *defined*
+**In short:** Use less of the things you do need.
+
 **Definition:** To reduce is to use a smaller amount of something you need, so that less is made and less is thrown away. It is the second of the 5Rs.
 
-Some things we cannot refuse, because we need them. We can often need less of them. Reducing is done with small habits and with sums. A sheet of paper has two sides. Writing on both sides halves the paper used. One big packet has less wrapping than ten small sachets holding the same amount. Reducing also means buying a thing that lasts. A steel lunch box used for ten years replaces hundreds of throw-away boxes. Reducing is about use, not about going without. A family that has little is already reducing, and has no reason to feel they should use still less.
+Some things we cannot refuse, because we need them. The second step is to need less of them.
+
+Take a sheet of paper. It has two sides. Writing on both sides halves the paper used. One big packet has less wrapping than ten small sachets holding the same amount.
+
+Reducing also means buying a thing that lasts. A steel lunch box used for ten years replaces hundreds of throw-away boxes.
+
+Reducing is about use, not about going without. A family that has little is already reducing, and has no reason to feel they should use still less.
 - e.g. A 100-sheet notebook has 200 pages. A child who skips the backs gets through two notebooks for the work of one.
 - e.g. Taking only as much rice as you will eat, and going back for more if still hungry.
 - e.g. One 1 kilogram packet of washing powder has much less wrapping than a hundred 10 gram sachets.
-### Reuse: use the same thing again for the same job · *defined*
+### Reuse · *defined*
+**In short:** Use the same whole thing again for the same job.
+
 **Definition:** To reuse is to use a thing again, as it is, for the purpose it was made for. It is the third of the 5Rs.
 
-A reused thing stays whole and keeps its job. A cloth bag carries vegetables this week and next week. A glass bottle goes back to the shop, is washed and is filled again. A school uniform or a textbook passes from one child to the next. Reuse keeps nearly all the work that went into making the thing. The only new cost is a wash or a small repair. Reuse is an old habit in India. It depends on things being made strong enough to last and easy to mend.
+Now suppose you already have the thing. The third step keeps it whole and keeps its job.
+
+A cloth bag carries vegetables this week and next week. A glass bottle goes back to the shop, is washed and is filled again. A school uniform or a textbook passes from one child to the next.
+
+Reuse keeps nearly all the work that went into making the thing. The only new cost is a wash or a small repair.
+
+Reuse is an old habit in India. It depends on things being made strong enough to last and easy to mend.
 - e.g. The steel tiffin carrier, the cloth shopping bag and the refilled water bottle are reused hundreds of times.
 - e.g. Goli soda in Tamil Nadu comes in a thick glass bottle sealed by a marble. The same bottles are washed and refilled for years.
 - e.g. A cobbler who stitches a chappal strap, and a tailor who lets down a hem, each give a thing more rounds of use.
-### A reusable thing helps only if it really is reused again and again · *defined*
+### Reuse takes many rounds · *defined*
+**In short:** A reusable thing helps only if you really use it again and again.
+
 **Definition:** A reusable thing usually takes more material and energy to make than a throw-away one. It becomes the better choice only after it has replaced enough throw-away ones.
 
-A cotton bag is much thicker than a thin plastic bag. Growing the cotton takes land, water and fertiliser, and weaving it takes energy. So one cotton bag costs the Earth far more to make than one thin plastic bag. The cotton bag wins by lasting. A study for the Environment Agency of the United Kingdom, published in 2011, did the sums for climate harm. A cotton bag had to be used about one hundred and thirty times to beat a thin plastic bag used once. That is about two and a half years of weekly shopping. A cloth bag kept for ten years wins easily. Ten cloth bags lying in a cupboard do not.
+Reuse sounds like a sure win, but there is a catch. Making a reusable thing usually costs more than making a throw-away one.
+
+A cotton bag is much thicker than a thin plastic bag. Growing the cotton takes land, water and fertiliser, and weaving it takes energy. So one cotton bag costs the Earth far more to make. It wins by lasting.
+
+A study for the Environment Agency of the United Kingdom, published in 2011, counted climate harm. A cotton bag had to be used about one hundred and thirty times to beat a thin plastic bag used once. That is about two and a half years of weekly shopping.
+
+So a cloth bag kept for ten years wins easily. Ten cloth bags lying in a cupboard do not.
 - e.g. The best bag is usually one you already own. A bag stitched from an old sari or bedsheet needs no new cotton at all.
 - e.g. A steel bottle carried every school day for five years replaces more than a thousand throw-away bottles.
 - e.g. The 2011 study counted climate harm only. A plastic bag that escapes can also choke a drain or be eaten by a cow, which that sum leaves out.
 - **The Environment Agency study of 2011, by Chris Edwards and Jonna Meyhoff Fry:** Count everything that goes into making and moving each bag. On that count, thin plastic does less climate harm per bag, and cotton must be reused many times.
 - **Groups that work on litter and on harm to animals:** Climate is one measure among several. Thin plastic bags blow away, block drains, and are swallowed by cattle and sea animals. A cloth bag does none of this.
-### Repurpose: give a thing a new job · *defined*
+### Repurpose · *defined*
+**In short:** Give a whole thing a new job.
+
 **Definition:** To repurpose is to use a thing, still whole or nearly whole, for a purpose different from the one it was made for. It is the fourth of the 5Rs.
 
-When a thing can no longer do its first job, it may be able to do another. An old bottle, painted, becomes a flower vase. A cracked bucket becomes a plant pot. Worn saris, layered and stitched, become a quilt. The thing is not broken down into raw material, so most of the work that made it is kept. What changes is its use. Repurposing needs imagination. You look at a thing and ask what else its shape, strength or colour is good for. People with little money have always been the most skilled at this.
+What if a thing can no longer do its first job? The fourth step gives it another.
+
+An old bottle, painted, becomes a flower vase. A cracked bucket becomes a plant pot. Worn saris, layered and stitched, become a quilt.
+
+The thing is not broken down into raw material, so most of the work that made it is kept. Only its use changes.
+
+Repurposing needs imagination. Look at a thing and ask what else its shape, strength or colour is good for. People with little money have always been the most skilled at this.
 - e.g. Painting old bottles, and making paper envelopes from used sheets, are both repurposing.
 - e.g. Kantha quilts of Bengal, godhadi of Maharashtra and kaudi of Karnataka are stitched from layers of old cotton cloth.
 - e.g. A coconut shell becomes a ladle, and an old tyre becomes a swing.
-### Recycle: break a thing down into material and make something new · *defined*
+### Recycle · *defined*
+**In short:** Break a used thing into its material, and make something new.
+
 **Definition:** To recycle is to collect used things, break them down into their material, and make new things from that material. It is the fifth of the 5Rs.
 
-Recycling begins where the other Rs end. The thing itself is given up, and only its material is saved. Used paper is soaked and beaten back into a soup of fibres. Glass and metal are melted. Plastic is washed, shredded and melted. Each of these needs collecting, sorting, transport, water and energy. So recycling saves the material and loses the making. It is still far better than dumping or burning. Digging ore or cutting trees for new material usually costs much more. Recycling is the last R because it keeps the least, and it works only for waste that is clean and sorted.
+Sometimes a thing cannot be reused or repurposed. Then the last step gives up the thing itself and saves only its material.
+
+Used paper is soaked and beaten back into a soup of fibres. Glass and metal are melted. Plastic is washed, shredded and melted.
+
+Each of these needs collecting, sorting, transport, water and energy. So recycling saves the material and loses the making.
+
+It is still far better than dumping or burning. Digging ore, the rock that metal comes from, or cutting trees for new material usually costs much more. Recycling is the last R because it keeps the least, and it works only for waste that is clean and sorted.
 - e.g. A bundle of old newspapers sold to the scrap dealer goes to a paper mill and comes back as cardboard boxes or newsprint.
 - e.g. A steel vessel too dented to use is melted with other scrap and rolled into new steel.
 - e.g. Paper soaked in oil or sambar cannot be recycled, because oil will not wash out of the fibres.
-### To name the R, ask two questions: is the thing still whole, and is its job the same? · *defined*
+### Naming the R · *defined*
+**In short:** Ask two questions: is the thing still whole, and is its job the same?
+
 **Definition:** An action is Reuse if the thing stays whole and keeps its job. It is Repurpose if the thing stays whole and gets a new job. It is Recycle if the thing is broken down into material. Refuse and Reduce happen before the thing is used at all.
 
-Everyday actions can be sorted with two questions. First: did we avoid the thing, or use less of it? Then it is Refuse or Reduce. If the thing has already been used, ask: is it still whole? If it is whole and doing the same job, that is Reuse. If it is whole and doing a new job, that is Repurpose. If it has been broken down into material, that is Recycle. Some actions fit two Rs at once, and that is fine. Carrying a cloth bag is Reuse of the cloth bag, and it is also Refuse of the plastic bag.
+Now we have all five Rs, so let us sort real actions with two questions.
+
+First: did we avoid the thing, or use less of it? Then it is Refuse or Reduce.
+
+If the thing has already been used, ask: is it still whole? Whole and doing the same job is Reuse. Whole and doing a new job is Repurpose. Broken down into material is Recycle.
+
+Try it. Carrying a cloth bag is Reuse of the cloth bag. It is also Refuse of the plastic bag. Some actions fit two Rs at once, and that is fine.
 - e.g. Using a cloth bag every week: Reuse. Painting an old bottle as a vase: Repurpose.
 - e.g. Folding a used sheet into an envelope: Repurpose, because the sheet stays whole. Soaking the sheet to pulp and making a new sheet: Recycle.
 - e.g. Passing on a school bag to a younger child: Reuse. Cutting an old school bag into a pencil pouch: Repurpose.
 - e.g. Buying one large packet in place of ten sachets: Reduce.
-### Paper is a mat of plant fibres, and the fibres get shorter with each round of recycling · *defined*
+### Paper and its fibres · *defined*
+**In short:** Paper is a mat of plant fibres, and they get shorter with each recycling.
+
 **Definition:** Paper is a thin sheet of tangled plant fibres. The fibres are made mostly of cellulose, the material of plant cell walls. Recycling paper means untangling the fibres in water and laying them down again.
 
-Tear a sheet of newspaper slowly and look at the torn edge. Fine hairs stick out. These are fibres, a few millimetres long, that once held up a tree, a bamboo or a sugarcane stalk. In a new sheet the fibres are long and grip each other well. When paper is recycled, it is soaked and stirred until the fibres float free. The stirring breaks some of them. Each round leaves the fibres shorter and weaker. After about five to seven rounds they are too short to hold together and wash out as sludge. So paper recycling always needs some new fibre added.
+Let us look closely at one material, paper, to see recycling at work.
+
+Tear a sheet of newspaper slowly and look at the torn edge. Fine hairs stick out. These are fibres, a few millimetres long, that once held up a tree, a bamboo or a sugarcane stalk.
+
+In a new sheet the fibres are long and grip each other well. To recycle paper, it is soaked and stirred until the fibres float free. The stirring breaks some of them.
+
+Each round leaves the fibres shorter and weaker. After about five to seven rounds they are too short to hold together and wash out as sludge. So paper recycling always needs some new fibre added.
 - e.g. White writing paper can become newsprint, then grey cardboard, then an egg tray. Each step uses weaker fibre than the one before.
 - e.g. Much of India's paper is made from sugarcane waste called bagasse, from wheat straw and from used paper. A large mill at Karur in Tamil Nadu makes paper mainly from bagasse.
 - e.g. Tissue paper and paper napkins are near the end of the line. Their fibres are already short, and they are not recycled again.
-### Used paper can become toys, masks, cards and decorations · *defined*
+### Paper crafts · *defined*
+**In short:** Used paper can get a new life as toys, masks, cards and decorations.
+
 **Definition:** Creative reuse is making something useful or beautiful from a used thing, by folding, cutting, pasting or shaping it.
 
-Paper is easy to fold, cut, roll, paste and paint, so used paper is the simplest material to repurpose. Folded, a sheet becomes a boat, a cap or a jumping frog. Cut and pasted, old wedding cards become greeting cards and bookmarks. Strips of newspaper pasted in layers over a balloon or a bowl dry into a hard shell. This is papier-mâché, and it makes masks, bowls and puppets. Strips of magazine pages rolled tight become beads. Chains of coloured strips become festival decorations. Each of these gives a sheet another life before recycling. The sheet can usually still be recycled afterwards, if little glue and paint were used.
+Before paper goes to be recycled, it can often do another job first. Paper is easy to fold, cut, roll, paste and paint, so it is the simplest material to repurpose.
+
+Folded, a sheet becomes a boat, a cap or a jumping frog. Old wedding cards, cut and pasted, become greeting cards and bookmarks. Magazine strips rolled tight become beads, and chains of coloured strips become festival decorations.
+
+Strips of newspaper pasted in layers over a balloon or a bowl dry into a hard shell. This is papier-mâché, and it makes masks, bowls and puppets.
+
+The sheet can usually still be recycled afterwards, if little glue and paint were used.
 - e.g. Arvind Gupta trained as an engineer and became a toy maker and science teacher. He has shown many children how to make working toys from used paper, straws and bottles.
 - e.g. The masks for Chhau dance made at Charida village in Purulia, West Bengal, are built up from paper, cloth and clay.
 - e.g. Kashmir is known for painted papier-mâché boxes, a craft several hundred years old.
-### A 5R plan for paper has one step for each R · *defined*
+### A 5R plan · *defined*
+**In short:** A 5R plan gives one action for each R, for one material in one place.
+
 **Definition:** A 5R plan is a short written list for one kind of waste in one place. It gives at least one action for each of Refuse, Reduce, Reuse, Repurpose and Recycle, in that order.
 
-A plan works when it is about one material and one place. Take paper at home and at school. Refuse: say no to pamphlets, and to printouts that could be read on a screen. Reduce: write on both sides and finish a notebook before starting the next. Reuse: clip sheets that are used on one side into a rough pad, and pass textbooks on. Repurpose: turn old calendars into book covers, and used sheets into envelopes, cards and masks. Recycle: keep the remaining paper clean, dry and flat, and give it to the scrap dealer or the dry waste collector. Before you begin, weigh or count one week's waste paper. Check again after a month.
+Now we can put all five Rs to work on one thing, paper. A plan works when it is about one material and one place.
+
+Take paper at home and at school. Refuse: say no to pamphlets, and to printouts that could be read on a screen. Reduce: write on both sides and finish a notebook before starting the next. Reuse: clip sheets used on one side into a rough pad, and pass textbooks on. Repurpose: turn old calendars into book covers, and used sheets into envelopes, cards and masks.
+
+Recycle: keep the rest clean, dry and flat. Give it to the scrap dealer or the dry waste collector. Dry waste means paper, metal, glass and plastic. Wet waste means food scraps.
+
+Before you begin, weigh or count one week's waste paper. Check again after a month.
 - e.g. Suppose a class counts 140 sheets in the waste basket in one week. After a month of a 5R plan they count about 60. The plan has more than halved the waste.
 - e.g. One rule at the top of the plan helps most. Try each R in order, and move down only when the one above cannot be done.
 - e.g. Wet and oily paper, such as a used paper plate, cannot be recycled. It can go with wet waste for composting.
-### Metal and glass can be recycled again and again, and that saves a great deal of energy · *defined*
+### Metal and glass · *defined*
+**In short:** Metal and glass can be melted and made again and again, saving much energy.
+
 **Definition:** Metals such as aluminium and steel, and glass, can be melted and reshaped many times without the material becoming weaker.
 
-Different materials behave differently when recycled. Paper weakens each round. Aluminium does not. An aluminium can or foil is melted and becomes clean aluminium, as good as new. Making aluminium from its ore takes a very large amount of electrical energy. Melting used aluminium needs only about one-twentieth as much. Steel and glass also go round many times. This is why scrap dealers pay well for metal, and why very little metal is left lying in the street. Scientists can count energy exactly, down to the last unit. Yet science has no final answer to what energy is.
+Paper weakens each round. Other materials behave differently, and that is where recycling shines.
+
+An aluminium can or foil is melted and becomes clean aluminium, as good as new. Making aluminium from its ore takes a very large amount of electrical energy. Melting used aluminium needs only about one-twentieth as much.
+
+Steel and glass also go round many times. This is why scrap dealers pay well for metal, and why very little metal is left lying in the street.
+
+Scientists can count energy exactly, down to the last joule. Yet science has no final answer to what energy is.
 - e.g. Recycling aluminium saves about 95 parts in every hundred of the energy needed to make it from ore.
 - e.g. The aluminium industry estimates that about three-quarters of all the aluminium ever made is still in use.
 - e.g. A steel vessel sold as scrap may already have been melted and remade several times.
-### Most plastic is never recycled, and recycled plastic usually becomes something lesser · *defined*
-**Definition:** Downcycling is recycling in which the new material is of lower quality than the old. It can then be used only for a less demanding purpose.
+### Plastic recycling · *defined*
+**In short:** Most plastic has never been recycled.
 
-Plastic is where recycling does worst. In 2017 Roland Geyer, Jenna Jambeck and Kara Lavender Law added up all the plastic ever made in the world, up to 2015. It came to about 8,300 million tonnes. Only about 9 parts in every hundred of the plastic thrown away had been recycled. About 12 parts were burned. The rest was in dumps, landfills or the open. Why so little? Heat damages plastic a little each time it is melted. Colours and food stains cannot be taken out. So a clear bottle rarely becomes a bottle again. It becomes fibre for a jacket or stuffing for a pillow, and that is seldom recycled a second time.
-- e.g. A shiny snack packet is several thin layers of different plastics and metal pressed together. They cannot be pulled apart cheaply, so almost no scrap dealer will buy them.
+**Definition:** Of all the plastic made up to 2015, only about 9 parts in every hundred of what was thrown away had been recycled.
+
+Metal goes round and round. Plastic is where recycling does worst.
+
+In 2017 Roland Geyer, Jenna Jambeck and Kara Lavender Law added up all the plastic ever made in the world, up to 2015. It came to about 8,300 million tonnes.
+
+Only about 9 parts in every hundred of the plastic thrown away had been recycled. About 12 parts were burned. The rest was in dumps, landfills or the open.
+
+Why so little? Colours and food stains cannot be taken out of plastic. And many things, like the shiny snack packet, are made in a way that no scrap dealer will buy.
 - e.g. A clear water bottle is among the plastics most often recycled. A black plastic food tray is among the least.
 - e.g. The chasing-arrows sign with a number on a plastic thing tells you the kind of plastic. It does not promise that the thing will be recycled.
-### In India most recycling is done by waste pickers and scrap dealers, and their work is skilled · *defined*
+### Downcycling · *defined*
+**In short:** Recycled plastic usually becomes something lesser.
+
+**Definition:** Downcycling is recycling in which the new material is of lower quality than the old. It can then be used only for a less demanding purpose.
+
+Even the plastic that is recycled does not stay as good as it was.
+
+Imagine a clear water bottle. Heat damages plastic a little each time it is melted. So the bottle rarely becomes a bottle again.
+
+It becomes fibre for a jacket or stuffing for a pillow. This is downcycling: the new thing is of lower quality than the old, so it can do only a less demanding job.
+
+And a jacket or a pillow is seldom recycled a second time.
+- e.g. A shiny snack packet is several thin layers of different plastics and metal pressed together. They cannot be pulled apart cheaply, so almost no scrap dealer will buy them.
+### Waste pickers · *defined*
+**In short:** Waste pickers and scrap dealers do most of India's recycling, and their work is skilled.
+
 **Definition:** A waste picker is a person who earns a living by collecting, sorting and selling things that can be recycled. The informal recycling sector is the whole chain of waste pickers, scrap dealers and small workshops. It is not run by governments or large companies.
 
-When dry waste leaves your home, people sort it by hand. A skilled waste picker can tell many kinds of plastic apart. They use the look, the feel and the sound a piece makes when it is bent. They know which paper, metal and glass each buyer wants. Nobody has counted India's waste pickers exactly. Estimates run from about 15 lakh to 40 lakh people. They save cities money and keep a huge amount of material out of dumps. The work is hard and can be unsafe. For generations, much of this work has fallen on Dalit and other marginalised communities, which is unjust. Respect here means safe gloves, fair pay, identity cards, and waste handed over clean and sorted.
+So who does the recycling in India? Mostly people, by hand.
+
+When dry waste leaves your home, waste pickers sort it. A skilled waste picker can tell many kinds of plastic apart by the look, the feel and the sound a piece makes when bent. They know which paper, metal and glass each buyer wants.
+
+Nobody has counted India's waste pickers exactly. Estimates run from about 15 lakh to 40 lakh people. They save cities money and keep a huge amount of material out of dumps.
+
+The work is hard and can be unsafe. For generations, much of it has fallen on Dalit and other marginalised communities, which is unjust. Respect here means safe gloves, fair pay, identity cards, and waste handed over clean and sorted.
 - e.g. In Pune, SWaCH is a cooperative of waste pickers, most of them women. Under an agreement with the city, it collects waste from the doorsteps of lakhs of homes.
 - e.g. In Bengaluru, the group Hasiru Dala, co-founded by Nalini Shekar, has helped thousands of waste pickers get city identity cards. It also helps run dry waste centres.
 - e.g. India's Solid Waste Management Rules of 2016 tell cities to recognise waste pickers and include them in the waste system.
@@ -169,60 +293,110 @@ When dry waste leaves your home, people sort it by hand. A skilled waste picker 
 - **Waste pickers' unions such as Kagad Kach Patra Kashtakari Panchayat in Pune, founded in 1993:** Waste picking is real work that serves the city and the environment. Waste pickers should have first right to recyclable waste, with safety, fair pay and schooling for their children.
 - **Some city planners and private waste companies:** Machines and large sorting plants are faster and keep people away from dirty, risky work. Hand sorting should give way to them over time.
 - **Researchers who have compared the two, such as Poornima Chikarmane:** Where waste pickers are part of the official system, more material is recovered at lower cost, and their incomes and safety improve. Plants that replace them often recover less and leave them with no work.
-### Richer homes and richer countries make the most waste · *defined*
+### Waste per person · *defined*
+**In short:** Richer homes and richer countries make the most waste.
+
 **Definition:** Waste per person is the amount of waste a place produces in a day, divided by the number of people living there.
 
-It is easy to look at a littered lane beside poor homes and blame the people living there. The numbers point the other way. The more money a household has, the more it buys, and the more it throws away. Families with little money buy less, mend more, pass things on and sell every scrap of paper and metal. Their lanes often look worse because the collection lorry comes less often to their side of town. Seeing litter tells you where the service is poor. It tells you nothing about who made the most waste.
+Now a question: who makes the most waste? It is easy to look at a littered lane beside poor homes and blame the people living there. The numbers point the other way.
+
+To compare fairly, we count waste per person, so that a big city and a small town can be set side by side. The more money a household has, the more it buys, and the more it throws away. Families with little money buy less, mend more, pass things on and sell every scrap of paper and metal.
+
+Their lanes often look worse because the collection lorry comes less often to their side of town. Seeing litter tells you where the service is poor. It tells you nothing about who made the most waste.
 - e.g. A person in an Indian city throws away about half a kilogram of waste a day, or less. A person in the United States throws away about 2 kilograms a day.
 - e.g. Within one Indian city, surveys find that well-off neighbourhoods produce more waste per person than poorer ones.
 - e.g. India's cities together produce about 1.6 lakh tonnes of solid waste every day. About half of it is wet waste that could become compost.
-### Who should deal with a packet after use: the buyer or the maker? · *debated*
+### The maker's duty · *debated*
+**In short:** Should the buyer or the maker deal with a packet after use?
+
 **Definition:** Extended producer responsibility is a rule that makes the company which sold a product pay for collecting and recycling its packaging after use.
 
-For fifty years the main message about waste was aimed at the buyer: do not litter, and sort your waste. That message is right as far as it goes. But a buyer cannot recycle a packet that was designed in a way no factory can recycle. The choice of material was made by the company, long before the shop. So many countries now have rules that put part of the duty on the maker. India's plastic waste rules have included this since 2016, with stricter targets from 2022. People still disagree on how the duty should be shared. What do you think is fair?
+Recycling needs sorted waste, so who should do the work and pay for it? For fifty years the main message was aimed at the buyer: do not litter, and sort your waste.
+
+That is right as far as it goes. But a buyer cannot recycle a packet that was designed in a way no factory can recycle. The choice of material was made by the company, long before the shop.
+
+So many countries now put part of the duty on the maker. The idea is called extended producer responsibility. India's plastic waste rules have included it since 2016, with stricter targets from 2022.
+
+People still disagree on how the duty should be shared. What do you think is fair?
 - e.g. The 'Keep America Beautiful' campaign against litter began in 1953. Companies that made drink cans and bottles helped to start and fund it.
 - e.g. From 1 July 2022, India banned a list of throw-away plastic things. They include plastic straws, plastic cutlery and thin plastic sticks for balloons and ear buds.
 - e.g. In Germany a deposit is added to the price of a drink bottle and paid back when the bottle is returned. About 98 bottles in every hundred come back.
 - **Campaigns aimed at households, such as anti-litter drives:** Waste is made one choice at a time. If every person refuses, reduces and sorts, the problem shrinks. Habits are where change must start.
 - **Groups such as Break Free From Plastic, and many waste pickers' unions:** A few large companies choose the packaging for crores of buyers. They should pay for collecting it and should stop making packets that nobody can recycle. Asking only buyers to change lets the designers off.
 - **Many economists and government rule-makers:** Both are needed. Makers should pay and redesign, cities should collect well, and households should sort. Deposit schemes work because they join all three.
-### Can a recycling bin make people use more? · *debated*
+### The rebound · *debated*
+**In short:** A recycling bin can make people feel free to use more.
+
 **Definition:** A rebound is what happens when a step that should cut waste makes people feel free to use more. Part of the saving is then lost.
 
-In 2013 Jesse Catlin and Yitong Wang reported two tests. In the first, people were asked to try out scissors by cutting up paper. Some had only a dustbin beside them. Others had a recycling bin too. Those with the recycling bin used more paper. In the second test, a recycling bin for paper towels was placed in a university washroom. The number of towels used per person went up. The researchers suggested that people feel less guilty about using something when they believe it will be recycled. If that is right, a recycling bin can work against the first two Rs. What test would you run at home to check?
+Some steps to cut waste can backfire. Let us look at a test.
+
+In 2013 Jesse Catlin and Yitong Wang reported two tests. In the first, people were asked to try out scissors by cutting up paper. Some had only a dustbin beside them. Others had a recycling bin too. Those with the recycling bin used more paper.
+
+In the second test, a recycling bin for paper towels was placed in a university washroom. The number of towels used per person went up.
+
+The researchers suggested that people feel less guilty about using something when they believe it will be recycled. This effect is called a rebound. If it is right, a recycling bin can work against the first two Rs. What test would you run at home to check?
 - e.g. A child who would write on both sides of a sheet may stop bothering once there is a 'paper recycling' box in the room.
 - e.g. 'Wishcycling' is putting something in the recycling bin in the hope that it can be recycled. A greasy pizza box or a snack packet can spoil a whole sack of clean paper.
 - **Jesse Catlin and Yitong Wang, in the Journal of Consumer Psychology, 2013:** The option to recycle raised how much people used in both tests. Messages about recycling should always be joined to messages about using less.
 - **Recycling programme managers:** Two small tests in one country do not show that recycling raises waste overall. Without recycling bins, far more would go to dumps. The bin is still worth having.
-### Engineers can design things so that the earlier Rs are easy · *defined*
+### Designing for the Rs · *defined*
+**In short:** Engineers can design things so that the earlier Rs are easy.
+
 **Definition:** Designing for reuse and repair means making a product so that it lasts and can be opened and mended. It can also be refilled, or taken apart into single materials.
 
-Much waste is decided at the drawing board. A torch glued shut must be thrown away when one part fails. The same torch held by screws can be opened and mended. Engineers who think about waste ask questions early. Can this be refilled? Can one material be used in place of three? Will a scrap dealer want it afterwards? Some engineers find a use for waste that nobody wants. Rajagopalan Vasudevan, a chemistry professor in Madurai, worked out how to shred waste plastic and coat hot stone chips with it. The chips are then mixed in bitumen, the black binder of roads. Since about 2002, many thousands of kilometres of road in India have been laid this way.
+We have seen that buyers and makers share the duty. Much waste is decided at the drawing board.
+
+A torch glued shut must be thrown away when one part fails. The same torch held by screws can be opened and mended. Engineers who think about waste ask questions early. Can this be refilled? Can one material be used in place of three? Will a scrap dealer want it afterwards?
+
+Some engineers find a use for waste that nobody wants. Rajagopalan Vasudevan, a chemistry professor in Madurai, worked out how to shred waste plastic and coat hot stone chips with it. The chips are then mixed in bitumen, the black binder of roads. Since about 2002, many thousands of kilometres of road in India have been laid this way.
 - e.g. A returnable glass bottle with a deposit is designed for Reuse. A refill pouch for soap is designed for Reduce.
 - e.g. A notebook bound with thread and a plain card cover is easier to recycle than one with a plastic cover and a metal spiral.
 - e.g. Repair cafés, where neighbours mend things together for free, were started by Martine Postma in Amsterdam in 2009 and have spread to many countries.
 - **Rajagopalan Vasudevan and road engineers who use his method:** Roads with plastic in them use waste that would otherwise be dumped or burned, need less bitumen and stand up well to rain.
 - **Scientists who study plastic pollution:** A plastic road is downcycling: the plastic gets one more use and can never be recovered. As the road wears, tiny bits of plastic may be shed. This has not yet been measured well. The method should not become a reason to keep making throw-away plastic.
-### Other living beings reuse and repurpose, and in a forest nothing stays waste · *defined*
+### Decomposers and loops · *defined*
+**In short:** In a forest nothing stays waste, because what one being leaves, another needs.
+
 **Definition:** A decomposer is a living being, such as a fungus or a bacterium. Decomposers feed on dead plants, dead animals and dung, and turn them back into simple materials that plants can take in.
 
-People did not invent the Rs. A hermit crab has a soft body and lives inside the empty shell of a sea snail who has died. As the crab grows, they look for a larger shell. Sometimes crabs line up by size beside a big empty shell. When the largest crab moves in, each of the others moves up into the shell just left empty. In a forest, a fallen leaf is food for fungi, bacteria, termites and earthworms. A dung beetle rolls away dung and buries it, and the young beetles feed on it. What one being leaves is what another needs. The forest's loops are kept turning by a steady supply of energy from sunlight.
+People did not invent the Rs. Other living beings reuse and repurpose too.
+
+A hermit crab has a soft body and lives inside the empty shell of a sea snail who has died. As the crab grows, they look for a larger shell. Sometimes crabs line up by size beside a big empty shell. When the largest crab moves in, each of the others moves up into the shell just left empty.
+
+In a forest, a fallen leaf is food for fungi, bacteria, termites and earthworms. A dung beetle rolls away dung and buries it, and the young beetles feed on it. The fungi and bacteria that do this work are called decomposers.
+
+What one being leaves is what another needs. The forest's loops are kept turning by a steady supply of energy from sunlight.
 - e.g. A baya weaver bird weaves a hanging nest from strips of grass and palm leaf. Other small birds and mice sometimes move into old weaver nests.
 - e.g. Many birds line their nests with fallen feathers, hair and dry grass.
 - e.g. Leaf plates stitched from sal or banana leaves return to the soil within weeks, where decomposers take them apart.
 - **Ecologists, who study how living beings and their surroundings fit together:** Materials go round in loops in every living community. Dead things and dung are a food supply, and 'waste' does not really exist there.
 - **Industrial ecologists and writers on the 'circular economy', such as Walter Stahel since the 1970s:** Factories and cities should copy these loops, so that every used thing becomes the start of something else. Critics answer that no human loop is perfect. Every round loses some material and needs energy.
-### Nothing is thrown 'away', because the atoms always go somewhere · *defined*
+### Atoms never go away · *defined*
+**In short:** Nothing is thrown 'away', because atoms always go somewhere.
+
 **Definition:** Atoms are the tiny building blocks that all materials are made of. In burning, rotting, melting and recycling, atoms are rearranged and moved. They are not destroyed.
 
-When a bin is emptied, the waste leaves our sight. The atoms in it do not leave the Earth. A sheet of paper that rots is eaten by decomposers. Its carbon atoms go into their bodies, into the soil and into the air as a gas called carbon dioxide. A sheet that is burned turns mostly into carbon dioxide and water vapour, with a little ash. A plastic bag in a dump slowly breaks into smaller and smaller pieces of plastic. Each ending is a move to a new place and a new form. So 'away' is always a real place: a dump, a river, the sea, the air or someone's workplace.
+One more idea shows why the Rs matter. When a bin is emptied, the waste leaves our sight. The atoms in it, the tiny pieces every material is built from, do not leave the Earth.
+
+A sheet of paper that rots is eaten by decomposers. Its carbon atoms go into their bodies, into the soil and into the air as a gas called carbon dioxide. A sheet that is burned turns mostly into carbon dioxide and water vapour, with a little ash. A plastic bag in a dump slowly breaks into smaller and smaller pieces of plastic.
+
+Each ending is a move to a new place and a new form. So 'away' is always a real place: a dump, a river, the sea, the air or someone's workplace.
 - e.g. Weigh a sheet of paper, burn it and weigh the ash: the ash is far lighter. The missing weight has gone into the air as gases. This is a test for a laboratory, where the gases can be caught and weighed too.
 - e.g. Tiny pieces of plastic, called microplastics, have been found in sea salt, in rain and on high mountains.
 - e.g. The carbon atoms in a paper sheet were taken from the air by a growing plant.
-### What counts as 'waste'? There is no final definition · *idea*
+### What is waste? · *idea*
+**In short:** Waste has no final definition. It depends on who is looking.
+
 **Definition:** Waste has no fixed scientific definition. A thing is called waste when its holder has no further use for it. The same thing may be a useful material to someone else.
 
-Try to say exactly what waste is. Is a banana peel waste? To the person who ate the banana, yes. To a cow, an earthworm or a compost heap, a peel is food. Is an old newspaper waste? The scrap dealer pays for it. So 'waste' is a word for how a thing stands to its holder. No material is waste in itself. Laws need a definition, and they usually say that waste is whatever its holder throws away or means to throw away. That makes waste depend on a person's decision. Old teachings went further and asked how much a person should take to begin with. What would your definition be?
+Now we can ask the biggest question of this lesson: what exactly is waste?
+
+Is a banana peel waste? To the person who ate the banana, yes. To a cow, an earthworm or a compost heap, a peel is food. Is an old newspaper waste? The scrap dealer pays for it.
+
+So 'waste' is a word for how a thing stands to its holder. No material is waste in itself.
+
+Laws need a definition, and they usually say that waste is whatever its holder throws away or means to throw away. That makes waste depend on a person's decision. Old teachings went further and asked how much a person should take to begin with. What would your definition be?
 - e.g. A cracked pot is waste in the kitchen and a bird bath on the balcony.
 - e.g. Sugarcane waste was once burned at mills. Now paper is made from it.
 - e.g. Kintsugi is a Japanese craft of mending a broken bowl with lacquer and gold dust. The mended bowl is valued more than before.
