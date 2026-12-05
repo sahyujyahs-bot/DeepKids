@@ -87,12 +87,12 @@ No one can measure every bit of air on Earth. Between weather stations there are
 Forecasts matter most when the weather is dangerous. In 1999 a very strong cyclone hit Odisha, and about ten thousand people died. In October 2013, the India Meteorological Department tracked Cyclone Phailin for days and forecast where and when it would cross the coast. Close to a million people in Odisha and Andhra Pradesh moved to shelters before the storm hit. Phailin was also a very powerful cyclone, but far fewer people died. The India Meteorological Department now gives warnings in colours: green means no warning, yellow means be aware, orange means be prepared, and red means take action. Fishers along the coast are told not to go out to sea when a storm is coming.
 - e.g. The weather office gives a red warning for very heavy rain in Kerala. Schools close, and people who live near rivers move to higher ground.
 - e.g. Ports in India raise warning signals for ships when a storm is near.
-### Can animals forecast the weather? · *debated*
-Many people say animals know when rain is coming. Animals certainly sense changes in the air. Some insects and birds behave differently when the air becomes humid or the wind changes, and many animals take shelter as a storm comes close. Frogs croak loudly after the first monsoon rains, because that is when they find mates. But whether animals can sense rain a day or more ahead is not known. Few careful tests have been done, and people tend to remember the times the animals 'were right'.
+### Can other animals forecast the weather? · *debated*
+Many people say other animals know when rain is coming. Other animals certainly sense changes in the air. Some insects and birds behave differently when the air becomes humid or the wind changes, and many other animals take shelter as a storm comes close. Frogs croak loudly after the first monsoon rains, because that is when they find mates. But whether other animals can sense rain a day or more ahead is not known. Few careful tests have been done, and people tend to remember the times these animals 'were right'.
 - e.g. Ants pour out of their nest after rain. Do they also move their eggs before it? You could watch and keep count.
 - e.g. Crows and mynas often go quiet and take shelter just before a thunderstorm reaches them.
-- **Many farmers and fishers:** We have watched animals all our lives. Ants, birds and frogs change what they do before the rains, and they are often right.
-- **Many scientists:** Animals sense the weather that is happening now, such as damp air and a rising wind, often more keenly than we do. Whether they can tell what will happen tomorrow has not been shown by careful tests.
+- **Many farmers and fishers:** We have watched other animals all our lives. Ants, birds and frogs change what they do before the rains, and they are often right.
+- **Many scientists:** Other animals sense the weather that is happening now, such as damp air and a rising wind, often more keenly than we do. Whether they can tell what will happen tomorrow has not been shown by careful tests.
 
 ## Mostly agreed
 - Forecasts for the next day are right most of the time, and forecasts have got better every decade. *How we know:* Weather offices check every forecast against what really happened, and publish how often they were right.
@@ -115,9 +115,9 @@ Many people say animals know when rain is coming. Animals certainly sense change
 - **'Red sky at night, shepherd's delight' works everywhere.** (An old English saying, now repeated around the world; *debated*)  
   For: In England, where most weather comes from the west, a red sunset often means a clear sky to the west and fine weather coming.  
   Against: The saying depends on which way the weather usually travels. Where weather often arrives from the east, as in Chennai in the northeast monsoon, the sign may not work. Test it where you live.
-- **Animals can sense rain a day or more before it comes.** (Many farmers, fishers and grandparents; *debated*)  
-  For: Animals sense humid air and changes in the wind keenly, and many people have seen them act differently before rain.  
-  Against: Careful tests that count the times the animals were wrong, as well as right, are rare. Animals may be reacting to weather that is already changing.
+- **Other animals can sense rain a day or more before it comes.** (Many farmers, fishers and grandparents; *debated*)  
+  For: Other animals sense humid air and changes in the wind keenly, and many people have seen them act differently before rain.  
+  Against: Careful tests that count the times these animals were wrong, as well as right, are rare. Other animals may be reacting to weather that is already changing.
 - **With big enough computers, we will one day forecast the weather a month ahead, day by day.** (A hope some people have held; *minority*)  
   For: Forecasts have improved by about a day each decade, and computers keep getting faster.  
   Against: Edward Lorenz, an American meteorologist, showed that tiny differences in the air grow over time. Most meteorologists think day-by-day detail cannot be forecast beyond about two weeks, however big the computer. Forecasts of a whole season, such as 'a wetter monsoon than usual', are possible, but only as chances.
@@ -672,7 +672,7 @@ Kavya kept the contest going for two whole weeks. At the end, the app had the mo
 
 ## Open questions
 - **How far ahead could the weather ever be forecast, even with perfect computers?** Most scientists say about two weeks for day-by-day detail, but the exact limit is still argued about, and it may be different for different kinds of weather.
-- **Can animals really sense rain coming a day or more ahead?** Many people have seen animals behave differently before rain, but careful tests that count the misses as well as the hits are rare.
+- **Can other animals really sense rain coming a day or more ahead?** Many people have seen other animals behave differently before rain, but careful tests that count the misses as well as the hits are rare.
 - **Why are some monsoon seasons much wetter or drier than others?** The sea temperatures of the Pacific and Indian Oceans play a part, but scientists cannot yet fully explain or forecast every monsoon.
 - **Exactly where will a thunderstorm form this afternoon?** Forecasts can say storms are likely in an area, but the exact street where one will build up is still very hard to forecast.
 - **Could a tiny change, like a butterfly's wings, really change where a storm goes weeks later?** Lorenz's work shows tiny differences can grow, but no one can test it for one real butterfly. Scientists still argue about how far this idea goes in the real atmosphere.

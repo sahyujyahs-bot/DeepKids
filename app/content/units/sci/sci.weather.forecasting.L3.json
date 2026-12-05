@@ -242,10 +242,10 @@
    "context": "This card explains how forecasts of dangerous weather save lives."
   },
   {
-   "concept": "Can animals forecast the weather?",
+   "concept": "Can other animals forecast the weather?",
    "status": "debated",
    "definition": "",
-   "description": "Many people say animals know when rain is coming. Animals certainly sense changes in the air. Some insects and birds behave differently when the air becomes humid or the wind changes, and many animals take shelter as a storm comes close. Frogs croak loudly after the first monsoon rains, because that is when they find mates. But whether animals can sense rain a day or more ahead is not known. Few careful tests have been done, and people tend to remember the times the animals 'were right'.",
+   "description": "Many people say other animals know when rain is coming. Other animals certainly sense changes in the air. Some insects and birds behave differently when the air becomes humid or the wind changes, and many other animals take shelter as a storm comes close. Frogs croak loudly after the first monsoon rains, because that is when they find mates. But whether other animals can sense rain a day or more ahead is not known. Few careful tests have been done, and people tend to remember the times these animals 'were right'.",
    "examples": [
     "Ants pour out of their nest after rain. Do they also move their eggs before it? You could watch and keep count.",
     "Crows and mynas often go quiet and take shelter just before a thunderstorm reaches them."
@@ -253,15 +253,15 @@
    "perspectives": [
     {
      "who": "Many farmers and fishers",
-     "explanation": "We have watched animals all our lives. Ants, birds and frogs change what they do before the rains, and they are often right."
+     "explanation": "We have watched other animals all our lives. Ants, birds and frogs change what they do before the rains, and they are often right."
     },
     {
      "who": "Many scientists",
-     "explanation": "Animals sense the weather that is happening now, such as damp air and a rising wind, often more keenly than we do. Whether they can tell what will happen tomorrow has not been shown by careful tests."
+     "explanation": "Other animals sense the weather that is happening now, such as damp air and a rising wind, often more keenly than we do. Whether they can tell what will happen tomorrow has not been shown by careful tests."
     }
    ],
    "art": "A line of ants carrying white eggs up a wall, a crow sheltering under a ledge, and a dark cloud coming.",
-   "context": "This card asks whether animals can sense the weather before it comes."
+   "context": "This card asks whether other animals can sense the weather before it comes."
   }
  ],
  "agreed": [
@@ -312,12 +312,12 @@
    "context": "The saying is 'Red sky at night, shepherd's delight'. It says that a red sky at sunset is a sign of fine weather the next day. This card asks whether the saying works in every country."
   },
   {
-   "claim": "Animals can sense rain a day or more before it comes.",
+   "claim": "Other animals can sense rain a day or more before it comes.",
    "who": "Many farmers, fishers and grandparents",
-   "for": "Animals sense humid air and changes in the wind keenly, and many people have seen them act differently before rain.",
-   "against": "Careful tests that count the times the animals were wrong, as well as right, are rare. Animals may be reacting to weather that is already changing.",
+   "for": "Other animals sense humid air and changes in the wind keenly, and many people have seen them act differently before rain.",
+   "against": "Careful tests that count the times these animals were wrong, as well as right, are rare. Other animals may be reacting to weather that is already changing.",
    "status": "debated",
-   "context": "This card is about whether animals can forecast the weather."
+   "context": "This card is about whether other animals can forecast the weather."
   },
   {
    "claim": "With big enough computers, we will one day forecast the weather a month ahead, day by day.",
@@ -2742,8 +2742,8 @@
    "why_open": "Most scientists say about two weeks for day-by-day detail, but the exact limit is still argued about, and it may be different for different kinds of weather."
   },
   {
-   "q": "Can animals really sense rain coming a day or more ahead?",
-   "why_open": "Many people have seen animals behave differently before rain, but careful tests that count the misses as well as the hits are rare."
+   "q": "Can other animals really sense rain coming a day or more ahead?",
+   "why_open": "Many people have seen other animals behave differently before rain, but careful tests that count the misses as well as the hits are rare."
   },
   {
    "q": "Why are some monsoon seasons much wetter or drier than others?",
