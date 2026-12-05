@@ -2439,7 +2439,7 @@
       "An eri tank",
       "A tin roof"
      ],
-     "a": "A tin roof, because it sheds water and the others hold it.",
+     "a": 3,
      "why": "A lake, a marsh and a tank all store rain. A tin roof makes rain run off at once.",
      "outcome": 1
     },
