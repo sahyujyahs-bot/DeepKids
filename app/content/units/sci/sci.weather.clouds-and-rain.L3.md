@@ -124,7 +124,7 @@ Much of the rain that falls on India began as vapour over the Arabian Sea, the B
 - e.g. Water evaporating from the sea takes heat with it, which is one reason why the coast is cooler than inland places in summer.
 - e.g. Your own breath and skin add a little vapour to the air every minute.
 ### Transpiration · *defined*
-**In short:** Plants also send water into the air, through their leaves.
+**In short:** Plants lift water from the soil and let it out of their leaves as vapour.
 
 **Definition:** Transpiration is the passing of water vapour out of a plant, mostly through tiny openings in the leaves called stomata.
 
@@ -132,7 +132,7 @@ The sea is not the only source. Plants lift water too.
 
 A plant's roots draw water from the soil. The water travels up the stem to the leaves. There most of it leaves as vapour through tiny openings called stomata. This is called transpiration.
 
-A plant opens and closes its stomata, and so decides how much water to spend. A large tree can give off a hundred litres or more on a hot day.
+A plant opens and closes the stomata, and so decides how much water to spend. A large tree can give off a hundred litres or more on a hot day.
 
 A forest sends up so much vapour that it helps to make rain further along the wind's path.
 - e.g. Tie a clear plastic bag over a leafy twig of a potted plant in the morning. By afternoon the inside of the bag should be misted with drops.
