@@ -74,144 +74,322 @@
 - **Check dam**: A small low wall across a stream that slows the water and lets some soak into the ground. *e.g.* A row of small low sand walls down the tray channel is a series of check dams.
 
 ## Explanations
-### A river is water running downhill, so rivers begin in high places and follow the slope · *defined*
+### River · *defined*
+**In short:** A river is water running downhill along a channel.
+
 **Definition:** A river is a natural stream of fresh water flowing along a channel from higher land to lower land. The place where a river begins is the source. The place where the river ends, in a sea, a lake or another river, is the mouth.
 
-Tilt a plate and pour a spoon of water at the top. The water runs to the lowest edge. Gravity pulls all water towards lower ground, and a river is that pull at work across a whole country. This is why rivers start in hills and mountains. High land catches more rain and snow, because air cools as it rises over hills and drops its water. High land also gives water somewhere to go. From the source, the water takes the steepest way down open to it at every step. The slope of the land decides the whole path. No river flows uphill, and almost every large river ends at the sea, the lowest place there is.
+Tilt a plate and pour a spoon of water at the top. The water runs to the lowest edge.
+
+Gravity pulls all water towards lower ground, and a river is that pull at work across a whole country. This is why rivers start in hills and mountains. High land catches more rain and snow, because air cools as it rises over hills and drops its water. High land also gives water somewhere to go.
+
+From the source, the water takes the steepest way down open to it at every step. The slope of the land decides the whole path. No river flows uphill, and almost every large river ends at the sea, the lowest place there is.
 - e.g. After heavy rain, water on a sloping road gathers into a thin stream along the lowest edge. That is a river in small.
 - e.g. The Ganga begins about 4,000 metres above the sea in the Himalayas and ends at sea level in the Bay of Bengal.
 - e.g. A few rivers never reach the sea. The Luni of Rajasthan ends in the salty flats of the Rann of Kutch.
-### Rain, melting ice and water stored underground feed a river, so a river can flow in weeks with no rain · *defined*
-**Definition:** A river is fed by rain running off the land, by melting snow and glaciers, and by groundwater. Groundwater is water held in soil and rock that seeps out slowly through springs and the river bed.
+### Rain, snow and ice · *defined*
+**In short:** Rain and melting ice feed a river.
 
-A river has three suppliers. The first is rain that runs over the ground straight into streams. It arrives fast and is gone in days. The second is snow and glaciers. A glacier is a slow-moving mass of ice on a high mountain, built from many years of snow. Glaciers melt most in the hot months, just when the plains are driest. The third supplier is hidden. Much of the rain soaks into soil and cracks in rock and becomes groundwater. It creeps downhill underground for weeks, months or years and seeps out again at springs and through the river's bed and banks. This slow supply is why a river keeps flowing long after the rain has stopped.
-- e.g. The Godavari's source at Trimbak is a spring in the Brahmagiri hills, where groundwater comes out of the rock.
+**Definition:** A river is fed by rain running off the land, and by melting snow and glaciers.
+
+Now we know a river runs downhill. Where does its water come from? A river has more than one supplier.
+
+The first is rain that runs over the ground straight into streams. It arrives fast and is gone in days.
+
+The second is snow and glaciers. A glacier is a slow-moving mass of ice on a high mountain, built from many years of snow. Glaciers melt most in the hot months, just when the plains are driest. So ice keeps such rivers full when the plains need water most.
 - e.g. The Ganga's main source stream comes out of the snout of the Gangotri glacier at a place called Gaumukh.
+### Groundwater · *defined*
+**In short:** Water stored underground seeps out slowly and keeps a river flowing.
+
+**Definition:** Groundwater is water held in soil and rock that seeps out slowly through springs and the river bed. It is the third supplier of a river.
+
+Rain and ice are not the whole story. Much of the rain does not run off. It soaks into the soil and into cracks in the rock.
+
+That hidden water creeps downhill underground for weeks, months or years. It comes out again at springs and through the river's bed and banks.
+
+This slow supply is the third supplier. It is why a river keeps flowing long after the rain has stopped. A forest floor helps, because it takes in rain like a sponge.
+- e.g. The Godavari's source at Trimbak is a spring in the Brahmagiri hills, where groundwater comes out of the rock.
 - e.g. A forest floor soaks up rain like a sponge and lets the water go slowly. When a hillside loses its forest, streams there often flood in the rains and dry up sooner afterwards. Try it at home: pour a cup of water over a plate and over a wet sponge held above a tray. The plate sheds the water at once, and the sponge lets it go in slow drips.
-### Perennial rivers flow all year, and seasonal rivers flow only after rain · *defined*
+### Perennial and seasonal · *defined*
+**In short:** Some rivers flow all year. Others flow only after rain.
+
 **Definition:** A perennial river has water flowing in every month of the year. A seasonal river flows in the rainy months and shrinks to pools, or dries up, in the dry months.
 
-The big rivers of the Himalayas are perennial. The monsoon rains feed them from June to September, and melting snow and ice feed them in the hot months. So the Ganga and the Brahmaputra never stop. The rivers of the peninsula have no snow. They depend on the monsoon and on groundwater. The largest of them, such as the Godavari, the Krishna and the Kaveri, keep some flow all year in their lower stretches. They swell hugely in the rains and shrink in summer. Many smaller rivers of the peninsula and of dry regions are seasonal. They run after rain and then show only sand. A dry bed is not a dead river. Water often still moves slowly under the sand.
+Rain, ice and groundwater do not feed every river the same, so rivers differ in how long they flow.
+
+The big rivers of the Himalayas never stop. The monsoon rains feed them from June to September, and melting snow and ice feed them in the hot months. So the Ganga and the Brahmaputra are perennial.
+
+The rivers of the peninsula have no snow. They depend on the monsoon and on groundwater. The largest, such as the Godavari, the Krishna and the Kaveri, keep some flow all year in their lower stretches. They swell hugely in the rains and shrink in summer.
+
+Many smaller rivers of the peninsula and of dry regions are seasonal. They run after rain and then show only sand. A dry bed is not a dead river. Water often still moves slowly under the sand.
 - e.g. The Vaigai at Madurai and the Palar in northern Tamil Nadu show a wide bed of sand for much of the year.
 - e.g. In the dry months, people along a sandy river bed dig shallow pits in the sand and find water a little way down.
 - e.g. The same river can be perennial in the lower stretch and seasonal near the source, where the stream is small.
 - **School geography books:** Most books sort rivers into two kinds, perennial and seasonal. The two words are easy to learn and fit most rivers on a map.
 - **River scientists such as the hydrologist Jagdish Krishnaswamy, who has measured streams in the Western Ghats:** These scientists say the two boxes hide what matters. A river's kind can change. Streams that once ran all year have become seasonal after forests were cleared or too much groundwater was pumped. Some dry rivers have become perennial again after people helped rain to soak into the ground.
-### Small streams join to make a big river, and all the land that drains into one river is its basin · *defined*
-**Definition:** A tributary is a stream or river that flows into a larger river. The place where two rivers meet is a confluence. A river basin is all the land from which water drains into one river and its tributaries.
+### Tributary and confluence · *defined*
+**In short:** Small streams join to make a big river.
 
-No large river starts large. Thousands of trickles join into streams, and streams join into rivers. Each river that flows into a bigger one is a tributary. The meeting place is a confluence. A river with all its tributaries, drawn on a map, looks like a tree with the sea at the roots. Now think of every raindrop that could end up in that river. The land those drops fall on is the river's basin. The edge of a basin is a line of high ground. Rain on one side of the line goes to one river, and rain on the other side goes to a different river. So everyone in a basin lives on the same river, even those who have never seen the river.
-- e.g. The Godavari's basin covers about one tenth of India's land.
+**Definition:** A tributary is a stream or river that flows into a larger river. The place where two rivers meet is a confluence.
+
+A river is not one stream. It is many streams that have joined.
+
+No large river starts large. Thousands of trickles join into streams, and streams join into rivers. Each river that flows into a bigger one is a tributary. Draw a river with all its tributaries on a map, and it looks like a tree with the sea at the roots.
+
+We use these two words to say where each stream comes in and where two rivers meet.
 - e.g. At Prayagraj the Yamuna, a tributary, joins the Ganga. The two waters can be seen side by side in different colours for some distance.
+### River basin · *defined*
+**In short:** A river basin is all the land that drains into one river.
+
+**Definition:** A river basin is all the land from which water drains into one river and its tributaries.
+
+Now follow the water backwards. Think of every raindrop that could end up in one river.
+
+The land those drops fall on is the river's basin. The edge of a basin is a line of high ground. Rain on one side of the line goes to one river, and rain on the other side goes to a different river.
+
+So everyone in a basin lives on the same river, even those who have never seen the river. The basin, not the bank, shows how far a river reaches.
+- e.g. The Godavari's basin covers about one tenth of India's land.
 - e.g. The crest of the Western Ghats is a dividing line. Rain on the west side runs a short way to the Arabian Sea. Rain a few steps to the east may travel across the whole peninsula to the Bay of Bengal.
-### The Godavari: from a spring in the Western Ghats to the Bay of Bengal · *defined*
-**Definition:** The Godavari is India's second longest river. It flows about 1,465 kilometres from Trimbak in Maharashtra, across Telangana and Andhra Pradesh, to the Bay of Bengal.
+### Erosion · *defined*
+**In short:** Moving water wears away rock and soil.
 
-The Godavari begins at Trimbak in the Brahmagiri hills of the Western Ghats, near Nashik in Maharashtra, about 1,000 metres above the sea. From there the river flows east across the Deccan plateau. It passes Nashik and Nanded in Maharashtra, crosses Telangana past Bhadrachalam, and enters Andhra Pradesh. Tributaries join along the way: the Pravara, the Purna and the Manjira, then the Pranhita, the Indravati and the Sabari. Near the end, the river squeezes through the Papikonda hills of the Eastern Ghats in a narrow gorge. Then it spreads wide at Rajamahendravaram, splits into branches and reaches the Bay of Bengal. Within India, only the Ganga is longer. Many people call the Godavari the Dakshina Ganga, the Ganga of the south.
-- e.g. The Pranhita is the Godavari's largest tributary. It brings the joined waters of the Wardha, the Wainganga and the Penganga.
-- e.g. At Rajamahendravaram the river is so wide that the rail bridges across it are about 3 kilometres long.
-- e.g. The green land between the river's last branches is called Konaseema, known for coconut and paddy.
-### The Godavari flows away from the nearer sea because the peninsula tilts to the east · *defined*
-**Definition:** The Deccan plateau is a wide area of high, fairly flat land that covers most of peninsular India. It is highest along its western edge and slopes gently down to the east.
+**Definition:** Erosion is the wearing away of rock and soil by moving water, wind or ice.
 
-The Godavari's source is only about 80 kilometres from the Arabian Sea. The Bay of Bengal is close to a thousand kilometres away in a straight line. Yet the river goes the long way. A river does not head for the nearest sea. It follows the slope, and the land decides the slope. The Western Ghats are the raised western edge of the Deccan plateau. From that edge the whole plateau tilts gently down towards the east. So water starting just east of the crest is on a slope that leads all the way to the Bay of Bengal. The Krishna, the Kaveri and the Mahanadi flow east for the same reason. Two large rivers go the other way. The Narmada and the Tapi flow west, each along a long, deep trough between ranges of hills.
-- e.g. The Krishna begins near Mahabaleshwar in Maharashtra, also close to the west coast, and also flows east for about 1,400 kilometres.
-- e.g. The Narmada begins at Amarkantak in Madhya Pradesh and flows west for about 1,300 kilometres to the Arabian Sea in Gujarat.
-- e.g. Streams on the steep western face of the Ghats are short and fast. They reach the Arabian Sea within about 100 kilometres.
-### In the hills a river cuts downward, making deep valleys, gorges and waterfalls · *defined*
-**Definition:** Erosion is the wearing away of rock and soil by moving water, wind or ice. The first, steep part of a river is called the upper course.
+Water does not only flow over the land. It also changes the land.
 
-Flowing water changes the shape of land. In the hills the slope is steep, and the water tumbles over a bed of rock and boulders. The water carries sand and pebbles, and these scrape the bed like sandpaper. Year after year the river cuts downward. The valley becomes deep and narrow, with sides shaped like the letter V. Where the bed crosses a band of hard rock followed by softer rock, the soft rock wears away faster and leaves a step. The river falls over the step as a waterfall. Where the river cuts through a ridge, a narrow gorge with steep walls is left. This work is slow in one lifetime and enormous over thousands and millions of years.
-- e.g. At Jog Falls in Karnataka, the Sharavati river drops about 250 metres over a cliff.
+Picture a steep hillside. The water tumbles over a bed of rock and boulders. It carries sand and pebbles, and these scrape the bed like sandpaper. Year after year the river cuts downward.
+
+The valley becomes deep and narrow, with sides shaped like the letter V. Where the river cuts through a ridge, a narrow gorge with steep walls is left.
+
+This work is slow in one lifetime and enormous over thousands and millions of years.
 - e.g. At Bhedaghat near Jabalpur, the Narmada has cut a gorge through white marble.
 - e.g. The gorge at Gandikota in Andhra Pradesh was cut by the Pennar river through red sandstone.
+### Upper course · *defined*
+**In short:** In the hills, the steep first stretch of a river is its upper course.
+
+**Definition:** The first, steep part of a river is called the upper course.
+
+Erosion does its strongest work in the first part of a river's journey.
+
+Here the bed may cross a band of hard rock followed by softer rock. The soft rock wears away faster and leaves a step. The river falls over the step as a waterfall.
+
+So in the upper course we find the V-shaped valley, the gorge and the waterfall. Look for them when you see a river near its source: a steep bed, boulders and white, loud water.
+- e.g. At Jog Falls in Karnataka, the Sharavati river drops about 250 metres over a cliff.
 - **Most school books and travellers:** A hill stream looks fast, because the water is white and loud, and a river in the plains looks slow and lazy. So books often say rivers are fast in the hills and slow in the plains.
 - **Luna Leopold and Thomas Maddock, river scientists in the United States, in a study of 1953:** They measured many rivers from end to end. On average the water moved about as fast downstream as upstream, and often a little faster. A hill stream loses speed by rubbing against boulders. A deep, smooth plains river loses much less. The hill stream is steeper and rougher, and it only looks faster.
-### A river carries the land it wears away, and lays it down wherever the water slows · *defined*
+### Sediment · *defined*
+**In short:** A river carries the land it wears away and drops it where the water slows.
+
 **Definition:** Sediment is the rock, sand, silt and clay that a river carries. Transport is the carrying of sediment. Deposition is the laying down of sediment where the water slows.
 
-The brown colour of a river in the monsoon is land on the move. The pieces a river carries are called sediment. Fast water can roll pebbles and even boulders along the bed. Slower water can carry only sand. The finest grains, called silt and clay, float along in the water and make it muddy. As pieces travel, they knock against one another, so they become smaller and rounder. A sharp rock in the hills ends up as a smooth pebble, then as sand. Whenever the water slows down, it drops the heaviest pieces first and the finest last. So a river sorts as it goes: boulders in the hills, pebbles further down, sand in the plains and fine silt near the sea.
+Where does the worn-away rock go? The river carries it.
+
+The brown colour of a river in the monsoon is land on the move. We call the pieces sediment. Fast water can roll pebbles and even boulders along the bed. Slower water can carry only sand. The finest grains, called silt and clay, float along in the water and make it muddy.
+
+As pieces travel, they knock against one another, so they become smaller and rounder. A sharp rock in the hills ends up as a smooth pebble, then as sand.
+
+Whenever the water slows down, it drops the heaviest pieces first and the finest last. So a river sorts as it goes: boulders in the hills, pebbles further down, sand in the plains and fine silt near the sea.
 - e.g. Pick up a pebble from a river bed. Its roundness is a record of a long, bumpy journey.
 - e.g. The Ganga and the Brahmaputra together carry roughly a billion tonnes of sediment to the Bay of Bengal in a year.
 - e.g. Stir sand and mud into a tumbler of water and let it stand. The sand settles in seconds, and the mud takes hours, as in a slowing river.
-### In the plains a river swings from side to side in bends called meanders · *defined*
+### Meanders · *defined*
+**In short:** On flat land a river winds in loops that slowly move.
+
 **Definition:** A meander is a wide, looping bend in a river. An ox-bow lake is a curved lake left behind when a river cuts across the neck of a meander.
 
-On flatter land a river does not run straight. It winds in loops called meanders. At each bend the water on the outside of the curve moves faster and wears the bank away. The water on the inside moves slower and drops sand. So the outer bank is a small cliff, the inner bank is a gentle beach, and the whole bend moves sideways a little each year. Over many years a loop can become so tight that only a narrow neck of land is left. In a flood the river breaks through the neck and takes the short cut. The old loop is left as a curved lake, called an ox-bow lake. So a river in the plains is never in quite the same place for long.
+After the steep hills the land flattens, and the river changes its way. On flatter land it does not run straight. It winds in loops called meanders.
+
+At each bend the water on the outside of the curve moves faster and wears the bank away. The water on the inside moves slower and drops sand. So the outer bank is a small cliff, the inner bank is a gentle beach, and the whole bend moves sideways a little each year.
+
+Over many years a loop can become so tight that only a narrow neck of land is left. In a flood the river breaks through the neck and takes the short cut. The old loop is cut off and becomes an ox-bow lake.
+
+So a river in the plains is never in quite the same place for long.
 - e.g. Seen from an aeroplane or on a satellite map, the Ganga and the Brahmaputra plains are covered with old loops and ox-bow lakes.
 - e.g. A farmer on the outer bank of a bend can lose a strip of field in one monsoon. New land appears on the inner bank across the river.
 - e.g. The Kosi in Bihar has shifted across a width of more than 100 kilometres over about the last 250 years.
 - **Albert Einstein, in a short paper on river meanders in 1926:** Einstein explained why bends grow using a cup of tea. Stir the tea, and the leaves gather in the middle of the bottom, because the water near the bottom is slowed by friction and curls inward. In a river bend the same curling flow carries sand from the outer bank to the inner bank.
 - **River scientists today:** Einstein's flow is real, but it is only part of the answer. Two things are still being worked out with experiments and computer models. One is why a straight channel begins to wander at all. The other is why loops from tiny streams to great rivers share nearly the same proportions.
-### Near the sea a river spreads out, splits and builds new land called a delta · *defined*
-**Definition:** A floodplain is the flat land beside a river that the river covers in a flood. A delta is land built at a river's mouth from sediment dropped where the river meets the sea. The branches a river splits into there are distributaries.
+### Floodplain · *defined*
+**In short:** The flat land beside a river is covered by its floods and left with rich silt.
 
-In the last part of the journey the land is almost flat. When the river overflows in the rains, the water spreads over the land on both sides and leaves a thin layer of silt. This land is the floodplain. Then the river meets the sea. The sea's water is almost still, so the river's flow stops and the remaining load drops. Sandbanks build up and block the channel, and the river splits into branches called distributaries. A tributary brings water in. A distributary takes water out. Year by year the dropped sediment builds new land out into the sea. This fan of new land is a delta. Deltas have deep, fine, fertile soil, and are among the most thickly farmed places on Earth.
+**Definition:** A floodplain is the flat land beside a river that the river covers in a flood.
+
+Now follow the river into the last part of its journey. Here the land is almost flat.
+
+When the river overflows in the rains, the water spreads over the land on both sides. As it spreads it slows, and it drops a thin layer of silt, the fine grains we met a moment ago. Flood after flood, the layers build up.
+
+This land is the floodplain, and its silty soil is good for farming.
+- e.g. For thousands of years the farmers of Egypt depended on the yearly flood of the Nile to water and feed their fields.
+### Delta · *defined*
+**In short:** A river drops its silt at the sea and builds new land called a delta.
+
+**Definition:** A delta is land built at a river's mouth from sediment dropped where the river meets the sea. The branches a river splits into there are distributaries.
+
+At last the river meets the sea. The sea's water is almost still, so the river's flow stops and the remaining load drops.
+
+Sandbanks build up and block the channel, and the river splits into branches called distributaries. A tributary brings water in. A distributary takes water out.
+
+Year by year the dropped sediment builds new land out into the sea. This fan of new land is a delta. Deltas have deep, fine, fertile soil, and are among the most thickly farmed places on Earth.
 - e.g. At Dowleswaram, just below Rajamahendravaram, the Godavari splits into two main branches, the Gautami and the Vasishta, with Konaseema between them.
 - e.g. The Ganga and the Brahmaputra together have built the largest delta in the world, shared by India and Bangladesh. The Sundarbans mangrove forest lies along its seaward edge.
 - e.g. The Narmada and the Tapi have no large delta. Strong tides in the Gulf of Khambhat carry their sediment away, and each river ends in a wide mouth called an estuary.
-### The Himalayan rivers built the northern plains and feed them all year · *defined*
+### The northern plains · *defined*
+**In short:** Rivers from the Himalayas built the flat northern plains and feed them all year.
+
 **Definition:** The northern plains of India are a broad belt of flat land. It is made of sediment laid down by the Indus, the Ganga, the Brahmaputra and their tributaries.
 
-The great plain that runs from Punjab through Uttar Pradesh and Bihar to Bengal and Assam was made by rivers. For millions of years, rivers have carried ground-up Himalayan rock down and spread it out, in layers that are now hundreds of metres deep. The Ganga begins at the Gangotri glacier in Uttarakhand and flows about 2,500 kilometres through Uttarakhand, Uttar Pradesh, Bihar, Jharkhand and West Bengal. The Brahmaputra begins in Tibet near Mount Kailash, flows east as the Tsangpo, turns into Arunachal Pradesh, crosses Assam and enters Bangladesh. That journey is about 2,900 kilometres. Both rivers are fed by rain and by melting snow, so both flow all year. Their water and silt grow the wheat, rice and sugarcane of the plains.
+Now go north, where the biggest rivers have built whole landscapes.
+
+The great plain that runs from Punjab through Uttar Pradesh and Bihar to Bengal and Assam was made by rivers. For millions of years, rivers have carried ground-up Himalayan rock down and spread it out, in layers that are now hundreds of metres deep.
+
+The Ganga begins at the Gangotri glacier in Uttarakhand and flows about 2,500 kilometres through Uttarakhand, Uttar Pradesh, Bihar, Jharkhand and West Bengal. The Brahmaputra begins in Tibet near Mount Kailash, flows east as the Tsangpo, turns into Arunachal Pradesh, crosses Assam and enters Bangladesh. That journey is about 2,900 kilometres.
+
+Both rivers are fed by rain and by melting snow, so both flow all year. Their water and silt grow the wheat, rice and sugarcane of the plains.
 - e.g. About four in every ten people in India live in the basin of the Ganga.
 - e.g. The Indus also begins in Tibet, crosses Ladakh and flows on through Pakistan to the Arabian Sea. The Jhelum, Chenab, Ravi, Beas and Sutlej join the Indus, and Punjab means 'land of five waters'.
 - e.g. Majuli in Assam is in the middle of the Brahmaputra. It is one of the largest river islands in the world. The river wears a little of it away each year.
 - **Geologists who study the Himalayas:** The Indus, the Sutlej and the Brahmaputra begin north of the highest Himalayan ranges and cut straight through them in deep gorges. Geologists read this as a sign that these rivers are older than the mountains. As the land rose, slowly, the rivers kept cutting down and held their paths.
 - **The Mising people of the Brahmaputra floodplain in Assam:** The Mising have long lived with a river that floods every year. Their traditional houses stand on stilts, and they move with the water and farm the fresh silt afterwards. On their view the flood is part of what the river is, and the plain belongs to the river as much as to people.
-### The rivers of the south water the peninsula through dams, canals and tanks · *defined*
+### The Deccan plateau · *defined*
+**In short:** The south of India tilts down to the east, so most of its rivers flow to the Bay of Bengal.
+
+**Definition:** The Deccan plateau is a wide area of high, fairly flat land that covers most of peninsular India. It is highest along its western edge and slopes gently down to the east.
+
+Now, the south.
+
+The Godavari, a river of the south, starts only about 80 kilometres from the Arabian Sea. The Bay of Bengal is close to a thousand kilometres away in a straight line. Yet the river goes the long way. A river does not head for the nearest sea. It follows the slope, and the land decides the slope.
+
+The Western Ghats are the raised western edge of the plateau. From that edge the whole plateau tilts gently down towards the east. So water just east of the crest has a slope all the way to the Bay of Bengal. The Krishna, the Kaveri and the Mahanadi flow east for the same reason.
+
+Two large rivers go the other way. The Narmada and the Tapi flow west, each along a long, deep trough between ranges of hills.
+- e.g. The Krishna begins near Mahabaleshwar in Maharashtra, also close to the west coast, and also flows east for about 1,400 kilometres.
+- e.g. The Narmada begins at Amarkantak in Madhya Pradesh and flows west for about 1,300 kilometres to the Arabian Sea in Gujarat.
+- e.g. Streams on the steep western face of the Ghats are short and fast. They reach the Arabian Sea within about 100 kilometres.
+### The Godavari · *defined*
+**In short:** The Godavari is a long river of the south. It runs from a hill spring to the Bay of Bengal.
+
+**Definition:** The Godavari is India's second longest river. It flows about 1,465 kilometres from Trimbak in Maharashtra, across Telangana and Andhra Pradesh, to the Bay of Bengal.
+
+Now follow one whole river from end to end. The Godavari begins at Trimbak in the Brahmagiri hills of the Western Ghats, near Nashik in Maharashtra, about 1,000 metres above the sea.
+
+From there the river flows east across the Deccan plateau. It passes Nashik and Nanded in Maharashtra, crosses Telangana past Bhadrachalam, and enters Andhra Pradesh. Tributaries join along the way: the Pravara, the Purna and the Manjira, then the Pranhita, the Indravati and the Sabari.
+
+Near the end, the river squeezes through the Papikonda hills of the Eastern Ghats in a narrow gorge. Then it spreads wide at Rajamahendravaram, splits into branches and reaches the Bay of Bengal.
+
+Within India, only the Ganga is longer. Many people call the Godavari the Dakshina Ganga, the Ganga of the south.
+- e.g. The Pranhita is the Godavari's largest tributary. It brings the joined waters of the Wardha, the Wainganga and the Penganga.
+- e.g. At Rajamahendravaram the river is so wide that the rail bridges across it are about 3 kilometres long.
+- e.g. The green land between the river's last branches is called Konaseema, known for coconut and paddy.
+### Irrigation and anicuts · *defined*
+**In short:** People of the south catch the monsoon water with dams, canals and tanks, and spread it on crops.
+
 **Definition:** Irrigation is the bringing of water to crops through canals, channels, tanks or pipes. An anicut is a low dam built across a river to raise the water and turn part of it into canals.
 
-The Godavari, the Krishna, the Kaveri and the Mahanadi cross the peninsula from west to east. They carry most of their water in a few monsoon months. So for at least two thousand years, people of the south have built ways to catch and spread that water. A low stone dam, called an anicut, raises the river a little and turns part of the flow into canals. Chains of tanks, called eri in Tamil, store the rain and pass the overflow from one tank to the next. The deltas at the river mouths became rice bowls. The Kaveri begins at Talakaveri in Kodagu, Karnataka, and flows about 800 kilometres through Karnataka and Tamil Nadu. The Kaveri delta around Thanjavur has grown paddy for many centuries.
+Rain comes in a rush. How do people use it all year?
+
+The Godavari, the Krishna, the Kaveri and the Mahanadi cross the peninsula from west to east. They carry most of their water in a few monsoon months. So for at least two thousand years, people of the south have built ways to catch and spread that water.
+
+A low stone dam, called an anicut, raises the river a little and turns part of the flow into canals. Chains of tanks, called eri in Tamil, store the rain and pass the overflow from one tank to the next. The deltas at the river mouths became rice bowls.
+
+The Kaveri begins at Talakaveri in Kodagu, Karnataka, and flows about 800 kilometres through Karnataka and Tamil Nadu. The Kaveri delta around Thanjavur has grown paddy for many centuries.
 - e.g. The Kallanai, or Grand Anicut, was built across the Kaveri near Tiruchirappalli in the time of the Chola king Karikala, about 2,000 years ago. It is still in use.
 - e.g. In 1852 an anicut was finished across the Godavari at Dowleswaram. The engineer Arthur Cotton had studied the old Kaveri works before designing it.
 - e.g. The Nagarjuna Sagar dam on the Krishna sends canal water to large parts of Telangana and Andhra Pradesh.
 - **Farmers of the Kaveri delta in Tamil Nadu:** The delta farmers have used the river's water for many centuries, and say that long use gives them a first right to it. When the upstream dams hold water back in a poor monsoon, their paddy fails.
 - **Farmers and cities of the Kaveri basin in Karnataka:** People upstream answer that the river begins and gathers most of its water in their land. They say old agreements were made under British rule without their consent. They add that Bengaluru and their own dry fields need water too.
 - **The Cauvery Water Disputes Tribunal in 2007 and the Supreme Court of India in 2018:** The judges shared out the water of an average year among Karnataka, Tamil Nadu, Kerala and Puducherry. The hard question that remains is how to share the shortage in a year of poor rain.
-### A river is a home: many beings live in the water, on the bed and along the banks · *defined*
+### River ecosystem · *defined*
+**In short:** A river is a home for many living beings, and they need it to keep flowing.
+
 **Definition:** A river ecosystem is the community of all the living beings in and beside a river, together with the water, sediment and flow they depend on.
 
-A river is full of life from end to end. Algae and water plants make food from sunlight. Insects' young ones cling under stones. Fish eat them, and bigger fish, birds, otters and crocodiles eat the fish. Each part of the river suits different beings. Cold, fast hill streams with plenty of oxygen suit fish such as the mahseer. Wide, slow, muddy stretches suit river dolphins and turtles. At the mouth, mangrove trees stand in salty mud and shelter young fish and crabs. Many beings travel the river. Some fish swim from the sea far upstream to lay their eggs. All of them need the river to keep flowing, with enough water, at the right seasons.
+A river is more than water and land. It is also a home.
+
+A river is full of life from end to end. Algae and water plants make food from sunlight. Insects' young ones cling under stones. Fish eat them, and bigger fish, birds, otters and crocodiles eat the fish.
+
+Each part of the river suits different beings. Cold, fast hill streams with plenty of oxygen suit fish such as the mahseer. Wide, slow, muddy stretches suit river dolphins and turtles. At the mouth, mangrove trees stand in salty mud and shelter young fish and crabs.
+
+Many beings travel the river. Some fish swim from the sea far upstream to lay their eggs. All of them need the river to keep flowing, with enough water, at the right seasons.
 - e.g. Ganga river dolphins are nearly blind. They find their way and their food in muddy water by making clicks and listening for the echoes. The Ganga river dolphin is India's national aquatic animal.
 - e.g. The hilsa, called pulasa on the Godavari, swims up from the sea in the monsoon to lay eggs in the river.
 - e.g. The gharial, a crocodile with a long thin snout for catching fish, survives mainly in the Chambal river. Smooth-coated otters hunt in family groups in the Kaveri and the Tungabhadra.
 - **River ecologists:** Ecologists describe a river as one connected system from source to sea. A change at one point, such as a wall across the river or sand taken from the bed, affects beings far upstream and downstream.
 - **Fishing communities, such as the fishers of the Godavari delta:** Fishers know the river by its seasons: when each fish arrives, where each lays eggs, how the water's colour signals the catch. Much of this knowledge was held by them long before it was written in any study. Scientists now work with them to count fish and dolphins.
-### People depend on rivers for water, food, work and travel, which is why towns grew on river banks · *defined*
+### Rivers and settlements · *defined*
+**In short:** People settle beside rivers for water, food, work and travel.
+
 **Definition:** A settlement is a place where people live together, such as a village, town or city. Most old settlements began beside a dependable source of fresh water.
 
-People need fresh water every day for drinking, cooking and washing. Crops need water, and floodplain soil is rich. So the first farming villages grew beside rivers. A river also gives fish to eat, clay for pots and bricks, and a road for boats, which carried heavy goods long before trucks. Later, factories were built on rivers, because making cloth, paper, steel and electricity all use a lot of water. All of this means jobs: farmers, fishers, boat people, potters, washers, sand workers, factory workers and people who serve pilgrims and visitors. Villages beside a good river grew into towns, and towns into cities.
+Beings of many kinds live by a river, and so do people.
+
+People need fresh water every day for drinking, cooking and washing. Crops need water, and floodplain soil is rich. So the first farming villages grew beside rivers.
+
+A river also gives fish to eat, clay for pots and bricks, and a road for boats, which carried heavy goods long before trucks. Later, factories were built on rivers, because making cloth, paper, steel and electricity all use a lot of water.
+
+All of this means jobs: farmers, fishers, boat people, potters, washers, sand workers, factory workers and people who serve pilgrims and visitors. Villages beside a good river grew into towns, and towns into cities.
 - e.g. The cities of the Harappan people, about 2600 to 1900 BCE, stood along the Indus and other rivers of the north-west.
-- e.g. Nashik, Nanded and Rajamahendravaram stand on the Godavari. Varanasi and Patna stand on the Ganga. Vijayawada is on the Krishna. Tiruchirappalli is on the Kaveri. Madurai is on the Vaigai. Guwahati is on the Brahmaputra.
+- e.g. Towns grew on many rivers. Nashik and Nanded are on the Godavari. Varanasi and Patna are on the Ganga. Vijayawada is on the Krishna. Madurai is on the Vaigai. Guwahati is on the Brahmaputra. Tiruchirappalli is on the Kaveri. Rajamahendravaram is on the Godavari.
 - e.g. Hyderabad is not on a large river. Much of its drinking water is piped from the Krishna and the Godavari, each more than 100 kilometres away.
-### A flood is a river using its floodplain: a danger to those in the way, and the source of the plain's rich soil · *defined*
+### Floods · *defined*
+**In short:** A flood is a river using its floodplain. It brings rich soil and it can bring danger.
+
 **Definition:** A flood happens when a river carries more water than its channel can hold, and the water spreads over the land beside it.
 
-After very heavy rain, a river's channel cannot hold all the water, and the extra spreads across the floodplain. For the river this is ordinary. The floodplain was built by floods, and each flood leaves new silt that feeds the soil. Floods become disasters when homes, roads and crops stand where the water goes. They become worse when forests that soaked up rain have been cleared. They also become worse when wetlands and lake beds that held extra water have been built over, and when rain falls harder than before. People protect themselves in many ways: warnings from weather and river offices, raised shelters, houses on stilts, and keeping the river's own room free. If a flood warning is given, families move to higher ground with a grown-up. The emergency number is 112.
+Now see what floods mean for people on a floodplain.
+
+Heavy rain fills the channel to the brim, and the river spills onto the floodplain. For the river this is ordinary. The floodplain was built by floods, and each flood leaves new silt that feeds the soil.
+
+Floods become disasters when homes, roads and crops stand where the water goes. They become worse when forests that soaked up rain have been cleared. They also become worse when wetlands and lake beds that held extra water have been built over, and when rain falls harder than before.
+
+People protect themselves with warnings from weather and river offices, raised shelters, houses on stilts, and by keeping the river's own room free. If a flood warning is given, families move to higher ground with a grown-up. The emergency number is 112.
 - e.g. The Brahmaputra floods wide areas of Assam in most years.
 - e.g. In Chennai in 2015 and in Kerala in 2018, very heavy rain filled rivers and reservoirs beyond their limits, and low-lying areas went under water.
-- e.g. For thousands of years the farmers of Egypt depended on the yearly flood of the Nile to water and feed their fields.
 - **Flood control engineers, since the 1950s:** Engineers build long earth walls called embankments along both banks to keep the river in the channel. Embankments protect towns and fields in most years.
 - **Dinesh Kumar Mishra, an engineer who has studied the rivers of Bihar for decades:** Mishra argues that embankments on rivers heavy with silt make matters worse over time. The silt that used to spread over the plain now settles between the walls and raises the river bed above the land outside. When a wall breaks, as on the Kosi in 2008, the flood is far more sudden and deep. He favours letting floodwater spread and drain as before.
-### A river can run dry when rain fails, or when more water is taken than the river can give · *defined*
+### Drought and shrinking rivers · *defined*
+**In short:** A river can run low when rain fails, or when people take more water than it can give.
+
 **Definition:** A drought is a long period with much less rain than usual. A river also shrinks when water is taken out by canals and pumps faster than rain and groundwater supply it.
 
-In a year of poor monsoon, less water enters the river, and seasonal rivers may hardly flow. But many rivers now shrink even in years of ordinary rain. Canals take water out for farms and cities. Pumps draw down the groundwater that used to seep into the river bed. Cleared hillsides let the rain rush away in days. Add these together, and a river that once reached the sea all year may stop short in the dry months. Then the beings of the river lose their home, and the sea pushes salt water into the delta. The reverse is also possible. Where people help rain to soak into the ground, springs and streams come back.
+Floods are one extreme. The other is too little water.
+
+In a year of poor monsoon, less water enters the river, and seasonal rivers may hardly flow. But many rivers now shrink even in years of ordinary rain. Canals take water out for farms and cities. Pumps draw down the groundwater that used to seep into the river bed. Cleared hillsides let the rain rush away in days.
+
+Add these together, and a river that once reached the sea all year may stop short in the dry months. Then the beings of the river lose their home, and the sea pushes salt water into the delta.
+
+The reverse is also possible. Where people help rain to soak into the ground, springs and streams come back.
 - e.g. The Colorado river in North America has rarely reached the sea since the 1960s, because so much is taken out along the way.
 - e.g. In Alwar district of Rajasthan, villagers worked with a group called Tarun Bharat Sangh. From 1985 they built and repaired thousands of small earth dams called johads. Groundwater rose. The Arvari, a river that had been dry for much of the year, began to flow all year again in the 1990s.
 - e.g. The villages along the Arvari then formed their own river parliament to agree on how much water to take and which crops to grow.
-### A dam stores a river's water for drinking, farming and electricity · *defined*
+### Dams and reservoirs · *defined*
+**In short:** A dam holds back a river's water in a lake so it can be used through the year.
+
 **Definition:** A dam is a wall built across a river to hold water back. The lake that forms behind the dam is a reservoir. Electricity made from falling water is called hydroelectricity.
 
-Indian rivers carry most of their water in three or four monsoon months. A dam holds part of that water back in a reservoir, so that it can be used through the dry months. The stored water has three main uses. Pipes carry it to towns for drinking. Canals carry it to fields, so that farmers can grow a second crop in the dry season. And the water is let down through large pipes onto wheels called turbines. The falling water spins the turbines, and the turbines drive generators that make electricity, without smoke. A reservoir with spare room can also hold back part of a flood. India has built more than 5,000 large dams.
+Floods and droughts both come from the rains arriving in a rush. People answered with dams.
+
+Indian rivers carry most of their water in three or four monsoon months. A dam holds part of that water back in a reservoir, so that it can be used through the dry months.
+
+The stored water has three main uses. Pipes carry it to towns for drinking. Canals carry it to fields, so that farmers can grow a second crop in the dry season. And the water is let down through large pipes onto wheels called turbines. The falling water spins the turbines, and the turbines drive generators that make electricity, without smoke.
+
+A reservoir with spare room can also hold back part of a flood. India has built more than 5,000 large dams.
 - e.g. The Sriram Sagar dam in Telangana and the Jayakwadi dam in Maharashtra store Godavari water for farms and towns.
 - e.g. The Mettur dam on the Kaveri, finished in 1934, stores water for the delta farms of Tamil Nadu.
 - e.g. The Hirakud dam on the Mahanadi in Odisha, finished in 1957, is one of the longest dams in the world.
-### A dam also drowns land and moves people and other animals, and those who gain are often not those who lose · *debated*
+### Dams and displacement · *debated*
+**In short:** A dam drowns land and homes, and those who gain are often not those who lose.
+
 **Definition:** Displacement is the forced moving of people from their homes and land. Submergence is the flooding of land under a reservoir.
 
-The reservoir behind a dam covers a valley for good. Villages, fields, forests, temples, burial grounds and the homes of animals go under water. The people must leave. The water and electricity usually go to farms and cities far downstream. The land is lost by people upstream, who are very often Adivasi and forest communities. India kept no full count of the people moved by dams since 1947. Researchers' estimates differ widely and run into crores. Many families received little land or money in return. A dam also changes the river. The silt that used to build the delta settles in the reservoir. Fish that travel upstream to lay eggs meet a wall. So people weigh a dam very differently, depending on where along the river they live.
+A dam brings gains, but it also has a cost.
+
+The reservoir behind a dam covers a valley for good. Villages, fields, forests, temples, burial grounds and the homes of animals go under water. The people must leave.
+
+The water and electricity usually go to farms and cities far downstream. The land is lost by people upstream, who are very often Adivasi and forest communities. India kept no full count of the people moved by dams since 1947. Researchers' estimates differ widely and run into crores. Many families received little land or money in return.
+
+A dam also changes the river. The silt that used to build the delta settles in the reservoir. Fish that travel upstream to lay eggs meet a wall.
+
+So people weigh a dam very differently, depending on where along the river they live.
 - e.g. The Sardar Sarovar dam on the Narmada brings water to dry parts of Gujarat and Rajasthan. Its reservoir covered villages in Madhya Pradesh, Maharashtra and Gujarat.
 - e.g. The Polavaram dam being built on the Godavari is planned to water the delta districts. Its reservoir will cover many villages of the Koya and Konda Reddi peoples in the hills upstream.
 - e.g. After the Farakka barrage was built across the Ganga in 1975, the catch of hilsa upstream of the barrage fell sharply.
@@ -219,24 +397,48 @@ The reservoir behind a dam covers a valley for good. Villages, fields, forests, 
 - **People displaced by the Narmada dams and the Narmada Bachao Andolan, a movement that began in 1985 with leaders such as Medha Patkar:** The displaced say that they were asked to give up everything for a benefit that went to others, and were not asked at all. They ask who decided that their loss was a fair price. They want land for land, a real say before any project and a serious look at smaller works.
 - **The World Commission on Dams, in its report of 2000:** This international group included dam builders and their critics. It found that dams have brought large benefits. It also found that in too many cases an unacceptable and often unnecessary price was paid, mostly by displaced people and by river life. It asked that no dam be built without the agreement of the people affected.
 - **Engineers and communities who remove old dams, as on the Elwha river in the United States between 2011 and 2014:** When two old dams on the Elwha were taken down, salmon returned to stretches they had not reached for about a century. Sediment began rebuilding the river's mouth. On this view a dam is a choice that can be revisited.
-### A flowing river can clean a small amount of waste, and a river with too little flow cannot · *defined*
+### Environmental flow · *defined*
+**In short:** A river needs enough flowing water to clean itself and keep its life healthy.
+
 **Definition:** Environmental flow is the amount of water, and the timing of it, that a river needs to keep its living community healthy.
 
-A healthy river does some cleaning. As water tumbles over stones and shallow stretches, air mixes in and adds oxygen. Bacteria living in the water and on the bed use that oxygen to break down dead leaves and small amounts of waste. Sediment settles in quiet stretches. The more water flows, the more the waste is thinned out and the more oxygen is mixed in. This has limits. Pour in the sewage of a city, and the bacteria use up the oxygen. Take most of the water out upstream, and what remains cannot thin or clean much at all. So river pollution and river flow are one problem. Scientists call the flow a river needs to stay alive the environmental flow.
+Dams and canals take water. How much must a river keep?
+
+A healthy river does some cleaning. As water tumbles over stones and shallow stretches, air mixes in and adds oxygen. Bacteria living in the water and on the bed use that oxygen to break down dead leaves and small amounts of waste. Sediment settles in quiet stretches.
+
+The more water flows, the more the waste is thinned out and the more oxygen is mixed in. This has limits. Pour in the sewage of a city, and the bacteria use up the oxygen. Take most of the water out upstream, and what remains cannot thin or clean much at all.
+
+So river pollution and river flow are one problem. Scientists call the flow a river needs to stay alive the environmental flow.
 - e.g. A stretch of rapids puts more oxygen into the water than a still pool of the same length.
 - e.g. Below a large town, a river is often at its dirtiest in April and May, when the flow is lowest.
 - e.g. India's government has set minimum flows that dams on the upper Ganga must release in every season.
-### A river is stronger than it looks: how to be safe on the bank · *defined*
+### Current and safety · *defined*
+**In short:** A river's moving water is strong, so keep safe on the bank.
+
 **Definition:** A current is the steady movement of water in one direction. A river's current can push a person off their feet even in shallow water.
 
-Moving water pushes hard. Water flowing at walking speed and reaching only to the knees can knock a grown person over. A river bed is uneven, so one step can go from ankle-deep to over the head. Banks of mud and wet rock are slippery. The level can rise within minutes when rain falls upstream or a dam releases water, even under a clear sky where you stand. So the rules are simple. Never swim or paddle in a river alone. Go into the water only with a grown-up who is right beside you and knows that place. Wear a life jacket in a boat. If someone is in trouble, do not jump in. Shout for help, throw something that floats or hold out a long stick or a rope from the bank, and call 112.
+Up close, a river is strong.
+
+Moving water pushes hard. Water flowing at walking speed and reaching only to the knees can knock a grown person over. A river bed is uneven, so one step can go from ankle-deep to over the head. Banks of mud and wet rock are slippery. The level can rise within minutes when rain falls upstream or a dam releases water, even under a clear sky.
+
+The rules are simple. Never swim or paddle in a river alone. Go into the water only with a grown-up who is right beside you and knows that place. Wear a life jacket in a boat.
+
+If someone is in trouble, do not jump in. Shout for help, throw something that floats or hold out a long stick or a rope from the bank, and call 112.
 - e.g. Many rivers below dams have sirens and warning boards. When the siren sounds, everyone leaves the river bed at once.
 - e.g. A calm-looking surface can hide a fast current underneath, especially on the outside of a bend.
 - e.g. People who live by rivers, such as boat people and fishers, know the safe and unsafe places. Ask them before going near the water.
-### Is a river alive? Many peoples say yes, the law in some places agrees, and science sorts things differently · *debated*
+### Is a river alive? · *debated*
+**In short:** Many peoples call a river alive, and some laws now treat a river as a person.
+
 **Definition:** A legal person is someone or something that the law treats as having rights of its own, which others can defend in court.
 
-Biology lessons place water among non-living things, and place the fish, plants and microbes of a river among living beings. Many peoples have never divided a river that way. Across India rivers are known as mothers and goddesses. People bathe in them at set times, float lamps on them and bring the ashes of their dead to them. The Godavari Pushkaram draws crores of people to the river once in twelve years. In the Tamil month of Aadi, families along the Kaveri greet the rising river with food and flowers. Some pilgrims walk the whole length of the Narmada, up one bank and down the other. In several countries, courts and parliaments have now named rivers as persons with rights.
+Last, a question that no measurement can settle.
+
+Biology lessons place water among non-living things, and place the fish, plants and microbes of a river among living beings. Many peoples have never divided a river that way.
+
+Across India rivers are known as mothers and goddesses. People bathe in them at set times, float lamps on them and bring the ashes of their dead to them. The Godavari Pushkaram draws crores of people to the river once in twelve years. In the Tamil month of Aadi, families along the Kaveri greet the rising river with food and flowers. Some pilgrims walk the whole length of the Narmada, up one bank and down the other.
+
+In several countries, courts and parliaments have now named rivers as persons with rights. This is the idea of a legal person.
 - e.g. Rig Veda 10.75, called the Nadistuti Sukta, is a hymn of praise to rivers. It calls on the Ganga, the Yamuna, the Sarasvati, the Sindhu and others by name.
 - e.g. In March 2017 New Zealand passed a law that made the Whanganui river a legal person. The Whanganui Maori had worked for more than a century for this. Their saying is 'I am the river, and the river is me'.
 - e.g. In the same month the High Court of Uttarakhand declared the Ganga and the Yamuna to be legal persons. The Supreme Court of India put that order on hold a few months later.
@@ -244,10 +446,18 @@ Biology lessons place water among non-living things, and place the fish, plants 
 - **Most biologists:** Biology calls something alive if it takes in food, grows, responds and reproduces by its own cells. By that test the water and the channel are not alive, though they hold a great community of beings who are. Some biologists add that science has no single agreed definition of life, so the test itself is a working rule.
 - **Lawyers who doubt river personhood, including the state government that appealed in the Uttarakhand case:** These lawyers ask practical questions. If a river is a person with rights, is the river also to blame when a flood drowns someone? Who speaks for a river that crosses many states? They prefer strong pollution laws to a new kind of person.
 - **Thinkers in the Indian traditions of Jain and Vedanta thought:** Jain teachers hold that water itself is the body of countless tiny living beings, and ask that it be used with care. Vedanta teachers hold that one consciousness is present in all things, a river included. Both views place the river inside the family of the living.
-### Where does a river begin, and how long is it? The answer depends on a choice · *idea*
+### Source and length · *idea*
+**In short:** Where a river begins, and how long it is, depends on a choice.
+
 **Definition:** The source of a river is the place named as its beginning. For a river with many head streams, which stream counts as the source is a matter of convention, not measurement alone.
 
-A river starts as hundreds of trickles, so which one is the source? People have used three different rules. Choose the stream farthest from the mouth. Choose the stream that carries the most water. Or keep the place that tradition has always named. These rules often disagree. The Ganga's source is taken to be Gaumukh, where the Bhagirathi stream begins. At Devprayag the Bhagirathi meets the Alaknanda, and only below that meeting is the river called the Ganga. Yet the Alaknanda is the longer stream and carries more water. Length has a second problem. A river winds, and the finer the map, the more bends are counted and the longer the river comes out. So a river's length is always 'about'.
+To close, go back to the source, where we began. But where is it, exactly?
+
+A river starts as hundreds of trickles, so which one is the source? People have used three different rules. Choose the stream farthest from the mouth. Choose the stream that carries the most water. Or keep the place that tradition has always named.
+
+These rules often disagree. The Ganga's source is taken to be Gaumukh, where the Bhagirathi stream begins. At Devprayag the Bhagirathi meets the Alaknanda, and only below that meeting is the river called the Ganga. Yet the Alaknanda is the longer stream and carries more water.
+
+Length has a second problem. A river winds, and the finer the map, the more bends are counted and the longer the river comes out. So a river's length is always 'about'.
 - e.g. The Godavari's length is given as about 1,465 kilometres. A survey that followed every small bend would give a larger number.
 - e.g. Geographers still argue over whether the Nile or the Amazon is the world's longest river, because they disagree about where each begins and ends.
 - e.g. A river's mouth can be unclear too. In a delta with ten branches, which one is the end?

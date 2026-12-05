@@ -72,7 +72,7 @@
    "concept": "Some rivers flow all year. Others flow only after rain.",
    "status": "defined",
    "definition": "A perennial river has water flowing in every month of the year. A seasonal river flows in the rainy months and shrinks to pools, or dries up, in the dry months.",
-   "description": "Rain, ice and groundwater do not feed every river the same, so rivers differ in how long they flow.\n\nThe big rivers of the Himalayas never stop. The monsoon rains feed them from June to September, and melting snow and ice feed them in the hot months. So the Ganga and the Brahmaputra never stop.\n\nThe rivers of the peninsula have no snow. They depend on the monsoon and on groundwater. The largest, such as the Godavari, the Krishna and the Kaveri, keep some flow all year in their lower stretches. They swell hugely in the rains and shrink in summer.\n\nMany smaller rivers of the peninsula and of dry regions are seasonal. They run after rain and then show only sand. A dry bed is not a dead river. Water often still moves slowly under the sand.",
+   "description": "Rain, ice and groundwater do not feed every river the same, so rivers differ in how long they flow.\n\nThe big rivers of the Himalayas never stop. The monsoon rains feed them from June to September, and melting snow and ice feed them in the hot months. So the Ganga and the Brahmaputra are perennial.\n\nThe rivers of the peninsula have no snow. They depend on the monsoon and on groundwater. The largest, such as the Godavari, the Krishna and the Kaveri, keep some flow all year in their lower stretches. They swell hugely in the rains and shrink in summer.\n\nMany smaller rivers of the peninsula and of dry regions are seasonal. They run after rain and then show only sand. A dry bed is not a dead river. Water often still moves slowly under the sand.",
    "examples": [
     "The Vaigai at Madurai and the Palar in northern Tamil Nadu show a wide bed of sand for much of the year.",
     "In the dry months, people along a sandy river bed dig shallow pits in the sand and find water a little way down.",
@@ -137,7 +137,7 @@
   },
   {
    "term": "Upper course",
-   "concept": "The steep first part of a river is the upper course.",
+   "concept": "In the hills, the steep first stretch of a river is its upper course.",
    "status": "defined",
    "definition": "The first, steep part of a river is called the upper course.",
    "description": "Erosion does its strongest work in the first part of a river's journey.\n\nHere the bed may cross a band of hard rock followed by softer rock. The soft rock wears away faster and leaves a step. The river falls over the step as a waterfall.\n\nSo in the upper course we find the V-shaped valley, the gorge and the waterfall. Look for them when you see a river near its source: a steep bed, boulders and white, loud water.",
@@ -203,7 +203,9 @@
    "status": "defined",
    "definition": "A floodplain is the flat land beside a river that the river covers in a flood.",
    "description": "Now follow the river into the last part of its journey. Here the land is almost flat.\n\nWhen the river overflows in the rains, the water spreads over the land on both sides. As it spreads it slows, and it drops a thin layer of silt, the fine grains we met a moment ago. Flood after flood, the layers build up.\n\nThis land is the floodplain, and its silty soil is good for farming.",
-   "examples": [],
+   "examples": [
+    "For thousands of years the farmers of Egypt depended on the yearly flood of the Nile to water and feed their fields."
+   ],
    "perspectives": [],
    "one_view": "How rivers lay silt over their floodplains has been watched and measured, as it has for deltas.",
    "art": "A flat green plain beside a river, with brown flood water spreading over the fields on both sides and a thin layer of silt left behind.",
@@ -254,7 +256,7 @@
    "concept": "The south of India tilts down to the east, so most of its rivers flow to the Bay of Bengal.",
    "status": "defined",
    "definition": "The Deccan plateau is a wide area of high, fairly flat land that covers most of peninsular India. It is highest along its western edge and slopes gently down to the east.",
-   "description": "Now look at the south, where the land is high and tilted like a plate.\n\nTake the Godavari, a river of the south. Its source is only about 80 kilometres from the Arabian Sea. The Bay of Bengal is close to a thousand kilometres away in a straight line. Yet the river goes the long way. A river does not head for the nearest sea. It follows the slope, and the land decides the slope.\n\nThe Western Ghats are the raised western edge of the plateau. From that edge the whole plateau tilts gently down towards the east. So water starting just east of the crest is on a slope that leads all the way to the Bay of Bengal. The Krishna, the Kaveri and the Mahanadi flow east for the same reason.\n\nTwo large rivers go the other way. The Narmada and the Tapi flow west, each along a long, deep trough between ranges of hills.",
+   "description": "Now, the south.\n\nThe Godavari, a river of the south, starts only about 80 kilometres from the Arabian Sea. The Bay of Bengal is close to a thousand kilometres away in a straight line. Yet the river goes the long way. A river does not head for the nearest sea. It follows the slope, and the land decides the slope.\n\nThe Western Ghats are the raised western edge of the plateau. From that edge the whole plateau tilts gently down towards the east. So water just east of the crest has a slope all the way to the Bay of Bengal. The Krishna, the Kaveri and the Mahanadi flow east for the same reason.\n\nTwo large rivers go the other way. The Narmada and the Tapi flow west, each along a long, deep trough between ranges of hills.",
    "examples": [
     "The Krishna begins near Mahabaleshwar in Maharashtra, also close to the west coast, and also flows east for about 1,400 kilometres.",
     "The Narmada begins at Amarkantak in Madhya Pradesh and flows west for about 1,300 kilometres to the Arabian Sea in Gujarat.",
@@ -286,7 +288,7 @@
    "concept": "People of the south catch the monsoon water with dams, canals and tanks, and spread it on crops.",
    "status": "defined",
    "definition": "Irrigation is the bringing of water to crops through canals, channels, tanks or pipes. An anicut is a low dam built across a river to raise the water and turn part of it into canals.",
-   "description": "A river like the Godavari carries its water in a rush. How do people use it all year?\n\nThe Godavari, the Krishna, the Kaveri and the Mahanadi cross the peninsula from west to east. They carry most of their water in a few monsoon months. So for at least two thousand years, people of the south have built ways to catch and spread that water.\n\nA low stone dam, called an anicut, raises the river a little and turns part of the flow into canals. Chains of tanks, called eri in Tamil, store the rain and pass the overflow from one tank to the next. The deltas at the river mouths became rice bowls.\n\nThe Kaveri begins at Talakaveri in Kodagu, Karnataka, and flows about 800 kilometres through Karnataka and Tamil Nadu. The Kaveri delta around Thanjavur has grown paddy for many centuries.",
+   "description": "Rain comes in a rush. How do people use it all year?\n\nThe Godavari, the Krishna, the Kaveri and the Mahanadi cross the peninsula from west to east. They carry most of their water in a few monsoon months. So for at least two thousand years, people of the south have built ways to catch and spread that water.\n\nA low stone dam, called an anicut, raises the river a little and turns part of the flow into canals. Chains of tanks, called eri in Tamil, store the rain and pass the overflow from one tank to the next. The deltas at the river mouths became rice bowls.\n\nThe Kaveri begins at Talakaveri in Kodagu, Karnataka, and flows about 800 kilometres through Karnataka and Tamil Nadu. The Kaveri delta around Thanjavur has grown paddy for many centuries.",
    "examples": [
     "The Kallanai, or Grand Anicut, was built across the Kaveri near Tiruchirappalli in the time of the Chola king Karikala, about 2,000 years ago. It is still in use.",
     "In 1852 an anicut was finished across the Godavari at Dowleswaram. The engineer Arthur Cotton had studied the old Kaveri works before designing it.",
@@ -341,7 +343,7 @@
    "description": "Beings of many kinds live by a river, and so do people.\n\nPeople need fresh water every day for drinking, cooking and washing. Crops need water, and floodplain soil is rich. So the first farming villages grew beside rivers.\n\nA river also gives fish to eat, clay for pots and bricks, and a road for boats, which carried heavy goods long before trucks. Later, factories were built on rivers, because making cloth, paper, steel and electricity all use a lot of water.\n\nAll of this means jobs: farmers, fishers, boat people, potters, washers, sand workers, factory workers and people who serve pilgrims and visitors. Villages beside a good river grew into towns, and towns into cities.",
    "examples": [
     "The cities of the Harappan people, about 2600 to 1900 BCE, stood along the Indus and other rivers of the north-west.",
-    "Nashik, Nanded and Rajamahendravaram stand on the Godavari. Varanasi and Patna stand on the Ganga. Vijayawada is on the Krishna. Tiruchirappalli is on the Kaveri. Madurai is on the Vaigai. Guwahati is on the Brahmaputra.",
+    "Towns grew on many rivers. Nashik and Nanded are on the Godavari. Varanasi and Patna are on the Ganga. Vijayawada is on the Krishna. Madurai is on the Vaigai. Guwahati is on the Brahmaputra. Tiruchirappalli is on the Kaveri. Rajamahendravaram is on the Godavari.",
     "Hyderabad is not on a large river. Much of its drinking water is piped from the Krishna and the Godavari, each more than 100 kilometres away."
    ],
    "perspectives": [],
@@ -354,11 +356,10 @@
    "concept": "A flood is a river using its floodplain. It brings rich soil and it can bring danger.",
    "status": "defined",
    "definition": "A flood happens when a river carries more water than its channel can hold, and the water spreads over the land beside it.",
-   "description": "We have met the floodplain. Now see what a flood means for the people who live on it.\n\nHeavy rain fills the channel to the brim, and the river spills onto the floodplain. For the river this is ordinary. The floodplain was built by floods, and each flood leaves new silt that feeds the soil.\n\nFloods become disasters when homes, roads and crops stand where the water goes. They become worse when forests that soaked up rain have been cleared. They also become worse when wetlands and lake beds that held extra water have been built over, and when rain falls harder than before.\n\nPeople protect themselves with warnings from weather and river offices, raised shelters, houses on stilts, and by keeping the river's own room free. If a flood warning is given, families move to higher ground with a grown-up. The emergency number is 112.",
+   "description": "Now see what floods mean for people on a floodplain.\n\nHeavy rain fills the channel to the brim, and the river spills onto the floodplain. For the river this is ordinary. The floodplain was built by floods, and each flood leaves new silt that feeds the soil.\n\nFloods become disasters when homes, roads and crops stand where the water goes. They become worse when forests that soaked up rain have been cleared. They also become worse when wetlands and lake beds that held extra water have been built over, and when rain falls harder than before.\n\nPeople protect themselves with warnings from weather and river offices, raised shelters, houses on stilts, and by keeping the river's own room free. If a flood warning is given, families move to higher ground with a grown-up. The emergency number is 112.",
    "examples": [
     "The Brahmaputra floods wide areas of Assam in most years.",
-    "In Chennai in 2015 and in Kerala in 2018, very heavy rain filled rivers and reservoirs beyond their limits, and low-lying areas went under water.",
-    "For thousands of years the farmers of Egypt depended on the yearly flood of the Nile to water and feed their fields."
+    "In Chennai in 2015 and in Kerala in 2018, very heavy rain filled rivers and reservoirs beyond their limits, and low-lying areas went under water."
    ],
    "perspectives": [
     {
@@ -458,7 +459,7 @@
    "concept": "A river's moving water is strong, so keep safe on the bank.",
    "status": "defined",
    "definition": "A current is the steady movement of water in one direction. A river's current can push a person off their feet even in shallow water.",
-   "description": "Up close, a river is stronger than it looks.\n\nMoving water pushes hard. Water flowing at walking speed and reaching only to the knees can knock a grown person over. A river bed is uneven, so one step can go from ankle-deep to over the head. Banks of mud and wet rock are slippery. The level can rise within minutes when rain falls upstream or a dam releases water, even under a clear sky where you stand.\n\nSo the rules are simple. Never swim or paddle in a river alone. Go into the water only with a grown-up who is right beside you and knows that place. Wear a life jacket in a boat.\n\nIf someone is in trouble, do not jump in. Shout for help, throw something that floats or hold out a long stick or a rope from the bank, and call 112.",
+   "description": "Up close, a river is strong.\n\nMoving water pushes hard. Water flowing at walking speed and reaching only to the knees can knock a grown person over. A river bed is uneven, so one step can go from ankle-deep to over the head. Banks of mud and wet rock are slippery. The level can rise within minutes when rain falls upstream or a dam releases water, even under a clear sky.\n\nThe rules are simple. Never swim or paddle in a river alone. Go into the water only with a grown-up who is right beside you and knows that place. Wear a life jacket in a boat.\n\nIf someone is in trouble, do not jump in. Shout for help, throw something that floats or hold out a long stick or a rope from the bank, and call 112.",
    "examples": [
     "Many rivers below dams have sirens and warning boards. When the siren sounds, everyone leaves the river bed at once.",
     "A calm-looking surface can hide a fast current underneath, especially on the outside of a bend.",
@@ -506,7 +507,7 @@
    "concept": "Where a river begins, and how long it is, depends on a choice.",
    "status": "idea",
    "definition": "The source of a river is the place named as its beginning. For a river with many head streams, which stream counts as the source is a matter of convention, not measurement alone.",
-   "description": "To close, go back to where we began. A river begins at a source. But where is it, exactly?\n\nA river starts as hundreds of trickles, so which one is the source? People have used three different rules. Choose the stream farthest from the mouth. Choose the stream that carries the most water. Or keep the place that tradition has always named.\n\nThese rules often disagree. The Ganga's source is taken to be Gaumukh, where the Bhagirathi stream begins. At Devprayag the Bhagirathi meets the Alaknanda, and only below that meeting is the river called the Ganga. Yet the Alaknanda is the longer stream and carries more water.\n\nLength has a second problem. A river winds, and the finer the map, the more bends are counted and the longer the river comes out. So a river's length is always 'about'.",
+   "description": "To close, go back to the source, where we began. But where is it, exactly?\n\nA river starts as hundreds of trickles, so which one is the source? People have used three different rules. Choose the stream farthest from the mouth. Choose the stream that carries the most water. Or keep the place that tradition has always named.\n\nThese rules often disagree. The Ganga's source is taken to be Gaumukh, where the Bhagirathi stream begins. At Devprayag the Bhagirathi meets the Alaknanda, and only below that meeting is the river called the Ganga. Yet the Alaknanda is the longer stream and carries more water.\n\nLength has a second problem. A river winds, and the finer the map, the more bends are counted and the longer the river comes out. So a river's length is always 'about'.",
    "examples": [
     "The Godavari's length is given as about 1,465 kilometres. A survey that followed every small bend would give a larger number.",
     "Geographers still argue over whether the Nile or the Amazon is the world's longest river, because they disagree about where each begins and ends.",
