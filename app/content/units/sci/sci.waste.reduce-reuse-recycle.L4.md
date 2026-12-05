@@ -172,7 +172,7 @@ It is still far better than dumping or burning. Digging ore, the rock that metal
 - e.g. A steel vessel too dented to use is melted with other scrap and rolled into new steel.
 - e.g. Paper soaked in oil or sambar cannot be recycled, because oil will not wash out of the fibres.
 ### Naming the R · *defined*
-**In short:** Ask two questions: is the thing still whole, and is its job the same?
+**In short:** Two questions name the R: is it still whole, and does it do the same job?
 
 **Definition:** An action is Reuse if the thing stays whole and keeps its job. It is Repurpose if the thing stays whole and gets a new job. It is Recycle if the thing is broken down into material. Refuse and Reduce happen before the thing is used at all.
 
@@ -256,7 +256,7 @@ Metal goes round and round. Plastic is where recycling does worst.
 
 In 2017 Roland Geyer, Jenna Jambeck and Kara Lavender Law added up all the plastic ever made in the world, up to 2015. It came to about 8,300 million tonnes.
 
-Only about 9 parts in every hundred of the plastic thrown away had been recycled. About 12 parts were burned. The rest was in dumps, landfills or the open.
+Out of every hundred parts thrown away, about 9 had been recycled. About 12 parts were burned. The rest was in dumps, landfills or the open.
 
 Why so little? Colours and food stains cannot be taken out of plastic. And many things, like the shiny snack packet, are made in a way that no scrap dealer will buy.
 - e.g. A clear water bottle is among the plastics most often recycled. A black plastic food tray is among the least.

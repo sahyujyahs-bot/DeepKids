@@ -159,7 +159,7 @@
    "term": "Recycle"
   },
   {
-   "concept": "Ask two questions: is the thing still whole, and is its job the same?",
+   "concept": "Two questions name the R: is it still whole, and does it do the same job?",
    "status": "defined",
    "definition": "An action is Reuse if the thing stays whole and keeps its job. It is Repurpose if the thing stays whole and gets a new job. It is Recycle if the thing is broken down into material. Refuse and Reduce happen before the thing is used at all.",
    "description": "Now we have all five Rs, so let us sort real actions with two questions.\n\nFirst: did we avoid the thing, or use less of it? Then it is Refuse or Reduce.\n\nIf the thing has already been used, ask: is it still whole? Whole and doing the same job is Reuse. Whole and doing a new job is Repurpose. Broken down into material is Recycle.\n\nTry it. Carrying a cloth bag is Reuse of the cloth bag. It is also Refuse of the plastic bag. Some actions fit two Rs at once, and that is fine.",
@@ -243,7 +243,7 @@
    "concept": "Most plastic has never been recycled.",
    "status": "defined",
    "definition": "Of all the plastic made up to 2015, only about 9 parts in every hundred of what was thrown away had been recycled.",
-   "description": "Metal goes round and round. Plastic is where recycling does worst.\n\nIn 2017 Roland Geyer, Jenna Jambeck and Kara Lavender Law added up all the plastic ever made in the world, up to 2015. It came to about 8,300 million tonnes.\n\nOnly about 9 parts in every hundred of the plastic thrown away had been recycled. About 12 parts were burned. The rest was in dumps, landfills or the open.\n\nWhy so little? Colours and food stains cannot be taken out of plastic. And many things, like the shiny snack packet, are made in a way that no scrap dealer will buy.",
+   "description": "Metal goes round and round. Plastic is where recycling does worst.\n\nIn 2017 Roland Geyer, Jenna Jambeck and Kara Lavender Law added up all the plastic ever made in the world, up to 2015. It came to about 8,300 million tonnes.\n\nOut of every hundred parts thrown away, about 9 had been recycled. About 12 parts were burned. The rest was in dumps, landfills or the open.\n\nWhy so little? Colours and food stains cannot be taken out of plastic. And many things, like the shiny snack packet, are made in a way that no scrap dealer will buy.",
    "examples": [
     "A clear water bottle is among the plastics most often recycled. A black plastic food tray is among the least.",
     "The chasing-arrows sign with a number on a plastic thing tells you the kind of plastic. It does not promise that the thing will be recycled."
