@@ -152,7 +152,8 @@ for _f in sorted(glob.glob(os.path.join(APP, 'content', 'explainers', '*.json'))
 # curated worksheets, experiments, activities and videos from other sites, strictly about the unit's topic (app/content/curated/*.json)
 CURATED = {}
 for _f in sorted(glob.glob(os.path.join(APP, 'content', 'curated', '[!_]*.json'))):
-    for _id, _L in json.load(open(_f))['units'].items(): CURATED.setdefault(_id, []).extend(_L)
+    for _id, _x in json.load(open(_f))['units'].items():
+        for _k in ('videos', 'links'): CURATED.setdefault(_id, {}).setdefault(_k, []).extend(_x.get(_k, []))
 TICTAC = {}
 for _f in sorted(glob.glob(os.path.join(APP, 'content', 'tictaclearn', '*.json'))): TICTAC.update(json.load(open(_f))['units'])
 for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json'))):
@@ -177,9 +178,10 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
             if not any(x['j'].startswith(q[:30]) for x in u['jokes']):
                 u['jokes'].append({"j": q + ('?' if ans else ''), "a": ans, "src": ik})
     # free Khan Academy videos that teach the same concept (app/content/khan), shown after the unit's own three
-    u['links'] = u.get('links', []) + [l for l in CURATED.get(u['id'], []) if l['url'] not in {x.get('url') for x in u.get('links', [])}]
+    u['links'] = u.get('links', []) + [l for l in CURATED.get(u['id'], {}).get('links', []) if l['url'] not in {x.get('url') for x in u.get('links', [])}]
     kv = KHAN.get(u['id'], {}).get('videos', [])
-    kv = kv + [x for x in TICTAC.get(u['id'], {}).get('videos', []) if x['youtube'] not in {y['youtube'] for y in kv}]
+    for x in TICTAC.get(u['id'], {}).get('videos', []) + CURATED.get(u['id'], {}).get('videos', []):   # none twice, nor one the unit already has
+        if x['youtube'] not in {y.get('youtube') for y in kv + u['videos']}: kv.append(x)
     if kv: u['khan'] = [{"title": x['title'], "channel": x['channel'], "youtube": x['youtube'], "mins": x['mins'], "why": x['matches'] + (" Pitched older: best watched together." if x['pitch'].startswith('older') else "")} for x in kv]
     # the full unit is its own file (app/units/<id>.json, loaded when opened); data.json keeps a small index entry
     os.makedirs(os.path.join(APP, 'units'), exist_ok=True)

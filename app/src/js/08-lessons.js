@@ -1055,18 +1055,19 @@ function chapterView() {
 const videoLinks = (V) =>
   V.map(
     (v) =>
-      `<a class="res" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><b>${esc(v.title)}</b><br><span class="xs muted">${esc(v.channel)} · ${v.mins} min${v.why ? " · " + esc(v.why) : ""}</span></a>`,
+      `<div class="res"><b>${esc(v.title)}</b><div class="fxvid" data-yt="${esc(v.id)}" style="background-image:url('https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg')"><button class="fxb" data-act="playvid">▶ Play here</button></div><span class="xs muted">${esc(v.channel)} · ${v.mins} min${v.why ? " · " + esc(v.why) : ""} · <a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">Open on YouTube</a></span></div>`,
   ).join("");
 const chapterVideos = (V) =>
-  `<section class="card"><span class="eyebrow">Watch together</span><p class="xs muted">Videos made for this chapter. They open on YouTube.</p>${videoLinks(V)}</section>`;
+  `<section class="card"><span class="eyebrow">Watch together</span><p class="xs muted">Videos made for this chapter. Play them here, or open them on YouTube.</p>${videoLinks(V)}</section>`;
 // videos about the same topic, by other makers: said plainly not to be made for this book
 const topicVideos = (V, also) =>
-  `<section class="card"><span class="eyebrow">${also ? "More videos on the same topic" : "Watch together: same topic"}</span><p class="xs muted">Not made for this exact book or syllabus, but about the same topic. They open on YouTube.</p>${videoLinks(V)}</section>`;
+  `<section class="card"><span class="eyebrow">${also ? "More videos on the same topic" : "Watch together: same topic"}</span><p class="xs muted">Not made for this exact book or syllabus, but about the same topic. Play them here, or open them on YouTube.</p>${videoLinks(V)}</section>`;
 const moreFromOtherSites = (M) =>
   `<section class="card"><span class="eyebrow">Worksheets, games and activities from other sites</span><p class="xs muted">Made by others for this topic, not always for this exact book. They open on their own site.</p>${M.map((w) => `<a class="res" href="${esc(w.url)}" target="_blank" rel="noopener"><b>${esc(w.title)}</b><br><span class="xs muted">${esc(w.publisher)}${w.kind ? " · " + esc(w.kind) : ""}${w.age ? " · " + esc(w.age) : ""}${w.what ? " · " + esc(w.what) : ""}</span></a>`).join("")}</section>`;
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  playvid: (b) => ytPlay(b),
   pstep(b, e, a, k) {
     ui.sheet.i = Math.max(0, ui.sheet.i + +b.dataset.d);
     sfx("tap");
