@@ -59,65 +59,137 @@
 - **Quantum physics**: The physics of the very small, such as atoms and light. It has strange rules and has passed many tests. *e.g.* Quantum physics explains why atoms are stable.
 
 ## Explanations
-### Experience is what something is like for the one having it · *defined*
+### Experience · *defined*
+**In short:** Experience is what something feels like to the one who has it.
+
 **Definition:** An experience is what it is like, from the inside, to see, hear, feel or think something. It is also called subjective experience, because it belongs to a subject, the one who has it.
 
-A thermometer in a bowl of water gives a reading. Your hand in the same water gives you something more: the water feels a certain way. That feel is an experience. The redness of a hibiscus as you see it, the sourness of raw mango, the ache of a stubbed toe and the gladness when a friend arrives are all experiences. Each one is had by someone. A fact that anyone can check, such as the water's temperature, is called objective. In 1974 the American philosopher Thomas Nagel put it in one line: a being is conscious if there is something it is like to be that being.
+This lesson starts with one word that everything else leans on.
+
+Put a thermometer in a bowl of water and it gives a reading. Put your hand in the same water and you get something more: the water feels a certain way. That feel is an experience.
+
+The redness of a hibiscus, the sourness of raw mango, the ache of a stubbed toe and the gladness when a friend arrives are all experiences. Each one is had by someone. A fact that anyone can check, such as the water's temperature, is called objective.
+
+In 1974 the American philosopher Thomas Nagel put it in one line. A being is conscious if there is something it is like to be that being.
 - e.g. Nagel chose the bat. A bat finds moths in the dark by sending out squeaks and hearing the echoes. We can study every nerve the bat has. That still does not tell us what finding a moth by echo is like for the bat.
 - e.g. A camera takes in the red of a hibiscus and stores it. Nobody can show that there is anything more for the camera than the storing. When you look, there is also the red as you see it.
 - e.g. You cannot point to an experience the way you point to a stone. You can only have it, and tell others about it.
-### Science has no final definition of consciousness · *debated*
+### Consciousness · *debated*
+**In short:** The word 'consciousness' has no one agreed meaning.
+
 **Definition:** Scientists use the word 'consciousness' in several working senses: being awake, being aware of something, and having experience at all. There is no agreed definition and no agreed way to measure it.
 
-Doctors say a patient has 'lost consciousness' when the patient cannot be woken. Psychologists say you are 'conscious of' a sound when you notice it. Philosophers often mean the bare fact that there is any experience at all. These are three different things under one word, and people argue past each other because of it. No instrument reads out consciousness the way a thermometer reads out temperature. Scientists can measure what a brain is doing. They can ask a person what they notice. They cannot yet say what consciousness is. So in this lesson, when a card says 'awareness' or 'experience', it means the private, felt side described in the first card.
+Now that we have the word experience, we meet a bigger word that is harder to pin down.
+
+Doctors say a patient has 'lost consciousness' when the patient cannot be woken. Psychologists say you are 'conscious of' a sound when you notice it. Philosophers often mean the bare fact that there is any experience at all. Three different things sit under one word, so people argue past each other.
+
+No instrument reads out consciousness the way a thermometer reads out temperature. Scientists can measure what a brain is doing, and they can ask a person what they notice. They cannot yet say what consciousness is.
+
+So in this lesson, 'awareness' or 'experience' means the private, felt side described in the first card.
 - e.g. A person in deep sleep is not conscious in the doctor's sense. Whether there is any experience at all in deep sleep is argued over, in sleep laboratories and in Indian philosophy alike.
 - e.g. The philosopher Ned Block pointed out in 1995 that 'conscious' has two uses. One is for information a brain can use and report. The other is for felt experience. The two might come apart.
 - **Most brain scientists, in their daily work:** Consciousness is whatever is lost in dreamless sleep and under anaesthetic and comes back on waking. That is clear enough to study, even without a final definition.
 - **Advaita Vedanta, the school of Shankara, who was born at Kaladi in Kerala in about the 8th century CE:** Consciousness is not something a person has. It is the one unchanging reality, in which the body, the mind and the world appear. On this view the scientists' definitions describe states of the mind and miss the witness of those states.
 - **The philosopher Daniel Dennett:** The word bundles together many separate abilities: noticing, remembering, reporting, attending. Explain each of those, and there may be no further thing called consciousness left over to define.
-### Your senses report changes and comparisons, so a feeling is never a plain copy of the thing felt · *defined*
+### Adaptation · *defined*
+**In short:** Your senses notice change, so a feeling is never a plain copy of the thing felt.
+
 **Definition:** Sensory adaptation is the way a sense organ responds less and less to something steady and more to a change. Because of it, the same thing can feel different depending on what came just before.
 
-Keep one hand in cold water and the other in comfortably hot water for a minute. Then put both hands into a bowl of plain water. The hand from the cold bowl reports 'hot'. The hand from the hot bowl reports 'cold'. The water has one temperature. Your skin does not measure temperature the way a thermometer does. Its sensors settle down to whatever they have been in, and then report the change. So each hand tells you how the new water differs from the old. The English philosopher John Locke described this very test in 1689. He used it to argue that hot and cold as we feel them are not simply in the water.
+Next, a test you can try at home to see how a feeling is made.
+
+Keep one hand in cold water and the other in comfortably hot water for a minute. Then put both hands into one bowl of plain water. The hand from the cold bowl reports 'hot'. The hand from the hot bowl reports 'cold'.
+
+The water has one temperature. Your skin does not measure it the way a thermometer does. Its sensors settle down to whatever they have been in, and then report the change. Scientists call this sensory adaptation.
+
+So each hand tells you how the new water differs from the old. The English philosopher John Locke described this very test in 1689. He used it to argue that hot and cold as we feel them are not simply in the water.
 - e.g. Walk from bright sun into a dim room and you can hardly see. After a few minutes the same room looks quite bright enough.
 - e.g. After a spoon of payasam, a sweet orange tastes sour. After raw mango, the same orange tastes sweet.
 - e.g. A grey square looks darker on a white page and lighter on a black page, though the ink is the same.
-### Is my red the same as your red? Nobody can check directly · *debated*
+### My red, your red · *debated*
+**In short:** Is my red the same as your red? Nobody can check directly.
+
 **Definition:** The inverted spectrum is a thought experiment: imagine that what you experience on seeing red is what another person experiences on seeing green, though both of you use the word 'red' for the same things. No test of naming or matching would show the difference.
 
-You and a friend both look at a hibiscus and say 'red'. You both learned the word by being shown red things. So you will always agree on the word. But is the colour as you see it the same as the colour as your friend sees it? John Locke asked this in 1689. You cannot step into your friend's seeing to compare. We do know that people's colour vision truly differs. About 5 to 8 men in every hundred, and far fewer women, have eyes that cannot tell certain reds from greens. A few women may have a fourth kind of colour sensor and see differences that the rest of us cannot.
+If our senses build our feelings, a harder question follows. Do two people feel the same thing?
+
+You and a friend look at a hibiscus and both say 'red'. You learned the word by being shown red things, so you will always agree on the word. But is the colour you see the same as your friend's? John Locke asked this in 1689. You cannot step into their seeing to compare.
+
+The idea that your red is their green is called the inverted spectrum.
+
+Colour vision does truly differ. About 5 to 8 men in every hundred, and far fewer women, have eyes that cannot tell certain reds from greens. A few women may have a fourth kind of colour sensor and see differences that the rest of us cannot.
 - e.g. In 2010 Gabriele Jordan in England reported testing many women who carried the gene for a fourth sensor. One of them could reliably tell apart mixtures of light that look identical to everyone else.
 - e.g. A honeybee sees ultraviolet light, which we cannot see, and does not see deep red. Many flowers that look plain yellow to us have ultraviolet patterns that a bee can see.
 - e.g. Even one person's two eyes often give slightly different tints. Close one eye and then the other while looking at a white wall.
 - **John Locke, in 1689, and many philosophers since:** The question is real and cannot be answered. The inner feel of a colour is private, and words and behaviour cannot reach it.
 - **Daniel Dennett, in 1988 and 1991:** The question only seems to make sense. There is no extra inner 'feel' apart from all the ways a colour affects you: what it reminds you of, what it matches, how it moves you. Compare all of those, and nothing is left to compare.
 - **The neuroscientist Naotsugu Tsuchiya and co-workers, in studies reported from 2023 onward:** We cannot compare one colour between two people, but we can compare each person's whole map of which colours feel similar to which. If two people's maps line up without using the colour names, their experiences have the same structure. Early results find that the maps of people with typical colour vision do line up with each other.
-### How do we know that anyone else has experiences at all? The problem of other minds · *debated*
+### Other minds · *debated*
+**In short:** We cannot feel what others feel, so how do we know they feel anything?
+
 **Definition:** The problem of other minds is the question of how anyone can know that other beings have experiences, when each of us has direct access only to our own.
 
-You have never felt anyone's toothache but your own. You see a friend hold their cheek and wince, and you are sure that they are in pain. What makes you sure? One answer is likeness. Your friend has a body like yours and acts as you act when you hurt, so you reason that they feel as you feel. In about the 7th century CE the Indian Buddhist philosopher Dharmakirti wrote a whole work on this, called 'Proof of Other Mind-streams'. He argued that we rightly infer other minds from purposeful speech and action. About four hundred years later another Buddhist, Ratnakirti, wrote a reply arguing that the inference cannot fully succeed.
+Colour is only the start. Go one step deeper: how do you know that anyone else has experiences at all?
+
+You have never felt anyone's toothache but your own. Yet when a friend holds their cheek and winces, you are sure they are in pain. What makes you sure? Philosophers call this the problem of other minds.
+
+One answer is likeness. Your friend has a body like yours and acts as you act when you hurt, so you reason that they feel as you feel.
+
+In about the 7th century CE the Indian Buddhist philosopher Dharmakirti wrote a whole work on this, called 'Proof of Other Mind-streams'. He argued that we rightly infer other minds from purposeful speech and action. About four hundred years later another Buddhist, Ratnakirti, wrote a reply arguing that the inference cannot fully succeed.
 - e.g. You cannot prove that the people around you are not very good actors with nothing going on inside. Nobody lives as if this were so, and that fact is itself worth thinking about.
 - e.g. A baby a few months old already follows another person's gaze and cries when another baby cries. We seem to be born treating others as having minds.
 - **Dharmakirti in India in about the 7th century CE, and John Stuart Mill in England in 1865:** I know that my own actions come from my feelings and wishes. I see the same kinds of actions in others. So I reason, as from smoke to fire, that feelings and wishes lie behind theirs too.
 - **Ratnakirti, in about the 11th century CE:** An inference from smoke to fire works because we have seen smoke and fire together. Nobody has ever observed another mind together with its actions. So the inference has nothing to stand on.
 - **Ludwig Wittgenstein, in a book published in 1953:** We do not start alone and reason our way to others. A child learns the word 'pain' from other people, in the middle of shared life. The idea of a purely private inner thing that words can never reach is a muddle about how language works.
-### We share experiences with words, numbers and faces, and getting it wrong has hurt people · *defined*
+### Pain scales · *defined*
+**In short:** We share a feeling by asking, and a scale turns the answer into a number.
+
 **Definition:** A self-report is a person's own statement of what they are experiencing. A pain scale is a tool that turns a self-report into a number or a picture so that others can act on it.
 
-Doctors cannot feel a patient's pain, so they ask. 'On a scale of 0 to 10, how bad is it?' A child may be shown a row of faces, from smiling to crying, and asked to point. In 1983 two American nurses, Donna Wong and Connie Baker, designed such a faces scale with the help of the children they cared for. But some patients cannot report. Until the 1980s many doctors believed that newborn babies do not feel pain as older people do. Babies were often operated on with a drug to keep them still and little or nothing to stop pain.
+If we cannot feel what others feel, how can we share it? Mostly, we ask.
+
+Doctors cannot feel a patient's pain, so they ask. What a person says about their own feeling is called a self-report. 'On a scale of 0 to 10, how bad is it?' A child may be shown a row of faces, from smiling to crying. The child points to one.
+
+In 1983 two American nurses, Donna Wong and Connie Baker, designed such a faces scale with the help of the children they cared for.
+
+The number is only a guide. It does not show that two people feel alike. It does let the same person say whether the pain is easing.
+- e.g. Two people who both say 'seven out of ten' may not be feeling the same thing. The number is still useful, because the same person's number going from seven to three means something.
+### Babies and pain · *defined*
+**In short:** Newborns feel pain, and doctors once got this wrong.
+
+**Definition:** A newborn cannot give a self-report, so others must read its pain from its body and behaviour. Believing that newborns do not feel pain once led to babies being operated on with little or nothing to stop it.
+
+A scale works only when someone can point or speak. A newborn baby can do neither.
+
+Until the 1980s many doctors believed that newborn babies do not feel pain as older people do. Babies were often operated on with a drug to keep them still and little or nothing to stop pain.
+
+The belief was wrong, and it was put right by a mother who spoke up and by doctors who measured. Today newborns are given pain relief for operations. Getting another's feeling wrong had hurt real children.
 - e.g. In 1985 an American mother, Jill Lawson, learned that her premature son Jeffrey had had heart surgery with no pain relief. She wrote to doctors and newspapers until the matter became public.
 - e.g. In 1987 Kanwaljeet Anand, a doctor who had trained in Indore, published measurements with his colleagues. They showed that newborns' bodies respond to surgery with strong signs of stress. Babies given pain relief did better. Medical rules were changed, and today newborns are given pain relief for operations.
-- e.g. Two people who both say 'seven out of ten' may not be feeling the same thing. The number is still useful, because the same person's number going from seven to three means something.
-### Brain scans can find signs of awareness in people who cannot move or speak · *defined*
+### Hidden awareness · *defined*
+**In short:** A brain scan can show awareness in someone who cannot move or speak.
+
 **Definition:** Covert awareness is awareness in a person who shows no outward response. It can sometimes be detected. The person is asked to imagine something, and the matching pattern of brain activity is watched for.
 
-After a severe brain injury, some people open their eyes but do not respond to anything. For a long time such patients were assumed to be unaware. In 2006 the neuroscientist Adrian Owen and his team scanned the brain of a young woman in this state. They asked her to imagine playing tennis, and then to imagine walking through her house. Her brain showed the same two patterns of activity as healthy volunteers given the same requests. She had heard, understood and done what was asked, with no outward sign at all. A large study across several countries, published in 2024, found such signs in about one in four patients who could not respond.
+Sometimes a person cannot point or speak at all. Can we still tell if they feel?
+
+After a severe brain injury, some people open their eyes but do not respond to anything. For a long time such patients were assumed to be unaware.
+
+In 2006 the neuroscientist Adrian Owen and his team scanned the brain of a young woman in this state. They asked her to imagine playing tennis, and then to imagine walking through her house. Her brain showed the same two patterns of activity as healthy volunteers given the same requests. She had heard, understood and done what was asked, with no outward sign at all.
+
+A large study across several countries, published in 2024, found such signs in about one in four patients who could not respond.
 - e.g. In later studies some patients answered yes-or-no questions by imagining tennis for 'yes' and walking through the house for 'no'.
 - e.g. The test can show that awareness is present. A blank result does not show that it is absent. The person might be asleep, unable to hear or unable to follow the request.
-### Other animals: strong evidence of feeling in many, and an honest limit on what evidence can show · *debated*
+### Animal feelings · *debated*
+**In short:** Many animals show signs of feeling, but behaviour alone cannot prove it.
+
 **Definition:** Sentience is the capacity to have experiences that feel good or bad, such as pain and pleasure. Scientists judge it in other animals from their bodies and their behaviour, because animals cannot give reports in words.
 
-Humans are animals, and there is no good reason to think experience began with us. But other animals cannot tell us in words, so scientists look for signs. Does the animal have pain sensors and a nervous system that joins them up? Does she guard an injury, learn to avoid what hurt, and give up food to escape it? Do pain-killing drugs change that? By such signs the evidence is strong for mammals and birds. In April 2024 a group of scientists issued the New York Declaration on Animal Consciousness. It said there is at least a realistic possibility of experience in all animals with backbones and in many without, including insects, octopuses and crabs.
+Animals cannot give us a report in words, so scientists look for signs. Humans are animals, and there is no good reason to think experience began with us.
+
+Does the animal have pain sensors and a nervous system that joins them up? Does she guard an injury, learn to avoid what hurt, and give up food to escape it? Do pain-killing drugs change that? Being able to feel good or bad is called sentience.
+
+By such signs the evidence is strong for mammals and birds. In April 2024 a group of scientists issued the New York Declaration on Animal Consciousness. It said there is at least a realistic possibility of experience in all animals with backbones and in many without, including insects, octopuses and crabs.
 - e.g. In 2022 Lars Chittka's laboratory in London reported bumblebees rolling small wooden balls again and again with no reward. The team described it as play.
 - e.g. In 2011 Melissa Bateson's team found that honeybees who had been shaken, as in an attack on the hive, were slower to trust a doubtful smell. In humans a similar change goes with feeling low.
 - e.g. In 2006 an Asian elephant named Happy, at a zoo in New York, repeatedly touched a white mark on her own head that she could see only in a mirror. Two other elephants tested with her did not.
@@ -125,56 +197,106 @@ Humans are animals, and there is no good reason to think experience began with u
 - **The signers of the New York Declaration of 2024, such as Jonathan Birch, Kristin Andrews and Jeff Sebo:** The evidence is strong for mammals and birds and suggestive for many other animals. Where there is a realistic chance that an animal can suffer, ignoring that chance is irresponsible when deciding how to treat the animal.
 - **Scientists who urge caution, such as the psychologist Gordon Gallup, who invented the mirror test in 1970:** Clever behaviour can have simpler explanations. A fish scraping at a mark seen in a mirror may not know that the image is the fish's own. Behaviour shows what an animal does and cannot, alone, show what the animal feels.
 - **The Jain tradition, as in Umasvati's Tattvartha Sutra:** Every living being has a soul whose nature is awareness. Beings differ in how many senses they have, from one sense to five, and not in whether they are aware. This is why Jains take great care not to harm even very small beings.
-### Plants and single cells sense and respond. Whether they have experience is not known · *debated*
+### Plants and cells · *debated*
+**In short:** Plants and tiny cells sense and respond, but nobody knows if they feel.
+
 **Definition:** All living beings, including plants and bacteria, sense their surroundings and respond in ways that help them live. Whether such sensing is accompanied by any experience is an open and disputed question.
 
-A bacterium swimming in a drop of water compares how much sugar is around them now with how much there was a few seconds ago, and swims on or changes direction. A plant senses light, gravity, touch, water and damage, and sends electrical and chemical signals from one part of their body to another. Jagadish Chandra Bose in Kolkata measured such electrical signals in plants in the early 1900s. In 2014 Monica Gagliano reported that touch-me-not plants who were dropped again and again, harmlessly, stopped folding their leaves, and still held back a month later. All of this is sensing and responding. Whether there is something it is like to be a plant, no evidence can yet tell us.
+Now go further from ourselves, to plants and single cells. They sense and respond too.
+
+A bacterium swimming in a drop of water compares how much sugar is around them now with how much there was a few seconds ago. Then they swim on or change direction. A plant senses light, gravity, touch, water and damage. It sends electrical and chemical signals from one part of its body to another.
+
+Jagadish Chandra Bose in Kolkata measured such electrical signals in plants in the early 1900s. In 2014 Monica Gagliano reported that touch-me-not plants who were dropped again and again, harmlessly, stopped folding their leaves, and still held back a month later.
+
+All of this is sensing and responding. Whether there is something it is like to be a plant, no evidence can yet tell us.
 - e.g. A touch-me-not who had learned not to fold when dropped still folded at once when shaken. So the leaves were not simply tired.
 - e.g. Plants make many of the same signalling chemicals that carry messages in animal nerves.
 - e.g. Bose built his own instruments to magnify plant movements about ten thousand times.
 - **Monica Gagliano and Paco Calvo, plant scientists:** Plants learn, remember and choose. These are marks of a mind in animals, and there is no good reason to rule out experience in plants just because their way of sensing and deciding is not a brain's.
 - **Lincoln Taiz and seven other plant biologists, in 2019:** Plants sense, signal and respond in remarkable ways by their own means. In their judgement, experience needs a certain level of brain organisation, so plants neither have it nor need it. They say the learning results need repeating.
-- **Panpsychist philosophers and several Indian traditions:** If experience in some simple form belongs to all matter or to all living beings, then the question is not whether a plant has any, but what form that experience takes. This is a position in philosophy and has not been tested by experiment.
-### The hard problem: why is there any experience at all? · *idea*
+- **Philosophers who hold that experience belongs to all matter or all life, and several Indian traditions:** If experience in some simple form belongs to all matter or to all living beings, then the question is not whether a plant has any, but what form that experience takes. This is a position in philosophy and has not been tested by experiment.
+### The hard problem · *idea*
+**In short:** Why does brain activity come with any experience at all?
+
 **Definition:** The hard problem of consciousness is a question: why is the activity of a brain accompanied by experience? It seems the same activity could go on with no experience at all.
 
-Science has learned a great deal about how a brain works. Light enters the eye, cells fire, signals pass to the back of the brain, and the person says 'red'. The Australian philosopher David Chalmers called questions like these the 'easy problems' in a talk in 1994. He did not mean they are easy. He meant that we know what kind of answer to look for. The hard problem is different. Why does all that signalling come with the redness of red as you see it? Why is it not just signalling, going on in the dark? Nothing in physics or chemistry, so far, says that it should feel like anything.
+We have seen signs of feeling in many beings. Now comes the deepest question: why is there any feeling at all?
+
+Science has learned a great deal about how a brain works. Light enters the eye, cells fire, signals pass to the back of the brain, and the person says 'red'. The Australian philosopher David Chalmers called questions like these the 'easy problems' in a talk in 1994. He did not mean they are easy. He meant that we know what kind of answer to look for.
+
+The hard problem is different. Why does all that signalling come with the redness of red as you see it? Why is it not just signalling, going on in the dark? Nothing in physics or chemistry, so far, says that it should feel like anything.
 - e.g. In 1714 the German thinker Gottfried Leibniz imagined a thinking machine made as big as a flour mill, so that you could walk inside. You would see parts pushing other parts. You would never see a thought or a feeling.
 - e.g. We can explain why water is wet from what its molecules do. Nobody has yet shown how to explain the taste of mango from what brain cells do, in the same step-by-step way.
 - **David Chalmers, since 1994:** No account of what a brain does can, by itself, explain why doing it is accompanied by experience. Something has to be added to our picture of the world.
 - **The neuroscientist Anil Seth and the philosopher Patricia Churchland:** People once thought that life could not be explained by chemistry and needed a special spark. That 'hard problem of life' faded away as biology explained one feature of living things after another. The same may happen here.
 - **Colin McGinn, a philosopher, in 1989:** There may be a perfectly natural answer that human minds are not built to grasp, just as a dog cannot grasp arithmetic. He does not say experience is magic. He says we may be the wrong kind of animal to understand experience.
-### One family of answers: experience is what brains do · *debated*
+### Mind as brain · *debated*
+**In short:** One answer: experience is something the brain does.
+
 **Definition:** Physicalism about consciousness is the view that experience is a physical process in the brain and body, and nothing over and above that. Physicalist theories differ about which process it is.
 
-Most neuroscientists work on the view that experience is something brains do, as digesting is something stomachs do. The evidence is strong that the two go together. Change the brain with an anaesthetic, an injury or a knock on the head, and experience changes or stops. Stimulate one spot on the brain's surface, and a person may see a flash or hear a tune. Since 1990, when Francis Crick and Christof Koch urged scientists to take up the search, laboratories have looked for the exact brain activity that goes with being aware of something. But 'goes with' is not yet 'explains', and the theories below disagree about the answer.
+Now come the answers. The first is the one most brain scientists work with, and it is called physicalism.
+
+Most neuroscientists treat experience as something brains do, as digesting is something stomachs do. The evidence is strong that the two go together. Change the brain with an anaesthetic, an injury or a knock on the head, and experience changes or stops. Stimulate one spot on the brain's surface, and a person may see a flash or hear a tune.
+
+Since 1990, when Francis Crick and Christof Koch urged scientists to take up the search, laboratories have looked for the exact brain activity. It is the activity that goes with being aware of something.
+
+But 'goes with' is not yet 'explains'. Below are some ideas about which activity it might be.
 - e.g. An anaesthetic can switch off experience within seconds and let it return an hour later. Doctors have used these drugs since the 1840s, and how they do this is still not fully understood.
 - e.g. In some laboratory tests a picture is flashed too briefly to be noticed, and yet it changes what the person does next. Brains do a great deal that never becomes experience.
 - **Bernard Baars in 1988, and Stanislas Dehaene, on the global workspace theory:** Most of what the brain does is done by separate parts out of sight. You are aware of something when information about it is broadcast across the whole brain, so that memory, speech and planning can all use it at once.
 - **Anil Seth, in his book of 2021:** The brain is always predicting what is out there and inside the body, and correcting its guesses with signals from the senses. What you experience is the brain's best guess. The deepest layer is the prediction of your own body's state, which is felt as emotion and as being a self.
 - **Daniel Dennett, in his book of 1991:** There is no single place or moment in the brain where 'it all comes together' for an inner viewer. There are many parallel drafts of what is going on. The sense of one inner show with one watcher is a useful story the brain tells.
 - **Critics such as David Chalmers and Thomas Nagel:** Each of these theories may correctly say which brain activity goes with experience. None of them yet says why that activity is felt.
-### Theories of consciousness are now tested against each other, and no theory has won · *debated*
+### Rival theories · *debated*
+**In short:** Scientists now test rival theories against each other, and none has won.
+
 **Definition:** An adversarial collaboration is an experiment designed jointly by supporters of rival theories, who agree in advance which results would count against each theory.
 
-For years the rival theories of consciousness mostly ignored each other. From 2019, supporters of two of them agreed to a fair contest. One was the global workspace theory. The other was integrated information theory, proposed by Giulio Tononi in 2004. It says that consciousness is a matter of how much a system's parts affect each other as a whole, and that this is concentrated at the back of the brain. Both sides wrote down their predictions before the experiments. The first results were announced in 2023. Each theory had some predictions confirmed and some that failed. Neither side accepted defeat.
+Those ideas disagree, so how can anyone decide between them? Lately scientists have begun to test them against each other.
+
+For years the rival theories mostly ignored each other. From 2019, supporters of two of them agreed to a fair contest. One was the global workspace theory. The other was integrated information theory, proposed by Giulio Tononi in 2004. It says that consciousness is a matter of how much a system's parts affect each other as a whole. It places this at the back of the brain.
+
+Both sides wrote down their predictions before the experiments. The first results were announced in 2023. Each theory had some predictions confirmed and some that failed. Neither side accepted defeat.
 - e.g. In 1998 the neuroscientist Christof Koch bet the philosopher David Chalmers a case of wine that the brain activity behind consciousness would be found within 25 years. In June 2023 Koch agreed that it had not been, and handed over the wine on a stage in New York.
 - e.g. In September 2023 more than a hundred researchers signed an open letter. It called integrated information theory 'pseudoscience', partly because the theory implies that some simple machines could be conscious. Other researchers replied that the letter was unfair and that the theory is being tested properly.
 - **Giulio Tononi and Christof Koch, on integrated information theory:** Start from what experience is like, unified and specific, and ask what kind of physical system could have those features. The answer is a system whose parts are tied together in a way that cannot be split. Consciousness comes in degrees and is not limited to brains.
 - **The signers of the 2023 open letter, including Hakwan Lau:** The theory's central claims cannot be tested, and its odd consequences are being reported to the public as if they were established. It should not be presented as a leading scientific theory.
 - **Lucia Melloni, who led the joint experiments:** The important result is the method. Rivals agreed in advance on what would count against them. Science moves when theories risk being wrong, and this field has just begun to do that.
-### A second answer: experience, in some simple form, is in everything · *idea*
+### Panpsychism · *idea*
+**In short:** A second answer: experience, in a very simple form, is in all matter.
+
 **Definition:** Panpsychism is the view that experience, in an extremely simple form, is a basic feature of all matter. It does not say that stones or electrons think, plan or have feelings like ours.
 
-Physics tells us what matter does: how it moves, pulls and pushes. It does not tell us what matter is in itself. The philosopher Bertrand Russell and the astronomer Arthur Eddington pointed this out in the 1920s. Panpsychists make a proposal. Perhaps the inner nature of matter is a very simple kind of experience, and a brain is matter arranged so that those simple bits make up a rich mind. Then experience would not have to appear from nowhere when brains evolved. The view has to face a hard question, though. How do many tiny experiences add up to one large one, such as yours? This is called the combination problem.
+A second answer starts from a gap in physics, not from the brain. It is called panpsychism.
+
+Physics tells us what matter does: how it moves, pulls and pushes. It does not tell us what matter is in itself. The philosopher Bertrand Russell and the astronomer Arthur Eddington pointed this out in the 1920s.
+
+Panpsychists make a proposal. Perhaps the inner nature of matter is a very simple kind of experience. A brain is matter arranged so that those simple bits make up a rich mind. Then experience would not have to appear from nowhere when brains evolved.
 - e.g. A panpsychist does not say that a table is aware. A table may be like a crowd of people: each member has experience, and the crowd as a whole has none.
-- e.g. The American psychologist William James raised the combination problem in 1890. Put twelve people in a row, give each one word of a sentence to think, and nowhere is there an awareness of the whole sentence.
 - **Galen Strawson in 2006 and Philip Goff in 2019:** It is easier to believe that complex experience is built from simple experience than that experience springs from stuff with no experience at all. Panpsychism keeps experience inside nature and needs no miracle.
+### Combination problem · *idea*
+**In short:** How can many tiny experiences add up to one big one?
+
+**Definition:** The combination problem asks how many tiny experiences could add up to one large one, such as yours.
+
+Panpsychism faces a hard question. How do many tiny experiences add up to one large one, such as yours? This is called the combination problem.
+
+Think of one moment of yours, such as tasting a mango. It feels like one whole thing, and not a heap of tiny feelings. Yet on this view it is built from many small ones. Nobody has yet shown how the small ones join into one.
+- e.g. The American psychologist William James raised the combination problem in 1890. Put twelve people in a row, give each one word of a sentence to think, and nowhere is there an awareness of the whole sentence.
 - **Critics such as the physicist Sean Carroll and the philosopher Keith Frankish:** Adding experience to electrons changes nothing that physics can measure, so it explains nothing. And the combination problem is just the hard problem again in a new place.
-### India's schools of thought argued about consciousness for more than two thousand years and did not agree · *idea*
+### Indian schools · *idea*
+**In short:** Indian thinkers argued about consciousness for over two thousand years and did not agree.
+
 **Definition:** The classical schools of Indian philosophy gave different and carefully argued accounts of what consciousness is and how it relates to the body, the mind and the self.
 
-Long before brain scanners, thinkers in India debated these questions in public, wrote down each other's arguments and answered them. They did not reach one answer, and the range of their answers is as wide as today's. Some held that consciousness is the basic reality and the world appears in it. Some held that consciousness and nature are two separate realities. Some held that there is no lasting self at all, only a stream of moments of awareness. Some held that awareness is produced by the body and ends with it. Science has no final definition of 'reality' either. Each view is given below in its own terms.
+India added its own long argument to this story.
+
+Long before brain scanners, thinkers in India debated these questions in public, wrote down each other's arguments and answered them. They did not reach one answer, and the range of their answers is as wide as today's.
+
+Some held that consciousness is the basic reality and the world appears in it. Some held that consciousness and nature are two separate realities. Some held that there is no lasting self at all, only a stream of moments of awareness. Some held that awareness is produced by the body and ends with it.
+
+Science has no final definition of 'reality' either. Each view is given below in its own terms.
 - e.g. In Samkhya, the mind, the sense of 'I' and the intellect all belong to nature, and not to consciousness. So thinking is something nature does, and consciousness only witnesses it. This is quite unlike the common Western habit of treating mind and consciousness as one.
 - e.g. The Tolkappiyam, an early Tamil work, sorts living beings by the number of their senses. It starts from beings with one sense, such as grass and trees. It goes up to beings with six, the sixth being mind.
 - **Advaita Vedanta, as taught by Shankara in about the 8th century CE:** Consciousness is one, unchanging and without parts. It is what the Upanishads call Brahman, and the true self of every being is that same consciousness. The many separate things and selves are appearances that depend on it.
@@ -182,61 +304,109 @@ Long before brain scanners, thinkers in India debated these questions in public,
 - **The Buddha and the Buddhist schools:** A person is five heaps of changing processes: body, feeling, perception, habits of mind and consciousness. Consciousness arises from moment to moment, depending on conditions. None of the five, and nothing behind them, is a lasting self.
 - **The Nyaya school, in the Nyaya Sutra and its commentaries:** There is a lasting self, different for each being. Consciousness is a quality that the self has when it is joined to a body and a mind, and lacks at other times, as in deep sleep.
 - **The Charvaka or Lokayata school, as reported by its opponents, since its own books are lost:** Only the material elements exist. Awareness arises from them when they are combined as a living body, as the power to intoxicate arises when certain ingredients are fermented. When the body dies, awareness ends.
-### The ship of Theseus: if every plank is replaced, is it the same ship? · *debated*
+### Ship of Theseus · *debated*
+**In short:** If every plank is replaced, is it still the same ship?
+
 **Definition:** The ship of Theseus is a puzzle about identity: whether a thing remains the same thing when all of its parts have been replaced, one at a time.
 
-The Greek writer Plutarch, about the year 100 CE, tells of a ship kept by the people of Athens. It was said to be the ship of their hero Theseus. As each plank rotted, they put in a new one. After many years no original wood was left. Plutarch says the philosophers argued over it. Some said it was the same ship, and some said it was not. In 1655 the English philosopher Thomas Hobbes added a twist. Suppose someone kept every old plank as it came out, and at the end built a ship from them. Now there are two ships. Which one is the ship of Theseus?
+Here is a different question. What makes a thing the same thing over time? An old story asks it.
+
+The Greek writer Plutarch, about the year 100 CE, tells of a ship kept by the people of Athens. It was said to be the ship of their hero Theseus. As each plank rotted, they put in a new one. After many years no original wood was left. Plutarch says the philosophers argued over it. Some said it was the same ship, and some said it was not.
+
+In 1655 the English philosopher Thomas Hobbes added a twist. Suppose someone kept every old plank as it came out, and at the end built a ship from them. Now there are two ships. Which one is the ship of Theseus?
 - e.g. A cycle has had its tyres, chain, seat, handlebar and finally its frame replaced over twenty years. Its owner still calls it 'my old cycle'.
 - e.g. The Kaveri is called the same river from year to year, though none of last year's water is in it.
 - e.g. A cricket team keeps its name while every player changes.
 - **Those who say identity lies in the material:** A thing is the stuff it is made of. Change all the stuff and you have a copy. On this view Hobbes's ship of old planks is the real one.
 - **Those who say identity lies in the form and the unbroken history, following Aristotle:** A thing is its shape, its working and its continuous story. The ship that stayed in the harbour, was sailed and was mended is the ship of Theseus, whatever its planks.
 - **Those who say there is no fact to find:** 'Same ship' is a label people give for their own purposes. Once you have said which planks went where, you know everything there is to know. Asking which ship is really the same adds nothing.
-### Your body is such a ship: most of you has been replaced, and some of you has not · *defined*
+### Your body renewed · *defined*
+**In short:** Most of your body is replaced over time, but a few parts last a lifetime.
+
 **Definition:** The cells and atoms of a living body are continually replaced. Different parts are replaced at very different rates, and a few kinds of cell last for a whole lifetime.
 
-A human body is built of tiny living units called cells, about 30 lakh crore of them. Most do not last. The cells lining your gut are replaced every few days. The outer layer of your skin is new about every month. A red blood cell lasts about four months. By one careful estimate of 2021, an adult body replaces about 33,000 crore cells every day. But not every part is renewed. In 2005 Jonas Frisén's team in Sweden found a way to date cells. They showed that the nerve cells in one part of the outer layer of the brain, at the back, are as old as the person. A later study found the same for much of that layer. Even in those cells, the atoms are being swapped all the time.
+Now turn the ship puzzle on yourself. Your body, too, has parts that are replaced.
+
+A human body is built of tiny living units called cells, about 30 lakh crore of them. Most do not last. The cells lining your gut are replaced every few days. The outer layer of your skin is new about every month. A red blood cell lasts about four months. By one careful estimate of 2021, an adult body replaces about 33,000 crore cells every day.
+
+But not every part is renewed. In 2005 Jonas Frisén's team in Sweden found a way to date cells. They showed that the nerve cells in one part of the outer layer of the brain, at the back, are as old as the person. Even in those cells, the atoms are being swapped all the time.
 - e.g. Frisén's team used a trace of a special kind of carbon that nuclear bomb tests added to the air in the 1950s and 1960s. Cells born in those years took it in, which works as a date stamp.
 - e.g. The clear lens inside your eye has a centre that formed before you were born and has not been replaced.
 - e.g. A banyan may have no single cell left from a hundred years ago and still be the same tree in every way that matters to the birds who live there.
-### Nagasena's chariot: is 'you' a name for parts working together? · *idea*
+### Nagasena's chariot · *idea*
+**In short:** A chariot is only its parts together, and a person may be the same.
+
 **Definition:** In the Buddhist text 'The Questions of King Milinda', the monk Nagasena compares a person to a chariot. A chariot is not any one part, and it is not something apart from the parts. It is a name used for the parts when they are together. A person is like that.
 
-India has its own version of the ship puzzle, and it is about a person. The Milindapanha tells of a meeting between the monk Nagasena and King Milinda, a Greek king who ruled in north-west India in about the 2nd century BCE. The monk asks the king how he arrived. By chariot, says the king. Is the pole the chariot? No. The axle? The wheels? The frame? No. Is the chariot something else beside these? No. Then 'chariot' is a word we use when pole, axle, wheels and frame are together, says Nagasena. And 'Nagasena' is a word used when a body, feelings and awareness are together.
+India has its own version of the ship puzzle, and it is about a person.
+
+The Milindapanha tells of a meeting between the monk Nagasena and King Milinda. Milinda was a Greek king who ruled in north-west India in about the 2nd century BCE. The monk asks the king how he arrived. By chariot, says the king.
+
+Is the pole the chariot? No. The axle? The wheels? The frame? No. Is the chariot something else beside these? No. Then 'chariot' is a word we use when pole, axle, wheels and frame are together, says Nagasena.
+
+And 'Nagasena' is a word used when a body, feelings and awareness are together.
 - e.g. In the same book the king asks whether the one who is born is the same as the one who dies. Nagasena answers with a lamp that burns all night. The flame at midnight is not the same flame as at dusk, and it is not a different one either. Each moment's flame comes from the one before.
 - e.g. The book was put together over several centuries, so nobody can be sure the meeting took place as told.
 - **Nagasena, in the Milindapanha:** There is no hidden owner behind a person's body, feelings and thoughts. There is a stream of events, each giving rise to the next, and a useful name for the stream.
 - **The Nyaya philosophers, answering the Buddhists:** You can see a mango and then touch it and know that one and the same 'I' did both. You can recognise today what you saw years ago. A mere stream of separate moments could not do this. There must be one lasting self who has the experiences.
 - **David Hume, in Scotland, in 1739:** When I look inside for my self, I only ever find some particular feeling or thought: heat, light, love, pain. I never catch a self apart from these. So the self is a bundle of experiences, quickly following one another.
-### What makes you the same person as the child you were at four? Memory, body, or nothing fixed · *debated*
+### The same person · *debated*
+**In short:** What makes you the same person as the child you were at four?
+
 **Definition:** Personal identity is the question of what makes a person at one time the same person as someone at an earlier or later time.
 
-You have a photograph of yourself at four. Most of your cells have been replaced since then, though a few kinds have not. You think differently, and you have forgotten most of that year. What makes that child you? John Locke answered in 1694: memory. You are the same person as anyone whose experiences you can remember from the inside. The Scottish philosopher Thomas Reid objected in 1785 with a story. A boy is punished for stealing fruit. As a young officer he remembers it. As an old general he remembers being the officer but has forgotten the boy. By Locke's rule the general is the officer, the officer is the boy, and yet the general is not the boy. That cannot be right.
+Ship and chariot both lead to you.
+
+You have a photograph of yourself at four. Most of your cells have been replaced since then, though a few kinds have not. You think differently, and you have forgotten most of that year.
+
+John Locke answered in 1694: memory. You are the same person as anyone whose experiences you can remember from the inside.
+
+The Scottish philosopher Thomas Reid objected in 1785 with a story. A boy is punished for stealing fruit. As a young officer he remembers it. As an old general he remembers being the officer but has forgotten the boy. By Locke's rule the general is the officer, the officer is the boy, yet the general is not the boy. That cannot be right.
 - e.g. In 1985 an illness destroyed the English musician Clive Wearing's ability to form new memories. He cannot recall anything for more than about half a minute. He still greets his wife with joy every time and can still play and conduct music. Most people who meet him feel sure he is the same man.
 - e.g. The philosopher Derek Parfit asked in 1984: suppose a machine scans you, destroys your body and builds an exact copy on Mars, with all your memories. Is the one who wakes on Mars you, or someone new who only has your memories?
 - **John Locke, in 1694:** A person is a continuing awareness that can think of itself as itself at different times. Sameness of person is sameness of that awareness, reached through memory, whatever happens to the body.
 - **Philosophers who hold the body view, such as Eric Olson:** You are a living human animal. You were once a baby with no memories at all, and that baby was you. Your identity is the continuing life of one organism.
 - **Derek Parfit, in 1984, close to the Buddhist view:** There is no deep fact about whether a future person is 'really you'. There are only connections of memory and character, which can be stronger or weaker. Seeing this, he wrote, made him care less about his own death and more about other people.
 - **Advaita Vedanta:** Body, memories and character all change, and you are aware of them changing. What is aware of the changes does not itself change. That witnessing awareness is what you are, and it is the same in everyone.
-### You are also a community: more than half the cells in your body are not human · *defined*
+### You as a community · *defined*
+**In short:** More than half the cells in your body are not human.
+
 **Definition:** A human body carries a very large number of microbes, mostly bacteria in the gut, and each human cell contains small parts that were once free-living bacteria.
 
-When you say 'I', it sounds like one thing. Count the cells, and it is a crowd. By an estimate published in 2016, a typical adult has about 30 lakh crore human cells and about 38 lakh crore bacteria, most of them in the gut. These bacteria help to digest food, make some vitamins and train the body's defences. There is more. Inside almost every one of your own cells are tiny power stations called mitochondria. In 1967 the American biologist Lynn Margulis argued that they are descended from bacteria that moved into larger cells very long ago. Her paper was turned down by many journals, by one account about fifteen, before one printed it. She was right.
+Here is one more fact about you. When you say 'I', it sounds like one thing. Count the cells, and it is a crowd.
+
+By an estimate published in 2016, a typical adult has about 30 lakh crore human cells. The same body has about 38 lakh crore bacteria, most of them in the gut. These bacteria help to digest food, make some vitamins and train the body's defences.
+
+There is more. Inside almost every one of your own cells are tiny power stations called mitochondria. In 1967 the American biologist Lynn Margulis argued that they are descended from bacteria that moved into larger cells very long ago. Her paper was turned down by many journals, by one account about fifteen, before one printed it. She was right.
 - e.g. Mitochondria still carry their own small set of genes, separate from the genes in the rest of the cell.
 - e.g. All those bacteria together weigh only about 200 grams, because bacterial cells are far smaller than human cells.
 - e.g. Some studies in mice suggest that gut bacteria can affect mood and behaviour. How far this holds for humans is still being worked out.
-### One head, one experiencer? What split-brain patients showed, and the doubts about it · *debated*
+### Split brain · *debated*
+**In short:** When the two halves of the brain are cut apart, they seem to act as two minds.
+
 **Definition:** A split-brain patient is a person whose two brain halves have been separated by surgery, cutting the thick band of nerves that joins them. The operation was done to stop severe seizures.
 
-The brain has two halves, joined by a band of about 20 crore nerve fibres. In the 1960s Roger Sperry and Michael Gazzaniga in the United States studied people in whom this band had been cut. In daily life the patients seemed quite ordinary. In careful tests, odd things appeared. A picture shown only to the right half of the brain could not be named, because speech is usually run by the left half. Yet the left hand, which the right half controls, could pick out the matching object. It looked as if there were two streams of awareness in one head, each unaware of the other.
+If you are one person, you should have one stream of experience. Surgery gave a strange test of that.
+
+The brain has two halves, joined by a band of about 20 crore nerve fibres. In the 1960s Roger Sperry and Michael Gazzaniga in the United States studied people in whom this band had been cut. In daily life the patients seemed quite ordinary.
+
+In careful tests, odd things appeared. A picture shown only to the right half of the brain could not be named, because speech is usually run by the left half. Yet the left hand, which the right half controls, could pick out the matching object. It looked as if there were two streams of awareness in one head, each unaware of the other.
 - e.g. When the speaking left half was asked why the left hand had picked an object, it would at once give a confident reason that was plainly made up. Gazzaniga called this part of the brain 'the interpreter'.
 - e.g. Roger Sperry received a Nobel Prize for this work in 1981.
 - **Roger Sperry and Michael Gazzaniga:** Cutting the band divides awareness. Each half-brain sees, learns and decides separately. The feeling of being one self is put together by the brain, and can be taken apart.
 - **Yair Pinto and colleagues, in a study of 2017:** Tested in new ways, two split-brain patients could report where and when things appeared anywhere in view, with either hand or in speech. Perception was split but the person answering seemed to be one. The older picture of 'two minds' may be too simple.
-### Could a machine have experience? · *debated*
+### Machine minds · *debated*
+**In short:** Could a machine have experience? Nobody can yet tell.
+
 **Definition:** The question of machine consciousness asks whether a computer or a robot could have experience, and how anyone could tell if it did.
 
-Computer programs can now hold a conversation, write a poem and say 'I feel happy'. Does that mean anyone is at home? In 1950 the British mathematician Alan Turing suggested a practical test: if a machine's written answers cannot be told from a person's, we should not refuse to call it thinking. In 1980 the American philosopher John Searle replied with a story. A man who knows no Chinese sits in a room with a huge rule-book. Questions in Chinese are passed in. He follows the rules and passes out perfect answers. From outside, the room 'understands' Chinese. The man understands nothing.
+The last question looks ahead. Could a machine have experience?
+
+Computer programs can now hold a conversation, write a poem and say 'I feel happy'. In 1950 the British mathematician Alan Turing suggested a practical test. If a machine's written answers cannot be told from a person's, we should not refuse to call it thinking.
+
+In 1980 the American philosopher John Searle replied with a story. A man who knows no Chinese sits in a room with a huge rule-book. Questions in Chinese are passed in. He follows the rules and passes out perfect answers. From outside, the room 'understands' Chinese. The man understands nothing.
+
+So the lesson ends where it began. If a machine says 'I feel happy', is there something it is like to be that machine?
 - e.g. In 2022 an engineer at Google said publicly that a chat program had become aware. Nearly all researchers disagreed. The program had been built to produce the kind of sentences that people write.
 - e.g. In 2023 a group of nineteen researchers, led by Patrick Butlin and Robert Long, checked the chat systems of the time against the main scientific theories of consciousness. They concluded that none was a strong candidate, and that nothing obvious stops such systems being built in future.
 - **Supporters of the view that the right kind of information processing is enough, such as Stanislas Dehaene:** Suppose consciousness is a kind of processing, such as broadcasting information across a system. Then anything that does that processing is conscious. It does not matter whether it is made of nerve cells or of silicon.
