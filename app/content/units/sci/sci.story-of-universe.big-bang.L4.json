@@ -26,7 +26,7 @@
    "term": "The Big Bang theory",
    "concept": "The universe has a history: it began hot and packed close, and has grown and cooled ever since.",
    "status": "defined",
-   "definition": "The Big Bang theory says that about 13.8 billion years ago, all of the universe that we can see was packed extremely closely and was extremely hot. Since then it has been expanding and cooling.",
+   "definition": "The Big Bang theory says that about 13.8 billion years ago, all of the universe that we can see was packed extremely closely. It was extremely hot. Since then it has been expanding and cooling.",
    "description": "Think of the tumbler of milk. We can count backwards to when it was hot. Astronomers do the same with the whole universe.\n\nThe theory is a history. Long ago there were no stars, no galaxies and no atoms. There was a very hot, very closely packed, almost perfectly smooth glow.\n\nA billion is a hundred crore, so 13.8 billion years is 1,380 crore years. Space expanded, and everything cooled. Atoms formed, then stars and galaxies, and much later the Sun, the Earth and living beings.\n\nThe theory has passed many tests. It uses the words space, time and matter, and science has no final definition of any of them, only ways to measure them.",
    "examples": [
     "The theory describes how the early universe changed. It does not say what started it, as later cards explain."
@@ -69,11 +69,11 @@
    "term": "Age of the universe",
    "concept": "Divide distance by speed. Every far galaxy gives about 14 billion years.",
    "status": "defined",
-   "definition": "If you divide a far galaxy's distance by the speed at which it is moving away, you get the time since it would have been right beside us at that speed. For every far galaxy the answer is close to 14 billion years.",
+   "definition": "If you divide a far galaxy's distance by the speed at which it is moving away, you get the time since it was beside us. This assumes it kept that speed. For every far galaxy the answer is close to 14 billion years.",
    "description": "Now use that clue to count backwards. A bus is 60 kilometres away and is moving off at 30 kilometres per hour. If it has kept that speed, it left you 2 hours ago, because 60 divided by 30 is 2.\n\nAstronomers do this sum for galaxies. The galaxy 10 crore light-years away, moving off at 2,150 kilometres each second, gives about 14 billion years.\n\nThe galaxy twice as far away moves off twice as fast, so the sum gives the same answer. Every far galaxy points back to the same time.\n\nThe speed has not been perfectly steady, so the careful answer, which allows for the changes, is 13.8 billion years.",
    "examples": [
     "In the 1930s the first measurements gave an age of only about 2 billion years. Rocks on Earth were already known to be older than that. The universe cannot be younger than a rock in it, so something was wrong.",
-    "The error was in the distances. In 1952 Walter Baade showed that the pulsing stars used as distance markers come in two kinds, and the galaxies were more than twice as far away as had been thought.",
+    "The error was in the distances. In 1952 Walter Baade showed that the pulsing stars used as distance markers come in two kinds. The galaxies were more than twice as far away as had been thought.",
     "The oldest stars that have been measured are about 12 to 13.5 billion years old. None is clearly older than the universe."
    ],
    "perspectives": [],
@@ -105,7 +105,7 @@
    "definition": "In the first few minutes, the universe was hot and closely packed enough to join the smallest particles into the centres of the two lightest atoms. The theory predicts about three parts hydrogen to one part helium by weight.",
    "description": "At one second the universe was far too hot for atoms. What did the heat build as it cooled?\n\nEverything you can touch is made of atoms. At the centre of each atom is a nucleus, built from particles called protons and neutrons. Hydrogen, the lightest atom, has a single proton as its nucleus. Helium, the next, has two protons and two neutrons.\n\nFor a few minutes the whole universe was as hot as the inside of a star, and protons and neutrons could stick together. Then expansion cooled it, and the joining stopped.\n\nIn 1948 Ralph Alpher, a student in the United States, and his teacher George Gamow worked out what such a furnace would make. Later, more exact sums gave about three-quarters hydrogen and one-quarter helium, and almost nothing else.",
    "examples": [
-    "Gamow added the name of the famous physicist Hans Bethe to the paper as a joke, so that the three names would sound like the first Greek letters: alpha, beta, gamma. Alpher, who had done most of the work, felt that his own part was hidden behind two famous names.",
+    "Gamow added the name of the famous physicist Hans Bethe to the paper as a joke. The three names would then sound like the first Greek letters: alpha, beta, gamma. Alpher, who had done most of the work, felt that his own part was hidden behind two famous names.",
     "The same sums predict a trace of a heavier kind of hydrogen called deuterium, about 1 atom in 40,000. Astronomers find close to that amount in old gas clouds."
    ],
    "perspectives": [],
@@ -240,7 +240,7 @@
    "term": "Hydrogen in your body",
    "concept": "Most of the atoms in your body are hydrogen, left from the first minutes.",
    "status": "defined",
-   "definition": "The nuclei of nearly all the hydrogen atoms that exist were already there in the first minutes after the Big Bang, left over when the helium was made. Hydrogen makes up about six in every ten atoms of a human body.",
+   "definition": "The nuclei of nearly all the hydrogen atoms that exist were already there in the first minutes after the Big Bang. They were left over when the helium was made. Hydrogen makes up about six in every ten atoms of a human body.",
    "description": "Stars made the heavier atoms, but not the lightest one. That brings the story to you.\n\nWater is made of hydrogen and oxygen, and your body is more than half water. Count the atoms in a human body, and about 62 in every 100 are hydrogen. Hydrogen atoms are very light, so they make up only about a tenth of your weight.\n\nStars do not make hydrogen. They use it up. So the hydrogen in the water you drank this morning has nuclei that are 1,380 crore years old.\n\nThose nuclei have been in gas clouds, perhaps in stars, in oceans, in clouds and rain, and in other living beings before you. The other atoms in you are younger, and were made inside stars.",
    "examples": [
     "A tumbler of water holds more than 1 followed by 25 zeros of hydrogen atoms.",
@@ -274,7 +274,7 @@
    "definition": "The Steady State theory said that the universe expands for ever but always looks the same, because new matter is created very slowly in the gaps. It had no beginning and has no end.",
    "description": "So the far universe looks different. Not everyone expected that. In 1948 Fred Hoyle, Hermann Bondi and Thomas Gold proposed a different history: no history at all.\n\nPicture a river that always looks the same, though water keeps flowing on. Galaxies move apart, they said, but new hydrogen appears in the widening gaps and forms new galaxies.\n\nThe amount needed is tiny, about one atom in a cubic metre in a hundred crore years. The universe is then the same at all times and never had to begin.\n\nMany scientists preferred this. A beginning seemed to them to raise a question that science could never answer.\n\nThe theory made a bold, testable claim: the far universe must look like the near one. From the late 1950s the tests went against it.",
    "examples": [
-    "When the first age estimates made the universe younger than the Earth, the Steady State theory had no such trouble, since it gave the universe no age.",
+    "When the first age estimates made the universe younger than the Earth, the Steady State theory had no such trouble. It gave the universe no age.",
     "Jayant Narlikar, born in Kolhapur in 1938, worked with Hoyle in Cambridge and later founded an astronomy centre in Pune. He continued to argue for versions of the idea throughout his life."
    ],
    "perspectives": [
@@ -324,7 +324,7 @@
    "definition": "Inflation is the proposal that, in the first tiny fraction of a second, space doubled in size again and again, many dozens of times. It was put forward to explain three puzzles that the plain Big Bang theory leaves open.",
    "description": "Past the first moment, ideas begin. One of them tries to fix three puzzles in the plain theory.\n\nFirst, opposite sides of the sky have the same temperature to one part in a lakh. In the plain history they were never close enough to even out. Second, space is flat, which needs a very exact balance at the start. Third, something had to make the first ripples.\n\nAround 1980 Alexei Starobinsky in Russia, Alan Guth in the United States and Katsuhiko Sato in Japan each proposed an answer. A brief burst of enormous growth would have stretched one small, even patch to more than the size of all we see. It would have flattened space, and it would have blown tiny quantum jitters up into the ripples.",
    "examples": [
-    "In March 2014 a team with a telescope at the South Pole, called BICEP2, announced a twisting pattern in the old light that would have been strong evidence for inflation. Within a year, data from the Planck satellite showed that dust in our own galaxy could make the whole pattern. In 2015 a joint analysis with the Planck data found no clear sign of the twist from the beginning of time, so the claim was not confirmed.",
+    "In March 2014 a team with a telescope at the South Pole, called BICEP2, announced a twisting pattern in the old light. It would have been strong evidence for inflation. Within a year, data from the Planck satellite showed that dust in our own galaxy could make the whole pattern. In 2015 a joint analysis with the Planck data found no clear sign of the twist from the beginning of time. The claim was not confirmed.",
     "Inflation predicted that the ripples should be very slightly stronger on large scales than on small ones. That small tilt has been measured, and supporters count it as a success."
    ],
    "perspectives": [
@@ -432,7 +432,7 @@
    "definition": "Many traditions have accounts of how the world began, or of why it had no beginning. These are older than the science and are not evidence for or against it.",
    "description": "We began with a tumbler of milk and a count backwards. The question behind it is very old.\n\nA hymn in the tenth book of the Rig Veda, known as the Nasadiya Sukta, asks what there was before there was either being or non-being. It ends in doubt about whether anyone knows, even the highest overseer.\n\nThe Puranas describe a universe that is made and unmade in vast cycles. One day of Brahma, called a kalpa, lasts 432 crore years. Jain teachers held that the universe was never created and will never end.\n\nThe Buddha, asked whether the world is eternal, set the question aside. Aristotle in Greece also argued that the universe had no beginning.",
    "examples": [
-    "A poem in the Paripadal, an old Tamil collection, describes by the usual reading how sky, wind, fire, water and earth appeared one after another across long ages.",
+    "A poem in the Paripadal, an old Tamil collection, describes by the usual reading how sky, wind, fire, water and earth appeared. They came one after another across long ages.",
     "The kalpa of 432 crore years is close to the age of the Earth, about 460 crore years. Historians treat this as a coincidence. The figure comes from a system of calendar counting and not from any measurement.",
     "Lemaître at times called his starting state a 'cosmic egg'. Many cultures, including India's, have stories of a world egg."
    ],

@@ -55,151 +55,343 @@
 - **Wavelength**: The length of one wave of light, from one crest to the next. It sets the colour of visible light. *e.g.* Red light has a longer wavelength than blue light, and microwaves are longer still.
 
 ## Explanations
-### What the Big Bang theory says, in one paragraph · *defined*
-**Definition:** The Big Bang theory says that about 13.8 billion years ago, all of the universe that we can see was packed extremely closely and was extremely hot. Since then it has been expanding and cooling.
+### The Big Bang theory · *defined*
+**In short:** The universe has a history: it began hot and packed close, and has grown and cooled ever since.
 
-A billion is a hundred crore, so 13.8 billion years is 1,380 crore years. The theory is a history. It says the universe has not always looked the way it does now. Long ago there were no stars, no galaxies and no atoms. There was a very hot, very closely packed, almost perfectly smooth glow. Space expanded, and everything cooled. Atoms formed, then stars and galaxies, and much later the Sun, the Earth and living beings. The theory has passed many tests. It uses the words space, time and matter, and science has no final definition of any of them, only ways to measure them.
-- e.g. A galaxy is a huge family of stars. Far galaxies are moving apart today, which is the first clue that they were once closer.
+**Definition:** The Big Bang theory says that about 13.8 billion years ago, all of the universe that we can see was packed extremely closely. It was extremely hot. Since then it has been expanding and cooling.
+
+Think of the tumbler of milk. We can count backwards to when it was hot. Astronomers do the same with the whole universe.
+
+The theory is a history. Long ago there were no stars, no galaxies and no atoms. There was a very hot, very closely packed, almost perfectly smooth glow.
+
+A billion is a hundred crore, so 13.8 billion years is 1,380 crore years. Space expanded, and everything cooled. Atoms formed, then stars and galaxies, and much later the Sun, the Earth and living beings.
+
+The theory has passed many tests. It uses the words space, time and matter, and science has no final definition of any of them, only ways to measure them.
 - e.g. The theory describes how the early universe changed. It does not say what started it, as later cards explain.
-### It was not an explosion in space, and 'tiny' means the part we can see · *defined*
+### Not an explosion · *defined*
+**In short:** The Big Bang was space stretching everywhere. It was not a blast in one place.
+
 **Definition:** The Big Bang was not a blast at one point that threw matter out into empty space. It was the expansion of space everywhere at once. There was no centre and no outside.
 
-The name makes people picture a firecracker going off in a dark, empty room. That picture is wrong in three ways. There was no empty room for anything to fly into. There was no one spot where it happened: every place in the universe today was part of it. And it was not loud, because there was nobody outside to hear. When scientists say the universe was once tiny, they mean the part we can see today. All of that was once squeezed into a space smaller than a grain of sand. The whole universe may be endless. If so, it was endless then too, and just as closely packed everywhere.
+So the universe grew from a hot, packed start. Where did it go off? The answer surprises people.
+
+The name makes people picture a firecracker going off in a dark, empty room. That picture is wrong in three ways. There was no empty room for anything to fly into. There was no one spot where it happened: every place in the universe today was part of it. And it was not loud, because there was nobody outside to hear.
+
+When scientists say the universe was once tiny, they mean the part we can see today. All of that was once squeezed into a space smaller than a grain of sand.
+
+The whole universe may be endless. If so, it was endless then too, and just as closely packed everywhere.
 - e.g. The English astronomer Fred Hoyle made up the name 'Big Bang' in a radio talk in 1949. He thought the theory was wrong. He later said he meant the name as a vivid picture for radio listeners, and not as an insult. The name stuck.
 - e.g. Asking where the Big Bang happened is like asking where on a stretching rubber band the stretching happens. It happens all along the band.
-### Counting backwards: distance divided by speed gives the same time for every galaxy · *defined*
-**Definition:** If you divide a far galaxy's distance by the speed at which it is moving away, you get the time since it would have been right beside us at that speed. For every far galaxy the answer is close to 14 billion years.
+### Galaxies moving apart · *defined*
+**In short:** Far galaxies are moving away from us, and the farther one is, the faster it goes.
 
-A bus is 60 kilometres away and is moving off at 30 kilometres per hour. If it has kept that speed, it left you 2 hours ago, because 60 divided by 30 is 2. Astronomers do this sum for galaxies. A galaxy 10 crore light-years away is moving off at about 2,150 kilometres each second. A galaxy twice as far away moves off twice as fast. So the sum gives the same answer for both: about 14 billion years. Every far galaxy points back to the same time. The speed has not been perfectly steady, so the careful answer, which allows for the changes, is 13.8 billion years.
+**Definition:** Far galaxies are moving away from one another. The farther away a galaxy is, the faster it is moving away.
+
+The theory starts from something astronomers can see today. Picture dots on a balloon being blown up. Every dot moves away from every other dot, and the dots farthest apart separate fastest.
+
+Galaxies behave in the same way. A light-year is the distance light travels in one year, about 9.5 lakh crore kilometres. Galaxies are so far apart that we count the gaps in light-years.
+
+Now the numbers. A galaxy 10 crore light-years away is moving off at about 2,150 kilometres each second. A galaxy twice as far away moves off twice as fast.
+
+This steady link between distance and speed is how we measure the expansion. It is the clue that the galaxies were once closer, and the next card uses it.
+- e.g. A galaxy is a huge family of stars. Far galaxies are moving apart today, which is the first clue that they were once closer.
+### Age of the universe · *defined*
+**In short:** Divide distance by speed. Every far galaxy gives about 14 billion years.
+
+**Definition:** If you divide a far galaxy's distance by the speed at which it is moving away, you get the time since it was beside us. This assumes it kept that speed. For every far galaxy the answer is close to 14 billion years.
+
+Now use that clue to count backwards. A bus is 60 kilometres away and is moving off at 30 kilometres per hour. If it has kept that speed, it left you 2 hours ago, because 60 divided by 30 is 2.
+
+Astronomers do this sum for galaxies. The galaxy 10 crore light-years away, moving off at 2,150 kilometres each second, gives about 14 billion years.
+
+The galaxy twice as far away moves off twice as fast, so the sum gives the same answer. Every far galaxy points back to the same time.
+
+The speed has not been perfectly steady, so the careful answer, which allows for the changes, is 13.8 billion years.
 - e.g. In the 1930s the first measurements gave an age of only about 2 billion years. Rocks on Earth were already known to be older than that. The universe cannot be younger than a rock in it, so something was wrong.
-- e.g. The error was in the distances. In 1952 Walter Baade showed that the pulsing stars used as distance markers come in two kinds, and the galaxies were more than twice as far away as had been thought.
+- e.g. The error was in the distances. In 1952 Walter Baade showed that the pulsing stars used as distance markers come in two kinds. The galaxies were more than twice as far away as had been thought.
 - e.g. The oldest stars that have been measured are about 12 to 13.5 billion years old. None is clearly older than the universe.
-### A universe packed more closely must have been hotter · *defined*
+### Hot and packed close · *defined*
+**In short:** Squeezing makes things hotter, so the packed-close early universe was very hot.
+
 **Definition:** When a gas or a glow of light is squeezed into a smaller space, its temperature rises. When it expands, its temperature falls. So the early, closely packed universe was very hot.
 
-Pump up a cycle tyre and the pump gets hot, because you squeezed the air. Let air rush out of the tyre and it feels cool. The universe follows the same rule. Today the space between galaxies is very cold. Count backwards, and everything is closer together and hotter. When the part we can see was a thousand times smaller across, it was about a thousand times hotter. When the universe was one second old, its temperature was about 1,000 crore degrees. Nothing we know as ordinary matter could hold together in that heat. There were only the tiniest particles and light.
+Counting backwards gave us a universe packed close. What was it like then?
+
+Pump up a cycle tyre and the pump gets hot, because you squeezed the air. Let air rush out of the tyre and it feels cool. The universe follows the same rule.
+
+Today the space between galaxies is very cold. Count backwards, and everything is closer together and hotter. When the part we can see was a thousand times smaller across, it was about a thousand times hotter.
+
+When the universe was one second old, its temperature was about 1,000 crore degrees. Nothing we know as ordinary matter could hold together in that heat. There were only the tiniest particles and light.
 - e.g. At one second old: about 1,000 crore degrees.
 - e.g. At three minutes old: about 100 crore degrees, still far hotter than the centre of the Sun, which is about 1.5 crore degrees.
 - e.g. At about 3,80,000 years old: about 3,000 degrees, like the surface of a cool red star.
 - e.g. Today: about 2.7 degrees above absolute zero, the lowest temperature there can be. That is about minus 270 degrees Celsius.
-### The first three minutes made hydrogen and helium, in a ratio that can be predicted · *defined*
+### Hydrogen and helium · *defined*
+**In short:** In the first few minutes the heat made hydrogen and helium, about three parts to one.
+
 **Definition:** In the first few minutes, the universe was hot and closely packed enough to join the smallest particles into the centres of the two lightest atoms. The theory predicts about three parts hydrogen to one part helium by weight.
 
-Everything you can touch is made of atoms. At the centre of each atom is a nucleus, built from particles called protons and neutrons. Hydrogen, the lightest atom, has a single proton as its nucleus. Helium, the next, has two protons and two neutrons. For a few minutes the whole universe was as hot as the inside of a star, and protons and neutrons could stick together. Then expansion cooled it, and the joining stopped. In 1948 Ralph Alpher, a student in the United States, and his teacher George Gamow worked out what such a furnace would make. Later, more exact sums gave about three-quarters hydrogen and one-quarter helium, and almost nothing else.
-- e.g. Gamow added the name of the famous physicist Hans Bethe to the paper as a joke, so that the three names would sound like the first Greek letters: alpha, beta, gamma. Alpher, who had done most of the work, felt that his own part was hidden behind two famous names.
+At one second the universe was far too hot for atoms. What did the heat build as it cooled?
+
+Everything you can touch is made of atoms. At the centre of each atom is a nucleus, built from particles called protons and neutrons. Hydrogen, the lightest atom, has a single proton as its nucleus. Helium, the next, has two protons and two neutrons.
+
+For a few minutes the whole universe was as hot as the inside of a star, and protons and neutrons could stick together. Then expansion cooled it, and the joining stopped.
+
+In 1948 Ralph Alpher, a student in the United States, and his teacher George Gamow worked out what such a furnace would make. Later, more exact sums gave about three-quarters hydrogen and one-quarter helium, and almost nothing else.
+- e.g. Gamow added the name of the famous physicist Hans Bethe to the paper as a joke. The three names would then sound like the first Greek letters: alpha, beta, gamma. Alpher, who had done most of the work, felt that his own part was hidden behind two famous names.
 - e.g. The same sums predict a trace of a heavier kind of hydrogen called deuterium, about 1 atom in 40,000. Astronomers find close to that amount in old gas clouds.
-### Cecilia Payne found what the stars are made of, using Meghnad Saha's equation · *defined*
+### What stars contain · *defined*
+**In short:** Stars are almost all hydrogen and helium. Cecilia Payne found this in 1925.
+
 **Definition:** Stars are made almost entirely of hydrogen and helium. This is found by spreading a star's light into its colours and reading the dark lines in it.
 
-To test the prediction, someone had to find out what the universe is made of. Until 1925 astronomers believed that the Sun was made of much the same stuff as the Earth, mainly iron, silicon and oxygen. In 1920 Meghnad Saha, a young physicist from Bengal, worked out an equation that tells how hot gas changes the dark lines in a star's light. In 1925 Cecilia Payne, a student from England working at Harvard in the United States, used Saha's equation on the light of many stars. She found that stars are overwhelmingly hydrogen and helium. A senior astronomer, Henry Norris Russell, told her the result could not be true. She wrote in her thesis that it was probably not real.
+The prediction needed a test. Someone had to find out what the universe is really made of.
+
+Stars are far away, but their light carries a clue. Until 1925 astronomers believed that the Sun was made of much the same stuff as the Earth, mainly iron, silicon and oxygen.
+
+In 1920 Meghnad Saha, a young physicist from Bengal, worked out an equation that tells how hot gas changes the dark lines in a star's light.
+
+In 1925 Cecilia Payne, a student from England working at Harvard in the United States, used Saha's equation on the light of many stars. She found that stars are overwhelmingly hydrogen and helium. A senior astronomer, Henry Norris Russell, told her the result could not be true. She wrote in her thesis that it was probably not real.
 - e.g. Four years later Russell reached the same result by another method and published it. For a long time he was often given the credit.
 - e.g. In the oldest gas clouds, which stars have changed least, helium makes up about 24 to 25 parts in 100 by weight. The Big Bang sums predict almost exactly that.
 - e.g. Stars do make helium, but all the stars that have ever shone could have made only a small part of the helium that exists.
-### For 3,80,000 years the universe was a glowing fog, and then it cleared · *defined*
+### Looking back in time · *defined*
+**In short:** Light takes time to travel, so looking far away means looking long ago.
+
+**Definition:** Because light takes time to travel, we see distant parts of the universe as they were long ago.
+
+We have read a lot from starlight, so one more idea about light. Light is fast, but it is not instant.
+
+A light-year is the distance light travels in one year. A star 4.2 light-years away shows us the star as it was 4.2 years ago. A galaxy 10 crore light-years away shows us the galaxy as it was 10 crore years ago.
+
+So looking far is looking back in time. Look out far enough, and we see the universe when it was young. The next cards use this again and again.
+- e.g. A star 4.2 light-years away is seen as it was 4.2 years ago.
+- e.g. A galaxy 10 crore light-years away is seen as it was 10 crore years ago.
+### The glowing fog · *defined*
+**In short:** For 3,80,000 years light could not travel far. Then atoms formed and the fog cleared.
+
 **Definition:** In the hot early universe, light could not travel far, because it kept bumping into loose electrons. When the universe cooled to about 3,000 degrees, electrons joined nuclei to make atoms, and light could travel freely for the first time.
 
-An atom has a nucleus with still smaller particles called electrons around it. In great heat, electrons are knocked off and fly loose. Loose electrons scatter light in every direction, the way fog scatters a headlamp beam. So the young universe was bright all through, and nothing could be seen across it. We cannot see into the Sun for the same reason. After about 3,80,000 years the universe had cooled to about 3,000 degrees. Electrons could now stay with nuclei, and the first whole atoms formed. The fog cleared almost at once. The light that was there at that moment was set free, and it has been travelling ever since.
+The first stars came much later. First the universe had to become clear enough for light to travel.
+
+An atom has a nucleus with still smaller particles called electrons around it. In great heat, electrons are knocked off and fly loose. Loose electrons scatter light in every direction, the way fog scatters a headlamp beam.
+
+So the young universe was bright all through, and nothing could be seen across it. We cannot see into the Sun for the same reason.
+
+After about 3,80,000 years the universe had cooled to about 3,000 degrees. Electrons could now stay with nuclei, and the first whole atoms formed. The fog cleared almost at once. The light that was there at that moment was set free, and it has been travelling ever since.
 - e.g. On a foggy morning in Delhi you see a wall of white a few metres away. The fog has a 'surface' only because that is how far you can see into it.
 - e.g. When we look out far enough in any direction, we look back to the time of the fog. We see a glowing wall, and we cannot see beyond it with light.
-### That first light is still arriving: predicted in 1948, ignored, and found by accident in 1964 · *defined*
+### The oldest light · *defined*
+**In short:** That first light is still arriving from every direction, as faint microwaves.
+
 **Definition:** The cosmic microwave background is faint light left from the time the first atoms formed. It comes from every direction, and its waves have been stretched by expansion into microwaves, which our eyes cannot see.
 
-In 1948 Ralph Alpher and Robert Herman predicted that the first light should still fill all of space. Expansion would have stretched its waves and cooled it to about 5 degrees above absolute zero. Almost nobody followed this up. In 1964 Arno Penzias and Robert Wilson, testing a radio antenna in the United States, found a faint hiss that came equally from every part of the sky. They cleaned pigeon droppings out of the antenna, and the hiss stayed. A group at a nearby university, led by Robert Dicke, was just then building an instrument to search for the old light. One phone call told both groups what the hiss was.
+The fog cleared and set light free. Could any of that light still be around today?
+
+In 1948 Ralph Alpher and Robert Herman predicted that the first light should still fill all of space. Expansion would have stretched its waves and cooled it to about 5 degrees above absolute zero. Almost nobody followed this up.
+
+In 1964 Arno Penzias and Robert Wilson, testing a radio antenna in the United States, found a faint hiss. It came equally from every part of the sky. They cleaned pigeon droppings out of the antenna, and the hiss stayed.
+
+A group at a nearby university, led by Robert Dicke, was just then building an instrument to search for the old light. One phone call told both groups what the hiss was.
 - e.g. A space the size of a sugar cube, anywhere in the universe, holds about 400 of the smallest packets of this light, called photons. Many are passing through your hands now.
 - e.g. Penzias and Wilson received a Nobel Prize in 1978. Alpher and Herman, who had predicted the glow sixteen years before it was found, did not.
 - e.g. In 1941 the Canadian astronomer Andrew McKellar measured the temperature of molecules in the space between stars. It was about 2.3 degrees above absolute zero. Nobody, including McKellar, saw what it meant.
-### The old light has exactly the glow of a hot body, with ripples of one part in a lakh · *defined*
-**Definition:** The cosmic microwave background has the same mix of wavelengths as the glow of a perfectly even hot body at 2.725 degrees above absolute zero. Its temperature differs from place to place by only about one part in 1,00,000.
+### A perfect glow · *defined*
+**In short:** The old light matches the glow of a hot, even body at 2.725 degrees above absolute zero.
 
-A hot piece of iron glows with a particular mix of colours that depends only on its temperature. If the old light really came from a hot, even fog, it should have exactly that kind of mix. In 1989 a satellite called COBE was launched to check. John Mather showed the first results to a hall of astronomers in January 1990. The measured points lay so exactly on the predicted curve that the audience stood up and clapped. In 1992 the same satellite found something else. The glow is not perfectly even. Some patches are hotter than others by about one part in a lakh.
+**Definition:** The cosmic microwave background has the same mix of wavelengths as the glow of a perfectly even hot body at 2.725 degrees above absolute zero.
+
+The old light was found. Is it exactly the light the theory expects?
+
+A hot piece of iron glows with a particular mix of colours that depends only on its temperature. If the old light really came from a hot, even fog, it should have exactly that kind of mix.
+
+In 1989 a satellite called COBE was launched to check. John Mather showed the first results to a hall of astronomers in January 1990. The measured points lay so exactly on the predicted curve that the audience stood up and clapped.
+- e.g. John Mather and George Smoot received a Nobel Prize in 2006 for this measurement of the glow and for the ripples found next.
+### Ripples in the glow · *defined*
+**In short:** The old light has tiny patches, one part in a lakh hotter or colder. Galaxies grew from them.
+
+**Definition:** The temperature of the old light differs from place to place by only about one part in 1,00,000. The slightly thicker patches were the seeds of galaxies.
+
+The glow matched the sums. In 1992 the same satellite found something else: the glow is not perfectly even.
+
+On the sky map, some patches are a little hotter and some a little colder. The differences are tiny.
+
+A thicker patch has slightly stronger gravity, so it pulls in more gas. These patches are where galaxies began, as the examples below show.
 - e.g. One part in a lakh is like a difference of one millimetre in the height of a 100-metre hill.
 - e.g. Those slightly thicker patches had slightly stronger gravity. Over crores of years they pulled in more and more gas and became galaxies and clusters of galaxies. Without the ripples there would be no stars and no us.
-- e.g. John Mather and George Smoot received a Nobel Prize in 2006 for these two measurements.
-### The early universe rang with sound, and the pattern of that sound is printed on the sky · *defined*
+### The early sound · *defined*
+**In short:** The hot fog rang with sound, and the pattern of that sound is printed on the sky.
+
 **Definition:** Before the first atoms formed, pressure waves, which are sound waves, travelled through the hot fog. When the fog cleared they stopped, leaving a pattern of a fixed size in the old light and in the spacing of galaxies.
 
-The Big Bang made no bang. But the hot fog of the first 3,80,000 years did carry sound. Wherever the fog was a little thicker, gravity pulled more in, pressure pushed it back out, and a wave spread away, like a ripple from a stone dropped in a pond. When the atoms formed, the waves froze where they were. Each had travelled about the same distance. That distance shows in the old light as patches about one degree across, twice the width of the full Moon. It shows again in today's universe. Galaxies are slightly more likely to be about 49 crore light-years apart than a little nearer or farther.
+Those patches were not still. Sound waves moved through them.
+
+The Big Bang made no bang. But the hot fog of the first 3,80,000 years did carry sound. Wherever the fog was a little thicker, gravity pulled more in and pressure pushed it back out. A wave then spread away, like a ripple from a stone dropped in a pond.
+
+When the atoms formed, the waves froze where they were. Each had travelled about the same distance. That distance shows in the old light as patches about one degree across, twice the width of the full Moon.
+
+It shows again in today's universe. Galaxies are slightly more likely to be about 49 crore light-years apart than a little nearer or farther.
 - e.g. The spacing in the galaxies was found in 2005 by two large surveys that mapped many thousands of galaxies.
 - e.g. Astronomers now use this fixed length as a ruler laid across the sky. By seeing how big it looks at different distances, they measure how the expansion has gone on through time.
 - e.g. The notes of this sound were far too low for any ear: about fifty octaves below the keys of a harmonium, by one estimate.
-### From the first atoms to the Earth: what happened in the 1,380 crore years · *defined*
+### Stars, galaxies and Earth · *defined*
+**In short:** Gravity gathered gas into stars and galaxies. Stars made the heavier atoms.
+
 **Definition:** After the first atoms formed, gravity slowly gathered gas into the first stars and galaxies. Stars made the heavier atoms. The Sun and the Earth formed about 460 crore years ago, when the universe was about 920 crore years old.
 
-After the fog cleared, the universe was dark. There was only thin hydrogen and helium gas, slowly gathering where the ripples had been. After perhaps 10 to 20 crore years, the first clouds grew dense and hot enough to light up as stars. Inside stars, hydrogen and helium are joined into heavier atoms: carbon, oxygen, iron. When large stars die, they scatter these atoms into space, and later stars and planets form from the enriched gas. The Sun is such a later star. So the calcium in your teeth was made in a star, and the Big Bang came 920 crore years before the Earth did.
+The fog had cleared, and the ripples were in place. What happened next?
+
+The universe was dark. There was only thin hydrogen and helium gas, slowly gathering where the ripples had been. After perhaps 10 to 20 crore years, the first clouds grew dense and hot enough to light up as stars.
+
+Inside stars, hydrogen and helium are joined into heavier atoms: carbon, oxygen, iron. When large stars die, they scatter these atoms into space, and later stars and planets form from the enriched gas.
+
+The Sun is such a later star. So the calcium in your teeth was made in a star, and the Big Bang came 920 crore years before the Earth did.
 - e.g. In 2024 the James Webb Space Telescope confirmed a galaxy whose light left when the universe was less than 30 crore years old.
 - e.g. Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle showed in 1957 how stars make the heavier atoms.
 - e.g. The oldest clear signs of life on Earth are about 350 crore years old.
-### Most of the atoms in your body are hydrogen from the first minutes of the universe · *defined*
-**Definition:** The nuclei of nearly all the hydrogen atoms that exist were already there in the first minutes after the Big Bang, left over when the helium was made. Hydrogen makes up about six in every ten atoms of a human body.
+### Hydrogen in your body · *defined*
+**In short:** Most of the atoms in your body are hydrogen, left from the first minutes.
 
-Water is made of hydrogen and oxygen, and your body is more than half water. Count the atoms in a human body, and about 62 in every 100 are hydrogen. Hydrogen atoms are very light, so they make up only about a tenth of your weight. Stars do not make hydrogen. They use it up. So the hydrogen in the water you drank this morning has nuclei that are 1,380 crore years old. Those nuclei have been in gas clouds, perhaps in stars, in oceans, in clouds and rain, and in other living beings before you. The other atoms in you are younger, and were made inside stars.
+**Definition:** The nuclei of nearly all the hydrogen atoms that exist were already there in the first minutes after the Big Bang. They were left over when the helium was made. Hydrogen makes up about six in every ten atoms of a human body.
+
+Stars made the heavier atoms, but not the lightest one. That brings the story to you.
+
+Water is made of hydrogen and oxygen, and your body is more than half water. Count the atoms in a human body, and about 62 in every 100 are hydrogen. Hydrogen atoms are very light, so they make up only about a tenth of your weight.
+
+Stars do not make hydrogen. They use it up. So the hydrogen in the water you drank this morning has nuclei that are 1,380 crore years old.
+
+Those nuclei have been in gas clouds, perhaps in stars, in oceans, in clouds and rain, and in other living beings before you. The other atoms in you are younger, and were made inside stars.
 - e.g. A tumbler of water holds more than 1 followed by 25 zeros of hydrogen atoms.
 - e.g. A banana plant, a crow and a child are alike in this. In each of them, most of the atoms are hydrogen from the same first minutes.
-### Looking far is looking back, and the far universe looks younger: the observation that tested the rival theory · *defined*
-**Definition:** Because light takes time to travel, we see distant parts of the universe as they were long ago. Observations show that the universe long ago was different from the universe now.
+### A changing universe · *defined*
+**In short:** The far universe, seen long ago, looks different from the near one. So the universe has changed.
 
-If the universe has a history, the far universe, seen as it was long ago, should look different from the near universe. If the universe has always been the same, far and near should look alike. This was a clean test. From the late 1950s into the early 1960s Martin Ryle's group in England counted faint radio sources and found too many far ones. From 1970, Govind Swarup's team used the Ooty Radio Telescope in the Nilgiris, which they had designed and built in India. They measured the sizes of hundreds of faint radio sources as the Moon passed in front of them. Vijay Kapahi's analysis in 1975 pointed the same way: the universe has changed with time.
+**Definition:** Distant parts of the universe are seen as they were long ago, and observations show that the universe long ago was different from the universe now.
+
+We saw that looking far is looking back. Now use that idea as a test.
+
+If the universe has a history, the far universe, seen as it was long ago, should look different from the near universe. If it has always been the same, far and near should look alike.
+
+This was a clean test. From the late 1950s into the early 1960s Martin Ryle's group in England counted faint radio sources and found too many far ones.
+
+From 1970, Govind Swarup's team used the Ooty Radio Telescope in the Nilgiris, which they had designed and built in India. They measured the sizes of hundreds of faint radio sources as the Moon passed in front of them. Vijay Kapahi's analysis in 1975 pointed the same way: the universe has changed with time.
 - e.g. Quasars are extremely bright centres of young galaxies. They were found in 1963, and they are far more common at great distances, which means long ago, than nearby.
 - e.g. The James Webb telescope shows that the earliest galaxies were small, lumpy and poor in heavy atoms, as young galaxies should be.
 - e.g. The Ooty telescope is 530 metres long and lies along a hill slope chosen so that the telescope is in line with the Earth's axis.
-### The rival: a Steady State universe with no beginning · *debated*
+### The Steady State rival · *debated*
+**In short:** A rival theory said the universe never began and always looks the same.
+
 **Definition:** The Steady State theory said that the universe expands for ever but always looks the same, because new matter is created very slowly in the gaps. It had no beginning and has no end.
 
-In 1948 Fred Hoyle, Hermann Bondi and Thomas Gold proposed a different history: no history at all. Galaxies move apart, they said, but new hydrogen appears in the widening gaps and forms new galaxies. The amount needed is tiny, about one atom in a cubic metre in a hundred crore years. The universe is then the same at all times and never had to begin. Many scientists preferred this. A beginning seemed to them to raise a question that science could never answer. The theory made a bold, testable claim: the far universe must look like the near one. From the late 1950s the tests went against it.
-- e.g. When the first age estimates made the universe younger than the Earth, the Steady State theory had no such trouble, since it gave the universe no age.
+So the far universe looks different. Not everyone expected that. In 1948 Fred Hoyle, Hermann Bondi and Thomas Gold proposed a different history: no history at all.
+
+Picture a river that always looks the same, though water keeps flowing on. Galaxies move apart, they said, but new hydrogen appears in the widening gaps and forms new galaxies.
+
+The amount needed is tiny, about one atom in a cubic metre in a hundred crore years. The universe is then the same at all times and never had to begin.
+
+Many scientists preferred this. A beginning seemed to them to raise a question that science could never answer.
+
+The theory made a bold, testable claim: the far universe must look like the near one. From the late 1950s the tests went against it.
+- e.g. When the first age estimates made the universe younger than the Earth, the Steady State theory had no such trouble. It gave the universe no age.
 - e.g. Jayant Narlikar, born in Kolhapur in 1938, worked with Hoyle in Cambridge and later founded an astronomy centre in Pune. He continued to argue for versions of the idea throughout his life.
 - **Fred Hoyle, Hermann Bondi and Thomas Gold, in 1948:** The laws of nature should be the same at all times, so the universe should look the same at all times. Steady creation of a little matter is no stranger than creating all of it at once in a first instant.
 - **Most astronomers after the discoveries of 1955 to 1965:** The far universe has more radio sources and more quasars than the near universe, so it has changed. The old light, with its exact hot-body glow, is what a hot early universe would leave. The Steady State theory had not predicted it.
 - **Fred Hoyle, Geoffrey Burbidge and Jayant Narlikar, in 1993, with their Quasi-Steady State theory:** The universe has no beginning but swells and shrinks in long cycles, with matter created in many small bursts. The background glow is old starlight, evened out by fine metal dust in space. Most astronomers judge that this cannot give so exact a glow, but its authors kept the question open.
-### What the theory does not say: the very first moment is beyond its reach · *idea*
+### The first moment · *idea*
+**In short:** The theory cannot reach the very first instant. Its sums stop working there.
+
 **Definition:** The Big Bang theory describes how the hot early universe expanded and cooled. It does not describe a first instant. Counted backwards far enough, the equations give endless temperature and density, which is called a singularity and means the equations have stopped working.
 
-Count backwards, and the universe gets hotter and more closely packed without limit. At the last step the sums give numbers that are endless, and endless numbers are a sign that a theory has been pushed past where it works. In 1955 Amal Kumar Raychaudhuri, a college teacher in Kolkata, found an equation showing how gravity forces matter to rush together. Roger Penrose in 1965, and then Stephen Hawking, used it to prove that Einstein's theory of gravity must break down in this way. So the well-tested history starts a tiny fraction of a second after the count reaches zero. Before that, physics has ideas and no knowledge.
+Both theories leave one question: what about the very first moment? Here the Big Bang theory is honest about its limit.
+
+Count backwards, and the universe gets hotter and more closely packed without limit. At the last step the sums give numbers that are endless. Endless numbers are a sign that a theory has been pushed past where it works.
+
+In 1955 Amal Kumar Raychaudhuri, a college teacher in Kolkata, found an equation showing how gravity forces matter to rush together. Roger Penrose in 1965, and then Stephen Hawking, used it to prove that Einstein's theory of gravity must break down in this way.
+
+So the well-tested history starts a tiny fraction of a second after the count reaches zero. Before that, physics has ideas and no knowledge.
 - e.g. Particle machines on Earth have tested the physics of matter as hot as the universe was at about a millionth of a millionth of a second. The history from there on rests on tested physics.
 - e.g. Georges Lemaître, who first proposed a beginning in 1931, was a Catholic priest as well as a physicist. By most accounts he was unhappy when the Pope spoke of the theory as support for the Church's teaching on creation. He said that science and faith should not be mixed in that way.
 - **Stephen Hawking and Roger Penrose, in the 1960s:** If Einstein's theory is right all the way back, then time itself has a starting edge. Asking what came before is then like asking what is north of the North Pole.
 - **Physicists working on quantum gravity, such as Abhay Ashtekar:** Einstein's theory is not right all the way back, because it leaves out quantum physics, the rules of very small things. A fuller theory may remove the singularity and show what was there in its place. Hawking himself came to agree that quantum physics must change the picture.
-### Inflation: a proposed burst of very fast growth, and why some of its founders now doubt it · *idea*
+### Inflation · *idea*
+**In short:** A proposed burst of very fast growth at the start, now doubted by some of its founders.
+
 **Definition:** Inflation is the proposal that, in the first tiny fraction of a second, space doubled in size again and again, many dozens of times. It was put forward to explain three puzzles that the plain Big Bang theory leaves open.
 
-The plain theory has three puzzles. Opposite sides of the sky have the same temperature to one part in a lakh, yet in the plain history they were never close enough to even out. Space is flat, which needs a very exact balance at the start. And something had to make the first ripples. Around 1980 Alexei Starobinsky in Russia, Alan Guth in the United States and Katsuhiko Sato in Japan each proposed an answer. A brief burst of enormous growth would have stretched one small, even patch to more than the size of all we see. It would have flattened space, and it would have blown tiny quantum jitters up into the ripples.
-- e.g. In March 2014 a team with a telescope at the South Pole, called BICEP2, announced a twisting pattern in the old light that would have been strong evidence for inflation. Within a year, data from the Planck satellite showed that dust in our own galaxy could make the whole pattern. In 2015 a joint analysis with the Planck data found no clear sign of the twist from the beginning of time, so the claim was not confirmed.
+Past the first moment, ideas begin. One of them tries to fix three puzzles in the plain theory.
+
+First, opposite sides of the sky have the same temperature to one part in a lakh. In the plain history they were never close enough to even out. Second, space is flat, which needs a very exact balance at the start. Third, something had to make the first ripples.
+
+Around 1980 Alexei Starobinsky in Russia, Alan Guth in the United States and Katsuhiko Sato in Japan each proposed an answer. A brief burst of enormous growth would have stretched one small, even patch to more than the size of all we see. It would have flattened space, and it would have blown tiny quantum jitters up into the ripples.
+- e.g. In March 2014 a team with a telescope at the South Pole, called BICEP2, announced a twisting pattern in the old light. It would have been strong evidence for inflation. Within a year, data from the Planck satellite showed that dust in our own galaxy could make the whole pattern. In 2015 a joint analysis with the Planck data found no clear sign of the twist from the beginning of time. The claim was not confirmed.
 - e.g. Inflation predicted that the ripples should be very slightly stronger on large scales than on small ones. That small tilt has been measured, and supporters count it as a success.
 - **Alan Guth, Andrei Linde and most cosmologists:** One idea solves three puzzles and correctly predicted the pattern of the ripples. It is the best account we have of the earliest time, though what drove the growth is not known.
 - **Paul Steinhardt, who helped to build the theory, with Anna Ijjas and Abraham Loeb, in 2013 and 2017:** Inflation can be adjusted to fit almost any result, so it does not really risk being wrong. Once started it seems never to stop everywhere, and leads to endless other universes that we can never check. A theory that predicts everything predicts nothing.
 - **Roger Penrose:** To start inflation, the universe already needs to be in an extremely special, smooth state. So inflation does not explain the smoothness. It assumes it.
-### Was there a 'before'? Four rival pictures, none tested · *idea*
+### Was there a before? · *idea*
+**In short:** There are four rival ideas about what came before the Big Bang. None is tested.
+
 **Definition:** Physicists have proposed several different accounts of what, if anything, came before the hot early universe. None has been confirmed by observation.
 
-Because the tested history does not reach the first instant, there is room for more than one picture of it. Some pictures say the universe is older than the Big Bang. In these, an earlier universe shrank, bounced, and began to expand, and our Big Bang was that bounce. Some say this has happened again and again. Others say time itself begins smoothly, with no first moment and no before. Others say our Big Bang was one of endlessly many, in a larger whole that we cannot see. These are serious, mathematical proposals. The job now is to find something each one predicts that a telescope could check.
+Inflation starts after the first moment. What came before it? The tested history does not reach so far, so there is room for more than one picture.
+
+Some pictures say the universe is older than the Big Bang. In these, an earlier universe shrank, bounced, and began to expand, and our Big Bang was that bounce. Some say this has happened again and again.
+
+Others say time itself begins smoothly, with no first moment and no before. Others say our Big Bang was one of endlessly many, in a larger whole that we cannot see.
+
+These are serious, mathematical proposals. The job now is to find something each one predicts that a telescope could check.
 - e.g. Each of the pictures agrees with everything in the earlier cards from the first second onwards. They differ only about what lies behind that.
 - e.g. Penrose and his co-workers have claimed to see faint rings in the old light left by an earlier age of the universe. Other teams who examined the same maps did not find them.
 - **Martin Bojowald in 2001, and Abhay Ashtekar, Tomasz Pawlowski and Parampreet Singh in 2006, using loop quantum gravity:** If space is made of tiny grains, it cannot be squeezed without limit. A shrinking universe reaches a greatest density and bounces. The Big Bang was a Big Bounce.
 - **Paul Steinhardt and Neil Turok in 2001 and 2002, and separately Roger Penrose:** The universe goes through cycle after cycle. In Steinhardt and Turok's version each cycle ends in a slow squeeze and a new bang. In Penrose's version the cold, empty far future of one age becomes the Big Bang of the next.
 - **James Hartle and Stephen Hawking, in 1983:** Near the start, time behaves like one more direction of space. The universe then has no edge and no first moment, as the Earth has no edge at the South Pole. There is no 'before'.
 - **Andrei Linde and Alexander Vilenkin, on eternal inflation:** Inflation never ends everywhere. It keeps producing new regions, each with its own Big Bang. Ours is one bubble among endlessly many.
-### Why is there any matter at all? The missing antimatter · *idea*
+### Matter and antimatter · *idea*
+**In short:** The early universe should have made equal matter and antimatter. Why is matter left over?
+
 **Definition:** Antimatter is made of particles that match ordinary particles but with opposite electric charge. When a particle meets its antiparticle, both vanish into light. The early universe should have made equal amounts of each.
 
-In laboratories, whenever energy turns into particles, matter and antimatter appear in equal amounts. When they meet, they destroy each other and leave only light. So the hot early universe should have made equal amounts, and all of it should have been destroyed. That would leave a universe of light and nothing else. Yet here are galaxies, the Earth and you, all made of matter. The amount of leftover light tells us what happened. For about every hundred crore particles of antimatter, there was one extra particle of matter. Everything solid is made of those leftovers. Nobody knows what tipped the balance.
+Here is another puzzle from the earliest time: why is anything left at all?
+
+In laboratories, whenever energy turns into particles, matter and antimatter appear in equal amounts. When they meet, they destroy each other and leave only light. So the hot early universe should have begun with equal amounts, and all of it should have been destroyed. That would leave a universe of light and nothing else.
+
+Yet here are galaxies, the Earth and you, all made of matter. The amount of leftover light tells us what happened. For about every hundred crore particles of antimatter, there was one extra particle of matter. Everything solid is made of those leftovers. Nobody knows what tipped the balance.
 - e.g. In 1967 the Russian physicist Andrei Sakharov listed three conditions that would let matter win. Some of the effects have been seen in experiments, but the differences measured so far are far too weak to explain what we see.
 - e.g. A banana gives off a particle of antimatter about once every hour or so, from a natural form of potassium. That particle meets an electron and vanishes at once.
 - **Most particle physicists:** Some undiscovered difference in the way matter and antimatter behave tipped the balance in the first fraction of a second. Experiments on particles called neutrinos are searching for it.
 - **A few physicists, such as Latham Boyle, Kieran Finn and Neil Turok, in 2018:** There may be a mirror universe of antimatter running backwards in time from the Big Bang, so that the total is balanced after all. This is a new idea and has few supporters yet.
-### Measurements that do not fit yet · *debated*
+### Facts that do not fit · *debated*
+**In short:** Four recent measurements do not fit the standard picture yet. Scientists are still checking.
+
 **Definition:** Several recent measurements disagree with predictions made from the standard picture of the universe. Scientists are still working out whether the measurements or the picture must change.
 
-A healthy theory is one that people keep trying to break. Four results are being argued over now. First, the expansion rate measured from nearby galaxies is about 73 in astronomers' units, while the rate predicted from the old light is about 67. Second, the Big Bang sums predict about three times more lithium, the third lightest atom, than is found in old stars. Third, the James Webb telescope has found galaxies that look too bright and too well grown for their young age. Fourth, a large survey reported in 2024 and 2025 that the unknown thing driving the expansion faster may be weakening.
+A healthy theory is one that people keep trying to break. Four results are being argued over now.
+
+First, the expansion rate measured from nearby galaxies is about 73 in astronomers' units, while the rate predicted from the old light is about 67.
+
+Second, the Big Bang sums predict about three times more lithium, the third lightest atom, than is found in old stars.
+
+Third, the James Webb telescope has found galaxies that look too bright and too well grown for their young age.
+
+Fourth, a large survey reported in 2024 and 2025 that the unknown thing driving the expansion faster may be weakening.
 - e.g. None of these four results questions that the universe was once hot and closely packed. They question the details: what the universe contains and how fast things happened.
 - e.g. Newspapers sometimes report such results under headings like 'the Big Bang never happened'. The scientists who made the measurements do not say so.
 - **Adam Riess and his team, who measure the expansion from nearby galaxies:** The gap between 73 and 67 has survived more than ten years of checking with different telescopes. It is real, and it means the standard picture is missing something.
 - **Wendy Freedman and her team, who use other kinds of stars as distance markers:** Her measurements give a value near 70, which is closer to the prediction. Small errors in measuring distances may explain some or all of the gap. It is too early to call for new physics.
 - **Astronomers studying the early galaxies seen by the James Webb telescope:** The first stars may have formed faster, or shone more brightly, than models assumed. That would change our account of how galaxies grow. It would not change the age of the universe.
-### People asked about the origin of the world long before telescopes, and gave very different answers · *idea*
+### Old accounts of origins · *idea*
+**In short:** People asked about the origin of the world long before telescopes, and answered in many ways.
+
 **Definition:** Many traditions have accounts of how the world began, or of why it had no beginning. These are older than the science and are not evidence for or against it.
 
-The question in this lesson is very old. A hymn in the tenth book of the Rig Veda, known as the Nasadiya Sukta, asks what there was before there was either being or non-being. It ends in doubt about whether anyone knows, even the highest overseer. The Puranas describe a universe that is made and unmade in vast cycles. One day of Brahma, called a kalpa, lasts 432 crore years. Jain teachers held that the universe was never created and will never end. The Buddha, asked whether the world is eternal, set the question aside. Aristotle in Greece also argued that the universe had no beginning.
-- e.g. A poem in the Paripadal, an old Tamil collection, describes by the usual reading how sky, wind, fire, water and earth appeared one after another across long ages.
+We began with a tumbler of milk and a count backwards. The question behind it is very old.
+
+A hymn in the tenth book of the Rig Veda, known as the Nasadiya Sukta, asks what there was before there was either being or non-being. It ends in doubt about whether anyone knows, even the highest overseer.
+
+The Puranas describe a universe that is made and unmade in vast cycles. One day of Brahma, called a kalpa, lasts 432 crore years. Jain teachers held that the universe was never created and will never end.
+
+The Buddha, asked whether the world is eternal, set the question aside. Aristotle in Greece also argued that the universe had no beginning.
+- e.g. A poem in the Paripadal, an old Tamil collection, describes by the usual reading how sky, wind, fire, water and earth appeared. They came one after another across long ages.
 - e.g. The kalpa of 432 crore years is close to the age of the Earth, about 460 crore years. Historians treat this as a coincidence. The figure comes from a system of calendar counting and not from any measurement.
 - e.g. Lemaître at times called his starting state a 'cosmic egg'. Many cultures, including India's, have stories of a world egg.
 - **The poet of the Nasadiya Sukta, in the Rig Veda:** The origin is doubtful even in principle. The gods came after the creation, so they cannot be witnesses. The hymn ends with a question and gives no answer.
