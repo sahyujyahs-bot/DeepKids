@@ -52,9 +52,9 @@
   },
   {
    "term": "Quantity",
-   "concept": "A quantity is something you can measure and give a number to.",
+   "concept": "A quantity is anything you can put a number on.",
    "status": "defined",
-   "definition": "A quantity is a thing about an object or an event that you can measure and give a number to, such as length, volume, mass, temperature or time.",
+   "definition": "A quantity is a thing you can measure and give a number to. Length, volume, mass, temperature and time are quantities.",
    "description": "Choosing equipment for measuring starts with knowing what you want to measure.\n\nLook at a bean plant, a tumbler of water and a pot on the stove. You can ask how tall the plant is, how much water is in the tumbler, and how hot the pot is. Each question has a number for an answer.\n\nSuch a measurable thing is called a quantity. Length is how long something is. Volume is how much space a liquid takes up. Mass is how much stuff is in a thing. Temperature is how hot or cold something is. Time is how long something lasts.\n\nEach quantity has its own tool, as the next card shows.",
    "examples": [
     "Temperature: how hot the water is."
@@ -200,7 +200,7 @@
    "concept": "Remove, swap, separate, protect: strongest first.",
    "status": "defined",
    "definition": "There are four ways to make a risk smaller. You can remove the hazard, swap it for a safer one, put a barrier or distance between it and people, or wear protection. The first ways work better than the last.",
-   "description": "Once a risk has a name, we can make it smaller. There are four kinds of plan, and they are not equally strong.\n\nThe strongest is to remove the hazard. If the test works with cold water, use cold water. Next is to swap. Use a plastic or steel tumbler in place of glass, and warm tap water in place of boiling water.\n\nThe third is to separate people from the hazard. Work on a tray in the middle of the table, and keep a baby in another room.\n\nThe weakest is protection that you wear, such as an apron or glasses. The hazard is still there and the protection can slip. Safety engineers call this order the hierarchy of controls.",
+   "description": "Once a risk has a name, we can make it smaller. There are four kinds of plan, and they are not equally strong.\n\nThe strongest is to remove the hazard. If the test works with cold water, use cold water. Next is to swap. Use a plastic or steel tumbler in place of glass, and warm tap water in place of boiling water.\n\nThe third is to separate people from the hazard. Work on a tray in the middle of the table, and keep a baby in another room.\n\nThe weakest is protection that you wear, such as an apron or glasses. The hazard stays, and the protection can fail. Safety engineers call this order the hierarchy of controls.",
    "examples": [
     "A torch in place of a candle removes the flame from a shadow test.",
     "A tray under the cups means a spill stays on the tray and not on the floor.",
@@ -280,7 +280,7 @@
    "concept": "Some hazards are known to a few and hidden from the people at risk.",
    "status": "defined",
    "definition": "A hazard can be known to some people and hidden from others. Then the harm falls on those who were not told.",
-   "description": "Some hazards are known, yet the people at risk are not told.\n\nIn the 1920s, young women in American factories painted watch dials with radium paint. They were told to point their brushes with their lips. Many fell terribly ill.\n\nThe company's scientists protected themselves with screens and tongs, while telling the painters that the paint was harmless.",
+   "description": "Some hazards are known, yet the people at risk are not told.\n\nIn the 1920s, young women in American factories painted watch dials with radium paint. They were told to point their brushes with their lips. Many fell terribly ill.\n\nThe company's own scientists kept screens and tongs between themselves and the paint. The painters were given no such care.",
    "examples": [
     "Five of the dial painters, led by Grace Fryer, took the company to court in 1927."
    ],

@@ -73,167 +73,394 @@
 - **Matter**: Whatever things are made of. Scientists have working meanings of matter that let them calculate, and no final answer to what matter finally is. *e.g.* A stone, water and air are all matter, and so are the cells of your body.
 
 ## Explanations
-### Practical work is finding out with your hands, and equipment is whatever helps you do it · *defined*
-**Definition:** Practical work is a test or an observation that you carry out yourself. Equipment is the set of things you use to carry it out.
+### Practical work · *defined*
+**In short:** Practical work is finding something out by doing it yourself.
 
-You can find some things out by thinking, and some by asking. Other things you can only find out by doing. Will a wet towel dry faster hung up or folded? You have to try it. That trying is practical work. The things you use are your equipment: a towel, a clothes line, a clock, a notebook. Equipment does not have to come from a laboratory. A steel tumbler is equipment when you measure with it. A window sill is equipment when you grow a seed there. What makes something equipment is the job you give it.
+**Definition:** Practical work is a test or an observation that you carry out yourself.
+
+This lesson is about finding things out with your own hands, so let us start with what that means.
+
+You can find some things out by thinking, and some by asking. Other things you can only find out by doing. Will a wet towel dry faster hung up or folded? Nobody can tell you for sure. You have to try it.
+
+That trying is practical work. Later cards show how to do it carefully and safely.
+- e.g. A cook testing if the dosa pan is hot enough by sprinkling water is doing practical work.
+### Equipment · *defined*
+**In short:** Equipment is anything that helps you do a test.
+
+**Definition:** Equipment is the set of things you use to carry out a test or an observation.
+
+Now that we know what practical work is, we can name what you use to do it.
+
+Think of the towel test. You need a towel, a clothes line, a clock and a notebook. These are your equipment.
+
+Equipment does not have to come from a laboratory. A steel tumbler is equipment when you measure with it. A window sill is equipment when you grow a seed there. What makes something equipment is the job you give it.
 - e.g. A kitchen weighing scale becomes science equipment when you weigh a sponge dry and then wet.
 - e.g. A phone becomes equipment three times over: a stopwatch, a torch and a camera.
-- e.g. A cook testing if the dosa pan is hot enough by sprinkling water is doing practical work.
-### Each measuring tool answers one kind of question · *defined*
+### Quantity · *defined*
+**In short:** A quantity is anything you can put a number on.
+
+**Definition:** A quantity is a thing you can measure and give a number to. Length, volume, mass, temperature and time are quantities.
+
+Choosing equipment for measuring starts with knowing what you want to measure.
+
+Look at a bean plant, a tumbler of water and a pot on the stove. You can ask how tall the plant is, how much water is in the tumbler, and how hot the pot is. Each question has a number for an answer.
+
+Such a measurable thing is called a quantity. Length is how long something is. Volume is how much space a liquid takes up. Mass is how much stuff is in a thing. Temperature is how hot or cold something is. Time is how long something lasts.
+
+Each quantity has its own tool, as the next card shows.
+- e.g. Temperature: how hot the water is.
+### Matching a tool to the quantity · *defined*
+**In short:** Each measuring tool measures one quantity, so first ask what you need to know.
+
 **Definition:** A measuring tool is built to measure one quantity. Choosing equipment starts with asking which quantity you need.
 
-A quantity is something you can measure and give a number to. Length is a quantity, and a ruler or a tape measures it. Volume is how much space a liquid takes up, and a measuring cup measures it. Mass is how much stuff is in a thing, and a weighing scale measures it. Temperature is how hot or cold something is, and a thermometer measures it. Time is measured with a clock or a stopwatch. So the first question when you choose equipment is 'What do I need to know?' Suppose you need to know how hot the water is. A ruler cannot help, however good the ruler is.
+Now that we can name a quantity, we can pick a tool for it.
+
+A ruler or a tape measures length. A measuring cup measures volume. A weighing scale measures mass. A thermometer measures temperature. A clock or a stopwatch measures time.
+
+So the first question when you choose equipment is 'What do I need to know?'
+
+Suppose you need to know how hot the water is. A ruler cannot help, however good the ruler is. You need the thermometer. The examples below match more questions to tools.
 - e.g. How tall is the bean plant today? Length, so a ruler, in centimetres.
 - e.g. How much water did the sponge soak up? Volume, so a measuring cup, in millilitres.
 - e.g. How heavy is one idli before and after steaming? Mass, so a kitchen scale, in grams.
 - e.g. How long does the ice take to melt? Time, so a clock, in minutes.
-### The tool must fit the size of the thing: look at the smallest mark · *defined*
+### Smallest mark · *defined*
+**In short:** Pick a tool whose smallest mark is much smaller than what you measure.
+
 **Definition:** The smallest mark on a tool is the smallest amount it can measure. Choose a tool whose smallest mark is much smaller than the amount you are measuring.
 
-Two tools can measure the same quantity and still not be equally good for your job. A one-litre kitchen jug often has a mark only every 100 millilitres. A medicine cup has a mark every 5 millilitres or less. If you need 10 millilitres of water, the jug cannot show it, and the medicine cup can. The same goes for time. A wall clock with no seconds hand cannot time a toy car that rolls for 3 seconds. A tool that is too fine is also a poor fit. Nobody measures a room 6 metres long with a 15 centimetre ruler, because laying it down 40 times adds 40 small mistakes.
+Two tools can measure the same quantity, so how do we choose between them? Look at the gap between the marks.
+
+Picture a one-litre kitchen jug. It often has a mark only every 100 millilitres. A medicine cup has a mark every 5 millilitres or less. You need 10 millilitres of water. The jug cannot show it, and the medicine cup can.
+
+The same goes for time. A wall clock with no seconds hand cannot time a toy car that rolls for 3 seconds.
+
+A tool that is too fine is also a poor fit. Nobody measures a room 6 metres long with a 15 centimetre ruler, because laying it down 40 times adds 40 small mistakes.
 - e.g. A school ruler has a mark every 1 millimetre. A tailor's tape has the same marks but bends round a tree trunk, so the tape fits that job.
 - e.g. A kitchen scale that shows whole grams cannot weigh one grain of rice. Weigh a hundred grains together, then divide the total by a hundred.
 - e.g. A phone stopwatch shows hundredths of a second, but your thumb takes about two tenths of a second to press. So the last digit means little when a person does the pressing.
-### Using a tool the right way: start at zero, read at eye level, keep it steady · *defined*
+### Using a tool well · *defined*
+**In short:** Start at zero, read at eye level, and keep the tool steady.
+
 **Definition:** A tool gives a true reading only when it is used the way it was made to be used.
 
-The right tool, used the wrong way, gives a wrong number. Three habits fix most mistakes. First, start at zero. On many rulers the zero mark is a little way in from the end, so line up the mark and not the edge. Press the zero button on a kitchen scale after you put the empty bowl on. Second, read at eye level. Put a measuring cup on a flat table and bring your eye down to the water line. Looked at from above, the water seems to stand at a different mark. Third, keep the tool steady and wait. A thermometer needs about a minute in the water before its number stops changing.
+Even the right tool gives a wrong number if it is used the wrong way. Three habits fix most mistakes.
+
+First, start at zero. On many rulers the zero mark is a little way in from the end, so line up the mark and not the edge. On a kitchen scale, press the zero button after you put the empty bowl on.
+
+Second, read at eye level. Put a measuring cup on a flat table and bring your eye down to the water line. From above, the water seems to stand at a different mark.
+
+Third, keep the tool steady and wait. A thermometer needs about a minute in the water before its number stops changing.
 - e.g. In a narrow clear tube, the surface of water curves up at the sides. Read the bottom of the curve.
 - e.g. Hold a thermometer by its top end. If you hold the tip, the thermometer measures your fingers.
 - e.g. Say 'three, two, one, go' so the hand that drops and the thumb that times start together.
 - **Sushruta Samhita, Sutrasthana, chapter 9, an Indian book of surgery whose oldest parts are more than 2,000 years old:** A student must practise each tool before using it on a person. The book tells the student to practise cuts on gourds, watermelons and cucumbers, and stitching on cloth and soft leather. It says that even a well-read student is unfit for the work without this practice.
 - **Sushruta Samhita, Sutrasthana, chapter 7:** The same book lists 101 blunt instruments. It then says that the hand is the most important instrument of all, because no other instrument can work without it.
-### Your senses are equipment too, and they compare more than they measure · *defined*
+### Senses as equipment · *defined*
+**In short:** Your senses compare. A tool measures against a fixed scale.
+
 **Definition:** Skin, eyes, ears, nose and tongue report how a thing differs from what they met just before. A measuring tool reports against a fixed scale.
 
-Try this with three bowls of water: one cold, one warm from the tap and one in between. Keep one hand in the cold bowl and the other in the warm bowl for one minute. Then put both hands into the middle bowl. The same water feels warm to one hand and cool to the other. Your skin was not wrong. Skin reports change, and each hand came from a different starting point. A thermometer put in the middle bowl gives one number, whichever bowl it came from. That is why scientists use tools for numbers. It is also why they still use their senses to notice that something is worth measuring.
+Tools are not the only equipment you have. Your own body is equipment too.
+
+Try this with three bowls of water: one cold, one warm from the tap and one in between. Keep one hand in the cold bowl and the other in the warm bowl for one minute. Then put both hands into the middle bowl.
+
+The same water feels warm to one hand and cool to the other. Your skin was not wrong. It reports change, and each hand came from a different starting point.
+
+A thermometer in the middle bowl gives one number, whichever bowl it came from. That is why scientists use tools for numbers. They still use their senses to notice that something is worth measuring.
 - e.g. A room feels dark when you walk in from the sun and bright when you wake at night, though the lamp is the same.
 - e.g. After a sweet laddu, a sweet orange tastes sour.
 - **John Locke, an English philosopher, in 'An Essay Concerning Human Understanding', book 2, chapter 8, in 1690:** He described this same test with two hands and one bowl. He concluded that warm and cold, as we feel them, are not in the water in the way that its amount is. They arise where the water meets the hand.
 - **Skilled craftspeople, such as tea tasters in Assam and the Nilgiris, and potters who judge a kiln by the colour of its flame:** With years of practice, senses become fine instruments. A trained taster can tell teas apart that no simple machine can. Their view is that a sense is a tool that must be trained and checked, like any other.
 - **Scientists who study other animals' senses:** Every being has their own equipment. A pit viper senses the warmth of a mouse from a distance. A bee sees ultraviolet marks on a flower, a kind of light that human eyes cannot see. No being's senses report the whole world.
-### A hazard is a thing that could hurt, and a risk is the chance that it will · *defined*
-**Definition:** A hazard is anything that could cause harm. A risk is how likely the harm is, together with how bad it would be.
+### Hazard · *defined*
+**In short:** A hazard is anything that could hurt someone.
 
-A kitchen knife is a hazard, because it is sharp. That is true when it lies in a closed drawer and when a running child carries it. But the risk is very different in the two cases. In the drawer the chance of a cut is tiny. In the running child's hand the chance is high, and the cut could be deep. So a hazard is about the thing. A risk is about the thing, the person, the place and what is being done. This is good news, because you often cannot change the hazard. Water for tea must be hot. You can nearly always change the risk.
+**Definition:** A hazard is anything that could cause harm.
+
+Now we turn to staying safe in practical work. Start with the things that could hurt.
+
+A kitchen knife is sharp, so it could cut you. Boiling water could scald. A glass jar could break. Each of these is a hazard. A knife is a hazard even when it lies in a closed drawer.
+
+You often cannot change a hazard. Water for tea must be hot. So a hazard alone does not tell us what to do.
+- e.g. A glass jar can break.
+- e.g. The Sun can harm eyes.
+### Risk · *defined*
+**In short:** A risk is the chance that a hazard will hurt, and how badly.
+
+**Definition:** A risk is how likely the harm is, together with how bad it would be.
+
+A hazard tells us what could hurt. Now ask how likely it is to hurt.
+
+Picture the same kitchen knife twice. In a closed drawer, the chance of a cut is tiny. In the hand of a running child, the chance is high, and the cut could be deep. The word for this is risk.
+
+So a hazard is about the thing. A risk is about the thing, the person, the place and what is being done.
+
+This is good news. You can nearly always change the risk, even when you cannot change the hazard.
 - e.g. Hazard: hot water. Low risk: half a tumbler of warm tap water on a tray. High risk: a full pot of boiling water at the table's edge.
 - e.g. Hazard: a glass jar can break. The risk rises on a tiled floor and falls on a mat.
 - e.g. Hazard: the Sun can harm eyes. The risk is high if you look at the Sun, and low if you watch its shadow.
-### Naming the risks before you start: what could hurt, whom, and how badly · *defined*
+### Risk assessment · *defined*
+**In short:** Before a test, list what could hurt, who, and how badly.
+
 **Definition:** A risk assessment is a short list you make before a test. It says what could cause harm, who could be harmed, and how likely and how bad the harm would be.
 
-Before a test, walk through it in your head from the first step to the cleaning up. At each step ask three questions. What here could hurt someone? Who could be hurt: me, a helper, a baby who crawls in, a pet, the plant? How likely is it, and how bad would it be? Write each answer in a line. Scientists call this list a risk assessment. Most home tests have the same few hazards. They are heat, sharp edges, glass, small things that could be swallowed, wall sockets, water on the floor, and the Sun in the eyes. Naming them takes two minutes. A risk that has a name is much easier to plan for.
+Now we can use these two words before a test.
+
+Walk through the test in your head, from the first step to the cleaning up. At each step ask three questions. What here could hurt someone? Who could be hurt: me, a helper, a baby who crawls in, a pet, the plant? How likely is it, and how bad would it be?
+
+Write each answer in a line. Scientists call this list a risk assessment.
+
+Most home tests have the same few hazards. They are heat, sharp edges, glass, small things that could be swallowed, wall sockets, water on the floor, and the Sun in the eyes. Naming them takes two minutes. A risk that has a name is much easier to plan for.
 - e.g. Test: dissolving sugar in warm water. Risks named: a scald from water that is too hot, a slip on spilled water, a broken glass.
 - e.g. Test: growing moong seeds. Risks named: a toddler swallowing seeds, mouldy seeds touched and then fingers in the mouth.
 - e.g. Test: making shadows. Risk named: looking straight at the Sun.
-### Making a risk smaller: remove, swap, separate, protect · *defined*
+### Making a risk smaller · *defined*
+**In short:** Remove, swap, separate, protect: strongest first.
+
 **Definition:** There are four ways to make a risk smaller. You can remove the hazard, swap it for a safer one, put a barrier or distance between it and people, or wear protection. The first ways work better than the last.
 
-Once a risk has a name, there are four kinds of plan, and they are not equally strong. The strongest is to remove the hazard. If the test works with cold water, use cold water. The next is to swap. Use a plastic or steel tumbler in place of glass, and warm tap water in place of boiling water. The third is to separate people from the hazard. Work on a tray in the middle of the table, and keep a baby in another room. The weakest is protection that you wear, such as an apron or glasses, because the hazard is still there and the protection can slip. Safety engineers call this order the hierarchy of controls.
+Once a risk has a name, we can make it smaller. There are four kinds of plan, and they are not equally strong.
+
+The strongest is to remove the hazard. If the test works with cold water, use cold water. Next is to swap. Use a plastic or steel tumbler in place of glass, and warm tap water in place of boiling water.
+
+The third is to separate people from the hazard. Work on a tray in the middle of the table, and keep a baby in another room.
+
+The weakest is protection that you wear, such as an apron or glasses. The hazard stays, and the protection can fail. Safety engineers call this order the hierarchy of controls.
 - e.g. A torch in place of a candle removes the flame from a shadow test.
 - e.g. A tray under the cups means a spill stays on the tray and not on the floor.
 - e.g. Tied-back hair and rolled-up sleeves keep loose things away from the work.
 - e.g. A grown-up pouring the warm water is separation too: the child is kept apart from the pouring.
-### Carrying out the work safely: the habits that matter while your hands are busy · *defined*
+### Working safely · *defined*
+**In short:** Follow the plan while you work, and stop if something unexpected happens.
+
 **Definition:** Working safely means keeping to the plan while you work, and stopping when something happens that the plan did not cover.
 
-A plan on paper protects nobody unless the hands follow it. A few habits do most of the work. Clear the table of everything the test does not need. Put each thing back in its own place after you use it. Never taste anything in a test unless the test is about taste and a grown-up has said the food is safe. To smell something, hold it away and wave a little air towards your nose. Wipe a spill at once. Wash your hands at the end. And the most important habit is this: if something happens that you did not expect, stop. Step back, tell someone, and think again before you carry on.
+A plan on paper protects nobody unless the hands follow it. A few habits do most of the work.
+
+Clear the table of everything the test does not need. Put each thing back in its own place after you use it. Wipe a spill at once. Wash your hands at the end.
+
+Never taste anything in a test unless the test is about taste and a grown-up has said the food is safe. To smell something, hold it away and wave a little air towards your nose.
+
+The most important habit is this: if something happens that you did not expect, stop. Step back, tell someone, and think again before you carry on.
 - e.g. The water from the tap comes out hotter than you planned. Stop, add cold water, and test the warmth with a thermometer or with a grown-up's hand before going on.
 - e.g. A cup cracks. Stop, leave the pieces, and fetch a grown-up with a broom.
 - e.g. At the end, pour sugar water down the sink and not into a bottle someone may drink from.
-### A checklist catches the slips that skill does not · *debated*
+### Checklist · *debated*
+**In short:** A short list, read and ticked as you go, catches slips that skill does not.
+
 **Definition:** A checklist is a short written list of steps that must not be missed, read out and ticked at the moment of doing.
 
-Experts forget simple steps, most of all when the work is familiar. In October 1935 a new and very large aeroplane, the Boeing Model 299, crashed on a test flight in Ohio in the United States. The pilots were among the best in the country. They had forgotten to release a lock on the controls. Pilots then wrote the steps down on a card and read them before every flight. Aeroplanes have used checklists ever since. In 2008 the World Health Organization made a 19-step checklist for operations. It was tried in eight hospitals in eight cities, one of them New Delhi. Deaths after operations fell from 15 in every 1,000 to 8 in every 1,000.
-- e.g. A test checklist for home: table clear, tray down, hair tied, grown-up near for the warm water, cloth ready, prediction written.
+A plan and good habits still leave one danger: forgetting a step. Experts forget simple steps, most of all when the work is familiar.
+
+In October 1935 a new and very large aeroplane, the Boeing Model 299, crashed on a test flight in Ohio in the United States. The pilots were among the best in the country. They had forgotten to release a lock on the controls.
+
+Pilots then wrote the steps on a card and read them before every flight. Aeroplanes have used checklists ever since.
+
+In 2008 the World Health Organization made a 19-step checklist for operations. It was tried in eight hospitals in eight cities, one of them New Delhi. Deaths after operations fell from 15 in every 1,000 to 8 in every 1,000.
+- e.g. A test checklist for home: table clear, tray down, hair tied, grown-up near for the warm water, cloth ready, what you expect written down.
 - e.g. A cook's habit of checking the gas knob before leaving the kitchen is a one-line checklist.
 - **Atul Gawande, a surgeon, and the World Health Organization team, in the New England Journal of Medicine in 2009:** Work today has too many steps for memory alone. A short list read aloud catches the missed step, and it also makes the team speak to each other before they start.
 - **David Urbach and colleagues, who studied 101 hospitals in Ontario, Canada, in 2014:** When hospitals across Ontario were required to use the checklist, deaths after operations hardly changed. Their view is that a list by itself does little. It works only when the people using it believe in it and really stop to read it.
 - **Some experienced surgeons and pilots, when checklists were first brought in:** A list treats a skilled person like a beginner, and ticking boxes can take the place of thinking. Attention, they said, is the real safety.
-### A hazard that nobody knows about cannot be put on the list · *defined*
+### Hazards nobody knows yet · *defined*
+**In short:** You can only list hazards that someone already knows.
+
 **Definition:** A risk assessment can cover only the hazards that are known at the time. New materials and new methods can carry hazards that are discovered later.
 
-Listing risks has a limit. You can name only what somebody already knows. Carl Wilhelm Scheele, a Swedish chemist, discovered several new substances in the 1770s. He smelled and tasted them, as chemists then did. He died in 1786 at the age of 43, and some historians think his chemicals shortened his life. Marie Curie carried tubes of glowing radium in her pocket. Her notebooks are still radioactive, and the national library of France keeps them in lead-lined boxes. In the 1920s, young women in American factories painted watch dials with radium paint. They were told to point their brushes with their lips. Many fell terribly ill. Five of them, led by Grace Fryer, took the company to court in 1927.
+A checklist and a risk assessment have a limit. You can name only what somebody already knows.
+
+Carl Wilhelm Scheele, a Swedish chemist, discovered several new substances in the 1770s. He smelled and tasted them, as chemists then did. He died in 1786 at the age of 43, and some historians think his chemicals shortened his life.
+
+Marie Curie carried tubes of glowing radium in her pocket. Her notebooks are still radioactive, and the national library of France keeps them in lead-lined boxes.
 - e.g. The rule 'never taste anything in a test' exists because of people like Scheele.
 - e.g. When scientists work with something new, they treat it as hazardous until tests show otherwise.
+- **Historians of science:** Curie and Scheele were not careless by the standards of their day. Nobody could have listed a hazard that had not been discovered. The lesson they draw is to stay watchful when a thing is new.
+### Hazards known but not shared · *defined*
+**In short:** Some hazards are known to a few and hidden from the people at risk.
+
+**Definition:** A hazard can be known to some people and hidden from others. Then the harm falls on those who were not told.
+
+Some hazards are known, yet the people at risk are not told.
+
+In the 1920s, young women in American factories painted watch dials with radium paint. They were told to point their brushes with their lips. Many fell terribly ill.
+
+The company's own scientists kept screens and tongs between themselves and the paint. The painters were given no such care.
+- e.g. Five of the dial painters, led by Grace Fryer, took the company to court in 1927.
 - **The dial painters, later called the Radium Girls, and the doctors who stood by them, such as Harrison Martland in 1925:** The company's scientists protected themselves with screens and tongs, while telling the painters that the paint was harmless. Their view is that risk is not only about knowledge. It is also about who is told, and who is listened to.
 - **Historians of science:** Curie and Scheele were not careless by the standards of their day. Nobody could have listed a hazard that had not been discovered. The lesson they draw is to stay watchful when a thing is new.
-### No test has zero risk, so people must decide how much is acceptable · *debated*
+### No zero risk · *debated*
+**In short:** No test is perfectly safe, so people decide how much risk is fine.
+
 **Definition:** Risk can be made small but never zero. How small is small enough is a choice people make, and they do not all choose alike.
 
-Even a test with a bowl of cold water has some risk, because someone can slip. Crossing the road to buy the sugar has more. So 'Is it safe?' is never a yes-or-no question. The real questions are how big the risk is, what we gain by doing the test, and who carries the risk. A test that teaches a lot may be worth a small risk. A test that teaches little is not worth a large one. People answer these questions differently, and that is a real disagreement, not a mistake by one side.
+We can make a risk small, but can we make it nothing?
+
+Even a test with a bowl of cold water has some risk, because someone can slip. Crossing the road to buy the sugar has more. So 'Is it safe?' is never a yes-or-no question.
+
+The real questions are how big the risk is, what we gain by doing the test, and who carries the risk. A test that teaches a lot may be worth a small risk. A test that teaches little is not worth a large one.
+
+People answer these questions differently, and that is a real disagreement, not a mistake by one side.
 - e.g. Cutting an apple to watch it brown needs a knife. Most families accept that risk with a grown-up cutting.
 - e.g. Boiling water for a test that works just as well with warm tap water is a risk with nothing gained.
 - **The Rio Declaration of the United Nations, Principle 15, in 1992:** Where serious harm to the environment is possible, do not wait for full proof before you act to prevent it. This idea is known as the precautionary principle. Suppose fish start dying in a river below a new factory. Waiting years for proof means years of harm, so the factory is asked to cut its waste now, while scientists study the river.
 - **Chauncey Starr, an American engineer, in the journal Science in 1969:** Every benefit carries some risk, so compare the two with numbers. He found that people accept much larger risks when they choose them freely, such as skiing, than when others impose them.
 - **People who carry the risk without getting the gain:** A sum of risk against benefit can look fine overall while one group gets the benefit and another gets the harm. They ask that the sum always says who is who.
-### The other beings in your test are at risk too · *defined*
+### Other living beings · *defined*
+**In short:** Count plants and animals in your test, and harm them as little as you can.
+
 **Definition:** A risk assessment counts every living being the test touches, not only people.
 
-Many tests at home use living beings. There may be a potted plant, sprouting seeds, ants on a wall, a snail from the balcony or the curd bacteria in a bowl. Each of them can be harmed by the test, so they go on the list. Ask what the test will do to them, and how to do less. Watch ants where they already walk, and do not shut them in a jar. If a test keeps a plant in the dark, keep the plant there for a few days at most. Then bring the plant back to the light. Put a snail back where you found them within the hour. Plants and animals feel, remember and decide. Some scientists call these automatic responses.
+So far we counted risks to people. Many tests at home also use other living beings.
+
+There may be a potted plant, sprouting seeds, ants on a wall, a snail from the balcony or the curd bacteria in a bowl. Each of them can be harmed by the test, so they go on the list.
+
+Ask what the test will do to them, and how to do less. Watch ants where they already walk, and do not shut them in a jar. If a test keeps a plant in the dark, keep the plant there for a few days at most. Then bring the plant back to the light. Put a snail back where you found them within the hour.
+
+Plants and animals feel, remember and decide. Some scientists call these automatic responses.
 - e.g. To learn what ants like to eat, place a grain of sugar and a grain of salt near their path and watch. No ant needs to be caught.
 - e.g. To test whether seeds need light to sprout, put ten seeds on a damp cloth. Keep some in light and some in a dark cupboard, and plant them all afterwards.
 - **William Russell and Rex Burch, British scientists, in 'The Principles of Humane Experimental Technique' in 1959:** They gave three rules for any test on animals. Replace the animal with something else where you can. Reduce the number of animals. Refine the method so that the animals suffer less. Laboratories across the world now follow these three rules.
 - **The Acharanga Sutra, book 1, lecture 4, lesson 1, one of the oldest Jain texts:** All breathing, existing, living beings should not be killed, treated with violence or tormented. Jain teaching counts plants, and the tiny beings in water and soil, among the living.
 - **Scientists who use animals in medical research:** Some knowledge that saves many lives, human and animal, cannot yet be gained without tests on animals. They accept the three rules and hold that stopping all such tests would cause more suffering than it prevents.
-### A prediction is what you expect to happen, with a reason taken from what you already know · *defined*
+### Prediction · *defined*
+**In short:** A prediction says what you expect to happen, and why.
+
 **Definition:** A prediction is a statement, made before a test, of what the result will be. A scientific prediction comes with a reason.
 
-A guess says what will happen. A prediction also says why you think so. 'The sugar will dissolve faster in warm water' is a guess. Here is a prediction. 'Sugar will dissolve faster in warm water, because I have seen it vanish fast in hot tea and slowly in cold lemon juice'. The reason matters for two things. It lets other people check your thinking. And when the result comes in, it tells you what to learn. If the result matches, the reason has passed one test. If the result does not match, something in the reason needs another look. Write the prediction down before the test, with a number if you can.
+Now we move from staying safe to what a test is for. Before a test, you can say what you expect.
+
+A guess says what will happen. A prediction also says why you think so. 'Sugar will dissolve faster in warm water' is a guess. 'Sugar will dissolve faster in warm water, because I have seen it vanish fast in hot tea and slowly in cold lemon juice' is a prediction.
+
+The reason lets other people check your thinking. When the result comes in, it tells you what to learn. If the result matches, the reason has passed one test. If not, the reason needs another look.
+
+Write the prediction down before the test, with a number if you can.
 - e.g. I predict the wet towel will dry in about 2 hours on the line, because yesterday a wet shirt took about that long.
 - e.g. I predict the bigger ice cube will take longer to melt, because there is more ice to warm up.
 - **The Nyaya Sutra of Gautama, book 1, chapter 1, sutra 5, with Vatsyayana's commentary of about the 5th century CE:** This Indian text on reasoning names three kinds of inference. The first goes from a cause to what will follow. The commentary's example is seeing dark clouds gather and inferring that rain will come. That is a prediction with a reason.
 - **The Charaka Samhita, Sutrasthana, chapter 11, an Indian book of medicine whose oldest parts are about 2,000 years old:** It lists four ways of knowing: trusted teaching, direct seeing, inference, and yukti. Yukti is reasoning that puts many causes together to say what will result. Its example is a crop, which comes from water, ploughing, seed and season together.
-### Predicting something new: reason from the nearest thing you know · *defined*
+### Predicting something new · *defined*
+**In short:** To predict something new, start from the nearest thing you know.
+
 **Definition:** To predict something unfamiliar, find a familiar case that is like it. Then ask what should stay the same and what should change.
 
-It is easy to predict what you have seen many times. The real power of science is predicting what nobody has seen. You do it by stepping from the known to the new. You know that sugar dissolves faster in warm water. Now someone hands you rock salt, which you have never tested. Rock salt is like sugar in one way: both dissolve in water. So you predict that warm water will speed rock salt up too. In 1871 the Russian chemist Dmitri Mendeleev did this with a metal nobody had found. He reasoned from the metals around its empty place in his table. He predicted that each cubic centimetre of it would weigh about 5.9 grams.
+It is easy to predict what you have seen many times. The real power of science is predicting what nobody has seen.
+
+You step from the known to the new. You know that sugar dissolves faster in warm water. Someone hands you rock salt, which you have never tested. Both dissolve in water. So you predict that warm water will speed rock salt up too.
+
+In 1871 the Russian chemist Dmitri Mendeleev did this with a metal nobody had found. He reasoned from the metals around its empty place in his table. He predicted that each cubic centimetre of it would weigh about 5.9 grams.
 - e.g. In 1875 the French chemist Paul-Émile Lecoq de Boisbaudran found the metal, now called gallium. He first measured 4.7 grams. Mendeleev wrote to him that the figure was too low, and that the sample must be impure. Measured again on a purer piece, it came to about 5.9.
 - e.g. You know a metal spoon in hot tea gets hot. Predict what a wooden spoon will do, and say what is the same and what is different.
 - e.g. You know a ball rolls farther on tile than on a mat. Predict what a ball will do on sand.
-### Judging a prediction: write it first, then find the difference from the result · *defined*
+### Judging a prediction · *defined*
+**In short:** Put the prediction beside the result and find the difference.
+
 **Definition:** The accuracy of a prediction is how close it came to the measured result. It is found by taking the difference between the two.
 
-After the test, put the prediction and the result side by side. Suppose you predicted 40 seconds and the sugar took 52. The difference is 12 seconds. Then compare the difference with the size of the result. Being 12 seconds off in 52 is a miss of nearly a quarter. Being 12 seconds off in 10 minutes would be a tiny miss. Say which way you missed as well: 'I predicted too short a time.' All of this works only if the prediction was written before the test. After people see a result, they honestly remember having expected it. Psychologists call this hindsight. A number written in ink does not change.
+After the test, we judge the prediction. Put it and the result side by side.
+
+Suppose you predicted 40 seconds and the sugar took 52. The difference is 12 seconds. Compare that with the size of the result. Being 12 seconds off in 52 is a miss of nearly a quarter. The same 12 seconds off in 10 minutes would be a tiny miss.
+
+Say which way you missed as well: 'I predicted too short a time.'
+
+This works only if the prediction was written before the test. After people see a result, they honestly remember having expected it. Psychologists call this hindsight. A number written in ink does not change.
 - e.g. Predicted: the towel dries in 2 hours. Result: 3 hours. Difference: 1 hour too short, which is one third of the result.
 - e.g. Predicted: the big cube lasts longer. Result: the big cube did last longer. The direction was right, though no number was predicted.
-### How close is close enough depends on the spread of your results and on what the answer is for · *defined*
-**Definition:** A prediction counts as accurate when its miss is no bigger than the natural spread of repeated results, or small enough for the purpose it serves.
+### Spread of results · *defined*
+**In short:** Repeat a test and the numbers differ a little. That difference is the spread.
 
-No test gives the same number twice. Do the sugar test three times and you may get 48, 52 and 56 seconds. The results spread over 8 seconds without anything being wrong. So a prediction of 50 seconds is as close as this test can judge. A prediction of 40 is outside the spread, and is a real miss. The purpose matters too. The India Meteorological Department predicts each year's monsoon rain as a percentage of the long-term average. It says that the forecast may be off by about 5 per cent either way. If it forecasts 60 centimetres of rain, the true rain may be anywhere from 57 to 63. A farmer can plan around that. An engineer cutting a part for a rocket engine cannot accept a miss of 5 per cent.
+**Definition:** The spread of results is how much repeated results of the same test differ from one another. A prediction counts as accurate when its miss is no bigger than the spread.
+
+A miss of 12 seconds sounds big, but is it? First we need to know how much the result changes by itself.
+
+No test gives the same number twice. Do the sugar test three times and you may get 48, 52 and 56 seconds. The results spread over 8 seconds without anything being wrong.
+
+So a prediction of 50 seconds is as close as this test can judge. A prediction of 40 is outside the spread, and is a real miss.
 - e.g. Three results: 48, 52, 56 seconds. Prediction 50: inside the spread, so accurate. Prediction 40: outside, so a miss.
+### Close enough for the job · *defined*
+**In short:** How small a miss must be depends on what the answer is for.
+
+**Definition:** A prediction also counts as accurate when its miss is small enough for the purpose it serves.
+
+The spread is one way to decide. The other is the job the answer must do.
+
+The India Meteorological Department predicts each year's monsoon rain as a percentage of the long-term average. It says that the forecast may be off by about 5 per cent either way. If it forecasts 60 centimetres of rain, the true rain may be anywhere from 57 to 63.
+
+A farmer can plan around that. An engineer cutting a part for a rocket engine cannot accept a miss of 5 per cent.
 - e.g. A recipe that says 'about a cup' accepts a large miss. A medicine dose does not.
 - e.g. A forecast of 'rain tomorrow afternoon' is close enough for carrying an umbrella, and not close enough for timing a kite festival to the minute.
-### A missed prediction asks three questions: was the reason wrong, the tool wrong, or the doing wrong? · *defined*
+### Why a prediction missed · *defined*
+**In short:** When a prediction misses, check the doing, the tool, then the reason.
+
 **Definition:** When a result misses a prediction, look in three places, in this order: how the test was done, the equipment, and the idea behind the prediction.
 
-Say you predicted 45 seconds, and the sugar took 90. A miss is information. But what does it tell you? There are three places to look. The doing: did you stir one cup and not the other? The tool: was the spoon heaped one time and level the next? The reason: is your idea about warm water wrong, or missing something? Check them in that order, because the first two are easier to fix.
+What if the miss is bigger than the spread? A miss is information. But what does it tell you?
+
+Say you predicted 45 seconds, and the sugar took 90. There are three places to look.
+
+The doing: did you stir one cup and not the other? The tool: was the spoon heaped one time and level the next? The reason: is your idea about warm water wrong, or missing something?
+
+Check them in that order, because the first two are easier to fix.
 - e.g. Your sugar took twice as long as predicted. You then notice that this spoonful had large crystals. The reason was missing something: crystal size matters too.
 - e.g. A plant you predicted would bend to the window grows straight. You check and find the curtain was closed all week. The doing was at fault.
 - **Pierre Duhem, a French physicist, in 1906:** No prediction tests one idea alone. It tests the idea together with the tools, the set-up and many smaller assumptions. A miss says that something in the whole bundle is wrong, and it cannot say which part.
-### A miss alone cannot say whether a hidden cause or a wrong rule is to blame: Neptune and Vulcan · *debated*
+### Hidden cause or wrong rule · *debated*
+**In short:** A miss alone cannot say whether something is hidden or the rule is wrong.
+
 **Definition:** When a prediction misses in a careful test, scientists may look for a hidden cause outside the idea, or change the idea itself. A miss alone does not say which.
 
-Scientists meet the same puzzle as your sugar test, and they do not always agree. By the 1840s the planet Uranus was not where the sums predicted. Astronomers kept Newton's law and blamed an unseen planet. Neptune was found in 1846, close to where they said. Later, Mercury also strayed from the sums, by about one hundredth of a degree each century. Astronomers again predicted an unseen planet, and named it Vulcan. Nobody ever found it. This time the law itself needed changing, and Albert Einstein changed it in 1915.
+Scientists meet the same puzzle as your sugar test, and they do not always agree.
+
+By the 1840s the planet Uranus was not where the sums predicted. Astronomers kept Newton's law and blamed an unseen planet. Neptune was found in 1846, close to where they said.
+
+Later, Mercury also strayed from the sums, by about one hundredth of a degree each century. Astronomers again predicted an unseen planet, and named it Vulcan. Nobody ever found it.
+
+This time the law itself needed changing, and Albert Einstein changed it in 1915.
 - e.g. Your cloth dried much slower than predicted. A hidden cause may be at work, such as a very humid day. Or your rule 'sun means quick' may be too simple, because shade and wind matter too.
 - e.g. A friend's sugar takes twice as long as yours. A hidden cause could be bigger crystals. Or you could ask whether warm water speeds up every kind of sugar equally.
 - **Karl Popper, a philosopher born in Vienna, in 1934:** A scientific idea must risk being wrong. When its prediction fails in a careful test, the honest thing is to give the idea up, and not to keep rescuing it with excuses.
 - **Imre Lakatos, a Hungarian philosopher, in 1970:** Scientists are right to protect a good idea for a while, as they did with Neptune. The test is what the protecting leads to. If it leads to new finds, carry on. If it leads only to more excuses, let go.
-### Can everything be predicted? Some things, only a short way ahead · *debated*
+### Limits of prediction · *debated*
+**In short:** Some things can be predicted far ahead, and some only a short way.
+
 **Definition:** Some systems, such as the weather, follow fixed laws and still cannot be predicted far ahead, because tiny differences at the start grow into large ones.
 
-If you knew enough, could you predict anything? In 1961 the American weather scientist Edward Lorenz ran a weather sum on his computer twice. The second time he typed one starting number as 0.506 in place of 0.506127. That is a difference of about one part in 4,000. After a short while the two forecasts had nothing in common. He had found that in weather, small differences do not stay small. We can never measure today's air perfectly, so a forecast gets worse with each day ahead. Today's forecasts are useful for about a week, and most weather scientists think two weeks is near the limit. An eclipse, though, can be predicted centuries ahead to the minute. So the reach of prediction depends on the thing being predicted.
+Can we predict anything if we try hard enough? Some things, yes. An eclipse can be predicted centuries ahead to the minute. Weather is different.
+
+In 1961 the American weather scientist Edward Lorenz ran a weather sum on his computer twice. The second time he typed one starting number as 0.506 in place of 0.506127. That is a difference of about one part in 4,000.
+
+After a short while the two forecasts had nothing in common. In weather, small differences do not stay small. We can never measure today's air perfectly, so a forecast gets worse with each day ahead.
+
+Today's forecasts are useful for about a week, and most weather scientists think two weeks is near the limit.
 - e.g. A dropped steel spoon: easy to predict where it lands. A dropped sheet of paper: nearly impossible.
 - e.g. Tomorrow's high tide at Chennai can be found in a table printed a year ago. Tomorrow's exact cloud shapes cannot.
 - **Pierre-Simon Laplace, a French mathematician, in 'A Philosophical Essay on Probabilities' in 1814:** Imagine a mind that knew the place and motion of every particle at one moment. For that mind nothing would be uncertain, and the future would be as plain as the past. On this view, what we cannot predict is only what we do not know well enough.
 - **Edward Lorenz, in 1963, and the scientists of chaos who followed:** The laws may be fixed, but perfect knowledge of the start is impossible. So for weather and many other things, long-range prediction is out of reach in practice, however good the computer.
 - **Most physicists, since the 1920s:** Some events seem to have no cause that fixes their moment. In a lump of radioactive material, physics can predict that half the atoms will break up in a certain time. No one can predict which atom will go next. A smaller group of physicists thinks hidden causes exist that we have not found.
-### Careful practical work is very old, and India's texts wrote down its rules · *defined*
+### Careful testing in India · *defined*
+**In short:** Careful testing is old, and India's texts wrote down its rules.
+
 **Definition:** Rules for testing things carefully, choosing instruments and learning from results were written in several ancient cultures, long before modern laboratories.
 
-It is easy to think that careful testing began in Europe a few hundred years ago. The written record says otherwise. The Charaka Samhita, in its Vimanasthana section, chapter 8, tells a physician to examine in an ordered way before acting. It says to judge a claim by reasoning and by what is seen. In Cairo, about 1021 CE, Ibn al-Haytham wrote in his Book of Optics that anyone who studies nature must test what earlier writers say. He added that you must suspect even your own judgement. In China, the Mozi, a book from about the 4th century BCE, gives three tests for any statement. One of them is to check it against what ordinary people's eyes and ears report. The tools have changed. The habits are the same ones this lesson teaches.
+We began with finding things out by doing. Is that a new idea? No.
+
+It is easy to think that careful testing began in Europe a few hundred years ago. The written record says otherwise.
+
+The Charaka Samhita, in its Vimanasthana section, chapter 8, tells a physician to examine in an ordered way before acting. It says to judge a claim by reasoning and by what is seen.
 - e.g. The Sushruta Samhita asks that a sharp instrument be so well made and sharpened that it can split a hair.
+### Careful testing elsewhere · *defined*
+**In short:** Other cultures also wrote down how to test carefully.
+
+**Definition:** Rules for testing things carefully, choosing instruments and learning from results were written in several ancient cultures, long before modern laboratories.
+
+Other cultures wrote down the same habits.
+
+In Cairo, about 1021 CE, Ibn al-Haytham wrote in his Book of Optics that anyone who studies nature must test what earlier writers say. He added that you must suspect even your own judgement.
+
+In China, the Mozi, a book from about the 4th century BCE, gives three tests for any statement. One of them is to check it against what ordinary people's eyes and ears report.
+
+The tools have changed. The habits are the same ones this lesson teaches.
 - e.g. A potter in Manamadurai, a weaver in Kanchipuram and a cook testing sugar syrup all use rules that were tested many times. These rules passed from hand to hand. Most were never written down.
 - **Historians who place the start of modern science in Europe in the 1600s:** What was new then, they say, was joining tests to mathematics and to instruments, and publishing results so that strangers could repeat them. Earlier work was careful but was not organised in this way.
 - **Historians such as Joseph Needham, who studied science in China, and Dharampal, who studied science and technology in 18th-century India:** Careful, tested knowledge was built in many places by many kinds of people, among them craftspeople, healers and farmers. Much of it was passed on by doing and was never credited, because it was not written in books.

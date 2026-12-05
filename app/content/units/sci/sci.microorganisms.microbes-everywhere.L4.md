@@ -65,33 +65,69 @@
 - **radiation**: Energy that travels through space or through matter, such as light and the rays from the Sun. *e.g.* Some microbes survive strong radiation that would harm most other living beings.
 
 ## Explanations
-### A microbe is a living being too small to see with the eye alone · *defined*
+### Microbe · *defined*
+**In short:** A microbe is a living being too small to see alone.
+
 **Definition:** A microbe, or microorganism, is a living being so small that a person needs a microscope to see one of them alone.
 
-Your eyes can make out a thing about one tenth of a millimetre wide, if the light is good. That is about the width of a thick hair. Anything much smaller looks like nothing at all. Yet most living beings on Earth are smaller than that. People call them microbes, from old Greek words meaning 'small life'. Notice what kind of word this is. 'Bird' names a family of relatives. 'Microbe' names a size, and the size is set by human eyes. So the word gathers up beings who are not close relatives at all. An eagle would need another word, because an eagle's eyes are sharper than ours.
+This lesson is about beings you cannot see, so first we need a word for them.
+
+Look at a thick hair. In good light your eyes can just make out a thing that wide, about one tenth of a millimetre. Anything much smaller looks like nothing at all.
+
+Yet most living beings on Earth are smaller than that. People call them microbes, from old Greek words meaning 'small life'.
+
+Notice what kind of word this is. 'Bird' names a family of relatives. 'Microbe' names a size, and the size is set by human eyes. So the word gathers up beings who are not close relatives at all. An eagle would need another word, because an eagle's eyes are sharper than ours.
 - e.g. A grain of fine salt is about 0.3 millimetres wide, and you can see one grain. A bacterium is roughly 150 times smaller.
 - e.g. A drop of pond water can hold thousands of living beings and look perfectly clear.
 - e.g. When millions of microbes grow together they become visible: the cloudiness in old dal water, the slime on a wet stone, the fuzz on old bread.
-### How small is small? A ladder from a hair down to a virus · *defined*
+### Sizes of microbes · *defined*
+**In short:** Microbes are measured in micrometres, thousandths of a millimetre.
+
 **Definition:** Microbes are measured in micrometres. One micrometre is one thousandth of a millimetre. Viruses are measured in nanometres, and one nanometre is one thousandth of a micrometre.
 
-Take one millimetre on your ruler and cut it into a thousand equal parts. Each part is one micrometre. A hair is about 70 micrometres wide. A yeast cell, the kind that raises bread dough, is about 5 micrometres across. A common bacterium is about 2 micrometres long. So about 35 such bacteria, end to end, would cross one hair. Viruses are smaller again. A typical virus is about 0.1 micrometres across, so 20 of them in a row would be as long as one bacterium. Here is another way to hold these sizes. Blow every size up about 3,000 times, so that a bacterium is as long as a grain of rice. Then a hair would be as wide as a school ruler is long, and a child would be about 4 kilometres tall.
+Now we can put numbers on 'too small to see'.
+
+Cut one millimetre into a thousand equal parts. Each part is one micrometre. A hair is about 70 micrometres wide.
+
+A yeast cell, the kind that raises bread dough, is about 5 micrometres across. A common bacterium, a tiny cell, is about 2 micrometres long. So about 35 bacteria end to end would cross one hair.
+
+Viruses, a kind of microbe we meet later, are smaller again. A typical virus is about 0.1 micrometres across, so 20 of them in a row would be as long as one bacterium.
+
+Blow every size up 3,000 times. A bacterium is then a grain of rice long. A hair is as wide as a school ruler is long, and a child is 4 kilometres tall.
 - e.g. A red blood cell is about 7 micrometres across. A yeast cell is a little smaller, and a bacterium is smaller again.
 - e.g. The full stop at the end of this sentence could hold tens of thousands of bacteria lying side by side, perhaps as many as a lakh.
 - e.g. In 2022 scientists described a bacterium from the mangrove swamps of Guadeloupe, in the Caribbean, who grows about 1 centimetre long. One cell of this kind is as long as a small eyelash and is easy to see.
 - e.g. Some single-celled pond beings, such as a large amoeba, reach half a millimetre. Sharp eyes can just see one as a pale speck.
-### A lens makes small things look larger, and every kind of microscope has a limit · *defined*
+### Microscopes · *defined*
+**In short:** A lens makes small things look larger, and every microscope has a limit.
+
 **Definition:** A microscope is an instrument that makes very small things look larger. A light microscope uses glass lenses and can show bacteria, but cannot show most viruses.
 
-A lens is a piece of glass or clear plastic with a curved surface. A curved surface bends light, so that a small thing behind the lens looks larger. A drop of water is a lens too. Put a drop on clear plastic over a newspaper, and the letters under the drop swell. A stronger curve magnifies more. A light microscope uses lenses to magnify up to about 1,000 times, which is enough to see bacteria. But light itself sets a limit. Light travels as waves, and a thing much smaller than the waves cannot be made out with them. Most viruses are too small. Seeing viruses needed a new kind of microscope, built in Germany in 1931, which uses a beam of tiny particles called electrons in place of light.
+How do we look at things so small?
+
+A lens is a piece of glass or clear plastic with a curved surface. The curve bends light, so a small thing behind the lens looks larger. A drop of water is a lens too. Put a drop on clear plastic over a newspaper, and the letters under it swell. A stronger curve magnifies more.
+
+A light microscope uses lenses to magnify up to about 1,000 times. That is enough to see bacteria.
+
+But light sets a limit. Light travels as waves, and a thing much smaller than the waves cannot be made out. Most viruses are too small.
+
+Seeing viruses needed a new kind of microscope, built in Germany in 1931. It uses a beam of tiny particles called electrons in place of light.
 - e.g. The limit of a good light microscope is about 0.2 micrometres. A bacterium is ten times larger than that, and most viruses are smaller.
 - e.g. Ernst Ruska and Max Knoll built the first electron microscope. The first clear pictures of a virus were made with one in about 1939.
 - e.g. Manu Prakash, a scientist who grew up in India, and Jim Cybulski designed the Foldscope. It is a microscope folded from stiff paper. It uses a tiny glass bead as a lens and costs very little to make.
 - e.g. A magnifying glass enlarges about 3 to 10 times. That shows the threads of a mould but not a bacterium.
-### Antonie van Leeuwenhoek, a cloth seller, was the first person known to see bacteria · *defined*
+### Leeuwenhoek's lenses · *defined*
+**In short:** A Dutch cloth seller was the first known person to see bacteria.
+
 **Definition:** In the 1670s Antonie van Leeuwenhoek of Delft, in the Netherlands, saw single-celled beings and bacteria through small lenses he made himself. His reports were checked and confirmed by others.
 
-Antonie van Leeuwenhoek sold cloth in the town of Delft. He had not been to a university and read no Latin, the language of scholars then. Cloth sellers used small lenses to count threads, and he learnt to make far better ones. Each of his microscopes was a tiny glass bead held between two metal plates, smaller than a matchbox. The best magnified roughly 270 times. In 1674 he looked at lake water and saw tiny swimming beings. In 1676 he wrote to the Royal Society in London about far smaller ones in water where pepper had soaked. Many members did not believe him. Nobody else had a lens that good. The Society asked Robert Hooke to check. In 1677 Hooke saw them too.
+The first person to turn such lenses on water was an unlikely one.
+
+Antonie van Leeuwenhoek sold cloth in the town of Delft. He had not been to a university and read no Latin, the language of scholars then. He used a cloth seller's small lens to count threads, and learnt to make far better ones.
+
+Each of his microscopes was a tiny glass bead held between two metal plates, smaller than a matchbox. The best magnified roughly 270 times.
+
+In 1674 he looked at lake water and saw tiny swimming beings. In 1676 he wrote to the Royal Society in London about far smaller ones in water where pepper had soaked. Many did not believe him, since nobody else had a lens that good. The Society asked Robert Hooke to check. In 1677 Hooke saw them too.
 - e.g. Leeuwenhoek wrote in plain Dutch and called what he saw little animals. He worked out their size by comparing them with a grain of sand.
 - e.g. He sent the Royal Society signed statements from townspeople, including ministers of the church, who had looked through his lenses.
 - e.g. In 1683 he scraped the white film from between his own teeth and found it full of moving beings. He also looked at scrapings from other people, including two old men who never cleaned their teeth.
@@ -100,27 +136,76 @@ Antonie van Leeuwenhoek sold cloth in the town of Delft. He had not been to a un
 - **Members of the Royal Society in 1676:** They doubted the report, and their doubt was reasonable. One man, with no training, claimed to see what nobody else could see. Science asks that a finding be repeated by someone else. Once Hooke repeated it, they accepted it and later made Leeuwenhoek a member.
 - **Historians of the microscope:** Leeuwenhoek did not invent the microscope. Microscopes with two lenses were made in the Netherlands around 1600. Several men have been named as the inventor, with no proof for any of them. Robert Hooke drew a mould under his microscope in a book of 1665. Leeuwenhoek's own gift was a single lens of very high quality, and great patience.
 - **Athanasius Kircher, a scholar in Rome, in 1658:** Kircher wrote that he saw tiny 'worms' in the blood of people ill with plague. Some writers call him the first to see microbes. Most historians think his microscope was too weak to show bacteria, and that he saw blood cells or something else.
-### 'Microbe' covers several very different groups of beings · *defined*
+### Unseen life in old ideas · *idea*
+**In short:** Long before the microscope, people reasoned that tiny living beings must exist.
+
+**Definition:** Long before anyone saw a microbe, thinkers in India and elsewhere proposed that living beings too small to see fill the world. These were ideas reached by reasoning and not by observation.
+
+Leeuwenhoek was the first to see microbes, but the thought of unseen life is much older.
+
+Nobody saw a microbe before the 1600s. Yet Jain teachers in India, more than two thousand years ago, taught that the world is packed with living beings too small for the eye. They taught that such beings live in earth, water, air and fire, and in every root and sprout.
+
+Out of care for them, Jain monks and nuns strain their drinking water and sweep the path before they step.
+
+In Rome, about 36 BCE, the writer Marcus Varro warned against building near swamps. He wrote that tiny creatures too small to see breed there, float in the air and enter the body through the mouth and nose.
+
+These ideas were not tested, and they are not the same as modern microbiology.
+- e.g. Jain texts speak of nigoda, the smallest beings, countless numbers of whom share a single body.
+- e.g. Old Ayurvedic texts such as the Charaka Samhita list small creatures called krimi, inside the body and outside it. By the usual reading, some of them are too small to see.
+- e.g. In 1546 the Italian doctor Girolamo Fracastoro wrote that diseases spread by 'seeds' passed from person to person.
+- **Jain teachers and scholars:** The teaching of unseen beings is first a teaching about how to live. Every being, however small, wants to live and can suffer. The right response is care in every act. On this view the microscope later showed something the tradition had long asked people to respect.
+- **Historians of science:** An idea and a discovery are different things. These thinkers reasoned well, and some of their advice was sound. But they had no way to check, and their unseen beings differ from bacteria in many details. It is unfair both to the past and to science to say they 'already knew'.
+### Groups of microbes · *defined*
+**In short:** Microbes are five very different groups, not one family.
+
 **Definition:** The main groups of microbes are bacteria, archaea, fungi, protists and viruses. They differ from one another more than a mango tree differs from a tiger.
 
-All living bodies are built of cells. A cell is a tiny bag of water and molecules, wrapped in a thin skin, that can feed, grow and copy itself. Your body has about 30 lakh crore cells. Many microbes are one cell each. The groups differ in how that cell is built. Bacteria and archaea have small cells with no inner compartments. Fungi and protists have larger cells, with the DNA kept inside a compartment called the nucleus, as in your own cells. Fungi feed by soaking up food from outside. Protists are a mixed group of single-celled beings, some of whom swim and hunt. Viruses are not cells at all. The next cards take each group in turn.
+Now let us sort microbes into groups.
+
+All living bodies are built of cells. A cell is a tiny bag of water and molecules, wrapped in a thin skin, that can feed, grow and copy itself. Your body has about 30 lakh crore. Many microbes are one cell each.
+
+The groups differ in how that cell is built. Bacteria and archaea have small cells with no inner compartments. Fungi and protists have larger cells. In them the DNA, the long molecule that holds the cell's instructions, is kept inside a compartment called the nucleus, as in your own cells.
+
+Fungi feed by soaking up food from outside. Protists are a mixed group of single-celled beings, some of whom swim and hunt. Viruses are not cells at all.
+
+Next, each group in turn.
 - e.g. Bacteria: the beings who turn milk into curd.
 - e.g. Archaea: the beings who make the gas methane inside a cow's stomach.
 - e.g. Fungi: the yeast in bread dough, and the mould on old bread.
 - e.g. Protists: the amoeba in pond water, and the green algae who colour a water tank.
 - e.g. Viruses: the cause of the common cold. Most viruses infect microbes and not people.
-### Bacteria are single cells who can double their numbers in twenty minutes · *defined*
+### Bacteria · *defined*
+**In short:** Bacteria are single cells who can double their numbers in twenty minutes.
+
 **Definition:** A bacterium is a single small cell with no nucleus. Bacteria multiply by growing and then dividing in two.
 
-A bacterium is one cell, usually shaped like a rod, a ball or a spiral. A bacterium feeds through their whole surface, grows longer and then pinches into two. Each half is a complete being. With warmth and plenty of food, some kinds divide every 20 minutes. Do the sum. One becomes 2, then 4, then 8. After 8 hours of doubling there would be more than 1.6 crore, from a single cell. This is why a pot of cooked rice left out on a warm night can spoil by morning. In nature the doubling soon stops. Food runs out, wastes build up and other microbes eat them. Bacteria deep in rock may divide only once in many years.
+Let us start with the group you have most likely heard of.
+
+A bacterium is one cell, usually shaped like a rod, a ball or a spiral. It feeds through the whole surface of the cell, grows longer and then pinches into two. Each half is a complete being.
+
+Now do the sum. With warmth and plenty of food, some kinds divide every 20 minutes. One becomes 2, then 4, then 8. After 8 hours of doubling there would be more than 1.6 crore, from a single cell.
+
+This is why a pot of cooked rice left out on a warm night can spoil by morning.
+
+In nature the doubling soon stops. Food runs out, wastes build up and other microbes eat them. Bacteria deep in rock may divide only once in many years.
 - e.g. After 1 hour of doubling every 20 minutes there are 8 bacteria. After 2 hours there are 64. After 4 hours there are 4,096.
 - e.g. The white film on teeth in the morning is a city of bacteria living in a slime they build together. Scientists call such a city a biofilm.
 - e.g. The bacterium best known to science lives in the gut of people and other animals. The German children's doctor Theodor Escherich first described these bacteria in 1885. Most strains are harmless.
 - e.g. When life gets hard, some bacteria turn into a tough resting form called a spore, which can survive boiling and years of drying.
-### Bacteria sense their surroundings, remember for a few seconds and signal to one another · *defined*
+### Bacteria sense and signal · *defined*
+**In short:** Bacteria sense their surroundings, remember for seconds and signal each other.
+
 **Definition:** Bacteria detect chemicals, light and touch, change what they do in response, and release chemical signals that other bacteria detect.
 
-Many bacteria swim with long whip-like threads that turn like a boat's propeller, many times each second, about a hundred in some kinds. A bacterium who is swimming towards sugar keeps going straight. If the sugar grows weaker, they tumble and set off in a new direction. To do this the bacterium must compare the sugar now with the sugar a few seconds ago. That is a memory, held in the cell's molecules. Bacteria also signal. Each cell releases a little of a chemical. When many cells are near, the chemical builds up, and all of them sense it and change what they do together. Scientists call this quorum sensing. Bacteria sense, remember and decide. Many biologists prefer to call these automatic chemical responses.
+A bacterium is one small cell, yet they do far more than divide.
+
+Many bacteria swim with long whip-like threads that turn like a boat's propeller, many times each second, about a hundred in some kinds.
+
+A bacterium swimming towards sugar keeps going straight. If the sugar grows weaker, the cell tumbles and sets off in a new direction. To do this it must compare the sugar now with the sugar a few seconds ago. That is a memory, held in the cell's molecules.
+
+Bacteria also signal. Each cell releases a little of a chemical. When many cells are near, the chemical builds up, and all of them sense it and change what they do together. Scientists call this quorum sensing.
+
+So bacteria sense, remember and decide. Many biologists prefer to call these automatic chemical responses.
 - e.g. A kind of glowing bacteria lives inside a small squid in the sea off Hawaii. Alone, a cell stays dark. When the cells sense that they are many, they all light up, and the squid uses the glow to hide their own shadow on moonlit nights.
 - e.g. J. Woodland Hastings and Kenneth Nealson discovered this signalling in 1970. Bonnie Bassler later showed that many kinds of bacteria signal, some of them across kinds.
 - e.g. Bacteria in a biofilm share food, and the cells on the outside shield those within.
@@ -128,10 +213,20 @@ Many bacteria swim with long whip-like threads that turn like a boat's propeller
 - **Pamela Lyon, an Australian philosopher of biology, and the microbiologist James Shapiro:** Sensing, remembering, weighing signals and acting are what thinking is, at its base. Bacteria do all of these. So thinking began with the first cells, long before brains. Brains are one later way of doing it.
 - **Many biologists and brain scientists:** Every step in a bacterium's response can be traced to molecules changing shape. Nothing more is needed to explain it. They hold that words such as 'decide' and 'remember' are useful shorthand here, and that real thinking needs a nervous system.
 - **Scientists who answer the second view:** Every step in a human brain can also, in principle, be traced to molecules changing shape. If that does not stop a brain from thinking, they ask, why should it stop a cell? The disagreement is about where to draw a line, and nobody has found a test that settles it.
-### Archaea look like bacteria and are a separate group, found only in 1977 by reading their molecules · *defined*
+### Archaea · *defined*
+**In short:** Archaea look like bacteria but are a separate group, found by reading their molecules.
+
 **Definition:** Archaea are single-celled beings with no nucleus who look like bacteria under a microscope but differ from them in their chemistry and their history.
 
-Until 1977 every small cell without a nucleus was called a bacterium. Then the American scientist Carl Woese, with George Fox, compared a certain molecule that every cell has. He read the order of its parts in many microbes. Some of the 'bacteria' who make methane gas turned out to be as different from other bacteria as bacteria are from you. He had found a third kind of life, later named archaea. Under a microscope nothing gives them away. Only their molecules do. Many leading biologists rejected the idea for years. Archaea are now found in boiling springs, in very salty water, in the sea, in soil and in your own gut. No archaeon is known for certain to cause a disease in people.
+Bacteria are not the only cells without a nucleus. There is a second kind.
+
+Until 1977 every small cell without a nucleus was called a bacterium. Then the American scientist Carl Woese, with George Fox, compared a certain molecule that every cell has. He read the order of its parts in many microbes.
+
+Some of the 'bacteria' who make methane gas turned out to be as different from other bacteria as bacteria are from you. He had found a third kind of life, later named archaea. Under a microscope nothing gives them away. Only their molecules do.
+
+Many leading biologists rejected the idea for years.
+
+Archaea are now found in boiling springs, in very salty water, in the sea, in soil and in your own gut. No archaeon is known for certain to cause a disease in people.
 - e.g. The gas that bubbles up from a rice paddy or a marsh is methane, made by archaea in mud that has no air.
 - e.g. Salt pans, such as those near Thoothukudi in Tamil Nadu, often turn pink or red. The colour comes from salt-loving archaea and from a tiny alga.
 - e.g. Lonar lake in Maharashtra, a salty lake in a crater made by a meteorite, turned pink in 2020. Scientists reported that salt-loving archaea were the main cause.
@@ -139,37 +234,69 @@ Until 1977 every small cell without a nucleus was called a bacterium. Then the A
 - **Ernst Mayr, a leading biologist of the 1900s, and others in the 1980s and 1990s:** They held that life falls into two great kinds: cells with a nucleus and cells without. Archaea and bacteria look alike and live alike, so they belong together. A difference in one molecule, they argued, should not outweigh the plain difference in how cells are built.
 - **Carl Woese, who proposed three 'domains' of life in 1990:** Looks mislead. The molecules that copy and read DNA are deeply different in bacteria and archaea, and those of archaea are closer to ours. So life has three main branches: bacteria, archaea, and beings whose cells have a nucleus.
 - **Thijs Ettema's team in 2015, and Hiroyuki Imachi and Masaru Nobu's team in Japan in 2020:** They found archaea in sea-floor mud whose DNA is the closest yet to ours. The Japanese team took twelve years to grow them in the laboratory. On this evidence our own kind of cell arose from within the archaea. That would make two main branches of life, with plants, fungi and animals as a twig on the archaeal branch. This is argued about now.
-### Fungi: yeasts, moulds and mushrooms digest their food outside the body, and are closer kin to animals than to plants · *defined*
+### Fungi · *defined*
+**In short:** Fungi digest food outside their bodies, and are closer kin to animals than to plants.
+
 **Definition:** A fungus is a living being whose cells have a nucleus and who feeds by releasing digesting juices onto food and soaking up the result. Yeasts, moulds and mushrooms are fungi.
 
-A fungus is not a plant. A fungus has no green leaves and makes no food from sunlight. Fungi eat, as animals do. But an animal takes food inside and digests the food there. A fungus does the opposite. A fungus sends digesting juices out onto the food and then soaks up the dissolved food. A yeast is a fungus of one round cell. A mould is a fungus whose body is a mass of fine branching threads, each thinner than a hair. A mushroom is the fruit of a much larger body of threads hidden in the soil or wood. DNA shows that fungi and animals share ancestors who lived more recently than the ancestors both share with plants. So the mould on bread is closer kin to you than to wheat.
+Now cells that do have a nucleus, first the fungi.
+
+A fungus is not a plant. It has no green leaves and makes no food from sunlight. Fungi eat, as animals do, but the opposite way. An animal takes food inside and digests the food there. A fungus sends digesting juices out onto the food and soaks up the result.
+
+Three kinds are common. A yeast is a fungus of one round cell. A mould has a body of fine branching threads, each thinner than a hair. A mushroom is the fruit of a much larger body of threads hidden in the soil or wood.
+
+DNA shows that fungi and animals share ancestors who lived more recently than those both share with plants. So bread mould is closer kin to you than to wheat.
 - e.g. The threads of a fungus are called hyphae. The whole mass of threads is called a mycelium.
 - e.g. The hard outer coat of an insect and the walls of fungus cells are built from the same tough material, called chitin. Plants do not make chitin.
 - e.g. A honey fungus in a forest in Oregon, in the United States, is one being whose threads spread through about 9 square kilometres of soil. Scientists think this fungus is thousands of years old.
 - e.g. The white mushrooms sold in shops, the yeast in a packet and the grey fuzz on a forgotten lemon are all fungi.
-### How bread mould grows: from a spore in the air to a fuzzy patch, and how to grow one safely · *defined*
+### Bread mould · *defined*
+**In short:** A mould grows from a spore in the air, and you can grow one safely.
+
 **Definition:** A mould spreads by spores. A spore is a single tough cell, light enough to float in air, that can grow into a new mould where there is food and water.
 
-The air of every room carries mould spores, often hundreds in each cubic metre. They settle on everything, including fresh bread. On dry bread a spore waits. On damp bread the spore swells and sends out a thread. The thread branches and spreads through the bread, digesting as it goes. For two or three days you see nothing, or a faint white fuzz. Then the mould sends up tiny stalks, and on each stalk grows a ball packed with new spores. The colour you see is the colour of the spores: black, green, blue-green or yellow. Each round patch usually began from a single spore. To grow mould safely, seal the damp bread in a clear bag, never open the bag, and throw the sealed bag away at the end.
+Let us follow a mould on bread.
+
+The air of every room carries mould spores, often hundreds in each cubic metre. They settle on everything, even fresh bread. On dry bread a spore waits. On damp bread the spore swells and sends out a thread. The thread branches and spreads through the bread, digesting as it goes.
+
+For two or three days you see little or a faint white fuzz. Then the mould sends up tiny stalks, and on each stalk grows a ball packed with new spores. The colour you see is the colour of the spores: black, green, blue-green or yellow. Each round patch usually began from a single spore.
+
+To grow mould safely, seal the damp bread in a clear bag, never open the bag, and throw the sealed bag away at the end.
 - e.g. Bakery bread or a piece of chapati moulds in about 3 to 7 days in warm weather. Packaged bread often has a substance added that slows mould, and may take longer.
 - e.g. Black bread mould spreads fast with long runners, like a strawberry plant. Blue-green mould grows in tight velvety circles.
 - e.g. One spore ball of black bread mould holds many thousands of spores.
 - e.g. Breathing in a cloud of spores can set off coughing or wheezing, above all in people with asthma. That is the reason the bag stays shut.
 - e.g. Robert Hooke drew a mould seen through his microscope in 1665. It was among the first pictures of a microbe ever printed.
-### Protists and tiny algae: single cells with a nucleus who swim, hunt or make food from sunlight · *defined*
+### Protists and algae · *defined*
+**In short:** Protists are single cells with a nucleus who swim, hunt or make food from sunlight.
+
 **Definition:** A protist is a living being with a nucleus, usually of one cell, who is not an animal, a plant or a fungus. Some hunt, some make their own food from sunlight, and some do both.
 
-One cell can do everything a whole animal does. An amoeba is one cell with no fixed shape. They flow forward, wrap round a bacterium and digest their catch. A paramecium is one cell covered in thousands of tiny beating hairs, and swims fast enough to cross their own length several times in a second. These are protists. Other protists carry green or golden colour and make food from sunlight, as plants do. People call these algae. The sea is full of them. Tiny algae and bacteria floating in the sea give out about half of all the oxygen made on Earth each year. The other half comes from land plants. So about every second breath you take was made in water, by beings too small to see.
+Next, a second kind of cell with a nucleus.
+
+One cell can do everything a whole animal does. An amoeba is one cell with no fixed shape. It flows forward, wraps round a bacterium and digests the catch. A paramecium is one cell covered in thousands of tiny beating hairs, and swims fast enough to cross its own length several times in a second.
+
+These are protists. Others carry green or golden colour and make food from sunlight, as plants do. People call these algae. The sea is full of them.
+
+Tiny algae and bacteria floating in the sea give out about half of all the oxygen made on Earth each year. Land plants make the other half, so about every second breath you take was made in water, by beings too small to see.
 - e.g. Diatoms are algae who build themselves a box of glass, patterned like lace. They alone make about a fifth of the world's oxygen, by the usual estimate.
 - e.g. On some nights the backwaters at Kumbalangi near Kochi glow blue when the water is stirred. People there call the glow kavaru. The light is made by tiny protists and other small sea beings.
 - e.g. The green on the inside of a water tank or an old bucket is a growth of algae.
 - e.g. The parasite who causes malaria is a protist.
 - **Biologists who classify life by DNA:** 'Protist' is a leftover name. It gathers every being with a nucleus who is not a plant, animal or fungus. Some protists are closer kin to you than to other protists. So the name is handy, and it does not mark out a family.
 - **School textbooks, following the American scientist Robert Whittaker's five kingdoms of 1969:** Life is sorted into five kingdoms: bacteria, protists, fungi, plants and animals. This is tidy and easy to learn. It was drawn up before DNA could be read, and it leaves out archaea.
-### Viruses are not cells, and whether a virus is alive depends on a definition science does not have · *debated*
+### Viruses · *debated*
+**In short:** A virus is not a cell, and whether a virus is alive depends on a definition science lacks.
+
 **Definition:** A virus is a tiny packet of DNA or RNA in a protein coat. A virus can make copies only inside a living cell. Science has no agreed definition of 'life', and viruses sit at the edge of every definition offered.
 
-A virus has no cell, takes in no food and does not grow. A virus is a set of instructions, written in DNA or the related molecule RNA, wrapped in a coat. Outside a cell a virus does nothing. Inside the right cell, the instructions are read and the cell builds new viruses. Most viruses on Earth do not infect people. They infect bacteria and other microbes. A millilitre of sea water holds about one crore viruses, by the usual estimates. So is a virus alive? Scientists use the word 'life' every day, and it works well for a cat or a mould. But there is no final definition. Viruses show exactly where the word runs out. What do you think a thing must do to count as alive?
+The last group is not made of cells.
+
+A virus has no cell, takes in no food and does not grow. A virus carries a set of instructions, written in DNA or the related molecule RNA, under a coat. Outside a cell a virus does nothing. Inside the right cell, the instructions are read and the cell builds new viruses.
+
+Most viruses do not infect people. They infect bacteria and other microbes. A millilitre of sea water holds about one crore viruses, by the usual estimates.
+
+So is a virus alive? Scientists use the word 'life' every day, and it works well for a cat or a mould. But there is no final definition. Viruses show exactly where the word runs out. What do you think a thing must do to count as alive?
 - e.g. In 1892 Dmitri Ivanovsky and in 1898 Martinus Beijerinck made a surprising find. Sap from a sick tobacco plant still made other plants sick after passing through a filter that stops every bacterium.
 - e.g. In 1896 Ernest Hankin, a British scientist in India, reported that water from the Ganga and the Yamuna killed cholera bacteria. The effect passed through a fine filter, and boiling destroyed it. Many think he had found viruses who attack bacteria.
 - e.g. Frederick Twort in 1915 and Félix d'Herelle in 1917 each reported such viruses. Historians still argue over who deserves the credit.
@@ -177,89 +304,160 @@ A virus has no cell, takes in no food and does not grow. A virus is a set of ins
 - **Scientists who say viruses are not alive, such as those who use NASA's working definition of life:** A living being keeps going by their own chemistry. A virus has no chemistry of their own and cannot do anything without a cell. On this view a virus is a set of instructions that gets copied by living cells.
 - **Scientists who say viruses are alive, such as Patrick Forterre and Jean-Michel Claverie:** A virus has genes, changes over generations and evolves, as all living beings do. The true form of a virus, they argue, is the infected cell at work, and the packet outside is only the seed. Giant viruses carry more genes than some bacteria.
 - **Scientists who say the question is badly put:** Nature has no sharp line between living and non-living. 'Alive' is a word people made for everyday things. At the edge there are cases that fit partly, and a virus is one of them. Asking for a yes or no misses what viruses show us.
-### Microbes live almost everywhere on Earth: in rock, ice, boiling springs, clouds and salt · *defined*
+### Where microbes live · *defined*
+**In short:** Microbes live almost everywhere, even in rock, ice, boiling springs and clouds.
+
 **Definition:** Microbes have been found alive in nearly every place on Earth where there is liquid water, including many places where no plant or animal can live.
 
-Think of the harshest place you can. Microbes probably live there. In 1966 Thomas Brock found bacteria thriving at about 70 degrees Celsius in the hot springs of Yellowstone, in the United States. Until then scientists thought such heat killed all life. Others have since been found growing above 110 degrees at vents on the sea floor. Microbes live in the brine of salt pans. They live in tiny veins of liquid water inside Antarctic ice. They live in rock nearly 3 kilometres down in South African gold mines, with no sunlight at all, feeding on chemicals from the rock. They float in clouds. The dry, sunburnt soil of the Atacama desert in Chile holds very few, and that is news because it is so rare.
+Now we know the groups. Where do they live?
+
+Think of the harshest place you can. Microbes probably live there. In 1966 Thomas Brock found bacteria thriving at about 70 degrees Celsius in the hot springs of Yellowstone, in the United States. Until then scientists thought such heat killed all life. Others have since been found growing above 110 degrees at vents on the sea floor.
+
+Microbes live in the brine of salt pans. They live in tiny veins of liquid water inside Antarctic ice. They live in rock nearly 3 kilometres down in South African gold mines, with no sunlight at all, feeding on chemicals from the rock. They float in clouds.
+
+The dry, sunburnt soil of the Atacama desert in Chile holds very few, and that is news because it is so rare.
 - e.g. A substance taken from Brock's hot-spring bacteria is used today in the tests that detect viruses, because it keeps working when heated.
 - e.g. The hot springs at Manikaran in Himachal Pradesh, and others across India, hold heat-loving microbes that Indian scientists study.
 - e.g. Bacteria ride on dust blown from the Sahara desert all the way across the Atlantic Ocean.
 - e.g. Some bacteria carried high into clouds help ice crystals to form, and so help rain and snow to start.
-### How many microbes are there? More than the mind can picture, and together they outweigh all animals · *defined*
+### How many microbes · *defined*
+**In short:** There are more microbes than the mind can picture, and they outweigh all animals.
+
 **Definition:** The Earth holds about a million million million million million bacteria and archaea, by current estimates. Their total weight is many times that of all animals together.
 
-A teaspoon of good garden soil holds about a hundred crore bacteria. That is close to the number of people in India. A litre of sea water holds about as many again. Add up the soil, the sea and the deep rock, and the estimate for the whole Earth is a 1 followed by 30 zeros. In 2018 Yinon Bar-On, Rob Phillips and Ron Milo estimated the weight of every kind of life. Plants are by far the heaviest, at about four-fifths of all living weight. Bacteria come second. By their estimate, bacteria weigh about 35 times as much as all animals together, and over a thousand times as much as all humans. So if a visitor asked who lives on Earth, 'mostly plants and microbes' would be a fair answer.
+If microbes live everywhere, how many are there?
+
+A teaspoon of good garden soil holds about a hundred crore bacteria. That is close to the number of people in India. A litre of sea water holds about as many again.
+
+Add up the soil, the sea and the deep rock, and the estimate for the whole Earth is a 1 followed by 30 zeros.
+
+In 2018 Yinon Bar-On, Rob Phillips and Ron Milo estimated the weight of every kind of life. Plants are by far the heaviest, at about four-fifths of all living weight. Bacteria come second. By their estimate, bacteria weigh about 35 times as much as all animals together, and over a thousand times as much as all humans.
+
+So if a visitor asked who lives on Earth, 'mostly plants and microbes' would be a fair answer.
 - e.g. A pinch of soil between your fingers holds more bacteria than there are people in your city.
 - e.g. All the insects, fish, birds, cattle and people together make up less than one part in a hundred of the weight of life on Earth.
 - e.g. These numbers are estimates made from samples. The count for deep rock is the least certain, and newer estimates have halved it.
-### Most microbes help the living world or leave us alone, and very few cause illness · *defined*
+### Germs and helpers · *defined*
+**In short:** Very few microbes cause illness. Most help the living world or leave us alone.
+
 **Definition:** A pathogen is a microbe who causes disease. Of the many millions of kinds of microbes, about 1,400 kinds of infectious beings, most of them microbes, are known to cause disease in humans.
 
-The first word many children learn for microbes is 'germs', and the word means trouble. Germs are real. But count them. About 1,400 kinds of germs and parasites are known to make people ill, most of them microbes. Microbe kinds number in the millions at least, so only a tiny share cause human illness. Among bacteria named so far the share is bigger, about seven in every hundred, as we name first those that trouble us. What do the rest do? They rot dead leaves and bodies back into soil. Bacteria in the roots of dal plants and other plants of the pea family take nitrogen from the air and turn it into food for plants. Microbes in your gut break down food you could not digest alone. They make curd, idli batter, vinegar and bread.
+Are all these microbes a danger?
+
+Many children first learn the word 'germs', which means trouble. Germs are real. But count them. About 1,400 kinds of germs and parasites are known to make people ill, most of them microbes. Microbe kinds number in the millions at least, so only a tiny share cause human illness.
+
+Among bacteria named so far the share is bigger, about seven in every hundred, as we name first those that trouble us.
+
+What do the rest do? They rot dead leaves and bodies back into soil. Bacteria in the roots of dal plants and other plants of the pea family take nitrogen from the air and turn it into food for plants. Microbes in your gut break down food you could not digest alone. They make curd, idli batter, vinegar and bread.
 - e.g. The smell of the first rain on dry soil comes largely from a substance called geosmin, made by soil bacteria. A human nose can detect it at a few parts in a million million.
 - e.g. A cow cannot digest grass alone. Microbes in the cow's first stomach digest the grass, and the cow lives on what they produce.
 - e.g. In Kerala, coconut husks are soaked in backwaters for months. Bacteria loosen the fibres, which are then spun into coir rope.
 - e.g. Even among the bacteria on your skin, most are harmless, and some hold back kinds who could cause infection.
 - **The 'germ' view that grew after the work of Louis Pasteur and Robert Koch in the 1870s and 1880s:** Pasteur and Koch showed that particular microbes cause particular diseases. This led to clean water, hand washing and vaccines, which have saved millions of lives. It also left many people thinking of every microbe as an enemy to wipe out.
 - **Scientists such as Lynn Margulis, and the many who now study the microbes of the body and the soil:** Microbes built the living world and run it still. Illness is the rare exception. Killing microbes without care, by overusing medicines and strong cleaners, can harm the helpful ones we depend on.
-### Microbes made the air we breathe, and the first oxygen was a poison to most life then · *defined*
+### Microbes and oxygen · *defined*
+**In short:** Blue-green bacteria made the oxygen in our air, which first poisoned most life.
+
 **Definition:** Free oxygen in the air was first made by blue-green bacteria, also called cyanobacteria. The air gained lasting oxygen about 2.4 billion years ago.
 
-For the first half of the Earth's history, the air held almost no oxygen. Then some bacteria developed a new way to make food. They used sunlight to split water, and released oxygen as waste. These were the blue-green bacteria. Over a very long time their oxygen built up in the sea and the air. For most microbes then alive, oxygen was a poison. Many kinds must have died or retreated into airless mud, where their descendants still live. The newcomers had changed the whole planet. Later, other beings came to use oxygen to get far more energy from food, and without that there would be no animals. So was the coming of oxygen a disaster or a gift? It was both, and the answer depends on who is asked.
+Microbes also made the air we breathe.
+
+For the first half of the Earth's history, the air held almost no oxygen. Then some bacteria developed a new way to make food. They used sunlight to split water, and released oxygen as waste. These were the blue-green bacteria.
+
+Over a very long time their oxygen built up in the sea and the air. For most microbes then alive, oxygen was a poison. Many kinds must have died or retreated into airless mud, where their descendants still live. The newcomers had changed the whole planet.
+
+Later, other beings came to use oxygen to get far more energy from food, and without that there would be no animals.
+
+Was the coming of oxygen a disaster or a gift? It was both, depending on who is asked.
 - e.g. Much of the iron ore of Karnataka and Odisha lies in striped rocks. These rocks are about 2.5 billion years old or more. Many geologists think the stripes formed when iron dissolved in the early sea met oxygen and settled out as rust.
 - e.g. A blue-green bacterium of the open sea, only about half a micrometre across, may be the most numerous food-maker on Earth. Sallie Chisholm and her colleagues discovered them in the 1980s.
 - e.g. Stromatolites are layered rocks built up by mats of microbes. Some are about 3.5 billion years old. Stromatolites are found in old rocks in several parts of India.
 - e.g. The green parts inside every plant cell, which catch sunlight, are descended from blue-green bacteria.
-### Your own cells carry the descendants of bacteria that moved in long ago · *defined*
+### Mitochondria · *defined*
+**In short:** Your own cells carry the descendants of bacteria that moved in long ago.
+
 **Definition:** Mitochondria are small parts inside almost every cell of animals, plants and fungi. They release energy from food. They are descended from bacteria that came to live inside another cell about two billion years ago.
 
-Inside almost every cell of your body are hundreds of tiny parts called mitochondria. They take in food and oxygen and release the energy your cell runs on. Mitochondria are strange. They are the size of bacteria. They have a small ring of DNA of their own, like bacteria. They divide in two by themselves, like bacteria. In 1967 the American biologist Lynn Margulis argued that they are bacteria, or were. Long ago, she said, a larger cell took in a smaller oxygen-using bacterium and did not digest them. The two came to depend on each other. By the usual account about fifteen journals turned her paper down. In the 1970s and 1980s, DNA from mitochondria was read and matched to a known group of bacteria.
+Microbes changed the air, and they also changed what we are made of.
+
+Inside almost every cell of your body are hundreds of tiny parts called mitochondria. They take in food and oxygen and release the energy your cell runs on.
+
+Mitochondria are strange. They are the size of bacteria. They have a small ring of DNA of their own, like bacteria. They divide in two by themselves, like bacteria.
+
+In 1967 the American biologist Lynn Margulis argued that they are bacteria, or were. Long ago, she said, a larger cell took in a smaller oxygen-using bacterium and did not digest them. The two came to depend on each other. By the usual account about fifteen journals turned her paper down.
+
+In the 1970s and 1980s, DNA from mitochondria was read and matched to a known group of bacteria.
 - e.g. A liver cell holds a thousand or more mitochondria. A red blood cell holds none.
 - e.g. You received nearly all your mitochondria from the egg cell that grew into you, because the sperm brings almost none.
 - e.g. The green food-making parts of plant cells arose the same way, from blue-green bacteria.
 - e.g. The Russian botanist Konstantin Mereschkowski suggested something like this in 1905, and the American Ivan Wallin in the 1920s. Both were ignored.
 - **Most biologists before the 1970s:** New features arise slowly, by small changes inside one line of descent. The parts of a cell were thought to have formed in that way. Two different beings merging into one seemed far-fetched, and nobody could test it.
 - **Lynn Margulis, in 1967 and after:** Some of the greatest changes in life came from beings joining together, and not only from competition. The cell with a nucleus is a partnership. She went further and claimed that the cell's swimming threads also began as separate bacteria. That part has not been supported by evidence.
-### Every microbe comes from a parent microbe, and only the very first cells are unexplained · *defined*
+### Cells come from cells · *defined*
+**In short:** Every microbe comes from a parent microbe. Only the very first cells are unexplained.
+
 **Definition:** Microbes do not arise from non-living matter today. Each cell comes from the division of an earlier cell.
 
-Leave clear soup open on a table and in two days the soup is cloudy with microbes. Where did they come from? For a very long time the common answer was that they formed from the soup itself. The true answer is that microbes or their spores fell in from the air, or were already on the spoon. Each of them came from a parent cell, which came from a parent cell, back and back. In the 1850s the scientists Robert Remak and Rudolf Virchow stated this as a rule: every cell comes from a cell. The rule has one gap. There must once have been first cells, with no cells before them. How those arose, about four billion years ago, is not known.
+We have seen what microbes are and do. Where does a new microbe come from?
+
+Leave clear soup open on a table and in two days it is cloudy with microbes. For a very long time the common answer was that they formed from the soup itself.
+
+The true answer is that microbes or their spores fell in from the air, or were already on the spoon. Each of them came from a parent cell, which came from a parent cell, back and back.
+
+In the 1850s the scientists Robert Remak and Rudolf Virchow stated this as a rule: every cell comes from a cell.
+
+The rule has one gap. There must once have been first cells, with no cells before them. How those arose, about four billion years ago, is not known.
 - e.g. Milk boiled and then sealed while hot keeps for days. Nothing new forms in the milk. Milk left open spoils, because microbes arrive.
 - e.g. A sealed tin or pouch of food stays good for years for the same reason.
 - e.g. Robert Remak, a Polish-German scientist, described cells dividing in the 1840s and 1850s and wrote in 1852 that this is the only way they form. Rudolf Virchow made the rule famous in 1855, and by the usual account gave Remak little credit.
 - e.g. Every bacterium alive today is the end of an unbroken chain of divisions about four billion years long.
-### Most kinds of microbes have never been grown or named, and nobody knows how many kinds there are · *debated*
+### Unnamed microbes · *debated*
+**In short:** Most kinds of microbes have never been grown or named.
+
 **Definition:** Fewer than about one in a hundred kinds of microbes in soil or sea water will grow in a laboratory dish. Most are known only from pieces of their DNA.
 
-To study a microbe, scientists try to grow them alone on a plate of jelly. For a century this was the only way. Then came a puzzle. Under the microscope, a pinch of soil shows a hundred times more cells than ever grow on the plates. Most microbes refuse the food, the warmth or the company that laboratories offer. From the 1980s, scientists learnt to skip the growing. They pull DNA straight out of soil or sea water and read it. Whole new branches of life appeared this way, known only as strings of DNA letters. Nobody has seen these beings alive. So how many kinds of microbes are there? About twenty thousand kinds of bacteria have proper names. Estimates of the real number run from a few million to a million million.
+The rule tells us where microbes come from. How many kinds are there?
+
+To study microbes, scientists try to grow them alone on a plate of jelly. For a century this was the only way. Then came a puzzle. Under a microscope, a pinch of soil shows a hundred times more cells than ever grow on the plates. Most refuse the food, the warmth or the company that laboratories offer.
+
+From the 1980s, scientists learnt to skip the growing. They pull DNA straight out of soil or sea water and read it. Whole new branches of life appeared this way, known only as strings of DNA letters, never seen alive.
+
+So how many kinds are there? About twenty thousand kinds of bacteria have proper names. Estimates of the real number run from a few million to a million million.
 - e.g. James Staley and Allan Konopka named the gap between cells seen and cells grown 'the great plate count anomaly' in 1985.
 - e.g. In 2016 Jill Banfield's team drew a new tree of life. A large part of the tree was a group of tiny bacteria who had never been grown.
 - e.g. Some 'ungrowable' bacteria will grow only beside a neighbour of another kind who supplies something they need.
 - **Kenneth Locey and Jay Lennon, in 2016:** They used a rule that links the number of individuals to the number of kinds, and that fits plants and animals well. Applied to the Earth's huge number of microbes, the rule gives up to a million million kinds. On this view, science has barely begun to list life.
 - **Stilianos Louca and colleagues, in 2019:** They gathered DNA surveys from around the world. The same kinds kept turning up again and again. They estimated a few million kinds of bacteria and archaea, and argued that the larger number stretches a rule far beyond where it was tested.
 - **Microbiologists who question the word 'kinds':** Bacteria do not breed in pairs and often pass genes to unrelated bacteria. So 'species' means something looser for them than for birds. The count depends on how alike two bacteria must be to share a name, and that cut-off is chosen by people.
-### Bacteria pass genes sideways to each other, so their family tree is partly a web · *debated*
+### Sideways gene passing · *debated*
+**In short:** Bacteria pass genes sideways to each other, so their family tree is partly a web.
+
 **Definition:** Horizontal gene transfer is the passing of DNA from one living being to another who is not their offspring. It is common among bacteria and archaea.
 
-You got your genes from your parents, and only from them. A gene is a stretch of DNA that carries one instruction. Bacteria get genes from their parent cell too. But they also pick up genes from other bacteria, even from quite different kinds. Some take in loose DNA from dead cells nearby. Some join through a thin tube and pass DNA across. Some receive genes carried in by viruses. So a useful gene can spread across many kinds of bacteria within years. This matters for the tree of life. A tree has branches that split and never rejoin. If genes hop between branches, the picture is partly a web. Scientists disagree about how much this changes the tree.
+Those unseen kinds also raise a puzzle about the tree of life: how genes travel.
+
+You got your genes from your parents, and only from them. A gene is a stretch of DNA that carries one instruction. Bacteria get genes from their parent cell too. But they also pick up genes from other bacteria, even from quite different kinds.
+
+Some take in loose DNA from dead cells nearby. Some join through a thin tube and pass DNA across. Some receive genes carried in by viruses. So a useful gene can spread across many kinds of bacteria within years.
+
+This matters for the tree of life. A tree has branches that split and never rejoin. If genes hop between branches, the picture is partly a web. Scientists disagree about how much this changes the tree.
 - e.g. Around 1959 Japanese scientists, including Tomoichiro Akiba and Kunitaro Ochiai, found that the ability to resist medicines had passed between two different kinds of gut bacteria.
 - e.g. Joshua Lederberg and Edward Tatum showed in 1946 that bacteria can pass DNA through direct contact. Esther Lederberg discovered a virus that carries genes between bacteria. She also invented a key method for studying bacteria. She received far less credit than the men she worked with.
 - e.g. About 8 of every 100 parts of human DNA came from viruses that infected our ancestors long ago.
 - **W. Ford Doolittle, a Canadian biologist, in 1999:** So many genes have moved sideways that the early history of life cannot be drawn as a tree at all. For microbes it is a net. Asking which bacterium is 'closest' to which may have no single answer.
 - **Scientists who defend the tree, such as those who built trees from many core genes:** The genes that run the basic machinery of the cell are rarely passed sideways. Trees built from these core genes agree with each other well. So there is a real tree of cell lines, with sideways transfers laid over it like vines on branches.
-### Before the microscope, several traditions reasoned that unseen life must exist · *idea*
-**Definition:** Long before anyone saw a microbe, thinkers in India and elsewhere proposed that living beings too small to see fill the world. These were ideas reached by reasoning and not by observation.
+### Microbes at work · *defined*
+**In short:** People put microbes to work: clean water, cooking gas, medicines and tests.
 
-Nobody saw a microbe before the 1600s. Yet the thought of unseen life is much older. Jain teachers in India, more than two thousand years ago, taught that the world is packed with living beings too small for the eye. They taught that such beings live in earth, water, air and fire, and in every root and sprout. Out of care for them, Jain monks and nuns strain their drinking water and sweep the path before they step. In Rome, about 36 BCE, the writer Marcus Varro warned against building near swamps. He wrote that tiny creatures too small to see breed there, float in the air and enter the body through the mouth and nose. These ideas were not tested, and they are not the same as modern microbiology.
-- e.g. Jain texts speak of nigoda, the smallest beings, countless numbers of whom share a single body.
-- e.g. Old Ayurvedic texts such as the Charaka Samhita list small creatures called krimi, inside the body and outside it. By the usual reading, some of them are too small to see.
-- e.g. In 1546 the Italian doctor Girolamo Fracastoro wrote that diseases spread by 'seeds' passed from person to person.
-- **Jain teachers and scholars:** The teaching of unseen beings is first a teaching about how to live. Every being, however small, wants to live and can suffer. The right response is care in every act. On this view the microscope later showed something the tradition had long asked people to respect.
-- **Historians of science:** An idea and a discovery are different things. These thinkers reasoned well, and some of their advice was sound. But they had no way to check, and their unseen beings differ from bacteria in many details. It is unfair both to the past and to science to say they 'already knew'.
-### People put microbes to work: clean water, cooking gas, medicines and tests · *defined*
 **Definition:** Biotechnology is the use of living beings, often microbes, to make useful things or to do useful work.
 
-In a sewage works, air is bubbled through dirty water, and bacteria eat the waste. In a gobar gas plant, cow dung is sealed in a tank without air. Archaea in the dung make methane, which is piped to a kitchen stove. Since 1978 scientists have also changed the DNA of microbes to make them produce medicines. Most of the insulin that people with diabetes take is made by bacteria or yeast who carry the human instructions for insulin. In the early 1970s Ananda Mohan Chakrabarty, born in West Bengal, bred a bacterium who broke down crude oil faster than any found in nature. He asked for a patent, which is legal ownership of an invention. In 1980 the highest court of the United States agreed, by five judges to four.
+Last, how people use these beings.
+
+In a sewage works, air is bubbled through dirty water, and bacteria eat the waste. In a gobar gas plant, cow dung is sealed in a tank without air. Archaea in the dung make methane, which is piped to a kitchen stove.
+
+Since 1978 scientists have also changed the DNA of microbes to make them produce medicines. Most of the insulin that people with diabetes take is made by bacteria or yeast who carry the human instructions for insulin.
+
+In the early 1970s Ananda Mohan Chakrabarty, born in West Bengal, bred a bacterium who broke down crude oil faster than any found in nature. He asked for a patent, which is legal ownership of an invention. In 1980 the highest court of the United States agreed, by five judges to four.
 - e.g. India has set up about 50 lakh household gobar gas plants, by government reports, though not all are still working.
 - e.g. Bacteria defend themselves against viruses. They store a short piece of each attacker's DNA, like a wanted poster. The Spanish scientist Francisco Mojica worked out what these stored pieces were for. In 2012 Jennifer Doudna and Emmanuelle Charpentier turned the system into a tool for changing DNA.
 - e.g. Albert Schatz, a student, found the medicine streptomycin in a soil microbe in 1943. His supervisor Selman Waksman received the Nobel Prize alone, and Schatz went to court for a share of the credit.
