@@ -60,26 +60,60 @@
 - **Decline**: A fall in numbers over time. *e.g.* Fewer fireflies in a street than there were years ago would be a decline, if counted the same way each year.
 
 ## Explanations
-### An insect is an animal with six legs and a body in three parts · *defined*
+### Insect · *defined*
+**In short:** An insect has six legs and a body in three parts.
+
 **Definition:** An insect is an animal whose adult body has three parts, called the head, the thorax and the abdomen, with six legs joined to the thorax.
 
-Look closely at an ant. The body has three parts with narrow waists between them. The front part is the head. It carries the eyes, the mouth and two feelers called antennae. The middle part is the thorax. All six legs join the body here, and so do the wings in insects who have wings. The back part is the abdomen. It holds the stomach, and in females the eggs. Count six legs and three body parts on an adult, and you have found an insect. Ants, bees, butterflies, beetles, flies, mosquitoes, grasshoppers and cockroaches all pass this test.
+This lesson is about insects, so we begin with how to spot one.
+
+Look closely at an ant. The body has three parts with narrow waists between them. The front part is the head. It carries the eyes, the mouth and two feelers called antennae.
+
+The middle part is the thorax. All six legs join the body here, and so do the wings in insects who have wings. The back part is the abdomen. It holds the stomach, and in females the eggs.
+
+Now count. Six legs and three body parts on an adult means an insect. Ants, bees, butterflies, beetles, flies, mosquitoes, grasshoppers and cockroaches all pass this test.
 - e.g. An ant: three clear parts, six legs, two bent antennae.
 - e.g. A housefly: six legs and two wings, all joined to the thorax.
 - e.g. A beetle's three parts are hidden under hard wing covers, but turn a beetle picture over and the six legs show.
 - e.g. Scientists have named about ten lakh kinds of insects so far. That is more than half of all the kinds of animals with names.
-### An insect wears the skeleton on the outside, and must shed it to grow · *defined*
-**Definition:** An exoskeleton is a hard cover on the outside of an animal's body that does the job of a skeleton. Moulting is shedding the old exoskeleton so that a bigger one can harden.
+### Exoskeleton · *defined*
+**In short:** An insect wears the skeleton on the outside, like armour.
 
-Your bones are inside you, with muscles around them. An insect is built the other way round. The hard part is on the outside, like a suit of armour, and the muscles are inside. This outside skeleton is called an exoskeleton. It is made of a tough, light material called chitin. It keeps the insect from drying out and holds the body in shape. But armour cannot stretch. So a growing insect grows a new soft skin underneath, splits the old one and climbs out. Then the insect swells up with air and waits for the new skin to harden. This is called moulting. Until the new skin hardens, the insect is soft and easy to hurt.
+**Definition:** An exoskeleton is a hard cover on the outside of an animal's body that does the job of a skeleton.
+
+Now that we can spot an insect, let us look at what covers the body.
+
+Feel your arm. Your bones are inside you, with muscles around them. An insect is built the other way round. The hard part is on the outside, like a suit of armour, and the muscles are inside.
+
+This outside skeleton is called an exoskeleton. It is made of a tough, light material called chitin. It keeps the insect from drying out and holds the body in shape.
+
+But armour cannot stretch. How can a growing insect fit inside armour? The next card answers that.
+- e.g. A beetle's wing covers are chitin. They are so light and strong that engineers study them for building materials.
+### Moulting · *defined*
+**In short:** To grow, an insect splits the old skin and climbs out.
+
+**Definition:** Moulting is shedding the old exoskeleton so that a bigger one can harden.
+
+Armour cannot stretch, so how does an insect grow?
+
+Think of outgrowing a school shirt. A growing insect makes a new soft skin underneath, splits the old one and climbs out.
+
+Then the insect swells up with air and waits for the new skin to harden. This shedding is called moulting. Until the new skin hardens, the insect is soft and easy to hurt.
 - e.g. The brown, empty shell clinging to a tree trunk in the rains is the moulted skin of a cicada.
 - e.g. A silkworm moults four times before spinning a cocoon.
 - e.g. A cockroach who has just moulted is white for a few hours.
-- e.g. A beetle's wing covers are chitin. They are so light and strong that engineers study them for building materials.
-### Not every small crawling animal is an insect · *defined*
+### Arthropods · *defined*
+**In short:** Many small animals are not insects. Count their legs.
+
 **Definition:** Insects belong to a larger group called arthropods, the animals with jointed legs and an exoskeleton. Spiders, centipedes, crabs and prawns are arthropods who are not insects.
 
-Count before you name. A spider has eight legs and a body in two parts, so a spider is not an insect. A centipede has dozens of legs. A woodlouse, who rolls into a ball, has fourteen and is closer to a prawn than to a beetle. All of these have jointed legs and a skeleton outside. Scientists put them, with insects, in a big group called arthropods. An earthworm and a snail have no legs at all and are not arthropods. In daily talk we lump them together as 'keeda', 'poochi' or 'bug'. That word tells you the animal is small. It does not tell you who the animal is.
+We can now test any small animal against the insect rule. Try it.
+
+A spider has eight legs and a body in two parts, so a spider is not an insect. A centipede has dozens of legs. A woodlouse, who rolls into a ball, has fourteen and is closer to a prawn than to a beetle.
+
+All of these have jointed legs and a skeleton outside, like insects. Scientists put them together in a big group called arthropods. An earthworm and a snail have no legs at all and are not arthropods.
+
+In daily talk we lump them together as 'keeda', 'poochi' or 'bug'. That word tells you the animal is small. It does not tell you who the animal is.
 - e.g. Spider: 8 legs, 2 body parts, no antennae.
 - e.g. Centipede: one pair of legs on almost every part of a long body.
 - e.g. Scorpions, ticks and mites have 8 legs, like spiders.
@@ -88,57 +122,124 @@ Count before you name. A spider has eight legs and a body in two parts, so a spi
 - **Scientists who classify animals, following Carl Linnaeus in 1758 and DNA studies since the 1990s:** Animals are sorted by how their bodies are built and by how closely they are related. On this sorting, an ant is nearer to a prawn than to a spider.
 - **The Jain text Tattvartha Sutra by Umasvati, chapter 2, sutras 23 and 24:** Living beings are sorted by how many senses they have. Worms have two, touch and taste. Ants add smell. Bees add sight. Beings such as humans add hearing. This is a sorting by experience, and its aim is to help people avoid harming any of them. Scientists today find that ants and bees have more senses than this list gives them.
 - **Farmers and gardeners:** They often sort small animals by what they do: who eats the crop, who eats the eaters, who carries pollen. This sorting is useful in a field, and one animal can move from one group to another.
-### Six legs walk as two tripods, so a walking insect never tips over · *defined*
+### The tripod walk · *defined*
+**In short:** Six legs walk in two groups of three, so an insect stays steady.
+
 **Definition:** In the tripod walk, an insect moves three legs at a time while the other three stay on the ground, making a steady triangle.
 
-A stool with three legs never wobbles. Insects walk using this fact. A walking ant lifts three legs together: the front and back legs on one side and the middle leg on the other. The other three legs stay down and make a triangle, like a stool. Then the two sets swap. So at every moment the insect stands on a steady tripod. This works on a wall, a ceiling or a shaking leaf. Feet with tiny claws and sticky pads do the rest. Six is the smallest number of legs that gives a tripod on the ground and a tripod in the air.
+Now we know an insect has six legs, let us see how she uses them.
+
+Think of a stool with three legs. It never wobbles. Insects walk using this fact.
+
+A walking ant lifts three legs together: the front and back legs on one side and the middle leg on the other. The other three legs stay down and make a triangle, like a stool. Then the two sets swap. So at every moment the insect stands on a steady tripod.
+
+This works on a wall, a ceiling or a shaking leaf, because feet with tiny claws and sticky pads do the rest. Six is the smallest number of legs that gives a tripod on the ground and a tripod in the air.
 - e.g. A cockroach can run about fifty body lengths in one second using the tripod walk.
 - e.g. Engineers build six-legged robots that walk on tripods over rubble where wheels get stuck.
 - e.g. A fly on a window pane holds on with pads on the feet that are covered in tiny hairs.
 - e.g. A praying mantis walks on four legs and keeps the front two for catching prey.
 - **Engineers who build walking robots, such as Robert Full's group in California since the 1990s:** They filmed running cockroaches and copied the tripod walk in machines. They found the legs act like springs, so the insect stays steady without the brain correcting every step.
 - **Scientists who study insect walking closely:** Insects do not use the tripod all the time. A slow or heavily loaded insect keeps four or five feet down, and an insect who loses a leg changes the pattern at once. The walk is chosen from moment to moment.
-### Antennae smell, taste, touch and feel the air · *defined*
+### Antennae · *defined*
+**In short:** An insect's two feelers smell, taste and touch.
+
 **Definition:** Antennae are the two jointed feelers on an insect's head. They carry thousands of sensors for smell, taste, touch and movement of the air.
 
-An insect has no nose. The two antennae do that job and several more. They are covered in tiny hairs and pits, and each one is a sensor. Some catch smells floating in the air. Some taste what they touch. Some feel wind, warmth or dampness. An ant who finds food lays a trail of smell on the way home. Her sisters follow it with their antennae, tapping the ground. Rub a finger across an ant trail and the ants stop and search, because you have wiped the smell away. Male moths have feathery antennae, with more room for sensors.
-- e.g. A female silk moth gives off a smell that a male can detect from far away. In 1959 the German chemist Adolf Butenandt worked out what this smell is made of. It was the first such signal smell, called a pheromone, ever identified.
+Back on the head, there are two feelers called antennae. What do they do?
+
+An insect has no nose. The two antennae do that job and several more. They are covered in tiny hairs and pits, and each one is a sensor.
+
+Some catch smells floating in the air. Some taste what they touch. Some feel wind, warmth or dampness. Male moths have feathery antennae, with more room for sensors.
+
+Smell is the sense insects use most to talk to each other. The next card shows how.
 - e.g. Two ants who meet touch antennae to check that they smell of the same nest.
 - e.g. A mosquito finds you partly by the gas you breathe out, sensed by her antennae and mouthparts.
 - e.g. A cricket hears with ears on the front legs. Insects carry their sensors in places we do not expect.
-### Compound eyes: thousands of small eyes, and colours we cannot see · *defined*
-**Definition:** a compound eye is an eye made of many tiny lenses packed together, each one looking in a slightly different direction.
+### Pheromones · *defined*
+**In short:** Insects send messages to each other in smell.
 
-Your eye has one lens. A dragonfly's eye has up to about 30,000, packed like the cells of a honeycomb. This is a compound eye. Each lens sees one small patch, and the brain joins the patches. The picture is less sharp than yours. It is far better at catching movement, which is why a fly is gone before your hand lands. Insects also see different colours. Bees do not see red well, but they see ultraviolet, a colour our eyes cannot detect. Many flowers that look plain yellow to us have ultraviolet marks that point to the nectar. A bee sees the marks.
+**Definition:** A pheromone is a smell that an animal gives off as a message to others of her own kind.
+
+Antennae can read smell, so an insect can also send a message in smell.
+
+Picture an ant who finds food. On the way home she lays a trail of smell. Her sisters follow it with their antennae, tapping the ground. Rub a finger across an ant trail and the ants stop and search, because you have wiped the smell away.
+
+A smell message like this is called a pheromone. Moths use them too, across great distances. The first pheromone ever identified was a moth's, in 1959.
+- e.g. A female silk moth gives off a smell that a male can detect from far away. In 1959 the German chemist Adolf Butenandt worked out what this smell is made of. It was the first such signal smell, called a pheromone, ever identified.
+- e.g. Two ants who meet touch antennae to check that they smell of the same nest.
+### Compound eyes · *defined*
+**In short:** An insect's eye is made of thousands of tiny lenses.
+
+**Definition:** A compound eye is an eye made of many tiny lenses packed together, each one looking in a slightly different direction.
+
+Antennae sense smell. Now for sight, which insects do in a very different way from us.
+
+Your eye has one lens. A dragonfly's eye has up to about 30,000, packed like the cells of a honeycomb. This is a compound eye.
+
+Each lens sees one small patch, and the brain joins the patches. The picture is less sharp than yours. It is far better at catching movement, which is why a fly is gone before your hand lands.
 - e.g. A worker honeybee has about 5,000 lenses in each compound eye, and three small single eyes on top of the head as well.
-- e.g. In 1914 the Austrian scientist Karl von Frisch trained bees to come to blue cards among grey cards, and so showed that bees see colour.
 - e.g. A fly can tell apart flashes of light that are too quick for our eyes to separate.
 - e.g. Engineers have built small cameras shaped like compound eyes to see all around at once.
+### Seeing ultraviolet · *defined*
+**In short:** Bees see a colour we cannot see: ultraviolet.
+
+**Definition:** Ultraviolet is a kind of light that bees can see and our eyes cannot.
+
+Insect eyes also pick up different light from ours.
+
+Take a flower that looks plain yellow to you. Many such flowers have ultraviolet marks that point to the sweet drink inside. Bees do not see red well, but they see ultraviolet, so a bee sees the marks.
+
+So a bee and a child looking at one flower see two different flowers. Both pictures are real, and each is only part of the whole.
+- e.g. In 1914 the Austrian scientist Karl von Frisch trained bees to come to blue cards among grey cards, and so showed that bees see colour.
 - **Scientists who measure eyes:** A flower gives off light of many kinds. A human eye picks up some of it and a bee's eye picks up a different part. Both are correct measurements of the same flower.
 - **Jakob von Uexküll, an Estonian-German biologist, in 1934:** Each animal lives in a world built by the animal's own senses. He called this world the Umwelt. The meadow of a bee and the meadow of a child are, in experience, two different meadows.
 - **Jain thinkers, in the teaching called anekantavada:** Any one view of a thing is partial. A full account needs many viewpoints together. The bee's flower and the child's flower are both true and both incomplete.
-### Insects breathe through holes along their sides, with no lungs · *defined*
+### Spiracles and air tubes · *defined*
+**In short:** Insects breathe through holes in their sides, with no lungs.
+
 **Definition:** Spiracles are small breathing holes along the sides of an insect's body. They open into thin air tubes called tracheae, which carry air to every part of the body.
 
-An insect does not breathe through the mouth, and has no lungs. Look at a caterpillar's side and you may see a row of small dots. These are breathing holes, called spiracles. Each one opens into a tube. The tubes branch again and again, growing thinner, until they reach every muscle. Air goes straight to where it is needed. In your body, blood carries oxygen from the lungs. In an insect, the tubes deliver the air directly, and the blood has other work. An insect can close the spiracles to save water. Many insects also pump the abdomen to push air through.
+Eyes and feelers bring news in. Now, how does an insect breathe?
+
+An insect does not breathe through the mouth, and has no lungs. Look at a caterpillar's side and you may see a row of small dots. These are breathing holes, called spiracles. Each one opens into a tube called a trachea.
+
+The tubes branch again and again, growing thinner, until they reach every muscle. In your body, blood carries oxygen from the lungs. In an insect, the tubes deliver the air directly, and the blood has other work.
+
+An insect can close the spiracles to save water. Many insects also pump the abdomen to push air through.
 - e.g. A grasshopper's abdomen can be seen pumping in and out as the insect breathes.
 - e.g. Mosquito young live under water and hang from the surface, breathing through a short tube like a snorkel.
 - e.g. A diving beetle carries a bubble of air under the wing covers and breathes from it.
 - e.g. On a large grasshopper you can find the spiracles with a magnifying glass, as small dots along her side.
-### Why is no insect as big as a dog? Scientists give three answers · *debated*
+### Why insects stay small · *debated*
+**In short:** No insect is as big as a dog. Scientists give three answers.
+
 **Definition:** The size of an animal is limited by how the body gets air, holds itself up and escapes being eaten.
 
-The heaviest insects alive weigh less than a small mango. Yet rocks hold fossils of an insect like a dragonfly with wings about 70 centimetres across. Their name is Meganeura, and they lived about 30 crore years ago. So insects were once much larger. Why not now? Scientists have three main answers. One is breathing. Air creeps slowly down long tubes, and a big body needs long tubes. A second is moulting. A big insect who has just shed the old skin would sag under their own weight. A third is birds, who hunt large flying insects. The answers may all be partly right.
+Air tubes lead us to a puzzle about size.
+
+The heaviest insects alive weigh less than a small mango. Yet rocks hold fossils of an insect like a dragonfly with wings about 70 centimetres across. Their name is Meganeura, and they lived about 30 crore years ago. So insects were once much larger. Why not now?
+
+Scientists have three main answers. One is breathing. Air creeps slowly down long tubes, and a big body needs long tubes. A second is moulting. A big insect who has just shed the old skin would sag under their own weight. A third is birds, who hunt large flying insects.
+
+The answers may all be partly right.
 - e.g. The Atlas moth of Indian forests has wings about 25 centimetres across, among the widest of any living insect, yet weighs only a few grams.
 - e.g. The giant weta of New Zealand, one of the heaviest insects, can weigh more than a sparrow.
 - e.g. The smallest insects, fairy wasps, are smaller than a full stop.
 - **Jon Harrison and Alexander Kaiser, American scientists, in 2007:** They X-rayed beetles of many sizes. In bigger beetles the air tubes took up a larger and larger share of the room inside the legs. In the age of Meganeura the air held more oxygen than today, so thinner tubes were enough and bodies could be larger.
 - **Matthew Clapham and Jered Karr, in 2012:** They measured more than 10,000 fossil insect wings. Insect size followed oxygen for a long time. Then, about 15 crore years ago, birds appeared, and the largest flying insects grew smaller even though oxygen rose. Being hunted mattered.
 - **Scientists who study the exoskeleton:** An outside skeleton must get much thicker as a body gets larger. A large insect, soft just after a moult, could not stand up on land. Large relatives of insects, such as crabs, live in water, which holds them up.
-### Insects were the first animals to fly, and nobody is sure where wings came from · *debated*
+### Wings and flight · *debated*
+**In short:** Insects flew first, and nobody is sure where wings came from.
+
 **Definition:** Insect wings are thin, stiff sheets of exoskeleton moved by muscles in the thorax. They are not changed legs, as the wings of birds and bats are.
 
-Insects were flying more than 30 crore years ago. That is long before any bird, bat or flying reptile. A bird's wing is a changed arm. An insect's wing is something else. An insect kept all six legs and grew wings as well. So where did the wings come from? No fossil shows the first small wing. Scientists have argued about this for more than a hundred years. Wings changed everything for insects. A flying insect can escape, find a mate and reach a new plant far away. Most kinds of insects alive today have wings.
+The biggest insects of the past were flyers, so let us turn to wings.
+
+Insects were flying more than 30 crore years ago. That is long before any bird, bat or flying reptile. A bird's wing is a changed arm. An insect kept all six legs and grew wings as well.
+
+So where did the wings come from? No fossil shows the first small wing. Scientists have argued about this for more than a hundred years.
+
+Wings changed everything for insects. A flying insect can escape, find a mate and reach a new plant far away. Most kinds of insects alive today have wings.
 - e.g. A housefly beats her wings nearly two hundred times a second. That is the buzz you hear.
 - e.g. A dragonfly moves the four wings separately and can hover, fly backwards and turn on the spot.
 - e.g. A beetle's front wings are hard covers. The thin back wings unfold from under them for flight.
@@ -146,40 +247,82 @@ Insects were flying more than 30 crore years ago. That is long before any bird, 
 - **Scientists who support the 'body wall' idea, first suggested in the 1800s:** Wings began as flat flaps growing out from the back of the thorax. The flaps first helped insects glide down from tall plants, and later gained hinges and muscles.
 - **Scientists who support the 'gill' idea, such as Jarmila Kukalová-Peck from the 1970s:** Wings began as movable flaps near the legs of water-living ancestors, like the gills of young mayflies today. These flaps already had joints and muscles.
 - **Scientists studying genes since about 2010, such as Yoshinori Tomoyasu's group:** In winged insects, the genes that build a wing switch on in two places: on the back wall and near the leg. This suggests that wings were made by two older body parts joining. Many researchers now favour this, and it is still being tested.
-### Growing up in four stages: the silk moth · *defined*
+### Complete metamorphosis · *defined*
+**In short:** Some insects grow up in four stages and change completely.
+
 **Definition:** Complete metamorphosis is growing up in four stages: egg, larva, pupa and adult. The larva and the adult look entirely different.
 
-A silk moth begins as an egg the size of a mustard seed. Out comes a larva, the silkworm, only a few millimetres long. The silkworm does one thing: eat mulberry leaves. In about four weeks the silkworm moults four times and grows to about ten thousand times the first weight. Then the silkworm spins a cocoon from one unbroken thread. Inside, the silkworm becomes a pupa, and the body is rebuilt. About two weeks later a moth comes out. The moth has wings and feathery antennae and no working mouth. The moth never eats. The moth's work is to mate and lay eggs.
+Wings belong to adults. So how does a young insect become one? Follow a silk moth.
+
+It begins as an egg the size of a mustard seed. Out comes a larva, the silkworm, only a few millimetres long. The silkworm does one thing: eat mulberry leaves. In about four weeks the silkworm moults four times and grows to about ten thousand times the first weight.
+
+Then the silkworm spins a cocoon from one unbroken thread. Inside, the silkworm becomes a pupa, and the body is rebuilt.
+
+About two weeks later a moth comes out. The moth has wings and feathery antennae and no working mouth. The moth never eats. The moth's work is to mate and lay eggs.
 - e.g. Butterflies, beetles, flies, ants, bees and mosquitoes all grow up in these four stages.
 - e.g. A fly's larva is called a maggot. A beetle's is called a grub. A mosquito's is called a wriggler.
 - e.g. The thread of one silk cocoon is often several hundred metres long, and can be about a kilometre.
 - e.g. Caterpillars and butterflies eat different food, so the young do not take food from their parents.
 - **Most biologists today:** The larva is built for eating and growing, and the adult for travelling and breeding. Dividing a life in two lets each stage do one job very well, and may be why insects with four stages have so many kinds.
 - **Aristotle, in his History of Animals, about 350 BCE:** He thought a caterpillar was a kind of soft egg that had not finished forming, and that the butterfly was the real animal. For about two thousand years many scholars agreed. Modern studies show the larva is a full animal with senses and memory of their own.
-### Growing up in three stages, and young who live in water · *defined*
+### Incomplete metamorphosis · *defined*
+**In short:** Other insects grow up in three stages, and some young live in water.
+
 **Definition:** Incomplete metamorphosis is growing up in three stages: egg, nymph and adult. A nymph is a young insect who looks much like the adult but has no working wings.
 
-Not every insect has a pupa. A grasshopper's egg hatches into a nymph. The nymph looks like a small grasshopper with tiny wing buds. With each moult the nymph grows, and the wings grow too. After the last moult the wings work. Cockroaches, crickets, bugs and termites grow this way. Dragonflies do too, with a surprise. A dragonfly nymph lives under water, breathing with gills and hunting tadpoles. After months or years the nymph climbs a reed and moults one last time. An adult dragonfly flies away. Mosquitoes grow up in four stages, and three of them are spent in still water.
+Not every insect has a pupa. Compare the grasshopper.
+
+A grasshopper's egg hatches into a nymph. The nymph looks like a small grasshopper with tiny wing buds. With each moult the nymph grows, and the wings grow too. After the last moult the wings work.
+
+Cockroaches, crickets, bugs and termites grow this way. Dragonflies do too, with a surprise. A dragonfly nymph lives under water, breathing with gills and hunting tadpoles. After months or years the nymph climbs a reed and moults one last time. An adult dragonfly flies away.
+
+Mosquitoes grow up in four stages, and three of them are spent in still water.
 - e.g. The empty skins on reeds beside a pond are left by dragonflies who have just become adults.
 - e.g. A mosquito can grow from egg to adult in about eight to ten days in warm weather. That is why standing water is emptied every week.
 - e.g. Some cicadas in North America live under the ground as nymphs for 13 or 17 years and come out all together.
 - e.g. A termite nymph looks like a small, pale adult from the first day.
-### Bees and other insects carry pollen, and much of our food depends on them · *defined*
-**Definition:** Pollination is the moving of pollen, a fine powder, from one flower to another of the same kind. This lets the plant make seeds and fruits. An animal who does this is called a pollinator.
+### Pollination · *defined*
+**In short:** Insects carry pollen between flowers, so plants can make fruit.
 
-A flower makes a fine powder called pollen. For a seed to form, pollen must reach another flower of the same kind. Plants cannot walk, so many pay insects to do this job. The payment is nectar, a sweet drink. A bee pushes into a flower for nectar and gets dusted with pollen. At the next flower some pollen rubs off. A fruit can now grow. Of the main kinds of crops that people grow for food, about three out of four give more or better food when animals pollinate them. Most of those animals are insects. Honeybees do part of this work. Wild bees, flies, moths, beetles and wasps do the rest.
+**Definition:** Pollination is the moving of pollen, a fine powder, from one flower to another of the same kind. This lets the plant make seeds and fruits.
+
+Grown insects need food, and plants have found a way to pay them.
+
+A flower makes a fine powder called pollen. To make a seed, a flower needs pollen from a second flower of the same kind. Plants cannot walk, so many pay insects to carry it. The payment is nectar, a sweet drink.
+
+A bee pushes into a flower for nectar and gets dusted with pollen. At the next flower some pollen rubs off. A fruit can now grow.
+
+Of the main kinds of crops that people grow for food, about three out of four give more or better food when animals pollinate them. Most of those animals are insects.
 - e.g. Mango flowers are pollinated mostly by flies. Cocoa, for chocolate, is pollinated by midges smaller than a sesame seed.
 - e.g. Mustard, sunflower, apple, cardamom, coffee, brinjal and pumpkin all give more with insect visits.
 - e.g. Rice, wheat and maize do not need insects. Their pollen stays in the same flower or travels on the wind.
+- **Alexandra-Maria Klein and colleagues, in 2007:** They checked the world's leading food crops one by one. Of 115 crops, 87 depend at least partly on animal pollinators. By weight, though, most food comes from grains that do not need insects. Insects matter most for fruits, vegetables, nuts, spices and oils.
+- **Christian Konrad Sprengel, a German teacher, in 1793:** He was the first to show that flowers' colours, scents and nectar are there to draw insects. His book was ignored for decades. Charles Darwin later praised his work.
+### Pollinators · *defined*
+**In short:** Bees, flies, moths, beetles and wasps all carry pollen.
+
+**Definition:** A pollinator is an animal who carries pollen from flower to flower.
+
+So who does the carrying? Honeybees do part of this work. Wild bees, flies, moths, beetles and wasps do the rest.
+
+Some partnerships are exact. A few plants have only one pollinator, and that pollinator lives nowhere else. The fig trees of India show this well.
+
+Next time you pass a flowering plant, watch who visits.
 - e.g. India has several native honeybees. The rock bee builds one huge comb on cliffs and tall trees. The others are the Indian hive bee, the little bee and the tiny stingless bees.
 - e.g. Each wild kind of fig tree, including the banyan and the peepal, is pollinated by its own kind of tiny wasp, who lives nowhere else.
-- **Alexandra-Maria Klein and colleagues, in 2007:** They checked the world's leading food crops one by one. Of 115 crops, 87 depend at least partly on animal pollinators. By weight, though, most food comes from grains that do not need insects. Insects matter most for fruits, vegetables, nuts, spices and oils.
 - **Renee Borges and other ecologists in India:** They study figs and fig wasps and find that neither can have young without the other. Pollination is a deal that both sides have shaped over a very long time, and each side also tries to get more than they give.
-- **Christian Konrad Sprengel, a German teacher, in 1793:** He was the first to show that flowers' colours, scents and nectar are there to draw insects. His book was ignored for decades. Charles Darwin later praised his work.
-### A beehive is a family of sisters, and for two thousand years people thought a king ruled it · *defined*
+### The honeybee colony · *defined*
+**In short:** A hive is one family of sisters, with one mother, the queen.
+
 **Definition:** A honeybee colony is one family. It has one queen, who lays the eggs, thousands of workers, who are her daughters, and some males, called drones.
 
-A hive holds one large bee, thousands of workers and a few hundred males. The large bee is the mother of all the others. She lays the eggs. Every worker is female. Workers build the wax comb, feed the young, guard the door and collect nectar and pollen. The males do none of this work. Their one job is to mate with a new queen. The queen does not give orders. Workers decide most things together, such as where to build a new home. For about two thousand years, scholars wrote that the large bee was a king. They assumed that a leader must be male.
+Bees are the best-known pollinators, so let us look inside their home.
+
+A hive holds one large bee, thousands of workers and a few hundred males. The large bee is the mother of all the others. She lays the eggs, and she is called the queen.
+
+Every worker is female. Workers build the wax comb, feed the young, guard the door and collect nectar and pollen. The males, called drones, do none of this work. Their one job is to mate with a new queen.
+
+The queen does not give orders. Workers decide most things together, such as where to build a new home. For about two thousand years, scholars wrote that the large bee was a king. They assumed that a leader must be male.
 - e.g. Ants and many wasps also live as families of sisters with one or more egg-laying queens. Termite families have a queen and a king.
 - e.g. A worker honeybee in summer lives about six weeks. A queen can live several years.
 - e.g. Most kinds of bees do not live in hives at all. A carpenter bee nests alone in a hole in wood.
@@ -188,10 +331,18 @@ A hive holds one large bee, thousands of workers and a few hundred males. The la
 - **Luis Méndez de Torres in Spain in 1586, Charles Butler in England in 1609 and Jan Swammerdam in the Netherlands in the 1670s:** Méndez de Torres wrote that the large bee lays the eggs. Butler called his book 'The Feminine Monarchie'. Swammerdam cut open the large bee under a microscope and found eggs inside. The king was a queen.
 - **The Qur'an, chapter 16, 'The Bee', verses 68 and 69:** The verses speak to the bee who builds homes in hills and trees and makes a drink of many colours. In the Arabic, the words that address the bee are in the female form.
 - **Thomas Seeley, an American scientist, in his 2010 book 'Honeybee Democracy':** When a swarm needs a new home, a few hundred scout bees visit different places and each dances for the one she found. Support builds for the best place until enough scouts agree. The queen takes no part in the choice.
-### The waggle dance: how a bee tells her sisters where the flowers are · *defined*
+### The waggle dance · *defined*
+**In short:** A bee dances to tell her sisters where the flowers are.
+
 **Definition:** The waggle dance is a movement a honeybee makes on the comb. Its direction shows the direction of food compared with the Sun, and its length shows the distance.
 
-A bee who finds a field of flowers flies home and dances on the comb in the dark hive. She runs in a straight line, waggling her abdomen, then circles back and does it again. Her sisters crowd round and follow with their antennae. If she runs straight up the comb, the flowers are towards the Sun. If she runs at an angle to the left, they are that angle to the left of the Sun. The longer the waggle, the farther the flowers. Karl von Frisch worked this out in the 1940s. Many scientists did not believe it, and the argument lasted forty years.
+Workers collect nectar, but how do they find the flowers? Bees tell each other.
+
+A bee who finds a field of flowers flies home and dances on the comb in the dark hive. She runs in a straight line, waggling her abdomen, then circles back and does it again. Her sisters crowd round and follow with their antennae.
+
+The dance is a map. If she runs straight up the comb, the flowers are towards the Sun. If she runs at an angle to the left, they are that angle to the left of the Sun. The longer the waggle, the farther the flowers.
+
+Karl von Frisch worked this out in the 1940s. Many scientists did not believe it, and the argument lasted forty years.
 - e.g. For one kind of honeybee, a waggle lasting about one second means roughly a kilometre. Different kinds of honeybees use different scales.
 - e.g. The Indian rock bee dances on the open face of the comb, in the light.
 - e.g. Stingless bees do not waggle-dance. Many of them lay scent trails.
@@ -199,40 +350,90 @@ A bee who finds a field of flowers flies home and dances on the comb in the dark
 - **Karl von Frisch, in the 1940s:** He put out dishes of sugar water at measured distances and directions and watched the dances through a glass wall. The dance matched the place. He concluded that the dance is a message that other bees read.
 - **Adrian Wenner and Patrick Wells, American scientists, from 1967:** They agreed the dance matches the place. They doubted that other bees use the dance. In their tests, new bees seemed to find food by the smell on the dancer's body. They argued that a dance 'language' was more than the evidence showed.
 - **Axel Michelsen in Denmark in 1989, and Joe Riley's team in England in 2005:** Michelsen built a small model bee that danced with no flower smell on the model. Real bees flew where the model pointed. Riley's team fixed tiny radar tags on bees who had followed a dance and tracked them flying straight towards the right place. Most scientists now accept that bees read the dance, and that smell helps them at the end.
-### Silk is a thread spun by a caterpillar, and making silk raises a hard question · *defined*
+### Silk · *defined*
+**In short:** Silk is a long thread that a silkworm spins into a cocoon.
+
 **Definition:** Silk is the thread a silkworm spins to make a cocoon. Rearing silk moths for their thread is called sericulture.
 
-A silkworm spins a cocoon from one long thread of protein, pushed out near the mouth. People learnt to unwind that thread and weave it. Silk threads have been found at Harappa and Chanhu-daro, from more than 4,000 years ago, made by wild silk moths. In China, people were keeping silk moths about 5,000 years ago. India makes four kinds of silk. Mulberry silk comes mostly from Karnataka. Tasar is gathered by Adivasi families in the forests of Jharkhand and Chhattisgarh. Eri and golden muga come from Assam. Here is the hard part. To unwind one whole thread, the cocoon is heated before the moth comes out, and the pupa inside dies.
+We met the silkworm's cocoon in the four-stage card. People noticed it too.
+
+A silkworm spins a cocoon from one long thread of protein, pushed out near the mouth. People learnt to unwind that thread and weave it.
+
+Silk threads have been found at Harappa and Chanhu-daro, from more than 4,000 years ago, made by wild silk moths. In China, people were keeping silk moths about 5,000 years ago.
+
+India makes four kinds of silk. Mulberry silk comes mostly from Karnataka. Tasar is gathered by Adivasi families in the forests of Jharkhand and Chhattisgarh. Eri and golden muga come from Assam.
 - e.g. It takes about 2,500 to 3,000 cocoons to make one mulberry silk sari.
 - e.g. The mulberry silk moth has lived with people for so long that the moths can no longer fly or find food alone.
+- **Silk-rearing and weaving families, from Kanchipuram to Sualkuchi:** Sericulture feeds lakhs of families in India, many of them women working at home. The moths are cared for closely from egg to cocoon. A whole unbroken thread gives the smooth, strong cloth that people have valued for thousands of years.
+### The cost of silk · *debated*
+**In short:** Making whole silk thread usually ends the life of the pupa inside.
+
+**Definition:** Ahimsa silk is silk made after the moth has cut her own way out of the cocoon.
+
+Making silk is where the hard part begins.
+
+To unwind one whole thread, the cocoon is heated before the moth comes out, and the pupa inside dies.
+
+Is that right? People answer in different ways, and the views below set them side by side. One answer is to let the moth leave first and spin the broken cocoon like cotton. Another is to say that nobody yet knows what a pupa feels.
 - e.g. Eri cocoons are open at one end. The moth can leave, and the short threads are spun like cotton.
 - e.g. In Assam and other parts of the Northeast, eri pupae are also cooked and eaten, so little is wasted.
-- **Silk-rearing and weaving families, from Kanchipuram to Sualkuchi:** Sericulture feeds lakhs of families in India, many of them women working at home. The moths are cared for closely from egg to cocoon. A whole unbroken thread gives the smooth, strong cloth that people have valued for thousands of years.
 - **Jain teaching, and Mahatma Gandhi, who wrote against ordinary silk:** Taking a life for cloth breaks ahimsa, the rule of not harming. Many Jains do not wear silk. Gandhi asked people to choose cloth that needed no killing.
 - **Kusuma Rajaiah, a handloom officer from Telangana, since the 1990s:** He developed 'Ahimsa silk'. The moth is allowed to cut a way out, and the broken cocoon is spun into yarn. The cloth is less glossy and costs more, because the thread is in pieces and extra cocoons are needed.
 - **Scientists who study insect minds:** Whether a pupa feels anything during the heating is not known. A pupa's nervous system is being rebuilt, and nobody has a test that settles it.
-### Insects who hunt other insects: ladybirds, dragonflies and tiny wasps · *defined*
-**Definition:** A predator is an animal who hunts and eats other animals. Biological control is protecting crops by helping the predators of the insects who eat the crop.
+### Predators · *defined*
+**In short:** Some insects hunt and eat other insects.
 
-Look under a rose leaf and you may find aphids, small soft insects who suck the plant's juice. Look again in a week and there may be a ladybird. A ladybird and her larvae eat aphids, dozens in a day. Dragonflies catch mosquitoes in the air, and their nymphs eat mosquito young in the water. Tiny wasps lay their eggs inside caterpillars and aphids. A farmer who protects these hunters needs less spray. In 2008 the papaya mealybug reached Tamil Nadu and ruined papaya and mulberry fields. Sprays failed. In 2010 scientists in Bengaluru released a tiny wasp whose young grow inside the mealybug, and within about a year the fields recovered.
-- e.g. In 1888 orange trees in California were dying from a scale insect. Albert Koebele brought the vedalia ladybird from Australia, and within two years the trees were saved.
+**Definition:** A predator is an animal who hunts and eats other animals.
+
+Some insects eat plants. Other insects hunt them.
+
+Look under a rose leaf and you may find aphids, small soft insects who suck the plant's juice. Look again in a week and there may be a ladybird. A ladybird and her larvae eat aphids, dozens in a day.
+
+Dragonflies catch mosquitoes in the air, and their nymphs eat mosquito young in the water. Tiny wasps lay their eggs inside caterpillars and aphids.
 - e.g. Not every ladybird hunts. The hadda beetle, a ladybird with 28 spots, eats brinjal and potato leaves.
 - e.g. A praying mantis, a lacewing and a hoverfly larva are hunters too.
+### Biological control · *defined*
+**In short:** Protecting the hunters protects the crop, with no spray.
+
+**Definition:** Biological control is protecting crops by helping the predators of the insects who eat the crop.
+
+A farmer who protects these hunters needs less spray.
+
+In 2008 the papaya mealybug reached Tamil Nadu and ruined papaya and mulberry fields. Sprays failed. In 2010 scientists in Bengaluru released a tiny wasp whose young grow inside the mealybug. Within about a year the fields recovered.
+
+Not every release goes well, as the views below show.
+- e.g. In 1888 orange trees in California were dying from a scale insect. Albert Koebele brought the vedalia ladybird from Australia, and within two years the trees were saved.
 - e.g. Weaver ants are placed in orange trees in parts of Asia to guard the fruit, a practice written about in China in 304 CE.
 - **Farm scientists who practise biological control:** A released hunter keeps working for years at no cost, leaves no poison and is safe for bees. After the wasp spread, farmers could stop paying for sprays that had failed.
 - **Ecologists who study introductions that went wrong:** A hunter brought from far away may start eating local insects. The harlequin ladybird, released in Europe and North America to eat aphids, spread widely and pushed out native ladybirds. They ask for long testing before any release.
-### Insects who clean up: dung beetles, termites, ants and maggots · *defined*
+### Decomposers · *defined*
+**In short:** Insects clear away dung and dead things.
+
 **Definition:** A decomposer is a living being who breaks down dead plants, dead animals and dung, so that what they are made of returns to the soil.
 
-Every day, animals leave dung, leaves fall and bodies die. Insects do much of the clearing. Dung beetles shape dung into balls, roll them away and bury them as food for their young. That feeds the soil and lets air and water in. Termites eat dead wood, with the help of tiny living beings in their guts who digest it. Ants carry away dead insects. Fly maggots clean a dead animal down to the bones. Without these workers, fields and forests would lie buried in waste. Australia found this out. Its native dung beetles could not handle cow dung, and pats covered the pastures until other dung beetles were brought in from the 1960s.
+Hunters keep numbers down. Another group keeps the land clean.
+
+Every day, animals leave dung, leaves fall and bodies die. Insects do much of the clearing, and these clearers are called decomposers. Dung beetles shape dung into balls, roll them away and bury them as food for their young. That feeds the soil and lets air and water in.
+
+Termites eat dead wood, with the help of tiny living beings in their guts who digest it. Ants carry away dead insects. Fly maggots clean a dead animal down to the bones.
+
+Without these workers, fields and forests would lie buried in waste. Australia found this out. Its native dung beetles could not handle cow dung, and pats covered the pastures until other dung beetles were brought in from the 1960s.
 - e.g. In 2013 Marie Dacke and colleagues showed that some dung beetles roll their balls in a straight line at night by steering by the Milky Way.
 - e.g. A cow pat in an Indian field can be taken underground by beetles within days in the rains.
 - e.g. Hospitals sometimes use specially raised, clean maggots to clear dead tissue from wounds that will not heal.
 - e.g. Ants and termites turn and loosen soil, much as earthworms do.
-### Some insects carry illness: the mosquito, and how the proof was found in India · *defined*
+### Vectors and mosquitoes · *defined*
+**In short:** Some mosquitoes carry illness from one body to another.
+
 **Definition:** A vector is an animal who carries a germ from one body to another. Some mosquitoes are vectors of malaria and dengue.
 
-Only female mosquitoes bite. A female needs the protein in blood to make her eggs. The bite itches and does little harm. The harm comes from tiny living beings who ride inside some mosquitoes. One kind causes malaria, which kills about six lakh people a year across the world. For centuries people blamed bad air from swamps. In 1897, in Secunderabad, Ronald Ross found malaria parasites in the stomach wall of a mosquito who had fed on a patient. The surest protection needs no poison. Mosquito young grow in still water. Tip out every tray, pot and old tyre once a week, and sleep under a net.
+Not every insect helps. Some carry illness, and the mosquito is the best known.
+
+Only female mosquitoes bite. A female needs the protein in blood to make her eggs. The bite itches and does little harm. The harm comes from tiny living beings who ride inside some mosquitoes. Such a carrier is called a vector.
+
+One kind causes malaria, which kills about six lakh people a year across the world. For centuries people blamed bad air from swamps. In 1897, in Secunderabad, Ronald Ross found the tiny cause of malaria in the stomach wall of a mosquito who had fed on a patient.
+
+The surest protection needs no poison. Mosquito young grow in still water. Tip out every tray, pot and old tyre once a week, and sleep under a net.
 - e.g. The mosquitoes who carry dengue bite by day and breed in small pools of clean water, such as a flowerpot tray or a cooler.
 - e.g. Guppy and gambusia fish are put in ponds and wells to eat mosquito young.
 - e.g. A dragonfly nymph in a pond eats many mosquito young each day.
@@ -240,10 +441,18 @@ Only female mosquitoes bite. A female needs the protein in blood to make her egg
 - **Ronald Ross, a British army doctor born in Almora, in 1897 and 1898:** He received the Nobel Prize in 1902 for showing that mosquitoes carry malaria. He worked in Secunderabad and then in Calcutta.
 - **Historians who have studied his notebooks:** Ross relied on Indian helpers who are missing from most accounts. Husein Khan, a patient, let mosquitoes feed on him for a small payment. Kishori Mohan Bandyopadhyay worked beside Ross in the Calcutta laboratory. Giovanni Battista Grassi in Italy showed in 1898 which mosquito carries human malaria. He did not share the Nobel Prize.
 - **Ecologists:** There are about 3,500 kinds of mosquitoes, and only a small share bite people or carry illness. Mosquitoes and their young are food for fish, frogs, bats, birds and dragonflies.
-### 'Pest' describes what an insect is doing in one place, and the same insect may help elsewhere · *debated*
+### Pests · *debated*
+**In short:** 'Pest' describes what an insect does in one place.
+
 **Definition:** People call an insect a pest when the insect eats or spoils something people want, or carries illness. It is a word about a situation.
 
-A caterpillar eats holes in the curry-leaf plant. Three weeks later the same being is a butterfly carrying pollen. Termites eat a door, and in the forest termites turn dead wood into soil. A desert locust usually lives alone and harms nobody. When rains bring plenty of grass, locusts crowd together. The touch of other locusts changes their colour, their bodies and their behaviour, and they fly as a swarm. In 2020 such swarms reached Rajasthan, Gujarat and Madhya Pradesh. A swarm covering one square kilometre can eat as much in a day as about 35,000 people. A farmer's loss is real. So is the question: is 'pest' a kind of insect, or a meeting between insects and our plans?
+Mosquitoes are called pests, and so are many other insects. Is that fair?
+
+A caterpillar eats holes in the curry-leaf plant. Three weeks later the same being is a butterfly carrying pollen. Termites eat a door, and in the forest termites turn dead wood into soil.
+
+A desert locust usually lives alone and harms nobody. When rains bring plenty of grass, locusts crowd together. The touch of other locusts changes their colour, their bodies and their behaviour, and they fly as a swarm. In 2020 such swarms reached Rajasthan, Gujarat and Madhya Pradesh. A swarm covering one square kilometre can eat as much in a day as about 35,000 people.
+
+A farmer's loss is real. So is the question: is 'pest' a kind of insect, or a meeting between insects and our plans?
 - e.g. Ants in the sugar tin are called pests. The same ants on the balcony are carrying away a dead moth.
 - e.g. A field of one crop planted edge to edge is a feast laid out for the insects who eat that crop.
 - e.g. Cockroaches in a kitchen can carry germs on their feet. In a forest, cockroaches break down fallen leaves.
@@ -252,21 +461,45 @@ A caterpillar eats holes in the curry-leaf plant. Three weeks later the same bei
 - **Ecologists, such as those who shaped 'integrated pest management' from 1959 onwards:** No insect is a pest by nature. An insect becomes one when numbers pass a level that causes real loss. Below that level, the insect is food for hunters who will be needed later, and spraying does more harm than good.
 - **Stephen Simpson and colleagues, who studied locusts from the 1990s:** They showed that a calm, lone locust becomes a swarming locust within hours of being crowded, and can change back. The 'plague insect' and the harmless one are the same animal in two states.
 - **Jain teaching, in the Acharanga Sutra, book 1:** All beings wish to live and none wishes to suffer, so no being should be harmed. Jain monks and nuns sweep the ground before them so as not to step on small beings. On this view, 'pest' is not a reason that permits killing.
-### Sprays that kill insects also reach bees, and there are bee-safe ways · *debated*
-**Definition:** A pesticide is a poison made to kill animals who damage crops. Bee-safe ways protect plants while keeping pollinators unharmed.
+### Pesticides · *debated*
+**In short:** A spray that kills pests also kills bees and hunters.
 
-A poison sprayed on a crop reaches every insect. It kills the aphid, and also the ladybird and the bee. Then the aphids, who breed fastest, return first, with no hunters left. In 1962 the American scientist Rachel Carson set this out in her book 'Silent Spring'. There are other ways. Pick caterpillars off by hand. Cover young plants with a net. Wash aphids off with a jet of water. Grow marigold, coriander and mustard among the vegetables, to feed hunters and confuse leaf-eaters. If a spray is truly needed, neem is gentler than most. Spray at dusk, when bees have gone home, and never on open flowers.
-- e.g. Indian farmers have long mixed dried neem leaves into stored grain to keep weevils away.
-- e.g. Yellow sticky cards and scent traps catch particular insects without poison.
+**Definition:** A pesticide is a poison made to kill animals who damage crops.
+
+Farmers lose crops to insects, so many reach for a spray.
+
+A poison sprayed on a crop reaches every insect. It kills the aphid, and also the ladybird and the bee. Then the aphids, who breed fastest, return first, with no hunters left.
+
+In 1962 the American scientist Rachel Carson set this out in her book 'Silent Spring'.
 - e.g. Sikkim was declared India's first fully organic state in 2016, with no chemical pesticides sold there.
-- e.g. A patch of wild flowers left at a field's edge gives bees food when the crop is not in bloom.
 - **Rachel Carson in 1962, and many bee scientists since, such as Dave Goulson:** Poisons travel through soil, water and food chains far beyond the field. Studies since 2012 found that a group of pesticides called neonicotinoids harms bees, even in tiny amounts. The bees get worse at finding their way home and at raising young. In 2018 the European Union banned three of them from outdoor use.
 - **Pesticide makers and many farmers:** Without pesticides, harvests of some crops fall sharply and food costs more. They point to field studies that found little harm to honeybee hives at real farm doses. They say that mites, disease and loss of wild flowers harm bees more.
+### Bee-safe ways · *defined*
+**In short:** Nets, hand-picking and neem protect plants and spare the bees.
+
+**Definition:** Bee-safe ways protect plants while keeping pollinators unharmed.
+
+There are other ways. Pick caterpillars off by hand. Cover young plants with a net. Wash aphids off with a jet of water.
+
+Grow marigold, coriander and mustard among the vegetables, to feed hunters and confuse leaf-eaters.
+
+If a spray is truly needed, neem is gentler than most. Spray at dusk, when bees have gone home, and never on open flowers.
+- e.g. Indian farmers have long mixed dried neem leaves into stored grain to keep weevils away.
+- e.g. Yellow sticky cards and scent traps catch particular insects without poison.
+- e.g. A patch of wild flowers left at a field's edge gives bees food when the crop is not in bloom.
 - **Farm scientists who promote integrated pest management:** Count the insects first. Help the hunters and change the crop each season. Use the mildest spray, on the smallest area, only when the count passes a set level. Farmers in Asia who learnt this in field schools cut their spraying greatly and kept their rice harvests.
-### Are insects disappearing? The counts disagree · *debated*
+### Insect decline · *debated*
+**In short:** Are insects disappearing? The counts disagree.
+
 **Definition:** A decline is a fall in numbers over time. To know if insects are declining, the same places must be counted the same way for many years.
 
-Older people often say there were more fireflies and butterflies when they were young. Is it true? Memory is a poor counter. In Germany, members of an insect society in the town of Krefeld set the same traps in nature reserves for 27 years. In 2017 they reported that the weight of flying insects caught had fallen by about three-quarters. The news went round the world. Then a larger study pooled counts from many countries. It found land insects falling by about 9 in every 100 each ten years, and water insects rising. For India, almost no long counts exist. So nobody can yet say what is happening here.
+Insects matter, so are they safe? Older people often say there were more fireflies and butterflies when they were young. Is it true?
+
+Memory is a poor counter. In Germany, members of an insect society in the town of Krefeld set the same traps in nature reserves for 27 years. In 2017 they reported that the weight of flying insects caught had fallen by about three-quarters. The news went round the world.
+
+Then a larger study pooled counts from many countries. It found land insects falling by about 9 in every 100 each ten years, and water insects rising.
+
+For India, almost no long counts exist. So nobody can yet say what is happening here.
 - e.g. The Krefeld counters were mostly unpaid volunteers. Their careful records are the longest of their kind.
 - e.g. Likely causes of decline include loss of wild land, pesticides, bright lights at night and a warming climate.
 - e.g. Fireflies need dark nights to find each other by their flashes. Street lights hide the signal.
@@ -274,10 +507,18 @@ Older people often say there were more fireflies and butterflies when they were 
 - **Caspar Hallmann and the Krefeld Entomological Society, in 2017:** Across 63 protected sites in Germany, the weight of flying insects fell by about 76 in every 100 over 27 years. If insects are falling inside reserves, the wider land may be worse.
 - **Roel van Klink and colleagues, in 2020:** Pooling 166 long-term surveys, they found a slower fall on land and a rise in freshwater insects, perhaps because rivers have been cleaned. The picture differs from place to place, and a single alarming number misleads.
 - **Critics of the phrase 'insect apocalypse', such as Manu Saunders:** Most long counts come from Europe and North America. Places that started with unusually high numbers are more likely to be studied and to show a fall. Insects need protecting, and overstating what is known can damage trust in science.
-### Do insects feel? The evidence is growing, and scientists are divided · *debated*
+### Do insects feel? · *debated*
+**In short:** Do insects feel? The evidence is growing, and scientists are divided.
+
 **Definition:** To feel is to have an experience, such as pain, fear or pleasure. Scientists cannot observe an experience directly, so they look for behaviour that is hard to explain without it.
 
-A bee's brain is smaller than a sesame seed and holds about ten lakh nerve cells. Bees learn colours, count up to small numbers and remember routes. Their choices depend on what has happened to them before. Some scientists say these are automatic responses with nobody feeling them. The evidence is hard to brush aside. In 2022 a team in London gave bumblebees small wooden balls. The bees rolled them again and again, with no food as reward. Young bees rolled more than old ones, as happens with play in mammals. In 2011 honeybees who had been shaken, as if a badger were attacking the hive, treated uncertain smells as bad news. They behaved like worried animals.
+We have seen what insects do. The last question is whether they feel anything.
+
+A bee's brain is smaller than a sesame seed and holds about ten lakh nerve cells. Bees learn colours, count up to small numbers and remember routes. Their choices depend on what has happened to them before. Some scientists say these are automatic responses with nobody feeling them.
+
+The evidence is hard to brush aside. In 2022 a team in London gave bumblebees small wooden balls. The bees rolled them again and again, with no food as reward. Young bees rolled more than old ones, as happens with play in mammals.
+
+In 2011 honeybees who had been shaken, as if a badger were attacking the hive, treated uncertain smells as bad news. They behaved like worried animals.
 - e.g. Fruit flies who lose a fight are less willing to fight again for hours.
 - e.g. An injured insect often keeps walking on a damaged leg. Some scientists take this as a sign of no pain. Others point out that hiding weakness is common in animals who are hunted.
 - e.g. In 2024 scientists finished a map of every nerve cell in a fruit fly's brain: about 1,40,000 cells and about 5 crore connections between them.

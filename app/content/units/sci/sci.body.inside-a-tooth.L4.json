@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "Most of a tooth is hidden: the crown shows and the root is buried in the jaw",
+   "term": "Crown, root and gum",
+   "concept": "A tooth has a crown you can see and a root you cannot.",
    "status": "defined",
    "definition": "The crown is the part of a tooth above the gum. The root is the part below the gum, set in a socket in the jaw bone.",
-   "description": "When you smile, you see only the tops of your teeth. Each top is called a crown. Below the gum, every tooth has one or more roots. A root is usually longer than the crown. In a grown-up's front tooth, the crown is about 1 centimetre tall and the root is about 1.3 centimetres long. The root sits in a hole in the jaw bone called a socket. The gum is the firm pink skin that wraps round the tooth where the crown meets the root. It seals the gap, so that food and germs do not get down beside the root.",
+   "description": "Let us start with what you can see in a mirror. When you smile, you see only the tops of your teeth. Each top is a crown.\n\nBelow the gum, every tooth has one or more roots. A root is usually longer than the crown. In a grown-up's front tooth, the crown is about 1 centimetre tall and the root is about 1.3 centimetres long.\n\nThe root sits in a hole in the jaw bone called a socket. The gum is the firm pink skin that wraps round the tooth where the crown meets the root. It seals the gap, so that food and germs do not get down beside the root.",
    "examples": [
     "A milk tooth that falls out looks short, with almost no root. Your body dissolved the root before the tooth came loose.",
     "A back tooth has two or three roots, spread like the legs of a stool. A front tooth has one.",
@@ -38,10 +39,11 @@
    "context": "This card gives the two main parts of a tooth, the crown you see and the root you do not."
   },
   {
-   "concept": "Teeth come in four shapes, and each shape does a different job",
+   "term": "Four kinds of teeth",
+   "concept": "Front teeth cut, pointed teeth tear, and back teeth crush and grind.",
    "status": "defined",
    "definition": "Humans have four kinds of teeth: incisors for cutting, canines for gripping and tearing, premolars for crushing, and molars for grinding.",
-   "description": "Look in a mirror and count from the middle. The four flat front teeth, top and bottom, are incisors. They have a thin edge and cut food, like a knife cutting a carrot. Next comes one pointed tooth on each side. This is a canine, and it grips and tears. Behind the canines are the premolars and then the molars. These are wide, with bumps and grooves on top. They crush and grind food, the way a grinding stone crushes soaked rice and dal for dosa batter. The grooves on the molars are deep and narrow, and food sticks in them. Most cavities in children start there.",
+   "description": "Now look at the crowns again. They do not all have the same shape. Count from the middle of your mouth with a mirror.\n\nThe four flat front teeth, top and bottom, are incisors. They have a thin edge and cut food, like a knife cutting a carrot. Next comes one pointed tooth on each side. This is a canine, and it grips and tears.\n\nBehind the canines are the premolars and then the molars. These are wide, with bumps and grooves on top. They crush and grind food, the way a grinding stone crushes soaked rice and dal for dosa batter.\n\nThe grooves on the molars are deep and narrow, and food sticks in them. Most holes in children's teeth start there.",
    "examples": [
     "Bite a piece of sugarcane or a guava: the front teeth cut. Chew it: the back teeth grind.",
     "Try to chew a chapati or a piece of coconut with your front teeth only. It takes much longer."
@@ -52,14 +54,13 @@
    "context": "This card names the four kinds of teeth, and points out the grooved molars where most cavities begin."
   },
   {
-   "concept": "You grow two sets of teeth: 20 milk teeth, then up to 32 adult teeth",
+   "term": "Milk teeth",
+   "concept": "A child first grows 20 milk teeth, and they fall out in turn.",
    "status": "defined",
-   "definition": "Milk teeth are the first set of 20 teeth. Adult teeth, also called permanent teeth, are the second and last set, up to 32.",
-   "description": "A baby's first tooth usually shows at about six months. By about three years, a child has 20 milk teeth. From about six years they begin to loosen and fall, front ones first. Under each one, an adult tooth has been growing in the jaw. As it pushes up, the body dissolves the root of the milk tooth above. At about six, four new molars also come up at the very back, behind the last milk teeth. Nothing falls out to make way for them, so families often take them for milk teeth. They are adult teeth and must last a lifetime. A third set does not come.",
+   "definition": "Milk teeth are the first set of 20 teeth.",
+   "description": "Teeth change as you grow. A baby's first tooth usually shows at about six months. By about three years, a child has 20 milk teeth.\n\nFrom about six years they begin to loosen and fall, front ones first. Under each one, a bigger tooth has been growing in the jaw. As it pushes up, the body dissolves the root of the milk tooth above.\n\nSo a milk tooth is easy to ignore, but it has a job to do. The two views below say what that job is.",
    "examples": [
-    "A child of nine usually has a mix: some milk teeth, some adult teeth, and some gaps.",
-    "The last four molars are called wisdom teeth. They come between about 17 and 25 years, and some people never grow them.",
-    "A new adult front tooth has a wavy edge. Chewing wears it straight in a few years."
+    "A child of nine usually has a mix: some milk teeth, some adult teeth, and some gaps."
    ],
    "perspectives": [
     {
@@ -72,13 +73,29 @@
     }
    ],
    "art": "An X-ray style drawing of a seven-year-old's jaw showing milk teeth on top with short roots and larger adult teeth waiting below them in the bone.",
-   "context": "This card explains the two sets of teeth, and why the molars that come at about six need special care."
+   "context": "This card explains the first set of teeth, the milk teeth, and why they need care."
   },
   {
-   "concept": "Enamel is the hardest part of your body, and it has no living cells in it",
+   "term": "Adult teeth",
+   "concept": "Adult teeth are the last set, so they have to last all your life.",
+   "status": "defined",
+   "definition": "Adult teeth, also called permanent teeth, are the second and last set, up to 32.",
+   "description": "Now the second set. The teeth that grew under the milk teeth are adult teeth, also called permanent teeth. There are up to 32 of them. A third set does not come.\n\nAt about six, four new molars also come up at the very back, behind the last milk teeth. Nothing falls out to make way for them, so families often take them for milk teeth. They are adult teeth and must last a lifetime.",
+   "examples": [
+    "The last four molars are called wisdom teeth. They come between about 17 and 25 years, and some people never grow them.",
+    "A new adult front tooth has a wavy edge. Chewing wears it straight in a few years."
+   ],
+   "perspectives": [],
+   "one_view": "The number and the timing of teeth can be counted in any mouth, and dentists agree on them.",
+   "art": "An X-ray style drawing of a seven-year-old's jaw showing milk teeth on top with short roots and larger adult teeth waiting below them in the bone.",
+   "context": "This card explains the second set of teeth, and why the molars that come at about six need special care."
+  },
+  {
+   "term": "Enamel",
+   "concept": "Enamel is the hardest part of your body, and it is not alive.",
    "status": "defined",
    "definition": "Enamel is the white outer layer of the crown. It is made almost wholly of tightly packed mineral crystals, and it contains no cells, blood or nerves.",
-   "description": "A mineral is a hard, non-living substance of the kind that rocks are made of. Enamel is about 96 parts mineral in every 100. The mineral is a kind of calcium phosphate, and its crystals are packed in long thin rods. This makes enamel harder than bone and harder than an iron nail. At its thickest, on the bumps of a molar, it is about 2.5 millimetres thick. Enamel was built before the tooth came through the gum, by a layer of cells who worked from the inside outward. When the tooth came through, those builder cells were lost. So enamel is a finished thing. It feels nothing, because it has no nerves.",
+   "description": "Now let us look inside the crown, layer by layer. The outer layer is enamel, the white coat you see.\n\nEnamel is mostly mineral. A mineral is a hard, non-living substance of the kind that rocks are made of. Enamel is about 96 parts mineral in every 100. The mineral is a kind of calcium phosphate, and its crystals are packed in long thin rods. This makes enamel harder than bone and harder than an iron nail. At its thickest, on the bumps of a molar, it is about 2.5 millimetres thick.\n\nEnamel was built before the tooth came through the gum, by a layer of cells who worked from the inside outward. When the tooth came through, those builder cells were lost. So enamel is a finished thing. It feels nothing, because it has no nerves.",
    "examples": [
     "A dentist's scraping tool on healthy enamel does not hurt, because enamel has no nerves.",
     "Enamel is hard and also brittle, like glass. Biting a stone in rice or cracking a nut with your teeth can chip it.",
@@ -90,10 +107,11 @@
    "context": "This card describes the first and outer layer of a tooth, enamel, and says why it is so hard and why it cannot feel."
   },
   {
-   "concept": "Dentine is the yellow living layer under the enamel, full of tiny tubes",
+   "term": "Dentine",
+   "concept": "Dentine is the yellow, living layer under the enamel.",
    "status": "defined",
    "definition": "Dentine is the layer that makes up most of a tooth, under the enamel and round the centre. It is softer than enamel and is run through by very fine tubes.",
-   "description": "Under the enamel is dentine. It is pale yellow, and it forms the bulk of the tooth, crown and root. Dentine is about 70 parts mineral in every 100, so it is softer than enamel and less brittle. It works like a cushion that stops the hard enamel from cracking. Thousands of tubes thinner than a hair run through it, from the centre of the tooth out towards the enamel. Each tube holds fluid and a thin arm of a living cell. These cells sit at the inner edge of the dentine. They can slowly make more dentine through your whole life. Because dentine is softer, a hole that reaches it grows much faster.",
+   "description": "Under the enamel is the next layer, dentine. It is pale yellow, and it forms the bulk of the tooth, crown and root.\n\nDentine is about 70 parts mineral in every 100, so it is softer than enamel and less brittle. It works like a cushion that stops the hard enamel from cracking.\n\nThousands of tubes thinner than a hair run through it, from the centre of the tooth out towards the enamel. Each tube holds fluid and a thin arm of a living cell. These cells sit at the inner edge of the dentine. They can slowly make more dentine through your whole life.\n\nBecause dentine is softer, a hole that reaches it grows much faster.",
    "examples": [
     "Healthy teeth are slightly yellow, because the dentine shows through the enamel. Pure white is not a sign of health.",
     "If gums pull back and the root's dentine is bare, cold water or ice cream can give a sharp, short pain."
@@ -112,10 +130,11 @@
    "context": "This card describes the second layer, dentine, and explains why teeth can feel cold and sweet."
   },
   {
-   "concept": "The pulp is the soft centre, with blood and nerves",
+   "term": "Pulp",
+   "concept": "The pulp is the soft centre of the tooth, with blood and nerves.",
    "status": "defined",
    "definition": "The pulp is the soft tissue in the middle of a tooth. It holds blood tubes and nerves, which enter through a small opening at the tip of each root.",
-   "description": "At the centre of the tooth is a small space filled with soft pink pulp. Fine blood tubes bring food and oxygen to the living cells of the tooth. Nerves carry signals to the brain. Both come up through a narrow canal in each root. The pulp is shut inside hard walls. If germs reach it, it swells, as any infected part does. But it has no room to swell, so the pressure on the nerves rises quickly. That is why a deep toothache throbs and can be among the worst pains a person feels. A toothache is the tooth's signal that the damage has gone deep.",
+   "description": "Deeper still, at the centre of the tooth, is a small space filled with soft pink pulp.\n\nFine blood tubes bring food and oxygen to the living cells of the tooth. Nerves carry signals to the brain. Both come up through a narrow canal in each root.\n\nThe pulp is shut inside hard walls. If germs reach it, it swells, as any infected part does. But it has no room to swell, so the pressure on the nerves rises quickly. That is why a deep toothache throbs and can be among the worst pains a person feels. A toothache is the tooth's signal that the damage has gone deep.",
    "examples": [
     "A tooth that has had a hard knock can turn grey over some weeks. The pulp inside has been hurt and has bled.",
     "In a root canal treatment, a dentist removes infected pulp, cleans the canals and fills them. The tooth stays in the mouth and can still chew."
@@ -126,10 +145,11 @@
    "context": "This card describes the third and innermost layer, the pulp, and explains why a deep toothache hurts so much."
   },
   {
-   "concept": "A tooth is not stuck to the jaw: thousands of tiny fibres hold it like a hammock",
+   "term": "How a tooth is held",
+   "concept": "A tooth hangs in its socket on tiny fibres, like a hammock.",
    "status": "defined",
    "definition": "Between the root and the bone of the socket is a thin layer of strong fibres. They hang the tooth in its socket and let it move a tiny amount.",
-   "description": "It is easy to think a tooth is fixed in the bone like a nail in wood. It is not. The root is covered with a thin, bone-like coat. From this coat, thousands of short fibres run across to the wall of the socket. The tooth hangs in them. When you bite, the tooth sinks a hair's width and springs back. This spreads the force of the bite, so the tooth and the bone are not damaged. The fibres also carry nerves that sense pressure. Because of them, you can feel a single hair or a grain of sand between your teeth.",
+   "description": "We have seen the crown, the layers and the root. Now, how does the root stay in the bone? It is easy to think a tooth is fixed in the bone like a nail in wood. It is not.\n\nThe root is covered with a thin, bone-like coat. From this coat, thousands of short fibres run across to the wall of the socket. The tooth hangs in them like a sleeper in a hammock.\n\nWhen you bite, the tooth sinks a hair's width and springs back. This spreads the force of the bite, so the tooth and the bone are not damaged.\n\nThe fibres also carry nerves that sense pressure. Because of them, you can feel a single hair or a grain of sand between your teeth.",
    "examples": [
     "Braces use this. A gentle, steady push makes the bone on one side of the root dissolve and new bone grow on the other. The tooth moves about 1 millimetre in a month.",
     "A milk tooth wobbles for days before falling, because the fibres let go a few at a time."
@@ -140,10 +160,11 @@
    "context": "This card corrects the idea that teeth are fixed into the bone, and explains how braces can move them."
   },
   {
-   "concept": "Teeth are not bones",
+   "term": "Teeth and bones",
+   "concept": "Teeth are not bones: bone can mend itself, but enamel cannot.",
    "status": "defined",
    "definition": "Teeth and bones are both hard and both rich in calcium, but bone is living tissue all the way through and can heal. Enamel is not living tissue and cannot heal.",
-   "description": "People often count teeth as part of the skeleton. They are different in an important way. A bone has living cells and blood tubes all through it. Some of the cells keep dissolving old bone, and others build new bone. So a broken arm, held still in a cast, joins itself in a few weeks. Enamel has no cells and no blood at all. Nothing inside it can build or mend. Dentine and pulp are alive, and dentine can thicken a little from the inside. But the outer coat, once lost, is not replaced by the body. This single difference explains why teeth need care that bones do not.",
+   "description": "Teeth sit in bone and are hard like bone, so people often count them as part of the skeleton. They are different in an important way.\n\nA bone has living cells and blood tubes all through it. Some of the cells keep dissolving old bone, and others build new bone. So a broken arm, held still in a cast, joins itself in a few weeks.\n\nEnamel has no cells and no blood at all. Nothing inside it can build or mend. Dentine and pulp are alive, and dentine can thicken a little from the inside. But the outer coat, once lost, is not replaced by the body.\n\nThis single difference explains why teeth need care that bones do not.",
    "examples": [
     "A cracked bone heals without leaving a gap. A chipped tooth stays chipped until a dentist builds it up.",
     "Bones are hidden under skin and muscle. Enamel is the one hard part of you that meets the outside world every day."
@@ -154,10 +175,11 @@
    "context": "This card compares teeth with bones, and gives the one difference that matters most for looking after teeth."
   },
   {
-   "concept": "Plaque is a living layer of bacteria that grows on every tooth",
+   "term": "Plaque and bacteria",
+   "concept": "Plaque is a living layer of bacteria that grows on every tooth.",
    "status": "defined",
    "definition": "Plaque is a soft, sticky, pale film on the teeth. It is made of bacteria living together in a slime that they make themselves.",
-   "description": "Bacteria are living beings, each one a single cell, far too small to see. Hundreds of kinds live in a human mouth. About 700 kinds have been found in all, though one person carries fewer. Within minutes of brushing, a thin coat from your saliva covers the enamel. Bacteria settle on that coat. They multiply and build a slime that glues them down and shelters them. This living layer is plaque. It is the furry feeling on your teeth in the morning. A speck of plaque the size of a pinhead can hold many lakh bacteria. Most of them do no harm, and some keep harmful germs out.",
+   "description": "Now we meet the reason teeth need care. It starts with bacteria. Bacteria are living beings, each one a single cell, far too small to see.\n\nHundreds of kinds live in a human mouth. About 700 kinds have been found in all, though one person carries fewer.\n\nWithin minutes of brushing, a thin coat from saliva, the watery liquid in your mouth, covers the enamel. Bacteria settle on that coat. They multiply and build a slime that glues them down and shelters them. This living layer is plaque. It is the furry feeling on your teeth in the morning.\n\nA speck of plaque the size of a pinhead can hold many lakh bacteria. Most of them do no harm, and some keep harmful germs out.",
    "examples": [
     "Scrape a fingernail gently along a back tooth near the gum before brushing. The white paste on the nail is plaque.",
     "In 1683 Antonie van Leeuwenhoek, a cloth merchant in the Netherlands, looked at scrapings from his own teeth through a lens he had made. He wrote of many tiny living creatures moving about. It was among the first times anyone saw bacteria.",
@@ -169,14 +191,14 @@
    "context": "This card introduces plaque, the layer of living bacteria on teeth, which the cards on cavities depend on."
   },
   {
-   "concept": "Bacteria turn sugar into acid, and acid dissolves enamel",
+   "term": "Sugar, bacteria and acid",
+   "concept": "Bacteria turn sugar into acid, and acid dissolves enamel.",
    "status": "defined",
    "definition": "Some plaque bacteria feed on sugar and give out acid as their waste. Acid takes mineral out of enamel. This is how a cavity begins.",
-   "description": "An acid is a sour substance that can dissolve some solids. Lemon juice and vinegar are acids. Sugar is not an acid, and sugar alone does not harm enamel. The harm comes in two steps. First, bacteria in plaque take in sugar from your food as their own food. As they use it, they give out acid. Second, the acid, held against the tooth by the sticky plaque, pulls mineral out of the enamel. Scientists measure how acid something is on a scale called pH. Plain water is 7, and lower numbers are more acid. Enamel starts to lose mineral when the plaque drops below about 5.5.",
+   "description": "Now we can see how plaque harms a tooth. It happens in two steps, and sugar alone is not to blame.\n\nAn acid is a sour substance that can dissolve some solids. Lemon juice and vinegar are acids. Sugar is not an acid, and sugar alone does not harm enamel.\n\nStep one: bacteria in plaque take in sugar from your food as their own food. As they use it, they give out acid. Step two: the acid, held against the tooth by the sticky plaque, pulls mineral out of the enamel.\n\nThis slow loss of mineral is how a cavity, a hole in a tooth, starts.",
    "examples": [
     "In the Eggshell Test, shell in sugar water stays hard and shell in vinegar goes soft. Sugar alone leaves enamel untouched. The harm starts when plaque bacteria make acid from that sugar.",
-    "Jaggery, honey, glucose biscuits, sweet tea, fruit juice and white sugar all feed the bacteria. Bacteria feed on every kind of sugar.",
-    "Sour drinks such as cola and packaged lemon drinks are acid already. They can take mineral from enamel directly, with no help from bacteria."
+    "Jaggery, honey, glucose biscuits, sweet tea, fruit juice and white sugar all feed the bacteria. Bacteria feed on every kind of sugar."
    ],
    "perspectives": [],
    "one_view": "The steps from sugar to acid to lost mineral have been measured many times since Willoughby Miller described them in 1890, and scientists agree on them.",
@@ -184,10 +206,25 @@
    "context": "This card gives the cause of cavities in two steps, and makes clear that sugar harms teeth only through bacteria."
   },
   {
-   "concept": "How often you eat sweet things matters more than how much",
+   "term": "The pH scale",
+   "concept": "The pH number tells how acid something is. Enamel suffers below about 5.5.",
+   "status": "defined",
+   "definition": "The pH scale tells how acid something is. Plain water is 7, and lower numbers are more acid.",
+   "description": "The last card said that acid pulls mineral out of enamel. But how much acid is enough to do that? Scientists use a number to answer.\n\nThink of a ladder of numbers. Plain water stands on rung 7. Sour things such as lemon juice and vinegar stand lower down.\n\nFor teeth, one rung matters most: about 5.5. When the plaque drops below it, enamel starts to lose mineral.",
+   "examples": [
+    "Sour drinks such as cola and packaged lemon drinks are acid already. They can take mineral from enamel directly, with no help from bacteria."
+   ],
+   "perspectives": [],
+   "one_view": "The pH scale is one agreed scale used by scientists everywhere, so there is one account of it.",
+   "art": "A ladder of numbers with water on rung 7, a lower rung marked 5.5 where enamel starts to lose mineral, and a lemon and a bottle of vinegar lower down.",
+   "context": "This card gives the pH scale and the number at which enamel starts to lose mineral."
+  },
+  {
+   "term": "How often, not how much",
+   "concept": "Sweet things eaten often harm teeth more than the same sweets eaten at once.",
    "status": "defined",
    "definition": "After each sugary bite or sip, plaque stays acid for about 30 minutes or more. So the number of times in a day decides how long the teeth spend under acid.",
-   "description": "In the 1940s an American scientist, Robert Stephan, put a tiny acid meter into the plaque on people's teeth. He gave them a sugar rinse. Within a few minutes the plaque turned acid enough to dissolve enamel. It took about 30 to 60 minutes to return to normal. Now compare two children. One eats five sweets together after lunch. Her teeth face one acid attack of about half an hour. The other eats the same five sweets one at a time through the afternoon. His teeth face five attacks, perhaps two and a half hours in all. Same sugar, five times the harm.",
+   "description": "Now a puzzle. If sugar leads to acid, does more sugar always mean more harm? Not quite.\n\nIn the 1940s an American scientist, Robert Stephan, put a tiny acid meter into the plaque on people's teeth. He gave them a sugar rinse. Within a few minutes the plaque turned acid enough to dissolve enamel. It took about 30 to 60 minutes to return to normal.\n\nNow compare two children. One eats five sweets together after lunch. Her teeth face one acid attack of about half an hour. The other eats the same five sweets one at a time through the afternoon. His teeth face five attacks, perhaps two and a half hours in all.\n\nSame sugar, five times the harm.",
    "examples": [
     "Sipping a sweet drink slowly for an hour keeps the acid attack going the whole hour.",
     "Sticky sweets such as toffee, chikki and soan papdi cling in the grooves and feed the bacteria for longer than a sweet that is washed away.",
@@ -199,10 +236,11 @@
    "context": "This card uses a real measurement to show why the timing of sweet food matters more than the amount."
   },
   {
-   "concept": "Saliva puts mineral back, so every tooth loses a little and gains a little each day",
+   "term": "Saliva and repair",
+   "concept": "Saliva puts mineral back, so a tooth loses a little and gains a little every day.",
    "status": "defined",
    "definition": "Saliva washes acid away, makes it weaker, and carries calcium and phosphate that settle back into enamel. This repair of very early damage is called remineralisation.",
-   "description": "Saliva is the watery liquid in your mouth. A grown-up makes about a litre of it a day. It does three things for teeth. It rinses sugar and acid off them. It contains substances that cancel acid. And it is loaded with calcium and phosphate, the same building materials that enamel is made of. When the acid attack ends, these settle back into the tiny gaps the acid made. So the surface of a tooth is not fixed. After every meal it loses some mineral, and between meals it gains some back. If the gains keep up with the losses, the enamel stays whole. A cavity forms when the losses win, day after day.",
+   "description": "Is a tooth always losing mineral, then? No. The mouth has its own repair crew, which is saliva. A grown-up makes about a litre of it a day.\n\nSaliva does three things for teeth. It rinses sugar and acid off them. It contains substances that cancel acid. And it is loaded with calcium and phosphate, the same building materials that enamel is made of.\n\nWhen the acid attack ends, these settle back into the tiny gaps the acid made. Putting mineral back like this is called remineralisation.\n\nSo the surface of a tooth is not fixed. After every meal it loses some mineral, and between meals it gains some back. If the gains keep up with the losses, the enamel stays whole. A cavity forms when the losses win, day after day.",
    "examples": [
     "During sleep, very little saliva flows. Sugar left on the teeth at bedtime has the whole night to work, which is why the night brush matters most.",
     "Chewing crunchy food such as a carrot, a cucumber or a piece of coconut makes saliva flow.",
@@ -214,10 +252,48 @@
    "context": "This card shows that a tooth surface is always losing and regaining mineral, and that saliva does the repairing."
   },
   {
-   "concept": "A real hole in enamel does not grow back, because the cells who built it are gone",
+   "term": "Fluoride",
+   "concept": "A little fluoride makes enamel harder to dissolve.",
+   "status": "defined",
+   "definition": "Fluoride is a natural substance found in rocks and water. In small amounts it enters the enamel surface and makes it resist acid better.",
+   "description": "Saliva puts mineral back into enamel, and fluoride can help it do the job better.\n\nWhen saliva puts mineral back and fluoride is present, the new crystals take some fluoride in. These crystals do not dissolve until the acid is much stronger.\n\nSo a tooth cleaned with fluoride toothpaste twice a day slowly gains a tougher surface. A child needs only a pea-sized amount, and should spit it out.",
+   "examples": [
+    "Tea leaves take up fluoride from soil, so strong tea adds to the fluoride a person swallows."
+   ],
+   "perspectives": [],
+   "one_view": "That fluoride toughens enamel has been measured in laboratories and in children's mouths, and dentists agree on it.",
+   "art": "A toothbrush with a pea-sized dot of toothpaste, and a zoom-in on enamel crystals with a few fluoride dots among them.",
+   "context": "This card says how a little fluoride protects enamel."
+  },
+  {
+   "term": "Too much fluoride",
+   "concept": "In some places the water has too much fluoride, which harms teeth and bones.",
+   "status": "defined",
+   "definition": "In large amounts, swallowed over years, fluoride damages growing teeth and bones.",
+   "description": "Fluoride is also a lesson in amounts. A little protects, and a lot harms.\n\nIn many districts of India, for example in Telangana, Andhra Pradesh, Rajasthan and Gujarat, well water naturally carries too much fluoride. Children who drink it while their teeth are forming get teeth with white or brown patches. This is called dental fluorosis.\n\nOver many years the same water can stiffen and bend bones.",
+   "examples": [
+    "The limit for drinking water set by the World Health Organization is 1.5 milligrams of fluoride in a litre.",
+    "In the 1970s, scientists at a national laboratory in Nagpur found a cheap way to take extra fluoride out of water. They used alum and lime. The method is called the Nalgonda technique, after a badly affected district in Telangana."
+   ],
+   "perspectives": [
+    {
+     "who": "Frederick McKay, a dentist in Colorado in the United States, from 1901",
+     "explanation": "He saw that people in his town had brown-stained teeth, and also far fewer cavities. He spent thirty years tracing both to something in the water. In 1931 it was shown to be fluoride. So the same substance was found to harm and to protect, depending on the amount."
+    },
+    {
+     "who": "Public health doctors in fluorosis districts of India",
+     "explanation": "For their villages the urgent task is the opposite of adding fluoride. It is finding safe water and removing fluoride, because bone fluorosis cannot be undone."
+    }
+   ],
+   "art": "A tumbler with a scale beside it: a small green band marked 'protects teeth' and a taller red band marked 'harms teeth and bones'.",
+   "context": "This card says why in parts of India the problem is too much fluoride in water."
+  },
+  {
+   "term": "A cavity",
+   "concept": "A real hole in enamel does not grow back, because the builder cells are gone.",
    "status": "defined",
    "definition": "A cavity is a hole in a tooth made by lost mineral. Once the enamel surface has broken into a hole, the body cannot rebuild it.",
-   "description": "Saliva can refill tiny gaps while the surface of the enamel still stands. It cannot build a missing wall. Building enamel needs the special cells who lay crystals in rods, and those cells were lost when the tooth came through the gum. So a hole stays a hole, and bacteria settle inside the hole, where no brush reaches. A dentist can clean out the hole and fill it with a hard material. The filling is a patch. It is not new enamel. This is why keeping the first coat matters so much: you get one coat for each tooth, to last perhaps eighty years.",
+   "description": "Saliva and fluoride can refill tiny gaps while the surface of the enamel still stands. They cannot build a missing wall.\n\nBuilding enamel needs the special cells who lay crystals in rods, and those cells were lost when the tooth came through the gum. So a hole stays a hole, and bacteria settle inside the hole, where no brush reaches.\n\nA dentist can clean out the hole and fill it with a hard material. The filling is a patch. It is not new enamel.\n\nThis is why keeping the first coat matters so much: you get one coat for each tooth, to last perhaps eighty years.",
    "examples": [
     "A cut in your skin closes in a week, because living skin cells divide and fill the gap. Enamel has no cells to do this.",
     "A filling can last many years, and it may need replacing later."
@@ -236,10 +312,11 @@
    "context": "This card explains why enamel does not grow back, and says honestly what researchers are trying."
   },
   {
-   "concept": "A cavity grows in stages: white spot, hole in enamel, hole in dentine, infected pulp",
+   "term": "Stages of a cavity",
+   "concept": "A cavity grows inward in four stages, and only the first can be undone.",
    "status": "defined",
    "definition": "Tooth decay moves inward through the layers. Each stage is harder to treat than the one before, and only the first can be undone.",
-   "description": "The first sign is a dull, chalky white spot on the enamel, often near the gum or in a groove. Mineral has been lost under the surface. At this stage there is no pain, and saliva and fluoride can still repair it. If the losses go on, the surface breaks and a small hole forms. It may look brown. There is still little or no pain, because enamel has no nerves. When the hole reaches the softer dentine, it widens quickly, and sweet or cold things begin to hurt. If the bacteria reach the pulp, the tooth throbs. So pain comes late. A tooth can be badly damaged before it hurts at all.",
+   "description": "A cavity does not appear all at once. It grows inward through the layers we have met.\n\nStage one is a dull, chalky white spot on the enamel, often near the gum or in a groove. Mineral has been lost under the surface. There is no pain, and saliva and fluoride can still repair it.\n\nStage two: the surface breaks and a small hole forms. It may look brown. There is still little or no pain, because enamel has no nerves.\n\nStage three: the hole reaches the softer dentine. It widens quickly, and sweet or cold things begin to hurt.\n\nStage four: the bacteria reach the pulp, and the tooth throbs.\n\nSo pain comes late. A tooth can be badly damaged before it hurts at all.",
    "examples": [
     "A dentist looks for white spots and brown grooves with a mirror and a light, and can treat them before any pain starts.",
     "A hole between two teeth cannot be seen in a mirror. An X-ray picture shows it as a dark patch."
@@ -250,37 +327,34 @@
    "context": "This card lays out the four stages of a cavity and explains why waiting for pain is waiting too long."
   },
   {
-   "concept": "Fluoride makes enamel harder to dissolve, and too much of it marks growing teeth",
-   "status": "defined",
-   "definition": "Fluoride is a natural substance found in rocks and water. In small amounts it enters the enamel surface and makes it resist acid better. In large amounts, swallowed over years, it damages growing teeth and bones.",
-   "description": "When saliva puts mineral back into enamel and fluoride is present, the new crystals take some fluoride in. These crystals do not dissolve until the acid is much stronger. So a tooth cleaned with fluoride toothpaste twice a day slowly gains a tougher surface. A child needs only a pea-sized amount, and should spit it out. Fluoride is also a lesson in amounts. In many districts of India, for example in Telangana, Andhra Pradesh, Rajasthan and Gujarat, well water naturally carries too much fluoride. Children who drink it while their teeth are forming get teeth with white or brown patches. This is called dental fluorosis. Over many years the same water can stiffen and bend bones.",
-   "examples": [
-    "The limit for drinking water set by the World Health Organization is 1.5 milligrams of fluoride in a litre.",
-    "In the 1970s, scientists at a national laboratory in Nagpur found a cheap way to take extra fluoride out of water. They used alum and lime. The method is called the Nalgonda technique, after a badly affected district in Telangana.",
-    "Tea leaves take up fluoride from soil, so strong tea adds to the fluoride a person swallows."
-   ],
-   "perspectives": [
-    {
-     "who": "Frederick McKay, a dentist in Colorado in the United States, from 1901",
-     "explanation": "He saw that people in his town had brown-stained teeth, and also far fewer cavities. He spent thirty years tracing both to something in the water. In 1931 it was shown to be fluoride. So the same substance was found to harm and to protect, depending on the amount."
-    },
-    {
-     "who": "Public health doctors in fluorosis districts of India",
-     "explanation": "For their villages the urgent task is the opposite of adding fluoride. It is finding safe water and removing fluoride, because bone fluorosis cannot be undone."
-    }
-   ],
-   "art": "A tumbler with a scale beside it: a small green band marked 'protects teeth' and a taller red band marked 'harms teeth and bones', with a pea-sized dot of toothpaste on a brush.",
-   "context": "This card says how fluoride protects enamel, and why in parts of India the problem is too much fluoride in water."
-  },
-  {
-   "concept": "Brushing works by breaking up plaque, and a brush is one of several tools people use",
+   "term": "Cleaning teeth",
+   "concept": "Rubbing breaks up plaque, and a soft brush with fluoride toothpaste does it best.",
    "status": "defined",
    "definition": "Cleaning teeth means rubbing the plaque off every surface, so that the bacteria have to start building again. It does not sterilise the mouth, and it does not need to.",
-   "description": "Rinsing with water does not shift plaque, because the slime glues it on. Rubbing does. A soft brush, moved in small circles for two minutes, twice a day, reaches the outer, inner and chewing surfaces. The night brush matters most. The bristles do the work. The toothpaste adds fluoride and a fresh taste. Long before nylon brushes, people cleaned their teeth with chewed twigs. In India the twig, called a datun, is often neem or babool. In West Asia and parts of Africa it is miswak. The chewed end frays into a brush, and the wood gives out substances that slow bacteria. A twig has no fluoride, and it is harder to reach the inner sides of teeth with one.",
+   "description": "We cannot stop bacteria from coming back, so how do we keep plaque in check? Rinsing with water does not shift plaque, because the slime glues it on. Rubbing does.\n\nA soft brush, moved in small circles for two minutes, twice a day, reaches the outer, inner and chewing surfaces. The night brush matters most. The bristles do the work. The toothpaste adds fluoride and a fresh taste.\n\nThe aim is not a germ-free mouth. It is to break the plaque up, so that the bacteria have to start building again.",
    "examples": [
     "Brush, then run your tongue over your teeth. They feel smooth and squeaky. The furry layer has been broken up.",
     "Many dentists advise waiting about half an hour after a sour drink before brushing, because acid leaves the enamel surface soft for a while.",
     "Thread or thin brushes clean between teeth, where the bristles of a toothbrush do not fit."
+   ],
+   "perspectives": [
+    {
+     "who": "The World Health Organization and national dental associations",
+     "explanation": "They recommend a soft brush with fluoride toothpaste as the method with the strongest evidence. Many accept a properly used chewing stick where it is the custom or where brushes are hard to get."
+    }
+   ],
+   "one_view": "That rubbing removes plaque can be checked by anyone: the teeth feel smooth afterwards.",
+   "art": "A soft toothbrush with a zoom-in showing bristles sweeping a layer of bacteria off enamel.",
+   "context": "This card says what cleaning teeth actually does, and which method has the strongest evidence."
+  },
+  {
+   "term": "Chewing sticks",
+   "concept": "People have long cleaned their teeth with chewed twigs.",
+   "status": "defined",
+   "definition": "A chewing stick is a twig chewed at one end until it frays into a brush.",
+   "description": "Brushes are not the only way. Long before nylon brushes, people cleaned their teeth with chewed twigs. In India the twig, called a datun, is often neem or babool. In West Asia and parts of Africa it is miswak.\n\nThe chewed end frays into a brush, and the wood gives out substances that slow bacteria. A twig has no fluoride, and it is harder to reach the inner sides of teeth with one.",
+   "examples": [
+    "Chewing the end of a neem twig frays it into a soft brush."
    ],
    "perspectives": [
     {
@@ -290,20 +364,17 @@
     {
      "who": "Researchers who have compared chewing sticks with toothbrushes",
      "explanation": "Small trials have found that a chewing stick used carefully can remove about as much plaque as a brush. They also found that neem and miswak slow some mouth bacteria. The trials are few and short, and a stick gives no fluoride."
-    },
-    {
-     "who": "The World Health Organization and national dental associations",
-     "explanation": "They recommend a soft brush with fluoride toothpaste as the method with the strongest evidence. Many accept a properly used chewing stick where it is the custom or where brushes are hard to get."
     }
    ],
-   "art": "A soft toothbrush and a neem twig with one frayed end, side by side, and a zoom-in showing bristles sweeping a layer of bacteria off enamel.",
-   "context": "This card says what cleaning teeth actually does, and compares the brush with the neem datun and the miswak."
+   "art": "A neem twig with one frayed end beside a soft toothbrush.",
+   "context": "This card compares the neem datun and the miswak with the brush."
   },
   {
+   "term": "One germ or many?",
    "concept": "Is one germ to blame for cavities, or a whole community out of balance?",
    "status": "debated",
    "definition": "Scientists agree that plaque bacteria make the acid. They have long argued about which matters more: one or two harmful kinds, or a change in the whole community.",
-   "description": "In 1924 a British scientist, J. Kilian Clarke, found a kind of bacteria in cavities and named them Streptococcus mutans. They thrive on sugar and make a lot of acid. For decades many scientists treated them as the cause, and hoped for a vaccine against them. But people with no cavities often carry these bacteria. And some cavities have few of them. So a second idea grew. In a mouth that gets sugar often, the plaque is acid much of the time. Acid-loving kinds do well and gentler kinds die back. The whole community shifts. On this view, the frequent sugar is the cause, and the bacteria are responding to the home we give them.",
+   "description": "We said that bacteria make the acid. Scientists agree on that. They do not agree on which bacteria matter most.\n\nIn 1924 a British scientist, J. Kilian Clarke, found a kind of bacteria in cavities and named them Streptococcus mutans. They thrive on sugar and make a lot of acid. For decades many scientists treated them as the cause, and hoped for a vaccine against them.\n\nBut people with no cavities often carry these bacteria. And some cavities have few of them. So a second idea grew. In a mouth that gets sugar often, the plaque is acid much of the time. Acid-loving kinds do well and gentler kinds die back. The whole community shifts.\n\nOn this view, frequent sugar is the cause, and the bacteria are responding to the home we give them.",
    "examples": [
     "A pond fed with too much fertiliser turns green with algae. The algae were always there in small numbers. The feeding changed the balance.",
     "A vaccine against one kind of mouth bacteria has been tried for decades and none is in use."
@@ -322,10 +393,11 @@
    "context": "This card gives a real debate among scientists about what, exactly, is the cause of a cavity."
   },
   {
-   "concept": "What dentists do: look early, protect, patch and straighten",
+   "term": "What dentists do",
+   "concept": "Dentists find trouble early, protect teeth and patch holes.",
    "status": "defined",
    "definition": "A dentist is a doctor for teeth, gums and the mouth. Most of a dentist's work with children is finding trouble early and preventing it.",
-   "description": "At a check-up, a dentist looks at every tooth with a small mirror and a bright light. They check the gums and the way the teeth meet. An X-ray picture may be taken to see between teeth and under the gum. Hardened plaque that a brush cannot shift is scraped off. Deep grooves in the new molars can be painted with a thin plastic coat called a sealant, so food cannot lodge there. Weak spots can be painted with a strong fluoride varnish. If there is a hole, the dentist numbs the tooth, removes the soft decayed part, and fills the space. A check-up every six months to a year catches trouble at the painless stage.",
+   "description": "Where do all these ideas meet? In the dentist's chair.\n\nAt a check-up, a dentist looks at every tooth with a small mirror and a bright light. They check the gums and the way the teeth meet. An X-ray picture may be taken to see between teeth and under the gum.\n\nHardened plaque that a brush cannot shift is scraped off. Deep grooves in the new molars can be painted with a thin plastic coat called a sealant, so food cannot lodge there. Weak spots can be painted with a strong fluoride varnish.\n\nIf there is a hole, the dentist numbs the tooth, removes the soft decayed part, and fills the space. A check-up every six months to a year catches trouble at the painless stage.",
    "examples": [
     "Teeth found in graves at Mehrgarh, in present-day Pakistan, show neat drilled holes made between about 9,000 and 7,500 years ago. They are the oldest known signs of dental work.",
     "Rafiuddin Ahmed opened India's first dental college in Kolkata in 1920.",
@@ -337,10 +409,11 @@
    "context": "This card describes what happens at a dentist's, so that a visit holds no surprises."
   },
   {
-   "concept": "Other animals have teeth that keep coming, keep growing, or are missing altogether",
+   "term": "Teeth of other animals",
+   "concept": "Other animals have teeth that keep coming, keep growing, or are missing.",
    "status": "defined",
    "definition": "Animals' teeth differ in number, shape, and above all in how they are replaced. Each pattern fits what the animal eats and how long the animal lives.",
-   "description": "Two sets of teeth is only one plan. A shark's teeth sit in rows, like a moving belt. When a front tooth is lost, the one behind moves up. A shark may use thousands in a lifetime. A mugger crocodile also replaces each tooth many times. A squirrel or a rat has front teeth that never stop growing. Gnawing wears them down as fast as they grow. An elephant has six sets of huge grinding teeth, which move forward one after another through life. A tusk is a front tooth that keeps growing. A cow has no upper front teeth, only a hard pad to press grass against. Birds have no teeth, and grind food in a muscular stomach.",
+   "description": "People have two sets of teeth, but that is only one plan. Other animals do it differently.\n\nA shark's teeth sit in rows, like a moving belt. When a front tooth is lost, the one behind moves up. A shark may use thousands in a lifetime. A mugger crocodile also replaces each tooth many times.\n\nA squirrel or a rat has front teeth that never stop growing. Gnawing wears them down as fast as they grow. An elephant has six sets of huge grinding teeth, which move forward one after another through life. A tusk is a front tooth that keeps growing.\n\nA cow has no upper front teeth, only a hard pad to press grass against. Birds have no teeth, and grind food in a muscular stomach.",
    "examples": [
     "A garden snail has a ribbon-like tongue set with thousands of tiny teeth, and scrapes food with it.",
     "Shark teeth have a great deal of fluoride built into their hard outer layer.",
@@ -360,10 +433,11 @@
    "context": "This card compares teeth across animals, and shows that two sets is only one of several plans."
   },
   {
+   "term": "Where teeth came from",
    "concept": "Did the first teeth start as scales on the skin, or inside the throat?",
    "status": "debated",
    "definition": "Teeth first appeared in fish more than 40 crore years ago. Scientists disagree about which older body part they developed from.",
-   "description": "Run a finger along a shark's skin from tail to head and it feels like sandpaper. The skin is covered with tiny pointed scales. Each one has a pulp centre, a dentine layer and a hard shiny cap, just as a tooth has. This likeness led to an old idea: teeth are skin scales that moved into the mouth when jaws developed. A second idea says the opposite. Tooth-like points formed first deep in the throat of jawless fish, and moved forward. Fossils of very early fish are rare and hard to read, and each new find shifts the argument.",
+   "description": "Where did the first teeth come from? Start with a shark.\n\nRun a finger along a shark's skin from tail to head and it feels like sandpaper. The skin is covered with tiny pointed scales. Each one has a pulp centre, a dentine layer and a hard shiny cap, just as a tooth has.\n\nThis likeness led to an old idea: teeth are skin scales that moved into the mouth when jaws developed. A second idea says the opposite. Tooth-like points formed first deep in the throat of jawless fish, and moved forward.\n\nFossils of very early fish are rare and hard to read, and each new find shifts the argument.",
    "examples": [
     "A fossil is the shape or remains of a living being from long ago, kept in rock. Teeth make the best fossils, because enamel lasts.",
     "Some living fish have teeth on plates deep in the throat as well as in the jaws."
@@ -382,10 +456,11 @@
    "context": "This card shows a debate about where teeth came from, using the tooth-like scales on a shark's skin."
   },
   {
-   "concept": "The roof, the mouse and the fairy: what families do with a fallen milk tooth",
+   "term": "Fallen tooth customs",
+   "concept": "Families everywhere have a custom for a fallen milk tooth.",
    "status": "defined",
    "definition": "Almost every culture has a custom for a child's fallen milk tooth. The customs differ, and most carry a wish for a strong new tooth.",
-   "description": "Losing a tooth is strange and a little frightening, and people everywhere have marked it. In many homes in India, Korea and Greece, a lower tooth is thrown onto the roof and an upper tooth is buried or thrown down. Often a mouse, a squirrel or a sparrow is asked to bring a better one. In Spain and many Spanish-speaking countries, a mouse named Ratoncito Pérez takes the tooth from under the pillow. He first appeared in a story written in 1894. In the United States and Britain a tooth fairy leaves a coin. The fairy is only about a hundred years old. None of these customs changes the tooth. They change how a child feels about a small loss.",
+   "description": "We began with milk teeth falling out. Now see what families do about it. Losing a tooth is strange and a little frightening, and people everywhere have marked it.\n\nIn many homes in India, Korea and Greece, a lower tooth is thrown onto the roof and an upper tooth is buried or thrown down. Often a mouse, a squirrel or a sparrow is asked to bring a better one.\n\nIn Spain and many Spanish-speaking countries, a mouse named Ratoncito Pérez takes the tooth from under the pillow. He first appeared in a story written in 1894. In the United States and Britain a tooth fairy leaves a coin. The fairy is only about a hundred years old.\n\nNone of these customs changes the tooth. They change how a child feels about a small loss.",
    "examples": [
     "Why a mouse, in so many places? Some people who study folk customs suggest it is because a mouse's front teeth never stop growing. It may be a wish for teeth like that.",
     "Some families now keep milk teeth in a small box."
@@ -404,10 +479,11 @@
    "context": "This card looks at beliefs about fallen milk teeth around the world, and what they are for."
   },
   {
-   "concept": "A tooth keeps a record of the life it grew in",
+   "term": "A tooth as a diary",
+   "concept": "A tooth keeps a record of the life it grew in.",
    "status": "defined",
    "definition": "Enamel is laid down in thin daily layers and is never rebuilt. So a tooth holds marks from the time it formed, and scientists can read them.",
-   "description": "Because enamel never changes after it is made, it works like a diary that cannot be rewritten. Under a microscope, a thin slice of enamel shows fine lines, about one for each day of growth. Milk teeth begin to harden before a baby is born. The shock of birth leaves one darker line in them, called the birth line. A long illness or a time of hunger in early childhood can leave a line too. The enamel also holds traces of the water a child drank, which differ from place to place. So a tooth can show roughly where a person grew up. Teeth also outlast every other part of a body, even bones.",
+   "description": "Remember that enamel is never rebuilt. That makes a tooth like a diary that cannot be rewritten.\n\nUnder a microscope, a thin slice of enamel shows fine lines, about one for each day of growth. Milk teeth begin to harden before a baby is born. The shock of birth leaves one darker line in them, called the birth line. A long illness or a time of hunger in early childhood can leave a line too.\n\nThe enamel also holds traces of the water a child drank, which differ from place to place. So a tooth can show roughly where a person grew up. Teeth also outlast every other part of a body, even bones.\n\nSo the crown you see when you smile is also a small diary of your life.",
    "examples": [
     "Scientists such as Tanya Smith have counted the daily lines in ancient children's teeth to work out how old the children were to the week.",
     "Hardened plaque on thousand-year-old teeth still holds tiny grains of the food people ate and traces of their mouth bacteria."

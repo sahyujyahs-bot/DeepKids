@@ -23,19 +23,32 @@
  ],
  "explanations": [
   {
-   "term": "Stool and urine",
-   "concept": "The body lets go of waste by two paths: stool from the gut, urine from the kidneys.",
+   "term": "Stool",
+   "concept": "Stool is the solid waste that leaves the end of the gut.",
    "status": "defined",
-   "definition": "Stool is the solid waste that leaves the end of the food tube. Urine is the liquid waste that the kidneys take out of the blood. The digestive organs handle the first and the excretory organs handle the second.",
-   "description": "Let us begin with what the body lets go of each day. There are two kinds, and they leave by two different paths.\n\nThe first path is the gut, the long food tube from the mouth to the anus, which is the opening where stool comes out. Food is broken down and taken into the blood along the way. What is left over at the end, with much else added, is stool. Many families say poo or potty. Passing stool is called a bowel movement.\n\nThe second path starts at the kidneys. Your two kidneys clean your blood all day. They take out waste and spare water, and this liquid is urine, or wee. It trickles down to a bag called the bladder and waits there.\n\nGetting rid of waste that the body's own work has made is called excretion. Both paths need water, and both send you signals.",
+   "definition": "Stool is the solid waste that leaves the end of the food tube. The digestive organs handle it.",
+   "description": "Let us begin with the two kinds of waste the body lets go of each day. Each leaves by its own path.\n\nThe first path is the gut, the long food tube from the mouth to the anus, which is the opening where stool comes out. Food is broken down and taken into the blood along the way. What is left over at the end, with much else added, is stool.\n\nMany families say poo or potty. Passing stool is called a bowel movement.",
    "examples": [
-    "After a day of playing in the heat with little to drink, there is less urine and it is darker.",
     "A baby cannot yet hold stool or urine. Learning to notice the signals and wait a little takes two to four years."
    ],
    "perspectives": [],
    "one_view": "The two paths can be traced in the body, and doctors agree on them. How the kidneys clean the blood and how food is digested are in the lessons on kidneys and digestion.",
-   "art": "An outline of a child's body with the food tube in one colour ending at the anus, and the kidneys, two thin tubes and the bladder in another colour.",
-   "context": "This card names the two kinds of body waste and the two paths they take, which the rest of the lesson follows."
+   "art": "An outline of a child's body with the food tube in one colour ending at the anus.",
+   "context": "This card names stool and the gut path it takes, which the rest of the lesson follows."
+  },
+  {
+   "term": "Urine",
+   "concept": "Urine is the liquid waste the kidneys take out of the blood.",
+   "status": "defined",
+   "definition": "Urine is the liquid waste that the kidneys take out of the blood. The excretory organs handle it.",
+   "description": "The second path starts at the kidneys. Your two kidneys clean your blood all day. They take out waste and spare water, and this liquid is urine, or wee. It trickles down to a bag called the bladder and waits there.\n\nGetting rid of waste that the body's own work has made is called excretion. Both paths need water, and both send you signals.",
+   "examples": [
+    "After a day of playing in the heat with little to drink, there is less urine and it is darker."
+   ],
+   "perspectives": [],
+   "one_view": "The two paths can be traced in the body, and doctors agree on them. How the kidneys clean the blood and how food is digested are in the lessons on kidneys and digestion.",
+   "art": "The kidneys, two thin tubes and the bladder drawn in one colour inside a child's body outline.",
+   "context": "This card names urine and the kidney path it takes, beside the gut path."
   },
   {
    "term": "The large intestine",
@@ -72,7 +85,7 @@
    "concept": "Stool is mostly water and bacteria, with less leftover food than people think.",
    "status": "defined",
    "definition": "About three-quarters of stool is water. Of the solid part, a quarter to a half is bacteria, living and dead. The rest is fibre, cells shed from the gut wall, and waste from the body's own work.",
-   "description": "Now we know how stool is dried and moved, so let us ask what it is made of. It is natural to think stool is simply the part of dinner that was not used. Measurements show otherwise.\n\nTake 100 grams of stool. About 75 grams is water. In the 25 grams of solid matter, somewhere between a quarter and a half is bacteria. Bacteria are living beings, each one a single cell, far too small to see. Many lakh crore of them live in your large intestine and feed on what you could not digest.\n\nThe rest of the solid part is fibre, which is the tough part of plant food, cells that have worn off the gut wall, a little fat, and coloured waste from the blood. Even a person who eats nothing for some days still passes some stool.",
+   "description": "Now we know how stool is dried and moved, so let us ask what it is made of. Many people think it is simply the part of dinner not used. Measurements show otherwise.\n\nTake 100 grams of stool. About 75 grams is water. In the 25 grams of solid matter, somewhere between a quarter and a half is bacteria. Bacteria are living beings, each one a single cell, far too small to see. Many lakh crore of them live in your large intestine and feed on what you could not digest.\n\nThe rest is fibre, the tough part of plant food, with cells that have worn off the gut wall, a little fat, and coloured waste from the blood. Even a person who eats nothing for some days still passes some stool.",
    "examples": [
     "The gut wall replaces its inner surface every few days, so millions of worn cells are shed into the tube all the time.",
     "A person who eats a lot of vegetables and dal passes more stool than a person who eats mostly maida and sweets. Fibre adds bulk, and so do the bacteria who feed on fibre."
@@ -212,7 +225,7 @@
    "concept": "Healthy means soft, easy and steady for you. There is no one right number.",
    "status": "defined",
    "definition": "Regular means passing stool at a steady rhythm of your own, without pain or hard pushing. For most children that is between three times a day and once every two days.",
-   "description": "Now that we know how stool is made, softened and moved, how can we tell if all this is going well? There is no single correct number. Some healthy children go after every meal, and some go every other day.\n\nWhat matters more is what the stool is like and how easy it is to pass. In 1997 two doctors in Bristol, in England, Ken Heaton and Stephen Lewis, drew a chart of seven types. Type 1 is separate hard lumps, like goat droppings. Type 4 is a smooth, soft sausage. Type 7 is all liquid.\n\nThey showed that the type matches how long the stool spent in the gut. Types 3 and 4 are the healthy middle. Types 1 and 2 mean the stool stayed too long and lost too much water. Types 6 and 7 mean it rushed through.",
+   "description": "Now, how can we tell if the gut is going well? There is no single correct number. Some healthy children go after every meal, and some go every other day.\n\nWhat matters more is what the stool is like and how easy it is to pass. In 1997 two doctors in Bristol, in England, Ken Heaton and Stephen Lewis, drew a chart of seven types. Type 1 is separate hard lumps, like goat droppings. Type 4 is a smooth, soft sausage. Type 7 is all liquid.\n\nThey showed that the type matches how long the stool spent in the gut. Types 3 and 4 are the healthy middle. Types 1 and 2 mean the stool stayed too long and lost too much water. Types 6 and 7 mean it rushed through.",
    "examples": [
     "A healthy bowel movement takes a minute or two and needs no hard pushing.",
     "A change that lasts, such as going far less often than is usual for you, or pain, or blood, is worth telling a grown-up about."
@@ -235,7 +248,7 @@
    "concept": "Holding stool in makes it harder, and then holding becomes a habit.",
    "status": "defined",
    "definition": "Constipation means stool that is hard, dry and difficult or painful to pass, or passed much less often than usual. It often begins with holding stool in.",
-   "description": "Now we can see how things go wrong. It often starts with ignoring the urge. The rectum relaxes and the stool waits.\n\nThe large intestine goes on taking water out. In a day or two the stool is dry and large. Passing it hurts, and it may tear the skin of the anus a little. A child who has been hurt once is afraid, and holds again. Now a circle has started: holding, harder stool, pain, more holding.\n\nThis trouble is called constipation. If the rectum stays stretched for weeks, its sensors grow dull and the urge weakens. The child may feel full and tired, have a stomach ache, eat poorly, and sometimes leak soft stool round the hard lump without knowing.\n\nAbout one child in ten has this trouble at some time. It is common, it is nobody's fault, and a doctor can help.",
+   "description": "Things often go wrong by ignoring the urge. The rectum relaxes and the stool waits.\n\nThe large intestine goes on taking water out. In a day or two the stool is dry and large. Passing it hurts, and it may tear the skin of the anus a little. A child who has been hurt once is afraid, and holds again. A circle has started: holding, harder stool, pain, more holding.\n\nThis trouble is called constipation. If the rectum stays stretched for weeks, its sensors grow dull and the urge weakens. The child may feel full and tired, have a stomach ache, eat poorly, and sometimes leak soft stool round the hard lump without knowing.\n\nAbout one child in ten has this trouble at some time. It is common, it is nobody's fault, and a doctor can help.",
    "examples": [
     "Children often hold on because a game is too good to leave, the school toilet is dirty or has no door, or they are travelling.",
     "The way out of the circle is soft stool: water, fibre, unhurried toilet time after meals, and medicine from a doctor if needed."
@@ -276,20 +289,33 @@
    "context": "This card joins the two halves of the lesson by showing that the bowel and the bladder share a small space."
   },
   {
-   "term": "Urinary infection",
-   "concept": "Holding urine for long, and drinking too little, give germs a chance.",
+   "term": "Germs and the bladder",
+   "concept": "Passing urine washes germs out. Holding on and drinking little give them time.",
    "status": "defined",
-   "definition": "A urinary infection happens when bacteria grow in the bladder or the tubes of the urinary path. Regular emptying and enough water wash bacteria out before they can settle.",
-   "description": "We saw that urine left behind helps germs grow. Now let us see how they reach the bladder at all. The inside of a healthy bladder has almost no bacteria. A few may climb up the outlet tube from the skin outside. Most of these come from the person's own stool, because the anus is close by.\n\nEach time you pass urine, the flow washes them out. If you hold urine for many hours, they have time to multiply. If you drink little, you make little urine and wash less often.\n\nThen the bladder wall can become infected, and passing urine burns. Girls get these infections more often than boys, because a girl's outlet tube is shorter and nearer the anus. About 8 out of every 100 girls and about 2 out of every 100 boys have one during childhood.",
+   "definition": "Regular emptying and enough water wash bacteria out of the bladder before they can settle.",
+   "description": "We saw that urine left behind helps germs grow. Now let us see how germs reach the bladder at all. The inside of a healthy bladder has almost no bacteria. A few may climb up the outlet tube from the skin outside. Most of these come from the person's own stool, because the anus is close by.\n\nEach time you pass urine, the flow washes them out. If you hold urine for many hours, they have time to multiply. If you drink little, you make little urine and wash less often.",
    "examples": [
     "Wiping from front to back after passing stool moves the bacteria away from the urine outlet.",
-    "Holding on once in a while, on a bus or in a class, does no harm. The trouble comes from doing it every day.",
+    "Holding on once in a while, on a bus or in a class, does no harm. The trouble comes from doing it every day."
+   ],
+   "perspectives": [],
+   "one_view": "The causes of urinary infections in children are well studied, and doctors agree on them.",
+   "art": "A bladder with a few small bacteria near the outlet, washed out by a strong stream in one picture and multiplying in still urine in the other.",
+   "context": "This card explains why not holding on, and drinking enough, protect the bladder."
+  },
+  {
+   "term": "Urinary infection",
+   "concept": "When germs multiply in the bladder, it becomes infected and needs a doctor.",
+   "status": "defined",
+   "definition": "A urinary infection happens when bacteria grow in the bladder or the tubes of the urinary path.",
+   "description": "If the germs are not washed out, they multiply and the bladder wall can become infected. Passing urine burns, the need comes again and again, and there may be fever.\n\nGirls get these infections more often than boys, because a girl's outlet tube is shorter and nearer the anus. About 8 out of every 100 girls and about 2 out of every 100 boys have one during childhood.",
+   "examples": [
     "An infection needs a doctor and a short course of medicine. It does not clear with water alone."
    ],
    "perspectives": [],
    "one_view": "The causes of urinary infections in children are well studied, and doctors agree on them.",
-   "art": "A bladder with a few small bacteria near the outlet, shown twice: washed out by a strong stream in one picture, and multiplying in still urine in the other.",
-   "context": "This card explains why not holding on, and drinking enough, protect the bladder."
+   "art": "A bladder with many bacteria in still urine, and a doctor's hand giving a short course of medicine.",
+   "context": "This card says what a urinary infection is and who gets it more often."
   },
   {
    "term": "Drinking enough water",
@@ -390,7 +416,7 @@
    "concept": "Fibre, water, movement, going in time, clean hands and clean food keep the gut and bladder well.",
    "status": "defined",
    "definition": "These organs stay healthy with enough fibre and water, movement, and answering the urge in time. Unhurried toilet time, clean hands, and clean, safe food and water also help.",
-   "description": "Now we can gather the lesson into seven habits, each with its reason from the earlier cards.\n\nOne: eat plant foods with their fibre at every meal, because fibre holds water in the stool. Two: drink through the day and check that your urine is pale. Three: move your body, because running and playing help the gut's waves. Four: go when the urge comes, and do not hold stool or urine for long.\n\nFive: sit without hurry after a meal, with your feet supported. Six: wash your hands with soap after the toilet and before eating, and wipe front to back. Seven: eat freshly cooked or washed food and drink clean water.\n\nSome of these need soap, clean water or a toilet. Not every family has all three, and that is not their fault. Do what you can, and ask your school or village to help.",
+   "description": "Here are seven habits, each with its reason.\n\nOne: eat plant foods with their fibre at every meal, because fibre holds water in the stool. Two: drink through the day and check that your urine is pale. Three: move your body, because running and playing help the gut's waves. Four: go when the urge comes, and do not hold stool or urine for long.\n\nFive: sit without hurry after a meal, with your feet supported. Six: wash your hands with soap after the toilet and before eating, and wipe front to back. Seven: eat freshly cooked or washed food and drink clean water.\n\nSome of these need soap, clean water or a toilet. Not every family has all three, and that is not their fault. Do what you can, and ask your school or village to help.",
    "examples": [
     "A day that fits could be ragi dosa with sambar, a guava at school, and rice with dal and two vegetables. Add curd, a banana, and a water bottle that comes home empty.",
     "A child who walks or cycles to school and plays outside for an hour is helping the gut as well as the heart."
@@ -427,12 +453,25 @@
   {
    "term": "Is waste really waste?",
    "concept": "What one living being lets go of is food for another.",
-   "status": "idea",
-   "definition": "Waste is what one living being has no more use for. The same material is food or building material for others, so whether something is waste depends on who is asked.",
-   "description": "So far we have treated stool and urine as something to keep away. Now ask a different question: is it really waste? Stool and urine are dangerous to the person next door, because of the germs. They are also rich in exactly what plants need to grow.\n\nFollow what happens outdoors. A dung beetle rolls a ball of dung away and lays an egg in it, and the young beetle eats their way out. Bacteria and fungi in soil break stool down in months into crumbly, harmless compost. Plant roots take up the nitrogen and phosphorus that urine carries.\n\nFarmers across Asia used composted human waste on fields for centuries. Today some towns turn sewage into cooking gas and fertiliser. The danger is real, and the value is real. The skill lies in keeping the germs away from mouths while giving the rest back to the soil.",
+   "status": "defined",
+   "definition": "Waste is what one living being has no more use for. The same material is food or building material for others.",
+   "description": "So far we have treated stool and urine as something to keep away. Now ask a different question: is it really waste? Stool and urine are dangerous to the person next door, because of the germs. They are also rich in exactly what plants need to grow.\n\nFollow what happens outdoors. A dung beetle rolls a ball of dung away and lays an egg in it, and the young beetle eats their way out. Bacteria and fungi in soil break stool down in months into crumbly, harmless compost. Plant roots take up the nitrogen and phosphorus that urine carries.",
    "examples": [
     "Cow dung is dried for fuel, mixed into floors and fields, and fed into gobar gas plants that make cooking gas.",
-    "An earthworm's waste is so good for plants that gardeners buy it by the bag.",
+    "An earthworm's waste is so good for plants that gardeners buy it by the bag."
+   ],
+   "perspectives": [],
+   "one_view": "That living beings use each other's leftovers is seen everywhere in nature, and scientists agree on it.",
+   "art": "A dung beetle rolling a ball beside a path, with an earthworm and crumbly soil, and a ragi plant growing from it.",
+   "context": "This card asks if waste is really waste, and follows it through the soil."
+  },
+  {
+   "term": "Putting waste to use",
+   "concept": "The danger and the value are both real. Keep germs from mouths and return the rest to soil.",
+   "status": "idea",
+   "definition": "Whether something is waste depends on who is asked.",
+   "description": "People have long put waste to use. Farmers across Asia used composted human waste on fields for centuries. Today some towns turn sewage into cooking gas and fertiliser.\n\nThe danger is real, and the value is real. The skill lies in keeping the germs away from mouths while giving the rest back to the soil.\n\nThree views meet here, and all three have good reasons.",
+   "examples": [
     "Scientists test a city's sewage to find out which illnesses are going round. Mumbai's sewage has long been checked for the polio virus."
    ],
    "perspectives": [
@@ -449,15 +488,15 @@
      "explanation": "The strong 'ugh' we feel at stool is not foolish. It is an old protection that keeps people and other animals away from things that carry disease. It should be respected and also understood."
     }
    ],
-   "art": "A circle: a toilet, a resting compost pit, crumbly soil, a ragi plant, a plate of food and a child, with a dung beetle rolling a ball beside the path.",
-   "context": "This card asks if waste is really waste, and gives three honest views of the same material."
+   "art": "A circle: a toilet, a resting compost pit, crumbly soil, a ragi plant, a plate of food and a child.",
+   "context": "This card gives three honest views of using human waste."
   },
   {
    "term": "Curd and probiotics",
    "concept": "Whether curd and fermented foods help a healthy gut is still debated.",
    "status": "debated",
    "definition": "Fermented foods are foods changed by bacteria or yeasts, such as curd, idli batter and kanji. Probiotics are live microbes taken in the hope that they improve health. How much they help a healthy gut is debated.",
-   "description": "Last, we come to a question many families ask. Does curd help the gut? Curd is milk turned sour and thick by bacteria. Idli and dosa batter, dhokla, kanji and the fermented rice eaten in Tamil Nadu, Odisha and Bengal are made by microbes too. People in India have long given curd rice or buttermilk for an upset stomach.\n\nScience has tested the idea, with mixed results. Some particular bacteria, given in measured doses, shorten diarrhoea in children by about a day. But most of the bacteria you swallow pass straight through, and do not settle among the lakhs of crores already living in the gut. And each product has different microbes.\n\nSo 'curd is good for the gut' is neither proved nor disproved as a general rule. Either way, the gut and bladder still need fibre, water and time.",
+   "description": "Last, a question many families ask: does curd help the gut? Curd is milk turned sour and thick by bacteria. Idli and dosa batter, dhokla, kanji and the fermented rice eaten in Tamil Nadu, Odisha and Bengal are made by microbes too. People in India have long given curd rice or buttermilk for an upset stomach.\n\nScience has tested the idea, with mixed results. Some particular bacteria, given in measured doses, shorten diarrhoea in children by about a day. But most of the bacteria you swallow pass straight through, and do not settle among the lakhs of crores already living in the gut. And each product has different microbes.\n\nSo 'curd is good for the gut' is neither proved nor disproved as a general rule. Either way, the gut still needs fibre, water and time.",
    "examples": [
     "Steaming idlis kills the microbes in the batter. The idli is still easy to digest, because the microbes have already begun breaking the food down.",
     "Curd is a good food for other reasons too. It has protein and calcium."
